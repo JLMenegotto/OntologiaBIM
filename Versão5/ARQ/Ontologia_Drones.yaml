@@ -1,446 +1,475 @@
 
 Ontologia:
-     - Informação:
-       Autor: "Prof. José Luis Menegotto DEG/POLI/UFRJ"
-       Organização: "Escola Politécnica da UFRJ"
-       DataHora: "28/11/2026 11:44:39"
-       Explicação: "Formalizar dados para realização de voos com drones."
-       Explicación: "Formalizar los datos para los vuelos de drones."
-       Explanation: "Formalize data for drone flights."
+  Informação:
+          Autor: "Prof. José Luis Menegotto DEG/POLI/UFRJ"
+          Organização: "Escola Politécnica da UFRJ"
+          DataHora: "29/11/2026 11:32:29"
+          Explicação: "Formalizar dados para realização de voos com drones."
+          Explicación: "Formalizar los datos para los vuelos de drones."
+          Explanation: "Formalize data for drone flights."
 
-Classes:
-     - Class:
-       id: Erro
-       subclasse.de: Erro.de.Preenchimento
-       subclasse.de: Erros.de.Preenchimento
-       subclasse.de: Errados
-       subclasse.de: Conceitos
-       definição: "Classe para acumular os erros."
-       definición: "Clase para acumular los errores"
-       definition: "Class to accumulate errors"
+  Classes:
+    Classe: "Erro"
+          Hierarquia:
+             Niv1: "Conceitos"
+             Niv2: "Errados"
+             Niv3: "Erros.de.Preenchimento"
+             Niv4: "Erro.de.Preenchimento"
+          Definição:
+             pt: "Classe para acumular os erros."
+             es: "Clase para acumular los errores"
+             en: "Class to accumulate errors"
 
-     - Class:
-       id: Data
-       subclasse.de: Calendários
-       subclasse.de: Eventos
-       subclasse.de: De.Tempo
-       subclasse.de: Conceitos
-       definição: "Uma data no calendário para um evento que aconteceu ou acontecerá."
-       definición: "Una fecha de calendario para un evento que sucedió o sucederá."
-       definition: "A calendar date for an event that happened or will happen."
+    Classe: "Data"
+          Hierarquia:
+             Niv1: "Conceitos"
+             Niv2: "De.Tempo"
+             Niv3: "Eventos"
+             Niv4: "Calendários"
+          Definição:
+             pt: "Uma data no calendário para um evento que aconteceu ou acontecerá."
+             es: "Una fecha de calendario para un evento que sucedió o sucederá."
+             en: "A calendar date for an event that happened or will happen."
 
-     - Class:
-       id: Drone
-       subclasse.de: Vistorias
-       subclasse.de: Manutenção
-       subclasse.de: De.Operação
-       subclasse.de: Conceitos
-       definição: "É uma aeronave tipo drone ou UAS padrão."
-       definición: "Es una aeronave estándar de tipo dron o UAS."
-       definition: "It is a standard drone-type aircraft or UAS."
-       classe.ifc: "[ IfcVehicle ]"
-       categoria.revit: "[ OST_Entourage ]"
-       código.abnt: "[ 2Q.18.18 ]"
-
-     - Class:
-       id: Drone.LIDAR
-       subclasse.de: Vistorias
-       subclasse.de: Manutenção
-       subclasse.de: De.Operação
-       subclasse.de: Conceitos
-       definição: "É uma aeronave tipo drone ou UAS com dispositivo LIDAR (Light Detection and Ranging) incorporado."
-       definición: "Es una aeronave tipo dron o UAS con un dispositivo LIDAR (Detección y Alcance de Luz) incorporado."
-       definition: "It is a drone-type aircraft or UAS with a built-in LIDAR (Light Detection and Ranging) device."
-       classe.ifc: "[ IfcVehicle ]"
-       categoria.revit: "[ OST_Entourage ]"
-       código.abnt: "[ 2Q.18.18 ]"
-
-     - Class:
-       id: Voo.Plano
-       subclasse.de: Vistorias
-       subclasse.de: Manutenção
-       subclasse.de: De.Operação
-       subclasse.de: Conceitos
-       definição: "Plano de voo autônomo."
-       definición: "Plan de vuelo autónomo."
-       definition: "Autonomous flight plan."
-
-     - Class:
-       id: Voo.Autônomo
-       subclasse.de: Vistorias
-       subclasse.de: Manutenção
-       subclasse.de: De.Operação
-       subclasse.de: Conceitos
-       definição: "Voo autônomo realizado com drone."
-       definición: "Vuelo autónomo realizado con un dron."
-       definition: "Autonomous flight carried out with a drone."
-
-     - Class:
-       id: Voo.Manual
-       subclasse.de: Vistorias
-       subclasse.de: Manutenção
-       subclasse.de: De.Operação
-       subclasse.de: Conceitos
-       definição: "Voo manual de realizado com drone."
-       definición: "El vuelo manual se realiza con dron."
-       definition: "Manual flight carried out with drone."
-
-     - Class:
-       id: De.Campo
-       subclasse.de: Vistorias
-       subclasse.de: Manutenção
-       subclasse.de: De.Operação
-       subclasse.de: Conceitos
-       definição: "Vistoria realizada em campo."
-       definición: "Inspección realizada en el terreno."
-       definition: "Inspection carried out in the field."
-
-     - Class:
-       id: Imagem.Banco
-       subclasse.de: Imagens
-       subclasse.de: Manutenção
-       subclasse.de: De.Operação
-       subclasse.de: Conceitos
-       definição: "Banco de Imagens fotográficas correspondente a um Voo de Manutenção realizado."
-       definición: "Banco de Imágenes Fotográficas correspondiente a un vuelo de mantenimiento realizado."
-       definition: "Photographic Image Bank corresponding to a Maintenance Flight performed."
-
-     - Class:
-       id: Imagem.WayPoint
-       subclasse.de: Imagens
-       subclasse.de: Manutenção
-       subclasse.de: De.Operação
-       subclasse.de: Conceitos
-       definição: "Imagem fotográfica correspondente a um WayPoint."
-       definición: "Imagen fotográfica correspondiente a un WayPoint."
-       definition: "Photographic image corresponding to a WayPoint."
-
-     - Class:
-       id: Vídeo.Voo
-       subclasse.de: Imagens
-       subclasse.de: Manutenção
-       subclasse.de: De.Operação
-       subclasse.de: Conceitos
-       definição: "Video gravado durante um voo."
-       definición: "Vídeo grabado durante un vuelo."
-       definition: "Video recorded during a flight."
-
-     - Class:
-       id: Voo.Preventivo
-       subclasse.de: Preventivas
-       subclasse.de: Diagnósticas
-       subclasse.de: De.Manutenção
-       subclasse.de: Projeto
-       definição: "Voo de drone planejado para tomar ações de conservação dos sistemas prediais. "
-       definición: "El vuelo con drones planeó realizar acciones de conservación de los sistemas del edificio."
-       definition: "Drone flight planned to take conservation actions of building systems."
-
-     - Class:
-       id: Voo.Corretivo
-       subclasse.de: Corretivas
-       subclasse.de: Diagnósticas
-       subclasse.de: De.Manutenção
-       subclasse.de: Projeto
-       definição: "Voo de drone planejado para tomar ações corretivas de patologias. "
-       definición: "El vuelo de drones planeó tomar medidas correctivas para patologías."
-       definition: "Drone flight planned to take corrective actions for pathologies."
-
-     - Class:
-       id: Voo.Preditivo
-       subclasse.de: Preditivas
-       subclasse.de: Diagnósticas
-       subclasse.de: De.Manutenção
-       subclasse.de: Projeto
-       definição: "Voo de drone planejado para prever futuras manutenções ou patologias."
-       definición: "Vuelo planificado con dron para predecir el mantenimiento futuro o patologías."
-       definition: "Planned drone flight to predict future maintenance or pathologies."
-
-     - Class:
-       id: Função.Auxiliar
-       subclasse.de: API.Método
-       subclasse.de: API.Macros
-       subclasse.de: API.Plataforma
-       subclasse.de: API
-       definição: "Define uma Função Auxiliar (helper) numa aplicação"
-       definición: "Defina un rol de ayudante en una aplicación"
-       definition: "Define a Helper Role in an application"
-
-     - Class:
-       id: Função.Global
-       subclasse.de: API.Método
-       subclasse.de: API.Macros
-       subclasse.de: API.Plataforma
-       subclasse.de: API
-       definição: "Define uma Função Global numa aplicação"
-       definición: "Defina un rol global en una aplicación"
-       definition: "Define a Global Role in an application"
-
-     - Class:
-       id: Função.Local
-       subclasse.de: API.Método
-       subclasse.de: API.Macros
-       subclasse.de: API.Plataforma
-       subclasse.de: API
-       definição: "Define uma Função Local numa aplicação"
-       definición: "Defina un rol local en una aplicación"
-       definition: "Define a Local Role in an application"
-
-     - Class:
-       id: Função.Filtro
-       subclasse.de: API.Método
-       subclasse.de: API.Macros
-       subclasse.de: API.Plataforma
-       subclasse.de: API
-       definição: "Define uma Função para filtrar objetos numa aplicação"
-       definición: "Defina una función para filtrar objetos en una aplicación"
-       definition: "Define a Function to filter objects in an application"
-
-     - Class:
-       id: Bloco.de.Código
-       subclasse.de: API.Método.Visual
-       subclasse.de: API.Macros.Visuais
-       subclasse.de: API.Plataforma
-       subclasse.de: API
-       definição: "Define um Código escrito em sistemas de programação visual"
-       definición: "Define un código escrito en sistemas de programación visual"
-       definition: "Defines a Code written in visual programming systems"
-
-Individuals:
-     - Individual:
-       id: DJI001
-       type: Drone
-       Facts:
-             modelo: "Mavic 2 Pro"
-             descrição: "É aparelho de drone modelo Mavic 2"
+    Classe: "Drone"
+          Hierarquia:
+             Niv1: "Conceitos"
+             Niv2: "De.Operação"
+             Niv3: "Manutenção"
+             Niv4: "Vistorias"
+          Definição:
+             pt: "É uma aeronave tipo drone ou UAS padrão."
+             es: "Es una aeronave estándar de tipo dron o UAS."
+             en: "It is a standard drone-type aircraft or UAS."
+          Elementos:
              categoria.revit: "[ OST_Entourage ]"
              classe.ifc: "[ IfcVehicle ]"
+          Códigos:
              código.abnt: "[ 2Q.18.18 ]"
 
-     - Individual:
-       id: Ope_CT_01
-       type: Preventivas
-       Facts:
-             url: "http://ufrj//ct//vistorias//predio//"
-             descrição: "Operação de manutenção preventiva do Predio 01"
+    Classe: "Drone.LIDAR"
+          Hierarquia:
+             Niv1: "Conceitos"
+             Niv2: "De.Operação"
+             Niv3: "Manutenção"
+             Niv4: "Vistorias"
+          Definição:
+             pt: "É uma aeronave tipo drone ou UAS com dispositivo LIDAR (Light Detection and Ranging) incorporado."
+             es: "Es una aeronave tipo dron o UAS con un dispositivo LIDAR (Detección y Alcance de Luz) incorporado."
+             en: "It is a drone-type aircraft or UAS with a built-in LIDAR (Light Detection and Ranging) device."
+          Elementos:
+             categoria.revit: "[ OST_Entourage ]"
+             classe.ifc: "[ IfcVehicle ]"
+          Códigos:
+             código.abnt: "[ 2Q.18.18 ]"
+
+    Classe: "Voo.Plano"
+          Hierarquia:
+             Niv1: "Conceitos"
+             Niv2: "De.Operação"
+             Niv3: "Manutenção"
+             Niv4: "Vistorias"
+          Definição:
+             pt: "Plano de voo autônomo."
+             es: "Plan de vuelo autónomo."
+             en: "Autonomous flight plan."
+
+    Classe: "Voo.Autônomo"
+          Hierarquia:
+             Niv1: "Conceitos"
+             Niv2: "De.Operação"
+             Niv3: "Manutenção"
+             Niv4: "Vistorias"
+          Definição:
+             pt: "Voo autônomo realizado com drone."
+             es: "Vuelo autónomo realizado con un dron."
+             en: "Autonomous flight carried out with a drone."
+
+    Classe: "Voo.Manual"
+          Hierarquia:
+             Niv1: "Conceitos"
+             Niv2: "De.Operação"
+             Niv3: "Manutenção"
+             Niv4: "Vistorias"
+          Definição:
+             pt: "Voo manual de realizado com drone."
+             es: "El vuelo manual se realiza con dron."
+             en: "Manual flight carried out with drone."
+
+    Classe: "De.Campo"
+          Hierarquia:
+             Niv1: "Conceitos"
+             Niv2: "De.Operação"
+             Niv3: "Manutenção"
+             Niv4: "Vistorias"
+          Definição:
+             pt: "Vistoria realizada em campo."
+             es: "Inspección realizada en el terreno."
+             en: "Inspection carried out in the field."
+
+    Classe: "Imagem.Banco"
+          Hierarquia:
+             Niv1: "Conceitos"
+             Niv2: "De.Operação"
+             Niv3: "Manutenção"
+             Niv4: "Imagens"
+          Definição:
+             pt: "Banco de Imagens fotográficas correspondente a um Voo de Manutenção realizado."
+             es: "Banco de Imágenes Fotográficas correspondiente a un vuelo de mantenimiento realizado."
+             en: "Photographic Image Bank corresponding to a Maintenance Flight performed."
+          Códigos:
              código.abnt: "[ 5I.80.90.26.16 ]"
 
-     - Individual:
-       id: Manutenção_01
-       type: Preventivas
-       Facts:
-             é.data: "Data01"
-             é.pertencente.a: "Ope_CT_01"
-             descrição: "Operação de manutenção preventiva do Predio 01"
+    Classe: "Imagem.WayPoint"
+          Hierarquia:
+             Niv1: "Conceitos"
+             Niv2: "De.Operação"
+             Niv3: "Manutenção"
+             Niv4: "Imagens"
+          Definição:
+             pt: "Imagem fotográfica correspondente a um WayPoint."
+             es: "Imagen fotográfica correspondiente a un WayPoint."
+             en: "Photographic image corresponding to a WayPoint."
+          Códigos:
+             código.abnt: "[ 5I.80.90.10.16 ]"
+
+    Classe: "Vídeo.Voo"
+          Hierarquia:
+             Niv1: "Conceitos"
+             Niv2: "De.Operação"
+             Niv3: "Manutenção"
+             Niv4: "Imagens"
+          Definição:
+             pt: "Video gravado durante um voo."
+             es: "Vídeo grabado durante un vuelo."
+             en: "Video recorded during a flight."
+          Códigos:
              código.abnt: "[ 5I.80.90.26.16 ]"
 
-     - Individual:
-       id: Manutenção_02
-       type: Preventivas
-       Facts:
-             é.data: "Data02"
-             é.pertencente.a: "Ope_CT_01"
-             descrição: "Operação de manutenção preventiva do Predio 01"
-             código.abnt: "[ 5I.80.90.26.16 ]"
+    Classe: "Voo.Preventivo"
+          Hierarquia:
+             Niv1: "Projeto"
+             Niv2: "De.Manutenção"
+             Niv3: "Diagnósticas"
+             Niv4: "Preventivas"
+          Definição:
+             pt: "Voo de drone planejado para tomar ações de conservação dos sistemas prediais. "
+             es: "El vuelo con drones planeó realizar acciones de conservación de los sistemas del edificio."
+             en: "Drone flight planned to take conservation actions of building systems."
 
-     - Individual:
-       id: BancoIma01
-       type: Imagem.Banco
-       Facts:
-             é.pertencente.a: "Ope_CT_01"
-             url: "banco01"
-             descrição: "É o banco de imagens de voo de manutenção predial"
-             código.abnt: "[ 5I.80.90.26.16 ]"
+    Classe: "Voo.Corretivo"
+          Hierarquia:
+             Niv1: "Projeto"
+             Niv2: "De.Manutenção"
+             Niv3: "Diagnósticas"
+             Niv4: "Corretivas"
+          Definição:
+             pt: "Voo de drone planejado para tomar ações corretivas de patologias. "
+             es: "El vuelo de drones planeó tomar medidas correctivas para patologías."
+             en: "Drone flight planned to take corrective actions for pathologies."
 
-     - Individual:
-       id: BancoIma02
-       type: Imagem.Banco
-       Facts:
-             é.pertencente.a: "Ope_CT_01"
-             url: "banco02"
-             descrição: "É o banco de imagens de voo de manutenção predial"
-             código.abnt: "[ 5I.80.90.26.16 ]"
+    Classe: "Voo.Preditivo"
+          Hierarquia:
+             Niv1: "Projeto"
+             Niv2: "De.Manutenção"
+             Niv3: "Diagnósticas"
+             Niv4: "Preditivas"
+          Definição:
+             pt: "Voo de drone planejado para prever futuras manutenções ou patologias."
+             es: "Vuelo planificado con dron para predecir el mantenimiento futuro o patologías."
+             en: "Planned drone flight to predict future maintenance or pathologies."
 
-     - Individual:
-       id: Foto.01.01
-       type: Imagem.WayPoint
-       Facts:
-             é.pertencente.a: "BancoIma01"
-             descrição: "É uma fotografia tomada na manutenção 1"
-             código.abnt: "[ 5I.80.90.10.16 ]"
+    Classe: "Função.Auxiliar"
+          Hierarquia:
+             Niv1: "API"
+             Niv2: "API.Plataforma"
+             Niv3: "API.Macros"
+             Niv4: "API.Método"
+          Definição:
+             pt: "Define uma Função Auxiliar (helper) numa aplicação"
+             es: "Defina un rol de ayudante en una aplicación"
+             en: "Define a Helper Role in an application"
 
-     - Individual:
-       id: Foto.01.02
-       type: Imagem.WayPoint
-       Facts:
-             é.pertencente.a: "BancoIma01"
-             descrição: "É uma fotografia tomada na manutenção 1"
-             código.abnt: "[ 5I.80.90.10.16 ]"
+    Classe: "Função.Global"
+          Hierarquia:
+             Niv1: "API"
+             Niv2: "API.Plataforma"
+             Niv3: "API.Macros"
+             Niv4: "API.Método"
+          Definição:
+             pt: "Define uma Função Global numa aplicação"
+             es: "Defina un rol global en una aplicación"
+             en: "Define a Global Role in an application"
 
-     - Individual:
-       id: Foto.01.03
-       type: Imagem.WayPoint
-       Facts:
-             é.pertencente.a: "BancoIma01"
-             descrição: "É uma fotografia tomada na manutenção 1"
-             código.abnt: "[ 5I.80.90.10.16 ]"
+    Classe: "Função.Local"
+          Hierarquia:
+             Niv1: "API"
+             Niv2: "API.Plataforma"
+             Niv3: "API.Macros"
+             Niv4: "API.Método"
+          Definição:
+             pt: "Define uma Função Local numa aplicação"
+             es: "Defina un rol local en una aplicación"
+             en: "Define a Local Role in an application"
 
-     - Individual:
-       id: Foto.01.04
-       type: Imagem.WayPoint
-       Facts:
-             é.pertencente.a: "BancoIma01"
-             descrição: "É uma fotografia tomada na manutenção 1"
-             código.abnt: "[ 5I.80.90.10.16 ]"
+    Classe: "Função.Filtro"
+          Hierarquia:
+             Niv1: "API"
+             Niv2: "API.Plataforma"
+             Niv3: "API.Macros"
+             Niv4: "API.Método"
+          Definição:
+             pt: "Define uma Função para filtrar objetos numa aplicação"
+             es: "Defina una función para filtrar objetos en una aplicación"
+             en: "Define a Function to filter objects in an application"
 
-     - Individual:
-       id: Foto.01.05
-       type: Imagem.WayPoint
-       Facts:
-             é.pertencente.a: "BancoIma01"
-             descrição: "É uma fotografia tomada na manutenção 1"
-             código.abnt: "[ 5I.80.90.10.16 ]"
+    Classe: "Bloco.de.Código"
+          Hierarquia:
+             Niv1: "API"
+             Niv2: "API.Plataforma"
+             Niv3: "API.Macros.Visuais"
+             Niv4: "API.Método.Visual"
+          Definição:
+             pt: "Define um Código escrito em sistemas de programação visual"
+             es: "Define un código escrito en sistemas de programación visual"
+             en: "Defines a Code written in visual programming systems"
 
-     - Individual:
-       id: Foto.01.06
-       type: Imagem.WayPoint
-       Facts:
-             é.pertencente.a: "BancoIma01"
-             descrição: "É uma fotografia tomada na manutenção 1"
-             código.abnt: "[ 5I.80.90.10.16 ]"
+  Indivíduos:
+    Individuo:
+          nome: "DJI001"
+          classe: "Drone"
+          Fatos:
+                   modelo: "Mavic 2 Pro"
+                   descrição: "É aparelho de drone modelo Mavic 2"
+                   categoria.revit: "[ OST_Entourage ]"
+                   classe.ifc: "[ IfcVehicle ]"
+                   código.abnt: "[ 2Q.18.18 ]"
 
-     - Individual:
-       id: Foto.01.07
-       type: Imagem.WayPoint
-       Facts:
-             é.pertencente.a: "BancoIma01"
-             descrição: "É uma fotografia tomada na manutenção 1"
-             código.abnt: "[ 5I.80.90.10.16 ]"
+    Individuo:
+          nome: "Ope_CT_01"
+          classe: "Preventivas"
+          Fatos:
+                   url: "http://ufrj//ct//vistorias//predio//"
+                   descrição: "Operação de manutenção preventiva do Predio 01"
+                   código.abnt: "[ 5I.80.90.26.16 ]"
 
-     - Individual:
-       id: Foto.01.08
-       type: Imagem.WayPoint
-       Facts:
-             é.pertencente.a: "BancoIma01"
-             descrição: "É uma fotografia tomada na manutenção 1"
-             código.abnt: "[ 5I.80.90.10.16 ]"
+    Individuo:
+          nome: "Manutenção_01"
+          classe: "Preventivas"
+          Fatos:
+                   é.data: "Data01"
+                   é.pertencente.a: "Ope_CT_01"
+                   descrição: "Operação de manutenção preventiva do Predio 01"
+                   código.abnt: "[ 5I.80.90.26.16 ]"
 
-     - Individual:
-       id: Foto.02.01
-       type: Imagem.WayPoint
-       Facts:
-             é.pertencente.a: "BancoIma02"
-             descrição: "É uma fotografia tomada na manutenção 2"
-             código.abnt: "[ 5I.80.90.10.16 ]"
+    Individuo:
+          nome: "Manutenção_02"
+          classe: "Preventivas"
+          Fatos:
+                   é.data: "Data02"
+                   é.pertencente.a: "Ope_CT_01"
+                   descrição: "Operação de manutenção preventiva do Predio 01"
+                   código.abnt: "[ 5I.80.90.26.16 ]"
 
-     - Individual:
-       id: Foto.02.02
-       type: Imagem.WayPoint
-       Facts:
-             é.pertencente.a: "BancoIma02"
-             descrição: "É uma fotografia tomada na manutenção 2"
-             código.abnt: "[ 5I.80.90.10.16 ]"
+    Individuo:
+          nome: "BancoIma01"
+          classe: "Imagem.Banco"
+          Fatos:
+                   é.pertencente.a: "Ope_CT_01"
+                   url: "banco01"
+                   descrição: "É o banco de imagens de voo de manutenção predial"
+                   código.abnt: "[ 5I.80.90.26.16 ]"
 
-     - Individual:
-       id: Foto.02.03
-       type: Imagem.WayPoint
-       Facts:
-             é.pertencente.a: "BancoIma02"
-             descrição: "É uma fotografia tomada na manutenção 2"
-             código.abnt: "[ 5I.80.90.10.16 ]"
+    Individuo:
+          nome: "BancoIma02"
+          classe: "Imagem.Banco"
+          Fatos:
+                   é.pertencente.a: "Ope_CT_01"
+                   url: "banco02"
+                   descrição: "É o banco de imagens de voo de manutenção predial"
+                   código.abnt: "[ 5I.80.90.26.16 ]"
 
-     - Individual:
-       id: Foto.02.04
-       type: Imagem.WayPoint
-       Facts:
-             é.pertencente.a: "BancoIma02"
-             descrição: "É uma fotografia tomada na manutenção 2"
-             código.abnt: "[ 5I.80.90.10.16 ]"
+    Individuo:
+          nome: "Foto.01.01"
+          classe: "Imagem.WayPoint"
+          Fatos:
+                   é.pertencente.a: "BancoIma01"
+                   descrição: "É uma fotografia tomada na manutenção 1"
+                   código.abnt: "[ 5I.80.90.10.16 ]"
 
-     - Individual:
-       id: Foto.02.05
-       type: Imagem.WayPoint
-       Facts:
-             é.pertencente.a: "BancoIma02"
-             descrição: "É uma fotografia tomada na manutenção 2"
-             código.abnt: "[ 5I.80.90.10.16 ]"
+    Individuo:
+          nome: "Foto.01.02"
+          classe: "Imagem.WayPoint"
+          Fatos:
+                   é.pertencente.a: "BancoIma01"
+                   descrição: "É uma fotografia tomada na manutenção 1"
+                   código.abnt: "[ 5I.80.90.10.16 ]"
 
-     - Individual:
-       id: Foto.02.06
-       type: Imagem.WayPoint
-       Facts:
-             é.pertencente.a: "BancoIma02"
-             descrição: "É uma fotografia tomada na manutenção 2"
-             código.abnt: "[ 5I.80.90.10.16 ]"
+    Individuo:
+          nome: "Foto.01.03"
+          classe: "Imagem.WayPoint"
+          Fatos:
+                   é.pertencente.a: "BancoIma01"
+                   descrição: "É uma fotografia tomada na manutenção 1"
+                   código.abnt: "[ 5I.80.90.10.16 ]"
 
-     - Individual:
-       id: Foto.02.07
-       type: Imagem.WayPoint
-       Facts:
-             é.pertencente.a: "BancoIma02"
-             descrição: "É uma fotografia tomada na manutenção 2"
-             código.abnt: "[ 5I.80.90.10.16 ]"
+    Individuo:
+          nome: "Foto.01.04"
+          classe: "Imagem.WayPoint"
+          Fatos:
+                   é.pertencente.a: "BancoIma01"
+                   descrição: "É uma fotografia tomada na manutenção 1"
+                   código.abnt: "[ 5I.80.90.10.16 ]"
 
-     - Individual:
-       id: Foto.02.08
-       type: Imagem.WayPoint
-       Facts:
-             é.pertencente.a: "BancoIma02"
-             descrição: "É uma fotografia tomada na manutenção 2"
-             código.abnt: "[ 5I.80.90.10.16 ]"
+    Individuo:
+          nome: "Foto.01.05"
+          classe: "Imagem.WayPoint"
+          Fatos:
+                   é.pertencente.a: "BancoIma01"
+                   descrição: "É uma fotografia tomada na manutenção 1"
+                   código.abnt: "[ 5I.80.90.10.16 ]"
 
-     - Individual:
-       id: Plano_A
-       type: Voo.Plano
-       Facts:
-             é.drone: "DJI001"
-             descrição: "É um plano de voo de drone autônomo sobre o CT da UFRJ"
-             código.abnt: "[ 5I.80.90.26.12 ]"
+    Individuo:
+          nome: "Foto.01.06"
+          classe: "Imagem.WayPoint"
+          Fatos:
+                   é.pertencente.a: "BancoIma01"
+                   descrição: "É uma fotografia tomada na manutenção 1"
+                   código.abnt: "[ 5I.80.90.10.16 ]"
 
-     - Individual:
-       id: Plano_B
-       type: Voo.Plano
-       Facts:
-             é.drone: "DJI001"
-             descrição: "É um plano de voo de drone autônomo sobre o CT da UFRJ"
-             código.abnt: "[ 5I.80.90.26.12 ]"
+    Individuo:
+          nome: "Foto.01.07"
+          classe: "Imagem.WayPoint"
+          Fatos:
+                   é.pertencente.a: "BancoIma01"
+                   descrição: "É uma fotografia tomada na manutenção 1"
+                   código.abnt: "[ 5I.80.90.10.16 ]"
 
-     - Individual:
-       id: Data01
-       type: Data
-       Facts:
-             é.pertencente.a: "Manutenção_01"
-             descrição: "É data de um voo de vistoria"
-             data: "09/08/2024"
-             código.abnt: "[ 0P.30.10.27 ]"
+    Individuo:
+          nome: "Foto.01.08"
+          classe: "Imagem.WayPoint"
+          Fatos:
+                   é.pertencente.a: "BancoIma01"
+                   descrição: "É uma fotografia tomada na manutenção 1"
+                   código.abnt: "[ 5I.80.90.10.16 ]"
 
-     - Individual:
-       id: Data02
-       type: Data
-       Facts:
-             é.pertencente.a: "Manutenção_02"
-             descrição: "É data de um voo de vistoria"
-             data: "30/03/2026"
-             código.abnt: "[ 0P.30.10.27 ]"
+    Individuo:
+          nome: "Foto.02.01"
+          classe: "Imagem.WayPoint"
+          Fatos:
+                   é.pertencente.a: "BancoIma02"
+                   descrição: "É uma fotografia tomada na manutenção 2"
+                   código.abnt: "[ 5I.80.90.10.16 ]"
 
-     - Individual:
-       id: Voo1
-       type: Voo.Preventivo
-       Facts:
-             é.realizado.com: "DJI001"
-             é.plano.de.voo: "Plano_A"
-             é.pertencente.a: "BancoIma01"
-             é.data: "Data01"
-             descrição: "É um voo de drone autônomo realizado sobre o CT da UFRJ"
-             arquivo.kml: "VG_CT_Principal_2024_CT_Eixos_E1_E1_2024_08_08_08_14.kml"
+    Individuo:
+          nome: "Foto.02.02"
+          classe: "Imagem.WayPoint"
+          Fatos:
+                   é.pertencente.a: "BancoIma02"
+                   descrição: "É uma fotografia tomada na manutenção 2"
+                   código.abnt: "[ 5I.80.90.10.16 ]"
 
-     - Individual:
-       id: Voo2
-       type: Voo.Preventivo
-       Facts:
-             é.realizado.com: "DJI001"
-             é.plano.de.voo: "Plano_B"
-             é.pertencente.a: "BancoIma02"
-             é.data: "Data02"
-             descrição: "É um voo de drone autônomo realizado sobre o CT da UFRJ"
-             arquivo.kml: "VG_CT_Principal_2024_CT_Telhado_A_A_2024_08_08_08_18.kml"
+    Individuo:
+          nome: "Foto.02.03"
+          classe: "Imagem.WayPoint"
+          Fatos:
+                   é.pertencente.a: "BancoIma02"
+                   descrição: "É uma fotografia tomada na manutenção 2"
+                   código.abnt: "[ 5I.80.90.10.16 ]"
+
+    Individuo:
+          nome: "Foto.02.04"
+          classe: "Imagem.WayPoint"
+          Fatos:
+                   é.pertencente.a: "BancoIma02"
+                   descrição: "É uma fotografia tomada na manutenção 2"
+                   código.abnt: "[ 5I.80.90.10.16 ]"
+
+    Individuo:
+          nome: "Foto.02.05"
+          classe: "Imagem.WayPoint"
+          Fatos:
+                   é.pertencente.a: "BancoIma02"
+                   descrição: "É uma fotografia tomada na manutenção 2"
+                   código.abnt: "[ 5I.80.90.10.16 ]"
+
+    Individuo:
+          nome: "Foto.02.06"
+          classe: "Imagem.WayPoint"
+          Fatos:
+                   é.pertencente.a: "BancoIma02"
+                   descrição: "É uma fotografia tomada na manutenção 2"
+                   código.abnt: "[ 5I.80.90.10.16 ]"
+
+    Individuo:
+          nome: "Foto.02.07"
+          classe: "Imagem.WayPoint"
+          Fatos:
+                   é.pertencente.a: "BancoIma02"
+                   descrição: "É uma fotografia tomada na manutenção 2"
+                   código.abnt: "[ 5I.80.90.10.16 ]"
+
+    Individuo:
+          nome: "Foto.02.08"
+          classe: "Imagem.WayPoint"
+          Fatos:
+                   é.pertencente.a: "BancoIma02"
+                   descrição: "É uma fotografia tomada na manutenção 2"
+                   código.abnt: "[ 5I.80.90.10.16 ]"
+
+    Individuo:
+          nome: "Plano_A"
+          classe: "Voo.Plano"
+          Fatos:
+                   é.drone: "DJI001"
+                   descrição: "É um plano de voo de drone autônomo sobre o CT da UFRJ"
+                   código.abnt: "[ 5I.80.90.26.12 ]"
+
+    Individuo:
+          nome: "Plano_B"
+          classe: "Voo.Plano"
+          Fatos:
+                   é.drone: "DJI001"
+                   descrição: "É um plano de voo de drone autônomo sobre o CT da UFRJ"
+                   código.abnt: "[ 5I.80.90.26.12 ]"
+
+    Individuo:
+          nome: "Data01"
+          classe: "Data"
+          Fatos:
+                   é.pertencente.a: "Manutenção_01"
+                   descrição: "É data de um voo de vistoria"
+                   data: "09/08/2024"
+                   código.abnt: "[ 0P.30.10.27 ]"
+
+    Individuo:
+          nome: "Data02"
+          classe: "Data"
+          Fatos:
+                   é.pertencente.a: "Manutenção_02"
+                   descrição: "É data de um voo de vistoria"
+                   data: "30/03/2026"
+                   código.abnt: "[ 0P.30.10.27 ]"
+
+    Individuo:
+          nome: "Voo1"
+          classe: "Voo.Preventivo"
+          Fatos:
+                   é.realizado.com: "DJI001"
+                   é.plano.de.voo: "Plano_A"
+                   é.pertencente.a: "BancoIma01"
+                   é.data: "Data01"
+                   descrição: "É um voo de drone autônomo realizado sobre o CT da UFRJ"
+                   arquivo.kml: "VG_CT_Principal_2024_CT_Eixos_E1_E1_2024_08_08_08_14.kml"
+
+    Individuo:
+          nome: "Voo2"
+          classe: "Voo.Preventivo"
+          Fatos:
+                   é.realizado.com: "DJI001"
+                   é.plano.de.voo: "Plano_B"
+                   é.pertencente.a: "BancoIma02"
+                   é.data: "Data02"
+                   descrição: "É um voo de drone autônomo realizado sobre o CT da UFRJ"
+                   arquivo.kml: "VG_CT_Principal_2024_CT_Telhado_A_A_2024_08_08_08_18.kml"
 
