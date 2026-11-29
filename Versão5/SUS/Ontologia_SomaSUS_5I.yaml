@@ -1,426 +1,495 @@
 
 Ontologia:
-     - Informação:
-       Autor: "Prof. José Luis Menegotto DEG/POLI/UFRJ"
-       Organização: "Escola Politécnica da UFRJ"
-       DataHora: "28/11/2026 11:48:11"
-       Explicação: "Formalizar Caderno SomaSUS elaborado pelo Sistema Único de Saúde do Brasil."
-       Explicación: "Formalizar el Cuaderno SomaSUS elaborado por el Sistema Único de Salud de Brasil."
-       Explanation: "Formalize the SomaSUS Notebook prepared by the Unified Health System of Brazil."
+  Informação:
+          Autor: "Prof. José Luis Menegotto DEG/POLI/UFRJ"
+          Organização: "Escola Politécnica da UFRJ"
+          DataHora: "29/11/2026 11:35:47"
+          Explicação: "Formalizar Caderno SomaSUS elaborado pelo Sistema Único de Saúde do Brasil."
+          Explicación: "Formalizar el Cuaderno SomaSUS elaborado por el Sistema Único de Salud de Brasil."
+          Explanation: "Formalize the SomaSUS Notebook prepared by the Unified Health System of Brazil."
 
-Classes:
-     - Class:
-       id: Erro
-       subclasse.de: Erro.de.Preenchimento
-       subclasse.de: Erros.de.Preenchimento
-       subclasse.de: Errados
-       subclasse.de: Conceitos
-       definição: "Classe para acumular os erros."
-       definición: "Clase para acumular los errores"
-       definition: "Class to accumulate errors"
+  Classes:
+    Classe: "Erro"
+          Hierarquia:
+             Niv1: "Conceitos"
+             Niv2: "Errados"
+             Niv3: "Erros.de.Preenchimento"
+             Niv4: "Erro.de.Preenchimento"
+          Definição:
+             pt: "Classe para acumular os erros."
+             es: "Clase para acumular los errores"
+             en: "Class to accumulate errors"
 
-     - Class:
-       id: SUS.Volume
-       subclasse.de: SUS.Informação
-       subclasse.de: SUS.Caderno
-       subclasse.de: SomaSUS
-       subclasse.de: Conceitos
-       definição: "Volumes do Caderno SomaSUS. Sistema Único de Saúde do Brasil."
-       definición: "Volúmenes del Cuaderno SomaSUS. Sistema Único de Salud de Brasil."
-       definition: "Volumes of the SomaSUS Notebook. Unified Health System of Brazil."
-       classe.ifc: "[ IfcAnnotation ]"
-       categoria.revit: "[ OST_Sheets : OST_TitleBlocks : OST_Revisions : OST_RevisionNumberingSequences ]"
-       código.abnt: "[ 5I.10.54.12.16 ]"
+    Classe: "SUS.Volume"
+          Hierarquia:
+             Niv1: "Conceitos"
+             Niv2: "SomaSUS"
+             Niv3: "SUS.Caderno"
+             Niv4: "SUS.Informação"
+          Definição:
+             pt: "Volumes do Caderno SomaSUS. Sistema Único de Saúde do Brasil."
+             es: "Volúmenes del Cuaderno SomaSUS. Sistema Único de Salud de Brasil."
+             en: "Volumes of the SomaSUS Notebook. Unified Health System of Brazil."
+          Elementos:
+             categoria.revit: "[ OST_Sheets : OST_TitleBlocks : OST_Revisions : OST_RevisionNumberingSequences ]"
+             classe.ifc: "[ IfcAnnotation ]"
+          Códigos:
+             código.abnt: "[ 5I.10.54.12.16 ]"
 
-     - Class:
-       id: SUS.Area
-       subclasse.de: SUS.Ambientes
-       subclasse.de: SUS.Ocupação
-       subclasse.de: SomaSUS
-       subclasse.de: Conceitos
-       definição: "Se refere a um ambiente não totalmente enclausurado."
-       definición: "Se refiere a un entorno que no está totalmente enclaustrado."
-       definition: "It refers to an environment that is not totally cloistered."
-       classe.ifc: "[ IfcZone : IfcSpace ]"
-       categoria.revit: "[ OST_Areas : OST_Rooms : OST_MEPSpaces : OST_MEPZone ]"
-       código.abnt: "[ 4A.43.04 ]"
+    Classe: "SUS.Area"
+          Hierarquia:
+             Niv1: "Conceitos"
+             Niv2: "SomaSUS"
+             Niv3: "SUS.Ocupação"
+             Niv4: "SUS.Ambientes"
+          Definição:
+             pt: "Se refere a um ambiente não totalmente enclausurado."
+             es: "Se refiere a un entorno que no está totalmente enclaustrado."
+             en: "It refers to an environment that is not totally cloistered."
+          Elementos:
+             categoria.revit: "[ OST_Areas : OST_Rooms : OST_MEPSpaces : OST_MEPZone ]"
+             classe.ifc: "[ IfcZone : IfcSpace ]"
+          Códigos:
+             código.abnt: "[ 4A.43.04 ]"
 
-     - Class:
-       id: SUS.Box
-       subclasse.de: SUS.Ambientes
-       subclasse.de: SUS.Ocupação
-       subclasse.de: SomaSUS
-       subclasse.de: Conceitos
-       definição: "Se refere a um ambiente fechado e pequeno, normalmente para atender pacientes."
-       definición: "Se refiere a un entorno cerrado y pequeño, generalmente para atender a los pacientes."
-       definition: "It refers to a closed and small environment, usually to serve patients."
-       classe.ifc: "[ IfcZone : IfcSpace ]"
-       categoria.revit: "[ OST_Areas : OST_Rooms : OST_MEPSpaces : OST_MEPZone ]"
-       código.abnt: "[ 4A.43.04 ]"
+    Classe: "SUS.Box"
+          Hierarquia:
+             Niv1: "Conceitos"
+             Niv2: "SomaSUS"
+             Niv3: "SUS.Ocupação"
+             Niv4: "SUS.Ambientes"
+          Definição:
+             pt: "Se refere a um ambiente fechado e pequeno, normalmente para atender pacientes."
+             es: "Se refiere a un entorno cerrado y pequeño, generalmente para atender a los pacientes."
+             en: "It refers to a closed and small environment, usually to serve patients."
+          Elementos:
+             categoria.revit: "[ OST_Areas : OST_Rooms : OST_MEPSpaces : OST_MEPZone ]"
+             classe.ifc: "[ IfcZone : IfcSpace ]"
+          Códigos:
+             código.abnt: "[ 4A.43.04 ]"
 
-     - Class:
-       id: SUS.Consultório
-       subclasse.de: SUS.Ambientes
-       subclasse.de: SUS.Ocupação
-       subclasse.de: SomaSUS
-       subclasse.de: Conceitos
-       definição: "Se refere a um ambiente de tipo consultório médico."
-       definición: "Se refiere a un entorno tipo consultorio médico."
-       definition: "It refers to a doctor's office-type environment."
-       classe.ifc: "[ IfcZone : IfcSpace ]"
-       categoria.revit: "[ OST_Areas : OST_Rooms : OST_MEPSpaces : OST_MEPZone ]"
-       código.abnt: "[ 4A.43.04 ]"
+    Classe: "SUS.Consultório"
+          Hierarquia:
+             Niv1: "Conceitos"
+             Niv2: "SomaSUS"
+             Niv3: "SUS.Ocupação"
+             Niv4: "SUS.Ambientes"
+          Definição:
+             pt: "Se refere a um ambiente de tipo consultório médico."
+             es: "Se refiere a un entorno tipo consultorio médico."
+             en: "It refers to a doctor's office-type environment."
+          Elementos:
+             categoria.revit: "[ OST_Areas : OST_Rooms : OST_MEPSpaces : OST_MEPZone ]"
+             classe.ifc: "[ IfcZone : IfcSpace ]"
+          Códigos:
+             código.abnt: "[ 4A.43.04 ]"
 
-     - Class:
-       id: SUS.Enfermaria
-       subclasse.de: SUS.Ambientes
-       subclasse.de: SUS.Ocupação
-       subclasse.de: SomaSUS
-       subclasse.de: Conceitos
-       definição: "Se refere a um ambiente equipado para cumprir funcões de enfermaria."
-       definición: "Se refiere a un entorno equipado para cumplir funciones de enfermería."
-       definition: "It refers to an environment equipped to fulfill ward functions."
-       classe.ifc: "[ IfcZone : IfcSpace ]"
-       categoria.revit: "[ OST_Areas : OST_Rooms : OST_MEPSpaces : OST_MEPZone ]"
-       código.abnt: "[ 4A.43.04 ]"
+    Classe: "SUS.Enfermaria"
+          Hierarquia:
+             Niv1: "Conceitos"
+             Niv2: "SomaSUS"
+             Niv3: "SUS.Ocupação"
+             Niv4: "SUS.Ambientes"
+          Definição:
+             pt: "Se refere a um ambiente equipado para cumprir funcões de enfermaria."
+             es: "Se refiere a un entorno equipado para cumplir funciones de enfermería."
+             en: "It refers to an environment equipped to fulfill ward functions."
+          Elementos:
+             categoria.revit: "[ OST_Areas : OST_Rooms : OST_MEPSpaces : OST_MEPZone ]"
+             classe.ifc: "[ IfcZone : IfcSpace ]"
+          Códigos:
+             código.abnt: "[ 4A.43.04 ]"
 
-     - Class:
-       id: SUS.Laboratório
-       subclasse.de: SUS.Ambientes
-       subclasse.de: SUS.Ocupação
-       subclasse.de: SomaSUS
-       subclasse.de: Conceitos
-       definição: "Se refere a um ambiente equipado para cumprir funcões laboratoriais."
-       definición: "Se refiere a un entorno equipado para realizar funciones de laboratorio."
-       definition: "It refers to an environment equipped to perform laboratory functions."
-       classe.ifc: "[ IfcZone : IfcSpace ]"
-       categoria.revit: "[ OST_Areas : OST_Rooms : OST_MEPSpaces : OST_MEPZone ]"
-       código.abnt: "[ 4A.43.04 ]"
+    Classe: "SUS.Laboratório"
+          Hierarquia:
+             Niv1: "Conceitos"
+             Niv2: "SomaSUS"
+             Niv3: "SUS.Ocupação"
+             Niv4: "SUS.Ambientes"
+          Definição:
+             pt: "Se refere a um ambiente equipado para cumprir funcões laboratoriais."
+             es: "Se refiere a un entorno equipado para realizar funciones de laboratorio."
+             en: "It refers to an environment equipped to perform laboratory functions."
+          Elementos:
+             categoria.revit: "[ OST_Areas : OST_Rooms : OST_MEPSpaces : OST_MEPZone ]"
+             classe.ifc: "[ IfcZone : IfcSpace ]"
+          Códigos:
+             código.abnt: "[ 4A.43.04 ]"
 
-     - Class:
-       id: SUS.Piscina
-       subclasse.de: SUS.Ambientes
-       subclasse.de: SUS.Ocupação
-       subclasse.de: SomaSUS
-       subclasse.de: Conceitos
-       definição: "Se refere a um ambiente fechado ou aberto para piscinas de tratamento médico."
-       definición: "Se refiere a un entorno cerrado o abierto para piscinas de tratamiento médico."
-       definition: "It refers to a closed or open environment for medical treatment pools."
-       classe.ifc: "[ IfcZone : IfcSpace ]"
-       categoria.revit: "[ OST_Areas : OST_Rooms : OST_MEPSpaces : OST_MEPZone ]"
-       código.abnt: "[ 4A.43.04 ]"
+    Classe: "SUS.Piscina"
+          Hierarquia:
+             Niv1: "Conceitos"
+             Niv2: "SomaSUS"
+             Niv3: "SUS.Ocupação"
+             Niv4: "SUS.Ambientes"
+          Definição:
+             pt: "Se refere a um ambiente fechado ou aberto para piscinas de tratamento médico."
+             es: "Se refiere a un entorno cerrado o abierto para piscinas de tratamiento médico."
+             en: "It refers to a closed or open environment for medical treatment pools."
+          Elementos:
+             categoria.revit: "[ OST_Areas : OST_Rooms : OST_MEPSpaces : OST_MEPZone ]"
+             classe.ifc: "[ IfcZone : IfcSpace ]"
+          Códigos:
+             código.abnt: "[ 4A.43.04 ]"
 
-     - Class:
-       id: SUS.Posto
-       subclasse.de: SUS.Ambientes
-       subclasse.de: SUS.Ocupação
-       subclasse.de: SomaSUS
-       subclasse.de: Conceitos
-       definição: "Se refere a um posto de enfermagem associado a uma enfermaria."
-       definición: "Se refiere a un puesto de enfermería asociado a una enfermería."
-       definition: "It refers to a nursing station associated with an infirmary."
-       classe.ifc: "[ IfcZone : IfcSpace ]"
-       categoria.revit: "[ OST_Areas : OST_Rooms : OST_MEPSpaces : OST_MEPZone ]"
-       código.abnt: "[ 4A.43.04 ]"
+    Classe: "SUS.Posto"
+          Hierarquia:
+             Niv1: "Conceitos"
+             Niv2: "SomaSUS"
+             Niv3: "SUS.Ocupação"
+             Niv4: "SUS.Ambientes"
+          Definição:
+             pt: "Se refere a um posto de enfermagem associado a uma enfermaria."
+             es: "Se refiere a un puesto de enfermería asociado a una enfermería."
+             en: "It refers to a nursing station associated with an infirmary."
+          Elementos:
+             categoria.revit: "[ OST_Areas : OST_Rooms : OST_MEPSpaces : OST_MEPZone ]"
+             classe.ifc: "[ IfcZone : IfcSpace ]"
+          Códigos:
+             código.abnt: "[ 4A.43.04 ]"
 
-     - Class:
-       id: SUS.Quarto
-       subclasse.de: SUS.Ambientes
-       subclasse.de: SUS.Ocupação
-       subclasse.de: SomaSUS
-       subclasse.de: Conceitos
-       definição: "Se refere a um quarto de internação."
-       definición: "Se refiere a una sala de hospitalización."
-       definition: "It refers to a hospitalization room."
-       classe.ifc: "[ IfcZone : IfcSpace ]"
-       categoria.revit: "[ OST_Areas : OST_Rooms : OST_MEPSpaces : OST_MEPZone ]"
-       código.abnt: "[ 4A.43.04 ]"
+    Classe: "SUS.Quarto"
+          Hierarquia:
+             Niv1: "Conceitos"
+             Niv2: "SomaSUS"
+             Niv3: "SUS.Ocupação"
+             Niv4: "SUS.Ambientes"
+          Definição:
+             pt: "Se refere a um quarto de internação."
+             es: "Se refiere a una sala de hospitalización."
+             en: "It refers to a hospitalization room."
+          Elementos:
+             categoria.revit: "[ OST_Areas : OST_Rooms : OST_MEPSpaces : OST_MEPZone ]"
+             classe.ifc: "[ IfcZone : IfcSpace ]"
+          Códigos:
+             código.abnt: "[ 4A.43.04 ]"
 
-     - Class:
-       id: SUS.Sala
-       subclasse.de: SUS.Ambientes
-       subclasse.de: SUS.Ocupação
-       subclasse.de: SomaSUS
-       subclasse.de: Conceitos
-       definição: "Se refere a uma sala para funcionar como atendimento administrativo ou técnico."
-       definición: "Se refiere a una sala para funcionar como servicio administrativo o técnico."
-       definition: "It refers to a room to function as administrative or technical service."
-       classe.ifc: "[ IfcZone : IfcSpace ]"
-       categoria.revit: "[ OST_Areas : OST_Rooms : OST_MEPSpaces : OST_MEPZone ]"
-       código.abnt: "[ 4A.43.04 ]"
+    Classe: "SUS.Sala"
+          Hierarquia:
+             Niv1: "Conceitos"
+             Niv2: "SomaSUS"
+             Niv3: "SUS.Ocupação"
+             Niv4: "SUS.Ambientes"
+          Definição:
+             pt: "Se refere a uma sala para funcionar como atendimento administrativo ou técnico."
+             es: "Se refiere a una sala para funcionar como servicio administrativo o técnico."
+             en: "It refers to a room to function as administrative or technical service."
+          Elementos:
+             categoria.revit: "[ OST_Areas : OST_Rooms : OST_MEPSpaces : OST_MEPZone ]"
+             classe.ifc: "[ IfcZone : IfcSpace ]"
+          Códigos:
+             código.abnt: "[ 4A.43.04 ]"
 
-     - Class:
-       id: SUS.Zoneamento
-       subclasse.de: SUS.Funcional
-       subclasse.de: SUS.Ocupação
-       subclasse.de: SomaSUS
-       subclasse.de: Conceitos
-       definição: "Se refere a um zoneamento definido."
-       definición: "Se refiere a una zonificación definida."
-       definition: "It refers to a defined zoning."
-       classe.ifc: "[ IfcZone : IfcSpace ]"
-       categoria.revit: "[ OST_Areas : OST_Rooms : OST_MEPSpaces : OST_MEPZone ]"
-       código.abnt: "[ 4A.43.04 ]"
+    Classe: "SUS.Zoneamento"
+          Hierarquia:
+             Niv1: "Conceitos"
+             Niv2: "SomaSUS"
+             Niv3: "SUS.Ocupação"
+             Niv4: "SUS.Funcional"
+          Definição:
+             pt: "Se refere a um zoneamento definido."
+             es: "Se refiere a una zonificación definida."
+             en: "It refers to a defined zoning."
+          Elementos:
+             categoria.revit: "[ OST_Areas : OST_Rooms : OST_MEPSpaces : OST_MEPZone ]"
+             classe.ifc: "[ IfcZone : IfcSpace ]"
+          Códigos:
+             código.abnt: "[ 4A.43.04 ]"
 
-     - Class:
-       id: SUS.Unidade.Funcional
-       subclasse.de: SUS.Funcional
-       subclasse.de: SUS.Ocupação
-       subclasse.de: SomaSUS
-       subclasse.de: Conceitos
-       definição: "São as Unidades funcionais do Sistema Único de Saúde do Brasil. "
-       definición: "Son las Unidades funcionales del Sistema Único de Salud Brasileño."
-       definition: "They are the functional units of the Unified Health System of Brazil."
-       classe.ifc: "[ IfcZone : IfcSpace ]"
-       categoria.revit: "[ OST_Areas : OST_Rooms : OST_MEPSpaces : OST_MEPZone ]"
-       código.abnt: "[ 4U.74 ]"
+    Classe: "SUS.Unidade.Funcional"
+          Hierarquia:
+             Niv1: "Conceitos"
+             Niv2: "SomaSUS"
+             Niv3: "SUS.Ocupação"
+             Niv4: "SUS.Funcional"
+          Definição:
+             pt: "São as Unidades funcionais do Sistema Único de Saúde do Brasil. "
+             es: "Son las Unidades funcionales del Sistema Único de Salud Brasileño."
+             en: "They are the functional units of the Unified Health System of Brazil."
+          Elementos:
+             categoria.revit: "[ OST_Areas : OST_Rooms : OST_MEPSpaces : OST_MEPZone ]"
+             classe.ifc: "[ IfcZone : IfcSpace ]"
+          Códigos:
+             código.abnt: "[ 4U.74 ]"
 
-     - Class:
-       id: SUS.Setor
-       subclasse.de: SUS.Funcional
-       subclasse.de: SUS.Ocupação
-       subclasse.de: SomaSUS
-       subclasse.de: Conceitos
-       definição: "São os Setores do Sistema Único de Saúde do Brasil."
-       definición: "Son los Sectores del Sistema Único de Salud de Brasil."
-       definition: "They are the Sectors of the Unified Health System of Brazil."
-       classe.ifc: "[ IfcZone : IfcSpace ]"
-       categoria.revit: "[ OST_Areas : OST_Rooms : OST_MEPSpaces : OST_MEPZone ]"
-       código.abnt: "[ 4U.74 ]"
+    Classe: "SUS.Setor"
+          Hierarquia:
+             Niv1: "Conceitos"
+             Niv2: "SomaSUS"
+             Niv3: "SUS.Ocupação"
+             Niv4: "SUS.Funcional"
+          Definição:
+             pt: "São os Setores do Sistema Único de Saúde do Brasil."
+             es: "Son los Sectores del Sistema Único de Salud de Brasil."
+             en: "They are the Sectors of the Unified Health System of Brazil."
+          Elementos:
+             categoria.revit: "[ OST_Areas : OST_Rooms : OST_MEPSpaces : OST_MEPZone ]"
+             classe.ifc: "[ IfcZone : IfcSpace ]"
+          Códigos:
+             código.abnt: "[ 4U.74 ]"
 
-     - Class:
-       id: SUS.Robot
-       subclasse.de: SUS.Equipamentos
-       subclasse.de: SUS.Assistência.Médica
-       subclasse.de: SomaSUS
-       subclasse.de: Conceitos
-       definição: "Equipamentos médicos robóticos usados nos hospitais do Sistema Único de Saúde do Brasil."
-       definición: "Equipo médico robótico utilizado en hospitales del Sistema Único de Salud de Brasil."
-       definition: "Robotic medical equipment used in hospitals of the Unified Health System of Brazil."
-       classe.ifc: "[ IfcMedicalDevice ]"
-       categoria.revit: "[ OST_MedicalEquipment : OST_NurseCallDevices ]"
-       código.abnt: "[ 2C.74 ]"
+    Classe: "SUS.Robot"
+          Hierarquia:
+             Niv1: "Conceitos"
+             Niv2: "SomaSUS"
+             Niv3: "SUS.Assistência.Médica"
+             Niv4: "SUS.Equipamentos"
+          Definição:
+             pt: "Equipamentos médicos robóticos usados nos hospitais do Sistema Único de Saúde do Brasil."
+             es: "Equipo médico robótico utilizado en hospitales del Sistema Único de Salud de Brasil."
+             en: "Robotic medical equipment used in hospitals of the Unified Health System of Brazil."
+          Elementos:
+             categoria.revit: "[ OST_MedicalEquipment : OST_NurseCallDevices ]"
+             classe.ifc: "[ IfcMedicalDevice ]"
+          Códigos:
+             código.abnt: "[ 2C.74 ]"
 
-     - Class:
-       id: SUS.Equipamento
-       subclasse.de: SUS.Equipamentos
-       subclasse.de: SUS.Assistência.Médica
-       subclasse.de: SomaSUS
-       subclasse.de: Conceitos
-       definição: "Equipamentos médicos convencionais usados nos hospitais do Sistema Único de Saúde do Brasil."
-       definición: "Equipo médico convencional utilizado en hospitales del Sistema Único de Salud de Brasil."
-       definition: "Conventional medical equipment used in hospitals of the Brazilian Unified Health System."
-       classe.ifc: "[ IfcMedicalDevice ]"
-       categoria.revit: "[ OST_MedicalEquipment : OST_NurseCallDevices ]"
-       código.abnt: "[ 2C.74 ]"
+    Classe: "SUS.Equipamento"
+          Hierarquia:
+             Niv1: "Conceitos"
+             Niv2: "SomaSUS"
+             Niv3: "SUS.Assistência.Médica"
+             Niv4: "SUS.Equipamentos"
+          Definição:
+             pt: "Equipamentos médicos convencionais usados nos hospitais do Sistema Único de Saúde do Brasil."
+             es: "Equipo médico convencional utilizado en hospitales del Sistema Único de Salud de Brasil."
+             en: "Conventional medical equipment used in hospitals of the Brazilian Unified Health System."
+          Elementos:
+             categoria.revit: "[ OST_MedicalEquipment : OST_NurseCallDevices ]"
+             classe.ifc: "[ IfcMedicalDevice ]"
+          Códigos:
+             código.abnt: "[ 2C.74 ]"
 
-     - Class:
-       id: SUS.Dispositivo
-       subclasse.de: SUS.Equipamentos
-       subclasse.de: SUS.Assistência.Médica
-       subclasse.de: SomaSUS
-       subclasse.de: Conceitos
-       definição: "Dispositivos médicos usados nos hospitais do Sistema Único de Saúde do Brasil."
-       definición: "Dispositivo médico utilizados en hospitales del Sistema Único de Salud de Brasil."
-       definition: "Medical devices used in hospitals of the Brazilian Unified Health System."
-       classe.ifc: "[ IfcMedicalDevice ]"
-       categoria.revit: "[ OST_MedicalEquipment : OST_NurseCallDevices ]"
-       código.abnt: "[ 2C.74 ]"
+    Classe: "SUS.Dispositivo"
+          Hierarquia:
+             Niv1: "Conceitos"
+             Niv2: "SomaSUS"
+             Niv3: "SUS.Assistência.Médica"
+             Niv4: "SUS.Equipamentos"
+          Definição:
+             pt: "Dispositivos médicos usados nos hospitais do Sistema Único de Saúde do Brasil."
+             es: "Dispositivo médico utilizados en hospitales del Sistema Único de Salud de Brasil."
+             en: "Medical devices used in hospitals of the Brazilian Unified Health System."
+          Elementos:
+             categoria.revit: "[ OST_MedicalEquipment : OST_NurseCallDevices ]"
+             classe.ifc: "[ IfcMedicalDevice ]"
+          Códigos:
+             código.abnt: "[ 2C.74 ]"
 
-     - Class:
-       id: SUS.Instrumento
-       subclasse.de: SUS.Equipamentos
-       subclasse.de: SUS.Assistência.Médica
-       subclasse.de: SomaSUS
-       subclasse.de: Conceitos
-       definição: "Instrumento médico usados nos hospitais do Sistema Único de Saúde do Brasil."
-       definición: "Instrumento médico utilizados en hospitales del Sistema Único de Salud de Brasil."
-       definition: "Medical instrument used in hospitals of the Unified Health System of Brazil."
-       classe.ifc: "[ IfcMedicalDevice ]"
-       categoria.revit: "[ OST_MedicalEquipment : OST_NurseCallDevices ]"
-       código.abnt: "[ 2C.74 ]"
+    Classe: "SUS.Instrumento"
+          Hierarquia:
+             Niv1: "Conceitos"
+             Niv2: "SomaSUS"
+             Niv3: "SUS.Assistência.Médica"
+             Niv4: "SUS.Equipamentos"
+          Definição:
+             pt: "Instrumento médico usados nos hospitais do Sistema Único de Saúde do Brasil."
+             es: "Instrumento médico utilizados en hospitales del Sistema Único de Salud de Brasil."
+             en: "Medical instrument used in hospitals of the Unified Health System of Brazil."
+          Elementos:
+             categoria.revit: "[ OST_MedicalEquipment : OST_NurseCallDevices ]"
+             classe.ifc: "[ IfcMedicalDevice ]"
+          Códigos:
+             código.abnt: "[ 2C.74 ]"
 
-     - Class:
-       id: SUS.Mobília.de.Saúde
-       subclasse.de: SUS.Equipamentos
-       subclasse.de: SUS.Assistência.Médica
-       subclasse.de: SomaSUS
-       subclasse.de: Conceitos
-       definição: "Mobiliários médicos usados nos hospitais do Sistema Único de Saúde do Brasil."
-       definición: "Mobiliario médico utilizado en hospitales del Sistema Único de Salud de Brasil."
-       definition: "Medical furniture used in hospitals of the Unified Health System of Brazil."
-       classe.ifc: "[ IfcFurniture ]"
-       categoria.revit: "[ OST_Furniture ]"
-       código.abnt: "[ 2C.74 ]"
+    Classe: "SUS.Mobília.de.Saúde"
+          Hierarquia:
+             Niv1: "Conceitos"
+             Niv2: "SomaSUS"
+             Niv3: "SUS.Assistência.Médica"
+             Niv4: "SUS.Equipamentos"
+          Definição:
+             pt: "Mobiliários médicos usados nos hospitais do Sistema Único de Saúde do Brasil."
+             es: "Mobiliario médico utilizado en hospitales del Sistema Único de Salud de Brasil."
+             en: "Medical furniture used in hospitals of the Unified Health System of Brazil."
+          Elementos:
+             categoria.revit: "[ OST_Furniture ]"
+             classe.ifc: "[ IfcFurniture ]"
+          Códigos:
+             código.abnt: "[ 2C.74 ]"
 
-     - Class:
-       id: SUS.Mobília
-       subclasse.de: SUS.Hotelaria
-       subclasse.de: SUS.Assistência.Médica
-       subclasse.de: SomaSUS
-       subclasse.de: Conceitos
-       definição: "Mobiliários médicos usados nos hospitais do Sistema Único de Saúde do Brasil."
-       definición: "Mobiliario médico utilizado en hospitales del Sistema Único de Salud de Brasil."
-       definition: "Medical furniture used in hospitals of the Unified Health System of Brazil."
-       classe.ifc: "[ IfcFurniture ]"
-       categoria.revit: "[ OST_Furniture ]"
-       código.abnt: "[ 2C.74 ]"
+    Classe: "SUS.Mobília"
+          Hierarquia:
+             Niv1: "Conceitos"
+             Niv2: "SomaSUS"
+             Niv3: "SUS.Assistência.Médica"
+             Niv4: "SUS.Hotelaria"
+          Definição:
+             pt: "Mobiliários médicos usados nos hospitais do Sistema Único de Saúde do Brasil."
+             es: "Mobiliario médico utilizado en hospitales del Sistema Único de Salud de Brasil."
+             en: "Medical furniture used in hospitals of the Unified Health System of Brazil."
+          Elementos:
+             categoria.revit: "[ OST_Furniture ]"
+             classe.ifc: "[ IfcFurniture ]"
+          Códigos:
+             código.abnt: "[ 2C.74 ]"
 
-     - Class:
-       id: SUS.Roupa
-       subclasse.de: SUS.Hotelaria
-       subclasse.de: SUS.Assistência.Médica
-       subclasse.de: SomaSUS
-       subclasse.de: Conceitos
-       definição: "Ropa de cama usada em hospitais do Sistema Único de Saúde do Brasil."
-       definición: "Ropa de cama usada en hospitales del Sistema Único de Salud de Brasil."
-       definition: "Bed robe used in hospitals of the Unified Health System of Brazil."
-       classe.ifc: "[ IfcFurniture ]"
-       categoria.revit: "[ OST_Furniture ]"
-       código.abnt: "[ 2C.74 ]"
+    Classe: "SUS.Roupa"
+          Hierarquia:
+             Niv1: "Conceitos"
+             Niv2: "SomaSUS"
+             Niv3: "SUS.Assistência.Médica"
+             Niv4: "SUS.Hotelaria"
+          Definição:
+             pt: "Ropa de cama usada em hospitais do Sistema Único de Saúde do Brasil."
+             es: "Ropa de cama usada en hospitales del Sistema Único de Salud de Brasil."
+             en: "Bed robe used in hospitals of the Unified Health System of Brazil."
+          Elementos:
+             categoria.revit: "[ OST_Furniture ]"
+             classe.ifc: "[ IfcFurniture ]"
+          Códigos:
+             código.abnt: "[ 2C.74 ]"
 
-     - Class:
-       id: SUS.Alimentação
-       subclasse.de: SUS.Hotelaria
-       subclasse.de: SUS.Assistência.Médica
-       subclasse.de: SomaSUS
-       subclasse.de: Conceitos
-       definição: "Elementos para alimentação usados em hospitais do Sistema Único de Saúde do Brasil."
-       definición: "Elementos para alimentación usados en hospitales del Sistema Único de Salud de Brasil."
-       definition: "Elements for feeding used in hospitals of the Unified Health System of Brazil."
-       classe.ifc: "[ IfcFurniture ]"
-       categoria.revit: "[ OST_Furniture ]"
-       código.abnt: "[ 2C.74 ]"
+    Classe: "SUS.Alimentação"
+          Hierarquia:
+             Niv1: "Conceitos"
+             Niv2: "SomaSUS"
+             Niv3: "SUS.Assistência.Médica"
+             Niv4: "SUS.Hotelaria"
+          Definição:
+             pt: "Elementos para alimentação usados em hospitais do Sistema Único de Saúde do Brasil."
+             es: "Elementos para alimentación usados en hospitales del Sistema Único de Salud de Brasil."
+             en: "Elements for feeding used in hospitals of the Unified Health System of Brazil."
+          Elementos:
+             categoria.revit: "[ OST_Furniture ]"
+             classe.ifc: "[ IfcFurniture ]"
+          Códigos:
+             código.abnt: "[ 2C.74 ]"
 
-     - Class:
-       id: Função.Auxiliar
-       subclasse.de: API.Método
-       subclasse.de: API.Macros
-       subclasse.de: API.Plataforma
-       subclasse.de: API
-       definição: "Define uma Função Auxiliar (helper) numa aplicação"
-       definición: "Defina un rol de ayudante en una aplicación"
-       definition: "Define a Helper Role in an application"
+    Classe: "Função.Auxiliar"
+          Hierarquia:
+             Niv1: "API"
+             Niv2: "API.Plataforma"
+             Niv3: "API.Macros"
+             Niv4: "API.Método"
+          Definição:
+             pt: "Define uma Função Auxiliar (helper) numa aplicação"
+             es: "Defina un rol de ayudante en una aplicación"
+             en: "Define a Helper Role in an application"
 
-     - Class:
-       id: Função.Global
-       subclasse.de: API.Método
-       subclasse.de: API.Macros
-       subclasse.de: API.Plataforma
-       subclasse.de: API
-       definição: "Define uma Função Global numa aplicação"
-       definición: "Defina un rol global en una aplicación"
-       definition: "Define a Global Role in an application"
+    Classe: "Função.Global"
+          Hierarquia:
+             Niv1: "API"
+             Niv2: "API.Plataforma"
+             Niv3: "API.Macros"
+             Niv4: "API.Método"
+          Definição:
+             pt: "Define uma Função Global numa aplicação"
+             es: "Defina un rol global en una aplicación"
+             en: "Define a Global Role in an application"
 
-     - Class:
-       id: Função.Local
-       subclasse.de: API.Método
-       subclasse.de: API.Macros
-       subclasse.de: API.Plataforma
-       subclasse.de: API
-       definição: "Define uma Função Local numa aplicação"
-       definición: "Defina un rol local en una aplicación"
-       definition: "Define a Local Role in an application"
+    Classe: "Função.Local"
+          Hierarquia:
+             Niv1: "API"
+             Niv2: "API.Plataforma"
+             Niv3: "API.Macros"
+             Niv4: "API.Método"
+          Definição:
+             pt: "Define uma Função Local numa aplicação"
+             es: "Defina un rol local en una aplicación"
+             en: "Define a Local Role in an application"
 
-     - Class:
-       id: Função.Filtro
-       subclasse.de: API.Método
-       subclasse.de: API.Macros
-       subclasse.de: API.Plataforma
-       subclasse.de: API
-       definição: "Define uma Função para filtrar objetos numa aplicação"
-       definición: "Defina una función para filtrar objetos en una aplicación"
-       definition: "Define a Function to filter objects in an application"
+    Classe: "Função.Filtro"
+          Hierarquia:
+             Niv1: "API"
+             Niv2: "API.Plataforma"
+             Niv3: "API.Macros"
+             Niv4: "API.Método"
+          Definição:
+             pt: "Define uma Função para filtrar objetos numa aplicação"
+             es: "Defina una función para filtrar objetos en una aplicación"
+             en: "Define a Function to filter objects in an application"
 
-     - Class:
-       id: Bloco.de.Código
-       subclasse.de: API.Método.Visual
-       subclasse.de: API.Macros.Visuais
-       subclasse.de: API.Plataforma
-       subclasse.de: API
-       definição: "Define um Código escrito em sistemas de programação visual"
-       definición: "Define un código escrito en sistemas de programación visual"
-       definition: "Defines a Code written in visual programming systems"
+    Classe: "Bloco.de.Código"
+          Hierarquia:
+             Niv1: "API"
+             Niv2: "API.Plataforma"
+             Niv3: "API.Macros.Visuais"
+             Niv4: "API.Método.Visual"
+          Definição:
+             pt: "Define um Código escrito em sistemas de programação visual"
+             es: "Define un código escrito en sistemas de programación visual"
+             en: "Defines a Code written in visual programming systems"
 
-Individuals:
-     - Individual:
-       id: VOL.01
-       type: SUS.Volume
-       Facts:
-             tema: "Caderno do SomaSUS"
-             subtema: "Volumes"
-             descrição: "Volume 1 - Atendimento Ambulatorial e Atendimento Imediato"
-             código.abnt: "[ 5I.10.28 ]"
+  Indivíduos:
+    Individuo:
+          nome: "VOL.01"
+          classe: "SUS.Volume"
+          Fatos:
+                   tema: "Caderno do SomaSUS"
+                   subtema: "Volumes"
+                   descrição: "Volume 1 - Atendimento Ambulatorial e Atendimento Imediato"
+                   código.abnt: "[ 5I.10.28 ]"
 
-     - Individual:
-       id: VOL.02
-       type: SUS.Volume
-       Facts:
-             tema: "Caderno do SomaSUS"
-             subtema: "Volumes"
-             descrição: "Volume 2 - Internação e Apoio ao Diagnóstico e à Terapia (Reabilitação)"
-             código.abnt: "[ 5I.10.28 ]"
+    Individuo:
+          nome: "VOL.02"
+          classe: "SUS.Volume"
+          Fatos:
+                   tema: "Caderno do SomaSUS"
+                   subtema: "Volumes"
+                   descrição: "Volume 2 - Internação e Apoio ao Diagnóstico e à Terapia (Reabilitação)"
+                   código.abnt: "[ 5I.10.28 ]"
 
-     - Individual:
-       id: VOL.03
-       type: SUS.Volume
-       Facts:
-             tema: "Caderno do SomaSUS"
-             subtema: "Volumes"
-             descrição: "Volume 3 - Apoio ao Diagnóstico e à Terapia (Imagenologia)"
-             código.abnt: "[ 5I.10.28 ]"
+    Individuo:
+          nome: "VOL.03"
+          classe: "SUS.Volume"
+          Fatos:
+                   tema: "Caderno do SomaSUS"
+                   subtema: "Volumes"
+                   descrição: "Volume 3 - Apoio ao Diagnóstico e à Terapia (Imagenologia)"
+                   código.abnt: "[ 5I.10.28 ]"
 
-     - Individual:
-       id: VOL.04
-       type: SUS.Volume
-       Facts:
-             tema: "Caderno do SomaSUS"
-             subtema: "Volumes"
-             descrição: "Volume 4 - Apoio ao Diagnóstico e à Terapia (Anatomia Patológica, Patologia Clínica, Hemoterapia e Hematologia, Medicina Nuclear)"
-             código.abnt: "[ 5I.10.28 ]"
+    Individuo:
+          nome: "VOL.04"
+          classe: "SUS.Volume"
+          Fatos:
+                   tema: "Caderno do SomaSUS"
+                   subtema: "Volumes"
+                   descrição: "Volume 4 - Apoio ao Diagnóstico e à Terapia (Anatomia Patológica, Patologia Clínica, Hemoterapia e Hematologia, Medicina Nuclear)"
+                   código.abnt: "[ 5I.10.28 ]"
 
-     - Individual:
-       id: API_Ambiente
-       type: Função.Filtro
-       Facts:
-             tema: "API"
-             subtema: "Elementos Ambientes"
-             descrição: "Individuo indicador de método API para selecionar ambientes do projeto"
-             método.revit: "[ Ambientes ]"
+    Individuo:
+          nome: "API_Ambiente"
+          classe: "Função.Filtro"
+          Fatos:
+                   tema: "API"
+                   subtema: "Elementos Ambientes"
+                   descrição: "Individuo indicador de método API para selecionar ambientes do projeto"
+                   método.revit: "[ Ambientes ]"
 
-     - Individual:
-       id: API_Andar
-       type: Função.Filtro
-       Facts:
-             tema: "API"
-             subtema: "Elementos Andares"
-             descrição: "Individuo indicador de método API para selecionar andares do projeto"
-             método.revit: "[ Pavimentos ]"
+    Individuo:
+          nome: "API_Andar"
+          classe: "Função.Filtro"
+          Fatos:
+                   tema: "API"
+                   subtema: "Elementos Andares"
+                   descrição: "Individuo indicador de método API para selecionar andares do projeto"
+                   método.revit: "[ Pavimentos ]"
 
-     - Individual:
-       id: API_Instância
-       type: Função.Filtro
-       Facts:
-             tema: "API"
-             subtema: "Elementos Instanciados"
-             descrição: "Individuo indicador de método API para selecionar instâncias do projeto"
-             método.revit: "[ Elementos ]"
+    Individuo:
+          nome: "API_Instância"
+          classe: "Função.Filtro"
+          Fatos:
+                   tema: "API"
+                   subtema: "Elementos Instanciados"
+                   descrição: "Individuo indicador de método API para selecionar instâncias do projeto"
+                   método.revit: "[ Elementos ]"
 
-     - Individual:
-       id: API_Simbolo
-       type: Função.Filtro
-       Facts:
-             tema: "API"
-             subtema: "Elementos Tipificados"
-             descrição: "Individuo indicador de método API para selecionar elementos tipificados do projeto"
-             método.revit: "[ Tipos ]"
+    Individuo:
+          nome: "API_Simbolo"
+          classe: "Função.Filtro"
+          Fatos:
+                   tema: "API"
+                   subtema: "Elementos Tipificados"
+                   descrição: "Individuo indicador de método API para selecionar elementos tipificados do projeto"
+                   método.revit: "[ Tipos ]"
 
-     - Individual:
-       id: API_Material
-       type: Função.Filtro
-       Facts:
-             tema: "API"
-             subtema: "Elementos Materiais"
-             descrição: "Individuo indicador de método API para selecionar materiais do projeto"
-             método.revit: "[ Materiais ]"
+    Individuo:
+          nome: "API_Material"
+          classe: "Função.Filtro"
+          Fatos:
+                   tema: "API"
+                   subtema: "Elementos Materiais"
+                   descrição: "Individuo indicador de método API para selecionar materiais do projeto"
+                   método.revit: "[ Materiais ]"
 
