@@ -1,1700 +1,2055 @@
 
 Ontologia:
-     - Informação:
-       Autor: "Prof. José Luis Menegotto DEG/POLI/UFRJ"
-       Organização: "Escola Politécnica da UFRJ"
-       DataHora: "28/11/2026 11:44:35"
-       Explicação: "Formalizar elementos do projeto BIM. Ontologia de Elementos de Circulação como Escadas, Rampas, Elevadores e seus elementos associados como corrimões."
-       Explicación: "Formalizar los elementos de diseño BIM. Ontología de los elementos de circulación como escaleras, rampas, ascensores y sus elementos asociados como barandillas."
-       Explanation: "Formalize BIM design elements. Ontology of Circulation Elements such as Stairs, Ramps, Elevators and their associated elements such as handrails."
-
-Classes:
-     - Class:
-       id: Erro
-       subclasse.de: Erro.de.Preenchimento
-       subclasse.de: Erros.de.Preenchimento
-       subclasse.de: Errados
-       subclasse.de: Conceitos
-       definição: "Classe para acumular os erros."
-       definición: "Clase para acumular los errores"
-       definition: "Class to accumulate errors"
-
-     - Class:
-       id: Acessibilidade
-       subclasse.de: Parâmetros.Normativos
-       subclasse.de: Requisitos.Normativos
-       subclasse.de: De.Mobilidade
-       subclasse.de: Conceitos
-       definição: "Valor de inclinação da rampa"
-       definición: "Valor de inclinación de la rampa"
-       definition: "Ramp slope value"
-
-     - Class:
-       id: Elevador.Hidráulico
-       subclasse.de: Elevadores
-       subclasse.de: Elementos.de.Circulação
-       subclasse.de: De.Mobilidade
-       subclasse.de: Conceitos
-       definição: "Elevador para poucos andares sem transporte de cargas pesadas"
-       definición: "Ascensor para pocos pisos sin transporte de cargas pesadas"
-       definition: "Elevator to a few floors without carrying heavy loads"
-       classe.ifc: "[ IfcTransportElementELEVATOR ]"
-       categoria.revit: "[ MechanicalEquipment : OST_VerticalCirculation ]"
-       código.abnt: "[ 3E.08.06.06 ]"
-
-     - Class:
-       id: Elevador.Convencional
-       subclasse.de: Elevadores
-       subclasse.de: Elementos.de.Circulação
-       subclasse.de: De.Mobilidade
-       subclasse.de: Conceitos
-       definição: "Elevador é um equipamento mecânico para uma ligação de circulação vertical para pessoas, veículos ou produtos."
-       definición: "Ascensor es um equipo mecánico para establecer conexión de circulación vertical para personas, vehículos o productos."
-       definition: "Elevator is a mechanical equipment for a vertical circulation connection for people, vehicles or products."
-       classe.ifc: "[ IfcTransportElementELEVATOR ]"
-       categoria.revit: "[ MechanicalEquipment : OST_VerticalCirculation ]"
-       código.abnt: "[ 3E.08.06.06 ]"
-
-     - Class:
-       id: Elevador.MR
-       subclasse.de: Elevadores
-       subclasse.de: Elementos.de.Circulação
-       subclasse.de: De.Mobilidade
-       subclasse.de: Conceitos
-       definição: "Elevador de tração com casa de máquinas"
-       definición: "Ascensor de tracción con sala de máquinas"
-       definition: "Traction Elevator with Machine Room"
-       classe.ifc: "[ IfcTransportElementELEVATOR ]"
-       categoria.revit: "[ MechanicalEquipment : OST_VerticalCirculation ]"
-       código.abnt: "[ 3E.08.06.06 ]"
-
-     - Class:
-       id: Elevador.MRL
-       subclasse.de: Elevadores
-       subclasse.de: Elementos.de.Circulação
-       subclasse.de: De.Mobilidade
-       subclasse.de: Conceitos
-       definição: "Elevador com roldana de içamento sem casa de máquinas"
-       definición: "Ascensor con sistema de izamiento mediante roldana y sin sala de máquinas"
-       definition: "Elevator with hoisting pulley without machine room"
-       classe.ifc: "[ IfcTransportElementELEVATOR ]"
-       categoria.revit: "[ MechanicalEquipment : OST_VerticalCirculation ]"
-       código.abnt: "[ 3E.08.06.06 ]"
-
-     - Class:
-       id: Montacarga
-       subclasse.de: Elevadores
-       subclasse.de: Elementos.de.Circulação
-       subclasse.de: De.Mobilidade
-       subclasse.de: Conceitos
-       definição: "Montacarga é um equipamento mecânico para uma ligação de circulação vertical para equipamentos ou produtos."
-       definición: "Ascensor es um equipo mecánico para establecer conexión de circulación vertical para equipamientos o productos."
-       definition: "Load mount is a mechanical equipment for a vertical circulation connection for equipment or products."
-       classe.ifc: "[ IfcTransportElementELEVATOR ]"
-       categoria.revit: "[ MechanicalEquipment : OST_VerticalCirculation ]"
-       código.abnt: "[ 3E.08.06.06 ]"
-
-     - Class:
-       id: Plataforma.de.Elevação
-       subclasse.de: Elevadores
-       subclasse.de: Elementos.de.Circulação
-       subclasse.de: De.Mobilidade
-       subclasse.de: Conceitos
-       definição: "Plataforma de elevação"
-       definición: "Plataforma"
-       definition: "Lifting Platform"
-       classe.ifc: "[ IfcTransportElementELEVATOR ]"
-       categoria.revit: "[ MechanicalEquipment : OST_VerticalCirculation ]"
-       código.abnt: "[ 3E.08.06.10.02 ]"
-
-     - Class:
-       id: Plataforma.Articulada
-       subclasse.de: Elevadores
-       subclasse.de: Elementos.de.Circulação
-       subclasse.de: De.Mobilidade
-       subclasse.de: Conceitos
-       definição: "Plataforma de elevação articulada"
-       definición: "Plataforma de elevación articulada"
-       definition: "Articulated lifting platform"
-       classe.ifc: "[ IfcTransportElementELEVATOR ]"
-       categoria.revit: "[ MechanicalEquipment : OST_VerticalCirculation ]"
-       código.abnt: "[ 3E.08.06.10.02 ]"
-
-     - Class:
-       id: Plataforma.Cesto
-       subclasse.de: Elevadores
-       subclasse.de: Elementos.de.Circulação
-       subclasse.de: De.Mobilidade
-       subclasse.de: Conceitos
-       definição: "Plataforma de elevação com cesto"
-       definición: "Plataforma de elevación con cesto"
-       definition: "Basket lifting platform"
-       classe.ifc: "[ IfcTransportElementELEVATOR ]"
-       categoria.revit: "[ MechanicalEquipment : OST_VerticalCirculation ]"
-       código.abnt: "[ 3E.08.06.10.02 ]"
-
-     - Class:
-       id: Acessório.Maquinária
-       subclasse.de: Elevadores
-       subclasse.de: Elementos.de.Circulação
-       subclasse.de: De.Mobilidade
-       subclasse.de: Conceitos
-       definição: "Acessório Mecânico"
-       definición: "Accesorio mecánico"
-       definition: "Mechanical Accessory"
-       classe.ifc: "[ IfcDiscreteAccessory ]"
-       categoria.revit: "[ MechanicalEquipment ]"
-       código.abnt: "[ 3E.56 ]"
-
-     - Class:
-       id: Escada.Contorno
-       subclasse.de: Escadas
-       subclasse.de: Elementos.de.Circulação
-       subclasse.de: De.Mobilidade
-       subclasse.de: Conceitos
-       definição: "Escada Contorno"
-       definición: "Escaleras: líneas externas."
-       definition: "Contour Staircase"
-       classe.ifc: "[ IfcBuildingElementProxy ]"
-       categoria.revit: "[ OST_StairsOutlines ]"
-       código.abnt: "[ 3E.08.06.04 ]"
-
-     - Class:
-       id: Escada.Contorno.Projeção
-       subclasse.de: Escadas
-       subclasse.de: Elementos.de.Circulação
-       subclasse.de: De.Mobilidade
-       subclasse.de: Conceitos
-       definição: "Escada Contorno Projeção"
-       definición: "Escaleras: líneas exteriores por encima del corte."
-       definition: "Stair Contour Projection"
-       classe.ifc: "[ IfcBuildingElementProxy ]"
-       categoria.revit: "[ OST_StairsOutlinesAboveCut ]"
-       código.abnt: "[ 3E.08.06.04 ]"
-
-     - Class:
-       id: Escada.Seta.Projeção
-       subclasse.de: Escadas
-       subclasse.de: Elementos.de.Circulação
-       subclasse.de: De.Mobilidade
-       subclasse.de: Conceitos
-       definição: "Escada Seta Projeção"
-       definición: "Escaleras: línea de camino por encima del corte."
-       definition: "Ladder Arrow Projection"
-       classe.ifc: "[ IfcBuildingElementProxy ]"
-       categoria.revit: "[ OST_StairsPathsAboveCut ]"
-       código.abnt: "[ 3E.08.06.04 ]"
-
-     - Class:
-       id: Escada.Degrau.Linha
-       subclasse.de: Escadas
-       subclasse.de: Elementos.de.Circulação
-       subclasse.de: De.Mobilidade
-       subclasse.de: Conceitos
-       definição: "Escada Degrau Linha"
-       definición: "Escaleras: líneas de espejos."
-       definition: "Stair Step Line"
-       classe.ifc: "[ IfcBuildingElementProxy ]"
-       categoria.revit: "[ OST_StairsRiserLines ]"
-       código.abnt: "[ 3E.08.06.04 ]"
-
-     - Class:
-       id: Escada.Degrau.Linha.Projeção
-       subclasse.de: Escadas
-       subclasse.de: Elementos.de.Circulação
-       subclasse.de: De.Mobilidade
-       subclasse.de: Conceitos
-       definição: "Escada Degrau Linha Projeção"
-       definición: "Escaleras: líneas de espejo por encima del corte."
-       definition: "Ladder Step Line Projection"
-       classe.ifc: "[ IfcBuildingElementProxy ]"
-       categoria.revit: "[ OST_StairsRiserLinesAboveCut ]"
-       código.abnt: "[ 3E.08.06.04 ]"
-
-     - Class:
-       id: Escada.Esboço.Limite
-       subclasse.de: Escadas
-       subclasse.de: Elementos.de.Circulação
-       subclasse.de: De.Mobilidade
-       subclasse.de: Conceitos
-       definição: "Escada Esboço Limite"
-       definición: "Escaleras esbozadas: líneas de contorno."
-       definition: "Ladder Outline Limit"
-       classe.ifc: "[ IfcBuildingElementProxy ]"
-       categoria.revit: "[ OST_StairsSketchBoundaryLines ]"
-       código.abnt: "[ 3E.08.06.04 ]"
-
-     - Class:
-       id: Escada.Esboço.Patamar
-       subclasse.de: Escadas
-       subclasse.de: Elementos.de.Circulação
-       subclasse.de: De.Mobilidade
-       subclasse.de: Conceitos
-       definição: "Escada Esboço Patamar"
-       definición: "Escaleras esbozadas: líneas de rellano."
-       definition: "Ladder Sketch Landing"
-       classe.ifc: "[ IfcBuildingElementProxy ]"
-       categoria.revit: "[ OST_StairsSketchLandingCenterLines ]"
-       código.abnt: "[ 3E.08.06.04 ]"
-
-     - Class:
-       id: Escada.Esboço.Caminho
-       subclasse.de: Escadas
-       subclasse.de: Elementos.de.Circulação
-       subclasse.de: De.Mobilidade
-       subclasse.de: Conceitos
-       definição: "Escada Esboço Caminho"
-       definición: "Escaleras esbozadas: líneas de camino."
-       definition: "Ladder Sketch Path"
-       classe.ifc: "[ IfcBuildingElementProxy ]"
-       categoria.revit: "[ OST_StairsSketchPathLines ]"
-       código.abnt: "[ 3E.08.06.04 ]"
-
-     - Class:
-       id: Escada.Esboço.Degraus
-       subclasse.de: Escadas
-       subclasse.de: Elementos.de.Circulação
-       subclasse.de: De.Mobilidade
-       subclasse.de: Conceitos
-       definição: "Escada Esboço Degraus"
-       definición: "Escaleras esbozadas: líneas de espejos."
-       definition: "Stair Sketch Steps"
-       classe.ifc: "[ IfcBuildingElementProxy ]"
-       categoria.revit: "[ OST_StairsSketchRiserLines ]"
-       código.abnt: "[ 3E.08.06.04 ]"
-
-     - Class:
-       id: Escada.Esboço.Lances
-       subclasse.de: Escadas
-       subclasse.de: Elementos.de.Circulação
-       subclasse.de: De.Mobilidade
-       subclasse.de: Conceitos
-       definição: "Escada Esboço Lances"
-       definición: "Escaleras esbozadas: tirar líneas."
-       definition: "Stair Sketch Flights"
-       classe.ifc: "[ IfcBuildingElementProxy ]"
-       categoria.revit: "[ OST_StairsSketchRunLines ]"
-       código.abnt: "[ 3E.08.06.04 ]"
-
-     - Class:
-       id: Escada.Suporte
-       subclasse.de: Escadas
-       subclasse.de: Elementos.de.Circulação
-       subclasse.de: De.Mobilidade
-       subclasse.de: Conceitos
-       definição: "Escada Suporte"
-       definición: "Soporte de escalera"
-       definition: "Ladder Support"
-       classe.ifc: "[ IfcBuildingElementProxy ]"
-       categoria.revit: "[ OST_StairsSupports ]"
-       código.abnt: "[ 3E.08.06.04 ]"
-
-     - Class:
-       id: Escada.Suporte.Lateral
-       subclasse.de: Escadas
-       subclasse.de: Elementos.de.Circulação
-       subclasse.de: De.Mobilidade
-       subclasse.de: Conceitos
-       definição: "Escada Suporte Lateral"
-       definición: "Soporte lateral de escalera"
-       definition: "Ladder Side Support"
-       classe.ifc: "[ IfcBuildingElementProxy ]"
-       categoria.revit: "[ OST_StairsStringerCarriage ]"
-       código.abnt: "[ 3E.08.06.04 ]"
-
-     - Class:
-       id: Escada.Suporte.Projeção
-       subclasse.de: Escadas
-       subclasse.de: Elementos.de.Circulação
-       subclasse.de: De.Mobilidade
-       subclasse.de: Conceitos
-       definição: "Escada Suporte Projeção"
-       definición: "Proyección de soporte de escalera"
-       definition: "Ladder Support Projection"
-       classe.ifc: "[ IfcBuildingElementProxy ]"
-       categoria.revit: "[ OST_StairsSupportsAboveCut ]"
-       código.abnt: "[ 3E.08.06.04 ]"
-
-     - Class:
-       id: Escada.Degraus
-       subclasse.de: Escadas
-       subclasse.de: Elementos.de.Circulação
-       subclasse.de: De.Mobilidade
-       subclasse.de: Conceitos
-       definição: "Escada Degraus"
-       definición: "Escalones"
-       definition: "Stair Steps"
-       classe.ifc: "[ IfcBuildingElementProxy ]"
-       categoria.revit: "[ OST_StairsTrisers ]"
-       código.abnt: "[ 3E.08.06.04 ]"
-
-     - Class:
-       id: Escada.Convencional
-       subclasse.de: Escadas
-       subclasse.de: Elementos.de.Circulação
-       subclasse.de: De.Mobilidade
-       subclasse.de: Conceitos
-       definição: "Escada é uma circulação vertical que permite que os ocupantes de um edifício se dirigirem a outros andares caminhando, sem utilizar elevadores."
-       definición: "Las escaleras son una circulación vertical que permite a los ocupantes de um prédio se dirigir a otros pisos caminando, sem utilizar ascensores."
-       definition: "A staircase is a vertical circulation that allows the occupants of a building to move to other floors by walking, without using elevators."
-       classe.ifc: "[ IfcStair ]"
-       categoria.revit: "[ OST_Stairs ]"
-       código.abnt: "[ 3E.08.06.04 ]"
-
-     - Class:
-       id: Escada.Marinheira
-       subclasse.de: Escadas
-       subclasse.de: Elementos.de.Circulação
-       subclasse.de: De.Mobilidade
-       subclasse.de: Conceitos
-       definição: "Escada tipo marinheiro, composta por uma série de barras ou degraus entre dois elementos verticais. Pode ter gaiola de proteção."
-       definición: "Escalera tipo marinero, compuesta por una serie de barras o peldaños entre dos elementos verticales. Puede tener una jaula antivuelco."
-       definition: "Sailor-type ladder, composed of a series of bars or steps between two vertical elements. It can have a roll cage."
-       classe.ifc: "[ IfcStairLADDER ]"
-       categoria.revit: "[ OST_Stairs ]"
-       código.abnt: "[ 3E.08.06.04 ]"
-
-     - Class:
-       id: Escada.Caracol
-       subclasse.de: Escadas
-       subclasse.de: Elementos.de.Circulação
-       subclasse.de: De.Mobilidade
-       subclasse.de: Conceitos
-       definição: "Escada em formato circular, muitas vezes sem patamares."
-       definición: "Escalera circular, a menudo sin descansillos."
-       definition: "Circular staircase, often without landings."
-       classe.ifc: "[ IfcStairSPIRAL_STAIR ]"
-       categoria.revit: "[ OST_Stairs ]"
-       código.abnt: "[ 3E.08.06.04 ]"
-
-     - Class:
-       id: Escada.T
-       subclasse.de: Escadas
-       subclasse.de: Elementos.de.Circulação
-       subclasse.de: De.Mobilidade
-       subclasse.de: Conceitos
-       definição: "Escada com um lance reto central que se divide em dois lances laterais a 90°."
-       definición: "Escalera con un tramo recto central que se divide en dos tramos laterales a 90°."
-       definition: "Staircase with a central straight flight that divides into two lateral flights at 90°."
-       classe.ifc: "[ IfcStairDOUBLE_RETURN_STAIR ]"
-       categoria.revit: "[ OST_Stairs ]"
-       código.abnt: "[ 3E.08.06.04 ]"
-
-     - Class:
-       id: Escada.U
-       subclasse.de: Escadas
-       subclasse.de: Elementos.de.Circulação
-       subclasse.de: De.Mobilidade
-       subclasse.de: Conceitos
-       definição: "Escada fazendo uma curva de 180°, consistindo em dois lances retos conectados por um patamar de meio espaço."
-       definición: "Escalera que realiza un giro de 180°, que consta de dos tramos rectos conectados por un rellano de medio espacio."
-       definition: "Staircase making a 180° turn, consisting of two straight flights connected by a half-space landing."
-       classe.ifc: "[ IfcStairHALF_TURN_STAIR ]"
-       categoria.revit: "[ OST_Stairs ]"
-       código.abnt: "[ 3E.08.06.04 ]"
-
-     - Class:
-       id: Escada.U.Compensada
-       subclasse.de: Escadas
-       subclasse.de: Elementos.de.Circulação
-       subclasse.de: De.Mobilidade
-       subclasse.de: Conceitos
-       definição: "Escada que consiste num lance com um meio enrolador, que faz uma curva de 180°."
-       definición: "Escalera que consiste en un vuelo con un medio sinuoso, que realiza un giro de 180°."
-       definition: "Ladder consisting of a flight with a winding medium, which makes a 180° turn."
-       classe.ifc: "[ IfcStairHALF_WINDING_STAIR ]"
-       categoria.revit: "[ OST_Stairs ]"
-       código.abnt: "[ 3E.08.06.04 ]"
-
-     - Class:
-       id: Escada.L
-       subclasse.de: Escadas
-       subclasse.de: Elementos.de.Circulação
-       subclasse.de: De.Mobilidade
-       subclasse.de: Conceitos
-       definição: "Escada de 2 lances retos conectados por 1 patamar plano."
-       definición: "Escalera de 2 tramos rectos conectados por 1 descanso plano."
-       definition: "Ladder of 2 straight flights connected by 1 flat landing."
-       classe.ifc: "[ IfcStairQUARTER_TURN_STAIR"
-       categoria.revit: "[ OST_Stairs ]"
-       código.abnt: "[ 3E.08.06.04 ]"
-
-     - Class:
-       id: Escada.L.Compensada
-       subclasse.de: Escadas
-       subclasse.de: Elementos.de.Circulação
-       subclasse.de: De.Mobilidade
-       subclasse.de: Conceitos
-       definição: "Escada de 2 lances retos conectados por 1 patamar de degrais compensados."
-       definición: "Escalera de 2 tramos rectos conectados por 1 descanso de escalones compensados."
-       definition: "Ladder of 2 straight flights connected by 1 landing of compensated steps."
-       classe.ifc: "[ IfcStairQUARTER_WINDING_STAIR ]"
-       categoria.revit: "[ OST_Stairs ]"
-       código.abnt: "[ 3E.08.06.04 ]"
-
-     - Class:
-       id: Escada.3.Lances
-       subclasse.de: Escadas
-       subclasse.de: Elementos.de.Circulação
-       subclasse.de: De.Mobilidade
-       subclasse.de: Conceitos
-       definição: "Escada de 3 lances retos conectados por 2 patamares planos."
-       definición: "Escalera de 3 tramos rectos conectados por 2 descansos planos."
-       definition: "Ladder of 3 straight flights connected by 2 flat landings."
-       classe.ifc: "[ IfcStairTWO_QUARTER_TURN_STAIR"
-       categoria.revit: "[ OST_Stairs ]"
-       código.abnt: "[ 3E.08.06.04 ]"
-
-     - Class:
-       id: Escada.3.Lances.Compensada
-       subclasse.de: Escadas
-       subclasse.de: Elementos.de.Circulação
-       subclasse.de: De.Mobilidade
-       subclasse.de: Conceitos
-       definição: "Escada de 3 lances retos conectados por 2 patamares de degraus compendados."
-       definición: "Escalera de 3 tramos rectos conectados por 2 descansos de escalones terminados."
-       definition: "Staircase of 3 straight flights connected by 2 landings of completed steps."
-       classe.ifc: "[ IfcStairTWO_QUARTER_WINDING_STAIR ]"
-       categoria.revit: "[ OST_Stairs ]"
-       código.abnt: "[ 3E.08.06.04 ]"
-
-     - Class:
-       id: Escada.4.Lances
-       subclasse.de: Escadas
-       subclasse.de: Elementos.de.Circulação
-       subclasse.de: De.Mobilidade
-       subclasse.de: Conceitos
-       definição: "Escada de 4 lances retos conectados por 3 patamares planos."
-       definición: "Escalera con 4 tramos rectos conectados por 3 descansos planos."
-       definition: "Ladder with 4 straight flights connected by 3 flat landings."
-       classe.ifc: "[ IfcStairTHREE_QUARTER_TURN_STAIR ]"
-       categoria.revit: "[ OST_Stairs ]"
-       código.abnt: "[ 3E.08.06.04 ]"
-
-     - Class:
-       id: Escada.4.Lances.Compensada
-       subclasse.de: Escadas
-       subclasse.de: Elementos.de.Circulação
-       subclasse.de: De.Mobilidade
-       subclasse.de: Conceitos
-       definição: "Escada de 4 lances retos conectados por 3 patamares de degraus compendados."
-       definición: "Escalera con 4 tramos rectos conectados por 3 descansos de escalones terminados."
-       definition: "Staircase with 4 straight flights connected by 3 levels of completed steps."
-       classe.ifc: "[ IfcStairTHREE_QUARTER_WINDING_STAIR ]"
-       categoria.revit: "[ OST_Stairs ]"
-       código.abnt: "[ 3E.08.06.04 ]"
-
-     - Class:
-       id: Escada.Reta
-       subclasse.de: Escadas
-       subclasse.de: Elementos.de.Circulação
-       subclasse.de: De.Mobilidade
-       subclasse.de: Conceitos
-       definição: "Escada de um lance reto entre dois andares."
-       definición: "Escalera de un tramo recto entre dos plantas."
-       definition: "Staircase of a straight flight between two floors."
-       classe.ifc: "[ IfcStairSTRAIGHT_RUN_STAIR ]"
-       categoria.revit: "[ OST_Stairs ]"
-       código.abnt: "[ 3E.08.06.04 ]"
-
-     - Class:
-       id: Escada.Reta.Dois.Lances
-       subclasse.de: Escadas
-       subclasse.de: Elementos.de.Circulação
-       subclasse.de: De.Mobilidade
-       subclasse.de: Conceitos
-       definição: "Escada de dois lances retos alinhados com um patamar intermediário."
-       definición: "Escalera de dos tramos rectos alineados con un descanso intermedio."
-       definition: "Staircase of two straight flights aligned with an intermediate landing."
-       classe.ifc: "[ IfcStairTWO_STRAIGHT_RUN_STAIR ]"
-       categoria.revit: "[ OST_Stairs ]"
-       código.abnt: "[ 3E.08.06.04 ]"
-
-     - Class:
-       id: Escada.Curva
-       subclasse.de: Escadas
-       subclasse.de: Elementos.de.Circulação
-       subclasse.de: De.Mobilidade
-       subclasse.de: Conceitos
-       definição: "Escada curva que se estende de um nível."
-       definición: "Escalera curva que se extiende desde un nivel."
-       definition: "Curved staircase extending from one level."
-       classe.ifc: "[ IfcStairCURVED_RUN_STAIR ]"
-       categoria.revit: "[ OST_Stairs ]"
-       código.abnt: "[ 3E.08.06.04 ]"
-
-     - Class:
-       id: Escada.Curva.2.Lances
-       subclasse.de: Escadas
-       subclasse.de: Elementos.de.Circulação
-       subclasse.de: De.Mobilidade
-       subclasse.de: Conceitos
-       definição: "Escada curva que se estende de um nível dividida em dois lances com patamar intermediário."
-       definición: "Escalera curva que se extiende desde un nivel dividido en dos tramos con descanso intermedio."
-       definition: "Curved staircase that extends from one level divided into two flights with intermediate landing."
-       classe.ifc: "[ IfcStairTWO_CURVED_RUN_STAIR ]"
-       categoria.revit: "[ OST_Stairs ]"
-       código.abnt: "[ 3E.08.06.04 ]"
-
-     - Class:
-       id: Escada.Multiplos.Andares
-       subclasse.de: Escadas
-       subclasse.de: Elementos.de.Circulação
-       subclasse.de: De.Mobilidade
-       subclasse.de: Conceitos
-       definição: "Escada de múltiples andares."
-       definición: "Escalera de varios pisos."
-       definition: "Multi-storey staircase."
-       classe.ifc: "[ IfcBuildingElementProxy ]"
-       categoria.revit: "[ OST_MultistoryStairs ]"
-       código.abnt: "[ 3E.08.06.04 ]"
-
-     - Class:
-       id: Escada.Patamar
-       subclasse.de: Escadas
-       subclasse.de: Elementos.de.Circulação
-       subclasse.de: De.Mobilidade
-       subclasse.de: Conceitos
-       definição: "Escada Patamar"
-       definición: "Escalera: rellano."
-       definition: "Landing Ladder"
-       classe.ifc: "[ IfcBuildingElementProxy ]"
-       categoria.revit: "[ OST_StairsLandings ]"
-       código.abnt: "[ 3E.08.06.04 ]"
-
-     - Class:
-       id: Escada.Naris
-       subclasse.de: Escadas
-       subclasse.de: Elementos.de.Circulação
-       subclasse.de: De.Mobilidade
-       subclasse.de: Conceitos
-       definição: "Escada Naris"
-       definición: "Escalera: proyección del borde del escalón."
-       definition: "Naris Ladder"
-       classe.ifc: "[ IfcBuildingElementProxy ]"
-       categoria.revit: "[ OST_StairsNosingLines ]"
-       código.abnt: "[ 3E.08.06.04 ]"
-
-     - Class:
-       id: Escada.Naris.Projeção
-       subclasse.de: Escadas
-       subclasse.de: Elementos.de.Circulação
-       subclasse.de: De.Mobilidade
-       subclasse.de: Conceitos
-       definição: "Escada Naris Projeção"
-       definición: "Escaleras: proyección del borde del escalón por encima del corte."
-       definition: "Naris Projection Ladder"
-       classe.ifc: "[ IfcBuildingElementProxy ]"
-       categoria.revit: "[ OST_StairsNosingLinesAboveCut ]"
-       código.abnt: "[ 3E.08.06.04 ]"
-
-     - Class:
-       id: Escada.Lance
-       subclasse.de: Escadas
-       subclasse.de: Elementos.de.Circulação
-       subclasse.de: De.Mobilidade
-       subclasse.de: Conceitos
-       definição: "Escada Lance"
-       definición: "Escaleras: trecho."
-       definition: "Ladder Throw"
-       classe.ifc: "[ IfcStairFlight ]"
-       categoria.revit: "[ OST_StairsRuns ]"
-       código.abnt: "[ 3E.08.06.04 ]"
-
-     - Class:
-       id: Lance.Escada.Curvo
-       subclasse.de: Escadas
-       subclasse.de: Elementos.de.Circulação
-       subclasse.de: De.Mobilidade
-       subclasse.de: Conceitos
-       definição: "Lance de escada com linha de percurso curva."
-       definición: "Tramo de escaleras con línea de recorrido curva."
-       definition: "Flight of stairs with curved travel line."
-       classe.ifc: "[ IfcStairFlightCURVED ]"
-       categoria.revit: "[ OST_Stairs ]"
-       código.abnt: "[ 3E.08.06.04 ]"
-
-     - Class:
-       id: Lance.Escada.Livre
-       subclasse.de: Escadas
-       subclasse.de: Elementos.de.Circulação
-       subclasse.de: De.Mobilidade
-       subclasse.de: Conceitos
-       definição: "Lance de escada com uma linha de percurso de forma livre (e limites externos)."
-       definición: "Tramo de escaleras con una línea de camino de forma libre (y límites exteriores)."
-       definition: "Run of stairs with a free-form path line (and outer boundaries)."
-       classe.ifc: "[ IfcStairFlightFREEFORM ]"
-       categoria.revit: "[ OST_Stairs ]"
-       código.abnt: "[ 3E.08.06.04 ]"
-
-     - Class:
-       id: Lance.Escada.Espiral
-       subclasse.de: Escadas
-       subclasse.de: Elementos.de.Circulação
-       subclasse.de: De.Mobilidade
-       subclasse.de: Conceitos
-       definição: "Lance de escada com linha de caminhada circular ou elíptica."
-       definición: "Tramo de escaleras con línea de paso circular o elíptica."
-       definition: "Flight of stairs with circular or elliptical walking line."
-       classe.ifc: "[ IfcStairFlightSPIRAL ]"
-       categoria.revit: "[ OST_Stairs ]"
-       código.abnt: "[ 3E.08.06.04 ]"
-
-     - Class:
-       id: Lance.Escada.Reto
-       subclasse.de: Escadas
-       subclasse.de: Elementos.de.Circulação
-       subclasse.de: De.Mobilidade
-       subclasse.de: Conceitos
-       definição: "Lance de escada com uma linha de percurso reta."
-       definición: "Tramo de escaleras con línea recta de recorrido."
-       definition: "Flight of stairs with a straight line of travel."
-       classe.ifc: "[ IfcStairFlightSTRAIGHT ]"
-       categoria.revit: "[ OST_Stairs ]"
-       código.abnt: "[ 3E.08.06.04 ]"
-
-     - Class:
-       id: Lance.Escada.Compensado
-       subclasse.de: Escadas
-       subclasse.de: Elementos.de.Circulação
-       subclasse.de: De.Mobilidade
-       subclasse.de: Conceitos
-       definição: "Lance de escada com uma linha de percurso incluindo seções retas e curvas."
-       definición: "Tramo de escaleras con una línea de camino que incluye tramos rectos y curvos."
-       definition: "Flight of stairs with a path line including straight and curved sections."
-       classe.ifc: "[ IfcStairFlightWINDER ]"
-       categoria.revit: "[ OST_Stairs ]"
-       código.abnt: "[ 3E.08.06.04 ]"
-
-     - Class:
-       id: Escada.Interrupção
-       subclasse.de: Escadas.Símbolos
-       subclasse.de: Elementos.Simbólicos
-       subclasse.de: De.Mobilidade
-       subclasse.de: Conceitos
-       definição: "Escada Interrupção"
-       definición: "Escaleras: marca de interrupción."
-       definition: "Ladder Interruption"
-       classe.ifc: "[ IfcBuildingElementProxy ]"
-       categoria.revit: "[ OST_StairsCutMarks ]"
-       código.abnt: "[ 3E.08.06.04 ]"
-
-     - Class:
-       id: Escada.Interrupção.Projeção
-       subclasse.de: Escadas.Símbolos
-       subclasse.de: Elementos.Simbólicos
-       subclasse.de: De.Mobilidade
-       subclasse.de: Conceitos
-       definição: "Escada Interrupção Projeção"
-       definición: "Escaleras: marca de interrupción por encima del corte."
-       definition: "Ladder Interruption Projection"
-       classe.ifc: "[ IfcBuildingElementProxy ]"
-       categoria.revit: "[ OST_StairsCutMarksAboveCut ]"
-       código.abnt: "[ 3E.08.06.04 ]"
-
-     - Class:
-       id: Numeração.Degraus
-       subclasse.de: Escadas.Símbolos
-       subclasse.de: Elementos.Simbólicos
-       subclasse.de: De.Mobilidade
-       subclasse.de: Conceitos
-       definição: "Escada Degraus Numeração"
-       definición: "Numeración de escalones de escalera"
-       definition: "Ladder Steps Numbering"
-       classe.ifc: "[ IfcBuildingElementProxy ]"
-       categoria.revit: "[ OST_StairsTriserNumbers ]"
-       código.abnt: "[ 3E.08.06.04 ]"
-
-     - Class:
-       id: Seta.Escada
-       subclasse.de: Escadas.Símbolos
-       subclasse.de: Elementos.Simbólicos
-       subclasse.de: De.Mobilidade
-       subclasse.de: Conceitos
-       definição: "Escada Seta"
-       definición: "Escaleras: línea de camino."
-       definition: "Arrow Ladder"
-       classe.ifc: "[ IfcBuildingElementProxy ]"
-       categoria.revit: "[ OST_StairsPaths ]"
-       código.abnt: "[ 3E.08.06.04 ]"
-
-     - Class:
-       id: Seta.Escada.Projeção
-       subclasse.de: Escadas.Símbolos
-       subclasse.de: Elementos.Simbólicos
-       subclasse.de: De.Mobilidade
-       subclasse.de: Conceitos
-       definição: "Escada Seta Projeção"
-       definición: "Escaleras: línea de camino por encima del corte."
-       definition: "Ladder Arrow Projection"
-       classe.ifc: "[ IfcBuildingElementProxy ]"
-       categoria.revit: "[ OST_StairsPathsAboveCut ]"
-       código.abnt: "[ 3E.08.06.04 ]"
-
-     - Class:
-       id: Seta.Desce.Escada
-       subclasse.de: Escadas.Símbolos
-       subclasse.de: Elementos.Simbólicos
-       subclasse.de: De.Mobilidade
-       subclasse.de: Conceitos
-       definição: "Escada Seta Desce"
-       definición: "Escalera flecha bajada"
-       definition: "Ladder Arrow Descends"
-       classe.ifc: "[ IfcBuildingElementProxy ]"
-       categoria.revit: "[ OST_StairsDownArrows ]"
-       código.abnt: "[ 3E.08.06.04 ]"
-
-     - Class:
-       id: Seta.Sobe.Escada
-       subclasse.de: Escadas.Símbolos
-       subclasse.de: Elementos.Simbólicos
-       subclasse.de: De.Mobilidade
-       subclasse.de: Conceitos
-       definição: "Escada Seta Sobe"
-       definición: "Escalera flechas de subida"
-       definition: "Ladder Arrow Climbs"
-       classe.ifc: "[ IfcBuildingElementProxy ]"
-       categoria.revit: "[ OST_StairsUpArrows ]"
-       código.abnt: "[ 3E.08.06.04 ]"
-
-     - Class:
-       id: Texto.Desce.Escada
-       subclasse.de: Escadas.Símbolos
-       subclasse.de: Elementos.Simbólicos
-       subclasse.de: De.Mobilidade
-       subclasse.de: Conceitos
-       definição: "Escada Texto Desce"
-       definición: "Texto Bajar de escaleras"
-       definition: "Text Ladder Descends"
-       classe.ifc: "[ IfcBuildingElementProxy ]"
-       categoria.revit: "[ OST_StairsDownText ]"
-       código.abnt: "[ 3E.08.06.04 ]"
-
-     - Class:
-       id: Texto.Sobe.Escada
-       subclasse.de: Escadas.Símbolos
-       subclasse.de: Elementos.Simbólicos
-       subclasse.de: De.Mobilidade
-       subclasse.de: Conceitos
-       definição: "Escada Texto Sobe"
-       definición: "Texto Subir de escaleras"
-       definition: "Text Ladder Climbs"
-       classe.ifc: "[ IfcBuildingElementProxy ]"
-       categoria.revit: "[ OST_StairsUpText ]"
-       código.abnt: "[ 3E.08.06.04 ]"
-
-     - Class:
-       id: Guardacorpo
-       subclasse.de: Guardacorpos
-       subclasse.de: Elementos.de.Proteção
-       subclasse.de: De.Mobilidade
-       subclasse.de: Conceitos
-       definição: "Guardacorpos de escadas, rampas e varandas."
-       definición: "Guardacuerpos de escaleras, rampas e balcones."
-       definition: "Railings for stairs, ramps and balconies."
-       classe.ifc: "[ IfcRailing ]"
-       categoria.revit: "[ OST_Railings ]"
-       código.abnt: "[ 3E.08.04.10 ]"
-
-     - Class:
-       id: Balaústre
-       subclasse.de: Guardacorpos
-       subclasse.de: Elementos.de.Proteção
-       subclasse.de: De.Mobilidade
-       subclasse.de: Conceitos
-       definição: "Guardacorpos de escadas, rampas e varandas: balaústre."
-       definición: "Barandillas para escaleras, rampas y balcones: balaustre."
-       definition: "Railings for stairs, ramps and balconies: baluster."
-       classe.ifc: "[ IfcRailingBALUSTRADE ]"
-       categoria.revit: "[ OST_RailingBalusterRail ]"
-       código.abnt: "[ 3E.08.04.10 ]"
-
-     - Class:
-       id: Balaústre.Corte
-       subclasse.de: Guardacorpos
-       subclasse.de: Elementos.de.Proteção
-       subclasse.de: De.Mobilidade
-       subclasse.de: Conceitos
-       definição: "Guardacorpos de escadas, rampas e varandas: balaústre."
-       definición: "Barandillas para escaleras, rampas y balcones: balaustre."
-       definition: "Railings for stairs, ramps and balconies: baluster."
-       classe.ifc: "[ IfcRailingBALUSTRADE ]"
-       categoria.revit: "[ OST_RailingBalusterRailCut ]"
-       código.abnt: "[ 3E.08.04.10 ]"
-
-     - Class:
-       id: Corrimão
-       subclasse.de: Guardacorpos
-       subclasse.de: Elementos.de.Proteção
-       subclasse.de: De.Mobilidade
-       subclasse.de: Conceitos
-       definição: "Guardacorpos de escadas, rampas e varandas: corrimão."
-       definición: "Barandillas para escaleras, rampas y balcones: pasamanos."
-       definition: "Railings for stairs, ramps and balconies: handrails."
-       classe.ifc: "[ IfcRailingHANDRAIL ]"
-       categoria.revit: "[ OST_RailingHandRail ]"
-       código.abnt: "[ 3E.08.04.10 ]"
-
-     - Class:
-       id: Corrimão.Corte
-       subclasse.de: Guardacorpos
-       subclasse.de: Elementos.de.Proteção
-       subclasse.de: De.Mobilidade
-       subclasse.de: Conceitos
-       definição: "Guardacorpos de escadas, rampas e varandas: corrimão."
-       definición: "Barandillas para escaleras, rampas y balcones: pasamanos."
-       definition: "Railings for stairs, ramps and balconies: handrails."
-       classe.ifc: "[ IfcRailingHANDRAIL ]"
-       categoria.revit: "[ OST_RailingHandRailAboveCut ]"
-       código.abnt: "[ 3E.08.04.10 ]"
-
-     - Class:
-       id: Corrimão.Superior
-       subclasse.de: Guardacorpos
-       subclasse.de: Elementos.de.Proteção
-       subclasse.de: De.Mobilidade
-       subclasse.de: Conceitos
-       definição: "Guardacorpos de escadas, rampas e varandas: corrimão superior."
-       definición: "Barandillas para escaleras, rampas y balcones: pasamanos superiores."
-       definition: "Railings for stairs, ramps and balconies: upper handrails."
-       classe.ifc: "[ IfcRailingHANDRAIL ]"
-       categoria.revit: "[ OST_RailingTopRail"
-       código.abnt: "[ 3E.08.04.10 ]"
-
-     - Class:
-       id: Corrimão.Superior.Corte
-       subclasse.de: Guardacorpos
-       subclasse.de: Elementos.de.Proteção
-       subclasse.de: De.Mobilidade
-       subclasse.de: Conceitos
-       definição: "Guardacorpos de escadas, rampas e varandas: corte superior."
-       definición: "Barandillas para escaleras, rampas y balcones: corte superior."
-       definition: "Railings for stairs, ramps and balconies: top cut."
-       classe.ifc: "[ IfcRailingHANDRAIL ]"
-       categoria.revit: "[ OST_RailingTopRailAboveCut ]"
-       código.abnt: "[ 3E.08.04.10 ]"
-
-     - Class:
-       id: Guardacorpo.Percurso
-       subclasse.de: Guardacorpos
-       subclasse.de: Elementos.de.Proteção
-       subclasse.de: De.Mobilidade
-       subclasse.de: Conceitos
-       definição: "Guardacorpos de escadas, rampas e varandas: corrimão."
-       definición: "Barandillas para escaleras, rampas y balcones: pasamanos."
-       definition: "Railings for stairs, ramps and balconies: handrails."
-       classe.ifc: "[ IfcRailing ]"
-       categoria.revit: "[ OST_RailingRailPathLines ]"
-       código.abnt: "[ 3E.08.04.10 ]"
-
-     - Class:
-       id: Guardacorpo.Extensão
-       subclasse.de: Guardacorpos
-       subclasse.de: Elementos.de.Proteção
-       subclasse.de: De.Mobilidade
-       subclasse.de: Conceitos
-       definição: "Guardacorpos de escadas, rampas e varandas: corrimão."
-       definición: "Barandillas para escaleras, rampas y balcones: pasamanos."
-       definition: "Railings for stairs, ramps and balconies: handrails."
-       classe.ifc: "[ IfcRailing ]"
-       categoria.revit: "[ OST_RailingRailPathExtensionLines ]"
-       código.abnt: "[ 3E.08.04.10 ]"
-
-     - Class:
-       id: Corrimão.Suporte
-       subclasse.de: Guardacorpos
-       subclasse.de: Elementos.de.Proteção
-       subclasse.de: De.Mobilidade
-       subclasse.de: Conceitos
-       definição: "Guardacorpos de escadas, rampas e varandas: suporte do corrimão."
-       definición: "Barandillas para escaleras, rampas y balcones: soporte de pasamanos."
-       definition: "Railings for stairs, ramps and balconies: handrail support."
-       classe.ifc: "[ IfcRailing ]"
-       categoria.revit: "[ OST_RailingSupport ]"
-       código.abnt: "[ 3E.08.04.10 ]"
-
-     - Class:
-       id: Corrimão.Final
-       subclasse.de: Guardacorpos
-       subclasse.de: Elementos.de.Proteção
-       subclasse.de: De.Mobilidade
-       subclasse.de: Conceitos
-       definição: "Guardacorpos de escadas, rampas e varandas: terminação do corrimão."
-       definición: "Barandillas para escaleras, rampas y balcones: terminación de la barandilla."
-       definition: "Railings for stairs, ramps and balconies: termination of the handrail."
-       classe.ifc: "[ IfcRailing ]"
-       categoria.revit: "[ OST_RailingTermination ]"
-       código.abnt: "[ 3E.08.04.10 ]"
-
-     - Class:
-       id: Guardacorpo.Escada
-       subclasse.de: Guardacorpos.Escadas
-       subclasse.de: Elementos.de.Proteção
-       subclasse.de: De.Mobilidade
-       subclasse.de: Conceitos
-       definição: "Guardacorpo da escada ou varandas."
-       definición: "Barandilla de escalera o balcones"
-       definition: "Stair railing or balconies."
-       classe.ifc: "[ IfcRailing ]"
-       categoria.revit: "[ OST_StairsRailing ]"
-       código.abnt: "[ 3E.08.04.10 ]"
-
-     - Class:
-       id: Guardacorpo.Escada.Projeção
-       subclasse.de: Guardacorpos.Escadas
-       subclasse.de: Elementos.de.Proteção
-       subclasse.de: De.Mobilidade
-       subclasse.de: Conceitos
-       definição: "Guardacorpo da escadas ou varandas projeção."
-       definición: "Barandilla de escalera o balcones de proyección"
-       definition: "Railing of the stairs or projection balconies."
-       classe.ifc: "[ IfcRailing ]"
-       categoria.revit: "[ OST_StairsRailingAboveCut ]"
-       código.abnt: "[ 3E.08.04.10 ]"
-
-     - Class:
-       id: Guardacorpo.Escada.Balaústre
-       subclasse.de: Guardacorpos.Escadas
-       subclasse.de: Elementos.de.Proteção
-       subclasse.de: De.Mobilidade
-       subclasse.de: Conceitos
-       definição: "Guardacorpo balaústre."
-       definición: "Balaustre de la barandilla"
-       definition: "Baluster railing."
-       classe.ifc: "[ IfcRailingBALUSTRADE ]"
-       categoria.revit: "[ OST_StairsRailingBaluster ]"
-       código.abnt: "[ 3E.08.04.10 ]"
-
-     - Class:
-       id: Guardacorpo.Escada.Corrimão
-       subclasse.de: Guardacorpos.Escadas
-       subclasse.de: Elementos.de.Proteção
-       subclasse.de: De.Mobilidade
-       subclasse.de: Conceitos
-       definição: "Guardacorpo corrimão."
-       definición: "Pasamanos de la barandilla"
-       definition: "Handrail railing."
-       classe.ifc: "[ IfcRailingHANDRAIL ]"
-       categoria.revit: "[ OST_StairsRailingRail ]"
-       código.abnt: "[ 3E.08.04.10 ]"
-
-     - Class:
-       id: Guardacorpo.Rampa
-       subclasse.de: Guardacorpos.Rampas
-       subclasse.de: Elementos.de.Proteção
-       subclasse.de: De.Mobilidade
-       subclasse.de: Conceitos
-       definição: "Guardacorpo da escada ou varandas."
-       definición: "Barandilla de escalera o balcones"
-       definition: "Stair railing or balconies."
-       classe.ifc: "[ IfcRailing ]"
-       categoria.revit: "[ OST_StairsRailing ]"
-       código.abnt: "[ 3E.08.04.10 ]"
-
-     - Class:
-       id: Guardacorpo.Rampa.Projeção
-       subclasse.de: Guardacorpos.Rampas
-       subclasse.de: Elementos.de.Proteção
-       subclasse.de: De.Mobilidade
-       subclasse.de: Conceitos
-       definição: "Guardacorpo da escadas ou varandas projeção."
-       definición: "Barandilla de escalera o balcones de proyección"
-       definition: "Railing of the stairs or projection balconies."
-       classe.ifc: "[ IfcRailing ]"
-       categoria.revit: "[ OST_StairsRailingAboveCut ]"
-       código.abnt: "[ 3E.08.04.10 ]"
-
-     - Class:
-       id: Guardacorpo.Rampa.Balaústre
-       subclasse.de: Guardacorpos.Rampas
-       subclasse.de: Elementos.de.Proteção
-       subclasse.de: De.Mobilidade
-       subclasse.de: Conceitos
-       definição: "Guardacorpo balaústre."
-       definición: "Balaustre de la barandilla"
-       definition: "Baluster railing."
-       classe.ifc: "[ IfcRailingBALUSTRADE ]"
-       categoria.revit: "[ OST_StairsRailingBaluster ]"
-       código.abnt: "[ 3E.08.04.10 ]"
-
-     - Class:
-       id: Guardacorpo.Rampa.Corrimão
-       subclasse.de: Guardacorpos.Rampas
-       subclasse.de: Elementos.de.Proteção
-       subclasse.de: De.Mobilidade
-       subclasse.de: Conceitos
-       definição: "Guardacorpo corrimão."
-       definición: "Pasamanos de la barandilla"
-       definition: "Handrail railing."
-       classe.ifc: "[ IfcRailingHANDRAIL ]"
-       categoria.revit: "[ OST_StairsRailingRail ]"
-       código.abnt: "[ 3E.08.04.10 ]"
-
-     - Class:
-       id: Guardacorpo.Varanda
-       subclasse.de: Guardacorpos.Varandas
-       subclasse.de: Elementos.de.Proteção
-       subclasse.de: De.Mobilidade
-       subclasse.de: Conceitos
-       definição: "Guardacorpo da escada ou varandas."
-       definición: "Barandilla de escalera o balcones"
-       definition: "Stair railing or balconies."
-       classe.ifc: "[ IfcRailing ]"
-       categoria.revit: "[ OST_StairsRailing ]"
-       código.abnt: "[ 3E.08.04.10 ]"
-
-     - Class:
-       id: Guardacorpo.Varanda.Projeção
-       subclasse.de: Guardacorpos.Varandas
-       subclasse.de: Elementos.de.Proteção
-       subclasse.de: De.Mobilidade
-       subclasse.de: Conceitos
-       definição: "Guardacorpo da escadas ou varandas projeção."
-       definición: "Barandilla de escalera o balcones de proyección"
-       definition: "Railing of the stairs or projection balconies."
-       classe.ifc: "[ IfcRailing ]"
-       categoria.revit: "[ OST_StairsRailingAboveCut ]"
-       código.abnt: "[ 3E.08.04.10 ]"
-
-     - Class:
-       id: Guardacorpo.Varanda.Balaústre
-       subclasse.de: Guardacorpos.Varandas
-       subclasse.de: Elementos.de.Proteção
-       subclasse.de: De.Mobilidade
-       subclasse.de: Conceitos
-       definição: "Guardacorpo balaústre."
-       definición: "Balaustre de la barandilla"
-       definition: "Baluster railing."
-       classe.ifc: "[ IfcRailingBALUSTRADE ]"
-       categoria.revit: "[ OST_StairsRailingBaluster ]"
-       código.abnt: "[ 3E.08.04.10 ]"
-
-     - Class:
-       id: Guardacorpo.Varanda.Corrimão
-       subclasse.de: Guardacorpos.Varandas
-       subclasse.de: Elementos.de.Proteção
-       subclasse.de: De.Mobilidade
-       subclasse.de: Conceitos
-       definição: "Guardacorpo corrimão."
-       definición: "Pasamanos de la barandilla"
-       definition: "Handrail railing."
-       classe.ifc: "[ IfcRailingHANDRAIL ]"
-       categoria.revit: "[ OST_StairsRailingRail ]"
-       código.abnt: "[ 3E.08.04.10 ]"
-
-     - Class:
-       id: Guardacorpo.Sistema
-       subclasse.de: Guardacorpos.Sistemas
-       subclasse.de: Elementos.de.Proteção
-       subclasse.de: De.Mobilidade
-       subclasse.de: Conceitos
-       definição: "Guardacorpos de escadas, rampas e varandas: sistema de corrimão."
-       definición: "Barandillas para escaleras, rampas y balcones: sistema de pasamanos."
-       definition: "Railings for stairs, ramps and balconies: handrail system."
-       classe.ifc: "[ IfcRailing ]"
-       categoria.revit: "[ OST_RailingSystem ]"
-       código.abnt: "[ 3E.08.04.10 ]"
-
-     - Class:
-       id: Guardacorpo.Balaustre
-       subclasse.de: Guardacorpos.Sistemas
-       subclasse.de: Elementos.de.Proteção
-       subclasse.de: De.Mobilidade
-       subclasse.de: Conceitos
-       definição: "Guardacorpos de escadas, rampas e varandas: sistema de balaústre."
-       definición: "Barandillas para escaleras, rampas y balcones: sistema de balaustres."
-       definition: "Railings for stairs, ramps and balconies: baluster system."
-       classe.ifc: "[ IfcRailingBALUSTRADE ]"
-       categoria.revit: "[ OST_RailingSystemBaluster ]"
-       código.abnt: "[ 3E.08.04.10 ]"
-
-     - Class:
-       id: Guardacorpo.Corrimão
-       subclasse.de: Guardacorpos.Sistemas
-       subclasse.de: Elementos.de.Proteção
-       subclasse.de: De.Mobilidade
-       subclasse.de: Conceitos
-       definição: "Guardacorpos de escadas, rampas e varandas: corrimão."
-       definición: "Barandillas para escaleras, rampas y balcones: pasamanos."
-       definition: "Railings for stairs, ramps and balconies: handrails."
-       classe.ifc: "[ IfcRailingHANDRAIL ]"
-       categoria.revit: "[ OST_RailingSystemHandRail ]"
-       código.abnt: "[ 3E.08.04.10 ]"
-
-     - Class:
-       id: Guardacorpo.Suporte
-       subclasse.de: Guardacorpos.Sistemas
-       subclasse.de: Elementos.de.Proteção
-       subclasse.de: De.Mobilidade
-       subclasse.de: Conceitos
-       definição: "Guardacorpos de escadas, rampas e varandas: grampo do corrimão."
-       definición: "Barandillas para escaleras, rampas y balcones: abrazadera de pasamanos."
-       definition: "Railings for stairs, ramps and balconies: handrail clamp."
-       classe.ifc: "[ IfcRailingHANDRAIL ]"
-       categoria.revit: "[ OST_RailingSystemHandRailBracket ]"
-       código.abnt: "[ 3E.08.04.10 ]"
-
-     - Class:
-       id: Guardacorpo.Acessório
-       subclasse.de: Guardacorpos.Sistemas
-       subclasse.de: Elementos.de.Proteção
-       subclasse.de: De.Mobilidade
-       subclasse.de: Conceitos
-       definição: "Guardacorpos de escadas, rampas e varandas: acessório do corrimão."
-       definición: "Barandillas para escaleras, rampas y balcones: accesorio de pasamanos."
-       definition: "Railings for stairs, ramps and balconies: handrail accessory."
-       classe.ifc: "[ IfcRailing ]"
-       categoria.revit: "[ OST_RailingSystemHardware ]"
-       código.abnt: "[ 3E.08.04.10 ]"
-
-     - Class:
-       id: Guardacorpo.Painel
-       subclasse.de: Guardacorpos.Sistemas
-       subclasse.de: Elementos.de.Proteção
-       subclasse.de: De.Mobilidade
-       subclasse.de: Conceitos
-       definição: "Guardacorpos de escadas, rampas e varandas: painel do corrimão."
-       definición: "Barandillas para escaleras, rampas y balcones: panel de barandilla."
-       definition: "Railings for stairs, ramps and balconies: handrail panel."
-       classe.ifc: "[ IfcRailing ]"
-       categoria.revit: "[ OST_RailingSystemPanel ]"
-       código.abnt: "[ 3E.08.04.10 ]"
-
-     - Class:
-       id: Guardacorpo.Poste
-       subclasse.de: Guardacorpos.Sistemas
-       subclasse.de: Elementos.de.Proteção
-       subclasse.de: De.Mobilidade
-       subclasse.de: Conceitos
-       definição: "Guardacorpos de escadas, rampas e varandas: poste do corrimão."
-       definición: "Barandillas para escaleras, rampas y balcones: poste de pasamanos."
-       definition: "Railings for stairs, ramps and balconies: handrail post."
-       classe.ifc: "[ IfcRailingBALUSTRADE ]"
-       categoria.revit: "[ OST_RailingSystemPost ]"
-       código.abnt: "[ 3E.08.04.10 ]"
-
-     - Class:
-       id: Guardacorpo.Trilho
-       subclasse.de: Guardacorpos.Sistemas
-       subclasse.de: Elementos.de.Proteção
-       subclasse.de: De.Mobilidade
-       subclasse.de: Conceitos
-       definição: "Guardacorpos de escadas, rampas e varandas: trilho do corrimão."
-       definición: "Barandillas para escaleras, rampas y balcones: barandilla de barandilla."
-       definition: "Railings for stairs, ramps and balconies: railing rail."
-       classe.ifc: "[ IfcRailingHANDRAIL ]"
-       categoria.revit: "[ OST_RailingSystemRail ]"
-       código.abnt: "[ 3E.08.04.10 ]"
-
-     - Class:
-       id: Guardacorpo.Segmento
-       subclasse.de: Guardacorpos.Sistemas
-       subclasse.de: Elementos.de.Proteção
-       subclasse.de: De.Mobilidade
-       subclasse.de: Conceitos
-       definição: "Guardacorpos de escadas, rampas e varandas: segmento do corrimão."
-       definición: "Barandillas para escaleras, rampas y balcones: segmento de barandilla."
-       definition: "Railings for stairs, ramps and balconies: handrail segment."
-       classe.ifc: "[ IfcRailing ]"
-       categoria.revit: "[ OST_RailingSystemSegment ]"
-       código.abnt: "[ 3E.08.04.10 ]"
-
-     - Class:
-       id: Guardacorpo.Finalização
-       subclasse.de: Guardacorpos.Sistemas
-       subclasse.de: Elementos.de.Proteção
-       subclasse.de: De.Mobilidade
-       subclasse.de: Conceitos
-       definição: "Guardacorpos de escadas, rampas e varandas: terminação do corrimão."
-       definición: "Barandillas para escaleras, rampas y balcones: terminación de la barandilla."
-       definition: "Railings for stairs, ramps and balconies: termination of the handrail."
-       classe.ifc: "[ IfcRailing ]"
-       categoria.revit: "[ OST_RailingSystemTermination ]"
-       código.abnt: "[ 3E.08.04.10 ]"
-
-     - Class:
-       id: Guardacorpo.Trilho.Superior
-       subclasse.de: Guardacorpos.Sistemas
-       subclasse.de: Elementos.de.Proteção
-       subclasse.de: De.Mobilidade
-       subclasse.de: Conceitos
-       definição: "Guardacorpos de escadas, rampas e varandas: corrimão superior."
-       definición: "Barandillas para escaleras, rampas y balcones: pasamanos superiores."
-       definition: "Railings for stairs, ramps and balconies: upper handrails."
-       classe.ifc: "[ IfcRailingHANDRAIL ]"
-       categoria.revit: "[ OST_RailingSystemTopRail ]"
-       código.abnt: "[ 3E.08.04.10 ]"
-
-     - Class:
-       id: Guardacorpo.Transição
-       subclasse.de: Guardacorpos.Sistemas
-       subclasse.de: Elementos.de.Proteção
-       subclasse.de: De.Mobilidade
-       subclasse.de: Conceitos
-       definição: "Guardacorpos de escadas, rampas e varandas: transição do corrimão."
-       definición: "Barandillas de escaleras, rampas y balcones: transición de la barandilla."
-       definition: "Railings of stairs, ramps and balconies: transition of the handrail."
-       classe.ifc: "[ IfcRailing ]"
-       categoria.revit: "[ OST_RailingSystemTransition ]"
-       código.abnt: "[ 3E.08.04.10 ]"
-
-     - Class:
-       id: Rampa.Convencional
-       subclasse.de: Rampas
-       subclasse.de: Elementos.de.Circulação
-       subclasse.de: De.Mobilidade
-       subclasse.de: Conceitos
-       definição: "Rampa é uma passagem inclinada que proporciona uma ligação de circulação para pessoas ou veículos. Para ABNT NBR 9050 de acessibilidade a inclinação longitudinal máxima de 8,33% (1:12) em novos projetos."
-       definición: "Una rampa es una pasarela inclinada que proporciona un enlace de tráfico para personas o vehículos. Para ABNT NBR 9050 de acesibilidad la inclinación longitudinal máxima de 8,33% (1:12) en nuevos proyectos."
-       definition: "A ramp is an inclined walkway that provides a traffic link for people or vehicles. For ABNT NBR 9050 of accessibility the maximum longitudinal inclination of 8.33% (1:12) in new projects."
-       classe.ifc: "[ IfcRamp ]"
-       categoria.revit: "[ OST_Ramps ]"
-       código.abnt: "[ 3E.08.06.02 ]"
-
-     - Class:
-       id: Rampa.Reta
-       subclasse.de: Rampas
-       subclasse.de: Elementos.de.Circulação
-       subclasse.de: De.Mobilidade
-       subclasse.de: Conceitos
-       definição: "Rampa reta composta por um lance único."
-       definición: "Rampa recta compuesta por un trecho."
-       definition: "Straight ramp consisting of a single flight."
-       classe.ifc: "[ IfcRampSTRAIGHT_RUN_RAMP ]"
-       categoria.revit: "[ OST_Ramps ]"
-       código.abnt: "[ 3E.08.06.02 ]"
-
-     - Class:
-       id: Rampa.Reta.2.Lances
-       subclasse.de: Rampas
-       subclasse.de: Elementos.de.Circulação
-       subclasse.de: De.Mobilidade
-       subclasse.de: Conceitos
-       definição: "Rampa reta composta por dois lances retos alinhados com patamar intermediário."
-       definición: "Rampa recta compuesta por dos trechos alineados con descanso intermediário."
-       definition: "Straight ramp composed of two straight flights aligned with an intermediate landing."
-       classe.ifc: "[ IfcRampTWO_STRAIGHT_RUN_RAMP ]"
-       categoria.revit: "[ OST_Ramps ]"
-       código.abnt: "[ 3E.08.06.02 ]"
-
-     - Class:
-       id: Rampa.Espiral
-       subclasse.de: Rampas
-       subclasse.de: Elementos.de.Circulação
-       subclasse.de: De.Mobilidade
-       subclasse.de: Conceitos
-       definição: "Rampa com formato circular ou elíptico."
-       definición: "Rampa con formato circular o elíptico."
-       definition: "Ramp with circular or elliptical shape."
-       classe.ifc: "[ IfcRampSPIRAL_RAMP ]"
-       categoria.revit: "[ OST_Ramps ]"
-       código.abnt: "[ 3E.08.06.02 ]"
-
-     - Class:
-       id: Rampa.U
-       subclasse.de: Rampas
-       subclasse.de: Elementos.de.Circulação
-       subclasse.de: De.Mobilidade
-       subclasse.de: Conceitos
-       definição: "Rampa fazendo uma volta de 180°, consistindo em dois lances retos conectados por um único patamar de descanso."
-       definición: "Rampa de um retorno de 180°, consistiendo en dos trechos rectos conectados por un único descanso."
-       definition: "Ramp making a 180° turn, consisting of two straight flights connected by a single resting landing."
-       classe.ifc: "[ IfcRampHALF_TURN_RAMP ]"
-       categoria.revit: "[ OST_Ramps ]"
-       código.abnt: "[ 3E.08.06.02 ]"
-
-     - Class:
-       id: Rampa.U.Longa
-       subclasse.de: Rampas
-       subclasse.de: Elementos.de.Circulação
-       subclasse.de: De.Mobilidade
-       subclasse.de: Conceitos
-       definição: "Rampa fazendo uma volta de 180°, consistindo em três lances retos conectados por dois patamares de descanso."
-       definición: "Rampa de um retorno de 180°, consistindo en tres trechos rectos conectados por dos descansos."
-       definition: "Ramp making a 180° turn, consisting of three straight flights connected by two rest landings."
-       classe.ifc: "[ IfcRampTWO_QUARTER_TURN_RAMP ]"
-       categoria.revit: "[ OST_Ramps ]"
-       código.abnt: "[ 3E.08.06.02 ]"
-
-     - Class:
-       id: Rampa.L
-       subclasse.de: Rampas
-       subclasse.de: Elementos.de.Circulação
-       subclasse.de: De.Mobilidade
-       subclasse.de: Conceitos
-       definição: "Rampa fazendo uma curva de 90 °, consistindo em dois lances retos conectados por um patamar de descanso."
-       definición: "Rampa en 90°, consistiendo en dos trechos rectos conectados por un descanso."
-       definition: "Ramp making a 90° turn, consisting of two straight flights connected by a resting landing."
-       classe.ifc: "[ IfcRampQUARTER_TURN_RAMP ]"
-       categoria.revit: "[ OST_Ramps ]"
-       código.abnt: "[ 3E.08.06.02 ]"
-
-     - Class:
-       id: Rampa.Incompleta
-       subclasse.de: Rampas
-       subclasse.de: Elementos.de.Circulação
-       subclasse.de: De.Mobilidade
-       subclasse.de: Conceitos
-       definição: "Rampas: incompletas."
-       definición: "Rampas: incompletas."
-       definition: "Ramps: incomplete."
-       classe.ifc: "[ IfcBuildingElementProxy ]"
-       categoria.revit: "[ OST_RampsIncomplete ]"
-       código.abnt: "[ 3E.08.06.02 ]"
-
-     - Class:
-       id: Rampa.Suporte.Lateral
-       subclasse.de: Rampas
-       subclasse.de: Elementos.de.Circulação
-       subclasse.de: De.Mobilidade
-       subclasse.de: Conceitos
-       definição: "Rampas: suporte lateral."
-       definición: "Rampas: suporte lateral."
-       definition: "Ramps: Side support."
-       classe.ifc: "[ IfcBuildingElementProxy ]"
-       categoria.revit: "[ OST_RampsStringer ]"
-       código.abnt: "[ 3E.08.06.02 ]"
-
-     - Class:
-       id: Rampa.Suporte.Lateral.Projeção
-       subclasse.de: Rampas
-       subclasse.de: Elementos.de.Circulação
-       subclasse.de: De.Mobilidade
-       subclasse.de: Conceitos
-       definição: "Rampas: suporte lateral projeção cortada."
-       definición: "Rampas: suporte lateral projección cortada."
-       definition: "Ramps: side projection support cut out."
-       classe.ifc: "[ IfcBuildingElementProxy ]"
-       categoria.revit: "[ OST_RampsStringerAboveCut ]"
-       código.abnt: "[ 3E.08.06.02 ]"
-
-     - Class:
-       id: Lance.Rampa
-       subclasse.de: Rampas
-       subclasse.de: Elementos.de.Circulação
-       subclasse.de: De.Mobilidade
-       subclasse.de: Conceitos
-       definição: "Trecho reto contínuo de rampa entre dois patamares."
-       definición: "Trecho recto continuo de rampa entre dos descansos."
-       definition: "Continuous straight stretch of ramp between two levels."
-       classe.ifc: "[ IfcRampFlight ]"
-       categoria.revit: "[ OST_Ramps ]"
-       código.abnt: "[ 3E.08.06.02 ]"
-
-     - Class:
-       id: Lance.Curvo.Rampa
-       subclasse.de: Rampas
-       subclasse.de: Elementos.de.Circulação
-       subclasse.de: De.Mobilidade
-       subclasse.de: Conceitos
-       definição: "Trecho curvo contínuo de rampa entre dois patamares."
-       definición: "Trecho curvo continuo de rampa entre dos descansos."
-       definition: "Continuous curved section of ramp between two levels."
-       classe.ifc: "[ IfcRampFlightSPIRAL"
-       categoria.revit: "[ OST_Ramps ]"
-       código.abnt: "[ 3E.08.06.02 ]"
-
-     - Class:
-       id: Lance.Reto.Rampa
-       subclasse.de: Rampas
-       subclasse.de: Elementos.de.Circulação
-       subclasse.de: De.Mobilidade
-       subclasse.de: Conceitos
-       definição: "Lance de rampa reto."
-       definición: "Trecho de rampa recto."
-       definition: "Straight ramp throw."
-       classe.ifc: "[ IfcRampFlightSTRAIGHT ]"
-       categoria.revit: "[ OST_Ramps ]"
-       código.abnt: "[ 3E.08.06.02 ]"
-
-     - Class:
-       id: Projeção.Rampa
-       subclasse.de: Rampas.Símbolos
-       subclasse.de: Elementos.Simbólicos
-       subclasse.de: De.Mobilidade
-       subclasse.de: Conceitos
-       definição: "Rampas: projeção cortada."
-       definición: "Rampas: projección cortada."
-       definition: "Ramps: Cut projection."
-       classe.ifc: "[ IfcBuildingElementProxy ]"
-       categoria.revit: "[ OST_RampsAboveCut ]"
-       código.abnt: "[ 3E.08.06.02 ]"
-
-     - Class:
-       id: Seta.Desce.Rampa
-       subclasse.de: Rampas.Símbolos
-       subclasse.de: Elementos.Simbólicos
-       subclasse.de: De.Mobilidade
-       subclasse.de: Conceitos
-       definição: "Rampas: seta de descida."
-       definición: "Rampas: flecha de bajada."
-       definition: "Ramps: downhill arrow."
-       classe.ifc: "[ IfcBuildingElementProxy ]"
-       categoria.revit: "[ OST_RampsDownArrow ]"
-       código.abnt: "[ 3E.08.06.02 ]"
-
-     - Class:
-       id: Seta.Sobe.Rampa
-       subclasse.de: Rampas.Símbolos
-       subclasse.de: Elementos.Simbólicos
-       subclasse.de: De.Mobilidade
-       subclasse.de: Conceitos
-       definição: "Rampas: seta de subida."
-       definición: "Rampas: flecha de subida."
-       definition: "Ramps: Up arrow."
-       classe.ifc: "[ IfcBuildingElementProxy ]"
-       categoria.revit: "[ OST_RampsUpArrow ]"
-       código.abnt: "[ 3E.08.06.02 ]"
-
-     - Class:
-       id: Texto.Desce.Rampa
-       subclasse.de: Rampas.Símbolos
-       subclasse.de: Elementos.Simbólicos
-       subclasse.de: De.Mobilidade
-       subclasse.de: Conceitos
-       definição: "Rampas: texto de descida."
-       definición: "Rampas: texto de bajada."
-       definition: "Ramps: Downhill text."
-       classe.ifc: "[ IfcBuildingElementProxy ]"
-       categoria.revit: "[ OST_RampsDownText ]"
-       código.abnt: "[ 3E.08.06.02 ]"
-
-     - Class:
-       id: Texto.Sobe.Rampa
-       subclasse.de: Rampas.Símbolos
-       subclasse.de: Elementos.Simbólicos
-       subclasse.de: De.Mobilidade
-       subclasse.de: Conceitos
-       definição: "Rampas: texto de subida."
-       definición: "Rampas: texto de subida."
-       definition: "Ramps: Ascent text."
-       classe.ifc: "[ IfcBuildingElementProxy ]"
-       categoria.revit: "[ OST_RampsUpText ]"
-       código.abnt: "[ 3E.08.06.02 ]"
-
-     - Class:
-       id: Caminho.Nós
-       subclasse.de: Trajetos
-       subclasse.de: Elementos.de.Trajetos
-       subclasse.de: De.Mobilidade
-       subclasse.de: Conceitos
-       definição: "Layout - Nodos"
-       definición: "Disposición - Nodos"
-       definition: "Layout - Nodes"
-       classe.ifc: "[ IfcAnnotation ]"
-       categoria.revit: "[ OST_LayoutNodes ]"
-       código.abnt: "null"
-
-     - Class:
-       id: Caminho.Trajeto
-       subclasse.de: Trajetos
-       subclasse.de: Elementos.de.Trajetos
-       subclasse.de: De.Mobilidade
-       subclasse.de: Conceitos
-       definição: "Layout - Bases do caminho"
-       definición: "Diseño - Bases de Ruta"
-       definition: "Layout - Bases of the path"
-       classe.ifc: "[ IfcAnnotation ]"
-       categoria.revit: "[ OST_PathOfTravelLines ]"
-       código.abnt: "null"
-
-     - Class:
-       id: Caminho.Tubulação
-       subclasse.de: Trajetos
-       subclasse.de: Elementos.de.Trajetos
-       subclasse.de: De.Mobilidade
-       subclasse.de: Conceitos
-       definição: "Layout - Bases do trazado de tubulações"
-       definición: "Diseño - Conceptos básicos sobre la disposición de tuberías"
-       definition: "Layout - Bases of the pipe brought"
-       classe.ifc: "[ IfcAnnotation ]"
-       categoria.revit: "[ OST_LayoutPathBase_Pipings ]"
-       código.abnt: "null"
-
-     - Class:
-       id: Escada
-       subclasse.de: Circulações.Verticais
-       subclasse.de: Circulações.Projetadas
-       subclasse.de: De.Circulação
-       subclasse.de: Projeto
-       definição: "Escada existente no prédio."
-       definición: "Escalera existente en el edificio."
-       definition: "Existing staircase in the building."
-       classe.ifc: "[ IfcStair ]"
-       categoria.revit: "[ OST_Stairs ]"
-       código.abnt: "[ 3E.08.06.04 ]"
-
-     - Class:
-       id: Elevador
-       subclasse.de: Circulações.Verticais
-       subclasse.de: Circulações.Projetadas
-       subclasse.de: De.Circulação
-       subclasse.de: Projeto
-       definição: "Elevador existente no prédio."
-       definición: "Ascensor existente en el edificio."
-       definition: "Existing elevator in the building."
-       classe.ifc: "[ IfcTransportElementELEVATOR ]"
-       categoria.revit: "[ MechanicalEquipment : OST_VerticalCirculation ]"
-       código.abnt: "[ 3E.08.06.10.02 ]"
-
-     - Class:
-       id: Plataforma
-       subclasse.de: Circulações.Verticais
-       subclasse.de: Circulações.Projetadas
-       subclasse.de: De.Circulação
-       subclasse.de: Projeto
-       definição: "Plataforma de elevação existente no prédio."
-       definición: "Plataforma elevadora existente en el edificio."
-       definition: "Lifting platform in the building."
-       classe.ifc: "[ IfcTransportElementELEVATOR ]"
-       categoria.revit: "[ MechanicalEquipment : OST_VerticalCirculation ]"
-       código.abnt: "[ 3E.08.06.10.02 ]"
-
-     - Class:
-       id: Rampa
-       subclasse.de: Circulações.Verticais
-       subclasse.de: Circulações.Projetadas
-       subclasse.de: De.Circulação
-       subclasse.de: Projeto
-       definição: "Rampa existente no prédio."
-       definición: "Rampa existente en el edificio."
-       definition: "Existing ramp in the building."
-       classe.ifc: "[ IfcRamp ]"
-       categoria.revit: "[ OST_Ramps ]"
-       código.abnt: "[ 3E.08.06.02 ]"
-
-     - Class:
-       id: Função.Auxiliar
-       subclasse.de: API.Método
-       subclasse.de: API.Macros
-       subclasse.de: API.Plataforma
-       subclasse.de: API
-       definição: "Define uma Função Auxiliar (helper) numa aplicação"
-       definición: "Defina un rol de ayudante en una aplicación"
-       definition: "Define a Helper Role in an application"
-
-     - Class:
-       id: Função.Global
-       subclasse.de: API.Método
-       subclasse.de: API.Macros
-       subclasse.de: API.Plataforma
-       subclasse.de: API
-       definição: "Define uma Função Global numa aplicação"
-       definición: "Defina un rol global en una aplicación"
-       definition: "Define a Global Role in an application"
-
-     - Class:
-       id: Função.Local
-       subclasse.de: API.Método
-       subclasse.de: API.Macros
-       subclasse.de: API.Plataforma
-       subclasse.de: API
-       definição: "Define uma Função Local numa aplicação"
-       definición: "Defina un rol local en una aplicación"
-       definition: "Define a Local Role in an application"
-
-     - Class:
-       id: Função.Filtro
-       subclasse.de: API.Método
-       subclasse.de: API.Macros
-       subclasse.de: API.Plataforma
-       subclasse.de: API
-       definição: "Define uma Função para filtrar objetos numa aplicação"
-       definición: "Defina una función para filtrar objetos en una aplicación"
-       definition: "Define a Function to filter objects in an application"
-
-     - Class:
-       id: Bloco.de.Código
-       subclasse.de: API.Método.Visual
-       subclasse.de: API.Macros.Visuais
-       subclasse.de: API.Plataforma
-       subclasse.de: API
-       definição: "Define um Código escrito em sistemas de programação visual"
-       definición: "Define un código escrito en sistemas de programación visual"
-       definition: "Defines a Code written in visual programming systems"
-
-Individuals:
-     - Individual:
-       id: Rampa.Padrão
-       type: Rampa.Reta
-       Facts:
-             descrição: "Um tipo de escada conceitual"
-
-     - Individual:
-       id: Rampa.Veicular
-       type: Rampa.Espiral
-       Facts:
-             descrição: "Um tipo de escada conceitual"
-
-     - Individual:
-       id: EscadaPpal
-       type: Escada.Curva
-       Facts:
-             descrição: "Um tipo de escada conceitual"
-
-     - Individual:
-       id: EscadasInc
-       type: Escada.U
-       Facts:
-             descrição: "Um tipo de escada conceitual"
-
-     - Individual:
-       id: Proj_A
-       type: Projeto
-       Facts:
-             descrição: "O projeto concreto"
-             nome: "Projeto A"
-             código: "PRJ01"
-
-     - Individual:
-       id: Prj_Circ
-       type: De.Circulação
-       Facts:
-             é.pertencente.a: "Proj_A"
-             descrição: "O projeto de circulação concreto"
-             nome: "Layout de circulação do projeto"
-             código: "PRJCIRC"
-
-     - Individual:
-       id: Escada.Hall_01
-       type: Escada
-       Facts:
-             é.dentro.de: "Proj_A"
-             é.tipo: "EscadaPpal"
-             descrição: "A escada do Hall"
-             nome: "Escada do Hall"
-             código: "ESC_01"
-             categoria.revit: "[ OST_Stairs ]"
-             classe.ifc: "[ IfcStair ]"
+  Informação:
+          Autor: "Prof. José Luis Menegotto DEG/POLI/UFRJ"
+          Organização: "Escola Politécnica da UFRJ"
+          DataHora: "29/11/2026 11:32:25"
+          Explicação: "Formalizar elementos do projeto BIM. Ontologia de Elementos de Circulação como Escadas, Rampas, Elevadores e seus elementos associados como corrimões."
+          Explicación: "Formalizar los elementos de diseño BIM. Ontología de los elementos de circulación como escaleras, rampas, ascensores y sus elementos asociados como barandillas."
+          Explanation: "Formalize BIM design elements. Ontology of Circulation Elements such as Stairs, Ramps, Elevators and their associated elements such as handrails."
+
+  Classes:
+    Classe: "Erro"
+          Hierarquia:
+             Niv1: "Conceitos"
+             Niv2: "Errados"
+             Niv3: "Erros.de.Preenchimento"
+             Niv4: "Erro.de.Preenchimento"
+          Definição:
+             pt: "Classe para acumular os erros."
+             es: "Clase para acumular los errores"
+             en: "Class to accumulate errors"
+
+    Classe: "Acessibilidade"
+          Hierarquia:
+             Niv1: "Conceitos"
+             Niv2: "De.Mobilidade"
+             Niv3: "Requisitos.Normativos"
+             Niv4: "Parâmetros.Normativos"
+          Definição:
+             pt: "Valor de inclinação da rampa"
+             es: "Valor de inclinación de la rampa"
+             en: "Ramp slope value"
+
+    Classe: "Elevador.Hidráulico"
+          Hierarquia:
+             Niv1: "Conceitos"
+             Niv2: "De.Mobilidade"
+             Niv3: "Elementos.de.Circulação"
+             Niv4: "Elevadores"
+          Definição:
+             pt: "Elevador para poucos andares sem transporte de cargas pesadas"
+             es: "Ascensor para pocos pisos sin transporte de cargas pesadas"
+             en: "Elevator to a few floors without carrying heavy loads"
+          Elementos:
+             categoria.revit: "[ MechanicalEquipment : OST_VerticalCirculation ]"
+             classe.ifc: "[ IfcTransportElementELEVATOR ]"
+          Códigos:
+             código.abnt: "[ 3E.08.06.06 ]"
+
+    Classe: "Elevador.Convencional"
+          Hierarquia:
+             Niv1: "Conceitos"
+             Niv2: "De.Mobilidade"
+             Niv3: "Elementos.de.Circulação"
+             Niv4: "Elevadores"
+          Definição:
+             pt: "Elevador é um equipamento mecânico para uma ligação de circulação vertical para pessoas, veículos ou produtos."
+             es: "Ascensor es um equipo mecánico para establecer conexión de circulación vertical para personas, vehículos o productos."
+             en: "Elevator is a mechanical equipment for a vertical circulation connection for people, vehicles or products."
+          Elementos:
+             categoria.revit: "[ MechanicalEquipment : OST_VerticalCirculation ]"
+             classe.ifc: "[ IfcTransportElementELEVATOR ]"
+          Códigos:
+             código.abnt: "[ 3E.08.06.06 ]"
+
+    Classe: "Elevador.MR"
+          Hierarquia:
+             Niv1: "Conceitos"
+             Niv2: "De.Mobilidade"
+             Niv3: "Elementos.de.Circulação"
+             Niv4: "Elevadores"
+          Definição:
+             pt: "Elevador de tração com casa de máquinas"
+             es: "Ascensor de tracción con sala de máquinas"
+             en: "Traction Elevator with Machine Room"
+          Elementos:
+             categoria.revit: "[ MechanicalEquipment : OST_VerticalCirculation ]"
+             classe.ifc: "[ IfcTransportElementELEVATOR ]"
+          Códigos:
+             código.abnt: "[ 3E.08.06.06 ]"
+
+    Classe: "Elevador.MRL"
+          Hierarquia:
+             Niv1: "Conceitos"
+             Niv2: "De.Mobilidade"
+             Niv3: "Elementos.de.Circulação"
+             Niv4: "Elevadores"
+          Definição:
+             pt: "Elevador com roldana de içamento sem casa de máquinas"
+             es: "Ascensor con sistema de izamiento mediante roldana y sin sala de máquinas"
+             en: "Elevator with hoisting pulley without machine room"
+          Elementos:
+             categoria.revit: "[ MechanicalEquipment : OST_VerticalCirculation ]"
+             classe.ifc: "[ IfcTransportElementELEVATOR ]"
+          Códigos:
+             código.abnt: "[ 3E.08.06.06 ]"
+
+    Classe: "Montacarga"
+          Hierarquia:
+             Niv1: "Conceitos"
+             Niv2: "De.Mobilidade"
+             Niv3: "Elementos.de.Circulação"
+             Niv4: "Elevadores"
+          Definição:
+             pt: "Montacarga é um equipamento mecânico para uma ligação de circulação vertical para equipamentos ou produtos."
+             es: "Ascensor es um equipo mecánico para establecer conexión de circulación vertical para equipamientos o productos."
+             en: "Load mount is a mechanical equipment for a vertical circulation connection for equipment or products."
+          Elementos:
+             categoria.revit: "[ MechanicalEquipment : OST_VerticalCirculation ]"
+             classe.ifc: "[ IfcTransportElementELEVATOR ]"
+          Códigos:
+             código.abnt: "[ 3E.08.06.06 ]"
+
+    Classe: "Plataforma.de.Elevação"
+          Hierarquia:
+             Niv1: "Conceitos"
+             Niv2: "De.Mobilidade"
+             Niv3: "Elementos.de.Circulação"
+             Niv4: "Elevadores"
+          Definição:
+             pt: "Plataforma de elevação"
+             es: "Plataforma"
+             en: "Lifting Platform"
+          Elementos:
+             categoria.revit: "[ MechanicalEquipment : OST_VerticalCirculation ]"
+             classe.ifc: "[ IfcTransportElementELEVATOR ]"
+          Códigos:
+             código.abnt: "[ 3E.08.06.10.02 ]"
+
+    Classe: "Plataforma.Articulada"
+          Hierarquia:
+             Niv1: "Conceitos"
+             Niv2: "De.Mobilidade"
+             Niv3: "Elementos.de.Circulação"
+             Niv4: "Elevadores"
+          Definição:
+             pt: "Plataforma de elevação articulada"
+             es: "Plataforma de elevación articulada"
+             en: "Articulated lifting platform"
+          Elementos:
+             categoria.revit: "[ MechanicalEquipment : OST_VerticalCirculation ]"
+             classe.ifc: "[ IfcTransportElementELEVATOR ]"
+          Códigos:
+             código.abnt: "[ 3E.08.06.10.02 ]"
+
+    Classe: "Plataforma.Cesto"
+          Hierarquia:
+             Niv1: "Conceitos"
+             Niv2: "De.Mobilidade"
+             Niv3: "Elementos.de.Circulação"
+             Niv4: "Elevadores"
+          Definição:
+             pt: "Plataforma de elevação com cesto"
+             es: "Plataforma de elevación con cesto"
+             en: "Basket lifting platform"
+          Elementos:
+             categoria.revit: "[ MechanicalEquipment : OST_VerticalCirculation ]"
+             classe.ifc: "[ IfcTransportElementELEVATOR ]"
+          Códigos:
+             código.abnt: "[ 3E.08.06.10.02 ]"
+
+    Classe: "Acessório.Maquinária"
+          Hierarquia:
+             Niv1: "Conceitos"
+             Niv2: "De.Mobilidade"
+             Niv3: "Elementos.de.Circulação"
+             Niv4: "Elevadores"
+          Definição:
+             pt: "Acessório Mecânico"
+             es: "Accesorio mecánico"
+             en: "Mechanical Accessory"
+          Elementos:
+             categoria.revit: "[ MechanicalEquipment ]"
+             classe.ifc: "[ IfcDiscreteAccessory ]"
+          Códigos:
+             código.abnt: "[ 3E.56 ]"
+
+    Classe: "Escada.Contorno"
+          Hierarquia:
+             Niv1: "Conceitos"
+             Niv2: "De.Mobilidade"
+             Niv3: "Elementos.de.Circulação"
+             Niv4: "Escadas"
+          Definição:
+             pt: "Escada Contorno"
+             es: "Escaleras: líneas externas."
+             en: "Contour Staircase"
+          Elementos:
+             categoria.revit: "[ OST_StairsOutlines ]"
+             classe.ifc: "[ IfcBuildingElementProxy ]"
+          Códigos:
              código.abnt: "[ 3E.08.06.04 ]"
 
-     - Individual:
-       id: Escada.Inc_01
-       type: Escada
-       Facts:
-             é.dentro.de: "Proj_A"
-             é.tipo: "EscadasInc"
-             descrição: "A escada de escape de incêndio"
-             nome: "Escada de escape"
-             código: "ESC_02"
-             categoria.revit: "[ OST_Stairs ]"
-             classe.ifc: "[ IfcStair ]"
+    Classe: "Escada.Contorno.Projeção"
+          Hierarquia:
+             Niv1: "Conceitos"
+             Niv2: "De.Mobilidade"
+             Niv3: "Elementos.de.Circulação"
+             Niv4: "Escadas"
+          Definição:
+             pt: "Escada Contorno Projeção"
+             es: "Escaleras: líneas exteriores por encima del corte."
+             en: "Stair Contour Projection"
+          Elementos:
+             categoria.revit: "[ OST_StairsOutlinesAboveCut ]"
+             classe.ifc: "[ IfcBuildingElementProxy ]"
+          Códigos:
              código.abnt: "[ 3E.08.06.04 ]"
 
-     - Individual:
-       id: Rampa.Ace_02
-       type: Rampa
-       Facts:
-             é.dentro.de: "Proj_A"
-             é.tipo: "Rampa.Padrão"
-             descrição: "A rampa acessível do térreo"
-             nome: "Rampa de acesso"
-             código: "RAM_01"
+    Classe: "Escada.Seta.Projeção"
+          Hierarquia:
+             Niv1: "Conceitos"
+             Niv2: "De.Mobilidade"
+             Niv3: "Elementos.de.Circulação"
+             Niv4: "Escadas"
+          Definição:
+             pt: "Escada Seta Projeção"
+             es: "Escaleras: línea de camino por encima del corte."
+             en: "Ladder Arrow Projection"
+          Elementos:
+             categoria.revit: "[ OST_StairsPathsAboveCut ]"
+             classe.ifc: "[ IfcBuildingElementProxy ]"
+          Códigos:
+             código.abnt: "[ 3E.08.06.04 ]"
+
+    Classe: "Escada.Degrau.Linha"
+          Hierarquia:
+             Niv1: "Conceitos"
+             Niv2: "De.Mobilidade"
+             Niv3: "Elementos.de.Circulação"
+             Niv4: "Escadas"
+          Definição:
+             pt: "Escada Degrau Linha"
+             es: "Escaleras: líneas de espejos."
+             en: "Stair Step Line"
+          Elementos:
+             categoria.revit: "[ OST_StairsRiserLines ]"
+             classe.ifc: "[ IfcBuildingElementProxy ]"
+          Códigos:
+             código.abnt: "[ 3E.08.06.04 ]"
+
+    Classe: "Escada.Degrau.Linha.Projeção"
+          Hierarquia:
+             Niv1: "Conceitos"
+             Niv2: "De.Mobilidade"
+             Niv3: "Elementos.de.Circulação"
+             Niv4: "Escadas"
+          Definição:
+             pt: "Escada Degrau Linha Projeção"
+             es: "Escaleras: líneas de espejo por encima del corte."
+             en: "Ladder Step Line Projection"
+          Elementos:
+             categoria.revit: "[ OST_StairsRiserLinesAboveCut ]"
+             classe.ifc: "[ IfcBuildingElementProxy ]"
+          Códigos:
+             código.abnt: "[ 3E.08.06.04 ]"
+
+    Classe: "Escada.Esboço.Limite"
+          Hierarquia:
+             Niv1: "Conceitos"
+             Niv2: "De.Mobilidade"
+             Niv3: "Elementos.de.Circulação"
+             Niv4: "Escadas"
+          Definição:
+             pt: "Escada Esboço Limite"
+             es: "Escaleras esbozadas: líneas de contorno."
+             en: "Ladder Outline Limit"
+          Elementos:
+             categoria.revit: "[ OST_StairsSketchBoundaryLines ]"
+             classe.ifc: "[ IfcBuildingElementProxy ]"
+          Códigos:
+             código.abnt: "[ 3E.08.06.04 ]"
+
+    Classe: "Escada.Esboço.Patamar"
+          Hierarquia:
+             Niv1: "Conceitos"
+             Niv2: "De.Mobilidade"
+             Niv3: "Elementos.de.Circulação"
+             Niv4: "Escadas"
+          Definição:
+             pt: "Escada Esboço Patamar"
+             es: "Escaleras esbozadas: líneas de rellano."
+             en: "Ladder Sketch Landing"
+          Elementos:
+             categoria.revit: "[ OST_StairsSketchLandingCenterLines ]"
+             classe.ifc: "[ IfcBuildingElementProxy ]"
+          Códigos:
+             código.abnt: "[ 3E.08.06.04 ]"
+
+    Classe: "Escada.Esboço.Caminho"
+          Hierarquia:
+             Niv1: "Conceitos"
+             Niv2: "De.Mobilidade"
+             Niv3: "Elementos.de.Circulação"
+             Niv4: "Escadas"
+          Definição:
+             pt: "Escada Esboço Caminho"
+             es: "Escaleras esbozadas: líneas de camino."
+             en: "Ladder Sketch Path"
+          Elementos:
+             categoria.revit: "[ OST_StairsSketchPathLines ]"
+             classe.ifc: "[ IfcBuildingElementProxy ]"
+          Códigos:
+             código.abnt: "[ 3E.08.06.04 ]"
+
+    Classe: "Escada.Esboço.Degraus"
+          Hierarquia:
+             Niv1: "Conceitos"
+             Niv2: "De.Mobilidade"
+             Niv3: "Elementos.de.Circulação"
+             Niv4: "Escadas"
+          Definição:
+             pt: "Escada Esboço Degraus"
+             es: "Escaleras esbozadas: líneas de espejos."
+             en: "Stair Sketch Steps"
+          Elementos:
+             categoria.revit: "[ OST_StairsSketchRiserLines ]"
+             classe.ifc: "[ IfcBuildingElementProxy ]"
+          Códigos:
+             código.abnt: "[ 3E.08.06.04 ]"
+
+    Classe: "Escada.Esboço.Lances"
+          Hierarquia:
+             Niv1: "Conceitos"
+             Niv2: "De.Mobilidade"
+             Niv3: "Elementos.de.Circulação"
+             Niv4: "Escadas"
+          Definição:
+             pt: "Escada Esboço Lances"
+             es: "Escaleras esbozadas: tirar líneas."
+             en: "Stair Sketch Flights"
+          Elementos:
+             categoria.revit: "[ OST_StairsSketchRunLines ]"
+             classe.ifc: "[ IfcBuildingElementProxy ]"
+          Códigos:
+             código.abnt: "[ 3E.08.06.04 ]"
+
+    Classe: "Escada.Suporte"
+          Hierarquia:
+             Niv1: "Conceitos"
+             Niv2: "De.Mobilidade"
+             Niv3: "Elementos.de.Circulação"
+             Niv4: "Escadas"
+          Definição:
+             pt: "Escada Suporte"
+             es: "Soporte de escalera"
+             en: "Ladder Support"
+          Elementos:
+             categoria.revit: "[ OST_StairsSupports ]"
+             classe.ifc: "[ IfcBuildingElementProxy ]"
+          Códigos:
+             código.abnt: "[ 3E.08.06.04 ]"
+
+    Classe: "Escada.Suporte.Lateral"
+          Hierarquia:
+             Niv1: "Conceitos"
+             Niv2: "De.Mobilidade"
+             Niv3: "Elementos.de.Circulação"
+             Niv4: "Escadas"
+          Definição:
+             pt: "Escada Suporte Lateral"
+             es: "Soporte lateral de escalera"
+             en: "Ladder Side Support"
+          Elementos:
+             categoria.revit: "[ OST_StairsStringerCarriage ]"
+             classe.ifc: "[ IfcBuildingElementProxy ]"
+          Códigos:
+             código.abnt: "[ 3E.08.06.04 ]"
+
+    Classe: "Escada.Suporte.Projeção"
+          Hierarquia:
+             Niv1: "Conceitos"
+             Niv2: "De.Mobilidade"
+             Niv3: "Elementos.de.Circulação"
+             Niv4: "Escadas"
+          Definição:
+             pt: "Escada Suporte Projeção"
+             es: "Proyección de soporte de escalera"
+             en: "Ladder Support Projection"
+          Elementos:
+             categoria.revit: "[ OST_StairsSupportsAboveCut ]"
+             classe.ifc: "[ IfcBuildingElementProxy ]"
+          Códigos:
+             código.abnt: "[ 3E.08.06.04 ]"
+
+    Classe: "Escada.Degraus"
+          Hierarquia:
+             Niv1: "Conceitos"
+             Niv2: "De.Mobilidade"
+             Niv3: "Elementos.de.Circulação"
+             Niv4: "Escadas"
+          Definição:
+             pt: "Escada Degraus"
+             es: "Escalones"
+             en: "Stair Steps"
+          Elementos:
+             categoria.revit: "[ OST_StairsTrisers ]"
+             classe.ifc: "[ IfcBuildingElementProxy ]"
+          Códigos:
+             código.abnt: "[ 3E.08.06.04 ]"
+
+    Classe: "Escada.Convencional"
+          Hierarquia:
+             Niv1: "Conceitos"
+             Niv2: "De.Mobilidade"
+             Niv3: "Elementos.de.Circulação"
+             Niv4: "Escadas"
+          Definição:
+             pt: "Escada é uma circulação vertical que permite que os ocupantes de um edifício se dirigirem a outros andares caminhando, sem utilizar elevadores."
+             es: "Las escaleras son una circulación vertical que permite a los ocupantes de um prédio se dirigir a otros pisos caminando, sem utilizar ascensores."
+             en: "A staircase is a vertical circulation that allows the occupants of a building to move to other floors by walking, without using elevators."
+          Elementos:
+             categoria.revit: "[ OST_Stairs ]"
+             classe.ifc: "[ IfcStair ]"
+          Códigos:
+             código.abnt: "[ 3E.08.06.04 ]"
+
+    Classe: "Escada.Marinheira"
+          Hierarquia:
+             Niv1: "Conceitos"
+             Niv2: "De.Mobilidade"
+             Niv3: "Elementos.de.Circulação"
+             Niv4: "Escadas"
+          Definição:
+             pt: "Escada tipo marinheiro, composta por uma série de barras ou degraus entre dois elementos verticais. Pode ter gaiola de proteção."
+             es: "Escalera tipo marinero, compuesta por una serie de barras o peldaños entre dos elementos verticales. Puede tener una jaula antivuelco."
+             en: "Sailor-type ladder, composed of a series of bars or steps between two vertical elements. It can have a roll cage."
+          Elementos:
+             categoria.revit: "[ OST_Stairs ]"
+             classe.ifc: "[ IfcStairLADDER ]"
+          Códigos:
+             código.abnt: "[ 3E.08.06.04 ]"
+
+    Classe: "Escada.Caracol"
+          Hierarquia:
+             Niv1: "Conceitos"
+             Niv2: "De.Mobilidade"
+             Niv3: "Elementos.de.Circulação"
+             Niv4: "Escadas"
+          Definição:
+             pt: "Escada em formato circular, muitas vezes sem patamares."
+             es: "Escalera circular, a menudo sin descansillos."
+             en: "Circular staircase, often without landings."
+          Elementos:
+             categoria.revit: "[ OST_Stairs ]"
+             classe.ifc: "[ IfcStairSPIRAL_STAIR ]"
+          Códigos:
+             código.abnt: "[ 3E.08.06.04 ]"
+
+    Classe: "Escada.T"
+          Hierarquia:
+             Niv1: "Conceitos"
+             Niv2: "De.Mobilidade"
+             Niv3: "Elementos.de.Circulação"
+             Niv4: "Escadas"
+          Definição:
+             pt: "Escada com um lance reto central que se divide em dois lances laterais a 90°."
+             es: "Escalera con un tramo recto central que se divide en dos tramos laterales a 90°."
+             en: "Staircase with a central straight flight that divides into two lateral flights at 90°."
+          Elementos:
+             categoria.revit: "[ OST_Stairs ]"
+             classe.ifc: "[ IfcStairDOUBLE_RETURN_STAIR ]"
+          Códigos:
+             código.abnt: "[ 3E.08.06.04 ]"
+
+    Classe: "Escada.U"
+          Hierarquia:
+             Niv1: "Conceitos"
+             Niv2: "De.Mobilidade"
+             Niv3: "Elementos.de.Circulação"
+             Niv4: "Escadas"
+          Definição:
+             pt: "Escada fazendo uma curva de 180°, consistindo em dois lances retos conectados por um patamar de meio espaço."
+             es: "Escalera que realiza un giro de 180°, que consta de dos tramos rectos conectados por un rellano de medio espacio."
+             en: "Staircase making a 180° turn, consisting of two straight flights connected by a half-space landing."
+          Elementos:
+             categoria.revit: "[ OST_Stairs ]"
+             classe.ifc: "[ IfcStairHALF_TURN_STAIR ]"
+          Códigos:
+             código.abnt: "[ 3E.08.06.04 ]"
+
+    Classe: "Escada.U.Compensada"
+          Hierarquia:
+             Niv1: "Conceitos"
+             Niv2: "De.Mobilidade"
+             Niv3: "Elementos.de.Circulação"
+             Niv4: "Escadas"
+          Definição:
+             pt: "Escada que consiste num lance com um meio enrolador, que faz uma curva de 180°."
+             es: "Escalera que consiste en un vuelo con un medio sinuoso, que realiza un giro de 180°."
+             en: "Ladder consisting of a flight with a winding medium, which makes a 180° turn."
+          Elementos:
+             categoria.revit: "[ OST_Stairs ]"
+             classe.ifc: "[ IfcStairHALF_WINDING_STAIR ]"
+          Códigos:
+             código.abnt: "[ 3E.08.06.04 ]"
+
+    Classe: "Escada.L"
+          Hierarquia:
+             Niv1: "Conceitos"
+             Niv2: "De.Mobilidade"
+             Niv3: "Elementos.de.Circulação"
+             Niv4: "Escadas"
+          Definição:
+             pt: "Escada de 2 lances retos conectados por 1 patamar plano."
+             es: "Escalera de 2 tramos rectos conectados por 1 descanso plano."
+             en: "Ladder of 2 straight flights connected by 1 flat landing."
+          Elementos:
+             categoria.revit: "[ OST_Stairs ]"
+             classe.ifc: "[ IfcStairQUARTER_TURN_STAIR"
+          Códigos:
+             código.abnt: "[ 3E.08.06.04 ]"
+
+    Classe: "Escada.L.Compensada"
+          Hierarquia:
+             Niv1: "Conceitos"
+             Niv2: "De.Mobilidade"
+             Niv3: "Elementos.de.Circulação"
+             Niv4: "Escadas"
+          Definição:
+             pt: "Escada de 2 lances retos conectados por 1 patamar de degrais compensados."
+             es: "Escalera de 2 tramos rectos conectados por 1 descanso de escalones compensados."
+             en: "Ladder of 2 straight flights connected by 1 landing of compensated steps."
+          Elementos:
+             categoria.revit: "[ OST_Stairs ]"
+             classe.ifc: "[ IfcStairQUARTER_WINDING_STAIR ]"
+          Códigos:
+             código.abnt: "[ 3E.08.06.04 ]"
+
+    Classe: "Escada.3.Lances"
+          Hierarquia:
+             Niv1: "Conceitos"
+             Niv2: "De.Mobilidade"
+             Niv3: "Elementos.de.Circulação"
+             Niv4: "Escadas"
+          Definição:
+             pt: "Escada de 3 lances retos conectados por 2 patamares planos."
+             es: "Escalera de 3 tramos rectos conectados por 2 descansos planos."
+             en: "Ladder of 3 straight flights connected by 2 flat landings."
+          Elementos:
+             categoria.revit: "[ OST_Stairs ]"
+             classe.ifc: "[ IfcStairTWO_QUARTER_TURN_STAIR"
+          Códigos:
+             código.abnt: "[ 3E.08.06.04 ]"
+
+    Classe: "Escada.3.Lances.Compensada"
+          Hierarquia:
+             Niv1: "Conceitos"
+             Niv2: "De.Mobilidade"
+             Niv3: "Elementos.de.Circulação"
+             Niv4: "Escadas"
+          Definição:
+             pt: "Escada de 3 lances retos conectados por 2 patamares de degraus compendados."
+             es: "Escalera de 3 tramos rectos conectados por 2 descansos de escalones terminados."
+             en: "Staircase of 3 straight flights connected by 2 landings of completed steps."
+          Elementos:
+             categoria.revit: "[ OST_Stairs ]"
+             classe.ifc: "[ IfcStairTWO_QUARTER_WINDING_STAIR ]"
+          Códigos:
+             código.abnt: "[ 3E.08.06.04 ]"
+
+    Classe: "Escada.4.Lances"
+          Hierarquia:
+             Niv1: "Conceitos"
+             Niv2: "De.Mobilidade"
+             Niv3: "Elementos.de.Circulação"
+             Niv4: "Escadas"
+          Definição:
+             pt: "Escada de 4 lances retos conectados por 3 patamares planos."
+             es: "Escalera con 4 tramos rectos conectados por 3 descansos planos."
+             en: "Ladder with 4 straight flights connected by 3 flat landings."
+          Elementos:
+             categoria.revit: "[ OST_Stairs ]"
+             classe.ifc: "[ IfcStairTHREE_QUARTER_TURN_STAIR ]"
+          Códigos:
+             código.abnt: "[ 3E.08.06.04 ]"
+
+    Classe: "Escada.4.Lances.Compensada"
+          Hierarquia:
+             Niv1: "Conceitos"
+             Niv2: "De.Mobilidade"
+             Niv3: "Elementos.de.Circulação"
+             Niv4: "Escadas"
+          Definição:
+             pt: "Escada de 4 lances retos conectados por 3 patamares de degraus compendados."
+             es: "Escalera con 4 tramos rectos conectados por 3 descansos de escalones terminados."
+             en: "Staircase with 4 straight flights connected by 3 levels of completed steps."
+          Elementos:
+             categoria.revit: "[ OST_Stairs ]"
+             classe.ifc: "[ IfcStairTHREE_QUARTER_WINDING_STAIR ]"
+          Códigos:
+             código.abnt: "[ 3E.08.06.04 ]"
+
+    Classe: "Escada.Reta"
+          Hierarquia:
+             Niv1: "Conceitos"
+             Niv2: "De.Mobilidade"
+             Niv3: "Elementos.de.Circulação"
+             Niv4: "Escadas"
+          Definição:
+             pt: "Escada de um lance reto entre dois andares."
+             es: "Escalera de un tramo recto entre dos plantas."
+             en: "Staircase of a straight flight between two floors."
+          Elementos:
+             categoria.revit: "[ OST_Stairs ]"
+             classe.ifc: "[ IfcStairSTRAIGHT_RUN_STAIR ]"
+          Códigos:
+             código.abnt: "[ 3E.08.06.04 ]"
+
+    Classe: "Escada.Reta.Dois.Lances"
+          Hierarquia:
+             Niv1: "Conceitos"
+             Niv2: "De.Mobilidade"
+             Niv3: "Elementos.de.Circulação"
+             Niv4: "Escadas"
+          Definição:
+             pt: "Escada de dois lances retos alinhados com um patamar intermediário."
+             es: "Escalera de dos tramos rectos alineados con un descanso intermedio."
+             en: "Staircase of two straight flights aligned with an intermediate landing."
+          Elementos:
+             categoria.revit: "[ OST_Stairs ]"
+             classe.ifc: "[ IfcStairTWO_STRAIGHT_RUN_STAIR ]"
+          Códigos:
+             código.abnt: "[ 3E.08.06.04 ]"
+
+    Classe: "Escada.Curva"
+          Hierarquia:
+             Niv1: "Conceitos"
+             Niv2: "De.Mobilidade"
+             Niv3: "Elementos.de.Circulação"
+             Niv4: "Escadas"
+          Definição:
+             pt: "Escada curva que se estende de um nível."
+             es: "Escalera curva que se extiende desde un nivel."
+             en: "Curved staircase extending from one level."
+          Elementos:
+             categoria.revit: "[ OST_Stairs ]"
+             classe.ifc: "[ IfcStairCURVED_RUN_STAIR ]"
+          Códigos:
+             código.abnt: "[ 3E.08.06.04 ]"
+
+    Classe: "Escada.Curva.2.Lances"
+          Hierarquia:
+             Niv1: "Conceitos"
+             Niv2: "De.Mobilidade"
+             Niv3: "Elementos.de.Circulação"
+             Niv4: "Escadas"
+          Definição:
+             pt: "Escada curva que se estende de um nível dividida em dois lances com patamar intermediário."
+             es: "Escalera curva que se extiende desde un nivel dividido en dos tramos con descanso intermedio."
+             en: "Curved staircase that extends from one level divided into two flights with intermediate landing."
+          Elementos:
+             categoria.revit: "[ OST_Stairs ]"
+             classe.ifc: "[ IfcStairTWO_CURVED_RUN_STAIR ]"
+          Códigos:
+             código.abnt: "[ 3E.08.06.04 ]"
+
+    Classe: "Escada.Multiplos.Andares"
+          Hierarquia:
+             Niv1: "Conceitos"
+             Niv2: "De.Mobilidade"
+             Niv3: "Elementos.de.Circulação"
+             Niv4: "Escadas"
+          Definição:
+             pt: "Escada de múltiples andares."
+             es: "Escalera de varios pisos."
+             en: "Multi-storey staircase."
+          Elementos:
+             categoria.revit: "[ OST_MultistoryStairs ]"
+             classe.ifc: "[ IfcBuildingElementProxy ]"
+          Códigos:
+             código.abnt: "[ 3E.08.06.04 ]"
+
+    Classe: "Escada.Patamar"
+          Hierarquia:
+             Niv1: "Conceitos"
+             Niv2: "De.Mobilidade"
+             Niv3: "Elementos.de.Circulação"
+             Niv4: "Escadas"
+          Definição:
+             pt: "Escada Patamar"
+             es: "Escalera: rellano."
+             en: "Landing Ladder"
+          Elementos:
+             categoria.revit: "[ OST_StairsLandings ]"
+             classe.ifc: "[ IfcBuildingElementProxy ]"
+          Códigos:
+             código.abnt: "[ 3E.08.06.04 ]"
+
+    Classe: "Escada.Naris"
+          Hierarquia:
+             Niv1: "Conceitos"
+             Niv2: "De.Mobilidade"
+             Niv3: "Elementos.de.Circulação"
+             Niv4: "Escadas"
+          Definição:
+             pt: "Escada Naris"
+             es: "Escalera: proyección del borde del escalón."
+             en: "Naris Ladder"
+          Elementos:
+             categoria.revit: "[ OST_StairsNosingLines ]"
+             classe.ifc: "[ IfcBuildingElementProxy ]"
+          Códigos:
+             código.abnt: "[ 3E.08.06.04 ]"
+
+    Classe: "Escada.Naris.Projeção"
+          Hierarquia:
+             Niv1: "Conceitos"
+             Niv2: "De.Mobilidade"
+             Niv3: "Elementos.de.Circulação"
+             Niv4: "Escadas"
+          Definição:
+             pt: "Escada Naris Projeção"
+             es: "Escaleras: proyección del borde del escalón por encima del corte."
+             en: "Naris Projection Ladder"
+          Elementos:
+             categoria.revit: "[ OST_StairsNosingLinesAboveCut ]"
+             classe.ifc: "[ IfcBuildingElementProxy ]"
+          Códigos:
+             código.abnt: "[ 3E.08.06.04 ]"
+
+    Classe: "Escada.Lance"
+          Hierarquia:
+             Niv1: "Conceitos"
+             Niv2: "De.Mobilidade"
+             Niv3: "Elementos.de.Circulação"
+             Niv4: "Escadas"
+          Definição:
+             pt: "Escada Lance"
+             es: "Escaleras: trecho."
+             en: "Ladder Throw"
+          Elementos:
+             categoria.revit: "[ OST_StairsRuns ]"
+             classe.ifc: "[ IfcStairFlight ]"
+          Códigos:
+             código.abnt: "[ 3E.08.06.04 ]"
+
+    Classe: "Lance.Escada.Curvo"
+          Hierarquia:
+             Niv1: "Conceitos"
+             Niv2: "De.Mobilidade"
+             Niv3: "Elementos.de.Circulação"
+             Niv4: "Escadas"
+          Definição:
+             pt: "Lance de escada com linha de percurso curva."
+             es: "Tramo de escaleras con línea de recorrido curva."
+             en: "Flight of stairs with curved travel line."
+          Elementos:
+             categoria.revit: "[ OST_Stairs ]"
+             classe.ifc: "[ IfcStairFlightCURVED ]"
+          Códigos:
+             código.abnt: "[ 3E.08.06.04 ]"
+
+    Classe: "Lance.Escada.Livre"
+          Hierarquia:
+             Niv1: "Conceitos"
+             Niv2: "De.Mobilidade"
+             Niv3: "Elementos.de.Circulação"
+             Niv4: "Escadas"
+          Definição:
+             pt: "Lance de escada com uma linha de percurso de forma livre (e limites externos)."
+             es: "Tramo de escaleras con una línea de camino de forma libre (y límites exteriores)."
+             en: "Run of stairs with a free-form path line (and outer boundaries)."
+          Elementos:
+             categoria.revit: "[ OST_Stairs ]"
+             classe.ifc: "[ IfcStairFlightFREEFORM ]"
+          Códigos:
+             código.abnt: "[ 3E.08.06.04 ]"
+
+    Classe: "Lance.Escada.Espiral"
+          Hierarquia:
+             Niv1: "Conceitos"
+             Niv2: "De.Mobilidade"
+             Niv3: "Elementos.de.Circulação"
+             Niv4: "Escadas"
+          Definição:
+             pt: "Lance de escada com linha de caminhada circular ou elíptica."
+             es: "Tramo de escaleras con línea de paso circular o elíptica."
+             en: "Flight of stairs with circular or elliptical walking line."
+          Elementos:
+             categoria.revit: "[ OST_Stairs ]"
+             classe.ifc: "[ IfcStairFlightSPIRAL ]"
+          Códigos:
+             código.abnt: "[ 3E.08.06.04 ]"
+
+    Classe: "Lance.Escada.Reto"
+          Hierarquia:
+             Niv1: "Conceitos"
+             Niv2: "De.Mobilidade"
+             Niv3: "Elementos.de.Circulação"
+             Niv4: "Escadas"
+          Definição:
+             pt: "Lance de escada com uma linha de percurso reta."
+             es: "Tramo de escaleras con línea recta de recorrido."
+             en: "Flight of stairs with a straight line of travel."
+          Elementos:
+             categoria.revit: "[ OST_Stairs ]"
+             classe.ifc: "[ IfcStairFlightSTRAIGHT ]"
+          Códigos:
+             código.abnt: "[ 3E.08.06.04 ]"
+
+    Classe: "Lance.Escada.Compensado"
+          Hierarquia:
+             Niv1: "Conceitos"
+             Niv2: "De.Mobilidade"
+             Niv3: "Elementos.de.Circulação"
+             Niv4: "Escadas"
+          Definição:
+             pt: "Lance de escada com uma linha de percurso incluindo seções retas e curvas."
+             es: "Tramo de escaleras con una línea de camino que incluye tramos rectos y curvos."
+             en: "Flight of stairs with a path line including straight and curved sections."
+          Elementos:
+             categoria.revit: "[ OST_Stairs ]"
+             classe.ifc: "[ IfcStairFlightWINDER ]"
+          Códigos:
+             código.abnt: "[ 3E.08.06.04 ]"
+
+    Classe: "Escada.Interrupção"
+          Hierarquia:
+             Niv1: "Conceitos"
+             Niv2: "De.Mobilidade"
+             Niv3: "Elementos.Simbólicos"
+             Niv4: "Escadas.Símbolos"
+          Definição:
+             pt: "Escada Interrupção"
+             es: "Escaleras: marca de interrupción."
+             en: "Ladder Interruption"
+          Elementos:
+             categoria.revit: "[ OST_StairsCutMarks ]"
+             classe.ifc: "[ IfcBuildingElementProxy ]"
+          Códigos:
+             código.abnt: "[ 3E.08.06.04 ]"
+
+    Classe: "Escada.Interrupção.Projeção"
+          Hierarquia:
+             Niv1: "Conceitos"
+             Niv2: "De.Mobilidade"
+             Niv3: "Elementos.Simbólicos"
+             Niv4: "Escadas.Símbolos"
+          Definição:
+             pt: "Escada Interrupção Projeção"
+             es: "Escaleras: marca de interrupción por encima del corte."
+             en: "Ladder Interruption Projection"
+          Elementos:
+             categoria.revit: "[ OST_StairsCutMarksAboveCut ]"
+             classe.ifc: "[ IfcBuildingElementProxy ]"
+          Códigos:
+             código.abnt: "[ 3E.08.06.04 ]"
+
+    Classe: "Numeração.Degraus"
+          Hierarquia:
+             Niv1: "Conceitos"
+             Niv2: "De.Mobilidade"
+             Niv3: "Elementos.Simbólicos"
+             Niv4: "Escadas.Símbolos"
+          Definição:
+             pt: "Escada Degraus Numeração"
+             es: "Numeración de escalones de escalera"
+             en: "Ladder Steps Numbering"
+          Elementos:
+             categoria.revit: "[ OST_StairsTriserNumbers ]"
+             classe.ifc: "[ IfcBuildingElementProxy ]"
+          Códigos:
+             código.abnt: "[ 3E.08.06.04 ]"
+
+    Classe: "Seta.Escada"
+          Hierarquia:
+             Niv1: "Conceitos"
+             Niv2: "De.Mobilidade"
+             Niv3: "Elementos.Simbólicos"
+             Niv4: "Escadas.Símbolos"
+          Definição:
+             pt: "Escada Seta"
+             es: "Escaleras: línea de camino."
+             en: "Arrow Ladder"
+          Elementos:
+             categoria.revit: "[ OST_StairsPaths ]"
+             classe.ifc: "[ IfcBuildingElementProxy ]"
+          Códigos:
+             código.abnt: "[ 3E.08.06.04 ]"
+
+    Classe: "Seta.Escada.Projeção"
+          Hierarquia:
+             Niv1: "Conceitos"
+             Niv2: "De.Mobilidade"
+             Niv3: "Elementos.Simbólicos"
+             Niv4: "Escadas.Símbolos"
+          Definição:
+             pt: "Escada Seta Projeção"
+             es: "Escaleras: línea de camino por encima del corte."
+             en: "Ladder Arrow Projection"
+          Elementos:
+             categoria.revit: "[ OST_StairsPathsAboveCut ]"
+             classe.ifc: "[ IfcBuildingElementProxy ]"
+          Códigos:
+             código.abnt: "[ 3E.08.06.04 ]"
+
+    Classe: "Seta.Desce.Escada"
+          Hierarquia:
+             Niv1: "Conceitos"
+             Niv2: "De.Mobilidade"
+             Niv3: "Elementos.Simbólicos"
+             Niv4: "Escadas.Símbolos"
+          Definição:
+             pt: "Escada Seta Desce"
+             es: "Escalera flecha bajada"
+             en: "Ladder Arrow Descends"
+          Elementos:
+             categoria.revit: "[ OST_StairsDownArrows ]"
+             classe.ifc: "[ IfcBuildingElementProxy ]"
+          Códigos:
+             código.abnt: "[ 3E.08.06.04 ]"
+
+    Classe: "Seta.Sobe.Escada"
+          Hierarquia:
+             Niv1: "Conceitos"
+             Niv2: "De.Mobilidade"
+             Niv3: "Elementos.Simbólicos"
+             Niv4: "Escadas.Símbolos"
+          Definição:
+             pt: "Escada Seta Sobe"
+             es: "Escalera flechas de subida"
+             en: "Ladder Arrow Climbs"
+          Elementos:
+             categoria.revit: "[ OST_StairsUpArrows ]"
+             classe.ifc: "[ IfcBuildingElementProxy ]"
+          Códigos:
+             código.abnt: "[ 3E.08.06.04 ]"
+
+    Classe: "Texto.Desce.Escada"
+          Hierarquia:
+             Niv1: "Conceitos"
+             Niv2: "De.Mobilidade"
+             Niv3: "Elementos.Simbólicos"
+             Niv4: "Escadas.Símbolos"
+          Definição:
+             pt: "Escada Texto Desce"
+             es: "Texto Bajar de escaleras"
+             en: "Text Ladder Descends"
+          Elementos:
+             categoria.revit: "[ OST_StairsDownText ]"
+             classe.ifc: "[ IfcBuildingElementProxy ]"
+          Códigos:
+             código.abnt: "[ 3E.08.06.04 ]"
+
+    Classe: "Texto.Sobe.Escada"
+          Hierarquia:
+             Niv1: "Conceitos"
+             Niv2: "De.Mobilidade"
+             Niv3: "Elementos.Simbólicos"
+             Niv4: "Escadas.Símbolos"
+          Definição:
+             pt: "Escada Texto Sobe"
+             es: "Texto Subir de escaleras"
+             en: "Text Ladder Climbs"
+          Elementos:
+             categoria.revit: "[ OST_StairsUpText ]"
+             classe.ifc: "[ IfcBuildingElementProxy ]"
+          Códigos:
+             código.abnt: "[ 3E.08.06.04 ]"
+
+    Classe: "Guardacorpo"
+          Hierarquia:
+             Niv1: "Conceitos"
+             Niv2: "De.Mobilidade"
+             Niv3: "Elementos.de.Proteção"
+             Niv4: "Guardacorpos"
+          Definição:
+             pt: "Guardacorpos de escadas, rampas e varandas."
+             es: "Guardacuerpos de escaleras, rampas e balcones."
+             en: "Railings for stairs, ramps and balconies."
+          Elementos:
+             categoria.revit: "[ OST_Railings ]"
+             classe.ifc: "[ IfcRailing ]"
+          Códigos:
+             código.abnt: "[ 3E.08.04.10 ]"
+
+    Classe: "Balaústre"
+          Hierarquia:
+             Niv1: "Conceitos"
+             Niv2: "De.Mobilidade"
+             Niv3: "Elementos.de.Proteção"
+             Niv4: "Guardacorpos"
+          Definição:
+             pt: "Guardacorpos de escadas, rampas e varandas: balaústre."
+             es: "Barandillas para escaleras, rampas y balcones: balaustre."
+             en: "Railings for stairs, ramps and balconies: baluster."
+          Elementos:
+             categoria.revit: "[ OST_RailingBalusterRail ]"
+             classe.ifc: "[ IfcRailingBALUSTRADE ]"
+          Códigos:
+             código.abnt: "[ 3E.08.04.10 ]"
+
+    Classe: "Balaústre.Corte"
+          Hierarquia:
+             Niv1: "Conceitos"
+             Niv2: "De.Mobilidade"
+             Niv3: "Elementos.de.Proteção"
+             Niv4: "Guardacorpos"
+          Definição:
+             pt: "Guardacorpos de escadas, rampas e varandas: balaústre."
+             es: "Barandillas para escaleras, rampas y balcones: balaustre."
+             en: "Railings for stairs, ramps and balconies: baluster."
+          Elementos:
+             categoria.revit: "[ OST_RailingBalusterRailCut ]"
+             classe.ifc: "[ IfcRailingBALUSTRADE ]"
+          Códigos:
+             código.abnt: "[ 3E.08.04.10 ]"
+
+    Classe: "Corrimão"
+          Hierarquia:
+             Niv1: "Conceitos"
+             Niv2: "De.Mobilidade"
+             Niv3: "Elementos.de.Proteção"
+             Niv4: "Guardacorpos"
+          Definição:
+             pt: "Guardacorpos de escadas, rampas e varandas: corrimão."
+             es: "Barandillas para escaleras, rampas y balcones: pasamanos."
+             en: "Railings for stairs, ramps and balconies: handrails."
+          Elementos:
+             categoria.revit: "[ OST_RailingHandRail ]"
+             classe.ifc: "[ IfcRailingHANDRAIL ]"
+          Códigos:
+             código.abnt: "[ 3E.08.04.10 ]"
+
+    Classe: "Corrimão.Corte"
+          Hierarquia:
+             Niv1: "Conceitos"
+             Niv2: "De.Mobilidade"
+             Niv3: "Elementos.de.Proteção"
+             Niv4: "Guardacorpos"
+          Definição:
+             pt: "Guardacorpos de escadas, rampas e varandas: corrimão."
+             es: "Barandillas para escaleras, rampas y balcones: pasamanos."
+             en: "Railings for stairs, ramps and balconies: handrails."
+          Elementos:
+             categoria.revit: "[ OST_RailingHandRailAboveCut ]"
+             classe.ifc: "[ IfcRailingHANDRAIL ]"
+          Códigos:
+             código.abnt: "[ 3E.08.04.10 ]"
+
+    Classe: "Corrimão.Superior"
+          Hierarquia:
+             Niv1: "Conceitos"
+             Niv2: "De.Mobilidade"
+             Niv3: "Elementos.de.Proteção"
+             Niv4: "Guardacorpos"
+          Definição:
+             pt: "Guardacorpos de escadas, rampas e varandas: corrimão superior."
+             es: "Barandillas para escaleras, rampas y balcones: pasamanos superiores."
+             en: "Railings for stairs, ramps and balconies: upper handrails."
+          Elementos:
+             categoria.revit: "[ OST_RailingTopRail"
+             classe.ifc: "[ IfcRailingHANDRAIL ]"
+          Códigos:
+             código.abnt: "[ 3E.08.04.10 ]"
+
+    Classe: "Corrimão.Superior.Corte"
+          Hierarquia:
+             Niv1: "Conceitos"
+             Niv2: "De.Mobilidade"
+             Niv3: "Elementos.de.Proteção"
+             Niv4: "Guardacorpos"
+          Definição:
+             pt: "Guardacorpos de escadas, rampas e varandas: corte superior."
+             es: "Barandillas para escaleras, rampas y balcones: corte superior."
+             en: "Railings for stairs, ramps and balconies: top cut."
+          Elementos:
+             categoria.revit: "[ OST_RailingTopRailAboveCut ]"
+             classe.ifc: "[ IfcRailingHANDRAIL ]"
+          Códigos:
+             código.abnt: "[ 3E.08.04.10 ]"
+
+    Classe: "Guardacorpo.Percurso"
+          Hierarquia:
+             Niv1: "Conceitos"
+             Niv2: "De.Mobilidade"
+             Niv3: "Elementos.de.Proteção"
+             Niv4: "Guardacorpos"
+          Definição:
+             pt: "Guardacorpos de escadas, rampas e varandas: corrimão."
+             es: "Barandillas para escaleras, rampas y balcones: pasamanos."
+             en: "Railings for stairs, ramps and balconies: handrails."
+          Elementos:
+             categoria.revit: "[ OST_RailingRailPathLines ]"
+             classe.ifc: "[ IfcRailing ]"
+          Códigos:
+             código.abnt: "[ 3E.08.04.10 ]"
+
+    Classe: "Guardacorpo.Extensão"
+          Hierarquia:
+             Niv1: "Conceitos"
+             Niv2: "De.Mobilidade"
+             Niv3: "Elementos.de.Proteção"
+             Niv4: "Guardacorpos"
+          Definição:
+             pt: "Guardacorpos de escadas, rampas e varandas: corrimão."
+             es: "Barandillas para escaleras, rampas y balcones: pasamanos."
+             en: "Railings for stairs, ramps and balconies: handrails."
+          Elementos:
+             categoria.revit: "[ OST_RailingRailPathExtensionLines ]"
+             classe.ifc: "[ IfcRailing ]"
+          Códigos:
+             código.abnt: "[ 3E.08.04.10 ]"
+
+    Classe: "Corrimão.Suporte"
+          Hierarquia:
+             Niv1: "Conceitos"
+             Niv2: "De.Mobilidade"
+             Niv3: "Elementos.de.Proteção"
+             Niv4: "Guardacorpos"
+          Definição:
+             pt: "Guardacorpos de escadas, rampas e varandas: suporte do corrimão."
+             es: "Barandillas para escaleras, rampas y balcones: soporte de pasamanos."
+             en: "Railings for stairs, ramps and balconies: handrail support."
+          Elementos:
+             categoria.revit: "[ OST_RailingSupport ]"
+             classe.ifc: "[ IfcRailing ]"
+          Códigos:
+             código.abnt: "[ 3E.08.04.10 ]"
+
+    Classe: "Corrimão.Final"
+          Hierarquia:
+             Niv1: "Conceitos"
+             Niv2: "De.Mobilidade"
+             Niv3: "Elementos.de.Proteção"
+             Niv4: "Guardacorpos"
+          Definição:
+             pt: "Guardacorpos de escadas, rampas e varandas: terminação do corrimão."
+             es: "Barandillas para escaleras, rampas y balcones: terminación de la barandilla."
+             en: "Railings for stairs, ramps and balconies: termination of the handrail."
+          Elementos:
+             categoria.revit: "[ OST_RailingTermination ]"
+             classe.ifc: "[ IfcRailing ]"
+          Códigos:
+             código.abnt: "[ 3E.08.04.10 ]"
+
+    Classe: "Guardacorpo.Escada"
+          Hierarquia:
+             Niv1: "Conceitos"
+             Niv2: "De.Mobilidade"
+             Niv3: "Elementos.de.Proteção"
+             Niv4: "Guardacorpos.Escadas"
+          Definição:
+             pt: "Guardacorpo da escada ou varandas."
+             es: "Barandilla de escalera o balcones"
+             en: "Stair railing or balconies."
+          Elementos:
+             categoria.revit: "[ OST_StairsRailing ]"
+             classe.ifc: "[ IfcRailing ]"
+          Códigos:
+             código.abnt: "[ 3E.08.04.10 ]"
+
+    Classe: "Guardacorpo.Escada.Projeção"
+          Hierarquia:
+             Niv1: "Conceitos"
+             Niv2: "De.Mobilidade"
+             Niv3: "Elementos.de.Proteção"
+             Niv4: "Guardacorpos.Escadas"
+          Definição:
+             pt: "Guardacorpo da escadas ou varandas projeção."
+             es: "Barandilla de escalera o balcones de proyección"
+             en: "Railing of the stairs or projection balconies."
+          Elementos:
+             categoria.revit: "[ OST_StairsRailingAboveCut ]"
+             classe.ifc: "[ IfcRailing ]"
+          Códigos:
+             código.abnt: "[ 3E.08.04.10 ]"
+
+    Classe: "Guardacorpo.Escada.Balaústre"
+          Hierarquia:
+             Niv1: "Conceitos"
+             Niv2: "De.Mobilidade"
+             Niv3: "Elementos.de.Proteção"
+             Niv4: "Guardacorpos.Escadas"
+          Definição:
+             pt: "Guardacorpo balaústre."
+             es: "Balaustre de la barandilla"
+             en: "Baluster railing."
+          Elementos:
+             categoria.revit: "[ OST_StairsRailingBaluster ]"
+             classe.ifc: "[ IfcRailingBALUSTRADE ]"
+          Códigos:
+             código.abnt: "[ 3E.08.04.10 ]"
+
+    Classe: "Guardacorpo.Escada.Corrimão"
+          Hierarquia:
+             Niv1: "Conceitos"
+             Niv2: "De.Mobilidade"
+             Niv3: "Elementos.de.Proteção"
+             Niv4: "Guardacorpos.Escadas"
+          Definição:
+             pt: "Guardacorpo corrimão."
+             es: "Pasamanos de la barandilla"
+             en: "Handrail railing."
+          Elementos:
+             categoria.revit: "[ OST_StairsRailingRail ]"
+             classe.ifc: "[ IfcRailingHANDRAIL ]"
+          Códigos:
+             código.abnt: "[ 3E.08.04.10 ]"
+
+    Classe: "Guardacorpo.Rampa"
+          Hierarquia:
+             Niv1: "Conceitos"
+             Niv2: "De.Mobilidade"
+             Niv3: "Elementos.de.Proteção"
+             Niv4: "Guardacorpos.Rampas"
+          Definição:
+             pt: "Guardacorpo da escada ou varandas."
+             es: "Barandilla de escalera o balcones"
+             en: "Stair railing or balconies."
+          Elementos:
+             categoria.revit: "[ OST_StairsRailing ]"
+             classe.ifc: "[ IfcRailing ]"
+          Códigos:
+             código.abnt: "[ 3E.08.04.10 ]"
+
+    Classe: "Guardacorpo.Rampa.Projeção"
+          Hierarquia:
+             Niv1: "Conceitos"
+             Niv2: "De.Mobilidade"
+             Niv3: "Elementos.de.Proteção"
+             Niv4: "Guardacorpos.Rampas"
+          Definição:
+             pt: "Guardacorpo da escadas ou varandas projeção."
+             es: "Barandilla de escalera o balcones de proyección"
+             en: "Railing of the stairs or projection balconies."
+          Elementos:
+             categoria.revit: "[ OST_StairsRailingAboveCut ]"
+             classe.ifc: "[ IfcRailing ]"
+          Códigos:
+             código.abnt: "[ 3E.08.04.10 ]"
+
+    Classe: "Guardacorpo.Rampa.Balaústre"
+          Hierarquia:
+             Niv1: "Conceitos"
+             Niv2: "De.Mobilidade"
+             Niv3: "Elementos.de.Proteção"
+             Niv4: "Guardacorpos.Rampas"
+          Definição:
+             pt: "Guardacorpo balaústre."
+             es: "Balaustre de la barandilla"
+             en: "Baluster railing."
+          Elementos:
+             categoria.revit: "[ OST_StairsRailingBaluster ]"
+             classe.ifc: "[ IfcRailingBALUSTRADE ]"
+          Códigos:
+             código.abnt: "[ 3E.08.04.10 ]"
+
+    Classe: "Guardacorpo.Rampa.Corrimão"
+          Hierarquia:
+             Niv1: "Conceitos"
+             Niv2: "De.Mobilidade"
+             Niv3: "Elementos.de.Proteção"
+             Niv4: "Guardacorpos.Rampas"
+          Definição:
+             pt: "Guardacorpo corrimão."
+             es: "Pasamanos de la barandilla"
+             en: "Handrail railing."
+          Elementos:
+             categoria.revit: "[ OST_StairsRailingRail ]"
+             classe.ifc: "[ IfcRailingHANDRAIL ]"
+          Códigos:
+             código.abnt: "[ 3E.08.04.10 ]"
+
+    Classe: "Guardacorpo.Varanda"
+          Hierarquia:
+             Niv1: "Conceitos"
+             Niv2: "De.Mobilidade"
+             Niv3: "Elementos.de.Proteção"
+             Niv4: "Guardacorpos.Varandas"
+          Definição:
+             pt: "Guardacorpo da escada ou varandas."
+             es: "Barandilla de escalera o balcones"
+             en: "Stair railing or balconies."
+          Elementos:
+             categoria.revit: "[ OST_StairsRailing ]"
+             classe.ifc: "[ IfcRailing ]"
+          Códigos:
+             código.abnt: "[ 3E.08.04.10 ]"
+
+    Classe: "Guardacorpo.Varanda.Projeção"
+          Hierarquia:
+             Niv1: "Conceitos"
+             Niv2: "De.Mobilidade"
+             Niv3: "Elementos.de.Proteção"
+             Niv4: "Guardacorpos.Varandas"
+          Definição:
+             pt: "Guardacorpo da escadas ou varandas projeção."
+             es: "Barandilla de escalera o balcones de proyección"
+             en: "Railing of the stairs or projection balconies."
+          Elementos:
+             categoria.revit: "[ OST_StairsRailingAboveCut ]"
+             classe.ifc: "[ IfcRailing ]"
+          Códigos:
+             código.abnt: "[ 3E.08.04.10 ]"
+
+    Classe: "Guardacorpo.Varanda.Balaústre"
+          Hierarquia:
+             Niv1: "Conceitos"
+             Niv2: "De.Mobilidade"
+             Niv3: "Elementos.de.Proteção"
+             Niv4: "Guardacorpos.Varandas"
+          Definição:
+             pt: "Guardacorpo balaústre."
+             es: "Balaustre de la barandilla"
+             en: "Baluster railing."
+          Elementos:
+             categoria.revit: "[ OST_StairsRailingBaluster ]"
+             classe.ifc: "[ IfcRailingBALUSTRADE ]"
+          Códigos:
+             código.abnt: "[ 3E.08.04.10 ]"
+
+    Classe: "Guardacorpo.Varanda.Corrimão"
+          Hierarquia:
+             Niv1: "Conceitos"
+             Niv2: "De.Mobilidade"
+             Niv3: "Elementos.de.Proteção"
+             Niv4: "Guardacorpos.Varandas"
+          Definição:
+             pt: "Guardacorpo corrimão."
+             es: "Pasamanos de la barandilla"
+             en: "Handrail railing."
+          Elementos:
+             categoria.revit: "[ OST_StairsRailingRail ]"
+             classe.ifc: "[ IfcRailingHANDRAIL ]"
+          Códigos:
+             código.abnt: "[ 3E.08.04.10 ]"
+
+    Classe: "Guardacorpo.Sistema"
+          Hierarquia:
+             Niv1: "Conceitos"
+             Niv2: "De.Mobilidade"
+             Niv3: "Elementos.de.Proteção"
+             Niv4: "Guardacorpos.Sistemas"
+          Definição:
+             pt: "Guardacorpos de escadas, rampas e varandas: sistema de corrimão."
+             es: "Barandillas para escaleras, rampas y balcones: sistema de pasamanos."
+             en: "Railings for stairs, ramps and balconies: handrail system."
+          Elementos:
+             categoria.revit: "[ OST_RailingSystem ]"
+             classe.ifc: "[ IfcRailing ]"
+          Códigos:
+             código.abnt: "[ 3E.08.04.10 ]"
+
+    Classe: "Guardacorpo.Balaustre"
+          Hierarquia:
+             Niv1: "Conceitos"
+             Niv2: "De.Mobilidade"
+             Niv3: "Elementos.de.Proteção"
+             Niv4: "Guardacorpos.Sistemas"
+          Definição:
+             pt: "Guardacorpos de escadas, rampas e varandas: sistema de balaústre."
+             es: "Barandillas para escaleras, rampas y balcones: sistema de balaustres."
+             en: "Railings for stairs, ramps and balconies: baluster system."
+          Elementos:
+             categoria.revit: "[ OST_RailingSystemBaluster ]"
+             classe.ifc: "[ IfcRailingBALUSTRADE ]"
+          Códigos:
+             código.abnt: "[ 3E.08.04.10 ]"
+
+    Classe: "Guardacorpo.Corrimão"
+          Hierarquia:
+             Niv1: "Conceitos"
+             Niv2: "De.Mobilidade"
+             Niv3: "Elementos.de.Proteção"
+             Niv4: "Guardacorpos.Sistemas"
+          Definição:
+             pt: "Guardacorpos de escadas, rampas e varandas: corrimão."
+             es: "Barandillas para escaleras, rampas y balcones: pasamanos."
+             en: "Railings for stairs, ramps and balconies: handrails."
+          Elementos:
+             categoria.revit: "[ OST_RailingSystemHandRail ]"
+             classe.ifc: "[ IfcRailingHANDRAIL ]"
+          Códigos:
+             código.abnt: "[ 3E.08.04.10 ]"
+
+    Classe: "Guardacorpo.Suporte"
+          Hierarquia:
+             Niv1: "Conceitos"
+             Niv2: "De.Mobilidade"
+             Niv3: "Elementos.de.Proteção"
+             Niv4: "Guardacorpos.Sistemas"
+          Definição:
+             pt: "Guardacorpos de escadas, rampas e varandas: grampo do corrimão."
+             es: "Barandillas para escaleras, rampas y balcones: abrazadera de pasamanos."
+             en: "Railings for stairs, ramps and balconies: handrail clamp."
+          Elementos:
+             categoria.revit: "[ OST_RailingSystemHandRailBracket ]"
+             classe.ifc: "[ IfcRailingHANDRAIL ]"
+          Códigos:
+             código.abnt: "[ 3E.08.04.10 ]"
+
+    Classe: "Guardacorpo.Acessório"
+          Hierarquia:
+             Niv1: "Conceitos"
+             Niv2: "De.Mobilidade"
+             Niv3: "Elementos.de.Proteção"
+             Niv4: "Guardacorpos.Sistemas"
+          Definição:
+             pt: "Guardacorpos de escadas, rampas e varandas: acessório do corrimão."
+             es: "Barandillas para escaleras, rampas y balcones: accesorio de pasamanos."
+             en: "Railings for stairs, ramps and balconies: handrail accessory."
+          Elementos:
+             categoria.revit: "[ OST_RailingSystemHardware ]"
+             classe.ifc: "[ IfcRailing ]"
+          Códigos:
+             código.abnt: "[ 3E.08.04.10 ]"
+
+    Classe: "Guardacorpo.Painel"
+          Hierarquia:
+             Niv1: "Conceitos"
+             Niv2: "De.Mobilidade"
+             Niv3: "Elementos.de.Proteção"
+             Niv4: "Guardacorpos.Sistemas"
+          Definição:
+             pt: "Guardacorpos de escadas, rampas e varandas: painel do corrimão."
+             es: "Barandillas para escaleras, rampas y balcones: panel de barandilla."
+             en: "Railings for stairs, ramps and balconies: handrail panel."
+          Elementos:
+             categoria.revit: "[ OST_RailingSystemPanel ]"
+             classe.ifc: "[ IfcRailing ]"
+          Códigos:
+             código.abnt: "[ 3E.08.04.10 ]"
+
+    Classe: "Guardacorpo.Poste"
+          Hierarquia:
+             Niv1: "Conceitos"
+             Niv2: "De.Mobilidade"
+             Niv3: "Elementos.de.Proteção"
+             Niv4: "Guardacorpos.Sistemas"
+          Definição:
+             pt: "Guardacorpos de escadas, rampas e varandas: poste do corrimão."
+             es: "Barandillas para escaleras, rampas y balcones: poste de pasamanos."
+             en: "Railings for stairs, ramps and balconies: handrail post."
+          Elementos:
+             categoria.revit: "[ OST_RailingSystemPost ]"
+             classe.ifc: "[ IfcRailingBALUSTRADE ]"
+          Códigos:
+             código.abnt: "[ 3E.08.04.10 ]"
+
+    Classe: "Guardacorpo.Trilho"
+          Hierarquia:
+             Niv1: "Conceitos"
+             Niv2: "De.Mobilidade"
+             Niv3: "Elementos.de.Proteção"
+             Niv4: "Guardacorpos.Sistemas"
+          Definição:
+             pt: "Guardacorpos de escadas, rampas e varandas: trilho do corrimão."
+             es: "Barandillas para escaleras, rampas y balcones: barandilla de barandilla."
+             en: "Railings for stairs, ramps and balconies: railing rail."
+          Elementos:
+             categoria.revit: "[ OST_RailingSystemRail ]"
+             classe.ifc: "[ IfcRailingHANDRAIL ]"
+          Códigos:
+             código.abnt: "[ 3E.08.04.10 ]"
+
+    Classe: "Guardacorpo.Segmento"
+          Hierarquia:
+             Niv1: "Conceitos"
+             Niv2: "De.Mobilidade"
+             Niv3: "Elementos.de.Proteção"
+             Niv4: "Guardacorpos.Sistemas"
+          Definição:
+             pt: "Guardacorpos de escadas, rampas e varandas: segmento do corrimão."
+             es: "Barandillas para escaleras, rampas y balcones: segmento de barandilla."
+             en: "Railings for stairs, ramps and balconies: handrail segment."
+          Elementos:
+             categoria.revit: "[ OST_RailingSystemSegment ]"
+             classe.ifc: "[ IfcRailing ]"
+          Códigos:
+             código.abnt: "[ 3E.08.04.10 ]"
+
+    Classe: "Guardacorpo.Finalização"
+          Hierarquia:
+             Niv1: "Conceitos"
+             Niv2: "De.Mobilidade"
+             Niv3: "Elementos.de.Proteção"
+             Niv4: "Guardacorpos.Sistemas"
+          Definição:
+             pt: "Guardacorpos de escadas, rampas e varandas: terminação do corrimão."
+             es: "Barandillas para escaleras, rampas y balcones: terminación de la barandilla."
+             en: "Railings for stairs, ramps and balconies: termination of the handrail."
+          Elementos:
+             categoria.revit: "[ OST_RailingSystemTermination ]"
+             classe.ifc: "[ IfcRailing ]"
+          Códigos:
+             código.abnt: "[ 3E.08.04.10 ]"
+
+    Classe: "Guardacorpo.Trilho.Superior"
+          Hierarquia:
+             Niv1: "Conceitos"
+             Niv2: "De.Mobilidade"
+             Niv3: "Elementos.de.Proteção"
+             Niv4: "Guardacorpos.Sistemas"
+          Definição:
+             pt: "Guardacorpos de escadas, rampas e varandas: corrimão superior."
+             es: "Barandillas para escaleras, rampas y balcones: pasamanos superiores."
+             en: "Railings for stairs, ramps and balconies: upper handrails."
+          Elementos:
+             categoria.revit: "[ OST_RailingSystemTopRail ]"
+             classe.ifc: "[ IfcRailingHANDRAIL ]"
+          Códigos:
+             código.abnt: "[ 3E.08.04.10 ]"
+
+    Classe: "Guardacorpo.Transição"
+          Hierarquia:
+             Niv1: "Conceitos"
+             Niv2: "De.Mobilidade"
+             Niv3: "Elementos.de.Proteção"
+             Niv4: "Guardacorpos.Sistemas"
+          Definição:
+             pt: "Guardacorpos de escadas, rampas e varandas: transição do corrimão."
+             es: "Barandillas de escaleras, rampas y balcones: transición de la barandilla."
+             en: "Railings of stairs, ramps and balconies: transition of the handrail."
+          Elementos:
+             categoria.revit: "[ OST_RailingSystemTransition ]"
+             classe.ifc: "[ IfcRailing ]"
+          Códigos:
+             código.abnt: "[ 3E.08.04.10 ]"
+
+    Classe: "Rampa.Convencional"
+          Hierarquia:
+             Niv1: "Conceitos"
+             Niv2: "De.Mobilidade"
+             Niv3: "Elementos.de.Circulação"
+             Niv4: "Rampas"
+          Definição:
+             pt: "Rampa é uma passagem inclinada que proporciona uma ligação de circulação para pessoas ou veículos. Para ABNT NBR 9050 de acessibilidade a inclinação longitudinal máxima de 8,33% (1:12) em novos projetos."
+             es: "Una rampa es una pasarela inclinada que proporciona un enlace de tráfico para personas o vehículos. Para ABNT NBR 9050 de acesibilidad la inclinación longitudinal máxima de 8,33% (1:12) en nuevos proyectos."
+             en: "A ramp is an inclined walkway that provides a traffic link for people or vehicles. For ABNT NBR 9050 of accessibility the maximum longitudinal inclination of 8.33% (1:12) in new projects."
+          Elementos:
              categoria.revit: "[ OST_Ramps ]"
              classe.ifc: "[ IfcRamp ]"
+          Códigos:
              código.abnt: "[ 3E.08.06.02 ]"
-             inclinação.máxima: "5"
-             inclinação.real: "5"
-             largura.mínima: "1,2"
-             largura.real: "1,2"
+
+    Classe: "Rampa.Reta"
+          Hierarquia:
+             Niv1: "Conceitos"
+             Niv2: "De.Mobilidade"
+             Niv3: "Elementos.de.Circulação"
+             Niv4: "Rampas"
+          Definição:
+             pt: "Rampa reta composta por um lance único."
+             es: "Rampa recta compuesta por un trecho."
+             en: "Straight ramp consisting of a single flight."
+          Elementos:
+             categoria.revit: "[ OST_Ramps ]"
+             classe.ifc: "[ IfcRampSTRAIGHT_RUN_RAMP ]"
+          Códigos:
+             código.abnt: "[ 3E.08.06.02 ]"
+
+    Classe: "Rampa.Reta.2.Lances"
+          Hierarquia:
+             Niv1: "Conceitos"
+             Niv2: "De.Mobilidade"
+             Niv3: "Elementos.de.Circulação"
+             Niv4: "Rampas"
+          Definição:
+             pt: "Rampa reta composta por dois lances retos alinhados com patamar intermediário."
+             es: "Rampa recta compuesta por dos trechos alineados con descanso intermediário."
+             en: "Straight ramp composed of two straight flights aligned with an intermediate landing."
+          Elementos:
+             categoria.revit: "[ OST_Ramps ]"
+             classe.ifc: "[ IfcRampTWO_STRAIGHT_RUN_RAMP ]"
+          Códigos:
+             código.abnt: "[ 3E.08.06.02 ]"
+
+    Classe: "Rampa.Espiral"
+          Hierarquia:
+             Niv1: "Conceitos"
+             Niv2: "De.Mobilidade"
+             Niv3: "Elementos.de.Circulação"
+             Niv4: "Rampas"
+          Definição:
+             pt: "Rampa com formato circular ou elíptico."
+             es: "Rampa con formato circular o elíptico."
+             en: "Ramp with circular or elliptical shape."
+          Elementos:
+             categoria.revit: "[ OST_Ramps ]"
+             classe.ifc: "[ IfcRampSPIRAL_RAMP ]"
+          Códigos:
+             código.abnt: "[ 3E.08.06.02 ]"
+
+    Classe: "Rampa.U"
+          Hierarquia:
+             Niv1: "Conceitos"
+             Niv2: "De.Mobilidade"
+             Niv3: "Elementos.de.Circulação"
+             Niv4: "Rampas"
+          Definição:
+             pt: "Rampa fazendo uma volta de 180°, consistindo em dois lances retos conectados por um único patamar de descanso."
+             es: "Rampa de um retorno de 180°, consistiendo en dos trechos rectos conectados por un único descanso."
+             en: "Ramp making a 180° turn, consisting of two straight flights connected by a single resting landing."
+          Elementos:
+             categoria.revit: "[ OST_Ramps ]"
+             classe.ifc: "[ IfcRampHALF_TURN_RAMP ]"
+          Códigos:
+             código.abnt: "[ 3E.08.06.02 ]"
+
+    Classe: "Rampa.U.Longa"
+          Hierarquia:
+             Niv1: "Conceitos"
+             Niv2: "De.Mobilidade"
+             Niv3: "Elementos.de.Circulação"
+             Niv4: "Rampas"
+          Definição:
+             pt: "Rampa fazendo uma volta de 180°, consistindo em três lances retos conectados por dois patamares de descanso."
+             es: "Rampa de um retorno de 180°, consistindo en tres trechos rectos conectados por dos descansos."
+             en: "Ramp making a 180° turn, consisting of three straight flights connected by two rest landings."
+          Elementos:
+             categoria.revit: "[ OST_Ramps ]"
+             classe.ifc: "[ IfcRampTWO_QUARTER_TURN_RAMP ]"
+          Códigos:
+             código.abnt: "[ 3E.08.06.02 ]"
+
+    Classe: "Rampa.L"
+          Hierarquia:
+             Niv1: "Conceitos"
+             Niv2: "De.Mobilidade"
+             Niv3: "Elementos.de.Circulação"
+             Niv4: "Rampas"
+          Definição:
+             pt: "Rampa fazendo uma curva de 90 °, consistindo em dois lances retos conectados por um patamar de descanso."
+             es: "Rampa en 90°, consistiendo en dos trechos rectos conectados por un descanso."
+             en: "Ramp making a 90° turn, consisting of two straight flights connected by a resting landing."
+          Elementos:
+             categoria.revit: "[ OST_Ramps ]"
+             classe.ifc: "[ IfcRampQUARTER_TURN_RAMP ]"
+          Códigos:
+             código.abnt: "[ 3E.08.06.02 ]"
+
+    Classe: "Rampa.Incompleta"
+          Hierarquia:
+             Niv1: "Conceitos"
+             Niv2: "De.Mobilidade"
+             Niv3: "Elementos.de.Circulação"
+             Niv4: "Rampas"
+          Definição:
+             pt: "Rampas: incompletas."
+             es: "Rampas: incompletas."
+             en: "Ramps: incomplete."
+          Elementos:
+             categoria.revit: "[ OST_RampsIncomplete ]"
+             classe.ifc: "[ IfcBuildingElementProxy ]"
+          Códigos:
+             código.abnt: "[ 3E.08.06.02 ]"
+
+    Classe: "Rampa.Suporte.Lateral"
+          Hierarquia:
+             Niv1: "Conceitos"
+             Niv2: "De.Mobilidade"
+             Niv3: "Elementos.de.Circulação"
+             Niv4: "Rampas"
+          Definição:
+             pt: "Rampas: suporte lateral."
+             es: "Rampas: suporte lateral."
+             en: "Ramps: Side support."
+          Elementos:
+             categoria.revit: "[ OST_RampsStringer ]"
+             classe.ifc: "[ IfcBuildingElementProxy ]"
+          Códigos:
+             código.abnt: "[ 3E.08.06.02 ]"
+
+    Classe: "Rampa.Suporte.Lateral.Projeção"
+          Hierarquia:
+             Niv1: "Conceitos"
+             Niv2: "De.Mobilidade"
+             Niv3: "Elementos.de.Circulação"
+             Niv4: "Rampas"
+          Definição:
+             pt: "Rampas: suporte lateral projeção cortada."
+             es: "Rampas: suporte lateral projección cortada."
+             en: "Ramps: side projection support cut out."
+          Elementos:
+             categoria.revit: "[ OST_RampsStringerAboveCut ]"
+             classe.ifc: "[ IfcBuildingElementProxy ]"
+          Códigos:
+             código.abnt: "[ 3E.08.06.02 ]"
+
+    Classe: "Lance.Rampa"
+          Hierarquia:
+             Niv1: "Conceitos"
+             Niv2: "De.Mobilidade"
+             Niv3: "Elementos.de.Circulação"
+             Niv4: "Rampas"
+          Definição:
+             pt: "Trecho reto contínuo de rampa entre dois patamares."
+             es: "Trecho recto continuo de rampa entre dos descansos."
+             en: "Continuous straight stretch of ramp between two levels."
+          Elementos:
+             categoria.revit: "[ OST_Ramps ]"
+             classe.ifc: "[ IfcRampFlight ]"
+          Códigos:
+             código.abnt: "[ 3E.08.06.02 ]"
+
+    Classe: "Lance.Curvo.Rampa"
+          Hierarquia:
+             Niv1: "Conceitos"
+             Niv2: "De.Mobilidade"
+             Niv3: "Elementos.de.Circulação"
+             Niv4: "Rampas"
+          Definição:
+             pt: "Trecho curvo contínuo de rampa entre dois patamares."
+             es: "Trecho curvo continuo de rampa entre dos descansos."
+             en: "Continuous curved section of ramp between two levels."
+          Elementos:
+             categoria.revit: "[ OST_Ramps ]"
+             classe.ifc: "[ IfcRampFlightSPIRAL"
+          Códigos:
+             código.abnt: "[ 3E.08.06.02 ]"
+
+    Classe: "Lance.Reto.Rampa"
+          Hierarquia:
+             Niv1: "Conceitos"
+             Niv2: "De.Mobilidade"
+             Niv3: "Elementos.de.Circulação"
+             Niv4: "Rampas"
+          Definição:
+             pt: "Lance de rampa reto."
+             es: "Trecho de rampa recto."
+             en: "Straight ramp throw."
+          Elementos:
+             categoria.revit: "[ OST_Ramps ]"
+             classe.ifc: "[ IfcRampFlightSTRAIGHT ]"
+          Códigos:
+             código.abnt: "[ 3E.08.06.02 ]"
+
+    Classe: "Projeção.Rampa"
+          Hierarquia:
+             Niv1: "Conceitos"
+             Niv2: "De.Mobilidade"
+             Niv3: "Elementos.Simbólicos"
+             Niv4: "Rampas.Símbolos"
+          Definição:
+             pt: "Rampas: projeção cortada."
+             es: "Rampas: projección cortada."
+             en: "Ramps: Cut projection."
+          Elementos:
+             categoria.revit: "[ OST_RampsAboveCut ]"
+             classe.ifc: "[ IfcBuildingElementProxy ]"
+          Códigos:
+             código.abnt: "[ 3E.08.06.02 ]"
+
+    Classe: "Seta.Desce.Rampa"
+          Hierarquia:
+             Niv1: "Conceitos"
+             Niv2: "De.Mobilidade"
+             Niv3: "Elementos.Simbólicos"
+             Niv4: "Rampas.Símbolos"
+          Definição:
+             pt: "Rampas: seta de descida."
+             es: "Rampas: flecha de bajada."
+             en: "Ramps: downhill arrow."
+          Elementos:
+             categoria.revit: "[ OST_RampsDownArrow ]"
+             classe.ifc: "[ IfcBuildingElementProxy ]"
+          Códigos:
+             código.abnt: "[ 3E.08.06.02 ]"
+
+    Classe: "Seta.Sobe.Rampa"
+          Hierarquia:
+             Niv1: "Conceitos"
+             Niv2: "De.Mobilidade"
+             Niv3: "Elementos.Simbólicos"
+             Niv4: "Rampas.Símbolos"
+          Definição:
+             pt: "Rampas: seta de subida."
+             es: "Rampas: flecha de subida."
+             en: "Ramps: Up arrow."
+          Elementos:
+             categoria.revit: "[ OST_RampsUpArrow ]"
+             classe.ifc: "[ IfcBuildingElementProxy ]"
+          Códigos:
+             código.abnt: "[ 3E.08.06.02 ]"
+
+    Classe: "Texto.Desce.Rampa"
+          Hierarquia:
+             Niv1: "Conceitos"
+             Niv2: "De.Mobilidade"
+             Niv3: "Elementos.Simbólicos"
+             Niv4: "Rampas.Símbolos"
+          Definição:
+             pt: "Rampas: texto de descida."
+             es: "Rampas: texto de bajada."
+             en: "Ramps: Downhill text."
+          Elementos:
+             categoria.revit: "[ OST_RampsDownText ]"
+             classe.ifc: "[ IfcBuildingElementProxy ]"
+          Códigos:
+             código.abnt: "[ 3E.08.06.02 ]"
+
+    Classe: "Texto.Sobe.Rampa"
+          Hierarquia:
+             Niv1: "Conceitos"
+             Niv2: "De.Mobilidade"
+             Niv3: "Elementos.Simbólicos"
+             Niv4: "Rampas.Símbolos"
+          Definição:
+             pt: "Rampas: texto de subida."
+             es: "Rampas: texto de subida."
+             en: "Ramps: Ascent text."
+          Elementos:
+             categoria.revit: "[ OST_RampsUpText ]"
+             classe.ifc: "[ IfcBuildingElementProxy ]"
+          Códigos:
+             código.abnt: "[ 3E.08.06.02 ]"
+
+    Classe: "Caminho.Nós"
+          Hierarquia:
+             Niv1: "Conceitos"
+             Niv2: "De.Mobilidade"
+             Niv3: "Elementos.de.Trajetos"
+             Niv4: "Trajetos"
+          Definição:
+             pt: "Layout - Nodos"
+             es: "Disposición - Nodos"
+             en: "Layout - Nodes"
+          Elementos:
+             categoria.revit: "[ OST_LayoutNodes ]"
+             classe.ifc: "[ IfcAnnotation ]"
+
+    Classe: "Caminho.Trajeto"
+          Hierarquia:
+             Niv1: "Conceitos"
+             Niv2: "De.Mobilidade"
+             Niv3: "Elementos.de.Trajetos"
+             Niv4: "Trajetos"
+          Definição:
+             pt: "Layout - Bases do caminho"
+             es: "Diseño - Bases de Ruta"
+             en: "Layout - Bases of the path"
+          Elementos:
+             categoria.revit: "[ OST_PathOfTravelLines ]"
+             classe.ifc: "[ IfcAnnotation ]"
+
+    Classe: "Caminho.Tubulação"
+          Hierarquia:
+             Niv1: "Conceitos"
+             Niv2: "De.Mobilidade"
+             Niv3: "Elementos.de.Trajetos"
+             Niv4: "Trajetos"
+          Definição:
+             pt: "Layout - Bases do trazado de tubulações"
+             es: "Diseño - Conceptos básicos sobre la disposición de tuberías"
+             en: "Layout - Bases of the pipe brought"
+          Elementos:
+             categoria.revit: "[ OST_LayoutPathBase_Pipings ]"
+             classe.ifc: "[ IfcAnnotation ]"
+
+    Classe: "Escada"
+          Hierarquia:
+             Niv1: "Projeto"
+             Niv2: "De.Circulação"
+             Niv3: "Circulações.Projetadas"
+             Niv4: "Circulações.Verticais"
+          Definição:
+             pt: "Escada existente no prédio."
+             es: "Escalera existente en el edificio."
+             en: "Existing staircase in the building."
+          Elementos:
+             categoria.revit: "[ OST_Stairs ]"
+             classe.ifc: "[ IfcStair ]"
+          Códigos:
+             código.abnt: "[ 3E.08.06.04 ]"
+
+    Classe: "Elevador"
+          Hierarquia:
+             Niv1: "Projeto"
+             Niv2: "De.Circulação"
+             Niv3: "Circulações.Projetadas"
+             Niv4: "Circulações.Verticais"
+          Definição:
+             pt: "Elevador existente no prédio."
+             es: "Ascensor existente en el edificio."
+             en: "Existing elevator in the building."
+          Elementos:
+             categoria.revit: "[ MechanicalEquipment : OST_VerticalCirculation ]"
+             classe.ifc: "[ IfcTransportElementELEVATOR ]"
+          Códigos:
+             código.abnt: "[ 3E.08.06.10.02 ]"
+
+    Classe: "Plataforma"
+          Hierarquia:
+             Niv1: "Projeto"
+             Niv2: "De.Circulação"
+             Niv3: "Circulações.Projetadas"
+             Niv4: "Circulações.Verticais"
+          Definição:
+             pt: "Plataforma de elevação existente no prédio."
+             es: "Plataforma elevadora existente en el edificio."
+             en: "Lifting platform in the building."
+          Elementos:
+             categoria.revit: "[ MechanicalEquipment : OST_VerticalCirculation ]"
+             classe.ifc: "[ IfcTransportElementELEVATOR ]"
+          Códigos:
+             código.abnt: "[ 3E.08.06.10.02 ]"
+
+    Classe: "Rampa"
+          Hierarquia:
+             Niv1: "Projeto"
+             Niv2: "De.Circulação"
+             Niv3: "Circulações.Projetadas"
+             Niv4: "Circulações.Verticais"
+          Definição:
+             pt: "Rampa existente no prédio."
+             es: "Rampa existente en el edificio."
+             en: "Existing ramp in the building."
+          Elementos:
+             categoria.revit: "[ OST_Ramps ]"
+             classe.ifc: "[ IfcRamp ]"
+          Códigos:
+             código.abnt: "[ 3E.08.06.02 ]"
+
+    Classe: "Função.Auxiliar"
+          Hierarquia:
+             Niv1: "API"
+             Niv2: "API.Plataforma"
+             Niv3: "API.Macros"
+             Niv4: "API.Método"
+          Definição:
+             pt: "Define uma Função Auxiliar (helper) numa aplicação"
+             es: "Defina un rol de ayudante en una aplicación"
+             en: "Define a Helper Role in an application"
+
+    Classe: "Função.Global"
+          Hierarquia:
+             Niv1: "API"
+             Niv2: "API.Plataforma"
+             Niv3: "API.Macros"
+             Niv4: "API.Método"
+          Definição:
+             pt: "Define uma Função Global numa aplicação"
+             es: "Defina un rol global en una aplicación"
+             en: "Define a Global Role in an application"
+
+    Classe: "Função.Local"
+          Hierarquia:
+             Niv1: "API"
+             Niv2: "API.Plataforma"
+             Niv3: "API.Macros"
+             Niv4: "API.Método"
+          Definição:
+             pt: "Define uma Função Local numa aplicação"
+             es: "Defina un rol local en una aplicación"
+             en: "Define a Local Role in an application"
+
+    Classe: "Função.Filtro"
+          Hierarquia:
+             Niv1: "API"
+             Niv2: "API.Plataforma"
+             Niv3: "API.Macros"
+             Niv4: "API.Método"
+          Definição:
+             pt: "Define uma Função para filtrar objetos numa aplicação"
+             es: "Defina una función para filtrar objetos en una aplicación"
+             en: "Define a Function to filter objects in an application"
+
+    Classe: "Bloco.de.Código"
+          Hierarquia:
+             Niv1: "API"
+             Niv2: "API.Plataforma"
+             Niv3: "API.Macros.Visuais"
+             Niv4: "API.Método.Visual"
+          Definição:
+             pt: "Define um Código escrito em sistemas de programação visual"
+             es: "Define un código escrito en sistemas de programación visual"
+             en: "Defines a Code written in visual programming systems"
+
+  Indivíduos:
+    Individuo:
+          nome: "Rampa.Padrão"
+          classe: "Rampa.Reta"
+          Fatos:
+                   descrição: "Um tipo de escada conceitual"
+
+    Individuo:
+          nome: "Rampa.Veicular"
+          classe: "Rampa.Espiral"
+          Fatos:
+                   descrição: "Um tipo de escada conceitual"
+
+    Individuo:
+          nome: "EscadaPpal"
+          classe: "Escada.Curva"
+          Fatos:
+                   descrição: "Um tipo de escada conceitual"
+
+    Individuo:
+          nome: "EscadasInc"
+          classe: "Escada.U"
+          Fatos:
+                   descrição: "Um tipo de escada conceitual"
+
+    Individuo:
+          nome: "Proj_A"
+          classe: "Projeto"
+          Fatos:
+                   descrição: "O projeto concreto"
+                   nome: "Projeto A"
+                   código: "PRJ01"
+
+    Individuo:
+          nome: "Prj_Circ"
+          classe: "De.Circulação"
+          Fatos:
+                   é.pertencente.a: "Proj_A"
+                   descrição: "O projeto de circulação concreto"
+                   nome: "Layout de circulação do projeto"
+                   código: "PRJCIRC"
+
+    Individuo:
+          nome: "Escada.Hall_01"
+          classe: "Escada"
+          Fatos:
+                   é.dentro.de: "Proj_A"
+                   é.tipo: "EscadaPpal"
+                   descrição: "A escada do Hall"
+                   nome: "Escada do Hall"
+                   código: "ESC_01"
+                   categoria.revit: "[ OST_Stairs ]"
+                   classe.ifc: "[ IfcStair ]"
+                   código.abnt: "[ 3E.08.06.04 ]"
+
+    Individuo:
+          nome: "Escada.Inc_01"
+          classe: "Escada"
+          Fatos:
+                   é.dentro.de: "Proj_A"
+                   é.tipo: "EscadasInc"
+                   descrição: "A escada de escape de incêndio"
+                   nome: "Escada de escape"
+                   código: "ESC_02"
+                   categoria.revit: "[ OST_Stairs ]"
+                   classe.ifc: "[ IfcStair ]"
+                   código.abnt: "[ 3E.08.06.04 ]"
+
+    Individuo:
+          nome: "Rampa.Ace_02"
+          classe: "Rampa"
+          Fatos:
+                   é.dentro.de: "Proj_A"
+                   é.tipo: "Rampa.Padrão"
+                   descrição: "A rampa acessível do térreo"
+                   nome: "Rampa de acesso"
+                   código: "RAM_01"
+                   categoria.revit: "[ OST_Ramps ]"
+                   classe.ifc: "[ IfcRamp ]"
+                   código.abnt: "[ 3E.08.06.02 ]"
+                   inclinação.máxima: "5"
+                   inclinação.real: "5"
+                   largura.mínima: "1,2"
+                   largura.real: "1,2"
 
