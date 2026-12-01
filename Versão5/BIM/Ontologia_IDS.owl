@@ -24,7 +24,7 @@ Ontology:  <https://github.com/JLMenegotto/RepoOnto#Objetos_IDS>
 	Annotations: bim:Info "Norma-Referência-02: -"@pt
 	Annotations: bim:Info "Norma-Referência-03: https://standards.buildingsmart.org/IFC/RELEASE/IFC4/ADD2_TC1/HTML/schema"@pt
 	Annotations: bim:Info "Observações: Modelo IDS"@pt
-	Annotations: bim:Info "DataHora: 30/11/2026 17:24:52"@pt
+	Annotations: bim:Info "DataHora: 01/12/2026 7:42:22"@pt
 	Annotations: bim:Info "Advertência: Algumas traduções podem precisar de revisão - Traducción al español incorporada"@pt
 	Annotations: bim:Info "Aviso: -"@pt
 	Annotations: bim:Info "Alert: -"@pt
@@ -168,27 +168,343 @@ Class: bim:Errados
 	SubClassOf: bim:Conceitos
 
 
-Class: bim:Erros.de.Preenchimento
-	Annotations: bim:Info "Erros.de.Preenchimento"@pt
+Class: bim:Tipos.de.Erros
+	Annotations: bim:Info "Tipos.de.Erros"@pt
 	SubClassOf: bim:Errados
 
 
-Class: bim:Erro.de.Preenchimento
-	Annotations: bim:Info "Erro de Preenchimento"@pt
-	SubClassOf: bim:Erros.de.Preenchimento
+Class: bim:Erro.Inespecífico
+	Annotations: bim:Info "Erro Inespecífico"@pt
+	SubClassOf: bim:Tipos.de.Erros
 
 
 Class: bim:Erro
 	Annotations: bim:Info "Erro"@pt
-	Annotations: bim:Definição "Classe para acumular os erros."@pt
-	Annotations: bim:Definición "Clase para acumular los errores"@es
-	Annotations: bim:Definition "Class to accumulate errors"@en
+	Annotations: bim:Definição "Classe que aponta um erro inespecífico ou não catalogado do projeto."@pt
+	Annotations: bim:Definición "Clase que apunta a un error no especificado o no catalogado del proyecto."@es
+	Annotations: bim:Definition "Class that points to an unspecified or uncataloged error of the project."@en
 	Annotations: bim:Natureza "Errados"@pt
-	Annotations: bim:Espécie "Erros de Preenchimento"@pt
+	Annotations: bim:Espécie "Tipos de Erros"@pt
+	Annotations: bim:Tema "Erro Inespecífico"@pt
+	Annotations: bim:Disciplina "Interdisciplinar"@pt
+	Annotations: bim:Chave "Key-ERR-2"
+	SubClassOf: bim:Erro.Inespecífico
+
+
+Class: bim:Erro.de.Preenchimento
+	Annotations: bim:Info "Erro de Preenchimento"@pt
+	SubClassOf: bim:Tipos.de.Erros
+
+
+Class: bim:Falta.Data
+	Annotations: bim:Info "Falta Data"@pt
+	Annotations: bim:Definição "Classe que aponta um erro de preenchimanro como Falta de Data."@pt
+	Annotations: bim:Definición "Clase que apunta a un error de relleno como Fecha faltante."@es
+	Annotations: bim:Definition "Class that points to a filler error such as Missing Date."@en
+	Annotations: bim:Natureza "Errados"@pt
+	Annotations: bim:Espécie "Tipos de Erros"@pt
 	Annotations: bim:Tema "Erro de Preenchimento"@pt
-	Annotations: bim:Disciplina "Especificação"@pt
-	Annotations: bim:Chave "Key-IDS-2"
+	Annotations: bim:Disciplina "Interdisciplinar"@pt
+	Annotations: bim:Chave "Key-ERR-2"
 	SubClassOf: bim:Erro.de.Preenchimento
+
+
+Class: bim:Falta.Unidade
+	Annotations: bim:Info "Falta Unidade"@pt
+	Annotations: bim:Definição "Classe que aponta um erro de preenchimanro como Falta Unidade."@pt
+	Annotations: bim:Definición "Clase que apunta a un error de relleno como Unidad Faltante."@es
+	Annotations: bim:Definition "Class that points to a fill error as Missing Unit."@en
+	Annotations: bim:Natureza "Errados"@pt
+	Annotations: bim:Espécie "Tipos de Erros"@pt
+	Annotations: bim:Tema "Erro de Preenchimento"@pt
+	Annotations: bim:Disciplina "Interdisciplinar"@pt
+	Annotations: bim:Chave "Key-ERR-2"
+	SubClassOf: bim:Erro.de.Preenchimento
+
+
+Class: bim:Falta.Valor
+	Annotations: bim:Info "Falta Valor"@pt
+	Annotations: bim:Definição "Classe que aponta um erro de preenchimanro como Falta Valor."@pt
+	Annotations: bim:Definición "Clase que apunta a un error de relleno como Valor Faltante."@es
+	Annotations: bim:Definition "Class that points to a fill error as Missing Value."@en
+	Annotations: bim:Natureza "Errados"@pt
+	Annotations: bim:Espécie "Tipos de Erros"@pt
+	Annotations: bim:Tema "Erro de Preenchimento"@pt
+	Annotations: bim:Disciplina "Interdisciplinar"@pt
+	Annotations: bim:Chave "Key-ERR-2"
+	SubClassOf: bim:Erro.de.Preenchimento
+
+
+Class: bim:Erro.de.Projeto
+	Annotations: bim:Info "Erro de Projeto"@pt
+	SubClassOf: bim:Tipos.de.Erros
+
+
+Class: bim:Erro.Acabamento
+	Annotations: bim:Info "Erro Acabamento"@pt
+	Annotations: bim:Definição "Classe que aponta um erro de projeto relacionado com questões de Acabamentos."@pt
+	Annotations: bim:Definición "Clase que apunta a un error de diseño relacionado con problemas de acabado."@es
+	Annotations: bim:Definition "Class that points to a design error related to Finishing issues."@en
+	Annotations: bim:Natureza "Errados"@pt
+	Annotations: bim:Espécie "Tipos de Erros"@pt
+	Annotations: bim:Tema "Erro de Projeto"@pt
+	Annotations: bim:Disciplina "Interdisciplinar"@pt
+	Annotations: bim:Chave "Key-ERR-2"
+	SubClassOf: bim:Erro.de.Projeto
+
+
+Class: bim:Erro.Arquitetônico
+	Annotations: bim:Info "Erro Arquitetônico"@pt
+	Annotations: bim:Definição "Classe que aponta um erro de projeto relacionado com questões Arquitetônicas."@pt
+	Annotations: bim:Definición "Clase que apunta a un error de diseño relacionado con problemas arquitectónicos."@es
+	Annotations: bim:Definition "Class that points to a design error related to Architectural issues."@en
+	Annotations: bim:Natureza "Errados"@pt
+	Annotations: bim:Espécie "Tipos de Erros"@pt
+	Annotations: bim:Tema "Erro de Projeto"@pt
+	Annotations: bim:Disciplina "Interdisciplinar"@pt
+	Annotations: bim:Chave "Key-ERR-2"
+	SubClassOf: bim:Erro.de.Projeto
+
+
+Class: bim:Erro.Circulação
+	Annotations: bim:Info "Erro Circulação"@pt
+	Annotations: bim:Definição "Classe que aponta um erro de projeto relacionado com questões de Circulações."@pt
+	Annotations: bim:Definición "Clase que apunta a un error de diseño relacionado con problemas de circulación."@es
+	Annotations: bim:Definition "Class that points to a design error related to Circulation issues."@en
+	Annotations: bim:Natureza "Errados"@pt
+	Annotations: bim:Espécie "Tipos de Erros"@pt
+	Annotations: bim:Tema "Erro de Projeto"@pt
+	Annotations: bim:Disciplina "Interdisciplinar"@pt
+	Annotations: bim:Chave "Key-ERR-2"
+	SubClassOf: bim:Erro.de.Projeto
+
+
+Class: bim:Erro.Equipamento
+	Annotations: bim:Info "Erro Equipamento"@pt
+	Annotations: bim:Definição "Classe que aponta um erro de projeto relacionado com questões de Equipamentos."@pt
+	Annotations: bim:Definición "Clase que apunta a un error de diseño relacionado con problemas de equipo."@es
+	Annotations: bim:Definition "Class that points to a design error related to Equipment issues."@en
+	Annotations: bim:Natureza "Errados"@pt
+	Annotations: bim:Espécie "Tipos de Erros"@pt
+	Annotations: bim:Tema "Erro de Projeto"@pt
+	Annotations: bim:Disciplina "Interdisciplinar"@pt
+	Annotations: bim:Chave "Key-ERR-2"
+	SubClassOf: bim:Erro.de.Projeto
+
+
+Class: bim:Erro.Estrutural
+	Annotations: bim:Info "Erro Estrutural"@pt
+	Annotations: bim:Definição "Classe que aponta um erro de projeto relacionado com questões Estruturais."@pt
+	Annotations: bim:Definición "Clase que apunta a un error de diseño relacionado con problemas estructurales."@es
+	Annotations: bim:Definition "Class that points to a design error related to structural issues."@en
+	Annotations: bim:Natureza "Errados"@pt
+	Annotations: bim:Espécie "Tipos de Erros"@pt
+	Annotations: bim:Tema "Erro de Projeto"@pt
+	Annotations: bim:Disciplina "Interdisciplinar"@pt
+	Annotations: bim:Chave "Key-ERR-2"
+	SubClassOf: bim:Erro.de.Projeto
+
+
+Class: bim:Erro.Funcional
+	Annotations: bim:Info "Erro Funcional"@pt
+	Annotations: bim:Definição "Classe que aponta um erro de projeto relacionado com questões Funcionais."@pt
+	Annotations: bim:Definición "Clase que apunta a un error de diseño relacionado con problemas funcionales."@es
+	Annotations: bim:Definition "Class that points to a design error related to Functional issues."@en
+	Annotations: bim:Natureza "Errados"@pt
+	Annotations: bim:Espécie "Tipos de Erros"@pt
+	Annotations: bim:Tema "Erro de Projeto"@pt
+	Annotations: bim:Disciplina "Interdisciplinar"@pt
+	Annotations: bim:Chave "Key-ERR-2"
+	SubClassOf: bim:Erro.de.Projeto
+
+
+Class: bim:Erro.Implantação
+	Annotations: bim:Info "Erro Implantação"@pt
+	Annotations: bim:Definição "Classe que aponta um erro de projeto relacionado com questões de Implantação."@pt
+	Annotations: bim:Definición "Clase que apunta a un error de proyecto relacionado con problemas de despliegue."@es
+	Annotations: bim:Definition "Class that points to a project error related to Deployment issues."@en
+	Annotations: bim:Natureza "Errados"@pt
+	Annotations: bim:Espécie "Tipos de Erros"@pt
+	Annotations: bim:Tema "Erro de Projeto"@pt
+	Annotations: bim:Disciplina "Interdisciplinar"@pt
+	Annotations: bim:Chave "Key-ERR-2"
+	SubClassOf: bim:Erro.de.Projeto
+
+
+Class: bim:Erro.Instalações
+	Annotations: bim:Info "Erro Instalações"@pt
+	Annotations: bim:Definição "Classe que aponta um erro de projeto relacionado com questões de Instalações."@pt
+	Annotations: bim:Definición "Clase que apunta a un error de diseño relacionado con problemas de Instalaciones."@es
+	Annotations: bim:Definition "Class that points to a design error related to Installations issues."@en
+	Annotations: bim:Natureza "Errados"@pt
+	Annotations: bim:Espécie "Tipos de Erros"@pt
+	Annotations: bim:Tema "Erro de Projeto"@pt
+	Annotations: bim:Disciplina "Interdisciplinar"@pt
+	Annotations: bim:Chave "Key-ERR-2"
+	SubClassOf: bim:Erro.de.Projeto
+
+
+Class: bim:Erro.Legal
+	Annotations: bim:Info "Erro Legal"@pt
+	Annotations: bim:Definição "Classe que aponta um erro de projeto relacionado com questões Legais (Prefeituras, Códigos, Normas, etc)."@pt
+	Annotations: bim:Definición "Clase que señala un error de diseño relacionado con cuestiones legales (ayuntamientos, códigos, normas, etc.)."@es
+	Annotations: bim:Definition "Class that points out a design error related to Legal issues (City Halls, Codes, Standards, etc.)."@en
+	Annotations: bim:Natureza "Errados"@pt
+	Annotations: bim:Espécie "Tipos de Erros"@pt
+	Annotations: bim:Tema "Erro de Projeto"@pt
+	Annotations: bim:Disciplina "Interdisciplinar"@pt
+	Annotations: bim:Chave "Key-ERR-2"
+	SubClassOf: bim:Erro.de.Projeto
+
+
+Class: bim:Erro.Mobiliário
+	Annotations: bim:Info "Erro Mobiliário"@pt
+	Annotations: bim:Definição "Classe que aponta um erro de projeto relacionado com questões de Mobiliário."@pt
+	Annotations: bim:Definición "Clase que señala un error de diseño relacionado con problemas de muebles."@es
+	Annotations: bim:Definition "Class that points out a design error related to furniture issues."@en
+	Annotations: bim:Natureza "Errados"@pt
+	Annotations: bim:Espécie "Tipos de Erros"@pt
+	Annotations: bim:Tema "Erro de Projeto"@pt
+	Annotations: bim:Disciplina "Interdisciplinar"@pt
+	Annotations: bim:Chave "Key-ERR-2"
+	SubClassOf: bim:Erro.de.Projeto
+
+
+Class: bim:Erro.Paisagístico
+	Annotations: bim:Info "Erro Paisagístico"@pt
+	Annotations: bim:Definição "Classe que aponta um erro de projeto relacionado com questões Paisagísticas."@pt
+	Annotations: bim:Definición "Clase que apunta a un error de diseño relacionado con problemas de paisaje."@es
+	Annotations: bim:Definition "Class that points to a design error related to Landscape issues."@en
+	Annotations: bim:Natureza "Errados"@pt
+	Annotations: bim:Espécie "Tipos de Erros"@pt
+	Annotations: bim:Tema "Erro de Projeto"@pt
+	Annotations: bim:Disciplina "Interdisciplinar"@pt
+	Annotations: bim:Chave "Key-ERR-2"
+	SubClassOf: bim:Erro.de.Projeto
+
+
+Class: bim:Erro.Segurança
+	Annotations: bim:Info "Erro Segurança"@pt
+	Annotations: bim:Definição "Classe que aponta um erro de projeto relacionado com questões Segurança (Incêndio, Risco de queda, etc.)."@pt
+	Annotations: bim:Definición "Clase que apunta a un error de diseño relacionado con problemas de seguridad (incendio, riesgo de caída, etc.)."@es
+	Annotations: bim:Definition "Class that points to a design error related to Safety issues (Fire, Risk of falling, etc.)."@en
+	Annotations: bim:Natureza "Errados"@pt
+	Annotations: bim:Espécie "Tipos de Erros"@pt
+	Annotations: bim:Tema "Erro de Projeto"@pt
+	Annotations: bim:Disciplina "Interdisciplinar"@pt
+	Annotations: bim:Chave "Key-ERR-2"
+	SubClassOf: bim:Erro.de.Projeto
+
+
+Class: bim:Erro.Urbano
+	Annotations: bim:Info "Erro Urbano"@pt
+	Annotations: bim:Definição "Classe que aponta um erro de projeto relacionado com questões Urbanas."@pt
+	Annotations: bim:Definición "Clase que señala un error de diseño relacionado con problemas urbanos."@es
+	Annotations: bim:Definition "Class that points to a design error related to Urban issues."@en
+	Annotations: bim:Natureza "Errados"@pt
+	Annotations: bim:Espécie "Tipos de Erros"@pt
+	Annotations: bim:Tema "Erro de Projeto"@pt
+	Annotations: bim:Disciplina "Interdisciplinar"@pt
+	Annotations: bim:Chave "Key-ERR-2"
+	SubClassOf: bim:Erro.de.Projeto
+
+Class: bim:API
+	SubClassOf: bim:BIM
+
+
+Class: bim:API.Plataforma
+	Annotations: bim:Info "API.Plataforma"@pt
+	SubClassOf: bim:API
+
+
+Class: bim:API.Macros
+	Annotations: bim:Info "API.Macros"@pt
+	SubClassOf: bim:API.Plataforma
+
+
+Class: bim:API.Método
+	Annotations: bim:Info "API Método"@pt
+	SubClassOf: bim:API.Macros
+
+
+Class: bim:Função.Auxiliar
+	Annotations: bim:Info "Função Auxiliar"@pt
+	Annotations: bim:Definição "Classe que define uma Função Auxiliar (helper) numa aplicação."@pt
+	Annotations: bim:Definición "Clase que define una Función Auxiliar en una aplicación."@es
+	Annotations: bim:Definition "Class that defines a Helper Function in an application."@en
+	Annotations: bim:Natureza "API Plataforma"@pt
+	Annotations: bim:Espécie "API Macros"@pt
+	Annotations: bim:Tema "API Método"@pt
+	Annotations: bim:Disciplina "Interdisciplinar"@pt
+	Annotations: bim:Chave "Key-ERR-2"
+	SubClassOf: bim:API.Método
+
+
+Class: bim:Função.Global
+	Annotations: bim:Info "Função Global"@pt
+	Annotations: bim:Definição "Classe que define uma Função Global numa aplicação."@pt
+	Annotations: bim:Definición "Clase que define una Función Global en una aplicación."@es
+	Annotations: bim:Definition "Class that defines a Global Function in an application."@en
+	Annotations: bim:Natureza "API Plataforma"@pt
+	Annotations: bim:Espécie "API Macros"@pt
+	Annotations: bim:Tema "API Método"@pt
+	Annotations: bim:Disciplina "Interdisciplinar"@pt
+	Annotations: bim:Chave "Key-ERR-2"
+	SubClassOf: bim:API.Método
+
+
+Class: bim:Função.Local
+	Annotations: bim:Info "Função Local"@pt
+	Annotations: bim:Definição "Classe que define uma Função Local numa aplicação."@pt
+	Annotations: bim:Definición "Clase que define una Función Local en una aplicación."@es
+	Annotations: bim:Definition "Class that defines a Local Function in an application."@en
+	Annotations: bim:Natureza "API Plataforma"@pt
+	Annotations: bim:Espécie "API Macros"@pt
+	Annotations: bim:Tema "API Método"@pt
+	Annotations: bim:Disciplina "Interdisciplinar"@pt
+	Annotations: bim:Chave "Key-ERR-2"
+	SubClassOf: bim:API.Método
+
+
+Class: bim:Função.Filtro
+	Annotations: bim:Info "Função Filtro"@pt
+	Annotations: bim:Definição "Classe que define uma Função que filtra objetos numa aplicação."@pt
+	Annotations: bim:Definición "Clase que define una función que filtra objetos en una aplicación."@es
+	Annotations: bim:Definition "Class that defines a Function that filters objects in an application."@en
+	Annotations: bim:Natureza "API Plataforma"@pt
+	Annotations: bim:Espécie "API Macros"@pt
+	Annotations: bim:Tema "API Método"@pt
+	Annotations: bim:Disciplina "Interdisciplinar"@pt
+	Annotations: bim:Chave "Key-ERR-2"
+	SubClassOf: bim:API.Método
+
+
+Class: bim:API.Macros.Visuais
+	Annotations: bim:Info "API.Macros.Visuais"@pt
+	SubClassOf: bim:API.Plataforma
+
+
+Class: bim:API.Método.Visual
+	Annotations: bim:Info "API Método Visual"@pt
+	SubClassOf: bim:API.Macros.Visuais
+
+
+Class: bim:Bloco.de.Código
+	Annotations: bim:Info "Bloco de Código"@pt
+	Annotations: bim:Definição "Classe que define um Código escrito em sistemas de programação visual."@pt
+	Annotations: bim:Definición "Clase que define código escrito en sistemas de programación visual."@es
+	Annotations: bim:Definition "Class that defines code written in visual programming systems."@en
+	Annotations: bim:Natureza "API Plataforma"@pt
+	Annotations: bim:Espécie "API Macros Visuais"@pt
+	Annotations: bim:Tema "API Método Visual"@pt
+	Annotations: bim:Disciplina "Interdisciplinar"@pt
+	Annotations: bim:Chave "Key-ERR-2"
+	SubClassOf: bim:API.Método.Visual
+
+
+Class: bim:Erros.de.Preenchimento
+	Annotations: bim:Info "Erros.de.Preenchimento"@pt
+	SubClassOf: bim:Errados
 
 
 Class: bim:Especificações
@@ -53631,5 +53947,5 @@ DataProperty: bim:zona.pública
 
 #################################################################
 ##  Fim da Ontologia IDS
-##  Criada em 30/11/2026 17:25:11
+##  Criada em 01/12/2026 7:42:37
 #################################################################
