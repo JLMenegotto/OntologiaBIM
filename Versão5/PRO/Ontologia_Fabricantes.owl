@@ -24,7 +24,7 @@ Ontology:  <https://github.com/JLMenegotto/RepoOnto#Fabricantes_e_Fornecedores>
 	Annotations: bim:Info "Norma-Referência-02: -"@pt
 	Annotations: bim:Info "Norma-Referência-03: -"@pt
 	Annotations: bim:Info "Observações: Dados de fabricantes e fornecedores de produtos para a construção ciivil"@pt
-	Annotations: bim:Info "DataHora: 30/11/2026 9:27:40"@pt
+	Annotations: bim:Info "DataHora: 01/12/2026 15:46:11"@pt
 	Annotations: bim:Info "Advertência: -"@pt
 	Annotations: bim:Info "Aviso: -"@pt
 	Annotations: bim:Info "Alert: -"@pt
@@ -168,27 +168,1067 @@ Class: bim:Errados
 	SubClassOf: bim:Conceitos
 
 
-Class: bim:Erros.de.Preenchimento
-	Annotations: bim:Info "Erros.de.Preenchimento"@pt
+Class: bim:Tipos.de.Erros
+	Annotations: bim:Info "Tipos.de.Erros"@pt
 	SubClassOf: bim:Errados
 
 
-Class: bim:Erro.de.Preenchimento
-	Annotations: bim:Info "Erro de Preenchimento"@pt
-	SubClassOf: bim:Erros.de.Preenchimento
+Class: bim:Erro.Inespecífico
+	Annotations: bim:Info "Erro Inespecífico"@pt
+	SubClassOf: bim:Tipos.de.Erros
 
 
 Class: bim:Erro
 	Annotations: bim:Info "Erro"@pt
-	Annotations: bim:Definição "Classe para acumular os erros."@pt
-	Annotations: bim:Definición "Clase para acumular los errores"@es
-	Annotations: bim:Definition "Class to accumulate errors"@en
+	Annotations: bim:Definição "Classe que aponta um erro que não está catalogado na ontologia."@pt
+	Annotations: bim:Definición "Clase que apunta a un error que no está catalogado en la ontología."@es
+	Annotations: bim:Definition "Class that points to an error that is not cataloged in the ontology."@en
 	Annotations: bim:Natureza "Errados"@pt
-	Annotations: bim:Espécie "Erros de Preenchimento"@pt
+	Annotations: bim:Espécie "Tipos de Erros"@pt
+	Annotations: bim:Tema "Erro Inespecífico"@pt
+	Annotations: bim:Disciplina "Interdisciplinar"@pt
+	Annotations: bim:Chave "Key-GER-1"
+	SubClassOf: bim:Erro.Inespecífico
+
+
+Class: bim:Erro.de.Preenchimento
+	Annotations: bim:Info "Erro de Preenchimento"@pt
+	SubClassOf: bim:Tipos.de.Erros
+
+
+Class: bim:Falta.Código
+	Annotations: bim:Info "Falta Código"@pt
+	Annotations: bim:Definição "Classe que aponta um erro de preenchimento de código faltante ou errado."@pt
+	Annotations: bim:Definición "Clase que apunta a un error de finalización de código faltante o incorrecto."@es
+	Annotations: bim:Definition "Class that points to a missing or incorrect code completion error."@en
+	Annotations: bim:Natureza "Errados"@pt
+	Annotations: bim:Espécie "Tipos de Erros"@pt
 	Annotations: bim:Tema "Erro de Preenchimento"@pt
-	Annotations: bim:Disciplina "Produção"@pt
-	Annotations: bim:Chave "Key-FABR-2"
+	Annotations: bim:Disciplina "Interdisciplinar"@pt
+	Annotations: bim:Chave "Key-GER-2"
 	SubClassOf: bim:Erro.de.Preenchimento
+
+
+Class: bim:Falta.Data
+	Annotations: bim:Info "Falta Data"@pt
+	Annotations: bim:Definição "Classe que aponta um erro de preenchimento de falta de data."@pt
+	Annotations: bim:Definición "Clase que apunta a una fecha de ausencia de error de relleno."@es
+	Annotations: bim:Definition "Class that points to a date missing fill error."@en
+	Annotations: bim:Natureza "Errados"@pt
+	Annotations: bim:Espécie "Tipos de Erros"@pt
+	Annotations: bim:Tema "Erro de Preenchimento"@pt
+	Annotations: bim:Disciplina "Interdisciplinar"@pt
+	Annotations: bim:Chave "Key-GER-3"
+	SubClassOf: bim:Erro.de.Preenchimento
+
+
+Class: bim:Falta.Nome
+	Annotations: bim:Info "Falta Nome"@pt
+	Annotations: bim:Definição "Classe que aponta um erro de preenchimento de nome faltante ou errado."@pt
+	Annotations: bim:Definición "Clase que apunta a un error de relleno de nombre faltante o incorrecto."@es
+	Annotations: bim:Definition "Class that points to a missing or incorrect name filling error."@en
+	Annotations: bim:Natureza "Errados"@pt
+	Annotations: bim:Espécie "Tipos de Erros"@pt
+	Annotations: bim:Tema "Erro de Preenchimento"@pt
+	Annotations: bim:Disciplina "Interdisciplinar"@pt
+	Annotations: bim:Chave "Key-GER-4"
+	SubClassOf: bim:Erro.de.Preenchimento
+
+
+Class: bim:Falta.Unidade
+	Annotations: bim:Info "Falta Unidade"@pt
+	Annotations: bim:Definição "Classe que aponta um erro de preenchimento de falta de unidade."@pt
+	Annotations: bim:Definición "Clase que apunta a un error de relleno de unidades."@es
+	Annotations: bim:Definition "Class that points to a unit fill error."@en
+	Annotations: bim:Natureza "Errados"@pt
+	Annotations: bim:Espécie "Tipos de Erros"@pt
+	Annotations: bim:Tema "Erro de Preenchimento"@pt
+	Annotations: bim:Disciplina "Interdisciplinar"@pt
+	Annotations: bim:Chave "Key-GER-5"
+	SubClassOf: bim:Erro.de.Preenchimento
+
+
+Class: bim:Falta.Valor
+	Annotations: bim:Info "Falta Valor"@pt
+	Annotations: bim:Definição "Classe que aponta um erro de preenchimento de falta de valor."@pt
+	Annotations: bim:Definición "Clase que apunta a un error de relleno de valor faltante."@es
+	Annotations: bim:Definition "Class that points to a missing value fill error."@en
+	Annotations: bim:Natureza "Errados"@pt
+	Annotations: bim:Espécie "Tipos de Erros"@pt
+	Annotations: bim:Tema "Erro de Preenchimento"@pt
+	Annotations: bim:Disciplina "Interdisciplinar"@pt
+	Annotations: bim:Chave "Key-GER-6"
+	SubClassOf: bim:Erro.de.Preenchimento
+
+
+Class: bim:Erro.de.Posicionamento
+	Annotations: bim:Info "Erro de Posicionamento"@pt
+	SubClassOf: bim:Tipos.de.Erros
+
+
+Class: bim:Falta.Altimetria
+	Annotations: bim:Info "Falta Altimetria"@pt
+	Annotations: bim:Definição "Classe que aponta um erro de posicionamento geográfico em altimetria. Análises energética, solar logística etc. comprometidas."@pt
+	Annotations: bim:Definición "Clase que indica un error de posicionamiento geográfico en altimetría. Análisis de energía, solar, logística, etc. comprometidos."@es
+	Annotations: bim:Definition "Class indicating a geographic positioning error in altimetry. Energy, solar, logistics, etc. analyses compromised."@en
+	Annotations: bim:Natureza "Errados"@pt
+	Annotations: bim:Espécie "Tipos de Erros"@pt
+	Annotations: bim:Tema "Erro de Posicionamento"@pt
+	Annotations: bim:Disciplina "Interdisciplinar"@pt
+	Annotations: bim:Chave "Key-GER-7"
+	SubClassOf: bim:Erro.de.Posicionamento
+
+
+Class: bim:Falta.Geolocalizar
+	Annotations: bim:Info "Falta Geolocalizar"@pt
+	Annotations: bim:Definição "Classe que aponta um erro de posicionamento geográfico. Análises energética, solar logística etc. comprometidas."@pt
+	Annotations: bim:Definición "Clase que indica un error de posicionamiento geográfico. Análisis de energía, solar, logística, etc., comprometidos."@es
+	Annotations: bim:Definition "Class indicating a geographic positioning error. Energy, solar, logistics, etc. analyses compromised."@en
+	Annotations: bim:Natureza "Errados"@pt
+	Annotations: bim:Espécie "Tipos de Erros"@pt
+	Annotations: bim:Tema "Erro de Posicionamento"@pt
+	Annotations: bim:Disciplina "Interdisciplinar"@pt
+	Annotations: bim:Chave "Key-GER-8"
+	SubClassOf: bim:Erro.de.Posicionamento
+
+
+Class: bim:Falta.Orientar
+	Annotations: bim:Info "Falta Orientar"@pt
+	Annotations: bim:Definição "Classe que aponta um erro de posicionamento de orientação respecto ao Norte. Análises energética, solar logística etc. comprometidas."@pt
+	Annotations: bim:Definición "Clase que indica un error de posicionamiento de orientación respecto al Norte. Análisis de energía, solar, logística, etc., comprometidos."@es
+	Annotations: bim:Definition "Class indicating a orientation positioning error relative to the North. Energy, solar, logistics, etc. analyses compromised."@en
+	Annotations: bim:Natureza "Errados"@pt
+	Annotations: bim:Espécie "Tipos de Erros"@pt
+	Annotations: bim:Tema "Erro de Posicionamento"@pt
+	Annotations: bim:Disciplina "Interdisciplinar"@pt
+	Annotations: bim:Chave "Key-GER-9"
+	SubClassOf: bim:Erro.de.Posicionamento
+
+
+Class: bim:Erro.de.Projeto
+	Annotations: bim:Info "Erro de Projeto"@pt
+	SubClassOf: bim:Tipos.de.Erros
+
+
+Class: bim:Erro.Arquitetônico
+	Annotations: bim:Info "Erro Arquitetônico"@pt
+	Annotations: bim:Definição "Classe que aponta um erro de projeto relacionado com questões Arquitetônicas."@pt
+	Annotations: bim:Definición "Clase que apunta a un error de diseño relacionado con problemas arquitectónicos."@es
+	Annotations: bim:Definition "Class that points to a design error related to Architectural issues."@en
+	Annotations: bim:Natureza "Errados"@pt
+	Annotations: bim:Espécie "Tipos de Erros"@pt
+	Annotations: bim:Tema "Erro de Projeto"@pt
+	Annotations: bim:Disciplina "Interdisciplinar"@pt
+	Annotations: bim:Chave "Key-GER-10"
+	SubClassOf: bim:Erro.de.Projeto
+
+
+Class: bim:Erro.de.Acabamento
+	Annotations: bim:Info "Erro de Acabamento"@pt
+	Annotations: bim:Definição "Classe que aponta um erro de projeto relacionado com questões de Acabamentos."@pt
+	Annotations: bim:Definición "Clase que apunta a un error de diseño relacionado con problemas de acabado."@es
+	Annotations: bim:Definition "Class that points to a design error related to Finishing issues."@en
+	Annotations: bim:Natureza "Errados"@pt
+	Annotations: bim:Espécie "Tipos de Erros"@pt
+	Annotations: bim:Tema "Erro de Projeto"@pt
+	Annotations: bim:Disciplina "Interdisciplinar"@pt
+	Annotations: bim:Chave "Key-GER-11"
+	SubClassOf: bim:Erro.de.Projeto
+
+
+Class: bim:Erro.de.Circulação
+	Annotations: bim:Info "Erro de Circulação"@pt
+	Annotations: bim:Definição "Classe que aponta um erro de projeto relacionado com questões de Circulações."@pt
+	Annotations: bim:Definición "Clase que apunta a un error de diseño relacionado con problemas de circulación."@es
+	Annotations: bim:Definition "Class that points to a design error related to Circulation issues."@en
+	Annotations: bim:Natureza "Errados"@pt
+	Annotations: bim:Espécie "Tipos de Erros"@pt
+	Annotations: bim:Tema "Erro de Projeto"@pt
+	Annotations: bim:Disciplina "Interdisciplinar"@pt
+	Annotations: bim:Chave "Key-GER-12"
+	SubClassOf: bim:Erro.de.Projeto
+
+
+Class: bim:Erro.de.Equipamento
+	Annotations: bim:Info "Erro de Equipamento"@pt
+	Annotations: bim:Definição "Classe que aponta um erro de projeto relacionado com questões de Equipamentos."@pt
+	Annotations: bim:Definición "Clase que apunta a un error de diseño relacionado con problemas de equipo."@es
+	Annotations: bim:Definition "Class that points to a design error related to Equipment issues."@en
+	Annotations: bim:Natureza "Errados"@pt
+	Annotations: bim:Espécie "Tipos de Erros"@pt
+	Annotations: bim:Tema "Erro de Projeto"@pt
+	Annotations: bim:Disciplina "Interdisciplinar"@pt
+	Annotations: bim:Chave "Key-GER-13"
+	SubClassOf: bim:Erro.de.Projeto
+
+
+Class: bim:Erro.de.Implantação
+	Annotations: bim:Info "Erro de Implantação"@pt
+	Annotations: bim:Definição "Classe que aponta um erro de projeto relacionado com questões de Implantação."@pt
+	Annotations: bim:Definición "Clase que apunta a un error de proyecto relacionado con problemas de despliegue."@es
+	Annotations: bim:Definition "Class that points to a project error related to Deployment issues."@en
+	Annotations: bim:Natureza "Errados"@pt
+	Annotations: bim:Espécie "Tipos de Erros"@pt
+	Annotations: bim:Tema "Erro de Projeto"@pt
+	Annotations: bim:Disciplina "Interdisciplinar"@pt
+	Annotations: bim:Chave "Key-GER-14"
+	SubClassOf: bim:Erro.de.Projeto
+
+
+Class: bim:Erro.de.Instalações
+	Annotations: bim:Info "Erro de Instalações"@pt
+	Annotations: bim:Definição "Classe que aponta um erro de projeto relacionado com questões de Instalações."@pt
+	Annotations: bim:Definición "Clase que apunta a un error de diseño relacionado con problemas de Instalaciones."@es
+	Annotations: bim:Definition "Class that points to a design error related to Installations issues."@en
+	Annotations: bim:Natureza "Errados"@pt
+	Annotations: bim:Espécie "Tipos de Erros"@pt
+	Annotations: bim:Tema "Erro de Projeto"@pt
+	Annotations: bim:Disciplina "Interdisciplinar"@pt
+	Annotations: bim:Chave "Key-GER-15"
+	SubClassOf: bim:Erro.de.Projeto
+
+
+Class: bim:Erro.de.Mobiliário
+	Annotations: bim:Info "Erro de Mobiliário"@pt
+	Annotations: bim:Definição "Classe que aponta um erro de projeto relacionado com questões de Mobiliário."@pt
+	Annotations: bim:Definición "Clase que señala un error de diseño relacionado con problemas de muebles."@es
+	Annotations: bim:Definition "Class that points out a design error related to furniture issues."@en
+	Annotations: bim:Natureza "Errados"@pt
+	Annotations: bim:Espécie "Tipos de Erros"@pt
+	Annotations: bim:Tema "Erro de Projeto"@pt
+	Annotations: bim:Disciplina "Interdisciplinar"@pt
+	Annotations: bim:Chave "Key-GER-16"
+	SubClassOf: bim:Erro.de.Projeto
+
+
+Class: bim:Erro.de.Segurança
+	Annotations: bim:Info "Erro de Segurança"@pt
+	Annotations: bim:Definição "Classe que aponta um erro de projeto relacionado com questões Segurança (Incêndio, Risco de queda, etc.)."@pt
+	Annotations: bim:Definición "Clase que apunta a un error de diseño relacionado con problemas de seguridad (incendio, riesgo de caída, etc.)."@es
+	Annotations: bim:Definition "Class that points to a design error related to Safety issues (Fire, Risk of falling, etc.)."@en
+	Annotations: bim:Natureza "Errados"@pt
+	Annotations: bim:Espécie "Tipos de Erros"@pt
+	Annotations: bim:Tema "Erro de Projeto"@pt
+	Annotations: bim:Disciplina "Interdisciplinar"@pt
+	Annotations: bim:Chave "Key-GER-17"
+	SubClassOf: bim:Erro.de.Projeto
+
+
+Class: bim:Erro.Estrutural
+	Annotations: bim:Info "Erro Estrutural"@pt
+	Annotations: bim:Definição "Classe que aponta um erro de projeto relacionado com questões Estruturais."@pt
+	Annotations: bim:Definición "Clase que apunta a un error de diseño relacionado con problemas estructurales."@es
+	Annotations: bim:Definition "Class that points to a design error related to structural issues."@en
+	Annotations: bim:Natureza "Errados"@pt
+	Annotations: bim:Espécie "Tipos de Erros"@pt
+	Annotations: bim:Tema "Erro de Projeto"@pt
+	Annotations: bim:Disciplina "Interdisciplinar"@pt
+	Annotations: bim:Chave "Key-GER-18"
+	SubClassOf: bim:Erro.de.Projeto
+
+
+Class: bim:Erro.Funcional
+	Annotations: bim:Info "Erro Funcional"@pt
+	Annotations: bim:Definição "Classe que aponta um erro de projeto relacionado com questões Funcionais."@pt
+	Annotations: bim:Definición "Clase que apunta a un error de diseño relacionado con problemas funcionales."@es
+	Annotations: bim:Definition "Class that points to a design error related to Functional issues."@en
+	Annotations: bim:Natureza "Errados"@pt
+	Annotations: bim:Espécie "Tipos de Erros"@pt
+	Annotations: bim:Tema "Erro de Projeto"@pt
+	Annotations: bim:Disciplina "Interdisciplinar"@pt
+	Annotations: bim:Chave "Key-GER-19"
+	SubClassOf: bim:Erro.de.Projeto
+
+
+Class: bim:Erro.Legal
+	Annotations: bim:Info "Erro Legal"@pt
+	Annotations: bim:Definição "Classe que aponta um erro de projeto relacionado com questões Legais (Prefeituras, Códigos, Normas, etc)."@pt
+	Annotations: bim:Definición "Clase que señala un error de diseño relacionado con cuestiones legales (ayuntamientos, códigos, normas, etc.)."@es
+	Annotations: bim:Definition "Class that points out a design error related to Legal issues (City Halls, Codes, Standards, etc.)."@en
+	Annotations: bim:Natureza "Errados"@pt
+	Annotations: bim:Espécie "Tipos de Erros"@pt
+	Annotations: bim:Tema "Erro de Projeto"@pt
+	Annotations: bim:Disciplina "Interdisciplinar"@pt
+	Annotations: bim:Chave "Key-GER-20"
+	SubClassOf: bim:Erro.de.Projeto
+
+
+Class: bim:Erro.Paisagístico
+	Annotations: bim:Info "Erro Paisagístico"@pt
+	Annotations: bim:Definição "Classe que aponta um erro de projeto relacionado com questões Paisagísticas."@pt
+	Annotations: bim:Definición "Clase que apunta a un error de diseño relacionado con problemas de paisaje."@es
+	Annotations: bim:Definition "Class that points to a design error related to Landscape issues."@en
+	Annotations: bim:Natureza "Errados"@pt
+	Annotations: bim:Espécie "Tipos de Erros"@pt
+	Annotations: bim:Tema "Erro de Projeto"@pt
+	Annotations: bim:Disciplina "Interdisciplinar"@pt
+	Annotations: bim:Chave "Key-GER-21"
+	SubClassOf: bim:Erro.de.Projeto
+
+
+Class: bim:Erro.Urbano
+	Annotations: bim:Info "Erro Urbano"@pt
+	Annotations: bim:Definição "Classe que aponta um erro de projeto relacionado com questões Urbanas."@pt
+	Annotations: bim:Definición "Clase que señala un error de diseño relacionado con problemas urbanos."@es
+	Annotations: bim:Definition "Class that points to a design error related to Urban issues."@en
+	Annotations: bim:Natureza "Errados"@pt
+	Annotations: bim:Espécie "Tipos de Erros"@pt
+	Annotations: bim:Tema "Erro de Projeto"@pt
+	Annotations: bim:Disciplina "Interdisciplinar"@pt
+	Annotations: bim:Chave "Key-GER-22"
+	SubClassOf: bim:Erro.de.Projeto
+
+
+Class: bim:Normativos
+	Annotations: bim:Info "Normativos"@pt
+	SubClassOf: bim:Conceitos
+
+
+Class: bim:ABNT
+	Annotations: bim:Info "ABNT"@pt
+	SubClassOf: bim:Normativos
+
+
+Class: bim:NBR.Parte
+	Annotations: bim:Info "NBR.Parte"@pt
+	SubClassOf: bim:ABNT
+
+
+Class: bim:NBR.0M
+	Annotations: bim:Info "NBR.0M"@pt
+	Annotations: bim:Definição "Código ABNT do sistema de classificação da construção do Brasil. NBR 15.965 - 0M. Códigos de Materiais."@pt
+	Annotations: bim:Definición "Código ABNT del sistema de clasificación de la construcción en Brasil. NBR 15.965 - 0M. Códigos de Materiales."@es
+	Annotations: bim:Definition "ABNT code of the construction classification system in Brazil. NBR 15.965 - 0M. Material Codes."@en
+	Annotations: bim:Natureza "Normativos"@pt
+	Annotations: bim:Espécie "ABNT"@pt
+	Annotations: bim:Tema "NBR.Parte"@pt
+	Annotations: bim:Disciplina "Interdisciplinar"@pt
+	Annotations: bim:Chave "Key-GER-23"
+	Annotations: bim:CatRevit "[ OST_Materials : OST_MaterialTags ]"
+	Annotations: bim:ClasseIfc "[ IfcMaterial : IfcText : IfcLabel : IfcMaterialRelationship ]"
+	Annotations: bim:CódigoABNT "0M"
+	SubClassOf: bim:NBR.Parte
+
+
+Class: bim:NBR.0P
+	Annotations: bim:Info "NBR.0P"@pt
+	Annotations: bim:Definição "Código ABNT do sistema de classificação da construção do Brasil. NBR 15.965 - 0P. Códigos de Propriedades."@pt
+	Annotations: bim:Definición "Código ABNT del sistema de clasificación de la construcción en Brasil. NBR 15.965 - 0P. Códigos de Propiedades."@es
+	Annotations: bim:Definition "ABNT code of the construction classification system in Brazil. NBR 15.965 - 0P. Property Codes."@en
+	Annotations: bim:Natureza "Normativos"@pt
+	Annotations: bim:Espécie "ABNT"@pt
+	Annotations: bim:Tema "NBR.Parte"@pt
+	Annotations: bim:Disciplina "Interdisciplinar"@pt
+	Annotations: bim:Chave "Key-GER-24"
+	Annotations: bim:CatRevit "[ BuiltInParameter ]"
+	Annotations: bim:ClasseIfc "[ IfcProperty : IfcIdentifier : IfcText ]"
+	Annotations: bim:CódigoABNT "0P"
+	SubClassOf: bim:NBR.Parte
+
+
+Class: bim:NBR.1D
+	Annotations: bim:Info "NBR.1D"@pt
+	Annotations: bim:Definição "Código ABNT do sistema de classificação da construção do Brasil. NBR 15.965 - 1D. Códigos de Disciplinas."@pt
+	Annotations: bim:Definición "Código ABNT del sistema de clasificación de la construcción en Brasil. NBR 15.965 - 1D. Códigos de Especialidades."@es
+	Annotations: bim:Definition "ABNT code of the construction classification system in Brazil. NBR 15.965 - 1D. Discipline Codes."@en
+	Annotations: bim:Natureza "Normativos"@pt
+	Annotations: bim:Espécie "ABNT"@pt
+	Annotations: bim:Tema "NBR.Parte"@pt
+	Annotations: bim:Disciplina "Interdisciplinar"@pt
+	Annotations: bim:Chave "Key-GER-25"
+	Annotations: bim:ClasseIfc "[ IfcActor ]"
+	Annotations: bim:CódigoABNT "1D"
+	SubClassOf: bim:NBR.Parte
+
+
+Class: bim:NBR.1F
+	Annotations: bim:Info "NBR.1F"@pt
+	Annotations: bim:Definição "Código ABNT do sistema de classificação da construção do Brasil. NBR 15.965 - 1F. Códigos de Fases."@pt
+	Annotations: bim:Definición "Código ABNT del sistema de clasificación de la construcción en Brasil. NBR 15.965 - 1F. Códigos de Fases de Projeto y Construcción."@es
+	Annotations: bim:Definition "ABNT code of the construction classification system in Brazil. NBR 15.965 - 1F. Phase Codes."@en
+	Annotations: bim:Natureza "Normativos"@pt
+	Annotations: bim:Espécie "ABNT"@pt
+	Annotations: bim:Tema "NBR.Parte"@pt
+	Annotations: bim:Disciplina "Interdisciplinar"@pt
+	Annotations: bim:Chave "Key-GER-26"
+	Annotations: bim:CatRevit "[ OST_Phases ]"
+	Annotations: bim:ClasseIfc "[ IfcTask ]"
+	Annotations: bim:CódigoABNT "1F"
+	SubClassOf: bim:NBR.Parte
+
+
+Class: bim:NBR.1S
+	Annotations: bim:Info "NBR.1S"@pt
+	Annotations: bim:Definição "Código ABNT do sistema de classificação da construção do Brasil. NBR 15.965 - 1S. Códigos de Serviços."@pt
+	Annotations: bim:Definición "Código ABNT del sistema de clasificación de la construcción en Brasil. NBR 15.965 - 1S. Códigos de Servicios de Construcción."@es
+	Annotations: bim:Definition "ABNT code of the construction classification system in Brazil. NBR 15.965 - 1S. Service Codes."@en
+	Annotations: bim:Natureza "Normativos"@pt
+	Annotations: bim:Espécie "ABNT"@pt
+	Annotations: bim:Tema "NBR.Parte"@pt
+	Annotations: bim:Disciplina "Interdisciplinar"@pt
+	Annotations: bim:Chave "Key-GER-27"
+	Annotations: bim:ClasseIfc "[ IfcActor ]"
+	Annotations: bim:CódigoABNT "1S"
+	SubClassOf: bim:NBR.Parte
+
+
+Class: bim:NBR.2C
+	Annotations: bim:Info "NBR.2C"@pt
+	Annotations: bim:Definição "Código ABNT do sistema de classificação da construção do Brasil. NBR 15.965 - 2C. Códigos de Produtos construtivos."@pt
+	Annotations: bim:Definición "Código ABNT del sistema de clasificación de la construcción en Brasil. NBR 15.965 - 2C. Códigos de Productos de Construcción."@es
+	Annotations: bim:Definition "ABNT code of the construction classification system in Brazil. NBR 15.965 - 2C. Codes of Constructive Products."@en
+	Annotations: bim:Natureza "Normativos"@pt
+	Annotations: bim:Espécie "ABNT"@pt
+	Annotations: bim:Tema "NBR.Parte"@pt
+	Annotations: bim:Disciplina "Interdisciplinar"@pt
+	Annotations: bim:Chave "Key-GER-28"
+	Annotations: bim:CódigoABNT "2C"
+	SubClassOf: bim:NBR.Parte
+
+
+Class: bim:NBR.2N
+	Annotations: bim:Info "NBR.2N"@pt
+	Annotations: bim:Definição "Código ABNT do sistema de classificação da construção do Brasil. NBR 15.965 - 2N. Códigos de Recursos Humanos."@pt
+	Annotations: bim:Definición "Código ABNT del sistema de clasificación de la construcción en Brasil. NBR 15.965 - 2N. Códigos de Recursos Humanos."@es
+	Annotations: bim:Definition "ABNT code of the construction classification system in Brazil. NBR 15.965 - 2N. Human Resources Codes."@en
+	Annotations: bim:Natureza "Normativos"@pt
+	Annotations: bim:Espécie "ABNT"@pt
+	Annotations: bim:Tema "NBR.Parte"@pt
+	Annotations: bim:Disciplina "Interdisciplinar"@pt
+	Annotations: bim:Chave "Key-GER-29"
+	Annotations: bim:CódigoABNT "2N"
+	SubClassOf: bim:NBR.Parte
+
+
+Class: bim:NBR.2Q
+	Annotations: bim:Info "NBR.2Q"@pt
+	Annotations: bim:Definição "Código ABNT do sistema de classificação da construção do Brasil. NBR 15.965 - 2Q. Códigos de Equipamentos."@pt
+	Annotations: bim:Definición "Código ABNT del sistema de clasificación de la construcción en Brasil. NBR 15.965 - 2Q. Códigos de Equipamientos."@es
+	Annotations: bim:Definition "ABNT code of the construction classification system in Brazil. NBR 15.965 - 2Q. Equipment Codes."@en
+	Annotations: bim:Natureza "Normativos"@pt
+	Annotations: bim:Espécie "ABNT"@pt
+	Annotations: bim:Tema "NBR.Parte"@pt
+	Annotations: bim:Disciplina "Interdisciplinar"@pt
+	Annotations: bim:Chave "Key-GER-30"
+	Annotations: bim:CódigoABNT "2Q"
+	SubClassOf: bim:NBR.Parte
+
+
+Class: bim:NBR.3E
+	Annotations: bim:Info "NBR.3E"@pt
+	Annotations: bim:Definição "Código ABNT do sistema de classificação da construção do Brasil. NBR 15.965 - 3E. Códigos de Elementos da construção."@pt
+	Annotations: bim:Definición "Código ABNT del sistema de clasificación de la construcción en Brasil. NBR 15.965 - 3E. Códigos de Elementos de Edificación."@es
+	Annotations: bim:Definition "ABNT code of the construction classification system in Brazil. NBR 15.965 - 3E. Building Element Codes."@en
+	Annotations: bim:Natureza "Normativos"@pt
+	Annotations: bim:Espécie "ABNT"@pt
+	Annotations: bim:Tema "NBR.Parte"@pt
+	Annotations: bim:Disciplina "Interdisciplinar"@pt
+	Annotations: bim:Chave "Key-GER-31"
+	Annotations: bim:CódigoABNT "3E"
+	SubClassOf: bim:NBR.Parte
+
+
+Class: bim:NBR.3R
+	Annotations: bim:Info "NBR.3R"@pt
+	Annotations: bim:Definição "Código ABNT do sistema de classificação da construção do Brasil. NBR 15.965 - 3R. Códigos de Recursos da construção."@pt
+	Annotations: bim:Definición "Código ABNT del sistema de clasificación de la construcción en Brasil. NBR 15.965 - 3R. Códigos de Recursos de Construcción."@es
+	Annotations: bim:Definition "ABNT code of the construction classification system in Brazil. NBR 15.965 - 3R. Building Resource Codes."@en
+	Annotations: bim:Natureza "Normativos"@pt
+	Annotations: bim:Espécie "ABNT"@pt
+	Annotations: bim:Tema "NBR.Parte"@pt
+	Annotations: bim:Disciplina "Interdisciplinar"@pt
+	Annotations: bim:Chave "Key-GER-32"
+	Annotations: bim:CódigoABNT "3R"
+	SubClassOf: bim:NBR.Parte
+
+
+Class: bim:NBR.4A
+	Annotations: bim:Info "NBR.4A"@pt
+	Annotations: bim:Definição "Código ABNT do sistema de classificação da construção do Brasil. NBR 15.965 - 4A. Códigos de Ambientes."@pt
+	Annotations: bim:Definición "Código ABNT del sistema de clasificación de la construcción en Brasil. NBR 15.965 - 4A. Códigos de Ambientes."@es
+	Annotations: bim:Definition "ABNT code of the construction classification system in Brazil. NBR 15.965 - 4A. Room Codes."@en
+	Annotations: bim:Natureza "Normativos"@pt
+	Annotations: bim:Espécie "ABNT"@pt
+	Annotations: bim:Tema "NBR.Parte"@pt
+	Annotations: bim:Disciplina "Interdisciplinar"@pt
+	Annotations: bim:Chave "Key-GER-33"
+	Annotations: bim:CatRevit "[ OST_Rooms : OST_MEPSpaces : OST_MEPSystemZone ]"
+	Annotations: bim:ClasseIfc "[ IfcSpace : IfcRelSpaceBoundary : IfcSpaceType : IfcSpaceTypeEnum ]"
+	Annotations: bim:CódigoABNT "4A"
+	SubClassOf: bim:NBR.Parte
+
+
+Class: bim:NBR.4U
+	Annotations: bim:Info "NBR.4U"@pt
+	Annotations: bim:Definição "Código ABNT do sistema de classificação da construção do Brasil. NBR 15.965 - 4U. Códigos de Unidades funcionais."@pt
+	Annotations: bim:Definición "Código ABNT del sistema de clasificación de la construcción en Brasil. NBR 15.965 - 4U. Códigos de Unidades Funcionales."@es
+	Annotations: bim:Definition "ABNT code of the construction classification system in Brazil. NBR 15.965 - 4U. Functional Unit Codes."@en
+	Annotations: bim:Natureza "Normativos"@pt
+	Annotations: bim:Espécie "ABNT"@pt
+	Annotations: bim:Tema "NBR.Parte"@pt
+	Annotations: bim:Disciplina "Interdisciplinar"@pt
+	Annotations: bim:Chave "Key-GER-34"
+	Annotations: bim:CatRevit "[ OST_Rooms : OST_MEPSpaces : OST_MEPSystemZone ]"
+	Annotations: bim:ClasseIfc "[ IfcSpace : IfcRelSpaceBoundary : IfcSpaceType : IfcSpaceTypeEnum ]"
+	Annotations: bim:CódigoABNT "4U"
+	SubClassOf: bim:NBR.Parte
+
+
+Class: bim:NBR.5I
+	Annotations: bim:Info "NBR.5I"@pt
+	Annotations: bim:Definição "Código ABNT do sistema de classificação da construção do Brasil. NBR 15.965 - 5I. Códigos de Informação da construção."@pt
+	Annotations: bim:Definición "Código ABNT del sistema de clasificación de la construcción en Brasil. NBR 15.965 - 5I. Códigos de Información de la Edificación."@es
+	Annotations: bim:Definition "ABNT code of the construction classification system in Brazil. NBR 15.965 - 5I. Building Information Codes."@en
+	Annotations: bim:Natureza "Normativos"@pt
+	Annotations: bim:Espécie "ABNT"@pt
+	Annotations: bim:Tema "NBR.Parte"@pt
+	Annotations: bim:Disciplina "Interdisciplinar"@pt
+	Annotations: bim:Chave "Key-GER-35"
+	Annotations: bim:CatRevit "[ OST_Sheets : OST_TitleBlocks : OST_Revisions : OST_RevisionNumberingSequences ]"
+	Annotations: bim:ClasseIfc "[ IfcAnnotation ]"
+	Annotations: bim:CódigoABNT "5I"
+	SubClassOf: bim:NBR.Parte
+
+
+Class: bim:SomaSUS
+	Annotations: bim:Info "SomaSUS"@pt
+	SubClassOf: bim:Conceitos
+
+
+Class: bim:SUS.Caderno
+	Annotations: bim:Info "SUS.Caderno"@pt
+	SubClassOf: bim:SomaSUS
+
+
+Class: bim:SUS.Informação
+	Annotations: bim:Info "SUS.Informação"@pt
+	SubClassOf: bim:SUS.Caderno
+
+
+Class: bim:SUS.Volume
+	Annotations: bim:Info "SUS.Volume"@pt
+	Annotations: bim:Definição "Volumes do Caderno SomaSUS. Sistema Único de Saúde do Brasil."@pt
+	Annotations: bim:Definición "Volúmenes del Cuaderno SomaSUS. Sistema Único de Salud de Brasil."@es
+	Annotations: bim:Definition "Volumes of the SomaSUS Notebook. Unified Health System of Brazil."@en
+	Annotations: bim:Natureza "SUS.Caderno"@pt
+	Annotations: bim:Espécie "SUS.Informação"@pt
+	Annotations: bim:Tema "SUS.Volume"@pt
+	Annotations: bim:Disciplina "Hospitalar Público"@pt
+	Annotations: bim:Chave "Key-SUS-36"
+	Annotations: bim:CatRevit "[ OST_Sheets : OST_TitleBlocks : OST_Revisions : OST_RevisionNumberingSequences ]"
+	Annotations: bim:ClasseIfc "[ IfcAnnotation ]"
+	Annotations: bim:CódigoABNT "[ 5I.10.54.12.16 ]"
+	SubClassOf: bim:SUS.Informação
+
+
+Class: bim:SUS.Ocupação
+	Annotations: bim:Info "SUS.Ocupação"@pt
+	SubClassOf: bim:SomaSUS
+
+
+Class: bim:SUS.Ambientes
+	Annotations: bim:Info "SUS.Ambientes"@pt
+	SubClassOf: bim:SUS.Ocupação
+
+
+Class: bim:SUS.Area
+	Annotations: bim:Info "SUS.Area"@pt
+	Annotations: bim:Definição "Se refere a um ambiente não totalmente enclausurado."@pt
+	Annotations: bim:Definición "Se refiere a un entorno que no está totalmente enclaustrado."@es
+	Annotations: bim:Definition "It refers to an environment that is not totally cloistered."@en
+	Annotations: bim:Natureza "SUS.Ocupação"@pt
+	Annotations: bim:Espécie "SUS.Ambientes"@pt
+	Annotations: bim:Tema "SUS.Area"@pt
+	Annotations: bim:Disciplina "Hospitalar Público"@pt
+	Annotations: bim:Chave "Key-SUS-37"
+	Annotations: bim:CatRevit "[ OST_Areas : OST_Rooms : OST_MEPSpaces : OST_MEPZone ]"
+	Annotations: bim:ClasseIfc "[ IfcZone : IfcSpace ]"
+	Annotations: bim:CódigoABNT "[ 4A.43.04 ]"
+	SubClassOf: bim:SUS.Ambientes
+
+
+Class: bim:SUS.Box
+	Annotations: bim:Info "SUS.Box"@pt
+	Annotations: bim:Definição "Se refere a um ambiente fechado e pequeno, normalmente para atender pacientes."@pt
+	Annotations: bim:Definición "Se refiere a un entorno cerrado y pequeño, generalmente para atender a los pacientes."@es
+	Annotations: bim:Definition "It refers to a closed and small environment, usually to serve patients."@en
+	Annotations: bim:Natureza "SUS.Ocupação"@pt
+	Annotations: bim:Espécie "SUS.Ambientes"@pt
+	Annotations: bim:Tema "SUS.Box"@pt
+	Annotations: bim:Disciplina "Hospitalar Público"@pt
+	Annotations: bim:Chave "Key-SUS-38"
+	Annotations: bim:CatRevit "[ OST_Areas : OST_Rooms : OST_MEPSpaces : OST_MEPZone ]"
+	Annotations: bim:ClasseIfc "[ IfcZone : IfcSpace ]"
+	Annotations: bim:CódigoABNT "[ 4A.43.04 ]"
+	SubClassOf: bim:SUS.Ambientes
+
+
+Class: bim:SUS.Consultório
+	Annotations: bim:Info "SUS.Consultório"@pt
+	Annotations: bim:Definição "Se refere a um ambiente de tipo consultório médico."@pt
+	Annotations: bim:Definición "Se refiere a un entorno tipo consultorio médico."@es
+	Annotations: bim:Definition "It refers to a doctor's office-type environment."@en
+	Annotations: bim:Natureza "SUS.Ocupação"@pt
+	Annotations: bim:Espécie "SUS.Ambientes"@pt
+	Annotations: bim:Tema "SUS.Consultório"@pt
+	Annotations: bim:Disciplina "Hospitalar Público"@pt
+	Annotations: bim:Chave "Key-SUS-39"
+	Annotations: bim:CatRevit "[ OST_Areas : OST_Rooms : OST_MEPSpaces : OST_MEPZone ]"
+	Annotations: bim:ClasseIfc "[ IfcZone : IfcSpace ]"
+	Annotations: bim:CódigoABNT "[ 4A.43.04 ]"
+	SubClassOf: bim:SUS.Ambientes
+
+
+Class: bim:SUS.Enfermaria
+	Annotations: bim:Info "SUS.Enfermaria"@pt
+	Annotations: bim:Definição "Se refere a um ambiente equipado para cumprir funcões de enfermaria."@pt
+	Annotations: bim:Definición "Se refiere a un entorno equipado para cumplir funciones de enfermería."@es
+	Annotations: bim:Definition "It refers to an environment equipped to fulfill ward functions."@en
+	Annotations: bim:Natureza "SUS.Ocupação"@pt
+	Annotations: bim:Espécie "SUS.Ambientes"@pt
+	Annotations: bim:Tema "SUS.Enfermaria"@pt
+	Annotations: bim:Disciplina "Hospitalar Público"@pt
+	Annotations: bim:Chave "Key-SUS-40"
+	Annotations: bim:CatRevit "[ OST_Areas : OST_Rooms : OST_MEPSpaces : OST_MEPZone ]"
+	Annotations: bim:ClasseIfc "[ IfcZone : IfcSpace ]"
+	Annotations: bim:CódigoABNT "[ 4A.43.04 ]"
+	SubClassOf: bim:SUS.Ambientes
+
+
+Class: bim:SUS.Laboratório
+	Annotations: bim:Info "SUS.Laboratório"@pt
+	Annotations: bim:Definição "Se refere a um ambiente equipado para cumprir funcões laboratoriais."@pt
+	Annotations: bim:Definición "Se refiere a un entorno equipado para realizar funciones de laboratorio."@es
+	Annotations: bim:Definition "It refers to an environment equipped to perform laboratory functions."@en
+	Annotations: bim:Natureza "SUS.Ocupação"@pt
+	Annotations: bim:Espécie "SUS.Ambientes"@pt
+	Annotations: bim:Tema "SUS.Laboratório"@pt
+	Annotations: bim:Disciplina "Hospitalar Público"@pt
+	Annotations: bim:Chave "Key-SUS-41"
+	Annotations: bim:CatRevit "[ OST_Areas : OST_Rooms : OST_MEPSpaces : OST_MEPZone ]"
+	Annotations: bim:ClasseIfc "[ IfcZone : IfcSpace ]"
+	Annotations: bim:CódigoABNT "[ 4A.43.04 ]"
+	SubClassOf: bim:SUS.Ambientes
+
+
+Class: bim:SUS.Piscina
+	Annotations: bim:Info "SUS.Piscina"@pt
+	Annotations: bim:Definição "Se refere a um ambiente fechado ou aberto para piscinas de tratamento médico."@pt
+	Annotations: bim:Definición "Se refiere a un entorno cerrado o abierto para piscinas de tratamiento médico."@es
+	Annotations: bim:Definition "It refers to a closed or open environment for medical treatment pools."@en
+	Annotations: bim:Natureza "SUS.Ocupação"@pt
+	Annotations: bim:Espécie "SUS.Ambientes"@pt
+	Annotations: bim:Tema "SUS.Piscina"@pt
+	Annotations: bim:Disciplina "Hospitalar Público"@pt
+	Annotations: bim:Chave "Key-SUS-42"
+	Annotations: bim:CatRevit "[ OST_Areas : OST_Rooms : OST_MEPSpaces : OST_MEPZone ]"
+	Annotations: bim:ClasseIfc "[ IfcZone : IfcSpace ]"
+	Annotations: bim:CódigoABNT "[ 4A.43.04 ]"
+	SubClassOf: bim:SUS.Ambientes
+
+
+Class: bim:SUS.Posto
+	Annotations: bim:Info "SUS.Posto"@pt
+	Annotations: bim:Definição "Se refere a um posto de enfermagem associado a uma enfermaria."@pt
+	Annotations: bim:Definición "Se refiere a un puesto de enfermería asociado a una enfermería."@es
+	Annotations: bim:Definition "It refers to a nursing station associated with an infirmary."@en
+	Annotations: bim:Natureza "SUS.Ocupação"@pt
+	Annotations: bim:Espécie "SUS.Ambientes"@pt
+	Annotations: bim:Tema "SUS.Posto"@pt
+	Annotations: bim:Disciplina "Hospitalar Público"@pt
+	Annotations: bim:Chave "Key-SUS-43"
+	Annotations: bim:CatRevit "[ OST_Areas : OST_Rooms : OST_MEPSpaces : OST_MEPZone ]"
+	Annotations: bim:ClasseIfc "[ IfcZone : IfcSpace ]"
+	Annotations: bim:CódigoABNT "[ 4A.43.04 ]"
+	SubClassOf: bim:SUS.Ambientes
+
+
+Class: bim:SUS.Quarto
+	Annotations: bim:Info "SUS.Quarto"@pt
+	Annotations: bim:Definição "Se refere a um quarto de internação."@pt
+	Annotations: bim:Definición "Se refiere a una sala de hospitalización."@es
+	Annotations: bim:Definition "It refers to a hospitalization room."@en
+	Annotations: bim:Natureza "SUS.Ocupação"@pt
+	Annotations: bim:Espécie "SUS.Ambientes"@pt
+	Annotations: bim:Tema "SUS.Quarto"@pt
+	Annotations: bim:Disciplina "Hospitalar Público"@pt
+	Annotations: bim:Chave "Key-SUS-44"
+	Annotations: bim:CatRevit "[ OST_Areas : OST_Rooms : OST_MEPSpaces : OST_MEPZone ]"
+	Annotations: bim:ClasseIfc "[ IfcZone : IfcSpace ]"
+	Annotations: bim:CódigoABNT "[ 4A.43.04 ]"
+	SubClassOf: bim:SUS.Ambientes
+
+
+Class: bim:SUS.Sala
+	Annotations: bim:Info "SUS.Sala"@pt
+	Annotations: bim:Definição "Se refere a uma sala para funcionar como atendimento administrativo ou técnico."@pt
+	Annotations: bim:Definición "Se refiere a una sala para funcionar como servicio administrativo o técnico."@es
+	Annotations: bim:Definition "It refers to a room to function as administrative or technical service."@en
+	Annotations: bim:Natureza "SUS.Ocupação"@pt
+	Annotations: bim:Espécie "SUS.Ambientes"@pt
+	Annotations: bim:Tema "SUS.Sala"@pt
+	Annotations: bim:Disciplina "Hospitalar Público"@pt
+	Annotations: bim:Chave "Key-SUS-45"
+	Annotations: bim:CatRevit "[ OST_Areas : OST_Rooms : OST_MEPSpaces : OST_MEPZone ]"
+	Annotations: bim:ClasseIfc "[ IfcZone : IfcSpace ]"
+	Annotations: bim:CódigoABNT "[ 4A.43.04 ]"
+	SubClassOf: bim:SUS.Ambientes
+
+
+Class: bim:SUS.Funcional
+	Annotations: bim:Info "SUS.Funcional"@pt
+	SubClassOf: bim:SUS.Ocupação
+
+
+Class: bim:SUS.Zoneamento
+	Annotations: bim:Info "SUS.Zoneamento"@pt
+	Annotations: bim:Definição "Se refere a um zoneamento definido."@pt
+	Annotations: bim:Definición "Se refiere a una zonificación definida."@es
+	Annotations: bim:Definition "It refers to a defined zoning."@en
+	Annotations: bim:Natureza "SUS.Ocupação"@pt
+	Annotations: bim:Espécie "SUS.Funcional"@pt
+	Annotations: bim:Tema "SUS.Zoneamento"@pt
+	Annotations: bim:Disciplina "Hospitalar Público"@pt
+	Annotations: bim:Chave "Key-SUS-46"
+	Annotations: bim:CatRevit "[ OST_Areas : OST_Rooms : OST_MEPSpaces : OST_MEPZone ]"
+	Annotations: bim:ClasseIfc "[ IfcZone : IfcSpace ]"
+	Annotations: bim:CódigoABNT "[ 4A.43.04 ]"
+	SubClassOf: bim:SUS.Funcional
+
+
+Class: bim:SUS.Unidade.Funcional
+	Annotations: bim:Info "SUS.Unidade.Funcional"@pt
+	Annotations: bim:Definição "São as Unidades funcionais do Sistema Único de Saúde do Brasil."@pt
+	Annotations: bim:Definición "Son las Unidades funcionales del Sistema Único de Salud Brasileño."@es
+	Annotations: bim:Definition "They are the functional units of the Unified Health System of Brazil."@en
+	Annotations: bim:Natureza "SUS.Ocupação"@pt
+	Annotations: bim:Espécie "SUS.Funcional"@pt
+	Annotations: bim:Tema "SUS.Unidade.Funcional"@pt
+	Annotations: bim:Disciplina "Hospitalar Público"@pt
+	Annotations: bim:Chave "Key-SUS-47"
+	Annotations: bim:CatRevit "[ OST_Areas : OST_Rooms : OST_MEPSpaces : OST_MEPZone ]"
+	Annotations: bim:ClasseIfc "[ IfcZone : IfcSpace ]"
+	Annotations: bim:CódigoABNT "[ 4U.74 ]"
+	SubClassOf: bim:SUS.Funcional
+
+
+Class: bim:SUS.Setor
+	Annotations: bim:Info "SUS.Setor"@pt
+	Annotations: bim:Definição "São os Setores do Sistema Único de Saúde do Brasil."@pt
+	Annotations: bim:Definición "Son los Sectores del Sistema Único de Salud de Brasil."@es
+	Annotations: bim:Definition "They are the Sectors of the Unified Health System of Brazil."@en
+	Annotations: bim:Natureza "SUS.Ocupação"@pt
+	Annotations: bim:Espécie "SUS.Funcional"@pt
+	Annotations: bim:Tema "SUS.Setor"@pt
+	Annotations: bim:Disciplina "Hospitalar Público"@pt
+	Annotations: bim:Chave "Key-SUS-48"
+	Annotations: bim:CatRevit "[ OST_Areas : OST_Rooms : OST_MEPSpaces : OST_MEPZone ]"
+	Annotations: bim:ClasseIfc "[ IfcZone : IfcSpace ]"
+	Annotations: bim:CódigoABNT "[ 4U.74 ]"
+	SubClassOf: bim:SUS.Funcional
+
+
+Class: bim:SUS.Assistência.Médica
+	Annotations: bim:Info "SUS.Assistência.Médica"@pt
+	SubClassOf: bim:SomaSUS
+
+
+Class: bim:SUS.Equipamentos
+	Annotations: bim:Info "SUS.Equipamentos"@pt
+	SubClassOf: bim:SUS.Assistência.Médica
+
+
+Class: bim:SUS.Robot
+	Annotations: bim:Info "SUS.Robot"@pt
+	Annotations: bim:Definição "Equipamentos médicos robóticos usados nos hospitais do Sistema Único de Saúde do Brasil."@pt
+	Annotations: bim:Definición "Equipo médico robótico utilizado en hospitales del Sistema Único de Salud de Brasil."@es
+	Annotations: bim:Definition "Robotic medical equipment used in hospitals of the Unified Health System of Brazil."@en
+	Annotations: bim:Natureza "SUS.Assistência.Médica"@pt
+	Annotations: bim:Espécie "SUS.Equipamentos"@pt
+	Annotations: bim:Tema "SUS.Robot"@pt
+	Annotations: bim:Disciplina "Hospitalar Público"@pt
+	Annotations: bim:Chave "Key-SUS-49"
+	Annotations: bim:CatRevit "[ OST_MedicalEquipment : OST_NurseCallDevices ]"
+	Annotations: bim:ClasseIfc "[ IfcMedicalDevice ]"
+	Annotations: bim:CódigoABNT "[ 2C.74 ]"
+	SubClassOf: bim:SUS.Equipamentos
+
+
+Class: bim:SUS.Equipamento
+	Annotations: bim:Info "SUS.Equipamento"@pt
+	Annotations: bim:Definição "Equipamentos médicos convencionais usados nos hospitais do Sistema Único de Saúde do Brasil."@pt
+	Annotations: bim:Definición "Equipo médico convencional utilizado en hospitales del Sistema Único de Salud de Brasil."@es
+	Annotations: bim:Definition "Conventional medical equipment used in hospitals of the Brazilian Unified Health System."@en
+	Annotations: bim:Natureza "SUS.Assistência.Médica"@pt
+	Annotations: bim:Espécie "SUS.Equipamentos"@pt
+	Annotations: bim:Tema "SUS.Equipamento"@pt
+	Annotations: bim:Disciplina "Hospitalar Público"@pt
+	Annotations: bim:Chave "Key-SUS-50"
+	Annotations: bim:CatRevit "[ OST_MedicalEquipment : OST_NurseCallDevices ]"
+	Annotations: bim:ClasseIfc "[ IfcMedicalDevice ]"
+	Annotations: bim:CódigoABNT "[ 2C.74 ]"
+	SubClassOf: bim:SUS.Equipamentos
+
+
+Class: bim:SUS.Dispositivo
+	Annotations: bim:Info "SUS.Dispositivo"@pt
+	Annotations: bim:Definição "Dispositivos médicos usados nos hospitais do Sistema Único de Saúde do Brasil."@pt
+	Annotations: bim:Definición "Dispositivo médico utilizados en hospitales del Sistema Único de Salud de Brasil."@es
+	Annotations: bim:Definition "Medical devices used in hospitals of the Brazilian Unified Health System."@en
+	Annotations: bim:Natureza "SUS.Assistência.Médica"@pt
+	Annotations: bim:Espécie "SUS.Equipamentos"@pt
+	Annotations: bim:Tema "SUS.Dispositivo"@pt
+	Annotations: bim:Disciplina "Hospitalar Público"@pt
+	Annotations: bim:Chave "Key-SUS-51"
+	Annotations: bim:CatRevit "[ OST_MedicalEquipment : OST_NurseCallDevices ]"
+	Annotations: bim:ClasseIfc "[ IfcMedicalDevice ]"
+	Annotations: bim:CódigoABNT "[ 2C.74 ]"
+	SubClassOf: bim:SUS.Equipamentos
+
+
+Class: bim:SUS.Instrumento
+	Annotations: bim:Info "SUS.Instrumento"@pt
+	Annotations: bim:Definição "Instrumento médico usados nos hospitais do Sistema Único de Saúde do Brasil."@pt
+	Annotations: bim:Definición "Instrumento médico utilizados en hospitales del Sistema Único de Salud de Brasil."@es
+	Annotations: bim:Definition "Medical instrument used in hospitals of the Unified Health System of Brazil."@en
+	Annotations: bim:Natureza "SUS.Assistência.Médica"@pt
+	Annotations: bim:Espécie "SUS.Equipamentos"@pt
+	Annotations: bim:Tema "SUS.Instrumento"@pt
+	Annotations: bim:Disciplina "Hospitalar Público"@pt
+	Annotations: bim:Chave "Key-SUS-52"
+	Annotations: bim:CatRevit "[ OST_MedicalEquipment : OST_NurseCallDevices ]"
+	Annotations: bim:ClasseIfc "[ IfcMedicalDevice ]"
+	Annotations: bim:CódigoABNT "[ 2C.74 ]"
+	SubClassOf: bim:SUS.Equipamentos
+
+
+Class: bim:SUS.Mobília.de.Saúde
+	Annotations: bim:Info "SUS.Mobília.de.Saúde"@pt
+	Annotations: bim:Definição "Mobiliários médicos usados nos hospitais do Sistema Único de Saúde do Brasil."@pt
+	Annotations: bim:Definición "Mobiliario médico utilizado en hospitales del Sistema Único de Salud de Brasil."@es
+	Annotations: bim:Definition "Medical furniture used in hospitals of the Unified Health System of Brazil."@en
+	Annotations: bim:Natureza "SUS.Assistência.Médica"@pt
+	Annotations: bim:Espécie "SUS.Equipamentos"@pt
+	Annotations: bim:Tema "SUS.Mobília.de.Saúde"@pt
+	Annotations: bim:Disciplina "Hospitalar Público"@pt
+	Annotations: bim:Chave "Key-SUS-53"
+	Annotations: bim:CatRevit "[ OST_Furniture ]"
+	Annotations: bim:ClasseIfc "[ IfcFurniture ]"
+	Annotations: bim:CódigoABNT "[ 2C.74 ]"
+	SubClassOf: bim:SUS.Equipamentos
+
+
+Class: bim:SUS.Hotelaria
+	Annotations: bim:Info "SUS.Hotelaria"@pt
+	SubClassOf: bim:SUS.Assistência.Médica
+
+
+Class: bim:SUS.Mobília
+	Annotations: bim:Info "SUS.Mobília"@pt
+	Annotations: bim:Definição "Mobiliários médicos usados nos hospitais do Sistema Único de Saúde do Brasil."@pt
+	Annotations: bim:Definición "Mobiliario médico utilizado en hospitales del Sistema Único de Salud de Brasil."@es
+	Annotations: bim:Definition "Medical furniture used in hospitals of the Unified Health System of Brazil."@en
+	Annotations: bim:Natureza "SUS.Assistência.Médica"@pt
+	Annotations: bim:Espécie "SUS.Hotelaria"@pt
+	Annotations: bim:Tema "SUS.Mobília"@pt
+	Annotations: bim:Disciplina "Hospitalar Público"@pt
+	Annotations: bim:Chave "Key-SUS-54"
+	Annotations: bim:CatRevit "[ OST_Furniture ]"
+	Annotations: bim:ClasseIfc "[ IfcFurniture ]"
+	Annotations: bim:CódigoABNT "[ 2C.74 ]"
+	SubClassOf: bim:SUS.Hotelaria
+
+
+Class: bim:SUS.Rouparia
+	Annotations: bim:Info "SUS.Rouparia"@pt
+	Annotations: bim:Definição "Ropa de cama usada em hospitais do Sistema Único de Saúde do Brasil."@pt
+	Annotations: bim:Definición "Ropa de cama usada en hospitales del Sistema Único de Salud de Brasil."@es
+	Annotations: bim:Definition "Bed robe used in hospitals of the Unified Health System of Brazil."@en
+	Annotations: bim:Natureza "SUS.Assistência.Médica"@pt
+	Annotations: bim:Espécie "SUS.Hotelaria"@pt
+	Annotations: bim:Tema "SUS.Rouparia"@pt
+	Annotations: bim:Disciplina "Hospitalar Público"@pt
+	Annotations: bim:Chave "Key-SUS-55"
+	Annotations: bim:CatRevit "[ OST_Furniture ]"
+	Annotations: bim:ClasseIfc "[ IfcFurniture ]"
+	Annotations: bim:CódigoABNT "[ 2C.74 ]"
+	SubClassOf: bim:SUS.Hotelaria
+
+
+Class: bim:SUS.Alimentação
+	Annotations: bim:Info "SUS.Alimentação"@pt
+	Annotations: bim:Definição "Elementos para alimentação usados em hospitais do Sistema Único de Saúde do Brasil."@pt
+	Annotations: bim:Definición "Elementos para alimentación usados en hospitales del Sistema Único de Salud de Brasil."@es
+	Annotations: bim:Definition "Elements for feeding used in hospitals of the Unified Health System of Brazil."@en
+	Annotations: bim:Natureza "SUS.Assistência.Médica"@pt
+	Annotations: bim:Espécie "SUS.Hotelaria"@pt
+	Annotations: bim:Tema "SUS.Alimentação"@pt
+	Annotations: bim:Disciplina "Hospitalar Público"@pt
+	Annotations: bim:Chave "Key-SUS-56"
+	Annotations: bim:CatRevit "[ OST_Furniture ]"
+	Annotations: bim:ClasseIfc "[ IfcFurniture ]"
+	Annotations: bim:CódigoABNT "[ 2C.74 ]"
+	SubClassOf: bim:SUS.Hotelaria
+
+Class: bim:API
+	SubClassOf: bim:BIM
+
+
+Class: bim:API.Textuais
+	Annotations: bim:Info "API.Textuais"@pt
+	SubClassOf: bim:API
+
+
+Class: bim:API.Macros
+	Annotations: bim:Info "API.Macros"@pt
+	SubClassOf: bim:API.Textuais
+
+
+Class: bim:API.Macro
+	Annotations: bim:Info "API.Macro"@pt
+	SubClassOf: bim:API.Macros
+
+
+Class: bim:Macro.Auxiliar
+	Annotations: bim:Info "Macro.Auxiliar"@pt
+	Annotations: bim:Definição "Classe que define uma Função Auxiliar (helper) numa aplicação codificada textualmente."@pt
+	Annotations: bim:Definición "Clase que define una Función Auxiliar en una aplicación codificada en texto."@es
+	Annotations: bim:Definition "Class that defines a Helper Function in a text-coded application."@en
+	Annotations: bim:Natureza "API Plataforma"@pt
+	Annotations: bim:Espécie "API Macros"@pt
+	Annotations: bim:Tema "API Método"@pt
+	Annotations: bim:Disciplina "Automatização"@pt
+	Annotations: bim:Chave "Key-GER-57"
+	SubClassOf: bim:API.Macro
+
+
+Class: bim:Macro.Global
+	Annotations: bim:Info "Macro.Global"@pt
+	Annotations: bim:Definição "Classe que define uma Função Global numa aplicação codificada textualmente."@pt
+	Annotations: bim:Definición "Clase que define una Función Global en una aplicación codificada en texto."@es
+	Annotations: bim:Definition "Class that defines a Global Function in a text-encoded application."@en
+	Annotations: bim:Natureza "API Plataforma"@pt
+	Annotations: bim:Espécie "API Macros"@pt
+	Annotations: bim:Tema "API Método"@pt
+	Annotations: bim:Disciplina "Automatização"@pt
+	Annotations: bim:Chave "Key-GER-58"
+	SubClassOf: bim:API.Macro
+
+
+Class: bim:Macro.Local
+	Annotations: bim:Info "Macro.Local"@pt
+	Annotations: bim:Definição "Classe que define uma Função Local numa aplicação codificada textualmente."@pt
+	Annotations: bim:Definición "Clase que define una Función Local en una aplicación codificada en texto."@es
+	Annotations: bim:Definition "Class that defines a Local Function in a text-encoded application."@en
+	Annotations: bim:Natureza "API Plataforma"@pt
+	Annotations: bim:Espécie "API Macros"@pt
+	Annotations: bim:Tema "API Método"@pt
+	Annotations: bim:Disciplina "Automatização"@pt
+	Annotations: bim:Chave "Key-GER-59"
+	SubClassOf: bim:API.Macro
+
+
+Class: bim:API.Métodos
+	Annotations: bim:Info "API.Métodos"@pt
+	SubClassOf: bim:API.Textuais
+
+
+Class: bim:API.Método
+	Annotations: bim:Info "API.Método"@pt
+	SubClassOf: bim:API.Métodos
+
+
+Class: bim:Método.de.Filtragem
+	Annotations: bim:Info "Método.de.Filtragem"@pt
+	Annotations: bim:Definição "Classe que define um método que serve para filtrar objetos numa aplicação."@pt
+	Annotations: bim:Definición "Clase que define un método utilizado para filtrar objetos en una aplicación."@es
+	Annotations: bim:Definition "Class that defines a method used to filter objects in an application."@en
+	Annotations: bim:Natureza "API Plataforma"@pt
+	Annotations: bim:Espécie "API Macros"@pt
+	Annotations: bim:Tema "API Método"@pt
+	Annotations: bim:Disciplina "Automatização"@pt
+	Annotations: bim:Chave "Key-GER-60"
+	SubClassOf: bim:API.Método
+
+
+Class: bim:Método.de.Seleção
+	Annotations: bim:Info "Método.de.Seleção"@pt
+	Annotations: bim:Definição "Classe que define um método que serve para selecionar objetos numa aplicação."@pt
+	Annotations: bim:Definición "Clase que define un método utilizado para seleccionar objetos en una aplicación."@es
+	Annotations: bim:Definition "Class that defines a method used to select objects in an application."@en
+	Annotations: bim:Natureza "API Plataforma"@pt
+	Annotations: bim:Espécie "API Macros"@pt
+	Annotations: bim:Tema "API Método"@pt
+	Annotations: bim:Disciplina "Automatização"@pt
+	Annotations: bim:Chave "Key-GER-61"
+	SubClassOf: bim:API.Método
+
+
+Class: bim:Método.de.Modelagem
+	Annotations: bim:Info "Método.de.Modelagem"@pt
+	Annotations: bim:Definição "Classe que define um método que serve para modelar objetos numa aplicação."@pt
+	Annotations: bim:Definición "Clase que define un método utilizado para modelar objetos en una aplicación."@es
+	Annotations: bim:Definition "Class that defines a method used to model objects in an application."@en
+	Annotations: bim:Natureza "API Plataforma"@pt
+	Annotations: bim:Espécie "API Macros"@pt
+	Annotations: bim:Tema "API Método"@pt
+	Annotations: bim:Disciplina "Automatização"@pt
+	Annotations: bim:Chave "Key-GER-62"
+	SubClassOf: bim:API.Método
+
+
+Class: bim:Método.de.Geometria
+	Annotations: bim:Info "Método.de.Geometria"@pt
+	Annotations: bim:Definição "Classe que define um método que serve para definir a geometria dos objetos numa aplicação."@pt
+	Annotations: bim:Definición "Clase que define un método utilizado para definir la geometría de objetos en una aplicación."@es
+	Annotations: bim:Definition "Class that defines a method used to define the geometry of objects in an application."@en
+	Annotations: bim:Natureza "API Plataforma"@pt
+	Annotations: bim:Espécie "API Macros"@pt
+	Annotations: bim:Tema "API Método"@pt
+	Annotations: bim:Disciplina "Automatização"@pt
+	Annotations: bim:Chave "Key-GER-63"
+	SubClassOf: bim:API.Método
+
+
+Class: bim:API.Visuais
+	Annotations: bim:Info "API.Visuais"@pt
+	SubClassOf: bim:API
+
+
+Class: bim:API.Métodos.Visuais
+	Annotations: bim:Info "API.Métodos.Visuais"@pt
+	SubClassOf: bim:API.Visuais
+
+
+Class: bim:API.Método.Visual
+	Annotations: bim:Info "API.Método.Visual"@pt
+	SubClassOf: bim:API.Métodos.Visuais
+
+
+Class: bim:Função.de.Código
+	Annotations: bim:Info "Função.de.Código"@pt
+	Annotations: bim:Definição "Classe que define um método visual em formato funcional."@pt
+	Annotations: bim:Definición "Clase que define un método visual en formato funcional."@es
+	Annotations: bim:Definition "Class that defines a visual method in functional format."@en
+	Annotations: bim:Natureza "API Plataforma"@pt
+	Annotations: bim:Espécie "API Macros Visuais"@pt
+	Annotations: bim:Tema "API Método Visual"@pt
+	Annotations: bim:Disciplina "Automatização"@pt
+	Annotations: bim:Chave "Key-GER-64"
+	SubClassOf: bim:API.Método.Visual
+
+
+Class: bim:Bloco.de.Código
+	Annotations: bim:Info "Bloco.de.Código"@pt
+	Annotations: bim:Definição "Classe que define um método visual em um bloco de código."@pt
+	Annotations: bim:Definición "Clase que define un método visual en un bloque de código."@es
+	Annotations: bim:Definition "Class that defines a visual method in a code block."@en
+	Annotations: bim:Natureza "API Plataforma"@pt
+	Annotations: bim:Espécie "API Macros Visuais"@pt
+	Annotations: bim:Tema "API Método Visual"@pt
+	Annotations: bim:Disciplina "Automatização"@pt
+	Annotations: bim:Chave "Key-GER-64"
+	SubClassOf: bim:API.Método.Visual
 
 
 Class: bim:Fornecedores
@@ -215,7 +1255,7 @@ Class: bim:Acu.Compra
 	Annotations: bim:Espécie "Segmentos dos Profissionais"@pt
 	Annotations: bim:Tema "Segmento de Acústica"@pt
 	Annotations: bim:Disciplina "Produção"@pt
-	Annotations: bim:Chave "Key-FABR-3"
+	Annotations: bim:Chave "Key-FABR-1"
 	Annotations: bim:CódigoABNT "[ 1S.10.75.02 ]"
 	SubClassOf: bim:Segmento.de.Acústica
 
@@ -229,7 +1269,7 @@ Class: bim:Acu.Consultor
 	Annotations: bim:Espécie "Segmentos dos Profissionais"@pt
 	Annotations: bim:Tema "Segmento de Acústica"@pt
 	Annotations: bim:Disciplina "Produção"@pt
-	Annotations: bim:Chave "Key-FABR-4"
+	Annotations: bim:Chave "Key-FABR-2"
 	Annotations: bim:CódigoABNT "[ 1S.90.45 ]"
 	SubClassOf: bim:Segmento.de.Acústica
 
@@ -243,7 +1283,7 @@ Class: bim:Acu.Cotação
 	Annotations: bim:Espécie "Segmentos dos Profissionais"@pt
 	Annotations: bim:Tema "Segmento de Acústica"@pt
 	Annotations: bim:Disciplina "Produção"@pt
-	Annotations: bim:Chave "Key-FABR-5"
+	Annotations: bim:Chave "Key-FABR-3"
 	Annotations: bim:CódigoABNT "[ 1S.10.75.01 ]"
 	SubClassOf: bim:Segmento.de.Acústica
 
@@ -257,7 +1297,7 @@ Class: bim:Acu.Empresa.Consultora
 	Annotations: bim:Espécie "Segmentos dos Profissionais"@pt
 	Annotations: bim:Tema "Segmento de Acústica"@pt
 	Annotations: bim:Disciplina "Produção"@pt
-	Annotations: bim:Chave "Key-FABR-6"
+	Annotations: bim:Chave "Key-FABR-4"
 	Annotations: bim:CódigoABNT "[ 1S.90.45 ]"
 	SubClassOf: bim:Segmento.de.Acústica
 
@@ -271,7 +1311,7 @@ Class: bim:Acu.Fabricante
 	Annotations: bim:Espécie "Segmentos dos Profissionais"@pt
 	Annotations: bim:Tema "Segmento de Acústica"@pt
 	Annotations: bim:Disciplina "Produção"@pt
-	Annotations: bim:Chave "Key-FABR-7"
+	Annotations: bim:Chave "Key-FABR-5"
 	Annotations: bim:CódigoABNT "[ 1S.70.20.04 : 1D.25.41.11 ]"
 	SubClassOf: bim:Segmento.de.Acústica
 
@@ -285,7 +1325,7 @@ Class: bim:Acu.Fornecedor
 	Annotations: bim:Espécie "Segmentos dos Profissionais"@pt
 	Annotations: bim:Tema "Segmento de Acústica"@pt
 	Annotations: bim:Disciplina "Produção"@pt
-	Annotations: bim:Chave "Key-FABR-8"
+	Annotations: bim:Chave "Key-FABR-6"
 	Annotations: bim:CódigoABNT "[ 1S.70.20 ]"
 	SubClassOf: bim:Segmento.de.Acústica
 
@@ -299,7 +1339,7 @@ Class: bim:Acu.Projetista
 	Annotations: bim:Espécie "Segmentos dos Profissionais"@pt
 	Annotations: bim:Tema "Segmento de Acústica"@pt
 	Annotations: bim:Disciplina "Produção"@pt
-	Annotations: bim:Chave "Key-FABR-9"
+	Annotations: bim:Chave "Key-FABR-7"
 	Annotations: bim:CódigoABNT "[ 1S.50 ]"
 	SubClassOf: bim:Segmento.de.Acústica
 
@@ -313,7 +1353,7 @@ Class: bim:Acu.Serviço
 	Annotations: bim:Espécie "Segmentos dos Profissionais"@pt
 	Annotations: bim:Tema "Segmento de Acústica"@pt
 	Annotations: bim:Disciplina "Produção"@pt
-	Annotations: bim:Chave "Key-FABR-10"
+	Annotations: bim:Chave "Key-FABR-8"
 	Annotations: bim:CódigoABNT "[ 1S.80.25 ]"
 	SubClassOf: bim:Segmento.de.Acústica
 
@@ -327,7 +1367,7 @@ Class: bim:Acu.Vendedor
 	Annotations: bim:Espécie "Segmentos dos Profissionais"@pt
 	Annotations: bim:Tema "Segmento de Acústica"@pt
 	Annotations: bim:Disciplina "Produção"@pt
-	Annotations: bim:Chave "Key-FABR-11"
+	Annotations: bim:Chave "Key-FABR-9"
 	Annotations: bim:CódigoABNT "[ 1S.10.75.03 ]"
 	SubClassOf: bim:Segmento.de.Acústica
 
@@ -346,7 +1386,7 @@ Class: bim:Arq.Compra
 	Annotations: bim:Espécie "Segmentos dos Profissionais"@pt
 	Annotations: bim:Tema "Segmento de Arquitetura"@pt
 	Annotations: bim:Disciplina "Produção"@pt
-	Annotations: bim:Chave "Key-FABR-12"
+	Annotations: bim:Chave "Key-FABR-10"
 	Annotations: bim:CódigoABNT "[ 1S.10.75.02 ]"
 	SubClassOf: bim:Segmento.de.Arquitetura
 
@@ -360,7 +1400,7 @@ Class: bim:Arq.Consultor
 	Annotations: bim:Espécie "Segmentos dos Profissionais"@pt
 	Annotations: bim:Tema "Segmento de Arquitetura"@pt
 	Annotations: bim:Disciplina "Produção"@pt
-	Annotations: bim:Chave "Key-FABR-13"
+	Annotations: bim:Chave "Key-FABR-11"
 	Annotations: bim:CódigoABNT "[ 1S.90.45 ]"
 	SubClassOf: bim:Segmento.de.Arquitetura
 
@@ -374,7 +1414,7 @@ Class: bim:Arq.Cotação
 	Annotations: bim:Espécie "Segmentos dos Profissionais"@pt
 	Annotations: bim:Tema "Segmento de Arquitetura"@pt
 	Annotations: bim:Disciplina "Produção"@pt
-	Annotations: bim:Chave "Key-FABR-14"
+	Annotations: bim:Chave "Key-FABR-12"
 	Annotations: bim:CódigoABNT "[ 1S.10.75.01 ]"
 	SubClassOf: bim:Segmento.de.Arquitetura
 
@@ -388,7 +1428,7 @@ Class: bim:Arq.Empresa.Consultora
 	Annotations: bim:Espécie "Segmentos dos Profissionais"@pt
 	Annotations: bim:Tema "Segmento de Arquitetura"@pt
 	Annotations: bim:Disciplina "Produção"@pt
-	Annotations: bim:Chave "Key-FABR-15"
+	Annotations: bim:Chave "Key-FABR-13"
 	Annotations: bim:CódigoABNT "[ 1S.90.45 ]"
 	SubClassOf: bim:Segmento.de.Arquitetura
 
@@ -402,7 +1442,7 @@ Class: bim:Arq.Fabricante
 	Annotations: bim:Espécie "Segmentos dos Profissionais"@pt
 	Annotations: bim:Tema "Segmento de Arquitetura"@pt
 	Annotations: bim:Disciplina "Produção"@pt
-	Annotations: bim:Chave "Key-FABR-16"
+	Annotations: bim:Chave "Key-FABR-14"
 	Annotations: bim:CódigoABNT "[ 1S.70.20.04 : 1D.25.41.11 ]"
 	SubClassOf: bim:Segmento.de.Arquitetura
 
@@ -416,7 +1456,7 @@ Class: bim:Arq.Fornecedor
 	Annotations: bim:Espécie "Segmentos dos Profissionais"@pt
 	Annotations: bim:Tema "Segmento de Arquitetura"@pt
 	Annotations: bim:Disciplina "Produção"@pt
-	Annotations: bim:Chave "Key-FABR-17"
+	Annotations: bim:Chave "Key-FABR-15"
 	Annotations: bim:CódigoABNT "[ 1S.70.20 ]"
 	SubClassOf: bim:Segmento.de.Arquitetura
 
@@ -430,7 +1470,7 @@ Class: bim:Arq.Projetista
 	Annotations: bim:Espécie "Segmentos dos Profissionais"@pt
 	Annotations: bim:Tema "Segmento de Arquitetura"@pt
 	Annotations: bim:Disciplina "Produção"@pt
-	Annotations: bim:Chave "Key-FABR-18"
+	Annotations: bim:Chave "Key-FABR-16"
 	Annotations: bim:CódigoABNT "[ 1S.50 : 1D.21.11 ]"
 	SubClassOf: bim:Segmento.de.Arquitetura
 
@@ -444,7 +1484,7 @@ Class: bim:Arq.Serviço
 	Annotations: bim:Espécie "Segmentos dos Profissionais"@pt
 	Annotations: bim:Tema "Segmento de Arquitetura"@pt
 	Annotations: bim:Disciplina "Produção"@pt
-	Annotations: bim:Chave "Key-FABR-19"
+	Annotations: bim:Chave "Key-FABR-17"
 	Annotations: bim:CódigoABNT "[ 1S.80.25 ]"
 	SubClassOf: bim:Segmento.de.Arquitetura
 
@@ -458,7 +1498,7 @@ Class: bim:Arq.Vendedor
 	Annotations: bim:Espécie "Segmentos dos Profissionais"@pt
 	Annotations: bim:Tema "Segmento de Arquitetura"@pt
 	Annotations: bim:Disciplina "Produção"@pt
-	Annotations: bim:Chave "Key-FABR-20"
+	Annotations: bim:Chave "Key-FABR-18"
 	Annotations: bim:CódigoABNT "[ 1S.10.75.03 ]"
 	SubClassOf: bim:Segmento.de.Arquitetura
 
@@ -477,7 +1517,7 @@ Class: bim:Est.Compra
 	Annotations: bim:Espécie "Segmentos dos Profissionais"@pt
 	Annotations: bim:Tema "Segmento de Estrutura"@pt
 	Annotations: bim:Disciplina "Produção"@pt
-	Annotations: bim:Chave "Key-FABR-21"
+	Annotations: bim:Chave "Key-FABR-19"
 	Annotations: bim:CódigoABNT "[ 1S.10.75.02 ]"
 	SubClassOf: bim:Segmento.de.Estrutura
 
@@ -491,7 +1531,7 @@ Class: bim:Est.Consultor
 	Annotations: bim:Espécie "Segmentos dos Profissionais"@pt
 	Annotations: bim:Tema "Segmento de Estrutura"@pt
 	Annotations: bim:Disciplina "Produção"@pt
-	Annotations: bim:Chave "Key-FABR-22"
+	Annotations: bim:Chave "Key-FABR-20"
 	Annotations: bim:CódigoABNT "[ 1S.90.45 ]"
 	SubClassOf: bim:Segmento.de.Estrutura
 
@@ -505,7 +1545,7 @@ Class: bim:Est.Cotação
 	Annotations: bim:Espécie "Segmentos dos Profissionais"@pt
 	Annotations: bim:Tema "Segmento de Estrutura"@pt
 	Annotations: bim:Disciplina "Produção"@pt
-	Annotations: bim:Chave "Key-FABR-23"
+	Annotations: bim:Chave "Key-FABR-21"
 	Annotations: bim:CódigoABNT "[ 1S.10.75.01 ]"
 	SubClassOf: bim:Segmento.de.Estrutura
 
@@ -519,7 +1559,7 @@ Class: bim:Est.Empresa.Consultora
 	Annotations: bim:Espécie "Segmentos dos Profissionais"@pt
 	Annotations: bim:Tema "Segmento de Estrutura"@pt
 	Annotations: bim:Disciplina "Produção"@pt
-	Annotations: bim:Chave "Key-FABR-24"
+	Annotations: bim:Chave "Key-FABR-22"
 	Annotations: bim:CódigoABNT "[ 1S.90.45 ]"
 	SubClassOf: bim:Segmento.de.Estrutura
 
@@ -533,7 +1573,7 @@ Class: bim:Est.Fabricante
 	Annotations: bim:Espécie "Segmentos dos Profissionais"@pt
 	Annotations: bim:Tema "Segmento de Estrutura"@pt
 	Annotations: bim:Disciplina "Produção"@pt
-	Annotations: bim:Chave "Key-FABR-25"
+	Annotations: bim:Chave "Key-FABR-23"
 	Annotations: bim:CódigoABNT "[ 1S.70.20.04 : 1D.25.41.11 ]"
 	SubClassOf: bim:Segmento.de.Estrutura
 
@@ -547,7 +1587,7 @@ Class: bim:Est.Fornecedor
 	Annotations: bim:Espécie "Segmentos dos Profissionais"@pt
 	Annotations: bim:Tema "Segmento de Estrutura"@pt
 	Annotations: bim:Disciplina "Produção"@pt
-	Annotations: bim:Chave "Key-FABR-26"
+	Annotations: bim:Chave "Key-FABR-24"
 	Annotations: bim:CódigoABNT "[ 1S.70.20 ]"
 	SubClassOf: bim:Segmento.de.Estrutura
 
@@ -561,7 +1601,7 @@ Class: bim:Est.Projetista
 	Annotations: bim:Espécie "Segmentos dos Profissionais"@pt
 	Annotations: bim:Tema "Segmento de Estrutura"@pt
 	Annotations: bim:Disciplina "Produção"@pt
-	Annotations: bim:Chave "Key-FABR-27"
+	Annotations: bim:Chave "Key-FABR-25"
 	Annotations: bim:CódigoABNT "[ 1S.50 : 1D.21.31.11 ]"
 	SubClassOf: bim:Segmento.de.Estrutura
 
@@ -575,7 +1615,7 @@ Class: bim:Est.Serviço
 	Annotations: bim:Espécie "Segmentos dos Profissionais"@pt
 	Annotations: bim:Tema "Segmento de Estrutura"@pt
 	Annotations: bim:Disciplina "Produção"@pt
-	Annotations: bim:Chave "Key-FABR-28"
+	Annotations: bim:Chave "Key-FABR-26"
 	Annotations: bim:CódigoABNT "[ 1S.80.25 ]"
 	SubClassOf: bim:Segmento.de.Estrutura
 
@@ -589,7 +1629,7 @@ Class: bim:Est.Vendedor
 	Annotations: bim:Espécie "Segmentos dos Profissionais"@pt
 	Annotations: bim:Tema "Segmento de Estrutura"@pt
 	Annotations: bim:Disciplina "Produção"@pt
-	Annotations: bim:Chave "Key-FABR-29"
+	Annotations: bim:Chave "Key-FABR-27"
 	Annotations: bim:CódigoABNT "[ 1S.10.75.03 ]"
 	SubClassOf: bim:Segmento.de.Estrutura
 
@@ -608,7 +1648,7 @@ Class: bim:Geo.Compra
 	Annotations: bim:Espécie "Segmentos dos Profissionais"@pt
 	Annotations: bim:Tema "Segmento de Geotécnica"@pt
 	Annotations: bim:Disciplina "Produção"@pt
-	Annotations: bim:Chave "Key-FABR-30"
+	Annotations: bim:Chave "Key-FABR-28"
 	Annotations: bim:CódigoABNT "[ 1S.10.75.02 ]"
 	SubClassOf: bim:Segmento.de.Geotécnica
 
@@ -622,7 +1662,7 @@ Class: bim:Geo.Consultor
 	Annotations: bim:Espécie "Segmentos dos Profissionais"@pt
 	Annotations: bim:Tema "Segmento de Geotécnica"@pt
 	Annotations: bim:Disciplina "Produção"@pt
-	Annotations: bim:Chave "Key-FABR-31"
+	Annotations: bim:Chave "Key-FABR-29"
 	Annotations: bim:CódigoABNT "[ 1S.90.45 ]"
 	SubClassOf: bim:Segmento.de.Geotécnica
 
@@ -636,7 +1676,7 @@ Class: bim:Geo.Cotação
 	Annotations: bim:Espécie "Segmentos dos Profissionais"@pt
 	Annotations: bim:Tema "Segmento de Geotécnica"@pt
 	Annotations: bim:Disciplina "Produção"@pt
-	Annotations: bim:Chave "Key-FABR-32"
+	Annotations: bim:Chave "Key-FABR-30"
 	Annotations: bim:CódigoABNT "[ 1S.10.75.01 ]"
 	SubClassOf: bim:Segmento.de.Geotécnica
 
@@ -650,7 +1690,7 @@ Class: bim:Geo.Empresa.Consultora
 	Annotations: bim:Espécie "Segmentos dos Profissionais"@pt
 	Annotations: bim:Tema "Segmento de Geotécnica"@pt
 	Annotations: bim:Disciplina "Produção"@pt
-	Annotations: bim:Chave "Key-FABR-33"
+	Annotations: bim:Chave "Key-FABR-31"
 	Annotations: bim:CódigoABNT "[ 1S.90.45 ]"
 	SubClassOf: bim:Segmento.de.Geotécnica
 
@@ -664,7 +1704,7 @@ Class: bim:Geo.Fabricante
 	Annotations: bim:Espécie "Segmentos dos Profissionais"@pt
 	Annotations: bim:Tema "Segmento de Geotécnica"@pt
 	Annotations: bim:Disciplina "Produção"@pt
-	Annotations: bim:Chave "Key-FABR-34"
+	Annotations: bim:Chave "Key-FABR-32"
 	Annotations: bim:CódigoABNT "[ 1S.70.20.04 : 1D.25.41.11 ]"
 	SubClassOf: bim:Segmento.de.Geotécnica
 
@@ -678,7 +1718,7 @@ Class: bim:Geo.Fornecedor
 	Annotations: bim:Espécie "Segmentos dos Profissionais"@pt
 	Annotations: bim:Tema "Segmento de Geotécnica"@pt
 	Annotations: bim:Disciplina "Produção"@pt
-	Annotations: bim:Chave "Key-FABR-35"
+	Annotations: bim:Chave "Key-FABR-33"
 	Annotations: bim:CódigoABNT "[ 1S.70.20 ]"
 	SubClassOf: bim:Segmento.de.Geotécnica
 
@@ -692,7 +1732,7 @@ Class: bim:Geo.Projetista
 	Annotations: bim:Espécie "Segmentos dos Profissionais"@pt
 	Annotations: bim:Tema "Segmento de Geotécnica"@pt
 	Annotations: bim:Disciplina "Produção"@pt
-	Annotations: bim:Chave "Key-FABR-36"
+	Annotations: bim:Chave "Key-FABR-34"
 	Annotations: bim:CódigoABNT "[ 1S.50 : 1D.21.31.11 ]"
 	SubClassOf: bim:Segmento.de.Geotécnica
 
@@ -706,7 +1746,7 @@ Class: bim:Geo.Serviço
 	Annotations: bim:Espécie "Segmentos dos Profissionais"@pt
 	Annotations: bim:Tema "Segmento de Geotécnica"@pt
 	Annotations: bim:Disciplina "Produção"@pt
-	Annotations: bim:Chave "Key-FABR-37"
+	Annotations: bim:Chave "Key-FABR-35"
 	Annotations: bim:CódigoABNT "[ 1S.80.25 ]"
 	SubClassOf: bim:Segmento.de.Geotécnica
 
@@ -720,7 +1760,7 @@ Class: bim:Geo.Vendedor
 	Annotations: bim:Espécie "Segmentos dos Profissionais"@pt
 	Annotations: bim:Tema "Segmento de Geotécnica"@pt
 	Annotations: bim:Disciplina "Produção"@pt
-	Annotations: bim:Chave "Key-FABR-38"
+	Annotations: bim:Chave "Key-FABR-36"
 	Annotations: bim:CódigoABNT "[ 1S.10.75.03 ]"
 	SubClassOf: bim:Segmento.de.Geotécnica
 
@@ -739,7 +1779,7 @@ Class: bim:Ger.Compra
 	Annotations: bim:Espécie "Segmentos dos Profissionais"@pt
 	Annotations: bim:Tema "Segmento Geral"@pt
 	Annotations: bim:Disciplina "Produção"@pt
-	Annotations: bim:Chave "Key-FABR-39"
+	Annotations: bim:Chave "Key-FABR-37"
 	Annotations: bim:CódigoABNT "[ 1S.10.75.02 ]"
 	SubClassOf: bim:Segmento.Geral
 
@@ -753,7 +1793,7 @@ Class: bim:Ger.Consultor
 	Annotations: bim:Espécie "Segmentos dos Profissionais"@pt
 	Annotations: bim:Tema "Segmento Geral"@pt
 	Annotations: bim:Disciplina "Produção"@pt
-	Annotations: bim:Chave "Key-FABR-40"
+	Annotations: bim:Chave "Key-FABR-38"
 	Annotations: bim:CódigoABNT "[ 1S.90.45 ]"
 	SubClassOf: bim:Segmento.Geral
 
@@ -767,7 +1807,7 @@ Class: bim:Ger.Cotação
 	Annotations: bim:Espécie "Segmentos dos Profissionais"@pt
 	Annotations: bim:Tema "Segmento Geral"@pt
 	Annotations: bim:Disciplina "Produção"@pt
-	Annotations: bim:Chave "Key-FABR-41"
+	Annotations: bim:Chave "Key-FABR-39"
 	Annotations: bim:CódigoABNT "[ 1S.10.75.01 ]"
 	SubClassOf: bim:Segmento.Geral
 
@@ -781,7 +1821,7 @@ Class: bim:Ger.Empresa.Consultora
 	Annotations: bim:Espécie "Segmentos dos Profissionais"@pt
 	Annotations: bim:Tema "Segmento Geral"@pt
 	Annotations: bim:Disciplina "Produção"@pt
-	Annotations: bim:Chave "Key-FABR-42"
+	Annotations: bim:Chave "Key-FABR-40"
 	Annotations: bim:CódigoABNT "[ 1S.90.45 ]"
 	SubClassOf: bim:Segmento.Geral
 
@@ -795,7 +1835,7 @@ Class: bim:Ger.Fabricante
 	Annotations: bim:Espécie "Segmentos dos Profissionais"@pt
 	Annotations: bim:Tema "Segmento Geral"@pt
 	Annotations: bim:Disciplina "Produção"@pt
-	Annotations: bim:Chave "Key-FABR-43"
+	Annotations: bim:Chave "Key-FABR-41"
 	Annotations: bim:CódigoABNT "[ 1S.70.20.04 : 1D.25.41.11 ]"
 	SubClassOf: bim:Segmento.Geral
 
@@ -809,7 +1849,7 @@ Class: bim:Ger.Fornecedor
 	Annotations: bim:Espécie "Segmentos dos Profissionais"@pt
 	Annotations: bim:Tema "Segmento Geral"@pt
 	Annotations: bim:Disciplina "Produção"@pt
-	Annotations: bim:Chave "Key-FABR-44"
+	Annotations: bim:Chave "Key-FABR-42"
 	Annotations: bim:CódigoABNT "[ 1S.70.20 ]"
 	SubClassOf: bim:Segmento.Geral
 
@@ -823,7 +1863,7 @@ Class: bim:Ger.Projetista
 	Annotations: bim:Espécie "Segmentos dos Profissionais"@pt
 	Annotations: bim:Tema "Segmento Geral"@pt
 	Annotations: bim:Disciplina "Produção"@pt
-	Annotations: bim:Chave "Key-FABR-45"
+	Annotations: bim:Chave "Key-FABR-43"
 	Annotations: bim:CódigoABNT "[ 1S.50 ]"
 	SubClassOf: bim:Segmento.Geral
 
@@ -837,7 +1877,7 @@ Class: bim:Ger.Serviço
 	Annotations: bim:Espécie "Segmentos dos Profissionais"@pt
 	Annotations: bim:Tema "Segmento Geral"@pt
 	Annotations: bim:Disciplina "Produção"@pt
-	Annotations: bim:Chave "Key-FABR-46"
+	Annotations: bim:Chave "Key-FABR-44"
 	Annotations: bim:CódigoABNT "[ 1S.80.25 ]"
 	SubClassOf: bim:Segmento.Geral
 
@@ -851,7 +1891,7 @@ Class: bim:Ger.Vendedor
 	Annotations: bim:Espécie "Segmentos dos Profissionais"@pt
 	Annotations: bim:Tema "Segmento Geral"@pt
 	Annotations: bim:Disciplina "Produção"@pt
-	Annotations: bim:Chave "Key-FABR-47"
+	Annotations: bim:Chave "Key-FABR-45"
 	Annotations: bim:CódigoABNT "[ 1S.10.75.03 ]"
 	SubClassOf: bim:Segmento.Geral
 
@@ -870,7 +1910,7 @@ Class: bim:Hos.Compra
 	Annotations: bim:Espécie "Segmentos dos Profissionais"@pt
 	Annotations: bim:Tema "Segmento Hospitalar"@pt
 	Annotations: bim:Disciplina "Produção"@pt
-	Annotations: bim:Chave "Key-FABR-48"
+	Annotations: bim:Chave "Key-FABR-46"
 	Annotations: bim:CódigoABNT "[ 1S.10.75.02 ]"
 	SubClassOf: bim:Segmento.Hospitalar
 
@@ -884,7 +1924,7 @@ Class: bim:Hos.Consultor
 	Annotations: bim:Espécie "Segmentos dos Profissionais"@pt
 	Annotations: bim:Tema "Segmento Hospitalar"@pt
 	Annotations: bim:Disciplina "Produção"@pt
-	Annotations: bim:Chave "Key-FABR-49"
+	Annotations: bim:Chave "Key-FABR-47"
 	Annotations: bim:CódigoABNT "[ 1S.90.45 : 1D.21.99.22.11 ]"
 	SubClassOf: bim:Segmento.Hospitalar
 
@@ -898,7 +1938,7 @@ Class: bim:Hos.Cotação
 	Annotations: bim:Espécie "Segmentos dos Profissionais"@pt
 	Annotations: bim:Tema "Segmento Hospitalar"@pt
 	Annotations: bim:Disciplina "Produção"@pt
-	Annotations: bim:Chave "Key-FABR-50"
+	Annotations: bim:Chave "Key-FABR-48"
 	Annotations: bim:CódigoABNT "[ 1S.10.75.01 ]"
 	SubClassOf: bim:Segmento.Hospitalar
 
@@ -912,7 +1952,7 @@ Class: bim:Hos.Empresa.Consultora
 	Annotations: bim:Espécie "Segmentos dos Profissionais"@pt
 	Annotations: bim:Tema "Segmento Hospitalar"@pt
 	Annotations: bim:Disciplina "Produção"@pt
-	Annotations: bim:Chave "Key-FABR-51"
+	Annotations: bim:Chave "Key-FABR-49"
 	Annotations: bim:CódigoABNT "[ 1S.90.45 : 1D.21.99.22.11 ]"
 	SubClassOf: bim:Segmento.Hospitalar
 
@@ -926,7 +1966,7 @@ Class: bim:Hos.Fabricante
 	Annotations: bim:Espécie "Segmentos dos Profissionais"@pt
 	Annotations: bim:Tema "Segmento Hospitalar"@pt
 	Annotations: bim:Disciplina "Produção"@pt
-	Annotations: bim:Chave "Key-FABR-52"
+	Annotations: bim:Chave "Key-FABR-50"
 	Annotations: bim:CódigoABNT "[ 1S.70.20.04 : 1D.25.41.11 ]"
 	SubClassOf: bim:Segmento.Hospitalar
 
@@ -940,7 +1980,7 @@ Class: bim:Hos.Fornecedor
 	Annotations: bim:Espécie "Segmentos dos Profissionais"@pt
 	Annotations: bim:Tema "Segmento Hospitalar"@pt
 	Annotations: bim:Disciplina "Produção"@pt
-	Annotations: bim:Chave "Key-FABR-53"
+	Annotations: bim:Chave "Key-FABR-51"
 	Annotations: bim:CódigoABNT "[ 1S.70.20 ]"
 	SubClassOf: bim:Segmento.Hospitalar
 
@@ -954,7 +1994,7 @@ Class: bim:Hos.Projetista
 	Annotations: bim:Espécie "Segmentos dos Profissionais"@pt
 	Annotations: bim:Tema "Segmento Hospitalar"@pt
 	Annotations: bim:Disciplina "Produção"@pt
-	Annotations: bim:Chave "Key-FABR-54"
+	Annotations: bim:Chave "Key-FABR-52"
 	Annotations: bim:CódigoABNT "[ 1S.50 : 1D.21.99.22.11 ]"
 	SubClassOf: bim:Segmento.Hospitalar
 
@@ -968,7 +2008,7 @@ Class: bim:Hos.Serviço
 	Annotations: bim:Espécie "Segmentos dos Profissionais"@pt
 	Annotations: bim:Tema "Segmento Hospitalar"@pt
 	Annotations: bim:Disciplina "Produção"@pt
-	Annotations: bim:Chave "Key-FABR-55"
+	Annotations: bim:Chave "Key-FABR-53"
 	Annotations: bim:CódigoABNT "[ 1S.80.25 : 1D.21.99.22.11 ]"
 	SubClassOf: bim:Segmento.Hospitalar
 
@@ -982,7 +2022,7 @@ Class: bim:Hos.Vendedor
 	Annotations: bim:Espécie "Segmentos dos Profissionais"@pt
 	Annotations: bim:Tema "Segmento Hospitalar"@pt
 	Annotations: bim:Disciplina "Produção"@pt
-	Annotations: bim:Chave "Key-FABR-56"
+	Annotations: bim:Chave "Key-FABR-54"
 	Annotations: bim:CódigoABNT "[ 1S.10.75.03 ]"
 	SubClassOf: bim:Segmento.Hospitalar
 
@@ -1001,7 +2041,7 @@ Class: bim:Ilu.Compra
 	Annotations: bim:Espécie "Segmentos dos Profissionais"@pt
 	Annotations: bim:Tema "Segmento de Iluminação"@pt
 	Annotations: bim:Disciplina "Produção"@pt
-	Annotations: bim:Chave "Key-FABR-57"
+	Annotations: bim:Chave "Key-FABR-55"
 	Annotations: bim:CódigoABNT "[ 1S.10.75.02 ]"
 	SubClassOf: bim:Segmento.de.Iluminação
 
@@ -1015,7 +2055,7 @@ Class: bim:Ilu.Consultor
 	Annotations: bim:Espécie "Segmentos dos Profissionais"@pt
 	Annotations: bim:Tema "Segmento de Iluminação"@pt
 	Annotations: bim:Disciplina "Produção"@pt
-	Annotations: bim:Chave "Key-FABR-58"
+	Annotations: bim:Chave "Key-FABR-56"
 	Annotations: bim:CódigoABNT "[ 1S.90.45 ]"
 	SubClassOf: bim:Segmento.de.Iluminação
 
@@ -1029,7 +2069,7 @@ Class: bim:Ilu.Cotação
 	Annotations: bim:Espécie "Segmentos dos Profissionais"@pt
 	Annotations: bim:Tema "Segmento de Iluminação"@pt
 	Annotations: bim:Disciplina "Produção"@pt
-	Annotations: bim:Chave "Key-FABR-59"
+	Annotations: bim:Chave "Key-FABR-57"
 	Annotations: bim:CódigoABNT "[ 1S.10.75.01 ]"
 	SubClassOf: bim:Segmento.de.Iluminação
 
@@ -1043,7 +2083,7 @@ Class: bim:Ilu.Empresa.Consultora
 	Annotations: bim:Espécie "Segmentos dos Profissionais"@pt
 	Annotations: bim:Tema "Segmento de Iluminação"@pt
 	Annotations: bim:Disciplina "Produção"@pt
-	Annotations: bim:Chave "Key-FABR-60"
+	Annotations: bim:Chave "Key-FABR-58"
 	Annotations: bim:CódigoABNT "[ 1S.90.45 ]"
 	SubClassOf: bim:Segmento.de.Iluminação
 
@@ -1057,7 +2097,7 @@ Class: bim:Ilu.Fabricante
 	Annotations: bim:Espécie "Segmentos dos Profissionais"@pt
 	Annotations: bim:Tema "Segmento de Iluminação"@pt
 	Annotations: bim:Disciplina "Produção"@pt
-	Annotations: bim:Chave "Key-FABR-61"
+	Annotations: bim:Chave "Key-FABR-59"
 	Annotations: bim:CódigoABNT "[ 1S.70.20.04 : 1D.25.41.11 ]"
 	SubClassOf: bim:Segmento.de.Iluminação
 
@@ -1071,7 +2111,7 @@ Class: bim:Ilu.Fornecedor
 	Annotations: bim:Espécie "Segmentos dos Profissionais"@pt
 	Annotations: bim:Tema "Segmento de Iluminação"@pt
 	Annotations: bim:Disciplina "Produção"@pt
-	Annotations: bim:Chave "Key-FABR-62"
+	Annotations: bim:Chave "Key-FABR-60"
 	Annotations: bim:CódigoABNT "[ 1S.70.20 ]"
 	SubClassOf: bim:Segmento.de.Iluminação
 
@@ -1085,7 +2125,7 @@ Class: bim:Ilu.Projetista
 	Annotations: bim:Espécie "Segmentos dos Profissionais"@pt
 	Annotations: bim:Tema "Segmento de Iluminação"@pt
 	Annotations: bim:Disciplina "Produção"@pt
-	Annotations: bim:Chave "Key-FABR-63"
+	Annotations: bim:Chave "Key-FABR-61"
 	Annotations: bim:CódigoABNT "[ 1S.50 ]"
 	SubClassOf: bim:Segmento.de.Iluminação
 
@@ -1099,7 +2139,7 @@ Class: bim:Ilu.Serviço
 	Annotations: bim:Espécie "Segmentos dos Profissionais"@pt
 	Annotations: bim:Tema "Segmento de Iluminação"@pt
 	Annotations: bim:Disciplina "Produção"@pt
-	Annotations: bim:Chave "Key-FABR-64"
+	Annotations: bim:Chave "Key-FABR-62"
 	Annotations: bim:CódigoABNT "[ 1S.80.25 ]"
 	SubClassOf: bim:Segmento.de.Iluminação
 
@@ -1113,7 +2153,7 @@ Class: bim:Ilu.Vendedor
 	Annotations: bim:Espécie "Segmentos dos Profissionais"@pt
 	Annotations: bim:Tema "Segmento de Iluminação"@pt
 	Annotations: bim:Disciplina "Produção"@pt
-	Annotations: bim:Chave "Key-FABR-65"
+	Annotations: bim:Chave "Key-FABR-63"
 	Annotations: bim:CódigoABNT "[ 1S.10.75.03 ]"
 	SubClassOf: bim:Segmento.de.Iluminação
 
@@ -1132,7 +2172,7 @@ Class: bim:Ino.Compra
 	Annotations: bim:Espécie "Segmentos dos Profissionais"@pt
 	Annotations: bim:Tema "Segmento de Inovação"@pt
 	Annotations: bim:Disciplina "Produção"@pt
-	Annotations: bim:Chave "Key-FABR-66"
+	Annotations: bim:Chave "Key-FABR-64"
 	Annotations: bim:CódigoABNT "[ 1S.10.75.02 ]"
 	SubClassOf: bim:Segmento.de.Inovação
 
@@ -1146,7 +2186,7 @@ Class: bim:Ino.Consultor
 	Annotations: bim:Espécie "Segmentos dos Profissionais"@pt
 	Annotations: bim:Tema "Segmento de Inovação"@pt
 	Annotations: bim:Disciplina "Produção"@pt
-	Annotations: bim:Chave "Key-FABR-67"
+	Annotations: bim:Chave "Key-FABR-65"
 	Annotations: bim:CódigoABNT "[ 1S.90.45 ]"
 	SubClassOf: bim:Segmento.de.Inovação
 
@@ -1160,7 +2200,7 @@ Class: bim:Ino.Cotação
 	Annotations: bim:Espécie "Segmentos dos Profissionais"@pt
 	Annotations: bim:Tema "Segmento de Inovação"@pt
 	Annotations: bim:Disciplina "Produção"@pt
-	Annotations: bim:Chave "Key-FABR-68"
+	Annotations: bim:Chave "Key-FABR-66"
 	Annotations: bim:CódigoABNT "[ 1S.10.75.01 ]"
 	SubClassOf: bim:Segmento.de.Inovação
 
@@ -1174,7 +2214,7 @@ Class: bim:Ino.Empresa.Consultora
 	Annotations: bim:Espécie "Segmentos dos Profissionais"@pt
 	Annotations: bim:Tema "Segmento de Inovação"@pt
 	Annotations: bim:Disciplina "Produção"@pt
-	Annotations: bim:Chave "Key-FABR-69"
+	Annotations: bim:Chave "Key-FABR-67"
 	Annotations: bim:CódigoABNT "[ 1S.90.45 ]"
 	SubClassOf: bim:Segmento.de.Inovação
 
@@ -1188,7 +2228,7 @@ Class: bim:Ino.Fabricante
 	Annotations: bim:Espécie "Segmentos dos Profissionais"@pt
 	Annotations: bim:Tema "Segmento de Inovação"@pt
 	Annotations: bim:Disciplina "Produção"@pt
-	Annotations: bim:Chave "Key-FABR-70"
+	Annotations: bim:Chave "Key-FABR-68"
 	Annotations: bim:CódigoABNT "[ 1S.70.20.04 : 1D.25.41.11 ]"
 	SubClassOf: bim:Segmento.de.Inovação
 
@@ -1202,7 +2242,7 @@ Class: bim:Ino.Fornecedor
 	Annotations: bim:Espécie "Segmentos dos Profissionais"@pt
 	Annotations: bim:Tema "Segmento de Inovação"@pt
 	Annotations: bim:Disciplina "Produção"@pt
-	Annotations: bim:Chave "Key-FABR-71"
+	Annotations: bim:Chave "Key-FABR-69"
 	Annotations: bim:CódigoABNT "[ 1S.70.20 ]"
 	SubClassOf: bim:Segmento.de.Inovação
 
@@ -1216,7 +2256,7 @@ Class: bim:Ino.Projetista
 	Annotations: bim:Espécie "Segmentos dos Profissionais"@pt
 	Annotations: bim:Tema "Segmento de Inovação"@pt
 	Annotations: bim:Disciplina "Produção"@pt
-	Annotations: bim:Chave "Key-FABR-72"
+	Annotations: bim:Chave "Key-FABR-70"
 	Annotations: bim:CódigoABNT "[ 1S.50 ]"
 	SubClassOf: bim:Segmento.de.Inovação
 
@@ -1230,7 +2270,7 @@ Class: bim:Ino.Serviço
 	Annotations: bim:Espécie "Segmentos dos Profissionais"@pt
 	Annotations: bim:Tema "Segmento de Inovação"@pt
 	Annotations: bim:Disciplina "Produção"@pt
-	Annotations: bim:Chave "Key-FABR-73"
+	Annotations: bim:Chave "Key-FABR-71"
 	Annotations: bim:CódigoABNT "[ 1S.80.25 ]"
 	SubClassOf: bim:Segmento.de.Inovação
 
@@ -1244,7 +2284,7 @@ Class: bim:Ino.Vendedor
 	Annotations: bim:Espécie "Segmentos dos Profissionais"@pt
 	Annotations: bim:Tema "Segmento de Inovação"@pt
 	Annotations: bim:Disciplina "Produção"@pt
-	Annotations: bim:Chave "Key-FABR-74"
+	Annotations: bim:Chave "Key-FABR-72"
 	Annotations: bim:CódigoABNT "[ 1S.10.75.03 ]"
 	SubClassOf: bim:Segmento.de.Inovação
 
@@ -1263,7 +2303,7 @@ Class: bim:Ins.Compra
 	Annotations: bim:Espécie "Segmentos dos Profissionais"@pt
 	Annotations: bim:Tema "Segmento de Instalações"@pt
 	Annotations: bim:Disciplina "Produção"@pt
-	Annotations: bim:Chave "Key-FABR-75"
+	Annotations: bim:Chave "Key-FABR-73"
 	Annotations: bim:CódigoABNT "[ 1S.10.75.02 ]"
 	SubClassOf: bim:Segmento.de.Instalações
 
@@ -1277,7 +2317,7 @@ Class: bim:Ins.Consultor
 	Annotations: bim:Espécie "Segmentos dos Profissionais"@pt
 	Annotations: bim:Tema "Segmento de Instalações"@pt
 	Annotations: bim:Disciplina "Produção"@pt
-	Annotations: bim:Chave "Key-FABR-76"
+	Annotations: bim:Chave "Key-FABR-74"
 	Annotations: bim:CódigoABNT "[ 1S.90.45 ]"
 	SubClassOf: bim:Segmento.de.Instalações
 
@@ -1291,7 +2331,7 @@ Class: bim:Ins.Cotação
 	Annotations: bim:Espécie "Segmentos dos Profissionais"@pt
 	Annotations: bim:Tema "Segmento de Instalações"@pt
 	Annotations: bim:Disciplina "Produção"@pt
-	Annotations: bim:Chave "Key-FABR-77"
+	Annotations: bim:Chave "Key-FABR-75"
 	Annotations: bim:CódigoABNT "[ 1S.10.75.01 ]"
 	SubClassOf: bim:Segmento.de.Instalações
 
@@ -1305,7 +2345,7 @@ Class: bim:Ins.Empresa.Consultora
 	Annotations: bim:Espécie "Segmentos dos Profissionais"@pt
 	Annotations: bim:Tema "Segmento de Instalações"@pt
 	Annotations: bim:Disciplina "Produção"@pt
-	Annotations: bim:Chave "Key-FABR-78"
+	Annotations: bim:Chave "Key-FABR-76"
 	Annotations: bim:CódigoABNT "[ 1S.90.45 ]"
 	SubClassOf: bim:Segmento.de.Instalações
 
@@ -1319,7 +2359,7 @@ Class: bim:Ins.Fabricante
 	Annotations: bim:Espécie "Segmentos dos Profissionais"@pt
 	Annotations: bim:Tema "Segmento de Instalações"@pt
 	Annotations: bim:Disciplina "Produção"@pt
-	Annotations: bim:Chave "Key-FABR-79"
+	Annotations: bim:Chave "Key-FABR-77"
 	Annotations: bim:CódigoABNT "[ 1S.70.20.04 : 1D.25.41.11 ]"
 	SubClassOf: bim:Segmento.de.Instalações
 
@@ -1333,7 +2373,7 @@ Class: bim:Ins.Fornecedor
 	Annotations: bim:Espécie "Segmentos dos Profissionais"@pt
 	Annotations: bim:Tema "Segmento de Instalações"@pt
 	Annotations: bim:Disciplina "Produção"@pt
-	Annotations: bim:Chave "Key-FABR-80"
+	Annotations: bim:Chave "Key-FABR-78"
 	Annotations: bim:CódigoABNT "[ 1S.70.20 ]"
 	SubClassOf: bim:Segmento.de.Instalações
 
@@ -1347,7 +2387,7 @@ Class: bim:Ins.Projetista
 	Annotations: bim:Espécie "Segmentos dos Profissionais"@pt
 	Annotations: bim:Tema "Segmento de Instalações"@pt
 	Annotations: bim:Disciplina "Produção"@pt
-	Annotations: bim:Chave "Key-FABR-81"
+	Annotations: bim:Chave "Key-FABR-79"
 	Annotations: bim:CódigoABNT "[ 1S.50 : 1D.21.31.11 ]"
 	SubClassOf: bim:Segmento.de.Instalações
 
@@ -1361,7 +2401,7 @@ Class: bim:Ins.Serviço
 	Annotations: bim:Espécie "Segmentos dos Profissionais"@pt
 	Annotations: bim:Tema "Segmento de Instalações"@pt
 	Annotations: bim:Disciplina "Produção"@pt
-	Annotations: bim:Chave "Key-FABR-82"
+	Annotations: bim:Chave "Key-FABR-80"
 	Annotations: bim:CódigoABNT "[ 1S.80.25 ]"
 	SubClassOf: bim:Segmento.de.Instalações
 
@@ -1375,7 +2415,7 @@ Class: bim:Ins.Vendedor
 	Annotations: bim:Espécie "Segmentos dos Profissionais"@pt
 	Annotations: bim:Tema "Segmento de Instalações"@pt
 	Annotations: bim:Disciplina "Produção"@pt
-	Annotations: bim:Chave "Key-FABR-83"
+	Annotations: bim:Chave "Key-FABR-81"
 	Annotations: bim:CódigoABNT "[ 1S.10.75.03 ]"
 	SubClassOf: bim:Segmento.de.Instalações
 
@@ -1394,7 +2434,7 @@ Class: bim:Lab.Compra
 	Annotations: bim:Espécie "Segmentos dos Profissionais"@pt
 	Annotations: bim:Tema "Segmento Laboratorial"@pt
 	Annotations: bim:Disciplina "Produção"@pt
-	Annotations: bim:Chave "Key-FABR-84"
+	Annotations: bim:Chave "Key-FABR-82"
 	Annotations: bim:CódigoABNT "[ 1S.10.75.02 ]"
 	SubClassOf: bim:Segmento.Laboratorial
 
@@ -1408,7 +2448,7 @@ Class: bim:Lab.Consultor
 	Annotations: bim:Espécie "Segmentos dos Profissionais"@pt
 	Annotations: bim:Tema "Segmento Laboratorial"@pt
 	Annotations: bim:Disciplina "Produção"@pt
-	Annotations: bim:Chave "Key-FABR-85"
+	Annotations: bim:Chave "Key-FABR-83"
 	Annotations: bim:CódigoABNT "[ 1S.90.45 ]"
 	SubClassOf: bim:Segmento.Laboratorial
 
@@ -1422,7 +2462,7 @@ Class: bim:Lab.Cotação
 	Annotations: bim:Espécie "Segmentos dos Profissionais"@pt
 	Annotations: bim:Tema "Segmento Laboratorial"@pt
 	Annotations: bim:Disciplina "Produção"@pt
-	Annotations: bim:Chave "Key-FABR-86"
+	Annotations: bim:Chave "Key-FABR-84"
 	Annotations: bim:CódigoABNT "[ 1S.10.75.01 ]"
 	SubClassOf: bim:Segmento.Laboratorial
 
@@ -1436,7 +2476,7 @@ Class: bim:Lab.Empresa.Consultora
 	Annotations: bim:Espécie "Segmentos dos Profissionais"@pt
 	Annotations: bim:Tema "Segmento Laboratorial"@pt
 	Annotations: bim:Disciplina "Produção"@pt
-	Annotations: bim:Chave "Key-FABR-87"
+	Annotations: bim:Chave "Key-FABR-85"
 	Annotations: bim:CódigoABNT "[ 1S.90.45 ]"
 	SubClassOf: bim:Segmento.Laboratorial
 
@@ -1450,7 +2490,7 @@ Class: bim:Lab.Fabricante
 	Annotations: bim:Espécie "Segmentos dos Profissionais"@pt
 	Annotations: bim:Tema "Segmento Laboratorial"@pt
 	Annotations: bim:Disciplina "Produção"@pt
-	Annotations: bim:Chave "Key-FABR-88"
+	Annotations: bim:Chave "Key-FABR-86"
 	Annotations: bim:CódigoABNT "[ 1S.70.20.04 : 1D.25.41.11 ]"
 	SubClassOf: bim:Segmento.Laboratorial
 
@@ -1464,7 +2504,7 @@ Class: bim:Lab.Fornecedor
 	Annotations: bim:Espécie "Segmentos dos Profissionais"@pt
 	Annotations: bim:Tema "Segmento Laboratorial"@pt
 	Annotations: bim:Disciplina "Produção"@pt
-	Annotations: bim:Chave "Key-FABR-89"
+	Annotations: bim:Chave "Key-FABR-87"
 	Annotations: bim:CódigoABNT "[ 1S.70.20 ]"
 	SubClassOf: bim:Segmento.Laboratorial
 
@@ -1478,7 +2518,7 @@ Class: bim:Lab.Projetista
 	Annotations: bim:Espécie "Segmentos dos Profissionais"@pt
 	Annotations: bim:Tema "Segmento Laboratorial"@pt
 	Annotations: bim:Disciplina "Produção"@pt
-	Annotations: bim:Chave "Key-FABR-90"
+	Annotations: bim:Chave "Key-FABR-88"
 	Annotations: bim:CódigoABNT "[ 1S.50 ]"
 	SubClassOf: bim:Segmento.Laboratorial
 
@@ -1492,7 +2532,7 @@ Class: bim:Lab.Serviço
 	Annotations: bim:Espécie "Segmentos dos Profissionais"@pt
 	Annotations: bim:Tema "Segmento Laboratorial"@pt
 	Annotations: bim:Disciplina "Produção"@pt
-	Annotations: bim:Chave "Key-FABR-91"
+	Annotations: bim:Chave "Key-FABR-89"
 	Annotations: bim:CódigoABNT "[ 1S.80.25 ]"
 	SubClassOf: bim:Segmento.Laboratorial
 
@@ -1506,7 +2546,7 @@ Class: bim:Lab.Vendedor
 	Annotations: bim:Espécie "Segmentos dos Profissionais"@pt
 	Annotations: bim:Tema "Segmento Laboratorial"@pt
 	Annotations: bim:Disciplina "Produção"@pt
-	Annotations: bim:Chave "Key-FABR-92"
+	Annotations: bim:Chave "Key-FABR-90"
 	Annotations: bim:CódigoABNT "[ 1S.10.75.03 ]"
 	SubClassOf: bim:Segmento.Laboratorial
 
@@ -1525,7 +2565,7 @@ Class: bim:Mec.Compra
 	Annotations: bim:Espécie "Segmentos dos Profissionais"@pt
 	Annotations: bim:Tema "Segmento de Mecânica"@pt
 	Annotations: bim:Disciplina "Produção"@pt
-	Annotations: bim:Chave "Key-FABR-93"
+	Annotations: bim:Chave "Key-FABR-91"
 	Annotations: bim:CódigoABNT "[ 1S.10.75.02 ]"
 	SubClassOf: bim:Segmento.de.Mecânica
 
@@ -1539,7 +2579,7 @@ Class: bim:Mec.Consultor
 	Annotations: bim:Espécie "Segmentos dos Profissionais"@pt
 	Annotations: bim:Tema "Segmento de Mecânica"@pt
 	Annotations: bim:Disciplina "Produção"@pt
-	Annotations: bim:Chave "Key-FABR-94"
+	Annotations: bim:Chave "Key-FABR-92"
 	Annotations: bim:CódigoABNT "[ 1S.90.45 ]"
 	SubClassOf: bim:Segmento.de.Mecânica
 
@@ -1553,7 +2593,7 @@ Class: bim:Mec.Cotação
 	Annotations: bim:Espécie "Segmentos dos Profissionais"@pt
 	Annotations: bim:Tema "Segmento de Mecânica"@pt
 	Annotations: bim:Disciplina "Produção"@pt
-	Annotations: bim:Chave "Key-FABR-95"
+	Annotations: bim:Chave "Key-FABR-93"
 	Annotations: bim:CódigoABNT "[ 1S.10.75.01 ]"
 	SubClassOf: bim:Segmento.de.Mecânica
 
@@ -1567,7 +2607,7 @@ Class: bim:Mec.Empresa.Consultora
 	Annotations: bim:Espécie "Segmentos dos Profissionais"@pt
 	Annotations: bim:Tema "Segmento de Mecânica"@pt
 	Annotations: bim:Disciplina "Produção"@pt
-	Annotations: bim:Chave "Key-FABR-96"
+	Annotations: bim:Chave "Key-FABR-94"
 	Annotations: bim:CódigoABNT "[ 1S.90.45 ]"
 	SubClassOf: bim:Segmento.de.Mecânica
 
@@ -1581,7 +2621,7 @@ Class: bim:Mec.Fabricante
 	Annotations: bim:Espécie "Segmentos dos Profissionais"@pt
 	Annotations: bim:Tema "Segmento de Mecânica"@pt
 	Annotations: bim:Disciplina "Produção"@pt
-	Annotations: bim:Chave "Key-FABR-97"
+	Annotations: bim:Chave "Key-FABR-95"
 	Annotations: bim:CódigoABNT "[ 1S.70.20.04 : 1D.25.41.11 ]"
 	SubClassOf: bim:Segmento.de.Mecânica
 
@@ -1595,7 +2635,7 @@ Class: bim:Mec.Fornecedor
 	Annotations: bim:Espécie "Segmentos dos Profissionais"@pt
 	Annotations: bim:Tema "Segmento de Mecânica"@pt
 	Annotations: bim:Disciplina "Produção"@pt
-	Annotations: bim:Chave "Key-FABR-98"
+	Annotations: bim:Chave "Key-FABR-96"
 	Annotations: bim:CódigoABNT "[ 1S.70.20 ]"
 	SubClassOf: bim:Segmento.de.Mecânica
 
@@ -1609,7 +2649,7 @@ Class: bim:Mec.Projetista
 	Annotations: bim:Espécie "Segmentos dos Profissionais"@pt
 	Annotations: bim:Tema "Segmento de Mecânica"@pt
 	Annotations: bim:Disciplina "Produção"@pt
-	Annotations: bim:Chave "Key-FABR-99"
+	Annotations: bim:Chave "Key-FABR-97"
 	Annotations: bim:CódigoABNT "[ 1S.50 : 1D.21.31.17 ]"
 	SubClassOf: bim:Segmento.de.Mecânica
 
@@ -1623,7 +2663,7 @@ Class: bim:Mec.Serviço
 	Annotations: bim:Espécie "Segmentos dos Profissionais"@pt
 	Annotations: bim:Tema "Segmento de Mecânica"@pt
 	Annotations: bim:Disciplina "Produção"@pt
-	Annotations: bim:Chave "Key-FABR-100"
+	Annotations: bim:Chave "Key-FABR-98"
 	Annotations: bim:CódigoABNT "[ 1S.80.25 ]"
 	SubClassOf: bim:Segmento.de.Mecânica
 
@@ -1637,7 +2677,7 @@ Class: bim:Mec.Vendedor
 	Annotations: bim:Espécie "Segmentos dos Profissionais"@pt
 	Annotations: bim:Tema "Segmento de Mecânica"@pt
 	Annotations: bim:Disciplina "Produção"@pt
-	Annotations: bim:Chave "Key-FABR-101"
+	Annotations: bim:Chave "Key-FABR-99"
 	Annotations: bim:CódigoABNT "[ 1S.10.75.03 ]"
 	SubClassOf: bim:Segmento.de.Mecânica
 
@@ -1656,7 +2696,7 @@ Class: bim:Mob.Compra
 	Annotations: bim:Espécie "Segmentos dos Profissionais"@pt
 	Annotations: bim:Tema "Segmento de Mobiliário"@pt
 	Annotations: bim:Disciplina "Produção"@pt
-	Annotations: bim:Chave "Key-FABR-102"
+	Annotations: bim:Chave "Key-FABR-100"
 	Annotations: bim:CódigoABNT "[ 1S.10.75.02 ]"
 	SubClassOf: bim:Segmento.de.Mobiliário
 
@@ -1670,7 +2710,7 @@ Class: bim:Mob.Consultor
 	Annotations: bim:Espécie "Segmentos dos Profissionais"@pt
 	Annotations: bim:Tema "Segmento de Mobiliário"@pt
 	Annotations: bim:Disciplina "Produção"@pt
-	Annotations: bim:Chave "Key-FABR-103"
+	Annotations: bim:Chave "Key-FABR-101"
 	Annotations: bim:CódigoABNT "[ 1S.90.45 ]"
 	SubClassOf: bim:Segmento.de.Mobiliário
 
@@ -1684,7 +2724,7 @@ Class: bim:Mob.Cotação
 	Annotations: bim:Espécie "Segmentos dos Profissionais"@pt
 	Annotations: bim:Tema "Segmento de Mobiliário"@pt
 	Annotations: bim:Disciplina "Produção"@pt
-	Annotations: bim:Chave "Key-FABR-104"
+	Annotations: bim:Chave "Key-FABR-102"
 	Annotations: bim:CódigoABNT "[ 1S.10.75.01 ]"
 	SubClassOf: bim:Segmento.de.Mobiliário
 
@@ -1698,7 +2738,7 @@ Class: bim:Mob.Empresa.Consultora
 	Annotations: bim:Espécie "Segmentos dos Profissionais"@pt
 	Annotations: bim:Tema "Segmento de Mobiliário"@pt
 	Annotations: bim:Disciplina "Produção"@pt
-	Annotations: bim:Chave "Key-FABR-105"
+	Annotations: bim:Chave "Key-FABR-103"
 	Annotations: bim:CódigoABNT "[ 1S.90.45 ]"
 	SubClassOf: bim:Segmento.de.Mobiliário
 
@@ -1712,7 +2752,7 @@ Class: bim:Mob.Fabricante
 	Annotations: bim:Espécie "Segmentos dos Profissionais"@pt
 	Annotations: bim:Tema "Segmento de Mobiliário"@pt
 	Annotations: bim:Disciplina "Produção"@pt
-	Annotations: bim:Chave "Key-FABR-106"
+	Annotations: bim:Chave "Key-FABR-104"
 	Annotations: bim:CódigoABNT "[ 1S.70.20.04 : 1D.25.41.11 ]"
 	SubClassOf: bim:Segmento.de.Mobiliário
 
@@ -1726,7 +2766,7 @@ Class: bim:Mob.Fornecedor
 	Annotations: bim:Espécie "Segmentos dos Profissionais"@pt
 	Annotations: bim:Tema "Segmento de Mobiliário"@pt
 	Annotations: bim:Disciplina "Produção"@pt
-	Annotations: bim:Chave "Key-FABR-107"
+	Annotations: bim:Chave "Key-FABR-105"
 	Annotations: bim:CódigoABNT "[ 1S.70.20 ]"
 	SubClassOf: bim:Segmento.de.Mobiliário
 
@@ -1740,7 +2780,7 @@ Class: bim:Mob.Projetista
 	Annotations: bim:Espécie "Segmentos dos Profissionais"@pt
 	Annotations: bim:Tema "Segmento de Mobiliário"@pt
 	Annotations: bim:Disciplina "Produção"@pt
-	Annotations: bim:Chave "Key-FABR-108"
+	Annotations: bim:Chave "Key-FABR-106"
 	Annotations: bim:CódigoABNT "[ 1S.50 ]"
 	SubClassOf: bim:Segmento.de.Mobiliário
 
@@ -1754,7 +2794,7 @@ Class: bim:Mob.Serviço
 	Annotations: bim:Espécie "Segmentos dos Profissionais"@pt
 	Annotations: bim:Tema "Segmento de Mobiliário"@pt
 	Annotations: bim:Disciplina "Produção"@pt
-	Annotations: bim:Chave "Key-FABR-109"
+	Annotations: bim:Chave "Key-FABR-107"
 	Annotations: bim:CódigoABNT "[ 1S.80.25 ]"
 	SubClassOf: bim:Segmento.de.Mobiliário
 
@@ -1768,7 +2808,7 @@ Class: bim:Mob.Vendedor
 	Annotations: bim:Espécie "Segmentos dos Profissionais"@pt
 	Annotations: bim:Tema "Segmento de Mobiliário"@pt
 	Annotations: bim:Disciplina "Produção"@pt
-	Annotations: bim:Chave "Key-FABR-110"
+	Annotations: bim:Chave "Key-FABR-108"
 	Annotations: bim:CódigoABNT "[ 1S.10.75.03 ]"
 	SubClassOf: bim:Segmento.de.Mobiliário
 
@@ -1787,7 +2827,7 @@ Class: bim:Tel.Compra
 	Annotations: bim:Espécie "Segmentos dos Profissionais"@pt
 	Annotations: bim:Tema "Segmento de Telecom"@pt
 	Annotations: bim:Disciplina "Produção"@pt
-	Annotations: bim:Chave "Key-FABR-111"
+	Annotations: bim:Chave "Key-FABR-109"
 	Annotations: bim:CódigoABNT "[ 1S.10.75.02 ]"
 	SubClassOf: bim:Segmento.de.Telecom
 
@@ -1801,7 +2841,7 @@ Class: bim:Tel.Consultor
 	Annotations: bim:Espécie "Segmentos dos Profissionais"@pt
 	Annotations: bim:Tema "Segmento de Telecom"@pt
 	Annotations: bim:Disciplina "Produção"@pt
-	Annotations: bim:Chave "Key-FABR-112"
+	Annotations: bim:Chave "Key-FABR-110"
 	Annotations: bim:CódigoABNT "[ 1S.90.45 ]"
 	SubClassOf: bim:Segmento.de.Telecom
 
@@ -1815,7 +2855,7 @@ Class: bim:Tel.Cotação
 	Annotations: bim:Espécie "Segmentos dos Profissionais"@pt
 	Annotations: bim:Tema "Segmento de Telecom"@pt
 	Annotations: bim:Disciplina "Produção"@pt
-	Annotations: bim:Chave "Key-FABR-113"
+	Annotations: bim:Chave "Key-FABR-111"
 	Annotations: bim:CódigoABNT "[ 1S.10.75.01 ]"
 	SubClassOf: bim:Segmento.de.Telecom
 
@@ -1829,7 +2869,7 @@ Class: bim:Tel.Empresa.Consultora
 	Annotations: bim:Espécie "Segmentos dos Profissionais"@pt
 	Annotations: bim:Tema "Segmento de Telecom"@pt
 	Annotations: bim:Disciplina "Produção"@pt
-	Annotations: bim:Chave "Key-FABR-114"
+	Annotations: bim:Chave "Key-FABR-112"
 	Annotations: bim:CódigoABNT "[ 1S.90.45 ]"
 	SubClassOf: bim:Segmento.de.Telecom
 
@@ -1843,7 +2883,7 @@ Class: bim:Tel.Fabricante
 	Annotations: bim:Espécie "Segmentos dos Profissionais"@pt
 	Annotations: bim:Tema "Segmento de Telecom"@pt
 	Annotations: bim:Disciplina "Produção"@pt
-	Annotations: bim:Chave "Key-FABR-115"
+	Annotations: bim:Chave "Key-FABR-113"
 	Annotations: bim:CódigoABNT "[ 1S.70.20.04 : 1D.25.41.11 ]"
 	SubClassOf: bim:Segmento.de.Telecom
 
@@ -1857,7 +2897,7 @@ Class: bim:Tel.Fornecedor
 	Annotations: bim:Espécie "Segmentos dos Profissionais"@pt
 	Annotations: bim:Tema "Segmento de Telecom"@pt
 	Annotations: bim:Disciplina "Produção"@pt
-	Annotations: bim:Chave "Key-FABR-116"
+	Annotations: bim:Chave "Key-FABR-114"
 	Annotations: bim:CódigoABNT "[ 1S.70.20 ]"
 	SubClassOf: bim:Segmento.de.Telecom
 
@@ -1871,7 +2911,7 @@ Class: bim:Tel.Projetista
 	Annotations: bim:Espécie "Segmentos dos Profissionais"@pt
 	Annotations: bim:Tema "Segmento de Telecom"@pt
 	Annotations: bim:Disciplina "Produção"@pt
-	Annotations: bim:Chave "Key-FABR-117"
+	Annotations: bim:Chave "Key-FABR-115"
 	Annotations: bim:CódigoABNT "[ 1S.50 ]"
 	SubClassOf: bim:Segmento.de.Telecom
 
@@ -1885,7 +2925,7 @@ Class: bim:Tel.Serviço
 	Annotations: bim:Espécie "Segmentos dos Profissionais"@pt
 	Annotations: bim:Tema "Segmento de Telecom"@pt
 	Annotations: bim:Disciplina "Produção"@pt
-	Annotations: bim:Chave "Key-FABR-118"
+	Annotations: bim:Chave "Key-FABR-116"
 	Annotations: bim:CódigoABNT "[ 1S.80.25 ]"
 	SubClassOf: bim:Segmento.de.Telecom
 
@@ -1899,7 +2939,7 @@ Class: bim:Tel.Vendedor
 	Annotations: bim:Espécie "Segmentos dos Profissionais"@pt
 	Annotations: bim:Tema "Segmento de Telecom"@pt
 	Annotations: bim:Disciplina "Produção"@pt
-	Annotations: bim:Chave "Key-FABR-119"
+	Annotations: bim:Chave "Key-FABR-117"
 	Annotations: bim:CódigoABNT "[ 1S.10.75.03 ]"
 	SubClassOf: bim:Segmento.de.Telecom
 
@@ -1928,7 +2968,7 @@ Class: bim:Produto.de.Geotécnica
 	Annotations: bim:Espécie "Segmentos dos Produto"@pt
 	Annotations: bim:Tema "Segmento do Produto"@pt
 	Annotations: bim:Disciplina "Produção"@pt
-	Annotations: bim:Chave "Key-FABR-120"
+	Annotations: bim:Chave "Key-FABR-118"
 	Annotations: bim:CódigoABNT "[ 3E.02 ]"
 	SubClassOf: bim:Segmento.do.Produto
 
@@ -1942,7 +2982,7 @@ Class: bim:Produto.de.Obra
 	Annotations: bim:Espécie "Segmentos dos Produto"@pt
 	Annotations: bim:Tema "Segmento do Produto"@pt
 	Annotations: bim:Disciplina "Produção"@pt
-	Annotations: bim:Chave "Key-FABR-121"
+	Annotations: bim:Chave "Key-FABR-119"
 	Annotations: bim:CódigoABNT "[ 3E.04 ]"
 	SubClassOf: bim:Segmento.do.Produto
 
@@ -1956,7 +2996,7 @@ Class: bim:Produto.de.Drenagem
 	Annotations: bim:Espécie "Segmentos dos Produto"@pt
 	Annotations: bim:Tema "Segmento do Produto"@pt
 	Annotations: bim:Disciplina "Produção"@pt
-	Annotations: bim:Chave "Key-FABR-122"
+	Annotations: bim:Chave "Key-FABR-120"
 	Annotations: bim:CódigoABNT "[ 3E.06 ]"
 	SubClassOf: bim:Segmento.do.Produto
 
@@ -1970,7 +3010,7 @@ Class: bim:Produto.de.Tráfego
 	Annotations: bim:Espécie "Segmentos dos Produto"@pt
 	Annotations: bim:Tema "Segmento do Produto"@pt
 	Annotations: bim:Disciplina "Produção"@pt
-	Annotations: bim:Chave "Key-FABR-123"
+	Annotations: bim:Chave "Key-FABR-121"
 	Annotations: bim:CódigoABNT "[ 3E.08 ]"
 	SubClassOf: bim:Segmento.do.Produto
 
@@ -1984,7 +3024,7 @@ Class: bim:Produto.de.Fundação
 	Annotations: bim:Espécie "Segmentos dos Produto"@pt
 	Annotations: bim:Tema "Segmento do Produto"@pt
 	Annotations: bim:Disciplina "Produção"@pt
-	Annotations: bim:Chave "Key-FABR-124"
+	Annotations: bim:Chave "Key-FABR-122"
 	Annotations: bim:CódigoABNT "[ 3E.10 ]"
 	SubClassOf: bim:Segmento.do.Produto
 
@@ -1998,7 +3038,7 @@ Class: bim:Produto.de.Estrutura
 	Annotations: bim:Espécie "Segmentos dos Produto"@pt
 	Annotations: bim:Tema "Segmento do Produto"@pt
 	Annotations: bim:Disciplina "Produção"@pt
-	Annotations: bim:Chave "Key-FABR-125"
+	Annotations: bim:Chave "Key-FABR-123"
 	Annotations: bim:CódigoABNT "[ 3E.12 ]"
 	SubClassOf: bim:Segmento.do.Produto
 
@@ -2012,7 +3052,7 @@ Class: bim:Produto.de.Vedação
 	Annotations: bim:Espécie "Segmentos dos Produto"@pt
 	Annotations: bim:Tema "Segmento do Produto"@pt
 	Annotations: bim:Disciplina "Produção"@pt
-	Annotations: bim:Chave "Key-FABR-126"
+	Annotations: bim:Chave "Key-FABR-124"
 	Annotations: bim:CódigoABNT "[ 3E.14 ]"
 	SubClassOf: bim:Segmento.do.Produto
 
@@ -2026,7 +3066,7 @@ Class: bim:Produto.de.Acabado
 	Annotations: bim:Espécie "Segmentos dos Produto"@pt
 	Annotations: bim:Tema "Segmento do Produto"@pt
 	Annotations: bim:Disciplina "Produção"@pt
-	Annotations: bim:Chave "Key-FABR-127"
+	Annotations: bim:Chave "Key-FABR-125"
 	Annotations: bim:CódigoABNT "[ 3E.16 ]"
 	SubClassOf: bim:Segmento.do.Produto
 
@@ -2040,7 +3080,7 @@ Class: bim:Produto.de.Abertura
 	Annotations: bim:Espécie "Segmentos dos Produto"@pt
 	Annotations: bim:Tema "Segmento do Produto"@pt
 	Annotations: bim:Disciplina "Produção"@pt
-	Annotations: bim:Chave "Key-FABR-128"
+	Annotations: bim:Chave "Key-FABR-126"
 	Annotations: bim:CódigoABNT "[ 3E.20 ]"
 	SubClassOf: bim:Segmento.do.Produto
 
@@ -2054,7 +3094,7 @@ Class: bim:Produto.de.Acústica
 	Annotations: bim:Espécie "Segmentos dos Produto"@pt
 	Annotations: bim:Tema "Segmento do Produto"@pt
 	Annotations: bim:Disciplina "Produção"@pt
-	Annotations: bim:Chave "Key-FABR-129"
+	Annotations: bim:Chave "Key-FABR-127"
 	Annotations: bim:CódigoABNT "[ 3E.22 ]"
 	SubClassOf: bim:Segmento.do.Produto
 
@@ -2068,7 +3108,7 @@ Class: bim:Produto.de.Elétrica
 	Annotations: bim:Espécie "Segmentos dos Produto"@pt
 	Annotations: bim:Tema "Segmento do Produto"@pt
 	Annotations: bim:Disciplina "Produção"@pt
-	Annotations: bim:Chave "Key-FABR-130"
+	Annotations: bim:Chave "Key-FABR-128"
 	Annotations: bim:CódigoABNT "[ 3E.26 ]"
 	SubClassOf: bim:Segmento.do.Produto
 
@@ -2082,7 +3122,7 @@ Class: bim:Produto.de.Iluminação
 	Annotations: bim:Espécie "Segmentos dos Produto"@pt
 	Annotations: bim:Tema "Segmento do Produto"@pt
 	Annotations: bim:Disciplina "Produção"@pt
-	Annotations: bim:Chave "Key-FABR-131"
+	Annotations: bim:Chave "Key-FABR-129"
 	Annotations: bim:CódigoABNT "[ 3E.28 ]"
 	SubClassOf: bim:Segmento.do.Produto
 
@@ -2096,7 +3136,7 @@ Class: bim:Produto.de.Exaustão.Ventilação
 	Annotations: bim:Espécie "Segmentos dos Produto"@pt
 	Annotations: bim:Tema "Segmento do Produto"@pt
 	Annotations: bim:Disciplina "Produção"@pt
-	Annotations: bim:Chave "Key-FABR-132"
+	Annotations: bim:Chave "Key-FABR-130"
 	Annotations: bim:CódigoABNT "[ 3E.30 ]"
 	SubClassOf: bim:Segmento.do.Produto
 
@@ -2110,7 +3150,7 @@ Class: bim:Produto.de.Telecom.Urbana
 	Annotations: bim:Espécie "Segmentos dos Produto"@pt
 	Annotations: bim:Tema "Segmento do Produto"@pt
 	Annotations: bim:Disciplina "Produção"@pt
-	Annotations: bim:Chave "Key-FABR-133"
+	Annotations: bim:Chave "Key-FABR-131"
 	Annotations: bim:CódigoABNT "[ 3E.32 ]"
 	SubClassOf: bim:Segmento.do.Produto
 
@@ -2124,7 +3164,7 @@ Class: bim:Produto.de.Telecom.Predial
 	Annotations: bim:Espécie "Segmentos dos Produto"@pt
 	Annotations: bim:Tema "Segmento do Produto"@pt
 	Annotations: bim:Disciplina "Produção"@pt
-	Annotations: bim:Chave "Key-FABR-134"
+	Annotations: bim:Chave "Key-FABR-132"
 	Annotations: bim:CódigoABNT "[ 3E.34 ]"
 	SubClassOf: bim:Segmento.do.Produto
 
@@ -2138,7 +3178,7 @@ Class: bim:Produto.de.Hidráulica.Urbana
 	Annotations: bim:Espécie "Segmentos dos Produto"@pt
 	Annotations: bim:Tema "Segmento do Produto"@pt
 	Annotations: bim:Disciplina "Produção"@pt
-	Annotations: bim:Chave "Key-FABR-135"
+	Annotations: bim:Chave "Key-FABR-133"
 	Annotations: bim:CódigoABNT "[ 3E.36 ]"
 	SubClassOf: bim:Segmento.do.Produto
 
@@ -2152,7 +3192,7 @@ Class: bim:Produto.de.Hidráulica.Predial
 	Annotations: bim:Espécie "Segmentos dos Produto"@pt
 	Annotations: bim:Tema "Segmento do Produto"@pt
 	Annotations: bim:Disciplina "Produção"@pt
-	Annotations: bim:Chave "Key-FABR-136"
+	Annotations: bim:Chave "Key-FABR-134"
 	Annotations: bim:CódigoABNT "[ 3E.38 ]"
 	SubClassOf: bim:Segmento.do.Produto
 
@@ -2166,7 +3206,7 @@ Class: bim:Produto.de.Pluvial
 	Annotations: bim:Espécie "Segmentos dos Produto"@pt
 	Annotations: bim:Tema "Segmento do Produto"@pt
 	Annotations: bim:Disciplina "Produção"@pt
-	Annotations: bim:Chave "Key-FABR-137"
+	Annotations: bim:Chave "Key-FABR-135"
 	Annotations: bim:CódigoABNT "[ 3E.40 ]"
 	SubClassOf: bim:Segmento.do.Produto
 
@@ -2180,7 +3220,7 @@ Class: bim:Produto.de.Esgoto.Predial
 	Annotations: bim:Espécie "Segmentos dos Produto"@pt
 	Annotations: bim:Tema "Segmento do Produto"@pt
 	Annotations: bim:Disciplina "Produção"@pt
-	Annotations: bim:Chave "Key-FABR-138"
+	Annotations: bim:Chave "Key-FABR-136"
 	Annotations: bim:CódigoABNT "[ 3E.42 ]"
 	SubClassOf: bim:Segmento.do.Produto
 
@@ -2194,7 +3234,7 @@ Class: bim:Produto.de.Esgoto.Urbano
 	Annotations: bim:Espécie "Segmentos dos Produto"@pt
 	Annotations: bim:Tema "Segmento do Produto"@pt
 	Annotations: bim:Disciplina "Produção"@pt
-	Annotations: bim:Chave "Key-FABR-139"
+	Annotations: bim:Chave "Key-FABR-137"
 	Annotations: bim:CódigoABNT "[ 3E.44 ]"
 	SubClassOf: bim:Segmento.do.Produto
 
@@ -2208,7 +3248,7 @@ Class: bim:Produto.de.Resíduo
 	Annotations: bim:Espécie "Segmentos dos Produto"@pt
 	Annotations: bim:Tema "Segmento do Produto"@pt
 	Annotations: bim:Disciplina "Produção"@pt
-	Annotations: bim:Chave "Key-FABR-140"
+	Annotations: bim:Chave "Key-FABR-138"
 	Annotations: bim:CódigoABNT "[ 3E.48 ]"
 	SubClassOf: bim:Segmento.do.Produto
 
@@ -2222,7 +3262,7 @@ Class: bim:Produto.de.Refrigeração
 	Annotations: bim:Espécie "Segmentos dos Produto"@pt
 	Annotations: bim:Tema "Segmento do Produto"@pt
 	Annotations: bim:Disciplina "Produção"@pt
-	Annotations: bim:Chave "Key-FABR-141"
+	Annotations: bim:Chave "Key-FABR-139"
 	Annotations: bim:CódigoABNT "[ 3E.50 ]"
 	SubClassOf: bim:Segmento.do.Produto
 
@@ -2236,7 +3276,7 @@ Class: bim:Produto.de.Aquecimento
 	Annotations: bim:Espécie "Segmentos dos Produto"@pt
 	Annotations: bim:Tema "Segmento do Produto"@pt
 	Annotations: bim:Disciplina "Produção"@pt
-	Annotations: bim:Chave "Key-FABR-142"
+	Annotations: bim:Chave "Key-FABR-140"
 	Annotations: bim:CódigoABNT "[ 3E.52 ]"
 	SubClassOf: bim:Segmento.do.Produto
 
@@ -2250,7 +3290,7 @@ Class: bim:Produto.de.Gases
 	Annotations: bim:Espécie "Segmentos dos Produto"@pt
 	Annotations: bim:Tema "Segmento do Produto"@pt
 	Annotations: bim:Disciplina "Produção"@pt
-	Annotations: bim:Chave "Key-FABR-143"
+	Annotations: bim:Chave "Key-FABR-141"
 	Annotations: bim:CódigoABNT "[ 3E.54 ]"
 	SubClassOf: bim:Segmento.do.Produto
 
@@ -2264,7 +3304,7 @@ Class: bim:Produto.de.Mobiliário
 	Annotations: bim:Espécie "Segmentos dos Produto"@pt
 	Annotations: bim:Tema "Segmento do Produto"@pt
 	Annotations: bim:Disciplina "Produção"@pt
-	Annotations: bim:Chave "Key-FABR-144"
+	Annotations: bim:Chave "Key-FABR-142"
 	Annotations: bim:CódigoABNT "[ 3E.56 ]"
 	SubClassOf: bim:Segmento.do.Produto
 
@@ -2278,7 +3318,7 @@ Class: bim:Produto.de.Automação
 	Annotations: bim:Espécie "Segmentos dos Produto"@pt
 	Annotations: bim:Tema "Segmento do Produto"@pt
 	Annotations: bim:Disciplina "Produção"@pt
-	Annotations: bim:Chave "Key-FABR-145"
+	Annotations: bim:Chave "Key-FABR-143"
 	Annotations: bim:CódigoABNT "[ 3E.58 ]"
 	SubClassOf: bim:Segmento.do.Produto
 
@@ -2292,7 +3332,7 @@ Class: bim:Produto.de.Proteção.de.Descargas
 	Annotations: bim:Espécie "Segmentos dos Produto"@pt
 	Annotations: bim:Tema "Segmento do Produto"@pt
 	Annotations: bim:Disciplina "Produção"@pt
-	Annotations: bim:Chave "Key-FABR-146"
+	Annotations: bim:Chave "Key-FABR-144"
 	Annotations: bim:CódigoABNT "[ 3E.60 ]"
 	SubClassOf: bim:Segmento.do.Produto
 
@@ -2306,7 +3346,7 @@ Class: bim:Produto.de.Proteção.de.Incêndio
 	Annotations: bim:Espécie "Segmentos dos Produto"@pt
 	Annotations: bim:Tema "Segmento do Produto"@pt
 	Annotations: bim:Disciplina "Produção"@pt
-	Annotations: bim:Chave "Key-FABR-147"
+	Annotations: bim:Chave "Key-FABR-145"
 	Annotations: bim:CódigoABNT "[ 3E.62 ]"
 	SubClassOf: bim:Segmento.do.Produto
 
@@ -2320,7 +3360,7 @@ Class: bim:Produto.de.Segurança.Patrimonial
 	Annotations: bim:Espécie "Segmentos dos Produto"@pt
 	Annotations: bim:Tema "Segmento do Produto"@pt
 	Annotations: bim:Disciplina "Produção"@pt
-	Annotations: bim:Chave "Key-FABR-148"
+	Annotations: bim:Chave "Key-FABR-146"
 	Annotations: bim:CódigoABNT "[ 3E.64 ]"
 	SubClassOf: bim:Segmento.do.Produto
 
@@ -2328,19 +3368,19 @@ Class: bim:Projeto
 	SubClassOf: bim:BIM
 
 
-Class: bim:De.Especificação
-	Annotations: bim:Info "De.Especificação"@pt
+Class: bim:De.Compras
+	Annotations: bim:Info "De.Compras"@pt
 	SubClassOf: bim:Projeto
 
 
-Class: bim:Especificação.Material
-	Annotations: bim:Info "Especificação Material"@pt
-	SubClassOf: bim:De.Especificação
+Class: bim:Compras.Materiais
+	Annotations: bim:Info "Compras Materiais"@pt
+	SubClassOf: bim:De.Compras
 
 
 Class: bim:Produtos
 	Annotations: bim:Info "Produtos"@pt
-	SubClassOf: bim:Especificação.Material
+	SubClassOf: bim:Compras.Materiais
 
 
 Class: bim:Produto
@@ -2348,18 +3388,18 @@ Class: bim:Produto
 	Annotations: bim:Definição "É um produto especificado para o projeto."@pt
 	Annotations: bim:Definición "Es un producto especificado para el proyecto."@es
 	Annotations: bim:Definition "It is a product specified for the project."@en
-	Annotations: bim:Natureza "De Especificação"@pt
-	Annotations: bim:Espécie "Especificação Material"@pt
+	Annotations: bim:Natureza "De Compras"@pt
+	Annotations: bim:Espécie "Compras Materiais"@pt
 	Annotations: bim:Tema "Produtos"@pt
 	Annotations: bim:Disciplina "Produção"@pt
-	Annotations: bim:Chave "Key-FABR-149"
+	Annotations: bim:Chave "Key-FABR-147"
 	Annotations: bim:CódigoABNT "[ 3E.64 ]"
 	SubClassOf: bim:Produtos
 
 
 Class: bim:Produtores
 	Annotations: bim:Info "Produtores"@pt
-	SubClassOf: bim:Especificação.Material
+	SubClassOf: bim:Compras.Materiais
 
 
 Class: bim:Produtor
@@ -2367,106 +3407,13 @@ Class: bim:Produtor
 	Annotations: bim:Definição "É um produtor, vendedor ou fornecedos que atuou para o projeto."@pt
 	Annotations: bim:Definición "Es un productor, vendedor o proveedor que actuó para el proyecto."@es
 	Annotations: bim:Definition "It is a producer, seller or supplier who acted for the project."@en
-	Annotations: bim:Natureza "De Especificação"@pt
-	Annotations: bim:Espécie "Especificação Material"@pt
+	Annotations: bim:Natureza "De Compras"@pt
+	Annotations: bim:Espécie "Compras Materiais"@pt
 	Annotations: bim:Tema "Produtores"@pt
 	Annotations: bim:Disciplina "Produção"@pt
-	Annotations: bim:Chave "Key-FABR-150"
+	Annotations: bim:Chave "Key-FABR-148"
 	Annotations: bim:CódigoABNT "[ 3E.64 ]"
 	SubClassOf: bim:Produtores
-
-Class: bim:API
-	SubClassOf: bim:BIM
-
-
-Class: bim:API.Plataforma
-	Annotations: bim:Info "API.Plataforma"@pt
-	SubClassOf: bim:API
-
-
-Class: bim:API.Macros
-	Annotations: bim:Info "API.Macros"@pt
-	SubClassOf: bim:API.Plataforma
-
-
-Class: bim:API.Método
-	Annotations: bim:Info "API Método"@pt
-	SubClassOf: bim:API.Macros
-
-
-Class: bim:Função.Auxiliar
-	Annotations: bim:Info "Função Auxiliar"@pt
-	Annotations: bim:Definição "Define uma Função Auxiliar (helper) numa aplicação"@pt
-	Annotations: bim:Definición "Defina un rol de ayudante en una aplicación"@es
-	Annotations: bim:Definition "Define a Helper Role in an application"@en
-	Annotations: bim:Natureza "API Plataforma"@pt
-	Annotations: bim:Espécie "API Macros"@pt
-	Annotations: bim:Tema "API Método"@pt
-	Annotations: bim:Disciplina "Hospitalar Público"@pt
-	Annotations: bim:Chave "Key-SUS-151"
-	SubClassOf: bim:API.Método
-
-
-Class: bim:Função.Global
-	Annotations: bim:Info "Função Global"@pt
-	Annotations: bim:Definição "Define uma Função Global numa aplicação"@pt
-	Annotations: bim:Definición "Defina un rol global en una aplicación"@es
-	Annotations: bim:Definition "Define a Global Role in an application"@en
-	Annotations: bim:Natureza "API Plataforma"@pt
-	Annotations: bim:Espécie "API Macros"@pt
-	Annotations: bim:Tema "API Método"@pt
-	Annotations: bim:Disciplina "Hospitalar Público"@pt
-	Annotations: bim:Chave "Key-SUS-152"
-	SubClassOf: bim:API.Método
-
-
-Class: bim:Função.Local
-	Annotations: bim:Info "Função Local"@pt
-	Annotations: bim:Definição "Define uma Função Local numa aplicação"@pt
-	Annotations: bim:Definición "Defina un rol local en una aplicación"@es
-	Annotations: bim:Definition "Define a Local Role in an application"@en
-	Annotations: bim:Natureza "API Plataforma"@pt
-	Annotations: bim:Espécie "API Macros"@pt
-	Annotations: bim:Tema "API Método"@pt
-	Annotations: bim:Disciplina "Hospitalar Público"@pt
-	Annotations: bim:Chave "Key-SUS-153"
-	SubClassOf: bim:API.Método
-
-
-Class: bim:Função.Filtro
-	Annotations: bim:Info "Função Filtro"@pt
-	Annotations: bim:Definição "Define uma Função para filtrar objetos numa aplicação"@pt
-	Annotations: bim:Definición "Defina una función para filtrar objetos en una aplicación"@es
-	Annotations: bim:Definition "Define a Function to filter objects in an application"@en
-	Annotations: bim:Natureza "API Plataforma"@pt
-	Annotations: bim:Espécie "API Macros"@pt
-	Annotations: bim:Tema "API Método"@pt
-	Annotations: bim:Disciplina "Hospitalar Público"@pt
-	Annotations: bim:Chave "Key-SUS-154"
-	SubClassOf: bim:API.Método
-
-
-Class: bim:API.Macros.Visuais
-	Annotations: bim:Info "API.Macros.Visuais"@pt
-	SubClassOf: bim:API.Plataforma
-
-
-Class: bim:API.Método.Visual
-	Annotations: bim:Info "API Método Visual"@pt
-	SubClassOf: bim:API.Macros.Visuais
-
-
-Class: bim:Bloco.de.Código
-	Annotations: bim:Info "Bloco de Código"@pt
-	Annotations: bim:Definição "Define um Código escrito em sistemas de programação visual"@pt
-	Annotations: bim:Definición "Define un código escrito en sistemas de programación visual"@es
-	Annotations: bim:Definition "Defines a Code written in visual programming systems"@en
-	Annotations: bim:Natureza "API Plataforma"@pt
-	Annotations: bim:Espécie "API Macros Visuais"@pt
-	Annotations: bim:Tema "API Método Visual"@pt
-	Annotations: bim:Disciplina "Hospitalar Público"@pt
-	Annotations: bim:Chave "Key-SUS-155"
-	SubClassOf: bim:API.Método.Visual
 
 #################################################################
 #     Indivíduos em Sintaxe Manchester                           
@@ -2477,32 +3424,32 @@ Individual: bim:Prj.Projeto.01
 	Facts: bim:descrição "Especificaçõs do projeto Prj.Nome.01."
 
 Individual: bim:Prj.Catálogo
-	Types: bim:Especificação.Material
+	Types: bim:De.Compras
 	Facts: bim:é.pertencente.a bim:Prj.Projeto.01
 	Facts: bim:descrição "Especificação do Catálogo de Fabricante de produtos usados no projeto Prj.Nome.01."
 
 Individual: bim:Peças.Sanitárias
-	Types: bim:Especificação.Material
+	Types: bim:Compras.Materiais
 	Facts: bim:é.pertencente.a bim:Prj.Catálogo
 	Facts: bim:descrição "Especificação do Catálogo de Fabricante de peças sanitárias usadas no projeto."
 
 Individual: bim:Peças.Estruturais
-	Types: bim:Especificação.Material
+	Types: bim:Compras.Materiais
 	Facts: bim:é.pertencente.a bim:Prj.Catálogo
 	Facts: bim:descrição "Especificação do Catálogo de Fabricante de peças estruturais usadas no projeto."
 
 Individual: bim:Peças.Mobiliário
-	Types: bim:Especificação.Material
+	Types: bim:Compras.Materiais
 	Facts: bim:é.pertencente.a bim:Prj.Catálogo
 	Facts: bim:descrição "Especificação do Catálogo de Fabricante de mobiliários usados no projeto."
 
 Individual: bim:Peças.Hidráulicas
-	Types: bim:Especificação.Material
+	Types: bim:Compras.Materiais
 	Facts: bim:é.pertencente.a bim:Prj.Catálogo
 	Facts: bim:descrição "Especificação do Catálogo de Fabricante de peças hidráulicas usadas no projeto."
 
 Individual: bim:Equipamentos.Saúde
-	Types: bim:Especificação.Material
+	Types: bim:Compras.Materiais
 	Facts: bim:é.pertencente.a bim:Prj.Catálogo
 	Facts: bim:descrição "Especificação do Catálogo de Fabricante de equipamentos hospitalares usados no projeto."
 
@@ -2682,41 +3629,6 @@ Individual: bim:Sodimac
 	Facts: bim:é.pertencente.a bim:Prj.Catálogo
 	Facts: bim:descrição "Loja de materiais de construção."
 	Facts: bim:endereço.website "https://www.sodimac.com.br"
-
-Individual: bim:API_Ambiente
-	Types: bim:Função.Filtro
-	Facts: bim:descrição "Individuo indicador de método API para selecionar ambientes do projeto"
-	Facts: bim:tema "API"
-	Facts: bim:subtema "Elementos Ambientes"
-	Facts: bim:método.revit "[ Ambientes ]"
-
-Individual: bim:API_Andar
-	Types: bim:Função.Filtro
-	Facts: bim:descrição "Individuo indicador de método API para selecionar andares do projeto"
-	Facts: bim:tema "API"
-	Facts: bim:subtema "Elementos Andares"
-	Facts: bim:método.revit "[ Pavimentos ]"
-
-Individual: bim:API_Instância
-	Types: bim:Função.Filtro
-	Facts: bim:descrição "Individuo indicador de método API para selecionar instâncias do projeto"
-	Facts: bim:tema "API"
-	Facts: bim:subtema "Elementos Instanciados"
-	Facts: bim:método.revit "[ Elementos ]"
-
-Individual: bim:API_Simbolo
-	Types: bim:Função.Filtro
-	Facts: bim:descrição "Individuo indicador de método API para selecionar elementos tipificados do projeto"
-	Facts: bim:tema "API"
-	Facts: bim:subtema "Elementos Tipificados"
-	Facts: bim:método.revit "[ Tipos ]"
-
-Individual: bim:API_Material
-	Types: bim:Função.Filtro
-	Facts: bim:descrição "Individuo indicador de método API para selecionar materiais do projeto"
-	Facts: bim:tema "API"
-	Facts: bim:subtema "Elementos Materiais"
-	Facts: bim:método.revit "[ Materiais ]"
 
 #################################################################
 #     Propriedades de Objetos e Dados em Sintaxe Manchester      
@@ -8228,7 +9140,7 @@ ObjectProperty: bim:é.negar
 	SubPropertyOf: bim:p.atuar
 	domain: bim:BIM
 	Annotations: bim:Info "Propriedade destinada a atuar: é.negar"@pt
-	Annotations: bim:Chave "d.atuar.243"
+	Annotations: bim:Chave "d.atuar.244"
 	Annotations: bim:Ação "Ação de atuar"@pt
 	Annotations: bim:Definição "Declara que o grupo contém ações, elementos ou parâmetros destinados a especificar os fluxos de operações de negociação."@pt
 	Annotations: bim:Definición "Declara que el grupo contiene acciones, elementos o parámetros destinados a especificar los flujos de operaciones de negociación."@es
@@ -8244,7 +9156,7 @@ DataProperty: bim:negar
 	SubPropertyOf: bim:d.atuar
 	range: rdfs:Literal or xsd:string
 	Annotations: bim:Info "Dado para atuar: negar -- Formatado como (rdfs:Literal or xsd:string)"@pt
-	Annotations: bim:Chave "d.atuar.243"
+	Annotations: bim:Chave "d.atuar.244"
 	Annotations: bim:Ação "Ação de atuar"@pt
 	Annotations: bim:Definição "Declara que o grupo contém ações, elementos ou parâmetros destinados a especificar os fluxos de operações de negociação."@pt
 	Annotations: bim:Definición "Declara que el grupo contiene acciones, elementos o parámetros destinados a especificar los flujos de operaciones de negociación."@es
@@ -8259,7 +9171,7 @@ ObjectProperty: bim:é.nomear
 	SubPropertyOf: bim:p.atuar
 	domain: bim:BIM
 	Annotations: bim:Info "Propriedade destinada a atuar: é.nomear"@pt
-	Annotations: bim:Chave "d.atuar.245"
+	Annotations: bim:Chave "d.atuar.246"
 	Annotations: bim:Ação "Ação de atuar"@pt
 	Annotations: bim:Definição "Declara que o grupo contém ações, elementos ou parâmetros destinados a dar nome a objetos ou pessoas."@pt
 	Annotations: bim:Definición "Declara que el grupo contiene acciones, elementos o parámetros destinados a nombrar objetos o personas."@es
@@ -8275,7 +9187,7 @@ DataProperty: bim:nomear
 	SubPropertyOf: bim:d.atuar
 	range: rdfs:Literal or xsd:string
 	Annotations: bim:Info "Dado para atuar: nomear -- Formatado como (rdfs:Literal or xsd:string)"@pt
-	Annotations: bim:Chave "d.atuar.245"
+	Annotations: bim:Chave "d.atuar.246"
 	Annotations: bim:Ação "Ação de atuar"@pt
 	Annotations: bim:Definição "Declara que o grupo contém ações, elementos ou parâmetros destinados a dar nome a objetos ou pessoas."@pt
 	Annotations: bim:Definición "Declara que el grupo contiene acciones, elementos o parámetros destinados a nombrar objetos o personas."@es
@@ -8290,7 +9202,7 @@ ObjectProperty: bim:é.pagar
 	SubPropertyOf: bim:p.atuar
 	domain: bim:BIM
 	Annotations: bim:Info "Propriedade destinada a atuar: é.pagar"@pt
-	Annotations: bim:Chave "d.atuar.251"
+	Annotations: bim:Chave "d.atuar.252"
 	Annotations: bim:Ação "Ação de atuar"@pt
 	Annotations: bim:Definição "Declara que o grupo contém ações, elementos ou parâmetros destinados a especificar os fluxos de pagamentos."@pt
 	Annotations: bim:Definición "Declara que el grupo contiene acciones, elementos o parámetros destinados a especificar flujos de pago."@es
@@ -8306,7 +9218,7 @@ DataProperty: bim:pagar
 	SubPropertyOf: bim:d.atuar
 	range: rdfs:Literal or xsd:string
 	Annotations: bim:Info "Dado para atuar: pagar -- Formatado como (rdfs:Literal or xsd:string)"@pt
-	Annotations: bim:Chave "d.atuar.251"
+	Annotations: bim:Chave "d.atuar.252"
 	Annotations: bim:Ação "Ação de atuar"@pt
 	Annotations: bim:Definição "Declara que o grupo contém ações, elementos ou parâmetros destinados a especificar os fluxos de pagamentos."@pt
 	Annotations: bim:Definición "Declara que el grupo contiene acciones, elementos o parámetros destinados a especificar flujos de pago."@es
@@ -8321,7 +9233,7 @@ ObjectProperty: bim:é.pedir
 	SubPropertyOf: bim:p.atuar
 	domain: bim:BIM
 	Annotations: bim:Info "Propriedade destinada a atuar: é.pedir"@pt
-	Annotations: bim:Chave "d.atuar.254"
+	Annotations: bim:Chave "d.atuar.255"
 	Annotations: bim:Ação "Ação de atuar"@pt
 	Annotations: bim:Definição "Declara que o grupo contém ações, elementos ou parâmetros destinados a efetuar pedidos."@pt
 	Annotations: bim:Definición "Declara que el grupo contiene acciones, elementos o parámetros destinados a efectuar pedidos."@es
@@ -8337,7 +9249,7 @@ DataProperty: bim:pedir
 	SubPropertyOf: bim:d.atuar
 	range: rdfs:Literal or xsd:string
 	Annotations: bim:Info "Dado para atuar: pedir -- Formatado como (rdfs:Literal or xsd:string)"@pt
-	Annotations: bim:Chave "d.atuar.254"
+	Annotations: bim:Chave "d.atuar.255"
 	Annotations: bim:Ação "Ação de atuar"@pt
 	Annotations: bim:Definição "Declara que o grupo contém ações, elementos ou parâmetros destinados a efetuar pedidos."@pt
 	Annotations: bim:Definición "Declara que el grupo contiene acciones, elementos o parámetros destinados a efectuar pedidos."@es
@@ -8352,7 +9264,7 @@ ObjectProperty: bim:é.permitir
 	SubPropertyOf: bim:p.atuar
 	domain: bim:BIM
 	Annotations: bim:Info "Propriedade destinada a atuar: é.permitir"@pt
-	Annotations: bim:Chave "d.atuar.257"
+	Annotations: bim:Chave "d.atuar.258"
 	Annotations: bim:Ação "Ação de atuar"@pt
 	Annotations: bim:Definição "Declara que o grupo contém ações, elementos ou parâmetros destinados a especificar permissões necessárias outorgadas por autorizades."@pt
 	Annotations: bim:Definición "Declara que el grupo contiene acciones, elementos o parámetros destinados a especificar permisos necesarios concedidos por los autores."@es
@@ -8368,7 +9280,7 @@ DataProperty: bim:permitir
 	SubPropertyOf: bim:d.atuar
 	range: rdfs:Literal or xsd:string
 	Annotations: bim:Info "Dado para atuar: permitir -- Formatado como (rdfs:Literal or xsd:string)"@pt
-	Annotations: bim:Chave "d.atuar.257"
+	Annotations: bim:Chave "d.atuar.258"
 	Annotations: bim:Ação "Ação de atuar"@pt
 	Annotations: bim:Definição "Declara que o grupo contém ações, elementos ou parâmetros destinados a especificar permissões necessárias outorgadas por autorizades."@pt
 	Annotations: bim:Definición "Declara que el grupo contiene acciones, elementos o parámetros destinados a especificar permisos necesarios concedidos por los autores."@es
@@ -8383,7 +9295,7 @@ ObjectProperty: bim:é.planejar
 	SubPropertyOf: bim:p.atuar
 	domain: bim:BIM
 	Annotations: bim:Info "Propriedade destinada a atuar: é.planejar"@pt
-	Annotations: bim:Chave "d.atuar.260"
+	Annotations: bim:Chave "d.atuar.261"
 	Annotations: bim:Ação "Ação de atuar"@pt
 	Annotations: bim:Definição "Declara que o grupo contém ações, elementos ou parâmetros destinados a especificar os fluxos de planejamento de eventos."@pt
 	Annotations: bim:Definición "Declara que el grupo contiene acciones, elementos o parámetros destinados a especificar flujos de planificación de eventos."@es
@@ -8399,7 +9311,7 @@ DataProperty: bim:planejar
 	SubPropertyOf: bim:d.atuar
 	range: rdfs:Literal or xsd:string
 	Annotations: bim:Info "Dado para atuar: planejar -- Formatado como (rdfs:Literal or xsd:string)"@pt
-	Annotations: bim:Chave "d.atuar.260"
+	Annotations: bim:Chave "d.atuar.261"
 	Annotations: bim:Ação "Ação de atuar"@pt
 	Annotations: bim:Definição "Declara que o grupo contém ações, elementos ou parâmetros destinados a especificar os fluxos de planejamento de eventos."@pt
 	Annotations: bim:Definición "Declara que el grupo contiene acciones, elementos o parámetros destinados a especificar flujos de planificación de eventos."@es
@@ -8414,7 +9326,7 @@ ObjectProperty: bim:é.plantar
 	SubPropertyOf: bim:p.atuar
 	domain: bim:BIM
 	Annotations: bim:Info "Propriedade destinada a atuar: é.plantar"@pt
-	Annotations: bim:Chave "d.atuar.261"
+	Annotations: bim:Chave "d.atuar.262"
 	Annotations: bim:Ação "Ação de atuar"@pt
 	Annotations: bim:Definição "Declara que o grupo contém ações, elementos ou parâmetros destinados a especificar operações de plantios em projetos paisagísticos."@pt
 	Annotations: bim:Definición "Declara que el grupo contiene acciones, elementos o parámetros destinados a especificar operaciones de plantación en proyectos paisajísticos."@es
@@ -8430,7 +9342,7 @@ DataProperty: bim:plantar
 	SubPropertyOf: bim:d.atuar
 	range: rdfs:Literal or xsd:string
 	Annotations: bim:Info "Dado para atuar: plantar -- Formatado como (rdfs:Literal or xsd:string)"@pt
-	Annotations: bim:Chave "d.atuar.261"
+	Annotations: bim:Chave "d.atuar.262"
 	Annotations: bim:Ação "Ação de atuar"@pt
 	Annotations: bim:Definição "Declara que o grupo contém ações, elementos ou parâmetros destinados a especificar operações de plantios em projetos paisagísticos."@pt
 	Annotations: bim:Definición "Declara que el grupo contiene acciones, elementos o parámetros destinados a especificar operaciones de plantación en proyectos paisajísticos."@es
@@ -8445,7 +9357,7 @@ ObjectProperty: bim:é.posicionar
 	SubPropertyOf: bim:p.atuar
 	domain: bim:BIM
 	Annotations: bim:Info "Propriedade destinada a atuar: é.posicionar"@pt
-	Annotations: bim:Chave "d.atuar.262"
+	Annotations: bim:Chave "d.atuar.263"
 	Annotations: bim:Ação "Ação de atuar"@pt
 	Annotations: bim:Definição "Declara que o grupo contém ações, elementos ou parâmetros destinados a especificar o posicionamento relativo dos elementos."@pt
 	Annotations: bim:Definición "Declara que el grupo contiene acciones, elementos o parámetros destinados a especificar la colocación relativa de los elementos."@es
@@ -8461,7 +9373,7 @@ DataProperty: bim:posicionar
 	SubPropertyOf: bim:d.atuar
 	range: rdfs:Literal or xsd:string
 	Annotations: bim:Info "Dado para atuar: posicionar -- Formatado como (rdfs:Literal or xsd:string)"@pt
-	Annotations: bim:Chave "d.atuar.262"
+	Annotations: bim:Chave "d.atuar.263"
 	Annotations: bim:Ação "Ação de atuar"@pt
 	Annotations: bim:Definição "Declara que o grupo contém ações, elementos ou parâmetros destinados a especificar o posicionamento relativo dos elementos."@pt
 	Annotations: bim:Definición "Declara que el grupo contiene acciones, elementos o parámetros destinados a especificar la colocación relativa de los elementos."@es
@@ -8476,7 +9388,7 @@ ObjectProperty: bim:é.predimensionar
 	SubPropertyOf: bim:p.atuar
 	domain: bim:BIM
 	Annotations: bim:Info "Propriedade destinada a atuar: é.predimensionar"@pt
-	Annotations: bim:Chave "d.atuar.263"
+	Annotations: bim:Chave "d.atuar.264"
 	Annotations: bim:Ação "Ação de atuar"@pt
 	Annotations: bim:Definição "Declara que o grupo contém ações, elementos ou parâmetros destinados a realizar o predimensionamento de elementos."@pt
 	Annotations: bim:Definición "Declara que el grupo contiene acciones, elementos o parámetros destinados a realizar el predimensionamiento de elementos."@es
@@ -8492,7 +9404,7 @@ DataProperty: bim:predimensionar
 	SubPropertyOf: bim:d.atuar
 	range: rdfs:Literal or xsd:string
 	Annotations: bim:Info "Dado para atuar: predimensionar -- Formatado como (rdfs:Literal or xsd:string)"@pt
-	Annotations: bim:Chave "d.atuar.263"
+	Annotations: bim:Chave "d.atuar.264"
 	Annotations: bim:Ação "Ação de atuar"@pt
 	Annotations: bim:Definição "Declara que o grupo contém ações, elementos ou parâmetros destinados a realizar o predimensionamento de elementos."@pt
 	Annotations: bim:Definición "Declara que el grupo contiene acciones, elementos o parámetros destinados a realizar el predimensionamiento de elementos."@es
@@ -8507,7 +9419,7 @@ ObjectProperty: bim:é.projetar
 	SubPropertyOf: bim:p.atuar
 	domain: bim:BIM
 	Annotations: bim:Info "Propriedade destinada a atuar: é.projetar"@pt
-	Annotations: bim:Chave "d.atuar.269"
+	Annotations: bim:Chave "d.atuar.270"
 	Annotations: bim:Ação "Ação de atuar"@pt
 	Annotations: bim:Definição "Declara que o grupo contém ações, elementos ou parâmetros destinados a especificar os fluxos projetuais."@pt
 	Annotations: bim:Definición "Declara que el grupo contiene acciones, elementos o parámetros destinados a especificar los flujos de diseño."@es
@@ -8523,7 +9435,7 @@ DataProperty: bim:projetar
 	SubPropertyOf: bim:d.atuar
 	range: rdfs:Literal or xsd:string
 	Annotations: bim:Info "Dado para atuar: projetar -- Formatado como (rdfs:Literal or xsd:string)"@pt
-	Annotations: bim:Chave "d.atuar.269"
+	Annotations: bim:Chave "d.atuar.270"
 	Annotations: bim:Ação "Ação de atuar"@pt
 	Annotations: bim:Definição "Declara que o grupo contém ações, elementos ou parâmetros destinados a especificar os fluxos projetuais."@pt
 	Annotations: bim:Definición "Declara que el grupo contiene acciones, elementos o parámetros destinados a especificar los flujos de diseño."@es
@@ -8538,7 +9450,7 @@ ObjectProperty: bim:é.resistir
 	SubPropertyOf: bim:p.atuar
 	domain: bim:BIM
 	Annotations: bim:Info "Propriedade destinada a atuar: é.resistir"@pt
-	Annotations: bim:Chave "d.atuar.282"
+	Annotations: bim:Chave "d.atuar.283"
 	Annotations: bim:Ação "Ação de atuar"@pt
 	Annotations: bim:Definição "Declara que o grupo contém ações, elementos ou parâmetros destinados a especificar a resistência de elementos estruturais."@pt
 	Annotations: bim:Definición "Declara que el grupo contiene acciones, elementos o parámetros destinados a especificar la resistencia de los elementos estructurales."@es
@@ -8554,7 +9466,7 @@ DataProperty: bim:resistir
 	SubPropertyOf: bim:d.atuar
 	range: rdfs:Literal or xsd:string
 	Annotations: bim:Info "Dado para atuar: resistir -- Formatado como (rdfs:Literal or xsd:string)"@pt
-	Annotations: bim:Chave "d.atuar.282"
+	Annotations: bim:Chave "d.atuar.283"
 	Annotations: bim:Ação "Ação de atuar"@pt
 	Annotations: bim:Definição "Declara que o grupo contém ações, elementos ou parâmetros destinados a especificar a resistência de elementos estruturais."@pt
 	Annotations: bim:Definición "Declara que el grupo contiene acciones, elementos o parámetros destinados a especificar la resistencia de los elementos estructurales."@es
@@ -8569,7 +9481,7 @@ ObjectProperty: bim:é.solicitar
 	SubPropertyOf: bim:p.atuar
 	domain: bim:BIM
 	Annotations: bim:Info "Propriedade destinada a atuar: é.solicitar"@pt
-	Annotations: bim:Chave "d.atuar.293"
+	Annotations: bim:Chave "d.atuar.294"
 	Annotations: bim:Ação "Ação de atuar"@pt
 	Annotations: bim:Definição "Declara que o grupo contém ações, elementos ou parâmetros destinados a especificar ações de solicitação."@pt
 	Annotations: bim:Definición "Declara que el grupo contiene acciones, elementos o parámetros destinados a especificar acciones de solicitación."@es
@@ -8585,7 +9497,7 @@ DataProperty: bim:solicitar
 	SubPropertyOf: bim:d.atuar
 	range: rdfs:Literal or xsd:string
 	Annotations: bim:Info "Dado para atuar: solicitar -- Formatado como (rdfs:Literal or xsd:string)"@pt
-	Annotations: bim:Chave "d.atuar.293"
+	Annotations: bim:Chave "d.atuar.294"
 	Annotations: bim:Ação "Ação de atuar"@pt
 	Annotations: bim:Definição "Declara que o grupo contém ações, elementos ou parâmetros destinados a especificar ações de solicitação."@pt
 	Annotations: bim:Definición "Declara que el grupo contiene acciones, elementos o parámetros destinados a especificar acciones de solicitación."@es
@@ -8600,7 +9512,7 @@ ObjectProperty: bim:é.suportar
 	SubPropertyOf: bim:p.atuar
 	domain: bim:BIM
 	Annotations: bim:Info "Propriedade destinada a atuar: é.suportar"@pt
-	Annotations: bim:Chave "d.atuar.297"
+	Annotations: bim:Chave "d.atuar.298"
 	Annotations: bim:Ação "Ação de atuar"@pt
 	Annotations: bim:Definição "Declara que o grupo contém ações, elementos ou parâmetros destinados a especificar elementos de suporte estrutural e não estrutural."@pt
 	Annotations: bim:Definición "Declara que el grupo contiene acciones, elementos o parámetros destinados a especificar elementos de soporte estructurales y no estructurales."@es
@@ -8616,7 +9528,7 @@ DataProperty: bim:suportar
 	SubPropertyOf: bim:d.atuar
 	range: rdfs:Literal or xsd:string
 	Annotations: bim:Info "Dado para atuar: suportar -- Formatado como (rdfs:Literal or xsd:string)"@pt
-	Annotations: bim:Chave "d.atuar.297"
+	Annotations: bim:Chave "d.atuar.298"
 	Annotations: bim:Ação "Ação de atuar"@pt
 	Annotations: bim:Definição "Declara que o grupo contém ações, elementos ou parâmetros destinados a especificar elementos de suporte estrutural e não estrutural."@pt
 	Annotations: bim:Definición "Declara que el grupo contiene acciones, elementos o parámetros destinados a especificar elementos de soporte estructurales y no estructurales."@es
@@ -8631,7 +9543,7 @@ ObjectProperty: bim:é.testar
 	SubPropertyOf: bim:p.atuar
 	domain: bim:BIM
 	Annotations: bim:Info "Propriedade destinada a atuar: é.testar"@pt
-	Annotations: bim:Chave "d.atuar.303"
+	Annotations: bim:Chave "d.atuar.304"
 	Annotations: bim:Ação "Ação de atuar"@pt
 	Annotations: bim:Definição "Declara que o grupo contém ações, elementos ou parâmetros destinados a especificar aspectos de diversos tipos de testes necessários à atividade projetual."@pt
 	Annotations: bim:Definición "Declara que el grupo contiene acciones, elementos o parámetros destinados a especificar aspectos de varios tipos de pruebas necesarias para la actividad de diseño."@es
@@ -8647,7 +9559,7 @@ DataProperty: bim:testar
 	SubPropertyOf: bim:d.atuar
 	range: rdfs:Literal or xsd:string
 	Annotations: bim:Info "Dado para atuar: testar -- Formatado como (rdfs:Literal or xsd:string)"@pt
-	Annotations: bim:Chave "d.atuar.303"
+	Annotations: bim:Chave "d.atuar.304"
 	Annotations: bim:Ação "Ação de atuar"@pt
 	Annotations: bim:Definição "Declara que o grupo contém ações, elementos ou parâmetros destinados a especificar aspectos de diversos tipos de testes necessários à atividade projetual."@pt
 	Annotations: bim:Definición "Declara que el grupo contiene acciones, elementos o parámetros destinados a especificar aspectos de varios tipos de pruebas necesarias para la actividad de diseño."@es
@@ -8662,7 +9574,7 @@ ObjectProperty: bim:é.verificar
 	SubPropertyOf: bim:p.atuar
 	domain: bim:BIM
 	Annotations: bim:Info "Propriedade destinada a atuar: é.verificar"@pt
-	Annotations: bim:Chave "d.atuar.313"
+	Annotations: bim:Chave "d.atuar.314"
 	Annotations: bim:Ação "Ação de atuar"@pt
 	Annotations: bim:Definição "Declara que o grupo contém ações, elementos ou parâmetros destinados a especificar os fluxos de verificação de projetos."@pt
 	Annotations: bim:Definición "Declara que el grupo contiene acciones, elementos o parámetros destinados a especificar flujos de verificación del proyecto."@es
@@ -8678,7 +9590,7 @@ DataProperty: bim:verificar
 	SubPropertyOf: bim:d.atuar
 	range: rdfs:Literal or xsd:string
 	Annotations: bim:Info "Dado para atuar: verificar -- Formatado como (rdfs:Literal or xsd:string)"@pt
-	Annotations: bim:Chave "d.atuar.313"
+	Annotations: bim:Chave "d.atuar.314"
 	Annotations: bim:Ação "Ação de atuar"@pt
 	Annotations: bim:Definição "Declara que o grupo contém ações, elementos ou parâmetros destinados a especificar os fluxos de verificação de projetos."@pt
 	Annotations: bim:Definición "Declara que el grupo contiene acciones, elementos o parámetros destinados a especificar flujos de verificación del proyecto."@es
@@ -10944,36 +11856,6 @@ ObjectProperty: bim:p.catalogar
 
 
 
-ObjectProperty: bim:é.subtema
-	SubPropertyOf: bim:p.catalogar
-	domain: bim:BIM
-	Annotations: bim:Info "Propriedade destinada a catalogar: é.subtema"@pt
-	Annotations: bim:Chave "d.catalogar.137"
-	Annotations: bim:Ação "Ação de catalogar"@pt
-	Annotations: bim:Definição "Declara o Subtema definido pelo fabricante de um determinado produto ou de um determinado tema."@pt
-	Annotations: bim:Definición "Declara el Subtema definido por el fabricante de un producto o tema concreto."@es
-	Annotations: bim:Definition "Declare the Sub-theme defined by the manufacturer of a particular product or a particular theme."@en
-
-DataProperty: bim:d.catalogar
-	SubPropertyOf: bim:BIMData
-
-
-
-DataProperty: bim:subtema
-	SubPropertyOf: bim:d.catalogar
-	range: rdfs:Literal or xsd:string
-	Annotations: bim:Info "Dado para catalogar: subtema -- Formatado como (rdfs:Literal or xsd:string)"@pt
-	Annotations: bim:Chave "d.catalogar.137"
-	Annotations: bim:Ação "Ação de catalogar"@pt
-	Annotations: bim:Definição "Declara o Subtema definido pelo fabricante de um determinado produto ou de um determinado tema."@pt
-	Annotations: bim:Definición "Declara el Subtema definido por el fabricante de un producto o tema concreto."@es
-	Annotations: bim:Definition "Declare the Sub-theme defined by the manufacturer of a particular product or a particular theme."@en
-
-ObjectProperty: bim:p.catalogar
-	SubPropertyOf: bim:BIMProp
-
-
-
 ObjectProperty: bim:é.substituída.por
 	SubPropertyOf: bim:p.catalogar
 	domain: bim:BIM
@@ -11030,36 +11912,6 @@ DataProperty: bim:substituído.por
 	Annotations: bim:Definição "Declara a Identificação de um elemento que substituiu outro elemento. A declaração Declara o elemento novo."@pt
 	Annotations: bim:Definición "Declara la identificación de un elemento que ha reemplazado a otro elemento. La Declara identifica el nuevo elemento."@es
 	Annotations: bim:Definition "Declare the identification of an element that has replaced another element. The declaration identifies the new element."@en
-
-ObjectProperty: bim:p.catalogar
-	SubPropertyOf: bim:BIMProp
-
-
-
-ObjectProperty: bim:é.tema
-	SubPropertyOf: bim:p.catalogar
-	domain: bim:BIM
-	Annotations: bim:Info "Propriedade destinada a catalogar: é.tema"@pt
-	Annotations: bim:Chave "d.catalogar.141"
-	Annotations: bim:Ação "Ação de catalogar"@pt
-	Annotations: bim:Definição "Declara o Tema definido pelo fabricante de um determinado produto."@pt
-	Annotations: bim:Definición "Declara el Tema definido por el fabricante de un producto en particular."@es
-	Annotations: bim:Definition "Declare Theme defined by the manufacturer of a particular product."@en
-
-DataProperty: bim:d.catalogar
-	SubPropertyOf: bim:BIMData
-
-
-
-DataProperty: bim:tema
-	SubPropertyOf: bim:d.catalogar
-	range: rdfs:Literal or xsd:string
-	Annotations: bim:Info "Dado para catalogar: tema -- Formatado como (rdfs:Literal or xsd:string)"@pt
-	Annotations: bim:Chave "d.catalogar.141"
-	Annotations: bim:Ação "Ação de catalogar"@pt
-	Annotations: bim:Definição "Declara o Tema definido pelo fabricante de um determinado produto."@pt
-	Annotations: bim:Definición "Declara el Tema definido por el fabricante de un producto en particular."@es
-	Annotations: bim:Definition "Declare Theme defined by the manufacturer of a particular product."@en
 
 ObjectProperty: bim:p.certificar
 	SubPropertyOf: bim:BIMProp
@@ -28825,6 +29677,68 @@ DataProperty: bim:está.em
 	Annotations: bim:Definição "Declara a posição ou o paradeiro de algo ou alguém."@pt
 	Annotations: bim:Definición "Declara la posición o el paradero de algo o alguien."@es
 	Annotations: bim:Definition "Declare the position or whereabouts of something or someone."@en
+
+ObjectProperty: bim:p.manter
+	SubPropertyOf: bim:BIMProp
+
+
+
+ObjectProperty: bim:é.plano.de.manutenção
+	SubPropertyOf: bim:p.manter
+	domain: bim:BIM
+	Annotations: bim:Info "Propriedade destinada a manter: é.plano.de.manutenção"@pt
+	Annotations: bim:Chave "d.manter.100"
+	Annotations: bim:Ação "Ação de manter"@pt
+	Annotations: bim:Definição "Declara que se trata de um plano de manutenção."@pt
+	Annotations: bim:Definición "Declara que es un plan de mantenimiento."@es
+	Annotations: bim:Definition "Declare that it is a maintenance plan."@en
+	EquivalentTo: bim:é.plano.pmoc
+
+DataProperty: bim:d.manter
+	SubPropertyOf: bim:BIMData
+
+
+
+DataProperty: bim:plano.de.manutenção
+	SubPropertyOf: bim:d.manter
+	range: rdfs:Literal or xsd:string
+	Annotations: bim:Info "Dado para manter: plano.de.manutenção -- Formatado como (rdfs:Literal or xsd:string)"@pt
+	Annotations: bim:Chave "d.manter.100"
+	Annotations: bim:Ação "Ação de manter"@pt
+	Annotations: bim:Definição "Declara que se trata de um plano de manutenção."@pt
+	Annotations: bim:Definición "Declara que es un plan de mantenimiento."@es
+	Annotations: bim:Definition "Declare that it is a maintenance plan."@en
+
+ObjectProperty: bim:p.manter
+	SubPropertyOf: bim:BIMProp
+
+
+
+ObjectProperty: bim:é.plano.pmoc
+	SubPropertyOf: bim:p.manter
+	domain: bim:BIM
+	Annotations: bim:Info "Propriedade destinada a manter: é.plano.pmoc"@pt
+	Annotations: bim:Chave "d.manter.101"
+	Annotations: bim:Ação "Ação de manter"@pt
+	Annotations: bim:Definição "Declara que se trata de um plano de manutenção, operação e controle para sistemas de climatização (Lei 13.589 de 2018). Deve cumprir os padrões de qualidade do ar (controle de poluentes físicos, químicos e biológicos) e as normas do projeto de instalação."@pt
+	Annotations: bim:Definición "Declara que es un plan de mantenimiento, operación y control para sistemas de control climático (Ley 13.589 de 2018). Debe cumplir con las normas de calidad del aire (control de contaminantes físicos, químicos y biológicos) y con la normativa del proyecto de instalación."@es
+	Annotations: bim:Definition "Declare that it is a maintenance, operation, and control plan for climate control systems (Law 13,589 of 2018). It must comply with air quality standards (control of physical, chemical, and biological pollutants) and the installation project regulations."@en
+	EquivalentTo: bim:é.plano.de.manutenção
+
+DataProperty: bim:d.manter
+	SubPropertyOf: bim:BIMData
+
+
+
+DataProperty: bim:plano.pmoc
+	SubPropertyOf: bim:d.manter
+	range: rdfs:Literal or xsd:string
+	Annotations: bim:Info "Dado para manter: plano.pmoc -- Formatado como (rdfs:Literal or xsd:string)"@pt
+	Annotations: bim:Chave "d.manter.101"
+	Annotations: bim:Ação "Ação de manter"@pt
+	Annotations: bim:Definição "Declara que se trata de um plano de manutenção, operação e controle para sistemas de climatização (Lei 13.589 de 2018). Deve cumprir os padrões de qualidade do ar (controle de poluentes físicos, químicos e biológicos) e as normas do projeto de instalação."@pt
+	Annotations: bim:Definición "Declara que es un plan de mantenimiento, operación y control para sistemas de control climático (Ley 13.589 de 2018). Debe cumplir con las normas de calidad del aire (control de contaminantes físicos, químicos y biológicos) y con la normativa del proyecto de instalación."@es
+	Annotations: bim:Definition "Declare that it is a maintenance, operation, and control plan for climate control systems (Law 13,589 of 2018). It must comply with air quality standards (control of physical, chemical, and biological pollutants) and the installation project regulations."@en
 
 ObjectProperty: bim:p.mapear
 	SubPropertyOf: bim:BIMProp
@@ -50021,11 +50935,259 @@ ObjectProperty: bim:p.temporalizar
 
 
 
+ObjectProperty: bim:é.evolução
+	SubPropertyOf: bim:p.temporalizar
+	domain: bim:BIM
+	Annotations: bim:Info "Propriedade destinada a temporalizar: é.evolução"@pt
+	Annotations: bim:Chave "d.temporalizar.105"
+	Annotations: bim:Ação "Ação de temporalizar"@pt
+	Annotations: bim:Definição "Declara que se trata de um documento ou elemento que descreve a evolução temporal de uma situação."@pt
+	Annotations: bim:Definición "Declara que es un documento o elemento que describe la evolución temporal de una situación."@es
+	Annotations: bim:Definition "Declare that it is a document or element that describes the temporal evolution of a situation."@en
+	EquivalentTo: bim:é.evolução.temporal
+
+DataProperty: bim:d.temporalizar
+	SubPropertyOf: bim:BIMData
+
+
+
+DataProperty: bim:evolução
+	SubPropertyOf: bim:d.temporalizar
+	range: xsd:duration
+	Annotations: bim:Info "Dado para temporalizar: evolução -- Formatado como (xsd:duration)"@pt
+	Annotations: bim:Chave "d.temporalizar.105"
+	Annotations: bim:Ação "Ação de temporalizar"@pt
+	Annotations: bim:Definição "Declara que se trata de um documento ou elemento que descreve a evolução temporal de uma situação."@pt
+	Annotations: bim:Definición "Declara que es un documento o elemento que describe la evolución temporal de una situación."@es
+	Annotations: bim:Definition "Declare that it is a document or element that describes the temporal evolution of a situation."@en
+
+ObjectProperty: bim:p.temporalizar
+	SubPropertyOf: bim:BIMProp
+
+
+
+ObjectProperty: bim:é.evolução.anual
+	SubPropertyOf: bim:p.temporalizar
+	domain: bim:BIM
+	Annotations: bim:Info "Propriedade destinada a temporalizar: é.evolução.anual"@pt
+	Annotations: bim:Chave "d.temporalizar.106"
+	Annotations: bim:Ação "Ação de temporalizar"@pt
+	Annotations: bim:Definição "Declara que se trata de um documento ou elemento que descreve a evolução temporal anual de uma situação."@pt
+	Annotations: bim:Definición "Declara que es un documento o elemento que describe la evolución temporal anual de una situación."@es
+	Annotations: bim:Definition "Declare that it is a document or element that describes the annual temporal evolution of a situation."@en
+	EquivalentTo: bim:é.evolução
+
+DataProperty: bim:d.temporalizar
+	SubPropertyOf: bim:BIMData
+
+
+
+DataProperty: bim:evolução.anual
+	SubPropertyOf: bim:d.temporalizar
+	range: xsd:duration
+	Annotations: bim:Info "Dado para temporalizar: evolução.anual -- Formatado como (xsd:duration)"@pt
+	Annotations: bim:Chave "d.temporalizar.106"
+	Annotations: bim:Ação "Ação de temporalizar"@pt
+	Annotations: bim:Definição "Declara que se trata de um documento ou elemento que descreve a evolução temporal anual de uma situação."@pt
+	Annotations: bim:Definición "Declara que es un documento o elemento que describe la evolución temporal anual de una situación."@es
+	Annotations: bim:Definition "Declare that it is a document or element that describes the annual temporal evolution of a situation."@en
+
+ObjectProperty: bim:p.temporalizar
+	SubPropertyOf: bim:BIMProp
+
+
+
+ObjectProperty: bim:é.evolução.mensal
+	SubPropertyOf: bim:p.temporalizar
+	domain: bim:BIM
+	Annotations: bim:Info "Propriedade destinada a temporalizar: é.evolução.mensal"@pt
+	Annotations: bim:Chave "d.temporalizar.107"
+	Annotations: bim:Ação "Ação de temporalizar"@pt
+	Annotations: bim:Definição "Declara que se trata de um documento ou elemento que descreve a evolução temporal mensal de uma situação."@pt
+	Annotations: bim:Definición "Declara que es un documento o elemento que describe la evolución temporal mensual de una situación."@es
+	Annotations: bim:Definition "Declare that it is a document or element that describes the monthly temporal evolution of a situation."@en
+	EquivalentTo: bim:é.evolução
+
+DataProperty: bim:d.temporalizar
+	SubPropertyOf: bim:BIMData
+
+
+
+DataProperty: bim:evolução.mensal
+	SubPropertyOf: bim:d.temporalizar
+	range: xsd:duration
+	Annotations: bim:Info "Dado para temporalizar: evolução.mensal -- Formatado como (xsd:duration)"@pt
+	Annotations: bim:Chave "d.temporalizar.107"
+	Annotations: bim:Ação "Ação de temporalizar"@pt
+	Annotations: bim:Definição "Declara que se trata de um documento ou elemento que descreve a evolução temporal mensal de uma situação."@pt
+	Annotations: bim:Definición "Declara que es un documento o elemento que describe la evolución temporal mensual de una situación."@es
+	Annotations: bim:Definition "Declare that it is a document or element that describes the monthly temporal evolution of a situation."@en
+
+ObjectProperty: bim:p.temporalizar
+	SubPropertyOf: bim:BIMProp
+
+
+
+ObjectProperty: bim:é.evolução.quatrimestral
+	SubPropertyOf: bim:p.temporalizar
+	domain: bim:BIM
+	Annotations: bim:Info "Propriedade destinada a temporalizar: é.evolução.quatrimestral"@pt
+	Annotations: bim:Chave "d.temporalizar.108"
+	Annotations: bim:Ação "Ação de temporalizar"@pt
+	Annotations: bim:Definição "Declara que se trata de um documento ou elemento que descreve a evolução temporal quatrimestral de uma situação."@pt
+	Annotations: bim:Definición "Declara que es un documento o elemento que describe la evolución temporal trimestral de una situación."@es
+	Annotations: bim:Definition "Declare that it is a document or element that describes the quarterly temporal evolution of a situation."@en
+	EquivalentTo: bim:é.evolução
+
+DataProperty: bim:d.temporalizar
+	SubPropertyOf: bim:BIMData
+
+
+
+DataProperty: bim:evolução.quatrimestral
+	SubPropertyOf: bim:d.temporalizar
+	range: xsd:duration
+	Annotations: bim:Info "Dado para temporalizar: evolução.quatrimestral -- Formatado como (xsd:duration)"@pt
+	Annotations: bim:Chave "d.temporalizar.108"
+	Annotations: bim:Ação "Ação de temporalizar"@pt
+	Annotations: bim:Definição "Declara que se trata de um documento ou elemento que descreve a evolução temporal quatrimestral de uma situação."@pt
+	Annotations: bim:Definición "Declara que es un documento o elemento que describe la evolución temporal trimestral de una situación."@es
+	Annotations: bim:Definition "Declare that it is a document or element that describes the quarterly temporal evolution of a situation."@en
+
+ObjectProperty: bim:p.temporalizar
+	SubPropertyOf: bim:BIMProp
+
+
+
+ObjectProperty: bim:é.evolução.quinquenal
+	SubPropertyOf: bim:p.temporalizar
+	domain: bim:BIM
+	Annotations: bim:Info "Propriedade destinada a temporalizar: é.evolução.quinquenal"@pt
+	Annotations: bim:Chave "d.temporalizar.109"
+	Annotations: bim:Ação "Ação de temporalizar"@pt
+	Annotations: bim:Definição "Declara que se trata de um documento ou elemento que descreve a evolução temporal quinquenal de uma situação."@pt
+	Annotations: bim:Definición "Declara que es un documento o elemento que describe la evolución temporal de cinco años de una situación."@es
+	Annotations: bim:Definition "Declare that it is a document or element that describes the five-year temporal evolution of a situation."@en
+	EquivalentTo: bim:é.evolução
+
+DataProperty: bim:d.temporalizar
+	SubPropertyOf: bim:BIMData
+
+
+
+DataProperty: bim:evolução.quinquenal
+	SubPropertyOf: bim:d.temporalizar
+	range: xsd:duration
+	Annotations: bim:Info "Dado para temporalizar: evolução.quinquenal -- Formatado como (xsd:duration)"@pt
+	Annotations: bim:Chave "d.temporalizar.109"
+	Annotations: bim:Ação "Ação de temporalizar"@pt
+	Annotations: bim:Definição "Declara que se trata de um documento ou elemento que descreve a evolução temporal quinquenal de uma situação."@pt
+	Annotations: bim:Definición "Declara que es un documento o elemento que describe la evolución temporal de cinco años de una situación."@es
+	Annotations: bim:Definition "Declare that it is a document or element that describes the five-year temporal evolution of a situation."@en
+
+ObjectProperty: bim:p.temporalizar
+	SubPropertyOf: bim:BIMProp
+
+
+
+ObjectProperty: bim:é.evolução.semestral
+	SubPropertyOf: bim:p.temporalizar
+	domain: bim:BIM
+	Annotations: bim:Info "Propriedade destinada a temporalizar: é.evolução.semestral"@pt
+	Annotations: bim:Chave "d.temporalizar.110"
+	Annotations: bim:Ação "Ação de temporalizar"@pt
+	Annotations: bim:Definição "Declara que se trata de um documento ou elemento que descreve a evolução temporal semestral de uma situação."@pt
+	Annotations: bim:Definición "Declara que es un documento o elemento que describe la evolución temporal semestral de una situación."@es
+	Annotations: bim:Definition "Declare that it is a document or element that describes the semiannual temporal evolution of a situation."@en
+	EquivalentTo: bim:é.evolução
+
+DataProperty: bim:d.temporalizar
+	SubPropertyOf: bim:BIMData
+
+
+
+DataProperty: bim:evolução.semestral
+	SubPropertyOf: bim:d.temporalizar
+	range: xsd:duration
+	Annotations: bim:Info "Dado para temporalizar: evolução.semestral -- Formatado como (xsd:duration)"@pt
+	Annotations: bim:Chave "d.temporalizar.110"
+	Annotations: bim:Ação "Ação de temporalizar"@pt
+	Annotations: bim:Definição "Declara que se trata de um documento ou elemento que descreve a evolução temporal semestral de uma situação."@pt
+	Annotations: bim:Definición "Declara que es un documento o elemento que describe la evolución temporal semestral de una situación."@es
+	Annotations: bim:Definition "Declare that it is a document or element that describes the semiannual temporal evolution of a situation."@en
+
+ObjectProperty: bim:p.temporalizar
+	SubPropertyOf: bim:BIMProp
+
+
+
+ObjectProperty: bim:é.evolução.temporal
+	SubPropertyOf: bim:p.temporalizar
+	domain: bim:BIM
+	Annotations: bim:Info "Propriedade destinada a temporalizar: é.evolução.temporal"@pt
+	Annotations: bim:Chave "d.temporalizar.111"
+	Annotations: bim:Ação "Ação de temporalizar"@pt
+	Annotations: bim:Definição "Declara que se trata de um documento ou elemento que descreve a evolução temporal de uma situação."@pt
+	Annotations: bim:Definición "Declara que es un documento o elemento que describe la evolución temporal de una situación."@es
+	Annotations: bim:Definition "Declare that it is a document or element that describes the temporal evolution of a situation."@en
+	EquivalentTo: bim:é.evolução
+
+DataProperty: bim:d.temporalizar
+	SubPropertyOf: bim:BIMData
+
+
+
+DataProperty: bim:evolução.temporal
+	SubPropertyOf: bim:d.temporalizar
+	range: xsd:duration
+	Annotations: bim:Info "Dado para temporalizar: evolução.temporal -- Formatado como (xsd:duration)"@pt
+	Annotations: bim:Chave "d.temporalizar.111"
+	Annotations: bim:Ação "Ação de temporalizar"@pt
+	Annotations: bim:Definição "Declara que se trata de um documento ou elemento que descreve a evolução temporal de uma situação."@pt
+	Annotations: bim:Definición "Declara que es un documento o elemento que describe la evolución temporal de una situación."@es
+	Annotations: bim:Definition "Declare that it is a document or element that describes the temporal evolution of a situation."@en
+
+ObjectProperty: bim:p.temporalizar
+	SubPropertyOf: bim:BIMProp
+
+
+
+ObjectProperty: bim:é.evolução.trimestral
+	SubPropertyOf: bim:p.temporalizar
+	domain: bim:BIM
+	Annotations: bim:Info "Propriedade destinada a temporalizar: é.evolução.trimestral"@pt
+	Annotations: bim:Chave "d.temporalizar.112"
+	Annotations: bim:Ação "Ação de temporalizar"@pt
+	Annotations: bim:Definição "Declara que se trata de um documento ou elemento que descreve a evolução temporal trimestral de uma situação."@pt
+	Annotations: bim:Definición "Declara que es un documento o elemento que describe la evolución temporal trimestral de una situación."@es
+	Annotations: bim:Definition "Declare that it is a document or element that describes the quarterly temporal evolution of a situation."@en
+	EquivalentTo: bim:é.evolução
+
+DataProperty: bim:d.temporalizar
+	SubPropertyOf: bim:BIMData
+
+
+
+DataProperty: bim:evolução.trimestral
+	SubPropertyOf: bim:d.temporalizar
+	range: xsd:duration
+	Annotations: bim:Info "Dado para temporalizar: evolução.trimestral -- Formatado como (xsd:duration)"@pt
+	Annotations: bim:Chave "d.temporalizar.112"
+	Annotations: bim:Ação "Ação de temporalizar"@pt
+	Annotations: bim:Definição "Declara que se trata de um documento ou elemento que descreve a evolução temporal trimestral de uma situação."@pt
+	Annotations: bim:Definición "Declara que es un documento o elemento que describe la evolución temporal trimestral de una situación."@es
+	Annotations: bim:Definition "Declare that it is a document or element that describes the quarterly temporal evolution of a situation."@en
+
+ObjectProperty: bim:p.temporalizar
+	SubPropertyOf: bim:BIMProp
+
+
+
 ObjectProperty: bim:é.momento
 	SubPropertyOf: bim:p.temporalizar
 	domain: bim:BIM
 	Annotations: bim:Info "Propriedade destinada a temporalizar: é.momento"@pt
-	Annotations: bim:Chave "d.temporalizar.110"
+	Annotations: bim:Chave "d.temporalizar.118"
 	Annotations: bim:Ação "Ação de temporalizar"@pt
 	Annotations: bim:Definição "Declara o momento teórico esperado para que aconteça um evento parcial ou intermediário. Não é concreto, senão teórico. Para eventos acontecidos utilize momento.real. O formato segue o padrão PnDTnHnMnS. Exemplo: P30DT11H30M20S é uma duração de 30 dias, 11 horas, 30 minutos e 20 segundos."@pt
 	Annotations: bim:Definición "Declara el momento teórico esperado para que ocurra un evento parcial o intermedio. No es concreto, sino teórico. Para eventos que ocurrieron, utilizar la propiedade momento.real. El formato sigue el estándar PnDTnHnMnS. Ejemplo: P30DT11H30M20S tiene una duración de 30 días, 11 horas, 30 minutos y 20 segundos."@es
@@ -50041,7 +51203,7 @@ DataProperty: bim:momento
 	SubPropertyOf: bim:d.temporalizar
 	range: xsd:dayTimeDuration
 	Annotations: bim:Info "Dado para temporalizar: momento -- Formatado como (xsd:dayTimeDuration)"@pt
-	Annotations: bim:Chave "d.temporalizar.110"
+	Annotations: bim:Chave "d.temporalizar.118"
 	Annotations: bim:Ação "Ação de temporalizar"@pt
 	Annotations: bim:Definição "Declara o momento teórico esperado para que aconteça um evento parcial ou intermediário. Não é concreto, senão teórico. Para eventos acontecidos utilize momento.real. O formato segue o padrão PnDTnHnMnS. Exemplo: P30DT11H30M20S é uma duração de 30 dias, 11 horas, 30 minutos e 20 segundos."@pt
 	Annotations: bim:Definición "Declara el momento teórico esperado para que ocurra un evento parcial o intermedio. No es concreto, sino teórico. Para eventos que ocurrieron, utilizar la propiedade momento.real. El formato sigue el estándar PnDTnHnMnS. Ejemplo: P30DT11H30M20S tiene una duración de 30 días, 11 horas, 30 minutos y 20 segundos."@es
@@ -50056,7 +51218,7 @@ ObjectProperty: bim:é.momento.teórico
 	SubPropertyOf: bim:p.temporalizar
 	domain: bim:BIM
 	Annotations: bim:Info "Propriedade destinada a temporalizar: é.momento.teórico"@pt
-	Annotations: bim:Chave "d.temporalizar.112"
+	Annotations: bim:Chave "d.temporalizar.120"
 	Annotations: bim:Ação "Ação de temporalizar"@pt
 	Annotations: bim:Definição "Declara o momento teórico esperado para que aconteça um evento parcial ou intermediário. Não é concreto, senão teórico. Para eventos acontecidos utilize momento.real. O formato segue o padrão PnDTnHnMnS. Exemplo: P30DT11H30M20S é uma duração de 30 dias, 11 horas, 30 minutos e 20 segundos."@pt
 	Annotations: bim:Definición "Declara el momento teórico esperado para que ocurra un evento parcial o intermedio. No es concreto, sino teórico. Para eventos que ocurrieron, utilizar la propiedade momento.real. El formato sigue el estándar PnDTnHnMnS. Ejemplo: P30DT11H30M20S tiene una duración de 30 días, 11 horas, 30 minutos y 20 segundos."@es
@@ -50072,11 +51234,259 @@ DataProperty: bim:momento.teórico
 	SubPropertyOf: bim:d.temporalizar
 	range: xsd:dayTimeDuration
 	Annotations: bim:Info "Dado para temporalizar: momento.teórico -- Formatado como (xsd:dayTimeDuration)"@pt
-	Annotations: bim:Chave "d.temporalizar.112"
+	Annotations: bim:Chave "d.temporalizar.120"
 	Annotations: bim:Ação "Ação de temporalizar"@pt
 	Annotations: bim:Definição "Declara o momento teórico esperado para que aconteça um evento parcial ou intermediário. Não é concreto, senão teórico. Para eventos acontecidos utilize momento.real. O formato segue o padrão PnDTnHnMnS. Exemplo: P30DT11H30M20S é uma duração de 30 dias, 11 horas, 30 minutos e 20 segundos."@pt
 	Annotations: bim:Definición "Declara el momento teórico esperado para que ocurra un evento parcial o intermedio. No es concreto, sino teórico. Para eventos que ocurrieron, utilizar la propiedade momento.real. El formato sigue el estándar PnDTnHnMnS. Ejemplo: P30DT11H30M20S tiene una duración de 30 días, 11 horas, 30 minutos y 20 segundos."@es
 	Annotations: bim:Definition "Declare the expected theoretical moment for a partial or intermediate event to occur. It is not concrete, but theoretical. For events that happen use real moment. The format follows the PnDTnHnMnS standard. Example: P30DT11H30M20S is a duration of 30 days, 11 hours, 30 minutes, and 20 seconds."@en
+
+ObjectProperty: bim:p.temporalizar
+	SubPropertyOf: bim:BIMProp
+
+
+
+ObjectProperty: bim:é.monitoramento
+	SubPropertyOf: bim:p.temporalizar
+	domain: bim:BIM
+	Annotations: bim:Info "Propriedade destinada a temporalizar: é.monitoramento"@pt
+	Annotations: bim:Chave "d.temporalizar.121"
+	Annotations: bim:Ação "Ação de temporalizar"@pt
+	Annotations: bim:Definição "Declara que se trata de um documento ou elemento que descreve o monitoramento temporal de uma situação."@pt
+	Annotations: bim:Definición "Declara que es un documento o elemento que describe la monitorización temporal de una situación."@es
+	Annotations: bim:Definition "Declare that it is a document or element that describes the temporary monitoring of a situation."@en
+	EquivalentTo: bim:é.evolução
+
+DataProperty: bim:d.temporalizar
+	SubPropertyOf: bim:BIMData
+
+
+
+DataProperty: bim:monitoramento
+	SubPropertyOf: bim:d.temporalizar
+	range: xsd:duration
+	Annotations: bim:Info "Dado para temporalizar: monitoramento -- Formatado como (xsd:duration)"@pt
+	Annotations: bim:Chave "d.temporalizar.121"
+	Annotations: bim:Ação "Ação de temporalizar"@pt
+	Annotations: bim:Definição "Declara que se trata de um documento ou elemento que descreve o monitoramento temporal de uma situação."@pt
+	Annotations: bim:Definición "Declara que es un documento o elemento que describe la monitorización temporal de una situación."@es
+	Annotations: bim:Definition "Declare that it is a document or element that describes the temporary monitoring of a situation."@en
+
+ObjectProperty: bim:p.temporalizar
+	SubPropertyOf: bim:BIMProp
+
+
+
+ObjectProperty: bim:é.monitoramento.anual
+	SubPropertyOf: bim:p.temporalizar
+	domain: bim:BIM
+	Annotations: bim:Info "Propriedade destinada a temporalizar: é.monitoramento.anual"@pt
+	Annotations: bim:Chave "d.temporalizar.122"
+	Annotations: bim:Ação "Ação de temporalizar"@pt
+	Annotations: bim:Definição "Declara que se trata de um documento ou elemento que descreve o monitoramento temporal anual de uma situação."@pt
+	Annotations: bim:Definición "Declara que es un documento o elemento que describe el seguimiento temporal anual de una situación."@es
+	Annotations: bim:Definition "Declare that it is a document or element that describes the annual temporal monitoring of a situation."@en
+	EquivalentTo: bim:é.evolução
+
+DataProperty: bim:d.temporalizar
+	SubPropertyOf: bim:BIMData
+
+
+
+DataProperty: bim:monitoramento.anual
+	SubPropertyOf: bim:d.temporalizar
+	range: xsd:duration
+	Annotations: bim:Info "Dado para temporalizar: monitoramento.anual -- Formatado como (xsd:duration)"@pt
+	Annotations: bim:Chave "d.temporalizar.122"
+	Annotations: bim:Ação "Ação de temporalizar"@pt
+	Annotations: bim:Definição "Declara que se trata de um documento ou elemento que descreve o monitoramento temporal anual de uma situação."@pt
+	Annotations: bim:Definición "Declara que es un documento o elemento que describe el seguimiento temporal anual de una situación."@es
+	Annotations: bim:Definition "Declare that it is a document or element that describes the annual temporal monitoring of a situation."@en
+
+ObjectProperty: bim:p.temporalizar
+	SubPropertyOf: bim:BIMProp
+
+
+
+ObjectProperty: bim:é.monitoramento.mensal
+	SubPropertyOf: bim:p.temporalizar
+	domain: bim:BIM
+	Annotations: bim:Info "Propriedade destinada a temporalizar: é.monitoramento.mensal"@pt
+	Annotations: bim:Chave "d.temporalizar.123"
+	Annotations: bim:Ação "Ação de temporalizar"@pt
+	Annotations: bim:Definição "Declara que se trata de um documento ou elemento que descreve o monitoramento temporal mensal de uma situação."@pt
+	Annotations: bim:Definición "Declara que es un documento o elemento que describe el seguimiento temporal mensual de una situación."@es
+	Annotations: bim:Definition "Declare that it is a document or element that describes the monthly temporal tracking of a situation."@en
+	EquivalentTo: bim:é.evolução
+
+DataProperty: bim:d.temporalizar
+	SubPropertyOf: bim:BIMData
+
+
+
+DataProperty: bim:monitoramento.mensal
+	SubPropertyOf: bim:d.temporalizar
+	range: xsd:duration
+	Annotations: bim:Info "Dado para temporalizar: monitoramento.mensal -- Formatado como (xsd:duration)"@pt
+	Annotations: bim:Chave "d.temporalizar.123"
+	Annotations: bim:Ação "Ação de temporalizar"@pt
+	Annotations: bim:Definição "Declara que se trata de um documento ou elemento que descreve o monitoramento temporal mensal de uma situação."@pt
+	Annotations: bim:Definición "Declara que es un documento o elemento que describe el seguimiento temporal mensual de una situación."@es
+	Annotations: bim:Definition "Declare that it is a document or element that describes the monthly temporal tracking of a situation."@en
+
+ObjectProperty: bim:p.temporalizar
+	SubPropertyOf: bim:BIMProp
+
+
+
+ObjectProperty: bim:é.monitoramento.quatrimestral
+	SubPropertyOf: bim:p.temporalizar
+	domain: bim:BIM
+	Annotations: bim:Info "Propriedade destinada a temporalizar: é.monitoramento.quatrimestral"@pt
+	Annotations: bim:Chave "d.temporalizar.124"
+	Annotations: bim:Ação "Ação de temporalizar"@pt
+	Annotations: bim:Definição "Declara que se trata de um documento ou elemento que descreve o monitoramento temporal quatrimestral de uma situação."@pt
+	Annotations: bim:Definición "Declara que es un documento o elemento que describe el seguimiento temporal trimestral de una situación."@es
+	Annotations: bim:Definition "Declare that it is a document or element that describes the quarterly temporal monitoring of a situation."@en
+	EquivalentTo: bim:é.evolução
+
+DataProperty: bim:d.temporalizar
+	SubPropertyOf: bim:BIMData
+
+
+
+DataProperty: bim:monitoramento.quatrimestral
+	SubPropertyOf: bim:d.temporalizar
+	range: xsd:duration
+	Annotations: bim:Info "Dado para temporalizar: monitoramento.quatrimestral -- Formatado como (xsd:duration)"@pt
+	Annotations: bim:Chave "d.temporalizar.124"
+	Annotations: bim:Ação "Ação de temporalizar"@pt
+	Annotations: bim:Definição "Declara que se trata de um documento ou elemento que descreve o monitoramento temporal quatrimestral de uma situação."@pt
+	Annotations: bim:Definición "Declara que es un documento o elemento que describe el seguimiento temporal trimestral de una situación."@es
+	Annotations: bim:Definition "Declare that it is a document or element that describes the quarterly temporal monitoring of a situation."@en
+
+ObjectProperty: bim:p.temporalizar
+	SubPropertyOf: bim:BIMProp
+
+
+
+ObjectProperty: bim:é.monitoramento.quinquenal
+	SubPropertyOf: bim:p.temporalizar
+	domain: bim:BIM
+	Annotations: bim:Info "Propriedade destinada a temporalizar: é.monitoramento.quinquenal"@pt
+	Annotations: bim:Chave "d.temporalizar.125"
+	Annotations: bim:Ação "Ação de temporalizar"@pt
+	Annotations: bim:Definição "Declara que se trata de um documento ou elemento que descreve o monitoramento temporal quinquenal de uma situação."@pt
+	Annotations: bim:Definición "Declara que es un documento o elemento que describe el seguimiento temporal de cinco años de una situación."@es
+	Annotations: bim:Definition "Declare that it is a document or element that describes the five-year monitoring of a situation."@en
+	EquivalentTo: bim:é.evolução
+
+DataProperty: bim:d.temporalizar
+	SubPropertyOf: bim:BIMData
+
+
+
+DataProperty: bim:monitoramento.quinquenal
+	SubPropertyOf: bim:d.temporalizar
+	range: xsd:duration
+	Annotations: bim:Info "Dado para temporalizar: monitoramento.quinquenal -- Formatado como (xsd:duration)"@pt
+	Annotations: bim:Chave "d.temporalizar.125"
+	Annotations: bim:Ação "Ação de temporalizar"@pt
+	Annotations: bim:Definição "Declara que se trata de um documento ou elemento que descreve o monitoramento temporal quinquenal de uma situação."@pt
+	Annotations: bim:Definición "Declara que es un documento o elemento que describe el seguimiento temporal de cinco años de una situación."@es
+	Annotations: bim:Definition "Declare that it is a document or element that describes the five-year monitoring of a situation."@en
+
+ObjectProperty: bim:p.temporalizar
+	SubPropertyOf: bim:BIMProp
+
+
+
+ObjectProperty: bim:é.monitoramento.semestral
+	SubPropertyOf: bim:p.temporalizar
+	domain: bim:BIM
+	Annotations: bim:Info "Propriedade destinada a temporalizar: é.monitoramento.semestral"@pt
+	Annotations: bim:Chave "d.temporalizar.126"
+	Annotations: bim:Ação "Ação de temporalizar"@pt
+	Annotations: bim:Definição "Declara que se trata de um documento ou elemento que descreve o monitoramento temporal semestral de uma situação."@pt
+	Annotations: bim:Definición "Declara que es un documento o elemento que describe el seguimiento temporal semestral de una situación."@es
+	Annotations: bim:Definition "Declare that it is a document or element that describes the semiannual temporal monitoring of a situation."@en
+	EquivalentTo: bim:é.evolução
+
+DataProperty: bim:d.temporalizar
+	SubPropertyOf: bim:BIMData
+
+
+
+DataProperty: bim:monitoramento.semestral
+	SubPropertyOf: bim:d.temporalizar
+	range: xsd:duration
+	Annotations: bim:Info "Dado para temporalizar: monitoramento.semestral -- Formatado como (xsd:duration)"@pt
+	Annotations: bim:Chave "d.temporalizar.126"
+	Annotations: bim:Ação "Ação de temporalizar"@pt
+	Annotations: bim:Definição "Declara que se trata de um documento ou elemento que descreve o monitoramento temporal semestral de uma situação."@pt
+	Annotations: bim:Definición "Declara que es un documento o elemento que describe el seguimiento temporal semestral de una situación."@es
+	Annotations: bim:Definition "Declare that it is a document or element that describes the semiannual temporal monitoring of a situation."@en
+
+ObjectProperty: bim:p.temporalizar
+	SubPropertyOf: bim:BIMProp
+
+
+
+ObjectProperty: bim:é.monitoramento.temporal
+	SubPropertyOf: bim:p.temporalizar
+	domain: bim:BIM
+	Annotations: bim:Info "Propriedade destinada a temporalizar: é.monitoramento.temporal"@pt
+	Annotations: bim:Chave "d.temporalizar.127"
+	Annotations: bim:Ação "Ação de temporalizar"@pt
+	Annotations: bim:Definição "Declara que se trata de um documento ou elemento que descreve o monitoramento temporal de uma situação."@pt
+	Annotations: bim:Definición "Declara que es un documento o elemento que describe la monitorización temporal de una situación."@es
+	Annotations: bim:Definition "Declare that it is a document or element that describes the temporary monitoring of a situation."@en
+	EquivalentTo: bim:é.evolução
+
+DataProperty: bim:d.temporalizar
+	SubPropertyOf: bim:BIMData
+
+
+
+DataProperty: bim:monitoramento.temporal
+	SubPropertyOf: bim:d.temporalizar
+	range: xsd:duration
+	Annotations: bim:Info "Dado para temporalizar: monitoramento.temporal -- Formatado como (xsd:duration)"@pt
+	Annotations: bim:Chave "d.temporalizar.127"
+	Annotations: bim:Ação "Ação de temporalizar"@pt
+	Annotations: bim:Definição "Declara que se trata de um documento ou elemento que descreve o monitoramento temporal de uma situação."@pt
+	Annotations: bim:Definición "Declara que es un documento o elemento que describe la monitorización temporal de una situación."@es
+	Annotations: bim:Definition "Declare that it is a document or element that describes the temporary monitoring of a situation."@en
+
+ObjectProperty: bim:p.temporalizar
+	SubPropertyOf: bim:BIMProp
+
+
+
+ObjectProperty: bim:é.monitoramento.trimestral
+	SubPropertyOf: bim:p.temporalizar
+	domain: bim:BIM
+	Annotations: bim:Info "Propriedade destinada a temporalizar: é.monitoramento.trimestral"@pt
+	Annotations: bim:Chave "d.temporalizar.128"
+	Annotations: bim:Ação "Ação de temporalizar"@pt
+	Annotations: bim:Definição "Declara que se trata de um documento ou elemento que descreve o monitoramento temporal trimestral de uma situação."@pt
+	Annotations: bim:Definición "Declara que es un documento o elemento que describe el seguimiento temporal trimestral de una situación."@es
+	Annotations: bim:Definition "Declare that it is a document or element that describes the quarterly temporal monitoring of a situation."@en
+	EquivalentTo: bim:é.evolução
+
+DataProperty: bim:d.temporalizar
+	SubPropertyOf: bim:BIMData
+
+
+
+DataProperty: bim:monitoramento.trimestral
+	SubPropertyOf: bim:d.temporalizar
+	range: xsd:duration
+	Annotations: bim:Info "Dado para temporalizar: monitoramento.trimestral -- Formatado como (xsd:duration)"@pt
+	Annotations: bim:Chave "d.temporalizar.128"
+	Annotations: bim:Ação "Ação de temporalizar"@pt
+	Annotations: bim:Definição "Declara que se trata de um documento ou elemento que descreve o monitoramento temporal trimestral de uma situação."@pt
+	Annotations: bim:Definición "Declara que es un documento o elemento que describe el seguimiento temporal trimestral de una situación."@es
+	Annotations: bim:Definition "Declare that it is a document or element that describes the quarterly temporal monitoring of a situation."@en
 
 ObjectProperty: bim:p.ter
 	SubPropertyOf: bim:BIMProp
@@ -53704,5 +55114,5 @@ DataProperty: bim:zona.pública
 
 #################################################################
 ##  Fim da Ontologia Fabricantes
-##  Criada em 30/11/2026 9:27:48
+##  Criada em 01/12/2026 15:46:21
 #################################################################
