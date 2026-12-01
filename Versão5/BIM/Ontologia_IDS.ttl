@@ -26,7 +26,7 @@
 	  bim:Info "Norma-Referência-02: -"@pt ;
 	  bim:Info "Norma-Referência-03: https://standards.buildingsmart.org/IFC/RELEASE/IFC4/ADD2_TC1/HTML/schema"@pt ;
 	  bim:Info "Observações: Modelo IDS"@pt ;
-	  bim:Info "DataHora: 01/12/2026 7:47:12"@pt ;
+	  bim:Info "DataHora: 01/12/2026 15:32:54"@pt ;
 	  bim:Info "Advertência: Algumas traduções podem precisar de revisão - Traducción al español incorporada"@pt ;
 	  bim:Info "Aviso: -"@pt ;
 	  bim:Info "Alert: -"@pt ;
@@ -179,14 +179,46 @@ bim:Erro.Inespecífico rdf:type  owl:Class  ;
 bim:Erro rdf:type  owl:Class  ;
       rdfs:subClassOf  bim:Erro.Inespecífico ;
       rdfs:label  "Erro"@pt ;
-      bim:Definição   "Classe que aponta um erro inespecífico ou não catalogado do projeto."@pt ;
-      bim:Definición  "Clase que apunta a un error no especificado o no catalogado del proyecto."@es ;
-      bim:Definition  "Class that points to an unspecified or uncataloged error of the project."@en ;
+      bim:Definição   "Classe que aponta um erro que não está catalogado na ontologia."@pt ;
+      bim:Definición  "Clase que apunta a un error que no está catalogado en la ontología."@es ;
+      bim:Definition  "Class that points to an error that is not cataloged in the ontology."@en ;
       bim:Natureza    "Errados"@pt ;
       bim:Espécie     "Tipos de Erros"@pt ;
       bim:Tema        "Erro Inespecífico"@pt ;
       bim:Disciplina  "Interdisciplinar"@pt ;
-      bim:Chave       "Key-ERR-2"@pt  . 
+      bim:Chave       "Key-GER-1"@pt  . 
+
+
+bim:Conceitos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:BIM  . 
+
+
+bim:Errados rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Conceitos ;
+      rdfs:label  "Errados"@pt  . 
+
+
+bim:Tipos.de.Erros rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Errados ;
+      rdfs:label  "Tipos.de.Erros"@pt  . 
+
+
+bim:Erro.de.Preenchimento rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Tipos.de.Erros ;
+      rdfs:label  "Erro de Preenchimento"@pt  . 
+
+
+bim:Falta.Código rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Erro.de.Preenchimento ;
+      rdfs:label  "Falta Código"@pt ;
+      bim:Definição   "Classe que aponta um erro de preenchimento de código faltante ou errado."@pt ;
+      bim:Definición  "Clase que apunta a un error de finalización de código faltante o incorrecto."@es ;
+      bim:Definition  "Class that points to a missing or incorrect code completion error."@en ;
+      bim:Natureza    "Errados"@pt ;
+      bim:Espécie     "Tipos de Erros"@pt ;
+      bim:Tema        "Erro de Preenchimento"@pt ;
+      bim:Disciplina  "Interdisciplinar"@pt ;
+      bim:Chave       "Key-GER-2"@pt  . 
 
 
 bim:Conceitos rdf:type  owl:Class  ;
@@ -211,14 +243,46 @@ bim:Erro.de.Preenchimento rdf:type  owl:Class  ;
 bim:Falta.Data rdf:type  owl:Class  ;
       rdfs:subClassOf  bim:Erro.de.Preenchimento ;
       rdfs:label  "Falta Data"@pt ;
-      bim:Definição   "Classe que aponta um erro de preenchimanro como Falta de Data."@pt ;
-      bim:Definición  "Clase que apunta a un error de relleno como Fecha faltante."@es ;
-      bim:Definition  "Class that points to a filler error such as Missing Date."@en ;
+      bim:Definição   "Classe que aponta um erro de preenchimento de falta de data."@pt ;
+      bim:Definición  "Clase que apunta a una fecha de ausencia de error de relleno."@es ;
+      bim:Definition  "Class that points to a date missing fill error."@en ;
       bim:Natureza    "Errados"@pt ;
       bim:Espécie     "Tipos de Erros"@pt ;
       bim:Tema        "Erro de Preenchimento"@pt ;
       bim:Disciplina  "Interdisciplinar"@pt ;
-      bim:Chave       "Key-ERR-2"@pt  . 
+      bim:Chave       "Key-GER-3"@pt  . 
+
+
+bim:Conceitos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:BIM  . 
+
+
+bim:Errados rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Conceitos ;
+      rdfs:label  "Errados"@pt  . 
+
+
+bim:Tipos.de.Erros rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Errados ;
+      rdfs:label  "Tipos.de.Erros"@pt  . 
+
+
+bim:Erro.de.Preenchimento rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Tipos.de.Erros ;
+      rdfs:label  "Erro de Preenchimento"@pt  . 
+
+
+bim:Falta.Nome rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Erro.de.Preenchimento ;
+      rdfs:label  "Falta Nome"@pt ;
+      bim:Definição   "Classe que aponta um erro de preenchimento de nome faltante ou errado."@pt ;
+      bim:Definición  "Clase que apunta a un error de relleno de nombre faltante o incorrecto."@es ;
+      bim:Definition  "Class that points to a missing or incorrect name filling error."@en ;
+      bim:Natureza    "Errados"@pt ;
+      bim:Espécie     "Tipos de Erros"@pt ;
+      bim:Tema        "Erro de Preenchimento"@pt ;
+      bim:Disciplina  "Interdisciplinar"@pt ;
+      bim:Chave       "Key-GER-4"@pt  . 
 
 
 bim:Conceitos rdf:type  owl:Class  ;
@@ -243,14 +307,14 @@ bim:Erro.de.Preenchimento rdf:type  owl:Class  ;
 bim:Falta.Unidade rdf:type  owl:Class  ;
       rdfs:subClassOf  bim:Erro.de.Preenchimento ;
       rdfs:label  "Falta Unidade"@pt ;
-      bim:Definição   "Classe que aponta um erro de preenchimanro como Falta Unidade."@pt ;
-      bim:Definición  "Clase que apunta a un error de relleno como Unidad Faltante."@es ;
-      bim:Definition  "Class that points to a fill error as Missing Unit."@en ;
+      bim:Definição   "Classe que aponta um erro de preenchimento de falta de unidade."@pt ;
+      bim:Definición  "Clase que apunta a un error de relleno de unidades."@es ;
+      bim:Definition  "Class that points to a unit fill error."@en ;
       bim:Natureza    "Errados"@pt ;
       bim:Espécie     "Tipos de Erros"@pt ;
       bim:Tema        "Erro de Preenchimento"@pt ;
       bim:Disciplina  "Interdisciplinar"@pt ;
-      bim:Chave       "Key-ERR-2"@pt  . 
+      bim:Chave       "Key-GER-5"@pt  . 
 
 
 bim:Conceitos rdf:type  owl:Class  ;
@@ -275,14 +339,14 @@ bim:Erro.de.Preenchimento rdf:type  owl:Class  ;
 bim:Falta.Valor rdf:type  owl:Class  ;
       rdfs:subClassOf  bim:Erro.de.Preenchimento ;
       rdfs:label  "Falta Valor"@pt ;
-      bim:Definição   "Classe que aponta um erro de preenchimanro como Falta Valor."@pt ;
-      bim:Definición  "Clase que apunta a un error de relleno como Valor Faltante."@es ;
-      bim:Definition  "Class that points to a fill error as Missing Value."@en ;
+      bim:Definição   "Classe que aponta um erro de preenchimento de falta de valor."@pt ;
+      bim:Definición  "Clase que apunta a un error de relleno de valor faltante."@es ;
+      bim:Definition  "Class that points to a missing value fill error."@en ;
       bim:Natureza    "Errados"@pt ;
       bim:Espécie     "Tipos de Erros"@pt ;
       bim:Tema        "Erro de Preenchimento"@pt ;
       bim:Disciplina  "Interdisciplinar"@pt ;
-      bim:Chave       "Key-ERR-2"@pt  . 
+      bim:Chave       "Key-GER-6"@pt  . 
 
 
 bim:Conceitos rdf:type  owl:Class  ;
@@ -299,22 +363,86 @@ bim:Tipos.de.Erros rdf:type  owl:Class  ;
       rdfs:label  "Tipos.de.Erros"@pt  . 
 
 
-bim:Erro.de.Projeto rdf:type  owl:Class  ;
+bim:Erro.de.Posicionamento rdf:type  owl:Class  ;
       rdfs:subClassOf  bim:Tipos.de.Erros ;
-      rdfs:label  "Erro de Projeto"@pt  . 
+      rdfs:label  "Erro de Posicionamento"@pt  . 
 
 
-bim:Erro.Acabamento rdf:type  owl:Class  ;
-      rdfs:subClassOf  bim:Erro.de.Projeto ;
-      rdfs:label  "Erro Acabamento"@pt ;
-      bim:Definição   "Classe que aponta um erro de projeto relacionado com questões de Acabamentos."@pt ;
-      bim:Definición  "Clase que apunta a un error de diseño relacionado con problemas de acabado."@es ;
-      bim:Definition  "Class that points to a design error related to Finishing issues."@en ;
+bim:Falta.Altimetria rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Erro.de.Posicionamento ;
+      rdfs:label  "Falta Altimetria"@pt ;
+      bim:Definição   "Classe que aponta um erro de posicionamento geográfico em altimetria. Análises energética, solar logística etc. comprometidas."@pt ;
+      bim:Definición  "Clase que indica un error de posicionamiento geográfico en altimetría. Análisis de energía, solar, logística, etc. comprometidos."@es ;
+      bim:Definition  "Class indicating a geographic positioning error in altimetry. Energy, solar, logistics, etc. analyses compromised."@en ;
       bim:Natureza    "Errados"@pt ;
       bim:Espécie     "Tipos de Erros"@pt ;
-      bim:Tema        "Erro de Projeto"@pt ;
+      bim:Tema        "Erro de Posicionamento"@pt ;
       bim:Disciplina  "Interdisciplinar"@pt ;
-      bim:Chave       "Key-ERR-2"@pt  . 
+      bim:Chave       "Key-GER-7"@pt  . 
+
+
+bim:Conceitos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:BIM  . 
+
+
+bim:Errados rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Conceitos ;
+      rdfs:label  "Errados"@pt  . 
+
+
+bim:Tipos.de.Erros rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Errados ;
+      rdfs:label  "Tipos.de.Erros"@pt  . 
+
+
+bim:Erro.de.Posicionamento rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Tipos.de.Erros ;
+      rdfs:label  "Erro de Posicionamento"@pt  . 
+
+
+bim:Falta.Geolocalizar rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Erro.de.Posicionamento ;
+      rdfs:label  "Falta Geolocalizar"@pt ;
+      bim:Definição   "Classe que aponta um erro de posicionamento geográfico. Análises energética, solar logística etc. comprometidas."@pt ;
+      bim:Definición  "Clase que indica un error de posicionamiento geográfico. Análisis de energía, solar, logística, etc., comprometidos."@es ;
+      bim:Definition  "Class indicating a geographic positioning error. Energy, solar, logistics, etc. analyses compromised."@en ;
+      bim:Natureza    "Errados"@pt ;
+      bim:Espécie     "Tipos de Erros"@pt ;
+      bim:Tema        "Erro de Posicionamento"@pt ;
+      bim:Disciplina  "Interdisciplinar"@pt ;
+      bim:Chave       "Key-GER-8"@pt  . 
+
+
+bim:Conceitos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:BIM  . 
+
+
+bim:Errados rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Conceitos ;
+      rdfs:label  "Errados"@pt  . 
+
+
+bim:Tipos.de.Erros rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Errados ;
+      rdfs:label  "Tipos.de.Erros"@pt  . 
+
+
+bim:Erro.de.Posicionamento rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Tipos.de.Erros ;
+      rdfs:label  "Erro de Posicionamento"@pt  . 
+
+
+bim:Falta.Orientar rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Erro.de.Posicionamento ;
+      rdfs:label  "Falta Orientar"@pt ;
+      bim:Definição   "Classe que aponta um erro de posicionamento de orientação respecto ao Norte. Análises energética, solar logística etc. comprometidas."@pt ;
+      bim:Definición  "Clase que indica un error de posicionamiento de orientación respecto al Norte. Análisis de energía, solar, logística, etc., comprometidos."@es ;
+      bim:Definition  "Class indicating a orientation positioning error relative to the North. Energy, solar, logistics, etc. analyses compromised."@en ;
+      bim:Natureza    "Errados"@pt ;
+      bim:Espécie     "Tipos de Erros"@pt ;
+      bim:Tema        "Erro de Posicionamento"@pt ;
+      bim:Disciplina  "Interdisciplinar"@pt ;
+      bim:Chave       "Key-GER-9"@pt  . 
 
 
 bim:Conceitos rdf:type  owl:Class  ;
@@ -346,7 +474,7 @@ bim:Erro.Arquitetônico rdf:type  owl:Class  ;
       bim:Espécie     "Tipos de Erros"@pt ;
       bim:Tema        "Erro de Projeto"@pt ;
       bim:Disciplina  "Interdisciplinar"@pt ;
-      bim:Chave       "Key-ERR-2"@pt  . 
+      bim:Chave       "Key-GER-10"@pt  . 
 
 
 bim:Conceitos rdf:type  owl:Class  ;
@@ -368,9 +496,41 @@ bim:Erro.de.Projeto rdf:type  owl:Class  ;
       rdfs:label  "Erro de Projeto"@pt  . 
 
 
-bim:Erro.Circulação rdf:type  owl:Class  ;
+bim:Erro.de.Acabamento rdf:type  owl:Class  ;
       rdfs:subClassOf  bim:Erro.de.Projeto ;
-      rdfs:label  "Erro Circulação"@pt ;
+      rdfs:label  "Erro de Acabamento"@pt ;
+      bim:Definição   "Classe que aponta um erro de projeto relacionado com questões de Acabamentos."@pt ;
+      bim:Definición  "Clase que apunta a un error de diseño relacionado con problemas de acabado."@es ;
+      bim:Definition  "Class that points to a design error related to Finishing issues."@en ;
+      bim:Natureza    "Errados"@pt ;
+      bim:Espécie     "Tipos de Erros"@pt ;
+      bim:Tema        "Erro de Projeto"@pt ;
+      bim:Disciplina  "Interdisciplinar"@pt ;
+      bim:Chave       "Key-GER-11"@pt  . 
+
+
+bim:Conceitos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:BIM  . 
+
+
+bim:Errados rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Conceitos ;
+      rdfs:label  "Errados"@pt  . 
+
+
+bim:Tipos.de.Erros rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Errados ;
+      rdfs:label  "Tipos.de.Erros"@pt  . 
+
+
+bim:Erro.de.Projeto rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Tipos.de.Erros ;
+      rdfs:label  "Erro de Projeto"@pt  . 
+
+
+bim:Erro.de.Circulação rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Erro.de.Projeto ;
+      rdfs:label  "Erro de Circulação"@pt ;
       bim:Definição   "Classe que aponta um erro de projeto relacionado com questões de Circulações."@pt ;
       bim:Definición  "Clase que apunta a un error de diseño relacionado con problemas de circulación."@es ;
       bim:Definition  "Class that points to a design error related to Circulation issues."@en ;
@@ -378,7 +538,7 @@ bim:Erro.Circulação rdf:type  owl:Class  ;
       bim:Espécie     "Tipos de Erros"@pt ;
       bim:Tema        "Erro de Projeto"@pt ;
       bim:Disciplina  "Interdisciplinar"@pt ;
-      bim:Chave       "Key-ERR-2"@pt  . 
+      bim:Chave       "Key-GER-12"@pt  . 
 
 
 bim:Conceitos rdf:type  owl:Class  ;
@@ -400,9 +560,9 @@ bim:Erro.de.Projeto rdf:type  owl:Class  ;
       rdfs:label  "Erro de Projeto"@pt  . 
 
 
-bim:Erro.Equipamento rdf:type  owl:Class  ;
+bim:Erro.de.Equipamento rdf:type  owl:Class  ;
       rdfs:subClassOf  bim:Erro.de.Projeto ;
-      rdfs:label  "Erro Equipamento"@pt ;
+      rdfs:label  "Erro de Equipamento"@pt ;
       bim:Definição   "Classe que aponta um erro de projeto relacionado com questões de Equipamentos."@pt ;
       bim:Definición  "Clase que apunta a un error de diseño relacionado con problemas de equipo."@es ;
       bim:Definition  "Class that points to a design error related to Equipment issues."@en ;
@@ -410,7 +570,135 @@ bim:Erro.Equipamento rdf:type  owl:Class  ;
       bim:Espécie     "Tipos de Erros"@pt ;
       bim:Tema        "Erro de Projeto"@pt ;
       bim:Disciplina  "Interdisciplinar"@pt ;
-      bim:Chave       "Key-ERR-2"@pt  . 
+      bim:Chave       "Key-GER-13"@pt  . 
+
+
+bim:Conceitos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:BIM  . 
+
+
+bim:Errados rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Conceitos ;
+      rdfs:label  "Errados"@pt  . 
+
+
+bim:Tipos.de.Erros rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Errados ;
+      rdfs:label  "Tipos.de.Erros"@pt  . 
+
+
+bim:Erro.de.Projeto rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Tipos.de.Erros ;
+      rdfs:label  "Erro de Projeto"@pt  . 
+
+
+bim:Erro.de.Implantação rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Erro.de.Projeto ;
+      rdfs:label  "Erro de Implantação"@pt ;
+      bim:Definição   "Classe que aponta um erro de projeto relacionado com questões de Implantação."@pt ;
+      bim:Definición  "Clase que apunta a un error de proyecto relacionado con problemas de despliegue."@es ;
+      bim:Definition  "Class that points to a project error related to Deployment issues."@en ;
+      bim:Natureza    "Errados"@pt ;
+      bim:Espécie     "Tipos de Erros"@pt ;
+      bim:Tema        "Erro de Projeto"@pt ;
+      bim:Disciplina  "Interdisciplinar"@pt ;
+      bim:Chave       "Key-GER-14"@pt  . 
+
+
+bim:Conceitos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:BIM  . 
+
+
+bim:Errados rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Conceitos ;
+      rdfs:label  "Errados"@pt  . 
+
+
+bim:Tipos.de.Erros rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Errados ;
+      rdfs:label  "Tipos.de.Erros"@pt  . 
+
+
+bim:Erro.de.Projeto rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Tipos.de.Erros ;
+      rdfs:label  "Erro de Projeto"@pt  . 
+
+
+bim:Erro.de.Instalações rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Erro.de.Projeto ;
+      rdfs:label  "Erro de Instalações"@pt ;
+      bim:Definição   "Classe que aponta um erro de projeto relacionado com questões de Instalações."@pt ;
+      bim:Definición  "Clase que apunta a un error de diseño relacionado con problemas de Instalaciones."@es ;
+      bim:Definition  "Class that points to a design error related to Installations issues."@en ;
+      bim:Natureza    "Errados"@pt ;
+      bim:Espécie     "Tipos de Erros"@pt ;
+      bim:Tema        "Erro de Projeto"@pt ;
+      bim:Disciplina  "Interdisciplinar"@pt ;
+      bim:Chave       "Key-GER-15"@pt  . 
+
+
+bim:Conceitos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:BIM  . 
+
+
+bim:Errados rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Conceitos ;
+      rdfs:label  "Errados"@pt  . 
+
+
+bim:Tipos.de.Erros rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Errados ;
+      rdfs:label  "Tipos.de.Erros"@pt  . 
+
+
+bim:Erro.de.Projeto rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Tipos.de.Erros ;
+      rdfs:label  "Erro de Projeto"@pt  . 
+
+
+bim:Erro.de.Mobiliário rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Erro.de.Projeto ;
+      rdfs:label  "Erro de Mobiliário"@pt ;
+      bim:Definição   "Classe que aponta um erro de projeto relacionado com questões de Mobiliário."@pt ;
+      bim:Definición  "Clase que señala un error de diseño relacionado con problemas de muebles."@es ;
+      bim:Definition  "Class that points out a design error related to furniture issues."@en ;
+      bim:Natureza    "Errados"@pt ;
+      bim:Espécie     "Tipos de Erros"@pt ;
+      bim:Tema        "Erro de Projeto"@pt ;
+      bim:Disciplina  "Interdisciplinar"@pt ;
+      bim:Chave       "Key-GER-16"@pt  . 
+
+
+bim:Conceitos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:BIM  . 
+
+
+bim:Errados rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Conceitos ;
+      rdfs:label  "Errados"@pt  . 
+
+
+bim:Tipos.de.Erros rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Errados ;
+      rdfs:label  "Tipos.de.Erros"@pt  . 
+
+
+bim:Erro.de.Projeto rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Tipos.de.Erros ;
+      rdfs:label  "Erro de Projeto"@pt  . 
+
+
+bim:Erro.de.Segurança rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Erro.de.Projeto ;
+      rdfs:label  "Erro de Segurança"@pt ;
+      bim:Definição   "Classe que aponta um erro de projeto relacionado com questões Segurança (Incêndio, Risco de queda, etc.)."@pt ;
+      bim:Definición  "Clase que apunta a un error de diseño relacionado con problemas de seguridad (incendio, riesgo de caída, etc.)."@es ;
+      bim:Definition  "Class that points to a design error related to Safety issues (Fire, Risk of falling, etc.)."@en ;
+      bim:Natureza    "Errados"@pt ;
+      bim:Espécie     "Tipos de Erros"@pt ;
+      bim:Tema        "Erro de Projeto"@pt ;
+      bim:Disciplina  "Interdisciplinar"@pt ;
+      bim:Chave       "Key-GER-17"@pt  . 
 
 
 bim:Conceitos rdf:type  owl:Class  ;
@@ -442,7 +730,7 @@ bim:Erro.Estrutural rdf:type  owl:Class  ;
       bim:Espécie     "Tipos de Erros"@pt ;
       bim:Tema        "Erro de Projeto"@pt ;
       bim:Disciplina  "Interdisciplinar"@pt ;
-      bim:Chave       "Key-ERR-2"@pt  . 
+      bim:Chave       "Key-GER-18"@pt  . 
 
 
 bim:Conceitos rdf:type  owl:Class  ;
@@ -474,71 +762,7 @@ bim:Erro.Funcional rdf:type  owl:Class  ;
       bim:Espécie     "Tipos de Erros"@pt ;
       bim:Tema        "Erro de Projeto"@pt ;
       bim:Disciplina  "Interdisciplinar"@pt ;
-      bim:Chave       "Key-ERR-2"@pt  . 
-
-
-bim:Conceitos rdf:type  owl:Class  ;
-      rdfs:subClassOf  bim:BIM  . 
-
-
-bim:Errados rdf:type  owl:Class  ;
-      rdfs:subClassOf  bim:Conceitos ;
-      rdfs:label  "Errados"@pt  . 
-
-
-bim:Tipos.de.Erros rdf:type  owl:Class  ;
-      rdfs:subClassOf  bim:Errados ;
-      rdfs:label  "Tipos.de.Erros"@pt  . 
-
-
-bim:Erro.de.Projeto rdf:type  owl:Class  ;
-      rdfs:subClassOf  bim:Tipos.de.Erros ;
-      rdfs:label  "Erro de Projeto"@pt  . 
-
-
-bim:Erro.Implantação rdf:type  owl:Class  ;
-      rdfs:subClassOf  bim:Erro.de.Projeto ;
-      rdfs:label  "Erro Implantação"@pt ;
-      bim:Definição   "Classe que aponta um erro de projeto relacionado com questões de Implantação."@pt ;
-      bim:Definición  "Clase que apunta a un error de proyecto relacionado con problemas de despliegue."@es ;
-      bim:Definition  "Class that points to a project error related to Deployment issues."@en ;
-      bim:Natureza    "Errados"@pt ;
-      bim:Espécie     "Tipos de Erros"@pt ;
-      bim:Tema        "Erro de Projeto"@pt ;
-      bim:Disciplina  "Interdisciplinar"@pt ;
-      bim:Chave       "Key-ERR-2"@pt  . 
-
-
-bim:Conceitos rdf:type  owl:Class  ;
-      rdfs:subClassOf  bim:BIM  . 
-
-
-bim:Errados rdf:type  owl:Class  ;
-      rdfs:subClassOf  bim:Conceitos ;
-      rdfs:label  "Errados"@pt  . 
-
-
-bim:Tipos.de.Erros rdf:type  owl:Class  ;
-      rdfs:subClassOf  bim:Errados ;
-      rdfs:label  "Tipos.de.Erros"@pt  . 
-
-
-bim:Erro.de.Projeto rdf:type  owl:Class  ;
-      rdfs:subClassOf  bim:Tipos.de.Erros ;
-      rdfs:label  "Erro de Projeto"@pt  . 
-
-
-bim:Erro.Instalações rdf:type  owl:Class  ;
-      rdfs:subClassOf  bim:Erro.de.Projeto ;
-      rdfs:label  "Erro Instalações"@pt ;
-      bim:Definição   "Classe que aponta um erro de projeto relacionado com questões de Instalações."@pt ;
-      bim:Definición  "Clase que apunta a un error de diseño relacionado con problemas de Instalaciones."@es ;
-      bim:Definition  "Class that points to a design error related to Installations issues."@en ;
-      bim:Natureza    "Errados"@pt ;
-      bim:Espécie     "Tipos de Erros"@pt ;
-      bim:Tema        "Erro de Projeto"@pt ;
-      bim:Disciplina  "Interdisciplinar"@pt ;
-      bim:Chave       "Key-ERR-2"@pt  . 
+      bim:Chave       "Key-GER-19"@pt  . 
 
 
 bim:Conceitos rdf:type  owl:Class  ;
@@ -570,39 +794,7 @@ bim:Erro.Legal rdf:type  owl:Class  ;
       bim:Espécie     "Tipos de Erros"@pt ;
       bim:Tema        "Erro de Projeto"@pt ;
       bim:Disciplina  "Interdisciplinar"@pt ;
-      bim:Chave       "Key-ERR-2"@pt  . 
-
-
-bim:Conceitos rdf:type  owl:Class  ;
-      rdfs:subClassOf  bim:BIM  . 
-
-
-bim:Errados rdf:type  owl:Class  ;
-      rdfs:subClassOf  bim:Conceitos ;
-      rdfs:label  "Errados"@pt  . 
-
-
-bim:Tipos.de.Erros rdf:type  owl:Class  ;
-      rdfs:subClassOf  bim:Errados ;
-      rdfs:label  "Tipos.de.Erros"@pt  . 
-
-
-bim:Erro.de.Projeto rdf:type  owl:Class  ;
-      rdfs:subClassOf  bim:Tipos.de.Erros ;
-      rdfs:label  "Erro de Projeto"@pt  . 
-
-
-bim:Erro.Mobiliário rdf:type  owl:Class  ;
-      rdfs:subClassOf  bim:Erro.de.Projeto ;
-      rdfs:label  "Erro Mobiliário"@pt ;
-      bim:Definição   "Classe que aponta um erro de projeto relacionado com questões de Mobiliário."@pt ;
-      bim:Definición  "Clase que señala un error de diseño relacionado con problemas de muebles."@es ;
-      bim:Definition  "Class that points out a design error related to furniture issues."@en ;
-      bim:Natureza    "Errados"@pt ;
-      bim:Espécie     "Tipos de Erros"@pt ;
-      bim:Tema        "Erro de Projeto"@pt ;
-      bim:Disciplina  "Interdisciplinar"@pt ;
-      bim:Chave       "Key-ERR-2"@pt  . 
+      bim:Chave       "Key-GER-20"@pt  . 
 
 
 bim:Conceitos rdf:type  owl:Class  ;
@@ -634,39 +826,7 @@ bim:Erro.Paisagístico rdf:type  owl:Class  ;
       bim:Espécie     "Tipos de Erros"@pt ;
       bim:Tema        "Erro de Projeto"@pt ;
       bim:Disciplina  "Interdisciplinar"@pt ;
-      bim:Chave       "Key-ERR-2"@pt  . 
-
-
-bim:Conceitos rdf:type  owl:Class  ;
-      rdfs:subClassOf  bim:BIM  . 
-
-
-bim:Errados rdf:type  owl:Class  ;
-      rdfs:subClassOf  bim:Conceitos ;
-      rdfs:label  "Errados"@pt  . 
-
-
-bim:Tipos.de.Erros rdf:type  owl:Class  ;
-      rdfs:subClassOf  bim:Errados ;
-      rdfs:label  "Tipos.de.Erros"@pt  . 
-
-
-bim:Erro.de.Projeto rdf:type  owl:Class  ;
-      rdfs:subClassOf  bim:Tipos.de.Erros ;
-      rdfs:label  "Erro de Projeto"@pt  . 
-
-
-bim:Erro.Segurança rdf:type  owl:Class  ;
-      rdfs:subClassOf  bim:Erro.de.Projeto ;
-      rdfs:label  "Erro Segurança"@pt ;
-      bim:Definição   "Classe que aponta um erro de projeto relacionado com questões Segurança (Incêndio, Risco de queda, etc.)."@pt ;
-      bim:Definición  "Clase que apunta a un error de diseño relacionado con problemas de seguridad (incendio, riesgo de caída, etc.)."@es ;
-      bim:Definition  "Class that points to a design error related to Safety issues (Fire, Risk of falling, etc.)."@en ;
-      bim:Natureza    "Errados"@pt ;
-      bim:Espécie     "Tipos de Erros"@pt ;
-      bim:Tema        "Erro de Projeto"@pt ;
-      bim:Disciplina  "Interdisciplinar"@pt ;
-      bim:Chave       "Key-ERR-2"@pt  . 
+      bim:Chave       "Key-GER-21"@pt  . 
 
 
 bim:Conceitos rdf:type  owl:Class  ;
@@ -698,167 +858,1473 @@ bim:Erro.Urbano rdf:type  owl:Class  ;
       bim:Espécie     "Tipos de Erros"@pt ;
       bim:Tema        "Erro de Projeto"@pt ;
       bim:Disciplina  "Interdisciplinar"@pt ;
-      bim:Chave       "Key-ERR-2"@pt  . 
+      bim:Chave       "Key-GER-22"@pt  . 
+
+
+bim:Conceitos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:BIM  . 
+
+
+bim:Normativos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Conceitos ;
+      rdfs:label  "Normativos"@pt  . 
+
+
+bim:ABNT rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Normativos ;
+      rdfs:label  "ABNT"@pt  . 
+
+
+bim:NBR.Parte rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:ABNT ;
+      rdfs:label  "NBR.Parte"@pt  . 
+
+
+bim:NBR.0M rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:NBR.Parte ;
+      rdfs:label  "NBR.0M"@pt ;
+      bim:Definição   "Código ABNT do sistema de classificação da construção do Brasil. NBR 15.965 - 0M. Códigos de Materiais."@pt ;
+      bim:Definición  "Código ABNT del sistema de clasificación de la construcción en Brasil. NBR 15.965 - 0M. Códigos de Materiales."@es ;
+      bim:Definition  "ABNT code of the construction classification system in Brazil. NBR 15.965 - 0M. Material Codes."@en ;
+      bim:Natureza    "Normativos"@pt ;
+      bim:Espécie     "ABNT"@pt ;
+      bim:Tema        "NBR.Parte"@pt ;
+      bim:Disciplina  "Interdisciplinar"@pt ;
+      bim:Chave       "Key-GER-23"@pt ;
+      bim:CatRevit    "[ OST_Materials : OST_MaterialTags ]"   ;
+      bim:ClasseIfc   "[ IfcMaterial : IfcText : IfcLabel : IfcMaterialRelationship ]"   ;
+      bim:ABNT        "0M"    . 
+
+
+bim:Conceitos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:BIM  . 
+
+
+bim:Normativos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Conceitos ;
+      rdfs:label  "Normativos"@pt  . 
+
+
+bim:ABNT rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Normativos ;
+      rdfs:label  "ABNT"@pt  . 
+
+
+bim:NBR.Parte rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:ABNT ;
+      rdfs:label  "NBR.Parte"@pt  . 
+
+
+bim:NBR.0P rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:NBR.Parte ;
+      rdfs:label  "NBR.0P"@pt ;
+      bim:Definição   "Código ABNT do sistema de classificação da construção do Brasil. NBR 15.965 - 0P. Códigos de Propriedades."@pt ;
+      bim:Definición  "Código ABNT del sistema de clasificación de la construcción en Brasil. NBR 15.965 - 0P. Códigos de Propiedades."@es ;
+      bim:Definition  "ABNT code of the construction classification system in Brazil. NBR 15.965 - 0P. Property Codes."@en ;
+      bim:Natureza    "Normativos"@pt ;
+      bim:Espécie     "ABNT"@pt ;
+      bim:Tema        "NBR.Parte"@pt ;
+      bim:Disciplina  "Interdisciplinar"@pt ;
+      bim:Chave       "Key-GER-24"@pt ;
+      bim:CatRevit    "[ BuiltInParameter ]"   ;
+      bim:ClasseIfc   "[ IfcProperty : IfcIdentifier : IfcText ]"   ;
+      bim:ABNT        "0P"    . 
+
+
+bim:Conceitos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:BIM  . 
+
+
+bim:Normativos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Conceitos ;
+      rdfs:label  "Normativos"@pt  . 
+
+
+bim:ABNT rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Normativos ;
+      rdfs:label  "ABNT"@pt  . 
+
+
+bim:NBR.Parte rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:ABNT ;
+      rdfs:label  "NBR.Parte"@pt  . 
+
+
+bim:NBR.1D rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:NBR.Parte ;
+      rdfs:label  "NBR.1D"@pt ;
+      bim:Definição   "Código ABNT do sistema de classificação da construção do Brasil. NBR 15.965 - 1D. Códigos de Disciplinas."@pt ;
+      bim:Definición  "Código ABNT del sistema de clasificación de la construcción en Brasil. NBR 15.965 - 1D. Códigos de Especialidades."@es ;
+      bim:Definition  "ABNT code of the construction classification system in Brazil. NBR 15.965 - 1D. Discipline Codes."@en ;
+      bim:Natureza    "Normativos"@pt ;
+      bim:Espécie     "ABNT"@pt ;
+      bim:Tema        "NBR.Parte"@pt ;
+      bim:Disciplina  "Interdisciplinar"@pt ;
+      bim:Chave       "Key-GER-25"@pt ;
+      bim:ClasseIfc   "[ IfcActor ]"   ;
+      bim:ABNT        "1D"    . 
+
+
+bim:Conceitos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:BIM  . 
+
+
+bim:Normativos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Conceitos ;
+      rdfs:label  "Normativos"@pt  . 
+
+
+bim:ABNT rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Normativos ;
+      rdfs:label  "ABNT"@pt  . 
+
+
+bim:NBR.Parte rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:ABNT ;
+      rdfs:label  "NBR.Parte"@pt  . 
+
+
+bim:NBR.1F rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:NBR.Parte ;
+      rdfs:label  "NBR.1F"@pt ;
+      bim:Definição   "Código ABNT do sistema de classificação da construção do Brasil. NBR 15.965 - 1F. Códigos de Fases."@pt ;
+      bim:Definición  "Código ABNT del sistema de clasificación de la construcción en Brasil. NBR 15.965 - 1F. Códigos de Fases de Projeto y Construcción."@es ;
+      bim:Definition  "ABNT code of the construction classification system in Brazil. NBR 15.965 - 1F. Phase Codes."@en ;
+      bim:Natureza    "Normativos"@pt ;
+      bim:Espécie     "ABNT"@pt ;
+      bim:Tema        "NBR.Parte"@pt ;
+      bim:Disciplina  "Interdisciplinar"@pt ;
+      bim:Chave       "Key-GER-26"@pt ;
+      bim:CatRevit    "[ OST_Phases ]"   ;
+      bim:ClasseIfc   "[ IfcTask ]"   ;
+      bim:ABNT        "1F"    . 
+
+
+bim:Conceitos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:BIM  . 
+
+
+bim:Normativos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Conceitos ;
+      rdfs:label  "Normativos"@pt  . 
+
+
+bim:ABNT rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Normativos ;
+      rdfs:label  "ABNT"@pt  . 
+
+
+bim:NBR.Parte rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:ABNT ;
+      rdfs:label  "NBR.Parte"@pt  . 
+
+
+bim:NBR.1S rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:NBR.Parte ;
+      rdfs:label  "NBR.1S"@pt ;
+      bim:Definição   "Código ABNT do sistema de classificação da construção do Brasil. NBR 15.965 - 1S. Códigos de Serviços."@pt ;
+      bim:Definición  "Código ABNT del sistema de clasificación de la construcción en Brasil. NBR 15.965 - 1S. Códigos de Servicios de Construcción."@es ;
+      bim:Definition  "ABNT code of the construction classification system in Brazil. NBR 15.965 - 1S. Service Codes."@en ;
+      bim:Natureza    "Normativos"@pt ;
+      bim:Espécie     "ABNT"@pt ;
+      bim:Tema        "NBR.Parte"@pt ;
+      bim:Disciplina  "Interdisciplinar"@pt ;
+      bim:Chave       "Key-GER-27"@pt ;
+      bim:ClasseIfc   "[ IfcActor ]"   ;
+      bim:ABNT        "1S"    . 
+
+
+bim:Conceitos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:BIM  . 
+
+
+bim:Normativos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Conceitos ;
+      rdfs:label  "Normativos"@pt  . 
+
+
+bim:ABNT rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Normativos ;
+      rdfs:label  "ABNT"@pt  . 
+
+
+bim:NBR.Parte rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:ABNT ;
+      rdfs:label  "NBR.Parte"@pt  . 
+
+
+bim:NBR.2C rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:NBR.Parte ;
+      rdfs:label  "NBR.2C"@pt ;
+      bim:Definição   "Código ABNT do sistema de classificação da construção do Brasil. NBR 15.965 - 2C. Códigos de Produtos construtivos."@pt ;
+      bim:Definición  "Código ABNT del sistema de clasificación de la construcción en Brasil. NBR 15.965 - 2C. Códigos de Productos de Construcción."@es ;
+      bim:Definition  "ABNT code of the construction classification system in Brazil. NBR 15.965 - 2C. Codes of Constructive Products."@en ;
+      bim:Natureza    "Normativos"@pt ;
+      bim:Espécie     "ABNT"@pt ;
+      bim:Tema        "NBR.Parte"@pt ;
+      bim:Disciplina  "Interdisciplinar"@pt ;
+      bim:Chave       "Key-GER-28"@pt ;
+      bim:ABNT        "2C"    . 
+
+
+bim:Conceitos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:BIM  . 
+
+
+bim:Normativos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Conceitos ;
+      rdfs:label  "Normativos"@pt  . 
+
+
+bim:ABNT rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Normativos ;
+      rdfs:label  "ABNT"@pt  . 
+
+
+bim:NBR.Parte rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:ABNT ;
+      rdfs:label  "NBR.Parte"@pt  . 
+
+
+bim:NBR.2N rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:NBR.Parte ;
+      rdfs:label  "NBR.2N"@pt ;
+      bim:Definição   "Código ABNT do sistema de classificação da construção do Brasil. NBR 15.965 - 2N. Códigos de Recursos Humanos."@pt ;
+      bim:Definición  "Código ABNT del sistema de clasificación de la construcción en Brasil. NBR 15.965 - 2N. Códigos de Recursos Humanos."@es ;
+      bim:Definition  "ABNT code of the construction classification system in Brazil. NBR 15.965 - 2N. Human Resources Codes."@en ;
+      bim:Natureza    "Normativos"@pt ;
+      bim:Espécie     "ABNT"@pt ;
+      bim:Tema        "NBR.Parte"@pt ;
+      bim:Disciplina  "Interdisciplinar"@pt ;
+      bim:Chave       "Key-GER-29"@pt ;
+      bim:ABNT        "2N"    . 
+
+
+bim:Conceitos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:BIM  . 
+
+
+bim:Normativos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Conceitos ;
+      rdfs:label  "Normativos"@pt  . 
+
+
+bim:ABNT rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Normativos ;
+      rdfs:label  "ABNT"@pt  . 
+
+
+bim:NBR.Parte rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:ABNT ;
+      rdfs:label  "NBR.Parte"@pt  . 
+
+
+bim:NBR.2Q rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:NBR.Parte ;
+      rdfs:label  "NBR.2Q"@pt ;
+      bim:Definição   "Código ABNT do sistema de classificação da construção do Brasil. NBR 15.965 - 2Q. Códigos de Equipamentos."@pt ;
+      bim:Definición  "Código ABNT del sistema de clasificación de la construcción en Brasil. NBR 15.965 - 2Q. Códigos de Equipamientos."@es ;
+      bim:Definition  "ABNT code of the construction classification system in Brazil. NBR 15.965 - 2Q. Equipment Codes."@en ;
+      bim:Natureza    "Normativos"@pt ;
+      bim:Espécie     "ABNT"@pt ;
+      bim:Tema        "NBR.Parte"@pt ;
+      bim:Disciplina  "Interdisciplinar"@pt ;
+      bim:Chave       "Key-GER-30"@pt ;
+      bim:ABNT        "2Q"    . 
+
+
+bim:Conceitos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:BIM  . 
+
+
+bim:Normativos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Conceitos ;
+      rdfs:label  "Normativos"@pt  . 
+
+
+bim:ABNT rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Normativos ;
+      rdfs:label  "ABNT"@pt  . 
+
+
+bim:NBR.Parte rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:ABNT ;
+      rdfs:label  "NBR.Parte"@pt  . 
+
+
+bim:NBR.3E rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:NBR.Parte ;
+      rdfs:label  "NBR.3E"@pt ;
+      bim:Definição   "Código ABNT do sistema de classificação da construção do Brasil. NBR 15.965 - 3E. Códigos de Elementos da construção."@pt ;
+      bim:Definición  "Código ABNT del sistema de clasificación de la construcción en Brasil. NBR 15.965 - 3E. Códigos de Elementos de Edificación."@es ;
+      bim:Definition  "ABNT code of the construction classification system in Brazil. NBR 15.965 - 3E. Building Element Codes."@en ;
+      bim:Natureza    "Normativos"@pt ;
+      bim:Espécie     "ABNT"@pt ;
+      bim:Tema        "NBR.Parte"@pt ;
+      bim:Disciplina  "Interdisciplinar"@pt ;
+      bim:Chave       "Key-GER-31"@pt ;
+      bim:ABNT        "3E"    . 
+
+
+bim:Conceitos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:BIM  . 
+
+
+bim:Normativos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Conceitos ;
+      rdfs:label  "Normativos"@pt  . 
+
+
+bim:ABNT rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Normativos ;
+      rdfs:label  "ABNT"@pt  . 
+
+
+bim:NBR.Parte rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:ABNT ;
+      rdfs:label  "NBR.Parte"@pt  . 
+
+
+bim:NBR.3R rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:NBR.Parte ;
+      rdfs:label  "NBR.3R"@pt ;
+      bim:Definição   "Código ABNT do sistema de classificação da construção do Brasil. NBR 15.965 - 3R. Códigos de Recursos da construção."@pt ;
+      bim:Definición  "Código ABNT del sistema de clasificación de la construcción en Brasil. NBR 15.965 - 3R. Códigos de Recursos de Construcción."@es ;
+      bim:Definition  "ABNT code of the construction classification system in Brazil. NBR 15.965 - 3R. Building Resource Codes."@en ;
+      bim:Natureza    "Normativos"@pt ;
+      bim:Espécie     "ABNT"@pt ;
+      bim:Tema        "NBR.Parte"@pt ;
+      bim:Disciplina  "Interdisciplinar"@pt ;
+      bim:Chave       "Key-GER-32"@pt ;
+      bim:ABNT        "3R"    . 
+
+
+bim:Conceitos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:BIM  . 
+
+
+bim:Normativos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Conceitos ;
+      rdfs:label  "Normativos"@pt  . 
+
+
+bim:ABNT rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Normativos ;
+      rdfs:label  "ABNT"@pt  . 
+
+
+bim:NBR.Parte rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:ABNT ;
+      rdfs:label  "NBR.Parte"@pt  . 
+
+
+bim:NBR.4A rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:NBR.Parte ;
+      rdfs:label  "NBR.4A"@pt ;
+      bim:Definição   "Código ABNT do sistema de classificação da construção do Brasil. NBR 15.965 - 4A. Códigos de Ambientes."@pt ;
+      bim:Definición  "Código ABNT del sistema de clasificación de la construcción en Brasil. NBR 15.965 - 4A. Códigos de Ambientes."@es ;
+      bim:Definition  "ABNT code of the construction classification system in Brazil. NBR 15.965 - 4A. Room Codes."@en ;
+      bim:Natureza    "Normativos"@pt ;
+      bim:Espécie     "ABNT"@pt ;
+      bim:Tema        "NBR.Parte"@pt ;
+      bim:Disciplina  "Interdisciplinar"@pt ;
+      bim:Chave       "Key-GER-33"@pt ;
+      bim:CatRevit    "[ OST_Rooms : OST_MEPSpaces : OST_MEPSystemZone ]"   ;
+      bim:ClasseIfc   "[ IfcSpace : IfcRelSpaceBoundary : IfcSpaceType : IfcSpaceTypeEnum ]"   ;
+      bim:ABNT        "4A"    . 
+
+
+bim:Conceitos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:BIM  . 
+
+
+bim:Normativos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Conceitos ;
+      rdfs:label  "Normativos"@pt  . 
+
+
+bim:ABNT rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Normativos ;
+      rdfs:label  "ABNT"@pt  . 
+
+
+bim:NBR.Parte rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:ABNT ;
+      rdfs:label  "NBR.Parte"@pt  . 
+
+
+bim:NBR.4U rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:NBR.Parte ;
+      rdfs:label  "NBR.4U"@pt ;
+      bim:Definição   "Código ABNT do sistema de classificação da construção do Brasil. NBR 15.965 - 4U. Códigos de Unidades funcionais."@pt ;
+      bim:Definición  "Código ABNT del sistema de clasificación de la construcción en Brasil. NBR 15.965 - 4U. Códigos de Unidades Funcionales."@es ;
+      bim:Definition  "ABNT code of the construction classification system in Brazil. NBR 15.965 - 4U. Functional Unit Codes."@en ;
+      bim:Natureza    "Normativos"@pt ;
+      bim:Espécie     "ABNT"@pt ;
+      bim:Tema        "NBR.Parte"@pt ;
+      bim:Disciplina  "Interdisciplinar"@pt ;
+      bim:Chave       "Key-GER-34"@pt ;
+      bim:CatRevit    "[ OST_Rooms : OST_MEPSpaces : OST_MEPSystemZone ]"   ;
+      bim:ClasseIfc   "[ IfcSpace : IfcRelSpaceBoundary : IfcSpaceType : IfcSpaceTypeEnum ]"   ;
+      bim:ABNT        "4U"    . 
+
+
+bim:Conceitos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:BIM  . 
+
+
+bim:Normativos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Conceitos ;
+      rdfs:label  "Normativos"@pt  . 
+
+
+bim:ABNT rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Normativos ;
+      rdfs:label  "ABNT"@pt  . 
+
+
+bim:NBR.Parte rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:ABNT ;
+      rdfs:label  "NBR.Parte"@pt  . 
+
+
+bim:NBR.5I rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:NBR.Parte ;
+      rdfs:label  "NBR.5I"@pt ;
+      bim:Definição   "Código ABNT do sistema de classificação da construção do Brasil. NBR 15.965 - 5I. Códigos de Informação da construção."@pt ;
+      bim:Definición  "Código ABNT del sistema de clasificación de la construcción en Brasil. NBR 15.965 - 5I. Códigos de Información de la Edificación."@es ;
+      bim:Definition  "ABNT code of the construction classification system in Brazil. NBR 15.965 - 5I. Building Information Codes."@en ;
+      bim:Natureza    "Normativos"@pt ;
+      bim:Espécie     "ABNT"@pt ;
+      bim:Tema        "NBR.Parte"@pt ;
+      bim:Disciplina  "Interdisciplinar"@pt ;
+      bim:Chave       "Key-GER-35"@pt ;
+      bim:CatRevit    "[ OST_Sheets : OST_TitleBlocks : OST_Revisions : OST_RevisionNumberingSequences ]"   ;
+      bim:ClasseIfc   "[ IfcAnnotation ]"   ;
+      bim:ABNT        "5I"    . 
+
+
+bim:Conceitos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:BIM  . 
+
+
+bim:SomaSUS rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Conceitos ;
+      rdfs:label  "SomaSUS"@pt  . 
+
+
+bim:SUS.Caderno rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SomaSUS ;
+      rdfs:label  "SUS.Caderno"@pt  . 
+
+
+bim:SUS.Informação rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SUS.Caderno ;
+      rdfs:label  "SUS.Informação"@pt  . 
+
+
+bim:SUS.Volume rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SUS.Informação ;
+      rdfs:label  "SUS.Volume"@pt ;
+      bim:Definição   "Volumes do Caderno SomaSUS. Sistema Único de Saúde do Brasil."@pt ;
+      bim:Definición  "Volúmenes del Cuaderno SomaSUS. Sistema Único de Salud de Brasil."@es ;
+      bim:Definition  "Volumes of the SomaSUS Notebook. Unified Health System of Brazil."@en ;
+      bim:Natureza    "SUS.Caderno"@pt ;
+      bim:Espécie     "SUS.Informação"@pt ;
+      bim:Tema        "SUS.Volume"@pt ;
+      bim:Disciplina  "Hospitalar Público"@pt ;
+      bim:Chave       "Key-SUS-36"@pt ;
+      bim:CatRevit    "[ OST_Sheets : OST_TitleBlocks : OST_Revisions : OST_RevisionNumberingSequences ]"   ;
+      bim:ClasseIfc   "[ IfcAnnotation ]"   ;
+      bim:ABNT        "[ 5I.10.54.12.16 ]"    . 
+
+
+bim:Conceitos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:BIM  . 
+
+
+bim:SomaSUS rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Conceitos ;
+      rdfs:label  "SomaSUS"@pt  . 
+
+
+bim:SUS.Ocupação rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SomaSUS ;
+      rdfs:label  "SUS.Ocupação"@pt  . 
+
+
+bim:SUS.Ambientes rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SUS.Ocupação ;
+      rdfs:label  "SUS.Ambientes"@pt  . 
+
+
+bim:SUS.Area rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SUS.Ambientes ;
+      rdfs:label  "SUS.Area"@pt ;
+      bim:Definição   "Se refere a um ambiente não totalmente enclausurado."@pt ;
+      bim:Definición  "Se refiere a un entorno que no está totalmente enclaustrado."@es ;
+      bim:Definition  "It refers to an environment that is not totally cloistered."@en ;
+      bim:Natureza    "SUS.Ocupação"@pt ;
+      bim:Espécie     "SUS.Ambientes"@pt ;
+      bim:Tema        "SUS.Area"@pt ;
+      bim:Disciplina  "Hospitalar Público"@pt ;
+      bim:Chave       "Key-SUS-37"@pt ;
+      bim:CatRevit    "[ OST_Areas : OST_Rooms : OST_MEPSpaces : OST_MEPZone ]"   ;
+      bim:ClasseIfc   "[ IfcZone : IfcSpace ]"   ;
+      bim:ABNT        "[ 4A.43.04 ]"    . 
+
+
+bim:Conceitos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:BIM  . 
+
+
+bim:SomaSUS rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Conceitos ;
+      rdfs:label  "SomaSUS"@pt  . 
+
+
+bim:SUS.Ocupação rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SomaSUS ;
+      rdfs:label  "SUS.Ocupação"@pt  . 
+
+
+bim:SUS.Ambientes rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SUS.Ocupação ;
+      rdfs:label  "SUS.Ambientes"@pt  . 
+
+
+bim:SUS.Box rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SUS.Ambientes ;
+      rdfs:label  "SUS.Box"@pt ;
+      bim:Definição   "Se refere a um ambiente fechado e pequeno, normalmente para atender pacientes."@pt ;
+      bim:Definición  "Se refiere a un entorno cerrado y pequeño, generalmente para atender a los pacientes."@es ;
+      bim:Definition  "It refers to a closed and small environment, usually to serve patients."@en ;
+      bim:Natureza    "SUS.Ocupação"@pt ;
+      bim:Espécie     "SUS.Ambientes"@pt ;
+      bim:Tema        "SUS.Box"@pt ;
+      bim:Disciplina  "Hospitalar Público"@pt ;
+      bim:Chave       "Key-SUS-38"@pt ;
+      bim:CatRevit    "[ OST_Areas : OST_Rooms : OST_MEPSpaces : OST_MEPZone ]"   ;
+      bim:ClasseIfc   "[ IfcZone : IfcSpace ]"   ;
+      bim:ABNT        "[ 4A.43.04 ]"    . 
+
+
+bim:Conceitos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:BIM  . 
+
+
+bim:SomaSUS rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Conceitos ;
+      rdfs:label  "SomaSUS"@pt  . 
+
+
+bim:SUS.Ocupação rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SomaSUS ;
+      rdfs:label  "SUS.Ocupação"@pt  . 
+
+
+bim:SUS.Ambientes rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SUS.Ocupação ;
+      rdfs:label  "SUS.Ambientes"@pt  . 
+
+
+bim:SUS.Consultório rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SUS.Ambientes ;
+      rdfs:label  "SUS.Consultório"@pt ;
+      bim:Definição   "Se refere a um ambiente de tipo consultório médico."@pt ;
+      bim:Definición  "Se refiere a un entorno tipo consultorio médico."@es ;
+      bim:Definition  "It refers to a doctor's office-type environment."@en ;
+      bim:Natureza    "SUS.Ocupação"@pt ;
+      bim:Espécie     "SUS.Ambientes"@pt ;
+      bim:Tema        "SUS.Consultório"@pt ;
+      bim:Disciplina  "Hospitalar Público"@pt ;
+      bim:Chave       "Key-SUS-39"@pt ;
+      bim:CatRevit    "[ OST_Areas : OST_Rooms : OST_MEPSpaces : OST_MEPZone ]"   ;
+      bim:ClasseIfc   "[ IfcZone : IfcSpace ]"   ;
+      bim:ABNT        "[ 4A.43.04 ]"    . 
+
+
+bim:Conceitos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:BIM  . 
+
+
+bim:SomaSUS rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Conceitos ;
+      rdfs:label  "SomaSUS"@pt  . 
+
+
+bim:SUS.Ocupação rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SomaSUS ;
+      rdfs:label  "SUS.Ocupação"@pt  . 
+
+
+bim:SUS.Ambientes rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SUS.Ocupação ;
+      rdfs:label  "SUS.Ambientes"@pt  . 
+
+
+bim:SUS.Enfermaria rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SUS.Ambientes ;
+      rdfs:label  "SUS.Enfermaria"@pt ;
+      bim:Definição   "Se refere a um ambiente equipado para cumprir funcões de enfermaria."@pt ;
+      bim:Definición  "Se refiere a un entorno equipado para cumplir funciones de enfermería."@es ;
+      bim:Definition  "It refers to an environment equipped to fulfill ward functions."@en ;
+      bim:Natureza    "SUS.Ocupação"@pt ;
+      bim:Espécie     "SUS.Ambientes"@pt ;
+      bim:Tema        "SUS.Enfermaria"@pt ;
+      bim:Disciplina  "Hospitalar Público"@pt ;
+      bim:Chave       "Key-SUS-40"@pt ;
+      bim:CatRevit    "[ OST_Areas : OST_Rooms : OST_MEPSpaces : OST_MEPZone ]"   ;
+      bim:ClasseIfc   "[ IfcZone : IfcSpace ]"   ;
+      bim:ABNT        "[ 4A.43.04 ]"    . 
+
+
+bim:Conceitos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:BIM  . 
+
+
+bim:SomaSUS rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Conceitos ;
+      rdfs:label  "SomaSUS"@pt  . 
+
+
+bim:SUS.Ocupação rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SomaSUS ;
+      rdfs:label  "SUS.Ocupação"@pt  . 
+
+
+bim:SUS.Ambientes rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SUS.Ocupação ;
+      rdfs:label  "SUS.Ambientes"@pt  . 
+
+
+bim:SUS.Laboratório rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SUS.Ambientes ;
+      rdfs:label  "SUS.Laboratório"@pt ;
+      bim:Definição   "Se refere a um ambiente equipado para cumprir funcões laboratoriais."@pt ;
+      bim:Definición  "Se refiere a un entorno equipado para realizar funciones de laboratorio."@es ;
+      bim:Definition  "It refers to an environment equipped to perform laboratory functions."@en ;
+      bim:Natureza    "SUS.Ocupação"@pt ;
+      bim:Espécie     "SUS.Ambientes"@pt ;
+      bim:Tema        "SUS.Laboratório"@pt ;
+      bim:Disciplina  "Hospitalar Público"@pt ;
+      bim:Chave       "Key-SUS-41"@pt ;
+      bim:CatRevit    "[ OST_Areas : OST_Rooms : OST_MEPSpaces : OST_MEPZone ]"   ;
+      bim:ClasseIfc   "[ IfcZone : IfcSpace ]"   ;
+      bim:ABNT        "[ 4A.43.04 ]"    . 
+
+
+bim:Conceitos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:BIM  . 
+
+
+bim:SomaSUS rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Conceitos ;
+      rdfs:label  "SomaSUS"@pt  . 
+
+
+bim:SUS.Ocupação rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SomaSUS ;
+      rdfs:label  "SUS.Ocupação"@pt  . 
+
+
+bim:SUS.Ambientes rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SUS.Ocupação ;
+      rdfs:label  "SUS.Ambientes"@pt  . 
+
+
+bim:SUS.Piscina rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SUS.Ambientes ;
+      rdfs:label  "SUS.Piscina"@pt ;
+      bim:Definição   "Se refere a um ambiente fechado ou aberto para piscinas de tratamento médico."@pt ;
+      bim:Definición  "Se refiere a un entorno cerrado o abierto para piscinas de tratamiento médico."@es ;
+      bim:Definition  "It refers to a closed or open environment for medical treatment pools."@en ;
+      bim:Natureza    "SUS.Ocupação"@pt ;
+      bim:Espécie     "SUS.Ambientes"@pt ;
+      bim:Tema        "SUS.Piscina"@pt ;
+      bim:Disciplina  "Hospitalar Público"@pt ;
+      bim:Chave       "Key-SUS-42"@pt ;
+      bim:CatRevit    "[ OST_Areas : OST_Rooms : OST_MEPSpaces : OST_MEPZone ]"   ;
+      bim:ClasseIfc   "[ IfcZone : IfcSpace ]"   ;
+      bim:ABNT        "[ 4A.43.04 ]"    . 
+
+
+bim:Conceitos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:BIM  . 
+
+
+bim:SomaSUS rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Conceitos ;
+      rdfs:label  "SomaSUS"@pt  . 
+
+
+bim:SUS.Ocupação rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SomaSUS ;
+      rdfs:label  "SUS.Ocupação"@pt  . 
+
+
+bim:SUS.Ambientes rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SUS.Ocupação ;
+      rdfs:label  "SUS.Ambientes"@pt  . 
+
+
+bim:SUS.Posto rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SUS.Ambientes ;
+      rdfs:label  "SUS.Posto"@pt ;
+      bim:Definição   "Se refere a um posto de enfermagem associado a uma enfermaria."@pt ;
+      bim:Definición  "Se refiere a un puesto de enfermería asociado a una enfermería."@es ;
+      bim:Definition  "It refers to a nursing station associated with an infirmary."@en ;
+      bim:Natureza    "SUS.Ocupação"@pt ;
+      bim:Espécie     "SUS.Ambientes"@pt ;
+      bim:Tema        "SUS.Posto"@pt ;
+      bim:Disciplina  "Hospitalar Público"@pt ;
+      bim:Chave       "Key-SUS-43"@pt ;
+      bim:CatRevit    "[ OST_Areas : OST_Rooms : OST_MEPSpaces : OST_MEPZone ]"   ;
+      bim:ClasseIfc   "[ IfcZone : IfcSpace ]"   ;
+      bim:ABNT        "[ 4A.43.04 ]"    . 
+
+
+bim:Conceitos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:BIM  . 
+
+
+bim:SomaSUS rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Conceitos ;
+      rdfs:label  "SomaSUS"@pt  . 
+
+
+bim:SUS.Ocupação rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SomaSUS ;
+      rdfs:label  "SUS.Ocupação"@pt  . 
+
+
+bim:SUS.Ambientes rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SUS.Ocupação ;
+      rdfs:label  "SUS.Ambientes"@pt  . 
+
+
+bim:SUS.Quarto rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SUS.Ambientes ;
+      rdfs:label  "SUS.Quarto"@pt ;
+      bim:Definição   "Se refere a um quarto de internação."@pt ;
+      bim:Definición  "Se refiere a una sala de hospitalización."@es ;
+      bim:Definition  "It refers to a hospitalization room."@en ;
+      bim:Natureza    "SUS.Ocupação"@pt ;
+      bim:Espécie     "SUS.Ambientes"@pt ;
+      bim:Tema        "SUS.Quarto"@pt ;
+      bim:Disciplina  "Hospitalar Público"@pt ;
+      bim:Chave       "Key-SUS-44"@pt ;
+      bim:CatRevit    "[ OST_Areas : OST_Rooms : OST_MEPSpaces : OST_MEPZone ]"   ;
+      bim:ClasseIfc   "[ IfcZone : IfcSpace ]"   ;
+      bim:ABNT        "[ 4A.43.04 ]"    . 
+
+
+bim:Conceitos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:BIM  . 
+
+
+bim:SomaSUS rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Conceitos ;
+      rdfs:label  "SomaSUS"@pt  . 
+
+
+bim:SUS.Ocupação rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SomaSUS ;
+      rdfs:label  "SUS.Ocupação"@pt  . 
+
+
+bim:SUS.Ambientes rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SUS.Ocupação ;
+      rdfs:label  "SUS.Ambientes"@pt  . 
+
+
+bim:SUS.Sala rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SUS.Ambientes ;
+      rdfs:label  "SUS.Sala"@pt ;
+      bim:Definição   "Se refere a uma sala para funcionar como atendimento administrativo ou técnico."@pt ;
+      bim:Definición  "Se refiere a una sala para funcionar como servicio administrativo o técnico."@es ;
+      bim:Definition  "It refers to a room to function as administrative or technical service."@en ;
+      bim:Natureza    "SUS.Ocupação"@pt ;
+      bim:Espécie     "SUS.Ambientes"@pt ;
+      bim:Tema        "SUS.Sala"@pt ;
+      bim:Disciplina  "Hospitalar Público"@pt ;
+      bim:Chave       "Key-SUS-45"@pt ;
+      bim:CatRevit    "[ OST_Areas : OST_Rooms : OST_MEPSpaces : OST_MEPZone ]"   ;
+      bim:ClasseIfc   "[ IfcZone : IfcSpace ]"   ;
+      bim:ABNT        "[ 4A.43.04 ]"    . 
+
+
+bim:Conceitos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:BIM  . 
+
+
+bim:SomaSUS rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Conceitos ;
+      rdfs:label  "SomaSUS"@pt  . 
+
+
+bim:SUS.Ocupação rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SomaSUS ;
+      rdfs:label  "SUS.Ocupação"@pt  . 
+
+
+bim:SUS.Funcional rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SUS.Ocupação ;
+      rdfs:label  "SUS.Funcional"@pt  . 
+
+
+bim:SUS.Zoneamento rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SUS.Funcional ;
+      rdfs:label  "SUS.Zoneamento"@pt ;
+      bim:Definição   "Se refere a um zoneamento definido."@pt ;
+      bim:Definición  "Se refiere a una zonificación definida."@es ;
+      bim:Definition  "It refers to a defined zoning."@en ;
+      bim:Natureza    "SUS.Ocupação"@pt ;
+      bim:Espécie     "SUS.Funcional"@pt ;
+      bim:Tema        "SUS.Zoneamento"@pt ;
+      bim:Disciplina  "Hospitalar Público"@pt ;
+      bim:Chave       "Key-SUS-46"@pt ;
+      bim:CatRevit    "[ OST_Areas : OST_Rooms : OST_MEPSpaces : OST_MEPZone ]"   ;
+      bim:ClasseIfc   "[ IfcZone : IfcSpace ]"   ;
+      bim:ABNT        "[ 4A.43.04 ]"    . 
+
+
+bim:Conceitos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:BIM  . 
+
+
+bim:SomaSUS rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Conceitos ;
+      rdfs:label  "SomaSUS"@pt  . 
+
+
+bim:SUS.Ocupação rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SomaSUS ;
+      rdfs:label  "SUS.Ocupação"@pt  . 
+
+
+bim:SUS.Funcional rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SUS.Ocupação ;
+      rdfs:label  "SUS.Funcional"@pt  . 
+
+
+bim:SUS.Unidade.Funcional rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SUS.Funcional ;
+      rdfs:label  "SUS.Unidade.Funcional"@pt ;
+      bim:Definição   "São as Unidades funcionais do Sistema Único de Saúde do Brasil."@pt ;
+      bim:Definición  "Son las Unidades funcionales del Sistema Único de Salud Brasileño."@es ;
+      bim:Definition  "They are the functional units of the Unified Health System of Brazil."@en ;
+      bim:Natureza    "SUS.Ocupação"@pt ;
+      bim:Espécie     "SUS.Funcional"@pt ;
+      bim:Tema        "SUS.Unidade.Funcional"@pt ;
+      bim:Disciplina  "Hospitalar Público"@pt ;
+      bim:Chave       "Key-SUS-47"@pt ;
+      bim:CatRevit    "[ OST_Areas : OST_Rooms : OST_MEPSpaces : OST_MEPZone ]"   ;
+      bim:ClasseIfc   "[ IfcZone : IfcSpace ]"   ;
+      bim:ABNT        "[ 4U.74 ]"    . 
+
+
+bim:Conceitos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:BIM  . 
+
+
+bim:SomaSUS rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Conceitos ;
+      rdfs:label  "SomaSUS"@pt  . 
+
+
+bim:SUS.Ocupação rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SomaSUS ;
+      rdfs:label  "SUS.Ocupação"@pt  . 
+
+
+bim:SUS.Funcional rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SUS.Ocupação ;
+      rdfs:label  "SUS.Funcional"@pt  . 
+
+
+bim:SUS.Setor rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SUS.Funcional ;
+      rdfs:label  "SUS.Setor"@pt ;
+      bim:Definição   "São os Setores do Sistema Único de Saúde do Brasil."@pt ;
+      bim:Definición  "Son los Sectores del Sistema Único de Salud de Brasil."@es ;
+      bim:Definition  "They are the Sectors of the Unified Health System of Brazil."@en ;
+      bim:Natureza    "SUS.Ocupação"@pt ;
+      bim:Espécie     "SUS.Funcional"@pt ;
+      bim:Tema        "SUS.Setor"@pt ;
+      bim:Disciplina  "Hospitalar Público"@pt ;
+      bim:Chave       "Key-SUS-48"@pt ;
+      bim:CatRevit    "[ OST_Areas : OST_Rooms : OST_MEPSpaces : OST_MEPZone ]"   ;
+      bim:ClasseIfc   "[ IfcZone : IfcSpace ]"   ;
+      bim:ABNT        "[ 4U.74 ]"    . 
+
+
+bim:Conceitos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:BIM  . 
+
+
+bim:SomaSUS rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Conceitos ;
+      rdfs:label  "SomaSUS"@pt  . 
+
+
+bim:SUS.Assistência.Médica rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SomaSUS ;
+      rdfs:label  "SUS.Assistência.Médica"@pt  . 
+
+
+bim:SUS.Equipamentos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SUS.Assistência.Médica ;
+      rdfs:label  "SUS.Equipamentos"@pt  . 
+
+
+bim:SUS.Robot rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SUS.Equipamentos ;
+      rdfs:label  "SUS.Robot"@pt ;
+      bim:Definição   "Equipamentos médicos robóticos usados nos hospitais do Sistema Único de Saúde do Brasil."@pt ;
+      bim:Definición  "Equipo médico robótico utilizado en hospitales del Sistema Único de Salud de Brasil."@es ;
+      bim:Definition  "Robotic medical equipment used in hospitals of the Unified Health System of Brazil."@en ;
+      bim:Natureza    "SUS.Assistência.Médica"@pt ;
+      bim:Espécie     "SUS.Equipamentos"@pt ;
+      bim:Tema        "SUS.Robot"@pt ;
+      bim:Disciplina  "Hospitalar Público"@pt ;
+      bim:Chave       "Key-SUS-49"@pt ;
+      bim:CatRevit    "[ OST_MedicalEquipment : OST_NurseCallDevices ]"   ;
+      bim:ClasseIfc   "[ IfcMedicalDevice ]"   ;
+      bim:ABNT        "[ 2C.74 ]"    . 
+
+
+bim:Conceitos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:BIM  . 
+
+
+bim:SomaSUS rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Conceitos ;
+      rdfs:label  "SomaSUS"@pt  . 
+
+
+bim:SUS.Assistência.Médica rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SomaSUS ;
+      rdfs:label  "SUS.Assistência.Médica"@pt  . 
+
+
+bim:SUS.Equipamentos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SUS.Assistência.Médica ;
+      rdfs:label  "SUS.Equipamentos"@pt  . 
+
+
+bim:SUS.Equipamento rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SUS.Equipamentos ;
+      rdfs:label  "SUS.Equipamento"@pt ;
+      bim:Definição   "Equipamentos médicos convencionais usados nos hospitais do Sistema Único de Saúde do Brasil."@pt ;
+      bim:Definición  "Equipo médico convencional utilizado en hospitales del Sistema Único de Salud de Brasil."@es ;
+      bim:Definition  "Conventional medical equipment used in hospitals of the Brazilian Unified Health System."@en ;
+      bim:Natureza    "SUS.Assistência.Médica"@pt ;
+      bim:Espécie     "SUS.Equipamentos"@pt ;
+      bim:Tema        "SUS.Equipamento"@pt ;
+      bim:Disciplina  "Hospitalar Público"@pt ;
+      bim:Chave       "Key-SUS-50"@pt ;
+      bim:CatRevit    "[ OST_MedicalEquipment : OST_NurseCallDevices ]"   ;
+      bim:ClasseIfc   "[ IfcMedicalDevice ]"   ;
+      bim:ABNT        "[ 2C.74 ]"    . 
+
+
+bim:Conceitos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:BIM  . 
+
+
+bim:SomaSUS rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Conceitos ;
+      rdfs:label  "SomaSUS"@pt  . 
+
+
+bim:SUS.Assistência.Médica rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SomaSUS ;
+      rdfs:label  "SUS.Assistência.Médica"@pt  . 
+
+
+bim:SUS.Equipamentos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SUS.Assistência.Médica ;
+      rdfs:label  "SUS.Equipamentos"@pt  . 
+
+
+bim:SUS.Dispositivo rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SUS.Equipamentos ;
+      rdfs:label  "SUS.Dispositivo"@pt ;
+      bim:Definição   "Dispositivos médicos usados nos hospitais do Sistema Único de Saúde do Brasil."@pt ;
+      bim:Definición  "Dispositivo médico utilizados en hospitales del Sistema Único de Salud de Brasil."@es ;
+      bim:Definition  "Medical devices used in hospitals of the Brazilian Unified Health System."@en ;
+      bim:Natureza    "SUS.Assistência.Médica"@pt ;
+      bim:Espécie     "SUS.Equipamentos"@pt ;
+      bim:Tema        "SUS.Dispositivo"@pt ;
+      bim:Disciplina  "Hospitalar Público"@pt ;
+      bim:Chave       "Key-SUS-51"@pt ;
+      bim:CatRevit    "[ OST_MedicalEquipment : OST_NurseCallDevices ]"   ;
+      bim:ClasseIfc   "[ IfcMedicalDevice ]"   ;
+      bim:ABNT        "[ 2C.74 ]"    . 
+
+
+bim:Conceitos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:BIM  . 
+
+
+bim:SomaSUS rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Conceitos ;
+      rdfs:label  "SomaSUS"@pt  . 
+
+
+bim:SUS.Assistência.Médica rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SomaSUS ;
+      rdfs:label  "SUS.Assistência.Médica"@pt  . 
+
+
+bim:SUS.Equipamentos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SUS.Assistência.Médica ;
+      rdfs:label  "SUS.Equipamentos"@pt  . 
+
+
+bim:SUS.Instrumento rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SUS.Equipamentos ;
+      rdfs:label  "SUS.Instrumento"@pt ;
+      bim:Definição   "Instrumento médico usados nos hospitais do Sistema Único de Saúde do Brasil."@pt ;
+      bim:Definición  "Instrumento médico utilizados en hospitales del Sistema Único de Salud de Brasil."@es ;
+      bim:Definition  "Medical instrument used in hospitals of the Unified Health System of Brazil."@en ;
+      bim:Natureza    "SUS.Assistência.Médica"@pt ;
+      bim:Espécie     "SUS.Equipamentos"@pt ;
+      bim:Tema        "SUS.Instrumento"@pt ;
+      bim:Disciplina  "Hospitalar Público"@pt ;
+      bim:Chave       "Key-SUS-52"@pt ;
+      bim:CatRevit    "[ OST_MedicalEquipment : OST_NurseCallDevices ]"   ;
+      bim:ClasseIfc   "[ IfcMedicalDevice ]"   ;
+      bim:ABNT        "[ 2C.74 ]"    . 
+
+
+bim:Conceitos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:BIM  . 
+
+
+bim:SomaSUS rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Conceitos ;
+      rdfs:label  "SomaSUS"@pt  . 
+
+
+bim:SUS.Assistência.Médica rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SomaSUS ;
+      rdfs:label  "SUS.Assistência.Médica"@pt  . 
+
+
+bim:SUS.Equipamentos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SUS.Assistência.Médica ;
+      rdfs:label  "SUS.Equipamentos"@pt  . 
+
+
+bim:SUS.Mobília.de.Saúde rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SUS.Equipamentos ;
+      rdfs:label  "SUS.Mobília.de.Saúde"@pt ;
+      bim:Definição   "Mobiliários médicos usados nos hospitais do Sistema Único de Saúde do Brasil."@pt ;
+      bim:Definición  "Mobiliario médico utilizado en hospitales del Sistema Único de Salud de Brasil."@es ;
+      bim:Definition  "Medical furniture used in hospitals of the Unified Health System of Brazil."@en ;
+      bim:Natureza    "SUS.Assistência.Médica"@pt ;
+      bim:Espécie     "SUS.Equipamentos"@pt ;
+      bim:Tema        "SUS.Mobília.de.Saúde"@pt ;
+      bim:Disciplina  "Hospitalar Público"@pt ;
+      bim:Chave       "Key-SUS-53"@pt ;
+      bim:CatRevit    "[ OST_Furniture ]"   ;
+      bim:ClasseIfc   "[ IfcFurniture ]"   ;
+      bim:ABNT        "[ 2C.74 ]"    . 
+
+
+bim:Conceitos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:BIM  . 
+
+
+bim:SomaSUS rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Conceitos ;
+      rdfs:label  "SomaSUS"@pt  . 
+
+
+bim:SUS.Assistência.Médica rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SomaSUS ;
+      rdfs:label  "SUS.Assistência.Médica"@pt  . 
+
+
+bim:SUS.Hotelaria rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SUS.Assistência.Médica ;
+      rdfs:label  "SUS.Hotelaria"@pt  . 
+
+
+bim:SUS.Mobília rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SUS.Hotelaria ;
+      rdfs:label  "SUS.Mobília"@pt ;
+      bim:Definição   "Mobiliários médicos usados nos hospitais do Sistema Único de Saúde do Brasil."@pt ;
+      bim:Definición  "Mobiliario médico utilizado en hospitales del Sistema Único de Salud de Brasil."@es ;
+      bim:Definition  "Medical furniture used in hospitals of the Unified Health System of Brazil."@en ;
+      bim:Natureza    "SUS.Assistência.Médica"@pt ;
+      bim:Espécie     "SUS.Hotelaria"@pt ;
+      bim:Tema        "SUS.Mobília"@pt ;
+      bim:Disciplina  "Hospitalar Público"@pt ;
+      bim:Chave       "Key-SUS-54"@pt ;
+      bim:CatRevit    "[ OST_Furniture ]"   ;
+      bim:ClasseIfc   "[ IfcFurniture ]"   ;
+      bim:ABNT        "[ 2C.74 ]"    . 
+
+
+bim:Conceitos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:BIM  . 
+
+
+bim:SomaSUS rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Conceitos ;
+      rdfs:label  "SomaSUS"@pt  . 
+
+
+bim:SUS.Assistência.Médica rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SomaSUS ;
+      rdfs:label  "SUS.Assistência.Médica"@pt  . 
+
+
+bim:SUS.Hotelaria rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SUS.Assistência.Médica ;
+      rdfs:label  "SUS.Hotelaria"@pt  . 
+
+
+bim:SUS.Rouparia rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SUS.Hotelaria ;
+      rdfs:label  "SUS.Rouparia"@pt ;
+      bim:Definição   "Ropa de cama usada em hospitais do Sistema Único de Saúde do Brasil."@pt ;
+      bim:Definición  "Ropa de cama usada en hospitales del Sistema Único de Salud de Brasil."@es ;
+      bim:Definition  "Bed robe used in hospitals of the Unified Health System of Brazil."@en ;
+      bim:Natureza    "SUS.Assistência.Médica"@pt ;
+      bim:Espécie     "SUS.Hotelaria"@pt ;
+      bim:Tema        "SUS.Rouparia"@pt ;
+      bim:Disciplina  "Hospitalar Público"@pt ;
+      bim:Chave       "Key-SUS-55"@pt ;
+      bim:CatRevit    "[ OST_Furniture ]"   ;
+      bim:ClasseIfc   "[ IfcFurniture ]"   ;
+      bim:ABNT        "[ 2C.74 ]"    . 
+
+
+bim:Conceitos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:BIM  . 
+
+
+bim:SomaSUS rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Conceitos ;
+      rdfs:label  "SomaSUS"@pt  . 
+
+
+bim:SUS.Assistência.Médica rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SomaSUS ;
+      rdfs:label  "SUS.Assistência.Médica"@pt  . 
+
+
+bim:SUS.Hotelaria rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SUS.Assistência.Médica ;
+      rdfs:label  "SUS.Hotelaria"@pt  . 
+
+
+bim:SUS.Alimentação rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SUS.Hotelaria ;
+      rdfs:label  "SUS.Alimentação"@pt ;
+      bim:Definição   "Elementos para alimentação usados em hospitais do Sistema Único de Saúde do Brasil."@pt ;
+      bim:Definición  "Elementos para alimentación usados en hospitales del Sistema Único de Salud de Brasil."@es ;
+      bim:Definition  "Elements for feeding used in hospitals of the Unified Health System of Brazil."@en ;
+      bim:Natureza    "SUS.Assistência.Médica"@pt ;
+      bim:Espécie     "SUS.Hotelaria"@pt ;
+      bim:Tema        "SUS.Alimentação"@pt ;
+      bim:Disciplina  "Hospitalar Público"@pt ;
+      bim:Chave       "Key-SUS-56"@pt ;
+      bim:CatRevit    "[ OST_Furniture ]"   ;
+      bim:ClasseIfc   "[ IfcFurniture ]"   ;
+      bim:ABNT        "[ 2C.74 ]"    . 
 
 
 bim:API rdf:type  owl:Class  ;
       rdfs:subClassOf  bim:BIM  . 
 
 
-bim:API.Plataforma rdf:type  owl:Class  ;
+bim:API.Textuais rdf:type  owl:Class  ;
       rdfs:subClassOf  bim:API ;
-      rdfs:label  "API.Plataforma"@pt  . 
+      rdfs:label  "API.Textuais"@pt  . 
 
 
 bim:API.Macros rdf:type  owl:Class  ;
-      rdfs:subClassOf  bim:API.Plataforma ;
+      rdfs:subClassOf  bim:API.Textuais ;
       rdfs:label  "API.Macros"@pt  . 
 
 
-bim:API.Método rdf:type  owl:Class  ;
+bim:API.Macro rdf:type  owl:Class  ;
       rdfs:subClassOf  bim:API.Macros ;
-      rdfs:label  "API Método"@pt  . 
+      rdfs:label  "API.Macro"@pt  . 
 
 
-bim:Função.Auxiliar rdf:type  owl:Class  ;
-      rdfs:subClassOf  bim:API.Método ;
-      rdfs:label  "Função Auxiliar"@pt ;
-      bim:Definição   "Classe que define uma Função Auxiliar (helper) numa aplicação."@pt ;
-      bim:Definición  "Clase que define una Función Auxiliar en una aplicación."@es ;
-      bim:Definition  "Class that defines a Helper Function in an application."@en ;
+bim:Macro.Auxiliar rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:API.Macro ;
+      rdfs:label  "Macro.Auxiliar"@pt ;
+      bim:Definição   "Classe que define uma Função Auxiliar (helper) numa aplicação codificada textualmente."@pt ;
+      bim:Definición  "Clase que define una Función Auxiliar en una aplicación codificada en texto."@es ;
+      bim:Definition  "Class that defines a Helper Function in a text-coded application."@en ;
       bim:Natureza    "API Plataforma"@pt ;
       bim:Espécie     "API Macros"@pt ;
       bim:Tema        "API Método"@pt ;
-      bim:Disciplina  "Interdisciplinar"@pt ;
-      bim:Chave       "Key-ERR-2"@pt  . 
+      bim:Disciplina  "Automatização"@pt ;
+      bim:Chave       "Key-GER-57"@pt  . 
 
 
 bim:API rdf:type  owl:Class  ;
       rdfs:subClassOf  bim:BIM  . 
 
 
-bim:API.Plataforma rdf:type  owl:Class  ;
+bim:API.Textuais rdf:type  owl:Class  ;
       rdfs:subClassOf  bim:API ;
-      rdfs:label  "API.Plataforma"@pt  . 
+      rdfs:label  "API.Textuais"@pt  . 
 
 
 bim:API.Macros rdf:type  owl:Class  ;
-      rdfs:subClassOf  bim:API.Plataforma ;
+      rdfs:subClassOf  bim:API.Textuais ;
       rdfs:label  "API.Macros"@pt  . 
 
 
-bim:API.Método rdf:type  owl:Class  ;
+bim:API.Macro rdf:type  owl:Class  ;
       rdfs:subClassOf  bim:API.Macros ;
-      rdfs:label  "API Método"@pt  . 
+      rdfs:label  "API.Macro"@pt  . 
 
 
-bim:Função.Global rdf:type  owl:Class  ;
-      rdfs:subClassOf  bim:API.Método ;
-      rdfs:label  "Função Global"@pt ;
-      bim:Definição   "Classe que define uma Função Global numa aplicação."@pt ;
-      bim:Definición  "Clase que define una Función Global en una aplicación."@es ;
-      bim:Definition  "Class that defines a Global Function in an application."@en ;
+bim:Macro.Global rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:API.Macro ;
+      rdfs:label  "Macro.Global"@pt ;
+      bim:Definição   "Classe que define uma Função Global numa aplicação codificada textualmente."@pt ;
+      bim:Definición  "Clase que define una Función Global en una aplicación codificada en texto."@es ;
+      bim:Definition  "Class that defines a Global Function in a text-encoded application."@en ;
       bim:Natureza    "API Plataforma"@pt ;
       bim:Espécie     "API Macros"@pt ;
       bim:Tema        "API Método"@pt ;
-      bim:Disciplina  "Interdisciplinar"@pt ;
-      bim:Chave       "Key-ERR-2"@pt  . 
+      bim:Disciplina  "Automatização"@pt ;
+      bim:Chave       "Key-GER-58"@pt  . 
 
 
 bim:API rdf:type  owl:Class  ;
       rdfs:subClassOf  bim:BIM  . 
 
 
-bim:API.Plataforma rdf:type  owl:Class  ;
+bim:API.Textuais rdf:type  owl:Class  ;
       rdfs:subClassOf  bim:API ;
-      rdfs:label  "API.Plataforma"@pt  . 
+      rdfs:label  "API.Textuais"@pt  . 
 
 
 bim:API.Macros rdf:type  owl:Class  ;
-      rdfs:subClassOf  bim:API.Plataforma ;
+      rdfs:subClassOf  bim:API.Textuais ;
       rdfs:label  "API.Macros"@pt  . 
 
 
-bim:API.Método rdf:type  owl:Class  ;
+bim:API.Macro rdf:type  owl:Class  ;
       rdfs:subClassOf  bim:API.Macros ;
-      rdfs:label  "API Método"@pt  . 
+      rdfs:label  "API.Macro"@pt  . 
 
 
-bim:Função.Local rdf:type  owl:Class  ;
-      rdfs:subClassOf  bim:API.Método ;
-      rdfs:label  "Função Local"@pt ;
-      bim:Definição   "Classe que define uma Função Local numa aplicação."@pt ;
-      bim:Definición  "Clase que define una Función Local en una aplicación."@es ;
-      bim:Definition  "Class that defines a Local Function in an application."@en ;
+bim:Macro.Local rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:API.Macro ;
+      rdfs:label  "Macro.Local"@pt ;
+      bim:Definição   "Classe que define uma Função Local numa aplicação codificada textualmente."@pt ;
+      bim:Definición  "Clase que define una Función Local en una aplicación codificada en texto."@es ;
+      bim:Definition  "Class that defines a Local Function in a text-encoded application."@en ;
       bim:Natureza    "API Plataforma"@pt ;
       bim:Espécie     "API Macros"@pt ;
       bim:Tema        "API Método"@pt ;
-      bim:Disciplina  "Interdisciplinar"@pt ;
-      bim:Chave       "Key-ERR-2"@pt  . 
+      bim:Disciplina  "Automatização"@pt ;
+      bim:Chave       "Key-GER-59"@pt  . 
 
 
 bim:API rdf:type  owl:Class  ;
       rdfs:subClassOf  bim:BIM  . 
 
 
-bim:API.Plataforma rdf:type  owl:Class  ;
+bim:API.Textuais rdf:type  owl:Class  ;
       rdfs:subClassOf  bim:API ;
-      rdfs:label  "API.Plataforma"@pt  . 
+      rdfs:label  "API.Textuais"@pt  . 
 
 
-bim:API.Macros rdf:type  owl:Class  ;
-      rdfs:subClassOf  bim:API.Plataforma ;
-      rdfs:label  "API.Macros"@pt  . 
+bim:API.Métodos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:API.Textuais ;
+      rdfs:label  "API.Métodos"@pt  . 
 
 
 bim:API.Método rdf:type  owl:Class  ;
-      rdfs:subClassOf  bim:API.Macros ;
-      rdfs:label  "API Método"@pt  . 
+      rdfs:subClassOf  bim:API.Métodos ;
+      rdfs:label  "API.Método"@pt  . 
 
 
-bim:Função.Filtro rdf:type  owl:Class  ;
+bim:Método.de.Filtragem rdf:type  owl:Class  ;
       rdfs:subClassOf  bim:API.Método ;
-      rdfs:label  "Função Filtro"@pt ;
-      bim:Definição   "Classe que define uma Função que filtra objetos numa aplicação."@pt ;
-      bim:Definición  "Clase que define una función que filtra objetos en una aplicación."@es ;
-      bim:Definition  "Class that defines a Function that filters objects in an application."@en ;
+      rdfs:label  "Método.de.Filtragem"@pt ;
+      bim:Definição   "Classe que define um método que serve para filtrar objetos numa aplicação."@pt ;
+      bim:Definición  "Clase que define un método utilizado para filtrar objetos en una aplicación."@es ;
+      bim:Definition  "Class that defines a method used to filter objects in an application."@en ;
       bim:Natureza    "API Plataforma"@pt ;
       bim:Espécie     "API Macros"@pt ;
       bim:Tema        "API Método"@pt ;
-      bim:Disciplina  "Interdisciplinar"@pt ;
-      bim:Chave       "Key-ERR-2"@pt  . 
+      bim:Disciplina  "Automatização"@pt ;
+      bim:Chave       "Key-GER-60"@pt  . 
 
 
 bim:API rdf:type  owl:Class  ;
       rdfs:subClassOf  bim:BIM  . 
 
 
-bim:API.Plataforma rdf:type  owl:Class  ;
+bim:API.Textuais rdf:type  owl:Class  ;
       rdfs:subClassOf  bim:API ;
-      rdfs:label  "API.Plataforma"@pt  . 
+      rdfs:label  "API.Textuais"@pt  . 
 
 
-bim:API.Macros.Visuais rdf:type  owl:Class  ;
-      rdfs:subClassOf  bim:API.Plataforma ;
-      rdfs:label  "API.Macros.Visuais"@pt  . 
+bim:API.Métodos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:API.Textuais ;
+      rdfs:label  "API.Métodos"@pt  . 
+
+
+bim:API.Método rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:API.Métodos ;
+      rdfs:label  "API.Método"@pt  . 
+
+
+bim:Método.de.Seleção rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:API.Método ;
+      rdfs:label  "Método.de.Seleção"@pt ;
+      bim:Definição   "Classe que define um método que serve para selecionar objetos numa aplicação."@pt ;
+      bim:Definición  "Clase que define un método utilizado para seleccionar objetos en una aplicación."@es ;
+      bim:Definition  "Class that defines a method used to select objects in an application."@en ;
+      bim:Natureza    "API Plataforma"@pt ;
+      bim:Espécie     "API Macros"@pt ;
+      bim:Tema        "API Método"@pt ;
+      bim:Disciplina  "Automatização"@pt ;
+      bim:Chave       "Key-GER-61"@pt  . 
+
+
+bim:API rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:BIM  . 
+
+
+bim:API.Textuais rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:API ;
+      rdfs:label  "API.Textuais"@pt  . 
+
+
+bim:API.Métodos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:API.Textuais ;
+      rdfs:label  "API.Métodos"@pt  . 
+
+
+bim:API.Método rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:API.Métodos ;
+      rdfs:label  "API.Método"@pt  . 
+
+
+bim:Método.de.Modelagem rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:API.Método ;
+      rdfs:label  "Método.de.Modelagem"@pt ;
+      bim:Definição   "Classe que define um método que serve para modelar objetos numa aplicação."@pt ;
+      bim:Definición  "Clase que define un método utilizado para modelar objetos en una aplicación."@es ;
+      bim:Definition  "Class that defines a method used to model objects in an application."@en ;
+      bim:Natureza    "API Plataforma"@pt ;
+      bim:Espécie     "API Macros"@pt ;
+      bim:Tema        "API Método"@pt ;
+      bim:Disciplina  "Automatização"@pt ;
+      bim:Chave       "Key-GER-62"@pt  . 
+
+
+bim:API rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:BIM  . 
+
+
+bim:API.Textuais rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:API ;
+      rdfs:label  "API.Textuais"@pt  . 
+
+
+bim:API.Métodos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:API.Textuais ;
+      rdfs:label  "API.Métodos"@pt  . 
+
+
+bim:API.Método rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:API.Métodos ;
+      rdfs:label  "API.Método"@pt  . 
+
+
+bim:Método.de.Geometria rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:API.Método ;
+      rdfs:label  "Método.de.Geometria"@pt ;
+      bim:Definição   "Classe que define um método que serve para definir a geometria dos objetos numa aplicação."@pt ;
+      bim:Definición  "Clase que define un método utilizado para definir la geometría de objetos en una aplicación."@es ;
+      bim:Definition  "Class that defines a method used to define the geometry of objects in an application."@en ;
+      bim:Natureza    "API Plataforma"@pt ;
+      bim:Espécie     "API Macros"@pt ;
+      bim:Tema        "API Método"@pt ;
+      bim:Disciplina  "Automatização"@pt ;
+      bim:Chave       "Key-GER-63"@pt  . 
+
+
+bim:API rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:BIM  . 
+
+
+bim:API.Visuais rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:API ;
+      rdfs:label  "API.Visuais"@pt  . 
+
+
+bim:API.Métodos.Visuais rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:API.Visuais ;
+      rdfs:label  "API.Métodos.Visuais"@pt  . 
 
 
 bim:API.Método.Visual rdf:type  owl:Class  ;
-      rdfs:subClassOf  bim:API.Macros.Visuais ;
-      rdfs:label  "API Método Visual"@pt  . 
+      rdfs:subClassOf  bim:API.Métodos.Visuais ;
+      rdfs:label  "API.Método.Visual"@pt  . 
+
+
+bim:Função.de.Código rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:API.Método.Visual ;
+      rdfs:label  "Função.de.Código"@pt ;
+      bim:Definição   "Classe que define um método visual em formato funcional."@pt ;
+      bim:Definición  "Clase que define un método visual en formato funcional."@es ;
+      bim:Definition  "Class that defines a visual method in functional format."@en ;
+      bim:Natureza    "API Plataforma"@pt ;
+      bim:Espécie     "API Macros Visuais"@pt ;
+      bim:Tema        "API Método Visual"@pt ;
+      bim:Disciplina  "Automatização"@pt ;
+      bim:Chave       "Key-GER-64"@pt  . 
+
+
+bim:API rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:BIM  . 
+
+
+bim:API.Visuais rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:API ;
+      rdfs:label  "API.Visuais"@pt  . 
+
+
+bim:API.Métodos.Visuais rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:API.Visuais ;
+      rdfs:label  "API.Métodos.Visuais"@pt  . 
+
+
+bim:API.Método.Visual rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:API.Métodos.Visuais ;
+      rdfs:label  "API.Método.Visual"@pt  . 
 
 
 bim:Bloco.de.Código rdf:type  owl:Class  ;
       rdfs:subClassOf  bim:API.Método.Visual ;
-      rdfs:label  "Bloco de Código"@pt ;
-      bim:Definição   "Classe que define um Código escrito em sistemas de programação visual."@pt ;
-      bim:Definición  "Clase que define código escrito en sistemas de programación visual."@es ;
-      bim:Definition  "Class that defines code written in visual programming systems."@en ;
+      rdfs:label  "Bloco.de.Código"@pt ;
+      bim:Definição   "Classe que define um método visual em um bloco de código."@pt ;
+      bim:Definición  "Clase que define un método visual en un bloque de código."@es ;
+      bim:Definition  "Class that defines a visual method in a code block."@en ;
       bim:Natureza    "API Plataforma"@pt ;
       bim:Espécie     "API Macros Visuais"@pt ;
       bim:Tema        "API Método Visual"@pt ;
-      bim:Disciplina  "Interdisciplinar"@pt ;
-      bim:Chave       "Key-ERR-2"@pt  . 
+      bim:Disciplina  "Automatização"@pt ;
+      bim:Chave       "Key-GER-64"@pt  . 
 
 
 bim:Conceitos rdf:type  owl:Class  ;
@@ -890,7 +2356,7 @@ bim:Raiz.IDS rdf:type  owl:Class  ;
       bim:Espécie     "IDS"@pt ;
       bim:Tema        "Raiz IDS"@pt ;
       bim:Disciplina  "Especificação"@pt ;
-      bim:Chave       "Key-IDS-2"@pt  . 
+      bim:Chave       "Key-IDS-1"@pt  . 
 
 
 bim:Conceitos rdf:type  owl:Class  ;
@@ -922,7 +2388,7 @@ bim:Meta.Título rdf:type  owl:Class  ;
       bim:Espécie     "IDS"@pt ;
       bim:Tema        "Meta Título"@pt ;
       bim:Disciplina  "Especificação"@pt ;
-      bim:Chave       "Key-IDS-3"@pt  . 
+      bim:Chave       "Key-IDS-2"@pt  . 
 
 
 bim:Conceitos rdf:type  owl:Class  ;
@@ -954,7 +2420,7 @@ bim:Meta.Versão rdf:type  owl:Class  ;
       bim:Espécie     "IDS"@pt ;
       bim:Tema        "Meta Versão"@pt ;
       bim:Disciplina  "Especificação"@pt ;
-      bim:Chave       "Key-IDS-4"@pt  . 
+      bim:Chave       "Key-IDS-3"@pt  . 
 
 
 bim:Conceitos rdf:type  owl:Class  ;
@@ -986,7 +2452,7 @@ bim:Meta.Autor rdf:type  owl:Class  ;
       bim:Espécie     "IDS"@pt ;
       bim:Tema        "Meta Autor"@pt ;
       bim:Disciplina  "Especificação"@pt ;
-      bim:Chave       "Key-IDS-5"@pt  . 
+      bim:Chave       "Key-IDS-4"@pt  . 
 
 
 bim:Conceitos rdf:type  owl:Class  ;
@@ -1018,7 +2484,7 @@ bim:Meta.Data rdf:type  owl:Class  ;
       bim:Espécie     "IDS"@pt ;
       bim:Tema        "Meta Data"@pt ;
       bim:Disciplina  "Especificação"@pt ;
-      bim:Chave       "Key-IDS-6"@pt  . 
+      bim:Chave       "Key-IDS-5"@pt  . 
 
 
 bim:Conceitos rdf:type  owl:Class  ;
@@ -1050,7 +2516,7 @@ bim:Meta.Descrição rdf:type  owl:Class  ;
       bim:Espécie     "IDS"@pt ;
       bim:Tema        "Meta Descrição"@pt ;
       bim:Disciplina  "Especificação"@pt ;
-      bim:Chave       "Key-IDS-7"@pt  . 
+      bim:Chave       "Key-IDS-6"@pt  . 
 
 
 bim:Conceitos rdf:type  owl:Class  ;
@@ -1082,6 +2548,38 @@ bim:Especificações rdf:type  owl:Class  ;
       bim:Espécie     "IDS"@pt ;
       bim:Tema        "Especificações"@pt ;
       bim:Disciplina  "Especificação"@pt ;
+      bim:Chave       "Key-IDS-7"@pt  . 
+
+
+bim:Conceitos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:BIM  . 
+
+
+bim:Especificações rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Conceitos ;
+      rdfs:label  "Especificações"@pt  . 
+
+
+bim:IDS rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Especificações ;
+      rdfs:label  "IDS"@pt  . 
+
+
+bim:Especificadores rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:IDS ;
+      rdfs:label  "Especificadores"@pt  . 
+
+
+bim:Específica rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Especificadores ;
+      rdfs:label  "Específica"@pt ;
+      bim:Definição   "Declara a abertura de uma seção de especificação individualizada."@pt ;
+      bim:Definición  "Declara la apertura de una sección de especificaciones individualizada."@es ;
+      bim:Definition  "Declare the opening of an individualized specification section."@en ;
+      bim:Natureza    "Especificações"@pt ;
+      bim:Espécie     "IDS"@pt ;
+      bim:Tema        "Específica"@pt ;
+      bim:Disciplina  "Especificação"@pt ;
       bim:Chave       "Key-IDS-8"@pt  . 
 
 
@@ -1104,15 +2602,15 @@ bim:Especificadores rdf:type  owl:Class  ;
       rdfs:label  "Especificadores"@pt  . 
 
 
-bim:Especifica rdf:type  owl:Class  ;
+bim:Específico.Ifc.Versão rdf:type  owl:Class  ;
       rdfs:subClassOf  bim:Especificadores ;
-      rdfs:label  "Especifica"@pt ;
-      bim:Definição   "Declara a abertura de uma seção de especificação individualizada."@pt ;
-      bim:Definición  "Declara la apertura de una sección de especificaciones individualizada."@es ;
-      bim:Definition  "Declare the opening of an individualized specification section."@en ;
+      rdfs:label  "Específico.Ifc.Versão"@pt ;
+      bim:Definição   "Declara a versão Ifc do objeto específico."@pt ;
+      bim:Definición  "Declara la versión IFC del objeto específico."@es ;
+      bim:Definition  "Declare the Ifc version of the specific object."@en ;
       bim:Natureza    "Especificações"@pt ;
       bim:Espécie     "IDS"@pt ;
-      bim:Tema        "Especifica"@pt ;
+      bim:Tema        "Específico Ifc Versão"@pt ;
       bim:Disciplina  "Especificação"@pt ;
       bim:Chave       "Key-IDS-9"@pt  . 
 
@@ -1136,15 +2634,15 @@ bim:Especificadores rdf:type  owl:Class  ;
       rdfs:label  "Especificadores"@pt  . 
 
 
-bim:Especifico.Ifc.Versão rdf:type  owl:Class  ;
+bim:Específico.Descrição rdf:type  owl:Class  ;
       rdfs:subClassOf  bim:Especificadores ;
-      rdfs:label  "Especifico.Ifc.Versão"@pt ;
+      rdfs:label  "Específico.Descrição"@pt ;
       bim:Definição   "Declara a versão Ifc do objeto específico."@pt ;
       bim:Definición  "Declara la versión IFC del objeto específico."@es ;
       bim:Definition  "Declare the Ifc version of the specific object."@en ;
       bim:Natureza    "Especificações"@pt ;
       bim:Espécie     "IDS"@pt ;
-      bim:Tema        "Especifico Ifc Versão"@pt ;
+      bim:Tema        "Específico Descrição"@pt ;
       bim:Disciplina  "Especificação"@pt ;
       bim:Chave       "Key-IDS-10"@pt  . 
 
@@ -1168,15 +2666,15 @@ bim:Especificadores rdf:type  owl:Class  ;
       rdfs:label  "Especificadores"@pt  . 
 
 
-bim:Especifico.Descrição rdf:type  owl:Class  ;
+bim:Específico.Id rdf:type  owl:Class  ;
       rdfs:subClassOf  bim:Especificadores ;
-      rdfs:label  "Especifico.Descrição"@pt ;
-      bim:Definição   "Declara a versão Ifc do objeto específico."@pt ;
-      bim:Definición  "Declara la versión IFC del objeto específico."@es ;
-      bim:Definition  "Declare the Ifc version of the specific object."@en ;
+      rdfs:label  "Específico.Id"@pt ;
+      bim:Definição   "Declara a identificação individual do objeto específico."@pt ;
+      bim:Definición  "Declara la identificación individual del objeto específico."@es ;
+      bim:Definition  "Declare the individual identification of the specific object."@en ;
       bim:Natureza    "Especificações"@pt ;
       bim:Espécie     "IDS"@pt ;
-      bim:Tema        "Especifico Descrição"@pt ;
+      bim:Tema        "Específico Id"@pt ;
       bim:Disciplina  "Especificação"@pt ;
       bim:Chave       "Key-IDS-11"@pt  . 
 
@@ -1200,15 +2698,15 @@ bim:Especificadores rdf:type  owl:Class  ;
       rdfs:label  "Especificadores"@pt  . 
 
 
-bim:Especifico.Id rdf:type  owl:Class  ;
+bim:Específico.Máximo rdf:type  owl:Class  ;
       rdfs:subClassOf  bim:Especificadores ;
-      rdfs:label  "Especifico.Id"@pt ;
-      bim:Definição   "Declara a identificação individual do objeto específico."@pt ;
-      bim:Definición  "Declara la identificación individual del objeto específico."@es ;
-      bim:Definition  "Declare the individual identification of the specific object."@en ;
+      rdfs:label  "Específico.Máximo"@pt ;
+      bim:Definição   "Declara um valor de máximo do requisito."@pt ;
+      bim:Definición  "Declara un valor máximo del requisito."@es ;
+      bim:Definition  "Declare a maximum value of the requirement."@en ;
       bim:Natureza    "Especificações"@pt ;
       bim:Espécie     "IDS"@pt ;
-      bim:Tema        "Especifico Id"@pt ;
+      bim:Tema        "Específico Máximo"@pt ;
       bim:Disciplina  "Especificação"@pt ;
       bim:Chave       "Key-IDS-12"@pt  . 
 
@@ -1232,49 +2730,17 @@ bim:Especificadores rdf:type  owl:Class  ;
       rdfs:label  "Especificadores"@pt  . 
 
 
-bim:Especifico.Máximo rdf:type  owl:Class  ;
+bim:Específico.Mínimo rdf:type  owl:Class  ;
       rdfs:subClassOf  bim:Especificadores ;
-      rdfs:label  "Especifico.Máximo"@pt ;
-      bim:Definição   "Declara um valor de máximo do requisito."@pt ;
-      bim:Definición  "Declara un valor máximo del requisito."@es ;
-      bim:Definition  "Declare a maximum value of the requirement."@en ;
-      bim:Natureza    "Especificações"@pt ;
-      bim:Espécie     "IDS"@pt ;
-      bim:Tema        "Especifico Máximo"@pt ;
-      bim:Disciplina  "Especificação"@pt ;
-      bim:Chave       "Key-IDS-13"@pt  . 
-
-
-bim:Conceitos rdf:type  owl:Class  ;
-      rdfs:subClassOf  bim:BIM  . 
-
-
-bim:Especificações rdf:type  owl:Class  ;
-      rdfs:subClassOf  bim:Conceitos ;
-      rdfs:label  "Especificações"@pt  . 
-
-
-bim:IDS rdf:type  owl:Class  ;
-      rdfs:subClassOf  bim:Especificações ;
-      rdfs:label  "IDS"@pt  . 
-
-
-bim:Especificadores rdf:type  owl:Class  ;
-      rdfs:subClassOf  bim:IDS ;
-      rdfs:label  "Especificadores"@pt  . 
-
-
-bim:Especifico.Mínimo rdf:type  owl:Class  ;
-      rdfs:subClassOf  bim:Especificadores ;
-      rdfs:label  "Especifico.Mínimo"@pt ;
+      rdfs:label  "Específico.Mínimo"@pt ;
       bim:Definição   "Declara um valor de mínimo aceitável do requisito."@pt ;
       bim:Definición  "Declara un valor mínimo aceptable del requisito."@es ;
       bim:Definition  "Declare a minimum acceptable value of the requirement."@en ;
       bim:Natureza    "Especificações"@pt ;
       bim:Espécie     "IDS"@pt ;
-      bim:Tema        "Especifico Mínimo"@pt ;
+      bim:Tema        "Específico Mínimo"@pt ;
       bim:Disciplina  "Especificação"@pt ;
-      bim:Chave       "Key-IDS-14"@pt  . 
+      bim:Chave       "Key-IDS-13"@pt  . 
 
 
 bim:Conceitos rdf:type  owl:Class  ;
@@ -1306,7 +2772,7 @@ bim:IDS.Faceta.Atributo rdf:type  owl:Class  ;
       bim:Espécie     "IDS"@pt ;
       bim:Tema        "IDS Faceta Atributo"@pt ;
       bim:Disciplina  "Especificação"@pt ;
-      bim:Chave       "Key-IDS-15"@pt  . 
+      bim:Chave       "Key-IDS-14"@pt  . 
 
 
 bim:Conceitos rdf:type  owl:Class  ;
@@ -1338,7 +2804,7 @@ bim:IDS.Faceta.Classificação rdf:type  owl:Class  ;
       bim:Espécie     "IDS"@pt ;
       bim:Tema        "IDS Faceta Classificação"@pt ;
       bim:Disciplina  "Especificação"@pt ;
-      bim:Chave       "Key-IDS-16"@pt  . 
+      bim:Chave       "Key-IDS-15"@pt  . 
 
 
 bim:Conceitos rdf:type  owl:Class  ;
@@ -1370,7 +2836,7 @@ bim:IDS.Faceta.Entidade rdf:type  owl:Class  ;
       bim:Espécie     "IDS"@pt ;
       bim:Tema        "IDS Faceta Entidade"@pt ;
       bim:Disciplina  "Especificação"@pt ;
-      bim:Chave       "Key-IDS-17"@pt  . 
+      bim:Chave       "Key-IDS-16"@pt  . 
 
 
 bim:Conceitos rdf:type  owl:Class  ;
@@ -1402,7 +2868,7 @@ bim:IDS.Faceta.Material rdf:type  owl:Class  ;
       bim:Espécie     "IDS"@pt ;
       bim:Tema        "IDS Faceta Material"@pt ;
       bim:Disciplina  "Especificação"@pt ;
-      bim:Chave       "Key-IDS-18"@pt  . 
+      bim:Chave       "Key-IDS-17"@pt  . 
 
 
 bim:Conceitos rdf:type  owl:Class  ;
@@ -1434,7 +2900,7 @@ bim:IDS.Faceta.Parte.de rdf:type  owl:Class  ;
       bim:Espécie     "IDS"@pt ;
       bim:Tema        "IDS Faceta Parte de"@pt ;
       bim:Disciplina  "Especificação"@pt ;
-      bim:Chave       "Key-IDS-19"@pt  . 
+      bim:Chave       "Key-IDS-18"@pt  . 
 
 
 bim:Conceitos rdf:type  owl:Class  ;
@@ -1466,7 +2932,7 @@ bim:IDS.Faceta.Propriedade rdf:type  owl:Class  ;
       bim:Espécie     "IDS"@pt ;
       bim:Tema        "IDS Faceta Propriedade"@pt ;
       bim:Disciplina  "Especificação"@pt ;
-      bim:Chave       "Key-IDS-20"@pt  . 
+      bim:Chave       "Key-IDS-19"@pt  . 
 
 
 bim:Conceitos rdf:type  owl:Class  ;
@@ -1498,7 +2964,7 @@ bim:IDS.Necessário rdf:type  owl:Class  ;
       bim:Espécie     "IDS"@pt ;
       bim:Tema        "IDS Necessário"@pt ;
       bim:Disciplina  "Especificação"@pt ;
-      bim:Chave       "Key-IDS-21"@pt  . 
+      bim:Chave       "Key-IDS-20"@pt  . 
 
 
 bim:Conceitos rdf:type  owl:Class  ;
@@ -1530,7 +2996,7 @@ bim:IDS.Válido rdf:type  owl:Class  ;
       bim:Espécie     "IDS"@pt ;
       bim:Tema        "IDS Válido"@pt ;
       bim:Disciplina  "Especificação"@pt ;
-      bim:Chave       "Key-IDS-22"@pt  . 
+      bim:Chave       "Key-IDS-21"@pt  . 
 
 
 bim:Conceitos rdf:type  owl:Class  ;
@@ -1562,7 +3028,7 @@ bim:IDS.Propriedade.Set rdf:type  owl:Class  ;
       bim:Espécie     "IDS"@pt ;
       bim:Tema        "IDS Propriedade Set"@pt ;
       bim:Disciplina  "Especificação"@pt ;
-      bim:Chave       "Key-IDS-23"@pt  . 
+      bim:Chave       "Key-IDS-22"@pt  . 
 
 
 bim:Conceitos rdf:type  owl:Class  ;
@@ -1594,7 +3060,7 @@ bim:IDS.Propriedade.Dado rdf:type  owl:Class  ;
       bim:Espécie     "IDS"@pt ;
       bim:Tema        "IDS Propriedade Dado"@pt ;
       bim:Disciplina  "Especificação"@pt ;
-      bim:Chave       "Key-IDS-24"@pt  . 
+      bim:Chave       "Key-IDS-23"@pt  . 
 
 
 bim:Conceitos rdf:type  owl:Class  ;
@@ -1626,7 +3092,7 @@ bim:IDS.Propriedade.Valor rdf:type  owl:Class  ;
       bim:Espécie     "IDS"@pt ;
       bim:Tema        "IDS Propriedade Valor"@pt ;
       bim:Disciplina  "Especificação"@pt ;
-      bim:Chave       "Key-IDS-25"@pt  . 
+      bim:Chave       "Key-IDS-24"@pt  . 
 
 
 bim:Conceitos rdf:type  owl:Class  ;
@@ -1658,7 +3124,7 @@ bim:Pset rdf:type  owl:Class  ;
       bim:Espécie     "IDS"@pt ;
       bim:Tema        "Pset"@pt ;
       bim:Disciplina  "Especificação"@pt ;
-      bim:Chave       "Key-IDS-26"@pt  . 
+      bim:Chave       "Key-IDS-25"@pt  . 
 
 
 bim:Conceitos rdf:type  owl:Class  ;
@@ -1690,7 +3156,7 @@ bim:CPset rdf:type  owl:Class  ;
       bim:Espécie     "IDS"@pt ;
       bim:Tema        "CPset"@pt ;
       bim:Disciplina  "Especificação"@pt ;
-      bim:Chave       "Key-IDS-27"@pt  . 
+      bim:Chave       "Key-IDS-26"@pt  . 
 
 
 bim:Conceitos rdf:type  owl:Class  ;
@@ -1722,7 +3188,7 @@ bim:Propriedade rdf:type  owl:Class  ;
       bim:Espécie     "IDS"@pt ;
       bim:Tema        "Propriedade"@pt ;
       bim:Disciplina  "Especificação"@pt ;
-      bim:Chave       "Key-IDS-28"@pt  . 
+      bim:Chave       "Key-IDS-27"@pt  . 
 
 
 bim:Conceitos rdf:type  owl:Class  ;
@@ -1754,7 +3220,7 @@ bim:GlobalId rdf:type  owl:Class  ;
       bim:Espécie     "IDS"@pt ;
       bim:Tema        "GlobalId"@pt ;
       bim:Disciplina  "Especificação"@pt ;
-      bim:Chave       "Key-IDS-29"@pt  . 
+      bim:Chave       "Key-IDS-28"@pt  . 
 
 
 bim:Conceitos rdf:type  owl:Class  ;
@@ -1786,7 +3252,7 @@ bim:Description rdf:type  owl:Class  ;
       bim:Espécie     "IDS"@pt ;
       bim:Tema        "Description"@pt ;
       bim:Disciplina  "Especificação"@pt ;
-      bim:Chave       "Key-IDS-30"@pt  . 
+      bim:Chave       "Key-IDS-29"@pt  . 
 
 
 bim:Conceitos rdf:type  owl:Class  ;
@@ -1818,7 +3284,7 @@ bim:ObjectType rdf:type  owl:Class  ;
       bim:Espécie     "IDS"@pt ;
       bim:Tema        "ObjectType"@pt ;
       bim:Disciplina  "Especificação"@pt ;
-      bim:Chave       "Key-IDS-31"@pt  . 
+      bim:Chave       "Key-IDS-30"@pt  . 
 
 
 bim:Conceitos rdf:type  owl:Class  ;
@@ -1850,7 +3316,7 @@ bim:Tag rdf:type  owl:Class  ;
       bim:Espécie     "IDS"@pt ;
       bim:Tema        "Tag"@pt ;
       bim:Disciplina  "Especificação"@pt ;
-      bim:Chave       "Key-IDS-32"@pt  . 
+      bim:Chave       "Key-IDS-31"@pt  . 
 
 
 bim:Conceitos rdf:type  owl:Class  ;
@@ -1882,7 +3348,7 @@ bim:LongName rdf:type  owl:Class  ;
       bim:Espécie     "IDS"@pt ;
       bim:Tema        "LongName"@pt ;
       bim:Disciplina  "Especificação"@pt ;
-      bim:Chave       "Key-IDS-33"@pt  . 
+      bim:Chave       "Key-IDS-32"@pt  . 
 
 
 bim:Conceitos rdf:type  owl:Class  ;
@@ -1914,7 +3380,7 @@ bim:Valor.Específico rdf:type  owl:Class  ;
       bim:Espécie     "IDS"@pt ;
       bim:Tema        "Valor Específico"@pt ;
       bim:Disciplina  "Especificação"@pt ;
-      bim:Chave       "Key-IDS-34"@pt  . 
+      bim:Chave       "Key-IDS-33"@pt  . 
 
 
 bim:Conceitos rdf:type  owl:Class  ;
@@ -1946,7 +3412,7 @@ bim:Valor.Estático rdf:type  owl:Class  ;
       bim:Espécie     "IDS"@pt ;
       bim:Tema        "Valor Estático"@pt ;
       bim:Disciplina  "Especificação"@pt ;
-      bim:Chave       "Key-IDS-35"@pt  . 
+      bim:Chave       "Key-IDS-34"@pt  . 
 
 
 bim:Conceitos rdf:type  owl:Class  ;
@@ -1978,7 +3444,7 @@ bim:Valor.Dinâmico rdf:type  owl:Class  ;
       bim:Espécie     "IDS"@pt ;
       bim:Tema        "Valor Dinâmico"@pt ;
       bim:Disciplina  "Especificação"@pt ;
-      bim:Chave       "Key-IDS-36"@pt  . 
+      bim:Chave       "Key-IDS-35"@pt  . 
 
 
 bim:Conceitos rdf:type  owl:Class  ;
@@ -2009,6 +3475,38 @@ bim:Valor.Padronizado rdf:type  owl:Class  ;
       bim:Natureza    "Especificações"@pt ;
       bim:Espécie     "IDS"@pt ;
       bim:Tema        "Valor Padronizado"@pt ;
+      bim:Disciplina  "Especificação"@pt ;
+      bim:Chave       "Key-IDS-36"@pt  . 
+
+
+bim:Projeto rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:BIM  . 
+
+
+bim:De.Especificação rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Projeto ;
+      rdfs:label  "De.Especificação"@pt  . 
+
+
+bim:Especificações.Formais rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:De.Especificação ;
+      rdfs:label  "Especificações.Formais"@pt  . 
+
+
+bim:Especificação.Dimensional rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Especificações.Formais ;
+      rdfs:label  "Especificação.Dimensional"@pt  . 
+
+
+bim:Especifica.Dimensão rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Especificação.Dimensional ;
+      rdfs:label  "Especifica.Dimensão"@pt ;
+      bim:Definição   "Declara especificações dimensionais dos elementos."@pt ;
+      bim:Definición  "Declara especificaciones dimensionales de los elementos."@es ;
+      bim:Definition  "Declares dimensional specifications of the elements."@en ;
+      bim:Natureza    "De Especificação"@pt ;
+      bim:Espécie     "Especificações.Formais"@pt ;
+      bim:Tema        "Especifica Dimensão"@pt ;
       bim:Disciplina  "Especificação"@pt ;
       bim:Chave       "Key-IDS-37"@pt  . 
 
@@ -2067,7 +3565,7 @@ bim:Especificação.Espacial rdf:type  owl:Class  ;
 bim:Especifica.Edifício rdf:type  owl:Class  ;
       rdfs:subClassOf  bim:Especificação.Espacial ;
       rdfs:label  "Especifica.Edifício"@pt ;
-      bim:Definição   "Declara especificações de Edifício"@pt ;
+      bim:Definição   "Declara especificações gerais para o Edifício"@pt ;
       bim:Definición  "Declara las especificaciones de construcción"@es ;
       bim:Definition  "Declares Building Specifications"@en ;
       bim:Natureza    "De Especificação"@pt ;
@@ -2165,7 +3663,7 @@ bim:Especificação.Espacial rdf:type  owl:Class  ;
 bim:Especifica.Andar rdf:type  owl:Class  ;
       rdfs:subClassOf  bim:Especificação.Espacial ;
       rdfs:label  "Especifica.Andar"@pt ;
-      bim:Definição   "Declara especificações de Andar."@pt ;
+      bim:Definição   "Declara especificações gerais para o Andar."@pt ;
       bim:Definición  "Declara las especificaciones del suelo."@es ;
       bim:Definition  "Declares Floor specifications."@en ;
       bim:Natureza    "De Especificação"@pt ;
@@ -2329,13 +3827,13 @@ bim:Especificações.Materiais rdf:type  owl:Class  ;
       rdfs:label  "Especificações.Materiais"@pt  . 
 
 
-bim:Especificação.Materiais rdf:type  owl:Class  ;
+bim:Especificação.Material rdf:type  owl:Class  ;
       rdfs:subClassOf  bim:Especificações.Materiais ;
-      rdfs:label  "Especificação.Materiais"@pt  . 
+      rdfs:label  "Especificação.Material"@pt  . 
 
 
 bim:Especifica.Material rdf:type  owl:Class  ;
-      rdfs:subClassOf  bim:Especificação.Materiais ;
+      rdfs:subClassOf  bim:Especificação.Material ;
       rdfs:label  "Especifica.Material"@pt ;
       bim:Definição   "Declara especificações de Materiais."@pt ;
       bim:Definición  "Declara las especificaciones de materiales."@es ;
@@ -2427,38 +3925,6 @@ bim:Especificações.Materiais rdf:type  owl:Class  ;
       rdfs:label  "Especificações.Materiais"@pt  . 
 
 
-bim:Especificação.Dimensional rdf:type  owl:Class  ;
-      rdfs:subClassOf  bim:Especificações.Materiais ;
-      rdfs:label  "Especificação.Dimensional"@pt  . 
-
-
-bim:Especifica.Dimensão rdf:type  owl:Class  ;
-      rdfs:subClassOf  bim:Especificação.Dimensional ;
-      rdfs:label  "Especifica.Dimensão"@pt ;
-      bim:Definição   "Declara especificações dimensionais dos elementos."@pt ;
-      bim:Definición  "Declara especificaciones dimensionales de los elementos."@es ;
-      bim:Definition  "Declares dimensional specifications of the elements."@en ;
-      bim:Natureza    "De Especificação"@pt ;
-      bim:Espécie     "Especificações.Materiais"@pt ;
-      bim:Tema        "Especifica Dimensão"@pt ;
-      bim:Disciplina  "Especificação"@pt ;
-      bim:Chave       "Key-IDS-50"@pt  . 
-
-
-bim:Projeto rdf:type  owl:Class  ;
-      rdfs:subClassOf  bim:BIM  . 
-
-
-bim:De.Especificação rdf:type  owl:Class  ;
-      rdfs:subClassOf  bim:Projeto ;
-      rdfs:label  "De.Especificação"@pt  . 
-
-
-bim:Especificações.Materiais rdf:type  owl:Class  ;
-      rdfs:subClassOf  bim:De.Especificação ;
-      rdfs:label  "Especificações.Materiais"@pt  . 
-
-
 bim:Especificação.Estrutural rdf:type  owl:Class  ;
       rdfs:subClassOf  bim:Especificações.Materiais ;
       rdfs:label  "Especificação.Estrutural"@pt  . 
@@ -2474,7 +3940,7 @@ bim:Especifica.Resistência rdf:type  owl:Class  ;
       bim:Espécie     "Especificações.Materiais"@pt ;
       bim:Tema        "Especifica Resistência"@pt ;
       bim:Disciplina  "Especificação"@pt ;
-      bim:Chave       "Key-IDS-51"@pt  . 
+      bim:Chave       "Key-IDS-50"@pt  . 
 
 
 bim:Projeto rdf:type  owl:Class  ;
@@ -2506,7 +3972,7 @@ bim:Especifica.Incêndio rdf:type  owl:Class  ;
       bim:Espécie     "Especificações.Materiais"@pt ;
       bim:Tema        "Especifica Incêndio"@pt ;
       bim:Disciplina  "Especificação"@pt ;
-      bim:Chave       "Key-IDS-52"@pt  . 
+      bim:Chave       "Key-IDS-51"@pt  . 
 
 
 bim:Projeto rdf:type  owl:Class  ;
@@ -2538,6 +4004,38 @@ bim:Especifica.Opcional rdf:type  owl:Class  ;
       bim:Espécie     "Especificações.Materiais"@pt ;
       bim:Tema        "Especifica Opcional"@pt ;
       bim:Disciplina  "Especificação"@pt ;
+      bim:Chave       "Key-IDS-52"@pt  . 
+
+
+bim:Projeto rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:BIM  . 
+
+
+bim:De.Especificação rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Projeto ;
+      rdfs:label  "De.Especificação"@pt  . 
+
+
+bim:Especificações.Proibidas rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:De.Especificação ;
+      rdfs:label  "Especificações.Proibidas"@pt  . 
+
+
+bim:Especificação.Proibidos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Especificações.Proibidas ;
+      rdfs:label  "Especificação.Proibidos"@pt  . 
+
+
+bim:Especifica.Material.Proibido rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Especificação.Proibidos ;
+      rdfs:label  "Especifica.Material.Proibido"@pt ;
+      bim:Definição   "Declara especificações de elementos que não devem ser utilizados no projeto. (ids.cardinalidade.min = '0' ids.cardinalidade.max = '0')"@pt ;
+      bim:Definición  "Declara especificaciones de elementos que no deben ser utilizados em el proyecto. (ids.cardinalidade.min = '0' ids.cardinalidade.max = '0')"@es ;
+      bim:Definition  "Declares specifications for elements that should not be used in the project. (ids.cardinalidade.min = '0' ids.cardinalidade.max = '0')"@en ;
+      bim:Natureza    "De Especificação"@pt ;
+      bim:Espécie     "Especificações.Proibidas"@pt ;
+      bim:Tema        "Especifica Material Proibido"@pt ;
+      bim:Disciplina  "Especificação"@pt ;
       bim:Chave       "Key-IDS-53"@pt  . 
 
 
@@ -2550,45 +4048,13 @@ bim:De.Especificação rdf:type  owl:Class  ;
       rdfs:label  "De.Especificação"@pt  . 
 
 
-bim:Especificações.Materiais rdf:type  owl:Class  ;
+bim:Especificações.Proibidas rdf:type  owl:Class  ;
       rdfs:subClassOf  bim:De.Especificação ;
-      rdfs:label  "Especificações.Materiais"@pt  . 
+      rdfs:label  "Especificações.Proibidas"@pt  . 
 
 
 bim:Especificação.Proibidos rdf:type  owl:Class  ;
-      rdfs:subClassOf  bim:Especificações.Materiais ;
-      rdfs:label  "Especificação.Proibidos"@pt  . 
-
-
-bim:Material.Proibido rdf:type  owl:Class  ;
-      rdfs:subClassOf  bim:Especificação.Proibidos ;
-      rdfs:label  "Material.Proibido"@pt ;
-      bim:Definição   "Declara especificações de elementos que não devem ser utilizados no projeto. (ids.cardinalidade.min = '0' ids.cardinalidade.max = '0')"@pt ;
-      bim:Definición  "Declara especificaciones de elementos que no deben ser utilizados em el proyecto. (ids.cardinalidade.min = '0' ids.cardinalidade.max = '0')"@es ;
-      bim:Definition  "Declares specifications for elements that should not be used in the project. (ids.cardinalidade.min = '0' ids.cardinalidade.max = '0')"@en ;
-      bim:Natureza    "De Especificação"@pt ;
-      bim:Espécie     "Especificações.Materiais"@pt ;
-      bim:Tema        "Material Proibido"@pt ;
-      bim:Disciplina  "Especificação"@pt ;
-      bim:Chave       "Key-IDS-54"@pt  . 
-
-
-bim:Projeto rdf:type  owl:Class  ;
-      rdfs:subClassOf  bim:BIM  . 
-
-
-bim:De.Especificação rdf:type  owl:Class  ;
-      rdfs:subClassOf  bim:Projeto ;
-      rdfs:label  "De.Especificação"@pt  . 
-
-
-bim:Especificações.Materiais rdf:type  owl:Class  ;
-      rdfs:subClassOf  bim:De.Especificação ;
-      rdfs:label  "Especificações.Materiais"@pt  . 
-
-
-bim:Especificação.Proibidos rdf:type  owl:Class  ;
-      rdfs:subClassOf  bim:Especificações.Materiais ;
+      rdfs:subClassOf  bim:Especificações.Proibidas ;
       rdfs:label  "Especificação.Proibidos"@pt  . 
 
 
@@ -2599,10 +4065,10 @@ bim:Especifica.NãoUsar rdf:type  owl:Class  ;
       bim:Definición  "Declara especificaciones de elementos que no deben ser utilizados em el proyecto. (ids.cardinalidade.min = '0' ids.cardinalidade.max = '0')"@es ;
       bim:Definition  "Declares specifications for elements that should not be used in the project. (ids.cardinalidade.min = '0' ids.cardinalidade.max = '0')"@en ;
       bim:Natureza    "De Especificação"@pt ;
-      bim:Espécie     "Especificações.Materiais"@pt ;
+      bim:Espécie     "Especificações.Proibidas"@pt ;
       bim:Tema        "Especifica NãoUsar"@pt ;
       bim:Disciplina  "Especificação"@pt ;
-      bim:Chave       "Key-IDS-55"@pt  . 
+      bim:Chave       "Key-IDS-54"@pt  . 
 
 #################################################################
 #     Indivíduos em Turtle                                       
@@ -2709,7 +4175,7 @@ bim:Req_Amb_04  rdf:type  owl:NamedIndividual , bim:Especifica.Ambiente ;
      bim:req.dado.tipo   "IFCAREAMEASURE" ;
      bim:req.propriedade.valor   "+8"  . 
 
-bim:Req_de_Materiais  rdf:type  owl:NamedIndividual , bim:Especificação.Materiais ;
+bim:Req_de_Materiais  rdf:type  owl:NamedIndividual , bim:Especificação.Material ;
      bim:é.pertencente.a   bim:IDS_Projeto_A ;
      bim:ids.descrição   "Conteiner de especificação dos Materiais do projeto." ;
      bim:ids.id   "Req_de_Materiais"  . 
@@ -2790,7 +4256,7 @@ bim:Req_Mat_04  rdf:type  owl:NamedIndividual , bim:Especifica.Material ;
      bim:req.instrução   "Material usado no projeto." ;
      bim:req.pset   "Pset_MaterialCommon"  . 
 
-bim:Req_de_Paredes  rdf:type  owl:NamedIndividual , bim:Especificação.Alvenarias ;
+bim:Req_de_Paredes  rdf:type  owl:NamedIndividual , bim:Especificações.Materiais ;
      bim:é.pertencente.a   bim:IDS_Projeto_A ;
      bim:ids.descrição   "Conteiner de especificação dos Materiais do projeto." ;
      bim:ids.id   "Req_de_Paredes"  . 
@@ -3088,13 +4554,13 @@ bim:Req_Jan_01  rdf:type  owl:NamedIndividual , bim:Especifica.Janela ;
      bim:req.propriedade.tipo   "IFCIDENTIFIER" ;
      bim:req.propriedade.valor   "[ CT_JAN_120x120 : CT_JAN_240x120 : CT_JAN_125x60 : CT_JAN_120x300 ]"  . 
 
-bim:Req_de_Andares  rdf:type  owl:NamedIndividual , bim:Especificação.Espacial ;
+bim:Req_Predial  rdf:type  owl:NamedIndividual , bim:Especifica.Edifício ;
      bim:é.pertencente.a   bim:IDS_Projeto_A ;
      bim:ids.descrição   "Conteiner de especificação geral prédio." ;
-     bim:ids.id   "Req_de_Andares"  . 
+     bim:ids.id   "Req_Predial"  . 
 
-bim:Req_Pre_01  rdf:type  owl:NamedIndividual , bim:Especifica.Edifício ;
-     bim:é.pertencente.a   bim:Req_de_Andares ;
+bim:Req_Predial_01  rdf:type  owl:NamedIndividual , bim:Especifica.Edifício ;
+     bim:é.pertencente.a   bim:Req_Predial ;
      bim:ids.seção.especificação   "especificação" ;
      bim:método.revit   "IDS_Especificacao" ;
      bim:ids.descrição   "Alvenarias estruturais usadas no 5° Andar do prédio." ;
@@ -3109,8 +4575,8 @@ bim:Req_Pre_01  rdf:type  owl:NamedIndividual , bim:Especifica.Edifício ;
      bim:req.cardinalidade   "required" ;
      bim:ids.classificação.sistema   "NBR-15965-3E" ;
      bim:ids.classificação.código   "3E.14.02" ;
-     bim:ids.id   "Req_Pre_01" ;
-     bim:ids.nome   "Req_Pre_01" ;
+     bim:ids.id   "Req_Predial_01" ;
+     bim:ids.nome   "Req_Predial_01" ;
      bim:req.instrução   "Alvenarias estruturais usadas no 5° Andar do prédio." ;
      bim:req.pset   "Pset_WallCommon" ;
      bim:req.propriedade.nome   "LoadBearing" ;
@@ -3122,7 +4588,7 @@ bim:Req_de_NãoUsar  rdf:type  owl:NamedIndividual , bim:Especificação.Proibid
      bim:ids.descrição   "Conteiner de especificação dos Materiais proibidos no projeto." ;
      bim:ids.id   "Req_de_NãoUsar"  . 
 
-bim:Req_Mat_Proibido_01  rdf:type  owl:NamedIndividual , bim:Material.Proibido ;
+bim:Req_Mat_Proibido_01  rdf:type  owl:NamedIndividual , bim:Especificação.Proibidos ;
      bim:é.pertencente.a   bim:Req_de_NãoUsar ;
      bim:ids.seção.especificação   "especificação" ;
      bim:método.revit   "IDS_Especificacao" ;
@@ -51641,5 +53107,5 @@ bim:zona.pública   rdf:type  owl:DatatypeProperty ;
 
 #################################################################
 ##  Fim da Ontologia IDS
-##  Criada em 01/12/2026 7:47:33
+##  Criada em 01/12/2026 15:33:07
 #################################################################
