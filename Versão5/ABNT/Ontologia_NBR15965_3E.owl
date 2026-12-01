@@ -24,7 +24,7 @@ Ontology:  <https://github.com/JLMenegotto/RepoOnto#Parte_5_3E>
 	Annotations: bim:Info "Norma-Referência-02: -"@pt
 	Annotations: bim:Info "Norma-Referência-03: -"@pt
 	Annotations: bim:Info "Observações: Sistema de classificação ABNT da construção para BIM"@pt
-	Annotations: bim:Info "DataHora: 30/11/2026 8:41:02"@pt
+	Annotations: bim:Info "DataHora: 01/12/2026 8:04:03"@pt
 	Annotations: bim:Info "Advertência: A Norma foi elaborada pela Comissão de Estudo Especial de Modelagem da Informação da Construção (BIM) ABNT/CEE-134"@pt
 	Annotations: bim:Info "Aviso: El Estándar fue preparado por el Comité Especial de Estudio sobre Modelado de Información de Edificación (BIM) ABNT/CEE-134"@es
 	Annotations: bim:Info "Alert: The Standard was prepared by the Special Committee of Studies on Building Information Modeling (BIM) ABNT/CEE-134"@en
@@ -168,27 +168,245 @@ Class: bim:Errados
 	SubClassOf: bim:Conceitos
 
 
-Class: bim:Erros.de.Preenchimento
-	Annotations: bim:Info "Erros.de.Preenchimento"@pt
+Class: bim:Tipos.de.Erros
+	Annotations: bim:Info "Tipos.de.Erros"@pt
 	SubClassOf: bim:Errados
 
 
-Class: bim:Erro.de.Preenchimento
-	Annotations: bim:Info "Erro de Preenchimento"@pt
-	SubClassOf: bim:Erros.de.Preenchimento
+Class: bim:Erro.Inespecífico
+	Annotations: bim:Info "Erro Inespecífico"@pt
+	SubClassOf: bim:Tipos.de.Erros
 
 
 Class: bim:Erro
 	Annotations: bim:Info "Erro"@pt
-	Annotations: bim:Definição "Classe para acumular os erros."@pt
-	Annotations: bim:Definición "Clase para acumular los errores"@es
-	Annotations: bim:Definition "Class to accumulate errors"@en
+	Annotations: bim:Definição "Classe que aponta um erro inespecífico ou não catalogado do projeto."@pt
+	Annotations: bim:Definición "Clase que apunta a un error no especificado o no catalogado del proyecto."@es
+	Annotations: bim:Definition "Class that points to an unspecified or uncataloged error of the project."@en
 	Annotations: bim:Natureza "Errados"@pt
-	Annotations: bim:Espécie "Erros de Preenchimento"@pt
+	Annotations: bim:Espécie "Tipos de Erros"@pt
+	Annotations: bim:Tema "Erro Inespecífico"@pt
+	Annotations: bim:Disciplina "Interdisciplinar"@pt
+	Annotations: bim:Chave "Key-GER-2"
+	SubClassOf: bim:Erro.Inespecífico
+
+
+Class: bim:Erro.de.Preenchimento
+	Annotations: bim:Info "Erro de Preenchimento"@pt
+	SubClassOf: bim:Tipos.de.Erros
+
+
+Class: bim:Falta.Data
+	Annotations: bim:Info "Falta Data"@pt
+	Annotations: bim:Definição "Classe que aponta um erro de preenchimanro como Falta de Data."@pt
+	Annotations: bim:Definición "Clase que apunta a un error de relleno como Fecha faltante."@es
+	Annotations: bim:Definition "Class that points to a filler error such as Missing Date."@en
+	Annotations: bim:Natureza "Errados"@pt
+	Annotations: bim:Espécie "Tipos de Erros"@pt
 	Annotations: bim:Tema "Erro de Preenchimento"@pt
 	Annotations: bim:Disciplina "Interdisciplinar"@pt
-	Annotations: bim:Chave "Key-ABNT-2"
+	Annotations: bim:Chave "Key-GER-3"
 	SubClassOf: bim:Erro.de.Preenchimento
+
+
+Class: bim:Falta.Unidade
+	Annotations: bim:Info "Falta Unidade"@pt
+	Annotations: bim:Definição "Classe que aponta um erro de preenchimanro como Falta Unidade."@pt
+	Annotations: bim:Definición "Clase que apunta a un error de relleno como Unidad Faltante."@es
+	Annotations: bim:Definition "Class that points to a fill error as Missing Unit."@en
+	Annotations: bim:Natureza "Errados"@pt
+	Annotations: bim:Espécie "Tipos de Erros"@pt
+	Annotations: bim:Tema "Erro de Preenchimento"@pt
+	Annotations: bim:Disciplina "Interdisciplinar"@pt
+	Annotations: bim:Chave "Key-GER-4"
+	SubClassOf: bim:Erro.de.Preenchimento
+
+
+Class: bim:Falta.Valor
+	Annotations: bim:Info "Falta Valor"@pt
+	Annotations: bim:Definição "Classe que aponta um erro de preenchimanro como Falta Valor."@pt
+	Annotations: bim:Definición "Clase que apunta a un error de relleno como Valor Faltante."@es
+	Annotations: bim:Definition "Class that points to a fill error as Missing Value."@en
+	Annotations: bim:Natureza "Errados"@pt
+	Annotations: bim:Espécie "Tipos de Erros"@pt
+	Annotations: bim:Tema "Erro de Preenchimento"@pt
+	Annotations: bim:Disciplina "Interdisciplinar"@pt
+	Annotations: bim:Chave "Key-GER-5"
+	SubClassOf: bim:Erro.de.Preenchimento
+
+
+Class: bim:Erro.de.Projeto
+	Annotations: bim:Info "Erro de Projeto"@pt
+	SubClassOf: bim:Tipos.de.Erros
+
+
+Class: bim:Erro.Acabamento
+	Annotations: bim:Info "Erro Acabamento"@pt
+	Annotations: bim:Definição "Classe que aponta um erro de projeto relacionado com questões de Acabamentos."@pt
+	Annotations: bim:Definición "Clase que apunta a un error de diseño relacionado con problemas de acabado."@es
+	Annotations: bim:Definition "Class that points to a design error related to Finishing issues."@en
+	Annotations: bim:Natureza "Errados"@pt
+	Annotations: bim:Espécie "Tipos de Erros"@pt
+	Annotations: bim:Tema "Erro de Projeto"@pt
+	Annotations: bim:Disciplina "Interdisciplinar"@pt
+	Annotations: bim:Chave "Key-GER-6"
+	SubClassOf: bim:Erro.de.Projeto
+
+
+Class: bim:Erro.Arquitetônico
+	Annotations: bim:Info "Erro Arquitetônico"@pt
+	Annotations: bim:Definição "Classe que aponta um erro de projeto relacionado com questões Arquitetônicas."@pt
+	Annotations: bim:Definición "Clase que apunta a un error de diseño relacionado con problemas arquitectónicos."@es
+	Annotations: bim:Definition "Class that points to a design error related to Architectural issues."@en
+	Annotations: bim:Natureza "Errados"@pt
+	Annotations: bim:Espécie "Tipos de Erros"@pt
+	Annotations: bim:Tema "Erro de Projeto"@pt
+	Annotations: bim:Disciplina "Interdisciplinar"@pt
+	Annotations: bim:Chave "Key-GER-7"
+	SubClassOf: bim:Erro.de.Projeto
+
+
+Class: bim:Erro.Circulação
+	Annotations: bim:Info "Erro Circulação"@pt
+	Annotations: bim:Definição "Classe que aponta um erro de projeto relacionado com questões de Circulações."@pt
+	Annotations: bim:Definición "Clase que apunta a un error de diseño relacionado con problemas de circulación."@es
+	Annotations: bim:Definition "Class that points to a design error related to Circulation issues."@en
+	Annotations: bim:Natureza "Errados"@pt
+	Annotations: bim:Espécie "Tipos de Erros"@pt
+	Annotations: bim:Tema "Erro de Projeto"@pt
+	Annotations: bim:Disciplina "Interdisciplinar"@pt
+	Annotations: bim:Chave "Key-GER-8"
+	SubClassOf: bim:Erro.de.Projeto
+
+
+Class: bim:Erro.Equipamento
+	Annotations: bim:Info "Erro Equipamento"@pt
+	Annotations: bim:Definição "Classe que aponta um erro de projeto relacionado com questões de Equipamentos."@pt
+	Annotations: bim:Definición "Clase que apunta a un error de diseño relacionado con problemas de equipo."@es
+	Annotations: bim:Definition "Class that points to a design error related to Equipment issues."@en
+	Annotations: bim:Natureza "Errados"@pt
+	Annotations: bim:Espécie "Tipos de Erros"@pt
+	Annotations: bim:Tema "Erro de Projeto"@pt
+	Annotations: bim:Disciplina "Interdisciplinar"@pt
+	Annotations: bim:Chave "Key-GER-9"
+	SubClassOf: bim:Erro.de.Projeto
+
+
+Class: bim:Erro.Estrutural
+	Annotations: bim:Info "Erro Estrutural"@pt
+	Annotations: bim:Definição "Classe que aponta um erro de projeto relacionado com questões Estruturais."@pt
+	Annotations: bim:Definición "Clase que apunta a un error de diseño relacionado con problemas estructurales."@es
+	Annotations: bim:Definition "Class that points to a design error related to structural issues."@en
+	Annotations: bim:Natureza "Errados"@pt
+	Annotations: bim:Espécie "Tipos de Erros"@pt
+	Annotations: bim:Tema "Erro de Projeto"@pt
+	Annotations: bim:Disciplina "Interdisciplinar"@pt
+	Annotations: bim:Chave "Key-GER-10"
+	SubClassOf: bim:Erro.de.Projeto
+
+
+Class: bim:Erro.Funcional
+	Annotations: bim:Info "Erro Funcional"@pt
+	Annotations: bim:Definição "Classe que aponta um erro de projeto relacionado com questões Funcionais."@pt
+	Annotations: bim:Definición "Clase que apunta a un error de diseño relacionado con problemas funcionales."@es
+	Annotations: bim:Definition "Class that points to a design error related to Functional issues."@en
+	Annotations: bim:Natureza "Errados"@pt
+	Annotations: bim:Espécie "Tipos de Erros"@pt
+	Annotations: bim:Tema "Erro de Projeto"@pt
+	Annotations: bim:Disciplina "Interdisciplinar"@pt
+	Annotations: bim:Chave "Key-GER-11"
+	SubClassOf: bim:Erro.de.Projeto
+
+
+Class: bim:Erro.Implantação
+	Annotations: bim:Info "Erro Implantação"@pt
+	Annotations: bim:Definição "Classe que aponta um erro de projeto relacionado com questões de Implantação."@pt
+	Annotations: bim:Definición "Clase que apunta a un error de proyecto relacionado con problemas de despliegue."@es
+	Annotations: bim:Definition "Class that points to a project error related to Deployment issues."@en
+	Annotations: bim:Natureza "Errados"@pt
+	Annotations: bim:Espécie "Tipos de Erros"@pt
+	Annotations: bim:Tema "Erro de Projeto"@pt
+	Annotations: bim:Disciplina "Interdisciplinar"@pt
+	Annotations: bim:Chave "Key-GER-12"
+	SubClassOf: bim:Erro.de.Projeto
+
+
+Class: bim:Erro.Instalações
+	Annotations: bim:Info "Erro Instalações"@pt
+	Annotations: bim:Definição "Classe que aponta um erro de projeto relacionado com questões de Instalações."@pt
+	Annotations: bim:Definición "Clase que apunta a un error de diseño relacionado con problemas de Instalaciones."@es
+	Annotations: bim:Definition "Class that points to a design error related to Installations issues."@en
+	Annotations: bim:Natureza "Errados"@pt
+	Annotations: bim:Espécie "Tipos de Erros"@pt
+	Annotations: bim:Tema "Erro de Projeto"@pt
+	Annotations: bim:Disciplina "Interdisciplinar"@pt
+	Annotations: bim:Chave "Key-GER-13"
+	SubClassOf: bim:Erro.de.Projeto
+
+
+Class: bim:Erro.Legal
+	Annotations: bim:Info "Erro Legal"@pt
+	Annotations: bim:Definição "Classe que aponta um erro de projeto relacionado com questões Legais (Prefeituras, Códigos, Normas, etc)."@pt
+	Annotations: bim:Definición "Clase que señala un error de diseño relacionado con cuestiones legales (ayuntamientos, códigos, normas, etc.)."@es
+	Annotations: bim:Definition "Class that points out a design error related to Legal issues (City Halls, Codes, Standards, etc.)."@en
+	Annotations: bim:Natureza "Errados"@pt
+	Annotations: bim:Espécie "Tipos de Erros"@pt
+	Annotations: bim:Tema "Erro de Projeto"@pt
+	Annotations: bim:Disciplina "Interdisciplinar"@pt
+	Annotations: bim:Chave "Key-GER-14"
+	SubClassOf: bim:Erro.de.Projeto
+
+
+Class: bim:Erro.Mobiliário
+	Annotations: bim:Info "Erro Mobiliário"@pt
+	Annotations: bim:Definição "Classe que aponta um erro de projeto relacionado com questões de Mobiliário."@pt
+	Annotations: bim:Definición "Clase que señala un error de diseño relacionado con problemas de muebles."@es
+	Annotations: bim:Definition "Class that points out a design error related to furniture issues."@en
+	Annotations: bim:Natureza "Errados"@pt
+	Annotations: bim:Espécie "Tipos de Erros"@pt
+	Annotations: bim:Tema "Erro de Projeto"@pt
+	Annotations: bim:Disciplina "Interdisciplinar"@pt
+	Annotations: bim:Chave "Key-GER-15"
+	SubClassOf: bim:Erro.de.Projeto
+
+
+Class: bim:Erro.Paisagístico
+	Annotations: bim:Info "Erro Paisagístico"@pt
+	Annotations: bim:Definição "Classe que aponta um erro de projeto relacionado com questões Paisagísticas."@pt
+	Annotations: bim:Definición "Clase que apunta a un error de diseño relacionado con problemas de paisaje."@es
+	Annotations: bim:Definition "Class that points to a design error related to Landscape issues."@en
+	Annotations: bim:Natureza "Errados"@pt
+	Annotations: bim:Espécie "Tipos de Erros"@pt
+	Annotations: bim:Tema "Erro de Projeto"@pt
+	Annotations: bim:Disciplina "Interdisciplinar"@pt
+	Annotations: bim:Chave "Key-GER-16"
+	SubClassOf: bim:Erro.de.Projeto
+
+
+Class: bim:Erro.Segurança
+	Annotations: bim:Info "Erro Segurança"@pt
+	Annotations: bim:Definição "Classe que aponta um erro de projeto relacionado com questões Segurança (Incêndio, Risco de queda, etc.)."@pt
+	Annotations: bim:Definición "Clase que apunta a un error de diseño relacionado con problemas de seguridad (incendio, riesgo de caída, etc.)."@es
+	Annotations: bim:Definition "Class that points to a design error related to Safety issues (Fire, Risk of falling, etc.)."@en
+	Annotations: bim:Natureza "Errados"@pt
+	Annotations: bim:Espécie "Tipos de Erros"@pt
+	Annotations: bim:Tema "Erro de Projeto"@pt
+	Annotations: bim:Disciplina "Interdisciplinar"@pt
+	Annotations: bim:Chave "Key-GER-17"
+	SubClassOf: bim:Erro.de.Projeto
+
+
+Class: bim:Erro.Urbano
+	Annotations: bim:Info "Erro Urbano"@pt
+	Annotations: bim:Definição "Classe que aponta um erro de projeto relacionado com questões Urbanas."@pt
+	Annotations: bim:Definición "Clase que señala un error de diseño relacionado con problemas urbanos."@es
+	Annotations: bim:Definition "Class that points to a design error related to Urban issues."@en
+	Annotations: bim:Natureza "Errados"@pt
+	Annotations: bim:Espécie "Tipos de Erros"@pt
+	Annotations: bim:Tema "Erro de Projeto"@pt
+	Annotations: bim:Disciplina "Interdisciplinar"@pt
+	Annotations: bim:Chave "Key-GER-18"
+	SubClassOf: bim:Erro.de.Projeto
 
 
 Class: bim:Normativos
@@ -215,7 +433,7 @@ Class: bim:NBR.0M
 	Annotations: bim:Espécie "ABNT"@pt
 	Annotations: bim:Tema "NBR.Parte"@pt
 	Annotations: bim:Disciplina "Interdisciplinar"@pt
-	Annotations: bim:Chave "Key-ABNT-3"
+	Annotations: bim:Chave "Key-GER-19"
 	Annotations: bim:CatRevit "[ OST_Materials : OST_MaterialTags ]"
 	Annotations: bim:ClasseIfc "[ IfcMaterial : IfcText : IfcLabel : IfcMaterialRelationship ]"
 	Annotations: bim:CódigoABNT "0M"
@@ -231,7 +449,7 @@ Class: bim:NBR.0P
 	Annotations: bim:Espécie "ABNT"@pt
 	Annotations: bim:Tema "NBR.Parte"@pt
 	Annotations: bim:Disciplina "Interdisciplinar"@pt
-	Annotations: bim:Chave "Key-ABNT-4"
+	Annotations: bim:Chave "Key-GER-20"
 	Annotations: bim:CatRevit "[ BuiltInParameter ]"
 	Annotations: bim:ClasseIfc "[ IfcProperty : IfcIdentifier : IfcText ]"
 	Annotations: bim:CódigoABNT "0P"
@@ -247,7 +465,7 @@ Class: bim:NBR.1D
 	Annotations: bim:Espécie "ABNT"@pt
 	Annotations: bim:Tema "NBR.Parte"@pt
 	Annotations: bim:Disciplina "Interdisciplinar"@pt
-	Annotations: bim:Chave "Key-ABNT-5"
+	Annotations: bim:Chave "Key-GER-21"
 	Annotations: bim:ClasseIfc "[ IfcActor ]"
 	Annotations: bim:CódigoABNT "1D"
 	SubClassOf: bim:NBR.Parte
@@ -262,7 +480,7 @@ Class: bim:NBR.1F
 	Annotations: bim:Espécie "ABNT"@pt
 	Annotations: bim:Tema "NBR.Parte"@pt
 	Annotations: bim:Disciplina "Interdisciplinar"@pt
-	Annotations: bim:Chave "Key-ABNT-6"
+	Annotations: bim:Chave "Key-GER-22"
 	Annotations: bim:CatRevit "[ OST_Phases ]"
 	Annotations: bim:ClasseIfc "[ IfcTask ]"
 	Annotations: bim:CódigoABNT "1F"
@@ -278,7 +496,7 @@ Class: bim:NBR.1S
 	Annotations: bim:Espécie "ABNT"@pt
 	Annotations: bim:Tema "NBR.Parte"@pt
 	Annotations: bim:Disciplina "Interdisciplinar"@pt
-	Annotations: bim:Chave "Key-ABNT-7"
+	Annotations: bim:Chave "Key-GER-23"
 	Annotations: bim:ClasseIfc "[ IfcActor ]"
 	Annotations: bim:CódigoABNT "1S"
 	SubClassOf: bim:NBR.Parte
@@ -293,7 +511,7 @@ Class: bim:NBR.2C
 	Annotations: bim:Espécie "ABNT"@pt
 	Annotations: bim:Tema "NBR.Parte"@pt
 	Annotations: bim:Disciplina "Interdisciplinar"@pt
-	Annotations: bim:Chave "Key-ABNT-8"
+	Annotations: bim:Chave "Key-GER-24"
 	Annotations: bim:CódigoABNT "2C"
 	SubClassOf: bim:NBR.Parte
 
@@ -307,7 +525,7 @@ Class: bim:NBR.2N
 	Annotations: bim:Espécie "ABNT"@pt
 	Annotations: bim:Tema "NBR.Parte"@pt
 	Annotations: bim:Disciplina "Interdisciplinar"@pt
-	Annotations: bim:Chave "Key-ABNT-9"
+	Annotations: bim:Chave "Key-GER-25"
 	Annotations: bim:CódigoABNT "2N"
 	SubClassOf: bim:NBR.Parte
 
@@ -321,7 +539,7 @@ Class: bim:NBR.2Q
 	Annotations: bim:Espécie "ABNT"@pt
 	Annotations: bim:Tema "NBR.Parte"@pt
 	Annotations: bim:Disciplina "Interdisciplinar"@pt
-	Annotations: bim:Chave "Key-ABNT-10"
+	Annotations: bim:Chave "Key-GER-26"
 	Annotations: bim:CódigoABNT "2Q"
 	SubClassOf: bim:NBR.Parte
 
@@ -335,7 +553,7 @@ Class: bim:NBR.3E
 	Annotations: bim:Espécie "ABNT"@pt
 	Annotations: bim:Tema "NBR.Parte"@pt
 	Annotations: bim:Disciplina "Interdisciplinar"@pt
-	Annotations: bim:Chave "Key-ABNT-11"
+	Annotations: bim:Chave "Key-GER-27"
 	Annotations: bim:CódigoABNT "3E"
 	SubClassOf: bim:NBR.Parte
 
@@ -349,7 +567,7 @@ Class: bim:NBR.3R
 	Annotations: bim:Espécie "ABNT"@pt
 	Annotations: bim:Tema "NBR.Parte"@pt
 	Annotations: bim:Disciplina "Interdisciplinar"@pt
-	Annotations: bim:Chave "Key-ABNT-12"
+	Annotations: bim:Chave "Key-GER-28"
 	Annotations: bim:CódigoABNT "3R"
 	SubClassOf: bim:NBR.Parte
 
@@ -363,7 +581,7 @@ Class: bim:NBR.4A
 	Annotations: bim:Espécie "ABNT"@pt
 	Annotations: bim:Tema "NBR.Parte"@pt
 	Annotations: bim:Disciplina "Interdisciplinar"@pt
-	Annotations: bim:Chave "Key-ABNT-13"
+	Annotations: bim:Chave "Key-GER-29"
 	Annotations: bim:CatRevit "[ OST_Rooms : OST_MEPSpaces : OST_MEPSystemZone ]"
 	Annotations: bim:ClasseIfc "[ IfcSpace : IfcRelSpaceBoundary : IfcSpaceType : IfcSpaceTypeEnum ]"
 	Annotations: bim:CódigoABNT "4A"
@@ -379,7 +597,7 @@ Class: bim:NBR.4U
 	Annotations: bim:Espécie "ABNT"@pt
 	Annotations: bim:Tema "NBR.Parte"@pt
 	Annotations: bim:Disciplina "Interdisciplinar"@pt
-	Annotations: bim:Chave "Key-ABNT-14"
+	Annotations: bim:Chave "Key-GER-30"
 	Annotations: bim:CatRevit "[ OST_Rooms : OST_MEPSpaces : OST_MEPSystemZone ]"
 	Annotations: bim:ClasseIfc "[ IfcSpace : IfcRelSpaceBoundary : IfcSpaceType : IfcSpaceTypeEnum ]"
 	Annotations: bim:CódigoABNT "4U"
@@ -395,679 +613,11 @@ Class: bim:NBR.5I
 	Annotations: bim:Espécie "ABNT"@pt
 	Annotations: bim:Tema "NBR.Parte"@pt
 	Annotations: bim:Disciplina "Interdisciplinar"@pt
-	Annotations: bim:Chave "Key-ABNT-15"
+	Annotations: bim:Chave "Key-GER-31"
 	Annotations: bim:CatRevit "[ OST_Sheets : OST_TitleBlocks : OST_Revisions : OST_RevisionNumberingSequences ]"
 	Annotations: bim:ClasseIfc "[ IfcAnnotation ]"
 	Annotations: bim:CódigoABNT "5I"
 	SubClassOf: bim:NBR.Parte
-
-
-Class: bim:NBR.Temáticas
-	Annotations: bim:Info "NBR.Temáticas"@pt
-	SubClassOf: bim:Normativos
-
-
-Class: bim:NBR.Elementos
-	Annotations: bim:Info "NBR.Elementos"@pt
-	SubClassOf: bim:NBR.Temáticas
-
-
-Class: bim:NBR.E.Terrapleno
-	Annotations: bim:Info "NBR.E.Terrapleno"@pt
-	Annotations: bim:Definição "Elementos de Terrapleno"@pt
-	Annotations: bim:Definición "Elementos del terraplén"@es
-	Annotations: bim:Definition "Embankment Elements"@en
-	Annotations: bim:Natureza "Normativos"@pt
-	Annotations: bim:Espécie "NBR.Temáticas"@pt
-	Annotations: bim:Tema "NBR.Elementos"@pt
-	Annotations: bim:Disciplina "Interdisciplinar"@pt
-	Annotations: bim:Chave "Key-ABNT-16"
-	Annotations: bim:CódigoABNT "[ 3E.02 ]"
-	SubClassOf: bim:NBR.Elementos
-
-
-Class: bim:NBR.E.Muro.Contenção
-	Annotations: bim:Info "NBR.E.Muro.Contenção"@pt
-	Annotations: bim:Definição "Elementos de Muro.Contenção"@pt
-	Annotations: bim:Definición "Elementos de muro. Retención"@es
-	Annotations: bim:Definition "Wall Elements.Retaining"@en
-	Annotations: bim:Natureza "Normativos"@pt
-	Annotations: bim:Espécie "NBR.Temáticas"@pt
-	Annotations: bim:Tema "NBR.Elementos"@pt
-	Annotations: bim:Disciplina "Interdisciplinar"@pt
-	Annotations: bim:Chave "Key-ABNT-17"
-	Annotations: bim:CódigoABNT "[ 3E.02.04 ]"
-	SubClassOf: bim:NBR.Elementos
-
-
-Class: bim:NBR.E.Contenção.Solo
-	Annotations: bim:Info "NBR.E.Contenção.Solo"@pt
-	Annotations: bim:Definição "Elementos de Contenção.Solo"@pt
-	Annotations: bim:Definición "Elementos de contención. Suelo"@es
-	Annotations: bim:Definition "Containment Elements.Soil"@en
-	Annotations: bim:Natureza "Normativos"@pt
-	Annotations: bim:Espécie "NBR.Temáticas"@pt
-	Annotations: bim:Tema "NBR.Elementos"@pt
-	Annotations: bim:Disciplina "Interdisciplinar"@pt
-	Annotations: bim:Chave "Key-ABNT-18"
-	Annotations: bim:CódigoABNT "[ 3E.02.04.02.08 ]"
-	SubClassOf: bim:NBR.Elementos
-
-
-Class: bim:NBR.E.Aterro
-	Annotations: bim:Info "NBR.E.Aterro"@pt
-	Annotations: bim:Definição "Elementos de Aterro"@pt
-	Annotations: bim:Definición "Elementos del vertedero"@es
-	Annotations: bim:Definition "Landfill Elements"@en
-	Annotations: bim:Natureza "Normativos"@pt
-	Annotations: bim:Espécie "NBR.Temáticas"@pt
-	Annotations: bim:Tema "NBR.Elementos"@pt
-	Annotations: bim:Disciplina "Interdisciplinar"@pt
-	Annotations: bim:Chave "Key-ABNT-19"
-	Annotations: bim:CódigoABNT "[ 3E.02.06.06 ]"
-	SubClassOf: bim:NBR.Elementos
-
-
-Class: bim:NBR.E.Delimitação
-	Annotations: bim:Info "NBR.E.Delimitação"@pt
-	Annotations: bim:Definição "Elementos de Delimitação"@pt
-	Annotations: bim:Definición "Elementos de frontera"@es
-	Annotations: bim:Definition "Boundary Elements"@en
-	Annotations: bim:Natureza "Normativos"@pt
-	Annotations: bim:Espécie "NBR.Temáticas"@pt
-	Annotations: bim:Tema "NBR.Elementos"@pt
-	Annotations: bim:Disciplina "Interdisciplinar"@pt
-	Annotations: bim:Chave "Key-ABNT-20"
-	Annotations: bim:CódigoABNT "[ 3E.02.08.04.10 ]"
-	SubClassOf: bim:NBR.Elementos
-
-
-Class: bim:NBR.E.Plantio
-	Annotations: bim:Info "NBR.E.Plantio"@pt
-	Annotations: bim:Definição "Elementos de Plantio"@pt
-	Annotations: bim:Definición "Elementos de plantación"@es
-	Annotations: bim:Definition "Planting Elements"@en
-	Annotations: bim:Natureza "Normativos"@pt
-	Annotations: bim:Espécie "NBR.Temáticas"@pt
-	Annotations: bim:Tema "NBR.Elementos"@pt
-	Annotations: bim:Disciplina "Interdisciplinar"@pt
-	Annotations: bim:Chave "Key-ABNT-21"
-	Annotations: bim:CódigoABNT "[ 3E.02.10.06 ]"
-	SubClassOf: bim:NBR.Elementos
-
-
-Class: bim:NBR.E.Canteiro.Obra
-	Annotations: bim:Info "NBR.E.Canteiro.Obra"@pt
-	Annotations: bim:Definição "Elementos de Canteiro.Obra"@pt
-	Annotations: bim:Definición "Elementos de la construcción Site.Work"@es
-	Annotations: bim:Definition "Elements of Construction Site.Work"@en
-	Annotations: bim:Natureza "Normativos"@pt
-	Annotations: bim:Espécie "NBR.Temáticas"@pt
-	Annotations: bim:Tema "NBR.Elementos"@pt
-	Annotations: bim:Disciplina "Interdisciplinar"@pt
-	Annotations: bim:Chave "Key-ABNT-22"
-	Annotations: bim:CódigoABNT "[ 3E.02.12.10 ]"
-	SubClassOf: bim:NBR.Elementos
-
-
-Class: bim:NBR.E.Drenagem
-	Annotations: bim:Info "NBR.E.Drenagem"@pt
-	Annotations: bim:Definição "Elementos de Drenagem"@pt
-	Annotations: bim:Definición "Elementos de drenaje"@es
-	Annotations: bim:Definition "Drainage Elements"@en
-	Annotations: bim:Natureza "Normativos"@pt
-	Annotations: bim:Espécie "NBR.Temáticas"@pt
-	Annotations: bim:Tema "NBR.Elementos"@pt
-	Annotations: bim:Disciplina "Interdisciplinar"@pt
-	Annotations: bim:Chave "Key-ABNT-23"
-	Annotations: bim:CódigoABNT "[ 3E.04.10.02 ]"
-	SubClassOf: bim:NBR.Elementos
-
-
-Class: bim:NBR.E.Pavimentação
-	Annotations: bim:Info "NBR.E.Pavimentação"@pt
-	Annotations: bim:Definição "Elementos de Pavimentação"@pt
-	Annotations: bim:Definición "Elementos de pavimentación"@es
-	Annotations: bim:Definition "Paving Elements"@en
-	Annotations: bim:Natureza "Normativos"@pt
-	Annotations: bim:Espécie "NBR.Temáticas"@pt
-	Annotations: bim:Tema "NBR.Elementos"@pt
-	Annotations: bim:Disciplina "Interdisciplinar"@pt
-	Annotations: bim:Chave "Key-ABNT-24"
-	Annotations: bim:CódigoABNT "[ 3E.06.12.04 ]"
-	SubClassOf: bim:NBR.Elementos
-
-
-Class: bim:NBR.E.Circulação
-	Annotations: bim:Info "NBR.E.Circulação"@pt
-	Annotations: bim:Definição "Elementos de Circulação"@pt
-	Annotations: bim:Definición "Elementos de circulación"@es
-	Annotations: bim:Definition "Circulation Elements"@en
-	Annotations: bim:Natureza "Normativos"@pt
-	Annotations: bim:Espécie "NBR.Temáticas"@pt
-	Annotations: bim:Tema "NBR.Elementos"@pt
-	Annotations: bim:Disciplina "Interdisciplinar"@pt
-	Annotations: bim:Chave "Key-ABNT-25"
-	Annotations: bim:CódigoABNT "[ 3E.08.06 ]"
-	SubClassOf: bim:NBR.Elementos
-
-
-Class: bim:NBR.E.Sinalização
-	Annotations: bim:Info "NBR.E.Sinalização"@pt
-	Annotations: bim:Definição "Elementos de Sinalização"@pt
-	Annotations: bim:Definición "Elementos de señalización"@es
-	Annotations: bim:Definition "Signaling Elements"@en
-	Annotations: bim:Natureza "Normativos"@pt
-	Annotations: bim:Espécie "NBR.Temáticas"@pt
-	Annotations: bim:Tema "NBR.Elementos"@pt
-	Annotations: bim:Disciplina "Interdisciplinar"@pt
-	Annotations: bim:Chave "Key-ABNT-26"
-	Annotations: bim:CódigoABNT "[ 3E.08.08 ]"
-	SubClassOf: bim:NBR.Elementos
-
-
-Class: bim:NBR.E.Fundação
-	Annotations: bim:Info "NBR.E.Fundação"@pt
-	Annotations: bim:Definição "Elementos de Fundação"@pt
-	Annotations: bim:Definición "Elementos fundacionales"@es
-	Annotations: bim:Definition "Foundation Elements"@en
-	Annotations: bim:Natureza "Normativos"@pt
-	Annotations: bim:Espécie "NBR.Temáticas"@pt
-	Annotations: bim:Tema "NBR.Elementos"@pt
-	Annotations: bim:Disciplina "Interdisciplinar"@pt
-	Annotations: bim:Chave "Key-ABNT-27"
-	Annotations: bim:CódigoABNT "[ 3E.10 ]"
-	SubClassOf: bim:NBR.Elementos
-
-
-Class: bim:NBR.E.Estrutura.Forma.Ativa
-	Annotations: bim:Info "NBR.E.Estrutura.Forma.Ativa"@pt
-	Annotations: bim:Definição "Elementos de Estrutura.Forma.Ativa"@pt
-	Annotations: bim:Definición "Estructura.Forma.Elementos activos"@es
-	Annotations: bim:Definition "Structure.Form.Active Elements"@en
-	Annotations: bim:Natureza "Normativos"@pt
-	Annotations: bim:Espécie "NBR.Temáticas"@pt
-	Annotations: bim:Tema "NBR.Elementos"@pt
-	Annotations: bim:Disciplina "Interdisciplinar"@pt
-	Annotations: bim:Chave "Key-ABNT-28"
-	Annotations: bim:CódigoABNT "[ 3E.12 ]"
-	SubClassOf: bim:NBR.Elementos
-
-
-Class: bim:NBR.E.Estrutura.Vetor.Ativo
-	Annotations: bim:Info "NBR.E.Estrutura.Vetor.Ativo"@pt
-	Annotations: bim:Definição "Elementos de Estrutura.Vetor.Ativo"@pt
-	Annotations: bim:Definición "Elementos de estructura.vector.activo"@es
-	Annotations: bim:Definition "Structure Elements.Vector.Active"@en
-	Annotations: bim:Natureza "Normativos"@pt
-	Annotations: bim:Espécie "NBR.Temáticas"@pt
-	Annotations: bim:Tema "NBR.Elementos"@pt
-	Annotations: bim:Disciplina "Interdisciplinar"@pt
-	Annotations: bim:Chave "Key-ABNT-29"
-	Annotations: bim:CódigoABNT "[ 3E.12.04 ]"
-	SubClassOf: bim:NBR.Elementos
-
-
-Class: bim:NBR.E.Estrutura.Seção.Ativa
-	Annotations: bim:Info "NBR.E.Estrutura.Seção.Ativa"@pt
-	Annotations: bim:Definição "Elementos de Estrutura.Seção.Ativa"@pt
-	Annotations: bim:Definición "Estructura: Elementos.Sección.Activo"@es
-	Annotations: bim:Definition "Structure Elements.Section.Active"@en
-	Annotations: bim:Natureza "Normativos"@pt
-	Annotations: bim:Espécie "NBR.Temáticas"@pt
-	Annotations: bim:Tema "NBR.Elementos"@pt
-	Annotations: bim:Disciplina "Interdisciplinar"@pt
-	Annotations: bim:Chave "Key-ABNT-30"
-	Annotations: bim:CódigoABNT "[ 3E.12.06 ]"
-	SubClassOf: bim:NBR.Elementos
-
-
-Class: bim:NBR.E.Estrutura.Superfície.Ativa
-	Annotations: bim:Info "NBR.E.Estrutura.Superfície.Ativa"@pt
-	Annotations: bim:Definição "Elementos de Estrutura.Superfície.Ativa"@pt
-	Annotations: bim:Definición "Estructura: Elementos.Superficie.Activo"@es
-	Annotations: bim:Definition "Structure Elements.Surface.Active"@en
-	Annotations: bim:Natureza "Normativos"@pt
-	Annotations: bim:Espécie "NBR.Temáticas"@pt
-	Annotations: bim:Tema "NBR.Elementos"@pt
-	Annotations: bim:Disciplina "Interdisciplinar"@pt
-	Annotations: bim:Chave "Key-ABNT-31"
-	Annotations: bim:CódigoABNT "[ 3E.12.08 ]"
-	SubClassOf: bim:NBR.Elementos
-
-
-Class: bim:NBR.E.Estrutura.Altura.Ativa
-	Annotations: bim:Info "NBR.E.Estrutura.Altura.Ativa"@pt
-	Annotations: bim:Definição "Elementos de Estrutura.Altura.Ativa"@pt
-	Annotations: bim:Definición "Elementos estructurales. Altura. Activo"@es
-	Annotations: bim:Definition "Structural Elements.Height.Active"@en
-	Annotations: bim:Natureza "Normativos"@pt
-	Annotations: bim:Espécie "NBR.Temáticas"@pt
-	Annotations: bim:Tema "NBR.Elementos"@pt
-	Annotations: bim:Disciplina "Interdisciplinar"@pt
-	Annotations: bim:Chave "Key-ABNT-32"
-	Annotations: bim:CódigoABNT "[ 3E.12.10 ]"
-	SubClassOf: bim:NBR.Elementos
-
-
-Class: bim:NBR.E.Acoplamento
-	Annotations: bim:Info "NBR.E.Acoplamento"@pt
-	Annotations: bim:Definição "Elementos de Acoplamento"@pt
-	Annotations: bim:Definición "Elementos de acoplamiento"@es
-	Annotations: bim:Definition "Coupling Elements"@en
-	Annotations: bim:Natureza "Normativos"@pt
-	Annotations: bim:Espécie "NBR.Temáticas"@pt
-	Annotations: bim:Tema "NBR.Elementos"@pt
-	Annotations: bim:Disciplina "Interdisciplinar"@pt
-	Annotations: bim:Chave "Key-ABNT-33"
-	Annotations: bim:CódigoABNT "[ 3E.12.12 ]"
-	SubClassOf: bim:NBR.Elementos
-
-
-Class: bim:NBR.E.Vedação
-	Annotations: bim:Info "NBR.E.Vedação"@pt
-	Annotations: bim:Definição "Elementos de Vedação"@pt
-	Annotations: bim:Definición "Elementos de sellado"@es
-	Annotations: bim:Definition "Sealing Elements"@en
-	Annotations: bim:Natureza "Normativos"@pt
-	Annotations: bim:Espécie "NBR.Temáticas"@pt
-	Annotations: bim:Tema "NBR.Elementos"@pt
-	Annotations: bim:Disciplina "Interdisciplinar"@pt
-	Annotations: bim:Chave "Key-ABNT-34"
-	Annotations: bim:CódigoABNT "[ 3E.14 ]"
-	SubClassOf: bim:NBR.Elementos
-
-
-Class: bim:NBR.E.Acabamento
-	Annotations: bim:Info "NBR.E.Acabamento"@pt
-	Annotations: bim:Definição "Elementos de Acabamento"@pt
-	Annotations: bim:Definición "Elementos de acabado"@es
-	Annotations: bim:Definition "Finishing Elements"@en
-	Annotations: bim:Natureza "Normativos"@pt
-	Annotations: bim:Espécie "NBR.Temáticas"@pt
-	Annotations: bim:Tema "NBR.Elementos"@pt
-	Annotations: bim:Disciplina "Interdisciplinar"@pt
-	Annotations: bim:Chave "Key-ABNT-35"
-	Annotations: bim:CódigoABNT "[ 3E.16 ]"
-	SubClassOf: bim:NBR.Elementos
-
-
-Class: bim:NBR.E.Impermeabilização
-	Annotations: bim:Info "NBR.E.Impermeabilização"@pt
-	Annotations: bim:Definição "Elementos de Impermeabilização"@pt
-	Annotations: bim:Definición "Elementos impermeabilizantes"@es
-	Annotations: bim:Definition "Waterproofing Elements"@en
-	Annotations: bim:Natureza "Normativos"@pt
-	Annotations: bim:Espécie "NBR.Temáticas"@pt
-	Annotations: bim:Tema "NBR.Elementos"@pt
-	Annotations: bim:Disciplina "Interdisciplinar"@pt
-	Annotations: bim:Chave "Key-ABNT-36"
-	Annotations: bim:CódigoABNT "[ 3E.18 ]"
-	SubClassOf: bim:NBR.Elementos
-
-
-Class: bim:NBR.E.Abertura
-	Annotations: bim:Info "NBR.E.Abertura"@pt
-	Annotations: bim:Definição "Elementos de Abertura"@pt
-	Annotations: bim:Definición "Elementos iniciales"@es
-	Annotations: bim:Definition "Opening Elements"@en
-	Annotations: bim:Natureza "Normativos"@pt
-	Annotations: bim:Espécie "NBR.Temáticas"@pt
-	Annotations: bim:Tema "NBR.Elementos"@pt
-	Annotations: bim:Disciplina "Interdisciplinar"@pt
-	Annotations: bim:Chave "Key-ABNT-37"
-	Annotations: bim:CódigoABNT "[ 3E.20 ]"
-	SubClassOf: bim:NBR.Elementos
-
-
-Class: bim:NBR.E.Acústico
-	Annotations: bim:Info "NBR.E.Acústico"@pt
-	Annotations: bim:Definição "Elementos de Acústico"@pt
-	Annotations: bim:Definición "Elementos acústicos"@es
-	Annotations: bim:Definition "Acoustic Elements"@en
-	Annotations: bim:Natureza "Normativos"@pt
-	Annotations: bim:Espécie "NBR.Temáticas"@pt
-	Annotations: bim:Tema "NBR.Elementos"@pt
-	Annotations: bim:Disciplina "Interdisciplinar"@pt
-	Annotations: bim:Chave "Key-ABNT-38"
-	Annotations: bim:CódigoABNT "[ 3E.22 ]"
-	SubClassOf: bim:NBR.Elementos
-
-
-Class: bim:NBR.E.Elétrica
-	Annotations: bim:Info "NBR.E.Elétrica"@pt
-	Annotations: bim:Definição "Elementos de Elétrica"@pt
-	Annotations: bim:Definición "Elementos eléctricos"@es
-	Annotations: bim:Definition "Electrical Elements"@en
-	Annotations: bim:Natureza "Normativos"@pt
-	Annotations: bim:Espécie "NBR.Temáticas"@pt
-	Annotations: bim:Tema "NBR.Elementos"@pt
-	Annotations: bim:Disciplina "Interdisciplinar"@pt
-	Annotations: bim:Chave "Key-ABNT-39"
-	Annotations: bim:CódigoABNT "[ 3E.24 ]"
-	SubClassOf: bim:NBR.Elementos
-
-
-Class: bim:NBR.E.Circuito.Elétrica
-	Annotations: bim:Info "NBR.E.Circuito.Elétrica"@pt
-	Annotations: bim:Definição "Elementos de Circuito.Elétrica"@pt
-	Annotations: bim:Definición "Elementos de circuito eléctrico"@es
-	Annotations: bim:Definition "Electrical Circuit Elements"@en
-	Annotations: bim:Natureza "Normativos"@pt
-	Annotations: bim:Espécie "NBR.Temáticas"@pt
-	Annotations: bim:Tema "NBR.Elementos"@pt
-	Annotations: bim:Disciplina "Interdisciplinar"@pt
-	Annotations: bim:Chave "Key-ABNT-40"
-	Annotations: bim:CódigoABNT "[ 3E.26.12 ]"
-	SubClassOf: bim:NBR.Elementos
-
-
-Class: bim:NBR.E.Condutor.Elétrica
-	Annotations: bim:Info "NBR.E.Condutor.Elétrica"@pt
-	Annotations: bim:Definição "Elementos de Condutor.Elétrica"@pt
-	Annotations: bim:Definición "Elementos conductores eléctricos"@es
-	Annotations: bim:Definition "Electrical Conductor Elements"@en
-	Annotations: bim:Natureza "Normativos"@pt
-	Annotations: bim:Espécie "NBR.Temáticas"@pt
-	Annotations: bim:Tema "NBR.Elementos"@pt
-	Annotations: bim:Disciplina "Interdisciplinar"@pt
-	Annotations: bim:Chave "Key-ABNT-41"
-	Annotations: bim:CódigoABNT "[ 3E.26.20 ]"
-	SubClassOf: bim:NBR.Elementos
-
-
-Class: bim:NBR.E.Iluminação
-	Annotations: bim:Info "NBR.E.Iluminação"@pt
-	Annotations: bim:Definição "Elementos de Iluminação"@pt
-	Annotations: bim:Definición "Elementos de iluminación"@es
-	Annotations: bim:Definition "Lighting Elements"@en
-	Annotations: bim:Natureza "Normativos"@pt
-	Annotations: bim:Espécie "NBR.Temáticas"@pt
-	Annotations: bim:Tema "NBR.Elementos"@pt
-	Annotations: bim:Disciplina "Interdisciplinar"@pt
-	Annotations: bim:Chave "Key-ABNT-42"
-	Annotations: bim:CódigoABNT "[ 3E.28 ]"
-	SubClassOf: bim:NBR.Elementos
-
-
-Class: bim:NBR.E.Ventilação
-	Annotations: bim:Info "NBR.E.Ventilação"@pt
-	Annotations: bim:Definição "Elementos de Ventilação"@pt
-	Annotations: bim:Definición "Elementos de ventilación"@es
-	Annotations: bim:Definition "Ventilation Elements"@en
-	Annotations: bim:Natureza "Normativos"@pt
-	Annotations: bim:Espécie "NBR.Temáticas"@pt
-	Annotations: bim:Tema "NBR.Elementos"@pt
-	Annotations: bim:Disciplina "Interdisciplinar"@pt
-	Annotations: bim:Chave "Key-ABNT-43"
-	Annotations: bim:CódigoABNT "[ 3E.30 ]"
-	SubClassOf: bim:NBR.Elementos
-
-
-Class: bim:NBR.E.Telecom
-	Annotations: bim:Info "NBR.E.Telecom"@pt
-	Annotations: bim:Definição "Elementos de Telecom"@pt
-	Annotations: bim:Definición "Elementos de telecomunicaciones"@es
-	Annotations: bim:Definition "Telecom Elements"@en
-	Annotations: bim:Natureza "Normativos"@pt
-	Annotations: bim:Espécie "NBR.Temáticas"@pt
-	Annotations: bim:Tema "NBR.Elementos"@pt
-	Annotations: bim:Disciplina "Interdisciplinar"@pt
-	Annotations: bim:Chave "Key-ABNT-44"
-	Annotations: bim:CódigoABNT "[ 3E.32 ]"
-	SubClassOf: bim:NBR.Elementos
-
-
-Class: bim:NBR.E.Abastecimento.Água
-	Annotations: bim:Info "NBR.E.Abastecimento.Água"@pt
-	Annotations: bim:Definição "Elementos de Abastecimento.Água"@pt
-	Annotations: bim:Definición "Suministra elementos. Agua"@es
-	Annotations: bim:Definition "Supply Elements.Water"@en
-	Annotations: bim:Natureza "Normativos"@pt
-	Annotations: bim:Espécie "NBR.Temáticas"@pt
-	Annotations: bim:Tema "NBR.Elementos"@pt
-	Annotations: bim:Disciplina "Interdisciplinar"@pt
-	Annotations: bim:Chave "Key-ABNT-45"
-	Annotations: bim:CódigoABNT "[ 3E.36 ]"
-	SubClassOf: bim:NBR.Elementos
-
-
-Class: bim:NBR.E.Pluvial
-	Annotations: bim:Info "NBR.E.Pluvial"@pt
-	Annotations: bim:Definição "Elementos de Pluvial"@pt
-	Annotations: bim:Definición "Elementos pluviales"@es
-	Annotations: bim:Definition "Pluvial Elements"@en
-	Annotations: bim:Natureza "Normativos"@pt
-	Annotations: bim:Espécie "NBR.Temáticas"@pt
-	Annotations: bim:Tema "NBR.Elementos"@pt
-	Annotations: bim:Disciplina "Interdisciplinar"@pt
-	Annotations: bim:Chave "Key-ABNT-46"
-	Annotations: bim:CódigoABNT "[ 3E.40 ]"
-	SubClassOf: bim:NBR.Elementos
-
-
-Class: bim:NBR.E.Instalação.Sanitária
-	Annotations: bim:Info "NBR.E.Instalação.Sanitária"@pt
-	Annotations: bim:Definição "Elementos de Instalação.Sanitária"@pt
-	Annotations: bim:Definición "Elementos de instalación. Sanitario"@es
-	Annotations: bim:Definition "Installation Elements.Sanitary"@en
-	Annotations: bim:Natureza "Normativos"@pt
-	Annotations: bim:Espécie "NBR.Temáticas"@pt
-	Annotations: bim:Tema "NBR.Elementos"@pt
-	Annotations: bim:Disciplina "Interdisciplinar"@pt
-	Annotations: bim:Chave "Key-ABNT-47"
-	Annotations: bim:CódigoABNT "[ 3E.42 ]"
-	SubClassOf: bim:NBR.Elementos
-
-
-Class: bim:NBR.E.Esgotamento.Sanitário
-	Annotations: bim:Info "NBR.E.Esgotamento.Sanitário"@pt
-	Annotations: bim:Definição "Elementos de Esgotamento.Sanitário"@pt
-	Annotations: bim:Definición "Elementos de aguas residuales. Sanitario"@es
-	Annotations: bim:Definition "Sewage Elements.Sanitary"@en
-	Annotations: bim:Natureza "Normativos"@pt
-	Annotations: bim:Espécie "NBR.Temáticas"@pt
-	Annotations: bim:Tema "NBR.Elementos"@pt
-	Annotations: bim:Disciplina "Interdisciplinar"@pt
-	Annotations: bim:Chave "Key-ABNT-48"
-	Annotations: bim:CódigoABNT "[ 3E.42.16 ]"
-	SubClassOf: bim:NBR.Elementos
-
-
-Class: bim:NBR.E.Avac
-	Annotations: bim:Info "NBR.E.Avac"@pt
-	Annotations: bim:Definição "Elementos de Avac"@pt
-	Annotations: bim:Definición "Elementos de Avac"@es
-	Annotations: bim:Definition "Elements of Avac"@en
-	Annotations: bim:Natureza "Normativos"@pt
-	Annotations: bim:Espécie "NBR.Temáticas"@pt
-	Annotations: bim:Tema "NBR.Elementos"@pt
-	Annotations: bim:Disciplina "Interdisciplinar"@pt
-	Annotations: bim:Chave "Key-ABNT-49"
-	Annotations: bim:CódigoABNT "[ 3E.50 ]"
-	SubClassOf: bim:NBR.Elementos
-
-
-Class: bim:NBR.E.Avac.Torres
-	Annotations: bim:Info "NBR.E.Avac.Torres"@pt
-	Annotations: bim:Definição "Elementos de Avac.Torres"@pt
-	Annotations: bim:Definición "Elementos de Turret Vac"@es
-	Annotations: bim:Definition "Elements of Turret Vac"@en
-	Annotations: bim:Natureza "Normativos"@pt
-	Annotations: bim:Espécie "NBR.Temáticas"@pt
-	Annotations: bim:Tema "NBR.Elementos"@pt
-	Annotations: bim:Disciplina "Interdisciplinar"@pt
-	Annotations: bim:Chave "Key-ABNT-50"
-	Annotations: bim:CódigoABNT "[ 3E.50.12 ]"
-	SubClassOf: bim:NBR.Elementos
-
-
-Class: bim:NBR.E.Avac.Compacta
-	Annotations: bim:Info "NBR.E.Avac.Compacta"@pt
-	Annotations: bim:Definição "Elementos de Avac.Compacta"@pt
-	Annotations: bim:Definición "Elementos compactos de climatización"@es
-	Annotations: bim:Definition "Compact HVAC Elements"@en
-	Annotations: bim:Natureza "Normativos"@pt
-	Annotations: bim:Espécie "NBR.Temáticas"@pt
-	Annotations: bim:Tema "NBR.Elementos"@pt
-	Annotations: bim:Disciplina "Interdisciplinar"@pt
-	Annotations: bim:Chave "Key-ABNT-51"
-	Annotations: bim:CódigoABNT "[ 3E.50.16 ]"
-	SubClassOf: bim:NBR.Elementos
-
-
-Class: bim:NBR.E.Avac.Expansão
-	Annotations: bim:Info "NBR.E.Avac.Expansão"@pt
-	Annotations: bim:Definição "Elementos de Avac.Expansão"@pt
-	Annotations: bim:Definición "Elementos de Vac. Expansion"@es
-	Annotations: bim:Definition "Elements of Vac.Expansion"@en
-	Annotations: bim:Natureza "Normativos"@pt
-	Annotations: bim:Espécie "NBR.Temáticas"@pt
-	Annotations: bim:Tema "NBR.Elementos"@pt
-	Annotations: bim:Disciplina "Interdisciplinar"@pt
-	Annotations: bim:Chave "Key-ABNT-52"
-	Annotations: bim:CódigoABNT "[ 3E.50.18 ]"
-	SubClassOf: bim:NBR.Elementos
-
-
-Class: bim:NBR.E.Avac.Água.Gelada
-	Annotations: bim:Info "NBR.E.Avac.Água.Gelada"@pt
-	Annotations: bim:Definição "Elementos de Avac.Água.Gelada"@pt
-	Annotations: bim:Definición "Elementos del Vacío de Agua Fría"@es
-	Annotations: bim:Definition "Elements of Cold-Water-Vac"@en
-	Annotations: bim:Natureza "Normativos"@pt
-	Annotations: bim:Espécie "NBR.Temáticas"@pt
-	Annotations: bim:Tema "NBR.Elementos"@pt
-	Annotations: bim:Disciplina "Interdisciplinar"@pt
-	Annotations: bim:Chave "Key-ABNT-53"
-	Annotations: bim:CódigoABNT "[ 3E.50.20 ]"
-	SubClassOf: bim:NBR.Elementos
-
-
-Class: bim:NBR.E.Avac.Aquecimento
-	Annotations: bim:Info "NBR.E.Avac.Aquecimento"@pt
-	Annotations: bim:Definição "Elementos de Avac.Aquecimento"@pt
-	Annotations: bim:Definición "Elementos HVAC. Calefacción"@es
-	Annotations: bim:Definition "HVAC Elements.Heating"@en
-	Annotations: bim:Natureza "Normativos"@pt
-	Annotations: bim:Espécie "NBR.Temáticas"@pt
-	Annotations: bim:Tema "NBR.Elementos"@pt
-	Annotations: bim:Disciplina "Interdisciplinar"@pt
-	Annotations: bim:Chave "Key-ABNT-54"
-	Annotations: bim:CódigoABNT "[ 3E.52 ]"
-	SubClassOf: bim:NBR.Elementos
-
-
-Class: bim:NBR.E.Gases
-	Annotations: bim:Info "NBR.E.Gases"@pt
-	Annotations: bim:Definição "Elementos de Gases"@pt
-	Annotations: bim:Definición "Elementos gaseosos"@es
-	Annotations: bim:Definition "Gas Elements"@en
-	Annotations: bim:Natureza "Normativos"@pt
-	Annotations: bim:Espécie "NBR.Temáticas"@pt
-	Annotations: bim:Tema "NBR.Elementos"@pt
-	Annotations: bim:Disciplina "Interdisciplinar"@pt
-	Annotations: bim:Chave "Key-ABNT-55"
-	Annotations: bim:CódigoABNT "[ 3E.54 ]"
-	SubClassOf: bim:NBR.Elementos
-
-
-Class: bim:NBR.E.Gás.Medicinal
-	Annotations: bim:Info "NBR.E.Gás.Medicinal"@pt
-	Annotations: bim:Definição "Elementos de Gás.Medicinal"@pt
-	Annotations: bim:Definición "Elementos de gas. Medicinal"@es
-	Annotations: bim:Definition "Elements of Gas.Medicinal"@en
-	Annotations: bim:Natureza "Normativos"@pt
-	Annotations: bim:Espécie "NBR.Temáticas"@pt
-	Annotations: bim:Tema "NBR.Elementos"@pt
-	Annotations: bim:Disciplina "Interdisciplinar"@pt
-	Annotations: bim:Chave "Key-ABNT-56"
-	Annotations: bim:CódigoABNT "[ 3E.54.04 ]"
-	SubClassOf: bim:NBR.Elementos
-
-
-Class: bim:NBR.E.Gás.Industrial
-	Annotations: bim:Info "NBR.E.Gás.Industrial"@pt
-	Annotations: bim:Definição "Elementos de Gás.Industrial"@pt
-	Annotations: bim:Definición "Elementos Gaseosos. Industriales"@es
-	Annotations: bim:Definition "Gas Elements.Industrial"@en
-	Annotations: bim:Natureza "Normativos"@pt
-	Annotations: bim:Espécie "NBR.Temáticas"@pt
-	Annotations: bim:Tema "NBR.Elementos"@pt
-	Annotations: bim:Disciplina "Interdisciplinar"@pt
-	Annotations: bim:Chave "Key-ABNT-57"
-	Annotations: bim:CódigoABNT "[ 3E.54.06 ]"
-	SubClassOf: bim:NBR.Elementos
-
-
-Class: bim:NBR.E.Gás.Especial
-	Annotations: bim:Info "NBR.E.Gás.Especial"@pt
-	Annotations: bim:Definição "Elementos de Gás.Especial"@pt
-	Annotations: bim:Definición "Elementos Gaseosos. Especial"@es
-	Annotations: bim:Definition "Gas Elements.Special"@en
-	Annotations: bim:Natureza "Normativos"@pt
-	Annotations: bim:Espécie "NBR.Temáticas"@pt
-	Annotations: bim:Tema "NBR.Elementos"@pt
-	Annotations: bim:Disciplina "Interdisciplinar"@pt
-	Annotations: bim:Chave "Key-ABNT-58"
-	Annotations: bim:CódigoABNT "[ 3E.54.08 ]"
-	SubClassOf: bim:NBR.Elementos
-
-
-Class: bim:NBR.E.Equipamento.Mobiliário
-	Annotations: bim:Info "NBR.E.Equipamento.Mobiliário"@pt
-	Annotations: bim:Definição "Elementos de Equipamento.Mobiliário"@pt
-	Annotations: bim:Definición "Elementos de equipo. Mobiliario"@es
-	Annotations: bim:Definition "Equipment Elements.Furniture"@en
-	Annotations: bim:Natureza "Normativos"@pt
-	Annotations: bim:Espécie "NBR.Temáticas"@pt
-	Annotations: bim:Tema "NBR.Elementos"@pt
-	Annotations: bim:Disciplina "Interdisciplinar"@pt
-	Annotations: bim:Chave "Key-ABNT-59"
-	Annotations: bim:CódigoABNT "[ 3E.56 ]"
-	SubClassOf: bim:NBR.Elementos
-
-
-Class: bim:NBR.E.Descarga.Atmosférica
-	Annotations: bim:Info "NBR.E.Descarga.Atmosférica"@pt
-	Annotations: bim:Definição "Elementos de Descarga.Atmosférica"@pt
-	Annotations: bim:Definición "Elementos de descarga atmosférica"@es
-	Annotations: bim:Definition "Atmospheric Discharge Elements"@en
-	Annotations: bim:Natureza "Normativos"@pt
-	Annotations: bim:Espécie "NBR.Temáticas"@pt
-	Annotations: bim:Tema "NBR.Elementos"@pt
-	Annotations: bim:Disciplina "Interdisciplinar"@pt
-	Annotations: bim:Chave "Key-ABNT-60"
-	Annotations: bim:CódigoABNT "[ 3E.60 ]"
-	SubClassOf: bim:NBR.Elementos
-
-
-Class: bim:NBR.E.Combate.Incêndio
-	Annotations: bim:Info "NBR.E.Combate.Incêndio"@pt
-	Annotations: bim:Definição "Elementos de Combate.Incêndio"@pt
-	Annotations: bim:Definición "Elementos de Extinción de Incendios"@es
-	Annotations: bim:Definition "Fire Fighting Elements"@en
-	Annotations: bim:Natureza "Normativos"@pt
-	Annotations: bim:Espécie "NBR.Temáticas"@pt
-	Annotations: bim:Tema "NBR.Elementos"@pt
-	Annotations: bim:Disciplina "Interdisciplinar"@pt
-	Annotations: bim:Chave "Key-ABNT-61"
-	Annotations: bim:CódigoABNT "[ 3E.62 ]"
-	SubClassOf: bim:NBR.Elementos
-
-
-Class: bim:NBR.E.Segurança
-	Annotations: bim:Info "NBR.E.Segurança"@pt
-	Annotations: bim:Definição "Elementos de Segurança"@pt
-	Annotations: bim:Definición "Elementos de seguridad"@es
-	Annotations: bim:Definition "Security Elements"@en
-	Annotations: bim:Natureza "Normativos"@pt
-	Annotations: bim:Espécie "NBR.Temáticas"@pt
-	Annotations: bim:Tema "NBR.Elementos"@pt
-	Annotations: bim:Disciplina "Interdisciplinar"@pt
-	Annotations: bim:Chave "Key-ABNT-62"
-	Annotations: bim:CódigoABNT "[ 3E.64 ]"
-	SubClassOf: bim:NBR.Elementos
 
 Class: bim:API
 	SubClassOf: bim:BIM
@@ -1090,53 +640,53 @@ Class: bim:API.Método
 
 Class: bim:Função.Auxiliar
 	Annotations: bim:Info "Função Auxiliar"@pt
-	Annotations: bim:Definição "Define uma Função Auxiliar (helper) numa aplicação"@pt
-	Annotations: bim:Definición "Defina un rol de ayudante en una aplicación"@es
-	Annotations: bim:Definition "Define a Helper Role in an application"@en
+	Annotations: bim:Definição "Classe que define uma Função Auxiliar (helper) numa aplicação."@pt
+	Annotations: bim:Definición "Clase que define una Función Auxiliar en una aplicación."@es
+	Annotations: bim:Definition "Class that defines a Helper Function in an application."@en
 	Annotations: bim:Natureza "API Plataforma"@pt
 	Annotations: bim:Espécie "API Macros"@pt
 	Annotations: bim:Tema "API Método"@pt
 	Annotations: bim:Disciplina "Interdisciplinar"@pt
-	Annotations: bim:Chave "Key-ABNT-63"
+	Annotations: bim:Chave "Key-GER-32"
 	SubClassOf: bim:API.Método
 
 
 Class: bim:Função.Global
 	Annotations: bim:Info "Função Global"@pt
-	Annotations: bim:Definição "Define uma Função Global numa aplicação"@pt
-	Annotations: bim:Definición "Defina un rol global en una aplicación"@es
-	Annotations: bim:Definition "Define a Global Role in an application"@en
+	Annotations: bim:Definição "Classe que define uma Função Global numa aplicação."@pt
+	Annotations: bim:Definición "Clase que define una Función Global en una aplicación."@es
+	Annotations: bim:Definition "Class that defines a Global Function in an application."@en
 	Annotations: bim:Natureza "API Plataforma"@pt
 	Annotations: bim:Espécie "API Macros"@pt
 	Annotations: bim:Tema "API Método"@pt
 	Annotations: bim:Disciplina "Interdisciplinar"@pt
-	Annotations: bim:Chave "Key-ABNT-64"
+	Annotations: bim:Chave "Key-GER-33"
 	SubClassOf: bim:API.Método
 
 
 Class: bim:Função.Local
 	Annotations: bim:Info "Função Local"@pt
-	Annotations: bim:Definição "Define uma Função Local numa aplicação"@pt
-	Annotations: bim:Definición "Defina un rol local en una aplicación"@es
-	Annotations: bim:Definition "Define a Local Role in an application"@en
+	Annotations: bim:Definição "Classe que define uma Função Local numa aplicação."@pt
+	Annotations: bim:Definición "Clase que define una Función Local en una aplicación."@es
+	Annotations: bim:Definition "Class that defines a Local Function in an application."@en
 	Annotations: bim:Natureza "API Plataforma"@pt
 	Annotations: bim:Espécie "API Macros"@pt
 	Annotations: bim:Tema "API Método"@pt
 	Annotations: bim:Disciplina "Interdisciplinar"@pt
-	Annotations: bim:Chave "Key-ABNT-65"
+	Annotations: bim:Chave "Key-GER-34"
 	SubClassOf: bim:API.Método
 
 
 Class: bim:Função.Filtro
 	Annotations: bim:Info "Função Filtro"@pt
-	Annotations: bim:Definição "Define uma Função para filtrar objetos numa aplicação"@pt
-	Annotations: bim:Definición "Defina una función para filtrar objetos en una aplicación"@es
-	Annotations: bim:Definition "Define a Function to filter objects in an application"@en
+	Annotations: bim:Definição "Classe que define uma Função que filtra objetos numa aplicação."@pt
+	Annotations: bim:Definición "Clase que define una función que filtra objetos en una aplicación."@es
+	Annotations: bim:Definition "Class that defines a Function that filters objects in an application."@en
 	Annotations: bim:Natureza "API Plataforma"@pt
 	Annotations: bim:Espécie "API Macros"@pt
 	Annotations: bim:Tema "API Método"@pt
 	Annotations: bim:Disciplina "Interdisciplinar"@pt
-	Annotations: bim:Chave "Key-ABNT-66"
+	Annotations: bim:Chave "Key-GER-35"
 	SubClassOf: bim:API.Método
 
 
@@ -1152,15 +702,683 @@ Class: bim:API.Método.Visual
 
 Class: bim:Bloco.de.Código
 	Annotations: bim:Info "Bloco de Código"@pt
-	Annotations: bim:Definição "Define um Código escrito em sistemas de programação visual"@pt
-	Annotations: bim:Definición "Define un código escrito en sistemas de programación visual"@es
-	Annotations: bim:Definition "Defines a Code written in visual programming systems"@en
+	Annotations: bim:Definição "Classe que define um Código escrito em sistemas de programação visual."@pt
+	Annotations: bim:Definición "Clase que define código escrito en sistemas de programación visual."@es
+	Annotations: bim:Definition "Class that defines code written in visual programming systems."@en
 	Annotations: bim:Natureza "API Plataforma"@pt
 	Annotations: bim:Espécie "API Macros Visuais"@pt
 	Annotations: bim:Tema "API Método Visual"@pt
 	Annotations: bim:Disciplina "Interdisciplinar"@pt
-	Annotations: bim:Chave "Key-ABNT-67"
+	Annotations: bim:Chave "Key-GER-36"
 	SubClassOf: bim:API.Método.Visual
+
+
+Class: bim:NBR.Temáticas
+	Annotations: bim:Info "NBR.Temáticas"@pt
+	SubClassOf: bim:Normativos
+
+
+Class: bim:NBR.Elementos
+	Annotations: bim:Info "NBR.Elementos"@pt
+	SubClassOf: bim:NBR.Temáticas
+
+
+Class: bim:NBR.E.Terrapleno
+	Annotations: bim:Info "NBR.E.Terrapleno"@pt
+	Annotations: bim:Definição "Elementos de Terrapleno"@pt
+	Annotations: bim:Definición "Elementos del terraplén"@es
+	Annotations: bim:Definition "Embankment Elements"@en
+	Annotations: bim:Natureza "Normativos"@pt
+	Annotations: bim:Espécie "NBR.Temáticas"@pt
+	Annotations: bim:Tema "NBR.Elementos"@pt
+	Annotations: bim:Disciplina "Interdisciplinar"@pt
+	Annotations: bim:Chave "Key-ABNT-1"
+	Annotations: bim:CódigoABNT "[ 3E.02 ]"
+	SubClassOf: bim:NBR.Elementos
+
+
+Class: bim:NBR.E.Muro.Contenção
+	Annotations: bim:Info "NBR.E.Muro.Contenção"@pt
+	Annotations: bim:Definição "Elementos de Muro.Contenção"@pt
+	Annotations: bim:Definición "Elementos de muro. Retención"@es
+	Annotations: bim:Definition "Wall Elements.Retaining"@en
+	Annotations: bim:Natureza "Normativos"@pt
+	Annotations: bim:Espécie "NBR.Temáticas"@pt
+	Annotations: bim:Tema "NBR.Elementos"@pt
+	Annotations: bim:Disciplina "Interdisciplinar"@pt
+	Annotations: bim:Chave "Key-ABNT-2"
+	Annotations: bim:CódigoABNT "[ 3E.02.04 ]"
+	SubClassOf: bim:NBR.Elementos
+
+
+Class: bim:NBR.E.Contenção.Solo
+	Annotations: bim:Info "NBR.E.Contenção.Solo"@pt
+	Annotations: bim:Definição "Elementos de Contenção.Solo"@pt
+	Annotations: bim:Definición "Elementos de contención. Suelo"@es
+	Annotations: bim:Definition "Containment Elements.Soil"@en
+	Annotations: bim:Natureza "Normativos"@pt
+	Annotations: bim:Espécie "NBR.Temáticas"@pt
+	Annotations: bim:Tema "NBR.Elementos"@pt
+	Annotations: bim:Disciplina "Interdisciplinar"@pt
+	Annotations: bim:Chave "Key-ABNT-3"
+	Annotations: bim:CódigoABNT "[ 3E.02.04.02.08 ]"
+	SubClassOf: bim:NBR.Elementos
+
+
+Class: bim:NBR.E.Aterro
+	Annotations: bim:Info "NBR.E.Aterro"@pt
+	Annotations: bim:Definição "Elementos de Aterro"@pt
+	Annotations: bim:Definición "Elementos del vertedero"@es
+	Annotations: bim:Definition "Landfill Elements"@en
+	Annotations: bim:Natureza "Normativos"@pt
+	Annotations: bim:Espécie "NBR.Temáticas"@pt
+	Annotations: bim:Tema "NBR.Elementos"@pt
+	Annotations: bim:Disciplina "Interdisciplinar"@pt
+	Annotations: bim:Chave "Key-ABNT-4"
+	Annotations: bim:CódigoABNT "[ 3E.02.06.06 ]"
+	SubClassOf: bim:NBR.Elementos
+
+
+Class: bim:NBR.E.Delimitação
+	Annotations: bim:Info "NBR.E.Delimitação"@pt
+	Annotations: bim:Definição "Elementos de Delimitação"@pt
+	Annotations: bim:Definición "Elementos de frontera"@es
+	Annotations: bim:Definition "Boundary Elements"@en
+	Annotations: bim:Natureza "Normativos"@pt
+	Annotations: bim:Espécie "NBR.Temáticas"@pt
+	Annotations: bim:Tema "NBR.Elementos"@pt
+	Annotations: bim:Disciplina "Interdisciplinar"@pt
+	Annotations: bim:Chave "Key-ABNT-5"
+	Annotations: bim:CódigoABNT "[ 3E.02.08.04.10 ]"
+	SubClassOf: bim:NBR.Elementos
+
+
+Class: bim:NBR.E.Plantio
+	Annotations: bim:Info "NBR.E.Plantio"@pt
+	Annotations: bim:Definição "Elementos de Plantio"@pt
+	Annotations: bim:Definición "Elementos de plantación"@es
+	Annotations: bim:Definition "Planting Elements"@en
+	Annotations: bim:Natureza "Normativos"@pt
+	Annotations: bim:Espécie "NBR.Temáticas"@pt
+	Annotations: bim:Tema "NBR.Elementos"@pt
+	Annotations: bim:Disciplina "Interdisciplinar"@pt
+	Annotations: bim:Chave "Key-ABNT-6"
+	Annotations: bim:CódigoABNT "[ 3E.02.10.06 ]"
+	SubClassOf: bim:NBR.Elementos
+
+
+Class: bim:NBR.E.Canteiro.Obra
+	Annotations: bim:Info "NBR.E.Canteiro.Obra"@pt
+	Annotations: bim:Definição "Elementos de Canteiro.Obra"@pt
+	Annotations: bim:Definición "Elementos de la construcción Site.Work"@es
+	Annotations: bim:Definition "Elements of Construction Site.Work"@en
+	Annotations: bim:Natureza "Normativos"@pt
+	Annotations: bim:Espécie "NBR.Temáticas"@pt
+	Annotations: bim:Tema "NBR.Elementos"@pt
+	Annotations: bim:Disciplina "Interdisciplinar"@pt
+	Annotations: bim:Chave "Key-ABNT-7"
+	Annotations: bim:CódigoABNT "[ 3E.02.12.10 ]"
+	SubClassOf: bim:NBR.Elementos
+
+
+Class: bim:NBR.E.Drenagem
+	Annotations: bim:Info "NBR.E.Drenagem"@pt
+	Annotations: bim:Definição "Elementos de Drenagem"@pt
+	Annotations: bim:Definición "Elementos de drenaje"@es
+	Annotations: bim:Definition "Drainage Elements"@en
+	Annotations: bim:Natureza "Normativos"@pt
+	Annotations: bim:Espécie "NBR.Temáticas"@pt
+	Annotations: bim:Tema "NBR.Elementos"@pt
+	Annotations: bim:Disciplina "Interdisciplinar"@pt
+	Annotations: bim:Chave "Key-ABNT-8"
+	Annotations: bim:CódigoABNT "[ 3E.04.10.02 ]"
+	SubClassOf: bim:NBR.Elementos
+
+
+Class: bim:NBR.E.Pavimentação
+	Annotations: bim:Info "NBR.E.Pavimentação"@pt
+	Annotations: bim:Definição "Elementos de Pavimentação"@pt
+	Annotations: bim:Definición "Elementos de pavimentación"@es
+	Annotations: bim:Definition "Paving Elements"@en
+	Annotations: bim:Natureza "Normativos"@pt
+	Annotations: bim:Espécie "NBR.Temáticas"@pt
+	Annotations: bim:Tema "NBR.Elementos"@pt
+	Annotations: bim:Disciplina "Interdisciplinar"@pt
+	Annotations: bim:Chave "Key-ABNT-9"
+	Annotations: bim:CódigoABNT "[ 3E.06.12.04 ]"
+	SubClassOf: bim:NBR.Elementos
+
+
+Class: bim:NBR.E.Circulação
+	Annotations: bim:Info "NBR.E.Circulação"@pt
+	Annotations: bim:Definição "Elementos de Circulação"@pt
+	Annotations: bim:Definición "Elementos de circulación"@es
+	Annotations: bim:Definition "Circulation Elements"@en
+	Annotations: bim:Natureza "Normativos"@pt
+	Annotations: bim:Espécie "NBR.Temáticas"@pt
+	Annotations: bim:Tema "NBR.Elementos"@pt
+	Annotations: bim:Disciplina "Interdisciplinar"@pt
+	Annotations: bim:Chave "Key-ABNT-10"
+	Annotations: bim:CódigoABNT "[ 3E.08.06 ]"
+	SubClassOf: bim:NBR.Elementos
+
+
+Class: bim:NBR.E.Sinalização
+	Annotations: bim:Info "NBR.E.Sinalização"@pt
+	Annotations: bim:Definição "Elementos de Sinalização"@pt
+	Annotations: bim:Definición "Elementos de señalización"@es
+	Annotations: bim:Definition "Signaling Elements"@en
+	Annotations: bim:Natureza "Normativos"@pt
+	Annotations: bim:Espécie "NBR.Temáticas"@pt
+	Annotations: bim:Tema "NBR.Elementos"@pt
+	Annotations: bim:Disciplina "Interdisciplinar"@pt
+	Annotations: bim:Chave "Key-ABNT-11"
+	Annotations: bim:CódigoABNT "[ 3E.08.08 ]"
+	SubClassOf: bim:NBR.Elementos
+
+
+Class: bim:NBR.E.Fundação
+	Annotations: bim:Info "NBR.E.Fundação"@pt
+	Annotations: bim:Definição "Elementos de Fundação"@pt
+	Annotations: bim:Definición "Elementos fundacionales"@es
+	Annotations: bim:Definition "Foundation Elements"@en
+	Annotations: bim:Natureza "Normativos"@pt
+	Annotations: bim:Espécie "NBR.Temáticas"@pt
+	Annotations: bim:Tema "NBR.Elementos"@pt
+	Annotations: bim:Disciplina "Interdisciplinar"@pt
+	Annotations: bim:Chave "Key-ABNT-12"
+	Annotations: bim:CódigoABNT "[ 3E.10 ]"
+	SubClassOf: bim:NBR.Elementos
+
+
+Class: bim:NBR.E.Estrutura.Forma.Ativa
+	Annotations: bim:Info "NBR.E.Estrutura.Forma.Ativa"@pt
+	Annotations: bim:Definição "Elementos de Estrutura.Forma.Ativa"@pt
+	Annotations: bim:Definición "Estructura.Forma.Elementos activos"@es
+	Annotations: bim:Definition "Structure.Form.Active Elements"@en
+	Annotations: bim:Natureza "Normativos"@pt
+	Annotations: bim:Espécie "NBR.Temáticas"@pt
+	Annotations: bim:Tema "NBR.Elementos"@pt
+	Annotations: bim:Disciplina "Interdisciplinar"@pt
+	Annotations: bim:Chave "Key-ABNT-13"
+	Annotations: bim:CódigoABNT "[ 3E.12 ]"
+	SubClassOf: bim:NBR.Elementos
+
+
+Class: bim:NBR.E.Estrutura.Vetor.Ativo
+	Annotations: bim:Info "NBR.E.Estrutura.Vetor.Ativo"@pt
+	Annotations: bim:Definição "Elementos de Estrutura.Vetor.Ativo"@pt
+	Annotations: bim:Definición "Elementos de estructura.vector.activo"@es
+	Annotations: bim:Definition "Structure Elements.Vector.Active"@en
+	Annotations: bim:Natureza "Normativos"@pt
+	Annotations: bim:Espécie "NBR.Temáticas"@pt
+	Annotations: bim:Tema "NBR.Elementos"@pt
+	Annotations: bim:Disciplina "Interdisciplinar"@pt
+	Annotations: bim:Chave "Key-ABNT-14"
+	Annotations: bim:CódigoABNT "[ 3E.12.04 ]"
+	SubClassOf: bim:NBR.Elementos
+
+
+Class: bim:NBR.E.Estrutura.Seção.Ativa
+	Annotations: bim:Info "NBR.E.Estrutura.Seção.Ativa"@pt
+	Annotations: bim:Definição "Elementos de Estrutura.Seção.Ativa"@pt
+	Annotations: bim:Definición "Estructura: Elementos.Sección.Activo"@es
+	Annotations: bim:Definition "Structure Elements.Section.Active"@en
+	Annotations: bim:Natureza "Normativos"@pt
+	Annotations: bim:Espécie "NBR.Temáticas"@pt
+	Annotations: bim:Tema "NBR.Elementos"@pt
+	Annotations: bim:Disciplina "Interdisciplinar"@pt
+	Annotations: bim:Chave "Key-ABNT-15"
+	Annotations: bim:CódigoABNT "[ 3E.12.06 ]"
+	SubClassOf: bim:NBR.Elementos
+
+
+Class: bim:NBR.E.Estrutura.Superfície.Ativa
+	Annotations: bim:Info "NBR.E.Estrutura.Superfície.Ativa"@pt
+	Annotations: bim:Definição "Elementos de Estrutura.Superfície.Ativa"@pt
+	Annotations: bim:Definición "Estructura: Elementos.Superficie.Activo"@es
+	Annotations: bim:Definition "Structure Elements.Surface.Active"@en
+	Annotations: bim:Natureza "Normativos"@pt
+	Annotations: bim:Espécie "NBR.Temáticas"@pt
+	Annotations: bim:Tema "NBR.Elementos"@pt
+	Annotations: bim:Disciplina "Interdisciplinar"@pt
+	Annotations: bim:Chave "Key-ABNT-16"
+	Annotations: bim:CódigoABNT "[ 3E.12.08 ]"
+	SubClassOf: bim:NBR.Elementos
+
+
+Class: bim:NBR.E.Estrutura.Altura.Ativa
+	Annotations: bim:Info "NBR.E.Estrutura.Altura.Ativa"@pt
+	Annotations: bim:Definição "Elementos de Estrutura.Altura.Ativa"@pt
+	Annotations: bim:Definición "Elementos estructurales. Altura. Activo"@es
+	Annotations: bim:Definition "Structural Elements.Height.Active"@en
+	Annotations: bim:Natureza "Normativos"@pt
+	Annotations: bim:Espécie "NBR.Temáticas"@pt
+	Annotations: bim:Tema "NBR.Elementos"@pt
+	Annotations: bim:Disciplina "Interdisciplinar"@pt
+	Annotations: bim:Chave "Key-ABNT-17"
+	Annotations: bim:CódigoABNT "[ 3E.12.10 ]"
+	SubClassOf: bim:NBR.Elementos
+
+
+Class: bim:NBR.E.Acoplamento
+	Annotations: bim:Info "NBR.E.Acoplamento"@pt
+	Annotations: bim:Definição "Elementos de Acoplamento"@pt
+	Annotations: bim:Definición "Elementos de acoplamiento"@es
+	Annotations: bim:Definition "Coupling Elements"@en
+	Annotations: bim:Natureza "Normativos"@pt
+	Annotations: bim:Espécie "NBR.Temáticas"@pt
+	Annotations: bim:Tema "NBR.Elementos"@pt
+	Annotations: bim:Disciplina "Interdisciplinar"@pt
+	Annotations: bim:Chave "Key-ABNT-18"
+	Annotations: bim:CódigoABNT "[ 3E.12.12 ]"
+	SubClassOf: bim:NBR.Elementos
+
+
+Class: bim:NBR.E.Vedação
+	Annotations: bim:Info "NBR.E.Vedação"@pt
+	Annotations: bim:Definição "Elementos de Vedação"@pt
+	Annotations: bim:Definición "Elementos de sellado"@es
+	Annotations: bim:Definition "Sealing Elements"@en
+	Annotations: bim:Natureza "Normativos"@pt
+	Annotations: bim:Espécie "NBR.Temáticas"@pt
+	Annotations: bim:Tema "NBR.Elementos"@pt
+	Annotations: bim:Disciplina "Interdisciplinar"@pt
+	Annotations: bim:Chave "Key-ABNT-19"
+	Annotations: bim:CódigoABNT "[ 3E.14 ]"
+	SubClassOf: bim:NBR.Elementos
+
+
+Class: bim:NBR.E.Acabamento
+	Annotations: bim:Info "NBR.E.Acabamento"@pt
+	Annotations: bim:Definição "Elementos de Acabamento"@pt
+	Annotations: bim:Definición "Elementos de acabado"@es
+	Annotations: bim:Definition "Finishing Elements"@en
+	Annotations: bim:Natureza "Normativos"@pt
+	Annotations: bim:Espécie "NBR.Temáticas"@pt
+	Annotations: bim:Tema "NBR.Elementos"@pt
+	Annotations: bim:Disciplina "Interdisciplinar"@pt
+	Annotations: bim:Chave "Key-ABNT-20"
+	Annotations: bim:CódigoABNT "[ 3E.16 ]"
+	SubClassOf: bim:NBR.Elementos
+
+
+Class: bim:NBR.E.Impermeabilização
+	Annotations: bim:Info "NBR.E.Impermeabilização"@pt
+	Annotations: bim:Definição "Elementos de Impermeabilização"@pt
+	Annotations: bim:Definición "Elementos impermeabilizantes"@es
+	Annotations: bim:Definition "Waterproofing Elements"@en
+	Annotations: bim:Natureza "Normativos"@pt
+	Annotations: bim:Espécie "NBR.Temáticas"@pt
+	Annotations: bim:Tema "NBR.Elementos"@pt
+	Annotations: bim:Disciplina "Interdisciplinar"@pt
+	Annotations: bim:Chave "Key-ABNT-21"
+	Annotations: bim:CódigoABNT "[ 3E.18 ]"
+	SubClassOf: bim:NBR.Elementos
+
+
+Class: bim:NBR.E.Abertura
+	Annotations: bim:Info "NBR.E.Abertura"@pt
+	Annotations: bim:Definição "Elementos de Abertura"@pt
+	Annotations: bim:Definición "Elementos iniciales"@es
+	Annotations: bim:Definition "Opening Elements"@en
+	Annotations: bim:Natureza "Normativos"@pt
+	Annotations: bim:Espécie "NBR.Temáticas"@pt
+	Annotations: bim:Tema "NBR.Elementos"@pt
+	Annotations: bim:Disciplina "Interdisciplinar"@pt
+	Annotations: bim:Chave "Key-ABNT-22"
+	Annotations: bim:CódigoABNT "[ 3E.20 ]"
+	SubClassOf: bim:NBR.Elementos
+
+
+Class: bim:NBR.E.Acústico
+	Annotations: bim:Info "NBR.E.Acústico"@pt
+	Annotations: bim:Definição "Elementos de Acústico"@pt
+	Annotations: bim:Definición "Elementos acústicos"@es
+	Annotations: bim:Definition "Acoustic Elements"@en
+	Annotations: bim:Natureza "Normativos"@pt
+	Annotations: bim:Espécie "NBR.Temáticas"@pt
+	Annotations: bim:Tema "NBR.Elementos"@pt
+	Annotations: bim:Disciplina "Interdisciplinar"@pt
+	Annotations: bim:Chave "Key-ABNT-23"
+	Annotations: bim:CódigoABNT "[ 3E.22 ]"
+	SubClassOf: bim:NBR.Elementos
+
+
+Class: bim:NBR.E.Elétrica
+	Annotations: bim:Info "NBR.E.Elétrica"@pt
+	Annotations: bim:Definição "Elementos de Elétrica"@pt
+	Annotations: bim:Definición "Elementos eléctricos"@es
+	Annotations: bim:Definition "Electrical Elements"@en
+	Annotations: bim:Natureza "Normativos"@pt
+	Annotations: bim:Espécie "NBR.Temáticas"@pt
+	Annotations: bim:Tema "NBR.Elementos"@pt
+	Annotations: bim:Disciplina "Interdisciplinar"@pt
+	Annotations: bim:Chave "Key-ABNT-24"
+	Annotations: bim:CódigoABNT "[ 3E.24 ]"
+	SubClassOf: bim:NBR.Elementos
+
+
+Class: bim:NBR.E.Circuito.Elétrica
+	Annotations: bim:Info "NBR.E.Circuito.Elétrica"@pt
+	Annotations: bim:Definição "Elementos de Circuito.Elétrica"@pt
+	Annotations: bim:Definición "Elementos de circuito eléctrico"@es
+	Annotations: bim:Definition "Electrical Circuit Elements"@en
+	Annotations: bim:Natureza "Normativos"@pt
+	Annotations: bim:Espécie "NBR.Temáticas"@pt
+	Annotations: bim:Tema "NBR.Elementos"@pt
+	Annotations: bim:Disciplina "Interdisciplinar"@pt
+	Annotations: bim:Chave "Key-ABNT-25"
+	Annotations: bim:CódigoABNT "[ 3E.26.12 ]"
+	SubClassOf: bim:NBR.Elementos
+
+
+Class: bim:NBR.E.Condutor.Elétrica
+	Annotations: bim:Info "NBR.E.Condutor.Elétrica"@pt
+	Annotations: bim:Definição "Elementos de Condutor.Elétrica"@pt
+	Annotations: bim:Definición "Elementos conductores eléctricos"@es
+	Annotations: bim:Definition "Electrical Conductor Elements"@en
+	Annotations: bim:Natureza "Normativos"@pt
+	Annotations: bim:Espécie "NBR.Temáticas"@pt
+	Annotations: bim:Tema "NBR.Elementos"@pt
+	Annotations: bim:Disciplina "Interdisciplinar"@pt
+	Annotations: bim:Chave "Key-ABNT-26"
+	Annotations: bim:CódigoABNT "[ 3E.26.20 ]"
+	SubClassOf: bim:NBR.Elementos
+
+
+Class: bim:NBR.E.Iluminação
+	Annotations: bim:Info "NBR.E.Iluminação"@pt
+	Annotations: bim:Definição "Elementos de Iluminação"@pt
+	Annotations: bim:Definición "Elementos de iluminación"@es
+	Annotations: bim:Definition "Lighting Elements"@en
+	Annotations: bim:Natureza "Normativos"@pt
+	Annotations: bim:Espécie "NBR.Temáticas"@pt
+	Annotations: bim:Tema "NBR.Elementos"@pt
+	Annotations: bim:Disciplina "Interdisciplinar"@pt
+	Annotations: bim:Chave "Key-ABNT-27"
+	Annotations: bim:CódigoABNT "[ 3E.28 ]"
+	SubClassOf: bim:NBR.Elementos
+
+
+Class: bim:NBR.E.Ventilação
+	Annotations: bim:Info "NBR.E.Ventilação"@pt
+	Annotations: bim:Definição "Elementos de Ventilação"@pt
+	Annotations: bim:Definición "Elementos de ventilación"@es
+	Annotations: bim:Definition "Ventilation Elements"@en
+	Annotations: bim:Natureza "Normativos"@pt
+	Annotations: bim:Espécie "NBR.Temáticas"@pt
+	Annotations: bim:Tema "NBR.Elementos"@pt
+	Annotations: bim:Disciplina "Interdisciplinar"@pt
+	Annotations: bim:Chave "Key-ABNT-28"
+	Annotations: bim:CódigoABNT "[ 3E.30 ]"
+	SubClassOf: bim:NBR.Elementos
+
+
+Class: bim:NBR.E.Telecom
+	Annotations: bim:Info "NBR.E.Telecom"@pt
+	Annotations: bim:Definição "Elementos de Telecom"@pt
+	Annotations: bim:Definición "Elementos de telecomunicaciones"@es
+	Annotations: bim:Definition "Telecom Elements"@en
+	Annotations: bim:Natureza "Normativos"@pt
+	Annotations: bim:Espécie "NBR.Temáticas"@pt
+	Annotations: bim:Tema "NBR.Elementos"@pt
+	Annotations: bim:Disciplina "Interdisciplinar"@pt
+	Annotations: bim:Chave "Key-ABNT-29"
+	Annotations: bim:CódigoABNT "[ 3E.32 ]"
+	SubClassOf: bim:NBR.Elementos
+
+
+Class: bim:NBR.E.Abastecimento.Água
+	Annotations: bim:Info "NBR.E.Abastecimento.Água"@pt
+	Annotations: bim:Definição "Elementos de Abastecimento.Água"@pt
+	Annotations: bim:Definición "Suministra elementos. Agua"@es
+	Annotations: bim:Definition "Supply Elements.Water"@en
+	Annotations: bim:Natureza "Normativos"@pt
+	Annotations: bim:Espécie "NBR.Temáticas"@pt
+	Annotations: bim:Tema "NBR.Elementos"@pt
+	Annotations: bim:Disciplina "Interdisciplinar"@pt
+	Annotations: bim:Chave "Key-ABNT-30"
+	Annotations: bim:CódigoABNT "[ 3E.36 ]"
+	SubClassOf: bim:NBR.Elementos
+
+
+Class: bim:NBR.E.Pluvial
+	Annotations: bim:Info "NBR.E.Pluvial"@pt
+	Annotations: bim:Definição "Elementos de Pluvial"@pt
+	Annotations: bim:Definición "Elementos pluviales"@es
+	Annotations: bim:Definition "Pluvial Elements"@en
+	Annotations: bim:Natureza "Normativos"@pt
+	Annotations: bim:Espécie "NBR.Temáticas"@pt
+	Annotations: bim:Tema "NBR.Elementos"@pt
+	Annotations: bim:Disciplina "Interdisciplinar"@pt
+	Annotations: bim:Chave "Key-ABNT-31"
+	Annotations: bim:CódigoABNT "[ 3E.40 ]"
+	SubClassOf: bim:NBR.Elementos
+
+
+Class: bim:NBR.E.Instalação.Sanitária
+	Annotations: bim:Info "NBR.E.Instalação.Sanitária"@pt
+	Annotations: bim:Definição "Elementos de Instalação.Sanitária"@pt
+	Annotations: bim:Definición "Elementos de instalación. Sanitario"@es
+	Annotations: bim:Definition "Installation Elements.Sanitary"@en
+	Annotations: bim:Natureza "Normativos"@pt
+	Annotations: bim:Espécie "NBR.Temáticas"@pt
+	Annotations: bim:Tema "NBR.Elementos"@pt
+	Annotations: bim:Disciplina "Interdisciplinar"@pt
+	Annotations: bim:Chave "Key-ABNT-32"
+	Annotations: bim:CódigoABNT "[ 3E.42 ]"
+	SubClassOf: bim:NBR.Elementos
+
+
+Class: bim:NBR.E.Esgotamento.Sanitário
+	Annotations: bim:Info "NBR.E.Esgotamento.Sanitário"@pt
+	Annotations: bim:Definição "Elementos de Esgotamento.Sanitário"@pt
+	Annotations: bim:Definición "Elementos de aguas residuales. Sanitario"@es
+	Annotations: bim:Definition "Sewage Elements.Sanitary"@en
+	Annotations: bim:Natureza "Normativos"@pt
+	Annotations: bim:Espécie "NBR.Temáticas"@pt
+	Annotations: bim:Tema "NBR.Elementos"@pt
+	Annotations: bim:Disciplina "Interdisciplinar"@pt
+	Annotations: bim:Chave "Key-ABNT-33"
+	Annotations: bim:CódigoABNT "[ 3E.42.16 ]"
+	SubClassOf: bim:NBR.Elementos
+
+
+Class: bim:NBR.E.Avac
+	Annotations: bim:Info "NBR.E.Avac"@pt
+	Annotations: bim:Definição "Elementos de Avac"@pt
+	Annotations: bim:Definición "Elementos de Avac"@es
+	Annotations: bim:Definition "Elements of Avac"@en
+	Annotations: bim:Natureza "Normativos"@pt
+	Annotations: bim:Espécie "NBR.Temáticas"@pt
+	Annotations: bim:Tema "NBR.Elementos"@pt
+	Annotations: bim:Disciplina "Interdisciplinar"@pt
+	Annotations: bim:Chave "Key-ABNT-34"
+	Annotations: bim:CódigoABNT "[ 3E.50 ]"
+	SubClassOf: bim:NBR.Elementos
+
+
+Class: bim:NBR.E.Avac.Torres
+	Annotations: bim:Info "NBR.E.Avac.Torres"@pt
+	Annotations: bim:Definição "Elementos de Avac.Torres"@pt
+	Annotations: bim:Definición "Elementos de Turret Vac"@es
+	Annotations: bim:Definition "Elements of Turret Vac"@en
+	Annotations: bim:Natureza "Normativos"@pt
+	Annotations: bim:Espécie "NBR.Temáticas"@pt
+	Annotations: bim:Tema "NBR.Elementos"@pt
+	Annotations: bim:Disciplina "Interdisciplinar"@pt
+	Annotations: bim:Chave "Key-ABNT-35"
+	Annotations: bim:CódigoABNT "[ 3E.50.12 ]"
+	SubClassOf: bim:NBR.Elementos
+
+
+Class: bim:NBR.E.Avac.Compacta
+	Annotations: bim:Info "NBR.E.Avac.Compacta"@pt
+	Annotations: bim:Definição "Elementos de Avac.Compacta"@pt
+	Annotations: bim:Definición "Elementos compactos de climatización"@es
+	Annotations: bim:Definition "Compact HVAC Elements"@en
+	Annotations: bim:Natureza "Normativos"@pt
+	Annotations: bim:Espécie "NBR.Temáticas"@pt
+	Annotations: bim:Tema "NBR.Elementos"@pt
+	Annotations: bim:Disciplina "Interdisciplinar"@pt
+	Annotations: bim:Chave "Key-ABNT-36"
+	Annotations: bim:CódigoABNT "[ 3E.50.16 ]"
+	SubClassOf: bim:NBR.Elementos
+
+
+Class: bim:NBR.E.Avac.Expansão
+	Annotations: bim:Info "NBR.E.Avac.Expansão"@pt
+	Annotations: bim:Definição "Elementos de Avac.Expansão"@pt
+	Annotations: bim:Definición "Elementos de Vac. Expansion"@es
+	Annotations: bim:Definition "Elements of Vac.Expansion"@en
+	Annotations: bim:Natureza "Normativos"@pt
+	Annotations: bim:Espécie "NBR.Temáticas"@pt
+	Annotations: bim:Tema "NBR.Elementos"@pt
+	Annotations: bim:Disciplina "Interdisciplinar"@pt
+	Annotations: bim:Chave "Key-ABNT-37"
+	Annotations: bim:CódigoABNT "[ 3E.50.18 ]"
+	SubClassOf: bim:NBR.Elementos
+
+
+Class: bim:NBR.E.Avac.Água.Gelada
+	Annotations: bim:Info "NBR.E.Avac.Água.Gelada"@pt
+	Annotations: bim:Definição "Elementos de Avac.Água.Gelada"@pt
+	Annotations: bim:Definición "Elementos del Vacío de Agua Fría"@es
+	Annotations: bim:Definition "Elements of Cold-Water-Vac"@en
+	Annotations: bim:Natureza "Normativos"@pt
+	Annotations: bim:Espécie "NBR.Temáticas"@pt
+	Annotations: bim:Tema "NBR.Elementos"@pt
+	Annotations: bim:Disciplina "Interdisciplinar"@pt
+	Annotations: bim:Chave "Key-ABNT-38"
+	Annotations: bim:CódigoABNT "[ 3E.50.20 ]"
+	SubClassOf: bim:NBR.Elementos
+
+
+Class: bim:NBR.E.Avac.Aquecimento
+	Annotations: bim:Info "NBR.E.Avac.Aquecimento"@pt
+	Annotations: bim:Definição "Elementos de Avac.Aquecimento"@pt
+	Annotations: bim:Definición "Elementos HVAC. Calefacción"@es
+	Annotations: bim:Definition "HVAC Elements.Heating"@en
+	Annotations: bim:Natureza "Normativos"@pt
+	Annotations: bim:Espécie "NBR.Temáticas"@pt
+	Annotations: bim:Tema "NBR.Elementos"@pt
+	Annotations: bim:Disciplina "Interdisciplinar"@pt
+	Annotations: bim:Chave "Key-ABNT-39"
+	Annotations: bim:CódigoABNT "[ 3E.52 ]"
+	SubClassOf: bim:NBR.Elementos
+
+
+Class: bim:NBR.E.Gases
+	Annotations: bim:Info "NBR.E.Gases"@pt
+	Annotations: bim:Definição "Elementos de Gases"@pt
+	Annotations: bim:Definición "Elementos gaseosos"@es
+	Annotations: bim:Definition "Gas Elements"@en
+	Annotations: bim:Natureza "Normativos"@pt
+	Annotations: bim:Espécie "NBR.Temáticas"@pt
+	Annotations: bim:Tema "NBR.Elementos"@pt
+	Annotations: bim:Disciplina "Interdisciplinar"@pt
+	Annotations: bim:Chave "Key-ABNT-40"
+	Annotations: bim:CódigoABNT "[ 3E.54 ]"
+	SubClassOf: bim:NBR.Elementos
+
+
+Class: bim:NBR.E.Gás.Medicinal
+	Annotations: bim:Info "NBR.E.Gás.Medicinal"@pt
+	Annotations: bim:Definição "Elementos de Gás.Medicinal"@pt
+	Annotations: bim:Definición "Elementos de gas. Medicinal"@es
+	Annotations: bim:Definition "Elements of Gas.Medicinal"@en
+	Annotations: bim:Natureza "Normativos"@pt
+	Annotations: bim:Espécie "NBR.Temáticas"@pt
+	Annotations: bim:Tema "NBR.Elementos"@pt
+	Annotations: bim:Disciplina "Interdisciplinar"@pt
+	Annotations: bim:Chave "Key-ABNT-41"
+	Annotations: bim:CódigoABNT "[ 3E.54.04 ]"
+	SubClassOf: bim:NBR.Elementos
+
+
+Class: bim:NBR.E.Gás.Industrial
+	Annotations: bim:Info "NBR.E.Gás.Industrial"@pt
+	Annotations: bim:Definição "Elementos de Gás.Industrial"@pt
+	Annotations: bim:Definición "Elementos Gaseosos. Industriales"@es
+	Annotations: bim:Definition "Gas Elements.Industrial"@en
+	Annotations: bim:Natureza "Normativos"@pt
+	Annotations: bim:Espécie "NBR.Temáticas"@pt
+	Annotations: bim:Tema "NBR.Elementos"@pt
+	Annotations: bim:Disciplina "Interdisciplinar"@pt
+	Annotations: bim:Chave "Key-ABNT-42"
+	Annotations: bim:CódigoABNT "[ 3E.54.06 ]"
+	SubClassOf: bim:NBR.Elementos
+
+
+Class: bim:NBR.E.Gás.Especial
+	Annotations: bim:Info "NBR.E.Gás.Especial"@pt
+	Annotations: bim:Definição "Elementos de Gás.Especial"@pt
+	Annotations: bim:Definición "Elementos Gaseosos. Especial"@es
+	Annotations: bim:Definition "Gas Elements.Special"@en
+	Annotations: bim:Natureza "Normativos"@pt
+	Annotations: bim:Espécie "NBR.Temáticas"@pt
+	Annotations: bim:Tema "NBR.Elementos"@pt
+	Annotations: bim:Disciplina "Interdisciplinar"@pt
+	Annotations: bim:Chave "Key-ABNT-43"
+	Annotations: bim:CódigoABNT "[ 3E.54.08 ]"
+	SubClassOf: bim:NBR.Elementos
+
+
+Class: bim:NBR.E.Equipamento.Mobiliário
+	Annotations: bim:Info "NBR.E.Equipamento.Mobiliário"@pt
+	Annotations: bim:Definição "Elementos de Equipamento.Mobiliário"@pt
+	Annotations: bim:Definición "Elementos de equipo. Mobiliario"@es
+	Annotations: bim:Definition "Equipment Elements.Furniture"@en
+	Annotations: bim:Natureza "Normativos"@pt
+	Annotations: bim:Espécie "NBR.Temáticas"@pt
+	Annotations: bim:Tema "NBR.Elementos"@pt
+	Annotations: bim:Disciplina "Interdisciplinar"@pt
+	Annotations: bim:Chave "Key-ABNT-44"
+	Annotations: bim:CódigoABNT "[ 3E.56 ]"
+	SubClassOf: bim:NBR.Elementos
+
+
+Class: bim:NBR.E.Descarga.Atmosférica
+	Annotations: bim:Info "NBR.E.Descarga.Atmosférica"@pt
+	Annotations: bim:Definição "Elementos de Descarga.Atmosférica"@pt
+	Annotations: bim:Definición "Elementos de descarga atmosférica"@es
+	Annotations: bim:Definition "Atmospheric Discharge Elements"@en
+	Annotations: bim:Natureza "Normativos"@pt
+	Annotations: bim:Espécie "NBR.Temáticas"@pt
+	Annotations: bim:Tema "NBR.Elementos"@pt
+	Annotations: bim:Disciplina "Interdisciplinar"@pt
+	Annotations: bim:Chave "Key-ABNT-45"
+	Annotations: bim:CódigoABNT "[ 3E.60 ]"
+	SubClassOf: bim:NBR.Elementos
+
+
+Class: bim:NBR.E.Combate.Incêndio
+	Annotations: bim:Info "NBR.E.Combate.Incêndio"@pt
+	Annotations: bim:Definição "Elementos de Combate.Incêndio"@pt
+	Annotations: bim:Definición "Elementos de Extinción de Incendios"@es
+	Annotations: bim:Definition "Fire Fighting Elements"@en
+	Annotations: bim:Natureza "Normativos"@pt
+	Annotations: bim:Espécie "NBR.Temáticas"@pt
+	Annotations: bim:Tema "NBR.Elementos"@pt
+	Annotations: bim:Disciplina "Interdisciplinar"@pt
+	Annotations: bim:Chave "Key-ABNT-46"
+	Annotations: bim:CódigoABNT "[ 3E.62 ]"
+	SubClassOf: bim:NBR.Elementos
+
+
+Class: bim:NBR.E.Segurança
+	Annotations: bim:Info "NBR.E.Segurança"@pt
+	Annotations: bim:Definição "Elementos de Segurança"@pt
+	Annotations: bim:Definición "Elementos de seguridad"@es
+	Annotations: bim:Definition "Security Elements"@en
+	Annotations: bim:Natureza "Normativos"@pt
+	Annotations: bim:Espécie "NBR.Temáticas"@pt
+	Annotations: bim:Tema "NBR.Elementos"@pt
+	Annotations: bim:Disciplina "Interdisciplinar"@pt
+	Annotations: bim:Chave "Key-ABNT-47"
+	Annotations: bim:CódigoABNT "[ 3E.64 ]"
+	SubClassOf: bim:NBR.Elementos
 
 #################################################################
 #     Indivíduos em Sintaxe Manchester                           
@@ -16069,7 +16287,7 @@ ObjectProperty: bim:é.negar
 	SubPropertyOf: bim:p.atuar
 	domain: bim:BIM
 	Annotations: bim:Info "Propriedade destinada a atuar: é.negar"@pt
-	Annotations: bim:Chave "d.atuar.243"
+	Annotations: bim:Chave "d.atuar.244"
 	Annotations: bim:Ação "Ação de atuar"@pt
 	Annotations: bim:Definição "Declara que o grupo contém ações, elementos ou parâmetros destinados a especificar os fluxos de operações de negociação."@pt
 	Annotations: bim:Definición "Declara que el grupo contiene acciones, elementos o parámetros destinados a especificar los flujos de operaciones de negociación."@es
@@ -16085,7 +16303,7 @@ DataProperty: bim:negar
 	SubPropertyOf: bim:d.atuar
 	range: rdfs:Literal or xsd:string
 	Annotations: bim:Info "Dado para atuar: negar -- Formatado como (rdfs:Literal or xsd:string)"@pt
-	Annotations: bim:Chave "d.atuar.243"
+	Annotations: bim:Chave "d.atuar.244"
 	Annotations: bim:Ação "Ação de atuar"@pt
 	Annotations: bim:Definição "Declara que o grupo contém ações, elementos ou parâmetros destinados a especificar os fluxos de operações de negociação."@pt
 	Annotations: bim:Definición "Declara que el grupo contiene acciones, elementos o parámetros destinados a especificar los flujos de operaciones de negociación."@es
@@ -16100,7 +16318,7 @@ ObjectProperty: bim:é.nomear
 	SubPropertyOf: bim:p.atuar
 	domain: bim:BIM
 	Annotations: bim:Info "Propriedade destinada a atuar: é.nomear"@pt
-	Annotations: bim:Chave "d.atuar.245"
+	Annotations: bim:Chave "d.atuar.246"
 	Annotations: bim:Ação "Ação de atuar"@pt
 	Annotations: bim:Definição "Declara que o grupo contém ações, elementos ou parâmetros destinados a dar nome a objetos ou pessoas."@pt
 	Annotations: bim:Definición "Declara que el grupo contiene acciones, elementos o parámetros destinados a nombrar objetos o personas."@es
@@ -16116,7 +16334,7 @@ DataProperty: bim:nomear
 	SubPropertyOf: bim:d.atuar
 	range: rdfs:Literal or xsd:string
 	Annotations: bim:Info "Dado para atuar: nomear -- Formatado como (rdfs:Literal or xsd:string)"@pt
-	Annotations: bim:Chave "d.atuar.245"
+	Annotations: bim:Chave "d.atuar.246"
 	Annotations: bim:Ação "Ação de atuar"@pt
 	Annotations: bim:Definição "Declara que o grupo contém ações, elementos ou parâmetros destinados a dar nome a objetos ou pessoas."@pt
 	Annotations: bim:Definición "Declara que el grupo contiene acciones, elementos o parámetros destinados a nombrar objetos o personas."@es
@@ -16131,7 +16349,7 @@ ObjectProperty: bim:é.pagar
 	SubPropertyOf: bim:p.atuar
 	domain: bim:BIM
 	Annotations: bim:Info "Propriedade destinada a atuar: é.pagar"@pt
-	Annotations: bim:Chave "d.atuar.251"
+	Annotations: bim:Chave "d.atuar.252"
 	Annotations: bim:Ação "Ação de atuar"@pt
 	Annotations: bim:Definição "Declara que o grupo contém ações, elementos ou parâmetros destinados a especificar os fluxos de pagamentos."@pt
 	Annotations: bim:Definición "Declara que el grupo contiene acciones, elementos o parámetros destinados a especificar flujos de pago."@es
@@ -16147,7 +16365,7 @@ DataProperty: bim:pagar
 	SubPropertyOf: bim:d.atuar
 	range: rdfs:Literal or xsd:string
 	Annotations: bim:Info "Dado para atuar: pagar -- Formatado como (rdfs:Literal or xsd:string)"@pt
-	Annotations: bim:Chave "d.atuar.251"
+	Annotations: bim:Chave "d.atuar.252"
 	Annotations: bim:Ação "Ação de atuar"@pt
 	Annotations: bim:Definição "Declara que o grupo contém ações, elementos ou parâmetros destinados a especificar os fluxos de pagamentos."@pt
 	Annotations: bim:Definición "Declara que el grupo contiene acciones, elementos o parámetros destinados a especificar flujos de pago."@es
@@ -16162,7 +16380,7 @@ ObjectProperty: bim:é.pedir
 	SubPropertyOf: bim:p.atuar
 	domain: bim:BIM
 	Annotations: bim:Info "Propriedade destinada a atuar: é.pedir"@pt
-	Annotations: bim:Chave "d.atuar.254"
+	Annotations: bim:Chave "d.atuar.255"
 	Annotations: bim:Ação "Ação de atuar"@pt
 	Annotations: bim:Definição "Declara que o grupo contém ações, elementos ou parâmetros destinados a efetuar pedidos."@pt
 	Annotations: bim:Definición "Declara que el grupo contiene acciones, elementos o parámetros destinados a efectuar pedidos."@es
@@ -16178,7 +16396,7 @@ DataProperty: bim:pedir
 	SubPropertyOf: bim:d.atuar
 	range: rdfs:Literal or xsd:string
 	Annotations: bim:Info "Dado para atuar: pedir -- Formatado como (rdfs:Literal or xsd:string)"@pt
-	Annotations: bim:Chave "d.atuar.254"
+	Annotations: bim:Chave "d.atuar.255"
 	Annotations: bim:Ação "Ação de atuar"@pt
 	Annotations: bim:Definição "Declara que o grupo contém ações, elementos ou parâmetros destinados a efetuar pedidos."@pt
 	Annotations: bim:Definición "Declara que el grupo contiene acciones, elementos o parámetros destinados a efectuar pedidos."@es
@@ -16193,7 +16411,7 @@ ObjectProperty: bim:é.permitir
 	SubPropertyOf: bim:p.atuar
 	domain: bim:BIM
 	Annotations: bim:Info "Propriedade destinada a atuar: é.permitir"@pt
-	Annotations: bim:Chave "d.atuar.257"
+	Annotations: bim:Chave "d.atuar.258"
 	Annotations: bim:Ação "Ação de atuar"@pt
 	Annotations: bim:Definição "Declara que o grupo contém ações, elementos ou parâmetros destinados a especificar permissões necessárias outorgadas por autorizades."@pt
 	Annotations: bim:Definición "Declara que el grupo contiene acciones, elementos o parámetros destinados a especificar permisos necesarios concedidos por los autores."@es
@@ -16209,7 +16427,7 @@ DataProperty: bim:permitir
 	SubPropertyOf: bim:d.atuar
 	range: rdfs:Literal or xsd:string
 	Annotations: bim:Info "Dado para atuar: permitir -- Formatado como (rdfs:Literal or xsd:string)"@pt
-	Annotations: bim:Chave "d.atuar.257"
+	Annotations: bim:Chave "d.atuar.258"
 	Annotations: bim:Ação "Ação de atuar"@pt
 	Annotations: bim:Definição "Declara que o grupo contém ações, elementos ou parâmetros destinados a especificar permissões necessárias outorgadas por autorizades."@pt
 	Annotations: bim:Definición "Declara que el grupo contiene acciones, elementos o parámetros destinados a especificar permisos necesarios concedidos por los autores."@es
@@ -16224,7 +16442,7 @@ ObjectProperty: bim:é.planejar
 	SubPropertyOf: bim:p.atuar
 	domain: bim:BIM
 	Annotations: bim:Info "Propriedade destinada a atuar: é.planejar"@pt
-	Annotations: bim:Chave "d.atuar.260"
+	Annotations: bim:Chave "d.atuar.261"
 	Annotations: bim:Ação "Ação de atuar"@pt
 	Annotations: bim:Definição "Declara que o grupo contém ações, elementos ou parâmetros destinados a especificar os fluxos de planejamento de eventos."@pt
 	Annotations: bim:Definición "Declara que el grupo contiene acciones, elementos o parámetros destinados a especificar flujos de planificación de eventos."@es
@@ -16240,7 +16458,7 @@ DataProperty: bim:planejar
 	SubPropertyOf: bim:d.atuar
 	range: rdfs:Literal or xsd:string
 	Annotations: bim:Info "Dado para atuar: planejar -- Formatado como (rdfs:Literal or xsd:string)"@pt
-	Annotations: bim:Chave "d.atuar.260"
+	Annotations: bim:Chave "d.atuar.261"
 	Annotations: bim:Ação "Ação de atuar"@pt
 	Annotations: bim:Definição "Declara que o grupo contém ações, elementos ou parâmetros destinados a especificar os fluxos de planejamento de eventos."@pt
 	Annotations: bim:Definición "Declara que el grupo contiene acciones, elementos o parámetros destinados a especificar flujos de planificación de eventos."@es
@@ -16255,7 +16473,7 @@ ObjectProperty: bim:é.plantar
 	SubPropertyOf: bim:p.atuar
 	domain: bim:BIM
 	Annotations: bim:Info "Propriedade destinada a atuar: é.plantar"@pt
-	Annotations: bim:Chave "d.atuar.261"
+	Annotations: bim:Chave "d.atuar.262"
 	Annotations: bim:Ação "Ação de atuar"@pt
 	Annotations: bim:Definição "Declara que o grupo contém ações, elementos ou parâmetros destinados a especificar operações de plantios em projetos paisagísticos."@pt
 	Annotations: bim:Definición "Declara que el grupo contiene acciones, elementos o parámetros destinados a especificar operaciones de plantación en proyectos paisajísticos."@es
@@ -16271,7 +16489,7 @@ DataProperty: bim:plantar
 	SubPropertyOf: bim:d.atuar
 	range: rdfs:Literal or xsd:string
 	Annotations: bim:Info "Dado para atuar: plantar -- Formatado como (rdfs:Literal or xsd:string)"@pt
-	Annotations: bim:Chave "d.atuar.261"
+	Annotations: bim:Chave "d.atuar.262"
 	Annotations: bim:Ação "Ação de atuar"@pt
 	Annotations: bim:Definição "Declara que o grupo contém ações, elementos ou parâmetros destinados a especificar operações de plantios em projetos paisagísticos."@pt
 	Annotations: bim:Definición "Declara que el grupo contiene acciones, elementos o parámetros destinados a especificar operaciones de plantación en proyectos paisajísticos."@es
@@ -16286,7 +16504,7 @@ ObjectProperty: bim:é.posicionar
 	SubPropertyOf: bim:p.atuar
 	domain: bim:BIM
 	Annotations: bim:Info "Propriedade destinada a atuar: é.posicionar"@pt
-	Annotations: bim:Chave "d.atuar.262"
+	Annotations: bim:Chave "d.atuar.263"
 	Annotations: bim:Ação "Ação de atuar"@pt
 	Annotations: bim:Definição "Declara que o grupo contém ações, elementos ou parâmetros destinados a especificar o posicionamento relativo dos elementos."@pt
 	Annotations: bim:Definición "Declara que el grupo contiene acciones, elementos o parámetros destinados a especificar la colocación relativa de los elementos."@es
@@ -16302,7 +16520,7 @@ DataProperty: bim:posicionar
 	SubPropertyOf: bim:d.atuar
 	range: rdfs:Literal or xsd:string
 	Annotations: bim:Info "Dado para atuar: posicionar -- Formatado como (rdfs:Literal or xsd:string)"@pt
-	Annotations: bim:Chave "d.atuar.262"
+	Annotations: bim:Chave "d.atuar.263"
 	Annotations: bim:Ação "Ação de atuar"@pt
 	Annotations: bim:Definição "Declara que o grupo contém ações, elementos ou parâmetros destinados a especificar o posicionamento relativo dos elementos."@pt
 	Annotations: bim:Definición "Declara que el grupo contiene acciones, elementos o parámetros destinados a especificar la colocación relativa de los elementos."@es
@@ -16317,7 +16535,7 @@ ObjectProperty: bim:é.predimensionar
 	SubPropertyOf: bim:p.atuar
 	domain: bim:BIM
 	Annotations: bim:Info "Propriedade destinada a atuar: é.predimensionar"@pt
-	Annotations: bim:Chave "d.atuar.263"
+	Annotations: bim:Chave "d.atuar.264"
 	Annotations: bim:Ação "Ação de atuar"@pt
 	Annotations: bim:Definição "Declara que o grupo contém ações, elementos ou parâmetros destinados a realizar o predimensionamento de elementos."@pt
 	Annotations: bim:Definición "Declara que el grupo contiene acciones, elementos o parámetros destinados a realizar el predimensionamiento de elementos."@es
@@ -16333,7 +16551,7 @@ DataProperty: bim:predimensionar
 	SubPropertyOf: bim:d.atuar
 	range: rdfs:Literal or xsd:string
 	Annotations: bim:Info "Dado para atuar: predimensionar -- Formatado como (rdfs:Literal or xsd:string)"@pt
-	Annotations: bim:Chave "d.atuar.263"
+	Annotations: bim:Chave "d.atuar.264"
 	Annotations: bim:Ação "Ação de atuar"@pt
 	Annotations: bim:Definição "Declara que o grupo contém ações, elementos ou parâmetros destinados a realizar o predimensionamento de elementos."@pt
 	Annotations: bim:Definición "Declara que el grupo contiene acciones, elementos o parámetros destinados a realizar el predimensionamiento de elementos."@es
@@ -16348,7 +16566,7 @@ ObjectProperty: bim:é.projetar
 	SubPropertyOf: bim:p.atuar
 	domain: bim:BIM
 	Annotations: bim:Info "Propriedade destinada a atuar: é.projetar"@pt
-	Annotations: bim:Chave "d.atuar.269"
+	Annotations: bim:Chave "d.atuar.270"
 	Annotations: bim:Ação "Ação de atuar"@pt
 	Annotations: bim:Definição "Declara que o grupo contém ações, elementos ou parâmetros destinados a especificar os fluxos projetuais."@pt
 	Annotations: bim:Definición "Declara que el grupo contiene acciones, elementos o parámetros destinados a especificar los flujos de diseño."@es
@@ -16364,7 +16582,7 @@ DataProperty: bim:projetar
 	SubPropertyOf: bim:d.atuar
 	range: rdfs:Literal or xsd:string
 	Annotations: bim:Info "Dado para atuar: projetar -- Formatado como (rdfs:Literal or xsd:string)"@pt
-	Annotations: bim:Chave "d.atuar.269"
+	Annotations: bim:Chave "d.atuar.270"
 	Annotations: bim:Ação "Ação de atuar"@pt
 	Annotations: bim:Definição "Declara que o grupo contém ações, elementos ou parâmetros destinados a especificar os fluxos projetuais."@pt
 	Annotations: bim:Definición "Declara que el grupo contiene acciones, elementos o parámetros destinados a especificar los flujos de diseño."@es
@@ -16379,7 +16597,7 @@ ObjectProperty: bim:é.resistir
 	SubPropertyOf: bim:p.atuar
 	domain: bim:BIM
 	Annotations: bim:Info "Propriedade destinada a atuar: é.resistir"@pt
-	Annotations: bim:Chave "d.atuar.282"
+	Annotations: bim:Chave "d.atuar.283"
 	Annotations: bim:Ação "Ação de atuar"@pt
 	Annotations: bim:Definição "Declara que o grupo contém ações, elementos ou parâmetros destinados a especificar a resistência de elementos estruturais."@pt
 	Annotations: bim:Definición "Declara que el grupo contiene acciones, elementos o parámetros destinados a especificar la resistencia de los elementos estructurales."@es
@@ -16395,7 +16613,7 @@ DataProperty: bim:resistir
 	SubPropertyOf: bim:d.atuar
 	range: rdfs:Literal or xsd:string
 	Annotations: bim:Info "Dado para atuar: resistir -- Formatado como (rdfs:Literal or xsd:string)"@pt
-	Annotations: bim:Chave "d.atuar.282"
+	Annotations: bim:Chave "d.atuar.283"
 	Annotations: bim:Ação "Ação de atuar"@pt
 	Annotations: bim:Definição "Declara que o grupo contém ações, elementos ou parâmetros destinados a especificar a resistência de elementos estruturais."@pt
 	Annotations: bim:Definición "Declara que el grupo contiene acciones, elementos o parámetros destinados a especificar la resistencia de los elementos estructurales."@es
@@ -16410,7 +16628,7 @@ ObjectProperty: bim:é.solicitar
 	SubPropertyOf: bim:p.atuar
 	domain: bim:BIM
 	Annotations: bim:Info "Propriedade destinada a atuar: é.solicitar"@pt
-	Annotations: bim:Chave "d.atuar.293"
+	Annotations: bim:Chave "d.atuar.294"
 	Annotations: bim:Ação "Ação de atuar"@pt
 	Annotations: bim:Definição "Declara que o grupo contém ações, elementos ou parâmetros destinados a especificar ações de solicitação."@pt
 	Annotations: bim:Definición "Declara que el grupo contiene acciones, elementos o parámetros destinados a especificar acciones de solicitación."@es
@@ -16426,7 +16644,7 @@ DataProperty: bim:solicitar
 	SubPropertyOf: bim:d.atuar
 	range: rdfs:Literal or xsd:string
 	Annotations: bim:Info "Dado para atuar: solicitar -- Formatado como (rdfs:Literal or xsd:string)"@pt
-	Annotations: bim:Chave "d.atuar.293"
+	Annotations: bim:Chave "d.atuar.294"
 	Annotations: bim:Ação "Ação de atuar"@pt
 	Annotations: bim:Definição "Declara que o grupo contém ações, elementos ou parâmetros destinados a especificar ações de solicitação."@pt
 	Annotations: bim:Definición "Declara que el grupo contiene acciones, elementos o parámetros destinados a especificar acciones de solicitación."@es
@@ -16441,7 +16659,7 @@ ObjectProperty: bim:é.suportar
 	SubPropertyOf: bim:p.atuar
 	domain: bim:BIM
 	Annotations: bim:Info "Propriedade destinada a atuar: é.suportar"@pt
-	Annotations: bim:Chave "d.atuar.297"
+	Annotations: bim:Chave "d.atuar.298"
 	Annotations: bim:Ação "Ação de atuar"@pt
 	Annotations: bim:Definição "Declara que o grupo contém ações, elementos ou parâmetros destinados a especificar elementos de suporte estrutural e não estrutural."@pt
 	Annotations: bim:Definición "Declara que el grupo contiene acciones, elementos o parámetros destinados a especificar elementos de soporte estructurales y no estructurales."@es
@@ -16457,7 +16675,7 @@ DataProperty: bim:suportar
 	SubPropertyOf: bim:d.atuar
 	range: rdfs:Literal or xsd:string
 	Annotations: bim:Info "Dado para atuar: suportar -- Formatado como (rdfs:Literal or xsd:string)"@pt
-	Annotations: bim:Chave "d.atuar.297"
+	Annotations: bim:Chave "d.atuar.298"
 	Annotations: bim:Ação "Ação de atuar"@pt
 	Annotations: bim:Definição "Declara que o grupo contém ações, elementos ou parâmetros destinados a especificar elementos de suporte estrutural e não estrutural."@pt
 	Annotations: bim:Definición "Declara que el grupo contiene acciones, elementos o parámetros destinados a especificar elementos de soporte estructurales y no estructurales."@es
@@ -16472,7 +16690,7 @@ ObjectProperty: bim:é.testar
 	SubPropertyOf: bim:p.atuar
 	domain: bim:BIM
 	Annotations: bim:Info "Propriedade destinada a atuar: é.testar"@pt
-	Annotations: bim:Chave "d.atuar.303"
+	Annotations: bim:Chave "d.atuar.304"
 	Annotations: bim:Ação "Ação de atuar"@pt
 	Annotations: bim:Definição "Declara que o grupo contém ações, elementos ou parâmetros destinados a especificar aspectos de diversos tipos de testes necessários à atividade projetual."@pt
 	Annotations: bim:Definición "Declara que el grupo contiene acciones, elementos o parámetros destinados a especificar aspectos de varios tipos de pruebas necesarias para la actividad de diseño."@es
@@ -16488,7 +16706,7 @@ DataProperty: bim:testar
 	SubPropertyOf: bim:d.atuar
 	range: rdfs:Literal or xsd:string
 	Annotations: bim:Info "Dado para atuar: testar -- Formatado como (rdfs:Literal or xsd:string)"@pt
-	Annotations: bim:Chave "d.atuar.303"
+	Annotations: bim:Chave "d.atuar.304"
 	Annotations: bim:Ação "Ação de atuar"@pt
 	Annotations: bim:Definição "Declara que o grupo contém ações, elementos ou parâmetros destinados a especificar aspectos de diversos tipos de testes necessários à atividade projetual."@pt
 	Annotations: bim:Definición "Declara que el grupo contiene acciones, elementos o parámetros destinados a especificar aspectos de varios tipos de pruebas necesarias para la actividad de diseño."@es
@@ -16503,7 +16721,7 @@ ObjectProperty: bim:é.verificar
 	SubPropertyOf: bim:p.atuar
 	domain: bim:BIM
 	Annotations: bim:Info "Propriedade destinada a atuar: é.verificar"@pt
-	Annotations: bim:Chave "d.atuar.313"
+	Annotations: bim:Chave "d.atuar.314"
 	Annotations: bim:Ação "Ação de atuar"@pt
 	Annotations: bim:Definição "Declara que o grupo contém ações, elementos ou parâmetros destinados a especificar os fluxos de verificação de projetos."@pt
 	Annotations: bim:Definición "Declara que el grupo contiene acciones, elementos o parámetros destinados a especificar flujos de verificación del proyecto."@es
@@ -16519,7 +16737,7 @@ DataProperty: bim:verificar
 	SubPropertyOf: bim:d.atuar
 	range: rdfs:Literal or xsd:string
 	Annotations: bim:Info "Dado para atuar: verificar -- Formatado como (rdfs:Literal or xsd:string)"@pt
-	Annotations: bim:Chave "d.atuar.313"
+	Annotations: bim:Chave "d.atuar.314"
 	Annotations: bim:Ação "Ação de atuar"@pt
 	Annotations: bim:Definição "Declara que o grupo contém ações, elementos ou parâmetros destinados a especificar os fluxos de verificação de projetos."@pt
 	Annotations: bim:Definición "Declara que el grupo contiene acciones, elementos o parámetros destinados a especificar flujos de verificación del proyecto."@es
@@ -36572,6 +36790,68 @@ DataProperty: bim:está.em
 	Annotations: bim:Definição "Declara a posição ou o paradeiro de algo ou alguém."@pt
 	Annotations: bim:Definición "Declara la posición o el paradero de algo o alguien."@es
 	Annotations: bim:Definition "Declare the position or whereabouts of something or someone."@en
+
+ObjectProperty: bim:p.manter
+	SubPropertyOf: bim:BIMProp
+
+
+
+ObjectProperty: bim:é.plano.de.manutenção
+	SubPropertyOf: bim:p.manter
+	domain: bim:BIM
+	Annotations: bim:Info "Propriedade destinada a manter: é.plano.de.manutenção"@pt
+	Annotations: bim:Chave "d.manter.100"
+	Annotations: bim:Ação "Ação de manter"@pt
+	Annotations: bim:Definição "Declara que se trata de um plano de manutenção."@pt
+	Annotations: bim:Definición "Declara que es un plan de mantenimiento."@es
+	Annotations: bim:Definition "Declare that it is a maintenance plan."@en
+	EquivalentTo: bim:é.plano.pmoc
+
+DataProperty: bim:d.manter
+	SubPropertyOf: bim:BIMData
+
+
+
+DataProperty: bim:plano.de.manutenção
+	SubPropertyOf: bim:d.manter
+	range: rdfs:Literal or xsd:string
+	Annotations: bim:Info "Dado para manter: plano.de.manutenção -- Formatado como (rdfs:Literal or xsd:string)"@pt
+	Annotations: bim:Chave "d.manter.100"
+	Annotations: bim:Ação "Ação de manter"@pt
+	Annotations: bim:Definição "Declara que se trata de um plano de manutenção."@pt
+	Annotations: bim:Definición "Declara que es un plan de mantenimiento."@es
+	Annotations: bim:Definition "Declare that it is a maintenance plan."@en
+
+ObjectProperty: bim:p.manter
+	SubPropertyOf: bim:BIMProp
+
+
+
+ObjectProperty: bim:é.plano.pmoc
+	SubPropertyOf: bim:p.manter
+	domain: bim:BIM
+	Annotations: bim:Info "Propriedade destinada a manter: é.plano.pmoc"@pt
+	Annotations: bim:Chave "d.manter.101"
+	Annotations: bim:Ação "Ação de manter"@pt
+	Annotations: bim:Definição "Declara que se trata de um plano de manutenção, operação e controle para sistemas de climatização (Lei 13.589 de 2018). Deve cumprir os padrões de qualidade do ar (controle de poluentes físicos, químicos e biológicos) e as normas do projeto de instalação."@pt
+	Annotations: bim:Definición "Declara que es un plan de mantenimiento, operación y control para sistemas de control climático (Ley 13.589 de 2018). Debe cumplir con las normas de calidad del aire (control de contaminantes físicos, químicos y biológicos) y con la normativa del proyecto de instalación."@es
+	Annotations: bim:Definition "Declare that it is a maintenance, operation, and control plan for climate control systems (Law 13,589 of 2018). It must comply with air quality standards (control of physical, chemical, and biological pollutants) and the installation project regulations."@en
+	EquivalentTo: bim:é.plano.de.manutenção
+
+DataProperty: bim:d.manter
+	SubPropertyOf: bim:BIMData
+
+
+
+DataProperty: bim:plano.pmoc
+	SubPropertyOf: bim:d.manter
+	range: rdfs:Literal or xsd:string
+	Annotations: bim:Info "Dado para manter: plano.pmoc -- Formatado como (rdfs:Literal or xsd:string)"@pt
+	Annotations: bim:Chave "d.manter.101"
+	Annotations: bim:Ação "Ação de manter"@pt
+	Annotations: bim:Definição "Declara que se trata de um plano de manutenção, operação e controle para sistemas de climatização (Lei 13.589 de 2018). Deve cumprir os padrões de qualidade do ar (controle de poluentes físicos, químicos e biológicos) e as normas do projeto de instalação."@pt
+	Annotations: bim:Definición "Declara que es un plan de mantenimiento, operación y control para sistemas de control climático (Ley 13.589 de 2018). Debe cumplir con las normas de calidad del aire (control de contaminantes físicos, químicos y biológicos) y con la normativa del proyecto de instalación."@es
+	Annotations: bim:Definition "Declare that it is a maintenance, operation, and control plan for climate control systems (Law 13,589 of 2018). It must comply with air quality standards (control of physical, chemical, and biological pollutants) and the installation project regulations."@en
 
 ObjectProperty: bim:p.mapear
 	SubPropertyOf: bim:BIMProp
@@ -57828,11 +58108,259 @@ ObjectProperty: bim:p.temporalizar
 
 
 
+ObjectProperty: bim:é.evolução
+	SubPropertyOf: bim:p.temporalizar
+	domain: bim:BIM
+	Annotations: bim:Info "Propriedade destinada a temporalizar: é.evolução"@pt
+	Annotations: bim:Chave "d.temporalizar.105"
+	Annotations: bim:Ação "Ação de temporalizar"@pt
+	Annotations: bim:Definição "Declara que se trata de um documento ou elemento que descreve a evolução temporal de uma situação."@pt
+	Annotations: bim:Definición "Declara que es un documento o elemento que describe la evolución temporal de una situación."@es
+	Annotations: bim:Definition "Declare that it is a document or element that describes the temporal evolution of a situation."@en
+	EquivalentTo: bim:é.evolução.temporal
+
+DataProperty: bim:d.temporalizar
+	SubPropertyOf: bim:BIMData
+
+
+
+DataProperty: bim:evolução
+	SubPropertyOf: bim:d.temporalizar
+	range: xsd:duration
+	Annotations: bim:Info "Dado para temporalizar: evolução -- Formatado como (xsd:duration)"@pt
+	Annotations: bim:Chave "d.temporalizar.105"
+	Annotations: bim:Ação "Ação de temporalizar"@pt
+	Annotations: bim:Definição "Declara que se trata de um documento ou elemento que descreve a evolução temporal de uma situação."@pt
+	Annotations: bim:Definición "Declara que es un documento o elemento que describe la evolución temporal de una situación."@es
+	Annotations: bim:Definition "Declare that it is a document or element that describes the temporal evolution of a situation."@en
+
+ObjectProperty: bim:p.temporalizar
+	SubPropertyOf: bim:BIMProp
+
+
+
+ObjectProperty: bim:é.evolução.anual
+	SubPropertyOf: bim:p.temporalizar
+	domain: bim:BIM
+	Annotations: bim:Info "Propriedade destinada a temporalizar: é.evolução.anual"@pt
+	Annotations: bim:Chave "d.temporalizar.106"
+	Annotations: bim:Ação "Ação de temporalizar"@pt
+	Annotations: bim:Definição "Declara que se trata de um documento ou elemento que descreve a evolução temporal anual de uma situação."@pt
+	Annotations: bim:Definición "Declara que es un documento o elemento que describe la evolución temporal anual de una situación."@es
+	Annotations: bim:Definition "Declare that it is a document or element that describes the annual temporal evolution of a situation."@en
+	EquivalentTo: bim:é.evolução
+
+DataProperty: bim:d.temporalizar
+	SubPropertyOf: bim:BIMData
+
+
+
+DataProperty: bim:evolução.anual
+	SubPropertyOf: bim:d.temporalizar
+	range: xsd:duration
+	Annotations: bim:Info "Dado para temporalizar: evolução.anual -- Formatado como (xsd:duration)"@pt
+	Annotations: bim:Chave "d.temporalizar.106"
+	Annotations: bim:Ação "Ação de temporalizar"@pt
+	Annotations: bim:Definição "Declara que se trata de um documento ou elemento que descreve a evolução temporal anual de uma situação."@pt
+	Annotations: bim:Definición "Declara que es un documento o elemento que describe la evolución temporal anual de una situación."@es
+	Annotations: bim:Definition "Declare that it is a document or element that describes the annual temporal evolution of a situation."@en
+
+ObjectProperty: bim:p.temporalizar
+	SubPropertyOf: bim:BIMProp
+
+
+
+ObjectProperty: bim:é.evolução.mensal
+	SubPropertyOf: bim:p.temporalizar
+	domain: bim:BIM
+	Annotations: bim:Info "Propriedade destinada a temporalizar: é.evolução.mensal"@pt
+	Annotations: bim:Chave "d.temporalizar.107"
+	Annotations: bim:Ação "Ação de temporalizar"@pt
+	Annotations: bim:Definição "Declara que se trata de um documento ou elemento que descreve a evolução temporal mensal de uma situação."@pt
+	Annotations: bim:Definición "Declara que es un documento o elemento que describe la evolución temporal mensual de una situación."@es
+	Annotations: bim:Definition "Declare that it is a document or element that describes the monthly temporal evolution of a situation."@en
+	EquivalentTo: bim:é.evolução
+
+DataProperty: bim:d.temporalizar
+	SubPropertyOf: bim:BIMData
+
+
+
+DataProperty: bim:evolução.mensal
+	SubPropertyOf: bim:d.temporalizar
+	range: xsd:duration
+	Annotations: bim:Info "Dado para temporalizar: evolução.mensal -- Formatado como (xsd:duration)"@pt
+	Annotations: bim:Chave "d.temporalizar.107"
+	Annotations: bim:Ação "Ação de temporalizar"@pt
+	Annotations: bim:Definição "Declara que se trata de um documento ou elemento que descreve a evolução temporal mensal de uma situação."@pt
+	Annotations: bim:Definición "Declara que es un documento o elemento que describe la evolución temporal mensual de una situación."@es
+	Annotations: bim:Definition "Declare that it is a document or element that describes the monthly temporal evolution of a situation."@en
+
+ObjectProperty: bim:p.temporalizar
+	SubPropertyOf: bim:BIMProp
+
+
+
+ObjectProperty: bim:é.evolução.quatrimestral
+	SubPropertyOf: bim:p.temporalizar
+	domain: bim:BIM
+	Annotations: bim:Info "Propriedade destinada a temporalizar: é.evolução.quatrimestral"@pt
+	Annotations: bim:Chave "d.temporalizar.108"
+	Annotations: bim:Ação "Ação de temporalizar"@pt
+	Annotations: bim:Definição "Declara que se trata de um documento ou elemento que descreve a evolução temporal quatrimestral de uma situação."@pt
+	Annotations: bim:Definición "Declara que es un documento o elemento que describe la evolución temporal trimestral de una situación."@es
+	Annotations: bim:Definition "Declare that it is a document or element that describes the quarterly temporal evolution of a situation."@en
+	EquivalentTo: bim:é.evolução
+
+DataProperty: bim:d.temporalizar
+	SubPropertyOf: bim:BIMData
+
+
+
+DataProperty: bim:evolução.quatrimestral
+	SubPropertyOf: bim:d.temporalizar
+	range: xsd:duration
+	Annotations: bim:Info "Dado para temporalizar: evolução.quatrimestral -- Formatado como (xsd:duration)"@pt
+	Annotations: bim:Chave "d.temporalizar.108"
+	Annotations: bim:Ação "Ação de temporalizar"@pt
+	Annotations: bim:Definição "Declara que se trata de um documento ou elemento que descreve a evolução temporal quatrimestral de uma situação."@pt
+	Annotations: bim:Definición "Declara que es un documento o elemento que describe la evolución temporal trimestral de una situación."@es
+	Annotations: bim:Definition "Declare that it is a document or element that describes the quarterly temporal evolution of a situation."@en
+
+ObjectProperty: bim:p.temporalizar
+	SubPropertyOf: bim:BIMProp
+
+
+
+ObjectProperty: bim:é.evolução.quinquenal
+	SubPropertyOf: bim:p.temporalizar
+	domain: bim:BIM
+	Annotations: bim:Info "Propriedade destinada a temporalizar: é.evolução.quinquenal"@pt
+	Annotations: bim:Chave "d.temporalizar.109"
+	Annotations: bim:Ação "Ação de temporalizar"@pt
+	Annotations: bim:Definição "Declara que se trata de um documento ou elemento que descreve a evolução temporal quinquenal de uma situação."@pt
+	Annotations: bim:Definición "Declara que es un documento o elemento que describe la evolución temporal de cinco años de una situación."@es
+	Annotations: bim:Definition "Declare that it is a document or element that describes the five-year temporal evolution of a situation."@en
+	EquivalentTo: bim:é.evolução
+
+DataProperty: bim:d.temporalizar
+	SubPropertyOf: bim:BIMData
+
+
+
+DataProperty: bim:evolução.quinquenal
+	SubPropertyOf: bim:d.temporalizar
+	range: xsd:duration
+	Annotations: bim:Info "Dado para temporalizar: evolução.quinquenal -- Formatado como (xsd:duration)"@pt
+	Annotations: bim:Chave "d.temporalizar.109"
+	Annotations: bim:Ação "Ação de temporalizar"@pt
+	Annotations: bim:Definição "Declara que se trata de um documento ou elemento que descreve a evolução temporal quinquenal de uma situação."@pt
+	Annotations: bim:Definición "Declara que es un documento o elemento que describe la evolución temporal de cinco años de una situación."@es
+	Annotations: bim:Definition "Declare that it is a document or element that describes the five-year temporal evolution of a situation."@en
+
+ObjectProperty: bim:p.temporalizar
+	SubPropertyOf: bim:BIMProp
+
+
+
+ObjectProperty: bim:é.evolução.semestral
+	SubPropertyOf: bim:p.temporalizar
+	domain: bim:BIM
+	Annotations: bim:Info "Propriedade destinada a temporalizar: é.evolução.semestral"@pt
+	Annotations: bim:Chave "d.temporalizar.110"
+	Annotations: bim:Ação "Ação de temporalizar"@pt
+	Annotations: bim:Definição "Declara que se trata de um documento ou elemento que descreve a evolução temporal semestral de uma situação."@pt
+	Annotations: bim:Definición "Declara que es un documento o elemento que describe la evolución temporal semestral de una situación."@es
+	Annotations: bim:Definition "Declare that it is a document or element that describes the semiannual temporal evolution of a situation."@en
+	EquivalentTo: bim:é.evolução
+
+DataProperty: bim:d.temporalizar
+	SubPropertyOf: bim:BIMData
+
+
+
+DataProperty: bim:evolução.semestral
+	SubPropertyOf: bim:d.temporalizar
+	range: xsd:duration
+	Annotations: bim:Info "Dado para temporalizar: evolução.semestral -- Formatado como (xsd:duration)"@pt
+	Annotations: bim:Chave "d.temporalizar.110"
+	Annotations: bim:Ação "Ação de temporalizar"@pt
+	Annotations: bim:Definição "Declara que se trata de um documento ou elemento que descreve a evolução temporal semestral de uma situação."@pt
+	Annotations: bim:Definición "Declara que es un documento o elemento que describe la evolución temporal semestral de una situación."@es
+	Annotations: bim:Definition "Declare that it is a document or element that describes the semiannual temporal evolution of a situation."@en
+
+ObjectProperty: bim:p.temporalizar
+	SubPropertyOf: bim:BIMProp
+
+
+
+ObjectProperty: bim:é.evolução.temporal
+	SubPropertyOf: bim:p.temporalizar
+	domain: bim:BIM
+	Annotations: bim:Info "Propriedade destinada a temporalizar: é.evolução.temporal"@pt
+	Annotations: bim:Chave "d.temporalizar.111"
+	Annotations: bim:Ação "Ação de temporalizar"@pt
+	Annotations: bim:Definição "Declara que se trata de um documento ou elemento que descreve a evolução temporal de uma situação."@pt
+	Annotations: bim:Definición "Declara que es un documento o elemento que describe la evolución temporal de una situación."@es
+	Annotations: bim:Definition "Declare that it is a document or element that describes the temporal evolution of a situation."@en
+	EquivalentTo: bim:é.evolução
+
+DataProperty: bim:d.temporalizar
+	SubPropertyOf: bim:BIMData
+
+
+
+DataProperty: bim:evolução.temporal
+	SubPropertyOf: bim:d.temporalizar
+	range: xsd:duration
+	Annotations: bim:Info "Dado para temporalizar: evolução.temporal -- Formatado como (xsd:duration)"@pt
+	Annotations: bim:Chave "d.temporalizar.111"
+	Annotations: bim:Ação "Ação de temporalizar"@pt
+	Annotations: bim:Definição "Declara que se trata de um documento ou elemento que descreve a evolução temporal de uma situação."@pt
+	Annotations: bim:Definición "Declara que es un documento o elemento que describe la evolución temporal de una situación."@es
+	Annotations: bim:Definition "Declare that it is a document or element that describes the temporal evolution of a situation."@en
+
+ObjectProperty: bim:p.temporalizar
+	SubPropertyOf: bim:BIMProp
+
+
+
+ObjectProperty: bim:é.evolução.trimestral
+	SubPropertyOf: bim:p.temporalizar
+	domain: bim:BIM
+	Annotations: bim:Info "Propriedade destinada a temporalizar: é.evolução.trimestral"@pt
+	Annotations: bim:Chave "d.temporalizar.112"
+	Annotations: bim:Ação "Ação de temporalizar"@pt
+	Annotations: bim:Definição "Declara que se trata de um documento ou elemento que descreve a evolução temporal trimestral de uma situação."@pt
+	Annotations: bim:Definición "Declara que es un documento o elemento que describe la evolución temporal trimestral de una situación."@es
+	Annotations: bim:Definition "Declare that it is a document or element that describes the quarterly temporal evolution of a situation."@en
+	EquivalentTo: bim:é.evolução
+
+DataProperty: bim:d.temporalizar
+	SubPropertyOf: bim:BIMData
+
+
+
+DataProperty: bim:evolução.trimestral
+	SubPropertyOf: bim:d.temporalizar
+	range: xsd:duration
+	Annotations: bim:Info "Dado para temporalizar: evolução.trimestral -- Formatado como (xsd:duration)"@pt
+	Annotations: bim:Chave "d.temporalizar.112"
+	Annotations: bim:Ação "Ação de temporalizar"@pt
+	Annotations: bim:Definição "Declara que se trata de um documento ou elemento que descreve a evolução temporal trimestral de uma situação."@pt
+	Annotations: bim:Definición "Declara que es un documento o elemento que describe la evolución temporal trimestral de una situación."@es
+	Annotations: bim:Definition "Declare that it is a document or element that describes the quarterly temporal evolution of a situation."@en
+
+ObjectProperty: bim:p.temporalizar
+	SubPropertyOf: bim:BIMProp
+
+
+
 ObjectProperty: bim:é.momento
 	SubPropertyOf: bim:p.temporalizar
 	domain: bim:BIM
 	Annotations: bim:Info "Propriedade destinada a temporalizar: é.momento"@pt
-	Annotations: bim:Chave "d.temporalizar.110"
+	Annotations: bim:Chave "d.temporalizar.118"
 	Annotations: bim:Ação "Ação de temporalizar"@pt
 	Annotations: bim:Definição "Declara o momento teórico esperado para que aconteça um evento parcial ou intermediário. Não é concreto, senão teórico. Para eventos acontecidos utilize momento.real. O formato segue o padrão PnDTnHnMnS. Exemplo: P30DT11H30M20S é uma duração de 30 dias, 11 horas, 30 minutos e 20 segundos."@pt
 	Annotations: bim:Definición "Declara el momento teórico esperado para que ocurra un evento parcial o intermedio. No es concreto, sino teórico. Para eventos que ocurrieron, utilizar la propiedade momento.real. El formato sigue el estándar PnDTnHnMnS. Ejemplo: P30DT11H30M20S tiene una duración de 30 días, 11 horas, 30 minutos y 20 segundos."@es
@@ -57848,7 +58376,7 @@ DataProperty: bim:momento
 	SubPropertyOf: bim:d.temporalizar
 	range: xsd:dayTimeDuration
 	Annotations: bim:Info "Dado para temporalizar: momento -- Formatado como (xsd:dayTimeDuration)"@pt
-	Annotations: bim:Chave "d.temporalizar.110"
+	Annotations: bim:Chave "d.temporalizar.118"
 	Annotations: bim:Ação "Ação de temporalizar"@pt
 	Annotations: bim:Definição "Declara o momento teórico esperado para que aconteça um evento parcial ou intermediário. Não é concreto, senão teórico. Para eventos acontecidos utilize momento.real. O formato segue o padrão PnDTnHnMnS. Exemplo: P30DT11H30M20S é uma duração de 30 dias, 11 horas, 30 minutos e 20 segundos."@pt
 	Annotations: bim:Definición "Declara el momento teórico esperado para que ocurra un evento parcial o intermedio. No es concreto, sino teórico. Para eventos que ocurrieron, utilizar la propiedade momento.real. El formato sigue el estándar PnDTnHnMnS. Ejemplo: P30DT11H30M20S tiene una duración de 30 días, 11 horas, 30 minutos y 20 segundos."@es
@@ -57863,7 +58391,7 @@ ObjectProperty: bim:é.momento.teórico
 	SubPropertyOf: bim:p.temporalizar
 	domain: bim:BIM
 	Annotations: bim:Info "Propriedade destinada a temporalizar: é.momento.teórico"@pt
-	Annotations: bim:Chave "d.temporalizar.112"
+	Annotations: bim:Chave "d.temporalizar.120"
 	Annotations: bim:Ação "Ação de temporalizar"@pt
 	Annotations: bim:Definição "Declara o momento teórico esperado para que aconteça um evento parcial ou intermediário. Não é concreto, senão teórico. Para eventos acontecidos utilize momento.real. O formato segue o padrão PnDTnHnMnS. Exemplo: P30DT11H30M20S é uma duração de 30 dias, 11 horas, 30 minutos e 20 segundos."@pt
 	Annotations: bim:Definición "Declara el momento teórico esperado para que ocurra un evento parcial o intermedio. No es concreto, sino teórico. Para eventos que ocurrieron, utilizar la propiedade momento.real. El formato sigue el estándar PnDTnHnMnS. Ejemplo: P30DT11H30M20S tiene una duración de 30 días, 11 horas, 30 minutos y 20 segundos."@es
@@ -57879,11 +58407,259 @@ DataProperty: bim:momento.teórico
 	SubPropertyOf: bim:d.temporalizar
 	range: xsd:dayTimeDuration
 	Annotations: bim:Info "Dado para temporalizar: momento.teórico -- Formatado como (xsd:dayTimeDuration)"@pt
-	Annotations: bim:Chave "d.temporalizar.112"
+	Annotations: bim:Chave "d.temporalizar.120"
 	Annotations: bim:Ação "Ação de temporalizar"@pt
 	Annotations: bim:Definição "Declara o momento teórico esperado para que aconteça um evento parcial ou intermediário. Não é concreto, senão teórico. Para eventos acontecidos utilize momento.real. O formato segue o padrão PnDTnHnMnS. Exemplo: P30DT11H30M20S é uma duração de 30 dias, 11 horas, 30 minutos e 20 segundos."@pt
 	Annotations: bim:Definición "Declara el momento teórico esperado para que ocurra un evento parcial o intermedio. No es concreto, sino teórico. Para eventos que ocurrieron, utilizar la propiedade momento.real. El formato sigue el estándar PnDTnHnMnS. Ejemplo: P30DT11H30M20S tiene una duración de 30 días, 11 horas, 30 minutos y 20 segundos."@es
 	Annotations: bim:Definition "Declare the expected theoretical moment for a partial or intermediate event to occur. It is not concrete, but theoretical. For events that happen use real moment. The format follows the PnDTnHnMnS standard. Example: P30DT11H30M20S is a duration of 30 days, 11 hours, 30 minutes, and 20 seconds."@en
+
+ObjectProperty: bim:p.temporalizar
+	SubPropertyOf: bim:BIMProp
+
+
+
+ObjectProperty: bim:é.monitoramento
+	SubPropertyOf: bim:p.temporalizar
+	domain: bim:BIM
+	Annotations: bim:Info "Propriedade destinada a temporalizar: é.monitoramento"@pt
+	Annotations: bim:Chave "d.temporalizar.121"
+	Annotations: bim:Ação "Ação de temporalizar"@pt
+	Annotations: bim:Definição "Declara que se trata de um documento ou elemento que descreve o monitoramento temporal de uma situação."@pt
+	Annotations: bim:Definición "Declara que es un documento o elemento que describe la monitorización temporal de una situación."@es
+	Annotations: bim:Definition "Declare that it is a document or element that describes the temporary monitoring of a situation."@en
+	EquivalentTo: bim:é.evolução
+
+DataProperty: bim:d.temporalizar
+	SubPropertyOf: bim:BIMData
+
+
+
+DataProperty: bim:monitoramento
+	SubPropertyOf: bim:d.temporalizar
+	range: xsd:duration
+	Annotations: bim:Info "Dado para temporalizar: monitoramento -- Formatado como (xsd:duration)"@pt
+	Annotations: bim:Chave "d.temporalizar.121"
+	Annotations: bim:Ação "Ação de temporalizar"@pt
+	Annotations: bim:Definição "Declara que se trata de um documento ou elemento que descreve o monitoramento temporal de uma situação."@pt
+	Annotations: bim:Definición "Declara que es un documento o elemento que describe la monitorización temporal de una situación."@es
+	Annotations: bim:Definition "Declare that it is a document or element that describes the temporary monitoring of a situation."@en
+
+ObjectProperty: bim:p.temporalizar
+	SubPropertyOf: bim:BIMProp
+
+
+
+ObjectProperty: bim:é.monitoramento.anual
+	SubPropertyOf: bim:p.temporalizar
+	domain: bim:BIM
+	Annotations: bim:Info "Propriedade destinada a temporalizar: é.monitoramento.anual"@pt
+	Annotations: bim:Chave "d.temporalizar.122"
+	Annotations: bim:Ação "Ação de temporalizar"@pt
+	Annotations: bim:Definição "Declara que se trata de um documento ou elemento que descreve o monitoramento temporal anual de uma situação."@pt
+	Annotations: bim:Definición "Declara que es un documento o elemento que describe el seguimiento temporal anual de una situación."@es
+	Annotations: bim:Definition "Declare that it is a document or element that describes the annual temporal monitoring of a situation."@en
+	EquivalentTo: bim:é.evolução
+
+DataProperty: bim:d.temporalizar
+	SubPropertyOf: bim:BIMData
+
+
+
+DataProperty: bim:monitoramento.anual
+	SubPropertyOf: bim:d.temporalizar
+	range: xsd:duration
+	Annotations: bim:Info "Dado para temporalizar: monitoramento.anual -- Formatado como (xsd:duration)"@pt
+	Annotations: bim:Chave "d.temporalizar.122"
+	Annotations: bim:Ação "Ação de temporalizar"@pt
+	Annotations: bim:Definição "Declara que se trata de um documento ou elemento que descreve o monitoramento temporal anual de uma situação."@pt
+	Annotations: bim:Definición "Declara que es un documento o elemento que describe el seguimiento temporal anual de una situación."@es
+	Annotations: bim:Definition "Declare that it is a document or element that describes the annual temporal monitoring of a situation."@en
+
+ObjectProperty: bim:p.temporalizar
+	SubPropertyOf: bim:BIMProp
+
+
+
+ObjectProperty: bim:é.monitoramento.mensal
+	SubPropertyOf: bim:p.temporalizar
+	domain: bim:BIM
+	Annotations: bim:Info "Propriedade destinada a temporalizar: é.monitoramento.mensal"@pt
+	Annotations: bim:Chave "d.temporalizar.123"
+	Annotations: bim:Ação "Ação de temporalizar"@pt
+	Annotations: bim:Definição "Declara que se trata de um documento ou elemento que descreve o monitoramento temporal mensal de uma situação."@pt
+	Annotations: bim:Definición "Declara que es un documento o elemento que describe el seguimiento temporal mensual de una situación."@es
+	Annotations: bim:Definition "Declare that it is a document or element that describes the monthly temporal tracking of a situation."@en
+	EquivalentTo: bim:é.evolução
+
+DataProperty: bim:d.temporalizar
+	SubPropertyOf: bim:BIMData
+
+
+
+DataProperty: bim:monitoramento.mensal
+	SubPropertyOf: bim:d.temporalizar
+	range: xsd:duration
+	Annotations: bim:Info "Dado para temporalizar: monitoramento.mensal -- Formatado como (xsd:duration)"@pt
+	Annotations: bim:Chave "d.temporalizar.123"
+	Annotations: bim:Ação "Ação de temporalizar"@pt
+	Annotations: bim:Definição "Declara que se trata de um documento ou elemento que descreve o monitoramento temporal mensal de uma situação."@pt
+	Annotations: bim:Definición "Declara que es un documento o elemento que describe el seguimiento temporal mensual de una situación."@es
+	Annotations: bim:Definition "Declare that it is a document or element that describes the monthly temporal tracking of a situation."@en
+
+ObjectProperty: bim:p.temporalizar
+	SubPropertyOf: bim:BIMProp
+
+
+
+ObjectProperty: bim:é.monitoramento.quatrimestral
+	SubPropertyOf: bim:p.temporalizar
+	domain: bim:BIM
+	Annotations: bim:Info "Propriedade destinada a temporalizar: é.monitoramento.quatrimestral"@pt
+	Annotations: bim:Chave "d.temporalizar.124"
+	Annotations: bim:Ação "Ação de temporalizar"@pt
+	Annotations: bim:Definição "Declara que se trata de um documento ou elemento que descreve o monitoramento temporal quatrimestral de uma situação."@pt
+	Annotations: bim:Definición "Declara que es un documento o elemento que describe el seguimiento temporal trimestral de una situación."@es
+	Annotations: bim:Definition "Declare that it is a document or element that describes the quarterly temporal monitoring of a situation."@en
+	EquivalentTo: bim:é.evolução
+
+DataProperty: bim:d.temporalizar
+	SubPropertyOf: bim:BIMData
+
+
+
+DataProperty: bim:monitoramento.quatrimestral
+	SubPropertyOf: bim:d.temporalizar
+	range: xsd:duration
+	Annotations: bim:Info "Dado para temporalizar: monitoramento.quatrimestral -- Formatado como (xsd:duration)"@pt
+	Annotations: bim:Chave "d.temporalizar.124"
+	Annotations: bim:Ação "Ação de temporalizar"@pt
+	Annotations: bim:Definição "Declara que se trata de um documento ou elemento que descreve o monitoramento temporal quatrimestral de uma situação."@pt
+	Annotations: bim:Definición "Declara que es un documento o elemento que describe el seguimiento temporal trimestral de una situación."@es
+	Annotations: bim:Definition "Declare that it is a document or element that describes the quarterly temporal monitoring of a situation."@en
+
+ObjectProperty: bim:p.temporalizar
+	SubPropertyOf: bim:BIMProp
+
+
+
+ObjectProperty: bim:é.monitoramento.quinquenal
+	SubPropertyOf: bim:p.temporalizar
+	domain: bim:BIM
+	Annotations: bim:Info "Propriedade destinada a temporalizar: é.monitoramento.quinquenal"@pt
+	Annotations: bim:Chave "d.temporalizar.125"
+	Annotations: bim:Ação "Ação de temporalizar"@pt
+	Annotations: bim:Definição "Declara que se trata de um documento ou elemento que descreve o monitoramento temporal quinquenal de uma situação."@pt
+	Annotations: bim:Definición "Declara que es un documento o elemento que describe el seguimiento temporal de cinco años de una situación."@es
+	Annotations: bim:Definition "Declare that it is a document or element that describes the five-year monitoring of a situation."@en
+	EquivalentTo: bim:é.evolução
+
+DataProperty: bim:d.temporalizar
+	SubPropertyOf: bim:BIMData
+
+
+
+DataProperty: bim:monitoramento.quinquenal
+	SubPropertyOf: bim:d.temporalizar
+	range: xsd:duration
+	Annotations: bim:Info "Dado para temporalizar: monitoramento.quinquenal -- Formatado como (xsd:duration)"@pt
+	Annotations: bim:Chave "d.temporalizar.125"
+	Annotations: bim:Ação "Ação de temporalizar"@pt
+	Annotations: bim:Definição "Declara que se trata de um documento ou elemento que descreve o monitoramento temporal quinquenal de uma situação."@pt
+	Annotations: bim:Definición "Declara que es un documento o elemento que describe el seguimiento temporal de cinco años de una situación."@es
+	Annotations: bim:Definition "Declare that it is a document or element that describes the five-year monitoring of a situation."@en
+
+ObjectProperty: bim:p.temporalizar
+	SubPropertyOf: bim:BIMProp
+
+
+
+ObjectProperty: bim:é.monitoramento.semestral
+	SubPropertyOf: bim:p.temporalizar
+	domain: bim:BIM
+	Annotations: bim:Info "Propriedade destinada a temporalizar: é.monitoramento.semestral"@pt
+	Annotations: bim:Chave "d.temporalizar.126"
+	Annotations: bim:Ação "Ação de temporalizar"@pt
+	Annotations: bim:Definição "Declara que se trata de um documento ou elemento que descreve o monitoramento temporal semestral de uma situação."@pt
+	Annotations: bim:Definición "Declara que es un documento o elemento que describe el seguimiento temporal semestral de una situación."@es
+	Annotations: bim:Definition "Declare that it is a document or element that describes the semiannual temporal monitoring of a situation."@en
+	EquivalentTo: bim:é.evolução
+
+DataProperty: bim:d.temporalizar
+	SubPropertyOf: bim:BIMData
+
+
+
+DataProperty: bim:monitoramento.semestral
+	SubPropertyOf: bim:d.temporalizar
+	range: xsd:duration
+	Annotations: bim:Info "Dado para temporalizar: monitoramento.semestral -- Formatado como (xsd:duration)"@pt
+	Annotations: bim:Chave "d.temporalizar.126"
+	Annotations: bim:Ação "Ação de temporalizar"@pt
+	Annotations: bim:Definição "Declara que se trata de um documento ou elemento que descreve o monitoramento temporal semestral de uma situação."@pt
+	Annotations: bim:Definición "Declara que es un documento o elemento que describe el seguimiento temporal semestral de una situación."@es
+	Annotations: bim:Definition "Declare that it is a document or element that describes the semiannual temporal monitoring of a situation."@en
+
+ObjectProperty: bim:p.temporalizar
+	SubPropertyOf: bim:BIMProp
+
+
+
+ObjectProperty: bim:é.monitoramento.temporal
+	SubPropertyOf: bim:p.temporalizar
+	domain: bim:BIM
+	Annotations: bim:Info "Propriedade destinada a temporalizar: é.monitoramento.temporal"@pt
+	Annotations: bim:Chave "d.temporalizar.127"
+	Annotations: bim:Ação "Ação de temporalizar"@pt
+	Annotations: bim:Definição "Declara que se trata de um documento ou elemento que descreve o monitoramento temporal de uma situação."@pt
+	Annotations: bim:Definición "Declara que es un documento o elemento que describe la monitorización temporal de una situación."@es
+	Annotations: bim:Definition "Declare that it is a document or element that describes the temporary monitoring of a situation."@en
+	EquivalentTo: bim:é.evolução
+
+DataProperty: bim:d.temporalizar
+	SubPropertyOf: bim:BIMData
+
+
+
+DataProperty: bim:monitoramento.temporal
+	SubPropertyOf: bim:d.temporalizar
+	range: xsd:duration
+	Annotations: bim:Info "Dado para temporalizar: monitoramento.temporal -- Formatado como (xsd:duration)"@pt
+	Annotations: bim:Chave "d.temporalizar.127"
+	Annotations: bim:Ação "Ação de temporalizar"@pt
+	Annotations: bim:Definição "Declara que se trata de um documento ou elemento que descreve o monitoramento temporal de uma situação."@pt
+	Annotations: bim:Definición "Declara que es un documento o elemento que describe la monitorización temporal de una situación."@es
+	Annotations: bim:Definition "Declare that it is a document or element that describes the temporary monitoring of a situation."@en
+
+ObjectProperty: bim:p.temporalizar
+	SubPropertyOf: bim:BIMProp
+
+
+
+ObjectProperty: bim:é.monitoramento.trimestral
+	SubPropertyOf: bim:p.temporalizar
+	domain: bim:BIM
+	Annotations: bim:Info "Propriedade destinada a temporalizar: é.monitoramento.trimestral"@pt
+	Annotations: bim:Chave "d.temporalizar.128"
+	Annotations: bim:Ação "Ação de temporalizar"@pt
+	Annotations: bim:Definição "Declara que se trata de um documento ou elemento que descreve o monitoramento temporal trimestral de uma situação."@pt
+	Annotations: bim:Definición "Declara que es un documento o elemento que describe el seguimiento temporal trimestral de una situación."@es
+	Annotations: bim:Definition "Declare that it is a document or element that describes the quarterly temporal monitoring of a situation."@en
+	EquivalentTo: bim:é.evolução
+
+DataProperty: bim:d.temporalizar
+	SubPropertyOf: bim:BIMData
+
+
+
+DataProperty: bim:monitoramento.trimestral
+	SubPropertyOf: bim:d.temporalizar
+	range: xsd:duration
+	Annotations: bim:Info "Dado para temporalizar: monitoramento.trimestral -- Formatado como (xsd:duration)"@pt
+	Annotations: bim:Chave "d.temporalizar.128"
+	Annotations: bim:Ação "Ação de temporalizar"@pt
+	Annotations: bim:Definição "Declara que se trata de um documento ou elemento que descreve o monitoramento temporal trimestral de uma situação."@pt
+	Annotations: bim:Definición "Declara que es un documento o elemento que describe el seguimiento temporal trimestral de una situación."@es
+	Annotations: bim:Definition "Declare that it is a document or element that describes the quarterly temporal monitoring of a situation."@en
 
 ObjectProperty: bim:p.ter
 	SubPropertyOf: bim:BIMProp
@@ -61511,5 +62287,5 @@ DataProperty: bim:zona.pública
 
 #################################################################
 ##  Fim da Ontologia NBR15965_3E
-##  Criada em 30/11/2026 8:41:10
+##  Criada em 01/12/2026 8:04:13
 #################################################################
