@@ -26,7 +26,7 @@
 	  bim:Info "Norma-Referência-02: -"@pt ;
 	  bim:Info "Norma-Referência-03: -"@pt ;
 	  bim:Info "Observações: Caderno SomaSUS elaborado pelo Sistema Único de Saúde"@pt ;
-	  bim:Info "DataHora: 01/12/2026 12:00:27"@pt ;
+	  bim:Info "DataHora: 01/12/2026 12:09:55"@pt ;
 	  bim:Info "Advertência: -"@pt ;
 	  bim:Info "Aviso: -"@pt ;
 	  bim:Info "Alert: -"@pt ;
@@ -10982,7 +10982,7 @@ bim:EQU.511  rdf:type  owl:NamedIndividual , bim:SUS.Equipamento ;
      bim:tipo.revit   "[ Tipo utilizado ]" ;
      bim:classe.ifc   "[ IfcMedicalDevice ]"  . 
 
-bim:EQU.512  rdf:type  owl:NamedIndividual , bim:SUS.Mobília.de.Saúde ;
+bim:EQU.512  rdf:type  owl:NamedIndividual , bim:-2146826259 ;
      bim:é.pertencente.a   bim:Equipamentos.SUS ;
      bim:é.mobiliário.médico   bim:MOB.MAC ;
      bim:é.pertencente.a   bim:Med.Mobília ;
@@ -11111,36 +11111,6 @@ bim:EQU.519  rdf:type  owl:NamedIndividual , bim:SUS.Dispositivo ;
      bim:categoria.revit   "[ OST_MedicalEquipment , OST_NurseCallDevices ]" ;
      bim:tipo.revit   "[ Tipo utilizado ]" ;
      bim:classe.ifc   "[ IfcMedicalDevice ]"  . 
-
-bim:API_Ambiente  rdf:type  owl:NamedIndividual , bim:Função.Filtro ;
-     bim:subtema   "Elementos Ambientes" ;
-     bim:tema   "API" ;
-     bim:método.revit   "[ Ambientes ]" ;
-     bim:descrição   "Individuo indicador de método API para selecionar ambientes do projeto"  . 
-
-bim:API_Andar  rdf:type  owl:NamedIndividual , bim:Função.Filtro ;
-     bim:subtema   "Elementos Andares" ;
-     bim:tema   "API" ;
-     bim:método.revit   "[ Pavimentos ]" ;
-     bim:descrição   "Individuo indicador de método API para selecionar andares do projeto"  . 
-
-bim:API_Instância  rdf:type  owl:NamedIndividual , bim:Função.Filtro ;
-     bim:subtema   "Elementos Instanciados" ;
-     bim:tema   "API" ;
-     bim:método.revit   "[ Elementos ]" ;
-     bim:descrição   "Individuo indicador de método API para selecionar instâncias do projeto"  . 
-
-bim:API_Simbolo  rdf:type  owl:NamedIndividual , bim:Função.Filtro ;
-     bim:subtema   "Elementos Tipificados" ;
-     bim:tema   "API" ;
-     bim:método.revit   "[ Tipos ]" ;
-     bim:descrição   "Individuo indicador de método API para selecionar elementos tipificados do projeto"  . 
-
-bim:API_Material  rdf:type  owl:NamedIndividual , bim:Função.Filtro ;
-     bim:subtema   "Elementos Materiais" ;
-     bim:tema   "API" ;
-     bim:método.revit   "[ Materiais ]" ;
-     bim:descrição   "Individuo indicador de método API para selecionar materiais do projeto"  . 
 
 #################################################################
 #     Propriedades de Objetos e Dados em Turtle                  
@@ -18726,34 +18696,6 @@ bim:realizado.com   rdf:type  owl:DatatypeProperty ;
                     bim:Ação                "Ação de catalogar" ; 
                     bim:Definição           "Declara que se trata de uma ação realizada com algum elemento, por exemplo, um voo de drone realizado com um drone específico. "@pt ; 
                     bim:Definición          "Declara que es una acción realizada con algún elemento, por ejemplo, un vuelo de dron realizado con un dron específico."@es ; bim:Definition          "Declare that it is an action carried out with some element, for example, a drone flight carried out with a specific drone."@en ; . 
-
-
-bim:p.catalogar   rdf:type  owl:ObjectProperty ; 
-                    rdfs:subPropertyOf      bim:BIMProp ; . 
-
-
-bim:é.subtema   rdf:type  owl:ObjectProperty ; 
-                    rdfs:subPropertyOf      bim:p.catalogar ; 
-                    rdfs:domain             bim:BIM ; 
-                    rdfs:label              "Propriedade destinada a catalogar: é.subtema" ; 
-                    bim:Chave               "d.catalogar.137" ; 
-                    bim:Ação                "Ação de catalogar" ; 
-                    bim:Definição           "Declara o Subtema definido pelo fabricante de um determinado produto ou de um determinado tema. "@pt ; 
-                    bim:Definición          "Declara el Subtema definido por el fabricante de un producto o tema concreto."@es ; bim:Definition          "Declare the Sub-theme defined by the manufacturer of a particular product or a particular theme."@en ; . 
-
-
-bim:d.catalogar   rdf:type  owl:DatatypeProperty ; 
-                    rdfs:subPropertyOf      bim:BIMData ; . 
-
-
-bim:subtema   rdf:type  owl:DatatypeProperty ; 
-                    rdfs:subPropertyOf      bim:d.catalogar ; 
-                    rdfs:range               [rdf:type rdfs:Datatype ; owl:unionOf ( rdfs:Literalxsd:string) ]  ; 
-                    rdfs:label              " [rdf:type rdfs:Datatype ; owl:unionOf ( Dado para catalogar: subtema -- Formatado como (rdfs:Literalxsd:string)) ] " ; 
-                    bim:Chave               "d.catalogar.137" ; 
-                    bim:Ação                "Ação de catalogar" ; 
-                    bim:Definição           "Declara o Subtema definido pelo fabricante de um determinado produto ou de um determinado tema. "@pt ; 
-                    bim:Definición          "Declara el Subtema definido por el fabricante de un producto o tema concreto."@es ; bim:Definition          "Declare the Sub-theme defined by the manufacturer of a particular product or a particular theme."@en ; . 
 
 
 bim:p.catalogar   rdf:type  owl:ObjectProperty ; 
@@ -59432,5 +59374,5 @@ bim:zona.pública   rdf:type  owl:DatatypeProperty ;
 
 #################################################################
 ##  Fim da Ontologia SomaSUS_2Q
-##  Criada em 01/12/2026 12:00:40
+##  Criada em 01/12/2026 12:10:10
 #################################################################
