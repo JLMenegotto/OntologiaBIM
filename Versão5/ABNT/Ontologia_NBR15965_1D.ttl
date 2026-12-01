@@ -26,7 +26,7 @@
 	  bim:Info "Norma-Referência-02: -"@pt ;
 	  bim:Info "Norma-Referência-03: -"@pt ;
 	  bim:Info "Observações: Sistema de classificação ABNT da construção para BIM"@pt ;
-	  bim:Info "DataHora: 01/12/2026 8:02:50"@pt ;
+	  bim:Info "DataHora: 01/12/2026 14:34:16"@pt ;
 	  bim:Info "Advertência: A Norma foi elaborada pela Comissão de Estudo Especial de Modelagem da Informação da Construção (BIM) ABNT/CEE-134"@pt ;
 	  bim:Info "Aviso: El Estándar fue preparado por el Comité Especial de Estudio sobre Modelado de Información de Edificación (BIM) ABNT/CEE-134"@es ;
 	  bim:Info "Alert: The Standard was prepared by the Special Committee of Studies on Building Information Modeling (BIM) ABNT/CEE-134"@en ;
@@ -179,12 +179,44 @@ bim:Erro.Inespecífico rdf:type  owl:Class  ;
 bim:Erro rdf:type  owl:Class  ;
       rdfs:subClassOf  bim:Erro.Inespecífico ;
       rdfs:label  "Erro"@pt ;
-      bim:Definição   "Classe que aponta um erro inespecífico ou não catalogado do projeto."@pt ;
-      bim:Definición  "Clase que apunta a un error no especificado o no catalogado del proyecto."@es ;
-      bim:Definition  "Class that points to an unspecified or uncataloged error of the project."@en ;
+      bim:Definição   "Classe que aponta um erro que não está catalogado na ontologia."@pt ;
+      bim:Definición  "Clase que apunta a un error que no está catalogado en la ontología."@es ;
+      bim:Definition  "Class that points to an error that is not cataloged in the ontology."@en ;
       bim:Natureza    "Errados"@pt ;
       bim:Espécie     "Tipos de Erros"@pt ;
       bim:Tema        "Erro Inespecífico"@pt ;
+      bim:Disciplina  "Interdisciplinar"@pt ;
+      bim:Chave       "Key-GER-1"@pt  . 
+
+
+bim:Conceitos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:BIM  . 
+
+
+bim:Errados rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Conceitos ;
+      rdfs:label  "Errados"@pt  . 
+
+
+bim:Tipos.de.Erros rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Errados ;
+      rdfs:label  "Tipos.de.Erros"@pt  . 
+
+
+bim:Erro.de.Preenchimento rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Tipos.de.Erros ;
+      rdfs:label  "Erro de Preenchimento"@pt  . 
+
+
+bim:Falta.Código rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Erro.de.Preenchimento ;
+      rdfs:label  "Falta Código"@pt ;
+      bim:Definição   "Classe que aponta um erro de preenchimento de código faltante ou errado."@pt ;
+      bim:Definición  "Clase que apunta a un error de finalización de código faltante o incorrecto."@es ;
+      bim:Definition  "Class that points to a missing or incorrect code completion error."@en ;
+      bim:Natureza    "Errados"@pt ;
+      bim:Espécie     "Tipos de Erros"@pt ;
+      bim:Tema        "Erro de Preenchimento"@pt ;
       bim:Disciplina  "Interdisciplinar"@pt ;
       bim:Chave       "Key-GER-2"@pt  . 
 
@@ -211,9 +243,9 @@ bim:Erro.de.Preenchimento rdf:type  owl:Class  ;
 bim:Falta.Data rdf:type  owl:Class  ;
       rdfs:subClassOf  bim:Erro.de.Preenchimento ;
       rdfs:label  "Falta Data"@pt ;
-      bim:Definição   "Classe que aponta um erro de preenchimanro como Falta de Data."@pt ;
-      bim:Definición  "Clase que apunta a un error de relleno como Fecha faltante."@es ;
-      bim:Definition  "Class that points to a filler error such as Missing Date."@en ;
+      bim:Definição   "Classe que aponta um erro de preenchimento de falta de data."@pt ;
+      bim:Definición  "Clase que apunta a una fecha de ausencia de error de relleno."@es ;
+      bim:Definition  "Class that points to a date missing fill error."@en ;
       bim:Natureza    "Errados"@pt ;
       bim:Espécie     "Tipos de Erros"@pt ;
       bim:Tema        "Erro de Preenchimento"@pt ;
@@ -240,12 +272,12 @@ bim:Erro.de.Preenchimento rdf:type  owl:Class  ;
       rdfs:label  "Erro de Preenchimento"@pt  . 
 
 
-bim:Falta.Unidade rdf:type  owl:Class  ;
+bim:Falta.Nome rdf:type  owl:Class  ;
       rdfs:subClassOf  bim:Erro.de.Preenchimento ;
-      rdfs:label  "Falta Unidade"@pt ;
-      bim:Definição   "Classe que aponta um erro de preenchimanro como Falta Unidade."@pt ;
-      bim:Definición  "Clase que apunta a un error de relleno como Unidad Faltante."@es ;
-      bim:Definition  "Class that points to a fill error as Missing Unit."@en ;
+      rdfs:label  "Falta Nome"@pt ;
+      bim:Definição   "Classe que aponta um erro de preenchimento de nome faltante ou errado."@pt ;
+      bim:Definición  "Clase que apunta a un error de relleno de nombre faltante o incorrecto."@es ;
+      bim:Definition  "Class that points to a missing or incorrect name filling error."@en ;
       bim:Natureza    "Errados"@pt ;
       bim:Espécie     "Tipos de Erros"@pt ;
       bim:Tema        "Erro de Preenchimento"@pt ;
@@ -272,12 +304,12 @@ bim:Erro.de.Preenchimento rdf:type  owl:Class  ;
       rdfs:label  "Erro de Preenchimento"@pt  . 
 
 
-bim:Falta.Valor rdf:type  owl:Class  ;
+bim:Falta.Unidade rdf:type  owl:Class  ;
       rdfs:subClassOf  bim:Erro.de.Preenchimento ;
-      rdfs:label  "Falta Valor"@pt ;
-      bim:Definição   "Classe que aponta um erro de preenchimanro como Falta Valor."@pt ;
-      bim:Definición  "Clase que apunta a un error de relleno como Valor Faltante."@es ;
-      bim:Definition  "Class that points to a fill error as Missing Value."@en ;
+      rdfs:label  "Falta Unidade"@pt ;
+      bim:Definição   "Classe que aponta um erro de preenchimento de falta de unidade."@pt ;
+      bim:Definición  "Clase que apunta a un error de relleno de unidades."@es ;
+      bim:Definition  "Class that points to a unit fill error."@en ;
       bim:Natureza    "Errados"@pt ;
       bim:Espécie     "Tipos de Erros"@pt ;
       bim:Tema        "Erro de Preenchimento"@pt ;
@@ -299,22 +331,118 @@ bim:Tipos.de.Erros rdf:type  owl:Class  ;
       rdfs:label  "Tipos.de.Erros"@pt  . 
 
 
-bim:Erro.de.Projeto rdf:type  owl:Class  ;
+bim:Erro.de.Preenchimento rdf:type  owl:Class  ;
       rdfs:subClassOf  bim:Tipos.de.Erros ;
-      rdfs:label  "Erro de Projeto"@pt  . 
+      rdfs:label  "Erro de Preenchimento"@pt  . 
 
 
-bim:Erro.Acabamento rdf:type  owl:Class  ;
-      rdfs:subClassOf  bim:Erro.de.Projeto ;
-      rdfs:label  "Erro Acabamento"@pt ;
-      bim:Definição   "Classe que aponta um erro de projeto relacionado com questões de Acabamentos."@pt ;
-      bim:Definición  "Clase que apunta a un error de diseño relacionado con problemas de acabado."@es ;
-      bim:Definition  "Class that points to a design error related to Finishing issues."@en ;
+bim:Falta.Valor rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Erro.de.Preenchimento ;
+      rdfs:label  "Falta Valor"@pt ;
+      bim:Definição   "Classe que aponta um erro de preenchimento de falta de valor."@pt ;
+      bim:Definición  "Clase que apunta a un error de relleno de valor faltante."@es ;
+      bim:Definition  "Class that points to a missing value fill error."@en ;
       bim:Natureza    "Errados"@pt ;
       bim:Espécie     "Tipos de Erros"@pt ;
-      bim:Tema        "Erro de Projeto"@pt ;
+      bim:Tema        "Erro de Preenchimento"@pt ;
       bim:Disciplina  "Interdisciplinar"@pt ;
       bim:Chave       "Key-GER-6"@pt  . 
+
+
+bim:Conceitos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:BIM  . 
+
+
+bim:Errados rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Conceitos ;
+      rdfs:label  "Errados"@pt  . 
+
+
+bim:Tipos.de.Erros rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Errados ;
+      rdfs:label  "Tipos.de.Erros"@pt  . 
+
+
+bim:Erro.de.Posicionamento rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Tipos.de.Erros ;
+      rdfs:label  "Erro de Posicionamento"@pt  . 
+
+
+bim:Falta.Altimetria rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Erro.de.Posicionamento ;
+      rdfs:label  "Falta Altimetria"@pt ;
+      bim:Definição   "Classe que aponta um erro de posicionamento geográfico em altimetria. Análises energética, solar logística etc. comprometidas."@pt ;
+      bim:Definición  "Clase que indica un error de posicionamiento geográfico en altimetría. Análisis de energía, solar, logística, etc. comprometidos."@es ;
+      bim:Definition  "Class indicating a geographic positioning error in altimetry. Energy, solar, logistics, etc. analyses compromised."@en ;
+      bim:Natureza    "Errados"@pt ;
+      bim:Espécie     "Tipos de Erros"@pt ;
+      bim:Tema        "Erro de Posicionamento"@pt ;
+      bim:Disciplina  "Interdisciplinar"@pt ;
+      bim:Chave       "Key-GER-7"@pt  . 
+
+
+bim:Conceitos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:BIM  . 
+
+
+bim:Errados rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Conceitos ;
+      rdfs:label  "Errados"@pt  . 
+
+
+bim:Tipos.de.Erros rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Errados ;
+      rdfs:label  "Tipos.de.Erros"@pt  . 
+
+
+bim:Erro.de.Posicionamento rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Tipos.de.Erros ;
+      rdfs:label  "Erro de Posicionamento"@pt  . 
+
+
+bim:Falta.Geolocalizar rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Erro.de.Posicionamento ;
+      rdfs:label  "Falta Geolocalizar"@pt ;
+      bim:Definição   "Classe que aponta um erro de posicionamento geográfico. Análises energética, solar logística etc. comprometidas."@pt ;
+      bim:Definición  "Clase que indica un error de posicionamiento geográfico. Análisis de energía, solar, logística, etc., comprometidos."@es ;
+      bim:Definition  "Class indicating a geographic positioning error. Energy, solar, logistics, etc. analyses compromised."@en ;
+      bim:Natureza    "Errados"@pt ;
+      bim:Espécie     "Tipos de Erros"@pt ;
+      bim:Tema        "Erro de Posicionamento"@pt ;
+      bim:Disciplina  "Interdisciplinar"@pt ;
+      bim:Chave       "Key-GER-8"@pt  . 
+
+
+bim:Conceitos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:BIM  . 
+
+
+bim:Errados rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Conceitos ;
+      rdfs:label  "Errados"@pt  . 
+
+
+bim:Tipos.de.Erros rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Errados ;
+      rdfs:label  "Tipos.de.Erros"@pt  . 
+
+
+bim:Erro.de.Posicionamento rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Tipos.de.Erros ;
+      rdfs:label  "Erro de Posicionamento"@pt  . 
+
+
+bim:Falta.Orientar rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Erro.de.Posicionamento ;
+      rdfs:label  "Falta Orientar"@pt ;
+      bim:Definição   "Classe que aponta um erro de posicionamento de orientação respecto ao Norte. Análises energética, solar logística etc. comprometidas."@pt ;
+      bim:Definición  "Clase que indica un error de posicionamiento de orientación respecto al Norte. Análisis de energía, solar, logística, etc., comprometidos."@es ;
+      bim:Definition  "Class indicating a orientation positioning error relative to the North. Energy, solar, logistics, etc. analyses compromised."@en ;
+      bim:Natureza    "Errados"@pt ;
+      bim:Espécie     "Tipos de Erros"@pt ;
+      bim:Tema        "Erro de Posicionamento"@pt ;
+      bim:Disciplina  "Interdisciplinar"@pt ;
+      bim:Chave       "Key-GER-9"@pt  . 
 
 
 bim:Conceitos rdf:type  owl:Class  ;
@@ -346,7 +474,7 @@ bim:Erro.Arquitetônico rdf:type  owl:Class  ;
       bim:Espécie     "Tipos de Erros"@pt ;
       bim:Tema        "Erro de Projeto"@pt ;
       bim:Disciplina  "Interdisciplinar"@pt ;
-      bim:Chave       "Key-GER-7"@pt  . 
+      bim:Chave       "Key-GER-10"@pt  . 
 
 
 bim:Conceitos rdf:type  owl:Class  ;
@@ -368,9 +496,41 @@ bim:Erro.de.Projeto rdf:type  owl:Class  ;
       rdfs:label  "Erro de Projeto"@pt  . 
 
 
-bim:Erro.Circulação rdf:type  owl:Class  ;
+bim:Erro.de.Acabamento rdf:type  owl:Class  ;
       rdfs:subClassOf  bim:Erro.de.Projeto ;
-      rdfs:label  "Erro Circulação"@pt ;
+      rdfs:label  "Erro de Acabamento"@pt ;
+      bim:Definição   "Classe que aponta um erro de projeto relacionado com questões de Acabamentos."@pt ;
+      bim:Definición  "Clase que apunta a un error de diseño relacionado con problemas de acabado."@es ;
+      bim:Definition  "Class that points to a design error related to Finishing issues."@en ;
+      bim:Natureza    "Errados"@pt ;
+      bim:Espécie     "Tipos de Erros"@pt ;
+      bim:Tema        "Erro de Projeto"@pt ;
+      bim:Disciplina  "Interdisciplinar"@pt ;
+      bim:Chave       "Key-GER-11"@pt  . 
+
+
+bim:Conceitos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:BIM  . 
+
+
+bim:Errados rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Conceitos ;
+      rdfs:label  "Errados"@pt  . 
+
+
+bim:Tipos.de.Erros rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Errados ;
+      rdfs:label  "Tipos.de.Erros"@pt  . 
+
+
+bim:Erro.de.Projeto rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Tipos.de.Erros ;
+      rdfs:label  "Erro de Projeto"@pt  . 
+
+
+bim:Erro.de.Circulação rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Erro.de.Projeto ;
+      rdfs:label  "Erro de Circulação"@pt ;
       bim:Definição   "Classe que aponta um erro de projeto relacionado com questões de Circulações."@pt ;
       bim:Definición  "Clase que apunta a un error de diseño relacionado con problemas de circulación."@es ;
       bim:Definition  "Class that points to a design error related to Circulation issues."@en ;
@@ -378,7 +538,7 @@ bim:Erro.Circulação rdf:type  owl:Class  ;
       bim:Espécie     "Tipos de Erros"@pt ;
       bim:Tema        "Erro de Projeto"@pt ;
       bim:Disciplina  "Interdisciplinar"@pt ;
-      bim:Chave       "Key-GER-8"@pt  . 
+      bim:Chave       "Key-GER-12"@pt  . 
 
 
 bim:Conceitos rdf:type  owl:Class  ;
@@ -400,9 +560,9 @@ bim:Erro.de.Projeto rdf:type  owl:Class  ;
       rdfs:label  "Erro de Projeto"@pt  . 
 
 
-bim:Erro.Equipamento rdf:type  owl:Class  ;
+bim:Erro.de.Equipamento rdf:type  owl:Class  ;
       rdfs:subClassOf  bim:Erro.de.Projeto ;
-      rdfs:label  "Erro Equipamento"@pt ;
+      rdfs:label  "Erro de Equipamento"@pt ;
       bim:Definição   "Classe que aponta um erro de projeto relacionado com questões de Equipamentos."@pt ;
       bim:Definición  "Clase que apunta a un error de diseño relacionado con problemas de equipo."@es ;
       bim:Definition  "Class that points to a design error related to Equipment issues."@en ;
@@ -410,7 +570,135 @@ bim:Erro.Equipamento rdf:type  owl:Class  ;
       bim:Espécie     "Tipos de Erros"@pt ;
       bim:Tema        "Erro de Projeto"@pt ;
       bim:Disciplina  "Interdisciplinar"@pt ;
-      bim:Chave       "Key-GER-9"@pt  . 
+      bim:Chave       "Key-GER-13"@pt  . 
+
+
+bim:Conceitos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:BIM  . 
+
+
+bim:Errados rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Conceitos ;
+      rdfs:label  "Errados"@pt  . 
+
+
+bim:Tipos.de.Erros rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Errados ;
+      rdfs:label  "Tipos.de.Erros"@pt  . 
+
+
+bim:Erro.de.Projeto rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Tipos.de.Erros ;
+      rdfs:label  "Erro de Projeto"@pt  . 
+
+
+bim:Erro.de.Implantação rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Erro.de.Projeto ;
+      rdfs:label  "Erro de Implantação"@pt ;
+      bim:Definição   "Classe que aponta um erro de projeto relacionado com questões de Implantação."@pt ;
+      bim:Definición  "Clase que apunta a un error de proyecto relacionado con problemas de despliegue."@es ;
+      bim:Definition  "Class that points to a project error related to Deployment issues."@en ;
+      bim:Natureza    "Errados"@pt ;
+      bim:Espécie     "Tipos de Erros"@pt ;
+      bim:Tema        "Erro de Projeto"@pt ;
+      bim:Disciplina  "Interdisciplinar"@pt ;
+      bim:Chave       "Key-GER-14"@pt  . 
+
+
+bim:Conceitos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:BIM  . 
+
+
+bim:Errados rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Conceitos ;
+      rdfs:label  "Errados"@pt  . 
+
+
+bim:Tipos.de.Erros rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Errados ;
+      rdfs:label  "Tipos.de.Erros"@pt  . 
+
+
+bim:Erro.de.Projeto rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Tipos.de.Erros ;
+      rdfs:label  "Erro de Projeto"@pt  . 
+
+
+bim:Erro.de.Instalações rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Erro.de.Projeto ;
+      rdfs:label  "Erro de Instalações"@pt ;
+      bim:Definição   "Classe que aponta um erro de projeto relacionado com questões de Instalações."@pt ;
+      bim:Definición  "Clase que apunta a un error de diseño relacionado con problemas de Instalaciones."@es ;
+      bim:Definition  "Class that points to a design error related to Installations issues."@en ;
+      bim:Natureza    "Errados"@pt ;
+      bim:Espécie     "Tipos de Erros"@pt ;
+      bim:Tema        "Erro de Projeto"@pt ;
+      bim:Disciplina  "Interdisciplinar"@pt ;
+      bim:Chave       "Key-GER-15"@pt  . 
+
+
+bim:Conceitos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:BIM  . 
+
+
+bim:Errados rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Conceitos ;
+      rdfs:label  "Errados"@pt  . 
+
+
+bim:Tipos.de.Erros rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Errados ;
+      rdfs:label  "Tipos.de.Erros"@pt  . 
+
+
+bim:Erro.de.Projeto rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Tipos.de.Erros ;
+      rdfs:label  "Erro de Projeto"@pt  . 
+
+
+bim:Erro.de.Mobiliário rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Erro.de.Projeto ;
+      rdfs:label  "Erro de Mobiliário"@pt ;
+      bim:Definição   "Classe que aponta um erro de projeto relacionado com questões de Mobiliário."@pt ;
+      bim:Definición  "Clase que señala un error de diseño relacionado con problemas de muebles."@es ;
+      bim:Definition  "Class that points out a design error related to furniture issues."@en ;
+      bim:Natureza    "Errados"@pt ;
+      bim:Espécie     "Tipos de Erros"@pt ;
+      bim:Tema        "Erro de Projeto"@pt ;
+      bim:Disciplina  "Interdisciplinar"@pt ;
+      bim:Chave       "Key-GER-16"@pt  . 
+
+
+bim:Conceitos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:BIM  . 
+
+
+bim:Errados rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Conceitos ;
+      rdfs:label  "Errados"@pt  . 
+
+
+bim:Tipos.de.Erros rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Errados ;
+      rdfs:label  "Tipos.de.Erros"@pt  . 
+
+
+bim:Erro.de.Projeto rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Tipos.de.Erros ;
+      rdfs:label  "Erro de Projeto"@pt  . 
+
+
+bim:Erro.de.Segurança rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Erro.de.Projeto ;
+      rdfs:label  "Erro de Segurança"@pt ;
+      bim:Definição   "Classe que aponta um erro de projeto relacionado com questões Segurança (Incêndio, Risco de queda, etc.)."@pt ;
+      bim:Definición  "Clase que apunta a un error de diseño relacionado con problemas de seguridad (incendio, riesgo de caída, etc.)."@es ;
+      bim:Definition  "Class that points to a design error related to Safety issues (Fire, Risk of falling, etc.)."@en ;
+      bim:Natureza    "Errados"@pt ;
+      bim:Espécie     "Tipos de Erros"@pt ;
+      bim:Tema        "Erro de Projeto"@pt ;
+      bim:Disciplina  "Interdisciplinar"@pt ;
+      bim:Chave       "Key-GER-17"@pt  . 
 
 
 bim:Conceitos rdf:type  owl:Class  ;
@@ -442,7 +730,7 @@ bim:Erro.Estrutural rdf:type  owl:Class  ;
       bim:Espécie     "Tipos de Erros"@pt ;
       bim:Tema        "Erro de Projeto"@pt ;
       bim:Disciplina  "Interdisciplinar"@pt ;
-      bim:Chave       "Key-GER-10"@pt  . 
+      bim:Chave       "Key-GER-18"@pt  . 
 
 
 bim:Conceitos rdf:type  owl:Class  ;
@@ -474,71 +762,7 @@ bim:Erro.Funcional rdf:type  owl:Class  ;
       bim:Espécie     "Tipos de Erros"@pt ;
       bim:Tema        "Erro de Projeto"@pt ;
       bim:Disciplina  "Interdisciplinar"@pt ;
-      bim:Chave       "Key-GER-11"@pt  . 
-
-
-bim:Conceitos rdf:type  owl:Class  ;
-      rdfs:subClassOf  bim:BIM  . 
-
-
-bim:Errados rdf:type  owl:Class  ;
-      rdfs:subClassOf  bim:Conceitos ;
-      rdfs:label  "Errados"@pt  . 
-
-
-bim:Tipos.de.Erros rdf:type  owl:Class  ;
-      rdfs:subClassOf  bim:Errados ;
-      rdfs:label  "Tipos.de.Erros"@pt  . 
-
-
-bim:Erro.de.Projeto rdf:type  owl:Class  ;
-      rdfs:subClassOf  bim:Tipos.de.Erros ;
-      rdfs:label  "Erro de Projeto"@pt  . 
-
-
-bim:Erro.Implantação rdf:type  owl:Class  ;
-      rdfs:subClassOf  bim:Erro.de.Projeto ;
-      rdfs:label  "Erro Implantação"@pt ;
-      bim:Definição   "Classe que aponta um erro de projeto relacionado com questões de Implantação."@pt ;
-      bim:Definición  "Clase que apunta a un error de proyecto relacionado con problemas de despliegue."@es ;
-      bim:Definition  "Class that points to a project error related to Deployment issues."@en ;
-      bim:Natureza    "Errados"@pt ;
-      bim:Espécie     "Tipos de Erros"@pt ;
-      bim:Tema        "Erro de Projeto"@pt ;
-      bim:Disciplina  "Interdisciplinar"@pt ;
-      bim:Chave       "Key-GER-12"@pt  . 
-
-
-bim:Conceitos rdf:type  owl:Class  ;
-      rdfs:subClassOf  bim:BIM  . 
-
-
-bim:Errados rdf:type  owl:Class  ;
-      rdfs:subClassOf  bim:Conceitos ;
-      rdfs:label  "Errados"@pt  . 
-
-
-bim:Tipos.de.Erros rdf:type  owl:Class  ;
-      rdfs:subClassOf  bim:Errados ;
-      rdfs:label  "Tipos.de.Erros"@pt  . 
-
-
-bim:Erro.de.Projeto rdf:type  owl:Class  ;
-      rdfs:subClassOf  bim:Tipos.de.Erros ;
-      rdfs:label  "Erro de Projeto"@pt  . 
-
-
-bim:Erro.Instalações rdf:type  owl:Class  ;
-      rdfs:subClassOf  bim:Erro.de.Projeto ;
-      rdfs:label  "Erro Instalações"@pt ;
-      bim:Definição   "Classe que aponta um erro de projeto relacionado com questões de Instalações."@pt ;
-      bim:Definición  "Clase que apunta a un error de diseño relacionado con problemas de Instalaciones."@es ;
-      bim:Definition  "Class that points to a design error related to Installations issues."@en ;
-      bim:Natureza    "Errados"@pt ;
-      bim:Espécie     "Tipos de Erros"@pt ;
-      bim:Tema        "Erro de Projeto"@pt ;
-      bim:Disciplina  "Interdisciplinar"@pt ;
-      bim:Chave       "Key-GER-13"@pt  . 
+      bim:Chave       "Key-GER-19"@pt  . 
 
 
 bim:Conceitos rdf:type  owl:Class  ;
@@ -570,39 +794,7 @@ bim:Erro.Legal rdf:type  owl:Class  ;
       bim:Espécie     "Tipos de Erros"@pt ;
       bim:Tema        "Erro de Projeto"@pt ;
       bim:Disciplina  "Interdisciplinar"@pt ;
-      bim:Chave       "Key-GER-14"@pt  . 
-
-
-bim:Conceitos rdf:type  owl:Class  ;
-      rdfs:subClassOf  bim:BIM  . 
-
-
-bim:Errados rdf:type  owl:Class  ;
-      rdfs:subClassOf  bim:Conceitos ;
-      rdfs:label  "Errados"@pt  . 
-
-
-bim:Tipos.de.Erros rdf:type  owl:Class  ;
-      rdfs:subClassOf  bim:Errados ;
-      rdfs:label  "Tipos.de.Erros"@pt  . 
-
-
-bim:Erro.de.Projeto rdf:type  owl:Class  ;
-      rdfs:subClassOf  bim:Tipos.de.Erros ;
-      rdfs:label  "Erro de Projeto"@pt  . 
-
-
-bim:Erro.Mobiliário rdf:type  owl:Class  ;
-      rdfs:subClassOf  bim:Erro.de.Projeto ;
-      rdfs:label  "Erro Mobiliário"@pt ;
-      bim:Definição   "Classe que aponta um erro de projeto relacionado com questões de Mobiliário."@pt ;
-      bim:Definición  "Clase que señala un error de diseño relacionado con problemas de muebles."@es ;
-      bim:Definition  "Class that points out a design error related to furniture issues."@en ;
-      bim:Natureza    "Errados"@pt ;
-      bim:Espécie     "Tipos de Erros"@pt ;
-      bim:Tema        "Erro de Projeto"@pt ;
-      bim:Disciplina  "Interdisciplinar"@pt ;
-      bim:Chave       "Key-GER-15"@pt  . 
+      bim:Chave       "Key-GER-20"@pt  . 
 
 
 bim:Conceitos rdf:type  owl:Class  ;
@@ -634,39 +826,7 @@ bim:Erro.Paisagístico rdf:type  owl:Class  ;
       bim:Espécie     "Tipos de Erros"@pt ;
       bim:Tema        "Erro de Projeto"@pt ;
       bim:Disciplina  "Interdisciplinar"@pt ;
-      bim:Chave       "Key-GER-16"@pt  . 
-
-
-bim:Conceitos rdf:type  owl:Class  ;
-      rdfs:subClassOf  bim:BIM  . 
-
-
-bim:Errados rdf:type  owl:Class  ;
-      rdfs:subClassOf  bim:Conceitos ;
-      rdfs:label  "Errados"@pt  . 
-
-
-bim:Tipos.de.Erros rdf:type  owl:Class  ;
-      rdfs:subClassOf  bim:Errados ;
-      rdfs:label  "Tipos.de.Erros"@pt  . 
-
-
-bim:Erro.de.Projeto rdf:type  owl:Class  ;
-      rdfs:subClassOf  bim:Tipos.de.Erros ;
-      rdfs:label  "Erro de Projeto"@pt  . 
-
-
-bim:Erro.Segurança rdf:type  owl:Class  ;
-      rdfs:subClassOf  bim:Erro.de.Projeto ;
-      rdfs:label  "Erro Segurança"@pt ;
-      bim:Definição   "Classe que aponta um erro de projeto relacionado com questões Segurança (Incêndio, Risco de queda, etc.)."@pt ;
-      bim:Definición  "Clase que apunta a un error de diseño relacionado con problemas de seguridad (incendio, riesgo de caída, etc.)."@es ;
-      bim:Definition  "Class that points to a design error related to Safety issues (Fire, Risk of falling, etc.)."@en ;
-      bim:Natureza    "Errados"@pt ;
-      bim:Espécie     "Tipos de Erros"@pt ;
-      bim:Tema        "Erro de Projeto"@pt ;
-      bim:Disciplina  "Interdisciplinar"@pt ;
-      bim:Chave       "Key-GER-17"@pt  . 
+      bim:Chave       "Key-GER-21"@pt  . 
 
 
 bim:Conceitos rdf:type  owl:Class  ;
@@ -698,7 +858,7 @@ bim:Erro.Urbano rdf:type  owl:Class  ;
       bim:Espécie     "Tipos de Erros"@pt ;
       bim:Tema        "Erro de Projeto"@pt ;
       bim:Disciplina  "Interdisciplinar"@pt ;
-      bim:Chave       "Key-GER-18"@pt  . 
+      bim:Chave       "Key-GER-22"@pt  . 
 
 
 bim:Conceitos rdf:type  owl:Class  ;
@@ -730,7 +890,7 @@ bim:NBR.0M rdf:type  owl:Class  ;
       bim:Espécie     "ABNT"@pt ;
       bim:Tema        "NBR.Parte"@pt ;
       bim:Disciplina  "Interdisciplinar"@pt ;
-      bim:Chave       "Key-GER-19"@pt ;
+      bim:Chave       "Key-GER-23"@pt ;
       bim:CatRevit    "[ OST_Materials : OST_MaterialTags ]"   ;
       bim:ClasseIfc   "[ IfcMaterial : IfcText : IfcLabel : IfcMaterialRelationship ]"   ;
       bim:ABNT        "0M"    . 
@@ -765,7 +925,7 @@ bim:NBR.0P rdf:type  owl:Class  ;
       bim:Espécie     "ABNT"@pt ;
       bim:Tema        "NBR.Parte"@pt ;
       bim:Disciplina  "Interdisciplinar"@pt ;
-      bim:Chave       "Key-GER-20"@pt ;
+      bim:Chave       "Key-GER-24"@pt ;
       bim:CatRevit    "[ BuiltInParameter ]"   ;
       bim:ClasseIfc   "[ IfcProperty : IfcIdentifier : IfcText ]"   ;
       bim:ABNT        "0P"    . 
@@ -800,7 +960,7 @@ bim:NBR.1D rdf:type  owl:Class  ;
       bim:Espécie     "ABNT"@pt ;
       bim:Tema        "NBR.Parte"@pt ;
       bim:Disciplina  "Interdisciplinar"@pt ;
-      bim:Chave       "Key-GER-21"@pt ;
+      bim:Chave       "Key-GER-25"@pt ;
       bim:ClasseIfc   "[ IfcActor ]"   ;
       bim:ABNT        "1D"    . 
 
@@ -834,7 +994,7 @@ bim:NBR.1F rdf:type  owl:Class  ;
       bim:Espécie     "ABNT"@pt ;
       bim:Tema        "NBR.Parte"@pt ;
       bim:Disciplina  "Interdisciplinar"@pt ;
-      bim:Chave       "Key-GER-22"@pt ;
+      bim:Chave       "Key-GER-26"@pt ;
       bim:CatRevit    "[ OST_Phases ]"   ;
       bim:ClasseIfc   "[ IfcTask ]"   ;
       bim:ABNT        "1F"    . 
@@ -869,7 +1029,7 @@ bim:NBR.1S rdf:type  owl:Class  ;
       bim:Espécie     "ABNT"@pt ;
       bim:Tema        "NBR.Parte"@pt ;
       bim:Disciplina  "Interdisciplinar"@pt ;
-      bim:Chave       "Key-GER-23"@pt ;
+      bim:Chave       "Key-GER-27"@pt ;
       bim:ClasseIfc   "[ IfcActor ]"   ;
       bim:ABNT        "1S"    . 
 
@@ -903,7 +1063,7 @@ bim:NBR.2C rdf:type  owl:Class  ;
       bim:Espécie     "ABNT"@pt ;
       bim:Tema        "NBR.Parte"@pt ;
       bim:Disciplina  "Interdisciplinar"@pt ;
-      bim:Chave       "Key-GER-24"@pt ;
+      bim:Chave       "Key-GER-28"@pt ;
       bim:ABNT        "2C"    . 
 
 
@@ -936,7 +1096,7 @@ bim:NBR.2N rdf:type  owl:Class  ;
       bim:Espécie     "ABNT"@pt ;
       bim:Tema        "NBR.Parte"@pt ;
       bim:Disciplina  "Interdisciplinar"@pt ;
-      bim:Chave       "Key-GER-25"@pt ;
+      bim:Chave       "Key-GER-29"@pt ;
       bim:ABNT        "2N"    . 
 
 
@@ -969,7 +1129,7 @@ bim:NBR.2Q rdf:type  owl:Class  ;
       bim:Espécie     "ABNT"@pt ;
       bim:Tema        "NBR.Parte"@pt ;
       bim:Disciplina  "Interdisciplinar"@pt ;
-      bim:Chave       "Key-GER-26"@pt ;
+      bim:Chave       "Key-GER-30"@pt ;
       bim:ABNT        "2Q"    . 
 
 
@@ -1002,7 +1162,7 @@ bim:NBR.3E rdf:type  owl:Class  ;
       bim:Espécie     "ABNT"@pt ;
       bim:Tema        "NBR.Parte"@pt ;
       bim:Disciplina  "Interdisciplinar"@pt ;
-      bim:Chave       "Key-GER-27"@pt ;
+      bim:Chave       "Key-GER-31"@pt ;
       bim:ABNT        "3E"    . 
 
 
@@ -1035,7 +1195,7 @@ bim:NBR.3R rdf:type  owl:Class  ;
       bim:Espécie     "ABNT"@pt ;
       bim:Tema        "NBR.Parte"@pt ;
       bim:Disciplina  "Interdisciplinar"@pt ;
-      bim:Chave       "Key-GER-28"@pt ;
+      bim:Chave       "Key-GER-32"@pt ;
       bim:ABNT        "3R"    . 
 
 
@@ -1068,7 +1228,7 @@ bim:NBR.4A rdf:type  owl:Class  ;
       bim:Espécie     "ABNT"@pt ;
       bim:Tema        "NBR.Parte"@pt ;
       bim:Disciplina  "Interdisciplinar"@pt ;
-      bim:Chave       "Key-GER-29"@pt ;
+      bim:Chave       "Key-GER-33"@pt ;
       bim:CatRevit    "[ OST_Rooms : OST_MEPSpaces : OST_MEPSystemZone ]"   ;
       bim:ClasseIfc   "[ IfcSpace : IfcRelSpaceBoundary : IfcSpaceType : IfcSpaceTypeEnum ]"   ;
       bim:ABNT        "4A"    . 
@@ -1103,7 +1263,7 @@ bim:NBR.4U rdf:type  owl:Class  ;
       bim:Espécie     "ABNT"@pt ;
       bim:Tema        "NBR.Parte"@pt ;
       bim:Disciplina  "Interdisciplinar"@pt ;
-      bim:Chave       "Key-GER-30"@pt ;
+      bim:Chave       "Key-GER-34"@pt ;
       bim:CatRevit    "[ OST_Rooms : OST_MEPSpaces : OST_MEPSystemZone ]"   ;
       bim:ClasseIfc   "[ IfcSpace : IfcRelSpaceBoundary : IfcSpaceType : IfcSpaceTypeEnum ]"   ;
       bim:ABNT        "4U"    . 
@@ -1138,10 +1298,745 @@ bim:NBR.5I rdf:type  owl:Class  ;
       bim:Espécie     "ABNT"@pt ;
       bim:Tema        "NBR.Parte"@pt ;
       bim:Disciplina  "Interdisciplinar"@pt ;
-      bim:Chave       "Key-GER-31"@pt ;
+      bim:Chave       "Key-GER-35"@pt ;
       bim:CatRevit    "[ OST_Sheets : OST_TitleBlocks : OST_Revisions : OST_RevisionNumberingSequences ]"   ;
       bim:ClasseIfc   "[ IfcAnnotation ]"   ;
       bim:ABNT        "5I"    . 
+
+
+bim:Conceitos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:BIM  . 
+
+
+bim:SomaSUS rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Conceitos ;
+      rdfs:label  "SomaSUS"@pt  . 
+
+
+bim:SUS.Caderno rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SomaSUS ;
+      rdfs:label  "SUS.Caderno"@pt  . 
+
+
+bim:SUS.Informação rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SUS.Caderno ;
+      rdfs:label  "SUS.Informação"@pt  . 
+
+
+bim:SUS.Volume rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SUS.Informação ;
+      rdfs:label  "SUS.Volume"@pt ;
+      bim:Definição   "Volumes do Caderno SomaSUS. Sistema Único de Saúde do Brasil."@pt ;
+      bim:Definición  "Volúmenes del Cuaderno SomaSUS. Sistema Único de Salud de Brasil."@es ;
+      bim:Definition  "Volumes of the SomaSUS Notebook. Unified Health System of Brazil."@en ;
+      bim:Natureza    "SUS.Caderno"@pt ;
+      bim:Espécie     "SUS.Informação"@pt ;
+      bim:Tema        "SUS.Volume"@pt ;
+      bim:Disciplina  "Hospitalar Público"@pt ;
+      bim:Chave       "Key-SUS-36"@pt ;
+      bim:CatRevit    "[ OST_Sheets : OST_TitleBlocks : OST_Revisions : OST_RevisionNumberingSequences ]"   ;
+      bim:ClasseIfc   "[ IfcAnnotation ]"   ;
+      bim:ABNT        "[ 5I.10.54.12.16 ]"    . 
+
+
+bim:Conceitos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:BIM  . 
+
+
+bim:SomaSUS rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Conceitos ;
+      rdfs:label  "SomaSUS"@pt  . 
+
+
+bim:SUS.Ocupação rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SomaSUS ;
+      rdfs:label  "SUS.Ocupação"@pt  . 
+
+
+bim:SUS.Ambientes rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SUS.Ocupação ;
+      rdfs:label  "SUS.Ambientes"@pt  . 
+
+
+bim:SUS.Area rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SUS.Ambientes ;
+      rdfs:label  "SUS.Area"@pt ;
+      bim:Definição   "Se refere a um ambiente não totalmente enclausurado."@pt ;
+      bim:Definición  "Se refiere a un entorno que no está totalmente enclaustrado."@es ;
+      bim:Definition  "It refers to an environment that is not totally cloistered."@en ;
+      bim:Natureza    "SUS.Ocupação"@pt ;
+      bim:Espécie     "SUS.Ambientes"@pt ;
+      bim:Tema        "SUS.Area"@pt ;
+      bim:Disciplina  "Hospitalar Público"@pt ;
+      bim:Chave       "Key-SUS-37"@pt ;
+      bim:CatRevit    "[ OST_Areas : OST_Rooms : OST_MEPSpaces : OST_MEPZone ]"   ;
+      bim:ClasseIfc   "[ IfcZone : IfcSpace ]"   ;
+      bim:ABNT        "[ 4A.43.04 ]"    . 
+
+
+bim:Conceitos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:BIM  . 
+
+
+bim:SomaSUS rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Conceitos ;
+      rdfs:label  "SomaSUS"@pt  . 
+
+
+bim:SUS.Ocupação rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SomaSUS ;
+      rdfs:label  "SUS.Ocupação"@pt  . 
+
+
+bim:SUS.Ambientes rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SUS.Ocupação ;
+      rdfs:label  "SUS.Ambientes"@pt  . 
+
+
+bim:SUS.Box rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SUS.Ambientes ;
+      rdfs:label  "SUS.Box"@pt ;
+      bim:Definição   "Se refere a um ambiente fechado e pequeno, normalmente para atender pacientes."@pt ;
+      bim:Definición  "Se refiere a un entorno cerrado y pequeño, generalmente para atender a los pacientes."@es ;
+      bim:Definition  "It refers to a closed and small environment, usually to serve patients."@en ;
+      bim:Natureza    "SUS.Ocupação"@pt ;
+      bim:Espécie     "SUS.Ambientes"@pt ;
+      bim:Tema        "SUS.Box"@pt ;
+      bim:Disciplina  "Hospitalar Público"@pt ;
+      bim:Chave       "Key-SUS-38"@pt ;
+      bim:CatRevit    "[ OST_Areas : OST_Rooms : OST_MEPSpaces : OST_MEPZone ]"   ;
+      bim:ClasseIfc   "[ IfcZone : IfcSpace ]"   ;
+      bim:ABNT        "[ 4A.43.04 ]"    . 
+
+
+bim:Conceitos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:BIM  . 
+
+
+bim:SomaSUS rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Conceitos ;
+      rdfs:label  "SomaSUS"@pt  . 
+
+
+bim:SUS.Ocupação rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SomaSUS ;
+      rdfs:label  "SUS.Ocupação"@pt  . 
+
+
+bim:SUS.Ambientes rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SUS.Ocupação ;
+      rdfs:label  "SUS.Ambientes"@pt  . 
+
+
+bim:SUS.Consultório rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SUS.Ambientes ;
+      rdfs:label  "SUS.Consultório"@pt ;
+      bim:Definição   "Se refere a um ambiente de tipo consultório médico."@pt ;
+      bim:Definición  "Se refiere a un entorno tipo consultorio médico."@es ;
+      bim:Definition  "It refers to a doctor's office-type environment."@en ;
+      bim:Natureza    "SUS.Ocupação"@pt ;
+      bim:Espécie     "SUS.Ambientes"@pt ;
+      bim:Tema        "SUS.Consultório"@pt ;
+      bim:Disciplina  "Hospitalar Público"@pt ;
+      bim:Chave       "Key-SUS-39"@pt ;
+      bim:CatRevit    "[ OST_Areas : OST_Rooms : OST_MEPSpaces : OST_MEPZone ]"   ;
+      bim:ClasseIfc   "[ IfcZone : IfcSpace ]"   ;
+      bim:ABNT        "[ 4A.43.04 ]"    . 
+
+
+bim:Conceitos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:BIM  . 
+
+
+bim:SomaSUS rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Conceitos ;
+      rdfs:label  "SomaSUS"@pt  . 
+
+
+bim:SUS.Ocupação rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SomaSUS ;
+      rdfs:label  "SUS.Ocupação"@pt  . 
+
+
+bim:SUS.Ambientes rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SUS.Ocupação ;
+      rdfs:label  "SUS.Ambientes"@pt  . 
+
+
+bim:SUS.Enfermaria rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SUS.Ambientes ;
+      rdfs:label  "SUS.Enfermaria"@pt ;
+      bim:Definição   "Se refere a um ambiente equipado para cumprir funcões de enfermaria."@pt ;
+      bim:Definición  "Se refiere a un entorno equipado para cumplir funciones de enfermería."@es ;
+      bim:Definition  "It refers to an environment equipped to fulfill ward functions."@en ;
+      bim:Natureza    "SUS.Ocupação"@pt ;
+      bim:Espécie     "SUS.Ambientes"@pt ;
+      bim:Tema        "SUS.Enfermaria"@pt ;
+      bim:Disciplina  "Hospitalar Público"@pt ;
+      bim:Chave       "Key-SUS-40"@pt ;
+      bim:CatRevit    "[ OST_Areas : OST_Rooms : OST_MEPSpaces : OST_MEPZone ]"   ;
+      bim:ClasseIfc   "[ IfcZone : IfcSpace ]"   ;
+      bim:ABNT        "[ 4A.43.04 ]"    . 
+
+
+bim:Conceitos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:BIM  . 
+
+
+bim:SomaSUS rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Conceitos ;
+      rdfs:label  "SomaSUS"@pt  . 
+
+
+bim:SUS.Ocupação rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SomaSUS ;
+      rdfs:label  "SUS.Ocupação"@pt  . 
+
+
+bim:SUS.Ambientes rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SUS.Ocupação ;
+      rdfs:label  "SUS.Ambientes"@pt  . 
+
+
+bim:SUS.Laboratório rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SUS.Ambientes ;
+      rdfs:label  "SUS.Laboratório"@pt ;
+      bim:Definição   "Se refere a um ambiente equipado para cumprir funcões laboratoriais."@pt ;
+      bim:Definición  "Se refiere a un entorno equipado para realizar funciones de laboratorio."@es ;
+      bim:Definition  "It refers to an environment equipped to perform laboratory functions."@en ;
+      bim:Natureza    "SUS.Ocupação"@pt ;
+      bim:Espécie     "SUS.Ambientes"@pt ;
+      bim:Tema        "SUS.Laboratório"@pt ;
+      bim:Disciplina  "Hospitalar Público"@pt ;
+      bim:Chave       "Key-SUS-41"@pt ;
+      bim:CatRevit    "[ OST_Areas : OST_Rooms : OST_MEPSpaces : OST_MEPZone ]"   ;
+      bim:ClasseIfc   "[ IfcZone : IfcSpace ]"   ;
+      bim:ABNT        "[ 4A.43.04 ]"    . 
+
+
+bim:Conceitos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:BIM  . 
+
+
+bim:SomaSUS rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Conceitos ;
+      rdfs:label  "SomaSUS"@pt  . 
+
+
+bim:SUS.Ocupação rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SomaSUS ;
+      rdfs:label  "SUS.Ocupação"@pt  . 
+
+
+bim:SUS.Ambientes rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SUS.Ocupação ;
+      rdfs:label  "SUS.Ambientes"@pt  . 
+
+
+bim:SUS.Piscina rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SUS.Ambientes ;
+      rdfs:label  "SUS.Piscina"@pt ;
+      bim:Definição   "Se refere a um ambiente fechado ou aberto para piscinas de tratamento médico."@pt ;
+      bim:Definición  "Se refiere a un entorno cerrado o abierto para piscinas de tratamiento médico."@es ;
+      bim:Definition  "It refers to a closed or open environment for medical treatment pools."@en ;
+      bim:Natureza    "SUS.Ocupação"@pt ;
+      bim:Espécie     "SUS.Ambientes"@pt ;
+      bim:Tema        "SUS.Piscina"@pt ;
+      bim:Disciplina  "Hospitalar Público"@pt ;
+      bim:Chave       "Key-SUS-42"@pt ;
+      bim:CatRevit    "[ OST_Areas : OST_Rooms : OST_MEPSpaces : OST_MEPZone ]"   ;
+      bim:ClasseIfc   "[ IfcZone : IfcSpace ]"   ;
+      bim:ABNT        "[ 4A.43.04 ]"    . 
+
+
+bim:Conceitos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:BIM  . 
+
+
+bim:SomaSUS rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Conceitos ;
+      rdfs:label  "SomaSUS"@pt  . 
+
+
+bim:SUS.Ocupação rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SomaSUS ;
+      rdfs:label  "SUS.Ocupação"@pt  . 
+
+
+bim:SUS.Ambientes rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SUS.Ocupação ;
+      rdfs:label  "SUS.Ambientes"@pt  . 
+
+
+bim:SUS.Posto rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SUS.Ambientes ;
+      rdfs:label  "SUS.Posto"@pt ;
+      bim:Definição   "Se refere a um posto de enfermagem associado a uma enfermaria."@pt ;
+      bim:Definición  "Se refiere a un puesto de enfermería asociado a una enfermería."@es ;
+      bim:Definition  "It refers to a nursing station associated with an infirmary."@en ;
+      bim:Natureza    "SUS.Ocupação"@pt ;
+      bim:Espécie     "SUS.Ambientes"@pt ;
+      bim:Tema        "SUS.Posto"@pt ;
+      bim:Disciplina  "Hospitalar Público"@pt ;
+      bim:Chave       "Key-SUS-43"@pt ;
+      bim:CatRevit    "[ OST_Areas : OST_Rooms : OST_MEPSpaces : OST_MEPZone ]"   ;
+      bim:ClasseIfc   "[ IfcZone : IfcSpace ]"   ;
+      bim:ABNT        "[ 4A.43.04 ]"    . 
+
+
+bim:Conceitos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:BIM  . 
+
+
+bim:SomaSUS rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Conceitos ;
+      rdfs:label  "SomaSUS"@pt  . 
+
+
+bim:SUS.Ocupação rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SomaSUS ;
+      rdfs:label  "SUS.Ocupação"@pt  . 
+
+
+bim:SUS.Ambientes rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SUS.Ocupação ;
+      rdfs:label  "SUS.Ambientes"@pt  . 
+
+
+bim:SUS.Quarto rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SUS.Ambientes ;
+      rdfs:label  "SUS.Quarto"@pt ;
+      bim:Definição   "Se refere a um quarto de internação."@pt ;
+      bim:Definición  "Se refiere a una sala de hospitalización."@es ;
+      bim:Definition  "It refers to a hospitalization room."@en ;
+      bim:Natureza    "SUS.Ocupação"@pt ;
+      bim:Espécie     "SUS.Ambientes"@pt ;
+      bim:Tema        "SUS.Quarto"@pt ;
+      bim:Disciplina  "Hospitalar Público"@pt ;
+      bim:Chave       "Key-SUS-44"@pt ;
+      bim:CatRevit    "[ OST_Areas : OST_Rooms : OST_MEPSpaces : OST_MEPZone ]"   ;
+      bim:ClasseIfc   "[ IfcZone : IfcSpace ]"   ;
+      bim:ABNT        "[ 4A.43.04 ]"    . 
+
+
+bim:Conceitos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:BIM  . 
+
+
+bim:SomaSUS rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Conceitos ;
+      rdfs:label  "SomaSUS"@pt  . 
+
+
+bim:SUS.Ocupação rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SomaSUS ;
+      rdfs:label  "SUS.Ocupação"@pt  . 
+
+
+bim:SUS.Ambientes rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SUS.Ocupação ;
+      rdfs:label  "SUS.Ambientes"@pt  . 
+
+
+bim:SUS.Sala rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SUS.Ambientes ;
+      rdfs:label  "SUS.Sala"@pt ;
+      bim:Definição   "Se refere a uma sala para funcionar como atendimento administrativo ou técnico."@pt ;
+      bim:Definición  "Se refiere a una sala para funcionar como servicio administrativo o técnico."@es ;
+      bim:Definition  "It refers to a room to function as administrative or technical service."@en ;
+      bim:Natureza    "SUS.Ocupação"@pt ;
+      bim:Espécie     "SUS.Ambientes"@pt ;
+      bim:Tema        "SUS.Sala"@pt ;
+      bim:Disciplina  "Hospitalar Público"@pt ;
+      bim:Chave       "Key-SUS-45"@pt ;
+      bim:CatRevit    "[ OST_Areas : OST_Rooms : OST_MEPSpaces : OST_MEPZone ]"   ;
+      bim:ClasseIfc   "[ IfcZone : IfcSpace ]"   ;
+      bim:ABNT        "[ 4A.43.04 ]"    . 
+
+
+bim:Conceitos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:BIM  . 
+
+
+bim:SomaSUS rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Conceitos ;
+      rdfs:label  "SomaSUS"@pt  . 
+
+
+bim:SUS.Ocupação rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SomaSUS ;
+      rdfs:label  "SUS.Ocupação"@pt  . 
+
+
+bim:SUS.Funcional rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SUS.Ocupação ;
+      rdfs:label  "SUS.Funcional"@pt  . 
+
+
+bim:SUS.Zoneamento rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SUS.Funcional ;
+      rdfs:label  "SUS.Zoneamento"@pt ;
+      bim:Definição   "Se refere a um zoneamento definido."@pt ;
+      bim:Definición  "Se refiere a una zonificación definida."@es ;
+      bim:Definition  "It refers to a defined zoning."@en ;
+      bim:Natureza    "SUS.Ocupação"@pt ;
+      bim:Espécie     "SUS.Funcional"@pt ;
+      bim:Tema        "SUS.Zoneamento"@pt ;
+      bim:Disciplina  "Hospitalar Público"@pt ;
+      bim:Chave       "Key-SUS-46"@pt ;
+      bim:CatRevit    "[ OST_Areas : OST_Rooms : OST_MEPSpaces : OST_MEPZone ]"   ;
+      bim:ClasseIfc   "[ IfcZone : IfcSpace ]"   ;
+      bim:ABNT        "[ 4A.43.04 ]"    . 
+
+
+bim:Conceitos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:BIM  . 
+
+
+bim:SomaSUS rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Conceitos ;
+      rdfs:label  "SomaSUS"@pt  . 
+
+
+bim:SUS.Ocupação rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SomaSUS ;
+      rdfs:label  "SUS.Ocupação"@pt  . 
+
+
+bim:SUS.Funcional rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SUS.Ocupação ;
+      rdfs:label  "SUS.Funcional"@pt  . 
+
+
+bim:SUS.Unidade.Funcional rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SUS.Funcional ;
+      rdfs:label  "SUS.Unidade.Funcional"@pt ;
+      bim:Definição   "São as Unidades funcionais do Sistema Único de Saúde do Brasil."@pt ;
+      bim:Definición  "Son las Unidades funcionales del Sistema Único de Salud Brasileño."@es ;
+      bim:Definition  "They are the functional units of the Unified Health System of Brazil."@en ;
+      bim:Natureza    "SUS.Ocupação"@pt ;
+      bim:Espécie     "SUS.Funcional"@pt ;
+      bim:Tema        "SUS.Unidade.Funcional"@pt ;
+      bim:Disciplina  "Hospitalar Público"@pt ;
+      bim:Chave       "Key-SUS-47"@pt ;
+      bim:CatRevit    "[ OST_Areas : OST_Rooms : OST_MEPSpaces : OST_MEPZone ]"   ;
+      bim:ClasseIfc   "[ IfcZone : IfcSpace ]"   ;
+      bim:ABNT        "[ 4U.74 ]"    . 
+
+
+bim:Conceitos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:BIM  . 
+
+
+bim:SomaSUS rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Conceitos ;
+      rdfs:label  "SomaSUS"@pt  . 
+
+
+bim:SUS.Ocupação rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SomaSUS ;
+      rdfs:label  "SUS.Ocupação"@pt  . 
+
+
+bim:SUS.Funcional rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SUS.Ocupação ;
+      rdfs:label  "SUS.Funcional"@pt  . 
+
+
+bim:SUS.Setor rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SUS.Funcional ;
+      rdfs:label  "SUS.Setor"@pt ;
+      bim:Definição   "São os Setores do Sistema Único de Saúde do Brasil."@pt ;
+      bim:Definición  "Son los Sectores del Sistema Único de Salud de Brasil."@es ;
+      bim:Definition  "They are the Sectors of the Unified Health System of Brazil."@en ;
+      bim:Natureza    "SUS.Ocupação"@pt ;
+      bim:Espécie     "SUS.Funcional"@pt ;
+      bim:Tema        "SUS.Setor"@pt ;
+      bim:Disciplina  "Hospitalar Público"@pt ;
+      bim:Chave       "Key-SUS-48"@pt ;
+      bim:CatRevit    "[ OST_Areas : OST_Rooms : OST_MEPSpaces : OST_MEPZone ]"   ;
+      bim:ClasseIfc   "[ IfcZone : IfcSpace ]"   ;
+      bim:ABNT        "[ 4U.74 ]"    . 
+
+
+bim:Conceitos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:BIM  . 
+
+
+bim:SomaSUS rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Conceitos ;
+      rdfs:label  "SomaSUS"@pt  . 
+
+
+bim:SUS.Assistência.Médica rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SomaSUS ;
+      rdfs:label  "SUS.Assistência.Médica"@pt  . 
+
+
+bim:SUS.Equipamentos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SUS.Assistência.Médica ;
+      rdfs:label  "SUS.Equipamentos"@pt  . 
+
+
+bim:SUS.Robot rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SUS.Equipamentos ;
+      rdfs:label  "SUS.Robot"@pt ;
+      bim:Definição   "Equipamentos médicos robóticos usados nos hospitais do Sistema Único de Saúde do Brasil."@pt ;
+      bim:Definición  "Equipo médico robótico utilizado en hospitales del Sistema Único de Salud de Brasil."@es ;
+      bim:Definition  "Robotic medical equipment used in hospitals of the Unified Health System of Brazil."@en ;
+      bim:Natureza    "SUS.Assistência.Médica"@pt ;
+      bim:Espécie     "SUS.Equipamentos"@pt ;
+      bim:Tema        "SUS.Robot"@pt ;
+      bim:Disciplina  "Hospitalar Público"@pt ;
+      bim:Chave       "Key-SUS-49"@pt ;
+      bim:CatRevit    "[ OST_MedicalEquipment : OST_NurseCallDevices ]"   ;
+      bim:ClasseIfc   "[ IfcMedicalDevice ]"   ;
+      bim:ABNT        "[ 2C.74 ]"    . 
+
+
+bim:Conceitos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:BIM  . 
+
+
+bim:SomaSUS rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Conceitos ;
+      rdfs:label  "SomaSUS"@pt  . 
+
+
+bim:SUS.Assistência.Médica rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SomaSUS ;
+      rdfs:label  "SUS.Assistência.Médica"@pt  . 
+
+
+bim:SUS.Equipamentos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SUS.Assistência.Médica ;
+      rdfs:label  "SUS.Equipamentos"@pt  . 
+
+
+bim:SUS.Equipamento rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SUS.Equipamentos ;
+      rdfs:label  "SUS.Equipamento"@pt ;
+      bim:Definição   "Equipamentos médicos convencionais usados nos hospitais do Sistema Único de Saúde do Brasil."@pt ;
+      bim:Definición  "Equipo médico convencional utilizado en hospitales del Sistema Único de Salud de Brasil."@es ;
+      bim:Definition  "Conventional medical equipment used in hospitals of the Brazilian Unified Health System."@en ;
+      bim:Natureza    "SUS.Assistência.Médica"@pt ;
+      bim:Espécie     "SUS.Equipamentos"@pt ;
+      bim:Tema        "SUS.Equipamento"@pt ;
+      bim:Disciplina  "Hospitalar Público"@pt ;
+      bim:Chave       "Key-SUS-50"@pt ;
+      bim:CatRevit    "[ OST_MedicalEquipment : OST_NurseCallDevices ]"   ;
+      bim:ClasseIfc   "[ IfcMedicalDevice ]"   ;
+      bim:ABNT        "[ 2C.74 ]"    . 
+
+
+bim:Conceitos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:BIM  . 
+
+
+bim:SomaSUS rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Conceitos ;
+      rdfs:label  "SomaSUS"@pt  . 
+
+
+bim:SUS.Assistência.Médica rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SomaSUS ;
+      rdfs:label  "SUS.Assistência.Médica"@pt  . 
+
+
+bim:SUS.Equipamentos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SUS.Assistência.Médica ;
+      rdfs:label  "SUS.Equipamentos"@pt  . 
+
+
+bim:SUS.Dispositivo rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SUS.Equipamentos ;
+      rdfs:label  "SUS.Dispositivo"@pt ;
+      bim:Definição   "Dispositivos médicos usados nos hospitais do Sistema Único de Saúde do Brasil."@pt ;
+      bim:Definición  "Dispositivo médico utilizados en hospitales del Sistema Único de Salud de Brasil."@es ;
+      bim:Definition  "Medical devices used in hospitals of the Brazilian Unified Health System."@en ;
+      bim:Natureza    "SUS.Assistência.Médica"@pt ;
+      bim:Espécie     "SUS.Equipamentos"@pt ;
+      bim:Tema        "SUS.Dispositivo"@pt ;
+      bim:Disciplina  "Hospitalar Público"@pt ;
+      bim:Chave       "Key-SUS-51"@pt ;
+      bim:CatRevit    "[ OST_MedicalEquipment : OST_NurseCallDevices ]"   ;
+      bim:ClasseIfc   "[ IfcMedicalDevice ]"   ;
+      bim:ABNT        "[ 2C.74 ]"    . 
+
+
+bim:Conceitos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:BIM  . 
+
+
+bim:SomaSUS rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Conceitos ;
+      rdfs:label  "SomaSUS"@pt  . 
+
+
+bim:SUS.Assistência.Médica rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SomaSUS ;
+      rdfs:label  "SUS.Assistência.Médica"@pt  . 
+
+
+bim:SUS.Equipamentos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SUS.Assistência.Médica ;
+      rdfs:label  "SUS.Equipamentos"@pt  . 
+
+
+bim:SUS.Instrumento rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SUS.Equipamentos ;
+      rdfs:label  "SUS.Instrumento"@pt ;
+      bim:Definição   "Instrumento médico usados nos hospitais do Sistema Único de Saúde do Brasil."@pt ;
+      bim:Definición  "Instrumento médico utilizados en hospitales del Sistema Único de Salud de Brasil."@es ;
+      bim:Definition  "Medical instrument used in hospitals of the Unified Health System of Brazil."@en ;
+      bim:Natureza    "SUS.Assistência.Médica"@pt ;
+      bim:Espécie     "SUS.Equipamentos"@pt ;
+      bim:Tema        "SUS.Instrumento"@pt ;
+      bim:Disciplina  "Hospitalar Público"@pt ;
+      bim:Chave       "Key-SUS-52"@pt ;
+      bim:CatRevit    "[ OST_MedicalEquipment : OST_NurseCallDevices ]"   ;
+      bim:ClasseIfc   "[ IfcMedicalDevice ]"   ;
+      bim:ABNT        "[ 2C.74 ]"    . 
+
+
+bim:Conceitos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:BIM  . 
+
+
+bim:SomaSUS rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Conceitos ;
+      rdfs:label  "SomaSUS"@pt  . 
+
+
+bim:SUS.Assistência.Médica rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SomaSUS ;
+      rdfs:label  "SUS.Assistência.Médica"@pt  . 
+
+
+bim:SUS.Equipamentos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SUS.Assistência.Médica ;
+      rdfs:label  "SUS.Equipamentos"@pt  . 
+
+
+bim:SUS.Mobília.de.Saúde rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SUS.Equipamentos ;
+      rdfs:label  "SUS.Mobília.de.Saúde"@pt ;
+      bim:Definição   "Mobiliários médicos usados nos hospitais do Sistema Único de Saúde do Brasil."@pt ;
+      bim:Definición  "Mobiliario médico utilizado en hospitales del Sistema Único de Salud de Brasil."@es ;
+      bim:Definition  "Medical furniture used in hospitals of the Unified Health System of Brazil."@en ;
+      bim:Natureza    "SUS.Assistência.Médica"@pt ;
+      bim:Espécie     "SUS.Equipamentos"@pt ;
+      bim:Tema        "SUS.Mobília.de.Saúde"@pt ;
+      bim:Disciplina  "Hospitalar Público"@pt ;
+      bim:Chave       "Key-SUS-53"@pt ;
+      bim:CatRevit    "[ OST_Furniture ]"   ;
+      bim:ClasseIfc   "[ IfcFurniture ]"   ;
+      bim:ABNT        "[ 2C.74 ]"    . 
+
+
+bim:Conceitos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:BIM  . 
+
+
+bim:SomaSUS rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Conceitos ;
+      rdfs:label  "SomaSUS"@pt  . 
+
+
+bim:SUS.Assistência.Médica rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SomaSUS ;
+      rdfs:label  "SUS.Assistência.Médica"@pt  . 
+
+
+bim:SUS.Hotelaria rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SUS.Assistência.Médica ;
+      rdfs:label  "SUS.Hotelaria"@pt  . 
+
+
+bim:SUS.Mobília rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SUS.Hotelaria ;
+      rdfs:label  "SUS.Mobília"@pt ;
+      bim:Definição   "Mobiliários médicos usados nos hospitais do Sistema Único de Saúde do Brasil."@pt ;
+      bim:Definición  "Mobiliario médico utilizado en hospitales del Sistema Único de Salud de Brasil."@es ;
+      bim:Definition  "Medical furniture used in hospitals of the Unified Health System of Brazil."@en ;
+      bim:Natureza    "SUS.Assistência.Médica"@pt ;
+      bim:Espécie     "SUS.Hotelaria"@pt ;
+      bim:Tema        "SUS.Mobília"@pt ;
+      bim:Disciplina  "Hospitalar Público"@pt ;
+      bim:Chave       "Key-SUS-54"@pt ;
+      bim:CatRevit    "[ OST_Furniture ]"   ;
+      bim:ClasseIfc   "[ IfcFurniture ]"   ;
+      bim:ABNT        "[ 2C.74 ]"    . 
+
+
+bim:Conceitos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:BIM  . 
+
+
+bim:SomaSUS rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Conceitos ;
+      rdfs:label  "SomaSUS"@pt  . 
+
+
+bim:SUS.Assistência.Médica rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SomaSUS ;
+      rdfs:label  "SUS.Assistência.Médica"@pt  . 
+
+
+bim:SUS.Hotelaria rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SUS.Assistência.Médica ;
+      rdfs:label  "SUS.Hotelaria"@pt  . 
+
+
+bim:SUS.Rouparia rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SUS.Hotelaria ;
+      rdfs:label  "SUS.Rouparia"@pt ;
+      bim:Definição   "Ropa de cama usada em hospitais do Sistema Único de Saúde do Brasil."@pt ;
+      bim:Definición  "Ropa de cama usada en hospitales del Sistema Único de Salud de Brasil."@es ;
+      bim:Definition  "Bed robe used in hospitals of the Unified Health System of Brazil."@en ;
+      bim:Natureza    "SUS.Assistência.Médica"@pt ;
+      bim:Espécie     "SUS.Hotelaria"@pt ;
+      bim:Tema        "SUS.Rouparia"@pt ;
+      bim:Disciplina  "Hospitalar Público"@pt ;
+      bim:Chave       "Key-SUS-55"@pt ;
+      bim:CatRevit    "[ OST_Furniture ]"   ;
+      bim:ClasseIfc   "[ IfcFurniture ]"   ;
+      bim:ABNT        "[ 2C.74 ]"    . 
+
+
+bim:Conceitos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:BIM  . 
+
+
+bim:SomaSUS rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Conceitos ;
+      rdfs:label  "SomaSUS"@pt  . 
+
+
+bim:SUS.Assistência.Médica rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SomaSUS ;
+      rdfs:label  "SUS.Assistência.Médica"@pt  . 
+
+
+bim:SUS.Hotelaria rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SUS.Assistência.Médica ;
+      rdfs:label  "SUS.Hotelaria"@pt  . 
+
+
+bim:SUS.Alimentação rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SUS.Hotelaria ;
+      rdfs:label  "SUS.Alimentação"@pt ;
+      bim:Definição   "Elementos para alimentação usados em hospitais do Sistema Único de Saúde do Brasil."@pt ;
+      bim:Definición  "Elementos para alimentación usados en hospitales del Sistema Único de Salud de Brasil."@es ;
+      bim:Definition  "Elements for feeding used in hospitals of the Unified Health System of Brazil."@en ;
+      bim:Natureza    "SUS.Assistência.Médica"@pt ;
+      bim:Espécie     "SUS.Hotelaria"@pt ;
+      bim:Tema        "SUS.Alimentação"@pt ;
+      bim:Disciplina  "Hospitalar Público"@pt ;
+      bim:Chave       "Key-SUS-56"@pt ;
+      bim:CatRevit    "[ OST_Furniture ]"   ;
+      bim:ClasseIfc   "[ IfcFurniture ]"   ;
+      bim:ABNT        "[ 2C.74 ]"    . 
 
 
 bim:API rdf:type  owl:Class  ;
@@ -1173,7 +2068,7 @@ bim:Função.Auxiliar rdf:type  owl:Class  ;
       bim:Espécie     "API Macros"@pt ;
       bim:Tema        "API Método"@pt ;
       bim:Disciplina  "Interdisciplinar"@pt ;
-      bim:Chave       "Key-GER-32"@pt  . 
+      bim:Chave       "Key-GER-57"@pt  . 
 
 
 bim:API rdf:type  owl:Class  ;
@@ -1205,7 +2100,7 @@ bim:Função.Global rdf:type  owl:Class  ;
       bim:Espécie     "API Macros"@pt ;
       bim:Tema        "API Método"@pt ;
       bim:Disciplina  "Interdisciplinar"@pt ;
-      bim:Chave       "Key-GER-33"@pt  . 
+      bim:Chave       "Key-GER-58"@pt  . 
 
 
 bim:API rdf:type  owl:Class  ;
@@ -1237,7 +2132,7 @@ bim:Função.Local rdf:type  owl:Class  ;
       bim:Espécie     "API Macros"@pt ;
       bim:Tema        "API Método"@pt ;
       bim:Disciplina  "Interdisciplinar"@pt ;
-      bim:Chave       "Key-GER-34"@pt  . 
+      bim:Chave       "Key-GER-59"@pt  . 
 
 
 bim:API rdf:type  owl:Class  ;
@@ -1269,7 +2164,7 @@ bim:Função.Filtro rdf:type  owl:Class  ;
       bim:Espécie     "API Macros"@pt ;
       bim:Tema        "API Método"@pt ;
       bim:Disciplina  "Interdisciplinar"@pt ;
-      bim:Chave       "Key-GER-35"@pt  . 
+      bim:Chave       "Key-GER-60"@pt  . 
 
 
 bim:API rdf:type  owl:Class  ;
@@ -1301,7 +2196,7 @@ bim:Bloco.de.Código rdf:type  owl:Class  ;
       bim:Espécie     "API Macros Visuais"@pt ;
       bim:Tema        "API Método Visual"@pt ;
       bim:Disciplina  "Interdisciplinar"@pt ;
-      bim:Chave       "Key-GER-36"@pt  . 
+      bim:Chave       "Key-GER-61"@pt  . 
 
 
 bim:Conceitos rdf:type  owl:Class  ;
@@ -1769,12 +2664,7 @@ bim:1D  rdf:type  owl:NamedIndividual , bim:NBR.1D ;
      bim:parte   "Parte 3" ;
      bim:tema   "Normas" ;
      bim:subtema   "Disciplinas da Construção" ;
-     bim:descrição   "Disciplinas - Derivada de Omniclass Tabela 33" ;
-     bim:é.selecionado.por   bim:API_Ambiente ;
-     bim:é.selecionado.por   bim:API_Andar ;
-     bim:é.selecionado.por   bim:API_Instância ;
-     bim:é.selecionado.por   bim:API_Simbolo ;
-     bim:é.selecionado.por   bim:API_Material  . 
+     bim:descrição   "Disciplinas - Derivada de Omniclass Tabela 33"  . 
 
 bim:1D.11  rdf:type  owl:NamedIndividual , bim:NBR.D.Planejamento ;
      bim:é.pertencente.a   bim:1D.Parte3 ;
@@ -1782,12 +2672,7 @@ bim:1D.11  rdf:type  owl:NamedIndividual , bim:NBR.D.Planejamento ;
      bim:parte   "Parte 3" ;
      bim:tema   "Disciplinas" ;
      bim:subtema   "Planejamento" ;
-     bim:descrição   "Planejamento" ;
-     bim:é.selecionado.por   bim:API_Ambiente ;
-     bim:é.selecionado.por   bim:API_Andar ;
-     bim:é.selecionado.por   bim:API_Instância ;
-     bim:é.selecionado.por   bim:API_Simbolo ;
-     bim:é.selecionado.por   bim:API_Material  . 
+     bim:descrição   "Planejamento"  . 
 
 bim:1D.11.11  rdf:type  owl:NamedIndividual , bim:NBR.D.Planejamento ;
      bim:é.pertencente.a   bim:1D.Parte3 ;
@@ -1795,12 +2680,7 @@ bim:1D.11.11  rdf:type  owl:NamedIndividual , bim:NBR.D.Planejamento ;
      bim:parte   "Parte 3" ;
      bim:tema   "Disciplinas" ;
      bim:subtema   "Planejamento" ;
-     bim:descrição   "Planejamento regional" ;
-     bim:é.selecionado.por   bim:API_Ambiente ;
-     bim:é.selecionado.por   bim:API_Andar ;
-     bim:é.selecionado.por   bim:API_Instância ;
-     bim:é.selecionado.por   bim:API_Simbolo ;
-     bim:é.selecionado.por   bim:API_Material  . 
+     bim:descrição   "Planejamento regional"  . 
 
 bim:1D.11.21  rdf:type  owl:NamedIndividual , bim:NBR.D.Planejamento ;
      bim:é.pertencente.a   bim:1D.Parte3 ;
@@ -1808,12 +2688,7 @@ bim:1D.11.21  rdf:type  owl:NamedIndividual , bim:NBR.D.Planejamento ;
      bim:parte   "Parte 3" ;
      bim:tema   "Disciplinas" ;
      bim:subtema   "Planejamento" ;
-     bim:descrição   "Planejamento de desenvolvimento" ;
-     bim:é.selecionado.por   bim:API_Ambiente ;
-     bim:é.selecionado.por   bim:API_Andar ;
-     bim:é.selecionado.por   bim:API_Instância ;
-     bim:é.selecionado.por   bim:API_Simbolo ;
-     bim:é.selecionado.por   bim:API_Material  . 
+     bim:descrição   "Planejamento de desenvolvimento"  . 
 
 bim:1D.11.31  rdf:type  owl:NamedIndividual , bim:NBR.D.Planejamento ;
      bim:é.pertencente.a   bim:1D.Parte3 ;
@@ -1821,12 +2696,7 @@ bim:1D.11.31  rdf:type  owl:NamedIndividual , bim:NBR.D.Planejamento ;
      bim:parte   "Parte 3" ;
      bim:tema   "Disciplinas" ;
      bim:subtema   "Planejamento" ;
-     bim:descrição   "Planejamento rural" ;
-     bim:é.selecionado.por   bim:API_Ambiente ;
-     bim:é.selecionado.por   bim:API_Andar ;
-     bim:é.selecionado.por   bim:API_Instância ;
-     bim:é.selecionado.por   bim:API_Simbolo ;
-     bim:é.selecionado.por   bim:API_Material  . 
+     bim:descrição   "Planejamento rural"  . 
 
 bim:1D.11.41  rdf:type  owl:NamedIndividual , bim:NBR.D.Planejamento ;
      bim:é.pertencente.a   bim:1D.Parte3 ;
@@ -1834,12 +2704,7 @@ bim:1D.11.41  rdf:type  owl:NamedIndividual , bim:NBR.D.Planejamento ;
      bim:parte   "Parte 3" ;
      bim:tema   "Disciplinas" ;
      bim:subtema   "Planejamento" ;
-     bim:descrição   "Planejamento urbano" ;
-     bim:é.selecionado.por   bim:API_Ambiente ;
-     bim:é.selecionado.por   bim:API_Andar ;
-     bim:é.selecionado.por   bim:API_Instância ;
-     bim:é.selecionado.por   bim:API_Simbolo ;
-     bim:é.selecionado.por   bim:API_Material  . 
+     bim:descrição   "Planejamento urbano"  . 
 
 bim:1D.11.44  rdf:type  owl:NamedIndividual , bim:NBR.D.Planejamento ;
      bim:é.pertencente.a   bim:1D.Parte3 ;
@@ -1847,12 +2712,7 @@ bim:1D.11.44  rdf:type  owl:NamedIndividual , bim:NBR.D.Planejamento ;
      bim:parte   "Parte 3" ;
      bim:tema   "Disciplinas" ;
      bim:subtema   "Planejamento" ;
-     bim:descrição   "Planejamento de transportes" ;
-     bim:é.selecionado.por   bim:API_Ambiente ;
-     bim:é.selecionado.por   bim:API_Andar ;
-     bim:é.selecionado.por   bim:API_Instância ;
-     bim:é.selecionado.por   bim:API_Simbolo ;
-     bim:é.selecionado.por   bim:API_Material  . 
+     bim:descrição   "Planejamento de transportes"  . 
 
 bim:1D.11.51  rdf:type  owl:NamedIndividual , bim:NBR.D.Planejamento ;
      bim:é.pertencente.a   bim:1D.Parte3 ;
@@ -1860,12 +2720,7 @@ bim:1D.11.51  rdf:type  owl:NamedIndividual , bim:NBR.D.Planejamento ;
      bim:parte   "Parte 3" ;
      bim:tema   "Disciplinas" ;
      bim:subtema   "Planejamento" ;
-     bim:descrição   "Planejamento ambiental" ;
-     bim:é.selecionado.por   bim:API_Ambiente ;
-     bim:é.selecionado.por   bim:API_Andar ;
-     bim:é.selecionado.por   bim:API_Instância ;
-     bim:é.selecionado.por   bim:API_Simbolo ;
-     bim:é.selecionado.por   bim:API_Material  . 
+     bim:descrição   "Planejamento ambiental"  . 
 
 bim:1D.11.61  rdf:type  owl:NamedIndividual , bim:NBR.D.Planejamento ;
      bim:é.pertencente.a   bim:1D.Parte3 ;
@@ -1873,12 +2728,7 @@ bim:1D.11.61  rdf:type  owl:NamedIndividual , bim:NBR.D.Planejamento ;
      bim:parte   "Parte 3" ;
      bim:tema   "Disciplinas" ;
      bim:subtema   "Planejamento" ;
-     bim:descrição   "Planejamento de conservação de instalações perdidas" ;
-     bim:é.selecionado.por   bim:API_Ambiente ;
-     bim:é.selecionado.por   bim:API_Andar ;
-     bim:é.selecionado.por   bim:API_Instância ;
-     bim:é.selecionado.por   bim:API_Simbolo ;
-     bim:é.selecionado.por   bim:API_Material  . 
+     bim:descrição   "Planejamento de conservação de instalações perdidas"  . 
 
 bim:1D.11.61.21  rdf:type  owl:NamedIndividual , bim:NBR.D.Planejamento ;
      bim:é.pertencente.a   bim:1D.Parte3 ;
@@ -1886,12 +2736,7 @@ bim:1D.11.61.21  rdf:type  owl:NamedIndividual , bim:NBR.D.Planejamento ;
      bim:parte   "Parte 3" ;
      bim:tema   "Disciplinas" ;
      bim:subtema   "Planejamento" ;
-     bim:descrição   "Planejamento de conservação de edifícios históricos" ;
-     bim:é.selecionado.por   bim:API_Ambiente ;
-     bim:é.selecionado.por   bim:API_Andar ;
-     bim:é.selecionado.por   bim:API_Instância ;
-     bim:é.selecionado.por   bim:API_Simbolo ;
-     bim:é.selecionado.por   bim:API_Material  . 
+     bim:descrição   "Planejamento de conservação de edifícios históricos"  . 
 
 bim:1D.11.61.31  rdf:type  owl:NamedIndividual , bim:NBR.D.Planejamento ;
      bim:é.pertencente.a   bim:1D.Parte3 ;
@@ -1899,12 +2744,7 @@ bim:1D.11.61.31  rdf:type  owl:NamedIndividual , bim:NBR.D.Planejamento ;
      bim:parte   "Parte 3" ;
      bim:tema   "Disciplinas" ;
      bim:subtema   "Planejamento" ;
-     bim:descrição   "Planejamento de conservação de monumentos históricos" ;
-     bim:é.selecionado.por   bim:API_Ambiente ;
-     bim:é.selecionado.por   bim:API_Andar ;
-     bim:é.selecionado.por   bim:API_Instância ;
-     bim:é.selecionado.por   bim:API_Simbolo ;
-     bim:é.selecionado.por   bim:API_Material  . 
+     bim:descrição   "Planejamento de conservação de monumentos históricos"  . 
 
 bim:1D.11.61.41  rdf:type  owl:NamedIndividual , bim:NBR.D.Planejamento ;
      bim:é.pertencente.a   bim:1D.Parte3 ;
@@ -1912,12 +2752,7 @@ bim:1D.11.61.41  rdf:type  owl:NamedIndividual , bim:NBR.D.Planejamento ;
      bim:parte   "Parte 3" ;
      bim:tema   "Disciplinas" ;
      bim:subtema   "Planejamento" ;
-     bim:descrição   "Planejamento conservação de sítios arqueológicos" ;
-     bim:é.selecionado.por   bim:API_Ambiente ;
-     bim:é.selecionado.por   bim:API_Andar ;
-     bim:é.selecionado.por   bim:API_Instância ;
-     bim:é.selecionado.por   bim:API_Simbolo ;
-     bim:é.selecionado.por   bim:API_Material  . 
+     bim:descrição   "Planejamento conservação de sítios arqueológicos"  . 
 
 bim:1D.11.99  rdf:type  owl:NamedIndividual , bim:NBR.D.Planejamento ;
      bim:é.pertencente.a   bim:1D.Parte3 ;
@@ -1925,12 +2760,7 @@ bim:1D.11.99  rdf:type  owl:NamedIndividual , bim:NBR.D.Planejamento ;
      bim:parte   "Parte 3" ;
      bim:tema   "Disciplinas" ;
      bim:subtema   "Planejamento" ;
-     bim:descrição   "Planejamentos complementares" ;
-     bim:é.selecionado.por   bim:API_Ambiente ;
-     bim:é.selecionado.por   bim:API_Andar ;
-     bim:é.selecionado.por   bim:API_Instância ;
-     bim:é.selecionado.por   bim:API_Simbolo ;
-     bim:é.selecionado.por   bim:API_Material  . 
+     bim:descrição   "Planejamentos complementares"  . 
 
 bim:1D.11.99.11  rdf:type  owl:NamedIndividual , bim:NBR.D.Planejamento ;
      bim:é.pertencente.a   bim:1D.Parte3 ;
@@ -1938,12 +2768,7 @@ bim:1D.11.99.11  rdf:type  owl:NamedIndividual , bim:NBR.D.Planejamento ;
      bim:parte   "Parte 3" ;
      bim:tema   "Disciplinas" ;
      bim:subtema   "Planejamento" ;
-     bim:descrição   "Plano diretor" ;
-     bim:é.selecionado.por   bim:API_Ambiente ;
-     bim:é.selecionado.por   bim:API_Andar ;
-     bim:é.selecionado.por   bim:API_Instância ;
-     bim:é.selecionado.por   bim:API_Simbolo ;
-     bim:é.selecionado.por   bim:API_Material  . 
+     bim:descrição   "Plano diretor"  . 
 
 bim:1D.11.99.14  rdf:type  owl:NamedIndividual , bim:NBR.D.Planejamento ;
      bim:é.pertencente.a   bim:1D.Parte3 ;
@@ -1951,12 +2776,7 @@ bim:1D.11.99.14  rdf:type  owl:NamedIndividual , bim:NBR.D.Planejamento ;
      bim:parte   "Parte 3" ;
      bim:tema   "Disciplinas" ;
      bim:subtema   "Planejamento" ;
-     bim:descrição   "Permissões" ;
-     bim:é.selecionado.por   bim:API_Ambiente ;
-     bim:é.selecionado.por   bim:API_Andar ;
-     bim:é.selecionado.por   bim:API_Instância ;
-     bim:é.selecionado.por   bim:API_Simbolo ;
-     bim:é.selecionado.por   bim:API_Material  . 
+     bim:descrição   "Permissões"  . 
 
 bim:1D.11.99.17  rdf:type  owl:NamedIndividual , bim:NBR.D.Planejamento ;
      bim:é.pertencente.a   bim:1D.Parte3 ;
@@ -1964,12 +2784,7 @@ bim:1D.11.99.17  rdf:type  owl:NamedIndividual , bim:NBR.D.Planejamento ;
      bim:parte   "Parte 3" ;
      bim:tema   "Disciplinas" ;
      bim:subtema   "Planejamento" ;
-     bim:descrição   "Avaliação de riscos" ;
-     bim:é.selecionado.por   bim:API_Ambiente ;
-     bim:é.selecionado.por   bim:API_Andar ;
-     bim:é.selecionado.por   bim:API_Instância ;
-     bim:é.selecionado.por   bim:API_Simbolo ;
-     bim:é.selecionado.por   bim:API_Material  . 
+     bim:descrição   "Avaliação de riscos"  . 
 
 bim:1D.21  rdf:type  owl:NamedIndividual , bim:NBR.D.Arquitetura ;
      bim:é.pertencente.a   bim:1D.Parte3 ;
@@ -1977,12 +2792,7 @@ bim:1D.21  rdf:type  owl:NamedIndividual , bim:NBR.D.Arquitetura ;
      bim:parte   "Parte 3" ;
      bim:tema   "Disciplinas" ;
      bim:subtema   "Arquitetura" ;
-     bim:descrição   "Projetos" ;
-     bim:é.selecionado.por   bim:API_Ambiente ;
-     bim:é.selecionado.por   bim:API_Andar ;
-     bim:é.selecionado.por   bim:API_Instância ;
-     bim:é.selecionado.por   bim:API_Simbolo ;
-     bim:é.selecionado.por   bim:API_Material  . 
+     bim:descrição   "Projetos"  . 
 
 bim:1D.21.11  rdf:type  owl:NamedIndividual , bim:NBR.D.Arquitetura ;
      bim:é.pertencente.a   bim:1D.Parte3 ;
@@ -1990,12 +2800,7 @@ bim:1D.21.11  rdf:type  owl:NamedIndividual , bim:NBR.D.Arquitetura ;
      bim:parte   "Parte 3" ;
      bim:tema   "Disciplinas" ;
      bim:subtema   "Arquitetura" ;
-     bim:descrição   "Arquitetura" ;
-     bim:é.selecionado.por   bim:API_Ambiente ;
-     bim:é.selecionado.por   bim:API_Andar ;
-     bim:é.selecionado.por   bim:API_Instância ;
-     bim:é.selecionado.por   bim:API_Simbolo ;
-     bim:é.selecionado.por   bim:API_Material  . 
+     bim:descrição   "Arquitetura"  . 
 
 bim:1D.21.11.11  rdf:type  owl:NamedIndividual , bim:NBR.D.Arquitetura ;
      bim:é.pertencente.a   bim:1D.Parte3 ;
@@ -2003,12 +2808,7 @@ bim:1D.21.11.11  rdf:type  owl:NamedIndividual , bim:NBR.D.Arquitetura ;
      bim:parte   "Parte 3" ;
      bim:tema   "Disciplinas" ;
      bim:subtema   "Arquitetura" ;
-     bim:descrição   "Arquitetura residencial" ;
-     bim:é.selecionado.por   bim:API_Ambiente ;
-     bim:é.selecionado.por   bim:API_Andar ;
-     bim:é.selecionado.por   bim:API_Instância ;
-     bim:é.selecionado.por   bim:API_Simbolo ;
-     bim:é.selecionado.por   bim:API_Material  . 
+     bim:descrição   "Arquitetura residencial"  . 
 
 bim:1D.21.11.21  rdf:type  owl:NamedIndividual , bim:NBR.D.Arquitetura ;
      bim:é.pertencente.a   bim:1D.Parte3 ;
@@ -2016,12 +2816,7 @@ bim:1D.21.11.21  rdf:type  owl:NamedIndividual , bim:NBR.D.Arquitetura ;
      bim:parte   "Parte 3" ;
      bim:tema   "Disciplinas" ;
      bim:subtema   "Arquitetura" ;
-     bim:descrição   "Arquitetura comercial" ;
-     bim:é.selecionado.por   bim:API_Ambiente ;
-     bim:é.selecionado.por   bim:API_Andar ;
-     bim:é.selecionado.por   bim:API_Instância ;
-     bim:é.selecionado.por   bim:API_Simbolo ;
-     bim:é.selecionado.por   bim:API_Material  . 
+     bim:descrição   "Arquitetura comercial"  . 
 
 bim:1D.21.11.24  rdf:type  owl:NamedIndividual , bim:NBR.D.Arquitetura ;
      bim:é.pertencente.a   bim:1D.Parte3 ;
@@ -2029,12 +2824,7 @@ bim:1D.21.11.24  rdf:type  owl:NamedIndividual , bim:NBR.D.Arquitetura ;
      bim:parte   "Parte 3" ;
      bim:tema   "Disciplinas" ;
      bim:subtema   "Arquitetura" ;
-     bim:descrição   "Arquitetura institucional" ;
-     bim:é.selecionado.por   bim:API_Ambiente ;
-     bim:é.selecionado.por   bim:API_Andar ;
-     bim:é.selecionado.por   bim:API_Instância ;
-     bim:é.selecionado.por   bim:API_Simbolo ;
-     bim:é.selecionado.por   bim:API_Material  . 
+     bim:descrição   "Arquitetura institucional"  . 
 
 bim:1D.21.11.27  rdf:type  owl:NamedIndividual , bim:NBR.D.Arquitetura ;
      bim:é.pertencente.a   bim:1D.Parte3 ;
@@ -2042,12 +2832,7 @@ bim:1D.21.11.27  rdf:type  owl:NamedIndividual , bim:NBR.D.Arquitetura ;
      bim:parte   "Parte 3" ;
      bim:tema   "Disciplinas" ;
      bim:subtema   "Arquitetura" ;
-     bim:descrição   "Arquitetura industrial" ;
-     bim:é.selecionado.por   bim:API_Ambiente ;
-     bim:é.selecionado.por   bim:API_Andar ;
-     bim:é.selecionado.por   bim:API_Instância ;
-     bim:é.selecionado.por   bim:API_Simbolo ;
-     bim:é.selecionado.por   bim:API_Material  . 
+     bim:descrição   "Arquitetura industrial"  . 
 
 bim:1D.21.19  rdf:type  owl:NamedIndividual , bim:NBR.D.Arquitetura ;
      bim:é.pertencente.a   bim:1D.Parte3 ;
@@ -2055,12 +2840,7 @@ bim:1D.21.19  rdf:type  owl:NamedIndividual , bim:NBR.D.Arquitetura ;
      bim:parte   "Parte 3" ;
      bim:tema   "Disciplinas" ;
      bim:subtema   "Arquitetura" ;
-     bim:descrição   "Estado preliminar" ;
-     bim:é.selecionado.por   bim:API_Ambiente ;
-     bim:é.selecionado.por   bim:API_Andar ;
-     bim:é.selecionado.por   bim:API_Instância ;
-     bim:é.selecionado.por   bim:API_Simbolo ;
-     bim:é.selecionado.por   bim:API_Material  . 
+     bim:descrição   "Estado preliminar"  . 
 
 bim:1D.21.21  rdf:type  owl:NamedIndividual , bim:NBR.D.Arquitetura ;
      bim:é.pertencente.a   bim:1D.Parte3 ;
@@ -2068,12 +2848,7 @@ bim:1D.21.21  rdf:type  owl:NamedIndividual , bim:NBR.D.Arquitetura ;
      bim:parte   "Parte 3" ;
      bim:tema   "Disciplinas" ;
      bim:subtema   "Arquitetura" ;
-     bim:descrição   "Paisagismo" ;
-     bim:é.selecionado.por   bim:API_Ambiente ;
-     bim:é.selecionado.por   bim:API_Andar ;
-     bim:é.selecionado.por   bim:API_Instância ;
-     bim:é.selecionado.por   bim:API_Simbolo ;
-     bim:é.selecionado.por   bim:API_Material  . 
+     bim:descrição   "Paisagismo"  . 
 
 bim:1D.21.23  rdf:type  owl:NamedIndividual , bim:NBR.D.Arquitetura ;
      bim:é.pertencente.a   bim:1D.Parte3 ;
@@ -2081,12 +2856,7 @@ bim:1D.21.23  rdf:type  owl:NamedIndividual , bim:NBR.D.Arquitetura ;
      bim:parte   "Parte 3" ;
      bim:tema   "Disciplinas" ;
      bim:subtema   "Arquitetura" ;
-     bim:descrição   "Projeto de interiores" ;
-     bim:é.selecionado.por   bim:API_Ambiente ;
-     bim:é.selecionado.por   bim:API_Andar ;
-     bim:é.selecionado.por   bim:API_Instância ;
-     bim:é.selecionado.por   bim:API_Simbolo ;
-     bim:é.selecionado.por   bim:API_Material  . 
+     bim:descrição   "Projeto de interiores"  . 
 
 bim:1D.21.25  rdf:type  owl:NamedIndividual , bim:NBR.D.Arquitetura ;
      bim:é.pertencente.a   bim:1D.Parte3 ;
@@ -2094,12 +2864,7 @@ bim:1D.21.25  rdf:type  owl:NamedIndividual , bim:NBR.D.Arquitetura ;
      bim:parte   "Parte 3" ;
      bim:tema   "Disciplinas" ;
      bim:subtema   "Arquitetura" ;
-     bim:descrição   "Especificações caderno de encargos" ;
-     bim:é.selecionado.por   bim:API_Ambiente ;
-     bim:é.selecionado.por   bim:API_Andar ;
-     bim:é.selecionado.por   bim:API_Instância ;
-     bim:é.selecionado.por   bim:API_Simbolo ;
-     bim:é.selecionado.por   bim:API_Material  . 
+     bim:descrição   "Especificações caderno de encargos"  . 
 
 bim:1D.21.27  rdf:type  owl:NamedIndividual , bim:NBR.D.Arquitetura ;
      bim:é.pertencente.a   bim:1D.Parte3 ;
@@ -2107,12 +2872,7 @@ bim:1D.21.27  rdf:type  owl:NamedIndividual , bim:NBR.D.Arquitetura ;
      bim:parte   "Parte 3" ;
      bim:tema   "Disciplinas" ;
      bim:subtema   "Arquitetura" ;
-     bim:descrição   "Projeto gráfico" ;
-     bim:é.selecionado.por   bim:API_Ambiente ;
-     bim:é.selecionado.por   bim:API_Andar ;
-     bim:é.selecionado.por   bim:API_Instância ;
-     bim:é.selecionado.por   bim:API_Simbolo ;
-     bim:é.selecionado.por   bim:API_Material  . 
+     bim:descrição   "Projeto gráfico"  . 
 
 bim:1D.21.27.11  rdf:type  owl:NamedIndividual , bim:NBR.D.Arquitetura ;
      bim:é.pertencente.a   bim:1D.Parte3 ;
@@ -2120,12 +2880,7 @@ bim:1D.21.27.11  rdf:type  owl:NamedIndividual , bim:NBR.D.Arquitetura ;
      bim:parte   "Parte 3" ;
      bim:tema   "Disciplinas" ;
      bim:subtema   "Arquitetura" ;
-     bim:descrição   "Projeto de sinalização" ;
-     bim:é.selecionado.por   bim:API_Ambiente ;
-     bim:é.selecionado.por   bim:API_Andar ;
-     bim:é.selecionado.por   bim:API_Instância ;
-     bim:é.selecionado.por   bim:API_Simbolo ;
-     bim:é.selecionado.por   bim:API_Material  . 
+     bim:descrição   "Projeto de sinalização"  . 
 
 bim:1D.21.31  rdf:type  owl:NamedIndividual , bim:NBR.D.Engenharia ;
      bim:é.pertencente.a   bim:1D.Parte3 ;
@@ -2133,12 +2888,7 @@ bim:1D.21.31  rdf:type  owl:NamedIndividual , bim:NBR.D.Engenharia ;
      bim:parte   "Parte 3" ;
      bim:tema   "Disciplinas" ;
      bim:subtema   "Engenharia" ;
-     bim:descrição   "Engenharia" ;
-     bim:é.selecionado.por   bim:API_Ambiente ;
-     bim:é.selecionado.por   bim:API_Andar ;
-     bim:é.selecionado.por   bim:API_Instância ;
-     bim:é.selecionado.por   bim:API_Simbolo ;
-     bim:é.selecionado.por   bim:API_Material  . 
+     bim:descrição   "Engenharia"  . 
 
 bim:1D.21.31.11  rdf:type  owl:NamedIndividual , bim:NBR.D.Engenharia ;
      bim:é.pertencente.a   bim:1D.Parte3 ;
@@ -2146,12 +2896,7 @@ bim:1D.21.31.11  rdf:type  owl:NamedIndividual , bim:NBR.D.Engenharia ;
      bim:parte   "Parte 3" ;
      bim:tema   "Disciplinas" ;
      bim:subtema   "Engenharia" ;
-     bim:descrição   "Engenharia civil" ;
-     bim:é.selecionado.por   bim:API_Ambiente ;
-     bim:é.selecionado.por   bim:API_Andar ;
-     bim:é.selecionado.por   bim:API_Instância ;
-     bim:é.selecionado.por   bim:API_Simbolo ;
-     bim:é.selecionado.por   bim:API_Material  . 
+     bim:descrição   "Engenharia civil"  . 
 
 bim:1D.21.31.11.11  rdf:type  owl:NamedIndividual , bim:NBR.D.Engenharia ;
      bim:é.pertencente.a   bim:1D.Parte3 ;
@@ -2159,12 +2904,7 @@ bim:1D.21.31.11.11  rdf:type  owl:NamedIndividual , bim:NBR.D.Engenharia ;
      bim:parte   "Parte 3" ;
      bim:tema   "Disciplinas" ;
      bim:subtema   "Engenharia" ;
-     bim:descrição   "Engenharia geotécnica" ;
-     bim:é.selecionado.por   bim:API_Ambiente ;
-     bim:é.selecionado.por   bim:API_Andar ;
-     bim:é.selecionado.por   bim:API_Instância ;
-     bim:é.selecionado.por   bim:API_Simbolo ;
-     bim:é.selecionado.por   bim:API_Material  . 
+     bim:descrição   "Engenharia geotécnica"  . 
 
 bim:1D.21.31.14  rdf:type  owl:NamedIndividual , bim:NBR.D.Engenharia ;
      bim:é.pertencente.a   bim:1D.Parte3 ;
@@ -2172,12 +2912,7 @@ bim:1D.21.31.14  rdf:type  owl:NamedIndividual , bim:NBR.D.Engenharia ;
      bim:parte   "Parte 3" ;
      bim:tema   "Disciplinas" ;
      bim:subtema   "Engenharia" ;
-     bim:descrição   "Engenharia de estruturas" ;
-     bim:é.selecionado.por   bim:API_Ambiente ;
-     bim:é.selecionado.por   bim:API_Andar ;
-     bim:é.selecionado.por   bim:API_Instância ;
-     bim:é.selecionado.por   bim:API_Simbolo ;
-     bim:é.selecionado.por   bim:API_Material  . 
+     bim:descrição   "Engenharia de estruturas"  . 
 
 bim:1D.21.31.14.11  rdf:type  owl:NamedIndividual , bim:NBR.D.Engenharia ;
      bim:é.pertencente.a   bim:1D.Parte3 ;
@@ -2185,12 +2920,7 @@ bim:1D.21.31.14.11  rdf:type  owl:NamedIndividual , bim:NBR.D.Engenharia ;
      bim:parte   "Parte 3" ;
      bim:tema   "Disciplinas" ;
      bim:subtema   "Engenharia" ;
-     bim:descrição   "Engenharia de fundações" ;
-     bim:é.selecionado.por   bim:API_Ambiente ;
-     bim:é.selecionado.por   bim:API_Andar ;
-     bim:é.selecionado.por   bim:API_Instância ;
-     bim:é.selecionado.por   bim:API_Simbolo ;
-     bim:é.selecionado.por   bim:API_Material  . 
+     bim:descrição   "Engenharia de fundações"  . 
 
 bim:1D.21.31.14.21  rdf:type  owl:NamedIndividual , bim:NBR.D.Engenharia ;
      bim:é.pertencente.a   bim:1D.Parte3 ;
@@ -2198,12 +2928,7 @@ bim:1D.21.31.14.21  rdf:type  owl:NamedIndividual , bim:NBR.D.Engenharia ;
      bim:parte   "Parte 3" ;
      bim:tema   "Disciplinas" ;
      bim:subtema   "Engenharia" ;
-     bim:descrição   "Engenharia de arranha-céus" ;
-     bim:é.selecionado.por   bim:API_Ambiente ;
-     bim:é.selecionado.por   bim:API_Andar ;
-     bim:é.selecionado.por   bim:API_Instância ;
-     bim:é.selecionado.por   bim:API_Simbolo ;
-     bim:é.selecionado.por   bim:API_Material  . 
+     bim:descrição   "Engenharia de arranha-céus"  . 
 
 bim:1D.21.31.14.31  rdf:type  owl:NamedIndividual , bim:NBR.D.Engenharia ;
      bim:é.pertencente.a   bim:1D.Parte3 ;
@@ -2211,12 +2936,7 @@ bim:1D.21.31.14.31  rdf:type  owl:NamedIndividual , bim:NBR.D.Engenharia ;
      bim:parte   "Parte 3" ;
      bim:tema   "Disciplinas" ;
      bim:subtema   "Engenharia" ;
-     bim:descrição   "Engenharia de estruturas de grandes vãos" ;
-     bim:é.selecionado.por   bim:API_Ambiente ;
-     bim:é.selecionado.por   bim:API_Andar ;
-     bim:é.selecionado.por   bim:API_Instância ;
-     bim:é.selecionado.por   bim:API_Simbolo ;
-     bim:é.selecionado.por   bim:API_Material  . 
+     bim:descrição   "Engenharia de estruturas de grandes vãos"  . 
 
 bim:1D.21.31.14.41  rdf:type  owl:NamedIndividual , bim:NBR.D.Engenharia ;
      bim:é.pertencente.a   bim:1D.Parte3 ;
@@ -2224,12 +2944,7 @@ bim:1D.21.31.14.41  rdf:type  owl:NamedIndividual , bim:NBR.D.Engenharia ;
      bim:parte   "Parte 3" ;
      bim:tema   "Disciplinas" ;
      bim:subtema   "Engenharia" ;
-     bim:descrição   "Engenharia de estruturas tensionadas" ;
-     bim:é.selecionado.por   bim:API_Ambiente ;
-     bim:é.selecionado.por   bim:API_Andar ;
-     bim:é.selecionado.por   bim:API_Instância ;
-     bim:é.selecionado.por   bim:API_Simbolo ;
-     bim:é.selecionado.por   bim:API_Material  . 
+     bim:descrição   "Engenharia de estruturas tensionadas"  . 
 
 bim:1D.21.31.14.51  rdf:type  owl:NamedIndividual , bim:NBR.D.Engenharia ;
      bim:é.pertencente.a   bim:1D.Parte3 ;
@@ -2237,12 +2952,7 @@ bim:1D.21.31.14.51  rdf:type  owl:NamedIndividual , bim:NBR.D.Engenharia ;
      bim:parte   "Parte 3" ;
      bim:tema   "Disciplinas" ;
      bim:subtema   "Engenharia" ;
-     bim:descrição   "Engenharia de estruturas pneumáticas" ;
-     bim:é.selecionado.por   bim:API_Ambiente ;
-     bim:é.selecionado.por   bim:API_Andar ;
-     bim:é.selecionado.por   bim:API_Instância ;
-     bim:é.selecionado.por   bim:API_Simbolo ;
-     bim:é.selecionado.por   bim:API_Material  . 
+     bim:descrição   "Engenharia de estruturas pneumáticas"  . 
 
 bim:1D.21.31.14.54  rdf:type  owl:NamedIndividual , bim:NBR.D.Engenharia ;
      bim:é.pertencente.a   bim:1D.Parte3 ;
@@ -2250,12 +2960,7 @@ bim:1D.21.31.14.54  rdf:type  owl:NamedIndividual , bim:NBR.D.Engenharia ;
      bim:parte   "Parte 3" ;
      bim:tema   "Disciplinas" ;
      bim:subtema   "Engenharia" ;
-     bim:descrição   "Engenharia de estruturas hidráulicas" ;
-     bim:é.selecionado.por   bim:API_Ambiente ;
-     bim:é.selecionado.por   bim:API_Andar ;
-     bim:é.selecionado.por   bim:API_Instância ;
-     bim:é.selecionado.por   bim:API_Simbolo ;
-     bim:é.selecionado.por   bim:API_Material  . 
+     bim:descrição   "Engenharia de estruturas hidráulicas"  . 
 
 bim:1D.21.31.17  rdf:type  owl:NamedIndividual , bim:NBR.D.Engenharia ;
      bim:é.pertencente.a   bim:1D.Parte3 ;
@@ -2263,12 +2968,7 @@ bim:1D.21.31.17  rdf:type  owl:NamedIndividual , bim:NBR.D.Engenharia ;
      bim:parte   "Parte 3" ;
      bim:tema   "Disciplinas" ;
      bim:subtema   "Engenharia" ;
-     bim:descrição   "Engenharia mecânica" ;
-     bim:é.selecionado.por   bim:API_Ambiente ;
-     bim:é.selecionado.por   bim:API_Andar ;
-     bim:é.selecionado.por   bim:API_Instância ;
-     bim:é.selecionado.por   bim:API_Simbolo ;
-     bim:é.selecionado.por   bim:API_Material  . 
+     bim:descrição   "Engenharia mecânica"  . 
 
 bim:1D.21.31.17.11  rdf:type  owl:NamedIndividual , bim:NBR.D.Engenharia ;
      bim:é.pertencente.a   bim:1D.Parte3 ;
@@ -2276,12 +2976,7 @@ bim:1D.21.31.17.11  rdf:type  owl:NamedIndividual , bim:NBR.D.Engenharia ;
      bim:parte   "Parte 3" ;
      bim:tema   "Disciplinas" ;
      bim:subtema   "Engenharia" ;
-     bim:descrição   "Engenharia de instalações hidráulicas" ;
-     bim:é.selecionado.por   bim:API_Ambiente ;
-     bim:é.selecionado.por   bim:API_Andar ;
-     bim:é.selecionado.por   bim:API_Instância ;
-     bim:é.selecionado.por   bim:API_Simbolo ;
-     bim:é.selecionado.por   bim:API_Material  . 
+     bim:descrição   "Engenharia de instalações hidráulicas"  . 
 
 bim:1D.21.31.17.21  rdf:type  owl:NamedIndividual , bim:NBR.D.Engenharia ;
      bim:é.pertencente.a   bim:1D.Parte3 ;
@@ -2289,12 +2984,7 @@ bim:1D.21.31.17.21  rdf:type  owl:NamedIndividual , bim:NBR.D.Engenharia ;
      bim:parte   "Parte 3" ;
      bim:tema   "Disciplinas" ;
      bim:subtema   "Engenharia" ;
-     bim:descrição   "Engenharia de proteção contra incêndios" ;
-     bim:é.selecionado.por   bim:API_Ambiente ;
-     bim:é.selecionado.por   bim:API_Andar ;
-     bim:é.selecionado.por   bim:API_Instância ;
-     bim:é.selecionado.por   bim:API_Simbolo ;
-     bim:é.selecionado.por   bim:API_Material  . 
+     bim:descrição   "Engenharia de proteção contra incêndios"  . 
 
 bim:1D.21.31.17.31  rdf:type  owl:NamedIndividual , bim:NBR.D.Engenharia ;
      bim:é.pertencente.a   bim:1D.Parte3 ;
@@ -2302,12 +2992,7 @@ bim:1D.21.31.17.31  rdf:type  owl:NamedIndividual , bim:NBR.D.Engenharia ;
      bim:parte   "Parte 3" ;
      bim:tema   "Disciplinas" ;
      bim:subtema   "Engenharia" ;
-     bim:descrição   "Engenharia de calefação - ventilação e ar-condicionado" ;
-     bim:é.selecionado.por   bim:API_Ambiente ;
-     bim:é.selecionado.por   bim:API_Andar ;
-     bim:é.selecionado.por   bim:API_Instância ;
-     bim:é.selecionado.por   bim:API_Simbolo ;
-     bim:é.selecionado.por   bim:API_Material  . 
+     bim:descrição   "Engenharia de calefação - ventilação e ar-condicionado"  . 
 
 bim:1D.21.31.17.33  rdf:type  owl:NamedIndividual , bim:NBR.D.Engenharia ;
      bim:é.pertencente.a   bim:1D.Parte3 ;
@@ -2315,12 +3000,7 @@ bim:1D.21.31.17.33  rdf:type  owl:NamedIndividual , bim:NBR.D.Engenharia ;
      bim:parte   "Parte 3" ;
      bim:tema   "Disciplinas" ;
      bim:subtema   "Engenharia" ;
-     bim:descrição   "Engenharia de refrigeração" ;
-     bim:é.selecionado.por   bim:API_Ambiente ;
-     bim:é.selecionado.por   bim:API_Andar ;
-     bim:é.selecionado.por   bim:API_Instância ;
-     bim:é.selecionado.por   bim:API_Simbolo ;
-     bim:é.selecionado.por   bim:API_Material  . 
+     bim:descrição   "Engenharia de refrigeração"  . 
 
 bim:1D.21.31.17.34  rdf:type  owl:NamedIndividual , bim:NBR.D.Engenharia ;
      bim:é.pertencente.a   bim:1D.Parte3 ;
@@ -2328,12 +3008,7 @@ bim:1D.21.31.17.34  rdf:type  owl:NamedIndividual , bim:NBR.D.Engenharia ;
      bim:parte   "Parte 3" ;
      bim:tema   "Disciplinas" ;
      bim:subtema   "Engenharia" ;
-     bim:descrição   "Engenharia de monitoramento e controle de energia" ;
-     bim:é.selecionado.por   bim:API_Ambiente ;
-     bim:é.selecionado.por   bim:API_Andar ;
-     bim:é.selecionado.por   bim:API_Instância ;
-     bim:é.selecionado.por   bim:API_Simbolo ;
-     bim:é.selecionado.por   bim:API_Material  . 
+     bim:descrição   "Engenharia de monitoramento e controle de energia"  . 
 
 bim:1D.21.31.17.37  rdf:type  owl:NamedIndividual , bim:NBR.D.Engenharia ;
      bim:é.pertencente.a   bim:1D.Parte3 ;
@@ -2341,12 +3016,7 @@ bim:1D.21.31.17.37  rdf:type  owl:NamedIndividual , bim:NBR.D.Engenharia ;
      bim:parte   "Parte 3" ;
      bim:tema   "Disciplinas" ;
      bim:subtema   "Engenharia" ;
-     bim:descrição   "Hidrologia" ;
-     bim:é.selecionado.por   bim:API_Ambiente ;
-     bim:é.selecionado.por   bim:API_Andar ;
-     bim:é.selecionado.por   bim:API_Instância ;
-     bim:é.selecionado.por   bim:API_Simbolo ;
-     bim:é.selecionado.por   bim:API_Material  . 
+     bim:descrição   "Hidrologia"  . 
 
 bim:1D.21.31.21  rdf:type  owl:NamedIndividual , bim:NBR.D.Engenharia ;
      bim:é.pertencente.a   bim:1D.Parte3 ;
@@ -2354,12 +3024,7 @@ bim:1D.21.31.21  rdf:type  owl:NamedIndividual , bim:NBR.D.Engenharia ;
      bim:parte   "Parte 3" ;
      bim:tema   "Disciplinas" ;
      bim:subtema   "Engenharia" ;
-     bim:descrição   "Engenharia elétrica" ;
-     bim:é.selecionado.por   bim:API_Ambiente ;
-     bim:é.selecionado.por   bim:API_Andar ;
-     bim:é.selecionado.por   bim:API_Instância ;
-     bim:é.selecionado.por   bim:API_Simbolo ;
-     bim:é.selecionado.por   bim:API_Material  . 
+     bim:descrição   "Engenharia elétrica"  . 
 
 bim:1D.21.31.21.11  rdf:type  owl:NamedIndividual , bim:NBR.D.Engenharia ;
      bim:é.pertencente.a   bim:1D.Parte3 ;
@@ -2367,12 +3032,7 @@ bim:1D.21.31.21.11  rdf:type  owl:NamedIndividual , bim:NBR.D.Engenharia ;
      bim:parte   "Parte 3" ;
      bim:tema   "Disciplinas" ;
      bim:subtema   "Engenharia" ;
-     bim:descrição   "Engenharia de afta tensão" ;
-     bim:é.selecionado.por   bim:API_Ambiente ;
-     bim:é.selecionado.por   bim:API_Andar ;
-     bim:é.selecionado.por   bim:API_Instância ;
-     bim:é.selecionado.por   bim:API_Simbolo ;
-     bim:é.selecionado.por   bim:API_Material  . 
+     bim:descrição   "Engenharia de afta tensão"  . 
 
 bim:1D.21.31.21.21  rdf:type  owl:NamedIndividual , bim:NBR.D.Engenharia ;
      bim:é.pertencente.a   bim:1D.Parte3 ;
@@ -2380,12 +3040,7 @@ bim:1D.21.31.21.21  rdf:type  owl:NamedIndividual , bim:NBR.D.Engenharia ;
      bim:parte   "Parte 3" ;
      bim:tema   "Disciplinas" ;
      bim:subtema   "Engenharia" ;
-     bim:descrição   "Engenharia de média tensão" ;
-     bim:é.selecionado.por   bim:API_Ambiente ;
-     bim:é.selecionado.por   bim:API_Andar ;
-     bim:é.selecionado.por   bim:API_Instância ;
-     bim:é.selecionado.por   bim:API_Simbolo ;
-     bim:é.selecionado.por   bim:API_Material  . 
+     bim:descrição   "Engenharia de média tensão"  . 
 
 bim:1D.21.31.21.31  rdf:type  owl:NamedIndividual , bim:NBR.D.Engenharia ;
      bim:é.pertencente.a   bim:1D.Parte3 ;
@@ -2393,12 +3048,7 @@ bim:1D.21.31.21.31  rdf:type  owl:NamedIndividual , bim:NBR.D.Engenharia ;
      bim:parte   "Parte 3" ;
      bim:tema   "Disciplinas" ;
      bim:subtema   "Engenharia" ;
-     bim:descrição   "Engenharia de baixa tensão" ;
-     bim:é.selecionado.por   bim:API_Ambiente ;
-     bim:é.selecionado.por   bim:API_Andar ;
-     bim:é.selecionado.por   bim:API_Instância ;
-     bim:é.selecionado.por   bim:API_Simbolo ;
-     bim:é.selecionado.por   bim:API_Material  . 
+     bim:descrição   "Engenharia de baixa tensão"  . 
 
 bim:1D.21.31.23  rdf:type  owl:NamedIndividual , bim:NBR.D.Engenharia ;
      bim:é.pertencente.a   bim:1D.Parte3 ;
@@ -2406,12 +3056,7 @@ bim:1D.21.31.23  rdf:type  owl:NamedIndividual , bim:NBR.D.Engenharia ;
      bim:parte   "Parte 3" ;
      bim:tema   "Disciplinas" ;
      bim:subtema   "Engenharia" ;
-     bim:descrição   "Engenharia de comunicação" ;
-     bim:é.selecionado.por   bim:API_Ambiente ;
-     bim:é.selecionado.por   bim:API_Andar ;
-     bim:é.selecionado.por   bim:API_Instância ;
-     bim:é.selecionado.por   bim:API_Simbolo ;
-     bim:é.selecionado.por   bim:API_Material  . 
+     bim:descrição   "Engenharia de comunicação"  . 
 
 bim:1D.21.31.23.11  rdf:type  owl:NamedIndividual , bim:NBR.D.Engenharia ;
      bim:é.pertencente.a   bim:1D.Parte3 ;
@@ -2419,12 +3064,7 @@ bim:1D.21.31.23.11  rdf:type  owl:NamedIndividual , bim:NBR.D.Engenharia ;
      bim:parte   "Parte 3" ;
      bim:tema   "Disciplinas" ;
      bim:subtema   "Engenharia" ;
-     bim:descrição   "Engenharia de redes de informática" ;
-     bim:é.selecionado.por   bim:API_Ambiente ;
-     bim:é.selecionado.por   bim:API_Andar ;
-     bim:é.selecionado.por   bim:API_Instância ;
-     bim:é.selecionado.por   bim:API_Simbolo ;
-     bim:é.selecionado.por   bim:API_Material  . 
+     bim:descrição   "Engenharia de redes de informática"  . 
 
 bim:1D.21.31.23.14  rdf:type  owl:NamedIndividual , bim:NBR.D.Engenharia ;
      bim:é.pertencente.a   bim:1D.Parte3 ;
@@ -2432,12 +3072,7 @@ bim:1D.21.31.23.14  rdf:type  owl:NamedIndividual , bim:NBR.D.Engenharia ;
      bim:parte   "Parte 3" ;
      bim:tema   "Disciplinas" ;
      bim:subtema   "Engenharia" ;
-     bim:descrição   "Engenharia de detecção e alarme" ;
-     bim:é.selecionado.por   bim:API_Ambiente ;
-     bim:é.selecionado.por   bim:API_Andar ;
-     bim:é.selecionado.por   bim:API_Instância ;
-     bim:é.selecionado.por   bim:API_Simbolo ;
-     bim:é.selecionado.por   bim:API_Material  . 
+     bim:descrição   "Engenharia de detecção e alarme"  . 
 
 bim:1D.21.31.23.21  rdf:type  owl:NamedIndividual , bim:NBR.D.Engenharia ;
      bim:é.pertencente.a   bim:1D.Parte3 ;
@@ -2445,12 +3080,7 @@ bim:1D.21.31.23.21  rdf:type  owl:NamedIndividual , bim:NBR.D.Engenharia ;
      bim:parte   "Parte 3" ;
      bim:tema   "Disciplinas" ;
      bim:subtema   "Engenharia" ;
-     bim:descrição   "Engenharia audiovisual" ;
-     bim:é.selecionado.por   bim:API_Ambiente ;
-     bim:é.selecionado.por   bim:API_Andar ;
-     bim:é.selecionado.por   bim:API_Instância ;
-     bim:é.selecionado.por   bim:API_Simbolo ;
-     bim:é.selecionado.por   bim:API_Material  . 
+     bim:descrição   "Engenharia audiovisual"  . 
 
 bim:1D.21.31.24  rdf:type  owl:NamedIndividual , bim:NBR.D.Engenharia ;
      bim:é.pertencente.a   bim:1D.Parte3 ;
@@ -2458,12 +3088,7 @@ bim:1D.21.31.24  rdf:type  owl:NamedIndividual , bim:NBR.D.Engenharia ;
      bim:parte   "Parte 3" ;
      bim:tema   "Disciplinas" ;
      bim:subtema   "Engenharia" ;
-     bim:descrição   "Engenharia de processos" ;
-     bim:é.selecionado.por   bim:API_Ambiente ;
-     bim:é.selecionado.por   bim:API_Andar ;
-     bim:é.selecionado.por   bim:API_Instância ;
-     bim:é.selecionado.por   bim:API_Simbolo ;
-     bim:é.selecionado.por   bim:API_Material  . 
+     bim:descrição   "Engenharia de processos"  . 
 
 bim:1D.21.31.24.11  rdf:type  owl:NamedIndividual , bim:NBR.D.Engenharia ;
      bim:é.pertencente.a   bim:1D.Parte3 ;
@@ -2471,12 +3096,7 @@ bim:1D.21.31.24.11  rdf:type  owl:NamedIndividual , bim:NBR.D.Engenharia ;
      bim:parte   "Parte 3" ;
      bim:tema   "Disciplinas" ;
      bim:subtema   "Engenharia" ;
-     bim:descrição   "Engenharia de tubulações" ;
-     bim:é.selecionado.por   bim:API_Ambiente ;
-     bim:é.selecionado.por   bim:API_Andar ;
-     bim:é.selecionado.por   bim:API_Instância ;
-     bim:é.selecionado.por   bim:API_Simbolo ;
-     bim:é.selecionado.por   bim:API_Material  . 
+     bim:descrição   "Engenharia de tubulações"  . 
 
 bim:1D.21.31.24.21  rdf:type  owl:NamedIndividual , bim:NBR.D.Engenharia ;
      bim:é.pertencente.a   bim:1D.Parte3 ;
@@ -2484,12 +3104,7 @@ bim:1D.21.31.24.21  rdf:type  owl:NamedIndividual , bim:NBR.D.Engenharia ;
      bim:parte   "Parte 3" ;
      bim:tema   "Disciplinas" ;
      bim:subtema   "Engenharia" ;
-     bim:descrição   "Engenharia eólica" ;
-     bim:é.selecionado.por   bim:API_Ambiente ;
-     bim:é.selecionado.por   bim:API_Andar ;
-     bim:é.selecionado.por   bim:API_Instância ;
-     bim:é.selecionado.por   bim:API_Simbolo ;
-     bim:é.selecionado.por   bim:API_Material  . 
+     bim:descrição   "Engenharia eólica"  . 
 
 bim:1D.21.31.24.31  rdf:type  owl:NamedIndividual , bim:NBR.D.Engenharia ;
      bim:é.pertencente.a   bim:1D.Parte3 ;
@@ -2497,12 +3112,7 @@ bim:1D.21.31.24.31  rdf:type  owl:NamedIndividual , bim:NBR.D.Engenharia ;
      bim:parte   "Parte 3" ;
      bim:tema   "Disciplinas" ;
      bim:subtema   "Engenharia" ;
-     bim:descrição   "Engenharia de cogeração" ;
-     bim:é.selecionado.por   bim:API_Ambiente ;
-     bim:é.selecionado.por   bim:API_Andar ;
-     bim:é.selecionado.por   bim:API_Instância ;
-     bim:é.selecionado.por   bim:API_Simbolo ;
-     bim:é.selecionado.por   bim:API_Material  . 
+     bim:descrição   "Engenharia de cogeração"  . 
 
 bim:1D.21.31.24.41  rdf:type  owl:NamedIndividual , bim:NBR.D.Engenharia ;
      bim:é.pertencente.a   bim:1D.Parte3 ;
@@ -2510,12 +3120,7 @@ bim:1D.21.31.24.41  rdf:type  owl:NamedIndividual , bim:NBR.D.Engenharia ;
      bim:parte   "Parte 3" ;
      bim:tema   "Disciplinas" ;
      bim:subtema   "Engenharia" ;
-     bim:descrição   "Engenharia nuclear" ;
-     bim:é.selecionado.por   bim:API_Ambiente ;
-     bim:é.selecionado.por   bim:API_Andar ;
-     bim:é.selecionado.por   bim:API_Instância ;
-     bim:é.selecionado.por   bim:API_Simbolo ;
-     bim:é.selecionado.por   bim:API_Material  . 
+     bim:descrição   "Engenharia nuclear"  . 
 
 bim:1D.21.31.24.51  rdf:type  owl:NamedIndividual , bim:NBR.D.Engenharia ;
      bim:é.pertencente.a   bim:1D.Parte3 ;
@@ -2523,12 +3128,7 @@ bim:1D.21.31.24.51  rdf:type  owl:NamedIndividual , bim:NBR.D.Engenharia ;
      bim:parte   "Parte 3" ;
      bim:tema   "Disciplinas" ;
      bim:subtema   "Engenharia" ;
-     bim:descrição   "Engenharia sanitária (inclui engenharia de gestão de resíduos)" ;
-     bim:é.selecionado.por   bim:API_Ambiente ;
-     bim:é.selecionado.por   bim:API_Andar ;
-     bim:é.selecionado.por   bim:API_Instância ;
-     bim:é.selecionado.por   bim:API_Simbolo ;
-     bim:é.selecionado.por   bim:API_Material  . 
+     bim:descrição   "Engenharia sanitária (inclui engenharia de gestão de resíduos)"  . 
 
 bim:1D.21.31.27  rdf:type  owl:NamedIndividual , bim:NBR.D.Engenharia ;
      bim:é.pertencente.a   bim:1D.Parte3 ;
@@ -2536,12 +3136,7 @@ bim:1D.21.31.27  rdf:type  owl:NamedIndividual , bim:NBR.D.Engenharia ;
      bim:parte   "Parte 3" ;
      bim:tema   "Disciplinas" ;
      bim:subtema   "Engenharia" ;
-     bim:descrição   "Engenharia militar" ;
-     bim:é.selecionado.por   bim:API_Ambiente ;
-     bim:é.selecionado.por   bim:API_Andar ;
-     bim:é.selecionado.por   bim:API_Instância ;
-     bim:é.selecionado.por   bim:API_Simbolo ;
-     bim:é.selecionado.por   bim:API_Material  . 
+     bim:descrição   "Engenharia militar"  . 
 
 bim:1D.21.31.99  rdf:type  owl:NamedIndividual , bim:NBR.D.Engenharia ;
      bim:é.pertencente.a   bim:1D.Parte3 ;
@@ -2549,12 +3144,7 @@ bim:1D.21.31.99  rdf:type  owl:NamedIndividual , bim:NBR.D.Engenharia ;
      bim:parte   "Parte 3" ;
      bim:tema   "Disciplinas" ;
      bim:subtema   "Engenharia" ;
-     bim:descrição   "Outras engenharias" ;
-     bim:é.selecionado.por   bim:API_Ambiente ;
-     bim:é.selecionado.por   bim:API_Andar ;
-     bim:é.selecionado.por   bim:API_Instância ;
-     bim:é.selecionado.por   bim:API_Simbolo ;
-     bim:é.selecionado.por   bim:API_Material  . 
+     bim:descrição   "Outras engenharias"  . 
 
 bim:1D.21.31.99.11  rdf:type  owl:NamedIndividual , bim:NBR.D.Engenharia ;
      bim:é.pertencente.a   bim:1D.Parte3 ;
@@ -2562,12 +3152,7 @@ bim:1D.21.31.99.11  rdf:type  owl:NamedIndividual , bim:NBR.D.Engenharia ;
      bim:parte   "Parte 3" ;
      bim:tema   "Disciplinas" ;
      bim:subtema   "Engenharia" ;
-     bim:descrição   "Engenharia acústica / proteção contra irradiações" ;
-     bim:é.selecionado.por   bim:API_Ambiente ;
-     bim:é.selecionado.por   bim:API_Andar ;
-     bim:é.selecionado.por   bim:API_Instância ;
-     bim:é.selecionado.por   bim:API_Simbolo ;
-     bim:é.selecionado.por   bim:API_Material  . 
+     bim:descrição   "Engenharia acústica / proteção contra irradiações"  . 
 
 bim:1D.21.31.99.14  rdf:type  owl:NamedIndividual , bim:NBR.D.Engenharia ;
      bim:é.pertencente.a   bim:1D.Parte3 ;
@@ -2575,12 +3160,7 @@ bim:1D.21.31.99.14  rdf:type  owl:NamedIndividual , bim:NBR.D.Engenharia ;
      bim:parte   "Parte 3" ;
      bim:tema   "Disciplinas" ;
      bim:subtema   "Engenharia" ;
-     bim:descrição   "Engenharia de segurança fisica / antiterrorismo" ;
-     bim:é.selecionado.por   bim:API_Ambiente ;
-     bim:é.selecionado.por   bim:API_Andar ;
-     bim:é.selecionado.por   bim:API_Instância ;
-     bim:é.selecionado.por   bim:API_Simbolo ;
-     bim:é.selecionado.por   bim:API_Material  . 
+     bim:descrição   "Engenharia de segurança fisica / antiterrorismo"  . 
 
 bim:1D.21.31.99.17  rdf:type  owl:NamedIndividual , bim:NBR.D.Engenharia ;
      bim:é.pertencente.a   bim:1D.Parte3 ;
@@ -2588,12 +3168,7 @@ bim:1D.21.31.99.17  rdf:type  owl:NamedIndividual , bim:NBR.D.Engenharia ;
      bim:parte   "Parte 3" ;
      bim:tema   "Disciplinas" ;
      bim:subtema   "Engenharia" ;
-     bim:descrição   "Engenharia de valor" ;
-     bim:é.selecionado.por   bim:API_Ambiente ;
-     bim:é.selecionado.por   bim:API_Andar ;
-     bim:é.selecionado.por   bim:API_Instância ;
-     bim:é.selecionado.por   bim:API_Simbolo ;
-     bim:é.selecionado.por   bim:API_Material  . 
+     bim:descrição   "Engenharia de valor"  . 
 
 bim:1D.21.99  rdf:type  owl:NamedIndividual , bim:NBR.D.Especialidade ;
      bim:é.pertencente.a   bim:1D.Parte3 ;
@@ -2601,12 +3176,7 @@ bim:1D.21.99  rdf:type  owl:NamedIndividual , bim:NBR.D.Especialidade ;
      bim:parte   "Parte 3" ;
      bim:tema   "Disciplinas" ;
      bim:subtema   "Especialidades" ;
-     bim:descrição   "Outros projetos" ;
-     bim:é.selecionado.por   bim:API_Ambiente ;
-     bim:é.selecionado.por   bim:API_Andar ;
-     bim:é.selecionado.por   bim:API_Instância ;
-     bim:é.selecionado.por   bim:API_Simbolo ;
-     bim:é.selecionado.por   bim:API_Material  . 
+     bim:descrição   "Outros projetos"  . 
 
 bim:1D.21.99.11  rdf:type  owl:NamedIndividual , bim:NBR.D.Especialidade ;
      bim:é.pertencente.a   bim:1D.Parte3 ;
@@ -2614,12 +3184,7 @@ bim:1D.21.99.11  rdf:type  owl:NamedIndividual , bim:NBR.D.Especialidade ;
      bim:parte   "Parte 3" ;
      bim:tema   "Disciplinas" ;
      bim:subtema   "Especialidades" ;
-     bim:descrição   "Projetos de fontes" ;
-     bim:é.selecionado.por   bim:API_Ambiente ;
-     bim:é.selecionado.por   bim:API_Andar ;
-     bim:é.selecionado.por   bim:API_Instância ;
-     bim:é.selecionado.por   bim:API_Simbolo ;
-     bim:é.selecionado.por   bim:API_Material  . 
+     bim:descrição   "Projetos de fontes"  . 
 
 bim:1D.21.99.14  rdf:type  owl:NamedIndividual , bim:NBR.D.Especialidade ;
      bim:é.pertencente.a   bim:1D.Parte3 ;
@@ -2627,12 +3192,7 @@ bim:1D.21.99.14  rdf:type  owl:NamedIndividual , bim:NBR.D.Especialidade ;
      bim:parte   "Parte 3" ;
      bim:tema   "Disciplinas" ;
      bim:subtema   "Especialidades" ;
-     bim:descrição   "Projeto de ferramentas / equipamentos para acabamento" ;
-     bim:é.selecionado.por   bim:API_Ambiente ;
-     bim:é.selecionado.por   bim:API_Andar ;
-     bim:é.selecionado.por   bim:API_Instância ;
-     bim:é.selecionado.por   bim:API_Simbolo ;
-     bim:é.selecionado.por   bim:API_Material  . 
+     bim:descrição   "Projeto de ferramentas / equipamentos para acabamento"  . 
 
 bim:1D.21.99.15  rdf:type  owl:NamedIndividual , bim:NBR.D.Especialidade ;
      bim:é.pertencente.a   bim:1D.Parte3 ;
@@ -2640,12 +3200,7 @@ bim:1D.21.99.15  rdf:type  owl:NamedIndividual , bim:NBR.D.Especialidade ;
      bim:parte   "Parte 3" ;
      bim:tema   "Disciplinas" ;
      bim:subtema   "Especialidades" ;
-     bim:descrição   "Especialista em projetos extraterrestres" ;
-     bim:é.selecionado.por   bim:API_Ambiente ;
-     bim:é.selecionado.por   bim:API_Andar ;
-     bim:é.selecionado.por   bim:API_Instância ;
-     bim:é.selecionado.por   bim:API_Simbolo ;
-     bim:é.selecionado.por   bim:API_Material  . 
+     bim:descrição   "Especialista em projetos extraterrestres"  . 
 
 bim:1D.21.99.22  rdf:type  owl:NamedIndividual , bim:NBR.D.Especialidade ;
      bim:é.pertencente.a   bim:1D.Parte3 ;
@@ -2653,12 +3208,7 @@ bim:1D.21.99.22  rdf:type  owl:NamedIndividual , bim:NBR.D.Especialidade ;
      bim:parte   "Parte 3" ;
      bim:tema   "Disciplinas" ;
      bim:subtema   "Especialidades" ;
-     bim:descrição   "Especialista em projetos de serviços de saúde" ;
-     bim:é.selecionado.por   bim:API_Ambiente ;
-     bim:é.selecionado.por   bim:API_Andar ;
-     bim:é.selecionado.por   bim:API_Instância ;
-     bim:é.selecionado.por   bim:API_Simbolo ;
-     bim:é.selecionado.por   bim:API_Material  . 
+     bim:descrição   "Especialista em projetos de serviços de saúde"  . 
 
 bim:1D.21.99.22.11  rdf:type  owl:NamedIndividual , bim:NBR.D.Especialidade ;
      bim:é.pertencente.a   bim:1D.Parte3 ;
@@ -2666,12 +3216,7 @@ bim:1D.21.99.22.11  rdf:type  owl:NamedIndividual , bim:NBR.D.Especialidade ;
      bim:parte   "Parte 3" ;
      bim:tema   "Disciplinas" ;
      bim:subtema   "Especialidades" ;
-     bim:descrição   "Especialista em projetos de hospitais" ;
-     bim:é.selecionado.por   bim:API_Ambiente ;
-     bim:é.selecionado.por   bim:API_Andar ;
-     bim:é.selecionado.por   bim:API_Instância ;
-     bim:é.selecionado.por   bim:API_Simbolo ;
-     bim:é.selecionado.por   bim:API_Material  . 
+     bim:descrição   "Especialista em projetos de hospitais"  . 
 
 bim:1D.21.99.22.21  rdf:type  owl:NamedIndividual , bim:NBR.D.Especialidade ;
      bim:é.pertencente.a   bim:1D.Parte3 ;
@@ -2679,12 +3224,7 @@ bim:1D.21.99.22.21  rdf:type  owl:NamedIndividual , bim:NBR.D.Especialidade ;
      bim:parte   "Parte 3" ;
      bim:tema   "Disciplinas" ;
      bim:subtema   "Especialidades" ;
-     bim:descrição   "Especialista em projetos de casas de repouso" ;
-     bim:é.selecionado.por   bim:API_Ambiente ;
-     bim:é.selecionado.por   bim:API_Andar ;
-     bim:é.selecionado.por   bim:API_Instância ;
-     bim:é.selecionado.por   bim:API_Simbolo ;
-     bim:é.selecionado.por   bim:API_Material  . 
+     bim:descrição   "Especialista em projetos de casas de repouso"  . 
 
 bim:1D.21.99.24  rdf:type  owl:NamedIndividual , bim:NBR.D.Especialidade ;
      bim:é.pertencente.a   bim:1D.Parte3 ;
@@ -2692,12 +3232,7 @@ bim:1D.21.99.24  rdf:type  owl:NamedIndividual , bim:NBR.D.Especialidade ;
      bim:parte   "Parte 3" ;
      bim:tema   "Disciplinas" ;
      bim:subtema   "Especialidades" ;
-     bim:descrição   "Especialista em projetos de infraestrutura" ;
-     bim:é.selecionado.por   bim:API_Ambiente ;
-     bim:é.selecionado.por   bim:API_Andar ;
-     bim:é.selecionado.por   bim:API_Instância ;
-     bim:é.selecionado.por   bim:API_Simbolo ;
-     bim:é.selecionado.por   bim:API_Material  . 
+     bim:descrição   "Especialista em projetos de infraestrutura"  . 
 
 bim:1D.21.99.25  rdf:type  owl:NamedIndividual , bim:NBR.D.Especialidade ;
      bim:é.pertencente.a   bim:1D.Parte3 ;
@@ -2705,12 +3240,7 @@ bim:1D.21.99.25  rdf:type  owl:NamedIndividual , bim:NBR.D.Especialidade ;
      bim:parte   "Parte 3" ;
      bim:tema   "Disciplinas" ;
      bim:subtema   "Especialidades" ;
-     bim:descrição   "Especialista em projetos de irrigação" ;
-     bim:é.selecionado.por   bim:API_Ambiente ;
-     bim:é.selecionado.por   bim:API_Andar ;
-     bim:é.selecionado.por   bim:API_Instância ;
-     bim:é.selecionado.por   bim:API_Simbolo ;
-     bim:é.selecionado.por   bim:API_Material  . 
+     bim:descrição   "Especialista em projetos de irrigação"  . 
 
 bim:1D.21.99.26  rdf:type  owl:NamedIndividual , bim:NBR.D.Especialidade ;
      bim:é.pertencente.a   bim:1D.Parte3 ;
@@ -2718,12 +3248,7 @@ bim:1D.21.99.26  rdf:type  owl:NamedIndividual , bim:NBR.D.Especialidade ;
      bim:parte   "Parte 3" ;
      bim:tema   "Disciplinas" ;
      bim:subtema   "Especialidades" ;
-     bim:descrição   "Especialista em projetos de laboratórios" ;
-     bim:é.selecionado.por   bim:API_Ambiente ;
-     bim:é.selecionado.por   bim:API_Andar ;
-     bim:é.selecionado.por   bim:API_Instância ;
-     bim:é.selecionado.por   bim:API_Simbolo ;
-     bim:é.selecionado.por   bim:API_Material  . 
+     bim:descrição   "Especialista em projetos de laboratórios"  . 
 
 bim:1D.21.99.28  rdf:type  owl:NamedIndividual , bim:NBR.D.Especialidade ;
      bim:é.pertencente.a   bim:1D.Parte3 ;
@@ -2731,12 +3256,7 @@ bim:1D.21.99.28  rdf:type  owl:NamedIndividual , bim:NBR.D.Especialidade ;
      bim:parte   "Parte 3" ;
      bim:tema   "Disciplinas" ;
      bim:subtema   "Especialidades" ;
-     bim:descrição   "Especialista em projetos de iluminação" ;
-     bim:é.selecionado.por   bim:API_Ambiente ;
-     bim:é.selecionado.por   bim:API_Andar ;
-     bim:é.selecionado.por   bim:API_Instância ;
-     bim:é.selecionado.por   bim:API_Simbolo ;
-     bim:é.selecionado.por   bim:API_Material  . 
+     bim:descrição   "Especialista em projetos de iluminação"  . 
 
 bim:1D.21.99.29  rdf:type  owl:NamedIndividual , bim:NBR.D.Especialidade ;
      bim:é.pertencente.a   bim:1D.Parte3 ;
@@ -2744,12 +3264,7 @@ bim:1D.21.99.29  rdf:type  owl:NamedIndividual , bim:NBR.D.Especialidade ;
      bim:parte   "Parte 3" ;
      bim:tema   "Disciplinas" ;
      bim:subtema   "Especialidades" ;
-     bim:descrição   "Especialista em projetos de marinas" ;
-     bim:é.selecionado.por   bim:API_Ambiente ;
-     bim:é.selecionado.por   bim:API_Andar ;
-     bim:é.selecionado.por   bim:API_Instância ;
-     bim:é.selecionado.por   bim:API_Simbolo ;
-     bim:é.selecionado.por   bim:API_Material  . 
+     bim:descrição   "Especialista em projetos de marinas"  . 
 
 bim:1D.21.99.31  rdf:type  owl:NamedIndividual , bim:NBR.D.Especialidade ;
      bim:é.pertencente.a   bim:1D.Parte3 ;
@@ -2757,12 +3272,7 @@ bim:1D.21.99.31  rdf:type  owl:NamedIndividual , bim:NBR.D.Especialidade ;
      bim:parte   "Parte 3" ;
      bim:tema   "Disciplinas" ;
      bim:subtema   "Especialidades" ;
-     bim:descrição   "Especialista em maquetes e modelos" ;
-     bim:é.selecionado.por   bim:API_Ambiente ;
-     bim:é.selecionado.por   bim:API_Andar ;
-     bim:é.selecionado.por   bim:API_Instância ;
-     bim:é.selecionado.por   bim:API_Simbolo ;
-     bim:é.selecionado.por   bim:API_Material  . 
+     bim:descrição   "Especialista em maquetes e modelos"  . 
 
 bim:1D.21.99.39  rdf:type  owl:NamedIndividual , bim:NBR.D.Especialidade ;
      bim:é.pertencente.a   bim:1D.Parte3 ;
@@ -2770,12 +3280,7 @@ bim:1D.21.99.39  rdf:type  owl:NamedIndividual , bim:NBR.D.Especialidade ;
      bim:parte   "Parte 3" ;
      bim:tema   "Disciplinas" ;
      bim:subtema   "Especialidades" ;
-     bim:descrição   "Especialista em projeto de sistemas solares" ;
-     bim:é.selecionado.por   bim:API_Ambiente ;
-     bim:é.selecionado.por   bim:API_Andar ;
-     bim:é.selecionado.por   bim:API_Instância ;
-     bim:é.selecionado.por   bim:API_Simbolo ;
-     bim:é.selecionado.por   bim:API_Material  . 
+     bim:descrição   "Especialista em projeto de sistemas solares"  . 
 
 bim:1D.21.99.45  rdf:type  owl:NamedIndividual , bim:NBR.D.Especialidade ;
      bim:é.pertencente.a   bim:1D.Parte3 ;
@@ -2783,12 +3288,7 @@ bim:1D.21.99.45  rdf:type  owl:NamedIndividual , bim:NBR.D.Especialidade ;
      bim:parte   "Parte 3" ;
      bim:tema   "Disciplinas" ;
      bim:subtema   "Especialidades" ;
-     bim:descrição   "Especialista em projetos de transporte" ;
-     bim:é.selecionado.por   bim:API_Ambiente ;
-     bim:é.selecionado.por   bim:API_Andar ;
-     bim:é.selecionado.por   bim:API_Instância ;
-     bim:é.selecionado.por   bim:API_Simbolo ;
-     bim:é.selecionado.por   bim:API_Material  . 
+     bim:descrição   "Especialista em projetos de transporte"  . 
 
 bim:1D.21.99.45.11  rdf:type  owl:NamedIndividual , bim:NBR.D.Especialidade ;
      bim:é.pertencente.a   bim:1D.Parte3 ;
@@ -2796,12 +3296,7 @@ bim:1D.21.99.45.11  rdf:type  owl:NamedIndividual , bim:NBR.D.Especialidade ;
      bim:parte   "Parte 3" ;
      bim:tema   "Disciplinas" ;
      bim:subtema   "Especialidades" ;
-     bim:descrição   "Especialista em projetos de transporte aéreo" ;
-     bim:é.selecionado.por   bim:API_Ambiente ;
-     bim:é.selecionado.por   bim:API_Andar ;
-     bim:é.selecionado.por   bim:API_Instância ;
-     bim:é.selecionado.por   bim:API_Simbolo ;
-     bim:é.selecionado.por   bim:API_Material  . 
+     bim:descrição   "Especialista em projetos de transporte aéreo"  . 
 
 bim:1D.21.99.45.21  rdf:type  owl:NamedIndividual , bim:NBR.D.Especialidade ;
      bim:é.pertencente.a   bim:1D.Parte3 ;
@@ -2809,12 +3304,7 @@ bim:1D.21.99.45.21  rdf:type  owl:NamedIndividual , bim:NBR.D.Especialidade ;
      bim:parte   "Parte 3" ;
      bim:tema   "Disciplinas" ;
      bim:subtema   "Especialidades" ;
-     bim:descrição   "Especialista em projetos de transportes rodoviários" ;
-     bim:é.selecionado.por   bim:API_Ambiente ;
-     bim:é.selecionado.por   bim:API_Andar ;
-     bim:é.selecionado.por   bim:API_Instância ;
-     bim:é.selecionado.por   bim:API_Simbolo ;
-     bim:é.selecionado.por   bim:API_Material  . 
+     bim:descrição   "Especialista em projetos de transportes rodoviários"  . 
 
 bim:1D.21.99.45.31  rdf:type  owl:NamedIndividual , bim:NBR.D.Especialidade ;
      bim:é.pertencente.a   bim:1D.Parte3 ;
@@ -2822,12 +3312,7 @@ bim:1D.21.99.45.31  rdf:type  owl:NamedIndividual , bim:NBR.D.Especialidade ;
      bim:parte   "Parte 3" ;
      bim:tema   "Disciplinas" ;
      bim:subtema   "Especialidades" ;
-     bim:descrição   "Especialista em projetos de transportes hidroviário" ;
-     bim:é.selecionado.por   bim:API_Ambiente ;
-     bim:é.selecionado.por   bim:API_Andar ;
-     bim:é.selecionado.por   bim:API_Instância ;
-     bim:é.selecionado.por   bim:API_Simbolo ;
-     bim:é.selecionado.por   bim:API_Material  . 
+     bim:descrição   "Especialista em projetos de transportes hidroviário"  . 
 
 bim:1D.21.99.45.41  rdf:type  owl:NamedIndividual , bim:NBR.D.Especialidade ;
      bim:é.pertencente.a   bim:1D.Parte3 ;
@@ -2835,12 +3320,7 @@ bim:1D.21.99.45.41  rdf:type  owl:NamedIndividual , bim:NBR.D.Especialidade ;
      bim:parte   "Parte 3" ;
      bim:tema   "Disciplinas" ;
      bim:subtema   "Especialidades" ;
-     bim:descrição   "Especialista em projetos de transportes vertical" ;
-     bim:é.selecionado.por   bim:API_Ambiente ;
-     bim:é.selecionado.por   bim:API_Andar ;
-     bim:é.selecionado.por   bim:API_Instância ;
-     bim:é.selecionado.por   bim:API_Simbolo ;
-     bim:é.selecionado.por   bim:API_Material  . 
+     bim:descrição   "Especialista em projetos de transportes vertical"  . 
 
 bim:1D.21.99.45.51  rdf:type  owl:NamedIndividual , bim:NBR.D.Especialidade ;
      bim:é.pertencente.a   bim:1D.Parte3 ;
@@ -2848,12 +3328,7 @@ bim:1D.21.99.45.51  rdf:type  owl:NamedIndividual , bim:NBR.D.Especialidade ;
      bim:parte   "Parte 3" ;
      bim:tema   "Disciplinas" ;
      bim:subtema   "Especialidades" ;
-     bim:descrição   "Especialista em projetos de tráfego / estacionamento" ;
-     bim:é.selecionado.por   bim:API_Ambiente ;
-     bim:é.selecionado.por   bim:API_Andar ;
-     bim:é.selecionado.por   bim:API_Instância ;
-     bim:é.selecionado.por   bim:API_Simbolo ;
-     bim:é.selecionado.por   bim:API_Material  . 
+     bim:descrição   "Especialista em projetos de tráfego / estacionamento"  . 
 
 bim:1D.25  rdf:type  owl:NamedIndividual , bim:NBR.D.Gerencial ;
      bim:é.pertencente.a   bim:1D.Parte3 ;
@@ -2861,12 +3336,7 @@ bim:1D.25  rdf:type  owl:NamedIndividual , bim:NBR.D.Gerencial ;
      bim:parte   "Parte 3" ;
      bim:tema   "Disciplinas" ;
      bim:subtema   "Gerenciamento" ;
-     bim:descrição   "Gerenciamento de projetos" ;
-     bim:é.selecionado.por   bim:API_Ambiente ;
-     bim:é.selecionado.por   bim:API_Andar ;
-     bim:é.selecionado.por   bim:API_Instância ;
-     bim:é.selecionado.por   bim:API_Simbolo ;
-     bim:é.selecionado.por   bim:API_Material  . 
+     bim:descrição   "Gerenciamento de projetos"  . 
 
 bim:1D.25.11  rdf:type  owl:NamedIndividual , bim:NBR.D.Gerencial ;
      bim:é.pertencente.a   bim:1D.Parte3 ;
@@ -2874,12 +3344,7 @@ bim:1D.25.11  rdf:type  owl:NamedIndividual , bim:NBR.D.Gerencial ;
      bim:parte   "Parte 3" ;
      bim:tema   "Disciplinas" ;
      bim:subtema   "Gerenciamento" ;
-     bim:descrição   "Estimativa de custos" ;
-     bim:é.selecionado.por   bim:API_Ambiente ;
-     bim:é.selecionado.por   bim:API_Andar ;
-     bim:é.selecionado.por   bim:API_Instância ;
-     bim:é.selecionado.por   bim:API_Simbolo ;
-     bim:é.selecionado.por   bim:API_Material  . 
+     bim:descrição   "Estimativa de custos"  . 
 
 bim:1D.25.14  rdf:type  owl:NamedIndividual , bim:NBR.D.Gerencial ;
      bim:é.pertencente.a   bim:1D.Parte3 ;
@@ -2887,12 +3352,7 @@ bim:1D.25.14  rdf:type  owl:NamedIndividual , bim:NBR.D.Gerencial ;
      bim:parte   "Parte 3" ;
      bim:tema   "Disciplinas" ;
      bim:subtema   "Gerenciamento" ;
-     bim:descrição   "Elaboração de propostas" ;
-     bim:é.selecionado.por   bim:API_Ambiente ;
-     bim:é.selecionado.por   bim:API_Andar ;
-     bim:é.selecionado.por   bim:API_Instância ;
-     bim:é.selecionado.por   bim:API_Simbolo ;
-     bim:é.selecionado.por   bim:API_Material  . 
+     bim:descrição   "Elaboração de propostas"  . 
 
 bim:1D.25.17  rdf:type  owl:NamedIndividual , bim:NBR.D.Gerencial ;
      bim:é.pertencente.a   bim:1D.Parte3 ;
@@ -2900,12 +3360,7 @@ bim:1D.25.17  rdf:type  owl:NamedIndividual , bim:NBR.D.Gerencial ;
      bim:parte   "Parte 3" ;
      bim:tema   "Disciplinas" ;
      bim:subtema   "Gerenciamento" ;
-     bim:descrição   "Programa de necessidades" ;
-     bim:é.selecionado.por   bim:API_Ambiente ;
-     bim:é.selecionado.por   bim:API_Andar ;
-     bim:é.selecionado.por   bim:API_Instância ;
-     bim:é.selecionado.por   bim:API_Simbolo ;
-     bim:é.selecionado.por   bim:API_Material  . 
+     bim:descrição   "Programa de necessidades"  . 
 
 bim:1D.25.21  rdf:type  owl:NamedIndividual , bim:NBR.D.Gerencial ;
      bim:é.pertencente.a   bim:1D.Parte3 ;
@@ -2913,12 +3368,7 @@ bim:1D.25.21  rdf:type  owl:NamedIndividual , bim:NBR.D.Gerencial ;
      bim:parte   "Parte 3" ;
      bim:tema   "Disciplinas" ;
      bim:subtema   "Gerenciamento" ;
-     bim:descrição   "Programação / cronograma" ;
-     bim:é.selecionado.por   bim:API_Ambiente ;
-     bim:é.selecionado.por   bim:API_Andar ;
-     bim:é.selecionado.por   bim:API_Instância ;
-     bim:é.selecionado.por   bim:API_Simbolo ;
-     bim:é.selecionado.por   bim:API_Material  . 
+     bim:descrição   "Programação / cronograma"  . 
 
 bim:1D.25.31  rdf:type  owl:NamedIndividual , bim:NBR.D.Gerencial ;
      bim:é.pertencente.a   bim:1D.Parte3 ;
@@ -2926,12 +3376,7 @@ bim:1D.25.31  rdf:type  owl:NamedIndividual , bim:NBR.D.Gerencial ;
      bim:parte   "Parte 3" ;
      bim:tema   "Disciplinas" ;
      bim:subtema   "Gerenciamento" ;
-     bim:descrição   "Administração de contratos" ;
-     bim:é.selecionado.por   bim:API_Ambiente ;
-     bim:é.selecionado.por   bim:API_Andar ;
-     bim:é.selecionado.por   bim:API_Instância ;
-     bim:é.selecionado.por   bim:API_Simbolo ;
-     bim:é.selecionado.por   bim:API_Material  . 
+     bim:descrição   "Administração de contratos"  . 
 
 bim:1D.25.41  rdf:type  owl:NamedIndividual , bim:NBR.D.Gerencial ;
      bim:é.pertencente.a   bim:1D.Parte3 ;
@@ -2939,12 +3384,7 @@ bim:1D.25.41  rdf:type  owl:NamedIndividual , bim:NBR.D.Gerencial ;
      bim:parte   "Parte 3" ;
      bim:tema   "Disciplinas" ;
      bim:subtema   "Gerenciamento" ;
-     bim:descrição   "Compras" ;
-     bim:é.selecionado.por   bim:API_Ambiente ;
-     bim:é.selecionado.por   bim:API_Andar ;
-     bim:é.selecionado.por   bim:API_Instância ;
-     bim:é.selecionado.por   bim:API_Simbolo ;
-     bim:é.selecionado.por   bim:API_Material  . 
+     bim:descrição   "Compras"  . 
 
 bim:1D.25.41.11  rdf:type  owl:NamedIndividual , bim:NBR.D.Fabricação ;
      bim:é.pertencente.a   bim:1D.Parte3 ;
@@ -2952,12 +3392,7 @@ bim:1D.25.41.11  rdf:type  owl:NamedIndividual , bim:NBR.D.Fabricação ;
      bim:parte   "Parte 3" ;
      bim:tema   "Disciplinas" ;
      bim:subtema   "Fabricação" ;
-     bim:descrição   "Fabricação" ;
-     bim:é.selecionado.por   bim:API_Ambiente ;
-     bim:é.selecionado.por   bim:API_Andar ;
-     bim:é.selecionado.por   bim:API_Instância ;
-     bim:é.selecionado.por   bim:API_Simbolo ;
-     bim:é.selecionado.por   bim:API_Material  . 
+     bim:descrição   "Fabricação"  . 
 
 bim:1D.25.41.11.11  rdf:type  owl:NamedIndividual , bim:NBR.D.Fabricação ;
      bim:é.pertencente.a   bim:1D.Parte3 ;
@@ -2965,12 +3400,7 @@ bim:1D.25.41.11.11  rdf:type  owl:NamedIndividual , bim:NBR.D.Fabricação ;
      bim:parte   "Parte 3" ;
      bim:tema   "Disciplinas" ;
      bim:subtema   "Fabricação" ;
-     bim:descrição   "Fabricação de produtos de construção" ;
-     bim:é.selecionado.por   bim:API_Ambiente ;
-     bim:é.selecionado.por   bim:API_Andar ;
-     bim:é.selecionado.por   bim:API_Instância ;
-     bim:é.selecionado.por   bim:API_Simbolo ;
-     bim:é.selecionado.por   bim:API_Material  . 
+     bim:descrição   "Fabricação de produtos de construção"  . 
 
 bim:1D.25.41.11.14  rdf:type  owl:NamedIndividual , bim:NBR.D.Fabricação ;
      bim:é.pertencente.a   bim:1D.Parte3 ;
@@ -2978,12 +3408,7 @@ bim:1D.25.41.11.14  rdf:type  owl:NamedIndividual , bim:NBR.D.Fabricação ;
      bim:parte   "Parte 3" ;
      bim:tema   "Disciplinas" ;
      bim:subtema   "Fabricação" ;
-     bim:descrição   "Processo de Fabricação" ;
-     bim:é.selecionado.por   bim:API_Ambiente ;
-     bim:é.selecionado.por   bim:API_Andar ;
-     bim:é.selecionado.por   bim:API_Instância ;
-     bim:é.selecionado.por   bim:API_Simbolo ;
-     bim:é.selecionado.por   bim:API_Material  . 
+     bim:descrição   "Processo de Fabricação"  . 
 
 bim:1D.25.41.11.17  rdf:type  owl:NamedIndividual , bim:NBR.D.Fabricação ;
      bim:é.pertencente.a   bim:1D.Parte3 ;
@@ -2991,12 +3416,7 @@ bim:1D.25.41.11.17  rdf:type  owl:NamedIndividual , bim:NBR.D.Fabricação ;
      bim:parte   "Parte 3" ;
      bim:tema   "Disciplinas" ;
      bim:subtema   "Fabricação" ;
-     bim:descrição   "Fabricação de equipamentos de construção" ;
-     bim:é.selecionado.por   bim:API_Ambiente ;
-     bim:é.selecionado.por   bim:API_Andar ;
-     bim:é.selecionado.por   bim:API_Instância ;
-     bim:é.selecionado.por   bim:API_Simbolo ;
-     bim:é.selecionado.por   bim:API_Material  . 
+     bim:descrição   "Fabricação de equipamentos de construção"  . 
 
 bim:1D.25.41.14  rdf:type  owl:NamedIndividual , bim:NBR.D.Fabricação ;
      bim:é.pertencente.a   bim:1D.Parte3 ;
@@ -3004,12 +3424,7 @@ bim:1D.25.41.14  rdf:type  owl:NamedIndividual , bim:NBR.D.Fabricação ;
      bim:parte   "Parte 3" ;
      bim:tema   "Disciplinas" ;
      bim:subtema   "Fabricação" ;
-     bim:descrição   "Comercialização de produtos de construção" ;
-     bim:é.selecionado.por   bim:API_Ambiente ;
-     bim:é.selecionado.por   bim:API_Andar ;
-     bim:é.selecionado.por   bim:API_Instância ;
-     bim:é.selecionado.por   bim:API_Simbolo ;
-     bim:é.selecionado.por   bim:API_Material  . 
+     bim:descrição   "Comercialização de produtos de construção"  . 
 
 bim:1D.25.41.17  rdf:type  owl:NamedIndividual , bim:NBR.D.Fabricação ;
      bim:é.pertencente.a   bim:1D.Parte3 ;
@@ -3017,12 +3432,7 @@ bim:1D.25.41.17  rdf:type  owl:NamedIndividual , bim:NBR.D.Fabricação ;
      bim:parte   "Parte 3" ;
      bim:tema   "Disciplinas" ;
      bim:subtema   "Fabricação" ;
-     bim:descrição   "Marketing de produtos de construção" ;
-     bim:é.selecionado.por   bim:API_Ambiente ;
-     bim:é.selecionado.por   bim:API_Andar ;
-     bim:é.selecionado.por   bim:API_Instância ;
-     bim:é.selecionado.por   bim:API_Simbolo ;
-     bim:é.selecionado.por   bim:API_Material  . 
+     bim:descrição   "Marketing de produtos de construção"  . 
 
 bim:1D.25.41.21  rdf:type  owl:NamedIndividual , bim:NBR.D.Fabricação ;
      bim:é.pertencente.a   bim:1D.Parte3 ;
@@ -3030,12 +3440,7 @@ bim:1D.25.41.21  rdf:type  owl:NamedIndividual , bim:NBR.D.Fabricação ;
      bim:parte   "Parte 3" ;
      bim:tema   "Disciplinas" ;
      bim:subtema   "Fabricação" ;
-     bim:descrição   "Aquisição de produtos de construção" ;
-     bim:é.selecionado.por   bim:API_Ambiente ;
-     bim:é.selecionado.por   bim:API_Andar ;
-     bim:é.selecionado.por   bim:API_Instância ;
-     bim:é.selecionado.por   bim:API_Simbolo ;
-     bim:é.selecionado.por   bim:API_Material  . 
+     bim:descrição   "Aquisição de produtos de construção"  . 
 
 bim:1D.25.51  rdf:type  owl:NamedIndividual , bim:NBR.D.Fabricação ;
      bim:é.pertencente.a   bim:1D.Parte3 ;
@@ -3043,12 +3448,7 @@ bim:1D.25.51  rdf:type  owl:NamedIndividual , bim:NBR.D.Fabricação ;
      bim:parte   "Parte 3" ;
      bim:tema   "Disciplinas" ;
      bim:subtema   "Fabricação" ;
-     bim:descrição   "Garantia de qualidade" ;
-     bim:é.selecionado.por   bim:API_Ambiente ;
-     bim:é.selecionado.por   bim:API_Andar ;
-     bim:é.selecionado.por   bim:API_Instância ;
-     bim:é.selecionado.por   bim:API_Simbolo ;
-     bim:é.selecionado.por   bim:API_Material  . 
+     bim:descrição   "Garantia de qualidade"  . 
 
 bim:1D.25.54  rdf:type  owl:NamedIndividual , bim:NBR.D.Fabricação ;
      bim:é.pertencente.a   bim:1D.Parte3 ;
@@ -3056,12 +3456,7 @@ bim:1D.25.54  rdf:type  owl:NamedIndividual , bim:NBR.D.Fabricação ;
      bim:parte   "Parte 3" ;
      bim:tema   "Disciplinas" ;
      bim:subtema   "Fabricação" ;
-     bim:descrição   "Controle de qualidade" ;
-     bim:é.selecionado.por   bim:API_Ambiente ;
-     bim:é.selecionado.por   bim:API_Andar ;
-     bim:é.selecionado.por   bim:API_Instância ;
-     bim:é.selecionado.por   bim:API_Simbolo ;
-     bim:é.selecionado.por   bim:API_Material  . 
+     bim:descrição   "Controle de qualidade"  . 
 
 bim:1D.31  rdf:type  owl:NamedIndividual , bim:NBR.D.Levantamento ;
      bim:é.pertencente.a   bim:1D.Parte3 ;
@@ -3069,12 +3464,7 @@ bim:1D.31  rdf:type  owl:NamedIndividual , bim:NBR.D.Levantamento ;
      bim:parte   "Parte 3" ;
      bim:tema   "Disciplinas" ;
      bim:subtema   "Levantamento" ;
-     bim:descrição   "Levantamentos" ;
-     bim:é.selecionado.por   bim:API_Ambiente ;
-     bim:é.selecionado.por   bim:API_Andar ;
-     bim:é.selecionado.por   bim:API_Instância ;
-     bim:é.selecionado.por   bim:API_Simbolo ;
-     bim:é.selecionado.por   bim:API_Material  . 
+     bim:descrição   "Levantamentos"  . 
 
 bim:1D.31.11  rdf:type  owl:NamedIndividual , bim:NBR.D.Levantamento ;
      bim:é.pertencente.a   bim:1D.Parte3 ;
@@ -3082,12 +3472,7 @@ bim:1D.31.11  rdf:type  owl:NamedIndividual , bim:NBR.D.Levantamento ;
      bim:parte   "Parte 3" ;
      bim:tema   "Disciplinas" ;
      bim:subtema   "Levantamento" ;
-     bim:descrição   "Levantamento de edificações" ;
-     bim:é.selecionado.por   bim:API_Ambiente ;
-     bim:é.selecionado.por   bim:API_Andar ;
-     bim:é.selecionado.por   bim:API_Instância ;
-     bim:é.selecionado.por   bim:API_Simbolo ;
-     bim:é.selecionado.por   bim:API_Material  . 
+     bim:descrição   "Levantamento de edificações"  . 
 
 bim:1D.31.21  rdf:type  owl:NamedIndividual , bim:NBR.D.Levantamento ;
      bim:é.pertencente.a   bim:1D.Parte3 ;
@@ -3095,12 +3480,7 @@ bim:1D.31.21  rdf:type  owl:NamedIndividual , bim:NBR.D.Levantamento ;
      bim:parte   "Parte 3" ;
      bim:tema   "Disciplinas" ;
      bim:subtema   "Levantamento" ;
-     bim:descrição   "Levantamento topográfico" ;
-     bim:é.selecionado.por   bim:API_Ambiente ;
-     bim:é.selecionado.por   bim:API_Andar ;
-     bim:é.selecionado.por   bim:API_Instância ;
-     bim:é.selecionado.por   bim:API_Simbolo ;
-     bim:é.selecionado.por   bim:API_Material  . 
+     bim:descrição   "Levantamento topográfico"  . 
 
 bim:1D.31.31  rdf:type  owl:NamedIndividual , bim:NBR.D.Levantamento ;
      bim:é.pertencente.a   bim:1D.Parte3 ;
@@ -3108,12 +3488,7 @@ bim:1D.31.31  rdf:type  owl:NamedIndividual , bim:NBR.D.Levantamento ;
      bim:parte   "Parte 3" ;
      bim:tema   "Disciplinas" ;
      bim:subtema   "Levantamento" ;
-     bim:descrição   "Sistema de informações geográficas (SIG)" ;
-     bim:é.selecionado.por   bim:API_Ambiente ;
-     bim:é.selecionado.por   bim:API_Andar ;
-     bim:é.selecionado.por   bim:API_Instância ;
-     bim:é.selecionado.por   bim:API_Simbolo ;
-     bim:é.selecionado.por   bim:API_Material  . 
+     bim:descrição   "Sistema de informações geográficas (SIG)"  . 
 
 bim:1D.41  rdf:type  owl:NamedIndividual , bim:NBR.D.Construção ;
      bim:é.pertencente.a   bim:1D.Parte3 ;
@@ -3121,12 +3496,7 @@ bim:1D.41  rdf:type  owl:NamedIndividual , bim:NBR.D.Construção ;
      bim:parte   "Parte 3" ;
      bim:tema   "Disciplinas" ;
      bim:subtema   "Construção" ;
-     bim:descrição   "Construção" ;
-     bim:é.selecionado.por   bim:API_Ambiente ;
-     bim:é.selecionado.por   bim:API_Andar ;
-     bim:é.selecionado.por   bim:API_Instância ;
-     bim:é.selecionado.por   bim:API_Simbolo ;
-     bim:é.selecionado.por   bim:API_Material  . 
+     bim:descrição   "Construção"  . 
 
 bim:1D.41.11  rdf:type  owl:NamedIndividual , bim:NBR.D.Construção ;
      bim:é.pertencente.a   bim:1D.Parte3 ;
@@ -3134,12 +3504,7 @@ bim:1D.41.11  rdf:type  owl:NamedIndividual , bim:NBR.D.Construção ;
      bim:parte   "Parte 3" ;
      bim:tema   "Disciplinas" ;
      bim:subtema   "Construção" ;
-     bim:descrição   "Contratação" ;
-     bim:é.selecionado.por   bim:API_Ambiente ;
-     bim:é.selecionado.por   bim:API_Andar ;
-     bim:é.selecionado.por   bim:API_Instância ;
-     bim:é.selecionado.por   bim:API_Simbolo ;
-     bim:é.selecionado.por   bim:API_Material  . 
+     bim:descrição   "Contratação"  . 
 
 bim:1D.41.11.11  rdf:type  owl:NamedIndividual , bim:NBR.D.Construção ;
      bim:é.pertencente.a   bim:1D.Parte3 ;
@@ -3147,12 +3512,7 @@ bim:1D.41.11.11  rdf:type  owl:NamedIndividual , bim:NBR.D.Construção ;
      bim:parte   "Parte 3" ;
      bim:tema   "Disciplinas" ;
      bim:subtema   "Construção" ;
-     bim:descrição   "Contratação global" ;
-     bim:é.selecionado.por   bim:API_Ambiente ;
-     bim:é.selecionado.por   bim:API_Andar ;
-     bim:é.selecionado.por   bim:API_Instância ;
-     bim:é.selecionado.por   bim:API_Simbolo ;
-     bim:é.selecionado.por   bim:API_Material  . 
+     bim:descrição   "Contratação global"  . 
 
 bim:1D.41.11.14  rdf:type  owl:NamedIndividual , bim:NBR.D.Construção ;
      bim:é.pertencente.a   bim:1D.Parte3 ;
@@ -3160,12 +3520,7 @@ bim:1D.41.11.14  rdf:type  owl:NamedIndividual , bim:NBR.D.Construção ;
      bim:parte   "Parte 3" ;
      bim:tema   "Disciplinas" ;
      bim:subtema   "Construção" ;
-     bim:descrição   "Subcontratação" ;
-     bim:é.selecionado.por   bim:API_Ambiente ;
-     bim:é.selecionado.por   bim:API_Andar ;
-     bim:é.selecionado.por   bim:API_Instância ;
-     bim:é.selecionado.por   bim:API_Simbolo ;
-     bim:é.selecionado.por   bim:API_Material  . 
+     bim:descrição   "Subcontratação"  . 
 
 bim:1D.41.11.14.11  rdf:type  owl:NamedIndividual , bim:NBR.D.Construção ;
      bim:é.pertencente.a   bim:1D.Parte3 ;
@@ -3173,12 +3528,7 @@ bim:1D.41.11.14.11  rdf:type  owl:NamedIndividual , bim:NBR.D.Construção ;
      bim:parte   "Parte 3" ;
      bim:tema   "Disciplinas" ;
      bim:subtema   "Construção" ;
-     bim:descrição   "Subcontratação de alvenaria" ;
-     bim:é.selecionado.por   bim:API_Ambiente ;
-     bim:é.selecionado.por   bim:API_Andar ;
-     bim:é.selecionado.por   bim:API_Instância ;
-     bim:é.selecionado.por   bim:API_Simbolo ;
-     bim:é.selecionado.por   bim:API_Material  . 
+     bim:descrição   "Subcontratação de alvenaria"  . 
 
 bim:1D.41.11.14.14  rdf:type  owl:NamedIndividual , bim:NBR.D.Construção ;
      bim:é.pertencente.a   bim:1D.Parte3 ;
@@ -3186,12 +3536,7 @@ bim:1D.41.11.14.14  rdf:type  owl:NamedIndividual , bim:NBR.D.Construção ;
      bim:parte   "Parte 3" ;
      bim:tema   "Disciplinas" ;
      bim:subtema   "Construção" ;
-     bim:descrição   "Subcontratação de carpintaria" ;
-     bim:é.selecionado.por   bim:API_Ambiente ;
-     bim:é.selecionado.por   bim:API_Andar ;
-     bim:é.selecionado.por   bim:API_Instância ;
-     bim:é.selecionado.por   bim:API_Simbolo ;
-     bim:é.selecionado.por   bim:API_Material  . 
+     bim:descrição   "Subcontratação de carpintaria"  . 
 
 bim:1D.41.11.14.17  rdf:type  owl:NamedIndividual , bim:NBR.D.Construção ;
      bim:é.pertencente.a   bim:1D.Parte3 ;
@@ -3199,12 +3544,7 @@ bim:1D.41.11.14.17  rdf:type  owl:NamedIndividual , bim:NBR.D.Construção ;
      bim:parte   "Parte 3" ;
      bim:tema   "Disciplinas" ;
      bim:subtema   "Construção" ;
-     bim:descrição   "Subcontratação de serralheria" ;
-     bim:é.selecionado.por   bim:API_Ambiente ;
-     bim:é.selecionado.por   bim:API_Andar ;
-     bim:é.selecionado.por   bim:API_Instância ;
-     bim:é.selecionado.por   bim:API_Simbolo ;
-     bim:é.selecionado.por   bim:API_Material  . 
+     bim:descrição   "Subcontratação de serralheria"  . 
 
 bim:1D.41.11.14.21  rdf:type  owl:NamedIndividual , bim:NBR.D.Construção ;
      bim:é.pertencente.a   bim:1D.Parte3 ;
@@ -3212,12 +3552,7 @@ bim:1D.41.11.14.21  rdf:type  owl:NamedIndividual , bim:NBR.D.Construção ;
      bim:parte   "Parte 3" ;
      bim:tema   "Disciplinas" ;
      bim:subtema   "Construção" ;
-     bim:descrição   "Subcontratação de instalações hidráulicas" ;
-     bim:é.selecionado.por   bim:API_Ambiente ;
-     bim:é.selecionado.por   bim:API_Andar ;
-     bim:é.selecionado.por   bim:API_Instância ;
-     bim:é.selecionado.por   bim:API_Simbolo ;
-     bim:é.selecionado.por   bim:API_Material  . 
+     bim:descrição   "Subcontratação de instalações hidráulicas"  . 
 
 bim:1D.41.11.14.24  rdf:type  owl:NamedIndividual , bim:NBR.D.Construção ;
      bim:é.pertencente.a   bim:1D.Parte3 ;
@@ -3225,12 +3560,7 @@ bim:1D.41.11.14.24  rdf:type  owl:NamedIndividual , bim:NBR.D.Construção ;
      bim:parte   "Parte 3" ;
      bim:tema   "Disciplinas" ;
      bim:subtema   "Construção" ;
-     bim:descrição   "Subcontratação de proteção contra incêndios" ;
-     bim:é.selecionado.por   bim:API_Ambiente ;
-     bim:é.selecionado.por   bim:API_Andar ;
-     bim:é.selecionado.por   bim:API_Instância ;
-     bim:é.selecionado.por   bim:API_Simbolo ;
-     bim:é.selecionado.por   bim:API_Material  . 
+     bim:descrição   "Subcontratação de proteção contra incêndios"  . 
 
 bim:1D.41.11.14.27  rdf:type  owl:NamedIndividual , bim:NBR.D.Construção ;
      bim:é.pertencente.a   bim:1D.Parte3 ;
@@ -3238,12 +3568,7 @@ bim:1D.41.11.14.27  rdf:type  owl:NamedIndividual , bim:NBR.D.Construção ;
      bim:parte   "Parte 3" ;
      bim:tema   "Disciplinas" ;
      bim:subtema   "Construção" ;
-     bim:descrição   "Subcontratação de calefação - ventilação e ar-condicionado" ;
-     bim:é.selecionado.por   bim:API_Ambiente ;
-     bim:é.selecionado.por   bim:API_Andar ;
-     bim:é.selecionado.por   bim:API_Instância ;
-     bim:é.selecionado.por   bim:API_Simbolo ;
-     bim:é.selecionado.por   bim:API_Material  . 
+     bim:descrição   "Subcontratação de calefação - ventilação e ar-condicionado"  . 
 
 bim:1D.41.11.14.28  rdf:type  owl:NamedIndividual , bim:NBR.D.Construção ;
      bim:é.pertencente.a   bim:1D.Parte3 ;
@@ -3251,12 +3576,7 @@ bim:1D.41.11.14.28  rdf:type  owl:NamedIndividual , bim:NBR.D.Construção ;
      bim:parte   "Parte 3" ;
      bim:tema   "Disciplinas" ;
      bim:subtema   "Construção" ;
-     bim:descrição   "Subcontratação de refrigeração" ;
-     bim:é.selecionado.por   bim:API_Ambiente ;
-     bim:é.selecionado.por   bim:API_Andar ;
-     bim:é.selecionado.por   bim:API_Instância ;
-     bim:é.selecionado.por   bim:API_Simbolo ;
-     bim:é.selecionado.por   bim:API_Material  . 
+     bim:descrição   "Subcontratação de refrigeração"  . 
 
 bim:1D.41.11.14.37  rdf:type  owl:NamedIndividual , bim:NBR.D.Construção ;
      bim:é.pertencente.a   bim:1D.Parte3 ;
@@ -3264,12 +3584,7 @@ bim:1D.41.11.14.37  rdf:type  owl:NamedIndividual , bim:NBR.D.Construção ;
      bim:parte   "Parte 3" ;
      bim:tema   "Disciplinas" ;
      bim:subtema   "Construção" ;
-     bim:descrição   "Subcontratação de instalações elétricas" ;
-     bim:é.selecionado.por   bim:API_Ambiente ;
-     bim:é.selecionado.por   bim:API_Andar ;
-     bim:é.selecionado.por   bim:API_Instância ;
-     bim:é.selecionado.por   bim:API_Simbolo ;
-     bim:é.selecionado.por   bim:API_Material  . 
+     bim:descrição   "Subcontratação de instalações elétricas"  . 
 
 bim:1D.41.11.14.51  rdf:type  owl:NamedIndividual , bim:NBR.D.Construção ;
      bim:é.pertencente.a   bim:1D.Parte3 ;
@@ -3277,12 +3592,7 @@ bim:1D.41.11.14.51  rdf:type  owl:NamedIndividual , bim:NBR.D.Construção ;
      bim:parte   "Parte 3" ;
      bim:tema   "Disciplinas" ;
      bim:subtema   "Construção" ;
-     bim:descrição   "Subcontratação de monitoramento e controle de energia" ;
-     bim:é.selecionado.por   bim:API_Ambiente ;
-     bim:é.selecionado.por   bim:API_Andar ;
-     bim:é.selecionado.por   bim:API_Instância ;
-     bim:é.selecionado.por   bim:API_Simbolo ;
-     bim:é.selecionado.por   bim:API_Material  . 
+     bim:descrição   "Subcontratação de monitoramento e controle de energia"  . 
 
 bim:1D.41.11.14.54  rdf:type  owl:NamedIndividual , bim:NBR.D.Construção ;
      bim:é.pertencente.a   bim:1D.Parte3 ;
@@ -3290,12 +3600,7 @@ bim:1D.41.11.14.54  rdf:type  owl:NamedIndividual , bim:NBR.D.Construção ;
      bim:parte   "Parte 3" ;
      bim:tema   "Disciplinas" ;
      bim:subtema   "Construção" ;
-     bim:descrição   "Subcontratação de hidrologia" ;
-     bim:é.selecionado.por   bim:API_Ambiente ;
-     bim:é.selecionado.por   bim:API_Andar ;
-     bim:é.selecionado.por   bim:API_Instância ;
-     bim:é.selecionado.por   bim:API_Simbolo ;
-     bim:é.selecionado.por   bim:API_Material  . 
+     bim:descrição   "Subcontratação de hidrologia"  . 
 
 bim:1D.41.11.14.61  rdf:type  owl:NamedIndividual , bim:NBR.D.Construção ;
      bim:é.pertencente.a   bim:1D.Parte3 ;
@@ -3303,12 +3608,7 @@ bim:1D.41.11.14.61  rdf:type  owl:NamedIndividual , bim:NBR.D.Construção ;
      bim:parte   "Parte 3" ;
      bim:tema   "Disciplinas" ;
      bim:subtema   "Construção" ;
-     bim:descrição   "Subcontratação de pintura" ;
-     bim:é.selecionado.por   bim:API_Ambiente ;
-     bim:é.selecionado.por   bim:API_Andar ;
-     bim:é.selecionado.por   bim:API_Instância ;
-     bim:é.selecionado.por   bim:API_Simbolo ;
-     bim:é.selecionado.por   bim:API_Material  . 
+     bim:descrição   "Subcontratação de pintura"  . 
 
 bim:1D.41.11.14.64  rdf:type  owl:NamedIndividual , bim:NBR.D.Construção ;
      bim:é.pertencente.a   bim:1D.Parte3 ;
@@ -3316,12 +3616,7 @@ bim:1D.41.11.14.64  rdf:type  owl:NamedIndividual , bim:NBR.D.Construção ;
      bim:parte   "Parte 3" ;
      bim:tema   "Disciplinas" ;
      bim:subtema   "Construção" ;
-     bim:descrição   "Subcontratação de revestimentos cerâmicos" ;
-     bim:é.selecionado.por   bim:API_Ambiente ;
-     bim:é.selecionado.por   bim:API_Andar ;
-     bim:é.selecionado.por   bim:API_Instância ;
-     bim:é.selecionado.por   bim:API_Simbolo ;
-     bim:é.selecionado.por   bim:API_Material  . 
+     bim:descrição   "Subcontratação de revestimentos cerâmicos"  . 
 
 bim:1D.41.11.14.64.00  rdf:type  owl:NamedIndividual , bim:NBR.D.Construção ;
      bim:é.pertencente.a   bim:1D.Parte3 ;
@@ -3329,12 +3624,7 @@ bim:1D.41.11.14.64.00  rdf:type  owl:NamedIndividual , bim:NBR.D.Construção ;
      bim:parte   "Parte 3" ;
      bim:tema   "Disciplinas" ;
      bim:subtema   "Construção" ;
-     bim:descrição   "Subcontratação de argamassas" ;
-     bim:é.selecionado.por   bim:API_Ambiente ;
-     bim:é.selecionado.por   bim:API_Andar ;
-     bim:é.selecionado.por   bim:API_Instância ;
-     bim:é.selecionado.por   bim:API_Simbolo ;
-     bim:é.selecionado.por   bim:API_Material  . 
+     bim:descrição   "Subcontratação de argamassas"  . 
 
 bim:1D.41.11.14.64.11  rdf:type  owl:NamedIndividual , bim:NBR.D.Construção ;
      bim:é.pertencente.a   bim:1D.Parte3 ;
@@ -3342,12 +3632,7 @@ bim:1D.41.11.14.64.11  rdf:type  owl:NamedIndividual , bim:NBR.D.Construção ;
      bim:parte   "Parte 3" ;
      bim:tema   "Disciplinas" ;
      bim:subtema   "Construção" ;
-     bim:descrição   "Subcontratação de gesso" ;
-     bim:é.selecionado.por   bim:API_Ambiente ;
-     bim:é.selecionado.por   bim:API_Andar ;
-     bim:é.selecionado.por   bim:API_Instância ;
-     bim:é.selecionado.por   bim:API_Simbolo ;
-     bim:é.selecionado.por   bim:API_Material  . 
+     bim:descrição   "Subcontratação de gesso"  . 
 
 bim:1D.41.14  rdf:type  owl:NamedIndividual , bim:NBR.D.Construção ;
      bim:é.pertencente.a   bim:1D.Parte3 ;
@@ -3355,12 +3640,7 @@ bim:1D.41.14  rdf:type  owl:NamedIndividual , bim:NBR.D.Construção ;
      bim:parte   "Parte 3" ;
      bim:tema   "Disciplinas" ;
      bim:subtema   "Construção" ;
-     bim:descrição   "Gerenciamento da construção" ;
-     bim:é.selecionado.por   bim:API_Ambiente ;
-     bim:é.selecionado.por   bim:API_Andar ;
-     bim:é.selecionado.por   bim:API_Instância ;
-     bim:é.selecionado.por   bim:API_Simbolo ;
-     bim:é.selecionado.por   bim:API_Material  . 
+     bim:descrição   "Gerenciamento da construção"  . 
 
 bim:1D.55  rdf:type  owl:NamedIndividual , bim:NBR.D.Imobilíaria ;
      bim:é.pertencente.a   bim:1D.Parte3 ;
@@ -3368,12 +3648,7 @@ bim:1D.55  rdf:type  owl:NamedIndividual , bim:NBR.D.Imobilíaria ;
      bim:parte   "Parte 3" ;
      bim:tema   "Disciplinas" ;
      bim:subtema   "Construção" ;
-     bim:descrição   "Disciplinas de uso e operação de edificações e instalações" ;
-     bim:é.selecionado.por   bim:API_Ambiente ;
-     bim:é.selecionado.por   bim:API_Andar ;
-     bim:é.selecionado.por   bim:API_Instância ;
-     bim:é.selecionado.por   bim:API_Simbolo ;
-     bim:é.selecionado.por   bim:API_Material  . 
+     bim:descrição   "Disciplinas de uso e operação de edificações e instalações"  . 
 
 bim:1D.55.14  rdf:type  owl:NamedIndividual , bim:NBR.D.Imobilíaria ;
      bim:é.pertencente.a   bim:1D.Parte3 ;
@@ -3381,12 +3656,7 @@ bim:1D.55.14  rdf:type  owl:NamedIndividual , bim:NBR.D.Imobilíaria ;
      bim:parte   "Parte 3" ;
      bim:tema   "Disciplinas" ;
      bim:subtema   "Imobilíario" ;
-     bim:descrição   "Mercado imobiliário" ;
-     bim:é.selecionado.por   bim:API_Ambiente ;
-     bim:é.selecionado.por   bim:API_Andar ;
-     bim:é.selecionado.por   bim:API_Instância ;
-     bim:é.selecionado.por   bim:API_Simbolo ;
-     bim:é.selecionado.por   bim:API_Material  . 
+     bim:descrição   "Mercado imobiliário"  . 
 
 bim:1D.55.14.11  rdf:type  owl:NamedIndividual , bim:NBR.D.Imobilíaria ;
      bim:é.pertencente.a   bim:1D.Parte3 ;
@@ -3394,12 +3664,7 @@ bim:1D.55.14.11  rdf:type  owl:NamedIndividual , bim:NBR.D.Imobilíaria ;
      bim:parte   "Parte 3" ;
      bim:tema   "Disciplinas" ;
      bim:subtema   "Imobilíario" ;
-     bim:descrição   "Vendas imóveis" ;
-     bim:é.selecionado.por   bim:API_Ambiente ;
-     bim:é.selecionado.por   bim:API_Andar ;
-     bim:é.selecionado.por   bim:API_Instância ;
-     bim:é.selecionado.por   bim:API_Simbolo ;
-     bim:é.selecionado.por   bim:API_Material  . 
+     bim:descrição   "Vendas imóveis"  . 
 
 bim:1D.55.14.14  rdf:type  owl:NamedIndividual , bim:NBR.D.Imobilíaria ;
      bim:é.pertencente.a   bim:1D.Parte3 ;
@@ -3407,12 +3672,7 @@ bim:1D.55.14.14  rdf:type  owl:NamedIndividual , bim:NBR.D.Imobilíaria ;
      bim:parte   "Parte 3" ;
      bim:tema   "Disciplinas" ;
      bim:subtema   "Imobilíario" ;
-     bim:descrição   "Avaliação de imóveis" ;
-     bim:é.selecionado.por   bim:API_Ambiente ;
-     bim:é.selecionado.por   bim:API_Andar ;
-     bim:é.selecionado.por   bim:API_Instância ;
-     bim:é.selecionado.por   bim:API_Simbolo ;
-     bim:é.selecionado.por   bim:API_Material  . 
+     bim:descrição   "Avaliação de imóveis"  . 
 
 bim:1D.55.14.17  rdf:type  owl:NamedIndividual , bim:NBR.D.Imobilíaria ;
      bim:é.pertencente.a   bim:1D.Parte3 ;
@@ -3420,12 +3680,7 @@ bim:1D.55.14.17  rdf:type  owl:NamedIndividual , bim:NBR.D.Imobilíaria ;
      bim:parte   "Parte 3" ;
      bim:tema   "Disciplinas" ;
      bim:subtema   "Imobilíario" ;
-     bim:descrição   "Locações" ;
-     bim:é.selecionado.por   bim:API_Ambiente ;
-     bim:é.selecionado.por   bim:API_Andar ;
-     bim:é.selecionado.por   bim:API_Instância ;
-     bim:é.selecionado.por   bim:API_Simbolo ;
-     bim:é.selecionado.por   bim:API_Material  . 
+     bim:descrição   "Locações"  . 
 
 bim:1D.55.21  rdf:type  owl:NamedIndividual , bim:NBR.D.Imobilíaria ;
      bim:é.pertencente.a   bim:1D.Parte3 ;
@@ -3433,12 +3688,7 @@ bim:1D.55.21  rdf:type  owl:NamedIndividual , bim:NBR.D.Imobilíaria ;
      bim:parte   "Parte 3" ;
      bim:tema   "Disciplinas" ;
      bim:subtema   "Imobilíario" ;
-     bim:descrição   "Proprietário" ;
-     bim:é.selecionado.por   bim:API_Ambiente ;
-     bim:é.selecionado.por   bim:API_Andar ;
-     bim:é.selecionado.por   bim:API_Instância ;
-     bim:é.selecionado.por   bim:API_Simbolo ;
-     bim:é.selecionado.por   bim:API_Material  . 
+     bim:descrição   "Proprietário"  . 
 
 bim:1D.55.24  rdf:type  owl:NamedIndividual , bim:NBR.D.Operação ;
      bim:é.pertencente.a   bim:1D.Parte3 ;
@@ -3446,12 +3696,7 @@ bim:1D.55.24  rdf:type  owl:NamedIndividual , bim:NBR.D.Operação ;
      bim:parte   "Parte 3" ;
      bim:tema   "Disciplinas" ;
      bim:subtema   "Operação" ;
-     bim:descrição   "Operação de edificações / instalações" ;
-     bim:é.selecionado.por   bim:API_Ambiente ;
-     bim:é.selecionado.por   bim:API_Andar ;
-     bim:é.selecionado.por   bim:API_Instância ;
-     bim:é.selecionado.por   bim:API_Simbolo ;
-     bim:é.selecionado.por   bim:API_Material  . 
+     bim:descrição   "Operação de edificações / instalações"  . 
 
 bim:1D.55.24.11  rdf:type  owl:NamedIndividual , bim:NBR.D.Operação ;
      bim:é.pertencente.a   bim:1D.Parte3 ;
@@ -3459,12 +3704,7 @@ bim:1D.55.24.11  rdf:type  owl:NamedIndividual , bim:NBR.D.Operação ;
      bim:parte   "Parte 3" ;
      bim:tema   "Disciplinas" ;
      bim:subtema   "Operação" ;
-     bim:descrição   "Gerenciamento de espaços de edificações / instalações" ;
-     bim:é.selecionado.por   bim:API_Ambiente ;
-     bim:é.selecionado.por   bim:API_Andar ;
-     bim:é.selecionado.por   bim:API_Instância ;
-     bim:é.selecionado.por   bim:API_Simbolo ;
-     bim:é.selecionado.por   bim:API_Material  . 
+     bim:descrição   "Gerenciamento de espaços de edificações / instalações"  . 
 
 bim:1D.55.24.14  rdf:type  owl:NamedIndividual , bim:NBR.D.Operação ;
      bim:é.pertencente.a   bim:1D.Parte3 ;
@@ -3472,12 +3712,7 @@ bim:1D.55.24.14  rdf:type  owl:NamedIndividual , bim:NBR.D.Operação ;
      bim:parte   "Parte 3" ;
      bim:tema   "Disciplinas" ;
      bim:subtema   "Operação" ;
-     bim:descrição   "Gerenciamento de edificações / instalações" ;
-     bim:é.selecionado.por   bim:API_Ambiente ;
-     bim:é.selecionado.por   bim:API_Andar ;
-     bim:é.selecionado.por   bim:API_Instância ;
-     bim:é.selecionado.por   bim:API_Simbolo ;
-     bim:é.selecionado.por   bim:API_Material  . 
+     bim:descrição   "Gerenciamento de edificações / instalações"  . 
 
 bim:1D.55.24.17  rdf:type  owl:NamedIndividual , bim:NBR.D.Operação ;
      bim:é.pertencente.a   bim:1D.Parte3 ;
@@ -3485,12 +3720,7 @@ bim:1D.55.24.17  rdf:type  owl:NamedIndividual , bim:NBR.D.Operação ;
      bim:parte   "Parte 3" ;
      bim:tema   "Disciplinas" ;
      bim:subtema   "Operação" ;
-     bim:descrição   "Manutenção de edificações / instalações" ;
-     bim:é.selecionado.por   bim:API_Ambiente ;
-     bim:é.selecionado.por   bim:API_Andar ;
-     bim:é.selecionado.por   bim:API_Instância ;
-     bim:é.selecionado.por   bim:API_Simbolo ;
-     bim:é.selecionado.por   bim:API_Material  . 
+     bim:descrição   "Manutenção de edificações / instalações"  . 
 
 bim:1D.55.24.21  rdf:type  owl:NamedIndividual , bim:NBR.D.Operação ;
      bim:é.pertencente.a   bim:1D.Parte3 ;
@@ -3498,12 +3728,7 @@ bim:1D.55.24.21  rdf:type  owl:NamedIndividual , bim:NBR.D.Operação ;
      bim:parte   "Parte 3" ;
      bim:tema   "Disciplinas" ;
      bim:subtema   "Operação" ;
-     bim:descrição   "Serviços de edificações / instalações" ;
-     bim:é.selecionado.por   bim:API_Ambiente ;
-     bim:é.selecionado.por   bim:API_Andar ;
-     bim:é.selecionado.por   bim:API_Instância ;
-     bim:é.selecionado.por   bim:API_Simbolo ;
-     bim:é.selecionado.por   bim:API_Material  . 
+     bim:descrição   "Serviços de edificações / instalações"  . 
 
 bim:1D.55.24.21.11  rdf:type  owl:NamedIndividual , bim:NBR.D.Operação ;
      bim:é.pertencente.a   bim:1D.Parte3 ;
@@ -3511,12 +3736,7 @@ bim:1D.55.24.21.11  rdf:type  owl:NamedIndividual , bim:NBR.D.Operação ;
      bim:parte   "Parte 3" ;
      bim:tema   "Disciplinas" ;
      bim:subtema   "Operação" ;
-     bim:descrição   "Operação e manutenção de instalações hidráulicas" ;
-     bim:é.selecionado.por   bim:API_Ambiente ;
-     bim:é.selecionado.por   bim:API_Andar ;
-     bim:é.selecionado.por   bim:API_Instância ;
-     bim:é.selecionado.por   bim:API_Simbolo ;
-     bim:é.selecionado.por   bim:API_Material  . 
+     bim:descrição   "Operação e manutenção de instalações hidráulicas"  . 
 
 bim:1D.55.24.21.14  rdf:type  owl:NamedIndividual , bim:NBR.D.Operação ;
      bim:é.pertencente.a   bim:1D.Parte3 ;
@@ -3524,12 +3744,7 @@ bim:1D.55.24.21.14  rdf:type  owl:NamedIndividual , bim:NBR.D.Operação ;
      bim:parte   "Parte 3" ;
      bim:tema   "Disciplinas" ;
      bim:subtema   "Operação" ;
-     bim:descrição   "Operação e manutenção de sistemas de proteção contra incêndios" ;
-     bim:é.selecionado.por   bim:API_Ambiente ;
-     bim:é.selecionado.por   bim:API_Andar ;
-     bim:é.selecionado.por   bim:API_Instância ;
-     bim:é.selecionado.por   bim:API_Simbolo ;
-     bim:é.selecionado.por   bim:API_Material  . 
+     bim:descrição   "Operação e manutenção de sistemas de proteção contra incêndios"  . 
 
 bim:1D.55.24.21.17  rdf:type  owl:NamedIndividual , bim:NBR.D.Operação ;
      bim:é.pertencente.a   bim:1D.Parte3 ;
@@ -3537,12 +3752,7 @@ bim:1D.55.24.21.17  rdf:type  owl:NamedIndividual , bim:NBR.D.Operação ;
      bim:parte   "Parte 3" ;
      bim:tema   "Disciplinas" ;
      bim:subtema   "Operação" ;
-     bim:descrição   "Operação e manutenção de sistemas de calefação ventilação de ar-condicionado" ;
-     bim:é.selecionado.por   bim:API_Ambiente ;
-     bim:é.selecionado.por   bim:API_Andar ;
-     bim:é.selecionado.por   bim:API_Instância ;
-     bim:é.selecionado.por   bim:API_Simbolo ;
-     bim:é.selecionado.por   bim:API_Material  . 
+     bim:descrição   "Operação e manutenção de sistemas de calefação ventilação de ar-condicionado"  . 
 
 bim:1D.55.24.21.21  rdf:type  owl:NamedIndividual , bim:NBR.D.Operação ;
      bim:é.pertencente.a   bim:1D.Parte3 ;
@@ -3550,12 +3760,7 @@ bim:1D.55.24.21.21  rdf:type  owl:NamedIndividual , bim:NBR.D.Operação ;
      bim:parte   "Parte 3" ;
      bim:tema   "Disciplinas" ;
      bim:subtema   "Operação" ;
-     bim:descrição   "Operação e manutenção de sistemas de refrigeração" ;
-     bim:é.selecionado.por   bim:API_Ambiente ;
-     bim:é.selecionado.por   bim:API_Andar ;
-     bim:é.selecionado.por   bim:API_Instância ;
-     bim:é.selecionado.por   bim:API_Simbolo ;
-     bim:é.selecionado.por   bim:API_Material  . 
+     bim:descrição   "Operação e manutenção de sistemas de refrigeração"  . 
 
 bim:1D.55.24.21.24  rdf:type  owl:NamedIndividual , bim:NBR.D.Operação ;
      bim:é.pertencente.a   bim:1D.Parte3 ;
@@ -3563,12 +3768,7 @@ bim:1D.55.24.21.24  rdf:type  owl:NamedIndividual , bim:NBR.D.Operação ;
      bim:parte   "Parte 3" ;
      bim:tema   "Disciplinas" ;
      bim:subtema   "Operação" ;
-     bim:descrição   "Operação e manutenção de sistemas de monitoramento e controle de energia" ;
-     bim:é.selecionado.por   bim:API_Ambiente ;
-     bim:é.selecionado.por   bim:API_Andar ;
-     bim:é.selecionado.por   bim:API_Instância ;
-     bim:é.selecionado.por   bim:API_Simbolo ;
-     bim:é.selecionado.por   bim:API_Material  . 
+     bim:descrição   "Operação e manutenção de sistemas de monitoramento e controle de energia"  . 
 
 bim:1D.55.24.21.27  rdf:type  owl:NamedIndividual , bim:NBR.D.Operação ;
      bim:é.pertencente.a   bim:1D.Parte3 ;
@@ -3576,12 +3776,7 @@ bim:1D.55.24.21.27  rdf:type  owl:NamedIndividual , bim:NBR.D.Operação ;
      bim:parte   "Parte 3" ;
      bim:tema   "Disciplinas" ;
      bim:subtema   "Operação" ;
-     bim:descrição   "Operação e manutenção de sistemas hidrológicos" ;
-     bim:é.selecionado.por   bim:API_Ambiente ;
-     bim:é.selecionado.por   bim:API_Andar ;
-     bim:é.selecionado.por   bim:API_Instância ;
-     bim:é.selecionado.por   bim:API_Simbolo ;
-     bim:é.selecionado.por   bim:API_Material  . 
+     bim:descrição   "Operação e manutenção de sistemas hidrológicos"  . 
 
 bim:1D.55.24.21.31  rdf:type  owl:NamedIndividual , bim:NBR.D.Operação ;
      bim:é.pertencente.a   bim:1D.Parte3 ;
@@ -3589,12 +3784,7 @@ bim:1D.55.24.21.31  rdf:type  owl:NamedIndividual , bim:NBR.D.Operação ;
      bim:parte   "Parte 3" ;
      bim:tema   "Disciplinas" ;
      bim:subtema   "Operação" ;
-     bim:descrição   "Operação e manutenção de sistemas de proteção contra descargas atmosférica" ;
-     bim:é.selecionado.por   bim:API_Ambiente ;
-     bim:é.selecionado.por   bim:API_Andar ;
-     bim:é.selecionado.por   bim:API_Instância ;
-     bim:é.selecionado.por   bim:API_Simbolo ;
-     bim:é.selecionado.por   bim:API_Material  . 
+     bim:descrição   "Operação e manutenção de sistemas de proteção contra descargas atmosférica"  . 
 
 bim:1D.55.24.21.34  rdf:type  owl:NamedIndividual , bim:NBR.D.Operação ;
      bim:é.pertencente.a   bim:1D.Parte3 ;
@@ -3602,12 +3792,7 @@ bim:1D.55.24.21.34  rdf:type  owl:NamedIndividual , bim:NBR.D.Operação ;
      bim:parte   "Parte 3" ;
      bim:tema   "Disciplinas" ;
      bim:subtema   "Operação" ;
-     bim:descrição   "Operação e manutenção de sistemas de proteção á vida" ;
-     bim:é.selecionado.por   bim:API_Ambiente ;
-     bim:é.selecionado.por   bim:API_Andar ;
-     bim:é.selecionado.por   bim:API_Instância ;
-     bim:é.selecionado.por   bim:API_Simbolo ;
-     bim:é.selecionado.por   bim:API_Material  . 
+     bim:descrição   "Operação e manutenção de sistemas de proteção á vida"  . 
 
 bim:1D.55.24.21.37  rdf:type  owl:NamedIndividual , bim:NBR.D.Operação ;
      bim:é.pertencente.a   bim:1D.Parte3 ;
@@ -3615,12 +3800,7 @@ bim:1D.55.24.21.37  rdf:type  owl:NamedIndividual , bim:NBR.D.Operação ;
      bim:parte   "Parte 3" ;
      bim:tema   "Disciplinas" ;
      bim:subtema   "Operação" ;
-     bim:descrição   "Operação e manutenção de sistemas de proteção contra radiação" ;
-     bim:é.selecionado.por   bim:API_Ambiente ;
-     bim:é.selecionado.por   bim:API_Andar ;
-     bim:é.selecionado.por   bim:API_Instância ;
-     bim:é.selecionado.por   bim:API_Simbolo ;
-     bim:é.selecionado.por   bim:API_Material  . 
+     bim:descrição   "Operação e manutenção de sistemas de proteção contra radiação"  . 
 
 bim:1D.55.24.21.41  rdf:type  owl:NamedIndividual , bim:NBR.D.Operação ;
      bim:é.pertencente.a   bim:1D.Parte3 ;
@@ -3628,12 +3808,7 @@ bim:1D.55.24.21.41  rdf:type  owl:NamedIndividual , bim:NBR.D.Operação ;
      bim:parte   "Parte 3" ;
      bim:tema   "Disciplinas" ;
      bim:subtema   "Operação" ;
-     bim:descrição   "Operação e manutenção de sistemas de proteção contra umidade" ;
-     bim:é.selecionado.por   bim:API_Ambiente ;
-     bim:é.selecionado.por   bim:API_Andar ;
-     bim:é.selecionado.por   bim:API_Instância ;
-     bim:é.selecionado.por   bim:API_Simbolo ;
-     bim:é.selecionado.por   bim:API_Material  . 
+     bim:descrição   "Operação e manutenção de sistemas de proteção contra umidade"  . 
 
 bim:1D.55.24.21.44  rdf:type  owl:NamedIndividual , bim:NBR.D.Operação ;
      bim:é.pertencente.a   bim:1D.Parte3 ;
@@ -3641,12 +3816,7 @@ bim:1D.55.24.21.44  rdf:type  owl:NamedIndividual , bim:NBR.D.Operação ;
      bim:parte   "Parte 3" ;
      bim:tema   "Disciplinas" ;
      bim:subtema   "Operação" ;
-     bim:descrição   "Avaliação e qualidade do ar interno" ;
-     bim:é.selecionado.por   bim:API_Ambiente ;
-     bim:é.selecionado.por   bim:API_Andar ;
-     bim:é.selecionado.por   bim:API_Instância ;
-     bim:é.selecionado.por   bim:API_Simbolo ;
-     bim:é.selecionado.por   bim:API_Material  . 
+     bim:descrição   "Avaliação e qualidade do ar interno"  . 
 
 bim:1D.55.24.21.47  rdf:type  owl:NamedIndividual , bim:NBR.D.Operação ;
      bim:é.pertencente.a   bim:1D.Parte3 ;
@@ -3654,12 +3824,7 @@ bim:1D.55.24.21.47  rdf:type  owl:NamedIndividual , bim:NBR.D.Operação ;
      bim:parte   "Parte 3" ;
      bim:tema   "Disciplinas" ;
      bim:subtema   "Operação" ;
-     bim:descrição   "Operação e manutenção de sistemas de comunicação" ;
-     bim:é.selecionado.por   bim:API_Ambiente ;
-     bim:é.selecionado.por   bim:API_Andar ;
-     bim:é.selecionado.por   bim:API_Instância ;
-     bim:é.selecionado.por   bim:API_Simbolo ;
-     bim:é.selecionado.por   bim:API_Material  . 
+     bim:descrição   "Operação e manutenção de sistemas de comunicação"  . 
 
 bim:1D.55.24.21.47.11  rdf:type  owl:NamedIndividual , bim:NBR.D.Operação ;
      bim:é.pertencente.a   bim:1D.Parte3 ;
@@ -3667,12 +3832,7 @@ bim:1D.55.24.21.47.11  rdf:type  owl:NamedIndividual , bim:NBR.D.Operação ;
      bim:parte   "Parte 3" ;
      bim:tema   "Disciplinas" ;
      bim:subtema   "Operação" ;
-     bim:descrição   "Operação e manutenção de sistemas de telecomunicação" ;
-     bim:é.selecionado.por   bim:API_Ambiente ;
-     bim:é.selecionado.por   bim:API_Andar ;
-     bim:é.selecionado.por   bim:API_Instância ;
-     bim:é.selecionado.por   bim:API_Simbolo ;
-     bim:é.selecionado.por   bim:API_Material  . 
+     bim:descrição   "Operação e manutenção de sistemas de telecomunicação"  . 
 
 bim:1D.55.24.21.47.14  rdf:type  owl:NamedIndividual , bim:NBR.D.Operação ;
      bim:é.pertencente.a   bim:1D.Parte3 ;
@@ -3680,12 +3840,7 @@ bim:1D.55.24.21.47.14  rdf:type  owl:NamedIndividual , bim:NBR.D.Operação ;
      bim:parte   "Parte 3" ;
      bim:tema   "Disciplinas" ;
      bim:subtema   "Operação" ;
-     bim:descrição   "Operação e manutenção de sistemas de tecnologia da informação" ;
-     bim:é.selecionado.por   bim:API_Ambiente ;
-     bim:é.selecionado.por   bim:API_Andar ;
-     bim:é.selecionado.por   bim:API_Instância ;
-     bim:é.selecionado.por   bim:API_Simbolo ;
-     bim:é.selecionado.por   bim:API_Material  . 
+     bim:descrição   "Operação e manutenção de sistemas de tecnologia da informação"  . 
 
 bim:1D.55.24.21.51  rdf:type  owl:NamedIndividual , bim:NBR.D.Operação ;
      bim:é.pertencente.a   bim:1D.Parte3 ;
@@ -3693,12 +3848,7 @@ bim:1D.55.24.21.51  rdf:type  owl:NamedIndividual , bim:NBR.D.Operação ;
      bim:parte   "Parte 3" ;
      bim:tema   "Disciplinas" ;
      bim:subtema   "Operação" ;
-     bim:descrição   "Operação e manutenção de blindagem e proteção de edificações / instalações" ;
-     bim:é.selecionado.por   bim:API_Ambiente ;
-     bim:é.selecionado.por   bim:API_Andar ;
-     bim:é.selecionado.por   bim:API_Instância ;
-     bim:é.selecionado.por   bim:API_Simbolo ;
-     bim:é.selecionado.por   bim:API_Material  . 
+     bim:descrição   "Operação e manutenção de blindagem e proteção de edificações / instalações"  . 
 
 bim:1D.55.24.21.51.11  rdf:type  owl:NamedIndividual , bim:NBR.D.Operação ;
      bim:é.pertencente.a   bim:1D.Parte3 ;
@@ -3706,12 +3856,7 @@ bim:1D.55.24.21.51.11  rdf:type  owl:NamedIndividual , bim:NBR.D.Operação ;
      bim:parte   "Parte 3" ;
      bim:tema   "Disciplinas" ;
      bim:subtema   "Operação" ;
-     bim:descrição   "Operação e manutenção de isolamento acústico de edificações / instalações" ;
-     bim:é.selecionado.por   bim:API_Ambiente ;
-     bim:é.selecionado.por   bim:API_Andar ;
-     bim:é.selecionado.por   bim:API_Instância ;
-     bim:é.selecionado.por   bim:API_Simbolo ;
-     bim:é.selecionado.por   bim:API_Material  . 
+     bim:descrição   "Operação e manutenção de isolamento acústico de edificações / instalações"  . 
 
 bim:1D.55.36  rdf:type  owl:NamedIndividual , bim:NBR.D.Restauro ;
      bim:é.pertencente.a   bim:1D.Parte3 ;
@@ -3719,12 +3864,7 @@ bim:1D.55.36  rdf:type  owl:NamedIndividual , bim:NBR.D.Restauro ;
      bim:parte   "Parte 3" ;
      bim:tema   "Disciplinas" ;
      bim:subtema   "Restauração" ;
-     bim:descrição   "Restauração de edificações / instalações" ;
-     bim:é.selecionado.por   bim:API_Ambiente ;
-     bim:é.selecionado.por   bim:API_Andar ;
-     bim:é.selecionado.por   bim:API_Instância ;
-     bim:é.selecionado.por   bim:API_Simbolo ;
-     bim:é.selecionado.por   bim:API_Material  . 
+     bim:descrição   "Restauração de edificações / instalações"  . 
 
 bim:1D.55.36.11  rdf:type  owl:NamedIndividual , bim:NBR.D.Restauro ;
      bim:é.pertencente.a   bim:1D.Parte3 ;
@@ -3732,12 +3872,7 @@ bim:1D.55.36.11  rdf:type  owl:NamedIndividual , bim:NBR.D.Restauro ;
      bim:parte   "Parte 3" ;
      bim:tema   "Disciplinas" ;
      bim:subtema   "Restauração" ;
-     bim:descrição   "Restauração de concreto" ;
-     bim:é.selecionado.por   bim:API_Ambiente ;
-     bim:é.selecionado.por   bim:API_Andar ;
-     bim:é.selecionado.por   bim:API_Instância ;
-     bim:é.selecionado.por   bim:API_Simbolo ;
-     bim:é.selecionado.por   bim:API_Material  . 
+     bim:descrição   "Restauração de concreto"  . 
 
 bim:1D.55.36.21  rdf:type  owl:NamedIndividual , bim:NBR.D.Restauro ;
      bim:é.pertencente.a   bim:1D.Parte3 ;
@@ -3745,12 +3880,7 @@ bim:1D.55.36.21  rdf:type  owl:NamedIndividual , bim:NBR.D.Restauro ;
      bim:parte   "Parte 3" ;
      bim:tema   "Disciplinas" ;
      bim:subtema   "Restauração" ;
-     bim:descrição   "Restauração de alvenaria" ;
-     bim:é.selecionado.por   bim:API_Ambiente ;
-     bim:é.selecionado.por   bim:API_Andar ;
-     bim:é.selecionado.por   bim:API_Instância ;
-     bim:é.selecionado.por   bim:API_Simbolo ;
-     bim:é.selecionado.por   bim:API_Material  . 
+     bim:descrição   "Restauração de alvenaria"  . 
 
 bim:1D.55.36.31  rdf:type  owl:NamedIndividual , bim:NBR.D.Restauro ;
      bim:é.pertencente.a   bim:1D.Parte3 ;
@@ -3758,12 +3888,7 @@ bim:1D.55.36.31  rdf:type  owl:NamedIndividual , bim:NBR.D.Restauro ;
      bim:parte   "Parte 3" ;
      bim:tema   "Disciplinas" ;
      bim:subtema   "Restauração" ;
-     bim:descrição   "Restauração de estacionamento" ;
-     bim:é.selecionado.por   bim:API_Ambiente ;
-     bim:é.selecionado.por   bim:API_Andar ;
-     bim:é.selecionado.por   bim:API_Instância ;
-     bim:é.selecionado.por   bim:API_Simbolo ;
-     bim:é.selecionado.por   bim:API_Material  . 
+     bim:descrição   "Restauração de estacionamento"  . 
 
 bim:1D.55.36.41  rdf:type  owl:NamedIndividual , bim:NBR.D.Restauro ;
      bim:é.pertencente.a   bim:1D.Parte3 ;
@@ -3771,12 +3896,7 @@ bim:1D.55.36.41  rdf:type  owl:NamedIndividual , bim:NBR.D.Restauro ;
      bim:parte   "Parte 3" ;
      bim:tema   "Disciplinas" ;
      bim:subtema   "Restauração" ;
-     bim:descrição   "Restauração do patrimônio histórico" ;
-     bim:é.selecionado.por   bim:API_Ambiente ;
-     bim:é.selecionado.por   bim:API_Andar ;
-     bim:é.selecionado.por   bim:API_Instância ;
-     bim:é.selecionado.por   bim:API_Simbolo ;
-     bim:é.selecionado.por   bim:API_Material  . 
+     bim:descrição   "Restauração do patrimônio histórico"  . 
 
 bim:1D.81  rdf:type  owl:NamedIndividual , bim:NBR.D.Legislação ;
      bim:é.pertencente.a   bim:1D.Parte3 ;
@@ -3784,12 +3904,7 @@ bim:1D.81  rdf:type  owl:NamedIndividual , bim:NBR.D.Legislação ;
      bim:parte   "Parte 3" ;
      bim:tema   "Disciplinas" ;
      bim:subtema   "Legislação" ;
-     bim:descrição   "Disciplinas de apoio" ;
-     bim:é.selecionado.por   bim:API_Ambiente ;
-     bim:é.selecionado.por   bim:API_Andar ;
-     bim:é.selecionado.por   bim:API_Instância ;
-     bim:é.selecionado.por   bim:API_Simbolo ;
-     bim:é.selecionado.por   bim:API_Material  . 
+     bim:descrição   "Disciplinas de apoio"  . 
 
 bim:1D.81.11  rdf:type  owl:NamedIndividual , bim:NBR.D.Legislação ;
      bim:é.pertencente.a   bim:1D.Parte3 ;
@@ -3797,12 +3912,7 @@ bim:1D.81.11  rdf:type  owl:NamedIndividual , bim:NBR.D.Legislação ;
      bim:parte   "Parte 3" ;
      bim:tema   "Disciplinas" ;
      bim:subtema   "Legislação" ;
-     bim:descrição   "Jurídico" ;
-     bim:é.selecionado.por   bim:API_Ambiente ;
-     bim:é.selecionado.por   bim:API_Andar ;
-     bim:é.selecionado.por   bim:API_Instância ;
-     bim:é.selecionado.por   bim:API_Simbolo ;
-     bim:é.selecionado.por   bim:API_Material  . 
+     bim:descrição   "Jurídico"  . 
 
 bim:1D.81.11.11  rdf:type  owl:NamedIndividual , bim:NBR.D.Legislação ;
      bim:é.pertencente.a   bim:1D.Parte3 ;
@@ -3810,12 +3920,7 @@ bim:1D.81.11.11  rdf:type  owl:NamedIndividual , bim:NBR.D.Legislação ;
      bim:parte   "Parte 3" ;
      bim:tema   "Disciplinas" ;
      bim:subtema   "Legislação" ;
-     bim:descrição   "Especialista em legislação e códigos" ;
-     bim:é.selecionado.por   bim:API_Ambiente ;
-     bim:é.selecionado.por   bim:API_Andar ;
-     bim:é.selecionado.por   bim:API_Instância ;
-     bim:é.selecionado.por   bim:API_Simbolo ;
-     bim:é.selecionado.por   bim:API_Material  . 
+     bim:descrição   "Especialista em legislação e códigos"  . 
 
 bim:1D.81.11.14  rdf:type  owl:NamedIndividual , bim:NBR.D.Legislação ;
      bim:é.pertencente.a   bim:1D.Parte3 ;
@@ -3823,12 +3928,7 @@ bim:1D.81.11.14  rdf:type  owl:NamedIndividual , bim:NBR.D.Legislação ;
      bim:parte   "Parte 3" ;
      bim:tema   "Disciplinas" ;
      bim:subtema   "Legislação" ;
-     bim:descrição   "Perito judicial" ;
-     bim:é.selecionado.por   bim:API_Ambiente ;
-     bim:é.selecionado.por   bim:API_Andar ;
-     bim:é.selecionado.por   bim:API_Instância ;
-     bim:é.selecionado.por   bim:API_Simbolo ;
-     bim:é.selecionado.por   bim:API_Material  . 
+     bim:descrição   "Perito judicial"  . 
 
 bim:1D.81.13  rdf:type  owl:NamedIndividual , bim:NBR.D.Legislação ;
      bim:é.pertencente.a   bim:1D.Parte3 ;
@@ -3836,12 +3936,7 @@ bim:1D.81.13  rdf:type  owl:NamedIndividual , bim:NBR.D.Legislação ;
      bim:parte   "Parte 3" ;
      bim:tema   "Disciplinas" ;
      bim:subtema   "Legislação" ;
-     bim:descrição   "Meio ambiente" ;
-     bim:é.selecionado.por   bim:API_Ambiente ;
-     bim:é.selecionado.por   bim:API_Andar ;
-     bim:é.selecionado.por   bim:API_Instância ;
-     bim:é.selecionado.por   bim:API_Simbolo ;
-     bim:é.selecionado.por   bim:API_Material  . 
+     bim:descrição   "Meio ambiente"  . 
 
 bim:1D.81.13.11  rdf:type  owl:NamedIndividual , bim:NBR.D.Legislação ;
      bim:é.pertencente.a   bim:1D.Parte3 ;
@@ -3849,12 +3944,7 @@ bim:1D.81.13.11  rdf:type  owl:NamedIndividual , bim:NBR.D.Legislação ;
      bim:parte   "Parte 3" ;
      bim:tema   "Disciplinas" ;
      bim:subtema   "Legislação" ;
-     bim:descrição   "Impacto ambiental" ;
-     bim:é.selecionado.por   bim:API_Ambiente ;
-     bim:é.selecionado.por   bim:API_Andar ;
-     bim:é.selecionado.por   bim:API_Instância ;
-     bim:é.selecionado.por   bim:API_Simbolo ;
-     bim:é.selecionado.por   bim:API_Material  . 
+     bim:descrição   "Impacto ambiental"  . 
 
 bim:1D.81.13.14  rdf:type  owl:NamedIndividual , bim:NBR.D.Legislação ;
      bim:é.pertencente.a   bim:1D.Parte3 ;
@@ -3862,12 +3952,7 @@ bim:1D.81.13.14  rdf:type  owl:NamedIndividual , bim:NBR.D.Legislação ;
      bim:parte   "Parte 3" ;
      bim:tema   "Disciplinas" ;
      bim:subtema   "Legislação" ;
-     bim:descrição   "Descarte de materiais perigosos" ;
-     bim:é.selecionado.por   bim:API_Ambiente ;
-     bim:é.selecionado.por   bim:API_Andar ;
-     bim:é.selecionado.por   bim:API_Instância ;
-     bim:é.selecionado.por   bim:API_Simbolo ;
-     bim:é.selecionado.por   bim:API_Material  . 
+     bim:descrição   "Descarte de materiais perigosos"  . 
 
 bim:1D.81.13.44  rdf:type  owl:NamedIndividual , bim:NBR.D.Legislação ;
      bim:é.pertencente.a   bim:1D.Parte3 ;
@@ -3875,12 +3960,7 @@ bim:1D.81.13.44  rdf:type  owl:NamedIndividual , bim:NBR.D.Legislação ;
      bim:parte   "Parte 3" ;
      bim:tema   "Disciplinas" ;
      bim:subtema   "Legislação" ;
-     bim:descrição   "Especialista em preservação florestal" ;
-     bim:é.selecionado.por   bim:API_Ambiente ;
-     bim:é.selecionado.por   bim:API_Andar ;
-     bim:é.selecionado.por   bim:API_Instância ;
-     bim:é.selecionado.por   bim:API_Simbolo ;
-     bim:é.selecionado.por   bim:API_Material  . 
+     bim:descrição   "Especialista em preservação florestal"  . 
 
 bim:1D.81.31  rdf:type  owl:NamedIndividual , bim:NBR.D.Legislação ;
      bim:é.pertencente.a   bim:1D.Parte3 ;
@@ -3888,12 +3968,7 @@ bim:1D.81.31  rdf:type  owl:NamedIndividual , bim:NBR.D.Legislação ;
      bim:parte   "Parte 3" ;
      bim:tema   "Disciplinas" ;
      bim:subtema   "Legislação" ;
-     bim:descrição   "Finanças" ;
-     bim:é.selecionado.por   bim:API_Ambiente ;
-     bim:é.selecionado.por   bim:API_Andar ;
-     bim:é.selecionado.por   bim:API_Instância ;
-     bim:é.selecionado.por   bim:API_Simbolo ;
-     bim:é.selecionado.por   bim:API_Material  . 
+     bim:descrição   "Finanças"  . 
 
 bim:1D.81.31.11  rdf:type  owl:NamedIndividual , bim:NBR.D.Legislação ;
      bim:é.pertencente.a   bim:1D.Parte3 ;
@@ -3901,12 +3976,7 @@ bim:1D.81.31.11  rdf:type  owl:NamedIndividual , bim:NBR.D.Legislação ;
      bim:parte   "Parte 3" ;
      bim:tema   "Disciplinas" ;
      bim:subtema   "Legislação" ;
-     bim:descrição   "Transações bancárias" ;
-     bim:é.selecionado.por   bim:API_Ambiente ;
-     bim:é.selecionado.por   bim:API_Andar ;
-     bim:é.selecionado.por   bim:API_Instância ;
-     bim:é.selecionado.por   bim:API_Simbolo ;
-     bim:é.selecionado.por   bim:API_Material  . 
+     bim:descrição   "Transações bancárias"  . 
 
 bim:1D.81.31.14  rdf:type  owl:NamedIndividual , bim:NBR.D.Legislação ;
      bim:é.pertencente.a   bim:1D.Parte3 ;
@@ -3914,12 +3984,7 @@ bim:1D.81.31.14  rdf:type  owl:NamedIndividual , bim:NBR.D.Legislação ;
      bim:parte   "Parte 3" ;
      bim:tema   "Disciplinas" ;
      bim:subtema   "Legislação" ;
-     bim:descrição   "Contabilidade" ;
-     bim:é.selecionado.por   bim:API_Ambiente ;
-     bim:é.selecionado.por   bim:API_Andar ;
-     bim:é.selecionado.por   bim:API_Instância ;
-     bim:é.selecionado.por   bim:API_Simbolo ;
-     bim:é.selecionado.por   bim:API_Material  . 
+     bim:descrição   "Contabilidade"  . 
 
 bim:1D.81.31.17  rdf:type  owl:NamedIndividual , bim:NBR.D.Legislação ;
      bim:é.pertencente.a   bim:1D.Parte3 ;
@@ -3927,12 +3992,7 @@ bim:1D.81.31.17  rdf:type  owl:NamedIndividual , bim:NBR.D.Legislação ;
      bim:parte   "Parte 3" ;
      bim:tema   "Disciplinas" ;
      bim:subtema   "Legislação" ;
-     bim:descrição   "Seguros" ;
-     bim:é.selecionado.por   bim:API_Ambiente ;
-     bim:é.selecionado.por   bim:API_Andar ;
-     bim:é.selecionado.por   bim:API_Instância ;
-     bim:é.selecionado.por   bim:API_Simbolo ;
-     bim:é.selecionado.por   bim:API_Material  . 
+     bim:descrição   "Seguros"  . 
 
 bim:1D.81.34  rdf:type  owl:NamedIndividual , bim:NBR.D.Legislação ;
      bim:é.pertencente.a   bim:1D.Parte3 ;
@@ -3940,12 +4000,7 @@ bim:1D.81.34  rdf:type  owl:NamedIndividual , bim:NBR.D.Legislação ;
      bim:parte   "Parte 3" ;
      bim:tema   "Disciplinas" ;
      bim:subtema   "Legislação" ;
-     bim:descrição   "Recursos humanos" ;
-     bim:é.selecionado.por   bim:API_Ambiente ;
-     bim:é.selecionado.por   bim:API_Andar ;
-     bim:é.selecionado.por   bim:API_Instância ;
-     bim:é.selecionado.por   bim:API_Simbolo ;
-     bim:é.selecionado.por   bim:API_Material  . 
+     bim:descrição   "Recursos humanos"  . 
 
 bim:1D.99  rdf:type  owl:NamedIndividual , bim:NBR.D.Disciplina ;
      bim:é.pertencente.a   bim:1D.Parte3 ;
@@ -3953,12 +4008,7 @@ bim:1D.99  rdf:type  owl:NamedIndividual , bim:NBR.D.Disciplina ;
      bim:parte   "Parte 3" ;
      bim:tema   "Disciplinas" ;
      bim:subtema   "Outras disciplinas" ;
-     bim:descrição   "Outras disciplinas" ;
-     bim:é.selecionado.por   bim:API_Ambiente ;
-     bim:é.selecionado.por   bim:API_Andar ;
-     bim:é.selecionado.por   bim:API_Instância ;
-     bim:é.selecionado.por   bim:API_Simbolo ;
-     bim:é.selecionado.por   bim:API_Material  . 
+     bim:descrição   "Outras disciplinas"  . 
 
 bim:1D.99.11  rdf:type  owl:NamedIndividual , bim:NBR.D.Disciplina ;
      bim:é.pertencente.a   bim:1D.Parte3 ;
@@ -3966,12 +4016,7 @@ bim:1D.99.11  rdf:type  owl:NamedIndividual , bim:NBR.D.Disciplina ;
      bim:parte   "Parte 3" ;
      bim:tema   "Disciplinas" ;
      bim:subtema   "Outras disciplinas" ;
-     bim:descrição   "Ciências" ;
-     bim:é.selecionado.por   bim:API_Ambiente ;
-     bim:é.selecionado.por   bim:API_Andar ;
-     bim:é.selecionado.por   bim:API_Instância ;
-     bim:é.selecionado.por   bim:API_Simbolo ;
-     bim:é.selecionado.por   bim:API_Material  . 
+     bim:descrição   "Ciências"  . 
 
 bim:1D.99.13  rdf:type  owl:NamedIndividual , bim:NBR.D.Disciplina ;
      bim:é.pertencente.a   bim:1D.Parte3 ;
@@ -3979,12 +4024,7 @@ bim:1D.99.13  rdf:type  owl:NamedIndividual , bim:NBR.D.Disciplina ;
      bim:parte   "Parte 3" ;
      bim:tema   "Disciplinas" ;
      bim:subtema   "Outras disciplinas" ;
-     bim:descrição   "Artes" ;
-     bim:é.selecionado.por   bim:API_Ambiente ;
-     bim:é.selecionado.por   bim:API_Andar ;
-     bim:é.selecionado.por   bim:API_Instância ;
-     bim:é.selecionado.por   bim:API_Simbolo ;
-     bim:é.selecionado.por   bim:API_Material  . 
+     bim:descrição   "Artes"  . 
 
 bim:1D.99.13.11  rdf:type  owl:NamedIndividual , bim:NBR.D.Disciplina ;
      bim:é.pertencente.a   bim:1D.Parte3 ;
@@ -3992,12 +4032,7 @@ bim:1D.99.13.11  rdf:type  owl:NamedIndividual , bim:NBR.D.Disciplina ;
      bim:parte   "Parte 3" ;
      bim:tema   "Disciplinas" ;
      bim:subtema   "Outras disciplinas" ;
-     bim:descrição   "Fotografia" ;
-     bim:é.selecionado.por   bim:API_Ambiente ;
-     bim:é.selecionado.por   bim:API_Andar ;
-     bim:é.selecionado.por   bim:API_Instância ;
-     bim:é.selecionado.por   bim:API_Simbolo ;
-     bim:é.selecionado.por   bim:API_Material  . 
+     bim:descrição   "Fotografia"  . 
 
 bim:1D.99.41  rdf:type  owl:NamedIndividual , bim:NBR.D.Disciplina ;
      bim:é.pertencente.a   bim:1D.Parte3 ;
@@ -4005,12 +4040,7 @@ bim:1D.99.41  rdf:type  owl:NamedIndividual , bim:NBR.D.Disciplina ;
      bim:parte   "Parte 3" ;
      bim:tema   "Disciplinas" ;
      bim:subtema   "Outras disciplinas" ;
-     bim:descrição   "Segurança" ;
-     bim:é.selecionado.por   bim:API_Ambiente ;
-     bim:é.selecionado.por   bim:API_Andar ;
-     bim:é.selecionado.por   bim:API_Instância ;
-     bim:é.selecionado.por   bim:API_Simbolo ;
-     bim:é.selecionado.por   bim:API_Material  . 
+     bim:descrição   "Segurança"  . 
 
 bim:1D.99.45  rdf:type  owl:NamedIndividual , bim:NBR.D.Disciplina ;
      bim:é.pertencente.a   bim:1D.Parte3 ;
@@ -4018,12 +4048,7 @@ bim:1D.99.45  rdf:type  owl:NamedIndividual , bim:NBR.D.Disciplina ;
      bim:parte   "Parte 3" ;
      bim:tema   "Disciplinas" ;
      bim:subtema   "Outras disciplinas" ;
-     bim:descrição   "Relações públicas" ;
-     bim:é.selecionado.por   bim:API_Ambiente ;
-     bim:é.selecionado.por   bim:API_Andar ;
-     bim:é.selecionado.por   bim:API_Instância ;
-     bim:é.selecionado.por   bim:API_Simbolo ;
-     bim:é.selecionado.por   bim:API_Material  . 
+     bim:descrição   "Relações públicas"  . 
 
 bim:1D.99.61  rdf:type  owl:NamedIndividual , bim:NBR.D.Disciplina ;
      bim:é.pertencente.a   bim:1D.Parte3 ;
@@ -4031,37 +4056,7 @@ bim:1D.99.61  rdf:type  owl:NamedIndividual , bim:NBR.D.Disciplina ;
      bim:parte   "Parte 3" ;
      bim:tema   "Disciplinas" ;
      bim:subtema   "Outras disciplinas" ;
-     bim:descrição   "Educação" ;
-     bim:é.selecionado.por   bim:API_Ambiente ;
-     bim:é.selecionado.por   bim:API_Andar ;
-     bim:é.selecionado.por   bim:API_Instância ;
-     bim:é.selecionado.por   bim:API_Simbolo ;
-     bim:é.selecionado.por   bim:API_Material  . 
-
-bim:API_Ambiente  rdf:type  owl:NamedIndividual , bim:Função.Filtro ;
-     bim:tema   "API" ;
-     bim:subtema   "Elementos Ambientes" ;
-     bim:descrição   "Individuo indicador de método API para selecionar ambientes do projeto"  . 
-
-bim:API_Andar  rdf:type  owl:NamedIndividual , bim:Função.Filtro ;
-     bim:tema   "API" ;
-     bim:subtema   "Elementos Andares" ;
-     bim:descrição   "Individuo indicador de método API para selecionar andares do projeto"  . 
-
-bim:API_Instância  rdf:type  owl:NamedIndividual , bim:Função.Filtro ;
-     bim:tema   "API" ;
-     bim:subtema   "Elementos Instanciados" ;
-     bim:descrição   "Individuo indicador de método API para selecionar instâncias do projeto"  . 
-
-bim:API_Simbolo  rdf:type  owl:NamedIndividual , bim:Função.Filtro ;
-     bim:tema   "API" ;
-     bim:subtema   "Elementos Tipificados" ;
-     bim:descrição   "Individuo indicador de método API para selecionar elementos tipificados do projeto"  . 
-
-bim:API_Material  rdf:type  owl:NamedIndividual , bim:Função.Filtro ;
-     bim:tema   "API" ;
-     bim:subtema   "Elementos Materiais" ;
-     bim:descrição   "Individuo indicador de método API para selecionar materiais do projeto"  . 
+     bim:descrição   "Educação"  . 
 
 #################################################################
 #     Propriedades de Objetos e Dados em Turtle                  
@@ -52063,5 +52058,5 @@ bim:zona.pública   rdf:type  owl:DatatypeProperty ;
 
 #################################################################
 ##  Fim da Ontologia NBR15965_1D
-##  Criada em 01/12/2026 8:03:00
+##  Criada em 01/12/2026 14:34:26
 #################################################################
