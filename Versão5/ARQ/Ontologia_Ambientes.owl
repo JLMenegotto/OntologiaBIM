@@ -24,7 +24,7 @@ Ontology:  <https://github.com/JLMenegotto/RepoOnto#Ambientes_Unidades_Zonas>
 	Annotations: bim:Info "Norma-Referência-02: -"@pt
 	Annotations: bim:Info "Norma-Referência-03: -"@pt
 	Annotations: bim:Info "Observações: -"@pt
-	Annotations: bim:Info "DataHora: 30/11/2026 8:54:00"@pt
+	Annotations: bim:Info "DataHora: 01/12/2026 7:30:20"@pt
 	Annotations: bim:Info "Advertência: Traduções al español e inglês incorporadas. As traduções devem ser constantemente revisadas"@pt
 	Annotations: bim:Info "Aviso: Traducciones al español e inglés incorporadas. Las traducciones deben revisarse constantemente"@es
 	Annotations: bim:Info "Alert: Traducciones al español e inglés incorporadas. Las traducciones deben revisarse constantemente"@en
@@ -168,27 +168,338 @@ Class: bim:Errados
 	SubClassOf: bim:Conceitos
 
 
-Class: bim:Erros.de.Preenchimento
-	Annotations: bim:Info "Erros.de.Preenchimento"@pt
+Class: bim:Tipos.de.Erros
+	Annotations: bim:Info "Tipos.de.Erros"@pt
 	SubClassOf: bim:Errados
 
 
-Class: bim:Erro.de.Preenchimento
-	Annotations: bim:Info "Erro de Preenchimento"@pt
-	SubClassOf: bim:Erros.de.Preenchimento
+Class: bim:Erro.Inespecífico
+	Annotations: bim:Info "Erro Inespecífico"@pt
+	SubClassOf: bim:Tipos.de.Erros
 
 
 Class: bim:Erro
 	Annotations: bim:Info "Erro"@pt
-	Annotations: bim:Definição "Classe para acumular os erros."@pt
-	Annotations: bim:Definición "Clase para acumular los errores"@es
-	Annotations: bim:Definition "Class to accumulate errors"@en
+	Annotations: bim:Definição "Classe que aponta um erro inespecífico ou não catalogado do projeto."@pt
+	Annotations: bim:Definición "Clase que apunta a un error no especificado o no catalogado del proyecto."@es
+	Annotations: bim:Definition "Class that points to an unspecified or uncataloged error of the project."@en
 	Annotations: bim:Natureza "Errados"@pt
-	Annotations: bim:Espécie "Erros de Preenchimento"@pt
+	Annotations: bim:Espécie "Tipos de Erros"@pt
+	Annotations: bim:Tema "Erro Inespecífico"@pt
+	Annotations: bim:Disciplina "Interdisciplinar"@pt
+	Annotations: bim:Chave "Key-ERR-2"
+	SubClassOf: bim:Erro.Inespecífico
+
+
+Class: bim:Erro.de.Preenchimento
+	Annotations: bim:Info "Erro de Preenchimento"@pt
+	SubClassOf: bim:Tipos.de.Erros
+
+
+Class: bim:Falta.Data
+	Annotations: bim:Info "Falta Data"@pt
+	Annotations: bim:Definição "Classe que aponta um erro de preenchimanro como Falta de Data."@pt
+	Annotations: bim:Definición "Clase que apunta a un error de relleno como Fecha faltante."@es
+	Annotations: bim:Definition "Class that points to a filler error such as Missing Date."@en
+	Annotations: bim:Natureza "Errados"@pt
+	Annotations: bim:Espécie "Tipos de Erros"@pt
 	Annotations: bim:Tema "Erro de Preenchimento"@pt
-	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-2"
+	Annotations: bim:Disciplina "Interdisciplinar"@pt
+	Annotations: bim:Chave "Key-ERR-2"
 	SubClassOf: bim:Erro.de.Preenchimento
+
+
+Class: bim:Falta.Unidade
+	Annotations: bim:Info "Falta Unidade"@pt
+	Annotations: bim:Definição "Classe que aponta um erro de preenchimanro como Falta Unidade."@pt
+	Annotations: bim:Definición "Clase que apunta a un error de relleno como Unidad Faltante."@es
+	Annotations: bim:Definition "Class that points to a fill error as Missing Unit."@en
+	Annotations: bim:Natureza "Errados"@pt
+	Annotations: bim:Espécie "Tipos de Erros"@pt
+	Annotations: bim:Tema "Erro de Preenchimento"@pt
+	Annotations: bim:Disciplina "Interdisciplinar"@pt
+	Annotations: bim:Chave "Key-ERR-2"
+	SubClassOf: bim:Erro.de.Preenchimento
+
+
+Class: bim:Falta.Valor
+	Annotations: bim:Info "Falta Valor"@pt
+	Annotations: bim:Definição "Classe que aponta um erro de preenchimanro como Falta Valor."@pt
+	Annotations: bim:Definición "Clase que apunta a un error de relleno como Valor Faltante."@es
+	Annotations: bim:Definition "Class that points to a fill error as Missing Value."@en
+	Annotations: bim:Natureza "Errados"@pt
+	Annotations: bim:Espécie "Tipos de Erros"@pt
+	Annotations: bim:Tema "Erro de Preenchimento"@pt
+	Annotations: bim:Disciplina "Interdisciplinar"@pt
+	Annotations: bim:Chave "Key-ERR-2"
+	SubClassOf: bim:Erro.de.Preenchimento
+
+
+Class: bim:Erro.de.Projeto
+	Annotations: bim:Info "Erro de Projeto"@pt
+	SubClassOf: bim:Tipos.de.Erros
+
+
+Class: bim:Erro.Acabamento
+	Annotations: bim:Info "Erro Acabamento"@pt
+	Annotations: bim:Definição "Classe que aponta um erro de projeto relacionado com questões de Acabamentos."@pt
+	Annotations: bim:Definición "Clase que apunta a un error de diseño relacionado con problemas de acabado."@es
+	Annotations: bim:Definition "Class that points to a design error related to Finishing issues."@en
+	Annotations: bim:Natureza "Errados"@pt
+	Annotations: bim:Espécie "Tipos de Erros"@pt
+	Annotations: bim:Tema "Erro de Projeto"@pt
+	Annotations: bim:Disciplina "Interdisciplinar"@pt
+	Annotations: bim:Chave "Key-ERR-2"
+	SubClassOf: bim:Erro.de.Projeto
+
+
+Class: bim:Erro.Arquitetônico
+	Annotations: bim:Info "Erro Arquitetônico"@pt
+	Annotations: bim:Definição "Classe que aponta um erro de projeto relacionado com questões Arquitetônicas."@pt
+	Annotations: bim:Definición "Clase que apunta a un error de diseño relacionado con problemas arquitectónicos."@es
+	Annotations: bim:Definition "Class that points to a design error related to Architectural issues."@en
+	Annotations: bim:Natureza "Errados"@pt
+	Annotations: bim:Espécie "Tipos de Erros"@pt
+	Annotations: bim:Tema "Erro de Projeto"@pt
+	Annotations: bim:Disciplina "Interdisciplinar"@pt
+	Annotations: bim:Chave "Key-ERR-2"
+	SubClassOf: bim:Erro.de.Projeto
+
+
+Class: bim:Erro.Circulação
+	Annotations: bim:Info "Erro Circulação"@pt
+	Annotations: bim:Definição "Classe que aponta um erro de projeto relacionado com questões de Circulações."@pt
+	Annotations: bim:Definición "Clase que apunta a un error de diseño relacionado con problemas de circulación."@es
+	Annotations: bim:Definition "Class that points to a design error related to Circulation issues."@en
+	Annotations: bim:Natureza "Errados"@pt
+	Annotations: bim:Espécie "Tipos de Erros"@pt
+	Annotations: bim:Tema "Erro de Projeto"@pt
+	Annotations: bim:Disciplina "Interdisciplinar"@pt
+	Annotations: bim:Chave "Key-ERR-2"
+	SubClassOf: bim:Erro.de.Projeto
+
+
+Class: bim:Erro.Equipamento
+	Annotations: bim:Info "Erro Equipamento"@pt
+	Annotations: bim:Definição "Classe que aponta um erro de projeto relacionado com questões de Equipamentos."@pt
+	Annotations: bim:Definición "Clase que apunta a un error de diseño relacionado con problemas de equipo."@es
+	Annotations: bim:Definition "Class that points to a design error related to Equipment issues."@en
+	Annotations: bim:Natureza "Errados"@pt
+	Annotations: bim:Espécie "Tipos de Erros"@pt
+	Annotations: bim:Tema "Erro de Projeto"@pt
+	Annotations: bim:Disciplina "Interdisciplinar"@pt
+	Annotations: bim:Chave "Key-ERR-2"
+	SubClassOf: bim:Erro.de.Projeto
+
+
+Class: bim:Erro.Estrutural
+	Annotations: bim:Info "Erro Estrutural"@pt
+	Annotations: bim:Definição "Classe que aponta um erro de projeto relacionado com questões Estruturais."@pt
+	Annotations: bim:Definición "Clase que apunta a un error de diseño relacionado con problemas estructurales."@es
+	Annotations: bim:Definition "Class that points to a design error related to structural issues."@en
+	Annotations: bim:Natureza "Errados"@pt
+	Annotations: bim:Espécie "Tipos de Erros"@pt
+	Annotations: bim:Tema "Erro de Projeto"@pt
+	Annotations: bim:Disciplina "Interdisciplinar"@pt
+	Annotations: bim:Chave "Key-ERR-2"
+	SubClassOf: bim:Erro.de.Projeto
+
+
+Class: bim:Erro.Funcional
+	Annotations: bim:Info "Erro Funcional"@pt
+	Annotations: bim:Definição "Classe que aponta um erro de projeto relacionado com questões Funcionais."@pt
+	Annotations: bim:Definición "Clase que apunta a un error de diseño relacionado con problemas funcionales."@es
+	Annotations: bim:Definition "Class that points to a design error related to Functional issues."@en
+	Annotations: bim:Natureza "Errados"@pt
+	Annotations: bim:Espécie "Tipos de Erros"@pt
+	Annotations: bim:Tema "Erro de Projeto"@pt
+	Annotations: bim:Disciplina "Interdisciplinar"@pt
+	Annotations: bim:Chave "Key-ERR-2"
+	SubClassOf: bim:Erro.de.Projeto
+
+
+Class: bim:Erro.Implantação
+	Annotations: bim:Info "Erro Implantação"@pt
+	Annotations: bim:Definição "Classe que aponta um erro de projeto relacionado com questões de Implantação."@pt
+	Annotations: bim:Definición "Clase que apunta a un error de proyecto relacionado con problemas de despliegue."@es
+	Annotations: bim:Definition "Class that points to a project error related to Deployment issues."@en
+	Annotations: bim:Natureza "Errados"@pt
+	Annotations: bim:Espécie "Tipos de Erros"@pt
+	Annotations: bim:Tema "Erro de Projeto"@pt
+	Annotations: bim:Disciplina "Interdisciplinar"@pt
+	Annotations: bim:Chave "Key-ERR-2"
+	SubClassOf: bim:Erro.de.Projeto
+
+
+Class: bim:Erro.Instalações
+	Annotations: bim:Info "Erro Instalações"@pt
+	Annotations: bim:Definição "Classe que aponta um erro de projeto relacionado com questões de Instalações."@pt
+	Annotations: bim:Definición "Clase que apunta a un error de diseño relacionado con problemas de Instalaciones."@es
+	Annotations: bim:Definition "Class that points to a design error related to Installations issues."@en
+	Annotations: bim:Natureza "Errados"@pt
+	Annotations: bim:Espécie "Tipos de Erros"@pt
+	Annotations: bim:Tema "Erro de Projeto"@pt
+	Annotations: bim:Disciplina "Interdisciplinar"@pt
+	Annotations: bim:Chave "Key-ERR-2"
+	SubClassOf: bim:Erro.de.Projeto
+
+
+Class: bim:Erro.Legal
+	Annotations: bim:Info "Erro Legal"@pt
+	Annotations: bim:Definição "Classe que aponta um erro de projeto relacionado com questões Legais (Prefeituras, Códigos, Normas, etc)."@pt
+	Annotations: bim:Definición "Clase que señala un error de diseño relacionado con cuestiones legales (ayuntamientos, códigos, normas, etc.)."@es
+	Annotations: bim:Definition "Class that points out a design error related to Legal issues (City Halls, Codes, Standards, etc.)."@en
+	Annotations: bim:Natureza "Errados"@pt
+	Annotations: bim:Espécie "Tipos de Erros"@pt
+	Annotations: bim:Tema "Erro de Projeto"@pt
+	Annotations: bim:Disciplina "Interdisciplinar"@pt
+	Annotations: bim:Chave "Key-ERR-2"
+	SubClassOf: bim:Erro.de.Projeto
+
+
+Class: bim:Erro.Mobiliário
+	Annotations: bim:Info "Erro Mobiliário"@pt
+	Annotations: bim:Definição "Classe que aponta um erro de projeto relacionado com questões de Mobiliário."@pt
+	Annotations: bim:Definición "Clase que señala un error de diseño relacionado con problemas de muebles."@es
+	Annotations: bim:Definition "Class that points out a design error related to furniture issues."@en
+	Annotations: bim:Natureza "Errados"@pt
+	Annotations: bim:Espécie "Tipos de Erros"@pt
+	Annotations: bim:Tema "Erro de Projeto"@pt
+	Annotations: bim:Disciplina "Interdisciplinar"@pt
+	Annotations: bim:Chave "Key-ERR-2"
+	SubClassOf: bim:Erro.de.Projeto
+
+
+Class: bim:Erro.Paisagístico
+	Annotations: bim:Info "Erro Paisagístico"@pt
+	Annotations: bim:Definição "Classe que aponta um erro de projeto relacionado com questões Paisagísticas."@pt
+	Annotations: bim:Definición "Clase que apunta a un error de diseño relacionado con problemas de paisaje."@es
+	Annotations: bim:Definition "Class that points to a design error related to Landscape issues."@en
+	Annotations: bim:Natureza "Errados"@pt
+	Annotations: bim:Espécie "Tipos de Erros"@pt
+	Annotations: bim:Tema "Erro de Projeto"@pt
+	Annotations: bim:Disciplina "Interdisciplinar"@pt
+	Annotations: bim:Chave "Key-ERR-2"
+	SubClassOf: bim:Erro.de.Projeto
+
+
+Class: bim:Erro.Segurança
+	Annotations: bim:Info "Erro Segurança"@pt
+	Annotations: bim:Definição "Classe que aponta um erro de projeto relacionado com questões Segurança (Incêndio, Risco de queda, etc.)."@pt
+	Annotations: bim:Definición "Clase que apunta a un error de diseño relacionado con problemas de seguridad (incendio, riesgo de caída, etc.)."@es
+	Annotations: bim:Definition "Class that points to a design error related to Safety issues (Fire, Risk of falling, etc.)."@en
+	Annotations: bim:Natureza "Errados"@pt
+	Annotations: bim:Espécie "Tipos de Erros"@pt
+	Annotations: bim:Tema "Erro de Projeto"@pt
+	Annotations: bim:Disciplina "Interdisciplinar"@pt
+	Annotations: bim:Chave "Key-ERR-2"
+	SubClassOf: bim:Erro.de.Projeto
+
+
+Class: bim:Erro.Urbano
+	Annotations: bim:Info "Erro Urbano"@pt
+	Annotations: bim:Definição "Classe que aponta um erro de projeto relacionado com questões Urbanas."@pt
+	Annotations: bim:Definición "Clase que señala un error de diseño relacionado con problemas urbanos."@es
+	Annotations: bim:Definition "Class that points to a design error related to Urban issues."@en
+	Annotations: bim:Natureza "Errados"@pt
+	Annotations: bim:Espécie "Tipos de Erros"@pt
+	Annotations: bim:Tema "Erro de Projeto"@pt
+	Annotations: bim:Disciplina "Interdisciplinar"@pt
+	Annotations: bim:Chave "Key-ERR-2"
+	SubClassOf: bim:Erro.de.Projeto
+
+Class: bim:API
+	SubClassOf: bim:BIM
+
+
+Class: bim:API.Plataforma
+	Annotations: bim:Info "API.Plataforma"@pt
+	SubClassOf: bim:API
+
+
+Class: bim:API.Macros
+	Annotations: bim:Info "API.Macros"@pt
+	SubClassOf: bim:API.Plataforma
+
+
+Class: bim:API.Método
+	Annotations: bim:Info "API Método"@pt
+	SubClassOf: bim:API.Macros
+
+
+Class: bim:Função.Auxiliar
+	Annotations: bim:Info "Função Auxiliar"@pt
+	Annotations: bim:Definição "Classe que define uma Função Auxiliar (helper) numa aplicação."@pt
+	Annotations: bim:Definición "Clase que define una Función Auxiliar en una aplicación."@es
+	Annotations: bim:Definition "Class that defines a Helper Function in an application."@en
+	Annotations: bim:Natureza "API Plataforma"@pt
+	Annotations: bim:Espécie "API Macros"@pt
+	Annotations: bim:Tema "API Método"@pt
+	Annotations: bim:Disciplina "Interdisciplinar"@pt
+	Annotations: bim:Chave "Key-ERR-2"
+	SubClassOf: bim:API.Método
+
+
+Class: bim:Função.Global
+	Annotations: bim:Info "Função Global"@pt
+	Annotations: bim:Definição "Classe que define uma Função Global numa aplicação."@pt
+	Annotations: bim:Definición "Clase que define una Función Global en una aplicación."@es
+	Annotations: bim:Definition "Class that defines a Global Function in an application."@en
+	Annotations: bim:Natureza "API Plataforma"@pt
+	Annotations: bim:Espécie "API Macros"@pt
+	Annotations: bim:Tema "API Método"@pt
+	Annotations: bim:Disciplina "Interdisciplinar"@pt
+	Annotations: bim:Chave "Key-ERR-2"
+	SubClassOf: bim:API.Método
+
+
+Class: bim:Função.Local
+	Annotations: bim:Info "Função Local"@pt
+	Annotations: bim:Definição "Classe que define uma Função Local numa aplicação."@pt
+	Annotations: bim:Definición "Clase que define una Función Local en una aplicación."@es
+	Annotations: bim:Definition "Class that defines a Local Function in an application."@en
+	Annotations: bim:Natureza "API Plataforma"@pt
+	Annotations: bim:Espécie "API Macros"@pt
+	Annotations: bim:Tema "API Método"@pt
+	Annotations: bim:Disciplina "Interdisciplinar"@pt
+	Annotations: bim:Chave "Key-ERR-2"
+	SubClassOf: bim:API.Método
+
+
+Class: bim:Função.Filtro
+	Annotations: bim:Info "Função Filtro"@pt
+	Annotations: bim:Definição "Classe que define uma Função que filtra objetos numa aplicação."@pt
+	Annotations: bim:Definición "Clase que define una función que filtra objetos en una aplicación."@es
+	Annotations: bim:Definition "Class that defines a Function that filters objects in an application."@en
+	Annotations: bim:Natureza "API Plataforma"@pt
+	Annotations: bim:Espécie "API Macros"@pt
+	Annotations: bim:Tema "API Método"@pt
+	Annotations: bim:Disciplina "Interdisciplinar"@pt
+	Annotations: bim:Chave "Key-ERR-2"
+	SubClassOf: bim:API.Método
+
+
+Class: bim:API.Macros.Visuais
+	Annotations: bim:Info "API.Macros.Visuais"@pt
+	SubClassOf: bim:API.Plataforma
+
+
+Class: bim:API.Método.Visual
+	Annotations: bim:Info "API Método Visual"@pt
+	SubClassOf: bim:API.Macros.Visuais
+
+
+Class: bim:Bloco.de.Código
+	Annotations: bim:Info "Bloco de Código"@pt
+	Annotations: bim:Definição "Classe que define um Código escrito em sistemas de programação visual."@pt
+	Annotations: bim:Definición "Clase que define código escrito en sistemas de programación visual."@es
+	Annotations: bim:Definition "Class that defines code written in visual programming systems."@en
+	Annotations: bim:Natureza "API Plataforma"@pt
+	Annotations: bim:Espécie "API Macros Visuais"@pt
+	Annotations: bim:Tema "API Método Visual"@pt
+	Annotations: bim:Disciplina "Interdisciplinar"@pt
+	Annotations: bim:Chave "Key-ERR-2"
+	SubClassOf: bim:API.Método.Visual
 
 
 Class: bim:De.Espacialidade
@@ -215,7 +526,7 @@ Class: bim:Eixo.Estrutural
 	Annotations: bim:Espécie "Eixos Estruturantes"@pt
 	Annotations: bim:Tema "Eixo de Estrutura"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-3"
+	Annotations: bim:Chave "Key-AMB-2"
 	Annotations: bim:CatRevit "[ OST_Grids ]"
 	Annotations: bim:ClasseIfc "[ IfcGrid ]"
 	SubClassOf: bim:Eixo.de.Estrutura
@@ -230,7 +541,7 @@ Class: bim:Eixo.Estrutural.Irregular
 	Annotations: bim:Espécie "Eixos Estruturantes"@pt
 	Annotations: bim:Tema "Eixo de Estrutura"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-4"
+	Annotations: bim:Chave "Key-AMB-3"
 	Annotations: bim:CatRevit "[ OST_Grids ]"
 	Annotations: bim:ClasseIfc "[ IfcGridIRREGULAR ]"
 	SubClassOf: bim:Eixo.de.Estrutura
@@ -245,7 +556,7 @@ Class: bim:Eixo.Estrutural.Radial
 	Annotations: bim:Espécie "Eixos Estruturantes"@pt
 	Annotations: bim:Tema "Eixo de Estrutura"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-5"
+	Annotations: bim:Chave "Key-AMB-4"
 	Annotations: bim:CatRevit "[ OST_Grids ]"
 	Annotations: bim:ClasseIfc "[ IfcGridRADIAL ]"
 	SubClassOf: bim:Eixo.de.Estrutura
@@ -260,7 +571,7 @@ Class: bim:Eixo.Estrutural.Retangular
 	Annotations: bim:Espécie "Eixos Estruturantes"@pt
 	Annotations: bim:Tema "Eixo de Estrutura"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-6"
+	Annotations: bim:Chave "Key-AMB-5"
 	Annotations: bim:CatRevit "[ OST_Grids ]"
 	Annotations: bim:ClasseIfc "[ IfcGridRECTANGULAR ]"
 	SubClassOf: bim:Eixo.de.Estrutura
@@ -275,7 +586,7 @@ Class: bim:Eixo.Estrutural.Triangular
 	Annotations: bim:Espécie "Eixos Estruturantes"@pt
 	Annotations: bim:Tema "Eixo de Estrutura"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-7"
+	Annotations: bim:Chave "Key-AMB-6"
 	Annotations: bim:CatRevit "[ OST_Grids ]"
 	Annotations: bim:ClasseIfc "[ IfcGridTRIANGULAR ]"
 	SubClassOf: bim:Eixo.de.Estrutura
@@ -290,7 +601,7 @@ Class: bim:Eixo.Símbolo
 	Annotations: bim:Espécie "Eixos Estruturantes"@pt
 	Annotations: bim:Tema "Eixo de Estrutura"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-8"
+	Annotations: bim:Chave "Key-AMB-7"
 	Annotations: bim:CatRevit "[ OST_Grids ]"
 	Annotations: bim:ClasseIfc "[ IfcGridTRIANGULAR ]"
 	SubClassOf: bim:Eixo.de.Estrutura
@@ -310,7 +621,7 @@ Class: bim:Eixo.Simetria.Principal
 	Annotations: bim:Espécie "Eixos Estruturantes"@pt
 	Annotations: bim:Tema "Eixo de Simetria"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-9"
+	Annotations: bim:Chave "Key-AMB-8"
 	Annotations: bim:CatRevit "[ OST_Grids ]"
 	Annotations: bim:ClasseIfc "[ IfcGrid ]"
 	SubClassOf: bim:Eixo.de.Simetria
@@ -325,7 +636,7 @@ Class: bim:Eixo.Simetria.Local
 	Annotations: bim:Espécie "Eixos Estruturantes"@pt
 	Annotations: bim:Tema "Eixo de Simetria"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-10"
+	Annotations: bim:Chave "Key-AMB-9"
 	Annotations: bim:CatRevit "[ OST_Grids ]"
 	Annotations: bim:ClasseIfc "[ IfcGrid ]"
 	SubClassOf: bim:Eixo.de.Simetria
@@ -350,7 +661,7 @@ Class: bim:Andar
 	Annotations: bim:Espécie "Planos Horizontais"@pt
 	Annotations: bim:Tema "Plano de Andar"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-11"
+	Annotations: bim:Chave "Key-AMB-10"
 	Annotations: bim:CatRevit "[ OST_Levels : OST_LevelHeads ]"
 	Annotations: bim:ClasseIfc "[ IfcBuildingStorey ]"
 	Annotations: bim:CódigoABNT "[ 4A.07.10.07 ]"
@@ -366,7 +677,7 @@ Class: bim:Andar.Cobertura
 	Annotations: bim:Espécie "Planos Horizontais"@pt
 	Annotations: bim:Tema "Plano de Andar"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-12"
+	Annotations: bim:Chave "Key-AMB-11"
 	Annotations: bim:CatRevit "[ OST_Levels : OST_LevelHeads ]"
 	Annotations: bim:ClasseIfc "[ IfcBuildingStorey ]"
 	Annotations: bim:CódigoABNT "[ 4A.07.10.07 ]"
@@ -382,7 +693,7 @@ Class: bim:Andar.Tipo
 	Annotations: bim:Espécie "Planos Horizontais"@pt
 	Annotations: bim:Tema "Plano de Andar"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-13"
+	Annotations: bim:Chave "Key-AMB-12"
 	Annotations: bim:CatRevit "[ OST_Levels : OST_LevelHeads ]"
 	Annotations: bim:ClasseIfc "[ IfcBuildingStorey ]"
 	Annotations: bim:CódigoABNT "[ 4A.07.10.07 ]"
@@ -398,7 +709,7 @@ Class: bim:Andar.Customizado
 	Annotations: bim:Espécie "Planos Horizontais"@pt
 	Annotations: bim:Tema "Plano de Andar"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-14"
+	Annotations: bim:Chave "Key-AMB-13"
 	Annotations: bim:CatRevit "[ OST_Levels : OST_LevelHeads ]"
 	Annotations: bim:ClasseIfc "[ IfcBuildingStorey ]"
 	Annotations: bim:CódigoABNT "[ 4A.07.10.07 ]"
@@ -414,7 +725,7 @@ Class: bim:Andar.Variável
 	Annotations: bim:Espécie "Planos Horizontais"@pt
 	Annotations: bim:Tema "Plano de Andar"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-15"
+	Annotations: bim:Chave "Key-AMB-14"
 	Annotations: bim:CatRevit "[ OST_Levels : OST_LevelHeads ]"
 	Annotations: bim:ClasseIfc "[ IfcBuildingStorey ]"
 	Annotations: bim:CódigoABNT "[ 4A.07.10.07 ]"
@@ -430,7 +741,7 @@ Class: bim:Andar.Palco
 	Annotations: bim:Espécie "Planos Horizontais"@pt
 	Annotations: bim:Tema "Plano de Andar"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-16"
+	Annotations: bim:Chave "Key-AMB-15"
 	Annotations: bim:CatRevit "[ OST_Levels : OST_LevelHeads ]"
 	Annotations: bim:ClasseIfc "[ IfcBuildingStorey ]"
 	Annotations: bim:CódigoABNT "[ 4A.07.10.07 ]"
@@ -446,7 +757,7 @@ Class: bim:Andar.Especial
 	Annotations: bim:Espécie "Planos Horizontais"@pt
 	Annotations: bim:Tema "Plano de Andar"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-17"
+	Annotations: bim:Chave "Key-AMB-16"
 	Annotations: bim:CatRevit "[ OST_Levels : OST_LevelHeads ]"
 	Annotations: bim:ClasseIfc "[ IfcBuildingStorey ]"
 	Annotations: bim:CódigoABNT "[ 4A.07.10.07 ]"
@@ -462,7 +773,7 @@ Class: bim:Andar.Técnico
 	Annotations: bim:Espécie "Planos Horizontais"@pt
 	Annotations: bim:Tema "Plano de Andar"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-18"
+	Annotations: bim:Chave "Key-AMB-17"
 	Annotations: bim:CatRevit "[ OST_Levels : OST_LevelHeads ]"
 	Annotations: bim:ClasseIfc "[ IfcBuildingStorey ]"
 	Annotations: bim:CódigoABNT "[ 4A.07.10.07 ]"
@@ -478,7 +789,7 @@ Class: bim:Andar.Mezanino
 	Annotations: bim:Espécie "Planos Horizontais"@pt
 	Annotations: bim:Tema "Plano de Andar"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-19"
+	Annotations: bim:Chave "Key-AMB-18"
 	Annotations: bim:CatRevit "[ OST_Levels : OST_LevelHeads ]"
 	Annotations: bim:ClasseIfc "[ IfcBuildingStorey ]"
 	Annotations: bim:CódigoABNT "[ 4A.07.10.07 ]"
@@ -494,7 +805,7 @@ Class: bim:Andar.Acesso
 	Annotations: bim:Espécie "Planos Horizontais"@pt
 	Annotations: bim:Tema "Plano de Andar"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-20"
+	Annotations: bim:Chave "Key-AMB-19"
 	Annotations: bim:CatRevit "[ OST_Levels : OST_LevelHeads ]"
 	Annotations: bim:ClasseIfc "[ IfcBuildingStorey ]"
 	Annotations: bim:CódigoABNT "[ 4A.07.10.07 ]"
@@ -510,7 +821,7 @@ Class: bim:Andar.Subsolo
 	Annotations: bim:Espécie "Planos Horizontais"@pt
 	Annotations: bim:Tema "Plano de Andar"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-21"
+	Annotations: bim:Chave "Key-AMB-20"
 	Annotations: bim:CatRevit "[ OST_Levels : OST_LevelHeads ]"
 	Annotations: bim:ClasseIfc "[ IfcBuildingStorey ]"
 	Annotations: bim:CódigoABNT "[ 4A.07.10.07 ]"
@@ -526,7 +837,7 @@ Class: bim:Símbolo.de.Andar
 	Annotations: bim:Espécie "Planos Horizontais"@pt
 	Annotations: bim:Tema "Plano de Andar"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-22"
+	Annotations: bim:Chave "Key-AMB-21"
 	Annotations: bim:CatRevit "[ OST_Levels : OST_LevelHeads ]"
 	Annotations: bim:ClasseIfc "[ IfcAnnotationSYMBOL ]"
 	Annotations: bim:CódigoABNT "[ 4A.07.10.07 ]"
@@ -547,7 +858,7 @@ Class: bim:Plano.de.Bloco.Fundação
 	Annotations: bim:Espécie "Planos Horizontais"@pt
 	Annotations: bim:Tema "Plano de Fundação"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-23"
+	Annotations: bim:Chave "Key-AMB-22"
 	Annotations: bim:CatRevit "[ OST_Levels : OST_LevelHeads ]"
 	Annotations: bim:ClasseIfc "[ IfcBuildingStorey ]"
 	Annotations: bim:CódigoABNT "[ 4A.07.10.07 ]"
@@ -563,7 +874,7 @@ Class: bim:Plano.de.Estacas
 	Annotations: bim:Espécie "Planos Horizontais"@pt
 	Annotations: bim:Tema "Plano de Fundação"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-24"
+	Annotations: bim:Chave "Key-AMB-23"
 	Annotations: bim:CatRevit "[ OST_Levels : OST_LevelHeads ]"
 	Annotations: bim:ClasseIfc "[ IfcBuildingStorey ]"
 	Annotations: bim:CódigoABNT "[ 4A.07.10.07 ]"
@@ -584,7 +895,7 @@ Class: bim:Nível.Freático
 	Annotations: bim:Espécie "Planos Horizontais"@pt
 	Annotations: bim:Tema "Plano Gabarito"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-25"
+	Annotations: bim:Chave "Key-AMB-24"
 	Annotations: bim:CatRevit "[ OST_Levels : OST_LevelHeads ]"
 	Annotations: bim:ClasseIfc "[ IfcBuildingStorey ]"
 	Annotations: bim:CódigoABNT "[ 4A.07.10.07 ]"
@@ -600,7 +911,7 @@ Class: bim:Gabarito.Subterrâneo
 	Annotations: bim:Espécie "Planos Horizontais"@pt
 	Annotations: bim:Tema "Plano Gabarito"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-26"
+	Annotations: bim:Chave "Key-AMB-25"
 	Annotations: bim:CatRevit "[ OST_Levels : OST_LevelHeads ]"
 	Annotations: bim:ClasseIfc "[ IfcBuildingStorey ]"
 	Annotations: bim:CódigoABNT "[ 4A.07.10.07 ]"
@@ -616,7 +927,7 @@ Class: bim:Gabarito.Aéreo
 	Annotations: bim:Espécie "Planos Horizontais"@pt
 	Annotations: bim:Tema "Plano Gabarito"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-27"
+	Annotations: bim:Chave "Key-AMB-26"
 	Annotations: bim:CatRevit "[ OST_Levels : OST_LevelHeads ]"
 	Annotations: bim:ClasseIfc "[ IfcBuildingStorey ]"
 	Annotations: bim:CódigoABNT "[ 4A.07.10.07 ]"
@@ -632,7 +943,7 @@ Class: bim:Gabarito.Hídrico
 	Annotations: bim:Espécie "Planos Horizontais"@pt
 	Annotations: bim:Tema "Plano Gabarito"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-28"
+	Annotations: bim:Chave "Key-AMB-27"
 	Annotations: bim:CatRevit "[ OST_Levels : OST_LevelHeads ]"
 	Annotations: bim:ClasseIfc "[ IfcBuildingStorey ]"
 	Annotations: bim:CódigoABNT "[ 4A.07.10.07 ]"
@@ -648,7 +959,7 @@ Class: bim:Gabarito.Municipal
 	Annotations: bim:Espécie "Planos Horizontais"@pt
 	Annotations: bim:Tema "Plano Gabarito"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-29"
+	Annotations: bim:Chave "Key-AMB-28"
 	Annotations: bim:CatRevit "[ OST_Levels : OST_LevelHeads ]"
 	Annotations: bim:ClasseIfc "[ IfcBuildingStorey ]"
 	Annotations: bim:CódigoABNT "[ 4A.07.10.07 ]"
@@ -674,7 +985,7 @@ Class: bim:Fachada.Principal
 	Annotations: bim:Espécie "Planos Verticais"@pt
 	Annotations: bim:Tema "Elevações"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-30"
+	Annotations: bim:Chave "Key-AMB-29"
 	Annotations: bim:CatRevit "[ OST_Elev : OST_ElevationMarks ]"
 	Annotations: bim:ClasseIfc "[ IfcAnnotationSYMBOL ]"
 	SubClassOf: bim:Elevações
@@ -689,7 +1000,7 @@ Class: bim:Fachada.Fundos
 	Annotations: bim:Espécie "Planos Verticais"@pt
 	Annotations: bim:Tema "Elevações"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-31"
+	Annotations: bim:Chave "Key-AMB-30"
 	Annotations: bim:CatRevit "[ OST_Elev : OST_ElevationMarks ]"
 	Annotations: bim:ClasseIfc "[ IfcAnnotationSYMBOL ]"
 	SubClassOf: bim:Elevações
@@ -704,7 +1015,7 @@ Class: bim:Fachada.Lateral.Direita
 	Annotations: bim:Espécie "Planos Verticais"@pt
 	Annotations: bim:Tema "Elevações"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-32"
+	Annotations: bim:Chave "Key-AMB-31"
 	Annotations: bim:CatRevit "[ OST_Elev : OST_ElevationMarks ]"
 	Annotations: bim:ClasseIfc "[ IfcAnnotationSYMBOL ]"
 	SubClassOf: bim:Elevações
@@ -719,7 +1030,7 @@ Class: bim:Fachada.Lateral.Esquerda
 	Annotations: bim:Espécie "Planos Verticais"@pt
 	Annotations: bim:Tema "Elevações"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-33"
+	Annotations: bim:Chave "Key-AMB-32"
 	Annotations: bim:CatRevit "[ OST_Elev : OST_ElevationMarks ]"
 	Annotations: bim:ClasseIfc "[ IfcAnnotationSYMBOL ]"
 	SubClassOf: bim:Elevações
@@ -734,7 +1045,7 @@ Class: bim:Fachada.Inespecífica
 	Annotations: bim:Espécie "Planos Verticais"@pt
 	Annotations: bim:Tema "Elevações"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-34"
+	Annotations: bim:Chave "Key-AMB-33"
 	Annotations: bim:CatRevit "[ OST_Elev : OST_ElevationMarks ]"
 	Annotations: bim:ClasseIfc "[ IfcAnnotationSYMBOL ]"
 	SubClassOf: bim:Elevações
@@ -749,7 +1060,7 @@ Class: bim:Vista.Interna
 	Annotations: bim:Espécie "Planos Verticais"@pt
 	Annotations: bim:Tema "Elevações"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-35"
+	Annotations: bim:Chave "Key-AMB-34"
 	Annotations: bim:CatRevit "[ OST_ElevationMarks ]"
 	Annotations: bim:ClasseIfc "[ IfcAnnotationSYMBOL ]"
 	SubClassOf: bim:Elevações
@@ -774,7 +1085,7 @@ Class: bim:Campus
 	Annotations: bim:Espécie "Elementos de Implantação"@pt
 	Annotations: bim:Tema "Divisas e Entorno"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-36"
+	Annotations: bim:Chave "Key-AMB-35"
 	Annotations: bim:CatRevit "[ OST_Areas ]"
 	Annotations: bim:ClasseIfc "[ IfcSpaceGFA ]"
 	Annotations: bim:CódigoABNT "[ 4A.01.13.07 ]"
@@ -790,7 +1101,7 @@ Class: bim:Lote.Urbano
 	Annotations: bim:Espécie "Elementos de Implantação"@pt
 	Annotations: bim:Tema "Divisas e Entorno"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-37"
+	Annotations: bim:Chave "Key-AMB-36"
 	Annotations: bim:CatRevit "[ OST_Areas ]"
 	Annotations: bim:ClasseIfc "[ IfcSpaceGFA ]"
 	Annotations: bim:CódigoABNT "[ 4A.01 ]"
@@ -806,7 +1117,7 @@ Class: bim:Área.Bruta
 	Annotations: bim:Espécie "Elementos de Implantação"@pt
 	Annotations: bim:Tema "Divisas e Entorno"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-38"
+	Annotations: bim:Chave "Key-AMB-37"
 	Annotations: bim:CatRevit "[ OST_Areas ]"
 	Annotations: bim:ClasseIfc "[ IfcSpaceGFA ]"
 	Annotations: bim:CódigoABNT "[ 4A.01.01.10 ]"
@@ -822,7 +1133,7 @@ Class: bim:Área.Edificável
 	Annotations: bim:Espécie "Elementos de Implantação"@pt
 	Annotations: bim:Tema "Divisas e Entorno"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-39"
+	Annotations: bim:Chave "Key-AMB-38"
 	Annotations: bim:CatRevit "[ OST_Areas ]"
 	Annotations: bim:ClasseIfc "[ IfcExternalSpatialElementEXTERNAL ]"
 	Annotations: bim:CódigoABNT "[ 4A.01.01.10 ]"
@@ -838,7 +1149,7 @@ Class: bim:Recuo
 	Annotations: bim:Espécie "Elementos de Implantação"@pt
 	Annotations: bim:Tema "Divisas e Entorno"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-40"
+	Annotations: bim:Chave "Key-AMB-39"
 	Annotations: bim:CatRevit "[ OST_Areas ]"
 	Annotations: bim:ClasseIfc "[ IfcSpaceGFA ]"
 	Annotations: bim:CódigoABNT "[ 4A.01.01.16 ]"
@@ -854,7 +1165,7 @@ Class: bim:Afastamento
 	Annotations: bim:Espécie "Elementos de Implantação"@pt
 	Annotations: bim:Tema "Divisas e Entorno"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-41"
+	Annotations: bim:Chave "Key-AMB-40"
 	Annotations: bim:CatRevit "[ OST_Areas ]"
 	Annotations: bim:ClasseIfc "[ IfcSpaceGFA ]"
 	Annotations: bim:CódigoABNT "[ 4A.01.01.19 ]"
@@ -870,7 +1181,7 @@ Class: bim:Construção.Vizinha
 	Annotations: bim:Espécie "Elementos de Implantação"@pt
 	Annotations: bim:Tema "Divisas e Entorno"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-42"
+	Annotations: bim:Chave "Key-AMB-41"
 	Annotations: bim:CatRevit "[ OST_Areas ]"
 	Annotations: bim:ClasseIfc "[ IfcExternalSpatialElementEXTERNAL_FIRE ]"
 	Annotations: bim:CódigoABNT "[ 4A.01.13.04 ]"
@@ -886,7 +1197,7 @@ Class: bim:Área.Exterior
 	Annotations: bim:Espécie "Elementos de Implantação"@pt
 	Annotations: bim:Tema "Divisas e Entorno"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-43"
+	Annotations: bim:Chave "Key-AMB-42"
 	Annotations: bim:CatRevit "[ OST_Areas ]"
 	Annotations: bim:ClasseIfc "[ IfcSpaceEXTERNAL ]"
 	Annotations: bim:CódigoABNT "[ 4A. ]"
@@ -902,7 +1213,7 @@ Class: bim:Área.Exterior.Hídrica
 	Annotations: bim:Espécie "Elementos de Implantação"@pt
 	Annotations: bim:Tema "Divisas e Entorno"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-44"
+	Annotations: bim:Chave "Key-AMB-43"
 	Annotations: bim:CatRevit "[ OST_Areas ]"
 	Annotations: bim:ClasseIfc "[ IfcExternalSpatialElementEXTERNAL_WATER ]"
 	Annotations: bim:CódigoABNT "[ 4A.04.07 ]"
@@ -918,7 +1229,7 @@ Class: bim:Área.Exterior.Arborizada
 	Annotations: bim:Espécie "Elementos de Implantação"@pt
 	Annotations: bim:Tema "Divisas e Entorno"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-45"
+	Annotations: bim:Chave "Key-AMB-44"
 	Annotations: bim:CatRevit "[ OST_Areas ]"
 	Annotations: bim:ClasseIfc "[ IfcSpaceEXTERNAL ]"
 	Annotations: bim:CódigoABNT "[ 4A. ]"
@@ -934,7 +1245,7 @@ Class: bim:Área.de.Preservação
 	Annotations: bim:Espécie "Elementos de Implantação"@pt
 	Annotations: bim:Tema "Divisas e Entorno"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-46"
+	Annotations: bim:Chave "Key-AMB-45"
 	Annotations: bim:CatRevit "[ OST_Areas ]"
 	Annotations: bim:ClasseIfc "[ IfcSpaceEXTERNAL ]"
 	Annotations: bim:CódigoABNT "[ 4A.01.07 ]"
@@ -950,7 +1261,7 @@ Class: bim:Doca
 	Annotations: bim:Espécie "Elementos de Implantação"@pt
 	Annotations: bim:Tema "Divisas e Entorno"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-47"
+	Annotations: bim:Chave "Key-AMB-46"
 	Annotations: bim:CatRevit "[ OST_Areas ]"
 	Annotations: bim:ClasseIfc "[ IfcSpacePARKING ]"
 	Annotations: bim:CódigoABNT "[ 4A. ]"
@@ -966,7 +1277,7 @@ Class: bim:Pátio.Logístico
 	Annotations: bim:Espécie "Elementos de Implantação"@pt
 	Annotations: bim:Tema "Divisas e Entorno"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-48"
+	Annotations: bim:Chave "Key-AMB-47"
 	Annotations: bim:CatRevit "[ OST_Areas ]"
 	Annotations: bim:ClasseIfc "[ IfcSpacePARKING ]"
 	Annotations: bim:CódigoABNT "[ 4A. ]"
@@ -982,7 +1293,7 @@ Class: bim:Estacionamento
 	Annotations: bim:Espécie "Elementos de Implantação"@pt
 	Annotations: bim:Tema "Divisas e Entorno"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-49"
+	Annotations: bim:Chave "Key-AMB-48"
 	Annotations: bim:CatRevit "[ OST_Areas ]"
 	Annotations: bim:ClasseIfc "[ IfcSpacePARKING ]"
 	Annotations: bim:CódigoABNT "[ 4A. ]"
@@ -1008,7 +1319,7 @@ Class: bim:Amb.Articulador
 	Annotations: bim:Espécie "Elementos Espaciais"@pt
 	Annotations: bim:Tema "Ambiente Articulador"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-50"
+	Annotations: bim:Chave "Key-AMB-49"
 	Annotations: bim:CatRevit "[ OST_Rooms : OST_MEPSpaces ]"
 	Annotations: bim:ClasseIfc "[ IfcSpace ]"
 	Annotations: bim:CódigoABNT "[ 4A ]"
@@ -1024,7 +1335,7 @@ Class: bim:Amb.Circulação
 	Annotations: bim:Espécie "Elementos Espaciais"@pt
 	Annotations: bim:Tema "Ambiente Articulador"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-51"
+	Annotations: bim:Chave "Key-AMB-50"
 	Annotations: bim:CatRevit "[ OST_Rooms : OST_MEPSpaces ]"
 	Annotations: bim:ClasseIfc "[ IfcSpace ]"
 	Annotations: bim:CódigoABNT "[ 4A ]"
@@ -1040,7 +1351,7 @@ Class: bim:Amb.Hall
 	Annotations: bim:Espécie "Elementos Espaciais"@pt
 	Annotations: bim:Tema "Ambiente Articulador"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-52"
+	Annotations: bim:Chave "Key-AMB-51"
 	Annotations: bim:CatRevit "[ OST_Rooms : OST_MEPSpaces ]"
 	Annotations: bim:ClasseIfc "[ IfcSpace ]"
 	Annotations: bim:CódigoABNT "[ 4A.13.01 ]"
@@ -1056,7 +1367,7 @@ Class: bim:Amb.Inespecífico
 	Annotations: bim:Espécie "Elementos Espaciais"@pt
 	Annotations: bim:Tema "Ambiente Articulador"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-53"
+	Annotations: bim:Chave "Key-AMB-52"
 	Annotations: bim:CatRevit "[ OST_Rooms : OST_MEPSpaces ]"
 	Annotations: bim:ClasseIfc "[ IfcSpace ]"
 	Annotations: bim:CódigoABNT "[ 4A ]"
@@ -1072,7 +1383,7 @@ Class: bim:Amb.Shaft
 	Annotations: bim:Espécie "Elementos Espaciais"@pt
 	Annotations: bim:Tema "Ambiente Articulador"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-54"
+	Annotations: bim:Chave "Key-AMB-53"
 	Annotations: bim:CatRevit "[ OST_Rooms : OST_MEPSpaces ]"
 	Annotations: bim:ClasseIfc "[ IfcSpace ]"
 	Annotations: bim:CódigoABNT "[ 4A.13.01 ]"
@@ -1093,7 +1404,7 @@ Class: bim:Amb.Acústico
 	Annotations: bim:Espécie "Elementos Espaciais"@pt
 	Annotations: bim:Tema "Ambiente Especializado"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-55"
+	Annotations: bim:Chave "Key-AMB-54"
 	Annotations: bim:CatRevit "[ OST_Rooms : OST_MEPSpaces ]"
 	Annotations: bim:ClasseIfc "[ IfcSpace ]"
 	Annotations: bim:CódigoABNT "[ 4A ]"
@@ -1109,7 +1420,7 @@ Class: bim:Amb.Anecóico
 	Annotations: bim:Espécie "Elementos Espaciais"@pt
 	Annotations: bim:Tema "Ambiente Especializado"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-56"
+	Annotations: bim:Chave "Key-AMB-55"
 	Annotations: bim:CatRevit "[ OST_Rooms : OST_MEPSpaces ]"
 	Annotations: bim:ClasseIfc "[ IfcSpace ]"
 	Annotations: bim:CódigoABNT "[ 4A ]"
@@ -1125,7 +1436,7 @@ Class: bim:Amb.Blindado
 	Annotations: bim:Espécie "Elementos Espaciais"@pt
 	Annotations: bim:Tema "Ambiente Especializado"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-57"
+	Annotations: bim:Chave "Key-AMB-56"
 	Annotations: bim:CatRevit "[ OST_Rooms : OST_MEPSpaces ]"
 	Annotations: bim:ClasseIfc "[ IfcSpace ]"
 	Annotations: bim:CódigoABNT "[ 4A ]"
@@ -1141,7 +1452,7 @@ Class: bim:Amb.Estacionamento
 	Annotations: bim:Espécie "Elementos Espaciais"@pt
 	Annotations: bim:Tema "Ambiente Especializado"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-58"
+	Annotations: bim:Chave "Key-AMB-57"
 	Annotations: bim:CatRevit "[ OST_Rooms : OST_MEPSpaces ]"
 	Annotations: bim:ClasseIfc "[ IfcSpace ]"
 	Annotations: bim:CódigoABNT "[ 4A ]"
@@ -1157,7 +1468,7 @@ Class: bim:Amb.Expositivo
 	Annotations: bim:Espécie "Elementos Espaciais"@pt
 	Annotations: bim:Tema "Ambiente Especializado"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-59"
+	Annotations: bim:Chave "Key-AMB-58"
 	Annotations: bim:CatRevit "[ OST_Rooms : OST_MEPSpaces ]"
 	Annotations: bim:ClasseIfc "[ IfcSpace ]"
 	Annotations: bim:CódigoABNT "[ 4A ]"
@@ -1173,7 +1484,7 @@ Class: bim:Amb.Frio
 	Annotations: bim:Espécie "Elementos Espaciais"@pt
 	Annotations: bim:Tema "Ambiente Especializado"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-60"
+	Annotations: bim:Chave "Key-AMB-59"
 	Annotations: bim:CatRevit "[ OST_Rooms : OST_MEPSpaces ]"
 	Annotations: bim:ClasseIfc "[ IfcSpace ]"
 	Annotations: bim:CódigoABNT "[ 4A ]"
@@ -1189,7 +1500,7 @@ Class: bim:Amb.Gastronômico
 	Annotations: bim:Espécie "Elementos Espaciais"@pt
 	Annotations: bim:Tema "Ambiente Especializado"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-61"
+	Annotations: bim:Chave "Key-AMB-60"
 	Annotations: bim:CatRevit "[ OST_Rooms : OST_MEPSpaces ]"
 	Annotations: bim:ClasseIfc "[ IfcSpace ]"
 	Annotations: bim:CódigoABNT "[ 4A ]"
@@ -1205,7 +1516,7 @@ Class: bim:Amb.Grande
 	Annotations: bim:Espécie "Elementos Espaciais"@pt
 	Annotations: bim:Tema "Ambiente Especializado"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-62"
+	Annotations: bim:Chave "Key-AMB-61"
 	Annotations: bim:CatRevit "[ OST_Rooms : OST_MEPSpaces ]"
 	Annotations: bim:ClasseIfc "[ IfcSpace ]"
 	Annotations: bim:CódigoABNT "[ 4A ]"
@@ -1221,7 +1532,7 @@ Class: bim:Amb.Logístico
 	Annotations: bim:Espécie "Elementos Espaciais"@pt
 	Annotations: bim:Tema "Ambiente Especializado"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-63"
+	Annotations: bim:Chave "Key-AMB-62"
 	Annotations: bim:CatRevit "[ OST_Rooms : OST_MEPSpaces ]"
 	Annotations: bim:ClasseIfc "[ IfcSpace ]"
 	Annotations: bim:CódigoABNT "[ 4A ]"
@@ -1237,7 +1548,7 @@ Class: bim:Amb.Manutenção
 	Annotations: bim:Espécie "Elementos Espaciais"@pt
 	Annotations: bim:Tema "Ambiente Especializado"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-64"
+	Annotations: bim:Chave "Key-AMB-63"
 	Annotations: bim:CatRevit "[ OST_Rooms : OST_MEPSpaces ]"
 	Annotations: bim:ClasseIfc "[ IfcSpace ]"
 	Annotations: bim:CódigoABNT "[ 4A ]"
@@ -1253,7 +1564,7 @@ Class: bim:Amb.Quarentena
 	Annotations: bim:Espécie "Elementos Espaciais"@pt
 	Annotations: bim:Tema "Ambiente Especializado"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-65"
+	Annotations: bim:Chave "Key-AMB-64"
 	Annotations: bim:CatRevit "[ OST_Rooms : OST_MEPSpaces ]"
 	Annotations: bim:ClasseIfc "[ IfcSpace ]"
 	Annotations: bim:CódigoABNT "[ 4A ]"
@@ -1269,7 +1580,7 @@ Class: bim:Amb.Reverberante
 	Annotations: bim:Espécie "Elementos Espaciais"@pt
 	Annotations: bim:Tema "Ambiente Especializado"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-66"
+	Annotations: bim:Chave "Key-AMB-65"
 	Annotations: bim:CatRevit "[ OST_Rooms : OST_MEPSpaces ]"
 	Annotations: bim:ClasseIfc "[ IfcSpace ]"
 	Annotations: bim:CódigoABNT "[ 4A ]"
@@ -1285,7 +1596,7 @@ Class: bim:Amb.Teca
 	Annotations: bim:Espécie "Elementos Espaciais"@pt
 	Annotations: bim:Tema "Ambiente Especializado"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-67"
+	Annotations: bim:Chave "Key-AMB-66"
 	Annotations: bim:CatRevit "[ OST_Rooms : OST_MEPSpaces ]"
 	Annotations: bim:ClasseIfc "[ IfcSpace ]"
 	Annotations: bim:CódigoABNT "[ 4A ]"
@@ -1301,7 +1612,7 @@ Class: bim:Amb.Telemático
 	Annotations: bim:Espécie "Elementos Espaciais"@pt
 	Annotations: bim:Tema "Ambiente Especializado"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-68"
+	Annotations: bim:Chave "Key-AMB-67"
 	Annotations: bim:CatRevit "[ OST_Rooms : OST_MEPSpaces ]"
 	Annotations: bim:ClasseIfc "[ IfcSpace ]"
 	Annotations: bim:CódigoABNT "[ 4A ]"
@@ -1317,7 +1628,7 @@ Class: bim:Amb.Tério
 	Annotations: bim:Espécie "Elementos Espaciais"@pt
 	Annotations: bim:Tema "Ambiente Especializado"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-69"
+	Annotations: bim:Chave "Key-AMB-68"
 	Annotations: bim:CatRevit "[ OST_Rooms : OST_MEPSpaces ]"
 	Annotations: bim:ClasseIfc "[ IfcSpace ]"
 	Annotations: bim:CódigoABNT "[ 4A ]"
@@ -1333,7 +1644,7 @@ Class: bim:Amb.Tribunal
 	Annotations: bim:Espécie "Elementos Espaciais"@pt
 	Annotations: bim:Tema "Ambiente Especializado"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-70"
+	Annotations: bim:Chave "Key-AMB-69"
 	Annotations: bim:CatRevit "[ OST_Rooms : OST_MEPSpaces ]"
 	Annotations: bim:ClasseIfc "[ IfcSpace ]"
 	Annotations: bim:CódigoABNT "[ 4A ]"
@@ -1354,7 +1665,7 @@ Class: bim:Amb.Arquibancada
 	Annotations: bim:Espécie "Elementos Espaciais"@pt
 	Annotations: bim:Tema "Ambiente Esportivo"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-71"
+	Annotations: bim:Chave "Key-AMB-70"
 	Annotations: bim:CatRevit "[ OST_Rooms : OST_MEPSpaces ]"
 	Annotations: bim:ClasseIfc "[ IfcSpace ]"
 	Annotations: bim:CódigoABNT "[ 4A ]"
@@ -1370,7 +1681,7 @@ Class: bim:Amb.Esportivo
 	Annotations: bim:Espécie "Elementos Espaciais"@pt
 	Annotations: bim:Tema "Ambiente Esportivo"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-72"
+	Annotations: bim:Chave "Key-AMB-71"
 	Annotations: bim:CatRevit "[ OST_Rooms : OST_MEPSpaces ]"
 	Annotations: bim:ClasseIfc "[ IfcSpace ]"
 	Annotations: bim:CódigoABNT "[ 4A ]"
@@ -1386,7 +1697,7 @@ Class: bim:Amb.Piscina.Esportiva
 	Annotations: bim:Espécie "Elementos Espaciais"@pt
 	Annotations: bim:Tema "Ambiente Esportivo"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-73"
+	Annotations: bim:Chave "Key-AMB-72"
 	Annotations: bim:CatRevit "[ OST_Rooms : OST_MEPSpaces ]"
 	Annotations: bim:ClasseIfc "[ IfcSpace ]"
 	Annotations: bim:CódigoABNT "[ 4A ]"
@@ -1402,7 +1713,7 @@ Class: bim:Amb.Pista.Esportiva
 	Annotations: bim:Espécie "Elementos Espaciais"@pt
 	Annotations: bim:Tema "Ambiente Esportivo"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-74"
+	Annotations: bim:Chave "Key-AMB-73"
 	Annotations: bim:CatRevit "[ OST_Rooms : OST_MEPSpaces ]"
 	Annotations: bim:ClasseIfc "[ IfcSpace ]"
 	Annotations: bim:CódigoABNT "[ 4A ]"
@@ -1418,7 +1729,7 @@ Class: bim:Amb.Quadra.Esportiva
 	Annotations: bim:Espécie "Elementos Espaciais"@pt
 	Annotations: bim:Tema "Ambiente Esportivo"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-75"
+	Annotations: bim:Chave "Key-AMB-74"
 	Annotations: bim:CatRevit "[ OST_Rooms : OST_MEPSpaces ]"
 	Annotations: bim:ClasseIfc "[ IfcSpace ]"
 	Annotations: bim:CódigoABNT "[ 4A ]"
@@ -1434,7 +1745,7 @@ Class: bim:Amb.Vestiário.Esportivo
 	Annotations: bim:Espécie "Elementos Espaciais"@pt
 	Annotations: bim:Tema "Ambiente Esportivo"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-76"
+	Annotations: bim:Chave "Key-AMB-75"
 	Annotations: bim:CatRevit "[ OST_Rooms : OST_MEPSpaces ]"
 	Annotations: bim:ClasseIfc "[ IfcSpace ]"
 	Annotations: bim:CódigoABNT "[ 4A ]"
@@ -1455,7 +1766,7 @@ Class: bim:Amb.Sanitário.Feminino
 	Annotations: bim:Espécie "Elementos Espaciais"@pt
 	Annotations: bim:Tema "Ambiente Sanitário"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-77"
+	Annotations: bim:Chave "Key-AMB-76"
 	Annotations: bim:CatRevit "[ OST_Rooms : OST_MEPSpaces ]"
 	Annotations: bim:ClasseIfc "[ IfcSpace ]"
 	Annotations: bim:CódigoABNT "[ 4A.13.13 ]"
@@ -1471,7 +1782,7 @@ Class: bim:Amb.Sanitário.Masculino
 	Annotations: bim:Espécie "Elementos Espaciais"@pt
 	Annotations: bim:Tema "Ambiente Sanitário"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-78"
+	Annotations: bim:Chave "Key-AMB-77"
 	Annotations: bim:CatRevit "[ OST_Rooms : OST_MEPSpaces ]"
 	Annotations: bim:ClasseIfc "[ IfcSpace ]"
 	Annotations: bim:CódigoABNT "[ 4A.13.13 ]"
@@ -1487,7 +1798,7 @@ Class: bim:Amb.Sanitário.Indiferenciado
 	Annotations: bim:Espécie "Elementos Espaciais"@pt
 	Annotations: bim:Tema "Ambiente Sanitário"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-79"
+	Annotations: bim:Chave "Key-AMB-78"
 	Annotations: bim:CatRevit "[ OST_Rooms : OST_MEPSpaces ]"
 	Annotations: bim:ClasseIfc "[ IfcSpace ]"
 	Annotations: bim:CódigoABNT "[ 4A.13.13 ]"
@@ -1503,7 +1814,7 @@ Class: bim:Amb.Sanitário.PNE
 	Annotations: bim:Espécie "Elementos Espaciais"@pt
 	Annotations: bim:Tema "Ambiente Sanitário"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-80"
+	Annotations: bim:Chave "Key-AMB-79"
 	Annotations: bim:CatRevit "[ OST_Rooms : OST_MEPSpaces ]"
 	Annotations: bim:ClasseIfc "[ IfcSpace ]"
 	Annotations: bim:CódigoABNT "[ 4A.13.13 ]"
@@ -1519,7 +1830,7 @@ Class: bim:Amb.Sanitário.WC
 	Annotations: bim:Espécie "Elementos Espaciais"@pt
 	Annotations: bim:Tema "Ambiente Sanitário"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-81"
+	Annotations: bim:Chave "Key-AMB-80"
 	Annotations: bim:CatRevit "[ OST_Rooms : OST_MEPSpaces ]"
 	Annotations: bim:ClasseIfc "[ IfcSpace ]"
 	Annotations: bim:CódigoABNT "[ 4A.13.13 ]"
@@ -1540,7 +1851,7 @@ Class: bim:Amb.Trabalho
 	Annotations: bim:Espécie "Elementos Espaciais"@pt
 	Annotations: bim:Tema "Ambiente Comercial"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-82"
+	Annotations: bim:Chave "Key-AMB-81"
 	Annotations: bim:CatRevit "[ OST_Rooms : OST_MEPSpaces ]"
 	Annotations: bim:ClasseIfc "[ IfcSpace ]"
 	Annotations: bim:CódigoABNT "[ 4A ]"
@@ -1556,7 +1867,7 @@ Class: bim:Amb.Trocas
 	Annotations: bim:Espécie "Elementos Espaciais"@pt
 	Annotations: bim:Tema "Ambiente Comercial"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-83"
+	Annotations: bim:Chave "Key-AMB-82"
 	Annotations: bim:CatRevit "[ OST_Rooms : OST_MEPSpaces ]"
 	Annotations: bim:ClasseIfc "[ IfcSpace ]"
 	Annotations: bim:CódigoABNT "[ 4A ]"
@@ -1577,7 +1888,7 @@ Class: bim:Amb.Higiene
 	Annotations: bim:Espécie "Elementos Espaciais"@pt
 	Annotations: bim:Tema "Ambiente Habitacional"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-84"
+	Annotations: bim:Chave "Key-AMB-83"
 	Annotations: bim:CatRevit "[ OST_Rooms : OST_MEPSpaces ]"
 	Annotations: bim:ClasseIfc "[ IfcSpace ]"
 	Annotations: bim:CódigoABNT "[ 4A ]"
@@ -1593,7 +1904,7 @@ Class: bim:Amb.Intimo
 	Annotations: bim:Espécie "Elementos Espaciais"@pt
 	Annotations: bim:Tema "Ambiente Habitacional"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-85"
+	Annotations: bim:Chave "Key-AMB-84"
 	Annotations: bim:CatRevit "[ OST_Rooms : OST_MEPSpaces ]"
 	Annotations: bim:ClasseIfc "[ IfcSpace ]"
 	Annotations: bim:CódigoABNT "[ 4A ]"
@@ -1609,7 +1920,7 @@ Class: bim:Amb.Lazer
 	Annotations: bim:Espécie "Elementos Espaciais"@pt
 	Annotations: bim:Tema "Ambiente Habitacional"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-86"
+	Annotations: bim:Chave "Key-AMB-85"
 	Annotations: bim:CatRevit "[ OST_Rooms : OST_MEPSpaces ]"
 	Annotations: bim:ClasseIfc "[ IfcSpace ]"
 	Annotations: bim:CódigoABNT "[ 4A ]"
@@ -1625,7 +1936,7 @@ Class: bim:Amb.Profissional
 	Annotations: bim:Espécie "Elementos Espaciais"@pt
 	Annotations: bim:Tema "Ambiente Habitacional"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-87"
+	Annotations: bim:Chave "Key-AMB-86"
 	Annotations: bim:CatRevit "[ OST_Rooms : OST_MEPSpaces ]"
 	Annotations: bim:ClasseIfc "[ IfcSpace ]"
 	Annotations: bim:CódigoABNT "[ 4A ]"
@@ -1641,7 +1952,7 @@ Class: bim:Amb.Serviço
 	Annotations: bim:Espécie "Elementos Espaciais"@pt
 	Annotations: bim:Tema "Ambiente Habitacional"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-88"
+	Annotations: bim:Chave "Key-AMB-87"
 	Annotations: bim:CatRevit "[ OST_Rooms : OST_MEPSpaces ]"
 	Annotations: bim:ClasseIfc "[ IfcSpace ]"
 	Annotations: bim:CódigoABNT "[ 4A ]"
@@ -1657,7 +1968,7 @@ Class: bim:Amb.Social
 	Annotations: bim:Espécie "Elementos Espaciais"@pt
 	Annotations: bim:Tema "Ambiente Habitacional"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-89"
+	Annotations: bim:Chave "Key-AMB-88"
 	Annotations: bim:CatRevit "[ OST_Rooms : OST_MEPSpaces ]"
 	Annotations: bim:ClasseIfc "[ IfcSpace ]"
 	Annotations: bim:CódigoABNT "[ 4A ]"
@@ -1678,7 +1989,7 @@ Class: bim:Amb.Análises
 	Annotations: bim:Espécie "Elementos Espaciais"@pt
 	Annotations: bim:Tema "Ambiente Hospitalar"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-90"
+	Annotations: bim:Chave "Key-AMB-89"
 	Annotations: bim:CatRevit "[ OST_Rooms : OST_MEPSpaces ]"
 	Annotations: bim:ClasseIfc "[ IfcSpace ]"
 	Annotations: bim:CódigoABNT "[ 4A.43.04 ]"
@@ -1694,7 +2005,7 @@ Class: bim:Amb.Consultório
 	Annotations: bim:Espécie "Elementos Espaciais"@pt
 	Annotations: bim:Tema "Ambiente Hospitalar"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-91"
+	Annotations: bim:Chave "Key-AMB-90"
 	Annotations: bim:CatRevit "[ OST_Rooms : OST_MEPSpaces ]"
 	Annotations: bim:ClasseIfc "[ IfcSpace ]"
 	Annotations: bim:CódigoABNT "[ 4A.43.04 ]"
@@ -1710,7 +2021,7 @@ Class: bim:Amb.Emergência
 	Annotations: bim:Espécie "Elementos Espaciais"@pt
 	Annotations: bim:Tema "Ambiente Hospitalar"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-92"
+	Annotations: bim:Chave "Key-AMB-91"
 	Annotations: bim:CatRevit "[ OST_Rooms : OST_MEPSpaces ]"
 	Annotations: bim:ClasseIfc "[ IfcSpace ]"
 	Annotations: bim:CódigoABNT "[ 4A.43.04 ]"
@@ -1726,7 +2037,7 @@ Class: bim:Amb.Enfermagem
 	Annotations: bim:Espécie "Elementos Espaciais"@pt
 	Annotations: bim:Tema "Ambiente Hospitalar"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-93"
+	Annotations: bim:Chave "Key-AMB-92"
 	Annotations: bim:CatRevit "[ OST_Rooms : OST_MEPSpaces ]"
 	Annotations: bim:ClasseIfc "[ IfcSpace ]"
 	Annotations: bim:CódigoABNT "[ 4A.43.04 ]"
@@ -1742,7 +2053,7 @@ Class: bim:Amb.Espera
 	Annotations: bim:Espécie "Elementos Espaciais"@pt
 	Annotations: bim:Tema "Ambiente Hospitalar"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-94"
+	Annotations: bim:Chave "Key-AMB-93"
 	Annotations: bim:CatRevit "[ OST_Rooms : OST_MEPSpaces ]"
 	Annotations: bim:ClasseIfc "[ IfcSpace ]"
 	Annotations: bim:CódigoABNT "[ 4A.43.04 ]"
@@ -1758,7 +2069,7 @@ Class: bim:Amb.Exames
 	Annotations: bim:Espécie "Elementos Espaciais"@pt
 	Annotations: bim:Tema "Ambiente Hospitalar"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-95"
+	Annotations: bim:Chave "Key-AMB-94"
 	Annotations: bim:CatRevit "[ OST_Rooms : OST_MEPSpaces ]"
 	Annotations: bim:ClasseIfc "[ IfcSpace ]"
 	Annotations: bim:CódigoABNT "[ 4A.43.04 ]"
@@ -1774,7 +2085,7 @@ Class: bim:Amb.Hidroterapia
 	Annotations: bim:Espécie "Elementos Espaciais"@pt
 	Annotations: bim:Tema "Ambiente Hospitalar"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-96"
+	Annotations: bim:Chave "Key-AMB-95"
 	Annotations: bim:CatRevit "[ OST_Rooms : OST_MEPSpaces ]"
 	Annotations: bim:ClasseIfc "[ IfcSpace ]"
 	Annotations: bim:CódigoABNT "[ 4A.43.04 ]"
@@ -1790,7 +2101,7 @@ Class: bim:Amb.Internação
 	Annotations: bim:Espécie "Elementos Espaciais"@pt
 	Annotations: bim:Tema "Ambiente Hospitalar"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-97"
+	Annotations: bim:Chave "Key-AMB-96"
 	Annotations: bim:CatRevit "[ OST_Rooms : OST_MEPSpaces ]"
 	Annotations: bim:ClasseIfc "[ IfcSpace ]"
 	Annotations: bim:CódigoABNT "[ 4A.43.04 ]"
@@ -1806,7 +2117,7 @@ Class: bim:Amb.Quirúrgico
 	Annotations: bim:Espécie "Elementos Espaciais"@pt
 	Annotations: bim:Tema "Ambiente Hospitalar"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-98"
+	Annotations: bim:Chave "Key-AMB-97"
 	Annotations: bim:CatRevit "[ OST_Rooms : OST_MEPSpaces ]"
 	Annotations: bim:ClasseIfc "[ IfcSpace ]"
 	Annotations: bim:CódigoABNT "[ 4A.43.04 ]"
@@ -1822,7 +2133,7 @@ Class: bim:Amb.Saúde
 	Annotations: bim:Espécie "Elementos Espaciais"@pt
 	Annotations: bim:Tema "Ambiente Hospitalar"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-99"
+	Annotations: bim:Chave "Key-AMB-98"
 	Annotations: bim:CatRevit "[ OST_Rooms : OST_MEPSpaces ]"
 	Annotations: bim:ClasseIfc "[ IfcSpace ]"
 	Annotations: bim:CódigoABNT "[ 4A.43.04 ]"
@@ -1838,7 +2149,7 @@ Class: bim:Amb.Terapia
 	Annotations: bim:Espécie "Elementos Espaciais"@pt
 	Annotations: bim:Tema "Ambiente Hospitalar"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-100"
+	Annotations: bim:Chave "Key-AMB-99"
 	Annotations: bim:CatRevit "[ OST_Rooms : OST_MEPSpaces ]"
 	Annotations: bim:ClasseIfc "[ IfcSpace ]"
 	Annotations: bim:CódigoABNT "[ 4A.43.04 ]"
@@ -1854,7 +2165,7 @@ Class: bim:Amb.Triagem
 	Annotations: bim:Espécie "Elementos Espaciais"@pt
 	Annotations: bim:Tema "Ambiente Hospitalar"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-101"
+	Annotations: bim:Chave "Key-AMB-100"
 	Annotations: bim:CatRevit "[ OST_Rooms : OST_MEPSpaces ]"
 	Annotations: bim:ClasseIfc "[ IfcSpace ]"
 	Annotations: bim:CódigoABNT "[ 4A.43.04 ]"
@@ -1870,7 +2181,7 @@ Class: bim:Amb.UTI
 	Annotations: bim:Espécie "Elementos Espaciais"@pt
 	Annotations: bim:Tema "Ambiente Hospitalar"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-102"
+	Annotations: bim:Chave "Key-AMB-101"
 	Annotations: bim:CatRevit "[ OST_Rooms : OST_MEPSpaces ]"
 	Annotations: bim:ClasseIfc "[ IfcSpace ]"
 	Annotations: bim:CódigoABNT "[ 4A.43.04 ]"
@@ -1886,7 +2197,7 @@ Class: bim:Amb.Veicular
 	Annotations: bim:Espécie "Elementos Espaciais"@pt
 	Annotations: bim:Tema "Ambiente Hospitalar"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-103"
+	Annotations: bim:Chave "Key-AMB-102"
 	Annotations: bim:CatRevit "[ OST_Rooms : OST_MEPSpaces ]"
 	Annotations: bim:ClasseIfc "[ IfcSpace ]"
 	Annotations: bim:CódigoABNT "[ 4A.43.04 ]"
@@ -1907,7 +2218,7 @@ Class: bim:Amb.Biossegurança.NB1
 	Annotations: bim:Espécie "Elementos Espaciais"@pt
 	Annotations: bim:Tema "Ambiente Risco"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-104"
+	Annotations: bim:Chave "Key-AMB-103"
 	Annotations: bim:CatRevit "[ OST_Rooms : OST_MEPSpaces ]"
 	Annotations: bim:ClasseIfc "[ IfcSpace ]"
 	Annotations: bim:CódigoABNT "[ 4A.43.37.61 ]"
@@ -1923,7 +2234,7 @@ Class: bim:Amb.Biossegurança.NB2
 	Annotations: bim:Espécie "Elementos Espaciais"@pt
 	Annotations: bim:Tema "Ambiente Risco"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-105"
+	Annotations: bim:Chave "Key-AMB-104"
 	Annotations: bim:CatRevit "[ OST_Rooms : OST_MEPSpaces ]"
 	Annotations: bim:ClasseIfc "[ IfcSpace ]"
 	Annotations: bim:CódigoABNT "[ 4A.43.37.61 ]"
@@ -1939,7 +2250,7 @@ Class: bim:Amb.Biossegurança.NB3
 	Annotations: bim:Espécie "Elementos Espaciais"@pt
 	Annotations: bim:Tema "Ambiente Risco"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-106"
+	Annotations: bim:Chave "Key-AMB-105"
 	Annotations: bim:CatRevit "[ OST_Rooms : OST_MEPSpaces ]"
 	Annotations: bim:ClasseIfc "[ IfcSpace ]"
 	Annotations: bim:CódigoABNT "[ 4A.43.37.61 , 4A.43.55.16 ]"
@@ -1955,7 +2266,7 @@ Class: bim:Amb.Biossegurança.NB4
 	Annotations: bim:Espécie "Elementos Espaciais"@pt
 	Annotations: bim:Tema "Ambiente Risco"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-107"
+	Annotations: bim:Chave "Key-AMB-106"
 	Annotations: bim:CatRevit "[ OST_Rooms : OST_MEPSpaces ]"
 	Annotations: bim:ClasseIfc "[ IfcSpace ]"
 	Annotations: bim:CódigoABNT "[ 4A.43.37.61 ]"
@@ -1971,7 +2282,7 @@ Class: bim:Amb.Paramentação
 	Annotations: bim:Espécie "Elementos Espaciais"@pt
 	Annotations: bim:Tema "Ambiente Risco"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-108"
+	Annotations: bim:Chave "Key-AMB-107"
 	Annotations: bim:CatRevit "[ OST_Rooms : OST_MEPSpaces ]"
 	Annotations: bim:ClasseIfc "[ IfcSpace ]"
 	Annotations: bim:CódigoABNT "[ 4A.43.37.61 ]"
@@ -1992,7 +2303,7 @@ Class: bim:Amb.Infantil
 	Annotations: bim:Espécie "Elementos Espaciais"@pt
 	Annotations: bim:Tema "Ambiente Educacional"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-109"
+	Annotations: bim:Chave "Key-AMB-108"
 	Annotations: bim:CatRevit "[ OST_Rooms : OST_MEPSpaces ]"
 	Annotations: bim:ClasseIfc "[ IfcSpace ]"
 	Annotations: bim:CódigoABNT "[ 4A ]"
@@ -2008,7 +2319,7 @@ Class: bim:Amb.Ensino
 	Annotations: bim:Espécie "Elementos Espaciais"@pt
 	Annotations: bim:Tema "Ambiente Educacional"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-110"
+	Annotations: bim:Chave "Key-AMB-109"
 	Annotations: bim:CatRevit "[ OST_Rooms : OST_MEPSpaces ]"
 	Annotations: bim:ClasseIfc "[ IfcSpace ]"
 	Annotations: bim:CódigoABNT "[ 4A ]"
@@ -2024,7 +2335,7 @@ Class: bim:Amb.Ensino.Artístico
 	Annotations: bim:Espécie "Elementos Espaciais"@pt
 	Annotations: bim:Tema "Ambiente Educacional"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-111"
+	Annotations: bim:Chave "Key-AMB-110"
 	Annotations: bim:CatRevit "[ OST_Rooms : OST_MEPSpaces ]"
 	Annotations: bim:ClasseIfc "[ IfcSpace ]"
 	Annotations: bim:CódigoABNT "[ 4A ]"
@@ -2040,7 +2351,7 @@ Class: bim:Amb.Ensino.Científico
 	Annotations: bim:Espécie "Elementos Espaciais"@pt
 	Annotations: bim:Tema "Ambiente Educacional"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-112"
+	Annotations: bim:Chave "Key-AMB-111"
 	Annotations: bim:CatRevit "[ OST_Rooms : OST_MEPSpaces ]"
 	Annotations: bim:ClasseIfc "[ IfcSpace ]"
 	Annotations: bim:CódigoABNT "[ 4A ]"
@@ -2056,7 +2367,7 @@ Class: bim:Amb.Ensino.Técnico
 	Annotations: bim:Espécie "Elementos Espaciais"@pt
 	Annotations: bim:Tema "Ambiente Educacional"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-113"
+	Annotations: bim:Chave "Key-AMB-112"
 	Annotations: bim:CatRevit "[ OST_Rooms : OST_MEPSpaces ]"
 	Annotations: bim:ClasseIfc "[ IfcSpace ]"
 	Annotations: bim:CódigoABNT "[ 4A ]"
@@ -2072,7 +2383,7 @@ Class: bim:Amb.Ensino.Informática
 	Annotations: bim:Espécie "Elementos Espaciais"@pt
 	Annotations: bim:Tema "Ambiente Educacional"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-114"
+	Annotations: bim:Chave "Key-AMB-113"
 	Annotations: bim:CatRevit "[ OST_Rooms : OST_MEPSpaces ]"
 	Annotations: bim:ClasseIfc "[ IfcSpace ]"
 	Annotations: bim:CódigoABNT "[ 4A ]"
@@ -2088,7 +2399,7 @@ Class: bim:Amb.Ensino.Química
 	Annotations: bim:Espécie "Elementos Espaciais"@pt
 	Annotations: bim:Tema "Ambiente Educacional"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-115"
+	Annotations: bim:Chave "Key-AMB-114"
 	Annotations: bim:CatRevit "[ OST_Rooms : OST_MEPSpaces ]"
 	Annotations: bim:ClasseIfc "[ IfcSpace ]"
 	Annotations: bim:CódigoABNT "[ 4A ]"
@@ -2104,7 +2415,7 @@ Class: bim:Amb.Ensino.Física
 	Annotations: bim:Espécie "Elementos Espaciais"@pt
 	Annotations: bim:Tema "Ambiente Educacional"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-116"
+	Annotations: bim:Chave "Key-AMB-115"
 	Annotations: bim:CatRevit "[ OST_Rooms : OST_MEPSpaces ]"
 	Annotations: bim:ClasseIfc "[ IfcSpace ]"
 	Annotations: bim:CódigoABNT "[ 4A ]"
@@ -2120,7 +2431,7 @@ Class: bim:Amb.Ensino.Biologia
 	Annotations: bim:Espécie "Elementos Espaciais"@pt
 	Annotations: bim:Tema "Ambiente Educacional"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-117"
+	Annotations: bim:Chave "Key-AMB-116"
 	Annotations: bim:CatRevit "[ OST_Rooms : OST_MEPSpaces ]"
 	Annotations: bim:ClasseIfc "[ IfcSpace ]"
 	Annotations: bim:CódigoABNT "[ 4A ]"
@@ -2136,7 +2447,7 @@ Class: bim:Amb.Ensino.Música
 	Annotations: bim:Espécie "Elementos Espaciais"@pt
 	Annotations: bim:Tema "Ambiente Educacional"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-118"
+	Annotations: bim:Chave "Key-AMB-117"
 	Annotations: bim:CatRevit "[ OST_Rooms : OST_MEPSpaces ]"
 	Annotations: bim:ClasseIfc "[ IfcSpace ]"
 	Annotations: bim:CódigoABNT "[ 4A ]"
@@ -2152,7 +2463,7 @@ Class: bim:Amb.Ensino.FabLab
 	Annotations: bim:Espécie "Elementos Espaciais"@pt
 	Annotations: bim:Tema "Ambiente Educacional"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-119"
+	Annotations: bim:Chave "Key-AMB-118"
 	Annotations: bim:CatRevit "[ OST_Rooms : OST_MEPSpaces ]"
 	Annotations: bim:ClasseIfc "[ IfcSpace ]"
 	Annotations: bim:CódigoABNT "[ 4A ]"
@@ -2168,7 +2479,7 @@ Class: bim:Amb.Recreativo
 	Annotations: bim:Espécie "Elementos Espaciais"@pt
 	Annotations: bim:Tema "Ambiente Educacional"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-120"
+	Annotations: bim:Chave "Key-AMB-119"
 	Annotations: bim:CatRevit "[ OST_Rooms : OST_MEPSpaces ]"
 	Annotations: bim:ClasseIfc "[ IfcSpace ]"
 	Annotations: bim:CódigoABNT "[ 4A ]"
@@ -2189,7 +2500,7 @@ Class: bim:Amb.Camarim
 	Annotations: bim:Espécie "Elementos Espaciais"@pt
 	Annotations: bim:Tema "Ambiente Cultural"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-121"
+	Annotations: bim:Chave "Key-AMB-120"
 	Annotations: bim:CatRevit "[ OST_Rooms : OST_MEPSpaces ]"
 	Annotations: bim:ClasseIfc "[ IfcSpace ]"
 	Annotations: bim:CódigoABNT "[ 4A ]"
@@ -2205,7 +2516,7 @@ Class: bim:Amb.Palco
 	Annotations: bim:Espécie "Elementos Espaciais"@pt
 	Annotations: bim:Tema "Ambiente Cultural"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-122"
+	Annotations: bim:Chave "Key-AMB-121"
 	Annotations: bim:CatRevit "[ OST_Rooms : OST_MEPSpaces ]"
 	Annotations: bim:ClasseIfc "[ IfcSpace ]"
 	Annotations: bim:CódigoABNT "[ 4A ]"
@@ -2221,7 +2532,7 @@ Class: bim:Amb.Palco.Coxia
 	Annotations: bim:Espécie "Elementos Espaciais"@pt
 	Annotations: bim:Tema "Ambiente Cultural"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-123"
+	Annotations: bim:Chave "Key-AMB-122"
 	Annotations: bim:CatRevit "[ OST_Rooms : OST_MEPSpaces ]"
 	Annotations: bim:ClasseIfc "[ IfcSpace ]"
 	Annotations: bim:CódigoABNT "[ 4A ]"
@@ -2237,7 +2548,7 @@ Class: bim:Amb.Palco.Foso
 	Annotations: bim:Espécie "Elementos Espaciais"@pt
 	Annotations: bim:Tema "Ambiente Cultural"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-124"
+	Annotations: bim:Chave "Key-AMB-123"
 	Annotations: bim:CatRevit "[ OST_Rooms : OST_MEPSpaces ]"
 	Annotations: bim:ClasseIfc "[ IfcSpace ]"
 	Annotations: bim:CódigoABNT "[ 4A ]"
@@ -2253,7 +2564,7 @@ Class: bim:Amb.Palco.Fundo
 	Annotations: bim:Espécie "Elementos Espaciais"@pt
 	Annotations: bim:Tema "Ambiente Cultural"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-125"
+	Annotations: bim:Chave "Key-AMB-124"
 	Annotations: bim:CatRevit "[ OST_Rooms : OST_MEPSpaces ]"
 	Annotations: bim:ClasseIfc "[ IfcSpace ]"
 	Annotations: bim:CódigoABNT "[ 4A ]"
@@ -2269,7 +2580,7 @@ Class: bim:Amb.Palco.Proscênio
 	Annotations: bim:Espécie "Elementos Espaciais"@pt
 	Annotations: bim:Tema "Ambiente Cultural"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-126"
+	Annotations: bim:Chave "Key-AMB-125"
 	Annotations: bim:CatRevit "[ OST_Rooms : OST_MEPSpaces ]"
 	Annotations: bim:ClasseIfc "[ IfcSpace ]"
 	Annotations: bim:CódigoABNT "[ 4A ]"
@@ -2285,7 +2596,7 @@ Class: bim:Amb.Plateia
 	Annotations: bim:Espécie "Elementos Espaciais"@pt
 	Annotations: bim:Tema "Ambiente Cultural"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-127"
+	Annotations: bim:Chave "Key-AMB-126"
 	Annotations: bim:CatRevit "[ OST_Rooms : OST_MEPSpaces ]"
 	Annotations: bim:ClasseIfc "[ IfcSpace ]"
 	Annotations: bim:CódigoABNT "[ 4A ]"
@@ -2301,7 +2612,7 @@ Class: bim:Amb.Balção
 	Annotations: bim:Espécie "Elementos Espaciais"@pt
 	Annotations: bim:Tema "Ambiente Cultural"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-128"
+	Annotations: bim:Chave "Key-AMB-127"
 	Annotations: bim:CatRevit "[ OST_Rooms : OST_MEPSpaces ]"
 	Annotations: bim:ClasseIfc "[ IfcSpace ]"
 	Annotations: bim:CódigoABNT "[ 4A ]"
@@ -2317,7 +2628,7 @@ Class: bim:Amb.Camarote
 	Annotations: bim:Espécie "Elementos Espaciais"@pt
 	Annotations: bim:Tema "Ambiente Cultural"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-129"
+	Annotations: bim:Chave "Key-AMB-128"
 	Annotations: bim:CatRevit "[ OST_Rooms : OST_MEPSpaces ]"
 	Annotations: bim:ClasseIfc "[ IfcSpace ]"
 	Annotations: bim:CódigoABNT "[ 4A ]"
@@ -2333,7 +2644,7 @@ Class: bim:Amb.Galeria
 	Annotations: bim:Espécie "Elementos Espaciais"@pt
 	Annotations: bim:Tema "Ambiente Cultural"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-130"
+	Annotations: bim:Chave "Key-AMB-129"
 	Annotations: bim:CatRevit "[ OST_Rooms : OST_MEPSpaces ]"
 	Annotations: bim:ClasseIfc "[ IfcSpace ]"
 	Annotations: bim:CódigoABNT "[ 4A ]"
@@ -2354,7 +2665,7 @@ Class: bim:Amb.Nave.Industrial
 	Annotations: bim:Espécie "Elementos Espaciais"@pt
 	Annotations: bim:Tema "Ambiente Industrial"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-131"
+	Annotations: bim:Chave "Key-AMB-130"
 	Annotations: bim:CatRevit "[ OST_Rooms : OST_MEPSpaces ]"
 	Annotations: bim:ClasseIfc "[ IfcSpace ]"
 	Annotations: bim:CódigoABNT "[ 4A ]"
@@ -2370,7 +2681,7 @@ Class: bim:Amb.Galpão.Industrial
 	Annotations: bim:Espécie "Elementos Espaciais"@pt
 	Annotations: bim:Tema "Ambiente Industrial"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-132"
+	Annotations: bim:Chave "Key-AMB-131"
 	Annotations: bim:CatRevit "[ OST_Rooms : OST_MEPSpaces ]"
 	Annotations: bim:ClasseIfc "[ IfcSpace ]"
 	Annotations: bim:CódigoABNT "[ 4A ]"
@@ -2386,7 +2697,7 @@ Class: bim:Amb.Siderúrgico
 	Annotations: bim:Espécie "Elementos Espaciais"@pt
 	Annotations: bim:Tema "Ambiente Industrial"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-133"
+	Annotations: bim:Chave "Key-AMB-132"
 	Annotations: bim:CatRevit "[ OST_Rooms : OST_MEPSpaces ]"
 	Annotations: bim:ClasseIfc "[ IfcSpace ]"
 	Annotations: bim:CódigoABNT "[ 4A ]"
@@ -2402,7 +2713,7 @@ Class: bim:Amb.Manufatura
 	Annotations: bim:Espécie "Elementos Espaciais"@pt
 	Annotations: bim:Tema "Ambiente Industrial"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-134"
+	Annotations: bim:Chave "Key-AMB-133"
 	Annotations: bim:CatRevit "[ OST_Rooms : OST_MEPSpaces ]"
 	Annotations: bim:ClasseIfc "[ IfcSpace ]"
 	Annotations: bim:CódigoABNT "[ 4A ]"
@@ -2418,7 +2729,7 @@ Class: bim:Amb.Oficina
 	Annotations: bim:Espécie "Elementos Espaciais"@pt
 	Annotations: bim:Tema "Ambiente Industrial"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-135"
+	Annotations: bim:Chave "Key-AMB-134"
 	Annotations: bim:CatRevit "[ OST_Rooms : OST_MEPSpaces ]"
 	Annotations: bim:ClasseIfc "[ IfcSpace ]"
 	Annotations: bim:CódigoABNT "[ 4A ]"
@@ -2434,7 +2745,7 @@ Class: bim:Amb.Oficina.de.Pintura
 	Annotations: bim:Espécie "Elementos Espaciais"@pt
 	Annotations: bim:Tema "Ambiente Industrial"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-136"
+	Annotations: bim:Chave "Key-AMB-135"
 	Annotations: bim:CatRevit "[ OST_Rooms : OST_MEPSpaces ]"
 	Annotations: bim:ClasseIfc "[ IfcSpace ]"
 	Annotations: bim:CódigoABNT "[ 4A ]"
@@ -2460,7 +2771,7 @@ Class: bim:HIS
 	Annotations: bim:Espécie "Elementos Englobantes"@pt
 	Annotations: bim:Tema "Unidade Autônoma"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-137"
+	Annotations: bim:Chave "Key-AMB-136"
 	Annotations: bim:CatRevit "[ OST_Rooms : OST_MEPSpaces : OST_MEPZone ]"
 	Annotations: bim:ClasseIfc "[ IfcSpaceSPACE ]"
 	Annotations: bim:CódigoABNT "[ 4U. ]"
@@ -2476,7 +2787,7 @@ Class: bim:Apartamento
 	Annotations: bim:Espécie "Elementos Englobantes"@pt
 	Annotations: bim:Tema "Unidade Autônoma"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-138"
+	Annotations: bim:Chave "Key-AMB-137"
 	Annotations: bim:CatRevit "[ OST_Rooms : OST_MEPSpaces : OST_MEPZone ]"
 	Annotations: bim:ClasseIfc "[ IfcSpaceSPACE ]"
 	Annotations: bim:CódigoABNT "[ 4U. ]"
@@ -2492,7 +2803,7 @@ Class: bim:Departamento
 	Annotations: bim:Espécie "Elementos Englobantes"@pt
 	Annotations: bim:Tema "Unidade Autônoma"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-139"
+	Annotations: bim:Chave "Key-AMB-138"
 	Annotations: bim:CatRevit "[ OST_Rooms : OST_MEPSpaces : OST_MEPZone ]"
 	Annotations: bim:ClasseIfc "[ IfcSpaceSPACE ]"
 	Annotations: bim:CódigoABNT "[ 4U. ]"
@@ -2508,7 +2819,7 @@ Class: bim:Divisão
 	Annotations: bim:Espécie "Elementos Englobantes"@pt
 	Annotations: bim:Tema "Unidade Autônoma"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-140"
+	Annotations: bim:Chave "Key-AMB-139"
 	Annotations: bim:CatRevit "[ OST_Rooms : OST_MEPSpaces : OST_MEPZone ]"
 	Annotations: bim:ClasseIfc "[ IfcSpaceSPACE ]"
 	Annotations: bim:CódigoABNT "[ 4U. ]"
@@ -2524,7 +2835,7 @@ Class: bim:Setor
 	Annotations: bim:Espécie "Elementos Englobantes"@pt
 	Annotations: bim:Tema "Unidade Autônoma"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-141"
+	Annotations: bim:Chave "Key-AMB-140"
 	Annotations: bim:CatRevit "[ OST_Rooms : OST_MEPSpaces : OST_MEPZone ]"
 	Annotations: bim:ClasseIfc "[ IfcSpaceSPACE ]"
 	Annotations: bim:CódigoABNT "[ 4U. ]"
@@ -2550,7 +2861,7 @@ Class: bim:Prédio.Indiferenciado
 	Annotations: bim:Espécie "Elementos Prediais"@pt
 	Annotations: bim:Tema "Bloco Edilício"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-142"
+	Annotations: bim:Chave "Key-AMB-141"
 	Annotations: bim:CatRevit "[ OST_Rooms : OST_MEPSpaces ]"
 	Annotations: bim:ClasseIfc "[ IfcSpaceSPACE ]"
 	Annotations: bim:CódigoABNT "[ 4U.26.10 ]"
@@ -2566,7 +2877,7 @@ Class: bim:Prédio.Casa
 	Annotations: bim:Espécie "Elementos Prediais"@pt
 	Annotations: bim:Tema "Bloco Edilício"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-143"
+	Annotations: bim:Chave "Key-AMB-142"
 	Annotations: bim:CatRevit "[ OST_Rooms : OST_MEPSpaces ]"
 	Annotations: bim:ClasseIfc "[ IfcSpaceSPACE ]"
 	Annotations: bim:CódigoABNT "[ 4U.26.10 ]"
@@ -2582,7 +2893,7 @@ Class: bim:Prédio.Residencial
 	Annotations: bim:Espécie "Elementos Prediais"@pt
 	Annotations: bim:Tema "Bloco Edilício"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-144"
+	Annotations: bim:Chave "Key-AMB-143"
 	Annotations: bim:CatRevit "[ OST_Rooms : OST_MEPSpaces ]"
 	Annotations: bim:ClasseIfc "[ IfcSpaceSPACE ]"
 	Annotations: bim:CódigoABNT "[ 4U.26.10.02 ]"
@@ -2598,7 +2909,7 @@ Class: bim:Prédio.Educativo
 	Annotations: bim:Espécie "Elementos Prediais"@pt
 	Annotations: bim:Tema "Bloco Edilício"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-145"
+	Annotations: bim:Chave "Key-AMB-144"
 	Annotations: bim:CatRevit "[ OST_Rooms : OST_MEPSpaces ]"
 	Annotations: bim:ClasseIfc "[ IfcSpaceSPACE ]"
 	Annotations: bim:CódigoABNT "[ 4U.70 ]"
@@ -2614,7 +2925,7 @@ Class: bim:Prédio.Hospital.SUS
 	Annotations: bim:Espécie "Elementos Prediais"@pt
 	Annotations: bim:Tema "Bloco Edilício"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-146"
+	Annotations: bim:Chave "Key-AMB-145"
 	Annotations: bim:CatRevit "[ OST_Rooms : OST_MEPSpaces ]"
 	Annotations: bim:ClasseIfc "[ IfcSpaceSPACE ]"
 	Annotations: bim:CódigoABNT "[ 4U.74.02 ]"
@@ -2630,7 +2941,7 @@ Class: bim:Prédio.Hospital.Privado
 	Annotations: bim:Espécie "Elementos Prediais"@pt
 	Annotations: bim:Tema "Bloco Edilício"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-147"
+	Annotations: bim:Chave "Key-AMB-146"
 	Annotations: bim:CatRevit "[ OST_Rooms : OST_MEPSpaces ]"
 	Annotations: bim:ClasseIfc "[ IfcSpaceSPACE ]"
 	Annotations: bim:CódigoABNT "[ 4U.74.02 ]"
@@ -2646,7 +2957,7 @@ Class: bim:Prédio.Hospital.Conveniado
 	Annotations: bim:Espécie "Elementos Prediais"@pt
 	Annotations: bim:Tema "Bloco Edilício"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-148"
+	Annotations: bim:Chave "Key-AMB-147"
 	Annotations: bim:CatRevit "[ OST_Rooms : OST_MEPSpaces ]"
 	Annotations: bim:ClasseIfc "[ IfcSpaceSPACE ]"
 	Annotations: bim:CódigoABNT "[ 4U.74.02 ]"
@@ -2672,7 +2983,7 @@ Class: bim:Zona.Definida
 	Annotations: bim:Espécie "Zonificação"@pt
 	Annotations: bim:Tema "Zona Predial"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-149"
+	Annotations: bim:Chave "Key-AMB-148"
 	Annotations: bim:CatRevit "[ OST_ZoneEquipment : OST_MEPSystemZone : OST_MEPZone ]"
 	Annotations: bim:ClasseIfc "[ IfcSpatialZone ]"
 	Annotations: bim:CódigoABNT "[ 4A. ]"
@@ -2688,7 +2999,7 @@ Class: bim:Zona.de.Construção
 	Annotations: bim:Espécie "Zonificação"@pt
 	Annotations: bim:Tema "Zona Predial"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-150"
+	Annotations: bim:Chave "Key-AMB-149"
 	Annotations: bim:CatRevit "[ OST_ZoneEquipment : OST_MEPSystemZone : OST_MEPZone ]"
 	Annotations: bim:ClasseIfc "[ IfcSpatialZoneCONSTRUCTION ]"
 	Annotations: bim:CódigoABNT "[ 4A. ]"
@@ -2704,7 +3015,7 @@ Class: bim:Zona.de.Interferência
 	Annotations: bim:Espécie "Zonificação"@pt
 	Annotations: bim:Tema "Zona Predial"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-151"
+	Annotations: bim:Chave "Key-AMB-150"
 	Annotations: bim:CatRevit "[ OST_ZoneEquipment : OST_MEPSystemZone : OST_MEPZone ]"
 	Annotations: bim:ClasseIfc "[ IfcSpatialZoneINTERFERENCE ]"
 	Annotations: bim:CódigoABNT "[ 4A. ]"
@@ -2720,7 +3031,7 @@ Class: bim:Zona.de.Ocupação
 	Annotations: bim:Espécie "Zonificação"@pt
 	Annotations: bim:Tema "Zona Predial"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-152"
+	Annotations: bim:Chave "Key-AMB-151"
 	Annotations: bim:CatRevit "[ OST_ZoneEquipment : OST_MEPSystemZone : OST_MEPZone ]"
 	Annotations: bim:ClasseIfc "[ IfcSpatialZoneOCCUPANCY ]"
 	Annotations: bim:CódigoABNT "[ 4A. ]"
@@ -2736,7 +3047,7 @@ Class: bim:Zona.de.Reserva
 	Annotations: bim:Espécie "Zonificação"@pt
 	Annotations: bim:Tema "Zona Predial"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-153"
+	Annotations: bim:Chave "Key-AMB-152"
 	Annotations: bim:CatRevit "[ OST_ZoneEquipment : OST_MEPSystemZone : OST_MEPZone ]"
 	Annotations: bim:ClasseIfc "[ IfcSpatialZoneRESERVATION ]"
 	Annotations: bim:CódigoABNT "[ 4A. ]"
@@ -2752,7 +3063,7 @@ Class: bim:Zona.de.Transporte
 	Annotations: bim:Espécie "Zonificação"@pt
 	Annotations: bim:Tema "Zona Predial"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-154"
+	Annotations: bim:Chave "Key-AMB-153"
 	Annotations: bim:CatRevit "[ OST_ZoneEquipment : OST_MEPSystemZone : OST_MEPZone ]"
 	Annotations: bim:ClasseIfc "[ IfcSpatialZoneTRANSPORT ]"
 	Annotations: bim:CódigoABNT "[ 4A. ]"
@@ -2773,7 +3084,7 @@ Class: bim:Zona.de.Térmica
 	Annotations: bim:Espécie "Zonificação"@pt
 	Annotations: bim:Tema "Zona Sistema"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-155"
+	Annotations: bim:Chave "Key-AMB-154"
 	Annotations: bim:CatRevit "[ OST_ZoneEquipment : OST_MEPSystemZone : OST_MEPZone ]"
 	Annotations: bim:ClasseIfc "[ IfcSpatialZoneTHERMAL ]"
 	Annotations: bim:CódigoABNT "[ 4A. ]"
@@ -2789,7 +3100,7 @@ Class: bim:Zona.de.Iluminação
 	Annotations: bim:Espécie "Zonificação"@pt
 	Annotations: bim:Tema "Zona Sistema"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-156"
+	Annotations: bim:Chave "Key-AMB-155"
 	Annotations: bim:CatRevit "[ OST_ZoneEquipment : OST_MEPSystemZone : OST_MEPZone ]"
 	Annotations: bim:ClasseIfc "[ IfcSpatialZoneLIGHTING ]"
 	Annotations: bim:CódigoABNT "[ 4A. ]"
@@ -2805,7 +3116,7 @@ Class: bim:Zona.de.Ventilação
 	Annotations: bim:Espécie "Zonificação"@pt
 	Annotations: bim:Tema "Zona Sistema"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-157"
+	Annotations: bim:Chave "Key-AMB-156"
 	Annotations: bim:CatRevit "[ OST_ZoneEquipment : OST_MEPSystemZone : OST_MEPZone ]"
 	Annotations: bim:ClasseIfc "[ IfcSpatialZoneVENTILATION ]"
 	Annotations: bim:CódigoABNT "[ 4A. ]"
@@ -2826,7 +3137,7 @@ Class: bim:Zona.de.Segurança
 	Annotations: bim:Espécie "Zonificação"@pt
 	Annotations: bim:Tema "Zona Segurança"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-158"
+	Annotations: bim:Chave "Key-AMB-157"
 	Annotations: bim:CatRevit "[ OST_ZoneEquipment : OST_MEPSystemZone : OST_MEPZone ]"
 	Annotations: bim:ClasseIfc "[ IfcSpatialZoneSECURITY ]"
 	Annotations: bim:CódigoABNT "[ 4A. ]"
@@ -2842,7 +3153,7 @@ Class: bim:Zona.de.Segurança.Incêndio
 	Annotations: bim:Espécie "Zonificação"@pt
 	Annotations: bim:Tema "Zona Segurança"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-159"
+	Annotations: bim:Chave "Key-AMB-158"
 	Annotations: bim:CatRevit "[ OST_ZoneEquipment : OST_MEPSystemZone : OST_MEPZone ]"
 	Annotations: bim:ClasseIfc "[ IfcSpatialZoneFIRESAFETY ]"
 	Annotations: bim:CódigoABNT "[ 4A. ]"
@@ -2858,7 +3169,7 @@ Class: bim:Zona.de.Biossegurança
 	Annotations: bim:Espécie "Zonificação"@pt
 	Annotations: bim:Tema "Zona Segurança"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-160"
+	Annotations: bim:Chave "Key-AMB-159"
 	Annotations: bim:CatRevit "[ OST_ZoneEquipment : OST_MEPSystemZone : OST_MEPZone ]"
 	Annotations: bim:ClasseIfc "[ IfcSpatialZoneVENTILATION ]"
 	Annotations: bim:CódigoABNT "[ 4A. ]"
@@ -2885,7 +3196,7 @@ Class: bim:Sol
 	Annotations: bim:Espécie "Analítica Espacial"@pt
 	Annotations: bim:Tema "Analema Solar"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-161"
+	Annotations: bim:Chave "Key-AMB-160"
 	Annotations: bim:CatRevit "[ OST_Sun ]"
 	SubClassOf: bim:Analema.Solar
 
@@ -2899,7 +3210,7 @@ Class: bim:Sol.Percurso.1
 	Annotations: bim:Espécie "Analítica Espacial"@pt
 	Annotations: bim:Tema "Analema Solar"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-162"
+	Annotations: bim:Chave "Key-AMB-161"
 	Annotations: bim:CatRevit "[ OST_SunPath1 ]"
 	SubClassOf: bim:Analema.Solar
 
@@ -2913,7 +3224,7 @@ Class: bim:Sol.Percurso.2
 	Annotations: bim:Espécie "Analítica Espacial"@pt
 	Annotations: bim:Tema "Analema Solar"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-163"
+	Annotations: bim:Chave "Key-AMB-162"
 	Annotations: bim:CatRevit "[ OST_SunPath2 ]"
 	SubClassOf: bim:Analema.Solar
 
@@ -2927,7 +3238,7 @@ Class: bim:Sol.Texto.Amanhecer
 	Annotations: bim:Espécie "Analítica Espacial"@pt
 	Annotations: bim:Tema "Analema Solar"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-164"
+	Annotations: bim:Chave "Key-AMB-163"
 	Annotations: bim:CatRevit "[ OST_SunriseText ]"
 	SubClassOf: bim:Analema.Solar
 
@@ -2941,7 +3252,7 @@ Class: bim:Sol.Texto.Anoitecer
 	Annotations: bim:Espécie "Analítica Espacial"@pt
 	Annotations: bim:Tema "Analema Solar"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-165"
+	Annotations: bim:Chave "Key-AMB-164"
 	Annotations: bim:CatRevit "[ OST_SunsetText ]"
 	SubClassOf: bim:Analema.Solar
 
@@ -2955,7 +3266,7 @@ Class: bim:Sol.Estudo
 	Annotations: bim:Espécie "Analítica Espacial"@pt
 	Annotations: bim:Tema "Analema Solar"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-166"
+	Annotations: bim:Chave "Key-AMB-165"
 	Annotations: bim:CatRevit "[ OST_SunStudy ]"
 	SubClassOf: bim:Analema.Solar
 
@@ -2969,7 +3280,7 @@ Class: bim:Sol.Superfície
 	Annotations: bim:Espécie "Analítica Espacial"@pt
 	Annotations: bim:Tema "Analema Solar"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-167"
+	Annotations: bim:Chave "Key-AMB-166"
 	Annotations: bim:CatRevit "[ OST_SunSurface ]"
 	SubClassOf: bim:Analema.Solar
 
@@ -2988,7 +3299,7 @@ Class: bim:Orientação.Norte
 	Annotations: bim:Espécie "Analítica Espacial"@pt
 	Annotations: bim:Tema "Orientação Solar"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-168"
+	Annotations: bim:Chave "Key-AMB-167"
 	Annotations: bim:CatRevit "[ OST_GenericAnnotation ]"
 	Annotations: bim:ClasseIfc "[ IfcAnnotationSYMBOL ]"
 	SubClassOf: bim:Orientação.Solar
@@ -3003,7 +3314,7 @@ Class: bim:Orientação.Sul
 	Annotations: bim:Espécie "Analítica Espacial"@pt
 	Annotations: bim:Tema "Orientação Solar"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-169"
+	Annotations: bim:Chave "Key-AMB-168"
 	Annotations: bim:CatRevit "[ OST_GenericAnnotation ]"
 	Annotations: bim:ClasseIfc "[ IfcAnnotationSYMBOL ]"
 	SubClassOf: bim:Orientação.Solar
@@ -3018,7 +3329,7 @@ Class: bim:Orientação.Leste
 	Annotations: bim:Espécie "Analítica Espacial"@pt
 	Annotations: bim:Tema "Orientação Solar"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-170"
+	Annotations: bim:Chave "Key-AMB-169"
 	Annotations: bim:CatRevit "[ OST_GenericAnnotation ]"
 	Annotations: bim:ClasseIfc "[ IfcAnnotationSYMBOL ]"
 	SubClassOf: bim:Orientação.Solar
@@ -3033,7 +3344,7 @@ Class: bim:Orientação.Oeste
 	Annotations: bim:Espécie "Analítica Espacial"@pt
 	Annotations: bim:Tema "Orientação Solar"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-171"
+	Annotations: bim:Chave "Key-AMB-170"
 	Annotations: bim:CatRevit "[ OST_GenericAnnotation ]"
 	Annotations: bim:ClasseIfc "[ IfcAnnotationSYMBOL ]"
 	SubClassOf: bim:Orientação.Solar
@@ -3048,7 +3359,7 @@ Class: bim:Símbolo.de.Norte
 	Annotations: bim:Espécie "Analítica Espacial"@pt
 	Annotations: bim:Tema "Orientação Solar"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-172"
+	Annotations: bim:Chave "Key-AMB-171"
 	Annotations: bim:CatRevit "[ OST_GenericAnnotation ]"
 	Annotations: bim:ClasseIfc "[ IfcAnnotationSYMBOL ]"
 	SubClassOf: bim:Orientação.Solar
@@ -3081,7 +3392,7 @@ Class: bim:Campus.Existente
 	Annotations: bim:Espécie "Layout"@pt
 	Annotations: bim:Tema "Espaço Existente"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-173"
+	Annotations: bim:Chave "Key-AMB-172"
 	SubClassOf: bim:Espaço.Existente
 
 
@@ -3094,7 +3405,7 @@ Class: bim:Edifício.Existente
 	Annotations: bim:Espécie "Layout"@pt
 	Annotations: bim:Tema "Espaço Existente"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-174"
+	Annotations: bim:Chave "Key-AMB-173"
 	SubClassOf: bim:Espaço.Existente
 
 
@@ -3107,7 +3418,7 @@ Class: bim:Bloco.Existente
 	Annotations: bim:Espécie "Layout"@pt
 	Annotations: bim:Tema "Espaço Existente"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-175"
+	Annotations: bim:Chave "Key-AMB-174"
 	SubClassOf: bim:Espaço.Existente
 
 
@@ -3120,7 +3431,7 @@ Class: bim:Zona.Existente
 	Annotations: bim:Espécie "Layout"@pt
 	Annotations: bim:Tema "Espaço Existente"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-176"
+	Annotations: bim:Chave "Key-AMB-175"
 	Annotations: bim:CatRevit "[ OST_MEPZone ]"
 	Annotations: bim:ClasseIfc "[ IfcSpace ]"
 	SubClassOf: bim:Espaço.Existente
@@ -3135,7 +3446,7 @@ Class: bim:Andar.Existente
 	Annotations: bim:Espécie "Layout"@pt
 	Annotations: bim:Tema "Espaço Existente"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-177"
+	Annotations: bim:Chave "Key-AMB-176"
 	Annotations: bim:CatRevit "[ OST_Levels : OST_LevelHeads ]"
 	Annotations: bim:ClasseIfc "[ IfcBuildingStorey ]"
 	Annotations: bim:CódigoABNT "[ 4A.07.10.07 ]"
@@ -3151,7 +3462,7 @@ Class: bim:Compartimento.Existente
 	Annotations: bim:Espécie "Layout"@pt
 	Annotations: bim:Tema "Espaço Existente"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-178"
+	Annotations: bim:Chave "Key-AMB-177"
 	Annotations: bim:CatRevit "[ OST_Rooms : OST_MEPSpaces ]"
 	Annotations: bim:ClasseIfc "[ IfcSpace ]"
 	Annotations: bim:CódigoABNT "[ 4A.43.04 ]"
@@ -3172,7 +3483,7 @@ Class: bim:Campus.Novo
 	Annotations: bim:Espécie "Layout"@pt
 	Annotations: bim:Tema "Espaço Novo"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-179"
+	Annotations: bim:Chave "Key-AMB-178"
 	SubClassOf: bim:Espaço.Novo
 
 
@@ -3185,7 +3496,7 @@ Class: bim:Edifício.Novo
 	Annotations: bim:Espécie "Layout"@pt
 	Annotations: bim:Tema "Espaço Novo"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-180"
+	Annotations: bim:Chave "Key-AMB-179"
 	SubClassOf: bim:Espaço.Novo
 
 
@@ -3198,7 +3509,7 @@ Class: bim:Bloco.Novo
 	Annotations: bim:Espécie "Layout"@pt
 	Annotations: bim:Tema "Espaço Novo"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-181"
+	Annotations: bim:Chave "Key-AMB-180"
 	SubClassOf: bim:Espaço.Novo
 
 
@@ -3211,7 +3522,7 @@ Class: bim:Zona.Novo
 	Annotations: bim:Espécie "Layout"@pt
 	Annotations: bim:Tema "Espaço Novo"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-182"
+	Annotations: bim:Chave "Key-AMB-181"
 	Annotations: bim:CatRevit "[ OST_MEPZone ]"
 	Annotations: bim:ClasseIfc "[ IfcSpace ]"
 	SubClassOf: bim:Espaço.Novo
@@ -3226,7 +3537,7 @@ Class: bim:Andar.Novo
 	Annotations: bim:Espécie "Layout"@pt
 	Annotations: bim:Tema "Espaço Novo"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-183"
+	Annotations: bim:Chave "Key-AMB-182"
 	Annotations: bim:CatRevit "[ OST_Levels : OST_LevelHeads ]"
 	Annotations: bim:ClasseIfc "[ IfcBuildingStorey ]"
 	Annotations: bim:CódigoABNT "[ 4A.07.10.07 ]"
@@ -3242,104 +3553,11 @@ Class: bim:Compartimento.Novo
 	Annotations: bim:Espécie "Layout"@pt
 	Annotations: bim:Tema "Espaço Novo"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-184"
+	Annotations: bim:Chave "Key-AMB-183"
 	Annotations: bim:CatRevit "[ OST_Rooms : OST_MEPSpaces ]"
 	Annotations: bim:ClasseIfc "[ IfcSpace ]"
 	Annotations: bim:CódigoABNT "[ 4A.43.04 ]"
 	SubClassOf: bim:Espaço.Novo
-
-Class: bim:API
-	SubClassOf: bim:BIM
-
-
-Class: bim:API.Plataforma
-	Annotations: bim:Info "API.Plataforma"@pt
-	SubClassOf: bim:API
-
-
-Class: bim:API.Macros
-	Annotations: bim:Info "API.Macros"@pt
-	SubClassOf: bim:API.Plataforma
-
-
-Class: bim:API.Método
-	Annotations: bim:Info "API Método"@pt
-	SubClassOf: bim:API.Macros
-
-
-Class: bim:Função.Auxiliar
-	Annotations: bim:Info "Função Auxiliar"@pt
-	Annotations: bim:Definição "Define uma Função Auxiliar (helper) numa aplicação"@pt
-	Annotations: bim:Definición "Defina un rol de ayudante en una aplicación"@es
-	Annotations: bim:Definition "Define a Helper Role in an application"@en
-	Annotations: bim:Natureza "API Plataforma"@pt
-	Annotations: bim:Espécie "API Macros"@pt
-	Annotations: bim:Tema "API Método"@pt
-	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-185"
-	SubClassOf: bim:API.Método
-
-
-Class: bim:Função.Global
-	Annotations: bim:Info "Função Global"@pt
-	Annotations: bim:Definição "Define uma Função Global numa aplicação"@pt
-	Annotations: bim:Definición "Defina un rol global en una aplicación"@es
-	Annotations: bim:Definition "Define a Global Role in an application"@en
-	Annotations: bim:Natureza "API Plataforma"@pt
-	Annotations: bim:Espécie "API Macros"@pt
-	Annotations: bim:Tema "API Método"@pt
-	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-186"
-	SubClassOf: bim:API.Método
-
-
-Class: bim:Função.Local
-	Annotations: bim:Info "Função Local"@pt
-	Annotations: bim:Definição "Define uma Função Local numa aplicação"@pt
-	Annotations: bim:Definición "Defina un rol local en una aplicación"@es
-	Annotations: bim:Definition "Define a Local Role in an application"@en
-	Annotations: bim:Natureza "API Plataforma"@pt
-	Annotations: bim:Espécie "API Macros"@pt
-	Annotations: bim:Tema "API Método"@pt
-	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-187"
-	SubClassOf: bim:API.Método
-
-
-Class: bim:Função.Filtro
-	Annotations: bim:Info "Função Filtro"@pt
-	Annotations: bim:Definição "Define uma Função para filtrar objetos numa aplicação"@pt
-	Annotations: bim:Definición "Defina una función para filtrar objetos en una aplicación"@es
-	Annotations: bim:Definition "Define a Function to filter objects in an application"@en
-	Annotations: bim:Natureza "API Plataforma"@pt
-	Annotations: bim:Espécie "API Macros"@pt
-	Annotations: bim:Tema "API Método"@pt
-	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-188"
-	SubClassOf: bim:API.Método
-
-
-Class: bim:API.Macros.Visuais
-	Annotations: bim:Info "API.Macros.Visuais"@pt
-	SubClassOf: bim:API.Plataforma
-
-
-Class: bim:API.Método.Visual
-	Annotations: bim:Info "API Método Visual"@pt
-	SubClassOf: bim:API.Macros.Visuais
-
-
-Class: bim:Bloco.de.Código
-	Annotations: bim:Info "Bloco de Código"@pt
-	Annotations: bim:Definição "Define um Código escrito em sistemas de programação visual"@pt
-	Annotations: bim:Definición "Define un código escrito en sistemas de programación visual"@es
-	Annotations: bim:Definition "Defines a Code written in visual programming systems"@en
-	Annotations: bim:Natureza "API Plataforma"@pt
-	Annotations: bim:Espécie "API Macros Visuais"@pt
-	Annotations: bim:Tema "API Método Visual"@pt
-	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-AMB-189"
-	SubClassOf: bim:API.Método.Visual
 
 #################################################################
 #     Indivíduos em Sintaxe Manchester                           
@@ -8861,7 +9079,7 @@ ObjectProperty: bim:é.negar
 	SubPropertyOf: bim:p.atuar
 	domain: bim:BIM
 	Annotations: bim:Info "Propriedade destinada a atuar: é.negar"@pt
-	Annotations: bim:Chave "d.atuar.243"
+	Annotations: bim:Chave "d.atuar.244"
 	Annotations: bim:Ação "Ação de atuar"@pt
 	Annotations: bim:Definição "Declara que o grupo contém ações, elementos ou parâmetros destinados a especificar os fluxos de operações de negociação."@pt
 	Annotations: bim:Definición "Declara que el grupo contiene acciones, elementos o parámetros destinados a especificar los flujos de operaciones de negociación."@es
@@ -8877,7 +9095,7 @@ DataProperty: bim:negar
 	SubPropertyOf: bim:d.atuar
 	range: rdfs:Literal or xsd:string
 	Annotations: bim:Info "Dado para atuar: negar -- Formatado como (rdfs:Literal or xsd:string)"@pt
-	Annotations: bim:Chave "d.atuar.243"
+	Annotations: bim:Chave "d.atuar.244"
 	Annotations: bim:Ação "Ação de atuar"@pt
 	Annotations: bim:Definição "Declara que o grupo contém ações, elementos ou parâmetros destinados a especificar os fluxos de operações de negociação."@pt
 	Annotations: bim:Definición "Declara que el grupo contiene acciones, elementos o parámetros destinados a especificar los flujos de operaciones de negociación."@es
@@ -8892,7 +9110,7 @@ ObjectProperty: bim:é.nomear
 	SubPropertyOf: bim:p.atuar
 	domain: bim:BIM
 	Annotations: bim:Info "Propriedade destinada a atuar: é.nomear"@pt
-	Annotations: bim:Chave "d.atuar.245"
+	Annotations: bim:Chave "d.atuar.246"
 	Annotations: bim:Ação "Ação de atuar"@pt
 	Annotations: bim:Definição "Declara que o grupo contém ações, elementos ou parâmetros destinados a dar nome a objetos ou pessoas."@pt
 	Annotations: bim:Definición "Declara que el grupo contiene acciones, elementos o parámetros destinados a nombrar objetos o personas."@es
@@ -8908,7 +9126,7 @@ DataProperty: bim:nomear
 	SubPropertyOf: bim:d.atuar
 	range: rdfs:Literal or xsd:string
 	Annotations: bim:Info "Dado para atuar: nomear -- Formatado como (rdfs:Literal or xsd:string)"@pt
-	Annotations: bim:Chave "d.atuar.245"
+	Annotations: bim:Chave "d.atuar.246"
 	Annotations: bim:Ação "Ação de atuar"@pt
 	Annotations: bim:Definição "Declara que o grupo contém ações, elementos ou parâmetros destinados a dar nome a objetos ou pessoas."@pt
 	Annotations: bim:Definición "Declara que el grupo contiene acciones, elementos o parámetros destinados a nombrar objetos o personas."@es
@@ -8923,7 +9141,7 @@ ObjectProperty: bim:é.pagar
 	SubPropertyOf: bim:p.atuar
 	domain: bim:BIM
 	Annotations: bim:Info "Propriedade destinada a atuar: é.pagar"@pt
-	Annotations: bim:Chave "d.atuar.251"
+	Annotations: bim:Chave "d.atuar.252"
 	Annotations: bim:Ação "Ação de atuar"@pt
 	Annotations: bim:Definição "Declara que o grupo contém ações, elementos ou parâmetros destinados a especificar os fluxos de pagamentos."@pt
 	Annotations: bim:Definición "Declara que el grupo contiene acciones, elementos o parámetros destinados a especificar flujos de pago."@es
@@ -8939,7 +9157,7 @@ DataProperty: bim:pagar
 	SubPropertyOf: bim:d.atuar
 	range: rdfs:Literal or xsd:string
 	Annotations: bim:Info "Dado para atuar: pagar -- Formatado como (rdfs:Literal or xsd:string)"@pt
-	Annotations: bim:Chave "d.atuar.251"
+	Annotations: bim:Chave "d.atuar.252"
 	Annotations: bim:Ação "Ação de atuar"@pt
 	Annotations: bim:Definição "Declara que o grupo contém ações, elementos ou parâmetros destinados a especificar os fluxos de pagamentos."@pt
 	Annotations: bim:Definición "Declara que el grupo contiene acciones, elementos o parámetros destinados a especificar flujos de pago."@es
@@ -8954,7 +9172,7 @@ ObjectProperty: bim:é.pedir
 	SubPropertyOf: bim:p.atuar
 	domain: bim:BIM
 	Annotations: bim:Info "Propriedade destinada a atuar: é.pedir"@pt
-	Annotations: bim:Chave "d.atuar.254"
+	Annotations: bim:Chave "d.atuar.255"
 	Annotations: bim:Ação "Ação de atuar"@pt
 	Annotations: bim:Definição "Declara que o grupo contém ações, elementos ou parâmetros destinados a efetuar pedidos."@pt
 	Annotations: bim:Definición "Declara que el grupo contiene acciones, elementos o parámetros destinados a efectuar pedidos."@es
@@ -8970,7 +9188,7 @@ DataProperty: bim:pedir
 	SubPropertyOf: bim:d.atuar
 	range: rdfs:Literal or xsd:string
 	Annotations: bim:Info "Dado para atuar: pedir -- Formatado como (rdfs:Literal or xsd:string)"@pt
-	Annotations: bim:Chave "d.atuar.254"
+	Annotations: bim:Chave "d.atuar.255"
 	Annotations: bim:Ação "Ação de atuar"@pt
 	Annotations: bim:Definição "Declara que o grupo contém ações, elementos ou parâmetros destinados a efetuar pedidos."@pt
 	Annotations: bim:Definición "Declara que el grupo contiene acciones, elementos o parámetros destinados a efectuar pedidos."@es
@@ -8985,7 +9203,7 @@ ObjectProperty: bim:é.permitir
 	SubPropertyOf: bim:p.atuar
 	domain: bim:BIM
 	Annotations: bim:Info "Propriedade destinada a atuar: é.permitir"@pt
-	Annotations: bim:Chave "d.atuar.257"
+	Annotations: bim:Chave "d.atuar.258"
 	Annotations: bim:Ação "Ação de atuar"@pt
 	Annotations: bim:Definição "Declara que o grupo contém ações, elementos ou parâmetros destinados a especificar permissões necessárias outorgadas por autorizades."@pt
 	Annotations: bim:Definición "Declara que el grupo contiene acciones, elementos o parámetros destinados a especificar permisos necesarios concedidos por los autores."@es
@@ -9001,7 +9219,7 @@ DataProperty: bim:permitir
 	SubPropertyOf: bim:d.atuar
 	range: rdfs:Literal or xsd:string
 	Annotations: bim:Info "Dado para atuar: permitir -- Formatado como (rdfs:Literal or xsd:string)"@pt
-	Annotations: bim:Chave "d.atuar.257"
+	Annotations: bim:Chave "d.atuar.258"
 	Annotations: bim:Ação "Ação de atuar"@pt
 	Annotations: bim:Definição "Declara que o grupo contém ações, elementos ou parâmetros destinados a especificar permissões necessárias outorgadas por autorizades."@pt
 	Annotations: bim:Definición "Declara que el grupo contiene acciones, elementos o parámetros destinados a especificar permisos necesarios concedidos por los autores."@es
@@ -9016,7 +9234,7 @@ ObjectProperty: bim:é.planejar
 	SubPropertyOf: bim:p.atuar
 	domain: bim:BIM
 	Annotations: bim:Info "Propriedade destinada a atuar: é.planejar"@pt
-	Annotations: bim:Chave "d.atuar.260"
+	Annotations: bim:Chave "d.atuar.261"
 	Annotations: bim:Ação "Ação de atuar"@pt
 	Annotations: bim:Definição "Declara que o grupo contém ações, elementos ou parâmetros destinados a especificar os fluxos de planejamento de eventos."@pt
 	Annotations: bim:Definición "Declara que el grupo contiene acciones, elementos o parámetros destinados a especificar flujos de planificación de eventos."@es
@@ -9032,7 +9250,7 @@ DataProperty: bim:planejar
 	SubPropertyOf: bim:d.atuar
 	range: rdfs:Literal or xsd:string
 	Annotations: bim:Info "Dado para atuar: planejar -- Formatado como (rdfs:Literal or xsd:string)"@pt
-	Annotations: bim:Chave "d.atuar.260"
+	Annotations: bim:Chave "d.atuar.261"
 	Annotations: bim:Ação "Ação de atuar"@pt
 	Annotations: bim:Definição "Declara que o grupo contém ações, elementos ou parâmetros destinados a especificar os fluxos de planejamento de eventos."@pt
 	Annotations: bim:Definición "Declara que el grupo contiene acciones, elementos o parámetros destinados a especificar flujos de planificación de eventos."@es
@@ -9047,7 +9265,7 @@ ObjectProperty: bim:é.plantar
 	SubPropertyOf: bim:p.atuar
 	domain: bim:BIM
 	Annotations: bim:Info "Propriedade destinada a atuar: é.plantar"@pt
-	Annotations: bim:Chave "d.atuar.261"
+	Annotations: bim:Chave "d.atuar.262"
 	Annotations: bim:Ação "Ação de atuar"@pt
 	Annotations: bim:Definição "Declara que o grupo contém ações, elementos ou parâmetros destinados a especificar operações de plantios em projetos paisagísticos."@pt
 	Annotations: bim:Definición "Declara que el grupo contiene acciones, elementos o parámetros destinados a especificar operaciones de plantación en proyectos paisajísticos."@es
@@ -9063,7 +9281,7 @@ DataProperty: bim:plantar
 	SubPropertyOf: bim:d.atuar
 	range: rdfs:Literal or xsd:string
 	Annotations: bim:Info "Dado para atuar: plantar -- Formatado como (rdfs:Literal or xsd:string)"@pt
-	Annotations: bim:Chave "d.atuar.261"
+	Annotations: bim:Chave "d.atuar.262"
 	Annotations: bim:Ação "Ação de atuar"@pt
 	Annotations: bim:Definição "Declara que o grupo contém ações, elementos ou parâmetros destinados a especificar operações de plantios em projetos paisagísticos."@pt
 	Annotations: bim:Definición "Declara que el grupo contiene acciones, elementos o parámetros destinados a especificar operaciones de plantación en proyectos paisajísticos."@es
@@ -9078,7 +9296,7 @@ ObjectProperty: bim:é.posicionar
 	SubPropertyOf: bim:p.atuar
 	domain: bim:BIM
 	Annotations: bim:Info "Propriedade destinada a atuar: é.posicionar"@pt
-	Annotations: bim:Chave "d.atuar.262"
+	Annotations: bim:Chave "d.atuar.263"
 	Annotations: bim:Ação "Ação de atuar"@pt
 	Annotations: bim:Definição "Declara que o grupo contém ações, elementos ou parâmetros destinados a especificar o posicionamento relativo dos elementos."@pt
 	Annotations: bim:Definición "Declara que el grupo contiene acciones, elementos o parámetros destinados a especificar la colocación relativa de los elementos."@es
@@ -9094,7 +9312,7 @@ DataProperty: bim:posicionar
 	SubPropertyOf: bim:d.atuar
 	range: rdfs:Literal or xsd:string
 	Annotations: bim:Info "Dado para atuar: posicionar -- Formatado como (rdfs:Literal or xsd:string)"@pt
-	Annotations: bim:Chave "d.atuar.262"
+	Annotations: bim:Chave "d.atuar.263"
 	Annotations: bim:Ação "Ação de atuar"@pt
 	Annotations: bim:Definição "Declara que o grupo contém ações, elementos ou parâmetros destinados a especificar o posicionamento relativo dos elementos."@pt
 	Annotations: bim:Definición "Declara que el grupo contiene acciones, elementos o parámetros destinados a especificar la colocación relativa de los elementos."@es
@@ -9109,7 +9327,7 @@ ObjectProperty: bim:é.predimensionar
 	SubPropertyOf: bim:p.atuar
 	domain: bim:BIM
 	Annotations: bim:Info "Propriedade destinada a atuar: é.predimensionar"@pt
-	Annotations: bim:Chave "d.atuar.263"
+	Annotations: bim:Chave "d.atuar.264"
 	Annotations: bim:Ação "Ação de atuar"@pt
 	Annotations: bim:Definição "Declara que o grupo contém ações, elementos ou parâmetros destinados a realizar o predimensionamento de elementos."@pt
 	Annotations: bim:Definición "Declara que el grupo contiene acciones, elementos o parámetros destinados a realizar el predimensionamiento de elementos."@es
@@ -9125,7 +9343,7 @@ DataProperty: bim:predimensionar
 	SubPropertyOf: bim:d.atuar
 	range: rdfs:Literal or xsd:string
 	Annotations: bim:Info "Dado para atuar: predimensionar -- Formatado como (rdfs:Literal or xsd:string)"@pt
-	Annotations: bim:Chave "d.atuar.263"
+	Annotations: bim:Chave "d.atuar.264"
 	Annotations: bim:Ação "Ação de atuar"@pt
 	Annotations: bim:Definição "Declara que o grupo contém ações, elementos ou parâmetros destinados a realizar o predimensionamento de elementos."@pt
 	Annotations: bim:Definición "Declara que el grupo contiene acciones, elementos o parámetros destinados a realizar el predimensionamiento de elementos."@es
@@ -9140,7 +9358,7 @@ ObjectProperty: bim:é.projetar
 	SubPropertyOf: bim:p.atuar
 	domain: bim:BIM
 	Annotations: bim:Info "Propriedade destinada a atuar: é.projetar"@pt
-	Annotations: bim:Chave "d.atuar.269"
+	Annotations: bim:Chave "d.atuar.270"
 	Annotations: bim:Ação "Ação de atuar"@pt
 	Annotations: bim:Definição "Declara que o grupo contém ações, elementos ou parâmetros destinados a especificar os fluxos projetuais."@pt
 	Annotations: bim:Definición "Declara que el grupo contiene acciones, elementos o parámetros destinados a especificar los flujos de diseño."@es
@@ -9156,7 +9374,7 @@ DataProperty: bim:projetar
 	SubPropertyOf: bim:d.atuar
 	range: rdfs:Literal or xsd:string
 	Annotations: bim:Info "Dado para atuar: projetar -- Formatado como (rdfs:Literal or xsd:string)"@pt
-	Annotations: bim:Chave "d.atuar.269"
+	Annotations: bim:Chave "d.atuar.270"
 	Annotations: bim:Ação "Ação de atuar"@pt
 	Annotations: bim:Definição "Declara que o grupo contém ações, elementos ou parâmetros destinados a especificar os fluxos projetuais."@pt
 	Annotations: bim:Definición "Declara que el grupo contiene acciones, elementos o parámetros destinados a especificar los flujos de diseño."@es
@@ -9171,7 +9389,7 @@ ObjectProperty: bim:é.resistir
 	SubPropertyOf: bim:p.atuar
 	domain: bim:BIM
 	Annotations: bim:Info "Propriedade destinada a atuar: é.resistir"@pt
-	Annotations: bim:Chave "d.atuar.282"
+	Annotations: bim:Chave "d.atuar.283"
 	Annotations: bim:Ação "Ação de atuar"@pt
 	Annotations: bim:Definição "Declara que o grupo contém ações, elementos ou parâmetros destinados a especificar a resistência de elementos estruturais."@pt
 	Annotations: bim:Definición "Declara que el grupo contiene acciones, elementos o parámetros destinados a especificar la resistencia de los elementos estructurales."@es
@@ -9187,7 +9405,7 @@ DataProperty: bim:resistir
 	SubPropertyOf: bim:d.atuar
 	range: rdfs:Literal or xsd:string
 	Annotations: bim:Info "Dado para atuar: resistir -- Formatado como (rdfs:Literal or xsd:string)"@pt
-	Annotations: bim:Chave "d.atuar.282"
+	Annotations: bim:Chave "d.atuar.283"
 	Annotations: bim:Ação "Ação de atuar"@pt
 	Annotations: bim:Definição "Declara que o grupo contém ações, elementos ou parâmetros destinados a especificar a resistência de elementos estruturais."@pt
 	Annotations: bim:Definición "Declara que el grupo contiene acciones, elementos o parámetros destinados a especificar la resistencia de los elementos estructurales."@es
@@ -9202,7 +9420,7 @@ ObjectProperty: bim:é.solicitar
 	SubPropertyOf: bim:p.atuar
 	domain: bim:BIM
 	Annotations: bim:Info "Propriedade destinada a atuar: é.solicitar"@pt
-	Annotations: bim:Chave "d.atuar.293"
+	Annotations: bim:Chave "d.atuar.294"
 	Annotations: bim:Ação "Ação de atuar"@pt
 	Annotations: bim:Definição "Declara que o grupo contém ações, elementos ou parâmetros destinados a especificar ações de solicitação."@pt
 	Annotations: bim:Definición "Declara que el grupo contiene acciones, elementos o parámetros destinados a especificar acciones de solicitación."@es
@@ -9218,7 +9436,7 @@ DataProperty: bim:solicitar
 	SubPropertyOf: bim:d.atuar
 	range: rdfs:Literal or xsd:string
 	Annotations: bim:Info "Dado para atuar: solicitar -- Formatado como (rdfs:Literal or xsd:string)"@pt
-	Annotations: bim:Chave "d.atuar.293"
+	Annotations: bim:Chave "d.atuar.294"
 	Annotations: bim:Ação "Ação de atuar"@pt
 	Annotations: bim:Definição "Declara que o grupo contém ações, elementos ou parâmetros destinados a especificar ações de solicitação."@pt
 	Annotations: bim:Definición "Declara que el grupo contiene acciones, elementos o parámetros destinados a especificar acciones de solicitación."@es
@@ -9233,7 +9451,7 @@ ObjectProperty: bim:é.suportar
 	SubPropertyOf: bim:p.atuar
 	domain: bim:BIM
 	Annotations: bim:Info "Propriedade destinada a atuar: é.suportar"@pt
-	Annotations: bim:Chave "d.atuar.297"
+	Annotations: bim:Chave "d.atuar.298"
 	Annotations: bim:Ação "Ação de atuar"@pt
 	Annotations: bim:Definição "Declara que o grupo contém ações, elementos ou parâmetros destinados a especificar elementos de suporte estrutural e não estrutural."@pt
 	Annotations: bim:Definición "Declara que el grupo contiene acciones, elementos o parámetros destinados a especificar elementos de soporte estructurales y no estructurales."@es
@@ -9249,7 +9467,7 @@ DataProperty: bim:suportar
 	SubPropertyOf: bim:d.atuar
 	range: rdfs:Literal or xsd:string
 	Annotations: bim:Info "Dado para atuar: suportar -- Formatado como (rdfs:Literal or xsd:string)"@pt
-	Annotations: bim:Chave "d.atuar.297"
+	Annotations: bim:Chave "d.atuar.298"
 	Annotations: bim:Ação "Ação de atuar"@pt
 	Annotations: bim:Definição "Declara que o grupo contém ações, elementos ou parâmetros destinados a especificar elementos de suporte estrutural e não estrutural."@pt
 	Annotations: bim:Definición "Declara que el grupo contiene acciones, elementos o parámetros destinados a especificar elementos de soporte estructurales y no estructurales."@es
@@ -9264,7 +9482,7 @@ ObjectProperty: bim:é.testar
 	SubPropertyOf: bim:p.atuar
 	domain: bim:BIM
 	Annotations: bim:Info "Propriedade destinada a atuar: é.testar"@pt
-	Annotations: bim:Chave "d.atuar.303"
+	Annotations: bim:Chave "d.atuar.304"
 	Annotations: bim:Ação "Ação de atuar"@pt
 	Annotations: bim:Definição "Declara que o grupo contém ações, elementos ou parâmetros destinados a especificar aspectos de diversos tipos de testes necessários à atividade projetual."@pt
 	Annotations: bim:Definición "Declara que el grupo contiene acciones, elementos o parámetros destinados a especificar aspectos de varios tipos de pruebas necesarias para la actividad de diseño."@es
@@ -9280,7 +9498,7 @@ DataProperty: bim:testar
 	SubPropertyOf: bim:d.atuar
 	range: rdfs:Literal or xsd:string
 	Annotations: bim:Info "Dado para atuar: testar -- Formatado como (rdfs:Literal or xsd:string)"@pt
-	Annotations: bim:Chave "d.atuar.303"
+	Annotations: bim:Chave "d.atuar.304"
 	Annotations: bim:Ação "Ação de atuar"@pt
 	Annotations: bim:Definição "Declara que o grupo contém ações, elementos ou parâmetros destinados a especificar aspectos de diversos tipos de testes necessários à atividade projetual."@pt
 	Annotations: bim:Definición "Declara que el grupo contiene acciones, elementos o parámetros destinados a especificar aspectos de varios tipos de pruebas necesarias para la actividad de diseño."@es
@@ -9295,7 +9513,7 @@ ObjectProperty: bim:é.verificar
 	SubPropertyOf: bim:p.atuar
 	domain: bim:BIM
 	Annotations: bim:Info "Propriedade destinada a atuar: é.verificar"@pt
-	Annotations: bim:Chave "d.atuar.313"
+	Annotations: bim:Chave "d.atuar.314"
 	Annotations: bim:Ação "Ação de atuar"@pt
 	Annotations: bim:Definição "Declara que o grupo contém ações, elementos ou parâmetros destinados a especificar os fluxos de verificação de projetos."@pt
 	Annotations: bim:Definición "Declara que el grupo contiene acciones, elementos o parámetros destinados a especificar flujos de verificación del proyecto."@es
@@ -9311,7 +9529,7 @@ DataProperty: bim:verificar
 	SubPropertyOf: bim:d.atuar
 	range: rdfs:Literal or xsd:string
 	Annotations: bim:Info "Dado para atuar: verificar -- Formatado como (rdfs:Literal or xsd:string)"@pt
-	Annotations: bim:Chave "d.atuar.313"
+	Annotations: bim:Chave "d.atuar.314"
 	Annotations: bim:Ação "Ação de atuar"@pt
 	Annotations: bim:Definição "Declara que o grupo contém ações, elementos ou parâmetros destinados a especificar os fluxos de verificação de projetos."@pt
 	Annotations: bim:Definición "Declara que el grupo contiene acciones, elementos o parámetros destinados a especificar flujos de verificación del proyecto."@es
@@ -29334,6 +29552,68 @@ DataProperty: bim:está.em
 	Annotations: bim:Definição "Declara a posição ou o paradeiro de algo ou alguém."@pt
 	Annotations: bim:Definición "Declara la posición o el paradero de algo o alguien."@es
 	Annotations: bim:Definition "Declare the position or whereabouts of something or someone."@en
+
+ObjectProperty: bim:p.manter
+	SubPropertyOf: bim:BIMProp
+
+
+
+ObjectProperty: bim:é.plano.de.manutenção
+	SubPropertyOf: bim:p.manter
+	domain: bim:BIM
+	Annotations: bim:Info "Propriedade destinada a manter: é.plano.de.manutenção"@pt
+	Annotations: bim:Chave "d.manter.100"
+	Annotations: bim:Ação "Ação de manter"@pt
+	Annotations: bim:Definição "Declara que se trata de um plano de manutenção."@pt
+	Annotations: bim:Definición "Declara que es un plan de mantenimiento."@es
+	Annotations: bim:Definition "Declare that it is a maintenance plan."@en
+	EquivalentTo: bim:é.plano.pmoc
+
+DataProperty: bim:d.manter
+	SubPropertyOf: bim:BIMData
+
+
+
+DataProperty: bim:plano.de.manutenção
+	SubPropertyOf: bim:d.manter
+	range: rdfs:Literal or xsd:string
+	Annotations: bim:Info "Dado para manter: plano.de.manutenção -- Formatado como (rdfs:Literal or xsd:string)"@pt
+	Annotations: bim:Chave "d.manter.100"
+	Annotations: bim:Ação "Ação de manter"@pt
+	Annotations: bim:Definição "Declara que se trata de um plano de manutenção."@pt
+	Annotations: bim:Definición "Declara que es un plan de mantenimiento."@es
+	Annotations: bim:Definition "Declare that it is a maintenance plan."@en
+
+ObjectProperty: bim:p.manter
+	SubPropertyOf: bim:BIMProp
+
+
+
+ObjectProperty: bim:é.plano.pmoc
+	SubPropertyOf: bim:p.manter
+	domain: bim:BIM
+	Annotations: bim:Info "Propriedade destinada a manter: é.plano.pmoc"@pt
+	Annotations: bim:Chave "d.manter.101"
+	Annotations: bim:Ação "Ação de manter"@pt
+	Annotations: bim:Definição "Declara que se trata de um plano de manutenção, operação e controle para sistemas de climatização (Lei 13.589 de 2018). Deve cumprir os padrões de qualidade do ar (controle de poluentes físicos, químicos e biológicos) e as normas do projeto de instalação."@pt
+	Annotations: bim:Definición "Declara que es un plan de mantenimiento, operación y control para sistemas de control climático (Ley 13.589 de 2018). Debe cumplir con las normas de calidad del aire (control de contaminantes físicos, químicos y biológicos) y con la normativa del proyecto de instalación."@es
+	Annotations: bim:Definition "Declare that it is a maintenance, operation, and control plan for climate control systems (Law 13,589 of 2018). It must comply with air quality standards (control of physical, chemical, and biological pollutants) and the installation project regulations."@en
+	EquivalentTo: bim:é.plano.de.manutenção
+
+DataProperty: bim:d.manter
+	SubPropertyOf: bim:BIMData
+
+
+
+DataProperty: bim:plano.pmoc
+	SubPropertyOf: bim:d.manter
+	range: rdfs:Literal or xsd:string
+	Annotations: bim:Info "Dado para manter: plano.pmoc -- Formatado como (rdfs:Literal or xsd:string)"@pt
+	Annotations: bim:Chave "d.manter.101"
+	Annotations: bim:Ação "Ação de manter"@pt
+	Annotations: bim:Definição "Declara que se trata de um plano de manutenção, operação e controle para sistemas de climatização (Lei 13.589 de 2018). Deve cumprir os padrões de qualidade do ar (controle de poluentes físicos, químicos e biológicos) e as normas do projeto de instalação."@pt
+	Annotations: bim:Definición "Declara que es un plan de mantenimiento, operación y control para sistemas de control climático (Ley 13.589 de 2018). Debe cumplir con las normas de calidad del aire (control de contaminantes físicos, químicos y biológicos) y con la normativa del proyecto de instalación."@es
+	Annotations: bim:Definition "Declare that it is a maintenance, operation, and control plan for climate control systems (Law 13,589 of 2018). It must comply with air quality standards (control of physical, chemical, and biological pollutants) and the installation project regulations."@en
 
 ObjectProperty: bim:p.mapear
 	SubPropertyOf: bim:BIMProp
@@ -50500,11 +50780,259 @@ ObjectProperty: bim:p.temporalizar
 
 
 
+ObjectProperty: bim:é.evolução
+	SubPropertyOf: bim:p.temporalizar
+	domain: bim:BIM
+	Annotations: bim:Info "Propriedade destinada a temporalizar: é.evolução"@pt
+	Annotations: bim:Chave "d.temporalizar.105"
+	Annotations: bim:Ação "Ação de temporalizar"@pt
+	Annotations: bim:Definição "Declara que se trata de um documento ou elemento que descreve a evolução temporal de uma situação."@pt
+	Annotations: bim:Definición "Declara que es un documento o elemento que describe la evolución temporal de una situación."@es
+	Annotations: bim:Definition "Declare that it is a document or element that describes the temporal evolution of a situation."@en
+	EquivalentTo: bim:é.evolução.temporal
+
+DataProperty: bim:d.temporalizar
+	SubPropertyOf: bim:BIMData
+
+
+
+DataProperty: bim:evolução
+	SubPropertyOf: bim:d.temporalizar
+	range: xsd:duration
+	Annotations: bim:Info "Dado para temporalizar: evolução -- Formatado como (xsd:duration)"@pt
+	Annotations: bim:Chave "d.temporalizar.105"
+	Annotations: bim:Ação "Ação de temporalizar"@pt
+	Annotations: bim:Definição "Declara que se trata de um documento ou elemento que descreve a evolução temporal de uma situação."@pt
+	Annotations: bim:Definición "Declara que es un documento o elemento que describe la evolución temporal de una situación."@es
+	Annotations: bim:Definition "Declare that it is a document or element that describes the temporal evolution of a situation."@en
+
+ObjectProperty: bim:p.temporalizar
+	SubPropertyOf: bim:BIMProp
+
+
+
+ObjectProperty: bim:é.evolução.anual
+	SubPropertyOf: bim:p.temporalizar
+	domain: bim:BIM
+	Annotations: bim:Info "Propriedade destinada a temporalizar: é.evolução.anual"@pt
+	Annotations: bim:Chave "d.temporalizar.106"
+	Annotations: bim:Ação "Ação de temporalizar"@pt
+	Annotations: bim:Definição "Declara que se trata de um documento ou elemento que descreve a evolução temporal anual de uma situação."@pt
+	Annotations: bim:Definición "Declara que es un documento o elemento que describe la evolución temporal anual de una situación."@es
+	Annotations: bim:Definition "Declare that it is a document or element that describes the annual temporal evolution of a situation."@en
+	EquivalentTo: bim:é.evolução
+
+DataProperty: bim:d.temporalizar
+	SubPropertyOf: bim:BIMData
+
+
+
+DataProperty: bim:evolução.anual
+	SubPropertyOf: bim:d.temporalizar
+	range: xsd:duration
+	Annotations: bim:Info "Dado para temporalizar: evolução.anual -- Formatado como (xsd:duration)"@pt
+	Annotations: bim:Chave "d.temporalizar.106"
+	Annotations: bim:Ação "Ação de temporalizar"@pt
+	Annotations: bim:Definição "Declara que se trata de um documento ou elemento que descreve a evolução temporal anual de uma situação."@pt
+	Annotations: bim:Definición "Declara que es un documento o elemento que describe la evolución temporal anual de una situación."@es
+	Annotations: bim:Definition "Declare that it is a document or element that describes the annual temporal evolution of a situation."@en
+
+ObjectProperty: bim:p.temporalizar
+	SubPropertyOf: bim:BIMProp
+
+
+
+ObjectProperty: bim:é.evolução.mensal
+	SubPropertyOf: bim:p.temporalizar
+	domain: bim:BIM
+	Annotations: bim:Info "Propriedade destinada a temporalizar: é.evolução.mensal"@pt
+	Annotations: bim:Chave "d.temporalizar.107"
+	Annotations: bim:Ação "Ação de temporalizar"@pt
+	Annotations: bim:Definição "Declara que se trata de um documento ou elemento que descreve a evolução temporal mensal de uma situação."@pt
+	Annotations: bim:Definición "Declara que es un documento o elemento que describe la evolución temporal mensual de una situación."@es
+	Annotations: bim:Definition "Declare that it is a document or element that describes the monthly temporal evolution of a situation."@en
+	EquivalentTo: bim:é.evolução
+
+DataProperty: bim:d.temporalizar
+	SubPropertyOf: bim:BIMData
+
+
+
+DataProperty: bim:evolução.mensal
+	SubPropertyOf: bim:d.temporalizar
+	range: xsd:duration
+	Annotations: bim:Info "Dado para temporalizar: evolução.mensal -- Formatado como (xsd:duration)"@pt
+	Annotations: bim:Chave "d.temporalizar.107"
+	Annotations: bim:Ação "Ação de temporalizar"@pt
+	Annotations: bim:Definição "Declara que se trata de um documento ou elemento que descreve a evolução temporal mensal de uma situação."@pt
+	Annotations: bim:Definición "Declara que es un documento o elemento que describe la evolución temporal mensual de una situación."@es
+	Annotations: bim:Definition "Declare that it is a document or element that describes the monthly temporal evolution of a situation."@en
+
+ObjectProperty: bim:p.temporalizar
+	SubPropertyOf: bim:BIMProp
+
+
+
+ObjectProperty: bim:é.evolução.quatrimestral
+	SubPropertyOf: bim:p.temporalizar
+	domain: bim:BIM
+	Annotations: bim:Info "Propriedade destinada a temporalizar: é.evolução.quatrimestral"@pt
+	Annotations: bim:Chave "d.temporalizar.108"
+	Annotations: bim:Ação "Ação de temporalizar"@pt
+	Annotations: bim:Definição "Declara que se trata de um documento ou elemento que descreve a evolução temporal quatrimestral de uma situação."@pt
+	Annotations: bim:Definición "Declara que es un documento o elemento que describe la evolución temporal trimestral de una situación."@es
+	Annotations: bim:Definition "Declare that it is a document or element that describes the quarterly temporal evolution of a situation."@en
+	EquivalentTo: bim:é.evolução
+
+DataProperty: bim:d.temporalizar
+	SubPropertyOf: bim:BIMData
+
+
+
+DataProperty: bim:evolução.quatrimestral
+	SubPropertyOf: bim:d.temporalizar
+	range: xsd:duration
+	Annotations: bim:Info "Dado para temporalizar: evolução.quatrimestral -- Formatado como (xsd:duration)"@pt
+	Annotations: bim:Chave "d.temporalizar.108"
+	Annotations: bim:Ação "Ação de temporalizar"@pt
+	Annotations: bim:Definição "Declara que se trata de um documento ou elemento que descreve a evolução temporal quatrimestral de uma situação."@pt
+	Annotations: bim:Definición "Declara que es un documento o elemento que describe la evolución temporal trimestral de una situación."@es
+	Annotations: bim:Definition "Declare that it is a document or element that describes the quarterly temporal evolution of a situation."@en
+
+ObjectProperty: bim:p.temporalizar
+	SubPropertyOf: bim:BIMProp
+
+
+
+ObjectProperty: bim:é.evolução.quinquenal
+	SubPropertyOf: bim:p.temporalizar
+	domain: bim:BIM
+	Annotations: bim:Info "Propriedade destinada a temporalizar: é.evolução.quinquenal"@pt
+	Annotations: bim:Chave "d.temporalizar.109"
+	Annotations: bim:Ação "Ação de temporalizar"@pt
+	Annotations: bim:Definição "Declara que se trata de um documento ou elemento que descreve a evolução temporal quinquenal de uma situação."@pt
+	Annotations: bim:Definición "Declara que es un documento o elemento que describe la evolución temporal de cinco años de una situación."@es
+	Annotations: bim:Definition "Declare that it is a document or element that describes the five-year temporal evolution of a situation."@en
+	EquivalentTo: bim:é.evolução
+
+DataProperty: bim:d.temporalizar
+	SubPropertyOf: bim:BIMData
+
+
+
+DataProperty: bim:evolução.quinquenal
+	SubPropertyOf: bim:d.temporalizar
+	range: xsd:duration
+	Annotations: bim:Info "Dado para temporalizar: evolução.quinquenal -- Formatado como (xsd:duration)"@pt
+	Annotations: bim:Chave "d.temporalizar.109"
+	Annotations: bim:Ação "Ação de temporalizar"@pt
+	Annotations: bim:Definição "Declara que se trata de um documento ou elemento que descreve a evolução temporal quinquenal de uma situação."@pt
+	Annotations: bim:Definición "Declara que es un documento o elemento que describe la evolución temporal de cinco años de una situación."@es
+	Annotations: bim:Definition "Declare that it is a document or element that describes the five-year temporal evolution of a situation."@en
+
+ObjectProperty: bim:p.temporalizar
+	SubPropertyOf: bim:BIMProp
+
+
+
+ObjectProperty: bim:é.evolução.semestral
+	SubPropertyOf: bim:p.temporalizar
+	domain: bim:BIM
+	Annotations: bim:Info "Propriedade destinada a temporalizar: é.evolução.semestral"@pt
+	Annotations: bim:Chave "d.temporalizar.110"
+	Annotations: bim:Ação "Ação de temporalizar"@pt
+	Annotations: bim:Definição "Declara que se trata de um documento ou elemento que descreve a evolução temporal semestral de uma situação."@pt
+	Annotations: bim:Definición "Declara que es un documento o elemento que describe la evolución temporal semestral de una situación."@es
+	Annotations: bim:Definition "Declare that it is a document or element that describes the semiannual temporal evolution of a situation."@en
+	EquivalentTo: bim:é.evolução
+
+DataProperty: bim:d.temporalizar
+	SubPropertyOf: bim:BIMData
+
+
+
+DataProperty: bim:evolução.semestral
+	SubPropertyOf: bim:d.temporalizar
+	range: xsd:duration
+	Annotations: bim:Info "Dado para temporalizar: evolução.semestral -- Formatado como (xsd:duration)"@pt
+	Annotations: bim:Chave "d.temporalizar.110"
+	Annotations: bim:Ação "Ação de temporalizar"@pt
+	Annotations: bim:Definição "Declara que se trata de um documento ou elemento que descreve a evolução temporal semestral de uma situação."@pt
+	Annotations: bim:Definición "Declara que es un documento o elemento que describe la evolución temporal semestral de una situación."@es
+	Annotations: bim:Definition "Declare that it is a document or element that describes the semiannual temporal evolution of a situation."@en
+
+ObjectProperty: bim:p.temporalizar
+	SubPropertyOf: bim:BIMProp
+
+
+
+ObjectProperty: bim:é.evolução.temporal
+	SubPropertyOf: bim:p.temporalizar
+	domain: bim:BIM
+	Annotations: bim:Info "Propriedade destinada a temporalizar: é.evolução.temporal"@pt
+	Annotations: bim:Chave "d.temporalizar.111"
+	Annotations: bim:Ação "Ação de temporalizar"@pt
+	Annotations: bim:Definição "Declara que se trata de um documento ou elemento que descreve a evolução temporal de uma situação."@pt
+	Annotations: bim:Definición "Declara que es un documento o elemento que describe la evolución temporal de una situación."@es
+	Annotations: bim:Definition "Declare that it is a document or element that describes the temporal evolution of a situation."@en
+	EquivalentTo: bim:é.evolução
+
+DataProperty: bim:d.temporalizar
+	SubPropertyOf: bim:BIMData
+
+
+
+DataProperty: bim:evolução.temporal
+	SubPropertyOf: bim:d.temporalizar
+	range: xsd:duration
+	Annotations: bim:Info "Dado para temporalizar: evolução.temporal -- Formatado como (xsd:duration)"@pt
+	Annotations: bim:Chave "d.temporalizar.111"
+	Annotations: bim:Ação "Ação de temporalizar"@pt
+	Annotations: bim:Definição "Declara que se trata de um documento ou elemento que descreve a evolução temporal de uma situação."@pt
+	Annotations: bim:Definición "Declara que es un documento o elemento que describe la evolución temporal de una situación."@es
+	Annotations: bim:Definition "Declare that it is a document or element that describes the temporal evolution of a situation."@en
+
+ObjectProperty: bim:p.temporalizar
+	SubPropertyOf: bim:BIMProp
+
+
+
+ObjectProperty: bim:é.evolução.trimestral
+	SubPropertyOf: bim:p.temporalizar
+	domain: bim:BIM
+	Annotations: bim:Info "Propriedade destinada a temporalizar: é.evolução.trimestral"@pt
+	Annotations: bim:Chave "d.temporalizar.112"
+	Annotations: bim:Ação "Ação de temporalizar"@pt
+	Annotations: bim:Definição "Declara que se trata de um documento ou elemento que descreve a evolução temporal trimestral de uma situação."@pt
+	Annotations: bim:Definición "Declara que es un documento o elemento que describe la evolución temporal trimestral de una situación."@es
+	Annotations: bim:Definition "Declare that it is a document or element that describes the quarterly temporal evolution of a situation."@en
+	EquivalentTo: bim:é.evolução
+
+DataProperty: bim:d.temporalizar
+	SubPropertyOf: bim:BIMData
+
+
+
+DataProperty: bim:evolução.trimestral
+	SubPropertyOf: bim:d.temporalizar
+	range: xsd:duration
+	Annotations: bim:Info "Dado para temporalizar: evolução.trimestral -- Formatado como (xsd:duration)"@pt
+	Annotations: bim:Chave "d.temporalizar.112"
+	Annotations: bim:Ação "Ação de temporalizar"@pt
+	Annotations: bim:Definição "Declara que se trata de um documento ou elemento que descreve a evolução temporal trimestral de uma situação."@pt
+	Annotations: bim:Definición "Declara que es un documento o elemento que describe la evolución temporal trimestral de una situación."@es
+	Annotations: bim:Definition "Declare that it is a document or element that describes the quarterly temporal evolution of a situation."@en
+
+ObjectProperty: bim:p.temporalizar
+	SubPropertyOf: bim:BIMProp
+
+
+
 ObjectProperty: bim:é.momento
 	SubPropertyOf: bim:p.temporalizar
 	domain: bim:BIM
 	Annotations: bim:Info "Propriedade destinada a temporalizar: é.momento"@pt
-	Annotations: bim:Chave "d.temporalizar.110"
+	Annotations: bim:Chave "d.temporalizar.118"
 	Annotations: bim:Ação "Ação de temporalizar"@pt
 	Annotations: bim:Definição "Declara o momento teórico esperado para que aconteça um evento parcial ou intermediário. Não é concreto, senão teórico. Para eventos acontecidos utilize momento.real. O formato segue o padrão PnDTnHnMnS. Exemplo: P30DT11H30M20S é uma duração de 30 dias, 11 horas, 30 minutos e 20 segundos."@pt
 	Annotations: bim:Definición "Declara el momento teórico esperado para que ocurra un evento parcial o intermedio. No es concreto, sino teórico. Para eventos que ocurrieron, utilizar la propiedade momento.real. El formato sigue el estándar PnDTnHnMnS. Ejemplo: P30DT11H30M20S tiene una duración de 30 días, 11 horas, 30 minutos y 20 segundos."@es
@@ -50520,7 +51048,7 @@ DataProperty: bim:momento
 	SubPropertyOf: bim:d.temporalizar
 	range: xsd:dayTimeDuration
 	Annotations: bim:Info "Dado para temporalizar: momento -- Formatado como (xsd:dayTimeDuration)"@pt
-	Annotations: bim:Chave "d.temporalizar.110"
+	Annotations: bim:Chave "d.temporalizar.118"
 	Annotations: bim:Ação "Ação de temporalizar"@pt
 	Annotations: bim:Definição "Declara o momento teórico esperado para que aconteça um evento parcial ou intermediário. Não é concreto, senão teórico. Para eventos acontecidos utilize momento.real. O formato segue o padrão PnDTnHnMnS. Exemplo: P30DT11H30M20S é uma duração de 30 dias, 11 horas, 30 minutos e 20 segundos."@pt
 	Annotations: bim:Definición "Declara el momento teórico esperado para que ocurra un evento parcial o intermedio. No es concreto, sino teórico. Para eventos que ocurrieron, utilizar la propiedade momento.real. El formato sigue el estándar PnDTnHnMnS. Ejemplo: P30DT11H30M20S tiene una duración de 30 días, 11 horas, 30 minutos y 20 segundos."@es
@@ -50535,7 +51063,7 @@ ObjectProperty: bim:é.momento.teórico
 	SubPropertyOf: bim:p.temporalizar
 	domain: bim:BIM
 	Annotations: bim:Info "Propriedade destinada a temporalizar: é.momento.teórico"@pt
-	Annotations: bim:Chave "d.temporalizar.112"
+	Annotations: bim:Chave "d.temporalizar.120"
 	Annotations: bim:Ação "Ação de temporalizar"@pt
 	Annotations: bim:Definição "Declara o momento teórico esperado para que aconteça um evento parcial ou intermediário. Não é concreto, senão teórico. Para eventos acontecidos utilize momento.real. O formato segue o padrão PnDTnHnMnS. Exemplo: P30DT11H30M20S é uma duração de 30 dias, 11 horas, 30 minutos e 20 segundos."@pt
 	Annotations: bim:Definición "Declara el momento teórico esperado para que ocurra un evento parcial o intermedio. No es concreto, sino teórico. Para eventos que ocurrieron, utilizar la propiedade momento.real. El formato sigue el estándar PnDTnHnMnS. Ejemplo: P30DT11H30M20S tiene una duración de 30 días, 11 horas, 30 minutos y 20 segundos."@es
@@ -50551,11 +51079,259 @@ DataProperty: bim:momento.teórico
 	SubPropertyOf: bim:d.temporalizar
 	range: xsd:dayTimeDuration
 	Annotations: bim:Info "Dado para temporalizar: momento.teórico -- Formatado como (xsd:dayTimeDuration)"@pt
-	Annotations: bim:Chave "d.temporalizar.112"
+	Annotations: bim:Chave "d.temporalizar.120"
 	Annotations: bim:Ação "Ação de temporalizar"@pt
 	Annotations: bim:Definição "Declara o momento teórico esperado para que aconteça um evento parcial ou intermediário. Não é concreto, senão teórico. Para eventos acontecidos utilize momento.real. O formato segue o padrão PnDTnHnMnS. Exemplo: P30DT11H30M20S é uma duração de 30 dias, 11 horas, 30 minutos e 20 segundos."@pt
 	Annotations: bim:Definición "Declara el momento teórico esperado para que ocurra un evento parcial o intermedio. No es concreto, sino teórico. Para eventos que ocurrieron, utilizar la propiedade momento.real. El formato sigue el estándar PnDTnHnMnS. Ejemplo: P30DT11H30M20S tiene una duración de 30 días, 11 horas, 30 minutos y 20 segundos."@es
 	Annotations: bim:Definition "Declare the expected theoretical moment for a partial or intermediate event to occur. It is not concrete, but theoretical. For events that happen use real moment. The format follows the PnDTnHnMnS standard. Example: P30DT11H30M20S is a duration of 30 days, 11 hours, 30 minutes, and 20 seconds."@en
+
+ObjectProperty: bim:p.temporalizar
+	SubPropertyOf: bim:BIMProp
+
+
+
+ObjectProperty: bim:é.monitoramento
+	SubPropertyOf: bim:p.temporalizar
+	domain: bim:BIM
+	Annotations: bim:Info "Propriedade destinada a temporalizar: é.monitoramento"@pt
+	Annotations: bim:Chave "d.temporalizar.121"
+	Annotations: bim:Ação "Ação de temporalizar"@pt
+	Annotations: bim:Definição "Declara que se trata de um documento ou elemento que descreve o monitoramento temporal de uma situação."@pt
+	Annotations: bim:Definición "Declara que es un documento o elemento que describe la monitorización temporal de una situación."@es
+	Annotations: bim:Definition "Declare that it is a document or element that describes the temporary monitoring of a situation."@en
+	EquivalentTo: bim:é.evolução
+
+DataProperty: bim:d.temporalizar
+	SubPropertyOf: bim:BIMData
+
+
+
+DataProperty: bim:monitoramento
+	SubPropertyOf: bim:d.temporalizar
+	range: xsd:duration
+	Annotations: bim:Info "Dado para temporalizar: monitoramento -- Formatado como (xsd:duration)"@pt
+	Annotations: bim:Chave "d.temporalizar.121"
+	Annotations: bim:Ação "Ação de temporalizar"@pt
+	Annotations: bim:Definição "Declara que se trata de um documento ou elemento que descreve o monitoramento temporal de uma situação."@pt
+	Annotations: bim:Definición "Declara que es un documento o elemento que describe la monitorización temporal de una situación."@es
+	Annotations: bim:Definition "Declare that it is a document or element that describes the temporary monitoring of a situation."@en
+
+ObjectProperty: bim:p.temporalizar
+	SubPropertyOf: bim:BIMProp
+
+
+
+ObjectProperty: bim:é.monitoramento.anual
+	SubPropertyOf: bim:p.temporalizar
+	domain: bim:BIM
+	Annotations: bim:Info "Propriedade destinada a temporalizar: é.monitoramento.anual"@pt
+	Annotations: bim:Chave "d.temporalizar.122"
+	Annotations: bim:Ação "Ação de temporalizar"@pt
+	Annotations: bim:Definição "Declara que se trata de um documento ou elemento que descreve o monitoramento temporal anual de uma situação."@pt
+	Annotations: bim:Definición "Declara que es un documento o elemento que describe el seguimiento temporal anual de una situación."@es
+	Annotations: bim:Definition "Declare that it is a document or element that describes the annual temporal monitoring of a situation."@en
+	EquivalentTo: bim:é.evolução
+
+DataProperty: bim:d.temporalizar
+	SubPropertyOf: bim:BIMData
+
+
+
+DataProperty: bim:monitoramento.anual
+	SubPropertyOf: bim:d.temporalizar
+	range: xsd:duration
+	Annotations: bim:Info "Dado para temporalizar: monitoramento.anual -- Formatado como (xsd:duration)"@pt
+	Annotations: bim:Chave "d.temporalizar.122"
+	Annotations: bim:Ação "Ação de temporalizar"@pt
+	Annotations: bim:Definição "Declara que se trata de um documento ou elemento que descreve o monitoramento temporal anual de uma situação."@pt
+	Annotations: bim:Definición "Declara que es un documento o elemento que describe el seguimiento temporal anual de una situación."@es
+	Annotations: bim:Definition "Declare that it is a document or element that describes the annual temporal monitoring of a situation."@en
+
+ObjectProperty: bim:p.temporalizar
+	SubPropertyOf: bim:BIMProp
+
+
+
+ObjectProperty: bim:é.monitoramento.mensal
+	SubPropertyOf: bim:p.temporalizar
+	domain: bim:BIM
+	Annotations: bim:Info "Propriedade destinada a temporalizar: é.monitoramento.mensal"@pt
+	Annotations: bim:Chave "d.temporalizar.123"
+	Annotations: bim:Ação "Ação de temporalizar"@pt
+	Annotations: bim:Definição "Declara que se trata de um documento ou elemento que descreve o monitoramento temporal mensal de uma situação."@pt
+	Annotations: bim:Definición "Declara que es un documento o elemento que describe el seguimiento temporal mensual de una situación."@es
+	Annotations: bim:Definition "Declare that it is a document or element that describes the monthly temporal tracking of a situation."@en
+	EquivalentTo: bim:é.evolução
+
+DataProperty: bim:d.temporalizar
+	SubPropertyOf: bim:BIMData
+
+
+
+DataProperty: bim:monitoramento.mensal
+	SubPropertyOf: bim:d.temporalizar
+	range: xsd:duration
+	Annotations: bim:Info "Dado para temporalizar: monitoramento.mensal -- Formatado como (xsd:duration)"@pt
+	Annotations: bim:Chave "d.temporalizar.123"
+	Annotations: bim:Ação "Ação de temporalizar"@pt
+	Annotations: bim:Definição "Declara que se trata de um documento ou elemento que descreve o monitoramento temporal mensal de uma situação."@pt
+	Annotations: bim:Definición "Declara que es un documento o elemento que describe el seguimiento temporal mensual de una situación."@es
+	Annotations: bim:Definition "Declare that it is a document or element that describes the monthly temporal tracking of a situation."@en
+
+ObjectProperty: bim:p.temporalizar
+	SubPropertyOf: bim:BIMProp
+
+
+
+ObjectProperty: bim:é.monitoramento.quatrimestral
+	SubPropertyOf: bim:p.temporalizar
+	domain: bim:BIM
+	Annotations: bim:Info "Propriedade destinada a temporalizar: é.monitoramento.quatrimestral"@pt
+	Annotations: bim:Chave "d.temporalizar.124"
+	Annotations: bim:Ação "Ação de temporalizar"@pt
+	Annotations: bim:Definição "Declara que se trata de um documento ou elemento que descreve o monitoramento temporal quatrimestral de uma situação."@pt
+	Annotations: bim:Definición "Declara que es un documento o elemento que describe el seguimiento temporal trimestral de una situación."@es
+	Annotations: bim:Definition "Declare that it is a document or element that describes the quarterly temporal monitoring of a situation."@en
+	EquivalentTo: bim:é.evolução
+
+DataProperty: bim:d.temporalizar
+	SubPropertyOf: bim:BIMData
+
+
+
+DataProperty: bim:monitoramento.quatrimestral
+	SubPropertyOf: bim:d.temporalizar
+	range: xsd:duration
+	Annotations: bim:Info "Dado para temporalizar: monitoramento.quatrimestral -- Formatado como (xsd:duration)"@pt
+	Annotations: bim:Chave "d.temporalizar.124"
+	Annotations: bim:Ação "Ação de temporalizar"@pt
+	Annotations: bim:Definição "Declara que se trata de um documento ou elemento que descreve o monitoramento temporal quatrimestral de uma situação."@pt
+	Annotations: bim:Definición "Declara que es un documento o elemento que describe el seguimiento temporal trimestral de una situación."@es
+	Annotations: bim:Definition "Declare that it is a document or element that describes the quarterly temporal monitoring of a situation."@en
+
+ObjectProperty: bim:p.temporalizar
+	SubPropertyOf: bim:BIMProp
+
+
+
+ObjectProperty: bim:é.monitoramento.quinquenal
+	SubPropertyOf: bim:p.temporalizar
+	domain: bim:BIM
+	Annotations: bim:Info "Propriedade destinada a temporalizar: é.monitoramento.quinquenal"@pt
+	Annotations: bim:Chave "d.temporalizar.125"
+	Annotations: bim:Ação "Ação de temporalizar"@pt
+	Annotations: bim:Definição "Declara que se trata de um documento ou elemento que descreve o monitoramento temporal quinquenal de uma situação."@pt
+	Annotations: bim:Definición "Declara que es un documento o elemento que describe el seguimiento temporal de cinco años de una situación."@es
+	Annotations: bim:Definition "Declare that it is a document or element that describes the five-year monitoring of a situation."@en
+	EquivalentTo: bim:é.evolução
+
+DataProperty: bim:d.temporalizar
+	SubPropertyOf: bim:BIMData
+
+
+
+DataProperty: bim:monitoramento.quinquenal
+	SubPropertyOf: bim:d.temporalizar
+	range: xsd:duration
+	Annotations: bim:Info "Dado para temporalizar: monitoramento.quinquenal -- Formatado como (xsd:duration)"@pt
+	Annotations: bim:Chave "d.temporalizar.125"
+	Annotations: bim:Ação "Ação de temporalizar"@pt
+	Annotations: bim:Definição "Declara que se trata de um documento ou elemento que descreve o monitoramento temporal quinquenal de uma situação."@pt
+	Annotations: bim:Definición "Declara que es un documento o elemento que describe el seguimiento temporal de cinco años de una situación."@es
+	Annotations: bim:Definition "Declare that it is a document or element that describes the five-year monitoring of a situation."@en
+
+ObjectProperty: bim:p.temporalizar
+	SubPropertyOf: bim:BIMProp
+
+
+
+ObjectProperty: bim:é.monitoramento.semestral
+	SubPropertyOf: bim:p.temporalizar
+	domain: bim:BIM
+	Annotations: bim:Info "Propriedade destinada a temporalizar: é.monitoramento.semestral"@pt
+	Annotations: bim:Chave "d.temporalizar.126"
+	Annotations: bim:Ação "Ação de temporalizar"@pt
+	Annotations: bim:Definição "Declara que se trata de um documento ou elemento que descreve o monitoramento temporal semestral de uma situação."@pt
+	Annotations: bim:Definición "Declara que es un documento o elemento que describe el seguimiento temporal semestral de una situación."@es
+	Annotations: bim:Definition "Declare that it is a document or element that describes the semiannual temporal monitoring of a situation."@en
+	EquivalentTo: bim:é.evolução
+
+DataProperty: bim:d.temporalizar
+	SubPropertyOf: bim:BIMData
+
+
+
+DataProperty: bim:monitoramento.semestral
+	SubPropertyOf: bim:d.temporalizar
+	range: xsd:duration
+	Annotations: bim:Info "Dado para temporalizar: monitoramento.semestral -- Formatado como (xsd:duration)"@pt
+	Annotations: bim:Chave "d.temporalizar.126"
+	Annotations: bim:Ação "Ação de temporalizar"@pt
+	Annotations: bim:Definição "Declara que se trata de um documento ou elemento que descreve o monitoramento temporal semestral de uma situação."@pt
+	Annotations: bim:Definición "Declara que es un documento o elemento que describe el seguimiento temporal semestral de una situación."@es
+	Annotations: bim:Definition "Declare that it is a document or element that describes the semiannual temporal monitoring of a situation."@en
+
+ObjectProperty: bim:p.temporalizar
+	SubPropertyOf: bim:BIMProp
+
+
+
+ObjectProperty: bim:é.monitoramento.temporal
+	SubPropertyOf: bim:p.temporalizar
+	domain: bim:BIM
+	Annotations: bim:Info "Propriedade destinada a temporalizar: é.monitoramento.temporal"@pt
+	Annotations: bim:Chave "d.temporalizar.127"
+	Annotations: bim:Ação "Ação de temporalizar"@pt
+	Annotations: bim:Definição "Declara que se trata de um documento ou elemento que descreve o monitoramento temporal de uma situação."@pt
+	Annotations: bim:Definición "Declara que es un documento o elemento que describe la monitorización temporal de una situación."@es
+	Annotations: bim:Definition "Declare that it is a document or element that describes the temporary monitoring of a situation."@en
+	EquivalentTo: bim:é.evolução
+
+DataProperty: bim:d.temporalizar
+	SubPropertyOf: bim:BIMData
+
+
+
+DataProperty: bim:monitoramento.temporal
+	SubPropertyOf: bim:d.temporalizar
+	range: xsd:duration
+	Annotations: bim:Info "Dado para temporalizar: monitoramento.temporal -- Formatado como (xsd:duration)"@pt
+	Annotations: bim:Chave "d.temporalizar.127"
+	Annotations: bim:Ação "Ação de temporalizar"@pt
+	Annotations: bim:Definição "Declara que se trata de um documento ou elemento que descreve o monitoramento temporal de uma situação."@pt
+	Annotations: bim:Definición "Declara que es un documento o elemento que describe la monitorización temporal de una situación."@es
+	Annotations: bim:Definition "Declare that it is a document or element that describes the temporary monitoring of a situation."@en
+
+ObjectProperty: bim:p.temporalizar
+	SubPropertyOf: bim:BIMProp
+
+
+
+ObjectProperty: bim:é.monitoramento.trimestral
+	SubPropertyOf: bim:p.temporalizar
+	domain: bim:BIM
+	Annotations: bim:Info "Propriedade destinada a temporalizar: é.monitoramento.trimestral"@pt
+	Annotations: bim:Chave "d.temporalizar.128"
+	Annotations: bim:Ação "Ação de temporalizar"@pt
+	Annotations: bim:Definição "Declara que se trata de um documento ou elemento que descreve o monitoramento temporal trimestral de uma situação."@pt
+	Annotations: bim:Definición "Declara que es un documento o elemento que describe el seguimiento temporal trimestral de una situación."@es
+	Annotations: bim:Definition "Declare that it is a document or element that describes the quarterly temporal monitoring of a situation."@en
+	EquivalentTo: bim:é.evolução
+
+DataProperty: bim:d.temporalizar
+	SubPropertyOf: bim:BIMData
+
+
+
+DataProperty: bim:monitoramento.trimestral
+	SubPropertyOf: bim:d.temporalizar
+	range: xsd:duration
+	Annotations: bim:Info "Dado para temporalizar: monitoramento.trimestral -- Formatado como (xsd:duration)"@pt
+	Annotations: bim:Chave "d.temporalizar.128"
+	Annotations: bim:Ação "Ação de temporalizar"@pt
+	Annotations: bim:Definição "Declara que se trata de um documento ou elemento que descreve o monitoramento temporal trimestral de uma situação."@pt
+	Annotations: bim:Definición "Declara que es un documento o elemento que describe el seguimiento temporal trimestral de una situación."@es
+	Annotations: bim:Definition "Declare that it is a document or element that describes the quarterly temporal monitoring of a situation."@en
 
 ObjectProperty: bim:p.ter
 	SubPropertyOf: bim:BIMProp
@@ -54183,5 +54959,5 @@ DataProperty: bim:zona.pública
 
 #################################################################
 ##  Fim da Ontologia Ambientes
-##  Criada em 30/11/2026 8:54:15
+##  Criada em 01/12/2026 7:30:32
 #################################################################
