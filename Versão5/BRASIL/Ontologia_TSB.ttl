@@ -26,7 +26,7 @@
 	  bim:Info "Norma-Referência-02: -"@pt ;
 	  bim:Info "Norma-Referência-03: -"@pt ;
 	  bim:Info "Observações: Conceitos de elementos da Taxonomia Sustentável Brasileira TSB T e do Sistema de Classificação de Atividades Econômicas"@pt ;
-	  bim:Info "DataHora: 30/11/2026 9:45:52"@pt ;
+	  bim:Info "DataHora: 01/12/2026 15:41:05"@pt ;
 	  bim:Info "Advertência: Estão sendo transcritos os conteúdos das Fichas Técnicas e os Cadernos da Taxonomia Sustentável Brasileira procurando respeitar o conteúdo textual, mas fazendo mínimos ajustes para a formalização ontológica. A ontologia á atualizada com frequência, adicionando relações entre os conceitos e propriedades."@pt ;
 	  bim:Info "Aviso: Se transcriben los contenidos de las Hojas Técnicas y los Cuadernos de la Taxonomía Sostenible Brasileña, intentando respetar el contenido textual, pero haciendo ajustes mínimos para la formalización ontológica. La ontología se actualiza con frecuencia, añadiendo relaciones entre conceptos y propiedades."@es ;
 	  bim:Info "Alert: The contents of the Technical Sheets and the Brazilian Sustainable Taxonomy Manuals are being transcribed, seeking to respect the textual content while making minimal adjustments for ontological formalization. The ontology is updated frequently, adding relationships between concepts and properties."@en ;
@@ -166,27 +166,2165 @@ bim:Errados rdf:type  owl:Class  ;
       rdfs:label  "Errados"@pt  . 
 
 
-bim:Erros.de.Preenchimento rdf:type  owl:Class  ;
+bim:Tipos.de.Erros rdf:type  owl:Class  ;
       rdfs:subClassOf  bim:Errados ;
-      rdfs:label  "Erros.de.Preenchimento"@pt  . 
+      rdfs:label  "Tipos.de.Erros"@pt  . 
 
 
-bim:Erro.de.Preenchimento rdf:type  owl:Class  ;
-      rdfs:subClassOf  bim:Erros.de.Preenchimento ;
-      rdfs:label  "Erro de Preenchimento"@pt  . 
+bim:Erro.Inespecífico rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Tipos.de.Erros ;
+      rdfs:label  "Erro Inespecífico"@pt  . 
 
 
 bim:Erro rdf:type  owl:Class  ;
-      rdfs:subClassOf  bim:Erro.de.Preenchimento ;
+      rdfs:subClassOf  bim:Erro.Inespecífico ;
       rdfs:label  "Erro"@pt ;
-      bim:Definição   "Classe para acumular os erros."@pt ;
-      bim:Definición  "Clase para acumular errores."@es ;
-      bim:Definition  "Class to accumulate errors"@en ;
+      bim:Definição   "Classe que aponta um erro que não está catalogado na ontologia."@pt ;
+      bim:Definición  "Clase que apunta a un error que no está catalogado en la ontología."@es ;
+      bim:Definition  "Class that points to an error that is not cataloged in the ontology."@en ;
       bim:Natureza    "Errados"@pt ;
-      bim:Espécie     "Erros de Preenchimento"@pt ;
+      bim:Espécie     "Tipos de Erros"@pt ;
+      bim:Tema        "Erro Inespecífico"@pt ;
+      bim:Disciplina  "Interdisciplinar"@pt ;
+      bim:Chave       "Key-GER-1"@pt  . 
+
+
+bim:Conceitos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:BIM  . 
+
+
+bim:Errados rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Conceitos ;
+      rdfs:label  "Errados"@pt  . 
+
+
+bim:Tipos.de.Erros rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Errados ;
+      rdfs:label  "Tipos.de.Erros"@pt  . 
+
+
+bim:Erro.de.Preenchimento rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Tipos.de.Erros ;
+      rdfs:label  "Erro de Preenchimento"@pt  . 
+
+
+bim:Falta.Código rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Erro.de.Preenchimento ;
+      rdfs:label  "Falta Código"@pt ;
+      bim:Definição   "Classe que aponta um erro de preenchimento de código faltante ou errado."@pt ;
+      bim:Definición  "Clase que apunta a un error de finalización de código faltante o incorrecto."@es ;
+      bim:Definition  "Class that points to a missing or incorrect code completion error."@en ;
+      bim:Natureza    "Errados"@pt ;
+      bim:Espécie     "Tipos de Erros"@pt ;
       bim:Tema        "Erro de Preenchimento"@pt ;
-      bim:Disciplina  "Ecologia"@pt ;
-      bim:Chave       "Key-TSB-2"@pt  . 
+      bim:Disciplina  "Interdisciplinar"@pt ;
+      bim:Chave       "Key-GER-2"@pt  . 
+
+
+bim:Conceitos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:BIM  . 
+
+
+bim:Errados rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Conceitos ;
+      rdfs:label  "Errados"@pt  . 
+
+
+bim:Tipos.de.Erros rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Errados ;
+      rdfs:label  "Tipos.de.Erros"@pt  . 
+
+
+bim:Erro.de.Preenchimento rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Tipos.de.Erros ;
+      rdfs:label  "Erro de Preenchimento"@pt  . 
+
+
+bim:Falta.Data rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Erro.de.Preenchimento ;
+      rdfs:label  "Falta Data"@pt ;
+      bim:Definição   "Classe que aponta um erro de preenchimento de falta de data."@pt ;
+      bim:Definición  "Clase que apunta a una fecha de ausencia de error de relleno."@es ;
+      bim:Definition  "Class that points to a date missing fill error."@en ;
+      bim:Natureza    "Errados"@pt ;
+      bim:Espécie     "Tipos de Erros"@pt ;
+      bim:Tema        "Erro de Preenchimento"@pt ;
+      bim:Disciplina  "Interdisciplinar"@pt ;
+      bim:Chave       "Key-GER-3"@pt  . 
+
+
+bim:Conceitos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:BIM  . 
+
+
+bim:Errados rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Conceitos ;
+      rdfs:label  "Errados"@pt  . 
+
+
+bim:Tipos.de.Erros rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Errados ;
+      rdfs:label  "Tipos.de.Erros"@pt  . 
+
+
+bim:Erro.de.Preenchimento rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Tipos.de.Erros ;
+      rdfs:label  "Erro de Preenchimento"@pt  . 
+
+
+bim:Falta.Nome rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Erro.de.Preenchimento ;
+      rdfs:label  "Falta Nome"@pt ;
+      bim:Definição   "Classe que aponta um erro de preenchimento de nome faltante ou errado."@pt ;
+      bim:Definición  "Clase que apunta a un error de relleno de nombre faltante o incorrecto."@es ;
+      bim:Definition  "Class that points to a missing or incorrect name filling error."@en ;
+      bim:Natureza    "Errados"@pt ;
+      bim:Espécie     "Tipos de Erros"@pt ;
+      bim:Tema        "Erro de Preenchimento"@pt ;
+      bim:Disciplina  "Interdisciplinar"@pt ;
+      bim:Chave       "Key-GER-4"@pt  . 
+
+
+bim:Conceitos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:BIM  . 
+
+
+bim:Errados rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Conceitos ;
+      rdfs:label  "Errados"@pt  . 
+
+
+bim:Tipos.de.Erros rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Errados ;
+      rdfs:label  "Tipos.de.Erros"@pt  . 
+
+
+bim:Erro.de.Preenchimento rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Tipos.de.Erros ;
+      rdfs:label  "Erro de Preenchimento"@pt  . 
+
+
+bim:Falta.Unidade rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Erro.de.Preenchimento ;
+      rdfs:label  "Falta Unidade"@pt ;
+      bim:Definição   "Classe que aponta um erro de preenchimento de falta de unidade."@pt ;
+      bim:Definición  "Clase que apunta a un error de relleno de unidades."@es ;
+      bim:Definition  "Class that points to a unit fill error."@en ;
+      bim:Natureza    "Errados"@pt ;
+      bim:Espécie     "Tipos de Erros"@pt ;
+      bim:Tema        "Erro de Preenchimento"@pt ;
+      bim:Disciplina  "Interdisciplinar"@pt ;
+      bim:Chave       "Key-GER-5"@pt  . 
+
+
+bim:Conceitos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:BIM  . 
+
+
+bim:Errados rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Conceitos ;
+      rdfs:label  "Errados"@pt  . 
+
+
+bim:Tipos.de.Erros rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Errados ;
+      rdfs:label  "Tipos.de.Erros"@pt  . 
+
+
+bim:Erro.de.Preenchimento rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Tipos.de.Erros ;
+      rdfs:label  "Erro de Preenchimento"@pt  . 
+
+
+bim:Falta.Valor rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Erro.de.Preenchimento ;
+      rdfs:label  "Falta Valor"@pt ;
+      bim:Definição   "Classe que aponta um erro de preenchimento de falta de valor."@pt ;
+      bim:Definición  "Clase que apunta a un error de relleno de valor faltante."@es ;
+      bim:Definition  "Class that points to a missing value fill error."@en ;
+      bim:Natureza    "Errados"@pt ;
+      bim:Espécie     "Tipos de Erros"@pt ;
+      bim:Tema        "Erro de Preenchimento"@pt ;
+      bim:Disciplina  "Interdisciplinar"@pt ;
+      bim:Chave       "Key-GER-6"@pt  . 
+
+
+bim:Conceitos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:BIM  . 
+
+
+bim:Errados rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Conceitos ;
+      rdfs:label  "Errados"@pt  . 
+
+
+bim:Tipos.de.Erros rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Errados ;
+      rdfs:label  "Tipos.de.Erros"@pt  . 
+
+
+bim:Erro.de.Posicionamento rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Tipos.de.Erros ;
+      rdfs:label  "Erro de Posicionamento"@pt  . 
+
+
+bim:Falta.Altimetria rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Erro.de.Posicionamento ;
+      rdfs:label  "Falta Altimetria"@pt ;
+      bim:Definição   "Classe que aponta um erro de posicionamento geográfico em altimetria. Análises energética, solar logística etc. comprometidas."@pt ;
+      bim:Definición  "Clase que indica un error de posicionamiento geográfico en altimetría. Análisis de energía, solar, logística, etc. comprometidos."@es ;
+      bim:Definition  "Class indicating a geographic positioning error in altimetry. Energy, solar, logistics, etc. analyses compromised."@en ;
+      bim:Natureza    "Errados"@pt ;
+      bim:Espécie     "Tipos de Erros"@pt ;
+      bim:Tema        "Erro de Posicionamento"@pt ;
+      bim:Disciplina  "Interdisciplinar"@pt ;
+      bim:Chave       "Key-GER-7"@pt  . 
+
+
+bim:Conceitos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:BIM  . 
+
+
+bim:Errados rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Conceitos ;
+      rdfs:label  "Errados"@pt  . 
+
+
+bim:Tipos.de.Erros rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Errados ;
+      rdfs:label  "Tipos.de.Erros"@pt  . 
+
+
+bim:Erro.de.Posicionamento rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Tipos.de.Erros ;
+      rdfs:label  "Erro de Posicionamento"@pt  . 
+
+
+bim:Falta.Geolocalizar rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Erro.de.Posicionamento ;
+      rdfs:label  "Falta Geolocalizar"@pt ;
+      bim:Definição   "Classe que aponta um erro de posicionamento geográfico. Análises energética, solar logística etc. comprometidas."@pt ;
+      bim:Definición  "Clase que indica un error de posicionamiento geográfico. Análisis de energía, solar, logística, etc., comprometidos."@es ;
+      bim:Definition  "Class indicating a geographic positioning error. Energy, solar, logistics, etc. analyses compromised."@en ;
+      bim:Natureza    "Errados"@pt ;
+      bim:Espécie     "Tipos de Erros"@pt ;
+      bim:Tema        "Erro de Posicionamento"@pt ;
+      bim:Disciplina  "Interdisciplinar"@pt ;
+      bim:Chave       "Key-GER-8"@pt  . 
+
+
+bim:Conceitos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:BIM  . 
+
+
+bim:Errados rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Conceitos ;
+      rdfs:label  "Errados"@pt  . 
+
+
+bim:Tipos.de.Erros rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Errados ;
+      rdfs:label  "Tipos.de.Erros"@pt  . 
+
+
+bim:Erro.de.Posicionamento rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Tipos.de.Erros ;
+      rdfs:label  "Erro de Posicionamento"@pt  . 
+
+
+bim:Falta.Orientar rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Erro.de.Posicionamento ;
+      rdfs:label  "Falta Orientar"@pt ;
+      bim:Definição   "Classe que aponta um erro de posicionamento de orientação respecto ao Norte. Análises energética, solar logística etc. comprometidas."@pt ;
+      bim:Definición  "Clase que indica un error de posicionamiento de orientación respecto al Norte. Análisis de energía, solar, logística, etc., comprometidos."@es ;
+      bim:Definition  "Class indicating a orientation positioning error relative to the North. Energy, solar, logistics, etc. analyses compromised."@en ;
+      bim:Natureza    "Errados"@pt ;
+      bim:Espécie     "Tipos de Erros"@pt ;
+      bim:Tema        "Erro de Posicionamento"@pt ;
+      bim:Disciplina  "Interdisciplinar"@pt ;
+      bim:Chave       "Key-GER-9"@pt  . 
+
+
+bim:Conceitos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:BIM  . 
+
+
+bim:Errados rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Conceitos ;
+      rdfs:label  "Errados"@pt  . 
+
+
+bim:Tipos.de.Erros rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Errados ;
+      rdfs:label  "Tipos.de.Erros"@pt  . 
+
+
+bim:Erro.de.Projeto rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Tipos.de.Erros ;
+      rdfs:label  "Erro de Projeto"@pt  . 
+
+
+bim:Erro.Arquitetônico rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Erro.de.Projeto ;
+      rdfs:label  "Erro Arquitetônico"@pt ;
+      bim:Definição   "Classe que aponta um erro de projeto relacionado com questões Arquitetônicas."@pt ;
+      bim:Definición  "Clase que apunta a un error de diseño relacionado con problemas arquitectónicos."@es ;
+      bim:Definition  "Class that points to a design error related to Architectural issues."@en ;
+      bim:Natureza    "Errados"@pt ;
+      bim:Espécie     "Tipos de Erros"@pt ;
+      bim:Tema        "Erro de Projeto"@pt ;
+      bim:Disciplina  "Interdisciplinar"@pt ;
+      bim:Chave       "Key-GER-10"@pt  . 
+
+
+bim:Conceitos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:BIM  . 
+
+
+bim:Errados rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Conceitos ;
+      rdfs:label  "Errados"@pt  . 
+
+
+bim:Tipos.de.Erros rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Errados ;
+      rdfs:label  "Tipos.de.Erros"@pt  . 
+
+
+bim:Erro.de.Projeto rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Tipos.de.Erros ;
+      rdfs:label  "Erro de Projeto"@pt  . 
+
+
+bim:Erro.de.Acabamento rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Erro.de.Projeto ;
+      rdfs:label  "Erro de Acabamento"@pt ;
+      bim:Definição   "Classe que aponta um erro de projeto relacionado com questões de Acabamentos."@pt ;
+      bim:Definición  "Clase que apunta a un error de diseño relacionado con problemas de acabado."@es ;
+      bim:Definition  "Class that points to a design error related to Finishing issues."@en ;
+      bim:Natureza    "Errados"@pt ;
+      bim:Espécie     "Tipos de Erros"@pt ;
+      bim:Tema        "Erro de Projeto"@pt ;
+      bim:Disciplina  "Interdisciplinar"@pt ;
+      bim:Chave       "Key-GER-11"@pt  . 
+
+
+bim:Conceitos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:BIM  . 
+
+
+bim:Errados rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Conceitos ;
+      rdfs:label  "Errados"@pt  . 
+
+
+bim:Tipos.de.Erros rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Errados ;
+      rdfs:label  "Tipos.de.Erros"@pt  . 
+
+
+bim:Erro.de.Projeto rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Tipos.de.Erros ;
+      rdfs:label  "Erro de Projeto"@pt  . 
+
+
+bim:Erro.de.Circulação rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Erro.de.Projeto ;
+      rdfs:label  "Erro de Circulação"@pt ;
+      bim:Definição   "Classe que aponta um erro de projeto relacionado com questões de Circulações."@pt ;
+      bim:Definición  "Clase que apunta a un error de diseño relacionado con problemas de circulación."@es ;
+      bim:Definition  "Class that points to a design error related to Circulation issues."@en ;
+      bim:Natureza    "Errados"@pt ;
+      bim:Espécie     "Tipos de Erros"@pt ;
+      bim:Tema        "Erro de Projeto"@pt ;
+      bim:Disciplina  "Interdisciplinar"@pt ;
+      bim:Chave       "Key-GER-12"@pt  . 
+
+
+bim:Conceitos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:BIM  . 
+
+
+bim:Errados rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Conceitos ;
+      rdfs:label  "Errados"@pt  . 
+
+
+bim:Tipos.de.Erros rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Errados ;
+      rdfs:label  "Tipos.de.Erros"@pt  . 
+
+
+bim:Erro.de.Projeto rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Tipos.de.Erros ;
+      rdfs:label  "Erro de Projeto"@pt  . 
+
+
+bim:Erro.de.Equipamento rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Erro.de.Projeto ;
+      rdfs:label  "Erro de Equipamento"@pt ;
+      bim:Definição   "Classe que aponta um erro de projeto relacionado com questões de Equipamentos."@pt ;
+      bim:Definición  "Clase que apunta a un error de diseño relacionado con problemas de equipo."@es ;
+      bim:Definition  "Class that points to a design error related to Equipment issues."@en ;
+      bim:Natureza    "Errados"@pt ;
+      bim:Espécie     "Tipos de Erros"@pt ;
+      bim:Tema        "Erro de Projeto"@pt ;
+      bim:Disciplina  "Interdisciplinar"@pt ;
+      bim:Chave       "Key-GER-13"@pt  . 
+
+
+bim:Conceitos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:BIM  . 
+
+
+bim:Errados rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Conceitos ;
+      rdfs:label  "Errados"@pt  . 
+
+
+bim:Tipos.de.Erros rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Errados ;
+      rdfs:label  "Tipos.de.Erros"@pt  . 
+
+
+bim:Erro.de.Projeto rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Tipos.de.Erros ;
+      rdfs:label  "Erro de Projeto"@pt  . 
+
+
+bim:Erro.de.Implantação rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Erro.de.Projeto ;
+      rdfs:label  "Erro de Implantação"@pt ;
+      bim:Definição   "Classe que aponta um erro de projeto relacionado com questões de Implantação."@pt ;
+      bim:Definición  "Clase que apunta a un error de proyecto relacionado con problemas de despliegue."@es ;
+      bim:Definition  "Class that points to a project error related to Deployment issues."@en ;
+      bim:Natureza    "Errados"@pt ;
+      bim:Espécie     "Tipos de Erros"@pt ;
+      bim:Tema        "Erro de Projeto"@pt ;
+      bim:Disciplina  "Interdisciplinar"@pt ;
+      bim:Chave       "Key-GER-14"@pt  . 
+
+
+bim:Conceitos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:BIM  . 
+
+
+bim:Errados rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Conceitos ;
+      rdfs:label  "Errados"@pt  . 
+
+
+bim:Tipos.de.Erros rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Errados ;
+      rdfs:label  "Tipos.de.Erros"@pt  . 
+
+
+bim:Erro.de.Projeto rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Tipos.de.Erros ;
+      rdfs:label  "Erro de Projeto"@pt  . 
+
+
+bim:Erro.de.Instalações rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Erro.de.Projeto ;
+      rdfs:label  "Erro de Instalações"@pt ;
+      bim:Definição   "Classe que aponta um erro de projeto relacionado com questões de Instalações."@pt ;
+      bim:Definición  "Clase que apunta a un error de diseño relacionado con problemas de Instalaciones."@es ;
+      bim:Definition  "Class that points to a design error related to Installations issues."@en ;
+      bim:Natureza    "Errados"@pt ;
+      bim:Espécie     "Tipos de Erros"@pt ;
+      bim:Tema        "Erro de Projeto"@pt ;
+      bim:Disciplina  "Interdisciplinar"@pt ;
+      bim:Chave       "Key-GER-15"@pt  . 
+
+
+bim:Conceitos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:BIM  . 
+
+
+bim:Errados rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Conceitos ;
+      rdfs:label  "Errados"@pt  . 
+
+
+bim:Tipos.de.Erros rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Errados ;
+      rdfs:label  "Tipos.de.Erros"@pt  . 
+
+
+bim:Erro.de.Projeto rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Tipos.de.Erros ;
+      rdfs:label  "Erro de Projeto"@pt  . 
+
+
+bim:Erro.de.Mobiliário rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Erro.de.Projeto ;
+      rdfs:label  "Erro de Mobiliário"@pt ;
+      bim:Definição   "Classe que aponta um erro de projeto relacionado com questões de Mobiliário."@pt ;
+      bim:Definición  "Clase que señala un error de diseño relacionado con problemas de muebles."@es ;
+      bim:Definition  "Class that points out a design error related to furniture issues."@en ;
+      bim:Natureza    "Errados"@pt ;
+      bim:Espécie     "Tipos de Erros"@pt ;
+      bim:Tema        "Erro de Projeto"@pt ;
+      bim:Disciplina  "Interdisciplinar"@pt ;
+      bim:Chave       "Key-GER-16"@pt  . 
+
+
+bim:Conceitos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:BIM  . 
+
+
+bim:Errados rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Conceitos ;
+      rdfs:label  "Errados"@pt  . 
+
+
+bim:Tipos.de.Erros rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Errados ;
+      rdfs:label  "Tipos.de.Erros"@pt  . 
+
+
+bim:Erro.de.Projeto rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Tipos.de.Erros ;
+      rdfs:label  "Erro de Projeto"@pt  . 
+
+
+bim:Erro.de.Segurança rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Erro.de.Projeto ;
+      rdfs:label  "Erro de Segurança"@pt ;
+      bim:Definição   "Classe que aponta um erro de projeto relacionado com questões Segurança (Incêndio, Risco de queda, etc.)."@pt ;
+      bim:Definición  "Clase que apunta a un error de diseño relacionado con problemas de seguridad (incendio, riesgo de caída, etc.)."@es ;
+      bim:Definition  "Class that points to a design error related to Safety issues (Fire, Risk of falling, etc.)."@en ;
+      bim:Natureza    "Errados"@pt ;
+      bim:Espécie     "Tipos de Erros"@pt ;
+      bim:Tema        "Erro de Projeto"@pt ;
+      bim:Disciplina  "Interdisciplinar"@pt ;
+      bim:Chave       "Key-GER-17"@pt  . 
+
+
+bim:Conceitos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:BIM  . 
+
+
+bim:Errados rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Conceitos ;
+      rdfs:label  "Errados"@pt  . 
+
+
+bim:Tipos.de.Erros rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Errados ;
+      rdfs:label  "Tipos.de.Erros"@pt  . 
+
+
+bim:Erro.de.Projeto rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Tipos.de.Erros ;
+      rdfs:label  "Erro de Projeto"@pt  . 
+
+
+bim:Erro.Estrutural rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Erro.de.Projeto ;
+      rdfs:label  "Erro Estrutural"@pt ;
+      bim:Definição   "Classe que aponta um erro de projeto relacionado com questões Estruturais."@pt ;
+      bim:Definición  "Clase que apunta a un error de diseño relacionado con problemas estructurales."@es ;
+      bim:Definition  "Class that points to a design error related to structural issues."@en ;
+      bim:Natureza    "Errados"@pt ;
+      bim:Espécie     "Tipos de Erros"@pt ;
+      bim:Tema        "Erro de Projeto"@pt ;
+      bim:Disciplina  "Interdisciplinar"@pt ;
+      bim:Chave       "Key-GER-18"@pt  . 
+
+
+bim:Conceitos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:BIM  . 
+
+
+bim:Errados rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Conceitos ;
+      rdfs:label  "Errados"@pt  . 
+
+
+bim:Tipos.de.Erros rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Errados ;
+      rdfs:label  "Tipos.de.Erros"@pt  . 
+
+
+bim:Erro.de.Projeto rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Tipos.de.Erros ;
+      rdfs:label  "Erro de Projeto"@pt  . 
+
+
+bim:Erro.Funcional rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Erro.de.Projeto ;
+      rdfs:label  "Erro Funcional"@pt ;
+      bim:Definição   "Classe que aponta um erro de projeto relacionado com questões Funcionais."@pt ;
+      bim:Definición  "Clase que apunta a un error de diseño relacionado con problemas funcionales."@es ;
+      bim:Definition  "Class that points to a design error related to Functional issues."@en ;
+      bim:Natureza    "Errados"@pt ;
+      bim:Espécie     "Tipos de Erros"@pt ;
+      bim:Tema        "Erro de Projeto"@pt ;
+      bim:Disciplina  "Interdisciplinar"@pt ;
+      bim:Chave       "Key-GER-19"@pt  . 
+
+
+bim:Conceitos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:BIM  . 
+
+
+bim:Errados rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Conceitos ;
+      rdfs:label  "Errados"@pt  . 
+
+
+bim:Tipos.de.Erros rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Errados ;
+      rdfs:label  "Tipos.de.Erros"@pt  . 
+
+
+bim:Erro.de.Projeto rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Tipos.de.Erros ;
+      rdfs:label  "Erro de Projeto"@pt  . 
+
+
+bim:Erro.Legal rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Erro.de.Projeto ;
+      rdfs:label  "Erro Legal"@pt ;
+      bim:Definição   "Classe que aponta um erro de projeto relacionado com questões Legais (Prefeituras, Códigos, Normas, etc)."@pt ;
+      bim:Definición  "Clase que señala un error de diseño relacionado con cuestiones legales (ayuntamientos, códigos, normas, etc.)."@es ;
+      bim:Definition  "Class that points out a design error related to Legal issues (City Halls, Codes, Standards, etc.)."@en ;
+      bim:Natureza    "Errados"@pt ;
+      bim:Espécie     "Tipos de Erros"@pt ;
+      bim:Tema        "Erro de Projeto"@pt ;
+      bim:Disciplina  "Interdisciplinar"@pt ;
+      bim:Chave       "Key-GER-20"@pt  . 
+
+
+bim:Conceitos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:BIM  . 
+
+
+bim:Errados rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Conceitos ;
+      rdfs:label  "Errados"@pt  . 
+
+
+bim:Tipos.de.Erros rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Errados ;
+      rdfs:label  "Tipos.de.Erros"@pt  . 
+
+
+bim:Erro.de.Projeto rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Tipos.de.Erros ;
+      rdfs:label  "Erro de Projeto"@pt  . 
+
+
+bim:Erro.Paisagístico rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Erro.de.Projeto ;
+      rdfs:label  "Erro Paisagístico"@pt ;
+      bim:Definição   "Classe que aponta um erro de projeto relacionado com questões Paisagísticas."@pt ;
+      bim:Definición  "Clase que apunta a un error de diseño relacionado con problemas de paisaje."@es ;
+      bim:Definition  "Class that points to a design error related to Landscape issues."@en ;
+      bim:Natureza    "Errados"@pt ;
+      bim:Espécie     "Tipos de Erros"@pt ;
+      bim:Tema        "Erro de Projeto"@pt ;
+      bim:Disciplina  "Interdisciplinar"@pt ;
+      bim:Chave       "Key-GER-21"@pt  . 
+
+
+bim:Conceitos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:BIM  . 
+
+
+bim:Errados rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Conceitos ;
+      rdfs:label  "Errados"@pt  . 
+
+
+bim:Tipos.de.Erros rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Errados ;
+      rdfs:label  "Tipos.de.Erros"@pt  . 
+
+
+bim:Erro.de.Projeto rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Tipos.de.Erros ;
+      rdfs:label  "Erro de Projeto"@pt  . 
+
+
+bim:Erro.Urbano rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Erro.de.Projeto ;
+      rdfs:label  "Erro Urbano"@pt ;
+      bim:Definição   "Classe que aponta um erro de projeto relacionado com questões Urbanas."@pt ;
+      bim:Definición  "Clase que señala un error de diseño relacionado con problemas urbanos."@es ;
+      bim:Definition  "Class that points to a design error related to Urban issues."@en ;
+      bim:Natureza    "Errados"@pt ;
+      bim:Espécie     "Tipos de Erros"@pt ;
+      bim:Tema        "Erro de Projeto"@pt ;
+      bim:Disciplina  "Interdisciplinar"@pt ;
+      bim:Chave       "Key-GER-22"@pt  . 
+
+
+bim:Conceitos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:BIM  . 
+
+
+bim:Normativos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Conceitos ;
+      rdfs:label  "Normativos"@pt  . 
+
+
+bim:ABNT rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Normativos ;
+      rdfs:label  "ABNT"@pt  . 
+
+
+bim:NBR.Parte rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:ABNT ;
+      rdfs:label  "NBR.Parte"@pt  . 
+
+
+bim:NBR.0M rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:NBR.Parte ;
+      rdfs:label  "NBR.0M"@pt ;
+      bim:Definição   "Código ABNT do sistema de classificação da construção do Brasil. NBR 15.965 - 0M. Códigos de Materiais."@pt ;
+      bim:Definición  "Código ABNT del sistema de clasificación de la construcción en Brasil. NBR 15.965 - 0M. Códigos de Materiales."@es ;
+      bim:Definition  "ABNT code of the construction classification system in Brazil. NBR 15.965 - 0M. Material Codes."@en ;
+      bim:Natureza    "Normativos"@pt ;
+      bim:Espécie     "ABNT"@pt ;
+      bim:Tema        "NBR.Parte"@pt ;
+      bim:Disciplina  "Interdisciplinar"@pt ;
+      bim:Chave       "Key-GER-23"@pt ;
+      bim:CatRevit    "[ OST_Materials : OST_MaterialTags ]"   ;
+      bim:ClasseIfc   "[ IfcMaterial : IfcText : IfcLabel : IfcMaterialRelationship ]"   ;
+      bim:ABNT        "0M"    . 
+
+
+bim:Conceitos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:BIM  . 
+
+
+bim:Normativos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Conceitos ;
+      rdfs:label  "Normativos"@pt  . 
+
+
+bim:ABNT rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Normativos ;
+      rdfs:label  "ABNT"@pt  . 
+
+
+bim:NBR.Parte rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:ABNT ;
+      rdfs:label  "NBR.Parte"@pt  . 
+
+
+bim:NBR.0P rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:NBR.Parte ;
+      rdfs:label  "NBR.0P"@pt ;
+      bim:Definição   "Código ABNT do sistema de classificação da construção do Brasil. NBR 15.965 - 0P. Códigos de Propriedades."@pt ;
+      bim:Definición  "Código ABNT del sistema de clasificación de la construcción en Brasil. NBR 15.965 - 0P. Códigos de Propiedades."@es ;
+      bim:Definition  "ABNT code of the construction classification system in Brazil. NBR 15.965 - 0P. Property Codes."@en ;
+      bim:Natureza    "Normativos"@pt ;
+      bim:Espécie     "ABNT"@pt ;
+      bim:Tema        "NBR.Parte"@pt ;
+      bim:Disciplina  "Interdisciplinar"@pt ;
+      bim:Chave       "Key-GER-24"@pt ;
+      bim:CatRevit    "[ BuiltInParameter ]"   ;
+      bim:ClasseIfc   "[ IfcProperty : IfcIdentifier : IfcText ]"   ;
+      bim:ABNT        "0P"    . 
+
+
+bim:Conceitos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:BIM  . 
+
+
+bim:Normativos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Conceitos ;
+      rdfs:label  "Normativos"@pt  . 
+
+
+bim:ABNT rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Normativos ;
+      rdfs:label  "ABNT"@pt  . 
+
+
+bim:NBR.Parte rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:ABNT ;
+      rdfs:label  "NBR.Parte"@pt  . 
+
+
+bim:NBR.1D rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:NBR.Parte ;
+      rdfs:label  "NBR.1D"@pt ;
+      bim:Definição   "Código ABNT do sistema de classificação da construção do Brasil. NBR 15.965 - 1D. Códigos de Disciplinas."@pt ;
+      bim:Definición  "Código ABNT del sistema de clasificación de la construcción en Brasil. NBR 15.965 - 1D. Códigos de Especialidades."@es ;
+      bim:Definition  "ABNT code of the construction classification system in Brazil. NBR 15.965 - 1D. Discipline Codes."@en ;
+      bim:Natureza    "Normativos"@pt ;
+      bim:Espécie     "ABNT"@pt ;
+      bim:Tema        "NBR.Parte"@pt ;
+      bim:Disciplina  "Interdisciplinar"@pt ;
+      bim:Chave       "Key-GER-25"@pt ;
+      bim:ClasseIfc   "[ IfcActor ]"   ;
+      bim:ABNT        "1D"    . 
+
+
+bim:Conceitos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:BIM  . 
+
+
+bim:Normativos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Conceitos ;
+      rdfs:label  "Normativos"@pt  . 
+
+
+bim:ABNT rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Normativos ;
+      rdfs:label  "ABNT"@pt  . 
+
+
+bim:NBR.Parte rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:ABNT ;
+      rdfs:label  "NBR.Parte"@pt  . 
+
+
+bim:NBR.1F rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:NBR.Parte ;
+      rdfs:label  "NBR.1F"@pt ;
+      bim:Definição   "Código ABNT do sistema de classificação da construção do Brasil. NBR 15.965 - 1F. Códigos de Fases."@pt ;
+      bim:Definición  "Código ABNT del sistema de clasificación de la construcción en Brasil. NBR 15.965 - 1F. Códigos de Fases de Projeto y Construcción."@es ;
+      bim:Definition  "ABNT code of the construction classification system in Brazil. NBR 15.965 - 1F. Phase Codes."@en ;
+      bim:Natureza    "Normativos"@pt ;
+      bim:Espécie     "ABNT"@pt ;
+      bim:Tema        "NBR.Parte"@pt ;
+      bim:Disciplina  "Interdisciplinar"@pt ;
+      bim:Chave       "Key-GER-26"@pt ;
+      bim:CatRevit    "[ OST_Phases ]"   ;
+      bim:ClasseIfc   "[ IfcTask ]"   ;
+      bim:ABNT        "1F"    . 
+
+
+bim:Conceitos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:BIM  . 
+
+
+bim:Normativos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Conceitos ;
+      rdfs:label  "Normativos"@pt  . 
+
+
+bim:ABNT rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Normativos ;
+      rdfs:label  "ABNT"@pt  . 
+
+
+bim:NBR.Parte rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:ABNT ;
+      rdfs:label  "NBR.Parte"@pt  . 
+
+
+bim:NBR.1S rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:NBR.Parte ;
+      rdfs:label  "NBR.1S"@pt ;
+      bim:Definição   "Código ABNT do sistema de classificação da construção do Brasil. NBR 15.965 - 1S. Códigos de Serviços."@pt ;
+      bim:Definición  "Código ABNT del sistema de clasificación de la construcción en Brasil. NBR 15.965 - 1S. Códigos de Servicios de Construcción."@es ;
+      bim:Definition  "ABNT code of the construction classification system in Brazil. NBR 15.965 - 1S. Service Codes."@en ;
+      bim:Natureza    "Normativos"@pt ;
+      bim:Espécie     "ABNT"@pt ;
+      bim:Tema        "NBR.Parte"@pt ;
+      bim:Disciplina  "Interdisciplinar"@pt ;
+      bim:Chave       "Key-GER-27"@pt ;
+      bim:ClasseIfc   "[ IfcActor ]"   ;
+      bim:ABNT        "1S"    . 
+
+
+bim:Conceitos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:BIM  . 
+
+
+bim:Normativos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Conceitos ;
+      rdfs:label  "Normativos"@pt  . 
+
+
+bim:ABNT rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Normativos ;
+      rdfs:label  "ABNT"@pt  . 
+
+
+bim:NBR.Parte rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:ABNT ;
+      rdfs:label  "NBR.Parte"@pt  . 
+
+
+bim:NBR.2C rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:NBR.Parte ;
+      rdfs:label  "NBR.2C"@pt ;
+      bim:Definição   "Código ABNT do sistema de classificação da construção do Brasil. NBR 15.965 - 2C. Códigos de Produtos construtivos."@pt ;
+      bim:Definición  "Código ABNT del sistema de clasificación de la construcción en Brasil. NBR 15.965 - 2C. Códigos de Productos de Construcción."@es ;
+      bim:Definition  "ABNT code of the construction classification system in Brazil. NBR 15.965 - 2C. Codes of Constructive Products."@en ;
+      bim:Natureza    "Normativos"@pt ;
+      bim:Espécie     "ABNT"@pt ;
+      bim:Tema        "NBR.Parte"@pt ;
+      bim:Disciplina  "Interdisciplinar"@pt ;
+      bim:Chave       "Key-GER-28"@pt ;
+      bim:ABNT        "2C"    . 
+
+
+bim:Conceitos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:BIM  . 
+
+
+bim:Normativos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Conceitos ;
+      rdfs:label  "Normativos"@pt  . 
+
+
+bim:ABNT rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Normativos ;
+      rdfs:label  "ABNT"@pt  . 
+
+
+bim:NBR.Parte rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:ABNT ;
+      rdfs:label  "NBR.Parte"@pt  . 
+
+
+bim:NBR.2N rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:NBR.Parte ;
+      rdfs:label  "NBR.2N"@pt ;
+      bim:Definição   "Código ABNT do sistema de classificação da construção do Brasil. NBR 15.965 - 2N. Códigos de Recursos Humanos."@pt ;
+      bim:Definición  "Código ABNT del sistema de clasificación de la construcción en Brasil. NBR 15.965 - 2N. Códigos de Recursos Humanos."@es ;
+      bim:Definition  "ABNT code of the construction classification system in Brazil. NBR 15.965 - 2N. Human Resources Codes."@en ;
+      bim:Natureza    "Normativos"@pt ;
+      bim:Espécie     "ABNT"@pt ;
+      bim:Tema        "NBR.Parte"@pt ;
+      bim:Disciplina  "Interdisciplinar"@pt ;
+      bim:Chave       "Key-GER-29"@pt ;
+      bim:ABNT        "2N"    . 
+
+
+bim:Conceitos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:BIM  . 
+
+
+bim:Normativos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Conceitos ;
+      rdfs:label  "Normativos"@pt  . 
+
+
+bim:ABNT rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Normativos ;
+      rdfs:label  "ABNT"@pt  . 
+
+
+bim:NBR.Parte rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:ABNT ;
+      rdfs:label  "NBR.Parte"@pt  . 
+
+
+bim:NBR.2Q rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:NBR.Parte ;
+      rdfs:label  "NBR.2Q"@pt ;
+      bim:Definição   "Código ABNT do sistema de classificação da construção do Brasil. NBR 15.965 - 2Q. Códigos de Equipamentos."@pt ;
+      bim:Definición  "Código ABNT del sistema de clasificación de la construcción en Brasil. NBR 15.965 - 2Q. Códigos de Equipamientos."@es ;
+      bim:Definition  "ABNT code of the construction classification system in Brazil. NBR 15.965 - 2Q. Equipment Codes."@en ;
+      bim:Natureza    "Normativos"@pt ;
+      bim:Espécie     "ABNT"@pt ;
+      bim:Tema        "NBR.Parte"@pt ;
+      bim:Disciplina  "Interdisciplinar"@pt ;
+      bim:Chave       "Key-GER-30"@pt ;
+      bim:ABNT        "2Q"    . 
+
+
+bim:Conceitos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:BIM  . 
+
+
+bim:Normativos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Conceitos ;
+      rdfs:label  "Normativos"@pt  . 
+
+
+bim:ABNT rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Normativos ;
+      rdfs:label  "ABNT"@pt  . 
+
+
+bim:NBR.Parte rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:ABNT ;
+      rdfs:label  "NBR.Parte"@pt  . 
+
+
+bim:NBR.3E rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:NBR.Parte ;
+      rdfs:label  "NBR.3E"@pt ;
+      bim:Definição   "Código ABNT do sistema de classificação da construção do Brasil. NBR 15.965 - 3E. Códigos de Elementos da construção."@pt ;
+      bim:Definición  "Código ABNT del sistema de clasificación de la construcción en Brasil. NBR 15.965 - 3E. Códigos de Elementos de Edificación."@es ;
+      bim:Definition  "ABNT code of the construction classification system in Brazil. NBR 15.965 - 3E. Building Element Codes."@en ;
+      bim:Natureza    "Normativos"@pt ;
+      bim:Espécie     "ABNT"@pt ;
+      bim:Tema        "NBR.Parte"@pt ;
+      bim:Disciplina  "Interdisciplinar"@pt ;
+      bim:Chave       "Key-GER-31"@pt ;
+      bim:ABNT        "3E"    . 
+
+
+bim:Conceitos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:BIM  . 
+
+
+bim:Normativos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Conceitos ;
+      rdfs:label  "Normativos"@pt  . 
+
+
+bim:ABNT rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Normativos ;
+      rdfs:label  "ABNT"@pt  . 
+
+
+bim:NBR.Parte rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:ABNT ;
+      rdfs:label  "NBR.Parte"@pt  . 
+
+
+bim:NBR.3R rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:NBR.Parte ;
+      rdfs:label  "NBR.3R"@pt ;
+      bim:Definição   "Código ABNT do sistema de classificação da construção do Brasil. NBR 15.965 - 3R. Códigos de Recursos da construção."@pt ;
+      bim:Definición  "Código ABNT del sistema de clasificación de la construcción en Brasil. NBR 15.965 - 3R. Códigos de Recursos de Construcción."@es ;
+      bim:Definition  "ABNT code of the construction classification system in Brazil. NBR 15.965 - 3R. Building Resource Codes."@en ;
+      bim:Natureza    "Normativos"@pt ;
+      bim:Espécie     "ABNT"@pt ;
+      bim:Tema        "NBR.Parte"@pt ;
+      bim:Disciplina  "Interdisciplinar"@pt ;
+      bim:Chave       "Key-GER-32"@pt ;
+      bim:ABNT        "3R"    . 
+
+
+bim:Conceitos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:BIM  . 
+
+
+bim:Normativos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Conceitos ;
+      rdfs:label  "Normativos"@pt  . 
+
+
+bim:ABNT rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Normativos ;
+      rdfs:label  "ABNT"@pt  . 
+
+
+bim:NBR.Parte rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:ABNT ;
+      rdfs:label  "NBR.Parte"@pt  . 
+
+
+bim:NBR.4A rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:NBR.Parte ;
+      rdfs:label  "NBR.4A"@pt ;
+      bim:Definição   "Código ABNT do sistema de classificação da construção do Brasil. NBR 15.965 - 4A. Códigos de Ambientes."@pt ;
+      bim:Definición  "Código ABNT del sistema de clasificación de la construcción en Brasil. NBR 15.965 - 4A. Códigos de Ambientes."@es ;
+      bim:Definition  "ABNT code of the construction classification system in Brazil. NBR 15.965 - 4A. Room Codes."@en ;
+      bim:Natureza    "Normativos"@pt ;
+      bim:Espécie     "ABNT"@pt ;
+      bim:Tema        "NBR.Parte"@pt ;
+      bim:Disciplina  "Interdisciplinar"@pt ;
+      bim:Chave       "Key-GER-33"@pt ;
+      bim:CatRevit    "[ OST_Rooms : OST_MEPSpaces : OST_MEPSystemZone ]"   ;
+      bim:ClasseIfc   "[ IfcSpace : IfcRelSpaceBoundary : IfcSpaceType : IfcSpaceTypeEnum ]"   ;
+      bim:ABNT        "4A"    . 
+
+
+bim:Conceitos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:BIM  . 
+
+
+bim:Normativos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Conceitos ;
+      rdfs:label  "Normativos"@pt  . 
+
+
+bim:ABNT rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Normativos ;
+      rdfs:label  "ABNT"@pt  . 
+
+
+bim:NBR.Parte rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:ABNT ;
+      rdfs:label  "NBR.Parte"@pt  . 
+
+
+bim:NBR.4U rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:NBR.Parte ;
+      rdfs:label  "NBR.4U"@pt ;
+      bim:Definição   "Código ABNT do sistema de classificação da construção do Brasil. NBR 15.965 - 4U. Códigos de Unidades funcionais."@pt ;
+      bim:Definición  "Código ABNT del sistema de clasificación de la construcción en Brasil. NBR 15.965 - 4U. Códigos de Unidades Funcionales."@es ;
+      bim:Definition  "ABNT code of the construction classification system in Brazil. NBR 15.965 - 4U. Functional Unit Codes."@en ;
+      bim:Natureza    "Normativos"@pt ;
+      bim:Espécie     "ABNT"@pt ;
+      bim:Tema        "NBR.Parte"@pt ;
+      bim:Disciplina  "Interdisciplinar"@pt ;
+      bim:Chave       "Key-GER-34"@pt ;
+      bim:CatRevit    "[ OST_Rooms : OST_MEPSpaces : OST_MEPSystemZone ]"   ;
+      bim:ClasseIfc   "[ IfcSpace : IfcRelSpaceBoundary : IfcSpaceType : IfcSpaceTypeEnum ]"   ;
+      bim:ABNT        "4U"    . 
+
+
+bim:Conceitos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:BIM  . 
+
+
+bim:Normativos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Conceitos ;
+      rdfs:label  "Normativos"@pt  . 
+
+
+bim:ABNT rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Normativos ;
+      rdfs:label  "ABNT"@pt  . 
+
+
+bim:NBR.Parte rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:ABNT ;
+      rdfs:label  "NBR.Parte"@pt  . 
+
+
+bim:NBR.5I rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:NBR.Parte ;
+      rdfs:label  "NBR.5I"@pt ;
+      bim:Definição   "Código ABNT do sistema de classificação da construção do Brasil. NBR 15.965 - 5I. Códigos de Informação da construção."@pt ;
+      bim:Definición  "Código ABNT del sistema de clasificación de la construcción en Brasil. NBR 15.965 - 5I. Códigos de Información de la Edificación."@es ;
+      bim:Definition  "ABNT code of the construction classification system in Brazil. NBR 15.965 - 5I. Building Information Codes."@en ;
+      bim:Natureza    "Normativos"@pt ;
+      bim:Espécie     "ABNT"@pt ;
+      bim:Tema        "NBR.Parte"@pt ;
+      bim:Disciplina  "Interdisciplinar"@pt ;
+      bim:Chave       "Key-GER-35"@pt ;
+      bim:CatRevit    "[ OST_Sheets : OST_TitleBlocks : OST_Revisions : OST_RevisionNumberingSequences ]"   ;
+      bim:ClasseIfc   "[ IfcAnnotation ]"   ;
+      bim:ABNT        "5I"    . 
+
+
+bim:Conceitos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:BIM  . 
+
+
+bim:SomaSUS rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Conceitos ;
+      rdfs:label  "SomaSUS"@pt  . 
+
+
+bim:SUS.Caderno rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SomaSUS ;
+      rdfs:label  "SUS.Caderno"@pt  . 
+
+
+bim:SUS.Informação rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SUS.Caderno ;
+      rdfs:label  "SUS.Informação"@pt  . 
+
+
+bim:SUS.Volume rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SUS.Informação ;
+      rdfs:label  "SUS.Volume"@pt ;
+      bim:Definição   "Volumes do Caderno SomaSUS. Sistema Único de Saúde do Brasil."@pt ;
+      bim:Definición  "Volúmenes del Cuaderno SomaSUS. Sistema Único de Salud de Brasil."@es ;
+      bim:Definition  "Volumes of the SomaSUS Notebook. Unified Health System of Brazil."@en ;
+      bim:Natureza    "SUS.Caderno"@pt ;
+      bim:Espécie     "SUS.Informação"@pt ;
+      bim:Tema        "SUS.Volume"@pt ;
+      bim:Disciplina  "Hospitalar Público"@pt ;
+      bim:Chave       "Key-SUS-36"@pt ;
+      bim:CatRevit    "[ OST_Sheets : OST_TitleBlocks : OST_Revisions : OST_RevisionNumberingSequences ]"   ;
+      bim:ClasseIfc   "[ IfcAnnotation ]"   ;
+      bim:ABNT        "[ 5I.10.54.12.16 ]"    . 
+
+
+bim:Conceitos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:BIM  . 
+
+
+bim:SomaSUS rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Conceitos ;
+      rdfs:label  "SomaSUS"@pt  . 
+
+
+bim:SUS.Ocupação rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SomaSUS ;
+      rdfs:label  "SUS.Ocupação"@pt  . 
+
+
+bim:SUS.Ambientes rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SUS.Ocupação ;
+      rdfs:label  "SUS.Ambientes"@pt  . 
+
+
+bim:SUS.Area rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SUS.Ambientes ;
+      rdfs:label  "SUS.Area"@pt ;
+      bim:Definição   "Se refere a um ambiente não totalmente enclausurado."@pt ;
+      bim:Definición  "Se refiere a un entorno que no está totalmente enclaustrado."@es ;
+      bim:Definition  "It refers to an environment that is not totally cloistered."@en ;
+      bim:Natureza    "SUS.Ocupação"@pt ;
+      bim:Espécie     "SUS.Ambientes"@pt ;
+      bim:Tema        "SUS.Area"@pt ;
+      bim:Disciplina  "Hospitalar Público"@pt ;
+      bim:Chave       "Key-SUS-37"@pt ;
+      bim:CatRevit    "[ OST_Areas : OST_Rooms : OST_MEPSpaces : OST_MEPZone ]"   ;
+      bim:ClasseIfc   "[ IfcZone : IfcSpace ]"   ;
+      bim:ABNT        "[ 4A.43.04 ]"    . 
+
+
+bim:Conceitos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:BIM  . 
+
+
+bim:SomaSUS rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Conceitos ;
+      rdfs:label  "SomaSUS"@pt  . 
+
+
+bim:SUS.Ocupação rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SomaSUS ;
+      rdfs:label  "SUS.Ocupação"@pt  . 
+
+
+bim:SUS.Ambientes rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SUS.Ocupação ;
+      rdfs:label  "SUS.Ambientes"@pt  . 
+
+
+bim:SUS.Box rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SUS.Ambientes ;
+      rdfs:label  "SUS.Box"@pt ;
+      bim:Definição   "Se refere a um ambiente fechado e pequeno, normalmente para atender pacientes."@pt ;
+      bim:Definición  "Se refiere a un entorno cerrado y pequeño, generalmente para atender a los pacientes."@es ;
+      bim:Definition  "It refers to a closed and small environment, usually to serve patients."@en ;
+      bim:Natureza    "SUS.Ocupação"@pt ;
+      bim:Espécie     "SUS.Ambientes"@pt ;
+      bim:Tema        "SUS.Box"@pt ;
+      bim:Disciplina  "Hospitalar Público"@pt ;
+      bim:Chave       "Key-SUS-38"@pt ;
+      bim:CatRevit    "[ OST_Areas : OST_Rooms : OST_MEPSpaces : OST_MEPZone ]"   ;
+      bim:ClasseIfc   "[ IfcZone : IfcSpace ]"   ;
+      bim:ABNT        "[ 4A.43.04 ]"    . 
+
+
+bim:Conceitos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:BIM  . 
+
+
+bim:SomaSUS rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Conceitos ;
+      rdfs:label  "SomaSUS"@pt  . 
+
+
+bim:SUS.Ocupação rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SomaSUS ;
+      rdfs:label  "SUS.Ocupação"@pt  . 
+
+
+bim:SUS.Ambientes rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SUS.Ocupação ;
+      rdfs:label  "SUS.Ambientes"@pt  . 
+
+
+bim:SUS.Consultório rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SUS.Ambientes ;
+      rdfs:label  "SUS.Consultório"@pt ;
+      bim:Definição   "Se refere a um ambiente de tipo consultório médico."@pt ;
+      bim:Definición  "Se refiere a un entorno tipo consultorio médico."@es ;
+      bim:Definition  "It refers to a doctor's office-type environment."@en ;
+      bim:Natureza    "SUS.Ocupação"@pt ;
+      bim:Espécie     "SUS.Ambientes"@pt ;
+      bim:Tema        "SUS.Consultório"@pt ;
+      bim:Disciplina  "Hospitalar Público"@pt ;
+      bim:Chave       "Key-SUS-39"@pt ;
+      bim:CatRevit    "[ OST_Areas : OST_Rooms : OST_MEPSpaces : OST_MEPZone ]"   ;
+      bim:ClasseIfc   "[ IfcZone : IfcSpace ]"   ;
+      bim:ABNT        "[ 4A.43.04 ]"    . 
+
+
+bim:Conceitos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:BIM  . 
+
+
+bim:SomaSUS rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Conceitos ;
+      rdfs:label  "SomaSUS"@pt  . 
+
+
+bim:SUS.Ocupação rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SomaSUS ;
+      rdfs:label  "SUS.Ocupação"@pt  . 
+
+
+bim:SUS.Ambientes rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SUS.Ocupação ;
+      rdfs:label  "SUS.Ambientes"@pt  . 
+
+
+bim:SUS.Enfermaria rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SUS.Ambientes ;
+      rdfs:label  "SUS.Enfermaria"@pt ;
+      bim:Definição   "Se refere a um ambiente equipado para cumprir funcões de enfermaria."@pt ;
+      bim:Definición  "Se refiere a un entorno equipado para cumplir funciones de enfermería."@es ;
+      bim:Definition  "It refers to an environment equipped to fulfill ward functions."@en ;
+      bim:Natureza    "SUS.Ocupação"@pt ;
+      bim:Espécie     "SUS.Ambientes"@pt ;
+      bim:Tema        "SUS.Enfermaria"@pt ;
+      bim:Disciplina  "Hospitalar Público"@pt ;
+      bim:Chave       "Key-SUS-40"@pt ;
+      bim:CatRevit    "[ OST_Areas : OST_Rooms : OST_MEPSpaces : OST_MEPZone ]"   ;
+      bim:ClasseIfc   "[ IfcZone : IfcSpace ]"   ;
+      bim:ABNT        "[ 4A.43.04 ]"    . 
+
+
+bim:Conceitos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:BIM  . 
+
+
+bim:SomaSUS rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Conceitos ;
+      rdfs:label  "SomaSUS"@pt  . 
+
+
+bim:SUS.Ocupação rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SomaSUS ;
+      rdfs:label  "SUS.Ocupação"@pt  . 
+
+
+bim:SUS.Ambientes rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SUS.Ocupação ;
+      rdfs:label  "SUS.Ambientes"@pt  . 
+
+
+bim:SUS.Laboratório rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SUS.Ambientes ;
+      rdfs:label  "SUS.Laboratório"@pt ;
+      bim:Definição   "Se refere a um ambiente equipado para cumprir funcões laboratoriais."@pt ;
+      bim:Definición  "Se refiere a un entorno equipado para realizar funciones de laboratorio."@es ;
+      bim:Definition  "It refers to an environment equipped to perform laboratory functions."@en ;
+      bim:Natureza    "SUS.Ocupação"@pt ;
+      bim:Espécie     "SUS.Ambientes"@pt ;
+      bim:Tema        "SUS.Laboratório"@pt ;
+      bim:Disciplina  "Hospitalar Público"@pt ;
+      bim:Chave       "Key-SUS-41"@pt ;
+      bim:CatRevit    "[ OST_Areas : OST_Rooms : OST_MEPSpaces : OST_MEPZone ]"   ;
+      bim:ClasseIfc   "[ IfcZone : IfcSpace ]"   ;
+      bim:ABNT        "[ 4A.43.04 ]"    . 
+
+
+bim:Conceitos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:BIM  . 
+
+
+bim:SomaSUS rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Conceitos ;
+      rdfs:label  "SomaSUS"@pt  . 
+
+
+bim:SUS.Ocupação rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SomaSUS ;
+      rdfs:label  "SUS.Ocupação"@pt  . 
+
+
+bim:SUS.Ambientes rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SUS.Ocupação ;
+      rdfs:label  "SUS.Ambientes"@pt  . 
+
+
+bim:SUS.Piscina rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SUS.Ambientes ;
+      rdfs:label  "SUS.Piscina"@pt ;
+      bim:Definição   "Se refere a um ambiente fechado ou aberto para piscinas de tratamento médico."@pt ;
+      bim:Definición  "Se refiere a un entorno cerrado o abierto para piscinas de tratamiento médico."@es ;
+      bim:Definition  "It refers to a closed or open environment for medical treatment pools."@en ;
+      bim:Natureza    "SUS.Ocupação"@pt ;
+      bim:Espécie     "SUS.Ambientes"@pt ;
+      bim:Tema        "SUS.Piscina"@pt ;
+      bim:Disciplina  "Hospitalar Público"@pt ;
+      bim:Chave       "Key-SUS-42"@pt ;
+      bim:CatRevit    "[ OST_Areas : OST_Rooms : OST_MEPSpaces : OST_MEPZone ]"   ;
+      bim:ClasseIfc   "[ IfcZone : IfcSpace ]"   ;
+      bim:ABNT        "[ 4A.43.04 ]"    . 
+
+
+bim:Conceitos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:BIM  . 
+
+
+bim:SomaSUS rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Conceitos ;
+      rdfs:label  "SomaSUS"@pt  . 
+
+
+bim:SUS.Ocupação rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SomaSUS ;
+      rdfs:label  "SUS.Ocupação"@pt  . 
+
+
+bim:SUS.Ambientes rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SUS.Ocupação ;
+      rdfs:label  "SUS.Ambientes"@pt  . 
+
+
+bim:SUS.Posto rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SUS.Ambientes ;
+      rdfs:label  "SUS.Posto"@pt ;
+      bim:Definição   "Se refere a um posto de enfermagem associado a uma enfermaria."@pt ;
+      bim:Definición  "Se refiere a un puesto de enfermería asociado a una enfermería."@es ;
+      bim:Definition  "It refers to a nursing station associated with an infirmary."@en ;
+      bim:Natureza    "SUS.Ocupação"@pt ;
+      bim:Espécie     "SUS.Ambientes"@pt ;
+      bim:Tema        "SUS.Posto"@pt ;
+      bim:Disciplina  "Hospitalar Público"@pt ;
+      bim:Chave       "Key-SUS-43"@pt ;
+      bim:CatRevit    "[ OST_Areas : OST_Rooms : OST_MEPSpaces : OST_MEPZone ]"   ;
+      bim:ClasseIfc   "[ IfcZone : IfcSpace ]"   ;
+      bim:ABNT        "[ 4A.43.04 ]"    . 
+
+
+bim:Conceitos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:BIM  . 
+
+
+bim:SomaSUS rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Conceitos ;
+      rdfs:label  "SomaSUS"@pt  . 
+
+
+bim:SUS.Ocupação rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SomaSUS ;
+      rdfs:label  "SUS.Ocupação"@pt  . 
+
+
+bim:SUS.Ambientes rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SUS.Ocupação ;
+      rdfs:label  "SUS.Ambientes"@pt  . 
+
+
+bim:SUS.Quarto rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SUS.Ambientes ;
+      rdfs:label  "SUS.Quarto"@pt ;
+      bim:Definição   "Se refere a um quarto de internação."@pt ;
+      bim:Definición  "Se refiere a una sala de hospitalización."@es ;
+      bim:Definition  "It refers to a hospitalization room."@en ;
+      bim:Natureza    "SUS.Ocupação"@pt ;
+      bim:Espécie     "SUS.Ambientes"@pt ;
+      bim:Tema        "SUS.Quarto"@pt ;
+      bim:Disciplina  "Hospitalar Público"@pt ;
+      bim:Chave       "Key-SUS-44"@pt ;
+      bim:CatRevit    "[ OST_Areas : OST_Rooms : OST_MEPSpaces : OST_MEPZone ]"   ;
+      bim:ClasseIfc   "[ IfcZone : IfcSpace ]"   ;
+      bim:ABNT        "[ 4A.43.04 ]"    . 
+
+
+bim:Conceitos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:BIM  . 
+
+
+bim:SomaSUS rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Conceitos ;
+      rdfs:label  "SomaSUS"@pt  . 
+
+
+bim:SUS.Ocupação rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SomaSUS ;
+      rdfs:label  "SUS.Ocupação"@pt  . 
+
+
+bim:SUS.Ambientes rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SUS.Ocupação ;
+      rdfs:label  "SUS.Ambientes"@pt  . 
+
+
+bim:SUS.Sala rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SUS.Ambientes ;
+      rdfs:label  "SUS.Sala"@pt ;
+      bim:Definição   "Se refere a uma sala para funcionar como atendimento administrativo ou técnico."@pt ;
+      bim:Definición  "Se refiere a una sala para funcionar como servicio administrativo o técnico."@es ;
+      bim:Definition  "It refers to a room to function as administrative or technical service."@en ;
+      bim:Natureza    "SUS.Ocupação"@pt ;
+      bim:Espécie     "SUS.Ambientes"@pt ;
+      bim:Tema        "SUS.Sala"@pt ;
+      bim:Disciplina  "Hospitalar Público"@pt ;
+      bim:Chave       "Key-SUS-45"@pt ;
+      bim:CatRevit    "[ OST_Areas : OST_Rooms : OST_MEPSpaces : OST_MEPZone ]"   ;
+      bim:ClasseIfc   "[ IfcZone : IfcSpace ]"   ;
+      bim:ABNT        "[ 4A.43.04 ]"    . 
+
+
+bim:Conceitos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:BIM  . 
+
+
+bim:SomaSUS rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Conceitos ;
+      rdfs:label  "SomaSUS"@pt  . 
+
+
+bim:SUS.Ocupação rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SomaSUS ;
+      rdfs:label  "SUS.Ocupação"@pt  . 
+
+
+bim:SUS.Funcional rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SUS.Ocupação ;
+      rdfs:label  "SUS.Funcional"@pt  . 
+
+
+bim:SUS.Zoneamento rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SUS.Funcional ;
+      rdfs:label  "SUS.Zoneamento"@pt ;
+      bim:Definição   "Se refere a um zoneamento definido."@pt ;
+      bim:Definición  "Se refiere a una zonificación definida."@es ;
+      bim:Definition  "It refers to a defined zoning."@en ;
+      bim:Natureza    "SUS.Ocupação"@pt ;
+      bim:Espécie     "SUS.Funcional"@pt ;
+      bim:Tema        "SUS.Zoneamento"@pt ;
+      bim:Disciplina  "Hospitalar Público"@pt ;
+      bim:Chave       "Key-SUS-46"@pt ;
+      bim:CatRevit    "[ OST_Areas : OST_Rooms : OST_MEPSpaces : OST_MEPZone ]"   ;
+      bim:ClasseIfc   "[ IfcZone : IfcSpace ]"   ;
+      bim:ABNT        "[ 4A.43.04 ]"    . 
+
+
+bim:Conceitos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:BIM  . 
+
+
+bim:SomaSUS rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Conceitos ;
+      rdfs:label  "SomaSUS"@pt  . 
+
+
+bim:SUS.Ocupação rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SomaSUS ;
+      rdfs:label  "SUS.Ocupação"@pt  . 
+
+
+bim:SUS.Funcional rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SUS.Ocupação ;
+      rdfs:label  "SUS.Funcional"@pt  . 
+
+
+bim:SUS.Unidade.Funcional rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SUS.Funcional ;
+      rdfs:label  "SUS.Unidade.Funcional"@pt ;
+      bim:Definição   "São as Unidades funcionais do Sistema Único de Saúde do Brasil."@pt ;
+      bim:Definición  "Son las Unidades funcionales del Sistema Único de Salud Brasileño."@es ;
+      bim:Definition  "They are the functional units of the Unified Health System of Brazil."@en ;
+      bim:Natureza    "SUS.Ocupação"@pt ;
+      bim:Espécie     "SUS.Funcional"@pt ;
+      bim:Tema        "SUS.Unidade.Funcional"@pt ;
+      bim:Disciplina  "Hospitalar Público"@pt ;
+      bim:Chave       "Key-SUS-47"@pt ;
+      bim:CatRevit    "[ OST_Areas : OST_Rooms : OST_MEPSpaces : OST_MEPZone ]"   ;
+      bim:ClasseIfc   "[ IfcZone : IfcSpace ]"   ;
+      bim:ABNT        "[ 4U.74 ]"    . 
+
+
+bim:Conceitos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:BIM  . 
+
+
+bim:SomaSUS rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Conceitos ;
+      rdfs:label  "SomaSUS"@pt  . 
+
+
+bim:SUS.Ocupação rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SomaSUS ;
+      rdfs:label  "SUS.Ocupação"@pt  . 
+
+
+bim:SUS.Funcional rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SUS.Ocupação ;
+      rdfs:label  "SUS.Funcional"@pt  . 
+
+
+bim:SUS.Setor rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SUS.Funcional ;
+      rdfs:label  "SUS.Setor"@pt ;
+      bim:Definição   "São os Setores do Sistema Único de Saúde do Brasil."@pt ;
+      bim:Definición  "Son los Sectores del Sistema Único de Salud de Brasil."@es ;
+      bim:Definition  "They are the Sectors of the Unified Health System of Brazil."@en ;
+      bim:Natureza    "SUS.Ocupação"@pt ;
+      bim:Espécie     "SUS.Funcional"@pt ;
+      bim:Tema        "SUS.Setor"@pt ;
+      bim:Disciplina  "Hospitalar Público"@pt ;
+      bim:Chave       "Key-SUS-48"@pt ;
+      bim:CatRevit    "[ OST_Areas : OST_Rooms : OST_MEPSpaces : OST_MEPZone ]"   ;
+      bim:ClasseIfc   "[ IfcZone : IfcSpace ]"   ;
+      bim:ABNT        "[ 4U.74 ]"    . 
+
+
+bim:Conceitos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:BIM  . 
+
+
+bim:SomaSUS rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Conceitos ;
+      rdfs:label  "SomaSUS"@pt  . 
+
+
+bim:SUS.Assistência.Médica rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SomaSUS ;
+      rdfs:label  "SUS.Assistência.Médica"@pt  . 
+
+
+bim:SUS.Equipamentos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SUS.Assistência.Médica ;
+      rdfs:label  "SUS.Equipamentos"@pt  . 
+
+
+bim:SUS.Robot rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SUS.Equipamentos ;
+      rdfs:label  "SUS.Robot"@pt ;
+      bim:Definição   "Equipamentos médicos robóticos usados nos hospitais do Sistema Único de Saúde do Brasil."@pt ;
+      bim:Definición  "Equipo médico robótico utilizado en hospitales del Sistema Único de Salud de Brasil."@es ;
+      bim:Definition  "Robotic medical equipment used in hospitals of the Unified Health System of Brazil."@en ;
+      bim:Natureza    "SUS.Assistência.Médica"@pt ;
+      bim:Espécie     "SUS.Equipamentos"@pt ;
+      bim:Tema        "SUS.Robot"@pt ;
+      bim:Disciplina  "Hospitalar Público"@pt ;
+      bim:Chave       "Key-SUS-49"@pt ;
+      bim:CatRevit    "[ OST_MedicalEquipment : OST_NurseCallDevices ]"   ;
+      bim:ClasseIfc   "[ IfcMedicalDevice ]"   ;
+      bim:ABNT        "[ 2C.74 ]"    . 
+
+
+bim:Conceitos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:BIM  . 
+
+
+bim:SomaSUS rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Conceitos ;
+      rdfs:label  "SomaSUS"@pt  . 
+
+
+bim:SUS.Assistência.Médica rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SomaSUS ;
+      rdfs:label  "SUS.Assistência.Médica"@pt  . 
+
+
+bim:SUS.Equipamentos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SUS.Assistência.Médica ;
+      rdfs:label  "SUS.Equipamentos"@pt  . 
+
+
+bim:SUS.Equipamento rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SUS.Equipamentos ;
+      rdfs:label  "SUS.Equipamento"@pt ;
+      bim:Definição   "Equipamentos médicos convencionais usados nos hospitais do Sistema Único de Saúde do Brasil."@pt ;
+      bim:Definición  "Equipo médico convencional utilizado en hospitales del Sistema Único de Salud de Brasil."@es ;
+      bim:Definition  "Conventional medical equipment used in hospitals of the Brazilian Unified Health System."@en ;
+      bim:Natureza    "SUS.Assistência.Médica"@pt ;
+      bim:Espécie     "SUS.Equipamentos"@pt ;
+      bim:Tema        "SUS.Equipamento"@pt ;
+      bim:Disciplina  "Hospitalar Público"@pt ;
+      bim:Chave       "Key-SUS-50"@pt ;
+      bim:CatRevit    "[ OST_MedicalEquipment : OST_NurseCallDevices ]"   ;
+      bim:ClasseIfc   "[ IfcMedicalDevice ]"   ;
+      bim:ABNT        "[ 2C.74 ]"    . 
+
+
+bim:Conceitos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:BIM  . 
+
+
+bim:SomaSUS rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Conceitos ;
+      rdfs:label  "SomaSUS"@pt  . 
+
+
+bim:SUS.Assistência.Médica rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SomaSUS ;
+      rdfs:label  "SUS.Assistência.Médica"@pt  . 
+
+
+bim:SUS.Equipamentos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SUS.Assistência.Médica ;
+      rdfs:label  "SUS.Equipamentos"@pt  . 
+
+
+bim:SUS.Dispositivo rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SUS.Equipamentos ;
+      rdfs:label  "SUS.Dispositivo"@pt ;
+      bim:Definição   "Dispositivos médicos usados nos hospitais do Sistema Único de Saúde do Brasil."@pt ;
+      bim:Definición  "Dispositivo médico utilizados en hospitales del Sistema Único de Salud de Brasil."@es ;
+      bim:Definition  "Medical devices used in hospitals of the Brazilian Unified Health System."@en ;
+      bim:Natureza    "SUS.Assistência.Médica"@pt ;
+      bim:Espécie     "SUS.Equipamentos"@pt ;
+      bim:Tema        "SUS.Dispositivo"@pt ;
+      bim:Disciplina  "Hospitalar Público"@pt ;
+      bim:Chave       "Key-SUS-51"@pt ;
+      bim:CatRevit    "[ OST_MedicalEquipment : OST_NurseCallDevices ]"   ;
+      bim:ClasseIfc   "[ IfcMedicalDevice ]"   ;
+      bim:ABNT        "[ 2C.74 ]"    . 
+
+
+bim:Conceitos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:BIM  . 
+
+
+bim:SomaSUS rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Conceitos ;
+      rdfs:label  "SomaSUS"@pt  . 
+
+
+bim:SUS.Assistência.Médica rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SomaSUS ;
+      rdfs:label  "SUS.Assistência.Médica"@pt  . 
+
+
+bim:SUS.Equipamentos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SUS.Assistência.Médica ;
+      rdfs:label  "SUS.Equipamentos"@pt  . 
+
+
+bim:SUS.Instrumento rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SUS.Equipamentos ;
+      rdfs:label  "SUS.Instrumento"@pt ;
+      bim:Definição   "Instrumento médico usados nos hospitais do Sistema Único de Saúde do Brasil."@pt ;
+      bim:Definición  "Instrumento médico utilizados en hospitales del Sistema Único de Salud de Brasil."@es ;
+      bim:Definition  "Medical instrument used in hospitals of the Unified Health System of Brazil."@en ;
+      bim:Natureza    "SUS.Assistência.Médica"@pt ;
+      bim:Espécie     "SUS.Equipamentos"@pt ;
+      bim:Tema        "SUS.Instrumento"@pt ;
+      bim:Disciplina  "Hospitalar Público"@pt ;
+      bim:Chave       "Key-SUS-52"@pt ;
+      bim:CatRevit    "[ OST_MedicalEquipment : OST_NurseCallDevices ]"   ;
+      bim:ClasseIfc   "[ IfcMedicalDevice ]"   ;
+      bim:ABNT        "[ 2C.74 ]"    . 
+
+
+bim:Conceitos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:BIM  . 
+
+
+bim:SomaSUS rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Conceitos ;
+      rdfs:label  "SomaSUS"@pt  . 
+
+
+bim:SUS.Assistência.Médica rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SomaSUS ;
+      rdfs:label  "SUS.Assistência.Médica"@pt  . 
+
+
+bim:SUS.Equipamentos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SUS.Assistência.Médica ;
+      rdfs:label  "SUS.Equipamentos"@pt  . 
+
+
+bim:SUS.Mobília.de.Saúde rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SUS.Equipamentos ;
+      rdfs:label  "SUS.Mobília.de.Saúde"@pt ;
+      bim:Definição   "Mobiliários médicos usados nos hospitais do Sistema Único de Saúde do Brasil."@pt ;
+      bim:Definición  "Mobiliario médico utilizado en hospitales del Sistema Único de Salud de Brasil."@es ;
+      bim:Definition  "Medical furniture used in hospitals of the Unified Health System of Brazil."@en ;
+      bim:Natureza    "SUS.Assistência.Médica"@pt ;
+      bim:Espécie     "SUS.Equipamentos"@pt ;
+      bim:Tema        "SUS.Mobília.de.Saúde"@pt ;
+      bim:Disciplina  "Hospitalar Público"@pt ;
+      bim:Chave       "Key-SUS-53"@pt ;
+      bim:CatRevit    "[ OST_Furniture ]"   ;
+      bim:ClasseIfc   "[ IfcFurniture ]"   ;
+      bim:ABNT        "[ 2C.74 ]"    . 
+
+
+bim:Conceitos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:BIM  . 
+
+
+bim:SomaSUS rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Conceitos ;
+      rdfs:label  "SomaSUS"@pt  . 
+
+
+bim:SUS.Assistência.Médica rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SomaSUS ;
+      rdfs:label  "SUS.Assistência.Médica"@pt  . 
+
+
+bim:SUS.Hotelaria rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SUS.Assistência.Médica ;
+      rdfs:label  "SUS.Hotelaria"@pt  . 
+
+
+bim:SUS.Mobília rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SUS.Hotelaria ;
+      rdfs:label  "SUS.Mobília"@pt ;
+      bim:Definição   "Mobiliários médicos usados nos hospitais do Sistema Único de Saúde do Brasil."@pt ;
+      bim:Definición  "Mobiliario médico utilizado en hospitales del Sistema Único de Salud de Brasil."@es ;
+      bim:Definition  "Medical furniture used in hospitals of the Unified Health System of Brazil."@en ;
+      bim:Natureza    "SUS.Assistência.Médica"@pt ;
+      bim:Espécie     "SUS.Hotelaria"@pt ;
+      bim:Tema        "SUS.Mobília"@pt ;
+      bim:Disciplina  "Hospitalar Público"@pt ;
+      bim:Chave       "Key-SUS-54"@pt ;
+      bim:CatRevit    "[ OST_Furniture ]"   ;
+      bim:ClasseIfc   "[ IfcFurniture ]"   ;
+      bim:ABNT        "[ 2C.74 ]"    . 
+
+
+bim:Conceitos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:BIM  . 
+
+
+bim:SomaSUS rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Conceitos ;
+      rdfs:label  "SomaSUS"@pt  . 
+
+
+bim:SUS.Assistência.Médica rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SomaSUS ;
+      rdfs:label  "SUS.Assistência.Médica"@pt  . 
+
+
+bim:SUS.Hotelaria rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SUS.Assistência.Médica ;
+      rdfs:label  "SUS.Hotelaria"@pt  . 
+
+
+bim:SUS.Rouparia rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SUS.Hotelaria ;
+      rdfs:label  "SUS.Rouparia"@pt ;
+      bim:Definição   "Ropa de cama usada em hospitais do Sistema Único de Saúde do Brasil."@pt ;
+      bim:Definición  "Ropa de cama usada en hospitales del Sistema Único de Salud de Brasil."@es ;
+      bim:Definition  "Bed robe used in hospitals of the Unified Health System of Brazil."@en ;
+      bim:Natureza    "SUS.Assistência.Médica"@pt ;
+      bim:Espécie     "SUS.Hotelaria"@pt ;
+      bim:Tema        "SUS.Rouparia"@pt ;
+      bim:Disciplina  "Hospitalar Público"@pt ;
+      bim:Chave       "Key-SUS-55"@pt ;
+      bim:CatRevit    "[ OST_Furniture ]"   ;
+      bim:ClasseIfc   "[ IfcFurniture ]"   ;
+      bim:ABNT        "[ 2C.74 ]"    . 
+
+
+bim:Conceitos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:BIM  . 
+
+
+bim:SomaSUS rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Conceitos ;
+      rdfs:label  "SomaSUS"@pt  . 
+
+
+bim:SUS.Assistência.Médica rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SomaSUS ;
+      rdfs:label  "SUS.Assistência.Médica"@pt  . 
+
+
+bim:SUS.Hotelaria rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SUS.Assistência.Médica ;
+      rdfs:label  "SUS.Hotelaria"@pt  . 
+
+
+bim:SUS.Alimentação rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:SUS.Hotelaria ;
+      rdfs:label  "SUS.Alimentação"@pt ;
+      bim:Definição   "Elementos para alimentação usados em hospitais do Sistema Único de Saúde do Brasil."@pt ;
+      bim:Definición  "Elementos para alimentación usados en hospitales del Sistema Único de Salud de Brasil."@es ;
+      bim:Definition  "Elements for feeding used in hospitals of the Unified Health System of Brazil."@en ;
+      bim:Natureza    "SUS.Assistência.Médica"@pt ;
+      bim:Espécie     "SUS.Hotelaria"@pt ;
+      bim:Tema        "SUS.Alimentação"@pt ;
+      bim:Disciplina  "Hospitalar Público"@pt ;
+      bim:Chave       "Key-SUS-56"@pt ;
+      bim:CatRevit    "[ OST_Furniture ]"   ;
+      bim:ClasseIfc   "[ IfcFurniture ]"   ;
+      bim:ABNT        "[ 2C.74 ]"    . 
+
+
+bim:API rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:BIM  . 
+
+
+bim:API.Textuais rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:API ;
+      rdfs:label  "API.Textuais"@pt  . 
+
+
+bim:API.Macros rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:API.Textuais ;
+      rdfs:label  "API.Macros"@pt  . 
+
+
+bim:API.Macro rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:API.Macros ;
+      rdfs:label  "API.Macro"@pt  . 
+
+
+bim:Macro.Auxiliar rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:API.Macro ;
+      rdfs:label  "Macro.Auxiliar"@pt ;
+      bim:Definição   "Classe que define uma Função Auxiliar (helper) numa aplicação codificada textualmente."@pt ;
+      bim:Definición  "Clase que define una Función Auxiliar en una aplicación codificada en texto."@es ;
+      bim:Definition  "Class that defines a Helper Function in a text-coded application."@en ;
+      bim:Natureza    "API Plataforma"@pt ;
+      bim:Espécie     "API Macros"@pt ;
+      bim:Tema        "API Método"@pt ;
+      bim:Disciplina  "Automatização"@pt ;
+      bim:Chave       "Key-GER-57"@pt  . 
+
+
+bim:API rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:BIM  . 
+
+
+bim:API.Textuais rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:API ;
+      rdfs:label  "API.Textuais"@pt  . 
+
+
+bim:API.Macros rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:API.Textuais ;
+      rdfs:label  "API.Macros"@pt  . 
+
+
+bim:API.Macro rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:API.Macros ;
+      rdfs:label  "API.Macro"@pt  . 
+
+
+bim:Macro.Global rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:API.Macro ;
+      rdfs:label  "Macro.Global"@pt ;
+      bim:Definição   "Classe que define uma Função Global numa aplicação codificada textualmente."@pt ;
+      bim:Definición  "Clase que define una Función Global en una aplicación codificada en texto."@es ;
+      bim:Definition  "Class that defines a Global Function in a text-encoded application."@en ;
+      bim:Natureza    "API Plataforma"@pt ;
+      bim:Espécie     "API Macros"@pt ;
+      bim:Tema        "API Método"@pt ;
+      bim:Disciplina  "Automatização"@pt ;
+      bim:Chave       "Key-GER-58"@pt  . 
+
+
+bim:API rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:BIM  . 
+
+
+bim:API.Textuais rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:API ;
+      rdfs:label  "API.Textuais"@pt  . 
+
+
+bim:API.Macros rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:API.Textuais ;
+      rdfs:label  "API.Macros"@pt  . 
+
+
+bim:API.Macro rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:API.Macros ;
+      rdfs:label  "API.Macro"@pt  . 
+
+
+bim:Macro.Local rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:API.Macro ;
+      rdfs:label  "Macro.Local"@pt ;
+      bim:Definição   "Classe que define uma Função Local numa aplicação codificada textualmente."@pt ;
+      bim:Definición  "Clase que define una Función Local en una aplicación codificada en texto."@es ;
+      bim:Definition  "Class that defines a Local Function in a text-encoded application."@en ;
+      bim:Natureza    "API Plataforma"@pt ;
+      bim:Espécie     "API Macros"@pt ;
+      bim:Tema        "API Método"@pt ;
+      bim:Disciplina  "Automatização"@pt ;
+      bim:Chave       "Key-GER-59"@pt  . 
+
+
+bim:API rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:BIM  . 
+
+
+bim:API.Textuais rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:API ;
+      rdfs:label  "API.Textuais"@pt  . 
+
+
+bim:API.Métodos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:API.Textuais ;
+      rdfs:label  "API.Métodos"@pt  . 
+
+
+bim:API.Método rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:API.Métodos ;
+      rdfs:label  "API.Método"@pt  . 
+
+
+bim:Método.de.Filtragem rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:API.Método ;
+      rdfs:label  "Método.de.Filtragem"@pt ;
+      bim:Definição   "Classe que define um método que serve para filtrar objetos numa aplicação."@pt ;
+      bim:Definición  "Clase que define un método utilizado para filtrar objetos en una aplicación."@es ;
+      bim:Definition  "Class that defines a method used to filter objects in an application."@en ;
+      bim:Natureza    "API Plataforma"@pt ;
+      bim:Espécie     "API Macros"@pt ;
+      bim:Tema        "API Método"@pt ;
+      bim:Disciplina  "Automatização"@pt ;
+      bim:Chave       "Key-GER-60"@pt  . 
+
+
+bim:API rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:BIM  . 
+
+
+bim:API.Textuais rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:API ;
+      rdfs:label  "API.Textuais"@pt  . 
+
+
+bim:API.Métodos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:API.Textuais ;
+      rdfs:label  "API.Métodos"@pt  . 
+
+
+bim:API.Método rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:API.Métodos ;
+      rdfs:label  "API.Método"@pt  . 
+
+
+bim:Método.de.Seleção rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:API.Método ;
+      rdfs:label  "Método.de.Seleção"@pt ;
+      bim:Definição   "Classe que define um método que serve para selecionar objetos numa aplicação."@pt ;
+      bim:Definición  "Clase que define un método utilizado para seleccionar objetos en una aplicación."@es ;
+      bim:Definition  "Class that defines a method used to select objects in an application."@en ;
+      bim:Natureza    "API Plataforma"@pt ;
+      bim:Espécie     "API Macros"@pt ;
+      bim:Tema        "API Método"@pt ;
+      bim:Disciplina  "Automatização"@pt ;
+      bim:Chave       "Key-GER-61"@pt  . 
+
+
+bim:API rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:BIM  . 
+
+
+bim:API.Textuais rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:API ;
+      rdfs:label  "API.Textuais"@pt  . 
+
+
+bim:API.Métodos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:API.Textuais ;
+      rdfs:label  "API.Métodos"@pt  . 
+
+
+bim:API.Método rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:API.Métodos ;
+      rdfs:label  "API.Método"@pt  . 
+
+
+bim:Método.de.Modelagem rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:API.Método ;
+      rdfs:label  "Método.de.Modelagem"@pt ;
+      bim:Definição   "Classe que define um método que serve para modelar objetos numa aplicação."@pt ;
+      bim:Definición  "Clase que define un método utilizado para modelar objetos en una aplicación."@es ;
+      bim:Definition  "Class that defines a method used to model objects in an application."@en ;
+      bim:Natureza    "API Plataforma"@pt ;
+      bim:Espécie     "API Macros"@pt ;
+      bim:Tema        "API Método"@pt ;
+      bim:Disciplina  "Automatização"@pt ;
+      bim:Chave       "Key-GER-62"@pt  . 
+
+
+bim:API rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:BIM  . 
+
+
+bim:API.Textuais rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:API ;
+      rdfs:label  "API.Textuais"@pt  . 
+
+
+bim:API.Métodos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:API.Textuais ;
+      rdfs:label  "API.Métodos"@pt  . 
+
+
+bim:API.Método rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:API.Métodos ;
+      rdfs:label  "API.Método"@pt  . 
+
+
+bim:Método.de.Geometria rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:API.Método ;
+      rdfs:label  "Método.de.Geometria"@pt ;
+      bim:Definição   "Classe que define um método que serve para definir a geometria dos objetos numa aplicação."@pt ;
+      bim:Definición  "Clase que define un método utilizado para definir la geometría de objetos en una aplicación."@es ;
+      bim:Definition  "Class that defines a method used to define the geometry of objects in an application."@en ;
+      bim:Natureza    "API Plataforma"@pt ;
+      bim:Espécie     "API Macros"@pt ;
+      bim:Tema        "API Método"@pt ;
+      bim:Disciplina  "Automatização"@pt ;
+      bim:Chave       "Key-GER-63"@pt  . 
+
+
+bim:API rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:BIM  . 
+
+
+bim:API.Visuais rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:API ;
+      rdfs:label  "API.Visuais"@pt  . 
+
+
+bim:API.Métodos.Visuais rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:API.Visuais ;
+      rdfs:label  "API.Métodos.Visuais"@pt  . 
+
+
+bim:API.Método.Visual rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:API.Métodos.Visuais ;
+      rdfs:label  "API.Método.Visual"@pt  . 
+
+
+bim:Função.de.Código rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:API.Método.Visual ;
+      rdfs:label  "Função.de.Código"@pt ;
+      bim:Definição   "Classe que define um método visual em formato funcional."@pt ;
+      bim:Definición  "Clase que define un método visual en formato funcional."@es ;
+      bim:Definition  "Class that defines a visual method in functional format."@en ;
+      bim:Natureza    "API Plataforma"@pt ;
+      bim:Espécie     "API Macros Visuais"@pt ;
+      bim:Tema        "API Método Visual"@pt ;
+      bim:Disciplina  "Automatização"@pt ;
+      bim:Chave       "Key-GER-64"@pt  . 
+
+
+bim:API rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:BIM  . 
+
+
+bim:API.Visuais rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:API ;
+      rdfs:label  "API.Visuais"@pt  . 
+
+
+bim:API.Métodos.Visuais rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:API.Visuais ;
+      rdfs:label  "API.Métodos.Visuais"@pt  . 
+
+
+bim:API.Método.Visual rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:API.Métodos.Visuais ;
+      rdfs:label  "API.Método.Visual"@pt  . 
+
+
+bim:Bloco.de.Código rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:API.Método.Visual ;
+      rdfs:label  "Bloco.de.Código"@pt ;
+      bim:Definição   "Classe que define um método visual em um bloco de código."@pt ;
+      bim:Definición  "Clase que define un método visual en un bloque de código."@es ;
+      bim:Definition  "Class that defines a visual method in a code block."@en ;
+      bim:Natureza    "API Plataforma"@pt ;
+      bim:Espécie     "API Macros Visuais"@pt ;
+      bim:Tema        "API Método Visual"@pt ;
+      bim:Disciplina  "Automatização"@pt ;
+      bim:Chave       "Key-GER-64"@pt  . 
 
 
 bim:Conceitos rdf:type  owl:Class  ;
@@ -218,7 +2356,7 @@ bim:Norma rdf:type  owl:Class  ;
       bim:Espécie     "Jurídicos"@pt ;
       bim:Tema        "Atos Normativos"@pt ;
       bim:Disciplina  "Ecologia"@pt ;
-      bim:Chave       "Key-TSB-3"@pt  . 
+      bim:Chave       "Key-TSB-1"@pt  . 
 
 
 bim:Conceitos rdf:type  owl:Class  ;
@@ -250,7 +2388,7 @@ bim:Instrução.Normativa rdf:type  owl:Class  ;
       bim:Espécie     "Jurídicos"@pt ;
       bim:Tema        "Atos Normativos"@pt ;
       bim:Disciplina  "Ecologia"@pt ;
-      bim:Chave       "Key-TSB-4"@pt  . 
+      bim:Chave       "Key-TSB-2"@pt  . 
 
 
 bim:Conceitos rdf:type  owl:Class  ;
@@ -282,7 +2420,7 @@ bim:Regulamento rdf:type  owl:Class  ;
       bim:Espécie     "Jurídicos"@pt ;
       bim:Tema        "Atos Normativos"@pt ;
       bim:Disciplina  "Ecologia"@pt ;
-      bim:Chave       "Key-TSB-5"@pt  . 
+      bim:Chave       "Key-TSB-3"@pt  . 
 
 
 bim:Conceitos rdf:type  owl:Class  ;
@@ -314,7 +2452,7 @@ bim:Resolução rdf:type  owl:Class  ;
       bim:Espécie     "Jurídicos"@pt ;
       bim:Tema        "Atos Normativos"@pt ;
       bim:Disciplina  "Ecologia"@pt ;
-      bim:Chave       "Key-TSB-6"@pt  . 
+      bim:Chave       "Key-TSB-4"@pt  . 
 
 
 bim:Conceitos rdf:type  owl:Class  ;
@@ -346,7 +2484,7 @@ bim:Constituição.Nacional rdf:type  owl:Class  ;
       bim:Espécie     "Jurídicos"@pt ;
       bim:Tema        "Códigos"@pt ;
       bim:Disciplina  "Ecologia"@pt ;
-      bim:Chave       "Key-TSB-7"@pt  . 
+      bim:Chave       "Key-TSB-5"@pt  . 
 
 
 bim:Conceitos rdf:type  owl:Class  ;
@@ -378,7 +2516,7 @@ bim:Código.Penal rdf:type  owl:Class  ;
       bim:Espécie     "Jurídicos"@pt ;
       bim:Tema        "Códigos"@pt ;
       bim:Disciplina  "Ecologia"@pt ;
-      bim:Chave       "Key-TSB-8"@pt  . 
+      bim:Chave       "Key-TSB-6"@pt  . 
 
 
 bim:Conceitos rdf:type  owl:Class  ;
@@ -410,7 +2548,7 @@ bim:Código.Civil rdf:type  owl:Class  ;
       bim:Espécie     "Jurídicos"@pt ;
       bim:Tema        "Códigos"@pt ;
       bim:Disciplina  "Ecologia"@pt ;
-      bim:Chave       "Key-TSB-9"@pt  . 
+      bim:Chave       "Key-TSB-7"@pt  . 
 
 
 bim:Conceitos rdf:type  owl:Class  ;
@@ -442,7 +2580,7 @@ bim:Código.Florestal rdf:type  owl:Class  ;
       bim:Espécie     "Jurídicos"@pt ;
       bim:Tema        "Códigos"@pt ;
       bim:Disciplina  "Ecologia"@pt ;
-      bim:Chave       "Key-TSB-10"@pt  . 
+      bim:Chave       "Key-TSB-8"@pt  . 
 
 
 bim:Conceitos rdf:type  owl:Class  ;
@@ -474,7 +2612,7 @@ bim:Convenção.Internacional rdf:type  owl:Class  ;
       bim:Espécie     "Jurídicos"@pt ;
       bim:Tema        "Convenções"@pt ;
       bim:Disciplina  "Ecologia"@pt ;
-      bim:Chave       "Key-TSB-11"@pt  . 
+      bim:Chave       "Key-TSB-9"@pt  . 
 
 
 bim:Conceitos rdf:type  owl:Class  ;
@@ -506,7 +2644,7 @@ bim:Boa.Prática rdf:type  owl:Class  ;
       bim:Espécie     "Jurídicos"@pt ;
       bim:Tema        "Convenções"@pt ;
       bim:Disciplina  "Ecologia"@pt ;
-      bim:Chave       "Key-TSB-12"@pt  . 
+      bim:Chave       "Key-TSB-10"@pt  . 
 
 
 bim:Conceitos rdf:type  owl:Class  ;
@@ -538,7 +2676,7 @@ bim:Lei rdf:type  owl:Class  ;
       bim:Espécie     "Jurídicos"@pt ;
       bim:Tema        "Leis"@pt ;
       bim:Disciplina  "Ecologia"@pt ;
-      bim:Chave       "Key-TSB-13"@pt  . 
+      bim:Chave       "Key-TSB-11"@pt  . 
 
 
 bim:Conceitos rdf:type  owl:Class  ;
@@ -570,7 +2708,7 @@ bim:Decreto rdf:type  owl:Class  ;
       bim:Espécie     "Jurídicos"@pt ;
       bim:Tema        "Leis"@pt ;
       bim:Disciplina  "Ecologia"@pt ;
-      bim:Chave       "Key-TSB-14"@pt  . 
+      bim:Chave       "Key-TSB-12"@pt  . 
 
 
 bim:Conceitos rdf:type  owl:Class  ;
@@ -602,7 +2740,7 @@ bim:Sigla rdf:type  owl:Class  ;
       bim:Espécie     "Sustentabilidade TSB"@pt ;
       bim:Tema        "Siglas"@pt ;
       bim:Disciplina  "Ecologia"@pt ;
-      bim:Chave       "Key-TSB-15"@pt  . 
+      bim:Chave       "Key-TSB-13"@pt  . 
 
 
 bim:Conceitos rdf:type  owl:Class  ;
@@ -634,7 +2772,7 @@ bim:Apoiador rdf:type  owl:Class  ;
       bim:Espécie     "Sustentabilidade TSB"@pt ;
       bim:Tema        "Participantes"@pt ;
       bim:Disciplina  "Ecologia"@pt ;
-      bim:Chave       "Key-TSB-16"@pt  . 
+      bim:Chave       "Key-TSB-14"@pt  . 
 
 
 bim:Conceitos rdf:type  owl:Class  ;
@@ -666,7 +2804,7 @@ bim:Comitê.Consultor rdf:type  owl:Class  ;
       bim:Espécie     "Sustentabilidade TSB"@pt ;
       bim:Tema        "Participantes"@pt ;
       bim:Disciplina  "Ecologia"@pt ;
-      bim:Chave       "Key-TSB-17"@pt  . 
+      bim:Chave       "Key-TSB-15"@pt  . 
 
 
 bim:Conceitos rdf:type  owl:Class  ;
@@ -698,7 +2836,7 @@ bim:Comitê.Interinstitucional rdf:type  owl:Class  ;
       bim:Espécie     "Sustentabilidade TSB"@pt ;
       bim:Tema        "Participantes"@pt ;
       bim:Disciplina  "Ecologia"@pt ;
-      bim:Chave       "Key-TSB-18"@pt  . 
+      bim:Chave       "Key-TSB-16"@pt  . 
 
 
 bim:Conceitos rdf:type  owl:Class  ;
@@ -730,7 +2868,7 @@ bim:Nota rdf:type  owl:Class  ;
       bim:Espécie     "Sustentabilidade TSB"@pt ;
       bim:Tema        "Notas"@pt ;
       bim:Disciplina  "Ecologia"@pt ;
-      bim:Chave       "Key-TSB-19"@pt  . 
+      bim:Chave       "Key-TSB-17"@pt  . 
 
 
 bim:Conceitos rdf:type  owl:Class  ;
@@ -762,7 +2900,7 @@ bim:Condição rdf:type  owl:Class  ;
       bim:Espécie     "Sustentabilidade TSB"@pt ;
       bim:Tema        "Critérios"@pt ;
       bim:Disciplina  "Ecologia"@pt ;
-      bim:Chave       "Key-TSB-20"@pt  . 
+      bim:Chave       "Key-TSB-18"@pt  . 
 
 
 bim:Conceitos rdf:type  owl:Class  ;
@@ -794,7 +2932,7 @@ bim:Critério.Positivo rdf:type  owl:Class  ;
       bim:Espécie     "Sustentabilidade TSB"@pt ;
       bim:Tema        "Critérios"@pt ;
       bim:Disciplina  "Ecologia"@pt ;
-      bim:Chave       "Key-TSB-21"@pt  . 
+      bim:Chave       "Key-TSB-19"@pt  . 
 
 
 bim:Conceitos rdf:type  owl:Class  ;
@@ -826,7 +2964,7 @@ bim:Critério.NPS rdf:type  owl:Class  ;
       bim:Espécie     "Sustentabilidade TSB"@pt ;
       bim:Tema        "Critérios"@pt ;
       bim:Disciplina  "Ecologia"@pt ;
-      bim:Chave       "Key-TSB-22"@pt  . 
+      bim:Chave       "Key-TSB-20"@pt  . 
 
 
 bim:Conceitos rdf:type  owl:Class  ;
@@ -858,7 +2996,7 @@ bim:Método.de.Avaliação rdf:type  owl:Class  ;
       bim:Espécie     "Sustentabilidade TSB"@pt ;
       bim:Tema        "Critérios"@pt ;
       bim:Disciplina  "Ecologia"@pt ;
-      bim:Chave       "Key-TSB-23"@pt  . 
+      bim:Chave       "Key-TSB-21"@pt  . 
 
 
 bim:Conceitos rdf:type  owl:Class  ;
@@ -890,7 +3028,7 @@ bim:Risco rdf:type  owl:Class  ;
       bim:Espécie     "Sustentabilidade TSB"@pt ;
       bim:Tema        "Critérios"@pt ;
       bim:Disciplina  "Ecologia"@pt ;
-      bim:Chave       "Key-TSB-24"@pt  . 
+      bim:Chave       "Key-TSB-22"@pt  . 
 
 
 bim:Conceitos rdf:type  owl:Class  ;
@@ -922,7 +3060,7 @@ bim:Ameaça rdf:type  owl:Class  ;
       bim:Espécie     "Sustentabilidade TSB"@pt ;
       bim:Tema        "Critérios"@pt ;
       bim:Disciplina  "Ecologia"@pt ;
-      bim:Chave       "Key-TSB-25"@pt  . 
+      bim:Chave       "Key-TSB-23"@pt  . 
 
 
 bim:Conceitos rdf:type  owl:Class  ;
@@ -954,7 +3092,7 @@ bim:Certificação rdf:type  owl:Class  ;
       bim:Espécie     "Sustentabilidade TSB"@pt ;
       bim:Tema        "Critérios"@pt ;
       bim:Disciplina  "Ecologia"@pt ;
-      bim:Chave       "Key-TSB-26"@pt  . 
+      bim:Chave       "Key-TSB-24"@pt  . 
 
 
 bim:Conceitos rdf:type  owl:Class  ;
@@ -986,7 +3124,7 @@ bim:De.Edificio rdf:type  owl:Class  ;
       bim:Espécie     "Sustentabilidade TSB"@pt ;
       bim:Tema        "Tipificações"@pt ;
       bim:Disciplina  "Ecologia"@pt ;
-      bim:Chave       "Key-TSB-27"@pt  . 
+      bim:Chave       "Key-TSB-25"@pt  . 
 
 
 bim:Conceitos rdf:type  owl:Class  ;
@@ -1018,7 +3156,7 @@ bim:De.Empresa rdf:type  owl:Class  ;
       bim:Espécie     "Sustentabilidade TSB"@pt ;
       bim:Tema        "Tipificações"@pt ;
       bim:Disciplina  "Ecologia"@pt ;
-      bim:Chave       "Key-TSB-28"@pt  . 
+      bim:Chave       "Key-TSB-26"@pt  . 
 
 
 bim:Conceitos rdf:type  owl:Class  ;
@@ -1050,7 +3188,7 @@ bim:Eixo.Temático rdf:type  owl:Class  ;
       bim:Espécie     "Sustentabilidade TSB"@pt ;
       bim:Tema        "Temáticas"@pt ;
       bim:Disciplina  "Ecologia"@pt ;
-      bim:Chave       "Key-TSB-29"@pt  . 
+      bim:Chave       "Key-TSB-27"@pt  . 
 
 
 bim:Conceitos rdf:type  owl:Class  ;
@@ -1082,7 +3220,7 @@ bim:Área.Temática rdf:type  owl:Class  ;
       bim:Espécie     "Sustentabilidade TSB"@pt ;
       bim:Tema        "Temáticas"@pt ;
       bim:Disciplina  "Ecologia"@pt ;
-      bim:Chave       "Key-TSB-30"@pt  . 
+      bim:Chave       "Key-TSB-28"@pt  . 
 
 
 bim:Conceitos rdf:type  owl:Class  ;
@@ -1114,7 +3252,7 @@ bim:Setor rdf:type  owl:Class  ;
       bim:Espécie     "Sustentabilidade TSB"@pt ;
       bim:Tema        "Temáticas"@pt ;
       bim:Disciplina  "Ecologia"@pt ;
-      bim:Chave       "Key-TSB-31"@pt  . 
+      bim:Chave       "Key-TSB-29"@pt  . 
 
 
 bim:Conceitos rdf:type  owl:Class  ;
@@ -1146,7 +3284,7 @@ bim:Objetivo rdf:type  owl:Class  ;
       bim:Espécie     "Sustentabilidade TSB"@pt ;
       bim:Tema        "Objetivos"@pt ;
       bim:Disciplina  "Ecologia"@pt ;
-      bim:Chave       "Key-TSB-32"@pt  . 
+      bim:Chave       "Key-TSB-30"@pt  . 
 
 
 bim:Conceitos rdf:type  owl:Class  ;
@@ -1178,7 +3316,7 @@ bim:Objetivo.Estratégico rdf:type  owl:Class  ;
       bim:Espécie     "Sustentabilidade TSB"@pt ;
       bim:Tema        "Objetivos"@pt ;
       bim:Disciplina  "Ecologia"@pt ;
-      bim:Chave       "Key-TSB-33"@pt  . 
+      bim:Chave       "Key-TSB-31"@pt  . 
 
 
 bim:Conceitos rdf:type  owl:Class  ;
@@ -1210,7 +3348,7 @@ bim:Missão rdf:type  owl:Class  ;
       bim:Espécie     "Sustentabilidade TSB"@pt ;
       bim:Tema        "Princípios"@pt ;
       bim:Disciplina  "Ecologia"@pt ;
-      bim:Chave       "Key-TSB-34"@pt  . 
+      bim:Chave       "Key-TSB-32"@pt  . 
 
 
 bim:Conceitos rdf:type  owl:Class  ;
@@ -1242,7 +3380,7 @@ bim:Princípio rdf:type  owl:Class  ;
       bim:Espécie     "Sustentabilidade TSB"@pt ;
       bim:Tema        "Princípios"@pt ;
       bim:Disciplina  "Ecologia"@pt ;
-      bim:Chave       "Key-TSB-35"@pt  . 
+      bim:Chave       "Key-TSB-33"@pt  . 
 
 
 bim:Conceitos rdf:type  owl:Class  ;
@@ -1274,7 +3412,7 @@ bim:Diretriz rdf:type  owl:Class  ;
       bim:Espécie     "Sustentabilidade TSB"@pt ;
       bim:Tema        "Salvaguardas"@pt ;
       bim:Disciplina  "Ecologia"@pt ;
-      bim:Chave       "Key-TSB-36"@pt  . 
+      bim:Chave       "Key-TSB-34"@pt  . 
 
 
 bim:Conceitos rdf:type  owl:Class  ;
@@ -1306,7 +3444,7 @@ bim:Salvaguarda rdf:type  owl:Class  ;
       bim:Espécie     "Sustentabilidade TSB"@pt ;
       bim:Tema        "Salvaguardas"@pt ;
       bim:Disciplina  "Ecologia"@pt ;
-      bim:Chave       "Key-TSB-37"@pt  . 
+      bim:Chave       "Key-TSB-35"@pt  . 
 
 
 bim:Conceitos rdf:type  owl:Class  ;
@@ -1338,7 +3476,7 @@ bim:Indicador.Transversal rdf:type  owl:Class  ;
       bim:Espécie     "Sustentabilidade TSB"@pt ;
       bim:Tema        "Indicadores"@pt ;
       bim:Disciplina  "Ecologia"@pt ;
-      bim:Chave       "Key-TSB-38"@pt  . 
+      bim:Chave       "Key-TSB-36"@pt  . 
 
 
 bim:Conceitos rdf:type  owl:Class  ;
@@ -1370,7 +3508,7 @@ bim:Indicador.Setorial rdf:type  owl:Class  ;
       bim:Espécie     "Sustentabilidade TSB"@pt ;
       bim:Tema        "Indicadores"@pt ;
       bim:Disciplina  "Ecologia"@pt ;
-      bim:Chave       "Key-TSB-39"@pt  . 
+      bim:Chave       "Key-TSB-37"@pt  . 
 
 
 bim:Conceitos rdf:type  owl:Class  ;
@@ -1402,7 +3540,7 @@ bim:Indicador.PAES rdf:type  owl:Class  ;
       bim:Espécie     "Sustentabilidade TSB"@pt ;
       bim:Tema        "Indicadores"@pt ;
       bim:Disciplina  "Ecologia"@pt ;
-      bim:Chave       "Key-TSB-40"@pt  . 
+      bim:Chave       "Key-TSB-38"@pt  . 
 
 
 bim:Conceitos rdf:type  owl:Class  ;
@@ -1434,7 +3572,7 @@ bim:Atividade rdf:type  owl:Class  ;
       bim:Espécie     "Sustentabilidade TSB"@pt ;
       bim:Tema        "Atividades"@pt ;
       bim:Disciplina  "Ecologia"@pt ;
-      bim:Chave       "Key-TSB-41"@pt  . 
+      bim:Chave       "Key-TSB-39"@pt  . 
 
 
 bim:Conceitos rdf:type  owl:Class  ;
@@ -1466,7 +3604,7 @@ bim:Medida rdf:type  owl:Class  ;
       bim:Espécie     "Sustentabilidade TSB"@pt ;
       bim:Tema        "Atividades"@pt ;
       bim:Disciplina  "Ecologia"@pt ;
-      bim:Chave       "Key-TSB-42"@pt  . 
+      bim:Chave       "Key-TSB-40"@pt  . 
 
 
 bim:Conceitos rdf:type  owl:Class  ;
@@ -1498,7 +3636,7 @@ bim:Medida.Qualificada rdf:type  owl:Class  ;
       bim:Espécie     "Sustentabilidade TSB"@pt ;
       bim:Tema        "Atividades"@pt ;
       bim:Disciplina  "Ecologia"@pt ;
-      bim:Chave       "Key-TSB-43"@pt  . 
+      bim:Chave       "Key-TSB-41"@pt  . 
 
 
 bim:Conceitos rdf:type  owl:Class  ;
@@ -1530,7 +3668,7 @@ bim:Sistema.Estudado rdf:type  owl:Class  ;
       bim:Espécie     "Sustentabilidade TSB"@pt ;
       bim:Tema        "Sistemas"@pt ;
       bim:Disciplina  "Ecologia"@pt ;
-      bim:Chave       "Key-TSB-44"@pt  . 
+      bim:Chave       "Key-TSB-42"@pt  . 
 
 
 bim:Conceitos rdf:type  owl:Class  ;
@@ -1562,7 +3700,7 @@ bim:Atividade.Econômica rdf:type  owl:Class  ;
       bim:Espécie     "Econômicos CNAE"@pt ;
       bim:Tema        "Atividades Econômicas"@pt ;
       bim:Disciplina  "Ecologia"@pt ;
-      bim:Chave       "Key-TSB-45"@pt  . 
+      bim:Chave       "Key-TSB-43"@pt  . 
 
 
 bim:Conceitos rdf:type  owl:Class  ;
@@ -1594,7 +3732,7 @@ bim:Divisão.Econômica rdf:type  owl:Class  ;
       bim:Espécie     "Econômicos CNAE"@pt ;
       bim:Tema        "Atividades Econômicas"@pt ;
       bim:Disciplina  "Ecologia"@pt ;
-      bim:Chave       "Key-TSB-46"@pt  . 
+      bim:Chave       "Key-TSB-44"@pt  . 
 
 
 bim:Conceitos rdf:type  owl:Class  ;
@@ -1626,7 +3764,7 @@ bim:Grupo.Econômico rdf:type  owl:Class  ;
       bim:Espécie     "Econômicos CNAE"@pt ;
       bim:Tema        "Atividades Econômicas"@pt ;
       bim:Disciplina  "Ecologia"@pt ;
-      bim:Chave       "Key-TSB-47"@pt  . 
+      bim:Chave       "Key-TSB-45"@pt  . 
 
 
 bim:Conceitos rdf:type  owl:Class  ;
@@ -1658,167 +3796,7 @@ bim:Setor.Econômico rdf:type  owl:Class  ;
       bim:Espécie     "Econômicos CNAE"@pt ;
       bim:Tema        "Atividades Econômicas"@pt ;
       bim:Disciplina  "Ecologia"@pt ;
-      bim:Chave       "Key-TSB-48"@pt  . 
-
-
-bim:API rdf:type  owl:Class  ;
-      rdfs:subClassOf  bim:BIM  . 
-
-
-bim:API.Plataforma rdf:type  owl:Class  ;
-      rdfs:subClassOf  bim:API ;
-      rdfs:label  "API.Plataforma"@pt  . 
-
-
-bim:API.Macros rdf:type  owl:Class  ;
-      rdfs:subClassOf  bim:API.Plataforma ;
-      rdfs:label  "API.Macros"@pt  . 
-
-
-bim:API.Método rdf:type  owl:Class  ;
-      rdfs:subClassOf  bim:API.Macros ;
-      rdfs:label  "API Método"@pt  . 
-
-
-bim:Função.Auxiliar rdf:type  owl:Class  ;
-      rdfs:subClassOf  bim:API.Método ;
-      rdfs:label  "Função Auxiliar"@pt ;
-      bim:Definição   "Define uma Função Auxiliar (helper) numa aplicação"@pt ;
-      bim:Definición  "Define un Rol de Asistente en una aplicación"@es ;
-      bim:Definition  "Define a Helper Role in an application"@en ;
-      bim:Natureza    "API Plataforma"@pt ;
-      bim:Espécie     "API Macros"@pt ;
-      bim:Tema        "API Método"@pt ;
-      bim:Disciplina  "Ecologia"@pt ;
-      bim:Chave       "Key-TSB-49"@pt  . 
-
-
-bim:API rdf:type  owl:Class  ;
-      rdfs:subClassOf  bim:BIM  . 
-
-
-bim:API.Plataforma rdf:type  owl:Class  ;
-      rdfs:subClassOf  bim:API ;
-      rdfs:label  "API.Plataforma"@pt  . 
-
-
-bim:API.Macros rdf:type  owl:Class  ;
-      rdfs:subClassOf  bim:API.Plataforma ;
-      rdfs:label  "API.Macros"@pt  . 
-
-
-bim:API.Método rdf:type  owl:Class  ;
-      rdfs:subClassOf  bim:API.Macros ;
-      rdfs:label  "API Método"@pt  . 
-
-
-bim:Função.Global rdf:type  owl:Class  ;
-      rdfs:subClassOf  bim:API.Método ;
-      rdfs:label  "Função Global"@pt ;
-      bim:Definição   "Define uma Função Global numa aplicação"@pt ;
-      bim:Definición  "Define una función global en una aplicación"@es ;
-      bim:Definition  "Define a Global Role in an application"@en ;
-      bim:Natureza    "API Plataforma"@pt ;
-      bim:Espécie     "API Macros"@pt ;
-      bim:Tema        "API Método"@pt ;
-      bim:Disciplina  "Ecologia"@pt ;
-      bim:Chave       "Key-TSB-50"@pt  . 
-
-
-bim:API rdf:type  owl:Class  ;
-      rdfs:subClassOf  bim:BIM  . 
-
-
-bim:API.Plataforma rdf:type  owl:Class  ;
-      rdfs:subClassOf  bim:API ;
-      rdfs:label  "API.Plataforma"@pt  . 
-
-
-bim:API.Macros rdf:type  owl:Class  ;
-      rdfs:subClassOf  bim:API.Plataforma ;
-      rdfs:label  "API.Macros"@pt  . 
-
-
-bim:API.Método rdf:type  owl:Class  ;
-      rdfs:subClassOf  bim:API.Macros ;
-      rdfs:label  "API Método"@pt  . 
-
-
-bim:Função.Local rdf:type  owl:Class  ;
-      rdfs:subClassOf  bim:API.Método ;
-      rdfs:label  "Função Local"@pt ;
-      bim:Definição   "Define uma Função Local numa aplicação"@pt ;
-      bim:Definición  "Define un rol local en una aplicación"@es ;
-      bim:Definition  "Define a Local Role in an application"@en ;
-      bim:Natureza    "API Plataforma"@pt ;
-      bim:Espécie     "API Macros"@pt ;
-      bim:Tema        "API Método"@pt ;
-      bim:Disciplina  "Ecologia"@pt ;
-      bim:Chave       "Key-TSB-51"@pt  . 
-
-
-bim:API rdf:type  owl:Class  ;
-      rdfs:subClassOf  bim:BIM  . 
-
-
-bim:API.Plataforma rdf:type  owl:Class  ;
-      rdfs:subClassOf  bim:API ;
-      rdfs:label  "API.Plataforma"@pt  . 
-
-
-bim:API.Macros rdf:type  owl:Class  ;
-      rdfs:subClassOf  bim:API.Plataforma ;
-      rdfs:label  "API.Macros"@pt  . 
-
-
-bim:API.Método rdf:type  owl:Class  ;
-      rdfs:subClassOf  bim:API.Macros ;
-      rdfs:label  "API Método"@pt  . 
-
-
-bim:Função.Filtro rdf:type  owl:Class  ;
-      rdfs:subClassOf  bim:API.Método ;
-      rdfs:label  "Função Filtro"@pt ;
-      bim:Definição   "Define uma Função para filtrar objetos numa aplicação"@pt ;
-      bim:Definición  "Define una función para filtrar objetos en una aplicación"@es ;
-      bim:Definition  "Define a Function to filter objects in an application"@en ;
-      bim:Natureza    "API Plataforma"@pt ;
-      bim:Espécie     "API Macros"@pt ;
-      bim:Tema        "API Método"@pt ;
-      bim:Disciplina  "Ecologia"@pt ;
-      bim:Chave       "Key-TSB-52"@pt  . 
-
-
-bim:API rdf:type  owl:Class  ;
-      rdfs:subClassOf  bim:BIM  . 
-
-
-bim:API.Plataforma rdf:type  owl:Class  ;
-      rdfs:subClassOf  bim:API ;
-      rdfs:label  "API.Plataforma"@pt  . 
-
-
-bim:API.Macros.Visuais rdf:type  owl:Class  ;
-      rdfs:subClassOf  bim:API.Plataforma ;
-      rdfs:label  "API.Macros.Visuais"@pt  . 
-
-
-bim:API.Método.Visual rdf:type  owl:Class  ;
-      rdfs:subClassOf  bim:API.Macros.Visuais ;
-      rdfs:label  "API Método Visual"@pt  . 
-
-
-bim:Bloco.de.Código rdf:type  owl:Class  ;
-      rdfs:subClassOf  bim:API.Método.Visual ;
-      rdfs:label  "Bloco de Código"@pt ;
-      bim:Definição   "Define um Código escrito em sistemas de programação visual"@pt ;
-      bim:Definición  "Define código escrito en sistemas de programación visual"@es ;
-      bim:Definition  "Defines a Code written in visual programming systems"@en ;
-      bim:Natureza    "API Plataforma"@pt ;
-      bim:Espécie     "API Macros Visuais"@pt ;
-      bim:Tema        "API Método Visual"@pt ;
-      bim:Disciplina  "Ecologia"@pt ;
-      bim:Chave       "Key-TSB-53"@pt  . 
+      bim:Chave       "Key-TSB-46"@pt  . 
 
 #################################################################
 #     Indivíduos em Turtle                                       
@@ -30285,7 +32263,7 @@ bim:é.negar   rdf:type  owl:ObjectProperty ;
                     rdfs:subPropertyOf      bim:p.atuar ; 
                     rdfs:domain             bim:BIM ; 
                     rdfs:label              "Propriedade destinada a atuar: é.negar" ; 
-                    bim:Chave               "d.atuar.243" ; 
+                    bim:Chave               "d.atuar.244" ; 
                     bim:Ação                "Ação de atuar" ; 
                     bim:Definição           "Declara que o grupo contém ações, elementos ou parâmetros destinados a especificar os fluxos de operações de negociação."@pt ; 
                     bim:Definición          "Declara que el grupo contiene acciones, elementos o parámetros destinados a especificar los flujos de operaciones de negociación."@es ; bim:Definition          "Declare that the group contains actions, items or parameters intended to specify the flows of trading operations."@en ; 
@@ -30300,7 +32278,7 @@ bim:negar   rdf:type  owl:DatatypeProperty ;
                     rdfs:subPropertyOf      bim:d.atuar ; 
                     rdfs:range               [rdf:type rdfs:Datatype ; owl:unionOf ( rdfs:Literalxsd:string) ]  ; 
                     rdfs:label              " [rdf:type rdfs:Datatype ; owl:unionOf ( Dado para atuar: negar -- Formatado como (rdfs:Literalxsd:string)) ] " ; 
-                    bim:Chave               "d.atuar.243" ; 
+                    bim:Chave               "d.atuar.244" ; 
                     bim:Ação                "Ação de atuar" ; 
                     bim:Definição           "Declara que o grupo contém ações, elementos ou parâmetros destinados a especificar os fluxos de operações de negociação."@pt ; 
                     bim:Definición          "Declara que el grupo contiene acciones, elementos o parámetros destinados a especificar los flujos de operaciones de negociación."@es ; bim:Definition          "Declare that the group contains actions, items or parameters intended to specify the flows of trading operations."@en ; . 
@@ -30314,7 +32292,7 @@ bim:é.nomear   rdf:type  owl:ObjectProperty ;
                     rdfs:subPropertyOf      bim:p.atuar ; 
                     rdfs:domain             bim:BIM ; 
                     rdfs:label              "Propriedade destinada a atuar: é.nomear" ; 
-                    bim:Chave               "d.atuar.245" ; 
+                    bim:Chave               "d.atuar.246" ; 
                     bim:Ação                "Ação de atuar" ; 
                     bim:Definição           "Declara que o grupo contém ações, elementos ou parâmetros destinados a dar nome a objetos ou pessoas."@pt ; 
                     bim:Definición          "Declara que el grupo contiene acciones, elementos o parámetros destinados a nombrar objetos o personas."@es ; bim:Definition          "Declare that the group contains actions, elements, or parameters intended to name objects or people."@en ; 
@@ -30329,7 +32307,7 @@ bim:nomear   rdf:type  owl:DatatypeProperty ;
                     rdfs:subPropertyOf      bim:d.atuar ; 
                     rdfs:range               [rdf:type rdfs:Datatype ; owl:unionOf ( rdfs:Literalxsd:string) ]  ; 
                     rdfs:label              " [rdf:type rdfs:Datatype ; owl:unionOf ( Dado para atuar: nomear -- Formatado como (rdfs:Literalxsd:string)) ] " ; 
-                    bim:Chave               "d.atuar.245" ; 
+                    bim:Chave               "d.atuar.246" ; 
                     bim:Ação                "Ação de atuar" ; 
                     bim:Definição           "Declara que o grupo contém ações, elementos ou parâmetros destinados a dar nome a objetos ou pessoas."@pt ; 
                     bim:Definición          "Declara que el grupo contiene acciones, elementos o parámetros destinados a nombrar objetos o personas."@es ; bim:Definition          "Declare that the group contains actions, elements, or parameters intended to name objects or people."@en ; . 
@@ -30343,7 +32321,7 @@ bim:é.pagar   rdf:type  owl:ObjectProperty ;
                     rdfs:subPropertyOf      bim:p.atuar ; 
                     rdfs:domain             bim:BIM ; 
                     rdfs:label              "Propriedade destinada a atuar: é.pagar" ; 
-                    bim:Chave               "d.atuar.251" ; 
+                    bim:Chave               "d.atuar.252" ; 
                     bim:Ação                "Ação de atuar" ; 
                     bim:Definição           "Declara que o grupo contém ações, elementos ou parâmetros destinados a especificar os fluxos de pagamentos."@pt ; 
                     bim:Definición          "Declara que el grupo contiene acciones, elementos o parámetros destinados a especificar flujos de pago."@es ; bim:Definition          "Declare that the group contains actions, elements, or parameters intended to specify payment flows."@en ; 
@@ -30358,7 +32336,7 @@ bim:pagar   rdf:type  owl:DatatypeProperty ;
                     rdfs:subPropertyOf      bim:d.atuar ; 
                     rdfs:range               [rdf:type rdfs:Datatype ; owl:unionOf ( rdfs:Literalxsd:string) ]  ; 
                     rdfs:label              " [rdf:type rdfs:Datatype ; owl:unionOf ( Dado para atuar: pagar -- Formatado como (rdfs:Literalxsd:string)) ] " ; 
-                    bim:Chave               "d.atuar.251" ; 
+                    bim:Chave               "d.atuar.252" ; 
                     bim:Ação                "Ação de atuar" ; 
                     bim:Definição           "Declara que o grupo contém ações, elementos ou parâmetros destinados a especificar os fluxos de pagamentos."@pt ; 
                     bim:Definición          "Declara que el grupo contiene acciones, elementos o parámetros destinados a especificar flujos de pago."@es ; bim:Definition          "Declare that the group contains actions, elements, or parameters intended to specify payment flows."@en ; . 
@@ -30372,7 +32350,7 @@ bim:é.pedir   rdf:type  owl:ObjectProperty ;
                     rdfs:subPropertyOf      bim:p.atuar ; 
                     rdfs:domain             bim:BIM ; 
                     rdfs:label              "Propriedade destinada a atuar: é.pedir" ; 
-                    bim:Chave               "d.atuar.254" ; 
+                    bim:Chave               "d.atuar.255" ; 
                     bim:Ação                "Ação de atuar" ; 
                     bim:Definição           "Declara que o grupo contém ações, elementos ou parâmetros destinados a efetuar pedidos."@pt ; 
                     bim:Definición          "Declara que el grupo contiene acciones, elementos o parámetros destinados a efectuar pedidos."@es ; bim:Definition          "Declare that the group contains actions, elements, or parameters intended to make requests."@en ; 
@@ -30387,7 +32365,7 @@ bim:pedir   rdf:type  owl:DatatypeProperty ;
                     rdfs:subPropertyOf      bim:d.atuar ; 
                     rdfs:range               [rdf:type rdfs:Datatype ; owl:unionOf ( rdfs:Literalxsd:string) ]  ; 
                     rdfs:label              " [rdf:type rdfs:Datatype ; owl:unionOf ( Dado para atuar: pedir -- Formatado como (rdfs:Literalxsd:string)) ] " ; 
-                    bim:Chave               "d.atuar.254" ; 
+                    bim:Chave               "d.atuar.255" ; 
                     bim:Ação                "Ação de atuar" ; 
                     bim:Definição           "Declara que o grupo contém ações, elementos ou parâmetros destinados a efetuar pedidos."@pt ; 
                     bim:Definición          "Declara que el grupo contiene acciones, elementos o parámetros destinados a efectuar pedidos."@es ; bim:Definition          "Declare that the group contains actions, elements, or parameters intended to make requests."@en ; . 
@@ -30401,7 +32379,7 @@ bim:é.permitir   rdf:type  owl:ObjectProperty ;
                     rdfs:subPropertyOf      bim:p.atuar ; 
                     rdfs:domain             bim:BIM ; 
                     rdfs:label              "Propriedade destinada a atuar: é.permitir" ; 
-                    bim:Chave               "d.atuar.257" ; 
+                    bim:Chave               "d.atuar.258" ; 
                     bim:Ação                "Ação de atuar" ; 
                     bim:Definição           "Declara que o grupo contém ações, elementos ou parâmetros destinados a especificar permissões necessárias outorgadas por autorizades."@pt ; 
                     bim:Definición          "Declara que el grupo contiene acciones, elementos o parámetros destinados a especificar permisos necesarios concedidos por los autores."@es ; bim:Definition          "Declare that the group contains actions, elements, or parameters intended to specify necessary permissions granted by authors."@en ; 
@@ -30416,7 +32394,7 @@ bim:permitir   rdf:type  owl:DatatypeProperty ;
                     rdfs:subPropertyOf      bim:d.atuar ; 
                     rdfs:range               [rdf:type rdfs:Datatype ; owl:unionOf ( rdfs:Literalxsd:string) ]  ; 
                     rdfs:label              " [rdf:type rdfs:Datatype ; owl:unionOf ( Dado para atuar: permitir -- Formatado como (rdfs:Literalxsd:string)) ] " ; 
-                    bim:Chave               "d.atuar.257" ; 
+                    bim:Chave               "d.atuar.258" ; 
                     bim:Ação                "Ação de atuar" ; 
                     bim:Definição           "Declara que o grupo contém ações, elementos ou parâmetros destinados a especificar permissões necessárias outorgadas por autorizades."@pt ; 
                     bim:Definición          "Declara que el grupo contiene acciones, elementos o parámetros destinados a especificar permisos necesarios concedidos por los autores."@es ; bim:Definition          "Declare that the group contains actions, elements, or parameters intended to specify necessary permissions granted by authors."@en ; . 
@@ -30430,7 +32408,7 @@ bim:é.planejar   rdf:type  owl:ObjectProperty ;
                     rdfs:subPropertyOf      bim:p.atuar ; 
                     rdfs:domain             bim:BIM ; 
                     rdfs:label              "Propriedade destinada a atuar: é.planejar" ; 
-                    bim:Chave               "d.atuar.260" ; 
+                    bim:Chave               "d.atuar.261" ; 
                     bim:Ação                "Ação de atuar" ; 
                     bim:Definição           "Declara que o grupo contém ações, elementos ou parâmetros destinados a especificar os fluxos de planejamento de eventos."@pt ; 
                     bim:Definición          "Declara que el grupo contiene acciones, elementos o parámetros destinados a especificar flujos de planificación de eventos."@es ; bim:Definition          "Declare that the group contains actions, elements, or parameters intended to specify event planning flows."@en ; 
@@ -30445,7 +32423,7 @@ bim:planejar   rdf:type  owl:DatatypeProperty ;
                     rdfs:subPropertyOf      bim:d.atuar ; 
                     rdfs:range               [rdf:type rdfs:Datatype ; owl:unionOf ( rdfs:Literalxsd:string) ]  ; 
                     rdfs:label              " [rdf:type rdfs:Datatype ; owl:unionOf ( Dado para atuar: planejar -- Formatado como (rdfs:Literalxsd:string)) ] " ; 
-                    bim:Chave               "d.atuar.260" ; 
+                    bim:Chave               "d.atuar.261" ; 
                     bim:Ação                "Ação de atuar" ; 
                     bim:Definição           "Declara que o grupo contém ações, elementos ou parâmetros destinados a especificar os fluxos de planejamento de eventos."@pt ; 
                     bim:Definición          "Declara que el grupo contiene acciones, elementos o parámetros destinados a especificar flujos de planificación de eventos."@es ; bim:Definition          "Declare that the group contains actions, elements, or parameters intended to specify event planning flows."@en ; . 
@@ -30459,7 +32437,7 @@ bim:é.plantar   rdf:type  owl:ObjectProperty ;
                     rdfs:subPropertyOf      bim:p.atuar ; 
                     rdfs:domain             bim:BIM ; 
                     rdfs:label              "Propriedade destinada a atuar: é.plantar" ; 
-                    bim:Chave               "d.atuar.261" ; 
+                    bim:Chave               "d.atuar.262" ; 
                     bim:Ação                "Ação de atuar" ; 
                     bim:Definição           "Declara que o grupo contém ações, elementos ou parâmetros destinados a especificar operações de plantios em projetos paisagísticos."@pt ; 
                     bim:Definición          "Declara que el grupo contiene acciones, elementos o parámetros destinados a especificar operaciones de plantación en proyectos paisajísticos."@es ; bim:Definition          "Declare that the group contains actions, elements or parameters intended to specify planting operations in landscape projects."@en ; 
@@ -30474,7 +32452,7 @@ bim:plantar   rdf:type  owl:DatatypeProperty ;
                     rdfs:subPropertyOf      bim:d.atuar ; 
                     rdfs:range               [rdf:type rdfs:Datatype ; owl:unionOf ( rdfs:Literalxsd:string) ]  ; 
                     rdfs:label              " [rdf:type rdfs:Datatype ; owl:unionOf ( Dado para atuar: plantar -- Formatado como (rdfs:Literalxsd:string)) ] " ; 
-                    bim:Chave               "d.atuar.261" ; 
+                    bim:Chave               "d.atuar.262" ; 
                     bim:Ação                "Ação de atuar" ; 
                     bim:Definição           "Declara que o grupo contém ações, elementos ou parâmetros destinados a especificar operações de plantios em projetos paisagísticos."@pt ; 
                     bim:Definición          "Declara que el grupo contiene acciones, elementos o parámetros destinados a especificar operaciones de plantación en proyectos paisajísticos."@es ; bim:Definition          "Declare that the group contains actions, elements or parameters intended to specify planting operations in landscape projects."@en ; . 
@@ -30488,7 +32466,7 @@ bim:é.posicionar   rdf:type  owl:ObjectProperty ;
                     rdfs:subPropertyOf      bim:p.atuar ; 
                     rdfs:domain             bim:BIM ; 
                     rdfs:label              "Propriedade destinada a atuar: é.posicionar" ; 
-                    bim:Chave               "d.atuar.262" ; 
+                    bim:Chave               "d.atuar.263" ; 
                     bim:Ação                "Ação de atuar" ; 
                     bim:Definição           "Declara que o grupo contém ações, elementos ou parâmetros destinados a especificar o posicionamento relativo dos elementos."@pt ; 
                     bim:Definición          "Declara que el grupo contiene acciones, elementos o parámetros destinados a especificar la colocación relativa de los elementos."@es ; bim:Definition          "Declare that the group contains actions, elements, or parameters intended to specify the relative placement of elements."@en ; 
@@ -30503,7 +32481,7 @@ bim:posicionar   rdf:type  owl:DatatypeProperty ;
                     rdfs:subPropertyOf      bim:d.atuar ; 
                     rdfs:range               [rdf:type rdfs:Datatype ; owl:unionOf ( rdfs:Literalxsd:string) ]  ; 
                     rdfs:label              " [rdf:type rdfs:Datatype ; owl:unionOf ( Dado para atuar: posicionar -- Formatado como (rdfs:Literalxsd:string)) ] " ; 
-                    bim:Chave               "d.atuar.262" ; 
+                    bim:Chave               "d.atuar.263" ; 
                     bim:Ação                "Ação de atuar" ; 
                     bim:Definição           "Declara que o grupo contém ações, elementos ou parâmetros destinados a especificar o posicionamento relativo dos elementos."@pt ; 
                     bim:Definición          "Declara que el grupo contiene acciones, elementos o parámetros destinados a especificar la colocación relativa de los elementos."@es ; bim:Definition          "Declare that the group contains actions, elements, or parameters intended to specify the relative placement of elements."@en ; . 
@@ -30517,7 +32495,7 @@ bim:é.predimensionar   rdf:type  owl:ObjectProperty ;
                     rdfs:subPropertyOf      bim:p.atuar ; 
                     rdfs:domain             bim:BIM ; 
                     rdfs:label              "Propriedade destinada a atuar: é.predimensionar" ; 
-                    bim:Chave               "d.atuar.263" ; 
+                    bim:Chave               "d.atuar.264" ; 
                     bim:Ação                "Ação de atuar" ; 
                     bim:Definição           "Declara que o grupo contém ações, elementos ou parâmetros destinados a realizar o predimensionamento de elementos."@pt ; 
                     bim:Definición          "Declara que el grupo contiene acciones, elementos o parámetros destinados a realizar el predimensionamiento de elementos."@es ; bim:Definition          "Declare that the group contains actions, elements, or parameters intended to perform element presizing."@en ; 
@@ -30532,7 +32510,7 @@ bim:predimensionar   rdf:type  owl:DatatypeProperty ;
                     rdfs:subPropertyOf      bim:d.atuar ; 
                     rdfs:range               [rdf:type rdfs:Datatype ; owl:unionOf ( rdfs:Literalxsd:string) ]  ; 
                     rdfs:label              " [rdf:type rdfs:Datatype ; owl:unionOf ( Dado para atuar: predimensionar -- Formatado como (rdfs:Literalxsd:string)) ] " ; 
-                    bim:Chave               "d.atuar.263" ; 
+                    bim:Chave               "d.atuar.264" ; 
                     bim:Ação                "Ação de atuar" ; 
                     bim:Definição           "Declara que o grupo contém ações, elementos ou parâmetros destinados a realizar o predimensionamento de elementos."@pt ; 
                     bim:Definición          "Declara que el grupo contiene acciones, elementos o parámetros destinados a realizar el predimensionamiento de elementos."@es ; bim:Definition          "Declare that the group contains actions, elements, or parameters intended to perform element presizing."@en ; . 
@@ -30546,7 +32524,7 @@ bim:é.projetar   rdf:type  owl:ObjectProperty ;
                     rdfs:subPropertyOf      bim:p.atuar ; 
                     rdfs:domain             bim:BIM ; 
                     rdfs:label              "Propriedade destinada a atuar: é.projetar" ; 
-                    bim:Chave               "d.atuar.269" ; 
+                    bim:Chave               "d.atuar.270" ; 
                     bim:Ação                "Ação de atuar" ; 
                     bim:Definição           "Declara que o grupo contém ações, elementos ou parâmetros destinados a especificar os fluxos projetuais."@pt ; 
                     bim:Definición          "Declara que el grupo contiene acciones, elementos o parámetros destinados a especificar los flujos de diseño."@es ; bim:Definition          "Declare that the group contains actions, elements, or parameters intended to specify the design flows."@en ; 
@@ -30561,7 +32539,7 @@ bim:projetar   rdf:type  owl:DatatypeProperty ;
                     rdfs:subPropertyOf      bim:d.atuar ; 
                     rdfs:range               [rdf:type rdfs:Datatype ; owl:unionOf ( rdfs:Literalxsd:string) ]  ; 
                     rdfs:label              " [rdf:type rdfs:Datatype ; owl:unionOf ( Dado para atuar: projetar -- Formatado como (rdfs:Literalxsd:string)) ] " ; 
-                    bim:Chave               "d.atuar.269" ; 
+                    bim:Chave               "d.atuar.270" ; 
                     bim:Ação                "Ação de atuar" ; 
                     bim:Definição           "Declara que o grupo contém ações, elementos ou parâmetros destinados a especificar os fluxos projetuais."@pt ; 
                     bim:Definición          "Declara que el grupo contiene acciones, elementos o parámetros destinados a especificar los flujos de diseño."@es ; bim:Definition          "Declare that the group contains actions, elements, or parameters intended to specify the design flows."@en ; . 
@@ -30575,7 +32553,7 @@ bim:é.resistir   rdf:type  owl:ObjectProperty ;
                     rdfs:subPropertyOf      bim:p.atuar ; 
                     rdfs:domain             bim:BIM ; 
                     rdfs:label              "Propriedade destinada a atuar: é.resistir" ; 
-                    bim:Chave               "d.atuar.282" ; 
+                    bim:Chave               "d.atuar.283" ; 
                     bim:Ação                "Ação de atuar" ; 
                     bim:Definição           "Declara que o grupo contém ações, elementos ou parâmetros destinados a especificar a resistência de elementos estruturais."@pt ; 
                     bim:Definición          "Declara que el grupo contiene acciones, elementos o parámetros destinados a especificar la resistencia de los elementos estructurales."@es ; bim:Definition          "Declare that the group contains actions, elements, or parameters intended to specify the strength of structural elements."@en ; 
@@ -30590,7 +32568,7 @@ bim:resistir   rdf:type  owl:DatatypeProperty ;
                     rdfs:subPropertyOf      bim:d.atuar ; 
                     rdfs:range               [rdf:type rdfs:Datatype ; owl:unionOf ( rdfs:Literalxsd:string) ]  ; 
                     rdfs:label              " [rdf:type rdfs:Datatype ; owl:unionOf ( Dado para atuar: resistir -- Formatado como (rdfs:Literalxsd:string)) ] " ; 
-                    bim:Chave               "d.atuar.282" ; 
+                    bim:Chave               "d.atuar.283" ; 
                     bim:Ação                "Ação de atuar" ; 
                     bim:Definição           "Declara que o grupo contém ações, elementos ou parâmetros destinados a especificar a resistência de elementos estruturais."@pt ; 
                     bim:Definición          "Declara que el grupo contiene acciones, elementos o parámetros destinados a especificar la resistencia de los elementos estructurales."@es ; bim:Definition          "Declare that the group contains actions, elements, or parameters intended to specify the strength of structural elements."@en ; . 
@@ -30604,7 +32582,7 @@ bim:é.solicitar   rdf:type  owl:ObjectProperty ;
                     rdfs:subPropertyOf      bim:p.atuar ; 
                     rdfs:domain             bim:BIM ; 
                     rdfs:label              "Propriedade destinada a atuar: é.solicitar" ; 
-                    bim:Chave               "d.atuar.293" ; 
+                    bim:Chave               "d.atuar.294" ; 
                     bim:Ação                "Ação de atuar" ; 
                     bim:Definição           "Declara que o grupo contém ações, elementos ou parâmetros destinados a especificar ações de solicitação."@pt ; 
                     bim:Definición          "Declara que el grupo contiene acciones, elementos o parámetros destinados a especificar acciones de solicitación."@es ; bim:Definition          "Declare that the group contains actions, elements, or parameters intended to specify actions of requesting."@en ; 
@@ -30619,7 +32597,7 @@ bim:solicitar   rdf:type  owl:DatatypeProperty ;
                     rdfs:subPropertyOf      bim:d.atuar ; 
                     rdfs:range               [rdf:type rdfs:Datatype ; owl:unionOf ( rdfs:Literalxsd:string) ]  ; 
                     rdfs:label              " [rdf:type rdfs:Datatype ; owl:unionOf ( Dado para atuar: solicitar -- Formatado como (rdfs:Literalxsd:string)) ] " ; 
-                    bim:Chave               "d.atuar.293" ; 
+                    bim:Chave               "d.atuar.294" ; 
                     bim:Ação                "Ação de atuar" ; 
                     bim:Definição           "Declara que o grupo contém ações, elementos ou parâmetros destinados a especificar ações de solicitação."@pt ; 
                     bim:Definición          "Declara que el grupo contiene acciones, elementos o parámetros destinados a especificar acciones de solicitación."@es ; bim:Definition          "Declare that the group contains actions, elements, or parameters intended to specify actions of requesting."@en ; . 
@@ -30633,7 +32611,7 @@ bim:é.suportar   rdf:type  owl:ObjectProperty ;
                     rdfs:subPropertyOf      bim:p.atuar ; 
                     rdfs:domain             bim:BIM ; 
                     rdfs:label              "Propriedade destinada a atuar: é.suportar" ; 
-                    bim:Chave               "d.atuar.297" ; 
+                    bim:Chave               "d.atuar.298" ; 
                     bim:Ação                "Ação de atuar" ; 
                     bim:Definição           "Declara que o grupo contém ações, elementos ou parâmetros destinados a especificar elementos de suporte estrutural e não estrutural."@pt ; 
                     bim:Definición          "Declara que el grupo contiene acciones, elementos o parámetros destinados a especificar elementos de soporte estructurales y no estructurales."@es ; bim:Definition          "Declare that the group contains actions, elements, or parameters intended to specify structural and non-structural support elements."@en ; 
@@ -30648,7 +32626,7 @@ bim:suportar   rdf:type  owl:DatatypeProperty ;
                     rdfs:subPropertyOf      bim:d.atuar ; 
                     rdfs:range               [rdf:type rdfs:Datatype ; owl:unionOf ( rdfs:Literalxsd:string) ]  ; 
                     rdfs:label              " [rdf:type rdfs:Datatype ; owl:unionOf ( Dado para atuar: suportar -- Formatado como (rdfs:Literalxsd:string)) ] " ; 
-                    bim:Chave               "d.atuar.297" ; 
+                    bim:Chave               "d.atuar.298" ; 
                     bim:Ação                "Ação de atuar" ; 
                     bim:Definição           "Declara que o grupo contém ações, elementos ou parâmetros destinados a especificar elementos de suporte estrutural e não estrutural."@pt ; 
                     bim:Definición          "Declara que el grupo contiene acciones, elementos o parámetros destinados a especificar elementos de soporte estructurales y no estructurales."@es ; bim:Definition          "Declare that the group contains actions, elements, or parameters intended to specify structural and non-structural support elements."@en ; . 
@@ -30662,7 +32640,7 @@ bim:é.testar   rdf:type  owl:ObjectProperty ;
                     rdfs:subPropertyOf      bim:p.atuar ; 
                     rdfs:domain             bim:BIM ; 
                     rdfs:label              "Propriedade destinada a atuar: é.testar" ; 
-                    bim:Chave               "d.atuar.303" ; 
+                    bim:Chave               "d.atuar.304" ; 
                     bim:Ação                "Ação de atuar" ; 
                     bim:Definição           "Declara que o grupo contém ações, elementos ou parâmetros destinados a especificar aspectos de diversos tipos de testes necessários à atividade projetual."@pt ; 
                     bim:Definición          "Declara que el grupo contiene acciones, elementos o parámetros destinados a especificar aspectos de varios tipos de pruebas necesarias para la actividad de diseño."@es ; bim:Definition          "Declare that the group contains actions, elements or parameters intended to specify aspects of various types of tests necessary for the design activity."@en ; 
@@ -30677,7 +32655,7 @@ bim:testar   rdf:type  owl:DatatypeProperty ;
                     rdfs:subPropertyOf      bim:d.atuar ; 
                     rdfs:range               [rdf:type rdfs:Datatype ; owl:unionOf ( rdfs:Literalxsd:string) ]  ; 
                     rdfs:label              " [rdf:type rdfs:Datatype ; owl:unionOf ( Dado para atuar: testar -- Formatado como (rdfs:Literalxsd:string)) ] " ; 
-                    bim:Chave               "d.atuar.303" ; 
+                    bim:Chave               "d.atuar.304" ; 
                     bim:Ação                "Ação de atuar" ; 
                     bim:Definição           "Declara que o grupo contém ações, elementos ou parâmetros destinados a especificar aspectos de diversos tipos de testes necessários à atividade projetual."@pt ; 
                     bim:Definición          "Declara que el grupo contiene acciones, elementos o parámetros destinados a especificar aspectos de varios tipos de pruebas necesarias para la actividad de diseño."@es ; bim:Definition          "Declare that the group contains actions, elements or parameters intended to specify aspects of various types of tests necessary for the design activity."@en ; . 
@@ -30691,7 +32669,7 @@ bim:é.verificar   rdf:type  owl:ObjectProperty ;
                     rdfs:subPropertyOf      bim:p.atuar ; 
                     rdfs:domain             bim:BIM ; 
                     rdfs:label              "Propriedade destinada a atuar: é.verificar" ; 
-                    bim:Chave               "d.atuar.313" ; 
+                    bim:Chave               "d.atuar.314" ; 
                     bim:Ação                "Ação de atuar" ; 
                     bim:Definição           "Declara que o grupo contém ações, elementos ou parâmetros destinados a especificar os fluxos de verificação de projetos."@pt ; 
                     bim:Definición          "Declara que el grupo contiene acciones, elementos o parámetros destinados a especificar flujos de verificación del proyecto."@es ; bim:Definition          "Declare that the group contains actions, elements, or parameters intended to specify project verification flows."@en ; 
@@ -30706,7 +32684,7 @@ bim:verificar   rdf:type  owl:DatatypeProperty ;
                     rdfs:subPropertyOf      bim:d.atuar ; 
                     rdfs:range               [rdf:type rdfs:Datatype ; owl:unionOf ( rdfs:Literalxsd:string) ]  ; 
                     rdfs:label              " [rdf:type rdfs:Datatype ; owl:unionOf ( Dado para atuar: verificar -- Formatado como (rdfs:Literalxsd:string)) ] " ; 
-                    bim:Chave               "d.atuar.313" ; 
+                    bim:Chave               "d.atuar.314" ; 
                     bim:Ação                "Ação de atuar" ; 
                     bim:Definição           "Declara que o grupo contém ações, elementos ou parâmetros destinados a especificar os fluxos de verificação de projetos."@pt ; 
                     bim:Definición          "Declara que el grupo contiene acciones, elementos o parámetros destinados a especificar flujos de verificación del proyecto."@es ; bim:Definition          "Declare that the group contains actions, elements, or parameters intended to specify project verification flows."@en ; . 
@@ -49980,6 +51958,64 @@ bim:está.em   rdf:type  owl:DatatypeProperty ;
                     bim:Ação                "Ação de localizar" ; 
                     bim:Definição           "Declara a posição ou o paradeiro de algo ou alguém."@pt ; 
                     bim:Definición          "Declara la posición o el paradero de algo o alguien."@es ; bim:Definition          "Declare the position or whereabouts of something or someone."@en ; . 
+
+
+bim:p.manter   rdf:type  owl:ObjectProperty ; 
+                    rdfs:subPropertyOf      bim:BIMProp ; . 
+
+
+bim:é.plano.de.manutenção   rdf:type  owl:ObjectProperty ; 
+                    rdfs:subPropertyOf      bim:p.manter ; 
+                    rdfs:domain             bim:BIM ; 
+                    rdfs:label              "Propriedade destinada a manter: é.plano.de.manutenção" ; 
+                    bim:Chave               "d.manter.100" ; 
+                    bim:Ação                "Ação de manter" ; 
+                    bim:Definição           "Declara que se trata de um plano de manutenção."@pt ; 
+                    bim:Definición          "Declara que es un plan de mantenimiento."@es ; bim:Definition          "Declare that it is a maintenance plan."@en ; 
+                    owl:equivalentProperty  bim:é.plano.pmoc ; . 
+
+
+bim:d.manter   rdf:type  owl:DatatypeProperty ; 
+                    rdfs:subPropertyOf      bim:BIMData ; . 
+
+
+bim:plano.de.manutenção   rdf:type  owl:DatatypeProperty ; 
+                    rdfs:subPropertyOf      bim:d.manter ; 
+                    rdfs:range               [rdf:type rdfs:Datatype ; owl:unionOf ( rdfs:Literalxsd:string) ]  ; 
+                    rdfs:label              " [rdf:type rdfs:Datatype ; owl:unionOf ( Dado para manter: plano.de.manutenção -- Formatado como (rdfs:Literalxsd:string)) ] " ; 
+                    bim:Chave               "d.manter.100" ; 
+                    bim:Ação                "Ação de manter" ; 
+                    bim:Definição           "Declara que se trata de um plano de manutenção."@pt ; 
+                    bim:Definición          "Declara que es un plan de mantenimiento."@es ; bim:Definition          "Declare that it is a maintenance plan."@en ; . 
+
+
+bim:p.manter   rdf:type  owl:ObjectProperty ; 
+                    rdfs:subPropertyOf      bim:BIMProp ; . 
+
+
+bim:é.plano.pmoc   rdf:type  owl:ObjectProperty ; 
+                    rdfs:subPropertyOf      bim:p.manter ; 
+                    rdfs:domain             bim:BIM ; 
+                    rdfs:label              "Propriedade destinada a manter: é.plano.pmoc" ; 
+                    bim:Chave               "d.manter.101" ; 
+                    bim:Ação                "Ação de manter" ; 
+                    bim:Definição           "Declara que se trata de um plano de manutenção, operação e controle para sistemas de climatização (Lei 13.589 de 2018). Deve cumprir os padrões de qualidade do ar (controle de poluentes físicos, químicos e biológicos) e as normas do projeto de instalação."@pt ; 
+                    bim:Definición          "Declara que es un plan de mantenimiento, operación y control para sistemas de control climático (Ley 13.589 de 2018). Debe cumplir con las normas de calidad del aire (control de contaminantes físicos, químicos y biológicos) y con la normativa del proyecto de instalación."@es ; bim:Definition          "Declare that it is a maintenance, operation, and control plan for climate control systems (Law 13,589 of 2018). It must comply with air quality standards (control of physical, chemical, and biological pollutants) and the installation project regulations."@en ; 
+                    owl:equivalentProperty  bim:é.plano.de.manutenção ; . 
+
+
+bim:d.manter   rdf:type  owl:DatatypeProperty ; 
+                    rdfs:subPropertyOf      bim:BIMData ; . 
+
+
+bim:plano.pmoc   rdf:type  owl:DatatypeProperty ; 
+                    rdfs:subPropertyOf      bim:d.manter ; 
+                    rdfs:range               [rdf:type rdfs:Datatype ; owl:unionOf ( rdfs:Literalxsd:string) ]  ; 
+                    rdfs:label              " [rdf:type rdfs:Datatype ; owl:unionOf ( Dado para manter: plano.pmoc -- Formatado como (rdfs:Literalxsd:string)) ] " ; 
+                    bim:Chave               "d.manter.101" ; 
+                    bim:Ação                "Ação de manter" ; 
+                    bim:Definição           "Declara que se trata de um plano de manutenção, operação e controle para sistemas de climatização (Lei 13.589 de 2018). Deve cumprir os padrões de qualidade do ar (controle de poluentes físicos, químicos e biológicos) e as normas do projeto de instalação."@pt ; 
+                    bim:Definición          "Declara que es un plan de mantenimiento, operación y control para sistemas de control climático (Ley 13.589 de 2018). Debe cumplir con las normas de calidad del aire (control de contaminantes físicos, químicos y biológicos) y con la normativa del proyecto de instalación."@es ; bim:Definition          "Declare that it is a maintenance, operation, and control plan for climate control systems (Law 13,589 of 2018). It must comply with air quality standards (control of physical, chemical, and biological pollutants) and the installation project regulations."@en ; . 
 
 
 bim:p.mapear   rdf:type  owl:ObjectProperty ; 
@@ -70769,11 +72805,243 @@ bim:p.temporalizar   rdf:type  owl:ObjectProperty ;
                     rdfs:subPropertyOf      bim:BIMProp ; . 
 
 
+bim:é.evolução   rdf:type  owl:ObjectProperty ; 
+                    rdfs:subPropertyOf      bim:p.temporalizar ; 
+                    rdfs:domain             bim:BIM ; 
+                    rdfs:label              "Propriedade destinada a temporalizar: é.evolução" ; 
+                    bim:Chave               "d.temporalizar.105" ; 
+                    bim:Ação                "Ação de temporalizar" ; 
+                    bim:Definição           "Declara que se trata de um documento ou elemento que descreve a evolução temporal de uma situação.  "@pt ; 
+                    bim:Definición          "Declara que es un documento o elemento que describe la evolución temporal de una situación."@es ; bim:Definition          "Declare that it is a document or element that describes the temporal evolution of a situation."@en ; 
+                    owl:equivalentProperty  bim:é.evolução.temporal ; . 
+
+
+bim:d.temporalizar   rdf:type  owl:DatatypeProperty ; 
+                    rdfs:subPropertyOf      bim:BIMData ; . 
+
+
+bim:evolução   rdf:type  owl:DatatypeProperty ; 
+                    rdfs:subPropertyOf      bim:d.temporalizar ; 
+                    rdfs:range              xsd:duration ; 
+                    rdfs:label              "Dado para temporalizar: evolução -- Formatado como (xsd:duration)" ; 
+                    bim:Chave               "d.temporalizar.105" ; 
+                    bim:Ação                "Ação de temporalizar" ; 
+                    bim:Definição           "Declara que se trata de um documento ou elemento que descreve a evolução temporal de uma situação.  "@pt ; 
+                    bim:Definición          "Declara que es un documento o elemento que describe la evolución temporal de una situación."@es ; bim:Definition          "Declare that it is a document or element that describes the temporal evolution of a situation."@en ; . 
+
+
+bim:p.temporalizar   rdf:type  owl:ObjectProperty ; 
+                    rdfs:subPropertyOf      bim:BIMProp ; . 
+
+
+bim:é.evolução.anual   rdf:type  owl:ObjectProperty ; 
+                    rdfs:subPropertyOf      bim:p.temporalizar ; 
+                    rdfs:domain             bim:BIM ; 
+                    rdfs:label              "Propriedade destinada a temporalizar: é.evolução.anual" ; 
+                    bim:Chave               "d.temporalizar.106" ; 
+                    bim:Ação                "Ação de temporalizar" ; 
+                    bim:Definição           "Declara que se trata de um documento ou elemento que descreve a evolução temporal anual de uma situação.  "@pt ; 
+                    bim:Definición          "Declara que es un documento o elemento que describe la evolución temporal anual de una situación."@es ; bim:Definition          "Declare that it is a document or element that describes the annual temporal evolution of a situation."@en ; 
+                    owl:equivalentProperty  bim:é.evolução ; . 
+
+
+bim:d.temporalizar   rdf:type  owl:DatatypeProperty ; 
+                    rdfs:subPropertyOf      bim:BIMData ; . 
+
+
+bim:evolução.anual   rdf:type  owl:DatatypeProperty ; 
+                    rdfs:subPropertyOf      bim:d.temporalizar ; 
+                    rdfs:range              xsd:duration ; 
+                    rdfs:label              "Dado para temporalizar: evolução.anual -- Formatado como (xsd:duration)" ; 
+                    bim:Chave               "d.temporalizar.106" ; 
+                    bim:Ação                "Ação de temporalizar" ; 
+                    bim:Definição           "Declara que se trata de um documento ou elemento que descreve a evolução temporal anual de uma situação.  "@pt ; 
+                    bim:Definición          "Declara que es un documento o elemento que describe la evolución temporal anual de una situación."@es ; bim:Definition          "Declare that it is a document or element that describes the annual temporal evolution of a situation."@en ; . 
+
+
+bim:p.temporalizar   rdf:type  owl:ObjectProperty ; 
+                    rdfs:subPropertyOf      bim:BIMProp ; . 
+
+
+bim:é.evolução.mensal   rdf:type  owl:ObjectProperty ; 
+                    rdfs:subPropertyOf      bim:p.temporalizar ; 
+                    rdfs:domain             bim:BIM ; 
+                    rdfs:label              "Propriedade destinada a temporalizar: é.evolução.mensal" ; 
+                    bim:Chave               "d.temporalizar.107" ; 
+                    bim:Ação                "Ação de temporalizar" ; 
+                    bim:Definição           "Declara que se trata de um documento ou elemento que descreve a evolução temporal mensal de uma situação.  "@pt ; 
+                    bim:Definición          "Declara que es un documento o elemento que describe la evolución temporal mensual de una situación."@es ; bim:Definition          "Declare that it is a document or element that describes the monthly temporal evolution of a situation."@en ; 
+                    owl:equivalentProperty  bim:é.evolução ; . 
+
+
+bim:d.temporalizar   rdf:type  owl:DatatypeProperty ; 
+                    rdfs:subPropertyOf      bim:BIMData ; . 
+
+
+bim:evolução.mensal   rdf:type  owl:DatatypeProperty ; 
+                    rdfs:subPropertyOf      bim:d.temporalizar ; 
+                    rdfs:range              xsd:duration ; 
+                    rdfs:label              "Dado para temporalizar: evolução.mensal -- Formatado como (xsd:duration)" ; 
+                    bim:Chave               "d.temporalizar.107" ; 
+                    bim:Ação                "Ação de temporalizar" ; 
+                    bim:Definição           "Declara que se trata de um documento ou elemento que descreve a evolução temporal mensal de uma situação.  "@pt ; 
+                    bim:Definición          "Declara que es un documento o elemento que describe la evolución temporal mensual de una situación."@es ; bim:Definition          "Declare that it is a document or element that describes the monthly temporal evolution of a situation."@en ; . 
+
+
+bim:p.temporalizar   rdf:type  owl:ObjectProperty ; 
+                    rdfs:subPropertyOf      bim:BIMProp ; . 
+
+
+bim:é.evolução.quatrimestral   rdf:type  owl:ObjectProperty ; 
+                    rdfs:subPropertyOf      bim:p.temporalizar ; 
+                    rdfs:domain             bim:BIM ; 
+                    rdfs:label              "Propriedade destinada a temporalizar: é.evolução.quatrimestral" ; 
+                    bim:Chave               "d.temporalizar.108" ; 
+                    bim:Ação                "Ação de temporalizar" ; 
+                    bim:Definição           "Declara que se trata de um documento ou elemento que descreve a evolução temporal quatrimestral de uma situação.  "@pt ; 
+                    bim:Definición          "Declara que es un documento o elemento que describe la evolución temporal trimestral de una situación."@es ; bim:Definition          "Declare that it is a document or element that describes the quarterly temporal evolution of a situation."@en ; 
+                    owl:equivalentProperty  bim:é.evolução ; . 
+
+
+bim:d.temporalizar   rdf:type  owl:DatatypeProperty ; 
+                    rdfs:subPropertyOf      bim:BIMData ; . 
+
+
+bim:evolução.quatrimestral   rdf:type  owl:DatatypeProperty ; 
+                    rdfs:subPropertyOf      bim:d.temporalizar ; 
+                    rdfs:range              xsd:duration ; 
+                    rdfs:label              "Dado para temporalizar: evolução.quatrimestral -- Formatado como (xsd:duration)" ; 
+                    bim:Chave               "d.temporalizar.108" ; 
+                    bim:Ação                "Ação de temporalizar" ; 
+                    bim:Definição           "Declara que se trata de um documento ou elemento que descreve a evolução temporal quatrimestral de uma situação.  "@pt ; 
+                    bim:Definición          "Declara que es un documento o elemento que describe la evolución temporal trimestral de una situación."@es ; bim:Definition          "Declare that it is a document or element that describes the quarterly temporal evolution of a situation."@en ; . 
+
+
+bim:p.temporalizar   rdf:type  owl:ObjectProperty ; 
+                    rdfs:subPropertyOf      bim:BIMProp ; . 
+
+
+bim:é.evolução.quinquenal   rdf:type  owl:ObjectProperty ; 
+                    rdfs:subPropertyOf      bim:p.temporalizar ; 
+                    rdfs:domain             bim:BIM ; 
+                    rdfs:label              "Propriedade destinada a temporalizar: é.evolução.quinquenal" ; 
+                    bim:Chave               "d.temporalizar.109" ; 
+                    bim:Ação                "Ação de temporalizar" ; 
+                    bim:Definição           "Declara que se trata de um documento ou elemento que descreve a evolução temporal quinquenal de uma situação.  "@pt ; 
+                    bim:Definición          "Declara que es un documento o elemento que describe la evolución temporal de cinco años de una situación."@es ; bim:Definition          "Declare that it is a document or element that describes the five-year temporal evolution of a situation."@en ; 
+                    owl:equivalentProperty  bim:é.evolução ; . 
+
+
+bim:d.temporalizar   rdf:type  owl:DatatypeProperty ; 
+                    rdfs:subPropertyOf      bim:BIMData ; . 
+
+
+bim:evolução.quinquenal   rdf:type  owl:DatatypeProperty ; 
+                    rdfs:subPropertyOf      bim:d.temporalizar ; 
+                    rdfs:range              xsd:duration ; 
+                    rdfs:label              "Dado para temporalizar: evolução.quinquenal -- Formatado como (xsd:duration)" ; 
+                    bim:Chave               "d.temporalizar.109" ; 
+                    bim:Ação                "Ação de temporalizar" ; 
+                    bim:Definição           "Declara que se trata de um documento ou elemento que descreve a evolução temporal quinquenal de uma situação.  "@pt ; 
+                    bim:Definición          "Declara que es un documento o elemento que describe la evolución temporal de cinco años de una situación."@es ; bim:Definition          "Declare that it is a document or element that describes the five-year temporal evolution of a situation."@en ; . 
+
+
+bim:p.temporalizar   rdf:type  owl:ObjectProperty ; 
+                    rdfs:subPropertyOf      bim:BIMProp ; . 
+
+
+bim:é.evolução.semestral   rdf:type  owl:ObjectProperty ; 
+                    rdfs:subPropertyOf      bim:p.temporalizar ; 
+                    rdfs:domain             bim:BIM ; 
+                    rdfs:label              "Propriedade destinada a temporalizar: é.evolução.semestral" ; 
+                    bim:Chave               "d.temporalizar.110" ; 
+                    bim:Ação                "Ação de temporalizar" ; 
+                    bim:Definição           "Declara que se trata de um documento ou elemento que descreve a evolução temporal semestral de uma situação.  "@pt ; 
+                    bim:Definición          "Declara que es un documento o elemento que describe la evolución temporal semestral de una situación."@es ; bim:Definition          "Declare that it is a document or element that describes the semiannual temporal evolution of a situation."@en ; 
+                    owl:equivalentProperty  bim:é.evolução ; . 
+
+
+bim:d.temporalizar   rdf:type  owl:DatatypeProperty ; 
+                    rdfs:subPropertyOf      bim:BIMData ; . 
+
+
+bim:evolução.semestral   rdf:type  owl:DatatypeProperty ; 
+                    rdfs:subPropertyOf      bim:d.temporalizar ; 
+                    rdfs:range              xsd:duration ; 
+                    rdfs:label              "Dado para temporalizar: evolução.semestral -- Formatado como (xsd:duration)" ; 
+                    bim:Chave               "d.temporalizar.110" ; 
+                    bim:Ação                "Ação de temporalizar" ; 
+                    bim:Definição           "Declara que se trata de um documento ou elemento que descreve a evolução temporal semestral de uma situação.  "@pt ; 
+                    bim:Definición          "Declara que es un documento o elemento que describe la evolución temporal semestral de una situación."@es ; bim:Definition          "Declare that it is a document or element that describes the semiannual temporal evolution of a situation."@en ; . 
+
+
+bim:p.temporalizar   rdf:type  owl:ObjectProperty ; 
+                    rdfs:subPropertyOf      bim:BIMProp ; . 
+
+
+bim:é.evolução.temporal   rdf:type  owl:ObjectProperty ; 
+                    rdfs:subPropertyOf      bim:p.temporalizar ; 
+                    rdfs:domain             bim:BIM ; 
+                    rdfs:label              "Propriedade destinada a temporalizar: é.evolução.temporal" ; 
+                    bim:Chave               "d.temporalizar.111" ; 
+                    bim:Ação                "Ação de temporalizar" ; 
+                    bim:Definição           "Declara que se trata de um documento ou elemento que descreve a evolução temporal de uma situação.  "@pt ; 
+                    bim:Definición          "Declara que es un documento o elemento que describe la evolución temporal de una situación."@es ; bim:Definition          "Declare that it is a document or element that describes the temporal evolution of a situation."@en ; 
+                    owl:equivalentProperty  bim:é.evolução ; . 
+
+
+bim:d.temporalizar   rdf:type  owl:DatatypeProperty ; 
+                    rdfs:subPropertyOf      bim:BIMData ; . 
+
+
+bim:evolução.temporal   rdf:type  owl:DatatypeProperty ; 
+                    rdfs:subPropertyOf      bim:d.temporalizar ; 
+                    rdfs:range              xsd:duration ; 
+                    rdfs:label              "Dado para temporalizar: evolução.temporal -- Formatado como (xsd:duration)" ; 
+                    bim:Chave               "d.temporalizar.111" ; 
+                    bim:Ação                "Ação de temporalizar" ; 
+                    bim:Definição           "Declara que se trata de um documento ou elemento que descreve a evolução temporal de uma situação.  "@pt ; 
+                    bim:Definición          "Declara que es un documento o elemento que describe la evolución temporal de una situación."@es ; bim:Definition          "Declare that it is a document or element that describes the temporal evolution of a situation."@en ; . 
+
+
+bim:p.temporalizar   rdf:type  owl:ObjectProperty ; 
+                    rdfs:subPropertyOf      bim:BIMProp ; . 
+
+
+bim:é.evolução.trimestral   rdf:type  owl:ObjectProperty ; 
+                    rdfs:subPropertyOf      bim:p.temporalizar ; 
+                    rdfs:domain             bim:BIM ; 
+                    rdfs:label              "Propriedade destinada a temporalizar: é.evolução.trimestral" ; 
+                    bim:Chave               "d.temporalizar.112" ; 
+                    bim:Ação                "Ação de temporalizar" ; 
+                    bim:Definição           "Declara que se trata de um documento ou elemento que descreve a evolução temporal trimestral de uma situação.  "@pt ; 
+                    bim:Definición          "Declara que es un documento o elemento que describe la evolución temporal trimestral de una situación."@es ; bim:Definition          "Declare that it is a document or element that describes the quarterly temporal evolution of a situation."@en ; 
+                    owl:equivalentProperty  bim:é.evolução ; . 
+
+
+bim:d.temporalizar   rdf:type  owl:DatatypeProperty ; 
+                    rdfs:subPropertyOf      bim:BIMData ; . 
+
+
+bim:evolução.trimestral   rdf:type  owl:DatatypeProperty ; 
+                    rdfs:subPropertyOf      bim:d.temporalizar ; 
+                    rdfs:range              xsd:duration ; 
+                    rdfs:label              "Dado para temporalizar: evolução.trimestral -- Formatado como (xsd:duration)" ; 
+                    bim:Chave               "d.temporalizar.112" ; 
+                    bim:Ação                "Ação de temporalizar" ; 
+                    bim:Definição           "Declara que se trata de um documento ou elemento que descreve a evolução temporal trimestral de uma situação.  "@pt ; 
+                    bim:Definición          "Declara que es un documento o elemento que describe la evolución temporal trimestral de una situación."@es ; bim:Definition          "Declare that it is a document or element that describes the quarterly temporal evolution of a situation."@en ; . 
+
+
+bim:p.temporalizar   rdf:type  owl:ObjectProperty ; 
+                    rdfs:subPropertyOf      bim:BIMProp ; . 
+
+
 bim:é.momento   rdf:type  owl:ObjectProperty ; 
                     rdfs:subPropertyOf      bim:p.temporalizar ; 
                     rdfs:domain             bim:BIM ; 
                     rdfs:label              "Propriedade destinada a temporalizar: é.momento" ; 
-                    bim:Chave               "d.temporalizar.110" ; 
+                    bim:Chave               "d.temporalizar.118" ; 
                     bim:Ação                "Ação de temporalizar" ; 
                     bim:Definição           "Declara o momento teórico esperado para que aconteça um evento parcial ou intermediário. Não é concreto, senão teórico. Para eventos acontecidos utilize momento.real. O formato segue o padrão PnDTnHnMnS. Exemplo: P30DT11H30M20S é uma duração de 30 dias, 11 horas, 30 minutos e 20 segundos. "@pt ; 
                     bim:Definición          "Declara el momento teórico esperado para que ocurra un evento parcial o intermedio. No es concreto, sino teórico. Para eventos que ocurrieron, utilizar la propiedade momento.real. El formato sigue el estándar PnDTnHnMnS. Ejemplo: P30DT11H30M20S tiene una duración de 30 días, 11 horas, 30 minutos y 20 segundos."@es ; bim:Definition          "Declare the expected theoretical moment for a partial or intermediate event to occur. It is not concrete, but theoretical. For events that happen use real moment. The format follows the PnDTnHnMnS standard. Example: P30DT11H30M20S is a duration of 30 days, 11 hours, 30 minutes, and 20 seconds."@en ; 
@@ -70788,7 +73056,7 @@ bim:momento   rdf:type  owl:DatatypeProperty ;
                     rdfs:subPropertyOf      bim:d.temporalizar ; 
                     rdfs:range              xsd:dayTimeDuration ; 
                     rdfs:label              "Dado para temporalizar: momento -- Formatado como (xsd:dayTimeDuration)" ; 
-                    bim:Chave               "d.temporalizar.110" ; 
+                    bim:Chave               "d.temporalizar.118" ; 
                     bim:Ação                "Ação de temporalizar" ; 
                     bim:Definição           "Declara o momento teórico esperado para que aconteça um evento parcial ou intermediário. Não é concreto, senão teórico. Para eventos acontecidos utilize momento.real. O formato segue o padrão PnDTnHnMnS. Exemplo: P30DT11H30M20S é uma duração de 30 dias, 11 horas, 30 minutos e 20 segundos. "@pt ; 
                     bim:Definición          "Declara el momento teórico esperado para que ocurra un evento parcial o intermedio. No es concreto, sino teórico. Para eventos que ocurrieron, utilizar la propiedade momento.real. El formato sigue el estándar PnDTnHnMnS. Ejemplo: P30DT11H30M20S tiene una duración de 30 días, 11 horas, 30 minutos y 20 segundos."@es ; bim:Definition          "Declare the expected theoretical moment for a partial or intermediate event to occur. It is not concrete, but theoretical. For events that happen use real moment. The format follows the PnDTnHnMnS standard. Example: P30DT11H30M20S is a duration of 30 days, 11 hours, 30 minutes, and 20 seconds."@en ; . 
@@ -70802,7 +73070,7 @@ bim:é.momento.teórico   rdf:type  owl:ObjectProperty ;
                     rdfs:subPropertyOf      bim:p.temporalizar ; 
                     rdfs:domain             bim:BIM ; 
                     rdfs:label              "Propriedade destinada a temporalizar: é.momento.teórico" ; 
-                    bim:Chave               "d.temporalizar.112" ; 
+                    bim:Chave               "d.temporalizar.120" ; 
                     bim:Ação                "Ação de temporalizar" ; 
                     bim:Definição           "Declara o momento teórico esperado para que aconteça um evento parcial ou intermediário. Não é concreto, senão teórico. Para eventos acontecidos utilize momento.real. O formato segue o padrão PnDTnHnMnS. Exemplo: P30DT11H30M20S é uma duração de 30 dias, 11 horas, 30 minutos e 20 segundos. "@pt ; 
                     bim:Definición          "Declara el momento teórico esperado para que ocurra un evento parcial o intermedio. No es concreto, sino teórico. Para eventos que ocurrieron, utilizar la propiedade momento.real. El formato sigue el estándar PnDTnHnMnS. Ejemplo: P30DT11H30M20S tiene una duración de 30 días, 11 horas, 30 minutos y 20 segundos."@es ; bim:Definition          "Declare the expected theoretical moment for a partial or intermediate event to occur. It is not concrete, but theoretical. For events that happen use real moment. The format follows the PnDTnHnMnS standard. Example: P30DT11H30M20S is a duration of 30 days, 11 hours, 30 minutes, and 20 seconds."@en ; 
@@ -70817,10 +73085,242 @@ bim:momento.teórico   rdf:type  owl:DatatypeProperty ;
                     rdfs:subPropertyOf      bim:d.temporalizar ; 
                     rdfs:range              xsd:dayTimeDuration ; 
                     rdfs:label              "Dado para temporalizar: momento.teórico -- Formatado como (xsd:dayTimeDuration)" ; 
-                    bim:Chave               "d.temporalizar.112" ; 
+                    bim:Chave               "d.temporalizar.120" ; 
                     bim:Ação                "Ação de temporalizar" ; 
                     bim:Definição           "Declara o momento teórico esperado para que aconteça um evento parcial ou intermediário. Não é concreto, senão teórico. Para eventos acontecidos utilize momento.real. O formato segue o padrão PnDTnHnMnS. Exemplo: P30DT11H30M20S é uma duração de 30 dias, 11 horas, 30 minutos e 20 segundos. "@pt ; 
                     bim:Definición          "Declara el momento teórico esperado para que ocurra un evento parcial o intermedio. No es concreto, sino teórico. Para eventos que ocurrieron, utilizar la propiedade momento.real. El formato sigue el estándar PnDTnHnMnS. Ejemplo: P30DT11H30M20S tiene una duración de 30 días, 11 horas, 30 minutos y 20 segundos."@es ; bim:Definition          "Declare the expected theoretical moment for a partial or intermediate event to occur. It is not concrete, but theoretical. For events that happen use real moment. The format follows the PnDTnHnMnS standard. Example: P30DT11H30M20S is a duration of 30 days, 11 hours, 30 minutes, and 20 seconds."@en ; . 
+
+
+bim:p.temporalizar   rdf:type  owl:ObjectProperty ; 
+                    rdfs:subPropertyOf      bim:BIMProp ; . 
+
+
+bim:é.monitoramento   rdf:type  owl:ObjectProperty ; 
+                    rdfs:subPropertyOf      bim:p.temporalizar ; 
+                    rdfs:domain             bim:BIM ; 
+                    rdfs:label              "Propriedade destinada a temporalizar: é.monitoramento" ; 
+                    bim:Chave               "d.temporalizar.121" ; 
+                    bim:Ação                "Ação de temporalizar" ; 
+                    bim:Definição           "Declara que se trata de um documento ou elemento que descreve o monitoramento temporal de uma situação.  "@pt ; 
+                    bim:Definición          "Declara que es un documento o elemento que describe la monitorización temporal de una situación."@es ; bim:Definition          "Declare that it is a document or element that describes the temporary monitoring of a situation."@en ; 
+                    owl:equivalentProperty  bim:é.evolução ; . 
+
+
+bim:d.temporalizar   rdf:type  owl:DatatypeProperty ; 
+                    rdfs:subPropertyOf      bim:BIMData ; . 
+
+
+bim:monitoramento   rdf:type  owl:DatatypeProperty ; 
+                    rdfs:subPropertyOf      bim:d.temporalizar ; 
+                    rdfs:range              xsd:duration ; 
+                    rdfs:label              "Dado para temporalizar: monitoramento -- Formatado como (xsd:duration)" ; 
+                    bim:Chave               "d.temporalizar.121" ; 
+                    bim:Ação                "Ação de temporalizar" ; 
+                    bim:Definição           "Declara que se trata de um documento ou elemento que descreve o monitoramento temporal de uma situação.  "@pt ; 
+                    bim:Definición          "Declara que es un documento o elemento que describe la monitorización temporal de una situación."@es ; bim:Definition          "Declare that it is a document or element that describes the temporary monitoring of a situation."@en ; . 
+
+
+bim:p.temporalizar   rdf:type  owl:ObjectProperty ; 
+                    rdfs:subPropertyOf      bim:BIMProp ; . 
+
+
+bim:é.monitoramento.anual   rdf:type  owl:ObjectProperty ; 
+                    rdfs:subPropertyOf      bim:p.temporalizar ; 
+                    rdfs:domain             bim:BIM ; 
+                    rdfs:label              "Propriedade destinada a temporalizar: é.monitoramento.anual" ; 
+                    bim:Chave               "d.temporalizar.122" ; 
+                    bim:Ação                "Ação de temporalizar" ; 
+                    bim:Definição           "Declara que se trata de um documento ou elemento que descreve o monitoramento temporal anual de uma situação.  "@pt ; 
+                    bim:Definición          "Declara que es un documento o elemento que describe el seguimiento temporal anual de una situación."@es ; bim:Definition          "Declare that it is a document or element that describes the annual temporal monitoring of a situation."@en ; 
+                    owl:equivalentProperty  bim:é.evolução ; . 
+
+
+bim:d.temporalizar   rdf:type  owl:DatatypeProperty ; 
+                    rdfs:subPropertyOf      bim:BIMData ; . 
+
+
+bim:monitoramento.anual   rdf:type  owl:DatatypeProperty ; 
+                    rdfs:subPropertyOf      bim:d.temporalizar ; 
+                    rdfs:range              xsd:duration ; 
+                    rdfs:label              "Dado para temporalizar: monitoramento.anual -- Formatado como (xsd:duration)" ; 
+                    bim:Chave               "d.temporalizar.122" ; 
+                    bim:Ação                "Ação de temporalizar" ; 
+                    bim:Definição           "Declara que se trata de um documento ou elemento que descreve o monitoramento temporal anual de uma situação.  "@pt ; 
+                    bim:Definición          "Declara que es un documento o elemento que describe el seguimiento temporal anual de una situación."@es ; bim:Definition          "Declare that it is a document or element that describes the annual temporal monitoring of a situation."@en ; . 
+
+
+bim:p.temporalizar   rdf:type  owl:ObjectProperty ; 
+                    rdfs:subPropertyOf      bim:BIMProp ; . 
+
+
+bim:é.monitoramento.mensal   rdf:type  owl:ObjectProperty ; 
+                    rdfs:subPropertyOf      bim:p.temporalizar ; 
+                    rdfs:domain             bim:BIM ; 
+                    rdfs:label              "Propriedade destinada a temporalizar: é.monitoramento.mensal" ; 
+                    bim:Chave               "d.temporalizar.123" ; 
+                    bim:Ação                "Ação de temporalizar" ; 
+                    bim:Definição           "Declara que se trata de um documento ou elemento que descreve o monitoramento temporal mensal de uma situação.  "@pt ; 
+                    bim:Definición          "Declara que es un documento o elemento que describe el seguimiento temporal mensual de una situación."@es ; bim:Definition          "Declare that it is a document or element that describes the monthly temporal tracking of a situation."@en ; 
+                    owl:equivalentProperty  bim:é.evolução ; . 
+
+
+bim:d.temporalizar   rdf:type  owl:DatatypeProperty ; 
+                    rdfs:subPropertyOf      bim:BIMData ; . 
+
+
+bim:monitoramento.mensal   rdf:type  owl:DatatypeProperty ; 
+                    rdfs:subPropertyOf      bim:d.temporalizar ; 
+                    rdfs:range              xsd:duration ; 
+                    rdfs:label              "Dado para temporalizar: monitoramento.mensal -- Formatado como (xsd:duration)" ; 
+                    bim:Chave               "d.temporalizar.123" ; 
+                    bim:Ação                "Ação de temporalizar" ; 
+                    bim:Definição           "Declara que se trata de um documento ou elemento que descreve o monitoramento temporal mensal de uma situação.  "@pt ; 
+                    bim:Definición          "Declara que es un documento o elemento que describe el seguimiento temporal mensual de una situación."@es ; bim:Definition          "Declare that it is a document or element that describes the monthly temporal tracking of a situation."@en ; . 
+
+
+bim:p.temporalizar   rdf:type  owl:ObjectProperty ; 
+                    rdfs:subPropertyOf      bim:BIMProp ; . 
+
+
+bim:é.monitoramento.quatrimestral   rdf:type  owl:ObjectProperty ; 
+                    rdfs:subPropertyOf      bim:p.temporalizar ; 
+                    rdfs:domain             bim:BIM ; 
+                    rdfs:label              "Propriedade destinada a temporalizar: é.monitoramento.quatrimestral" ; 
+                    bim:Chave               "d.temporalizar.124" ; 
+                    bim:Ação                "Ação de temporalizar" ; 
+                    bim:Definição           "Declara que se trata de um documento ou elemento que descreve o monitoramento temporal quatrimestral de uma situação.  "@pt ; 
+                    bim:Definición          "Declara que es un documento o elemento que describe el seguimiento temporal trimestral de una situación."@es ; bim:Definition          "Declare that it is a document or element that describes the quarterly temporal monitoring of a situation."@en ; 
+                    owl:equivalentProperty  bim:é.evolução ; . 
+
+
+bim:d.temporalizar   rdf:type  owl:DatatypeProperty ; 
+                    rdfs:subPropertyOf      bim:BIMData ; . 
+
+
+bim:monitoramento.quatrimestral   rdf:type  owl:DatatypeProperty ; 
+                    rdfs:subPropertyOf      bim:d.temporalizar ; 
+                    rdfs:range              xsd:duration ; 
+                    rdfs:label              "Dado para temporalizar: monitoramento.quatrimestral -- Formatado como (xsd:duration)" ; 
+                    bim:Chave               "d.temporalizar.124" ; 
+                    bim:Ação                "Ação de temporalizar" ; 
+                    bim:Definição           "Declara que se trata de um documento ou elemento que descreve o monitoramento temporal quatrimestral de uma situação.  "@pt ; 
+                    bim:Definición          "Declara que es un documento o elemento que describe el seguimiento temporal trimestral de una situación."@es ; bim:Definition          "Declare that it is a document or element that describes the quarterly temporal monitoring of a situation."@en ; . 
+
+
+bim:p.temporalizar   rdf:type  owl:ObjectProperty ; 
+                    rdfs:subPropertyOf      bim:BIMProp ; . 
+
+
+bim:é.monitoramento.quinquenal   rdf:type  owl:ObjectProperty ; 
+                    rdfs:subPropertyOf      bim:p.temporalizar ; 
+                    rdfs:domain             bim:BIM ; 
+                    rdfs:label              "Propriedade destinada a temporalizar: é.monitoramento.quinquenal" ; 
+                    bim:Chave               "d.temporalizar.125" ; 
+                    bim:Ação                "Ação de temporalizar" ; 
+                    bim:Definição           "Declara que se trata de um documento ou elemento que descreve o monitoramento temporal quinquenal de uma situação.  "@pt ; 
+                    bim:Definición          "Declara que es un documento o elemento que describe el seguimiento temporal de cinco años de una situación."@es ; bim:Definition          "Declare that it is a document or element that describes the five-year monitoring of a situation."@en ; 
+                    owl:equivalentProperty  bim:é.evolução ; . 
+
+
+bim:d.temporalizar   rdf:type  owl:DatatypeProperty ; 
+                    rdfs:subPropertyOf      bim:BIMData ; . 
+
+
+bim:monitoramento.quinquenal   rdf:type  owl:DatatypeProperty ; 
+                    rdfs:subPropertyOf      bim:d.temporalizar ; 
+                    rdfs:range              xsd:duration ; 
+                    rdfs:label              "Dado para temporalizar: monitoramento.quinquenal -- Formatado como (xsd:duration)" ; 
+                    bim:Chave               "d.temporalizar.125" ; 
+                    bim:Ação                "Ação de temporalizar" ; 
+                    bim:Definição           "Declara que se trata de um documento ou elemento que descreve o monitoramento temporal quinquenal de uma situação.  "@pt ; 
+                    bim:Definición          "Declara que es un documento o elemento que describe el seguimiento temporal de cinco años de una situación."@es ; bim:Definition          "Declare that it is a document or element that describes the five-year monitoring of a situation."@en ; . 
+
+
+bim:p.temporalizar   rdf:type  owl:ObjectProperty ; 
+                    rdfs:subPropertyOf      bim:BIMProp ; . 
+
+
+bim:é.monitoramento.semestral   rdf:type  owl:ObjectProperty ; 
+                    rdfs:subPropertyOf      bim:p.temporalizar ; 
+                    rdfs:domain             bim:BIM ; 
+                    rdfs:label              "Propriedade destinada a temporalizar: é.monitoramento.semestral" ; 
+                    bim:Chave               "d.temporalizar.126" ; 
+                    bim:Ação                "Ação de temporalizar" ; 
+                    bim:Definição           "Declara que se trata de um documento ou elemento que descreve o monitoramento temporal semestral de uma situação.  "@pt ; 
+                    bim:Definición          "Declara que es un documento o elemento que describe el seguimiento temporal semestral de una situación."@es ; bim:Definition          "Declare that it is a document or element that describes the semiannual temporal monitoring of a situation."@en ; 
+                    owl:equivalentProperty  bim:é.evolução ; . 
+
+
+bim:d.temporalizar   rdf:type  owl:DatatypeProperty ; 
+                    rdfs:subPropertyOf      bim:BIMData ; . 
+
+
+bim:monitoramento.semestral   rdf:type  owl:DatatypeProperty ; 
+                    rdfs:subPropertyOf      bim:d.temporalizar ; 
+                    rdfs:range              xsd:duration ; 
+                    rdfs:label              "Dado para temporalizar: monitoramento.semestral -- Formatado como (xsd:duration)" ; 
+                    bim:Chave               "d.temporalizar.126" ; 
+                    bim:Ação                "Ação de temporalizar" ; 
+                    bim:Definição           "Declara que se trata de um documento ou elemento que descreve o monitoramento temporal semestral de uma situação.  "@pt ; 
+                    bim:Definición          "Declara que es un documento o elemento que describe el seguimiento temporal semestral de una situación."@es ; bim:Definition          "Declare that it is a document or element that describes the semiannual temporal monitoring of a situation."@en ; . 
+
+
+bim:p.temporalizar   rdf:type  owl:ObjectProperty ; 
+                    rdfs:subPropertyOf      bim:BIMProp ; . 
+
+
+bim:é.monitoramento.temporal   rdf:type  owl:ObjectProperty ; 
+                    rdfs:subPropertyOf      bim:p.temporalizar ; 
+                    rdfs:domain             bim:BIM ; 
+                    rdfs:label              "Propriedade destinada a temporalizar: é.monitoramento.temporal" ; 
+                    bim:Chave               "d.temporalizar.127" ; 
+                    bim:Ação                "Ação de temporalizar" ; 
+                    bim:Definição           "Declara que se trata de um documento ou elemento que descreve o monitoramento temporal de uma situação.  "@pt ; 
+                    bim:Definición          "Declara que es un documento o elemento que describe la monitorización temporal de una situación."@es ; bim:Definition          "Declare that it is a document or element that describes the temporary monitoring of a situation."@en ; 
+                    owl:equivalentProperty  bim:é.evolução ; . 
+
+
+bim:d.temporalizar   rdf:type  owl:DatatypeProperty ; 
+                    rdfs:subPropertyOf      bim:BIMData ; . 
+
+
+bim:monitoramento.temporal   rdf:type  owl:DatatypeProperty ; 
+                    rdfs:subPropertyOf      bim:d.temporalizar ; 
+                    rdfs:range              xsd:duration ; 
+                    rdfs:label              "Dado para temporalizar: monitoramento.temporal -- Formatado como (xsd:duration)" ; 
+                    bim:Chave               "d.temporalizar.127" ; 
+                    bim:Ação                "Ação de temporalizar" ; 
+                    bim:Definição           "Declara que se trata de um documento ou elemento que descreve o monitoramento temporal de uma situação.  "@pt ; 
+                    bim:Definición          "Declara que es un documento o elemento que describe la monitorización temporal de una situación."@es ; bim:Definition          "Declare that it is a document or element that describes the temporary monitoring of a situation."@en ; . 
+
+
+bim:p.temporalizar   rdf:type  owl:ObjectProperty ; 
+                    rdfs:subPropertyOf      bim:BIMProp ; . 
+
+
+bim:é.monitoramento.trimestral   rdf:type  owl:ObjectProperty ; 
+                    rdfs:subPropertyOf      bim:p.temporalizar ; 
+                    rdfs:domain             bim:BIM ; 
+                    rdfs:label              "Propriedade destinada a temporalizar: é.monitoramento.trimestral" ; 
+                    bim:Chave               "d.temporalizar.128" ; 
+                    bim:Ação                "Ação de temporalizar" ; 
+                    bim:Definição           "Declara que se trata de um documento ou elemento que descreve o monitoramento temporal trimestral de uma situação.  "@pt ; 
+                    bim:Definición          "Declara que es un documento o elemento que describe el seguimiento temporal trimestral de una situación."@es ; bim:Definition          "Declare that it is a document or element that describes the quarterly temporal monitoring of a situation."@en ; 
+                    owl:equivalentProperty  bim:é.evolução ; . 
+
+
+bim:d.temporalizar   rdf:type  owl:DatatypeProperty ; 
+                    rdfs:subPropertyOf      bim:BIMData ; . 
+
+
+bim:monitoramento.trimestral   rdf:type  owl:DatatypeProperty ; 
+                    rdfs:subPropertyOf      bim:d.temporalizar ; 
+                    rdfs:range              xsd:duration ; 
+                    rdfs:label              "Dado para temporalizar: monitoramento.trimestral -- Formatado como (xsd:duration)" ; 
+                    bim:Chave               "d.temporalizar.128" ; 
+                    bim:Ação                "Ação de temporalizar" ; 
+                    bim:Definição           "Declara que se trata de um documento ou elemento que descreve o monitoramento temporal trimestral de uma situação.  "@pt ; 
+                    bim:Definición          "Declara que es un documento o elemento que describe el seguimiento temporal trimestral de una situación."@es ; bim:Definition          "Declare that it is a document or element that describes the quarterly temporal monitoring of a situation."@en ; . 
 
 
 bim:p.ter   rdf:type  owl:ObjectProperty ; 
@@ -74200,5 +76700,5 @@ bim:zona.pública   rdf:type  owl:DatatypeProperty ;
 
 #################################################################
 ##  Fim da Ontologia TSB
-##  Criada em 30/11/2026 9:46:05
+##  Criada em 01/12/2026 15:41:23
 #################################################################
