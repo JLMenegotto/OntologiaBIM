@@ -3,7 +3,7 @@ Ontologia:
   Informação:
           Autor: "Prof. José Luis Menegotto DEG/POLI/UFRJ"
           Organização: "Escola Politécnica da UFRJ"
-          DataHora: "02/12/2026 13:42:12"
+          DataHora: "02/12/2026 14:12:22"
           Explicação: "Formalizar elementos do projeto BIM. Ontologia de Elementos de Circulação como Escadas, Rampas, Elevadores e seus elementos associados como corrimões."
           Explicación: "Formalizar los elementos de diseño BIM. Ontología de los elementos de circulación como escaleras, rampas, ascensores y sus elementos asociados como barandillas."
           Explanation: "Formalize BIM design elements. Ontology of Circulation Elements such as Stairs, Ramps, Elevators and their associated elements such as handrails."
@@ -2010,16 +2010,53 @@ Ontologia:
              es: "Clase que define un método visual en un bloque de código."
              en: "Class that defines a visual method in a code block."
 
-    Classe: Acessibilidade
+    Classe: Inclinação
           Hierarquia:
              Niv1: Conceitos
              Niv2: Circulações
-             Niv3: Requisitos.Normativos
-             Niv4: Parâmetros.Normativos
+             Niv3: Elementos.de.Acessibilidade
+             Niv4: Acessibilidade
           Definição:
-             pt: "Valor de inclinação da rampa"
-             es: "Valor de inclinación de la rampa"
-             en: "Ramp slope value"
+             pt: "Valor de inclinação de projeto da rampa"
+             es: "Valor de la pendiente de diseño de rampa"
+             en: "Ramp design slope value"
+          Elementos:
+             categoria.revit: "[ OST_Ramps ]"
+             classe.ifc: "[ IfcRamp ]"
+          Códigos:
+             código.abnt: "[ 3E.08.06.02 ]"
+
+    Classe: Inclinação.Acessível
+          Hierarquia:
+             Niv1: Conceitos
+             Niv2: Circulações
+             Niv3: Elementos.de.Acessibilidade
+             Niv4: Acessibilidade
+          Definição:
+             pt: "Valor de inclinação normativa de rampas acessíveis."
+             es: "Valor normativo de pendiente para rampas accesibles."
+             en: "Normative slope value for accessible ramps."
+          Elementos:
+             categoria.revit: "[ OST_Ramps ]"
+             classe.ifc: "[ IfcRamp ]"
+          Códigos:
+             código.abnt: "[ 3E.08.06.02 ]"
+
+    Classe: Inclinação.Veicular
+          Hierarquia:
+             Niv1: Conceitos
+             Niv2: Circulações
+             Niv3: Elementos.de.Acessibilidade
+             Niv4: Acessibilidade
+          Definição:
+             pt: "Valor de inclinação normativa de rampas veiculares em estacionamentos."
+             es: "Valor normativo de pendiente para rampas de vehículos en aparcamientos."
+             en: "Normative slope value for vehicle ramps in parking lots."
+          Elementos:
+             categoria.revit: "[ OST_Ramps ]"
+             classe.ifc: "[ IfcRamp ]"
+          Códigos:
+             código.abnt: "[ 3E.08.06.02 ]"
 
     Classe: Elevador.Hidráulico
           Hierarquia:
@@ -2805,149 +2842,213 @@ Ontologia:
           Códigos:
              código.abnt: "[ 3E.08.06.04 ]"
 
-    Classe: Escada.Interrupção
+    Classe: Rampa.Convencional
           Hierarquia:
              Niv1: Conceitos
              Niv2: Circulações
-             Niv3: Elementos.Simbólicos
-             Niv4: Escadas.Símbolos
+             Niv3: Elementos.de.Circulação
+             Niv4: Rampas
           Definição:
-             pt: "Escada Interrupção"
-             es: "Escaleras: marca de interrupción."
-             en: "Ladder Interruption"
+             pt: "Rampa é uma passagem inclinada que proporciona uma ligação de circulação para pessoas ou veículos. Para ABNT NBR 9050 de acessibilidade a inclinação longitudinal máxima de 8,33% (1:12) em novos projetos."
+             es: "Una rampa es una pasarela inclinada que proporciona un enlace de tráfico para personas o vehículos. Para ABNT NBR 9050 de acesibilidad la inclinación longitudinal máxima de 8,33% (1:12) en nuevos proyectos."
+             en: "A ramp is an inclined walkway that provides a traffic link for people or vehicles. For ABNT NBR 9050 of accessibility the maximum longitudinal inclination of 8.33% (1:12) in new projects."
           Elementos:
-             categoria.revit: "[ OST_StairsCutMarks ]"
-             classe.ifc: "[ IfcBuildingElementProxy ]"
+             categoria.revit: "[ OST_Ramps ]"
+             classe.ifc: "[ IfcRamp ]"
           Códigos:
-             código.abnt: "[ 3E.08.06.04 ]"
+             código.abnt: "[ 3E.08.06.02 ]"
 
-    Classe: Escada.Interrupção.Projeção
+    Classe: Rampa.Reta
           Hierarquia:
              Niv1: Conceitos
              Niv2: Circulações
-             Niv3: Elementos.Simbólicos
-             Niv4: Escadas.Símbolos
+             Niv3: Elementos.de.Circulação
+             Niv4: Rampas
           Definição:
-             pt: "Escada Interrupção Projeção"
-             es: "Escaleras: marca de interrupción por encima del corte."
-             en: "Ladder Interruption Projection"
+             pt: "Rampa reta composta por um lance único."
+             es: "Rampa recta compuesta por un trecho."
+             en: "Straight ramp consisting of a single flight."
           Elementos:
-             categoria.revit: "[ OST_StairsCutMarksAboveCut ]"
-             classe.ifc: "[ IfcBuildingElementProxy ]"
+             categoria.revit: "[ OST_Ramps ]"
+             classe.ifc: "[ IfcRampSTRAIGHT_RUN_RAMP ]"
           Códigos:
-             código.abnt: "[ 3E.08.06.04 ]"
+             código.abnt: "[ 3E.08.06.02 ]"
 
-    Classe: Numeração.Degraus
+    Classe: Rampa.Reta.2.Lances
           Hierarquia:
              Niv1: Conceitos
              Niv2: Circulações
-             Niv3: Elementos.Simbólicos
-             Niv4: Escadas.Símbolos
+             Niv3: Elementos.de.Circulação
+             Niv4: Rampas
           Definição:
-             pt: "Escada Degraus Numeração"
-             es: "Numeración de escalones de escalera"
-             en: "Ladder Steps Numbering"
+             pt: "Rampa reta composta por dois lances retos alinhados com patamar intermediário."
+             es: "Rampa recta compuesta por dos trechos alineados con descanso intermediário."
+             en: "Straight ramp composed of two straight flights aligned with an intermediate landing."
           Elementos:
-             categoria.revit: "[ OST_StairsTriserNumbers ]"
-             classe.ifc: "[ IfcBuildingElementProxy ]"
+             categoria.revit: "[ OST_Ramps ]"
+             classe.ifc: "[ IfcRampTWO_STRAIGHT_RUN_RAMP ]"
           Códigos:
-             código.abnt: "[ 3E.08.06.04 ]"
+             código.abnt: "[ 3E.08.06.02 ]"
 
-    Classe: Seta.Escada
+    Classe: Rampa.Espiral
           Hierarquia:
              Niv1: Conceitos
              Niv2: Circulações
-             Niv3: Elementos.Simbólicos
-             Niv4: Escadas.Símbolos
+             Niv3: Elementos.de.Circulação
+             Niv4: Rampas
           Definição:
-             pt: "Escada Seta"
-             es: "Escaleras: línea de camino."
-             en: "Arrow Ladder"
+             pt: "Rampa com formato circular ou elíptico."
+             es: "Rampa con formato circular o elíptico."
+             en: "Ramp with circular or elliptical shape."
           Elementos:
-             categoria.revit: "[ OST_StairsPaths ]"
-             classe.ifc: "[ IfcBuildingElementProxy ]"
+             categoria.revit: "[ OST_Ramps ]"
+             classe.ifc: "[ IfcRampSPIRAL_RAMP ]"
           Códigos:
-             código.abnt: "[ 3E.08.06.04 ]"
+             código.abnt: "[ 3E.08.06.02 ]"
 
-    Classe: Seta.Escada.Projeção
+    Classe: Rampa.U
           Hierarquia:
              Niv1: Conceitos
              Niv2: Circulações
-             Niv3: Elementos.Simbólicos
-             Niv4: Escadas.Símbolos
+             Niv3: Elementos.de.Circulação
+             Niv4: Rampas
           Definição:
-             pt: "Escada Seta Projeção"
-             es: "Escaleras: línea de camino por encima del corte."
-             en: "Ladder Arrow Projection"
+             pt: "Rampa fazendo uma volta de 180°, consistindo em dois lances retos conectados por um único patamar de descanso."
+             es: "Rampa de um retorno de 180°, consistiendo en dos trechos rectos conectados por un único descanso."
+             en: "Ramp making a 180° turn, consisting of two straight flights connected by a single resting landing."
           Elementos:
-             categoria.revit: "[ OST_StairsPathsAboveCut ]"
-             classe.ifc: "[ IfcBuildingElementProxy ]"
+             categoria.revit: "[ OST_Ramps ]"
+             classe.ifc: "[ IfcRampHALF_TURN_RAMP ]"
           Códigos:
-             código.abnt: "[ 3E.08.06.04 ]"
+             código.abnt: "[ 3E.08.06.02 ]"
 
-    Classe: Seta.Desce.Escada
+    Classe: Rampa.U.Longa
           Hierarquia:
              Niv1: Conceitos
              Niv2: Circulações
-             Niv3: Elementos.Simbólicos
-             Niv4: Escadas.Símbolos
+             Niv3: Elementos.de.Circulação
+             Niv4: Rampas
           Definição:
-             pt: "Escada Seta Desce"
-             es: "Escalera flecha bajada"
-             en: "Ladder Arrow Descends"
+             pt: "Rampa fazendo uma volta de 180°, consistindo em três lances retos conectados por dois patamares de descanso."
+             es: "Rampa de um retorno de 180°, consistindo en tres trechos rectos conectados por dos descansos."
+             en: "Ramp making a 180° turn, consisting of three straight flights connected by two rest landings."
           Elementos:
-             categoria.revit: "[ OST_StairsDownArrows ]"
-             classe.ifc: "[ IfcBuildingElementProxy ]"
+             categoria.revit: "[ OST_Ramps ]"
+             classe.ifc: "[ IfcRampTWO_QUARTER_TURN_RAMP ]"
           Códigos:
-             código.abnt: "[ 3E.08.06.04 ]"
+             código.abnt: "[ 3E.08.06.02 ]"
 
-    Classe: Seta.Sobe.Escada
+    Classe: Rampa.L
           Hierarquia:
              Niv1: Conceitos
              Niv2: Circulações
-             Niv3: Elementos.Simbólicos
-             Niv4: Escadas.Símbolos
+             Niv3: Elementos.de.Circulação
+             Niv4: Rampas
           Definição:
-             pt: "Escada Seta Sobe"
-             es: "Escalera flechas de subida"
-             en: "Ladder Arrow Climbs"
+             pt: "Rampa fazendo uma curva de 90 °, consistindo em dois lances retos conectados por um patamar de descanso."
+             es: "Rampa en 90°, consistiendo en dos trechos rectos conectados por un descanso."
+             en: "Ramp making a 90° turn, consisting of two straight flights connected by a resting landing."
           Elementos:
-             categoria.revit: "[ OST_StairsUpArrows ]"
-             classe.ifc: "[ IfcBuildingElementProxy ]"
+             categoria.revit: "[ OST_Ramps ]"
+             classe.ifc: "[ IfcRampQUARTER_TURN_RAMP ]"
           Códigos:
-             código.abnt: "[ 3E.08.06.04 ]"
+             código.abnt: "[ 3E.08.06.02 ]"
 
-    Classe: Texto.Desce.Escada
+    Classe: Rampa.Incompleta
           Hierarquia:
              Niv1: Conceitos
              Niv2: Circulações
-             Niv3: Elementos.Simbólicos
-             Niv4: Escadas.Símbolos
+             Niv3: Elementos.de.Circulação
+             Niv4: Rampas
           Definição:
-             pt: "Escada Texto Desce"
-             es: "Texto Bajar de escaleras"
-             en: "Text Ladder Descends"
+             pt: "Rampas: incompletas."
+             es: "Rampas: incompletas."
+             en: "Ramps: incomplete."
           Elementos:
-             categoria.revit: "[ OST_StairsDownText ]"
+             categoria.revit: "[ OST_RampsIncomplete ]"
              classe.ifc: "[ IfcBuildingElementProxy ]"
           Códigos:
-             código.abnt: "[ 3E.08.06.04 ]"
+             código.abnt: "[ 3E.08.06.02 ]"
 
-    Classe: Texto.Sobe.Escada
+    Classe: Rampa.Suporte.Lateral
           Hierarquia:
              Niv1: Conceitos
              Niv2: Circulações
-             Niv3: Elementos.Simbólicos
-             Niv4: Escadas.Símbolos
+             Niv3: Elementos.de.Circulação
+             Niv4: Rampas
           Definição:
-             pt: "Escada Texto Sobe"
-             es: "Texto Subir de escaleras"
-             en: "Text Ladder Climbs"
+             pt: "Rampas: suporte lateral."
+             es: "Rampas: suporte lateral."
+             en: "Ramps: Side support."
           Elementos:
-             categoria.revit: "[ OST_StairsUpText ]"
+             categoria.revit: "[ OST_RampsStringer ]"
              classe.ifc: "[ IfcBuildingElementProxy ]"
           Códigos:
-             código.abnt: "[ 3E.08.06.04 ]"
+             código.abnt: "[ 3E.08.06.02 ]"
+
+    Classe: Rampa.Suporte.Lateral.Projeção
+          Hierarquia:
+             Niv1: Conceitos
+             Niv2: Circulações
+             Niv3: Elementos.de.Circulação
+             Niv4: Rampas
+          Definição:
+             pt: "Rampas: suporte lateral projeção cortada."
+             es: "Rampas: suporte lateral projección cortada."
+             en: "Ramps: side projection support cut out."
+          Elementos:
+             categoria.revit: "[ OST_RampsStringerAboveCut ]"
+             classe.ifc: "[ IfcBuildingElementProxy ]"
+          Códigos:
+             código.abnt: "[ 3E.08.06.02 ]"
+
+    Classe: Lance.Rampa
+          Hierarquia:
+             Niv1: Conceitos
+             Niv2: Circulações
+             Niv3: Elementos.de.Circulação
+             Niv4: Rampas
+          Definição:
+             pt: "Trecho reto contínuo de rampa entre dois patamares."
+             es: "Trecho recto continuo de rampa entre dos descansos."
+             en: "Continuous straight stretch of ramp between two levels."
+          Elementos:
+             categoria.revit: "[ OST_Ramps ]"
+             classe.ifc: "[ IfcRampFlight ]"
+          Códigos:
+             código.abnt: "[ 3E.08.06.02 ]"
+
+    Classe: Lance.Curvo.Rampa
+          Hierarquia:
+             Niv1: Conceitos
+             Niv2: Circulações
+             Niv3: Elementos.de.Circulação
+             Niv4: Rampas
+          Definição:
+             pt: "Trecho curvo contínuo de rampa entre dois patamares."
+             es: "Trecho curvo continuo de rampa entre dos descansos."
+             en: "Continuous curved section of ramp between two levels."
+          Elementos:
+             categoria.revit: "[ OST_Ramps ]"
+             classe.ifc: "[ IfcRampFlightSPIRAL"
+          Códigos:
+             código.abnt: "[ 3E.08.06.02 ]"
+
+    Classe: Lance.Reto.Rampa
+          Hierarquia:
+             Niv1: Conceitos
+             Niv2: Circulações
+             Niv3: Elementos.de.Circulação
+             Niv4: Rampas
+          Definição:
+             pt: "Lance de rampa reto."
+             es: "Trecho de rampa recto."
+             en: "Straight ramp throw."
+          Elementos:
+             categoria.revit: "[ OST_Ramps ]"
+             classe.ifc: "[ IfcRampFlightSTRAIGHT ]"
+          Códigos:
+             código.abnt: "[ 3E.08.06.02 ]"
 
     Classe: Guardacorpo
           Hierarquia:
@@ -3509,213 +3610,191 @@ Ontologia:
           Códigos:
              código.abnt: "[ 3E.08.04.10 ]"
 
-    Classe: Rampa.Convencional
+    Classe: Caminho.Nós
           Hierarquia:
              Niv1: Conceitos
              Niv2: Circulações
-             Niv3: Elementos.de.Circulação
-             Niv4: Rampas
+             Niv3: Elementos.de.Trajetos
+             Niv4: Trajetos
           Definição:
-             pt: "Rampa é uma passagem inclinada que proporciona uma ligação de circulação para pessoas ou veículos. Para ABNT NBR 9050 de acessibilidade a inclinação longitudinal máxima de 8,33% (1:12) em novos projetos."
-             es: "Una rampa es una pasarela inclinada que proporciona un enlace de tráfico para personas o vehículos. Para ABNT NBR 9050 de acesibilidad la inclinación longitudinal máxima de 8,33% (1:12) en nuevos proyectos."
-             en: "A ramp is an inclined walkway that provides a traffic link for people or vehicles. For ABNT NBR 9050 of accessibility the maximum longitudinal inclination of 8.33% (1:12) in new projects."
+             pt: "Layout - Nodos"
+             es: "Disposición - Nodos"
+             en: "Layout - Nodes"
           Elementos:
-             categoria.revit: "[ OST_Ramps ]"
-             classe.ifc: "[ IfcRamp ]"
-          Códigos:
-             código.abnt: "[ 3E.08.06.02 ]"
+             categoria.revit: "[ OST_LayoutNodes ]"
+             classe.ifc: "[ IfcAnnotation ]"
 
-    Classe: Rampa.Reta
+    Classe: Caminho.Trajeto
           Hierarquia:
              Niv1: Conceitos
              Niv2: Circulações
-             Niv3: Elementos.de.Circulação
-             Niv4: Rampas
+             Niv3: Elementos.de.Trajetos
+             Niv4: Trajetos
           Definição:
-             pt: "Rampa reta composta por um lance único."
-             es: "Rampa recta compuesta por un trecho."
-             en: "Straight ramp consisting of a single flight."
+             pt: "Layout - Bases do caminho"
+             es: "Diseño - Bases de Ruta"
+             en: "Layout - Bases of the path"
           Elementos:
-             categoria.revit: "[ OST_Ramps ]"
-             classe.ifc: "[ IfcRampSTRAIGHT_RUN_RAMP ]"
-          Códigos:
-             código.abnt: "[ 3E.08.06.02 ]"
+             categoria.revit: "[ OST_PathOfTravelLines ]"
+             classe.ifc: "[ IfcAnnotation ]"
 
-    Classe: Rampa.Reta.2.Lances
+    Classe: Caminho.Tubulação
           Hierarquia:
              Niv1: Conceitos
              Niv2: Circulações
-             Niv3: Elementos.de.Circulação
-             Niv4: Rampas
+             Niv3: Elementos.de.Trajetos
+             Niv4: Trajetos
           Definição:
-             pt: "Rampa reta composta por dois lances retos alinhados com patamar intermediário."
-             es: "Rampa recta compuesta por dos trechos alineados con descanso intermediário."
-             en: "Straight ramp composed of two straight flights aligned with an intermediate landing."
+             pt: "Layout - Bases do trazado de tubulações"
+             es: "Diseño - Conceptos básicos sobre la disposición de tuberías"
+             en: "Layout - Bases of the pipe brought"
           Elementos:
-             categoria.revit: "[ OST_Ramps ]"
-             classe.ifc: "[ IfcRampTWO_STRAIGHT_RUN_RAMP ]"
-          Códigos:
-             código.abnt: "[ 3E.08.06.02 ]"
+             categoria.revit: "[ OST_LayoutPathBase_Pipings ]"
+             classe.ifc: "[ IfcAnnotation ]"
 
-    Classe: Rampa.Espiral
+    Classe: Escada.Interrupção
           Hierarquia:
              Niv1: Conceitos
              Niv2: Circulações
-             Niv3: Elementos.de.Circulação
-             Niv4: Rampas
+             Niv3: Elementos.Simbólicos
+             Niv4: Escadas.Símbolos
           Definição:
-             pt: "Rampa com formato circular ou elíptico."
-             es: "Rampa con formato circular o elíptico."
-             en: "Ramp with circular or elliptical shape."
+             pt: "Escada Interrupção"
+             es: "Escaleras: marca de interrupción."
+             en: "Ladder Interruption"
           Elementos:
-             categoria.revit: "[ OST_Ramps ]"
-             classe.ifc: "[ IfcRampSPIRAL_RAMP ]"
-          Códigos:
-             código.abnt: "[ 3E.08.06.02 ]"
-
-    Classe: Rampa.U
-          Hierarquia:
-             Niv1: Conceitos
-             Niv2: Circulações
-             Niv3: Elementos.de.Circulação
-             Niv4: Rampas
-          Definição:
-             pt: "Rampa fazendo uma volta de 180°, consistindo em dois lances retos conectados por um único patamar de descanso."
-             es: "Rampa de um retorno de 180°, consistiendo en dos trechos rectos conectados por un único descanso."
-             en: "Ramp making a 180° turn, consisting of two straight flights connected by a single resting landing."
-          Elementos:
-             categoria.revit: "[ OST_Ramps ]"
-             classe.ifc: "[ IfcRampHALF_TURN_RAMP ]"
-          Códigos:
-             código.abnt: "[ 3E.08.06.02 ]"
-
-    Classe: Rampa.U.Longa
-          Hierarquia:
-             Niv1: Conceitos
-             Niv2: Circulações
-             Niv3: Elementos.de.Circulação
-             Niv4: Rampas
-          Definição:
-             pt: "Rampa fazendo uma volta de 180°, consistindo em três lances retos conectados por dois patamares de descanso."
-             es: "Rampa de um retorno de 180°, consistindo en tres trechos rectos conectados por dos descansos."
-             en: "Ramp making a 180° turn, consisting of three straight flights connected by two rest landings."
-          Elementos:
-             categoria.revit: "[ OST_Ramps ]"
-             classe.ifc: "[ IfcRampTWO_QUARTER_TURN_RAMP ]"
-          Códigos:
-             código.abnt: "[ 3E.08.06.02 ]"
-
-    Classe: Rampa.L
-          Hierarquia:
-             Niv1: Conceitos
-             Niv2: Circulações
-             Niv3: Elementos.de.Circulação
-             Niv4: Rampas
-          Definição:
-             pt: "Rampa fazendo uma curva de 90 °, consistindo em dois lances retos conectados por um patamar de descanso."
-             es: "Rampa en 90°, consistiendo en dos trechos rectos conectados por un descanso."
-             en: "Ramp making a 90° turn, consisting of two straight flights connected by a resting landing."
-          Elementos:
-             categoria.revit: "[ OST_Ramps ]"
-             classe.ifc: "[ IfcRampQUARTER_TURN_RAMP ]"
-          Códigos:
-             código.abnt: "[ 3E.08.06.02 ]"
-
-    Classe: Rampa.Incompleta
-          Hierarquia:
-             Niv1: Conceitos
-             Niv2: Circulações
-             Niv3: Elementos.de.Circulação
-             Niv4: Rampas
-          Definição:
-             pt: "Rampas: incompletas."
-             es: "Rampas: incompletas."
-             en: "Ramps: incomplete."
-          Elementos:
-             categoria.revit: "[ OST_RampsIncomplete ]"
+             categoria.revit: "[ OST_StairsCutMarks ]"
              classe.ifc: "[ IfcBuildingElementProxy ]"
           Códigos:
-             código.abnt: "[ 3E.08.06.02 ]"
+             código.abnt: "[ 3E.08.06.04 ]"
 
-    Classe: Rampa.Suporte.Lateral
+    Classe: Escada.Interrupção.Projeção
           Hierarquia:
              Niv1: Conceitos
              Niv2: Circulações
-             Niv3: Elementos.de.Circulação
-             Niv4: Rampas
+             Niv3: Elementos.Simbólicos
+             Niv4: Escadas.Símbolos
           Definição:
-             pt: "Rampas: suporte lateral."
-             es: "Rampas: suporte lateral."
-             en: "Ramps: Side support."
+             pt: "Escada Interrupção Projeção"
+             es: "Escaleras: marca de interrupción por encima del corte."
+             en: "Ladder Interruption Projection"
           Elementos:
-             categoria.revit: "[ OST_RampsStringer ]"
+             categoria.revit: "[ OST_StairsCutMarksAboveCut ]"
              classe.ifc: "[ IfcBuildingElementProxy ]"
           Códigos:
-             código.abnt: "[ 3E.08.06.02 ]"
+             código.abnt: "[ 3E.08.06.04 ]"
 
-    Classe: Rampa.Suporte.Lateral.Projeção
+    Classe: Numeração.Degraus
           Hierarquia:
              Niv1: Conceitos
              Niv2: Circulações
-             Niv3: Elementos.de.Circulação
-             Niv4: Rampas
+             Niv3: Elementos.Simbólicos
+             Niv4: Escadas.Símbolos
           Definição:
-             pt: "Rampas: suporte lateral projeção cortada."
-             es: "Rampas: suporte lateral projección cortada."
-             en: "Ramps: side projection support cut out."
+             pt: "Escada Degraus Numeração"
+             es: "Numeración de escalones de escalera"
+             en: "Ladder Steps Numbering"
           Elementos:
-             categoria.revit: "[ OST_RampsStringerAboveCut ]"
+             categoria.revit: "[ OST_StairsTriserNumbers ]"
              classe.ifc: "[ IfcBuildingElementProxy ]"
           Códigos:
-             código.abnt: "[ 3E.08.06.02 ]"
+             código.abnt: "[ 3E.08.06.04 ]"
 
-    Classe: Lance.Rampa
+    Classe: Seta.Escada
           Hierarquia:
              Niv1: Conceitos
              Niv2: Circulações
-             Niv3: Elementos.de.Circulação
-             Niv4: Rampas
+             Niv3: Elementos.Simbólicos
+             Niv4: Escadas.Símbolos
           Definição:
-             pt: "Trecho reto contínuo de rampa entre dois patamares."
-             es: "Trecho recto continuo de rampa entre dos descansos."
-             en: "Continuous straight stretch of ramp between two levels."
+             pt: "Escada Seta"
+             es: "Escaleras: línea de camino."
+             en: "Arrow Ladder"
           Elementos:
-             categoria.revit: "[ OST_Ramps ]"
-             classe.ifc: "[ IfcRampFlight ]"
+             categoria.revit: "[ OST_StairsPaths ]"
+             classe.ifc: "[ IfcBuildingElementProxy ]"
           Códigos:
-             código.abnt: "[ 3E.08.06.02 ]"
+             código.abnt: "[ 3E.08.06.04 ]"
 
-    Classe: Lance.Curvo.Rampa
+    Classe: Seta.Escada.Projeção
           Hierarquia:
              Niv1: Conceitos
              Niv2: Circulações
-             Niv3: Elementos.de.Circulação
-             Niv4: Rampas
+             Niv3: Elementos.Simbólicos
+             Niv4: Escadas.Símbolos
           Definição:
-             pt: "Trecho curvo contínuo de rampa entre dois patamares."
-             es: "Trecho curvo continuo de rampa entre dos descansos."
-             en: "Continuous curved section of ramp between two levels."
+             pt: "Escada Seta Projeção"
+             es: "Escaleras: línea de camino por encima del corte."
+             en: "Ladder Arrow Projection"
           Elementos:
-             categoria.revit: "[ OST_Ramps ]"
-             classe.ifc: "[ IfcRampFlightSPIRAL"
+             categoria.revit: "[ OST_StairsPathsAboveCut ]"
+             classe.ifc: "[ IfcBuildingElementProxy ]"
           Códigos:
-             código.abnt: "[ 3E.08.06.02 ]"
+             código.abnt: "[ 3E.08.06.04 ]"
 
-    Classe: Lance.Reto.Rampa
+    Classe: Seta.Desce.Escada
           Hierarquia:
              Niv1: Conceitos
              Niv2: Circulações
-             Niv3: Elementos.de.Circulação
-             Niv4: Rampas
+             Niv3: Elementos.Simbólicos
+             Niv4: Escadas.Símbolos
           Definição:
-             pt: "Lance de rampa reto."
-             es: "Trecho de rampa recto."
-             en: "Straight ramp throw."
+             pt: "Escada Seta Desce"
+             es: "Escalera flecha bajada"
+             en: "Ladder Arrow Descends"
           Elementos:
-             categoria.revit: "[ OST_Ramps ]"
-             classe.ifc: "[ IfcRampFlightSTRAIGHT ]"
+             categoria.revit: "[ OST_StairsDownArrows ]"
+             classe.ifc: "[ IfcBuildingElementProxy ]"
           Códigos:
-             código.abnt: "[ 3E.08.06.02 ]"
+             código.abnt: "[ 3E.08.06.04 ]"
+
+    Classe: Seta.Sobe.Escada
+          Hierarquia:
+             Niv1: Conceitos
+             Niv2: Circulações
+             Niv3: Elementos.Simbólicos
+             Niv4: Escadas.Símbolos
+          Definição:
+             pt: "Escada Seta Sobe"
+             es: "Escalera flechas de subida"
+             en: "Ladder Arrow Climbs"
+          Elementos:
+             categoria.revit: "[ OST_StairsUpArrows ]"
+             classe.ifc: "[ IfcBuildingElementProxy ]"
+          Códigos:
+             código.abnt: "[ 3E.08.06.04 ]"
+
+    Classe: Texto.Desce.Escada
+          Hierarquia:
+             Niv1: Conceitos
+             Niv2: Circulações
+             Niv3: Elementos.Simbólicos
+             Niv4: Escadas.Símbolos
+          Definição:
+             pt: "Escada Texto Desce"
+             es: "Texto Bajar de escaleras"
+             en: "Text Ladder Descends"
+          Elementos:
+             categoria.revit: "[ OST_StairsDownText ]"
+             classe.ifc: "[ IfcBuildingElementProxy ]"
+          Códigos:
+             código.abnt: "[ 3E.08.06.04 ]"
+
+    Classe: Texto.Sobe.Escada
+          Hierarquia:
+             Niv1: Conceitos
+             Niv2: Circulações
+             Niv3: Elementos.Simbólicos
+             Niv4: Escadas.Símbolos
+          Definição:
+             pt: "Escada Texto Sobe"
+             es: "Texto Subir de escaleras"
+             en: "Text Ladder Climbs"
+          Elementos:
+             categoria.revit: "[ OST_StairsUpText ]"
+             classe.ifc: "[ IfcBuildingElementProxy ]"
+          Códigos:
+             código.abnt: "[ 3E.08.06.04 ]"
 
     Classe: Projeção.Rampa
           Hierarquia:
@@ -3797,48 +3876,6 @@ Ontologia:
           Códigos:
              código.abnt: "[ 3E.08.06.02 ]"
 
-    Classe: Caminho.Nós
-          Hierarquia:
-             Niv1: Conceitos
-             Niv2: Circulações
-             Niv3: Elementos.de.Trajetos
-             Niv4: Trajetos
-          Definição:
-             pt: "Layout - Nodos"
-             es: "Disposición - Nodos"
-             en: "Layout - Nodes"
-          Elementos:
-             categoria.revit: "[ OST_LayoutNodes ]"
-             classe.ifc: "[ IfcAnnotation ]"
-
-    Classe: Caminho.Trajeto
-          Hierarquia:
-             Niv1: Conceitos
-             Niv2: Circulações
-             Niv3: Elementos.de.Trajetos
-             Niv4: Trajetos
-          Definição:
-             pt: "Layout - Bases do caminho"
-             es: "Diseño - Bases de Ruta"
-             en: "Layout - Bases of the path"
-          Elementos:
-             categoria.revit: "[ OST_PathOfTravelLines ]"
-             classe.ifc: "[ IfcAnnotation ]"
-
-    Classe: Caminho.Tubulação
-          Hierarquia:
-             Niv1: Conceitos
-             Niv2: Circulações
-             Niv3: Elementos.de.Trajetos
-             Niv4: Trajetos
-          Definição:
-             pt: "Layout - Bases do trazado de tubulações"
-             es: "Diseño - Conceptos básicos sobre la disposición de tuberías"
-             en: "Layout - Bases of the pipe brought"
-          Elementos:
-             categoria.revit: "[ OST_LayoutPathBase_Pipings ]"
-             classe.ifc: "[ IfcAnnotation ]"
-
     Classe: Escada
           Hierarquia:
              Niv1: Projeto
@@ -3905,30 +3942,6 @@ Ontologia:
 
   Indivíduos:
     Individuo:
-          nome: Rampa.Padrão
-          classe: Rampa.Reta
-          Fatos:
-                   descrição: "Um tipo de escada conceitual"
-
-    Individuo:
-          nome: Rampa.Veicular
-          classe: Rampa.Espiral
-          Fatos:
-                   descrição: "Um tipo de escada conceitual"
-
-    Individuo:
-          nome: EscadaPpal
-          classe: Escada.Curva
-          Fatos:
-                   descrição: "Um tipo de escada conceitual"
-
-    Individuo:
-          nome: EscadasInc
-          classe: Escada.U
-          Fatos:
-                   descrição: "Um tipo de escada conceitual"
-
-    Individuo:
           nome: Proj_A
           classe: Projeto
           Fatos:
@@ -3944,6 +3957,64 @@ Ontologia:
                    descrição: "O projeto de circulação concreto"
                    nome: "Layout de circulação do projeto"
                    código: "PRJCIRC"
+
+    Individuo:
+          nome: IAC
+          classe: Inclinação.Acessível
+          Fatos:
+                   é.usada.em: "Rampa.Padrão"
+                   descrição: "Define um valor de inclinação de rampa acessível"
+                   inclinação.máxima: "0,05"
+
+    Individuo:
+          nome: IAV
+          classe: Inclinação.Veicular
+          Fatos:
+                   é.usada.em: "Rampa.Veicular"
+                   descrição: "Define um valor de inclinação de rampa para veículos"
+                   inclinação.máxima: "0,2"
+
+    Individuo:
+          nome: Rampa.R
+          classe: Rampa.Reta
+          Fatos:
+                   é.usada.em: "Rampa.Padrão"
+                   descrição: "Um tipo de escada conceitual"
+
+    Individuo:
+          nome: Rampa.E
+          classe: Rampa.Espiral
+          Fatos:
+                   é.usada.em: "Rampa.Veicular"
+                   descrição: "Um tipo de escada conceitual"
+
+    Individuo:
+          nome: Rampa.Padrão
+          classe: Rampa
+          Fatos:
+                   é.formato: "Rampa.R"
+                   é.inclinação: "IAC"
+                   descrição: "Um tipo de escada concreta do projeto"
+
+    Individuo:
+          nome: Rampa.Veicular
+          classe: Rampa
+          Fatos:
+                   é.formato: "Rampa.E"
+                   é.inclinação: "IAV"
+                   descrição: "Um tipo de escada concreta do projeto"
+
+    Individuo:
+          nome: EscadaPpal
+          classe: Escada.Curva
+          Fatos:
+                   descrição: "Um tipo de escada conceitual"
+
+    Individuo:
+          nome: EscadasInc
+          classe: Escada.U
+          Fatos:
+                   descrição: "Um tipo de escada conceitual"
 
     Individuo:
           nome: Escada.Hall_01
