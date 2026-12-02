@@ -24,7 +24,7 @@ Ontology:  <https://github.com/JLMenegotto/RepoOnto#Objetos_BIM_Circulação>
 	Annotations: bim:Info "Norma-Referência-02: -"@pt
 	Annotations: bim:Info "Norma-Referência-03: -"@pt
 	Annotations: bim:Info "Observações: Modelo de informação IFC 4x3 e Categorias Revit 2026"@pt
-	Annotations: bim:Info "DataHora: 02/12/2026 13:42:12"@pt
+	Annotations: bim:Info "DataHora: 02/12/2026 14:12:22"@pt
 	Annotations: bim:Info "Advertência: Algumas traduções podem precisar de revisão - Traducción al español incorporada"@pt
 	Annotations: bim:Info "Aviso: -"@pt
 	Annotations: bim:Info "Alert: -"@pt
@@ -2629,27 +2629,62 @@ Class: bim:Circulações
 	SubClassOf: bim:Conceitos
 
 
-Class: bim:Requisitos.Normativos
-	Annotations: bim:Info "Requisitos.Normativos"@pt
+Class: bim:Elementos.de.Acessibilidade
+	Annotations: bim:Info "Elementos.de.Acessibilidade"@pt
 	SubClassOf: bim:Circulações
-
-
-Class: bim:Parâmetros.Normativos
-	Annotations: bim:Info "Parâmetros Normativos"@pt
-	SubClassOf: bim:Requisitos.Normativos
 
 
 Class: bim:Acessibilidade
 	Annotations: bim:Info "Acessibilidade"@pt
-	Annotations: bim:Definição "Valor de inclinação da rampa"@pt
-	Annotations: bim:Definición "Valor de inclinación de la rampa"@es
-	Annotations: bim:Definition "Ramp slope value"@en
+	SubClassOf: bim:Elementos.de.Acessibilidade
+
+
+Class: bim:Inclinação
+	Annotations: bim:Info "Inclinação"@pt
+	Annotations: bim:Definição "Valor de inclinação de projeto da rampa"@pt
+	Annotations: bim:Definición "Valor de la pendiente de diseño de rampa"@es
+	Annotations: bim:Definition "Ramp design slope value"@en
 	Annotations: bim:Natureza "Circulações"@pt
-	Annotations: bim:Espécie "Requisitos.Normativos"@pt
-	Annotations: bim:Tema "Parâmetros.Normativos"@pt
+	Annotations: bim:Espécie "Elementos.de.Acessibilidade"@pt
+	Annotations: bim:Tema "Acessibilidade"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
 	Annotations: bim:Chave "Key-CIRCU-1"
-	SubClassOf: bim:Parâmetros.Normativos
+	Annotations: bim:CatRevit "[ OST_Ramps ]"
+	Annotations: bim:ClasseIfc "[ IfcRamp ]"
+	Annotations: bim:CódigoABNT "[ 3E.08.06.02 ]"
+	SubClassOf: bim:Acessibilidade
+
+
+Class: bim:Inclinação.Acessível
+	Annotations: bim:Info "Inclinação.Acessível"@pt
+	Annotations: bim:Definição "Valor de inclinação normativa de rampas acessíveis."@pt
+	Annotations: bim:Definición "Valor normativo de pendiente para rampas accesibles."@es
+	Annotations: bim:Definition "Normative slope value for accessible ramps."@en
+	Annotations: bim:Natureza "Circulações"@pt
+	Annotations: bim:Espécie "Elementos.de.Acessibilidade"@pt
+	Annotations: bim:Tema "Acessibilidade"@pt
+	Annotations: bim:Disciplina "Arquitetura"@pt
+	Annotations: bim:Chave "Key-CIRCU-1"
+	Annotations: bim:CatRevit "[ OST_Ramps ]"
+	Annotations: bim:ClasseIfc "[ IfcRamp ]"
+	Annotations: bim:CódigoABNT "[ 3E.08.06.02 ]"
+	SubClassOf: bim:Acessibilidade
+
+
+Class: bim:Inclinação.Veicular
+	Annotations: bim:Info "Inclinação.Veicular"@pt
+	Annotations: bim:Definição "Valor de inclinação normativa de rampas veiculares em estacionamentos."@pt
+	Annotations: bim:Definición "Valor normativo de pendiente para rampas de vehículos en aparcamientos."@es
+	Annotations: bim:Definition "Normative slope value for vehicle ramps in parking lots."@en
+	Annotations: bim:Natureza "Circulações"@pt
+	Annotations: bim:Espécie "Elementos.de.Acessibilidade"@pt
+	Annotations: bim:Tema "Acessibilidade"@pt
+	Annotations: bim:Disciplina "Arquitetura"@pt
+	Annotations: bim:Chave "Key-CIRCU-1"
+	Annotations: bim:CatRevit "[ OST_Ramps ]"
+	Annotations: bim:ClasseIfc "[ IfcRamp ]"
+	Annotations: bim:CódigoABNT "[ 3E.08.06.02 ]"
+	SubClassOf: bim:Acessibilidade
 
 
 Class: bim:Elementos.de.Circulação
@@ -2671,7 +2706,7 @@ Class: bim:Elevador.Hidráulico
 	Annotations: bim:Espécie "Elementos.de.Circulação"@pt
 	Annotations: bim:Tema "Elevadores"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-CIRCU-2"
+	Annotations: bim:Chave "Key-CIRCU-1"
 	Annotations: bim:CatRevit "[ MechanicalEquipment : OST_VerticalCirculation ]"
 	Annotations: bim:ClasseIfc "[ IfcTransportElementELEVATOR ]"
 	Annotations: bim:CódigoABNT "[ 3E.08.06.06 ]"
@@ -2687,7 +2722,7 @@ Class: bim:Elevador.Convencional
 	Annotations: bim:Espécie "Elementos.de.Circulação"@pt
 	Annotations: bim:Tema "Elevadores"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-CIRCU-3"
+	Annotations: bim:Chave "Key-CIRCU-1"
 	Annotations: bim:CatRevit "[ MechanicalEquipment : OST_VerticalCirculation ]"
 	Annotations: bim:ClasseIfc "[ IfcTransportElementELEVATOR ]"
 	Annotations: bim:CódigoABNT "[ 3E.08.06.06 ]"
@@ -2703,7 +2738,7 @@ Class: bim:Elevador.MR
 	Annotations: bim:Espécie "Elementos.de.Circulação"@pt
 	Annotations: bim:Tema "Elevadores"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-CIRCU-4"
+	Annotations: bim:Chave "Key-CIRCU-1"
 	Annotations: bim:CatRevit "[ MechanicalEquipment : OST_VerticalCirculation ]"
 	Annotations: bim:ClasseIfc "[ IfcTransportElementELEVATOR ]"
 	Annotations: bim:CódigoABNT "[ 3E.08.06.06 ]"
@@ -2719,7 +2754,7 @@ Class: bim:Elevador.MRL
 	Annotations: bim:Espécie "Elementos.de.Circulação"@pt
 	Annotations: bim:Tema "Elevadores"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-CIRCU-5"
+	Annotations: bim:Chave "Key-CIRCU-1"
 	Annotations: bim:CatRevit "[ MechanicalEquipment : OST_VerticalCirculation ]"
 	Annotations: bim:ClasseIfc "[ IfcTransportElementELEVATOR ]"
 	Annotations: bim:CódigoABNT "[ 3E.08.06.06 ]"
@@ -2735,7 +2770,7 @@ Class: bim:Montacarga
 	Annotations: bim:Espécie "Elementos.de.Circulação"@pt
 	Annotations: bim:Tema "Elevadores"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-CIRCU-6"
+	Annotations: bim:Chave "Key-CIRCU-1"
 	Annotations: bim:CatRevit "[ MechanicalEquipment : OST_VerticalCirculation ]"
 	Annotations: bim:ClasseIfc "[ IfcTransportElementELEVATOR ]"
 	Annotations: bim:CódigoABNT "[ 3E.08.06.06 ]"
@@ -2751,7 +2786,7 @@ Class: bim:Plataforma.de.Elevação
 	Annotations: bim:Espécie "Elementos.de.Circulação"@pt
 	Annotations: bim:Tema "Elevadores"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-CIRCU-7"
+	Annotations: bim:Chave "Key-CIRCU-1"
 	Annotations: bim:CatRevit "[ MechanicalEquipment : OST_VerticalCirculation ]"
 	Annotations: bim:ClasseIfc "[ IfcTransportElementELEVATOR ]"
 	Annotations: bim:CódigoABNT "[ 3E.08.06.10.02 ]"
@@ -2767,7 +2802,7 @@ Class: bim:Plataforma.Articulada
 	Annotations: bim:Espécie "Elementos.de.Circulação"@pt
 	Annotations: bim:Tema "Elevadores"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-CIRCU-8"
+	Annotations: bim:Chave "Key-CIRCU-1"
 	Annotations: bim:CatRevit "[ MechanicalEquipment : OST_VerticalCirculation ]"
 	Annotations: bim:ClasseIfc "[ IfcTransportElementELEVATOR ]"
 	Annotations: bim:CódigoABNT "[ 3E.08.06.10.02 ]"
@@ -2783,7 +2818,7 @@ Class: bim:Plataforma.Cesto
 	Annotations: bim:Espécie "Elementos.de.Circulação"@pt
 	Annotations: bim:Tema "Elevadores"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-CIRCU-9"
+	Annotations: bim:Chave "Key-CIRCU-1"
 	Annotations: bim:CatRevit "[ MechanicalEquipment : OST_VerticalCirculation ]"
 	Annotations: bim:ClasseIfc "[ IfcTransportElementELEVATOR ]"
 	Annotations: bim:CódigoABNT "[ 3E.08.06.10.02 ]"
@@ -2799,7 +2834,7 @@ Class: bim:Acessório.Maquinária
 	Annotations: bim:Espécie "Elementos.de.Circulação"@pt
 	Annotations: bim:Tema "Elevadores"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-CIRCU-10"
+	Annotations: bim:Chave "Key-CIRCU-1"
 	Annotations: bim:CatRevit "[ MechanicalEquipment ]"
 	Annotations: bim:ClasseIfc "[ IfcDiscreteAccessory ]"
 	Annotations: bim:CódigoABNT "[ 3E.56 ]"
@@ -2820,7 +2855,7 @@ Class: bim:Escada.Contorno
 	Annotations: bim:Espécie "Elementos.de.Circulação"@pt
 	Annotations: bim:Tema "Escadas"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-CIRCU-11"
+	Annotations: bim:Chave "Key-CIRCU-1"
 	Annotations: bim:CatRevit "[ OST_StairsOutlines ]"
 	Annotations: bim:ClasseIfc "[ IfcBuildingElementProxy ]"
 	Annotations: bim:CódigoABNT "[ 3E.08.06.04 ]"
@@ -2836,7 +2871,7 @@ Class: bim:Escada.Contorno.Projeção
 	Annotations: bim:Espécie "Elementos.de.Circulação"@pt
 	Annotations: bim:Tema "Escadas"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-CIRCU-12"
+	Annotations: bim:Chave "Key-CIRCU-1"
 	Annotations: bim:CatRevit "[ OST_StairsOutlinesAboveCut ]"
 	Annotations: bim:ClasseIfc "[ IfcBuildingElementProxy ]"
 	Annotations: bim:CódigoABNT "[ 3E.08.06.04 ]"
@@ -2852,7 +2887,7 @@ Class: bim:Escada.Seta.Projeção
 	Annotations: bim:Espécie "Elementos.de.Circulação"@pt
 	Annotations: bim:Tema "Escadas"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-CIRCU-13"
+	Annotations: bim:Chave "Key-CIRCU-1"
 	Annotations: bim:CatRevit "[ OST_StairsPathsAboveCut ]"
 	Annotations: bim:ClasseIfc "[ IfcBuildingElementProxy ]"
 	Annotations: bim:CódigoABNT "[ 3E.08.06.04 ]"
@@ -2868,7 +2903,7 @@ Class: bim:Escada.Degrau.Linha
 	Annotations: bim:Espécie "Elementos.de.Circulação"@pt
 	Annotations: bim:Tema "Escadas"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-CIRCU-14"
+	Annotations: bim:Chave "Key-CIRCU-1"
 	Annotations: bim:CatRevit "[ OST_StairsRiserLines ]"
 	Annotations: bim:ClasseIfc "[ IfcBuildingElementProxy ]"
 	Annotations: bim:CódigoABNT "[ 3E.08.06.04 ]"
@@ -2884,7 +2919,7 @@ Class: bim:Escada.Degrau.Linha.Projeção
 	Annotations: bim:Espécie "Elementos.de.Circulação"@pt
 	Annotations: bim:Tema "Escadas"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-CIRCU-15"
+	Annotations: bim:Chave "Key-CIRCU-1"
 	Annotations: bim:CatRevit "[ OST_StairsRiserLinesAboveCut ]"
 	Annotations: bim:ClasseIfc "[ IfcBuildingElementProxy ]"
 	Annotations: bim:CódigoABNT "[ 3E.08.06.04 ]"
@@ -2900,7 +2935,7 @@ Class: bim:Escada.Esboço.Limite
 	Annotations: bim:Espécie "Elementos.de.Circulação"@pt
 	Annotations: bim:Tema "Escadas"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-CIRCU-16"
+	Annotations: bim:Chave "Key-CIRCU-1"
 	Annotations: bim:CatRevit "[ OST_StairsSketchBoundaryLines ]"
 	Annotations: bim:ClasseIfc "[ IfcBuildingElementProxy ]"
 	Annotations: bim:CódigoABNT "[ 3E.08.06.04 ]"
@@ -2916,7 +2951,7 @@ Class: bim:Escada.Esboço.Patamar
 	Annotations: bim:Espécie "Elementos.de.Circulação"@pt
 	Annotations: bim:Tema "Escadas"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-CIRCU-17"
+	Annotations: bim:Chave "Key-CIRCU-1"
 	Annotations: bim:CatRevit "[ OST_StairsSketchLandingCenterLines ]"
 	Annotations: bim:ClasseIfc "[ IfcBuildingElementProxy ]"
 	Annotations: bim:CódigoABNT "[ 3E.08.06.04 ]"
@@ -2932,7 +2967,7 @@ Class: bim:Escada.Esboço.Caminho
 	Annotations: bim:Espécie "Elementos.de.Circulação"@pt
 	Annotations: bim:Tema "Escadas"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-CIRCU-18"
+	Annotations: bim:Chave "Key-CIRCU-1"
 	Annotations: bim:CatRevit "[ OST_StairsSketchPathLines ]"
 	Annotations: bim:ClasseIfc "[ IfcBuildingElementProxy ]"
 	Annotations: bim:CódigoABNT "[ 3E.08.06.04 ]"
@@ -2948,7 +2983,7 @@ Class: bim:Escada.Esboço.Degraus
 	Annotations: bim:Espécie "Elementos.de.Circulação"@pt
 	Annotations: bim:Tema "Escadas"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-CIRCU-19"
+	Annotations: bim:Chave "Key-CIRCU-1"
 	Annotations: bim:CatRevit "[ OST_StairsSketchRiserLines ]"
 	Annotations: bim:ClasseIfc "[ IfcBuildingElementProxy ]"
 	Annotations: bim:CódigoABNT "[ 3E.08.06.04 ]"
@@ -2964,7 +2999,7 @@ Class: bim:Escada.Esboço.Lances
 	Annotations: bim:Espécie "Elementos.de.Circulação"@pt
 	Annotations: bim:Tema "Escadas"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-CIRCU-20"
+	Annotations: bim:Chave "Key-CIRCU-1"
 	Annotations: bim:CatRevit "[ OST_StairsSketchRunLines ]"
 	Annotations: bim:ClasseIfc "[ IfcBuildingElementProxy ]"
 	Annotations: bim:CódigoABNT "[ 3E.08.06.04 ]"
@@ -2980,7 +3015,7 @@ Class: bim:Escada.Suporte
 	Annotations: bim:Espécie "Elementos.de.Circulação"@pt
 	Annotations: bim:Tema "Escadas"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-CIRCU-21"
+	Annotations: bim:Chave "Key-CIRCU-1"
 	Annotations: bim:CatRevit "[ OST_StairsSupports ]"
 	Annotations: bim:ClasseIfc "[ IfcBuildingElementProxy ]"
 	Annotations: bim:CódigoABNT "[ 3E.08.06.04 ]"
@@ -2996,7 +3031,7 @@ Class: bim:Escada.Suporte.Lateral
 	Annotations: bim:Espécie "Elementos.de.Circulação"@pt
 	Annotations: bim:Tema "Escadas"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-CIRCU-22"
+	Annotations: bim:Chave "Key-CIRCU-1"
 	Annotations: bim:CatRevit "[ OST_StairsStringerCarriage ]"
 	Annotations: bim:ClasseIfc "[ IfcBuildingElementProxy ]"
 	Annotations: bim:CódigoABNT "[ 3E.08.06.04 ]"
@@ -3012,7 +3047,7 @@ Class: bim:Escada.Suporte.Projeção
 	Annotations: bim:Espécie "Elementos.de.Circulação"@pt
 	Annotations: bim:Tema "Escadas"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-CIRCU-23"
+	Annotations: bim:Chave "Key-CIRCU-1"
 	Annotations: bim:CatRevit "[ OST_StairsSupportsAboveCut ]"
 	Annotations: bim:ClasseIfc "[ IfcBuildingElementProxy ]"
 	Annotations: bim:CódigoABNT "[ 3E.08.06.04 ]"
@@ -3028,7 +3063,7 @@ Class: bim:Escada.Degraus
 	Annotations: bim:Espécie "Elementos.de.Circulação"@pt
 	Annotations: bim:Tema "Escadas"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-CIRCU-24"
+	Annotations: bim:Chave "Key-CIRCU-1"
 	Annotations: bim:CatRevit "[ OST_StairsTrisers ]"
 	Annotations: bim:ClasseIfc "[ IfcBuildingElementProxy ]"
 	Annotations: bim:CódigoABNT "[ 3E.08.06.04 ]"
@@ -3044,7 +3079,7 @@ Class: bim:Escada.Convencional
 	Annotations: bim:Espécie "Elementos.de.Circulação"@pt
 	Annotations: bim:Tema "Escadas"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-CIRCU-25"
+	Annotations: bim:Chave "Key-CIRCU-1"
 	Annotations: bim:CatRevit "[ OST_Stairs ]"
 	Annotations: bim:ClasseIfc "[ IfcStair ]"
 	Annotations: bim:CódigoABNT "[ 3E.08.06.04 ]"
@@ -3060,7 +3095,7 @@ Class: bim:Escada.Marinheira
 	Annotations: bim:Espécie "Elementos.de.Circulação"@pt
 	Annotations: bim:Tema "Escadas"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-CIRCU-26"
+	Annotations: bim:Chave "Key-CIRCU-1"
 	Annotations: bim:CatRevit "[ OST_Stairs ]"
 	Annotations: bim:ClasseIfc "[ IfcStairLADDER ]"
 	Annotations: bim:CódigoABNT "[ 3E.08.06.04 ]"
@@ -3076,7 +3111,7 @@ Class: bim:Escada.Caracol
 	Annotations: bim:Espécie "Elementos.de.Circulação"@pt
 	Annotations: bim:Tema "Escadas"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-CIRCU-27"
+	Annotations: bim:Chave "Key-CIRCU-1"
 	Annotations: bim:CatRevit "[ OST_Stairs ]"
 	Annotations: bim:ClasseIfc "[ IfcStairSPIRAL_STAIR ]"
 	Annotations: bim:CódigoABNT "[ 3E.08.06.04 ]"
@@ -3092,7 +3127,7 @@ Class: bim:Escada.T
 	Annotations: bim:Espécie "Elementos.de.Circulação"@pt
 	Annotations: bim:Tema "Escadas"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-CIRCU-28"
+	Annotations: bim:Chave "Key-CIRCU-1"
 	Annotations: bim:CatRevit "[ OST_Stairs ]"
 	Annotations: bim:ClasseIfc "[ IfcStairDOUBLE_RETURN_STAIR ]"
 	Annotations: bim:CódigoABNT "[ 3E.08.06.04 ]"
@@ -3108,7 +3143,7 @@ Class: bim:Escada.U
 	Annotations: bim:Espécie "Elementos.de.Circulação"@pt
 	Annotations: bim:Tema "Escadas"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-CIRCU-29"
+	Annotations: bim:Chave "Key-CIRCU-1"
 	Annotations: bim:CatRevit "[ OST_Stairs ]"
 	Annotations: bim:ClasseIfc "[ IfcStairHALF_TURN_STAIR ]"
 	Annotations: bim:CódigoABNT "[ 3E.08.06.04 ]"
@@ -3124,7 +3159,7 @@ Class: bim:Escada.U.Compensada
 	Annotations: bim:Espécie "Elementos.de.Circulação"@pt
 	Annotations: bim:Tema "Escadas"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-CIRCU-30"
+	Annotations: bim:Chave "Key-CIRCU-1"
 	Annotations: bim:CatRevit "[ OST_Stairs ]"
 	Annotations: bim:ClasseIfc "[ IfcStairHALF_WINDING_STAIR ]"
 	Annotations: bim:CódigoABNT "[ 3E.08.06.04 ]"
@@ -3140,7 +3175,7 @@ Class: bim:Escada.L
 	Annotations: bim:Espécie "Elementos.de.Circulação"@pt
 	Annotations: bim:Tema "Escadas"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-CIRCU-31"
+	Annotations: bim:Chave "Key-CIRCU-1"
 	Annotations: bim:CatRevit "[ OST_Stairs ]"
 	Annotations: bim:ClasseIfc "[ IfcStairQUARTER_TURN_STAIR"
 	Annotations: bim:CódigoABNT "[ 3E.08.06.04 ]"
@@ -3156,7 +3191,7 @@ Class: bim:Escada.L.Compensada
 	Annotations: bim:Espécie "Elementos.de.Circulação"@pt
 	Annotations: bim:Tema "Escadas"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-CIRCU-32"
+	Annotations: bim:Chave "Key-CIRCU-1"
 	Annotations: bim:CatRevit "[ OST_Stairs ]"
 	Annotations: bim:ClasseIfc "[ IfcStairQUARTER_WINDING_STAIR ]"
 	Annotations: bim:CódigoABNT "[ 3E.08.06.04 ]"
@@ -3172,7 +3207,7 @@ Class: bim:Escada.3.Lances
 	Annotations: bim:Espécie "Elementos.de.Circulação"@pt
 	Annotations: bim:Tema "Escadas"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-CIRCU-33"
+	Annotations: bim:Chave "Key-CIRCU-1"
 	Annotations: bim:CatRevit "[ OST_Stairs ]"
 	Annotations: bim:ClasseIfc "[ IfcStairTWO_QUARTER_TURN_STAIR"
 	Annotations: bim:CódigoABNT "[ 3E.08.06.04 ]"
@@ -3188,7 +3223,7 @@ Class: bim:Escada.3.Lances.Compensada
 	Annotations: bim:Espécie "Elementos.de.Circulação"@pt
 	Annotations: bim:Tema "Escadas"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-CIRCU-34"
+	Annotations: bim:Chave "Key-CIRCU-1"
 	Annotations: bim:CatRevit "[ OST_Stairs ]"
 	Annotations: bim:ClasseIfc "[ IfcStairTWO_QUARTER_WINDING_STAIR ]"
 	Annotations: bim:CódigoABNT "[ 3E.08.06.04 ]"
@@ -3204,7 +3239,7 @@ Class: bim:Escada.4.Lances
 	Annotations: bim:Espécie "Elementos.de.Circulação"@pt
 	Annotations: bim:Tema "Escadas"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-CIRCU-35"
+	Annotations: bim:Chave "Key-CIRCU-1"
 	Annotations: bim:CatRevit "[ OST_Stairs ]"
 	Annotations: bim:ClasseIfc "[ IfcStairTHREE_QUARTER_TURN_STAIR ]"
 	Annotations: bim:CódigoABNT "[ 3E.08.06.04 ]"
@@ -3220,7 +3255,7 @@ Class: bim:Escada.4.Lances.Compensada
 	Annotations: bim:Espécie "Elementos.de.Circulação"@pt
 	Annotations: bim:Tema "Escadas"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-CIRCU-36"
+	Annotations: bim:Chave "Key-CIRCU-1"
 	Annotations: bim:CatRevit "[ OST_Stairs ]"
 	Annotations: bim:ClasseIfc "[ IfcStairTHREE_QUARTER_WINDING_STAIR ]"
 	Annotations: bim:CódigoABNT "[ 3E.08.06.04 ]"
@@ -3236,7 +3271,7 @@ Class: bim:Escada.Reta
 	Annotations: bim:Espécie "Elementos.de.Circulação"@pt
 	Annotations: bim:Tema "Escadas"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-CIRCU-37"
+	Annotations: bim:Chave "Key-CIRCU-1"
 	Annotations: bim:CatRevit "[ OST_Stairs ]"
 	Annotations: bim:ClasseIfc "[ IfcStairSTRAIGHT_RUN_STAIR ]"
 	Annotations: bim:CódigoABNT "[ 3E.08.06.04 ]"
@@ -3252,7 +3287,7 @@ Class: bim:Escada.Reta.Dois.Lances
 	Annotations: bim:Espécie "Elementos.de.Circulação"@pt
 	Annotations: bim:Tema "Escadas"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-CIRCU-38"
+	Annotations: bim:Chave "Key-CIRCU-1"
 	Annotations: bim:CatRevit "[ OST_Stairs ]"
 	Annotations: bim:ClasseIfc "[ IfcStairTWO_STRAIGHT_RUN_STAIR ]"
 	Annotations: bim:CódigoABNT "[ 3E.08.06.04 ]"
@@ -3268,7 +3303,7 @@ Class: bim:Escada.Curva
 	Annotations: bim:Espécie "Elementos.de.Circulação"@pt
 	Annotations: bim:Tema "Escadas"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-CIRCU-39"
+	Annotations: bim:Chave "Key-CIRCU-1"
 	Annotations: bim:CatRevit "[ OST_Stairs ]"
 	Annotations: bim:ClasseIfc "[ IfcStairCURVED_RUN_STAIR ]"
 	Annotations: bim:CódigoABNT "[ 3E.08.06.04 ]"
@@ -3284,7 +3319,7 @@ Class: bim:Escada.Curva.2.Lances
 	Annotations: bim:Espécie "Elementos.de.Circulação"@pt
 	Annotations: bim:Tema "Escadas"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-CIRCU-40"
+	Annotations: bim:Chave "Key-CIRCU-1"
 	Annotations: bim:CatRevit "[ OST_Stairs ]"
 	Annotations: bim:ClasseIfc "[ IfcStairTWO_CURVED_RUN_STAIR ]"
 	Annotations: bim:CódigoABNT "[ 3E.08.06.04 ]"
@@ -3300,7 +3335,7 @@ Class: bim:Escada.Multiplos.Andares
 	Annotations: bim:Espécie "Elementos.de.Circulação"@pt
 	Annotations: bim:Tema "Escadas"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-CIRCU-41"
+	Annotations: bim:Chave "Key-CIRCU-1"
 	Annotations: bim:CatRevit "[ OST_MultistoryStairs ]"
 	Annotations: bim:ClasseIfc "[ IfcBuildingElementProxy ]"
 	Annotations: bim:CódigoABNT "[ 3E.08.06.04 ]"
@@ -3316,7 +3351,7 @@ Class: bim:Escada.Patamar
 	Annotations: bim:Espécie "Elementos.de.Circulação"@pt
 	Annotations: bim:Tema "Escadas"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-CIRCU-42"
+	Annotations: bim:Chave "Key-CIRCU-1"
 	Annotations: bim:CatRevit "[ OST_StairsLandings ]"
 	Annotations: bim:ClasseIfc "[ IfcBuildingElementProxy ]"
 	Annotations: bim:CódigoABNT "[ 3E.08.06.04 ]"
@@ -3332,7 +3367,7 @@ Class: bim:Escada.Naris
 	Annotations: bim:Espécie "Elementos.de.Circulação"@pt
 	Annotations: bim:Tema "Escadas"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-CIRCU-43"
+	Annotations: bim:Chave "Key-CIRCU-1"
 	Annotations: bim:CatRevit "[ OST_StairsNosingLines ]"
 	Annotations: bim:ClasseIfc "[ IfcBuildingElementProxy ]"
 	Annotations: bim:CódigoABNT "[ 3E.08.06.04 ]"
@@ -3348,7 +3383,7 @@ Class: bim:Escada.Naris.Projeção
 	Annotations: bim:Espécie "Elementos.de.Circulação"@pt
 	Annotations: bim:Tema "Escadas"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-CIRCU-44"
+	Annotations: bim:Chave "Key-CIRCU-1"
 	Annotations: bim:CatRevit "[ OST_StairsNosingLinesAboveCut ]"
 	Annotations: bim:ClasseIfc "[ IfcBuildingElementProxy ]"
 	Annotations: bim:CódigoABNT "[ 3E.08.06.04 ]"
@@ -3364,7 +3399,7 @@ Class: bim:Escada.Lance
 	Annotations: bim:Espécie "Elementos.de.Circulação"@pt
 	Annotations: bim:Tema "Escadas"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-CIRCU-45"
+	Annotations: bim:Chave "Key-CIRCU-1"
 	Annotations: bim:CatRevit "[ OST_StairsRuns ]"
 	Annotations: bim:ClasseIfc "[ IfcStairFlight ]"
 	Annotations: bim:CódigoABNT "[ 3E.08.06.04 ]"
@@ -3380,7 +3415,7 @@ Class: bim:Lance.Escada.Curvo
 	Annotations: bim:Espécie "Elementos.de.Circulação"@pt
 	Annotations: bim:Tema "Escadas"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-CIRCU-46"
+	Annotations: bim:Chave "Key-CIRCU-1"
 	Annotations: bim:CatRevit "[ OST_Stairs ]"
 	Annotations: bim:ClasseIfc "[ IfcStairFlightCURVED ]"
 	Annotations: bim:CódigoABNT "[ 3E.08.06.04 ]"
@@ -3396,7 +3431,7 @@ Class: bim:Lance.Escada.Livre
 	Annotations: bim:Espécie "Elementos.de.Circulação"@pt
 	Annotations: bim:Tema "Escadas"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-CIRCU-47"
+	Annotations: bim:Chave "Key-CIRCU-1"
 	Annotations: bim:CatRevit "[ OST_Stairs ]"
 	Annotations: bim:ClasseIfc "[ IfcStairFlightFREEFORM ]"
 	Annotations: bim:CódigoABNT "[ 3E.08.06.04 ]"
@@ -3412,7 +3447,7 @@ Class: bim:Lance.Escada.Espiral
 	Annotations: bim:Espécie "Elementos.de.Circulação"@pt
 	Annotations: bim:Tema "Escadas"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-CIRCU-48"
+	Annotations: bim:Chave "Key-CIRCU-1"
 	Annotations: bim:CatRevit "[ OST_Stairs ]"
 	Annotations: bim:ClasseIfc "[ IfcStairFlightSPIRAL ]"
 	Annotations: bim:CódigoABNT "[ 3E.08.06.04 ]"
@@ -3428,7 +3463,7 @@ Class: bim:Lance.Escada.Reto
 	Annotations: bim:Espécie "Elementos.de.Circulação"@pt
 	Annotations: bim:Tema "Escadas"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-CIRCU-49"
+	Annotations: bim:Chave "Key-CIRCU-1"
 	Annotations: bim:CatRevit "[ OST_Stairs ]"
 	Annotations: bim:ClasseIfc "[ IfcStairFlightSTRAIGHT ]"
 	Annotations: bim:CódigoABNT "[ 3E.08.06.04 ]"
@@ -3444,165 +3479,224 @@ Class: bim:Lance.Escada.Compensado
 	Annotations: bim:Espécie "Elementos.de.Circulação"@pt
 	Annotations: bim:Tema "Escadas"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-CIRCU-50"
+	Annotations: bim:Chave "Key-CIRCU-1"
 	Annotations: bim:CatRevit "[ OST_Stairs ]"
 	Annotations: bim:ClasseIfc "[ IfcStairFlightWINDER ]"
 	Annotations: bim:CódigoABNT "[ 3E.08.06.04 ]"
 	SubClassOf: bim:Escadas
 
 
-Class: bim:Elementos.Simbólicos
-	Annotations: bim:Info "Elementos.Simbólicos"@pt
-	SubClassOf: bim:Circulações
+Class: bim:Rampas
+	Annotations: bim:Info "Rampas"@pt
+	SubClassOf: bim:Elementos.de.Circulação
 
 
-Class: bim:Escadas.Símbolos
-	Annotations: bim:Info "Escadas Símbolos"@pt
-	SubClassOf: bim:Elementos.Simbólicos
-
-
-Class: bim:Escada.Interrupção
-	Annotations: bim:Info "Escada.Interrupção"@pt
-	Annotations: bim:Definição "Escada Interrupção"@pt
-	Annotations: bim:Definición "Escaleras: marca de interrupción."@es
-	Annotations: bim:Definition "Ladder Interruption"@en
+Class: bim:Rampa.Convencional
+	Annotations: bim:Info "Rampa.Convencional"@pt
+	Annotations: bim:Definição "Rampa é uma passagem inclinada que proporciona uma ligação de circulação para pessoas ou veículos. Para ABNT NBR 9050 de acessibilidade a inclinação longitudinal máxima de 8,33% (1:12) em novos projetos."@pt
+	Annotations: bim:Definición "Una rampa es una pasarela inclinada que proporciona un enlace de tráfico para personas o vehículos. Para ABNT NBR 9050 de acesibilidad la inclinación longitudinal máxima de 8,33% (1:12) en nuevos proyectos."@es
+	Annotations: bim:Definition "A ramp is an inclined walkway that provides a traffic link for people or vehicles. For ABNT NBR 9050 of accessibility the maximum longitudinal inclination of 8.33% (1:12) in new projects."@en
 	Annotations: bim:Natureza "Circulações"@pt
-	Annotations: bim:Espécie "Elementos.Simbólicos"@pt
-	Annotations: bim:Tema "Escadas.Símbolos"@pt
+	Annotations: bim:Espécie "Elementos.de.Circulação"@pt
+	Annotations: bim:Tema "Rampas"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-CIRCU-51"
-	Annotations: bim:CatRevit "[ OST_StairsCutMarks ]"
-	Annotations: bim:ClasseIfc "[ IfcBuildingElementProxy ]"
-	Annotations: bim:CódigoABNT "[ 3E.08.06.04 ]"
-	SubClassOf: bim:Escadas.Símbolos
+	Annotations: bim:Chave "Key-CIRCU-1"
+	Annotations: bim:CatRevit "[ OST_Ramps ]"
+	Annotations: bim:ClasseIfc "[ IfcRamp ]"
+	Annotations: bim:CódigoABNT "[ 3E.08.06.02 ]"
+	SubClassOf: bim:Rampas
 
 
-Class: bim:Escada.Interrupção.Projeção
-	Annotations: bim:Info "Escada.Interrupção.Projeção"@pt
-	Annotations: bim:Definição "Escada Interrupção Projeção"@pt
-	Annotations: bim:Definición "Escaleras: marca de interrupción por encima del corte."@es
-	Annotations: bim:Definition "Ladder Interruption Projection"@en
+Class: bim:Rampa.Reta
+	Annotations: bim:Info "Rampa.Reta"@pt
+	Annotations: bim:Definição "Rampa reta composta por um lance único."@pt
+	Annotations: bim:Definición "Rampa recta compuesta por un trecho."@es
+	Annotations: bim:Definition "Straight ramp consisting of a single flight."@en
 	Annotations: bim:Natureza "Circulações"@pt
-	Annotations: bim:Espécie "Elementos.Simbólicos"@pt
-	Annotations: bim:Tema "Escadas.Símbolos"@pt
+	Annotations: bim:Espécie "Elementos.de.Circulação"@pt
+	Annotations: bim:Tema "Rampas"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-CIRCU-52"
-	Annotations: bim:CatRevit "[ OST_StairsCutMarksAboveCut ]"
-	Annotations: bim:ClasseIfc "[ IfcBuildingElementProxy ]"
-	Annotations: bim:CódigoABNT "[ 3E.08.06.04 ]"
-	SubClassOf: bim:Escadas.Símbolos
+	Annotations: bim:Chave "Key-CIRCU-1"
+	Annotations: bim:CatRevit "[ OST_Ramps ]"
+	Annotations: bim:ClasseIfc "[ IfcRampSTRAIGHT_RUN_RAMP ]"
+	Annotations: bim:CódigoABNT "[ 3E.08.06.02 ]"
+	SubClassOf: bim:Rampas
 
 
-Class: bim:Numeração.Degraus
-	Annotations: bim:Info "Numeração.Degraus"@pt
-	Annotations: bim:Definição "Escada Degraus Numeração"@pt
-	Annotations: bim:Definición "Numeración de escalones de escalera"@es
-	Annotations: bim:Definition "Ladder Steps Numbering"@en
+Class: bim:Rampa.Reta.2.Lances
+	Annotations: bim:Info "Rampa.Reta.2.Lances"@pt
+	Annotations: bim:Definição "Rampa reta composta por dois lances retos alinhados com patamar intermediário."@pt
+	Annotations: bim:Definición "Rampa recta compuesta por dos trechos alineados con descanso intermediário."@es
+	Annotations: bim:Definition "Straight ramp composed of two straight flights aligned with an intermediate landing."@en
 	Annotations: bim:Natureza "Circulações"@pt
-	Annotations: bim:Espécie "Elementos.Simbólicos"@pt
-	Annotations: bim:Tema "Escadas.Símbolos"@pt
+	Annotations: bim:Espécie "Elementos.de.Circulação"@pt
+	Annotations: bim:Tema "Rampas"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-CIRCU-53"
-	Annotations: bim:CatRevit "[ OST_StairsTriserNumbers ]"
-	Annotations: bim:ClasseIfc "[ IfcBuildingElementProxy ]"
-	Annotations: bim:CódigoABNT "[ 3E.08.06.04 ]"
-	SubClassOf: bim:Escadas.Símbolos
+	Annotations: bim:Chave "Key-CIRCU-1"
+	Annotations: bim:CatRevit "[ OST_Ramps ]"
+	Annotations: bim:ClasseIfc "[ IfcRampTWO_STRAIGHT_RUN_RAMP ]"
+	Annotations: bim:CódigoABNT "[ 3E.08.06.02 ]"
+	SubClassOf: bim:Rampas
 
 
-Class: bim:Seta.Escada
-	Annotations: bim:Info "Seta.Escada"@pt
-	Annotations: bim:Definição "Escada Seta"@pt
-	Annotations: bim:Definición "Escaleras: línea de camino."@es
-	Annotations: bim:Definition "Arrow Ladder"@en
+Class: bim:Rampa.Espiral
+	Annotations: bim:Info "Rampa.Espiral"@pt
+	Annotations: bim:Definição "Rampa com formato circular ou elíptico."@pt
+	Annotations: bim:Definición "Rampa con formato circular o elíptico."@es
+	Annotations: bim:Definition "Ramp with circular or elliptical shape."@en
 	Annotations: bim:Natureza "Circulações"@pt
-	Annotations: bim:Espécie "Elementos.Simbólicos"@pt
-	Annotations: bim:Tema "Escadas.Símbolos"@pt
+	Annotations: bim:Espécie "Elementos.de.Circulação"@pt
+	Annotations: bim:Tema "Rampas"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-CIRCU-54"
-	Annotations: bim:CatRevit "[ OST_StairsPaths ]"
-	Annotations: bim:ClasseIfc "[ IfcBuildingElementProxy ]"
-	Annotations: bim:CódigoABNT "[ 3E.08.06.04 ]"
-	SubClassOf: bim:Escadas.Símbolos
+	Annotations: bim:Chave "Key-CIRCU-1"
+	Annotations: bim:CatRevit "[ OST_Ramps ]"
+	Annotations: bim:ClasseIfc "[ IfcRampSPIRAL_RAMP ]"
+	Annotations: bim:CódigoABNT "[ 3E.08.06.02 ]"
+	SubClassOf: bim:Rampas
 
 
-Class: bim:Seta.Escada.Projeção
-	Annotations: bim:Info "Seta.Escada.Projeção"@pt
-	Annotations: bim:Definição "Escada Seta Projeção"@pt
-	Annotations: bim:Definición "Escaleras: línea de camino por encima del corte."@es
-	Annotations: bim:Definition "Ladder Arrow Projection"@en
+Class: bim:Rampa.U
+	Annotations: bim:Info "Rampa.U"@pt
+	Annotations: bim:Definição "Rampa fazendo uma volta de 180°, consistindo em dois lances retos conectados por um único patamar de descanso."@pt
+	Annotations: bim:Definición "Rampa de um retorno de 180°, consistiendo en dos trechos rectos conectados por un único descanso."@es
+	Annotations: bim:Definition "Ramp making a 180° turn, consisting of two straight flights connected by a single resting landing."@en
 	Annotations: bim:Natureza "Circulações"@pt
-	Annotations: bim:Espécie "Elementos.Simbólicos"@pt
-	Annotations: bim:Tema "Escadas.Símbolos"@pt
+	Annotations: bim:Espécie "Elementos.de.Circulação"@pt
+	Annotations: bim:Tema "Rampas"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-CIRCU-55"
-	Annotations: bim:CatRevit "[ OST_StairsPathsAboveCut ]"
-	Annotations: bim:ClasseIfc "[ IfcBuildingElementProxy ]"
-	Annotations: bim:CódigoABNT "[ 3E.08.06.04 ]"
-	SubClassOf: bim:Escadas.Símbolos
+	Annotations: bim:Chave "Key-CIRCU-1"
+	Annotations: bim:CatRevit "[ OST_Ramps ]"
+	Annotations: bim:ClasseIfc "[ IfcRampHALF_TURN_RAMP ]"
+	Annotations: bim:CódigoABNT "[ 3E.08.06.02 ]"
+	SubClassOf: bim:Rampas
 
 
-Class: bim:Seta.Desce.Escada
-	Annotations: bim:Info "Seta.Desce.Escada"@pt
-	Annotations: bim:Definição "Escada Seta Desce"@pt
-	Annotations: bim:Definición "Escalera flecha bajada"@es
-	Annotations: bim:Definition "Ladder Arrow Descends"@en
+Class: bim:Rampa.U.Longa
+	Annotations: bim:Info "Rampa.U.Longa"@pt
+	Annotations: bim:Definição "Rampa fazendo uma volta de 180°, consistindo em três lances retos conectados por dois patamares de descanso."@pt
+	Annotations: bim:Definición "Rampa de um retorno de 180°, consistindo en tres trechos rectos conectados por dos descansos."@es
+	Annotations: bim:Definition "Ramp making a 180° turn, consisting of three straight flights connected by two rest landings."@en
 	Annotations: bim:Natureza "Circulações"@pt
-	Annotations: bim:Espécie "Elementos.Simbólicos"@pt
-	Annotations: bim:Tema "Escadas.Símbolos"@pt
+	Annotations: bim:Espécie "Elementos.de.Circulação"@pt
+	Annotations: bim:Tema "Rampas"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-CIRCU-56"
-	Annotations: bim:CatRevit "[ OST_StairsDownArrows ]"
-	Annotations: bim:ClasseIfc "[ IfcBuildingElementProxy ]"
-	Annotations: bim:CódigoABNT "[ 3E.08.06.04 ]"
-	SubClassOf: bim:Escadas.Símbolos
+	Annotations: bim:Chave "Key-CIRCU-1"
+	Annotations: bim:CatRevit "[ OST_Ramps ]"
+	Annotations: bim:ClasseIfc "[ IfcRampTWO_QUARTER_TURN_RAMP ]"
+	Annotations: bim:CódigoABNT "[ 3E.08.06.02 ]"
+	SubClassOf: bim:Rampas
 
 
-Class: bim:Seta.Sobe.Escada
-	Annotations: bim:Info "Seta.Sobe.Escada"@pt
-	Annotations: bim:Definição "Escada Seta Sobe"@pt
-	Annotations: bim:Definición "Escalera flechas de subida"@es
-	Annotations: bim:Definition "Ladder Arrow Climbs"@en
+Class: bim:Rampa.L
+	Annotations: bim:Info "Rampa.L"@pt
+	Annotations: bim:Definição "Rampa fazendo uma curva de 90 °, consistindo em dois lances retos conectados por um patamar de descanso."@pt
+	Annotations: bim:Definición "Rampa en 90°, consistiendo en dos trechos rectos conectados por un descanso."@es
+	Annotations: bim:Definition "Ramp making a 90° turn, consisting of two straight flights connected by a resting landing."@en
 	Annotations: bim:Natureza "Circulações"@pt
-	Annotations: bim:Espécie "Elementos.Simbólicos"@pt
-	Annotations: bim:Tema "Escadas.Símbolos"@pt
+	Annotations: bim:Espécie "Elementos.de.Circulação"@pt
+	Annotations: bim:Tema "Rampas"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-CIRCU-57"
-	Annotations: bim:CatRevit "[ OST_StairsUpArrows ]"
-	Annotations: bim:ClasseIfc "[ IfcBuildingElementProxy ]"
-	Annotations: bim:CódigoABNT "[ 3E.08.06.04 ]"
-	SubClassOf: bim:Escadas.Símbolos
+	Annotations: bim:Chave "Key-CIRCU-1"
+	Annotations: bim:CatRevit "[ OST_Ramps ]"
+	Annotations: bim:ClasseIfc "[ IfcRampQUARTER_TURN_RAMP ]"
+	Annotations: bim:CódigoABNT "[ 3E.08.06.02 ]"
+	SubClassOf: bim:Rampas
 
 
-Class: bim:Texto.Desce.Escada
-	Annotations: bim:Info "Texto.Desce.Escada"@pt
-	Annotations: bim:Definição "Escada Texto Desce"@pt
-	Annotations: bim:Definición "Texto Bajar de escaleras"@es
-	Annotations: bim:Definition "Text Ladder Descends"@en
+Class: bim:Rampa.Incompleta
+	Annotations: bim:Info "Rampa.Incompleta"@pt
+	Annotations: bim:Definição "Rampas: incompletas."@pt
+	Annotations: bim:Definición "Rampas: incompletas."@es
+	Annotations: bim:Definition "Ramps: incomplete."@en
 	Annotations: bim:Natureza "Circulações"@pt
-	Annotations: bim:Espécie "Elementos.Simbólicos"@pt
-	Annotations: bim:Tema "Escadas.Símbolos"@pt
+	Annotations: bim:Espécie "Elementos.de.Circulação"@pt
+	Annotations: bim:Tema "Rampas"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-CIRCU-58"
-	Annotations: bim:CatRevit "[ OST_StairsDownText ]"
+	Annotations: bim:Chave "Key-CIRCU-1"
+	Annotations: bim:CatRevit "[ OST_RampsIncomplete ]"
 	Annotations: bim:ClasseIfc "[ IfcBuildingElementProxy ]"
-	Annotations: bim:CódigoABNT "[ 3E.08.06.04 ]"
-	SubClassOf: bim:Escadas.Símbolos
+	Annotations: bim:CódigoABNT "[ 3E.08.06.02 ]"
+	SubClassOf: bim:Rampas
 
 
-Class: bim:Texto.Sobe.Escada
-	Annotations: bim:Info "Texto.Sobe.Escada"@pt
-	Annotations: bim:Definição "Escada Texto Sobe"@pt
-	Annotations: bim:Definición "Texto Subir de escaleras"@es
-	Annotations: bim:Definition "Text Ladder Climbs"@en
+Class: bim:Rampa.Suporte.Lateral
+	Annotations: bim:Info "Rampa.Suporte.Lateral"@pt
+	Annotations: bim:Definição "Rampas: suporte lateral."@pt
+	Annotations: bim:Definición "Rampas: suporte lateral."@es
+	Annotations: bim:Definition "Ramps: Side support."@en
 	Annotations: bim:Natureza "Circulações"@pt
-	Annotations: bim:Espécie "Elementos.Simbólicos"@pt
-	Annotations: bim:Tema "Escadas.Símbolos"@pt
+	Annotations: bim:Espécie "Elementos.de.Circulação"@pt
+	Annotations: bim:Tema "Rampas"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-CIRCU-59"
-	Annotations: bim:CatRevit "[ OST_StairsUpText ]"
+	Annotations: bim:Chave "Key-CIRCU-1"
+	Annotations: bim:CatRevit "[ OST_RampsStringer ]"
 	Annotations: bim:ClasseIfc "[ IfcBuildingElementProxy ]"
-	Annotations: bim:CódigoABNT "[ 3E.08.06.04 ]"
-	SubClassOf: bim:Escadas.Símbolos
+	Annotations: bim:CódigoABNT "[ 3E.08.06.02 ]"
+	SubClassOf: bim:Rampas
+
+
+Class: bim:Rampa.Suporte.Lateral.Projeção
+	Annotations: bim:Info "Rampa.Suporte.Lateral.Projeção"@pt
+	Annotations: bim:Definição "Rampas: suporte lateral projeção cortada."@pt
+	Annotations: bim:Definición "Rampas: suporte lateral projección cortada."@es
+	Annotations: bim:Definition "Ramps: side projection support cut out."@en
+	Annotations: bim:Natureza "Circulações"@pt
+	Annotations: bim:Espécie "Elementos.de.Circulação"@pt
+	Annotations: bim:Tema "Rampas"@pt
+	Annotations: bim:Disciplina "Arquitetura"@pt
+	Annotations: bim:Chave "Key-CIRCU-1"
+	Annotations: bim:CatRevit "[ OST_RampsStringerAboveCut ]"
+	Annotations: bim:ClasseIfc "[ IfcBuildingElementProxy ]"
+	Annotations: bim:CódigoABNT "[ 3E.08.06.02 ]"
+	SubClassOf: bim:Rampas
+
+
+Class: bim:Lance.Rampa
+	Annotations: bim:Info "Lance.Rampa"@pt
+	Annotations: bim:Definição "Trecho reto contínuo de rampa entre dois patamares."@pt
+	Annotations: bim:Definición "Trecho recto continuo de rampa entre dos descansos."@es
+	Annotations: bim:Definition "Continuous straight stretch of ramp between two levels."@en
+	Annotations: bim:Natureza "Circulações"@pt
+	Annotations: bim:Espécie "Elementos.de.Circulação"@pt
+	Annotations: bim:Tema "Rampas"@pt
+	Annotations: bim:Disciplina "Arquitetura"@pt
+	Annotations: bim:Chave "Key-CIRCU-1"
+	Annotations: bim:CatRevit "[ OST_Ramps ]"
+	Annotations: bim:ClasseIfc "[ IfcRampFlight ]"
+	Annotations: bim:CódigoABNT "[ 3E.08.06.02 ]"
+	SubClassOf: bim:Rampas
+
+
+Class: bim:Lance.Curvo.Rampa
+	Annotations: bim:Info "Lance.Curvo.Rampa"@pt
+	Annotations: bim:Definição "Trecho curvo contínuo de rampa entre dois patamares."@pt
+	Annotations: bim:Definición "Trecho curvo continuo de rampa entre dos descansos."@es
+	Annotations: bim:Definition "Continuous curved section of ramp between two levels."@en
+	Annotations: bim:Natureza "Circulações"@pt
+	Annotations: bim:Espécie "Elementos.de.Circulação"@pt
+	Annotations: bim:Tema "Rampas"@pt
+	Annotations: bim:Disciplina "Arquitetura"@pt
+	Annotations: bim:Chave "Key-CIRCU-1"
+	Annotations: bim:CatRevit "[ OST_Ramps ]"
+	Annotations: bim:ClasseIfc "[ IfcRampFlightSPIRAL"
+	Annotations: bim:CódigoABNT "[ 3E.08.06.02 ]"
+	SubClassOf: bim:Rampas
+
+
+Class: bim:Lance.Reto.Rampa
+	Annotations: bim:Info "Lance.Reto.Rampa"@pt
+	Annotations: bim:Definição "Lance de rampa reto."@pt
+	Annotations: bim:Definición "Trecho de rampa recto."@es
+	Annotations: bim:Definition "Straight ramp throw."@en
+	Annotations: bim:Natureza "Circulações"@pt
+	Annotations: bim:Espécie "Elementos.de.Circulação"@pt
+	Annotations: bim:Tema "Rampas"@pt
+	Annotations: bim:Disciplina "Arquitetura"@pt
+	Annotations: bim:Chave "Key-CIRCU-1"
+	Annotations: bim:CatRevit "[ OST_Ramps ]"
+	Annotations: bim:ClasseIfc "[ IfcRampFlightSTRAIGHT ]"
+	Annotations: bim:CódigoABNT "[ 3E.08.06.02 ]"
+	SubClassOf: bim:Rampas
 
 
 Class: bim:Elementos.de.Proteção
@@ -3625,7 +3719,7 @@ Class: bim:Guardacorpo
 	Annotations: bim:Espécie "Elementos.de.Proteção"@pt
 	Annotations: bim:Tema "Guardacorpos"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-CIRCU-60"
+	Annotations: bim:Chave "Key-CIRCU-1"
 	Annotations: bim:CatRevit "[ OST_Railings ]"
 	Annotations: bim:ClasseIfc "[ IfcRailing ]"
 	Annotations: bim:CódigoABNT "[ 3E.08.04.10 ]"
@@ -3641,7 +3735,7 @@ Class: bim:Balaústre
 	Annotations: bim:Espécie "Elementos.de.Proteção"@pt
 	Annotations: bim:Tema "Guardacorpos"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-CIRCU-61"
+	Annotations: bim:Chave "Key-CIRCU-1"
 	Annotations: bim:CatRevit "[ OST_RailingBalusterRail ]"
 	Annotations: bim:ClasseIfc "[ IfcRailingBALUSTRADE ]"
 	Annotations: bim:CódigoABNT "[ 3E.08.04.10 ]"
@@ -3657,7 +3751,7 @@ Class: bim:Balaústre.Corte
 	Annotations: bim:Espécie "Elementos.de.Proteção"@pt
 	Annotations: bim:Tema "Guardacorpos"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-CIRCU-62"
+	Annotations: bim:Chave "Key-CIRCU-1"
 	Annotations: bim:CatRevit "[ OST_RailingBalusterRailCut ]"
 	Annotations: bim:ClasseIfc "[ IfcRailingBALUSTRADE ]"
 	Annotations: bim:CódigoABNT "[ 3E.08.04.10 ]"
@@ -3673,7 +3767,7 @@ Class: bim:Corrimão
 	Annotations: bim:Espécie "Elementos.de.Proteção"@pt
 	Annotations: bim:Tema "Guardacorpos"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-CIRCU-63"
+	Annotations: bim:Chave "Key-CIRCU-1"
 	Annotations: bim:CatRevit "[ OST_RailingHandRail ]"
 	Annotations: bim:ClasseIfc "[ IfcRailingHANDRAIL ]"
 	Annotations: bim:CódigoABNT "[ 3E.08.04.10 ]"
@@ -3689,7 +3783,7 @@ Class: bim:Corrimão.Corte
 	Annotations: bim:Espécie "Elementos.de.Proteção"@pt
 	Annotations: bim:Tema "Guardacorpos"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-CIRCU-64"
+	Annotations: bim:Chave "Key-CIRCU-1"
 	Annotations: bim:CatRevit "[ OST_RailingHandRailAboveCut ]"
 	Annotations: bim:ClasseIfc "[ IfcRailingHANDRAIL ]"
 	Annotations: bim:CódigoABNT "[ 3E.08.04.10 ]"
@@ -3705,7 +3799,7 @@ Class: bim:Corrimão.Superior
 	Annotations: bim:Espécie "Elementos.de.Proteção"@pt
 	Annotations: bim:Tema "Guardacorpos"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-CIRCU-65"
+	Annotations: bim:Chave "Key-CIRCU-1"
 	Annotations: bim:CatRevit "[ OST_RailingTopRail"
 	Annotations: bim:ClasseIfc "[ IfcRailingHANDRAIL ]"
 	Annotations: bim:CódigoABNT "[ 3E.08.04.10 ]"
@@ -3721,7 +3815,7 @@ Class: bim:Corrimão.Superior.Corte
 	Annotations: bim:Espécie "Elementos.de.Proteção"@pt
 	Annotations: bim:Tema "Guardacorpos"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-CIRCU-66"
+	Annotations: bim:Chave "Key-CIRCU-1"
 	Annotations: bim:CatRevit "[ OST_RailingTopRailAboveCut ]"
 	Annotations: bim:ClasseIfc "[ IfcRailingHANDRAIL ]"
 	Annotations: bim:CódigoABNT "[ 3E.08.04.10 ]"
@@ -3737,7 +3831,7 @@ Class: bim:Guardacorpo.Percurso
 	Annotations: bim:Espécie "Elementos.de.Proteção"@pt
 	Annotations: bim:Tema "Guardacorpos"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-CIRCU-67"
+	Annotations: bim:Chave "Key-CIRCU-1"
 	Annotations: bim:CatRevit "[ OST_RailingRailPathLines ]"
 	Annotations: bim:ClasseIfc "[ IfcRailing ]"
 	Annotations: bim:CódigoABNT "[ 3E.08.04.10 ]"
@@ -3753,7 +3847,7 @@ Class: bim:Guardacorpo.Extensão
 	Annotations: bim:Espécie "Elementos.de.Proteção"@pt
 	Annotations: bim:Tema "Guardacorpos"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-CIRCU-68"
+	Annotations: bim:Chave "Key-CIRCU-1"
 	Annotations: bim:CatRevit "[ OST_RailingRailPathExtensionLines ]"
 	Annotations: bim:ClasseIfc "[ IfcRailing ]"
 	Annotations: bim:CódigoABNT "[ 3E.08.04.10 ]"
@@ -3769,7 +3863,7 @@ Class: bim:Corrimão.Suporte
 	Annotations: bim:Espécie "Elementos.de.Proteção"@pt
 	Annotations: bim:Tema "Guardacorpos"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-CIRCU-69"
+	Annotations: bim:Chave "Key-CIRCU-1"
 	Annotations: bim:CatRevit "[ OST_RailingSupport ]"
 	Annotations: bim:ClasseIfc "[ IfcRailing ]"
 	Annotations: bim:CódigoABNT "[ 3E.08.04.10 ]"
@@ -3785,7 +3879,7 @@ Class: bim:Corrimão.Final
 	Annotations: bim:Espécie "Elementos.de.Proteção"@pt
 	Annotations: bim:Tema "Guardacorpos"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-CIRCU-70"
+	Annotations: bim:Chave "Key-CIRCU-1"
 	Annotations: bim:CatRevit "[ OST_RailingTermination ]"
 	Annotations: bim:ClasseIfc "[ IfcRailing ]"
 	Annotations: bim:CódigoABNT "[ 3E.08.04.10 ]"
@@ -3806,7 +3900,7 @@ Class: bim:Guardacorpo.Escada
 	Annotations: bim:Espécie "Elementos.de.Proteção"@pt
 	Annotations: bim:Tema "Guardacorpos.Escadas"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-CIRCU-71"
+	Annotations: bim:Chave "Key-CIRCU-1"
 	Annotations: bim:CatRevit "[ OST_StairsRailing ]"
 	Annotations: bim:ClasseIfc "[ IfcRailing ]"
 	Annotations: bim:CódigoABNT "[ 3E.08.04.10 ]"
@@ -3822,7 +3916,7 @@ Class: bim:Guardacorpo.Escada.Projeção
 	Annotations: bim:Espécie "Elementos.de.Proteção"@pt
 	Annotations: bim:Tema "Guardacorpos.Escadas"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-CIRCU-72"
+	Annotations: bim:Chave "Key-CIRCU-1"
 	Annotations: bim:CatRevit "[ OST_StairsRailingAboveCut ]"
 	Annotations: bim:ClasseIfc "[ IfcRailing ]"
 	Annotations: bim:CódigoABNT "[ 3E.08.04.10 ]"
@@ -3838,7 +3932,7 @@ Class: bim:Guardacorpo.Escada.Balaústre
 	Annotations: bim:Espécie "Elementos.de.Proteção"@pt
 	Annotations: bim:Tema "Guardacorpos.Escadas"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-CIRCU-73"
+	Annotations: bim:Chave "Key-CIRCU-1"
 	Annotations: bim:CatRevit "[ OST_StairsRailingBaluster ]"
 	Annotations: bim:ClasseIfc "[ IfcRailingBALUSTRADE ]"
 	Annotations: bim:CódigoABNT "[ 3E.08.04.10 ]"
@@ -3854,7 +3948,7 @@ Class: bim:Guardacorpo.Escada.Corrimão
 	Annotations: bim:Espécie "Elementos.de.Proteção"@pt
 	Annotations: bim:Tema "Guardacorpos.Escadas"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-CIRCU-74"
+	Annotations: bim:Chave "Key-CIRCU-1"
 	Annotations: bim:CatRevit "[ OST_StairsRailingRail ]"
 	Annotations: bim:ClasseIfc "[ IfcRailingHANDRAIL ]"
 	Annotations: bim:CódigoABNT "[ 3E.08.04.10 ]"
@@ -3875,7 +3969,7 @@ Class: bim:Guardacorpo.Rampa
 	Annotations: bim:Espécie "Elementos.de.Proteção"@pt
 	Annotations: bim:Tema "Guardacorpos.Rampas"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-CIRCU-75"
+	Annotations: bim:Chave "Key-CIRCU-1"
 	Annotations: bim:CatRevit "[ OST_StairsRailing ]"
 	Annotations: bim:ClasseIfc "[ IfcRailing ]"
 	Annotations: bim:CódigoABNT "[ 3E.08.04.10 ]"
@@ -3891,7 +3985,7 @@ Class: bim:Guardacorpo.Rampa.Projeção
 	Annotations: bim:Espécie "Elementos.de.Proteção"@pt
 	Annotations: bim:Tema "Guardacorpos.Rampas"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-CIRCU-76"
+	Annotations: bim:Chave "Key-CIRCU-1"
 	Annotations: bim:CatRevit "[ OST_StairsRailingAboveCut ]"
 	Annotations: bim:ClasseIfc "[ IfcRailing ]"
 	Annotations: bim:CódigoABNT "[ 3E.08.04.10 ]"
@@ -3907,7 +4001,7 @@ Class: bim:Guardacorpo.Rampa.Balaústre
 	Annotations: bim:Espécie "Elementos.de.Proteção"@pt
 	Annotations: bim:Tema "Guardacorpos.Rampas"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-CIRCU-77"
+	Annotations: bim:Chave "Key-CIRCU-1"
 	Annotations: bim:CatRevit "[ OST_StairsRailingBaluster ]"
 	Annotations: bim:ClasseIfc "[ IfcRailingBALUSTRADE ]"
 	Annotations: bim:CódigoABNT "[ 3E.08.04.10 ]"
@@ -3923,7 +4017,7 @@ Class: bim:Guardacorpo.Rampa.Corrimão
 	Annotations: bim:Espécie "Elementos.de.Proteção"@pt
 	Annotations: bim:Tema "Guardacorpos.Rampas"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-CIRCU-78"
+	Annotations: bim:Chave "Key-CIRCU-1"
 	Annotations: bim:CatRevit "[ OST_StairsRailingRail ]"
 	Annotations: bim:ClasseIfc "[ IfcRailingHANDRAIL ]"
 	Annotations: bim:CódigoABNT "[ 3E.08.04.10 ]"
@@ -3944,7 +4038,7 @@ Class: bim:Guardacorpo.Varanda
 	Annotations: bim:Espécie "Elementos.de.Proteção"@pt
 	Annotations: bim:Tema "Guardacorpos.Varandas"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-CIRCU-79"
+	Annotations: bim:Chave "Key-CIRCU-1"
 	Annotations: bim:CatRevit "[ OST_StairsRailing ]"
 	Annotations: bim:ClasseIfc "[ IfcRailing ]"
 	Annotations: bim:CódigoABNT "[ 3E.08.04.10 ]"
@@ -3960,7 +4054,7 @@ Class: bim:Guardacorpo.Varanda.Projeção
 	Annotations: bim:Espécie "Elementos.de.Proteção"@pt
 	Annotations: bim:Tema "Guardacorpos.Varandas"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-CIRCU-80"
+	Annotations: bim:Chave "Key-CIRCU-1"
 	Annotations: bim:CatRevit "[ OST_StairsRailingAboveCut ]"
 	Annotations: bim:ClasseIfc "[ IfcRailing ]"
 	Annotations: bim:CódigoABNT "[ 3E.08.04.10 ]"
@@ -3976,7 +4070,7 @@ Class: bim:Guardacorpo.Varanda.Balaústre
 	Annotations: bim:Espécie "Elementos.de.Proteção"@pt
 	Annotations: bim:Tema "Guardacorpos.Varandas"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-CIRCU-81"
+	Annotations: bim:Chave "Key-CIRCU-1"
 	Annotations: bim:CatRevit "[ OST_StairsRailingBaluster ]"
 	Annotations: bim:ClasseIfc "[ IfcRailingBALUSTRADE ]"
 	Annotations: bim:CódigoABNT "[ 3E.08.04.10 ]"
@@ -3992,7 +4086,7 @@ Class: bim:Guardacorpo.Varanda.Corrimão
 	Annotations: bim:Espécie "Elementos.de.Proteção"@pt
 	Annotations: bim:Tema "Guardacorpos.Varandas"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-CIRCU-82"
+	Annotations: bim:Chave "Key-CIRCU-1"
 	Annotations: bim:CatRevit "[ OST_StairsRailingRail ]"
 	Annotations: bim:ClasseIfc "[ IfcRailingHANDRAIL ]"
 	Annotations: bim:CódigoABNT "[ 3E.08.04.10 ]"
@@ -4013,7 +4107,7 @@ Class: bim:Guardacorpo.Sistema
 	Annotations: bim:Espécie "Elementos.de.Proteção"@pt
 	Annotations: bim:Tema "Guardacorpos.Sistemas"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-CIRCU-83"
+	Annotations: bim:Chave "Key-CIRCU-1"
 	Annotations: bim:CatRevit "[ OST_RailingSystem ]"
 	Annotations: bim:ClasseIfc "[ IfcRailing ]"
 	Annotations: bim:CódigoABNT "[ 3E.08.04.10 ]"
@@ -4029,7 +4123,7 @@ Class: bim:Guardacorpo.Balaustre
 	Annotations: bim:Espécie "Elementos.de.Proteção"@pt
 	Annotations: bim:Tema "Guardacorpos.Sistemas"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-CIRCU-84"
+	Annotations: bim:Chave "Key-CIRCU-1"
 	Annotations: bim:CatRevit "[ OST_RailingSystemBaluster ]"
 	Annotations: bim:ClasseIfc "[ IfcRailingBALUSTRADE ]"
 	Annotations: bim:CódigoABNT "[ 3E.08.04.10 ]"
@@ -4045,7 +4139,7 @@ Class: bim:Guardacorpo.Corrimão
 	Annotations: bim:Espécie "Elementos.de.Proteção"@pt
 	Annotations: bim:Tema "Guardacorpos.Sistemas"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-CIRCU-85"
+	Annotations: bim:Chave "Key-CIRCU-1"
 	Annotations: bim:CatRevit "[ OST_RailingSystemHandRail ]"
 	Annotations: bim:ClasseIfc "[ IfcRailingHANDRAIL ]"
 	Annotations: bim:CódigoABNT "[ 3E.08.04.10 ]"
@@ -4061,7 +4155,7 @@ Class: bim:Guardacorpo.Suporte
 	Annotations: bim:Espécie "Elementos.de.Proteção"@pt
 	Annotations: bim:Tema "Guardacorpos.Sistemas"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-CIRCU-86"
+	Annotations: bim:Chave "Key-CIRCU-1"
 	Annotations: bim:CatRevit "[ OST_RailingSystemHandRailBracket ]"
 	Annotations: bim:ClasseIfc "[ IfcRailingHANDRAIL ]"
 	Annotations: bim:CódigoABNT "[ 3E.08.04.10 ]"
@@ -4077,7 +4171,7 @@ Class: bim:Guardacorpo.Acessório
 	Annotations: bim:Espécie "Elementos.de.Proteção"@pt
 	Annotations: bim:Tema "Guardacorpos.Sistemas"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-CIRCU-87"
+	Annotations: bim:Chave "Key-CIRCU-1"
 	Annotations: bim:CatRevit "[ OST_RailingSystemHardware ]"
 	Annotations: bim:ClasseIfc "[ IfcRailing ]"
 	Annotations: bim:CódigoABNT "[ 3E.08.04.10 ]"
@@ -4093,7 +4187,7 @@ Class: bim:Guardacorpo.Painel
 	Annotations: bim:Espécie "Elementos.de.Proteção"@pt
 	Annotations: bim:Tema "Guardacorpos.Sistemas"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-CIRCU-88"
+	Annotations: bim:Chave "Key-CIRCU-1"
 	Annotations: bim:CatRevit "[ OST_RailingSystemPanel ]"
 	Annotations: bim:ClasseIfc "[ IfcRailing ]"
 	Annotations: bim:CódigoABNT "[ 3E.08.04.10 ]"
@@ -4109,7 +4203,7 @@ Class: bim:Guardacorpo.Poste
 	Annotations: bim:Espécie "Elementos.de.Proteção"@pt
 	Annotations: bim:Tema "Guardacorpos.Sistemas"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-CIRCU-89"
+	Annotations: bim:Chave "Key-CIRCU-1"
 	Annotations: bim:CatRevit "[ OST_RailingSystemPost ]"
 	Annotations: bim:ClasseIfc "[ IfcRailingBALUSTRADE ]"
 	Annotations: bim:CódigoABNT "[ 3E.08.04.10 ]"
@@ -4125,7 +4219,7 @@ Class: bim:Guardacorpo.Trilho
 	Annotations: bim:Espécie "Elementos.de.Proteção"@pt
 	Annotations: bim:Tema "Guardacorpos.Sistemas"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-CIRCU-90"
+	Annotations: bim:Chave "Key-CIRCU-1"
 	Annotations: bim:CatRevit "[ OST_RailingSystemRail ]"
 	Annotations: bim:ClasseIfc "[ IfcRailingHANDRAIL ]"
 	Annotations: bim:CódigoABNT "[ 3E.08.04.10 ]"
@@ -4141,7 +4235,7 @@ Class: bim:Guardacorpo.Segmento
 	Annotations: bim:Espécie "Elementos.de.Proteção"@pt
 	Annotations: bim:Tema "Guardacorpos.Sistemas"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-CIRCU-91"
+	Annotations: bim:Chave "Key-CIRCU-1"
 	Annotations: bim:CatRevit "[ OST_RailingSystemSegment ]"
 	Annotations: bim:ClasseIfc "[ IfcRailing ]"
 	Annotations: bim:CódigoABNT "[ 3E.08.04.10 ]"
@@ -4157,7 +4251,7 @@ Class: bim:Guardacorpo.Finalização
 	Annotations: bim:Espécie "Elementos.de.Proteção"@pt
 	Annotations: bim:Tema "Guardacorpos.Sistemas"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-CIRCU-92"
+	Annotations: bim:Chave "Key-CIRCU-1"
 	Annotations: bim:CatRevit "[ OST_RailingSystemTermination ]"
 	Annotations: bim:ClasseIfc "[ IfcRailing ]"
 	Annotations: bim:CódigoABNT "[ 3E.08.04.10 ]"
@@ -4173,7 +4267,7 @@ Class: bim:Guardacorpo.Trilho.Superior
 	Annotations: bim:Espécie "Elementos.de.Proteção"@pt
 	Annotations: bim:Tema "Guardacorpos.Sistemas"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-CIRCU-93"
+	Annotations: bim:Chave "Key-CIRCU-1"
 	Annotations: bim:CatRevit "[ OST_RailingSystemTopRail ]"
 	Annotations: bim:ClasseIfc "[ IfcRailingHANDRAIL ]"
 	Annotations: bim:CódigoABNT "[ 3E.08.04.10 ]"
@@ -4189,309 +4283,11 @@ Class: bim:Guardacorpo.Transição
 	Annotations: bim:Espécie "Elementos.de.Proteção"@pt
 	Annotations: bim:Tema "Guardacorpos.Sistemas"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-CIRCU-94"
+	Annotations: bim:Chave "Key-CIRCU-1"
 	Annotations: bim:CatRevit "[ OST_RailingSystemTransition ]"
 	Annotations: bim:ClasseIfc "[ IfcRailing ]"
 	Annotations: bim:CódigoABNT "[ 3E.08.04.10 ]"
 	SubClassOf: bim:Guardacorpos.Sistemas
-
-
-Class: bim:Rampas
-	Annotations: bim:Info "Rampas"@pt
-	SubClassOf: bim:Elementos.de.Circulação
-
-
-Class: bim:Rampa.Convencional
-	Annotations: bim:Info "Rampa.Convencional"@pt
-	Annotations: bim:Definição "Rampa é uma passagem inclinada que proporciona uma ligação de circulação para pessoas ou veículos. Para ABNT NBR 9050 de acessibilidade a inclinação longitudinal máxima de 8,33% (1:12) em novos projetos."@pt
-	Annotations: bim:Definición "Una rampa es una pasarela inclinada que proporciona un enlace de tráfico para personas o vehículos. Para ABNT NBR 9050 de acesibilidad la inclinación longitudinal máxima de 8,33% (1:12) en nuevos proyectos."@es
-	Annotations: bim:Definition "A ramp is an inclined walkway that provides a traffic link for people or vehicles. For ABNT NBR 9050 of accessibility the maximum longitudinal inclination of 8.33% (1:12) in new projects."@en
-	Annotations: bim:Natureza "Circulações"@pt
-	Annotations: bim:Espécie "Elementos.de.Circulação"@pt
-	Annotations: bim:Tema "Rampas"@pt
-	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-CIRCU-95"
-	Annotations: bim:CatRevit "[ OST_Ramps ]"
-	Annotations: bim:ClasseIfc "[ IfcRamp ]"
-	Annotations: bim:CódigoABNT "[ 3E.08.06.02 ]"
-	SubClassOf: bim:Rampas
-
-
-Class: bim:Rampa.Reta
-	Annotations: bim:Info "Rampa.Reta"@pt
-	Annotations: bim:Definição "Rampa reta composta por um lance único."@pt
-	Annotations: bim:Definición "Rampa recta compuesta por un trecho."@es
-	Annotations: bim:Definition "Straight ramp consisting of a single flight."@en
-	Annotations: bim:Natureza "Circulações"@pt
-	Annotations: bim:Espécie "Elementos.de.Circulação"@pt
-	Annotations: bim:Tema "Rampas"@pt
-	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-CIRCU-96"
-	Annotations: bim:CatRevit "[ OST_Ramps ]"
-	Annotations: bim:ClasseIfc "[ IfcRampSTRAIGHT_RUN_RAMP ]"
-	Annotations: bim:CódigoABNT "[ 3E.08.06.02 ]"
-	SubClassOf: bim:Rampas
-
-
-Class: bim:Rampa.Reta.2.Lances
-	Annotations: bim:Info "Rampa.Reta.2.Lances"@pt
-	Annotations: bim:Definição "Rampa reta composta por dois lances retos alinhados com patamar intermediário."@pt
-	Annotations: bim:Definición "Rampa recta compuesta por dos trechos alineados con descanso intermediário."@es
-	Annotations: bim:Definition "Straight ramp composed of two straight flights aligned with an intermediate landing."@en
-	Annotations: bim:Natureza "Circulações"@pt
-	Annotations: bim:Espécie "Elementos.de.Circulação"@pt
-	Annotations: bim:Tema "Rampas"@pt
-	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-CIRCU-97"
-	Annotations: bim:CatRevit "[ OST_Ramps ]"
-	Annotations: bim:ClasseIfc "[ IfcRampTWO_STRAIGHT_RUN_RAMP ]"
-	Annotations: bim:CódigoABNT "[ 3E.08.06.02 ]"
-	SubClassOf: bim:Rampas
-
-
-Class: bim:Rampa.Espiral
-	Annotations: bim:Info "Rampa.Espiral"@pt
-	Annotations: bim:Definição "Rampa com formato circular ou elíptico."@pt
-	Annotations: bim:Definición "Rampa con formato circular o elíptico."@es
-	Annotations: bim:Definition "Ramp with circular or elliptical shape."@en
-	Annotations: bim:Natureza "Circulações"@pt
-	Annotations: bim:Espécie "Elementos.de.Circulação"@pt
-	Annotations: bim:Tema "Rampas"@pt
-	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-CIRCU-98"
-	Annotations: bim:CatRevit "[ OST_Ramps ]"
-	Annotations: bim:ClasseIfc "[ IfcRampSPIRAL_RAMP ]"
-	Annotations: bim:CódigoABNT "[ 3E.08.06.02 ]"
-	SubClassOf: bim:Rampas
-
-
-Class: bim:Rampa.U
-	Annotations: bim:Info "Rampa.U"@pt
-	Annotations: bim:Definição "Rampa fazendo uma volta de 180°, consistindo em dois lances retos conectados por um único patamar de descanso."@pt
-	Annotations: bim:Definición "Rampa de um retorno de 180°, consistiendo en dos trechos rectos conectados por un único descanso."@es
-	Annotations: bim:Definition "Ramp making a 180° turn, consisting of two straight flights connected by a single resting landing."@en
-	Annotations: bim:Natureza "Circulações"@pt
-	Annotations: bim:Espécie "Elementos.de.Circulação"@pt
-	Annotations: bim:Tema "Rampas"@pt
-	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-CIRCU-99"
-	Annotations: bim:CatRevit "[ OST_Ramps ]"
-	Annotations: bim:ClasseIfc "[ IfcRampHALF_TURN_RAMP ]"
-	Annotations: bim:CódigoABNT "[ 3E.08.06.02 ]"
-	SubClassOf: bim:Rampas
-
-
-Class: bim:Rampa.U.Longa
-	Annotations: bim:Info "Rampa.U.Longa"@pt
-	Annotations: bim:Definição "Rampa fazendo uma volta de 180°, consistindo em três lances retos conectados por dois patamares de descanso."@pt
-	Annotations: bim:Definición "Rampa de um retorno de 180°, consistindo en tres trechos rectos conectados por dos descansos."@es
-	Annotations: bim:Definition "Ramp making a 180° turn, consisting of three straight flights connected by two rest landings."@en
-	Annotations: bim:Natureza "Circulações"@pt
-	Annotations: bim:Espécie "Elementos.de.Circulação"@pt
-	Annotations: bim:Tema "Rampas"@pt
-	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-CIRCU-100"
-	Annotations: bim:CatRevit "[ OST_Ramps ]"
-	Annotations: bim:ClasseIfc "[ IfcRampTWO_QUARTER_TURN_RAMP ]"
-	Annotations: bim:CódigoABNT "[ 3E.08.06.02 ]"
-	SubClassOf: bim:Rampas
-
-
-Class: bim:Rampa.L
-	Annotations: bim:Info "Rampa.L"@pt
-	Annotations: bim:Definição "Rampa fazendo uma curva de 90 °, consistindo em dois lances retos conectados por um patamar de descanso."@pt
-	Annotations: bim:Definición "Rampa en 90°, consistiendo en dos trechos rectos conectados por un descanso."@es
-	Annotations: bim:Definition "Ramp making a 90° turn, consisting of two straight flights connected by a resting landing."@en
-	Annotations: bim:Natureza "Circulações"@pt
-	Annotations: bim:Espécie "Elementos.de.Circulação"@pt
-	Annotations: bim:Tema "Rampas"@pt
-	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-CIRCU-101"
-	Annotations: bim:CatRevit "[ OST_Ramps ]"
-	Annotations: bim:ClasseIfc "[ IfcRampQUARTER_TURN_RAMP ]"
-	Annotations: bim:CódigoABNT "[ 3E.08.06.02 ]"
-	SubClassOf: bim:Rampas
-
-
-Class: bim:Rampa.Incompleta
-	Annotations: bim:Info "Rampa.Incompleta"@pt
-	Annotations: bim:Definição "Rampas: incompletas."@pt
-	Annotations: bim:Definición "Rampas: incompletas."@es
-	Annotations: bim:Definition "Ramps: incomplete."@en
-	Annotations: bim:Natureza "Circulações"@pt
-	Annotations: bim:Espécie "Elementos.de.Circulação"@pt
-	Annotations: bim:Tema "Rampas"@pt
-	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-CIRCU-102"
-	Annotations: bim:CatRevit "[ OST_RampsIncomplete ]"
-	Annotations: bim:ClasseIfc "[ IfcBuildingElementProxy ]"
-	Annotations: bim:CódigoABNT "[ 3E.08.06.02 ]"
-	SubClassOf: bim:Rampas
-
-
-Class: bim:Rampa.Suporte.Lateral
-	Annotations: bim:Info "Rampa.Suporte.Lateral"@pt
-	Annotations: bim:Definição "Rampas: suporte lateral."@pt
-	Annotations: bim:Definición "Rampas: suporte lateral."@es
-	Annotations: bim:Definition "Ramps: Side support."@en
-	Annotations: bim:Natureza "Circulações"@pt
-	Annotations: bim:Espécie "Elementos.de.Circulação"@pt
-	Annotations: bim:Tema "Rampas"@pt
-	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-CIRCU-103"
-	Annotations: bim:CatRevit "[ OST_RampsStringer ]"
-	Annotations: bim:ClasseIfc "[ IfcBuildingElementProxy ]"
-	Annotations: bim:CódigoABNT "[ 3E.08.06.02 ]"
-	SubClassOf: bim:Rampas
-
-
-Class: bim:Rampa.Suporte.Lateral.Projeção
-	Annotations: bim:Info "Rampa.Suporte.Lateral.Projeção"@pt
-	Annotations: bim:Definição "Rampas: suporte lateral projeção cortada."@pt
-	Annotations: bim:Definición "Rampas: suporte lateral projección cortada."@es
-	Annotations: bim:Definition "Ramps: side projection support cut out."@en
-	Annotations: bim:Natureza "Circulações"@pt
-	Annotations: bim:Espécie "Elementos.de.Circulação"@pt
-	Annotations: bim:Tema "Rampas"@pt
-	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-CIRCU-104"
-	Annotations: bim:CatRevit "[ OST_RampsStringerAboveCut ]"
-	Annotations: bim:ClasseIfc "[ IfcBuildingElementProxy ]"
-	Annotations: bim:CódigoABNT "[ 3E.08.06.02 ]"
-	SubClassOf: bim:Rampas
-
-
-Class: bim:Lance.Rampa
-	Annotations: bim:Info "Lance.Rampa"@pt
-	Annotations: bim:Definição "Trecho reto contínuo de rampa entre dois patamares."@pt
-	Annotations: bim:Definición "Trecho recto continuo de rampa entre dos descansos."@es
-	Annotations: bim:Definition "Continuous straight stretch of ramp between two levels."@en
-	Annotations: bim:Natureza "Circulações"@pt
-	Annotations: bim:Espécie "Elementos.de.Circulação"@pt
-	Annotations: bim:Tema "Rampas"@pt
-	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-CIRCU-105"
-	Annotations: bim:CatRevit "[ OST_Ramps ]"
-	Annotations: bim:ClasseIfc "[ IfcRampFlight ]"
-	Annotations: bim:CódigoABNT "[ 3E.08.06.02 ]"
-	SubClassOf: bim:Rampas
-
-
-Class: bim:Lance.Curvo.Rampa
-	Annotations: bim:Info "Lance.Curvo.Rampa"@pt
-	Annotations: bim:Definição "Trecho curvo contínuo de rampa entre dois patamares."@pt
-	Annotations: bim:Definición "Trecho curvo continuo de rampa entre dos descansos."@es
-	Annotations: bim:Definition "Continuous curved section of ramp between two levels."@en
-	Annotations: bim:Natureza "Circulações"@pt
-	Annotations: bim:Espécie "Elementos.de.Circulação"@pt
-	Annotations: bim:Tema "Rampas"@pt
-	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-CIRCU-106"
-	Annotations: bim:CatRevit "[ OST_Ramps ]"
-	Annotations: bim:ClasseIfc "[ IfcRampFlightSPIRAL"
-	Annotations: bim:CódigoABNT "[ 3E.08.06.02 ]"
-	SubClassOf: bim:Rampas
-
-
-Class: bim:Lance.Reto.Rampa
-	Annotations: bim:Info "Lance.Reto.Rampa"@pt
-	Annotations: bim:Definição "Lance de rampa reto."@pt
-	Annotations: bim:Definición "Trecho de rampa recto."@es
-	Annotations: bim:Definition "Straight ramp throw."@en
-	Annotations: bim:Natureza "Circulações"@pt
-	Annotations: bim:Espécie "Elementos.de.Circulação"@pt
-	Annotations: bim:Tema "Rampas"@pt
-	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-CIRCU-107"
-	Annotations: bim:CatRevit "[ OST_Ramps ]"
-	Annotations: bim:ClasseIfc "[ IfcRampFlightSTRAIGHT ]"
-	Annotations: bim:CódigoABNT "[ 3E.08.06.02 ]"
-	SubClassOf: bim:Rampas
-
-
-Class: bim:Rampas.Símbolos
-	Annotations: bim:Info "Rampas Símbolos"@pt
-	SubClassOf: bim:Elementos.Simbólicos
-
-
-Class: bim:Projeção.Rampa
-	Annotations: bim:Info "Projeção.Rampa"@pt
-	Annotations: bim:Definição "Rampas: projeção cortada."@pt
-	Annotations: bim:Definición "Rampas: projección cortada."@es
-	Annotations: bim:Definition "Ramps: Cut projection."@en
-	Annotations: bim:Natureza "Circulações"@pt
-	Annotations: bim:Espécie "Elementos.Simbólicos"@pt
-	Annotations: bim:Tema "Rampas.Símbolos"@pt
-	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-CIRCU-108"
-	Annotations: bim:CatRevit "[ OST_RampsAboveCut ]"
-	Annotations: bim:ClasseIfc "[ IfcBuildingElementProxy ]"
-	Annotations: bim:CódigoABNT "[ 3E.08.06.02 ]"
-	SubClassOf: bim:Rampas.Símbolos
-
-
-Class: bim:Seta.Desce.Rampa
-	Annotations: bim:Info "Seta.Desce.Rampa"@pt
-	Annotations: bim:Definição "Rampas: seta de descida."@pt
-	Annotations: bim:Definición "Rampas: flecha de bajada."@es
-	Annotations: bim:Definition "Ramps: downhill arrow."@en
-	Annotations: bim:Natureza "Circulações"@pt
-	Annotations: bim:Espécie "Elementos.Simbólicos"@pt
-	Annotations: bim:Tema "Rampas.Símbolos"@pt
-	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-CIRCU-109"
-	Annotations: bim:CatRevit "[ OST_RampsDownArrow ]"
-	Annotations: bim:ClasseIfc "[ IfcBuildingElementProxy ]"
-	Annotations: bim:CódigoABNT "[ 3E.08.06.02 ]"
-	SubClassOf: bim:Rampas.Símbolos
-
-
-Class: bim:Seta.Sobe.Rampa
-	Annotations: bim:Info "Seta.Sobe.Rampa"@pt
-	Annotations: bim:Definição "Rampas: seta de subida."@pt
-	Annotations: bim:Definición "Rampas: flecha de subida."@es
-	Annotations: bim:Definition "Ramps: Up arrow."@en
-	Annotations: bim:Natureza "Circulações"@pt
-	Annotations: bim:Espécie "Elementos.Simbólicos"@pt
-	Annotations: bim:Tema "Rampas.Símbolos"@pt
-	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-CIRCU-110"
-	Annotations: bim:CatRevit "[ OST_RampsUpArrow ]"
-	Annotations: bim:ClasseIfc "[ IfcBuildingElementProxy ]"
-	Annotations: bim:CódigoABNT "[ 3E.08.06.02 ]"
-	SubClassOf: bim:Rampas.Símbolos
-
-
-Class: bim:Texto.Desce.Rampa
-	Annotations: bim:Info "Texto.Desce.Rampa"@pt
-	Annotations: bim:Definição "Rampas: texto de descida."@pt
-	Annotations: bim:Definición "Rampas: texto de bajada."@es
-	Annotations: bim:Definition "Ramps: Downhill text."@en
-	Annotations: bim:Natureza "Circulações"@pt
-	Annotations: bim:Espécie "Elementos.Simbólicos"@pt
-	Annotations: bim:Tema "Rampas.Símbolos"@pt
-	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-CIRCU-111"
-	Annotations: bim:CatRevit "[ OST_RampsDownText ]"
-	Annotations: bim:ClasseIfc "[ IfcBuildingElementProxy ]"
-	Annotations: bim:CódigoABNT "[ 3E.08.06.02 ]"
-	SubClassOf: bim:Rampas.Símbolos
-
-
-Class: bim:Texto.Sobe.Rampa
-	Annotations: bim:Info "Texto.Sobe.Rampa"@pt
-	Annotations: bim:Definição "Rampas: texto de subida."@pt
-	Annotations: bim:Definición "Rampas: texto de subida."@es
-	Annotations: bim:Definition "Ramps: Ascent text."@en
-	Annotations: bim:Natureza "Circulações"@pt
-	Annotations: bim:Espécie "Elementos.Simbólicos"@pt
-	Annotations: bim:Tema "Rampas.Símbolos"@pt
-	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-CIRCU-112"
-	Annotations: bim:CatRevit "[ OST_RampsUpText ]"
-	Annotations: bim:ClasseIfc "[ IfcBuildingElementProxy ]"
-	Annotations: bim:CódigoABNT "[ 3E.08.06.02 ]"
-	SubClassOf: bim:Rampas.Símbolos
 
 
 Class: bim:Elementos.de.Trajetos
@@ -4513,7 +4309,7 @@ Class: bim:Caminho.Nós
 	Annotations: bim:Espécie "Elementos.de.Trajetos"@pt
 	Annotations: bim:Tema "Trajetos"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-CIRCU-113"
+	Annotations: bim:Chave "Key-CIRCU-1"
 	Annotations: bim:CatRevit "[ OST_LayoutNodes ]"
 	Annotations: bim:ClasseIfc "[ IfcAnnotation ]"
 	SubClassOf: bim:Trajetos
@@ -4528,7 +4324,7 @@ Class: bim:Caminho.Trajeto
 	Annotations: bim:Espécie "Elementos.de.Trajetos"@pt
 	Annotations: bim:Tema "Trajetos"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-CIRCU-114"
+	Annotations: bim:Chave "Key-CIRCU-1"
 	Annotations: bim:CatRevit "[ OST_PathOfTravelLines ]"
 	Annotations: bim:ParRevit "[ PATH_OF_TRAVEL_FROM_ROOM : PATH_OF_TRAVEL_TO_ROOM : CURVE_ELEM_LENGTH ]"
 	Annotations: bim:ClasseIfc "[ IfcAnnotation ]"
@@ -4544,10 +4340,249 @@ Class: bim:Caminho.Tubulação
 	Annotations: bim:Espécie "Elementos.de.Trajetos"@pt
 	Annotations: bim:Tema "Trajetos"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-CIRCU-115"
+	Annotations: bim:Chave "Key-CIRCU-1"
 	Annotations: bim:CatRevit "[ OST_LayoutPathBase_Pipings ]"
 	Annotations: bim:ClasseIfc "[ IfcAnnotation ]"
 	SubClassOf: bim:Trajetos
+
+
+Class: bim:Elementos.Simbólicos
+	Annotations: bim:Info "Elementos.Simbólicos"@pt
+	SubClassOf: bim:Circulações
+
+
+Class: bim:Escadas.Símbolos
+	Annotations: bim:Info "Escadas Símbolos"@pt
+	SubClassOf: bim:Elementos.Simbólicos
+
+
+Class: bim:Escada.Interrupção
+	Annotations: bim:Info "Escada.Interrupção"@pt
+	Annotations: bim:Definição "Escada Interrupção"@pt
+	Annotations: bim:Definición "Escaleras: marca de interrupción."@es
+	Annotations: bim:Definition "Ladder Interruption"@en
+	Annotations: bim:Natureza "Circulações"@pt
+	Annotations: bim:Espécie "Elementos.Simbólicos"@pt
+	Annotations: bim:Tema "Escadas.Símbolos"@pt
+	Annotations: bim:Disciplina "Arquitetura"@pt
+	Annotations: bim:Chave "Key-CIRCU-1"
+	Annotations: bim:CatRevit "[ OST_StairsCutMarks ]"
+	Annotations: bim:ClasseIfc "[ IfcBuildingElementProxy ]"
+	Annotations: bim:CódigoABNT "[ 3E.08.06.04 ]"
+	SubClassOf: bim:Escadas.Símbolos
+
+
+Class: bim:Escada.Interrupção.Projeção
+	Annotations: bim:Info "Escada.Interrupção.Projeção"@pt
+	Annotations: bim:Definição "Escada Interrupção Projeção"@pt
+	Annotations: bim:Definición "Escaleras: marca de interrupción por encima del corte."@es
+	Annotations: bim:Definition "Ladder Interruption Projection"@en
+	Annotations: bim:Natureza "Circulações"@pt
+	Annotations: bim:Espécie "Elementos.Simbólicos"@pt
+	Annotations: bim:Tema "Escadas.Símbolos"@pt
+	Annotations: bim:Disciplina "Arquitetura"@pt
+	Annotations: bim:Chave "Key-CIRCU-1"
+	Annotations: bim:CatRevit "[ OST_StairsCutMarksAboveCut ]"
+	Annotations: bim:ClasseIfc "[ IfcBuildingElementProxy ]"
+	Annotations: bim:CódigoABNT "[ 3E.08.06.04 ]"
+	SubClassOf: bim:Escadas.Símbolos
+
+
+Class: bim:Numeração.Degraus
+	Annotations: bim:Info "Numeração.Degraus"@pt
+	Annotations: bim:Definição "Escada Degraus Numeração"@pt
+	Annotations: bim:Definición "Numeración de escalones de escalera"@es
+	Annotations: bim:Definition "Ladder Steps Numbering"@en
+	Annotations: bim:Natureza "Circulações"@pt
+	Annotations: bim:Espécie "Elementos.Simbólicos"@pt
+	Annotations: bim:Tema "Escadas.Símbolos"@pt
+	Annotations: bim:Disciplina "Arquitetura"@pt
+	Annotations: bim:Chave "Key-CIRCU-1"
+	Annotations: bim:CatRevit "[ OST_StairsTriserNumbers ]"
+	Annotations: bim:ClasseIfc "[ IfcBuildingElementProxy ]"
+	Annotations: bim:CódigoABNT "[ 3E.08.06.04 ]"
+	SubClassOf: bim:Escadas.Símbolos
+
+
+Class: bim:Seta.Escada
+	Annotations: bim:Info "Seta.Escada"@pt
+	Annotations: bim:Definição "Escada Seta"@pt
+	Annotations: bim:Definición "Escaleras: línea de camino."@es
+	Annotations: bim:Definition "Arrow Ladder"@en
+	Annotations: bim:Natureza "Circulações"@pt
+	Annotations: bim:Espécie "Elementos.Simbólicos"@pt
+	Annotations: bim:Tema "Escadas.Símbolos"@pt
+	Annotations: bim:Disciplina "Arquitetura"@pt
+	Annotations: bim:Chave "Key-CIRCU-1"
+	Annotations: bim:CatRevit "[ OST_StairsPaths ]"
+	Annotations: bim:ClasseIfc "[ IfcBuildingElementProxy ]"
+	Annotations: bim:CódigoABNT "[ 3E.08.06.04 ]"
+	SubClassOf: bim:Escadas.Símbolos
+
+
+Class: bim:Seta.Escada.Projeção
+	Annotations: bim:Info "Seta.Escada.Projeção"@pt
+	Annotations: bim:Definição "Escada Seta Projeção"@pt
+	Annotations: bim:Definición "Escaleras: línea de camino por encima del corte."@es
+	Annotations: bim:Definition "Ladder Arrow Projection"@en
+	Annotations: bim:Natureza "Circulações"@pt
+	Annotations: bim:Espécie "Elementos.Simbólicos"@pt
+	Annotations: bim:Tema "Escadas.Símbolos"@pt
+	Annotations: bim:Disciplina "Arquitetura"@pt
+	Annotations: bim:Chave "Key-CIRCU-1"
+	Annotations: bim:CatRevit "[ OST_StairsPathsAboveCut ]"
+	Annotations: bim:ClasseIfc "[ IfcBuildingElementProxy ]"
+	Annotations: bim:CódigoABNT "[ 3E.08.06.04 ]"
+	SubClassOf: bim:Escadas.Símbolos
+
+
+Class: bim:Seta.Desce.Escada
+	Annotations: bim:Info "Seta.Desce.Escada"@pt
+	Annotations: bim:Definição "Escada Seta Desce"@pt
+	Annotations: bim:Definición "Escalera flecha bajada"@es
+	Annotations: bim:Definition "Ladder Arrow Descends"@en
+	Annotations: bim:Natureza "Circulações"@pt
+	Annotations: bim:Espécie "Elementos.Simbólicos"@pt
+	Annotations: bim:Tema "Escadas.Símbolos"@pt
+	Annotations: bim:Disciplina "Arquitetura"@pt
+	Annotations: bim:Chave "Key-CIRCU-1"
+	Annotations: bim:CatRevit "[ OST_StairsDownArrows ]"
+	Annotations: bim:ClasseIfc "[ IfcBuildingElementProxy ]"
+	Annotations: bim:CódigoABNT "[ 3E.08.06.04 ]"
+	SubClassOf: bim:Escadas.Símbolos
+
+
+Class: bim:Seta.Sobe.Escada
+	Annotations: bim:Info "Seta.Sobe.Escada"@pt
+	Annotations: bim:Definição "Escada Seta Sobe"@pt
+	Annotations: bim:Definición "Escalera flechas de subida"@es
+	Annotations: bim:Definition "Ladder Arrow Climbs"@en
+	Annotations: bim:Natureza "Circulações"@pt
+	Annotations: bim:Espécie "Elementos.Simbólicos"@pt
+	Annotations: bim:Tema "Escadas.Símbolos"@pt
+	Annotations: bim:Disciplina "Arquitetura"@pt
+	Annotations: bim:Chave "Key-CIRCU-1"
+	Annotations: bim:CatRevit "[ OST_StairsUpArrows ]"
+	Annotations: bim:ClasseIfc "[ IfcBuildingElementProxy ]"
+	Annotations: bim:CódigoABNT "[ 3E.08.06.04 ]"
+	SubClassOf: bim:Escadas.Símbolos
+
+
+Class: bim:Texto.Desce.Escada
+	Annotations: bim:Info "Texto.Desce.Escada"@pt
+	Annotations: bim:Definição "Escada Texto Desce"@pt
+	Annotations: bim:Definición "Texto Bajar de escaleras"@es
+	Annotations: bim:Definition "Text Ladder Descends"@en
+	Annotations: bim:Natureza "Circulações"@pt
+	Annotations: bim:Espécie "Elementos.Simbólicos"@pt
+	Annotations: bim:Tema "Escadas.Símbolos"@pt
+	Annotations: bim:Disciplina "Arquitetura"@pt
+	Annotations: bim:Chave "Key-CIRCU-1"
+	Annotations: bim:CatRevit "[ OST_StairsDownText ]"
+	Annotations: bim:ClasseIfc "[ IfcBuildingElementProxy ]"
+	Annotations: bim:CódigoABNT "[ 3E.08.06.04 ]"
+	SubClassOf: bim:Escadas.Símbolos
+
+
+Class: bim:Texto.Sobe.Escada
+	Annotations: bim:Info "Texto.Sobe.Escada"@pt
+	Annotations: bim:Definição "Escada Texto Sobe"@pt
+	Annotations: bim:Definición "Texto Subir de escaleras"@es
+	Annotations: bim:Definition "Text Ladder Climbs"@en
+	Annotations: bim:Natureza "Circulações"@pt
+	Annotations: bim:Espécie "Elementos.Simbólicos"@pt
+	Annotations: bim:Tema "Escadas.Símbolos"@pt
+	Annotations: bim:Disciplina "Arquitetura"@pt
+	Annotations: bim:Chave "Key-CIRCU-1"
+	Annotations: bim:CatRevit "[ OST_StairsUpText ]"
+	Annotations: bim:ClasseIfc "[ IfcBuildingElementProxy ]"
+	Annotations: bim:CódigoABNT "[ 3E.08.06.04 ]"
+	SubClassOf: bim:Escadas.Símbolos
+
+
+Class: bim:Rampas.Símbolos
+	Annotations: bim:Info "Rampas Símbolos"@pt
+	SubClassOf: bim:Elementos.Simbólicos
+
+
+Class: bim:Projeção.Rampa
+	Annotations: bim:Info "Projeção.Rampa"@pt
+	Annotations: bim:Definição "Rampas: projeção cortada."@pt
+	Annotations: bim:Definición "Rampas: projección cortada."@es
+	Annotations: bim:Definition "Ramps: Cut projection."@en
+	Annotations: bim:Natureza "Circulações"@pt
+	Annotations: bim:Espécie "Elementos.Simbólicos"@pt
+	Annotations: bim:Tema "Rampas.Símbolos"@pt
+	Annotations: bim:Disciplina "Arquitetura"@pt
+	Annotations: bim:Chave "Key-CIRCU-1"
+	Annotations: bim:CatRevit "[ OST_RampsAboveCut ]"
+	Annotations: bim:ClasseIfc "[ IfcBuildingElementProxy ]"
+	Annotations: bim:CódigoABNT "[ 3E.08.06.02 ]"
+	SubClassOf: bim:Rampas.Símbolos
+
+
+Class: bim:Seta.Desce.Rampa
+	Annotations: bim:Info "Seta.Desce.Rampa"@pt
+	Annotations: bim:Definição "Rampas: seta de descida."@pt
+	Annotations: bim:Definición "Rampas: flecha de bajada."@es
+	Annotations: bim:Definition "Ramps: downhill arrow."@en
+	Annotations: bim:Natureza "Circulações"@pt
+	Annotations: bim:Espécie "Elementos.Simbólicos"@pt
+	Annotations: bim:Tema "Rampas.Símbolos"@pt
+	Annotations: bim:Disciplina "Arquitetura"@pt
+	Annotations: bim:Chave "Key-CIRCU-1"
+	Annotations: bim:CatRevit "[ OST_RampsDownArrow ]"
+	Annotations: bim:ClasseIfc "[ IfcBuildingElementProxy ]"
+	Annotations: bim:CódigoABNT "[ 3E.08.06.02 ]"
+	SubClassOf: bim:Rampas.Símbolos
+
+
+Class: bim:Seta.Sobe.Rampa
+	Annotations: bim:Info "Seta.Sobe.Rampa"@pt
+	Annotations: bim:Definição "Rampas: seta de subida."@pt
+	Annotations: bim:Definición "Rampas: flecha de subida."@es
+	Annotations: bim:Definition "Ramps: Up arrow."@en
+	Annotations: bim:Natureza "Circulações"@pt
+	Annotations: bim:Espécie "Elementos.Simbólicos"@pt
+	Annotations: bim:Tema "Rampas.Símbolos"@pt
+	Annotations: bim:Disciplina "Arquitetura"@pt
+	Annotations: bim:Chave "Key-CIRCU-1"
+	Annotations: bim:CatRevit "[ OST_RampsUpArrow ]"
+	Annotations: bim:ClasseIfc "[ IfcBuildingElementProxy ]"
+	Annotations: bim:CódigoABNT "[ 3E.08.06.02 ]"
+	SubClassOf: bim:Rampas.Símbolos
+
+
+Class: bim:Texto.Desce.Rampa
+	Annotations: bim:Info "Texto.Desce.Rampa"@pt
+	Annotations: bim:Definição "Rampas: texto de descida."@pt
+	Annotations: bim:Definición "Rampas: texto de bajada."@es
+	Annotations: bim:Definition "Ramps: Downhill text."@en
+	Annotations: bim:Natureza "Circulações"@pt
+	Annotations: bim:Espécie "Elementos.Simbólicos"@pt
+	Annotations: bim:Tema "Rampas.Símbolos"@pt
+	Annotations: bim:Disciplina "Arquitetura"@pt
+	Annotations: bim:Chave "Key-CIRCU-1"
+	Annotations: bim:CatRevit "[ OST_RampsDownText ]"
+	Annotations: bim:ClasseIfc "[ IfcBuildingElementProxy ]"
+	Annotations: bim:CódigoABNT "[ 3E.08.06.02 ]"
+	SubClassOf: bim:Rampas.Símbolos
+
+
+Class: bim:Texto.Sobe.Rampa
+	Annotations: bim:Info "Texto.Sobe.Rampa"@pt
+	Annotations: bim:Definição "Rampas: texto de subida."@pt
+	Annotations: bim:Definición "Rampas: texto de subida."@es
+	Annotations: bim:Definition "Ramps: Ascent text."@en
+	Annotations: bim:Natureza "Circulações"@pt
+	Annotations: bim:Espécie "Elementos.Simbólicos"@pt
+	Annotations: bim:Tema "Rampas.Símbolos"@pt
+	Annotations: bim:Disciplina "Arquitetura"@pt
+	Annotations: bim:Chave "Key-CIRCU-1"
+	Annotations: bim:CatRevit "[ OST_RampsUpText ]"
+	Annotations: bim:ClasseIfc "[ IfcBuildingElementProxy ]"
+	Annotations: bim:CódigoABNT "[ 3E.08.06.02 ]"
+	SubClassOf: bim:Rampas.Símbolos
 
 Class: bim:Projeto
 	SubClassOf: bim:BIM
@@ -4577,7 +4612,7 @@ Class: bim:Escada
 	Annotations: bim:Espécie "Circulações Projetadas"@pt
 	Annotations: bim:Tema "Circulações Verticais"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-CIRCU-116"
+	Annotations: bim:Chave "Key-CIRCU-1"
 	Annotations: bim:CatRevit "[ OST_Stairs ]"
 	Annotations: bim:ClasseIfc "[ IfcStair ]"
 	Annotations: bim:CódigoABNT "[ 3E.08.06.04 ]"
@@ -4593,7 +4628,7 @@ Class: bim:Elevador
 	Annotations: bim:Espécie "Circulações Projetadas"@pt
 	Annotations: bim:Tema "Circulações Verticais"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-CIRCU-117"
+	Annotations: bim:Chave "Key-CIRCU-1"
 	Annotations: bim:CatRevit "[ MechanicalEquipment : OST_VerticalCirculation ]"
 	Annotations: bim:ClasseIfc "[ IfcTransportElementELEVATOR ]"
 	Annotations: bim:CódigoABNT "[ 3E.08.06.10.02 ]"
@@ -4609,7 +4644,7 @@ Class: bim:Plataforma
 	Annotations: bim:Espécie "Circulações Projetadas"@pt
 	Annotations: bim:Tema "Circulações Verticais"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-CIRCU-118"
+	Annotations: bim:Chave "Key-CIRCU-1"
 	Annotations: bim:CatRevit "[ MechanicalEquipment : OST_VerticalCirculation ]"
 	Annotations: bim:ClasseIfc "[ IfcTransportElementELEVATOR ]"
 	Annotations: bim:CódigoABNT "[ 3E.08.06.10.02 ]"
@@ -4625,7 +4660,7 @@ Class: bim:Rampa
 	Annotations: bim:Espécie "Circulações Projetadas"@pt
 	Annotations: bim:Tema "Circulações Verticais"@pt
 	Annotations: bim:Disciplina "Arquitetura"@pt
-	Annotations: bim:Chave "Key-CIRCU-119"
+	Annotations: bim:Chave "Key-CIRCU-1"
 	Annotations: bim:CatRevit "[ OST_Ramps ]"
 	Annotations: bim:ClasseIfc "[ IfcRamp ]"
 	Annotations: bim:CódigoABNT "[ 3E.08.06.02 ]"
@@ -4634,22 +4669,6 @@ Class: bim:Rampa
 #################################################################
 #     Indivíduos em Sintaxe Manchester                           
 #################################################################
-
-Individual: bim:Rampa.Padrão
-	Types: bim:Rampa.Reta
-	Facts: bim:descrição "Um tipo de escada conceitual"
-
-Individual: bim:Rampa.Veicular
-	Types: bim:Rampa.Espiral
-	Facts: bim:descrição "Um tipo de escada conceitual"
-
-Individual: bim:EscadaPpal
-	Types: bim:Escada.Curva
-	Facts: bim:descrição "Um tipo de escada conceitual"
-
-Individual: bim:EscadasInc
-	Types: bim:Escada.U
-	Facts: bim:descrição "Um tipo de escada conceitual"
 
 Individual: bim:Proj_A
 	Types: bim:Projeto
@@ -4663,6 +4682,48 @@ Individual: bim:Prj_Circ
 	Facts: bim:descrição "O projeto de circulação concreto"
 	Facts: bim:nome "Layout de circulação do projeto"
 	Facts: bim:código "PRJCIRC"
+
+Individual: bim:IAC
+	Types: bim:Inclinação.Acessível
+	Facts: bim:é.usada.em bim:Rampa.Padrão
+	Facts: bim:descrição "Define um valor de inclinação de rampa acessível"
+	Facts: bim:inclinação.máxima 0.05
+
+Individual: bim:IAV
+	Types: bim:Inclinação.Veicular
+	Facts: bim:é.usada.em bim:Rampa.Veicular
+	Facts: bim:descrição "Define um valor de inclinação de rampa para veículos"
+	Facts: bim:inclinação.máxima 0.2
+
+Individual: bim:Rampa.R
+	Types: bim:Rampa.Reta
+	Facts: bim:é.usada.em bim:Rampa.Padrão
+	Facts: bim:descrição "Um tipo de escada conceitual"
+
+Individual: bim:Rampa.E
+	Types: bim:Rampa.Espiral
+	Facts: bim:é.usada.em bim:Rampa.Veicular
+	Facts: bim:descrição "Um tipo de escada conceitual"
+
+Individual: bim:Rampa.Padrão
+	Types: bim:Rampa
+	Facts: bim:é.formato bim:Rampa.R
+	Facts: bim:é.inclinação bim:IAC
+	Facts: bim:descrição "Um tipo de escada concreta do projeto"
+
+Individual: bim:Rampa.Veicular
+	Types: bim:Rampa
+	Facts: bim:é.formato bim:Rampa.E
+	Facts: bim:é.inclinação bim:IAV
+	Facts: bim:descrição "Um tipo de escada concreta do projeto"
+
+Individual: bim:EscadaPpal
+	Types: bim:Escada.Curva
+	Facts: bim:descrição "Um tipo de escada conceitual"
+
+Individual: bim:EscadasInc
+	Types: bim:Escada.U
+	Facts: bim:descrição "Um tipo de escada conceitual"
 
 Individual: bim:Escada.Hall_01
 	Types: bim:Escada
@@ -4924,6 +4985,40 @@ DataProperty: bim:revestido.com
 	Annotations: bim:Definition "Declare that an element is coated with some material."@en
 	Annotations: bim:CatRevit "[ OST_Materials ]"
 	Annotations: bim:ClasseIfc "[ IfcMaterial : IfcCovering ]"
+
+ObjectProperty: bim:p.aceder
+	SubPropertyOf: bim:BIMProp
+
+
+
+ObjectProperty: bim:é.inclinação
+	SubPropertyOf: bim:p.aceder
+	domain: bim:BIM
+	Annotations: bim:Info "Propriedade destinada a aceder: é.inclinação"@pt
+	Annotations: bim:Chave "d.aceder.112"
+	Annotations: bim:Ação "Ação de aceder"@pt
+	Annotations: bim:Definição "Declara a inclinação projetada para que o elemento seja acessível universalmente. Para rampas acessíveis por exemplo."@pt
+	Annotations: bim:Definición "Declara la pendiente proyectada de modo que el elemento es universalmente accesible. Por ejemplo, para rampas accesibles."@es
+	Annotations: bim:Definition "Declare the projected slope so that the element is universally accessible. For accessible ramps for example."@en
+	Annotations: bim:CatRevit "[ OST_Parts : OST_Floors : OST_FloorsFinish1 : OST_FloorsFinish2 : OST_PathOfTravelLines : OST_Ramps : OST_Railings : OST_VerticalCirculation ]"
+	Annotations: bim:ClasseIfc "[ IfcFloor : IfcPath : IfcRamp : IfcPavement : IfcKerb ]"
+
+DataProperty: bim:d.aceder
+	SubPropertyOf: bim:BIMData
+
+
+
+DataProperty: bim:inclinação
+	SubPropertyOf: bim:d.aceder
+	range: xsd:double
+	Annotations: bim:Info "Dado para aceder: inclinação -- Formatado como (xsd:double)"@pt
+	Annotations: bim:Chave "d.aceder.112"
+	Annotations: bim:Ação "Ação de aceder"@pt
+	Annotations: bim:Definição "Declara a inclinação projetada para que o elemento seja acessível universalmente. Para rampas acessíveis por exemplo."@pt
+	Annotations: bim:Definición "Declara la pendiente proyectada de modo que el elemento es universalmente accesible. Por ejemplo, para rampas accesibles."@es
+	Annotations: bim:Definition "Declare the projected slope so that the element is universally accessible. For accessible ramps for example."@en
+	Annotations: bim:CatRevit "[ OST_Parts : OST_Floors : OST_FloorsFinish1 : OST_FloorsFinish2 : OST_PathOfTravelLines : OST_Ramps : OST_Railings : OST_VerticalCirculation ]"
+	Annotations: bim:ClasseIfc "[ IfcFloor : IfcPath : IfcRamp : IfcPavement : IfcKerb ]"
 
 ObjectProperty: bim:p.aceder
 	SubPropertyOf: bim:BIMProp
@@ -12863,6 +12958,36 @@ DataProperty: bim:descrição
 	Annotations: bim:Definición "Declara la descripción del objeto, lo que puede ser una explicación concisa."@es
 	Annotations: bim:Definition "Declare the description of the object which can be a succinct explanation."@en
 	Annotations: bim:CódigoABNT "[ 0P.10 ]"
+
+ObjectProperty: bim:p.catalogar
+	SubPropertyOf: bim:BIMProp
+
+
+
+ObjectProperty: bim:é.formato
+	SubPropertyOf: bim:p.catalogar
+	domain: bim:BIM
+	Annotations: bim:Info "Propriedade destinada a catalogar: é.formato"@pt
+	Annotations: bim:Chave "d.catalogar.120"
+	Annotations: bim:Ação "Ação de catalogar"@pt
+	Annotations: bim:Definição "Declara o formato do recurso disponibilizado."@pt
+	Annotations: bim:Definición "Declara el formato del recurso disponible."@es
+	Annotations: bim:Definition "Declare the format of the resource made available."@en
+
+DataProperty: bim:d.catalogar
+	SubPropertyOf: bim:BIMData
+
+
+
+DataProperty: bim:formato
+	SubPropertyOf: bim:d.catalogar
+	range: rdfs:Literal or xsd:string
+	Annotations: bim:Info "Dado para catalogar: formato -- Formatado como (rdfs:Literal or xsd:string)"@pt
+	Annotations: bim:Chave "d.catalogar.120"
+	Annotations: bim:Ação "Ação de catalogar"@pt
+	Annotations: bim:Definição "Declara o formato do recurso disponibilizado."@pt
+	Annotations: bim:Definición "Declara el formato del recurso disponible."@es
+	Annotations: bim:Definition "Declare the format of the resource made available."@en
 
 ObjectProperty: bim:p.catalogar
 	SubPropertyOf: bim:BIMProp
@@ -56478,5 +56603,5 @@ DataProperty: bim:zona.pública
 
 #################################################################
 ##  Fim da Ontologia Circulacao
-##  Criada em 02/12/2026 13:42:22
+##  Criada em 02/12/2026 14:12:33
 #################################################################
