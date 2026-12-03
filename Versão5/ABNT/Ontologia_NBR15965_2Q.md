@@ -1,0 +1,9096 @@
+---
+type: NBR15965_2Q
+título: Arquivo de consulta do tema NBR15965_2Q
+autor: Prof. José Luis Menegotto (UFRJ/POLI/DEG)
+data: 03/12/2026 10:28:49
+---
+```yaml
+
+Ontologia:
+  Informação:
+          Autor: "Prof. José Luis Menegotto - DEG/POLI/UFRJ"
+          Organização: "Escola Politécnica da UFRJ"
+          DataHora: "03/12/2026 10:24:41"
+          Explicação: "Formalizar a Norma brasileira NBR15965 no domínio do Sistema de classificação ABNT da construção."
+          Explicación: "Formalizar la Norma brasileña NBR15965 en el dominio del Sistema de clasificación de la construcción."
+          Explanation: "Formalize the Brazilian Standard NBR15965 within the domain of the Construction Classification System"
+
+  Classes:
+    - Classe: Erro
+      Hierarquia:
+        Niv1: Conceitos
+        Niv2: Errados
+        Niv3: Erros.Tipificados
+        Niv4: Erros.Inespecíficos
+      Definição:
+        pt: "Classe que aponta um erro que não está catalogado na ontologia."
+        es: "Clase que apunta a un error que no está catalogado en la ontología."
+        en: "Class that points to an error that is not cataloged in the ontology."
+
+    - Classe: Falta.Código
+      Hierarquia:
+        Niv1: Conceitos
+        Niv2: Errados
+        Niv3: Erros.Tipificados
+        Niv4: Erros.de.Preenchimento
+      Definição:
+        pt: "Classe que aponta um erro de preenchimento de código faltante ou errado."
+        es: "Clase que apunta a un error de finalización de código faltante o incorrecto."
+        en: "Class that points to a missing or incorrect code completion error."
+
+    - Classe: Falta.Data
+      Hierarquia:
+        Niv1: Conceitos
+        Niv2: Errados
+        Niv3: Erros.Tipificados
+        Niv4: Erros.de.Preenchimento
+      Definição:
+        pt: "Classe que aponta um erro de preenchimento de falta de data."
+        es: "Clase que apunta a una fecha de ausencia de error de relleno."
+        en: "Class that points to a date missing fill error."
+
+    - Classe: Falta.Nome
+      Hierarquia:
+        Niv1: Conceitos
+        Niv2: Errados
+        Niv3: Erros.Tipificados
+        Niv4: Erros.de.Preenchimento
+      Definição:
+        pt: "Classe que aponta um erro de preenchimento de nome faltante ou errado."
+        es: "Clase que apunta a un error de relleno de nombre faltante o incorrecto."
+        en: "Class that points to a missing or incorrect name filling error."
+
+    - Classe: Falta.Unidade
+      Hierarquia:
+        Niv1: Conceitos
+        Niv2: Errados
+        Niv3: Erros.Tipificados
+        Niv4: Erros.de.Preenchimento
+      Definição:
+        pt: "Classe que aponta um erro de preenchimento de falta de unidade."
+        es: "Clase que apunta a un error de relleno de unidades."
+        en: "Class that points to a unit fill error."
+
+    - Classe: Falta.Valor
+      Hierarquia:
+        Niv1: Conceitos
+        Niv2: Errados
+        Niv3: Erros.Tipificados
+        Niv4: Erros.de.Preenchimento
+      Definição:
+        pt: "Classe que aponta um erro de preenchimento de falta de valor."
+        es: "Clase que apunta a un error de relleno de valor faltante."
+        en: "Class that points to a missing value fill error."
+
+    - Classe: Falta.Altimetria
+      Hierarquia:
+        Niv1: Conceitos
+        Niv2: Errados
+        Niv3: Erros.Tipificados
+        Niv4: Erros.de.Posicionamento
+      Definição:
+        pt: "Classe que aponta um erro de posicionamento geográfico em altimetria. Análises energética, solar logística etc. comprometidas."
+        es: "Clase que indica un error de posicionamiento geográfico en altimetría. Análisis de energía, solar, logística, etc. comprometidos."
+        en: "Class indicating a geographic positioning error in altimetry. Energy, solar, logistics, etc. analyses compromised."
+
+    - Classe: Falta.Geolocalizar
+      Hierarquia:
+        Niv1: Conceitos
+        Niv2: Errados
+        Niv3: Erros.Tipificados
+        Niv4: Erros.de.Posicionamento
+      Definição:
+        pt: "Classe que aponta um erro de posicionamento geográfico. Análises energética, solar logística etc. comprometidas."
+        es: "Clase que indica un error de posicionamiento geográfico. Análisis de energía, solar, logística, etc., comprometidos."
+        en: "Class indicating a geographic positioning error. Energy, solar, logistics, etc. analyses compromised."
+
+    - Classe: Falta.Orientar
+      Hierarquia:
+        Niv1: Conceitos
+        Niv2: Errados
+        Niv3: Erros.Tipificados
+        Niv4: Erros.de.Posicionamento
+      Definição:
+        pt: "Classe que aponta um erro de posicionamento de orientação respecto ao Norte. Análises energética, solar logística etc. comprometidas."
+        es: "Clase que indica un error de posicionamiento de orientación respecto al Norte. Análisis de energía, solar, logística, etc., comprometidos."
+        en: "Class indicating a orientation positioning error relative to the North. Energy, solar, logistics, etc. analyses compromised."
+
+    - Classe: Erro.Arquitetônico
+      Hierarquia:
+        Niv1: Conceitos
+        Niv2: Errados
+        Niv3: Erros.Tipificados
+        Niv4: Erros.de.Concepção
+      Definição:
+        pt: "Classe que aponta um erro de projeto relacionado com questões Arquitetônicas."
+        es: "Clase que apunta a un error de diseño relacionado con problemas arquitectónicos."
+        en: "Class that points to a design error related to Architectural issues."
+
+    - Classe: Erro.de.Acabamento
+      Hierarquia:
+        Niv1: Conceitos
+        Niv2: Errados
+        Niv3: Erros.Tipificados
+        Niv4: Erros.de.Concepção
+      Definição:
+        pt: "Classe que aponta um erro de projeto relacionado com questões de Acabamentos."
+        es: "Clase que apunta a un error de diseño relacionado con problemas de acabado."
+        en: "Class that points to a design error related to Finishing issues."
+
+    - Classe: Erro.de.Circulação
+      Hierarquia:
+        Niv1: Conceitos
+        Niv2: Errados
+        Niv3: Erros.Tipificados
+        Niv4: Erros.de.Concepção
+      Definição:
+        pt: "Classe que aponta um erro de projeto relacionado com questões de Circulações."
+        es: "Clase que apunta a un error de diseño relacionado con problemas de circulación."
+        en: "Class that points to a design error related to Circulation issues."
+
+    - Classe: Erro.de.Equipamento
+      Hierarquia:
+        Niv1: Conceitos
+        Niv2: Errados
+        Niv3: Erros.Tipificados
+        Niv4: Erros.de.Concepção
+      Definição:
+        pt: "Classe que aponta um erro de projeto relacionado com questões de Equipamentos."
+        es: "Clase que apunta a un error de diseño relacionado con problemas de equipo."
+        en: "Class that points to a design error related to Equipment issues."
+
+    - Classe: Erro.de.Implantação
+      Hierarquia:
+        Niv1: Conceitos
+        Niv2: Errados
+        Niv3: Erros.Tipificados
+        Niv4: Erros.de.Concepção
+      Definição:
+        pt: "Classe que aponta um erro de projeto relacionado com questões de Implantação."
+        es: "Clase que apunta a un error de proyecto relacionado con problemas de despliegue."
+        en: "Class that points to a project error related to Deployment issues."
+
+    - Classe: Erro.de.Instalações
+      Hierarquia:
+        Niv1: Conceitos
+        Niv2: Errados
+        Niv3: Erros.Tipificados
+        Niv4: Erros.de.Concepção
+      Definição:
+        pt: "Classe que aponta um erro de projeto relacionado com questões de Instalações."
+        es: "Clase que apunta a un error de diseño relacionado con problemas de Instalaciones."
+        en: "Class that points to a design error related to Installations issues."
+
+    - Classe: Erro.de.Mobiliário
+      Hierarquia:
+        Niv1: Conceitos
+        Niv2: Errados
+        Niv3: Erros.Tipificados
+        Niv4: Erros.de.Concepção
+      Definição:
+        pt: "Classe que aponta um erro de projeto relacionado com questões de Mobiliário."
+        es: "Clase que señala un error de diseño relacionado con problemas de muebles."
+        en: "Class that points out a design error related to furniture issues."
+
+    - Classe: Erro.de.Segurança
+      Hierarquia:
+        Niv1: Conceitos
+        Niv2: Errados
+        Niv3: Erros.Tipificados
+        Niv4: Erros.de.Concepção
+      Definição:
+        pt: "Classe que aponta um erro de projeto relacionado com questões Segurança (Incêndio, Risco de queda, etc.)."
+        es: "Clase que apunta a un error de diseño relacionado con problemas de seguridad (incendio, riesgo de caída, etc.)."
+        en: "Class that points to a design error related to Safety issues (Fire, Risk of falling, etc.)."
+
+    - Classe: Erro.Estrutural
+      Hierarquia:
+        Niv1: Conceitos
+        Niv2: Errados
+        Niv3: Erros.Tipificados
+        Niv4: Erros.de.Concepção
+      Definição:
+        pt: "Classe que aponta um erro de projeto relacionado com questões Estruturais."
+        es: "Clase que apunta a un error de diseño relacionado con problemas estructurales."
+        en: "Class that points to a design error related to structural issues."
+
+    - Classe: Erro.Funcional
+      Hierarquia:
+        Niv1: Conceitos
+        Niv2: Errados
+        Niv3: Erros.Tipificados
+        Niv4: Erros.de.Concepção
+      Definição:
+        pt: "Classe que aponta um erro de projeto relacionado com questões Funcionais."
+        es: "Clase que apunta a un error de diseño relacionado con problemas funcionales."
+        en: "Class that points to a design error related to Functional issues."
+
+    - Classe: Erro.Legal
+      Hierarquia:
+        Niv1: Conceitos
+        Niv2: Errados
+        Niv3: Erros.Tipificados
+        Niv4: Erros.de.Concepção
+      Definição:
+        pt: "Classe que aponta um erro de projeto relacionado com questões Legais (Prefeituras, Códigos, Normas, etc)."
+        es: "Clase que señala un error de diseño relacionado con cuestiones legales (ayuntamientos, códigos, normas, etc.)."
+        en: "Class that points out a design error related to Legal issues (City Halls, Codes, Standards, etc.)."
+
+    - Classe: Erro.Paisagístico
+      Hierarquia:
+        Niv1: Conceitos
+        Niv2: Errados
+        Niv3: Erros.Tipificados
+        Niv4: Erros.de.Concepção
+      Definição:
+        pt: "Classe que aponta um erro de projeto relacionado com questões Paisagísticas."
+        es: "Clase que apunta a un error de diseño relacionado con problemas de paisaje."
+        en: "Class that points to a design error related to Landscape issues."
+
+    - Classe: Erro.Urbano
+      Hierarquia:
+        Niv1: Conceitos
+        Niv2: Errados
+        Niv3: Erros.Tipificados
+        Niv4: Erros.de.Concepção
+      Definição:
+        pt: "Classe que aponta um erro de projeto relacionado com questões Urbanas."
+        es: "Clase que señala un error de diseño relacionado con problemas urbanos."
+        en: "Class that points to a design error related to Urban issues."
+
+    - Classe: NBR.0M
+      Hierarquia:
+        Niv1: Conceitos
+        Niv2: Normativos
+        Niv3: ABNT
+        Niv4: NBR.Parte
+      Definição:
+        pt: "Códigos ABNT do sistema de classificação da construção no Brasil - NBR 15.965 - 0M - Códigos de Materiais."
+        es: "Códigos ABNT del sistema de clasificación de construcción en Brasil - NBR 15.965 - 0M - Códigos de materiales."
+        en: "ABNT codes of the construction classification system in Brazil - NBR 15.965 - 0M - Material Codes."
+      Elementos:
+        categoria.revit: "[ OST_Materials : OST_MaterialTags ]"
+        classe.ifc: "[ IfcMaterial : IfcText : IfcLabel : IfcMaterialRelationship ]"
+      Códigos:
+        código.abnt: "0M"
+
+    - Classe: NBR.0P
+      Hierarquia:
+        Niv1: Conceitos
+        Niv2: Normativos
+        Niv3: ABNT
+        Niv4: NBR.Parte
+      Definição:
+        pt: "Códigos ABNT do sistema de classificação da construção no Brasil - NBR 15.965 - 0P - Códigos de Propriedades."
+        es: "Códigos ABNT del sistema de clasificación de la construcción en Brasil - NBR 15.965 - 0P - Códigos de propiedad."
+        en: "ABNT codes of the construction classification system in Brazil - NBR 15.965 - 0P - Property Codes."
+      Elementos:
+        categoria.revit: "[ BuiltInParameter ]"
+        classe.ifc: "[ IfcProperty : IfcIdentifier : IfcText ]"
+      Códigos:
+        código.abnt: "0P"
+
+    - Classe: NBR.1D
+      Hierarquia:
+        Niv1: Conceitos
+        Niv2: Normativos
+        Niv3: ABNT
+        Niv4: NBR.Parte
+      Definição:
+        pt: "Códigos ABNT do sistema de classificação da construção no Brasil - NBR 15.965 - 1D - Códigos de Disciplinas."
+        es: "Códigos ABNT del sistema de clasificación de la construcción en Brasil - NBR 15.965 - 1D - Códigos temáticos."
+        en: "ABNT codes of the construction classification system in Brazil - NBR 15.965 - 1D - Subject Codes."
+      Elementos:
+        classe.ifc: "[ IfcActor ]"
+      Códigos:
+        código.abnt: "1D"
+
+    - Classe: NBR.1F
+      Hierarquia:
+        Niv1: Conceitos
+        Niv2: Normativos
+        Niv3: ABNT
+        Niv4: NBR.Parte
+      Definição:
+        pt: "Códigos ABNT do sistema de classificação da construção no Brasil - NBR 15.965 - 1F - Códigos de Fases."
+        es: "Códigos ABNT del sistema de clasificación de construcción en Brasil - NBR 15.965 - 1F - Códigos de fase."
+        en: "ABNT codes of the construction classification system in Brazil - NBR 15.965 - 1F - Phase Codes."
+      Elementos:
+        categoria.revit: "[ OST_Phases ]"
+        classe.ifc: "[ IfcTask ]"
+      Códigos:
+        código.abnt: "1F"
+
+    - Classe: NBR.1S
+      Hierarquia:
+        Niv1: Conceitos
+        Niv2: Normativos
+        Niv3: ABNT
+        Niv4: NBR.Parte
+      Definição:
+        pt: "Códigos ABNT do sistema de classificação da construção no Brasil - NBR 15.965 - 1S - Códigos de Serviços."
+        es: "Códigos ABNT del sistema de clasificación de construcción en Brasil - NBR 15.965 - 1S - Códigos de servicio."
+        en: "ABNT codes of the construction classification system in Brazil - NBR 15.965 - 1S - Service Codes."
+      Elementos:
+        classe.ifc: "[ IfcActor ]"
+      Códigos:
+        código.abnt: "1S"
+
+    - Classe: NBR.2C
+      Hierarquia:
+        Niv1: Conceitos
+        Niv2: Normativos
+        Niv3: ABNT
+        Niv4: NBR.Parte
+      Definição:
+        pt: "Códigos ABNT do sistema de classificação da construção no Brasil - NBR 15.965 - 2C - Códigos de Produtos Construtivos."
+        es: "Códigos ABNT del sistema de clasificación de la construcción en Brasil - NBR 15.965 - 2C - Códigos de productos de construcción."
+        en: "ABNT codes of the construction classification system in Brazil - NBR 15.965 - 2C - Construction Product Codes."
+      Códigos:
+        código.abnt: "2C"
+
+    - Classe: NBR.2N
+      Hierarquia:
+        Niv1: Conceitos
+        Niv2: Normativos
+        Niv3: ABNT
+        Niv4: NBR.Parte
+      Definição:
+        pt: "Códigos ABNT do sistema de classificação da construção no Brasil - NBR 15.965 - 2N - Códigos de Recursos Humanos."
+        es: "Códigos ABNT del sistema de clasificación de la construcción en Brasil - NBR 15.965 - 2N - Códigos de Recursos Humanos."
+        en: "ABNT codes of the construction classification system in Brazil - NBR 15.965 - 2N - Human Resources Codes."
+      Códigos:
+        código.abnt: "2N"
+
+    - Classe: NBR.2Q
+      Hierarquia:
+        Niv1: Conceitos
+        Niv2: Normativos
+        Niv3: ABNT
+        Niv4: NBR.Parte
+      Definição:
+        pt: "Códigos ABNT do sistema de classificação da construção no Brasil - NBR 15.965 - 2Q - Códigos de Equipamentos."
+        es: "Códigos ABNT del sistema de clasificación de construcción en Brasil - NBR 15.965 - 2Q - Códigos de equipos."
+        en: "ABNT codes of the construction classification system in Brazil - NBR 15.965 - 2Q - Equipment Codes."
+      Códigos:
+        código.abnt: "2Q"
+
+    - Classe: NBR.3E
+      Hierarquia:
+        Niv1: Conceitos
+        Niv2: Normativos
+        Niv3: ABNT
+        Niv4: NBR.Parte
+      Definição:
+        pt: "Códigos ABNT do sistema de classificação da construção no Brasil - NBR 15.965 - 3E - Códigos de Elementos da Construção."
+        es: "Códigos ABNT del sistema de clasificación de construcción en Brasil - NBR 15.965 - 3E - Códigos de Elementos de Construcción."
+        en: "ABNT codes of the construction classification system in Brazil - NBR 15.965 - 3E - Construction Element Codes."
+      Códigos:
+        código.abnt: "3E"
+
+    - Classe: NBR.3R
+      Hierarquia:
+        Niv1: Conceitos
+        Niv2: Normativos
+        Niv3: ABNT
+        Niv4: NBR.Parte
+      Definição:
+        pt: "Códigos ABNT do sistema de classificação da construção no Brasil - NBR 15.965 - 3R - Códigos de Recursos da Construção."
+        es: "Códigos ABNT del sistema de clasificación de la construcción en Brasil - NBR 15.965 - 3R - Códigos de Recursos de Construcción."
+        en: "ABNT codes of the construction classification system in Brazil - NBR 15.965 - 3R - Construction Resource Codes."
+      Códigos:
+        código.abnt: "3R"
+
+    - Classe: NBR.4A
+      Hierarquia:
+        Niv1: Conceitos
+        Niv2: Normativos
+        Niv3: ABNT
+        Niv4: NBR.Parte
+      Definição:
+        pt: "Códigos. ABNT do sistema de classificação da construção no Brasil - NBR 15.965 - 4A - Códigos de Ambientes."
+        es: "Códigos. ABNT del sistema de clasificación de la construcción en Brasil - NBR 15.965 - 4A - Códigos Ambientales."
+        en: "Codes. ABNT of the construction classification system in Brazil - NBR 15.965 - 4A - Environment Codes."
+      Elementos:
+        categoria.revit: "[ OST_Rooms : OST_MEPSpaces : OST_MEPSystemZone ]"
+        classe.ifc: "[ IfcSpace : IfcRelSpaceBoundary : IfcSpaceType : IfcSpaceTypeEnum ]"
+      Códigos:
+        código.abnt: "4A"
+
+    - Classe: NBR.4U
+      Hierarquia:
+        Niv1: Conceitos
+        Niv2: Normativos
+        Niv3: ABNT
+        Niv4: NBR.Parte
+      Definição:
+        pt: "Códigos ABNT do sistema de classificação da construção no Brasil - NBR 15.965 - 4U - Códigos de Unidades Funcionais."
+        es: "Códigos ABNT del sistema de clasificación de la construcción en Brasil - NBR 15.965 - 4U - Códigos de Unidad Funcional."
+        en: "ABNT codes of the construction classification system in Brazil - NBR 15.965 - 4U - Functional Unit Codes."
+      Elementos:
+        categoria.revit: "[ OST_Rooms : OST_MEPSpaces : OST_MEPSystemZone ]"
+        classe.ifc: "[ IfcSpace : IfcRelSpaceBoundary : IfcSpaceType : IfcSpaceTypeEnum ]"
+      Códigos:
+        código.abnt: "4U"
+
+    - Classe: NBR.5I
+      Hierarquia:
+        Niv1: Conceitos
+        Niv2: Normativos
+        Niv3: ABNT
+        Niv4: NBR.Parte
+      Definição:
+        pt: "Códigos ABNT do sistema de classificação da construção no Brasil - NBR 15.965 - 5I - Códigos de Informação da Construção."
+        es: "Códigos ABNT del sistema de clasificación de la construcción en Brasil - NBR 15.965 - 5I - Códigos de Información de la Construcción."
+        en: "ABNT codes of the construction classification system in Brazil - NBR 15.965 - 5I - Construction Information Codes."
+      Elementos:
+        categoria.revit: "[ OST_Sheets : OST_TitleBlocks : OST_Revisions : OST_RevisionNumberingSequences ]"
+        classe.ifc: "[ IfcAnnotation ]"
+      Códigos:
+        código.abnt: "5I"
+
+    - Classe: SUS.Volume
+      Hierarquia:
+        Niv1: Conceitos
+        Niv2: SomaSUS
+        Niv3: SUS.Caderno
+        Niv4: SUS.Informação
+      Definição:
+        pt: "Volumes do Caderno SomaSUS. Sistema Único de Saúde no Brasil."
+        es: "Volúmenes del Cuaderno SomaSUS. Sistema Unificado de Salud en Brasil."
+        en: "Volumes of the SomaSUS Notebook. Unified Health System in Brazil."
+      Elementos:
+        categoria.revit: "[ OST_Sheets : OST_TitleBlocks : OST_Revisions : OST_RevisionNumberingSequences ]"
+        classe.ifc: "[ IfcAnnotation ]"
+      Códigos:
+        código.abnt: "[ 5I.10.54.12.16 ]"
+
+    - Classe: SUS.Area
+      Hierarquia:
+        Niv1: Conceitos
+        Niv2: SomaSUS
+        Niv3: SUS.Ocupação
+        Niv4: SUS.Ambientes
+      Definição:
+        pt: "Se refere a um ambiente não totalmente enclausurado do Sistema Único de Saúde no Brasil."
+        es: "Se refiere a un entorno que no está completamente encerrado dentro del Sistema Único de Salud en Brasil."
+        en: "It refers to an environment that is not entirely enclosed within the Unified Health System in Brazil."
+      Elementos:
+        categoria.revit: "[ OST_Areas : OST_Rooms : OST_MEPSpaces : OST_MEPZone ]"
+        classe.ifc: "[ IfcZone : IfcSpace ]"
+      Códigos:
+        código.abnt: "[ 4A.43.04 ]"
+
+    - Classe: SUS.Box
+      Hierarquia:
+        Niv1: Conceitos
+        Niv2: SomaSUS
+        Niv3: SUS.Ocupação
+        Niv4: SUS.Ambientes
+      Definição:
+        pt: "Se refere a um ambiente fechado e pequeno, normalmente para atender pacientes do Sistema Único de Saúde no Brasil."
+        es: "Se refiere a un entorno cerrado y pequeño, normalmente destinado a atender a pacientes del Sistema Único de Salud en Brasil."
+        en: "It refers to a closed and small environment, usually to serve patients from the Unified Health System in Brazil."
+      Elementos:
+        categoria.revit: "[ OST_Areas : OST_Rooms : OST_MEPSpaces : OST_MEPZone ]"
+        classe.ifc: "[ IfcZone : IfcSpace ]"
+      Códigos:
+        código.abnt: "[ 4A.43.04 ]"
+
+    - Classe: SUS.Consultório
+      Hierarquia:
+        Niv1: Conceitos
+        Niv2: SomaSUS
+        Niv3: SUS.Ocupação
+        Niv4: SUS.Ambientes
+      Definição:
+        pt: "Se refere a um ambiente de tipo consultório médico do Sistema Único de Saúde no Brasil."
+        es: "Se refiere a un entorno tipo consulta médica del Sistema Único de Salud en Brasil."
+        en: "It refers to a medical office-type environment of the Unified Health System in Brazil."
+      Elementos:
+        categoria.revit: "[ OST_Areas : OST_Rooms : OST_MEPSpaces : OST_MEPZone ]"
+        classe.ifc: "[ IfcZone : IfcSpace ]"
+      Códigos:
+        código.abnt: "[ 4A.43.04 ]"
+
+    - Classe: SUS.Enfermaria
+      Hierarquia:
+        Niv1: Conceitos
+        Niv2: SomaSUS
+        Niv3: SUS.Ocupação
+        Niv4: SUS.Ambientes
+      Definição:
+        pt: "Se refere a um ambiente equipado para cumprir funcões de enfermaria do Sistema Único de Saúde no Brasil."
+        es: "Se refiere a un entorno equipado para desempeñar funciones de sala del Sistema Único de Salud en Brasil."
+        en: "It refers to an environment equipped to perform ward functions of the Unified Health System in Brazil."
+      Elementos:
+        categoria.revit: "[ OST_Areas : OST_Rooms : OST_MEPSpaces : OST_MEPZone ]"
+        classe.ifc: "[ IfcZone : IfcSpace ]"
+      Códigos:
+        código.abnt: "[ 4A.43.04 ]"
+
+    - Classe: SUS.Laboratório
+      Hierarquia:
+        Niv1: Conceitos
+        Niv2: SomaSUS
+        Niv3: SUS.Ocupação
+        Niv4: SUS.Ambientes
+      Definição:
+        pt: "Se refere a um ambiente equipado para cumprir funcões laboratoriais do Sistema Único de Saúde no Brasil."
+        es: "Se refiere a un entorno equipado para desempeñar funciones de laboratorio del Sistema Unificado de Salud en Brasil."
+        en: "It refers to an environment equipped to perform laboratory functions of the Unified Health System in Brazil."
+      Elementos:
+        categoria.revit: "[ OST_Areas : OST_Rooms : OST_MEPSpaces : OST_MEPZone ]"
+        classe.ifc: "[ IfcZone : IfcSpace ]"
+      Códigos:
+        código.abnt: "[ 4A.43.04 ]"
+
+    - Classe: SUS.Piscina
+      Hierarquia:
+        Niv1: Conceitos
+        Niv2: SomaSUS
+        Niv3: SUS.Ocupação
+        Niv4: SUS.Ambientes
+      Definição:
+        pt: "Se refere a um ambiente fechado ou aberto para piscinas de tratamento médico do Sistema Único de Saúde no Brasil."
+        es: "Se refiere a un entorno cerrado o abierto para las piscinas de tratamiento médico del Sistema Único de Salud en Brasil."
+        en: "It refers to an enclosed or open environment for medical treatment pools of the Unified Health System in Brazil."
+      Elementos:
+        categoria.revit: "[ OST_Areas : OST_Rooms : OST_MEPSpaces : OST_MEPZone ]"
+        classe.ifc: "[ IfcZone : IfcSpace ]"
+      Códigos:
+        código.abnt: "[ 4A.43.04 ]"
+
+    - Classe: SUS.Posto
+      Hierarquia:
+        Niv1: Conceitos
+        Niv2: SomaSUS
+        Niv3: SUS.Ocupação
+        Niv4: SUS.Ambientes
+      Definição:
+        pt: "Se refere a um posto de enfermagem associado a uma enfermaria do Sistema Único de Saúde no Brasil."
+        es: "Se refiere a un puesto de enfermería asociado a una sala del Sistema Único de Salud en Brasil."
+        en: "It refers to a nursing post associated with a ward of the Unified Health System in Brazil."
+      Elementos:
+        categoria.revit: "[ OST_Areas : OST_Rooms : OST_MEPSpaces : OST_MEPZone ]"
+        classe.ifc: "[ IfcZone : IfcSpace ]"
+      Códigos:
+        código.abnt: "[ 4A.43.04 ]"
+
+    - Classe: SUS.Quarto
+      Hierarquia:
+        Niv1: Conceitos
+        Niv2: SomaSUS
+        Niv3: SUS.Ocupação
+        Niv4: SUS.Ambientes
+      Definição:
+        pt: "Se refere a um quarto de internação do Sistema Único de Saúde no Brasil."
+        es: "Se refiere a una sala de hospitalización del Sistema Único de Salud en Brasil."
+        en: "It refers to an inpatient room of the Unified Health System in Brazil."
+      Elementos:
+        categoria.revit: "[ OST_Areas : OST_Rooms : OST_MEPSpaces : OST_MEPZone ]"
+        classe.ifc: "[ IfcZone : IfcSpace ]"
+      Códigos:
+        código.abnt: "[ 4A.43.04 ]"
+
+    - Classe: SUS.Sala
+      Hierarquia:
+        Niv1: Conceitos
+        Niv2: SomaSUS
+        Niv3: SUS.Ocupação
+        Niv4: SUS.Ambientes
+      Definição:
+        pt: "Se refere a uma sala para funcionar como atendimento administrativo ou técnico do Sistema Único de Saúde no Brasil."
+        es: "Se refiere a una sala destinada a servir como atención administrativa o técnica para el Sistema Unificado de Salud en Brasil."
+        en: "It refers to a room intended to serve as administrative or technical care for the Unified Health System in Brazil."
+      Elementos:
+        categoria.revit: "[ OST_Areas : OST_Rooms : OST_MEPSpaces : OST_MEPZone ]"
+        classe.ifc: "[ IfcZone : IfcSpace ]"
+      Códigos:
+        código.abnt: "[ 4A.43.04 ]"
+
+    - Classe: SUS.Zoneamento
+      Hierarquia:
+        Niv1: Conceitos
+        Niv2: SomaSUS
+        Niv3: SUS.Ocupação
+        Niv4: SUS.Funcional
+      Definição:
+        pt: "Se refere a um zoneamento hospitalar definido do Sistema Único de Saúde no Brasil."
+        es: "Se refiere a una zonificación hospitalaria definida por el Sistema Unificado de Salud en Brasil."
+        en: "It refers to a hospital zoning defined by the Unified Health System in Brazil."
+      Elementos:
+        categoria.revit: "[ OST_Areas : OST_Rooms : OST_MEPSpaces : OST_MEPZone ]"
+        classe.ifc: "[ IfcZone : IfcSpace ]"
+      Códigos:
+        código.abnt: "[ 4A.43.04 ]"
+
+    - Classe: SUS.Unidade.Funcional
+      Hierarquia:
+        Niv1: Conceitos
+        Niv2: SomaSUS
+        Niv3: SUS.Ocupação
+        Niv4: SUS.Funcional
+      Definição:
+        pt: "São as Unidades funcionais hospitalares definidas no Sistema Único de Saúde do Brasil. "
+        es: "Estas son las unidades hospitalarias funcionales definidas en el Sistema Unificado de Salud de Brasil."
+        en: "These are the functional hospital units defined in the Unified Health System of Brazil."
+      Elementos:
+        categoria.revit: "[ OST_Areas : OST_Rooms : OST_MEPSpaces : OST_MEPZone ]"
+        classe.ifc: "[ IfcZone : IfcSpace ]"
+      Códigos:
+        código.abnt: "[ 4U.74 ]"
+
+    - Classe: SUS.Setor
+      Hierarquia:
+        Niv1: Conceitos
+        Niv2: SomaSUS
+        Niv3: SUS.Ocupação
+        Niv4: SUS.Funcional
+      Definição:
+        pt: "São os Setores hospitalares definidos pelo Sistema Único de Saúde do Brasil."
+        es: "Estos son los sectores hospitalarios definidos por el Sistema Unificado de Salud de Brasil."
+        en: "These are the hospital sectors defined by the Unified Health System of Brazil."
+      Elementos:
+        categoria.revit: "[ OST_Areas : OST_Rooms : OST_MEPSpaces : OST_MEPZone ]"
+        classe.ifc: "[ IfcZone : IfcSpace ]"
+      Códigos:
+        código.abnt: "[ 4U.74 ]"
+
+    - Classe: SUS.Robot
+      Hierarquia:
+        Niv1: Conceitos
+        Niv2: SomaSUS
+        Niv3: SUS.Assistência.Médica
+        Niv4: SUS.Equipamentos
+      Definição:
+        pt: "Equipamentos médicos robóticos usados nos hospitais do Sistema Único de Saúde do Brasil."
+        es: "Equipamiento médico robótico utilizado en hospitales del Sistema Unificado de Salud de Brasil."
+        en: "Robotic medical equipment used in hospitals of the Unified Health System of Brazil."
+      Elementos:
+        categoria.revit: "[ OST_MedicalEquipment : OST_NurseCallDevices ]"
+        classe.ifc: "[ IfcMedicalDevice ]"
+      Códigos:
+        código.abnt: "[ 2C.74 ]"
+
+    - Classe: SUS.Equipamento
+      Hierarquia:
+        Niv1: Conceitos
+        Niv2: SomaSUS
+        Niv3: SUS.Assistência.Médica
+        Niv4: SUS.Equipamentos
+      Definição:
+        pt: "Equipamentos médicos convencionais usados nos hospitais do Sistema Único de Saúde do Brasil."
+        es: "Equipamiento médico convencional utilizado en hospitales del Sistema Único de Salud de Brasil."
+        en: "Conventional medical equipment used in hospitals of the Unified Health System of Brazil."
+      Elementos:
+        categoria.revit: "[ OST_MedicalEquipment : OST_NurseCallDevices ]"
+        classe.ifc: "[ IfcMedicalDevice ]"
+      Códigos:
+        código.abnt: "[ 2C.74 ]"
+
+    - Classe: SUS.Dispositivo
+      Hierarquia:
+        Niv1: Conceitos
+        Niv2: SomaSUS
+        Niv3: SUS.Assistência.Médica
+        Niv4: SUS.Equipamentos
+      Definição:
+        pt: "Dispositivos médicos usados nos hospitais do Sistema Único de Saúde do Brasil."
+        es: "Dispositivos médicos utilizados en hospitales del Sistema Unificado de Salud de Brasil."
+        en: "Medical devices used in hospitals of the Unified Health System of Brazil."
+      Elementos:
+        categoria.revit: "[ OST_MedicalEquipment : OST_NurseCallDevices ]"
+        classe.ifc: "[ IfcMedicalDevice ]"
+      Códigos:
+        código.abnt: "[ 2C.74 ]"
+
+    - Classe: SUS.Instrumento
+      Hierarquia:
+        Niv1: Conceitos
+        Niv2: SomaSUS
+        Niv3: SUS.Assistência.Médica
+        Niv4: SUS.Equipamentos
+      Definição:
+        pt: "Instrumental médico utilizado nos hospitais do Sistema Único de Saúde do Brasil."
+        es: "Instrumentos médicos utilizados en hospitales del Sistema Unificado de Salud de Brasil."
+        en: "Medical instruments used in hospitals of the Unified Health System of Brazil."
+      Elementos:
+        categoria.revit: "[ OST_MedicalEquipment : OST_NurseCallDevices ]"
+        classe.ifc: "[ IfcMedicalDevice ]"
+      Códigos:
+        código.abnt: "[ 2C.74 ]"
+
+    - Classe: SUS.Mobília.de.Saúde
+      Hierarquia:
+        Niv1: Conceitos
+        Niv2: SomaSUS
+        Niv3: SUS.Assistência.Médica
+        Niv4: SUS.Equipamentos
+      Definição:
+        pt: "Mobiliário específico com função terapéutica para pacientes dos hospitais do Sistema Único de Saúde do Brasil."
+        es: "Mobiliario específico con función terapéutica para pacientes en hospitales del Sistema Único de Salud de Brasil."
+        en: "Specific furniture with therapeutic function for patients in hospitals of the Unified Health System of Brazil."
+      Elementos:
+        categoria.revit: "[ OST_Furniture ]"
+        classe.ifc: "[ IfcFurniture ]"
+      Códigos:
+        código.abnt: "[ 2C.74 ]"
+
+    - Classe: SUS.Mobília
+      Hierarquia:
+        Niv1: Conceitos
+        Niv2: SomaSUS
+        Niv3: SUS.Assistência.Médica
+        Niv4: SUS.Hotelaria
+      Definição:
+        pt: "Mobiliários comuns que não tem funcionalidade terapeútica usados nos hospitais do Sistema Único de Saúde do Brasil."
+        es: "Mobiliario común que no tiene funcionalidad terapéutica utilizado en hospitales del Sistema Único de Salud de Brasil."
+        en: "Common furniture that does not have therapeutic functionality used in hospitals of the Unified Health System of Brazil."
+      Elementos:
+        categoria.revit: "[ OST_Furniture ]"
+        classe.ifc: "[ IfcFurniture ]"
+      Códigos:
+        código.abnt: "[ 2C.74 ]"
+
+    - Classe: SUS.Rouparia
+      Hierarquia:
+        Niv1: Conceitos
+        Niv2: SomaSUS
+        Niv3: SUS.Assistência.Médica
+        Niv4: SUS.Hotelaria
+      Definição:
+        pt: "Roupa de cama usada em hospitais do Sistema Único de Saúde do Brasil."
+        es: "Cama utilizada en hospitales del Sistema Unificado de Salud de Brasil."
+        en: "Bedding used in hospitals of the Unified Health System of Brazil."
+      Elementos:
+        categoria.revit: "[ OST_Furniture ]"
+        classe.ifc: "[ IfcFurniture ]"
+      Códigos:
+        código.abnt: "[ 2C.74 ]"
+
+    - Classe: SUS.Alimentação
+      Hierarquia:
+        Niv1: Conceitos
+        Niv2: SomaSUS
+        Niv3: SUS.Assistência.Médica
+        Niv4: SUS.Hotelaria
+      Definição:
+        pt: "Elementos para alimentação usados em hospitais do Sistema Único de Saúde do Brasil."
+        es: "Elementos para alimentos utilizados en hospitales del Sistema Unificado de Salud Brasileño."
+        en: "Elements for food used in hospitals of the Brazilian Unified Health System."
+      Elementos:
+        categoria.revit: "[ OST_Furniture ]"
+        classe.ifc: "[ IfcFurniture ]"
+      Códigos:
+        código.abnt: "[ 2C.74 ]"
+
+    - Classe: Continente
+      Hierarquia:
+        Niv1: Conceitos
+        Niv2: Fronteiras
+        Niv3: Geográficas
+        Niv4: Naturais
+      Definição:
+        pt: "Continente."
+        es: "Continente."
+        en: "Continent."
+
+    - Classe: SubContinente
+      Hierarquia:
+        Niv1: Conceitos
+        Niv2: Fronteiras
+        Niv3: Geográficas
+        Niv4: Naturais
+      Definição:
+        pt: "SubContinente."
+        es: "SubContinente."
+        en: "SubContinent."
+
+    - Classe: Bioma
+      Hierarquia:
+        Niv1: Conceitos
+        Niv2: Fronteiras
+        Niv3: Geográficas
+        Niv4: Naturais
+      Definição:
+        pt: "Região que define características da vida do ambiente natural."
+        es: "Región que define las características de la vida en el entorno natural."
+        en: "Region that defines characteristics of life in the natural environment."
+
+    - Classe: País
+      Hierarquia:
+        Niv1: Conceitos
+        Niv2: Fronteiras
+        Niv3: Geográficas
+        Niv4: Políticas
+      Definição:
+        pt: "País."
+        es: "Country."
+        en: "Country."
+      Elementos:
+        classe.ifc: "[ IfcZone ]"
+
+    - Classe: Nação
+      Hierarquia:
+        Niv1: Conceitos
+        Niv2: Fronteiras
+        Niv3: Geográficas
+        Niv4: Políticas
+      Definição:
+        pt: "Nação"
+        es: "Nación"
+        en: "Nation"
+      Elementos:
+        classe.ifc: "[ IfcZone ]"
+
+    - Classe: Região
+      Hierarquia:
+        Niv1: Conceitos
+        Niv2: Fronteiras
+        Niv3: Geográficas
+        Niv4: Políticas
+      Definição:
+        pt: "Região Geográfica do Brasil. do Brasil há 5 Regiões Geográficas principais."
+        es: "Región geográfica de Brasil. de Brasil hay 5 regiones geográficas principales."
+        en: "Geographical Region of Brazil. of Brazil there are 5 main Geographic Regions."
+      Elementos:
+        classe.ifc: "[ IfcZone ]"
+
+    - Classe: Região.Intermediária
+      Hierarquia:
+        Niv1: Conceitos
+        Niv2: Fronteiras
+        Niv3: Geográficas
+        Niv4: Políticas
+      Definição:
+        pt: "Região Geográfica Intermediária. Definidas pelo IBGE do Brasil há 133 Regiões Geográficas Intermediárias, de escala maior, são articuladas por capitais regionais ou grandes centros urbanos. Pensadas para organizar o território articulando as Regiões Geográficas Imediatas por meio de um polo de hierarquia superior diferenciado a partir dos fluxos de gestão privado e público e da existência de funções urbanas de maior complexidade."
+        es: "Región Geográfica Intermedia. Definida por IBGE de Brasil, hay 133 Regiones Geográficas Intermedias, de mayor escala, articuladas por capitales regionales o grandes centros urbanos. Diseñadas para organizar el territorio articulando las Regiones Geográficas Inmediatas a través de un polo jerarquíco superior diferenciado basado en flujos de gestión privada y pública y en la existencia de funciones urbanas más complejas."
+        en: "Intermediate Geographic Region. Defined by IBGE of Brazil, there are 133 Intermediate Geographic Regions, of larger scale, articulated by regional capitals or large urban centers. Designed to organize the territory by articulating the Immediate Geographic Regions through a differentiated higher hierarchy pole based on private and public management flows and the existence of more complex urban functions."
+      Elementos:
+        classe.ifc: "[ IfcZone ]"
+
+    - Classe: Região.Imediata
+      Hierarquia:
+        Niv1: Conceitos
+        Niv2: Fronteiras
+        Niv3: Geográficas
+        Niv4: Políticas
+      Definição:
+        pt: "Região Geográfica Imediata. Definidas pelo IBGE do Brasil há 510 Regiões Geográficas de escala menor, são articuladas por cidades médias e pequenas. É nesses centros que a população busca o que precisa no dia a dia: comprar produtos, procurar emprego, acessar serviços de saúde e educação e resolver questões em órgãos públicos, como INSS, Ministério do Trabalho e Justiça."
+        es: "Región geográfica inmediata. Definida por IBGE do Brasil, hay 510 regiones geográficas de menor escala, organizadas por ciudades medianas y pequeñas. Es en estos centros donde la población busca lo que necesita en su vida diaria: comprar productos, buscar empleo, acceder a servicios de salud y educación, y resolver problemas con organismos públicos como el INSS, el Ministerio de Trabajo y Justicia."
+        en: "Immediate Geographic Region. Defined by IBGE do Brasil, there are 510 smaller-scale Geographic Regions, which are organized by medium and small cities. It is in these centers that the population seeks what they need in daily life: buying products, looking for jobs, accessing health and education services, and solving issues with public agencies such as the INSS, Ministry of Labor, and Justice."
+      Elementos:
+        classe.ifc: "[ IfcZone ]"
+
+    - Classe: Estado
+      Hierarquia:
+        Niv1: Conceitos
+        Niv2: Fronteiras
+        Niv3: Geográficas
+        Niv4: Políticas
+      Definição:
+        pt: "Estado."
+        es: "Estado"
+        en: "Status."
+      Elementos:
+        classe.ifc: "[ IfcZone ]"
+
+    - Classe: UF
+      Hierarquia:
+        Niv1: Conceitos
+        Niv2: Fronteiras
+        Niv3: Geográficas
+        Niv4: Políticas
+      Definição:
+        pt: "Unidade Federativa do Brasil."
+        es: "Unidad Federativa de Brasil"
+        en: "Federative Unit of Brazil."
+      Elementos:
+        classe.ifc: "[ IfcZone ]"
+
+    - Classe: Província
+      Hierarquia:
+        Niv1: Conceitos
+        Niv2: Fronteiras
+        Niv3: Geográficas
+        Niv4: Políticas
+      Definição:
+        pt: "Província."
+        es: "Provincia"
+        en: "Province."
+      Elementos:
+        classe.ifc: "[ IfcZone ]"
+
+    - Classe: Capital
+      Hierarquia:
+        Niv1: Conceitos
+        Niv2: Fronteiras
+        Niv3: Geográficas
+        Niv4: Políticas
+      Definição:
+        pt: "Capital de um Estado do Brasil."
+        es: "Capital"
+        en: "Capital of a State of Brazil."
+      Elementos:
+        classe.ifc: "[ IfcZone ]"
+
+    - Classe: Capital.do.Sul
+      Hierarquia:
+        Niv1: Conceitos
+        Niv2: Fronteiras
+        Niv3: Geográficas
+        Niv4: Políticas
+      Definição:
+        pt: "Cidade Capital de um Estado localizado na região Sul do Brasil."
+        es: "Ciudad capital de un Estado situado en la región sur de Brasil."
+        en: "City Capital of a State located in the South region of Brazil."
+      Elementos:
+        classe.ifc: "[ IfcZone ]"
+
+    - Classe: Capital.do.Sudeste
+      Hierarquia:
+        Niv1: Conceitos
+        Niv2: Fronteiras
+        Niv3: Geográficas
+        Niv4: Políticas
+      Definição:
+        pt: "Cidade Capital de um Estado localizado na região Sudeste do Brasil."
+        es: "Ciudad capital de un estado situado en la región sureste de Brasil."
+        en: "City Capital of a State located in the Southeast region of Brazil."
+      Elementos:
+        classe.ifc: "[ IfcZone ]"
+
+    - Classe: Capital.do.Norte
+      Hierarquia:
+        Niv1: Conceitos
+        Niv2: Fronteiras
+        Niv3: Geográficas
+        Niv4: Políticas
+      Definição:
+        pt: "Cidade Capital de um Estado localizado na região Norte do Brasil."
+        es: "Ciudad capital de un Estado situado en la región norte de Brasil."
+        en: "City Capital of a State located in the Northern region of Brazil."
+      Elementos:
+        classe.ifc: "[ IfcZone ]"
+
+    - Classe: Capital.do.Nordeste
+      Hierarquia:
+        Niv1: Conceitos
+        Niv2: Fronteiras
+        Niv3: Geográficas
+        Niv4: Políticas
+      Definição:
+        pt: "Cidade Capital de um Estado localizado na região Nordeste do Brasil."
+        es: "Ciudad capital de un Estado situado en la región noreste de Brasil."
+        en: "Capital City of a State located in the Northeast region of Brazil."
+      Elementos:
+        classe.ifc: "[ IfcZone ]"
+
+    - Classe: Capital.do.CentroOeste
+      Hierarquia:
+        Niv1: Conceitos
+        Niv2: Fronteiras
+        Niv3: Geográficas
+        Niv4: Políticas
+      Definição:
+        pt: "Cidade Capital de um Estado localizado na região Centro-Oeste do Brasil."
+        es: "Ciudad capital de un Estado situado en la región centro-oeste de Brasil."
+        en: "Capital City of a State located in the Central-West region of Brazil."
+      Elementos:
+        classe.ifc: "[ IfcZone ]"
+
+    - Classe: Cidade
+      Hierarquia:
+        Niv1: Conceitos
+        Niv2: Fronteiras
+        Niv3: Geográficas
+        Niv4: Políticas
+      Definição:
+        pt: "Cidade de Brasil."
+        es: "Ciudad de Brasil."
+        en: "City of Brazil."
+      Elementos:
+        classe.ifc: "[ IfcZone ]"
+
+    - Classe: Cidade.do.Sul
+      Hierarquia:
+        Niv1: Conceitos
+        Niv2: Fronteiras
+        Niv3: Geográficas
+        Niv4: Políticas
+      Definição:
+        pt: "Cidade localizada na região Sul do Brasil."
+        es: "Ciudad situada en la región sur de Brasil."
+        en: "City located in the South region of Brazil."
+      Elementos:
+        classe.ifc: "[ IfcZone ]"
+
+    - Classe: Cidade.do.Sudeste
+      Hierarquia:
+        Niv1: Conceitos
+        Niv2: Fronteiras
+        Niv3: Geográficas
+        Niv4: Políticas
+      Definição:
+        pt: "Cidade localizada na região Sudeste do Brasil."
+        es: "Ciudad situada en la región sureste de Brasil."
+        en: "City located in the Southeast region of Brazil."
+      Elementos:
+        classe.ifc: "[ IfcZone ]"
+
+    - Classe: Cidade.do.Norte
+      Hierarquia:
+        Niv1: Conceitos
+        Niv2: Fronteiras
+        Niv3: Geográficas
+        Niv4: Políticas
+      Definição:
+        pt: "Cidade localizada na região Norte do Brasil."
+        es: "Ciudad situada en la región norte de Brasil."
+        en: "City located in the North region of Brazil."
+      Elementos:
+        classe.ifc: "[ IfcZone ]"
+
+    - Classe: Cidade.do.Nordeste
+      Hierarquia:
+        Niv1: Conceitos
+        Niv2: Fronteiras
+        Niv3: Geográficas
+        Niv4: Políticas
+      Definição:
+        pt: "Cidade localizada na região Nordeste do Brasil."
+        es: "Ciudad situada en la región noreste de Brasil."
+        en: "City located in the Northeast region of Brazil."
+      Elementos:
+        classe.ifc: "[ IfcZone ]"
+
+    - Classe: Cidade.do.CentroOeste
+      Hierarquia:
+        Niv1: Conceitos
+        Niv2: Fronteiras
+        Niv3: Geográficas
+        Niv4: Políticas
+      Definição:
+        pt: "Cidade localizada na região Centro-Oeste do Brasil."
+        es: "Ciudad situada en la región centro-oeste de Brasil."
+        en: "City located in the Central-West region of Brazil."
+      Elementos:
+        classe.ifc: "[ IfcZone ]"
+
+    - Classe: Metrópoli
+      Hierarquia:
+        Niv1: Conceitos
+        Niv2: Fronteiras
+        Niv3: Geográficas
+        Niv4: Políticas
+      Definição:
+        pt: "Metrópoli."
+        es: "Metrópoli"
+        en: "Metropolis."
+      Elementos:
+        classe.ifc: "[ IfcZone ]"
+
+    - Classe: Município
+      Hierarquia:
+        Niv1: Conceitos
+        Niv2: Fronteiras
+        Niv3: Geográficas
+        Niv4: Políticas
+      Definição:
+        pt: "Município."
+        es: "Municipio"
+        en: "Municipality."
+      Elementos:
+        classe.ifc: "[ IfcZone ]"
+
+    - Classe: Região.Climática
+      Hierarquia:
+        Niv1: Conceitos
+        Niv2: Fronteiras
+        Niv3: Térmicas
+        Niv4: Bioclimáticas
+      Definição:
+        pt: "Região climática."
+        es: "Region climática"
+        en: "Climatic region."
+      Elementos:
+        categoria.revit: "[ OST_Areas ]"
+        classe.ifc: "[ IfcZone ]"
+
+    - Classe: Zona.Climática
+      Hierarquia:
+        Niv1: Conceitos
+        Niv2: Fronteiras
+        Niv3: Térmicas
+        Niv4: Bioclimáticas
+      Definição:
+        pt: "Zona climática."
+        es: "Zona climática"
+        en: "Climate zone."
+      Elementos:
+        categoria.revit: "[ OST_Areas ]"
+        classe.ifc: "[ IfcZone ]"
+
+    - Classe: Zona.Climática.Local
+      Hierarquia:
+        Niv1: Conceitos
+        Niv2: Fronteiras
+        Niv3: Térmicas
+        Niv4: Ilhas.de.Calor
+      Definição:
+        pt: "Zona climática local (ZCL) de acordo à metodologia de Stewart e Oke para qualificar ilhas de calor em áreas urbanas."
+        es: "Zona climática local (ZCL) de acuerdo a la metodologia de Stewart y Oke para calificar islas de calor em areas urbanas"
+        en: "Local climate zone (ZCL) according to the Stewart and Oke methodology to qualify heat islands in urban areas."
+      Elementos:
+        categoria.revit: "[ OST_Areas ]"
+        classe.ifc: "[ IfcZone ]"
+
+    - Classe: Estaca.de.Controle
+      Hierarquia:
+        Niv1: Conceitos
+        Niv2: Fronteiras
+        Niv3: Demarcadas
+        Niv4: Marcos
+      Definição:
+        pt: "Marcador de referência é referente de notação, localizado na faixa de domínio da rodovia, ferrovia ou outro sistema de transporte espaçados a distâncias uniformes."
+        es: "Un marcador de referencia es un referente de notación, ubicado en el derecho de paso de una carretera, ferrocarril u otro sistema de transporte espaciado a distancias uniformes."
+        en: "A reference marker is a notation reference, located in the right-of-way of a highway, railway, or other transportation system spaced at uniform distances."
+      Elementos:
+        classe.ifc: "[ IfcReferentSTATION ]"
+
+    - Classe: Estação.de.Medição
+      Hierarquia:
+        Niv1: Conceitos
+        Niv2: Fronteiras
+        Niv3: Demarcadas
+        Niv4: Marcos
+      Definição:
+        pt: "Estação de medição."
+        es: "Estación de medición."
+        en: "Measurement station."
+      Elementos:
+        classe.ifc: "[ IfcReferentSUPERELEVATIONEVENT ]"
+
+    - Classe: Largura.de.Pista
+      Hierarquia:
+        Niv1: Conceitos
+        Niv2: Fronteiras
+        Niv3: Demarcadas
+        Niv4: Marcos
+      Definição:
+        pt: "Tipo de evento que especifica a largura num local específico ao longo de um alinhamento de estrada."
+        es: "Tipo de evento que especifica el ancho en una ubicación específica a lo largo de una alineación de carretera."
+        en: "Event type that specifies the width at a specific location along a road alignment."
+      Elementos:
+        classe.ifc: "[ IfcGeographicElement ]"
+
+    - Classe: Marco.de.Cruzamento
+      Hierarquia:
+        Niv1: Conceitos
+        Niv2: Fronteiras
+        Niv3: Demarcadas
+        Niv4: Marcos
+      Definição:
+        pt: "É a localização de uma interseção especificada pelo nome do referente. o local de intersecção das linhas de referência de ruas da intersecção. não é precisa ou determinística. "
+        es: "Es la ubicación de una intersección especificada por el nombre del referente. La ubicación de intersección de las líneas de referencia de las calles de intersección. no es precisa ni determinista."
+        en: "It is the location of an intersection specified by the referent name. The intersection location of the intersection street reference lines. is not precise or deterministic."
+      Elementos:
+        classe.ifc: "[ IfcReferentPOSITION ]"
+
+    - Classe: Marco.de.Fronteira
+      Hierarquia:
+        Niv1: Conceitos
+        Niv2: Fronteiras
+        Niv3: Demarcadas
+        Niv4: Marcos
+      Definição:
+        pt: "Representa onde um limite administrativo (cidade ou estado) ou de manutenção (empresas ou regionais diferentes) cruza o elemento linear (trilhos ou estradas) que está sendo medido. "
+        es: "Representa donde un límite administrativo (municipal o estatal) o de mantenimiento (diferentes empresas o regional) cruza el elemento lineal (ferrocarriles o carreteras) que se está midiendo."
+        en: "Represents where an administrative (city or state) or maintenance (different companies or regional) boundary crosses the linear element (rails or roads) being measured."
+      Elementos:
+        classe.ifc: "[ IfcReferentINTERSECTION ]"
+
+    - Classe: Marco.de.Localização
+      Hierarquia:
+        Niv1: Conceitos
+        Niv2: Fronteiras
+        Niv3: Demarcadas
+        Niv4: Marcos
+      Definição:
+        pt: "Usado para descrever completamente uma localização referenciada linearmente, dada pelo elemento line."
+        es: "Se utiliza para describir completamente una ubicación referenciada linealmente, dada por el elemento de línea."
+        en: "Used to fully describe a linearly referenced location, given by the line element."
+      Elementos:
+        classe.ifc: "[ IfcReferentKILOPOINT ]"
+
+    - Classe: Marco.de.Milha
+      Hierarquia:
+        Niv1: Conceitos
+        Niv2: Fronteiras
+        Niv3: Demarcadas
+        Niv4: Marcos
+      Definição:
+        pt: "Ponto de referencia localizado a cada milha terrestre (1.609,3 m)."
+        es: "Punto de referencia situado en cada milla terrestre (1.609,3 m)."
+        en: "Reference point located at every land mile (1,609.3 m)."
+      Elementos:
+        classe.ifc: "[ IfcReferentREFERENCEMARKER ]"
+
+    - Classe: Marco.Geográfico
+      Hierarquia:
+        Niv1: Conceitos
+        Niv2: Fronteiras
+        Niv3: Demarcadas
+        Niv4: Marcos
+      Definição:
+        pt: "A referência é a localização de um ponto de referência físico visível no campo."
+        es: "La referencia es la ubicación de un punto de referencia físico visible en el campo."
+        en: "Reference is the location of a visible physical reference point in the field."
+      Elementos:
+        classe.ifc: "[ IfcReferentMILEPOINT ]"
+
+    - Classe: Marco.Quilométrico
+      Hierarquia:
+        Niv1: Conceitos
+        Niv2: Fronteiras
+        Niv3: Demarcadas
+        Niv4: Marcos
+      Definição:
+        pt: "Ponto de referencia localizado a cada quilômetro (1.000 m)."
+        es: "Punto de referencia ubicado cada kilómetro (1.000 m)."
+        en: "Reference point located every kilometer (1,000 m)."
+      Elementos:
+        classe.ifc: "[ IfcReferentLANDMARK ]"
+
+    - Classe: Marco.Referencial
+      Hierarquia:
+        Niv1: Conceitos
+        Niv2: Fronteiras
+        Niv3: Demarcadas
+        Niv4: Marcos
+      Definição:
+        pt: "Define uma posição num deslocamento específico ao longo de uma curva de alinhamento."
+        es: "Establece una posición en un desplazamiento específico a lo largo de una curva de alineación."
+        en: "Sets a position at a specific offset along an alignment curve."
+      Elementos:
+        classe.ifc: "[ IfcReferentBOUNDARY ]"
+
+    - Classe: Superelevação 
+      Hierarquia:
+        Niv1: Conceitos
+        Niv2: Fronteiras
+        Niv3: Demarcadas
+        Niv4: Marcos
+      Definição:
+        pt: "Especifica a superelevação (inclinação transversal) num local específico ao longo de um alinhamento de estrada, e o tipo de transição do local anterior. "
+        es: "Especifica la elevación superior (pendiente transversal) en una ubicación específica a lo largo de una alineación de carretera y el tipo de transición desde la ubicación anterior."
+        en: "Specifies the superelevation (cross slope) at a specific location along a road alignment, and the type of transition from the previous location."
+      Elementos:
+        classe.ifc: "[ IfcReferentWIDTHEVENT ]"
+
+    - Classe: Geo.CRS
+      Hierarquia:
+        Niv1: Conceitos
+        Niv2: Fronteiras
+        Niv3: Localizações
+        Niv4: Posição.GEO
+      Definição:
+        pt: "Especifica a posição geográfica do projeto. Usada para localizar no sistema Lat-Long-Alt (Adicionada para usar com IFC4 em diante)."
+        es: "Especifica la posición geográfica del proyecto. Se utiliza para localizar en el sistema Lat-Long-Alt (Añadido para su uso con IFC4 y versiones posteriores)."
+        en: "Specifies the geographic position of the project. Used to locate in the Lat-Long-Alt system (Added for use with IFC4 and later)."
+      Elementos:
+        classe.ifc: "[ IfcCoordinateOperation : IfcProjectedCRS : IfcMapConversion ]"
+
+    - Classe: Geo.Altitude
+      Hierarquia:
+        Niv1: Conceitos
+        Niv2: Fronteiras
+        Niv3: Localizações
+        Niv4: Posição.GEO
+      Definição:
+        pt: "Especifica a Altitude do projeto."
+        es: "Especifica la altitud del proyecto."
+        en: "Specifies the Altitude of the project."
+      Elementos:
+        classe.ifc: "[ IfcCoordinateOperation : IfcProjectedCRS : IfcMapConversion ]"
+
+    - Classe: Geo.Latitude
+      Hierarquia:
+        Niv1: Conceitos
+        Niv2: Fronteiras
+        Niv3: Localizações
+        Niv4: Posição.GEO
+      Definição:
+        pt: "Especifica a Latitude do projeto."
+        es: "Especifica la latitud del proyecto."
+        en: "Specifies the Latitude of the project."
+      Elementos:
+        classe.ifc: "[ IfcCoordinateOperation : IfcProjectedCRS : IfcMapConversion ]"
+
+    - Classe: Geo.Longitude
+      Hierarquia:
+        Niv1: Conceitos
+        Niv2: Fronteiras
+        Niv3: Localizações
+        Niv4: Posição.GEO
+      Definição:
+        pt: "Especifica a Longitude do projeto."
+        es: "Especifica la duración del proyecto."
+        en: "Specifies the project length."
+      Elementos:
+        classe.ifc: "[ IfcCoordinateOperation : IfcProjectedCRS : IfcMapConversion ]"
+
+    - Classe: Geo.Eixo.Este
+      Hierarquia:
+        Niv1: Conceitos
+        Niv2: Fronteiras
+        Niv3: Localizações
+        Niv4: Posição.GEO
+      Definição:
+        pt: "Especifica a coordenada geográfica em UTM sobre o eixo Leste (Corresponde à direção da Longitude E-W)."
+        es: "Especifica la coordenada geográfica en UTM sobre el eje Este (corresponde a la dirección de la longitud Este-O)."
+        en: "Specifies the geographic coordinate in UTM over the East axis (Corresponds to the direction of Longitude E-W)."
+      Elementos:
+        classe.ifc: "[ IfcCoordinateOperation : IfcProjectedCRS : IfcMapConversion ]"
+
+    - Classe: Geo.Eixo.Norte
+      Hierarquia:
+        Niv1: Conceitos
+        Niv2: Fronteiras
+        Niv3: Localizações
+        Niv4: Posição.GEO
+      Definição:
+        pt: "Especifica a coordenada geográfica em UTM sobre o eixo Norte (Corresponde à direção da Latitude N-S)."
+        es: "Especifica la coordenada geográfica en UTM sobre el eje norte (corresponde a la dirección de la latitud N-S)."
+        en: "Specifies the geographic coordinate in UTM over the North axis (Corresponds to the direction of N-S Latitude)."
+      Elementos:
+        classe.ifc: "[ IfcCoordinateOperation : IfcProjectedCRS : IfcMapConversion ]"
+
+    - Classe: Geo.Orientação
+      Hierarquia:
+        Niv1: Conceitos
+        Niv2: Fronteiras
+        Niv3: Localizações
+        Niv4: Posição.GEO
+      Definição:
+        pt: "Especifica a orientação do projeto em relação ao Norte."
+        es: "Especifica la orientación del proyecto respecto al Norte."
+        en: "Specifies the orientation of the project relative to North."
+      Elementos:
+        classe.ifc: "[ IfcCoordinateOperation : IfcProjectedCRS : IfcMapConversion ]"
+
+    - Classe: Area.de.Planejamento
+      Hierarquia:
+        Niv1: Conceitos
+        Niv2: Urbanísticos
+        Niv3: Planejamento.Urbano
+        Niv4: Zonificações
+      Definição:
+        pt: "Area de Planejamento (AP). É uma macrodivisão geográfica do município que orienta ações de planejamento urbano (desenvolvimento urbano a médio e longo prazo)."
+        es: "Área de Planificación (AP). Es una macrodivisión geográfica del municipio que guía las acciones de planificación urbana (desarrollo urbano a medio y largo plazo)."
+        en: "Planning Area (AP). It is a geographic macrodivision of the municipality that guides urban planning actions (urban development in the medium and long term)."
+      Elementos:
+        categoria.revit: "[ OST_Areas ]"
+        classe.ifc: "[ IfcZone ]"
+
+    - Classe: Região.Administrativa
+      Hierarquia:
+        Niv1: Conceitos
+        Niv2: Urbanísticos
+        Niv3: Planejamento.Urbano
+        Niv4: Zonificações
+      Definição:
+        pt: "Região Administrativa (RA). É uma subdivisão territorial intermediária (menor que uma Área de Planejamento e maior que um bairro) voltada para a gestão local e a execução de serviços públicos."
+        es: "Región Administrativa (RA). Es una subdivisión territorial intermedia (más pequeña que un Área de Planificación y más grande que un barrio) centrada en la gestión local y la ejecución de servicios públicos."
+        en: "Administrative Region (RA). It is an intermediate territorial subdivision (smaller than a Planning Area and larger than a neighborhood) focused on local management and the execution of public services."
+      Elementos:
+        categoria.revit: "[ OST_Areas ]"
+        classe.ifc: "[ IfcZone ]"
+
+    - Classe: Area.de.Interesse.Especial
+      Hierarquia:
+        Niv1: Conceitos
+        Niv2: Urbanísticos
+        Niv3: Planejamento.Urbano
+        Niv4: Zonificações
+      Definição:
+        pt: "Área de Interesse Especial (AIE). É uma delimitação territorial específica criada por lei dentro do zoneamento da cidade para receber regras urbanísticas diferenciadas."
+        es: "Zona de Interés Especial (AIE). Es una delimitación territorial específica creada por ley dentro de la zonificación de la ciudad para recibir normas diferenciadas de planificación urbana."
+        en: "Special Interest Area (AIE). It is a specific territorial delimitation created by law within the city's zoning to receive differentiated urban planning rules."
+      Elementos:
+        categoria.revit: "[ OST_Areas ]"
+        classe.ifc: "[ IfcZone ]"
+
+    - Classe: Area.Restringida
+      Hierarquia:
+        Niv1: Conceitos
+        Niv2: Urbanísticos
+        Niv3: Planejamento.Urbano
+        Niv4: Zonificações
+      Definição:
+        pt: "Área urbana com restrições de ocupação."
+        es: "Zona urbana con restricciones de ocupación."
+        en: "Urban area with occupancy restrictions."
+      Elementos:
+        categoria.revit: "[ OST_Areas ]"
+        classe.ifc: "[ IfcZone ]"
+
+    - Classe: Zona
+      Hierarquia:
+        Niv1: Conceitos
+        Niv2: Urbanísticos
+        Niv3: Planejamento.Urbano
+        Niv4: Zonificações
+      Definição:
+        pt: "Zonas da cidade de Rio de Janeiro. O zoneamento divide as macrozonas em Zonas e Subzonas para determinar o que pode ser construído em cada terreno."
+        es: "Zonas de la ciudad de Río de Janeiro. La zonificación divide las macrozonas en zonas y subzonas para determinar qué se puede construir en cada parcela."
+        en: "Zones of the city of Rio de Janeiro. Zoning divides macrozones into Zones and Subzones to determine what can be built on each plot."
+      Elementos:
+        categoria.revit: "[ OST_Areas ]"
+        classe.ifc: "[ IfcZone ]"
+
+    - Classe: Bairro
+      Hierarquia:
+        Niv1: Conceitos
+        Niv2: Urbanísticos
+        Niv3: Planejamento.Urbano
+        Niv4: Zonificações
+      Definição:
+        pt: "Bairro da cidade."
+        es: "Barrio urbano."
+        en: "City neighborhood."
+      Elementos:
+        categoria.revit: "[ OST_Areas ]"
+        classe.ifc: "[ IfcZone ]"
+
+    - Classe: Zona.de.Uso
+      Hierarquia:
+        Niv1: Conceitos
+        Niv2: Urbanísticos
+        Niv3: Planejamento.Urbano
+        Niv4: Zonificações
+      Definição:
+        pt: "Zona de uso do zoneamento municipal da cidade de Rio de Janeiro."
+        es: "Uso de la zona de zonificación municipal de la ciudad de Río de Janeiro."
+        en: "Use zone of the municipal zoning of the city of Rio de Janeiro."
+      Elementos:
+        categoria.revit: "[ OST_Areas ]"
+        classe.ifc: "[ IfcZone ]"
+
+    - Classe: Macrozona
+      Hierarquia:
+        Niv1: Conceitos
+        Niv2: Urbanísticos
+        Niv3: Planejamento.Urbano
+        Niv4: Zonificações
+      Definição:
+        pt: "Macrozona da cidade corresponde ao Macrozoneamento com diretrizes estratégicas de crescimento urbano."
+        es: "La macrozona de la ciudad corresponde a la Macrozonación con directrices estratégicas para el crecimiento urbano."
+        en: "The city's macrozone corresponds to the Macrozonation with strategic guidelines for urban growth."
+      Elementos:
+        categoria.revit: "[ OST_Areas ]"
+        classe.ifc: "[ IfcKerb ]"
+
+    - Classe: Quadra
+      Hierarquia:
+        Niv1: Conceitos
+        Niv2: Urbanísticos
+        Niv3: Planejamento.Urbano
+        Niv4: Frações
+      Definição:
+        pt: "Quadra de um bairro. Unidade urbana delimitada por vias de acesso."
+        es: "Bloque de barrio. Unidad urbana delimitada por vías de acceso."
+        en: "Block of a neighborhood. Urban unit delimited by access roads."
+      Elementos:
+        categoria.revit: "[ OST_SiteProperty : OST_SitePropertyLineSegment : OST_Floors ]"
+        classe.ifc: "[ IfcSite : IfcVirtualElement : IfcKerb ]"
+
+    - Classe: Gleba
+      Hierarquia:
+        Niv1: Conceitos
+        Niv2: Urbanísticos
+        Niv3: Planejamento.Urbano
+        Niv4: Frações
+      Definição:
+        pt: "Terreno amplo que ainda não foi loteado."
+        es: "Grandes terrenos que aún no han sido subdivididos."
+        en: "Large land that has not yet been subdivided."
+      Elementos:
+        categoria.revit: "[ OST_SiteProperty : OST_SitePropertyLineSegment : OST_Floors ]"
+        classe.ifc: "[ IfcSite : IfcVirtualElement : IfcKerb ]"
+
+    - Classe: Loteamento
+      Hierarquia:
+        Niv1: Conceitos
+        Niv2: Urbanísticos
+        Niv3: Planejamento.Urbano
+        Niv4: Frações
+      Definição:
+        pt: "Loteamento urbano."
+        es: "Subdivisión urbana."
+        en: "Urban subdivision."
+      Elementos:
+        categoria.revit: "[ OST_SiteProperty : OST_SitePropertyLineSegment : OST_Floors ]"
+        classe.ifc: "[ IfcSite : IfcVirtualElement : IfcKerb ]"
+
+    - Classe: Parcela
+      Hierarquia:
+        Niv1: Conceitos
+        Niv2: Urbanísticos
+        Niv3: Planejamento.Urbano
+        Niv4: Frações
+      Definição:
+        pt: "Parcela urbana."
+        es: "Parcela urbana."
+        en: "Urban plot."
+      Elementos:
+        categoria.revit: "[ OST_SiteProperty : OST_SitePropertyLineSegment : OST_Floors ]"
+        classe.ifc: "[ IfcSite : IfcVirtualElement : IfcKerb ]"
+
+    - Classe: Lote
+      Hierarquia:
+        Niv1: Conceitos
+        Niv2: Urbanísticos
+        Niv3: Planejamento.Urbano
+        Niv4: Frações
+      Definição:
+        pt: "Lote urbano."
+        es: "Terreno urbano."
+        en: "Urban lot."
+      Elementos:
+        categoria.revit: "[ OST_SiteProperty : OST_SitePropertyLineSegment : OST_Floors ]"
+        classe.ifc: "[ IfcSite : IfcVirtualElement : IfcKerb ]"
+
+    - Classe: Prédio
+      Hierarquia:
+        Niv1: Conceitos
+        Niv2: Arquitetônicos
+        Niv3: Prediais
+        Niv4: Construídas
+      Definição:
+        pt: "Prédio."
+        es: "Edificio."
+        en: "Building."
+      Elementos:
+        categoria.revit: "[ OST_Areas : OST_Mass ]"
+        classe.ifc: "[ IfcBuilding : IfcZone ]"
+
+    - Classe: Bloco.Edificado
+      Hierarquia:
+        Niv1: Conceitos
+        Niv2: Arquitetônicos
+        Niv3: Prediais
+        Niv4: Construídas
+      Definição:
+        pt: "Bloco predial edificado."
+        es: "Bloque o ala de un edificio."
+        en: "Built building block."
+      Elementos:
+        categoria.revit: "[ OST_Areas : OST_Mass ]"
+        classe.ifc: "[ IfcBuilding : IfcZone ]"
+
+    - Classe: Edifício
+      Hierarquia:
+        Niv1: Conceitos
+        Niv2: Arquitetônicos
+        Niv3: Prediais
+        Niv4: Construídas
+      Definição:
+        pt: "Edifício."
+        es: "Edificio."
+        en: "Building."
+      Elementos:
+        categoria.revit: "[ OST_Areas : OST_Mass ]"
+        classe.ifc: "[ IfcBuilding : IfcZone ]"
+
+    - Classe: Casa
+      Hierarquia:
+        Niv1: Conceitos
+        Niv2: Arquitetônicos
+        Niv3: Prediais
+        Niv4: Construídas
+      Definição:
+        pt: "Casa."
+        es: "Hogar."
+        en: "Home."
+      Elementos:
+        categoria.revit: "[ OST_Areas : OST_Mass ]"
+        classe.ifc: "[ IfcBuilding : IfcZone ]"
+
+    - Classe: HIS
+      Hierarquia:
+        Niv1: Conceitos
+        Niv2: Arquitetônicos
+        Niv3: Prediais
+        Niv4: Construídas
+      Definição:
+        pt: "Habitação de Interesse Social."
+        es: "Vivienda de interés social."
+        en: "Social Interest Housing."
+      Elementos:
+        categoria.revit: "[ OST_Areas : OST_Mass ]"
+        classe.ifc: "[ IfcBuilding : IfcZone ]"
+
+    - Classe: Galpão
+      Hierarquia:
+        Niv1: Conceitos
+        Niv2: Arquitetônicos
+        Niv3: Prediais
+        Niv4: Construídas
+      Definição:
+        pt: "Galpão."
+        es: "Almacén."
+        en: "Warehouse."
+      Elementos:
+        categoria.revit: "[ OST_Areas : OST_Mass ]"
+        classe.ifc: "[ IfcBuilding : IfcZone ]"
+
+    - Classe: Edícula
+      Hierarquia:
+        Niv1: Conceitos
+        Niv2: Arquitetônicos
+        Niv3: Prediais
+        Niv4: Construídas
+      Definição:
+        pt: "Edícula."
+        es: "Edificio exterior."
+        en: "Outbuilding."
+      Elementos:
+        categoria.revit: "[ OST_Areas : OST_Mass ]"
+        classe.ifc: "[ IfcBuilding : IfcZone ]"
+
+    - Classe: Unidade
+      Hierarquia:
+        Niv1: Conceitos
+        Niv2: Arquitetônicos
+        Niv3: Funcionais
+        Niv4: Organizativas
+      Definição:
+        pt: "Unidade."
+        es: "Unidad."
+        en: "Unit."
+      Elementos:
+        categoria.revit: "[ OST_Areas : OST_Rooms ]"
+        classe.ifc: "[ IfcSpace ]"
+
+    - Classe: Setor.Urbano
+      Hierarquia:
+        Niv1: Conceitos
+        Niv2: Arquitetônicos
+        Niv3: Funcionais
+        Niv4: Organizativas
+      Definição:
+        pt: "Setor."
+        es: "Sector."
+        en: "Sector."
+      Elementos:
+        categoria.revit: "[ OST_Areas : OST_Rooms ]"
+        classe.ifc: "[ IfcSpace ]"
+
+    - Classe: Divisão
+      Hierarquia:
+        Niv1: Conceitos
+        Niv2: Arquitetônicos
+        Niv3: Funcionais
+        Niv4: Organizativas
+      Definição:
+        pt: "Divisão."
+        es: "División."
+        en: "Division."
+      Elementos:
+        categoria.revit: "[ OST_Areas : OST_Rooms ]"
+        classe.ifc: "[ IfcSpace ]"
+
+    - Classe: Departamento
+      Hierarquia:
+        Niv1: Conceitos
+        Niv2: Arquitetônicos
+        Niv3: Funcionais
+        Niv4: Organizativas
+      Definição:
+        pt: "Departamento"
+        es: "Departamento"
+        en: "Department"
+      Elementos:
+        categoria.revit: "[ OST_Areas : OST_Rooms ]"
+        classe.ifc: "[ IfcSpace ]"
+
+    - Classe: Ambiente
+      Hierarquia:
+        Niv1: Conceitos
+        Niv2: Arquitetônicos
+        Niv3: Funcionais
+        Niv4: Distribuição
+      Definição:
+        pt: "Ambiente."
+        es: "Medio ambiente."
+        en: "Environment."
+      Elementos:
+        categoria.revit: "[ OST_Areas : OST_Rooms ]"
+        classe.ifc: "[ IfcSpace ]"
+
+    - Classe: Apartamento
+      Hierarquia:
+        Niv1: Conceitos
+        Niv2: Arquitetônicos
+        Niv3: Funcionais
+        Niv4: Distribuição
+      Definição:
+        pt: "Apartamento"
+        es: "Apartamento"
+        en: "Apartment"
+      Elementos:
+        categoria.revit: "[ OST_Areas : OST_Rooms ]"
+        classe.ifc: "[ IfcSpace ]"
+
+    - Classe: Núcleo.de.Circulação
+      Hierarquia:
+        Niv1: Conceitos
+        Niv2: Arquitetônicos
+        Niv3: Funcionais
+        Niv4: Distribuição
+      Definição:
+        pt: "Núcleo de Circulação."
+        es: "Centro de Circulación."
+        en: "Circulation Center."
+      Elementos:
+        categoria.revit: "[ OST_Areas : OST_Rooms ]"
+        classe.ifc: "[ IfcSpace ]"
+
+    - Classe: Hospital.Federal
+      Hierarquia:
+        Niv1: Conceitos
+        Niv2: Institucionais
+        Niv3: Serviços.Públicos
+        Niv4: Saúde
+      Definição:
+        pt: "Hospital Nacional."
+        es: "Hospital Nacional."
+        en: "National Hospital."
+      Elementos:
+        categoria.revit: "[ OST_Mass ]"
+        classe.ifc: "[ IfcBuilding ]"
+
+    - Classe: Hospital.Estadual
+      Hierarquia:
+        Niv1: Conceitos
+        Niv2: Institucionais
+        Niv3: Serviços.Públicos
+        Niv4: Saúde
+      Definição:
+        pt: "Hospital Estadual."
+        es: "Hospital Estatal."
+        en: "State Hospital."
+      Elementos:
+        categoria.revit: "[ OST_Mass ]"
+        classe.ifc: "[ IfcBuilding ]"
+
+    - Classe: Hospital.Municipal
+      Hierarquia:
+        Niv1: Conceitos
+        Niv2: Institucionais
+        Niv3: Serviços.Públicos
+        Niv4: Saúde
+      Definição:
+        pt: "Hospital Municipal."
+        es: "Hospital Municipal."
+        en: "Municipal Hospital."
+      Elementos:
+        categoria.revit: "[ OST_Mass ]"
+        classe.ifc: "[ IfcBuilding ]"
+
+    - Classe: UBS
+      Hierarquia:
+        Niv1: Conceitos
+        Niv2: Institucionais
+        Niv3: Serviços.Públicos
+        Niv4: Saúde
+      Definição:
+        pt: "UBS Unidade Básica de Saúde. Atenção primária e preventiva de saúde ofereciada pelo SUS."
+        es: "Unidad Básica de Salud UBS. Atención primaria y preventiva de salud proporcionada por SUS."
+        en: "UBS Basic Health Unit. Primary and preventive health care provided by SUS."
+      Elementos:
+        categoria.revit: "[ OST_Mass ]"
+        classe.ifc: "[ IfcBuilding ]"
+
+    - Classe: UPA
+      Hierarquia:
+        Niv1: Conceitos
+        Niv2: Institucionais
+        Niv3: Serviços.Públicos
+        Niv4: Saúde
+      Definição:
+        pt: "UPA Unidade de Pronto Atendimento de Saúde. Urgências e emergências 24x7."
+        es: "Unidad de Atención de Emergencias de UPA Health. Urgencias y emergencias 24/7."
+        en: "UPA Health Emergency Care Unit. Urgencies and emergencies 24x7."
+      Elementos:
+        categoria.revit: "[ OST_Mass ]"
+        classe.ifc: "[ IfcBuilding ]"
+
+    - Classe: Universidade.Federal
+      Hierarquia:
+        Niv1: Conceitos
+        Niv2: Institucionais
+        Niv3: Serviços.Públicos
+        Niv4: Educacionais
+      Definição:
+        pt: "Universidade Federal."
+        es: "Universidad Federal."
+        en: "Federal University."
+      Elementos:
+        categoria.revit: "[ OST_Mass ]"
+        classe.ifc: "[ IfcBuilding ]"
+
+    - Classe: Universidade.Estadual
+      Hierarquia:
+        Niv1: Conceitos
+        Niv2: Institucionais
+        Niv3: Serviços.Públicos
+        Niv4: Educacionais
+      Definição:
+        pt: "Universidade Estadual."
+        es: "Universidad Estatal."
+        en: "State University."
+      Elementos:
+        categoria.revit: "[ OST_Mass ]"
+        classe.ifc: "[ IfcBuilding ]"
+
+    - Classe: Escola.Estadual
+      Hierarquia:
+        Niv1: Conceitos
+        Niv2: Institucionais
+        Niv3: Serviços.Públicos
+        Niv4: Educacionais
+      Definição:
+        pt: "Escola Estadual."
+        es: "Escuela estatal."
+        en: "State School."
+      Elementos:
+        categoria.revit: "[ OST_Mass ]"
+        classe.ifc: "[ IfcBuilding ]"
+
+    - Classe: Escola.Municipal
+      Hierarquia:
+        Niv1: Conceitos
+        Niv2: Institucionais
+        Niv3: Serviços.Públicos
+        Niv4: Educacionais
+      Definição:
+        pt: "Escola Municipal."
+        es: "Escuela Municipal."
+        en: "Municipal School."
+      Elementos:
+        categoria.revit: "[ OST_Mass ]"
+        classe.ifc: "[ IfcBuilding ]"
+
+    - Classe: Colégio.de.Aplicação
+      Hierarquia:
+        Niv1: Conceitos
+        Niv2: Institucionais
+        Niv3: Serviços.Públicos
+        Niv4: Educacionais
+      Definição:
+        pt: "Os colégios de aplicação são instituições de ensino vinculadas a universidades, com a missão de integrar teoria e prática na formação de alunos e professores."
+        es: "Los colegios de aplicación son instituciones educativas vinculadas a universidades, cuya misión es integrar teoría y práctica en la formación de estudiantes y profesores."
+        en: "Application colleges are educational institutions linked to universities, with the mission of integrating theory and practice in the training of students and teachers."
+      Elementos:
+        categoria.revit: "[ OST_Mass ]"
+        classe.ifc: "[ IfcBuilding ]"
+
+    - Classe: Instituiçao.de.Ensino.Militar
+      Hierarquia:
+        Niv1: Conceitos
+        Niv2: Institucionais
+        Niv3: Serviços.Públicos
+        Niv4: Educacionais
+      Definição:
+        pt: "As instituições de ensino militar abrangem colegios militares de educação fundamental e média como as escolas de ensino profissional das Forças Armadas."
+        es: "Las instituciones educativas militares incluyen escuelas militares de primaria y secundaria, como las escuelas vocacionales de las Fuerzas Armadas."
+        en: "Military educational institutions include military elementary and secondary schools such as the Armed Forces vocational schools."
+      Elementos:
+        categoria.revit: "[ OST_Mass ]"
+        classe.ifc: "[ IfcBuilding ]"
+
+    - Classe: Estação.Meteorológica
+      Hierarquia:
+        Niv1: Conceitos
+        Niv2: Institucionais
+        Niv3: Serviços.Públicos
+        Niv4: INMET
+      Definição:
+        pt: "Estação Meteorológica gerenciada pelo Instituto Nacional de Meteorologia (INMET) dependente do Ministério de Agricultura e Pecuária."
+        es: "Estación Meteorológica gestionada por el Instituto Nacional de Meteorología (INMET), dependiente del Ministerio de Agricultura y Ganadería."
+        en: "Meteorological Station managed by the National Institute of Meteorology (INMET), dependent on the Ministry of Agriculture and Livestock."
+      Elementos:
+        categoria.revit: "[ OST_SpecialityEquipment ]"
+        classe.ifc: "[ IfcGeographicElement ]"
+
+    - Classe: Estação.Meteorológica.Automática
+      Hierarquia:
+        Niv1: Conceitos
+        Niv2: Institucionais
+        Niv3: Serviços.Públicos
+        Niv4: INMET
+      Definição:
+        pt: "Estação Meteorológica automática gerenciada pelo Instituto Nacional de Meteorologia (INMET) dependente do Ministério de Agricultura e Pecuária."
+        es: "Estación Meteorológica Automática gestionada por el Instituto Nacional de Meteorología (INMET), dependiente del Ministerio de Agricultura y Ganadería."
+        en: "Automatic Meteorological Station managed by the National Institute of Meteorology (INMET), dependent on the Ministry of Agriculture and Livestock."
+      Elementos:
+        categoria.revit: "[ OST_SpecialityEquipment ]"
+        classe.ifc: "[ IfcGeographicElement ]"
+
+    - Classe: Estação.Meteorológica.Convencional
+      Hierarquia:
+        Niv1: Conceitos
+        Niv2: Institucionais
+        Niv3: Serviços.Públicos
+        Niv4: INMET
+      Definição:
+        pt: "Estação Meteorológica convencional gerenciada pelo Instituto Nacional de Meteorologia (INMET) dependente do Ministério de Agricultura e Pecuária."
+        es: "Estación Meteorológica Convencional gestionada por el Instituto Nacional de Meteorología (INMET) bajo el Ministerio de Agricultura y Ganadería."
+        en: "Conventional Meteorological Station managed by the National Institute of Meteorology (INMET) under the Ministry of Agriculture and Livestock."
+      Elementos:
+        categoria.revit: "[ OST_SpecialityEquipment ]"
+        classe.ifc: "[ IfcGeographicElement ]"
+
+    - Classe: Area.Densa
+      Hierarquia:
+        Niv1: Conceitos
+        Niv2: Institucionais
+        Niv3: Serviços.Públicos
+        Niv4: IBGE
+      Definição:
+        pt: "Indice do IBGE - Quantidade de habitantes por quilômetro quadrado medida pelo Instituto Brasileiro de Geografia e Estatística."
+        es: "Índice IBGE - Número de habitantes por kilómetro cuadrado medido por el Instituto Brasileño de Geografía y Estadística."
+        en: "IBGE index - Number of inhabitants per square kilometer measured by the Brazilian Institute of Geography and Statistics."
+
+    - Classe: Area.Pouco.Densa
+      Hierarquia:
+        Niv1: Conceitos
+        Niv2: Institucionais
+        Niv3: Serviços.Públicos
+        Niv4: IBGE
+      Definição:
+        pt: "Indice do IBGE - Quantidade de habitantes por quilômetro quadrado medida pelo Instituto Brasileiro de Geografia e Estatística."
+        es: "Índice IBGE - Número de habitantes por kilómetro cuadrado medido por el Instituto Brasileño de Geografía y Estadística."
+        en: "IBGE index - Number of inhabitants per square kilometer measured by the Brazilian Institute of Geography and Statistics."
+
+    - Classe: IDU
+      Hierarquia:
+        Niv1: Conceitos
+        Niv2: Institucionais
+        Niv3: Serviços.Públicos
+        Niv4: IBGE
+      Definição:
+        pt: "Indice do IBGE - IDU (Indice de Desenvolvimento Urbano) avalia a qualidade de vida e acesso a serviços urbanos medido pelo Instituto Brasileiro de Geografia e Estatística."
+        es: "Índice IBGE - IDU (Índice de Desarrollo Urbano) evalúa la calidad de vida y el acceso a los servicios urbanos medidos por el Instituto Brasileño de Geografía y Estadística."
+        en: "IBGE Index - IDU (Urban Development Index) assesses quality of life and access to urban services measured by the Brazilian Institute of Geography and Statistics."
+
+    - Classe: Taxa.Urbanização
+      Hierarquia:
+        Niv1: Conceitos
+        Niv2: Institucionais
+        Niv3: Serviços.Públicos
+        Niv4: IBGE
+      Definição:
+        pt: "Indice do IBGE - Proporção entre população urbana e rural medida pelo Instituto Brasileiro de Geografia e Estatística."
+        es: "Índice IBGE - Proporción entre población urbana y rural medida por el Instituto Brasileño de Geografía y Estadística."
+        en: "IBGE index - Proportion between urban and rural population measured by the Brazilian Institute of Geography and Statistics."
+
+    - Classe: Expansão.Urbana
+      Hierarquia:
+        Niv1: Conceitos
+        Niv2: Institucionais
+        Niv3: Serviços.Públicos
+        Niv4: IBGE
+      Definição:
+        pt: "Indice do IBGE - Medida de crescimento físico das cidades estabelecida pelo Instituto Brasileiro de Geografia e Estatística."
+        es: "Índice IBGE - Medida del crecimiento físico de las ciudades establecida por el Instituto Brasileño de Geografía y Estadística."
+        en: "IBGE index - Measure of physical growth of cities established by the Brazilian Institute of Geography and Statistics."
+
+    - Classe: Macro.Auxiliar
+      Hierarquia:
+        Niv1: API
+        Niv2: API.Textuais
+        Niv3: API.Macros
+        Niv4: API.Macro
+      Definição:
+        pt: "Classe que define uma Função Auxiliar (helper) numa aplicação codificada textualmente."
+        es: "Clase que define una Función Auxiliar en una aplicación codificada en texto."
+        en: "Class that defines a Helper Function in a text-coded application."
+
+    - Classe: Macro.Global
+      Hierarquia:
+        Niv1: API
+        Niv2: API.Textuais
+        Niv3: API.Macros
+        Niv4: API.Macro
+      Definição:
+        pt: "Classe que define uma Função Global numa aplicação codificada textualmente."
+        es: "Clase que define una Función Global en una aplicación codificada en texto."
+        en: "Class that defines a Global Function in a text-encoded application."
+
+    - Classe: Macro.Local
+      Hierarquia:
+        Niv1: API
+        Niv2: API.Textuais
+        Niv3: API.Macros
+        Niv4: API.Macro
+      Definição:
+        pt: "Classe que define uma Função Local numa aplicação codificada textualmente."
+        es: "Clase que define una Función Local en una aplicación codificada en texto."
+        en: "Class that defines a Local Function in a text-encoded application."
+
+    - Classe: Método.de.Filtragem
+      Hierarquia:
+        Niv1: API
+        Niv2: API.Textuais
+        Niv3: API.Métodos
+        Niv4: API.Método
+      Definição:
+        pt: "Classe que define um método que serve para filtrar objetos numa aplicação."
+        es: "Clase que define un método utilizado para filtrar objetos en una aplicación."
+        en: "Class that defines a method used to filter objects in an application."
+
+    - Classe: Método.de.Seleção
+      Hierarquia:
+        Niv1: API
+        Niv2: API.Textuais
+        Niv3: API.Métodos
+        Niv4: API.Método
+      Definição:
+        pt: "Classe que define um método que serve para selecionar objetos numa aplicação."
+        es: "Clase que define un método utilizado para seleccionar objetos en una aplicación."
+        en: "Class that defines a method used to select objects in an application."
+
+    - Classe: Método.de.Modelagem
+      Hierarquia:
+        Niv1: API
+        Niv2: API.Textuais
+        Niv3: API.Métodos
+        Niv4: API.Método
+      Definição:
+        pt: "Classe que define um método que serve para modelar objetos numa aplicação."
+        es: "Clase que define un método utilizado para modelar objetos en una aplicación."
+        en: "Class that defines a method used to model objects in an application."
+
+    - Classe: Método.de.Geometria
+      Hierarquia:
+        Niv1: API
+        Niv2: API.Textuais
+        Niv3: API.Métodos
+        Niv4: API.Método
+      Definição:
+        pt: "Classe que define um método que serve para definir a geometria dos objetos numa aplicação."
+        es: "Clase que define un método utilizado para definir la geometría de objetos en una aplicación."
+        en: "Class that defines a method used to define the geometry of objects in an application."
+
+    - Classe: Função.de.Código
+      Hierarquia:
+        Niv1: API
+        Niv2: API.Visuais
+        Niv3: API.Métodos.Visuais
+        Niv4: API.Método.Visual
+      Definição:
+        pt: "Classe que define um método visual em formato funcional."
+        es: "Clase que define un método visual en formato funcional."
+        en: "Class that defines a visual method in functional format."
+
+    - Classe: Bloco.de.Código
+      Hierarquia:
+        Niv1: API
+        Niv2: API.Visuais
+        Niv3: API.Métodos.Visuais
+        Niv4: API.Método.Visual
+      Definição:
+        pt: "Classe que define um método visual em um bloco de código."
+        es: "Clase que define un método visual en un bloque de código."
+        en: "Class that defines a visual method in a code block."
+
+    - Classe: NBR.Q.Ferramenta.Hardware
+      Hierarquia:
+        Niv1: Conceitos
+        Niv2: Normativos
+        Niv3: NBR.Temáticas
+        Niv4: NBR.Equipamentos
+      Definição:
+        pt: "Ferramentas de Hardware de projeto, gráficas e de TI"
+        es: "Herramientas de diseño, gráficos y hardware de TI"
+        en: "Design, Graphic, and IT Hardware Tools"
+      Códigos:
+        código.abnt: "[ 2Q.02 ]"
+
+    - Classe: NBR.Q.Ferramenta.TI.Rede
+      Hierarquia:
+        Niv1: Conceitos
+        Niv2: Normativos
+        Niv3: NBR.Temáticas
+        Niv4: NBR.Equipamentos
+      Definição:
+        pt: "Ferramentas de Rede TI"
+        es: "Herramientas de Red TI"
+        en: "IT Network Tools"
+      Códigos:
+        código.abnt: "[ 2Q.06.06 ]"
+
+    - Classe: NBR.Q.Ferramenta.Software
+      Hierarquia:
+        Niv1: Conceitos
+        Niv2: Normativos
+        Niv3: NBR.Temáticas
+        Niv4: NBR.Equipamentos
+      Definição:
+        pt: "Ferramentas de Software para o projeto, gráficas ou de gestão"
+        es: "Herramientas de software para diseño, gráficos o gestión"
+        en: "Software tools for design, graphics or management"
+      Códigos:
+        código.abnt: "[ 2Q.06.10 ]"
+
+    - Classe: NBR.Q.Ferramenta.de.Medição
+      Hierarquia:
+        Niv1: Conceitos
+        Niv2: Normativos
+        Niv3: NBR.Temáticas
+        Niv4: NBR.Equipamentos
+      Definição:
+        pt: "Ferramentas de Medição"
+        es: "Herramientas de medición"
+        en: "Measurement Tools"
+      Códigos:
+        código.abnt: "[ 2Q.18 ]"
+
+    - Classe: NBR.Q.Ferramenta.de.Monitoração
+      Hierarquia:
+        Niv1: Conceitos
+        Niv2: Normativos
+        Niv3: NBR.Temáticas
+        Niv4: NBR.Equipamentos
+      Definição:
+        pt: "Ferramentas de Monitoração"
+        es: "Herramientas de monitorización"
+        en: "Monitoring Tools"
+      Códigos:
+        código.abnt: "[ 2Q.22 ]"
+
+    - Classe: NBR.Q.Ferramenta.de.Teste
+      Hierarquia:
+        Niv1: Conceitos
+        Niv2: Normativos
+        Niv3: NBR.Temáticas
+        Niv4: NBR.Equipamentos
+      Definição:
+        pt: "Ferramentas de Teste"
+        es: "Herramientas de prueba"
+        en: "Testing Tools"
+      Códigos:
+        código.abnt: "[ 2Q.26 ]"
+
+    - Classe: NBR.Q.Ferramenta.de.Construção
+      Hierarquia:
+        Niv1: Conceitos
+        Niv2: Normativos
+        Niv3: NBR.Temáticas
+        Niv4: NBR.Equipamentos
+      Definição:
+        pt: "Ferramentas de Construção"
+        es: "Herramientas de construcción"
+        en: "Construction Tools"
+      Códigos:
+        código.abnt: "[ 2Q.42 ]"
+
+    - Classe: NBR.Q.Ferramenta.de.Acabamento
+      Hierarquia:
+        Niv1: Conceitos
+        Niv2: Normativos
+        Niv3: NBR.Temáticas
+        Niv4: NBR.Equipamentos
+      Definição:
+        pt: "Ferramentas de Acabamento"
+        es: "Herramientas de acabado"
+        en: "Finishing Tools"
+      Códigos:
+        código.abnt: "[ 2Q.42.02.18 ]"
+
+    - Classe: NBR.Q.Ferramenta.de.Transporte
+      Hierarquia:
+        Niv1: Conceitos
+        Niv2: Normativos
+        Niv3: NBR.Temáticas
+        Niv4: NBR.Equipamentos
+      Definição:
+        pt: "Ferramentas de Transporte"
+        es: "Herramientas de transporte"
+        en: "Transportation Tools"
+      Códigos:
+        código.abnt: "[ 2Q.42.02.22 ]"
+
+    - Classe: NBR.Q.Ferramenta.Motorizada
+      Hierarquia:
+        Niv1: Conceitos
+        Niv2: Normativos
+        Niv3: NBR.Temáticas
+        Niv4: NBR.Equipamentos
+      Definição:
+        pt: "Ferramentas Motorizadas"
+        es: "Herramientas eléctricas"
+        en: "Power Tools"
+      Códigos:
+        código.abnt: "[ 2Q.42.06 ]"
+
+    - Classe: NBR.Q.Ferramenta.de.Controle
+      Hierarquia:
+        Niv1: Conceitos
+        Niv2: Normativos
+        Niv3: NBR.Temáticas
+        Niv4: NBR.Equipamentos
+      Definição:
+        pt: "Ferramentas de Controle"
+        es: "Herramientas de control"
+        en: "Control Tools"
+      Códigos:
+        código.abnt: "[ 2Q.42.10 ]"
+
+    - Classe: NBR.Q.Ferramenta.de.EPI
+      Hierarquia:
+        Niv1: Conceitos
+        Niv2: Normativos
+        Niv3: NBR.Temáticas
+        Niv4: NBR.Equipamentos
+      Definição:
+        pt: "Ferramentas de Proteção Individual EPI"
+        es: "Herramientas de protección individual individual (EPP)"
+        en: "PPE Personal Protective Tools"
+      Códigos:
+        código.abnt: "[ 2Q.42.22 ]"
+
+    - Classe: NBR.Q.Ferramenta.de.Construção.Geral
+      Hierarquia:
+        Niv1: Conceitos
+        Niv2: Normativos
+        Niv3: NBR.Temáticas
+        Niv4: NBR.Equipamentos
+      Definição:
+        pt: "Ferramentas de Construção Geral"
+        es: "Herramientas generales de construcción"
+        en: "General Construction Tools"
+      Códigos:
+        código.abnt: "[ 2Q.42.26 ]"
+
+    - Classe: NBR.Q.Ferramenta.de.Canteiro
+      Hierarquia:
+        Niv1: Conceitos
+        Niv2: Normativos
+        Niv3: NBR.Temáticas
+        Niv4: NBR.Equipamentos
+      Definição:
+        pt: "Ferramentas de Canteiro"
+        es: "Herramientas para obras"
+        en: "Construction Site Tools"
+      Códigos:
+        código.abnt: "[ 2Q.50 ]"
+
+    - Classe: NBR.Q.Ferramenta.de.Suporte
+      Hierarquia:
+        Niv1: Conceitos
+        Niv2: Normativos
+        Niv3: NBR.Temáticas
+        Niv4: NBR.Equipamentos
+      Definição:
+        pt: "Ferramentas de Suporte"
+        es: "Herramientas de soporte"
+        en: "Support Tools"
+      Códigos:
+        código.abnt: "[ 2Q.54 ]"
+
+    - Classe: NBR.Q.Bombear.Tunelar
+      Hierarquia:
+        Niv1: Conceitos
+        Niv2: Normativos
+        Niv3: NBR.Temáticas
+        Niv4: NBR.Equipamentos
+      Definição:
+        pt: "Equipamentos de Bombeamento e Tunelação"
+        es: "Equipos de bombeo y túneles"
+        en: "Pumping and Tunneling Equipment"
+      Códigos:
+        código.abnt: "[ 2Q.58 ]"
+
+    - Classe: NBR.Q.Produzir.Concreto
+      Hierarquia:
+        Niv1: Conceitos
+        Niv2: Normativos
+        Niv3: NBR.Temáticas
+        Niv4: NBR.Equipamentos
+      Definição:
+        pt: "Equipamentos para Produção de Concreto"
+        es: "Equipos de producción de hormigón"
+        en: "Concrete Production Equipment"
+      Códigos:
+        código.abnt: "[ 2Q.58.10 ]"
+
+    - Classe: NBR.Q.Perfurar.Cortar
+      Hierarquia:
+        Niv1: Conceitos
+        Niv2: Normativos
+        Niv3: NBR.Temáticas
+        Niv4: NBR.Equipamentos
+      Definição:
+        pt: "Equipamentos para Perfuração e Corte"
+        es: "Equipos de perforación y corte"
+        en: "Equipment for cutting and drill"
+      Códigos:
+        código.abnt: "[ 2Q.58.10.10.02 ]"
+
+    - Classe: NBR.Q.Demolir.Terraplanar
+      Hierarquia:
+        Niv1: Conceitos
+        Niv2: Normativos
+        Niv3: NBR.Temáticas
+        Niv4: NBR.Equipamentos
+      Definição:
+        pt: "Equipamentos para Demolição e Terraplanagem"
+        es: "Equipos para demolición y movimiento de tierras"
+        en: "Equipment for Demolition and Earthmoving"
+      Códigos:
+        código.abnt: "[ 2Q.62 ]"
+
+    - Classe: NBR.Q.Limpar.Fachada
+      Hierarquia:
+        Niv1: Conceitos
+        Niv2: Normativos
+        Niv3: NBR.Temáticas
+        Niv4: NBR.Equipamentos
+      Definição:
+        pt: "Equipamentos para Limpeza e Manutenção de Fachadas"
+        es: "Equipos para limpieza de fachadas"
+        en: "Equipment for Cleaning and Maintenance of Facades"
+      Códigos:
+        código.abnt: "[ 2Q.92.02.06 ]"
+
+  Individuos:
+    - Indivíduo:
+        nome: G_Erro.01
+        classe: Erro
+        Fatos:
+          descrição: "A classe Erro é utilizada para incorporar um erro não tipificado na ontologia. O prefixo G_ indica que é um indivíduo de domínio Geral."
+
+    - Indivíduo:
+        nome: G_Rio.Sirgas
+        classe: Geo.CRS
+        Fatos:
+          descrição: "Rio de Janeiro = EPSG:31983 - SIRGAS 2000 / UTM zone 23S"
+          descrição: "Sistema (CRS) oficial adotado pelo Instituto Pereira Passos - IPP, Prefeitura do Rio e IBGE. Coordinate Reference System (CRS) ou Sistema de Referência de Coordenadas (SRC)."
+
+    - Indivíduo:
+        nome: G_Rio.WGS84
+        classe: Geo.CRS
+        Fatos:
+          descrição: "Rio de Janeiro = EPSG:4674 - WGS 84 (Coordenadas geográficas globais; padrão de GPS e GeoJSON)."
+          descrição: "Coordinate Reference System (CRS) ou Sistema de Referência de Coordenadas (SRC)"
+
+    - Indivíduo:
+        nome: G_Rio.UTM
+        classe: Geo.CRS
+        Fatos:
+          descrição: "Rio de Janeiro = EPSG:4326 - WGS 84 / Pseudo-Mercator (Usado em Google Maps, OpenStreetMap e mapas web)."
+          descrição: "Coordinate Reference System (CRS) ou Sistema de Referência de Coordenadas (SRC)"
+
+    - Indivíduo:
+        nome: NBR15965
+        classe: Normativos
+        Fatos:
+          norma: "NBR 15.965"
+          tema: "Normas"
+          subtema: "Classificação de Projeto e Construção"
+          descrição: "Norma Brasileira para a classificação de objetos da construção"
+
+    - Indivíduo:
+        nome: 2Q.Parte4
+        classe: NBR.Parte
+        Fatos:
+          é.pertencente.a: "NBR15965"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Normas"
+          subtema: "Parte 4 da NBR 15.965"
+          descrição: "Parte 4 - Publicada em 2021"
+
+    - Indivíduo:
+        nome: 2Q
+        classe: NBR.2Q
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Normas"
+          subtema: "Equipamentos e Ferramentas da Construção"
+          descrição: "Tema 2Q - Equipamentos - Derivada da Tabela 35 de Omniclass"
+
+    - Indivíduo:
+        nome: 2Q.02
+        classe: NBR.Q.Ferramenta.Hardware
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas"
+          descrição: "Ferramentas para a criação e gestão de documentos físicos"
+
+    - Indivíduo:
+        nome: 2Q.02.02
+        classe: NBR.Q.Ferramenta.Hardware
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas"
+          descrição: "Ferramentas de projeto"
+
+    - Indivíduo:
+        nome: 2Q.02.02.02
+        classe: NBR.Q.Ferramenta.Hardware
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas"
+          descrição: "Ferramentas de desenho"
+
+    - Indivíduo:
+        nome: 2Q.02.02.06
+        classe: NBR.Q.Ferramenta.Hardware
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas"
+          descrição: "Canetas"
+
+    - Indivíduo:
+        nome: 2Q.02.02.10
+        classe: NBR.Q.Ferramenta.Hardware
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas"
+          descrição: "Lapiseiras"
+
+    - Indivíduo:
+        nome: 2Q.02.02.14
+        classe: NBR.Q.Ferramenta.Hardware
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas"
+          descrição: "Escalas"
+
+    - Indivíduo:
+        nome: 2Q.02.06
+        classe: NBR.Q.Ferramenta.Hardware
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas"
+          descrição: "Guias e manuais"
+
+    - Indivíduo:
+        nome: 2Q.02.06.02
+        classe: NBR.Q.Ferramenta.Hardware
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas"
+          descrição: "Guias de classificação e especificação"
+
+    - Indivíduo:
+        nome: 2Q.02.10
+        classe: NBR.Q.Ferramenta.Hardware
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas"
+          descrição: "Suprimentos e equipamentos para escritório"
+
+    - Indivíduo:
+        nome: 2Q.02.14
+        classe: NBR.Q.Ferramenta.Hardware
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas"
+          descrição: "Suprimentos para escritório"
+
+    - Indivíduo:
+        nome: 2Q.02.18
+        classe: NBR.Q.Ferramenta.Hardware
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas"
+          descrição: "Equipamentos para escritório"
+
+    - Indivíduo:
+        nome: 2Q.02.18.02
+        classe: NBR.Q.Ferramenta.Hardware
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas"
+          descrição: "Máquinas de fax"
+
+    - Indivíduo:
+        nome: 2Q.02.18.06
+        classe: NBR.Q.Ferramenta.Hardware
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas"
+          descrição: "Fotocopiadoras"
+
+    - Indivíduo:
+        nome: 2Q.06
+        classe: NBR.Q.Ferramenta.Hardware
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas"
+          descrição: "Ferramentas da Tecnologia da Informação"
+
+    - Indivíduo:
+        nome: 2Q.06.02
+        classe: NBR.Q.Ferramenta.Hardware
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas"
+          descrição: "Hardware"
+
+    - Indivíduo:
+        nome: 2Q.06.02.02
+        classe: NBR.Q.Ferramenta.Hardware
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas"
+          descrição: "Componentes para computadores"
+
+    - Indivíduo:
+        nome: 2Q.06.02.02.02
+        classe: NBR.Q.Ferramenta.Hardware
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas"
+          descrição: "Placa-mãe"
+
+    - Indivíduo:
+        nome: 2Q.06.02.02.06
+        classe: NBR.Q.Ferramenta.Hardware
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas"
+          descrição: "Processador"
+
+    - Indivíduo:
+        nome: 2Q.06.02.02.10
+        classe: NBR.Q.Ferramenta.Hardware
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas"
+          descrição: "Memória de armazenamento temporário (RAM)"
+
+    - Indivíduo:
+        nome: 2Q.06.02.02.14
+        classe: NBR.Q.Ferramenta.Hardware
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas"
+          descrição: "Memória de armazenamento permanente (HD - SSD - M2 - Xpoint)"
+
+    - Indivíduo:
+        nome: 2Q.06.02.02.18
+        classe: NBR.Q.Ferramenta.Hardware
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas"
+          descrição: "Placa de rede"
+
+    - Indivíduo:
+        nome: 2Q.06.02.02.22
+        classe: NBR.Q.Ferramenta.Hardware
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas"
+          descrição: "Placa de vídeo"
+
+    - Indivíduo:
+        nome: 2Q.06.02.02.26
+        classe: NBR.Q.Ferramenta.Hardware
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas"
+          descrição: "Fonte"
+
+    - Indivíduo:
+        nome: 2Q.06.02.06
+        classe: NBR.Q.Ferramenta.Hardware
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas"
+          descrição: "Computadores"
+
+    - Indivíduo:
+        nome: 2Q.06.02.06.02
+        classe: NBR.Q.Ferramenta.Hardware
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas"
+          descrição: "Mainframe"
+
+    - Indivíduo:
+        nome: 2Q.06.02.06.02.aa
+        classe: NBR.Q.Ferramenta.Hardware
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas"
+          descrição: "Servidor"
+
+    - Indivíduo:
+        nome: 2Q.06.02.06.10
+        classe: NBR.Q.Ferramenta.Hardware
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas"
+          descrição: "Wokstation"
+
+    - Indivíduo:
+        nome: 2Q.06.02.06.14
+        classe: NBR.Q.Ferramenta.Hardware
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas"
+          descrição: "Computadores pessoais"
+
+    - Indivíduo:
+        nome: 2Q.06.02.06.14.02
+        classe: NBR.Q.Ferramenta.Hardware
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas"
+          descrição: "Computador desktop"
+
+    - Indivíduo:
+        nome: 2Q.06.02.06.14.06
+        classe: NBR.Q.Ferramenta.Hardware
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas"
+          descrição: "Notebook"
+
+    - Indivíduo:
+        nome: 2Q.06.02.10
+        classe: NBR.Q.Ferramenta.Hardware
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas"
+          descrição: "Periféricos"
+
+    - Indivíduo:
+        nome: 2Q.06.02.10.02
+        classe: NBR.Q.Ferramenta.Hardware
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas"
+          descrição: "Monitor de computador"
+
+    - Indivíduo:
+        nome: 2Q.06.02.10.06
+        classe: NBR.Q.Ferramenta.Hardware
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas"
+          descrição: "Impressora"
+
+    - Indivíduo:
+        nome: 2Q.06.02.10.10
+        classe: NBR.Q.Ferramenta.Hardware
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas"
+          descrição: "Plotadora"
+
+    - Indivíduo:
+        nome: 2Q.06.06
+        classe: NBR.Q.Ferramenta.TI.Rede
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas"
+          descrição: "Infraestrutura de rede"
+
+    - Indivíduo:
+        nome: 2Q.06.06.02
+        classe: NBR.Q.Ferramenta.TI.Rede
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas"
+          descrição: "Modems"
+
+    - Indivíduo:
+        nome: 2Q.06.06.06
+        classe: NBR.Q.Ferramenta.TI.Rede
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas"
+          descrição: "Roteadores"
+
+    - Indivíduo:
+        nome: 2Q.06.06.10
+        classe: NBR.Q.Ferramenta.TI.Rede
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas"
+          descrição: "Switches"
+
+    - Indivíduo:
+        nome: 2Q.06.10
+        classe: NBR.Q.Ferramenta.Software
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Software"
+          descrição: "Software"
+
+    - Indivíduo:
+        nome: 2Q.06.10.02
+        classe: NBR.Q.Ferramenta.Software
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Software"
+          descrição: "Software para gestão"
+
+    - Indivíduo:
+        nome: 2Q.06.10.02.02
+        classe: NBR.Q.Ferramenta.Software
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Software"
+          descrição: "Software de contabilidade"
+
+    - Indivíduo:
+        nome: 2Q.06.10.02.06
+        classe: NBR.Q.Ferramenta.Software
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Software"
+          descrição: "Software de orçamentação"
+
+    - Indivíduo:
+        nome: 2Q.06.10.02.10
+        classe: NBR.Q.Ferramenta.Software
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Software"
+          descrição: "Software de processamento de texto"
+
+    - Indivíduo:
+        nome: 2Q.06.10.02.14
+        classe: NBR.Q.Ferramenta.Software
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Software"
+          descrição: "Software de apresentação"
+
+    - Indivíduo:
+        nome: 2Q.06.10.02.18
+        classe: NBR.Q.Ferramenta.Software
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Software"
+          descrição: "Software de planejamento"
+
+    - Indivíduo:
+        nome: 2Q.06.10.02.22
+        classe: NBR.Q.Ferramenta.Software
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Software"
+          descrição: "Software gráfico"
+
+    - Indivíduo:
+        nome: 2Q.06.10.02.26
+        classe: NBR.Q.Ferramenta.Software
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Software"
+          descrição: "Software de comunicação"
+
+    - Indivíduo:
+        nome: 2Q.06.10.02.30
+        classe: NBR.Q.Ferramenta.Software
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Software"
+          descrição: "Software de banco de dados"
+
+    - Indivíduo:
+        nome: 2Q.06.10.06
+        classe: NBR.Q.Ferramenta.Software
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Software"
+          descrição: "Software CAD"
+
+    - Indivíduo:
+        nome: 2Q.06.10.06.02
+        classe: NBR.Q.Ferramenta.Software
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Software"
+          descrição: "Software CAD multipropósitos"
+
+    - Indivíduo:
+        nome: 2Q.06.10.06.06
+        classe: NBR.Q.Ferramenta.Software
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Software"
+          descrição: "Software CAD para projetos de engenharia (CAE)"
+
+    - Indivíduo:
+        nome: 2Q.06.10.06.10
+        classe: NBR.Q.Ferramenta.Software
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Software"
+          descrição: "Software CAD para projetos de manufatura e fabricação (CAM)"
+
+    - Indivíduo:
+        nome: 2Q.06.10.10
+        classe: NBR.Q.Ferramenta.Software
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Software"
+          descrição: "Software BIM"
+
+    - Indivíduo:
+        nome: 2Q.06.10.10.02
+        classe: NBR.Q.Ferramenta.Software
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Software"
+          descrição: "Software BIM para gestão e manutenção do ambiente construido"
+
+    - Indivíduo:
+        nome: 2Q.06.10.10.06
+        classe: NBR.Q.Ferramenta.Software
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Software"
+          descrição: "Software BIM para gestão da construção"
+
+    - Indivíduo:
+        nome: 2Q.06.10.10.10
+        classe: NBR.Q.Ferramenta.Software
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Software"
+          descrição: "Software BIM para orçamento de projetos e construções"
+
+    - Indivíduo:
+        nome: 2Q.06.10.10.14
+        classe: NBR.Q.Ferramenta.Software
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Software"
+          descrição: "Software BIM para planejamento da construção"
+
+    - Indivíduo:
+        nome: 2Q.06.10.10.18
+        classe: NBR.Q.Ferramenta.Software
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Software"
+          descrição: "Software BIM para auditoria e validação de projetos"
+
+    - Indivíduo:
+        nome: 2Q.06.10.10.22
+        classe: NBR.Q.Ferramenta.Software
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Software"
+          descrição: "Software BIM para projeto"
+
+    - Indivíduo:
+        nome: 2Q.06.10.10.22.02
+        classe: NBR.Q.Ferramenta.Software
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Software"
+          descrição: "Software BIM para projeto de arquitetura"
+
+    - Indivíduo:
+        nome: 2Q.06.10.10.22.06
+        classe: NBR.Q.Ferramenta.Software
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Software"
+          descrição: "Software BIM para projeto de estruturas"
+
+    - Indivíduo:
+        nome: 2Q.06.10.10.22.10
+        classe: NBR.Q.Ferramenta.Software
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Software"
+          descrição: "Software BIM para projeto de instalações"
+
+    - Indivíduo:
+        nome: 2Q.06.10.10.22.14
+        classe: NBR.Q.Ferramenta.Software
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Software"
+          descrição: "Software BIM para projeto de outras especialidades"
+
+    - Indivíduo:
+        nome: 2Q.06.10.14
+        classe: NBR.Q.Ferramenta.Software
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Software"
+          descrição: "Sistemas para gestão e manutenção de edificações e instalações (BMS)"
+
+    - Indivíduo:
+        nome: 2Q.06.10.14.02
+        classe: NBR.Q.Ferramenta.Software
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Software"
+          descrição: "Software para gestão de edificações e instalações"
+
+    - Indivíduo:
+        nome: 2Q.06.10.14.06
+        classe: NBR.Q.Ferramenta.Software
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Software"
+          descrição: "Sistema computadorizado de gestão de manutenção de es e instalações"
+
+    - Indivíduo:
+        nome: 2Q.06.10.14.10
+        classe: NBR.Q.Ferramenta.Software
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Software"
+          descrição: "Software para controle de sistemas de automação predial"
+
+    - Indivíduo:
+        nome: 2Q.18
+        classe: NBR.Q.Ferramenta.de.Medição
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Medição"
+          descrição: "Equipamentos para medição em campo e captura da realidade"
+
+    - Indivíduo:
+        nome: 2Q.18.02
+        classe: NBR.Q.Ferramenta.de.Medição
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Medição"
+          descrição: "Equipamentos de topografia e levantamento"
+
+    - Indivíduo:
+        nome: 2Q.18.02.02
+        classe: NBR.Q.Ferramenta.de.Medição
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Medição"
+          descrição: "Trena"
+
+    - Indivíduo:
+        nome: 2Q.18.02.02.02
+        classe: NBR.Q.Ferramenta.de.Medição
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Medição"
+          descrição: "Trena de fibra de vidro"
+
+    - Indivíduo:
+        nome: 2Q.18.02.02.06
+        classe: NBR.Q.Ferramenta.de.Medição
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Medição"
+          descrição: "Trena de aço"
+
+    - Indivíduo:
+        nome: 2Q.18.02.02.10
+        classe: NBR.Q.Ferramenta.de.Medição
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Medição"
+          descrição: "Trena a laser"
+
+    - Indivíduo:
+        nome: 2Q.18.02.06
+        classe: NBR.Q.Ferramenta.de.Medição
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Medição"
+          descrição: "Estereoscópio"
+
+    - Indivíduo:
+        nome: 2Q.18.02.10
+        classe: NBR.Q.Ferramenta.de.Medição
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Medição"
+          descrição: "Níveis"
+
+    - Indivíduo:
+        nome: 2Q.18.02.14
+        classe: NBR.Q.Ferramenta.de.Medição
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Medição"
+          descrição: "Teodolitos"
+
+    - Indivíduo:
+        nome: 2Q.18.02.18
+        classe: NBR.Q.Ferramenta.de.Medição
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Medição"
+          descrição: "Medidores eletrônicos de distâncias"
+
+    - Indivíduo:
+        nome: 2Q.18.02.22
+        classe: NBR.Q.Ferramenta.de.Medição
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Medição"
+          descrição: "Hodômetros e rodas de medição"
+
+    - Indivíduo:
+        nome: 2Q.18.02.26
+        classe: NBR.Q.Ferramenta.de.Medição
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Medição"
+          descrição: "Prumos"
+
+    - Indivíduo:
+        nome: 2Q.18.02.30
+        classe: NBR.Q.Ferramenta.de.Medição
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Medição"
+          descrição: "Balizas"
+
+    - Indivíduo:
+        nome: 2Q.18.02.34
+        classe: NBR.Q.Ferramenta.de.Medição
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Medição"
+          descrição: "Tripés"
+
+    - Indivíduo:
+        nome: 2Q.18.02.38
+        classe: NBR.Q.Ferramenta.de.Medição
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Medição"
+          descrição: "Prismas"
+
+    - Indivíduo:
+        nome: 2Q.18.02.42
+        classe: NBR.Q.Ferramenta.de.Medição
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Medição"
+          descrição: "Réguas de mira"
+
+    - Indivíduo:
+        nome: 2Q.18.10
+        classe: NBR.Q.Ferramenta.de.Medição
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Medição"
+          descrição: "Dispositivos de geolocalização ou referência geolocalizada"
+
+    - Indivíduo:
+        nome: 2Q.18.10.02
+        classe: NBR.Q.Ferramenta.de.Medição
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Medição"
+          descrição: "Bússola"
+
+    - Indivíduo:
+        nome: 2Q.18.10.06
+        classe: NBR.Q.Ferramenta.de.Medição
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Medição"
+          descrição: "Aparelho de GPS (Global Positioning System)"
+
+    - Indivíduo:
+        nome: 2Q.18.14
+        classe: NBR.Q.Ferramenta.de.Medição
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Medição"
+          descrição: "Scanner 3D"
+
+    - Indivíduo:
+        nome: 2Q.18.18
+        classe: NBR.Q.Ferramenta.de.Medição
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Medição"
+          descrição: "Drones de apoio a levantamentos"
+
+    - Indivíduo:
+        nome: 2Q.22
+        classe: NBR.Q.Ferramenta.de.Monitoração
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Monitoramento"
+          descrição: "Ferramentas para monitoramento de instalações"
+
+    - Indivíduo:
+        nome: 2Q.22.02
+        classe: NBR.Q.Ferramenta.de.Monitoração
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Monitoramento"
+          descrição: "Sistemas de informação para manutenção de instalações"
+
+    - Indivíduo:
+        nome: 2Q.22.02.02
+        classe: NBR.Q.Ferramenta.de.Monitoração
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Monitoramento"
+          descrição: "Equipamentos para monitoramento de estado"
+
+    - Indivíduo:
+        nome: 2Q.22.02.02.02
+        classe: NBR.Q.Ferramenta.de.Monitoração
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Monitoramento"
+          descrição: "Equipamento para análise de vibração"
+
+    - Indivíduo:
+        nome: 2Q.22.02.02.06
+        classe: NBR.Q.Ferramenta.de.Monitoração
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Monitoramento"
+          descrição: "Equipamento para termografia"
+
+    - Indivíduo:
+        nome: 2Q.22.02.02.10
+        classe: NBR.Q.Ferramenta.de.Monitoração
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Monitoramento"
+          descrição: "Equipamento para tribologia"
+
+    - Indivíduo:
+        nome: 2Q.22.02.02.14
+        classe: NBR.Q.Ferramenta.de.Monitoração
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Monitoramento"
+          descrição: "Equipamento para realização de testes em motores"
+
+    - Indivíduo:
+        nome: 2Q.22.02.02.18
+        classe: NBR.Q.Ferramenta.de.Monitoração
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Monitoramento"
+          descrição: "Equipamento para monitoramento ultrassônico pelo ar"
+
+    - Indivíduo:
+        nome: 2Q.22.02.02.22
+        classe: NBR.Q.Ferramenta.de.Monitoração
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Monitoramento"
+          descrição: "Equipamento para medição ultrassõnica de espessura"
+
+    - Indivíduo:
+        nome: 2Q.22.02.02.26
+        classe: NBR.Q.Ferramenta.de.Monitoração
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Monitoramento"
+          descrição: "Equipamento de monitoramento por imagem"
+
+    - Indivíduo:
+        nome: 2Q.22.02.02.30
+        classe: NBR.Q.Ferramenta.de.Monitoração
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Monitoramento"
+          descrição: "Equipamento para monitoramento da qualidade da energia elétrica"
+
+    - Indivíduo:
+        nome: 2Q.22.06
+        classe: NBR.Q.Ferramenta.de.Monitoração
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Monitoramento"
+          descrição: "Equipamentos para engenharia diagnostica"
+
+    - Indivíduo:
+        nome: 2Q.22.06.02
+        classe: NBR.Q.Ferramenta.de.Monitoração
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Monitoramento"
+          descrição: "Pacômetro"
+
+    - Indivíduo:
+        nome: 2Q.22.06.06
+        classe: NBR.Q.Ferramenta.de.Monitoração
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Monitoramento"
+          descrição: "Esclerômetro"
+
+    - Indivíduo:
+        nome: 2Q.22.06.10
+        classe: NBR.Q.Ferramenta.de.Monitoração
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Monitoramento"
+          descrição: "Terrômetro"
+
+    - Indivíduo:
+        nome: 2Q.22.06.14
+        classe: NBR.Q.Ferramenta.de.Monitoração
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Monitoramento"
+          descrição: "Paquímetro"
+
+    - Indivíduo:
+        nome: 2Q.22.06.18
+        classe: NBR.Q.Ferramenta.de.Monitoração
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Monitoramento"
+          descrição: "Microscópio"
+
+    - Indivíduo:
+        nome: 2Q.22.06.22
+        classe: NBR.Q.Ferramenta.de.Monitoração
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Monitoramento"
+          descrição: "Boroscópio"
+
+    - Indivíduo:
+        nome: 2Q.22.06.26
+        classe: NBR.Q.Ferramenta.de.Monitoração
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Monitoramento"
+          descrição: "Lanterna"
+
+    - Indivíduo:
+        nome: 2Q.26
+        classe: NBR.Q.Ferramenta.de.Teste
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Testagem"
+          descrição: "Equipamentos para testes em máquinas - sistemas e materiais"
+
+    - Indivíduo:
+        nome: 2Q.26.02
+        classe: NBR.Q.Ferramenta.de.Teste
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Testagem"
+          descrição: "Equipamentos para testes em concreto"
+
+    - Indivíduo:
+        nome: 2Q.26.06
+        classe: NBR.Q.Ferramenta.de.Teste
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Testagem"
+          descrição: "Equipamentos para coleta de amostras"
+
+    - Indivíduo:
+        nome: 2Q.26.10
+        classe: NBR.Q.Ferramenta.de.Teste
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Testagem"
+          descrição: "Máquinas para medição de peso de materiais de construção"
+
+    - Indivíduo:
+        nome: 2Q.26.14
+        classe: NBR.Q.Ferramenta.de.Teste
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Testagem"
+          descrição: "Máquinas para pesar veículos"
+
+    - Indivíduo:
+        nome: 2Q.26.18
+        classe: NBR.Q.Ferramenta.de.Teste
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Testagem"
+          descrição: "Equipamentos para testar tubulações"
+
+    - Indivíduo:
+        nome: 2Q.26.22
+        classe: NBR.Q.Ferramenta.de.Teste
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Testagem"
+          descrição: "Equipamentos para testar sistemas de drenagem e esgoto"
+
+    - Indivíduo:
+        nome: 2Q.26.22.02
+        classe: NBR.Q.Ferramenta.de.Teste
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Testagem"
+          descrição: "Equipamentos para testar sistemas de esgoto"
+
+    - Indivíduo:
+        nome: 2Q.26.26
+        classe: NBR.Q.Ferramenta.de.Teste
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Testagem"
+          descrição: "Medidores de atrito de pista"
+
+    - Indivíduo:
+        nome: 2Q.26.26.02
+        classe: NBR.Q.Ferramenta.de.Teste
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Testagem"
+          descrição: "Medidor de atrito de pista para montagem em veículo"
+
+    - Indivíduo:
+        nome: 2Q.26.26.06
+        classe: NBR.Q.Ferramenta.de.Teste
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Testagem"
+          descrição: "Medidor de atrito de pista rebocável"
+
+    - Indivíduo:
+        nome: 2Q.26.26.08
+        classe: NBR.Q.Ferramenta.de.Teste
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Testagem"
+          descrição: "Medidor de atrito de pista autopropelido"
+
+    - Indivíduo:
+        nome: 2Q.42
+        classe: NBR.Q.Ferramenta.de.Construção
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de construção"
+          descrição: "Ferramentas e equipamentos para uso e manipulação direta na construção e manutenção"
+
+    - Indivíduo:
+        nome: 2Q.42.aa
+        classe: NBR.Q.Ferramenta.de.Construção
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de construção"
+          descrição: "Ferramentas manuais"
+
+    - Indivíduo:
+        nome: 2Q.42.bb
+        classe: NBR.Q.Ferramenta.de.Construção
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de construção"
+          descrição: "Ferramentas manuais para corte"
+
+    - Indivíduo:
+        nome: 2Q.42.02.02.02
+        classe: NBR.Q.Ferramenta.de.Construção
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de construção"
+          descrição: "Serras"
+
+    - Indivíduo:
+        nome: 2Q.42.02.02.06
+        classe: NBR.Q.Ferramenta.de.Construção
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de construção"
+          descrição: "Furadeiras manuais"
+
+    - Indivíduo:
+        nome: 2Q.42.02.02.10
+        classe: NBR.Q.Ferramenta.de.Construção
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de construção"
+          descrição: "Alicates de corte"
+
+    - Indivíduo:
+        nome: 2Q.42.02.02.14
+        classe: NBR.Q.Ferramenta.de.Construção
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de construção"
+          descrição: "Cortadores de tubos"
+
+    - Indivíduo:
+        nome: 2Q.42.02.02.18
+        classe: NBR.Q.Ferramenta.de.Construção
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de construção"
+          descrição: "Equipamentos de montagem de tubos"
+
+    - Indivíduo:
+        nome: 2Q.42.02.02.22
+        classe: NBR.Q.Ferramenta.de.Construção
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de construção"
+          descrição: "Alicates"
+
+    - Indivíduo:
+        nome: 2Q.42.02.02.26
+        classe: NBR.Q.Ferramenta.de.Construção
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de construção"
+          descrição: "Tesouras para corte de vergalhões"
+
+    - Indivíduo:
+        nome: 2Q.42.02.02.30
+        classe: NBR.Q.Ferramenta.de.Construção
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de construção"
+          descrição: "Tesouras para corte de chapas"
+
+    - Indivíduo:
+        nome: 2Q.42.02.06
+        classe: NBR.Q.Ferramenta.de.Construção
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de construção"
+          descrição: "Ferramentas manuais para escavação"
+
+    - Indivíduo:
+        nome: 2Q.42.02.06.02
+        classe: NBR.Q.Ferramenta.de.Construção
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de construção"
+          descrição: "Pás"
+
+    - Indivíduo:
+        nome: 2Q.42.02.06.06
+        classe: NBR.Q.Ferramenta.de.Construção
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de construção"
+          descrição: "Picaretas"
+
+    - Indivíduo:
+        nome: 2Q.42.02.06.10
+        classe: NBR.Q.Ferramenta.de.Construção
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de construção"
+          descrição: "Cavadeiras"
+
+    - Indivíduo:
+        nome: 2Q.42.02.06.14
+        classe: NBR.Q.Ferramenta.de.Construção
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de construção"
+          descrição: "Alavancas"
+
+    - Indivíduo:
+        nome: 2Q.42.02.1
+        classe: NBR.Q.Ferramenta.de.Construção
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de construção"
+          descrição: "Ferramentas manuais para conformação"
+
+    - Indivíduo:
+        nome: 2Q.42.02.10.02
+        classe: NBR.Q.Ferramenta.de.Construção
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de construção"
+          descrição: "Dobradores de tubos"
+
+    - Indivíduo:
+        nome: 2Q.42.02.10.06
+        classe: NBR.Q.Ferramenta.de.Construção
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de construção"
+          descrição: "Flangeadores de tubos"
+
+    - Indivíduo:
+        nome: 2Q.42.02.10.10
+        classe: NBR.Q.Ferramenta.de.Construção
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de construção"
+          descrição: "Dobradores de aço reforçado"
+
+    - Indivíduo:
+        nome: 2Q.42.02.14
+        classe: NBR.Q.Ferramenta.de.Construção
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de construção"
+          descrição: "Ferramentas manuais para fixação"
+
+    - Indivíduo:
+        nome: 2Q.42.02.14.02
+        classe: NBR.Q.Ferramenta.de.Construção
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de construção"
+          descrição: "Martelos e marretas"
+
+    - Indivíduo:
+        nome: 2Q.42.02.14.06
+        classe: NBR.Q.Ferramenta.de.Construção
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de construção"
+          descrição: "Chaves de fenda"
+
+    - Indivíduo:
+        nome: 2Q.42.02.14.06.02
+        classe: NBR.Q.Ferramenta.de.Construção
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de construção"
+          descrição: "Chave de fenda simples"
+
+    - Indivíduo:
+        nome: 2Q.42.02.14.06.06
+        classe: NBR.Q.Ferramenta.de.Construção
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de construção"
+          descrição: "Chave tipo Philips"
+
+    - Indivíduo:
+        nome: 2Q.42.02.14.10
+        classe: NBR.Q.Ferramenta.de.Construção
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de construção"
+          descrição: "Chaves de boca e soquete"
+
+    - Indivíduo:
+        nome: 2Q.42.02.14.10.02
+        classe: NBR.Q.Ferramenta.de.Construção
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de construção"
+          descrição: "Chaves tipo soquete"
+
+    - Indivíduo:
+        nome: 2Q.42.02.14.10.06
+        classe: NBR.Q.Ferramenta.de.Construção
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de construção"
+          descrição: "Chaves de boca"
+
+    - Indivíduo:
+        nome: 2Q.42.02.14.10.10
+        classe: NBR.Q.Ferramenta.de.Construção
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de construção"
+          descrição: "Chaves tipo estrela"
+
+    - Indivíduo:
+        nome: 2Q.42.02.14.10.14
+        classe: NBR.Q.Ferramenta.de.Construção
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de construção"
+          descrição: "Chaves ajustáveis"
+
+    - Indivíduo:
+        nome: 2Q.42.02.14.10.18
+        classe: NBR.Q.Ferramenta.de.Construção
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de construção"
+          descrição: "Chaves para tubos"
+
+    - Indivíduo:
+        nome: 2Q.42.02.14.10.22
+        classe: NBR.Q.Ferramenta.de.Construção
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de construção"
+          descrição: "Chaves Allen"
+
+    - Indivíduo:
+        nome: 2Q.42.02.18
+        classe: NBR.Q.Ferramenta.de.Acabamento
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de acabamento"
+          descrição: "Ferramentas manuais para acabamento"
+
+    - Indivíduo:
+        nome: 2Q.42.02.18.02
+        classe: NBR.Q.Ferramenta.de.Acabamento
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de acabamento"
+          descrição: "Espátulas"
+
+    - Indivíduo:
+        nome: 2Q.42.02.18.06
+        classe: NBR.Q.Ferramenta.de.Acabamento
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de acabamento"
+          descrição: "Boia"
+
+    - Indivíduo:
+        nome: 2Q.42.02.18.10
+        classe: NBR.Q.Ferramenta.de.Acabamento
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de acabamento"
+          descrição: "Pincéis de pintura"
+
+    - Indivíduo:
+        nome: 2Q.42.02.18.14
+        classe: NBR.Q.Ferramenta.de.Acabamento
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de acabamento"
+          descrição: "Rolos de pintura"
+
+    - Indivíduo:
+        nome: 2Q.42.02.18.18
+        classe: NBR.Q.Ferramenta.de.Acabamento
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de acabamento"
+          descrição: "Baldes de pintura"
+
+    - Indivíduo:
+        nome: 2Q.42.02.22
+        classe: NBR.Q.Ferramenta.de.Transporte
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de transporte ou içamento"
+          descrição: "Ferramentas manuais para transporte e içamento"
+
+    - Indivíduo:
+        nome: 2Q.42.02.22.02
+        classe: NBR.Q.Ferramenta.de.Transporte
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de transporte ou içamento"
+          descrição: "Carrinhos de mão"
+
+    - Indivíduo:
+        nome: 2Q.42.02.22.06
+        classe: NBR.Q.Ferramenta.de.Transporte
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de transporte ou içamento"
+          descrição: "Pés de cabra"
+
+    - Indivíduo:
+        nome: 2Q.42.02.22.10
+        classe: NBR.Q.Ferramenta.de.Transporte
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de transporte ou içamento"
+          descrição: "Talhas e roldanas"
+
+    - Indivíduo:
+        nome: 2Q.42.06
+        classe: NBR.Q.Ferramenta.Motorizada
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas motorizadas"
+          descrição: "Ferramentas motorizadas"
+
+    - Indivíduo:
+        nome: 2Q.42.06.02
+        classe: NBR.Q.Ferramenta.Motorizada
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas motorizadas"
+          descrição: "Ferramentas motorizadas para corte"
+
+    - Indivíduo:
+        nome: 2Q.42.06.02.02
+        classe: NBR.Q.Ferramenta.Motorizada
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas motorizadas"
+          descrição: "Serra motorizada"
+
+    - Indivíduo:
+        nome: 2Q.42.06.02.06
+        classe: NBR.Q.Ferramenta.Motorizada
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas motorizadas"
+          descrição: "Furadeira portátil com ou sem fio"
+
+    - Indivíduo:
+        nome: 2Q.42.06.02.10
+        classe: NBR.Q.Ferramenta.Motorizada
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas motorizadas"
+          descrição: "Martelete demolidor"
+
+    - Indivíduo:
+        nome: 2Q.42.06.02.14
+        classe: NBR.Q.Ferramenta.Motorizada
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas motorizadas"
+          descrição: "Martelo rompedor"
+
+    - Indivíduo:
+        nome: 2Q.42.06.02.18
+        classe: NBR.Q.Ferramenta.Motorizada
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas motorizadas"
+          descrição: "Cortadora de ferro"
+
+    - Indivíduo:
+        nome: 2Q.42.06.02.22
+        classe: NBR.Q.Ferramenta.Motorizada
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas motorizadas"
+          descrição: "Roçadeira costal"
+
+    - Indivíduo:
+        nome: 2Q.42.06.02.26
+        classe: NBR.Q.Ferramenta.Motorizada
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas motorizadas"
+          descrição: "Perfuratriz"
+
+    - Indivíduo:
+        nome: 2Q.42.06.06
+        classe: NBR.Q.Ferramenta.Motorizada
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas motorizadas"
+          descrição: "Ferramentas motorizadas para conformação"
+
+    - Indivíduo:
+        nome: 2Q.42.06.06.02
+        classe: NBR.Q.Ferramenta.Motorizada
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas motorizadas"
+          descrição: "Rebarbadora"
+
+    - Indivíduo:
+        nome: 2Q.42.06.06.06
+        classe: NBR.Q.Ferramenta.Motorizada
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas motorizadas"
+          descrição: "Tupia elétrica"
+
+    - Indivíduo:
+        nome: 2Q.42.06.06.10
+        classe: NBR.Q.Ferramenta.Motorizada
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas motorizadas"
+          descrição: "Plaina elétrica"
+
+    - Indivíduo:
+        nome: 2Q.42.06.06.14
+        classe: NBR.Q.Ferramenta.Motorizada
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas motorizadas"
+          descrição: "Esmeril/esmerilhadeira"
+
+    - Indivíduo:
+        nome: 2Q.42.06.10
+        classe: NBR.Q.Ferramenta.Motorizada
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas motorizadas"
+          descrição: "Ferramentas motorizadas para fixação"
+
+    - Indivíduo:
+        nome: 2Q.42.06.14
+        classe: NBR.Q.Ferramenta.Motorizada
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas motorizadas"
+          descrição: "Ferramentas motorizadas para acabamento"
+
+    - Indivíduo:
+        nome: 2Q.42.06.14.02
+        classe: NBR.Q.Ferramenta.Motorizada
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas motorizadas"
+          descrição: "Lixadeira elétrica"
+
+    - Indivíduo:
+        nome: 2Q.42.06.14.06
+        classe: NBR.Q.Ferramenta.Motorizada
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas motorizadas"
+          descrição: "Polidor elétrico"
+
+    - Indivíduo:
+        nome: 2Q.42.06.14.10
+        classe: NBR.Q.Ferramenta.Motorizada
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas motorizadas"
+          descrição: "Escarificador"
+
+    - Indivíduo:
+        nome: 2Q.42.06.14.14
+        classe: NBR.Q.Ferramenta.Motorizada
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas motorizadas"
+          descrição: "Equipamento de pulverização para pinturas e isolantes"
+
+    - Indivíduo:
+        nome: 2Q.42.06.14.18
+        classe: NBR.Q.Ferramenta.Motorizada
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas motorizadas"
+          descrição: "Equipamento de injeção de isolantes"
+
+    - Indivíduo:
+        nome: 2Q.42.06.14.22
+        classe: NBR.Q.Ferramenta.Motorizada
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas motorizadas"
+          descrição: "Pulverizadores de tintas e vernizes"
+
+    - Indivíduo:
+        nome: 2Q.42.06.14.26
+        classe: NBR.Q.Ferramenta.Motorizada
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas motorizadas"
+          descrição: "Sistema de medição de pintura"
+
+    - Indivíduo:
+        nome: 2Q.42.06.18
+        classe: NBR.Q.Ferramenta.Motorizada
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas motorizadas"
+          descrição: "Ferramentas motorizadas para movimentação"
+
+    - Indivíduo:
+        nome: 2Q.42.06.18.02
+        classe: NBR.Q.Ferramenta.Motorizada
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas motorizadas"
+          descrição: "Compressores"
+
+    - Indivíduo:
+        nome: 2Q.42.06.18.02.02
+        classe: NBR.Q.Ferramenta.Motorizada
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas motorizadas"
+          descrição: "Compressor de ar"
+
+    - Indivíduo:
+        nome: 2Q.42.06.18.02.06
+        classe: NBR.Q.Ferramenta.Motorizada
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas motorizadas"
+          descrição: "Compressor de parafuso"
+
+    - Indivíduo:
+        nome: 2Q.42.06.18.02.10
+        classe: NBR.Q.Ferramenta.Motorizada
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas motorizadas"
+          descrição: "Compressor a diesel"
+
+    - Indivíduo:
+        nome: 2Q.42.06.18.10
+        classe: NBR.Q.Ferramenta.Motorizada
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas motorizadas"
+          descrição: "Lavadoras de pressão"
+
+    - Indivíduo:
+        nome: 2Q.42.06.18.14
+        classe: NBR.Q.Ferramenta.Motorizada
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas motorizadas"
+          descrição: "Equipamentos de descongelamento de tubos"
+
+    - Indivíduo:
+        nome: 2Q.42.06.18.18
+        classe: NBR.Q.Ferramenta.Motorizada
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas motorizadas"
+          descrição: "Dobradoras de ferro"
+
+    - Indivíduo:
+        nome: 2Q.42.06.2
+        classe: NBR.Q.Ferramenta.Motorizada
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas motorizadas"
+          descrição: "Ferramentas para soldagem"
+
+    - Indivíduo:
+        nome: 2Q.42.06.22.02
+        classe: NBR.Q.Ferramenta.Motorizada
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas motorizadas"
+          descrição: "Solda elétrica"
+
+    - Indivíduo:
+        nome: 2Q.42.06.22.06
+        classe: NBR.Q.Ferramenta.Motorizada
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas motorizadas"
+          descrição: "Solda a oxigénio e acetileno"
+
+    - Indivíduo:
+        nome: 2Q.42.06.22.10
+        classe: NBR.Q.Ferramenta.Motorizada
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas motorizadas"
+          descrição: "Termofusores"
+
+    - Indivíduo:
+        nome: 2Q.42.10
+        classe: NBR.Q.Ferramenta.de.Controle
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de controle"
+          descrição: "Equipamentos para controle de umidade"
+
+    - Indivíduo:
+        nome: 2Q.42.10.02
+        classe: NBR.Q.Ferramenta.de.Controle
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de controle"
+          descrição: "Pistolas para calafetação"
+
+    - Indivíduo:
+        nome: 2Q.42.10.06
+        classe: NBR.Q.Ferramenta.de.Controle
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de controle"
+          descrição: "Equipamentos injetores a alta pressão"
+
+    - Indivíduo:
+        nome: 2Q.42.10.10
+        classe: NBR.Q.Ferramenta.de.Controle
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de controle"
+          descrição: "Equipamentos injetores a baixa pressão"
+
+    - Indivíduo:
+        nome: 2Q.42.10.14
+        classe: NBR.Q.Ferramenta.de.Controle
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de controle"
+          descrição: "Pistola tipo gravidade"
+
+    - Indivíduo:
+        nome: 2Q.42.10.18
+        classe: NBR.Q.Ferramenta.de.Controle
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de controle"
+          descrição: "Equipamento para eletro-osmose"
+
+    - Indivíduo:
+        nome: 2Q.42.14
+        classe: NBR.Q.Ferramenta.de.Controle
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de controle"
+          descrição: "Equipamentos de limpeza e preparação de superfícies"
+
+    - Indivíduo:
+        nome: 2Q.42.14.02
+        classe: NBR.Q.Ferramenta.de.Controle
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de controle"
+          descrição: "Limpadores de alta pressão"
+
+    - Indivíduo:
+        nome: 2Q.42.14.06
+        classe: NBR.Q.Ferramenta.de.Controle
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de controle"
+          descrição: "Limpadores de jatos de vapor"
+
+    - Indivíduo:
+        nome: 2Q.42.14.10
+        classe: NBR.Q.Ferramenta.de.Controle
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de controle"
+          descrição: "Máquinas de limpeza de baixa pressão"
+
+    - Indivíduo:
+        nome: 2Q.42.14.14
+        classe: NBR.Q.Ferramenta.de.Controle
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de controle"
+          descrição: "Equipamentos de limpeza subaquática"
+
+    - Indivíduo:
+        nome: 2Q.42.14.18
+        classe: NBR.Q.Ferramenta.de.Controle
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de controle"
+          descrição: "Equipamento de jateamento"
+
+    - Indivíduo:
+        nome: 2Q.42.18
+        classe: NBR.Q.Ferramenta.de.Controle
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de controle"
+          descrição: "Desumidificadores"
+
+    - Indivíduo:
+        nome: 2Q.42.22
+        classe: NBR.Q.Ferramenta.de.EPI
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de proteção EPI"
+          descrição: "Equipamentos de proteção individual (EPI)"
+
+    - Indivíduo:
+        nome: 2Q.42.22.02
+        classe: NBR.Q.Ferramenta.de.EPI
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de proteção EPI"
+          descrição: "Cintos"
+
+    - Indivíduo:
+        nome: 2Q.42.22.06
+        classe: NBR.Q.Ferramenta.de.EPI
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de proteção EPI"
+          descrição: "Capacetes"
+
+    - Indivíduo:
+        nome: 2Q.42.22.10
+        classe: NBR.Q.Ferramenta.de.EPI
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de proteção EPI"
+          descrição: "Luvas"
+
+    - Indivíduo:
+        nome: 2Q.42.22.14
+        classe: NBR.Q.Ferramenta.de.EPI
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de proteção EPI"
+          descrição: "Óculos de proteção"
+
+    - Indivíduo:
+        nome: 2Q.42.22.18
+        classe: NBR.Q.Ferramenta.de.EPI
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de proteção EPI"
+          descrição: "Bolsas de lona"
+
+    - Indivíduo:
+        nome: 2Q.42.22.22
+        classe: NBR.Q.Ferramenta.de.EPI
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de proteção EPI"
+          descrição: "Uniformes"
+
+    - Indivíduo:
+        nome: 2Q.42.22.26
+        classe: NBR.Q.Ferramenta.de.EPI
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de proteção EPI"
+          descrição: "Perneiras"
+
+    - Indivíduo:
+        nome: 2Q.42.22.30
+        classe: NBR.Q.Ferramenta.de.EPI
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de proteção EPI"
+          descrição: "Protetores auriculares"
+
+    - Indivíduo:
+        nome: 2Q.42.22.34
+        classe: NBR.Q.Ferramenta.de.EPI
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de proteção EPI"
+          descrição: "Selas"
+
+    - Indivíduo:
+        nome: 2Q.42.26
+        classe: NBR.Q.Ferramenta.de.Construção.Geral
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de construção"
+          descrição: "Equipamentos de uso geral"
+
+    - Indivíduo:
+        nome: 2Q.42.26.02
+        classe: NBR.Q.Ferramenta.de.Construção.Geral
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de construção"
+          descrição: "Lonas"
+
+    - Indivíduo:
+        nome: 2Q.42.26.06
+        classe: NBR.Q.Ferramenta.de.Construção.Geral
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de construção"
+          descrição: "Baldes"
+
+    - Indivíduo:
+        nome: 2Q.42.26.10
+        classe: NBR.Q.Ferramenta.de.Construção.Geral
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de construção"
+          descrição: "Caçambas"
+
+    - Indivíduo:
+        nome: 2Q.42.26.14
+        classe: NBR.Q.Ferramenta.de.Construção.Geral
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de construção"
+          descrição: "Equipamentos de movimentação de cargas por trilhos"
+
+    - Indivíduo:
+        nome: 2Q.42.26.18
+        classe: NBR.Q.Ferramenta.de.Construção.Geral
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de construção"
+          descrição: "Vagões"
+
+    - Indivíduo:
+        nome: 2Q.42.26.22
+        classe: NBR.Q.Ferramenta.de.Construção.Geral
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de construção"
+          descrição: "Descarregadores (dumpers)"
+
+    - Indivíduo:
+        nome: 2Q.42.26.26
+        classe: NBR.Q.Ferramenta.de.Construção.Geral
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de construção"
+          descrição: "Balanças"
+
+    - Indivíduo:
+        nome: 2Q.42.26.30
+        classe: NBR.Q.Ferramenta.de.Construção.Geral
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de construção"
+          descrição: "Câmaras frigorificas"
+
+    - Indivíduo:
+        nome: 2Q.42.26.34
+        classe: NBR.Q.Ferramenta.de.Construção.Geral
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de construção"
+          descrição: "Cofres fortes"
+
+    - Indivíduo:
+        nome: 2Q.42.26.38
+        classe: NBR.Q.Ferramenta.de.Construção.Geral
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de construção"
+          descrição: "Máquinas envelopadoras"
+
+    - Indivíduo:
+        nome: 2Q.42.26.42
+        classe: NBR.Q.Ferramenta.de.Construção.Geral
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de construção"
+          descrição: "Niveladoras de doca"
+
+    - Indivíduo:
+        nome: 2Q.42.26.46
+        classe: NBR.Q.Ferramenta.de.Construção.Geral
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de construção"
+          descrição: "Porta-pallets"
+
+    - Indivíduo:
+        nome: 2Q.42.26.50
+        classe: NBR.Q.Ferramenta.de.Construção.Geral
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de construção"
+          descrição: "Racks"
+
+    - Indivíduo:
+        nome: 2Q.42.30
+        classe: NBR.Q.Ferramenta.de.Construção.Geral
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de construção"
+          descrição: "Peças e acessórios de reposição"
+
+    - Indivíduo:
+        nome: 2Q.42.30.02
+        classe: NBR.Q.Ferramenta.de.Construção.Geral
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de construção"
+          descrição: "Brocas"
+
+    - Indivíduo:
+        nome: 2Q.42.30.06
+        classe: NBR.Q.Ferramenta.de.Construção.Geral
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de construção"
+          descrição: "Discos para ranhuras em pavimentos (grooving)"
+
+    - Indivíduo:
+        nome: 2Q.50
+        classe: NBR.Q.Ferramenta.de.Canteiro
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de canteiro de obra"
+          descrição: "Equipamentos para instalação de canteiros"
+
+    - Indivíduo:
+        nome: 2Q.50.02
+        classe: NBR.Q.Ferramenta.de.Canteiro
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de canteiro de obra"
+          descrição: "Instalações para colaboradores"
+
+    - Indivíduo:
+        nome: 2Q.50.02.02
+        classe: NBR.Q.Ferramenta.de.Canteiro
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de canteiro de obra"
+          descrição: "Barracões"
+
+    - Indivíduo:
+        nome: 2Q.50.02.06
+        classe: NBR.Q.Ferramenta.de.Canteiro
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de canteiro de obra"
+          descrição: "Contêineres para escritórios"
+
+    - Indivíduo:
+        nome: 2Q.50.02.10
+        classe: NBR.Q.Ferramenta.de.Canteiro
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de canteiro de obra"
+          descrição: "Trailers motorizados"
+
+    - Indivíduo:
+        nome: 2Q.50.02.14
+        classe: NBR.Q.Ferramenta.de.Canteiro
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de canteiro de obra"
+          descrição: "Sanitários químicos"
+
+    - Indivíduo:
+        nome: 2Q.50.02.18
+        classe: NBR.Q.Ferramenta.de.Canteiro
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de canteiro de obra"
+          descrição: "Equipamentos para construção no inverno"
+
+    - Indivíduo:
+        nome: 2Q.50.02.22
+        classe: NBR.Q.Ferramenta.de.Canteiro
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de canteiro de obra"
+          descrição: "Equipamentos para iluminação do canteiro"
+
+    - Indivíduo:
+        nome: 2Q.50.06
+        classe: NBR.Q.Ferramenta.de.Canteiro
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de canteiro de obra"
+          descrição: "Equipamentos elétricos para canteiro de obras"
+
+    - Indivíduo:
+        nome: 2Q.50.06.02
+        classe: NBR.Q.Ferramenta.de.Canteiro
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de canteiro de obra"
+          descrição: "Geradores de energia elétrica do canteiro"
+
+    - Indivíduo:
+        nome: 2Q.50.06.06
+        classe: NBR.Q.Ferramenta.de.Canteiro
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de canteiro de obra"
+          descrição: "Transformadores de frequência do canteiro"
+
+    - Indivíduo:
+        nome: 2Q.50.06.10
+        classe: NBR.Q.Ferramenta.de.Canteiro
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de canteiro de obra"
+          descrição: "Transformadores de tensão do canteiro"
+
+    - Indivíduo:
+        nome: 2Q.50.10
+        classe: NBR.Q.Ferramenta.de.Canteiro
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de canteiro de obra"
+          descrição: "Equipamentos de drenagem para canteiro de obras"
+
+    - Indivíduo:
+        nome: 2Q.50.10.02
+        classe: NBR.Q.Ferramenta.de.Canteiro
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de canteiro de obra"
+          descrição: "Ponteiras filtrantes"
+
+    - Indivíduo:
+        nome: 2Q.50.14
+        classe: NBR.Q.Ferramenta.de.Canteiro
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de canteiro de obra"
+          descrição: "Equipamentos de descarte de resíduos para canteiro de obras"
+
+    - Indivíduo:
+        nome: 2Q.54
+        classe: NBR.Q.Ferramenta.de.Suporte
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de apoio construtivo"
+          descrição: "Estruturas de apoio à construção"
+
+    - Indivíduo:
+        nome: 2Q.54.02
+        classe: NBR.Q.Ferramenta.de.Suporte
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de apoio construtivo"
+          descrição: "Formas"
+
+    - Indivíduo:
+        nome: 2Q.54.02.02
+        classe: NBR.Q.Ferramenta.de.Suporte
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de apoio construtivo"
+          descrição: "Sistemas de formas pré-fabricadas para moldagem de paredes"
+
+    - Indivíduo:
+        nome: 2Q.54.02.06
+        classe: NBR.Q.Ferramenta.de.Suporte
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de apoio construtivo"
+          descrição: "Sistemas de formas pré-fabricadas para moldagem de lajes"
+
+    - Indivíduo:
+        nome: 2Q.54.06
+        classe: NBR.Q.Ferramenta.de.Suporte
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de apoio construtivo"
+          descrição: "Andaimes - escoramento e cercamento"
+
+    - Indivíduo:
+        nome: 2Q.54.06.02
+        classe: NBR.Q.Ferramenta.de.Suporte
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de apoio construtivo"
+          descrição: "Andaimes pré-fabricados"
+
+    - Indivíduo:
+        nome: 2Q.54.06.06
+        classe: NBR.Q.Ferramenta.de.Suporte
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de apoio construtivo"
+          descrição: "Torres móveis"
+
+    - Indivíduo:
+        nome: 2Q.54.06.10
+        classe: NBR.Q.Ferramenta.de.Suporte
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de apoio construtivo"
+          descrição: "Torres de andaime"
+
+    - Indivíduo:
+        nome: 2Q.54.06.10.02
+        classe: NBR.Q.Ferramenta.de.Suporte
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de apoio construtivo"
+          descrição: "Torre de andaime com escada"
+
+    - Indivíduo:
+        nome: 2Q.54.06.10.06
+        classe: NBR.Q.Ferramenta.de.Suporte
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de apoio construtivo"
+          descrição: "Torre de andaime com escada tipo marinheiro"
+
+    - Indivíduo:
+        nome: 2Q.54.06.14
+        classe: NBR.Q.Ferramenta.de.Suporte
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de apoio construtivo"
+          descrição: "Plataformas de trabalho suspensas"
+
+    - Indivíduo:
+        nome: 2Q.54.06.18
+        classe: NBR.Q.Ferramenta.de.Suporte
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de apoio construtivo"
+          descrição: "Plataformas de trabalho elevatórias móveis"
+
+    - Indivíduo:
+        nome: 2Q.54.06.18.02
+        classe: NBR.Q.Ferramenta.de.Suporte
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de apoio construtivo"
+          descrição: "Guarda-corpos"
+
+    - Indivíduo:
+        nome: 2Q.54.06.18.06
+        classe: NBR.Q.Ferramenta.de.Suporte
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de apoio construtivo"
+          descrição: "Vias de acesso"
+
+    - Indivíduo:
+        nome: 2Q.54.06.18.06.02
+        classe: NBR.Q.Ferramenta.de.Suporte
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de apoio construtivo"
+          descrição: "Escadas"
+
+    - Indivíduo:
+        nome: 2Q.54.06.18.06.06
+        classe: NBR.Q.Ferramenta.de.Suporte
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de apoio construtivo"
+          descrição: "Patamares de escadas"
+
+    - Indivíduo:
+        nome: 2Q.54.06.18.06.10
+        classe: NBR.Q.Ferramenta.de.Suporte
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de apoio construtivo"
+          descrição: "Escadas de mão"
+
+    - Indivíduo:
+        nome: 2Q.54.06.18.10
+        classe: NBR.Q.Ferramenta.de.Suporte
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de apoio construtivo"
+          descrição: "Acessórios de andaimes"
+
+    - Indivíduo:
+        nome: 2Q.54.06.18.14
+        classe: NBR.Q.Ferramenta.de.Suporte
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de apoio construtivo"
+          descrição: "Estabilizadores"
+
+    - Indivíduo:
+        nome: 2Q.54.06.18.14.02
+        classe: NBR.Q.Ferramenta.de.Suporte
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de apoio construtivo"
+          descrição: "Lastro"
+
+    - Indivíduo:
+        nome: 2Q.54.06.18.18
+        classe: NBR.Q.Ferramenta.de.Suporte
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de apoio construtivo"
+          descrição: "Telas de proteção"
+
+    - Indivíduo:
+        nome: 2Q.54.06.18.18.02
+        classe: NBR.Q.Ferramenta.de.Suporte
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de apoio construtivo"
+          descrição: "Proteção por mantas"
+
+    - Indivíduo:
+        nome: 2Q.54.06.18.22
+        classe: NBR.Q.Ferramenta.de.Suporte
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de apoio construtivo"
+          descrição: "Cimbramentos - suportes e tabuados"
+
+    - Indivíduo:
+        nome: 2Q.54.06.18.22.02
+        classe: NBR.Q.Ferramenta.de.Suporte
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de apoio construtivo"
+          descrição: "Madeiras"
+
+    - Indivíduo:
+        nome: 2Q.54.06.18.22.06
+        classe: NBR.Q.Ferramenta.de.Suporte
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de apoio construtivo"
+          descrição: "Tábuas e suportes de madeira"
+
+    - Indivíduo:
+        nome: 2Q.54.06.22
+        classe: NBR.Q.Ferramenta.de.Suporte
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de apoio construtivo"
+          descrição: "Cercamentos temporários"
+
+    - Indivíduo:
+        nome: 2Q.58
+        classe: NBR.Q.Bombear.Tunelar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de bombeamento - tunelamento"
+          descrição: "Equipamentos para bombeamento - tunelamento e processamento de materiais"
+
+    - Indivíduo:
+        nome: 2Q.58.02
+        classe: NBR.Q.Bombear.Tunelar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de bombeamento - tunelamento"
+          descrição: "Bombas"
+
+    - Indivíduo:
+        nome: 2Q.58.02.02
+        classe: NBR.Q.Bombear.Tunelar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de bombeamento - tunelamento"
+          descrição: "Bombas para drenagem de água"
+
+    - Indivíduo:
+        nome: 2Q.58.02.02.02
+        classe: NBR.Q.Bombear.Tunelar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de bombeamento - tunelamento"
+          descrição: "Bomba tipo pistão ou êmbolo"
+
+    - Indivíduo:
+        nome: 2Q.58.02.02.06
+        classe: NBR.Q.Bombear.Tunelar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de bombeamento - tunelamento"
+          descrição: "Bomba tipo diafragma"
+
+    - Indivíduo:
+        nome: 2Q.58.02.02.10
+        classe: NBR.Q.Bombear.Tunelar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de bombeamento - tunelamento"
+          descrição: "Bomba centrífuga"
+
+    - Indivíduo:
+        nome: 2Q.58.02.02.14
+        classe: NBR.Q.Bombear.Tunelar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de bombeamento - tunelamento"
+          descrição: "Bomba rotativa"
+
+    - Indivíduo:
+        nome: 2Q.58.06
+        classe: NBR.Q.Bombear.Tunelar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de bombeamento - tunelamento"
+          descrição: "Equipamentos de tunelamento - perfuração - cravação e compactação"
+
+    - Indivíduo:
+        nome: 2Q.58.06.02
+        classe: NBR.Q.Bombear.Tunelar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de bombeamento - tunelamento"
+          descrição: "Equipamentos para escavação"
+
+    - Indivíduo:
+        nome: 2Q.58.06.02.02
+        classe: NBR.Q.Bombear.Tunelar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de bombeamento - tunelamento"
+          descrição: "Máquinas perfuratrizes"
+
+    - Indivíduo:
+        nome: 2Q.58.06.02.02.02
+        classe: NBR.Q.Bombear.Tunelar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de bombeamento - tunelamento"
+          descrição: "Perfuratrizes"
+
+    - Indivíduo:
+        nome: 2Q.58.06.02.02.06
+        classe: NBR.Q.Bombear.Tunelar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de bombeamento - tunelamento"
+          descrição: "Hidrofresas"
+
+    - Indivíduo:
+        nome: 2Q.58.06.02.02.10
+        classe: NBR.Q.Bombear.Tunelar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de bombeamento - tunelamento"
+          descrição: "Diafragmadoras"
+
+    - Indivíduo:
+        nome: 2Q.58.06.02.06
+        classe: NBR.Q.Bombear.Tunelar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de bombeamento - tunelamento"
+          descrição: "Equipamentos pesados para prensar"
+
+    - Indivíduo:
+        nome: 2Q.58.06.02.10
+        classe: NBR.Q.Bombear.Tunelar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de bombeamento - tunelamento"
+          descrição: "Veículos para perfuração e para explosão"
+
+    - Indivíduo:
+        nome: 2Q.58.06.02.14
+        classe: NBR.Q.Bombear.Tunelar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de bombeamento - tunelamento"
+          descrição: "Sistemas para transporte por esteiras"
+
+    - Indivíduo:
+        nome: 2Q.58.06.02.18
+        classe: NBR.Q.Bombear.Tunelar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de bombeamento - tunelamento"
+          descrição: "Equipamentos para ventilação e extração de poeira"
+
+    - Indivíduo:
+        nome: 2Q.58.06.02.22
+        classe: NBR.Q.Bombear.Tunelar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de bombeamento - tunelamento"
+          descrição: "Sistemas para revestimento de túneis"
+
+    - Indivíduo:
+        nome: 2Q.58.06.02.26
+        classe: NBR.Q.Bombear.Tunelar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de bombeamento - tunelamento"
+          descrição: "Equipamentos para detonação"
+
+    - Indivíduo:
+        nome: 2Q.58.06.02.28
+        classe: NBR.Q.Bombear.Tunelar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de bombeamento - tunelamento"
+          descrição: "Explosivos"
+
+    - Indivíduo:
+        nome: 2Q.58.06.02.30
+        classe: NBR.Q.Bombear.Tunelar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de bombeamento - tunelamento"
+          descrição: "Bate-estacas e ferramentas de remoção"
+
+    - Indivíduo:
+        nome: 2Q.58.06.02.34
+        classe: NBR.Q.Bombear.Tunelar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de bombeamento - tunelamento"
+          descrição: "Impulsor hidráulico de canos"
+
+    - Indivíduo:
+        nome: 2Q.58.06.06
+        classe: NBR.Q.Bombear.Tunelar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de bombeamento - tunelamento"
+          descrição: "Equipamentos para perfuração - estaqueamento e regularização de canais"
+
+    - Indivíduo:
+        nome: 2Q.58.06.06.02
+        classe: NBR.Q.Bombear.Tunelar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de bombeamento - tunelamento"
+          descrição: "Máquinas perfuratrizes para canais"
+
+    - Indivíduo:
+        nome: 2Q.58.06.06.06
+        classe: NBR.Q.Bombear.Tunelar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de bombeamento - tunelamento"
+          descrição: "Ferramentas para estaqueamento e extração"
+
+    - Indivíduo:
+        nome: 2Q.58.06.06.10
+        classe: NBR.Q.Bombear.Tunelar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de bombeamento - tunelamento"
+          descrição: "Equipamentos para revestimento de canais"
+
+    - Indivíduo:
+        nome: 2Q.58.06.06.14
+        classe: NBR.Q.Bombear.Tunelar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de bombeamento - tunelamento"
+          descrição: "Gravadores para a execução de tubulões"
+
+    - Indivíduo:
+        nome: 2Q.58.06.06.18
+        classe: NBR.Q.Bombear.Tunelar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de bombeamento - tunelamento"
+          descrição: "Estaqueadores e perfuratrizes especiais"
+
+    - Indivíduo:
+        nome: 2Q.58.06.10
+        classe: NBR.Q.Bombear.Tunelar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de bombeamento - tunelamento"
+          descrição: "Compactadores por percussão"
+
+    - Indivíduo:
+        nome: 2Q.58.06.10.02
+        classe: NBR.Q.Bombear.Tunelar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de bombeamento - tunelamento"
+          descrição: "Placa compactadora vibratória"
+
+    - Indivíduo:
+        nome: 2Q.58.06.10.06
+        classe: NBR.Q.Bombear.Tunelar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de bombeamento - tunelamento"
+          descrição: "Compactador de solo"
+
+    - Indivíduo:
+        nome: 2Q.58.10
+        classe: NBR.Q.Produzir.Concreto
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de produção de concreto"
+          descrição: "Equipamentos para a produção de concreto"
+
+    - Indivíduo:
+        nome: 2Q.58.10.02
+        classe: NBR.Q.Produzir.Concreto
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de produção de concreto"
+          descrição: "Equipamentos para produção e processamento de pedras britadas para concreto"
+
+    - Indivíduo:
+        nome: 2Q.58.10.02.02
+        classe: NBR.Q.Produzir.Concreto
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de produção de concreto"
+          descrição: "Usina de extração e processamento de pedras britadas para concreto"
+
+    - Indivíduo:
+        nome: 2Q.58.10.02.06
+        classe: NBR.Q.Produzir.Concreto
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de produção de concreto"
+          descrição: "Quebradores e trituradores de pedras britadas para concreto"
+
+    - Indivíduo:
+        nome: 2Q.58.10.02.10
+        classe: NBR.Q.Produzir.Concreto
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de produção de concreto"
+          descrição: "Planta de classificação e separação de pedras britadas para concreto e agregados"
+
+    - Indivíduo:
+        nome: 2Q.58.10.02.14
+        classe: NBR.Q.Produzir.Concreto
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de produção de concreto"
+          descrição: "Máquinas para lavagem de pedras britadas para concreto e agregados"
+
+    - Indivíduo:
+        nome: 2Q.58.10.02.18
+        classe: NBR.Q.Produzir.Concreto
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de produção de concreto"
+          descrição: "Silos para agregados"
+
+    - Indivíduo:
+        nome: 2Q.58.10.02.22
+        classe: NBR.Q.Produzir.Concreto
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de produção de concreto"
+          descrição: "Instalações de secagem de pedras britadas para concreto e agregados"
+
+    - Indivíduo:
+        nome: 2Q.58.10.02.26
+        classe: NBR.Q.Produzir.Concreto
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de produção de concreto"
+          descrição: "Instalações para remoção de pó de pedras britadas para concreto"
+
+    - Indivíduo:
+        nome: 2Q.58.10.02.30
+        classe: NBR.Q.Produzir.Concreto
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de produção de concreto"
+          descrição: "Compartimentos e recuperadores para pedras britadas para concreto e agregados"
+
+    - Indivíduo:
+        nome: 2Q.58.10.02.34
+        classe: NBR.Q.Produzir.Concreto
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de produção de concreto"
+          descrição: "Usina de reciclagem de restos de construção"
+
+    - Indivíduo:
+        nome: 2Q.58.10.06
+        classe: NBR.Q.Produzir.Concreto
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de produção de concreto"
+          descrição: "Equipamentos de beneficiamento de pedras britadas para a produção de concreto"
+
+    - Indivíduo:
+        nome: 2Q.58.10.06.02
+        classe: NBR.Q.Produzir.Concreto
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de produção de concreto"
+          descrição: "Misturadores de concreto e argamassa"
+
+    - Indivíduo:
+        nome: 2Q.58.10.06.02.02
+        classe: NBR.Q.Produzir.Concreto
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de produção de concreto"
+          descrição: "Betoneira com elevador"
+
+    - Indivíduo:
+        nome: 2Q.58.10.06.02.06
+        classe: NBR.Q.Produzir.Concreto
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de produção de concreto"
+          descrição: "Betoneira sem elevador"
+
+    - Indivíduo:
+        nome: 2Q.58.10.06.02.10
+        classe: NBR.Q.Produzir.Concreto
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de produção de concreto"
+          descrição: "Betoneira fechada"
+
+    - Indivíduo:
+        nome: 2Q.58.10.06.02.14
+        classe: NBR.Q.Produzir.Concreto
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de produção de concreto"
+          descrição: "Betoneira inversível com elevador - balança e caçamba de alimentação"
+
+    - Indivíduo:
+        nome: 2Q.58.10.06.02.18
+        classe: NBR.Q.Produzir.Concreto
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de produção de concreto"
+          descrição: "Betoneira inclinável"
+
+    - Indivíduo:
+        nome: 2Q.58.10.06.06
+        classe: NBR.Q.Produzir.Concreto
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de produção de concreto"
+          descrição: "Sistemas de processamento de concreto"
+
+    - Indivíduo:
+        nome: 2Q.58.10.06.10
+        classe: NBR.Q.Produzir.Concreto
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de produção de concreto"
+          descrição: "Equipamentos de medição e pesagem"
+
+    - Indivíduo:
+        nome: 2Q.58.10.06.14
+        classe: NBR.Q.Produzir.Concreto
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de produção de concreto"
+          descrição: "Lixadeira para piso de concreto"
+
+    - Indivíduo:
+        nome: 2Q.58.10.06.18
+        classe: NBR.Q.Produzir.Concreto
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de produção de concreto"
+          descrição: "Silos para cimento e agregados"
+
+    - Indivíduo:
+        nome: 2Q.58.10.06.22
+        classe: NBR.Q.Produzir.Concreto
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de produção de concreto"
+          descrição: "Equipamentos de transporte de concreto"
+
+    - Indivíduo:
+        nome: 2Q.58.10.06.22.02
+        classe: NBR.Q.Produzir.Concreto
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de produção de concreto"
+          descrição: "Misturadoras móveis"
+
+    - Indivíduo:
+        nome: 2Q.58.10.06.22.06
+        classe: NBR.Q.Produzir.Concreto
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de produção de concreto"
+          descrição: "Equipamento para lavagem de resíduos de concreto"
+
+    - Indivíduo:
+        nome: 2Q.58.10.06.22.10
+        classe: NBR.Q.Produzir.Concreto
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de produção de concreto"
+          descrição: "Agitadores de concreto"
+
+    - Indivíduo:
+        nome: 2Q.58.10.06.22.14
+        classe: NBR.Q.Produzir.Concreto
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de produção de concreto"
+          descrição: "Bombas de concreto e equipamentos"
+
+    - Indivíduo:
+        nome: 2Q.58.10.06.22.18
+        classe: NBR.Q.Produzir.Concreto
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de produção de concreto"
+          descrição: "Caminhões-betoneira"
+
+    - Indivíduo:
+        nome: 2Q.58.10.06.22.22
+        classe: NBR.Q.Produzir.Concreto
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de produção de concreto"
+          descrição: "Bombas de concreto/argamassa"
+
+    - Indivíduo:
+        nome: 2Q.58.10.06.26
+        classe: NBR.Q.Produzir.Concreto
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de produção de concreto"
+          descrição: "Equipamentos para compactação e acabamento de superfícies de concreto"
+
+    - Indivíduo:
+        nome: 2Q.58.10.06.26.02
+        classe: NBR.Q.Produzir.Concreto
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de produção de concreto"
+          descrição: "Vibradores para concreto"
+
+    - Indivíduo:
+        nome: 2Q.58.10.06.26.06
+        classe: NBR.Q.Produzir.Concreto
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de produção de concreto"
+          descrição: "Equipamento para acabamento de superfícies de concreto"
+
+    - Indivíduo:
+        nome: 2Q.58.10.06.26.10
+        classe: NBR.Q.Produzir.Concreto
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de produção de concreto"
+          descrição: "Equipamentos auxiliares para usinas de concreto e argamassa"
+
+    - Indivíduo:
+        nome: 2Q.58.10.06.26.14
+        classe: NBR.Q.Produzir.Concreto
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de produção de concreto"
+          descrição: "Central para dosagem de concreto"
+
+    - Indivíduo:
+        nome: 2Q.58.10.06.26.18
+        classe: NBR.Q.Produzir.Concreto
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de produção de concreto"
+          descrição: "Silos para armazenamento de concreto"
+
+    - Indivíduo:
+        nome: 2Q.58.10.06.26.22
+        classe: NBR.Q.Produzir.Concreto
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de produção de concreto"
+          descrição: "Equipamento autoalimentador"
+
+    - Indivíduo:
+        nome: 2Q.58.10.06.26.26
+        classe: NBR.Q.Produzir.Concreto
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de produção de concreto"
+          descrição: "Cremalheira para pesagem"
+
+    - Indivíduo:
+        nome: 2Q.58.10.06.26.30
+        classe: NBR.Q.Produzir.Concreto
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de produção de concreto"
+          descrição: "Engrenagem helicoidal para descarga"
+
+    - Indivíduo:
+        nome: 2Q.58.10.06.26.34
+        classe: NBR.Q.Produzir.Concreto
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de produção de concreto"
+          descrição: "Carregadores para dosagem"
+
+    - Indivíduo:
+        nome: 2Q.58.10.06.30
+        classe: NBR.Q.Produzir.Concreto
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de produção de concreto"
+          descrição: "Equipamentos para grauteamento"
+
+    - Indivíduo:
+        nome: 2Q.58.10.06.30.02
+        classe: NBR.Q.Produzir.Concreto
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de produção de concreto"
+          descrição: "Misturadora para graute"
+
+    - Indivíduo:
+        nome: 2Q.58.10.06.30.06
+        classe: NBR.Q.Produzir.Concreto
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de produção de concreto"
+          descrição: "Misturadora rotativa para graute"
+
+    - Indivíduo:
+        nome: 2Q.58.10.06.30.10
+        classe: NBR.Q.Produzir.Concreto
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de produção de concreto"
+          descrição: "Alimentadores com balança e pá carregadeira"
+
+    - Indivíduo:
+        nome: 2Q.58.10.06.30.14
+        classe: NBR.Q.Produzir.Concreto
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de produção de concreto"
+          descrição: "Misturadora e bomba para graute"
+
+    - Indivíduo:
+        nome: 2Q.58.10.06.30.18
+        classe: NBR.Q.Produzir.Concreto
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de produção de concreto"
+          descrição: "Máquinas para grauteamento com bomba e tremonha"
+
+    - Indivíduo:
+        nome: 2Q.58.10.06.30.22
+        classe: NBR.Q.Produzir.Concreto
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de produção de concreto"
+          descrição: "Bomba para graute"
+
+    - Indivíduo:
+        nome: 2Q.58.10.06.30.26
+        classe: NBR.Q.Produzir.Concreto
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de produção de concreto"
+          descrição: "Tanques de agitação para uso com bombas para graute"
+
+    - Indivíduo:
+        nome: 2Q.58.10.06.34
+        classe: NBR.Q.Produzir.Concreto
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de produção de concreto"
+          descrição: "Equipamentos de aplicação de concreto e argamassa"
+
+    - Indivíduo:
+        nome: 2Q.58.10.06.34.02
+        classe: NBR.Q.Produzir.Concreto
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de produção de concreto"
+          descrição: "Vibradores de imersão (mangotes)"
+
+    - Indivíduo:
+        nome: 2Q.58.10.06.34.06
+        classe: NBR.Q.Produzir.Concreto
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de produção de concreto"
+          descrição: "Vibradores superficiais - Réguas vibratórias"
+
+    - Indivíduo:
+        nome: 2Q.58.10.06.34.10
+        classe: NBR.Q.Produzir.Concreto
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de produção de concreto"
+          descrição: "Equipamento para aplicação de concreto projetado"
+
+    - Indivíduo:
+        nome: 2Q.58.10.06.34.14
+        classe: NBR.Q.Produzir.Concreto
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de produção de concreto"
+          descrição: "Máquina rebocadora automática"
+
+    - Indivíduo:
+        nome: 2Q.58.10.06.34.18
+        classe: NBR.Q.Produzir.Concreto
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de produção de concreto"
+          descrição: "Desempenadeiras/acabadoras"
+
+    - Indivíduo:
+        nome: 2Q.58.10.06.34.22
+        classe: NBR.Q.Produzir.Concreto
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de produção de concreto"
+          descrição: "Lixadeiras"
+
+    - Indivíduo:
+        nome: 2Q.58.10.06.38
+        classe: NBR.Q.Produzir.Concreto
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de produção de concreto"
+          descrição: "Equipamentos para medição da qualidade da concretagem"
+
+    - Indivíduo:
+        nome: 2Q.58.10.10
+        classe: NBR.Q.Produzir.Concreto
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de produção de concreto"
+          descrição: "Equipamentos para a extração e usinagem de pedras e concreto"
+
+    - Indivíduo:
+        nome: 2Q.58.10.10.02
+        classe: NBR.Q.Perfurar.Cortar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de perfuração e corte"
+          descrição: "Máquinas para perfuração de pedras"
+
+    - Indivíduo:
+        nome: 2Q.58.10.10.02.02
+        classe: NBR.Q.Perfurar.Cortar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de perfuração e corte"
+          descrição: "Perfuratriz percussiva"
+
+    - Indivíduo:
+        nome: 2Q.58.10.10.02.06
+        classe: NBR.Q.Perfurar.Cortar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de perfuração e corte"
+          descrição: "Perfuratriz rotativa"
+
+    - Indivíduo:
+        nome: 2Q.58.10.10.02.10
+        classe: NBR.Q.Perfurar.Cortar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de perfuração e corte"
+          descrição: "Perfuratriz percussivo-rotativa"
+
+    - Indivíduo:
+        nome: 2Q.58.10.10.02.14
+        classe: NBR.Q.Perfurar.Cortar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de perfuração e corte"
+          descrição: "Perfuratriz tipo furo-abaixo"
+
+    - Indivíduo:
+        nome: 2Q.58.10.10.06
+        classe: NBR.Q.Perfurar.Cortar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de perfuração e corte"
+          descrição: "Equipamentos para quebrar pedras"
+
+    - Indivíduo:
+        nome: 2Q.58.10.10.06.02
+        classe: NBR.Q.Perfurar.Cortar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de perfuração e corte"
+          descrição: "Britador"
+
+    - Indivíduo:
+        nome: 2Q.58.10.10.06.06
+        classe: NBR.Q.Perfurar.Cortar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de perfuração e corte"
+          descrição: "Alimentador vibratório"
+
+    - Indivíduo:
+        nome: 2Q.58.10.10.06.10
+        classe: NBR.Q.Perfurar.Cortar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de perfuração e corte"
+          descrição: "Peneira vibratória"
+
+    - Indivíduo:
+        nome: 2Q.58.10.10.06.14
+        classe: NBR.Q.Perfurar.Cortar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de perfuração e corte"
+          descrição: "Transportador de correia"
+
+    - Indivíduo:
+        nome: 2Q.58.10.10.10
+        classe: NBR.Q.Perfurar.Cortar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de perfuração e corte"
+          descrição: "Equipamentos para serragem de pedras"
+
+    - Indivíduo:
+        nome: 2Q.58.10.10.10.02
+        classe: NBR.Q.Perfurar.Cortar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de perfuração e corte"
+          descrição: "Máquinas de corte abrasivo"
+
+    - Indivíduo:
+        nome: 2Q.58.10.10.10.06
+        classe: NBR.Q.Perfurar.Cortar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de perfuração e corte"
+          descrição: "Equipamentos e máquinas para corte de placas de pedra"
+
+    - Indivíduo:
+        nome: 2Q.58.10.10.14
+        classe: NBR.Q.Perfurar.Cortar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de perfuração e corte"
+          descrição: "Máquinas para fresagem de pedras"
+
+    - Indivíduo:
+        nome: 2Q.58.10.10.18
+        classe: NBR.Q.Perfurar.Cortar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de perfuração e corte"
+          descrição: "Máquinas e linhas de arenagem e polimento de pedras"
+
+    - Indivíduo:
+        nome: 2Q.58.10.10.22
+        classe: NBR.Q.Perfurar.Cortar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de perfuração e corte"
+          descrição: "Máquinas de rejunte para placas de pedra fundida"
+
+    - Indivíduo:
+        nome: 2Q.58.10.10.26
+        classe: NBR.Q.Perfurar.Cortar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de perfuração e corte"
+          descrição: "Ferramentas diamantadas"
+
+    - Indivíduo:
+        nome: 2Q.58.10.14
+        classe: NBR.Q.Perfurar.Cortar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de perfuração e corte"
+          descrição: "Equipamentos para fabricação de elementos pré-moldados de concreto"
+
+    - Indivíduo:
+        nome: 2Q.58.10.14.02
+        classe: NBR.Q.Perfurar.Cortar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de perfuração e corte"
+          descrição: "Equipamentos para a fabricação de elementos de pequeno porte de concreto pré-moldado"
+
+    - Indivíduo:
+        nome: 2Q.58.10.14.02.02
+        classe: NBR.Q.Perfurar.Cortar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de perfuração e corte"
+          descrição: "Máquinas para fabricar blocos de concreto com plataforma de suporte aos blocos"
+
+    - Indivíduo:
+        nome: 2Q.58.10.14.02.06
+        classe: NBR.Q.Perfurar.Cortar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de perfuração e corte"
+          descrição: "Máquinas para fabricar blocos de concreto sem plataforma de suporte aos blocos"
+
+    - Indivíduo:
+        nome: 2Q.58.10.14.02.10
+        classe: NBR.Q.Perfurar.Cortar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de perfuração e corte"
+          descrição: "Moldes para blocos de concreto"
+
+    - Indivíduo:
+        nome: 2Q.58.10.14.02.14
+        classe: NBR.Q.Perfurar.Cortar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de perfuração e corte"
+          descrição: "Prensas para fabricação de blocos de concreto"
+
+    - Indivíduo:
+        nome: 2Q.58.10.14.02.18
+        classe: NBR.Q.Perfurar.Cortar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de perfuração e corte"
+          descrição: "Mesas vibratórias para fabricação de blocos de concreto"
+
+    - Indivíduo:
+        nome: 2Q.58.10.14.02.22
+        classe: NBR.Q.Perfurar.Cortar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de perfuração e corte"
+          descrição: "Máquinas para lavagem de blocos de concreto"
+
+    - Indivíduo:
+        nome: 2Q.58.10.14.02.26
+        classe: NBR.Q.Perfurar.Cortar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de perfuração e corte"
+          descrição: "Máquinas para fabricação de tubos de concreto"
+
+    - Indivíduo:
+        nome: 2Q.58.10.14.02.30
+        classe: NBR.Q.Perfurar.Cortar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de perfuração e corte"
+          descrição: "Máquinas centrífugas para lançamento e moldagem de concreto"
+
+    - Indivíduo:
+        nome: 2Q.58.10.14.02.34
+        classe: NBR.Q.Perfurar.Cortar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de perfuração e corte"
+          descrição: "Máquinas para produção de meios-fios de concreto"
+
+    - Indivíduo:
+        nome: 2Q.58.10.14.02.38
+        classe: NBR.Q.Perfurar.Cortar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de perfuração e corte"
+          descrição: "Máquinas para produção de degraus de concreto"
+
+    - Indivíduo:
+        nome: 2Q.58.10.14.02.42
+        classe: NBR.Q.Perfurar.Cortar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de perfuração e corte"
+          descrição: "Máquinas para produção de telhas de concreto"
+
+    - Indivíduo:
+        nome: 2Q.58.10.14.02.46
+        classe: NBR.Q.Perfurar.Cortar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de perfuração e corte"
+          descrição: "Máquinas para moldagem de concreto com resina sintética"
+
+    - Indivíduo:
+        nome: 2Q.58.10.14.02.50
+        classe: NBR.Q.Perfurar.Cortar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de perfuração e corte"
+          descrição: "Planta para cura de elementos pré-moldados de concreto"
+
+    - Indivíduo:
+        nome: 2Q.58.10.14.06
+        classe: NBR.Q.Perfurar.Cortar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de perfuração e corte"
+          descrição: "Equipamentos para a fabricação de elementos de grande porte de concreto pré-moldado"
+
+    - Indivíduo:
+        nome: 2Q.58.10.14.06.02
+        classe: NBR.Q.Perfurar.Cortar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de perfuração e corte"
+          descrição: "Equipamentos para a fabricação de elementos pré-moldados de concreto em grande quantidade"
+
+    - Indivíduo:
+        nome: 2Q.58.10.14.06.06
+        classe: NBR.Q.Perfurar.Cortar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de perfuração e corte"
+          descrição: "Mesas basculantes para pré-fabricação de componentes de concreto"
+
+    - Indivíduo:
+        nome: 2Q.58.10.14.06.10
+        classe: NBR.Q.Perfurar.Cortar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de perfuração e corte"
+          descrição: "Sistemas para a fabricação de concreto protendido"
+
+    - Indivíduo:
+        nome: 2Q.58.10.14.06.14
+        classe: NBR.Q.Perfurar.Cortar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de perfuração e corte"
+          descrição: "Sistemas para a fabricação de vigas e lajes de concreto protendido"
+
+    - Indivíduo:
+        nome: 2Q.58.10.14.06.18
+        classe: NBR.Q.Perfurar.Cortar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de perfuração e corte"
+          descrição: "Sistemas para a fabricação de peças de acabamento de coberturas e paredes em concreto"
+
+    - Indivíduo:
+        nome: 2Q.58.10.14.10
+        classe: NBR.Q.Perfurar.Cortar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de perfuração e corte"
+          descrição: "Equipamentos para transporte de elementos pré-moldados de concreto"
+
+    - Indivíduo:
+        nome: 2Q.58.10.14.10.02
+        classe: NBR.Q.Perfurar.Cortar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de perfuração e corte"
+          descrição: "Sistemas automatizados de transporte de elementos pré-moldados de concreto"
+
+    - Indivíduo:
+        nome: 2Q.58.10.14.10.06
+        classe: NBR.Q.Perfurar.Cortar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de perfuração e corte"
+          descrição: "Equipamentos de carregamento e içamento de elementos pré-moldados de concreto"
+
+    - Indivíduo:
+        nome: 2Q.58.10.14.10.10
+        classe: NBR.Q.Perfurar.Cortar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de perfuração e corte"
+          descrição: "Veículos com máquinas alimentadoras de elementos pré-moldados de concreto"
+
+    - Indivíduo:
+        nome: 2Q.58.10.14.10.14
+        classe: NBR.Q.Perfurar.Cortar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de perfuração e corte"
+          descrição: "Equipamentos para empilhamento de elementos pré-moldados para lajes de concreto"
+
+    - Indivíduo:
+        nome: 2Q.58.10.14.10.18
+        classe: NBR.Q.Perfurar.Cortar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de perfuração e corte"
+          descrição: "Planta para o empacotamento de elementos pré-moldados de concreto"
+
+    - Indivíduo:
+        nome: 2Q.58.10.14.10.22
+        classe: NBR.Q.Perfurar.Cortar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de perfuração e corte"
+          descrição: "Paletas para o acomodamento de elementos pré-moldados de concreto"
+
+    - Indivíduo:
+        nome: 2Q.58.10.14.14
+        classe: NBR.Q.Perfurar.Cortar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de perfuração e corte"
+          descrição: "Fábrica de tijolos cerâmicos"
+
+    - Indivíduo:
+        nome: 2Q.58.14
+        classe: NBR.Q.Perfurar.Cortar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de perfuração e corte"
+          descrição: "Equipamentos para produção de asfalto"
+
+    - Indivíduo:
+        nome: 2Q.58.14.02
+        classe: NBR.Q.Perfurar.Cortar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de perfuração e corte"
+          descrição: "Usinas de asfalto"
+
+    - Indivíduo:
+        nome: 2Q.58.14.06
+        classe: NBR.Q.Perfurar.Cortar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de perfuração e corte"
+          descrição: "Tanques de armazenamento de asfalto"
+
+    - Indivíduo:
+        nome: 2Q.58.18
+        classe: NBR.Q.Perfurar.Cortar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de perfuração e corte"
+          descrição: "Equipamentos de processamento de solos"
+
+    - Indivíduo:
+        nome: 2Q.58.18.02
+        classe: NBR.Q.Perfurar.Cortar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de perfuração e corte"
+          descrição: "Usinas misturadoras"
+
+    - Indivíduo:
+        nome: 2Q.58.18.06
+        classe: NBR.Q.Perfurar.Cortar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de perfuração e corte"
+          descrição: "Pulvimisturador"
+
+    - Indivíduo:
+        nome: 2Q.58.18.10
+        classe: NBR.Q.Perfurar.Cortar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de perfuração e corte"
+          descrição: "Pulvimisturador rebocado"
+
+    - Indivíduo:
+        nome: 2Q.58.18.14
+        classe: NBR.Q.Perfurar.Cortar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de perfuração e corte"
+          descrição: "Pulvimisturador autopropelido"
+
+    - Indivíduo:
+        nome: 2Q.62
+        classe: NBR.Q.Demolir.Terraplanar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de demolição e terraplanagem"
+          descrição: "Equipamentos de quebra - demolição - terraplanagem e pavimentação"
+
+    - Indivíduo:
+        nome: 2Q.62.02
+        classe: NBR.Q.Demolir.Terraplanar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de demolição e terraplanagem"
+          descrição: "Escavadeiras"
+
+    - Indivíduo:
+        nome: 2Q.62.02.02
+        classe: NBR.Q.Demolir.Terraplanar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de demolição e terraplanagem"
+          descrição: "Escavadeiras com lâminas"
+
+    - Indivíduo:
+        nome: 2Q.62.02.06
+        classe: NBR.Q.Demolir.Terraplanar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de demolição e terraplanagem"
+          descrição: "Escavadeiras hidráulicas"
+
+    - Indivíduo:
+        nome: 2Q.62.02.10
+        classe: NBR.Q.Demolir.Terraplanar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de demolição e terraplanagem"
+          descrição: "Escavadeiras com esteiras"
+
+    - Indivíduo:
+        nome: 2Q.62.02.14
+        classe: NBR.Q.Demolir.Terraplanar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de demolição e terraplanagem"
+          descrição: "Escavadeiras móveis"
+
+    - Indivíduo:
+        nome: 2Q.62.02.18
+        classe: NBR.Q.Demolir.Terraplanar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de demolição e terraplanagem"
+          descrição: "Escavadeiras telescópicas"
+
+    - Indivíduo:
+        nome: 2Q.62.02.22
+        classe: NBR.Q.Demolir.Terraplanar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de demolição e terraplanagem"
+          descrição: "Escavadeiras de valas"
+
+    - Indivíduo:
+        nome: 2Q.62.02.26
+        classe: NBR.Q.Demolir.Terraplanar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de demolição e terraplanagem"
+          descrição: "Escavadeiras de alcatruzes"
+
+    - Indivíduo:
+        nome: 2Q.62.02.30
+        classe: NBR.Q.Demolir.Terraplanar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de demolição e terraplanagem"
+          descrição: "Escavadeiras giratórias"
+
+    - Indivíduo:
+        nome: 2Q.62.02.34
+        classe: NBR.Q.Demolir.Terraplanar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de demolição e terraplanagem"
+          descrição: "Miniescavadeiras"
+
+    - Indivíduo:
+        nome: 2Q.62.02.38
+        classe: NBR.Q.Demolir.Terraplanar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de demolição e terraplanagem"
+          descrição: "Escavadeiras a cabos - Dragas"
+
+    - Indivíduo:
+        nome: 2Q.62.02.42
+        classe: NBR.Q.Demolir.Terraplanar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de demolição e terraplanagem"
+          descrição: "Escavoelevadores"
+
+    - Indivíduo:
+        nome: 2Q.62.02.46
+        classe: NBR.Q.Demolir.Terraplanar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de demolição e terraplanagem"
+          descrição: "Escarificadores"
+
+    - Indivíduo:
+        nome: 2Q.62.02.50
+        classe: NBR.Q.Demolir.Terraplanar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de demolição e terraplanagem"
+          descrição: "Escavadoras de cestos"
+
+    - Indivíduo:
+        nome: 2Q.62.06
+        classe: NBR.Q.Demolir.Terraplanar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de demolição e terraplanagem"
+          descrição: "Retroescavadeiras"
+
+    - Indivíduo:
+        nome: 2Q.62.06.02
+        classe: NBR.Q.Demolir.Terraplanar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de demolição e terraplanagem"
+          descrição: "Retroescavadeiras com articulação central"
+
+    - Indivíduo:
+        nome: 2Q.62.06.06
+        classe: NBR.Q.Demolir.Terraplanar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de demolição e terraplanagem"
+          descrição: "Retroescavadeiras com deslocamento lateral"
+
+    - Indivíduo:
+        nome: 2Q.62.10
+        classe: NBR.Q.Demolir.Terraplanar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de demolição e terraplanagem"
+          descrição: "Carregadeiras"
+
+    - Indivíduo:
+        nome: 2Q.62.10.02
+        classe: NBR.Q.Demolir.Terraplanar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de demolição e terraplanagem"
+          descrição: "Carregadeiras sobre esteiras"
+
+    - Indivíduo:
+        nome: 2Q.62.10.06
+        classe: NBR.Q.Demolir.Terraplanar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de demolição e terraplanagem"
+          descrição: "Carregadeiras sobre rodas"
+
+    - Indivíduo:
+        nome: 2Q.62.10.10
+        classe: NBR.Q.Demolir.Terraplanar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de demolição e terraplanagem"
+          descrição: "Carregadeiras de direção deslizante"
+
+    - Indivíduo:
+        nome: 2Q.62.10.14
+        classe: NBR.Q.Demolir.Terraplanar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de demolição e terraplanagem"
+          descrição: "Carregadeiras com braço para escavação"
+
+    - Indivíduo:
+        nome: 2Q.62.10.18
+        classe: NBR.Q.Demolir.Terraplanar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de demolição e terraplanagem"
+          descrição: "Carregadeiras com lança articulada e suporte fixo"
+
+    - Indivíduo:
+        nome: 2Q.62.10.22
+        classe: NBR.Q.Demolir.Terraplanar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de demolição e terraplanagem"
+          descrição: "Minicarregadeiras"
+
+    - Indivíduo:
+        nome: 2Q.62.14
+        classe: NBR.Q.Demolir.Terraplanar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de demolição e terraplanagem"
+          descrição: "Valetadeiras"
+
+    - Indivíduo:
+        nome: 2Q.62.18
+        classe: NBR.Q.Demolir.Terraplanar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de demolição e terraplanagem"
+          descrição: "Dragas flutuantes"
+
+    - Indivíduo:
+        nome: 2Q.62.22
+        classe: NBR.Q.Demolir.Terraplanar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de demolição e terraplanagem"
+          descrição: "Complementos e implementos para equipamentos sobre esteiras"
+
+    - Indivíduo:
+        nome: 2Q.62.26
+        classe: NBR.Q.Demolir.Terraplanar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de demolição e terraplanagem"
+          descrição: "Escrêiperes"
+
+    - Indivíduo:
+        nome: 2Q.62.26.02
+        classe: NBR.Q.Demolir.Terraplanar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de demolição e terraplanagem"
+          descrição: "Escrêiperes de elevação"
+
+    - Indivíduo:
+        nome: 2Q.62.26.06
+        classe: NBR.Q.Demolir.Terraplanar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de demolição e terraplanagem"
+          descrição: "Escrêiperes sobre esteiras"
+
+    - Indivíduo:
+        nome: 2Q.62.26.10
+        classe: NBR.Q.Demolir.Terraplanar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de demolição e terraplanagem"
+          descrição: "Escrêiperes com quatro rodas"
+
+    - Indivíduo:
+        nome: 2Q.62.26.14
+        classe: NBR.Q.Demolir.Terraplanar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de demolição e terraplanagem"
+          descrição: "Sistemas de escrêiperes para raspagem de cascalho"
+
+    - Indivíduo:
+        nome: 2Q.62.30
+        classe: NBR.Q.Demolir.Terraplanar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de demolição e terraplanagem"
+          descrição: "Tratores e motoniveladoras"
+
+    - Indivíduo:
+        nome: 2Q.62.30.02
+        classe: NBR.Q.Demolir.Terraplanar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de demolição e terraplanagem"
+          descrição: "Tratores"
+
+    - Indivíduo:
+        nome: 2Q.62.30.02.02
+        classe: NBR.Q.Demolir.Terraplanar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de demolição e terraplanagem"
+          descrição: "Trator sobre rodas"
+
+    - Indivíduo:
+        nome: 2Q.62.30.02.06
+        classe: NBR.Q.Demolir.Terraplanar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de demolição e terraplanagem"
+          descrição: "Trator de esteiras"
+
+    - Indivíduo:
+        nome: 2Q.62.30.02.10
+        classe: NBR.Q.Demolir.Terraplanar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de demolição e terraplanagem"
+          descrição: "Trator com lâmina escarificadora"
+
+    - Indivíduo:
+        nome: 2Q.62.30.02.14
+        classe: NBR.Q.Demolir.Terraplanar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de demolição e terraplanagem"
+          descrição: "Trator com lâmina angulável"
+
+    - Indivíduo:
+        nome: 2Q.62.30.02.18
+        classe: NBR.Q.Demolir.Terraplanar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de demolição e terraplanagem"
+          descrição: "Trator com lâmina reta"
+
+    - Indivíduo:
+        nome: 2Q.62.30.06
+        classe: NBR.Q.Demolir.Terraplanar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de demolição e terraplanagem"
+          descrição: "Motoniveladoras"
+
+    - Indivíduo:
+        nome: 2Q.62.30.06.02
+        classe: NBR.Q.Demolir.Terraplanar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de demolição e terraplanagem"
+          descrição: "Motoniveladoras para estradas de rodagem"
+
+    - Indivíduo:
+        nome: 2Q.62.30.06.06
+        classe: NBR.Q.Demolir.Terraplanar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de demolição e terraplanagem"
+          descrição: "Motoniveladoras a quente"
+
+    - Indivíduo:
+        nome: 2Q.62.30.06.10
+        classe: NBR.Q.Demolir.Terraplanar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de demolição e terraplanagem"
+          descrição: "Motoniveladoras a frio"
+
+    - Indivíduo:
+        nome: 2Q.62.34
+        classe: NBR.Q.Demolir.Terraplanar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de demolição e terraplanagem"
+          descrição: "Equipamentos para pavimentação"
+
+    - Indivíduo:
+        nome: 2Q.62.34.02
+        classe: NBR.Q.Demolir.Terraplanar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de demolição e terraplanagem"
+          descrição: "Caldeiras e aquecedores de fluidos"
+
+    - Indivíduo:
+        nome: 2Q.62.34.06
+        classe: NBR.Q.Demolir.Terraplanar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de demolição e terraplanagem"
+          descrição: "Secador infravermelho a gás para pavimentação"
+
+    - Indivíduo:
+        nome: 2Q.62.34.10
+        classe: NBR.Q.Demolir.Terraplanar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de demolição e terraplanagem"
+          descrição: "Máquina pavimentadora de blocos intertravados"
+
+    - Indivíduo:
+        nome: 2Q.62.34.14
+        classe: NBR.Q.Demolir.Terraplanar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de demolição e terraplanagem"
+          descrição: "Distribuidores de agregados"
+
+    - Indivíduo:
+        nome: 2Q.62.34.18
+        classe: NBR.Q.Demolir.Terraplanar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de demolição e terraplanagem"
+          descrição: "Máquinas para a execução de canais"
+
+    - Indivíduo:
+        nome: 2Q.62.34.22
+        classe: NBR.Q.Demolir.Terraplanar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de demolição e terraplanagem"
+          descrição: "Máquinas para estabilização do solo"
+
+    - Indivíduo:
+        nome: 2Q.62.34.26
+        classe: NBR.Q.Demolir.Terraplanar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de demolição e terraplanagem"
+          descrição: "Equipamento para preparação de asfalto - mastigue e alcatrão"
+
+    - Indivíduo:
+        nome: 2Q.62.34.30
+        classe: NBR.Q.Demolir.Terraplanar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de demolição e terraplanagem"
+          descrição: "Pavimentadoras de asfalto"
+
+    - Indivíduo:
+        nome: 2Q.62.34.34
+        classe: NBR.Q.Demolir.Terraplanar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de demolição e terraplanagem"
+          descrição: "Pavimentadoras de concreto"
+
+    - Indivíduo:
+        nome: 2Q.62.34.38
+        classe: NBR.Q.Demolir.Terraplanar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de demolição e terraplanagem"
+          descrição: "Cortadoras de asfalto e concreto"
+
+    - Indivíduo:
+        nome: 2Q.62.34.42
+        classe: NBR.Q.Demolir.Terraplanar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de demolição e terraplanagem"
+          descrição: "Fresadoras de pavimentos"
+
+    - Indivíduo:
+        nome: 2Q.62.34.46
+        classe: NBR.Q.Demolir.Terraplanar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de demolição e terraplanagem"
+          descrição: "Aplainadoras de asfalto"
+
+    - Indivíduo:
+        nome: 2Q.62.34.50
+        classe: NBR.Q.Demolir.Terraplanar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de demolição e terraplanagem"
+          descrição: "Distribuidores de asfalto"
+
+    - Indivíduo:
+        nome: 2Q.62.34.54
+        classe: NBR.Q.Demolir.Terraplanar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de demolição e terraplanagem"
+          descrição: "Seladoras"
+
+    - Indivíduo:
+        nome: 2Q.62.34.54.02
+        classe: NBR.Q.Demolir.Terraplanar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de demolição e terraplanagem"
+          descrição: "Equipamentos de compactação"
+
+    - Indivíduo:
+        nome: 2Q.62.34.54.02.02
+        classe: NBR.Q.Demolir.Terraplanar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de demolição e terraplanagem"
+          descrição: "Compactadores estáticos"
+
+    - Indivíduo:
+        nome: 2Q.62.34.54.02.06
+        classe: NBR.Q.Demolir.Terraplanar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de demolição e terraplanagem"
+          descrição: "Rolo liso"
+
+    - Indivíduo:
+        nome: 2Q.62.34.54.06
+        classe: NBR.Q.Demolir.Terraplanar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de demolição e terraplanagem"
+          descrição: "Rolo pé de carneiro"
+
+    - Indivíduo:
+        nome: 2Q.62.34.54.06.02
+        classe: NBR.Q.Demolir.Terraplanar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de demolição e terraplanagem"
+          descrição: "Compactadores vibratórios"
+
+    - Indivíduo:
+        nome: 2Q.62.34.54.06.06
+        classe: NBR.Q.Demolir.Terraplanar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de demolição e terraplanagem"
+          descrição: "Rolo liso vibratório"
+
+    - Indivíduo:
+        nome: 2Q.62.34.54.06.10
+        classe: NBR.Q.Demolir.Terraplanar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de demolição e terraplanagem"
+          descrição: "Rolo pé de carneiro vibratório"
+
+    - Indivíduo:
+        nome: 2Q.62.34.54.06.14
+        classe: NBR.Q.Demolir.Terraplanar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de demolição e terraplanagem"
+          descrição: "Rolos compactadores com roletas pneumáticos"
+
+    - Indivíduo:
+        nome: 2Q.62.34.54.06.18
+        classe: NBR.Q.Demolir.Terraplanar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de demolição e terraplanagem"
+          descrição: "Rolos compactadores de três rodas e tandem"
+
+    - Indivíduo:
+        nome: 2Q.62.34.54.06.22
+        classe: NBR.Q.Demolir.Terraplanar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de demolição e terraplanagem"
+          descrição: "Rolos simples"
+
+    - Indivíduo:
+        nome: 2Q.62.34.54.06.26
+        classe: NBR.Q.Demolir.Terraplanar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de demolição e terraplanagem"
+          descrição: "Rolos duplos"
+
+    - Indivíduo:
+        nome: 2Q.62.34.54.06.30
+        classe: NBR.Q.Demolir.Terraplanar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de demolição e terraplanagem"
+          descrição: "Rolos com contrapeso"
+
+    - Indivíduo:
+        nome: 2Q.62.34.58
+        classe: NBR.Q.Demolir.Terraplanar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de demolição e terraplanagem"
+          descrição: "Rolo conjugado"
+
+    - Indivíduo:
+        nome: 2Q.62.34.58.02
+        classe: NBR.Q.Demolir.Terraplanar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de demolição e terraplanagem"
+          descrição: "Máquinas para manutenção de estradas de rodagem"
+
+    - Indivíduo:
+        nome: 2Q.62.34.58.06
+        classe: NBR.Q.Demolir.Terraplanar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de demolição e terraplanagem"
+          descrição: "Equipamento para pavimentação com asfalto"
+
+    - Indivíduo:
+        nome: 2Q.62.34.58.10
+        classe: NBR.Q.Demolir.Terraplanar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de demolição e terraplanagem"
+          descrição: "Máquinas para limpeza e preenchimento de juntas"
+
+    - Indivíduo:
+        nome: 2Q.62.34.58.14
+        classe: NBR.Q.Demolir.Terraplanar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de demolição e terraplanagem"
+          descrição: "Jogos para reparação de estradas de rodagem"
+
+    - Indivíduo:
+        nome: 2Q.62.34.58.18
+        classe: NBR.Q.Demolir.Terraplanar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de demolição e terraplanagem"
+          descrição: "Maquinaria para espalhamento de pedras e areia"
+
+    - Indivíduo:
+        nome: 2Q.62.34.58.22
+        classe: NBR.Q.Demolir.Terraplanar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de demolição e terraplanagem"
+          descrição: "Máquinas para marcação de estradas de rodagem"
+
+    - Indivíduo:
+        nome: 2Q.62.34.58.26
+        classe: NBR.Q.Demolir.Terraplanar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de demolição e terraplanagem"
+          descrição: "Roçadeiras para taludes"
+
+    - Indivíduo:
+        nome: 2Q.62.34.58.30
+        classe: NBR.Q.Demolir.Terraplanar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de demolição e terraplanagem"
+          descrição: "Máquinas de varrição e limpeza de pistas"
+
+    - Indivíduo:
+        nome: 2Q.62.34.62
+        classe: NBR.Q.Demolir.Terraplanar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de demolição e terraplanagem"
+          descrição: "Escarificadoras para estradas de rodagem"
+
+    - Indivíduo:
+        nome: 2Q.62.34.66
+        classe: NBR.Q.Demolir.Terraplanar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de demolição e terraplanagem"
+          descrição: "Equipamentos de sinalização rodoviária"
+
+    - Indivíduo:
+        nome: 2Q.62.34.66.02
+        classe: NBR.Q.Demolir.Terraplanar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de demolição e terraplanagem"
+          descrição: "Equipamentos para revolvimento do solo"
+
+    - Indivíduo:
+        nome: 2Q.62.38
+        classe: NBR.Q.Demolir.Terraplanar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de demolição e terraplanagem"
+          descrição: "Grade de disco (arado)"
+
+    - Indivíduo:
+        nome: 2Q.62.38.02
+        classe: NBR.Q.Demolir.Terraplanar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de demolição e terraplanagem"
+          descrição: "Máquinas para terraplanagem na execução de canais"
+
+    - Indivíduo:
+        nome: 2Q.62.38.06
+        classe: NBR.Q.Demolir.Terraplanar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de demolição e terraplanagem"
+          descrição: "Máquinas para compactação na execução de canais"
+
+    - Indivíduo:
+        nome: 2Q.62.38.10
+        classe: NBR.Q.Demolir.Terraplanar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de demolição e terraplanagem"
+          descrição: "Máquinas para concretagem e asfaltamento na execução de canais"
+
+    - Indivíduo:
+        nome: 2Q.62.38.14
+        classe: NBR.Q.Demolir.Terraplanar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de demolição e terraplanagem"
+          descrição: "Máquinas para desassoreamento e dragagem de canais"
+
+    - Indivíduo:
+        nome: 2Q.62.42
+        classe: NBR.Q.Demolir.Terraplanar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de demolição e terraplanagem"
+          descrição: "Máquinas para assentamento de trilhos"
+
+    - Indivíduo:
+        nome: 2Q.62.46
+        classe: NBR.Q.Demolir.Terraplanar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de demolição e terraplanagem"
+          descrição: "Tratores"
+
+    - Indivíduo:
+        nome: 2Q.62.46.02
+        classe: NBR.Q.Demolir.Terraplanar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de demolição e terraplanagem"
+          descrição: "Tratores agrícolas"
+
+    - Indivíduo:
+        nome: 2Q.62.46.06
+        classe: NBR.Q.Demolir.Terraplanar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de demolição e terraplanagem"
+          descrição: "Pás carregadeiras"
+
+    - Indivíduo:
+        nome: 2Q.62.46.10
+        classe: NBR.Q.Demolir.Terraplanar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de demolição e terraplanagem"
+          descrição: "Tratores com caçamba"
+
+    - Indivíduo:
+        nome: 2Q.62.50
+        classe: NBR.Q.Demolir.Terraplanar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de demolição e terraplanagem"
+          descrição: "Implementos para tratores - dragas - escavadeiras e carregadeiras"
+
+    - Indivíduo:
+        nome: 2Q.62.50.02
+        classe: NBR.Q.Demolir.Terraplanar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de demolição e terraplanagem"
+          descrição: "Implementos para escavadeiras"
+
+    - Indivíduo:
+        nome: 2Q.62.50.06
+        classe: NBR.Q.Demolir.Terraplanar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de demolição e terraplanagem"
+          descrição: "Implementos para retroescavadeiras"
+
+    - Indivíduo:
+        nome: 2Q.62.50.10
+        classe: NBR.Q.Demolir.Terraplanar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de demolição e terraplanagem"
+          descrição: "Implementos para rompedores de percussão"
+
+    - Indivíduo:
+        nome: 2Q.62.50.14
+        classe: NBR.Q.Demolir.Terraplanar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de demolição e terraplanagem"
+          descrição: "Implementos para carregadeiras"
+
+    - Indivíduo:
+        nome: 2Q.62.50.18
+        classe: NBR.Q.Demolir.Terraplanar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de demolição e terraplanagem"
+          descrição: "Implementos para roçadeiras"
+
+    - Indivíduo:
+        nome: 2Q.62.50.22
+        classe: NBR.Q.Demolir.Terraplanar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de demolição e terraplanagem"
+          descrição: "Implementos para pás carregadeiras"
+
+    - Indivíduo:
+        nome: 2Q.62.50.26
+        classe: NBR.Q.Demolir.Terraplanar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de demolição e terraplanagem"
+          descrição: "Implementos para niveladoras"
+
+    - Indivíduo:
+        nome: 2Q.62.50.30
+        classe: NBR.Q.Demolir.Terraplanar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de demolição e terraplanagem"
+          descrição: "Implementos para escavadoras de valas"
+
+    - Indivíduo:
+        nome: 2Q.62.54
+        classe: NBR.Q.Demolir.Terraplanar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de demolição e terraplanagem"
+          descrição: "Tapetes para escavadeiras"
+
+    - Indivíduo:
+        nome: 2Q.62.58
+        classe: NBR.Q.Demolir.Terraplanar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de demolição e terraplanagem"
+          descrição: "Peças e acessórios de reposição"
+
+    - Indivíduo:
+        nome: 2Q.66
+        classe: NBR.Q.Demolir.Terraplanar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de demolição e terraplanagem"
+          descrição: "Equipamentos de carga e transporte"
+
+    - Indivíduo:
+        nome: 2Q.66.02
+        classe: NBR.Q.Demolir.Terraplanar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de demolição e terraplanagem"
+          descrição: "Veículos de passageiros"
+
+    - Indivíduo:
+        nome: 2Q.66.02.02
+        classe: NBR.Q.Demolir.Terraplanar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de demolição e terraplanagem"
+          descrição: "Automóveis"
+
+    - Indivíduo:
+        nome: 2Q.66.02.02.02
+        classe: NBR.Q.Demolir.Terraplanar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de demolição e terraplanagem"
+          descrição: "Hatch"
+
+    - Indivíduo:
+        nome: 2Q.66.02.02.06
+        classe: NBR.Q.Demolir.Terraplanar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de demolição e terraplanagem"
+          descrição: "Sedã"
+
+    - Indivíduo:
+        nome: 2Q.66.02.02.10
+        classe: NBR.Q.Demolir.Terraplanar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de demolição e terraplanagem"
+          descrição: "Perua"
+
+    - Indivíduo:
+        nome: 2Q.66.02.02.14
+        classe: NBR.Q.Demolir.Terraplanar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de demolição e terraplanagem"
+          descrição: "Utilitário esportivo - SUV"
+
+    - Indivíduo:
+        nome: 2Q.66.02.02.18
+        classe: NBR.Q.Demolir.Terraplanar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de demolição e terraplanagem"
+          descrição: "Picapes"
+
+    - Indivíduo:
+        nome: 2Q.66.02.06
+        classe: NBR.Q.Demolir.Terraplanar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de demolição e terraplanagem"
+          descrição: "Vans"
+
+    - Indivíduo:
+        nome: 2Q.66.02.10
+        classe: NBR.Q.Demolir.Terraplanar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de demolição e terraplanagem"
+          descrição: "Ônibus"
+
+    - Indivíduo:
+        nome: 2Q.66.02.10.02
+        classe: NBR.Q.Demolir.Terraplanar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de demolição e terraplanagem"
+          descrição: "Ônibus convencional"
+
+    - Indivíduo:
+        nome: 2Q.66.02.10.06
+        classe: NBR.Q.Demolir.Terraplanar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de demolição e terraplanagem"
+          descrição: "Ônibus de fretamento"
+
+    - Indivíduo:
+        nome: 2Q.66.06
+        classe: NBR.Q.Demolir.Terraplanar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de demolição e terraplanagem"
+          descrição: "Caminhões leves"
+
+    - Indivíduo:
+        nome: 2Q.66.06.02
+        classe: NBR.Q.Demolir.Terraplanar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de demolição e terraplanagem"
+          descrição: "Caminhões com carroceria"
+
+    - Indivíduo:
+        nome: 2Q.66.06.06
+        classe: NBR.Q.Demolir.Terraplanar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de demolição e terraplanagem"
+          descrição: "Caminhão espargidor"
+
+    - Indivíduo:
+        nome: 2Q.66.06.10
+        classe: NBR.Q.Demolir.Terraplanar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de demolição e terraplanagem"
+          descrição: "Caminhão com guindaste"
+
+    - Indivíduo:
+        nome: 2Q.66.06.14
+        classe: NBR.Q.Demolir.Terraplanar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de demolição e terraplanagem"
+          descrição: "Caminhão com plataforma elevatória"
+
+    - Indivíduo:
+        nome: 2Q.66.06.18
+        classe: NBR.Q.Demolir.Terraplanar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de demolição e terraplanagem"
+          descrição: "Caminhão com plataforma hidráulica"
+
+    - Indivíduo:
+        nome: 2Q.66.06.22
+        classe: NBR.Q.Demolir.Terraplanar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de demolição e terraplanagem"
+          descrição: "Caminhão-tanque com hidrossemeador"
+
+    - Indivíduo:
+        nome: 2Q.66.06.26
+        classe: NBR.Q.Demolir.Terraplanar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de demolição e terraplanagem"
+          descrição: "Caminhão-tanque com irrigador"
+
+    - Indivíduo:
+        nome: 2Q.66.06.30
+        classe: NBR.Q.Demolir.Terraplanar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de demolição e terraplanagem"
+          descrição: "Carreta com semirreboque"
+
+    - Indivíduo:
+        nome: 2Q.66.06.34
+        classe: NBR.Q.Demolir.Terraplanar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de demolição e terraplanagem"
+          descrição: "Cavalo mecânico"
+
+    - Indivíduo:
+        nome: 2Q.66.06.38
+        classe: NBR.Q.Demolir.Terraplanar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de demolição e terraplanagem"
+          descrição: "Cavalo mecânico com carreta"
+
+    - Indivíduo:
+        nome: 2Q.66.10
+        classe: NBR.Q.Demolir.Terraplanar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de demolição e terraplanagem"
+          descrição: "Caminhões pesados"
+
+    - Indivíduo:
+        nome: 2Q.66.10.02
+        classe: NBR.Q.Demolir.Terraplanar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de demolição e terraplanagem"
+          descrição: "Caminhões basculantes"
+
+    - Indivíduo:
+        nome: 2Q.66.10.06
+        classe: NBR.Q.Demolir.Terraplanar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de demolição e terraplanagem"
+          descrição: "Caminhões com caçamba de entulho"
+
+    - Indivíduo:
+        nome: 2Q.66.10.10
+        classe: NBR.Q.Demolir.Terraplanar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de demolição e terraplanagem"
+          descrição: "Caminhões fora de estrada"
+
+    - Indivíduo:
+        nome: 2Q.66.14
+        classe: NBR.Q.Demolir.Terraplanar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de demolição e terraplanagem"
+          descrição: "Carretas e reboques"
+
+    - Indivíduo:
+        nome: 2Q.66.14.02
+        classe: NBR.Q.Demolir.Terraplanar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de demolição e terraplanagem"
+          descrição: "Reboque-tanque"
+
+    - Indivíduo:
+        nome: 2Q.66.14.06
+        classe: NBR.Q.Demolir.Terraplanar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de demolição e terraplanagem"
+          descrição: "Reboque-silo"
+
+    - Indivíduo:
+        nome: 2Q.66.14.10
+        classe: NBR.Q.Demolir.Terraplanar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de demolição e terraplanagem"
+          descrição: "Reboque-prancha"
+
+    - Indivíduo:
+        nome: 2Q.66.14.14
+        classe: NBR.Q.Demolir.Terraplanar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de demolição e terraplanagem"
+          descrição: "Semirreboque de carga"
+
+    - Indivíduo:
+        nome: 2Q.66.14.18
+        classe: NBR.Q.Demolir.Terraplanar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de demolição e terraplanagem"
+          descrição: "Semirreboque contélner"
+
+    - Indivíduo:
+        nome: 2Q.66.14.22
+        classe: NBR.Q.Demolir.Terraplanar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de demolição e terraplanagem"
+          descrição: "Reboque de carroceria aberta"
+
+    - Indivíduo:
+        nome: 2Q.66.14.26
+        classe: NBR.Q.Demolir.Terraplanar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de demolição e terraplanagem"
+          descrição: "Reboque basculante"
+
+    - Indivíduo:
+        nome: 2Q.66.14.30
+        classe: NBR.Q.Demolir.Terraplanar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de demolição e terraplanagem"
+          descrição: "Dolly para caminhão ou carreta"
+
+    - Indivíduo:
+        nome: 2Q.66.18
+        classe: NBR.Q.Demolir.Terraplanar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de demolição e terraplanagem"
+          descrição: "Veículos especiais"
+
+    - Indivíduo:
+        nome: 2Q.66.18.02
+        classe: NBR.Q.Demolir.Terraplanar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de demolição e terraplanagem"
+          descrição: "Limpadores/varredores de rua"
+
+    - Indivíduo:
+        nome: 2Q.66.18.06
+        classe: NBR.Q.Demolir.Terraplanar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de demolição e terraplanagem"
+          descrição: "Trilhos/plataformas de carga"
+
+    - Indivíduo:
+        nome: 2Q.66.18.10
+        classe: NBR.Q.Demolir.Terraplanar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de demolição e terraplanagem"
+          descrição: "Carros contra incêndio em aeródromos (CCI)"
+
+    - Indivíduo:
+        nome: 2Q.66.18.14
+        classe: NBR.Q.Demolir.Terraplanar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de demolição e terraplanagem"
+          descrição: "Caminhões tipo limpa-pistas"
+
+    - Indivíduo:
+        nome: 2Q.66.18.14.02
+        classe: NBR.Q.Demolir.Terraplanar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de demolição e terraplanagem"
+          descrição: "Caminhão tipo limpa-pistas com hidrojateamento"
+
+    - Indivíduo:
+        nome: 2Q.66.18.14.06
+        classe: NBR.Q.Demolir.Terraplanar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de demolição e terraplanagem"
+          descrição: "Caminhão tipo limpa-pistas com granalha de aço (microesferas)"
+
+    - Indivíduo:
+        nome: 2Q.66.22
+        classe: NBR.Q.Demolir.Terraplanar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de demolição e terraplanagem"
+          descrição: "Equipamentos de elevação e transportadores"
+
+    - Indivíduo:
+        nome: 2Q.66.22.02
+        classe: NBR.Q.Demolir.Terraplanar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de demolição e terraplanagem"
+          descrição: "Guindastes e guinchos"
+
+    - Indivíduo:
+        nome: 2Q.66.22.06
+        classe: NBR.Q.Demolir.Terraplanar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de demolição e terraplanagem"
+          descrição: "Gruas"
+
+    - Indivíduo:
+        nome: 2Q.66.22.10
+        classe: NBR.Q.Demolir.Terraplanar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de demolição e terraplanagem"
+          descrição: "Elevadores de construção"
+
+    - Indivíduo:
+        nome: 2Q.66.22.14
+        classe: NBR.Q.Demolir.Terraplanar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de demolição e terraplanagem"
+          descrição: "Elevadores"
+
+    - Indivíduo:
+        nome: 2Q.66.22.16
+        classe: NBR.Q.Demolir.Terraplanar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de demolição e terraplanagem"
+          descrição: "Transelevadores"
+
+    - Indivíduo:
+        nome: 2Q.66.22.18
+        classe: NBR.Q.Demolir.Terraplanar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de demolição e terraplanagem"
+          descrição: "Transportadores"
+
+    - Indivíduo:
+        nome: 2Q.66.22.18.02
+        classe: NBR.Q.Demolir.Terraplanar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de demolição e terraplanagem"
+          descrição: "Correia transportadora"
+
+    - Indivíduo:
+        nome: 2Q.66.22.18.06
+        classe: NBR.Q.Demolir.Terraplanar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de demolição e terraplanagem"
+          descrição: "Cabo aéreo"
+
+    - Indivíduo:
+        nome: 2Q.66.22.22
+        classe: NBR.Q.Demolir.Terraplanar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de demolição e terraplanagem"
+          descrição: "Tapetes rolantes"
+
+    - Indivíduo:
+        nome: 2Q.66.22.26
+        classe: NBR.Q.Demolir.Terraplanar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de demolição e terraplanagem"
+          descrição: "Sistemas de trilhos para vagonetas"
+
+    - Indivíduo:
+        nome: 2Q.66.22.30
+        classe: NBR.Q.Demolir.Terraplanar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de demolição e terraplanagem"
+          descrição: "Empilhadeiras"
+
+    - Indivíduo:
+        nome: 2Q.66.22.32
+        classe: NBR.Q.Demolir.Terraplanar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de demolição e terraplanagem"
+          descrição: "Transpaleteiras"
+
+    - Indivíduo:
+        nome: 2Q.66.22.34
+        classe: NBR.Q.Demolir.Terraplanar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de demolição e terraplanagem"
+          descrição: "Plataformas elevatórias"
+
+    - Indivíduo:
+        nome: 2Q.66.22.38
+        classe: NBR.Q.Demolir.Terraplanar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de demolição e terraplanagem"
+          descrição: "Equipamentos para elevação e içamento"
+
+    - Indivíduo:
+        nome: 2Q.66.22.38.02
+        classe: NBR.Q.Demolir.Terraplanar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de demolição e terraplanagem"
+          descrição: "Correia com canecos ou alcatruzes"
+
+    - Indivíduo:
+        nome: 2Q.66.22.38.06
+        classe: NBR.Q.Demolir.Terraplanar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de demolição e terraplanagem"
+          descrição: "Roldana"
+
+    - Indivíduo:
+        nome: 2Q.66.22.38.10
+        classe: NBR.Q.Demolir.Terraplanar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de demolição e terraplanagem"
+          descrição: "Talha"
+
+    - Indivíduo:
+        nome: 2Q.66.22.38.14
+        classe: NBR.Q.Demolir.Terraplanar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de demolição e terraplanagem"
+          descrição: "Sarilho"
+
+    - Indivíduo:
+        nome: 2Q.66.30.02
+        classe: NBR.Q.Demolir.Terraplanar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de demolição e terraplanagem"
+          descrição: "Manipuladores de materiais com braço articulado"
+
+    - Indivíduo:
+        nome: 2Q.66.30.06
+        classe: NBR.Q.Demolir.Terraplanar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de demolição e terraplanagem"
+          descrição: "Manipuladores telescópicos"
+
+    - Indivíduo:
+        nome: 2Q.92
+        classe: NBR.Q.Demolir.Terraplanar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de demolição e terraplanagem"
+          descrição: "Equipamentos e produtos para a manutenção de instalações"
+
+    - Indivíduo:
+        nome: 2Q.92.02
+        classe: NBR.Q.Demolir.Terraplanar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de demolição e terraplanagem"
+          descrição: "Equipamentos para a manutenção de instalações"
+
+    - Indivíduo:
+        nome: 2Q.92.02.02
+        classe: NBR.Q.Demolir.Terraplanar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de demolição e terraplanagem"
+          descrição: "Equipamentos de jardinagem"
+
+    - Indivíduo:
+        nome: 2Q.92.02.02.02
+        classe: NBR.Q.Demolir.Terraplanar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de demolição e terraplanagem"
+          descrição: "Cortadores de grama"
+
+    - Indivíduo:
+        nome: 2Q.92.02.02.06
+        classe: NBR.Q.Demolir.Terraplanar
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de demolição e terraplanagem"
+          descrição: "Roçadeiras de jardim"
+
+    - Indivíduo:
+        nome: 2Q.92.02.06
+        classe: NBR.Q.Limpar.Fachada
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de limpeza e manutenção de fachada"
+          descrição: "Equipamentos para limpeza e manutenção de fachadas de edificações"
+
+    - Indivíduo:
+        nome: 2Q.92.02.06.02
+        classe: NBR.Q.Limpar.Fachada
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de limpeza e manutenção de fachada"
+          descrição: "Rodos telescópicos para lavagem de janelas"
+
+    - Indivíduo:
+        nome: 2Q.92.02.06.06
+        classe: NBR.Q.Limpar.Fachada
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de limpeza e manutenção de fachada"
+          descrição: "Rodos para lavagem de janelas"
+
+    - Indivíduo:
+        nome: 2Q.92.02.06.06.02
+        classe: NBR.Q.Limpar.Fachada
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de limpeza e manutenção de fachada"
+          descrição: "Gabarito para rodos"
+
+    - Indivíduo:
+        nome: 2Q.92.02.06.10
+        classe: NBR.Q.Limpar.Fachada
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de limpeza e manutenção de fachada"
+          descrição: "Conjuntos de produtos para lavagem de janelas"
+
+    - Indivíduo:
+        nome: 2Q.92.02.06.14
+        classe: NBR.Q.Limpar.Fachada
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de limpeza e manutenção de fachada"
+          descrição: "Sistemas de segurança para serviços de lavagem de janelas"
+
+    - Indivíduo:
+        nome: 2Q.92.02.06.18
+        classe: NBR.Q.Limpar.Fachada
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de limpeza e manutenção de fachada"
+          descrição: "Luvas para serviços de lavagem de janelas"
+
+    - Indivíduo:
+        nome: 2Q.92.02.06.22
+        classe: NBR.Q.Limpar.Fachada
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de limpeza e manutenção de fachada"
+          descrição: "Panos de microfibra para lavagem de janelas"
+
+    - Indivíduo:
+        nome: 2Q.92.02.06.26
+        classe: NBR.Q.Limpar.Fachada
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de limpeza e manutenção de fachada"
+          descrição: "Baldes e acessórios para lavagem de janelas"
+
+    - Indivíduo:
+        nome: 2Q.92.02.06.30
+        classe: NBR.Q.Limpar.Fachada
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de limpeza e manutenção de fachada"
+          descrição: "Produtos químicos para lavagem de janelas"
+
+    - Indivíduo:
+        nome: 2Q.92.02.06.34
+        classe: NBR.Q.Limpar.Fachada
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de limpeza e manutenção de fachada"
+          descrição: "Assessórios para lavagem de janelas"
+
+    - Indivíduo:
+        nome: 2Q.92.02.06.38
+        classe: NBR.Q.Limpar.Fachada
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de limpeza e manutenção de fachada"
+          descrição: "Raspadoras para lavagem de janelas"
+
+    - Indivíduo:
+        nome: 2Q.92.02.06.42
+        classe: NBR.Q.Limpar.Fachada
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de limpeza e manutenção de fachada"
+          descrição: "Lâminas para lavagem de janelas"
+
+    - Indivíduo:
+        nome: 2Q.92.02.10
+        classe: NBR.Q.Limpar.Fachada
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de limpeza e manutenção de fachada"
+          descrição: "Equipamentos para limpeza e manutenção de áreas externas"
+
+    - Indivíduo:
+        nome: 2Q.92.06
+        classe: NBR.Q.Limpar.Fachada
+        Fatos:
+          é.pertencente.a: "2Q.Parte4"
+          norma: "NBR 15.965"
+          parte: "Parte 4"
+          tema: "Equipamentos"
+          subtema: "Ferramentas de limpeza e manutenção de fachada"
+          descrição: "Produtos químicos para manutenção de instalações"
+
+---
