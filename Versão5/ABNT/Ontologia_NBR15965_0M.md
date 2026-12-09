@@ -2,9 +2,18 @@
 type: NBR15965_0M
 título: Arquivo de consulta do tema NBR15965_0M
 autor: Prof. José Luis Menegotto (UFRJ/POLI/DEG)
-data: 09/12/2026 12:18:05
+data: 09/12/2026 12:24:27
 ---
 ```yaml
+
+Ontologia:
+  Informação:
+          Autor: "Prof. José Luis Menegotto - DEG/POLI/UFRJ"
+          Organização: "Escola Politécnica da UFRJ"
+          Tipo: "Universidade"
+          Fonte-Brasil-03: "https://www.gov.br/fazenda/pt-br/acesso-a-informacao/acoes-e-programas/transformacao-ecologica/transformacao-ecologica"
+          Fonte-Brasil-04: "https://www.gov.br/fazenda/pt-br/orgaos/spe/taxonomia-sustentavel-brasileira/cadernos"
+          Fonte-Vegetação-01: "https://museunacional.ufrj.br/hortobotanico"
 
   Classes:
     - Classe: Erro
