@@ -2,7 +2,7 @@
 type: NBR15965_0M
 título: Arquivo de consulta do tema NBR15965_0M
 autor: Prof. José Luis Menegotto (UFRJ/POLI/DEG)
-data: 09/12/2026 7:56:04
+data: 09/12/2026 11:59:54
 ---
 ```yaml
 
