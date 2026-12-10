@@ -2,18 +2,19 @@
 type: Brasil_RJ
 título: Arquivo de consulta do tema Brasil_RJ
 autor: Prof. José Luis Menegotto (UFRJ/POLI/DEG)
-data: 03/12/2026 11:26:29
+data: 10/12/2026 15:25:40
 ---
 ```yaml
 
 Ontologia:
   Informação:
-          Autor: "Prof. José Luis Menegotto DEG/POLI/UFRJ"
-          Organização: "Escola Politécnica da UFRJ"
-          DataHora: "03/12/2026 11:15:33"
-          Explicação: "Formalizar conceitos de elementos de Urbanismo de Cidades do Brasil RJ."
-          Explicación: "Formalizar conceptos de elementos de Urbanismo de Ciudades del Brasil RJ."
-          Explanation: "Formalize concepts of elements of Urbanism of Cities in Brazil RJ."
+          DataHora: "10/12/2026 15:17:13"
+          Projeto-Cidade: "Rio de Janeiro"
+          Projeto-Endereço: "Athos da Silveira Ramos 149"
+          Projeto-Prédio: "Centro de Tecnologia"
+          Projeto-Tipo: "Universidade"
+          Projeto-Organização: "Escola Politécnica da UFRJ"
+          Autor: "Prof. José Luis Menegotto - DEG/POLI/UFRJ"
 
   Classes:
     - Classe: Erro
