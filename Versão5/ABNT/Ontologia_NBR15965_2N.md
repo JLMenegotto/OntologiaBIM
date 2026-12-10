@@ -2,18 +2,18 @@
 type: NBR15965_2N
 título: Arquivo de consulta do tema NBR15965_2N
 autor: Prof. José Luis Menegotto (UFRJ/POLI/DEG)
-data: 03/12/2026 10:28:44
+data: 10/12/2026 8:21:37
 ---
 ```yaml
 
 Ontologia:
   Informação:
-          Autor: "Prof. José Luis Menegotto - DEG/POLI/UFRJ"
-          Organização: "Escola Politécnica da UFRJ"
-          DataHora: "03/12/2026 10:24:23"
-          Explicação: "Formalizar a Norma brasileira NBR15965 no domínio do Sistema de classificação ABNT da construção."
-          Explicación: "Formalizar la Norma brasileña NBR15965 en el dominio del Sistema de clasificación de la construcción."
-          Explanation: "Formalize the Brazilian Standard NBR15965 within the domain of the Construction Classification System"
+          DataHora: "10/12/2026 8:17:40"
+          Projeto-Cidade: "Rio de Janeiro"
+          Fonte-Brasil-03: "https://www.gov.br/fazenda/pt-br/acesso-a-informacao/acoes-e-programas/transformacao-ecologica/transformacao-ecologica"
+          Fonte-Vegetação-05: "https://www.gov.br/inpa/pt-br/Pesquisa/colecoes/botanica"
+          Fonte-Vegetação-06: "https://botanicasaopaulo.org"
+          Fonte-Vegetação-07: "https://pesquisa.in.gov.br/imprensa"
 
   Classes:
     - Classe: Erro
