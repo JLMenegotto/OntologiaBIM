@@ -2,13 +2,13 @@
 type: IDS
 título: Arquivo de consulta do tema IDS
 autor: Prof. José Luis Menegotto (UFRJ/POLI/DEG)
-data: 10/12/2026 14:20:06
+data: 10/12/2026 14:39:14
 ---
 ```yaml
 
 Ontologia:
   Informação:
-          DataHora: "10/12/2026 14:16:37"
+          DataHora: "10/12/2026 14:38:12"
           Projeto-Cidade: "Rio de Janeiro"
           Projeto-Endereço: "Athos da Silveira Ramos 149"
           Projeto-Prédio: "Centro de Tecnologia"
@@ -2764,7 +2764,7 @@ Ontologia:
           método.revit: "IDS_IDS_Abre"
           ids.descrição: "Especificação IDS do projeto CT da UFRJ"
           ids.título: "Arquivo IDS sincronizado com ontologia"
-          ids.autor: " jlmenegotto@poli.ufrj.br"
+          ids.autor: "jlmenegotto@poli.ufrj.br"
           ids.versão: "Esp. 1.0"
 
     - Indivíduo:
@@ -2823,7 +2823,7 @@ Ontologia:
           req.pset: "Pset_SpaceCommon"
           req.propriedade.nome: "NetFloorArea"
           req.dado.tipo: "IFCAREAMEASURE"
-          req.propriedade.valor: "+30"
+          req.propriedade.valor: "30"
 
     - Indivíduo:
         nome: Req_Amb_03
@@ -2873,7 +2873,7 @@ Ontologia:
           req.pset: "Pset_SpaceCommon"
           req.propriedade.nome: "NetFloorArea"
           req.dado.tipo: "IFCAREAMEASURE"
-          req.propriedade.valor: "+8"
+          req.propriedade.valor: "8"
 
     - Indivíduo:
         nome: Req_de_Materiais
