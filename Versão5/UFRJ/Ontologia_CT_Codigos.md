@@ -2,18 +2,19 @@
 type: CT_Codigos
 título: Arquivo de consulta do tema CT_Codigos
 autor: Prof. José Luis Menegotto (UFRJ/POLI/DEG)
-data: 03/12/2026 11:26:55
+data: 10/12/2026 15:33:31
 ---
 ```yaml
 
 Ontologia:
   Informação:
+          DataHora: "10/12/2026 15:31:35"
+          Projeto-Cidade: "Rio de Janeiro"
+          Projeto-Endereço: "Athos da Silveira Ramos 149"
+          Projeto-Prédio: "Centro de Tecnologia"
+          Projeto-Tipo: "Universidade"
+          Projeto-Organização: "Escola Politécnica da UFRJ"
           Autor: "Prof. José Luis Menegotto - DEG/POLI/UFRJ"
-          Organização: "Escola Politécnica da UFRJ"
-          DataHora: "03/12/2026 11:23:57"
-          Explicação: "Formalizar conceitos de elementos de codificação interna do Centro de Tecnologia"
-          Explicación: "Formalizar conceptos de elementos de codificación interna del Centro de Tecnologia"
-          Explanation: "Formalize concepts of internal coding elements of the Technology Center"
 
   Classes:
     - Classe: Erro
