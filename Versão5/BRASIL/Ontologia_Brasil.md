@@ -2,18 +2,19 @@
 type: Brasil
 título: Arquivo de consulta do tema Brasil
 autor: Prof. José Luis Menegotto (UFRJ/POLI/DEG)
-data: 03/12/2026 11:27:42
+data: 10/12/2026 13:43:55
 ---
 ```yaml
 
 Ontologia:
   Informação:
-          Autor: "Prof. José Luis Menegotto DEG/POLI/UFRJ"
-          Organização: "Escola Politécnica da UFRJ"
-          DataHora: "03/12/2026 11:14:35"
-          Explicação: "Formaliza conceitos de elementos de municípios do Brasil."
-          Explicación: "Formaliza conceptos de elementos de municipios en Brasil."
-          Explanation: "Formalizes concepts of elements of municipalities in Brazil."
+          DataHora: "10/12/2026 13:41:37"
+          Projeto-Cidade: "Rio de Janeiro"
+          Projeto-Endereço: "Athos da Silveira Ramos 149"
+          Projeto-Prédio: "Centro de Tecnologia"
+          Projeto-Tipo: "Universidade"
+          Projeto-Organização: "Escola Politécnica da UFRJ"
+          Autor: "Prof. José Luis Menegotto - DEG/POLI/UFRJ"
 
   Classes:
     - Classe: Erro
