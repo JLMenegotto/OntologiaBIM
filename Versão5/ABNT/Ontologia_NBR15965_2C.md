@@ -2,18 +2,19 @@
 type: NBR15965_2C
 título: Arquivo de consulta do tema NBR15965_2C
 autor: Prof. José Luis Menegotto (UFRJ/POLI/DEG)
-data: 10/12/2026 8:21:49
+data: 10/12/2026 13:37:07
 ---
 ```yaml
 
 Ontologia:
   Informação:
-          DataHora: "10/12/2026 8:17:08"
+          DataHora: "10/12/2026 13:33:48"
           Projeto-Cidade: "Rio de Janeiro"
-          Fonte-Brasil-03: "https://www.gov.br/fazenda/pt-br/acesso-a-informacao/acoes-e-programas/transformacao-ecologica/transformacao-ecologica"
-          Fonte-Vegetação-05: "https://www.gov.br/inpa/pt-br/Pesquisa/colecoes/botanica"
-          Fonte-Vegetação-06: "https://botanicasaopaulo.org"
-          Fonte-Vegetação-07: "https://pesquisa.in.gov.br/imprensa"
+          Projeto-Endereço: "Athos da Silveira Ramos 149"
+          Projeto-Prédio: "Centro de Tecnologia"
+          Projeto-Tipo: "Universidade"
+          Projeto-Organização: "Escola Politécnica da UFRJ"
+          Autor: "Prof. José Luis Menegotto - DEG/POLI/UFRJ"
 
   Classes:
     - Classe: Erro
