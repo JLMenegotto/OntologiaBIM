@@ -2,18 +2,19 @@
 type: TSB
 título: Arquivo de consulta do tema TSB
 autor: Prof. José Luis Menegotto (UFRJ/POLI/DEG)
-data: 03/12/2026 11:27:06
+data: 10/12/2026 15:25:49
 ---
 ```yaml
 
 Ontologia:
   Informação:
-          Autor: "Autor da ontologia: Prof. José Luis Menegotto. DEG/POLI/UFRJ"
-          Organização: "Escola Politécnica da UFRJ"
-          DataHora: "03/12/2026 11:19:21"
-          Explicação: "Formalizar conceitos de elementos de codificação interna da Taxonomia Sustentável Brasileira TSB"
-          Explicación: "Formalizar conceptos de elementos de codificación interna de la Taxonomia Sustentável Brasileira TSB"
-          Explanation: "Formalize concepts of internal coding elements of the Brazilian Sustainable Taxonomy TSB"
+          DataHora: "10/12/2026 15:21:47"
+          Projeto-Cidade: "Rio de Janeiro"
+          Projeto-Endereço: "Athos da Silveira Ramos 149"
+          Projeto-Prédio: "Centro de Tecnologia"
+          Projeto-Tipo: "Universidade"
+          Projeto-Organização: "Escola Politécnica da UFRJ"
+          Autor: "Prof. José Luis Menegotto - DEG/POLI/UFRJ"
 
   Classes:
     - Classe: Erro
