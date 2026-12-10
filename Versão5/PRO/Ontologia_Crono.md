@@ -2,18 +2,19 @@
 type: Crono
 título: Arquivo de consulta do tema Crono
 autor: Prof. José Luis Menegotto (UFRJ/POLI/DEG)
-data: 03/12/2026 11:26:53
+data: 10/12/2026 15:33:58
 ---
 ```yaml
 
 Ontologia:
   Informação:
+          DataHora: "10/12/2026 15:28:52"
+          Projeto-Cidade: "Rio de Janeiro"
+          Projeto-Endereço: "Athos da Silveira Ramos 149"
+          Projeto-Prédio: "Centro de Tecnologia"
+          Projeto-Tipo: "Universidade"
+          Projeto-Organização: "Escola Politécnica da UFRJ"
           Autor: "Prof. José Luis Menegotto - DEG/POLI/UFRJ"
-          Organização: "Escola Politécnica da UFRJ"
-          DataHora: "03/12/2026 11:21:12"
-          Explicação: "Formalizar conceitos de elementos temporais"
-          Explicación: "Formalizar conceptos de elementos temporales"
-          Explanation: "Formalize Concepts of Time Elements"
 
   Classes:
     - Classe: Erro
