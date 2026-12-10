@@ -2,18 +2,19 @@
 type: RDC_50
 título: Arquivo de consulta do tema RDC_50
 autor: Prof. José Luis Menegotto (UFRJ/POLI/DEG)
-data: 03/12/2026 11:26:11
+data: 10/12/2026 15:34:46
 ---
 ```yaml
 
 Ontologia:
   Informação:
-          Autor: "Prof. José Luis Menegotto DEG/POLI/UFRJ"
-          Organização: "Escola Politécnica da UFRJ"
-          DataHora: "03/12/2026 11:22:54"
-          Explicação: "RDC 50 elaborado pelo Sistema Único de Saúde do Brasil"
-          Explicación: "RDC 50 preparado por el Sistema Unificado de Salud de Brasil"
-          Explanation: "RDC 50 prepared by the Unified Health System of Brazil"
+          DataHora: "10/12/2026 15:30:32"
+          Projeto-Cidade: "Rio de Janeiro"
+          Projeto-Endereço: "Athos da Silveira Ramos 149"
+          Projeto-Prédio: "Centro de Tecnologia"
+          Projeto-Tipo: "Universidade"
+          Projeto-Organização: "Escola Politécnica da UFRJ"
+          Autor: "Prof. José Luis Menegotto - DEG/POLI/UFRJ"
 
   Classes:
     - Classe: Erro
