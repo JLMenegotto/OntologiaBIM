@@ -2,18 +2,19 @@
 type: Ambientes
 título: Arquivo de consulta do tema Ambientes
 autor: Prof. José Luis Menegotto (UFRJ/POLI/DEG)
-data: 03/12/2026 10:40:48
+data: 10/12/2026 13:37:42
 ---
 ```yaml
 
 Ontologia:
   Informação:
+          DataHora: "10/12/2026 13:35:33"
+          Projeto-Cidade: "Rio de Janeiro"
+          Projeto-Endereço: "Athos da Silveira Ramos 149"
+          Projeto-Prédio: "Centro de Tecnologia"
+          Projeto-Tipo: "Universidade"
+          Projeto-Organização: "Escola Politécnica da UFRJ"
           Autor: "Prof. José Luis Menegotto - DEG/POLI/UFRJ"
-          Organização: "Escola Politécnica da UFRJ"
-          DataHora: "03/12/2026 10:38:35"
-          Explicação: "Formalizar elementos do projeto BIM. Unidades_Funcionais Zonas e Ambientes."
-          Explicación: "Formalizar elementos del proyecto BIM. Unidades_Funcionales Zonas y Ambientes."
-          Explanation: "Formalize elements of the BIM project. Unidades_Funcionais Zones and Environments."
 
   Classes:
     - Classe: Erro
