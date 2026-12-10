@@ -2,18 +2,19 @@
 type: Requisitos
 título: Arquivo de consulta do tema Requisitos
 autor: Prof. José Luis Menegotto (UFRJ/POLI/DEG)
-data: 03/12/2026 11:26:07
+data: 10/12/2026 15:34:17
 ---
 ```yaml
 
 Ontologia:
   Informação:
-          Autor: "Prof. José Luis Menegotto DEG/POLI/UFRJ"
-          Organização: "Escola Politécnica da UFRJ"
-          DataHora: "03/12/2026 11:22:15"
-          Explicação: "Formalizar conceitos de elementos de Requisitos do Projeto."
-          Explicación: "Formalizar los conceptos de los elementos de Requisitos del Proyecto."
-          Explanation: "Formalizar los conceptos de los elementos de Requisitos del Proyecto."
+          DataHora: "10/12/2026 15:29:54"
+          Projeto-Cidade: "Rio de Janeiro"
+          Projeto-Endereço: "Athos da Silveira Ramos 149"
+          Projeto-Prédio: "Centro de Tecnologia"
+          Projeto-Tipo: "Universidade"
+          Projeto-Organização: "Escola Politécnica da UFRJ"
+          Autor: "Prof. José Luis Menegotto - DEG/POLI/UFRJ"
 
   Classes:
     - Classe: Erro
