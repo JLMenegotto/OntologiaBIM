@@ -2,18 +2,19 @@
 type: Fabricantes
 título: Arquivo de consulta do tema Fabricantes
 autor: Prof. José Luis Menegotto (UFRJ/POLI/DEG)
-data: 03/12/2026 11:26:40
+data: 10/12/2026 15:33:41
 ---
 ```yaml
 
 Ontologia:
   Informação:
-          Autor: "Prof. José Luis Menegotto DEG/POLI/UFRJ"
-          Organização: "Escola Politécnica da UFRJ"
-          DataHora: "03/12/2026 11:21:37"
-          Explicação: "Formalizar dados de fabricantes e fornecedores de produtos para a construção"
-          Explicación: "Formalizar los datos sobre fabricantes y proveedores de productos de construcción"
-          Explanation: "Formalize data on manufacturers and suppliers of construction products"
+          DataHora: "10/12/2026 15:29:15"
+          Projeto-Cidade: "Rio de Janeiro"
+          Projeto-Endereço: "Athos da Silveira Ramos 149"
+          Projeto-Prédio: "Centro de Tecnologia"
+          Projeto-Tipo: "Universidade"
+          Projeto-Organização: "Escola Politécnica da UFRJ"
+          Autor: "Prof. José Luis Menegotto - DEG/POLI/UFRJ"
 
   Classes:
     - Classe: Erro
