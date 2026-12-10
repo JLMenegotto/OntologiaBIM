@@ -2,18 +2,19 @@
 type: Paisagismo
 título: Arquivo de consulta do tema Paisagismo
 autor: Prof. José Luis Menegotto (UFRJ/POLI/DEG)
-data: 03/12/2026 10:41:14
+data: 10/12/2026 13:43:41
 ---
 ```yaml
 
 Ontologia:
   Informação:
-          Autor: "Prof. José Luis Menegotto DEG/POLI/UFRJ"
-          Organização: "Escola Politécnica da UFRJ"
-          DataHora: "03/12/2026 10:39:38"
-          Explicação: "Formalizar conceitos de elementos de vegetação e paisagismo."
-          Explicación: "Formalizar los conceptos de vegetación y elementos de paisajismo."
-          Explanation: "Formalize the concepts of vegetation and elements of landscaping."
+          DataHora: "10/12/2026 13:40:32"
+          Projeto-Cidade: "Rio de Janeiro"
+          Projeto-Endereço: "Athos da Silveira Ramos 149"
+          Projeto-Prédio: "Centro de Tecnologia"
+          Projeto-Tipo: "Universidade"
+          Projeto-Organização: "Escola Politécnica da UFRJ"
+          Autor: "Prof. José Luis Menegotto - DEG/POLI/UFRJ"
 
   Classes:
     - Classe: Erro
