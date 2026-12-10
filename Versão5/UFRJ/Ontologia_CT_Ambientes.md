@@ -2,18 +2,19 @@
 type: CT_Ambientes
 título: Arquivo de consulta do tema CT_Ambientes
 autor: Prof. José Luis Menegotto (UFRJ/POLI/DEG)
-data: 03/12/2026 11:25:45
+data: 10/12/2026 15:33:51
 ---
 ```yaml
 
 Ontologia:
   Informação:
+          DataHora: "10/12/2026 15:31:23"
+          Projeto-Cidade: "Rio de Janeiro"
+          Projeto-Endereço: "Athos da Silveira Ramos 149"
+          Projeto-Prédio: "Centro de Tecnologia"
+          Projeto-Tipo: "Universidade"
+          Projeto-Organização: "Escola Politécnica da UFRJ"
           Autor: "Prof. José Luis Menegotto - DEG/POLI/UFRJ"
-          Organização: "Escola Politécnica da UFRJ"
-          DataHora: "03/12/2026 11:23:44"
-          Explicação: "Formalizar elementos do projeto BIM. Unidades_Funcionais Zonas e Ambientes. Ambientes do Centro de Tecnologia da UFRJ"
-          Explicación: "Formalizar elementos del proyecto BIM. Unidades_Funcionales Zonas y Ambientes. Ambientes del Centro Tecnológico de la UFRJ"
-          Explanation: "Formalize elements of the BIM project. Unidades_Funcionais Zones and Environments. Environments of the UFRJ Technology Center"
 
   Classes:
     - Classe: Erro
