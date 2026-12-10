@@ -94,9 +94,9 @@ O botão <b>Modelo</b> está reservado para a função que extrairá a imagem on
 |  16 __ \\ARQ\\Ontologia_Drones                 |  43 __ \\SUS\\Ontologia_SomaSUS_2Q     |
 |  17 __ \\ARQ\\Ontologia_Paisagismo             |  44 __ \\SUS\\Ontologia_SomaSUS_4AU    |
 |  18 __ \\BIM\\Ontologia_IDS                    |  45 __ \\SUS\\Ontologia_SomaSUS_5I     |
-|  19 __ \\BIM\\Ontologia_Ifc_4x3                |  46 __ \\UFRJ\\Ontologia_CT_Ambientes  |
-|  20 __ \\BRASIL\\Ontologia_Brasil              |  47 __ \\UFRJ\\Ontologia_CT_Codigos    |
-|  21 __ \\BRASIL\\Ontologia_Brasil_Meteorologia |  46 __ \\UFRJ\\Ontologia_CT_Codigos    |
+|  19 __ \\BIM\\Ontologia_Ifc_4x3                |  46 __ \\UFRJ\\Ontologia_CT_Codigos    |
+|  20 __ \\BRASIL\\Ontologia_Brasil              |  47 __ \\UFRJ\\Ontologia_CT_Ambientes  |
+|  21 __ \\BRASIL\\Ontologia_Brasil_Meteorologia |                                        |
 |  22 __ \\BRASIL\\Ontologia_Brasil_MG           |                                        |
 |  23 __ \\BRASIL\\Ontologia_Brasil_RJ           |                                        |
 |  24 __ \\BRASIL\\Ontologia_Brasil_SP           |                                        |
