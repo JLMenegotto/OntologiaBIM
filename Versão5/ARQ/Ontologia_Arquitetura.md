@@ -2,18 +2,19 @@
 type: Arquitetura
 título: Arquivo de consulta do tema Arquitetura
 autor: Prof. José Luis Menegotto (UFRJ/POLI/DEG)
-data: 03/12/2026 10:41:31
+data: 10/12/2026 13:43:03
 ---
 ```yaml
 
 Ontologia:
   Informação:
+          DataHora: "10/12/2026 13:39:48"
+          Projeto-Cidade: "Rio de Janeiro"
+          Projeto-Endereço: "Athos da Silveira Ramos 149"
+          Projeto-Prédio: "Centro de Tecnologia"
+          Projeto-Tipo: "Universidade"
+          Projeto-Organização: "Escola Politécnica da UFRJ"
           Autor: "Prof. José Luis Menegotto - DEG/POLI/UFRJ"
-          Organização: "Escola Politécnica da UFRJ"
-          DataHora: "03/12/2026 10:38:52"
-          Explicação: "Formalizar elementos de arquitetura - Pisos - Paredes - Divisórias e Tetos em projeto BIM. Ontologia orientativa da relação de correspondência entre Classes IFC e categorias Revit."
-          Explicación: "Formalizar los elementos arquitectónicos - Suelos - Paredes - Tabiques y techos en el proyecto BIM. Ontología guía de la relación de correspondencia entre las Clases IFC y las categorías Revit."
-          Explanation: "Formalize architectural elements - Floors - Walls - Partitions and Ceilings in BIM project. Guiding ontology of the correspondence relationship between IFC Classes and Revit categories."
 
   Classes:
     - Classe: Erro
