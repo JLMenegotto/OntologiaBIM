@@ -2,18 +2,19 @@
 type: Infraestrutura
 título: Arquivo de consulta do tema Infraestrutura
 autor: Prof. José Luis Menegotto (UFRJ/POLI/DEG)
-data: 03/12/2026 11:27:02
+data: 10/12/2026 15:25:07
 ---
 ```yaml
 
 Ontologia:
   Informação:
-          Autor: "Prof. José Luis Menegotto DEG/POLI/UFRJ"
-          Organização: "Escola Politécnica da UFRJ"
-          DataHora: "03/12/2026 11:20:06"
-          Explicação: "Formalizar conceitos de elementos de infraestrutura."
-          Explicación: "Formalizar conceptos de elementos de infraestrutura."
-          Explanation: "Formalize concepts of infrastructure elements."
+          DataHora: "10/12/2026 15:22:36"
+          Projeto-Cidade: "Rio de Janeiro"
+          Projeto-Endereço: "Athos da Silveira Ramos 149"
+          Projeto-Prédio: "Centro de Tecnologia"
+          Projeto-Tipo: "Universidade"
+          Projeto-Organização: "Escola Politécnica da UFRJ"
+          Autor: "Prof. José Luis Menegotto - DEG/POLI/UFRJ"
 
   Classes:
     - Classe: Erro
