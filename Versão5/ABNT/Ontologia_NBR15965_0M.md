@@ -2,14 +2,14 @@
 type: NBR15965_0M
 título: Arquivo de consulta do tema NBR15965_0M
 autor: Prof. José Luis Menegotto (UFRJ/POLI/DEG)
-data: 10/12/2026 6:07:13
+data: 10/12/2026 7:15:02
 ---
 ```yaml
 
 Ontologia:
   Informação:
-          DataHora: "10/12/2026 6:06:00"
-          Prédio: "CT"
+          DataHora: "10/12/2026 7:13:39"
+          Projeto-Cidade: "Rio de Janeiro"
           Fonte-Brasil-03: "https://www.gov.br/fazenda/pt-br/acesso-a-informacao/acoes-e-programas/transformacao-ecologica/transformacao-ecologica"
           Fonte-Vegetação-05: "https://www.gov.br/inpa/pt-br/Pesquisa/colecoes/botanica"
           Fonte-Vegetação-06: "https://botanicasaopaulo.org"
