@@ -2,13 +2,13 @@
 type: NBR15965_0P
 título: Arquivo de consulta do tema NBR15965_0P
 autor: Prof. José Luis Menegotto (UFRJ/POLI/DEG)
-data: 10/12/2026 14:10:24
+data: 11/12/2026 10:27:37
 ---
 ```yaml
 
 Ontologia:
   Informação:
-          DataHora: "10/12/2026 14:05:12"
+          DataHora: "11/12/2026 10:26:26"
           Projeto-Cidade: "Rio de Janeiro"
           Projeto-Endereço: "Athos da Silveira Ramos 149"
           Projeto-Prédio: "Centro de Tecnologia"
@@ -6399,7 +6399,7 @@ Ontologia:
           parte: "Parte 2"
           tema: "Propriedades"
           subtema: "Dimensionais"
-          descrição: "Diámetro intemo"
+          descrição: "Diâmetro intemo"
 
     - Indivíduo:
         nome: 0P.50.40.07
@@ -6410,7 +6410,7 @@ Ontologia:
           parte: "Parte 2"
           tema: "Propriedades"
           subtema: "Dimensionais"
-          descrição: "Diámetro extemo"
+          descrição: "Diâmetro extemo"
 
     - Indivíduo:
         nome: 0P.50.40.08
