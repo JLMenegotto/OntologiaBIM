@@ -16,7 +16,7 @@
 	  bim:Info "RaizProp: BIMProp"@pt ;
 	  bim:Info "RaizData: BIMData"@pt ;
 	  bim:Info "URI: https://github.com/JLMenegotto/RepoOnto#"@pt ;
-	  bim:Info "DataHora: 12/12/2026 7:46:49"@pt ;
+	  bim:Info "DataHora: 12/12/2026 10:35:28"@pt ;
 	  bim:Projeto "Projeto-Cidade: Rio de Janeiro"@pt ;
 	  bim:Projeto "Projeto-Endereço: Athos da Silveira Ramos 149"@pt ;
 	  bim:Projeto "Projeto-Prédio: Centro de Tecnologia"@pt ;
@@ -60,7 +60,7 @@
 	  bim:Norma "Norma-Explicação: Formaliza a Norma brasileira NBR15965 no domínio do Sistema de classificação ABNT da construção."@pt ;
 	  bim:Norma "Norma-Explicación: Formaliza el NBR15965 Estándar Brasileño en el ámbito del sistema de clasificación ABNT para la construcción."@es ;
 	  bim:Norma "Norma-Explanation: Formalizes the Brazilian Standard NBR15965 in the field of the ABNT classification system for construction."@en ;
-	  bim:Norma "Norma-DataHora: 12/12/2026 7:46:49"@pt .
+	  bim:Norma "Norma-DataHora: 12/12/2026 10:35:28"@pt .
 
 rdf:PlainLiteral        rdf:type  rdfs:Datatype .
 rdfs:Literal            rdf:type  rdfs:Datatype .
@@ -14042,6 +14042,72 @@ bim:arquivado.em   rdf:type  owl:DatatypeProperty ;
                     bim:Ação                "Ação de arquivar" ; 
                     bim:Definição           "Declara a data de arquivamento do projeto, do teste ou de qualquer alteração / modificação realizada."@pt ; 
                     bim:Definición          "Declara la fecha de archivamiento del proyecto, de la prueba o de cualquier alteracion / modificación concretizada."@es ; bim:Definition          "Declare the filing date of the project, the test, or any completed alteration/modification."@en ; . 
+
+
+bim:p.arborizar   rdf:type  owl:ObjectProperty ; 
+                    rdfs:subPropertyOf      bim:BIMProp ; . 
+
+
+bim:é.plantada.com   rdf:type  owl:ObjectProperty ; 
+                    rdfs:subPropertyOf      bim:p.arborizar ; 
+                    rdfs:domain             bim:BIM ; 
+                    rdfs:label              "Propriedade destinada a arborizar: é.plantada.com" ; 
+                    bim:Chave               "d.arborizar.130" ; 
+                    bim:Ação                "Ação de arborizar" ; 
+                    bim:Definição           "Declara com qual elemento vegetal é plantada uma composição paisagística ou área verde."@pt ; 
+                    bim:Definición          "Declara qué elemento vegetal se utiliza para plantar una composición paisajística o una zona verde."@es ; bim:Definition          "Declare which plant element is used to plant a landscape composition or green area."@en ; 
+                    bim:CatRevit            "[ OST_Planting : OST_PlantingHiddenLines : OST_Floors ]" ; 
+                    bim:ClasseIfc           "[ IfcPlant ]" ; 
+                    owl:equivalentProperty  bim:é.plantado.com ; . 
+
+
+bim:d.arborizar   rdf:type  owl:DatatypeProperty ; 
+                    rdfs:subPropertyOf      bim:BIMData ; . 
+
+
+bim:plantada.com   rdf:type  owl:DatatypeProperty ; 
+                    rdfs:subPropertyOf      bim:d.arborizar ; 
+                    rdfs:range               [rdf:type rdfs:Datatype ; owl:unionOf ( rdfs:Literalxsd:string) ]  ; 
+                    rdfs:label              " [rdf:type rdfs:Datatype ; owl:unionOf ( Dado para arborizar: plantada.com -- Formatado como (rdfs:Literalxsd:string)) ] " ; 
+                    bim:Chave               "d.arborizar.130" ; 
+                    bim:Ação                "Ação de arborizar" ; 
+                    bim:Definição           "Declara com qual elemento vegetal é plantada uma composição paisagística ou área verde."@pt ; 
+                    bim:Definición          "Declara qué elemento vegetal se utiliza para plantar una composición paisajística o una zona verde."@es ; bim:Definition          "Declare which plant element is used to plant a landscape composition or green area."@en ; 
+                    bim:CatRevit            "[ OST_Planting : OST_PlantingHiddenLines : OST_Floors ]" ; 
+                    bim:ClasseIfc           "[ IfcPlant ]" ; . 
+
+
+bim:p.arborizar   rdf:type  owl:ObjectProperty ; 
+                    rdfs:subPropertyOf      bim:BIMProp ; . 
+
+
+bim:é.plantado.com   rdf:type  owl:ObjectProperty ; 
+                    rdfs:subPropertyOf      bim:p.arborizar ; 
+                    rdfs:domain             bim:BIM ; 
+                    rdfs:label              "Propriedade destinada a arborizar: é.plantado.com" ; 
+                    bim:Chave               "d.arborizar.131" ; 
+                    bim:Ação                "Ação de arborizar" ; 
+                    bim:Definição           "Declara com qual elemento vegetal é plantada uma composição paisagística ou área verde."@pt ; 
+                    bim:Definición          "Declara qué elemento vegetal se utiliza para plantar una composición paisajística o una zona verde."@es ; bim:Definition          "Declare which plant element is used to plant a landscape composition or green area."@en ; 
+                    bim:CatRevit            "[ OST_Planting : OST_PlantingHiddenLines : OST_Floors ]" ; 
+                    bim:ClasseIfc           "[ IfcPlant ]" ; 
+                    owl:equivalentProperty  bim:é.plantada.com ; . 
+
+
+bim:d.arborizar   rdf:type  owl:DatatypeProperty ; 
+                    rdfs:subPropertyOf      bim:BIMData ; . 
+
+
+bim:plantado.com   rdf:type  owl:DatatypeProperty ; 
+                    rdfs:subPropertyOf      bim:d.arborizar ; 
+                    rdfs:range               [rdf:type rdfs:Datatype ; owl:unionOf ( rdfs:Literalxsd:string) ]  ; 
+                    rdfs:label              " [rdf:type rdfs:Datatype ; owl:unionOf ( Dado para arborizar: plantado.com -- Formatado como (rdfs:Literalxsd:string)) ] " ; 
+                    bim:Chave               "d.arborizar.131" ; 
+                    bim:Ação                "Ação de arborizar" ; 
+                    bim:Definição           "Declara com qual elemento vegetal é plantada uma composição paisagística ou área verde."@pt ; 
+                    bim:Definición          "Declara qué elemento vegetal se utiliza para plantar una composición paisajística o una zona verde."@es ; bim:Definition          "Declare which plant element is used to plant a landscape composition or green area."@en ; 
+                    bim:CatRevit            "[ OST_Planting : OST_PlantingHiddenLines : OST_Floors ]" ; 
+                    bim:ClasseIfc           "[ IfcPlant ]" ; . 
 
 
 bim:p.armazenar   rdf:type  owl:ObjectProperty ; 
@@ -59734,5 +59800,5 @@ bim:zona.pública   rdf:type  owl:DatatypeProperty ;
 
 #################################################################
 ##  Fim da Ontologia NBR15965_2Q
-##  Criada em 12/12/2026 7:46:53
+##  Criada em 12/12/2026 10:35:31
 #################################################################
