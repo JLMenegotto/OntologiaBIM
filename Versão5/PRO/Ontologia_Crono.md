@@ -2,13 +2,13 @@
 type: Crono
 título: Arquivo de consulta do tema Crono
 autor: Prof. José Luis Menegotto (UFRJ/POLI/DEG)
-data: 12/12/2026 7:08:20
+data: 12/12/2026 7:56:48
 ---
 ```yaml
 
 Ontologia:
   Informação:
-          DataHora: "12/12/2026 7:02:09"
+          DataHora: "12/12/2026 7:50:22"
           Projeto-Cidade: "Rio de Janeiro"
           Projeto-Endereço: "Athos da Silveira Ramos 149"
           Projeto-Prédio: "Centro de Tecnologia"
