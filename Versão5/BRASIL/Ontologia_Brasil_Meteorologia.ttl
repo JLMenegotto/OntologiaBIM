@@ -16,7 +16,7 @@
 	  bim:Info "RaizProp: BIMProp"@pt ;
 	  bim:Info "RaizData: BIMData"@pt ;
 	  bim:Info "URI: https://github.com/JLMenegotto/RepoOnto#"@pt ;
-	  bim:Info "DataHora: 12/12/2026 7:48:14"@pt ;
+	  bim:Info "DataHora: 12/12/2026 10:36:50"@pt ;
 	  bim:Projeto "Projeto-Cidade: Rio de Janeiro"@pt ;
 	  bim:Projeto "Projeto-Endereço: Athos da Silveira Ramos 149"@pt ;
 	  bim:Projeto "Projeto-Prédio: Centro de Tecnologia"@pt ;
@@ -50,7 +50,7 @@
 	  bim:Fonte "Fonte-ANAC: https://www.anac.gov.br/"@pt ;
 	  bim:Ontologia "Ontologia-Tema: Estações_Meteorológicas_Brasil"@pt ;
 	  bim:Ontologia "Ontologia-Autor: Prof. José Luis Menegotto - DEG/POLI/UFRJ"@pt ;
-	  bim:Ontologia "Ontologia-DataHora: 12/12/2026 7:48:15"@pt ;
+	  bim:Ontologia "Ontologia-DataHora: 12/12/2026 10:36:50"@pt ;
 	  bim:Ontologia "Ontologia-Advertência: A Portaria DECEA Nº283/SNOT, de13 de Junho de 2023. Protocolo COMAER nº 67600.012216/2022-43 define os procedimentos técnicos para a Instalação de Estações Meteorológicas de Superfície e de Altitude."@pt ;
 	  bim:Ontologia "Ontologia-Aviso: Ordenanza DECEA nº 283/SNOT, de fecha 13 de junio de 2023. El Protocolo COMAER nº 67600.012216/2022-43 define los procedimientos técnicos para la instalación de estaciones meteorológicas de superficie y altitud."@es ;
 	  bim:Ontologia "Ontologia-Alert: DECEA Ordinance No. 283/SNOT, dated June 13, 2023. COMAER Protocol No. 67600.012216/2022-43 defines the technical procedures for the Installation of Surface and Altitude Meteorological Stations."@en ;
@@ -21129,6 +21129,72 @@ bim:arquivado.em   rdf:type  owl:DatatypeProperty ;
                     bim:Ação                "Ação de arquivar" ; 
                     bim:Definição           "Declara a data de arquivamento do projeto, do teste ou de qualquer alteração / modificação realizada."@pt ; 
                     bim:Definición          "Declara la fecha de archivamiento del proyecto, de la prueba o de cualquier alteracion / modificación concretizada."@es ; bim:Definition          "Declare the filing date of the project, the test, or any completed alteration/modification."@en ; . 
+
+
+bim:p.arborizar   rdf:type  owl:ObjectProperty ; 
+                    rdfs:subPropertyOf      bim:BIMProp ; . 
+
+
+bim:é.plantada.com   rdf:type  owl:ObjectProperty ; 
+                    rdfs:subPropertyOf      bim:p.arborizar ; 
+                    rdfs:domain             bim:BIM ; 
+                    rdfs:label              "Propriedade destinada a arborizar: é.plantada.com" ; 
+                    bim:Chave               "d.arborizar.130" ; 
+                    bim:Ação                "Ação de arborizar" ; 
+                    bim:Definição           "Declara com qual elemento vegetal é plantada uma composição paisagística ou área verde."@pt ; 
+                    bim:Definición          "Declara qué elemento vegetal se utiliza para plantar una composición paisajística o una zona verde."@es ; bim:Definition          "Declare which plant element is used to plant a landscape composition or green area."@en ; 
+                    bim:CatRevit            "[ OST_Planting : OST_PlantingHiddenLines : OST_Floors ]" ; 
+                    bim:ClasseIfc           "[ IfcPlant ]" ; 
+                    owl:equivalentProperty  bim:é.plantado.com ; . 
+
+
+bim:d.arborizar   rdf:type  owl:DatatypeProperty ; 
+                    rdfs:subPropertyOf      bim:BIMData ; . 
+
+
+bim:plantada.com   rdf:type  owl:DatatypeProperty ; 
+                    rdfs:subPropertyOf      bim:d.arborizar ; 
+                    rdfs:range               [rdf:type rdfs:Datatype ; owl:unionOf ( rdfs:Literalxsd:string) ]  ; 
+                    rdfs:label              " [rdf:type rdfs:Datatype ; owl:unionOf ( Dado para arborizar: plantada.com -- Formatado como (rdfs:Literalxsd:string)) ] " ; 
+                    bim:Chave               "d.arborizar.130" ; 
+                    bim:Ação                "Ação de arborizar" ; 
+                    bim:Definição           "Declara com qual elemento vegetal é plantada uma composição paisagística ou área verde."@pt ; 
+                    bim:Definición          "Declara qué elemento vegetal se utiliza para plantar una composición paisajística o una zona verde."@es ; bim:Definition          "Declare which plant element is used to plant a landscape composition or green area."@en ; 
+                    bim:CatRevit            "[ OST_Planting : OST_PlantingHiddenLines : OST_Floors ]" ; 
+                    bim:ClasseIfc           "[ IfcPlant ]" ; . 
+
+
+bim:p.arborizar   rdf:type  owl:ObjectProperty ; 
+                    rdfs:subPropertyOf      bim:BIMProp ; . 
+
+
+bim:é.plantado.com   rdf:type  owl:ObjectProperty ; 
+                    rdfs:subPropertyOf      bim:p.arborizar ; 
+                    rdfs:domain             bim:BIM ; 
+                    rdfs:label              "Propriedade destinada a arborizar: é.plantado.com" ; 
+                    bim:Chave               "d.arborizar.131" ; 
+                    bim:Ação                "Ação de arborizar" ; 
+                    bim:Definição           "Declara com qual elemento vegetal é plantada uma composição paisagística ou área verde."@pt ; 
+                    bim:Definición          "Declara qué elemento vegetal se utiliza para plantar una composición paisajística o una zona verde."@es ; bim:Definition          "Declare which plant element is used to plant a landscape composition or green area."@en ; 
+                    bim:CatRevit            "[ OST_Planting : OST_PlantingHiddenLines : OST_Floors ]" ; 
+                    bim:ClasseIfc           "[ IfcPlant ]" ; 
+                    owl:equivalentProperty  bim:é.plantada.com ; . 
+
+
+bim:d.arborizar   rdf:type  owl:DatatypeProperty ; 
+                    rdfs:subPropertyOf      bim:BIMData ; . 
+
+
+bim:plantado.com   rdf:type  owl:DatatypeProperty ; 
+                    rdfs:subPropertyOf      bim:d.arborizar ; 
+                    rdfs:range               [rdf:type rdfs:Datatype ; owl:unionOf ( rdfs:Literalxsd:string) ]  ; 
+                    rdfs:label              " [rdf:type rdfs:Datatype ; owl:unionOf ( Dado para arborizar: plantado.com -- Formatado como (rdfs:Literalxsd:string)) ] " ; 
+                    bim:Chave               "d.arborizar.131" ; 
+                    bim:Ação                "Ação de arborizar" ; 
+                    bim:Definição           "Declara com qual elemento vegetal é plantada uma composição paisagística ou área verde."@pt ; 
+                    bim:Definición          "Declara qué elemento vegetal se utiliza para plantar una composición paisajística o una zona verde."@es ; bim:Definition          "Declare which plant element is used to plant a landscape composition or green area."@en ; 
+                    bim:CatRevit            "[ OST_Planting : OST_PlantingHiddenLines : OST_Floors ]" ; 
+                    bim:ClasseIfc           "[ IfcPlant ]" ; . 
 
 
 bim:p.armazenar   rdf:type  owl:ObjectProperty ; 
@@ -67089,5 +67155,5 @@ bim:zona.pública   rdf:type  owl:DatatypeProperty ;
 
 #################################################################
 ##  Fim da Ontologia Brasil_Meteorologia
-##  Criada em 12/12/2026 7:48:19
+##  Criada em 12/12/2026 10:36:54
 #################################################################
