@@ -16,7 +16,7 @@
 	  bim:Info "RaizProp: BIMProp"@pt ;
 	  bim:Info "RaizData: BIMData"@pt ;
 	  bim:Info "URI: https://github.com/JLMenegotto/RepoOnto#"@pt ;
-	  bim:Info "DataHora: 12/12/2026 7:03:00"@pt ;
+	  bim:Info "DataHora: 12/12/2026 7:51:12"@pt ;
 	  bim:Projeto "Projeto-Cidade: Rio de Janeiro"@pt ;
 	  bim:Projeto "Projeto-Endereço: Athos da Silveira Ramos 149"@pt ;
 	  bim:Projeto "Projeto-Prédio: Centro de Tecnologia"@pt ;
@@ -50,7 +50,7 @@
 	  bim:Fonte "Fonte-ANAC: https://www.anac.gov.br/"@pt ;
 	  bim:Ontologia "Ontologia-Tema: SomaSUS_Equipamentos"@pt ;
 	  bim:Ontologia "Ontologia-Autor: Prof. José Luis Menegotto - DEG/POLI/UFRJ"@pt ;
-	  bim:Ontologia "Ontologia-DataHora: 12/12/2026 7:03:00"@pt ;
+	  bim:Ontologia "Ontologia-DataHora: 12/12/2026 7:51:12"@pt ;
 	  bim:Ontologia "Ontologia-Advertência: Equipamentos do Caderno SomaSUS elaborado pelo Sistema Único de Saúde."@pt ;
 	  bim:Ontologia "Ontologia-Aviso: Equipamiento del Cuaderno SomaSUS preparado por el Sistema Unificado de Salud."@es ;
 	  bim:Ontologia "Ontologia-Alert: Equipment from the SomaSUS Notebook prepared by the Unified Health System."@en ;
@@ -27996,9 +27996,10 @@ bim:é.awp   rdf:type  owl:ObjectProperty ;
                     rdfs:label              "Propriedade destinada a empacotar: é.awp" ; 
                     bim:Chave               "d.empacotar.100" ; 
                     bim:Ação                "Ação de empacotar" ; 
-                    bim:Definição           "Declara o código de um AWP (Advanced Work Packaging)."@pt ; 
-                    bim:Definición          "Declara el código de un AWP (Advanced Work Packaging)."@es ; bim:Definition          "Declares the code of an AWP (Advanced Work Packaging)."@en ; 
+                    bim:Definição           "Declara o código de um AWP (Advanced Work Packaging). Deve ser estável ao longo do tempo, legível para humanos, utilizável em integrações e alinhado aos processos da organização. "@pt ; 
+                    bim:Definición          "Declara el código de un AWP (Advanced Work Packaging). Debe ser estable a lo largo del tiempo, legible para humanos, utilizable en integraciones y alineado con los procesos organizativos."@es ; bim:Definition          "Declares the code of an AWP (Advanced Work Packaging). It must be stable over time, human-readable, usable in integrations, and aligned with organizational processes."@en ; 
                     bim:ClasseIfc           "[ IfcPerson.Identification : IfcTask.Identification : IfcTask.Status ]" ; 
+                    rdf:type                owl:FunctionalProperty ; 
                     owl:equivalentProperty  bim:é.awp.código ; . 
 
 
@@ -28009,11 +28010,12 @@ bim:d.empacotar   rdf:type  owl:DatatypeProperty ;
 bim:awp   rdf:type  owl:DatatypeProperty ; 
                     rdfs:subPropertyOf      bim:d.empacotar ; 
                     rdfs:range               [rdf:type rdfs:Datatype ; owl:unionOf ( rdfs:Literalxsd:string) ]  ; 
+                    rdf:type                owl:FunctionalProperty ; 
                     rdfs:label              " [rdf:type rdfs:Datatype ; owl:unionOf ( Dado para empacotar: awp -- Formatado como (rdfs:Literalxsd:string)) ] " ; 
                     bim:Chave               "d.empacotar.100" ; 
                     bim:Ação                "Ação de empacotar" ; 
-                    bim:Definição           "Declara o código de um AWP (Advanced Work Packaging)."@pt ; 
-                    bim:Definición          "Declara el código de un AWP (Advanced Work Packaging)."@es ; bim:Definition          "Declares the code of an AWP (Advanced Work Packaging)."@en ; 
+                    bim:Definição           "Declara o código de um AWP (Advanced Work Packaging). Deve ser estável ao longo do tempo, legível para humanos, utilizável em integrações e alinhado aos processos da organização. "@pt ; 
+                    bim:Definición          "Declara el código de un AWP (Advanced Work Packaging). Debe ser estable a lo largo del tiempo, legible para humanos, utilizable en integraciones y alineado con los procesos organizativos."@es ; bim:Definition          "Declares the code of an AWP (Advanced Work Packaging). It must be stable over time, human-readable, usable in integrations, and aligned with organizational processes."@en ; 
                     bim:ClasseIfc           "[ IfcPerson.Identification : IfcTask.Identification : IfcTask.Status ]" ; . 
 
 
@@ -28027,10 +28029,11 @@ bim:é.awp.área   rdf:type  owl:ObjectProperty ;
                     rdfs:label              "Propriedade destinada a empacotar: é.awp.área" ; 
                     bim:Chave               "d.empacotar.102" ; 
                     bim:Ação                "Ação de empacotar" ; 
-                    bim:Definição           "Declara uma macrozona ou área para gestionar e coordenar as atividades definidas no AWP."@pt ; 
-                    bim:Definición          "Declara una macrozona o área para gestionar y coordinar las actividades definidas en el AWP."@es ; bim:Definition          "Declares a macrozone or area to manage and coordinate the activities defined in the AWP."@en ; 
+                    bim:Definição           "Declara a identificação de uma macrozona ou área para gestionar e coordenar as atividades definidas no AWP (É recomendável alinhar o código da zona aos códigos dos pacotes)."@pt ; 
+                    bim:Definición          "Declara la identificación de una macrozona o área para gestionar y coordinar las actividades definidas en el AWP (se recomienda alinear el código de zona con los códigos de paquetes)."@es ; bim:Definition          "Declares the identification of a macrozone or area to manage and coordinate the activities defined in the AWP (It is recommended to align the zone code with the packet codes)."@en ; 
                     bim:CatRevit            "[ OST_Rooms : OST_MEPSpaces : OST_MEPZone ]" ; 
                     bim:ClasseIfc           "[ IfcPerson.Identification : IfcTask.Identification : IfcTask.Status : IfcSpace : IfcOccupant : IfcZone ]" ; 
+                    rdf:type                owl:FunctionalProperty ; 
                     owl:equivalentProperty  bim:é.awp.cwa ; . 
 
 
@@ -28041,11 +28044,12 @@ bim:d.empacotar   rdf:type  owl:DatatypeProperty ;
 bim:awp.área   rdf:type  owl:DatatypeProperty ; 
                     rdfs:subPropertyOf      bim:d.empacotar ; 
                     rdfs:range               [rdf:type rdfs:Datatype ; owl:unionOf ( rdfs:Literalxsd:string) ]  ; 
+                    rdf:type                owl:FunctionalProperty ; 
                     rdfs:label              " [rdf:type rdfs:Datatype ; owl:unionOf ( Dado para empacotar: awp.área -- Formatado como (rdfs:Literalxsd:string)) ] " ; 
                     bim:Chave               "d.empacotar.102" ; 
                     bim:Ação                "Ação de empacotar" ; 
-                    bim:Definição           "Declara uma macrozona ou área para gestionar e coordenar as atividades definidas no AWP."@pt ; 
-                    bim:Definición          "Declara una macrozona o área para gestionar y coordinar las actividades definidas en el AWP."@es ; bim:Definition          "Declares a macrozone or area to manage and coordinate the activities defined in the AWP."@en ; 
+                    bim:Definição           "Declara a identificação de uma macrozona ou área para gestionar e coordenar as atividades definidas no AWP (É recomendável alinhar o código da zona aos códigos dos pacotes)."@pt ; 
+                    bim:Definición          "Declara la identificación de una macrozona o área para gestionar y coordinar las actividades definidas en el AWP (se recomienda alinear el código de zona con los códigos de paquetes)."@es ; bim:Definition          "Declares the identification of a macrozone or area to manage and coordinate the activities defined in the AWP (It is recommended to align the zone code with the packet codes)."@en ; 
                     bim:CatRevit            "[ OST_Rooms : OST_MEPSpaces : OST_MEPZone ]" ; 
                     bim:ClasseIfc           "[ IfcPerson.Identification : IfcTask.Identification : IfcTask.Status : IfcSpace : IfcOccupant : IfcZone ]" ; . 
 
@@ -28060,9 +28064,10 @@ bim:é.awp.código   rdf:type  owl:ObjectProperty ;
                     rdfs:label              "Propriedade destinada a empacotar: é.awp.código" ; 
                     bim:Chave               "d.empacotar.105" ; 
                     bim:Ação                "Ação de empacotar" ; 
-                    bim:Definição           "Declara o código de um AWP (Advanced Work Packaging)."@pt ; 
-                    bim:Definición          "Declara el código de un AWP (Advanced Work Packaging)."@es ; bim:Definition          "Declares the code of an AWP (Advanced Work Packaging)."@en ; 
+                    bim:Definição           "Declara o código de um AWP (Advanced Work Packaging). Deve ser estável ao longo do tempo, legível para humanos, utilizável em integrações e alinhado aos processos da organização. "@pt ; 
+                    bim:Definición          "Declara el código de un AWP (Advanced Work Packaging). Debe ser estable a lo largo del tiempo, legible para humanos, utilizable en integraciones y alineado con los procesos organizativos."@es ; bim:Definition          "Declares the code of an AWP (Advanced Work Packaging). It must be stable over time, human-readable, usable in integrations, and aligned with organizational processes."@en ; 
                     bim:ClasseIfc           "[ IfcPerson.Identification : IfcTask.Identification : IfcTask.Status ]" ; 
+                    rdf:type                owl:FunctionalProperty ; 
                     owl:equivalentProperty  bim:é.awp ; . 
 
 
@@ -28073,11 +28078,12 @@ bim:d.empacotar   rdf:type  owl:DatatypeProperty ;
 bim:awp.código   rdf:type  owl:DatatypeProperty ; 
                     rdfs:subPropertyOf      bim:d.empacotar ; 
                     rdfs:range               [rdf:type rdfs:Datatype ; owl:unionOf ( rdfs:Literalxsd:string) ]  ; 
+                    rdf:type                owl:FunctionalProperty ; 
                     rdfs:label              " [rdf:type rdfs:Datatype ; owl:unionOf ( Dado para empacotar: awp.código -- Formatado como (rdfs:Literalxsd:string)) ] " ; 
                     bim:Chave               "d.empacotar.105" ; 
                     bim:Ação                "Ação de empacotar" ; 
-                    bim:Definição           "Declara o código de um AWP (Advanced Work Packaging)."@pt ; 
-                    bim:Definición          "Declara el código de un AWP (Advanced Work Packaging)."@es ; bim:Definition          "Declares the code of an AWP (Advanced Work Packaging)."@en ; 
+                    bim:Definição           "Declara o código de um AWP (Advanced Work Packaging). Deve ser estável ao longo do tempo, legível para humanos, utilizável em integrações e alinhado aos processos da organização. "@pt ; 
+                    bim:Definición          "Declara el código de un AWP (Advanced Work Packaging). Debe ser estable a lo largo del tiempo, legible para humanos, utilizable en integraciones y alineado con los procesos organizativos."@es ; bim:Definition          "Declares the code of an AWP (Advanced Work Packaging). It must be stable over time, human-readable, usable in integrations, and aligned with organizational processes."@en ; 
                     bim:ClasseIfc           "[ IfcPerson.Identification : IfcTask.Identification : IfcTask.Status ]" ; . 
 
 
@@ -28091,10 +28097,11 @@ bim:é.awp.cwa   rdf:type  owl:ObjectProperty ;
                     rdfs:label              "Propriedade destinada a empacotar: é.awp.cwa" ; 
                     bim:Chave               "d.empacotar.106" ; 
                     bim:Ação                "Ação de empacotar" ; 
-                    bim:Definição           "Declara uma macrozona ou área para gestionar e coordenar as atividades definidas no AWP."@pt ; 
-                    bim:Definición          "Declara una macrozona o área para gestionar y coordinar las actividades definidas en el AWP."@es ; bim:Definition          "Declares a macrozone or area to manage and coordinate the activities defined in the AWP."@en ; 
+                    bim:Definição           "Declara a identificação de uma macrozona ou área para gestionar e coordenar as atividades definidas no AWP (É recomendável alinhar o código da zona aos códigos dos pacotes)."@pt ; 
+                    bim:Definición          "Declara la identificación de una macrozona o área para gestionar y coordinar las actividades definidas en el AWP (se recomienda alinear el código de zona con los códigos de paquetes)."@es ; bim:Definition          "Declares the identification of a macrozone or area to manage and coordinate the activities defined in the AWP (It is recommended to align the zone code with the packet codes)."@en ; 
                     bim:CatRevit            "[ OST_Rooms : OST_MEPSpaces : OST_MEPZone ]" ; 
                     bim:ClasseIfc           "[ IfcPerson.Identification : IfcTask.Identification : IfcTask.Status : IfcSpace : IfcOccupant : IfcZone ]" ; 
+                    rdf:type                owl:FunctionalProperty ; 
                     owl:equivalentProperty  bim:é.awp.área ; . 
 
 
@@ -28105,11 +28112,12 @@ bim:d.empacotar   rdf:type  owl:DatatypeProperty ;
 bim:awp.cwa   rdf:type  owl:DatatypeProperty ; 
                     rdfs:subPropertyOf      bim:d.empacotar ; 
                     rdfs:range               [rdf:type rdfs:Datatype ; owl:unionOf ( rdfs:Literalxsd:string) ]  ; 
+                    rdf:type                owl:FunctionalProperty ; 
                     rdfs:label              " [rdf:type rdfs:Datatype ; owl:unionOf ( Dado para empacotar: awp.cwa -- Formatado como (rdfs:Literalxsd:string)) ] " ; 
                     bim:Chave               "d.empacotar.106" ; 
                     bim:Ação                "Ação de empacotar" ; 
-                    bim:Definição           "Declara uma macrozona ou área para gestionar e coordenar as atividades definidas no AWP."@pt ; 
-                    bim:Definición          "Declara una macrozona o área para gestionar y coordinar las actividades definidas en el AWP."@es ; bim:Definition          "Declares a macrozone or area to manage and coordinate the activities defined in the AWP."@en ; 
+                    bim:Definição           "Declara a identificação de uma macrozona ou área para gestionar e coordenar as atividades definidas no AWP (É recomendável alinhar o código da zona aos códigos dos pacotes)."@pt ; 
+                    bim:Definición          "Declara la identificación de una macrozona o área para gestionar y coordinar las actividades definidas en el AWP (se recomienda alinear el código de zona con los códigos de paquetes)."@es ; bim:Definition          "Declares the identification of a macrozone or area to manage and coordinate the activities defined in the AWP (It is recommended to align the zone code with the packet codes)."@en ; 
                     bim:CatRevit            "[ OST_Rooms : OST_MEPSpaces : OST_MEPZone ]" ; 
                     bim:ClasseIfc           "[ IfcPerson.Identification : IfcTask.Identification : IfcTask.Status : IfcSpace : IfcOccupant : IfcZone ]" ; . 
 
@@ -28124,8 +28132,8 @@ bim:é.awp.frente.de.serviço   rdf:type  owl:ObjectProperty ;
                     rdfs:label              "Propriedade destinada a empacotar: é.awp.frente.de.serviço" ; 
                     bim:Chave               "d.empacotar.107" ; 
                     bim:Ação                "Ação de empacotar" ; 
-                    bim:Definição           "Declara o wfp (WorkFace Planning). Significa que a frente de trabalho está pronta para iniciar uma atividade em campo."@pt ; 
-                    bim:Definición          "Declara el wfp (WorkFace Planning). Significa que el frente de trabajo está listo para iniciar una actividad de campo."@es ; bim:Definition          "Declares the wfp (WorkFace Planning). Means the work front is ready to start a field activity."@en ; 
+                    bim:Definição           "Declara que a frente de trabalho está pronta para iniciar uma atividade em campo. WFP (WorkFace Planning). "@pt ; 
+                    bim:Definición          "Declara que el frente de trabajo está listo para iniciar una actividad de campo. WFP (WorkFace Planning)."@es ; bim:Definition          "Declares that the work front is ready to start a field activity. WFP (WorkFace Planning)."@en ; 
                     bim:ClasseIfc           "[ IfcPerson.Identification : IfcTask.Identification : IfcTask.Status ]" ; 
                     owl:equivalentProperty  bim:é.awp.frente.de.trabalho ; . 
 
@@ -28140,8 +28148,8 @@ bim:awp.frente.de.serviço   rdf:type  owl:DatatypeProperty ;
                     rdfs:label              " [rdf:type rdfs:Datatype ; owl:unionOf ( Dado para empacotar: awp.frente.de.serviço -- Formatado como (rdfs:Literalxsd:string)) ] " ; 
                     bim:Chave               "d.empacotar.107" ; 
                     bim:Ação                "Ação de empacotar" ; 
-                    bim:Definição           "Declara o wfp (WorkFace Planning). Significa que a frente de trabalho está pronta para iniciar uma atividade em campo."@pt ; 
-                    bim:Definición          "Declara el wfp (WorkFace Planning). Significa que el frente de trabajo está listo para iniciar una actividad de campo."@es ; bim:Definition          "Declares the wfp (WorkFace Planning). Means the work front is ready to start a field activity."@en ; 
+                    bim:Definição           "Declara que a frente de trabalho está pronta para iniciar uma atividade em campo. WFP (WorkFace Planning). "@pt ; 
+                    bim:Definición          "Declara que el frente de trabajo está listo para iniciar una actividad de campo. WFP (WorkFace Planning)."@es ; bim:Definition          "Declares that the work front is ready to start a field activity. WFP (WorkFace Planning)."@en ; 
                     bim:ClasseIfc           "[ IfcPerson.Identification : IfcTask.Identification : IfcTask.Status ]" ; . 
 
 
@@ -28155,8 +28163,8 @@ bim:é.awp.frente.de.serviço.pronta   rdf:type  owl:ObjectProperty ;
                     rdfs:label              "Propriedade destinada a empacotar: é.awp.frente.de.serviço.pronta" ; 
                     bim:Chave               "d.empacotar.108" ; 
                     bim:Ação                "Ação de empacotar" ; 
-                    bim:Definição           "Declara o wfp (WorkFace Planning). Significa que a frente de trabalho está pronta para iniciar uma atividade em campo."@pt ; 
-                    bim:Definición          "Declara el wfp (WorkFace Planning). Significa que el frente de trabajo está listo para iniciar una actividad de campo."@es ; bim:Definition          "Declares the wfp (WorkFace Planning). Means the work front is ready to start a field activity."@en ; 
+                    bim:Definição           "Declara que a frente de trabalho está pronta para iniciar uma atividade em campo. WFP (WorkFace Planning). "@pt ; 
+                    bim:Definición          "Declara que el frente de trabajo está listo para iniciar una actividad de campo. WFP (WorkFace Planning)."@es ; bim:Definition          "Declares that the work front is ready to start a field activity. WFP (WorkFace Planning)."@en ; 
                     bim:ClasseIfc           "[ IfcPerson.Identification : IfcTask.Identification : IfcTask.Status ]" ; 
                     owl:equivalentProperty  bim:é.awp.frente.de.trabalho ; . 
 
@@ -28171,8 +28179,8 @@ bim:awp.frente.de.serviço.pronta   rdf:type  owl:DatatypeProperty ;
                     rdfs:label              " [rdf:type rdfs:Datatype ; owl:unionOf ( Dado para empacotar: awp.frente.de.serviço.pronta -- Formatado como (rdfs:Literalxsd:string)) ] " ; 
                     bim:Chave               "d.empacotar.108" ; 
                     bim:Ação                "Ação de empacotar" ; 
-                    bim:Definição           "Declara o wfp (WorkFace Planning). Significa que a frente de trabalho está pronta para iniciar uma atividade em campo."@pt ; 
-                    bim:Definición          "Declara el wfp (WorkFace Planning). Significa que el frente de trabajo está listo para iniciar una actividad de campo."@es ; bim:Definition          "Declares the wfp (WorkFace Planning). Means the work front is ready to start a field activity."@en ; 
+                    bim:Definição           "Declara que a frente de trabalho está pronta para iniciar uma atividade em campo. WFP (WorkFace Planning). "@pt ; 
+                    bim:Definición          "Declara que el frente de trabajo está listo para iniciar una actividad de campo. WFP (WorkFace Planning)."@es ; bim:Definition          "Declares that the work front is ready to start a field activity. WFP (WorkFace Planning)."@en ; 
                     bim:ClasseIfc           "[ IfcPerson.Identification : IfcTask.Identification : IfcTask.Status ]" ; . 
 
 
@@ -28186,8 +28194,8 @@ bim:é.awp.frente.de.serviço.pronto   rdf:type  owl:ObjectProperty ;
                     rdfs:label              "Propriedade destinada a empacotar: é.awp.frente.de.serviço.pronto" ; 
                     bim:Chave               "d.empacotar.109" ; 
                     bim:Ação                "Ação de empacotar" ; 
-                    bim:Definição           "Declara o wfp (WorkFace Planning). Significa que a frente de trabalho está pronta para iniciar uma atividade em campo."@pt ; 
-                    bim:Definición          "Declara el wfp (WorkFace Planning). Significa que el frente de trabajo está listo para iniciar una actividad de campo."@es ; bim:Definition          "Declares the wfp (WorkFace Planning). Means the work front is ready to start a field activity."@en ; 
+                    bim:Definição           "Declara que a frente de trabalho está pronta para iniciar uma atividade em campo. WFP (WorkFace Planning). "@pt ; 
+                    bim:Definición          "Declara que el frente de trabajo está listo para iniciar una actividad de campo. WFP (WorkFace Planning)."@es ; bim:Definition          "Declares that the work front is ready to start a field activity. WFP (WorkFace Planning)."@en ; 
                     bim:ClasseIfc           "[ IfcPerson.Identification : IfcTask.Identification : IfcTask.Status ]" ; 
                     owl:equivalentProperty  bim:é.awp.frente.de.trabalho ; . 
 
@@ -28202,8 +28210,8 @@ bim:awp.frente.de.serviço.pronto   rdf:type  owl:DatatypeProperty ;
                     rdfs:label              " [rdf:type rdfs:Datatype ; owl:unionOf ( Dado para empacotar: awp.frente.de.serviço.pronto -- Formatado como (rdfs:Literalxsd:string)) ] " ; 
                     bim:Chave               "d.empacotar.109" ; 
                     bim:Ação                "Ação de empacotar" ; 
-                    bim:Definição           "Declara o wfp (WorkFace Planning). Significa que a frente de trabalho está pronta para iniciar uma atividade em campo."@pt ; 
-                    bim:Definición          "Declara el wfp (WorkFace Planning). Significa que el frente de trabajo está listo para iniciar una actividad de campo."@es ; bim:Definition          "Declares the wfp (WorkFace Planning). Means the work front is ready to start a field activity."@en ; 
+                    bim:Definição           "Declara que a frente de trabalho está pronta para iniciar uma atividade em campo. WFP (WorkFace Planning). "@pt ; 
+                    bim:Definición          "Declara que el frente de trabajo está listo para iniciar una actividad de campo. WFP (WorkFace Planning)."@es ; bim:Definition          "Declares that the work front is ready to start a field activity. WFP (WorkFace Planning)."@en ; 
                     bim:ClasseIfc           "[ IfcPerson.Identification : IfcTask.Identification : IfcTask.Status ]" ; . 
 
 
@@ -28217,8 +28225,8 @@ bim:é.awp.frente.de.trabalho   rdf:type  owl:ObjectProperty ;
                     rdfs:label              "Propriedade destinada a empacotar: é.awp.frente.de.trabalho" ; 
                     bim:Chave               "d.empacotar.110" ; 
                     bim:Ação                "Ação de empacotar" ; 
-                    bim:Definição           "Declara o wfp (WorkFace Planning). Significa que a frente de trabalho está pronta para iniciar uma atividade em campo."@pt ; 
-                    bim:Definición          "Declara el wfp (WorkFace Planning). Significa que el frente de trabajo está listo para iniciar una actividad de campo."@es ; bim:Definition          "Declares the wfp (WorkFace Planning). Means the work front is ready to start a field activity."@en ; 
+                    bim:Definição           "Declara que a frente de trabalho está pronta para iniciar uma atividade em campo. WFP (WorkFace Planning). "@pt ; 
+                    bim:Definición          "Declara que el frente de trabajo está listo para iniciar una actividad de campo. WFP (WorkFace Planning)."@es ; bim:Definition          "Declares that the work front is ready to start a field activity. WFP (WorkFace Planning)."@en ; 
                     bim:ClasseIfc           "[ IfcPerson.Identification : IfcTask.Identification : IfcTask.Status ]" ; 
                     owl:equivalentProperty  bim:é.awp.frente.de.serviço ; . 
 
@@ -28233,8 +28241,8 @@ bim:awp.frente.de.trabalho   rdf:type  owl:DatatypeProperty ;
                     rdfs:label              " [rdf:type rdfs:Datatype ; owl:unionOf ( Dado para empacotar: awp.frente.de.trabalho -- Formatado como (rdfs:Literalxsd:string)) ] " ; 
                     bim:Chave               "d.empacotar.110" ; 
                     bim:Ação                "Ação de empacotar" ; 
-                    bim:Definição           "Declara o wfp (WorkFace Planning). Significa que a frente de trabalho está pronta para iniciar uma atividade em campo."@pt ; 
-                    bim:Definición          "Declara el wfp (WorkFace Planning). Significa que el frente de trabajo está listo para iniciar una actividad de campo."@es ; bim:Definition          "Declares the wfp (WorkFace Planning). Means the work front is ready to start a field activity."@en ; 
+                    bim:Definição           "Declara que a frente de trabalho está pronta para iniciar uma atividade em campo. WFP (WorkFace Planning). "@pt ; 
+                    bim:Definición          "Declara que el frente de trabajo está listo para iniciar una actividad de campo. WFP (WorkFace Planning)."@es ; bim:Definition          "Declares that the work front is ready to start a field activity. WFP (WorkFace Planning)."@en ; 
                     bim:ClasseIfc           "[ IfcPerson.Identification : IfcTask.Identification : IfcTask.Status ]" ; . 
 
 
@@ -28248,8 +28256,8 @@ bim:é.awp.frente.de.trabalho.pronta   rdf:type  owl:ObjectProperty ;
                     rdfs:label              "Propriedade destinada a empacotar: é.awp.frente.de.trabalho.pronta" ; 
                     bim:Chave               "d.empacotar.111" ; 
                     bim:Ação                "Ação de empacotar" ; 
-                    bim:Definição           "Declara o wfp (WorkFace Planning). Significa que a frente de trabalho está pronta para iniciar uma atividade em campo."@pt ; 
-                    bim:Definición          "Declara el wfp (WorkFace Planning). Significa que el frente de trabajo está listo para iniciar una actividad de campo."@es ; bim:Definition          "Declares the wfp (WorkFace Planning). Means the work front is ready to start a field activity."@en ; 
+                    bim:Definição           "Declara que a frente de trabalho está pronta para iniciar uma atividade em campo. WFP (WorkFace Planning). "@pt ; 
+                    bim:Definición          "Declara que el frente de trabajo está listo para iniciar una actividad de campo. WFP (WorkFace Planning)."@es ; bim:Definition          "Declares that the work front is ready to start a field activity. WFP (WorkFace Planning)."@en ; 
                     bim:ClasseIfc           "[ IfcPerson.Identification : IfcTask.Identification : IfcTask.Status ]" ; 
                     owl:equivalentProperty  bim:é.awp.frente.de.trabalho ; . 
 
@@ -28264,8 +28272,8 @@ bim:awp.frente.de.trabalho.pronta   rdf:type  owl:DatatypeProperty ;
                     rdfs:label              " [rdf:type rdfs:Datatype ; owl:unionOf ( Dado para empacotar: awp.frente.de.trabalho.pronta -- Formatado como (rdfs:Literalxsd:string)) ] " ; 
                     bim:Chave               "d.empacotar.111" ; 
                     bim:Ação                "Ação de empacotar" ; 
-                    bim:Definição           "Declara o wfp (WorkFace Planning). Significa que a frente de trabalho está pronta para iniciar uma atividade em campo."@pt ; 
-                    bim:Definición          "Declara el wfp (WorkFace Planning). Significa que el frente de trabajo está listo para iniciar una actividad de campo."@es ; bim:Definition          "Declares the wfp (WorkFace Planning). Means the work front is ready to start a field activity."@en ; 
+                    bim:Definição           "Declara que a frente de trabalho está pronta para iniciar uma atividade em campo. WFP (WorkFace Planning). "@pt ; 
+                    bim:Definición          "Declara que el frente de trabajo está listo para iniciar una actividad de campo. WFP (WorkFace Planning)."@es ; bim:Definition          "Declares that the work front is ready to start a field activity. WFP (WorkFace Planning)."@en ; 
                     bim:ClasseIfc           "[ IfcPerson.Identification : IfcTask.Identification : IfcTask.Status ]" ; . 
 
 
@@ -28279,8 +28287,8 @@ bim:é.awp.matriz.wfp   rdf:type  owl:ObjectProperty ;
                     rdfs:label              "Propriedade destinada a empacotar: é.awp.matriz.wfp" ; 
                     bim:Chave               "d.empacotar.113" ; 
                     bim:Ação                "Ação de empacotar" ; 
-                    bim:Definição           "Declara uma matriz de wfp (WorkFace Planning) que explicita todo o necessário para que um trabalho seja feito e concluído, indicando os requisitos que devem estar presentes."@pt ; 
-                    bim:Definición          "Declara un array wfp (WorkFace Planning) que especifica todo lo necesario para que un trabajo se realice y se complete, indicando los requisitos que deben estar presentes."@es ; bim:Definition          "Declares a wfp (WorkFace Planning) array that specifies everything necessary for a job to be done and completed, indicating the requirements that must be present."@en ; 
+                    bim:Definição           "Declara uma matriz que explicita todo o necessário para que um trabalho seja feito e concluído, indicando os requisitos que devem estar presentes nessa frente de trabalho ou serviço."@pt ; 
+                    bim:Definición          "Declara una matriz que especifica todo lo necesario para que un trabajo se realice y se complete, indicando los requisitos que deben estar presentes en ese frente de trabajo o servicio."@es ; bim:Definition          "Declares a matrix that specifies everything necessary for a job to be done and completed, indicating the requirements that must be present in that work or service front."@en ; 
                     bim:ClasseIfc           "[ IfcPerson.Identification : IfcTask.Identification : IfcTask.Status ]" ; 
                     owl:equivalentProperty  bim:é.awp.painel.wfp ; . 
 
@@ -28295,8 +28303,41 @@ bim:awp.matriz.wfp   rdf:type  owl:DatatypeProperty ;
                     rdfs:label              " [rdf:type rdfs:Datatype ; owl:unionOf ( Dado para empacotar: awp.matriz.wfp -- Formatado como (rdfs:Literalxsd:string)) ] " ; 
                     bim:Chave               "d.empacotar.113" ; 
                     bim:Ação                "Ação de empacotar" ; 
-                    bim:Definição           "Declara uma matriz de wfp (WorkFace Planning) que explicita todo o necessário para que um trabalho seja feito e concluído, indicando os requisitos que devem estar presentes."@pt ; 
-                    bim:Definición          "Declara un array wfp (WorkFace Planning) que especifica todo lo necesario para que un trabajo se realice y se complete, indicando los requisitos que deben estar presentes."@es ; bim:Definition          "Declares a wfp (WorkFace Planning) array that specifies everything necessary for a job to be done and completed, indicating the requirements that must be present."@en ; 
+                    bim:Definição           "Declara uma matriz que explicita todo o necessário para que um trabalho seja feito e concluído, indicando os requisitos que devem estar presentes nessa frente de trabalho ou serviço."@pt ; 
+                    bim:Definición          "Declara una matriz que especifica todo lo necesario para que un trabajo se realice y se complete, indicando los requisitos que deben estar presentes en ese frente de trabajo o servicio."@es ; bim:Definition          "Declares a matrix that specifies everything necessary for a job to be done and completed, indicating the requirements that must be present in that work or service front."@en ; 
+                    bim:ClasseIfc           "[ IfcPerson.Identification : IfcTask.Identification : IfcTask.Status ]" ; . 
+
+
+bim:p.empacotar   rdf:type  owl:ObjectProperty ; 
+                    rdfs:subPropertyOf      bim:BIMProp ; . 
+
+
+bim:é.awp.pacote.código   rdf:type  owl:ObjectProperty ; 
+                    rdfs:subPropertyOf      bim:p.empacotar ; 
+                    rdfs:domain             bim:BIM ; 
+                    rdfs:label              "Propriedade destinada a empacotar: é.awp.pacote.código" ; 
+                    bim:Chave               "d.empacotar.114" ; 
+                    bim:Ação                "Ação de empacotar" ; 
+                    bim:Definição           "Declara o código de um AWP (Advanced Work Packaging). Deve ser estável ao longo do tempo, legível para humanos, utilizável em integrações e alinhado aos processos da organização. "@pt ; 
+                    bim:Definición          "Declara el código de un AWP (Advanced Work Packaging). Debe ser estable a lo largo del tiempo, legible para humanos, utilizable en integraciones y alineado con los procesos organizativos."@es ; bim:Definition          "Declares the code of an AWP (Advanced Work Packaging). It must be stable over time, human-readable, usable in integrations, and aligned with organizational processes."@en ; 
+                    bim:ClasseIfc           "[ IfcPerson.Identification : IfcTask.Identification : IfcTask.Status ]" ; 
+                    rdf:type                owl:FunctionalProperty ; 
+                    owl:equivalentProperty  bim:é.awp.código ; . 
+
+
+bim:d.empacotar   rdf:type  owl:DatatypeProperty ; 
+                    rdfs:subPropertyOf      bim:BIMData ; . 
+
+
+bim:awp.pacote.código   rdf:type  owl:DatatypeProperty ; 
+                    rdfs:subPropertyOf      bim:d.empacotar ; 
+                    rdfs:range               [rdf:type rdfs:Datatype ; owl:unionOf ( rdfs:Literalxsd:string) ]  ; 
+                    rdf:type                owl:FunctionalProperty ; 
+                    rdfs:label              " [rdf:type rdfs:Datatype ; owl:unionOf ( Dado para empacotar: awp.pacote.código -- Formatado como (rdfs:Literalxsd:string)) ] " ; 
+                    bim:Chave               "d.empacotar.114" ; 
+                    bim:Ação                "Ação de empacotar" ; 
+                    bim:Definição           "Declara o código de um AWP (Advanced Work Packaging). Deve ser estável ao longo do tempo, legível para humanos, utilizável em integrações e alinhado aos processos da organização. "@pt ; 
+                    bim:Definición          "Declara el código de un AWP (Advanced Work Packaging). Debe ser estable a lo largo del tiempo, legible para humanos, utilizable en integraciones y alineado con los procesos organizativos."@es ; bim:Definition          "Declares the code of an AWP (Advanced Work Packaging). It must be stable over time, human-readable, usable in integrations, and aligned with organizational processes."@en ; 
                     bim:ClasseIfc           "[ IfcPerson.Identification : IfcTask.Identification : IfcTask.Status ]" ; . 
 
 
@@ -28308,10 +28349,10 @@ bim:é.awp.painel.de.prontidão   rdf:type  owl:ObjectProperty ;
                     rdfs:subPropertyOf      bim:p.empacotar ; 
                     rdfs:domain             bim:BIM ; 
                     rdfs:label              "Propriedade destinada a empacotar: é.awp.painel.de.prontidão" ; 
-                    bim:Chave               "d.empacotar.115" ; 
+                    bim:Chave               "d.empacotar.116" ; 
                     bim:Ação                "Ação de empacotar" ; 
-                    bim:Definição           "Declara uma matriz de wfp (WorkFace Planning) que explicita todo o necessário para que um trabalho seja feito e concluído, indicando os requisitos que devem estar presentes."@pt ; 
-                    bim:Definición          "Declara un array wfp (WorkFace Planning) que especifica todo lo necesario para que un trabajo se realice y se complete, indicando los requisitos que deben estar presentes."@es ; bim:Definition          "Declares a wfp (WorkFace Planning) array that specifies everything necessary for a job to be done and completed, indicating the requirements that must be present."@en ; 
+                    bim:Definição           "Declara uma matriz que explicita todo o necessário para que um trabalho seja feito e concluído, indicando os requisitos que devem estar presentes nessa frente de trabalho ou serviço."@pt ; 
+                    bim:Definición          "Declara una matriz que especifica todo lo necesario para que un trabajo se realice y se complete, indicando los requisitos que deben estar presentes en ese frente de trabajo o servicio."@es ; bim:Definition          "Declares a matrix that specifies everything necessary for a job to be done and completed, indicating the requirements that must be present in that work or service front."@en ; 
                     bim:ClasseIfc           "[ IfcPerson.Identification : IfcTask.Identification : IfcTask.Status ]" ; 
                     owl:equivalentProperty  bim:é.awp.painel.wfp ; . 
 
@@ -28324,10 +28365,10 @@ bim:awp.painel.de.prontidão   rdf:type  owl:DatatypeProperty ;
                     rdfs:subPropertyOf      bim:d.empacotar ; 
                     rdfs:range               [rdf:type rdfs:Datatype ; owl:unionOf ( rdfs:Literalxsd:string) ]  ; 
                     rdfs:label              " [rdf:type rdfs:Datatype ; owl:unionOf ( Dado para empacotar: awp.painel.de.prontidão -- Formatado como (rdfs:Literalxsd:string)) ] " ; 
-                    bim:Chave               "d.empacotar.115" ; 
+                    bim:Chave               "d.empacotar.116" ; 
                     bim:Ação                "Ação de empacotar" ; 
-                    bim:Definição           "Declara uma matriz de wfp (WorkFace Planning) que explicita todo o necessário para que um trabalho seja feito e concluído, indicando os requisitos que devem estar presentes."@pt ; 
-                    bim:Definición          "Declara un array wfp (WorkFace Planning) que especifica todo lo necesario para que un trabajo se realice y se complete, indicando los requisitos que deben estar presentes."@es ; bim:Definition          "Declares a wfp (WorkFace Planning) array that specifies everything necessary for a job to be done and completed, indicating the requirements that must be present."@en ; 
+                    bim:Definição           "Declara uma matriz que explicita todo o necessário para que um trabalho seja feito e concluído, indicando os requisitos que devem estar presentes nessa frente de trabalho ou serviço."@pt ; 
+                    bim:Definición          "Declara una matriz que especifica todo lo necesario para que un trabajo se realice y se complete, indicando los requisitos que deben estar presentes en ese frente de trabajo o servicio."@es ; bim:Definition          "Declares a matrix that specifies everything necessary for a job to be done and completed, indicating the requirements that must be present in that work or service front."@en ; 
                     bim:ClasseIfc           "[ IfcPerson.Identification : IfcTask.Identification : IfcTask.Status ]" ; . 
 
 
@@ -28339,10 +28380,10 @@ bim:é.awp.painel.wfp   rdf:type  owl:ObjectProperty ;
                     rdfs:subPropertyOf      bim:p.empacotar ; 
                     rdfs:domain             bim:BIM ; 
                     rdfs:label              "Propriedade destinada a empacotar: é.awp.painel.wfp" ; 
-                    bim:Chave               "d.empacotar.116" ; 
+                    bim:Chave               "d.empacotar.117" ; 
                     bim:Ação                "Ação de empacotar" ; 
-                    bim:Definição           "Declara uma matriz de wfp (WorkFace Planning) que explicita todo o necessário para que um trabalho seja feito e concluído, indicando os requisitos que devem estar presentes."@pt ; 
-                    bim:Definición          "Declara un array wfp (WorkFace Planning) que especifica todo lo necesario para que un trabajo se realice y se complete, indicando los requisitos que deben estar presentes."@es ; bim:Definition          "Declares a wfp (WorkFace Planning) array that specifies everything necessary for a job to be done and completed, indicating the requirements that must be present."@en ; 
+                    bim:Definição           "Declara uma matriz que explicita todo o necessário para que um trabalho seja feito e concluído, indicando os requisitos que devem estar presentes nessa frente de trabalho ou serviço."@pt ; 
+                    bim:Definición          "Declara una matriz que especifica todo lo necesario para que un trabajo se realice y se complete, indicando los requisitos que deben estar presentes en ese frente de trabajo o servicio."@es ; bim:Definition          "Declares a matrix that specifies everything necessary for a job to be done and completed, indicating the requirements that must be present in that work or service front."@en ; 
                     bim:ClasseIfc           "[ IfcPerson.Identification : IfcTask.Identification : IfcTask.Status ]" ; 
                     owl:equivalentProperty  bim:é.awp.matriz.wfp ; . 
 
@@ -28355,10 +28396,10 @@ bim:awp.painel.wfp   rdf:type  owl:DatatypeProperty ;
                     rdfs:subPropertyOf      bim:d.empacotar ; 
                     rdfs:range               [rdf:type rdfs:Datatype ; owl:unionOf ( rdfs:Literalxsd:string) ]  ; 
                     rdfs:label              " [rdf:type rdfs:Datatype ; owl:unionOf ( Dado para empacotar: awp.painel.wfp -- Formatado como (rdfs:Literalxsd:string)) ] " ; 
-                    bim:Chave               "d.empacotar.116" ; 
+                    bim:Chave               "d.empacotar.117" ; 
                     bim:Ação                "Ação de empacotar" ; 
-                    bim:Definição           "Declara uma matriz de wfp (WorkFace Planning) que explicita todo o necessário para que um trabalho seja feito e concluído, indicando os requisitos que devem estar presentes."@pt ; 
-                    bim:Definición          "Declara un array wfp (WorkFace Planning) que especifica todo lo necesario para que un trabajo se realice y se complete, indicando los requisitos que deben estar presentes."@es ; bim:Definition          "Declares a wfp (WorkFace Planning) array that specifies everything necessary for a job to be done and completed, indicating the requirements that must be present."@en ; 
+                    bim:Definição           "Declara uma matriz que explicita todo o necessário para que um trabalho seja feito e concluído, indicando os requisitos que devem estar presentes nessa frente de trabalho ou serviço."@pt ; 
+                    bim:Definición          "Declara una matriz que especifica todo lo necesario para que un trabajo se realice y se complete, indicando los requisitos que deben estar presentes en ese frente de trabajo o servicio."@es ; bim:Definition          "Declares a matrix that specifies everything necessary for a job to be done and completed, indicating the requirements that must be present in that work or service front."@en ; 
                     bim:ClasseIfc           "[ IfcPerson.Identification : IfcTask.Identification : IfcTask.Status ]" ; . 
 
 
@@ -28370,7 +28411,7 @@ bim:é.awp.poc   rdf:type  owl:ObjectProperty ;
                     rdfs:subPropertyOf      bim:p.empacotar ; 
                     rdfs:domain             bim:BIM ; 
                     rdfs:label              "Propriedade destinada a empacotar: é.awp.poc" ; 
-                    bim:Chave               "d.empacotar.117" ; 
+                    bim:Chave               "d.empacotar.118" ; 
                     bim:Ação                "Ação de empacotar" ; 
                     bim:Definição           "Declara uma sequência de atividades construtivas (Path of Construction)."@pt ; 
                     bim:Definición          "Declara una secuencia de actividades de construcción (Camino de Construcción)."@es ; bim:Definition          "Declares a sequence of construction activities (Path of Construction)."@en ; 
@@ -28386,7 +28427,7 @@ bim:awp.poc   rdf:type  owl:DatatypeProperty ;
                     rdfs:subPropertyOf      bim:d.empacotar ; 
                     rdfs:range               [rdf:type rdfs:Datatype ; owl:unionOf ( rdfs:Literalxsd:string) ]  ; 
                     rdfs:label              " [rdf:type rdfs:Datatype ; owl:unionOf ( Dado para empacotar: awp.poc -- Formatado como (rdfs:Literalxsd:string)) ] " ; 
-                    bim:Chave               "d.empacotar.117" ; 
+                    bim:Chave               "d.empacotar.118" ; 
                     bim:Ação                "Ação de empacotar" ; 
                     bim:Definição           "Declara uma sequência de atividades construtivas (Path of Construction)."@pt ; 
                     bim:Definición          "Declara una secuencia de actividades de construcción (Camino de Construcción)."@es ; bim:Definition          "Declares a sequence of construction activities (Path of Construction)."@en ; 
@@ -28401,7 +28442,7 @@ bim:é.awp.sequência.construtiva   rdf:type  owl:ObjectProperty ;
                     rdfs:subPropertyOf      bim:p.empacotar ; 
                     rdfs:domain             bim:BIM ; 
                     rdfs:label              "Propriedade destinada a empacotar: é.awp.sequência.construtiva" ; 
-                    bim:Chave               "d.empacotar.118" ; 
+                    bim:Chave               "d.empacotar.119" ; 
                     bim:Ação                "Ação de empacotar" ; 
                     bim:Definição           "Declara uma sequência de atividades construtivas (Path of Construction)."@pt ; 
                     bim:Definición          "Declara una secuencia de actividades de construcción (Camino de Construcción)."@es ; bim:Definition          "Declares a sequence of construction activities (Path of Construction)."@en ; 
@@ -28417,7 +28458,7 @@ bim:awp.sequência.construtiva   rdf:type  owl:DatatypeProperty ;
                     rdfs:subPropertyOf      bim:d.empacotar ; 
                     rdfs:range               [rdf:type rdfs:Datatype ; owl:unionOf ( rdfs:Literalxsd:string) ]  ; 
                     rdfs:label              " [rdf:type rdfs:Datatype ; owl:unionOf ( Dado para empacotar: awp.sequência.construtiva -- Formatado como (rdfs:Literalxsd:string)) ] " ; 
-                    bim:Chave               "d.empacotar.118" ; 
+                    bim:Chave               "d.empacotar.119" ; 
                     bim:Ação                "Ação de empacotar" ; 
                     bim:Definição           "Declara uma sequência de atividades construtivas (Path of Construction)."@pt ; 
                     bim:Definición          "Declara una secuencia de actividades de construcción (Camino de Construcción)."@es ; bim:Definition          "Declares a sequence of construction activities (Path of Construction)."@en ; 
@@ -28432,10 +28473,10 @@ bim:é.awp.wfp   rdf:type  owl:ObjectProperty ;
                     rdfs:subPropertyOf      bim:p.empacotar ; 
                     rdfs:domain             bim:BIM ; 
                     rdfs:label              "Propriedade destinada a empacotar: é.awp.wfp" ; 
-                    bim:Chave               "d.empacotar.119" ; 
+                    bim:Chave               "d.empacotar.120" ; 
                     bim:Ação                "Ação de empacotar" ; 
-                    bim:Definição           "Declara o wfp (WorkFace Planning). Significa que a frente de trabalho está pronta para iniciar uma atividade em campo."@pt ; 
-                    bim:Definición          "Declara el wfp (WorkFace Planning). Significa que el frente de trabajo está listo para iniciar una actividad de campo."@es ; bim:Definition          "Declares the wfp (WorkFace Planning). Means the work front is ready to start a field activity."@en ; 
+                    bim:Definição           "Declara uma matriz que explicita todo o necessário para que um trabalho seja feito e concluído, indicando os requisitos que devem estar presentes nessa frente de trabalho ou serviço."@pt ; 
+                    bim:Definición          "Declara una matriz que especifica todo lo necesario para que un trabajo se realice y se complete, indicando los requisitos que deben estar presentes en ese frente de trabajo o servicio."@es ; bim:Definition          "Declares a matrix that specifies everything necessary for a job to be done and completed, indicating the requirements that must be present in that work or service front."@en ; 
                     bim:ClasseIfc           "[ IfcPerson.Identification : IfcTask.Identification : IfcTask.Status ]" ; 
                     owl:equivalentProperty  bim:é.awp.frente.de.serviço ; . 
 
@@ -28448,10 +28489,10 @@ bim:awp.wfp   rdf:type  owl:DatatypeProperty ;
                     rdfs:subPropertyOf      bim:d.empacotar ; 
                     rdfs:range               [rdf:type rdfs:Datatype ; owl:unionOf ( rdfs:Literalxsd:string) ]  ; 
                     rdfs:label              " [rdf:type rdfs:Datatype ; owl:unionOf ( Dado para empacotar: awp.wfp -- Formatado como (rdfs:Literalxsd:string)) ] " ; 
-                    bim:Chave               "d.empacotar.119" ; 
+                    bim:Chave               "d.empacotar.120" ; 
                     bim:Ação                "Ação de empacotar" ; 
-                    bim:Definição           "Declara o wfp (WorkFace Planning). Significa que a frente de trabalho está pronta para iniciar uma atividade em campo."@pt ; 
-                    bim:Definición          "Declara el wfp (WorkFace Planning). Significa que el frente de trabajo está listo para iniciar una actividad de campo."@es ; bim:Definition          "Declares the wfp (WorkFace Planning). Means the work front is ready to start a field activity."@en ; 
+                    bim:Definição           "Declara uma matriz que explicita todo o necessário para que um trabalho seja feito e concluído, indicando os requisitos que devem estar presentes nessa frente de trabalho ou serviço."@pt ; 
+                    bim:Definición          "Declara una matriz que especifica todo lo necesario para que un trabajo se realice y se complete, indicando los requisitos que deben estar presentes en ese frente de trabajo o servicio."@es ; bim:Definition          "Declares a matrix that specifies everything necessary for a job to be done and completed, indicating the requirements that must be present in that work or service front."@en ; 
                     bim:ClasseIfc           "[ IfcPerson.Identification : IfcTask.Identification : IfcTask.Status ]" ; . 
 
 
@@ -28463,12 +28504,13 @@ bim:é.awp.zona   rdf:type  owl:ObjectProperty ;
                     rdfs:subPropertyOf      bim:p.empacotar ; 
                     rdfs:domain             bim:BIM ; 
                     rdfs:label              "Propriedade destinada a empacotar: é.awp.zona" ; 
-                    bim:Chave               "d.empacotar.120" ; 
+                    bim:Chave               "d.empacotar.121" ; 
                     bim:Ação                "Ação de empacotar" ; 
-                    bim:Definição           "Declara uma macrozona ou área para gestionar e coordenar as atividades definidas no AWP."@pt ; 
-                    bim:Definición          "Declara una macrozona o área para gestionar y coordinar las actividades definidas en el AWP."@es ; bim:Definition          "Declares a macrozone or area to manage and coordinate the activities defined in the AWP."@en ; 
+                    bim:Definição           "Declara a identificação de uma macrozona ou área para gestionar e coordenar as atividades definidas no AWP (É recomendável alinhar o código da zona aos códigos dos pacotes)."@pt ; 
+                    bim:Definición          "Declara la identificación de una macrozona o área para gestionar y coordinar las actividades definidas en el AWP (se recomienda alinear el código de zona con los códigos de paquetes)."@es ; bim:Definition          "Declares the identification of a macrozone or area to manage and coordinate the activities defined in the AWP (It is recommended to align the zone code with the packet codes)."@en ; 
                     bim:CatRevit            "[ OST_Rooms : OST_MEPSpaces : OST_MEPZone ]" ; 
                     bim:ClasseIfc           "[ IfcPerson.Identification : IfcTask.Identification : IfcTask.Status : IfcSpace : IfcOccupant : IfcZone ]" ; 
+                    rdf:type                owl:FunctionalProperty ; 
                     owl:equivalentProperty  bim:é.awp.área ; . 
 
 
@@ -28479,11 +28521,12 @@ bim:d.empacotar   rdf:type  owl:DatatypeProperty ;
 bim:awp.zona   rdf:type  owl:DatatypeProperty ; 
                     rdfs:subPropertyOf      bim:d.empacotar ; 
                     rdfs:range               [rdf:type rdfs:Datatype ; owl:unionOf ( rdfs:Literalxsd:string) ]  ; 
+                    rdf:type                owl:FunctionalProperty ; 
                     rdfs:label              " [rdf:type rdfs:Datatype ; owl:unionOf ( Dado para empacotar: awp.zona -- Formatado como (rdfs:Literalxsd:string)) ] " ; 
-                    bim:Chave               "d.empacotar.120" ; 
+                    bim:Chave               "d.empacotar.121" ; 
                     bim:Ação                "Ação de empacotar" ; 
-                    bim:Definição           "Declara uma macrozona ou área para gestionar e coordenar as atividades definidas no AWP."@pt ; 
-                    bim:Definición          "Declara una macrozona o área para gestionar y coordinar las actividades definidas en el AWP."@es ; bim:Definition          "Declares a macrozone or area to manage and coordinate the activities defined in the AWP."@en ; 
+                    bim:Definição           "Declara a identificação de uma macrozona ou área para gestionar e coordenar as atividades definidas no AWP (É recomendável alinhar o código da zona aos códigos dos pacotes)."@pt ; 
+                    bim:Definición          "Declara la identificación de una macrozona o área para gestionar y coordinar las actividades definidas en el AWP (se recomienda alinear el código de zona con los códigos de paquetes)."@es ; bim:Definition          "Declares the identification of a macrozone or area to manage and coordinate the activities defined in the AWP (It is recommended to align the zone code with the packet codes)."@en ; 
                     bim:CatRevit            "[ OST_Rooms : OST_MEPSpaces : OST_MEPZone ]" ; 
                     bim:ClasseIfc           "[ IfcPerson.Identification : IfcTask.Identification : IfcTask.Status : IfcSpace : IfcOccupant : IfcZone ]" ; . 
 
@@ -63329,5 +63372,5 @@ bim:zona.pública   rdf:type  owl:DatatypeProperty ;
 
 #################################################################
 ##  Fim da Ontologia SomaSUS_2Q
-##  Criada em 12/12/2026 7:03:04
+##  Criada em 12/12/2026 7:51:17
 #################################################################
