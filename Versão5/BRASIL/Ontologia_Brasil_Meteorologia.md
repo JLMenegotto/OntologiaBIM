@@ -2,13 +2,13 @@
 type: Brasil_Meteorologia
 título: Arquivo de consulta do tema Brasil_Meteorologia
 autor: Prof. José Luis Menegotto (UFRJ/POLI/DEG)
-data: 10/12/2026 15:24:24
+data: 12/12/2026 7:08:02
 ---
 ```yaml
 
 Ontologia:
   Informação:
-          DataHora: "10/12/2026 15:16:38"
+          DataHora: "12/12/2026 6:59:46"
           Projeto-Cidade: "Rio de Janeiro"
           Projeto-Endereço: "Athos da Silveira Ramos 149"
           Projeto-Prédio: "Centro de Tecnologia"
