@@ -2,13 +2,13 @@
 type: Paisagismo
 título: Arquivo de consulta do tema Paisagismo
 autor: Prof. José Luis Menegotto (UFRJ/POLI/DEG)
-data: 12/12/2026 8:02:13
+data: 12/12/2026 10:56:10
 ---
 ```yaml
 
 Ontologia:
   Informação:
-          DataHora: "12/12/2026 7:47:39"
+          DataHora: "12/12/2026 10:36:16"
           Projeto-Cidade: "Rio de Janeiro"
           Projeto-Endereço: "Athos da Silveira Ramos 149"
           Projeto-Prédio: "Centro de Tecnologia"
@@ -2121,7 +2121,7 @@ Ontologia:
         en: "Large woody plant, with a single trunk and elevated crown. Height greater than 5 m, deep root, used in urban afforestation. They photosynthesize. For the Brazilian Forest Service, it is a habit of the individual defined in the National Forest Inventory."
       Elementos:
         categoria.revit: "[ OST_Planting : OST_PlantingHiddenLines : OST_Floors ]"
-        classe.ifc: "[ IfcGeographicElement : IfcSlab : IfcPavement : IfcKerb : IfcBuildingElementProxy ]"
+        classe.ifc: "[ IfcGeographicElement : IfcSlab : IfcPavement : IfcKerb : IfcPlant ]"
       Códigos:
         código.abnt: "[ 3E.02.12 ]"
 
@@ -2137,7 +2137,7 @@ Ontologia:
         en: "Small to medium-sized woody plant, with several stems from the base. Height between 1 and 5 m, dense canopy, ideal for hedges and borders. They photosynthesize. For the Brazilian Forest Service, it is a habit of the patrimonialized individual as a plant."
       Elementos:
         categoria.revit: "[ OST_Planting : OST_PlantingHiddenLines : OST_Floors ]"
-        classe.ifc: "[ IfcGeographicElement : IfcSlab : IfcPavement : IfcKerb : IfcBuildingElementProxy ]"
+        classe.ifc: "[ IfcGeographicElement : IfcSlab : IfcPavement : IfcKerb : IfcPlant ]"
       Códigos:
         código.abnt: "[ 3E.02.12 ]"
 
@@ -2153,7 +2153,7 @@ Ontologia:
         en: "Plant that combines characteristics of shrubs and herbaceous plants. Usually with a height of less than 1 meter. It has a woody base (like a shrub), but its upper branches are more fragile and can be herbaceous. Many species are perennials, but the taller branches can die and periodically renew themselves. Some examples of subshrubs are Lavender and Thyme."
       Elementos:
         categoria.revit: "[ OST_Planting : OST_PlantingHiddenLines : OST_Floors ]"
-        classe.ifc: "[ IfcGeographicElement : IfcSlab : IfcPavement : IfcKerb : IfcBuildingElementProxy ]"
+        classe.ifc: "[ IfcGeographicElement : IfcSlab : IfcPavement : IfcKerb : IfcPlant ]"
       Códigos:
         código.abnt: "[ 3E.02.12 ]"
 
@@ -2169,7 +2169,7 @@ Ontologia:
         en: "A plant whose growth can be led to become a tree, shrub or vine. They photosynthesize."
       Elementos:
         categoria.revit: "[ OST_Planting : OST_PlantingHiddenLines : OST_Floors ]"
-        classe.ifc: "[ IfcGeographicElement : IfcSlab : IfcPavement : IfcKerb : IfcBuildingElementProxy ]"
+        classe.ifc: "[ IfcGeographicElement : IfcSlab : IfcPavement : IfcKerb : IfcPlant ]"
       Códigos:
         código.abnt: "[ 3E.02.12 ]"
 
@@ -2185,7 +2185,7 @@ Ontologia:
         en: "A plant that grows by leaning on structures or other plants. They use tendrils, roots or thorns to attach themselves. With flexible stems they are planted to cover pergolas, walls and fences. They photosynthesize."
       Elementos:
         categoria.revit: "[ OST_Planting : OST_PlantingHiddenLines : OST_Floors ]"
-        classe.ifc: "[ IfcGeographicElement : IfcSlab : IfcPavement : IfcKerb : IfcBuildingElementProxy ]"
+        classe.ifc: "[ IfcGeographicElement : IfcSlab : IfcPavement : IfcKerb : IfcPlant ]"
       Códigos:
         código.abnt: "[ 3E.02.12 ]"
 
@@ -2201,7 +2201,7 @@ Ontologia:
         en: "Plant with strain (support structure) of great morphological variety. They photosynthesize. For the Brazilian Forest Service, it is a habit of the individual defined in the National Forest Inventory."
       Elementos:
         categoria.revit: "[ OST_Planting : OST_PlantingHiddenLines : OST_Floors ]"
-        classe.ifc: "[ IfcGeographicElement : IfcSlab : IfcPavement : IfcKerb : IfcBuildingElementProxy ]"
+        classe.ifc: "[ IfcGeographicElement : IfcSlab : IfcPavement : IfcKerb : IfcPlant ]"
       Códigos:
         código.abnt: "[ 3E.02.12 ]"
 
@@ -2217,7 +2217,7 @@ Ontologia:
         en: "Plant with a soft stem, non-woody, usually short-cycle, with low height, they are food producers, ornamental or medicinal."
       Elementos:
         categoria.revit: "[ OST_Planting : OST_PlantingHiddenLines : OST_Floors ]"
-        classe.ifc: "[ IfcGeographicElement : IfcSlab : IfcPavement : IfcKerb : IfcBuildingElementProxy ]"
+        classe.ifc: "[ IfcGeographicElement : IfcSlab : IfcPavement : IfcKerb : IfcPlant ]"
       Códigos:
         código.abnt: "[ 3E.02.12 ]"
 
@@ -2233,7 +2233,7 @@ Ontologia:
         en: "Usually herbaceous plant, with narrow leaves, hollow stems and flowers grouped in spikelets."
       Elementos:
         categoria.revit: "[ OST_Planting : OST_PlantingHiddenLines : OST_Floors ]"
-        classe.ifc: "[ IfcGeographicElement : IfcSlab : IfcPavement : IfcKerb : IfcBuildingElementProxy ]"
+        classe.ifc: "[ IfcGeographicElement : IfcSlab : IfcPavement : IfcKerb : IfcPlant ]"
       Códigos:
         código.abnt: "[ 3E.02.12.02 ]"
 
@@ -2249,7 +2249,7 @@ Ontologia:
         en: "Generic term for cultivated plants. It can include herbaceous plants, shrubs or vines, it has ornamental use. They photosynthesize."
       Elementos:
         categoria.revit: "[ OST_Planting : OST_PlantingHiddenLines : OST_Floors ]"
-        classe.ifc: "[ IfcGeographicElement : IfcSlab : IfcPavement : IfcKerb : IfcBuildingElementProxy ]"
+        classe.ifc: "[ IfcGeographicElement : IfcSlab : IfcPavement : IfcKerb : IfcPlant ]"
       Códigos:
         código.abnt: "[ 3E.02.12.02 ]"
 
@@ -2265,7 +2265,7 @@ Ontologia:
         en: "Woody grass-type plant. with a cylindrical, hollow stem called a segmented stem by us. It can reach up to 30 meters in height. Elongated, green and resistant leaves. Rhizomatous, allowing underground propagation. Used in civil construction, crafts, food (sprouts), paper, textile fibers and ornamentation. For the Brazilian Forest Service, it is a habit of the individual defined in the National Forest Inventory."
       Elementos:
         categoria.revit: "[ OST_Planting : OST_PlantingHiddenLines : OST_Floors ]"
-        classe.ifc: "[ IfcGeographicElement : IfcSlab : IfcPavement : IfcKerb : IfcBuildingElementProxy ]"
+        classe.ifc: "[ IfcGeographicElement : IfcSlab : IfcPavement : IfcKerb : IfcPlant ]"
       Códigos:
         código.abnt: "[ 3E.02.12 ]"
 
@@ -2281,7 +2281,7 @@ Ontologia:
         en: "Woody climbing plant. It germinates in the soil and grows by leaning on other plants to reach light in the forest canopy. Flexible stem capable of deforming without breaking. Use tendrils, staple roots, or adhesive endings to climb. It connects tree canopies, serves as a path for animals, increases floristic diversity. Used to make ropes, handicrafts, traditional anti-inflammatory, antirheumatic medicine. For the Brazilian Forest Service, it is a habit of the individual defined in the National Forest Inventory."
       Elementos:
         categoria.revit: "[ OST_Planting : OST_PlantingHiddenLines : OST_Floors ]"
-        classe.ifc: "[ IfcGeographicElement : IfcSlab : IfcPavement : IfcKerb : IfcBuildingElementProxy ]"
+        classe.ifc: "[ IfcGeographicElement : IfcSlab : IfcPavement : IfcKerb : IfcPlant ]"
       Códigos:
         código.abnt: "[ 3E.02.12 ]"
 
@@ -2297,7 +2297,7 @@ Ontologia:
         en: "Shrubby or subshrub plant. With a fleshy, photosynthetic stem that stores water. It can be globose, columnar or racket shaped. Leaves modified into thorns, which protect and reduce evaporation. Shallow and extensive root, absorbs water quickly after rains. It has areoles that are structures exclusive to cacti, from which thorns, flowers and shoots emerge. Large, showy, hermaphroditic flowers, with varied colors. CAM metabolism (do nocturnal photosynthesis), spines, water storage. Widely used for ornamentation, food (prickly pear), fodder, folk medicine. For the Brazilian Forest Service, it is a habit of the individual defined in the National Forest Inventory."
       Elementos:
         categoria.revit: "[ OST_Planting : OST_PlantingHiddenLines : OST_Floors ]"
-        classe.ifc: "[ IfcGeographicElement : IfcSlab : IfcPavement : IfcKerb : IfcBuildingElementProxy ]"
+        classe.ifc: "[ IfcGeographicElement : IfcSlab : IfcPavement : IfcKerb : IfcPlant ]"
       Códigos:
         código.abnt: "[ 3E.02.12 ]"
 
@@ -2313,7 +2313,7 @@ Ontologia:
         en: "A generic term for cultivated plants or for parts of a plant. It can include herbaceous plants, shrubs or vines, it has ornamental use. They photosynthesize."
       Elementos:
         categoria.revit: "[ OST_Planting : OST_PlantingHiddenLines : OST_Floors ]"
-        classe.ifc: "[ IfcGeographicElement : IfcSlab : IfcPavement : IfcKerb : IfcBuildingElementProxy ]"
+        classe.ifc: "[ IfcGeographicElement : IfcSlab : IfcPavement : IfcKerb : IfcPlant ]"
       Códigos:
         código.abnt: "[ 3E.02.12 ]"
 
@@ -2329,7 +2329,7 @@ Ontologia:
         en: "Fungi do not photosynthesize and obtain energy by decomposition."
       Elementos:
         categoria.revit: "[ OST_Planting : OST_PlantingHiddenLines : OST_Floors ]"
-        classe.ifc: "[ IfcGeographicElement : IfcSlab : IfcPavement : IfcKerb : IfcBuildingElementProxy ]"
+        classe.ifc: "[ IfcGeographicElement : IfcSlab : IfcPavement : IfcKerb : IfcPlant ]"
       Códigos:
         código.abnt: "[ 3E.02.12 ]"
 
@@ -2345,7 +2345,7 @@ Ontologia:
         en: "Botanical family."
       Elementos:
         categoria.revit: "[ OST_Planting : OST_PlantingHiddenLines : OST_Floors ]"
-        classe.ifc: "[ IfcGeographicElement : IfcSlab : IfcPavement : IfcKerb : IfcBuildingElementProxy ]"
+        classe.ifc: "[ IfcGeographicElement : IfcSlab : IfcPavement : IfcKerb : IfcPlant ]"
       Códigos:
         código.abnt: "[ 3E.02.12 ]"
 
@@ -2361,7 +2361,7 @@ Ontologia:
         en: "Fauna conservation system."
       Elementos:
         categoria.revit: "[ OST_Planting : OST_PlantingHiddenLines : OST_Floors ]"
-        classe.ifc: "[ IfcGeographicElement : IfcSlab : IfcPavement : IfcKerb : IfcBuildingElementProxy ]"
+        classe.ifc: "[ IfcGeographicElement : IfcSlab : IfcPavement : IfcKerb : IfcPlant ]"
       Códigos:
         código.abnt: "[ 3E ]"
 
@@ -2377,7 +2377,7 @@ Ontologia:
         en: "Flora conservation system."
       Elementos:
         categoria.revit: "[ OST_Planting : OST_PlantingHiddenLines : OST_Floors ]"
-        classe.ifc: "[ IfcGeographicElement : IfcSlab : IfcPavement : IfcKerb : IfcBuildingElementProxy ]"
+        classe.ifc: "[ IfcGeographicElement : IfcSlab : IfcPavement : IfcKerb : IfcPlant ]"
       Códigos:
         código.abnt: "[ 3E ]"
 
@@ -2393,7 +2393,7 @@ Ontologia:
         en: "Mining conservation system."
       Elementos:
         categoria.revit: "[ OST_Planting : OST_PlantingHiddenLines : OST_Floors ]"
-        classe.ifc: "[ IfcGeographicElement : IfcSlab : IfcPavement : IfcKerb : IfcBuildingElementProxy ]"
+        classe.ifc: "[ IfcGeographicElement : IfcSlab : IfcPavement : IfcKerb : IfcPlant ]"
       Códigos:
         código.abnt: "[ 3E ]"
 
@@ -2409,7 +2409,7 @@ Ontologia:
         en: "Soil conservation system."
       Elementos:
         categoria.revit: "[ OST_Planting : OST_PlantingHiddenLines : OST_Floors ]"
-        classe.ifc: "[ IfcGeographicElement : IfcSlab : IfcPavement : IfcKerb : IfcBuildingElementProxy ]"
+        classe.ifc: "[ IfcGeographicElement : IfcSlab : IfcPavement : IfcKerb : IfcPlant ]"
       Códigos:
         código.abnt: "[ 3E.02.02.02 ]"
 
@@ -2425,7 +2425,7 @@ Ontologia:
         en: "Created in 1997 in the Kyoto Protocol as part of the flexibility mechanisms to help countries meet emission reduction targets. Unit: Each credit is equivalent to 1 ton of Carbon Dioxide not emitted or removed from the atmosphere."
       Elementos:
         categoria.revit: "[ OST_Planting : OST_PlantingHiddenLines : OST_Floors ]"
-        classe.ifc: "[ IfcGeographicElement : IfcSlab : IfcPavement : IfcKerb : IfcBuildingElementProxy ]"
+        classe.ifc: "[ IfcGeographicElement : IfcSlab : IfcPavement : IfcKerb : IfcPlant ]"
       Códigos:
         código.abnt: "[ 3E ]"
 
@@ -2441,7 +2441,7 @@ Ontologia:
         en: "Bonds or certificates issued by entities that certify the reduction of emissions such as Verra (VCS – Verified Carbon Standard), Gold Standard, Climate Action Reserve, American Carbon Registry, INCCarbono (National Institute of Carbon Certification) or BNDES."
       Elementos:
         categoria.revit: "[ OST_Planting : OST_PlantingHiddenLines : OST_Floors ]"
-        classe.ifc: "[ IfcGeographicElement : IfcSlab : IfcPavement : IfcKerb : IfcBuildingElementProxy ]"
+        classe.ifc: "[ IfcGeographicElement : IfcSlab : IfcPavement : IfcKerb : IfcPlant ]"
       Códigos:
         código.abnt: "[ 3E ]"
 
@@ -2457,7 +2457,7 @@ Ontologia:
         en: "Planting soil characteristic: very draining sandy soil"
       Elementos:
         categoria.revit: "[ OST_Planting : OST_PlantingHiddenLines : OST_Floors ]"
-        classe.ifc: "[ IfcGeographicElement : IfcSlab : IfcPavement : IfcKerb : IfcBuildingElementProxy ]"
+        classe.ifc: "[ IfcGeographicElement : IfcSlab : IfcPavement : IfcKerb : IfcPlant ]"
       Códigos:
         código.abnt: "[ 3E.02.12.02 ]"
 
@@ -2473,7 +2473,7 @@ Ontologia:
         en: "Planting soil characteristic: balanced draining clay soil"
       Elementos:
         categoria.revit: "[ OST_Planting : OST_PlantingHiddenLines : OST_Floors ]"
-        classe.ifc: "[ IfcGeographicElement : IfcSlab : IfcPavement : IfcKerb : IfcBuildingElementProxy ]"
+        classe.ifc: "[ IfcGeographicElement : IfcSlab : IfcPavement : IfcKerb : IfcPlant ]"
       Códigos:
         código.abnt: "[ 3E.02.12.02 ]"
 
@@ -2489,7 +2489,7 @@ Ontologia:
         en: "Planting soil characteristic: compact soil with little drainage"
       Elementos:
         categoria.revit: "[ OST_Planting : OST_PlantingHiddenLines : OST_Floors ]"
-        classe.ifc: "[ IfcGeographicElement : IfcSlab : IfcPavement : IfcKerb : IfcBuildingElementProxy ]"
+        classe.ifc: "[ IfcGeographicElement : IfcSlab : IfcPavement : IfcKerb : IfcPlant ]"
       Códigos:
         código.abnt: "[ 3E.02.12.03 ]"
 
@@ -2505,7 +2505,7 @@ Ontologia:
         en: "Exposure of plants in full sun: 6 or more hours of sunshine per day"
       Elementos:
         categoria.revit: "[ OST_Planting : OST_PlantingHiddenLines : OST_Floors ]"
-        classe.ifc: "[ IfcGeographicElement : IfcSlab : IfcPavement : IfcKerb : IfcBuildingElementProxy ]"
+        classe.ifc: "[ IfcGeographicElement : IfcSlab : IfcPavement : IfcKerb : IfcPlant ]"
       Códigos:
         código.abnt: "[ 3E ]"
 
@@ -2521,7 +2521,7 @@ Ontologia:
         en: "Exposure of plants in partial sun: between 3 and 6 hours of sunlight per day"
       Elementos:
         categoria.revit: "[ OST_Planting : OST_PlantingHiddenLines : OST_Floors ]"
-        classe.ifc: "[ IfcGeographicElement : IfcSlab : IfcPavement : IfcKerb : IfcBuildingElementProxy ]"
+        classe.ifc: "[ IfcGeographicElement : IfcSlab : IfcPavement : IfcKerb : IfcPlant ]"
       Códigos:
         código.abnt: "[ 3E ]"
 
@@ -2537,7 +2537,7 @@ Ontologia:
         en: "Plant exposure with less than 3 hours of sun"
       Elementos:
         categoria.revit: "[ OST_Planting : OST_PlantingHiddenLines : OST_Floors ]"
-        classe.ifc: "[ IfcGeographicElement : IfcSlab : IfcPavement : IfcKerb : IfcBuildingElementProxy ]"
+        classe.ifc: "[ IfcGeographicElement : IfcSlab : IfcPavement : IfcKerb : IfcPlant ]"
       Códigos:
         código.abnt: "[ 3E ]"
 
@@ -2553,7 +2553,7 @@ Ontologia:
         en: "Blue urban landscape element such as rivers, lakes, canals, reservoirs, sustainable drainage systems: It is an urban water channel."
       Elementos:
         categoria.revit: "[ OST_SiteRegion : OST_SiteSurface : OST_Entourage ]"
-        classe.ifc: "[ IfcGeographicElement : IfcSlab : IfcPavement : IfcKerb : IfcBuildingElementProxy ]"
+        classe.ifc: "[ IfcGeographicElement : IfcSlab : IfcPavement : IfcKerb : IfcPlant ]"
       Códigos:
         código.abnt: "[ 1D.21.21 ]"
 
@@ -2569,7 +2569,7 @@ Ontologia:
         en: "Blue urban landscape element such as rivers, lakes, canals, reservoirs, sustainable drainage systems: It is an urban water body."
       Elementos:
         categoria.revit: "[ OST_SiteRegion : OST_SiteSurface : OST_Entourage ]"
-        classe.ifc: "[ IfcGeographicElement : IfcSlab : IfcPavement : IfcKerb : IfcBuildingElementProxy ]"
+        classe.ifc: "[ IfcGeographicElement : IfcSlab : IfcPavement : IfcKerb : IfcPlant ]"
       Códigos:
         código.abnt: "[ 1D.21.21 ]"
 
@@ -2585,7 +2585,7 @@ Ontologia:
         en: "Blue urban landscape element such as rivers, lakes, canals, reservoirs, sustainable drainage systems: It is an ornamental fountain."
       Elementos:
         categoria.revit: "[ OST_SiteRegion : OST_SiteSurface : OST_Entourage ]"
-        classe.ifc: "[ IfcGeographicElement : IfcSlab : IfcPavement : IfcKerb : IfcBuildingElementProxy ]"
+        classe.ifc: "[ IfcGeographicElement : IfcSlab : IfcPavement : IfcKerb : IfcPlant ]"
       Códigos:
         código.abnt: "[ 1D.21.21 ]"
 
@@ -2601,7 +2601,7 @@ Ontologia:
         en: "Element of green urban landscaping, associated with urban parks, ecological corridors, street trees, green roofs. It is a shrub."
       Elementos:
         categoria.revit: "[ OST_SiteRegion : OST_SiteSurface : OST_Entourage : OST_Planting ]"
-        classe.ifc: "[ IfcGeographicElement : IfcSlab : IfcPavement : IfcKerb : IfcBuildingElementProxy ]"
+        classe.ifc: "[ IfcGeographicElement : IfcSlab : IfcPavement : IfcKerb : IfcPlant ]"
       Códigos:
         código.abnt: "[ 1D.21.21 : 3E.02.12.04 : 3E.02.12.06 ]"
 
@@ -2617,7 +2617,7 @@ Ontologia:
         en: "Element of green urban landscaping, associated with urban parks, ecological corridors, street trees, green roofs. It's a tree."
       Elementos:
         categoria.revit: "[ OST_SiteRegion : OST_SiteSurface : OST_Entourage : OST_Planting ]"
-        classe.ifc: "[ IfcGeographicElement : IfcSlab : IfcPavement : IfcKerb : IfcBuildingElementProxy ]"
+        classe.ifc: "[ IfcGeographicElement : IfcSlab : IfcPavement : IfcKerb : IfcPlant ]"
       Códigos:
         código.abnt: "[ 1D.21.21 : 3E.02.12.04 : 3E.02.12.06 ]"
 
@@ -2633,7 +2633,7 @@ Ontologia:
         en: "Element of green urban landscaping, associated with urban parks, ecological corridors, street trees, green roofs. It's a palm tree."
       Elementos:
         categoria.revit: "[ OST_SiteRegion : OST_SiteSurface : OST_Entourage : OST_Planting ]"
-        classe.ifc: "[ IfcGeographicElement : IfcSlab : IfcPavement : IfcKerb : IfcBuildingElementProxy ]"
+        classe.ifc: "[ IfcGeographicElement : IfcSlab : IfcPavement : IfcKerb : IfcPlant ]"
       Códigos:
         código.abnt: "[ 1D.21.21 : 3E.02.12.04 : 3E.02.12.06 ]"
 
@@ -2649,7 +2649,7 @@ Ontologia:
         en: "Element of green urban landscaping, associated with urban parks, ecological corridors, street trees, green roofs. It is an arboreal."
       Elementos:
         categoria.revit: "[ OST_SiteRegion : OST_SiteSurface : OST_Entourage : OST_Planting ]"
-        classe.ifc: "[ IfcGeographicElement : IfcSlab : IfcPavement : IfcKerb : IfcBuildingElementProxy ]"
+        classe.ifc: "[ IfcGeographicElement : IfcSlab : IfcPavement : IfcKerb : IfcPlant ]"
       Códigos:
         código.abnt: "[ 1D.21.21 : 3E.02.12.04 : 3E.02.12.06 ]"
 
@@ -2665,7 +2665,7 @@ Ontologia:
         en: "Element of green urban landscaping, associated with urban parks, ecological corridors, street trees, green roofs. Area covered by lawns or plants for vegetation cover."
       Elementos:
         categoria.revit: "[ OST_SiteRegion : OST_SiteSurface : OST_Entourage : OST_Planting : OST_Floors ]"
-        classe.ifc: "[ IfcGeographicElement : IfcSlab : IfcPavement : IfcKerb : IfcBuildingElementProxy ]"
+        classe.ifc: "[ IfcGeographicElement : IfcSlab : IfcPavement : IfcKerb : IfcPlant ]"
       Códigos:
         código.abnt: "[ 1D.21.21 : 3E.08.02 : 3E.02.12.02 ]"
 
@@ -2681,7 +2681,7 @@ Ontologia:
         en: "Element of green urban landscaping, associated with urban parks, ecological corridors, street trees, green roofs. Area covered with climbing plants."
       Elementos:
         categoria.revit: "[ OST_SiteRegion : OST_SiteSurface : OST_Entourage : OST_Planting : OST_Floors ]"
-        classe.ifc: "[ IfcGeographicElement : IfcSlab : IfcPavement : IfcKerb : IfcBuildingElementProxy ]"
+        classe.ifc: "[ IfcGeographicElement : IfcSlab : IfcPavement : IfcKerb : IfcPlant ]"
       Códigos:
         código.abnt: "[ 1D.21.21 : 3E.08.02 ]"
 
@@ -2697,7 +2697,7 @@ Ontologia:
         en: "Element of green urban landscaping, associated with urban parks, ecological corridors, street trees, green roofs. Area covered with ornamental plants."
       Elementos:
         categoria.revit: "[ OST_SiteRegion : OST_SiteSurface : OST_Entourage : OST_Planting : OST_Walls ]"
-        classe.ifc: "[ IfcGeographicElement : IfcSlab : IfcPavement : IfcKerb : IfcBuildingElementProxy ]"
+        classe.ifc: "[ IfcGeographicElement : IfcSlab : IfcPavement : IfcKerb : IfcPlant ]"
       Códigos:
         código.abnt: "[ 1D.21.21 : 3E.08.02 ]"
 
@@ -2713,7 +2713,7 @@ Ontologia:
         en: "Element of green urban landscaping, associated with urban parks, ecological corridors, street trees, green roofs. Area covered by floors composed of stones and gravel."
       Elementos:
         categoria.revit: "[ OST_SiteRegion : OST_SiteSurface : OST_Entourage : OST_Planting : OST_Floors ]"
-        classe.ifc: "[ IfcGeographicElement : IfcSlab : IfcPavement : IfcKerb : IfcBuildingElementProxy ]"
+        classe.ifc: "[ IfcGeographicElement : IfcSlab : IfcPavement : IfcKerb : IfcPlant ]"
       Códigos:
         código.abnt: "[ 1D.21.21 : 3E.08.02 ]"
 
@@ -2729,7 +2729,7 @@ Ontologia:
         en: "Gray urban landscaping element, associated with conventional infrastructure (paving, paving, monuments). It is non-vegetable paving."
       Elementos:
         categoria.revit: "[ OST_SiteRegion : OST_SiteSurface : OST_Entourage : OST_Planting : OST_Floors ]"
-        classe.ifc: "[ IfcGeographicElement : IfcSlab : IfcPavement : IfcKerb : IfcBuildingElementProxy ]"
+        classe.ifc: "[ IfcGeographicElement : IfcSlab : IfcPavement : IfcKerb : IfcPlant ]"
       Códigos:
         código.abnt: "[ 1D.21.21 : 3E.08.02 ]"
 
@@ -2745,7 +2745,7 @@ Ontologia:
         en: "Gray urban landscaping element, associated with conventional infrastructure (paving, paving, monuments). It is pavement for pedestrian circulation."
       Elementos:
         categoria.revit: "[ OST_SiteRegion : OST_SiteSurface : OST_Entourage : OST_Planting : OST_Floors ]"
-        classe.ifc: "[ IfcGeographicElement : IfcSlab : IfcPavement : IfcKerb : IfcBuildingElementProxy ]"
+        classe.ifc: "[ IfcGeographicElement : IfcSlab : IfcPavement : IfcKerb : IfcPlant ]"
       Códigos:
         código.abnt: "[ 1D.21.21 : 3E.08.02 ]"
 
@@ -2761,7 +2761,7 @@ Ontologia:
         en: "Gray urban landscaping element, associated with conventional infrastructure (paving, paving, monuments). It is an urban monument."
       Elementos:
         categoria.revit: "[ OST_SiteRegion : OST_SiteSurface : OST_Entourage ]"
-        classe.ifc: "[ IfcGeographicElement : IfcSlab : IfcPavement : IfcKerb : IfcBuildingElementProxy ]"
+        classe.ifc: "[ IfcGeographicElement : IfcSlab : IfcPavement : IfcKerb : IfcPlant ]"
       Códigos:
         código.abnt: "[ 1D.21.21 ]"
 
@@ -2777,7 +2777,7 @@ Ontologia:
         en: "Gray urban landscaping element, associated with conventional infrastructure (paving, paving, monuments). It is an urban ornament."
       Elementos:
         categoria.revit: "[ OST_SiteRegion : OST_SiteSurface : OST_Entourage ]"
-        classe.ifc: "[ IfcGeographicElement : IfcSlab : IfcPavement : IfcKerb : IfcBuildingElementProxy ]"
+        classe.ifc: "[ IfcGeographicElement : IfcSlab : IfcPavement : IfcKerb : IfcPlant ]"
       Códigos:
         código.abnt: "[ 1D.21.21 ]"
 
@@ -2793,7 +2793,7 @@ Ontologia:
         en: "Yellow urban landscaping element, linked to energetic or luminous elements. It is low height pedestrian light pole."
       Elementos:
         categoria.revit: "[ OST_SiteRegion : OST_SiteSurface : OST_Entourage : OST_LightingDevices : OST_Signage ]"
-        classe.ifc: "[ IfcGeographicElement : IfcSlab : IfcPavement : IfcKerb : IfcBuildingElementProxy : IfcLamp : IfcLightFixture : IfcSignal ]"
+        classe.ifc: "[ IfcGeographicElement : IfcSlab : IfcPavement : IfcKerb : IfcPlant : IfcLamp : IfcLightFixture : IfcSignal ]"
       Códigos:
         código.abnt: "[ 1D.21.21 : 3E.08.08 ]"
 
@@ -2809,7 +2809,7 @@ Ontologia:
         en: "Yellow urban landscaping element, linked to energetic or luminous elements. It is tall light pole for lighting avenues."
       Elementos:
         categoria.revit: "[ OST_SiteRegion : OST_SiteSurface : OST_Entourage : OST_LightingDevices : OST_Signage ]"
-        classe.ifc: "[ IfcGeographicElement : IfcSlab : IfcPavement : IfcKerb : IfcBuildingElementProxy : IfcLamp : IfcLightFixture : IfcSignal ]"
+        classe.ifc: "[ IfcGeographicElement : IfcSlab : IfcPavement : IfcKerb : IfcPlant : IfcLamp : IfcLightFixture : IfcSignal ]"
       Códigos:
         código.abnt: "[ 1D.21.21 : 3E.08.08 ]"
 
@@ -2825,7 +2825,7 @@ Ontologia:
         en: "Yellow urban landscaping element, linked to energetic or luminous elements. It is power line support pole."
       Elementos:
         categoria.revit: "[ OST_SiteRegion : OST_SiteSurface : OST_Entourage : OST_LightingDevices : OST_Signage ]"
-        classe.ifc: "[ IfcGeographicElement : IfcSlab : IfcPavement : IfcKerb : IfcBuildingElementProxy : IfcLamp : IfcLightFixture : IfcSignal ]"
+        classe.ifc: "[ IfcGeographicElement : IfcSlab : IfcPavement : IfcKerb : IfcPlant : IfcLamp : IfcLightFixture : IfcSignal ]"
       Códigos:
         código.abnt: "[ 1D.21.21 : 3E.24.04 ]"
 
@@ -2841,7 +2841,7 @@ Ontologia:
         en: "Yellow urban landscaping element, linked to energetic or luminous elements. It is an urban traffic sign."
       Elementos:
         categoria.revit: "[ OST_SiteRegion : OST_SiteSurface : OST_Entourage : OST_LightingDevices : OST_Signage ]"
-        classe.ifc: "[ IfcGeographicElement : IfcSlab : IfcPavement : IfcKerb : IfcBuildingElementProxy : IfcLamp : IfcLightFixture : IfcSignal ]"
+        classe.ifc: "[ IfcGeographicElement : IfcSlab : IfcPavement : IfcKerb : IfcPlant : IfcLamp : IfcLightFixture : IfcSignal ]"
       Códigos:
         código.abnt: "[ 1D.21.21 : 3E.08.08 ]"
 
@@ -2857,7 +2857,7 @@ Ontologia:
         en: "Yellow urban landscaping element, linked to energetic or luminous elements. It is a totem of urban information."
       Elementos:
         categoria.revit: "[ OST_SiteRegion : OST_SiteSurface : OST_Entourage : OST_LightingDevices : OST_Signage ]"
-        classe.ifc: "[ IfcGeographicElement : IfcSlab : IfcPavement : IfcKerb : IfcBuildingElementProxy : IfcLamp : IfcLightFixture : IfcSignal ]"
+        classe.ifc: "[ IfcGeographicElement : IfcSlab : IfcPavement : IfcKerb : IfcPlant : IfcLamp : IfcLightFixture : IfcSignal ]"
       Códigos:
         código.abnt: "[ 1D.21.21 : 3E.08.08 ]"
 
@@ -2873,7 +2873,7 @@ Ontologia:
         en: "An ornamental landscape element of shallow and calm water, usually decorative. It can include aquatic plants, fish, or sculptures. Refreshes the environment and reflects the environment, enlarging the landscape"
       Elementos:
         categoria.revit: "[ OST_Planting : OST_PlantingHiddenLines : OST_Floors : OST_Furniture : OST_Entourage ]"
-        classe.ifc: "[ IfcGeographicElement : IfcSlab : IfcPavement : IfcKerb : IfcBuildingElementProxy : IfcLamp : IfcLightFixture : IfcSignal ]"
+        classe.ifc: "[ IfcGeographicElement : IfcSlab : IfcPavement : IfcKerb : IfcPlant : IfcLamp : IfcLightFixture : IfcSignal ]"
       Códigos:
         código.abnt: "[ 3E.02.12 ]"
 
@@ -2889,7 +2889,7 @@ Ontologia:
         en: "Ornamental landscape element that uses moving water to create visual, sound and sensory effects in gardens, squares and public spaces"
       Elementos:
         categoria.revit: "[ OST_Planting : OST_PlantingHiddenLines : OST_Floors : OST_Furniture : OST_Entourage ]"
-        classe.ifc: "[ IfcGeographicElement : IfcSlab : IfcPavement : IfcKerb : IfcBuildingElementProxy : IfcLamp : IfcLightFixture : IfcSignal ]"
+        classe.ifc: "[ IfcGeographicElement : IfcSlab : IfcPavement : IfcKerb : IfcPlant : IfcLamp : IfcLightFixture : IfcSignal ]"
       Códigos:
         código.abnt: "[ 3E.02.12 ]"
 
@@ -2905,7 +2905,7 @@ Ontologia:
         en: "Ornamental landscaping element that simulates the natural flow of falling water, integrating aesthetics, shading, freshness and sound into the landscaping project"
       Elementos:
         categoria.revit: "[ OST_Planting : OST_PlantingHiddenLines : OST_Floors : OST_Furniture : OST_Entourage ]"
-        classe.ifc: "[ IfcGeographicElement : IfcSlab : IfcPavement : IfcKerb : IfcBuildingElementProxy : IfcLamp : IfcLightFixture : IfcSignal ]"
+        classe.ifc: "[ IfcGeographicElement : IfcSlab : IfcPavement : IfcKerb : IfcPlant : IfcLamp : IfcLightFixture : IfcSignal ]"
       Códigos:
         código.abnt: "[ 3E.02.12 ]"
 
@@ -2921,7 +2921,7 @@ Ontologia:
         en: "Dense grouping of trees, with a natural or semi-natural appearance. Ideal for contemplation areas and wildlife refuge"
       Elementos:
         categoria.revit: "[ OST_Planting : OST_PlantingHiddenLines : OST_Floors : OST_Furniture : OST_Entourage ]"
-        classe.ifc: "[ IfcGeographicElement : IfcSlab : IfcPavement : IfcKerb : IfcBuildingElementProxy : IfcLamp : IfcLightFixture : IfcSignal ]"
+        classe.ifc: "[ IfcGeographicElement : IfcSlab : IfcPavement : IfcKerb : IfcPlant : IfcLamp : IfcLightFixture : IfcSignal ]"
       Códigos:
         código.abnt: "[ 3E.02.12 ]"
 
@@ -2937,7 +2937,7 @@ Ontologia:
         en: "A path flanked by trees, usually symmetrical and with an aesthetic and shading function."
       Elementos:
         categoria.revit: "[ OST_Planting : OST_PlantingHiddenLines : OST_Floors : OST_Furniture : OST_Entourage ]"
-        classe.ifc: "[ IfcGeographicElement : IfcSlab : IfcPavement : IfcKerb : IfcBuildingElementProxy : IfcLamp : IfcLightFixture : IfcSignal ]"
+        classe.ifc: "[ IfcGeographicElement : IfcSlab : IfcPavement : IfcKerb : IfcPlant : IfcLamp : IfcLightFixture : IfcSignal ]"
       Códigos:
         código.abnt: "[ 3E.02.12 ]"
 
@@ -2953,7 +2953,7 @@ Ontologia:
         en: "Strip of vegetation used to delimit paths, flowerbeds or buildings. Usually composed of small flowering plants. Create visual finish and spatial organization"
       Elementos:
         categoria.revit: "[ OST_Planting : OST_PlantingHiddenLines : OST_Floors : OST_Furniture : OST_Entourage ]"
-        classe.ifc: "[ IfcGeographicElement : IfcSlab : IfcPavement : IfcKerb : IfcBuildingElementProxy : IfcLamp : IfcLightFixture : IfcSignal ]"
+        classe.ifc: "[ IfcGeographicElement : IfcSlab : IfcPavement : IfcKerb : IfcPlant : IfcLamp : IfcLightFixture : IfcSignal ]"
       Códigos:
         código.abnt: "[ 3E.02.12 ]"
 
@@ -2969,7 +2969,7 @@ Ontologia:
         en: "Class used to identify and position the plants used on the sidewalks of a development"
       Elementos:
         categoria.revit: "[ OST_Planting : OST_PlantingHiddenLines : OST_Floors : OST_Furniture : OST_Entourage ]"
-        classe.ifc: "[ IfcGeographicElement : IfcSlab : IfcPavement : IfcKerb : IfcBuildingElementProxy : IfcLamp : IfcLightFixture : IfcSignal ]"
+        classe.ifc: "[ IfcGeographicElement : IfcSlab : IfcPavement : IfcKerb : IfcPlant : IfcLamp : IfcLightFixture : IfcSignal ]"
       Códigos:
         código.abnt: "[ 3E.02.12 ]"
 
@@ -2985,7 +2985,7 @@ Ontologia:
         en: "Compact grouping of plants of the same species or function to create visual impact, fill, or enhancement. It can be shrubby, herbaceous or flowery"
       Elementos:
         categoria.revit: "[ OST_Planting : OST_PlantingHiddenLines : OST_Floors : OST_Furniture : OST_Entourage ]"
-        classe.ifc: "[ IfcGeographicElement : IfcSlab : IfcPavement : IfcKerb : IfcBuildingElementProxy : IfcLamp : IfcLightFixture : IfcSignal ]"
+        classe.ifc: "[ IfcGeographicElement : IfcSlab : IfcPavement : IfcKerb : IfcPlant : IfcLamp : IfcLightFixture : IfcSignal ]"
       Códigos:
         código.abnt: "[ 3E.02.12 ]"
 
@@ -3001,7 +3001,7 @@ Ontologia:
         en: "Line of plants arranged linearly. Used for hedges, delineation or marking of visual axes"
       Elementos:
         categoria.revit: "[ OST_Planting : OST_PlantingHiddenLines : OST_Floors : OST_Furniture : OST_Entourage ]"
-        classe.ifc: "[ IfcGeographicElement : IfcSlab : IfcPavement : IfcKerb : IfcBuildingElementProxy : IfcLamp : IfcLightFixture : IfcSignal ]"
+        classe.ifc: "[ IfcGeographicElement : IfcSlab : IfcPavement : IfcKerb : IfcPlant : IfcLamp : IfcLightFixture : IfcSignal ]"
       Códigos:
         código.abnt: "[ 3E.02.12 ]"
 
@@ -3017,7 +3017,7 @@ Ontologia:
         en: "Plants used on the sidewalks of a project"
       Elementos:
         categoria.revit: "[ OST_Planting : OST_PlantingHiddenLines : OST_Floors : OST_Furniture : OST_Entourage ]"
-        classe.ifc: "[ IfcGeographicElement : IfcSlab : IfcPavement : IfcKerb : IfcBuildingElementProxy : IfcLamp : IfcLightFixture : IfcSignal ]"
+        classe.ifc: "[ IfcGeographicElement : IfcSlab : IfcPavement : IfcKerb : IfcPlant : IfcLamp : IfcLightFixture : IfcSignal ]"
       Códigos:
         código.abnt: "[ 3E.02.12 ]"
 
@@ -3033,7 +3033,7 @@ Ontologia:
         en: "Class used to identify and position the plants used in the pergolas of a project"
       Elementos:
         categoria.revit: "[ OST_Planting : OST_PlantingHiddenLines : OST_Floors : OST_Furniture : OST_Entourage ]"
-        classe.ifc: "[ IfcGeographicElement : IfcSlab : IfcPavement : IfcKerb : IfcBuildingElementProxy : IfcLamp : IfcLightFixture : IfcSignal ]"
+        classe.ifc: "[ IfcGeographicElement : IfcSlab : IfcPavement : IfcKerb : IfcPlant : IfcLamp : IfcLightFixture : IfcSignal ]"
       Códigos:
         código.abnt: "[ 3E.02.12 ]"
 
@@ -3049,7 +3049,7 @@ Ontologia:
         en: "Landscape element used to identify and position areas of grass flooring in a garden or landscaping project"
       Elementos:
         categoria.revit: "[ OST_Planting : OST_PlantingHiddenLines : OST_Floors : OST_Furniture : OST_Entourage ]"
-        classe.ifc: "[ IfcGeographicElement : IfcSlab : IfcPavement : IfcKerb : IfcBuildingElementProxy : IfcLamp : IfcLightFixture : IfcSignal ]"
+        classe.ifc: "[ IfcGeographicElement : IfcSlab : IfcPavement : IfcKerb : IfcPlant : IfcLamp : IfcLightFixture : IfcSignal ]"
       Códigos:
         código.abnt: "[ 3E.02.12.02 ]"
 
@@ -3065,7 +3065,7 @@ Ontologia:
         en: "Landscape element used to identify and position plants used as boundaries or fences"
       Elementos:
         categoria.revit: "[ OST_Planting : OST_PlantingHiddenLines : OST_Floors : OST_Furniture : OST_Entourage ]"
-        classe.ifc: "[ IfcGeographicElement : IfcSlab : IfcPavement : IfcKerb : IfcBuildingElementProxy : IfcLamp : IfcLightFixture : IfcSignal ]"
+        classe.ifc: "[ IfcGeographicElement : IfcSlab : IfcPavement : IfcKerb : IfcPlant : IfcLamp : IfcLightFixture : IfcSignal ]"
       Códigos:
         código.abnt: "[ 3E.02.12 ]"
 
@@ -3081,7 +3081,7 @@ Ontologia:
         en: "Landscape element created by association of several species forming a sculptural plant volume that can combine colors and textures in the garden"
       Elementos:
         categoria.revit: "[ OST_Planting : OST_PlantingHiddenLines : OST_Floors : OST_Furniture : OST_Entourage ]"
-        classe.ifc: "[ IfcGeographicElement : IfcSlab : IfcPavement : IfcKerb : IfcBuildingElementProxy : IfcLamp : IfcLightFixture : IfcSignal ]"
+        classe.ifc: "[ IfcGeographicElement : IfcSlab : IfcPavement : IfcKerb : IfcPlant : IfcLamp : IfcLightFixture : IfcSignal ]"
       Códigos:
         código.abnt: "[ 3E.02.12 ]"
 
@@ -3097,7 +3097,7 @@ Ontologia:
         en: "Square characterized by little or no presence of vegetation elements. For rest, meditation or aesthetic appreciation of sculptural elements. Includes seats."
       Elementos:
         categoria.revit: "[ OST_Planting : OST_PlantingHiddenLines : OST_Floors : OST_Furniture : OST_Entourage ]"
-        classe.ifc: "[ IfcGeographicElement : IfcSlab : IfcPavement : IfcKerb : IfcBuildingElementProxy : IfcLamp : IfcLightFixture : IfcSignal ]"
+        classe.ifc: "[ IfcGeographicElement : IfcSlab : IfcPavement : IfcKerb : IfcPlant : IfcLamp : IfcLightFixture : IfcSignal ]"
       Códigos:
         código.abnt: "[ 3E.02.12 ]"
 
@@ -3113,7 +3113,7 @@ Ontologia:
         en: "Square characterized by the slight presence of vegetation elements. Large spaces prepared for multitudinous events, with symbolic and sculptural elements. Includes seats."
       Elementos:
         categoria.revit: "[ OST_Planting : OST_PlantingHiddenLines : OST_Floors : OST_Furniture : OST_Entourage ]"
-        classe.ifc: "[ IfcGeographicElement : IfcSlab : IfcPavement : IfcKerb : IfcBuildingElementProxy : IfcLamp : IfcLightFixture : IfcSignal ]"
+        classe.ifc: "[ IfcGeographicElement : IfcSlab : IfcPavement : IfcKerb : IfcPlant : IfcLamp : IfcLightFixture : IfcSignal ]"
       Códigos:
         código.abnt: "[ 3E.02.12 ]"
 
@@ -3129,7 +3129,7 @@ Ontologia:
         en: "Square with abundant presence of elements, vegetation and installations of recreational objects for young people and adults. Prepared with equipment for the elderly, it includes benches and tables for games."
       Elementos:
         categoria.revit: "[ OST_Planting : OST_PlantingHiddenLines : OST_Floors : OST_Furniture : OST_Entourage ]"
-        classe.ifc: "[ IfcGeographicElement : IfcSlab : IfcPavement : IfcKerb : IfcBuildingElementProxy : IfcLamp : IfcLightFixture : IfcSignal ]"
+        classe.ifc: "[ IfcGeographicElement : IfcSlab : IfcPavement : IfcKerb : IfcPlant : IfcLamp : IfcLightFixture : IfcSignal ]"
       Códigos:
         código.abnt: "[ 3E.02.12 ]"
 
@@ -3145,7 +3145,7 @@ Ontologia:
         en: "Square with abundant presence of elements, vegetation and installations of recreational objects for all ages. Prepared for the installation of sales stations, it can be an avenue edge and serve as a space for the modal transfer of public transport."
       Elementos:
         categoria.revit: "[ OST_Planting : OST_PlantingHiddenLines : OST_Floors : OST_Furniture : OST_Entourage ]"
-        classe.ifc: "[ IfcGeographicElement : IfcSlab : IfcPavement : IfcKerb : IfcBuildingElementProxy : IfcLamp : IfcLightFixture : IfcSignal ]"
+        classe.ifc: "[ IfcGeographicElement : IfcSlab : IfcPavement : IfcKerb : IfcPlant : IfcLamp : IfcLightFixture : IfcSignal ]"
       Códigos:
         código.abnt: "[ 3E.02.12 ]"
 
@@ -3161,7 +3161,7 @@ Ontologia:
         en: "Square with abundant presence of elements, vegetation and installations of recreational objects for all ages. Prepared to receive children and adults, preferably located in quiet streets, with little vehicular movement. Prepared for the coexistence of adults and children."
       Elementos:
         categoria.revit: "[ OST_Planting : OST_PlantingHiddenLines : OST_Floors : OST_Furniture : OST_Entourage ]"
-        classe.ifc: "[ IfcGeographicElement : IfcSlab : IfcPavement : IfcKerb : IfcBuildingElementProxy : IfcLamp : IfcLightFixture : IfcSignal ]"
+        classe.ifc: "[ IfcGeographicElement : IfcSlab : IfcPavement : IfcKerb : IfcPlant : IfcLamp : IfcLightFixture : IfcSignal ]"
       Códigos:
         código.abnt: "[ 3E.02.12 ]"
 
@@ -3177,7 +3177,7 @@ Ontologia:
         en: "Green or dry space for rest, meditation or aesthetic appreciation. Includes benches, aromatic spices, shading and sensory elements"
       Elementos:
         categoria.revit: "[ OST_Planting : OST_PlantingHiddenLines : OST_Floors : OST_Furniture : OST_Entourage ]"
-        classe.ifc: "[ IfcGeographicElement : IfcSlab : IfcPavement : IfcKerb : IfcBuildingElementProxy : IfcLamp : IfcLightFixture : IfcSignal ]"
+        classe.ifc: "[ IfcGeographicElement : IfcSlab : IfcPavement : IfcKerb : IfcPlant : IfcLamp : IfcLightFixture : IfcSignal ]"
       Códigos:
         código.abnt: "[ 3E.02.12 ]"
 
@@ -3193,7 +3193,7 @@ Ontologia:
         en: "Garden with symmetrical and geometric arrangement of plants. Pruned plants. Classical inspiration (French, Italian). Use reflective edges, lines and ponds"
       Elementos:
         categoria.revit: "[ OST_Planting : OST_PlantingHiddenLines : OST_Floors : OST_Furniture : OST_Entourage ]"
-        classe.ifc: "[ IfcGeographicElement : IfcSlab : IfcPavement : IfcKerb : IfcBuildingElementProxy : IfcLamp : IfcLightFixture : IfcSignal ]"
+        classe.ifc: "[ IfcGeographicElement : IfcSlab : IfcPavement : IfcKerb : IfcPlant : IfcLamp : IfcLightFixture : IfcSignal ]"
       Códigos:
         código.abnt: "[ 3E.02.12 ]"
 
@@ -3209,7 +3209,7 @@ Ontologia:
         en: "Asymmetrical garden, with organic shapes and freer vegetation. Naturalistic inspiration (English or tropical). Promotes biodiversity and a sense of naturalness"
       Elementos:
         categoria.revit: "[ OST_Planting : OST_PlantingHiddenLines : OST_Floors : OST_Furniture : OST_Entourage ]"
-        classe.ifc: "[ IfcGeographicElement : IfcSlab : IfcPavement : IfcKerb : IfcBuildingElementProxy : IfcLamp : IfcLightFixture : IfcSignal ]"
+        classe.ifc: "[ IfcGeographicElement : IfcSlab : IfcPavement : IfcKerb : IfcPlant : IfcLamp : IfcLightFixture : IfcSignal ]"
       Códigos:
         código.abnt: "[ 3E.02.12 ]"
 
@@ -3225,7 +3225,7 @@ Ontologia:
         en: "Minimalist and contemplative garden, made of ornamental stones (granite, pebbles, quartzite, basalt) with gravel or sand to cover the ground. Xerophytic (drought-adapted) plants, such as succulents and cacti. Use of logs, sculptures, or lanterns as focal points. Symmetry or controlled asymmetry. Contrasting textures between rocks and vegetation"
       Elementos:
         categoria.revit: "[ OST_Planting : OST_PlantingHiddenLines : OST_Floors : OST_Furniture : OST_Entourage ]"
-        classe.ifc: "[ IfcGeographicElement : IfcSlab : IfcPavement : IfcKerb : IfcBuildingElementProxy : IfcLamp : IfcLightFixture : IfcSignal : IfcFurniture ]"
+        classe.ifc: "[ IfcGeographicElement : IfcSlab : IfcPavement : IfcKerb : IfcPlant : IfcLamp : IfcLightFixture : IfcSignal : IfcFurniture ]"
       Códigos:
         código.abnt: "[ 3E.02.12 ]"
 
@@ -3241,7 +3241,7 @@ Ontologia:
         en: "Landscape element used to identify and position the dry floor areas of a garden or landscaping project"
       Elementos:
         categoria.revit: "[ OST_Planting : OST_PlantingHiddenLines : OST_Floors : OST_Furniture : OST_Entourage ]"
-        classe.ifc: "[ IfcGeographicElement : IfcSlab : IfcPavement : IfcKerb : IfcBuildingElementProxy : IfcLamp : IfcLightFixture : IfcSignal : IfcFurniture ]"
+        classe.ifc: "[ IfcGeographicElement : IfcSlab : IfcPavement : IfcKerb : IfcPlant : IfcLamp : IfcLightFixture : IfcSignal : IfcFurniture ]"
       Códigos:
         código.abnt: "[ 3E.02.12.02 ]"
 
@@ -3257,7 +3257,7 @@ Ontologia:
         en: "Landscape element like Public Square Bench."
       Elementos:
         categoria.revit: "[ OST_Planting : OST_PlantingHiddenLines : OST_Floors : OST_Furniture : OST_Entourage ]"
-        classe.ifc: "[ IfcGeographicElement : IfcSlab : IfcPavement : IfcKerb : IfcBuildingElementProxy : IfcLamp : IfcLightFixture : IfcSignal : IfcFurniture ]"
+        classe.ifc: "[ IfcGeographicElement : IfcSlab : IfcPavement : IfcKerb : IfcPlant : IfcLamp : IfcLightFixture : IfcSignal : IfcFurniture ]"
       Códigos:
         código.abnt: "[ 3E.02.12 ]"
 
@@ -3273,7 +3273,7 @@ Ontologia:
         en: "Landscape element like Public square table."
       Elementos:
         categoria.revit: "[ OST_Planting : OST_PlantingHiddenLines : OST_Floors : OST_Furniture : OST_Entourage ]"
-        classe.ifc: "[ IfcGeographicElement : IfcSlab : IfcPavement : IfcKerb : IfcBuildingElementProxy : IfcLamp : IfcLightFixture : IfcSignal : IfcFurniture ]"
+        classe.ifc: "[ IfcGeographicElement : IfcSlab : IfcPavement : IfcKerb : IfcPlant : IfcLamp : IfcLightFixture : IfcSignal : IfcFurniture ]"
       Códigos:
         código.abnt: "[ 3E.02.12.02 ]"
 
@@ -3289,7 +3289,7 @@ Ontologia:
         en: "Landscaping element like Games Table for public square."
       Elementos:
         categoria.revit: "[ OST_Planting : OST_PlantingHiddenLines : OST_Floors : OST_Furniture : OST_Entourage ]"
-        classe.ifc: "[ IfcGeographicElement : IfcSlab : IfcPavement : IfcKerb : IfcBuildingElementProxy : IfcLamp : IfcLightFixture : IfcSignal : IfcFurniture ]"
+        classe.ifc: "[ IfcGeographicElement : IfcSlab : IfcPavement : IfcKerb : IfcPlant : IfcLamp : IfcLightFixture : IfcSignal : IfcFurniture ]"
       Códigos:
         código.abnt: "[ 3E.02.12.02 ]"
 
@@ -3305,7 +3305,7 @@ Ontologia:
         en: "Landscape element like Sculpture of a public square."
       Elementos:
         categoria.revit: "[ OST_Planting : OST_PlantingHiddenLines : OST_Floors : OST_Furniture : OST_Entourage ]"
-        classe.ifc: "[ IfcGeographicElement : IfcSlab : IfcPavement : IfcKerb : IfcBuildingElementProxy : IfcLamp : IfcLightFixture : IfcSignal : IfcFurniture ]"
+        classe.ifc: "[ IfcGeographicElement : IfcSlab : IfcPavement : IfcKerb : IfcPlant : IfcLamp : IfcLightFixture : IfcSignal : IfcFurniture ]"
       Códigos:
         código.abnt: "[ 3E.02.12.02 ]"
 
@@ -3321,7 +3321,7 @@ Ontologia:
         en: "Landscape element like Monument of a public square."
       Elementos:
         categoria.revit: "[ OST_Planting : OST_PlantingHiddenLines : OST_Floors : OST_Furniture : OST_Entourage ]"
-        classe.ifc: "[ IfcGeographicElement : IfcSlab : IfcPavement : IfcKerb : IfcBuildingElementProxy : IfcLamp : IfcLightFixture : IfcSignal : IfcFurniture ]"
+        classe.ifc: "[ IfcGeographicElement : IfcSlab : IfcPavement : IfcKerb : IfcPlant : IfcLamp : IfcLightFixture : IfcSignal : IfcFurniture ]"
       Códigos:
         código.abnt: "[ 3E.02.12.02 ]"
 
@@ -3337,7 +3337,7 @@ Ontologia:
         en: "Landscape element like Public lighting pole."
       Elementos:
         categoria.revit: "[ OST_LightingFixtures : OST_DataDevices , OST_ElectricalConnector , OST_ElectricalFixtures ]"
-        classe.ifc: "[ IfcGeographicElement : IfcSlab : IfcPavement : IfcKerb : IfcBuildingElementProxy : IfcLamp : IfcLightFixture : IfcSignal : IfcFurniture ]"
+        classe.ifc: "[ IfcGeographicElement : IfcSlab : IfcPavement : IfcKerb : IfcPlant : IfcLamp : IfcLightFixture : IfcSignal : IfcFurniture ]"
       Códigos:
         código.abnt: "[ 3E.28.02 ]"
 
@@ -3353,7 +3353,7 @@ Ontologia:
         en: "Landscape element such as Totem or Panel used to inform."
       Elementos:
         categoria.revit: "[ OST_LightingFixtures : OST_DataDevices , OST_ElectricalConnector , OST_ElectricalFixtures ]"
-        classe.ifc: "[ IfcGeographicElement : IfcSlab : IfcPavement : IfcKerb : IfcBuildingElementProxy : IfcLamp : IfcLightFixture : IfcSignal : IfcFurniture ]"
+        classe.ifc: "[ IfcGeographicElement : IfcSlab : IfcPavement : IfcKerb : IfcPlant : IfcLamp : IfcLightFixture : IfcSignal : IfcFurniture ]"
       Códigos:
         código.abnt: "[ 3E.56.02 ]"
 
@@ -3393,7 +3393,7 @@ Ontologia:
           código: "EX"
           descrição: "Declara que a espécie está extinta (EX) de acordo com a Lista Vermelha da União Internacional para a Conservação da Natureza e dos Recursos Naturais (IUCN) das espécies ameaçadas."
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -3404,7 +3404,7 @@ Ontologia:
           código: "EW"
           descrição: "Declara que a espécie está extinta na natureza (EW) de acordo com a Lista Vermelha da União Internacional para a Conservação da Natureza e dos Recursos Naturais (IUCN) das espécies ameaçadas."
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -3415,7 +3415,7 @@ Ontologia:
           código: "CR"
           descrição: "Declara que a espécie está criticamente em perigo (CR) de acordo com a Lista Vermelha da União Internacional para a Conservação da Natureza e dos Recursos Naturais (IUCN) das espécies ameaçadas."
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -3426,7 +3426,7 @@ Ontologia:
           código: "EN"
           descrição: "Declara que a espécie está em perigo (EN) de acordo com a Lista Vermelha da União Internacional para a Conservação da Natureza e dos Recursos Naturais (IUCN) das espécies ameaçadas."
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -3437,7 +3437,7 @@ Ontologia:
           código: "VU"
           descrição: "Declara que a espécie está vulnerável (VU) de acordo com a Lista Vermelha da União Internacional para a Conservação da Natureza e dos Recursos Naturais (IUCN) das espécies ameaçadas."
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -3448,7 +3448,7 @@ Ontologia:
           código: "NT"
           descrição: "Declara que a espécie está quase ameaçada (NT) de acordo com a Lista Vermelha da União Internacional para a Conservação da Natureza e dos Recursos Naturais (IUCN) das espécies ameaçadas."
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -3459,7 +3459,7 @@ Ontologia:
           código: "CD"
           descrição: "Declara que a espécie é dependente de conservação (CD) de acordo com a Lista Vermelha da União Internacional para a Conservação da Natureza e dos Recursos Naturais (IUCN) das espécies ameaçadas."
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -3470,7 +3470,7 @@ Ontologia:
           código: "LC"
           descrição: "Declara que a ameaça de extinção da espécie é pouco preocupante (LC) de acordo com a Lista Vermelha da União Internacional para a Conservação da Natureza e dos Recursos Naturais (IUCN) das espécies ameaçadas."
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -3481,7 +3481,7 @@ Ontologia:
           código: "DD"
           descrição: "Declara que há dados deficientes (DD) para verificar o perigo de extinção da espécie de acordo com a Lista Vermelha da União Internacional para a Conservação da Natureza e dos Recursos Naturais (IUCN) das espécies ameaçadas."
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -3492,7 +3492,7 @@ Ontologia:
           código: "NE"
           descrição: "Declara que o perigo de extinção da espécie não foi avaliado (NE) de acordo com a Lista Vermelha da União Internacional para a Conservação da Natureza e dos Recursos Naturais (IUCN) das espécies ameaçadas."
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -3503,7 +3503,7 @@ Ontologia:
           co2.acreditado: "0.5"
           descrição: "Crédito de cabono por 5 toneladas"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 0P.50.90.09 : 0P.50.90.10 ]"
 
     - Indivíduo:
@@ -3514,7 +3514,7 @@ Ontologia:
           co2.acreditado: "10.0"
           descrição: "Crédito de cabono por 10 toneladas"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 0P.50.90.09 : 0P.50.90.10 ]"
 
     - Indivíduo:
@@ -3525,7 +3525,7 @@ Ontologia:
           co2.acreditado: "100.0"
           descrição: "Crédito de cabono por 100 toneladas"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 0P.50.90.09 : 0P.50.90.10 ]"
 
     - Indivíduo:
@@ -3537,7 +3537,7 @@ Ontologia:
           co2.título: "TCC.FL.2025.0001"
           descrição: "Título de crédito de Carbono emitido pelo INCC, de projeto florestal n° 1 do ano 2025."
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 0P.50.90.09 : 0P.50.90.10 ]"
 
     - Indivíduo:
@@ -3549,7 +3549,7 @@ Ontologia:
           co2.título: "TCC.FL.2025.0002"
           descrição: "Título de crédito de Carbono emitido pelo INCC, de projeto florestal n° 2 do ano 2025."
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 0P.50.90.09 : 0P.50.90.10 ]"
 
     - Indivíduo:
@@ -3561,7 +3561,7 @@ Ontologia:
           co2.título: "TCC.FL.2025.0003"
           descrição: "Título de crédito de Carbono emitido pelo INCC, de projeto florestal n° 3 do ano 2025."
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 0P.50.90.09 : 0P.50.90.10 ]"
 
     - Indivíduo:
@@ -3571,7 +3571,7 @@ Ontologia:
           descrição: "Indivíduo de Classe Conceitual. Não existe no projeto se não estiver representado por um Indivíduo da classe Projeto."
           descrição: "Refere se ao conjunto do reino Fungi. Incluem cogumelos, bolores e leveduras. São heterotróficos, ou seja, não fazem fotossíntese e obtêm energia por decomposição"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -3581,7 +3581,7 @@ Ontologia:
           descrição: "Indivíduo de Classe Conceitual. Não existe no projeto se não estiver representado por um Indivíduo da classe Projeto."
           descrição: "Plantas pequenas e simples, sem vasos condutores, como musgos e hepáticas. Vivem em ambientes úmidos e não produzem sementes nem flores. São as plantas terrestres mais primitivas, importantes para a retenção de água no solo e como indicadores ambientais"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -3591,7 +3591,7 @@ Ontologia:
           descrição: "Indivíduo de Classe Conceitual. Não existe no projeto se não estiver representado por um Indivíduo da classe Projeto."
           descrição: "Plantas que produzem flores e frutos com sementes. Representam o grupo mais diverso do Reino Plantae, incluindo árvores, arbustos, ervas e gramíneas. Exemplos: roseiras, mangueiras, milho"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -3601,7 +3601,7 @@ Ontologia:
           descrição: "Indivíduo de Classe Conceitual. Não existe no projeto se não estiver representado por um Indivíduo da classe Projeto."
           descrição: "Plantas que produzem sementes nuas, ou seja, não envoltas por frutos. Não têm flores. Exemplos: pinheiros e ciprestes"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -3611,7 +3611,7 @@ Ontologia:
           descrição: "Indivíduo de Classe Conceitual. Não existe no projeto se não estiver representado por um Indivíduo da classe Projeto."
           descrição: "Plantas vasculares primitivas, com vasos condutores, mas sem sementes. São semelhantes às samambaias, mas com estrutura mais simples. Exemplo: Selaginella"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -3621,7 +3621,7 @@ Ontologia:
           descrição: "Indivíduo de Classe Conceitual. Não existe no projeto se não estiver representado por um Indivíduo da classe Projeto."
           descrição: "Plantas chamadas de pteridófitas. São plantas vasculares que não produzem sementes. Reproduzem se por esporos e têm folhas geralmente grandes e recortadas"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -3631,7 +3631,7 @@ Ontologia:
           descrição: "Indivíduo de Classe Conceitual. Não existe no projeto se não estiver representado por um Indivíduo da classe Projeto."
           descrição: "Sementes com um cotilédone. Folhas com nervuras paralelas, com raízes geralmente fasciculadas (cabeleiras) flores com peças florais em múltiplos de 3. Exemplos: gramíneas, orquídeas, palmeiras, lírios. Muitas espécies são cultivadas para alimentação (como arroz, milho e trigo) ou ornamentação"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -3641,7 +3641,7 @@ Ontologia:
           descrição: "Indivíduo de Classe Conceitual. Não existe no projeto se não estiver representado por um Indivíduo da classe Projeto."
           descrição: "Sementes com dois cotilédones. Folhas com nervuras reticuladas (em rede). Raízes geralmente pivotantes (com raiz principal). Flores com peças florais em múltiplos de 4 ou 5. Exemplo de plantas: feijão, soja, girassol, roseiras. Importância: Inclui grande parte das plantas alimentícias, medicinais e ornamentais"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -3651,7 +3651,7 @@ Ontologia:
           descrição: "Indivíduo de Classe Conceitual. Não existe no projeto se não estiver representado por um Indivíduo da classe Projeto."
           descrição: "Sementes nuas e sem frutos. Folhas geralmente aciculadas (em forma de agulha). Presença de estróbilos (cones) como estruturas reprodutivas. Exemplo de plantas: pinheiros, ciprestes, araucárias. Importância: Muitas espécies são utilizadas na produção de madeira, papel e resinas"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -3661,7 +3661,7 @@ Ontologia:
           descrição: "Indivíduo de Classe Conceitual. Não existe no projeto se não estiver representado por um Indivíduo da classe Projeto."
           descrição: "Inclui cinco famílias. A mais conhecida é a Aquifoliaceae, que inclui o gênero Ilex (os azevinhos). As espécies dessa ordem são majoritariamente arbustos ou árvores pequenas, com folhas coriáceas e frutos do tipo drupa."
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -3671,7 +3671,7 @@ Ontologia:
           descrição: "Indivíduo de Classe Conceitual. Não existe no projeto se não estiver representado por um Indivíduo da classe Projeto."
           descrição: "Inclui as palmeiras. São monocotiledôneas lenhosas com folhas grandes e inflorescências protegidas por espatas. Produzem frutos como coco, palmito e tâmaras"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -3681,7 +3681,7 @@ Ontologia:
           descrição: "Indivíduo de Classe Conceitual. Não existe no projeto se não estiver representado por um Indivíduo da classe Projeto."
           descrição: "Inclui herbáceas como lírios, cebolas, alhos e orquídeas. Possuem flores com seis tépalas e sementes com fitomelanina. É a segunda ordem mais importante economicamente entre as monocotiledôneas."
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -3691,7 +3691,7 @@ Ontologia:
           descrição: "Indivíduo de Classe Conceitual. Não existe no projeto se não estiver representado por um Indivíduo da classe Projeto."
           descrição: "Inclui a família Asteraceae, a maior entre as angiospermas. Suas flores são compostas em capítulos, como girassol, margarida e camomila. Importantes para polinizadores e medicina"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -3701,7 +3701,7 @@ Ontologia:
           descrição: "Indivíduo de Classe Conceitual. Não existe no projeto se não estiver representado por um Indivíduo da classe Projeto."
           descrição: "Inclui ervas, arbustos e árvores com folhas alternas e flores vistosas, muitas vezes dispostas em inflorescências escorpioides. A família mais representativa é Boraginaceae, conhecida por espécies como o 'confrei' e o 'não te esqueças de mim'"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -3711,7 +3711,7 @@ Ontologia:
           descrição: "Indivíduo de Classe Conceitual. Não existe no projeto se não estiver representado por um Indivíduo da classe Projeto."
           descrição: "Inclui mais de 4.000 espécies, muitas delas com importância econômica, como couve, mostarda, papaia e moringa. Uma característica de esta ordem é a produção de compostos de glucosinolato, conhecidos como 'óleos de mostarda'"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -3721,7 +3721,7 @@ Ontologia:
           descrição: "Indivíduo de Classe Conceitual. Não existe no projeto se não estiver representado por um Indivíduo da classe Projeto."
           descrição: "Inclui diversas plantas como beterraba, cactos e amaranto. Muitas têm pigmentos betalaínicos em vez de antocianinas. Adaptadas a ambientes áridos e salinos"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -3731,7 +3731,7 @@ Ontologia:
           descrição: "Indivíduo de Classe Conceitual. Não existe no projeto se não estiver representado por um Indivíduo da classe Projeto."
           descrição: "Inclui arbustos e árvores como Celastraceae. Possuem folhas simples, frutos cápsulas ou drupas, e são comuns em florestas tropicais e temperadas"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -3741,7 +3741,7 @@ Ontologia:
           descrição: "Indivíduo de Classe Conceitual. Não existe no projeto se não estiver representado por um Indivíduo da classe Projeto."
           descrição: "Inclui trepadeiras e herbáceas com flores unissexuais, pentâmeras como as abóbora, melancia e begônias. Muitas são trepadeiras com frutos comestíveis ou flores ornamentais"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -3751,7 +3751,7 @@ Ontologia:
           descrição: "Indivíduo de Classe Conceitual. Não existe no projeto se não estiver representado por um Indivíduo da classe Projeto."
           descrição: "Inclui plantas como chá (Camellia), mirtilo, azaleia e caju. Muitas têm folhas coriáceas e flores vistosas. Importantes na horticultura e alimentação"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -3761,7 +3761,7 @@ Ontologia:
           descrição: "Indivíduo de Classe Conceitual. Não existe no projeto se não estiver representado por um Indivíduo da classe Projeto."
           descrição: "Inclui as leguminosas (Fabaceae), como feijão, soja e ervilha. Fixam nitrogênio no solo por simbiose com bactérias. Frutos em forma de vagem"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -3771,7 +3771,7 @@ Ontologia:
           descrição: "Indivíduo de Classe Conceitual. Não existe no projeto se não estiver representado por um Indivíduo da classe Projeto."
           descrição: "Inclui famílias como Apocynaceae e Rubiaceae. Muitas espécies têm látex e flores vistosas. Algumas são medicinais, como a quina e o jasmim"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -3781,7 +3781,7 @@ Ontologia:
           descrição: "Indivíduo de Classe Conceitual. Não existe no projeto se não estiver representado por um Indivíduo da classe Projeto."
           descrição: "Inclui plantas como lavanda, alecrim, manjericão e ipê. Muitas têm folhas aromáticas e flores bilabiadas. Importantes na culinária e paisagismo"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -3791,7 +3791,7 @@ Ontologia:
           descrição: "Indivíduo de Classe Conceitual. Não existe no projeto se não estiver representado por um Indivíduo da classe Projeto."
           descrição: "Inclui árvores aromáticas como canela e louro (Lauraceae). Possuem folhas simples e flores pequenas. Comuns em florestas tropicais úmidas"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -3801,7 +3801,7 @@ Ontologia:
           descrição: "Indivíduo de Classe Conceitual. Não existe no projeto se não estiver representado por um Indivíduo da classe Projeto."
           descrição: "Inclui árvores tropicais como a castanheira-do-pará. Árvores de grande porte, arbustos ou lianas com folhas simples, alternas, geralmente sem estípulas. nervação peninérvea. Flores grandes, vistosas, bissexuais, com simetria radial ou bilateral. inflorescências racemosas ou paniculadas"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -3811,7 +3811,7 @@ Ontologia:
           descrição: "Indivíduo de Classe Conceitual. Não existe no projeto se não estiver representado por um Indivíduo da classe Projeto."
           descrição: "Inclui flores grandes e numerosas peças florais como magnólias e anonáceas. Representa formas primitivas de angiospermas"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -3821,7 +3821,7 @@ Ontologia:
           descrição: "Indivíduo de Classe Conceitual. Não existe no projeto se não estiver representado por um Indivíduo da classe Projeto."
           descrição: "Inclui Euphorbiaceae, Clusiaceae, Passifloraceae e outras. Grande diversidade morfológica e ecológica"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -3831,7 +3831,7 @@ Ontologia:
           descrição: "Indivíduo de Classe Conceitual. Não existe no projeto se não estiver representado por um Indivíduo da classe Projeto."
           descrição: "Inclui plantas com flores vistosas, geralmente com pétalas livres e estames numerosos. Muitas possuem mucilagem e tricomas estrelados (hibiscos, algodoeiros), Bombacaceae (baobás), Sterculiaceae. Têm importância econômica para a produção de fibras (algodão), madeira, e óleos. São ornamentais"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -3841,7 +3841,7 @@ Ontologia:
           descrição: "Indivíduo de Classe Conceitual. Não existe no projeto se não estiver representado por um Indivíduo da classe Projeto."
           descrição: "Inclui flores geralmente com ovário ínfero, hipanto bem desenvolvido, estames numerosos. Folhas simples e aromáticas (goiaba, eucalipto, cravo da índia), Melastomataceae, Onagraceae. Frutas tropicais, óleos essenciais, madeira"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -3851,7 +3851,7 @@ Ontologia:
           descrição: "Indivíduo de Classe Conceitual. Não existe no projeto se não estiver representado por um Indivíduo da classe Projeto."
           descrição: "Inclui cinco famílias botânicas, com espécies que vão de ervas saprófitas a árvores tropicais, distribuídas principalmente em regiões pantropicais. Ela é reconhecida por sistemas modernos de classificação como o APG III e inclui plantas com grande diversidade morfológica e ecológica."
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -3861,7 +3861,7 @@ Ontologia:
           descrição: "Indivíduo de Classe Conceitual. Não existe no projeto se não estiver representado por um Indivíduo da classe Projeto."
           descrição: "Inclui as coníferas, plantas gimnospermas com folhas aciculares ou escamiformes, sementes nuas em cones (pinheiros e ciprestes). Madeira, resinas, papel, paisagismo"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -3871,7 +3871,7 @@ Ontologia:
           descrição: "Indivíduo de Classe Conceitual. Não existe no projeto se não estiver representado por um Indivíduo da classe Projeto."
           descrição: "Inclui plantas monocotiledôneas de famílias como Poaceae (gramíneas), Bromeliaceae (bromélias) e Cyperaceae (cipós e juncos). Reúne cerca de 20 mil espécies distribuídas em 16 famílias reconhecidas"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -3881,7 +3881,7 @@ Ontologia:
           descrição: "Indivíduo de Classe Conceitual. Não existe no projeto se não estiver representado por um Indivíduo da classe Projeto."
           descrição: "Inclui plantas com flor que reúne famílias botânicas distintas, como Proteaceae, Platanaceae, Nelumbonaceae e Sabiaceae, com ampla distribuição geográfica e diversidade morfológica"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -3891,7 +3891,7 @@ Ontologia:
           descrição: "Indivíduo de Classe Conceitual. Não existe no projeto se não estiver representado por um Indivíduo da classe Projeto."
           descrição: "Inclui diversidade morfológica de flores geralmente com cinco pétalas, folhas compostas ou simples (rosas, maçãs, morangos, figueiras, amoreiras). Frutas, ornamentais, madeira"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -3901,7 +3901,7 @@ Ontologia:
           descrição: "Indivíduo de Classe Conceitual. Não existe no projeto se não estiver representado por um Indivíduo da classe Projeto."
           descrição: "Inclui muitas espécies de hemiparasitas, com raízes modificadas para absorver nutrientes de outras plantas. Flores pequenas e pouco vistosas (sândalo e ervas de passarinho). Óleos aromáticos, ornamentais, ecologia de parasitismo vegetal"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -3911,7 +3911,7 @@ Ontologia:
           descrição: "Indivíduo de Classe Conceitual. Não existe no projeto se não estiver representado por um Indivíduo da classe Projeto."
           descrição: "Inclui árvores e arbustos com folhas compostas, flores pequenas, muitas vezes com disco nectarífero. Frutos variados (lichia, guaraná, laranja, limão, manga, caju). Frutas tropicais, óleos essenciais, madeira"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -3921,7 +3921,7 @@ Ontologia:
           descrição: "Indivíduo de Classe Conceitual. Não existe no projeto se não estiver representado por um Indivíduo da classe Projeto."
           descrição: "Inclui cerca de 5 famílias botânicas. Flores bissexuais com cinco pétalas fundidas (corola simpétala), folhas alternas ou opostas, geralmente simples e sem estípulas. Frutos variados, como bagas, cápsulas ou drupas. Floema interno e sementes com testa lisa. Simetria floral geralmente radial (actinomorfa), podendo ser ligeiramente bilateral (zigomorfa)"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -3931,7 +3931,7 @@ Ontologia:
           descrição: "Indivíduo de Classe Conceitual. Não existe no projeto se não estiver representado por um Indivíduo da classe Projeto."
           descrição: "Inclui flores vistosas, simétricas, com labelo como o gengibre, cúrcuma, helicônia. São plantas tropicais com rizomas aromáticos e flores atrativas"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -3942,7 +3942,7 @@ Ontologia:
           tipo.botânico: "Arbustos e árvores"
           descrição: "Inclui muitas espécies de hemiparasitas, com raízes modificadas para absorver nutrientes de outras plantas. Flores pequenas e pouco vistosas (sândalo e ervas de passarinho). Óleos aromáticos, ornamentais, ecologia de parasitismo vegetal. Frutíferas tropicais, muitas com resina aromática"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -3953,7 +3953,7 @@ Ontologia:
           tipo.botânico: "Arbustos e árvores"
           descrição: "Inclui flores grandes e numerosas peças florais. Representa formas primitivas de angiospermas. Plantas tropicais, com folhas aromáticas e frutos comestíveis"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -3964,7 +3964,7 @@ Ontologia:
           tipo.botânico: "Arbustos, árvores e lianas"
           descrição: "Inclui muitas espécies que têm látex e flores vistosas. Algumas são medicinais, como a quina e o jasmim Látex branco, flores vistosas, algumas tóxicas"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -3975,7 +3975,7 @@ Ontologia:
           tipo.botânico: "Arbustos e árvores"
           descrição: "Inclui árvores e arbustos dioicos, com folhas coriáceas e frutos do tipo drupa. Seu gênero mais representativo é Ilex, que inclui a erva-mate (Ilex paraguariensis) e o azevinho europeu (Ilex aquifolium)."
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -3986,7 +3986,7 @@ Ontologia:
           tipo.botânico: "Árvores coníferas"
           descrição: "Inclui as coníferas, plantas gimnospermas com folhas aciculares ou escamiformes, sementes nuas em cones (pinheiros e ciprestes). Madeira, resinas, papel, paisagismo. Coníferas tropicais, gimnospermas"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -3997,7 +3997,7 @@ Ontologia:
           tipo.botânico: "Palmeiras"
           descrição: "Inclui as palmeiras. São monocotiledôneas lenhosas com folhas grandes e inflorescências protegidas por espatas. Produzem frutos como coco, palmito e tâmaras. Palmeiras com folhas em leque ou pena"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -4008,7 +4008,7 @@ Ontologia:
           tipo.botânico: "Arbustos, ervas e lianas"
           descrição: "Inclui plantas da ordem de monocotiledôneas herbáceas como lírios, cebolas, alhos e orquídeas. Possuem flores com seis pétalas e sementes com fitomelanina. É a segunda ordem mais importante economicamente entre as monocotiledôneas. Herbáceas e suculentas, são resistentes à seca"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -4019,7 +4019,7 @@ Ontologia:
           tipo.botânico: "Arbustos e ervas"
           descrição: "Inclui a família Asteraceae, a maior entre as angiospermas. Suas flores são compostas em capítulos, como girassol, margarida e camomila. Importantes para polinizadores e medicina Maior família de angiospermas, flores compostas"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -4030,7 +4030,7 @@ Ontologia:
           tipo.botânico: "Arbustos e árvores"
           descrição: "Inclui herbáceas ornamentais com folhas assimétricas e flores pequenas como as begonias"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -4041,7 +4041,7 @@ Ontologia:
           tipo.botânico: "Arbustos, árvores e lianas"
           descrição: "Inclui plantas como lavanda, alecrim, manjericão e ipê. Muitas têm folhas aromáticas e flores bilabiadas. Importantes na culinária e paisagismo Flores tubulares, muito usadas em paisagismo"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -4052,7 +4052,7 @@ Ontologia:
           tipo.botânico: "Arbustos, árvores, ervas e trepadeiras"
           descrição: "Inclui cerca de 200 gêneros e mais de 2.600 espécies de ervas, arbustos, árvores e trepadeiras, com destaque para flores vistosas e inflorescências escorpioides"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -4063,7 +4063,7 @@ Ontologia:
           tipo.botânico: "Arbustos e árvores"
           descrição: "Inclui árvores e arbustos ricos em resinas aromáticas, como a mirra e o olíbano"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -4074,7 +4074,7 @@ Ontologia:
           tipo.botânico: "Cacto"
           descrição: "Inclui plantas suculentas adaptadas a ambientes áridos, conhecidas por seus caules espinhosos e capacidade de armazenar água"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -4085,7 +4085,7 @@ Ontologia:
           tipo.botânico: "Arbustos e árvores"
           descrição: "Inclui Euphorbiaceae, Clusiaceae, Passifloraceae e outras. Grande diversidade morfológica e ecológica Tropicais, madeira e óleos medicinais"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -4096,7 +4096,7 @@ Ontologia:
           tipo.botânico: "Árvores"
           descrição: "Inclui Euphorbiaceae, Clusiaceae, Passifloraceae e outras. Grande diversidade morfológica e ecológica Frutos oleaginosos, madeira densa"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -4107,7 +4107,7 @@ Ontologia:
           tipo.botânico: "Arbustos e árvores"
           descrição: "Inclui arbusto e árvores como Celastraceae. Possuem folhas simples, frutos cápsulas ou drupas, e são comuns em florestas tropicais e temperadas Frutos coloridos, folhas simples"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -4118,7 +4118,7 @@ Ontologia:
           tipo.botânico: "Arbustos e árvores"
           descrição: "Inclui Euphorbiaceae, Clusiaceae, Passifloraceae e outras. Grande diversidade morfológica e ecológica Tropicais, frutos comestíveis"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -4129,7 +4129,7 @@ Ontologia:
           tipo.botânico: "Arbustos e árvores"
           descrição: "Inclui Euphorbiaceae, Clusiaceae, Passifloraceae e outras. Grande diversidade morfológica e ecológica Látex amarelo, frutos tropicais"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -4140,7 +4140,7 @@ Ontologia:
           tipo.botânico: "Arbustos e árvores"
           descrição: "Inclui flores geralmente com ovário ínfero, hipanto bem desenvolvido, estames numerosos. Folhas simples e aromáticas (goiaba, eucalipto, cravo da índia), Melastomataceae, Onagraceae. Frutas tropicais, óleos essenciais, madeira. Folhas opostas, frutos secos ou drupas"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -4151,7 +4151,7 @@ Ontologia:
           tipo.botânico: "Arbustos e árvores"
           descrição: "Inclui Euphorbiaceae, Clusiaceae, Passifloraceae e outras. Grande diversidade morfológica e ecológica Tropicais, algumas com alcaloides"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -4162,7 +4162,7 @@ Ontologia:
           tipo.botânico: "Arbustos, árvores e ervas suculentas"
           descrição: "Inclui Euphorbiaceae, Clusiaceae, Passifloraceae e outras. Grande diversidade morfológica e ecológica Látex, diversidade morfológica"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -4173,7 +4173,7 @@ Ontologia:
           tipo.botânico: "Arbustos, árvores, ervas e lianas"
           descrição: "Inclui as leguminosas (Fabaceae), como feijão, soja e ervilha. Fixam nitrogênio no solo por simbiose com bactérias. Frutos em forma de vagem Leguminosas fixadoras de nitrogênio"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -4184,7 +4184,7 @@ Ontologia:
           tipo.botânico: "Arbustos e ervas"
           descrição: "Inclui herbáceas tropicais com folhas grandes e com inflorescências vistosas"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -4195,7 +4195,7 @@ Ontologia:
           tipo.botânico: "Arbustos e ervas"
           descrição: "Inclui Euphorbiaceae, Clusiaceae, Passifloraceae e outras. Grande diversidade morfológica e ecológica Flores pequenas, algumas medicinais"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -4206,7 +4206,7 @@ Ontologia:
           tipo.botânico: "Arbustos e árvores"
           descrição: "Inclui árvores aromáticas como canela e louro (Lauraceae). Possuem folhas simples e flores pequenas. Comuns em florestas tropicais úmidas. Folhas aromáticas, madeira nobre"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -4217,7 +4217,7 @@ Ontologia:
           tipo.botânico: "Árvores"
           descrição: "Inclui plantas como chá (Camellia), mirtilo, azaleia e caju. Muitas têm folhas coriáceas e flores vistosas. Importantes na horticultura e alimentação Frutos grandes, madeira densa"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -4228,7 +4228,7 @@ Ontologia:
           tipo.botânico: "Arbustos, árvores e ervas"
           descrição: "Inclui flores geralmente com ovário ínfero, hipanto bem desenvolvido, estames numerosos. Folhas simples e aromáticas (goiaba, eucalipto, cravo da índia), Melastomataceae, Onagraceae. Frutas tropicais, óleos essenciais, madeira. Flores vistosas, folhas simples"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -4239,7 +4239,7 @@ Ontologia:
           tipo.botânico: "Arbustos, árvores e lianas"
           descrição: "Inclui árvores e arbustos reconhecidos por suas flores grandes, aromáticas e estrutura floral primitiva. Inclui gêneros como Magnolia e Liriodendron"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -4250,7 +4250,7 @@ Ontologia:
           tipo.botânico: "Arbustos, árvores e lianas"
           descrição: "Inclui Euphorbiaceae, Clusiaceae, Passifloraceae e outras. Grande diversidade morfológica e ecológica Frutos com asas, flores com glândulas"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -4261,7 +4261,7 @@ Ontologia:
           tipo.botânico: "Arbustos, árvores e ervas"
           descrição: "Inclui plantas com flores vistosas, geralmente com pétalas livres e estames numerosos. Muitas possuem mucilagem e tricomas estrelados.  (hibiscos, algodoeiros), Bombacaceae (baobás), Sterculiaceae. Importância econômica: Produção de fibras (algodão), madeira, óleos e ornamentais. Frutos secos, flores vistosas"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -4272,7 +4272,7 @@ Ontologia:
           tipo.botânico: "Arbustos, árvores e ervas"
           descrição: "Inclui flores geralmente com ovário ínfero, hipanto bem desenvolvido, estames numerosos. Folhas simples e aromáticas (goiaba, eucalipto, cravo da índia), Melastomataceae, Onagraceae. Frutas tropicais, óleos essenciais, madeira. Nervuras paralelas nas folhas, flores coloridas"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -4283,7 +4283,7 @@ Ontologia:
           tipo.botânico: "Árvores"
           descrição: "Inclui árvores e arbusto com folhas compostas, flores pequenas, muitas vezes com disco nectarífero. Frutos variados (lichia, guaraná, laranja, limão, manga, caju). Frutas tropicais, óleos essenciais, madeira. Madeira nobre, folhas compostas"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -4294,7 +4294,7 @@ Ontologia:
           tipo.botânico: "Arbustos, árvores e ervas"
           descrição: "Inclui diversidade morfológica de flores geralmente com cinco pétalas, folhas compostas ou simples (rosas, maçãs, morangos, figueiras, amoreiras). Frutas, ornamentais, madeira. Frutos grandes, látex branco"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -4305,7 +4305,7 @@ Ontologia:
           tipo.botânico: "Arbustos e árvores"
           descrição: "Inclui flores geralmente com ovário ínfero, hipanto bem desenvolvido, estames numerosos. Folhas simples e aromáticas (goiaba, eucalipto, cravo da índia), Melastomataceae, Onagraceae. Frutas tropicais, óleos essenciais, madeira. Folhas aromáticas, frutos comestíveis"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -4316,7 +4316,7 @@ Ontologia:
           tipo.botânico: "Arbustos e árvores"
           descrição: "Inclui trepadeiras ornamentais com brácteas coloridas como os bougainvilles que são amplamente usados em paisagismo urbano e rural"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -4327,7 +4327,7 @@ Ontologia:
           tipo.botânico: "Arbustos e árvores"
           descrição: "Inclui árvores, arbustos e lianas de espécies conhecidas como oliveiras, jasmins e lilases"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -4338,7 +4338,7 @@ Ontologia:
           tipo.botânico: "Arbustos e árvores"
           descrição: "Inclui muitas espécies com raízes modificadas para absorver nutrientes de outras plantas. Flores pequenas e pouco vistosas (sândalo e ervas de passarinho). Óleos aromáticos, ornamentais, ecologia de parasitismo vegetal"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -4349,7 +4349,7 @@ Ontologia:
           tipo.botânico: "Arbustos e árvores"
           descrição: "Inclui muitas espécies epífitas, terrestres com flores complexas de simetria bilateral"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -4360,7 +4360,7 @@ Ontologia:
           tipo.botânico: "Arbustos, ervas e lianas"
           descrição: "Inclui Euphorbiaceae, Clusiaceae, Passifloraceae e outras. Grande diversidade morfológica e ecológica Flores exóticas, frutos comestíveis"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -4371,7 +4371,7 @@ Ontologia:
           tipo.botânico: "Arbustos e ervas"
           descrição: "Inclui diversas plantas como beterraba, cactos e amaranto. Muitas têm pigmentos betalaínicos em vez de antocianinas. Adaptadas a ambientes áridos e salinos Ervas com pigmentos intensos"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -4382,7 +4382,7 @@ Ontologia:
           tipo.botânico: "Ervas e trepadeiras"
           descrição: "Inclui árvores caducifólias de grande porte, conhecidas por seus troncos descamantes e folhas palmadas. O gênero principal é Platanus, amplamente cultivado em regiões temperadas como árvore ornamental"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -4393,7 +4393,7 @@ Ontologia:
           tipo.botânico: "Ervas e trepadeiras"
           descrição: "inclui gramíneas, como trigo, milho, arroz e gramas ornamentais. Desempenha papel vital na alimentação, paisagismo e ecossistemas naturais"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -4404,7 +4404,7 @@ Ontologia:
           tipo.botânico: "Ervas e trepadeiras"
           descrição: "Inclui diversas plantas como beterraba, cactos e amaranto. Muitas têm pigmentos betalaínicos em vez de antocianinas. Adaptadas a ambientes áridos e salinos Folhas alternas, caules articulados"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -4415,7 +4415,7 @@ Ontologia:
           tipo.botânico: "Arbustos, árvores e ervas"
           descrição: "Inclui famílias como Apocynaceae e Rubiaceae. Muitas espécies têm látex e flores vistosas. Algumas são medicinais, como a quina e o jasmim Folhas opostas, flores pequenas"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -4426,7 +4426,7 @@ Ontologia:
           tipo.botânico: "Arbustos e árvores"
           descrição: "Inclui árvores e arbusto com folhas compostas, flores pequenas, muitas vezes com disco nectarífero. Frutos variados (lichia, guaraná, laranja, limão, manga, caju). Frutas tropicais, óleos essenciais, madeira. Frutas cítricas, folhas aromáticas"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -4437,7 +4437,7 @@ Ontologia:
           tipo.botânico: "Arbustos e árvores"
           descrição: "Inclui Euphorbiaceae, Clusiaceae, Passifloraceae e outras. Grande diversidade morfológica e ecológica Folhas simples, flores sem pétalas"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -4448,7 +4448,7 @@ Ontologia:
           tipo.botânico: "Arbustos, árvores e lianas"
           descrição: "Inclui árvores e arbusto com folhas compostas, flores pequenas, muitas vezes com disco nectarífero. Frutos variados (lichia, guaraná, laranja, limão, manga, caju). Frutas tropicais, óleos essenciais, madeira. Frutos com cápsulas, sementes oleosas"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -4459,7 +4459,7 @@ Ontologia:
           tipo.botânico: "Arbustos"
           descrição: "Inclui plantas de folhas simples, alternas, sem estípulas, com flores hermafroditas, geralmente actinomorfas. Corola com 5 pétalas fundidas, formando tubo, funil ou campânula. Estames em número igual ao de pétalas, geralmente 5. Ovário súpero, com dois carpelos e placentação axilar. Fruto tipo baga ou cápsula, com sementes planas ou angulosas"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -4470,7 +4470,7 @@ Ontologia:
           tipo.botânico: "Arbustos, ervas e raramente árvores"
           descrição: "Inclui arbustos e árvores com folhas coriáceas e flores grandes. Usadas em ornamentação e produção de chá. Camellia japonica e Camellia sinensis"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -4481,7 +4481,7 @@ Ontologia:
           tipo.botânico: "Arbustos, ervas e raramente árvores"
           descrição: "Inclui árvores decíduas como os ulmeiros e zelkovas, amplamente distribuídas em regiões temperadas do Hemisfério Norte"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -4492,7 +4492,7 @@ Ontologia:
           tipo.botânico: "Arbustos, ervas e raramente árvores"
           descrição: "Inclui diversidade morfológica de flores geralmente com cinco pétalas, folhas compostas ou simples (rosas, maçãs, morangos, figueiras, amoreiras). Frutas, ornamentais, madeira. Tricomas urticantes, folhas simples"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -4503,7 +4503,7 @@ Ontologia:
           tipo.botânico: "Arbustos"
           descrição: "Inclui cerca de 250 espécies distribuídas principalmente em regiões tropicais. No Brasil, abunda nos campos rupestres do Cerrado e da Cadeia do Espinhaço, com destaque para os gêneros Vellozia e Barbacenia. São plantas solitárias ou cespitosas, geralmente arbustivas, com caule de 3 cm a 6 m de altura"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -4514,7 +4514,7 @@ Ontologia:
           tipo.botânico: "Árvores"
           descrição: "Inclui arbustos e ervas com folhas opostas e flores pequenas. Atraem polinizadores e são usadas em paisagismo"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -4525,7 +4525,7 @@ Ontologia:
           tipo.botânico: "Árvores"
           descrição: "Inclui flores geralmente com ovário ínfero, hipanto bem desenvolvido, estames numerosos. Folhas simples e aromáticas (goiaba, eucalipto, cravo da índia), Melastomataceae, Onagraceae. Frutas tropicais, óleos essenciais, madeira. Madeira leve, flores vistosas"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -4555,7 +4555,7 @@ Ontologia:
           bioma: "Amazônia"
           apta.para.calçada: "Não"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -4585,7 +4585,7 @@ Ontologia:
           bioma: "Cerrado"
           apta.para.calçada: "Sim"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -4615,7 +4615,7 @@ Ontologia:
           bioma: "Cerrado"
           apta.para.calçada: "Sim"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -4645,7 +4645,7 @@ Ontologia:
           bioma: "Cerrado"
           apta.para.calçada: "Sim"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -4675,7 +4675,7 @@ Ontologia:
           bioma: "Mata Atlântica"
           apta.para.calçada: "Sim"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -4705,7 +4705,7 @@ Ontologia:
           bioma: "Caatinga"
           apta.para.calçada: "Sim"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -4735,7 +4735,7 @@ Ontologia:
           bioma: "Cultivada"
           apta.para.calçada: "Sim"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -4765,7 +4765,7 @@ Ontologia:
           bioma: "Litoral"
           apta.para.calçada: "Não"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -4795,7 +4795,7 @@ Ontologia:
           bioma: "Amazônia"
           apta.para.calçada: "Não"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -4825,7 +4825,7 @@ Ontologia:
           bioma: "Amazônia"
           apta.para.calçada: "Não"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -4855,7 +4855,7 @@ Ontologia:
           bioma: "Amazônia"
           apta.para.calçada: "Não"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -4885,7 +4885,7 @@ Ontologia:
           bioma: "Cerrado, Caatinga"
           apta.para.calçada: "Sim"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -4915,7 +4915,7 @@ Ontologia:
           bioma: "Mata Atlântica"
           apta.para.calçada: "Sim"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -4945,7 +4945,7 @@ Ontologia:
           bioma: "Mata Atlântica"
           apta.para.calçada: "Não"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -4975,7 +4975,7 @@ Ontologia:
           bioma: "Mata Atlântica"
           apta.para.calçada: "Não"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -5005,7 +5005,7 @@ Ontologia:
           bioma: "Mata Atlântica"
           apta.para.calçada: "Sim"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -5035,7 +5035,7 @@ Ontologia:
           bioma: "Cerrado"
           apta.para.calçada: "Sim"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -5065,7 +5065,7 @@ Ontologia:
           bioma: "Mata Atlântica"
           apta.para.calçada: "Não"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -5095,7 +5095,7 @@ Ontologia:
           bioma: "Amazônia"
           apta.para.calçada: "Não"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -5125,7 +5125,7 @@ Ontologia:
           bioma: "Mata Atlântica"
           apta.para.calçada: "Não"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -5155,7 +5155,7 @@ Ontologia:
           bioma: "Mata Atlântica"
           apta.para.calçada: "Sim"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -5185,7 +5185,7 @@ Ontologia:
           bioma: "Mata Atlântica"
           apta.para.calçada: "Sim"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -5215,7 +5215,7 @@ Ontologia:
           bioma: "Mata Atlântica"
           apta.para.calçada: "Sim"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -5245,7 +5245,7 @@ Ontologia:
           bioma: "Mata Atlântica"
           apta.para.calçada: "Sim"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -5275,7 +5275,7 @@ Ontologia:
           bioma: "Mata Atlântica"
           apta.para.calçada: "Sim"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -5305,7 +5305,7 @@ Ontologia:
           bioma: "Mata Atlântica"
           apta.para.calçada: "Sim"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -5335,7 +5335,7 @@ Ontologia:
           bioma: "Amazônia, Cerrado"
           apta.para.calçada: "Não"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -5365,7 +5365,7 @@ Ontologia:
           bioma: "Mata Atlântica"
           apta.para.calçada: "Não"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -5395,7 +5395,7 @@ Ontologia:
           bioma: "Pampa"
           apta.para.calçada: "Sim"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -5425,7 +5425,7 @@ Ontologia:
           bioma: "Mata Atlântica"
           apta.para.calçada: "Não"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -5455,7 +5455,7 @@ Ontologia:
           bioma: "Mata Atlântica"
           apta.para.calçada: "Não"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -5485,7 +5485,7 @@ Ontologia:
           bioma: "Caatinga"
           apta.para.calçada: "Não"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -5515,7 +5515,7 @@ Ontologia:
           bioma: "Cerrado"
           apta.para.calçada: "Sim"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -5545,7 +5545,7 @@ Ontologia:
           bioma: "Mata Atlântica"
           apta.para.calçada: "Não"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -5575,7 +5575,7 @@ Ontologia:
           bioma: "Mata Atlântica"
           apta.para.calçada: "Não"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -5605,7 +5605,7 @@ Ontologia:
           bioma: "Mata Atlântica"
           apta.para.calçada: "Sim"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -5635,7 +5635,7 @@ Ontologia:
           bioma: "Mata Atlântica"
           apta.para.calçada: "Sim"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -5665,7 +5665,7 @@ Ontologia:
           bioma: "Mata Atlântica, Cerrado"
           apta.para.calçada: "Sim"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -5695,7 +5695,7 @@ Ontologia:
           bioma: "Mata Atlântica"
           apta.para.calçada: "Não"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -5725,7 +5725,7 @@ Ontologia:
           bioma: "Mata Atlântica"
           apta.para.calçada: "Não"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -5755,7 +5755,7 @@ Ontologia:
           bioma: "Cerrado"
           apta.para.calçada: "Sim"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -5785,7 +5785,7 @@ Ontologia:
           bioma: "Caatinga"
           apta.para.calçada: "Sim"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -5815,7 +5815,7 @@ Ontologia:
           bioma: "Amazônia"
           apta.para.calçada: "Não"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -5845,7 +5845,7 @@ Ontologia:
           bioma: "Mata Atlântica"
           apta.para.calçada: "Não"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -5875,7 +5875,7 @@ Ontologia:
           bioma: "Mata Atlântica"
           apta.para.calçada: "Não"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -5905,7 +5905,7 @@ Ontologia:
           bioma: "Caatinga"
           apta.para.calçada: "Não"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -5935,7 +5935,7 @@ Ontologia:
           bioma: "Cerrado"
           apta.para.calçada: "Não"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -5965,7 +5965,7 @@ Ontologia:
           bioma: "Mata Atlântica"
           apta.para.calçada: "Sim"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -5995,7 +5995,7 @@ Ontologia:
           bioma: "Amazônia"
           apta.para.calçada: "Não"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -6025,7 +6025,7 @@ Ontologia:
           bioma: "Mata Atlântica"
           apta.para.calçada: "Não"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -6055,7 +6055,7 @@ Ontologia:
           bioma: "Mata Atlântica"
           apta.para.calçada: "Sim"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -6085,7 +6085,7 @@ Ontologia:
           bioma: "Cerrado, Amazônia"
           apta.para.calçada: "Não"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -6115,7 +6115,7 @@ Ontologia:
           bioma: "Mata Atlântica"
           apta.para.calçada: "Sim"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -6145,7 +6145,7 @@ Ontologia:
           bioma: "Mata Atlântica"
           apta.para.calçada: "Sim"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -6175,7 +6175,7 @@ Ontologia:
           bioma: "Mata Atlântica"
           apta.para.calçada: "Sim"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -6205,7 +6205,7 @@ Ontologia:
           bioma: "Mata Atlântica"
           apta.para.calçada: "Sim"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -6235,7 +6235,7 @@ Ontologia:
           bioma: "Mata Atlântica"
           apta.para.calçada: "Sim"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -6265,7 +6265,7 @@ Ontologia:
           bioma: "Mata Atlântica (cultivo)"
           apta.para.calçada: "Não"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -6295,7 +6295,7 @@ Ontologia:
           bioma: "Mata Atlântica (cultivo)"
           apta.para.calçada: "Não"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -6325,7 +6325,7 @@ Ontologia:
           bioma: "Cerrado e Mata Atlântica (cultivo)"
           apta.para.calçada: "Não"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -6355,7 +6355,7 @@ Ontologia:
           bioma: "Mata Atlântica"
           apta.para.calçada: "Não"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -6385,7 +6385,7 @@ Ontologia:
           bioma: "Mata Atlântica"
           apta.para.calçada: "Sim"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -6415,7 +6415,7 @@ Ontologia:
           bioma: "Mata Atlântica"
           apta.para.calçada: "Sim"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -6445,7 +6445,7 @@ Ontologia:
           bioma: "Cultivada"
           apta.para.calçada: "Sim"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -6475,7 +6475,7 @@ Ontologia:
           bioma: "Mata Atlântica"
           apta.para.calçada: "Não"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -6505,7 +6505,7 @@ Ontologia:
           bioma: "Mata Atlântica"
           apta.para.calçada: "Não"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -6535,7 +6535,7 @@ Ontologia:
           bioma: "Amazônia"
           apta.para.calçada: "Não"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -6565,7 +6565,7 @@ Ontologia:
           bioma: "Caatinga"
           apta.para.calçada: "Não"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -6595,7 +6595,7 @@ Ontologia:
           bioma: "Amazônia, Cerrado, Mata Atlântica e Pantanal"
           apta.para.calçada: "Não"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -6625,7 +6625,7 @@ Ontologia:
           bioma: "Cultivada"
           apta.para.calçada: "Sim"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -6655,7 +6655,7 @@ Ontologia:
           bioma: "Amazônia"
           apta.para.calçada: "Não"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -6685,7 +6685,7 @@ Ontologia:
           bioma: "Mata Atlântica"
           apta.para.calçada: "Não"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -6715,7 +6715,7 @@ Ontologia:
           bioma: "Mata Atlântica"
           apta.para.calçada: "Não"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -6745,7 +6745,7 @@ Ontologia:
           bioma: "Cultivada"
           apta.para.calçada: "Não"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -6775,7 +6775,7 @@ Ontologia:
           bioma: "Mata Atlântica"
           apta.para.calçada: "Sim"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -6805,7 +6805,7 @@ Ontologia:
           bioma: "Mata Atlântica"
           apta.para.calçada: "Não"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -6835,7 +6835,7 @@ Ontologia:
           bioma: "Pantanal"
           apta.para.calçada: "Não"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -6865,7 +6865,7 @@ Ontologia:
           bioma: "Mata Atlântica"
           apta.para.calçada: "Não"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -6895,7 +6895,7 @@ Ontologia:
           bioma: "Amazônia, Mata Atlântica"
           apta.para.calçada: "Não"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -6925,7 +6925,7 @@ Ontologia:
           bioma: "Cerrado, Mata Atlântica"
           apta.para.calçada: "Sim"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -6955,7 +6955,7 @@ Ontologia:
           bioma: "Mata Atlântica"
           apta.para.calçada: "Sim"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -6985,7 +6985,7 @@ Ontologia:
           bioma: "Cultivada"
           apta.para.calçada: "Sim"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -7015,7 +7015,7 @@ Ontologia:
           bioma: "Cerrado, Mata Atlântica"
           apta.para.calçada: "Sim"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -7045,7 +7045,7 @@ Ontologia:
           bioma: "Mata Atlântica"
           apta.para.calçada: "Sim"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -7075,7 +7075,7 @@ Ontologia:
           bioma: "Cerrado"
           apta.para.calçada: "Não"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -7105,7 +7105,7 @@ Ontologia:
           bioma: "Mata Atlântica"
           apta.para.calçada: "Não"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -7135,7 +7135,7 @@ Ontologia:
           bioma: "Amazônia"
           apta.para.calçada: "Não"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -7165,7 +7165,7 @@ Ontologia:
           bioma: "Cerrado"
           apta.para.calçada: "Não"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -7195,7 +7195,7 @@ Ontologia:
           bioma: "Mata Atlântica"
           apta.para.calçada: "Não"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -7225,7 +7225,7 @@ Ontologia:
           bioma: "Cultivada"
           apta.para.calçada: "Não"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -7255,7 +7255,7 @@ Ontologia:
           bioma: "Mata Atlântica"
           apta.para.calçada: "Não"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -7285,7 +7285,7 @@ Ontologia:
           bioma: "Amazônia, Cerrado"
           apta.para.calçada: "Não"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -7315,7 +7315,7 @@ Ontologia:
           bioma: "Cerrado"
           apta.para.calçada: "Não"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -7345,7 +7345,7 @@ Ontologia:
           bioma: "Mata Atlântica"
           apta.para.calçada: "Não"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -7375,7 +7375,7 @@ Ontologia:
           bioma: "Mata Atlântica"
           apta.para.calçada: "Não"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -7405,7 +7405,7 @@ Ontologia:
           bioma: "Mata de galeria e várzeas inundáveis"
           apta.para.calçada: "Não"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -7435,7 +7435,7 @@ Ontologia:
           bioma: "Caatinga"
           apta.para.calçada: "Não"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -7465,7 +7465,7 @@ Ontologia:
           bioma: "Cultivada"
           apta.para.calçada: "Sim"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -7495,7 +7495,7 @@ Ontologia:
           bioma: "Mata Atlântica"
           apta.para.calçada: "Sim"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -7525,7 +7525,7 @@ Ontologia:
           bioma: "Mata Atlântica"
           apta.para.calçada: "Sim"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -7555,7 +7555,7 @@ Ontologia:
           bioma: "Caatinga"
           apta.para.calçada: "Sim"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -7585,7 +7585,7 @@ Ontologia:
           bioma: "Amazônia"
           apta.para.calçada: "Não"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -7615,7 +7615,7 @@ Ontologia:
           bioma: "Mata Atlântica"
           apta.para.calçada: "Não"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -7645,7 +7645,7 @@ Ontologia:
           bioma: "Cerrado"
           apta.para.calçada: "Sim"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -7675,7 +7675,7 @@ Ontologia:
           bioma: "Cultivada"
           apta.para.calçada: "Sim"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -7705,7 +7705,7 @@ Ontologia:
           bioma: "Mata Atlântica"
           apta.para.calçada: "Não"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -7735,7 +7735,7 @@ Ontologia:
           bioma: "Cultivada"
           apta.para.calçada: "Sim"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -7765,7 +7765,7 @@ Ontologia:
           bioma: "Mata Atlântica"
           apta.para.calçada: "Sim"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -7795,7 +7795,7 @@ Ontologia:
           bioma: "Caatinga"
           apta.para.calçada: "Não"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -7825,7 +7825,7 @@ Ontologia:
           bioma: "Cultivada"
           apta.para.calçada: "Não"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -7855,7 +7855,7 @@ Ontologia:
           bioma: "Mata Atlântica"
           apta.para.calçada: "Não"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -7885,7 +7885,7 @@ Ontologia:
           bioma: "Cultivada"
           apta.para.calçada: "Sim"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -7915,7 +7915,7 @@ Ontologia:
           bioma: "Cultivada"
           apta.para.calçada: "Sim"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -7945,7 +7945,7 @@ Ontologia:
           bioma: "Mata Atlântica"
           apta.para.calçada: "Não"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -7975,7 +7975,7 @@ Ontologia:
           bioma: "Cultivada"
           apta.para.calçada: "Sim"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -8005,7 +8005,7 @@ Ontologia:
           bioma: "Cultivada"
           apta.para.calçada: "Não"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -8035,7 +8035,7 @@ Ontologia:
           bioma: "Cultivada"
           apta.para.calçada: "Sim"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -8065,7 +8065,7 @@ Ontologia:
           bioma: "Cultivada"
           apta.para.calçada: "Não"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -8095,7 +8095,7 @@ Ontologia:
           bioma: "Mata Atlântica"
           apta.para.calçada: "Sim"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -8125,7 +8125,7 @@ Ontologia:
           bioma: "Mata Atlântica"
           apta.para.calçada: "Não"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -8155,7 +8155,7 @@ Ontologia:
           bioma: "Mata Atlântica"
           apta.para.calçada: "Não"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -8185,7 +8185,7 @@ Ontologia:
           bioma: "Amazônia"
           apta.para.calçada: "Não"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -8215,7 +8215,7 @@ Ontologia:
           bioma: "Mata Atlântica"
           apta.para.calçada: "Não"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -8245,7 +8245,7 @@ Ontologia:
           bioma: "Cerrado, Mata Atlântica"
           apta.para.calçada: "Sim"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -8275,7 +8275,7 @@ Ontologia:
           bioma: "Cultivada"
           apta.para.calçada: "Não"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -8305,7 +8305,7 @@ Ontologia:
           bioma: "Amazônia"
           apta.para.calçada: "Não"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -8335,7 +8335,7 @@ Ontologia:
           bioma: "Amazônia"
           apta.para.calçada: "Não"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -8365,7 +8365,7 @@ Ontologia:
           bioma: "Amazônia"
           apta.para.calçada: "Não"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -8395,7 +8395,7 @@ Ontologia:
           bioma: "Cultivada"
           apta.para.calçada: "Não"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -8425,7 +8425,7 @@ Ontologia:
           bioma: "Mata Atlântica"
           apta.para.calçada: "Sim"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -8455,7 +8455,7 @@ Ontologia:
           bioma: "Amazônia"
           apta.para.calçada: "Não"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -8485,7 +8485,7 @@ Ontologia:
           bioma: "Cultivada"
           apta.para.calçada: "Sim"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -8515,7 +8515,7 @@ Ontologia:
           bioma: "Mata Atlântica"
           apta.para.calçada: "Não"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -8545,7 +8545,7 @@ Ontologia:
           bioma: "Amazônia"
           apta.para.calçada: "Não"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -8575,7 +8575,7 @@ Ontologia:
           bioma: "Mata Atlântica"
           apta.para.calçada: "Sim"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -8605,7 +8605,7 @@ Ontologia:
           bioma: "Cultivada"
           apta.para.calçada: "Não"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -8635,7 +8635,7 @@ Ontologia:
           bioma: "Mata Atlântica"
           apta.para.calçada: "Não"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -8665,7 +8665,7 @@ Ontologia:
           bioma: "Cultivada"
           apta.para.calçada: "Não"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -8695,7 +8695,7 @@ Ontologia:
           bioma: "Mata Atlântica"
           apta.para.calçada: "Sim"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -8725,7 +8725,7 @@ Ontologia:
           bioma: "Mata Atlântica"
           apta.para.calçada: "Sim"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -8755,7 +8755,7 @@ Ontologia:
           bioma: "Amazônia"
           apta.para.calçada: "Não"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -8785,7 +8785,7 @@ Ontologia:
           bioma: "Mata Atlântica"
           apta.para.calçada: "Não"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -8815,7 +8815,7 @@ Ontologia:
           bioma: "Cultivada"
           apta.para.calçada: "Não"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -8845,7 +8845,7 @@ Ontologia:
           bioma: "Amazônia"
           apta.para.calçada: "Não"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -8875,7 +8875,7 @@ Ontologia:
           bioma: "Mata Atlântica"
           apta.para.calçada: "Não"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -8905,7 +8905,7 @@ Ontologia:
           bioma: "Mata Atlântica"
           apta.para.calçada: "Não"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -8935,7 +8935,7 @@ Ontologia:
           bioma: "Amazônia"
           apta.para.calçada: "Não"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -8965,7 +8965,7 @@ Ontologia:
           bioma: "Amazônia"
           apta.para.calçada: "Não"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -8995,7 +8995,7 @@ Ontologia:
           bioma: "Cultivada"
           apta.para.calçada: "Sim"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -9025,7 +9025,7 @@ Ontologia:
           bioma: "Amazônia"
           apta.para.calçada: "Não"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -9055,7 +9055,7 @@ Ontologia:
           bioma: "Cerrado"
           apta.para.calçada: "Não"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -9085,7 +9085,7 @@ Ontologia:
           bioma: "Mata Atlântica"
           apta.para.calçada: "Não"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -9115,7 +9115,7 @@ Ontologia:
           bioma: "Mata Atlântica"
           apta.para.calçada: "Sim"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -9145,7 +9145,7 @@ Ontologia:
           bioma: "Cultivada"
           apta.para.calçada: "Não"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -9175,7 +9175,7 @@ Ontologia:
           bioma: "Mata Atlântica"
           apta.para.calçada: "Sim"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -9205,7 +9205,7 @@ Ontologia:
           bioma: "Cultivada"
           apta.para.calçada: "Sim"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -9235,7 +9235,7 @@ Ontologia:
           bioma: "Cultivada"
           apta.para.calçada: "Sim"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -9265,7 +9265,7 @@ Ontologia:
           bioma: "Mata Atlântica"
           apta.para.calçada: "Não"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -9295,7 +9295,7 @@ Ontologia:
           bioma: "Mata Atlântica"
           apta.para.calçada: "Não"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -9325,7 +9325,7 @@ Ontologia:
           bioma: "Mata Atlântica"
           apta.para.calçada: "Não"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -9355,7 +9355,7 @@ Ontologia:
           bioma: "Mata Atlântica"
           apta.para.calçada: "Não"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -9385,7 +9385,7 @@ Ontologia:
           bioma: "Cerrado"
           apta.para.calçada: "Não"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -9415,7 +9415,7 @@ Ontologia:
           bioma: "Cultivada"
           apta.para.calçada: "Não"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -9445,7 +9445,7 @@ Ontologia:
           bioma: "Caatinga"
           apta.para.calçada: "Não"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -9470,7 +9470,7 @@ Ontologia:
           descrição: "Usadas em Jardins tropicais"
           apta.para.calçada: "Não"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -9495,7 +9495,7 @@ Ontologia:
           descrição: "Usadas em  Cercas vivas"
           apta.para.calçada: "Sim"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -9520,7 +9520,7 @@ Ontologia:
           descrição: "Usadas em Vasos"
           apta.para.calçada: "Sim"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -9545,7 +9545,7 @@ Ontologia:
           descrição: "Usadas em Pérgolas"
           apta.para.calçada: "Não"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -9570,7 +9570,7 @@ Ontologia:
           descrição: "Usadas em Vasos"
           apta.para.calçada: "Sim"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -9595,7 +9595,7 @@ Ontologia:
           descrição: "Usadas em medicina popular e jardinagem"
           apta.para.calçada: "Sim"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -9620,7 +9620,7 @@ Ontologia:
           descrição: "Usadas em Cercas vivas"
           apta.para.calçada: "Não"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -9645,7 +9645,7 @@ Ontologia:
           descrição: "Usadas em Jardins ornamentais"
           apta.para.calçada: "Sim"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -9662,7 +9662,7 @@ Ontologia:
           usada.para: "Indicada para jardins residenciais e áreas com tránsito moderado"
           descrição: "Grama de folhas finas e verde-esmeralda"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -9679,7 +9679,7 @@ Ontologia:
           usada.para: "Campos esportivos e áreas com alto tráfego"
           descrição: "Grama de folhas estreitas e crescimento rápido. No Brasil ocorre em todos os biomas Amazônia, Cerrado, Caatinga, Mata Atlântica, Pampa e Pantanal"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -9696,7 +9696,7 @@ Ontologia:
           usada.para: "Indicada para grandes áreas e controle de erosão"
           descrição: "Grama de folhas rústicas e resistentes ao pisoteio"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -9713,7 +9713,7 @@ Ontologia:
           usada.para: "Boa para áreas sombreadas e regiões frias"
           descrição: "Grama de folhas largas e lisas"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -9730,7 +9730,7 @@ Ontologia:
           usada.para: "Regiões litorâneas e tolerante à salinidade"
           descrição: "Grama de folhas lisas e verde escuro"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -9747,7 +9747,7 @@ Ontologia:
           usada.para: "Decorativa para jardins com pouco tráfego"
           descrição: "Grama de folhas muito finas e crescimento lento"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -9764,7 +9764,7 @@ Ontologia:
           usada.para: "Ornamental para bordas e áreas sombreadas"
           descrição: "Planta herbácea perene, conhecida como grama preta ou grama do japão, usada como cobertura ornamental em jardins sombreados. Formam touceiras densas com folhas finas e brilhantes. É resistente à seca, tem 10 a 30 cm de altura"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -9781,7 +9781,7 @@ Ontologia:
           usada.para: "Cobertura vegetal e canteiros"
           descrição: "Grama de folhagem densa com flores amarelas"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -9798,7 +9798,7 @@ Ontologia:
           usada.para: "Indicada para regiões de clima frio"
           descrição: "Grama de folhas largas e verde vibrante"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -9808,7 +9808,7 @@ Ontologia:
           descrição: "Indivíduo de Classe Conceitual. Não existe no projeto se não estiver representado por um Indivíduo da classe Projeto."
           descrição: "Solo de drenagem rápida que pode exigir espaçamento mais próximo"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -9818,7 +9818,7 @@ Ontologia:
           descrição: "Indivíduo de Classe Conceitual. Não existe no projeto se não estiver representado por um Indivíduo da classe Projeto."
           descrição: "Solo ideal com drenagem equilibrada e retenção de nutrientes"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -9828,7 +9828,7 @@ Ontologia:
           descrição: "Indivíduo de Classe Conceitual. Não existe no projeto se não estiver representado por um Indivíduo da classe Projeto."
           descrição: "Solo denso que pode restringir o crescimento das raízes e pode exigir espaçamento mais amplo"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -9838,7 +9838,7 @@ Ontologia:
           descrição: "Indivíduo de Classe Conceitual. Não existe no projeto se não estiver representado por um Indivíduo da classe Projeto."
           descrição: "6 horas ou mais de incidência de luz de sol diaria"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
@@ -9848,72 +9848,72 @@ Ontologia:
           descrição: "Indivíduo de Classe Conceitual. Não existe no projeto se não estiver representado por um Indivíduo da classe Projeto."
           descrição: "Entre 3 e 6 horas de incidência de luz de sol diaria"
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
         nome: Alameda.A
         classe: Plantio.Alameda
         Fatos:
-          é.árvore: "Oiti"
+          é.composta.por: "Oiti"
           descrição: "Indivíduo Concreto de Projeto Paisagístico. É um indivíduo existente no projeto e representado por tipos Conceituais através de propriedades de objeto (ex. é.árvore Oiti)"
           data.de.plantio: "01/01/2025 0:00:00"
           data.de.poda: "-"
           descrição: "Alameda A composta de árvores Oitis plantados segundo indicação do projeto paisagístico."
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
         nome: Alameda.B
         classe: Plantio.Alameda
         Fatos:
-          é.árvore: "Resedá"
+          é.composta.por: "Resedá"
           descrição: "Indivíduo Concreto de Projeto Paisagístico. É um indivíduo existente no projeto e representado por tipos Conceituais através de propriedades de objeto (ex. é.árvore Resedá)"
           data.de.plantio: "01/01/2025 0:00:00"
           data.de.poda: "-"
           descrição: "Alameda B composta de árvores Resedás plantados segundo indicação do projeto paisagístico."
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
         nome: Pérgola.Pe1
         classe: Plantio.Pérgola
         Fatos:
-          é.trepadeira: "Bougainville.Alice"
+          é.composta.por: "Bougainville.Alice"
           descrição: "Indivíduo Concreto de Projeto Paisagístico. É um indivíduo existente no projeto e representado por tipos Conceituais através de propriedades de objeto (ex. é.trepadeira Bougainville.Alice)"
           data.de.plantio: "01/01/2025 0:00:00"
           data.de.poda: "-"
           descrição: "Pérgola.Pe1 composta com Bougainville Alice plantadas segundo o projeto paisagístico."
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
         nome: Pérgola.Pe2
         classe: Plantio.Pérgola
         Fatos:
-          é.trepadeira: "Bougainville.Alice"
+          é.composta.por: "Bougainville.Alice"
           descrição: "Indivíduo Concreto de Projeto Paisagístico. É um indivíduo existente no projeto e representado por tipos Conceituais através de propriedades de objeto (ex. é.trepadeira Bougainville.Alice)"
           data.de.plantio: "01/01/2025 0:00:00"
           data.de.poda: "-"
           descrição: "Pérgola.Pe2 composta com Bougainville Alice plantadas segundo o projeto paisagístico."
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
     - Indivíduo:
         nome: Grama.Jardim.01
         classe: Plantio.Gramado
         Fatos:
-          é.grama: "Grama.Batatais"
+          é.plantado.com: "Grama.Batatais"
           descrição: "Indivíduo Concreto de Projeto Paisagístico. É um indivíduo existente no projeto e representado por tipos Conceituais através de propriedades de objeto (ex. é.grama Grama.Batatais)"
           data.de.plantio: "01/01/2025 0:00:00"
           data.de.corte: "-"
           descrição: "Área de grama plantada por indicação do projeto paisagístico."
           categoria.revit: "[ OST_Planting ]"
-          classe.ifc: "[ IfcGeographicElement ]"
+          classe.ifc: "[ IfcGeographicElement : IfcPlant ]"
           código.abnt: "[ 3E.02.12 ]"
 
 ---
