@@ -2,13 +2,13 @@
 type: TSB
 título: Arquivo de consulta do tema TSB
 autor: Prof. José Luis Menegotto (UFRJ/POLI/DEG)
-data: 12/12/2026 7:09:24
+data: 12/12/2026 7:57:33
 ---
 ```yaml
 
 Ontologia:
   Informação:
-          DataHora: "12/12/2026 7:01:24"
+          DataHora: "12/12/2026 7:49:39"
           Projeto-Cidade: "Rio de Janeiro"
           Projeto-Endereço: "Athos da Silveira Ramos 149"
           Projeto-Prédio: "Centro de Tecnologia"
