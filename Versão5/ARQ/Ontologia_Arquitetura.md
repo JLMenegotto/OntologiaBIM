@@ -2,13 +2,13 @@
 type: Arquitetura
 título: Arquivo de consulta do tema Arquitetura
 autor: Prof. José Luis Menegotto (UFRJ/POLI/DEG)
-data: 10/12/2026 14:19:13
+data: 12/12/2026 7:08:43
 ---
 ```yaml
 
 Ontologia:
   Informação:
-          DataHora: "10/12/2026 14:15:39"
+          DataHora: "12/12/2026 6:58:50"
           Projeto-Cidade: "Rio de Janeiro"
           Projeto-Endereço: "Athos da Silveira Ramos 149"
           Projeto-Prédio: "Centro de Tecnologia"
