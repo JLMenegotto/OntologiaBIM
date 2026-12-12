@@ -2,13 +2,13 @@
 type: CT_Codigos
 título: Arquivo de consulta do tema CT_Codigos
 autor: Prof. José Luis Menegotto (UFRJ/POLI/DEG)
-data: 12/12/2026 8:01:01
+data: 12/12/2026 10:59:21
 ---
 ```yaml
 
 Ontologia:
   Informação:
-          DataHora: "12/12/2026 7:51:36"
+          DataHora: "12/12/2026 10:39:59"
           Projeto-Cidade: "Rio de Janeiro"
           Projeto-Endereço: "Athos da Silveira Ramos 149"
           Projeto-Prédio: "Centro de Tecnologia"
