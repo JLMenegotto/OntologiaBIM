@@ -2,13 +2,13 @@
 type: SomaSUS_2Q
 título: Arquivo de consulta do tema SomaSUS_2Q
 autor: Prof. José Luis Menegotto (UFRJ/POLI/DEG)
-data: 12/12/2026 7:07:24
+data: 12/12/2026 8:02:06
 ---
 ```yaml
 
 Ontologia:
   Informação:
-          DataHora: "12/12/2026 7:03:00"
+          DataHora: "12/12/2026 7:51:12"
           Projeto-Cidade: "Rio de Janeiro"
           Projeto-Endereço: "Athos da Silveira Ramos 149"
           Projeto-Prédio: "Centro de Tecnologia"
