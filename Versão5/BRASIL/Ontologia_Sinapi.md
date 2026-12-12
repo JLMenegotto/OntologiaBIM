@@ -2,13 +2,13 @@
 type: Sinapi
 título: Arquivo de consulta do tema Sinapi
 autor: Prof. José Luis Menegotto (UFRJ/POLI/DEG)
-data: 12/12/2026 7:11:04
+data: 12/12/2026 8:03:30
 ---
 ```yaml
 
 Ontologia:
   Informação:
-          DataHora: "12/12/2026 7:00:08"
+          DataHora: "12/12/2026 7:48:34"
           Projeto-Cidade: "Rio de Janeiro"
           Projeto-Endereço: "Athos da Silveira Ramos 149"
           Projeto-Prédio: "Centro de Tecnologia"
