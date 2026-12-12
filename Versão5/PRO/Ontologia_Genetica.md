@@ -2,13 +2,13 @@
 type: Genetica
 título: Arquivo de consulta do tema Genetica
 autor: Prof. José Luis Menegotto (UFRJ/POLI/DEG)
-data: 12/12/2026 7:06:19
+data: 12/12/2026 7:59:48
 ---
 ```yaml
 
 Ontologia:
   Informação:
-          DataHora: "12/12/2026 7:02:25"
+          DataHora: "12/12/2026 7:50:39"
           Projeto-Cidade: "Rio de Janeiro"
           Projeto-Endereço: "Athos da Silveira Ramos 149"
           Projeto-Prédio: "Centro de Tecnologia"
