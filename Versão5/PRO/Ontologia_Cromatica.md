@@ -2,13 +2,13 @@
 type: Cromatica
 título: Arquivo de consulta do tema Cromatica
 autor: Prof. José Luis Menegotto (UFRJ/POLI/DEG)
-data: 10/12/2026 15:32:54
+data: 12/12/2026 7:05:57
 ---
 ```yaml
 
 Ontologia:
   Informação:
-          DataHora: "10/12/2026 15:28:41"
+          DataHora: "12/12/2026 7:02:04"
           Projeto-Cidade: "Rio de Janeiro"
           Projeto-Endereço: "Athos da Silveira Ramos 149"
           Projeto-Prédio: "Centro de Tecnologia"
