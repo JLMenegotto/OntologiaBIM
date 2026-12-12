@@ -2,18 +2,19 @@
 type: Sinapi
 título: Arquivo de consulta do tema Sinapi
 autor: Prof. José Luis Menegotto (UFRJ/POLI/DEG)
-data: 03/12/2026 11:27:56
+data: 12/12/2026 7:11:04
 ---
 ```yaml
 
 Ontologia:
   Informação:
+          DataHora: "12/12/2026 7:00:08"
+          Projeto-Cidade: "Rio de Janeiro"
+          Projeto-Endereço: "Athos da Silveira Ramos 149"
+          Projeto-Prédio: "Centro de Tecnologia"
+          Projeto-Tipo: "Universidade"
+          Projeto-Organização: "Escola Politécnica da UFRJ"
           Autor: "Prof. José Luis Menegotto - DEG/POLI/UFRJ"
-          Organização: "Escola Politécnica da UFRJ"
-          DataHora: "03/12/2026 11:16:00"
-          Explicação: "-"
-          Explicación: "-"
-          Explanation: "-"
 
   Classes:
     - Classe: Erro
@@ -2116,7 +2117,7 @@ Ontologia:
         Niv4: Sinapi.Composições
       Definição:
         pt: "Famílias ou Classes de Itens das Tabelas Sinapi "
-        es: "-2146826237"
+        es: "Familias o clases de elementos de la tabla Sinapi"
         en: "Families or Classes of Items in Sinapi Tables"
 
     - Classe: Sinapi.Grupo
@@ -2127,7 +2128,7 @@ Ontologia:
         Niv4: Sinapi.Composições
       Definição:
         pt: "Grupos definidos pelas Tabelas Sinapi "
-        es: "-2146826237"
+        es: "Grupos definidos por tablas Sinapi"
         en: "Groups defined by Sinapi Tables"
 
     - Classe: Sinapi.Insumo
@@ -2138,7 +2139,7 @@ Ontologia:
         Niv4: Sinapi.Composições
       Definição:
         pt: "Insumo utilizado em composições das Tabelas Sinapi "
-        es: "-2146826237"
+        es: "Entrada utilizada en las composiciones de las Tablas Sinapi"
         en: "Compositions of the Sinapi Tables"
 
     - Classe: Sinapi.Livro
@@ -2149,7 +2150,7 @@ Ontologia:
         Niv4: Sinapi.Composições
       Definição:
         pt: "Livro Sinapi de Cálculos e Parâmetros. "
-        es: "-2146826237"
+        es: "Libro de Cálculos y Parámetros Sinapí."
         en: "Sinapi Book of Calculations and Parameters."
 
     - Classe: Sinapi.Composição
@@ -2160,7 +2161,7 @@ Ontologia:
         Niv4: Sinapi.Composições
       Definição:
         pt: "Composições definidas pelas Tabelas Sinapi "
-        es: "-2146826237"
+        es: "Composiciones definidas por las Tablas Sinapi"
         en: "Compositions defined by the Sinapi Tables"
 
     - Classe: Sinapi.Composição.Item
@@ -2171,7 +2172,7 @@ Ontologia:
         Niv4: Sinapi.Composições
       Definição:
         pt: "Item de uma composições definida pelas Tabelas Sinapi "
-        es: "-2146826237"
+        es: "Elemento de una composición definida por Tablas de Sinapi"
         en: "Item of a composition defined by the Sinapi Tables"
 
     - Classe: Sinapi.Cant
@@ -2182,7 +2183,7 @@ Ontologia:
         Niv4: Sinapi.Macroclasses
       Definição:
         pt: "Canteiro de obras"
-        es: "-2146826237"
+        es: "Obra"
         en: "Construction site"
 
     - Classe: Sinapi.Cobe
@@ -2204,7 +2205,7 @@ Ontologia:
         Niv4: Sinapi.Macroclasses
       Definição:
         pt: "Esquadrias/ferragens/vidros"
-        es: "-2146826237"
+        es: "Marcos/herrajes/vidrio de ventanas"
         en: "Frames/hardware/glass"
 
     - Classe: Sinapi.Fues
@@ -2215,7 +2216,7 @@ Ontologia:
         Niv4: Sinapi.Macroclasses
       Definição:
         pt: "Fundações e estruturas"
-        es: "-2146826237"
+        es: "Cimientos y estructuras"
         en: "Foundations and structures"
 
     - Classe: Sinapi.Impe
@@ -2226,7 +2227,7 @@ Ontologia:
         Niv4: Sinapi.Macroclasses
       Definição:
         pt: "Impermeabilizações"
-        es: "-2146826237"
+        es: "Impermeabilización"
         en: "Waterproofing"
 
     - Classe: Sinapi.Pare
@@ -2237,7 +2238,7 @@ Ontologia:
         Niv4: Sinapi.Macroclasses
       Definição:
         pt: "Paredes e painéis"
-        es: "-2146826237"
+        es: "Paredes y paneles"
         en: "Walls and panels"
 
     - Classe: Sinapi.Pavi
@@ -2248,7 +2249,7 @@ Ontologia:
         Niv4: Sinapi.Macroclasses
       Definição:
         pt: "Pavimentação"
-        es: "-2146826237"
+        es: "Pavimentación"
         en: "Floors and Paviments"
 
     - Classe: Sinapi.Pint
@@ -2270,7 +2271,7 @@ Ontologia:
         Niv4: Sinapi.Macroclasses
       Definição:
         pt: "Pisos"
-        es: "-2146826237"
+        es: "Apartamentos"
         en: "Floors"
 
     - Classe: Sinapi.Reve
@@ -2281,7 +2282,7 @@ Ontologia:
         Niv4: Sinapi.Macroclasses
       Definição:
         pt: "Revestimentos"
-        es: "-2146826237"
+        es: "Recubrimientos"
         en: "Coatings"
 
     - Classe: Sinapi.Serp
@@ -2292,7 +2293,7 @@ Ontologia:
         Niv4: Sinapi.Macroclasses
       Definição:
         pt: "Serviços preliminares"
-        es: "-2146826237"
+        es: "Servicios preliminares"
         en: "Preliminary services"
 
     - Classe: Sinapi.Sert
@@ -2303,7 +2304,7 @@ Ontologia:
         Niv4: Sinapi.Macroclasses
       Definição:
         pt: "Serviços técnicos"
-        es: "-2146826237"
+        es: "Servicios técnicos"
         en: "Technical Services"
 
     - Classe: Sinapi.Inel
@@ -2325,7 +2326,7 @@ Ontologia:
         Niv4: Sinapi.Macroclasses
       Definição:
         pt: "Instalações especiais"
-        es: "-2146826237"
+        es: "Instalaciones especiales"
         en: "Special Facilities"
 
     - Classe: Sinapi.Inhi
@@ -2358,7 +2359,7 @@ Ontologia:
         Niv4: Sinapi.Macroclasses
       Definição:
         pt: "Serviços diversos"
-        es: "-2146826237"
+        es: "Servicios diversos"
         en: "Miscellaneous services"
 
     - Classe: Sinapi.Astu
@@ -2369,7 +2370,7 @@ Ontologia:
         Niv4: Sinapi.Macroclasses
       Definição:
         pt: "Assentamento de tubos"
-        es: "-2146826237"
+        es: "Colocación de tuberías"
         en: "Laying pipes"
 
     - Classe: Sinapi.Chor
@@ -2380,7 +2381,7 @@ Ontologia:
         Niv4: Sinapi.Macroclasses
       Definição:
         pt: "Custos horários de máquinas"
-        es: "-2146826237"
+        es: "Costes horarios de la máquina"
         en: "Hourly Costs of Machines"
 
     - Classe: Sinapi.Drop
@@ -2402,7 +2403,7 @@ Ontologia:
         Niv4: Sinapi.Macroclasses
       Definição:
         pt: "Escoramento"
-        es: "-2146826237"
+        es: "Apuntalamiento"
         en: "Shoring"
 
     - Classe: Sinapi.Lipr
@@ -2413,7 +2414,7 @@ Ontologia:
         Niv4: Sinapi.Macroclasses
       Definição:
         pt: "Ligações prediais"
-        es: "-2146826237"
+        es: "Construyendo conexiones"
         en: "Building connections"
 
     - Classe: Sinapi.Movt
@@ -2424,7 +2425,7 @@ Ontologia:
         Niv4: Sinapi.Macroclasses
       Definição:
         pt: "Movimento de terra"
-        es: "-2146826237"
+        es: "Movimiento de tierra"
         en: "Earth movement"
 
     - Classe: Sinapi.Seem
@@ -2457,7 +2458,7 @@ Ontologia:
         Niv4: Sinapi.Macroclasses
       Definição:
         pt: "Urbanização"
-        es: "-2146826237"
+        es: "Urbanización"
         en: "Urbanization"
 
     - Classe: Sinapi.Equi
@@ -2468,7 +2469,7 @@ Ontologia:
         Niv4: Sinapi.Macroclasses
       Definição:
         pt: "Equipamentos"
-        es: "-2146826237"
+        es: "Equipamiento"
         en: "Equipment"
 
     - Classe: Sinapi.Oaes
@@ -2479,7 +2480,7 @@ Ontologia:
         Niv4: Sinapi.Macroclasses
       Definição:
         pt: "Obras de Arte Especiais"
-        es: "-2146826237"
+        es: "Obras de arte especiales"
         en: "Special Works of Art"
 
     - Classe: Sinapi.Encargo.Complementar
@@ -2501,7 +2502,7 @@ Ontologia:
         Niv4: Sinapi.Macroclasses
       Definição:
         pt: "Equipamentos a ser adquiridos"
-        es: "-2146826237"
+        es: "Equipamiento a adquirir"
         en: "Equipment to be purchased"
 
     - Classe: Sinapi.Equipamento.Locação
@@ -2512,7 +2513,7 @@ Ontologia:
         Niv4: Sinapi.Macroclasses
       Definição:
         pt: "Equipamentos a ser locados"
-        es: "-2146826237"
+        es: "Equipamiento a alquilar"
         en: "Equipment to be leased"
 
     - Classe: Sinapi.Especial
@@ -2523,7 +2524,7 @@ Ontologia:
         Niv4: Sinapi.Macroclasses
       Definição:
         pt: "Especial"
-        es: "-2146826237"
+        es: "Especial"
         en: "Special"
 
     - Classe: Sinapi.Mão.de.Obra
@@ -2534,7 +2535,7 @@ Ontologia:
         Niv4: Sinapi.Macroclasses
       Definição:
         pt: "Mão de Obra"
-        es: "-2146826237"
+        es: "Plantilla"
         en: "Labor"
 
     - Classe: Sinapi.Material
@@ -2545,7 +2546,7 @@ Ontologia:
         Niv4: Sinapi.Macroclasses
       Definição:
         pt: "Material"
-        es: "-2146826237"
+        es: "Material"
         en: "Material"
 
     - Classe: Sinapi.Serviço
@@ -2556,7 +2557,7 @@ Ontologia:
         Niv4: Sinapi.Macroclasses
       Definição:
         pt: "Serviço"
-        es: "-2146826237"
+        es: "Servicio"
         en: "Service"
 
     - Classe: Sinapi.Grupo.001
@@ -4239,7 +4240,7 @@ Ontologia:
         Niv4: Sinapi.Grupos
       Definição:
         pt: "Sistemas de Medição"
-        es: "-2146826237"
+        es: "Sistemas de medición"
         en: "Measurement Systems"
 
     - Classe: Sinapi.Grupo.154
