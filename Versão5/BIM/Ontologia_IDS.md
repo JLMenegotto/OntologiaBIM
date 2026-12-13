@@ -2,13 +2,13 @@
 type: IDS
 título: Arquivo de consulta do tema IDS
 autor: Prof. José Luis Menegotto (UFRJ/POLI/DEG)
-data: 13/12/2026 17:50:32
+data: 13/12/2026 18:39:15
 ---
 ```yaml
 
 Ontologia:
   Informação:
-          DataHora: "13/12/2026 17:36:42"
+          DataHora: "13/12/2026 18:38:12"
           Projeto-Cidade: "Rio de Janeiro"
           Projeto-Endereço: "Athos da Silveira Ramos 149"
           Projeto-Prédio: "Centro de Tecnologia"
@@ -3134,229 +3134,6 @@ Ontologia:
         pt: "Declara a estrutura de um valor padronizado com Regex."
         es: "Declara la estructura de un valor padronizado con Regex."
         en: "Declare the structure of a registered security with Regex."
-
-    - Classe: Especifica.Dimensão
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação
-        Niv3: Especificações.Formais
-        Niv4: Especificação.Dimensional
-      Definição:
-        pt: "Declara especificações dimensionais dos elementos."
-        es: "Declara especificaciones dimensionales de los elementos."
-        en: "Declares dimensional specifications of the elements."
-
-    - Classe: Especifica.Sítio
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação
-        Niv3: Especificações.Funcionais
-        Niv4: Especificação.Espacial
-      Definição:
-        pt: "Declara especificações de Situação."
-        es: "Declara las especificaciones del sitio."
-        en: "Declares Site Specifications."
-
-    - Classe: Especifica.Edifício
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação
-        Niv3: Especificações.Funcionais
-        Niv4: Especificação.Espacial
-      Definição:
-        pt: "Declara especificações gerais para o Edifício"
-        es: "Declara las especificaciones de construcción"
-        en: "Declares Building Specifications"
-
-    - Classe: Especifica.Bloco
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação
-        Niv3: Especificações.Funcionais
-        Niv4: Especificação.Espacial
-      Definição:
-        pt: "Declara especificações de Bloco."
-        es: "Declara las especificaciones del bloque."
-        en: "Declares Block specifications."
-
-    - Classe: Especifica.Zona
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação
-        Niv3: Especificações.Funcionais
-        Niv4: Especificação.Espacial
-      Definição:
-        pt: "Declara especificações de Zona."
-        es: "Declara las especificaciones de la zona."
-        en: "Declares Zone specifications."
-      Elementos:
-        categoria.revit: "[ OST_MEPZone ]"
-        classe.ifc: "[ IfcSpace ]"
-
-    - Classe: Especifica.Andar
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação
-        Niv3: Especificações.Funcionais
-        Niv4: Especificação.Espacial
-      Definição:
-        pt: "Declara especificações gerais para o Andar."
-        es: "Declara las especificaciones del suelo."
-        en: "Declares Floor specifications."
-      Elementos:
-        categoria.revit: "[ OST_Levels : OST_LevelHeads ]"
-        classe.ifc: "[ IfcBuildingStorey ]"
-      Códigos:
-        código.abnt: "[ 4A.07.10.07 ]"
-
-    - Classe: Especifica.Ambiente
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação
-        Niv3: Especificações.Funcionais
-        Niv4: Especificação.Espacial
-      Definição:
-        pt: "Declara especificações de Ambiente."
-        es: "Declara las especificaciones de los espacios."
-        en: "Declares Environment specifications."
-      Elementos:
-        categoria.revit: "[ OST_Rooms : OST_MEPSpaces ]"
-        classe.ifc: "[ IfcSpace ]"
-      Códigos:
-        código.abnt: "[ 4A.43.04 ]"
-
-    - Classe: Especifica.Parede
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação
-        Niv3: Especificações.Materiais
-        Niv4: Especificação.Alvenarias
-      Definição:
-        pt: "Declara especificações de Paredes."
-        es: "Declara las especificaciones de los muros."
-        en: "Declare the specifications of the walls."
-      Elementos:
-        categoria.revit: "[ OST_Walls ]"
-        classe.ifc: "[ IfcWall ]"
-
-    - Classe: Especifica.Porta
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação
-        Niv3: Especificações.Materiais
-        Niv4: Especificação.Esquadrias
-      Definição:
-        pt: "Declara especificações de Portas."
-        es: "Declara las especificaciones de las puertas."
-        en: "Declare the specifications of the doors."
-      Elementos:
-        categoria.revit: "[ OST_Doors ]"
-        classe.ifc: "[ IfcDoor ]"
-
-    - Classe: Especifica.Janela
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação
-        Niv3: Especificações.Materiais
-        Niv4: Especificação.Esquadrias
-      Definição:
-        pt: "Declara especificações de Janelas."
-        es: "Declara las especificaciones de las ventanas."
-        en: "Declare the specifications of the windows."
-      Elementos:
-        categoria.revit: "[ OST_Windows ]"
-        classe.ifc: "[ IfcWindow ]"
-
-    - Classe: Especifica.Material
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação
-        Niv3: Especificações.Materiais
-        Niv4: Especificação.Material
-      Definição:
-        pt: "Declara especificações de Materiais."
-        es: "Declara las especificaciones de materiales."
-        en: "Declare material specifications."
-      Elementos:
-        categoria.revit: "[ OST_Materials ]"
-        classe.ifc: "[ IfcMaterial ]"
-
-    - Classe: Especifica.Térmica
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação
-        Niv3: Especificações.Materiais
-        Niv4: Especificação.Térmicas
-      Definição:
-        pt: "Declara especificações relativas a eficiência térmica."
-        es: "Declara especificaciones de eficiencia térmica."
-        en: "Declares specifications for thermal efficiency."
-
-    - Classe: Especifica.Acústica
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação
-        Niv3: Especificações.Materiais
-        Niv4: Especificação.Acústicas
-      Definição:
-        pt: "Declara especificações relativas a eficiência acústica."
-        es: "Declara especificaciones relacionadas con la eficiencia acústica."
-        en: "Declares specifications relating to acoustic efficiency."
-
-    - Classe: Especifica.Resistência
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação
-        Niv3: Especificações.Materiais
-        Niv4: Especificação.Estrutural
-      Definição:
-        pt: "Declara especificações estruturais dos elementos."
-        es: "Declara las especificaciones estructurales de los elementos."
-        en: "Declares structural specifications of the elements."
-
-    - Classe: Especifica.Incêndio
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação
-        Niv3: Especificações.Materiais
-        Niv4: Especificação.Bombeiros
-      Definição:
-        pt: "Declara especificações de combate a incêndio para atender ao Corpo de Bombeiros."
-        es: "Declara especificaciones de extinción de incendios para satisfacer las necesidades del Departamento de Bomberos."
-        en: "Declare fire-fighting specifications to meet the needs of the Fire Department."
-
-    - Classe: Especifica.Opcional
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação
-        Niv3: Especificações.Materiais
-        Niv4: Especificação.Alternativa
-      Definição:
-        pt: "Declara especificações de elementos opcionais do projeto. (ids.cardinalidade.min = '0' ids.cardinalidade.max = 'unbounded')"
-        es: "Declara especificaciones de elementos opcionales del proyecto. (ids.cardinalidade.min = '0' ids.cardinalidade.max = 'unbounded')"
-        en: "Declares specifications for optional elements used in the project. (ids.cardinalidade.min = '0' ids.cardinalidade.max = 'unbounded')"
-
-    - Classe: Especifica.Material.Proibido
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação
-        Niv3: Especificações.Proibidas
-        Niv4: Especificação.Proibidos
-      Definição:
-        pt: "Declara especificações de elementos que não devem ser utilizados no projeto. (ids.cardinalidade.min = '0' ids.cardinalidade.max = '0')"
-        es: "Declara especificaciones de elementos que no deben ser utilizados em el proyecto. (ids.cardinalidade.min = '0' ids.cardinalidade.max = '0')"
-        en: "Declares specifications for elements that should not be used in the project. (ids.cardinalidade.min = '0' ids.cardinalidade.max = '0')"
-
-    - Classe: Especifica.NãoUsar
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação
-        Niv3: Especificações.Proibidas
-        Niv4: Especificação.Proibidos
-      Definição:
-        pt: "Declara especificações de elementos que não devem ser utilizados no projeto. (ids.cardinalidade.min = '0' ids.cardinalidade.max = '0')"
-        es: "Declara especificaciones de elementos que no deben ser utilizados em el proyecto. (ids.cardinalidade.min = '0' ids.cardinalidade.max = '0')"
-        en: "Declares specifications for elements that should not be used in the project. (ids.cardinalidade.min = '0' ids.cardinalidade.max = '0')"
 
   Individuos:
     - Indivíduo:
@@ -7077,7 +6854,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_Amb_01
-        classe: Especifica.Ambiente
+        classe: Requer.Ambiente
         Fatos:
           é.pertencente.a: "Req_de_Ambientes"
           ids.seção.especificação: "especificação"
@@ -7102,7 +6879,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_Amb_02
-        classe: Especifica.Ambiente
+        classe: Requer.Ambiente
         Fatos:
           é.pertencente.a: "Req_de_Ambientes"
           ids.seção.especificação: "especificação"
@@ -7127,7 +6904,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_Amb_03
-        classe: Especifica.Ambiente
+        classe: Requer.Ambiente
         Fatos:
           é.pertencente.a: "Req_de_Ambientes"
           ids.seção.especificação: "especificação"
@@ -7152,7 +6929,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_Amb_04
-        classe: Especifica.Ambiente
+        classe: Requer.Ambiente
         Fatos:
           é.pertencente.a: "Req_de_Ambientes"
           ids.seção.especificação: "especificação"
@@ -7185,7 +6962,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_Mat_01
-        classe: Especifica.Material
+        classe: Requer.Material
         Fatos:
           é.pertencente.a: "Req_de_Materiais"
           ids.seção.especificação: "especificação"
@@ -7207,7 +6984,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_Mat_02
-        classe: Especifica.Material
+        classe: Requer.Material
         Fatos:
           é.pertencente.a: "Req_de_Materiais"
           ids.seção.especificação: "especificação"
@@ -7229,7 +7006,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_Mat_03
-        classe: Especifica.Material
+        classe: Requer.Material
         Fatos:
           é.pertencente.a: "Req_de_Materiais"
           ids.seção.especificação: "especificação"
@@ -7251,7 +7028,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_Mat_04
-        classe: Especifica.Material
+        classe: Requer.Material
         Fatos:
           é.pertencente.a: "Req_de_Materiais"
           ids.seção.especificação: "especificação"
@@ -7273,7 +7050,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_de_Paredes
-        classe: Especificações.Materiais
+        classe: Requerções.Materiais
         Fatos:
           é.pertencente.a: "IDS_Projeto_A"
           ids.descrição: "Conteiner de especificação dos Materiais do projeto."
@@ -7281,7 +7058,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_Par_01
-        classe: Especifica.Parede
+        classe: Requer.Parede
         Fatos:
           é.pertencente.a: "Req_de_Paredes"
           ids.seção.especificação: "especificação"
@@ -7306,7 +7083,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_Par_02
-        classe: Especifica.Parede
+        classe: Requer.Parede
         Fatos:
           é.pertencente.a: "Req_de_Paredes"
           ids.seção.especificação: "especificação"
@@ -7331,7 +7108,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_Par_03
-        classe: Especifica.Parede
+        classe: Requer.Parede
         Fatos:
           é.pertencente.a: "Req_de_Paredes"
           ids.seção.especificação: "especificação"
@@ -7356,7 +7133,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_Par_04
-        classe: Especifica.Parede
+        classe: Requer.Parede
         Fatos:
           é.pertencente.a: "Req_de_Paredes"
           ids.seção.especificação: "especificação"
@@ -7389,7 +7166,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_Inc_01
-        classe: Especifica.Incêndio
+        classe: Requer.Incêndio
         Fatos:
           é.pertencente.a: "Req_de_Bombeiros"
           ids.seção.especificação: "especificação"
@@ -7422,7 +7199,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_Por_01
-        classe: Especifica.Porta
+        classe: Requer.Porta
         Fatos:
           é.pertencente.a: "Req_de_Portas"
           ids.seção.especificação: "especificação"
@@ -7446,7 +7223,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_Por_02
-        classe: Especifica.Porta
+        classe: Requer.Porta
         Fatos:
           é.pertencente.a: "Req_de_Portas"
           ids.seção.especificação: "especificação"
@@ -7470,7 +7247,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_Por_03
-        classe: Especifica.Porta
+        classe: Requer.Porta
         Fatos:
           é.pertencente.a: "Req_de_Portas"
           ids.seção.especificação: "especificação"
@@ -7494,7 +7271,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_Por_04
-        classe: Especifica.Porta
+        classe: Requer.Porta
         Fatos:
           é.pertencente.a: "Req_de_Portas"
           ids.seção.especificação: "especificação"
@@ -7518,7 +7295,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_Por_05
-        classe: Especifica.Porta
+        classe: Requer.Porta
         Fatos:
           é.pertencente.a: "Req_de_Portas"
           ids.seção.especificação: "especificação"
@@ -7542,7 +7319,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_Por_06
-        classe: Especifica.Porta
+        classe: Requer.Porta
         Fatos:
           é.pertencente.a: "Req_de_Portas"
           ids.seção.especificação: "especificação"
@@ -7566,7 +7343,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_Por_07
-        classe: Especifica.Porta
+        classe: Requer.Porta
         Fatos:
           é.pertencente.a: "Req_de_Portas"
           ids.seção.especificação: "especificação"
@@ -7598,7 +7375,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_Jan_01
-        classe: Especifica.Janela
+        classe: Requer.Janela
         Fatos:
           é.pertencente.a: "Req_de_Janelas"
           ids.seção.especificação: "especificação"
@@ -7622,7 +7399,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_Predial
-        classe: Especifica.Edifício
+        classe: Requer.Edifício
         Fatos:
           é.pertencente.a: "IDS_Projeto_A"
           ids.descrição: "Conteiner de especificação geral prédio."
@@ -7630,7 +7407,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_Predial_01
-        classe: Especifica.Edifício
+        classe: Requer.Edifício
         Fatos:
           é.pertencente.a: "Req_Predial"
           ids.seção.especificação: "especificação"
