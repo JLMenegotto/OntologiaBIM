@@ -2,13 +2,13 @@
 type: NBR15965_0M
 título: Arquivo de consulta do tema NBR15965_0M
 autor: Prof. José Luis Menegotto (UFRJ/POLI/DEG)
-data: 13/12/2026 14:31:38
+data: 13/12/2026 14:43:15
 ---
 ```yaml
 
 Ontologia:
   Informação:
-          DataHora: "13/12/2026 14:30:42"
+          DataHora: "13/12/2026 14:42:18"
           Projeto-Cidade: "Rio de Janeiro"
           Projeto-Endereço: "Athos da Silveira Ramos 149"
           Projeto-Prédio: "Centro de Tecnologia"
@@ -2505,7 +2505,7 @@ Ontologia:
         es: "Clase que define un método visual en un bloque de código."
         en: "Class that defines a visual method in a code block."
 
-    - Classe: Especifica.Dimensão
+    - Classe: Requer.Dimensão
       Hierarquia:
         Niv1: Projeto
         Niv2: De.Especificação
@@ -2516,7 +2516,7 @@ Ontologia:
         es: "Declara especificaciones dimensionales de los elementos."
         en: "Declares dimensional specifications of the elements."
 
-    - Classe: Especifica.Sítio
+    - Classe: Requer.Sítio
       Hierarquia:
         Niv1: Projeto
         Niv2: De.Especificação
@@ -2527,7 +2527,7 @@ Ontologia:
         es: "Declara las especificaciones del sitio."
         en: "Declares Site Specifications."
 
-    - Classe: Especifica.Edifício
+    - Classe: Requer.Edifício
       Hierarquia:
         Niv1: Projeto
         Niv2: De.Especificação
@@ -2538,7 +2538,7 @@ Ontologia:
         es: "Declara las especificaciones de construcción"
         en: "Declares Building Specifications"
 
-    - Classe: Especifica.Bloco
+    - Classe: Requer.Bloco
       Hierarquia:
         Niv1: Projeto
         Niv2: De.Especificação
@@ -2549,7 +2549,7 @@ Ontologia:
         es: "Declara las especificaciones del bloque."
         en: "Declares Block specifications."
 
-    - Classe: Especifica.Zona
+    - Classe: Requer.Zona
       Hierarquia:
         Niv1: Projeto
         Niv2: De.Especificação
@@ -2563,7 +2563,7 @@ Ontologia:
         categoria.revit: "[ OST_MEPZone ]"
         classe.ifc: "[ IfcSpace ]"
 
-    - Classe: Especifica.Andar
+    - Classe: Requer.Andar
       Hierarquia:
         Niv1: Projeto
         Niv2: De.Especificação
@@ -2579,7 +2579,7 @@ Ontologia:
       Códigos:
         código.abnt: "[ 4A.07.10.07 ]"
 
-    - Classe: Especifica.Ambiente
+    - Classe: Requer.Ambiente
       Hierarquia:
         Niv1: Projeto
         Niv2: De.Especificação
@@ -2595,7 +2595,7 @@ Ontologia:
       Códigos:
         código.abnt: "[ 4A.43.04 ]"
 
-    - Classe: Especifica.Parede
+    - Classe: Requer.Parede
       Hierarquia:
         Niv1: Projeto
         Niv2: De.Especificação
@@ -2609,7 +2609,7 @@ Ontologia:
         categoria.revit: "[ OST_Walls ]"
         classe.ifc: "[ IfcWall ]"
 
-    - Classe: Especifica.Porta
+    - Classe: Requer.Porta
       Hierarquia:
         Niv1: Projeto
         Niv2: De.Especificação
@@ -2623,7 +2623,7 @@ Ontologia:
         categoria.revit: "[ OST_Doors ]"
         classe.ifc: "[ IfcDoor ]"
 
-    - Classe: Especifica.Janela
+    - Classe: Requer.Janela
       Hierarquia:
         Niv1: Projeto
         Niv2: De.Especificação
@@ -2637,7 +2637,7 @@ Ontologia:
         categoria.revit: "[ OST_Windows ]"
         classe.ifc: "[ IfcWindow ]"
 
-    - Classe: Especifica.Material
+    - Classe: Requer.Material
       Hierarquia:
         Niv1: Projeto
         Niv2: De.Especificação
@@ -2651,7 +2651,7 @@ Ontologia:
         categoria.revit: "[ OST_Materials ]"
         classe.ifc: "[ IfcMaterial ]"
 
-    - Classe: Especifica.Térmica
+    - Classe: Requer.Térmica
       Hierarquia:
         Niv1: Projeto
         Niv2: De.Especificação
@@ -2662,7 +2662,7 @@ Ontologia:
         es: "Declara especificaciones de eficiencia térmica."
         en: "Declares specifications for thermal efficiency."
 
-    - Classe: Especifica.Acústica
+    - Classe: Requer.Acústica
       Hierarquia:
         Niv1: Projeto
         Niv2: De.Especificação
@@ -2673,7 +2673,7 @@ Ontologia:
         es: "Declara especificaciones relacionadas con la eficiencia acústica."
         en: "Declares specifications relating to acoustic efficiency."
 
-    - Classe: Especifica.Resistência
+    - Classe: Requer.Resistência
       Hierarquia:
         Niv1: Projeto
         Niv2: De.Especificação
@@ -2684,7 +2684,7 @@ Ontologia:
         es: "Declara las especificaciones estructurales de los elementos."
         en: "Declares structural specifications of the elements."
 
-    - Classe: Especifica.Incêndio
+    - Classe: Requer.Incêndio
       Hierarquia:
         Niv1: Projeto
         Niv2: De.Especificação
@@ -2695,7 +2695,7 @@ Ontologia:
         es: "Declara especificaciones de extinción de incendios para satisfacer las necesidades del Departamento de Bomberos."
         en: "Declare fire-fighting specifications to meet the needs of the Fire Department."
 
-    - Classe: Especifica.Opcional
+    - Classe: Requer.Opcional
       Hierarquia:
         Niv1: Projeto
         Niv2: De.Especificação
@@ -2706,7 +2706,7 @@ Ontologia:
         es: "Declara especificaciones de elementos opcionales del proyecto. (ids.cardinalidade.min = '0' ids.cardinalidade.max = 'unbounded')"
         en: "Declares specifications for optional elements used in the project. (ids.cardinalidade.min = '0' ids.cardinalidade.max = 'unbounded')"
 
-    - Classe: Especifica.Material.Proibido
+    - Classe: Requer.Material.Proibido
       Hierarquia:
         Niv1: Projeto
         Niv2: De.Especificação
@@ -2717,7 +2717,7 @@ Ontologia:
         es: "Declara especificaciones de elementos que no deben ser utilizados em el proyecto. (ids.cardinalidade.min = '0' ids.cardinalidade.max = '0')"
         en: "Declares specifications for elements that should not be used in the project. (ids.cardinalidade.min = '0' ids.cardinalidade.max = '0')"
 
-    - Classe: Especifica.NãoUsar
+    - Classe: Requer.NãoUsar
       Hierarquia:
         Niv1: Projeto
         Niv2: De.Especificação
@@ -2728,7 +2728,7 @@ Ontologia:
         es: "Declara especificaciones de elementos que no deben ser utilizados em el proyecto. (ids.cardinalidade.min = '0' ids.cardinalidade.max = '0')"
         en: "Declares specifications for elements that should not be used in the project. (ids.cardinalidade.min = '0' ids.cardinalidade.max = '0')"
 
-    - Classe: Especifica.Nacional.BR
+    - Classe: Requer.BIM.BR
       Hierarquia:
         Niv1: Projeto
         Niv2: De.Especificação
@@ -3136,8 +3136,8 @@ Ontologia:
           descrição: "Coordinate Reference System (CRS) ou Sistema de Referência de Coordenadas (SRC)"
 
     - Indivíduo:
-        nome: RQNAC_001
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_001
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 1"
@@ -3149,8 +3149,8 @@ Ontologia:
           descrição: "Identificação (reaproveitar o que o Termo de Referência e, no repasse, o Transferegov/ObrasGov já registram)"
 
     - Indivíduo:
-        nome: RQNAC_002
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_002
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 1"
@@ -3162,8 +3162,8 @@ Ontologia:
           descrição: "Identificação (reaproveitar o que o Termo de Referência e, no repasse, o Transferegov/ObrasGov já registram)"
 
     - Indivíduo:
-        nome: RQNAC_003
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_003
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 1"
@@ -3175,8 +3175,8 @@ Ontologia:
           descrição: "Identificação (reaproveitar o que o Termo de Referência e, no repasse, o Transferegov/ObrasGov já registram)"
 
     - Indivíduo:
-        nome: RQNAC_004
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_004
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
@@ -3188,8 +3188,8 @@ Ontologia:
           descrição: "Bloco 2 — Caracterização da contratação (eixos de aplicação: objeto, modificadores, fases, usos)."
 
     - Indivíduo:
-        nome: RQNAC_005
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_005
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
@@ -3201,8 +3201,8 @@ Ontologia:
           descrição: "Bloco 2 — Caracterização da contratação (eixos de aplicação: objeto, modificadores, fases, usos)."
 
     - Indivíduo:
-        nome: RQNAC_006
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_006
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
@@ -3214,8 +3214,8 @@ Ontologia:
           descrição: "Bloco 2 — Caracterização da contratação (eixos de aplicação: objeto, modificadores, fases, usos)."
 
     - Indivíduo:
-        nome: RQNAC_007
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_007
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
@@ -3227,8 +3227,8 @@ Ontologia:
           descrição: "Bloco 2 — Caracterização da contratação (eixos de aplicação: objeto, modificadores, fases, usos)."
 
     - Indivíduo:
-        nome: RQNAC_008
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_008
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
@@ -3240,8 +3240,8 @@ Ontologia:
           descrição: "Bloco 2 — Caracterização da contratação (eixos de aplicação: objeto, modificadores, fases, usos)."
 
     - Indivíduo:
-        nome: RQNAC_009
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_009
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
@@ -3253,8 +3253,8 @@ Ontologia:
           descrição: "Bloco 2 — Caracterização da contratação (eixos de aplicação: objeto, modificadores, fases, usos)."
 
     - Indivíduo:
-        nome: RQNAC_010
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_010
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
@@ -3266,8 +3266,8 @@ Ontologia:
           descrição: "Bloco 2 — Caracterização da contratação (eixos de aplicação: objeto, modificadores, fases, usos)."
 
     - Indivíduo:
-        nome: RQNAC_011
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_011
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
@@ -3279,8 +3279,8 @@ Ontologia:
           descrição: "Bloco 2 — Caracterização da contratação (eixos de aplicação: objeto, modificadores, fases, usos)."
 
     - Indivíduo:
-        nome: RQNAC_012
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_012
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
@@ -3292,8 +3292,8 @@ Ontologia:
           descrição: "Bloco 2 — Caracterização da contratação (eixos de aplicação: objeto, modificadores, fases, usos)."
 
     - Indivíduo:
-        nome: RQNAC_013
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_013
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
@@ -3305,8 +3305,8 @@ Ontologia:
           descrição: "Bloco 2 — Caracterização da contratação (eixos de aplicação: objeto, modificadores, fases, usos)."
 
     - Indivíduo:
-        nome: RQNAC_014
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_014
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
@@ -3318,8 +3318,8 @@ Ontologia:
           descrição: "Bloco 2 — Caracterização da contratação (eixos de aplicação: objeto, modificadores, fases, usos)."
 
     - Indivíduo:
-        nome: RQNAC_015
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_015
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
@@ -3331,8 +3331,8 @@ Ontologia:
           descrição: "Bloco 2 — Caracterização da contratação (eixos de aplicação: objeto, modificadores, fases, usos)."
 
     - Indivíduo:
-        nome: RQNAC_016
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_016
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
@@ -3344,8 +3344,8 @@ Ontologia:
           descrição: "Bloco 2 — Caracterização da contratação (eixos de aplicação: objeto, modificadores, fases, usos)."
 
     - Indivíduo:
-        nome: RQNAC_017
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_017
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
@@ -3357,8 +3357,8 @@ Ontologia:
           descrição: "Bloco 2 — Caracterização da contratação (eixos de aplicação: objeto, modificadores, fases, usos)."
 
     - Indivíduo:
-        nome: RQNAC_018
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_018
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
@@ -3370,8 +3370,8 @@ Ontologia:
           descrição: "Bloco 2 — Caracterização da contratação (eixos de aplicação: objeto, modificadores, fases, usos)."
 
     - Indivíduo:
-        nome: RQNAC_019
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_019
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
@@ -3383,8 +3383,8 @@ Ontologia:
           descrição: "Bloco 2 — Caracterização da contratação (eixos de aplicação: objeto, modificadores, fases, usos)."
 
     - Indivíduo:
-        nome: RQNAC_020
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_020
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
@@ -3396,8 +3396,8 @@ Ontologia:
           descrição: "Bloco 2 — Caracterização da contratação (eixos de aplicação: objeto, modificadores, fases, usos)."
 
     - Indivíduo:
-        nome: RQNAC_021
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_021
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
@@ -3409,8 +3409,8 @@ Ontologia:
           descrição: "Bloco 2 — Caracterização da contratação (eixos de aplicação: objeto, modificadores, fases, usos)."
 
     - Indivíduo:
-        nome: RQNAC_022
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_022
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
@@ -3422,8 +3422,8 @@ Ontologia:
           descrição: "Bloco 2 — Caracterização da contratação (eixos de aplicação: objeto, modificadores, fases, usos)."
 
     - Indivíduo:
-        nome: RQNAC_023
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_023
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
@@ -3435,8 +3435,8 @@ Ontologia:
           descrição: "Bloco 2 — Caracterização da contratação (eixos de aplicação: objeto, modificadores, fases, usos)."
 
     - Indivíduo:
-        nome: RQNAC_024
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_024
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
@@ -3448,8 +3448,8 @@ Ontologia:
           descrição: "Bloco 2 — Caracterização da contratação (eixos de aplicação: objeto, modificadores, fases, usos)."
 
     - Indivíduo:
-        nome: RQNAC_025
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_025
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
@@ -3461,8 +3461,8 @@ Ontologia:
           descrição: "Bloco 2 — Caracterização da contratação (eixos de aplicação: objeto, modificadores, fases, usos)."
 
     - Indivíduo:
-        nome: RQNAC_026
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_026
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
@@ -3474,8 +3474,8 @@ Ontologia:
           descrição: "Bloco 2 — Caracterização da contratação (eixos de aplicação: objeto, modificadores, fases, usos)."
 
     - Indivíduo:
-        nome: RQNAC_027
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_027
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
@@ -3487,8 +3487,8 @@ Ontologia:
           descrição: "Bloco 2 — Caracterização da contratação (eixos de aplicação: objeto, modificadores, fases, usos)."
 
     - Indivíduo:
-        nome: RQNAC_028
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_028
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
@@ -3500,8 +3500,8 @@ Ontologia:
           descrição: "Bloco 2 — Caracterização da contratação (eixos de aplicação: objeto, modificadores, fases, usos)."
 
     - Indivíduo:
-        nome: RQNAC_029
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_029
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
@@ -3513,8 +3513,8 @@ Ontologia:
           descrição: "Bloco 2 — Caracterização da contratação (eixos de aplicação: objeto, modificadores, fases, usos)."
 
     - Indivíduo:
-        nome: RQNAC_030
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_030
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
@@ -3526,8 +3526,8 @@ Ontologia:
           descrição: "Bloco 2 — Caracterização da contratação (eixos de aplicação: objeto, modificadores, fases, usos)."
 
     - Indivíduo:
-        nome: RQNAC_031
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_031
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
@@ -3539,8 +3539,8 @@ Ontologia:
           descrição: "Bloco 2 — Caracterização da contratação (eixos de aplicação: objeto, modificadores, fases, usos)."
 
     - Indivíduo:
-        nome: RQNAC_032
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_032
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
@@ -3552,8 +3552,8 @@ Ontologia:
           descrição: "Bloco 2 — Caracterização da contratação (eixos de aplicação: objeto, modificadores, fases, usos)."
 
     - Indivíduo:
-        nome: RQNAC_033
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_033
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
@@ -3565,8 +3565,8 @@ Ontologia:
           descrição: "Bloco 2 — Caracterização da contratação (eixos de aplicação: objeto, modificadores, fases, usos)."
 
     - Indivíduo:
-        nome: RQNAC_034
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_034
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
@@ -3578,8 +3578,8 @@ Ontologia:
           descrição: "Bloco 2 — Caracterização da contratação (eixos de aplicação: objeto, modificadores, fases, usos)."
 
     - Indivíduo:
-        nome: RQNAC_035
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_035
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
@@ -3591,8 +3591,8 @@ Ontologia:
           descrição: "Bloco 2 — Caracterização da contratação (eixos de aplicação: objeto, modificadores, fases, usos)."
 
     - Indivíduo:
-        nome: RQNAC_036
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_036
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
@@ -3604,8 +3604,8 @@ Ontologia:
           descrição: "Bloco 2 — Caracterização da contratação (eixos de aplicação: objeto, modificadores, fases, usos)."
 
     - Indivíduo:
-        nome: RQNAC_037
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_037
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
@@ -3617,8 +3617,8 @@ Ontologia:
           descrição: "Bloco 2 — Caracterização da contratação (eixos de aplicação: objeto, modificadores, fases, usos)."
 
     - Indivíduo:
-        nome: RQNAC_038
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_038
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
@@ -3630,8 +3630,8 @@ Ontologia:
           descrição: "Bloco 2 — Caracterização da contratação (eixos de aplicação: objeto, modificadores, fases, usos)."
 
     - Indivíduo:
-        nome: RQNAC_039
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_039
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
@@ -3643,8 +3643,8 @@ Ontologia:
           descrição: "Bloco 2 — Caracterização da contratação (eixos de aplicação: objeto, modificadores, fases, usos)."
 
     - Indivíduo:
-        nome: RQNAC_040
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_040
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
@@ -3656,8 +3656,8 @@ Ontologia:
           descrição: "Bloco 2 — Caracterização da contratação (eixos de aplicação: objeto, modificadores, fases, usos)."
 
     - Indivíduo:
-        nome: RQNAC_041
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_041
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
@@ -3669,8 +3669,8 @@ Ontologia:
           descrição: "Bloco 2 — Caracterização da contratação (eixos de aplicação: objeto, modificadores, fases, usos)."
 
     - Indivíduo:
-        nome: RQNAC_042
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_042
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
@@ -3682,8 +3682,8 @@ Ontologia:
           descrição: "Bloco 2 — Caracterização da contratação (eixos de aplicação: objeto, modificadores, fases, usos)."
 
     - Indivíduo:
-        nome: RQNAC_043
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_043
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
@@ -3695,8 +3695,8 @@ Ontologia:
           descrição: "Bloco 2 — Caracterização da contratação (eixos de aplicação: objeto, modificadores, fases, usos)."
 
     - Indivíduo:
-        nome: RQNAC_044
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_044
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
@@ -3708,8 +3708,8 @@ Ontologia:
           descrição: "Bloco 2 — Caracterização da contratação (eixos de aplicação: objeto, modificadores, fases, usos)."
 
     - Indivíduo:
-        nome: RQNAC_045
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_045
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
@@ -3721,8 +3721,8 @@ Ontologia:
           descrição: "Bloco 2 — Caracterização da contratação (eixos de aplicação: objeto, modificadores, fases, usos)."
 
     - Indivíduo:
-        nome: RQNAC_046
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_046
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
@@ -3734,8 +3734,8 @@ Ontologia:
           descrição: "Bloco 2 — Caracterização da contratação (eixos de aplicação: objeto, modificadores, fases, usos)."
 
     - Indivíduo:
-        nome: RQNAC_047
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_047
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
@@ -3747,8 +3747,8 @@ Ontologia:
           descrição: "Bloco 2 — Caracterização da contratação (eixos de aplicação: objeto, modificadores, fases, usos)."
 
     - Indivíduo:
-        nome: RQNAC_048
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_048
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
@@ -3760,8 +3760,8 @@ Ontologia:
           descrição: "Bloco 2 — Caracterização da contratação (eixos de aplicação: objeto, modificadores, fases, usos)."
 
     - Indivíduo:
-        nome: RQNAC_049
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_049
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
@@ -3773,8 +3773,8 @@ Ontologia:
           descrição: "Bloco 2 — Caracterização da contratação (eixos de aplicação: objeto, modificadores, fases, usos)."
 
     - Indivíduo:
-        nome: RQNAC_050
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_050
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
@@ -3786,8 +3786,8 @@ Ontologia:
           descrição: "Bloco 2 — Caracterização da contratação (eixos de aplicação: objeto, modificadores, fases, usos)."
 
     - Indivíduo:
-        nome: RQNAC_051
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_051
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
@@ -3799,8 +3799,8 @@ Ontologia:
           descrição: "Bloco 2 — Caracterização da contratação (eixos de aplicação: objeto, modificadores, fases, usos)."
 
     - Indivíduo:
-        nome: RQNAC_052
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_052
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
@@ -3812,8 +3812,8 @@ Ontologia:
           descrição: "Bloco 2 — Caracterização da contratação (eixos de aplicação: objeto, modificadores, fases, usos)."
 
     - Indivíduo:
-        nome: RQNAC_053
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_053
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
@@ -3825,8 +3825,8 @@ Ontologia:
           descrição: "Bloco 2 — Caracterização da contratação (eixos de aplicação: objeto, modificadores, fases, usos)."
 
     - Indivíduo:
-        nome: RQNAC_054
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_054
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
@@ -3838,8 +3838,8 @@ Ontologia:
           descrição: "Bloco 2 — Caracterização da contratação (eixos de aplicação: objeto, modificadores, fases, usos)."
 
     - Indivíduo:
-        nome: RQNAC_055
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_055
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
@@ -3851,8 +3851,8 @@ Ontologia:
           descrição: "Bloco 2 — Caracterização da contratação (eixos de aplicação: objeto, modificadores, fases, usos)."
 
     - Indivíduo:
-        nome: RQNAC_056
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_056
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
@@ -3864,8 +3864,8 @@ Ontologia:
           descrição: "Bloco 2 — Caracterização da contratação (eixos de aplicação: objeto, modificadores, fases, usos)."
 
     - Indivíduo:
-        nome: RQNAC_057
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_057
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
@@ -3877,8 +3877,8 @@ Ontologia:
           descrição: "Bloco 2 — Caracterização da contratação (eixos de aplicação: objeto, modificadores, fases, usos)."
 
     - Indivíduo:
-        nome: RQNAC_058
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_058
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
@@ -3890,8 +3890,8 @@ Ontologia:
           descrição: "Bloco 2 — Caracterização da contratação (eixos de aplicação: objeto, modificadores, fases, usos)."
 
     - Indivíduo:
-        nome: RQNAC_059
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_059
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
@@ -3903,8 +3903,8 @@ Ontologia:
           descrição: "Bloco 2 — Caracterização da contratação (eixos de aplicação: objeto, modificadores, fases, usos)."
 
     - Indivíduo:
-        nome: RQNAC_060
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_060
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
@@ -3916,8 +3916,8 @@ Ontologia:
           descrição: "Bloco 2 — Caracterização da contratação (eixos de aplicação: objeto, modificadores, fases, usos)."
 
     - Indivíduo:
-        nome: RQNAC_061
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_061
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
@@ -3929,8 +3929,8 @@ Ontologia:
           descrição: "Bloco 2 — Caracterização da contratação (eixos de aplicação: objeto, modificadores, fases, usos)."
 
     - Indivíduo:
-        nome: RQNAC_062
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_062
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
@@ -3942,8 +3942,8 @@ Ontologia:
           descrição: "Bloco 2 — Caracterização da contratação (eixos de aplicação: objeto, modificadores, fases, usos)."
 
     - Indivíduo:
-        nome: RQNAC_063
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_063
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
@@ -3955,8 +3955,8 @@ Ontologia:
           descrição: "Bloco 2 — Caracterização da contratação (eixos de aplicação: objeto, modificadores, fases, usos)."
 
     - Indivíduo:
-        nome: RQNAC_064
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_064
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
@@ -3968,8 +3968,8 @@ Ontologia:
           descrição: "Bloco 2 — Caracterização da contratação (eixos de aplicação: objeto, modificadores, fases, usos)."
 
     - Indivíduo:
-        nome: RQNAC_065
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_065
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 3"
@@ -3981,8 +3981,8 @@ Ontologia:
           descrição: "Bloco 3 — Parâmetros técnicos da contratação (valores padrão nacionais quando o órgão não fixar outro)"
 
     - Indivíduo:
-        nome: RQNAC_066
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_066
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 3"
@@ -3994,8 +3994,8 @@ Ontologia:
           descrição: "Bloco 3 — Parâmetros técnicos da contratação (valores padrão nacionais quando o órgão não fixar outro)"
 
     - Indivíduo:
-        nome: RQNAC_067
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_067
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 3"
@@ -4007,34 +4007,34 @@ Ontologia:
           descrição: "Bloco 3 — Parâmetros técnicos da contratação (valores padrão nacionais quando o órgão não fixar outro)"
 
     - Indivíduo:
-        nome: RQNAC_068
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_068
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 3"
           código.br: "A3.04"
           bimbr.origem: "RQ-6.08"
-          descrição: "regra de nomenclatura do órgão ou conforme BEP"
-          como.registrar: "Regra do órgão ou conforme BEP."
+          descrição: "regra de nomenclatura do órgão ou 'conforme BEP'"
+          como.registrar: "Regra do órgão ou 'conforme BEP'."
           bimbr.valor: "Colocar o valor do projeto"
           descrição: "Bloco 3 — Parâmetros técnicos da contratação (valores padrão nacionais quando o órgão não fixar outro)"
 
     - Indivíduo:
-        nome: RQNAC_069
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_069
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 3"
           código.br: "A3.05"
           bimbr.origem: "RQ-6.10"
           descrição: "convenção de nomes de pavimento"
-          como.registrar: "Por exemplo: 00 Térreo, 01 Pavimento 1, -01 Subsolo."
+          como.registrar: "Por exemplo: '00 Térreo', '01 Pavimento 1', '-01 Subsolo'."
           bimbr.valor: "Colocar o valor do projeto"
           descrição: "Bloco 3 — Parâmetros técnicos da contratação (valores padrão nacionais quando o órgão não fixar outro)"
 
     - Indivíduo:
-        nome: RQNAC_070
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_070
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 3"
@@ -4046,8 +4046,8 @@ Ontologia:
           descrição: "Bloco 3 — Parâmetros técnicos da contratação (valores padrão nacionais quando o órgão não fixar outro)"
 
     - Indivíduo:
-        nome: RQNAC_071
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_071
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 3"
@@ -4059,8 +4059,8 @@ Ontologia:
           descrição: "Bloco 3 — Parâmetros técnicos da contratação (valores padrão nacionais quando o órgão não fixar outro)"
 
     - Indivíduo:
-        nome: RQNAC_072
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_072
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 3"
@@ -4072,8 +4072,8 @@ Ontologia:
           descrição: "Bloco 3 — Parâmetros técnicos da contratação (valores padrão nacionais quando o órgão não fixar outro)"
 
     - Indivíduo:
-        nome: RQNAC_073
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_073
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 3"
@@ -4085,21 +4085,21 @@ Ontologia:
           descrição: "Bloco 3 — Parâmetros técnicos da contratação (valores padrão nacionais quando o órgão não fixar outro)"
 
     - Indivíduo:
-        nome: RQNAC_074
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_074
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 3"
           código.br: "A3.10"
           bimbr.origem: "RQ-6.15"
           descrição: "referência da EAP"
-          como.registrar: "Referência da EAP: Apêndice F ou o documento do órgão que a define."
+          como.registrar: "Referência da EAP: 'Apêndice F' ou o documento do órgão que a define."
           bimbr.valor: "Colocar o valor do projeto"
           descrição: "Bloco 3 — Parâmetros técnicos da contratação (valores padrão nacionais quando o órgão não fixar outro)"
 
     - Indivíduo:
-        nome: RQNAC_075
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_075
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 3"
@@ -4111,8 +4111,8 @@ Ontologia:
           descrição: "Bloco 3 — Parâmetros técnicos da contratação (valores padrão nacionais quando o órgão não fixar outro)"
 
     - Indivíduo:
-        nome: RQNAC_076
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_076
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 3"
@@ -4124,8 +4124,8 @@ Ontologia:
           descrição: "Bloco 3 — Parâmetros técnicos da contratação (valores padrão nacionais quando o órgão não fixar outro)"
 
     - Indivíduo:
-        nome: RQNAC_077
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_077
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 3"
@@ -4137,8 +4137,8 @@ Ontologia:
           descrição: "Bloco 3 — Parâmetros técnicos da contratação (valores padrão nacionais quando o órgão não fixar outro)"
 
     - Indivíduo:
-        nome: RQNAC_078
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_078
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 3"
@@ -4150,8 +4150,8 @@ Ontologia:
           descrição: "Bloco 3 — Parâmetros técnicos da contratação (valores padrão nacionais quando o órgão não fixar outro)"
 
     - Indivíduo:
-        nome: RQNAC_079
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_079
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 3"
@@ -4163,8 +4163,8 @@ Ontologia:
           descrição: "Bloco 3 — Parâmetros técnicos da contratação (valores padrão nacionais quando o órgão não fixar outro)"
 
     - Indivíduo:
-        nome: RQNAC_080
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_080
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 3"
@@ -4176,8 +4176,8 @@ Ontologia:
           descrição: "Bloco 3 — Parâmetros técnicos da contratação (valores padrão nacionais quando o órgão não fixar outro)"
 
     - Indivíduo:
-        nome: RQNAC_081
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_081
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 3"
@@ -4189,8 +4189,8 @@ Ontologia:
           descrição: "Bloco 3 — Parâmetros técnicos da contratação (valores padrão nacionais quando o órgão não fixar outro)"
 
     - Indivíduo:
-        nome: RQNAC_082
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_082
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 3"
@@ -4202,8 +4202,8 @@ Ontologia:
           descrição: "Bloco 3 — Parâmetros técnicos da contratação (valores padrão nacionais quando o órgão não fixar outro)"
 
     - Indivíduo:
-        nome: RQNAC_083
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_083
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 3"
@@ -4215,8 +4215,8 @@ Ontologia:
           descrição: "Bloco 3 — Parâmetros técnicos da contratação (valores padrão nacionais quando o órgão não fixar outro)"
 
     - Indivíduo:
-        nome: RQNAC_084
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_084
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 3"
@@ -4228,21 +4228,21 @@ Ontologia:
           descrição: "Bloco 3 — Parâmetros técnicos da contratação (valores padrão nacionais quando o órgão não fixar outro)"
 
     - Indivíduo:
-        nome: RQNAC_085
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_085
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 3"
           código.br: "A3.21"
           bimbr.origem: "RQ-10.18"
           descrição: "registros de campo digitais admitidos: fotografias, imagens 360°, vídeo, ortomosaico, nuvem de pontos"
-          como.registrar: "Lista dos tipos de registro de campo admitidos como evidência complementar (fotografia, 360°, vídeo, ortomosaico, nuvem de pontos) ou não admitidos. Não substituem o StatusExecucao nem o fiscal."
+          como.registrar: "Lista dos tipos de registro de campo admitidos como evidência complementar (fotografia, 360°, vídeo, ortomosaico, nuvem de pontos) ou 'não admitidos'. Não substituem o StatusExecucao nem o fiscal."
           bimbr.valor: "Colocar o valor do projeto"
           descrição: "Bloco 3 — Parâmetros técnicos da contratação (valores padrão nacionais quando o órgão não fixar outro)"
 
     - Indivíduo:
-        nome: RQNAC_086
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_086
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 3"
@@ -4254,8 +4254,8 @@ Ontologia:
           descrição: "Bloco 3 — Parâmetros técnicos da contratação (valores padrão nacionais quando o órgão não fixar outro)"
 
     - Indivíduo:
-        nome: RQNAC_087
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_087
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 3"
@@ -4267,8 +4267,8 @@ Ontologia:
           descrição: "Bloco 3 — Parâmetros técnicos da contratação (valores padrão nacionais quando o órgão não fixar outro)"
 
     - Indivíduo:
-        nome: RQNAC_088
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_088
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 4"
@@ -4280,8 +4280,8 @@ Ontologia:
           descrição: "Bloco 4 — Informação para a análise do repasse (só com MD-3)"
 
     - Indivíduo:
-        nome: RQNAC_089
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_089
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.apêndice: "apêndice.b"
           bimbr.coluna: "Uso BIM"
@@ -4290,8 +4290,8 @@ Ontologia:
           quando.registrar: "null requerente"
 
     - Indivíduo:
-        nome: RQNAC_090
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_090
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.apêndice: "apêndice.b"
           bimbr.coluna: "Decisão apoiada"
@@ -4300,8 +4300,8 @@ Ontologia:
           quando.registrar: "null requerente"
 
     - Indivíduo:
-        nome: RQNAC_091
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_091
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.apêndice: "apêndice.b"
           bimbr.coluna: "Requisitos"
@@ -4310,8 +4310,8 @@ Ontologia:
           quando.registrar: "null requerente"
 
     - Indivíduo:
-        nome: RQNAC_092
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_092
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.apêndice: "apêndice.b"
           bimbr.coluna: "Resultado esperado"
@@ -4320,8 +4320,8 @@ Ontologia:
           quando.registrar: "null requerente"
 
     - Indivíduo:
-        nome: RQNAC_093
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_093
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.apêndice: "apêndice.b"
           bimbr.coluna: "Marco de entrega"
@@ -4330,8 +4330,8 @@ Ontologia:
           quando.registrar: "null requerente"
 
     - Indivíduo:
-        nome: RQNAC_094
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_094
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.apêndice: "apêndice.b"
           bimbr.coluna: "Verificação"
@@ -4340,8 +4340,8 @@ Ontologia:
           quando.registrar: "null requerente"
 
     - Indivíduo:
-        nome: RQNAC_095
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_095
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.apêndice: "apêndice.b"
           bimbr.coluna: "Evidência"
@@ -4350,8 +4350,8 @@ Ontologia:
           quando.registrar: "null requerente"
 
     - Indivíduo:
-        nome: RQNAC_096
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_096
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.apêndice: "apêndice.b"
           bimbr.coluna: "Responsável"
@@ -4360,8 +4360,8 @@ Ontologia:
           quando.registrar: "null requerente"
 
     - Indivíduo:
-        nome: RQNAC_097
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_097
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.apêndice: "apêndice.d"
           bimbr.coluna: "Marco"
@@ -4370,8 +4370,8 @@ Ontologia:
           quando.registrar: "Antes do edital"
 
     - Indivíduo:
-        nome: RQNAC_098
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_098
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.apêndice: "apêndice.d"
           bimbr.coluna: "Data ou evento"
@@ -4380,8 +4380,8 @@ Ontologia:
           quando.registrar: "Antes do edital"
 
     - Indivíduo:
-        nome: RQNAC_099
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_099
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.apêndice: "apêndice.d"
           bimbr.coluna: "Contêiner"
@@ -4390,8 +4390,8 @@ Ontologia:
           quando.registrar: "Antes do edital; BEP"
 
     - Indivíduo:
-        nome: RQNAC_100
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_100
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.apêndice: "apêndice.d"
           bimbr.coluna: "Disciplina ou sistema"
@@ -4400,8 +4400,8 @@ Ontologia:
           quando.registrar: "Antes do edital"
 
     - Indivíduo:
-        nome: RQNAC_101
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_101
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.apêndice: "apêndice.d"
           bimbr.coluna: "Formato"
@@ -4410,8 +4410,8 @@ Ontologia:
           quando.registrar: "Antes do edital"
 
     - Indivíduo:
-        nome: RQNAC_102
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_102
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.apêndice: "apêndice.d"
           bimbr.coluna: "Responsável"
@@ -4420,8 +4420,8 @@ Ontologia:
           quando.registrar: "Antes do edital"
 
     - Indivíduo:
-        nome: RQNAC_103
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_103
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.apêndice: "apêndice.d"
           bimbr.coluna: "Estado esperado após aceite"
@@ -4430,8 +4430,8 @@ Ontologia:
           quando.registrar: "Antes do edital"
 
     - Indivíduo:
-        nome: RQNAC_104
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_104
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.apêndice: "apêndice.d"
           bimbr.coluna: "Dependências"
@@ -4440,8 +4440,8 @@ Ontologia:
           quando.registrar: "BEP"
 
     - Indivíduo:
-        nome: RQNAC_105
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_105
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.apêndice: "apêndice.d"
           bimbr.coluna: "Verificação"
@@ -4450,8 +4450,8 @@ Ontologia:
           quando.registrar: "Antes do edital"
 
     - Indivíduo:
-        nome: RQNAC_106
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_106
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.apêndice: "apêndice.e"
           bimbr.coluna: "Seção, título, conteúdo mínimo e requisito"
@@ -4460,8 +4460,8 @@ Ontologia:
           quando.registrar: "—"
 
     - Indivíduo:
-        nome: RQNAC_107
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_107
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.apêndice: "apêndice.e"
           bimbr.coluna: "Atende?"
@@ -4470,8 +4470,8 @@ Ontologia:
           quando.registrar: "Ao receber cada revisão do BEP"
 
     - Indivíduo:
-        nome: RQNAC_108
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_108
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.apêndice: "apêndice.e"
           bimbr.coluna: "Observação do órgão"
@@ -4480,8 +4480,8 @@ Ontologia:
           quando.registrar: "Ao receber cada revisão do BEP"
 
     - Indivíduo:
-        nome: RQNAC_109
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_109
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.apêndice: "apêndice.f"
           bimbr.coluna: "Grupo (1º nível da EAP)"
@@ -4490,8 +4490,8 @@ Ontologia:
           quando.registrar: "Antes do edital"
 
     - Indivíduo:
-        nome: RQNAC_110
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_110
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.apêndice: "apêndice.f"
           bimbr.coluna: "CodigoEAP"
@@ -4500,8 +4500,8 @@ Ontologia:
           quando.registrar: "Antes do edital; F3"
 
     - Indivíduo:
-        nome: RQNAC_111
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_111
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.apêndice: "apêndice.f"
           bimbr.coluna: "Seleção dos elementos"
@@ -4510,8 +4510,8 @@ Ontologia:
           quando.registrar: "F3"
 
     - Indivíduo:
-        nome: RQNAC_112
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_112
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.apêndice: "apêndice.f"
           bimbr.coluna: "Regra de extração"
@@ -4520,8 +4520,8 @@ Ontologia:
           quando.registrar: "F3"
 
     - Indivíduo:
-        nome: RQNAC_113
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_113
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.apêndice: "apêndice.f"
           bimbr.coluna: "Item da planilha"
@@ -4530,8 +4530,8 @@ Ontologia:
           quando.registrar: "F3"
 
     - Indivíduo:
-        nome: RQNAC_114
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_114
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.apêndice: "apêndice.f"
           bimbr.coluna: "Medição"
@@ -4540,8 +4540,8 @@ Ontologia:
           quando.registrar: "Antes do edital"
 
     - Indivíduo:
-        nome: RQNAC_115
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_115
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.apêndice: "apêndice.g"
           bimbr.coluna: "Requisito"
@@ -4550,8 +4550,8 @@ Ontologia:
           quando.registrar: "Antes do edital"
 
     - Indivíduo:
-        nome: RQNAC_116
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_116
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.apêndice: "apêndice.g"
           bimbr.coluna: "Dimensão"
@@ -4560,8 +4560,8 @@ Ontologia:
           quando.registrar: "Fixo"
 
     - Indivíduo:
-        nome: RQNAC_117
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_117
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.apêndice: "apêndice.g"
           bimbr.coluna: "Critério 19650-4"
@@ -4570,8 +4570,8 @@ Ontologia:
           quando.registrar: "Fixo"
 
     - Indivíduo:
-        nome: RQNAC_118
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_118
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.apêndice: "apêndice.g"
           bimbr.coluna: "Tipo de verificação"
@@ -4580,8 +4580,8 @@ Ontologia:
           quando.registrar: "Fixo"
 
     - Indivíduo:
-        nome: RQNAC_119
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_119
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.apêndice: "apêndice.g"
           bimbr.coluna: "Método"
@@ -4590,8 +4590,8 @@ Ontologia:
           quando.registrar: "Fixo"
 
     - Indivíduo:
-        nome: RQNAC_120
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_120
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.apêndice: "apêndice.g"
           bimbr.coluna: "Tolerância"
@@ -4600,8 +4600,8 @@ Ontologia:
           quando.registrar: "Antes do edital"
 
     - Indivíduo:
-        nome: RQNAC_121
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_121
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.apêndice: "apêndice.g"
           bimbr.coluna: "Severidade"
@@ -4610,8 +4610,8 @@ Ontologia:
           quando.registrar: "Fixo"
 
     - Indivíduo:
-        nome: RQNAC_122
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_122
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.apêndice: "apêndice.g"
           bimbr.coluna: "Evidência e responsável"
@@ -4620,8 +4620,8 @@ Ontologia:
           quando.registrar: "Fixo"
 
     - Indivíduo:
-        nome: RQNAC_123
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_123
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.apêndice: "apêndice.g"
           bimbr.coluna: "Prazo"
@@ -4630,8 +4630,8 @@ Ontologia:
           quando.registrar: "Antes do edital"
 
     - Indivíduo:
-        nome: RQNAC_124
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_124
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.apêndice: "apêndice.h"
           bimbr.coluna: "Recurso"
@@ -4640,8 +4640,8 @@ Ontologia:
           quando.registrar: "Antes do edital"
 
     - Indivíduo:
-        nome: RQNAC_125
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_125
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.apêndice: "apêndice.h"
           bimbr.coluna: "Identificação e revisão"
@@ -4650,8 +4650,8 @@ Ontologia:
           quando.registrar: "Antes do edital"
 
     - Indivíduo:
-        nome: RQNAC_126
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_126
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.apêndice: "apêndice.h"
           bimbr.coluna: "Formato e acesso"
@@ -4660,8 +4660,8 @@ Ontologia:
           quando.registrar: "Antes do edital"
 
     - Indivíduo:
-        nome: RQNAC_127
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_127
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.apêndice: "apêndice.h"
           bimbr.coluna: "Natureza"
@@ -4670,8 +4670,8 @@ Ontologia:
           quando.registrar: "Antes do edital"
 
     - Indivíduo:
-        nome: RQNAC_128
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_128
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.apêndice: "apêndice.h"
           bimbr.coluna: "Confiabilidade"
@@ -4680,8 +4680,8 @@ Ontologia:
           quando.registrar: "Antes do edital"
 
     - Indivíduo:
-        nome: RQNAC_129
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_129
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.apêndice: "apêndice.h"
           bimbr.coluna: "Restrições"
@@ -4690,8 +4690,8 @@ Ontologia:
           quando.registrar: "Antes do edital"
 
     - Indivíduo:
-        nome: RQNAC_130
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_130
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.apêndice: "apêndice.h"
           bimbr.coluna: "Limitações encontradas"
@@ -4700,8 +4700,8 @@ Ontologia:
           quando.registrar: "Mobilização"
 
     - Indivíduo:
-        nome: RQNAC_131
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_131
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.apêndice: "apêndice.i"
           bimbr.coluna: "Objeto do ativo"
@@ -4710,8 +4710,8 @@ Ontologia:
           quando.registrar: "Antes do edital"
 
     - Indivíduo:
-        nome: RQNAC_132
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_132
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.apêndice: "apêndice.i"
           bimbr.coluna: "Informação exigida"
@@ -4720,8 +4720,8 @@ Ontologia:
           quando.registrar: "Antes do edital"
 
     - Indivíduo:
-        nome: RQNAC_133
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_133
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.apêndice: "apêndice.i"
           bimbr.coluna: "Documentos"
@@ -4730,8 +4730,8 @@ Ontologia:
           quando.registrar: "Antes do edital"
 
     - Indivíduo:
-        nome: RQNAC_134
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_134
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.apêndice: "apêndice.i"
           bimbr.coluna: "Dados de manutenção e desempenho"
@@ -4740,8 +4740,8 @@ Ontologia:
           quando.registrar: "Antes do edital"
 
     - Indivíduo:
-        nome: RQNAC_135
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_135
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.apêndice: "apêndice.i"
           bimbr.coluna: "Sistema de destino"
@@ -4750,8 +4750,8 @@ Ontologia:
           quando.registrar: "Antes do edital"
 
     - Indivíduo:
-        nome: RQNAC_136
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_136
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.apêndice: "apêndice.i"
           bimbr.coluna: "Codificação de ativos"
@@ -4760,8 +4760,8 @@ Ontologia:
           quando.registrar: "F6"
 
     - Indivíduo:
-        nome: RQNAC_137
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_137
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.apêndice: "apêndice.i"
           bimbr.coluna: "Responsável pela atualização"
@@ -4770,8 +4770,8 @@ Ontologia:
           quando.registrar: "Antes do edital"
 
     - Indivíduo:
-        nome: RQNAC_138
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_138
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.apêndice: "apêndice.j"
           bimbr.coluna: "Identificador"
@@ -4780,8 +4780,8 @@ Ontologia:
           quando.registrar: "Na decisão"
 
     - Indivíduo:
-        nome: RQNAC_139
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_139
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.apêndice: "apêndice.j"
           bimbr.coluna: "Data e responsável"
@@ -4790,8 +4790,8 @@ Ontologia:
           quando.registrar: "Na decisão"
 
     - Indivíduo:
-        nome: RQNAC_140
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_140
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.apêndice: "apêndice.j"
           bimbr.coluna: "Requisito afetado"
@@ -4800,8 +4800,8 @@ Ontologia:
           quando.registrar: "Na decisão"
 
     - Indivíduo:
-        nome: RQNAC_141
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_141
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.apêndice: "apêndice.j"
           bimbr.coluna: "Decisão"
@@ -4810,8 +4810,8 @@ Ontologia:
           quando.registrar: "Na decisão"
 
     - Indivíduo:
-        nome: RQNAC_142
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_142
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.apêndice: "apêndice.j"
           bimbr.coluna: "Motivo"
@@ -4820,8 +4820,8 @@ Ontologia:
           quando.registrar: "Na decisão"
 
     - Indivíduo:
-        nome: RQNAC_143
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_143
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.apêndice: "apêndice.j"
           bimbr.coluna: "Vigência"
@@ -4830,8 +4830,8 @@ Ontologia:
           quando.registrar: "Na decisão"
 
     - Indivíduo:
-        nome: RQNAC_144
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_144
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.apêndice: "apêndice.j"
           bimbr.coluna: "Risco e medida compensatória"
@@ -4840,8 +4840,8 @@ Ontologia:
           quando.registrar: "Na decisão"
 
     - Indivíduo:
-        nome: RQNAC_145
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_145
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.apêndice: "apêndice.j"
           bimbr.coluna: "Efeito sobre prazo, preço e apêndices"
@@ -4850,8 +4850,8 @@ Ontologia:
           quando.registrar: "Na decisão"
 
     - Indivíduo:
-        nome: RQNAC_146
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_146
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.apêndice: "apêndice.j"
           bimbr.coluna: "Aprovação"
@@ -4860,8 +4860,8 @@ Ontologia:
           quando.registrar: "Na decisão"
 
     - Indivíduo:
-        nome: RQNAC_147
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_147
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.código: "RQ-1.01"
           bimbr.natureza: "P"
@@ -4872,8 +4872,8 @@ Ontologia:
           bimbr.requisito: "Este Anexo integra o Termo de Referência [A1.01 identificação do TR e do processo] e aplica-se à contratação de [A1.02 objeto: projeto, obra, projeto e obra, fiscalização, outro] do empreendimento [A1.03 nome e código do empreendimento]."
 
     - Indivíduo:
-        nome: RQNAC_148
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_148
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.código: "RQ-1.02"
           bimbr.natureza: "P"
@@ -4884,8 +4884,8 @@ Ontologia:
           bimbr.requisito: "O Anexo regula a produção, a troca, a gestão, a verificação, o aceite e a preservação da informação do empreendimento em BIM, nas fases [A2.01 fases abrangidas]. Não regula a solução técnica de projeto nem a execução física da obra, que seguem o Termo de Referência e as normas técnicas aplicáveis."
 
     - Indivíduo:
-        nome: RQNAC_149
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_149
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.código: "RQ-1.03"
           bimbr.natureza: "F"
@@ -4896,8 +4896,8 @@ Ontologia:
           bimbr.requisito: "Em caso de divergência, prevalecem, nesta ordem: o Termo de Referência; este Anexo; os apêndices preenchidos pela parte requerente (Apêndices A a J); o Plano de Execução BIM da parte fornecedora líder, que não pode reduzir requisito deste Anexo. Requisitos de natureza F não são alterados pela parte requerente; os de natureza P são completados na ficha de aplicabilidade; os de natureza C só se aplicam quando a ficha ativa a condição correspondente. Desvio de requisito F só é admitido com justificativa técnica registrada na ficha e publicada com o edital."
 
     - Indivíduo:
-        nome: RQNAC_150
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_150
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.código: "RQ-1.04"
           bimbr.natureza: "F"
@@ -4908,8 +4908,8 @@ Ontologia:
           bimbr.requisito: "A parte fornecedora líder deve ler o Anexo integralmente e declarar, na proposta ou no Plano de Execução BIM pré-contratual quando exigido, que tem capacidade de cumpri-lo, indicando eventuais pontos que dependam de informação a ser fornecida pela parte requerente."
 
     - Indivíduo:
-        nome: RQNAC_151
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_151
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.código: "RQ-1.05"
           bimbr.natureza: "C"
@@ -4920,8 +4920,8 @@ Ontologia:
           bimbr.requisito: "Quando a obra ou o serviço for financiado por transferência de recursos da União, o instrumento de repasse condiciona a transferência à aplicação deste Anexo, nos termos do art. 5º, § 1º, do Decreto nº 10.306/2020. Nesse caso, o ente financiador define os requisitos de informação de seu interesse (capítulo 4) e pode executar a verificação automatizada (A) e receber as entregas no seu CDE [A4.01 condições do financiador: CDE, IDS e pontos de decisão em que atua], sem afastar as responsabilidades da parte requerente perante a parte fornecedora líder."
 
     - Indivíduo:
-        nome: RQNAC_152
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_152
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.código: "RQ-10.01"
           bimbr.natureza: "C"
@@ -4932,8 +4932,8 @@ Ontologia:
           bimbr.requisito: "Quando a ficha de aplicabilidade ativar quantitativos, orçamento, planejamento ou acompanhamento da execução, a parte requerente define a EAP no Apêndice F antes da publicação do edital, com o primeiro nível [A3.14 estrutura do primeiro nível da EAP (referência orientativa: grupos B.2 a B.10 do Anexo B da ABNT NBR 12721)]."
 
     - Indivíduo:
-        nome: RQNAC_153
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_153
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.código: "RQ-10.02"
           bimbr.natureza: "C"
@@ -4944,8 +4944,8 @@ Ontologia:
           bimbr.requisito: "Os níveis seguintes da EAP são definidos pela parte requerente, conforme a ABNT NBR ISO 21511 (decomposição completa, sem sobreposição, regra dos 100 %), até o nível do pacote de trabalho, que é a unidade de medição e de acompanhamento. Cada pacote tem um código único (CodigoEAP), estável durante toda a contratação, com a estrutura [A3.15 estrutura do código, por exemplo GG.PP.pp]."
 
     - Indivíduo:
-        nome: RQNAC_154
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_154
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.código: "RQ-10.03"
           bimbr.natureza: "C"
@@ -4956,8 +4956,8 @@ Ontologia:
           bimbr.requisito: "Cada elemento do modelo pertence a um único pacote da EAP (RQ-6.15); cada pacote pertence a um único grupo do primeiro nível. Um item da planilha orçamentária pode abranger mais de um pacote; nesse caso, a quantidade do item é a soma das quantidades por pacote do relatório de quantitativos (RQ-10.08), e a quantidade atribuída a cada pacote consta de coluna ou tabela anexa à planilha (item × pacote × quantidade), elaborada a partir do relatório de quantitativos, que é a base do valor previsto de cada pacote (RQ-10.13); para item sem representação no modelo, a repartição vem da memória de cálculo (RQ-10.07). Pacote não se confunde com composição de custo: um pacote reúne os itens (composições) necessários a uma parte identificável da obra, e um mesmo elemento pode alimentar vários itens do seu pacote e, quando o Apêndice F assim declarar, itens de outros pacotes (por exemplo, a camada de reboco da parede alimenta o pacote de revestimentos), sem receber mais de um CodigoEAP. A mesma EAP, com os mesmos códigos, é usada no modelo, na planilha orçamentária, no cronograma físico-financeiro e nos boletins de medição; alteração da EAP depois da assinatura só por registro de decisão (Apêndice J) e, quando afetar preço ou prazo, por aditivo."
 
     - Indivíduo:
-        nome: RQNAC_155
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_155
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.código: "RQ-10.04"
           bimbr.natureza: "C"
@@ -4968,8 +4968,8 @@ Ontologia:
           bimbr.requisito: "Os quantitativos dos serviços indicados no Apêndice F como extraíveis do modelo são obtidos do modelo IFC, por pacote (CodigoEAP) e por elemento (GlobalId), a partir das grandezas e propriedades declaradas no Apêndice F, na fase [A3.16 fase a partir da qual os quantitativos do modelo são a referência]. A classificação pelo sistema adotado serve para localizar e agrupar os elementos; a correspondência com a composição de custo é declarada no Apêndice F e não depende de tabela de correspondência entre a norma e o sistema de custos."
 
     - Indivíduo:
-        nome: RQNAC_156
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_156
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.código: "RQ-10.05"
           bimbr.natureza: "C"
@@ -4980,8 +4980,8 @@ Ontologia:
           bimbr.requisito: "Para cada serviço extraível, o Apêndice F declara, antes da extração e com aprovação da parte requerente: a grandeza do IFC usada (contagem, comprimento, área, volume, ou propriedade específica); a unidade; as inclusões e exclusões; as deduções (por exemplo, vãos); e o arredondamento. Regra não declarada não pode ser exigida nem invocada."
 
     - Indivíduo:
-        nome: RQNAC_157
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_157
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.código: "RQ-10.06"
           bimbr.natureza: "C"
@@ -4992,8 +4992,8 @@ Ontologia:
           bimbr.requisito: "O critério de medição do modelo deve ser o mesmo da composição de custo de referência do sistema declarado na ficha (RQ-10.09). Quando divergirem, o Apêndice F declara a regra de conversão entre a quantidade do modelo e a quantidade orçada."
 
     - Indivíduo:
-        nome: RQNAC_158
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_158
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.código: "RQ-10.07"
           bimbr.natureza: "C"
@@ -5004,8 +5004,8 @@ Ontologia:
           bimbr.requisito: "Quantitativos que não possam ser extraídos do modelo (serviços iniciais, administração da obra, itens sem representação geométrica, ajustes por regra externa) são acompanhados de memória de cálculo que indique a origem e o método, e são identificados no Apêndice F como sem representação no modelo."
 
     - Indivíduo:
-        nome: RQNAC_159
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_159
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.código: "RQ-10.08"
           bimbr.natureza: "C"
@@ -5016,8 +5016,8 @@ Ontologia:
           bimbr.requisito: "Cada extração gera um relatório de quantitativos: planilha ou arquivo de dados exportado da ferramenta de extração, com o contêiner e a revisão do modelo de origem, a data, a ferramenta e, para cada pacote (CodigoEAP), as quantidades por grandeza e a lista dos elementos (GlobalId) de que vieram. O relatório é publicado no CDE junto com o contêiner. A cada nova revisão do modelo, um relatório de divergência lista as quantidades que mudaram e por quê."
 
     - Indivíduo:
-        nome: RQNAC_160
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_160
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.código: "RQ-10.09"
           bimbr.natureza: "C"
@@ -5028,8 +5028,8 @@ Ontologia:
           bimbr.requisito: "A planilha orçamentária traz, para cada item, o CodigoEAP do pacote ou dos pacotes que abrange e o código da composição de referência. O sistema de referência de custo e a data-base dos preços são [A3.17 sistema de referência de custo e data-base]; com recursos da União, a referência segue o Decreto nº 7.983/2013: SINAPI para edificações, SICRO para infraestrutura de transportes, ou sistema justificado nos termos do decreto."
 
     - Indivíduo:
-        nome: RQNAC_161
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_161
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.código: "RQ-10.10"
           bimbr.natureza: "C"
@@ -5040,8 +5040,8 @@ Ontologia:
           bimbr.requisito: "A correspondência entre item de orçamento, pacote e elementos do modelo é conferida cruzando a planilha orçamentária (RQ-10.09), que traz o CodigoEAP de cada item, com o Apêndice F, que registra, para cada pacote e, quando o pacote tiver mais de uma regra de extração, para cada item, a grandeza do modelo que o quantifica e o critério de seleção dos elementos (entidade, tipo, propriedade ou classificação). Todo item é rastreável a pelo menos um pacote; todo elemento do modelo é rastreável a pelo menos um item, salvo elementos declarados como de referência ou sem custo direto."
 
     - Indivíduo:
-        nome: RQNAC_162
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_162
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.código: "RQ-10.11"
           bimbr.natureza: "C"
@@ -5052,8 +5052,8 @@ Ontologia:
           bimbr.requisito: "A planilha orçamentária e a memória de cálculo dos quantitativos têm anotação ou registro de responsabilidade técnica (ART ou RRT), conforme o art. 10 do Decreto nº 7.983/2013, e integram o projeto que acompanha o edital."
 
     - Indivíduo:
-        nome: RQNAC_163
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_163
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.código: "RQ-10.12"
           bimbr.natureza: "C"
@@ -5064,8 +5064,8 @@ Ontologia:
           bimbr.requisito: "A revisão do orçamento acompanha a revisão do modelo: quando o relatório de divergência (RQ-10.08) altera quantidade de um item, a planilha é revisada e a revisão é referenciada ao contêiner e à revisão do modelo que a originou."
 
     - Indivíduo:
-        nome: RQNAC_164
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_164
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.código: "RQ-10.13"
           bimbr.natureza: "C"
@@ -5076,8 +5076,8 @@ Ontologia:
           bimbr.requisito: "O cronograma físico-financeiro, exigido na minuta de contrato pelo art. 12 do Decreto nº 7.983/2013 com a especificação física completa das etapas, é estruturado por pacote da EAP: um pacote pode ter mais de uma atividade, uma atividade pertence a um único pacote e cada atividade traz o CodigoEAP. O valor previsto de cada pacote é a soma, item a item, da quantidade atribuída ao pacote multiplicada pelo preço unitário do item, e a soma dos pacotes é igual ao valor do contrato. Sem o uso U-06, a parte requerente fornece a planilha orçamentária e a tabela item × pacote (RQ-10.03), listadas no Apêndice H."
 
     - Indivíduo:
-        nome: RQNAC_165
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_165
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.código: "RQ-10.14"
           bimbr.natureza: "C"
@@ -5088,8 +5088,8 @@ Ontologia:
           bimbr.requisito: "Quando a ficha de aplicabilidade ativar o acompanhamento da execução, cada elemento do modelo recebe, no conjunto de propriedades da contratação (RQ-6.15), as propriedades StatusExecucao, com valor da lista fechada [A3.18 lista, por exemplo: NaoIniciado, EmExecucao, Concluido, Removido], e DataConclusao (data). As propriedades são atualizadas pela parte fornecedora líder a cada marco [A3.19 periodicidade ou marco de atualização] e verificadas pela fiscalização."
 
     - Indivíduo:
-        nome: RQNAC_166
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_166
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.código: "RQ-10.15"
           bimbr.natureza: "C"
@@ -5100,8 +5100,8 @@ Ontologia:
           bimbr.requisito: "A sistemática de medição decorre do regime de execução declarado na ficha (RQ-4.01) e é registrada no Apêndice F antes do edital, em uma de duas trilhas. Na empreitada por preço unitário, mede-se a quantidade executada de cada pacote (unidades, comprimento, área ou volume dos elementos executados), extraída do modelo pela regra do Apêndice F. Nos regimes por preço global, empreitada integral, tarefa, contratação integrada e semi-integrada, a medição é por etapas do cronograma físico-financeiro vinculadas a metas de resultado (Lei nº 14.133/2021, art. 46, § 9º): o Apêndice F traz a tabela de eventos de pagamento, com a etapa ou o resultado, o critério de conclusão, a evidência e o valor ou percentual de cada evento, e o modelo com StatusExecucao atualizado é a evidência de que a etapa se concluiu — não a origem de uma quantidade a pagar. Cada evento indica os pacotes (CodigoEAP) ou a parte de pacote (lista de elementos) a que se refere; um evento pode reunir vários pacotes, e um pacote pode ser pago em mais de um evento. A trilha aplicável é [A3.20 trilha de medição: quantidade por pacote (preço unitário) ou eventos de pagamento (demais regimes)]."
 
     - Indivíduo:
-        nome: RQNAC_167
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_167
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.código: "RQ-10.16"
           bimbr.natureza: "C"
@@ -5112,8 +5112,8 @@ Ontologia:
           bimbr.requisito: "Serviço que não corresponde a um elemento próprio do modelo — camada de material (chapisco, emboço, reboco, pintura em parede multicamada), insumo ou serviço auxiliar de uma composição (argamassa de assentamento, formas, escoramento, andaimes) — não exige elemento adicional. Camada de material tem quantidade extraída do IfcMaterialLayerSet do elemento que a contém (espessura da camada e área da face, com as deduções declaradas), e sua execução é registrada na medição pela lista dos elementos em que foi executada (GlobalId), sem propriedade adicional no modelo. Insumo ou serviço auxiliar é medido com o pacote do elemento que o contém, pela composição de referência. A camada pode pertencer a pacote diferente do elemento que a contém; o vínculo é declarado no Apêndice F pelo material da camada, e o StatusExecucao do elemento refere-se ao seu próprio pacote. Quando o órgão quiser acompanhar a execução do revestimento no próprio modelo, exige no Apêndice C que ele seja modelado como elemento próprio (IfcCovering) ou exportado como parte da parede (IfcBuildingElementPart agregada ao IfcWall), com CodigoEAP e StatusExecucao; nesse caso, o Apêndice F indica se a quantidade vem da parede ou das partes, para que nada seja contado duas vezes. A exportação das camadas com espessura, ou dos revestimentos como elemento próprio ou parte, quando exigidos, é conferida no teste de interoperabilidade (RQ-9.09)."
 
     - Indivíduo:
-        nome: RQNAC_168
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_168
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.código: "RQ-10.17"
           bimbr.natureza: "C"
@@ -5124,8 +5124,8 @@ Ontologia:
           bimbr.requisito: "O boletim de medição lista, por CodigoEAP, os pacotes medidos e, em cada um, os itens da planilha correspondentes (preço unitário) ou os eventos de pagamento concluídos (demais regimes), com a quantidade ou o evento, o valor, a referência ao contêiner e à revisão do modelo em que o StatusExecucao foi atualizado e, para serviços de camada ou eventos parciais, a lista dos elementos (GlobalId) a que a medição se refere. A medição da execução física não aguarda aceite; a divergência entre o boletim e o modelo é tratada no RQ-12.02. A partir desses dados, a parte requerente pode apurar, por pacote e por grupo, o avanço físico e o valor previsto, medido e pago em cada data, em qualquer regime; o Anexo não impõe indicadores, impõe que os dados que os permitem existam e sejam consistentes."
 
     - Indivíduo:
-        nome: RQNAC_169
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_169
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.código: "RQ-10.18"
           bimbr.natureza: "C"
@@ -5136,8 +5136,8 @@ Ontologia:
           bimbr.requisito: "Quando a ficha de aplicabilidade o admitir [A3.21 registros de campo digitais admitidos: fotografias, imagens 360°, vídeo, ortomosaico, nuvem de pontos], registros de campo georreferenciados podem integrar a evidência de execução e de medição, desde que carreguem data, autoria, localização, contrato, revisão do modelo de referência e vínculo ao elemento, ao pacote (CodigoEAP) ou ao marco a que se referem, e sejam publicados no CDE. Os registros complementam e não substituem a atualização do StatusExecucao nem a responsabilidade do fiscal que atesta o avanço físico; a vistoria remota, quando a fonte de recursos e o Termo de Referência a admitirem, apoia-se neles."
 
     - Indivíduo:
-        nome: RQNAC_170
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_170
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.código: "RQ-11.01"
           bimbr.natureza: "F"
@@ -5148,8 +5148,8 @@ Ontologia:
           bimbr.requisito: "A parte requerente designa, por ato próprio e antes da primeira entrega: o gestor do contrato; o fiscal técnico; e o responsável pela gestão da informação, que pode ser o próprio fiscal. Os nomes constam do ato de designação, não deste Anexo."
 
     - Indivíduo:
-        nome: RQNAC_171
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_171
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.código: "RQ-11.02"
           bimbr.natureza: "F"
@@ -5160,8 +5160,8 @@ Ontologia:
           bimbr.requisito: "Sempre que houver Plano de Execução BIM (RQ-9.02), a parte fornecedora líder designa nele: o responsável técnico pela informação de cada disciplina ou frente, com ART ou RRT; e o coordenador BIM, responsável pela federação, pela compatibilização, pelo controle de qualidade e autoverificação e pela comunicação com a parte requerente, com ART ou RRT que inclua essa atividade. A função pode ser acumulada com a de responsável técnico de uma disciplina quando a carga e a qualificação o permitirem."
 
     - Indivíduo:
-        nome: RQNAC_172
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_172
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.código: "RQ-11.03"
           bimbr.natureza: "F"
@@ -5172,8 +5172,8 @@ Ontologia:
           bimbr.requisito: "A responsabilidade pelo conteúdo da informação é da parte fornecedora líder até o aceite e permanece quanto a vícios ocultos nos termos do contrato. A verificação pela parte requerente não transfere essa responsabilidade."
 
     - Indivíduo:
-        nome: RQNAC_173
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_173
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.código: "RQ-11.04"
           bimbr.natureza: "P"
@@ -5184,8 +5184,8 @@ Ontologia:
           bimbr.requisito: "Toda entrega formal passa por três tipos de verificação: A, verificação automatizada de esquema e de requisitos pelo IDS nacional do esquema declarado e das fases abrangidas ou, se o órgão adotar outro, pelo [A3.22 IDS aplicável]; G, verificação geométrica e de coordenação conforme a matriz de verificação (Apêndice G), com tolerâncias [A3.23 tolerâncias de interferência e posição]; T, análise técnica e documental pela equipe da parte requerente."
 
     - Indivíduo:
-        nome: RQNAC_174
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_174
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.código: "RQ-11.05"
           bimbr.natureza: "F"
@@ -5196,8 +5196,8 @@ Ontologia:
           bimbr.requisito: "A parte fornecedora líder executa a verificação A antes de submeter e, quando a entrega envolver mais de uma disciplina, também a verificação G, anexando os relatórios correspondentes (relatório IDS, relatório de coordenação, ocorrências BCF abertas e fechadas). A parte requerente faz triagem antes da análise técnica: identificação conforme o capítulo 6, arquivos legíveis, relatórios de autoverificação presentes, vínculo ao plano de entregas (Apêndice D) e estado correto no CDE. Pacote que falhe na triagem é devolvido sem análise, e o prazo de verificação não se inicia."
 
     - Indivíduo:
-        nome: RQNAC_175
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_175
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.código: "RQ-11.06"
           bimbr.natureza: "F"
@@ -5208,8 +5208,8 @@ Ontologia:
           bimbr.requisito: "A parte requerente repete a verificação A com o mesmo IDS, diretamente ou por quem o Apêndice G indicar (apoio técnico ou, com MD-3, o financiador), pode amostrar a verificação G e realiza a verificação T, aplicando os critérios da seção 7 da ABNT NBR ISO 19650-4 (ambiente comum de dados, conformidade, continuidade, comunicação, consistência, completude). Resultado conforme na verificação A não comprova adequação técnica, normativa ou funcional; o aceite exige a verificação T. O resultado dos três tipos de verificação é registrado em relatório de verificação único por entrega, com identificação do contêiner e da revisão, data de submissão, resultado de cada tipo de verificação, não conformidades com o RQ violado, resultado final, prazo de reapresentação, se houver, responsável e data."
 
     - Indivíduo:
-        nome: RQNAC_176
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_176
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.código: "RQ-11.07"
           bimbr.natureza: "F"
@@ -5220,8 +5220,8 @@ Ontologia:
           bimbr.requisito: "Os critérios de aceite de cada entrega constam da matriz de verificação (Apêndice G), preenchida antes do início da produção. Nenhuma geometria, propriedade, classificação, documento, formato ou evidência constitui causa autônoma de rejeição se não decorrer de requisito identificável neste Anexo, nos apêndices preenchidos, no edital ou no contrato. Requisito novo ou alterado durante a execução é formalizado por registro de decisão e avaliado quanto a escopo, prazo, custo e aceite antes de ser exigido; quando afetar preço ou prazo, depende de aditivo."
 
     - Indivíduo:
-        nome: RQNAC_177
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_177
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.código: "RQ-11.08"
           bimbr.natureza: "F"
@@ -5232,8 +5232,8 @@ Ontologia:
           bimbr.requisito: "O resultado da verificação é um de três: Conforme; Conforme com ressalvas, quando as não conformidades não impedem o uso da informação para a decisão daquele ponto, com lista de correções e prazo; Não conforme, com devolução. Cada não conformidade é classificada por severidade: bloqueante (impede o uso pretendido, a decisão, a medição ou o recebimento), maior (compromete requisito relevante, corrigível sem invalidar o pacote), menor (baixo impacto) ou observação (recomendação, sem caráter de não conformidade). Uma não conformidade bloqueante determina o resultado Não conforme; maiores e menores admitem Conforme com ressalvas. Cada ressalva tem identificação, responsável, prazo e comprovação da correção, registrados no CDE; ressalva não corrigida no prazo é não conformidade na entrega seguinte e não pode ser reaberta como nova ressalva; nenhuma ressalva relativa à informação exigida permanece aberta no recebimento definitivo. Os requisitos do capítulo 6 só admitem Conforme ou Não conforme."
 
     - Indivíduo:
-        nome: RQNAC_178
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_178
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.código: "RQ-11.09"
           bimbr.natureza: "F"
@@ -5244,8 +5244,8 @@ Ontologia:
           bimbr.requisito: "As evidências da verificação (relatórios IDS, relatórios de coordenação, arquivos BCF, pareceres e listas de verificação) são registradas no CDE, vinculadas ao contêiner e à revisão verificados, e integram o processo administrativo."
 
     - Indivíduo:
-        nome: RQNAC_179
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_179
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.código: "RQ-11.10"
           bimbr.natureza: "P"
@@ -5256,8 +5256,8 @@ Ontologia:
           bimbr.requisito: "A parte requerente verifica em até [A2.26 prazo de verificação, em dias úteis] da submissão. A parte fornecedora líder reapresenta em até [A2.27 prazo de reapresentação, em dias úteis] da devolução. Reapresentações além de [A2.28 número máximo de reapresentações] por entrega configuram inexecução parcial, nos termos do Termo de Referência."
 
     - Indivíduo:
-        nome: RQNAC_180
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_180
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.código: "RQ-11.11"
           bimbr.natureza: "F"
@@ -5268,8 +5268,8 @@ Ontologia:
           bimbr.requisito: "O aceite é ato formal do fiscal técnico, identificando contêiner, revisão e resultado, registrado no CDE e no processo administrativo. O aceite muda o estado do contêiner para Publicado (ABNT NBR ISO 19650-1) e é condição para a medição correspondente."
 
     - Indivíduo:
-        nome: RQNAC_181
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_181
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.código: "RQ-11.12"
           bimbr.natureza: "P"
@@ -5280,8 +5280,8 @@ Ontologia:
           bimbr.requisito: "Decisões da parte requerente que alterem prazo, escopo ou conteúdo da informação (por exemplo, dispensa justificada de um item da matriz, mudança de fase, aceite com ressalvas) são registradas em registro de decisão, no modelo [A2.29 modelo de registro de decisão], publicado no CDE e referenciando o requisito afetado pelo seu identificador."
 
     - Indivíduo:
-        nome: RQNAC_182
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_182
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.código: "RQ-12.01"
           bimbr.natureza: "C"
@@ -5292,8 +5292,8 @@ Ontologia:
           bimbr.requisito: "A medição das parcelas que correspondem a entregas de informação (projeto, modelo de execução, como construído) depende do aceite (RQ-11.11) dos contêineres previstos para o ponto de decisão correspondente no Apêndice D. Submeter uma entrega não gera direito a medição, e o início da etapa seguinte pressupõe a conclusão e a aprovação da anterior (Lei nº 14.133/2021, art. 46, § 6º); não há aceite tácito, salvo disposição expressa do contrato."
 
     - Indivíduo:
-        nome: RQNAC_183
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_183
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.código: "RQ-12.02"
           bimbr.natureza: "C"
@@ -5304,8 +5304,8 @@ Ontologia:
           bimbr.requisito: "Quando o acompanhamento da execução estiver ativado, a medição física segue a trilha do RQ-10.15 e o boletim do RQ-10.17. Divergência entre o boletim e o StatusExecucao dos elementos do pacote suspende a medição do pacote ou do evento até a correção; para camadas de material, a conferência é feita pela lista de elementos do boletim (RQ-10.16)."
 
     - Indivíduo:
-        nome: RQNAC_184
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_184
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.código: "RQ-12.03"
           bimbr.natureza: "C"
@@ -5316,8 +5316,8 @@ Ontologia:
           bimbr.requisito: "Entregas aceitas com ressalvas (RQ-11.08) são medidas; a lista de correções e o prazo constam do relatório de verificação, e o não atendimento no prazo é tratado como não conformidade na medição seguinte."
 
     - Indivíduo:
-        nome: RQNAC_185
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_185
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.código: "RQ-12.04"
           bimbr.natureza: "C"
@@ -5328,8 +5328,8 @@ Ontologia:
           bimbr.requisito: "Quando a fase de execução estiver abrangida e o uso U-11 for selecionado, o modelo é atualizado progressivamente durante a obra para refletir o executado, a cada marco [A2.30 marco de atualização do como construído], com StatusExecucao e DataConclusao, quando o acompanhamento da execução estiver ativado (RQ-10.14), e com a geometria e as propriedades alteradas em relação ao projeto."
 
     - Indivíduo:
-        nome: RQNAC_186
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_186
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.código: "RQ-12.05"
           bimbr.natureza: "C"
@@ -5340,8 +5340,8 @@ Ontologia:
           bimbr.requisito: "A revisão final do como construído é entregue antes do recebimento definitivo, acompanhada de relatório de diferenças entre projeto e executado, por disciplina ou, quando houver EAP, por pacote, com referência às ocorrências BCF e aos registros de decisão que motivaram cada alteração."
 
     - Indivíduo:
-        nome: RQNAC_187
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_187
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.código: "RQ-12.06"
           bimbr.natureza: "C"
@@ -5352,8 +5352,8 @@ Ontologia:
           bimbr.requisito: "O recebimento provisório do objeto, ou de etapa, pressupõe que todos os contêineres previstos no Apêndice D para aquele ponto estejam no estado Publicado no CDE. O recebimento definitivo pressupõe a entrega final do RQ-12.07 e, quando aplicável, o como construído do RQ-12.05 e a informação para operação do Apêndice I, verificada por amostragem conforme o Apêndice G e aceita com a participação da área que vai operar o ativo. Prazos e efeitos dos recebimentos são os do art. 140 da Lei nº 14.133/2021 e do Termo de Referência ou, na concessão e na parceria público-privada (OB-8), os do contrato de concessão."
 
     - Indivíduo:
-        nome: RQNAC_188
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_188
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.código: "RQ-12.07"
           bimbr.natureza: "F"
@@ -5364,8 +5364,8 @@ Ontologia:
           bimbr.requisito: "A entrega final consolida, no CDE: todos os contêineres publicados, na última revisão (os IFC, quando houver); os documentos derivados; os arquivos de autoria, quando exigidos (RQ-6.04); os relatórios de extração (quando houver), de verificação e de aceite; os registros de decisão; a exportação do acervo do RQ-8.13, que já contém as ocorrências BCF e a trilha de auditoria; e, quando ativada a informação para operação, as instruções de atualização do modelo e dos dados (Apêndice I, linha Documentos). Antes do recebimento definitivo, a parte requerente confirma a abertura e a leitura do acervo exportado em visualizador de IFC independente do software de autoria e do CDE da contratação. Com o modificador MD-3, a entrega final é a evidência técnica da prestação de contas do instrumento de repasse, e o gestor do programa indica no Apêndice D quais contêineres a instruem."
 
     - Indivíduo:
-        nome: RQNAC_189
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_189
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.código: "RQ-12.08"
           bimbr.natureza: "P"
@@ -5376,8 +5376,8 @@ Ontologia:
           bimbr.requisito: "A parte requerente preserva o acervo da entrega final em formatos abertos, com os metadados do RQ-8.06, pelo prazo [A2.31 prazo de guarda, conforme tabela de temporalidade do órgão], em repositório institucional de sua responsabilidade."
 
     - Indivíduo:
-        nome: RQNAC_190
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_190
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.código: "RQ-12.09"
           bimbr.natureza: "C"
@@ -5388,8 +5388,8 @@ Ontologia:
           bimbr.requisito: "Os direitos autorais patrimoniais disponíveis sobre projetos, modelos e demais contêineres entregues são cedidos à parte requerente, sem limitação, no ato da contratação, conforme o art. 6º, IX, do Decreto nº 10.306/2020, mediante declaração da parte fornecedora líder. Órgãos não abrangidos pelo decreto definem a cessão ou a licença no Termo de Referência, assegurando no mínimo o uso, a reprodução e a atualização da informação para operação, manutenção e novas contratações sobre o mesmo ativo. Sigilo conforme o Termo de Referência e a legislação."
 
     - Indivíduo:
-        nome: RQNAC_191
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_191
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.código: "RQ-12.10"
           bimbr.natureza: "F"
@@ -5400,8 +5400,8 @@ Ontologia:
           bimbr.requisito: "Casos omissos e dúvidas de interpretação deste Anexo são resolvidos pela parte requerente por registro de decisão (Apêndice J), respeitando a ordem de prevalência do RQ-1.03 e sem criar requisito novo fora das hipóteses de aditivo. Nova versão do Anexo Nacional BIM não altera contratos em curso; a adoção em contrato vigente depende de aditivo e de registro de decisão."
 
     - Indivíduo:
-        nome: RQNAC_192
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_192
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.código: "RQ-4.01"
           bimbr.natureza: "P"
@@ -5412,8 +5412,8 @@ Ontologia:
           bimbr.requisito: "A parte requerente declara na ficha de aplicabilidade o objeto da contratação [A2.02 OB-1 a OB-9], os modificadores aplicáveis [A2.03 MD-1 a MD-4, se houver] e o regime de execução [A2.04 regime do art. 46 da Lei nº 14.133/2021]. Os requisitos condicionais deste Anexo são ativados conforme o declarado; objeto não declarado impede a publicação do edital com este Anexo."
 
     - Indivíduo:
-        nome: RQNAC_193
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_193
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.código: "RQ-4.02"
           bimbr.natureza: "P"
@@ -5424,8 +5424,8 @@ Ontologia:
           bimbr.requisito: "A parte requerente identifica as decisões administrativas que a informação deve apoiar, entre: aprovação de cada fase abrangida; aprovação do orçamento de referência; medição; recebimento provisório e definitivo; transição para a operação; aceite de intervenção na operação; reversão ao poder concedente; e [A2.05 outras decisões do órgão, se houver]. Cada decisão é associada a um marco do plano de entregas (Apêndice D)."
 
     - Indivíduo:
-        nome: RQNAC_194
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_194
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.código: "RQ-4.03"
           bimbr.natureza: "F"
@@ -5436,8 +5436,8 @@ Ontologia:
           bimbr.requisito: "Todo requisito de troca de informação exigido da parte fornecedora líder deve rastrear-se, na matriz de requisitos (Apêndice B), a uma decisão do RQ-4.02 e a um uso BIM selecionado no capítulo 5. Requisito sem essa ligação não é exigível."
 
     - Indivíduo:
-        nome: RQNAC_195
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_195
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.código: "RQ-4.04"
           bimbr.natureza: "F"
@@ -5448,8 +5448,8 @@ Ontologia:
           bimbr.requisito: "A parte requerente declara no inventário (Apêndice H), antes do edital, os recursos que fornece à parte fornecedora líder: modelos de referência ou do ativo, levantamentos, programa de necessidades, bibliotecas de objetos, padrões e modelos de documento, com versão e grau de confiabilidade (verificado, não verificado, indicativo). A parte fornecedora líder pode confiar no que é declarado verificado e deve conferir o restante."
 
     - Indivíduo:
-        nome: RQNAC_196
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_196
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.código: "RQ-4.05"
           bimbr.natureza: "C"
@@ -5460,8 +5460,8 @@ Ontologia:
           bimbr.requisito: "Com o modificador MD-3, a ficha de aplicabilidade identifica o gestor do programa, a mandatária ou agente financeiro, quando houver, e o ente executor, e declara o que cada um faz com a informação: definir requisitos, verificar por IDS (verificação A, por amostragem ou integral), receber entregas no próprio CDE, ou apenas ser informado. Os requisitos de interesse desses atores constam da ficha como requisitos da parte requerente, sem duplicidade de exigência à parte fornecedora líder (RQ-1.05). A verificação pela mandatária não transfere a ela a responsabilidade técnica pelo projeto, pelo orçamento ou pela execução."
 
     - Indivíduo:
-        nome: RQNAC_197
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_197
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.código: "RQ-4.06"
           bimbr.natureza: "C"
@@ -5472,8 +5472,8 @@ Ontologia:
           bimbr.requisito: "Nos objetos OB-3 e OB-4, os modelos que a parte requerente fornece devem cumprir o capítulo 6 e estar no estado Publicado no CDE antes da publicação do edital, com relatório de verificação automatizada anexo. Adaptações e atualizações feitas pela parte fornecedora líder são revisões próprias, com registro de decisão, sem alterar o contêiner fornecido."
 
     - Indivíduo:
-        nome: RQNAC_198
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_198
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.código: "RQ-4.07"
           bimbr.natureza: "C"
@@ -5484,8 +5484,8 @@ Ontologia:
           bimbr.requisito: "Com o modificador MD-1, a parte requerente declara na ficha se fornece levantamento das condições existentes (fase F0), com método, data, precisão e cobertura, ou se o levantamento faz parte do objeto contratado. Sem levantamento declarado, a parte fornecedora líder não responde por divergência entre o existente e o modelado."
 
     - Indivíduo:
-        nome: RQNAC_199
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_199
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.código: "RQ-4.08"
           bimbr.natureza: "C"
@@ -5496,8 +5496,8 @@ Ontologia:
           bimbr.requisito: "No objeto OB-6, a ficha de aplicabilidade e os Apêndices A a D, G e H estão completos no anteprojeto (contratação integrada) ou no projeto básico (contratação semi-integrada) que integra o edital, porque a parte fornecedora líder os usa para precificar o projeto que ainda vai elaborar. Alteração posterior desses apêndices é alteração do objeto."
 
     - Indivíduo:
-        nome: RQNAC_200
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_200
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.código: "RQ-4.09"
           bimbr.natureza: "C"
@@ -5508,8 +5508,8 @@ Ontologia:
           bimbr.requisito: "No objeto OB-1, ou quando o levantamento integrar outro objeto, a ficha declara a precisão exigida [A2.06 precisão posicional e dimensional], a cobertura [A2.07 o que se levanta: envoltória, interiores, redes, terreno] e o método admitido [A2.08 topografia, varredura a laser, fotogrametria, cadastro]. O produto é o modelo do existente conforme o capítulo 6 e o Apêndice C (fase F0), acompanhado de relatório de precisão e de proveniência; elementos não levantados são declarados como tal, e não inferidos."
 
     - Indivíduo:
-        nome: RQNAC_201
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_201
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.código: "RQ-4.10"
           bimbr.natureza: "C"
@@ -5520,8 +5520,8 @@ Ontologia:
           bimbr.requisito: "No objeto OB-3, a parte requerente declara os limites de alteração do projeto de referência [A2.09 o que pode e o que não pode ser alterado na adaptação]. A parte fornecedora líder registra toda alteração como revisão própria, com memorial de adaptação e registro de decisão, e responde pelo que alterou; o autor do projeto de referência permanece responsável pelo que não foi alterado. Elementos alterados recebem marcação declarada no Apêndice C do órgão. O modelo adaptado, em IFC e com o histórico das alterações, é devolvido a quem forneceu o projeto de referência e, quando houver, à mandatária, nos marcos do Apêndice D, para que a informação não se perca entre a referência, a adaptação, a execução e a análise."
 
     - Indivíduo:
-        nome: RQNAC_202
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_202
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.código: "RQ-4.11"
           bimbr.natureza: "C"
@@ -5532,8 +5532,8 @@ Ontologia:
           bimbr.requisito: "No objeto OB-5, a parte fornecedora líder produz, antes da execução de cada frente e como primeiro marco do Apêndice D, o modelo de execução em IFC a partir do projeto licitado, conforme o capítulo 6 e o Apêndice C na fase F4. A parte fornecedora líder responde pela fidelidade do modelo ao projeto licitado; divergência encontrada é ocorrência (BCF) resolvida pela parte requerente antes da execução, e não decisão da parte fornecedora líder. O modelo de execução aceito é a base do como construído (capítulo 12)."
 
     - Indivíduo:
-        nome: RQNAC_203
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_203
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.código: "RQ-4.12"
           bimbr.natureza: "C"
@@ -5544,8 +5544,8 @@ Ontologia:
           bimbr.requisito: "No objeto OB-7, o modelo do ativo fornecido (Apêndice H) ou produzido no início do contrato é a referência da operação. Cada intervenção que altere elemento, sistema ou espaço gera atualização do modelo e dos dados do Apêndice I, entregue no marco definido [A2.10 periodicidade ou evento de atualização] e aceita conforme o capítulo 11. No mesmo marco, a parte fornecedora líder confere por amostragem a correspondência entre o modelo, o sistema de manutenção do órgão e o ativo físico e corrige as divergências. A ABNT NBR ISO 19650-3 orienta o processo; a informação permanece do órgão e é entregue íntegra ao fim do contrato (RQ-12.07 e RQ-12.09)."
 
     - Indivíduo:
-        nome: RQNAC_204
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_204
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.código: "RQ-4.13"
           bimbr.natureza: "C"
@@ -5556,8 +5556,8 @@ Ontologia:
           bimbr.requisito: "No objeto OB-8, o poder concedente é a parte requerente. A informação de projeto, obra e operação é mantida durante todo o prazo conforme este Anexo, com auditoria da informação [A2.11 periodicidade da auditoria] e reversão, ao fim do contrato ou nos marcos previstos, de todos os contêineres em formato aberto, com o modelo do ativo atualizado e legível sem software da concessionária. A reversão da informação é condição do encerramento."
 
     - Indivíduo:
-        nome: RQNAC_205
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_205
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.código: "RQ-4.14"
           bimbr.natureza: "C"
@@ -5568,8 +5568,8 @@ Ontologia:
           bimbr.requisito: "Com o modificador MD-1, elementos existentes mantidos, existentes a demolir e novos são distinguidos por propriedade declarada no Apêndice C do órgão [A2.12 propriedade e valores, por exemplo: Existente, Demolir, Novo], e o modelo do existente não é alterado além do levantado."
 
     - Indivíduo:
-        nome: RQNAC_206
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_206
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.código: "RQ-4.15"
           bimbr.natureza: "C"
@@ -5580,8 +5580,8 @@ Ontologia:
           bimbr.requisito: "Com o modificador MD-2, a ficha designa quem federa os modelos dos lotes e mantém a origem comum [A2.13 parte requerente, gerenciadora (OB-9) ou lote líder]. Cada lote entrega conforme este Anexo e responde pelas interferências internas; interferências entre lotes são registradas como ocorrências do órgão e resolvidas por registro de decisão."
 
     - Indivíduo:
-        nome: RQNAC_207
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_207
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.código: "RQ-4.16"
           bimbr.natureza: "C"
@@ -5592,8 +5592,8 @@ Ontologia:
           bimbr.requisito: "Com o modificador MD-4, a equipe própria do órgão assume as obrigações da parte fornecedora líder, inclusive o Plano de Execução BIM; a verificação e o aceite cabem a setor distinto do que produz. O Anexo é adotado por ato do órgão e vale como padrão interno. Não há medição para pagamento, recebimento contratual nem cessão de direitos: o aceite interno de cada fase e a entrega final (RQ-12.07) encerram a produção."
 
     - Indivíduo:
-        nome: RQNAC_208
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_208
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.código: "RQ-4.17"
           bimbr.natureza: "F"
@@ -5604,8 +5604,8 @@ Ontologia:
           bimbr.requisito: "Antes de publicar o edital, a parte requerente declara na ficha de aplicabilidade as providências prévias que a habilitam a receber e verificar a informação: CDE operacional (RQ-8.01); equipe própria, financiador ou apoio contratado (OB-9) para as verificações A, G e T; procedimento de verificação definido e, convém, testado em modelo de exemplo; e capacitação da equipe de fiscalização na leitura de modelos e relatórios. Providência não atendida é registrada com prazo e responsável; a ausência de CDE operacional impede o recebimento da primeira entrega."
 
     - Indivíduo:
-        nome: RQNAC_209
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_209
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.código: "RQ-5.01"
           bimbr.natureza: "P"
@@ -5616,8 +5616,8 @@ Ontologia:
           bimbr.requisito: "A parte requerente seleciona na ficha de aplicabilidade os usos da lista nacional que se aplicam à contratação: [A2.14 usos selecionados U-01 a U-15]. Sempre que a contratação incluir produção de projeto, os usos U-03 a U-07 são obrigatórios nas fases abrangidas que correspondem ao momento de cada uso (seção 5.1). Essa regra é do próprio Anexo e está alinhada ao art. 4º do Decreto nº 10.306/2020."
 
     - Indivíduo:
-        nome: RQNAC_210
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_210
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.código: "RQ-5.02"
           bimbr.natureza: "F"
@@ -5628,8 +5628,8 @@ Ontologia:
           bimbr.requisito: "Uso não selecionado não gera requisito, não é avaliado e não pode fundamentar rejeição. Os requisitos do capítulo 6 aplicam-se independentemente dos usos selecionados."
 
     - Indivíduo:
-        nome: RQNAC_211
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_211
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.código: "RQ-5.03"
           bimbr.natureza: "P"
@@ -5640,8 +5640,8 @@ Ontologia:
           bimbr.requisito: "A parte requerente pode declarar usos adicionais [A2.15 usos adicionais do órgão, se houver], cada um com: nome; definição em uma frase; fases em que se aplica; resultado esperado; evidência de verificação; requisitos de informação que ativa no Apêndice C. Uso adicional sem esses seis itens não é exigível."
 
     - Indivíduo:
-        nome: RQNAC_212
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_212
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.código: "RQ-5.04"
           bimbr.natureza: "F"
@@ -5652,8 +5652,8 @@ Ontologia:
           bimbr.requisito: "Cada uso selecionado tem, na matriz de requisitos (Apêndice B), a decisão que apoia (RQ-4.02), o resultado esperado, o marco em que o resultado é entregue e a evidência de verificação (Apêndice G). O resultado é o critério de aceite do uso; a ferramenta que o produz é escolha da parte fornecedora líder (seção 3.2)."
 
     - Indivíduo:
-        nome: RQNAC_213
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_213
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.código: "RQ-5.05"
           bimbr.natureza: "F"
@@ -5664,8 +5664,8 @@ Ontologia:
           bimbr.requisito: "A inclusão de uso após a publicação do edital só é admitida por aditivo, com revisão dos Apêndices B, C, D e G e do preço, quando couber."
 
     - Indivíduo:
-        nome: RQNAC_214
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_214
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.código: "RQ-6.01"
           bimbr.natureza: "P"
@@ -5676,8 +5676,8 @@ Ontologia:
           bimbr.requisito: "Os modelos devem ser entregues no formato IFC, conforme a ABNT NBR ISO 16739-1, no [A3.01 esquema IFC (hoje IFC4 ou IFC4X3_ADD2)] declarado na ficha de aplicabilidade, na versão vigente na data de publicação do edital, e confirmado no Plano de Execução BIM. O esquema declarado vale para toda a contratação; a mudança de esquema entre marcos é admitida quando prevista na ficha ou aprovada por registro de decisão (Apêndice J), com atualização do Plano de Execução BIM, do plano de entregas e do IDS aplicável, preservação das revisões anteriores e teste de que identificadores, propriedades e relações exigidos permanecem íntegros após a conversão."
 
     - Indivíduo:
-        nome: RQNAC_215
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_215
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.código: "RQ-6.02"
           bimbr.natureza: "F"
@@ -5688,8 +5688,8 @@ Ontologia:
           bimbr.requisito: "Cada arquivo IFC deve ser válido contra o esquema declarado (sem erros de sintaxe nem de estrutura) antes de ser submetido. Pode ser usado qualquer validador de esquema IFC — por exemplo, o serviço de validação da buildingSMART ou verificador equivalente — e o relatório acompanha a entrega."
 
     - Indivíduo:
-        nome: RQNAC_216
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_216
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.código: "RQ-6.03"
           bimbr.natureza: "P"
@@ -5700,8 +5700,8 @@ Ontologia:
           bimbr.requisito: "Os modelos são entregues em um contêiner IFC por disciplina ou sistema, conforme a lista [A3.02 disciplinas e sistemas da contratação], contendo cada um apenas os elementos da sua disciplina. Subdivisão adicional (por edificação, bloco, zona ou fase) é admitida quando justificada no Plano de Execução BIM, mantidas a identificação do RQ-6.06, a origem comum, a ausência de duplicidade e a possibilidade de reunir e verificar os contêineres em conjunto."
 
     - Indivíduo:
-        nome: RQNAC_217
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_217
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.código: "RQ-6.04"
           bimbr.natureza: "F"
@@ -5712,8 +5712,8 @@ Ontologia:
           bimbr.requisito: "Este Anexo não exige arquivos de autoria em formato nativo de software. Quando a parte requerente os requerer, o faz por requisito próprio do Termo de Referência, com justificativa formal (seção 3.2), sempre como complemento ao IFC e nunca em sua substituição; nesse caso, a versão do software acompanha o arquivo. A ausência de arquivo de autoria não afeta a verificação nem o aceite da informação, que se dão sobre o IFC."
 
     - Indivíduo:
-        nome: RQNAC_218
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_218
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.código: "RQ-6.05"
           bimbr.natureza: "F"
@@ -5724,8 +5724,8 @@ Ontologia:
           bimbr.requisito: "Os arquivos devem ser entregues sem senha, sem compactação proprietária e sem vínculo a arquivos externos não entregues. Os relatórios de verificação, coordenação e extração são entregues em formato legível sem software específico (PDF/A) e, quando registrarem ocorrências, também em BCF."
 
     - Indivíduo:
-        nome: RQNAC_219
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_219
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.código: "RQ-6.06"
           bimbr.natureza: "P"
@@ -5736,8 +5736,8 @@ Ontologia:
           bimbr.requisito: "Conjunto mínimo de identificação, em cada contêiner IFC: na entidade IfcProject, o código do empreendimento em Name ([A3.03 código]), o nome em LongName e a fase em Phase, com o nome legível da fase abrangida (F0 a F7, por exemplo Projeto básico), sem concatenação de códigos; na entidade IfcSite, o endereço do empreendimento (país, UF, município, CEP, logradouro), no atributo SiteAddress (IfcPostalAddress) quando o esquema for IFC4 e no conjunto Pset_Address quando for IFC4X3_ADD2; na entidade IfcBuilding, o nome da edificação em LongName e o uso em Pset_BuildingCommon.OccupancyType; no esquema IFC4X3_ADD2, o tipo de intervenção em Pset_ProjectCommon.ProjectType (NEWBUILD, RENOVATION, MODIFICATION, REPAIR, OPERATIONMAINTENANCE); as partes requerente e fornecedora líder como atores (IfcActor com IfcOrganization, Identification = CNPJ), e, quando designados, o gestor e o fiscal do contrato e o responsável técnico de cada disciplina (IfcActor com IfcPerson, Identification = matrícula ou registro profissional, nunca CPF); o instrumento contratual (tipo e número) e o documento de responsabilidade técnica (ART ou RRT, com número) como IfcDocumentInformation associados ao IfcProject. A substituição do gestor ou do fiscal do contrato vale a partir da revisão seguinte de cada contêiner e não obriga a reemitir os já publicados. Sem código próprio do órgão, o código do empreendimento é o número do contrato ou, na falta dele, o do processo. Campo que não se aplica ao empreendimento fica vazio, sem N/A ou equivalente."
 
     - Indivíduo:
-        nome: RQNAC_220
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_220
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.código: "RQ-6.07"
           bimbr.natureza: "F"
@@ -5748,8 +5748,8 @@ Ontologia:
           bimbr.requisito: "As informações de identificação do empreendimento devem ser idênticas em todos os contêineres do mesmo empreendimento e iguais às do modelo de referência fornecido pela parte requerente, quando houver. Quando o empreendimento tiver identificador no Cadastro Integrado de Projetos de Investimento (CIPI, ObrasGov), esse identificador é registrado no IfcProject, na propriedade IdentificadorCIPI do conjunto de propriedades da contratação, e como metadado do empreendimento no CDE (RQ-8.06); ele não substitui o código do empreendimento nem identifica contêineres."
 
     - Indivíduo:
-        nome: RQNAC_221
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_221
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.código: "RQ-6.08"
           bimbr.natureza: "P"
@@ -5760,8 +5760,8 @@ Ontologia:
           bimbr.requisito: "A identificação vive dentro do modelo. O nome do arquivo segue a regra de nomenclatura [A3.04 regra de nomenclatura do órgão ou conforme BEP] e não substitui os campos do RQ-6.06."
 
     - Indivíduo:
-        nome: RQNAC_222
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_222
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.código: "RQ-6.09"
           bimbr.natureza: "F"
@@ -5772,8 +5772,8 @@ Ontologia:
           bimbr.requisito: "Todo contêiner deve ter a hierarquia espacial IfcProject → IfcSite → IfcBuilding → IfcBuildingStorey, com um IfcSite por terreno e ao menos um IfcBuilding. Empreendimento com mais de uma edificação ou bloco pode usar um IfcBuilding para cada um ou um único IfcBuilding para o conjunto; a opção é declarada no Plano de Execução BIM e vale para todas as disciplinas. No segundo caso, o plano diz como cada bloco é identificado. Todo elemento físico deve estar contido em um pavimento (IfcBuildingStorey); elementos que atravessam pavimentos são contidos no pavimento em que se iniciam, e não são admitidos elementos fora da estrutura espacial."
 
     - Indivíduo:
-        nome: RQNAC_223
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_223
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.código: "RQ-6.10"
           bimbr.natureza: "P"
@@ -5784,8 +5784,8 @@ Ontologia:
           bimbr.requisito: "Os pavimentos devem ter Name conforme a convenção [A3.05 convenção de nomes de pavimento], idêntico em todas as disciplinas, e Elevation com a cota real do pavimento."
 
     - Indivíduo:
-        nome: RQNAC_224
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_224
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.código: "RQ-6.11"
           bimbr.natureza: "P"
@@ -5796,8 +5796,8 @@ Ontologia:
           bimbr.requisito: "Os ambientes devem ser modelados como IfcSpace, com: Name igual ao identificador único do ambiente no empreendimento (o número da planta); LongName igual à denominação; e o código de catálogo do tipo de ambiente do programa de necessidades registrado em ObjectType (local previsto pela ABNT NBR ISO 16739-1 para a categoria funcional do espaço) ou, quando o órgão já o mantiver como propriedade, na propriedade [A3.06 nome da propriedade de catálogo do órgão; sugestão CodigoAmbiente] do conjunto de propriedades da contratação, declarada na ficha de aplicabilidade. Referência: [A3.07 programa de necessidades e seu catálogo de ambientes]. Obrigatório nas fases indicadas no Apêndice C. Todo IfcSpace está contido em um pavimento e tem área e volume calculáveis a partir da geometria."
 
     - Indivíduo:
-        nome: RQNAC_225
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_225
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.código: "RQ-6.12"
           bimbr.natureza: "P"
@@ -5808,8 +5808,8 @@ Ontologia:
           bimbr.requisito: "Todo elemento físico, todo IfcSpace e cada IfcBuilding recebem classificação pelo sistema de classificação da informação da construção declarado na ficha [A3.08 sistema de classificação adotado: nome e edição ou versão], nas tabelas que esse sistema destina, respectivamente, aos elementos da construção, aos espaços e aos tipos de edificação. A classificação é registrada como IfcClassificationReference (Identification = código; Name = termo) associada a IfcClassification com o nome e a edição do sistema, nas fases indicadas no Apêndice C. A correspondência entre entidade IFC, PredefinedType e classe do sistema adotado é fornecida pela parte requerente (Apêndice C, aba de correspondência, ou Apêndice H); código em propriedade de texto livre não vale como classificação."
 
     - Indivíduo:
-        nome: RQNAC_226
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_226
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.código: "RQ-6.13"
           bimbr.natureza: "F"
@@ -5820,8 +5820,8 @@ Ontologia:
           bimbr.requisito: "O código de classificação de cada elemento é o da tabela de correspondência fornecida pela parte requerente (RQ-6.12). Quando o sistema não detalhar o elemento, admite-se o código do nível superior disponível, registrado no Plano de Execução BIM; a lacuna do sistema não é não conformidade da parte fornecedora líder."
 
     - Indivíduo:
-        nome: RQNAC_227
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_227
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.código: "RQ-6.14"
           bimbr.natureza: "F"
@@ -5832,8 +5832,8 @@ Ontologia:
           bimbr.requisito: "O identificador global (GlobalId) de cada objeto deve permanecer o mesmo entre revisões do modelo enquanto o objeto for o mesmo. Um GlobalId novo só é admitido quando o objeto é de fato outro (substituído, dividido ou recriado), e a mudança consta do registro de revisão."
 
     - Indivíduo:
-        nome: RQNAC_228
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_228
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.código: "RQ-6.15"
           bimbr.natureza: "C"
@@ -5844,8 +5844,8 @@ Ontologia:
           bimbr.requisito: "Quando a ficha de aplicabilidade ativar quantitativos, orçamento, planejamento ou medição, cada elemento físico deve ter o conjunto de propriedades [A3.09 nome do conjunto de propriedades da contratação, por exemplo SIGLA_Contratacao] — nome próprio do órgão, sem o prefixo Pset_, reservado pela ABNT NBR ISO 16739-1 aos conjuntos do esquema — com a propriedade CodigoEAP (texto), contendo o código do pacote da estrutura analítica [A3.10 referência da EAP] a que o elemento pertence. Um elemento pertence a um único pacote."
 
     - Indivíduo:
-        nome: RQNAC_229
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_229
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.código: "RQ-6.16"
           bimbr.natureza: "F"
@@ -5856,8 +5856,8 @@ Ontologia:
           bimbr.requisito: "Propriedades exigidas pela parte requerente além do RQ-6.15 devem estar listadas na matriz de nível de informação necessária (Apêndice C), com nome, tipo de dado, unidade e fase. Propriedade não listada não é exigível. Propriedade que já exista na ABNT NBR ISO 16739-1 é exigida no seu conjunto de origem (Pset_ ou Qto_), com o nome exato da norma; propriedade própria da parte requerente vai a conjunto com nome próprio, sem os prefixos Pset_ e Qto_, reservados aos conjuntos do esquema, nem prefixo reservado a normas brasileiras, e com nome sem espaços, acentos ou caracteres especiais."
 
     - Indivíduo:
-        nome: RQNAC_230
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_230
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.código: "RQ-6.17"
           bimbr.natureza: "P"
@@ -5868,8 +5868,8 @@ Ontologia:
           bimbr.requisito: "As unidades do projeto devem ser as do Sistema Internacional: comprimento em [A3.11 metro ou milímetro], área em metro quadrado, volume em metro cúbico, declaradas em IfcUnitAssignment e iguais em todos os contêineres."
 
     - Indivíduo:
-        nome: RQNAC_231
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_231
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.código: "RQ-6.18"
           bimbr.natureza: "P"
@@ -5880,8 +5880,8 @@ Ontologia:
           bimbr.requisito: "Todos os contêineres do empreendimento compartilham a mesma origem e orientação de projeto. A parte requerente as define no inventário de recursos fornecidos (Apêndice H), por modelo de referência, levantamento topográfico, desenho ou texto que indique o ponto de origem, a cota de referência e a direção do norte. Na falta dessa definição, a parte fornecedora líder as fixa até a fase [A3.12 fase]. Em qualquer caso, ficam registradas no Plano de Execução BIM. A federação dos modelos não pode exigir deslocamento ou rotação."
 
     - Indivíduo:
-        nome: RQNAC_232
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_232
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.código: "RQ-6.19"
           bimbr.natureza: "P"
@@ -5892,8 +5892,8 @@ Ontologia:
           bimbr.requisito: "O IfcSite deve conter as coordenadas geográficas do ponto de referência do terreno (RefLatitude, RefLongitude, RefElevation) no sistema geodésico SIRGAS 2000. Quando o esquema permitir, a correspondência entre a origem de projeto e o sistema de coordenadas projetadas deve ser registrada em IfcMapConversion e IfcProjectedCRS, com o código EPSG [A3.13 código EPSG da zona UTM]."
 
     - Indivíduo:
-        nome: RQNAC_233
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_233
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.código: "RQ-6.20"
           bimbr.natureza: "F"
@@ -5904,8 +5904,8 @@ Ontologia:
           bimbr.requisito: "Cada elemento usa a entidade IFC e, quando o esquema prevê, o tipo predefinido (PredefinedType) correspondentes à sua função: uma parede não é modelada como laje, uma porta não é modelada como mobiliário. Não são admitidos elementos duplicados (mesma geometria e posição em um mesmo contêiner ou entre contêineres de disciplinas diferentes), salvo elementos de referência declarados no Plano de Execução BIM."
 
     - Indivíduo:
-        nome: RQNAC_234
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_234
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.código: "RQ-6.21"
           bimbr.natureza: "F"
@@ -5916,8 +5916,8 @@ Ontologia:
           bimbr.requisito: "Elementos genéricos (IfcBuildingElementProxy e, no IFC4X3_ADD2, também IfcBuiltElement usado sem subtipo) só são admitidos quando o esquema não oferecer entidade adequada ao elemento. Cada uso é justificado e listado no Plano de Execução BIM, com a identificação dos elementos e a classificação, pelo sistema adotado, que supre a semântica ausente. O IDS lista os elementos genéricos do modelo; a parte requerente confere essa lista com o Plano de Execução BIM, e elemento genérico não listado é não conformidade."
 
     - Indivíduo:
-        nome: RQNAC_235
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_235
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.código: "RQ-7.01"
           bimbr.natureza: "P"
@@ -5928,8 +5928,8 @@ Ontologia:
           bimbr.requisito: "Cada fase abrangida pela contratação (RQ-1.02) tem um marco de aceite de fase, no qual a totalidade da informação daquela fase é submetida para a decisão correspondente do RQ-4.02. A parte requerente pode fixar marcos intermediários [A2.16 marcos intermediários, se houver], declarados no plano de entregas (Apêndice D) antes do edital."
 
     - Indivíduo:
-        nome: RQNAC_236
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_236
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.código: "RQ-7.02"
           bimbr.natureza: "F"
@@ -5940,8 +5940,8 @@ Ontologia:
           bimbr.requisito: "O plano de entregas (Apêndice D) lista, para cada marco: os contêineres a entregar; a disciplina ou sistema; o formato (RQ-6.01); a fase (RQ-6.06); a parte responsável; o estado esperado no CDE após o aceite; as dependências entre contêineres; e a referência aos critérios de verificação (Apêndice G). O plano é preenchido pela parte requerente antes do edital e detalhado pela parte fornecedora líder no Plano de Execução BIM sem alterar marcos nem conteúdo."
 
     - Indivíduo:
-        nome: RQNAC_237
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_237
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.código: "RQ-7.03"
           bimbr.natureza: "F"
@@ -5952,8 +5952,8 @@ Ontologia:
           bimbr.requisito: "A entrega em cada marco é um pacote fechado: todos os contêineres listados para o marco, submetidos juntos no CDE, acompanhados dos relatórios de autoverificação (RQ-11.05) e de uma lista de conteúdo. Pacote com contêiner faltante ou relatório ausente não é recebido para verificação e o prazo de análise não se inicia."
 
     - Indivíduo:
-        nome: RQNAC_238
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_238
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.código: "RQ-7.04"
           bimbr.natureza: "F"
@@ -5964,8 +5964,8 @@ Ontologia:
           bimbr.requisito: "O pacote de um marco de projeto contém, no mínimo: um contêiner IFC por disciplina (RQ-6.03); o modelo federado ou a instrução de federação (origem comum, RQ-6.18); o relatório de verificação IDS; o relatório de coordenação com as ocorrências BCF quando houver mais de uma disciplina; e os documentos derivados listados no Apêndice D para a fase (memoriais, quantitativos, orçamento, cronograma, conforme os usos selecionados)."
 
     - Indivíduo:
-        nome: RQNAC_239
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_239
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.código: "RQ-7.05"
           bimbr.natureza: "F"
@@ -5976,8 +5976,8 @@ Ontologia:
           bimbr.requisito: "A parte requerente estabelece no Termo de Referência o prazo de análise de cada pacote e o prazo de reapresentação (RQ-11.10), por marco e proporcionais ao tamanho do pacote. Alteração de marco, de conteúdo de pacote ou de prazo após a assinatura é registrada em registro de decisão (RQ-11.12) e refletida no Apêndice D e no Plano de Execução BIM, com nova revisão publicada no CDE."
 
     - Indivíduo:
-        nome: RQNAC_240
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_240
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.código: "RQ-7.06"
           bimbr.natureza: "P"
@@ -5988,8 +5988,8 @@ Ontologia:
           bimbr.requisito: "A matriz de nível de informação necessária (Apêndice C) é a única fonte do que cada objeto deve conter em cada fase, em informação geométrica, alfanumérica e documentação, conforme a ISO 7817-1. A parte requerente adota a tabela nacional mínima e a amplia em [A2.17 ampliações do órgão ao Apêndice C, se houver]; não pode reduzi-la. A única exceção é a dispensa de um item para um marco específico, quando a fase não permitir produzi-lo (por exemplo, dado de fabricante antes da especificação do produto), por registro de decisão (RQ-11.12) que identifique o item e o marco."
 
     - Indivíduo:
-        nome: RQNAC_241
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_241
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.código: "RQ-7.07"
           bimbr.natureza: "F"
@@ -6000,8 +6000,8 @@ Ontologia:
           bimbr.requisito: "Informação não exigida no Apêndice C para a fase não é avaliada e sua ausência não constitui não conformidade. Informação além da exigida é admitida, mas não pode contradizer a exigida nem comprometer a legibilidade do contêiner."
 
     - Indivíduo:
-        nome: RQNAC_242
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_242
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.código: "RQ-7.08"
           bimbr.natureza: "F"
@@ -6012,8 +6012,8 @@ Ontologia:
           bimbr.requisito: "A informação exigida em uma fase é mantida e atualizada nas fases seguintes: o pacote de uma fase contém a informação das fases anteriores abrangidas, na versão vigente, de modo que o modelo de cada fase seja completo por si. Isso não significa copiar todo o acervo para a operação: o que passa à fase F7 é o que o Apêndice I seleciona, com rastreabilidade ao acervo preservado (RQ-12.08)."
 
     - Indivíduo:
-        nome: RQNAC_243
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_243
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.código: "RQ-7.09"
           bimbr.natureza: "F"
@@ -6024,8 +6024,8 @@ Ontologia:
           bimbr.requisito: "Os documentos derivados (desenhos, memoriais, planilhas, relatórios, imagens e vistas) são contêineres do plano de entregas, com a mesma fase e revisão do modelo de que derivam. Os desenhos seguem as normas brasileiras de representação da disciplina (para arquitetura, ABNT NBR 6492). Divergência entre documento derivado e modelo é não conformidade do critério de consistência (RQ-11.06)."
 
     - Indivíduo:
-        nome: RQNAC_244
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_244
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.código: "RQ-7.10"
           bimbr.natureza: "C"
@@ -6036,8 +6036,8 @@ Ontologia:
           bimbr.requisito: "Quando o uso U-14 for selecionado, a parte fornecedora líder entrega, junto com o modelo de cada fase abrangida, um registro dos riscos à saúde e à segurança que permanecem para a execução, a operação e a manutenção, estruturado conforme a ABNT NBR ISO 19650-6. Cada risco é vinculado ao elemento ou ao espaço do modelo (GlobalId), e o registro é atualizado no como construído e entregue a quem opera (Apêndice I)."
 
     - Indivíduo:
-        nome: RQNAC_245
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_245
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.código: "RQ-8.01"
           bimbr.natureza: "P"
@@ -6048,8 +6048,8 @@ Ontologia:
           bimbr.requisito: "O CDE da contratação é fornecido e administrado por [A2.18 parte requerente (padrão) ou parte fornecedora líder, com as condições de acesso e de entrega do acervo]. A administração inclui a criação de credenciais, a definição de permissões e a guarda da trilha de auditoria. A verificação e o aceite ocorrem exclusivamente no CDE da contratação; o CDE interno da parte fornecedora líder, quando existir, serve à produção e não é usado pela parte requerente para fiscalizar. Quando o CDE da contratação for fornecido pela parte fornecedora líder, a mudança de estado para Publicado e Arquivado cabe à parte requerente, a trilha de auditoria e a exportação do acervo (RQ-8.07, RQ-8.13) são conferidas pela parte requerente a cada marco, e o acesso do órgão não cessa com o contrato antes da entrega final."
 
     - Indivíduo:
-        nome: RQNAC_246
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_246
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.código: "RQ-8.02"
           bimbr.natureza: "F"
@@ -6060,8 +6060,8 @@ Ontologia:
           bimbr.requisito: "A solução adotada deve ser proporcional ao porte da contratação. Plataforma dedicada ou repositório controlado são admitidos, desde que garantam: estados da informação (RQ-8.04), permissões por papel (RQ-8.07), preservação de revisões (RQ-8.08) e trilha de auditoria (RQ-8.07). A solução é declarada na ficha de aplicabilidade e confirmada no Plano de Execução BIM."
 
     - Indivíduo:
-        nome: RQNAC_247
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_247
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.código: "RQ-8.03"
           bimbr.natureza: "F"
@@ -6072,8 +6072,8 @@ Ontologia:
           bimbr.requisito: "Toda entrega formal de contêiner de informação ocorre no CDE. Contêiner enviado por outro meio (correio eletrônico, mídia física, link avulso) não é considerado entregue para fins de prazo, verificação, aceite ou medição."
 
     - Indivíduo:
-        nome: RQNAC_248
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_248
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.código: "RQ-8.04"
           bimbr.natureza: "P"
@@ -6084,8 +6084,8 @@ Ontologia:
           bimbr.requisito: "O CDE da contratação opera com os quatro estados da informação da ABNT NBR ISO 19650-1 e da ABNT PR 1015: Em andamento (E), Compartilhado (C), Publicado (P) e Arquivado (A). Quando a plataforma usar rótulos próprios, a parte requerente declara na ficha de aplicabilidade a correspondência de cada rótulo com esses quatro estados [A2.19 correspondência dos rótulos da plataforma; estações internas de verificação, se houver]. Estações internas de verificação, se existirem, são subdivisões do estado Compartilhado e não criam estado novo. Cada contêiner tem, a qualquer momento, um único estado."
 
     - Indivíduo:
-        nome: RQNAC_249
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_249
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.código: "RQ-8.05"
           bimbr.natureza: "F"
@@ -6096,8 +6096,8 @@ Ontologia:
           bimbr.requisito: "Transições: de Em andamento para Compartilhado, pela parte fornecedora líder, após a autoverificação e a autorização da submissão do RQ-11.05 (ABNT NBR ISO 19650-2, 5.7.2 e 5.7.3); de Compartilhado para Publicado, apenas pela parte requerente, no ato de aceite do RQ-11.11; para Arquivado, quando uma revisão posterior do mesmo contêiner for publicada ou ao encerramento (capítulo 12). Contêiner devolvido como não conforme retorna a Em andamento, com o resultado da verificação registrado no CDE, e é reapresentado como nova revisão (ABNT NBR ISO 19650-2, 5.7.4). O estado é um metadado do contêiner no CDE; quando a plataforma não tiver esse recurso, admite-se indicar o estado pela pasta, desde que o histórico da plataforma registre cada mudança (quem, quando e de qual estado para qual)."
 
     - Indivíduo:
-        nome: RQNAC_250
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_250
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.código: "RQ-8.06"
           bimbr.natureza: "P"
@@ -6108,8 +6108,8 @@ Ontologia:
           bimbr.requisito: "Cada contêiner no CDE carrega, no mínimo, os metadados: estado; finalidade da emissão, que corresponde ao código de estado da ABNT NBR ISO 19650-1 (para informação, para coordenação, para aprovação, para execução, como construído); revisão; fase (mesma lista da seção 4.4); disciplina ou sistema (mesma lista do RQ-6.03); autor; data de submissão; e, quando aceito, data e responsável pelo aceite. O empreendimento carrega, como metadados de nível superior, o código do empreendimento, o tipo e o número do instrumento contratual e, quando houver, o identificador CIPI (RQ-6.07). A regra de nomenclatura de arquivos [A2.20 regra de nomenclatura de arquivos: a mesma do A3.04] é complementar e não dispensa os metadados; o nome do contêiner é estável ao longo da contratação, e a revisão é registrada como metadado, não no nome. Quando a plataforma não tiver campos de metadados, eles são registrados em lista de entregas mantida no próprio CDE, e a revisão pode constar do nome do arquivo."
 
     - Indivíduo:
-        nome: RQNAC_251
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_251
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.código: "RQ-8.07"
           bimbr.natureza: "F"
@@ -6120,8 +6120,8 @@ Ontologia:
           bimbr.requisito: "O acesso ao CDE é concedido por papel (seção 4.1; RQ-11.01 e RQ-11.02), com credencial nominal por pessoa; credenciais compartilhadas não são admitidas, e a relação de papéis e permissões consta do Plano de Execução BIM. Órgãos de controle interno e externo recebem, a pedido e sem ônus, perfil de leitura sobre todo o acervo e a trilha de auditoria, inclusive quando o CDE não for da parte requerente. O CDE mantém trilha de auditoria de todas as ações sobre contêineres (envio, mudança de estado, download, exclusão lógica), com identificação de quem, o quê e quando, exportável em formato aberto a pedido de qualquer das partes."
 
     - Indivíduo:
-        nome: RQNAC_252
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_252
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.código: "RQ-8.08"
           bimbr.natureza: "F"
@@ -6132,8 +6132,8 @@ Ontologia:
           bimbr.requisito: "Qualquer alteração em contêiner Compartilhado ou Publicado gera nova revisão. As revisões anteriores são preservadas, sem sobrescrita nem exclusão, e a sequência de revisões fica visível no CDE."
 
     - Indivíduo:
-        nome: RQNAC_253
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_253
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.código: "RQ-8.09"
           bimbr.natureza: "F"
@@ -6144,8 +6144,8 @@ Ontologia:
           bimbr.requisito: "Ocorrências sobre os modelos (interferências, dúvidas, pendências, não conformidades da verificação automatizada (A) ou geométrica (G)) são registradas em formato BCF, referenciando o GlobalId dos elementos envolvidos, o contêiner e a revisão. O modelo não é retransmitido a cada ocorrência."
 
     - Indivíduo:
-        nome: RQNAC_254
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_254
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.código: "RQ-8.10"
           bimbr.natureza: "F"
@@ -6156,8 +6156,8 @@ Ontologia:
           bimbr.requisito: "Comunicações formais que produzam efeito contratual (aprovação, devolução, aceite, alteração de prazo ou escopo) são registradas no CDE e no processo administrativo, com referência cruzada entre os dois registros."
 
     - Indivíduo:
-        nome: RQNAC_255
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_255
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.código: "RQ-8.11"
           bimbr.natureza: "F"
@@ -6168,8 +6168,8 @@ Ontologia:
           bimbr.requisito: "Cada ocorrência BCF tem um responsável, um prazo e um estado (aberta, em tratamento, resolvida, fechada). O fechamento é ato de quem abriu a ocorrência ou da parte requerente."
 
     - Indivíduo:
-        nome: RQNAC_256
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_256
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.código: "RQ-8.12"
           bimbr.natureza: "P"
@@ -6180,8 +6180,8 @@ Ontologia:
           bimbr.requisito: "O administrador do CDE mantém cópia de segurança do acervo com periodicidade [A2.21 periodicidade] e plano de continuidade em caso de indisponibilidade da plataforma, e declara na ficha [A2.22 localização da hospedagem dos dados e regime de transferência internacional, conforme a Lei nº 13.709/2018]. A parte requerente avalia, de forma proporcional e conforme a ABNT NBR ISO 19650-5, se o empreendimento contém informação sensível (segurança pública, instalações críticas) e, em caso positivo, declara na ficha de aplicabilidade as restrições de acesso e de compartilhamento. Dados pessoais são tratados conforme a Lei nº 13.709/2018 (LGPD)."
 
     - Indivíduo:
-        nome: RQNAC_257
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_257
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.código: "RQ-8.13"
           bimbr.natureza: "F"
@@ -6192,8 +6192,8 @@ Ontologia:
           bimbr.requisito: "Ao encerramento do contrato, ou quando a parte requerente solicitar, o acervo completo do CDE é exportado em formatos abertos — contêineres em todas as revisões, metadados, ocorrências BCF e trilha de auditoria — e migrado para o repositório institucional da parte requerente preservando os metadados do RQ-8.06 e a relação entre revisões. A exportação integra a entrega final (RQ-12.07)."
 
     - Indivíduo:
-        nome: RQNAC_258
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_258
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.código: "RQ-9.01"
           bimbr.natureza: "C"
@@ -6204,8 +6204,8 @@ Ontologia:
           bimbr.requisito: "Quando a ficha de aplicabilidade o exigir [A2.23 BEP pré-contratual exigido na proposta: sim / não], a proponente apresenta com a proposta o Plano de Execução BIM pré-contratual, com: abordagem para atender ao Anexo; equipe proposta e funções; capacidade e experiência em BIM; plano de mobilização; riscos identificados para a entrega da informação. Serve à análise de capacidade e ao entendimento dos requisitos (ABNT NBR ISO 19650-2, 5.3.2); só é pontuado se o edital assim dispuser, nos limites da Lei nº 14.133/2021."
 
     - Indivíduo:
-        nome: RQNAC_259
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_259
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.código: "RQ-9.02"
           bimbr.natureza: "P"
@@ -6216,8 +6216,8 @@ Ontologia:
           bimbr.requisito: "Sempre que a contratação incluir produção de informação em BIM, a parte fornecedora líder entrega o Plano de Execução BIM pós-contratual no prazo fixado no Termo de Referência [A2.24 prazo de entrega do BEP], após a reunião de partida e antes da primeira entrega. O plano é aprovado pela parte requerente antes da primeira submissão; entrega feita sem BEP aprovado não é recebida."
 
     - Indivíduo:
-        nome: RQNAC_260
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_260
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.código: "RQ-9.03"
           bimbr.natureza: "F"
@@ -6228,8 +6228,8 @@ Ontologia:
           bimbr.requisito: "Conteúdo mínimo do BEP pós-contratual (modelo no Apêndice E): identificação do contrato e do empreendimento (RQ-6.06); usos selecionados e resultados (cap. 5); equipe, com o responsável técnico de cada disciplina e o coordenador BIM (RQ-11.02); matriz de responsabilidades por contêiner; softwares e versões que a equipe usará e esquema IFC declarado (RQ-6.01), como informação, sem gerar requisito; origem de projeto e georreferenciamento (RQ-6.18, 6.19); plano de entregas detalhado por equipe, coerente com o Apêndice D; rotina de coordenação, federação e autoverificação (RQ-11.05); uso do CDE (cap. 8) e nomenclatura (RQ-6.08); riscos para a entrega da informação e respostas (ABNT NBR ISO 19650-2, 5.3.6); gestão de mudanças do próprio plano; treinamento previsto. A parte fornecedora líder declara no BEP os objetos, bibliotecas e componentes de terceiros com restrição de licença ou de uso; a entrega em IFC não pode depender deles para ser lida, verificada ou atualizada."
 
     - Indivíduo:
-        nome: RQNAC_261
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_261
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.código: "RQ-9.04"
           bimbr.natureza: "F"
@@ -6240,8 +6240,8 @@ Ontologia:
           bimbr.requisito: "O BEP não altera, reduz nem condiciona requisito deste Anexo ou dos apêndices preenchidos. Onde o BEP divergir, prevalece o Anexo (RQ-1.03). A aprovação do BEP pela parte requerente não convalida divergência."
 
     - Indivíduo:
-        nome: RQNAC_262
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_262
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.código: "RQ-9.05"
           bimbr.natureza: "F"
@@ -6252,8 +6252,8 @@ Ontologia:
           bimbr.requisito: "O BEP é atualizado sempre que mudar equipe, ferramenta, marco ou método relevante, com nova revisão publicada no CDE e comunicada à parte requerente. Mudança que afete marco ou conteúdo de pacote exige registro de decisão (RQ-11.12)."
 
     - Indivíduo:
-        nome: RQNAC_263
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_263
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.código: "RQ-9.06"
           bimbr.natureza: "F"
@@ -6264,8 +6264,8 @@ Ontologia:
           bimbr.requisito: "A equipe da parte fornecedora líder inclui profissionais habilitados nas disciplinas do objeto, com ART ou RRT, e experiência em produção de informação em BIM demonstrada no BEP (Decreto nº 10.306/2020, art. 6º, VII e § 2º). A qualificação técnica exigível na licitação é a do edital, nos termos do art. 67 da Lei nº 14.133/2021; o BEP não a substitui nem a amplia."
 
     - Indivíduo:
-        nome: RQNAC_264
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_264
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.código: "RQ-9.07"
           bimbr.natureza: "C"
@@ -6276,8 +6276,8 @@ Ontologia:
           bimbr.requisito: "Quando o CDE da contratação for fornecido pela parte fornecedora líder (RQ-8.01), ou quando a ficha o exigir [A2.25 treinamento da equipe do órgão: não exigido / exigido, com carga mínima], a parte fornecedora líder treina a equipe da parte requerente, sem ônus, no acesso ao CDE, na leitura dos modelos em visualizador de IFC e na leitura dos relatórios de verificação, com carga e momento definidos no BEP. O treinamento não inclui software de autoria."
 
     - Indivíduo:
-        nome: RQNAC_265
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_265
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.código: "RQ-9.08"
           bimbr.natureza: "F"
@@ -6288,8 +6288,8 @@ Ontologia:
           bimbr.requisito: "A parte requerente realiza reunião de partida com a parte fornecedora líder após a assinatura, com pauta mínima: leitura conjunta da ficha de aplicabilidade e dos apêndices preenchidos; entrega dos recursos do Apêndice H; acesso ao CDE; calendário de marcos; prazo e conteúdo do BEP. A ata é o primeiro registro publicado no CDE."
 
     - Indivíduo:
-        nome: RQNAC_266
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_266
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.código: "RQ-9.09"
           bimbr.natureza: "F"
@@ -6300,8 +6300,8 @@ Ontologia:
           bimbr.requisito: "Antes da primeira entrega, a parte fornecedora líder executa teste de interoperabilidade: exporta amostra de cada disciplina em IFC no esquema declarado, com classificação, espaços e propriedades da contratação; executa o IDS do Anexo; submete no CDE com os metadados do RQ-8.06. O relatório do teste integra o BEP aprovado. Quando uma informação exigida não passar ao IFC, o relatório indica a causa (limitação da ferramenta, erro de configuração da exportação ou falta de classe adequada no esquema) e o tratamento adotado. Falha no teste é corrigida antes da primeira entrega, sem prorrogar marco."
 
     - Indivíduo:
-        nome: RQNAC_267
-        classe: Especifica.Nacional.BR
+        nome: REQNAC_267
+        classe: Requer.BIM.BR
         Fatos:
           bimbr.código: "RQ-9.10"
           bimbr.natureza: "F"
