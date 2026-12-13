@@ -2,13 +2,13 @@
 type: NBR15965_0P
 título: Arquivo de consulta do tema NBR15965_0P
 autor: Prof. José Luis Menegotto (UFRJ/POLI/DEG)
-data: 13/12/2026 14:47:50
+data: 13/12/2026 15:24:49
 ---
 ```yaml
 
 Ontologia:
   Informação:
-          DataHora: "13/12/2026 14:46:45"
+          DataHora: "13/12/2026 15:09:06"
           Projeto-Cidade: "Rio de Janeiro"
           Projeto-Endereço: "Athos da Silveira Ramos 149"
           Projeto-Prédio: "Centro de Tecnologia"
@@ -3541,7 +3541,7 @@ Ontologia:
         Fatos:
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 1"
-          código.br: "A1.01"
+          bimbr.código: "A1.01"
           bimbr.origem: "RQ-1.01"
           descrição: "identificação do TR e do processo"
           como.registrar: "Número do Termo de Referência e do processo administrativo. Copiar do TR."
@@ -3554,7 +3554,7 @@ Ontologia:
         Fatos:
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 1"
-          código.br: "A1.02"
+          bimbr.código: "A1.02"
           bimbr.origem: "RQ-1.01"
           descrição: "objeto: projeto, obra, projeto e obra, fiscalização, outro"
           como.registrar: "Uma das opções: projeto, obra, projeto e obra, fiscalização ou outro. O detalhe (OB-1 a OB-9) vai no campo A2.02."
@@ -3567,7 +3567,7 @@ Ontologia:
         Fatos:
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 1"
-          código.br: "A1.03"
+          bimbr.código: "A1.03"
           bimbr.origem: "RQ-1.01"
           descrição: "nome e código do empreendimento"
           como.registrar: "Nome e código do empreendimento. O código é o mesmo usado em IfcProject.Name (RQ-6.06) e nos nomes dos contêineres."
@@ -3580,7 +3580,7 @@ Ontologia:
         Fatos:
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
-          código.br: "A2.OB"
+          bimbr.código: "A2.OB"
           bimbr.eixo: "Objeto"
           descrição: "Objeto da contratação (seção 4.2)"
           como.registrar: "OB-1 levantamento · OB-2 só projeto · OB-3 adaptação de projeto de referência e obra · OB-4 obra com projeto em modelos BIM · OB-5 obra com projeto em desenhos 2D · OB-6 projeto e obra · OB-7 operação e manutenção · OB-8 concessão/PPP · OB-9 gerenciamento ou apoio"
@@ -3593,7 +3593,7 @@ Ontologia:
         Fatos:
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
-          código.br: "A2.RG"
+          bimbr.código: "A2.RG"
           bimbr.eixo: "Regime"
           descrição: "Regime de execução (Lei nº 14.133/2021, art. 46)"
           como.registrar: "Define a trilha de medição (RQ-10.15): preço unitário → quantidade por pacote; demais regimes → eventos de pagamento."
@@ -3606,7 +3606,7 @@ Ontologia:
         Fatos:
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
-          código.br: "A2.MD1"
+          bimbr.código: "A2.MD1"
           bimbr.eixo: "Modificador"
           descrição: "MD-1 Edificação existente ou terreno com interferências"
           como.registrar: "S ou N (seção 4.3)"
@@ -3619,7 +3619,7 @@ Ontologia:
         Fatos:
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
-          código.br: "A2.MD2"
+          bimbr.código: "A2.MD2"
           bimbr.eixo: "Modificador"
           descrição: "MD-2 Lotes ou contratos simultâneos"
           como.registrar: "S ou N (seção 4.3)"
@@ -3632,7 +3632,7 @@ Ontologia:
         Fatos:
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
-          código.br: "A2.MD3"
+          bimbr.código: "A2.MD3"
           bimbr.eixo: "Modificador"
           descrição: "MD-3 Financiador, gestor do programa ou mandatária (repasse)"
           como.registrar: "S ou N (seção 4.3)"
@@ -3645,7 +3645,7 @@ Ontologia:
         Fatos:
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
-          código.br: "A2.MD4"
+          bimbr.código: "A2.MD4"
           bimbr.eixo: "Modificador"
           descrição: "MD-4 Execução direta pela equipe do órgão"
           como.registrar: "S ou N (seção 4.3)"
@@ -3658,7 +3658,7 @@ Ontologia:
         Fatos:
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
-          código.br: "A2.F0"
+          bimbr.código: "A2.F0"
           bimbr.eixo: "Fase"
           descrição: "F0 Planejamento e condições existentes"
           como.registrar: "S ou N (seção 4.4; RQ-1.02)"
@@ -3671,7 +3671,7 @@ Ontologia:
         Fatos:
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
-          código.br: "A2.F1"
+          bimbr.código: "A2.F1"
           bimbr.eixo: "Fase"
           descrição: "F1 Estudo preliminar"
           como.registrar: "S ou N (seção 4.4; RQ-1.02)"
@@ -3684,7 +3684,7 @@ Ontologia:
         Fatos:
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
-          código.br: "A2.F2"
+          bimbr.código: "A2.F2"
           bimbr.eixo: "Fase"
           descrição: "F2 Anteprojeto"
           como.registrar: "S ou N (seção 4.4; RQ-1.02)"
@@ -3697,7 +3697,7 @@ Ontologia:
         Fatos:
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
-          código.br: "A2.F3"
+          bimbr.código: "A2.F3"
           bimbr.eixo: "Fase"
           descrição: "F3 Projeto básico"
           como.registrar: "S ou N (seção 4.4; RQ-1.02)"
@@ -3710,7 +3710,7 @@ Ontologia:
         Fatos:
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
-          código.br: "A2.F4"
+          bimbr.código: "A2.F4"
           bimbr.eixo: "Fase"
           descrição: "F4 Projeto executivo"
           como.registrar: "S ou N (seção 4.4; RQ-1.02)"
@@ -3723,7 +3723,7 @@ Ontologia:
         Fatos:
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
-          código.br: "A2.F5"
+          bimbr.código: "A2.F5"
           bimbr.eixo: "Fase"
           descrição: "F5 Execução"
           como.registrar: "S ou N (seção 4.4; RQ-1.02)"
@@ -3736,7 +3736,7 @@ Ontologia:
         Fatos:
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
-          código.br: "A2.F6"
+          bimbr.código: "A2.F6"
           bimbr.eixo: "Fase"
           descrição: "F6 Como construído e recebimento"
           como.registrar: "S ou N (seção 4.4; RQ-1.02)"
@@ -3749,7 +3749,7 @@ Ontologia:
         Fatos:
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
-          código.br: "A2.F7"
+          bimbr.código: "A2.F7"
           bimbr.eixo: "Fase"
           descrição: "F7 Operação e manutenção"
           como.registrar: "S ou N (seção 4.4; RQ-1.02)"
@@ -3762,7 +3762,7 @@ Ontologia:
         Fatos:
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
-          código.br: "A2.U01"
+          bimbr.código: "A2.U01"
           bimbr.eixo: "Uso BIM"
           descrição: "U-01 Levantamento das condições existentes"
           como.registrar: "S ou N (seção 5.1; RQ-5.01). Com produção de projeto, U-03 a U-07 são obrigatórios."
@@ -3775,7 +3775,7 @@ Ontologia:
         Fatos:
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
-          código.br: "A2.U02"
+          bimbr.código: "A2.U02"
           bimbr.eixo: "Uso BIM"
           descrição: "U-02 Programa, alternativas e desempenho"
           como.registrar: "S ou N (seção 5.1; RQ-5.01). Com produção de projeto, U-03 a U-07 são obrigatórios."
@@ -3788,7 +3788,7 @@ Ontologia:
         Fatos:
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
-          código.br: "A2.U03"
+          bimbr.código: "A2.U03"
           bimbr.eixo: "Uso BIM"
           descrição: "U-03 Elaboração dos modelos das disciplinas"
           como.registrar: "S ou N (seção 5.1; RQ-5.01). Com produção de projeto, U-03 a U-07 são obrigatórios."
@@ -3801,7 +3801,7 @@ Ontologia:
         Fatos:
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
-          código.br: "A2.U04"
+          bimbr.código: "A2.U04"
           bimbr.eixo: "Uso BIM"
           descrição: "U-04 Detecção de interferências e compatibilização"
           como.registrar: "S ou N (seção 5.1; RQ-5.01). Com produção de projeto, U-03 a U-07 são obrigatórios."
@@ -3814,7 +3814,7 @@ Ontologia:
         Fatos:
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
-          código.br: "A2.U05"
+          bimbr.código: "A2.U05"
           bimbr.eixo: "Uso BIM"
           descrição: "U-05 Revisão dos modelos"
           como.registrar: "S ou N (seção 5.1; RQ-5.01). Com produção de projeto, U-03 a U-07 são obrigatórios."
@@ -3827,7 +3827,7 @@ Ontologia:
         Fatos:
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
-          código.br: "A2.U06"
+          bimbr.código: "A2.U06"
           bimbr.eixo: "Uso BIM"
           descrição: "U-06 Extração de quantitativos"
           como.registrar: "S ou N (seção 5.1; RQ-5.01). Com produção de projeto, U-03 a U-07 são obrigatórios."
@@ -3840,7 +3840,7 @@ Ontologia:
         Fatos:
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
-          código.br: "A2.U07"
+          bimbr.código: "A2.U07"
           bimbr.eixo: "Uso BIM"
           descrição: "U-07 Documentação gráfica extraída dos modelos"
           como.registrar: "S ou N (seção 5.1; RQ-5.01). Com produção de projeto, U-03 a U-07 são obrigatórios."
@@ -3853,7 +3853,7 @@ Ontologia:
         Fatos:
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
-          código.br: "A2.U08"
+          bimbr.código: "A2.U08"
           bimbr.eixo: "Uso BIM"
           descrição: "U-08 Orçamentação"
           como.registrar: "S ou N (seção 5.1; RQ-5.01). Com produção de projeto, U-03 a U-07 são obrigatórios."
@@ -3866,7 +3866,7 @@ Ontologia:
         Fatos:
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
-          código.br: "A2.U09"
+          bimbr.código: "A2.U09"
           bimbr.eixo: "Uso BIM"
           descrição: "U-09 Planejamento da execução"
           como.registrar: "S ou N (seção 5.1; RQ-5.01). Com produção de projeto, U-03 a U-07 são obrigatórios."
@@ -3879,7 +3879,7 @@ Ontologia:
         Fatos:
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
-          código.br: "A2.U10"
+          bimbr.código: "A2.U10"
           bimbr.eixo: "Uso BIM"
           descrição: "U-10 Controle da execução"
           como.registrar: "S ou N (seção 5.1; RQ-5.01). Com produção de projeto, U-03 a U-07 são obrigatórios."
@@ -3892,7 +3892,7 @@ Ontologia:
         Fatos:
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
-          código.br: "A2.U11"
+          bimbr.código: "A2.U11"
           bimbr.eixo: "Uso BIM"
           descrição: "U-11 Atualização como construído"
           como.registrar: "S ou N (seção 5.1; RQ-5.01). Com produção de projeto, U-03 a U-07 são obrigatórios."
@@ -3905,7 +3905,7 @@ Ontologia:
         Fatos:
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
-          código.br: "A2.U12"
+          bimbr.código: "A2.U12"
           bimbr.eixo: "Uso BIM"
           descrição: "U-12 Gerenciamento e manutenção"
           como.registrar: "S ou N (seção 5.1; RQ-5.01). Com produção de projeto, U-03 a U-07 são obrigatórios."
@@ -3918,7 +3918,7 @@ Ontologia:
         Fatos:
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
-          código.br: "A2.U13"
+          bimbr.código: "A2.U13"
           bimbr.eixo: "Uso BIM"
           descrição: "U-13 Renovação e fim de vida"
           como.registrar: "S ou N (seção 5.1; RQ-5.01). Com produção de projeto, U-03 a U-07 são obrigatórios."
@@ -3931,7 +3931,7 @@ Ontologia:
         Fatos:
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
-          código.br: "A2.U14"
+          bimbr.código: "A2.U14"
           bimbr.eixo: "Uso BIM"
           descrição: "U-14 Saúde e segurança"
           como.registrar: "S ou N (seção 5.1; RQ-5.01). Com produção de projeto, U-03 a U-07 são obrigatórios."
@@ -3944,7 +3944,7 @@ Ontologia:
         Fatos:
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
-          código.br: "A2.U15"
+          bimbr.código: "A2.U15"
           bimbr.eixo: "Uso BIM"
           descrição: "U-15 Visualização e comunicação"
           como.registrar: "S ou N (seção 5.1; RQ-5.01). Com produção de projeto, U-03 a U-07 são obrigatórios."
@@ -3957,7 +3957,7 @@ Ontologia:
         Fatos:
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
-          código.br: "A2.TR"
+          bimbr.código: "A2.TR"
           bimbr.eixo: "Transição"
           descrição: "Há transição para operação/manutenção ao fim do contrato?"
           como.registrar: "S ativa o Apêndice I (RQ-7.08, RQ-12.07)."
@@ -3970,7 +3970,7 @@ Ontologia:
         Fatos:
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
-          código.br: "A2.01"
+          bimbr.código: "A2.01"
           bimbr.origem: "RQ-1.02"
           descrição: "fases abrangidas"
           como.registrar: "Preenchido automaticamente a partir dos seletores do bloco 2."
@@ -3983,7 +3983,7 @@ Ontologia:
         Fatos:
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
-          código.br: "A2.02"
+          bimbr.código: "A2.02"
           bimbr.origem: "RQ-4.01"
           descrição: "OB-1 a OB-9"
           como.registrar: "Preenchido automaticamente a partir dos seletores do bloco 2."
@@ -3996,7 +3996,7 @@ Ontologia:
         Fatos:
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
-          código.br: "A2.03"
+          bimbr.código: "A2.03"
           bimbr.origem: "RQ-4.01"
           descrição: "MD-1 a MD-4, se houver"
           como.registrar: "Preenchido automaticamente a partir dos seletores do bloco 2."
@@ -4009,7 +4009,7 @@ Ontologia:
         Fatos:
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
-          código.br: "A2.04"
+          bimbr.código: "A2.04"
           bimbr.origem: "RQ-4.01"
           descrição: "regime do art. 46 da Lei nº 14.133/2021"
           como.registrar: "Preenchido automaticamente a partir dos seletores do bloco 2."
@@ -4022,7 +4022,7 @@ Ontologia:
         Fatos:
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
-          código.br: "A2.05"
+          bimbr.código: "A2.05"
           bimbr.origem: "RQ-4.02"
           descrição: "outras decisões do órgão, se houver"
           como.registrar: "Lista do RQ-4.02 mais as do órgão; cada uma ligada a um marco do Apêndice D."
@@ -4035,7 +4035,7 @@ Ontologia:
         Fatos:
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
-          código.br: "A2.06"
+          bimbr.código: "A2.06"
           bimbr.origem: "RQ-4.09"
           descrição: "precisão posicional e dimensional"
           como.registrar: "Tolerância do levantamento, em centímetros, por tipo de elemento se necessário (por exemplo, ± 2 cm em elementos construídos; ± 5 cm em redes enterradas)."
@@ -4048,7 +4048,7 @@ Ontologia:
         Fatos:
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
-          código.br: "A2.07"
+          bimbr.código: "A2.07"
           bimbr.origem: "RQ-4.09"
           descrição: "o que se levanta: envoltória, interiores, redes, terreno"
           como.registrar: "O que entra no levantamento: envoltória, interiores, redes, terreno, ou combinação. O que não entra é declarado como não levantado."
@@ -4061,7 +4061,7 @@ Ontologia:
         Fatos:
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
-          código.br: "A2.08"
+          bimbr.código: "A2.08"
           bimbr.origem: "RQ-4.09"
           descrição: "topografia, varredura a laser, fotogrametria, cadastro"
           como.registrar: "Métodos admitidos; mais de um pode ser indicado. Em branco, qualquer método que atinja a precisão declarada."
@@ -4074,7 +4074,7 @@ Ontologia:
         Fatos:
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
-          código.br: "A2.09"
+          bimbr.código: "A2.09"
           bimbr.origem: "RQ-4.10"
           descrição: "o que pode e o que não pode ser alterado na adaptação"
           como.registrar: "null"
@@ -4087,7 +4087,7 @@ Ontologia:
         Fatos:
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
-          código.br: "A2.10"
+          bimbr.código: "A2.10"
           bimbr.origem: "RQ-4.12"
           descrição: "periodicidade ou evento de atualização"
           como.registrar: "null"
@@ -4100,7 +4100,7 @@ Ontologia:
         Fatos:
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
-          código.br: "A2.11"
+          bimbr.código: "A2.11"
           bimbr.origem: "RQ-4.13"
           descrição: "periodicidade da auditoria"
           como.registrar: "null"
@@ -4113,7 +4113,7 @@ Ontologia:
         Fatos:
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
-          código.br: "A2.12"
+          bimbr.código: "A2.12"
           bimbr.origem: "RQ-4.14"
           descrição: "propriedade e valores, por exemplo: Existente, Demolir, Novo"
           como.registrar: "null"
@@ -4126,7 +4126,7 @@ Ontologia:
         Fatos:
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
-          código.br: "A2.13"
+          bimbr.código: "A2.13"
           bimbr.origem: "RQ-4.15"
           descrição: "parte requerente, gerenciadora (OB-9) ou lote líder"
           como.registrar: "0"
@@ -4139,7 +4139,7 @@ Ontologia:
         Fatos:
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
-          código.br: "A2.14"
+          bimbr.código: "A2.14"
           bimbr.origem: "RQ-5.01"
           descrição: "usos selecionados U-01 a U-15"
           como.registrar: "Preenchido automaticamente a partir dos seletores do bloco 2."
@@ -4152,7 +4152,7 @@ Ontologia:
         Fatos:
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
-          código.br: "A2.15"
+          bimbr.código: "A2.15"
           bimbr.origem: "RQ-5.03"
           descrição: "usos adicionais do órgão, se houver"
           como.registrar: "Seis itens obrigatórios por uso: nome, definição, fases, resultado, evidência, requisitos no Apêndice C."
@@ -4165,7 +4165,7 @@ Ontologia:
         Fatos:
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
-          código.br: "A2.16"
+          bimbr.código: "A2.16"
           bimbr.origem: "RQ-7.01"
           descrição: "marcos intermediários, se houver"
           como.registrar: "Além do marco de aceite de cada fase, que é sempre exigido. Detalhar no Apêndice D."
@@ -4178,7 +4178,7 @@ Ontologia:
         Fatos:
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
-          código.br: "A2.17"
+          bimbr.código: "A2.17"
           bimbr.origem: "RQ-7.06"
           descrição: "ampliações do órgão ao Apêndice C, se houver"
           como.registrar: "Só ampliação; a tabela nacional mínima não pode ser reduzida."
@@ -4191,7 +4191,7 @@ Ontologia:
         Fatos:
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
-          código.br: "A2.18"
+          bimbr.código: "A2.18"
           bimbr.origem: "RQ-8.01"
           descrição: "parte requerente (padrão) ou parte fornecedora líder, com as condições de acesso e de entrega do acervo"
           como.registrar: "Parte requerente por padrão."
@@ -4204,7 +4204,7 @@ Ontologia:
         Fatos:
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
-          código.br: "A2.19"
+          bimbr.código: "A2.19"
           bimbr.origem: "RQ-8.04"
           descrição: "correspondência dos rótulos da plataforma; estações internas de verificação, se houver"
           como.registrar: "Só quando a plataforma usar rótulos diferentes de E, C, P e A: indicar a correspondência. Estações internas de verificação, se houver, como subdivisões de Compartilhado."
@@ -4217,7 +4217,7 @@ Ontologia:
         Fatos:
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
-          código.br: "A2.20"
+          bimbr.código: "A2.20"
           bimbr.origem: "RQ-8.06"
           descrição: "regra de nomenclatura de arquivos: a mesma do A3.04"
           como.registrar: "Preenchido automaticamente: igual ao A3.04 (RQ-6.08). Complementar aos metadados."
@@ -4230,7 +4230,7 @@ Ontologia:
         Fatos:
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
-          código.br: "A2.21"
+          bimbr.código: "A2.21"
           bimbr.origem: "RQ-8.12"
           descrição: "periodicidade"
           como.registrar: "Periodicidade da cópia de segurança do acervo, compatível com o ritmo de entregas (por exemplo, diária ou semanal)."
@@ -4243,7 +4243,7 @@ Ontologia:
         Fatos:
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
-          código.br: "A2.22"
+          bimbr.código: "A2.22"
           bimbr.origem: "RQ-8.12"
           descrição: "localização da hospedagem dos dados e regime de transferência internacional, conforme a Lei nº 13.709/2018"
           como.registrar: "Onde os dados ficam hospedados (país) e se há transferência internacional, conforme a Lei nº 13.709/2018."
@@ -4256,7 +4256,7 @@ Ontologia:
         Fatos:
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
-          código.br: "A2.23"
+          bimbr.código: "A2.23"
           bimbr.origem: "RQ-9.01"
           descrição: "BEP pré-contratual exigido na proposta: sim / não"
           como.registrar: "Sim ou não. Se sim, dizer se é pontuado, nos limites da Lei nº 14.133/2021."
@@ -4269,7 +4269,7 @@ Ontologia:
         Fatos:
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
-          código.br: "A2.24"
+          bimbr.código: "A2.24"
           bimbr.origem: "RQ-9.02"
           descrição: "prazo de entrega do BEP"
           como.registrar: "Fixado no TR; após a reunião de partida e antes da primeira entrega.  [No TR]"
@@ -4282,7 +4282,7 @@ Ontologia:
         Fatos:
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
-          código.br: "A2.25"
+          bimbr.código: "A2.25"
           bimbr.origem: "RQ-9.07"
           descrição: "treinamento da equipe do órgão: não exigido / exigido, com carga mínima"
           como.registrar: "Exigido automaticamente se o CDE for da fornecedora; caso contrário, o órgão decide.  [No TR ou no BEP]"
@@ -4295,7 +4295,7 @@ Ontologia:
         Fatos:
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
-          código.br: "A2.26"
+          bimbr.código: "A2.26"
           bimbr.origem: "RQ-11.10"
           descrição: "prazo de verificação, em dias úteis"
           como.registrar: "Prazo da parte requerente para verificar cada entrega, em dias úteis. Compatibilizar com o cronograma do TR."
@@ -4308,7 +4308,7 @@ Ontologia:
         Fatos:
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
-          código.br: "A2.27"
+          bimbr.código: "A2.27"
           bimbr.origem: "RQ-11.10"
           descrição: "prazo de reapresentação, em dias úteis"
           como.registrar: "Prazo da parte fornecedora líder para reapresentar uma entrega devolvida, em dias úteis."
@@ -4321,7 +4321,7 @@ Ontologia:
         Fatos:
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
-          código.br: "A2.28"
+          bimbr.código: "A2.28"
           bimbr.origem: "RQ-11.10"
           descrição: "número máximo de reapresentações"
           como.registrar: "Número máximo de reapresentações da mesma entrega antes de configurar inexecução parcial."
@@ -4334,7 +4334,7 @@ Ontologia:
         Fatos:
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
-          código.br: "A2.29"
+          bimbr.código: "A2.29"
           bimbr.origem: "RQ-11.12"
           descrição: "modelo de registro de decisão"
           como.registrar: "Modelo do órgão ou o modelo nacional (Apêndice J)."
@@ -4347,7 +4347,7 @@ Ontologia:
         Fatos:
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
-          código.br: "A2.30"
+          bimbr.código: "A2.30"
           bimbr.origem: "RQ-12.04"
           descrição: "marco de atualização do como construído"
           como.registrar: "Marco em que o como construído é atualizado durante a execução; sugestão: a cada medição.  [Antes do edital (obra)]"
@@ -4360,7 +4360,7 @@ Ontologia:
         Fatos:
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
-          código.br: "A2.31"
+          bimbr.código: "A2.31"
           bimbr.origem: "RQ-12.08"
           descrição: "prazo de guarda, conforme tabela de temporalidade do órgão"
           como.registrar: "Prazo de guarda dos modelos e registros conforme a tabela de temporalidade do órgão."
@@ -4373,7 +4373,7 @@ Ontologia:
         Fatos:
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 3"
-          código.br: "A3.01"
+          bimbr.código: "A3.01"
           bimbr.origem: "RQ-6.01"
           descrição: "esquema IFC (hoje IFC4 ou IFC4X3_ADD2)"
           como.registrar: "Esquema vigente na data do edital (hoje IFC4 ou IFC4X3_ADD2); mudança entre marcos só pelo próprio RQ-6.01."
@@ -4386,7 +4386,7 @@ Ontologia:
         Fatos:
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 3"
-          código.br: "A3.02"
+          bimbr.código: "A3.02"
           bimbr.origem: "RQ-6.03"
           descrição: "disciplinas e sistemas da contratação"
           como.registrar: "Lista fechada; cada item gera um contêiner IFC."
@@ -4399,7 +4399,7 @@ Ontologia:
         Fatos:
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 3"
-          código.br: "A3.03"
+          bimbr.código: "A3.03"
           bimbr.origem: "RQ-6.06"
           descrição: "código"
           como.registrar: "Código do empreendimento, gravado em IfcProject.Name. Sem código próprio do órgão, é o número do contrato ou, na falta dele, o do processo."
@@ -4412,7 +4412,7 @@ Ontologia:
         Fatos:
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 3"
-          código.br: "A3.04"
+          bimbr.código: "A3.04"
           bimbr.origem: "RQ-6.08"
           descrição: "regra de nomenclatura do órgão ou 'conforme BEP'"
           como.registrar: "Regra do órgão ou 'conforme BEP'."
@@ -4425,7 +4425,7 @@ Ontologia:
         Fatos:
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 3"
-          código.br: "A3.05"
+          bimbr.código: "A3.05"
           bimbr.origem: "RQ-6.10"
           descrição: "convenção de nomes de pavimento"
           como.registrar: "Por exemplo: '00 Térreo', '01 Pavimento 1', '-01 Subsolo'."
@@ -4438,7 +4438,7 @@ Ontologia:
         Fatos:
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 3"
-          código.br: "A3.06"
+          bimbr.código: "A3.06"
           bimbr.origem: "RQ-6.11"
           descrição: "nome da propriedade de catálogo do órgão; sugestão CodigoAmbiente"
           como.registrar: "Só quando o órgão já mantém o código do tipo de ambiente como propriedade; caso contrário, em branco e o código vai em ObjectType."
@@ -4451,7 +4451,7 @@ Ontologia:
         Fatos:
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 3"
-          código.br: "A3.07"
+          bimbr.código: "A3.07"
           bimbr.origem: "RQ-6.11"
           descrição: "programa de necessidades e seu catálogo de ambientes"
           como.registrar: "Programa de necessidades anexo ao TR e o catálogo de tipos de ambiente. Vários ambientes podem ter o mesmo código de catálogo; o Name é único por ambiente."
@@ -4464,7 +4464,7 @@ Ontologia:
         Fatos:
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 3"
-          código.br: "A3.08"
+          bimbr.código: "A3.08"
           bimbr.origem: "RQ-6.12"
           descrição: "sistema de classificação adotado: nome e edição ou versão"
           como.registrar: "Nome do sistema de classificação da informação da construção e edição ou versão adotada. A correspondência IFC → classes é fornecida no Apêndice C (aba de correspondência) ou no Apêndice H."
@@ -4477,7 +4477,7 @@ Ontologia:
         Fatos:
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 3"
-          código.br: "A3.09"
+          bimbr.código: "A3.09"
           bimbr.origem: "RQ-6.15"
           descrição: "nome do conjunto de propriedades da contratação, por exemplo SIGLA_Contratacao"
           como.registrar: "Nome do conjunto de propriedades da contratação, por exemplo SIGLA_Contratacao. Ativo apenas com uso de quantitativos, orçamento, planejamento ou medição."
@@ -4490,7 +4490,7 @@ Ontologia:
         Fatos:
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 3"
-          código.br: "A3.10"
+          bimbr.código: "A3.10"
           bimbr.origem: "RQ-6.15"
           descrição: "referência da EAP"
           como.registrar: "Referência da EAP: 'Apêndice F' ou o documento do órgão que a define."
@@ -4503,7 +4503,7 @@ Ontologia:
         Fatos:
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 3"
-          código.br: "A3.11"
+          bimbr.código: "A3.11"
           bimbr.origem: "RQ-6.17"
           descrição: "metro ou milímetro"
           como.registrar: "Unidade de comprimento dos modelos: metro ou milímetro, a mesma em todos os contêineres."
@@ -4516,7 +4516,7 @@ Ontologia:
         Fatos:
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 3"
-          código.br: "A3.12"
+          bimbr.código: "A3.12"
           bimbr.origem: "RQ-6.18"
           descrição: "fase"
           como.registrar: "Fase em que a origem comum de projeto é fixada; em geral a primeira fase abrangida."
@@ -4529,7 +4529,7 @@ Ontologia:
         Fatos:
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 3"
-          código.br: "A3.13"
+          bimbr.código: "A3.13"
           bimbr.origem: "RQ-6.19"
           descrição: "código EPSG da zona UTM"
           como.registrar: "Código EPSG da zona UTM do empreendimento em SIRGAS 2000 (por exemplo, 31982 para a zona 22S)."
@@ -4542,7 +4542,7 @@ Ontologia:
         Fatos:
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 3"
-          código.br: "A3.14"
+          bimbr.código: "A3.14"
           bimbr.origem: "RQ-10.01"
           descrição: "estrutura do primeiro nível da EAP (referência orientativa: grupos B.2 a B.10 do Anexo B da ABNT NBR 12721)"
           como.registrar: "0"
@@ -4555,7 +4555,7 @@ Ontologia:
         Fatos:
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 3"
-          código.br: "A3.15"
+          bimbr.código: "A3.15"
           bimbr.origem: "RQ-10.02"
           descrição: "estrutura do código, por exemplo GG.PP.pp"
           como.registrar: "Estrutura do código, por exemplo GG.PP.pp; o primeiro nível é o declarado no RQ-10.01."
@@ -4568,7 +4568,7 @@ Ontologia:
         Fatos:
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 3"
-          código.br: "A3.16"
+          bimbr.código: "A3.16"
           bimbr.origem: "RQ-10.04"
           descrição: "fase a partir da qual os quantitativos do modelo são a referência"
           como.registrar: "Em geral, projeto executivo."
@@ -4581,7 +4581,7 @@ Ontologia:
         Fatos:
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 3"
-          código.br: "A3.17"
+          bimbr.código: "A3.17"
           bimbr.origem: "RQ-10.09"
           descrição: "sistema de referência de custo e data-base"
           como.registrar: "Sistema de custos de referência (SINAPI, SICRO ou sistema do ente) e mês e ano de referência dos preços. Com recursos da União, o sistema segue o Decreto nº 7.983/2013."
@@ -4594,7 +4594,7 @@ Ontologia:
         Fatos:
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 3"
-          código.br: "A3.18"
+          bimbr.código: "A3.18"
           bimbr.origem: "RQ-10.14"
           descrição: "lista, por exemplo: NaoIniciado, EmExecucao, Concluido, Removido"
           como.registrar: "Lista fechada dos valores de StatusExecucao; sugestão: NaoIniciado, EmExecucao, Concluido, Removido."
@@ -4607,7 +4607,7 @@ Ontologia:
         Fatos:
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 3"
-          código.br: "A3.19"
+          bimbr.código: "A3.19"
           bimbr.origem: "RQ-10.14"
           descrição: "periodicidade ou marco de atualização"
           como.registrar: "Quando a parte fornecedora líder atualiza StatusExecucao e DataConclusao; sugestão: a cada medição."
@@ -4620,7 +4620,7 @@ Ontologia:
         Fatos:
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 3"
-          código.br: "A3.20"
+          bimbr.código: "A3.20"
           bimbr.origem: "RQ-10.15"
           descrição: "trilha de medição: quantidade por pacote (preço unitário) ou eventos de pagamento (demais regimes)"
           como.registrar: "Decorre do regime: preço unitário → quantidade por pacote; demais regimes → tabela de eventos de pagamento (art. 46, § 9º). Detalhe no Apêndice F."
@@ -4633,7 +4633,7 @@ Ontologia:
         Fatos:
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 3"
-          código.br: "A3.21"
+          bimbr.código: "A3.21"
           bimbr.origem: "RQ-10.18"
           descrição: "registros de campo digitais admitidos: fotografias, imagens 360°, vídeo, ortomosaico, nuvem de pontos"
           como.registrar: "Lista dos tipos de registro de campo admitidos como evidência complementar (fotografia, 360°, vídeo, ortomosaico, nuvem de pontos) ou 'não admitidos'. Não substituem o StatusExecucao nem o fiscal."
@@ -4646,7 +4646,7 @@ Ontologia:
         Fatos:
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 3"
-          código.br: "A3.22"
+          bimbr.código: "A3.22"
           bimbr.origem: "RQ-11.04"
           descrição: "IDS aplicável"
           como.registrar: "Em branco se for o IDS nacional do esquema declarado; preencher só se o órgão usar IDS próprio ampliado."
@@ -4659,7 +4659,7 @@ Ontologia:
         Fatos:
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 3"
-          código.br: "A3.23"
+          bimbr.código: "A3.23"
           bimbr.origem: "RQ-11.04"
           descrição: "tolerâncias de interferência e posição"
           como.registrar: "Tolerâncias por par de disciplinas; o detalhe vai na matriz de verificação (Apêndice G)."
@@ -4672,7 +4672,7 @@ Ontologia:
         Fatos:
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 4"
-          código.br: "A4.01"
+          bimbr.código: "A4.01"
           bimbr.origem: "RQ-1.05"
           descrição: "condições do financiador: CDE, IDS e pontos de decisão em que atua"
           como.registrar: "Só com o modificador MD-3 (transferência de recursos da União ou de outro ente). Indicar o CDE do financiador, o IDS que ele executa e em que marcos atua."
