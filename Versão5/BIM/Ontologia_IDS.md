@@ -2,13 +2,13 @@
 type: IDS
 título: Arquivo de consulta do tema IDS
 autor: Prof. José Luis Menegotto (UFRJ/POLI/DEG)
-data: 13/12/2026 18:39:15
+data: 13/12/2026 18:43:15
 ---
 ```yaml
 
 Ontologia:
   Informação:
-          DataHora: "13/12/2026 18:38:12"
+          DataHora: "13/12/2026 18:42:04"
           Projeto-Cidade: "Rio de Janeiro"
           Projeto-Endereço: "Athos da Silveira Ramos 149"
           Projeto-Prédio: "Centro de Tecnologia"
@@ -7050,7 +7050,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_de_Paredes
-        classe: Requerções.Materiais
+        classe: Especificações.Materiais
         Fatos:
           é.pertencente.a: "IDS_Projeto_A"
           ids.descrição: "Conteiner de especificação dos Materiais do projeto."
