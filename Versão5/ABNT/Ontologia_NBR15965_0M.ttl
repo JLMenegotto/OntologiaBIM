@@ -16,7 +16,7 @@
 	  bim:Info "RaizProp: BIMProp"@pt ;
 	  bim:Info "RaizData: BIMData"@pt ;
 	  bim:Info "URI: https://github.com/JLMenegotto/RepoOnto#"@pt ;
-	  bim:Info "DataHora: 14/12/2026 8:22:56"@pt ;
+	  bim:Info "DataHora: 14/12/2026 8:34:16"@pt ;
 	  bim:Projeto "Projeto-Cidade: Rio de Janeiro"@pt ;
 	  bim:Projeto "Projeto-Endereço: Athos da Silveira Ramos 149"@pt ;
 	  bim:Projeto "Projeto-Prédio: Centro de Tecnologia"@pt ;
@@ -60,7 +60,7 @@
 	  bim:Norma "Norma-Explicação: Formaliza a Norma brasileira NBR15965 no domínio do Sistema de classificação ABNT da construção."@pt ;
 	  bim:Norma "Norma-Explicación: Formaliza el NBR15965 Estándar Brasileño en el ámbito del sistema de clasificación ABNT para la construcción."@es ;
 	  bim:Norma "Norma-Explanation: Formalizes the Brazilian Standard NBR15965 in the field of the ABNT classification system for construction."@en ;
-	  bim:Norma "Norma-DataHora: 14/12/2026 8:22:56"@pt .
+	  bim:Norma "Norma-DataHora: 14/12/2026 8:34:17"@pt .
 
 rdf:PlainLiteral        rdf:type  rdfs:Datatype .
 rdfs:Literal            rdf:type  rdfs:Datatype .
@@ -25249,8 +25249,8 @@ bim:d.datar   rdf:type  owl:DatatypeProperty ;
 
 bim:data.de.emissão   rdf:type  owl:DatatypeProperty ; 
                     rdfs:subPropertyOf      bim:d.datar ; 
-                    rdfs:range              xsd:date ; 
-                    rdfs:label              "Dado para datar: data.de.emissão -- Formatado como (xsd:date)" ; 
+                    rdfs:range              xsd:dateTime ; 
+                    rdfs:label              "Dado para datar: data.de.emissão -- Formatado como (xsd:dateTime)" ; 
                     bim:Chave               "d.datar.120" ; 
                     bim:Ação                "Ação de datar" ; 
                     bim:Definição           "Declara a data em que foi emitido um documento. "@pt ; 
@@ -31343,6 +31343,64 @@ bim:p.especificar   rdf:type  owl:ObjectProperty ;
                     rdfs:subPropertyOf      bim:BIMProp ; . 
 
 
+bim:é.ids.data   rdf:type  owl:ObjectProperty ; 
+                    rdfs:subPropertyOf      bim:p.especificar ; 
+                    rdfs:domain             bim:BIM ; 
+                    rdfs:label              "Propriedade destinada a especificar: é.ids.data" ; 
+                    bim:Chave               "d.especificar.114" ; 
+                    bim:Ação                "Ação de especificar" ; 
+                    bim:Definição           "Declara a data de atualização."@pt ; 
+                    bim:Definición          "Declara la fecha de actualización."@es ; bim:Definition          "Declare the update date."@en ; 
+                    owl:equivalentProperty  bim:é.data ; . 
+
+
+bim:d.especificar   rdf:type  owl:DatatypeProperty ; 
+                    rdfs:subPropertyOf      bim:BIMData ; . 
+
+
+bim:ids.data   rdf:type  owl:DatatypeProperty ; 
+                    rdfs:subPropertyOf      bim:d.especificar ; 
+                    rdfs:range              xsd:date ; 
+                    rdfs:label              "Dado para especificar: ids.data -- Formatado como (xsd:date)" ; 
+                    bim:Chave               "d.especificar.114" ; 
+                    bim:Ação                "Ação de especificar" ; 
+                    bim:Definição           "Declara a data de atualização."@pt ; 
+                    bim:Definición          "Declara la fecha de actualización."@es ; bim:Definition          "Declare the update date."@en ; . 
+
+
+bim:p.especificar   rdf:type  owl:ObjectProperty ; 
+                    rdfs:subPropertyOf      bim:BIMProp ; . 
+
+
+bim:é.ids.data.criação   rdf:type  owl:ObjectProperty ; 
+                    rdfs:subPropertyOf      bim:p.especificar ; 
+                    rdfs:domain             bim:BIM ; 
+                    rdfs:label              "Propriedade destinada a especificar: é.ids.data.criação" ; 
+                    bim:Chave               "d.especificar.115" ; 
+                    bim:Ação                "Ação de especificar" ; 
+                    bim:Definição           "Declara a data de criação."@pt ; 
+                    bim:Definición          "Declara la fecha de creación."@es ; bim:Definition          "Declare the date of creation."@en ; 
+                    owl:equivalentProperty  bim:é.quando.criou ; . 
+
+
+bim:d.especificar   rdf:type  owl:DatatypeProperty ; 
+                    rdfs:subPropertyOf      bim:BIMData ; . 
+
+
+bim:ids.data.criação   rdf:type  owl:DatatypeProperty ; 
+                    rdfs:subPropertyOf      bim:d.especificar ; 
+                    rdfs:range              xsd:date ; 
+                    rdfs:label              "Dado para especificar: ids.data.criação -- Formatado como (xsd:date)" ; 
+                    bim:Chave               "d.especificar.115" ; 
+                    bim:Ação                "Ação de especificar" ; 
+                    bim:Definição           "Declara a data de criação."@pt ; 
+                    bim:Definición          "Declara la fecha de creación."@es ; bim:Definition          "Declare the date of creation."@en ; . 
+
+
+bim:p.especificar   rdf:type  owl:ObjectProperty ; 
+                    rdfs:subPropertyOf      bim:BIMProp ; . 
+
+
 bim:é.ids.especificação   rdf:type  owl:ObjectProperty ; 
                     rdfs:subPropertyOf      bim:p.especificar ; 
                     rdfs:domain             bim:BIM ; 
@@ -32995,8 +33053,8 @@ bim:d.fichar   rdf:type  owl:DatatypeProperty ;
 
 bim:quando.aplica   rdf:type  owl:DatatypeProperty ; 
                     rdfs:subPropertyOf      bim:d.fichar ; 
-                    rdfs:range               [rdf:type rdfs:Datatype ; owl:unionOf ( rdfs:Literalxsd:string) ]  ; 
-                    rdfs:label              " [rdf:type rdfs:Datatype ; owl:unionOf ( Dado para fichar: quando.aplica -- Formatado como (rdfs:Literalxsd:string)) ] " ; 
+                    rdfs:range              xsd:date ; 
+                    rdfs:label              "Dado para fichar: quando.aplica -- Formatado como (xsd:date)" ; 
                     bim:Chave               "d.fichar.160" ; 
                     bim:Ação                "Ação de fichar" ; 
                     bim:Definição           "Declara quando é aplicado o requisito."@pt ; 
@@ -33026,8 +33084,8 @@ bim:d.fichar   rdf:type  owl:DatatypeProperty ;
 
 bim:quando.registrar   rdf:type  owl:DatatypeProperty ; 
                     rdfs:subPropertyOf      bim:d.fichar ; 
-                    rdfs:range               [rdf:type rdfs:Datatype ; owl:unionOf ( rdfs:Literalxsd:string) ]  ; 
-                    rdfs:label              " [rdf:type rdfs:Datatype ; owl:unionOf ( Dado para fichar: quando.registrar -- Formatado como (rdfs:Literalxsd:string)) ] " ; 
+                    rdfs:range              xsd:date ; 
+                    rdfs:label              "Dado para fichar: quando.registrar -- Formatado como (xsd:date)" ; 
                     bim:Chave               "d.fichar.161" ; 
                     bim:Ação                "Ação de fichar" ; 
                     bim:Definição           "Declara quanfo deve ser feita a solicitação do Requisito IDS segundo a Estratégia Nacional BIM BR."@pt ; 
@@ -48692,6 +48750,35 @@ bim:p.orçamentar   rdf:type  owl:ObjectProperty ;
                     rdfs:subPropertyOf      bim:BIMProp ; . 
 
 
+bim:é.sinapi.data.de.emissão   rdf:type  owl:ObjectProperty ; 
+                    rdfs:subPropertyOf      bim:p.orçamentar ; 
+                    rdfs:domain             bim:BIM ; 
+                    rdfs:label              "Propriedade destinada a orçamentar: é.sinapi.data.de.emissão" ; 
+                    bim:Chave               "d.orçamentar.143" ; 
+                    bim:Ação                "Ação de orçamentar" ; 
+                    bim:Definição           "Declara a data da emissão SINAPI do dado usado. Em formato dd/mm/aaaa. "@pt ; 
+                    bim:Definición          "Declara la fecha de emisión de SINAPI de los datos utilizados. En formato dd/mm/yyyy."@es ; bim:Definition          "Declare the date of SINAPI issuance of the data used. In dd/mm/yyyy format."@en ; 
+                    owl:equivalentProperty  bim:é.quando.emitiu ; . 
+
+
+bim:d.orçamentar   rdf:type  owl:DatatypeProperty ; 
+                    rdfs:subPropertyOf      bim:BIMData ; . 
+
+
+bim:sinapi.data.de.emissão   rdf:type  owl:DatatypeProperty ; 
+                    rdfs:subPropertyOf      bim:d.orçamentar ; 
+                    rdfs:range              xsd:dateTime ; 
+                    rdfs:label              "Dado para orçamentar: sinapi.data.de.emissão -- Formatado como (xsd:dateTime)" ; 
+                    bim:Chave               "d.orçamentar.143" ; 
+                    bim:Ação                "Ação de orçamentar" ; 
+                    bim:Definição           "Declara a data da emissão SINAPI do dado usado. Em formato dd/mm/aaaa. "@pt ; 
+                    bim:Definición          "Declara la fecha de emisión de SINAPI de los datos utilizados. En formato dd/mm/yyyy."@es ; bim:Definition          "Declare the date of SINAPI issuance of the data used. In dd/mm/yyyy format."@en ; . 
+
+
+bim:p.orçamentar   rdf:type  owl:ObjectProperty ; 
+                    rdfs:subPropertyOf      bim:BIMProp ; . 
+
+
 bim:é.valor.do.salário   rdf:type  owl:ObjectProperty ; 
                     rdfs:subPropertyOf      bim:p.orçamentar ; 
                     rdfs:domain             bim:BIM ; 
@@ -50412,6 +50499,35 @@ bim:p.pedir   rdf:type  owl:ObjectProperty ;
                     rdfs:subPropertyOf      bim:BIMProp ; . 
 
 
+bim:é.quando.pediu   rdf:type  owl:ObjectProperty ; 
+                    rdfs:subPropertyOf      bim:p.pedir ; 
+                    rdfs:domain             bim:BIM ; 
+                    rdfs:label              "Propriedade destinada a pedir: é.quando.pediu" ; 
+                    bim:Chave               "d.pedir.103" ; 
+                    bim:Ação                "Ação de pedir" ; 
+                    bim:Definição           "Declara quando foi realizada a solicitação. "@pt ; 
+                    bim:Definición          "Declara cuándo se hizo la solicitud."@es ; bim:Definition          "Declare when the request was made."@en ; 
+                    owl:equivalentProperty  bim:é.quando.solicitou ; . 
+
+
+bim:d.pedir   rdf:type  owl:DatatypeProperty ; 
+                    rdfs:subPropertyOf      bim:BIMData ; . 
+
+
+bim:quando.pediu   rdf:type  owl:DatatypeProperty ; 
+                    rdfs:subPropertyOf      bim:d.pedir ; 
+                    rdfs:range              xsd:date ; 
+                    rdfs:label              "Dado para pedir: quando.pediu -- Formatado como (xsd:date)" ; 
+                    bim:Chave               "d.pedir.103" ; 
+                    bim:Ação                "Ação de pedir" ; 
+                    bim:Definição           "Declara quando foi realizada a solicitação. "@pt ; 
+                    bim:Definición          "Declara cuándo se hizo la solicitud."@es ; bim:Definition          "Declare when the request was made."@en ; . 
+
+
+bim:p.pedir   rdf:type  owl:ObjectProperty ; 
+                    rdfs:subPropertyOf      bim:BIMProp ; . 
+
+
 bim:é.reunião.pedida   rdf:type  owl:ObjectProperty ; 
                     rdfs:subPropertyOf      bim:p.pedir ; 
                     rdfs:domain             bim:BIM ; 
@@ -51425,6 +51541,35 @@ bim:vida.útil   rdf:type  owl:DatatypeProperty ;
                     bim:Ação                "Ação de planejar" ; 
                     bim:Definição           "Declara Vida útil de algum componente expressa em horas. "@pt ; 
                     bim:Definición          "Declara Vida Útil de cualquier componente expresada en horas."@es ; bim:Definition          "Declare Useful life of any component expressed in hours."@en ; . 
+
+
+bim:p.plantar   rdf:type  owl:ObjectProperty ; 
+                    rdfs:subPropertyOf      bim:BIMProp ; . 
+
+
+bim:é.quando.planta   rdf:type  owl:ObjectProperty ; 
+                    rdfs:subPropertyOf      bim:p.plantar ; 
+                    rdfs:domain             bim:BIM ; 
+                    rdfs:label              "Propriedade destinada a plantar: é.quando.planta" ; 
+                    bim:Chave               "d.plantar.100" ; 
+                    bim:Ação                "Ação de plantar" ; 
+                    bim:Definição           "Declara a data para realizar a plantação."@pt ; 
+                    bim:Definición          "Declara la fecha para llevar a cabo la plantación."@es ; bim:Definition          "Declare the date to carry out the plantation."@en ; 
+                    owl:equivalentProperty  bim:é.data.de.plantio ; . 
+
+
+bim:d.plantar   rdf:type  owl:DatatypeProperty ; 
+                    rdfs:subPropertyOf      bim:BIMData ; . 
+
+
+bim:quando.planta   rdf:type  owl:DatatypeProperty ; 
+                    rdfs:subPropertyOf      bim:d.plantar ; 
+                    rdfs:range              xsd:date ; 
+                    rdfs:label              "Dado para plantar: quando.planta -- Formatado como (xsd:date)" ; 
+                    bim:Chave               "d.plantar.100" ; 
+                    bim:Ação                "Ação de plantar" ; 
+                    bim:Definição           "Declara a data para realizar a plantação."@pt ; 
+                    bim:Definición          "Declara la fecha para llevar a cabo la plantación."@es ; bim:Definition          "Declare the date to carry out the plantation."@en ; . 
 
 
 bim:p.plantar   rdf:type  owl:ObjectProperty ; 
@@ -60306,6 +60451,35 @@ bim:p.solicitar   rdf:type  owl:ObjectProperty ;
                     rdfs:subPropertyOf      bim:BIMProp ; . 
 
 
+bim:é.quando.solicitou   rdf:type  owl:ObjectProperty ; 
+                    rdfs:subPropertyOf      bim:p.solicitar ; 
+                    rdfs:domain             bim:BIM ; 
+                    rdfs:label              "Propriedade destinada a solicitar: é.quando.solicitou" ; 
+                    bim:Chave               "d.solicitar.103" ; 
+                    bim:Ação                "Ação de solicitar" ; 
+                    bim:Definição           "Declara quando foi realizada a solicitação. "@pt ; 
+                    bim:Definición          "Declara cuándo se hizo la solicitud."@es ; bim:Definition          "Declare when the request was made."@en ; 
+                    owl:equivalentProperty  bim:é.quando.pediu ; . 
+
+
+bim:d.solicitar   rdf:type  owl:DatatypeProperty ; 
+                    rdfs:subPropertyOf      bim:BIMData ; . 
+
+
+bim:quando.solicitou   rdf:type  owl:DatatypeProperty ; 
+                    rdfs:subPropertyOf      bim:d.solicitar ; 
+                    rdfs:range              xsd:date ; 
+                    rdfs:label              "Dado para solicitar: quando.solicitou -- Formatado como (xsd:date)" ; 
+                    bim:Chave               "d.solicitar.103" ; 
+                    bim:Ação                "Ação de solicitar" ; 
+                    bim:Definição           "Declara quando foi realizada a solicitação. "@pt ; 
+                    bim:Definición          "Declara cuándo se hizo la solicitud."@es ; bim:Definition          "Declare when the request was made."@en ; . 
+
+
+bim:p.solicitar   rdf:type  owl:ObjectProperty ; 
+                    rdfs:subPropertyOf      bim:BIMProp ; . 
+
+
 bim:é.reunião.solicitada   rdf:type  owl:ObjectProperty ; 
                     rdfs:subPropertyOf      bim:p.solicitar ; 
                     rdfs:domain             bim:BIM ; 
@@ -65518,5 +65692,5 @@ bim:zona.pública   rdf:type  owl:DatatypeProperty ;
 
 #################################################################
 ##  Fim da Ontologia NBR15965_0M
-##  Criada em 14/12/2026 8:23:06
+##  Criada em 14/12/2026 8:34:27
 #################################################################
