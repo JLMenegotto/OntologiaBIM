@@ -2,13 +2,13 @@
 type: NBR15965_0M
 título: Arquivo de consulta do tema NBR15965_0M
 autor: Prof. José Luis Menegotto (UFRJ/POLI/DEG)
-data: 14/12/2026 10:59:55
+data: 14/12/2026 11:13:33
 ---
 ```yaml
 
 Ontologia:
   Informação:
-          DataHora: "14/12/2026 10:58:28"
+          DataHora: "14/12/2026 11:06:43"
           Projeto-Cidade: "Rio de Janeiro"
           Projeto-Endereço: "Athos da Silveira Ramos 149"
           Projeto-Prédio: "Centro de Tecnologia"
@@ -2739,6 +2739,17 @@ Ontologia:
         es: "Declara que es un requisito correspondiente a la definición de la Estrategia Nacional BIM BR."
         en: "Declare that it is a requirement corresponding to the definition of the National BIM BR Strategy."
 
+    - Classe: BIMBR.Código
+      Hierarquia:
+        Niv1: Projeto
+        Niv2: De.Especificação
+        Niv3: BIMBR.Especificações
+        Niv4: BIMBR.Especificação
+      Definição:
+        pt: "Declara que é um código catalogado na definição da Estratégia Nacional BIM BR."
+        es: "Declara que es un código catalogado en la definición de la Estrategia Nacional BIM BR."
+        en: "Declare that it is a Code in the definition of the National BIM BR Strategy."
+
     - Classe: BIMBR.Aplicar
       Hierarquia:
         Niv1: Projeto
@@ -3408,8 +3419,8 @@ Ontologia:
           bimbr.ficha.bloco: "Bloco 4 — Informação para a análise do repasse (só com MD-3)"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_B_01
-        classe: BIMBR.Anexo
+        nome: IDS_NAC_B_01
+        classe: BIMBR.Código
         Fatos:
           é.pertencente.a: "IDS_NAC_Anexo_B"
           bimbr.apêndice: "Anexo B"
@@ -3419,8 +3430,8 @@ Ontologia:
           quando.registrar: "null requerente"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_B_02
-        classe: BIMBR.Anexo
+        nome: IDS_NAC_B_02
+        classe: BIMBR.Código
         Fatos:
           é.pertencente.a: "IDS_NAC_Anexo_B"
           bimbr.apêndice: "Anexo B"
@@ -3430,8 +3441,8 @@ Ontologia:
           quando.registrar: "null requerente"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_B_03
-        classe: BIMBR.Anexo
+        nome: IDS_NAC_B_03
+        classe: BIMBR.Código
         Fatos:
           é.pertencente.a: "IDS_NAC_Anexo_B"
           bimbr.apêndice: "Anexo B"
@@ -3441,8 +3452,8 @@ Ontologia:
           quando.registrar: "null requerente"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_B_04
-        classe: BIMBR.Anexo
+        nome: IDS_NAC_B_04
+        classe: BIMBR.Código
         Fatos:
           é.pertencente.a: "IDS_NAC_Anexo_B"
           bimbr.apêndice: "Anexo B"
@@ -3452,8 +3463,8 @@ Ontologia:
           quando.registrar: "null requerente"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_B_05
-        classe: BIMBR.Anexo
+        nome: IDS_NAC_B_05
+        classe: BIMBR.Código
         Fatos:
           é.pertencente.a: "IDS_NAC_Anexo_B"
           bimbr.apêndice: "Anexo B"
@@ -3463,8 +3474,8 @@ Ontologia:
           quando.registrar: "null requerente"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_B_06
-        classe: BIMBR.Anexo
+        nome: IDS_NAC_B_06
+        classe: BIMBR.Código
         Fatos:
           é.pertencente.a: "IDS_NAC_Anexo_B"
           bimbr.apêndice: "Anexo B"
@@ -3474,8 +3485,8 @@ Ontologia:
           quando.registrar: "null requerente"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_B_07
-        classe: BIMBR.Anexo
+        nome: IDS_NAC_B_07
+        classe: BIMBR.Código
         Fatos:
           é.pertencente.a: "IDS_NAC_Anexo_B"
           bimbr.apêndice: "Anexo B"
@@ -3485,8 +3496,8 @@ Ontologia:
           quando.registrar: "null requerente"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_B_08
-        classe: BIMBR.Anexo
+        nome: IDS_NAC_B_08
+        classe: BIMBR.Código
         Fatos:
           é.pertencente.a: "IDS_NAC_Anexo_B"
           bimbr.apêndice: "Anexo B"
@@ -3496,8 +3507,8 @@ Ontologia:
           quando.registrar: "null requerente"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_D_01
-        classe: BIMBR.Anexo
+        nome: IDS_NAC_D_01
+        classe: BIMBR.Código
         Fatos:
           é.pertencente.a: "IDS_NAC_Anexo_D"
           bimbr.apêndice: "Anexo D"
@@ -3507,8 +3518,8 @@ Ontologia:
           quando.registrar: "Antes do edital"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_D_02
-        classe: BIMBR.Anexo
+        nome: IDS_NAC_D_02
+        classe: BIMBR.Código
         Fatos:
           é.pertencente.a: "IDS_NAC_Anexo_D"
           bimbr.apêndice: "Anexo D"
@@ -3518,8 +3529,8 @@ Ontologia:
           quando.registrar: "Antes do edital"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_D_03
-        classe: BIMBR.Anexo
+        nome: IDS_NAC_D_03
+        classe: BIMBR.Código
         Fatos:
           é.pertencente.a: "IDS_NAC_Anexo_D"
           bimbr.apêndice: "Anexo D"
@@ -3529,8 +3540,8 @@ Ontologia:
           quando.registrar: "Antes do edital, BEP"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_D_04
-        classe: BIMBR.Anexo
+        nome: IDS_NAC_D_04
+        classe: BIMBR.Código
         Fatos:
           é.pertencente.a: "IDS_NAC_Anexo_D"
           bimbr.apêndice: "Anexo D"
@@ -3540,8 +3551,8 @@ Ontologia:
           quando.registrar: "Antes do edital"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_D_05
-        classe: BIMBR.Anexo
+        nome: IDS_NAC_D_05
+        classe: BIMBR.Código
         Fatos:
           é.pertencente.a: "IDS_NAC_Anexo_D"
           bimbr.apêndice: "Anexo D"
@@ -3551,8 +3562,8 @@ Ontologia:
           quando.registrar: "Antes do edital"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_D_06
-        classe: BIMBR.Anexo
+        nome: IDS_NAC_D_06
+        classe: BIMBR.Código
         Fatos:
           é.pertencente.a: "IDS_NAC_Anexo_D"
           bimbr.apêndice: "Anexo D"
@@ -3562,8 +3573,8 @@ Ontologia:
           quando.registrar: "Antes do edital"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_D_07
-        classe: BIMBR.Anexo
+        nome: IDS_NAC_D_07
+        classe: BIMBR.Código
         Fatos:
           é.pertencente.a: "IDS_NAC_Anexo_D"
           bimbr.apêndice: "Anexo D"
@@ -3573,8 +3584,8 @@ Ontologia:
           quando.registrar: "Antes do edital"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_D_08
-        classe: BIMBR.Anexo
+        nome: IDS_NAC_D_08
+        classe: BIMBR.Código
         Fatos:
           é.pertencente.a: "IDS_NAC_Anexo_D"
           bimbr.apêndice: "Anexo D"
@@ -3584,8 +3595,8 @@ Ontologia:
           quando.registrar: "BEP"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_D_09
-        classe: BIMBR.Anexo
+        nome: IDS_NAC_D_09
+        classe: BIMBR.Código
         Fatos:
           é.pertencente.a: "IDS_NAC_Anexo_D"
           bimbr.apêndice: "Anexo D"
@@ -3595,8 +3606,8 @@ Ontologia:
           quando.registrar: "Antes do edital"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_E_01
-        classe: BIMBR.Anexo
+        nome: IDS_NAC_E_01
+        classe: BIMBR.Código
         Fatos:
           é.pertencente.a: "IDS_NAC_Anexo_E"
           bimbr.apêndice: "Anexo E"
@@ -3606,8 +3617,8 @@ Ontologia:
           quando.registrar: "—"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_E_02
-        classe: BIMBR.Anexo
+        nome: IDS_NAC_E_02
+        classe: BIMBR.Código
         Fatos:
           é.pertencente.a: "IDS_NAC_Anexo_E"
           bimbr.apêndice: "Anexo E"
@@ -3617,8 +3628,8 @@ Ontologia:
           quando.registrar: "Ao receber cada revisão do BEP"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_E_03
-        classe: BIMBR.Anexo
+        nome: IDS_NAC_E_03
+        classe: BIMBR.Código
         Fatos:
           é.pertencente.a: "IDS_NAC_Anexo_E"
           bimbr.apêndice: "Anexo E"
@@ -3628,8 +3639,8 @@ Ontologia:
           quando.registrar: "Ao receber cada revisão do BEP"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_F_01
-        classe: BIMBR.Anexo
+        nome: IDS_NAC_F_01
+        classe: BIMBR.Código
         Fatos:
           é.pertencente.a: "IDS_NAC_Anexo_F"
           bimbr.apêndice: "Anexo F"
@@ -3639,8 +3650,8 @@ Ontologia:
           quando.registrar: "Antes do edital"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_F_02
-        classe: BIMBR.Anexo
+        nome: IDS_NAC_F_02
+        classe: BIMBR.Código
         Fatos:
           é.pertencente.a: "IDS_NAC_Anexo_F"
           bimbr.apêndice: "Anexo F"
@@ -3650,8 +3661,8 @@ Ontologia:
           quando.registrar: "Antes do edital; F3"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_F_03
-        classe: BIMBR.Anexo
+        nome: IDS_NAC_F_03
+        classe: BIMBR.Código
         Fatos:
           é.pertencente.a: "IDS_NAC_Anexo_F"
           bimbr.apêndice: "Anexo F"
@@ -3661,8 +3672,8 @@ Ontologia:
           quando.registrar: "F3"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_F_04
-        classe: BIMBR.Anexo
+        nome: IDS_NAC_F_04
+        classe: BIMBR.Código
         Fatos:
           é.pertencente.a: "IDS_NAC_Anexo_F"
           bimbr.apêndice: "Anexo F"
@@ -3672,8 +3683,8 @@ Ontologia:
           quando.registrar: "F3"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_F_05
-        classe: BIMBR.Anexo
+        nome: IDS_NAC_F_05
+        classe: BIMBR.Código
         Fatos:
           é.pertencente.a: "IDS_NAC_Anexo_F"
           bimbr.apêndice: "Anexo F"
@@ -3683,8 +3694,8 @@ Ontologia:
           quando.registrar: "F3"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_F_06
-        classe: BIMBR.Anexo
+        nome: IDS_NAC_F_06
+        classe: BIMBR.Código
         Fatos:
           é.pertencente.a: "IDS_NAC_Anexo_F"
           bimbr.apêndice: "Anexo F"
@@ -3694,8 +3705,8 @@ Ontologia:
           quando.registrar: "Antes do edital"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_G_01
-        classe: BIMBR.Anexo
+        nome: IDS_NAC_G_01
+        classe: BIMBR.Código
         Fatos:
           é.pertencente.a: "IDS_NAC_Anexo_G"
           bimbr.apêndice: "Anexo G"
@@ -3705,8 +3716,8 @@ Ontologia:
           quando.registrar: "Antes do edital"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_G_02
-        classe: BIMBR.Anexo
+        nome: IDS_NAC_G_02
+        classe: BIMBR.Código
         Fatos:
           é.pertencente.a: "IDS_NAC_Anexo_G"
           bimbr.apêndice: "Anexo G"
@@ -3716,8 +3727,8 @@ Ontologia:
           quando.registrar: "Fixo"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_G_03
-        classe: BIMBR.Anexo
+        nome: IDS_NAC_G_03
+        classe: BIMBR.Código
         Fatos:
           é.pertencente.a: "IDS_NAC_Anexo_G"
           bimbr.apêndice: "Anexo G"
@@ -3727,8 +3738,8 @@ Ontologia:
           quando.registrar: "Fixo"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_G_04
-        classe: BIMBR.Anexo
+        nome: IDS_NAC_G_04
+        classe: BIMBR.Código
         Fatos:
           é.pertencente.a: "IDS_NAC_Anexo_G"
           bimbr.apêndice: "Anexo G"
@@ -3738,8 +3749,8 @@ Ontologia:
           quando.registrar: "Fixo"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_G_05
-        classe: BIMBR.Anexo
+        nome: IDS_NAC_G_05
+        classe: BIMBR.Código
         Fatos:
           é.pertencente.a: "IDS_NAC_Anexo_G"
           bimbr.apêndice: "Anexo G"
@@ -3749,8 +3760,8 @@ Ontologia:
           quando.registrar: "Fixo"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_G_06
-        classe: BIMBR.Anexo
+        nome: IDS_NAC_G_06
+        classe: BIMBR.Código
         Fatos:
           é.pertencente.a: "IDS_NAC_Anexo_G"
           bimbr.apêndice: "Anexo G"
@@ -3760,8 +3771,8 @@ Ontologia:
           quando.registrar: "Antes do edital"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_G_07
-        classe: BIMBR.Anexo
+        nome: IDS_NAC_G_07
+        classe: BIMBR.Código
         Fatos:
           é.pertencente.a: "IDS_NAC_Anexo_G"
           bimbr.apêndice: "Anexo G"
@@ -3771,8 +3782,8 @@ Ontologia:
           quando.registrar: "Fixo"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_G_08
-        classe: BIMBR.Anexo
+        nome: IDS_NAC_G_08
+        classe: BIMBR.Código
         Fatos:
           é.pertencente.a: "IDS_NAC_Anexo_G"
           bimbr.apêndice: "Anexo G"
@@ -3782,8 +3793,8 @@ Ontologia:
           quando.registrar: "Fixo"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_G_09
-        classe: BIMBR.Anexo
+        nome: IDS_NAC_G_09
+        classe: BIMBR.Código
         Fatos:
           é.pertencente.a: "IDS_NAC_Anexo_G"
           bimbr.apêndice: "Anexo G"
@@ -3793,8 +3804,8 @@ Ontologia:
           quando.registrar: "Antes do edital"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_H_01
-        classe: BIMBR.Anexo
+        nome: IDS_NAC_H_01
+        classe: BIMBR.Código
         Fatos:
           é.pertencente.a: "IDS_NAC_Anexo_H"
           bimbr.apêndice: "Anexo H"
@@ -3804,8 +3815,8 @@ Ontologia:
           quando.registrar: "Antes do edital"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_H_02
-        classe: BIMBR.Anexo
+        nome: IDS_NAC_H_02
+        classe: BIMBR.Código
         Fatos:
           é.pertencente.a: "IDS_NAC_Anexo_H"
           bimbr.apêndice: "Anexo H"
@@ -3815,8 +3826,8 @@ Ontologia:
           quando.registrar: "Antes do edital"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_H_03
-        classe: BIMBR.Anexo
+        nome: IDS_NAC_H_03
+        classe: BIMBR.Código
         Fatos:
           é.pertencente.a: "IDS_NAC_Anexo_H"
           bimbr.apêndice: "Anexo H"
@@ -3826,8 +3837,8 @@ Ontologia:
           quando.registrar: "Antes do edital"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_H_04
-        classe: BIMBR.Anexo
+        nome: IDS_NAC_H_04
+        classe: BIMBR.Código
         Fatos:
           é.pertencente.a: "IDS_NAC_Anexo_H"
           bimbr.apêndice: "Anexo H"
@@ -3837,8 +3848,8 @@ Ontologia:
           quando.registrar: "Antes do edital"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_H_05
-        classe: BIMBR.Anexo
+        nome: IDS_NAC_H_05
+        classe: BIMBR.Código
         Fatos:
           é.pertencente.a: "IDS_NAC_Anexo_H"
           bimbr.apêndice: "Anexo H"
@@ -3848,8 +3859,8 @@ Ontologia:
           quando.registrar: "Antes do edital"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_H_06
-        classe: BIMBR.Anexo
+        nome: IDS_NAC_H_06
+        classe: BIMBR.Código
         Fatos:
           é.pertencente.a: "IDS_NAC_Anexo_H"
           bimbr.apêndice: "Anexo H"
@@ -3859,8 +3870,8 @@ Ontologia:
           quando.registrar: "Antes do edital"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_H_07
-        classe: BIMBR.Anexo
+        nome: IDS_NAC_H_07
+        classe: BIMBR.Código
         Fatos:
           é.pertencente.a: "IDS_NAC_Anexo_H"
           bimbr.apêndice: "Anexo H"
@@ -3870,8 +3881,8 @@ Ontologia:
           quando.registrar: "Mobilização"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_I_01
-        classe: BIMBR.Anexo
+        nome: IDS_NAC_I_01
+        classe: BIMBR.Código
         Fatos:
           é.pertencente.a: "IDS_NAC_Anexo_I"
           bimbr.apêndice: "Anexo I"
@@ -3881,8 +3892,8 @@ Ontologia:
           quando.registrar: "Antes do edital"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_I_02
-        classe: BIMBR.Anexo
+        nome: IDS_NAC_I_02
+        classe: BIMBR.Código
         Fatos:
           é.pertencente.a: "IDS_NAC_Anexo_I"
           bimbr.apêndice: "Anexo I"
@@ -3892,8 +3903,8 @@ Ontologia:
           quando.registrar: "Antes do edital"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_I_03
-        classe: BIMBR.Anexo
+        nome: IDS_NAC_I_03
+        classe: BIMBR.Código
         Fatos:
           é.pertencente.a: "IDS_NAC_Anexo_I"
           bimbr.apêndice: "Anexo I"
@@ -3903,8 +3914,8 @@ Ontologia:
           quando.registrar: "Antes do edital"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_I_04
-        classe: BIMBR.Anexo
+        nome: IDS_NAC_I_04
+        classe: BIMBR.Código
         Fatos:
           é.pertencente.a: "IDS_NAC_Anexo_I"
           bimbr.apêndice: "Anexo I"
@@ -3914,8 +3925,8 @@ Ontologia:
           quando.registrar: "Antes do edital"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_I_05
-        classe: BIMBR.Anexo
+        nome: IDS_NAC_I_05
+        classe: BIMBR.Código
         Fatos:
           é.pertencente.a: "IDS_NAC_Anexo_I"
           bimbr.apêndice: "Anexo I"
@@ -3925,8 +3936,8 @@ Ontologia:
           quando.registrar: "Antes do edital"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_I_06
-        classe: BIMBR.Anexo
+        nome: IDS_NAC_I_06
+        classe: BIMBR.Código
         Fatos:
           é.pertencente.a: "IDS_NAC_Anexo_I"
           bimbr.apêndice: "Anexo I"
@@ -3936,8 +3947,8 @@ Ontologia:
           quando.registrar: "F6"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_I_07
-        classe: BIMBR.Anexo
+        nome: IDS_NAC_I_07
+        classe: BIMBR.Código
         Fatos:
           é.pertencente.a: "IDS_NAC_Anexo_I"
           bimbr.apêndice: "Anexo I"
@@ -3947,8 +3958,8 @@ Ontologia:
           quando.registrar: "Antes do edital"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_J_07
-        classe: BIMBR.Anexo
+        nome: IDS_NAC_J_07
+        classe: BIMBR.Código
         Fatos:
           é.pertencente.a: "IDS_NAC_Anexo_J"
           bimbr.apêndice: "Anexo J"
@@ -3958,8 +3969,8 @@ Ontologia:
           quando.registrar: "Na decisão"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_J_08
-        classe: BIMBR.Anexo
+        nome: IDS_NAC_J_08
+        classe: BIMBR.Código
         Fatos:
           é.pertencente.a: "IDS_NAC_Anexo_J"
           bimbr.apêndice: "Anexo J"
@@ -3969,8 +3980,8 @@ Ontologia:
           quando.registrar: "Na decisão"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_J_09
-        classe: BIMBR.Anexo
+        nome: IDS_NAC_J_09
+        classe: BIMBR.Código
         Fatos:
           é.pertencente.a: "IDS_NAC_Anexo_J"
           bimbr.apêndice: "Anexo J"
@@ -3980,8 +3991,8 @@ Ontologia:
           quando.registrar: "Na decisão"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_J_10
-        classe: BIMBR.Anexo
+        nome: IDS_NAC_J_10
+        classe: BIMBR.Código
         Fatos:
           é.pertencente.a: "IDS_NAC_Anexo_J"
           bimbr.apêndice: "Anexo J"
@@ -3991,8 +4002,8 @@ Ontologia:
           quando.registrar: "Na decisão"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_J_11
-        classe: BIMBR.Anexo
+        nome: IDS_NAC_J_11
+        classe: BIMBR.Código
         Fatos:
           é.pertencente.a: "IDS_NAC_Anexo_J"
           bimbr.apêndice: "Anexo J"
@@ -4002,8 +4013,8 @@ Ontologia:
           quando.registrar: "Na decisão"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_J_12
-        classe: BIMBR.Anexo
+        nome: IDS_NAC_J_12
+        classe: BIMBR.Código
         Fatos:
           é.pertencente.a: "IDS_NAC_Anexo_J"
           bimbr.apêndice: "Anexo J"
@@ -4013,8 +4024,8 @@ Ontologia:
           quando.registrar: "Na decisão"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_J_13
-        classe: BIMBR.Anexo
+        nome: IDS_NAC_J_13
+        classe: BIMBR.Código
         Fatos:
           é.pertencente.a: "IDS_NAC_Anexo_J"
           bimbr.apêndice: "Anexo J"
@@ -4024,8 +4035,8 @@ Ontologia:
           quando.registrar: "Na decisão"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_J_14
-        classe: BIMBR.Anexo
+        nome: IDS_NAC_J_14
+        classe: BIMBR.Código
         Fatos:
           é.pertencente.a: "IDS_NAC_Anexo_J"
           bimbr.apêndice: "Anexo J"
@@ -4035,8 +4046,8 @@ Ontologia:
           quando.registrar: "Na decisão"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_J_15
-        classe: BIMBR.Anexo
+        nome: IDS_NAC_J_15
+        classe: BIMBR.Código
         Fatos:
           é.pertencente.a: "IDS_NAC_Anexo_J"
           bimbr.apêndice: "Anexo J"
@@ -4046,8 +4057,8 @@ Ontologia:
           quando.registrar: "Na decisão"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_A1.01
-        classe: BIMBR.Anexo
+        nome: IDS_NAC_A1.01
+        classe: BIMBR.Código
         Fatos:
           é.pertencente.a: "IDS_NAC_Anexo_A"
           bimbr.código: "A1.01"
@@ -4060,8 +4071,8 @@ Ontologia:
           bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_A1.02
-        classe: BIMBR.Anexo
+        nome: IDS_NAC_A1.02
+        classe: BIMBR.Código
         Fatos:
           é.pertencente.a: "IDS_NAC_Anexo_A"
           bimbr.código: "A1.02"
@@ -4074,8 +4085,8 @@ Ontologia:
           bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_A1.03
-        classe: BIMBR.Anexo
+        nome: IDS_NAC_A1.03
+        classe: BIMBR.Código
         Fatos:
           é.pertencente.a: "IDS_NAC_Anexo_A"
           bimbr.código: "A1.03"
@@ -4088,8 +4099,8 @@ Ontologia:
           bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_A2.OB
-        classe: BIMBR.Anexo
+        nome: IDS_NAC_A2.OB
+        classe: BIMBR.Código
         Fatos:
           é.pertencente.a: "IDS_NAC_Anexo_A"
           bimbr.código: "A2.OB"
@@ -4102,8 +4113,8 @@ Ontologia:
           bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_A2.RG
-        classe: BIMBR.Anexo
+        nome: IDS_NAC_A2.RG
+        classe: BIMBR.Código
         Fatos:
           é.pertencente.a: "IDS_NAC_Anexo_A"
           bimbr.código: "A2.RG"
@@ -4116,8 +4127,8 @@ Ontologia:
           bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_A2.MD1
-        classe: BIMBR.Anexo
+        nome: IDS_NAC_A2.MD1
+        classe: BIMBR.Código
         Fatos:
           é.pertencente.a: "IDS_NAC_Anexo_A"
           bimbr.código: "A2.MD1"
@@ -4130,8 +4141,8 @@ Ontologia:
           bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_A2.MD2
-        classe: BIMBR.Anexo
+        nome: IDS_NAC_A2.MD2
+        classe: BIMBR.Código
         Fatos:
           é.pertencente.a: "IDS_NAC_Anexo_A"
           bimbr.código: "A2.MD2"
@@ -4144,8 +4155,8 @@ Ontologia:
           bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_A2.MD3
-        classe: BIMBR.Anexo
+        nome: IDS_NAC_A2.MD3
+        classe: BIMBR.Código
         Fatos:
           é.pertencente.a: "IDS_NAC_Anexo_A"
           bimbr.código: "A2.MD3"
@@ -4158,8 +4169,8 @@ Ontologia:
           bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_A2.MD4
-        classe: BIMBR.Anexo
+        nome: IDS_NAC_A2.MD4
+        classe: BIMBR.Código
         Fatos:
           é.pertencente.a: "IDS_NAC_Anexo_A"
           bimbr.código: "A2.MD4"
@@ -4172,8 +4183,8 @@ Ontologia:
           bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_A2.F0
-        classe: BIMBR.Anexo
+        nome: IDS_NAC_A2.F0
+        classe: BIMBR.Código
         Fatos:
           é.pertencente.a: "IDS_NAC_Anexo_A"
           bimbr.código: "A2.F0"
@@ -4186,8 +4197,8 @@ Ontologia:
           bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_A2.F1
-        classe: BIMBR.Anexo
+        nome: IDS_NAC_A2.F1
+        classe: BIMBR.Código
         Fatos:
           é.pertencente.a: "IDS_NAC_Anexo_A"
           bimbr.código: "A2.F1"
@@ -4200,8 +4211,8 @@ Ontologia:
           bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_A2.F2
-        classe: BIMBR.Anexo
+        nome: IDS_NAC_A2.F2
+        classe: BIMBR.Código
         Fatos:
           é.pertencente.a: "IDS_NAC_Anexo_A"
           bimbr.código: "A2.F2"
@@ -4214,8 +4225,8 @@ Ontologia:
           bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_A2.F3
-        classe: BIMBR.Anexo
+        nome: IDS_NAC_A2.F3
+        classe: BIMBR.Código
         Fatos:
           é.pertencente.a: "IDS_NAC_Anexo_A"
           bimbr.código: "A2.F3"
@@ -4228,8 +4239,8 @@ Ontologia:
           bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_A2.F4
-        classe: BIMBR.Anexo
+        nome: IDS_NAC_A2.F4
+        classe: BIMBR.Código
         Fatos:
           é.pertencente.a: "IDS_NAC_Anexo_A"
           bimbr.código: "A2.F4"
@@ -4242,8 +4253,8 @@ Ontologia:
           bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_A2.F5
-        classe: BIMBR.Anexo
+        nome: IDS_NAC_A2.F5
+        classe: BIMBR.Código
         Fatos:
           é.pertencente.a: "IDS_NAC_Anexo_A"
           bimbr.código: "A2.F5"
@@ -4256,8 +4267,8 @@ Ontologia:
           bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_A2.F6
-        classe: BIMBR.Anexo
+        nome: IDS_NAC_A2.F6
+        classe: BIMBR.Código
         Fatos:
           é.pertencente.a: "IDS_NAC_Anexo_A"
           bimbr.código: "A2.F6"
@@ -4270,8 +4281,8 @@ Ontologia:
           bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_A2.F7
-        classe: BIMBR.Anexo
+        nome: IDS_NAC_A2.F7
+        classe: BIMBR.Código
         Fatos:
           é.pertencente.a: "IDS_NAC_Anexo_A"
           bimbr.código: "A2.F7"
@@ -4284,8 +4295,8 @@ Ontologia:
           bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_A2.U01
-        classe: BIMBR.Anexo
+        nome: IDS_NAC_A2.U01
+        classe: BIMBR.Código
         Fatos:
           é.pertencente.a: "IDS_NAC_Anexo_A"
           bimbr.código: "A2.U01"
@@ -4298,8 +4309,8 @@ Ontologia:
           bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_A2.U02
-        classe: BIMBR.Anexo
+        nome: IDS_NAC_A2.U02
+        classe: BIMBR.Código
         Fatos:
           é.pertencente.a: "IDS_NAC_Anexo_A"
           bimbr.código: "A2.U02"
@@ -4312,8 +4323,8 @@ Ontologia:
           bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_A2.U03
-        classe: BIMBR.Anexo
+        nome: IDS_NAC_A2.U03
+        classe: BIMBR.Código
         Fatos:
           é.pertencente.a: "IDS_NAC_Anexo_A"
           bimbr.código: "A2.U03"
@@ -4326,8 +4337,8 @@ Ontologia:
           bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_A2.U04
-        classe: BIMBR.Anexo
+        nome: IDS_NAC_A2.U04
+        classe: BIMBR.Código
         Fatos:
           é.pertencente.a: "IDS_NAC_Anexo_A"
           bimbr.código: "A2.U04"
@@ -4340,8 +4351,8 @@ Ontologia:
           bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_A2.U05
-        classe: BIMBR.Anexo
+        nome: IDS_NAC_A2.U05
+        classe: BIMBR.Código
         Fatos:
           é.pertencente.a: "IDS_NAC_Anexo_A"
           bimbr.código: "A2.U05"
@@ -4354,8 +4365,8 @@ Ontologia:
           bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_A2.U06
-        classe: BIMBR.Anexo
+        nome: IDS_NAC_A2.U06
+        classe: BIMBR.Código
         Fatos:
           é.pertencente.a: "IDS_NAC_Anexo_A"
           bimbr.código: "A2.U06"
@@ -4368,8 +4379,8 @@ Ontologia:
           bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_A2.U07
-        classe: BIMBR.Anexo
+        nome: IDS_NAC_A2.U07
+        classe: BIMBR.Código
         Fatos:
           é.pertencente.a: "IDS_NAC_Anexo_A"
           bimbr.código: "A2.U07"
@@ -4382,8 +4393,8 @@ Ontologia:
           bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_A2.U08
-        classe: BIMBR.Anexo
+        nome: IDS_NAC_A2.U08
+        classe: BIMBR.Código
         Fatos:
           é.pertencente.a: "IDS_NAC_Anexo_A"
           bimbr.código: "A2.U08"
@@ -4396,8 +4407,8 @@ Ontologia:
           bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_A2.U09
-        classe: BIMBR.Anexo
+        nome: IDS_NAC_A2.U09
+        classe: BIMBR.Código
         Fatos:
           é.pertencente.a: "IDS_NAC_Anexo_A"
           bimbr.código: "A2.U09"
@@ -4410,8 +4421,8 @@ Ontologia:
           bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_A2.U10
-        classe: BIMBR.Anexo
+        nome: IDS_NAC_A2.U10
+        classe: BIMBR.Código
         Fatos:
           é.pertencente.a: "IDS_NAC_Anexo_A"
           bimbr.código: "A2.U10"
@@ -4424,8 +4435,8 @@ Ontologia:
           bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_A2.U11
-        classe: BIMBR.Anexo
+        nome: IDS_NAC_A2.U11
+        classe: BIMBR.Código
         Fatos:
           é.pertencente.a: "IDS_NAC_Anexo_A"
           bimbr.código: "A2.U11"
@@ -4438,8 +4449,8 @@ Ontologia:
           bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_A2.U12
-        classe: BIMBR.Anexo
+        nome: IDS_NAC_A2.U12
+        classe: BIMBR.Código
         Fatos:
           é.pertencente.a: "IDS_NAC_Anexo_A"
           bimbr.código: "A2.U12"
@@ -4452,8 +4463,8 @@ Ontologia:
           bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_A2.U13
-        classe: BIMBR.Anexo
+        nome: IDS_NAC_A2.U13
+        classe: BIMBR.Código
         Fatos:
           é.pertencente.a: "IDS_NAC_Anexo_A"
           bimbr.código: "A2.U13"
@@ -4466,8 +4477,8 @@ Ontologia:
           bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_A2.U14
-        classe: BIMBR.Anexo
+        nome: IDS_NAC_A2.U14
+        classe: BIMBR.Código
         Fatos:
           é.pertencente.a: "IDS_NAC_Anexo_A"
           bimbr.código: "A2.U14"
@@ -4480,8 +4491,8 @@ Ontologia:
           bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_A2.U15
-        classe: BIMBR.Anexo
+        nome: IDS_NAC_A2.U15
+        classe: BIMBR.Código
         Fatos:
           é.pertencente.a: "IDS_NAC_Anexo_A"
           bimbr.código: "A2.U15"
@@ -4494,8 +4505,8 @@ Ontologia:
           bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_A2.TR
-        classe: BIMBR.Anexo
+        nome: IDS_NAC_A2.TR
+        classe: BIMBR.Código
         Fatos:
           é.pertencente.a: "IDS_NAC_Anexo_A"
           bimbr.código: "A2.TR"
@@ -4508,8 +4519,8 @@ Ontologia:
           bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_A2.01
-        classe: BIMBR.Anexo
+        nome: IDS_NAC_A2.01
+        classe: BIMBR.Código
         Fatos:
           é.pertencente.a: "IDS_NAC_Anexo_A"
           bimbr.código: "A2.01"
@@ -4522,8 +4533,8 @@ Ontologia:
           bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_A2.02
-        classe: BIMBR.Anexo
+        nome: IDS_NAC_A2.02
+        classe: BIMBR.Código
         Fatos:
           é.pertencente.a: "IDS_NAC_Anexo_A"
           bimbr.código: "A2.02"
@@ -4536,8 +4547,8 @@ Ontologia:
           bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_A2.03
-        classe: BIMBR.Anexo
+        nome: IDS_NAC_A2.03
+        classe: BIMBR.Código
         Fatos:
           é.pertencente.a: "IDS_NAC_Anexo_A"
           bimbr.código: "A2.03"
@@ -4550,8 +4561,8 @@ Ontologia:
           bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_A2.04
-        classe: BIMBR.Anexo
+        nome: IDS_NAC_A2.04
+        classe: BIMBR.Código
         Fatos:
           é.pertencente.a: "IDS_NAC_Anexo_A"
           bimbr.código: "A2.04"
@@ -4564,8 +4575,8 @@ Ontologia:
           bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_A2.05
-        classe: BIMBR.Anexo
+        nome: IDS_NAC_A2.05
+        classe: BIMBR.Código
         Fatos:
           é.pertencente.a: "IDS_NAC_Anexo_A"
           bimbr.código: "A2.05"
@@ -4578,8 +4589,8 @@ Ontologia:
           bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_A2.06
-        classe: BIMBR.Anexo
+        nome: IDS_NAC_A2.06
+        classe: BIMBR.Código
         Fatos:
           é.pertencente.a: "IDS_NAC_Anexo_A"
           bimbr.código: "A2.06"
@@ -4592,8 +4603,8 @@ Ontologia:
           bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_A2.07
-        classe: BIMBR.Anexo
+        nome: IDS_NAC_A2.07
+        classe: BIMBR.Código
         Fatos:
           é.pertencente.a: "IDS_NAC_Anexo_A"
           bimbr.código: "A2.07"
@@ -4606,8 +4617,8 @@ Ontologia:
           bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_A2.08
-        classe: BIMBR.Anexo
+        nome: IDS_NAC_A2.08
+        classe: BIMBR.Código
         Fatos:
           é.pertencente.a: "IDS_NAC_Anexo_A"
           bimbr.código: "A2.08"
@@ -4620,8 +4631,8 @@ Ontologia:
           bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_A2.09
-        classe: BIMBR.Anexo
+        nome: IDS_NAC_A2.09
+        classe: BIMBR.Código
         Fatos:
           é.pertencente.a: "IDS_NAC_Anexo_A"
           bimbr.código: "A2.09"
@@ -4633,8 +4644,8 @@ Ontologia:
           bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_A2.10
-        classe: BIMBR.Anexo
+        nome: IDS_NAC_A2.10
+        classe: BIMBR.Código
         Fatos:
           é.pertencente.a: "IDS_NAC_Anexo_A"
           bimbr.código: "A2.10"
@@ -4646,8 +4657,8 @@ Ontologia:
           bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_A2.11
-        classe: BIMBR.Anexo
+        nome: IDS_NAC_A2.11
+        classe: BIMBR.Código
         Fatos:
           é.pertencente.a: "IDS_NAC_Anexo_A"
           bimbr.código: "A2.11"
@@ -4659,8 +4670,8 @@ Ontologia:
           bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_A2.12
-        classe: BIMBR.Anexo
+        nome: IDS_NAC_A2.12
+        classe: BIMBR.Código
         Fatos:
           é.pertencente.a: "IDS_NAC_Anexo_A"
           bimbr.código: "A2.12"
@@ -4672,8 +4683,8 @@ Ontologia:
           bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_A2.13
-        classe: BIMBR.Anexo
+        nome: IDS_NAC_A2.13
+        classe: BIMBR.Código
         Fatos:
           é.pertencente.a: "IDS_NAC_Anexo_A"
           bimbr.código: "A2.13"
@@ -4685,8 +4696,8 @@ Ontologia:
           bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_A2.14
-        classe: BIMBR.Anexo
+        nome: IDS_NAC_A2.14
+        classe: BIMBR.Código
         Fatos:
           é.pertencente.a: "IDS_NAC_Anexo_A"
           bimbr.código: "A2.14"
@@ -4699,8 +4710,8 @@ Ontologia:
           bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_A2.15
-        classe: BIMBR.Anexo
+        nome: IDS_NAC_A2.15
+        classe: BIMBR.Código
         Fatos:
           é.pertencente.a: "IDS_NAC_Anexo_A"
           bimbr.código: "A2.15"
@@ -4713,8 +4724,8 @@ Ontologia:
           bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_A2.16
-        classe: BIMBR.Anexo
+        nome: IDS_NAC_A2.16
+        classe: BIMBR.Código
         Fatos:
           é.pertencente.a: "IDS_NAC_Anexo_A"
           bimbr.código: "A2.16"
@@ -4727,8 +4738,8 @@ Ontologia:
           bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_A2.17
-        classe: BIMBR.Anexo
+        nome: IDS_NAC_A2.17
+        classe: BIMBR.Código
         Fatos:
           é.pertencente.a: "IDS_NAC_Anexo_A"
           bimbr.código: "A2.17"
@@ -4741,8 +4752,8 @@ Ontologia:
           bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_A2.18
-        classe: BIMBR.Anexo
+        nome: IDS_NAC_A2.18
+        classe: BIMBR.Código
         Fatos:
           é.pertencente.a: "IDS_NAC_Anexo_A"
           bimbr.código: "A2.18"
@@ -4755,8 +4766,8 @@ Ontologia:
           bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_A2.19
-        classe: BIMBR.Anexo
+        nome: IDS_NAC_A2.19
+        classe: BIMBR.Código
         Fatos:
           é.pertencente.a: "IDS_NAC_Anexo_A"
           bimbr.código: "A2.19"
@@ -4769,8 +4780,8 @@ Ontologia:
           bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_A2.20
-        classe: BIMBR.Anexo
+        nome: IDS_NAC_A2.20
+        classe: BIMBR.Código
         Fatos:
           é.pertencente.a: "IDS_NAC_Anexo_A"
           bimbr.código: "A2.20"
@@ -4783,8 +4794,8 @@ Ontologia:
           bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_A2.21
-        classe: BIMBR.Anexo
+        nome: IDS_NAC_A2.21
+        classe: BIMBR.Código
         Fatos:
           é.pertencente.a: "IDS_NAC_Anexo_A"
           bimbr.código: "A2.21"
@@ -4797,8 +4808,8 @@ Ontologia:
           bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_A2.22
-        classe: BIMBR.Anexo
+        nome: IDS_NAC_A2.22
+        classe: BIMBR.Código
         Fatos:
           é.pertencente.a: "IDS_NAC_Anexo_A"
           bimbr.código: "A2.22"
@@ -4811,8 +4822,8 @@ Ontologia:
           bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_A2.23
-        classe: BIMBR.Anexo
+        nome: IDS_NAC_A2.23
+        classe: BIMBR.Código
         Fatos:
           é.pertencente.a: "IDS_NAC_Anexo_A"
           bimbr.código: "A2.23"
@@ -4825,8 +4836,8 @@ Ontologia:
           bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_A2.24
-        classe: BIMBR.Anexo
+        nome: IDS_NAC_A2.24
+        classe: BIMBR.Código
         Fatos:
           é.pertencente.a: "IDS_NAC_Anexo_A"
           bimbr.código: "A2.24"
@@ -4839,8 +4850,8 @@ Ontologia:
           bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_A2.25
-        classe: BIMBR.Anexo
+        nome: IDS_NAC_A2.25
+        classe: BIMBR.Código
         Fatos:
           é.pertencente.a: "IDS_NAC_Anexo_A"
           bimbr.código: "A2.25"
@@ -4853,8 +4864,8 @@ Ontologia:
           bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_A2.26
-        classe: BIMBR.Anexo
+        nome: IDS_NAC_A2.26
+        classe: BIMBR.Código
         Fatos:
           é.pertencente.a: "IDS_NAC_Anexo_A"
           bimbr.código: "A2.26"
@@ -4867,8 +4878,8 @@ Ontologia:
           bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_A2.27
-        classe: BIMBR.Anexo
+        nome: IDS_NAC_A2.27
+        classe: BIMBR.Código
         Fatos:
           é.pertencente.a: "IDS_NAC_Anexo_A"
           bimbr.código: "A2.27"
@@ -4881,8 +4892,8 @@ Ontologia:
           bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_A2.28
-        classe: BIMBR.Anexo
+        nome: IDS_NAC_A2.28
+        classe: BIMBR.Código
         Fatos:
           é.pertencente.a: "IDS_NAC_Anexo_A"
           bimbr.código: "A2.28"
@@ -4895,8 +4906,8 @@ Ontologia:
           bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_A2.29
-        classe: BIMBR.Anexo
+        nome: IDS_NAC_A2.29
+        classe: BIMBR.Código
         Fatos:
           é.pertencente.a: "IDS_NAC_Anexo_A"
           bimbr.código: "A2.29"
@@ -4909,8 +4920,8 @@ Ontologia:
           bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_A2.30
-        classe: BIMBR.Anexo
+        nome: IDS_NAC_A2.30
+        classe: BIMBR.Código
         Fatos:
           é.pertencente.a: "IDS_NAC_Anexo_A"
           bimbr.código: "A2.30"
@@ -4923,8 +4934,8 @@ Ontologia:
           bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_A2.31
-        classe: BIMBR.Anexo
+        nome: IDS_NAC_A2.31
+        classe: BIMBR.Código
         Fatos:
           é.pertencente.a: "IDS_NAC_Anexo_A"
           bimbr.código: "A2.31"
@@ -4937,8 +4948,8 @@ Ontologia:
           bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_A3.01
-        classe: BIMBR.Anexo
+        nome: IDS_NAC_A3.01
+        classe: BIMBR.Código
         Fatos:
           é.pertencente.a: "IDS_NAC_Anexo_A"
           bimbr.código: "A3.01"
@@ -4951,8 +4962,8 @@ Ontologia:
           bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_A3.02
-        classe: BIMBR.Anexo
+        nome: IDS_NAC_A3.02
+        classe: BIMBR.Código
         Fatos:
           é.pertencente.a: "IDS_NAC_Anexo_A"
           bimbr.código: "A3.02"
@@ -4965,8 +4976,8 @@ Ontologia:
           bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_A3.03
-        classe: BIMBR.Anexo
+        nome: IDS_NAC_A3.03
+        classe: BIMBR.Código
         Fatos:
           é.pertencente.a: "IDS_NAC_Anexo_A"
           bimbr.código: "A3.03"
@@ -4979,8 +4990,8 @@ Ontologia:
           bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_A3.04
-        classe: BIMBR.Anexo
+        nome: IDS_NAC_A3.04
+        classe: BIMBR.Código
         Fatos:
           é.pertencente.a: "IDS_NAC_Anexo_A"
           bimbr.código: "A3.04"
@@ -4993,8 +5004,8 @@ Ontologia:
           bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_A3.05
-        classe: BIMBR.Anexo
+        nome: IDS_NAC_A3.05
+        classe: BIMBR.Código
         Fatos:
           é.pertencente.a: "IDS_NAC_Anexo_A"
           bimbr.código: "A3.05"
@@ -5007,8 +5018,8 @@ Ontologia:
           bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_A3.06
-        classe: BIMBR.Anexo
+        nome: IDS_NAC_A3.06
+        classe: BIMBR.Código
         Fatos:
           é.pertencente.a: "IDS_NAC_Anexo_A"
           bimbr.código: "A3.06"
@@ -5021,8 +5032,8 @@ Ontologia:
           bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_A3.07
-        classe: BIMBR.Anexo
+        nome: IDS_NAC_A3.07
+        classe: BIMBR.Código
         Fatos:
           é.pertencente.a: "IDS_NAC_Anexo_A"
           bimbr.código: "A3.07"
@@ -5035,8 +5046,8 @@ Ontologia:
           bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_A3.08
-        classe: BIMBR.Anexo
+        nome: IDS_NAC_A3.08
+        classe: BIMBR.Código
         Fatos:
           é.pertencente.a: "IDS_NAC_Anexo_A"
           bimbr.código: "A3.08"
@@ -5049,8 +5060,8 @@ Ontologia:
           bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_A3.09
-        classe: BIMBR.Anexo
+        nome: IDS_NAC_A3.09
+        classe: BIMBR.Código
         Fatos:
           é.pertencente.a: "IDS_NAC_Anexo_A"
           bimbr.código: "A3.09"
@@ -5063,8 +5074,8 @@ Ontologia:
           bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_A3.10
-        classe: BIMBR.Anexo
+        nome: IDS_NAC_A3.10
+        classe: BIMBR.Código
         Fatos:
           é.pertencente.a: "IDS_NAC_Anexo_A"
           bimbr.código: "A3.10"
@@ -5077,8 +5088,8 @@ Ontologia:
           bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_A3.11
-        classe: BIMBR.Anexo
+        nome: IDS_NAC_A3.11
+        classe: BIMBR.Código
         Fatos:
           é.pertencente.a: "IDS_NAC_Anexo_A"
           bimbr.código: "A3.11"
@@ -5091,8 +5102,8 @@ Ontologia:
           bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_A3.12
-        classe: BIMBR.Anexo
+        nome: IDS_NAC_A3.12
+        classe: BIMBR.Código
         Fatos:
           é.pertencente.a: "IDS_NAC_Anexo_A"
           bimbr.código: "A3.12"
@@ -5105,8 +5116,8 @@ Ontologia:
           bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_A3.13
-        classe: BIMBR.Anexo
+        nome: IDS_NAC_A3.13
+        classe: BIMBR.Código
         Fatos:
           é.pertencente.a: "IDS_NAC_Anexo_A"
           bimbr.código: "A3.13"
@@ -5119,8 +5130,8 @@ Ontologia:
           bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_A3.14
-        classe: BIMBR.Anexo
+        nome: IDS_NAC_A3.14
+        classe: BIMBR.Código
         Fatos:
           é.pertencente.a: "IDS_NAC_Anexo_A"
           bimbr.código: "A3.14"
@@ -5133,8 +5144,8 @@ Ontologia:
           bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_A3.15
-        classe: BIMBR.Anexo
+        nome: IDS_NAC_A3.15
+        classe: BIMBR.Código
         Fatos:
           é.pertencente.a: "IDS_NAC_Anexo_A"
           bimbr.código: "A3.15"
@@ -5147,8 +5158,8 @@ Ontologia:
           bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_A3.16
-        classe: BIMBR.Anexo
+        nome: IDS_NAC_A3.16
+        classe: BIMBR.Código
         Fatos:
           é.pertencente.a: "IDS_NAC_Anexo_A"
           bimbr.código: "A3.16"
@@ -5161,8 +5172,8 @@ Ontologia:
           bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_A3.17
-        classe: BIMBR.Anexo
+        nome: IDS_NAC_A3.17
+        classe: BIMBR.Código
         Fatos:
           é.pertencente.a: "IDS_NAC_Anexo_A"
           bimbr.código: "A3.17"
@@ -5175,8 +5186,8 @@ Ontologia:
           bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_A3.18
-        classe: BIMBR.Anexo
+        nome: IDS_NAC_A3.18
+        classe: BIMBR.Código
         Fatos:
           é.pertencente.a: "IDS_NAC_Anexo_A"
           bimbr.código: "A3.18"
@@ -5189,8 +5200,8 @@ Ontologia:
           bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_A3.19
-        classe: BIMBR.Anexo
+        nome: IDS_NAC_A3.19
+        classe: BIMBR.Código
         Fatos:
           é.pertencente.a: "IDS_NAC_Anexo_A"
           bimbr.código: "A3.19"
@@ -5203,8 +5214,8 @@ Ontologia:
           bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_A3.20
-        classe: BIMBR.Anexo
+        nome: IDS_NAC_A3.20
+        classe: BIMBR.Código
         Fatos:
           é.pertencente.a: "IDS_NAC_Anexo_A"
           bimbr.código: "A3.20"
@@ -5217,8 +5228,8 @@ Ontologia:
           bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_A3.21
-        classe: BIMBR.Anexo
+        nome: IDS_NAC_A3.21
+        classe: BIMBR.Código
         Fatos:
           é.pertencente.a: "IDS_NAC_Anexo_A"
           bimbr.código: "A3.21"
@@ -5231,8 +5242,8 @@ Ontologia:
           bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_A3.22
-        classe: BIMBR.Anexo
+        nome: IDS_NAC_A3.22
+        classe: BIMBR.Código
         Fatos:
           é.pertencente.a: "IDS_NAC_Anexo_A"
           bimbr.código: "A3.22"
@@ -5245,8 +5256,8 @@ Ontologia:
           bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_A3.23
-        classe: BIMBR.Anexo
+        nome: IDS_NAC_A3.23
+        classe: BIMBR.Código
         Fatos:
           é.pertencente.a: "IDS_NAC_Anexo_A"
           bimbr.código: "A3.23"
@@ -5259,8 +5270,8 @@ Ontologia:
           bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_A4.01
-        classe: BIMBR.Anexo
+        nome: IDS_NAC_A4.01
+        classe: BIMBR.Código
         Fatos:
           é.pertencente.a: "IDS_NAC_Anexo_A"
           bimbr.código: "A4.01"
