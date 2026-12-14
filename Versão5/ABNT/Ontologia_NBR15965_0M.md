@@ -2,13 +2,13 @@
 type: NBR15965_0M
 título: Arquivo de consulta do tema NBR15965_0M
 autor: Prof. José Luis Menegotto (UFRJ/POLI/DEG)
-data: 14/12/2026 8:35:32
+data: 14/12/2026 9:16:02
 ---
 ```yaml
 
 Ontologia:
   Informação:
-          DataHora: "14/12/2026 8:34:16"
+          DataHora: "14/12/2026 9:14:38"
           Projeto-Cidade: "Rio de Janeiro"
           Projeto-Endereço: "Athos da Silveira Ramos 149"
           Projeto-Prédio: "Centro de Tecnologia"
@@ -3175,10 +3175,9 @@ Ontologia:
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Apêndices"
           descrição: "Conteiner do apêndice A de requisitos BIM para administração publica."
-          é.bimbr.origem: "IDS_NAC_RQ-1.01"
-          descrição: "identificação do TR e do processo"
-          como.registrar: "Número do Termo de Referência e do processo administrativo. Copiar do TR."
-          bimbr.valor: "Colocar o valor do projeto"
+          usado.para: "Identificar, objetos, circunstâncias, fases, usos e todos os campos codificados. É o que ativa o resto da planilha."
+          quem.preenche: "Parte requerente; no repasse, o gestor do programa pode entregá-la pronta"
+          quando.preencher: "Antes do edital."
 
     - Indivíduo:
         nome: IDS_NAC_Apêndice_B
@@ -3186,10 +3185,9 @@ Ontologia:
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Apêndices"
           descrição: "Conteiner do apêndice B de requisitos BIM para administração publica."
-          é.bimbr.origem: "IDS_NAC_RQ-1.01"
-          descrição: "objeto: projeto, obra, projeto e obra, fiscalização, outro"
-          como.registrar: "Uma das opções: projeto, obra, projeto e obra, fiscalização ou outro. O detalhe (OB-1 a OB-9) vai no campo A2.02."
-          bimbr.valor: "Colocar o valor do projeto"
+          usado.para: "Para cada uso selecionado: decisão apoiada, resultado, marco, evidência."
+          quem.preenche: "Parte requerente"
+          quando.preencher: "Antes do edital."
 
     - Indivíduo:
         nome: IDS_NAC_Apêndice_C
@@ -3197,10 +3195,9 @@ Ontologia:
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Apêndices"
           descrição: "Conteiner do apêndice C de requisitos BIM para administração publica."
-          é.bimbr.origem: "IDS_NAC_RQ-1.01"
-          descrição: "nome e código do empreendimento"
-          como.registrar: "Nome e código do empreendimento. O código é o mesmo usado em IfcProject.Name (RQ-6.06) e nos nomes dos contêineres."
-          bimbr.valor: "Colocar o valor do projeto"
+          usado.para: "Declara o que cada objeto do modelo deve conter em cada fase. O órgão que preenche só amplia."
+          quem.preenche: "Padrão nacional; o órgão pode ampliar"
+          quando.preencher: "Antes do edital."
 
     - Indivíduo:
         nome: IDS_NAC_Apêndice_D
@@ -3208,11 +3205,9 @@ Ontologia:
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Apêndices"
           descrição: "Conteiner do apêndice D de requisitos BIM para administração publica."
-          bimbr.eixo: "Objeto"
-          descrição: "Objeto da contratação (seção 4.2)"
-          como.registrar: "OB-1 levantamento · OB-2 só projeto · OB-3 adaptação de projeto de referência e obra · OB-4 obra com projeto em modelos BIM · OB-5 obra com projeto em desenhos 2D · OB-6 projeto e obra · OB-7 operação e manutenção · OB-8 concessão/PPP · OB-9 gerenciamento ou apoio"
-          bimbr.valor: "Colocar o valor do projeto"
-          é.pertencente.a: "IDS_NAC_Bloco_2"
+          usado.para: "Marcos, contêineres, formatos, responsáveis."
+          quem.preenche: "Órgão fixa os marcos; a fornecedora detalha na mobilização"
+          quando.preencher: "Base antes do edital; detalhe após a assinatura."
 
     - Indivíduo:
         nome: IDS_NAC_Apêndice_E
@@ -3220,11 +3215,9 @@ Ontologia:
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Apêndices"
           descrição: "Conteiner do apêndice E de requisitos BIM para administração publica."
-          bimbr.eixo: "Regime"
-          descrição: "Regime de execução (Lei nº 14.133/2021, art. 46)"
-          como.registrar: "Define a trilha de medição (RQ-10.15): preço unitário → quantidade por pacote; demais regimes → eventos de pagamento."
-          bimbr.valor: "Colocar o valor do projeto"
-          é.pertencente.a: "IDS_NAC_Bloco_2"
+          usado.para: "Como a fornecedora líder vai atender ao Anexo. A aba E é a lista de conferência do órgão."
+          quem.preenche: "Parte fornecedora líder elabora; o órgão confere na aba E e aprova"
+          quando.preencher: "Após a assinatura (pré-contratual só se a ficha exigir)."
 
     - Indivíduo:
         nome: IDS_NAC_Apêndice_F
@@ -3232,11 +3225,9 @@ Ontologia:
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Apêndices"
           descrição: "Conteiner do apêndice F de requisitos BIM para administração publica."
-          bimbr.eixo: "Modificador"
-          descrição: "MD-1 Edificação existente ou terreno com interferências"
-          como.registrar: "S ou N (seção 4.3)"
-          bimbr.valor: "Colocar o valor do projeto"
-          é.pertencente.a: "IDS_NAC_Bloco_2"
+          usado.para: "EAP, seleção dos elementos, extração, composição, trilha de medição."
+          quem.preenche: "Parte requerente fixa a EAP e a medição; a fornecedora líder completa a seleção dos elementos e a regra de extração"
+          quando.preencher: "EAP e medição antes do edital; o restante antes da extração."
 
     - Indivíduo:
         nome: IDS_NAC_Apêndice_G
@@ -3244,11 +3235,9 @@ Ontologia:
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Apêndices"
           descrição: "Conteiner do apêndice G de requisitos BIM para administração publica."
-          bimbr.eixo: "Modificador"
-          descrição: "MD-2 Lotes ou contratos simultâneos"
-          como.registrar: "S ou N (seção 4.3)"
-          bimbr.valor: "Colocar o valor do projeto"
-          é.pertencente.a: "IDS_NAC_Bloco_2"
+          usado.para: "Definir os métodos, as tolerâncias, as evidências e a gravidade de cada verificação."
+          quem.preenche: "Parte requerente fixa; a fornecedora autoverifica"
+          quando.preencher: "Antes do edital (padrão nacional pré-preenchido)."
 
     - Indivíduo:
         nome: IDS_NAC_Apêndice_H
@@ -3256,11 +3245,9 @@ Ontologia:
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Apêndices"
           descrição: "Conteiner do apêndice H de requisitos BIM para administração publica."
-          bimbr.eixo: "Modificador"
-          descrição: "MD-3 Financiador, gestor do programa ou mandatária (repasse)"
-          como.registrar: "S ou N (seção 4.3)"
-          bimbr.valor: "Colocar o valor do projeto"
-          é.pertencente.a: "IDS_NAC_Bloco_2"
+          usado.para: "Modelos, levantamentos, bibliotecas e documentos que o órgão entrega."
+          quem.preenche: "Parte requerente"
+          quando.preencher: "Antes do edital."
 
     - Indivíduo:
         nome: IDS_NAC_Apêndice_I
@@ -3268,11 +3255,9 @@ Ontologia:
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Apêndices"
           descrição: "Conteiner do apêndice I de requisitos BIM para administração publica."
-          bimbr.eixo: "Modificador"
-          descrição: "MD-3 Financiador, gestor do programa ou mandatária (repasse)"
-          como.registrar: "S ou N (seção 4.3)"
-          bimbr.valor: "Colocar o valor do projeto"
-          é.pertencente.a: "IDS_NAC_Bloco_2"
+          usado.para: "Dados e documentos para a operação, sistema de destino, responsável pela atualização."
+          quem.preenche: "Operação/manutenção define; a fornecedora entrega"
+          quando.preencher: "Antes do edital, se houver transição para a operação."
 
     - Indivíduo:
         nome: IDS_NAC_Apêndice_J
@@ -3280,11 +3265,9 @@ Ontologia:
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Apêndices"
           descrição: "Conteiner do apêndice J de requisitos BIM para administração publica."
-          bimbr.eixo: "Modificador"
-          descrição: "MD-3 Financiador, gestor do programa ou mandatária (repasse)"
-          como.registrar: "S ou N (seção 4.3)"
-          bimbr.valor: "Colocar o valor do projeto"
-          é.pertencente.a: "IDS_NAC_Bloco_2"
+          usado.para: "Decisões que alteram prazo, escopo ou conteúdo da informação."
+          quem.preenche: "Quem decide"
+          quando.preencher: "Iniciado antes do edital. Mantido durante o contrato."
 
     - Indivíduo:
         nome: IDS_NAC_Bloco_1
@@ -6896,6 +6879,7 @@ Ontologia:
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Disciplinas"
           bimbr.código: "C-03"
+          é.pertencente.a: "IDS_NAC_Apêndice_C"
           bimbr.disciplina: "Comum"
           bimbr.objeto: "Edificação"
           entidade.ifc: "IfcBuilding"
@@ -6910,6 +6894,7 @@ Ontologia:
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Disciplinas"
           bimbr.código: "C-05"
+          é.pertencente.a: "IDS_NAC_Apêndice_C"
           bimbr.disciplina: "Comum"
           bimbr.objeto: "Ambiente"
           entidade.ifc: "IfcSpace"
@@ -6924,6 +6909,7 @@ Ontologia:
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Disciplinas"
           bimbr.código: "A-01"
+          é.pertencente.a: "IDS_NAC_Apêndice_C"
           bimbr.disciplina: "Arquitetura"
           bimbr.objeto: "Parede de vedação"
           entidade.ifc: "IfcWall"
@@ -6938,6 +6924,7 @@ Ontologia:
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Disciplinas"
           bimbr.código: "A-02"
+          é.pertencente.a: "IDS_NAC_Apêndice_C"
           bimbr.disciplina: "Arquitetura"
           bimbr.objeto: "Porta"
           entidade.ifc: "IfcDoor"
@@ -6952,6 +6939,7 @@ Ontologia:
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Disciplinas"
           bimbr.código: "A-03"
+          é.pertencente.a: "IDS_NAC_Apêndice_C"
           bimbr.disciplina: "Arquitetura"
           bimbr.objeto: "Janela"
           entidade.ifc: "IfcWindow"
@@ -6966,6 +6954,7 @@ Ontologia:
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Disciplinas"
           bimbr.código: "A-04"
+          é.pertencente.a: "IDS_NAC_Apêndice_C"
           bimbr.disciplina: "Arquitetura"
           bimbr.objeto: "Revestimento de piso"
           entidade.ifc: "IfcCovering"
@@ -6980,6 +6969,7 @@ Ontologia:
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Disciplinas"
           bimbr.código: "A-05"
+          é.pertencente.a: "IDS_NAC_Apêndice_C"
           bimbr.disciplina: "Arquitetura"
           bimbr.objeto: "Forro"
           entidade.ifc: "IfcCovering"
@@ -6994,6 +6984,7 @@ Ontologia:
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Disciplinas"
           bimbr.código: "A-06"
+          é.pertencente.a: "IDS_NAC_Apêndice_C"
           bimbr.disciplina: "Arquitetura"
           bimbr.objeto: "Revestimento de parede"
           entidade.ifc: "IfcCovering"
@@ -7008,6 +6999,7 @@ Ontologia:
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Disciplinas"
           bimbr.código: "A-07"
+          é.pertencente.a: "IDS_NAC_Apêndice_C"
           bimbr.disciplina: "Arquitetura"
           bimbr.objeto: "Cobertura / telhado"
           entidade.ifc: "IfcRoof"
@@ -7022,6 +7014,7 @@ Ontologia:
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Disciplinas"
           bimbr.código: "A-08"
+          é.pertencente.a: "IDS_NAC_Apêndice_C"
           bimbr.disciplina: "Arquitetura"
           bimbr.objeto: "Escada"
           entidade.ifc: "IfcStair"
@@ -7036,6 +7029,7 @@ Ontologia:
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Disciplinas"
           bimbr.código: "A-09"
+          é.pertencente.a: "IDS_NAC_Apêndice_C"
           bimbr.disciplina: "Arquitetura"
           bimbr.objeto: "Rampa"
           entidade.ifc: "IfcRamp"
@@ -7050,6 +7044,7 @@ Ontologia:
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Disciplinas"
           bimbr.código: "A-10"
+          é.pertencente.a: "IDS_NAC_Apêndice_C"
           bimbr.disciplina: "Arquitetura"
           bimbr.objeto: "Guarda-corpo / corrimão"
           entidade.ifc: "IfcRailing"
@@ -7064,6 +7059,7 @@ Ontologia:
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Disciplinas"
           bimbr.código: "A-11"
+          é.pertencente.a: "IDS_NAC_Apêndice_C"
           bimbr.disciplina: "Arquitetura"
           bimbr.objeto: "Aparelho sanitário"
           entidade.ifc: "IfcSanitaryTerminal"
@@ -7078,6 +7074,7 @@ Ontologia:
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Disciplinas"
           bimbr.código: "E-01"
+          é.pertencente.a: "IDS_NAC_Apêndice_C"
           bimbr.disciplina: "Estrutura"
           bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
           entidade.ifc: "IfcFooting"
@@ -7092,6 +7089,7 @@ Ontologia:
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Disciplinas"
           bimbr.código: "E-02"
+          é.pertencente.a: "IDS_NAC_Apêndice_C"
           bimbr.disciplina: "Estrutura"
           bimbr.objeto: "Estaca"
           entidade.ifc: "IfcPile"
@@ -7106,6 +7104,7 @@ Ontologia:
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Disciplinas"
           bimbr.código: "E-03"
+          é.pertencente.a: "IDS_NAC_Apêndice_C"
           bimbr.disciplina: "Estrutura"
           bimbr.objeto: "Pilar"
           entidade.ifc: "IfcColumn"
@@ -7120,6 +7119,7 @@ Ontologia:
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Disciplinas"
           bimbr.código: "E-04"
+          é.pertencente.a: "IDS_NAC_Apêndice_C"
           bimbr.disciplina: "Estrutura"
           bimbr.objeto: "Viga"
           entidade.ifc: "IfcBeam"
@@ -7134,6 +7134,7 @@ Ontologia:
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Disciplinas"
           bimbr.código: "E-05"
+          é.pertencente.a: "IDS_NAC_Apêndice_C"
           bimbr.disciplina: "Estrutura"
           bimbr.objeto: "Laje"
           entidade.ifc: "IfcSlab"
@@ -7148,6 +7149,7 @@ Ontologia:
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Disciplinas"
           bimbr.código: "E-06"
+          é.pertencente.a: "IDS_NAC_Apêndice_C"
           bimbr.disciplina: "Estrutura"
           bimbr.objeto: "Parede estrutural"
           entidade.ifc: "IfcWall"
@@ -7162,6 +7164,7 @@ Ontologia:
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Disciplinas"
           bimbr.código: "I-01"
+          é.pertencente.a: "IDS_NAC_Apêndice_C"
           bimbr.disciplina: "Instalações"
           bimbr.objeto: "Tubulação de água"
           entidade.ifc: "IfcPipeSegment"
@@ -7176,6 +7179,7 @@ Ontologia:
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Disciplinas"
           bimbr.código: "I-02"
+          é.pertencente.a: "IDS_NAC_Apêndice_C"
           bimbr.disciplina: "Instalações"
           bimbr.objeto: "Conexão hidráulica"
           entidade.ifc: "IfcPipeFitting"
@@ -7190,6 +7194,7 @@ Ontologia:
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Disciplinas"
           bimbr.código: "I-03"
+          é.pertencente.a: "IDS_NAC_Apêndice_C"
           bimbr.disciplina: "Instalações"
           bimbr.objeto: "Registro / válvula"
           entidade.ifc: "IfcValve"
@@ -7204,6 +7209,7 @@ Ontologia:
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Disciplinas"
           bimbr.código: "I-04"
+          é.pertencente.a: "IDS_NAC_Apêndice_C"
           bimbr.disciplina: "Instalações"
           bimbr.objeto: "Reservatório"
           entidade.ifc: "IfcTank"
@@ -7218,6 +7224,7 @@ Ontologia:
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Disciplinas"
           bimbr.código: "I-05"
+          é.pertencente.a: "IDS_NAC_Apêndice_C"
           bimbr.disciplina: "Instalações"
           bimbr.objeto: "Tubulação de esgoto / pluvial"
           entidade.ifc: "IfcPipeSegment"
@@ -7232,6 +7239,7 @@ Ontologia:
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Disciplinas"
           bimbr.código: "I-06"
+          é.pertencente.a: "IDS_NAC_Apêndice_C"
           bimbr.disciplina: "Instalações"
           bimbr.objeto: "Caixa de inspeção / gordura / passagem"
           entidade.ifc: "IfcDistributionChamberElement"
@@ -7246,6 +7254,7 @@ Ontologia:
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Disciplinas"
           bimbr.código: "I-07"
+          é.pertencente.a: "IDS_NAC_Apêndice_C"
           bimbr.disciplina: "Instalações"
           bimbr.objeto: "Quadro de distribuição"
           entidade.ifc: "IfcElectricDistributionBoard"
@@ -7260,6 +7269,7 @@ Ontologia:
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Disciplinas"
           bimbr.código: "I-08"
+          é.pertencente.a: "IDS_NAC_Apêndice_C"
           bimbr.disciplina: "Instalações"
           bimbr.objeto: "Disjuntor / dispositivo de proteção"
           entidade.ifc: "IfcProtectiveDevice"
@@ -7274,6 +7284,7 @@ Ontologia:
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Disciplinas"
           bimbr.código: "I-09"
+          é.pertencente.a: "IDS_NAC_Apêndice_C"
           bimbr.disciplina: "Instalações"
           bimbr.objeto: "Eletroduto / eletrocalha"
           entidade.ifc: "IfcCableCarrierSegment"
@@ -7288,6 +7299,7 @@ Ontologia:
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Disciplinas"
           bimbr.código: "I-10"
+          é.pertencente.a: "IDS_NAC_Apêndice_C"
           bimbr.disciplina: "Instalações"
           bimbr.objeto: "Circuito / condutor"
           entidade.ifc: "IfcCableSegment"
@@ -7302,6 +7314,7 @@ Ontologia:
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Disciplinas"
           bimbr.código: "I-11"
+          é.pertencente.a: "IDS_NAC_Apêndice_C"
           bimbr.disciplina: "Instalações"
           bimbr.objeto: "Tomada"
           entidade.ifc: "IfcOutlet"
@@ -7316,6 +7329,7 @@ Ontologia:
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Disciplinas"
           bimbr.código: "I-12"
+          é.pertencente.a: "IDS_NAC_Apêndice_C"
           bimbr.disciplina: "Instalações"
           bimbr.objeto: "Interruptor"
           entidade.ifc: "IfcSwitchingDevice"
@@ -7330,6 +7344,7 @@ Ontologia:
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Disciplinas"
           bimbr.código: "I-13"
+          é.pertencente.a: "IDS_NAC_Apêndice_C"
           bimbr.disciplina: "Instalações"
           bimbr.objeto: "Luminária"
           entidade.ifc: "IfcLightFixture"
@@ -7344,6 +7359,7 @@ Ontologia:
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Disciplinas"
           bimbr.código: "I-14"
+          é.pertencente.a: "IDS_NAC_Apêndice_C"
           bimbr.disciplina: "Instalações"
           bimbr.objeto: "Equipamento de climatização"
           entidade.ifc: "IfcUnitaryEquipment"
@@ -7358,6 +7374,7 @@ Ontologia:
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Disciplinas"
           bimbr.código: "I-15"
+          é.pertencente.a: "IDS_NAC_Apêndice_C"
           bimbr.disciplina: "Instalações"
           bimbr.objeto: "Duto de ar"
           entidade.ifc: "IfcDuctSegment"
@@ -7372,6 +7389,7 @@ Ontologia:
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Disciplinas"
           bimbr.código: "I-16"
+          é.pertencente.a: "IDS_NAC_Apêndice_C"
           bimbr.disciplina: "Instalações"
           bimbr.objeto: "Difusor / grelha"
           entidade.ifc: "IfcAirTerminal"
@@ -7386,6 +7404,7 @@ Ontologia:
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Disciplinas"
           bimbr.código: "I-17"
+          é.pertencente.a: "IDS_NAC_Apêndice_C"
           bimbr.disciplina: "Instalações"
           bimbr.objeto: "Hidrante / extintor"
           entidade.ifc: "IfcFireSuppressionTerminal"
@@ -7400,6 +7419,7 @@ Ontologia:
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Disciplinas"
           bimbr.código: "I-18"
+          é.pertencente.a: "IDS_NAC_Apêndice_C"
           bimbr.disciplina: "Instalações"
           bimbr.objeto: "Detector / alarme / sinalização de emergência"
           entidade.ifc: "IfcSensor / IfcAlarm"
@@ -7414,6 +7434,7 @@ Ontologia:
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Disciplinas"
           bimbr.código: "I-19"
+          é.pertencente.a: "IDS_NAC_Apêndice_C"
           bimbr.disciplina: "Instalações"
           bimbr.objeto: "SPDA (captação, descida, aterramento)"
           entidade.ifc: "IfcCableSegment / IfcJunctionBox"
