@@ -2,13 +2,13 @@
 type: NBR15965_0M
 título: Arquivo de consulta do tema NBR15965_0M
 autor: Prof. José Luis Menegotto (UFRJ/POLI/DEG)
-data: 14/12/2026 6:36:04
+data: 14/12/2026 8:06:12
 ---
 ```yaml
 
 Ontologia:
   Informação:
-          DataHora: "14/12/2026 6:34:42"
+          DataHora: "14/12/2026 8:04:59"
           Projeto-Cidade: "Rio de Janeiro"
           Projeto-Endereço: "Athos da Silveira Ramos 149"
           Projeto-Prédio: "Centro de Tecnologia"
@@ -3149,6 +3149,13 @@ Ontologia:
           descrição: "Conteiner dos apêndices de requisitos BIM para administração publica."
 
     - Indivíduo:
+        nome: IDS_NACIONAL_Aplicabilidade
+        classe: Especificações.BIMBR
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Conteiner das condições de aplicabilidade dos requisitos catalogadas."
+
+    - Indivíduo:
         nome: IDS_NACIONAL_Disciplinas
         classe: Especificações.BIMBR
         Fatos:
@@ -3346,7 +3353,7 @@ Ontologia:
         classe: Requer.BIM.BR
         Fatos:
           é.pertencente.a: "IDS_NAC_Apêndice_B"
-          bimbr.apêndice: "apêndice.b"
+          bimbr.apêndice: "Apêndice B"
           bimbr.coluna: "Uso BIM"
           que.registrar: "Código da lista nacional (U-01 a U-15, seção 5.1) ou uso adicional declarado (RQ-5.03)."
           quem.registra: "null requerente"
@@ -3357,7 +3364,7 @@ Ontologia:
         classe: Requer.BIM.BR
         Fatos:
           é.pertencente.a: "IDS_NAC_Apêndice_B"
-          bimbr.apêndice: "apêndice.b"
+          bimbr.apêndice: "Apêndice B"
           bimbr.coluna: "Decisão apoiada"
           que.registrar: "Uma das decisões do RQ-4.02, com a fase em que ocorre."
           quem.registra: "null requerente"
@@ -3368,7 +3375,7 @@ Ontologia:
         classe: Requer.BIM.BR
         Fatos:
           é.pertencente.a: "IDS_NAC_Apêndice_B"
-          bimbr.apêndice: "apêndice.b"
+          bimbr.apêndice: "Apêndice B"
           bimbr.coluna: "Requisitos"
           que.registrar: "Identificadores RQ deste Anexo que o uso ativa (seção 5.1). Requisitos fixos do cap. 6 são listados uma vez, na linha 'Padrão de informação'."
           quem.registra: "null requerente"
@@ -3379,7 +3386,7 @@ Ontologia:
         classe: Requer.BIM.BR
         Fatos:
           é.pertencente.a: "IDS_NAC_Apêndice_B"
-          bimbr.apêndice: "apêndice.b"
+          bimbr.apêndice: "Apêndice B"
           bimbr.coluna: "Resultado esperado"
           que.registrar: "O que o uso produz, em uma frase verificável (seção 5.1 ou definição do uso adicional)."
           quem.registra: "null requerente"
@@ -3390,7 +3397,7 @@ Ontologia:
         classe: Requer.BIM.BR
         Fatos:
           é.pertencente.a: "IDS_NAC_Apêndice_B"
-          bimbr.apêndice: "apêndice.b"
+          bimbr.apêndice: "Apêndice B"
           bimbr.coluna: "Marco de entrega"
           que.registrar: "Marco do Apêndice D em que o resultado é submetido."
           quem.registra: "null requerente"
@@ -3401,7 +3408,7 @@ Ontologia:
         classe: Requer.BIM.BR
         Fatos:
           é.pertencente.a: "IDS_NAC_Apêndice_B"
-          bimbr.apêndice: "apêndice.b"
+          bimbr.apêndice: "Apêndice B"
           bimbr.coluna: "Verificação"
           que.registrar: "Tipos de verificação (A, G, T) e linha do Apêndice G."
           quem.registra: "null requerente"
@@ -3412,7 +3419,7 @@ Ontologia:
         classe: Requer.BIM.BR
         Fatos:
           é.pertencente.a: "IDS_NAC_Apêndice_B"
-          bimbr.apêndice: "apêndice.b"
+          bimbr.apêndice: "Apêndice B"
           bimbr.coluna: "Evidência"
           que.registrar: "Documento ou registro que prova o atendimento (relatório IDS, relatório de coordenação, planilha com ART, ata de aceite)."
           quem.registra: "null requerente"
@@ -3423,7 +3430,7 @@ Ontologia:
         classe: Requer.BIM.BR
         Fatos:
           é.pertencente.a: "IDS_NAC_Apêndice_B"
-          bimbr.apêndice: "apêndice.b"
+          bimbr.apêndice: "Apêndice B"
           bimbr.coluna: "Responsável"
           que.registrar: "PFL para produzir; PR para aceitar; financiador quando executa a verificação A (RQ-1.05)."
           quem.registra: "null requerente"
@@ -3434,7 +3441,7 @@ Ontologia:
         classe: Requer.BIM.BR
         Fatos:
           é.pertencente.a: "IDS_NAC_Apêndice_D"
-          bimbr.apêndice: "apêndice.d"
+          bimbr.apêndice: "Apêndice D"
           bimbr.coluna: "Marco"
           que.registrar: "Identificador (M1, M2…), nome, fase (F0–F7) e decisão do RQ-4.02. Um marco de aceite por fase abrangida é sempre exigido (RQ-7.01)."
           quem.registra: "Parte requerente"
@@ -3445,7 +3452,7 @@ Ontologia:
         classe: Requer.BIM.BR
         Fatos:
           é.pertencente.a: "IDS_NAC_Apêndice_D"
-          bimbr.apêndice: "apêndice.d"
+          bimbr.apêndice: "Apêndice D"
           bimbr.coluna: "Data ou evento"
           que.registrar: "Data-limite ou evento ('30 dias após aceite de M2'). Preferir evento quando o cronograma depender de aceites."
           quem.registra: "Parte requerente"
@@ -3456,7 +3463,7 @@ Ontologia:
         classe: Requer.BIM.BR
         Fatos:
           é.pertencente.a: "IDS_NAC_Apêndice_D"
-          bimbr.apêndice: "apêndice.d"
+          bimbr.apêndice: "Apêndice D"
           bimbr.coluna: "Contêiner"
           que.registrar: "Nome do contêiner (regra do RQ-6.08 ou 'conforme BEP') e tipo: modelo IFC, federado, relatório, documento derivado."
           quem.registra: "Parte requerente; PFL detalha"
@@ -3467,7 +3474,7 @@ Ontologia:
         classe: Requer.BIM.BR
         Fatos:
           é.pertencente.a: "IDS_NAC_Apêndice_D"
-          bimbr.apêndice: "apêndice.d"
+          bimbr.apêndice: "Apêndice D"
           bimbr.coluna: "Disciplina ou sistema"
           que.registrar: "Da lista do RQ-6.03."
           quem.registra: "Parte requerente"
@@ -3478,7 +3485,7 @@ Ontologia:
         classe: Requer.BIM.BR
         Fatos:
           é.pertencente.a: "IDS_NAC_Apêndice_D"
-          bimbr.apêndice: "apêndice.d"
+          bimbr.apêndice: "Apêndice D"
           bimbr.coluna: "Formato"
           que.registrar: "IFC no esquema declarado, PDF/A, BCF, planilha. Formato complementar só se previsto no TR com justificativa (RQ-6.04), sempre além do IFC."
           quem.registra: "Parte requerente"
@@ -3489,7 +3496,7 @@ Ontologia:
         classe: Requer.BIM.BR
         Fatos:
           é.pertencente.a: "IDS_NAC_Apêndice_D"
-          bimbr.apêndice: "apêndice.d"
+          bimbr.apêndice: "Apêndice D"
           bimbr.coluna: "Responsável"
           que.registrar: "PFL (produz); PR (aceita); financiador (verificação A), quando houver."
           quem.registra: "Parte requerente"
@@ -3500,7 +3507,7 @@ Ontologia:
         classe: Requer.BIM.BR
         Fatos:
           é.pertencente.a: "IDS_NAC_Apêndice_D"
-          bimbr.apêndice: "apêndice.d"
+          bimbr.apêndice: "Apêndice D"
           bimbr.coluna: "Estado esperado após aceite"
           que.registrar: "Estado da ABNT PR 1015 esperado após o marco (RQ-8.04); em marco de aceite, 'Publicado'."
           quem.registra: "Parte requerente"
@@ -3511,7 +3518,7 @@ Ontologia:
         classe: Requer.BIM.BR
         Fatos:
           é.pertencente.a: "IDS_NAC_Apêndice_D"
-          bimbr.apêndice: "apêndice.d"
+          bimbr.apêndice: "Apêndice D"
           bimbr.coluna: "Dependências"
           que.registrar: "Contêineres que precisam estar aceitos antes (por exemplo, arquitetura aceita antes de instalações no mesmo marco)."
           quem.registra: "PFL, no BEP"
@@ -3522,7 +3529,7 @@ Ontologia:
         classe: Requer.BIM.BR
         Fatos:
           é.pertencente.a: "IDS_NAC_Apêndice_D"
-          bimbr.apêndice: "apêndice.d"
+          bimbr.apêndice: "Apêndice D"
           bimbr.coluna: "Verificação"
           que.registrar: "Linhas do Apêndice G aplicáveis."
           quem.registra: "Parte requerente"
@@ -3533,7 +3540,7 @@ Ontologia:
         classe: Requer.BIM.BR
         Fatos:
           é.pertencente.a: "IDS_NAC_Apêndice_E"
-          bimbr.apêndice: "apêndice.e"
+          bimbr.apêndice: "Apêndice E"
           bimbr.coluna: "Seção, título, conteúdo mínimo e requisito"
           que.registrar: "Roteiro do Apêndice E do Anexo. Já preenchidos; não alterar."
           quem.registra: "Padrão nacional"
@@ -3544,7 +3551,7 @@ Ontologia:
         classe: Requer.BIM.BR
         Fatos:
           é.pertencente.a: "IDS_NAC_Apêndice_E"
-          bimbr.apêndice: "apêndice.e"
+          bimbr.apêndice: "Apêndice E"
           bimbr.coluna: "Atende?"
           que.registrar: "S (atende), Parcial ou N (não atende)."
           quem.registra: "Parte requerente"
@@ -3555,7 +3562,7 @@ Ontologia:
         classe: Requer.BIM.BR
         Fatos:
           é.pertencente.a: "IDS_NAC_Apêndice_E"
-          bimbr.apêndice: "apêndice.e"
+          bimbr.apêndice: "Apêndice E"
           bimbr.coluna: "Observação do órgão"
           que.registrar: "O que falta ou deve ser corrigido, com referência à página ou item do BEP."
           quem.registra: "Parte requerente"
@@ -3566,7 +3573,7 @@ Ontologia:
         classe: Requer.BIM.BR
         Fatos:
           é.pertencente.a: "IDS_NAC_Apêndice_F"
-          bimbr.apêndice: "apêndice.f"
+          bimbr.apêndice: "Apêndice F"
           bimbr.coluna: "Grupo (1º nível da EAP)"
           que.registrar: "Conforme o RQ-10.01: estrutura definida pelo órgão; referência orientativa: grupos B.2 a B.10 do Anexo B da ABNT NBR 12721."
           quem.registra: "Parte requerente"
@@ -3577,7 +3584,7 @@ Ontologia:
         classe: Requer.BIM.BR
         Fatos:
           é.pertencente.a: "IDS_NAC_Apêndice_F"
-          bimbr.apêndice: "apêndice.f"
+          bimbr.apêndice: "Apêndice F"
           bimbr.coluna: "CodigoEAP"
           que.registrar: "Código do pacote (RQ-10.02), único no empreendimento; é o valor gravado na propriedade CodigoEAP dos elementos (RQ-6.15)."
           quem.registra: "PR define a estrutura; PFL codifica"
@@ -3588,7 +3595,7 @@ Ontologia:
         classe: Requer.BIM.BR
         Fatos:
           é.pertencente.a: "IDS_NAC_Apêndice_F"
-          bimbr.apêndice: "apêndice.f"
+          bimbr.apêndice: "Apêndice F"
           bimbr.coluna: "Seleção dos elementos"
           que.registrar: "Entidade IFC e PredefinedType, propriedade (por exemplo, LoadBearing) e, quando útil, a classe do sistema de classificação adotado."
           quem.registra: "PFL"
@@ -3599,7 +3606,7 @@ Ontologia:
         classe: Requer.BIM.BR
         Fatos:
           é.pertencente.a: "IDS_NAC_Apêndice_F"
-          bimbr.apêndice: "apêndice.f"
+          bimbr.apêndice: "Apêndice F"
           bimbr.coluna: "Regra de extração"
           que.registrar: "Grandeza do IFC (Qto_), camada do IfcMaterialLayerSet ou propriedade; dedução ou agregação; arredondamento; unidade e, quando diferir da unidade da composição de referência, a regra de conversão (RQ-10.05, RQ-10.06, RQ-10.16)."
           quem.registra: "PFL, conforme cap. 10"
@@ -3610,7 +3617,7 @@ Ontologia:
         classe: Requer.BIM.BR
         Fatos:
           é.pertencente.a: "IDS_NAC_Apêndice_F"
-          bimbr.apêndice: "apêndice.f"
+          bimbr.apêndice: "Apêndice F"
           bimbr.coluna: "Item da planilha"
           que.registrar: "Preenchido só quando o pacote tiver mais de uma regra de extração: número do item da planilha orçamentária a que a regra se refere. Nos demais casos fica em branco, e a ligação com os itens é a da planilha (RQ-10.09). Item sem representação no modelo é marcado como tal, com remissão à memória de cálculo (RQ-10.07)."
           quem.registra: "PFL"
@@ -3621,7 +3628,7 @@ Ontologia:
         classe: Requer.BIM.BR
         Fatos:
           é.pertencente.a: "IDS_NAC_Apêndice_F"
-          bimbr.apêndice: "apêndice.f"
+          bimbr.apêndice: "Apêndice F"
           bimbr.coluna: "Medição"
           que.registrar: "Preço unitário: grandeza medida por pacote. Demais regimes: evento(s) de pagamento a que o pacote contribui (tabela de eventos)."
           quem.registra: "Parte requerente"
@@ -3632,7 +3639,7 @@ Ontologia:
         classe: Requer.BIM.BR
         Fatos:
           é.pertencente.a: "IDS_NAC_Apêndice_G"
-          bimbr.apêndice: "apêndice.g"
+          bimbr.apêndice: "Apêndice G"
           bimbr.coluna: "Requisito"
           que.registrar: "Identificador RQ ou item do Apêndice C."
           quem.registra: "Padrão nacional; o órgão acrescenta linhas"
@@ -3643,7 +3650,7 @@ Ontologia:
         classe: Requer.BIM.BR
         Fatos:
           é.pertencente.a: "IDS_NAC_Apêndice_G"
-          bimbr.apêndice: "apêndice.g"
+          bimbr.apêndice: "Apêndice G"
           bimbr.coluna: "Dimensão"
           que.registrar: "Interoperabilidade, referenciamento, estrutura espacial, identificação, classificação, coordenação, alfanumérica, documental, governança da entrega."
           quem.registra: "Padrão nacional"
@@ -3654,7 +3661,7 @@ Ontologia:
         classe: Requer.BIM.BR
         Fatos:
           é.pertencente.a: "IDS_NAC_Apêndice_G"
-          bimbr.apêndice: "apêndice.g"
+          bimbr.apêndice: "Apêndice G"
           bimbr.coluna: "Critério 19650-4"
           que.registrar: "Ambiente comum de dados, conformidade, continuidade, comunicação, consistência ou completude — seção 7 da ABNT NBR ISO 19650-4 (RQ-11.06)."
           quem.registra: "Padrão nacional"
@@ -3665,7 +3672,7 @@ Ontologia:
         classe: Requer.BIM.BR
         Fatos:
           é.pertencente.a: "IDS_NAC_Apêndice_G"
-          bimbr.apêndice: "apêndice.g"
+          bimbr.apêndice: "Apêndice G"
           bimbr.coluna: "Tipo de verificação"
           que.registrar: "A (IDS), G (coordenação), T (técnica)."
           quem.registra: "Padrão nacional"
@@ -3676,7 +3683,7 @@ Ontologia:
         classe: Requer.BIM.BR
         Fatos:
           é.pertencente.a: "IDS_NAC_Apêndice_G"
-          bimbr.apêndice: "apêndice.g"
+          bimbr.apêndice: "Apêndice G"
           bimbr.coluna: "Método"
           que.registrar: "Como se testa."
           quem.registra: "Padrão nacional"
@@ -3687,7 +3694,7 @@ Ontologia:
         classe: Requer.BIM.BR
         Fatos:
           é.pertencente.a: "IDS_NAC_Apêndice_G"
-          bimbr.apêndice: "apêndice.g"
+          bimbr.apêndice: "Apêndice G"
           bimbr.coluna: "Tolerância"
           que.registrar: "Limite aceito; o órgão ajusta."
           quem.registra: "Parte requerente"
@@ -3698,7 +3705,7 @@ Ontologia:
         classe: Requer.BIM.BR
         Fatos:
           é.pertencente.a: "IDS_NAC_Apêndice_G"
-          bimbr.apêndice: "apêndice.g"
+          bimbr.apêndice: "Apêndice G"
           bimbr.coluna: "Severidade"
           que.registrar: "Bloqueante, maior, menor (RQ-11.08). Falhas do cap. 6 são bloqueantes."
           quem.registra: "Padrão nacional"
@@ -3709,7 +3716,7 @@ Ontologia:
         classe: Requer.BIM.BR
         Fatos:
           é.pertencente.a: "IDS_NAC_Apêndice_G"
-          bimbr.apêndice: "apêndice.g"
+          bimbr.apêndice: "Apêndice G"
           bimbr.coluna: "Evidência e responsável"
           que.registrar: "Relatório IDS, de coordenação, BCF, parecer; PFL autoverifica, PR (ou financiador) verifica."
           quem.registra: "Padrão nacional"
@@ -3720,7 +3727,7 @@ Ontologia:
         classe: Requer.BIM.BR
         Fatos:
           é.pertencente.a: "IDS_NAC_Apêndice_G"
-          bimbr.apêndice: "apêndice.g"
+          bimbr.apêndice: "Apêndice G"
           bimbr.coluna: "Prazo"
           que.registrar: "Prazo de verificação do RQ-11.10, fixado no TR."
           quem.registra: "Parte requerente"
@@ -3731,7 +3738,7 @@ Ontologia:
         classe: Requer.BIM.BR
         Fatos:
           é.pertencente.a: "IDS_NAC_Apêndice_H"
-          bimbr.apêndice: "apêndice.h"
+          bimbr.apêndice: "Apêndice H"
           bimbr.coluna: "Recurso"
           que.registrar: "Nome e tipo (modelo de referência ou do ativo, levantamento, programa de necessidades, biblioteca, padrão, manual)."
           quem.registra: "Parte requerente"
@@ -3742,7 +3749,7 @@ Ontologia:
         classe: Requer.BIM.BR
         Fatos:
           é.pertencente.a: "IDS_NAC_Apêndice_H"
-          bimbr.apêndice: "apêndice.h"
+          bimbr.apêndice: "Apêndice H"
           bimbr.coluna: "Identificação e revisão"
           que.registrar: "Código, título, revisão, data; contêiner no CDE."
           quem.registra: "Parte requerente"
@@ -3753,7 +3760,7 @@ Ontologia:
         classe: Requer.BIM.BR
         Fatos:
           é.pertencente.a: "IDS_NAC_Apêndice_H"
-          bimbr.apêndice: "apêndice.h"
+          bimbr.apêndice: "Apêndice H"
           bimbr.coluna: "Formato e acesso"
           que.registrar: "IFC, PDF/A, planilha, nuvem de pontos etc.; onde se obtém."
           quem.registra: "Parte requerente"
@@ -3764,7 +3771,7 @@ Ontologia:
         classe: Requer.BIM.BR
         Fatos:
           é.pertencente.a: "IDS_NAC_Apêndice_H"
-          bimbr.apêndice: "apêndice.h"
+          bimbr.apêndice: "Apêndice H"
           bimbr.coluna: "Natureza"
           que.registrar: "Padrão a cumprir · recurso de referência · levantamento · modelo fornecido."
           quem.registra: "Parte requerente"
@@ -3775,7 +3782,7 @@ Ontologia:
         classe: Requer.BIM.BR
         Fatos:
           é.pertencente.a: "IDS_NAC_Apêndice_H"
-          bimbr.apêndice: "apêndice.h"
+          bimbr.apêndice: "Apêndice H"
           bimbr.coluna: "Confiabilidade"
           que.registrar: "Verificado (o órgão responde); não verificado (a PFL confere); indicativo (só orientação)."
           quem.registra: "Parte requerente"
@@ -3786,7 +3793,7 @@ Ontologia:
         classe: Requer.BIM.BR
         Fatos:
           é.pertencente.a: "IDS_NAC_Apêndice_H"
-          bimbr.apêndice: "apêndice.h"
+          bimbr.apêndice: "Apêndice H"
           bimbr.coluna: "Restrições"
           que.registrar: "Direitos autorais, sigilo, dados pessoais, validade."
           quem.registra: "Parte requerente"
@@ -3797,7 +3804,7 @@ Ontologia:
         classe: Requer.BIM.BR
         Fatos:
           é.pertencente.a: "IDS_NAC_Apêndice_H"
-          bimbr.apêndice: "apêndice.h"
+          bimbr.apêndice: "Apêndice H"
           bimbr.coluna: "Limitações encontradas"
           que.registrar: "Inconsistências apontadas pela PFL na mobilização e decisão do órgão."
           quem.registra: "PFL registra; PR decide"
@@ -3808,7 +3815,7 @@ Ontologia:
         classe: Requer.BIM.BR
         Fatos:
           é.pertencente.a: "IDS_NAC_Apêndice_I"
-          bimbr.apêndice: "apêndice.i"
+          bimbr.apêndice: "Apêndice I"
           bimbr.coluna: "Objeto do ativo"
           que.registrar: "Classe IFC e tipo dos elementos que o órgão mantém; referência ao Apêndice C, fase F7."
           quem.registra: "Parte requerente (manutenção)"
@@ -3819,7 +3826,7 @@ Ontologia:
         classe: Requer.BIM.BR
         Fatos:
           é.pertencente.a: "IDS_NAC_Apêndice_I"
-          bimbr.apêndice: "apêndice.i"
+          bimbr.apêndice: "Apêndice I"
           bimbr.coluna: "Informação exigida"
           que.registrar: "Propriedades (Pset_ da ABNT NBR ISO 16739-1 ou do conjunto do órgão): identificação, localização, sistema atendido, fabricante, modelo, série, garantia, data de instalação, condição e estado operacional na entrega, criticidade para o funcionamento do prédio, com a fonte de cada dado (documento, placa do equipamento ou levantamento). Dado indisponível fica vazio (RQ-6.06) e é listado, com o motivo, na entrega para operação."
           quem.registra: "Parte requerente"
@@ -3830,7 +3837,7 @@ Ontologia:
         classe: Requer.BIM.BR
         Fatos:
           é.pertencente.a: "IDS_NAC_Apêndice_I"
-          bimbr.apêndice: "apêndice.i"
+          bimbr.apêndice: "Apêndice I"
           bimbr.coluna: "Documentos"
           que.registrar: "Manual de uso, operação e manutenção (ABNT NBR 14037), programa de manutenção (ABNT NBR 5674), manuais dos equipamentos, certificados, testes de comissionamento e garantias, associados ao elemento ou à edificação por IfcDocumentInformation; e as instruções de atualização do modelo e dos dados (RQ-12.07)."
           quem.registra: "Parte requerente"
@@ -3841,7 +3848,7 @@ Ontologia:
         classe: Requer.BIM.BR
         Fatos:
           é.pertencente.a: "IDS_NAC_Apêndice_I"
-          bimbr.apêndice: "apêndice.i"
+          bimbr.apêndice: "Apêndice I"
           bimbr.coluna: "Dados de manutenção e desempenho"
           que.registrar: "Quando a operação os usar: vida útil de projeto e histórico de intervenções, como propriedades do elemento (coluna 'Informação exigida'); consumo de energia e de água referenciado ao identificador do sistema ou do ambiente, sem exigir sensores ou medição automática."
           quem.registra: "Operação/manutenção define"
@@ -3852,7 +3859,7 @@ Ontologia:
         classe: Requer.BIM.BR
         Fatos:
           é.pertencente.a: "IDS_NAC_Apêndice_I"
-          bimbr.apêndice: "apêndice.i"
+          bimbr.apêndice: "Apêndice I"
           bimbr.coluna: "Sistema de destino"
           que.registrar: "Sistema de gestão de ativos ou manutenção do órgão e formato de importação (IFC, tabela acordada); exigência de que o como construído seja importável sem recodificação. Quando os dados ficarem nesse sistema, o modelo guarda o identificador de ligação, a fonte oficial e a data da última sincronização."
           quem.registra: "Parte requerente"
@@ -3863,7 +3870,7 @@ Ontologia:
         classe: Requer.BIM.BR
         Fatos:
           é.pertencente.a: "IDS_NAC_Apêndice_I"
-          bimbr.apêndice: "apêndice.i"
+          bimbr.apêndice: "Apêndice I"
           bimbr.coluna: "Codificação de ativos"
           que.registrar: "Código de patrimônio ou de manutenção do órgão, em propriedade nomeada, ligado ao GlobalId."
           quem.registra: "PR define; PFL grava"
@@ -3874,7 +3881,7 @@ Ontologia:
         classe: Requer.BIM.BR
         Fatos:
           é.pertencente.a: "IDS_NAC_Apêndice_I"
-          bimbr.apêndice: "apêndice.i"
+          bimbr.apêndice: "Apêndice I"
           bimbr.coluna: "Responsável pela atualização"
           que.registrar: "Quem mantém o modelo do ativo após o recebimento, com que periodicidade ou gatilho. A cada intervenção, o modelo guarda a data e a referência ao registro no sistema de manutenção; a ordem de serviço permanece nesse sistema."
           quem.registra: "Parte requerente"
@@ -3885,7 +3892,7 @@ Ontologia:
         classe: Requer.BIM.BR
         Fatos:
           é.pertencente.a: "IDS_NAC_Apêndice_J"
-          bimbr.apêndice: "apêndice.j"
+          bimbr.apêndice: "Apêndice J"
           bimbr.coluna: "Identificador"
           que.registrar: "RD-nnn, sequencial no contrato."
           quem.registra: "Parte requerente"
@@ -3896,7 +3903,7 @@ Ontologia:
         classe: Requer.BIM.BR
         Fatos:
           é.pertencente.a: "IDS_NAC_Apêndice_J"
-          bimbr.apêndice: "apêndice.j"
+          bimbr.apêndice: "Apêndice J"
           bimbr.coluna: "Data e responsável"
           que.registrar: "Data; fiscal técnico ou gestor do contrato que decide."
           quem.registra: "Parte requerente"
@@ -3907,7 +3914,7 @@ Ontologia:
         classe: Requer.BIM.BR
         Fatos:
           é.pertencente.a: "IDS_NAC_Apêndice_J"
-          bimbr.apêndice: "apêndice.j"
+          bimbr.apêndice: "Apêndice J"
           bimbr.coluna: "Requisito afetado"
           que.registrar: "Identificador RQ ou item dos Apêndices C, D, G, com o trecho afetado."
           quem.registra: "Parte requerente"
@@ -3918,7 +3925,7 @@ Ontologia:
         classe: Requer.BIM.BR
         Fatos:
           é.pertencente.a: "IDS_NAC_Apêndice_J"
-          bimbr.apêndice: "apêndice.j"
+          bimbr.apêndice: "Apêndice J"
           bimbr.coluna: "Decisão"
           que.registrar: "O que muda, em uma frase; contêineres e marcos atingidos."
           quem.registra: "Parte requerente"
@@ -3929,7 +3936,7 @@ Ontologia:
         classe: Requer.BIM.BR
         Fatos:
           é.pertencente.a: "IDS_NAC_Apêndice_J"
-          bimbr.apêndice: "apêndice.j"
+          bimbr.apêndice: "Apêndice J"
           bimbr.coluna: "Motivo"
           que.registrar: "Fato de origem; referência à ocorrência (BCF, relatório de verificação, ata)."
           quem.registra: "Parte requerente"
@@ -3940,7 +3947,7 @@ Ontologia:
         classe: Requer.BIM.BR
         Fatos:
           é.pertencente.a: "IDS_NAC_Apêndice_J"
-          bimbr.apêndice: "apêndice.j"
+          bimbr.apêndice: "Apêndice J"
           bimbr.coluna: "Vigência"
           que.registrar: "Marco(s) para os quais vale; se permanente, dizê-lo."
           quem.registra: "Parte requerente"
@@ -3951,7 +3958,7 @@ Ontologia:
         classe: Requer.BIM.BR
         Fatos:
           é.pertencente.a: "IDS_NAC_Apêndice_J"
-          bimbr.apêndice: "apêndice.j"
+          bimbr.apêndice: "Apêndice J"
           bimbr.coluna: "Risco e medida compensatória"
           que.registrar: "Efeito sobre a informação e mitigação (obrigatório em desvio de requisito)."
           quem.registra: "Parte requerente"
@@ -3962,7 +3969,7 @@ Ontologia:
         classe: Requer.BIM.BR
         Fatos:
           é.pertencente.a: "IDS_NAC_Apêndice_J"
-          bimbr.apêndice: "apêndice.j"
+          bimbr.apêndice: "Apêndice J"
           bimbr.coluna: "Efeito sobre prazo, preço e apêndices"
           que.registrar: "Se altera cronograma ou valor; quais apêndices são revisados e em que revisão."
           quem.registra: "Parte requerente"
@@ -3973,7 +3980,7 @@ Ontologia:
         classe: Requer.BIM.BR
         Fatos:
           é.pertencente.a: "IDS_NAC_Apêndice_J"
-          bimbr.apêndice: "apêndice.j"
+          bimbr.apêndice: "Apêndice J"
           bimbr.coluna: "Aprovação"
           que.registrar: "Autoridade que aprova, quando diferente de quem decide."
           quem.registra: "Parte requerente"
@@ -3985,7 +3992,7 @@ Ontologia:
         Fatos:
           é.pertencente.a: "IDS_NAC_Apêndice_A"
           bimbr.código: "A1.01"
-          bimbr.apêndice: "apêndice.a"
+          bimbr.apêndice: "Apêndice A"
           bimbr.ficha.bloco: "Bloco 1"
           é.bimbr.origem: "IDS_NAC_RQ-1.01"
           descrição: "identificação do TR e do processo"
@@ -4000,7 +4007,7 @@ Ontologia:
         Fatos:
           é.pertencente.a: "IDS_NAC_Apêndice_A"
           bimbr.código: "A1.02"
-          bimbr.apêndice: "apêndice.a"
+          bimbr.apêndice: "Apêndice A"
           bimbr.ficha.bloco: "Bloco 1"
           é.bimbr.origem: "IDS_NAC_RQ-1.01"
           descrição: "objeto: projeto, obra, projeto e obra, fiscalização, outro"
@@ -4015,7 +4022,7 @@ Ontologia:
         Fatos:
           é.pertencente.a: "IDS_NAC_Apêndice_A"
           bimbr.código: "A1.03"
-          bimbr.apêndice: "apêndice.a"
+          bimbr.apêndice: "Apêndice A"
           bimbr.ficha.bloco: "Bloco 1"
           é.bimbr.origem: "IDS_NAC_RQ-1.01"
           descrição: "nome e código do empreendimento"
@@ -4030,7 +4037,7 @@ Ontologia:
         Fatos:
           é.pertencente.a: "IDS_NAC_Apêndice_A"
           bimbr.código: "A2.OB"
-          bimbr.apêndice: "apêndice.a"
+          bimbr.apêndice: "Apêndice A"
           bimbr.ficha.bloco: "Bloco 2"
           bimbr.eixo: "Objeto"
           descrição: "Objeto da contratação (seção 4.2)"
@@ -4045,7 +4052,7 @@ Ontologia:
         Fatos:
           é.pertencente.a: "IDS_NAC_Apêndice_A"
           bimbr.código: "A2.RG"
-          bimbr.apêndice: "apêndice.a"
+          bimbr.apêndice: "Apêndice A"
           bimbr.ficha.bloco: "Bloco 2"
           bimbr.eixo: "Regime"
           descrição: "Regime de execução (Lei nº 14.133/2021, art. 46)"
@@ -4060,7 +4067,7 @@ Ontologia:
         Fatos:
           é.pertencente.a: "IDS_NAC_Apêndice_A"
           bimbr.código: "A2.MD1"
-          bimbr.apêndice: "apêndice.a"
+          bimbr.apêndice: "Apêndice A"
           bimbr.ficha.bloco: "Bloco 2"
           bimbr.eixo: "Modificador"
           descrição: "MD-1 Edificação existente ou terreno com interferências"
@@ -4075,7 +4082,7 @@ Ontologia:
         Fatos:
           é.pertencente.a: "IDS_NAC_Apêndice_A"
           bimbr.código: "A2.MD2"
-          bimbr.apêndice: "apêndice.a"
+          bimbr.apêndice: "Apêndice A"
           bimbr.ficha.bloco: "Bloco 2"
           bimbr.eixo: "Modificador"
           descrição: "MD-2 Lotes ou contratos simultâneos"
@@ -4090,7 +4097,7 @@ Ontologia:
         Fatos:
           é.pertencente.a: "IDS_NAC_Apêndice_A"
           bimbr.código: "A2.MD3"
-          bimbr.apêndice: "apêndice.a"
+          bimbr.apêndice: "Apêndice A"
           bimbr.ficha.bloco: "Bloco 2"
           bimbr.eixo: "Modificador"
           descrição: "MD-3 Financiador, gestor do programa ou mandatária (repasse)"
@@ -4105,7 +4112,7 @@ Ontologia:
         Fatos:
           é.pertencente.a: "IDS_NAC_Apêndice_A"
           bimbr.código: "A2.MD4"
-          bimbr.apêndice: "apêndice.a"
+          bimbr.apêndice: "Apêndice A"
           bimbr.ficha.bloco: "Bloco 2"
           bimbr.eixo: "Modificador"
           descrição: "MD-4 Execução direta pela equipe do órgão"
@@ -4120,7 +4127,7 @@ Ontologia:
         Fatos:
           é.pertencente.a: "IDS_NAC_Apêndice_A"
           bimbr.código: "A2.F0"
-          bimbr.apêndice: "apêndice.a"
+          bimbr.apêndice: "Apêndice A"
           bimbr.ficha.bloco: "Bloco 2"
           bimbr.eixo: "Fase"
           descrição: "F0 Planejamento e condições existentes"
@@ -4135,7 +4142,7 @@ Ontologia:
         Fatos:
           é.pertencente.a: "IDS_NAC_Apêndice_A"
           bimbr.código: "A2.F1"
-          bimbr.apêndice: "apêndice.a"
+          bimbr.apêndice: "Apêndice A"
           bimbr.ficha.bloco: "Bloco 2"
           bimbr.eixo: "Fase"
           descrição: "F1 Estudo preliminar"
@@ -4150,7 +4157,7 @@ Ontologia:
         Fatos:
           é.pertencente.a: "IDS_NAC_Apêndice_A"
           bimbr.código: "A2.F2"
-          bimbr.apêndice: "apêndice.a"
+          bimbr.apêndice: "Apêndice A"
           bimbr.ficha.bloco: "Bloco 2"
           bimbr.eixo: "Fase"
           descrição: "F2 Anteprojeto"
@@ -4165,7 +4172,7 @@ Ontologia:
         Fatos:
           é.pertencente.a: "IDS_NAC_Apêndice_A"
           bimbr.código: "A2.F3"
-          bimbr.apêndice: "apêndice.a"
+          bimbr.apêndice: "Apêndice A"
           bimbr.ficha.bloco: "Bloco 2"
           bimbr.eixo: "Fase"
           descrição: "F3 Projeto básico"
@@ -4180,7 +4187,7 @@ Ontologia:
         Fatos:
           é.pertencente.a: "IDS_NAC_Apêndice_A"
           bimbr.código: "A2.F4"
-          bimbr.apêndice: "apêndice.a"
+          bimbr.apêndice: "Apêndice A"
           bimbr.ficha.bloco: "Bloco 2"
           bimbr.eixo: "Fase"
           descrição: "F4 Projeto executivo"
@@ -4195,7 +4202,7 @@ Ontologia:
         Fatos:
           é.pertencente.a: "IDS_NAC_Apêndice_A"
           bimbr.código: "A2.F5"
-          bimbr.apêndice: "apêndice.a"
+          bimbr.apêndice: "Apêndice A"
           bimbr.ficha.bloco: "Bloco 2"
           bimbr.eixo: "Fase"
           descrição: "F5 Execução"
@@ -4210,7 +4217,7 @@ Ontologia:
         Fatos:
           é.pertencente.a: "IDS_NAC_Apêndice_A"
           bimbr.código: "A2.F6"
-          bimbr.apêndice: "apêndice.a"
+          bimbr.apêndice: "Apêndice A"
           bimbr.ficha.bloco: "Bloco 2"
           bimbr.eixo: "Fase"
           descrição: "F6 Como construído e recebimento"
@@ -4225,7 +4232,7 @@ Ontologia:
         Fatos:
           é.pertencente.a: "IDS_NAC_Apêndice_A"
           bimbr.código: "A2.F7"
-          bimbr.apêndice: "apêndice.a"
+          bimbr.apêndice: "Apêndice A"
           bimbr.ficha.bloco: "Bloco 2"
           bimbr.eixo: "Fase"
           descrição: "F7 Operação e manutenção"
@@ -4240,7 +4247,7 @@ Ontologia:
         Fatos:
           é.pertencente.a: "IDS_NAC_Apêndice_A"
           bimbr.código: "A2.U01"
-          bimbr.apêndice: "apêndice.a"
+          bimbr.apêndice: "Apêndice A"
           bimbr.ficha.bloco: "Bloco 2"
           bimbr.eixo: "Uso BIM"
           descrição: "U-01 Levantamento das condições existentes"
@@ -4255,7 +4262,7 @@ Ontologia:
         Fatos:
           é.pertencente.a: "IDS_NAC_Apêndice_A"
           bimbr.código: "A2.U02"
-          bimbr.apêndice: "apêndice.a"
+          bimbr.apêndice: "Apêndice A"
           bimbr.ficha.bloco: "Bloco 2"
           bimbr.eixo: "Uso BIM"
           descrição: "U-02 Programa, alternativas e desempenho"
@@ -4270,7 +4277,7 @@ Ontologia:
         Fatos:
           é.pertencente.a: "IDS_NAC_Apêndice_A"
           bimbr.código: "A2.U03"
-          bimbr.apêndice: "apêndice.a"
+          bimbr.apêndice: "Apêndice A"
           bimbr.ficha.bloco: "Bloco 2"
           bimbr.eixo: "Uso BIM"
           descrição: "U-03 Elaboração dos modelos das disciplinas"
@@ -4285,7 +4292,7 @@ Ontologia:
         Fatos:
           é.pertencente.a: "IDS_NAC_Apêndice_A"
           bimbr.código: "A2.U04"
-          bimbr.apêndice: "apêndice.a"
+          bimbr.apêndice: "Apêndice A"
           bimbr.ficha.bloco: "Bloco 2"
           bimbr.eixo: "Uso BIM"
           descrição: "U-04 Detecção de interferências e compatibilização"
@@ -4300,7 +4307,7 @@ Ontologia:
         Fatos:
           é.pertencente.a: "IDS_NAC_Apêndice_A"
           bimbr.código: "A2.U05"
-          bimbr.apêndice: "apêndice.a"
+          bimbr.apêndice: "Apêndice A"
           bimbr.ficha.bloco: "Bloco 2"
           bimbr.eixo: "Uso BIM"
           descrição: "U-05 Revisão dos modelos"
@@ -4315,7 +4322,7 @@ Ontologia:
         Fatos:
           é.pertencente.a: "IDS_NAC_Apêndice_A"
           bimbr.código: "A2.U06"
-          bimbr.apêndice: "apêndice.a"
+          bimbr.apêndice: "Apêndice A"
           bimbr.ficha.bloco: "Bloco 2"
           bimbr.eixo: "Uso BIM"
           descrição: "U-06 Extração de quantitativos"
@@ -4330,7 +4337,7 @@ Ontologia:
         Fatos:
           é.pertencente.a: "IDS_NAC_Apêndice_A"
           bimbr.código: "A2.U07"
-          bimbr.apêndice: "apêndice.a"
+          bimbr.apêndice: "Apêndice A"
           bimbr.ficha.bloco: "Bloco 2"
           bimbr.eixo: "Uso BIM"
           descrição: "U-07 Documentação gráfica extraída dos modelos"
@@ -4345,7 +4352,7 @@ Ontologia:
         Fatos:
           é.pertencente.a: "IDS_NAC_Apêndice_A"
           bimbr.código: "A2.U08"
-          bimbr.apêndice: "apêndice.a"
+          bimbr.apêndice: "Apêndice A"
           bimbr.ficha.bloco: "Bloco 2"
           bimbr.eixo: "Uso BIM"
           descrição: "U-08 Orçamentação"
@@ -4360,7 +4367,7 @@ Ontologia:
         Fatos:
           é.pertencente.a: "IDS_NAC_Apêndice_A"
           bimbr.código: "A2.U09"
-          bimbr.apêndice: "apêndice.a"
+          bimbr.apêndice: "Apêndice A"
           bimbr.ficha.bloco: "Bloco 2"
           bimbr.eixo: "Uso BIM"
           descrição: "U-09 Planejamento da execução"
@@ -4375,7 +4382,7 @@ Ontologia:
         Fatos:
           é.pertencente.a: "IDS_NAC_Apêndice_A"
           bimbr.código: "A2.U10"
-          bimbr.apêndice: "apêndice.a"
+          bimbr.apêndice: "Apêndice A"
           bimbr.ficha.bloco: "Bloco 2"
           bimbr.eixo: "Uso BIM"
           descrição: "U-10 Controle da execução"
@@ -4390,7 +4397,7 @@ Ontologia:
         Fatos:
           é.pertencente.a: "IDS_NAC_Apêndice_A"
           bimbr.código: "A2.U11"
-          bimbr.apêndice: "apêndice.a"
+          bimbr.apêndice: "Apêndice A"
           bimbr.ficha.bloco: "Bloco 2"
           bimbr.eixo: "Uso BIM"
           descrição: "U-11 Atualização como construído"
@@ -4405,7 +4412,7 @@ Ontologia:
         Fatos:
           é.pertencente.a: "IDS_NAC_Apêndice_A"
           bimbr.código: "A2.U12"
-          bimbr.apêndice: "apêndice.a"
+          bimbr.apêndice: "Apêndice A"
           bimbr.ficha.bloco: "Bloco 2"
           bimbr.eixo: "Uso BIM"
           descrição: "U-12 Gerenciamento e manutenção"
@@ -4420,7 +4427,7 @@ Ontologia:
         Fatos:
           é.pertencente.a: "IDS_NAC_Apêndice_A"
           bimbr.código: "A2.U13"
-          bimbr.apêndice: "apêndice.a"
+          bimbr.apêndice: "Apêndice A"
           bimbr.ficha.bloco: "Bloco 2"
           bimbr.eixo: "Uso BIM"
           descrição: "U-13 Renovação e fim de vida"
@@ -4435,7 +4442,7 @@ Ontologia:
         Fatos:
           é.pertencente.a: "IDS_NAC_Apêndice_A"
           bimbr.código: "A2.U14"
-          bimbr.apêndice: "apêndice.a"
+          bimbr.apêndice: "Apêndice A"
           bimbr.ficha.bloco: "Bloco 2"
           bimbr.eixo: "Uso BIM"
           descrição: "U-14 Saúde e segurança"
@@ -4450,7 +4457,7 @@ Ontologia:
         Fatos:
           é.pertencente.a: "IDS_NAC_Apêndice_A"
           bimbr.código: "A2.U15"
-          bimbr.apêndice: "apêndice.a"
+          bimbr.apêndice: "Apêndice A"
           bimbr.ficha.bloco: "Bloco 2"
           bimbr.eixo: "Uso BIM"
           descrição: "U-15 Visualização e comunicação"
@@ -4465,7 +4472,7 @@ Ontologia:
         Fatos:
           é.pertencente.a: "IDS_NAC_Apêndice_A"
           bimbr.código: "A2.TR"
-          bimbr.apêndice: "apêndice.a"
+          bimbr.apêndice: "Apêndice A"
           bimbr.ficha.bloco: "Bloco 2"
           bimbr.eixo: "Transição"
           descrição: "Há transição para operação/manutenção ao fim do contrato?"
@@ -4480,7 +4487,7 @@ Ontologia:
         Fatos:
           é.pertencente.a: "IDS_NAC_Apêndice_A"
           bimbr.código: "A2.01"
-          bimbr.apêndice: "apêndice.a"
+          bimbr.apêndice: "Apêndice A"
           bimbr.ficha.bloco: "Bloco 2"
           é.bimbr.origem: "IDS_NAC_RQ-1.02"
           descrição: "fases abrangidas"
@@ -4495,7 +4502,7 @@ Ontologia:
         Fatos:
           é.pertencente.a: "IDS_NAC_Apêndice_A"
           bimbr.código: "A2.02"
-          bimbr.apêndice: "apêndice.a"
+          bimbr.apêndice: "Apêndice A"
           bimbr.ficha.bloco: "Bloco 2"
           é.bimbr.origem: "IDS_NAC_RQ-4.01"
           descrição: "OB-1 a OB-9"
@@ -4510,7 +4517,7 @@ Ontologia:
         Fatos:
           é.pertencente.a: "IDS_NAC_Apêndice_A"
           bimbr.código: "A2.03"
-          bimbr.apêndice: "apêndice.a"
+          bimbr.apêndice: "Apêndice A"
           bimbr.ficha.bloco: "Bloco 2"
           é.bimbr.origem: "IDS_NAC_RQ-4.01"
           descrição: "MD-1 a MD-4, se houver"
@@ -4525,7 +4532,7 @@ Ontologia:
         Fatos:
           é.pertencente.a: "IDS_NAC_Apêndice_A"
           bimbr.código: "A2.04"
-          bimbr.apêndice: "apêndice.a"
+          bimbr.apêndice: "Apêndice A"
           bimbr.ficha.bloco: "Bloco 2"
           é.bimbr.origem: "IDS_NAC_RQ-4.01"
           descrição: "regime do art. 46 da Lei nº 14.133/2021"
@@ -4540,7 +4547,7 @@ Ontologia:
         Fatos:
           é.pertencente.a: "IDS_NAC_Apêndice_A"
           bimbr.código: "A2.05"
-          bimbr.apêndice: "apêndice.a"
+          bimbr.apêndice: "Apêndice A"
           bimbr.ficha.bloco: "Bloco 2"
           é.bimbr.origem: "IDS_NAC_RQ-4.02"
           descrição: "outras decisões do órgão, se houver"
@@ -4555,7 +4562,7 @@ Ontologia:
         Fatos:
           é.pertencente.a: "IDS_NAC_Apêndice_A"
           bimbr.código: "A2.06"
-          bimbr.apêndice: "apêndice.a"
+          bimbr.apêndice: "Apêndice A"
           bimbr.ficha.bloco: "Bloco 2"
           é.bimbr.origem: "IDS_NAC_RQ-4.09"
           descrição: "precisão posicional e dimensional"
@@ -4570,7 +4577,7 @@ Ontologia:
         Fatos:
           é.pertencente.a: "IDS_NAC_Apêndice_A"
           bimbr.código: "A2.07"
-          bimbr.apêndice: "apêndice.a"
+          bimbr.apêndice: "Apêndice A"
           bimbr.ficha.bloco: "Bloco 2"
           é.bimbr.origem: "IDS_NAC_RQ-4.09"
           descrição: "o que se levanta: envoltória, interiores, redes, terreno"
@@ -4585,7 +4592,7 @@ Ontologia:
         Fatos:
           é.pertencente.a: "IDS_NAC_Apêndice_A"
           bimbr.código: "A2.08"
-          bimbr.apêndice: "apêndice.a"
+          bimbr.apêndice: "Apêndice A"
           bimbr.ficha.bloco: "Bloco 2"
           é.bimbr.origem: "IDS_NAC_RQ-4.09"
           descrição: "topografia, varredura a laser, fotogrametria, cadastro"
@@ -4600,7 +4607,7 @@ Ontologia:
         Fatos:
           é.pertencente.a: "IDS_NAC_Apêndice_A"
           bimbr.código: "A2.09"
-          bimbr.apêndice: "apêndice.a"
+          bimbr.apêndice: "Apêndice A"
           bimbr.ficha.bloco: "Bloco 2"
           é.bimbr.origem: "IDS_NAC_RQ-4.10"
           descrição: "o que pode e o que não pode ser alterado na adaptação"
@@ -4614,7 +4621,7 @@ Ontologia:
         Fatos:
           é.pertencente.a: "IDS_NAC_Apêndice_A"
           bimbr.código: "A2.10"
-          bimbr.apêndice: "apêndice.a"
+          bimbr.apêndice: "Apêndice A"
           bimbr.ficha.bloco: "Bloco 2"
           é.bimbr.origem: "IDS_NAC_RQ-4.12"
           descrição: "periodicidade ou evento de atualização"
@@ -4628,7 +4635,7 @@ Ontologia:
         Fatos:
           é.pertencente.a: "IDS_NAC_Apêndice_A"
           bimbr.código: "A2.11"
-          bimbr.apêndice: "apêndice.a"
+          bimbr.apêndice: "Apêndice A"
           bimbr.ficha.bloco: "Bloco 2"
           é.bimbr.origem: "IDS_NAC_RQ-4.13"
           descrição: "periodicidade da auditoria"
@@ -4642,7 +4649,7 @@ Ontologia:
         Fatos:
           é.pertencente.a: "IDS_NAC_Apêndice_A"
           bimbr.código: "A2.12"
-          bimbr.apêndice: "apêndice.a"
+          bimbr.apêndice: "Apêndice A"
           bimbr.ficha.bloco: "Bloco 2"
           é.bimbr.origem: "IDS_NAC_RQ-4.14"
           descrição: "propriedade e valores, por exemplo: Existente, Demolir, Novo"
@@ -4656,7 +4663,7 @@ Ontologia:
         Fatos:
           é.pertencente.a: "IDS_NAC_Apêndice_A"
           bimbr.código: "A2.13"
-          bimbr.apêndice: "apêndice.a"
+          bimbr.apêndice: "Apêndice A"
           bimbr.ficha.bloco: "Bloco 2"
           é.bimbr.origem: "IDS_NAC_RQ-4.15"
           descrição: "parte requerente, gerenciadora (OB-9) ou lote líder"
@@ -4670,7 +4677,7 @@ Ontologia:
         Fatos:
           é.pertencente.a: "IDS_NAC_Apêndice_A"
           bimbr.código: "A2.14"
-          bimbr.apêndice: "apêndice.a"
+          bimbr.apêndice: "Apêndice A"
           bimbr.ficha.bloco: "Bloco 2"
           é.bimbr.origem: "IDS_NAC_RQ-5.01"
           descrição: "usos selecionados U-01 a U-15"
@@ -4685,7 +4692,7 @@ Ontologia:
         Fatos:
           é.pertencente.a: "IDS_NAC_Apêndice_A"
           bimbr.código: "A2.15"
-          bimbr.apêndice: "apêndice.a"
+          bimbr.apêndice: "Apêndice A"
           bimbr.ficha.bloco: "Bloco 2"
           é.bimbr.origem: "IDS_NAC_RQ-5.03"
           descrição: "usos adicionais do órgão, se houver"
@@ -4700,7 +4707,7 @@ Ontologia:
         Fatos:
           é.pertencente.a: "IDS_NAC_Apêndice_A"
           bimbr.código: "A2.16"
-          bimbr.apêndice: "apêndice.a"
+          bimbr.apêndice: "Apêndice A"
           bimbr.ficha.bloco: "Bloco 2"
           é.bimbr.origem: "IDS_NAC_RQ-7.01"
           descrição: "marcos intermediários, se houver"
@@ -4715,7 +4722,7 @@ Ontologia:
         Fatos:
           é.pertencente.a: "IDS_NAC_Apêndice_A"
           bimbr.código: "A2.17"
-          bimbr.apêndice: "apêndice.a"
+          bimbr.apêndice: "Apêndice A"
           bimbr.ficha.bloco: "Bloco 2"
           é.bimbr.origem: "IDS_NAC_RQ-7.06"
           descrição: "ampliações do órgão ao Apêndice C, se houver"
@@ -4730,7 +4737,7 @@ Ontologia:
         Fatos:
           é.pertencente.a: "IDS_NAC_Apêndice_A"
           bimbr.código: "A2.18"
-          bimbr.apêndice: "apêndice.a"
+          bimbr.apêndice: "Apêndice A"
           bimbr.ficha.bloco: "Bloco 2"
           é.bimbr.origem: "IDS_NAC_RQ-8.01"
           descrição: "parte requerente (padrão) ou parte fornecedora líder, com as condições de acesso e de entrega do acervo"
@@ -4745,7 +4752,7 @@ Ontologia:
         Fatos:
           é.pertencente.a: "IDS_NAC_Apêndice_A"
           bimbr.código: "A2.19"
-          bimbr.apêndice: "apêndice.a"
+          bimbr.apêndice: "Apêndice A"
           bimbr.ficha.bloco: "Bloco 2"
           é.bimbr.origem: "IDS_NAC_RQ-8.04"
           descrição: "correspondência dos rótulos da plataforma; estações internas de verificação, se houver"
@@ -4760,7 +4767,7 @@ Ontologia:
         Fatos:
           é.pertencente.a: "IDS_NAC_Apêndice_A"
           bimbr.código: "A2.20"
-          bimbr.apêndice: "apêndice.a"
+          bimbr.apêndice: "Apêndice A"
           bimbr.ficha.bloco: "Bloco 2"
           é.bimbr.origem: "IDS_NAC_RQ-8.06"
           descrição: "regra de nomenclatura de arquivos: a mesma do A3.04"
@@ -4775,7 +4782,7 @@ Ontologia:
         Fatos:
           é.pertencente.a: "IDS_NAC_Apêndice_A"
           bimbr.código: "A2.21"
-          bimbr.apêndice: "apêndice.a"
+          bimbr.apêndice: "Apêndice A"
           bimbr.ficha.bloco: "Bloco 2"
           é.bimbr.origem: "IDS_NAC_RQ-8.12"
           descrição: "periodicidade"
@@ -4790,7 +4797,7 @@ Ontologia:
         Fatos:
           é.pertencente.a: "IDS_NAC_Apêndice_A"
           bimbr.código: "A2.22"
-          bimbr.apêndice: "apêndice.a"
+          bimbr.apêndice: "Apêndice A"
           bimbr.ficha.bloco: "Bloco 2"
           é.bimbr.origem: "IDS_NAC_RQ-8.12"
           descrição: "localização da hospedagem dos dados e regime de transferência internacional, conforme a Lei nº 13.709/2018"
@@ -4805,7 +4812,7 @@ Ontologia:
         Fatos:
           é.pertencente.a: "IDS_NAC_Apêndice_A"
           bimbr.código: "A2.23"
-          bimbr.apêndice: "apêndice.a"
+          bimbr.apêndice: "Apêndice A"
           bimbr.ficha.bloco: "Bloco 2"
           é.bimbr.origem: "IDS_NAC_RQ-9.01"
           descrição: "BEP pré-contratual exigido na proposta: sim / não"
@@ -4820,7 +4827,7 @@ Ontologia:
         Fatos:
           é.pertencente.a: "IDS_NAC_Apêndice_A"
           bimbr.código: "A2.24"
-          bimbr.apêndice: "apêndice.a"
+          bimbr.apêndice: "Apêndice A"
           bimbr.ficha.bloco: "Bloco 2"
           é.bimbr.origem: "IDS_NAC_RQ-9.02"
           descrição: "prazo de entrega do BEP"
@@ -4835,7 +4842,7 @@ Ontologia:
         Fatos:
           é.pertencente.a: "IDS_NAC_Apêndice_A"
           bimbr.código: "A2.25"
-          bimbr.apêndice: "apêndice.a"
+          bimbr.apêndice: "Apêndice A"
           bimbr.ficha.bloco: "Bloco 2"
           é.bimbr.origem: "IDS_NAC_RQ-9.07"
           descrição: "treinamento da equipe do órgão: não exigido / exigido, com carga mínima"
@@ -4850,7 +4857,7 @@ Ontologia:
         Fatos:
           é.pertencente.a: "IDS_NAC_Apêndice_A"
           bimbr.código: "A2.26"
-          bimbr.apêndice: "apêndice.a"
+          bimbr.apêndice: "Apêndice A"
           bimbr.ficha.bloco: "Bloco 2"
           é.bimbr.origem: "IDS_NAC_RQ-11.10"
           descrição: "prazo de verificação, em dias úteis"
@@ -4865,7 +4872,7 @@ Ontologia:
         Fatos:
           é.pertencente.a: "IDS_NAC_Apêndice_A"
           bimbr.código: "A2.27"
-          bimbr.apêndice: "apêndice.a"
+          bimbr.apêndice: "Apêndice A"
           bimbr.ficha.bloco: "Bloco 2"
           é.bimbr.origem: "IDS_NAC_RQ-11.10"
           descrição: "prazo de reapresentação, em dias úteis"
@@ -4880,7 +4887,7 @@ Ontologia:
         Fatos:
           é.pertencente.a: "IDS_NAC_Apêndice_A"
           bimbr.código: "A2.28"
-          bimbr.apêndice: "apêndice.a"
+          bimbr.apêndice: "Apêndice A"
           bimbr.ficha.bloco: "Bloco 2"
           é.bimbr.origem: "IDS_NAC_RQ-11.10"
           descrição: "número máximo de reapresentações"
@@ -4895,7 +4902,7 @@ Ontologia:
         Fatos:
           é.pertencente.a: "IDS_NAC_Apêndice_A"
           bimbr.código: "A2.29"
-          bimbr.apêndice: "apêndice.a"
+          bimbr.apêndice: "Apêndice A"
           bimbr.ficha.bloco: "Bloco 2"
           é.bimbr.origem: "IDS_NAC_RQ-11.12"
           descrição: "modelo de registro de decisão"
@@ -4910,7 +4917,7 @@ Ontologia:
         Fatos:
           é.pertencente.a: "IDS_NAC_Apêndice_A"
           bimbr.código: "A2.30"
-          bimbr.apêndice: "apêndice.a"
+          bimbr.apêndice: "Apêndice A"
           bimbr.ficha.bloco: "Bloco 2"
           é.bimbr.origem: "IDS_NAC_RQ-12.04"
           descrição: "marco de atualização do como construído"
@@ -4925,7 +4932,7 @@ Ontologia:
         Fatos:
           é.pertencente.a: "IDS_NAC_Apêndice_A"
           bimbr.código: "A2.31"
-          bimbr.apêndice: "apêndice.a"
+          bimbr.apêndice: "Apêndice A"
           bimbr.ficha.bloco: "Bloco 2"
           é.bimbr.origem: "IDS_NAC_RQ-12.08"
           descrição: "prazo de guarda, conforme tabela de temporalidade do órgão"
@@ -4940,7 +4947,7 @@ Ontologia:
         Fatos:
           é.pertencente.a: "IDS_NAC_Apêndice_A"
           bimbr.código: "A3.01"
-          bimbr.apêndice: "apêndice.a"
+          bimbr.apêndice: "Apêndice A"
           bimbr.ficha.bloco: "Bloco 3"
           é.bimbr.origem: "IDS_NAC_RQ-6.01"
           descrição: "esquema IFC (hoje IFC4 ou IFC4X3_ADD2)"
@@ -4955,7 +4962,7 @@ Ontologia:
         Fatos:
           é.pertencente.a: "IDS_NAC_Apêndice_A"
           bimbr.código: "A3.02"
-          bimbr.apêndice: "apêndice.a"
+          bimbr.apêndice: "Apêndice A"
           bimbr.ficha.bloco: "Bloco 3"
           é.bimbr.origem: "IDS_NAC_RQ-6.03"
           descrição: "disciplinas e sistemas da contratação"
@@ -4970,7 +4977,7 @@ Ontologia:
         Fatos:
           é.pertencente.a: "IDS_NAC_Apêndice_A"
           bimbr.código: "A3.03"
-          bimbr.apêndice: "apêndice.a"
+          bimbr.apêndice: "Apêndice A"
           bimbr.ficha.bloco: "Bloco 3"
           é.bimbr.origem: "IDS_NAC_RQ-6.06"
           descrição: "código"
@@ -4985,7 +4992,7 @@ Ontologia:
         Fatos:
           é.pertencente.a: "IDS_NAC_Apêndice_A"
           bimbr.código: "A3.04"
-          bimbr.apêndice: "apêndice.a"
+          bimbr.apêndice: "Apêndice A"
           bimbr.ficha.bloco: "Bloco 3"
           é.bimbr.origem: "IDS_NAC_RQ-6.08"
           descrição: "regra de nomenclatura do órgão ou 'conforme BEP'"
@@ -5000,7 +5007,7 @@ Ontologia:
         Fatos:
           é.pertencente.a: "IDS_NAC_Apêndice_A"
           bimbr.código: "A3.05"
-          bimbr.apêndice: "apêndice.a"
+          bimbr.apêndice: "Apêndice A"
           bimbr.ficha.bloco: "Bloco 3"
           é.bimbr.origem: "IDS_NAC_RQ-6.10"
           descrição: "convenção de nomes de pavimento"
@@ -5015,7 +5022,7 @@ Ontologia:
         Fatos:
           é.pertencente.a: "IDS_NAC_Apêndice_A"
           bimbr.código: "A3.06"
-          bimbr.apêndice: "apêndice.a"
+          bimbr.apêndice: "Apêndice A"
           bimbr.ficha.bloco: "Bloco 3"
           é.bimbr.origem: "IDS_NAC_RQ-6.11"
           descrição: "nome da propriedade de catálogo do órgão; sugestão CodigoAmbiente"
@@ -5030,7 +5037,7 @@ Ontologia:
         Fatos:
           é.pertencente.a: "IDS_NAC_Apêndice_A"
           bimbr.código: "A3.07"
-          bimbr.apêndice: "apêndice.a"
+          bimbr.apêndice: "Apêndice A"
           bimbr.ficha.bloco: "Bloco 3"
           é.bimbr.origem: "IDS_NAC_RQ-6.11"
           descrição: "programa de necessidades e seu catálogo de ambientes"
@@ -5045,7 +5052,7 @@ Ontologia:
         Fatos:
           é.pertencente.a: "IDS_NAC_Apêndice_A"
           bimbr.código: "A3.08"
-          bimbr.apêndice: "apêndice.a"
+          bimbr.apêndice: "Apêndice A"
           bimbr.ficha.bloco: "Bloco 3"
           é.bimbr.origem: "IDS_NAC_RQ-6.12"
           descrição: "sistema de classificação adotado: nome e edição ou versão"
@@ -5060,7 +5067,7 @@ Ontologia:
         Fatos:
           é.pertencente.a: "IDS_NAC_Apêndice_A"
           bimbr.código: "A3.09"
-          bimbr.apêndice: "apêndice.a"
+          bimbr.apêndice: "Apêndice A"
           bimbr.ficha.bloco: "Bloco 3"
           é.bimbr.origem: "IDS_NAC_RQ-6.15"
           descrição: "nome do conjunto de propriedades da contratação, por exemplo SIGLA_Contratacao"
@@ -5075,7 +5082,7 @@ Ontologia:
         Fatos:
           é.pertencente.a: "IDS_NAC_Apêndice_A"
           bimbr.código: "A3.10"
-          bimbr.apêndice: "apêndice.a"
+          bimbr.apêndice: "Apêndice A"
           bimbr.ficha.bloco: "Bloco 3"
           é.bimbr.origem: "IDS_NAC_RQ-6.15"
           descrição: "referência da EAP"
@@ -5090,7 +5097,7 @@ Ontologia:
         Fatos:
           é.pertencente.a: "IDS_NAC_Apêndice_A"
           bimbr.código: "A3.11"
-          bimbr.apêndice: "apêndice.a"
+          bimbr.apêndice: "Apêndice A"
           bimbr.ficha.bloco: "Bloco 3"
           é.bimbr.origem: "IDS_NAC_RQ-6.17"
           descrição: "metro ou milímetro"
@@ -5105,7 +5112,7 @@ Ontologia:
         Fatos:
           é.pertencente.a: "IDS_NAC_Apêndice_A"
           bimbr.código: "A3.12"
-          bimbr.apêndice: "apêndice.a"
+          bimbr.apêndice: "Apêndice A"
           bimbr.ficha.bloco: "Bloco 3"
           é.bimbr.origem: "IDS_NAC_RQ-6.18"
           descrição: "fase"
@@ -5120,7 +5127,7 @@ Ontologia:
         Fatos:
           é.pertencente.a: "IDS_NAC_Apêndice_A"
           bimbr.código: "A3.13"
-          bimbr.apêndice: "apêndice.a"
+          bimbr.apêndice: "Apêndice A"
           bimbr.ficha.bloco: "Bloco 3"
           é.bimbr.origem: "IDS_NAC_RQ-6.19"
           descrição: "código EPSG da zona UTM"
@@ -5135,7 +5142,7 @@ Ontologia:
         Fatos:
           é.pertencente.a: "IDS_NAC_Apêndice_A"
           bimbr.código: "A3.14"
-          bimbr.apêndice: "apêndice.a"
+          bimbr.apêndice: "Apêndice A"
           bimbr.ficha.bloco: "Bloco 3"
           é.bimbr.origem: "IDS_NAC_RQ-10.01"
           descrição: "estrutura do primeiro nível da EAP (referência orientativa: grupos B.2 a B.10 do Anexo B da ABNT NBR 12721)"
@@ -5150,7 +5157,7 @@ Ontologia:
         Fatos:
           é.pertencente.a: "IDS_NAC_Apêndice_A"
           bimbr.código: "A3.15"
-          bimbr.apêndice: "apêndice.a"
+          bimbr.apêndice: "Apêndice A"
           bimbr.ficha.bloco: "Bloco 3"
           é.bimbr.origem: "IDS_NAC_RQ-10.02"
           descrição: "estrutura do código, por exemplo GG.PP.pp"
@@ -5165,7 +5172,7 @@ Ontologia:
         Fatos:
           é.pertencente.a: "IDS_NAC_Apêndice_A"
           bimbr.código: "A3.16"
-          bimbr.apêndice: "apêndice.a"
+          bimbr.apêndice: "Apêndice A"
           bimbr.ficha.bloco: "Bloco 3"
           é.bimbr.origem: "IDS_NAC_RQ-10.04"
           descrição: "fase a partir da qual os quantitativos do modelo são a referência"
@@ -5180,7 +5187,7 @@ Ontologia:
         Fatos:
           é.pertencente.a: "IDS_NAC_Apêndice_A"
           bimbr.código: "A3.17"
-          bimbr.apêndice: "apêndice.a"
+          bimbr.apêndice: "Apêndice A"
           bimbr.ficha.bloco: "Bloco 3"
           é.bimbr.origem: "IDS_NAC_RQ-10.09"
           descrição: "sistema de referência de custo e data-base"
@@ -5195,7 +5202,7 @@ Ontologia:
         Fatos:
           é.pertencente.a: "IDS_NAC_Apêndice_A"
           bimbr.código: "A3.18"
-          bimbr.apêndice: "apêndice.a"
+          bimbr.apêndice: "Apêndice A"
           bimbr.ficha.bloco: "Bloco 3"
           é.bimbr.origem: "IDS_NAC_RQ-10.14"
           descrição: "lista, por exemplo: NaoIniciado, EmExecucao, Concluido, Removido"
@@ -5210,7 +5217,7 @@ Ontologia:
         Fatos:
           é.pertencente.a: "IDS_NAC_Apêndice_A"
           bimbr.código: "A3.19"
-          bimbr.apêndice: "apêndice.a"
+          bimbr.apêndice: "Apêndice A"
           bimbr.ficha.bloco: "Bloco 3"
           é.bimbr.origem: "IDS_NAC_RQ-10.14"
           descrição: "periodicidade ou marco de atualização"
@@ -5225,7 +5232,7 @@ Ontologia:
         Fatos:
           é.pertencente.a: "IDS_NAC_Apêndice_A"
           bimbr.código: "A3.20"
-          bimbr.apêndice: "apêndice.a"
+          bimbr.apêndice: "Apêndice A"
           bimbr.ficha.bloco: "Bloco 3"
           é.bimbr.origem: "IDS_NAC_RQ-10.15"
           descrição: "trilha de medição: quantidade por pacote (preço unitário) ou eventos de pagamento (demais regimes)"
@@ -5240,7 +5247,7 @@ Ontologia:
         Fatos:
           é.pertencente.a: "IDS_NAC_Apêndice_A"
           bimbr.código: "A3.21"
-          bimbr.apêndice: "apêndice.a"
+          bimbr.apêndice: "Apêndice A"
           bimbr.ficha.bloco: "Bloco 3"
           é.bimbr.origem: "IDS_NAC_RQ-10.18"
           descrição: "registros de campo digitais admitidos: fotografias, imagens 360°, vídeo, ortomosaico, nuvem de pontos"
@@ -5255,7 +5262,7 @@ Ontologia:
         Fatos:
           é.pertencente.a: "IDS_NAC_Apêndice_A"
           bimbr.código: "A3.22"
-          bimbr.apêndice: "apêndice.a"
+          bimbr.apêndice: "Apêndice A"
           bimbr.ficha.bloco: "Bloco 3"
           é.bimbr.origem: "IDS_NAC_RQ-11.04"
           descrição: "IDS aplicável"
@@ -5270,7 +5277,7 @@ Ontologia:
         Fatos:
           é.pertencente.a: "IDS_NAC_Apêndice_A"
           bimbr.código: "A3.23"
-          bimbr.apêndice: "apêndice.a"
+          bimbr.apêndice: "Apêndice A"
           bimbr.ficha.bloco: "Bloco 3"
           é.bimbr.origem: "IDS_NAC_RQ-11.04"
           descrição: "tolerâncias de interferência e posição"
@@ -5285,7 +5292,7 @@ Ontologia:
         Fatos:
           é.pertencente.a: "IDS_NAC_Apêndice_A"
           bimbr.código: "A4.01"
-          bimbr.apêndice: "apêndice.a"
+          bimbr.apêndice: "Apêndice A"
           bimbr.ficha.bloco: "Bloco 4"
           é.bimbr.origem: "IDS_NAC_RQ-1.05"
           descrição: "condições do financiador: CDE, IDS e pontos de decisão em que atua"
@@ -5302,8 +5309,8 @@ Ontologia:
           bimbr.código: "RQ-1.01"
           bimbr.natureza: "P"
           bimbr.responsável: "[ PR ]"
-          bimbr.verificar: "null"
-          quando.aplica: "Sempre; valor na ficha (Apêndice A)."
+          é.quando.aplica: "IDS_NACIONAL_Aplica_Sempre-A"
+          quando.aplica: "Sempre - valor na ficha (Apêndice A)."
           bimbr.ativo: "Sim"
           bimbr.requisito: "Este Anexo integra o Termo de Referência [A1.01 identificação do TR e do processo] e aplica-se à contratação de [A1.02 objeto: projeto, obra, projeto e obra, fiscalização, outro] do empreendimento [A1.03 nome e código do empreendimento]."
 
@@ -5315,8 +5322,8 @@ Ontologia:
           bimbr.código: "RQ-1.02"
           bimbr.natureza: "P"
           bimbr.responsável: "[ PR ]"
-          bimbr.verificar: "null"
-          quando.aplica: "Sempre; valor na ficha (Apêndice A)."
+          é.quando.aplica: "IDS_NACIONAL_Aplica_Sempre-A"
+          quando.aplica: "Sempre - valor na ficha (Apêndice A)."
           bimbr.ativo: "Sim"
           bimbr.requisito: "O Anexo regula a produção, a troca, a gestão, a verificação, o aceite e a preservação da informação do empreendimento em BIM, nas fases [A2.01 fases abrangidas]. Não regula a solução técnica de projeto nem a execução física da obra, que seguem o Termo de Referência e as normas técnicas aplicáveis."
 
@@ -5329,6 +5336,7 @@ Ontologia:
           bimbr.natureza: "F"
           bimbr.responsável: "[ PR ]"
           bimbr.verificar: "[ T ]"
+          é.quando.aplica: "IDS_NACIONAL_Aplica_Sempre"
           quando.aplica: "Sempre."
           bimbr.ativo: "Sim"
           bimbr.requisito: "Em caso de divergência, prevalecem, nesta ordem: o Termo de Referência; este Anexo; os apêndices preenchidos pela parte requerente (Apêndices A a J); o Plano de Execução BIM da parte fornecedora líder, que não pode reduzir requisito deste Anexo. Requisitos de natureza F não são alterados pela parte requerente; os de natureza P são completados na ficha de aplicabilidade; os de natureza C só se aplicam quando a ficha ativa a condição correspondente. Desvio de requisito F só é admitido com justificativa técnica registrada na ficha e publicada com o edital."
@@ -5342,6 +5350,7 @@ Ontologia:
           bimbr.natureza: "F"
           bimbr.responsável: "[ PFL ]"
           bimbr.verificar: "[ T ]"
+          é.quando.aplica: "IDS_NACIONAL_Aplica_Sempre"
           quando.aplica: "Sempre."
           bimbr.ativo: "Sim"
           bimbr.requisito: "A parte fornecedora líder deve ler o Anexo integralmente e declarar, na proposta ou no Plano de Execução BIM pré-contratual quando exigido, que tem capacidade de cumpri-lo, indicando eventuais pontos que dependam de informação a ser fornecida pela parte requerente."
@@ -5355,6 +5364,7 @@ Ontologia:
           bimbr.natureza: "C"
           bimbr.responsável: "[ PR : GP ]"
           bimbr.verificar: "[ T ]"
+          é.quando.aplica: "IDS_NACIONAL_Aplica_MD3-T"
           quando.aplica: "Recursos de transferência (MD-3)."
           bimbr.ativo: "Não"
           bimbr.requisito: "Quando a obra ou o serviço for financiado por transferência de recursos da União, o instrumento de repasse condiciona a transferência à aplicação deste Anexo, nos termos do art. 5º, § 1º, do Decreto nº 10.306/2020. Nesse caso, o ente financiador define os requisitos de informação de seu interesse (capítulo 4) e pode executar a verificação automatizada (A) e receber as entregas no seu CDE [A4.01 condições do financiador: CDE, IDS e pontos de decisão em que atua], sem afastar as responsabilidades da parte requerente perante a parte fornecedora líder."
@@ -5368,7 +5378,8 @@ Ontologia:
           bimbr.natureza: "C"
           bimbr.responsável: "[ PR ]"
           bimbr.verificar: "[ T ]"
-          quando.aplica: "Usos U-06, U-08, U-09 ou U-10 selecionados."
+          é.quando.aplica: "IDS_NACIONAL_Aplica_U_06-08-09-10"
+          quando.aplica: "Usos U-06-U-08-U-09 ou U-10 selecionados."
           bimbr.ativo: "Não"
           bimbr.requisito: "Quando a ficha de aplicabilidade ativar quantitativos, orçamento, planejamento ou acompanhamento da execução, a parte requerente define a EAP no Apêndice F antes da publicação do edital, com o primeiro nível [A3.14 estrutura do primeiro nível da EAP (referência orientativa: grupos B.2 a B.10 do Anexo B da ABNT NBR 12721)]."
 
@@ -5381,7 +5392,8 @@ Ontologia:
           bimbr.natureza: "C"
           bimbr.responsável: "[ PR ]"
           bimbr.verificar: "[ T ]"
-          quando.aplica: "Usos U-06, U-08, U-09 ou U-10 selecionados."
+          é.quando.aplica: "IDS_NACIONAL_Aplica_U_06-08-09-10"
+          quando.aplica: "Usos U-06-U-08-U-09 ou U-10 selecionados."
           bimbr.ativo: "Não"
           bimbr.requisito: "Os níveis seguintes da EAP são definidos pela parte requerente, conforme a ABNT NBR ISO 21511 (decomposição completa, sem sobreposição, regra dos 100 %), até o nível do pacote de trabalho, que é a unidade de medição e de acompanhamento. Cada pacote tem um código único (CodigoEAP), estável durante toda a contratação, com a estrutura [A3.15 estrutura do código, por exemplo GG.PP.pp]."
 
@@ -5394,7 +5406,8 @@ Ontologia:
           bimbr.natureza: "C"
           bimbr.responsável: "[ PR : PFL ]"
           bimbr.verificar: "[ A : T ]"
-          quando.aplica: "Usos U-06, U-08, U-09 ou U-10 selecionados."
+          é.quando.aplica: "IDS_NACIONAL_Aplica_U_06-08-09-10"
+          quando.aplica: "Usos U-06-U-08-U-09 ou U-10 selecionados."
           bimbr.ativo: "Não"
           bimbr.requisito: "Cada elemento do modelo pertence a um único pacote da EAP (RQ-6.15); cada pacote pertence a um único grupo do primeiro nível. Um item da planilha orçamentária pode abranger mais de um pacote; nesse caso, a quantidade do item é a soma das quantidades por pacote do relatório de quantitativos (RQ-10.08), e a quantidade atribuída a cada pacote consta de coluna ou tabela anexa à planilha (item × pacote × quantidade), elaborada a partir do relatório de quantitativos, que é a base do valor previsto de cada pacote (RQ-10.13); para item sem representação no modelo, a repartição vem da memória de cálculo (RQ-10.07). Pacote não se confunde com composição de custo: um pacote reúne os itens (composições) necessários a uma parte identificável da obra, e um mesmo elemento pode alimentar vários itens do seu pacote e, quando o Apêndice F assim declarar, itens de outros pacotes (por exemplo, a camada de reboco da parede alimenta o pacote de revestimentos), sem receber mais de um CodigoEAP. A mesma EAP, com os mesmos códigos, é usada no modelo, na planilha orçamentária, no cronograma físico-financeiro e nos boletins de medição; alteração da EAP depois da assinatura só por registro de decisão (Apêndice J) e, quando afetar preço ou prazo, por aditivo."
 
@@ -5407,7 +5420,8 @@ Ontologia:
           bimbr.natureza: "C"
           bimbr.responsável: "[ PFL ]"
           bimbr.verificar: "[ A : T ]"
-          quando.aplica: "Uso U-06 selecionado; Apêndice F preenchido."
+          é.quando.aplica: "IDS_NACIONAL_Aplica_U_06-F"
+          quando.aplica: "Uso U-06 selecionado-Apêndice F preenchido."
           bimbr.ativo: "Não"
           bimbr.requisito: "Os quantitativos dos serviços indicados no Apêndice F como extraíveis do modelo são obtidos do modelo IFC, por pacote (CodigoEAP) e por elemento (GlobalId), a partir das grandezas e propriedades declaradas no Apêndice F, na fase [A3.16 fase a partir da qual os quantitativos do modelo são a referência]. A classificação pelo sistema adotado serve para localizar e agrupar os elementos; a correspondência com a composição de custo é declarada no Apêndice F e não depende de tabela de correspondência entre a norma e o sistema de custos."
 
@@ -5420,6 +5434,7 @@ Ontologia:
           bimbr.natureza: "C"
           bimbr.responsável: "[ PR : PFL ]"
           bimbr.verificar: "[ T ]"
+          é.quando.aplica: "IDS_NACIONAL_Aplica_U_06"
           quando.aplica: "Uso U-06 selecionado."
           bimbr.ativo: "Não"
           bimbr.requisito: "Para cada serviço extraível, o Apêndice F declara, antes da extração e com aprovação da parte requerente: a grandeza do IFC usada (contagem, comprimento, área, volume, ou propriedade específica); a unidade; as inclusões e exclusões; as deduções (por exemplo, vãos); e o arredondamento. Regra não declarada não pode ser exigida nem invocada."
@@ -5433,6 +5448,7 @@ Ontologia:
           bimbr.natureza: "C"
           bimbr.responsável: "[ PR : PFL ]"
           bimbr.verificar: "[ T ]"
+          é.quando.aplica: "IDS_NACIONAL_Aplica_U_06"
           quando.aplica: "Uso U-06 selecionado."
           bimbr.ativo: "Não"
           bimbr.requisito: "O critério de medição do modelo deve ser o mesmo da composição de custo de referência do sistema declarado na ficha (RQ-10.09). Quando divergirem, o Apêndice F declara a regra de conversão entre a quantidade do modelo e a quantidade orçada."
@@ -5446,6 +5462,7 @@ Ontologia:
           bimbr.natureza: "C"
           bimbr.responsável: "[ PFL ]"
           bimbr.verificar: "[ T ]"
+          é.quando.aplica: "IDS_NACIONAL_Aplica_U_06"
           quando.aplica: "Uso U-06 selecionado."
           bimbr.ativo: "Não"
           bimbr.requisito: "Quantitativos que não possam ser extraídos do modelo (serviços iniciais, administração da obra, itens sem representação geométrica, ajustes por regra externa) são acompanhados de memória de cálculo que indique a origem e o método, e são identificados no Apêndice F como sem representação no modelo."
@@ -5459,6 +5476,7 @@ Ontologia:
           bimbr.natureza: "C"
           bimbr.responsável: "[ PFL ]"
           bimbr.verificar: "[ T ]"
+          é.quando.aplica: "IDS_NACIONAL_Aplica_U_06"
           quando.aplica: "Uso U-06 selecionado."
           bimbr.ativo: "Não"
           bimbr.requisito: "Cada extração gera um relatório de quantitativos: planilha ou arquivo de dados exportado da ferramenta de extração, com o contêiner e a revisão do modelo de origem, a data, a ferramenta e, para cada pacote (CodigoEAP), as quantidades por grandeza e a lista dos elementos (GlobalId) de que vieram. O relatório é publicado no CDE junto com o contêiner. A cada nova revisão do modelo, um relatório de divergência lista as quantidades que mudaram e por quê."
@@ -5472,6 +5490,7 @@ Ontologia:
           bimbr.natureza: "C"
           bimbr.responsável: "[ PR : PFL ]"
           bimbr.verificar: "[ T ]"
+          é.quando.aplica: "IDS_NACIONAL_Aplica_U_08"
           quando.aplica: "Uso U-08 selecionado."
           bimbr.ativo: "Não"
           bimbr.requisito: "A planilha orçamentária traz, para cada item, o CodigoEAP do pacote ou dos pacotes que abrange e o código da composição de referência. O sistema de referência de custo e a data-base dos preços são [A3.17 sistema de referência de custo e data-base]; com recursos da União, a referência segue o Decreto nº 7.983/2013: SINAPI para edificações, SICRO para infraestrutura de transportes, ou sistema justificado nos termos do decreto."
@@ -5485,6 +5504,7 @@ Ontologia:
           bimbr.natureza: "C"
           bimbr.responsável: "[ PR : PFL ]"
           bimbr.verificar: "[ A : T ]"
+          é.quando.aplica: "IDS_NACIONAL_Aplica_U_08"
           quando.aplica: "Uso U-08 selecionado."
           bimbr.ativo: "Não"
           bimbr.requisito: "A correspondência entre item de orçamento, pacote e elementos do modelo é conferida cruzando a planilha orçamentária (RQ-10.09), que traz o CodigoEAP de cada item, com o Apêndice F, que registra, para cada pacote e, quando o pacote tiver mais de uma regra de extração, para cada item, a grandeza do modelo que o quantifica e o critério de seleção dos elementos (entidade, tipo, propriedade ou classificação). Todo item é rastreável a pelo menos um pacote; todo elemento do modelo é rastreável a pelo menos um item, salvo elementos declarados como de referência ou sem custo direto."
@@ -5498,6 +5518,7 @@ Ontologia:
           bimbr.natureza: "C"
           bimbr.responsável: "[ PR : PFL ]"
           bimbr.verificar: "[ T ]"
+          é.quando.aplica: "IDS_NACIONAL_Aplica_U_08"
           quando.aplica: "Uso U-08 selecionado."
           bimbr.ativo: "Não"
           bimbr.requisito: "A planilha orçamentária e a memória de cálculo dos quantitativos têm anotação ou registro de responsabilidade técnica (ART ou RRT), conforme o art. 10 do Decreto nº 7.983/2013, e integram o projeto que acompanha o edital."
@@ -5511,6 +5532,7 @@ Ontologia:
           bimbr.natureza: "C"
           bimbr.responsável: "[ PFL ]"
           bimbr.verificar: "[ T ]"
+          é.quando.aplica: "IDS_NACIONAL_Aplica_U_08"
           quando.aplica: "Uso U-08 selecionado."
           bimbr.ativo: "Não"
           bimbr.requisito: "A revisão do orçamento acompanha a revisão do modelo: quando o relatório de divergência (RQ-10.08) altera quantidade de um item, a planilha é revisada e a revisão é referenciada ao contêiner e à revisão do modelo que a originou."
@@ -5524,6 +5546,7 @@ Ontologia:
           bimbr.natureza: "C"
           bimbr.responsável: "[ PFL ]"
           bimbr.verificar: "[ T ]"
+          é.quando.aplica: "IDS_NACIONAL_Aplica_U_08-09"
           quando.aplica: "Usos U-08 ou U-09 selecionados."
           bimbr.ativo: "Não"
           bimbr.requisito: "O cronograma físico-financeiro, exigido na minuta de contrato pelo art. 12 do Decreto nº 7.983/2013 com a especificação física completa das etapas, é estruturado por pacote da EAP: um pacote pode ter mais de uma atividade, uma atividade pertence a um único pacote e cada atividade traz o CodigoEAP. O valor previsto de cada pacote é a soma, item a item, da quantidade atribuída ao pacote multiplicada pelo preço unitário do item, e a soma dos pacotes é igual ao valor do contrato. Sem o uso U-06, a parte requerente fornece a planilha orçamentária e a tabela item × pacote (RQ-10.03), listadas no Apêndice H."
@@ -5537,6 +5560,7 @@ Ontologia:
           bimbr.natureza: "C"
           bimbr.responsável: "[ PFL ]"
           bimbr.verificar: "[ A : T ]"
+          é.quando.aplica: "IDS_NACIONAL_Aplica_U_10"
           quando.aplica: "Uso U-10 selecionado."
           bimbr.ativo: "Não"
           bimbr.requisito: "Quando a ficha de aplicabilidade ativar o acompanhamento da execução, cada elemento do modelo recebe, no conjunto de propriedades da contratação (RQ-6.15), as propriedades StatusExecucao, com valor da lista fechada [A3.18 lista, por exemplo: NaoIniciado, EmExecucao, Concluido, Removido], e DataConclusao (data). As propriedades são atualizadas pela parte fornecedora líder a cada marco [A3.19 periodicidade ou marco de atualização] e verificadas pela fiscalização."
@@ -5550,6 +5574,7 @@ Ontologia:
           bimbr.natureza: "C"
           bimbr.responsável: "[ PR ]"
           bimbr.verificar: "[ T ]"
+          é.quando.aplica: "IDS_NACIONAL_Aplica_U_10"
           quando.aplica: "Uso U-10 selecionado."
           bimbr.ativo: "Não"
           bimbr.requisito: "A sistemática de medição decorre do regime de execução declarado na ficha (RQ-4.01) e é registrada no Apêndice F antes do edital, em uma de duas trilhas. Na empreitada por preço unitário, mede-se a quantidade executada de cada pacote (unidades, comprimento, área ou volume dos elementos executados), extraída do modelo pela regra do Apêndice F. Nos regimes por preço global, empreitada integral, tarefa, contratação integrada e semi-integrada, a medição é por etapas do cronograma físico-financeiro vinculadas a metas de resultado (Lei nº 14.133/2021, art. 46, § 9º): o Apêndice F traz a tabela de eventos de pagamento, com a etapa ou o resultado, o critério de conclusão, a evidência e o valor ou percentual de cada evento, e o modelo com StatusExecucao atualizado é a evidência de que a etapa se concluiu — não a origem de uma quantidade a pagar. Cada evento indica os pacotes (CodigoEAP) ou a parte de pacote (lista de elementos) a que se refere; um evento pode reunir vários pacotes, e um pacote pode ser pago em mais de um evento. A trilha aplicável é [A3.20 trilha de medição: quantidade por pacote (preço unitário) ou eventos de pagamento (demais regimes)]."
@@ -5563,6 +5588,7 @@ Ontologia:
           bimbr.natureza: "C"
           bimbr.responsável: "[ PR : PFL ]"
           bimbr.verificar: "[ T ]"
+          é.quando.aplica: "IDS_NACIONAL_Aplica_U_06-10"
           quando.aplica: "Usos U-06 ou U-10 selecionados."
           bimbr.ativo: "Não"
           bimbr.requisito: "Serviço que não corresponde a um elemento próprio do modelo — camada de material (chapisco, emboço, reboco, pintura em parede multicamada), insumo ou serviço auxiliar de uma composição (argamassa de assentamento, formas, escoramento, andaimes) — não exige elemento adicional. Camada de material tem quantidade extraída do IfcMaterialLayerSet do elemento que a contém (espessura da camada e área da face, com as deduções declaradas), e sua execução é registrada na medição pela lista dos elementos em que foi executada (GlobalId), sem propriedade adicional no modelo. Insumo ou serviço auxiliar é medido com o pacote do elemento que o contém, pela composição de referência. A camada pode pertencer a pacote diferente do elemento que a contém; o vínculo é declarado no Apêndice F pelo material da camada, e o StatusExecucao do elemento refere-se ao seu próprio pacote. Quando o órgão quiser acompanhar a execução do revestimento no próprio modelo, exige no Apêndice C que ele seja modelado como elemento próprio (IfcCovering) ou exportado como parte da parede (IfcBuildingElementPart agregada ao IfcWall), com CodigoEAP e StatusExecucao; nesse caso, o Apêndice F indica se a quantidade vem da parede ou das partes, para que nada seja contado duas vezes. A exportação das camadas com espessura, ou dos revestimentos como elemento próprio ou parte, quando exigidos, é conferida no teste de interoperabilidade (RQ-9.09)."
@@ -5576,6 +5602,7 @@ Ontologia:
           bimbr.natureza: "C"
           bimbr.responsável: "[ PR : PFL ]"
           bimbr.verificar: "[ T ]"
+          é.quando.aplica: "IDS_NACIONAL_Aplica_U_10"
           quando.aplica: "Uso U-10 selecionado."
           bimbr.ativo: "Não"
           bimbr.requisito: "O boletim de medição lista, por CodigoEAP, os pacotes medidos e, em cada um, os itens da planilha correspondentes (preço unitário) ou os eventos de pagamento concluídos (demais regimes), com a quantidade ou o evento, o valor, a referência ao contêiner e à revisão do modelo em que o StatusExecucao foi atualizado e, para serviços de camada ou eventos parciais, a lista dos elementos (GlobalId) a que a medição se refere. A medição da execução física não aguarda aceite; a divergência entre o boletim e o modelo é tratada no RQ-12.02. A partir desses dados, a parte requerente pode apurar, por pacote e por grupo, o avanço físico e o valor previsto, medido e pago em cada data, em qualquer regime; o Anexo não impõe indicadores, impõe que os dados que os permitem existam e sejam consistentes."
@@ -5589,6 +5616,7 @@ Ontologia:
           bimbr.natureza: "C"
           bimbr.responsável: "[ PFL : PR ]"
           bimbr.verificar: "[ T ]"
+          é.quando.aplica: "IDS_NACIONAL_Aplica_GEO"
           quando.aplica: "Ficha admite registros de campo georreferenciados."
           bimbr.ativo: "Ver ficha"
           bimbr.requisito: "Quando a ficha de aplicabilidade o admitir [A3.21 registros de campo digitais admitidos: fotografias, imagens 360°, vídeo, ortomosaico, nuvem de pontos], registros de campo georreferenciados podem integrar a evidência de execução e de medição, desde que carreguem data, autoria, localização, contrato, revisão do modelo de referência e vínculo ao elemento, ao pacote (CodigoEAP) ou ao marco a que se referem, e sejam publicados no CDE. Os registros complementam e não substituem a atualização do StatusExecucao nem a responsabilidade do fiscal que atesta o avanço físico; a vistoria remota, quando a fonte de recursos e o Termo de Referência a admitirem, apoia-se neles."
@@ -5602,6 +5630,7 @@ Ontologia:
           bimbr.natureza: "F"
           bimbr.responsável: "[ PR ]"
           bimbr.verificar: "[ T ]"
+          é.quando.aplica: "IDS_NACIONAL_Aplica_Sempre"
           quando.aplica: "Sempre."
           bimbr.ativo: "Sim"
           bimbr.requisito: "A parte requerente designa, por ato próprio e antes da primeira entrega: o gestor do contrato; o fiscal técnico; e o responsável pela gestão da informação, que pode ser o próprio fiscal. Os nomes constam do ato de designação, não deste Anexo."
@@ -5615,6 +5644,7 @@ Ontologia:
           bimbr.natureza: "F"
           bimbr.responsável: "[ PFL ]"
           bimbr.verificar: "[ T ]"
+          é.quando.aplica: "IDS_NACIONAL_Aplica_Sempre"
           quando.aplica: "Sempre."
           bimbr.ativo: "Sim"
           bimbr.requisito: "Sempre que houver Plano de Execução BIM (RQ-9.02), a parte fornecedora líder designa nele: o responsável técnico pela informação de cada disciplina ou frente, com ART ou RRT; e o coordenador BIM, responsável pela federação, pela compatibilização, pelo controle de qualidade e autoverificação e pela comunicação com a parte requerente, com ART ou RRT que inclua essa atividade. A função pode ser acumulada com a de responsável técnico de uma disciplina quando a carga e a qualificação o permitirem."
@@ -5628,6 +5658,7 @@ Ontologia:
           bimbr.natureza: "F"
           bimbr.responsável: "[ PFL ]"
           bimbr.verificar: "null"
+          é.quando.aplica: "IDS_NACIONAL_Aplica_Sempre"
           quando.aplica: "Sempre."
           bimbr.ativo: "Sim"
           bimbr.requisito: "A responsabilidade pelo conteúdo da informação é da parte fornecedora líder até o aceite e permanece quanto a vícios ocultos nos termos do contrato. A verificação pela parte requerente não transfere essa responsabilidade."
@@ -5641,7 +5672,8 @@ Ontologia:
           bimbr.natureza: "P"
           bimbr.responsável: "[ PR : PFL ]"
           bimbr.verificar: "[ A : G : T ]"
-          quando.aplica: "Sempre; valor na ficha (Apêndice A)."
+          é.quando.aplica: "IDS_NACIONAL_Aplica_Sempre-A"
+          quando.aplica: "Sempre - valor na ficha (Apêndice A)."
           bimbr.ativo: "Sim"
           bimbr.requisito: "Toda entrega formal passa por três tipos de verificação: A, verificação automatizada de esquema e de requisitos pelo IDS nacional do esquema declarado e das fases abrangidas ou, se o órgão adotar outro, pelo [A3.22 IDS aplicável]; G, verificação geométrica e de coordenação conforme a matriz de verificação (Apêndice G), com tolerâncias [A3.23 tolerâncias de interferência e posição]; T, análise técnica e documental pela equipe da parte requerente."
 
@@ -5654,6 +5686,7 @@ Ontologia:
           bimbr.natureza: "F"
           bimbr.responsável: "[ PFL ]"
           bimbr.verificar: "[ T ]"
+          é.quando.aplica: "IDS_NACIONAL_Aplica_Sempre"
           quando.aplica: "Sempre."
           bimbr.ativo: "Sim"
           bimbr.requisito: "A parte fornecedora líder executa a verificação A antes de submeter e, quando a entrega envolver mais de uma disciplina, também a verificação G, anexando os relatórios correspondentes (relatório IDS, relatório de coordenação, ocorrências BCF abertas e fechadas). A parte requerente faz triagem antes da análise técnica: identificação conforme o capítulo 6, arquivos legíveis, relatórios de autoverificação presentes, vínculo ao plano de entregas (Apêndice D) e estado correto no CDE. Pacote que falhe na triagem é devolvido sem análise, e o prazo de verificação não se inicia."
@@ -5667,6 +5700,7 @@ Ontologia:
           bimbr.natureza: "F"
           bimbr.responsável: "[ PR ]"
           bimbr.verificar: "[ T ]"
+          é.quando.aplica: "IDS_NACIONAL_Aplica_Sempre"
           quando.aplica: "Sempre."
           bimbr.ativo: "Sim"
           bimbr.requisito: "A parte requerente repete a verificação A com o mesmo IDS, diretamente ou por quem o Apêndice G indicar (apoio técnico ou, com MD-3, o financiador), pode amostrar a verificação G e realiza a verificação T, aplicando os critérios da seção 7 da ABNT NBR ISO 19650-4 (ambiente comum de dados, conformidade, continuidade, comunicação, consistência, completude). Resultado conforme na verificação A não comprova adequação técnica, normativa ou funcional; o aceite exige a verificação T. O resultado dos três tipos de verificação é registrado em relatório de verificação único por entrega, com identificação do contêiner e da revisão, data de submissão, resultado de cada tipo de verificação, não conformidades com o RQ violado, resultado final, prazo de reapresentação, se houver, responsável e data."
@@ -5680,6 +5714,7 @@ Ontologia:
           bimbr.natureza: "F"
           bimbr.responsável: "[ PR ]"
           bimbr.verificar: "[ T ]"
+          é.quando.aplica: "IDS_NACIONAL_Aplica_Sempre"
           quando.aplica: "Sempre."
           bimbr.ativo: "Sim"
           bimbr.requisito: "Os critérios de aceite de cada entrega constam da matriz de verificação (Apêndice G), preenchida antes do início da produção. Nenhuma geometria, propriedade, classificação, documento, formato ou evidência constitui causa autônoma de rejeição se não decorrer de requisito identificável neste Anexo, nos apêndices preenchidos, no edital ou no contrato. Requisito novo ou alterado durante a execução é formalizado por registro de decisão e avaliado quanto a escopo, prazo, custo e aceite antes de ser exigido; quando afetar preço ou prazo, depende de aditivo."
@@ -5693,6 +5728,7 @@ Ontologia:
           bimbr.natureza: "F"
           bimbr.responsável: "[ PR ]"
           bimbr.verificar: "[ T ]"
+          é.quando.aplica: "IDS_NACIONAL_Aplica_Sempre"
           quando.aplica: "Sempre."
           bimbr.ativo: "Sim"
           bimbr.requisito: "O resultado da verificação é um de três: Conforme; Conforme com ressalvas, quando as não conformidades não impedem o uso da informação para a decisão daquele ponto, com lista de correções e prazo; Não conforme, com devolução. Cada não conformidade é classificada por severidade: bloqueante (impede o uso pretendido, a decisão, a medição ou o recebimento), maior (compromete requisito relevante, corrigível sem invalidar o pacote), menor (baixo impacto) ou observação (recomendação, sem caráter de não conformidade). Uma não conformidade bloqueante determina o resultado Não conforme; maiores e menores admitem Conforme com ressalvas. Cada ressalva tem identificação, responsável, prazo e comprovação da correção, registrados no CDE; ressalva não corrigida no prazo é não conformidade na entrega seguinte e não pode ser reaberta como nova ressalva; nenhuma ressalva relativa à informação exigida permanece aberta no recebimento definitivo. Os requisitos do capítulo 6 só admitem Conforme ou Não conforme."
@@ -5706,6 +5742,7 @@ Ontologia:
           bimbr.natureza: "F"
           bimbr.responsável: "[ PR ]"
           bimbr.verificar: "[ T ]"
+          é.quando.aplica: "IDS_NACIONAL_Aplica_Sempre"
           quando.aplica: "Sempre."
           bimbr.ativo: "Sim"
           bimbr.requisito: "As evidências da verificação (relatórios IDS, relatórios de coordenação, arquivos BCF, pareceres e listas de verificação) são registradas no CDE, vinculadas ao contêiner e à revisão verificados, e integram o processo administrativo."
@@ -5719,7 +5756,8 @@ Ontologia:
           bimbr.natureza: "P"
           bimbr.responsável: "[ PR : PFL ]"
           bimbr.verificar: "[ T ]"
-          quando.aplica: "Sempre; valor na ficha (Apêndice A)."
+          é.quando.aplica: "IDS_NACIONAL_Aplica_Sempre-A"
+          quando.aplica: "Sempre - valor na ficha (Apêndice A)."
           bimbr.ativo: "Sim"
           bimbr.requisito: "A parte requerente verifica em até [A2.26 prazo de verificação, em dias úteis] da submissão. A parte fornecedora líder reapresenta em até [A2.27 prazo de reapresentação, em dias úteis] da devolução. Reapresentações além de [A2.28 número máximo de reapresentações] por entrega configuram inexecução parcial, nos termos do Termo de Referência."
 
@@ -5732,6 +5770,7 @@ Ontologia:
           bimbr.natureza: "F"
           bimbr.responsável: "[ PR ]"
           bimbr.verificar: "[ T ]"
+          é.quando.aplica: "IDS_NACIONAL_Aplica_Sempre"
           quando.aplica: "Sempre."
           bimbr.ativo: "Sim"
           bimbr.requisito: "O aceite é ato formal do fiscal técnico, identificando contêiner, revisão e resultado, registrado no CDE e no processo administrativo. O aceite muda o estado do contêiner para Publicado (ABNT NBR ISO 19650-1) e é condição para a medição correspondente."
@@ -5745,7 +5784,8 @@ Ontologia:
           bimbr.natureza: "P"
           bimbr.responsável: "[ PR ]"
           bimbr.verificar: "[ T ]"
-          quando.aplica: "Sempre; valor na ficha (Apêndice A)."
+          é.quando.aplica: "IDS_NACIONAL_Aplica_Sempre-A"
+          quando.aplica: "Sempre - valor na ficha (Apêndice A)."
           bimbr.ativo: "Sim"
           bimbr.requisito: "Decisões da parte requerente que alterem prazo, escopo ou conteúdo da informação (por exemplo, dispensa justificada de um item da matriz, mudança de fase, aceite com ressalvas) são registradas em registro de decisão, no modelo [A2.29 modelo de registro de decisão], publicado no CDE e referenciando o requisito afetado pelo seu identificador."
 
@@ -5758,6 +5798,7 @@ Ontologia:
           bimbr.natureza: "C"
           bimbr.responsável: "[ PR ]"
           bimbr.verificar: "[ T ]"
+          é.quando.aplica: "IDS_NACIONAL_Aplica_MD4-Sem"
           quando.aplica: "Sem o modificador MD-4."
           bimbr.ativo: "Sim"
           bimbr.requisito: "A medição das parcelas que correspondem a entregas de informação (projeto, modelo de execução, como construído) depende do aceite (RQ-11.11) dos contêineres previstos para o ponto de decisão correspondente no Apêndice D. Submeter uma entrega não gera direito a medição, e o início da etapa seguinte pressupõe a conclusão e a aprovação da anterior (Lei nº 14.133/2021, art. 46, § 6º); não há aceite tácito, salvo disposição expressa do contrato."
@@ -5771,7 +5812,8 @@ Ontologia:
           bimbr.natureza: "C"
           bimbr.responsável: "[ PR ]"
           bimbr.verificar: "[ A : T ]"
-          quando.aplica: "Uso U-10 selecionado, sem o modificador MD-4."
+          é.quando.aplica: "IDS_NACIONAL_Aplica_U_10a"
+          quando.aplica: "Uso U-10 selecionado-sem o modificador MD-4."
           bimbr.ativo: "Não"
           bimbr.requisito: "Quando o acompanhamento da execução estiver ativado, a medição física segue a trilha do RQ-10.15 e o boletim do RQ-10.17. Divergência entre o boletim e o StatusExecucao dos elementos do pacote suspende a medição do pacote ou do evento até a correção; para camadas de material, a conferência é feita pela lista de elementos do boletim (RQ-10.16)."
 
@@ -5784,6 +5826,7 @@ Ontologia:
           bimbr.natureza: "C"
           bimbr.responsável: "[ PR ]"
           bimbr.verificar: "[ T ]"
+          é.quando.aplica: "IDS_NACIONAL_Aplica_MD4-Sem"
           quando.aplica: "Sem o modificador MD-4."
           bimbr.ativo: "Sim"
           bimbr.requisito: "Entregas aceitas com ressalvas (RQ-11.08) são medidas; a lista de correções e o prazo constam do relatório de verificação, e o não atendimento no prazo é tratado como não conformidade na medição seguinte."
@@ -5797,6 +5840,7 @@ Ontologia:
           bimbr.natureza: "C"
           bimbr.responsável: "[ PFL ]"
           bimbr.verificar: "[ A : G : T ]"
+          é.quando.aplica: "IDS_NACIONAL_Aplica_U_11-F5-F6"
           quando.aplica: "Fases F5–F6 abrangidas (uso U-11)."
           bimbr.ativo: "Não"
           bimbr.requisito: "Quando a fase de execução estiver abrangida e o uso U-11 for selecionado, o modelo é atualizado progressivamente durante a obra para refletir o executado, a cada marco [A2.30 marco de atualização do como construído], com StatusExecucao e DataConclusao, quando o acompanhamento da execução estiver ativado (RQ-10.14), e com a geometria e as propriedades alteradas em relação ao projeto."
@@ -5810,6 +5854,7 @@ Ontologia:
           bimbr.natureza: "C"
           bimbr.responsável: "[ PFL ]"
           bimbr.verificar: "[ T ]"
+          é.quando.aplica: "IDS_NACIONAL_Aplica_U_11-F5-F6"
           quando.aplica: "Fases F5–F6 abrangidas (uso U-11)."
           bimbr.ativo: "Não"
           bimbr.requisito: "A revisão final do como construído é entregue antes do recebimento definitivo, acompanhada de relatório de diferenças entre projeto e executado, por disciplina ou, quando houver EAP, por pacote, com referência às ocorrências BCF e aos registros de decisão que motivaram cada alteração."
@@ -5823,6 +5868,7 @@ Ontologia:
           bimbr.natureza: "C"
           bimbr.responsável: "[ PR ]"
           bimbr.verificar: "[ T ]"
+          é.quando.aplica: "IDS_NACIONAL_Aplica_MD4-Sem"
           quando.aplica: "Sem o modificador MD-4."
           bimbr.ativo: "Sim"
           bimbr.requisito: "O recebimento provisório do objeto, ou de etapa, pressupõe que todos os contêineres previstos no Apêndice D para aquele ponto estejam no estado Publicado no CDE. O recebimento definitivo pressupõe a entrega final do RQ-12.07 e, quando aplicável, o como construído do RQ-12.05 e a informação para operação do Apêndice I, verificada por amostragem conforme o Apêndice G e aceita com a participação da área que vai operar o ativo. Prazos e efeitos dos recebimentos são os do art. 140 da Lei nº 14.133/2021 e do Termo de Referência ou, na concessão e na parceria público-privada (OB-8), os do contrato de concessão."
@@ -5836,6 +5882,7 @@ Ontologia:
           bimbr.natureza: "F"
           bimbr.responsável: "[ PFL : PR ]"
           bimbr.verificar: "[ T ]"
+          é.quando.aplica: "IDS_NACIONAL_Aplica_Sempre"
           quando.aplica: "Sempre."
           bimbr.ativo: "Sim"
           bimbr.requisito: "A entrega final consolida, no CDE: todos os contêineres publicados, na última revisão (os IFC, quando houver); os documentos derivados; os arquivos de autoria, quando exigidos (RQ-6.04); os relatórios de extração (quando houver), de verificação e de aceite; os registros de decisão; a exportação do acervo do RQ-8.13, que já contém as ocorrências BCF e a trilha de auditoria; e, quando ativada a informação para operação, as instruções de atualização do modelo e dos dados (Apêndice I, linha Documentos). Antes do recebimento definitivo, a parte requerente confirma a abertura e a leitura do acervo exportado em visualizador de IFC independente do software de autoria e do CDE da contratação. Com o modificador MD-3, a entrega final é a evidência técnica da prestação de contas do instrumento de repasse, e o gestor do programa indica no Apêndice D quais contêineres a instruem."
@@ -5849,7 +5896,8 @@ Ontologia:
           bimbr.natureza: "P"
           bimbr.responsável: "[ PR ]"
           bimbr.verificar: "[ T ]"
-          quando.aplica: "Sempre; valor na ficha (Apêndice A)."
+          é.quando.aplica: "IDS_NACIONAL_Aplica_Sempre-A"
+          quando.aplica: "Sempre - valor na ficha (Apêndice A)."
           bimbr.ativo: "Sim"
           bimbr.requisito: "A parte requerente preserva o acervo da entrega final em formatos abertos, com os metadados do RQ-8.06, pelo prazo [A2.31 prazo de guarda, conforme tabela de temporalidade do órgão], em repositório institucional de sua responsabilidade."
 
@@ -5862,6 +5910,7 @@ Ontologia:
           bimbr.natureza: "C"
           bimbr.responsável: "[ PR : PFL ]"
           bimbr.verificar: "[ T ]"
+          é.quando.aplica: "IDS_NACIONAL_Aplica_MD4-Sem"
           quando.aplica: "Sem o modificador MD-4."
           bimbr.ativo: "Sim"
           bimbr.requisito: "Os direitos autorais patrimoniais disponíveis sobre projetos, modelos e demais contêineres entregues são cedidos à parte requerente, sem limitação, no ato da contratação, conforme o art. 6º, IX, do Decreto nº 10.306/2020, mediante declaração da parte fornecedora líder. Órgãos não abrangidos pelo decreto definem a cessão ou a licença no Termo de Referência, assegurando no mínimo o uso, a reprodução e a atualização da informação para operação, manutenção e novas contratações sobre o mesmo ativo. Sigilo conforme o Termo de Referência e a legislação."
@@ -5875,6 +5924,7 @@ Ontologia:
           bimbr.natureza: "F"
           bimbr.responsável: "[ PR ]"
           bimbr.verificar: "[ T ]"
+          é.quando.aplica: "IDS_NACIONAL_Aplica_Sempre"
           quando.aplica: "Sempre."
           bimbr.ativo: "Sim"
           bimbr.requisito: "Casos omissos e dúvidas de interpretação deste Anexo são resolvidos pela parte requerente por registro de decisão (Apêndice J), respeitando a ordem de prevalência do RQ-1.03 e sem criar requisito novo fora das hipóteses de aditivo. Nova versão do Anexo Nacional BIM não altera contratos em curso; a adoção em contrato vigente depende de aditivo e de registro de decisão."
@@ -5888,7 +5938,8 @@ Ontologia:
           bimbr.natureza: "P"
           bimbr.responsável: "[ PR ]"
           bimbr.verificar: "[ T ]"
-          quando.aplica: "Sempre; valor na ficha (Apêndice A)."
+          é.quando.aplica: "IDS_NACIONAL_Aplica_Sempre-A"
+          quando.aplica: "Sempre - valor na ficha (Apêndice A)."
           bimbr.ativo: "Sim"
           bimbr.requisito: "A parte requerente declara na ficha de aplicabilidade o objeto da contratação [A2.02 OB-1 a OB-9], os modificadores aplicáveis [A2.03 MD-1 a MD-4, se houver] e o regime de execução [A2.04 regime do art. 46 da Lei nº 14.133/2021]. Os requisitos condicionais deste Anexo são ativados conforme o declarado; objeto não declarado impede a publicação do edital com este Anexo."
 
@@ -5901,7 +5952,8 @@ Ontologia:
           bimbr.natureza: "P"
           bimbr.responsável: "[ PR ]"
           bimbr.verificar: "[ T ]"
-          quando.aplica: "Sempre; valor na ficha (Apêndice A)."
+          é.quando.aplica: "IDS_NACIONAL_Aplica_Sempre-A"
+          quando.aplica: "Sempre - valor na ficha (Apêndice A)."
           bimbr.ativo: "Sim"
           bimbr.requisito: "A parte requerente identifica as decisões administrativas que a informação deve apoiar, entre: aprovação de cada fase abrangida; aprovação do orçamento de referência; medição; recebimento provisório e definitivo; transição para a operação; aceite de intervenção na operação; reversão ao poder concedente; e [A2.05 outras decisões do órgão, se houver]. Cada decisão é associada a um marco do plano de entregas (Apêndice D)."
 
@@ -5914,6 +5966,7 @@ Ontologia:
           bimbr.natureza: "F"
           bimbr.responsável: "[ PR ]"
           bimbr.verificar: "[ T ]"
+          é.quando.aplica: "IDS_NACIONAL_Aplica_Sempre"
           quando.aplica: "Sempre."
           bimbr.ativo: "Sim"
           bimbr.requisito: "Todo requisito de troca de informação exigido da parte fornecedora líder deve rastrear-se, na matriz de requisitos (Apêndice B), a uma decisão do RQ-4.02 e a um uso BIM selecionado no capítulo 5. Requisito sem essa ligação não é exigível."
@@ -5927,6 +5980,7 @@ Ontologia:
           bimbr.natureza: "F"
           bimbr.responsável: "[ PR ]"
           bimbr.verificar: "[ T ]"
+          é.quando.aplica: "IDS_NACIONAL_Aplica_Sempre"
           quando.aplica: "Sempre."
           bimbr.ativo: "Sim"
           bimbr.requisito: "A parte requerente declara no inventário (Apêndice H), antes do edital, os recursos que fornece à parte fornecedora líder: modelos de referência ou do ativo, levantamentos, programa de necessidades, bibliotecas de objetos, padrões e modelos de documento, com versão e grau de confiabilidade (verificado, não verificado, indicativo). A parte fornecedora líder pode confiar no que é declarado verificado e deve conferir o restante."
@@ -5940,6 +5994,7 @@ Ontologia:
           bimbr.natureza: "C"
           bimbr.responsável: "[ PR : GP : MA ]"
           bimbr.verificar: "[ T ]"
+          é.quando.aplica: "IDS_NACIONAL_Aplica_MD3"
           quando.aplica: "Modificador MD-3."
           bimbr.ativo: "Não"
           bimbr.requisito: "Com o modificador MD-3, a ficha de aplicabilidade identifica o gestor do programa, a mandatária ou agente financeiro, quando houver, e o ente executor, e declara o que cada um faz com a informação: definir requisitos, verificar por IDS (verificação A, por amostragem ou integral), receber entregas no próprio CDE, ou apenas ser informado. Os requisitos de interesse desses atores constam da ficha como requisitos da parte requerente, sem duplicidade de exigência à parte fornecedora líder (RQ-1.05). A verificação pela mandatária não transfere a ela a responsabilidade técnica pelo projeto, pelo orçamento ou pela execução."
@@ -5953,6 +6008,7 @@ Ontologia:
           bimbr.natureza: "C"
           bimbr.responsável: "[ PR ]"
           bimbr.verificar: "[ A : T ]"
+          é.quando.aplica: "IDS_NACIONAL_Aplica_OB_03-04"
           quando.aplica: "Objetos OB-3 e OB-4 (modelos fornecidos)."
           bimbr.ativo: "Não"
           bimbr.requisito: "Nos objetos OB-3 e OB-4, os modelos que a parte requerente fornece devem cumprir o capítulo 6 e estar no estado Publicado no CDE antes da publicação do edital, com relatório de verificação automatizada anexo. Adaptações e atualizações feitas pela parte fornecedora líder são revisões próprias, com registro de decisão, sem alterar o contêiner fornecido."
@@ -5966,6 +6022,7 @@ Ontologia:
           bimbr.natureza: "C"
           bimbr.responsável: "[ PR ]"
           bimbr.verificar: "[ T ]"
+          é.quando.aplica: "IDS_NACIONAL_Aplica_MD1"
           quando.aplica: "Modificador MD-1."
           bimbr.ativo: "Não"
           bimbr.requisito: "Com o modificador MD-1, a parte requerente declara na ficha se fornece levantamento das condições existentes (fase F0), com método, data, precisão e cobertura, ou se o levantamento faz parte do objeto contratado. Sem levantamento declarado, a parte fornecedora líder não responde por divergência entre o existente e o modelado."
@@ -5979,6 +6036,7 @@ Ontologia:
           bimbr.natureza: "C"
           bimbr.responsável: "[ PR ]"
           bimbr.verificar: "[ T ]"
+          é.quando.aplica: "IDS_NACIONAL_Aplica_OB_06"
           quando.aplica: "Objeto OB-6."
           bimbr.ativo: "Não"
           bimbr.requisito: "No objeto OB-6, a ficha de aplicabilidade e os Apêndices A a D, G e H estão completos no anteprojeto (contratação integrada) ou no projeto básico (contratação semi-integrada) que integra o edital, porque a parte fornecedora líder os usa para precificar o projeto que ainda vai elaborar. Alteração posterior desses apêndices é alteração do objeto."
@@ -5992,6 +6050,7 @@ Ontologia:
           bimbr.natureza: "C"
           bimbr.responsável: "[ PR : PFL ]"
           bimbr.verificar: "[ G : T ]"
+          é.quando.aplica: "IDS_NACIONAL_Aplica_OB_01"
           quando.aplica: "Objeto OB-1 ou levantamento incluído em outro objeto."
           bimbr.ativo: "Não"
           bimbr.requisito: "No objeto OB-1, ou quando o levantamento integrar outro objeto, a ficha declara a precisão exigida [A2.06 precisão posicional e dimensional], a cobertura [A2.07 o que se levanta: envoltória, interiores, redes, terreno] e o método admitido [A2.08 topografia, varredura a laser, fotogrametria, cadastro]. O produto é o modelo do existente conforme o capítulo 6 e o Apêndice C (fase F0), acompanhado de relatório de precisão e de proveniência; elementos não levantados são declarados como tal, e não inferidos."
@@ -6005,6 +6064,7 @@ Ontologia:
           bimbr.natureza: "C"
           bimbr.responsável: "[ PR : PFL ]"
           bimbr.verificar: "[ T ]"
+          é.quando.aplica: "IDS_NACIONAL_Aplica_OB_03"
           quando.aplica: "Objeto OB-3."
           bimbr.ativo: "Não"
           bimbr.requisito: "No objeto OB-3, a parte requerente declara os limites de alteração do projeto de referência [A2.09 o que pode e o que não pode ser alterado na adaptação]. A parte fornecedora líder registra toda alteração como revisão própria, com memorial de adaptação e registro de decisão, e responde pelo que alterou; o autor do projeto de referência permanece responsável pelo que não foi alterado. Elementos alterados recebem marcação declarada no Apêndice C do órgão. O modelo adaptado, em IFC e com o histórico das alterações, é devolvido a quem forneceu o projeto de referência e, quando houver, à mandatária, nos marcos do Apêndice D, para que a informação não se perca entre a referência, a adaptação, a execução e a análise."
@@ -6018,6 +6078,7 @@ Ontologia:
           bimbr.natureza: "C"
           bimbr.responsável: "[ PFL ]"
           bimbr.verificar: "[ A : G : T ]"
+          é.quando.aplica: "IDS_NACIONAL_Aplica_OB_05"
           quando.aplica: "Objeto OB-5."
           bimbr.ativo: "Não"
           bimbr.requisito: "No objeto OB-5, a parte fornecedora líder produz, antes da execução de cada frente e como primeiro marco do Apêndice D, o modelo de execução em IFC a partir do projeto licitado, conforme o capítulo 6 e o Apêndice C na fase F4. A parte fornecedora líder responde pela fidelidade do modelo ao projeto licitado; divergência encontrada é ocorrência (BCF) resolvida pela parte requerente antes da execução, e não decisão da parte fornecedora líder. O modelo de execução aceito é a base do como construído (capítulo 12)."
@@ -6031,6 +6092,7 @@ Ontologia:
           bimbr.natureza: "C"
           bimbr.responsável: "[ PFL ]"
           bimbr.verificar: "[ A : T ]"
+          é.quando.aplica: "IDS_NACIONAL_Aplica_OB_07"
           quando.aplica: "Objeto OB-7."
           bimbr.ativo: "Não"
           bimbr.requisito: "No objeto OB-7, o modelo do ativo fornecido (Apêndice H) ou produzido no início do contrato é a referência da operação. Cada intervenção que altere elemento, sistema ou espaço gera atualização do modelo e dos dados do Apêndice I, entregue no marco definido [A2.10 periodicidade ou evento de atualização] e aceita conforme o capítulo 11. No mesmo marco, a parte fornecedora líder confere por amostragem a correspondência entre o modelo, o sistema de manutenção do órgão e o ativo físico e corrige as divergências. A ABNT NBR ISO 19650-3 orienta o processo; a informação permanece do órgão e é entregue íntegra ao fim do contrato (RQ-12.07 e RQ-12.09)."
@@ -6044,6 +6106,7 @@ Ontologia:
           bimbr.natureza: "C"
           bimbr.responsável: "[ PFL ]"
           bimbr.verificar: "[ A : T ]"
+          é.quando.aplica: "IDS_NACIONAL_Aplica_OB_08"
           quando.aplica: "Objeto OB-8."
           bimbr.ativo: "Não"
           bimbr.requisito: "No objeto OB-8, o poder concedente é a parte requerente. A informação de projeto, obra e operação é mantida durante todo o prazo conforme este Anexo, com auditoria da informação [A2.11 periodicidade da auditoria] e reversão, ao fim do contrato ou nos marcos previstos, de todos os contêineres em formato aberto, com o modelo do ativo atualizado e legível sem software da concessionária. A reversão da informação é condição do encerramento."
@@ -6057,6 +6120,7 @@ Ontologia:
           bimbr.natureza: "C"
           bimbr.responsável: "[ PFL ]"
           bimbr.verificar: "[ T ]"
+          é.quando.aplica: "IDS_NACIONAL_Aplica_MD1"
           quando.aplica: "Modificador MD-1."
           bimbr.ativo: "Não"
           bimbr.requisito: "Com o modificador MD-1, elementos existentes mantidos, existentes a demolir e novos são distinguidos por propriedade declarada no Apêndice C do órgão [A2.12 propriedade e valores, por exemplo: Existente, Demolir, Novo], e o modelo do existente não é alterado além do levantado."
@@ -6070,6 +6134,7 @@ Ontologia:
           bimbr.natureza: "C"
           bimbr.responsável: "[ PR ]"
           bimbr.verificar: "[ G : T ]"
+          é.quando.aplica: "IDS_NACIONAL_Aplica_MD2"
           quando.aplica: "Modificador MD-2."
           bimbr.ativo: "Não"
           bimbr.requisito: "Com o modificador MD-2, a ficha designa quem federa os modelos dos lotes e mantém a origem comum [A2.13 parte requerente, gerenciadora (OB-9) ou lote líder]. Cada lote entrega conforme este Anexo e responde pelas interferências internas; interferências entre lotes são registradas como ocorrências do órgão e resolvidas por registro de decisão."
@@ -6083,6 +6148,7 @@ Ontologia:
           bimbr.natureza: "C"
           bimbr.responsável: "[ PR ]"
           bimbr.verificar: "[ T ]"
+          é.quando.aplica: "IDS_NACIONAL_Aplica_MD4"
           quando.aplica: "Modificador MD-4."
           bimbr.ativo: "Não"
           bimbr.requisito: "Com o modificador MD-4, a equipe própria do órgão assume as obrigações da parte fornecedora líder, inclusive o Plano de Execução BIM; a verificação e o aceite cabem a setor distinto do que produz. O Anexo é adotado por ato do órgão e vale como padrão interno. Não há medição para pagamento, recebimento contratual nem cessão de direitos: o aceite interno de cada fase e a entrega final (RQ-12.07) encerram a produção."
@@ -6096,6 +6162,7 @@ Ontologia:
           bimbr.natureza: "F"
           bimbr.responsável: "[ PR ]"
           bimbr.verificar: "[ T ]"
+          é.quando.aplica: "IDS_NACIONAL_Aplica_Sempre"
           quando.aplica: "Sempre."
           bimbr.ativo: "Sim"
           bimbr.requisito: "Antes de publicar o edital, a parte requerente declara na ficha de aplicabilidade as providências prévias que a habilitam a receber e verificar a informação: CDE operacional (RQ-8.01); equipe própria, financiador ou apoio contratado (OB-9) para as verificações A, G e T; procedimento de verificação definido e, convém, testado em modelo de exemplo; e capacitação da equipe de fiscalização na leitura de modelos e relatórios. Providência não atendida é registrada com prazo e responsável; a ausência de CDE operacional impede o recebimento da primeira entrega."
@@ -6109,7 +6176,8 @@ Ontologia:
           bimbr.natureza: "P"
           bimbr.responsável: "[ PR ]"
           bimbr.verificar: "[ T ]"
-          quando.aplica: "Sempre; valor na ficha (Apêndice A)."
+          é.quando.aplica: "IDS_NACIONAL_Aplica_Sempre-A"
+          quando.aplica: "Sempre - valor na ficha (Apêndice A)."
           bimbr.ativo: "Sim"
           bimbr.requisito: "A parte requerente seleciona na ficha de aplicabilidade os usos da lista nacional que se aplicam à contratação: [A2.14 usos selecionados U-01 a U-15]. Sempre que a contratação incluir produção de projeto, os usos U-03 a U-07 são obrigatórios nas fases abrangidas que correspondem ao momento de cada uso (seção 5.1). Essa regra é do próprio Anexo e está alinhada ao art. 4º do Decreto nº 10.306/2020."
 
@@ -6121,7 +6189,7 @@ Ontologia:
           bimbr.código: "RQ-5.02"
           bimbr.natureza: "F"
           bimbr.responsável: "[ PR ]"
-          bimbr.verificar: "null"
+          é.quando.aplica: "IDS_NACIONAL_Aplica_Sempre"
           quando.aplica: "Sempre."
           bimbr.ativo: "Sim"
           bimbr.requisito: "Uso não selecionado não gera requisito, não é avaliado e não pode fundamentar rejeição. Os requisitos do capítulo 6 aplicam-se independentemente dos usos selecionados."
@@ -6135,7 +6203,8 @@ Ontologia:
           bimbr.natureza: "P"
           bimbr.responsável: "[ PR ]"
           bimbr.verificar: "[ T ]"
-          quando.aplica: "Sempre; valor na ficha (Apêndice A)."
+          é.quando.aplica: "IDS_NACIONAL_Aplica_Sempre-A"
+          quando.aplica: "Sempre - valor na ficha (Apêndice A)."
           bimbr.ativo: "Sim"
           bimbr.requisito: "A parte requerente pode declarar usos adicionais [A2.15 usos adicionais do órgão, se houver], cada um com: nome; definição em uma frase; fases em que se aplica; resultado esperado; evidência de verificação; requisitos de informação que ativa no Apêndice C. Uso adicional sem esses seis itens não é exigível."
 
@@ -6148,6 +6217,7 @@ Ontologia:
           bimbr.natureza: "F"
           bimbr.responsável: "[ PR ]"
           bimbr.verificar: "[ T ]"
+          é.quando.aplica: "IDS_NACIONAL_Aplica_Sempre"
           quando.aplica: "Sempre."
           bimbr.ativo: "Sim"
           bimbr.requisito: "Cada uso selecionado tem, na matriz de requisitos (Apêndice B), a decisão que apoia (RQ-4.02), o resultado esperado, o marco em que o resultado é entregue e a evidência de verificação (Apêndice G). O resultado é o critério de aceite do uso; a ferramenta que o produz é escolha da parte fornecedora líder (seção 3.2)."
@@ -6161,6 +6231,7 @@ Ontologia:
           bimbr.natureza: "F"
           bimbr.responsável: "[ PR ]"
           bimbr.verificar: "[ T ]"
+          é.quando.aplica: "IDS_NACIONAL_Aplica_Sempre"
           quando.aplica: "Sempre."
           bimbr.ativo: "Sim"
           bimbr.requisito: "A inclusão de uso após a publicação do edital só é admitida por aditivo, com revisão dos Apêndices B, C, D e G e do preço, quando couber."
@@ -6174,7 +6245,8 @@ Ontologia:
           bimbr.natureza: "P"
           bimbr.responsável: "[ PFL ]"
           bimbr.verificar: "[ A ]"
-          quando.aplica: "Sempre; valor na ficha (Apêndice A)."
+          é.quando.aplica: "IDS_NACIONAL_Aplica_Sempre-A"
+          quando.aplica: "Sempre - valor na ficha (Apêndice A)."
           bimbr.ativo: "Sim"
           bimbr.requisito: "Os modelos devem ser entregues no formato IFC, conforme a ABNT NBR ISO 16739-1, no [A3.01 esquema IFC (hoje IFC4 ou IFC4X3_ADD2)] declarado na ficha de aplicabilidade, na versão vigente na data de publicação do edital, e confirmado no Plano de Execução BIM. O esquema declarado vale para toda a contratação; a mudança de esquema entre marcos é admitida quando prevista na ficha ou aprovada por registro de decisão (Apêndice J), com atualização do Plano de Execução BIM, do plano de entregas e do IDS aplicável, preservação das revisões anteriores e teste de que identificadores, propriedades e relações exigidos permanecem íntegros após a conversão."
 
@@ -6187,6 +6259,7 @@ Ontologia:
           bimbr.natureza: "F"
           bimbr.responsável: "[ PFL ]"
           bimbr.verificar: "[ A ]"
+          é.quando.aplica: "IDS_NACIONAL_Aplica_Sempre"
           quando.aplica: "Sempre."
           bimbr.ativo: "Sim"
           bimbr.requisito: "Cada arquivo IFC deve ser válido contra o esquema declarado (sem erros de sintaxe nem de estrutura) antes de ser submetido. Pode ser usado qualquer validador de esquema IFC — por exemplo, o serviço de validação da buildingSMART ou verificador equivalente — e o relatório acompanha a entrega."
@@ -6200,7 +6273,8 @@ Ontologia:
           bimbr.natureza: "P"
           bimbr.responsável: "[ PFL ]"
           bimbr.verificar: "[ T ]"
-          quando.aplica: "Sempre; valor na ficha (Apêndice A)."
+          é.quando.aplica: "IDS_NACIONAL_Aplica_Sempre-A"
+          quando.aplica: "Sempre - valor na ficha (Apêndice A)."
           bimbr.ativo: "Sim"
           bimbr.requisito: "Os modelos são entregues em um contêiner IFC por disciplina ou sistema, conforme a lista [A3.02 disciplinas e sistemas da contratação], contendo cada um apenas os elementos da sua disciplina. Subdivisão adicional (por edificação, bloco, zona ou fase) é admitida quando justificada no Plano de Execução BIM, mantidas a identificação do RQ-6.06, a origem comum, a ausência de duplicidade e a possibilidade de reunir e verificar os contêineres em conjunto."
 
@@ -6213,6 +6287,7 @@ Ontologia:
           bimbr.natureza: "F"
           bimbr.responsável: "[ PR ]"
           bimbr.verificar: "[ T ]"
+          é.quando.aplica: "IDS_NACIONAL_Aplica_Sempre"
           quando.aplica: "Sempre."
           bimbr.ativo: "Sim"
           bimbr.requisito: "Este Anexo não exige arquivos de autoria em formato nativo de software. Quando a parte requerente os requerer, o faz por requisito próprio do Termo de Referência, com justificativa formal (seção 3.2), sempre como complemento ao IFC e nunca em sua substituição; nesse caso, a versão do software acompanha o arquivo. A ausência de arquivo de autoria não afeta a verificação nem o aceite da informação, que se dão sobre o IFC."
@@ -6226,6 +6301,7 @@ Ontologia:
           bimbr.natureza: "F"
           bimbr.responsável: "[ PFL ]"
           bimbr.verificar: "[ T ]"
+          é.quando.aplica: "IDS_NACIONAL_Aplica_Sempre"
           quando.aplica: "Sempre."
           bimbr.ativo: "Sim"
           bimbr.requisito: "Os arquivos devem ser entregues sem senha, sem compactação proprietária e sem vínculo a arquivos externos não entregues. Os relatórios de verificação, coordenação e extração são entregues em formato legível sem software específico (PDF/A) e, quando registrarem ocorrências, também em BCF."
@@ -6239,7 +6315,8 @@ Ontologia:
           bimbr.natureza: "P"
           bimbr.responsável: "[ PFL ]"
           bimbr.verificar: "[ A : T ]"
-          quando.aplica: "Sempre; valor na ficha (Apêndice A)."
+          é.quando.aplica: "IDS_NACIONAL_Aplica_Sempre-A"
+          quando.aplica: "Sempre - valor na ficha (Apêndice A)."
           bimbr.ativo: "Sim"
           bimbr.requisito: "Conjunto mínimo de identificação, em cada contêiner IFC: na entidade IfcProject, o código do empreendimento em Name ([A3.03 código]), o nome em LongName e a fase em Phase, com o nome legível da fase abrangida (F0 a F7, por exemplo Projeto básico), sem concatenação de códigos; na entidade IfcSite, o endereço do empreendimento (país, UF, município, CEP, logradouro), no atributo SiteAddress (IfcPostalAddress) quando o esquema for IFC4 e no conjunto Pset_Address quando for IFC4X3_ADD2; na entidade IfcBuilding, o nome da edificação em LongName e o uso em Pset_BuildingCommon.OccupancyType; no esquema IFC4X3_ADD2, o tipo de intervenção em Pset_ProjectCommon.ProjectType (NEWBUILD, RENOVATION, MODIFICATION, REPAIR, OPERATIONMAINTENANCE); as partes requerente e fornecedora líder como atores (IfcActor com IfcOrganization, Identification = CNPJ), e, quando designados, o gestor e o fiscal do contrato e o responsável técnico de cada disciplina (IfcActor com IfcPerson, Identification = matrícula ou registro profissional, nunca CPF); o instrumento contratual (tipo e número) e o documento de responsabilidade técnica (ART ou RRT, com número) como IfcDocumentInformation associados ao IfcProject. A substituição do gestor ou do fiscal do contrato vale a partir da revisão seguinte de cada contêiner e não obriga a reemitir os já publicados. Sem código próprio do órgão, o código do empreendimento é o número do contrato ou, na falta dele, o do processo. Campo que não se aplica ao empreendimento fica vazio, sem N/A ou equivalente."
 
@@ -6252,6 +6329,7 @@ Ontologia:
           bimbr.natureza: "F"
           bimbr.responsável: "[ PFL ]"
           bimbr.verificar: "[ T ]"
+          é.quando.aplica: "IDS_NACIONAL_Aplica_Sempre"
           quando.aplica: "Sempre."
           bimbr.ativo: "Sim"
           bimbr.requisito: "As informações de identificação do empreendimento devem ser idênticas em todos os contêineres do mesmo empreendimento e iguais às do modelo de referência fornecido pela parte requerente, quando houver. Quando o empreendimento tiver identificador no Cadastro Integrado de Projetos de Investimento (CIPI, ObrasGov), esse identificador é registrado no IfcProject, na propriedade IdentificadorCIPI do conjunto de propriedades da contratação, e como metadado do empreendimento no CDE (RQ-8.06); ele não substitui o código do empreendimento nem identifica contêineres."
@@ -6265,7 +6343,8 @@ Ontologia:
           bimbr.natureza: "P"
           bimbr.responsável: "[ PFL ]"
           bimbr.verificar: "[ T ]"
-          quando.aplica: "Sempre; valor na ficha (Apêndice A)."
+          é.quando.aplica: "IDS_NACIONAL_Aplica_Sempre-A"
+          quando.aplica: "Sempre - valor na ficha (Apêndice A)."
           bimbr.ativo: "Sim"
           bimbr.requisito: "A identificação vive dentro do modelo. O nome do arquivo segue a regra de nomenclatura [A3.04 regra de nomenclatura do órgão ou conforme BEP] e não substitui os campos do RQ-6.06."
 
@@ -6278,6 +6357,7 @@ Ontologia:
           bimbr.natureza: "F"
           bimbr.responsável: "[ PFL ]"
           bimbr.verificar: "[ A ]"
+          é.quando.aplica: "IDS_NACIONAL_Aplica_Sempre"
           quando.aplica: "Sempre."
           bimbr.ativo: "Sim"
           bimbr.requisito: "Todo contêiner deve ter a hierarquia espacial IfcProject → IfcSite → IfcBuilding → IfcBuildingStorey, com um IfcSite por terreno e ao menos um IfcBuilding. Empreendimento com mais de uma edificação ou bloco pode usar um IfcBuilding para cada um ou um único IfcBuilding para o conjunto; a opção é declarada no Plano de Execução BIM e vale para todas as disciplinas. No segundo caso, o plano diz como cada bloco é identificado. Todo elemento físico deve estar contido em um pavimento (IfcBuildingStorey); elementos que atravessam pavimentos são contidos no pavimento em que se iniciam, e não são admitidos elementos fora da estrutura espacial."
@@ -6291,7 +6371,8 @@ Ontologia:
           bimbr.natureza: "P"
           bimbr.responsável: "[ PFL ]"
           bimbr.verificar: "[ A : T ]"
-          quando.aplica: "Sempre; valor na ficha (Apêndice A)."
+          é.quando.aplica: "IDS_NACIONAL_Aplica_Sempre-A"
+          quando.aplica: "Sempre - valor na ficha (Apêndice A)."
           bimbr.ativo: "Sim"
           bimbr.requisito: "Os pavimentos devem ter Name conforme a convenção [A3.05 convenção de nomes de pavimento], idêntico em todas as disciplinas, e Elevation com a cota real do pavimento."
 
@@ -6304,7 +6385,8 @@ Ontologia:
           bimbr.natureza: "P"
           bimbr.responsável: "[ PFL ]"
           bimbr.verificar: "[ A : T ]"
-          quando.aplica: "Sempre; valor na ficha (Apêndice A)."
+          é.quando.aplica: "IDS_NACIONAL_Aplica_Sempre-A"
+          quando.aplica: "Sempre - valor na ficha (Apêndice A)."
           bimbr.ativo: "Sim"
           bimbr.requisito: "Os ambientes devem ser modelados como IfcSpace, com: Name igual ao identificador único do ambiente no empreendimento (o número da planta); LongName igual à denominação; e o código de catálogo do tipo de ambiente do programa de necessidades registrado em ObjectType (local previsto pela ABNT NBR ISO 16739-1 para a categoria funcional do espaço) ou, quando o órgão já o mantiver como propriedade, na propriedade [A3.06 nome da propriedade de catálogo do órgão; sugestão CodigoAmbiente] do conjunto de propriedades da contratação, declarada na ficha de aplicabilidade. Referência: [A3.07 programa de necessidades e seu catálogo de ambientes]. Obrigatório nas fases indicadas no Apêndice C. Todo IfcSpace está contido em um pavimento e tem área e volume calculáveis a partir da geometria."
 
@@ -6317,7 +6399,8 @@ Ontologia:
           bimbr.natureza: "P"
           bimbr.responsável: "[ PFL ]"
           bimbr.verificar: "[ A : T ]"
-          quando.aplica: "Sempre; valor na ficha (Apêndice A)."
+          é.quando.aplica: "IDS_NACIONAL_Aplica_Sempre-A"
+          quando.aplica: "Sempre - valor na ficha (Apêndice A)."
           bimbr.ativo: "Sim"
           bimbr.requisito: "Todo elemento físico, todo IfcSpace e cada IfcBuilding recebem classificação pelo sistema de classificação da informação da construção declarado na ficha [A3.08 sistema de classificação adotado: nome e edição ou versão], nas tabelas que esse sistema destina, respectivamente, aos elementos da construção, aos espaços e aos tipos de edificação. A classificação é registrada como IfcClassificationReference (Identification = código; Name = termo) associada a IfcClassification com o nome e a edição do sistema, nas fases indicadas no Apêndice C. A correspondência entre entidade IFC, PredefinedType e classe do sistema adotado é fornecida pela parte requerente (Apêndice C, aba de correspondência, ou Apêndice H); código em propriedade de texto livre não vale como classificação."
 
@@ -6330,6 +6413,7 @@ Ontologia:
           bimbr.natureza: "F"
           bimbr.responsável: "[ PFL ]"
           bimbr.verificar: "[ T ]"
+          é.quando.aplica: "IDS_NACIONAL_Aplica_Sempre"
           quando.aplica: "Sempre."
           bimbr.ativo: "Sim"
           bimbr.requisito: "O código de classificação de cada elemento é o da tabela de correspondência fornecida pela parte requerente (RQ-6.12). Quando o sistema não detalhar o elemento, admite-se o código do nível superior disponível, registrado no Plano de Execução BIM; a lacuna do sistema não é não conformidade da parte fornecedora líder."
@@ -6343,6 +6427,7 @@ Ontologia:
           bimbr.natureza: "F"
           bimbr.responsável: "[ PFL ]"
           bimbr.verificar: "[ T ]"
+          é.quando.aplica: "IDS_NACIONAL_Aplica_Sempre"
           quando.aplica: "Sempre."
           bimbr.ativo: "Sim"
           bimbr.requisito: "O identificador global (GlobalId) de cada objeto deve permanecer o mesmo entre revisões do modelo enquanto o objeto for o mesmo. Um GlobalId novo só é admitido quando o objeto é de fato outro (substituído, dividido ou recriado), e a mudança consta do registro de revisão."
@@ -6356,7 +6441,8 @@ Ontologia:
           bimbr.natureza: "C"
           bimbr.responsável: "[ PFL ]"
           bimbr.verificar: "[ A ]"
-          quando.aplica: "Usos U-06, U-08, U-09 ou U-10 selecionados."
+          é.quando.aplica: "IDS_NACIONAL_Aplica_U_06-08-09-10"
+          quando.aplica: "Usos U-06-U-08-U-09 ou U-10 selecionados."
           bimbr.ativo: "Não"
           bimbr.requisito: "Quando a ficha de aplicabilidade ativar quantitativos, orçamento, planejamento ou medição, cada elemento físico deve ter o conjunto de propriedades [A3.09 nome do conjunto de propriedades da contratação, por exemplo SIGLA_Contratacao] — nome próprio do órgão, sem o prefixo Pset_, reservado pela ABNT NBR ISO 16739-1 aos conjuntos do esquema — com a propriedade CodigoEAP (texto), contendo o código do pacote da estrutura analítica [A3.10 referência da EAP] a que o elemento pertence. Um elemento pertence a um único pacote."
 
@@ -6369,6 +6455,7 @@ Ontologia:
           bimbr.natureza: "F"
           bimbr.responsável: "[ PR ]"
           bimbr.verificar: "[ T ]"
+          é.quando.aplica: "IDS_NACIONAL_Aplica_Sempre"
           quando.aplica: "Sempre."
           bimbr.ativo: "Sim"
           bimbr.requisito: "Propriedades exigidas pela parte requerente além do RQ-6.15 devem estar listadas na matriz de nível de informação necessária (Apêndice C), com nome, tipo de dado, unidade e fase. Propriedade não listada não é exigível. Propriedade que já exista na ABNT NBR ISO 16739-1 é exigida no seu conjunto de origem (Pset_ ou Qto_), com o nome exato da norma; propriedade própria da parte requerente vai a conjunto com nome próprio, sem os prefixos Pset_ e Qto_, reservados aos conjuntos do esquema, nem prefixo reservado a normas brasileiras, e com nome sem espaços, acentos ou caracteres especiais."
@@ -6382,7 +6469,8 @@ Ontologia:
           bimbr.natureza: "P"
           bimbr.responsável: "[ PFL ]"
           bimbr.verificar: "[ T ]"
-          quando.aplica: "Sempre; valor na ficha (Apêndice A)."
+          é.quando.aplica: "IDS_NACIONAL_Aplica_Sempre-A"
+          quando.aplica: "Sempre - valor na ficha (Apêndice A)."
           bimbr.ativo: "Sim"
           bimbr.requisito: "As unidades do projeto devem ser as do Sistema Internacional: comprimento em [A3.11 metro ou milímetro], área em metro quadrado, volume em metro cúbico, declaradas em IfcUnitAssignment e iguais em todos os contêineres."
 
@@ -6395,7 +6483,8 @@ Ontologia:
           bimbr.natureza: "P"
           bimbr.responsável: "[ PFL ]"
           bimbr.verificar: "[ G ]"
-          quando.aplica: "Sempre; valor na ficha (Apêndice A)."
+          é.quando.aplica: "IDS_NACIONAL_Aplica_Sempre-A"
+          quando.aplica: "Sempre - valor na ficha (Apêndice A)."
           bimbr.ativo: "Sim"
           bimbr.requisito: "Todos os contêineres do empreendimento compartilham a mesma origem e orientação de projeto. A parte requerente as define no inventário de recursos fornecidos (Apêndice H), por modelo de referência, levantamento topográfico, desenho ou texto que indique o ponto de origem, a cota de referência e a direção do norte. Na falta dessa definição, a parte fornecedora líder as fixa até a fase [A3.12 fase]. Em qualquer caso, ficam registradas no Plano de Execução BIM. A federação dos modelos não pode exigir deslocamento ou rotação."
 
@@ -6408,7 +6497,8 @@ Ontologia:
           bimbr.natureza: "P"
           bimbr.responsável: "[ PFL ]"
           bimbr.verificar: "[ A : T ]"
-          quando.aplica: "Sempre; valor na ficha (Apêndice A)."
+          é.quando.aplica: "IDS_NACIONAL_Aplica_Sempre-A"
+          quando.aplica: "Sempre - valor na ficha (Apêndice A)."
           bimbr.ativo: "Sim"
           bimbr.requisito: "O IfcSite deve conter as coordenadas geográficas do ponto de referência do terreno (RefLatitude, RefLongitude, RefElevation) no sistema geodésico SIRGAS 2000. Quando o esquema permitir, a correspondência entre a origem de projeto e o sistema de coordenadas projetadas deve ser registrada em IfcMapConversion e IfcProjectedCRS, com o código EPSG [A3.13 código EPSG da zona UTM]."
 
@@ -6421,6 +6511,7 @@ Ontologia:
           bimbr.natureza: "F"
           bimbr.responsável: "[ PFL ]"
           bimbr.verificar: "[ G : T ]"
+          é.quando.aplica: "IDS_NACIONAL_Aplica_Sempre"
           quando.aplica: "Sempre."
           bimbr.ativo: "Sim"
           bimbr.requisito: "Cada elemento usa a entidade IFC e, quando o esquema prevê, o tipo predefinido (PredefinedType) correspondentes à sua função: uma parede não é modelada como laje, uma porta não é modelada como mobiliário. Não são admitidos elementos duplicados (mesma geometria e posição em um mesmo contêiner ou entre contêineres de disciplinas diferentes), salvo elementos de referência declarados no Plano de Execução BIM."
@@ -6434,6 +6525,7 @@ Ontologia:
           bimbr.natureza: "F"
           bimbr.responsável: "[ PFL ]"
           bimbr.verificar: "[ A : T ]"
+          é.quando.aplica: "IDS_NACIONAL_Aplica_Sempre"
           quando.aplica: "Sempre."
           bimbr.ativo: "Sim"
           bimbr.requisito: "Elementos genéricos (IfcBuildingElementProxy e, no IFC4X3_ADD2, também IfcBuiltElement usado sem subtipo) só são admitidos quando o esquema não oferecer entidade adequada ao elemento. Cada uso é justificado e listado no Plano de Execução BIM, com a identificação dos elementos e a classificação, pelo sistema adotado, que supre a semântica ausente. O IDS lista os elementos genéricos do modelo; a parte requerente confere essa lista com o Plano de Execução BIM, e elemento genérico não listado é não conformidade."
@@ -6447,7 +6539,8 @@ Ontologia:
           bimbr.natureza: "P"
           bimbr.responsável: "[ PR ]"
           bimbr.verificar: "[ T ]"
-          quando.aplica: "Sempre; valor na ficha (Apêndice A)."
+          é.quando.aplica: "IDS_NACIONAL_Aplica_Sempre-A"
+          quando.aplica: "Sempre - valor na ficha (Apêndice A)."
           bimbr.ativo: "Sim"
           bimbr.requisito: "Cada fase abrangida pela contratação (RQ-1.02) tem um marco de aceite de fase, no qual a totalidade da informação daquela fase é submetida para a decisão correspondente do RQ-4.02. A parte requerente pode fixar marcos intermediários [A2.16 marcos intermediários, se houver], declarados no plano de entregas (Apêndice D) antes do edital."
 
@@ -6460,6 +6553,7 @@ Ontologia:
           bimbr.natureza: "F"
           bimbr.responsável: "[ PR : PFL ]"
           bimbr.verificar: "[ T ]"
+          é.quando.aplica: "IDS_NACIONAL_Aplica_Sempre"
           quando.aplica: "Sempre."
           bimbr.ativo: "Sim"
           bimbr.requisito: "O plano de entregas (Apêndice D) lista, para cada marco: os contêineres a entregar; a disciplina ou sistema; o formato (RQ-6.01); a fase (RQ-6.06); a parte responsável; o estado esperado no CDE após o aceite; as dependências entre contêineres; e a referência aos critérios de verificação (Apêndice G). O plano é preenchido pela parte requerente antes do edital e detalhado pela parte fornecedora líder no Plano de Execução BIM sem alterar marcos nem conteúdo."
@@ -6473,6 +6567,7 @@ Ontologia:
           bimbr.natureza: "F"
           bimbr.responsável: "[ PFL ]"
           bimbr.verificar: "[ T ]"
+          é.quando.aplica: "IDS_NACIONAL_Aplica_Sempre"
           quando.aplica: "Sempre."
           bimbr.ativo: "Sim"
           bimbr.requisito: "A entrega em cada marco é um pacote fechado: todos os contêineres listados para o marco, submetidos juntos no CDE, acompanhados dos relatórios de autoverificação (RQ-11.05) e de uma lista de conteúdo. Pacote com contêiner faltante ou relatório ausente não é recebido para verificação e o prazo de análise não se inicia."
@@ -6486,6 +6581,7 @@ Ontologia:
           bimbr.natureza: "F"
           bimbr.responsável: "[ PFL ]"
           bimbr.verificar: "[ A : G : T ]"
+          é.quando.aplica: "IDS_NACIONAL_Aplica_Sempre"
           quando.aplica: "Sempre."
           bimbr.ativo: "Sim"
           bimbr.requisito: "O pacote de um marco de projeto contém, no mínimo: um contêiner IFC por disciplina (RQ-6.03); o modelo federado ou a instrução de federação (origem comum, RQ-6.18); o relatório de verificação IDS; o relatório de coordenação com as ocorrências BCF quando houver mais de uma disciplina; e os documentos derivados listados no Apêndice D para a fase (memoriais, quantitativos, orçamento, cronograma, conforme os usos selecionados)."
@@ -6499,6 +6595,7 @@ Ontologia:
           bimbr.natureza: "F"
           bimbr.responsável: "[ PR ]"
           bimbr.verificar: "[ T ]"
+          é.quando.aplica: "IDS_NACIONAL_Aplica_Sempre"
           quando.aplica: "Sempre."
           bimbr.ativo: "Sim"
           bimbr.requisito: "A parte requerente estabelece no Termo de Referência o prazo de análise de cada pacote e o prazo de reapresentação (RQ-11.10), por marco e proporcionais ao tamanho do pacote. Alteração de marco, de conteúdo de pacote ou de prazo após a assinatura é registrada em registro de decisão (RQ-11.12) e refletida no Apêndice D e no Plano de Execução BIM, com nova revisão publicada no CDE."
@@ -6512,7 +6609,8 @@ Ontologia:
           bimbr.natureza: "P"
           bimbr.responsável: "[ PR ]"
           bimbr.verificar: "[ T ]"
-          quando.aplica: "Sempre; valor na ficha (Apêndice A)."
+          é.quando.aplica: "IDS_NACIONAL_Aplica_Sempre-A"
+          quando.aplica: "Sempre - valor na ficha (Apêndice A)."
           bimbr.ativo: "Sim"
           bimbr.requisito: "A matriz de nível de informação necessária (Apêndice C) é a única fonte do que cada objeto deve conter em cada fase, em informação geométrica, alfanumérica e documentação, conforme a ISO 7817-1. A parte requerente adota a tabela nacional mínima e a amplia em [A2.17 ampliações do órgão ao Apêndice C, se houver]; não pode reduzi-la. A única exceção é a dispensa de um item para um marco específico, quando a fase não permitir produzi-lo (por exemplo, dado de fabricante antes da especificação do produto), por registro de decisão (RQ-11.12) que identifique o item e o marco."
 
@@ -6525,6 +6623,7 @@ Ontologia:
           bimbr.natureza: "F"
           bimbr.responsável: "[ PR ]"
           bimbr.verificar: "null"
+          é.quando.aplica: "IDS_NACIONAL_Aplica_Sempre"
           quando.aplica: "Sempre."
           bimbr.ativo: "Sim"
           bimbr.requisito: "Informação não exigida no Apêndice C para a fase não é avaliada e sua ausência não constitui não conformidade. Informação além da exigida é admitida, mas não pode contradizer a exigida nem comprometer a legibilidade do contêiner."
@@ -6538,6 +6637,7 @@ Ontologia:
           bimbr.natureza: "F"
           bimbr.responsável: "[ PFL ]"
           bimbr.verificar: "[ A : T ]"
+          é.quando.aplica: "IDS_NACIONAL_Aplica_Sempre"
           quando.aplica: "Sempre."
           bimbr.ativo: "Sim"
           bimbr.requisito: "A informação exigida em uma fase é mantida e atualizada nas fases seguintes: o pacote de uma fase contém a informação das fases anteriores abrangidas, na versão vigente, de modo que o modelo de cada fase seja completo por si. Isso não significa copiar todo o acervo para a operação: o que passa à fase F7 é o que o Apêndice I seleciona, com rastreabilidade ao acervo preservado (RQ-12.08)."
@@ -6551,6 +6651,7 @@ Ontologia:
           bimbr.natureza: "F"
           bimbr.responsável: "[ PFL ]"
           bimbr.verificar: "[ T ]"
+          é.quando.aplica: "IDS_NACIONAL_Aplica_Sempre"
           quando.aplica: "Sempre."
           bimbr.ativo: "Sim"
           bimbr.requisito: "Os documentos derivados (desenhos, memoriais, planilhas, relatórios, imagens e vistas) são contêineres do plano de entregas, com a mesma fase e revisão do modelo de que derivam. Os desenhos seguem as normas brasileiras de representação da disciplina (para arquitetura, ABNT NBR 6492). Divergência entre documento derivado e modelo é não conformidade do critério de consistência (RQ-11.06)."
@@ -6564,6 +6665,7 @@ Ontologia:
           bimbr.natureza: "C"
           bimbr.responsável: "[ PFL ]"
           bimbr.verificar: "[ T ]"
+          é.quando.aplica: "IDS_NACIONAL_Aplica_U_14"
           quando.aplica: "Uso U-14 selecionado."
           bimbr.ativo: "Não"
           bimbr.requisito: "Quando o uso U-14 for selecionado, a parte fornecedora líder entrega, junto com o modelo de cada fase abrangida, um registro dos riscos à saúde e à segurança que permanecem para a execução, a operação e a manutenção, estruturado conforme a ABNT NBR ISO 19650-6. Cada risco é vinculado ao elemento ou ao espaço do modelo (GlobalId), e o registro é atualizado no como construído e entregue a quem opera (Apêndice I)."
@@ -6577,7 +6679,8 @@ Ontologia:
           bimbr.natureza: "P"
           bimbr.responsável: "[ PR ]"
           bimbr.verificar: "[ T ]"
-          quando.aplica: "Sempre; valor na ficha (Apêndice A)."
+          é.quando.aplica: "IDS_NACIONAL_Aplica_Sempre-A"
+          quando.aplica: "Sempre - valor na ficha (Apêndice A)."
           bimbr.ativo: "Sim"
           bimbr.requisito: "O CDE da contratação é fornecido e administrado por [A2.18 parte requerente (padrão) ou parte fornecedora líder, com as condições de acesso e de entrega do acervo]. A administração inclui a criação de credenciais, a definição de permissões e a guarda da trilha de auditoria. A verificação e o aceite ocorrem exclusivamente no CDE da contratação; o CDE interno da parte fornecedora líder, quando existir, serve à produção e não é usado pela parte requerente para fiscalizar. Quando o CDE da contratação for fornecido pela parte fornecedora líder, a mudança de estado para Publicado e Arquivado cabe à parte requerente, a trilha de auditoria e a exportação do acervo (RQ-8.07, RQ-8.13) são conferidas pela parte requerente a cada marco, e o acesso do órgão não cessa com o contrato antes da entrega final."
 
@@ -6590,6 +6693,7 @@ Ontologia:
           bimbr.natureza: "F"
           bimbr.responsável: "[ PR ]"
           bimbr.verificar: "[ T ]"
+          é.quando.aplica: "IDS_NACIONAL_Aplica_Sempre"
           quando.aplica: "Sempre."
           bimbr.ativo: "Sim"
           bimbr.requisito: "A solução adotada deve ser proporcional ao porte da contratação. Plataforma dedicada ou repositório controlado são admitidos, desde que garantam: estados da informação (RQ-8.04), permissões por papel (RQ-8.07), preservação de revisões (RQ-8.08) e trilha de auditoria (RQ-8.07). A solução é declarada na ficha de aplicabilidade e confirmada no Plano de Execução BIM."
@@ -6603,6 +6707,7 @@ Ontologia:
           bimbr.natureza: "F"
           bimbr.responsável: "[ PR : PFL ]"
           bimbr.verificar: "[ T ]"
+          é.quando.aplica: "IDS_NACIONAL_Aplica_Sempre"
           quando.aplica: "Sempre."
           bimbr.ativo: "Sim"
           bimbr.requisito: "Toda entrega formal de contêiner de informação ocorre no CDE. Contêiner enviado por outro meio (correio eletrônico, mídia física, link avulso) não é considerado entregue para fins de prazo, verificação, aceite ou medição."
@@ -6616,7 +6721,8 @@ Ontologia:
           bimbr.natureza: "P"
           bimbr.responsável: "[ PR ]"
           bimbr.verificar: "[ T ]"
-          quando.aplica: "Sempre; valor na ficha (Apêndice A)."
+          é.quando.aplica: "IDS_NACIONAL_Aplica_Sempre-A"
+          quando.aplica: "Sempre - valor na ficha (Apêndice A)."
           bimbr.ativo: "Sim"
           bimbr.requisito: "O CDE da contratação opera com os quatro estados da informação da ABNT NBR ISO 19650-1 e da ABNT PR 1015: Em andamento (E), Compartilhado (C), Publicado (P) e Arquivado (A). Quando a plataforma usar rótulos próprios, a parte requerente declara na ficha de aplicabilidade a correspondência de cada rótulo com esses quatro estados [A2.19 correspondência dos rótulos da plataforma; estações internas de verificação, se houver]. Estações internas de verificação, se existirem, são subdivisões do estado Compartilhado e não criam estado novo. Cada contêiner tem, a qualquer momento, um único estado."
 
@@ -6629,6 +6735,7 @@ Ontologia:
           bimbr.natureza: "F"
           bimbr.responsável: "[ PR : PFL ]"
           bimbr.verificar: "[ T ]"
+          é.quando.aplica: "IDS_NACIONAL_Aplica_Sempre"
           quando.aplica: "Sempre."
           bimbr.ativo: "Sim"
           bimbr.requisito: "Transições: de Em andamento para Compartilhado, pela parte fornecedora líder, após a autoverificação e a autorização da submissão do RQ-11.05 (ABNT NBR ISO 19650-2, 5.7.2 e 5.7.3); de Compartilhado para Publicado, apenas pela parte requerente, no ato de aceite do RQ-11.11; para Arquivado, quando uma revisão posterior do mesmo contêiner for publicada ou ao encerramento (capítulo 12). Contêiner devolvido como não conforme retorna a Em andamento, com o resultado da verificação registrado no CDE, e é reapresentado como nova revisão (ABNT NBR ISO 19650-2, 5.7.4). O estado é um metadado do contêiner no CDE; quando a plataforma não tiver esse recurso, admite-se indicar o estado pela pasta, desde que o histórico da plataforma registre cada mudança (quem, quando e de qual estado para qual)."
@@ -6642,7 +6749,8 @@ Ontologia:
           bimbr.natureza: "P"
           bimbr.responsável: "[ PFL ]"
           bimbr.verificar: "[ T ]"
-          quando.aplica: "Sempre; valor na ficha (Apêndice A)."
+          é.quando.aplica: "IDS_NACIONAL_Aplica_Sempre-A"
+          quando.aplica: "Sempre - valor na ficha (Apêndice A)."
           bimbr.ativo: "Sim"
           bimbr.requisito: "Cada contêiner no CDE carrega, no mínimo, os metadados: estado; finalidade da emissão, que corresponde ao código de estado da ABNT NBR ISO 19650-1 (para informação, para coordenação, para aprovação, para execução, como construído); revisão; fase (mesma lista da seção 4.4); disciplina ou sistema (mesma lista do RQ-6.03); autor; data de submissão; e, quando aceito, data e responsável pelo aceite. O empreendimento carrega, como metadados de nível superior, o código do empreendimento, o tipo e o número do instrumento contratual e, quando houver, o identificador CIPI (RQ-6.07). A regra de nomenclatura de arquivos [A2.20 regra de nomenclatura de arquivos: a mesma do A3.04] é complementar e não dispensa os metadados; o nome do contêiner é estável ao longo da contratação, e a revisão é registrada como metadado, não no nome. Quando a plataforma não tiver campos de metadados, eles são registrados em lista de entregas mantida no próprio CDE, e a revisão pode constar do nome do arquivo."
 
@@ -6655,6 +6763,7 @@ Ontologia:
           bimbr.natureza: "F"
           bimbr.responsável: "[ PR ]"
           bimbr.verificar: "[ T ]"
+          é.quando.aplica: "IDS_NACIONAL_Aplica_Sempre"
           quando.aplica: "Sempre."
           bimbr.ativo: "Sim"
           bimbr.requisito: "O acesso ao CDE é concedido por papel (seção 4.1; RQ-11.01 e RQ-11.02), com credencial nominal por pessoa; credenciais compartilhadas não são admitidas, e a relação de papéis e permissões consta do Plano de Execução BIM. Órgãos de controle interno e externo recebem, a pedido e sem ônus, perfil de leitura sobre todo o acervo e a trilha de auditoria, inclusive quando o CDE não for da parte requerente. O CDE mantém trilha de auditoria de todas as ações sobre contêineres (envio, mudança de estado, download, exclusão lógica), com identificação de quem, o quê e quando, exportável em formato aberto a pedido de qualquer das partes."
@@ -6668,6 +6777,7 @@ Ontologia:
           bimbr.natureza: "F"
           bimbr.responsável: "[ PR : PFL ]"
           bimbr.verificar: "[ T ]"
+          é.quando.aplica: "IDS_NACIONAL_Aplica_Sempre"
           quando.aplica: "Sempre."
           bimbr.ativo: "Sim"
           bimbr.requisito: "Qualquer alteração em contêiner Compartilhado ou Publicado gera nova revisão. As revisões anteriores são preservadas, sem sobrescrita nem exclusão, e a sequência de revisões fica visível no CDE."
@@ -6681,6 +6791,7 @@ Ontologia:
           bimbr.natureza: "F"
           bimbr.responsável: "[ PR : PFL ]"
           bimbr.verificar: "[ T ]"
+          é.quando.aplica: "IDS_NACIONAL_Aplica_Sempre"
           quando.aplica: "Sempre."
           bimbr.ativo: "Sim"
           bimbr.requisito: "Ocorrências sobre os modelos (interferências, dúvidas, pendências, não conformidades da verificação automatizada (A) ou geométrica (G)) são registradas em formato BCF, referenciando o GlobalId dos elementos envolvidos, o contêiner e a revisão. O modelo não é retransmitido a cada ocorrência."
@@ -6694,6 +6805,7 @@ Ontologia:
           bimbr.natureza: "F"
           bimbr.responsável: "[ PR ]"
           bimbr.verificar: "[ T ]"
+          é.quando.aplica: "IDS_NACIONAL_Aplica_Sempre"
           quando.aplica: "Sempre."
           bimbr.ativo: "Sim"
           bimbr.requisito: "Comunicações formais que produzam efeito contratual (aprovação, devolução, aceite, alteração de prazo ou escopo) são registradas no CDE e no processo administrativo, com referência cruzada entre os dois registros."
@@ -6707,6 +6819,7 @@ Ontologia:
           bimbr.natureza: "F"
           bimbr.responsável: "[ PR : PFL ]"
           bimbr.verificar: "[ T ]"
+          é.quando.aplica: "IDS_NACIONAL_Aplica_Sempre"
           quando.aplica: "Sempre."
           bimbr.ativo: "Sim"
           bimbr.requisito: "Cada ocorrência BCF tem um responsável, um prazo e um estado (aberta, em tratamento, resolvida, fechada). O fechamento é ato de quem abriu a ocorrência ou da parte requerente."
@@ -6720,7 +6833,8 @@ Ontologia:
           bimbr.natureza: "P"
           bimbr.responsável: "[ PR ]"
           bimbr.verificar: "[ T ]"
-          quando.aplica: "Sempre; valor na ficha (Apêndice A)."
+          é.quando.aplica: "IDS_NACIONAL_Aplica_Sempre-A"
+          quando.aplica: "Sempre - valor na ficha (Apêndice A)."
           bimbr.ativo: "Sim"
           bimbr.requisito: "O administrador do CDE mantém cópia de segurança do acervo com periodicidade [A2.21 periodicidade] e plano de continuidade em caso de indisponibilidade da plataforma, e declara na ficha [A2.22 localização da hospedagem dos dados e regime de transferência internacional, conforme a Lei nº 13.709/2018]. A parte requerente avalia, de forma proporcional e conforme a ABNT NBR ISO 19650-5, se o empreendimento contém informação sensível (segurança pública, instalações críticas) e, em caso positivo, declara na ficha de aplicabilidade as restrições de acesso e de compartilhamento. Dados pessoais são tratados conforme a Lei nº 13.709/2018 (LGPD)."
 
@@ -6733,6 +6847,7 @@ Ontologia:
           bimbr.natureza: "F"
           bimbr.responsável: "[ PR : PFL ]"
           bimbr.verificar: "[ T ]"
+          é.quando.aplica: "IDS_NACIONAL_Aplica_Sempre"
           quando.aplica: "Sempre."
           bimbr.ativo: "Sim"
           bimbr.requisito: "Ao encerramento do contrato, ou quando a parte requerente solicitar, o acervo completo do CDE é exportado em formatos abertos — contêineres em todas as revisões, metadados, ocorrências BCF e trilha de auditoria — e migrado para o repositório institucional da parte requerente preservando os metadados do RQ-8.06 e a relação entre revisões. A exportação integra a entrega final (RQ-12.07)."
@@ -6746,6 +6861,7 @@ Ontologia:
           bimbr.natureza: "C"
           bimbr.responsável: "[ PFL ]"
           bimbr.verificar: "[ T ]"
+          é.quando.aplica: "IDS_NACIONAL_Aplica_BEP"
           quando.aplica: "Ficha exige BEP pré-contratual."
           bimbr.ativo: "Ver ficha"
           bimbr.requisito: "Quando a ficha de aplicabilidade o exigir [A2.23 BEP pré-contratual exigido na proposta: sim / não], a proponente apresenta com a proposta o Plano de Execução BIM pré-contratual, com: abordagem para atender ao Anexo; equipe proposta e funções; capacidade e experiência em BIM; plano de mobilização; riscos identificados para a entrega da informação. Serve à análise de capacidade e ao entendimento dos requisitos (ABNT NBR ISO 19650-2, 5.3.2); só é pontuado se o edital assim dispuser, nos limites da Lei nº 14.133/2021."
@@ -6759,7 +6875,8 @@ Ontologia:
           bimbr.natureza: "P"
           bimbr.responsável: "[ PFL ]"
           bimbr.verificar: "[ T ]"
-          quando.aplica: "Sempre; valor na ficha (Apêndice A)."
+          é.quando.aplica: "IDS_NACIONAL_Aplica_Sempre-A"
+          quando.aplica: "Sempre - valor na ficha (Apêndice A)."
           bimbr.ativo: "Sim"
           bimbr.requisito: "Sempre que a contratação incluir produção de informação em BIM, a parte fornecedora líder entrega o Plano de Execução BIM pós-contratual no prazo fixado no Termo de Referência [A2.24 prazo de entrega do BEP], após a reunião de partida e antes da primeira entrega. O plano é aprovado pela parte requerente antes da primeira submissão; entrega feita sem BEP aprovado não é recebida."
 
@@ -6772,6 +6889,7 @@ Ontologia:
           bimbr.natureza: "F"
           bimbr.responsável: "[ PFL ]"
           bimbr.verificar: "[ T ]"
+          é.quando.aplica: "IDS_NACIONAL_Aplica_Sempre"
           quando.aplica: "Sempre."
           bimbr.ativo: "Sim"
           bimbr.requisito: "Conteúdo mínimo do BEP pós-contratual (modelo no Apêndice E): identificação do contrato e do empreendimento (RQ-6.06); usos selecionados e resultados (cap. 5); equipe, com o responsável técnico de cada disciplina e o coordenador BIM (RQ-11.02); matriz de responsabilidades por contêiner; softwares e versões que a equipe usará e esquema IFC declarado (RQ-6.01), como informação, sem gerar requisito; origem de projeto e georreferenciamento (RQ-6.18, 6.19); plano de entregas detalhado por equipe, coerente com o Apêndice D; rotina de coordenação, federação e autoverificação (RQ-11.05); uso do CDE (cap. 8) e nomenclatura (RQ-6.08); riscos para a entrega da informação e respostas (ABNT NBR ISO 19650-2, 5.3.6); gestão de mudanças do próprio plano; treinamento previsto. A parte fornecedora líder declara no BEP os objetos, bibliotecas e componentes de terceiros com restrição de licença ou de uso; a entrega em IFC não pode depender deles para ser lida, verificada ou atualizada."
@@ -6785,6 +6903,7 @@ Ontologia:
           bimbr.natureza: "F"
           bimbr.responsável: "[ PR ]"
           bimbr.verificar: "[ T ]"
+          é.quando.aplica: "IDS_NACIONAL_Aplica_Sempre"
           quando.aplica: "Sempre."
           bimbr.ativo: "Sim"
           bimbr.requisito: "O BEP não altera, reduz nem condiciona requisito deste Anexo ou dos apêndices preenchidos. Onde o BEP divergir, prevalece o Anexo (RQ-1.03). A aprovação do BEP pela parte requerente não convalida divergência."
@@ -6798,6 +6917,7 @@ Ontologia:
           bimbr.natureza: "F"
           bimbr.responsável: "[ PFL ]"
           bimbr.verificar: "[ T ]"
+          é.quando.aplica: "IDS_NACIONAL_Aplica_Sempre"
           quando.aplica: "Sempre."
           bimbr.ativo: "Sim"
           bimbr.requisito: "O BEP é atualizado sempre que mudar equipe, ferramenta, marco ou método relevante, com nova revisão publicada no CDE e comunicada à parte requerente. Mudança que afete marco ou conteúdo de pacote exige registro de decisão (RQ-11.12)."
@@ -6811,6 +6931,7 @@ Ontologia:
           bimbr.natureza: "F"
           bimbr.responsável: "[ PFL ]"
           bimbr.verificar: "[ T ]"
+          é.quando.aplica: "IDS_NACIONAL_Aplica_Sempre"
           quando.aplica: "Sempre."
           bimbr.ativo: "Sim"
           bimbr.requisito: "A equipe da parte fornecedora líder inclui profissionais habilitados nas disciplinas do objeto, com ART ou RRT, e experiência em produção de informação em BIM demonstrada no BEP (Decreto nº 10.306/2020, art. 6º, VII e § 2º). A qualificação técnica exigível na licitação é a do edital, nos termos do art. 67 da Lei nº 14.133/2021; o BEP não a substitui nem a amplia."
@@ -6824,6 +6945,7 @@ Ontologia:
           bimbr.natureza: "C"
           bimbr.responsável: "[ PFL ]"
           bimbr.verificar: "[ T ]"
+          é.quando.aplica: "IDS_NACIONAL_Aplica_CDE"
           quando.aplica: "CDE fornecido pela parte fornecedora líder ou treinamento exigido na ficha."
           bimbr.ativo: "Ver ficha"
           bimbr.requisito: "Quando o CDE da contratação for fornecido pela parte fornecedora líder (RQ-8.01), ou quando a ficha o exigir [A2.25 treinamento da equipe do órgão: não exigido / exigido, com carga mínima], a parte fornecedora líder treina a equipe da parte requerente, sem ônus, no acesso ao CDE, na leitura dos modelos em visualizador de IFC e na leitura dos relatórios de verificação, com carga e momento definidos no BEP. O treinamento não inclui software de autoria."
@@ -6837,6 +6959,7 @@ Ontologia:
           bimbr.natureza: "F"
           bimbr.responsável: "[ PR ]"
           bimbr.verificar: "[ T ]"
+          é.quando.aplica: "IDS_NACIONAL_Aplica_Sempre"
           quando.aplica: "Sempre."
           bimbr.ativo: "Sim"
           bimbr.requisito: "A parte requerente realiza reunião de partida com a parte fornecedora líder após a assinatura, com pauta mínima: leitura conjunta da ficha de aplicabilidade e dos apêndices preenchidos; entrega dos recursos do Apêndice H; acesso ao CDE; calendário de marcos; prazo e conteúdo do BEP. A ata é o primeiro registro publicado no CDE."
@@ -6850,6 +6973,7 @@ Ontologia:
           bimbr.natureza: "F"
           bimbr.responsável: "[ PFL ]"
           bimbr.verificar: "[ A : T ]"
+          é.quando.aplica: "IDS_NACIONAL_Aplica_Sempre"
           quando.aplica: "Sempre."
           bimbr.ativo: "Sim"
           bimbr.requisito: "Antes da primeira entrega, a parte fornecedora líder executa teste de interoperabilidade: exporta amostra de cada disciplina em IFC no esquema declarado, com classificação, espaços e propriedades da contratação; executa o IDS do Anexo; submete no CDE com os metadados do RQ-8.06. O relatório do teste integra o BEP aprovado. Quando uma informação exigida não passar ao IFC, o relatório indica a causa (limitação da ferramenta, erro de configuração da exportação ou falta de classe adequada no esquema) e o tratamento adotado. Falha no teste é corrigida antes da primeira entrega, sem prorrogar marco."
@@ -6863,6 +6987,7 @@ Ontologia:
           bimbr.natureza: "F"
           bimbr.responsável: "[ PFL : PR ]"
           bimbr.verificar: "[ T ]"
+          é.quando.aplica: "IDS_NACIONAL_Aplica_Sempre"
           quando.aplica: "Sempre."
           bimbr.ativo: "Sim"
           bimbr.requisito: "Os recursos fornecidos pela parte requerente e declarados verificados no Apêndice H (modelo de referência, bibliotecas com classificação e propriedades da contratação, modelos de documento) devem ser usados como fornecidos. A parte fornecedora líder comunica, na mobilização, inconsistência encontrada neles; a correção é da parte requerente e registrada em registro de decisão."
@@ -6876,7 +7001,7 @@ Ontologia:
           bimbr.disciplina: "Comum"
           bimbr.objeto: "Edificação"
           entidade.ifc: "IfcBuilding"
-          tipo.ifc: "—"
+          tipo.ifc: "[ — ]"
           descrição: "Classe de tipo de edificação (tabela de edificações do sistema adotado) — um código por edificação"
           código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
           bimbr.tabela.do.sistema: "Tipos de edificação"
@@ -6890,7 +7015,7 @@ Ontologia:
           bimbr.disciplina: "Comum"
           bimbr.objeto: "Ambiente"
           entidade.ifc: "IfcSpace"
-          tipo.ifc: "—"
+          tipo.ifc: "[ — ]"
           descrição: "Classe de espaço (tabela de espaços do sistema adotado)"
           código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
           bimbr.tabela.do.sistema: "Espaços"
@@ -6918,7 +7043,7 @@ Ontologia:
           bimbr.disciplina: "Arquitetura"
           bimbr.objeto: "Porta"
           entidade.ifc: "IfcDoor"
-          tipo.ifc: "DOOR"
+          tipo.ifc: "[ DOOR ]"
           descrição: "Portas"
           código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
           bimbr.tabela.do.sistema: "Elementos da construção"
@@ -6932,7 +7057,7 @@ Ontologia:
           bimbr.disciplina: "Arquitetura"
           bimbr.objeto: "Janela"
           entidade.ifc: "IfcWindow"
-          tipo.ifc: "WINDOW"
+          tipo.ifc: "[ WINDOW ]"
           descrição: "Janelas"
           código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
           bimbr.tabela.do.sistema: "Elementos da construção"
@@ -6946,7 +7071,7 @@ Ontologia:
           bimbr.disciplina: "Arquitetura"
           bimbr.objeto: "Revestimento de piso"
           entidade.ifc: "IfcCovering"
-          tipo.ifc: "FLOORING"
+          tipo.ifc: "[ FLOORING ]"
           descrição: "Revestimento de piso"
           código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
           bimbr.tabela.do.sistema: "Elementos da construção"
@@ -6960,7 +7085,7 @@ Ontologia:
           bimbr.disciplina: "Arquitetura"
           bimbr.objeto: "Forro"
           entidade.ifc: "IfcCovering"
-          tipo.ifc: "CEILING"
+          tipo.ifc: "[ CEILING ]"
           descrição: "Forros"
           código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
           bimbr.tabela.do.sistema: "Elementos da construção"
@@ -6974,7 +7099,7 @@ Ontologia:
           bimbr.disciplina: "Arquitetura"
           bimbr.objeto: "Revestimento de parede"
           entidade.ifc: "IfcCovering"
-          tipo.ifc: "CLADDING"
+          tipo.ifc: "[ CLADDING ]"
           descrição: "Acabamento de parede"
           código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
           bimbr.tabela.do.sistema: "Elementos da construção"
@@ -6988,7 +7113,7 @@ Ontologia:
           bimbr.disciplina: "Arquitetura"
           bimbr.objeto: "Cobertura / telhado"
           entidade.ifc: "IfcRoof"
-          tipo.ifc: "—"
+          tipo.ifc: "[ — ]"
           descrição: "Telhado"
           código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
           bimbr.tabela.do.sistema: "Elementos da construção"
@@ -7002,7 +7127,7 @@ Ontologia:
           bimbr.disciplina: "Arquitetura"
           bimbr.objeto: "Escada"
           entidade.ifc: "IfcStair"
-          tipo.ifc: "—"
+          tipo.ifc: "[ — ]"
           descrição: "Escada"
           código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
           bimbr.tabela.do.sistema: "Elementos da construção"
@@ -7016,7 +7141,7 @@ Ontologia:
           bimbr.disciplina: "Arquitetura"
           bimbr.objeto: "Rampa"
           entidade.ifc: "IfcRamp"
-          tipo.ifc: "—"
+          tipo.ifc: "[ — ]"
           descrição: "Rampa"
           código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
           bimbr.tabela.do.sistema: "Elementos da construção"
@@ -7072,7 +7197,7 @@ Ontologia:
           bimbr.disciplina: "Estrutura"
           bimbr.objeto: "Estaca"
           entidade.ifc: "IfcPile"
-          tipo.ifc: "—"
+          tipo.ifc: "[ — ]"
           descrição: "Estaca"
           código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
           bimbr.tabela.do.sistema: "Elementos da construção"
@@ -7086,7 +7211,7 @@ Ontologia:
           bimbr.disciplina: "Estrutura"
           bimbr.objeto: "Pilar"
           entidade.ifc: "IfcColumn"
-          tipo.ifc: "COLUMN"
+          tipo.ifc: "[ COLUMN ]"
           descrição: "Pilar"
           código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
           bimbr.tabela.do.sistema: "Elementos da construção"
@@ -7100,7 +7225,7 @@ Ontologia:
           bimbr.disciplina: "Estrutura"
           bimbr.objeto: "Viga"
           entidade.ifc: "IfcBeam"
-          tipo.ifc: "BEAM"
+          tipo.ifc: "[ BEAM ]"
           descrição: "Viga"
           código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
           bimbr.tabela.do.sistema: "Elementos da construção"
@@ -7142,7 +7267,7 @@ Ontologia:
           bimbr.disciplina: "Instalações"
           bimbr.objeto: "Tubulação de água"
           entidade.ifc: "IfcPipeSegment"
-          tipo.ifc: "RIGIDSEGMENT"
+          tipo.ifc: "[ RIGIDSEGMENT ]"
           descrição: "Elementos distribuidores em instalações hidráulicas"
           código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
           bimbr.tabela.do.sistema: "Elementos da construção"
@@ -7156,7 +7281,7 @@ Ontologia:
           bimbr.disciplina: "Instalações"
           bimbr.objeto: "Conexão hidráulica"
           entidade.ifc: "IfcPipeFitting"
-          tipo.ifc: "—"
+          tipo.ifc: "[ — ]"
           descrição: "Elementos conectores em instalações hidráulicas"
           código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
           bimbr.tabela.do.sistema: "Elementos da construção"
@@ -7170,7 +7295,7 @@ Ontologia:
           bimbr.disciplina: "Instalações"
           bimbr.objeto: "Registro / válvula"
           entidade.ifc: "IfcValve"
-          tipo.ifc: "—"
+          tipo.ifc: "[ — ]"
           descrição: "Elementos controladores de fluxo em instalações hidráulicas"
           código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
           bimbr.tabela.do.sistema: "Elementos da construção"
@@ -7184,7 +7309,7 @@ Ontologia:
           bimbr.disciplina: "Instalações"
           bimbr.objeto: "Reservatório"
           entidade.ifc: "IfcTank"
-          tipo.ifc: "STORAGE"
+          tipo.ifc: "[ STORAGE ]"
           descrição: "Elementos para reservação de água potável"
           código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
           bimbr.tabela.do.sistema: "Elementos da construção"
@@ -7296,7 +7421,7 @@ Ontologia:
           bimbr.disciplina: "Instalações"
           bimbr.objeto: "Interruptor"
           entidade.ifc: "IfcSwitchingDevice"
-          tipo.ifc: "TOGGLESWITCH"
+          tipo.ifc: "[ TOGGLESWITCH ]"
           descrição: "Interruptores"
           código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
           bimbr.tabela.do.sistema: "Elementos da construção"
@@ -7338,7 +7463,7 @@ Ontologia:
           bimbr.disciplina: "Instalações"
           bimbr.objeto: "Duto de ar"
           entidade.ifc: "IfcDuctSegment"
-          tipo.ifc: "RIGIDSEGMENT"
+          tipo.ifc: "[ RIGIDSEGMENT ]"
           descrição: "Duto rígido · Duto de ar de exaustão"
           código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
           bimbr.tabela.do.sistema: "Elementos da construção"
@@ -7394,10 +7519,206 @@ Ontologia:
           bimbr.disciplina: "Instalações"
           bimbr.objeto: "SPDA (captação, descida, aterramento)"
           entidade.ifc: "IfcCableSegment / IfcJunctionBox"
-          tipo.ifc: "—"
+          tipo.ifc: "[ — ]"
           descrição: "Elementos de sistemas de proteção a descargas atmosféricas"
           código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
           bimbr.tabela.do.sistema: "Elementos da construção"
+
+    - Indivíduo:
+        nome: IDS_NACIONAL_Aplica_BEP
+        classe: Requer.BIM.BR
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL_Aplicabilidade"
+          quando.aplica: "[ Ficha exige BEP pré-contratual ]"
+
+    - Indivíduo:
+        nome: IDS_NACIONAL_Aplica_CDE
+        classe: Requer.BIM.BR
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL_Aplicabilidade"
+          quando.aplica: "[ CDE fornecido pela parte fornecedora líder ou treinamento exigido na ficha ]"
+
+    - Indivíduo:
+        nome: IDS_NACIONAL_Aplica_GEO
+        classe: Requer.BIM.BR
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL_Aplicabilidade"
+          quando.aplica: "[ Ficha admite registros de campo georreferenciados ]"
+
+    - Indivíduo:
+        nome: IDS_NACIONAL_Aplica_MD1
+        classe: Requer.BIM.BR
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL_Aplicabilidade"
+          quando.aplica: "[ Modificador MD-1 ]"
+
+    - Indivíduo:
+        nome: IDS_NACIONAL_Aplica_MD2
+        classe: Requer.BIM.BR
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL_Aplicabilidade"
+          quando.aplica: "[ Modificador MD-2 ]"
+
+    - Indivíduo:
+        nome: IDS_NACIONAL_Aplica_MD3
+        classe: Requer.BIM.BR
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL_Aplicabilidade"
+          quando.aplica: "[ Modificador MD-3 ]"
+
+    - Indivíduo:
+        nome: IDS_NACIONAL_Aplica_MD3-T
+        classe: Requer.BIM.BR
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL_Aplicabilidade"
+          quando.aplica: "[ Modificador MD-3 Recursos de transferência ]"
+
+    - Indivíduo:
+        nome: IDS_NACIONAL_Aplica_MD4
+        classe: Requer.BIM.BR
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL_Aplicabilidade"
+          quando.aplica: "[ Modificador MD-4 ]"
+
+    - Indivíduo:
+        nome: IDS_NACIONAL_Aplica_MD4-Sem
+        classe: Requer.BIM.BR
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL_Aplicabilidade"
+          quando.aplica: "[ MD-4 Sem Modificador ]"
+
+    - Indivíduo:
+        nome: IDS_NACIONAL_Aplica_OB_01
+        classe: Requer.BIM.BR
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL_Aplicabilidade"
+          quando.aplica: "[ OB-1 ]"
+
+    - Indivíduo:
+        nome: IDS_NACIONAL_Aplica_OB_03
+        classe: Requer.BIM.BR
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL_Aplicabilidade"
+          quando.aplica: "[ OB-3 ]"
+
+    - Indivíduo:
+        nome: IDS_NACIONAL_Aplica_OB_03-04
+        classe: Requer.BIM.BR
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL_Aplicabilidade"
+          quando.aplica: "[ OB-3 : OB-4 modelos fornecidos ]"
+
+    - Indivíduo:
+        nome: IDS_NACIONAL_Aplica_OB_05
+        classe: Requer.BIM.BR
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL_Aplicabilidade"
+          quando.aplica: "[ OB-5 ]"
+
+    - Indivíduo:
+        nome: IDS_NACIONAL_Aplica_OB_06
+        classe: Requer.BIM.BR
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL_Aplicabilidade"
+          quando.aplica: "[ OB-6 ]"
+
+    - Indivíduo:
+        nome: IDS_NACIONAL_Aplica_OB_07
+        classe: Requer.BIM.BR
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL_Aplicabilidade"
+          quando.aplica: "[ OB-7 ]"
+
+    - Indivíduo:
+        nome: IDS_NACIONAL_Aplica_OB_08
+        classe: Requer.BIM.BR
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL_Aplicabilidade"
+          quando.aplica: "[ OB-8 ]"
+
+    - Indivíduo:
+        nome: IDS_NACIONAL_Aplica_Sempre
+        classe: Requer.BIM.BR
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL_Aplicabilidade"
+          quando.aplica: "[ Sempre ]"
+
+    - Indivíduo:
+        nome: IDS_NACIONAL_Aplica_Sempre-A
+        classe: Requer.BIM.BR
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL_Aplicabilidade"
+          quando.aplica: "[ Sempre - valor no Apêndice A ]"
+
+    - Indivíduo:
+        nome: IDS_NACIONAL_Aplica_U_06
+        classe: Requer.BIM.BR
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL_Aplicabilidade"
+          quando.aplica: "[ U-06 Selecionado ]"
+
+    - Indivíduo:
+        nome: IDS_NACIONAL_Aplica_U_06-08-09-10
+        classe: Requer.BIM.BR
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL_Aplicabilidade"
+          quando.aplica: "[ U-06 : U-08 : U-09 : U-10 ]"
+
+    - Indivíduo:
+        nome: IDS_NACIONAL_Aplica_U_06-10
+        classe: Requer.BIM.BR
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL_Aplicabilidade"
+          quando.aplica: "[ U-06 : U-10 Selecionados ]"
+
+    - Indivíduo:
+        nome: IDS_NACIONAL_Aplica_U_06-F
+        classe: Requer.BIM.BR
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL_Aplicabilidade"
+          quando.aplica: "[ U-06 Selecionado Apêndice F preenchido]"
+
+    - Indivíduo:
+        nome: IDS_NACIONAL_Aplica_U_08
+        classe: Requer.BIM.BR
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL_Aplicabilidade"
+          quando.aplica: "[ U-08 Selecionado ]"
+
+    - Indivíduo:
+        nome: IDS_NACIONAL_Aplica_U_08-09
+        classe: Requer.BIM.BR
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL_Aplicabilidade"
+          quando.aplica: "[ U-08 : U09 Selecionados ]"
+
+    - Indivíduo:
+        nome: IDS_NACIONAL_Aplica_U_10
+        classe: Requer.BIM.BR
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL_Aplicabilidade"
+          quando.aplica: "[ U-10 Selecionado ]"
+
+    - Indivíduo:
+        nome: IDS_NACIONAL_Aplica_U_10a
+        classe: Requer.BIM.BR
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL_Aplicabilidade"
+          quando.aplica: "[ U-10 Selecionado-sem modificador MD-4 ]"
+
+    - Indivíduo:
+        nome: IDS_NACIONAL_Aplica_U_11-F5-F6
+        classe: Requer.BIM.BR
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL_Aplicabilidade"
+          quando.aplica: "[ U-11 : F5 : F6 abrangidas ]"
+
+    - Indivíduo:
+        nome: IDS_NACIONAL_Aplica_U_14
+        classe: Requer.BIM.BR
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL_Aplicabilidade"
+          quando.aplica: "[ U-14 Selecionado ]"
 
     - Indivíduo:
         nome: NBR15965
