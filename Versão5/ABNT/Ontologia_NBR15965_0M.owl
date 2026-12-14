@@ -14,7 +14,7 @@ Ontology:  <https://github.com/JLMenegotto/RepoOnto#Geral>
 	Annotations: bim:Info "RaizProp: BIMProp"@pt
 	Annotations: bim:Info "RaizData: BIMData"@pt
 	Annotations: bim:Info "URI: https://github.com/JLMenegotto/RepoOnto#"@pt
-	Annotations: bim:Info "DataHora: 14/12/2026 8:22:56"@pt
+	Annotations: bim:Info "DataHora: 14/12/2026 8:34:16"@pt
 	Annotations: bim:Projeto "Projeto-Cidade: Rio de Janeiro"@pt
 	Annotations: bim:Projeto "Projeto-Endereço: Athos da Silveira Ramos 149"@pt
 	Annotations: bim:Projeto "Projeto-Prédio: Centro de Tecnologia"@pt
@@ -58,7 +58,7 @@ Ontology:  <https://github.com/JLMenegotto/RepoOnto#Geral>
 	Annotations: bim:Norma "Norma-Explicação: Formaliza a Norma brasileira NBR15965 no domínio do Sistema de classificação ABNT da construção."@pt
 	Annotations: bim:Norma "Norma-Explicación: Formaliza el NBR15965 Estándar Brasileño en el ámbito del sistema de clasificación ABNT para la construcción."@es
 	Annotations: bim:Norma "Norma-Explanation: Formalizes the Brazilian Standard NBR15965 in the field of the ABNT classification system for construction."@en
-	Annotations: bim:Norma "Norma-DataHora: 14/12/2026 8:22:56"@pt
+	Annotations: bim:Norma "Norma-DataHora: 14/12/2026 8:34:17"@pt
 
 Datatype:  xsd:string
 Datatype:  xsd:decimal
@@ -22714,8 +22714,8 @@ DataProperty: bim:d.datar
 
 DataProperty: bim:data.de.emissão
 	SubPropertyOf: bim:d.datar
-	range: xsd:date
-	Annotations: bim:Info "Dado para datar: data.de.emissão -- Formatado como (xsd:date)"@pt
+	range: xsd:dateTime
+	Annotations: bim:Info "Dado para datar: data.de.emissão -- Formatado como (xsd:dateTime)"@pt
 	Annotations: bim:Chave "d.datar.120"
 	Annotations: bim:Ação "Ação de datar"@pt
 	Annotations: bim:Definição "Declara a data em que foi emitido um documento."@pt
@@ -29227,6 +29227,68 @@ ObjectProperty: bim:p.especificar
 
 
 
+ObjectProperty: bim:é.ids.data
+	SubPropertyOf: bim:p.especificar
+	domain: bim:BIM
+	Annotations: bim:Info "Propriedade destinada a especificar: é.ids.data"@pt
+	Annotations: bim:Chave "d.especificar.114"
+	Annotations: bim:Ação "Ação de especificar"@pt
+	Annotations: bim:Definição "Declara a data de atualização."@pt
+	Annotations: bim:Definición "Declara la fecha de actualización."@es
+	Annotations: bim:Definition "Declare the update date."@en
+	EquivalentTo: bim:é.data
+
+DataProperty: bim:d.especificar
+	SubPropertyOf: bim:BIMData
+
+
+
+DataProperty: bim:ids.data
+	SubPropertyOf: bim:d.especificar
+	range: xsd:date
+	Annotations: bim:Info "Dado para especificar: ids.data -- Formatado como (xsd:date)"@pt
+	Annotations: bim:Chave "d.especificar.114"
+	Annotations: bim:Ação "Ação de especificar"@pt
+	Annotations: bim:Definição "Declara a data de atualização."@pt
+	Annotations: bim:Definición "Declara la fecha de actualización."@es
+	Annotations: bim:Definition "Declare the update date."@en
+
+ObjectProperty: bim:p.especificar
+	SubPropertyOf: bim:BIMProp
+
+
+
+ObjectProperty: bim:é.ids.data.criação
+	SubPropertyOf: bim:p.especificar
+	domain: bim:BIM
+	Annotations: bim:Info "Propriedade destinada a especificar: é.ids.data.criação"@pt
+	Annotations: bim:Chave "d.especificar.115"
+	Annotations: bim:Ação "Ação de especificar"@pt
+	Annotations: bim:Definição "Declara a data de criação."@pt
+	Annotations: bim:Definición "Declara la fecha de creación."@es
+	Annotations: bim:Definition "Declare the date of creation."@en
+	EquivalentTo: bim:é.quando.criou
+
+DataProperty: bim:d.especificar
+	SubPropertyOf: bim:BIMData
+
+
+
+DataProperty: bim:ids.data.criação
+	SubPropertyOf: bim:d.especificar
+	range: xsd:date
+	Annotations: bim:Info "Dado para especificar: ids.data.criação -- Formatado como (xsd:date)"@pt
+	Annotations: bim:Chave "d.especificar.115"
+	Annotations: bim:Ação "Ação de especificar"@pt
+	Annotations: bim:Definição "Declara a data de criação."@pt
+	Annotations: bim:Definición "Declara la fecha de creación."@es
+	Annotations: bim:Definition "Declare the date of creation."@en
+
+ObjectProperty: bim:p.especificar
+	SubPropertyOf: bim:BIMProp
+
+
+
 ObjectProperty: bim:é.ids.especificação
 	SubPropertyOf: bim:p.especificar
 	domain: bim:BIM
@@ -31008,8 +31070,8 @@ DataProperty: bim:d.fichar
 
 DataProperty: bim:quando.aplica
 	SubPropertyOf: bim:d.fichar
-	range: rdfs:Literal or xsd:string
-	Annotations: bim:Info "Dado para fichar: quando.aplica -- Formatado como (rdfs:Literal or xsd:string)"@pt
+	range: xsd:date
+	Annotations: bim:Info "Dado para fichar: quando.aplica -- Formatado como (xsd:date)"@pt
 	Annotations: bim:Chave "d.fichar.160"
 	Annotations: bim:Ação "Ação de fichar"@pt
 	Annotations: bim:Definição "Declara quando é aplicado o requisito."@pt
@@ -31041,8 +31103,8 @@ DataProperty: bim:d.fichar
 
 DataProperty: bim:quando.registrar
 	SubPropertyOf: bim:d.fichar
-	range: rdfs:Literal or xsd:string
-	Annotations: bim:Info "Dado para fichar: quando.registrar -- Formatado como (rdfs:Literal or xsd:string)"@pt
+	range: xsd:date
+	Annotations: bim:Info "Dado para fichar: quando.registrar -- Formatado como (xsd:date)"@pt
 	Annotations: bim:Chave "d.fichar.161"
 	Annotations: bim:Ação "Ação de fichar"@pt
 	Annotations: bim:Definição "Declara quanfo deve ser feita a solicitação do Requisito IDS segundo a Estratégia Nacional BIM BR."@pt
@@ -47830,6 +47892,37 @@ ObjectProperty: bim:p.orçamentar
 
 
 
+ObjectProperty: bim:é.sinapi.data.de.emissão
+	SubPropertyOf: bim:p.orçamentar
+	domain: bim:BIM
+	Annotations: bim:Info "Propriedade destinada a orçamentar: é.sinapi.data.de.emissão"@pt
+	Annotations: bim:Chave "d.orçamentar.143"
+	Annotations: bim:Ação "Ação de orçamentar"@pt
+	Annotations: bim:Definição "Declara a data da emissão SINAPI do dado usado. Em formato dd/mm/aaaa."@pt
+	Annotations: bim:Definición "Declara la fecha de emisión de SINAPI de los datos utilizados. En formato dd/mm/yyyy."@es
+	Annotations: bim:Definition "Declare the date of SINAPI issuance of the data used. In dd/mm/yyyy format."@en
+	EquivalentTo: bim:é.quando.emitiu
+
+DataProperty: bim:d.orçamentar
+	SubPropertyOf: bim:BIMData
+
+
+
+DataProperty: bim:sinapi.data.de.emissão
+	SubPropertyOf: bim:d.orçamentar
+	range: xsd:dateTime
+	Annotations: bim:Info "Dado para orçamentar: sinapi.data.de.emissão -- Formatado como (xsd:dateTime)"@pt
+	Annotations: bim:Chave "d.orçamentar.143"
+	Annotations: bim:Ação "Ação de orçamentar"@pt
+	Annotations: bim:Definição "Declara a data da emissão SINAPI do dado usado. Em formato dd/mm/aaaa."@pt
+	Annotations: bim:Definición "Declara la fecha de emisión de SINAPI de los datos utilizados. En formato dd/mm/yyyy."@es
+	Annotations: bim:Definition "Declare the date of SINAPI issuance of the data used. In dd/mm/yyyy format."@en
+
+ObjectProperty: bim:p.orçamentar
+	SubPropertyOf: bim:BIMProp
+
+
+
 ObjectProperty: bim:é.valor.do.salário
 	SubPropertyOf: bim:p.orçamentar
 	domain: bim:BIM
@@ -49668,6 +49761,37 @@ ObjectProperty: bim:p.pedir
 
 
 
+ObjectProperty: bim:é.quando.pediu
+	SubPropertyOf: bim:p.pedir
+	domain: bim:BIM
+	Annotations: bim:Info "Propriedade destinada a pedir: é.quando.pediu"@pt
+	Annotations: bim:Chave "d.pedir.103"
+	Annotations: bim:Ação "Ação de pedir"@pt
+	Annotations: bim:Definição "Declara quando foi realizada a solicitação."@pt
+	Annotations: bim:Definición "Declara cuándo se hizo la solicitud."@es
+	Annotations: bim:Definition "Declare when the request was made."@en
+	EquivalentTo: bim:é.quando.solicitou
+
+DataProperty: bim:d.pedir
+	SubPropertyOf: bim:BIMData
+
+
+
+DataProperty: bim:quando.pediu
+	SubPropertyOf: bim:d.pedir
+	range: xsd:date
+	Annotations: bim:Info "Dado para pedir: quando.pediu -- Formatado como (xsd:date)"@pt
+	Annotations: bim:Chave "d.pedir.103"
+	Annotations: bim:Ação "Ação de pedir"@pt
+	Annotations: bim:Definição "Declara quando foi realizada a solicitação."@pt
+	Annotations: bim:Definición "Declara cuándo se hizo la solicitud."@es
+	Annotations: bim:Definition "Declare when the request was made."@en
+
+ObjectProperty: bim:p.pedir
+	SubPropertyOf: bim:BIMProp
+
+
+
 ObjectProperty: bim:é.reunião.pedida
 	SubPropertyOf: bim:p.pedir
 	domain: bim:BIM
@@ -50759,6 +50883,37 @@ DataProperty: bim:vida.útil
 	Annotations: bim:Definição "Declara Vida útil de algum componente expressa em horas."@pt
 	Annotations: bim:Definición "Declara Vida Útil de cualquier componente expresada en horas."@es
 	Annotations: bim:Definition "Declare Useful life of any component expressed in hours."@en
+
+ObjectProperty: bim:p.plantar
+	SubPropertyOf: bim:BIMProp
+
+
+
+ObjectProperty: bim:é.quando.planta
+	SubPropertyOf: bim:p.plantar
+	domain: bim:BIM
+	Annotations: bim:Info "Propriedade destinada a plantar: é.quando.planta"@pt
+	Annotations: bim:Chave "d.plantar.100"
+	Annotations: bim:Ação "Ação de plantar"@pt
+	Annotations: bim:Definição "Declara a data para realizar a plantação."@pt
+	Annotations: bim:Definición "Declara la fecha para llevar a cabo la plantación."@es
+	Annotations: bim:Definition "Declare the date to carry out the plantation."@en
+	EquivalentTo: bim:é.data.de.plantio
+
+DataProperty: bim:d.plantar
+	SubPropertyOf: bim:BIMData
+
+
+
+DataProperty: bim:quando.planta
+	SubPropertyOf: bim:d.plantar
+	range: xsd:date
+	Annotations: bim:Info "Dado para plantar: quando.planta -- Formatado como (xsd:date)"@pt
+	Annotations: bim:Chave "d.plantar.100"
+	Annotations: bim:Ação "Ação de plantar"@pt
+	Annotations: bim:Definição "Declara a data para realizar a plantação."@pt
+	Annotations: bim:Definición "Declara la fecha para llevar a cabo la plantación."@es
+	Annotations: bim:Definition "Declare the date to carry out the plantation."@en
 
 ObjectProperty: bim:p.plantar
 	SubPropertyOf: bim:BIMProp
@@ -60294,6 +60449,37 @@ ObjectProperty: bim:p.solicitar
 
 
 
+ObjectProperty: bim:é.quando.solicitou
+	SubPropertyOf: bim:p.solicitar
+	domain: bim:BIM
+	Annotations: bim:Info "Propriedade destinada a solicitar: é.quando.solicitou"@pt
+	Annotations: bim:Chave "d.solicitar.103"
+	Annotations: bim:Ação "Ação de solicitar"@pt
+	Annotations: bim:Definição "Declara quando foi realizada a solicitação."@pt
+	Annotations: bim:Definición "Declara cuándo se hizo la solicitud."@es
+	Annotations: bim:Definition "Declare when the request was made."@en
+	EquivalentTo: bim:é.quando.pediu
+
+DataProperty: bim:d.solicitar
+	SubPropertyOf: bim:BIMData
+
+
+
+DataProperty: bim:quando.solicitou
+	SubPropertyOf: bim:d.solicitar
+	range: xsd:date
+	Annotations: bim:Info "Dado para solicitar: quando.solicitou -- Formatado como (xsd:date)"@pt
+	Annotations: bim:Chave "d.solicitar.103"
+	Annotations: bim:Ação "Ação de solicitar"@pt
+	Annotations: bim:Definição "Declara quando foi realizada a solicitação."@pt
+	Annotations: bim:Definición "Declara cuándo se hizo la solicitud."@es
+	Annotations: bim:Definition "Declare when the request was made."@en
+
+ObjectProperty: bim:p.solicitar
+	SubPropertyOf: bim:BIMProp
+
+
+
 ObjectProperty: bim:é.reunião.solicitada
 	SubPropertyOf: bim:p.solicitar
 	domain: bim:BIM
@@ -65882,5 +66068,5 @@ DataProperty: bim:zona.pública
 
 #################################################################
 ##  Fim da Ontologia NBR15965_0M
-##  Criada em 14/12/2026 8:23:06
+##  Criada em 14/12/2026 8:34:27
 #################################################################
