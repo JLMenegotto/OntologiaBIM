@@ -2,13 +2,13 @@
 type: Documentos
 título: Arquivo de consulta do tema Documentos
 autor: Prof. José Luis Menegotto (UFRJ/POLI/DEG)
-data: 13/12/2026 22:27:12
+data: 13/12/2026 22:52:17
 ---
 ```yaml
 
 Ontologia:
   Informação:
-          DataHora: "13/12/2026 22:00:12"
+          DataHora: "13/12/2026 22:33:36"
           Projeto-Cidade: "Rio de Janeiro"
           Projeto-Endereço: "Athos da Silveira Ramos 149"
           Projeto-Prédio: "Centro de Tecnologia"
@@ -4839,27 +4839,28 @@ Ontologia:
         classe: Requer.BIM.BR
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
-          descrição: "Conteiner principal da Especificação mínima de requisitos BIM para administração publica."
+          descrição: "Conteiner dos apêndices de requisitos BIM para administração publica."
 
     - Indivíduo:
         nome: IDS_NACIONAL_Disciplinas
         classe: Requer.BIM.BR
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
-          descrição: "Conteiner principal da Especificação mínima de requisitos BIM para administração publica."
+          descrição: "Conteiner das disciplinas catalogadas para requisitos BIM na administração publica."
 
     - Indivíduo:
         nome: IDS_NACIONAL_Requisitos
         classe: Requer.BIM.BR
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
-          descrição: "Conteiner principal da Especificação mínima de requisitos BIM para administração publica."
+          descrição: "Conteiner dos requisitos catalogadas para requisitos BIM na administração publica."
 
     - Indivíduo:
         nome: IDS_NAC_AP_A
         classe: Requer.BIM.BR
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Apêndices"
+          descrição: "Conteiner do apêndice A de requisitos BIM para administração publica."
           é.bimbr.origem: "IDS_NAC_RQ-1.01"
           descrição: "identificação do TR e do processo"
           como.registrar: "Número do Termo de Referência e do processo administrativo. Copiar do TR."
@@ -4871,6 +4872,7 @@ Ontologia:
         classe: Requer.BIM.BR
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Apêndices"
+          descrição: "Conteiner do apêndice B de requisitos BIM para administração publica."
           é.bimbr.origem: "IDS_NAC_RQ-1.01"
           descrição: "objeto: projeto, obra, projeto e obra, fiscalização, outro"
           como.registrar: "Uma das opções: projeto, obra, projeto e obra, fiscalização ou outro. O detalhe (OB-1 a OB-9) vai no campo A2.02."
@@ -4882,6 +4884,7 @@ Ontologia:
         classe: Requer.BIM.BR
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Apêndices"
+          descrição: "Conteiner do apêndice C de requisitos BIM para administração publica."
           é.bimbr.origem: "IDS_NAC_RQ-1.01"
           descrição: "nome e código do empreendimento"
           como.registrar: "Nome e código do empreendimento. O código é o mesmo usado em IfcProject.Name (RQ-6.06) e nos nomes dos contêineres."
@@ -4893,6 +4896,7 @@ Ontologia:
         classe: Requer.BIM.BR
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Apêndices"
+          descrição: "Conteiner do apêndice D de requisitos BIM para administração publica."
           bimbr.eixo: "Objeto"
           descrição: "Objeto da contratação (seção 4.2)"
           como.registrar: "OB-1 levantamento · OB-2 só projeto · OB-3 adaptação de projeto de referência e obra · OB-4 obra com projeto em modelos BIM · OB-5 obra com projeto em desenhos 2D · OB-6 projeto e obra · OB-7 operação e manutenção · OB-8 concessão/PPP · OB-9 gerenciamento ou apoio"
@@ -4904,6 +4908,7 @@ Ontologia:
         classe: Requer.BIM.BR
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Apêndices"
+          descrição: "Conteiner do apêndice E de requisitos BIM para administração publica."
           bimbr.eixo: "Regime"
           descrição: "Regime de execução (Lei nº 14.133/2021, art. 46)"
           como.registrar: "Define a trilha de medição (RQ-10.15): preço unitário → quantidade por pacote; demais regimes → eventos de pagamento."
@@ -4915,6 +4920,7 @@ Ontologia:
         classe: Requer.BIM.BR
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Apêndices"
+          descrição: "Conteiner do apêndice F de requisitos BIM para administração publica."
           bimbr.eixo: "Modificador"
           descrição: "MD-1 Edificação existente ou terreno com interferências"
           como.registrar: "S ou N (seção 4.3)"
@@ -4926,6 +4932,7 @@ Ontologia:
         classe: Requer.BIM.BR
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Apêndices"
+          descrição: "Conteiner do apêndice G de requisitos BIM para administração publica."
           bimbr.eixo: "Modificador"
           descrição: "MD-2 Lotes ou contratos simultâneos"
           como.registrar: "S ou N (seção 4.3)"
@@ -4937,6 +4944,7 @@ Ontologia:
         classe: Requer.BIM.BR
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Apêndices"
+          descrição: "Conteiner do apêndice H de requisitos BIM para administração publica."
           bimbr.eixo: "Modificador"
           descrição: "MD-3 Financiador, gestor do programa ou mandatária (repasse)"
           como.registrar: "S ou N (seção 4.3)"
@@ -4948,6 +4956,7 @@ Ontologia:
         classe: Requer.BIM.BR
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Apêndices"
+          descrição: "Conteiner do apêndice I de requisitos BIM para administração publica."
           bimbr.eixo: "Modificador"
           descrição: "MD-3 Financiador, gestor do programa ou mandatária (repasse)"
           como.registrar: "S ou N (seção 4.3)"
@@ -4959,6 +4968,7 @@ Ontologia:
         classe: Requer.BIM.BR
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Apêndices"
+          descrição: "Conteiner do apêndice J de requisitos BIM para administração publica."
           bimbr.eixo: "Modificador"
           descrição: "MD-3 Financiador, gestor do programa ou mandatária (repasse)"
           como.registrar: "S ou N (seção 4.3)"
