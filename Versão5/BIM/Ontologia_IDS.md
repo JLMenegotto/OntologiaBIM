@@ -2,13 +2,13 @@
 type: IDS
 título: Arquivo de consulta do tema IDS
 autor: Prof. José Luis Menegotto (UFRJ/POLI/DEG)
-data: 14/12/2026 9:40:07
+data: 14/12/2026 11:14:40
 ---
 ```yaml
 
 Ontologia:
   Informação:
-          DataHora: "14/12/2026 9:35:49"
+          DataHora: "14/12/2026 11:12:02"
           Projeto-Cidade: "Rio de Janeiro"
           Projeto-Endereço: "Athos da Silveira Ramos 149"
           Projeto-Prédio: "Centro de Tecnologia"
@@ -477,7 +477,7 @@ Ontologia:
       Definição:
         pt: "Declara a necessidade do requisito (obrigatório, opcional ou proibido)."
         es: "Declara la necesidad del requisito (obligatorio, opcional o prohibido)."
-        en: "Declares the need for the requirement (mandatory, optional, or prohibited)."
+        en: "Declare the need for the requirement (mandatory, optional, or prohibited)."
 
     - Classe: IDS.Válido
       Hierarquia:
@@ -532,7 +532,7 @@ Ontologia:
       Definição:
         pt: "Declara um conjunto de propriedades Pset de IFC."
         es: "Declara un conjunto de propiedades IFC Pset."
-        en: "Declares a set of IFC Pset properties."
+        en: "Declare a set of IFC Pset properties."
 
     - Classe: CPset
       Hierarquia:
@@ -543,7 +543,7 @@ Ontologia:
       Definição:
         pt: "Declara um conjunto customizado de propriedades CPset de IFC."
         es: "Declara un conjunto personalizado de propiedades IFC CPset."
-        en: "Declares a custom set of IFC CPset properties."
+        en: "Declare a custom set of IFC CPset properties."
 
     - Classe: Propriedade
       Hierarquia:
@@ -554,7 +554,7 @@ Ontologia:
       Definição:
         pt: "Declara uma propriedade de IFC."
         es: "Declara una propiedad IFC."
-        en: "Declares an IFC property."
+        en: "Declare an IFC property."
 
     - Classe: GlobalId
       Hierarquia:
@@ -565,7 +565,7 @@ Ontologia:
       Definição:
         pt: "Declara o atributo nativo do IFC GlobalId."
         es: "Declara el atributo nativo del IFC GlobalId."
-        en: "Declares the native attribute of the IFC GlobalId."
+        en: "Declare the native attribute of the IFC GlobalId."
 
     - Classe: Description
       Hierarquia:
@@ -576,7 +576,7 @@ Ontologia:
       Definição:
         pt: "Declara o atributo nativo do IFC Description."
         es: "Declara el atributo nativo de la Descripción IFC."
-        en: "Declares the native attribute of IFC Description."
+        en: "Declare the native attribute of IFC Description."
 
     - Classe: ObjectType
       Hierarquia:
@@ -587,7 +587,7 @@ Ontologia:
       Definição:
         pt: "Declara o atributo nativo do IFC ObjectType. Tipo customizado (usado quando PredefinedType é USERDEFINED)."
         es: "Declara el atributo nativo de IFC ObjectType. Custom Type (usado cuando PredefinedType es USERDEFINED)."
-        en: "Declares the native attribute of IFC ObjectType. Custom Type (used when PredefinedType is USERDEFINED)."
+        en: "Declare the native attribute of IFC ObjectType. Custom Type (used when PredefinedType is USERDEFINED)."
 
     - Classe: Tag
       Hierarquia:
@@ -598,7 +598,7 @@ Ontologia:
       Definição:
         pt: "Declara o atributo nativo do IFC Tag. Incorpora o ID de Revit como valor."
         es: "Declara el atributo nativo de la etiqueta IFC. Incorpora el ID de Revit como valor."
-        en: "Declares the native attribute of the IFC Tag. Embodied the ID of Revit as a value."
+        en: "Declare the native attribute of the IFC Tag. Embodied the ID of Revit as a value."
 
     - Classe: LongName
       Hierarquia:
@@ -609,7 +609,7 @@ Ontologia:
       Definição:
         pt: "Declara o atributo nativo do IFC LongName."
         es: "Declara el atributo nativo de IFC LongName."
-        en: "Declares the native attribute of IFC LongName."
+        en: "Declare the native attribute of IFC LongName."
 
     - Classe: Valor.Específico
       Hierarquia:
@@ -620,7 +620,7 @@ Ontologia:
       Definição:
         pt: "Declara um valor especificado."
         es: "Declara un valor especificado."
-        en: "Declares a specified value."
+        en: "Declare a specified value."
 
     - Classe: Valor.Estático
       Hierarquia:
@@ -631,7 +631,7 @@ Ontologia:
       Definição:
         pt: "Declara um valor fixo ou estático."
         es: "Declara un valor fijo o estático."
-        en: "Declares a fixed or static value."
+        en: "Declare a fixed or static value."
 
     - Classe: Valor.Dinâmico
       Hierarquia:
@@ -642,7 +642,7 @@ Ontologia:
       Definição:
         pt: "Declara um valor modificável ou dinâmico com Regex"
         es: "Declara un valor modificable o dinámico con Regex."
-        en: "Declares a modifiable or dynamic value with Regex"
+        en: "Declare a modifiable or dynamic value with Regex"
 
     - Classe: Valor.Padronizado
       Hierarquia:
@@ -2514,7 +2514,7 @@ Ontologia:
       Definição:
         pt: "Declara especificações dimensionais dos elementos."
         es: "Declara especificaciones dimensionales de los elementos."
-        en: "Declares dimensional specifications of the elements."
+        en: "Declare dimensional specifications of the elements."
 
     - Classe: Requer.Sítio
       Hierarquia:
@@ -2525,7 +2525,7 @@ Ontologia:
       Definição:
         pt: "Declara especificações de Situação."
         es: "Declara las especificaciones del sitio."
-        en: "Declares Site Specifications."
+        en: "Declare Site Specifications."
 
     - Classe: Requer.Edifício
       Hierarquia:
@@ -2536,7 +2536,7 @@ Ontologia:
       Definição:
         pt: "Declara especificações gerais para o Edifício"
         es: "Declara las especificaciones de construcción"
-        en: "Declares Building Specifications"
+        en: "Declare Building Specifications"
 
     - Classe: Requer.Bloco
       Hierarquia:
@@ -2547,7 +2547,7 @@ Ontologia:
       Definição:
         pt: "Declara especificações de Bloco."
         es: "Declara las especificaciones del bloque."
-        en: "Declares Block specifications."
+        en: "Declare Block specifications."
 
     - Classe: Requer.Zona
       Hierarquia:
@@ -2558,7 +2558,7 @@ Ontologia:
       Definição:
         pt: "Declara especificações de Zona."
         es: "Declara las especificaciones de la zona."
-        en: "Declares Zone specifications."
+        en: "Declare Zone specifications."
       Elementos:
         categoria.revit: "[ OST_MEPZone ]"
         classe.ifc: "[ IfcSpace ]"
@@ -2572,7 +2572,7 @@ Ontologia:
       Definição:
         pt: "Declara especificações gerais para o Andar."
         es: "Declara las especificaciones del suelo."
-        en: "Declares Floor specifications."
+        en: "Declare Floor specifications."
       Elementos:
         categoria.revit: "[ OST_Levels : OST_LevelHeads ]"
         classe.ifc: "[ IfcBuildingStorey ]"
@@ -2588,7 +2588,7 @@ Ontologia:
       Definição:
         pt: "Declara especificações de Ambiente."
         es: "Declara las especificaciones de los espacios."
-        en: "Declares Environment specifications."
+        en: "Declare Environment specifications."
       Elementos:
         categoria.revit: "[ OST_Rooms : OST_MEPSpaces ]"
         classe.ifc: "[ IfcSpace ]"
@@ -2660,7 +2660,7 @@ Ontologia:
       Definição:
         pt: "Declara especificações relativas a eficiência térmica."
         es: "Declara especificaciones de eficiencia térmica."
-        en: "Declares specifications for thermal efficiency."
+        en: "Declare specifications for thermal efficiency."
 
     - Classe: Requer.Acústica
       Hierarquia:
@@ -2671,7 +2671,7 @@ Ontologia:
       Definição:
         pt: "Declara especificações relativas a eficiência acústica."
         es: "Declara especificaciones relacionadas con la eficiencia acústica."
-        en: "Declares specifications relating to acoustic efficiency."
+        en: "Declare specifications relating to acoustic efficiency."
 
     - Classe: Requer.Resistência
       Hierarquia:
@@ -2682,7 +2682,7 @@ Ontologia:
       Definição:
         pt: "Declara especificações estruturais dos elementos."
         es: "Declara las especificaciones estructurales de los elementos."
-        en: "Declares structural specifications of the elements."
+        en: "Declare structural specifications of the elements."
 
     - Classe: Requer.Incêndio
       Hierarquia:
@@ -2704,7 +2704,7 @@ Ontologia:
       Definição:
         pt: "Declara especificações de elementos opcionais do projeto. (ids.cardinalidade.min = '0' ids.cardinalidade.max = 'unbounded')"
         es: "Declara especificaciones de elementos opcionales del proyecto. (ids.cardinalidade.min = '0' ids.cardinalidade.max = 'unbounded')"
-        en: "Declares specifications for optional elements used in the project. (ids.cardinalidade.min = '0' ids.cardinalidade.max = 'unbounded')"
+        en: "Declare specifications for optional elements used in the project. (ids.cardinalidade.min = '0' ids.cardinalidade.max = 'unbounded')"
 
     - Classe: Requer.Material.Proibido
       Hierarquia:
@@ -2715,7 +2715,7 @@ Ontologia:
       Definição:
         pt: "Declara especificações de elementos que não devem ser utilizados no projeto. (ids.cardinalidade.min = '0' ids.cardinalidade.max = '0')"
         es: "Declara especificaciones de elementos que no deben ser utilizados em el proyecto. (ids.cardinalidade.min = '0' ids.cardinalidade.max = '0')"
-        en: "Declares specifications for elements that should not be used in the project. (ids.cardinalidade.min = '0' ids.cardinalidade.max = '0')"
+        en: "Declare specifications for elements that should not be used in the project. (ids.cardinalidade.min = '0' ids.cardinalidade.max = '0')"
 
     - Classe: Requer.NãoUsar
       Hierarquia:
@@ -2726,18 +2726,119 @@ Ontologia:
       Definição:
         pt: "Declara especificações de elementos que não devem ser utilizados no projeto. (ids.cardinalidade.min = '0' ids.cardinalidade.max = '0')"
         es: "Declara especificaciones de elementos que no deben ser utilizados em el proyecto. (ids.cardinalidade.min = '0' ids.cardinalidade.max = '0')"
-        en: "Declares specifications for elements that should not be used in the project. (ids.cardinalidade.min = '0' ids.cardinalidade.max = '0')"
+        en: "Declare specifications for elements that should not be used in the project. (ids.cardinalidade.min = '0' ids.cardinalidade.max = '0')"
 
-    - Classe: Requer.BIM.BR
+    - Classe: BIMBR.Requer
       Hierarquia:
         Niv1: Projeto
         Niv2: De.Especificação
-        Niv3: Especificações.BIMBR
-        Niv4: Especificação.BIMBR
+        Niv3: BIMBR.Especificações
+        Niv4: BIMBR.Especificação
       Definição:
-        pt: "Declara que é uma especificação correspondente à definição da Estratégia Nacional BIM BR."
-        es: "Declara que es una especificación correspondiente a las definiciones de la Estratagia Nacional BIM BR."
-        en: "Declares that it is a specification corresponding to the definition of the National BIM BR Strategy."
+        pt: "Declara que é um requisito correspondente à definição da Estratégia Nacional BIM BR."
+        es: "Declara que es un requisito correspondiente a la definición de la Estrategia Nacional BIM BR."
+        en: "Declare that it is a requirement corresponding to the definition of the National BIM BR Strategy."
+
+    - Classe: BIMBR.Código
+      Hierarquia:
+        Niv1: Projeto
+        Niv2: De.Especificação
+        Niv3: BIMBR.Especificações
+        Niv4: BIMBR.Especificação
+      Definição:
+        pt: "Declara que é um código catalogado na definição da Estratégia Nacional BIM BR."
+        es: "Declara que es un código catalogado en la definición de la Estrategia Nacional BIM BR."
+        en: "Declare that it is a Code in the definition of the National BIM BR Strategy."
+
+    - Classe: BIMBR.Aplicar
+      Hierarquia:
+        Niv1: Projeto
+        Niv2: De.Especificação
+        Niv3: BIMBR.Especificações
+        Niv4: BIMBR.Especificação
+      Definição:
+        pt: "Declara que é uma condicção de aplicação do requisito correspondente à definição da Estratégia Nacional BIM BR."
+        es: "Declara que es una condición para aplicar el requisito correspondiente a la definición de la Estrategia Nacional BIM BR."
+        en: "Declare that it is a condition for applying the requirement corresponding to the definition of the National BIM BR Strategy."
+
+    - Classe: BIMBR.Anexo
+      Hierarquia:
+        Niv1: Projeto
+        Niv2: De.Especificação
+        Niv3: BIMBR.Especificações
+        Niv4: BIMBR.Especificação
+      Definição:
+        pt: "Declara que é um Anexo catalogado na definição da Estratégia Nacional BIM BR."
+        es: "Declara que es un Anexo catalogado en la definición de la Estrategia Nacional BIM BR."
+        en: "Declare that it is an Annex cataloged in the definition of the National BIM BR Strategy."
+
+    - Classe: BIMBR.Fase
+      Hierarquia:
+        Niv1: Projeto
+        Niv2: De.Especificação
+        Niv3: BIMBR.Especificações
+        Niv4: BIMBR.Especificação
+      Definição:
+        pt: "Declara que é uma Fase catalogada na definição da Estratégia Nacional BIM BR."
+        es: "Declara que es una fase catalogada en la definición de la Estrategia Nacional BIM BR."
+        en: "Declare that it is a Phase cataloged in the definition of the National BIM BR Strategy."
+      Códigos:
+        código.abnt: "[ 1F ]"
+
+    - Classe: BIMBR.Modificador
+      Hierarquia:
+        Niv1: Projeto
+        Niv2: De.Especificação
+        Niv3: BIMBR.Especificações
+        Niv4: BIMBR.Especificação
+      Definição:
+        pt: "Declara que é um Modificador catalogado na definição da Estratégia Nacional BIM BR."
+        es: "Declara que es un modificador catalogado en la definición de la Estrategia Nacional BIM BR."
+        en: "Declare that it is a Modifier cataloged in the definition of the National BIM BR Strategy."
+
+    - Classe: BIMBR.Objeto
+      Hierarquia:
+        Niv1: Projeto
+        Niv2: De.Especificação
+        Niv3: BIMBR.Especificações
+        Niv4: BIMBR.Especificação
+      Definição:
+        pt: "Declara que é um Objeto catalogado na definição da Estratégia Nacional BIM BR."
+        es: "Declara que es un Objeto catalogado en la definición de la Estrategia Nacional BIM BR."
+        en: "Declare that it is an Object cataloged in the definition of the National BIM BR Strategy."
+
+    - Classe: BIMBR.Regime
+      Hierarquia:
+        Niv1: Projeto
+        Niv2: De.Especificação
+        Niv3: BIMBR.Especificações
+        Niv4: BIMBR.Especificação
+      Definição:
+        pt: "Declara que é um Regime catalogado na definição da Estratégia Nacional BIM BR."
+        es: "Declara que es un régimen catalogado en la definición de la Estrategia Nacional BIM BR."
+        en: "Declare that it is a Regime cataloged in the definition of the National BIM BR Strategy."
+
+    - Classe: BIMBR.Transição
+      Hierarquia:
+        Niv1: Projeto
+        Niv2: De.Especificação
+        Niv3: BIMBR.Especificações
+        Niv4: BIMBR.Especificação
+      Definição:
+        pt: "Declara que é uma Transição catalogado na definição da Estratégia Nacional BIM BR."
+        es: "Declara que es una transición catalogada en la definición de la Estrategia Nacional BIM BR."
+        en: "Declare that it is a Transition cataloged in the definition of the National BIM BR Strategy."
+
+    - Classe: BIMBR.Uso
+      Hierarquia:
+        Niv1: Projeto
+        Niv2: De.Especificação
+        Niv3: BIMBR.Especificações
+        Niv4: BIMBR.Especificação
+      Definição:
+        pt: "Declara que é um Uso BIM catalogado na definição da Estratégia Nacional BIM BR."
+        es: "Declara que es un Uso BIM catalogado en la definición de la Estrategia Nacional BIM BR."
+        en: "Declare that it is a BIM Use cataloged in the definition of the National BIM BR Strategy."
 
     - Classe: Raiz.IDS
       Hierarquia:
@@ -3165,133 +3266,133 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NACIONAL
-        classe: Especificações.BIMBR
+        classe: BIMBR.Especificações
         Fatos:
           descrição: "Conteiner principal da Especificação mínima de requisitos BIM para administração publica."
 
     - Indivíduo:
-        nome: IDS_NACIONAL_Apêndices
-        classe: Especificações.BIMBR
+        nome: IDS_NACIONAL_Anexos
+        classe: BIMBR.Anexo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           descrição: "Conteiner dos apêndices de requisitos BIM para administração publica."
 
     - Indivíduo:
         nome: IDS_NACIONAL_Aplicabilidade
-        classe: Especificações.BIMBR
+        classe: BIMBR.Anexo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           descrição: "Conteiner das condições de aplicabilidade dos requisitos catalogadas."
 
     - Indivíduo:
         nome: IDS_NACIONAL_Disciplinas
-        classe: Especificações.BIMBR
+        classe: BIMBR.Anexo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           descrição: "Conteiner das disciplinas catalogadas para requisitos BIM na administração publica."
 
     - Indivíduo:
         nome: IDS_NACIONAL_Requisitos
-        classe: Especificações.BIMBR
+        classe: BIMBR.Anexo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           descrição: "Conteiner dos requisitos catalogadas para requisitos BIM na administração publica."
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_A
-        classe: Especificações.BIMBR
+        nome: IDS_NAC_Anexo_A
+        classe: BIMBR.Anexo
         Fatos:
-          é.pertencente.a: "IDS_NACIONAL_Apêndices"
+          é.pertencente.a: "IDS_NACIONAL_Anexos"
           descrição: "Conteiner do apêndice A de requisitos BIM para administração publica."
           usado.para: "Identificar, objetos, circunstâncias, fases, usos e todos os campos codificados. É o que ativa o resto da planilha."
           quem.preenche: "Parte requerente; no repasse, o gestor do programa pode entregá-la pronta"
           quando.preencher: "Antes do edital."
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_B
-        classe: Especificações.BIMBR
+        nome: IDS_NAC_Anexo_B
+        classe: BIMBR.Anexo
         Fatos:
-          é.pertencente.a: "IDS_NACIONAL_Apêndices"
+          é.pertencente.a: "IDS_NACIONAL_Anexos"
           descrição: "Conteiner do apêndice B de requisitos BIM para administração publica."
           usado.para: "Para cada uso selecionado: decisão apoiada, resultado, marco, evidência."
           quem.preenche: "Parte requerente"
           quando.preencher: "Antes do edital."
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_C
-        classe: Especificações.BIMBR
+        nome: IDS_NAC_Anexo_C
+        classe: BIMBR.Anexo
         Fatos:
-          é.pertencente.a: "IDS_NACIONAL_Apêndices"
+          é.pertencente.a: "IDS_NACIONAL_Anexos"
           descrição: "Conteiner do apêndice C de requisitos BIM para administração publica."
           usado.para: "Declara o que cada objeto do modelo deve conter em cada fase. O órgão que preenche só amplia."
           quem.preenche: "Padrão nacional; o órgão pode ampliar"
           quando.preencher: "Antes do edital."
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_D
-        classe: Especificações.BIMBR
+        nome: IDS_NAC_Anexo_D
+        classe: BIMBR.Anexo
         Fatos:
-          é.pertencente.a: "IDS_NACIONAL_Apêndices"
+          é.pertencente.a: "IDS_NACIONAL_Anexos"
           descrição: "Conteiner do apêndice D de requisitos BIM para administração publica."
           usado.para: "Marcos, contêineres, formatos, responsáveis."
           quem.preenche: "Órgão fixa os marcos; a fornecedora detalha na mobilização"
           quando.preencher: "Base antes do edital; detalhe após a assinatura."
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_E
-        classe: Especificações.BIMBR
+        nome: IDS_NAC_Anexo_E
+        classe: BIMBR.Anexo
         Fatos:
-          é.pertencente.a: "IDS_NACIONAL_Apêndices"
+          é.pertencente.a: "IDS_NACIONAL_Anexos"
           descrição: "Conteiner do apêndice E de requisitos BIM para administração publica."
           usado.para: "Como a fornecedora líder vai atender ao Anexo. A aba E é a lista de conferência do órgão."
           quem.preenche: "Parte fornecedora líder elabora; o órgão confere na aba E e aprova"
           quando.preencher: "Após a assinatura (pré-contratual só se a ficha exigir)."
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_F
-        classe: Especificações.BIMBR
+        nome: IDS_NAC_Anexo_F
+        classe: BIMBR.Anexo
         Fatos:
-          é.pertencente.a: "IDS_NACIONAL_Apêndices"
+          é.pertencente.a: "IDS_NACIONAL_Anexos"
           descrição: "Conteiner do apêndice F de requisitos BIM para administração publica."
           usado.para: "EAP, seleção dos elementos, extração, composição, trilha de medição."
           quem.preenche: "Parte requerente fixa a EAP e a medição; a fornecedora líder completa a seleção dos elementos e a regra de extração"
           quando.preencher: "EAP e medição antes do edital; o restante antes da extração."
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_G
-        classe: Especificações.BIMBR
+        nome: IDS_NAC_Anexo_G
+        classe: BIMBR.Anexo
         Fatos:
-          é.pertencente.a: "IDS_NACIONAL_Apêndices"
+          é.pertencente.a: "IDS_NACIONAL_Anexos"
           descrição: "Conteiner do apêndice G de requisitos BIM para administração publica."
           usado.para: "Definir os métodos, as tolerâncias, as evidências e a gravidade de cada verificação."
           quem.preenche: "Parte requerente fixa; a fornecedora autoverifica"
           quando.preencher: "Antes do edital (padrão nacional pré-preenchido)."
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_H
-        classe: Especificações.BIMBR
+        nome: IDS_NAC_Anexo_H
+        classe: BIMBR.Anexo
         Fatos:
-          é.pertencente.a: "IDS_NACIONAL_Apêndices"
+          é.pertencente.a: "IDS_NACIONAL_Anexos"
           descrição: "Conteiner do apêndice H de requisitos BIM para administração publica."
           usado.para: "Modelos, levantamentos, bibliotecas e documentos que o órgão entrega."
           quem.preenche: "Parte requerente"
           quando.preencher: "Antes do edital."
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_I
-        classe: Especificações.BIMBR
+        nome: IDS_NAC_Anexo_I
+        classe: BIMBR.Anexo
         Fatos:
-          é.pertencente.a: "IDS_NACIONAL_Apêndices"
+          é.pertencente.a: "IDS_NACIONAL_Anexos"
           descrição: "Conteiner do apêndice I de requisitos BIM para administração publica."
           usado.para: "Dados e documentos para a operação, sistema de destino, responsável pela atualização."
           quem.preenche: "Operação/manutenção define; a fornecedora entrega"
           quando.preencher: "Antes do edital, se houver transição para a operação."
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_J
-        classe: Especificações.BIMBR
+        nome: IDS_NAC_Anexo_J
+        classe: BIMBR.Anexo
         Fatos:
-          é.pertencente.a: "IDS_NACIONAL_Apêndices"
+          é.pertencente.a: "IDS_NACIONAL_Anexos"
           descrição: "Conteiner do apêndice J de requisitos BIM para administração publica."
           usado.para: "Decisões que alteram prazo, escopo ou conteúdo da informação."
           quem.preenche: "Quem decide"
@@ -3299,9 +3400,9 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_Bloco_1
-        classe: Requer.BIM.BR
+        classe: BIMBR.Anexo
         Fatos:
-          é.pertencente.a: "IDS_NAC_Apêndice_A"
+          é.pertencente.a: "IDS_NAC_Anexo_A"
           descrição: "Conteiner do Bloco 1 do apêndice A de requisitos BIM para administração publica."
           bimbr.eixo: "Modificador"
           descrição: "MD-2 Lotes ou contratos simultâneos"
@@ -3311,9 +3412,9 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_Bloco_2
-        classe: Requer.BIM.BR
+        classe: BIMBR.Anexo
         Fatos:
-          é.pertencente.a: "IDS_NAC_Apêndice_A"
+          é.pertencente.a: "IDS_NAC_Anexo_A"
           descrição: "Conteiner do Bloco 2 do apêndice A de requisitos BIM para administração publica."
           bimbr.eixo: "Modificador"
           descrição: "MD-3 Financiador, gestor do programa ou mandatária (repasse)"
@@ -3323,9 +3424,9 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_Bloco_3
-        classe: Requer.BIM.BR
+        classe: BIMBR.Anexo
         Fatos:
-          é.pertencente.a: "IDS_NAC_Apêndice_A"
+          é.pertencente.a: "IDS_NAC_Anexo_A"
           descrição: "Conteiner do Bloco 3 do apêndice A de requisitos BIM para administração publica."
           bimbr.eixo: "Modificador"
           descrição: "MD-3 Financiador, gestor do programa ou mandatária (repasse)"
@@ -3335,9 +3436,9 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_Bloco_4
-        classe: Requer.BIM.BR
+        classe: BIMBR.Anexo
         Fatos:
-          é.pertencente.a: "IDS_NAC_Apêndice_A"
+          é.pertencente.a: "IDS_NAC_Anexo_A"
           descrição: "Conteiner do Bloco 4 do apêndice A de requisitos BIM para administração publica."
           bimbr.eixo: "Modificador"
           descrição: "MD-3 Financiador, gestor do programa ou mandatária (repasse)"
@@ -3346,650 +3447,650 @@ Ontologia:
           bimbr.ficha.bloco: "Bloco 4 — Informação para a análise do repasse (só com MD-3)"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_B_01
-        classe: Requer.BIM.BR
+        nome: IDS_NAC_B_01
+        classe: BIMBR.Código
         Fatos:
-          é.pertencente.a: "IDS_NAC_Apêndice_B"
-          bimbr.apêndice: "Apêndice B"
+          é.pertencente.a: "IDS_NAC_Anexo_B"
+          bimbr.apêndice: "Anexo B"
           bimbr.coluna: "Uso BIM"
           que.registrar: "Código da lista nacional (U-01 a U-15, seção 5.1) ou uso adicional declarado (RQ-5.03)."
           quem.registra: "null requerente"
           quando.registrar: "null requerente"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_B_02
-        classe: Requer.BIM.BR
+        nome: IDS_NAC_B_02
+        classe: BIMBR.Código
         Fatos:
-          é.pertencente.a: "IDS_NAC_Apêndice_B"
-          bimbr.apêndice: "Apêndice B"
+          é.pertencente.a: "IDS_NAC_Anexo_B"
+          bimbr.apêndice: "Anexo B"
           bimbr.coluna: "Decisão apoiada"
           que.registrar: "Uma das decisões do RQ-4.02, com a fase em que ocorre."
           quem.registra: "null requerente"
           quando.registrar: "null requerente"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_B_03
-        classe: Requer.BIM.BR
+        nome: IDS_NAC_B_03
+        classe: BIMBR.Código
         Fatos:
-          é.pertencente.a: "IDS_NAC_Apêndice_B"
-          bimbr.apêndice: "Apêndice B"
+          é.pertencente.a: "IDS_NAC_Anexo_B"
+          bimbr.apêndice: "Anexo B"
           bimbr.coluna: "Requisitos"
           que.registrar: "Identificadores RQ deste Anexo que o uso ativa (seção 5.1). Requisitos fixos do cap. 6 são listados uma vez, na linha 'Padrão de informação'."
           quem.registra: "null requerente"
           quando.registrar: "null requerente"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_B_04
-        classe: Requer.BIM.BR
+        nome: IDS_NAC_B_04
+        classe: BIMBR.Código
         Fatos:
-          é.pertencente.a: "IDS_NAC_Apêndice_B"
-          bimbr.apêndice: "Apêndice B"
+          é.pertencente.a: "IDS_NAC_Anexo_B"
+          bimbr.apêndice: "Anexo B"
           bimbr.coluna: "Resultado esperado"
           que.registrar: "O que o uso produz, em uma frase verificável (seção 5.1 ou definição do uso adicional)."
           quem.registra: "null requerente"
           quando.registrar: "null requerente"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_B_05
-        classe: Requer.BIM.BR
+        nome: IDS_NAC_B_05
+        classe: BIMBR.Código
         Fatos:
-          é.pertencente.a: "IDS_NAC_Apêndice_B"
-          bimbr.apêndice: "Apêndice B"
+          é.pertencente.a: "IDS_NAC_Anexo_B"
+          bimbr.apêndice: "Anexo B"
           bimbr.coluna: "Marco de entrega"
           que.registrar: "Marco do Apêndice D em que o resultado é submetido."
           quem.registra: "null requerente"
           quando.registrar: "null requerente"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_B_06
-        classe: Requer.BIM.BR
+        nome: IDS_NAC_B_06
+        classe: BIMBR.Código
         Fatos:
-          é.pertencente.a: "IDS_NAC_Apêndice_B"
-          bimbr.apêndice: "Apêndice B"
+          é.pertencente.a: "IDS_NAC_Anexo_B"
+          bimbr.apêndice: "Anexo B"
           bimbr.coluna: "Verificação"
           que.registrar: "Tipos de verificação (A, G, T) e linha do Apêndice G."
           quem.registra: "null requerente"
           quando.registrar: "null requerente"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_B_07
-        classe: Requer.BIM.BR
+        nome: IDS_NAC_B_07
+        classe: BIMBR.Código
         Fatos:
-          é.pertencente.a: "IDS_NAC_Apêndice_B"
-          bimbr.apêndice: "Apêndice B"
+          é.pertencente.a: "IDS_NAC_Anexo_B"
+          bimbr.apêndice: "Anexo B"
           bimbr.coluna: "Evidência"
           que.registrar: "Documento ou registro que prova o atendimento (relatório IDS, relatório de coordenação, planilha com ART, ata de aceite)."
           quem.registra: "null requerente"
           quando.registrar: "null requerente"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_B_08
-        classe: Requer.BIM.BR
+        nome: IDS_NAC_B_08
+        classe: BIMBR.Código
         Fatos:
-          é.pertencente.a: "IDS_NAC_Apêndice_B"
-          bimbr.apêndice: "Apêndice B"
+          é.pertencente.a: "IDS_NAC_Anexo_B"
+          bimbr.apêndice: "Anexo B"
           bimbr.coluna: "Responsável"
           que.registrar: "PFL para produzir; PR para aceitar; financiador quando executa a verificação A (RQ-1.05)."
           quem.registra: "null requerente"
           quando.registrar: "null requerente"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_D_01
-        classe: Requer.BIM.BR
+        nome: IDS_NAC_D_01
+        classe: BIMBR.Código
         Fatos:
-          é.pertencente.a: "IDS_NAC_Apêndice_D"
-          bimbr.apêndice: "Apêndice D"
+          é.pertencente.a: "IDS_NAC_Anexo_D"
+          bimbr.apêndice: "Anexo D"
           bimbr.coluna: "Marco"
           que.registrar: "Identificador (M1, M2…), nome, fase (F0–F7) e decisão do RQ-4.02. Um marco de aceite por fase abrangida é sempre exigido (RQ-7.01)."
           quem.registra: "Parte requerente"
           quando.registrar: "Antes do edital"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_D_02
-        classe: Requer.BIM.BR
+        nome: IDS_NAC_D_02
+        classe: BIMBR.Código
         Fatos:
-          é.pertencente.a: "IDS_NAC_Apêndice_D"
-          bimbr.apêndice: "Apêndice D"
+          é.pertencente.a: "IDS_NAC_Anexo_D"
+          bimbr.apêndice: "Anexo D"
           bimbr.coluna: "Data ou evento"
           que.registrar: "Data-limite ou evento ('30 dias após aceite de M2'). Preferir evento quando o cronograma depender de aceites."
           quem.registra: "Parte requerente"
           quando.registrar: "Antes do edital"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_D_03
-        classe: Requer.BIM.BR
+        nome: IDS_NAC_D_03
+        classe: BIMBR.Código
         Fatos:
-          é.pertencente.a: "IDS_NAC_Apêndice_D"
-          bimbr.apêndice: "Apêndice D"
+          é.pertencente.a: "IDS_NAC_Anexo_D"
+          bimbr.apêndice: "Anexo D"
           bimbr.coluna: "Contêiner"
           que.registrar: "Nome do contêiner (regra do RQ-6.08 ou 'conforme BEP') e tipo: modelo IFC, federado, relatório, documento derivado."
           quem.registra: "Parte requerente; PFL detalha"
           quando.registrar: "Antes do edital, BEP"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_D_04
-        classe: Requer.BIM.BR
+        nome: IDS_NAC_D_04
+        classe: BIMBR.Código
         Fatos:
-          é.pertencente.a: "IDS_NAC_Apêndice_D"
-          bimbr.apêndice: "Apêndice D"
+          é.pertencente.a: "IDS_NAC_Anexo_D"
+          bimbr.apêndice: "Anexo D"
           bimbr.coluna: "Disciplina ou sistema"
           que.registrar: "Da lista do RQ-6.03."
           quem.registra: "Parte requerente"
           quando.registrar: "Antes do edital"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_D_05
-        classe: Requer.BIM.BR
+        nome: IDS_NAC_D_05
+        classe: BIMBR.Código
         Fatos:
-          é.pertencente.a: "IDS_NAC_Apêndice_D"
-          bimbr.apêndice: "Apêndice D"
+          é.pertencente.a: "IDS_NAC_Anexo_D"
+          bimbr.apêndice: "Anexo D"
           bimbr.coluna: "Formato"
           que.registrar: "IFC no esquema declarado, PDF/A, BCF, planilha. Formato complementar só se previsto no TR com justificativa (RQ-6.04), sempre além do IFC."
           quem.registra: "Parte requerente"
           quando.registrar: "Antes do edital"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_D_06
-        classe: Requer.BIM.BR
+        nome: IDS_NAC_D_06
+        classe: BIMBR.Código
         Fatos:
-          é.pertencente.a: "IDS_NAC_Apêndice_D"
-          bimbr.apêndice: "Apêndice D"
+          é.pertencente.a: "IDS_NAC_Anexo_D"
+          bimbr.apêndice: "Anexo D"
           bimbr.coluna: "Responsável"
           que.registrar: "PFL (produz); PR (aceita); financiador (verificação A), quando houver."
           quem.registra: "Parte requerente"
           quando.registrar: "Antes do edital"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_D_07
-        classe: Requer.BIM.BR
+        nome: IDS_NAC_D_07
+        classe: BIMBR.Código
         Fatos:
-          é.pertencente.a: "IDS_NAC_Apêndice_D"
-          bimbr.apêndice: "Apêndice D"
+          é.pertencente.a: "IDS_NAC_Anexo_D"
+          bimbr.apêndice: "Anexo D"
           bimbr.coluna: "Estado esperado após aceite"
           que.registrar: "Estado da ABNT PR 1015 esperado após o marco (RQ-8.04); em marco de aceite, 'Publicado'."
           quem.registra: "Parte requerente"
           quando.registrar: "Antes do edital"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_D_08
-        classe: Requer.BIM.BR
+        nome: IDS_NAC_D_08
+        classe: BIMBR.Código
         Fatos:
-          é.pertencente.a: "IDS_NAC_Apêndice_D"
-          bimbr.apêndice: "Apêndice D"
+          é.pertencente.a: "IDS_NAC_Anexo_D"
+          bimbr.apêndice: "Anexo D"
           bimbr.coluna: "Dependências"
           que.registrar: "Contêineres que precisam estar aceitos antes (por exemplo, arquitetura aceita antes de instalações no mesmo marco)."
           quem.registra: "PFL, no BEP"
           quando.registrar: "BEP"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_D_09
-        classe: Requer.BIM.BR
+        nome: IDS_NAC_D_09
+        classe: BIMBR.Código
         Fatos:
-          é.pertencente.a: "IDS_NAC_Apêndice_D"
-          bimbr.apêndice: "Apêndice D"
+          é.pertencente.a: "IDS_NAC_Anexo_D"
+          bimbr.apêndice: "Anexo D"
           bimbr.coluna: "Verificação"
           que.registrar: "Linhas do Apêndice G aplicáveis."
           quem.registra: "Parte requerente"
           quando.registrar: "Antes do edital"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_E_01
-        classe: Requer.BIM.BR
+        nome: IDS_NAC_E_01
+        classe: BIMBR.Código
         Fatos:
-          é.pertencente.a: "IDS_NAC_Apêndice_E"
-          bimbr.apêndice: "Apêndice E"
+          é.pertencente.a: "IDS_NAC_Anexo_E"
+          bimbr.apêndice: "Anexo E"
           bimbr.coluna: "Seção, título, conteúdo mínimo e requisito"
           que.registrar: "Roteiro do Apêndice E do Anexo. Já preenchidos; não alterar."
           quem.registra: "Padrão nacional"
           quando.registrar: "—"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_E_02
-        classe: Requer.BIM.BR
+        nome: IDS_NAC_E_02
+        classe: BIMBR.Código
         Fatos:
-          é.pertencente.a: "IDS_NAC_Apêndice_E"
-          bimbr.apêndice: "Apêndice E"
+          é.pertencente.a: "IDS_NAC_Anexo_E"
+          bimbr.apêndice: "Anexo E"
           bimbr.coluna: "Atende?"
           que.registrar: "S (atende), Parcial ou N (não atende)."
           quem.registra: "Parte requerente"
           quando.registrar: "Ao receber cada revisão do BEP"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_E_03
-        classe: Requer.BIM.BR
+        nome: IDS_NAC_E_03
+        classe: BIMBR.Código
         Fatos:
-          é.pertencente.a: "IDS_NAC_Apêndice_E"
-          bimbr.apêndice: "Apêndice E"
+          é.pertencente.a: "IDS_NAC_Anexo_E"
+          bimbr.apêndice: "Anexo E"
           bimbr.coluna: "Observação do órgão"
           que.registrar: "O que falta ou deve ser corrigido, com referência à página ou item do BEP."
           quem.registra: "Parte requerente"
           quando.registrar: "Ao receber cada revisão do BEP"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_F_01
-        classe: Requer.BIM.BR
+        nome: IDS_NAC_F_01
+        classe: BIMBR.Código
         Fatos:
-          é.pertencente.a: "IDS_NAC_Apêndice_F"
-          bimbr.apêndice: "Apêndice F"
+          é.pertencente.a: "IDS_NAC_Anexo_F"
+          bimbr.apêndice: "Anexo F"
           bimbr.coluna: "Grupo (1º nível da EAP)"
           que.registrar: "Conforme o RQ-10.01: estrutura definida pelo órgão; referência orientativa: grupos B.2 a B.10 do Anexo B da ABNT NBR 12721."
           quem.registra: "Parte requerente"
           quando.registrar: "Antes do edital"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_F_02
-        classe: Requer.BIM.BR
+        nome: IDS_NAC_F_02
+        classe: BIMBR.Código
         Fatos:
-          é.pertencente.a: "IDS_NAC_Apêndice_F"
-          bimbr.apêndice: "Apêndice F"
+          é.pertencente.a: "IDS_NAC_Anexo_F"
+          bimbr.apêndice: "Anexo F"
           bimbr.coluna: "CodigoEAP"
           que.registrar: "Código do pacote (RQ-10.02), único no empreendimento; é o valor gravado na propriedade CodigoEAP dos elementos (RQ-6.15)."
           quem.registra: "PR define a estrutura; PFL codifica"
           quando.registrar: "Antes do edital; F3"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_F_03
-        classe: Requer.BIM.BR
+        nome: IDS_NAC_F_03
+        classe: BIMBR.Código
         Fatos:
-          é.pertencente.a: "IDS_NAC_Apêndice_F"
-          bimbr.apêndice: "Apêndice F"
+          é.pertencente.a: "IDS_NAC_Anexo_F"
+          bimbr.apêndice: "Anexo F"
           bimbr.coluna: "Seleção dos elementos"
           que.registrar: "Entidade IFC e PredefinedType, propriedade (por exemplo, LoadBearing) e, quando útil, a classe do sistema de classificação adotado."
           quem.registra: "PFL"
           quando.registrar: "F3"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_F_04
-        classe: Requer.BIM.BR
+        nome: IDS_NAC_F_04
+        classe: BIMBR.Código
         Fatos:
-          é.pertencente.a: "IDS_NAC_Apêndice_F"
-          bimbr.apêndice: "Apêndice F"
+          é.pertencente.a: "IDS_NAC_Anexo_F"
+          bimbr.apêndice: "Anexo F"
           bimbr.coluna: "Regra de extração"
           que.registrar: "Grandeza do IFC (Qto_), camada do IfcMaterialLayerSet ou propriedade; dedução ou agregação; arredondamento; unidade e, quando diferir da unidade da composição de referência, a regra de conversão (RQ-10.05, RQ-10.06, RQ-10.16)."
           quem.registra: "PFL, conforme cap. 10"
           quando.registrar: "F3"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_F_05
-        classe: Requer.BIM.BR
+        nome: IDS_NAC_F_05
+        classe: BIMBR.Código
         Fatos:
-          é.pertencente.a: "IDS_NAC_Apêndice_F"
-          bimbr.apêndice: "Apêndice F"
+          é.pertencente.a: "IDS_NAC_Anexo_F"
+          bimbr.apêndice: "Anexo F"
           bimbr.coluna: "Item da planilha"
           que.registrar: "Preenchido só quando o pacote tiver mais de uma regra de extração: número do item da planilha orçamentária a que a regra se refere. Nos demais casos fica em branco, e a ligação com os itens é a da planilha (RQ-10.09). Item sem representação no modelo é marcado como tal, com remissão à memória de cálculo (RQ-10.07)."
           quem.registra: "PFL"
           quando.registrar: "F3"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_F_06
-        classe: Requer.BIM.BR
+        nome: IDS_NAC_F_06
+        classe: BIMBR.Código
         Fatos:
-          é.pertencente.a: "IDS_NAC_Apêndice_F"
-          bimbr.apêndice: "Apêndice F"
+          é.pertencente.a: "IDS_NAC_Anexo_F"
+          bimbr.apêndice: "Anexo F"
           bimbr.coluna: "Medição"
           que.registrar: "Preço unitário: grandeza medida por pacote. Demais regimes: evento(s) de pagamento a que o pacote contribui (tabela de eventos)."
           quem.registra: "Parte requerente"
           quando.registrar: "Antes do edital"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_G_01
-        classe: Requer.BIM.BR
+        nome: IDS_NAC_G_01
+        classe: BIMBR.Código
         Fatos:
-          é.pertencente.a: "IDS_NAC_Apêndice_G"
-          bimbr.apêndice: "Apêndice G"
+          é.pertencente.a: "IDS_NAC_Anexo_G"
+          bimbr.apêndice: "Anexo G"
           bimbr.coluna: "Requisito"
           que.registrar: "Identificador RQ ou item do Apêndice C."
           quem.registra: "Padrão nacional; o órgão acrescenta linhas"
           quando.registrar: "Antes do edital"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_G_02
-        classe: Requer.BIM.BR
+        nome: IDS_NAC_G_02
+        classe: BIMBR.Código
         Fatos:
-          é.pertencente.a: "IDS_NAC_Apêndice_G"
-          bimbr.apêndice: "Apêndice G"
+          é.pertencente.a: "IDS_NAC_Anexo_G"
+          bimbr.apêndice: "Anexo G"
           bimbr.coluna: "Dimensão"
           que.registrar: "Interoperabilidade, referenciamento, estrutura espacial, identificação, classificação, coordenação, alfanumérica, documental, governança da entrega."
           quem.registra: "Padrão nacional"
           quando.registrar: "Fixo"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_G_03
-        classe: Requer.BIM.BR
+        nome: IDS_NAC_G_03
+        classe: BIMBR.Código
         Fatos:
-          é.pertencente.a: "IDS_NAC_Apêndice_G"
-          bimbr.apêndice: "Apêndice G"
+          é.pertencente.a: "IDS_NAC_Anexo_G"
+          bimbr.apêndice: "Anexo G"
           bimbr.coluna: "Critério 19650-4"
           que.registrar: "Ambiente comum de dados, conformidade, continuidade, comunicação, consistência ou completude — seção 7 da ABNT NBR ISO 19650-4 (RQ-11.06)."
           quem.registra: "Padrão nacional"
           quando.registrar: "Fixo"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_G_04
-        classe: Requer.BIM.BR
+        nome: IDS_NAC_G_04
+        classe: BIMBR.Código
         Fatos:
-          é.pertencente.a: "IDS_NAC_Apêndice_G"
-          bimbr.apêndice: "Apêndice G"
+          é.pertencente.a: "IDS_NAC_Anexo_G"
+          bimbr.apêndice: "Anexo G"
           bimbr.coluna: "Tipo de verificação"
           que.registrar: "A (IDS), G (coordenação), T (técnica)."
           quem.registra: "Padrão nacional"
           quando.registrar: "Fixo"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_G_05
-        classe: Requer.BIM.BR
+        nome: IDS_NAC_G_05
+        classe: BIMBR.Código
         Fatos:
-          é.pertencente.a: "IDS_NAC_Apêndice_G"
-          bimbr.apêndice: "Apêndice G"
+          é.pertencente.a: "IDS_NAC_Anexo_G"
+          bimbr.apêndice: "Anexo G"
           bimbr.coluna: "Método"
           que.registrar: "Como se testa."
           quem.registra: "Padrão nacional"
           quando.registrar: "Fixo"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_G_06
-        classe: Requer.BIM.BR
+        nome: IDS_NAC_G_06
+        classe: BIMBR.Código
         Fatos:
-          é.pertencente.a: "IDS_NAC_Apêndice_G"
-          bimbr.apêndice: "Apêndice G"
+          é.pertencente.a: "IDS_NAC_Anexo_G"
+          bimbr.apêndice: "Anexo G"
           bimbr.coluna: "Tolerância"
           que.registrar: "Limite aceito; o órgão ajusta."
           quem.registra: "Parte requerente"
           quando.registrar: "Antes do edital"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_G_07
-        classe: Requer.BIM.BR
+        nome: IDS_NAC_G_07
+        classe: BIMBR.Código
         Fatos:
-          é.pertencente.a: "IDS_NAC_Apêndice_G"
-          bimbr.apêndice: "Apêndice G"
+          é.pertencente.a: "IDS_NAC_Anexo_G"
+          bimbr.apêndice: "Anexo G"
           bimbr.coluna: "Severidade"
           que.registrar: "Bloqueante, maior, menor (RQ-11.08). Falhas do cap. 6 são bloqueantes."
           quem.registra: "Padrão nacional"
           quando.registrar: "Fixo"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_G_08
-        classe: Requer.BIM.BR
+        nome: IDS_NAC_G_08
+        classe: BIMBR.Código
         Fatos:
-          é.pertencente.a: "IDS_NAC_Apêndice_G"
-          bimbr.apêndice: "Apêndice G"
+          é.pertencente.a: "IDS_NAC_Anexo_G"
+          bimbr.apêndice: "Anexo G"
           bimbr.coluna: "Evidência e responsável"
           que.registrar: "Relatório IDS, de coordenação, BCF, parecer; PFL autoverifica, PR (ou financiador) verifica."
           quem.registra: "Padrão nacional"
           quando.registrar: "Fixo"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_G_09
-        classe: Requer.BIM.BR
+        nome: IDS_NAC_G_09
+        classe: BIMBR.Código
         Fatos:
-          é.pertencente.a: "IDS_NAC_Apêndice_G"
-          bimbr.apêndice: "Apêndice G"
+          é.pertencente.a: "IDS_NAC_Anexo_G"
+          bimbr.apêndice: "Anexo G"
           bimbr.coluna: "Prazo"
           que.registrar: "Prazo de verificação do RQ-11.10, fixado no TR."
           quem.registra: "Parte requerente"
           quando.registrar: "Antes do edital"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_H_01
-        classe: Requer.BIM.BR
+        nome: IDS_NAC_H_01
+        classe: BIMBR.Código
         Fatos:
-          é.pertencente.a: "IDS_NAC_Apêndice_H"
-          bimbr.apêndice: "Apêndice H"
+          é.pertencente.a: "IDS_NAC_Anexo_H"
+          bimbr.apêndice: "Anexo H"
           bimbr.coluna: "Recurso"
           que.registrar: "Nome e tipo (modelo de referência ou do ativo, levantamento, programa de necessidades, biblioteca, padrão, manual)."
           quem.registra: "Parte requerente"
           quando.registrar: "Antes do edital"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_H_02
-        classe: Requer.BIM.BR
+        nome: IDS_NAC_H_02
+        classe: BIMBR.Código
         Fatos:
-          é.pertencente.a: "IDS_NAC_Apêndice_H"
-          bimbr.apêndice: "Apêndice H"
+          é.pertencente.a: "IDS_NAC_Anexo_H"
+          bimbr.apêndice: "Anexo H"
           bimbr.coluna: "Identificação e revisão"
           que.registrar: "Código, título, revisão, data; contêiner no CDE."
           quem.registra: "Parte requerente"
           quando.registrar: "Antes do edital"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_H_03
-        classe: Requer.BIM.BR
+        nome: IDS_NAC_H_03
+        classe: BIMBR.Código
         Fatos:
-          é.pertencente.a: "IDS_NAC_Apêndice_H"
-          bimbr.apêndice: "Apêndice H"
+          é.pertencente.a: "IDS_NAC_Anexo_H"
+          bimbr.apêndice: "Anexo H"
           bimbr.coluna: "Formato e acesso"
           que.registrar: "IFC, PDF/A, planilha, nuvem de pontos etc.; onde se obtém."
           quem.registra: "Parte requerente"
           quando.registrar: "Antes do edital"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_H_04
-        classe: Requer.BIM.BR
+        nome: IDS_NAC_H_04
+        classe: BIMBR.Código
         Fatos:
-          é.pertencente.a: "IDS_NAC_Apêndice_H"
-          bimbr.apêndice: "Apêndice H"
+          é.pertencente.a: "IDS_NAC_Anexo_H"
+          bimbr.apêndice: "Anexo H"
           bimbr.coluna: "Natureza"
           que.registrar: "Padrão a cumprir · recurso de referência · levantamento · modelo fornecido."
           quem.registra: "Parte requerente"
           quando.registrar: "Antes do edital"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_H_05
-        classe: Requer.BIM.BR
+        nome: IDS_NAC_H_05
+        classe: BIMBR.Código
         Fatos:
-          é.pertencente.a: "IDS_NAC_Apêndice_H"
-          bimbr.apêndice: "Apêndice H"
+          é.pertencente.a: "IDS_NAC_Anexo_H"
+          bimbr.apêndice: "Anexo H"
           bimbr.coluna: "Confiabilidade"
           que.registrar: "Verificado (o órgão responde); não verificado (a PFL confere); indicativo (só orientação)."
           quem.registra: "Parte requerente"
           quando.registrar: "Antes do edital"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_H_06
-        classe: Requer.BIM.BR
+        nome: IDS_NAC_H_06
+        classe: BIMBR.Código
         Fatos:
-          é.pertencente.a: "IDS_NAC_Apêndice_H"
-          bimbr.apêndice: "Apêndice H"
+          é.pertencente.a: "IDS_NAC_Anexo_H"
+          bimbr.apêndice: "Anexo H"
           bimbr.coluna: "Restrições"
           que.registrar: "Direitos autorais, sigilo, dados pessoais, validade."
           quem.registra: "Parte requerente"
           quando.registrar: "Antes do edital"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_H_07
-        classe: Requer.BIM.BR
+        nome: IDS_NAC_H_07
+        classe: BIMBR.Código
         Fatos:
-          é.pertencente.a: "IDS_NAC_Apêndice_H"
-          bimbr.apêndice: "Apêndice H"
+          é.pertencente.a: "IDS_NAC_Anexo_H"
+          bimbr.apêndice: "Anexo H"
           bimbr.coluna: "Limitações encontradas"
           que.registrar: "Inconsistências apontadas pela PFL na mobilização e decisão do órgão."
           quem.registra: "PFL registra; PR decide"
           quando.registrar: "Mobilização"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_I_01
-        classe: Requer.BIM.BR
+        nome: IDS_NAC_I_01
+        classe: BIMBR.Código
         Fatos:
-          é.pertencente.a: "IDS_NAC_Apêndice_I"
-          bimbr.apêndice: "Apêndice I"
+          é.pertencente.a: "IDS_NAC_Anexo_I"
+          bimbr.apêndice: "Anexo I"
           bimbr.coluna: "Objeto do ativo"
           que.registrar: "Classe IFC e tipo dos elementos que o órgão mantém; referência ao Apêndice C, fase F7."
           quem.registra: "Parte requerente (manutenção)"
           quando.registrar: "Antes do edital"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_I_02
-        classe: Requer.BIM.BR
+        nome: IDS_NAC_I_02
+        classe: BIMBR.Código
         Fatos:
-          é.pertencente.a: "IDS_NAC_Apêndice_I"
-          bimbr.apêndice: "Apêndice I"
+          é.pertencente.a: "IDS_NAC_Anexo_I"
+          bimbr.apêndice: "Anexo I"
           bimbr.coluna: "Informação exigida"
           que.registrar: "Propriedades (Pset_ da ABNT NBR ISO 16739-1 ou do conjunto do órgão): identificação, localização, sistema atendido, fabricante, modelo, série, garantia, data de instalação, condição e estado operacional na entrega, criticidade para o funcionamento do prédio, com a fonte de cada dado (documento, placa do equipamento ou levantamento). Dado indisponível fica vazio (RQ-6.06) e é listado, com o motivo, na entrega para operação."
           quem.registra: "Parte requerente"
           quando.registrar: "Antes do edital"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_I_03
-        classe: Requer.BIM.BR
+        nome: IDS_NAC_I_03
+        classe: BIMBR.Código
         Fatos:
-          é.pertencente.a: "IDS_NAC_Apêndice_I"
-          bimbr.apêndice: "Apêndice I"
+          é.pertencente.a: "IDS_NAC_Anexo_I"
+          bimbr.apêndice: "Anexo I"
           bimbr.coluna: "Documentos"
           que.registrar: "Manual de uso, operação e manutenção (ABNT NBR 14037), programa de manutenção (ABNT NBR 5674), manuais dos equipamentos, certificados, testes de comissionamento e garantias, associados ao elemento ou à edificação por IfcDocumentInformation; e as instruções de atualização do modelo e dos dados (RQ-12.07)."
           quem.registra: "Parte requerente"
           quando.registrar: "Antes do edital"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_I_04
-        classe: Requer.BIM.BR
+        nome: IDS_NAC_I_04
+        classe: BIMBR.Código
         Fatos:
-          é.pertencente.a: "IDS_NAC_Apêndice_I"
-          bimbr.apêndice: "Apêndice I"
+          é.pertencente.a: "IDS_NAC_Anexo_I"
+          bimbr.apêndice: "Anexo I"
           bimbr.coluna: "Dados de manutenção e desempenho"
           que.registrar: "Quando a operação os usar: vida útil de projeto e histórico de intervenções, como propriedades do elemento (coluna 'Informação exigida'); consumo de energia e de água referenciado ao identificador do sistema ou do ambiente, sem exigir sensores ou medição automática."
           quem.registra: "Operação/manutenção define"
           quando.registrar: "Antes do edital"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_I_05
-        classe: Requer.BIM.BR
+        nome: IDS_NAC_I_05
+        classe: BIMBR.Código
         Fatos:
-          é.pertencente.a: "IDS_NAC_Apêndice_I"
-          bimbr.apêndice: "Apêndice I"
+          é.pertencente.a: "IDS_NAC_Anexo_I"
+          bimbr.apêndice: "Anexo I"
           bimbr.coluna: "Sistema de destino"
           que.registrar: "Sistema de gestão de ativos ou manutenção do órgão e formato de importação (IFC, tabela acordada); exigência de que o como construído seja importável sem recodificação. Quando os dados ficarem nesse sistema, o modelo guarda o identificador de ligação, a fonte oficial e a data da última sincronização."
           quem.registra: "Parte requerente"
           quando.registrar: "Antes do edital"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_I_06
-        classe: Requer.BIM.BR
+        nome: IDS_NAC_I_06
+        classe: BIMBR.Código
         Fatos:
-          é.pertencente.a: "IDS_NAC_Apêndice_I"
-          bimbr.apêndice: "Apêndice I"
+          é.pertencente.a: "IDS_NAC_Anexo_I"
+          bimbr.apêndice: "Anexo I"
           bimbr.coluna: "Codificação de ativos"
           que.registrar: "Código de patrimônio ou de manutenção do órgão, em propriedade nomeada, ligado ao GlobalId."
           quem.registra: "PR define; PFL grava"
           quando.registrar: "F6"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_I_07
-        classe: Requer.BIM.BR
+        nome: IDS_NAC_I_07
+        classe: BIMBR.Código
         Fatos:
-          é.pertencente.a: "IDS_NAC_Apêndice_I"
-          bimbr.apêndice: "Apêndice I"
+          é.pertencente.a: "IDS_NAC_Anexo_I"
+          bimbr.apêndice: "Anexo I"
           bimbr.coluna: "Responsável pela atualização"
           que.registrar: "Quem mantém o modelo do ativo após o recebimento, com que periodicidade ou gatilho. A cada intervenção, o modelo guarda a data e a referência ao registro no sistema de manutenção; a ordem de serviço permanece nesse sistema."
           quem.registra: "Parte requerente"
           quando.registrar: "Antes do edital"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_J_07
-        classe: Requer.BIM.BR
+        nome: IDS_NAC_J_07
+        classe: BIMBR.Código
         Fatos:
-          é.pertencente.a: "IDS_NAC_Apêndice_J"
-          bimbr.apêndice: "Apêndice J"
+          é.pertencente.a: "IDS_NAC_Anexo_J"
+          bimbr.apêndice: "Anexo J"
           bimbr.coluna: "Identificador"
           que.registrar: "RD-nnn, sequencial no contrato."
           quem.registra: "Parte requerente"
           quando.registrar: "Na decisão"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_J_08
-        classe: Requer.BIM.BR
+        nome: IDS_NAC_J_08
+        classe: BIMBR.Código
         Fatos:
-          é.pertencente.a: "IDS_NAC_Apêndice_J"
-          bimbr.apêndice: "Apêndice J"
+          é.pertencente.a: "IDS_NAC_Anexo_J"
+          bimbr.apêndice: "Anexo J"
           bimbr.coluna: "Data e responsável"
           que.registrar: "Data; fiscal técnico ou gestor do contrato que decide."
           quem.registra: "Parte requerente"
           quando.registrar: "Na decisão"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_J_09
-        classe: Requer.BIM.BR
+        nome: IDS_NAC_J_09
+        classe: BIMBR.Código
         Fatos:
-          é.pertencente.a: "IDS_NAC_Apêndice_J"
-          bimbr.apêndice: "Apêndice J"
+          é.pertencente.a: "IDS_NAC_Anexo_J"
+          bimbr.apêndice: "Anexo J"
           bimbr.coluna: "Requisito afetado"
           que.registrar: "Identificador RQ ou item dos Apêndices C, D, G, com o trecho afetado."
           quem.registra: "Parte requerente"
           quando.registrar: "Na decisão"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_J_10
-        classe: Requer.BIM.BR
+        nome: IDS_NAC_J_10
+        classe: BIMBR.Código
         Fatos:
-          é.pertencente.a: "IDS_NAC_Apêndice_J"
-          bimbr.apêndice: "Apêndice J"
+          é.pertencente.a: "IDS_NAC_Anexo_J"
+          bimbr.apêndice: "Anexo J"
           bimbr.coluna: "Decisão"
           que.registrar: "O que muda, em uma frase; contêineres e marcos atingidos."
           quem.registra: "Parte requerente"
           quando.registrar: "Na decisão"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_J_11
-        classe: Requer.BIM.BR
+        nome: IDS_NAC_J_11
+        classe: BIMBR.Código
         Fatos:
-          é.pertencente.a: "IDS_NAC_Apêndice_J"
-          bimbr.apêndice: "Apêndice J"
+          é.pertencente.a: "IDS_NAC_Anexo_J"
+          bimbr.apêndice: "Anexo J"
           bimbr.coluna: "Motivo"
           que.registrar: "Fato de origem; referência à ocorrência (BCF, relatório de verificação, ata)."
           quem.registra: "Parte requerente"
           quando.registrar: "Na decisão"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_J_12
-        classe: Requer.BIM.BR
+        nome: IDS_NAC_J_12
+        classe: BIMBR.Código
         Fatos:
-          é.pertencente.a: "IDS_NAC_Apêndice_J"
-          bimbr.apêndice: "Apêndice J"
+          é.pertencente.a: "IDS_NAC_Anexo_J"
+          bimbr.apêndice: "Anexo J"
           bimbr.coluna: "Vigência"
           que.registrar: "Marco(s) para os quais vale; se permanente, dizê-lo."
           quem.registra: "Parte requerente"
           quando.registrar: "Na decisão"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_J_13
-        classe: Requer.BIM.BR
+        nome: IDS_NAC_J_13
+        classe: BIMBR.Código
         Fatos:
-          é.pertencente.a: "IDS_NAC_Apêndice_J"
-          bimbr.apêndice: "Apêndice J"
+          é.pertencente.a: "IDS_NAC_Anexo_J"
+          bimbr.apêndice: "Anexo J"
           bimbr.coluna: "Risco e medida compensatória"
           que.registrar: "Efeito sobre a informação e mitigação (obrigatório em desvio de requisito)."
           quem.registra: "Parte requerente"
           quando.registrar: "Na decisão"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_J_14
-        classe: Requer.BIM.BR
+        nome: IDS_NAC_J_14
+        classe: BIMBR.Código
         Fatos:
-          é.pertencente.a: "IDS_NAC_Apêndice_J"
-          bimbr.apêndice: "Apêndice J"
+          é.pertencente.a: "IDS_NAC_Anexo_J"
+          bimbr.apêndice: "Anexo J"
           bimbr.coluna: "Efeito sobre prazo, preço e apêndices"
           que.registrar: "Se altera cronograma ou valor; quais apêndices são revisados e em que revisão."
           quem.registra: "Parte requerente"
           quando.registrar: "Na decisão"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_J_15
-        classe: Requer.BIM.BR
+        nome: IDS_NAC_J_15
+        classe: BIMBR.Código
         Fatos:
-          é.pertencente.a: "IDS_NAC_Apêndice_J"
-          bimbr.apêndice: "Apêndice J"
+          é.pertencente.a: "IDS_NAC_Anexo_J"
+          bimbr.apêndice: "Anexo J"
           bimbr.coluna: "Aprovação"
           que.registrar: "Autoridade que aprova, quando diferente de quem decide."
           quem.registra: "Parte requerente"
           quando.registrar: "Na decisão"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_A1.01
-        classe: Requer.BIM.BR
+        nome: IDS_NAC_A1.01
+        classe: BIMBR.Código
         Fatos:
-          é.pertencente.a: "IDS_NAC_Apêndice_A"
+          é.pertencente.a: "IDS_NAC_Anexo_A"
           bimbr.código: "A1.01"
-          bimbr.apêndice: "Apêndice A"
+          bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 1"
           é.pertencente.a: "IDS_NAC_Bloco_1"
           é.bimbr.origem: "IDS_NAC_RQ-1.01"
@@ -3998,12 +4099,12 @@ Ontologia:
           bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_A1.02
-        classe: Requer.BIM.BR
+        nome: IDS_NAC_A1.02
+        classe: BIMBR.Código
         Fatos:
-          é.pertencente.a: "IDS_NAC_Apêndice_A"
+          é.pertencente.a: "IDS_NAC_Anexo_A"
           bimbr.código: "A1.02"
-          bimbr.apêndice: "Apêndice A"
+          bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 1"
           é.pertencente.a: "IDS_NAC_Bloco_1"
           é.bimbr.origem: "IDS_NAC_RQ-1.01"
@@ -4012,12 +4113,12 @@ Ontologia:
           bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_A1.03
-        classe: Requer.BIM.BR
+        nome: IDS_NAC_A1.03
+        classe: BIMBR.Código
         Fatos:
-          é.pertencente.a: "IDS_NAC_Apêndice_A"
+          é.pertencente.a: "IDS_NAC_Anexo_A"
           bimbr.código: "A1.03"
-          bimbr.apêndice: "Apêndice A"
+          bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 1"
           é.pertencente.a: "IDS_NAC_Bloco_1"
           é.bimbr.origem: "IDS_NAC_RQ-1.01"
@@ -4026,432 +4127,432 @@ Ontologia:
           bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_A2.OB
-        classe: Requer.BIM.BR
+        nome: IDS_NAC_A2.OB
+        classe: BIMBR.Código
         Fatos:
-          é.pertencente.a: "IDS_NAC_Apêndice_A"
+          é.pertencente.a: "IDS_NAC_Anexo_A"
           bimbr.código: "A2.OB"
-          bimbr.apêndice: "Apêndice A"
+          bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 2"
           é.pertencente.a: "IDS_NAC_Bloco_2"
-          bimbr.eixo: "Objeto"
+          é.bimbr.eixo: "IDS_NAC_Objeto"
           descrição: "Objeto da contratação (seção 4.2)"
           como.registrar: "OB-1 levantamento · OB-2 só projeto · OB-3 adaptação de projeto de referência e obra · OB-4 obra com projeto em modelos BIM · OB-5 obra com projeto em desenhos 2D · OB-6 projeto e obra · OB-7 operação e manutenção · OB-8 concessão/PPP · OB-9 gerenciamento ou apoio"
           bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_A2.RG
-        classe: Requer.BIM.BR
+        nome: IDS_NAC_A2.RG
+        classe: BIMBR.Código
         Fatos:
-          é.pertencente.a: "IDS_NAC_Apêndice_A"
+          é.pertencente.a: "IDS_NAC_Anexo_A"
           bimbr.código: "A2.RG"
-          bimbr.apêndice: "Apêndice A"
+          bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 2"
           é.pertencente.a: "IDS_NAC_Bloco_2"
-          bimbr.eixo: "Regime"
+          é.bimbr.eixo: "IDS_NAC_Regime"
           descrição: "Regime de execução (Lei nº 14.133/2021, art. 46)"
           como.registrar: "Define a trilha de medição (RQ-10.15): preço unitário → quantidade por pacote; demais regimes → eventos de pagamento."
           bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_A2.MD1
-        classe: Requer.BIM.BR
+        nome: IDS_NAC_A2.MD1
+        classe: BIMBR.Código
         Fatos:
-          é.pertencente.a: "IDS_NAC_Apêndice_A"
+          é.pertencente.a: "IDS_NAC_Anexo_A"
           bimbr.código: "A2.MD1"
-          bimbr.apêndice: "Apêndice A"
+          bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 2"
           é.pertencente.a: "IDS_NAC_Bloco_2"
-          bimbr.eixo: "Modificador"
+          é.bimbr.eixo: "IDS_NAC_Modificador"
           descrição: "MD-1 Edificação existente ou terreno com interferências"
           como.registrar: "S ou N (seção 4.3)"
           bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_A2.MD2
-        classe: Requer.BIM.BR
+        nome: IDS_NAC_A2.MD2
+        classe: BIMBR.Código
         Fatos:
-          é.pertencente.a: "IDS_NAC_Apêndice_A"
+          é.pertencente.a: "IDS_NAC_Anexo_A"
           bimbr.código: "A2.MD2"
-          bimbr.apêndice: "Apêndice A"
+          bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 2"
           é.pertencente.a: "IDS_NAC_Bloco_2"
-          bimbr.eixo: "Modificador"
+          é.bimbr.eixo: "IDS_NAC_Modificador"
           descrição: "MD-2 Lotes ou contratos simultâneos"
           como.registrar: "S ou N (seção 4.3)"
           bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_A2.MD3
-        classe: Requer.BIM.BR
+        nome: IDS_NAC_A2.MD3
+        classe: BIMBR.Código
         Fatos:
-          é.pertencente.a: "IDS_NAC_Apêndice_A"
+          é.pertencente.a: "IDS_NAC_Anexo_A"
           bimbr.código: "A2.MD3"
-          bimbr.apêndice: "Apêndice A"
+          bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 2"
           é.pertencente.a: "IDS_NAC_Bloco_2"
-          bimbr.eixo: "Modificador"
+          é.bimbr.eixo: "IDS_NAC_Modificador"
           descrição: "MD-3 Financiador, gestor do programa ou mandatária (repasse)"
           como.registrar: "S ou N (seção 4.3)"
           bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_A2.MD4
-        classe: Requer.BIM.BR
+        nome: IDS_NAC_A2.MD4
+        classe: BIMBR.Código
         Fatos:
-          é.pertencente.a: "IDS_NAC_Apêndice_A"
+          é.pertencente.a: "IDS_NAC_Anexo_A"
           bimbr.código: "A2.MD4"
-          bimbr.apêndice: "Apêndice A"
+          bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 2"
           é.pertencente.a: "IDS_NAC_Bloco_2"
-          bimbr.eixo: "Modificador"
+          é.bimbr.eixo: "IDS_NAC_Modificador"
           descrição: "MD-4 Execução direta pela equipe do órgão"
           como.registrar: "S ou N (seção 4.3)"
           bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_A2.F0
-        classe: Requer.BIM.BR
+        nome: IDS_NAC_A2.F0
+        classe: BIMBR.Código
         Fatos:
-          é.pertencente.a: "IDS_NAC_Apêndice_A"
+          é.pertencente.a: "IDS_NAC_Anexo_A"
           bimbr.código: "A2.F0"
-          bimbr.apêndice: "Apêndice A"
+          bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 2"
           é.pertencente.a: "IDS_NAC_Bloco_2"
-          bimbr.eixo: "Fase"
+          é.bimbr.eixo: "IDS_NAC_Fase"
           descrição: "F0 Planejamento e condições existentes"
           como.registrar: "S ou N (seção 4.4; RQ-1.02)"
           bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_A2.F1
-        classe: Requer.BIM.BR
+        nome: IDS_NAC_A2.F1
+        classe: BIMBR.Código
         Fatos:
-          é.pertencente.a: "IDS_NAC_Apêndice_A"
+          é.pertencente.a: "IDS_NAC_Anexo_A"
           bimbr.código: "A2.F1"
-          bimbr.apêndice: "Apêndice A"
+          bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 2"
           é.pertencente.a: "IDS_NAC_Bloco_2"
-          bimbr.eixo: "Fase"
+          é.bimbr.eixo: "IDS_NAC_Fase"
           descrição: "F1 Estudo preliminar"
           como.registrar: "S ou N (seção 4.4; RQ-1.02)"
           bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_A2.F2
-        classe: Requer.BIM.BR
+        nome: IDS_NAC_A2.F2
+        classe: BIMBR.Código
         Fatos:
-          é.pertencente.a: "IDS_NAC_Apêndice_A"
+          é.pertencente.a: "IDS_NAC_Anexo_A"
           bimbr.código: "A2.F2"
-          bimbr.apêndice: "Apêndice A"
+          bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 2"
           é.pertencente.a: "IDS_NAC_Bloco_2"
-          bimbr.eixo: "Fase"
+          é.bimbr.eixo: "IDS_NAC_Fase"
           descrição: "F2 Anteprojeto"
           como.registrar: "S ou N (seção 4.4; RQ-1.02)"
           bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_A2.F3
-        classe: Requer.BIM.BR
+        nome: IDS_NAC_A2.F3
+        classe: BIMBR.Código
         Fatos:
-          é.pertencente.a: "IDS_NAC_Apêndice_A"
+          é.pertencente.a: "IDS_NAC_Anexo_A"
           bimbr.código: "A2.F3"
-          bimbr.apêndice: "Apêndice A"
+          bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 2"
           é.pertencente.a: "IDS_NAC_Bloco_2"
-          bimbr.eixo: "Fase"
+          é.bimbr.eixo: "IDS_NAC_Fase"
           descrição: "F3 Projeto básico"
           como.registrar: "S ou N (seção 4.4; RQ-1.02)"
           bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_A2.F4
-        classe: Requer.BIM.BR
+        nome: IDS_NAC_A2.F4
+        classe: BIMBR.Código
         Fatos:
-          é.pertencente.a: "IDS_NAC_Apêndice_A"
+          é.pertencente.a: "IDS_NAC_Anexo_A"
           bimbr.código: "A2.F4"
-          bimbr.apêndice: "Apêndice A"
+          bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 2"
           é.pertencente.a: "IDS_NAC_Bloco_2"
-          bimbr.eixo: "Fase"
+          é.bimbr.eixo: "IDS_NAC_Fase"
           descrição: "F4 Projeto executivo"
           como.registrar: "S ou N (seção 4.4; RQ-1.02)"
           bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_A2.F5
-        classe: Requer.BIM.BR
+        nome: IDS_NAC_A2.F5
+        classe: BIMBR.Código
         Fatos:
-          é.pertencente.a: "IDS_NAC_Apêndice_A"
+          é.pertencente.a: "IDS_NAC_Anexo_A"
           bimbr.código: "A2.F5"
-          bimbr.apêndice: "Apêndice A"
+          bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 2"
           é.pertencente.a: "IDS_NAC_Bloco_2"
-          bimbr.eixo: "Fase"
+          é.bimbr.eixo: "IDS_NAC_Fase"
           descrição: "F5 Execução"
           como.registrar: "S ou N (seção 4.4; RQ-1.02)"
           bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_A2.F6
-        classe: Requer.BIM.BR
+        nome: IDS_NAC_A2.F6
+        classe: BIMBR.Código
         Fatos:
-          é.pertencente.a: "IDS_NAC_Apêndice_A"
+          é.pertencente.a: "IDS_NAC_Anexo_A"
           bimbr.código: "A2.F6"
-          bimbr.apêndice: "Apêndice A"
+          bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 2"
           é.pertencente.a: "IDS_NAC_Bloco_2"
-          bimbr.eixo: "Fase"
+          é.bimbr.eixo: "IDS_NAC_Fase"
           descrição: "F6 Como construído e recebimento"
           como.registrar: "S ou N (seção 4.4; RQ-1.02)"
           bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_A2.F7
-        classe: Requer.BIM.BR
+        nome: IDS_NAC_A2.F7
+        classe: BIMBR.Código
         Fatos:
-          é.pertencente.a: "IDS_NAC_Apêndice_A"
+          é.pertencente.a: "IDS_NAC_Anexo_A"
           bimbr.código: "A2.F7"
-          bimbr.apêndice: "Apêndice A"
+          bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 2"
           é.pertencente.a: "IDS_NAC_Bloco_2"
-          bimbr.eixo: "Fase"
+          é.bimbr.eixo: "IDS_NAC_Fase"
           descrição: "F7 Operação e manutenção"
           como.registrar: "S ou N (seção 4.4; RQ-1.02)"
           bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_A2.U01
-        classe: Requer.BIM.BR
+        nome: IDS_NAC_A2.U01
+        classe: BIMBR.Código
         Fatos:
-          é.pertencente.a: "IDS_NAC_Apêndice_A"
+          é.pertencente.a: "IDS_NAC_Anexo_A"
           bimbr.código: "A2.U01"
-          bimbr.apêndice: "Apêndice A"
+          bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 2"
           é.pertencente.a: "IDS_NAC_Bloco_2"
-          bimbr.eixo: "Uso BIM"
+          é.bimbr.eixo: "IDS_NAC_UsoBIM"
           descrição: "U-01 Levantamento das condições existentes"
           como.registrar: "S ou N (seção 5.1; RQ-5.01). Com produção de projeto, U-03 a U-07 são obrigatórios."
           bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_A2.U02
-        classe: Requer.BIM.BR
+        nome: IDS_NAC_A2.U02
+        classe: BIMBR.Código
         Fatos:
-          é.pertencente.a: "IDS_NAC_Apêndice_A"
+          é.pertencente.a: "IDS_NAC_Anexo_A"
           bimbr.código: "A2.U02"
-          bimbr.apêndice: "Apêndice A"
+          bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 2"
           é.pertencente.a: "IDS_NAC_Bloco_2"
-          bimbr.eixo: "Uso BIM"
+          é.bimbr.eixo: "IDS_NAC_UsoBIM"
           descrição: "U-02 Programa, alternativas e desempenho"
           como.registrar: "S ou N (seção 5.1; RQ-5.01). Com produção de projeto, U-03 a U-07 são obrigatórios."
           bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_A2.U03
-        classe: Requer.BIM.BR
+        nome: IDS_NAC_A2.U03
+        classe: BIMBR.Código
         Fatos:
-          é.pertencente.a: "IDS_NAC_Apêndice_A"
+          é.pertencente.a: "IDS_NAC_Anexo_A"
           bimbr.código: "A2.U03"
-          bimbr.apêndice: "Apêndice A"
+          bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 2"
           é.pertencente.a: "IDS_NAC_Bloco_2"
-          bimbr.eixo: "Uso BIM"
+          é.bimbr.eixo: "IDS_NAC_UsoBIM"
           descrição: "U-03 Elaboração dos modelos das disciplinas"
           como.registrar: "S ou N (seção 5.1; RQ-5.01). Com produção de projeto, U-03 a U-07 são obrigatórios."
           bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_A2.U04
-        classe: Requer.BIM.BR
+        nome: IDS_NAC_A2.U04
+        classe: BIMBR.Código
         Fatos:
-          é.pertencente.a: "IDS_NAC_Apêndice_A"
+          é.pertencente.a: "IDS_NAC_Anexo_A"
           bimbr.código: "A2.U04"
-          bimbr.apêndice: "Apêndice A"
+          bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 2"
           é.pertencente.a: "IDS_NAC_Bloco_2"
-          bimbr.eixo: "Uso BIM"
+          é.bimbr.eixo: "IDS_NAC_UsoBIM"
           descrição: "U-04 Detecção de interferências e compatibilização"
           como.registrar: "S ou N (seção 5.1; RQ-5.01). Com produção de projeto, U-03 a U-07 são obrigatórios."
           bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_A2.U05
-        classe: Requer.BIM.BR
+        nome: IDS_NAC_A2.U05
+        classe: BIMBR.Código
         Fatos:
-          é.pertencente.a: "IDS_NAC_Apêndice_A"
+          é.pertencente.a: "IDS_NAC_Anexo_A"
           bimbr.código: "A2.U05"
-          bimbr.apêndice: "Apêndice A"
+          bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 2"
           é.pertencente.a: "IDS_NAC_Bloco_2"
-          bimbr.eixo: "Uso BIM"
+          é.bimbr.eixo: "IDS_NAC_UsoBIM"
           descrição: "U-05 Revisão dos modelos"
           como.registrar: "S ou N (seção 5.1; RQ-5.01). Com produção de projeto, U-03 a U-07 são obrigatórios."
           bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_A2.U06
-        classe: Requer.BIM.BR
+        nome: IDS_NAC_A2.U06
+        classe: BIMBR.Código
         Fatos:
-          é.pertencente.a: "IDS_NAC_Apêndice_A"
+          é.pertencente.a: "IDS_NAC_Anexo_A"
           bimbr.código: "A2.U06"
-          bimbr.apêndice: "Apêndice A"
+          bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 2"
           é.pertencente.a: "IDS_NAC_Bloco_2"
-          bimbr.eixo: "Uso BIM"
+          é.bimbr.eixo: "IDS_NAC_UsoBIM"
           descrição: "U-06 Extração de quantitativos"
           como.registrar: "S ou N (seção 5.1; RQ-5.01). Com produção de projeto, U-03 a U-07 são obrigatórios."
           bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_A2.U07
-        classe: Requer.BIM.BR
+        nome: IDS_NAC_A2.U07
+        classe: BIMBR.Código
         Fatos:
-          é.pertencente.a: "IDS_NAC_Apêndice_A"
+          é.pertencente.a: "IDS_NAC_Anexo_A"
           bimbr.código: "A2.U07"
-          bimbr.apêndice: "Apêndice A"
+          bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 2"
           é.pertencente.a: "IDS_NAC_Bloco_2"
-          bimbr.eixo: "Uso BIM"
+          é.bimbr.eixo: "IDS_NAC_UsoBIM"
           descrição: "U-07 Documentação gráfica extraída dos modelos"
           como.registrar: "S ou N (seção 5.1; RQ-5.01). Com produção de projeto, U-03 a U-07 são obrigatórios."
           bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_A2.U08
-        classe: Requer.BIM.BR
+        nome: IDS_NAC_A2.U08
+        classe: BIMBR.Código
         Fatos:
-          é.pertencente.a: "IDS_NAC_Apêndice_A"
+          é.pertencente.a: "IDS_NAC_Anexo_A"
           bimbr.código: "A2.U08"
-          bimbr.apêndice: "Apêndice A"
+          bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 2"
           é.pertencente.a: "IDS_NAC_Bloco_2"
-          bimbr.eixo: "Uso BIM"
+          é.bimbr.eixo: "IDS_NAC_UsoBIM"
           descrição: "U-08 Orçamentação"
           como.registrar: "S ou N (seção 5.1; RQ-5.01). Com produção de projeto, U-03 a U-07 são obrigatórios."
           bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_A2.U09
-        classe: Requer.BIM.BR
+        nome: IDS_NAC_A2.U09
+        classe: BIMBR.Código
         Fatos:
-          é.pertencente.a: "IDS_NAC_Apêndice_A"
+          é.pertencente.a: "IDS_NAC_Anexo_A"
           bimbr.código: "A2.U09"
-          bimbr.apêndice: "Apêndice A"
+          bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 2"
           é.pertencente.a: "IDS_NAC_Bloco_2"
-          bimbr.eixo: "Uso BIM"
+          é.bimbr.eixo: "IDS_NAC_UsoBIM"
           descrição: "U-09 Planejamento da execução"
           como.registrar: "S ou N (seção 5.1; RQ-5.01). Com produção de projeto, U-03 a U-07 são obrigatórios."
           bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_A2.U10
-        classe: Requer.BIM.BR
+        nome: IDS_NAC_A2.U10
+        classe: BIMBR.Código
         Fatos:
-          é.pertencente.a: "IDS_NAC_Apêndice_A"
+          é.pertencente.a: "IDS_NAC_Anexo_A"
           bimbr.código: "A2.U10"
-          bimbr.apêndice: "Apêndice A"
+          bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 2"
           é.pertencente.a: "IDS_NAC_Bloco_2"
-          bimbr.eixo: "Uso BIM"
+          é.bimbr.eixo: "IDS_NAC_UsoBIM"
           descrição: "U-10 Controle da execução"
           como.registrar: "S ou N (seção 5.1; RQ-5.01). Com produção de projeto, U-03 a U-07 são obrigatórios."
           bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_A2.U11
-        classe: Requer.BIM.BR
+        nome: IDS_NAC_A2.U11
+        classe: BIMBR.Código
         Fatos:
-          é.pertencente.a: "IDS_NAC_Apêndice_A"
+          é.pertencente.a: "IDS_NAC_Anexo_A"
           bimbr.código: "A2.U11"
-          bimbr.apêndice: "Apêndice A"
+          bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 2"
           é.pertencente.a: "IDS_NAC_Bloco_2"
-          bimbr.eixo: "Uso BIM"
+          é.bimbr.eixo: "IDS_NAC_UsoBIM"
           descrição: "U-11 Atualização como construído"
           como.registrar: "S ou N (seção 5.1; RQ-5.01). Com produção de projeto, U-03 a U-07 são obrigatórios."
           bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_A2.U12
-        classe: Requer.BIM.BR
+        nome: IDS_NAC_A2.U12
+        classe: BIMBR.Código
         Fatos:
-          é.pertencente.a: "IDS_NAC_Apêndice_A"
+          é.pertencente.a: "IDS_NAC_Anexo_A"
           bimbr.código: "A2.U12"
-          bimbr.apêndice: "Apêndice A"
+          bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 2"
           é.pertencente.a: "IDS_NAC_Bloco_2"
-          bimbr.eixo: "Uso BIM"
+          é.bimbr.eixo: "IDS_NAC_UsoBIM"
           descrição: "U-12 Gerenciamento e manutenção"
           como.registrar: "S ou N (seção 5.1; RQ-5.01). Com produção de projeto, U-03 a U-07 são obrigatórios."
           bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_A2.U13
-        classe: Requer.BIM.BR
+        nome: IDS_NAC_A2.U13
+        classe: BIMBR.Código
         Fatos:
-          é.pertencente.a: "IDS_NAC_Apêndice_A"
+          é.pertencente.a: "IDS_NAC_Anexo_A"
           bimbr.código: "A2.U13"
-          bimbr.apêndice: "Apêndice A"
+          bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 2"
           é.pertencente.a: "IDS_NAC_Bloco_2"
-          bimbr.eixo: "Uso BIM"
+          é.bimbr.eixo: "IDS_NAC_UsoBIM"
           descrição: "U-13 Renovação e fim de vida"
           como.registrar: "S ou N (seção 5.1; RQ-5.01). Com produção de projeto, U-03 a U-07 são obrigatórios."
           bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_A2.U14
-        classe: Requer.BIM.BR
+        nome: IDS_NAC_A2.U14
+        classe: BIMBR.Código
         Fatos:
-          é.pertencente.a: "IDS_NAC_Apêndice_A"
+          é.pertencente.a: "IDS_NAC_Anexo_A"
           bimbr.código: "A2.U14"
-          bimbr.apêndice: "Apêndice A"
+          bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 2"
           é.pertencente.a: "IDS_NAC_Bloco_2"
-          bimbr.eixo: "Uso BIM"
+          é.bimbr.eixo: "IDS_NAC_UsoBIM"
           descrição: "U-14 Saúde e segurança"
           como.registrar: "S ou N (seção 5.1; RQ-5.01). Com produção de projeto, U-03 a U-07 são obrigatórios."
           bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_A2.U15
-        classe: Requer.BIM.BR
+        nome: IDS_NAC_A2.U15
+        classe: BIMBR.Código
         Fatos:
-          é.pertencente.a: "IDS_NAC_Apêndice_A"
+          é.pertencente.a: "IDS_NAC_Anexo_A"
           bimbr.código: "A2.U15"
-          bimbr.apêndice: "Apêndice A"
+          bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 2"
           é.pertencente.a: "IDS_NAC_Bloco_2"
-          bimbr.eixo: "Uso BIM"
+          é.bimbr.eixo: "IDS_NAC_UsoBIM"
           descrição: "U-15 Visualização e comunicação"
           como.registrar: "S ou N (seção 5.1; RQ-5.01). Com produção de projeto, U-03 a U-07 são obrigatórios."
           bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_A2.TR
-        classe: Requer.BIM.BR
+        nome: IDS_NAC_A2.TR
+        classe: BIMBR.Código
         Fatos:
-          é.pertencente.a: "IDS_NAC_Apêndice_A"
+          é.pertencente.a: "IDS_NAC_Anexo_A"
           bimbr.código: "A2.TR"
-          bimbr.apêndice: "Apêndice A"
+          bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 2"
           é.pertencente.a: "IDS_NAC_Bloco_2"
-          bimbr.eixo: "Transição"
+          é.bimbr.eixo: "IDS_NAC_Transição"
           descrição: "Há transição para operação/manutenção ao fim do contrato?"
           como.registrar: "S ativa o Apêndice I (RQ-7.08, RQ-12.07)."
           bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_A2.01
-        classe: Requer.BIM.BR
+        nome: IDS_NAC_A2.01
+        classe: BIMBR.Código
         Fatos:
-          é.pertencente.a: "IDS_NAC_Apêndice_A"
+          é.pertencente.a: "IDS_NAC_Anexo_A"
           bimbr.código: "A2.01"
-          bimbr.apêndice: "Apêndice A"
+          bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 2"
           é.pertencente.a: "IDS_NAC_Bloco_2"
           é.bimbr.origem: "IDS_NAC_RQ-1.02"
@@ -4460,12 +4561,12 @@ Ontologia:
           bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_A2.02
-        classe: Requer.BIM.BR
+        nome: IDS_NAC_A2.02
+        classe: BIMBR.Código
         Fatos:
-          é.pertencente.a: "IDS_NAC_Apêndice_A"
+          é.pertencente.a: "IDS_NAC_Anexo_A"
           bimbr.código: "A2.02"
-          bimbr.apêndice: "Apêndice A"
+          bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 2"
           é.pertencente.a: "IDS_NAC_Bloco_2"
           é.bimbr.origem: "IDS_NAC_RQ-4.01"
@@ -4474,12 +4575,12 @@ Ontologia:
           bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_A2.03
-        classe: Requer.BIM.BR
+        nome: IDS_NAC_A2.03
+        classe: BIMBR.Código
         Fatos:
-          é.pertencente.a: "IDS_NAC_Apêndice_A"
+          é.pertencente.a: "IDS_NAC_Anexo_A"
           bimbr.código: "A2.03"
-          bimbr.apêndice: "Apêndice A"
+          bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 2"
           é.pertencente.a: "IDS_NAC_Bloco_2"
           é.bimbr.origem: "IDS_NAC_RQ-4.01"
@@ -4488,12 +4589,12 @@ Ontologia:
           bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_A2.04
-        classe: Requer.BIM.BR
+        nome: IDS_NAC_A2.04
+        classe: BIMBR.Código
         Fatos:
-          é.pertencente.a: "IDS_NAC_Apêndice_A"
+          é.pertencente.a: "IDS_NAC_Anexo_A"
           bimbr.código: "A2.04"
-          bimbr.apêndice: "Apêndice A"
+          bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 2"
           é.pertencente.a: "IDS_NAC_Bloco_2"
           é.bimbr.origem: "IDS_NAC_RQ-4.01"
@@ -4502,12 +4603,12 @@ Ontologia:
           bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_A2.05
-        classe: Requer.BIM.BR
+        nome: IDS_NAC_A2.05
+        classe: BIMBR.Código
         Fatos:
-          é.pertencente.a: "IDS_NAC_Apêndice_A"
+          é.pertencente.a: "IDS_NAC_Anexo_A"
           bimbr.código: "A2.05"
-          bimbr.apêndice: "Apêndice A"
+          bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 2"
           é.pertencente.a: "IDS_NAC_Bloco_2"
           é.bimbr.origem: "IDS_NAC_RQ-4.02"
@@ -4516,12 +4617,12 @@ Ontologia:
           bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_A2.06
-        classe: Requer.BIM.BR
+        nome: IDS_NAC_A2.06
+        classe: BIMBR.Código
         Fatos:
-          é.pertencente.a: "IDS_NAC_Apêndice_A"
+          é.pertencente.a: "IDS_NAC_Anexo_A"
           bimbr.código: "A2.06"
-          bimbr.apêndice: "Apêndice A"
+          bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 2"
           é.pertencente.a: "IDS_NAC_Bloco_2"
           é.bimbr.origem: "IDS_NAC_RQ-4.09"
@@ -4530,12 +4631,12 @@ Ontologia:
           bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_A2.07
-        classe: Requer.BIM.BR
+        nome: IDS_NAC_A2.07
+        classe: BIMBR.Código
         Fatos:
-          é.pertencente.a: "IDS_NAC_Apêndice_A"
+          é.pertencente.a: "IDS_NAC_Anexo_A"
           bimbr.código: "A2.07"
-          bimbr.apêndice: "Apêndice A"
+          bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 2"
           é.pertencente.a: "IDS_NAC_Bloco_2"
           é.bimbr.origem: "IDS_NAC_RQ-4.09"
@@ -4544,12 +4645,12 @@ Ontologia:
           bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_A2.08
-        classe: Requer.BIM.BR
+        nome: IDS_NAC_A2.08
+        classe: BIMBR.Código
         Fatos:
-          é.pertencente.a: "IDS_NAC_Apêndice_A"
+          é.pertencente.a: "IDS_NAC_Anexo_A"
           bimbr.código: "A2.08"
-          bimbr.apêndice: "Apêndice A"
+          bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 2"
           é.pertencente.a: "IDS_NAC_Bloco_2"
           é.bimbr.origem: "IDS_NAC_RQ-4.09"
@@ -4558,12 +4659,12 @@ Ontologia:
           bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_A2.09
-        classe: Requer.BIM.BR
+        nome: IDS_NAC_A2.09
+        classe: BIMBR.Código
         Fatos:
-          é.pertencente.a: "IDS_NAC_Apêndice_A"
+          é.pertencente.a: "IDS_NAC_Anexo_A"
           bimbr.código: "A2.09"
-          bimbr.apêndice: "Apêndice A"
+          bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 2"
           é.pertencente.a: "IDS_NAC_Bloco_2"
           é.bimbr.origem: "IDS_NAC_RQ-4.10"
@@ -4571,12 +4672,12 @@ Ontologia:
           bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_A2.10
-        classe: Requer.BIM.BR
+        nome: IDS_NAC_A2.10
+        classe: BIMBR.Código
         Fatos:
-          é.pertencente.a: "IDS_NAC_Apêndice_A"
+          é.pertencente.a: "IDS_NAC_Anexo_A"
           bimbr.código: "A2.10"
-          bimbr.apêndice: "Apêndice A"
+          bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 2"
           é.pertencente.a: "IDS_NAC_Bloco_2"
           é.bimbr.origem: "IDS_NAC_RQ-4.12"
@@ -4584,12 +4685,12 @@ Ontologia:
           bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_A2.11
-        classe: Requer.BIM.BR
+        nome: IDS_NAC_A2.11
+        classe: BIMBR.Código
         Fatos:
-          é.pertencente.a: "IDS_NAC_Apêndice_A"
+          é.pertencente.a: "IDS_NAC_Anexo_A"
           bimbr.código: "A2.11"
-          bimbr.apêndice: "Apêndice A"
+          bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 2"
           é.pertencente.a: "IDS_NAC_Bloco_2"
           é.bimbr.origem: "IDS_NAC_RQ-4.13"
@@ -4597,12 +4698,12 @@ Ontologia:
           bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_A2.12
-        classe: Requer.BIM.BR
+        nome: IDS_NAC_A2.12
+        classe: BIMBR.Código
         Fatos:
-          é.pertencente.a: "IDS_NAC_Apêndice_A"
+          é.pertencente.a: "IDS_NAC_Anexo_A"
           bimbr.código: "A2.12"
-          bimbr.apêndice: "Apêndice A"
+          bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 2"
           é.pertencente.a: "IDS_NAC_Bloco_2"
           é.bimbr.origem: "IDS_NAC_RQ-4.14"
@@ -4610,12 +4711,12 @@ Ontologia:
           bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_A2.13
-        classe: Requer.BIM.BR
+        nome: IDS_NAC_A2.13
+        classe: BIMBR.Código
         Fatos:
-          é.pertencente.a: "IDS_NAC_Apêndice_A"
+          é.pertencente.a: "IDS_NAC_Anexo_A"
           bimbr.código: "A2.13"
-          bimbr.apêndice: "Apêndice A"
+          bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 2"
           é.pertencente.a: "IDS_NAC_Bloco_2"
           é.bimbr.origem: "IDS_NAC_RQ-4.15"
@@ -4623,12 +4724,12 @@ Ontologia:
           bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_A2.14
-        classe: Requer.BIM.BR
+        nome: IDS_NAC_A2.14
+        classe: BIMBR.Código
         Fatos:
-          é.pertencente.a: "IDS_NAC_Apêndice_A"
+          é.pertencente.a: "IDS_NAC_Anexo_A"
           bimbr.código: "A2.14"
-          bimbr.apêndice: "Apêndice A"
+          bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 2"
           é.pertencente.a: "IDS_NAC_Bloco_2"
           é.bimbr.origem: "IDS_NAC_RQ-5.01"
@@ -4637,12 +4738,12 @@ Ontologia:
           bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_A2.15
-        classe: Requer.BIM.BR
+        nome: IDS_NAC_A2.15
+        classe: BIMBR.Código
         Fatos:
-          é.pertencente.a: "IDS_NAC_Apêndice_A"
+          é.pertencente.a: "IDS_NAC_Anexo_A"
           bimbr.código: "A2.15"
-          bimbr.apêndice: "Apêndice A"
+          bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 2"
           é.pertencente.a: "IDS_NAC_Bloco_2"
           é.bimbr.origem: "IDS_NAC_RQ-5.03"
@@ -4651,12 +4752,12 @@ Ontologia:
           bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_A2.16
-        classe: Requer.BIM.BR
+        nome: IDS_NAC_A2.16
+        classe: BIMBR.Código
         Fatos:
-          é.pertencente.a: "IDS_NAC_Apêndice_A"
+          é.pertencente.a: "IDS_NAC_Anexo_A"
           bimbr.código: "A2.16"
-          bimbr.apêndice: "Apêndice A"
+          bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 2"
           é.pertencente.a: "IDS_NAC_Bloco_2"
           é.bimbr.origem: "IDS_NAC_RQ-7.01"
@@ -4665,12 +4766,12 @@ Ontologia:
           bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_A2.17
-        classe: Requer.BIM.BR
+        nome: IDS_NAC_A2.17
+        classe: BIMBR.Código
         Fatos:
-          é.pertencente.a: "IDS_NAC_Apêndice_A"
+          é.pertencente.a: "IDS_NAC_Anexo_A"
           bimbr.código: "A2.17"
-          bimbr.apêndice: "Apêndice A"
+          bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 2"
           é.pertencente.a: "IDS_NAC_Bloco_2"
           é.bimbr.origem: "IDS_NAC_RQ-7.06"
@@ -4679,12 +4780,12 @@ Ontologia:
           bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_A2.18
-        classe: Requer.BIM.BR
+        nome: IDS_NAC_A2.18
+        classe: BIMBR.Código
         Fatos:
-          é.pertencente.a: "IDS_NAC_Apêndice_A"
+          é.pertencente.a: "IDS_NAC_Anexo_A"
           bimbr.código: "A2.18"
-          bimbr.apêndice: "Apêndice A"
+          bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 2"
           é.pertencente.a: "IDS_NAC_Bloco_2"
           é.bimbr.origem: "IDS_NAC_RQ-8.01"
@@ -4693,12 +4794,12 @@ Ontologia:
           bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_A2.19
-        classe: Requer.BIM.BR
+        nome: IDS_NAC_A2.19
+        classe: BIMBR.Código
         Fatos:
-          é.pertencente.a: "IDS_NAC_Apêndice_A"
+          é.pertencente.a: "IDS_NAC_Anexo_A"
           bimbr.código: "A2.19"
-          bimbr.apêndice: "Apêndice A"
+          bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 2"
           é.pertencente.a: "IDS_NAC_Bloco_2"
           é.bimbr.origem: "IDS_NAC_RQ-8.04"
@@ -4707,12 +4808,12 @@ Ontologia:
           bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_A2.20
-        classe: Requer.BIM.BR
+        nome: IDS_NAC_A2.20
+        classe: BIMBR.Código
         Fatos:
-          é.pertencente.a: "IDS_NAC_Apêndice_A"
+          é.pertencente.a: "IDS_NAC_Anexo_A"
           bimbr.código: "A2.20"
-          bimbr.apêndice: "Apêndice A"
+          bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 2"
           é.pertencente.a: "IDS_NAC_Bloco_2"
           é.bimbr.origem: "IDS_NAC_RQ-8.06"
@@ -4721,12 +4822,12 @@ Ontologia:
           bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_A2.21
-        classe: Requer.BIM.BR
+        nome: IDS_NAC_A2.21
+        classe: BIMBR.Código
         Fatos:
-          é.pertencente.a: "IDS_NAC_Apêndice_A"
+          é.pertencente.a: "IDS_NAC_Anexo_A"
           bimbr.código: "A2.21"
-          bimbr.apêndice: "Apêndice A"
+          bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 2"
           é.pertencente.a: "IDS_NAC_Bloco_2"
           é.bimbr.origem: "IDS_NAC_RQ-8.12"
@@ -4735,12 +4836,12 @@ Ontologia:
           bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_A2.22
-        classe: Requer.BIM.BR
+        nome: IDS_NAC_A2.22
+        classe: BIMBR.Código
         Fatos:
-          é.pertencente.a: "IDS_NAC_Apêndice_A"
+          é.pertencente.a: "IDS_NAC_Anexo_A"
           bimbr.código: "A2.22"
-          bimbr.apêndice: "Apêndice A"
+          bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 2"
           é.pertencente.a: "IDS_NAC_Bloco_2"
           é.bimbr.origem: "IDS_NAC_RQ-8.12"
@@ -4749,12 +4850,12 @@ Ontologia:
           bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_A2.23
-        classe: Requer.BIM.BR
+        nome: IDS_NAC_A2.23
+        classe: BIMBR.Código
         Fatos:
-          é.pertencente.a: "IDS_NAC_Apêndice_A"
+          é.pertencente.a: "IDS_NAC_Anexo_A"
           bimbr.código: "A2.23"
-          bimbr.apêndice: "Apêndice A"
+          bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 2"
           é.pertencente.a: "IDS_NAC_Bloco_2"
           é.bimbr.origem: "IDS_NAC_RQ-9.01"
@@ -4763,12 +4864,12 @@ Ontologia:
           bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_A2.24
-        classe: Requer.BIM.BR
+        nome: IDS_NAC_A2.24
+        classe: BIMBR.Código
         Fatos:
-          é.pertencente.a: "IDS_NAC_Apêndice_A"
+          é.pertencente.a: "IDS_NAC_Anexo_A"
           bimbr.código: "A2.24"
-          bimbr.apêndice: "Apêndice A"
+          bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 2"
           é.pertencente.a: "IDS_NAC_Bloco_2"
           é.bimbr.origem: "IDS_NAC_RQ-9.02"
@@ -4777,12 +4878,12 @@ Ontologia:
           bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_A2.25
-        classe: Requer.BIM.BR
+        nome: IDS_NAC_A2.25
+        classe: BIMBR.Código
         Fatos:
-          é.pertencente.a: "IDS_NAC_Apêndice_A"
+          é.pertencente.a: "IDS_NAC_Anexo_A"
           bimbr.código: "A2.25"
-          bimbr.apêndice: "Apêndice A"
+          bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 2"
           é.pertencente.a: "IDS_NAC_Bloco_2"
           é.bimbr.origem: "IDS_NAC_RQ-9.07"
@@ -4791,12 +4892,12 @@ Ontologia:
           bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_A2.26
-        classe: Requer.BIM.BR
+        nome: IDS_NAC_A2.26
+        classe: BIMBR.Código
         Fatos:
-          é.pertencente.a: "IDS_NAC_Apêndice_A"
+          é.pertencente.a: "IDS_NAC_Anexo_A"
           bimbr.código: "A2.26"
-          bimbr.apêndice: "Apêndice A"
+          bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 2"
           é.pertencente.a: "IDS_NAC_Bloco_2"
           é.bimbr.origem: "IDS_NAC_RQ-11.10"
@@ -4805,12 +4906,12 @@ Ontologia:
           bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_A2.27
-        classe: Requer.BIM.BR
+        nome: IDS_NAC_A2.27
+        classe: BIMBR.Código
         Fatos:
-          é.pertencente.a: "IDS_NAC_Apêndice_A"
+          é.pertencente.a: "IDS_NAC_Anexo_A"
           bimbr.código: "A2.27"
-          bimbr.apêndice: "Apêndice A"
+          bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 2"
           é.pertencente.a: "IDS_NAC_Bloco_2"
           é.bimbr.origem: "IDS_NAC_RQ-11.10"
@@ -4819,12 +4920,12 @@ Ontologia:
           bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_A2.28
-        classe: Requer.BIM.BR
+        nome: IDS_NAC_A2.28
+        classe: BIMBR.Código
         Fatos:
-          é.pertencente.a: "IDS_NAC_Apêndice_A"
+          é.pertencente.a: "IDS_NAC_Anexo_A"
           bimbr.código: "A2.28"
-          bimbr.apêndice: "Apêndice A"
+          bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 2"
           é.pertencente.a: "IDS_NAC_Bloco_2"
           é.bimbr.origem: "IDS_NAC_RQ-11.10"
@@ -4833,12 +4934,12 @@ Ontologia:
           bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_A2.29
-        classe: Requer.BIM.BR
+        nome: IDS_NAC_A2.29
+        classe: BIMBR.Código
         Fatos:
-          é.pertencente.a: "IDS_NAC_Apêndice_A"
+          é.pertencente.a: "IDS_NAC_Anexo_A"
           bimbr.código: "A2.29"
-          bimbr.apêndice: "Apêndice A"
+          bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 2"
           é.pertencente.a: "IDS_NAC_Bloco_2"
           é.bimbr.origem: "IDS_NAC_RQ-11.12"
@@ -4847,12 +4948,12 @@ Ontologia:
           bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_A2.30
-        classe: Requer.BIM.BR
+        nome: IDS_NAC_A2.30
+        classe: BIMBR.Código
         Fatos:
-          é.pertencente.a: "IDS_NAC_Apêndice_A"
+          é.pertencente.a: "IDS_NAC_Anexo_A"
           bimbr.código: "A2.30"
-          bimbr.apêndice: "Apêndice A"
+          bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 2"
           é.pertencente.a: "IDS_NAC_Bloco_2"
           é.bimbr.origem: "IDS_NAC_RQ-12.04"
@@ -4861,12 +4962,12 @@ Ontologia:
           bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_A2.31
-        classe: Requer.BIM.BR
+        nome: IDS_NAC_A2.31
+        classe: BIMBR.Código
         Fatos:
-          é.pertencente.a: "IDS_NAC_Apêndice_A"
+          é.pertencente.a: "IDS_NAC_Anexo_A"
           bimbr.código: "A2.31"
-          bimbr.apêndice: "Apêndice A"
+          bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 2"
           é.pertencente.a: "IDS_NAC_Bloco_2"
           é.bimbr.origem: "IDS_NAC_RQ-12.08"
@@ -4875,12 +4976,12 @@ Ontologia:
           bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_A3.01
-        classe: Requer.BIM.BR
+        nome: IDS_NAC_A3.01
+        classe: BIMBR.Código
         Fatos:
-          é.pertencente.a: "IDS_NAC_Apêndice_A"
+          é.pertencente.a: "IDS_NAC_Anexo_A"
           bimbr.código: "A3.01"
-          bimbr.apêndice: "Apêndice A"
+          bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 3"
           é.pertencente.a: "IDS_NAC_Bloco_3"
           é.bimbr.origem: "IDS_NAC_RQ-6.01"
@@ -4889,12 +4990,12 @@ Ontologia:
           bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_A3.02
-        classe: Requer.BIM.BR
+        nome: IDS_NAC_A3.02
+        classe: BIMBR.Código
         Fatos:
-          é.pertencente.a: "IDS_NAC_Apêndice_A"
+          é.pertencente.a: "IDS_NAC_Anexo_A"
           bimbr.código: "A3.02"
-          bimbr.apêndice: "Apêndice A"
+          bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 3"
           é.pertencente.a: "IDS_NAC_Bloco_3"
           é.bimbr.origem: "IDS_NAC_RQ-6.03"
@@ -4903,12 +5004,12 @@ Ontologia:
           bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_A3.03
-        classe: Requer.BIM.BR
+        nome: IDS_NAC_A3.03
+        classe: BIMBR.Código
         Fatos:
-          é.pertencente.a: "IDS_NAC_Apêndice_A"
+          é.pertencente.a: "IDS_NAC_Anexo_A"
           bimbr.código: "A3.03"
-          bimbr.apêndice: "Apêndice A"
+          bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 3"
           é.pertencente.a: "IDS_NAC_Bloco_3"
           é.bimbr.origem: "IDS_NAC_RQ-6.06"
@@ -4917,12 +5018,12 @@ Ontologia:
           bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_A3.04
-        classe: Requer.BIM.BR
+        nome: IDS_NAC_A3.04
+        classe: BIMBR.Código
         Fatos:
-          é.pertencente.a: "IDS_NAC_Apêndice_A"
+          é.pertencente.a: "IDS_NAC_Anexo_A"
           bimbr.código: "A3.04"
-          bimbr.apêndice: "Apêndice A"
+          bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 3"
           é.pertencente.a: "IDS_NAC_Bloco_3"
           é.bimbr.origem: "IDS_NAC_RQ-6.08"
@@ -4931,12 +5032,12 @@ Ontologia:
           bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_A3.05
-        classe: Requer.BIM.BR
+        nome: IDS_NAC_A3.05
+        classe: BIMBR.Código
         Fatos:
-          é.pertencente.a: "IDS_NAC_Apêndice_A"
+          é.pertencente.a: "IDS_NAC_Anexo_A"
           bimbr.código: "A3.05"
-          bimbr.apêndice: "Apêndice A"
+          bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 3"
           é.pertencente.a: "IDS_NAC_Bloco_3"
           é.bimbr.origem: "IDS_NAC_RQ-6.10"
@@ -4945,12 +5046,12 @@ Ontologia:
           bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_A3.06
-        classe: Requer.BIM.BR
+        nome: IDS_NAC_A3.06
+        classe: BIMBR.Código
         Fatos:
-          é.pertencente.a: "IDS_NAC_Apêndice_A"
+          é.pertencente.a: "IDS_NAC_Anexo_A"
           bimbr.código: "A3.06"
-          bimbr.apêndice: "Apêndice A"
+          bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 3"
           é.pertencente.a: "IDS_NAC_Bloco_3"
           é.bimbr.origem: "IDS_NAC_RQ-6.11"
@@ -4959,12 +5060,12 @@ Ontologia:
           bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_A3.07
-        classe: Requer.BIM.BR
+        nome: IDS_NAC_A3.07
+        classe: BIMBR.Código
         Fatos:
-          é.pertencente.a: "IDS_NAC_Apêndice_A"
+          é.pertencente.a: "IDS_NAC_Anexo_A"
           bimbr.código: "A3.07"
-          bimbr.apêndice: "Apêndice A"
+          bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 3"
           é.pertencente.a: "IDS_NAC_Bloco_3"
           é.bimbr.origem: "IDS_NAC_RQ-6.11"
@@ -4973,12 +5074,12 @@ Ontologia:
           bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_A3.08
-        classe: Requer.BIM.BR
+        nome: IDS_NAC_A3.08
+        classe: BIMBR.Código
         Fatos:
-          é.pertencente.a: "IDS_NAC_Apêndice_A"
+          é.pertencente.a: "IDS_NAC_Anexo_A"
           bimbr.código: "A3.08"
-          bimbr.apêndice: "Apêndice A"
+          bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 3"
           é.pertencente.a: "IDS_NAC_Bloco_3"
           é.bimbr.origem: "IDS_NAC_RQ-6.12"
@@ -4987,12 +5088,12 @@ Ontologia:
           bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_A3.09
-        classe: Requer.BIM.BR
+        nome: IDS_NAC_A3.09
+        classe: BIMBR.Código
         Fatos:
-          é.pertencente.a: "IDS_NAC_Apêndice_A"
+          é.pertencente.a: "IDS_NAC_Anexo_A"
           bimbr.código: "A3.09"
-          bimbr.apêndice: "Apêndice A"
+          bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 3"
           é.pertencente.a: "IDS_NAC_Bloco_3"
           é.bimbr.origem: "IDS_NAC_RQ-6.15"
@@ -5001,12 +5102,12 @@ Ontologia:
           bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_A3.10
-        classe: Requer.BIM.BR
+        nome: IDS_NAC_A3.10
+        classe: BIMBR.Código
         Fatos:
-          é.pertencente.a: "IDS_NAC_Apêndice_A"
+          é.pertencente.a: "IDS_NAC_Anexo_A"
           bimbr.código: "A3.10"
-          bimbr.apêndice: "Apêndice A"
+          bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 3"
           é.pertencente.a: "IDS_NAC_Bloco_3"
           é.bimbr.origem: "IDS_NAC_RQ-6.15"
@@ -5015,12 +5116,12 @@ Ontologia:
           bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_A3.11
-        classe: Requer.BIM.BR
+        nome: IDS_NAC_A3.11
+        classe: BIMBR.Código
         Fatos:
-          é.pertencente.a: "IDS_NAC_Apêndice_A"
+          é.pertencente.a: "IDS_NAC_Anexo_A"
           bimbr.código: "A3.11"
-          bimbr.apêndice: "Apêndice A"
+          bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 3"
           é.pertencente.a: "IDS_NAC_Bloco_3"
           é.bimbr.origem: "IDS_NAC_RQ-6.17"
@@ -5029,12 +5130,12 @@ Ontologia:
           bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_A3.12
-        classe: Requer.BIM.BR
+        nome: IDS_NAC_A3.12
+        classe: BIMBR.Código
         Fatos:
-          é.pertencente.a: "IDS_NAC_Apêndice_A"
+          é.pertencente.a: "IDS_NAC_Anexo_A"
           bimbr.código: "A3.12"
-          bimbr.apêndice: "Apêndice A"
+          bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 3"
           é.pertencente.a: "IDS_NAC_Bloco_3"
           é.bimbr.origem: "IDS_NAC_RQ-6.18"
@@ -5043,12 +5144,12 @@ Ontologia:
           bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_A3.13
-        classe: Requer.BIM.BR
+        nome: IDS_NAC_A3.13
+        classe: BIMBR.Código
         Fatos:
-          é.pertencente.a: "IDS_NAC_Apêndice_A"
+          é.pertencente.a: "IDS_NAC_Anexo_A"
           bimbr.código: "A3.13"
-          bimbr.apêndice: "Apêndice A"
+          bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 3"
           é.pertencente.a: "IDS_NAC_Bloco_3"
           é.bimbr.origem: "IDS_NAC_RQ-6.19"
@@ -5057,12 +5158,12 @@ Ontologia:
           bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_A3.14
-        classe: Requer.BIM.BR
+        nome: IDS_NAC_A3.14
+        classe: BIMBR.Código
         Fatos:
-          é.pertencente.a: "IDS_NAC_Apêndice_A"
+          é.pertencente.a: "IDS_NAC_Anexo_A"
           bimbr.código: "A3.14"
-          bimbr.apêndice: "Apêndice A"
+          bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 3"
           é.pertencente.a: "IDS_NAC_Bloco_3"
           é.bimbr.origem: "IDS_NAC_RQ-10.01"
@@ -5071,12 +5172,12 @@ Ontologia:
           bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_A3.15
-        classe: Requer.BIM.BR
+        nome: IDS_NAC_A3.15
+        classe: BIMBR.Código
         Fatos:
-          é.pertencente.a: "IDS_NAC_Apêndice_A"
+          é.pertencente.a: "IDS_NAC_Anexo_A"
           bimbr.código: "A3.15"
-          bimbr.apêndice: "Apêndice A"
+          bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 3"
           é.pertencente.a: "IDS_NAC_Bloco_3"
           é.bimbr.origem: "IDS_NAC_RQ-10.02"
@@ -5085,12 +5186,12 @@ Ontologia:
           bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_A3.16
-        classe: Requer.BIM.BR
+        nome: IDS_NAC_A3.16
+        classe: BIMBR.Código
         Fatos:
-          é.pertencente.a: "IDS_NAC_Apêndice_A"
+          é.pertencente.a: "IDS_NAC_Anexo_A"
           bimbr.código: "A3.16"
-          bimbr.apêndice: "Apêndice A"
+          bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 3"
           é.pertencente.a: "IDS_NAC_Bloco_3"
           é.bimbr.origem: "IDS_NAC_RQ-10.04"
@@ -5099,12 +5200,12 @@ Ontologia:
           bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_A3.17
-        classe: Requer.BIM.BR
+        nome: IDS_NAC_A3.17
+        classe: BIMBR.Código
         Fatos:
-          é.pertencente.a: "IDS_NAC_Apêndice_A"
+          é.pertencente.a: "IDS_NAC_Anexo_A"
           bimbr.código: "A3.17"
-          bimbr.apêndice: "Apêndice A"
+          bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 3"
           é.pertencente.a: "IDS_NAC_Bloco_3"
           é.bimbr.origem: "IDS_NAC_RQ-10.09"
@@ -5113,12 +5214,12 @@ Ontologia:
           bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_A3.18
-        classe: Requer.BIM.BR
+        nome: IDS_NAC_A3.18
+        classe: BIMBR.Código
         Fatos:
-          é.pertencente.a: "IDS_NAC_Apêndice_A"
+          é.pertencente.a: "IDS_NAC_Anexo_A"
           bimbr.código: "A3.18"
-          bimbr.apêndice: "Apêndice A"
+          bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 3"
           é.pertencente.a: "IDS_NAC_Bloco_3"
           é.bimbr.origem: "IDS_NAC_RQ-10.14"
@@ -5127,12 +5228,12 @@ Ontologia:
           bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_A3.19
-        classe: Requer.BIM.BR
+        nome: IDS_NAC_A3.19
+        classe: BIMBR.Código
         Fatos:
-          é.pertencente.a: "IDS_NAC_Apêndice_A"
+          é.pertencente.a: "IDS_NAC_Anexo_A"
           bimbr.código: "A3.19"
-          bimbr.apêndice: "Apêndice A"
+          bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 3"
           é.pertencente.a: "IDS_NAC_Bloco_3"
           é.bimbr.origem: "IDS_NAC_RQ-10.14"
@@ -5141,12 +5242,12 @@ Ontologia:
           bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_A3.20
-        classe: Requer.BIM.BR
+        nome: IDS_NAC_A3.20
+        classe: BIMBR.Código
         Fatos:
-          é.pertencente.a: "IDS_NAC_Apêndice_A"
+          é.pertencente.a: "IDS_NAC_Anexo_A"
           bimbr.código: "A3.20"
-          bimbr.apêndice: "Apêndice A"
+          bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 3"
           é.pertencente.a: "IDS_NAC_Bloco_3"
           é.bimbr.origem: "IDS_NAC_RQ-10.15"
@@ -5155,12 +5256,12 @@ Ontologia:
           bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_A3.21
-        classe: Requer.BIM.BR
+        nome: IDS_NAC_A3.21
+        classe: BIMBR.Código
         Fatos:
-          é.pertencente.a: "IDS_NAC_Apêndice_A"
+          é.pertencente.a: "IDS_NAC_Anexo_A"
           bimbr.código: "A3.21"
-          bimbr.apêndice: "Apêndice A"
+          bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 3"
           é.pertencente.a: "IDS_NAC_Bloco_3"
           é.bimbr.origem: "IDS_NAC_RQ-10.18"
@@ -5169,12 +5270,12 @@ Ontologia:
           bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_A3.22
-        classe: Requer.BIM.BR
+        nome: IDS_NAC_A3.22
+        classe: BIMBR.Código
         Fatos:
-          é.pertencente.a: "IDS_NAC_Apêndice_A"
+          é.pertencente.a: "IDS_NAC_Anexo_A"
           bimbr.código: "A3.22"
-          bimbr.apêndice: "Apêndice A"
+          bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 3"
           é.pertencente.a: "IDS_NAC_Bloco_3"
           é.bimbr.origem: "IDS_NAC_RQ-11.04"
@@ -5183,12 +5284,12 @@ Ontologia:
           bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_A3.23
-        classe: Requer.BIM.BR
+        nome: IDS_NAC_A3.23
+        classe: BIMBR.Código
         Fatos:
-          é.pertencente.a: "IDS_NAC_Apêndice_A"
+          é.pertencente.a: "IDS_NAC_Anexo_A"
           bimbr.código: "A3.23"
-          bimbr.apêndice: "Apêndice A"
+          bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 3"
           é.pertencente.a: "IDS_NAC_Bloco_3"
           é.bimbr.origem: "IDS_NAC_RQ-11.04"
@@ -5197,12 +5298,12 @@ Ontologia:
           bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
-        nome: IDS_NAC_Apêndice_A4.01
-        classe: Requer.BIM.BR
+        nome: IDS_NAC_A4.01
+        classe: BIMBR.Código
         Fatos:
-          é.pertencente.a: "IDS_NAC_Apêndice_A"
+          é.pertencente.a: "IDS_NAC_Anexo_A"
           bimbr.código: "A4.01"
-          bimbr.apêndice: "Apêndice A"
+          bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 4"
           é.pertencente.a: "IDS_NAC_Bloco_4"
           é.bimbr.origem: "IDS_NAC_RQ-1.05"
@@ -5211,8 +5312,44 @@ Ontologia:
           bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
+        nome: IDS_NAC_Fase
+        classe: BIMBR.Fase
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+
+    - Indivíduo:
+        nome: IDS_NAC_Modificador
+        classe: BIMBR.Modificador
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+
+    - Indivíduo:
+        nome: IDS_NAC_Objeto
+        classe: BIMBR.Objeto
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+
+    - Indivíduo:
+        nome: IDS_NAC_Regime
+        classe: BIMBR.Regime
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+
+    - Indivíduo:
+        nome: IDS_NAC_Transição
+        classe: BIMBR.Transição
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+
+    - Indivíduo:
+        nome: IDS_NAC_UsoBIM
+        classe: BIMBR.Uso
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+
+    - Indivíduo:
         nome: IDS_NAC_RQ-1.01
-        classe: Requer.BIM.BR
+        classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Requisitos"
           bimbr.código: "RQ-1.01"
@@ -5225,7 +5362,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_RQ-1.02
-        classe: Requer.BIM.BR
+        classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Requisitos"
           bimbr.código: "RQ-1.02"
@@ -5238,7 +5375,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_RQ-1.03
-        classe: Requer.BIM.BR
+        classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Requisitos"
           bimbr.código: "RQ-1.03"
@@ -5252,7 +5389,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_RQ-1.04
-        classe: Requer.BIM.BR
+        classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Requisitos"
           bimbr.código: "RQ-1.04"
@@ -5266,7 +5403,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_RQ-1.05
-        classe: Requer.BIM.BR
+        classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Requisitos"
           bimbr.código: "RQ-1.05"
@@ -5280,7 +5417,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_RQ-10.01
-        classe: Requer.BIM.BR
+        classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Requisitos"
           bimbr.código: "RQ-10.01"
@@ -5294,7 +5431,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_RQ-10.02
-        classe: Requer.BIM.BR
+        classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Requisitos"
           bimbr.código: "RQ-10.02"
@@ -5308,7 +5445,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_RQ-10.03
-        classe: Requer.BIM.BR
+        classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Requisitos"
           bimbr.código: "RQ-10.03"
@@ -5322,7 +5459,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_RQ-10.04
-        classe: Requer.BIM.BR
+        classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Requisitos"
           bimbr.código: "RQ-10.04"
@@ -5336,7 +5473,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_RQ-10.05
-        classe: Requer.BIM.BR
+        classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Requisitos"
           bimbr.código: "RQ-10.05"
@@ -5350,7 +5487,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_RQ-10.06
-        classe: Requer.BIM.BR
+        classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Requisitos"
           bimbr.código: "RQ-10.06"
@@ -5364,7 +5501,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_RQ-10.07
-        classe: Requer.BIM.BR
+        classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Requisitos"
           bimbr.código: "RQ-10.07"
@@ -5378,7 +5515,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_RQ-10.08
-        classe: Requer.BIM.BR
+        classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Requisitos"
           bimbr.código: "RQ-10.08"
@@ -5392,7 +5529,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_RQ-10.09
-        classe: Requer.BIM.BR
+        classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Requisitos"
           bimbr.código: "RQ-10.09"
@@ -5406,7 +5543,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_RQ-10.10
-        classe: Requer.BIM.BR
+        classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Requisitos"
           bimbr.código: "RQ-10.10"
@@ -5420,7 +5557,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_RQ-10.11
-        classe: Requer.BIM.BR
+        classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Requisitos"
           bimbr.código: "RQ-10.11"
@@ -5434,7 +5571,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_RQ-10.12
-        classe: Requer.BIM.BR
+        classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Requisitos"
           bimbr.código: "RQ-10.12"
@@ -5448,7 +5585,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_RQ-10.13
-        classe: Requer.BIM.BR
+        classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Requisitos"
           bimbr.código: "RQ-10.13"
@@ -5462,7 +5599,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_RQ-10.14
-        classe: Requer.BIM.BR
+        classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Requisitos"
           bimbr.código: "RQ-10.14"
@@ -5476,7 +5613,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_RQ-10.15
-        classe: Requer.BIM.BR
+        classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Requisitos"
           bimbr.código: "RQ-10.15"
@@ -5490,7 +5627,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_RQ-10.16
-        classe: Requer.BIM.BR
+        classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Requisitos"
           bimbr.código: "RQ-10.16"
@@ -5504,7 +5641,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_RQ-10.17
-        classe: Requer.BIM.BR
+        classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Requisitos"
           bimbr.código: "RQ-10.17"
@@ -5518,7 +5655,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_RQ-10.18
-        classe: Requer.BIM.BR
+        classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Requisitos"
           bimbr.código: "RQ-10.18"
@@ -5532,7 +5669,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_RQ-11.01
-        classe: Requer.BIM.BR
+        classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Requisitos"
           bimbr.código: "RQ-11.01"
@@ -5546,7 +5683,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_RQ-11.02
-        classe: Requer.BIM.BR
+        classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Requisitos"
           bimbr.código: "RQ-11.02"
@@ -5560,7 +5697,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_RQ-11.03
-        classe: Requer.BIM.BR
+        classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Requisitos"
           bimbr.código: "RQ-11.03"
@@ -5574,7 +5711,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_RQ-11.04
-        classe: Requer.BIM.BR
+        classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Requisitos"
           bimbr.código: "RQ-11.04"
@@ -5588,7 +5725,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_RQ-11.05
-        classe: Requer.BIM.BR
+        classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Requisitos"
           bimbr.código: "RQ-11.05"
@@ -5602,7 +5739,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_RQ-11.06
-        classe: Requer.BIM.BR
+        classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Requisitos"
           bimbr.código: "RQ-11.06"
@@ -5616,7 +5753,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_RQ-11.07
-        classe: Requer.BIM.BR
+        classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Requisitos"
           bimbr.código: "RQ-11.07"
@@ -5630,7 +5767,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_RQ-11.08
-        classe: Requer.BIM.BR
+        classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Requisitos"
           bimbr.código: "RQ-11.08"
@@ -5644,7 +5781,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_RQ-11.09
-        classe: Requer.BIM.BR
+        classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Requisitos"
           bimbr.código: "RQ-11.09"
@@ -5658,7 +5795,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_RQ-11.10
-        classe: Requer.BIM.BR
+        classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Requisitos"
           bimbr.código: "RQ-11.10"
@@ -5672,7 +5809,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_RQ-11.11
-        classe: Requer.BIM.BR
+        classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Requisitos"
           bimbr.código: "RQ-11.11"
@@ -5686,7 +5823,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_RQ-11.12
-        classe: Requer.BIM.BR
+        classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Requisitos"
           bimbr.código: "RQ-11.12"
@@ -5700,7 +5837,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_RQ-12.01
-        classe: Requer.BIM.BR
+        classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Requisitos"
           bimbr.código: "RQ-12.01"
@@ -5714,7 +5851,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_RQ-12.02
-        classe: Requer.BIM.BR
+        classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Requisitos"
           bimbr.código: "RQ-12.02"
@@ -5728,7 +5865,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_RQ-12.03
-        classe: Requer.BIM.BR
+        classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Requisitos"
           bimbr.código: "RQ-12.03"
@@ -5742,7 +5879,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_RQ-12.04
-        classe: Requer.BIM.BR
+        classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Requisitos"
           bimbr.código: "RQ-12.04"
@@ -5756,7 +5893,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_RQ-12.05
-        classe: Requer.BIM.BR
+        classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Requisitos"
           bimbr.código: "RQ-12.05"
@@ -5770,7 +5907,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_RQ-12.06
-        classe: Requer.BIM.BR
+        classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Requisitos"
           bimbr.código: "RQ-12.06"
@@ -5784,7 +5921,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_RQ-12.07
-        classe: Requer.BIM.BR
+        classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Requisitos"
           bimbr.código: "RQ-12.07"
@@ -5798,7 +5935,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_RQ-12.08
-        classe: Requer.BIM.BR
+        classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Requisitos"
           bimbr.código: "RQ-12.08"
@@ -5812,7 +5949,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_RQ-12.09
-        classe: Requer.BIM.BR
+        classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Requisitos"
           bimbr.código: "RQ-12.09"
@@ -5826,7 +5963,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_RQ-12.10
-        classe: Requer.BIM.BR
+        classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Requisitos"
           bimbr.código: "RQ-12.10"
@@ -5840,7 +5977,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_RQ-4.01
-        classe: Requer.BIM.BR
+        classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Requisitos"
           bimbr.código: "RQ-4.01"
@@ -5854,7 +5991,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_RQ-4.02
-        classe: Requer.BIM.BR
+        classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Requisitos"
           bimbr.código: "RQ-4.02"
@@ -5868,7 +6005,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_RQ-4.03
-        classe: Requer.BIM.BR
+        classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Requisitos"
           bimbr.código: "RQ-4.03"
@@ -5882,7 +6019,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_RQ-4.04
-        classe: Requer.BIM.BR
+        classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Requisitos"
           bimbr.código: "RQ-4.04"
@@ -5896,7 +6033,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_RQ-4.05
-        classe: Requer.BIM.BR
+        classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Requisitos"
           bimbr.código: "RQ-4.05"
@@ -5910,7 +6047,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_RQ-4.06
-        classe: Requer.BIM.BR
+        classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Requisitos"
           bimbr.código: "RQ-4.06"
@@ -5924,7 +6061,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_RQ-4.07
-        classe: Requer.BIM.BR
+        classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Requisitos"
           bimbr.código: "RQ-4.07"
@@ -5938,7 +6075,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_RQ-4.08
-        classe: Requer.BIM.BR
+        classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Requisitos"
           bimbr.código: "RQ-4.08"
@@ -5952,7 +6089,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_RQ-4.09
-        classe: Requer.BIM.BR
+        classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Requisitos"
           bimbr.código: "RQ-4.09"
@@ -5966,7 +6103,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_RQ-4.10
-        classe: Requer.BIM.BR
+        classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Requisitos"
           bimbr.código: "RQ-4.10"
@@ -5980,7 +6117,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_RQ-4.11
-        classe: Requer.BIM.BR
+        classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Requisitos"
           bimbr.código: "RQ-4.11"
@@ -5994,7 +6131,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_RQ-4.12
-        classe: Requer.BIM.BR
+        classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Requisitos"
           bimbr.código: "RQ-4.12"
@@ -6008,7 +6145,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_RQ-4.13
-        classe: Requer.BIM.BR
+        classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Requisitos"
           bimbr.código: "RQ-4.13"
@@ -6022,7 +6159,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_RQ-4.14
-        classe: Requer.BIM.BR
+        classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Requisitos"
           bimbr.código: "RQ-4.14"
@@ -6036,7 +6173,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_RQ-4.15
-        classe: Requer.BIM.BR
+        classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Requisitos"
           bimbr.código: "RQ-4.15"
@@ -6050,7 +6187,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_RQ-4.16
-        classe: Requer.BIM.BR
+        classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Requisitos"
           bimbr.código: "RQ-4.16"
@@ -6064,7 +6201,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_RQ-4.17
-        classe: Requer.BIM.BR
+        classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Requisitos"
           bimbr.código: "RQ-4.17"
@@ -6078,7 +6215,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_RQ-5.01
-        classe: Requer.BIM.BR
+        classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Requisitos"
           bimbr.código: "RQ-5.01"
@@ -6092,7 +6229,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_RQ-5.02
-        classe: Requer.BIM.BR
+        classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Requisitos"
           bimbr.código: "RQ-5.02"
@@ -6105,7 +6242,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_RQ-5.03
-        classe: Requer.BIM.BR
+        classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Requisitos"
           bimbr.código: "RQ-5.03"
@@ -6119,7 +6256,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_RQ-5.04
-        classe: Requer.BIM.BR
+        classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Requisitos"
           bimbr.código: "RQ-5.04"
@@ -6133,7 +6270,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_RQ-5.05
-        classe: Requer.BIM.BR
+        classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Requisitos"
           bimbr.código: "RQ-5.05"
@@ -6147,7 +6284,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_RQ-6.01
-        classe: Requer.BIM.BR
+        classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Requisitos"
           bimbr.código: "RQ-6.01"
@@ -6161,7 +6298,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_RQ-6.02
-        classe: Requer.BIM.BR
+        classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Requisitos"
           bimbr.código: "RQ-6.02"
@@ -6175,7 +6312,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_RQ-6.03
-        classe: Requer.BIM.BR
+        classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Requisitos"
           bimbr.código: "RQ-6.03"
@@ -6189,7 +6326,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_RQ-6.04
-        classe: Requer.BIM.BR
+        classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Requisitos"
           bimbr.código: "RQ-6.04"
@@ -6203,7 +6340,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_RQ-6.05
-        classe: Requer.BIM.BR
+        classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Requisitos"
           bimbr.código: "RQ-6.05"
@@ -6217,7 +6354,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_RQ-6.06
-        classe: Requer.BIM.BR
+        classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Requisitos"
           bimbr.código: "RQ-6.06"
@@ -6231,7 +6368,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_RQ-6.07
-        classe: Requer.BIM.BR
+        classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Requisitos"
           bimbr.código: "RQ-6.07"
@@ -6245,7 +6382,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_RQ-6.08
-        classe: Requer.BIM.BR
+        classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Requisitos"
           bimbr.código: "RQ-6.08"
@@ -6259,7 +6396,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_RQ-6.09
-        classe: Requer.BIM.BR
+        classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Requisitos"
           bimbr.código: "RQ-6.09"
@@ -6273,7 +6410,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_RQ-6.10
-        classe: Requer.BIM.BR
+        classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Requisitos"
           bimbr.código: "RQ-6.10"
@@ -6287,7 +6424,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_RQ-6.11
-        classe: Requer.BIM.BR
+        classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Requisitos"
           bimbr.código: "RQ-6.11"
@@ -6301,7 +6438,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_RQ-6.12
-        classe: Requer.BIM.BR
+        classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Requisitos"
           bimbr.código: "RQ-6.12"
@@ -6315,7 +6452,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_RQ-6.13
-        classe: Requer.BIM.BR
+        classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Requisitos"
           bimbr.código: "RQ-6.13"
@@ -6329,7 +6466,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_RQ-6.14
-        classe: Requer.BIM.BR
+        classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Requisitos"
           bimbr.código: "RQ-6.14"
@@ -6343,7 +6480,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_RQ-6.15
-        classe: Requer.BIM.BR
+        classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Requisitos"
           bimbr.código: "RQ-6.15"
@@ -6357,7 +6494,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_RQ-6.16
-        classe: Requer.BIM.BR
+        classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Requisitos"
           bimbr.código: "RQ-6.16"
@@ -6371,7 +6508,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_RQ-6.17
-        classe: Requer.BIM.BR
+        classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Requisitos"
           bimbr.código: "RQ-6.17"
@@ -6385,7 +6522,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_RQ-6.18
-        classe: Requer.BIM.BR
+        classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Requisitos"
           bimbr.código: "RQ-6.18"
@@ -6399,7 +6536,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_RQ-6.19
-        classe: Requer.BIM.BR
+        classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Requisitos"
           bimbr.código: "RQ-6.19"
@@ -6413,7 +6550,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_RQ-6.20
-        classe: Requer.BIM.BR
+        classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Requisitos"
           bimbr.código: "RQ-6.20"
@@ -6427,7 +6564,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_RQ-6.21
-        classe: Requer.BIM.BR
+        classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Requisitos"
           bimbr.código: "RQ-6.21"
@@ -6441,7 +6578,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_RQ-7.01
-        classe: Requer.BIM.BR
+        classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Requisitos"
           bimbr.código: "RQ-7.01"
@@ -6455,7 +6592,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_RQ-7.02
-        classe: Requer.BIM.BR
+        classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Requisitos"
           bimbr.código: "RQ-7.02"
@@ -6469,7 +6606,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_RQ-7.03
-        classe: Requer.BIM.BR
+        classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Requisitos"
           bimbr.código: "RQ-7.03"
@@ -6483,7 +6620,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_RQ-7.04
-        classe: Requer.BIM.BR
+        classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Requisitos"
           bimbr.código: "RQ-7.04"
@@ -6497,7 +6634,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_RQ-7.05
-        classe: Requer.BIM.BR
+        classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Requisitos"
           bimbr.código: "RQ-7.05"
@@ -6511,7 +6648,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_RQ-7.06
-        classe: Requer.BIM.BR
+        classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Requisitos"
           bimbr.código: "RQ-7.06"
@@ -6525,7 +6662,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_RQ-7.07
-        classe: Requer.BIM.BR
+        classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Requisitos"
           bimbr.código: "RQ-7.07"
@@ -6539,7 +6676,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_RQ-7.08
-        classe: Requer.BIM.BR
+        classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Requisitos"
           bimbr.código: "RQ-7.08"
@@ -6553,7 +6690,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_RQ-7.09
-        classe: Requer.BIM.BR
+        classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Requisitos"
           bimbr.código: "RQ-7.09"
@@ -6567,7 +6704,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_RQ-7.10
-        classe: Requer.BIM.BR
+        classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Requisitos"
           bimbr.código: "RQ-7.10"
@@ -6581,7 +6718,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_RQ-8.01
-        classe: Requer.BIM.BR
+        classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Requisitos"
           bimbr.código: "RQ-8.01"
@@ -6595,7 +6732,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_RQ-8.02
-        classe: Requer.BIM.BR
+        classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Requisitos"
           bimbr.código: "RQ-8.02"
@@ -6609,7 +6746,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_RQ-8.03
-        classe: Requer.BIM.BR
+        classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Requisitos"
           bimbr.código: "RQ-8.03"
@@ -6623,7 +6760,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_RQ-8.04
-        classe: Requer.BIM.BR
+        classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Requisitos"
           bimbr.código: "RQ-8.04"
@@ -6637,7 +6774,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_RQ-8.05
-        classe: Requer.BIM.BR
+        classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Requisitos"
           bimbr.código: "RQ-8.05"
@@ -6651,7 +6788,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_RQ-8.06
-        classe: Requer.BIM.BR
+        classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Requisitos"
           bimbr.código: "RQ-8.06"
@@ -6665,7 +6802,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_RQ-8.07
-        classe: Requer.BIM.BR
+        classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Requisitos"
           bimbr.código: "RQ-8.07"
@@ -6679,7 +6816,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_RQ-8.08
-        classe: Requer.BIM.BR
+        classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Requisitos"
           bimbr.código: "RQ-8.08"
@@ -6693,7 +6830,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_RQ-8.09
-        classe: Requer.BIM.BR
+        classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Requisitos"
           bimbr.código: "RQ-8.09"
@@ -6707,7 +6844,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_RQ-8.10
-        classe: Requer.BIM.BR
+        classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Requisitos"
           bimbr.código: "RQ-8.10"
@@ -6721,7 +6858,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_RQ-8.11
-        classe: Requer.BIM.BR
+        classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Requisitos"
           bimbr.código: "RQ-8.11"
@@ -6735,7 +6872,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_RQ-8.12
-        classe: Requer.BIM.BR
+        classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Requisitos"
           bimbr.código: "RQ-8.12"
@@ -6749,7 +6886,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_RQ-8.13
-        classe: Requer.BIM.BR
+        classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Requisitos"
           bimbr.código: "RQ-8.13"
@@ -6763,7 +6900,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_RQ-9.01
-        classe: Requer.BIM.BR
+        classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Requisitos"
           bimbr.código: "RQ-9.01"
@@ -6777,7 +6914,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_RQ-9.02
-        classe: Requer.BIM.BR
+        classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Requisitos"
           bimbr.código: "RQ-9.02"
@@ -6791,7 +6928,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_RQ-9.03
-        classe: Requer.BIM.BR
+        classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Requisitos"
           bimbr.código: "RQ-9.03"
@@ -6805,7 +6942,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_RQ-9.04
-        classe: Requer.BIM.BR
+        classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Requisitos"
           bimbr.código: "RQ-9.04"
@@ -6819,7 +6956,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_RQ-9.05
-        classe: Requer.BIM.BR
+        classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Requisitos"
           bimbr.código: "RQ-9.05"
@@ -6833,7 +6970,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_RQ-9.06
-        classe: Requer.BIM.BR
+        classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Requisitos"
           bimbr.código: "RQ-9.06"
@@ -6847,7 +6984,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_RQ-9.07
-        classe: Requer.BIM.BR
+        classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Requisitos"
           bimbr.código: "RQ-9.07"
@@ -6861,7 +6998,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_RQ-9.08
-        classe: Requer.BIM.BR
+        classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Requisitos"
           bimbr.código: "RQ-9.08"
@@ -6875,7 +7012,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_RQ-9.09
-        classe: Requer.BIM.BR
+        classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Requisitos"
           bimbr.código: "RQ-9.09"
@@ -6889,7 +7026,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_RQ-9.10
-        classe: Requer.BIM.BR
+        classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Requisitos"
           bimbr.código: "RQ-9.10"
@@ -6903,11 +7040,11 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_C-03
-        classe: Requer.BIM.BR
+        classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Disciplinas"
           bimbr.código: "C-03"
-          é.pertencente.a: "IDS_NAC_Apêndice_C"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           bimbr.disciplina: "Comum"
           bimbr.objeto: "Edificação"
           entidade.ifc: "IfcBuilding"
@@ -6918,11 +7055,11 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_C-05
-        classe: Requer.BIM.BR
+        classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Disciplinas"
           bimbr.código: "C-05"
-          é.pertencente.a: "IDS_NAC_Apêndice_C"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           bimbr.disciplina: "Comum"
           bimbr.objeto: "Ambiente"
           entidade.ifc: "IfcSpace"
@@ -6933,11 +7070,11 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_A-01
-        classe: Requer.BIM.BR
+        classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Disciplinas"
           bimbr.código: "A-01"
-          é.pertencente.a: "IDS_NAC_Apêndice_C"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           bimbr.disciplina: "Arquitetura"
           bimbr.objeto: "Parede de vedação"
           entidade.ifc: "IfcWall"
@@ -6948,11 +7085,11 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_A-02
-        classe: Requer.BIM.BR
+        classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Disciplinas"
           bimbr.código: "A-02"
-          é.pertencente.a: "IDS_NAC_Apêndice_C"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           bimbr.disciplina: "Arquitetura"
           bimbr.objeto: "Porta"
           entidade.ifc: "IfcDoor"
@@ -6963,11 +7100,11 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_A-03
-        classe: Requer.BIM.BR
+        classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Disciplinas"
           bimbr.código: "A-03"
-          é.pertencente.a: "IDS_NAC_Apêndice_C"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           bimbr.disciplina: "Arquitetura"
           bimbr.objeto: "Janela"
           entidade.ifc: "IfcWindow"
@@ -6978,11 +7115,11 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_A-04
-        classe: Requer.BIM.BR
+        classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Disciplinas"
           bimbr.código: "A-04"
-          é.pertencente.a: "IDS_NAC_Apêndice_C"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           bimbr.disciplina: "Arquitetura"
           bimbr.objeto: "Revestimento de piso"
           entidade.ifc: "IfcCovering"
@@ -6993,11 +7130,11 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_A-05
-        classe: Requer.BIM.BR
+        classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Disciplinas"
           bimbr.código: "A-05"
-          é.pertencente.a: "IDS_NAC_Apêndice_C"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           bimbr.disciplina: "Arquitetura"
           bimbr.objeto: "Forro"
           entidade.ifc: "IfcCovering"
@@ -7008,11 +7145,11 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_A-06
-        classe: Requer.BIM.BR
+        classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Disciplinas"
           bimbr.código: "A-06"
-          é.pertencente.a: "IDS_NAC_Apêndice_C"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           bimbr.disciplina: "Arquitetura"
           bimbr.objeto: "Revestimento de parede"
           entidade.ifc: "IfcCovering"
@@ -7023,11 +7160,11 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_A-07
-        classe: Requer.BIM.BR
+        classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Disciplinas"
           bimbr.código: "A-07"
-          é.pertencente.a: "IDS_NAC_Apêndice_C"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           bimbr.disciplina: "Arquitetura"
           bimbr.objeto: "Cobertura / telhado"
           entidade.ifc: "IfcRoof"
@@ -7038,11 +7175,11 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_A-08
-        classe: Requer.BIM.BR
+        classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Disciplinas"
           bimbr.código: "A-08"
-          é.pertencente.a: "IDS_NAC_Apêndice_C"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           bimbr.disciplina: "Arquitetura"
           bimbr.objeto: "Escada"
           entidade.ifc: "IfcStair"
@@ -7053,11 +7190,11 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_A-09
-        classe: Requer.BIM.BR
+        classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Disciplinas"
           bimbr.código: "A-09"
-          é.pertencente.a: "IDS_NAC_Apêndice_C"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           bimbr.disciplina: "Arquitetura"
           bimbr.objeto: "Rampa"
           entidade.ifc: "IfcRamp"
@@ -7068,11 +7205,11 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_A-10
-        classe: Requer.BIM.BR
+        classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Disciplinas"
           bimbr.código: "A-10"
-          é.pertencente.a: "IDS_NAC_Apêndice_C"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           bimbr.disciplina: "Arquitetura"
           bimbr.objeto: "Guarda-corpo / corrimão"
           entidade.ifc: "IfcRailing"
@@ -7083,11 +7220,11 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_A-11
-        classe: Requer.BIM.BR
+        classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Disciplinas"
           bimbr.código: "A-11"
-          é.pertencente.a: "IDS_NAC_Apêndice_C"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           bimbr.disciplina: "Arquitetura"
           bimbr.objeto: "Aparelho sanitário"
           entidade.ifc: "IfcSanitaryTerminal"
@@ -7098,11 +7235,11 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_E-01
-        classe: Requer.BIM.BR
+        classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Disciplinas"
           bimbr.código: "E-01"
-          é.pertencente.a: "IDS_NAC_Apêndice_C"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           bimbr.disciplina: "Estrutura"
           bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
           entidade.ifc: "IfcFooting"
@@ -7113,11 +7250,11 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_E-02
-        classe: Requer.BIM.BR
+        classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Disciplinas"
           bimbr.código: "E-02"
-          é.pertencente.a: "IDS_NAC_Apêndice_C"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           bimbr.disciplina: "Estrutura"
           bimbr.objeto: "Estaca"
           entidade.ifc: "IfcPile"
@@ -7128,11 +7265,11 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_E-03
-        classe: Requer.BIM.BR
+        classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Disciplinas"
           bimbr.código: "E-03"
-          é.pertencente.a: "IDS_NAC_Apêndice_C"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           bimbr.disciplina: "Estrutura"
           bimbr.objeto: "Pilar"
           entidade.ifc: "IfcColumn"
@@ -7143,11 +7280,11 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_E-04
-        classe: Requer.BIM.BR
+        classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Disciplinas"
           bimbr.código: "E-04"
-          é.pertencente.a: "IDS_NAC_Apêndice_C"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           bimbr.disciplina: "Estrutura"
           bimbr.objeto: "Viga"
           entidade.ifc: "IfcBeam"
@@ -7158,11 +7295,11 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_E-05
-        classe: Requer.BIM.BR
+        classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Disciplinas"
           bimbr.código: "E-05"
-          é.pertencente.a: "IDS_NAC_Apêndice_C"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           bimbr.disciplina: "Estrutura"
           bimbr.objeto: "Laje"
           entidade.ifc: "IfcSlab"
@@ -7173,11 +7310,11 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_E-06
-        classe: Requer.BIM.BR
+        classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Disciplinas"
           bimbr.código: "E-06"
-          é.pertencente.a: "IDS_NAC_Apêndice_C"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           bimbr.disciplina: "Estrutura"
           bimbr.objeto: "Parede estrutural"
           entidade.ifc: "IfcWall"
@@ -7188,11 +7325,11 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_I-01
-        classe: Requer.BIM.BR
+        classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Disciplinas"
           bimbr.código: "I-01"
-          é.pertencente.a: "IDS_NAC_Apêndice_C"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           bimbr.disciplina: "Instalações"
           bimbr.objeto: "Tubulação de água"
           entidade.ifc: "IfcPipeSegment"
@@ -7203,11 +7340,11 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_I-02
-        classe: Requer.BIM.BR
+        classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Disciplinas"
           bimbr.código: "I-02"
-          é.pertencente.a: "IDS_NAC_Apêndice_C"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           bimbr.disciplina: "Instalações"
           bimbr.objeto: "Conexão hidráulica"
           entidade.ifc: "IfcPipeFitting"
@@ -7218,11 +7355,11 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_I-03
-        classe: Requer.BIM.BR
+        classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Disciplinas"
           bimbr.código: "I-03"
-          é.pertencente.a: "IDS_NAC_Apêndice_C"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           bimbr.disciplina: "Instalações"
           bimbr.objeto: "Registro / válvula"
           entidade.ifc: "IfcValve"
@@ -7233,11 +7370,11 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_I-04
-        classe: Requer.BIM.BR
+        classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Disciplinas"
           bimbr.código: "I-04"
-          é.pertencente.a: "IDS_NAC_Apêndice_C"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           bimbr.disciplina: "Instalações"
           bimbr.objeto: "Reservatório"
           entidade.ifc: "IfcTank"
@@ -7248,11 +7385,11 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_I-05
-        classe: Requer.BIM.BR
+        classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Disciplinas"
           bimbr.código: "I-05"
-          é.pertencente.a: "IDS_NAC_Apêndice_C"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           bimbr.disciplina: "Instalações"
           bimbr.objeto: "Tubulação de esgoto / pluvial"
           entidade.ifc: "IfcPipeSegment"
@@ -7263,11 +7400,11 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_I-06
-        classe: Requer.BIM.BR
+        classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Disciplinas"
           bimbr.código: "I-06"
-          é.pertencente.a: "IDS_NAC_Apêndice_C"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           bimbr.disciplina: "Instalações"
           bimbr.objeto: "Caixa de inspeção / gordura / passagem"
           entidade.ifc: "IfcDistributionChamberElement"
@@ -7278,11 +7415,11 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_I-07
-        classe: Requer.BIM.BR
+        classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Disciplinas"
           bimbr.código: "I-07"
-          é.pertencente.a: "IDS_NAC_Apêndice_C"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           bimbr.disciplina: "Instalações"
           bimbr.objeto: "Quadro de distribuição"
           entidade.ifc: "IfcElectricDistributionBoard"
@@ -7293,11 +7430,11 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_I-08
-        classe: Requer.BIM.BR
+        classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Disciplinas"
           bimbr.código: "I-08"
-          é.pertencente.a: "IDS_NAC_Apêndice_C"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           bimbr.disciplina: "Instalações"
           bimbr.objeto: "Disjuntor / dispositivo de proteção"
           entidade.ifc: "IfcProtectiveDevice"
@@ -7308,11 +7445,11 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_I-09
-        classe: Requer.BIM.BR
+        classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Disciplinas"
           bimbr.código: "I-09"
-          é.pertencente.a: "IDS_NAC_Apêndice_C"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           bimbr.disciplina: "Instalações"
           bimbr.objeto: "Eletroduto / eletrocalha"
           entidade.ifc: "IfcCableCarrierSegment"
@@ -7323,11 +7460,11 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_I-10
-        classe: Requer.BIM.BR
+        classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Disciplinas"
           bimbr.código: "I-10"
-          é.pertencente.a: "IDS_NAC_Apêndice_C"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           bimbr.disciplina: "Instalações"
           bimbr.objeto: "Circuito / condutor"
           entidade.ifc: "IfcCableSegment"
@@ -7338,11 +7475,11 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_I-11
-        classe: Requer.BIM.BR
+        classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Disciplinas"
           bimbr.código: "I-11"
-          é.pertencente.a: "IDS_NAC_Apêndice_C"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           bimbr.disciplina: "Instalações"
           bimbr.objeto: "Tomada"
           entidade.ifc: "IfcOutlet"
@@ -7353,11 +7490,11 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_I-12
-        classe: Requer.BIM.BR
+        classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Disciplinas"
           bimbr.código: "I-12"
-          é.pertencente.a: "IDS_NAC_Apêndice_C"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           bimbr.disciplina: "Instalações"
           bimbr.objeto: "Interruptor"
           entidade.ifc: "IfcSwitchingDevice"
@@ -7368,11 +7505,11 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_I-13
-        classe: Requer.BIM.BR
+        classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Disciplinas"
           bimbr.código: "I-13"
-          é.pertencente.a: "IDS_NAC_Apêndice_C"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           bimbr.disciplina: "Instalações"
           bimbr.objeto: "Luminária"
           entidade.ifc: "IfcLightFixture"
@@ -7383,11 +7520,11 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_I-14
-        classe: Requer.BIM.BR
+        classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Disciplinas"
           bimbr.código: "I-14"
-          é.pertencente.a: "IDS_NAC_Apêndice_C"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           bimbr.disciplina: "Instalações"
           bimbr.objeto: "Equipamento de climatização"
           entidade.ifc: "IfcUnitaryEquipment"
@@ -7398,11 +7535,11 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_I-15
-        classe: Requer.BIM.BR
+        classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Disciplinas"
           bimbr.código: "I-15"
-          é.pertencente.a: "IDS_NAC_Apêndice_C"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           bimbr.disciplina: "Instalações"
           bimbr.objeto: "Duto de ar"
           entidade.ifc: "IfcDuctSegment"
@@ -7413,11 +7550,11 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_I-16
-        classe: Requer.BIM.BR
+        classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Disciplinas"
           bimbr.código: "I-16"
-          é.pertencente.a: "IDS_NAC_Apêndice_C"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           bimbr.disciplina: "Instalações"
           bimbr.objeto: "Difusor / grelha"
           entidade.ifc: "IfcAirTerminal"
@@ -7428,11 +7565,11 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_I-17
-        classe: Requer.BIM.BR
+        classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Disciplinas"
           bimbr.código: "I-17"
-          é.pertencente.a: "IDS_NAC_Apêndice_C"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           bimbr.disciplina: "Instalações"
           bimbr.objeto: "Hidrante / extintor"
           entidade.ifc: "IfcFireSuppressionTerminal"
@@ -7443,11 +7580,11 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_I-18
-        classe: Requer.BIM.BR
+        classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Disciplinas"
           bimbr.código: "I-18"
-          é.pertencente.a: "IDS_NAC_Apêndice_C"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           bimbr.disciplina: "Instalações"
           bimbr.objeto: "Detector / alarme / sinalização de emergência"
           entidade.ifc: "IfcSensor / IfcAlarm"
@@ -7458,11 +7595,11 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_I-19
-        classe: Requer.BIM.BR
+        classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Disciplinas"
           bimbr.código: "I-19"
-          é.pertencente.a: "IDS_NAC_Apêndice_C"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           bimbr.disciplina: "Instalações"
           bimbr.objeto: "SPDA (captação, descida, aterramento)"
           entidade.ifc: "IfcCableSegment / IfcJunctionBox"
@@ -7473,196 +7610,196 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NACIONAL_Aplica_BEP
-        classe: Requer.BIM.BR
+        classe: BIMBR.Aplicar
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Aplicabilidade"
           quando.aplica: "[ Ficha exige BEP pré-contratual ]"
 
     - Indivíduo:
         nome: IDS_NACIONAL_Aplica_CDE
-        classe: Requer.BIM.BR
+        classe: BIMBR.Aplicar
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Aplicabilidade"
           quando.aplica: "[ CDE fornecido pela parte fornecedora líder ou treinamento exigido na ficha ]"
 
     - Indivíduo:
         nome: IDS_NACIONAL_Aplica_GEO
-        classe: Requer.BIM.BR
+        classe: BIMBR.Aplicar
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Aplicabilidade"
           quando.aplica: "[ Ficha admite registros de campo georreferenciados ]"
 
     - Indivíduo:
         nome: IDS_NACIONAL_Aplica_MD1
-        classe: Requer.BIM.BR
+        classe: BIMBR.Aplicar
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Aplicabilidade"
           quando.aplica: "[ Modificador MD-1 ]"
 
     - Indivíduo:
         nome: IDS_NACIONAL_Aplica_MD2
-        classe: Requer.BIM.BR
+        classe: BIMBR.Aplicar
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Aplicabilidade"
           quando.aplica: "[ Modificador MD-2 ]"
 
     - Indivíduo:
         nome: IDS_NACIONAL_Aplica_MD3
-        classe: Requer.BIM.BR
+        classe: BIMBR.Aplicar
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Aplicabilidade"
           quando.aplica: "[ Modificador MD-3 ]"
 
     - Indivíduo:
         nome: IDS_NACIONAL_Aplica_MD3-T
-        classe: Requer.BIM.BR
+        classe: BIMBR.Aplicar
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Aplicabilidade"
           quando.aplica: "[ Modificador MD-3 Recursos de transferência ]"
 
     - Indivíduo:
         nome: IDS_NACIONAL_Aplica_MD4
-        classe: Requer.BIM.BR
+        classe: BIMBR.Aplicar
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Aplicabilidade"
           quando.aplica: "[ Modificador MD-4 ]"
 
     - Indivíduo:
         nome: IDS_NACIONAL_Aplica_MD4-Sem
-        classe: Requer.BIM.BR
+        classe: BIMBR.Aplicar
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Aplicabilidade"
           quando.aplica: "[ MD-4 Sem Modificador ]"
 
     - Indivíduo:
         nome: IDS_NACIONAL_Aplica_OB_01
-        classe: Requer.BIM.BR
+        classe: BIMBR.Aplicar
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Aplicabilidade"
           quando.aplica: "[ OB-1 ]"
 
     - Indivíduo:
         nome: IDS_NACIONAL_Aplica_OB_03
-        classe: Requer.BIM.BR
+        classe: BIMBR.Aplicar
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Aplicabilidade"
           quando.aplica: "[ OB-3 ]"
 
     - Indivíduo:
         nome: IDS_NACIONAL_Aplica_OB_03-04
-        classe: Requer.BIM.BR
+        classe: BIMBR.Aplicar
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Aplicabilidade"
           quando.aplica: "[ OB-3 : OB-4 modelos fornecidos ]"
 
     - Indivíduo:
         nome: IDS_NACIONAL_Aplica_OB_05
-        classe: Requer.BIM.BR
+        classe: BIMBR.Aplicar
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Aplicabilidade"
           quando.aplica: "[ OB-5 ]"
 
     - Indivíduo:
         nome: IDS_NACIONAL_Aplica_OB_06
-        classe: Requer.BIM.BR
+        classe: BIMBR.Aplicar
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Aplicabilidade"
           quando.aplica: "[ OB-6 ]"
 
     - Indivíduo:
         nome: IDS_NACIONAL_Aplica_OB_07
-        classe: Requer.BIM.BR
+        classe: BIMBR.Aplicar
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Aplicabilidade"
           quando.aplica: "[ OB-7 ]"
 
     - Indivíduo:
         nome: IDS_NACIONAL_Aplica_OB_08
-        classe: Requer.BIM.BR
+        classe: BIMBR.Aplicar
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Aplicabilidade"
           quando.aplica: "[ OB-8 ]"
 
     - Indivíduo:
         nome: IDS_NACIONAL_Aplica_Sempre
-        classe: Requer.BIM.BR
+        classe: BIMBR.Aplicar
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Aplicabilidade"
           quando.aplica: "[ Sempre ]"
 
     - Indivíduo:
         nome: IDS_NACIONAL_Aplica_Sempre-A
-        classe: Requer.BIM.BR
+        classe: BIMBR.Aplicar
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Aplicabilidade"
           quando.aplica: "[ Sempre - valor no Apêndice A ]"
 
     - Indivíduo:
         nome: IDS_NACIONAL_Aplica_U_06
-        classe: Requer.BIM.BR
+        classe: BIMBR.Aplicar
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Aplicabilidade"
           quando.aplica: "[ U-06 Selecionado ]"
 
     - Indivíduo:
         nome: IDS_NACIONAL_Aplica_U_06-08-09-10
-        classe: Requer.BIM.BR
+        classe: BIMBR.Aplicar
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Aplicabilidade"
           quando.aplica: "[ U-06 : U-08 : U-09 : U-10 ]"
 
     - Indivíduo:
         nome: IDS_NACIONAL_Aplica_U_06-10
-        classe: Requer.BIM.BR
+        classe: BIMBR.Aplicar
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Aplicabilidade"
           quando.aplica: "[ U-06 : U-10 Selecionados ]"
 
     - Indivíduo:
         nome: IDS_NACIONAL_Aplica_U_06-F
-        classe: Requer.BIM.BR
+        classe: BIMBR.Aplicar
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Aplicabilidade"
           quando.aplica: "[ U-06 Selecionado Apêndice F preenchido]"
 
     - Indivíduo:
         nome: IDS_NACIONAL_Aplica_U_08
-        classe: Requer.BIM.BR
+        classe: BIMBR.Aplicar
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Aplicabilidade"
           quando.aplica: "[ U-08 Selecionado ]"
 
     - Indivíduo:
         nome: IDS_NACIONAL_Aplica_U_08-09
-        classe: Requer.BIM.BR
+        classe: BIMBR.Aplicar
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Aplicabilidade"
           quando.aplica: "[ U-08 : U09 Selecionados ]"
 
     - Indivíduo:
         nome: IDS_NACIONAL_Aplica_U_10
-        classe: Requer.BIM.BR
+        classe: BIMBR.Aplicar
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Aplicabilidade"
           quando.aplica: "[ U-10 Selecionado ]"
 
     - Indivíduo:
         nome: IDS_NACIONAL_Aplica_U_10a
-        classe: Requer.BIM.BR
+        classe: BIMBR.Aplicar
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Aplicabilidade"
           quando.aplica: "[ U-10 Selecionado-sem modificador MD-4 ]"
 
     - Indivíduo:
         nome: IDS_NACIONAL_Aplica_U_11-F5-F6
-        classe: Requer.BIM.BR
+        classe: BIMBR.Aplicar
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Aplicabilidade"
           quando.aplica: "[ U-11 : F5 : F6 abrangidas ]"
 
     - Indivíduo:
         nome: IDS_NACIONAL_Aplica_U_14
-        classe: Requer.BIM.BR
+        classe: BIMBR.Aplicar
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Aplicabilidade"
           quando.aplica: "[ U-14 Selecionado ]"
