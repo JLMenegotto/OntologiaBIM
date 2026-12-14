@@ -2,13 +2,13 @@
 type: Paisagismo
 título: Arquivo de consulta do tema Paisagismo
 autor: Prof. José Luis Menegotto (UFRJ/POLI/DEG)
-data: 13/12/2026 22:45:16
+data: 13/12/2026 23:07:08
 ---
 ```yaml
 
 Ontologia:
   Informação:
-          DataHora: "13/12/2026 22:30:22"
+          DataHora: "13/12/2026 23:02:50"
           Projeto-Cidade: "Rio de Janeiro"
           Projeto-Endereço: "Athos da Silveira Ramos 149"
           Projeto-Prédio: "Centro de Tecnologia"
@@ -4017,34 +4017,34 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NACIONAL
-        classe: Requer.BIM.BR
+        classe: Especificações.BIMBR
         Fatos:
           descrição: "Conteiner principal da Especificação mínima de requisitos BIM para administração publica."
 
     - Indivíduo:
         nome: IDS_NACIONAL_Apêndices
-        classe: Requer.BIM.BR
+        classe: Especificações.BIMBR
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           descrição: "Conteiner dos apêndices de requisitos BIM para administração publica."
 
     - Indivíduo:
         nome: IDS_NACIONAL_Disciplinas
-        classe: Requer.BIM.BR
+        classe: Especificações.BIMBR
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           descrição: "Conteiner das disciplinas catalogadas para requisitos BIM na administração publica."
 
     - Indivíduo:
         nome: IDS_NACIONAL_Requisitos
-        classe: Requer.BIM.BR
+        classe: Especificações.BIMBR
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           descrição: "Conteiner dos requisitos catalogadas para requisitos BIM na administração publica."
 
     - Indivíduo:
         nome: IDS_NAC_AP_A
-        classe: Requer.BIM.BR
+        classe: Especificações.BIMBR
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Apêndices"
           descrição: "Conteiner do apêndice A de requisitos BIM para administração publica."
@@ -4056,7 +4056,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_AP_B
-        classe: Requer.BIM.BR
+        classe: Especificações.BIMBR
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Apêndices"
           descrição: "Conteiner do apêndice B de requisitos BIM para administração publica."
@@ -4068,7 +4068,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_AP_C
-        classe: Requer.BIM.BR
+        classe: Especificações.BIMBR
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Apêndices"
           descrição: "Conteiner do apêndice C de requisitos BIM para administração publica."
@@ -4080,7 +4080,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_AP_D
-        classe: Requer.BIM.BR
+        classe: Especificações.BIMBR
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Apêndices"
           descrição: "Conteiner do apêndice D de requisitos BIM para administração publica."
@@ -4092,7 +4092,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_AP_E
-        classe: Requer.BIM.BR
+        classe: Especificações.BIMBR
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Apêndices"
           descrição: "Conteiner do apêndice E de requisitos BIM para administração publica."
@@ -4104,7 +4104,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_AP_F
-        classe: Requer.BIM.BR
+        classe: Especificações.BIMBR
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Apêndices"
           descrição: "Conteiner do apêndice F de requisitos BIM para administração publica."
@@ -4116,7 +4116,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_AP_G
-        classe: Requer.BIM.BR
+        classe: Especificações.BIMBR
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Apêndices"
           descrição: "Conteiner do apêndice G de requisitos BIM para administração publica."
@@ -4128,7 +4128,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_AP_H
-        classe: Requer.BIM.BR
+        classe: Especificações.BIMBR
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Apêndices"
           descrição: "Conteiner do apêndice H de requisitos BIM para administração publica."
@@ -4140,7 +4140,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_AP_I
-        classe: Requer.BIM.BR
+        classe: Especificações.BIMBR
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Apêndices"
           descrição: "Conteiner do apêndice I de requisitos BIM para administração publica."
@@ -4152,7 +4152,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_AP_J
-        classe: Requer.BIM.BR
+        classe: Especificações.BIMBR
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Apêndices"
           descrição: "Conteiner do apêndice J de requisitos BIM para administração publica."
@@ -7642,7 +7642,7 @@ Ontologia:
           bimbr.disciplina: "Arquitetura"
           bimbr.objeto: "Parede de vedação"
           entidade.ifc: "IfcWall"
-          tipo.ifc: "STANDARD / PARTITIONING"
+          tipo.ifc: "[ STANDARD : PARTITIONING ]"
           descrição: "Parede"
           código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
           bimbr.tabela.do.sistema: "Elementos da construção"
@@ -7768,7 +7768,7 @@ Ontologia:
           bimbr.disciplina: "Arquitetura"
           bimbr.objeto: "Guarda-corpo / corrimão"
           entidade.ifc: "IfcRailing"
-          tipo.ifc: "GUARDRAIL / HANDRAIL"
+          tipo.ifc: "[ GUARDRAIL : HANDRAIL ]"
           descrição: "Guarda-corpo · Corrimão"
           código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
           bimbr.tabela.do.sistema: "Elementos da construção"
@@ -7782,7 +7782,7 @@ Ontologia:
           bimbr.disciplina: "Arquitetura"
           bimbr.objeto: "Aparelho sanitário"
           entidade.ifc: "IfcSanitaryTerminal"
-          tipo.ifc: "WASHHANDBASIN / TOILETPAN / SINK / SHOWER"
+          tipo.ifc: "[ WASHHANDBASIN : TOILETPAN : SINK : SHOWER ]"
           descrição: "Elementos terminais em instalações hidráulicas"
           código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
           bimbr.tabela.do.sistema: "Elementos da construção"
@@ -7796,7 +7796,7 @@ Ontologia:
           bimbr.disciplina: "Estrutura"
           bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
           entidade.ifc: "IfcFooting"
-          tipo.ifc: "PAD_FOOTING / STRIP_FOOTING / FOOTING_BEAM / PILE_CAP"
+          tipo.ifc: "[ PAD_FOOTING : STRIP_FOOTING : FOOTING_BEAM : PILE_CAP ]"
           descrição: "Sapata · Bloco de fundação · Radier"
           código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
           bimbr.tabela.do.sistema: "Elementos da construção"
@@ -7852,7 +7852,7 @@ Ontologia:
           bimbr.disciplina: "Estrutura"
           bimbr.objeto: "Laje"
           entidade.ifc: "IfcSlab"
-          tipo.ifc: "FLOOR / ROOF / BASESLAB"
+          tipo.ifc: "[ FLOOR : ROOF : BASESLAB ]"
           descrição: "Laje"
           código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
           bimbr.tabela.do.sistema: "Elementos da construção"
@@ -7866,7 +7866,7 @@ Ontologia:
           bimbr.disciplina: "Estrutura"
           bimbr.objeto: "Parede estrutural"
           entidade.ifc: "IfcWall"
-          tipo.ifc: "STANDARD / SHEAR"
+          tipo.ifc: "[ STANDARD : SHEAR ]"
           descrição: "Parede"
           código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
           bimbr.tabela.do.sistema: "Elementos da construção"
@@ -7936,7 +7936,7 @@ Ontologia:
           bimbr.disciplina: "Instalações"
           bimbr.objeto: "Tubulação de esgoto / pluvial"
           entidade.ifc: "IfcPipeSegment"
-          tipo.ifc: "RIGIDSEGMENT / GUTTER"
+          tipo.ifc: "[ RIGIDSEGMENT : GUTTER ]"
           descrição: "Elementos distribuidores em instalações sanitárias · Esgotamento de águas pluviais"
           código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
           bimbr.tabela.do.sistema: "Elementos da construção"
@@ -7950,7 +7950,7 @@ Ontologia:
           bimbr.disciplina: "Instalações"
           bimbr.objeto: "Caixa de inspeção / gordura / passagem"
           entidade.ifc: "IfcDistributionChamberElement"
-          tipo.ifc: "INSPECTIONCHAMBER / TRENCH / SUMP"
+          tipo.ifc: "[ INSPECTIONCHAMBER : TRENCH : SUMP ]"
           descrição: "Elementos de inspeção de instalações sanitárias"
           código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
           bimbr.tabela.do.sistema: "Elementos da construção"
@@ -7964,7 +7964,7 @@ Ontologia:
           bimbr.disciplina: "Instalações"
           bimbr.objeto: "Quadro de distribuição"
           entidade.ifc: "IfcElectricDistributionBoard"
-          tipo.ifc: "DISTRIBUTIONBOARD / CONSUMERUNIT"
+          tipo.ifc: "[ DISTRIBUTIONBOARD : CONSUMERUNIT ]"
           descrição: "Quadro de distribuição residencial · Painel geral de baixa tensão"
           código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
           bimbr.tabela.do.sistema: "Elementos da construção"
@@ -7978,7 +7978,7 @@ Ontologia:
           bimbr.disciplina: "Instalações"
           bimbr.objeto: "Disjuntor / dispositivo de proteção"
           entidade.ifc: "IfcProtectiveDevice"
-          tipo.ifc: "CIRCUITBREAKER / RESIDUALCURRENTCIRCUITBREAKER"
+          tipo.ifc: "[ CIRCUITBREAKER : RESIDUALCURRENTCIRCUITBREAKER ]"
           descrição: "Disjuntores"
           código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
           bimbr.tabela.do.sistema: "Elementos da construção"
@@ -7992,7 +7992,7 @@ Ontologia:
           bimbr.disciplina: "Instalações"
           bimbr.objeto: "Eletroduto / eletrocalha"
           entidade.ifc: "IfcCableCarrierSegment"
-          tipo.ifc: "CONDUITSEGMENT / CABLETRAYSEGMENT"
+          tipo.ifc: "[ CONDUITSEGMENT : CABLETRAYSEGMENT ]"
           descrição: "Condutos"
           código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
           bimbr.tabela.do.sistema: "Elementos da construção"
@@ -8006,7 +8006,7 @@ Ontologia:
           bimbr.disciplina: "Instalações"
           bimbr.objeto: "Circuito / condutor"
           entidade.ifc: "IfcCableSegment"
-          tipo.ifc: "CABLESEGMENT / CONDUCTORSEGMENT"
+          tipo.ifc: "[ CABLESEGMENT : CONDUCTORSEGMENT ]"
           descrição: "Circuitos · Elementos condutores de corrente"
           código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
           bimbr.tabela.do.sistema: "Elementos da construção"
@@ -8020,7 +8020,7 @@ Ontologia:
           bimbr.disciplina: "Instalações"
           bimbr.objeto: "Tomada"
           entidade.ifc: "IfcOutlet"
-          tipo.ifc: "POWEROUTLET / DATAOUTLET"
+          tipo.ifc: "[ POWEROUTLET : DATAOUTLET ]"
           descrição: "Elementos para o fornecimento de corrente"
           código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
           bimbr.tabela.do.sistema: "Elementos da construção"
@@ -8048,7 +8048,7 @@ Ontologia:
           bimbr.disciplina: "Instalações"
           bimbr.objeto: "Luminária"
           entidade.ifc: "IfcLightFixture"
-          tipo.ifc: "POINTSOURCE / DIRECTIONSOURCE"
+          tipo.ifc: "[ POINTSOURCE : DIRECTIONSOURCE ]"
           descrição: "Elementos de iluminação de uso geral · Iluminação de emergência"
           código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
           bimbr.tabela.do.sistema: "Elementos da construção"
@@ -8062,7 +8062,7 @@ Ontologia:
           bimbr.disciplina: "Instalações"
           bimbr.objeto: "Equipamento de climatização"
           entidade.ifc: "IfcUnitaryEquipment"
-          tipo.ifc: "SPLITSYSTEM / AIRCONDITIONINGUNIT"
+          tipo.ifc: "[ SPLITSYSTEM : AIRCONDITIONINGUNIT ]"
           descrição: "Elementos de expansão direta – unidades compactas"
           código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
           bimbr.tabela.do.sistema: "Elementos da construção"
@@ -8090,7 +8090,7 @@ Ontologia:
           bimbr.disciplina: "Instalações"
           bimbr.objeto: "Difusor / grelha"
           entidade.ifc: "IfcAirTerminal"
-          tipo.ifc: "DIFFUSER / GRILLE / REGISTER"
+          tipo.ifc: "[ DIFFUSER : GRILLE : REGISTER ]"
           descrição: "Elementos para difusão de ar"
           código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
           bimbr.tabela.do.sistema: "Elementos da construção"
@@ -8104,7 +8104,7 @@ Ontologia:
           bimbr.disciplina: "Instalações"
           bimbr.objeto: "Hidrante / extintor"
           entidade.ifc: "IfcFireSuppressionTerminal"
-          tipo.ifc: "HOSEREEL / FIREHYDRANT"
+          tipo.ifc: "[ HOSEREEL : FIREHYDRANT ]"
           descrição: "Elementos para controle de crescimento e supressão de incêndio"
           código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
           bimbr.tabela.do.sistema: "Elementos da construção"
@@ -8118,7 +8118,7 @@ Ontologia:
           bimbr.disciplina: "Instalações"
           bimbr.objeto: "Detector / alarme / sinalização de emergência"
           entidade.ifc: "IfcSensor / IfcAlarm"
-          tipo.ifc: "SMOKESENSOR / BELL / LIGHT"
+          tipo.ifc: "[ SMOKESENSOR : BELL : LIGHT ]"
           descrição: "Detecção de incêndio · Alerta de incêndio"
           código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
           bimbr.tabela.do.sistema: "Elementos da construção"
