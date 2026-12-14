@@ -2,13 +2,13 @@
 type: NBR15965_0M
 título: Arquivo de consulta do tema NBR15965_0M
 autor: Prof. José Luis Menegotto (UFRJ/POLI/DEG)
-data: 13/12/2026 23:06:26
+data: 14/12/2026 6:36:04
 ---
 ```yaml
 
 Ontologia:
   Informação:
-          DataHora: "13/12/2026 23:01:05"
+          DataHora: "14/12/2026 6:34:42"
           Projeto-Cidade: "Rio de Janeiro"
           Projeto-Endereço: "Athos da Silveira Ramos 149"
           Projeto-Prédio: "Centro de Tecnologia"
@@ -3163,7 +3163,7 @@ Ontologia:
           descrição: "Conteiner dos requisitos catalogadas para requisitos BIM na administração publica."
 
     - Indivíduo:
-        nome: IDS_NAC_AP_A
+        nome: IDS_NAC_Apêndice_A
         classe: Especificações.BIMBR
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Apêndices"
@@ -3175,7 +3175,7 @@ Ontologia:
           bimbr.ficha.bloco: "Identificação (reaproveitar o que o Termo de Referência e, no repasse, o Transferegov/ObrasGov já registram)"
 
     - Indivíduo:
-        nome: IDS_NAC_AP_B
+        nome: IDS_NAC_Apêndice_B
         classe: Especificações.BIMBR
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Apêndices"
@@ -3187,7 +3187,7 @@ Ontologia:
           bimbr.ficha.bloco: "Identificação (reaproveitar o que o Termo de Referência e, no repasse, o Transferegov/ObrasGov já registram)"
 
     - Indivíduo:
-        nome: IDS_NAC_AP_C
+        nome: IDS_NAC_Apêndice_C
         classe: Especificações.BIMBR
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Apêndices"
@@ -3199,7 +3199,7 @@ Ontologia:
           bimbr.ficha.bloco: "Identificação (reaproveitar o que o Termo de Referência e, no repasse, o Transferegov/ObrasGov já registram)"
 
     - Indivíduo:
-        nome: IDS_NAC_AP_D
+        nome: IDS_NAC_Apêndice_D
         classe: Especificações.BIMBR
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Apêndices"
@@ -3208,10 +3208,11 @@ Ontologia:
           descrição: "Objeto da contratação (seção 4.2)"
           como.registrar: "OB-1 levantamento · OB-2 só projeto · OB-3 adaptação de projeto de referência e obra · OB-4 obra com projeto em modelos BIM · OB-5 obra com projeto em desenhos 2D · OB-6 projeto e obra · OB-7 operação e manutenção · OB-8 concessão/PPP · OB-9 gerenciamento ou apoio"
           bimbr.valor: "Colocar o valor do projeto"
+          é.pertencente.a: "IDS_NAC_Bloco_2"
           bimbr.ficha.bloco: "Bloco 2 — Caracterização da contratação (eixos de aplicação: objeto, modificadores, fases, usos)."
 
     - Indivíduo:
-        nome: IDS_NAC_AP_E
+        nome: IDS_NAC_Apêndice_E
         classe: Especificações.BIMBR
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Apêndices"
@@ -3220,10 +3221,11 @@ Ontologia:
           descrição: "Regime de execução (Lei nº 14.133/2021, art. 46)"
           como.registrar: "Define a trilha de medição (RQ-10.15): preço unitário → quantidade por pacote; demais regimes → eventos de pagamento."
           bimbr.valor: "Colocar o valor do projeto"
+          é.pertencente.a: "IDS_NAC_Bloco_2"
           bimbr.ficha.bloco: "Bloco 2 — Caracterização da contratação (eixos de aplicação: objeto, modificadores, fases, usos)."
 
     - Indivíduo:
-        nome: IDS_NAC_AP_F
+        nome: IDS_NAC_Apêndice_F
         classe: Especificações.BIMBR
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Apêndices"
@@ -3232,10 +3234,11 @@ Ontologia:
           descrição: "MD-1 Edificação existente ou terreno com interferências"
           como.registrar: "S ou N (seção 4.3)"
           bimbr.valor: "Colocar o valor do projeto"
+          é.pertencente.a: "IDS_NAC_Bloco_2"
           bimbr.ficha.bloco: "Bloco 2 — Caracterização da contratação (eixos de aplicação: objeto, modificadores, fases, usos)."
 
     - Indivíduo:
-        nome: IDS_NAC_AP_G
+        nome: IDS_NAC_Apêndice_G
         classe: Especificações.BIMBR
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Apêndices"
@@ -3244,10 +3247,11 @@ Ontologia:
           descrição: "MD-2 Lotes ou contratos simultâneos"
           como.registrar: "S ou N (seção 4.3)"
           bimbr.valor: "Colocar o valor do projeto"
+          é.pertencente.a: "IDS_NAC_Bloco_2"
           bimbr.ficha.bloco: "Bloco 2 — Caracterização da contratação (eixos de aplicação: objeto, modificadores, fases, usos)."
 
     - Indivíduo:
-        nome: IDS_NAC_AP_H
+        nome: IDS_NAC_Apêndice_H
         classe: Especificações.BIMBR
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Apêndices"
@@ -3256,10 +3260,11 @@ Ontologia:
           descrição: "MD-3 Financiador, gestor do programa ou mandatária (repasse)"
           como.registrar: "S ou N (seção 4.3)"
           bimbr.valor: "Colocar o valor do projeto"
+          é.pertencente.a: "IDS_NAC_Bloco_2"
           bimbr.ficha.bloco: "Bloco 2 — Caracterização da contratação (eixos de aplicação: objeto, modificadores, fases, usos)."
 
     - Indivíduo:
-        nome: IDS_NAC_AP_I
+        nome: IDS_NAC_Apêndice_I
         classe: Especificações.BIMBR
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Apêndices"
@@ -3268,10 +3273,11 @@ Ontologia:
           descrição: "MD-3 Financiador, gestor do programa ou mandatária (repasse)"
           como.registrar: "S ou N (seção 4.3)"
           bimbr.valor: "Colocar o valor do projeto"
+          é.pertencente.a: "IDS_NAC_Bloco_2"
           bimbr.ficha.bloco: "Bloco 2 — Caracterização da contratação (eixos de aplicação: objeto, modificadores, fases, usos)."
 
     - Indivíduo:
-        nome: IDS_NAC_AP_J
+        nome: IDS_NAC_Apêndice_J
         classe: Especificações.BIMBR
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Apêndices"
@@ -3280,13 +3286,66 @@ Ontologia:
           descrição: "MD-3 Financiador, gestor do programa ou mandatária (repasse)"
           como.registrar: "S ou N (seção 4.3)"
           bimbr.valor: "Colocar o valor do projeto"
+          é.pertencente.a: "IDS_NAC_Bloco_2"
           bimbr.ficha.bloco: "Bloco 2 — Caracterização da contratação (eixos de aplicação: objeto, modificadores, fases, usos)."
 
     - Indivíduo:
-        nome: IDS_NAC_AP_001
+        nome: IDS_NAC_Bloco_1
         classe: Requer.BIM.BR
         Fatos:
-          é.pertencente.a: "IDS_NAC_AP_B"
+          é.pertencente.a: "IDS_NAC_Apêndice_A"
+          descrição: "Conteiner do Bloco 1 do apêndice A de requisitos BIM para administração publica."
+          bimbr.eixo: "Modificador"
+          descrição: "MD-2 Lotes ou contratos simultâneos"
+          como.registrar: "S ou N (seção 4.3)"
+          bimbr.valor: "Colocar o valor do projeto"
+          é.pertencente.a: "IDS_NAC_Bloco_2"
+          bimbr.ficha.bloco: "Bloco 2 — Caracterização da contratação (eixos de aplicação: objeto, modificadores, fases, usos)."
+
+    - Indivíduo:
+        nome: IDS_NAC_Bloco_2
+        classe: Requer.BIM.BR
+        Fatos:
+          é.pertencente.a: "IDS_NAC_Apêndice_A"
+          descrição: "Conteiner do Bloco 2 do apêndice A de requisitos BIM para administração publica."
+          bimbr.eixo: "Modificador"
+          descrição: "MD-3 Financiador, gestor do programa ou mandatária (repasse)"
+          como.registrar: "S ou N (seção 4.3)"
+          bimbr.valor: "Colocar o valor do projeto"
+          é.pertencente.a: "IDS_NAC_Bloco_2"
+          bimbr.ficha.bloco: "Bloco 2 — Caracterização da contratação (eixos de aplicação: objeto, modificadores, fases, usos)."
+
+    - Indivíduo:
+        nome: IDS_NAC_Bloco_3
+        classe: Requer.BIM.BR
+        Fatos:
+          é.pertencente.a: "IDS_NAC_Apêndice_A"
+          descrição: "Conteiner do Bloco 3 do apêndice A de requisitos BIM para administração publica."
+          bimbr.eixo: "Modificador"
+          descrição: "MD-3 Financiador, gestor do programa ou mandatária (repasse)"
+          como.registrar: "S ou N (seção 4.3)"
+          bimbr.valor: "Colocar o valor do projeto"
+          é.pertencente.a: "IDS_NAC_Bloco_2"
+          bimbr.ficha.bloco: "Bloco 2 — Caracterização da contratação (eixos de aplicação: objeto, modificadores, fases, usos)."
+
+    - Indivíduo:
+        nome: IDS_NAC_Bloco_4
+        classe: Requer.BIM.BR
+        Fatos:
+          é.pertencente.a: "IDS_NAC_Apêndice_A"
+          descrição: "Conteiner do Bloco 4 do apêndice A de requisitos BIM para administração publica."
+          bimbr.eixo: "Modificador"
+          descrição: "MD-3 Financiador, gestor do programa ou mandatária (repasse)"
+          como.registrar: "S ou N (seção 4.3)"
+          bimbr.valor: "Colocar o valor do projeto"
+          é.pertencente.a: "IDS_NAC_Bloco_2"
+          bimbr.ficha.bloco: "Bloco 2 — Caracterização da contratação (eixos de aplicação: objeto, modificadores, fases, usos)."
+
+    - Indivíduo:
+        nome: IDS_NAC_Apêndice_B_01
+        classe: Requer.BIM.BR
+        Fatos:
+          é.pertencente.a: "IDS_NAC_Apêndice_B"
           bimbr.apêndice: "apêndice.b"
           bimbr.coluna: "Uso BIM"
           que.registrar: "Código da lista nacional (U-01 a U-15, seção 5.1) ou uso adicional declarado (RQ-5.03)."
@@ -3294,10 +3353,10 @@ Ontologia:
           quando.registrar: "null requerente"
 
     - Indivíduo:
-        nome: IDS_NAC_AP_002
+        nome: IDS_NAC_Apêndice_B_02
         classe: Requer.BIM.BR
         Fatos:
-          é.pertencente.a: "IDS_NAC_AP_B"
+          é.pertencente.a: "IDS_NAC_Apêndice_B"
           bimbr.apêndice: "apêndice.b"
           bimbr.coluna: "Decisão apoiada"
           que.registrar: "Uma das decisões do RQ-4.02, com a fase em que ocorre."
@@ -3305,10 +3364,10 @@ Ontologia:
           quando.registrar: "null requerente"
 
     - Indivíduo:
-        nome: IDS_NAC_AP_003
+        nome: IDS_NAC_Apêndice_B_03
         classe: Requer.BIM.BR
         Fatos:
-          é.pertencente.a: "IDS_NAC_AP_B"
+          é.pertencente.a: "IDS_NAC_Apêndice_B"
           bimbr.apêndice: "apêndice.b"
           bimbr.coluna: "Requisitos"
           que.registrar: "Identificadores RQ deste Anexo que o uso ativa (seção 5.1). Requisitos fixos do cap. 6 são listados uma vez, na linha 'Padrão de informação'."
@@ -3316,10 +3375,10 @@ Ontologia:
           quando.registrar: "null requerente"
 
     - Indivíduo:
-        nome: IDS_NAC_AP_004
+        nome: IDS_NAC_Apêndice_B_04
         classe: Requer.BIM.BR
         Fatos:
-          é.pertencente.a: "IDS_NAC_AP_B"
+          é.pertencente.a: "IDS_NAC_Apêndice_B"
           bimbr.apêndice: "apêndice.b"
           bimbr.coluna: "Resultado esperado"
           que.registrar: "O que o uso produz, em uma frase verificável (seção 5.1 ou definição do uso adicional)."
@@ -3327,10 +3386,10 @@ Ontologia:
           quando.registrar: "null requerente"
 
     - Indivíduo:
-        nome: IDS_NAC_AP_005
+        nome: IDS_NAC_Apêndice_B_05
         classe: Requer.BIM.BR
         Fatos:
-          é.pertencente.a: "IDS_NAC_AP_B"
+          é.pertencente.a: "IDS_NAC_Apêndice_B"
           bimbr.apêndice: "apêndice.b"
           bimbr.coluna: "Marco de entrega"
           que.registrar: "Marco do Apêndice D em que o resultado é submetido."
@@ -3338,10 +3397,10 @@ Ontologia:
           quando.registrar: "null requerente"
 
     - Indivíduo:
-        nome: IDS_NAC_AP_006
+        nome: IDS_NAC_Apêndice_B_06
         classe: Requer.BIM.BR
         Fatos:
-          é.pertencente.a: "IDS_NAC_AP_B"
+          é.pertencente.a: "IDS_NAC_Apêndice_B"
           bimbr.apêndice: "apêndice.b"
           bimbr.coluna: "Verificação"
           que.registrar: "Tipos de verificação (A, G, T) e linha do Apêndice G."
@@ -3349,10 +3408,10 @@ Ontologia:
           quando.registrar: "null requerente"
 
     - Indivíduo:
-        nome: IDS_NAC_AP_007
+        nome: IDS_NAC_Apêndice_B_07
         classe: Requer.BIM.BR
         Fatos:
-          é.pertencente.a: "IDS_NAC_AP_B"
+          é.pertencente.a: "IDS_NAC_Apêndice_B"
           bimbr.apêndice: "apêndice.b"
           bimbr.coluna: "Evidência"
           que.registrar: "Documento ou registro que prova o atendimento (relatório IDS, relatório de coordenação, planilha com ART, ata de aceite)."
@@ -3360,10 +3419,10 @@ Ontologia:
           quando.registrar: "null requerente"
 
     - Indivíduo:
-        nome: IDS_NAC_AP_008
+        nome: IDS_NAC_Apêndice_B_08
         classe: Requer.BIM.BR
         Fatos:
-          é.pertencente.a: "IDS_NAC_AP_B"
+          é.pertencente.a: "IDS_NAC_Apêndice_B"
           bimbr.apêndice: "apêndice.b"
           bimbr.coluna: "Responsável"
           que.registrar: "PFL para produzir; PR para aceitar; financiador quando executa a verificação A (RQ-1.05)."
@@ -3371,10 +3430,10 @@ Ontologia:
           quando.registrar: "null requerente"
 
     - Indivíduo:
-        nome: IDS_NAC_AP_009
+        nome: IDS_NAC_Apêndice_D_01
         classe: Requer.BIM.BR
         Fatos:
-          é.pertencente.a: "IDS_NAC_AP_D"
+          é.pertencente.a: "IDS_NAC_Apêndice_D"
           bimbr.apêndice: "apêndice.d"
           bimbr.coluna: "Marco"
           que.registrar: "Identificador (M1, M2…), nome, fase (F0–F7) e decisão do RQ-4.02. Um marco de aceite por fase abrangida é sempre exigido (RQ-7.01)."
@@ -3382,10 +3441,10 @@ Ontologia:
           quando.registrar: "Antes do edital"
 
     - Indivíduo:
-        nome: IDS_NAC_AP_010
+        nome: IDS_NAC_Apêndice_D_02
         classe: Requer.BIM.BR
         Fatos:
-          é.pertencente.a: "IDS_NAC_AP_D"
+          é.pertencente.a: "IDS_NAC_Apêndice_D"
           bimbr.apêndice: "apêndice.d"
           bimbr.coluna: "Data ou evento"
           que.registrar: "Data-limite ou evento ('30 dias após aceite de M2'). Preferir evento quando o cronograma depender de aceites."
@@ -3393,10 +3452,10 @@ Ontologia:
           quando.registrar: "Antes do edital"
 
     - Indivíduo:
-        nome: IDS_NAC_AP_011
+        nome: IDS_NAC_Apêndice_D_03
         classe: Requer.BIM.BR
         Fatos:
-          é.pertencente.a: "IDS_NAC_AP_D"
+          é.pertencente.a: "IDS_NAC_Apêndice_D"
           bimbr.apêndice: "apêndice.d"
           bimbr.coluna: "Contêiner"
           que.registrar: "Nome do contêiner (regra do RQ-6.08 ou 'conforme BEP') e tipo: modelo IFC, federado, relatório, documento derivado."
@@ -3404,10 +3463,10 @@ Ontologia:
           quando.registrar: "Antes do edital, BEP"
 
     - Indivíduo:
-        nome: IDS_NAC_AP_012
+        nome: IDS_NAC_Apêndice_D_04
         classe: Requer.BIM.BR
         Fatos:
-          é.pertencente.a: "IDS_NAC_AP_D"
+          é.pertencente.a: "IDS_NAC_Apêndice_D"
           bimbr.apêndice: "apêndice.d"
           bimbr.coluna: "Disciplina ou sistema"
           que.registrar: "Da lista do RQ-6.03."
@@ -3415,10 +3474,10 @@ Ontologia:
           quando.registrar: "Antes do edital"
 
     - Indivíduo:
-        nome: IDS_NAC_AP_013
+        nome: IDS_NAC_Apêndice_D_05
         classe: Requer.BIM.BR
         Fatos:
-          é.pertencente.a: "IDS_NAC_AP_D"
+          é.pertencente.a: "IDS_NAC_Apêndice_D"
           bimbr.apêndice: "apêndice.d"
           bimbr.coluna: "Formato"
           que.registrar: "IFC no esquema declarado, PDF/A, BCF, planilha. Formato complementar só se previsto no TR com justificativa (RQ-6.04), sempre além do IFC."
@@ -3426,10 +3485,10 @@ Ontologia:
           quando.registrar: "Antes do edital"
 
     - Indivíduo:
-        nome: IDS_NAC_AP_014
+        nome: IDS_NAC_Apêndice_D_06
         classe: Requer.BIM.BR
         Fatos:
-          é.pertencente.a: "IDS_NAC_AP_D"
+          é.pertencente.a: "IDS_NAC_Apêndice_D"
           bimbr.apêndice: "apêndice.d"
           bimbr.coluna: "Responsável"
           que.registrar: "PFL (produz); PR (aceita); financiador (verificação A), quando houver."
@@ -3437,10 +3496,10 @@ Ontologia:
           quando.registrar: "Antes do edital"
 
     - Indivíduo:
-        nome: IDS_NAC_AP_015
+        nome: IDS_NAC_Apêndice_D_07
         classe: Requer.BIM.BR
         Fatos:
-          é.pertencente.a: "IDS_NAC_AP_D"
+          é.pertencente.a: "IDS_NAC_Apêndice_D"
           bimbr.apêndice: "apêndice.d"
           bimbr.coluna: "Estado esperado após aceite"
           que.registrar: "Estado da ABNT PR 1015 esperado após o marco (RQ-8.04); em marco de aceite, 'Publicado'."
@@ -3448,10 +3507,10 @@ Ontologia:
           quando.registrar: "Antes do edital"
 
     - Indivíduo:
-        nome: IDS_NAC_AP_016
+        nome: IDS_NAC_Apêndice_D_08
         classe: Requer.BIM.BR
         Fatos:
-          é.pertencente.a: "IDS_NAC_AP_D"
+          é.pertencente.a: "IDS_NAC_Apêndice_D"
           bimbr.apêndice: "apêndice.d"
           bimbr.coluna: "Dependências"
           que.registrar: "Contêineres que precisam estar aceitos antes (por exemplo, arquitetura aceita antes de instalações no mesmo marco)."
@@ -3459,10 +3518,10 @@ Ontologia:
           quando.registrar: "BEP"
 
     - Indivíduo:
-        nome: IDS_NAC_AP_017
+        nome: IDS_NAC_Apêndice_D_09
         classe: Requer.BIM.BR
         Fatos:
-          é.pertencente.a: "IDS_NAC_AP_D"
+          é.pertencente.a: "IDS_NAC_Apêndice_D"
           bimbr.apêndice: "apêndice.d"
           bimbr.coluna: "Verificação"
           que.registrar: "Linhas do Apêndice G aplicáveis."
@@ -3470,10 +3529,10 @@ Ontologia:
           quando.registrar: "Antes do edital"
 
     - Indivíduo:
-        nome: IDS_NAC_AP_018
+        nome: IDS_NAC_Apêndice_E_01
         classe: Requer.BIM.BR
         Fatos:
-          é.pertencente.a: "IDS_NAC_AP_E"
+          é.pertencente.a: "IDS_NAC_Apêndice_E"
           bimbr.apêndice: "apêndice.e"
           bimbr.coluna: "Seção, título, conteúdo mínimo e requisito"
           que.registrar: "Roteiro do Apêndice E do Anexo. Já preenchidos; não alterar."
@@ -3481,10 +3540,10 @@ Ontologia:
           quando.registrar: "—"
 
     - Indivíduo:
-        nome: IDS_NAC_AP_019
+        nome: IDS_NAC_Apêndice_E_02
         classe: Requer.BIM.BR
         Fatos:
-          é.pertencente.a: "IDS_NAC_AP_E"
+          é.pertencente.a: "IDS_NAC_Apêndice_E"
           bimbr.apêndice: "apêndice.e"
           bimbr.coluna: "Atende?"
           que.registrar: "S (atende), Parcial ou N (não atende)."
@@ -3492,10 +3551,10 @@ Ontologia:
           quando.registrar: "Ao receber cada revisão do BEP"
 
     - Indivíduo:
-        nome: IDS_NAC_AP_020
+        nome: IDS_NAC_Apêndice_E_03
         classe: Requer.BIM.BR
         Fatos:
-          é.pertencente.a: "IDS_NAC_AP_E"
+          é.pertencente.a: "IDS_NAC_Apêndice_E"
           bimbr.apêndice: "apêndice.e"
           bimbr.coluna: "Observação do órgão"
           que.registrar: "O que falta ou deve ser corrigido, com referência à página ou item do BEP."
@@ -3503,10 +3562,10 @@ Ontologia:
           quando.registrar: "Ao receber cada revisão do BEP"
 
     - Indivíduo:
-        nome: IDS_NAC_AP_021
+        nome: IDS_NAC_Apêndice_F_01
         classe: Requer.BIM.BR
         Fatos:
-          é.pertencente.a: "IDS_NAC_AP_F"
+          é.pertencente.a: "IDS_NAC_Apêndice_F"
           bimbr.apêndice: "apêndice.f"
           bimbr.coluna: "Grupo (1º nível da EAP)"
           que.registrar: "Conforme o RQ-10.01: estrutura definida pelo órgão; referência orientativa: grupos B.2 a B.10 do Anexo B da ABNT NBR 12721."
@@ -3514,10 +3573,10 @@ Ontologia:
           quando.registrar: "Antes do edital"
 
     - Indivíduo:
-        nome: IDS_NAC_AP_022
+        nome: IDS_NAC_Apêndice_F_02
         classe: Requer.BIM.BR
         Fatos:
-          é.pertencente.a: "IDS_NAC_AP_F"
+          é.pertencente.a: "IDS_NAC_Apêndice_F"
           bimbr.apêndice: "apêndice.f"
           bimbr.coluna: "CodigoEAP"
           que.registrar: "Código do pacote (RQ-10.02), único no empreendimento; é o valor gravado na propriedade CodigoEAP dos elementos (RQ-6.15)."
@@ -3525,10 +3584,10 @@ Ontologia:
           quando.registrar: "Antes do edital; F3"
 
     - Indivíduo:
-        nome: IDS_NAC_AP_023
+        nome: IDS_NAC_Apêndice_F_03
         classe: Requer.BIM.BR
         Fatos:
-          é.pertencente.a: "IDS_NAC_AP_F"
+          é.pertencente.a: "IDS_NAC_Apêndice_F"
           bimbr.apêndice: "apêndice.f"
           bimbr.coluna: "Seleção dos elementos"
           que.registrar: "Entidade IFC e PredefinedType, propriedade (por exemplo, LoadBearing) e, quando útil, a classe do sistema de classificação adotado."
@@ -3536,10 +3595,10 @@ Ontologia:
           quando.registrar: "F3"
 
     - Indivíduo:
-        nome: IDS_NAC_AP_024
+        nome: IDS_NAC_Apêndice_F_04
         classe: Requer.BIM.BR
         Fatos:
-          é.pertencente.a: "IDS_NAC_AP_F"
+          é.pertencente.a: "IDS_NAC_Apêndice_F"
           bimbr.apêndice: "apêndice.f"
           bimbr.coluna: "Regra de extração"
           que.registrar: "Grandeza do IFC (Qto_), camada do IfcMaterialLayerSet ou propriedade; dedução ou agregação; arredondamento; unidade e, quando diferir da unidade da composição de referência, a regra de conversão (RQ-10.05, RQ-10.06, RQ-10.16)."
@@ -3547,10 +3606,10 @@ Ontologia:
           quando.registrar: "F3"
 
     - Indivíduo:
-        nome: IDS_NAC_AP_025
+        nome: IDS_NAC_Apêndice_F_05
         classe: Requer.BIM.BR
         Fatos:
-          é.pertencente.a: "IDS_NAC_AP_F"
+          é.pertencente.a: "IDS_NAC_Apêndice_F"
           bimbr.apêndice: "apêndice.f"
           bimbr.coluna: "Item da planilha"
           que.registrar: "Preenchido só quando o pacote tiver mais de uma regra de extração: número do item da planilha orçamentária a que a regra se refere. Nos demais casos fica em branco, e a ligação com os itens é a da planilha (RQ-10.09). Item sem representação no modelo é marcado como tal, com remissão à memória de cálculo (RQ-10.07)."
@@ -3558,10 +3617,10 @@ Ontologia:
           quando.registrar: "F3"
 
     - Indivíduo:
-        nome: IDS_NAC_AP_026
+        nome: IDS_NAC_Apêndice_F_06
         classe: Requer.BIM.BR
         Fatos:
-          é.pertencente.a: "IDS_NAC_AP_F"
+          é.pertencente.a: "IDS_NAC_Apêndice_F"
           bimbr.apêndice: "apêndice.f"
           bimbr.coluna: "Medição"
           que.registrar: "Preço unitário: grandeza medida por pacote. Demais regimes: evento(s) de pagamento a que o pacote contribui (tabela de eventos)."
@@ -3569,10 +3628,10 @@ Ontologia:
           quando.registrar: "Antes do edital"
 
     - Indivíduo:
-        nome: IDS_NAC_AP_027
+        nome: IDS_NAC_Apêndice_G_01
         classe: Requer.BIM.BR
         Fatos:
-          é.pertencente.a: "IDS_NAC_AP_G"
+          é.pertencente.a: "IDS_NAC_Apêndice_G"
           bimbr.apêndice: "apêndice.g"
           bimbr.coluna: "Requisito"
           que.registrar: "Identificador RQ ou item do Apêndice C."
@@ -3580,10 +3639,10 @@ Ontologia:
           quando.registrar: "Antes do edital"
 
     - Indivíduo:
-        nome: IDS_NAC_AP_028
+        nome: IDS_NAC_Apêndice_G_02
         classe: Requer.BIM.BR
         Fatos:
-          é.pertencente.a: "IDS_NAC_AP_G"
+          é.pertencente.a: "IDS_NAC_Apêndice_G"
           bimbr.apêndice: "apêndice.g"
           bimbr.coluna: "Dimensão"
           que.registrar: "Interoperabilidade, referenciamento, estrutura espacial, identificação, classificação, coordenação, alfanumérica, documental, governança da entrega."
@@ -3591,10 +3650,10 @@ Ontologia:
           quando.registrar: "Fixo"
 
     - Indivíduo:
-        nome: IDS_NAC_AP_029
+        nome: IDS_NAC_Apêndice_G_03
         classe: Requer.BIM.BR
         Fatos:
-          é.pertencente.a: "IDS_NAC_AP_G"
+          é.pertencente.a: "IDS_NAC_Apêndice_G"
           bimbr.apêndice: "apêndice.g"
           bimbr.coluna: "Critério 19650-4"
           que.registrar: "Ambiente comum de dados, conformidade, continuidade, comunicação, consistência ou completude — seção 7 da ABNT NBR ISO 19650-4 (RQ-11.06)."
@@ -3602,10 +3661,10 @@ Ontologia:
           quando.registrar: "Fixo"
 
     - Indivíduo:
-        nome: IDS_NAC_AP_030
+        nome: IDS_NAC_Apêndice_G_04
         classe: Requer.BIM.BR
         Fatos:
-          é.pertencente.a: "IDS_NAC_AP_G"
+          é.pertencente.a: "IDS_NAC_Apêndice_G"
           bimbr.apêndice: "apêndice.g"
           bimbr.coluna: "Tipo de verificação"
           que.registrar: "A (IDS), G (coordenação), T (técnica)."
@@ -3613,10 +3672,10 @@ Ontologia:
           quando.registrar: "Fixo"
 
     - Indivíduo:
-        nome: IDS_NAC_AP_031
+        nome: IDS_NAC_Apêndice_G_05
         classe: Requer.BIM.BR
         Fatos:
-          é.pertencente.a: "IDS_NAC_AP_G"
+          é.pertencente.a: "IDS_NAC_Apêndice_G"
           bimbr.apêndice: "apêndice.g"
           bimbr.coluna: "Método"
           que.registrar: "Como se testa."
@@ -3624,10 +3683,10 @@ Ontologia:
           quando.registrar: "Fixo"
 
     - Indivíduo:
-        nome: IDS_NAC_AP_032
+        nome: IDS_NAC_Apêndice_G_06
         classe: Requer.BIM.BR
         Fatos:
-          é.pertencente.a: "IDS_NAC_AP_G"
+          é.pertencente.a: "IDS_NAC_Apêndice_G"
           bimbr.apêndice: "apêndice.g"
           bimbr.coluna: "Tolerância"
           que.registrar: "Limite aceito; o órgão ajusta."
@@ -3635,10 +3694,10 @@ Ontologia:
           quando.registrar: "Antes do edital"
 
     - Indivíduo:
-        nome: IDS_NAC_AP_033
+        nome: IDS_NAC_Apêndice_G_07
         classe: Requer.BIM.BR
         Fatos:
-          é.pertencente.a: "IDS_NAC_AP_G"
+          é.pertencente.a: "IDS_NAC_Apêndice_G"
           bimbr.apêndice: "apêndice.g"
           bimbr.coluna: "Severidade"
           que.registrar: "Bloqueante, maior, menor (RQ-11.08). Falhas do cap. 6 são bloqueantes."
@@ -3646,10 +3705,10 @@ Ontologia:
           quando.registrar: "Fixo"
 
     - Indivíduo:
-        nome: IDS_NAC_AP_034
+        nome: IDS_NAC_Apêndice_G_08
         classe: Requer.BIM.BR
         Fatos:
-          é.pertencente.a: "IDS_NAC_AP_G"
+          é.pertencente.a: "IDS_NAC_Apêndice_G"
           bimbr.apêndice: "apêndice.g"
           bimbr.coluna: "Evidência e responsável"
           que.registrar: "Relatório IDS, de coordenação, BCF, parecer; PFL autoverifica, PR (ou financiador) verifica."
@@ -3657,10 +3716,10 @@ Ontologia:
           quando.registrar: "Fixo"
 
     - Indivíduo:
-        nome: IDS_NAC_AP_035
+        nome: IDS_NAC_Apêndice_G_09
         classe: Requer.BIM.BR
         Fatos:
-          é.pertencente.a: "IDS_NAC_AP_G"
+          é.pertencente.a: "IDS_NAC_Apêndice_G"
           bimbr.apêndice: "apêndice.g"
           bimbr.coluna: "Prazo"
           que.registrar: "Prazo de verificação do RQ-11.10, fixado no TR."
@@ -3668,10 +3727,10 @@ Ontologia:
           quando.registrar: "Antes do edital"
 
     - Indivíduo:
-        nome: IDS_NAC_AP_036
+        nome: IDS_NAC_Apêndice_H_01
         classe: Requer.BIM.BR
         Fatos:
-          é.pertencente.a: "IDS_NAC_AP_H"
+          é.pertencente.a: "IDS_NAC_Apêndice_H"
           bimbr.apêndice: "apêndice.h"
           bimbr.coluna: "Recurso"
           que.registrar: "Nome e tipo (modelo de referência ou do ativo, levantamento, programa de necessidades, biblioteca, padrão, manual)."
@@ -3679,10 +3738,10 @@ Ontologia:
           quando.registrar: "Antes do edital"
 
     - Indivíduo:
-        nome: IDS_NAC_AP_037
+        nome: IDS_NAC_Apêndice_H_02
         classe: Requer.BIM.BR
         Fatos:
-          é.pertencente.a: "IDS_NAC_AP_H"
+          é.pertencente.a: "IDS_NAC_Apêndice_H"
           bimbr.apêndice: "apêndice.h"
           bimbr.coluna: "Identificação e revisão"
           que.registrar: "Código, título, revisão, data; contêiner no CDE."
@@ -3690,10 +3749,10 @@ Ontologia:
           quando.registrar: "Antes do edital"
 
     - Indivíduo:
-        nome: IDS_NAC_AP_038
+        nome: IDS_NAC_Apêndice_H_03
         classe: Requer.BIM.BR
         Fatos:
-          é.pertencente.a: "IDS_NAC_AP_H"
+          é.pertencente.a: "IDS_NAC_Apêndice_H"
           bimbr.apêndice: "apêndice.h"
           bimbr.coluna: "Formato e acesso"
           que.registrar: "IFC, PDF/A, planilha, nuvem de pontos etc.; onde se obtém."
@@ -3701,10 +3760,10 @@ Ontologia:
           quando.registrar: "Antes do edital"
 
     - Indivíduo:
-        nome: IDS_NAC_AP_039
+        nome: IDS_NAC_Apêndice_H_04
         classe: Requer.BIM.BR
         Fatos:
-          é.pertencente.a: "IDS_NAC_AP_H"
+          é.pertencente.a: "IDS_NAC_Apêndice_H"
           bimbr.apêndice: "apêndice.h"
           bimbr.coluna: "Natureza"
           que.registrar: "Padrão a cumprir · recurso de referência · levantamento · modelo fornecido."
@@ -3712,10 +3771,10 @@ Ontologia:
           quando.registrar: "Antes do edital"
 
     - Indivíduo:
-        nome: IDS_NAC_AP_040
+        nome: IDS_NAC_Apêndice_H_05
         classe: Requer.BIM.BR
         Fatos:
-          é.pertencente.a: "IDS_NAC_AP_H"
+          é.pertencente.a: "IDS_NAC_Apêndice_H"
           bimbr.apêndice: "apêndice.h"
           bimbr.coluna: "Confiabilidade"
           que.registrar: "Verificado (o órgão responde); não verificado (a PFL confere); indicativo (só orientação)."
@@ -3723,10 +3782,10 @@ Ontologia:
           quando.registrar: "Antes do edital"
 
     - Indivíduo:
-        nome: IDS_NAC_AP_041
+        nome: IDS_NAC_Apêndice_H_06
         classe: Requer.BIM.BR
         Fatos:
-          é.pertencente.a: "IDS_NAC_AP_H"
+          é.pertencente.a: "IDS_NAC_Apêndice_H"
           bimbr.apêndice: "apêndice.h"
           bimbr.coluna: "Restrições"
           que.registrar: "Direitos autorais, sigilo, dados pessoais, validade."
@@ -3734,10 +3793,10 @@ Ontologia:
           quando.registrar: "Antes do edital"
 
     - Indivíduo:
-        nome: IDS_NAC_AP_042
+        nome: IDS_NAC_Apêndice_H_07
         classe: Requer.BIM.BR
         Fatos:
-          é.pertencente.a: "IDS_NAC_AP_H"
+          é.pertencente.a: "IDS_NAC_Apêndice_H"
           bimbr.apêndice: "apêndice.h"
           bimbr.coluna: "Limitações encontradas"
           que.registrar: "Inconsistências apontadas pela PFL na mobilização e decisão do órgão."
@@ -3745,10 +3804,10 @@ Ontologia:
           quando.registrar: "Mobilização"
 
     - Indivíduo:
-        nome: IDS_NAC_AP_043
+        nome: IDS_NAC_Apêndice_I_01
         classe: Requer.BIM.BR
         Fatos:
-          é.pertencente.a: "IDS_NAC_AP_I"
+          é.pertencente.a: "IDS_NAC_Apêndice_I"
           bimbr.apêndice: "apêndice.i"
           bimbr.coluna: "Objeto do ativo"
           que.registrar: "Classe IFC e tipo dos elementos que o órgão mantém; referência ao Apêndice C, fase F7."
@@ -3756,10 +3815,10 @@ Ontologia:
           quando.registrar: "Antes do edital"
 
     - Indivíduo:
-        nome: IDS_NAC_AP_044
+        nome: IDS_NAC_Apêndice_I_02
         classe: Requer.BIM.BR
         Fatos:
-          é.pertencente.a: "IDS_NAC_AP_I"
+          é.pertencente.a: "IDS_NAC_Apêndice_I"
           bimbr.apêndice: "apêndice.i"
           bimbr.coluna: "Informação exigida"
           que.registrar: "Propriedades (Pset_ da ABNT NBR ISO 16739-1 ou do conjunto do órgão): identificação, localização, sistema atendido, fabricante, modelo, série, garantia, data de instalação, condição e estado operacional na entrega, criticidade para o funcionamento do prédio, com a fonte de cada dado (documento, placa do equipamento ou levantamento). Dado indisponível fica vazio (RQ-6.06) e é listado, com o motivo, na entrega para operação."
@@ -3767,10 +3826,10 @@ Ontologia:
           quando.registrar: "Antes do edital"
 
     - Indivíduo:
-        nome: IDS_NAC_AP_045
+        nome: IDS_NAC_Apêndice_I_03
         classe: Requer.BIM.BR
         Fatos:
-          é.pertencente.a: "IDS_NAC_AP_I"
+          é.pertencente.a: "IDS_NAC_Apêndice_I"
           bimbr.apêndice: "apêndice.i"
           bimbr.coluna: "Documentos"
           que.registrar: "Manual de uso, operação e manutenção (ABNT NBR 14037), programa de manutenção (ABNT NBR 5674), manuais dos equipamentos, certificados, testes de comissionamento e garantias, associados ao elemento ou à edificação por IfcDocumentInformation; e as instruções de atualização do modelo e dos dados (RQ-12.07)."
@@ -3778,10 +3837,10 @@ Ontologia:
           quando.registrar: "Antes do edital"
 
     - Indivíduo:
-        nome: IDS_NAC_AP_046
+        nome: IDS_NAC_Apêndice_I_04
         classe: Requer.BIM.BR
         Fatos:
-          é.pertencente.a: "IDS_NAC_AP_I"
+          é.pertencente.a: "IDS_NAC_Apêndice_I"
           bimbr.apêndice: "apêndice.i"
           bimbr.coluna: "Dados de manutenção e desempenho"
           que.registrar: "Quando a operação os usar: vida útil de projeto e histórico de intervenções, como propriedades do elemento (coluna 'Informação exigida'); consumo de energia e de água referenciado ao identificador do sistema ou do ambiente, sem exigir sensores ou medição automática."
@@ -3789,10 +3848,10 @@ Ontologia:
           quando.registrar: "Antes do edital"
 
     - Indivíduo:
-        nome: IDS_NAC_AP_047
+        nome: IDS_NAC_Apêndice_I_05
         classe: Requer.BIM.BR
         Fatos:
-          é.pertencente.a: "IDS_NAC_AP_I"
+          é.pertencente.a: "IDS_NAC_Apêndice_I"
           bimbr.apêndice: "apêndice.i"
           bimbr.coluna: "Sistema de destino"
           que.registrar: "Sistema de gestão de ativos ou manutenção do órgão e formato de importação (IFC, tabela acordada); exigência de que o como construído seja importável sem recodificação. Quando os dados ficarem nesse sistema, o modelo guarda o identificador de ligação, a fonte oficial e a data da última sincronização."
@@ -3800,10 +3859,10 @@ Ontologia:
           quando.registrar: "Antes do edital"
 
     - Indivíduo:
-        nome: IDS_NAC_AP_048
+        nome: IDS_NAC_Apêndice_I_06
         classe: Requer.BIM.BR
         Fatos:
-          é.pertencente.a: "IDS_NAC_AP_I"
+          é.pertencente.a: "IDS_NAC_Apêndice_I"
           bimbr.apêndice: "apêndice.i"
           bimbr.coluna: "Codificação de ativos"
           que.registrar: "Código de patrimônio ou de manutenção do órgão, em propriedade nomeada, ligado ao GlobalId."
@@ -3811,10 +3870,10 @@ Ontologia:
           quando.registrar: "F6"
 
     - Indivíduo:
-        nome: IDS_NAC_AP_049
+        nome: IDS_NAC_Apêndice_I_07
         classe: Requer.BIM.BR
         Fatos:
-          é.pertencente.a: "IDS_NAC_AP_I"
+          é.pertencente.a: "IDS_NAC_Apêndice_I"
           bimbr.apêndice: "apêndice.i"
           bimbr.coluna: "Responsável pela atualização"
           que.registrar: "Quem mantém o modelo do ativo após o recebimento, com que periodicidade ou gatilho. A cada intervenção, o modelo guarda a data e a referência ao registro no sistema de manutenção; a ordem de serviço permanece nesse sistema."
@@ -3822,10 +3881,10 @@ Ontologia:
           quando.registrar: "Antes do edital"
 
     - Indivíduo:
-        nome: IDS_NAC_AP_050
+        nome: IDS_NAC_Apêndice_J_07
         classe: Requer.BIM.BR
         Fatos:
-          é.pertencente.a: "IDS_NAC_AP_J"
+          é.pertencente.a: "IDS_NAC_Apêndice_J"
           bimbr.apêndice: "apêndice.j"
           bimbr.coluna: "Identificador"
           que.registrar: "RD-nnn, sequencial no contrato."
@@ -3833,10 +3892,10 @@ Ontologia:
           quando.registrar: "Na decisão"
 
     - Indivíduo:
-        nome: IDS_NAC_AP_051
+        nome: IDS_NAC_Apêndice_J_08
         classe: Requer.BIM.BR
         Fatos:
-          é.pertencente.a: "IDS_NAC_AP_J"
+          é.pertencente.a: "IDS_NAC_Apêndice_J"
           bimbr.apêndice: "apêndice.j"
           bimbr.coluna: "Data e responsável"
           que.registrar: "Data; fiscal técnico ou gestor do contrato que decide."
@@ -3844,10 +3903,10 @@ Ontologia:
           quando.registrar: "Na decisão"
 
     - Indivíduo:
-        nome: IDS_NAC_AP_052
+        nome: IDS_NAC_Apêndice_J_09
         classe: Requer.BIM.BR
         Fatos:
-          é.pertencente.a: "IDS_NAC_AP_J"
+          é.pertencente.a: "IDS_NAC_Apêndice_J"
           bimbr.apêndice: "apêndice.j"
           bimbr.coluna: "Requisito afetado"
           que.registrar: "Identificador RQ ou item dos Apêndices C, D, G, com o trecho afetado."
@@ -3855,10 +3914,10 @@ Ontologia:
           quando.registrar: "Na decisão"
 
     - Indivíduo:
-        nome: IDS_NAC_AP_053
+        nome: IDS_NAC_Apêndice_J_10
         classe: Requer.BIM.BR
         Fatos:
-          é.pertencente.a: "IDS_NAC_AP_J"
+          é.pertencente.a: "IDS_NAC_Apêndice_J"
           bimbr.apêndice: "apêndice.j"
           bimbr.coluna: "Decisão"
           que.registrar: "O que muda, em uma frase; contêineres e marcos atingidos."
@@ -3866,10 +3925,10 @@ Ontologia:
           quando.registrar: "Na decisão"
 
     - Indivíduo:
-        nome: IDS_NAC_AP_054
+        nome: IDS_NAC_Apêndice_J_11
         classe: Requer.BIM.BR
         Fatos:
-          é.pertencente.a: "IDS_NAC_AP_J"
+          é.pertencente.a: "IDS_NAC_Apêndice_J"
           bimbr.apêndice: "apêndice.j"
           bimbr.coluna: "Motivo"
           que.registrar: "Fato de origem; referência à ocorrência (BCF, relatório de verificação, ata)."
@@ -3877,10 +3936,10 @@ Ontologia:
           quando.registrar: "Na decisão"
 
     - Indivíduo:
-        nome: IDS_NAC_AP_055
+        nome: IDS_NAC_Apêndice_J_12
         classe: Requer.BIM.BR
         Fatos:
-          é.pertencente.a: "IDS_NAC_AP_J"
+          é.pertencente.a: "IDS_NAC_Apêndice_J"
           bimbr.apêndice: "apêndice.j"
           bimbr.coluna: "Vigência"
           que.registrar: "Marco(s) para os quais vale; se permanente, dizê-lo."
@@ -3888,10 +3947,10 @@ Ontologia:
           quando.registrar: "Na decisão"
 
     - Indivíduo:
-        nome: IDS_NAC_AP_056
+        nome: IDS_NAC_Apêndice_J_13
         classe: Requer.BIM.BR
         Fatos:
-          é.pertencente.a: "IDS_NAC_AP_J"
+          é.pertencente.a: "IDS_NAC_Apêndice_J"
           bimbr.apêndice: "apêndice.j"
           bimbr.coluna: "Risco e medida compensatória"
           que.registrar: "Efeito sobre a informação e mitigação (obrigatório em desvio de requisito)."
@@ -3899,10 +3958,10 @@ Ontologia:
           quando.registrar: "Na decisão"
 
     - Indivíduo:
-        nome: IDS_NAC_AP_057
+        nome: IDS_NAC_Apêndice_J_14
         classe: Requer.BIM.BR
         Fatos:
-          é.pertencente.a: "IDS_NAC_AP_J"
+          é.pertencente.a: "IDS_NAC_Apêndice_J"
           bimbr.apêndice: "apêndice.j"
           bimbr.coluna: "Efeito sobre prazo, preço e apêndices"
           que.registrar: "Se altera cronograma ou valor; quais apêndices são revisados e em que revisão."
@@ -3910,10 +3969,10 @@ Ontologia:
           quando.registrar: "Na decisão"
 
     - Indivíduo:
-        nome: IDS_NAC_AP_058
+        nome: IDS_NAC_Apêndice_J_15
         classe: Requer.BIM.BR
         Fatos:
-          é.pertencente.a: "IDS_NAC_AP_J"
+          é.pertencente.a: "IDS_NAC_Apêndice_J"
           bimbr.apêndice: "apêndice.j"
           bimbr.coluna: "Aprovação"
           que.registrar: "Autoridade que aprova, quando diferente de quem decide."
@@ -3921,10 +3980,10 @@ Ontologia:
           quando.registrar: "Na decisão"
 
     - Indivíduo:
-        nome: IDS_NAC_A1.01
+        nome: IDS_NAC_Apêndice_A1.01
         classe: Requer.BIM.BR
         Fatos:
-          é.pertencente.a: "IDS_NAC_AP_A"
+          é.pertencente.a: "IDS_NAC_Apêndice_A"
           bimbr.código: "A1.01"
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 1"
@@ -3932,13 +3991,14 @@ Ontologia:
           descrição: "identificação do TR e do processo"
           como.registrar: "Número do Termo de Referência e do processo administrativo. Copiar do TR."
           bimbr.valor: "Colocar o valor do projeto"
+          é.pertencente.a: "IDS_NAC_Bloco_1"
           bimbr.ficha.bloco: "Identificação (reaproveitar o que o Termo de Referência e, no repasse, o Transferegov/ObrasGov já registram)"
 
     - Indivíduo:
-        nome: IDS_NAC_A1.02
+        nome: IDS_NAC_Apêndice_A1.02
         classe: Requer.BIM.BR
         Fatos:
-          é.pertencente.a: "IDS_NAC_AP_A"
+          é.pertencente.a: "IDS_NAC_Apêndice_A"
           bimbr.código: "A1.02"
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 1"
@@ -3946,13 +4006,14 @@ Ontologia:
           descrição: "objeto: projeto, obra, projeto e obra, fiscalização, outro"
           como.registrar: "Uma das opções: projeto, obra, projeto e obra, fiscalização ou outro. O detalhe (OB-1 a OB-9) vai no campo A2.02."
           bimbr.valor: "Colocar o valor do projeto"
+          é.pertencente.a: "IDS_NAC_Bloco_1"
           bimbr.ficha.bloco: "Identificação (reaproveitar o que o Termo de Referência e, no repasse, o Transferegov/ObrasGov já registram)"
 
     - Indivíduo:
-        nome: IDS_NAC_A1.03
+        nome: IDS_NAC_Apêndice_A1.03
         classe: Requer.BIM.BR
         Fatos:
-          é.pertencente.a: "IDS_NAC_AP_A"
+          é.pertencente.a: "IDS_NAC_Apêndice_A"
           bimbr.código: "A1.03"
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 1"
@@ -3960,13 +4021,14 @@ Ontologia:
           descrição: "nome e código do empreendimento"
           como.registrar: "Nome e código do empreendimento. O código é o mesmo usado em IfcProject.Name (RQ-6.06) e nos nomes dos contêineres."
           bimbr.valor: "Colocar o valor do projeto"
+          é.pertencente.a: "IDS_NAC_Bloco_1"
           bimbr.ficha.bloco: "Identificação (reaproveitar o que o Termo de Referência e, no repasse, o Transferegov/ObrasGov já registram)"
 
     - Indivíduo:
-        nome: IDS_NAC_A2.OB
+        nome: IDS_NAC_Apêndice_A2.OB
         classe: Requer.BIM.BR
         Fatos:
-          é.pertencente.a: "IDS_NAC_AP_A"
+          é.pertencente.a: "IDS_NAC_Apêndice_A"
           bimbr.código: "A2.OB"
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
@@ -3974,13 +4036,14 @@ Ontologia:
           descrição: "Objeto da contratação (seção 4.2)"
           como.registrar: "OB-1 levantamento · OB-2 só projeto · OB-3 adaptação de projeto de referência e obra · OB-4 obra com projeto em modelos BIM · OB-5 obra com projeto em desenhos 2D · OB-6 projeto e obra · OB-7 operação e manutenção · OB-8 concessão/PPP · OB-9 gerenciamento ou apoio"
           bimbr.valor: "Colocar o valor do projeto"
+          é.pertencente.a: "IDS_NAC_Bloco_2"
           bimbr.ficha.bloco: "Bloco 2 — Caracterização da contratação (eixos de aplicação: objeto, modificadores, fases, usos)."
 
     - Indivíduo:
-        nome: IDS_NAC_A2.RG
+        nome: IDS_NAC_Apêndice_A2.RG
         classe: Requer.BIM.BR
         Fatos:
-          é.pertencente.a: "IDS_NAC_AP_A"
+          é.pertencente.a: "IDS_NAC_Apêndice_A"
           bimbr.código: "A2.RG"
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
@@ -3988,13 +4051,14 @@ Ontologia:
           descrição: "Regime de execução (Lei nº 14.133/2021, art. 46)"
           como.registrar: "Define a trilha de medição (RQ-10.15): preço unitário → quantidade por pacote; demais regimes → eventos de pagamento."
           bimbr.valor: "Colocar o valor do projeto"
+          é.pertencente.a: "IDS_NAC_Bloco_2"
           bimbr.ficha.bloco: "Bloco 2 — Caracterização da contratação (eixos de aplicação: objeto, modificadores, fases, usos)."
 
     - Indivíduo:
-        nome: IDS_NAC_A2.MD1
+        nome: IDS_NAC_Apêndice_A2.MD1
         classe: Requer.BIM.BR
         Fatos:
-          é.pertencente.a: "IDS_NAC_AP_A"
+          é.pertencente.a: "IDS_NAC_Apêndice_A"
           bimbr.código: "A2.MD1"
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
@@ -4002,13 +4066,14 @@ Ontologia:
           descrição: "MD-1 Edificação existente ou terreno com interferências"
           como.registrar: "S ou N (seção 4.3)"
           bimbr.valor: "Colocar o valor do projeto"
+          é.pertencente.a: "IDS_NAC_Bloco_2"
           bimbr.ficha.bloco: "Bloco 2 — Caracterização da contratação (eixos de aplicação: objeto, modificadores, fases, usos)."
 
     - Indivíduo:
-        nome: IDS_NAC_A2.MD2
+        nome: IDS_NAC_Apêndice_A2.MD2
         classe: Requer.BIM.BR
         Fatos:
-          é.pertencente.a: "IDS_NAC_AP_A"
+          é.pertencente.a: "IDS_NAC_Apêndice_A"
           bimbr.código: "A2.MD2"
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
@@ -4016,13 +4081,14 @@ Ontologia:
           descrição: "MD-2 Lotes ou contratos simultâneos"
           como.registrar: "S ou N (seção 4.3)"
           bimbr.valor: "Colocar o valor do projeto"
+          é.pertencente.a: "IDS_NAC_Bloco_2"
           bimbr.ficha.bloco: "Bloco 2 — Caracterização da contratação (eixos de aplicação: objeto, modificadores, fases, usos)."
 
     - Indivíduo:
-        nome: IDS_NAC_A2.MD3
+        nome: IDS_NAC_Apêndice_A2.MD3
         classe: Requer.BIM.BR
         Fatos:
-          é.pertencente.a: "IDS_NAC_AP_A"
+          é.pertencente.a: "IDS_NAC_Apêndice_A"
           bimbr.código: "A2.MD3"
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
@@ -4030,13 +4096,14 @@ Ontologia:
           descrição: "MD-3 Financiador, gestor do programa ou mandatária (repasse)"
           como.registrar: "S ou N (seção 4.3)"
           bimbr.valor: "Colocar o valor do projeto"
+          é.pertencente.a: "IDS_NAC_Bloco_2"
           bimbr.ficha.bloco: "Bloco 2 — Caracterização da contratação (eixos de aplicação: objeto, modificadores, fases, usos)."
 
     - Indivíduo:
-        nome: IDS_NAC_A2.MD4
+        nome: IDS_NAC_Apêndice_A2.MD4
         classe: Requer.BIM.BR
         Fatos:
-          é.pertencente.a: "IDS_NAC_AP_A"
+          é.pertencente.a: "IDS_NAC_Apêndice_A"
           bimbr.código: "A2.MD4"
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
@@ -4044,13 +4111,14 @@ Ontologia:
           descrição: "MD-4 Execução direta pela equipe do órgão"
           como.registrar: "S ou N (seção 4.3)"
           bimbr.valor: "Colocar o valor do projeto"
+          é.pertencente.a: "IDS_NAC_Bloco_2"
           bimbr.ficha.bloco: "Bloco 2 — Caracterização da contratação (eixos de aplicação: objeto, modificadores, fases, usos)."
 
     - Indivíduo:
-        nome: IDS_NAC_A2.F0
+        nome: IDS_NAC_Apêndice_A2.F0
         classe: Requer.BIM.BR
         Fatos:
-          é.pertencente.a: "IDS_NAC_AP_A"
+          é.pertencente.a: "IDS_NAC_Apêndice_A"
           bimbr.código: "A2.F0"
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
@@ -4058,13 +4126,14 @@ Ontologia:
           descrição: "F0 Planejamento e condições existentes"
           como.registrar: "S ou N (seção 4.4; RQ-1.02)"
           bimbr.valor: "Colocar o valor do projeto"
+          é.pertencente.a: "IDS_NAC_Bloco_2"
           bimbr.ficha.bloco: "Bloco 2 — Caracterização da contratação (eixos de aplicação: objeto, modificadores, fases, usos)."
 
     - Indivíduo:
-        nome: IDS_NAC_A2.F1
+        nome: IDS_NAC_Apêndice_A2.F1
         classe: Requer.BIM.BR
         Fatos:
-          é.pertencente.a: "IDS_NAC_AP_A"
+          é.pertencente.a: "IDS_NAC_Apêndice_A"
           bimbr.código: "A2.F1"
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
@@ -4072,13 +4141,14 @@ Ontologia:
           descrição: "F1 Estudo preliminar"
           como.registrar: "S ou N (seção 4.4; RQ-1.02)"
           bimbr.valor: "Colocar o valor do projeto"
+          é.pertencente.a: "IDS_NAC_Bloco_2"
           bimbr.ficha.bloco: "Bloco 2 — Caracterização da contratação (eixos de aplicação: objeto, modificadores, fases, usos)."
 
     - Indivíduo:
-        nome: IDS_NAC_A2.F2
+        nome: IDS_NAC_Apêndice_A2.F2
         classe: Requer.BIM.BR
         Fatos:
-          é.pertencente.a: "IDS_NAC_AP_A"
+          é.pertencente.a: "IDS_NAC_Apêndice_A"
           bimbr.código: "A2.F2"
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
@@ -4086,13 +4156,14 @@ Ontologia:
           descrição: "F2 Anteprojeto"
           como.registrar: "S ou N (seção 4.4; RQ-1.02)"
           bimbr.valor: "Colocar o valor do projeto"
+          é.pertencente.a: "IDS_NAC_Bloco_2"
           bimbr.ficha.bloco: "Bloco 2 — Caracterização da contratação (eixos de aplicação: objeto, modificadores, fases, usos)."
 
     - Indivíduo:
-        nome: IDS_NAC_A2.F3
+        nome: IDS_NAC_Apêndice_A2.F3
         classe: Requer.BIM.BR
         Fatos:
-          é.pertencente.a: "IDS_NAC_AP_A"
+          é.pertencente.a: "IDS_NAC_Apêndice_A"
           bimbr.código: "A2.F3"
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
@@ -4100,13 +4171,14 @@ Ontologia:
           descrição: "F3 Projeto básico"
           como.registrar: "S ou N (seção 4.4; RQ-1.02)"
           bimbr.valor: "Colocar o valor do projeto"
+          é.pertencente.a: "IDS_NAC_Bloco_2"
           bimbr.ficha.bloco: "Bloco 2 — Caracterização da contratação (eixos de aplicação: objeto, modificadores, fases, usos)."
 
     - Indivíduo:
-        nome: IDS_NAC_A2.F4
+        nome: IDS_NAC_Apêndice_A2.F4
         classe: Requer.BIM.BR
         Fatos:
-          é.pertencente.a: "IDS_NAC_AP_A"
+          é.pertencente.a: "IDS_NAC_Apêndice_A"
           bimbr.código: "A2.F4"
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
@@ -4114,13 +4186,14 @@ Ontologia:
           descrição: "F4 Projeto executivo"
           como.registrar: "S ou N (seção 4.4; RQ-1.02)"
           bimbr.valor: "Colocar o valor do projeto"
+          é.pertencente.a: "IDS_NAC_Bloco_2"
           bimbr.ficha.bloco: "Bloco 2 — Caracterização da contratação (eixos de aplicação: objeto, modificadores, fases, usos)."
 
     - Indivíduo:
-        nome: IDS_NAC_A2.F5
+        nome: IDS_NAC_Apêndice_A2.F5
         classe: Requer.BIM.BR
         Fatos:
-          é.pertencente.a: "IDS_NAC_AP_A"
+          é.pertencente.a: "IDS_NAC_Apêndice_A"
           bimbr.código: "A2.F5"
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
@@ -4128,13 +4201,14 @@ Ontologia:
           descrição: "F5 Execução"
           como.registrar: "S ou N (seção 4.4; RQ-1.02)"
           bimbr.valor: "Colocar o valor do projeto"
+          é.pertencente.a: "IDS_NAC_Bloco_2"
           bimbr.ficha.bloco: "Bloco 2 — Caracterização da contratação (eixos de aplicação: objeto, modificadores, fases, usos)."
 
     - Indivíduo:
-        nome: IDS_NAC_A2.F6
+        nome: IDS_NAC_Apêndice_A2.F6
         classe: Requer.BIM.BR
         Fatos:
-          é.pertencente.a: "IDS_NAC_AP_A"
+          é.pertencente.a: "IDS_NAC_Apêndice_A"
           bimbr.código: "A2.F6"
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
@@ -4142,13 +4216,14 @@ Ontologia:
           descrição: "F6 Como construído e recebimento"
           como.registrar: "S ou N (seção 4.4; RQ-1.02)"
           bimbr.valor: "Colocar o valor do projeto"
+          é.pertencente.a: "IDS_NAC_Bloco_2"
           bimbr.ficha.bloco: "Bloco 2 — Caracterização da contratação (eixos de aplicação: objeto, modificadores, fases, usos)."
 
     - Indivíduo:
-        nome: IDS_NAC_A2.F7
+        nome: IDS_NAC_Apêndice_A2.F7
         classe: Requer.BIM.BR
         Fatos:
-          é.pertencente.a: "IDS_NAC_AP_A"
+          é.pertencente.a: "IDS_NAC_Apêndice_A"
           bimbr.código: "A2.F7"
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
@@ -4156,13 +4231,14 @@ Ontologia:
           descrição: "F7 Operação e manutenção"
           como.registrar: "S ou N (seção 4.4; RQ-1.02)"
           bimbr.valor: "Colocar o valor do projeto"
+          é.pertencente.a: "IDS_NAC_Bloco_2"
           bimbr.ficha.bloco: "Bloco 2 — Caracterização da contratação (eixos de aplicação: objeto, modificadores, fases, usos)."
 
     - Indivíduo:
-        nome: IDS_NAC_A2.U01
+        nome: IDS_NAC_Apêndice_A2.U01
         classe: Requer.BIM.BR
         Fatos:
-          é.pertencente.a: "IDS_NAC_AP_A"
+          é.pertencente.a: "IDS_NAC_Apêndice_A"
           bimbr.código: "A2.U01"
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
@@ -4170,13 +4246,14 @@ Ontologia:
           descrição: "U-01 Levantamento das condições existentes"
           como.registrar: "S ou N (seção 5.1; RQ-5.01). Com produção de projeto, U-03 a U-07 são obrigatórios."
           bimbr.valor: "Colocar o valor do projeto"
+          é.pertencente.a: "IDS_NAC_Bloco_2"
           bimbr.ficha.bloco: "Bloco 2 — Caracterização da contratação (eixos de aplicação: objeto, modificadores, fases, usos)."
 
     - Indivíduo:
-        nome: IDS_NAC_A2.U02
+        nome: IDS_NAC_Apêndice_A2.U02
         classe: Requer.BIM.BR
         Fatos:
-          é.pertencente.a: "IDS_NAC_AP_A"
+          é.pertencente.a: "IDS_NAC_Apêndice_A"
           bimbr.código: "A2.U02"
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
@@ -4184,13 +4261,14 @@ Ontologia:
           descrição: "U-02 Programa, alternativas e desempenho"
           como.registrar: "S ou N (seção 5.1; RQ-5.01). Com produção de projeto, U-03 a U-07 são obrigatórios."
           bimbr.valor: "Colocar o valor do projeto"
+          é.pertencente.a: "IDS_NAC_Bloco_2"
           bimbr.ficha.bloco: "Bloco 2 — Caracterização da contratação (eixos de aplicação: objeto, modificadores, fases, usos)."
 
     - Indivíduo:
-        nome: IDS_NAC_A2.U03
+        nome: IDS_NAC_Apêndice_A2.U03
         classe: Requer.BIM.BR
         Fatos:
-          é.pertencente.a: "IDS_NAC_AP_A"
+          é.pertencente.a: "IDS_NAC_Apêndice_A"
           bimbr.código: "A2.U03"
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
@@ -4198,13 +4276,14 @@ Ontologia:
           descrição: "U-03 Elaboração dos modelos das disciplinas"
           como.registrar: "S ou N (seção 5.1; RQ-5.01). Com produção de projeto, U-03 a U-07 são obrigatórios."
           bimbr.valor: "Colocar o valor do projeto"
+          é.pertencente.a: "IDS_NAC_Bloco_2"
           bimbr.ficha.bloco: "Bloco 2 — Caracterização da contratação (eixos de aplicação: objeto, modificadores, fases, usos)."
 
     - Indivíduo:
-        nome: IDS_NAC_A2.U04
+        nome: IDS_NAC_Apêndice_A2.U04
         classe: Requer.BIM.BR
         Fatos:
-          é.pertencente.a: "IDS_NAC_AP_A"
+          é.pertencente.a: "IDS_NAC_Apêndice_A"
           bimbr.código: "A2.U04"
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
@@ -4212,13 +4291,14 @@ Ontologia:
           descrição: "U-04 Detecção de interferências e compatibilização"
           como.registrar: "S ou N (seção 5.1; RQ-5.01). Com produção de projeto, U-03 a U-07 são obrigatórios."
           bimbr.valor: "Colocar o valor do projeto"
+          é.pertencente.a: "IDS_NAC_Bloco_2"
           bimbr.ficha.bloco: "Bloco 2 — Caracterização da contratação (eixos de aplicação: objeto, modificadores, fases, usos)."
 
     - Indivíduo:
-        nome: IDS_NAC_A2.U05
+        nome: IDS_NAC_Apêndice_A2.U05
         classe: Requer.BIM.BR
         Fatos:
-          é.pertencente.a: "IDS_NAC_AP_A"
+          é.pertencente.a: "IDS_NAC_Apêndice_A"
           bimbr.código: "A2.U05"
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
@@ -4226,13 +4306,14 @@ Ontologia:
           descrição: "U-05 Revisão dos modelos"
           como.registrar: "S ou N (seção 5.1; RQ-5.01). Com produção de projeto, U-03 a U-07 são obrigatórios."
           bimbr.valor: "Colocar o valor do projeto"
+          é.pertencente.a: "IDS_NAC_Bloco_2"
           bimbr.ficha.bloco: "Bloco 2 — Caracterização da contratação (eixos de aplicação: objeto, modificadores, fases, usos)."
 
     - Indivíduo:
-        nome: IDS_NAC_A2.U06
+        nome: IDS_NAC_Apêndice_A2.U06
         classe: Requer.BIM.BR
         Fatos:
-          é.pertencente.a: "IDS_NAC_AP_A"
+          é.pertencente.a: "IDS_NAC_Apêndice_A"
           bimbr.código: "A2.U06"
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
@@ -4240,13 +4321,14 @@ Ontologia:
           descrição: "U-06 Extração de quantitativos"
           como.registrar: "S ou N (seção 5.1; RQ-5.01). Com produção de projeto, U-03 a U-07 são obrigatórios."
           bimbr.valor: "Colocar o valor do projeto"
+          é.pertencente.a: "IDS_NAC_Bloco_2"
           bimbr.ficha.bloco: "Bloco 2 — Caracterização da contratação (eixos de aplicação: objeto, modificadores, fases, usos)."
 
     - Indivíduo:
-        nome: IDS_NAC_A2.U07
+        nome: IDS_NAC_Apêndice_A2.U07
         classe: Requer.BIM.BR
         Fatos:
-          é.pertencente.a: "IDS_NAC_AP_A"
+          é.pertencente.a: "IDS_NAC_Apêndice_A"
           bimbr.código: "A2.U07"
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
@@ -4254,13 +4336,14 @@ Ontologia:
           descrição: "U-07 Documentação gráfica extraída dos modelos"
           como.registrar: "S ou N (seção 5.1; RQ-5.01). Com produção de projeto, U-03 a U-07 são obrigatórios."
           bimbr.valor: "Colocar o valor do projeto"
+          é.pertencente.a: "IDS_NAC_Bloco_2"
           bimbr.ficha.bloco: "Bloco 2 — Caracterização da contratação (eixos de aplicação: objeto, modificadores, fases, usos)."
 
     - Indivíduo:
-        nome: IDS_NAC_A2.U08
+        nome: IDS_NAC_Apêndice_A2.U08
         classe: Requer.BIM.BR
         Fatos:
-          é.pertencente.a: "IDS_NAC_AP_A"
+          é.pertencente.a: "IDS_NAC_Apêndice_A"
           bimbr.código: "A2.U08"
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
@@ -4268,13 +4351,14 @@ Ontologia:
           descrição: "U-08 Orçamentação"
           como.registrar: "S ou N (seção 5.1; RQ-5.01). Com produção de projeto, U-03 a U-07 são obrigatórios."
           bimbr.valor: "Colocar o valor do projeto"
+          é.pertencente.a: "IDS_NAC_Bloco_2"
           bimbr.ficha.bloco: "Bloco 2 — Caracterização da contratação (eixos de aplicação: objeto, modificadores, fases, usos)."
 
     - Indivíduo:
-        nome: IDS_NAC_A2.U09
+        nome: IDS_NAC_Apêndice_A2.U09
         classe: Requer.BIM.BR
         Fatos:
-          é.pertencente.a: "IDS_NAC_AP_A"
+          é.pertencente.a: "IDS_NAC_Apêndice_A"
           bimbr.código: "A2.U09"
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
@@ -4282,13 +4366,14 @@ Ontologia:
           descrição: "U-09 Planejamento da execução"
           como.registrar: "S ou N (seção 5.1; RQ-5.01). Com produção de projeto, U-03 a U-07 são obrigatórios."
           bimbr.valor: "Colocar o valor do projeto"
+          é.pertencente.a: "IDS_NAC_Bloco_2"
           bimbr.ficha.bloco: "Bloco 2 — Caracterização da contratação (eixos de aplicação: objeto, modificadores, fases, usos)."
 
     - Indivíduo:
-        nome: IDS_NAC_A2.U10
+        nome: IDS_NAC_Apêndice_A2.U10
         classe: Requer.BIM.BR
         Fatos:
-          é.pertencente.a: "IDS_NAC_AP_A"
+          é.pertencente.a: "IDS_NAC_Apêndice_A"
           bimbr.código: "A2.U10"
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
@@ -4296,13 +4381,14 @@ Ontologia:
           descrição: "U-10 Controle da execução"
           como.registrar: "S ou N (seção 5.1; RQ-5.01). Com produção de projeto, U-03 a U-07 são obrigatórios."
           bimbr.valor: "Colocar o valor do projeto"
+          é.pertencente.a: "IDS_NAC_Bloco_2"
           bimbr.ficha.bloco: "Bloco 2 — Caracterização da contratação (eixos de aplicação: objeto, modificadores, fases, usos)."
 
     - Indivíduo:
-        nome: IDS_NAC_A2.U11
+        nome: IDS_NAC_Apêndice_A2.U11
         classe: Requer.BIM.BR
         Fatos:
-          é.pertencente.a: "IDS_NAC_AP_A"
+          é.pertencente.a: "IDS_NAC_Apêndice_A"
           bimbr.código: "A2.U11"
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
@@ -4310,13 +4396,14 @@ Ontologia:
           descrição: "U-11 Atualização como construído"
           como.registrar: "S ou N (seção 5.1; RQ-5.01). Com produção de projeto, U-03 a U-07 são obrigatórios."
           bimbr.valor: "Colocar o valor do projeto"
+          é.pertencente.a: "IDS_NAC_Bloco_2"
           bimbr.ficha.bloco: "Bloco 2 — Caracterização da contratação (eixos de aplicação: objeto, modificadores, fases, usos)."
 
     - Indivíduo:
-        nome: IDS_NAC_A2.U12
+        nome: IDS_NAC_Apêndice_A2.U12
         classe: Requer.BIM.BR
         Fatos:
-          é.pertencente.a: "IDS_NAC_AP_A"
+          é.pertencente.a: "IDS_NAC_Apêndice_A"
           bimbr.código: "A2.U12"
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
@@ -4324,13 +4411,14 @@ Ontologia:
           descrição: "U-12 Gerenciamento e manutenção"
           como.registrar: "S ou N (seção 5.1; RQ-5.01). Com produção de projeto, U-03 a U-07 são obrigatórios."
           bimbr.valor: "Colocar o valor do projeto"
+          é.pertencente.a: "IDS_NAC_Bloco_2"
           bimbr.ficha.bloco: "Bloco 2 — Caracterização da contratação (eixos de aplicação: objeto, modificadores, fases, usos)."
 
     - Indivíduo:
-        nome: IDS_NAC_A2.U13
+        nome: IDS_NAC_Apêndice_A2.U13
         classe: Requer.BIM.BR
         Fatos:
-          é.pertencente.a: "IDS_NAC_AP_A"
+          é.pertencente.a: "IDS_NAC_Apêndice_A"
           bimbr.código: "A2.U13"
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
@@ -4338,13 +4426,14 @@ Ontologia:
           descrição: "U-13 Renovação e fim de vida"
           como.registrar: "S ou N (seção 5.1; RQ-5.01). Com produção de projeto, U-03 a U-07 são obrigatórios."
           bimbr.valor: "Colocar o valor do projeto"
+          é.pertencente.a: "IDS_NAC_Bloco_2"
           bimbr.ficha.bloco: "Bloco 2 — Caracterização da contratação (eixos de aplicação: objeto, modificadores, fases, usos)."
 
     - Indivíduo:
-        nome: IDS_NAC_A2.U14
+        nome: IDS_NAC_Apêndice_A2.U14
         classe: Requer.BIM.BR
         Fatos:
-          é.pertencente.a: "IDS_NAC_AP_A"
+          é.pertencente.a: "IDS_NAC_Apêndice_A"
           bimbr.código: "A2.U14"
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
@@ -4352,13 +4441,14 @@ Ontologia:
           descrição: "U-14 Saúde e segurança"
           como.registrar: "S ou N (seção 5.1; RQ-5.01). Com produção de projeto, U-03 a U-07 são obrigatórios."
           bimbr.valor: "Colocar o valor do projeto"
+          é.pertencente.a: "IDS_NAC_Bloco_2"
           bimbr.ficha.bloco: "Bloco 2 — Caracterização da contratação (eixos de aplicação: objeto, modificadores, fases, usos)."
 
     - Indivíduo:
-        nome: IDS_NAC_A2.U15
+        nome: IDS_NAC_Apêndice_A2.U15
         classe: Requer.BIM.BR
         Fatos:
-          é.pertencente.a: "IDS_NAC_AP_A"
+          é.pertencente.a: "IDS_NAC_Apêndice_A"
           bimbr.código: "A2.U15"
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
@@ -4366,13 +4456,14 @@ Ontologia:
           descrição: "U-15 Visualização e comunicação"
           como.registrar: "S ou N (seção 5.1; RQ-5.01). Com produção de projeto, U-03 a U-07 são obrigatórios."
           bimbr.valor: "Colocar o valor do projeto"
+          é.pertencente.a: "IDS_NAC_Bloco_2"
           bimbr.ficha.bloco: "Bloco 2 — Caracterização da contratação (eixos de aplicação: objeto, modificadores, fases, usos)."
 
     - Indivíduo:
-        nome: IDS_NAC_A2.TR
+        nome: IDS_NAC_Apêndice_A2.TR
         classe: Requer.BIM.BR
         Fatos:
-          é.pertencente.a: "IDS_NAC_AP_A"
+          é.pertencente.a: "IDS_NAC_Apêndice_A"
           bimbr.código: "A2.TR"
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
@@ -4380,13 +4471,14 @@ Ontologia:
           descrição: "Há transição para operação/manutenção ao fim do contrato?"
           como.registrar: "S ativa o Apêndice I (RQ-7.08, RQ-12.07)."
           bimbr.valor: "Colocar o valor do projeto"
+          é.pertencente.a: "IDS_NAC_Bloco_2"
           bimbr.ficha.bloco: "Bloco 2 — Caracterização da contratação (eixos de aplicação: objeto, modificadores, fases, usos)."
 
     - Indivíduo:
-        nome: IDS_NAC_A2.01
+        nome: IDS_NAC_Apêndice_A2.01
         classe: Requer.BIM.BR
         Fatos:
-          é.pertencente.a: "IDS_NAC_AP_A"
+          é.pertencente.a: "IDS_NAC_Apêndice_A"
           bimbr.código: "A2.01"
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
@@ -4394,13 +4486,14 @@ Ontologia:
           descrição: "fases abrangidas"
           como.registrar: "Preenchido automaticamente a partir dos seletores do bloco 2."
           bimbr.valor: "Colocar o valor do projeto"
+          é.pertencente.a: "IDS_NAC_Bloco_2"
           bimbr.ficha.bloco: "Bloco 2 — Caracterização da contratação (eixos de aplicação: objeto, modificadores, fases, usos)."
 
     - Indivíduo:
-        nome: IDS_NAC_A2.02
+        nome: IDS_NAC_Apêndice_A2.02
         classe: Requer.BIM.BR
         Fatos:
-          é.pertencente.a: "IDS_NAC_AP_A"
+          é.pertencente.a: "IDS_NAC_Apêndice_A"
           bimbr.código: "A2.02"
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
@@ -4408,13 +4501,14 @@ Ontologia:
           descrição: "OB-1 a OB-9"
           como.registrar: "Preenchido automaticamente a partir dos seletores do bloco 2."
           bimbr.valor: "Colocar o valor do projeto"
+          é.pertencente.a: "IDS_NAC_Bloco_2"
           bimbr.ficha.bloco: "Bloco 2 — Caracterização da contratação (eixos de aplicação: objeto, modificadores, fases, usos)."
 
     - Indivíduo:
-        nome: IDS_NAC_A2.03
+        nome: IDS_NAC_Apêndice_A2.03
         classe: Requer.BIM.BR
         Fatos:
-          é.pertencente.a: "IDS_NAC_AP_A"
+          é.pertencente.a: "IDS_NAC_Apêndice_A"
           bimbr.código: "A2.03"
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
@@ -4422,13 +4516,14 @@ Ontologia:
           descrição: "MD-1 a MD-4, se houver"
           como.registrar: "Preenchido automaticamente a partir dos seletores do bloco 2."
           bimbr.valor: "Colocar o valor do projeto"
+          é.pertencente.a: "IDS_NAC_Bloco_2"
           bimbr.ficha.bloco: "Bloco 2 — Caracterização da contratação (eixos de aplicação: objeto, modificadores, fases, usos)."
 
     - Indivíduo:
-        nome: IDS_NAC_A2.04
+        nome: IDS_NAC_Apêndice_A2.04
         classe: Requer.BIM.BR
         Fatos:
-          é.pertencente.a: "IDS_NAC_AP_A"
+          é.pertencente.a: "IDS_NAC_Apêndice_A"
           bimbr.código: "A2.04"
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
@@ -4436,13 +4531,14 @@ Ontologia:
           descrição: "regime do art. 46 da Lei nº 14.133/2021"
           como.registrar: "Preenchido automaticamente a partir dos seletores do bloco 2."
           bimbr.valor: "Colocar o valor do projeto"
+          é.pertencente.a: "IDS_NAC_Bloco_2"
           bimbr.ficha.bloco: "Bloco 2 — Caracterização da contratação (eixos de aplicação: objeto, modificadores, fases, usos)."
 
     - Indivíduo:
-        nome: IDS_NAC_A2.05
+        nome: IDS_NAC_Apêndice_A2.05
         classe: Requer.BIM.BR
         Fatos:
-          é.pertencente.a: "IDS_NAC_AP_A"
+          é.pertencente.a: "IDS_NAC_Apêndice_A"
           bimbr.código: "A2.05"
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
@@ -4450,13 +4546,14 @@ Ontologia:
           descrição: "outras decisões do órgão, se houver"
           como.registrar: "Lista do RQ-4.02 mais as do órgão; cada uma ligada a um marco do Apêndice D."
           bimbr.valor: "Colocar o valor do projeto"
+          é.pertencente.a: "IDS_NAC_Bloco_2"
           bimbr.ficha.bloco: "Bloco 2 — Caracterização da contratação (eixos de aplicação: objeto, modificadores, fases, usos)."
 
     - Indivíduo:
-        nome: IDS_NAC_A2.06
+        nome: IDS_NAC_Apêndice_A2.06
         classe: Requer.BIM.BR
         Fatos:
-          é.pertencente.a: "IDS_NAC_AP_A"
+          é.pertencente.a: "IDS_NAC_Apêndice_A"
           bimbr.código: "A2.06"
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
@@ -4464,13 +4561,14 @@ Ontologia:
           descrição: "precisão posicional e dimensional"
           como.registrar: "Tolerância do levantamento, em centímetros, por tipo de elemento se necessário (por exemplo, ± 2 cm em elementos construídos; ± 5 cm em redes enterradas)."
           bimbr.valor: "Colocar o valor do projeto"
+          é.pertencente.a: "IDS_NAC_Bloco_2"
           bimbr.ficha.bloco: "Bloco 2 — Caracterização da contratação (eixos de aplicação: objeto, modificadores, fases, usos)."
 
     - Indivíduo:
-        nome: IDS_NAC_A2.07
+        nome: IDS_NAC_Apêndice_A2.07
         classe: Requer.BIM.BR
         Fatos:
-          é.pertencente.a: "IDS_NAC_AP_A"
+          é.pertencente.a: "IDS_NAC_Apêndice_A"
           bimbr.código: "A2.07"
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
@@ -4478,13 +4576,14 @@ Ontologia:
           descrição: "o que se levanta: envoltória, interiores, redes, terreno"
           como.registrar: "O que entra no levantamento: envoltória, interiores, redes, terreno, ou combinação. O que não entra é declarado como não levantado."
           bimbr.valor: "Colocar o valor do projeto"
+          é.pertencente.a: "IDS_NAC_Bloco_2"
           bimbr.ficha.bloco: "Bloco 2 — Caracterização da contratação (eixos de aplicação: objeto, modificadores, fases, usos)."
 
     - Indivíduo:
-        nome: IDS_NAC_A2.08
+        nome: IDS_NAC_Apêndice_A2.08
         classe: Requer.BIM.BR
         Fatos:
-          é.pertencente.a: "IDS_NAC_AP_A"
+          é.pertencente.a: "IDS_NAC_Apêndice_A"
           bimbr.código: "A2.08"
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
@@ -4492,83 +4591,84 @@ Ontologia:
           descrição: "topografia, varredura a laser, fotogrametria, cadastro"
           como.registrar: "Métodos admitidos; mais de um pode ser indicado. Em branco, qualquer método que atinja a precisão declarada."
           bimbr.valor: "Colocar o valor do projeto"
+          é.pertencente.a: "IDS_NAC_Bloco_2"
           bimbr.ficha.bloco: "Bloco 2 — Caracterização da contratação (eixos de aplicação: objeto, modificadores, fases, usos)."
 
     - Indivíduo:
-        nome: IDS_NAC_A2.09
+        nome: IDS_NAC_Apêndice_A2.09
         classe: Requer.BIM.BR
         Fatos:
-          é.pertencente.a: "IDS_NAC_AP_A"
+          é.pertencente.a: "IDS_NAC_Apêndice_A"
           bimbr.código: "A2.09"
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
           é.bimbr.origem: "IDS_NAC_RQ-4.10"
           descrição: "o que pode e o que não pode ser alterado na adaptação"
-          como.registrar: "null"
           bimbr.valor: "Colocar o valor do projeto"
+          é.pertencente.a: "IDS_NAC_Bloco_2"
           bimbr.ficha.bloco: "Bloco 2 — Caracterização da contratação (eixos de aplicação: objeto, modificadores, fases, usos)."
 
     - Indivíduo:
-        nome: IDS_NAC_A2.10
+        nome: IDS_NAC_Apêndice_A2.10
         classe: Requer.BIM.BR
         Fatos:
-          é.pertencente.a: "IDS_NAC_AP_A"
+          é.pertencente.a: "IDS_NAC_Apêndice_A"
           bimbr.código: "A2.10"
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
           é.bimbr.origem: "IDS_NAC_RQ-4.12"
           descrição: "periodicidade ou evento de atualização"
-          como.registrar: "null"
           bimbr.valor: "Colocar o valor do projeto"
+          é.pertencente.a: "IDS_NAC_Bloco_2"
           bimbr.ficha.bloco: "Bloco 2 — Caracterização da contratação (eixos de aplicação: objeto, modificadores, fases, usos)."
 
     - Indivíduo:
-        nome: IDS_NAC_A2.11
+        nome: IDS_NAC_Apêndice_A2.11
         classe: Requer.BIM.BR
         Fatos:
-          é.pertencente.a: "IDS_NAC_AP_A"
+          é.pertencente.a: "IDS_NAC_Apêndice_A"
           bimbr.código: "A2.11"
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
           é.bimbr.origem: "IDS_NAC_RQ-4.13"
           descrição: "periodicidade da auditoria"
-          como.registrar: "null"
           bimbr.valor: "Colocar o valor do projeto"
+          é.pertencente.a: "IDS_NAC_Bloco_2"
           bimbr.ficha.bloco: "Bloco 2 — Caracterização da contratação (eixos de aplicação: objeto, modificadores, fases, usos)."
 
     - Indivíduo:
-        nome: IDS_NAC_A2.12
+        nome: IDS_NAC_Apêndice_A2.12
         classe: Requer.BIM.BR
         Fatos:
-          é.pertencente.a: "IDS_NAC_AP_A"
+          é.pertencente.a: "IDS_NAC_Apêndice_A"
           bimbr.código: "A2.12"
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
           é.bimbr.origem: "IDS_NAC_RQ-4.14"
           descrição: "propriedade e valores, por exemplo: Existente, Demolir, Novo"
-          como.registrar: "null"
           bimbr.valor: "Colocar o valor do projeto"
+          é.pertencente.a: "IDS_NAC_Bloco_2"
           bimbr.ficha.bloco: "Bloco 2 — Caracterização da contratação (eixos de aplicação: objeto, modificadores, fases, usos)."
 
     - Indivíduo:
-        nome: IDS_NAC_A2.13
+        nome: IDS_NAC_Apêndice_A2.13
         classe: Requer.BIM.BR
         Fatos:
-          é.pertencente.a: "IDS_NAC_AP_A"
+          é.pertencente.a: "IDS_NAC_Apêndice_A"
           bimbr.código: "A2.13"
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
           é.bimbr.origem: "IDS_NAC_RQ-4.15"
           descrição: "parte requerente, gerenciadora (OB-9) ou lote líder"
-          como.registrar: "0"
           bimbr.valor: "Colocar o valor do projeto"
+          é.pertencente.a: "IDS_NAC_Bloco_2"
           bimbr.ficha.bloco: "Bloco 2 — Caracterização da contratação (eixos de aplicação: objeto, modificadores, fases, usos)."
 
     - Indivíduo:
-        nome: IDS_NAC_A2.14
+        nome: IDS_NAC_Apêndice_A2.14
         classe: Requer.BIM.BR
         Fatos:
-          é.pertencente.a: "IDS_NAC_AP_A"
+          é.pertencente.a: "IDS_NAC_Apêndice_A"
           bimbr.código: "A2.14"
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
@@ -4576,13 +4676,14 @@ Ontologia:
           descrição: "usos selecionados U-01 a U-15"
           como.registrar: "Preenchido automaticamente a partir dos seletores do bloco 2."
           bimbr.valor: "Colocar o valor do projeto"
+          é.pertencente.a: "IDS_NAC_Bloco_2"
           bimbr.ficha.bloco: "Bloco 2 — Caracterização da contratação (eixos de aplicação: objeto, modificadores, fases, usos)."
 
     - Indivíduo:
-        nome: IDS_NAC_A2.15
+        nome: IDS_NAC_Apêndice_A2.15
         classe: Requer.BIM.BR
         Fatos:
-          é.pertencente.a: "IDS_NAC_AP_A"
+          é.pertencente.a: "IDS_NAC_Apêndice_A"
           bimbr.código: "A2.15"
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
@@ -4590,13 +4691,14 @@ Ontologia:
           descrição: "usos adicionais do órgão, se houver"
           como.registrar: "Seis itens obrigatórios por uso: nome, definição, fases, resultado, evidência, requisitos no Apêndice C."
           bimbr.valor: "Colocar o valor do projeto"
+          é.pertencente.a: "IDS_NAC_Bloco_2"
           bimbr.ficha.bloco: "Bloco 2 — Caracterização da contratação (eixos de aplicação: objeto, modificadores, fases, usos)."
 
     - Indivíduo:
-        nome: IDS_NAC_A2.16
+        nome: IDS_NAC_Apêndice_A2.16
         classe: Requer.BIM.BR
         Fatos:
-          é.pertencente.a: "IDS_NAC_AP_A"
+          é.pertencente.a: "IDS_NAC_Apêndice_A"
           bimbr.código: "A2.16"
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
@@ -4604,13 +4706,14 @@ Ontologia:
           descrição: "marcos intermediários, se houver"
           como.registrar: "Além do marco de aceite de cada fase, que é sempre exigido. Detalhar no Apêndice D."
           bimbr.valor: "Colocar o valor do projeto"
+          é.pertencente.a: "IDS_NAC_Bloco_2"
           bimbr.ficha.bloco: "Bloco 2 — Caracterização da contratação (eixos de aplicação: objeto, modificadores, fases, usos)."
 
     - Indivíduo:
-        nome: IDS_NAC_A2.17
+        nome: IDS_NAC_Apêndice_A2.17
         classe: Requer.BIM.BR
         Fatos:
-          é.pertencente.a: "IDS_NAC_AP_A"
+          é.pertencente.a: "IDS_NAC_Apêndice_A"
           bimbr.código: "A2.17"
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
@@ -4618,13 +4721,14 @@ Ontologia:
           descrição: "ampliações do órgão ao Apêndice C, se houver"
           como.registrar: "Só ampliação; a tabela nacional mínima não pode ser reduzida."
           bimbr.valor: "Colocar o valor do projeto"
+          é.pertencente.a: "IDS_NAC_Bloco_2"
           bimbr.ficha.bloco: "Bloco 2 — Caracterização da contratação (eixos de aplicação: objeto, modificadores, fases, usos)."
 
     - Indivíduo:
-        nome: IDS_NAC_A2.18
+        nome: IDS_NAC_Apêndice_A2.18
         classe: Requer.BIM.BR
         Fatos:
-          é.pertencente.a: "IDS_NAC_AP_A"
+          é.pertencente.a: "IDS_NAC_Apêndice_A"
           bimbr.código: "A2.18"
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
@@ -4632,13 +4736,14 @@ Ontologia:
           descrição: "parte requerente (padrão) ou parte fornecedora líder, com as condições de acesso e de entrega do acervo"
           como.registrar: "Parte requerente por padrão."
           bimbr.valor: "Colocar o valor do projeto"
+          é.pertencente.a: "IDS_NAC_Bloco_2"
           bimbr.ficha.bloco: "Bloco 2 — Caracterização da contratação (eixos de aplicação: objeto, modificadores, fases, usos)."
 
     - Indivíduo:
-        nome: IDS_NAC_A2.19
+        nome: IDS_NAC_Apêndice_A2.19
         classe: Requer.BIM.BR
         Fatos:
-          é.pertencente.a: "IDS_NAC_AP_A"
+          é.pertencente.a: "IDS_NAC_Apêndice_A"
           bimbr.código: "A2.19"
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
@@ -4646,13 +4751,14 @@ Ontologia:
           descrição: "correspondência dos rótulos da plataforma; estações internas de verificação, se houver"
           como.registrar: "Só quando a plataforma usar rótulos diferentes de E, C, P e A: indicar a correspondência. Estações internas de verificação, se houver, como subdivisões de Compartilhado."
           bimbr.valor: "Colocar o valor do projeto"
+          é.pertencente.a: "IDS_NAC_Bloco_2"
           bimbr.ficha.bloco: "Bloco 2 — Caracterização da contratação (eixos de aplicação: objeto, modificadores, fases, usos)."
 
     - Indivíduo:
-        nome: IDS_NAC_A2.20
+        nome: IDS_NAC_Apêndice_A2.20
         classe: Requer.BIM.BR
         Fatos:
-          é.pertencente.a: "IDS_NAC_AP_A"
+          é.pertencente.a: "IDS_NAC_Apêndice_A"
           bimbr.código: "A2.20"
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
@@ -4660,13 +4766,14 @@ Ontologia:
           descrição: "regra de nomenclatura de arquivos: a mesma do A3.04"
           como.registrar: "Preenchido automaticamente: igual ao A3.04 (RQ-6.08). Complementar aos metadados."
           bimbr.valor: "Colocar o valor do projeto"
+          é.pertencente.a: "IDS_NAC_Bloco_2"
           bimbr.ficha.bloco: "Bloco 2 — Caracterização da contratação (eixos de aplicação: objeto, modificadores, fases, usos)."
 
     - Indivíduo:
-        nome: IDS_NAC_A2.21
+        nome: IDS_NAC_Apêndice_A2.21
         classe: Requer.BIM.BR
         Fatos:
-          é.pertencente.a: "IDS_NAC_AP_A"
+          é.pertencente.a: "IDS_NAC_Apêndice_A"
           bimbr.código: "A2.21"
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
@@ -4674,13 +4781,14 @@ Ontologia:
           descrição: "periodicidade"
           como.registrar: "Periodicidade da cópia de segurança do acervo, compatível com o ritmo de entregas (por exemplo, diária ou semanal)."
           bimbr.valor: "Colocar o valor do projeto"
+          é.pertencente.a: "IDS_NAC_Bloco_2"
           bimbr.ficha.bloco: "Bloco 2 — Caracterização da contratação (eixos de aplicação: objeto, modificadores, fases, usos)."
 
     - Indivíduo:
-        nome: IDS_NAC_A2.22
+        nome: IDS_NAC_Apêndice_A2.22
         classe: Requer.BIM.BR
         Fatos:
-          é.pertencente.a: "IDS_NAC_AP_A"
+          é.pertencente.a: "IDS_NAC_Apêndice_A"
           bimbr.código: "A2.22"
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
@@ -4688,13 +4796,14 @@ Ontologia:
           descrição: "localização da hospedagem dos dados e regime de transferência internacional, conforme a Lei nº 13.709/2018"
           como.registrar: "Onde os dados ficam hospedados (país) e se há transferência internacional, conforme a Lei nº 13.709/2018."
           bimbr.valor: "Colocar o valor do projeto"
+          é.pertencente.a: "IDS_NAC_Bloco_2"
           bimbr.ficha.bloco: "Bloco 2 — Caracterização da contratação (eixos de aplicação: objeto, modificadores, fases, usos)."
 
     - Indivíduo:
-        nome: IDS_NAC_A2.23
+        nome: IDS_NAC_Apêndice_A2.23
         classe: Requer.BIM.BR
         Fatos:
-          é.pertencente.a: "IDS_NAC_AP_A"
+          é.pertencente.a: "IDS_NAC_Apêndice_A"
           bimbr.código: "A2.23"
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
@@ -4702,13 +4811,14 @@ Ontologia:
           descrição: "BEP pré-contratual exigido na proposta: sim / não"
           como.registrar: "Sim ou não. Se sim, dizer se é pontuado, nos limites da Lei nº 14.133/2021."
           bimbr.valor: "Colocar o valor do projeto"
+          é.pertencente.a: "IDS_NAC_Bloco_2"
           bimbr.ficha.bloco: "Bloco 2 — Caracterização da contratação (eixos de aplicação: objeto, modificadores, fases, usos)."
 
     - Indivíduo:
-        nome: IDS_NAC_A2.24
+        nome: IDS_NAC_Apêndice_A2.24
         classe: Requer.BIM.BR
         Fatos:
-          é.pertencente.a: "IDS_NAC_AP_A"
+          é.pertencente.a: "IDS_NAC_Apêndice_A"
           bimbr.código: "A2.24"
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
@@ -4716,13 +4826,14 @@ Ontologia:
           descrição: "prazo de entrega do BEP"
           como.registrar: "Fixado no TR; após a reunião de partida e antes da primeira entrega. [No TR]"
           bimbr.valor: "Colocar o valor do projeto"
+          é.pertencente.a: "IDS_NAC_Bloco_2"
           bimbr.ficha.bloco: "Bloco 2 — Caracterização da contratação (eixos de aplicação: objeto, modificadores, fases, usos)."
 
     - Indivíduo:
-        nome: IDS_NAC_A2.25
+        nome: IDS_NAC_Apêndice_A2.25
         classe: Requer.BIM.BR
         Fatos:
-          é.pertencente.a: "IDS_NAC_AP_A"
+          é.pertencente.a: "IDS_NAC_Apêndice_A"
           bimbr.código: "A2.25"
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
@@ -4730,13 +4841,14 @@ Ontologia:
           descrição: "treinamento da equipe do órgão: não exigido / exigido, com carga mínima"
           como.registrar: "Exigido automaticamente se o CDE for da fornecedora; caso contrário, o órgão decide.  [No TR ou no BEP]"
           bimbr.valor: "Colocar o valor do projeto"
+          é.pertencente.a: "IDS_NAC_Bloco_2"
           bimbr.ficha.bloco: "Bloco 2 — Caracterização da contratação (eixos de aplicação: objeto, modificadores, fases, usos)."
 
     - Indivíduo:
-        nome: IDS_NAC_A2.26
+        nome: IDS_NAC_Apêndice_A2.26
         classe: Requer.BIM.BR
         Fatos:
-          é.pertencente.a: "IDS_NAC_AP_A"
+          é.pertencente.a: "IDS_NAC_Apêndice_A"
           bimbr.código: "A2.26"
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
@@ -4744,13 +4856,14 @@ Ontologia:
           descrição: "prazo de verificação, em dias úteis"
           como.registrar: "Prazo da parte requerente para verificar cada entrega, em dias úteis. Compatibilizar com o cronograma do TR."
           bimbr.valor: "Colocar o valor do projeto"
+          é.pertencente.a: "IDS_NAC_Bloco_2"
           bimbr.ficha.bloco: "Bloco 2 — Caracterização da contratação (eixos de aplicação: objeto, modificadores, fases, usos)."
 
     - Indivíduo:
-        nome: IDS_NAC_A2.27
+        nome: IDS_NAC_Apêndice_A2.27
         classe: Requer.BIM.BR
         Fatos:
-          é.pertencente.a: "IDS_NAC_AP_A"
+          é.pertencente.a: "IDS_NAC_Apêndice_A"
           bimbr.código: "A2.27"
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
@@ -4758,13 +4871,14 @@ Ontologia:
           descrição: "prazo de reapresentação, em dias úteis"
           como.registrar: "Prazo da parte fornecedora líder para reapresentar uma entrega devolvida, em dias úteis."
           bimbr.valor: "Colocar o valor do projeto"
+          é.pertencente.a: "IDS_NAC_Bloco_2"
           bimbr.ficha.bloco: "Bloco 2 — Caracterização da contratação (eixos de aplicação: objeto, modificadores, fases, usos)."
 
     - Indivíduo:
-        nome: IDS_NAC_A2.28
+        nome: IDS_NAC_Apêndice_A2.28
         classe: Requer.BIM.BR
         Fatos:
-          é.pertencente.a: "IDS_NAC_AP_A"
+          é.pertencente.a: "IDS_NAC_Apêndice_A"
           bimbr.código: "A2.28"
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
@@ -4772,13 +4886,14 @@ Ontologia:
           descrição: "número máximo de reapresentações"
           como.registrar: "Número máximo de reapresentações da mesma entrega antes de configurar inexecução parcial."
           bimbr.valor: "Colocar o valor do projeto"
+          é.pertencente.a: "IDS_NAC_Bloco_2"
           bimbr.ficha.bloco: "Bloco 2 — Caracterização da contratação (eixos de aplicação: objeto, modificadores, fases, usos)."
 
     - Indivíduo:
-        nome: IDS_NAC_A2.29
+        nome: IDS_NAC_Apêndice_A2.29
         classe: Requer.BIM.BR
         Fatos:
-          é.pertencente.a: "IDS_NAC_AP_A"
+          é.pertencente.a: "IDS_NAC_Apêndice_A"
           bimbr.código: "A2.29"
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
@@ -4786,13 +4901,14 @@ Ontologia:
           descrição: "modelo de registro de decisão"
           como.registrar: "Modelo do órgão ou o modelo nacional (Apêndice J)."
           bimbr.valor: "Colocar o valor do projeto"
+          é.pertencente.a: "IDS_NAC_Bloco_2"
           bimbr.ficha.bloco: "Bloco 2 — Caracterização da contratação (eixos de aplicação: objeto, modificadores, fases, usos)."
 
     - Indivíduo:
-        nome: IDS_NAC_A2.30
+        nome: IDS_NAC_Apêndice_A2.30
         classe: Requer.BIM.BR
         Fatos:
-          é.pertencente.a: "IDS_NAC_AP_A"
+          é.pertencente.a: "IDS_NAC_Apêndice_A"
           bimbr.código: "A2.30"
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
@@ -4800,13 +4916,14 @@ Ontologia:
           descrição: "marco de atualização do como construído"
           como.registrar: "Marco em que o como construído é atualizado durante a execução; sugestão: a cada medição.  [Antes do edital (obra)]"
           bimbr.valor: "Colocar o valor do projeto"
+          é.pertencente.a: "IDS_NAC_Bloco_2"
           bimbr.ficha.bloco: "Bloco 2 — Caracterização da contratação (eixos de aplicação: objeto, modificadores, fases, usos)."
 
     - Indivíduo:
-        nome: IDS_NAC_A2.31
+        nome: IDS_NAC_Apêndice_A2.31
         classe: Requer.BIM.BR
         Fatos:
-          é.pertencente.a: "IDS_NAC_AP_A"
+          é.pertencente.a: "IDS_NAC_Apêndice_A"
           bimbr.código: "A2.31"
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 2"
@@ -4814,13 +4931,14 @@ Ontologia:
           descrição: "prazo de guarda, conforme tabela de temporalidade do órgão"
           como.registrar: "Prazo de guarda dos modelos e registros conforme a tabela de temporalidade do órgão."
           bimbr.valor: "Colocar o valor do projeto"
+          é.pertencente.a: "IDS_NAC_Bloco_2"
           bimbr.ficha.bloco: "Bloco 2 — Caracterização da contratação (eixos de aplicação: objeto, modificadores, fases, usos)."
 
     - Indivíduo:
-        nome: IDS_NAC_A3.01
+        nome: IDS_NAC_Apêndice_A3.01
         classe: Requer.BIM.BR
         Fatos:
-          é.pertencente.a: "IDS_NAC_AP_A"
+          é.pertencente.a: "IDS_NAC_Apêndice_A"
           bimbr.código: "A3.01"
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 3"
@@ -4828,13 +4946,14 @@ Ontologia:
           descrição: "esquema IFC (hoje IFC4 ou IFC4X3_ADD2)"
           como.registrar: "Esquema vigente na data do edital (hoje IFC4 ou IFC4X3_ADD2); mudança entre marcos só pelo próprio RQ-6.01."
           bimbr.valor: "Colocar o valor do projeto"
+          é.pertencente.a: "IDS_NAC_Bloco_3"
           bimbr.ficha.bloco: "Bloco 3 — Parâmetros técnicos da contratação (valores padrão nacionais quando o órgão não fixar outro)"
 
     - Indivíduo:
-        nome: IDS_NAC_A3.02
+        nome: IDS_NAC_Apêndice_A3.02
         classe: Requer.BIM.BR
         Fatos:
-          é.pertencente.a: "IDS_NAC_AP_A"
+          é.pertencente.a: "IDS_NAC_Apêndice_A"
           bimbr.código: "A3.02"
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 3"
@@ -4842,13 +4961,14 @@ Ontologia:
           descrição: "disciplinas e sistemas da contratação"
           como.registrar: "Lista fechada; cada item gera um contêiner IFC."
           bimbr.valor: "Colocar o valor do projeto"
+          é.pertencente.a: "IDS_NAC_Bloco_3"
           bimbr.ficha.bloco: "Bloco 3 — Parâmetros técnicos da contratação (valores padrão nacionais quando o órgão não fixar outro)"
 
     - Indivíduo:
-        nome: IDS_NAC_A3.03
+        nome: IDS_NAC_Apêndice_A3.03
         classe: Requer.BIM.BR
         Fatos:
-          é.pertencente.a: "IDS_NAC_AP_A"
+          é.pertencente.a: "IDS_NAC_Apêndice_A"
           bimbr.código: "A3.03"
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 3"
@@ -4856,13 +4976,14 @@ Ontologia:
           descrição: "código"
           como.registrar: "Código do empreendimento, gravado em IfcProject.Name. Sem código próprio do órgão, é o número do contrato ou, na falta dele, o do processo."
           bimbr.valor: "Colocar o valor do projeto"
+          é.pertencente.a: "IDS_NAC_Bloco_3"
           bimbr.ficha.bloco: "Bloco 3 — Parâmetros técnicos da contratação (valores padrão nacionais quando o órgão não fixar outro)"
 
     - Indivíduo:
-        nome: IDS_NAC_A3.04
+        nome: IDS_NAC_Apêndice_A3.04
         classe: Requer.BIM.BR
         Fatos:
-          é.pertencente.a: "IDS_NAC_AP_A"
+          é.pertencente.a: "IDS_NAC_Apêndice_A"
           bimbr.código: "A3.04"
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 3"
@@ -4870,13 +4991,14 @@ Ontologia:
           descrição: "regra de nomenclatura do órgão ou 'conforme BEP'"
           como.registrar: "Regra do órgão ou 'conforme BEP'."
           bimbr.valor: "Colocar o valor do projeto"
+          é.pertencente.a: "IDS_NAC_Bloco_3"
           bimbr.ficha.bloco: "Bloco 3 — Parâmetros técnicos da contratação (valores padrão nacionais quando o órgão não fixar outro)"
 
     - Indivíduo:
-        nome: IDS_NAC_A3.05
+        nome: IDS_NAC_Apêndice_A3.05
         classe: Requer.BIM.BR
         Fatos:
-          é.pertencente.a: "IDS_NAC_AP_A"
+          é.pertencente.a: "IDS_NAC_Apêndice_A"
           bimbr.código: "A3.05"
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 3"
@@ -4884,13 +5006,14 @@ Ontologia:
           descrição: "convenção de nomes de pavimento"
           como.registrar: "Por exemplo: '00 Térreo', '01 Pavimento 1', '-01 Subsolo'."
           bimbr.valor: "Colocar o valor do projeto"
+          é.pertencente.a: "IDS_NAC_Bloco_3"
           bimbr.ficha.bloco: "Bloco 3 — Parâmetros técnicos da contratação (valores padrão nacionais quando o órgão não fixar outro)"
 
     - Indivíduo:
-        nome: IDS_NAC_A3.06
+        nome: IDS_NAC_Apêndice_A3.06
         classe: Requer.BIM.BR
         Fatos:
-          é.pertencente.a: "IDS_NAC_AP_A"
+          é.pertencente.a: "IDS_NAC_Apêndice_A"
           bimbr.código: "A3.06"
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 3"
@@ -4898,13 +5021,14 @@ Ontologia:
           descrição: "nome da propriedade de catálogo do órgão; sugestão CodigoAmbiente"
           como.registrar: "Só quando o órgão já mantém o código do tipo de ambiente como propriedade; caso contrário, em branco e o código vai em ObjectType."
           bimbr.valor: "Colocar o valor do projeto"
+          é.pertencente.a: "IDS_NAC_Bloco_3"
           bimbr.ficha.bloco: "Bloco 3 — Parâmetros técnicos da contratação (valores padrão nacionais quando o órgão não fixar outro)"
 
     - Indivíduo:
-        nome: IDS_NAC_A3.07
+        nome: IDS_NAC_Apêndice_A3.07
         classe: Requer.BIM.BR
         Fatos:
-          é.pertencente.a: "IDS_NAC_AP_A"
+          é.pertencente.a: "IDS_NAC_Apêndice_A"
           bimbr.código: "A3.07"
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 3"
@@ -4912,13 +5036,14 @@ Ontologia:
           descrição: "programa de necessidades e seu catálogo de ambientes"
           como.registrar: "Programa de necessidades anexo ao TR e o catálogo de tipos de ambiente. Vários ambientes podem ter o mesmo código de catálogo; o Name é único por ambiente."
           bimbr.valor: "Colocar o valor do projeto"
+          é.pertencente.a: "IDS_NAC_Bloco_3"
           bimbr.ficha.bloco: "Bloco 3 — Parâmetros técnicos da contratação (valores padrão nacionais quando o órgão não fixar outro)"
 
     - Indivíduo:
-        nome: IDS_NAC_A3.08
+        nome: IDS_NAC_Apêndice_A3.08
         classe: Requer.BIM.BR
         Fatos:
-          é.pertencente.a: "IDS_NAC_AP_A"
+          é.pertencente.a: "IDS_NAC_Apêndice_A"
           bimbr.código: "A3.08"
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 3"
@@ -4926,13 +5051,14 @@ Ontologia:
           descrição: "sistema de classificação adotado: nome e edição ou versão"
           como.registrar: "Nome do sistema de classificação da informação da construção e edição ou versão adotada. A correspondência IFC → classes é fornecida no Apêndice C (aba de correspondência) ou no Apêndice H."
           bimbr.valor: "Colocar o valor do projeto"
+          é.pertencente.a: "IDS_NAC_Bloco_3"
           bimbr.ficha.bloco: "Bloco 3 — Parâmetros técnicos da contratação (valores padrão nacionais quando o órgão não fixar outro)"
 
     - Indivíduo:
-        nome: IDS_NAC_A3.09
+        nome: IDS_NAC_Apêndice_A3.09
         classe: Requer.BIM.BR
         Fatos:
-          é.pertencente.a: "IDS_NAC_AP_A"
+          é.pertencente.a: "IDS_NAC_Apêndice_A"
           bimbr.código: "A3.09"
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 3"
@@ -4940,13 +5066,14 @@ Ontologia:
           descrição: "nome do conjunto de propriedades da contratação, por exemplo SIGLA_Contratacao"
           como.registrar: "Nome do conjunto de propriedades da contratação, por exemplo SIGLA_Contratacao. Ativo apenas com uso de quantitativos, orçamento, planejamento ou medição."
           bimbr.valor: "Colocar o valor do projeto"
+          é.pertencente.a: "IDS_NAC_Bloco_3"
           bimbr.ficha.bloco: "Bloco 3 — Parâmetros técnicos da contratação (valores padrão nacionais quando o órgão não fixar outro)"
 
     - Indivíduo:
-        nome: IDS_NAC_A3.10
+        nome: IDS_NAC_Apêndice_A3.10
         classe: Requer.BIM.BR
         Fatos:
-          é.pertencente.a: "IDS_NAC_AP_A"
+          é.pertencente.a: "IDS_NAC_Apêndice_A"
           bimbr.código: "A3.10"
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 3"
@@ -4954,13 +5081,14 @@ Ontologia:
           descrição: "referência da EAP"
           como.registrar: "Referência da EAP: 'Apêndice F' ou o documento do órgão que a define."
           bimbr.valor: "Colocar o valor do projeto"
+          é.pertencente.a: "IDS_NAC_Bloco_3"
           bimbr.ficha.bloco: "Bloco 3 — Parâmetros técnicos da contratação (valores padrão nacionais quando o órgão não fixar outro)"
 
     - Indivíduo:
-        nome: IDS_NAC_A3.11
+        nome: IDS_NAC_Apêndice_A3.11
         classe: Requer.BIM.BR
         Fatos:
-          é.pertencente.a: "IDS_NAC_AP_A"
+          é.pertencente.a: "IDS_NAC_Apêndice_A"
           bimbr.código: "A3.11"
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 3"
@@ -4968,13 +5096,14 @@ Ontologia:
           descrição: "metro ou milímetro"
           como.registrar: "Unidade de comprimento dos modelos: metro ou milímetro, a mesma em todos os contêineres."
           bimbr.valor: "Colocar o valor do projeto"
+          é.pertencente.a: "IDS_NAC_Bloco_3"
           bimbr.ficha.bloco: "Bloco 3 — Parâmetros técnicos da contratação (valores padrão nacionais quando o órgão não fixar outro)"
 
     - Indivíduo:
-        nome: IDS_NAC_A3.12
+        nome: IDS_NAC_Apêndice_A3.12
         classe: Requer.BIM.BR
         Fatos:
-          é.pertencente.a: "IDS_NAC_AP_A"
+          é.pertencente.a: "IDS_NAC_Apêndice_A"
           bimbr.código: "A3.12"
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 3"
@@ -4982,13 +5111,14 @@ Ontologia:
           descrição: "fase"
           como.registrar: "Fase em que a origem comum de projeto é fixada; em geral a primeira fase abrangida."
           bimbr.valor: "Colocar o valor do projeto"
+          é.pertencente.a: "IDS_NAC_Bloco_3"
           bimbr.ficha.bloco: "Bloco 3 — Parâmetros técnicos da contratação (valores padrão nacionais quando o órgão não fixar outro)"
 
     - Indivíduo:
-        nome: IDS_NAC_A3.13
+        nome: IDS_NAC_Apêndice_A3.13
         classe: Requer.BIM.BR
         Fatos:
-          é.pertencente.a: "IDS_NAC_AP_A"
+          é.pertencente.a: "IDS_NAC_Apêndice_A"
           bimbr.código: "A3.13"
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 3"
@@ -4996,13 +5126,14 @@ Ontologia:
           descrição: "código EPSG da zona UTM"
           como.registrar: "Código EPSG da zona UTM do empreendimento em SIRGAS 2000 (por exemplo, 31982 para a zona 22S)."
           bimbr.valor: "Colocar o valor do projeto"
+          é.pertencente.a: "IDS_NAC_Bloco_3"
           bimbr.ficha.bloco: "Bloco 3 — Parâmetros técnicos da contratação (valores padrão nacionais quando o órgão não fixar outro)"
 
     - Indivíduo:
-        nome: IDS_NAC_A3.14
+        nome: IDS_NAC_Apêndice_A3.14
         classe: Requer.BIM.BR
         Fatos:
-          é.pertencente.a: "IDS_NAC_AP_A"
+          é.pertencente.a: "IDS_NAC_Apêndice_A"
           bimbr.código: "A3.14"
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 3"
@@ -5010,13 +5141,14 @@ Ontologia:
           descrição: "estrutura do primeiro nível da EAP (referência orientativa: grupos B.2 a B.10 do Anexo B da ABNT NBR 12721)"
           como.registrar: "0"
           bimbr.valor: "Colocar o valor do projeto"
+          é.pertencente.a: "IDS_NAC_Bloco_3"
           bimbr.ficha.bloco: "Bloco 3 — Parâmetros técnicos da contratação (valores padrão nacionais quando o órgão não fixar outro)"
 
     - Indivíduo:
-        nome: IDS_NAC_A3.15
+        nome: IDS_NAC_Apêndice_A3.15
         classe: Requer.BIM.BR
         Fatos:
-          é.pertencente.a: "IDS_NAC_AP_A"
+          é.pertencente.a: "IDS_NAC_Apêndice_A"
           bimbr.código: "A3.15"
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 3"
@@ -5024,13 +5156,14 @@ Ontologia:
           descrição: "estrutura do código, por exemplo GG.PP.pp"
           como.registrar: "Estrutura do código, por exemplo GG.PP.pp; o primeiro nível é o declarado no RQ-10.01."
           bimbr.valor: "Colocar o valor do projeto"
+          é.pertencente.a: "IDS_NAC_Bloco_3"
           bimbr.ficha.bloco: "Bloco 3 — Parâmetros técnicos da contratação (valores padrão nacionais quando o órgão não fixar outro)"
 
     - Indivíduo:
-        nome: IDS_NAC_A3.16
+        nome: IDS_NAC_Apêndice_A3.16
         classe: Requer.BIM.BR
         Fatos:
-          é.pertencente.a: "IDS_NAC_AP_A"
+          é.pertencente.a: "IDS_NAC_Apêndice_A"
           bimbr.código: "A3.16"
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 3"
@@ -5038,13 +5171,14 @@ Ontologia:
           descrição: "fase a partir da qual os quantitativos do modelo são a referência"
           como.registrar: "Em geral, projeto executivo."
           bimbr.valor: "Colocar o valor do projeto"
+          é.pertencente.a: "IDS_NAC_Bloco_3"
           bimbr.ficha.bloco: "Bloco 3 — Parâmetros técnicos da contratação (valores padrão nacionais quando o órgão não fixar outro)"
 
     - Indivíduo:
-        nome: IDS_NAC_A3.17
+        nome: IDS_NAC_Apêndice_A3.17
         classe: Requer.BIM.BR
         Fatos:
-          é.pertencente.a: "IDS_NAC_AP_A"
+          é.pertencente.a: "IDS_NAC_Apêndice_A"
           bimbr.código: "A3.17"
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 3"
@@ -5052,13 +5186,14 @@ Ontologia:
           descrição: "sistema de referência de custo e data-base"
           como.registrar: "Sistema de custos de referência (SINAPI, SICRO ou sistema do ente) e mês e ano de referência dos preços. Com recursos da União, o sistema segue o Decreto nº 7.983/2013."
           bimbr.valor: "Colocar o valor do projeto"
+          é.pertencente.a: "IDS_NAC_Bloco_3"
           bimbr.ficha.bloco: "Bloco 3 — Parâmetros técnicos da contratação (valores padrão nacionais quando o órgão não fixar outro)"
 
     - Indivíduo:
-        nome: IDS_NAC_A3.18
+        nome: IDS_NAC_Apêndice_A3.18
         classe: Requer.BIM.BR
         Fatos:
-          é.pertencente.a: "IDS_NAC_AP_A"
+          é.pertencente.a: "IDS_NAC_Apêndice_A"
           bimbr.código: "A3.18"
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 3"
@@ -5066,13 +5201,14 @@ Ontologia:
           descrição: "lista, por exemplo: NaoIniciado, EmExecucao, Concluido, Removido"
           como.registrar: "Lista fechada dos valores de StatusExecucao; sugestão: NaoIniciado, EmExecucao, Concluido, Removido."
           bimbr.valor: "Colocar o valor do projeto"
+          é.pertencente.a: "IDS_NAC_Bloco_3"
           bimbr.ficha.bloco: "Bloco 3 — Parâmetros técnicos da contratação (valores padrão nacionais quando o órgão não fixar outro)"
 
     - Indivíduo:
-        nome: IDS_NAC_A3.19
+        nome: IDS_NAC_Apêndice_A3.19
         classe: Requer.BIM.BR
         Fatos:
-          é.pertencente.a: "IDS_NAC_AP_A"
+          é.pertencente.a: "IDS_NAC_Apêndice_A"
           bimbr.código: "A3.19"
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 3"
@@ -5080,13 +5216,14 @@ Ontologia:
           descrição: "periodicidade ou marco de atualização"
           como.registrar: "Quando a parte fornecedora líder atualiza StatusExecucao e DataConclusao; sugestão: a cada medição."
           bimbr.valor: "Colocar o valor do projeto"
+          é.pertencente.a: "IDS_NAC_Bloco_3"
           bimbr.ficha.bloco: "Bloco 3 — Parâmetros técnicos da contratação (valores padrão nacionais quando o órgão não fixar outro)"
 
     - Indivíduo:
-        nome: IDS_NAC_A3.20
+        nome: IDS_NAC_Apêndice_A3.20
         classe: Requer.BIM.BR
         Fatos:
-          é.pertencente.a: "IDS_NAC_AP_A"
+          é.pertencente.a: "IDS_NAC_Apêndice_A"
           bimbr.código: "A3.20"
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 3"
@@ -5094,13 +5231,14 @@ Ontologia:
           descrição: "trilha de medição: quantidade por pacote (preço unitário) ou eventos de pagamento (demais regimes)"
           como.registrar: "Decorre do regime: preço unitário → quantidade por pacote; demais regimes → tabela de eventos de pagamento (art. 46, § 9º). Detalhe no Apêndice F."
           bimbr.valor: "Colocar o valor do projeto"
+          é.pertencente.a: "IDS_NAC_Bloco_3"
           bimbr.ficha.bloco: "Bloco 3 — Parâmetros técnicos da contratação (valores padrão nacionais quando o órgão não fixar outro)"
 
     - Indivíduo:
-        nome: IDS_NAC_A3.21
+        nome: IDS_NAC_Apêndice_A3.21
         classe: Requer.BIM.BR
         Fatos:
-          é.pertencente.a: "IDS_NAC_AP_A"
+          é.pertencente.a: "IDS_NAC_Apêndice_A"
           bimbr.código: "A3.21"
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 3"
@@ -5108,13 +5246,14 @@ Ontologia:
           descrição: "registros de campo digitais admitidos: fotografias, imagens 360°, vídeo, ortomosaico, nuvem de pontos"
           como.registrar: "Lista dos tipos de registro de campo admitidos como evidência complementar (fotografia, 360°, vídeo, ortomosaico, nuvem de pontos) ou 'não admitidos'. Não substituem o StatusExecucao nem o fiscal."
           bimbr.valor: "Colocar o valor do projeto"
+          é.pertencente.a: "IDS_NAC_Bloco_3"
           bimbr.ficha.bloco: "Bloco 3 — Parâmetros técnicos da contratação (valores padrão nacionais quando o órgão não fixar outro)"
 
     - Indivíduo:
-        nome: IDS_NAC_A3.22
+        nome: IDS_NAC_Apêndice_A3.22
         classe: Requer.BIM.BR
         Fatos:
-          é.pertencente.a: "IDS_NAC_AP_A"
+          é.pertencente.a: "IDS_NAC_Apêndice_A"
           bimbr.código: "A3.22"
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 3"
@@ -5122,13 +5261,14 @@ Ontologia:
           descrição: "IDS aplicável"
           como.registrar: "Em branco se for o IDS nacional do esquema declarado; preencher só se o órgão usar IDS próprio ampliado."
           bimbr.valor: "Colocar o valor do projeto"
+          é.pertencente.a: "IDS_NAC_Bloco_3"
           bimbr.ficha.bloco: "Bloco 3 — Parâmetros técnicos da contratação (valores padrão nacionais quando o órgão não fixar outro)"
 
     - Indivíduo:
-        nome: IDS_NAC_A3.23
+        nome: IDS_NAC_Apêndice_A3.23
         classe: Requer.BIM.BR
         Fatos:
-          é.pertencente.a: "IDS_NAC_AP_A"
+          é.pertencente.a: "IDS_NAC_Apêndice_A"
           bimbr.código: "A3.23"
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 3"
@@ -5136,13 +5276,14 @@ Ontologia:
           descrição: "tolerâncias de interferência e posição"
           como.registrar: "Tolerâncias por par de disciplinas; o detalhe vai na matriz de verificação (Apêndice G)."
           bimbr.valor: "Colocar o valor do projeto"
+          é.pertencente.a: "IDS_NAC_Bloco_3"
           bimbr.ficha.bloco: "Bloco 3 — Parâmetros técnicos da contratação (valores padrão nacionais quando o órgão não fixar outro)"
 
     - Indivíduo:
-        nome: IDS_NAC_A4.01
+        nome: IDS_NAC_Apêndice_A4.01
         classe: Requer.BIM.BR
         Fatos:
-          é.pertencente.a: "IDS_NAC_AP_A"
+          é.pertencente.a: "IDS_NAC_Apêndice_A"
           bimbr.código: "A4.01"
           bimbr.apêndice: "apêndice.a"
           bimbr.ficha.bloco: "Bloco 4"
@@ -5150,6 +5291,7 @@ Ontologia:
           descrição: "condições do financiador: CDE, IDS e pontos de decisão em que atua"
           como.registrar: "Só com o modificador MD-3 (transferência de recursos da União ou de outro ente). Indicar o CDE do financiador, o IDS que ele executa e em que marcos atua."
           bimbr.valor: "Colocar o valor do projeto"
+          é.pertencente.a: "IDS_NAC_Bloco_4"
           bimbr.ficha.bloco: "Bloco 4 — Informação para a análise do repasse (só com MD-3)"
 
     - Indivíduo:
