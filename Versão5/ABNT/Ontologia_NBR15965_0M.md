@@ -2,13 +2,13 @@
 type: NBR15965_0M
 título: Arquivo de consulta do tema NBR15965_0M
 autor: Prof. José Luis Menegotto (UFRJ/POLI/DEG)
-data: 13/12/2026 21:39:23
+data: 13/12/2026 21:42:15
 ---
 ```yaml
 
 Ontologia:
   Informação:
-          DataHora: "13/12/2026 21:38:07"
+          DataHora: "13/12/2026 21:41:08"
           Projeto-Cidade: "Rio de Janeiro"
           Projeto-Endereço: "Athos da Silveira Ramos 149"
           Projeto-Prédio: "Centro de Tecnologia"
@@ -6849,7 +6849,7 @@ Ontologia:
           tipo.ifc: "—"
           descrição: "Classe de tipo de edificação (tabela de edificações do sistema adotado) — um código por edificação"
           código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
-          tabela.do.sistema: "Tipos de edificação"
+          bimbr.tabela.do.sistema: "Tipos de edificação"
 
     - Indivíduo:
         nome: IDS_NAC_C-05
@@ -6864,7 +6864,7 @@ Ontologia:
           tipo.ifc: "—"
           descrição: "Classe de espaço (tabela de espaços do sistema adotado)"
           código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
-          tabela.do.sistema: "Espaços"
+          bimbr.tabela.do.sistema: "Espaços"
 
     - Indivíduo:
         nome: IDS_NAC_A-01
@@ -6879,7 +6879,7 @@ Ontologia:
           tipo.ifc: "STANDARD / PARTITIONING"
           descrição: "Parede"
           código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
-          tabela.do.sistema: "Elementos da construção"
+          bimbr.tabela.do.sistema: "Elementos da construção"
 
     - Indivíduo:
         nome: IDS_NAC_A-02
@@ -6894,7 +6894,7 @@ Ontologia:
           tipo.ifc: "DOOR"
           descrição: "Portas"
           código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
-          tabela.do.sistema: "Elementos da construção"
+          bimbr.tabela.do.sistema: "Elementos da construção"
 
     - Indivíduo:
         nome: IDS_NAC_A-03
@@ -6909,7 +6909,7 @@ Ontologia:
           tipo.ifc: "WINDOW"
           descrição: "Janelas"
           código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
-          tabela.do.sistema: "Elementos da construção"
+          bimbr.tabela.do.sistema: "Elementos da construção"
 
     - Indivíduo:
         nome: IDS_NAC_A-04
@@ -6924,7 +6924,7 @@ Ontologia:
           tipo.ifc: "FLOORING"
           descrição: "Revestimento de piso"
           código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
-          tabela.do.sistema: "Elementos da construção"
+          bimbr.tabela.do.sistema: "Elementos da construção"
 
     - Indivíduo:
         nome: IDS_NAC_A-05
@@ -6939,7 +6939,7 @@ Ontologia:
           tipo.ifc: "CEILING"
           descrição: "Forros"
           código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
-          tabela.do.sistema: "Elementos da construção"
+          bimbr.tabela.do.sistema: "Elementos da construção"
 
     - Indivíduo:
         nome: IDS_NAC_A-06
@@ -6954,7 +6954,7 @@ Ontologia:
           tipo.ifc: "CLADDING"
           descrição: "Acabamento de parede"
           código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
-          tabela.do.sistema: "Elementos da construção"
+          bimbr.tabela.do.sistema: "Elementos da construção"
 
     - Indivíduo:
         nome: IDS_NAC_A-07
@@ -6969,7 +6969,7 @@ Ontologia:
           tipo.ifc: "—"
           descrição: "Telhado"
           código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
-          tabela.do.sistema: "Elementos da construção"
+          bimbr.tabela.do.sistema: "Elementos da construção"
 
     - Indivíduo:
         nome: IDS_NAC_A-08
@@ -6984,7 +6984,7 @@ Ontologia:
           tipo.ifc: "—"
           descrição: "Escada"
           código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
-          tabela.do.sistema: "Elementos da construção"
+          bimbr.tabela.do.sistema: "Elementos da construção"
 
     - Indivíduo:
         nome: IDS_NAC_A-09
@@ -6999,7 +6999,7 @@ Ontologia:
           tipo.ifc: "—"
           descrição: "Rampa"
           código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
-          tabela.do.sistema: "Elementos da construção"
+          bimbr.tabela.do.sistema: "Elementos da construção"
 
     - Indivíduo:
         nome: IDS_NAC_A-10
@@ -7014,7 +7014,7 @@ Ontologia:
           tipo.ifc: "GUARDRAIL / HANDRAIL"
           descrição: "Guarda-corpo · Corrimão"
           código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
-          tabela.do.sistema: "Elementos da construção"
+          bimbr.tabela.do.sistema: "Elementos da construção"
 
     - Indivíduo:
         nome: IDS_NAC_A-11
@@ -7029,7 +7029,7 @@ Ontologia:
           tipo.ifc: "WASHHANDBASIN / TOILETPAN / SINK / SHOWER"
           descrição: "Elementos terminais em instalações hidráulicas"
           código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
-          tabela.do.sistema: "Elementos da construção"
+          bimbr.tabela.do.sistema: "Elementos da construção"
 
     - Indivíduo:
         nome: IDS_NAC_E-01
@@ -7044,7 +7044,7 @@ Ontologia:
           tipo.ifc: "PAD_FOOTING / STRIP_FOOTING / FOOTING_BEAM / PILE_CAP"
           descrição: "Sapata · Bloco de fundação · Radier"
           código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
-          tabela.do.sistema: "Elementos da construção"
+          bimbr.tabela.do.sistema: "Elementos da construção"
 
     - Indivíduo:
         nome: IDS_NAC_E-02
@@ -7059,7 +7059,7 @@ Ontologia:
           tipo.ifc: "—"
           descrição: "Estaca"
           código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
-          tabela.do.sistema: "Elementos da construção"
+          bimbr.tabela.do.sistema: "Elementos da construção"
 
     - Indivíduo:
         nome: IDS_NAC_E-03
@@ -7074,7 +7074,7 @@ Ontologia:
           tipo.ifc: "COLUMN"
           descrição: "Pilar"
           código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
-          tabela.do.sistema: "Elementos da construção"
+          bimbr.tabela.do.sistema: "Elementos da construção"
 
     - Indivíduo:
         nome: IDS_NAC_E-04
@@ -7089,7 +7089,7 @@ Ontologia:
           tipo.ifc: "BEAM"
           descrição: "Viga"
           código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
-          tabela.do.sistema: "Elementos da construção"
+          bimbr.tabela.do.sistema: "Elementos da construção"
 
     - Indivíduo:
         nome: IDS_NAC_E-05
@@ -7104,7 +7104,7 @@ Ontologia:
           tipo.ifc: "FLOOR / ROOF / BASESLAB"
           descrição: "Laje"
           código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
-          tabela.do.sistema: "Elementos da construção"
+          bimbr.tabela.do.sistema: "Elementos da construção"
 
     - Indivíduo:
         nome: IDS_NAC_E-06
@@ -7119,7 +7119,7 @@ Ontologia:
           tipo.ifc: "STANDARD / SHEAR"
           descrição: "Parede"
           código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
-          tabela.do.sistema: "Elementos da construção"
+          bimbr.tabela.do.sistema: "Elementos da construção"
 
     - Indivíduo:
         nome: IDS_NAC_I-01
@@ -7134,7 +7134,7 @@ Ontologia:
           tipo.ifc: "RIGIDSEGMENT"
           descrição: "Elementos distribuidores em instalações hidráulicas"
           código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
-          tabela.do.sistema: "Elementos da construção"
+          bimbr.tabela.do.sistema: "Elementos da construção"
 
     - Indivíduo:
         nome: IDS_NAC_I-02
@@ -7149,7 +7149,7 @@ Ontologia:
           tipo.ifc: "—"
           descrição: "Elementos conectores em instalações hidráulicas"
           código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
-          tabela.do.sistema: "Elementos da construção"
+          bimbr.tabela.do.sistema: "Elementos da construção"
 
     - Indivíduo:
         nome: IDS_NAC_I-03
@@ -7164,7 +7164,7 @@ Ontologia:
           tipo.ifc: "—"
           descrição: "Elementos controladores de fluxo em instalações hidráulicas"
           código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
-          tabela.do.sistema: "Elementos da construção"
+          bimbr.tabela.do.sistema: "Elementos da construção"
 
     - Indivíduo:
         nome: IDS_NAC_I-04
@@ -7179,7 +7179,7 @@ Ontologia:
           tipo.ifc: "STORAGE"
           descrição: "Elementos para reservação de água potável"
           código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
-          tabela.do.sistema: "Elementos da construção"
+          bimbr.tabela.do.sistema: "Elementos da construção"
 
     - Indivíduo:
         nome: IDS_NAC_I-05
@@ -7194,7 +7194,7 @@ Ontologia:
           tipo.ifc: "RIGIDSEGMENT / GUTTER"
           descrição: "Elementos distribuidores em instalações sanitárias · Esgotamento de águas pluviais"
           código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
-          tabela.do.sistema: "Elementos da construção"
+          bimbr.tabela.do.sistema: "Elementos da construção"
 
     - Indivíduo:
         nome: IDS_NAC_I-06
@@ -7209,7 +7209,7 @@ Ontologia:
           tipo.ifc: "INSPECTIONCHAMBER / TRENCH / SUMP"
           descrição: "Elementos de inspeção de instalações sanitárias"
           código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
-          tabela.do.sistema: "Elementos da construção"
+          bimbr.tabela.do.sistema: "Elementos da construção"
 
     - Indivíduo:
         nome: IDS_NAC_I-07
@@ -7224,7 +7224,7 @@ Ontologia:
           tipo.ifc: "DISTRIBUTIONBOARD / CONSUMERUNIT"
           descrição: "Quadro de distribuição residencial · Painel geral de baixa tensão"
           código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
-          tabela.do.sistema: "Elementos da construção"
+          bimbr.tabela.do.sistema: "Elementos da construção"
 
     - Indivíduo:
         nome: IDS_NAC_I-08
@@ -7239,7 +7239,7 @@ Ontologia:
           tipo.ifc: "CIRCUITBREAKER / RESIDUALCURRENTCIRCUITBREAKER"
           descrição: "Disjuntores"
           código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
-          tabela.do.sistema: "Elementos da construção"
+          bimbr.tabela.do.sistema: "Elementos da construção"
 
     - Indivíduo:
         nome: IDS_NAC_I-09
@@ -7254,7 +7254,7 @@ Ontologia:
           tipo.ifc: "CONDUITSEGMENT / CABLETRAYSEGMENT"
           descrição: "Condutos"
           código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
-          tabela.do.sistema: "Elementos da construção"
+          bimbr.tabela.do.sistema: "Elementos da construção"
 
     - Indivíduo:
         nome: IDS_NAC_I-10
@@ -7269,7 +7269,7 @@ Ontologia:
           tipo.ifc: "CABLESEGMENT / CONDUCTORSEGMENT"
           descrição: "Circuitos · Elementos condutores de corrente"
           código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
-          tabela.do.sistema: "Elementos da construção"
+          bimbr.tabela.do.sistema: "Elementos da construção"
 
     - Indivíduo:
         nome: IDS_NAC_I-11
@@ -7284,7 +7284,7 @@ Ontologia:
           tipo.ifc: "POWEROUTLET / DATAOUTLET"
           descrição: "Elementos para o fornecimento de corrente"
           código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
-          tabela.do.sistema: "Elementos da construção"
+          bimbr.tabela.do.sistema: "Elementos da construção"
 
     - Indivíduo:
         nome: IDS_NAC_I-12
@@ -7299,7 +7299,7 @@ Ontologia:
           tipo.ifc: "TOGGLESWITCH"
           descrição: "Interruptores"
           código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
-          tabela.do.sistema: "Elementos da construção"
+          bimbr.tabela.do.sistema: "Elementos da construção"
 
     - Indivíduo:
         nome: IDS_NAC_I-13
@@ -7314,7 +7314,7 @@ Ontologia:
           tipo.ifc: "POINTSOURCE / DIRECTIONSOURCE"
           descrição: "Elementos de iluminação de uso geral · Iluminação de emergência"
           código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
-          tabela.do.sistema: "Elementos da construção"
+          bimbr.tabela.do.sistema: "Elementos da construção"
 
     - Indivíduo:
         nome: IDS_NAC_I-14
@@ -7329,7 +7329,7 @@ Ontologia:
           tipo.ifc: "SPLITSYSTEM / AIRCONDITIONINGUNIT"
           descrição: "Elementos de expansão direta – unidades compactas"
           código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
-          tabela.do.sistema: "Elementos da construção"
+          bimbr.tabela.do.sistema: "Elementos da construção"
 
     - Indivíduo:
         nome: IDS_NAC_I-15
@@ -7344,7 +7344,7 @@ Ontologia:
           tipo.ifc: "RIGIDSEGMENT"
           descrição: "Duto rígido · Duto de ar de exaustão"
           código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
-          tabela.do.sistema: "Elementos da construção"
+          bimbr.tabela.do.sistema: "Elementos da construção"
 
     - Indivíduo:
         nome: IDS_NAC_I-16
@@ -7359,7 +7359,7 @@ Ontologia:
           tipo.ifc: "DIFFUSER / GRILLE / REGISTER"
           descrição: "Elementos para difusão de ar"
           código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
-          tabela.do.sistema: "Elementos da construção"
+          bimbr.tabela.do.sistema: "Elementos da construção"
 
     - Indivíduo:
         nome: IDS_NAC_I-17
@@ -7374,7 +7374,7 @@ Ontologia:
           tipo.ifc: "HOSEREEL / FIREHYDRANT"
           descrição: "Elementos para controle de crescimento e supressão de incêndio"
           código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
-          tabela.do.sistema: "Elementos da construção"
+          bimbr.tabela.do.sistema: "Elementos da construção"
 
     - Indivíduo:
         nome: IDS_NAC_I-18
@@ -7389,7 +7389,7 @@ Ontologia:
           tipo.ifc: "SMOKESENSOR / BELL / LIGHT"
           descrição: "Detecção de incêndio · Alerta de incêndio"
           código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
-          tabela.do.sistema: "Elementos da construção"
+          bimbr.tabela.do.sistema: "Elementos da construção"
 
     - Indivíduo:
         nome: IDS_NAC_I-19
@@ -7404,7 +7404,7 @@ Ontologia:
           tipo.ifc: "—"
           descrição: "Elementos de sistemas de proteção a descargas atmosféricas"
           código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
-          tabela.do.sistema: "Elementos da construção"
+          bimbr.tabela.do.sistema: "Elementos da construção"
 
     - Indivíduo:
         nome: NBR15965
