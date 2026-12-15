@@ -2,13 +2,13 @@
 type: IDS
 título: Arquivo de consulta do tema IDS
 autor: Prof. José Luis Menegotto (UFRJ/POLI/DEG)
-data: 15/12/2026 9:32:46
+data: 15/12/2026 11:32:51
 ---
 ```yaml
 
 Ontologia:
   Informação:
-          DataHora: "15/12/2026 9:31:32"
+          DataHora: "15/12/2026 11:31:48"
           Projeto-Cidade: "Rio de Janeiro"
           Projeto-Endereço: "Athos da Silveira Ramos 149"
           Projeto-Prédio: "Centro de Tecnologia"
@@ -2728,27 +2728,16 @@ Ontologia:
         es: "Declara especificaciones de elementos que no deben ser utilizados em el proyecto. (ids.cardinalidade.min = '0' ids.cardinalidade.max = '0')"
         en: "Declare specifications for elements that should not be used in the project. (ids.cardinalidade.min = '0' ids.cardinalidade.max = '0')"
 
-    - Classe: BIMBR.Requer
+    - Classe: BIMBR.Anexo
       Hierarquia:
         Niv1: Projeto
         Niv2: De.Especificação
         Niv3: BIMBR.Especificações
         Niv4: BIMBR.Especificação
       Definição:
-        pt: "Declara que é um requisito correspondente à definição da Estratégia Nacional BIM BR."
-        es: "Declara que es un requisito correspondiente a la definición de la Estrategia Nacional BIM BR."
-        en: "Declare that it is a requirement corresponding to the definition of the National BIM BR Strategy."
-
-    - Classe: BIMBR.Código
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação
-        Niv3: BIMBR.Especificações
-        Niv4: BIMBR.Especificação
-      Definição:
-        pt: "Declara que é um código catalogado na definição da Estratégia Nacional BIM BR."
-        es: "Declara que es un código catalogado en la definición de la Estrategia Nacional BIM BR."
-        en: "Declare that it is a Code in the definition of the National BIM BR Strategy."
+        pt: "Declara que é um Anexo catalogado na definição da Estratégia Nacional BIM BR."
+        es: "Declara que es un Anexo catalogado en la definición de la Estrategia Nacional BIM BR."
+        en: "Declare that it is an Annex cataloged in the definition of the National BIM BR Strategy."
 
     - Classe: BIMBR.Aplicar
       Hierarquia:
@@ -2761,17 +2750,6 @@ Ontologia:
         es: "Declara que es una condición para aplicar el requisito correspondiente a la definición de la Estrategia Nacional BIM BR."
         en: "Declare that it is a condition for applying the requirement corresponding to the definition of the National BIM BR Strategy."
 
-    - Classe: BIMBR.Anexo
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação
-        Niv3: BIMBR.Especificações
-        Niv4: BIMBR.Especificação
-      Definição:
-        pt: "Declara que é um Anexo catalogado na definição da Estratégia Nacional BIM BR."
-        es: "Declara que es un Anexo catalogado en la definición de la Estrategia Nacional BIM BR."
-        en: "Declare that it is an Annex cataloged in the definition of the National BIM BR Strategy."
-
     - Classe: BIMBR.Ativo
       Hierarquia:
         Niv1: Projeto
@@ -2782,6 +2760,28 @@ Ontologia:
         pt: "Declara se o Elemento é um Ativo construído ou não pela Estratégia Nacional BIM BR."
         es: "Declara si el Elemento es um Activo construido o no por la Estrategia Nacional BIM BR."
         en: "Declare whether the Element is an Asset built or not by the National BIM BR Strategy."
+
+    - Classe: BIMBR.Código
+      Hierarquia:
+        Niv1: Projeto
+        Niv2: De.Especificação
+        Niv3: BIMBR.Especificações
+        Niv4: BIMBR.Especificação
+      Definição:
+        pt: "Declara que é um código catalogado na definição da Estratégia Nacional BIM BR."
+        es: "Declara que es un código catalogado en la definición de la Estrategia Nacional BIM BR."
+        en: "Declare that it is a Code in the definition of the National BIM BR Strategy."
+
+    - Classe: BIMBR.Detalhe
+      Hierarquia:
+        Niv1: Projeto
+        Niv2: De.Especificação
+        Niv3: BIMBR.Especificações
+        Niv4: BIMBR.Especificação
+      Definição:
+        pt: "Declara que é um Detalhe catalogado na definição da Estratégia Nacional BIM BR."
+        es: "Declara que es un Detalle catalogado en la definición de la Estrategia Nacional BIM BR."
+        en: "Declare that it is a Detail cataloged in the definition of the National BIM BR Strategy."
 
     - Classe: BIMBR.Edital
       Hierarquia:
@@ -2806,6 +2806,39 @@ Ontologia:
         en: "Declare that it is a Phase cataloged in the definition of the National BIM BR Strategy."
       Códigos:
         código.abnt: "[ 1F ]"
+
+    - Classe: BIMBR.Grupo
+      Hierarquia:
+        Niv1: Projeto
+        Niv2: De.Especificação
+        Niv3: BIMBR.Especificações
+        Niv4: BIMBR.Especificação
+      Definição:
+        pt: "Declara que é um Grupo catalogado na definição da Estratégia Nacional BIM BR."
+        es: "Declara que es un Grupo clasificado en la definición de la Estrategia Nacional BIM BR."
+        en: "Declare that it is a Group classified in the definition of the National BIM BR Strategy."
+
+    - Classe: BIMBR.ID
+      Hierarquia:
+        Niv1: Projeto
+        Niv2: De.Especificação
+        Niv3: BIMBR.Especificações
+        Niv4: BIMBR.Especificação
+      Definição:
+        pt: "Declara que é um ID catalogado na definição da Estratégia Nacional BIM BR."
+        es: "Declara que es un ID catalogado en la definición de la Estrategia Nacional BIM BR."
+        en: "Declare that it is an ID cataloged in the definition of the National BIM BR Strategy."
+
+    - Classe: BIMBR.Item
+      Hierarquia:
+        Niv1: Projeto
+        Niv2: De.Especificação
+        Niv3: BIMBR.Especificações
+        Niv4: BIMBR.Especificação
+      Definição:
+        pt: "Declara que é um Item catalogado na definição da Estratégia Nacional BIM BR."
+        es: "Declara que es un Item catalogado en la definición de la Estrategia Nacional BIM BR."
+        en: "Declare that it is an Item cataloged in the definition of the National BIM BR Strategy."
 
     - Classe: BIMBR.Modificador
       Hierarquia:
@@ -2840,6 +2873,17 @@ Ontologia:
         es: "Declara que es un régimen catalogado en la definición de la Estrategia Nacional BIM BR."
         en: "Declare that it is a Regime cataloged in the definition of the National BIM BR Strategy."
 
+    - Classe: BIMBR.Requer
+      Hierarquia:
+        Niv1: Projeto
+        Niv2: De.Especificação
+        Niv3: BIMBR.Especificações
+        Niv4: BIMBR.Especificação
+      Definição:
+        pt: "Declara que é um requisito correspondente à definição da Estratégia Nacional BIM BR."
+        es: "Declara que es un requisito correspondiente a la definición de la Estrategia Nacional BIM BR."
+        en: "Declare that it is a requirement corresponding to the definition of the National BIM BR Strategy."
+
     - Classe: BIMBR.Transição
       Hierarquia:
         Niv1: Projeto
@@ -2850,6 +2894,17 @@ Ontologia:
         pt: "Declara que é uma Transição catalogado na definição da Estratégia Nacional BIM BR."
         es: "Declara que es una transición catalogada en la definición de la Estrategia Nacional BIM BR."
         en: "Declare that it is a Transition cataloged in the definition of the National BIM BR Strategy."
+
+    - Classe: BIMBR.Tratamento
+      Hierarquia:
+        Niv1: Projeto
+        Niv2: De.Especificação
+        Niv3: BIMBR.Especificações
+        Niv4: BIMBR.Especificação
+      Definição:
+        pt: "Declara que é um Tratamento catalogado na definição da Estratégia Nacional BIM BR."
+        es: "Declara que es un tratamiento catalogado en la definición de la Estrategia Nacional BIM BR."
+        en: "Declare that it is a Treatment cataloged in the definition of the National BIM BR Strategy."
 
     - Classe: BIMBR.Uso
       Hierarquia:
@@ -3288,6 +3343,18 @@ Ontologia:
           descrição: "Edital utilizado como exemplo para a formualção do IDS. Indica que o edital foi finalizado."
 
     - Indivíduo:
+        nome: IDS_NAC_Ativo
+        classe: BIMBR.Ativo
+        Fatos:
+          descrição: "Indivíduo que indica que se trata de um Ativo Construido de acordo ao Anexo BIM BR."
+
+    - Indivíduo:
+        nome: IDS_NAC_Não_Ativo
+        classe: BIMBR.Ativo
+        Fatos:
+          descrição: "Indivíduo que indica que não é um Ativo Construido de acordo ao Anexo BIM BR."
+
+    - Indivíduo:
         nome: G_Erro.01
         classe: Erro
         Fatos:
@@ -3347,28 +3414,6 @@ Ontologia:
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           descrição: "Conteiner dos requisitos catalogadas para requisitos BIM na administração publica."
-
-    - Indivíduo:
-        nome: IDS_NAC_Ativo
-        classe: BIMBR.Ativo
-        Fatos:
-          é.pertencente.a: "IDS_NACIONAL"
-          descrição: "Conteiner do apêndice A de requisitos BIM para administração publica."
-          usado.para: "Identificar, objetos, circunstâncias, fases, usos e todos os campos codificados. É o que ativa o resto da planilha."
-          quem.preenche: "Parte requerente; no repasse, o gestor do programa pode entregá-la pronta"
-          é.quando.preencher: "Edital_001_Antes"
-          quando.preencher: "Antes do edital."
-
-    - Indivíduo:
-        nome: IDS_NAC_Não_Ativo
-        classe: BIMBR.Ativo
-        Fatos:
-          é.pertencente.a: "IDS_NACIONAL"
-          descrição: "Conteiner do apêndice B de requisitos BIM para administração publica."
-          usado.para: "Para cada uso selecionado: decisão apoiada, resultado, marco, evidência."
-          quem.preenche: "Parte requerente"
-          é.quando.preencher: "Edital_001_Antes"
-          quando.preencher: "Antes do edital."
 
     - Indivíduo:
         nome: IDS_NAC_Anexo_A
@@ -7121,41 +7166,11 @@ Ontologia:
           bimbr.requisito: "Os recursos fornecidos pela parte requerente e declarados verificados no Apêndice H (modelo de referência, bibliotecas com classificação e propriedades da contratação, modelos de documento) devem ser usados como fornecidos. A parte fornecedora líder comunica, na mobilização, inconsistência encontrada neles; a correção é da parte requerente e registrada em registro de decisão."
 
     - Indivíduo:
-        nome: IDS_NAC_C-03
-        classe: BIMBR.Requer
-        Fatos:
-          é.pertencente.a: "IDS_NACIONAL_Disciplinas"
-          bimbr.código: "C-03"
-          é.pertencente.a: "IDS_NAC_Anexo_C"
-          bimbr.disciplina: "Comum"
-          bimbr.objeto: "Edificação"
-          entidade.ifc: "IfcBuilding"
-          tipo.ifc: "[ — ]"
-          descrição: "Classe de tipo de edificação (tabela de edificações do sistema adotado) — um código por edificação"
-          código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
-          bimbr.tabela.do.sistema: "Tipos de edificação"
-
-    - Indivíduo:
-        nome: IDS_NAC_C-05
-        classe: BIMBR.Requer
-        Fatos:
-          é.pertencente.a: "IDS_NACIONAL_Disciplinas"
-          bimbr.código: "C-05"
-          é.pertencente.a: "IDS_NAC_Anexo_C"
-          bimbr.disciplina: "Comum"
-          bimbr.objeto: "Ambiente"
-          entidade.ifc: "IfcSpace"
-          tipo.ifc: "[ — ]"
-          descrição: "Classe de espaço (tabela de espaços do sistema adotado)"
-          código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
-          bimbr.tabela.do.sistema: "Espaços"
-
-    - Indivíduo:
         nome: IDS_NAC_A-01
-        classe: BIMBR.Requer
+        classe: BIMBR.ID
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Disciplinas"
-          bimbr.código: "A-01"
+          é.bimbr.código: "A-01"
           é.pertencente.a: "IDS_NAC_Anexo_C"
           bimbr.disciplina: "Arquitetura"
           bimbr.objeto: "Parede de vedação"
@@ -7167,10 +7182,10 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_A-02
-        classe: BIMBR.Requer
+        classe: BIMBR.ID
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Disciplinas"
-          bimbr.código: "A-02"
+          é.bimbr.código: "A-02"
           é.pertencente.a: "IDS_NAC_Anexo_C"
           bimbr.disciplina: "Arquitetura"
           bimbr.objeto: "Porta"
@@ -7182,10 +7197,10 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_A-03
-        classe: BIMBR.Requer
+        classe: BIMBR.ID
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Disciplinas"
-          bimbr.código: "A-03"
+          é.bimbr.código: "A-03"
           é.pertencente.a: "IDS_NAC_Anexo_C"
           bimbr.disciplina: "Arquitetura"
           bimbr.objeto: "Janela"
@@ -7197,10 +7212,10 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_A-04
-        classe: BIMBR.Requer
+        classe: BIMBR.ID
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Disciplinas"
-          bimbr.código: "A-04"
+          é.bimbr.código: "A-04"
           é.pertencente.a: "IDS_NAC_Anexo_C"
           bimbr.disciplina: "Arquitetura"
           bimbr.objeto: "Revestimento de piso"
@@ -7212,10 +7227,10 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_A-05
-        classe: BIMBR.Requer
+        classe: BIMBR.ID
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Disciplinas"
-          bimbr.código: "A-05"
+          é.bimbr.código: "A-05"
           é.pertencente.a: "IDS_NAC_Anexo_C"
           bimbr.disciplina: "Arquitetura"
           bimbr.objeto: "Forro"
@@ -7227,10 +7242,10 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_A-06
-        classe: BIMBR.Requer
+        classe: BIMBR.ID
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Disciplinas"
-          bimbr.código: "A-06"
+          é.bimbr.código: "A-06"
           é.pertencente.a: "IDS_NAC_Anexo_C"
           bimbr.disciplina: "Arquitetura"
           bimbr.objeto: "Revestimento de parede"
@@ -7242,10 +7257,10 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_A-07
-        classe: BIMBR.Requer
+        classe: BIMBR.ID
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Disciplinas"
-          bimbr.código: "A-07"
+          é.bimbr.código: "A-07"
           é.pertencente.a: "IDS_NAC_Anexo_C"
           bimbr.disciplina: "Arquitetura"
           bimbr.objeto: "Cobertura / telhado"
@@ -7257,10 +7272,10 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_A-08
-        classe: BIMBR.Requer
+        classe: BIMBR.ID
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Disciplinas"
-          bimbr.código: "A-08"
+          é.bimbr.código: "A-08"
           é.pertencente.a: "IDS_NAC_Anexo_C"
           bimbr.disciplina: "Arquitetura"
           bimbr.objeto: "Escada"
@@ -7272,10 +7287,10 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_A-09
-        classe: BIMBR.Requer
+        classe: BIMBR.ID
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Disciplinas"
-          bimbr.código: "A-09"
+          é.bimbr.código: "A-09"
           é.pertencente.a: "IDS_NAC_Anexo_C"
           bimbr.disciplina: "Arquitetura"
           bimbr.objeto: "Rampa"
@@ -7287,10 +7302,10 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_A-10
-        classe: BIMBR.Requer
+        classe: BIMBR.ID
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Disciplinas"
-          bimbr.código: "A-10"
+          é.bimbr.código: "A-10"
           é.pertencente.a: "IDS_NAC_Anexo_C"
           bimbr.disciplina: "Arquitetura"
           bimbr.objeto: "Guarda-corpo / corrimão"
@@ -7302,10 +7317,10 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_A-11
-        classe: BIMBR.Requer
+        classe: BIMBR.ID
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Disciplinas"
-          bimbr.código: "A-11"
+          é.bimbr.código: "A-11"
           é.pertencente.a: "IDS_NAC_Anexo_C"
           bimbr.disciplina: "Arquitetura"
           bimbr.objeto: "Aparelho sanitário"
@@ -7316,11 +7331,41 @@ Ontologia:
           bimbr.tabela.do.sistema: "Elementos da construção"
 
     - Indivíduo:
-        nome: IDS_NAC_E-01
-        classe: BIMBR.Requer
+        nome: IDS_NAC_C-03
+        classe: BIMBR.ID
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Disciplinas"
-          bimbr.código: "E-01"
+          é.bimbr.código: "C-03"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
+          bimbr.disciplina: "Comum"
+          bimbr.objeto: "Edificação"
+          entidade.ifc: "IfcBuilding"
+          tipo.ifc: "[ — ]"
+          descrição: "Classe de tipo de edificação (tabela de edificações do sistema adotado) — um código por edificação"
+          código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
+          bimbr.tabela.do.sistema: "Tipos de edificação"
+
+    - Indivíduo:
+        nome: IDS_NAC_C-05
+        classe: BIMBR.ID
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL_Disciplinas"
+          é.bimbr.código: "C-05"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
+          bimbr.disciplina: "Comum"
+          bimbr.objeto: "Ambiente"
+          entidade.ifc: "IfcSpace"
+          tipo.ifc: "[ — ]"
+          descrição: "Classe de espaço (tabela de espaços do sistema adotado)"
+          código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
+          bimbr.tabela.do.sistema: "Espaços"
+
+    - Indivíduo:
+        nome: IDS_NAC_E-01
+        classe: BIMBR.ID
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL_Disciplinas"
+          é.bimbr.código: "E-01"
           é.pertencente.a: "IDS_NAC_Anexo_C"
           bimbr.disciplina: "Estrutura"
           bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
@@ -7332,10 +7377,10 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_E-02
-        classe: BIMBR.Requer
+        classe: BIMBR.ID
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Disciplinas"
-          bimbr.código: "E-02"
+          é.bimbr.código: "E-02"
           é.pertencente.a: "IDS_NAC_Anexo_C"
           bimbr.disciplina: "Estrutura"
           bimbr.objeto: "Estaca"
@@ -7347,10 +7392,10 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_E-03
-        classe: BIMBR.Requer
+        classe: BIMBR.ID
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Disciplinas"
-          bimbr.código: "E-03"
+          é.bimbr.código: "E-03"
           é.pertencente.a: "IDS_NAC_Anexo_C"
           bimbr.disciplina: "Estrutura"
           bimbr.objeto: "Pilar"
@@ -7362,10 +7407,10 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_E-04
-        classe: BIMBR.Requer
+        classe: BIMBR.ID
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Disciplinas"
-          bimbr.código: "E-04"
+          é.bimbr.código: "E-04"
           é.pertencente.a: "IDS_NAC_Anexo_C"
           bimbr.disciplina: "Estrutura"
           bimbr.objeto: "Viga"
@@ -7377,10 +7422,10 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_E-05
-        classe: BIMBR.Requer
+        classe: BIMBR.ID
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Disciplinas"
-          bimbr.código: "E-05"
+          é.bimbr.código: "E-05"
           é.pertencente.a: "IDS_NAC_Anexo_C"
           bimbr.disciplina: "Estrutura"
           bimbr.objeto: "Laje"
@@ -7392,10 +7437,10 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_E-06
-        classe: BIMBR.Requer
+        classe: BIMBR.ID
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Disciplinas"
-          bimbr.código: "E-06"
+          é.bimbr.código: "E-06"
           é.pertencente.a: "IDS_NAC_Anexo_C"
           bimbr.disciplina: "Estrutura"
           bimbr.objeto: "Parede estrutural"
@@ -7407,10 +7452,10 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_I-01
-        classe: BIMBR.Requer
+        classe: BIMBR.ID
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Disciplinas"
-          bimbr.código: "I-01"
+          é.bimbr.código: "I-01"
           é.pertencente.a: "IDS_NAC_Anexo_C"
           bimbr.disciplina: "Instalações"
           bimbr.objeto: "Tubulação de água"
@@ -7422,10 +7467,10 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_I-02
-        classe: BIMBR.Requer
+        classe: BIMBR.ID
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Disciplinas"
-          bimbr.código: "I-02"
+          é.bimbr.código: "I-02"
           é.pertencente.a: "IDS_NAC_Anexo_C"
           bimbr.disciplina: "Instalações"
           bimbr.objeto: "Conexão hidráulica"
@@ -7437,10 +7482,10 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_I-03
-        classe: BIMBR.Requer
+        classe: BIMBR.ID
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Disciplinas"
-          bimbr.código: "I-03"
+          é.bimbr.código: "I-03"
           é.pertencente.a: "IDS_NAC_Anexo_C"
           bimbr.disciplina: "Instalações"
           bimbr.objeto: "Registro / válvula"
@@ -7452,10 +7497,10 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_I-04
-        classe: BIMBR.Requer
+        classe: BIMBR.ID
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Disciplinas"
-          bimbr.código: "I-04"
+          é.bimbr.código: "I-04"
           é.pertencente.a: "IDS_NAC_Anexo_C"
           bimbr.disciplina: "Instalações"
           bimbr.objeto: "Reservatório"
@@ -7467,10 +7512,10 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_I-05
-        classe: BIMBR.Requer
+        classe: BIMBR.ID
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Disciplinas"
-          bimbr.código: "I-05"
+          é.bimbr.código: "I-05"
           é.pertencente.a: "IDS_NAC_Anexo_C"
           bimbr.disciplina: "Instalações"
           bimbr.objeto: "Tubulação de esgoto / pluvial"
@@ -7482,10 +7527,10 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_I-06
-        classe: BIMBR.Requer
+        classe: BIMBR.ID
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Disciplinas"
-          bimbr.código: "I-06"
+          é.bimbr.código: "I-06"
           é.pertencente.a: "IDS_NAC_Anexo_C"
           bimbr.disciplina: "Instalações"
           bimbr.objeto: "Caixa de inspeção / gordura / passagem"
@@ -7497,10 +7542,10 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_I-07
-        classe: BIMBR.Requer
+        classe: BIMBR.ID
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Disciplinas"
-          bimbr.código: "I-07"
+          é.bimbr.código: "I-07"
           é.pertencente.a: "IDS_NAC_Anexo_C"
           bimbr.disciplina: "Instalações"
           bimbr.objeto: "Quadro de distribuição"
@@ -7512,10 +7557,10 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_I-08
-        classe: BIMBR.Requer
+        classe: BIMBR.ID
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Disciplinas"
-          bimbr.código: "I-08"
+          é.bimbr.código: "I-08"
           é.pertencente.a: "IDS_NAC_Anexo_C"
           bimbr.disciplina: "Instalações"
           bimbr.objeto: "Disjuntor / dispositivo de proteção"
@@ -7527,10 +7572,10 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_I-09
-        classe: BIMBR.Requer
+        classe: BIMBR.ID
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Disciplinas"
-          bimbr.código: "I-09"
+          é.bimbr.código: "I-09"
           é.pertencente.a: "IDS_NAC_Anexo_C"
           bimbr.disciplina: "Instalações"
           bimbr.objeto: "Eletroduto / eletrocalha"
@@ -7542,10 +7587,10 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_I-10
-        classe: BIMBR.Requer
+        classe: BIMBR.ID
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Disciplinas"
-          bimbr.código: "I-10"
+          é.bimbr.código: "I-10"
           é.pertencente.a: "IDS_NAC_Anexo_C"
           bimbr.disciplina: "Instalações"
           bimbr.objeto: "Circuito / condutor"
@@ -7557,10 +7602,10 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_I-11
-        classe: BIMBR.Requer
+        classe: BIMBR.ID
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Disciplinas"
-          bimbr.código: "I-11"
+          é.bimbr.código: "I-11"
           é.pertencente.a: "IDS_NAC_Anexo_C"
           bimbr.disciplina: "Instalações"
           bimbr.objeto: "Tomada"
@@ -7572,10 +7617,10 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_I-12
-        classe: BIMBR.Requer
+        classe: BIMBR.ID
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Disciplinas"
-          bimbr.código: "I-12"
+          é.bimbr.código: "I-12"
           é.pertencente.a: "IDS_NAC_Anexo_C"
           bimbr.disciplina: "Instalações"
           bimbr.objeto: "Interruptor"
@@ -7587,10 +7632,10 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_I-13
-        classe: BIMBR.Requer
+        classe: BIMBR.ID
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Disciplinas"
-          bimbr.código: "I-13"
+          é.bimbr.código: "I-13"
           é.pertencente.a: "IDS_NAC_Anexo_C"
           bimbr.disciplina: "Instalações"
           bimbr.objeto: "Luminária"
@@ -7602,10 +7647,10 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_I-14
-        classe: BIMBR.Requer
+        classe: BIMBR.ID
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Disciplinas"
-          bimbr.código: "I-14"
+          é.bimbr.código: "I-14"
           é.pertencente.a: "IDS_NAC_Anexo_C"
           bimbr.disciplina: "Instalações"
           bimbr.objeto: "Equipamento de climatização"
@@ -7617,10 +7662,10 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_I-15
-        classe: BIMBR.Requer
+        classe: BIMBR.ID
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Disciplinas"
-          bimbr.código: "I-15"
+          é.bimbr.código: "I-15"
           é.pertencente.a: "IDS_NAC_Anexo_C"
           bimbr.disciplina: "Instalações"
           bimbr.objeto: "Duto de ar"
@@ -7632,10 +7677,10 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_I-16
-        classe: BIMBR.Requer
+        classe: BIMBR.ID
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Disciplinas"
-          bimbr.código: "I-16"
+          é.bimbr.código: "I-16"
           é.pertencente.a: "IDS_NAC_Anexo_C"
           bimbr.disciplina: "Instalações"
           bimbr.objeto: "Difusor / grelha"
@@ -7647,10 +7692,10 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_I-17
-        classe: BIMBR.Requer
+        classe: BIMBR.ID
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Disciplinas"
-          bimbr.código: "I-17"
+          é.bimbr.código: "I-17"
           é.pertencente.a: "IDS_NAC_Anexo_C"
           bimbr.disciplina: "Instalações"
           bimbr.objeto: "Hidrante / extintor"
@@ -7662,10 +7707,10 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_I-18
-        classe: BIMBR.Requer
+        classe: BIMBR.ID
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Disciplinas"
-          bimbr.código: "I-18"
+          é.bimbr.código: "I-18"
           é.pertencente.a: "IDS_NAC_Anexo_C"
           bimbr.disciplina: "Instalações"
           bimbr.objeto: "Detector / alarme / sinalização de emergência"
@@ -7677,10 +7722,10 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_NAC_I-19
-        classe: BIMBR.Requer
+        classe: BIMBR.ID
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Disciplinas"
-          bimbr.código: "I-19"
+          é.bimbr.código: "I-19"
           é.pertencente.a: "IDS_NAC_Anexo_C"
           bimbr.disciplina: "Instalações"
           bimbr.objeto: "SPDA (captação, descida, aterramento)"
@@ -7885,6 +7930,2329 @@ Ontologia:
         Fatos:
           é.pertencente.a: "IDS_NACIONAL_Aplicabilidade"
           quando.aplica: "[ U-14 Selecionado ]"
+
+    - Indivíduo:
+        nome: F0
+        classe: BIMBR.Fase
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Fase do Sistema Nacional IDS da Estratégia BIM BR."
+
+    - Indivíduo:
+        nome: F1
+        classe: BIMBR.Fase
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Fase do Sistema Nacional IDS da Estratégia BIM BR."
+
+    - Indivíduo:
+        nome: F2
+        classe: BIMBR.Fase
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Fase do Sistema Nacional IDS da Estratégia BIM BR."
+
+    - Indivíduo:
+        nome: F3
+        classe: BIMBR.Fase
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Fase do Sistema Nacional IDS da Estratégia BIM BR."
+
+    - Indivíduo:
+        nome: F4
+        classe: BIMBR.Fase
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Fase do Sistema Nacional IDS da Estratégia BIM BR."
+
+    - Indivíduo:
+        nome: F5
+        classe: BIMBR.Fase
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Fase do Sistema Nacional IDS da Estratégia BIM BR."
+
+    - Indivíduo:
+        nome: F6
+        classe: BIMBR.Fase
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Fase do Sistema Nacional IDS da Estratégia BIM BR."
+
+    - Indivíduo:
+        nome: F7
+        classe: BIMBR.Fase
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Fase do Sistema Nacional IDS da Estratégia BIM BR."
+
+    - Indivíduo:
+        nome: Projeto
+        classe: BIMBR.Objeto
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Projeto"
+
+    - Indivíduo:
+        nome: Terreno
+        classe: BIMBR.Objeto
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Terreno"
+
+    - Indivíduo:
+        nome: Edifício
+        classe: BIMBR.Objeto
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Edificação"
+
+    - Indivíduo:
+        nome: Pavimento
+        classe: BIMBR.Objeto
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Pavimento"
+
+    - Indivíduo:
+        nome: Pare_Ved
+        classe: BIMBR.Objeto
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Parede de vedação"
+
+    - Indivíduo:
+        nome: Ambi
+        classe: BIMBR.Objeto
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Ambiente"
+
+    - Indivíduo:
+        nome: Porta
+        classe: BIMBR.Objeto
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Porta"
+
+    - Indivíduo:
+        nome: Janela
+        classe: BIMBR.Objeto
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Janela"
+
+    - Indivíduo:
+        nome: Piso_Aca
+        classe: BIMBR.Objeto
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Revestimento de piso"
+
+    - Indivíduo:
+        nome: Forro
+        classe: BIMBR.Objeto
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Forro"
+
+    - Indivíduo:
+        nome: Pare_Aca
+        classe: BIMBR.Objeto
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Revestimento de parede"
+
+    - Indivíduo:
+        nome: Cobertura
+        classe: BIMBR.Objeto
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Cobertura / telhado"
+
+    - Indivíduo:
+        nome: Escada
+        classe: BIMBR.Objeto
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Escada"
+
+    - Indivíduo:
+        nome: Rampa
+        classe: BIMBR.Objeto
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Rampa"
+
+    - Indivíduo:
+        nome: GuardaCorpo
+        classe: BIMBR.Objeto
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Guarda-corpo / corrimão"
+
+    - Indivíduo:
+        nome: Equi_San
+        classe: BIMBR.Objeto
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Aparelho sanitário"
+
+    - Indivíduo:
+        nome: Estr_Fund
+        classe: BIMBR.Objeto
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Fundação direta (sapata, bloco, radier)"
+
+    - Indivíduo:
+        nome: Estr_Esta
+        classe: BIMBR.Objeto
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Estaca"
+
+    - Indivíduo:
+        nome: Estr_Pila
+        classe: BIMBR.Objeto
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Pilar"
+
+    - Indivíduo:
+        nome: Estr_Viga
+        classe: BIMBR.Objeto
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Viga"
+
+    - Indivíduo:
+        nome: Estr_Laje
+        classe: BIMBR.Objeto
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Laje"
+
+    - Indivíduo:
+        nome: Estr_Pare
+        classe: BIMBR.Objeto
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Parede estrutural"
+
+    - Indivíduo:
+        nome: Estr_Arma
+        classe: BIMBR.Objeto
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Armadura"
+
+    - Indivíduo:
+        nome: Hid_Tubo
+        classe: BIMBR.Objeto
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Tubulação de água"
+
+    - Indivíduo:
+        nome: Hid_Conexão
+        classe: BIMBR.Objeto
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Conexão hidráulica"
+
+    - Indivíduo:
+        nome: Hid_Registro
+        classe: BIMBR.Objeto
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Registro / válvula"
+
+    - Indivíduo:
+        nome: Hid_Reserva
+        classe: BIMBR.Objeto
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Reservatório"
+
+    - Indivíduo:
+        nome: Esg_Tubo
+        classe: BIMBR.Objeto
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Tubulação de esgoto / pluvial"
+
+    - Indivíduo:
+        nome: Esg_Caixa
+        classe: BIMBR.Objeto
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Caixa de inspeção / gordura / passagem"
+
+    - Indivíduo:
+        nome: Ele_Quadro
+        classe: BIMBR.Objeto
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Quadro de distribuição"
+
+    - Indivíduo:
+        nome: Ele_Disjuntor
+        classe: BIMBR.Objeto
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Disjuntor / dispositivo de proteção"
+
+    - Indivíduo:
+        nome: Ele_Eletroduto
+        classe: BIMBR.Objeto
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Eletroduto / eletrocalha"
+
+    - Indivíduo:
+        nome: Ele_Circuito
+        classe: BIMBR.Objeto
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Circuito / condutor"
+
+    - Indivíduo:
+        nome: Ele_Tomada
+        classe: BIMBR.Objeto
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Tomada"
+
+    - Indivíduo:
+        nome: Ele_Interruptor
+        classe: BIMBR.Objeto
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Interruptor"
+
+    - Indivíduo:
+        nome: Ele_Luminária
+        classe: BIMBR.Objeto
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Luminária"
+
+    - Indivíduo:
+        nome: AVAC_Equipo
+        classe: BIMBR.Objeto
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Equipamento de climatização"
+
+    - Indivíduo:
+        nome: AVAC_Duto
+        classe: BIMBR.Objeto
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Duto de ar"
+
+    - Indivíduo:
+        nome: AVAC_Difusor
+        classe: BIMBR.Objeto
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Difusor / grelha"
+
+    - Indivíduo:
+        nome: Inc_Hidrante
+        classe: BIMBR.Objeto
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Hidrante / extintor"
+
+    - Indivíduo:
+        nome: Inc_Detetor
+        classe: BIMBR.Objeto
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Detector / alarme / sinalização de emergência"
+
+    - Indivíduo:
+        nome: SPDA
+        classe: BIMBR.Objeto
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "SPDA (captação, descida, aterramento)"
+
+    - Indivíduo:
+        nome: C-01
+        classe: BIMBR.ID
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Código identificador do Sistema Nacional IDS da Estratégia BIM BR."
+
+    - Indivíduo:
+        nome: A-01
+        classe: BIMBR.ID
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Código identificador do Sistema Nacional IDS da Estratégia BIM BR."
+
+    - Indivíduo:
+        nome: A-02
+        classe: BIMBR.ID
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Código identificador do Sistema Nacional IDS da Estratégia BIM BR."
+
+    - Indivíduo:
+        nome: A-03
+        classe: BIMBR.ID
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Código identificador do Sistema Nacional IDS da Estratégia BIM BR."
+
+    - Indivíduo:
+        nome: A-04
+        classe: BIMBR.ID
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Código identificador do Sistema Nacional IDS da Estratégia BIM BR."
+
+    - Indivíduo:
+        nome: A-05
+        classe: BIMBR.ID
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Código identificador do Sistema Nacional IDS da Estratégia BIM BR."
+
+    - Indivíduo:
+        nome: A-06
+        classe: BIMBR.ID
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Código identificador do Sistema Nacional IDS da Estratégia BIM BR."
+
+    - Indivíduo:
+        nome: A-07
+        classe: BIMBR.ID
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Código identificador do Sistema Nacional IDS da Estratégia BIM BR."
+
+    - Indivíduo:
+        nome: A-08
+        classe: BIMBR.ID
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Código identificador do Sistema Nacional IDS da Estratégia BIM BR."
+
+    - Indivíduo:
+        nome: A-09
+        classe: BIMBR.ID
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Código identificador do Sistema Nacional IDS da Estratégia BIM BR."
+
+    - Indivíduo:
+        nome: A-10
+        classe: BIMBR.ID
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Código identificador do Sistema Nacional IDS da Estratégia BIM BR."
+
+    - Indivíduo:
+        nome: A-11
+        classe: BIMBR.ID
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Código identificador do Sistema Nacional IDS da Estratégia BIM BR."
+
+    - Indivíduo:
+        nome: C-02
+        classe: BIMBR.ID
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Código identificador do Sistema Nacional IDS da Estratégia BIM BR."
+
+    - Indivíduo:
+        nome: C-03
+        classe: BIMBR.ID
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Código identificador do Sistema Nacional IDS da Estratégia BIM BR."
+
+    - Indivíduo:
+        nome: C-04
+        classe: BIMBR.ID
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Código identificador do Sistema Nacional IDS da Estratégia BIM BR."
+
+    - Indivíduo:
+        nome: C-05
+        classe: BIMBR.ID
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Código identificador do Sistema Nacional IDS da Estratégia BIM BR."
+
+    - Indivíduo:
+        nome: E-01
+        classe: BIMBR.ID
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Código identificador do Sistema Nacional IDS da Estratégia BIM BR."
+
+    - Indivíduo:
+        nome: E-02
+        classe: BIMBR.ID
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Código identificador do Sistema Nacional IDS da Estratégia BIM BR."
+
+    - Indivíduo:
+        nome: E-03
+        classe: BIMBR.ID
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Código identificador do Sistema Nacional IDS da Estratégia BIM BR."
+
+    - Indivíduo:
+        nome: E-04
+        classe: BIMBR.ID
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Código identificador do Sistema Nacional IDS da Estratégia BIM BR."
+
+    - Indivíduo:
+        nome: E-05
+        classe: BIMBR.ID
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Código identificador do Sistema Nacional IDS da Estratégia BIM BR."
+
+    - Indivíduo:
+        nome: E-06
+        classe: BIMBR.ID
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Código identificador do Sistema Nacional IDS da Estratégia BIM BR."
+
+    - Indivíduo:
+        nome: E-07
+        classe: BIMBR.ID
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Código identificador do Sistema Nacional IDS da Estratégia BIM BR."
+
+    - Indivíduo:
+        nome: I-01
+        classe: BIMBR.ID
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Código identificador do Sistema Nacional IDS da Estratégia BIM BR."
+
+    - Indivíduo:
+        nome: I-02
+        classe: BIMBR.ID
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Código identificador do Sistema Nacional IDS da Estratégia BIM BR."
+
+    - Indivíduo:
+        nome: I-03
+        classe: BIMBR.ID
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Código identificador do Sistema Nacional IDS da Estratégia BIM BR."
+
+    - Indivíduo:
+        nome: I-04
+        classe: BIMBR.ID
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Código identificador do Sistema Nacional IDS da Estratégia BIM BR."
+
+    - Indivíduo:
+        nome: I-05
+        classe: BIMBR.ID
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Código identificador do Sistema Nacional IDS da Estratégia BIM BR."
+
+    - Indivíduo:
+        nome: I-06
+        classe: BIMBR.ID
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Código identificador do Sistema Nacional IDS da Estratégia BIM BR."
+
+    - Indivíduo:
+        nome: I-07
+        classe: BIMBR.ID
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Código identificador do Sistema Nacional IDS da Estratégia BIM BR."
+
+    - Indivíduo:
+        nome: I-08
+        classe: BIMBR.ID
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Código identificador do Sistema Nacional IDS da Estratégia BIM BR."
+
+    - Indivíduo:
+        nome: I-09
+        classe: BIMBR.ID
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Código identificador do Sistema Nacional IDS da Estratégia BIM BR."
+
+    - Indivíduo:
+        nome: I-10
+        classe: BIMBR.ID
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Código identificador do Sistema Nacional IDS da Estratégia BIM BR."
+
+    - Indivíduo:
+        nome: I-11
+        classe: BIMBR.ID
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Código identificador do Sistema Nacional IDS da Estratégia BIM BR."
+
+    - Indivíduo:
+        nome: I-12
+        classe: BIMBR.ID
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Código identificador do Sistema Nacional IDS da Estratégia BIM BR."
+
+    - Indivíduo:
+        nome: I-13
+        classe: BIMBR.ID
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Código identificador do Sistema Nacional IDS da Estratégia BIM BR."
+
+    - Indivíduo:
+        nome: I-14
+        classe: BIMBR.ID
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Código identificador do Sistema Nacional IDS da Estratégia BIM BR."
+
+    - Indivíduo:
+        nome: I-15
+        classe: BIMBR.ID
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Código identificador do Sistema Nacional IDS da Estratégia BIM BR."
+
+    - Indivíduo:
+        nome: I-16
+        classe: BIMBR.ID
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Código identificador do Sistema Nacional IDS da Estratégia BIM BR."
+
+    - Indivíduo:
+        nome: I-17
+        classe: BIMBR.ID
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Código identificador do Sistema Nacional IDS da Estratégia BIM BR."
+
+    - Indivíduo:
+        nome: I-18
+        classe: BIMBR.ID
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Código identificador do Sistema Nacional IDS da Estratégia BIM BR."
+
+    - Indivíduo:
+        nome: I-19
+        classe: BIMBR.ID
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Código identificador do Sistema Nacional IDS da Estratégia BIM BR."
+
+    - Indivíduo:
+        nome: IDS_EAP
+        classe: BIMBR.Tratamento
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Forma de tratamento da informação do Sistema Nacional IDS da Estratégia BIM BR."
+          descrição: "IDS complementar EAP"
+
+    - Indivíduo:
+        nome: IDS_CEX
+        classe: BIMBR.Tratamento
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Forma de tratamento da informação do Sistema Nacional IDS da Estratégia BIM BR."
+          descrição: "IDS complementar Execução"
+
+    - Indivíduo:
+        nome: IDS_F0
+        classe: BIMBR.Tratamento
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Forma de tratamento da informação do Sistema Nacional IDS da Estratégia BIM BR."
+          descrição: "IDS F0"
+
+    - Indivíduo:
+        nome: IDS_F1
+        classe: BIMBR.Tratamento
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Forma de tratamento da informação do Sistema Nacional IDS da Estratégia BIM BR."
+          descrição: "IDS F1"
+
+    - Indivíduo:
+        nome: IDS_F2
+        classe: BIMBR.Tratamento
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Forma de tratamento da informação do Sistema Nacional IDS da Estratégia BIM BR."
+          descrição: "IDS F2"
+
+    - Indivíduo:
+        nome: IDS_F3
+        classe: BIMBR.Tratamento
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Forma de tratamento da informação do Sistema Nacional IDS da Estratégia BIM BR."
+          descrição: "IDS F3"
+
+    - Indivíduo:
+        nome: IDS_F4
+        classe: BIMBR.Tratamento
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Forma de tratamento da informação do Sistema Nacional IDS da Estratégia BIM BR."
+          descrição: "IDS F4"
+
+    - Indivíduo:
+        nome: IDS_F5
+        classe: BIMBR.Tratamento
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Forma de tratamento da informação do Sistema Nacional IDS da Estratégia BIM BR."
+          descrição: "IDS F5"
+
+    - Indivíduo:
+        nome: IDS_F6
+        classe: BIMBR.Tratamento
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Forma de tratamento da informação do Sistema Nacional IDS da Estratégia BIM BR."
+          descrição: "IDS F6"
+
+    - Indivíduo:
+        nome: IDS_F7
+        classe: BIMBR.Tratamento
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Forma de tratamento da informação do Sistema Nacional IDS da Estratégia BIM BR."
+          descrição: "IDS F7"
+
+    - Indivíduo:
+        nome: Esquema
+        classe: BIMBR.Tratamento
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Forma de tratamento da informação do Sistema Nacional IDS da Estratégia BIM BR."
+          descrição: "Inerente ao esquema"
+
+    - Indivíduo:
+        nome: Verificação_G
+        classe: BIMBR.Tratamento
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Forma de tratamento da informação do Sistema Nacional IDS da Estratégia BIM BR."
+          descrição: "Verificação G"
+
+    - Indivíduo:
+        nome: Verificação_T
+        classe: BIMBR.Tratamento
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Forma de tratamento da informação do Sistema Nacional IDS da Estratégia BIM BR."
+          descrição: "Verificação T"
+
+    - Indivíduo:
+        nome: Gr_01
+        classe: BIMBR.Grupo
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Atores"
+
+    - Indivíduo:
+        nome: Gr_02
+        classe: BIMBR.Grupo
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Atributo"
+
+    - Indivíduo:
+        nome: Gr_03
+        classe: BIMBR.Grupo
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Atributos"
+
+    - Indivíduo:
+        nome: Gr_04
+        classe: BIMBR.Grupo
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Classificação"
+
+    - Indivíduo:
+        nome: Gr_05
+        classe: BIMBR.Grupo
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Contenção"
+
+    - Indivíduo:
+        nome: Gr_06
+        classe: BIMBR.Grupo
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Documento"
+
+    - Indivíduo:
+        nome: Gr_07
+        classe: BIMBR.Grupo
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Endereço"
+
+    - Indivíduo:
+        nome: Gr_08
+        classe: BIMBR.Grupo
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Geometria"
+
+    - Indivíduo:
+        nome: Gr_09
+        classe: BIMBR.Grupo
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Georreferenciamento"
+
+    - Indivíduo:
+        nome: Gr_10
+        classe: BIMBR.Grupo
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Intervenção"
+
+    - Indivíduo:
+        nome: Gr_11
+        classe: BIMBR.Grupo
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Material"
+
+    - Indivíduo:
+        nome: Gr_12
+        classe: BIMBR.Grupo
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Sistema"
+
+    - Indivíduo:
+        nome: Gr_13
+        classe: BIMBR.Grupo
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Tipo de ambiente"
+
+    - Indivíduo:
+        nome: Gr_14
+        classe: BIMBR.Grupo
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Tipo"
+
+    - Indivíduo:
+        nome: Gr_15
+        classe: BIMBR.Grupo
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Unidades"
+
+    - Indivíduo:
+        nome: Gr_16
+        classe: BIMBR.Grupo
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "[Pset da contratação]"
+
+    - Indivíduo:
+        nome: Gr_17
+        classe: BIMBR.Grupo
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Pset_BeamCommon"
+
+    - Indivíduo:
+        nome: Gr_18
+        classe: BIMBR.Grupo
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Pset_BuildingCommon"
+
+    - Indivíduo:
+        nome: Gr_19
+        classe: BIMBR.Grupo
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Pset_CableCarrierSegmentTypeConduitSegment"
+
+    - Indivíduo:
+        nome: Gr_20
+        classe: BIMBR.Grupo
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Pset_ColumnCommon"
+
+    - Indivíduo:
+        nome: Gr_21
+        classe: BIMBR.Grupo
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Pset_CoveringCommon"
+
+    - Indivíduo:
+        nome: Gr_22
+        classe: BIMBR.Grupo
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Pset_DoorCommon"
+
+    - Indivíduo:
+        nome: Gr_23
+        classe: BIMBR.Grupo
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Pset_DuctSegmentTypeCommon"
+
+    - Indivíduo:
+        nome: Gr_24
+        classe: BIMBR.Grupo
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Pset_ElectricDistributionBoardTypeCommon"
+
+    - Indivíduo:
+        nome: Gr_25
+        classe: BIMBR.Grupo
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Pset_FootingCommon"
+
+    - Indivíduo:
+        nome: Gr_26
+        classe: BIMBR.Grupo
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Pset_LightFixtureTypeCommon"
+
+    - Indivíduo:
+        nome: Gr_27
+        classe: BIMBR.Grupo
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Pset_OutletTypeCommon"
+
+    - Indivíduo:
+        nome: Gr_28
+        classe: BIMBR.Grupo
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Pset_PileCommon"
+
+    - Indivíduo:
+        nome: Gr_29
+        classe: BIMBR.Grupo
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Pset_PipeSegmentTypeCommon"
+
+    - Indivíduo:
+        nome: Gr_30
+        classe: BIMBR.Grupo
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Pset_RailingCommon"
+
+    - Indivíduo:
+        nome: Gr_31
+        classe: BIMBR.Grupo
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Pset_RampCommon"
+
+    - Indivíduo:
+        nome: Gr_32
+        classe: BIMBR.Grupo
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Pset_RoofCommon"
+
+    - Indivíduo:
+        nome: Gr_33
+        classe: BIMBR.Grupo
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Pset_SlabCommon"
+
+    - Indivíduo:
+        nome: Gr_34
+        classe: BIMBR.Grupo
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Pset_StairCommon"
+
+    - Indivíduo:
+        nome: Gr_35
+        classe: BIMBR.Grupo
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Pset_SwitchingDeviceTypeCommon"
+
+    - Indivíduo:
+        nome: Gr_36
+        classe: BIMBR.Grupo
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Pset_TankTypeCommon"
+
+    - Indivíduo:
+        nome: Gr_37
+        classe: BIMBR.Grupo
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Pset_ValveTypeCommon"
+
+    - Indivíduo:
+        nome: Gr_38
+        classe: BIMBR.Grupo
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Pset_WallCommon"
+
+    - Indivíduo:
+        nome: Gr_39
+        classe: BIMBR.Grupo
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Pset_WindowCommon"
+
+    - Indivíduo:
+        nome: Gr_40
+        classe: BIMBR.Grupo
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Qto_BeamBaseQuantities"
+
+    - Indivíduo:
+        nome: Gr_41
+        classe: BIMBR.Grupo
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Qto_CableCarrierSegmentBaseQuantities"
+
+    - Indivíduo:
+        nome: Gr_42
+        classe: BIMBR.Grupo
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Qto_ColumnBaseQuantities"
+
+    - Indivíduo:
+        nome: Gr_43
+        classe: BIMBR.Grupo
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Qto_CoveringBaseQuantities"
+
+    - Indivíduo:
+        nome: Gr_44
+        classe: BIMBR.Grupo
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Qto_DoorBaseQuantities"
+
+    - Indivíduo:
+        nome: Gr_45
+        classe: BIMBR.Grupo
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Qto_DuctSegmentBaseQuantities"
+
+    - Indivíduo:
+        nome: Gr_46
+        classe: BIMBR.Grupo
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Qto_FootingBaseQuantities"
+
+    - Indivíduo:
+        nome: Gr_47
+        classe: BIMBR.Grupo
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Qto_PileBaseQuantities"
+
+    - Indivíduo:
+        nome: Gr_48
+        classe: BIMBR.Grupo
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Qto_PipeSegmentBaseQuantities"
+
+    - Indivíduo:
+        nome: Gr_49
+        classe: BIMBR.Grupo
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Qto_RailingBaseQuantities"
+
+    - Indivíduo:
+        nome: Gr_50
+        classe: BIMBR.Grupo
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Qto_RoofBaseQuantities"
+
+    - Indivíduo:
+        nome: Gr_51
+        classe: BIMBR.Grupo
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Qto_SlabBaseQuantities"
+
+    - Indivíduo:
+        nome: Gr_52
+        classe: BIMBR.Grupo
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Qto_SpaceBaseQuantities"
+
+    - Indivíduo:
+        nome: Gr_53
+        classe: BIMBR.Grupo
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Qto_WallBaseQuantities"
+
+    - Indivíduo:
+        nome: Gr_54
+        classe: BIMBR.Grupo
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Qto_WindowBaseQuantities"
+
+    - Indivíduo:
+        nome: Item_01
+        classe: BIMBR.Item
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "IfcActor — partes requerente e fornecedora líder (CNPJ); gestor, fiscal e responsável técnico quando designados (matrícula ou registro)"
+
+    - Indivíduo:
+        nome: Item_02
+        classe: BIMBR.Item
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Name — código do empreendimento"
+
+    - Indivíduo:
+        nome: Item_03
+        classe: BIMBR.Item
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "LongName — nome do empreendimento"
+
+    - Indivíduo:
+        nome: Item_04
+        classe: BIMBR.Item
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Phase — nome da fase (lista F0–F7 da ficha)"
+
+    - Indivíduo:
+        nome: Item_05
+        classe: BIMBR.Item
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Name"
+
+    - Indivíduo:
+        nome: Item_06
+        classe: BIMBR.Item
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "LongName — nome da edificação ou do conjunto de blocos"
+
+    - Indivíduo:
+        nome: Item_07
+        classe: BIMBR.Item
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Name — convenção da ficha"
+
+    - Indivíduo:
+        nome: Item_08
+        classe: BIMBR.Item
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Elevation — cota real"
+
+    - Indivíduo:
+        nome: Item_09
+        classe: BIMBR.Item
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "GlobalId"
+
+    - Indivíduo:
+        nome: Item_10
+        classe: BIMBR.Item
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "PredefinedType"
+
+    - Indivíduo:
+        nome: Item_11
+        classe: BIMBR.Item
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Name — identificação do quadro (QD-nn)"
+
+    - Indivíduo:
+        nome: Item_12
+        classe: BIMBR.Item
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Name — identificador único do ambiente (número da planta)"
+
+    - Indivíduo:
+        nome: Item_13
+        classe: BIMBR.Item
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "LongName — denominação"
+
+    - Indivíduo:
+        nome: Item_14
+        classe: BIMBR.Item
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "ElevationOfRefHeight"
+
+    - Indivíduo:
+        nome: Item_15
+        classe: BIMBR.Item
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "NominalDiameter"
+
+    - Indivíduo:
+        nome: Item_16
+        classe: BIMBR.Item
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "RefLatitude, RefLongitude, RefElevation — SIRGAS 2000"
+
+    - Indivíduo:
+        nome: Item_17
+        classe: BIMBR.Item
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
+
+    - Indivíduo:
+        nome: Item_18
+        classe: BIMBR.Item
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "IfcClassificationReference — sistema declarado na ficha (tabela de tipos de edificação)"
+
+    - Indivíduo:
+        nome: Item_19
+        classe: BIMBR.Item
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "IfcClassificationReference — sistema declarado na ficha (tabela de espaços)"
+
+    - Indivíduo:
+        nome: Item_20
+        classe: BIMBR.Item
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
+
+    - Indivíduo:
+        nome: Item_21
+        classe: BIMBR.Item
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "IfcDocumentInformation — instrumento contratual (tipo e número) e ART/RRT (número)"
+
+    - Indivíduo:
+        nome: Item_22
+        classe: BIMBR.Item
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Endereço do empreendimento (país, UF, município, CEP, logradouro) — no IFC4, SiteAddress (IfcPostalAddress); no IFC4X3_ADD2, Pset_Address"
+
+    - Indivíduo:
+        nome: Item_23
+        classe: BIMBR.Item
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "G·3D·A"
+
+    - Indivíduo:
+        nome: Item_24
+        classe: BIMBR.Item
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "S·3D·R"
+
+    - Indivíduo:
+        nome: Item_25
+        classe: BIMBR.Item
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "G·3D·R"
+
+    - Indivíduo:
+        nome: Item_26
+        classe: BIMBR.Item
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "E·3D·A"
+
+    - Indivíduo:
+        nome: Item_27
+        classe: BIMBR.Item
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "IfcMapConversion / IfcProjectedCRS — EPSG da zona UTM"
+
+    - Indivíduo:
+        nome: Item_28
+        classe: BIMBR.Item
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Pset_ProjectCommon.ProjectType — tipo de intervenção (só no IFC4X3_ADD2)"
+
+    - Indivíduo:
+        nome: Item_29
+        classe: BIMBR.Item
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "IfcMaterialLayerSet — camadas"
+
+    - Indivíduo:
+        nome: Item_30
+        classe: BIMBR.Item
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "IfcMaterial — classe do concreto"
+
+    - Indivíduo:
+        nome: Item_31
+        classe: BIMBR.Item
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "IfcMaterial — classe do concreto / aço"
+
+    - Indivíduo:
+        nome: Item_32
+        classe: BIMBR.Item
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "IfcMaterial — classe do concreto / bloco estrutural"
+
+    - Indivíduo:
+        nome: Item_33
+        classe: BIMBR.Item
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "IfcMaterial"
+
+    - Indivíduo:
+        nome: Item_34
+        classe: BIMBR.Item
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "IfcSystem / IfcDistributionSystem — pertencimento"
+
+    - Indivíduo:
+        nome: Item_35
+        classe: BIMBR.Item
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "IfcDistributionSystem — esgoto, ventilação, pluvial"
+
+    - Indivíduo:
+        nome: Item_36
+        classe: BIMBR.Item
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "IfcDistributionSystem — circuito e quadro de origem"
+
+    - Indivíduo:
+        nome: Item_37
+        classe: BIMBR.Item
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "IfcDistributionSystem — circuito"
+
+    - Indivíduo:
+        nome: Item_38
+        classe: BIMBR.Item
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "IfcDistributionSystem — SPDA"
+
+    - Indivíduo:
+        nome: Item_39
+        classe: BIMBR.Item
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "ObjectType ou propriedade declarada na ficha (A3.06) — código de catálogo do tipo de ambiente (programa de necessidades)"
+
+    - Indivíduo:
+        nome: Item_40
+        classe: BIMBR.Item
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "IfcDoorType — Name do tipo"
+
+    - Indivíduo:
+        nome: Item_41
+        classe: BIMBR.Item
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "IfcWindowType — Name do tipo"
+
+    - Indivíduo:
+        nome: Item_42
+        classe: BIMBR.Item
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "IfcSanitaryTerminalType — Name do tipo"
+
+    - Indivíduo:
+        nome: Item_43
+        classe: BIMBR.Item
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "IfcDistributionChamberElementType — Name do tipo"
+
+    - Indivíduo:
+        nome: Item_44
+        classe: BIMBR.Item
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "IfcLightFixtureType — Name do tipo"
+
+    - Indivíduo:
+        nome: Item_45
+        classe: BIMBR.Item
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "IfcUnitaryEquipmentType — Name do tipo (capacidade)"
+
+    - Indivíduo:
+        nome: Item_46
+        classe: BIMBR.Item
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "IfcAirTerminalType — Name do tipo"
+
+    - Indivíduo:
+        nome: Item_47
+        classe: BIMBR.Item
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "IfcFireSuppressionTerminalType — Name do tipo"
+
+    - Indivíduo:
+        nome: Item_48
+        classe: BIMBR.Item
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "IfcPipeFittingType — Name do tipo (diâmetro nominal no nome do tipo)"
+
+    - Indivíduo:
+        nome: Item_49
+        classe: BIMBR.Item
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "IfcProtectiveDeviceType — Name do tipo (corrente nominal)"
+
+    - Indivíduo:
+        nome: Item_50
+        classe: BIMBR.Item
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "IfcSensorType / IfcAlarmType — Name do tipo"
+
+    - Indivíduo:
+        nome: Item_51
+        classe: BIMBR.Item
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "IfcUnitAssignment — SI (m, m², m³)"
+
+    - Indivíduo:
+        nome: Item_52
+        classe: BIMBR.Item
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "IdentificadorCIPI"
+
+    - Indivíduo:
+        nome: Item_53
+        classe: BIMBR.Item
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "CodigoEAP"
+
+    - Indivíduo:
+        nome: Item_54
+        classe: BIMBR.Item
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "StatusExecucao"
+
+    - Indivíduo:
+        nome: Item_55
+        classe: BIMBR.Item
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "DataConclusao"
+
+    - Indivíduo:
+        nome: Item_56
+        classe: BIMBR.Item
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "LoadBearing"
+
+    - Indivíduo:
+        nome: Item_57
+        classe: BIMBR.Item
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Span"
+
+    - Indivíduo:
+        nome: Item_58
+        classe: BIMBR.Item
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "OccupancyType — uso da edificação"
+
+    - Indivíduo:
+        nome: Item_59
+        classe: BIMBR.Item
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "NominalWidth"
+
+    - Indivíduo:
+        nome: Item_60
+        classe: BIMBR.Item
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "IsExternal"
+
+    - Indivíduo:
+        nome: Item_61
+        classe: BIMBR.Item
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Finish"
+
+    - Indivíduo:
+        nome: Item_62
+        classe: BIMBR.Item
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "HandicapAccessible"
+
+    - Indivíduo:
+        nome: Item_63
+        classe: BIMBR.Item
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "FireExit"
+
+    - Indivíduo:
+        nome: Item_64
+        classe: BIMBR.Item
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "NominalDiameterOrWidth"
+
+    - Indivíduo:
+        nome: Item_65
+        classe: BIMBR.Item
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Reference"
+
+    - Indivíduo:
+        nome: Item_66
+        classe: BIMBR.Item
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "TotalWattage"
+
+    - Indivíduo:
+        nome: Item_67
+        classe: BIMBR.Item
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "NumberOfSockets"
+
+    - Indivíduo:
+        nome: Item_68
+        classe: BIMBR.Item
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Height"
+
+    - Indivíduo:
+        nome: Item_69
+        classe: BIMBR.Item
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "RequiredSlope"
+
+    - Indivíduo:
+        nome: Item_70
+        classe: BIMBR.Item
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "NumberOfRiser"
+
+    - Indivíduo:
+        nome: Item_71
+        classe: BIMBR.Item
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "RiserHeight"
+
+    - Indivíduo:
+        nome: Item_72
+        classe: BIMBR.Item
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "TreadLength"
+
+    - Indivíduo:
+        nome: Item_73
+        classe: BIMBR.Item
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "NumberOfGangs"
+
+    - Indivíduo:
+        nome: Item_74
+        classe: BIMBR.Item
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "NominalCapacity"
+
+    - Indivíduo:
+        nome: Item_75
+        classe: BIMBR.Item
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Size"
+
+    - Indivíduo:
+        nome: Item_76
+        classe: BIMBR.Item
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Length"
+
+    - Indivíduo:
+        nome: Item_77
+        classe: BIMBR.Item
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "CrossSectionArea"
+
+    - Indivíduo:
+        nome: Item_78
+        classe: BIMBR.Item
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "GrossVolume"
+
+    - Indivíduo:
+        nome: Item_79
+        classe: BIMBR.Item
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "NetArea"
+
+    - Indivíduo:
+        nome: Item_80
+        classe: BIMBR.Item
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Width"
+
+    - Indivíduo:
+        nome: Item_81
+        classe: BIMBR.Item
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "ProjectedArea"
+
+    - Indivíduo:
+        nome: Item_82
+        classe: BIMBR.Item
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Depth"
+
+    - Indivíduo:
+        nome: Item_83
+        classe: BIMBR.Item
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "NetFloorArea"
+
+    - Indivíduo:
+        nome: Item_84
+        classe: BIMBR.Item
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "NetVolume"
+
+    - Indivíduo:
+        nome: Item_85
+        classe: BIMBR.Item
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "NetSideArea"
+
+    - Indivíduo:
+        nome: Item_86
+        classe: BIMBR.Item
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Area"
+
+    - Indivíduo:
+        nome: Detalhe_01
+        classe: BIMBR.Detalhe
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Atores e identificadores conferidos na análise técnica."
+
+    - Indivíduo:
+        nome: Detalhe_02
+        classe: BIMBR.Detalhe
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Atributo exigido (presença)."
+
+    - Indivíduo:
+        nome: Detalhe_03
+        classe: BIMBR.Detalhe
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "GlobalId é obrigatório no IFC; estabilidade entre revisões é verificada por comparação (verificação T)."
+
+    - Indivíduo:
+        nome: Detalhe_04
+        classe: BIMBR.Detalhe
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Atributo com regra textual."
+
+    - Indivíduo:
+        nome: Detalhe_05
+        classe: BIMBR.Detalhe
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Presença de classificação exigida; sistema declarado na ficha e fases do Apêndice C (RQ-6.12); código da tabela de correspondência, admitido o nível superior quando o sistema não detalhar (RQ-6.13), conferidos pela parte requerente ou por IDS próprio do órgão."
+
+    - Indivíduo:
+        nome: Detalhe_06
+        classe: BIMBR.Detalhe
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "partOf IfcBuildingStorey."
+
+    - Indivíduo:
+        nome: Detalhe_07
+        classe: BIMBR.Detalhe
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Item não computável por IDS 1.0 ((documento))."
+
+    - Indivíduo:
+        nome: Detalhe_08
+        classe: BIMBR.Detalhe
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "IFC4: atributo SiteAddress exigido (presença). IFC4X3_ADD2: propriedades Country, Region, Town, PostalCode e AddressLines do Pset_Address exigidas (presença), porque o esquema tornou obsoleto o IfcPostalAddress. Conteúdo do endereço na verificação T."
+
+    - Indivíduo:
+        nome: Detalhe_09
+        classe: BIMBR.Detalhe
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Informação geométrica — verificação de coordenação/inspeção, não IDS."
+
+    - Indivíduo:
+        nome: Detalhe_10
+        classe: BIMBR.Detalhe
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Item não computável por IDS 1.0 ((georreferenciamento))."
+
+    - Indivíduo:
+        nome: Detalhe_11
+        classe: BIMBR.Detalhe
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Pset_ProjectCommon.ProjectType só existe no IFC4X3_ADD2; conferido na análise técnica."
+
+    - Indivíduo:
+        nome: Detalhe_12
+        classe: BIMBR.Detalhe
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Presença de material; composição verificada na verificação T."
+
+    - Indivíduo:
+        nome: Detalhe_13
+        classe: BIMBR.Detalhe
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "partOf IfcDistributionSystem (IfcRelAssignsToGroup)."
+
+    - Indivíduo:
+        nome: Detalhe_14
+        classe: BIMBR.Detalhe
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "O IDS 1.0 não distingue os elementos do SPDA dos demais IfcCableSegment e IfcJunctionBox; o pertencimento ao sistema de SPDA é conferido na análise técnica."
+
+    - Indivíduo:
+        nome: Detalhe_15
+        classe: BIMBR.Detalhe
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Código do tipo de ambiente em ObjectType ou em propriedade do órgão (RQ-6.11); local declarado na ficha, conferência técnica."
+
+    - Indivíduo:
+        nome: Detalhe_16
+        classe: BIMBR.Detalhe
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Name do tipo conferido no quadro de esquadrias/equipamentos; IDS 1.0 não expressa exigência de tipo com nome livre de forma útil."
+
+    - Indivíduo:
+        nome: Detalhe_17
+        classe: BIMBR.Detalhe
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Item não computável por IDS 1.0 ((unidades))."
+
+    - Indivíduo:
+        nome: Detalhe_18
+        classe: BIMBR.Detalhe
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Opcional — só quando houver cadastro. Conjunto de propriedades aceito por padrão (qualquer nome próprio; não deve usar o prefixo Pset_, reservado ao esquema); o órgão fixa o nome ao adotar o IDS."
+
+    - Indivíduo:
+        nome: Detalhe_19
+        classe: BIMBR.Detalhe
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
+
+    - Indivíduo:
+        nome: Detalhe_20
+        classe: BIMBR.Detalhe
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
+
+    - Indivíduo:
+        nome: Detalhe_21
+        classe: BIMBR.Detalhe
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Propriedade Pset_BeamCommon.LoadBearing (IFCBOOLEAN)."
+
+    - Indivíduo:
+        nome: Detalhe_22
+        classe: BIMBR.Detalhe
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Propriedade Pset_BeamCommon.Span (IFCPOSITIVELENGTHMEASURE)."
+
+    - Indivíduo:
+        nome: Detalhe_23
+        classe: BIMBR.Detalhe
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Propriedade Pset_BuildingCommon.OccupancyType (IFCLABEL)."
+
+    - Indivíduo:
+        nome: Detalhe_24
+        classe: BIMBR.Detalhe
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Propriedade Pset_CableCarrierSegmentTypeConduitSegment.NominalWidth (IFCPOSITIVELENGTHMEASURE). No IFC4X3_ADD2: Pset_CableCarrierSegmentTypeConduitSegment.NominalWidth (IFCNONNEGATIVELENGTHMEASURE). Exigida só do tipo predefinido CONDUITSEGMENT, em especificação própria."
+
+    - Indivíduo:
+        nome: Detalhe_25
+        classe: BIMBR.Detalhe
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Propriedade Pset_ColumnCommon.LoadBearing (IFCBOOLEAN)."
+
+    - Indivíduo:
+        nome: Detalhe_26
+        classe: BIMBR.Detalhe
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Propriedade Pset_ColumnCommon.IsExternal (IFCBOOLEAN)."
+
+    - Indivíduo:
+        nome: Detalhe_27
+        classe: BIMBR.Detalhe
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Propriedade Pset_CoveringCommon.Finish (IFCTEXT)."
+
+    - Indivíduo:
+        nome: Detalhe_28
+        classe: BIMBR.Detalhe
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Propriedade Pset_DoorCommon.IsExternal (IFCBOOLEAN)."
+
+    - Indivíduo:
+        nome: Detalhe_29
+        classe: BIMBR.Detalhe
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Propriedade Pset_DoorCommon.HandicapAccessible (IFCBOOLEAN)."
+
+    - Indivíduo:
+        nome: Detalhe_30
+        classe: BIMBR.Detalhe
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Propriedade Pset_DoorCommon.FireExit (IFCBOOLEAN)."
+
+    - Indivíduo:
+        nome: Detalhe_31
+        classe: BIMBR.Detalhe
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Propriedade Pset_DuctSegmentTypeCommon.NominalDiameterOrWidth (IFCPOSITIVELENGTHMEASURE)."
+
+    - Indivíduo:
+        nome: Detalhe_32
+        classe: BIMBR.Detalhe
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Propriedade Pset_ElectricDistributionBoardTypeCommon.Reference (IFCIDENTIFIER). No IFC4X3_ADD2: Pset_DistributionBoardTypeCommon.Reference (IFCIDENTIFIER)."
+
+    - Indivíduo:
+        nome: Detalhe_33
+        classe: BIMBR.Detalhe
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Propriedade Pset_FootingCommon.LoadBearing (IFCBOOLEAN)."
+
+    - Indivíduo:
+        nome: Detalhe_34
+        classe: BIMBR.Detalhe
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Propriedade Pset_LightFixtureTypeCommon.TotalWattage (IFCPOWERMEASURE)."
+
+    - Indivíduo:
+        nome: Detalhe_35
+        classe: BIMBR.Detalhe
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Propriedade Pset_OutletTypeCommon.NumberOfSockets (IFCINTEGER). No IFC4X3_ADD2: Pset_OutletTypeCommon.NumberOfSockets (IFCCOUNTMEASURE)."
+
+    - Indivíduo:
+        nome: Detalhe_36
+        classe: BIMBR.Detalhe
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Propriedade Pset_PileCommon.LoadBearing (IFCBOOLEAN)."
+
+    - Indivíduo:
+        nome: Detalhe_37
+        classe: BIMBR.Detalhe
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Propriedade Pset_PipeSegmentTypeCommon.NominalDiameter (IFCPOSITIVELENGTHMEASURE)."
+
+    - Indivíduo:
+        nome: Detalhe_38
+        classe: BIMBR.Detalhe
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Propriedade Pset_RailingCommon.Height (IFCPOSITIVELENGTHMEASURE)."
+
+    - Indivíduo:
+        nome: Detalhe_39
+        classe: BIMBR.Detalhe
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Propriedade Pset_RampCommon.RequiredSlope (IFCPLANEANGLEMEASURE)."
+
+    - Indivíduo:
+        nome: Detalhe_40
+        classe: BIMBR.Detalhe
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Propriedade Pset_RampCommon.HandicapAccessible (IFCBOOLEAN)."
+
+    - Indivíduo:
+        nome: Detalhe_41
+        classe: BIMBR.Detalhe
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Propriedade Pset_RoofCommon.IsExternal (IFCBOOLEAN)."
+
+    - Indivíduo:
+        nome: Detalhe_42
+        classe: BIMBR.Detalhe
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Propriedade Pset_SlabCommon.LoadBearing (IFCBOOLEAN)."
+
+    - Indivíduo:
+        nome: Detalhe_43
+        classe: BIMBR.Detalhe
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Propriedade Pset_SlabCommon.IsExternal (IFCBOOLEAN)."
+
+    - Indivíduo:
+        nome: Detalhe_44
+        classe: BIMBR.Detalhe
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Propriedade Pset_StairCommon.NumberOfRiser (IFCCOUNTMEASURE)."
+
+    - Indivíduo:
+        nome: Detalhe_45
+        classe: BIMBR.Detalhe
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Propriedade Pset_StairCommon.RiserHeight (IFCPOSITIVELENGTHMEASURE)."
+
+    - Indivíduo:
+        nome: Detalhe_46
+        classe: BIMBR.Detalhe
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Propriedade Pset_StairCommon.TreadLength (IFCPOSITIVELENGTHMEASURE)."
+
+    - Indivíduo:
+        nome: Detalhe_47
+        classe: BIMBR.Detalhe
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Propriedade Pset_StairCommon.FireExit (IFCBOOLEAN)."
+
+    - Indivíduo:
+        nome: Detalhe_48
+        classe: BIMBR.Detalhe
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Propriedade Pset_StairCommon.HandicapAccessible (IFCBOOLEAN)."
+
+    - Indivíduo:
+        nome: Detalhe_49
+        classe: BIMBR.Detalhe
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Propriedade Pset_SwitchingDeviceTypeCommon.NumberOfGangs (IFCINTEGER). No IFC4X3_ADD2: Pset_SwitchingDeviceTypeCommon.NumberOfGangs (IFCCOUNTMEASURE)."
+
+    - Indivíduo:
+        nome: Detalhe_50
+        classe: BIMBR.Detalhe
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Propriedade Pset_TankTypeCommon.NominalCapacity (IFCVOLUMEMEASURE). No IFC4X3_ADD2: Pset_TankTypeCommon.TankNominalCapacity (IFCVOLUMEMEASURE)."
+
+    - Indivíduo:
+        nome: Detalhe_51
+        classe: BIMBR.Detalhe
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Propriedade Pset_ValveTypeCommon.Size (IFCPOSITIVELENGTHMEASURE)."
+
+    - Indivíduo:
+        nome: Detalhe_52
+        classe: BIMBR.Detalhe
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Propriedade Pset_WallCommon.IsExternal (IFCBOOLEAN)."
+
+    - Indivíduo:
+        nome: Detalhe_53
+        classe: BIMBR.Detalhe
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Propriedade Pset_WallCommon.LoadBearing (IFCBOOLEAN)."
+
+    - Indivíduo:
+        nome: Detalhe_54
+        classe: BIMBR.Detalhe
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Propriedade Pset_WindowCommon.IsExternal (IFCBOOLEAN)."
+
+    - Indivíduo:
+        nome: Detalhe_55
+        classe: BIMBR.Detalhe
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Propriedade Qto_BeamBaseQuantities.Length (IFCLENGTHMEASURE)."
+
+    - Indivíduo:
+        nome: Detalhe_56
+        classe: BIMBR.Detalhe
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Propriedade Qto_BeamBaseQuantities.CrossSectionArea (IFCAREAMEASURE)."
+
+    - Indivíduo:
+        nome: Detalhe_57
+        classe: BIMBR.Detalhe
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Propriedade Qto_BeamBaseQuantities.GrossVolume (IFCVOLUMEMEASURE)."
+
+    - Indivíduo:
+        nome: Detalhe_58
+        classe: BIMBR.Detalhe
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Propriedade Qto_CableCarrierSegmentBaseQuantities.Length (IFCLENGTHMEASURE)."
+
+    - Indivíduo:
+        nome: Detalhe_59
+        classe: BIMBR.Detalhe
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Propriedade Qto_ColumnBaseQuantities.Length (IFCLENGTHMEASURE)."
+
+    - Indivíduo:
+        nome: Detalhe_60
+        classe: BIMBR.Detalhe
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Propriedade Qto_ColumnBaseQuantities.CrossSectionArea (IFCAREAMEASURE)."
+
+    - Indivíduo:
+        nome: Detalhe_61
+        classe: BIMBR.Detalhe
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Propriedade Qto_ColumnBaseQuantities.GrossVolume (IFCVOLUMEMEASURE)."
+
+    - Indivíduo:
+        nome: Detalhe_62
+        classe: BIMBR.Detalhe
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Propriedade Qto_CoveringBaseQuantities.NetArea (IFCAREAMEASURE)."
+
+    - Indivíduo:
+        nome: Detalhe_63
+        classe: BIMBR.Detalhe
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Propriedade Qto_CoveringBaseQuantities.Width (IFCLENGTHMEASURE)."
+
+    - Indivíduo:
+        nome: Detalhe_64
+        classe: BIMBR.Detalhe
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Propriedade Qto_DoorBaseQuantities.Width (IFCLENGTHMEASURE)."
+
+    - Indivíduo:
+        nome: Detalhe_65
+        classe: BIMBR.Detalhe
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Propriedade Qto_DoorBaseQuantities.Height (IFCLENGTHMEASURE)."
+
+    - Indivíduo:
+        nome: Detalhe_66
+        classe: BIMBR.Detalhe
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Propriedade Qto_DuctSegmentBaseQuantities.Length (IFCLENGTHMEASURE)."
+
+    - Indivíduo:
+        nome: Detalhe_67
+        classe: BIMBR.Detalhe
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Propriedade Qto_FootingBaseQuantities.GrossVolume (IFCVOLUMEMEASURE)."
+
+    - Indivíduo:
+        nome: Detalhe_68
+        classe: BIMBR.Detalhe
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Propriedade Qto_PileBaseQuantities.Length (IFCLENGTHMEASURE)."
+
+    - Indivíduo:
+        nome: Detalhe_69
+        classe: BIMBR.Detalhe
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Propriedade Qto_PileBaseQuantities.CrossSectionArea (IFCAREAMEASURE)."
+
+    - Indivíduo:
+        nome: Detalhe_70
+        classe: BIMBR.Detalhe
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Propriedade Qto_PipeSegmentBaseQuantities.Length (IFCLENGTHMEASURE)."
+
+    - Indivíduo:
+        nome: Detalhe_71
+        classe: BIMBR.Detalhe
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Propriedade Qto_RailingBaseQuantities.Length (IFCLENGTHMEASURE)."
+
+    - Indivíduo:
+        nome: Detalhe_72
+        classe: BIMBR.Detalhe
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Propriedade Qto_RoofBaseQuantities.ProjectedArea (IFCAREAMEASURE)."
+
+    - Indivíduo:
+        nome: Detalhe_73
+        classe: BIMBR.Detalhe
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Propriedade Qto_RoofBaseQuantities.NetArea (IFCAREAMEASURE)."
+
+    - Indivíduo:
+        nome: Detalhe_74
+        classe: BIMBR.Detalhe
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Propriedade Qto_SlabBaseQuantities.NetArea (IFCAREAMEASURE)."
+
+    - Indivíduo:
+        nome: Detalhe_75
+        classe: BIMBR.Detalhe
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Propriedade Qto_SlabBaseQuantities.Depth (IFCLENGTHMEASURE)."
+
+    - Indivíduo:
+        nome: Detalhe_76
+        classe: BIMBR.Detalhe
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Propriedade Qto_SlabBaseQuantities.GrossVolume (IFCVOLUMEMEASURE)."
+
+    - Indivíduo:
+        nome: Detalhe_77
+        classe: BIMBR.Detalhe
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Propriedade Qto_SpaceBaseQuantities.NetFloorArea (IFCAREAMEASURE)."
+
+    - Indivíduo:
+        nome: Detalhe_78
+        classe: BIMBR.Detalhe
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Propriedade Qto_SpaceBaseQuantities.Height (IFCLENGTHMEASURE)."
+
+    - Indivíduo:
+        nome: Detalhe_79
+        classe: BIMBR.Detalhe
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Propriedade Qto_SpaceBaseQuantities.NetVolume (IFCVOLUMEMEASURE)."
+
+    - Indivíduo:
+        nome: Detalhe_80
+        classe: BIMBR.Detalhe
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Propriedade Qto_WallBaseQuantities.NetSideArea (IFCAREAMEASURE)."
+
+    - Indivíduo:
+        nome: Detalhe_81
+        classe: BIMBR.Detalhe
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Propriedade Qto_WallBaseQuantities.Width (IFCLENGTHMEASURE)."
+
+    - Indivíduo:
+        nome: Detalhe_82
+        classe: BIMBR.Detalhe
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Propriedade Qto_WallBaseQuantities.NetVolume (IFCVOLUMEMEASURE)."
+
+    - Indivíduo:
+        nome: Detalhe_83
+        classe: BIMBR.Detalhe
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Propriedade Qto_WindowBaseQuantities.Width (IFCLENGTHMEASURE)."
+
+    - Indivíduo:
+        nome: Detalhe_84
+        classe: BIMBR.Detalhe
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Propriedade Qto_WindowBaseQuantities.Height (IFCLENGTHMEASURE)."
+
+    - Indivíduo:
+        nome: Detalhe_85
+        classe: BIMBR.Detalhe
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Propriedade Qto_WindowBaseQuantities.Area (IFCAREAMEASURE)."
 
     - Indivíduo:
         nome: IDS_Projeto_A
