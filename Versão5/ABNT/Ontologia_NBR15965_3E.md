@@ -2,13 +2,13 @@
 type: NBR15965_3E
 título: Arquivo de consulta do tema NBR15965_3E
 autor: Prof. José Luis Menegotto (UFRJ/POLI/DEG)
-data: 15/12/2026 14:57:28
+data: 15/12/2026 16:24:24
 ---
 ```yaml
 
 Ontologia:
   Informação:
-          DataHora: "15/12/2026 14:49:48"
+          DataHora: "15/12/2026 16:19:16"
           Projeto-Cidade: "Rio de Janeiro"
           Projeto-Endereço: "Athos da Silveira Ramos 149"
           Projeto-Prédio: "Centro de Tecnologia"
@@ -3534,12 +3534,14 @@ Ontologia:
         classe: BIMBR.Edital
         Fatos:
           código: "ED-01012X"
+          código: "ED-01012X"
           descrição: "Edital utilizado como exemplo para a formualção do IDS. Indica a Fase previa do edital (preparação, decisões de participação, etc)."
 
     - Indivíduo:
         nome: Edital_001_F1
         classe: BIMBR.Edital
         Fatos:
+          código: "ED-01012X"
           código: "ED-01012X"
           descrição: "Edital utilizado como exemplo para a formualção do IDS. Indica a Fase 1 do edital."
 
@@ -3561,13 +3563,13 @@ Ontologia:
         nome: IDS_NAC_Ativo
         classe: BIMBR.Ativo
         Fatos:
-          descrição: "Indivíduo que indica que se trata de um Ativo Construido de acordo ao Anexo BIM BR."
+          descrição: "Indivíduo que indica que É Ativo de acordo ao Anexo BIM BR."
 
     - Indivíduo:
         nome: IDS_NAC_Não_Ativo
         classe: BIMBR.Ativo
         Fatos:
-          descrição: "Indivíduo que indica que não é um Ativo Construido de acordo ao Anexo BIM BR."
+          descrição: "Indivíduo que indica que NÃO É Ativo de acordo ao Anexo BIM BR."
 
     - Indivíduo:
         nome: G_Erro.01
@@ -7381,576 +7383,6 @@ Ontologia:
           bimbr.requisito: "Os recursos fornecidos pela parte requerente e declarados verificados no Apêndice H (modelo de referência, bibliotecas com classificação e propriedades da contratação, modelos de documento) devem ser usados como fornecidos. A parte fornecedora líder comunica, na mobilização, inconsistência encontrada neles; a correção é da parte requerente e registrada em registro de decisão."
 
     - Indivíduo:
-        nome: IDS_NAC_A-01
-        classe: BIMBR.ID
-        Fatos:
-          é.pertencente.a: "IDS_NACIONAL_Disciplinas"
-          é.bimbr.código: "A-01"
-          é.pertencente.a: "IDS_NAC_Anexo_C"
-          bimbr.disciplina: "Arquitetura"
-          bimbr.objeto: "Parede de vedação"
-          entidade.ifc: "IfcWall"
-          tipo.ifc: "[ STANDARD : PARTITIONING ]"
-          descrição: "Parede"
-          código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
-          bimbr.tabela.do.sistema: "Elementos da construção"
-
-    - Indivíduo:
-        nome: IDS_NAC_A-02
-        classe: BIMBR.ID
-        Fatos:
-          é.pertencente.a: "IDS_NACIONAL_Disciplinas"
-          é.bimbr.código: "A-02"
-          é.pertencente.a: "IDS_NAC_Anexo_C"
-          bimbr.disciplina: "Arquitetura"
-          bimbr.objeto: "Porta"
-          entidade.ifc: "IfcDoor"
-          tipo.ifc: "[ DOOR ]"
-          descrição: "Portas"
-          código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
-          bimbr.tabela.do.sistema: "Elementos da construção"
-
-    - Indivíduo:
-        nome: IDS_NAC_A-03
-        classe: BIMBR.ID
-        Fatos:
-          é.pertencente.a: "IDS_NACIONAL_Disciplinas"
-          é.bimbr.código: "A-03"
-          é.pertencente.a: "IDS_NAC_Anexo_C"
-          bimbr.disciplina: "Arquitetura"
-          bimbr.objeto: "Janela"
-          entidade.ifc: "IfcWindow"
-          tipo.ifc: "[ WINDOW ]"
-          descrição: "Janelas"
-          código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
-          bimbr.tabela.do.sistema: "Elementos da construção"
-
-    - Indivíduo:
-        nome: IDS_NAC_A-04
-        classe: BIMBR.ID
-        Fatos:
-          é.pertencente.a: "IDS_NACIONAL_Disciplinas"
-          é.bimbr.código: "A-04"
-          é.pertencente.a: "IDS_NAC_Anexo_C"
-          bimbr.disciplina: "Arquitetura"
-          bimbr.objeto: "Revestimento de piso"
-          entidade.ifc: "IfcCovering"
-          tipo.ifc: "[ FLOORING ]"
-          descrição: "Revestimento de piso"
-          código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
-          bimbr.tabela.do.sistema: "Elementos da construção"
-
-    - Indivíduo:
-        nome: IDS_NAC_A-05
-        classe: BIMBR.ID
-        Fatos:
-          é.pertencente.a: "IDS_NACIONAL_Disciplinas"
-          é.bimbr.código: "A-05"
-          é.pertencente.a: "IDS_NAC_Anexo_C"
-          bimbr.disciplina: "Arquitetura"
-          bimbr.objeto: "Forro"
-          entidade.ifc: "IfcCovering"
-          tipo.ifc: "[ CEILING ]"
-          descrição: "Forros"
-          código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
-          bimbr.tabela.do.sistema: "Elementos da construção"
-
-    - Indivíduo:
-        nome: IDS_NAC_A-06
-        classe: BIMBR.ID
-        Fatos:
-          é.pertencente.a: "IDS_NACIONAL_Disciplinas"
-          é.bimbr.código: "A-06"
-          é.pertencente.a: "IDS_NAC_Anexo_C"
-          bimbr.disciplina: "Arquitetura"
-          bimbr.objeto: "Revestimento de parede"
-          entidade.ifc: "IfcCovering"
-          tipo.ifc: "[ CLADDING ]"
-          descrição: "Acabamento de parede"
-          código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
-          bimbr.tabela.do.sistema: "Elementos da construção"
-
-    - Indivíduo:
-        nome: IDS_NAC_A-07
-        classe: BIMBR.ID
-        Fatos:
-          é.pertencente.a: "IDS_NACIONAL_Disciplinas"
-          é.bimbr.código: "A-07"
-          é.pertencente.a: "IDS_NAC_Anexo_C"
-          bimbr.disciplina: "Arquitetura"
-          bimbr.objeto: "Cobertura / telhado"
-          entidade.ifc: "IfcRoof"
-          tipo.ifc: "[ — ]"
-          descrição: "Telhado"
-          código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
-          bimbr.tabela.do.sistema: "Elementos da construção"
-
-    - Indivíduo:
-        nome: IDS_NAC_A-08
-        classe: BIMBR.ID
-        Fatos:
-          é.pertencente.a: "IDS_NACIONAL_Disciplinas"
-          é.bimbr.código: "A-08"
-          é.pertencente.a: "IDS_NAC_Anexo_C"
-          bimbr.disciplina: "Arquitetura"
-          bimbr.objeto: "Escada"
-          entidade.ifc: "IfcStair"
-          tipo.ifc: "[ — ]"
-          descrição: "Escada"
-          código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
-          bimbr.tabela.do.sistema: "Elementos da construção"
-
-    - Indivíduo:
-        nome: IDS_NAC_A-09
-        classe: BIMBR.ID
-        Fatos:
-          é.pertencente.a: "IDS_NACIONAL_Disciplinas"
-          é.bimbr.código: "A-09"
-          é.pertencente.a: "IDS_NAC_Anexo_C"
-          bimbr.disciplina: "Arquitetura"
-          bimbr.objeto: "Rampa"
-          entidade.ifc: "IfcRamp"
-          tipo.ifc: "[ — ]"
-          descrição: "Rampa"
-          código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
-          bimbr.tabela.do.sistema: "Elementos da construção"
-
-    - Indivíduo:
-        nome: IDS_NAC_A-10
-        classe: BIMBR.ID
-        Fatos:
-          é.pertencente.a: "IDS_NACIONAL_Disciplinas"
-          é.bimbr.código: "A-10"
-          é.pertencente.a: "IDS_NAC_Anexo_C"
-          bimbr.disciplina: "Arquitetura"
-          bimbr.objeto: "Guarda-corpo / corrimão"
-          entidade.ifc: "IfcRailing"
-          tipo.ifc: "[ GUARDRAIL : HANDRAIL ]"
-          descrição: "Guarda-corpo · Corrimão"
-          código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
-          bimbr.tabela.do.sistema: "Elementos da construção"
-
-    - Indivíduo:
-        nome: IDS_NAC_A-11
-        classe: BIMBR.ID
-        Fatos:
-          é.pertencente.a: "IDS_NACIONAL_Disciplinas"
-          é.bimbr.código: "A-11"
-          é.pertencente.a: "IDS_NAC_Anexo_C"
-          bimbr.disciplina: "Arquitetura"
-          bimbr.objeto: "Aparelho sanitário"
-          entidade.ifc: "IfcSanitaryTerminal"
-          tipo.ifc: "[ WASHHANDBASIN : TOILETPAN : SINK : SHOWER ]"
-          descrição: "Elementos terminais em instalações hidráulicas"
-          código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
-          bimbr.tabela.do.sistema: "Elementos da construção"
-
-    - Indivíduo:
-        nome: IDS_NAC_C-03
-        classe: BIMBR.ID
-        Fatos:
-          é.pertencente.a: "IDS_NACIONAL_Disciplinas"
-          é.bimbr.código: "C-03"
-          é.pertencente.a: "IDS_NAC_Anexo_C"
-          bimbr.disciplina: "Comum"
-          bimbr.objeto: "Edificação"
-          entidade.ifc: "IfcBuilding"
-          tipo.ifc: "[ — ]"
-          descrição: "Classe de tipo de edificação (tabela de edificações do sistema adotado) — um código por edificação"
-          código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
-          bimbr.tabela.do.sistema: "Tipos de edificação"
-
-    - Indivíduo:
-        nome: IDS_NAC_C-05
-        classe: BIMBR.ID
-        Fatos:
-          é.pertencente.a: "IDS_NACIONAL_Disciplinas"
-          é.bimbr.código: "C-05"
-          é.pertencente.a: "IDS_NAC_Anexo_C"
-          bimbr.disciplina: "Comum"
-          bimbr.objeto: "Ambiente"
-          entidade.ifc: "IfcSpace"
-          tipo.ifc: "[ — ]"
-          descrição: "Classe de espaço (tabela de espaços do sistema adotado)"
-          código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
-          bimbr.tabela.do.sistema: "Espaços"
-
-    - Indivíduo:
-        nome: IDS_NAC_E-01
-        classe: BIMBR.ID
-        Fatos:
-          é.pertencente.a: "IDS_NACIONAL_Disciplinas"
-          é.bimbr.código: "E-01"
-          é.pertencente.a: "IDS_NAC_Anexo_C"
-          bimbr.disciplina: "Estrutura"
-          bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
-          entidade.ifc: "IfcFooting"
-          tipo.ifc: "[ PAD_FOOTING : STRIP_FOOTING : FOOTING_BEAM : PILE_CAP ]"
-          descrição: "Sapata · Bloco de fundação · Radier"
-          código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
-          bimbr.tabela.do.sistema: "Elementos da construção"
-
-    - Indivíduo:
-        nome: IDS_NAC_E-02
-        classe: BIMBR.ID
-        Fatos:
-          é.pertencente.a: "IDS_NACIONAL_Disciplinas"
-          é.bimbr.código: "E-02"
-          é.pertencente.a: "IDS_NAC_Anexo_C"
-          bimbr.disciplina: "Estrutura"
-          bimbr.objeto: "Estaca"
-          entidade.ifc: "IfcPile"
-          tipo.ifc: "[ — ]"
-          descrição: "Estaca"
-          código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
-          bimbr.tabela.do.sistema: "Elementos da construção"
-
-    - Indivíduo:
-        nome: IDS_NAC_E-03
-        classe: BIMBR.ID
-        Fatos:
-          é.pertencente.a: "IDS_NACIONAL_Disciplinas"
-          é.bimbr.código: "E-03"
-          é.pertencente.a: "IDS_NAC_Anexo_C"
-          bimbr.disciplina: "Estrutura"
-          bimbr.objeto: "Pilar"
-          entidade.ifc: "IfcColumn"
-          tipo.ifc: "[ COLUMN ]"
-          descrição: "Pilar"
-          código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
-          bimbr.tabela.do.sistema: "Elementos da construção"
-
-    - Indivíduo:
-        nome: IDS_NAC_E-04
-        classe: BIMBR.ID
-        Fatos:
-          é.pertencente.a: "IDS_NACIONAL_Disciplinas"
-          é.bimbr.código: "E-04"
-          é.pertencente.a: "IDS_NAC_Anexo_C"
-          bimbr.disciplina: "Estrutura"
-          bimbr.objeto: "Viga"
-          entidade.ifc: "IfcBeam"
-          tipo.ifc: "[ BEAM ]"
-          descrição: "Viga"
-          código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
-          bimbr.tabela.do.sistema: "Elementos da construção"
-
-    - Indivíduo:
-        nome: IDS_NAC_E-05
-        classe: BIMBR.ID
-        Fatos:
-          é.pertencente.a: "IDS_NACIONAL_Disciplinas"
-          é.bimbr.código: "E-05"
-          é.pertencente.a: "IDS_NAC_Anexo_C"
-          bimbr.disciplina: "Estrutura"
-          bimbr.objeto: "Laje"
-          entidade.ifc: "IfcSlab"
-          tipo.ifc: "[ FLOOR : ROOF : BASESLAB ]"
-          descrição: "Laje"
-          código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
-          bimbr.tabela.do.sistema: "Elementos da construção"
-
-    - Indivíduo:
-        nome: IDS_NAC_E-06
-        classe: BIMBR.ID
-        Fatos:
-          é.pertencente.a: "IDS_NACIONAL_Disciplinas"
-          é.bimbr.código: "E-06"
-          é.pertencente.a: "IDS_NAC_Anexo_C"
-          bimbr.disciplina: "Estrutura"
-          bimbr.objeto: "Parede estrutural"
-          entidade.ifc: "IfcWall"
-          tipo.ifc: "[ STANDARD : SHEAR ]"
-          descrição: "Parede"
-          código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
-          bimbr.tabela.do.sistema: "Elementos da construção"
-
-    - Indivíduo:
-        nome: IDS_NAC_I-01
-        classe: BIMBR.ID
-        Fatos:
-          é.pertencente.a: "IDS_NACIONAL_Disciplinas"
-          é.bimbr.código: "I-01"
-          é.pertencente.a: "IDS_NAC_Anexo_C"
-          bimbr.disciplina: "Instalações"
-          bimbr.objeto: "Tubulação de água"
-          entidade.ifc: "IfcPipeSegment"
-          tipo.ifc: "[ RIGIDSEGMENT ]"
-          descrição: "Elementos distribuidores em instalações hidráulicas"
-          código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
-          bimbr.tabela.do.sistema: "Elementos da construção"
-
-    - Indivíduo:
-        nome: IDS_NAC_I-02
-        classe: BIMBR.ID
-        Fatos:
-          é.pertencente.a: "IDS_NACIONAL_Disciplinas"
-          é.bimbr.código: "I-02"
-          é.pertencente.a: "IDS_NAC_Anexo_C"
-          bimbr.disciplina: "Instalações"
-          bimbr.objeto: "Conexão hidráulica"
-          entidade.ifc: "IfcPipeFitting"
-          tipo.ifc: "[ — ]"
-          descrição: "Elementos conectores em instalações hidráulicas"
-          código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
-          bimbr.tabela.do.sistema: "Elementos da construção"
-
-    - Indivíduo:
-        nome: IDS_NAC_I-03
-        classe: BIMBR.ID
-        Fatos:
-          é.pertencente.a: "IDS_NACIONAL_Disciplinas"
-          é.bimbr.código: "I-03"
-          é.pertencente.a: "IDS_NAC_Anexo_C"
-          bimbr.disciplina: "Instalações"
-          bimbr.objeto: "Registro / válvula"
-          entidade.ifc: "IfcValve"
-          tipo.ifc: "[ — ]"
-          descrição: "Elementos controladores de fluxo em instalações hidráulicas"
-          código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
-          bimbr.tabela.do.sistema: "Elementos da construção"
-
-    - Indivíduo:
-        nome: IDS_NAC_I-04
-        classe: BIMBR.ID
-        Fatos:
-          é.pertencente.a: "IDS_NACIONAL_Disciplinas"
-          é.bimbr.código: "I-04"
-          é.pertencente.a: "IDS_NAC_Anexo_C"
-          bimbr.disciplina: "Instalações"
-          bimbr.objeto: "Reservatório"
-          entidade.ifc: "IfcTank"
-          tipo.ifc: "[ STORAGE ]"
-          descrição: "Elementos para reservação de água potável"
-          código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
-          bimbr.tabela.do.sistema: "Elementos da construção"
-
-    - Indivíduo:
-        nome: IDS_NAC_I-05
-        classe: BIMBR.ID
-        Fatos:
-          é.pertencente.a: "IDS_NACIONAL_Disciplinas"
-          é.bimbr.código: "I-05"
-          é.pertencente.a: "IDS_NAC_Anexo_C"
-          bimbr.disciplina: "Instalações"
-          bimbr.objeto: "Tubulação de esgoto / pluvial"
-          entidade.ifc: "IfcPipeSegment"
-          tipo.ifc: "[ RIGIDSEGMENT : GUTTER ]"
-          descrição: "Elementos distribuidores em instalações sanitárias · Esgotamento de águas pluviais"
-          código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
-          bimbr.tabela.do.sistema: "Elementos da construção"
-
-    - Indivíduo:
-        nome: IDS_NAC_I-06
-        classe: BIMBR.ID
-        Fatos:
-          é.pertencente.a: "IDS_NACIONAL_Disciplinas"
-          é.bimbr.código: "I-06"
-          é.pertencente.a: "IDS_NAC_Anexo_C"
-          bimbr.disciplina: "Instalações"
-          bimbr.objeto: "Caixa de inspeção / gordura / passagem"
-          entidade.ifc: "IfcDistributionChamberElement"
-          tipo.ifc: "[ INSPECTIONCHAMBER : TRENCH : SUMP ]"
-          descrição: "Elementos de inspeção de instalações sanitárias"
-          código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
-          bimbr.tabela.do.sistema: "Elementos da construção"
-
-    - Indivíduo:
-        nome: IDS_NAC_I-07
-        classe: BIMBR.ID
-        Fatos:
-          é.pertencente.a: "IDS_NACIONAL_Disciplinas"
-          é.bimbr.código: "I-07"
-          é.pertencente.a: "IDS_NAC_Anexo_C"
-          bimbr.disciplina: "Instalações"
-          bimbr.objeto: "Quadro de distribuição"
-          entidade.ifc: "IfcElectricDistributionBoard"
-          tipo.ifc: "[ DISTRIBUTIONBOARD : CONSUMERUNIT ]"
-          descrição: "Quadro de distribuição residencial · Painel geral de baixa tensão"
-          código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
-          bimbr.tabela.do.sistema: "Elementos da construção"
-
-    - Indivíduo:
-        nome: IDS_NAC_I-08
-        classe: BIMBR.ID
-        Fatos:
-          é.pertencente.a: "IDS_NACIONAL_Disciplinas"
-          é.bimbr.código: "I-08"
-          é.pertencente.a: "IDS_NAC_Anexo_C"
-          bimbr.disciplina: "Instalações"
-          bimbr.objeto: "Disjuntor / dispositivo de proteção"
-          entidade.ifc: "IfcProtectiveDevice"
-          tipo.ifc: "[ CIRCUITBREAKER : RESIDUALCURRENTCIRCUITBREAKER ]"
-          descrição: "Disjuntores"
-          código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
-          bimbr.tabela.do.sistema: "Elementos da construção"
-
-    - Indivíduo:
-        nome: IDS_NAC_I-09
-        classe: BIMBR.ID
-        Fatos:
-          é.pertencente.a: "IDS_NACIONAL_Disciplinas"
-          é.bimbr.código: "I-09"
-          é.pertencente.a: "IDS_NAC_Anexo_C"
-          bimbr.disciplina: "Instalações"
-          bimbr.objeto: "Eletroduto / eletrocalha"
-          entidade.ifc: "IfcCableCarrierSegment"
-          tipo.ifc: "[ CONDUITSEGMENT : CABLETRAYSEGMENT ]"
-          descrição: "Condutos"
-          código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
-          bimbr.tabela.do.sistema: "Elementos da construção"
-
-    - Indivíduo:
-        nome: IDS_NAC_I-10
-        classe: BIMBR.ID
-        Fatos:
-          é.pertencente.a: "IDS_NACIONAL_Disciplinas"
-          é.bimbr.código: "I-10"
-          é.pertencente.a: "IDS_NAC_Anexo_C"
-          bimbr.disciplina: "Instalações"
-          bimbr.objeto: "Circuito / condutor"
-          entidade.ifc: "IfcCableSegment"
-          tipo.ifc: "[ CABLESEGMENT : CONDUCTORSEGMENT ]"
-          descrição: "Circuitos · Elementos condutores de corrente"
-          código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
-          bimbr.tabela.do.sistema: "Elementos da construção"
-
-    - Indivíduo:
-        nome: IDS_NAC_I-11
-        classe: BIMBR.ID
-        Fatos:
-          é.pertencente.a: "IDS_NACIONAL_Disciplinas"
-          é.bimbr.código: "I-11"
-          é.pertencente.a: "IDS_NAC_Anexo_C"
-          bimbr.disciplina: "Instalações"
-          bimbr.objeto: "Tomada"
-          entidade.ifc: "IfcOutlet"
-          tipo.ifc: "[ POWEROUTLET : DATAOUTLET ]"
-          descrição: "Elementos para o fornecimento de corrente"
-          código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
-          bimbr.tabela.do.sistema: "Elementos da construção"
-
-    - Indivíduo:
-        nome: IDS_NAC_I-12
-        classe: BIMBR.ID
-        Fatos:
-          é.pertencente.a: "IDS_NACIONAL_Disciplinas"
-          é.bimbr.código: "I-12"
-          é.pertencente.a: "IDS_NAC_Anexo_C"
-          bimbr.disciplina: "Instalações"
-          bimbr.objeto: "Interruptor"
-          entidade.ifc: "IfcSwitchingDevice"
-          tipo.ifc: "[ TOGGLESWITCH ]"
-          descrição: "Interruptores"
-          código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
-          bimbr.tabela.do.sistema: "Elementos da construção"
-
-    - Indivíduo:
-        nome: IDS_NAC_I-13
-        classe: BIMBR.ID
-        Fatos:
-          é.pertencente.a: "IDS_NACIONAL_Disciplinas"
-          é.bimbr.código: "I-13"
-          é.pertencente.a: "IDS_NAC_Anexo_C"
-          bimbr.disciplina: "Instalações"
-          bimbr.objeto: "Luminária"
-          entidade.ifc: "IfcLightFixture"
-          tipo.ifc: "[ POINTSOURCE : DIRECTIONSOURCE ]"
-          descrição: "Elementos de iluminação de uso geral · Iluminação de emergência"
-          código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
-          bimbr.tabela.do.sistema: "Elementos da construção"
-
-    - Indivíduo:
-        nome: IDS_NAC_I-14
-        classe: BIMBR.ID
-        Fatos:
-          é.pertencente.a: "IDS_NACIONAL_Disciplinas"
-          é.bimbr.código: "I-14"
-          é.pertencente.a: "IDS_NAC_Anexo_C"
-          bimbr.disciplina: "Instalações"
-          bimbr.objeto: "Equipamento de climatização"
-          entidade.ifc: "IfcUnitaryEquipment"
-          tipo.ifc: "[ SPLITSYSTEM : AIRCONDITIONINGUNIT ]"
-          descrição: "Elementos de expansão direta – unidades compactas"
-          código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
-          bimbr.tabela.do.sistema: "Elementos da construção"
-
-    - Indivíduo:
-        nome: IDS_NAC_I-15
-        classe: BIMBR.ID
-        Fatos:
-          é.pertencente.a: "IDS_NACIONAL_Disciplinas"
-          é.bimbr.código: "I-15"
-          é.pertencente.a: "IDS_NAC_Anexo_C"
-          bimbr.disciplina: "Instalações"
-          bimbr.objeto: "Duto de ar"
-          entidade.ifc: "IfcDuctSegment"
-          tipo.ifc: "[ RIGIDSEGMENT ]"
-          descrição: "Duto rígido · Duto de ar de exaustão"
-          código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
-          bimbr.tabela.do.sistema: "Elementos da construção"
-
-    - Indivíduo:
-        nome: IDS_NAC_I-16
-        classe: BIMBR.ID
-        Fatos:
-          é.pertencente.a: "IDS_NACIONAL_Disciplinas"
-          é.bimbr.código: "I-16"
-          é.pertencente.a: "IDS_NAC_Anexo_C"
-          bimbr.disciplina: "Instalações"
-          bimbr.objeto: "Difusor / grelha"
-          entidade.ifc: "IfcAirTerminal"
-          tipo.ifc: "[ DIFFUSER : GRILLE : REGISTER ]"
-          descrição: "Elementos para difusão de ar"
-          código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
-          bimbr.tabela.do.sistema: "Elementos da construção"
-
-    - Indivíduo:
-        nome: IDS_NAC_I-17
-        classe: BIMBR.ID
-        Fatos:
-          é.pertencente.a: "IDS_NACIONAL_Disciplinas"
-          é.bimbr.código: "I-17"
-          é.pertencente.a: "IDS_NAC_Anexo_C"
-          bimbr.disciplina: "Instalações"
-          bimbr.objeto: "Hidrante / extintor"
-          entidade.ifc: "IfcFireSuppressionTerminal"
-          tipo.ifc: "[ HOSEREEL : FIREHYDRANT ]"
-          descrição: "Elementos para controle de crescimento e supressão de incêndio"
-          código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
-          bimbr.tabela.do.sistema: "Elementos da construção"
-
-    - Indivíduo:
-        nome: IDS_NAC_I-18
-        classe: BIMBR.ID
-        Fatos:
-          é.pertencente.a: "IDS_NACIONAL_Disciplinas"
-          é.bimbr.código: "I-18"
-          é.pertencente.a: "IDS_NAC_Anexo_C"
-          bimbr.disciplina: "Instalações"
-          bimbr.objeto: "Detector / alarme / sinalização de emergência"
-          entidade.ifc: "IfcSensor / IfcAlarm"
-          tipo.ifc: "[ SMOKESENSOR : BELL : LIGHT ]"
-          descrição: "Detecção de incêndio · Alerta de incêndio"
-          código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
-          bimbr.tabela.do.sistema: "Elementos da construção"
-
-    - Indivíduo:
-        nome: IDS_NAC_I-19
-        classe: BIMBR.ID
-        Fatos:
-          é.pertencente.a: "IDS_NACIONAL_Disciplinas"
-          é.bimbr.código: "I-19"
-          é.pertencente.a: "IDS_NAC_Anexo_C"
-          bimbr.disciplina: "Instalações"
-          bimbr.objeto: "SPDA (captação, descida, aterramento)"
-          entidade.ifc: "IfcCableSegment / IfcJunctionBox"
-          tipo.ifc: "[ — ]"
-          descrição: "Elementos de sistemas de proteção a descargas atmosféricas"
-          código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
-          bimbr.tabela.do.sistema: "Elementos da construção"
-
-    - Indivíduo:
         nome: IDS_NACIONAL_Aplica_BEP
         classe: BIMBR.Aplicar
         Fatos:
@@ -8150,651 +7582,1002 @@ Ontologia:
         nome: F0
         classe: BIMBR.Fase
         Fatos:
-          é.pertencente.a: "IDS_NACIONAL"
-          descrição: "Fase do Sistema Nacional IDS da Estratégia BIM BR."
+          é.pertencente.a: "IDS_NAC_Anexo_A"
+          bimbr.código: "A2.F0"
+          bimbr.apêndice: "Anexo A"
+          bimbr.ficha.bloco: "Bloco 2"
+          é.pertencente.a: "IDS_NAC_Bloco_2"
+          é.bimbr.eixo: "IDS_NAC_Fase"
+          descrição: "F0 Planejamento e condições existentes"
+          como.registrar: "S ou N (seção 4.4; RQ-1.02)"
+          bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
         nome: F1
         classe: BIMBR.Fase
         Fatos:
-          é.pertencente.a: "IDS_NACIONAL"
-          descrição: "Fase do Sistema Nacional IDS da Estratégia BIM BR."
+          é.pertencente.a: "IDS_NAC_Anexo_A"
+          bimbr.código: "A2.F1"
+          bimbr.apêndice: "Anexo A"
+          bimbr.ficha.bloco: "Bloco 2"
+          é.pertencente.a: "IDS_NAC_Bloco_2"
+          é.bimbr.eixo: "IDS_NAC_Fase"
+          descrição: "F1 Estudo preliminar"
+          como.registrar: "S ou N (seção 4.4; RQ-1.02)"
+          bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
         nome: F2
         classe: BIMBR.Fase
         Fatos:
-          é.pertencente.a: "IDS_NACIONAL"
-          descrição: "Fase do Sistema Nacional IDS da Estratégia BIM BR."
+          é.pertencente.a: "IDS_NAC_Anexo_A"
+          bimbr.código: "A2.F2"
+          bimbr.apêndice: "Anexo A"
+          bimbr.ficha.bloco: "Bloco 2"
+          é.pertencente.a: "IDS_NAC_Bloco_2"
+          é.bimbr.eixo: "IDS_NAC_Fase"
+          descrição: "F2 Anteprojeto"
+          como.registrar: "S ou N (seção 4.4; RQ-1.02)"
+          bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
         nome: F3
         classe: BIMBR.Fase
         Fatos:
-          é.pertencente.a: "IDS_NACIONAL"
-          descrição: "Fase do Sistema Nacional IDS da Estratégia BIM BR."
+          é.pertencente.a: "IDS_NAC_Anexo_A"
+          bimbr.código: "A2.F3"
+          bimbr.apêndice: "Anexo A"
+          bimbr.ficha.bloco: "Bloco 2"
+          é.pertencente.a: "IDS_NAC_Bloco_2"
+          é.bimbr.eixo: "IDS_NAC_Fase"
+          descrição: "F3 Projeto básico"
+          como.registrar: "S ou N (seção 4.4; RQ-1.02)"
+          bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
         nome: F4
         classe: BIMBR.Fase
         Fatos:
-          é.pertencente.a: "IDS_NACIONAL"
-          descrição: "Fase do Sistema Nacional IDS da Estratégia BIM BR."
+          é.pertencente.a: "IDS_NAC_Anexo_A"
+          bimbr.código: "A2.F4"
+          bimbr.apêndice: "Anexo A"
+          bimbr.ficha.bloco: "Bloco 2"
+          é.pertencente.a: "IDS_NAC_Bloco_2"
+          é.bimbr.eixo: "IDS_NAC_Fase"
+          descrição: "F4 Projeto executivo"
+          como.registrar: "S ou N (seção 4.4; RQ-1.02)"
+          bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
         nome: F5
         classe: BIMBR.Fase
         Fatos:
-          é.pertencente.a: "IDS_NACIONAL"
-          descrição: "Fase do Sistema Nacional IDS da Estratégia BIM BR."
+          é.pertencente.a: "IDS_NAC_Anexo_A"
+          bimbr.código: "A2.F5"
+          bimbr.apêndice: "Anexo A"
+          bimbr.ficha.bloco: "Bloco 2"
+          é.pertencente.a: "IDS_NAC_Bloco_2"
+          é.bimbr.eixo: "IDS_NAC_Fase"
+          descrição: "F5 Execução"
+          como.registrar: "S ou N (seção 4.4; RQ-1.02)"
+          bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
         nome: F6
         classe: BIMBR.Fase
         Fatos:
-          é.pertencente.a: "IDS_NACIONAL"
-          descrição: "Fase do Sistema Nacional IDS da Estratégia BIM BR."
+          é.pertencente.a: "IDS_NAC_Anexo_A"
+          bimbr.código: "A2.F6"
+          bimbr.apêndice: "Anexo A"
+          bimbr.ficha.bloco: "Bloco 2"
+          é.pertencente.a: "IDS_NAC_Bloco_2"
+          é.bimbr.eixo: "IDS_NAC_Fase"
+          descrição: "F6 Como construído e recebimento"
+          como.registrar: "S ou N (seção 4.4; RQ-1.02)"
+          bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
         nome: F7
         classe: BIMBR.Fase
         Fatos:
-          é.pertencente.a: "IDS_NACIONAL"
-          descrição: "Fase do Sistema Nacional IDS da Estratégia BIM BR."
+          é.pertencente.a: "IDS_NAC_Anexo_A"
+          bimbr.código: "A2.F7"
+          bimbr.apêndice: "Anexo A"
+          bimbr.ficha.bloco: "Bloco 2"
+          é.pertencente.a: "IDS_NAC_Bloco_2"
+          é.bimbr.eixo: "IDS_NAC_Fase"
+          descrição: "F7 Operação e manutenção"
+          como.registrar: "S ou N (seção 4.4; RQ-1.02)"
+          bimbr.valor: "Colocar o valor do projeto"
 
     - Indivíduo:
         nome: Projeto
         classe: BIMBR.Objeto
         Fatos:
-          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Projeto"
 
     - Indivíduo:
         nome: Terreno
         classe: BIMBR.Objeto
         Fatos:
-          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Terreno"
 
     - Indivíduo:
         nome: Edifício
         classe: BIMBR.Objeto
         Fatos:
-          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Edificação"
 
     - Indivíduo:
         nome: Pavimento
         classe: BIMBR.Objeto
         Fatos:
-          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Pavimento"
 
     - Indivíduo:
         nome: Pare_Ved
         classe: BIMBR.Objeto
         Fatos:
-          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Parede de vedação"
 
     - Indivíduo:
         nome: Ambi
         classe: BIMBR.Objeto
         Fatos:
-          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Ambiente"
 
     - Indivíduo:
         nome: Porta
         classe: BIMBR.Objeto
         Fatos:
-          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Porta"
 
     - Indivíduo:
         nome: Janela
         classe: BIMBR.Objeto
         Fatos:
-          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Janela"
 
     - Indivíduo:
         nome: Piso_Aca
         classe: BIMBR.Objeto
         Fatos:
-          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Revestimento de piso"
 
     - Indivíduo:
         nome: Forro
         classe: BIMBR.Objeto
         Fatos:
-          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Forro"
 
     - Indivíduo:
         nome: Pare_Aca
         classe: BIMBR.Objeto
         Fatos:
-          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Revestimento de parede"
 
     - Indivíduo:
         nome: Cobertura
         classe: BIMBR.Objeto
         Fatos:
-          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Cobertura / telhado"
 
     - Indivíduo:
         nome: Escada
         classe: BIMBR.Objeto
         Fatos:
-          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Escada"
 
     - Indivíduo:
         nome: Rampa
         classe: BIMBR.Objeto
         Fatos:
-          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Rampa"
 
     - Indivíduo:
         nome: GuardaCorpo
         classe: BIMBR.Objeto
         Fatos:
-          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Guarda-corpo / corrimão"
 
     - Indivíduo:
         nome: Equi_San
         classe: BIMBR.Objeto
         Fatos:
-          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Aparelho sanitário"
 
     - Indivíduo:
         nome: Estr_Fund
         classe: BIMBR.Objeto
         Fatos:
-          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Fundação direta (sapata, bloco, radier)"
 
     - Indivíduo:
         nome: Estr_Esta
         classe: BIMBR.Objeto
         Fatos:
-          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Estaca"
 
     - Indivíduo:
         nome: Estr_Pila
         classe: BIMBR.Objeto
         Fatos:
-          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Pilar"
 
     - Indivíduo:
         nome: Estr_Viga
         classe: BIMBR.Objeto
         Fatos:
-          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Viga"
 
     - Indivíduo:
         nome: Estr_Laje
         classe: BIMBR.Objeto
         Fatos:
-          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Laje"
 
     - Indivíduo:
         nome: Estr_Pare
         classe: BIMBR.Objeto
         Fatos:
-          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Parede estrutural"
 
     - Indivíduo:
         nome: Estr_Arma
         classe: BIMBR.Objeto
         Fatos:
-          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Armadura"
 
     - Indivíduo:
         nome: Hid_Tubo
         classe: BIMBR.Objeto
         Fatos:
-          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Tubulação de água"
 
     - Indivíduo:
         nome: Hid_Conexão
         classe: BIMBR.Objeto
         Fatos:
-          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Conexão hidráulica"
 
     - Indivíduo:
         nome: Hid_Registro
         classe: BIMBR.Objeto
         Fatos:
-          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Registro / válvula"
 
     - Indivíduo:
         nome: Hid_Reserva
         classe: BIMBR.Objeto
         Fatos:
-          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Reservatório"
 
     - Indivíduo:
         nome: Esg_Tubo
         classe: BIMBR.Objeto
         Fatos:
-          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Tubulação de esgoto / pluvial"
 
     - Indivíduo:
         nome: Esg_Caixa
         classe: BIMBR.Objeto
         Fatos:
-          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Caixa de inspeção / gordura / passagem"
 
     - Indivíduo:
         nome: Ele_Quadro
         classe: BIMBR.Objeto
         Fatos:
-          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Quadro de distribuição"
 
     - Indivíduo:
         nome: Ele_Disjuntor
         classe: BIMBR.Objeto
         Fatos:
-          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Disjuntor / dispositivo de proteção"
 
     - Indivíduo:
         nome: Ele_Eletroduto
         classe: BIMBR.Objeto
         Fatos:
-          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Eletroduto / eletrocalha"
 
     - Indivíduo:
         nome: Ele_Circuito
         classe: BIMBR.Objeto
         Fatos:
-          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Circuito / condutor"
 
     - Indivíduo:
         nome: Ele_Tomada
         classe: BIMBR.Objeto
         Fatos:
-          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Tomada"
 
     - Indivíduo:
         nome: Ele_Interruptor
         classe: BIMBR.Objeto
         Fatos:
-          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Interruptor"
 
     - Indivíduo:
         nome: Ele_Luminária
         classe: BIMBR.Objeto
         Fatos:
-          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Luminária"
 
     - Indivíduo:
         nome: AVAC_Equipo
         classe: BIMBR.Objeto
         Fatos:
-          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Equipamento de climatização"
 
     - Indivíduo:
         nome: AVAC_Duto
         classe: BIMBR.Objeto
         Fatos:
-          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Duto de ar"
 
     - Indivíduo:
         nome: AVAC_Difusor
         classe: BIMBR.Objeto
         Fatos:
-          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Difusor / grelha"
 
     - Indivíduo:
         nome: Inc_Hidrante
         classe: BIMBR.Objeto
         Fatos:
-          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Hidrante / extintor"
 
     - Indivíduo:
         nome: Inc_Detetor
         classe: BIMBR.Objeto
         Fatos:
-          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Detector / alarme / sinalização de emergência"
 
     - Indivíduo:
         nome: SPDA
         classe: BIMBR.Objeto
         Fatos:
-          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "SPDA (captação, descida, aterramento)"
-
-    - Indivíduo:
-        nome: C-01
-        classe: BIMBR.ID
-        Fatos:
-          é.pertencente.a: "IDS_NACIONAL"
-          descrição: "Código identificador do Sistema Nacional IDS da Estratégia BIM BR."
 
     - Indivíduo:
         nome: A-01
         classe: BIMBR.ID
         Fatos:
-          é.pertencente.a: "IDS_NACIONAL"
-          descrição: "Código identificador do Sistema Nacional IDS da Estratégia BIM BR."
+          é.pertencente.a: "IDS_NACIONAL_Disciplinas"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
+          bimbr.disciplina: "Arquitetura"
+          bimbr.objeto: "Parede de vedação"
+          entidade.ifc: "IfcWall"
+          tipo.ifc: "[ STANDARD : PARTITIONING ]"
+          descrição: "Parede"
+          código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
+          bimbr.tabela.do.sistema: "Elementos da construção"
 
     - Indivíduo:
         nome: A-02
         classe: BIMBR.ID
         Fatos:
-          é.pertencente.a: "IDS_NACIONAL"
-          descrição: "Código identificador do Sistema Nacional IDS da Estratégia BIM BR."
+          é.pertencente.a: "IDS_NACIONAL_Disciplinas"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
+          bimbr.disciplina: "Arquitetura"
+          bimbr.objeto: "Porta"
+          entidade.ifc: "IfcDoor"
+          tipo.ifc: "[ DOOR ]"
+          descrição: "Portas"
+          código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
+          bimbr.tabela.do.sistema: "Elementos da construção"
 
     - Indivíduo:
         nome: A-03
         classe: BIMBR.ID
         Fatos:
-          é.pertencente.a: "IDS_NACIONAL"
-          descrição: "Código identificador do Sistema Nacional IDS da Estratégia BIM BR."
+          é.pertencente.a: "IDS_NACIONAL_Disciplinas"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
+          bimbr.disciplina: "Arquitetura"
+          bimbr.objeto: "Janela"
+          entidade.ifc: "IfcWindow"
+          tipo.ifc: "[ WINDOW ]"
+          descrição: "Janelas"
+          código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
+          bimbr.tabela.do.sistema: "Elementos da construção"
 
     - Indivíduo:
         nome: A-04
         classe: BIMBR.ID
         Fatos:
-          é.pertencente.a: "IDS_NACIONAL"
-          descrição: "Código identificador do Sistema Nacional IDS da Estratégia BIM BR."
+          é.pertencente.a: "IDS_NACIONAL_Disciplinas"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
+          bimbr.disciplina: "Arquitetura"
+          bimbr.objeto: "Revestimento de piso"
+          entidade.ifc: "IfcCovering"
+          tipo.ifc: "[ FLOORING ]"
+          descrição: "Revestimento de piso"
+          código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
+          bimbr.tabela.do.sistema: "Elementos da construção"
 
     - Indivíduo:
         nome: A-05
         classe: BIMBR.ID
         Fatos:
-          é.pertencente.a: "IDS_NACIONAL"
-          descrição: "Código identificador do Sistema Nacional IDS da Estratégia BIM BR."
+          é.pertencente.a: "IDS_NACIONAL_Disciplinas"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
+          bimbr.disciplina: "Arquitetura"
+          bimbr.objeto: "Forro"
+          entidade.ifc: "IfcCovering"
+          tipo.ifc: "[ CEILING ]"
+          descrição: "Forros"
+          código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
+          bimbr.tabela.do.sistema: "Elementos da construção"
 
     - Indivíduo:
         nome: A-06
         classe: BIMBR.ID
         Fatos:
-          é.pertencente.a: "IDS_NACIONAL"
-          descrição: "Código identificador do Sistema Nacional IDS da Estratégia BIM BR."
+          é.pertencente.a: "IDS_NACIONAL_Disciplinas"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
+          bimbr.disciplina: "Arquitetura"
+          bimbr.objeto: "Revestimento de parede"
+          entidade.ifc: "IfcCovering"
+          tipo.ifc: "[ CLADDING ]"
+          descrição: "Acabamento de parede"
+          código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
+          bimbr.tabela.do.sistema: "Elementos da construção"
 
     - Indivíduo:
         nome: A-07
         classe: BIMBR.ID
         Fatos:
-          é.pertencente.a: "IDS_NACIONAL"
-          descrição: "Código identificador do Sistema Nacional IDS da Estratégia BIM BR."
+          é.pertencente.a: "IDS_NACIONAL_Disciplinas"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
+          bimbr.disciplina: "Arquitetura"
+          bimbr.objeto: "Cobertura / telhado"
+          entidade.ifc: "IfcRoof"
+          tipo.ifc: "[ — ]"
+          descrição: "Telhado"
+          código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
+          bimbr.tabela.do.sistema: "Elementos da construção"
 
     - Indivíduo:
         nome: A-08
         classe: BIMBR.ID
         Fatos:
-          é.pertencente.a: "IDS_NACIONAL"
-          descrição: "Código identificador do Sistema Nacional IDS da Estratégia BIM BR."
+          é.pertencente.a: "IDS_NACIONAL_Disciplinas"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
+          bimbr.disciplina: "Arquitetura"
+          bimbr.objeto: "Escada"
+          entidade.ifc: "IfcStair"
+          tipo.ifc: "[ — ]"
+          descrição: "Escada"
+          código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
+          bimbr.tabela.do.sistema: "Elementos da construção"
 
     - Indivíduo:
         nome: A-09
         classe: BIMBR.ID
         Fatos:
-          é.pertencente.a: "IDS_NACIONAL"
-          descrição: "Código identificador do Sistema Nacional IDS da Estratégia BIM BR."
+          é.pertencente.a: "IDS_NACIONAL_Disciplinas"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
+          bimbr.disciplina: "Arquitetura"
+          bimbr.objeto: "Rampa"
+          entidade.ifc: "IfcRamp"
+          tipo.ifc: "[ — ]"
+          descrição: "Rampa"
+          código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
+          bimbr.tabela.do.sistema: "Elementos da construção"
 
     - Indivíduo:
         nome: A-10
         classe: BIMBR.ID
         Fatos:
-          é.pertencente.a: "IDS_NACIONAL"
-          descrição: "Código identificador do Sistema Nacional IDS da Estratégia BIM BR."
+          é.pertencente.a: "IDS_NACIONAL_Disciplinas"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
+          bimbr.disciplina: "Arquitetura"
+          bimbr.objeto: "Guarda-corpo / corrimão"
+          entidade.ifc: "IfcRailing"
+          tipo.ifc: "[ GUARDRAIL : HANDRAIL ]"
+          descrição: "Guarda-corpo · Corrimão"
+          código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
+          bimbr.tabela.do.sistema: "Elementos da construção"
 
     - Indivíduo:
         nome: A-11
         classe: BIMBR.ID
         Fatos:
-          é.pertencente.a: "IDS_NACIONAL"
-          descrição: "Código identificador do Sistema Nacional IDS da Estratégia BIM BR."
+          é.pertencente.a: "IDS_NACIONAL_Disciplinas"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
+          bimbr.disciplina: "Arquitetura"
+          bimbr.objeto: "Aparelho sanitário"
+          entidade.ifc: "IfcSanitaryTerminal"
+          tipo.ifc: "[ WASHHANDBASIN : TOILETPAN : SINK : SHOWER ]"
+          descrição: "Elementos terminais em instalações hidráulicas"
+          código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
+          bimbr.tabela.do.sistema: "Elementos da construção"
+
+    - Indivíduo:
+        nome: C-01
+        classe: BIMBR.ID
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL_Disciplinas"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
+          descrição: "Verificar"
+          bimbr.objeto: "Verificar"
+          entidade.ifc: "Verificar"
+          tipo.ifc: "Verificar"
+          descrição: "Verificar"
+          código.órgão: "Verificar"
+          bimbr.tabela.do.sistema: "Verificar"
 
     - Indivíduo:
         nome: C-02
         classe: BIMBR.ID
         Fatos:
-          é.pertencente.a: "IDS_NACIONAL"
-          descrição: "Código identificador do Sistema Nacional IDS da Estratégia BIM BR."
+          é.pertencente.a: "IDS_NACIONAL_Disciplinas"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
+          descrição: "Verificar"
+          bimbr.objeto: "Verificar"
+          entidade.ifc: "Verificar"
+          tipo.ifc: "Verificar"
+          descrição: "Verificar"
+          código.órgão: "Verificar"
+          bimbr.tabela.do.sistema: "Verificar"
 
     - Indivíduo:
         nome: C-03
         classe: BIMBR.ID
         Fatos:
-          é.pertencente.a: "IDS_NACIONAL"
-          descrição: "Código identificador do Sistema Nacional IDS da Estratégia BIM BR."
+          é.pertencente.a: "IDS_NACIONAL_Disciplinas"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
+          bimbr.disciplina: "Comum"
+          bimbr.objeto: "Edificação"
+          entidade.ifc: "IfcBuilding"
+          tipo.ifc: "[ — ]"
+          descrição: "Classe de tipo de edificação (tabela de edificações do sistema adotado) — um código por edificação"
+          código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
+          bimbr.tabela.do.sistema: "Tipos de edificação"
 
     - Indivíduo:
         nome: C-04
         classe: BIMBR.ID
         Fatos:
-          é.pertencente.a: "IDS_NACIONAL"
-          descrição: "Código identificador do Sistema Nacional IDS da Estratégia BIM BR."
+          é.pertencente.a: "IDS_NACIONAL_Disciplinas"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
+          descrição: "Verificar"
+          bimbr.objeto: "Verificar"
+          entidade.ifc: "Verificar"
+          tipo.ifc: "Verificar"
+          descrição: "Verificar"
+          código.órgão: "Verificar"
+          bimbr.tabela.do.sistema: "Verificar"
 
     - Indivíduo:
         nome: C-05
         classe: BIMBR.ID
         Fatos:
-          é.pertencente.a: "IDS_NACIONAL"
-          descrição: "Código identificador do Sistema Nacional IDS da Estratégia BIM BR."
+          é.pertencente.a: "IDS_NACIONAL_Disciplinas"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
+          bimbr.disciplina: "Comum"
+          bimbr.objeto: "Ambiente"
+          entidade.ifc: "IfcSpace"
+          tipo.ifc: "[ — ]"
+          descrição: "Classe de espaço (tabela de espaços do sistema adotado)"
+          código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
+          bimbr.tabela.do.sistema: "Espaços"
 
     - Indivíduo:
         nome: E-01
         classe: BIMBR.ID
         Fatos:
-          é.pertencente.a: "IDS_NACIONAL"
-          descrição: "Código identificador do Sistema Nacional IDS da Estratégia BIM BR."
+          é.pertencente.a: "IDS_NACIONAL_Disciplinas"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
+          bimbr.disciplina: "Estrutura"
+          bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
+          entidade.ifc: "IfcFooting"
+          tipo.ifc: "[ PAD_FOOTING : STRIP_FOOTING : FOOTING_BEAM : PILE_CAP ]"
+          descrição: "Sapata · Bloco de fundação · Radier"
+          código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
+          bimbr.tabela.do.sistema: "Elementos da construção"
 
     - Indivíduo:
         nome: E-02
         classe: BIMBR.ID
         Fatos:
-          é.pertencente.a: "IDS_NACIONAL"
-          descrição: "Código identificador do Sistema Nacional IDS da Estratégia BIM BR."
+          é.pertencente.a: "IDS_NACIONAL_Disciplinas"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
+          bimbr.disciplina: "Estrutura"
+          bimbr.objeto: "Estaca"
+          entidade.ifc: "IfcPile"
+          tipo.ifc: "[ — ]"
+          descrição: "Estaca"
+          código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
+          bimbr.tabela.do.sistema: "Elementos da construção"
 
     - Indivíduo:
         nome: E-03
         classe: BIMBR.ID
         Fatos:
-          é.pertencente.a: "IDS_NACIONAL"
-          descrição: "Código identificador do Sistema Nacional IDS da Estratégia BIM BR."
+          é.pertencente.a: "IDS_NACIONAL_Disciplinas"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
+          bimbr.disciplina: "Estrutura"
+          bimbr.objeto: "Pilar"
+          entidade.ifc: "IfcColumn"
+          tipo.ifc: "[ COLUMN ]"
+          descrição: "Pilar"
+          código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
+          bimbr.tabela.do.sistema: "Elementos da construção"
 
     - Indivíduo:
         nome: E-04
         classe: BIMBR.ID
         Fatos:
-          é.pertencente.a: "IDS_NACIONAL"
-          descrição: "Código identificador do Sistema Nacional IDS da Estratégia BIM BR."
+          é.pertencente.a: "IDS_NACIONAL_Disciplinas"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
+          bimbr.disciplina: "Estrutura"
+          bimbr.objeto: "Viga"
+          entidade.ifc: "IfcBeam"
+          tipo.ifc: "[ BEAM ]"
+          descrição: "Viga"
+          código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
+          bimbr.tabela.do.sistema: "Elementos da construção"
 
     - Indivíduo:
         nome: E-05
         classe: BIMBR.ID
         Fatos:
-          é.pertencente.a: "IDS_NACIONAL"
-          descrição: "Código identificador do Sistema Nacional IDS da Estratégia BIM BR."
+          é.pertencente.a: "IDS_NACIONAL_Disciplinas"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
+          bimbr.disciplina: "Estrutura"
+          bimbr.objeto: "Laje"
+          entidade.ifc: "IfcSlab"
+          tipo.ifc: "[ FLOOR : ROOF : BASESLAB ]"
+          descrição: "Laje"
+          código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
+          bimbr.tabela.do.sistema: "Elementos da construção"
 
     - Indivíduo:
         nome: E-06
         classe: BIMBR.ID
         Fatos:
-          é.pertencente.a: "IDS_NACIONAL"
-          descrição: "Código identificador do Sistema Nacional IDS da Estratégia BIM BR."
+          é.pertencente.a: "IDS_NACIONAL_Disciplinas"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
+          bimbr.disciplina: "Estrutura"
+          bimbr.objeto: "Parede estrutural"
+          entidade.ifc: "IfcWall"
+          tipo.ifc: "[ STANDARD : SHEAR ]"
+          descrição: "Parede"
+          código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
+          bimbr.tabela.do.sistema: "Elementos da construção"
 
     - Indivíduo:
         nome: E-07
         classe: BIMBR.ID
         Fatos:
-          é.pertencente.a: "IDS_NACIONAL"
-          descrição: "Código identificador do Sistema Nacional IDS da Estratégia BIM BR."
+          é.pertencente.a: "IDS_NACIONAL_Disciplinas"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
+          bimbr.disciplina: "Verificar"
+          bimbr.objeto: "Verificar"
+          entidade.ifc: "Verificar"
+          tipo.ifc: "Verificar"
+          descrição: "Verificar"
+          código.órgão: "Verificar"
+          bimbr.tabela.do.sistema: "Verificar"
 
     - Indivíduo:
         nome: I-01
         classe: BIMBR.ID
         Fatos:
-          é.pertencente.a: "IDS_NACIONAL"
-          descrição: "Código identificador do Sistema Nacional IDS da Estratégia BIM BR."
+          é.pertencente.a: "IDS_NACIONAL_Disciplinas"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
+          bimbr.disciplina: "Instalações"
+          bimbr.objeto: "Tubulação de água"
+          entidade.ifc: "IfcPipeSegment"
+          tipo.ifc: "[ RIGIDSEGMENT ]"
+          descrição: "Elementos distribuidores em instalações hidráulicas"
+          código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
+          bimbr.tabela.do.sistema: "Elementos da construção"
 
     - Indivíduo:
         nome: I-02
         classe: BIMBR.ID
         Fatos:
-          é.pertencente.a: "IDS_NACIONAL"
-          descrição: "Código identificador do Sistema Nacional IDS da Estratégia BIM BR."
+          é.pertencente.a: "IDS_NACIONAL_Disciplinas"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
+          bimbr.disciplina: "Instalações"
+          bimbr.objeto: "Conexão hidráulica"
+          entidade.ifc: "IfcPipeFitting"
+          tipo.ifc: "[ — ]"
+          descrição: "Elementos conectores em instalações hidráulicas"
+          código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
+          bimbr.tabela.do.sistema: "Elementos da construção"
 
     - Indivíduo:
         nome: I-03
         classe: BIMBR.ID
         Fatos:
-          é.pertencente.a: "IDS_NACIONAL"
-          descrição: "Código identificador do Sistema Nacional IDS da Estratégia BIM BR."
+          é.pertencente.a: "IDS_NACIONAL_Disciplinas"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
+          bimbr.disciplina: "Instalações"
+          bimbr.objeto: "Registro / válvula"
+          entidade.ifc: "IfcValve"
+          tipo.ifc: "[ — ]"
+          descrição: "Elementos controladores de fluxo em instalações hidráulicas"
+          código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
+          bimbr.tabela.do.sistema: "Elementos da construção"
 
     - Indivíduo:
         nome: I-04
         classe: BIMBR.ID
         Fatos:
-          é.pertencente.a: "IDS_NACIONAL"
-          descrição: "Código identificador do Sistema Nacional IDS da Estratégia BIM BR."
+          é.pertencente.a: "IDS_NACIONAL_Disciplinas"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
+          bimbr.disciplina: "Instalações"
+          bimbr.objeto: "Reservatório"
+          entidade.ifc: "IfcTank"
+          tipo.ifc: "[ STORAGE ]"
+          descrição: "Elementos para reservação de água potável"
+          código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
+          bimbr.tabela.do.sistema: "Elementos da construção"
 
     - Indivíduo:
         nome: I-05
         classe: BIMBR.ID
         Fatos:
-          é.pertencente.a: "IDS_NACIONAL"
-          descrição: "Código identificador do Sistema Nacional IDS da Estratégia BIM BR."
+          é.pertencente.a: "IDS_NACIONAL_Disciplinas"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
+          bimbr.disciplina: "Instalações"
+          bimbr.objeto: "Tubulação de esgoto / pluvial"
+          entidade.ifc: "IfcPipeSegment"
+          tipo.ifc: "[ RIGIDSEGMENT : GUTTER ]"
+          descrição: "Elementos distribuidores em instalações sanitárias · Esgotamento de águas pluviais"
+          código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
+          bimbr.tabela.do.sistema: "Elementos da construção"
 
     - Indivíduo:
         nome: I-06
         classe: BIMBR.ID
         Fatos:
-          é.pertencente.a: "IDS_NACIONAL"
-          descrição: "Código identificador do Sistema Nacional IDS da Estratégia BIM BR."
+          é.pertencente.a: "IDS_NACIONAL_Disciplinas"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
+          bimbr.disciplina: "Instalações"
+          bimbr.objeto: "Caixa de inspeção / gordura / passagem"
+          entidade.ifc: "IfcDistributionChamberElement"
+          tipo.ifc: "[ INSPECTIONCHAMBER : TRENCH : SUMP ]"
+          descrição: "Elementos de inspeção de instalações sanitárias"
+          código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
+          bimbr.tabela.do.sistema: "Elementos da construção"
 
     - Indivíduo:
         nome: I-07
         classe: BIMBR.ID
         Fatos:
-          é.pertencente.a: "IDS_NACIONAL"
-          descrição: "Código identificador do Sistema Nacional IDS da Estratégia BIM BR."
+          é.pertencente.a: "IDS_NACIONAL_Disciplinas"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
+          bimbr.disciplina: "Instalações"
+          bimbr.objeto: "Quadro de distribuição"
+          entidade.ifc: "IfcElectricDistributionBoard"
+          tipo.ifc: "[ DISTRIBUTIONBOARD : CONSUMERUNIT ]"
+          descrição: "Quadro de distribuição residencial · Painel geral de baixa tensão"
+          código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
+          bimbr.tabela.do.sistema: "Elementos da construção"
 
     - Indivíduo:
         nome: I-08
         classe: BIMBR.ID
         Fatos:
-          é.pertencente.a: "IDS_NACIONAL"
-          descrição: "Código identificador do Sistema Nacional IDS da Estratégia BIM BR."
+          é.pertencente.a: "IDS_NACIONAL_Disciplinas"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
+          bimbr.disciplina: "Instalações"
+          bimbr.objeto: "Disjuntor / dispositivo de proteção"
+          entidade.ifc: "IfcProtectiveDevice"
+          tipo.ifc: "[ CIRCUITBREAKER : RESIDUALCURRENTCIRCUITBREAKER ]"
+          descrição: "Disjuntores"
+          código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
+          bimbr.tabela.do.sistema: "Elementos da construção"
 
     - Indivíduo:
         nome: I-09
         classe: BIMBR.ID
         Fatos:
-          é.pertencente.a: "IDS_NACIONAL"
-          descrição: "Código identificador do Sistema Nacional IDS da Estratégia BIM BR."
+          é.pertencente.a: "IDS_NACIONAL_Disciplinas"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
+          bimbr.disciplina: "Instalações"
+          bimbr.objeto: "Eletroduto / eletrocalha"
+          entidade.ifc: "IfcCableCarrierSegment"
+          tipo.ifc: "[ CONDUITSEGMENT : CABLETRAYSEGMENT ]"
+          descrição: "Condutos"
+          código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
+          bimbr.tabela.do.sistema: "Elementos da construção"
 
     - Indivíduo:
         nome: I-10
         classe: BIMBR.ID
         Fatos:
-          é.pertencente.a: "IDS_NACIONAL"
-          descrição: "Código identificador do Sistema Nacional IDS da Estratégia BIM BR."
+          é.pertencente.a: "IDS_NACIONAL_Disciplinas"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
+          bimbr.disciplina: "Instalações"
+          bimbr.objeto: "Circuito / condutor"
+          entidade.ifc: "IfcCableSegment"
+          tipo.ifc: "[ CABLESEGMENT : CONDUCTORSEGMENT ]"
+          descrição: "Circuitos · Elementos condutores de corrente"
+          código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
+          bimbr.tabela.do.sistema: "Elementos da construção"
 
     - Indivíduo:
         nome: I-11
         classe: BIMBR.ID
         Fatos:
-          é.pertencente.a: "IDS_NACIONAL"
-          descrição: "Código identificador do Sistema Nacional IDS da Estratégia BIM BR."
+          é.pertencente.a: "IDS_NACIONAL_Disciplinas"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
+          bimbr.disciplina: "Instalações"
+          bimbr.objeto: "Tomada"
+          entidade.ifc: "IfcOutlet"
+          tipo.ifc: "[ POWEROUTLET : DATAOUTLET ]"
+          descrição: "Elementos para o fornecimento de corrente"
+          código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
+          bimbr.tabela.do.sistema: "Elementos da construção"
 
     - Indivíduo:
         nome: I-12
         classe: BIMBR.ID
         Fatos:
-          é.pertencente.a: "IDS_NACIONAL"
-          descrição: "Código identificador do Sistema Nacional IDS da Estratégia BIM BR."
+          é.pertencente.a: "IDS_NACIONAL_Disciplinas"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
+          bimbr.disciplina: "Instalações"
+          bimbr.objeto: "Interruptor"
+          entidade.ifc: "IfcSwitchingDevice"
+          tipo.ifc: "[ TOGGLESWITCH ]"
+          descrição: "Interruptores"
+          código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
+          bimbr.tabela.do.sistema: "Elementos da construção"
 
     - Indivíduo:
         nome: I-13
         classe: BIMBR.ID
         Fatos:
-          é.pertencente.a: "IDS_NACIONAL"
-          descrição: "Código identificador do Sistema Nacional IDS da Estratégia BIM BR."
+          é.pertencente.a: "IDS_NACIONAL_Disciplinas"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
+          bimbr.disciplina: "Instalações"
+          bimbr.objeto: "Luminária"
+          entidade.ifc: "IfcLightFixture"
+          tipo.ifc: "[ POINTSOURCE : DIRECTIONSOURCE ]"
+          descrição: "Elementos de iluminação de uso geral · Iluminação de emergência"
+          código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
+          bimbr.tabela.do.sistema: "Elementos da construção"
 
     - Indivíduo:
         nome: I-14
         classe: BIMBR.ID
         Fatos:
-          é.pertencente.a: "IDS_NACIONAL"
-          descrição: "Código identificador do Sistema Nacional IDS da Estratégia BIM BR."
+          é.pertencente.a: "IDS_NACIONAL_Disciplinas"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
+          bimbr.disciplina: "Instalações"
+          bimbr.objeto: "Equipamento de climatização"
+          entidade.ifc: "IfcUnitaryEquipment"
+          tipo.ifc: "[ SPLITSYSTEM : AIRCONDITIONINGUNIT ]"
+          descrição: "Elementos de expansão direta – unidades compactas"
+          código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
+          bimbr.tabela.do.sistema: "Elementos da construção"
 
     - Indivíduo:
         nome: I-15
         classe: BIMBR.ID
         Fatos:
-          é.pertencente.a: "IDS_NACIONAL"
-          descrição: "Código identificador do Sistema Nacional IDS da Estratégia BIM BR."
+          é.pertencente.a: "IDS_NACIONAL_Disciplinas"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
+          bimbr.disciplina: "Instalações"
+          bimbr.objeto: "Duto de ar"
+          entidade.ifc: "IfcDuctSegment"
+          tipo.ifc: "[ RIGIDSEGMENT ]"
+          descrição: "Duto rígido · Duto de ar de exaustão"
+          código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
+          bimbr.tabela.do.sistema: "Elementos da construção"
 
     - Indivíduo:
         nome: I-16
         classe: BIMBR.ID
         Fatos:
-          é.pertencente.a: "IDS_NACIONAL"
-          descrição: "Código identificador do Sistema Nacional IDS da Estratégia BIM BR."
+          é.pertencente.a: "IDS_NACIONAL_Disciplinas"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
+          bimbr.disciplina: "Instalações"
+          bimbr.objeto: "Difusor / grelha"
+          entidade.ifc: "IfcAirTerminal"
+          tipo.ifc: "[ DIFFUSER : GRILLE : REGISTER ]"
+          descrição: "Elementos para difusão de ar"
+          código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
+          bimbr.tabela.do.sistema: "Elementos da construção"
 
     - Indivíduo:
         nome: I-17
         classe: BIMBR.ID
         Fatos:
-          é.pertencente.a: "IDS_NACIONAL"
-          descrição: "Código identificador do Sistema Nacional IDS da Estratégia BIM BR."
+          é.pertencente.a: "IDS_NACIONAL_Disciplinas"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
+          bimbr.disciplina: "Instalações"
+          bimbr.objeto: "Hidrante / extintor"
+          entidade.ifc: "IfcFireSuppressionTerminal"
+          tipo.ifc: "[ HOSEREEL : FIREHYDRANT ]"
+          descrição: "Elementos para controle de crescimento e supressão de incêndio"
+          código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
+          bimbr.tabela.do.sistema: "Elementos da construção"
 
     - Indivíduo:
         nome: I-18
         classe: BIMBR.ID
         Fatos:
-          é.pertencente.a: "IDS_NACIONAL"
-          descrição: "Código identificador do Sistema Nacional IDS da Estratégia BIM BR."
+          é.pertencente.a: "IDS_NACIONAL_Disciplinas"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
+          bimbr.disciplina: "Instalações"
+          bimbr.objeto: "Detector / alarme / sinalização de emergência"
+          entidade.ifc: "IfcSensor / IfcAlarm"
+          tipo.ifc: "[ SMOKESENSOR : BELL : LIGHT ]"
+          descrição: "Detecção de incêndio · Alerta de incêndio"
+          código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
+          bimbr.tabela.do.sistema: "Elementos da construção"
 
     - Indivíduo:
         nome: I-19
         classe: BIMBR.ID
         Fatos:
-          é.pertencente.a: "IDS_NACIONAL"
-          descrição: "Código identificador do Sistema Nacional IDS da Estratégia BIM BR."
+          é.pertencente.a: "IDS_NACIONAL_Disciplinas"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
+          bimbr.disciplina: "Instalações"
+          bimbr.objeto: "SPDA (captação, descida, aterramento)"
+          entidade.ifc: "IfcCableSegment / IfcJunctionBox"
+          tipo.ifc: "[ — ]"
+          descrição: "Elementos de sistemas de proteção a descargas atmosféricas"
+          código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
+          bimbr.tabela.do.sistema: "Elementos da construção"
 
     - Indivíduo:
         nome: IDS_EAP
         classe: BIMBR.Tratamento
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Forma de tratamento da informação do Sistema Nacional IDS da Estratégia BIM BR."
           descrição: "IDS complementar EAP"
 
@@ -8803,6 +8586,7 @@ Ontologia:
         classe: BIMBR.Tratamento
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Forma de tratamento da informação do Sistema Nacional IDS da Estratégia BIM BR."
           descrição: "IDS complementar Execução"
 
@@ -8811,6 +8595,7 @@ Ontologia:
         classe: BIMBR.Tratamento
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Forma de tratamento da informação do Sistema Nacional IDS da Estratégia BIM BR."
           descrição: "IDS F0"
 
@@ -8819,6 +8604,7 @@ Ontologia:
         classe: BIMBR.Tratamento
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Forma de tratamento da informação do Sistema Nacional IDS da Estratégia BIM BR."
           descrição: "IDS F1"
 
@@ -8827,6 +8613,7 @@ Ontologia:
         classe: BIMBR.Tratamento
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Forma de tratamento da informação do Sistema Nacional IDS da Estratégia BIM BR."
           descrição: "IDS F2"
 
@@ -8835,6 +8622,7 @@ Ontologia:
         classe: BIMBR.Tratamento
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Forma de tratamento da informação do Sistema Nacional IDS da Estratégia BIM BR."
           descrição: "IDS F3"
 
@@ -8843,6 +8631,7 @@ Ontologia:
         classe: BIMBR.Tratamento
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Forma de tratamento da informação do Sistema Nacional IDS da Estratégia BIM BR."
           descrição: "IDS F4"
 
@@ -8851,6 +8640,7 @@ Ontologia:
         classe: BIMBR.Tratamento
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Forma de tratamento da informação do Sistema Nacional IDS da Estratégia BIM BR."
           descrição: "IDS F5"
 
@@ -8859,6 +8649,7 @@ Ontologia:
         classe: BIMBR.Tratamento
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Forma de tratamento da informação do Sistema Nacional IDS da Estratégia BIM BR."
           descrição: "IDS F6"
 
@@ -8867,6 +8658,7 @@ Ontologia:
         classe: BIMBR.Tratamento
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Forma de tratamento da informação do Sistema Nacional IDS da Estratégia BIM BR."
           descrição: "IDS F7"
 
@@ -8875,6 +8667,7 @@ Ontologia:
         classe: BIMBR.Tratamento
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Forma de tratamento da informação do Sistema Nacional IDS da Estratégia BIM BR."
           descrição: "Inerente ao esquema"
 
@@ -8883,6 +8676,7 @@ Ontologia:
         classe: BIMBR.Tratamento
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Forma de tratamento da informação do Sistema Nacional IDS da Estratégia BIM BR."
           descrição: "Verificação G"
 
@@ -8891,6 +8685,7 @@ Ontologia:
         classe: BIMBR.Tratamento
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Forma de tratamento da informação do Sistema Nacional IDS da Estratégia BIM BR."
           descrição: "Verificação_T"
 
@@ -8899,6 +8694,7 @@ Ontologia:
         classe: BIMBR.Grupo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Atores"
 
     - Indivíduo:
@@ -8906,6 +8702,7 @@ Ontologia:
         classe: BIMBR.Grupo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Atributo"
 
     - Indivíduo:
@@ -8913,6 +8710,7 @@ Ontologia:
         classe: BIMBR.Grupo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Atributos"
 
     - Indivíduo:
@@ -8920,6 +8718,7 @@ Ontologia:
         classe: BIMBR.Grupo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Classificação"
 
     - Indivíduo:
@@ -8927,6 +8726,7 @@ Ontologia:
         classe: BIMBR.Grupo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Contenção"
 
     - Indivíduo:
@@ -8934,6 +8734,7 @@ Ontologia:
         classe: BIMBR.Grupo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Documento"
 
     - Indivíduo:
@@ -8941,6 +8742,7 @@ Ontologia:
         classe: BIMBR.Grupo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Endereço"
 
     - Indivíduo:
@@ -8948,6 +8750,7 @@ Ontologia:
         classe: BIMBR.Grupo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Geometria"
 
     - Indivíduo:
@@ -8955,6 +8758,7 @@ Ontologia:
         classe: BIMBR.Grupo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Georreferenciamento"
 
     - Indivíduo:
@@ -8962,6 +8766,7 @@ Ontologia:
         classe: BIMBR.Grupo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Intervenção"
 
     - Indivíduo:
@@ -8969,6 +8774,7 @@ Ontologia:
         classe: BIMBR.Grupo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Material"
 
     - Indivíduo:
@@ -8976,6 +8782,7 @@ Ontologia:
         classe: BIMBR.Grupo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Sistema"
 
     - Indivíduo:
@@ -8983,6 +8790,7 @@ Ontologia:
         classe: BIMBR.Grupo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Tipo de ambiente"
 
     - Indivíduo:
@@ -8990,6 +8798,7 @@ Ontologia:
         classe: BIMBR.Grupo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Tipo"
 
     - Indivíduo:
@@ -8997,6 +8806,7 @@ Ontologia:
         classe: BIMBR.Grupo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Unidades"
 
     - Indivíduo:
@@ -9004,6 +8814,7 @@ Ontologia:
         classe: BIMBR.Grupo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "[Pset da contratação]"
 
     - Indivíduo:
@@ -9011,6 +8822,7 @@ Ontologia:
         classe: BIMBR.Grupo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Pset_BeamCommon"
 
     - Indivíduo:
@@ -9018,6 +8830,7 @@ Ontologia:
         classe: BIMBR.Grupo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Pset_BuildingCommon"
 
     - Indivíduo:
@@ -9025,6 +8838,7 @@ Ontologia:
         classe: BIMBR.Grupo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Pset_CableCarrierSegmentTypeConduitSegment"
 
     - Indivíduo:
@@ -9032,6 +8846,7 @@ Ontologia:
         classe: BIMBR.Grupo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Pset_ColumnCommon"
 
     - Indivíduo:
@@ -9039,6 +8854,7 @@ Ontologia:
         classe: BIMBR.Grupo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Pset_CoveringCommon"
 
     - Indivíduo:
@@ -9046,6 +8862,7 @@ Ontologia:
         classe: BIMBR.Grupo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Pset_DoorCommon"
 
     - Indivíduo:
@@ -9053,6 +8870,7 @@ Ontologia:
         classe: BIMBR.Grupo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Pset_DuctSegmentTypeCommon"
 
     - Indivíduo:
@@ -9060,6 +8878,7 @@ Ontologia:
         classe: BIMBR.Grupo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Pset_ElectricDistributionBoardTypeCommon"
 
     - Indivíduo:
@@ -9067,6 +8886,7 @@ Ontologia:
         classe: BIMBR.Grupo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Pset_FootingCommon"
 
     - Indivíduo:
@@ -9074,6 +8894,7 @@ Ontologia:
         classe: BIMBR.Grupo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Pset_LightFixtureTypeCommon"
 
     - Indivíduo:
@@ -9081,6 +8902,7 @@ Ontologia:
         classe: BIMBR.Grupo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Pset_OutletTypeCommon"
 
     - Indivíduo:
@@ -9088,6 +8910,7 @@ Ontologia:
         classe: BIMBR.Grupo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Pset_PileCommon"
 
     - Indivíduo:
@@ -9095,6 +8918,7 @@ Ontologia:
         classe: BIMBR.Grupo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Pset_PipeSegmentTypeCommon"
 
     - Indivíduo:
@@ -9102,6 +8926,7 @@ Ontologia:
         classe: BIMBR.Grupo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Pset_RailingCommon"
 
     - Indivíduo:
@@ -9109,6 +8934,7 @@ Ontologia:
         classe: BIMBR.Grupo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Pset_RampCommon"
 
     - Indivíduo:
@@ -9116,6 +8942,7 @@ Ontologia:
         classe: BIMBR.Grupo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Pset_RoofCommon"
 
     - Indivíduo:
@@ -9123,6 +8950,7 @@ Ontologia:
         classe: BIMBR.Grupo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Pset_SlabCommon"
 
     - Indivíduo:
@@ -9130,6 +8958,7 @@ Ontologia:
         classe: BIMBR.Grupo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Pset_StairCommon"
 
     - Indivíduo:
@@ -9137,6 +8966,7 @@ Ontologia:
         classe: BIMBR.Grupo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Pset_SwitchingDeviceTypeCommon"
 
     - Indivíduo:
@@ -9144,6 +8974,7 @@ Ontologia:
         classe: BIMBR.Grupo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Pset_TankTypeCommon"
 
     - Indivíduo:
@@ -9151,6 +8982,7 @@ Ontologia:
         classe: BIMBR.Grupo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Pset_ValveTypeCommon"
 
     - Indivíduo:
@@ -9158,6 +8990,7 @@ Ontologia:
         classe: BIMBR.Grupo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Pset_WallCommon"
 
     - Indivíduo:
@@ -9165,6 +8998,7 @@ Ontologia:
         classe: BIMBR.Grupo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Pset_WindowCommon"
 
     - Indivíduo:
@@ -9172,6 +9006,7 @@ Ontologia:
         classe: BIMBR.Grupo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Qto_BeamBaseQuantities"
 
     - Indivíduo:
@@ -9179,6 +9014,7 @@ Ontologia:
         classe: BIMBR.Grupo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Qto_CableCarrierSegmentBaseQuantities"
 
     - Indivíduo:
@@ -9186,6 +9022,7 @@ Ontologia:
         classe: BIMBR.Grupo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Qto_ColumnBaseQuantities"
 
     - Indivíduo:
@@ -9193,6 +9030,7 @@ Ontologia:
         classe: BIMBR.Grupo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Qto_CoveringBaseQuantities"
 
     - Indivíduo:
@@ -9200,6 +9038,7 @@ Ontologia:
         classe: BIMBR.Grupo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Qto_DoorBaseQuantities"
 
     - Indivíduo:
@@ -9207,6 +9046,7 @@ Ontologia:
         classe: BIMBR.Grupo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Qto_DuctSegmentBaseQuantities"
 
     - Indivíduo:
@@ -9214,6 +9054,7 @@ Ontologia:
         classe: BIMBR.Grupo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Qto_FootingBaseQuantities"
 
     - Indivíduo:
@@ -9221,6 +9062,7 @@ Ontologia:
         classe: BIMBR.Grupo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Qto_PileBaseQuantities"
 
     - Indivíduo:
@@ -9228,6 +9070,7 @@ Ontologia:
         classe: BIMBR.Grupo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Qto_PipeSegmentBaseQuantities"
 
     - Indivíduo:
@@ -9235,6 +9078,7 @@ Ontologia:
         classe: BIMBR.Grupo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Qto_RailingBaseQuantities"
 
     - Indivíduo:
@@ -9242,6 +9086,7 @@ Ontologia:
         classe: BIMBR.Grupo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Qto_RoofBaseQuantities"
 
     - Indivíduo:
@@ -9249,6 +9094,7 @@ Ontologia:
         classe: BIMBR.Grupo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Qto_SlabBaseQuantities"
 
     - Indivíduo:
@@ -9256,6 +9102,7 @@ Ontologia:
         classe: BIMBR.Grupo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Qto_SpaceBaseQuantities"
 
     - Indivíduo:
@@ -9263,6 +9110,7 @@ Ontologia:
         classe: BIMBR.Grupo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Qto_WallBaseQuantities"
 
     - Indivíduo:
@@ -9270,6 +9118,7 @@ Ontologia:
         classe: BIMBR.Grupo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Qto_WindowBaseQuantities"
 
     - Indivíduo:
@@ -9277,6 +9126,7 @@ Ontologia:
         classe: BIMBR.Item
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "IfcActor — partes requerente e fornecedora líder (CNPJ); gestor, fiscal e responsável técnico quando designados (matrícula ou registro)"
 
     - Indivíduo:
@@ -9284,6 +9134,7 @@ Ontologia:
         classe: BIMBR.Item
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Name — código do empreendimento"
 
     - Indivíduo:
@@ -9291,6 +9142,7 @@ Ontologia:
         classe: BIMBR.Item
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "LongName — nome do empreendimento"
 
     - Indivíduo:
@@ -9298,6 +9150,7 @@ Ontologia:
         classe: BIMBR.Item
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Phase — nome da fase (lista F0–F7 da ficha)"
 
     - Indivíduo:
@@ -9305,6 +9158,7 @@ Ontologia:
         classe: BIMBR.Item
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Name"
 
     - Indivíduo:
@@ -9312,6 +9166,7 @@ Ontologia:
         classe: BIMBR.Item
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "LongName — nome da edificação ou do conjunto de blocos"
 
     - Indivíduo:
@@ -9319,6 +9174,7 @@ Ontologia:
         classe: BIMBR.Item
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Name — convenção da ficha"
 
     - Indivíduo:
@@ -9326,6 +9182,7 @@ Ontologia:
         classe: BIMBR.Item
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Elevation — cota real"
 
     - Indivíduo:
@@ -9333,6 +9190,7 @@ Ontologia:
         classe: BIMBR.Item
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "GlobalId"
 
     - Indivíduo:
@@ -9340,6 +9198,7 @@ Ontologia:
         classe: BIMBR.Item
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "PredefinedType"
 
     - Indivíduo:
@@ -9347,6 +9206,7 @@ Ontologia:
         classe: BIMBR.Item
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Name — identificação do quadro (QD-nn)"
 
     - Indivíduo:
@@ -9354,6 +9214,7 @@ Ontologia:
         classe: BIMBR.Item
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Name — identificador único do ambiente (número da planta)"
 
     - Indivíduo:
@@ -9361,6 +9222,7 @@ Ontologia:
         classe: BIMBR.Item
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "LongName — denominação"
 
     - Indivíduo:
@@ -9368,6 +9230,7 @@ Ontologia:
         classe: BIMBR.Item
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "ElevationOfRefHeight"
 
     - Indivíduo:
@@ -9375,6 +9238,7 @@ Ontologia:
         classe: BIMBR.Item
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "NominalDiameter"
 
     - Indivíduo:
@@ -9382,6 +9246,7 @@ Ontologia:
         classe: BIMBR.Item
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "RefLatitude, RefLongitude, RefElevation — SIRGAS 2000"
 
     - Indivíduo:
@@ -9389,6 +9254,7 @@ Ontologia:
         classe: BIMBR.Item
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
 
     - Indivíduo:
@@ -9396,6 +9262,7 @@ Ontologia:
         classe: BIMBR.Item
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "IfcClassificationReference — sistema declarado na ficha (tabela de tipos de edificação)"
 
     - Indivíduo:
@@ -9403,6 +9270,7 @@ Ontologia:
         classe: BIMBR.Item
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "IfcClassificationReference — sistema declarado na ficha (tabela de espaços)"
 
     - Indivíduo:
@@ -9410,6 +9278,7 @@ Ontologia:
         classe: BIMBR.Item
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
 
     - Indivíduo:
@@ -9417,6 +9286,7 @@ Ontologia:
         classe: BIMBR.Item
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "IfcDocumentInformation — instrumento contratual (tipo e número) e ART/RRT (número)"
 
     - Indivíduo:
@@ -9424,6 +9294,7 @@ Ontologia:
         classe: BIMBR.Item
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Endereço do empreendimento (país, UF, município, CEP, logradouro) — no IFC4, SiteAddress (IfcPostalAddress); no IFC4X3_ADD2, Pset_Address"
 
     - Indivíduo:
@@ -9431,6 +9302,7 @@ Ontologia:
         classe: BIMBR.Item
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "G·3D·A"
 
     - Indivíduo:
@@ -9438,6 +9310,7 @@ Ontologia:
         classe: BIMBR.Item
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "S·3D·R"
 
     - Indivíduo:
@@ -9445,6 +9318,7 @@ Ontologia:
         classe: BIMBR.Item
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "G·3D·R"
 
     - Indivíduo:
@@ -9452,6 +9326,7 @@ Ontologia:
         classe: BIMBR.Item
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "E·3D·A"
 
     - Indivíduo:
@@ -9459,6 +9334,7 @@ Ontologia:
         classe: BIMBR.Item
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "IfcMapConversion / IfcProjectedCRS — EPSG da zona UTM"
 
     - Indivíduo:
@@ -9466,6 +9342,7 @@ Ontologia:
         classe: BIMBR.Item
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Pset_ProjectCommon.ProjectType — tipo de intervenção (só no IFC4X3_ADD2)"
 
     - Indivíduo:
@@ -9473,6 +9350,7 @@ Ontologia:
         classe: BIMBR.Item
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "IfcMaterialLayerSet — camadas"
 
     - Indivíduo:
@@ -9480,6 +9358,7 @@ Ontologia:
         classe: BIMBR.Item
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "IfcMaterial — classe do concreto"
 
     - Indivíduo:
@@ -9487,6 +9366,7 @@ Ontologia:
         classe: BIMBR.Item
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "IfcMaterial — classe do concreto / aço"
 
     - Indivíduo:
@@ -9494,6 +9374,7 @@ Ontologia:
         classe: BIMBR.Item
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "IfcMaterial — classe do concreto / bloco estrutural"
 
     - Indivíduo:
@@ -9501,6 +9382,7 @@ Ontologia:
         classe: BIMBR.Item
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "IfcMaterial"
 
     - Indivíduo:
@@ -9508,6 +9390,7 @@ Ontologia:
         classe: BIMBR.Item
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "IfcSystem / IfcDistributionSystem — pertencimento"
 
     - Indivíduo:
@@ -9515,6 +9398,7 @@ Ontologia:
         classe: BIMBR.Item
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "IfcDistributionSystem — esgoto, ventilação, pluvial"
 
     - Indivíduo:
@@ -9522,6 +9406,7 @@ Ontologia:
         classe: BIMBR.Item
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "IfcDistributionSystem — circuito e quadro de origem"
 
     - Indivíduo:
@@ -9529,6 +9414,7 @@ Ontologia:
         classe: BIMBR.Item
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "IfcDistributionSystem — circuito"
 
     - Indivíduo:
@@ -9536,6 +9422,7 @@ Ontologia:
         classe: BIMBR.Item
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "IfcDistributionSystem — SPDA"
 
     - Indivíduo:
@@ -9543,6 +9430,7 @@ Ontologia:
         classe: BIMBR.Item
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "ObjectType ou propriedade declarada na ficha (A3.06) — código de catálogo do tipo de ambiente (programa de necessidades)"
 
     - Indivíduo:
@@ -9550,6 +9438,7 @@ Ontologia:
         classe: BIMBR.Item
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "IfcDoorType — Name do tipo"
 
     - Indivíduo:
@@ -9557,6 +9446,7 @@ Ontologia:
         classe: BIMBR.Item
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "IfcWindowType — Name do tipo"
 
     - Indivíduo:
@@ -9564,6 +9454,7 @@ Ontologia:
         classe: BIMBR.Item
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "IfcSanitaryTerminalType — Name do tipo"
 
     - Indivíduo:
@@ -9571,6 +9462,7 @@ Ontologia:
         classe: BIMBR.Item
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "IfcDistributionChamberElementType — Name do tipo"
 
     - Indivíduo:
@@ -9578,6 +9470,7 @@ Ontologia:
         classe: BIMBR.Item
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "IfcLightFixtureType — Name do tipo"
 
     - Indivíduo:
@@ -9585,6 +9478,7 @@ Ontologia:
         classe: BIMBR.Item
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "IfcUnitaryEquipmentType — Name do tipo (capacidade)"
 
     - Indivíduo:
@@ -9592,6 +9486,7 @@ Ontologia:
         classe: BIMBR.Item
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "IfcAirTerminalType — Name do tipo"
 
     - Indivíduo:
@@ -9599,6 +9494,7 @@ Ontologia:
         classe: BIMBR.Item
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "IfcFireSuppressionTerminalType — Name do tipo"
 
     - Indivíduo:
@@ -9606,6 +9502,7 @@ Ontologia:
         classe: BIMBR.Item
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "IfcPipeFittingType — Name do tipo (diâmetro nominal no nome do tipo)"
 
     - Indivíduo:
@@ -9613,6 +9510,7 @@ Ontologia:
         classe: BIMBR.Item
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "IfcProtectiveDeviceType — Name do tipo (corrente nominal)"
 
     - Indivíduo:
@@ -9620,6 +9518,7 @@ Ontologia:
         classe: BIMBR.Item
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "IfcSensorType / IfcAlarmType — Name do tipo"
 
     - Indivíduo:
@@ -9627,6 +9526,7 @@ Ontologia:
         classe: BIMBR.Item
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "IfcUnitAssignment — SI (m, m², m³)"
 
     - Indivíduo:
@@ -9634,6 +9534,7 @@ Ontologia:
         classe: BIMBR.Item
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "IdentificadorCIPI"
 
     - Indivíduo:
@@ -9641,6 +9542,7 @@ Ontologia:
         classe: BIMBR.Item
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "CodigoEAP"
 
     - Indivíduo:
@@ -9648,6 +9550,7 @@ Ontologia:
         classe: BIMBR.Item
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "StatusExecucao"
 
     - Indivíduo:
@@ -9655,6 +9558,7 @@ Ontologia:
         classe: BIMBR.Item
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "DataConclusao"
 
     - Indivíduo:
@@ -9662,6 +9566,7 @@ Ontologia:
         classe: BIMBR.Item
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "LoadBearing"
 
     - Indivíduo:
@@ -9669,6 +9574,7 @@ Ontologia:
         classe: BIMBR.Item
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Span"
 
     - Indivíduo:
@@ -9676,6 +9582,7 @@ Ontologia:
         classe: BIMBR.Item
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "OccupancyType — uso da edificação"
 
     - Indivíduo:
@@ -9683,6 +9590,7 @@ Ontologia:
         classe: BIMBR.Item
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "NominalWidth"
 
     - Indivíduo:
@@ -9690,6 +9598,7 @@ Ontologia:
         classe: BIMBR.Item
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "IsExternal"
 
     - Indivíduo:
@@ -9697,6 +9606,7 @@ Ontologia:
         classe: BIMBR.Item
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Finish"
 
     - Indivíduo:
@@ -9704,6 +9614,7 @@ Ontologia:
         classe: BIMBR.Item
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "HandicapAccessible"
 
     - Indivíduo:
@@ -9711,6 +9622,7 @@ Ontologia:
         classe: BIMBR.Item
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "FireExit"
 
     - Indivíduo:
@@ -9718,6 +9630,7 @@ Ontologia:
         classe: BIMBR.Item
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "NominalDiameterOrWidth"
 
     - Indivíduo:
@@ -9725,6 +9638,7 @@ Ontologia:
         classe: BIMBR.Item
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Reference"
 
     - Indivíduo:
@@ -9732,6 +9646,7 @@ Ontologia:
         classe: BIMBR.Item
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "TotalWattage"
 
     - Indivíduo:
@@ -9739,6 +9654,7 @@ Ontologia:
         classe: BIMBR.Item
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "NumberOfSockets"
 
     - Indivíduo:
@@ -9746,6 +9662,7 @@ Ontologia:
         classe: BIMBR.Item
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Height"
 
     - Indivíduo:
@@ -9753,6 +9670,7 @@ Ontologia:
         classe: BIMBR.Item
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "RequiredSlope"
 
     - Indivíduo:
@@ -9760,6 +9678,7 @@ Ontologia:
         classe: BIMBR.Item
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "NumberOfRiser"
 
     - Indivíduo:
@@ -9767,6 +9686,7 @@ Ontologia:
         classe: BIMBR.Item
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "RiserHeight"
 
     - Indivíduo:
@@ -9774,6 +9694,7 @@ Ontologia:
         classe: BIMBR.Item
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "TreadLength"
 
     - Indivíduo:
@@ -9781,6 +9702,7 @@ Ontologia:
         classe: BIMBR.Item
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "NumberOfGangs"
 
     - Indivíduo:
@@ -9788,6 +9710,7 @@ Ontologia:
         classe: BIMBR.Item
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "NominalCapacity"
 
     - Indivíduo:
@@ -9795,6 +9718,7 @@ Ontologia:
         classe: BIMBR.Item
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Size"
 
     - Indivíduo:
@@ -9802,6 +9726,7 @@ Ontologia:
         classe: BIMBR.Item
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Length"
 
     - Indivíduo:
@@ -9809,6 +9734,7 @@ Ontologia:
         classe: BIMBR.Item
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "CrossSectionArea"
 
     - Indivíduo:
@@ -9816,6 +9742,7 @@ Ontologia:
         classe: BIMBR.Item
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "GrossVolume"
 
     - Indivíduo:
@@ -9823,6 +9750,7 @@ Ontologia:
         classe: BIMBR.Item
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "NetArea"
 
     - Indivíduo:
@@ -9830,6 +9758,7 @@ Ontologia:
         classe: BIMBR.Item
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Width"
 
     - Indivíduo:
@@ -9837,6 +9766,7 @@ Ontologia:
         classe: BIMBR.Item
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "ProjectedArea"
 
     - Indivíduo:
@@ -9844,6 +9774,7 @@ Ontologia:
         classe: BIMBR.Item
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Depth"
 
     - Indivíduo:
@@ -9851,6 +9782,7 @@ Ontologia:
         classe: BIMBR.Item
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "NetFloorArea"
 
     - Indivíduo:
@@ -9858,6 +9790,7 @@ Ontologia:
         classe: BIMBR.Item
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "NetVolume"
 
     - Indivíduo:
@@ -9865,6 +9798,7 @@ Ontologia:
         classe: BIMBR.Item
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "NetSideArea"
 
     - Indivíduo:
@@ -9872,6 +9806,7 @@ Ontologia:
         classe: BIMBR.Item
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Area"
 
     - Indivíduo:
@@ -9879,6 +9814,7 @@ Ontologia:
         classe: BIMBR.Detalhe
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Atores e identificadores conferidos na análise técnica."
 
     - Indivíduo:
@@ -9886,6 +9822,7 @@ Ontologia:
         classe: BIMBR.Detalhe
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Atributo exigido (presença)."
 
     - Indivíduo:
@@ -9893,6 +9830,7 @@ Ontologia:
         classe: BIMBR.Detalhe
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "GlobalId é obrigatório no IFC; estabilidade entre revisões é verificada por comparação (Verificação_T)."
 
     - Indivíduo:
@@ -9900,6 +9838,7 @@ Ontologia:
         classe: BIMBR.Detalhe
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Atributo com regra textual."
 
     - Indivíduo:
@@ -9907,6 +9846,7 @@ Ontologia:
         classe: BIMBR.Detalhe
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Presença de classificação exigida; sistema declarado na ficha e fases do Apêndice C (RQ-6.12); código da tabela de correspondência, admitido o nível superior quando o sistema não detalhar (RQ-6.13), conferidos pela parte requerente ou por IDS próprio do órgão."
 
     - Indivíduo:
@@ -9914,6 +9854,7 @@ Ontologia:
         classe: BIMBR.Detalhe
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "partOf IfcBuildingStorey."
 
     - Indivíduo:
@@ -9921,6 +9862,7 @@ Ontologia:
         classe: BIMBR.Detalhe
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Item não computável por IDS 1.0 ((documento))."
 
     - Indivíduo:
@@ -9928,6 +9870,7 @@ Ontologia:
         classe: BIMBR.Detalhe
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "IFC4: atributo SiteAddress exigido (presença). IFC4X3_ADD2: propriedades Country, Region, Town, PostalCode e AddressLines do Pset_Address exigidas (presença), porque o esquema tornou obsoleto o IfcPostalAddress. Conteúdo do endereço na Verificação_T."
 
     - Indivíduo:
@@ -9935,6 +9878,7 @@ Ontologia:
         classe: BIMBR.Detalhe
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Informação geométrica — verificação de coordenação/inspeção, não IDS."
 
     - Indivíduo:
@@ -9942,6 +9886,7 @@ Ontologia:
         classe: BIMBR.Detalhe
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Item não computável por IDS 1.0 ((georreferenciamento))."
 
     - Indivíduo:
@@ -9949,6 +9894,7 @@ Ontologia:
         classe: BIMBR.Detalhe
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Pset_ProjectCommon.ProjectType só existe no IFC4X3_ADD2; conferido na análise técnica."
 
     - Indivíduo:
@@ -9956,6 +9902,7 @@ Ontologia:
         classe: BIMBR.Detalhe
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Presença de material; composição verificada na Verificação_T."
 
     - Indivíduo:
@@ -9963,6 +9910,7 @@ Ontologia:
         classe: BIMBR.Detalhe
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "partOf IfcDistributionSystem (IfcRelAssignsToGroup)."
 
     - Indivíduo:
@@ -9970,6 +9918,7 @@ Ontologia:
         classe: BIMBR.Detalhe
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "O IDS 1.0 não distingue os elementos do SPDA dos demais IfcCableSegment e IfcJunctionBox; o pertencimento ao sistema de SPDA é conferido na análise técnica."
 
     - Indivíduo:
@@ -9977,6 +9926,7 @@ Ontologia:
         classe: BIMBR.Detalhe
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Código do tipo de ambiente em ObjectType ou em propriedade do órgão (RQ-6.11); local declarado na ficha, conferência técnica."
 
     - Indivíduo:
@@ -9984,6 +9934,7 @@ Ontologia:
         classe: BIMBR.Detalhe
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Name do tipo conferido no quadro de esquadrias/equipamentos; IDS 1.0 não expressa exigência de tipo com nome livre de forma útil."
 
     - Indivíduo:
@@ -9991,6 +9942,7 @@ Ontologia:
         classe: BIMBR.Detalhe
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Item não computável por IDS 1.0 ((unidades))."
 
     - Indivíduo:
@@ -9998,6 +9950,7 @@ Ontologia:
         classe: BIMBR.Detalhe
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Opcional — só quando houver cadastro. Conjunto de propriedades aceito por padrão (qualquer nome próprio; não deve usar o prefixo Pset_, reservado ao esquema); o órgão fixa o nome ao adotar o IDS."
 
     - Indivíduo:
@@ -10005,6 +9958,7 @@ Ontologia:
         classe: BIMBR.Detalhe
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
 
     - Indivíduo:
@@ -10012,6 +9966,7 @@ Ontologia:
         classe: BIMBR.Detalhe
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
 
     - Indivíduo:
@@ -10019,6 +9974,7 @@ Ontologia:
         classe: BIMBR.Detalhe
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Propriedade Pset_BeamCommon.LoadBearing (IFCBOOLEAN)."
 
     - Indivíduo:
@@ -10026,6 +9982,7 @@ Ontologia:
         classe: BIMBR.Detalhe
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Propriedade Pset_BeamCommon.Span (IFCPOSITIVELENGTHMEASURE)."
 
     - Indivíduo:
@@ -10033,6 +9990,7 @@ Ontologia:
         classe: BIMBR.Detalhe
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Propriedade Pset_BuildingCommon.OccupancyType (IFCLABEL)."
 
     - Indivíduo:
@@ -10040,6 +9998,7 @@ Ontologia:
         classe: BIMBR.Detalhe
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Propriedade Pset_CableCarrierSegmentTypeConduitSegment.NominalWidth (IFCPOSITIVELENGTHMEASURE). No IFC4X3_ADD2: Pset_CableCarrierSegmentTypeConduitSegment.NominalWidth (IFCNONNEGATIVELENGTHMEASURE). Exigida só do tipo predefinido CONDUITSEGMENT, em especificação própria."
 
     - Indivíduo:
@@ -10047,6 +10006,7 @@ Ontologia:
         classe: BIMBR.Detalhe
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Propriedade Pset_ColumnCommon.LoadBearing (IFCBOOLEAN)."
 
     - Indivíduo:
@@ -10054,6 +10014,7 @@ Ontologia:
         classe: BIMBR.Detalhe
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Propriedade Pset_ColumnCommon.IsExternal (IFCBOOLEAN)."
 
     - Indivíduo:
@@ -10061,6 +10022,7 @@ Ontologia:
         classe: BIMBR.Detalhe
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Propriedade Pset_CoveringCommon.Finish (IFCTEXT)."
 
     - Indivíduo:
@@ -10068,6 +10030,7 @@ Ontologia:
         classe: BIMBR.Detalhe
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Propriedade Pset_DoorCommon.IsExternal (IFCBOOLEAN)."
 
     - Indivíduo:
@@ -10075,6 +10038,7 @@ Ontologia:
         classe: BIMBR.Detalhe
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Propriedade Pset_DoorCommon.HandicapAccessible (IFCBOOLEAN)."
 
     - Indivíduo:
@@ -10082,6 +10046,7 @@ Ontologia:
         classe: BIMBR.Detalhe
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Propriedade Pset_DoorCommon.FireExit (IFCBOOLEAN)."
 
     - Indivíduo:
@@ -10089,6 +10054,7 @@ Ontologia:
         classe: BIMBR.Detalhe
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Propriedade Pset_DuctSegmentTypeCommon.NominalDiameterOrWidth (IFCPOSITIVELENGTHMEASURE)."
 
     - Indivíduo:
@@ -10096,6 +10062,7 @@ Ontologia:
         classe: BIMBR.Detalhe
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Propriedade Pset_ElectricDistributionBoardTypeCommon.Reference (IFCIDENTIFIER). No IFC4X3_ADD2: Pset_DistributionBoardTypeCommon.Reference (IFCIDENTIFIER)."
 
     - Indivíduo:
@@ -10103,6 +10070,7 @@ Ontologia:
         classe: BIMBR.Detalhe
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Propriedade Pset_FootingCommon.LoadBearing (IFCBOOLEAN)."
 
     - Indivíduo:
@@ -10110,6 +10078,7 @@ Ontologia:
         classe: BIMBR.Detalhe
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Propriedade Pset_LightFixtureTypeCommon.TotalWattage (IFCPOWERMEASURE)."
 
     - Indivíduo:
@@ -10117,6 +10086,7 @@ Ontologia:
         classe: BIMBR.Detalhe
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Propriedade Pset_OutletTypeCommon.NumberOfSockets (IFCINTEGER). No IFC4X3_ADD2: Pset_OutletTypeCommon.NumberOfSockets (IFCCOUNTMEASURE)."
 
     - Indivíduo:
@@ -10124,6 +10094,7 @@ Ontologia:
         classe: BIMBR.Detalhe
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Propriedade Pset_PileCommon.LoadBearing (IFCBOOLEAN)."
 
     - Indivíduo:
@@ -10131,6 +10102,7 @@ Ontologia:
         classe: BIMBR.Detalhe
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Propriedade Pset_PipeSegmentTypeCommon.NominalDiameter (IFCPOSITIVELENGTHMEASURE)."
 
     - Indivíduo:
@@ -10138,6 +10110,7 @@ Ontologia:
         classe: BIMBR.Detalhe
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Propriedade Pset_RailingCommon.Height (IFCPOSITIVELENGTHMEASURE)."
 
     - Indivíduo:
@@ -10145,6 +10118,7 @@ Ontologia:
         classe: BIMBR.Detalhe
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Propriedade Pset_RampCommon.RequiredSlope (IFCPLANEANGLEMEASURE)."
 
     - Indivíduo:
@@ -10152,6 +10126,7 @@ Ontologia:
         classe: BIMBR.Detalhe
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Propriedade Pset_RampCommon.HandicapAccessible (IFCBOOLEAN)."
 
     - Indivíduo:
@@ -10159,6 +10134,7 @@ Ontologia:
         classe: BIMBR.Detalhe
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Propriedade Pset_RoofCommon.IsExternal (IFCBOOLEAN)."
 
     - Indivíduo:
@@ -10166,6 +10142,7 @@ Ontologia:
         classe: BIMBR.Detalhe
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Propriedade Pset_SlabCommon.LoadBearing (IFCBOOLEAN)."
 
     - Indivíduo:
@@ -10173,6 +10150,7 @@ Ontologia:
         classe: BIMBR.Detalhe
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Propriedade Pset_SlabCommon.IsExternal (IFCBOOLEAN)."
 
     - Indivíduo:
@@ -10180,6 +10158,7 @@ Ontologia:
         classe: BIMBR.Detalhe
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Propriedade Pset_StairCommon.NumberOfRiser (IFCCOUNTMEASURE)."
 
     - Indivíduo:
@@ -10187,6 +10166,7 @@ Ontologia:
         classe: BIMBR.Detalhe
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Propriedade Pset_StairCommon.RiserHeight (IFCPOSITIVELENGTHMEASURE)."
 
     - Indivíduo:
@@ -10194,6 +10174,7 @@ Ontologia:
         classe: BIMBR.Detalhe
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Propriedade Pset_StairCommon.TreadLength (IFCPOSITIVELENGTHMEASURE)."
 
     - Indivíduo:
@@ -10201,6 +10182,7 @@ Ontologia:
         classe: BIMBR.Detalhe
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Propriedade Pset_StairCommon.FireExit (IFCBOOLEAN)."
 
     - Indivíduo:
@@ -10208,6 +10190,7 @@ Ontologia:
         classe: BIMBR.Detalhe
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Propriedade Pset_StairCommon.HandicapAccessible (IFCBOOLEAN)."
 
     - Indivíduo:
@@ -10215,6 +10198,7 @@ Ontologia:
         classe: BIMBR.Detalhe
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Propriedade Pset_SwitchingDeviceTypeCommon.NumberOfGangs (IFCINTEGER). No IFC4X3_ADD2: Pset_SwitchingDeviceTypeCommon.NumberOfGangs (IFCCOUNTMEASURE)."
 
     - Indivíduo:
@@ -10222,6 +10206,7 @@ Ontologia:
         classe: BIMBR.Detalhe
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Propriedade Pset_TankTypeCommon.NominalCapacity (IFCVOLUMEMEASURE). No IFC4X3_ADD2: Pset_TankTypeCommon.TankNominalCapacity (IFCVOLUMEMEASURE)."
 
     - Indivíduo:
@@ -10229,6 +10214,7 @@ Ontologia:
         classe: BIMBR.Detalhe
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Propriedade Pset_ValveTypeCommon.Size (IFCPOSITIVELENGTHMEASURE)."
 
     - Indivíduo:
@@ -10236,6 +10222,7 @@ Ontologia:
         classe: BIMBR.Detalhe
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Propriedade Pset_WallCommon.IsExternal (IFCBOOLEAN)."
 
     - Indivíduo:
@@ -10243,6 +10230,7 @@ Ontologia:
         classe: BIMBR.Detalhe
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Propriedade Pset_WallCommon.LoadBearing (IFCBOOLEAN)."
 
     - Indivíduo:
@@ -10250,6 +10238,7 @@ Ontologia:
         classe: BIMBR.Detalhe
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Propriedade Pset_WindowCommon.IsExternal (IFCBOOLEAN)."
 
     - Indivíduo:
@@ -10257,6 +10246,7 @@ Ontologia:
         classe: BIMBR.Detalhe
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Propriedade Qto_BeamBaseQuantities.Length (IFCLENGTHMEASURE)."
 
     - Indivíduo:
@@ -10264,6 +10254,7 @@ Ontologia:
         classe: BIMBR.Detalhe
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Propriedade Qto_BeamBaseQuantities.CrossSectionArea (IFCAREAMEASURE)."
 
     - Indivíduo:
@@ -10271,6 +10262,7 @@ Ontologia:
         classe: BIMBR.Detalhe
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Propriedade Qto_BeamBaseQuantities.GrossVolume (IFCVOLUMEMEASURE)."
 
     - Indivíduo:
@@ -10278,6 +10270,7 @@ Ontologia:
         classe: BIMBR.Detalhe
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Propriedade Qto_CableCarrierSegmentBaseQuantities.Length (IFCLENGTHMEASURE)."
 
     - Indivíduo:
@@ -10285,6 +10278,7 @@ Ontologia:
         classe: BIMBR.Detalhe
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Propriedade Qto_ColumnBaseQuantities.Length (IFCLENGTHMEASURE)."
 
     - Indivíduo:
@@ -10292,6 +10286,7 @@ Ontologia:
         classe: BIMBR.Detalhe
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Propriedade Qto_ColumnBaseQuantities.CrossSectionArea (IFCAREAMEASURE)."
 
     - Indivíduo:
@@ -10299,6 +10294,7 @@ Ontologia:
         classe: BIMBR.Detalhe
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Propriedade Qto_ColumnBaseQuantities.GrossVolume (IFCVOLUMEMEASURE)."
 
     - Indivíduo:
@@ -10306,6 +10302,7 @@ Ontologia:
         classe: BIMBR.Detalhe
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Propriedade Qto_CoveringBaseQuantities.NetArea (IFCAREAMEASURE)."
 
     - Indivíduo:
@@ -10313,6 +10310,7 @@ Ontologia:
         classe: BIMBR.Detalhe
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Propriedade Qto_CoveringBaseQuantities.Width (IFCLENGTHMEASURE)."
 
     - Indivíduo:
@@ -10320,6 +10318,7 @@ Ontologia:
         classe: BIMBR.Detalhe
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Propriedade Qto_DoorBaseQuantities.Width (IFCLENGTHMEASURE)."
 
     - Indivíduo:
@@ -10327,6 +10326,7 @@ Ontologia:
         classe: BIMBR.Detalhe
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Propriedade Qto_DoorBaseQuantities.Height (IFCLENGTHMEASURE)."
 
     - Indivíduo:
@@ -10334,6 +10334,7 @@ Ontologia:
         classe: BIMBR.Detalhe
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Propriedade Qto_DuctSegmentBaseQuantities.Length (IFCLENGTHMEASURE)."
 
     - Indivíduo:
@@ -10341,6 +10342,7 @@ Ontologia:
         classe: BIMBR.Detalhe
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Propriedade Qto_FootingBaseQuantities.GrossVolume (IFCVOLUMEMEASURE)."
 
     - Indivíduo:
@@ -10348,6 +10350,7 @@ Ontologia:
         classe: BIMBR.Detalhe
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Propriedade Qto_PileBaseQuantities.Length (IFCLENGTHMEASURE)."
 
     - Indivíduo:
@@ -10355,6 +10358,7 @@ Ontologia:
         classe: BIMBR.Detalhe
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Propriedade Qto_PileBaseQuantities.CrossSectionArea (IFCAREAMEASURE)."
 
     - Indivíduo:
@@ -10362,6 +10366,7 @@ Ontologia:
         classe: BIMBR.Detalhe
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Propriedade Qto_PipeSegmentBaseQuantities.Length (IFCLENGTHMEASURE)."
 
     - Indivíduo:
@@ -10369,6 +10374,7 @@ Ontologia:
         classe: BIMBR.Detalhe
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Propriedade Qto_RailingBaseQuantities.Length (IFCLENGTHMEASURE)."
 
     - Indivíduo:
@@ -10376,6 +10382,7 @@ Ontologia:
         classe: BIMBR.Detalhe
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Propriedade Qto_RoofBaseQuantities.ProjectedArea (IFCAREAMEASURE)."
 
     - Indivíduo:
@@ -10383,6 +10390,7 @@ Ontologia:
         classe: BIMBR.Detalhe
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Propriedade Qto_RoofBaseQuantities.NetArea (IFCAREAMEASURE)."
 
     - Indivíduo:
@@ -10390,6 +10398,7 @@ Ontologia:
         classe: BIMBR.Detalhe
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Propriedade Qto_SlabBaseQuantities.NetArea (IFCAREAMEASURE)."
 
     - Indivíduo:
@@ -10397,6 +10406,7 @@ Ontologia:
         classe: BIMBR.Detalhe
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Propriedade Qto_SlabBaseQuantities.Depth (IFCLENGTHMEASURE)."
 
     - Indivíduo:
@@ -10404,6 +10414,7 @@ Ontologia:
         classe: BIMBR.Detalhe
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Propriedade Qto_SlabBaseQuantities.GrossVolume (IFCVOLUMEMEASURE)."
 
     - Indivíduo:
@@ -10411,6 +10422,7 @@ Ontologia:
         classe: BIMBR.Detalhe
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Propriedade Qto_SpaceBaseQuantities.NetFloorArea (IFCAREAMEASURE)."
 
     - Indivíduo:
@@ -10418,6 +10430,7 @@ Ontologia:
         classe: BIMBR.Detalhe
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Propriedade Qto_SpaceBaseQuantities.Height (IFCLENGTHMEASURE)."
 
     - Indivíduo:
@@ -10425,6 +10438,7 @@ Ontologia:
         classe: BIMBR.Detalhe
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Propriedade Qto_SpaceBaseQuantities.NetVolume (IFCVOLUMEMEASURE)."
 
     - Indivíduo:
@@ -10432,6 +10446,7 @@ Ontologia:
         classe: BIMBR.Detalhe
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Propriedade Qto_WallBaseQuantities.NetSideArea (IFCAREAMEASURE)."
 
     - Indivíduo:
@@ -10439,6 +10454,7 @@ Ontologia:
         classe: BIMBR.Detalhe
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Propriedade Qto_WallBaseQuantities.Width (IFCLENGTHMEASURE)."
 
     - Indivíduo:
@@ -10446,6 +10462,7 @@ Ontologia:
         classe: BIMBR.Detalhe
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Propriedade Qto_WallBaseQuantities.NetVolume (IFCVOLUMEMEASURE)."
 
     - Indivíduo:
@@ -10453,6 +10470,7 @@ Ontologia:
         classe: BIMBR.Detalhe
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Propriedade Qto_WindowBaseQuantities.Width (IFCLENGTHMEASURE)."
 
     - Indivíduo:
@@ -10460,6 +10478,7 @@ Ontologia:
         classe: BIMBR.Detalhe
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Propriedade Qto_WindowBaseQuantities.Height (IFCLENGTHMEASURE)."
 
     - Indivíduo:
@@ -10467,12 +10486,15 @@ Ontologia:
         classe: BIMBR.Detalhe
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           descrição: "Propriedade Qto_WindowBaseQuantities.Area (IFCAREAMEASURE)."
 
     - Indivíduo:
         nome: IDS_0001
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "C-01"
           bimbr.objeto: "Projeto"
@@ -10486,6 +10508,8 @@ Ontologia:
         nome: IDS_0002
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "C-01"
           bimbr.objeto: "Projeto"
@@ -10499,6 +10523,8 @@ Ontologia:
         nome: IDS_0003
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "C-01"
           bimbr.objeto: "Projeto"
@@ -10512,6 +10538,8 @@ Ontologia:
         nome: IDS_0004
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "C-01"
           bimbr.objeto: "Projeto"
@@ -10525,6 +10553,8 @@ Ontologia:
         nome: IDS_0005
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "C-01"
           bimbr.objeto: "Projeto"
@@ -10538,6 +10568,8 @@ Ontologia:
         nome: IDS_0006
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "C-01"
           bimbr.objeto: "Projeto"
@@ -10551,6 +10583,8 @@ Ontologia:
         nome: IDS_0007
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "C-01"
           bimbr.objeto: "Projeto"
@@ -10564,6 +10598,8 @@ Ontologia:
         nome: IDS_0008
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "C-01"
           bimbr.objeto: "Projeto"
@@ -10577,6 +10613,8 @@ Ontologia:
         nome: IDS_0009
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "C-02"
           bimbr.objeto: "Terreno"
@@ -10590,6 +10628,8 @@ Ontologia:
         nome: IDS_0010
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "C-02"
           bimbr.objeto: "Terreno"
@@ -10603,6 +10643,8 @@ Ontologia:
         nome: IDS_0011
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "C-02"
           bimbr.objeto: "Terreno"
@@ -10616,6 +10658,8 @@ Ontologia:
         nome: IDS_0012
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "C-02"
           bimbr.objeto: "Terreno"
@@ -10629,6 +10673,8 @@ Ontologia:
         nome: IDS_0013
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "C-03"
           bimbr.objeto: "Edificação"
@@ -10642,6 +10688,8 @@ Ontologia:
         nome: IDS_0014
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "C-03"
           bimbr.objeto: "Edificação"
@@ -10655,6 +10703,8 @@ Ontologia:
         nome: IDS_0015
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "C-04"
           bimbr.objeto: "Pavimento"
@@ -10668,6 +10718,8 @@ Ontologia:
         nome: IDS_0016
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "C-04"
           bimbr.objeto: "Pavimento"
@@ -10681,6 +10733,8 @@ Ontologia:
         nome: IDS_0017
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "A-01"
           bimbr.objeto: "Parede de vedação"
@@ -10694,6 +10748,8 @@ Ontologia:
         nome: IDS_0018
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "A-01"
           bimbr.objeto: "Parede de vedação"
@@ -10707,6 +10763,8 @@ Ontologia:
         nome: IDS_0019
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "A-01"
           bimbr.objeto: "Parede de vedação"
@@ -10720,6 +10778,8 @@ Ontologia:
         nome: IDS_0020
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "A-01"
           bimbr.objeto: "Parede de vedação"
@@ -10733,6 +10793,8 @@ Ontologia:
         nome: IDS_0021
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "A-01"
           bimbr.objeto: "Parede de vedação"
@@ -10746,6 +10808,8 @@ Ontologia:
         nome: IDS_0022
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "A-01"
           bimbr.objeto: "Parede de vedação"
@@ -10759,6 +10823,8 @@ Ontologia:
         nome: IDS_0023
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "A-02"
           bimbr.objeto: "Porta"
@@ -10772,6 +10838,8 @@ Ontologia:
         nome: IDS_0024
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "A-02"
           bimbr.objeto: "Porta"
@@ -10785,6 +10853,8 @@ Ontologia:
         nome: IDS_0025
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "A-02"
           bimbr.objeto: "Porta"
@@ -10798,6 +10868,8 @@ Ontologia:
         nome: IDS_0026
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "A-02"
           bimbr.objeto: "Porta"
@@ -10811,6 +10883,8 @@ Ontologia:
         nome: IDS_0027
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "A-02"
           bimbr.objeto: "Porta"
@@ -10824,6 +10898,8 @@ Ontologia:
         nome: IDS_0028
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "A-02"
           bimbr.objeto: "Porta"
@@ -10837,6 +10913,8 @@ Ontologia:
         nome: IDS_0029
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "A-03"
           bimbr.objeto: "Janela"
@@ -10850,6 +10928,8 @@ Ontologia:
         nome: IDS_0030
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "A-03"
           bimbr.objeto: "Janela"
@@ -10863,6 +10943,8 @@ Ontologia:
         nome: IDS_0031
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "A-03"
           bimbr.objeto: "Janela"
@@ -10876,6 +10958,8 @@ Ontologia:
         nome: IDS_0032
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "A-03"
           bimbr.objeto: "Janela"
@@ -10889,6 +10973,8 @@ Ontologia:
         nome: IDS_0033
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "A-03"
           bimbr.objeto: "Janela"
@@ -10902,6 +10988,8 @@ Ontologia:
         nome: IDS_0034
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "A-03"
           bimbr.objeto: "Janela"
@@ -10915,6 +11003,8 @@ Ontologia:
         nome: IDS_0035
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "A-04"
           bimbr.objeto: "Revestimento de piso"
@@ -10928,6 +11018,8 @@ Ontologia:
         nome: IDS_0036
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "A-04"
           bimbr.objeto: "Revestimento de piso"
@@ -10941,6 +11033,8 @@ Ontologia:
         nome: IDS_0037
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "A-04"
           bimbr.objeto: "Revestimento de piso"
@@ -10954,6 +11048,8 @@ Ontologia:
         nome: IDS_0038
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "A-04"
           bimbr.objeto: "Revestimento de piso"
@@ -10967,6 +11063,8 @@ Ontologia:
         nome: IDS_0039
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "A-04"
           bimbr.objeto: "Revestimento de piso"
@@ -10980,6 +11078,8 @@ Ontologia:
         nome: IDS_0040
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "A-04"
           bimbr.objeto: "Revestimento de piso"
@@ -10993,6 +11093,8 @@ Ontologia:
         nome: IDS_0041
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "A-05"
           bimbr.objeto: "Forro"
@@ -11006,6 +11108,8 @@ Ontologia:
         nome: IDS_0042
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "A-05"
           bimbr.objeto: "Forro"
@@ -11019,6 +11123,8 @@ Ontologia:
         nome: IDS_0043
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "A-05"
           bimbr.objeto: "Forro"
@@ -11032,6 +11138,8 @@ Ontologia:
         nome: IDS_0044
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "A-05"
           bimbr.objeto: "Forro"
@@ -11045,6 +11153,8 @@ Ontologia:
         nome: IDS_0045
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "A-05"
           bimbr.objeto: "Forro"
@@ -11058,6 +11168,8 @@ Ontologia:
         nome: IDS_0046
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "A-05"
           bimbr.objeto: "Forro"
@@ -11071,6 +11183,8 @@ Ontologia:
         nome: IDS_0047
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "A-06"
           bimbr.objeto: "Revestimento de parede"
@@ -11084,6 +11198,8 @@ Ontologia:
         nome: IDS_0048
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "A-06"
           bimbr.objeto: "Revestimento de parede"
@@ -11097,6 +11213,8 @@ Ontologia:
         nome: IDS_0049
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "A-06"
           bimbr.objeto: "Revestimento de parede"
@@ -11110,6 +11228,8 @@ Ontologia:
         nome: IDS_0050
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "A-06"
           bimbr.objeto: "Revestimento de parede"
@@ -11123,6 +11243,8 @@ Ontologia:
         nome: IDS_0051
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "A-06"
           bimbr.objeto: "Revestimento de parede"
@@ -11136,6 +11258,8 @@ Ontologia:
         nome: IDS_0052
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "A-06"
           bimbr.objeto: "Revestimento de parede"
@@ -11149,6 +11273,8 @@ Ontologia:
         nome: IDS_0053
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "A-07"
           bimbr.objeto: "Cobertura / telhado"
@@ -11162,6 +11288,8 @@ Ontologia:
         nome: IDS_0054
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "A-07"
           bimbr.objeto: "Cobertura / telhado"
@@ -11175,6 +11303,8 @@ Ontologia:
         nome: IDS_0055
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "A-07"
           bimbr.objeto: "Cobertura / telhado"
@@ -11188,6 +11318,8 @@ Ontologia:
         nome: IDS_0056
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "A-07"
           bimbr.objeto: "Cobertura / telhado"
@@ -11201,6 +11333,8 @@ Ontologia:
         nome: IDS_0057
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "A-07"
           bimbr.objeto: "Cobertura / telhado"
@@ -11214,6 +11348,8 @@ Ontologia:
         nome: IDS_0058
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "A-07"
           bimbr.objeto: "Cobertura / telhado"
@@ -11227,6 +11363,8 @@ Ontologia:
         nome: IDS_0059
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "A-08"
           bimbr.objeto: "Escada"
@@ -11240,6 +11378,8 @@ Ontologia:
         nome: IDS_0060
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "A-08"
           bimbr.objeto: "Escada"
@@ -11253,6 +11393,8 @@ Ontologia:
         nome: IDS_0061
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "A-08"
           bimbr.objeto: "Escada"
@@ -11266,6 +11408,8 @@ Ontologia:
         nome: IDS_0062
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "A-08"
           bimbr.objeto: "Escada"
@@ -11279,6 +11423,8 @@ Ontologia:
         nome: IDS_0063
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "A-08"
           bimbr.objeto: "Escada"
@@ -11292,6 +11438,8 @@ Ontologia:
         nome: IDS_0064
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "A-08"
           bimbr.objeto: "Escada"
@@ -11305,6 +11453,8 @@ Ontologia:
         nome: IDS_0065
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "A-09"
           bimbr.objeto: "Rampa"
@@ -11318,6 +11468,8 @@ Ontologia:
         nome: IDS_0066
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "A-09"
           bimbr.objeto: "Rampa"
@@ -11331,6 +11483,8 @@ Ontologia:
         nome: IDS_0067
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "A-09"
           bimbr.objeto: "Rampa"
@@ -11344,6 +11498,8 @@ Ontologia:
         nome: IDS_0068
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "A-09"
           bimbr.objeto: "Rampa"
@@ -11357,6 +11513,8 @@ Ontologia:
         nome: IDS_0069
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "A-09"
           bimbr.objeto: "Rampa"
@@ -11370,6 +11528,8 @@ Ontologia:
         nome: IDS_0070
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "A-09"
           bimbr.objeto: "Rampa"
@@ -11383,6 +11543,8 @@ Ontologia:
         nome: IDS_0071
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "A-10"
           bimbr.objeto: "Guarda-corpo / corrimão"
@@ -11396,6 +11558,8 @@ Ontologia:
         nome: IDS_0072
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "A-10"
           bimbr.objeto: "Guarda-corpo / corrimão"
@@ -11409,6 +11573,8 @@ Ontologia:
         nome: IDS_0073
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "A-10"
           bimbr.objeto: "Guarda-corpo / corrimão"
@@ -11422,6 +11588,8 @@ Ontologia:
         nome: IDS_0074
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "A-10"
           bimbr.objeto: "Guarda-corpo / corrimão"
@@ -11435,6 +11603,8 @@ Ontologia:
         nome: IDS_0075
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "A-10"
           bimbr.objeto: "Guarda-corpo / corrimão"
@@ -11448,6 +11618,8 @@ Ontologia:
         nome: IDS_0076
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "A-10"
           bimbr.objeto: "Guarda-corpo / corrimão"
@@ -11461,6 +11633,8 @@ Ontologia:
         nome: IDS_0077
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "A-11"
           bimbr.objeto: "Aparelho sanitário"
@@ -11474,6 +11648,8 @@ Ontologia:
         nome: IDS_0078
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "A-11"
           bimbr.objeto: "Aparelho sanitário"
@@ -11487,6 +11663,8 @@ Ontologia:
         nome: IDS_0079
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "A-11"
           bimbr.objeto: "Aparelho sanitário"
@@ -11500,6 +11678,8 @@ Ontologia:
         nome: IDS_0080
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "A-11"
           bimbr.objeto: "Aparelho sanitário"
@@ -11513,6 +11693,8 @@ Ontologia:
         nome: IDS_0081
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "A-11"
           bimbr.objeto: "Aparelho sanitário"
@@ -11526,6 +11708,8 @@ Ontologia:
         nome: IDS_0082
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "A-11"
           bimbr.objeto: "Aparelho sanitário"
@@ -11539,6 +11723,8 @@ Ontologia:
         nome: IDS_0083
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "E-01"
           bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
@@ -11552,6 +11738,8 @@ Ontologia:
         nome: IDS_0084
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "E-01"
           bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
@@ -11565,6 +11753,8 @@ Ontologia:
         nome: IDS_0085
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "E-01"
           bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
@@ -11578,6 +11768,8 @@ Ontologia:
         nome: IDS_0086
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "E-01"
           bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
@@ -11591,6 +11783,8 @@ Ontologia:
         nome: IDS_0087
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "E-01"
           bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
@@ -11604,6 +11798,8 @@ Ontologia:
         nome: IDS_0088
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "E-01"
           bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
@@ -11617,6 +11813,8 @@ Ontologia:
         nome: IDS_0089
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "E-02"
           bimbr.objeto: "Estaca"
@@ -11630,6 +11828,8 @@ Ontologia:
         nome: IDS_0090
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "E-02"
           bimbr.objeto: "Estaca"
@@ -11643,6 +11843,8 @@ Ontologia:
         nome: IDS_0091
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "E-02"
           bimbr.objeto: "Estaca"
@@ -11656,6 +11858,8 @@ Ontologia:
         nome: IDS_0092
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "E-02"
           bimbr.objeto: "Estaca"
@@ -11669,6 +11873,8 @@ Ontologia:
         nome: IDS_0093
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "E-02"
           bimbr.objeto: "Estaca"
@@ -11682,6 +11888,8 @@ Ontologia:
         nome: IDS_0094
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "E-02"
           bimbr.objeto: "Estaca"
@@ -11695,6 +11903,8 @@ Ontologia:
         nome: IDS_0095
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "E-03"
           bimbr.objeto: "Pilar"
@@ -11708,6 +11918,8 @@ Ontologia:
         nome: IDS_0096
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "E-03"
           bimbr.objeto: "Pilar"
@@ -11721,6 +11933,8 @@ Ontologia:
         nome: IDS_0097
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "E-03"
           bimbr.objeto: "Pilar"
@@ -11734,6 +11948,8 @@ Ontologia:
         nome: IDS_0098
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "E-03"
           bimbr.objeto: "Pilar"
@@ -11747,6 +11963,8 @@ Ontologia:
         nome: IDS_0099
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "E-03"
           bimbr.objeto: "Pilar"
@@ -11760,6 +11978,8 @@ Ontologia:
         nome: IDS_0100
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "E-03"
           bimbr.objeto: "Pilar"
@@ -11773,6 +11993,8 @@ Ontologia:
         nome: IDS_0101
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "E-04"
           bimbr.objeto: "Viga"
@@ -11786,6 +12008,8 @@ Ontologia:
         nome: IDS_0102
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "E-04"
           bimbr.objeto: "Viga"
@@ -11799,6 +12023,8 @@ Ontologia:
         nome: IDS_0103
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "E-04"
           bimbr.objeto: "Viga"
@@ -11812,6 +12038,8 @@ Ontologia:
         nome: IDS_0104
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "E-04"
           bimbr.objeto: "Viga"
@@ -11825,6 +12053,8 @@ Ontologia:
         nome: IDS_0105
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "E-04"
           bimbr.objeto: "Viga"
@@ -11838,6 +12068,8 @@ Ontologia:
         nome: IDS_0106
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "E-04"
           bimbr.objeto: "Viga"
@@ -11851,6 +12083,8 @@ Ontologia:
         nome: IDS_0107
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "E-05"
           bimbr.objeto: "Laje"
@@ -11864,6 +12098,8 @@ Ontologia:
         nome: IDS_0108
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "E-05"
           bimbr.objeto: "Laje"
@@ -11877,6 +12113,8 @@ Ontologia:
         nome: IDS_0109
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "E-05"
           bimbr.objeto: "Laje"
@@ -11890,6 +12128,8 @@ Ontologia:
         nome: IDS_0110
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "E-05"
           bimbr.objeto: "Laje"
@@ -11903,6 +12143,8 @@ Ontologia:
         nome: IDS_0111
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "E-05"
           bimbr.objeto: "Laje"
@@ -11916,6 +12158,8 @@ Ontologia:
         nome: IDS_0112
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "E-05"
           bimbr.objeto: "Laje"
@@ -11929,6 +12173,8 @@ Ontologia:
         nome: IDS_0113
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "E-06"
           bimbr.objeto: "Parede estrutural"
@@ -11942,6 +12188,8 @@ Ontologia:
         nome: IDS_0114
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "E-06"
           bimbr.objeto: "Parede estrutural"
@@ -11955,6 +12203,8 @@ Ontologia:
         nome: IDS_0115
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "E-06"
           bimbr.objeto: "Parede estrutural"
@@ -11968,6 +12218,8 @@ Ontologia:
         nome: IDS_0116
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "E-06"
           bimbr.objeto: "Parede estrutural"
@@ -11981,6 +12233,8 @@ Ontologia:
         nome: IDS_0117
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "E-06"
           bimbr.objeto: "Parede estrutural"
@@ -11994,6 +12248,8 @@ Ontologia:
         nome: IDS_0118
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "E-06"
           bimbr.objeto: "Parede estrutural"
@@ -12007,6 +12263,8 @@ Ontologia:
         nome: IDS_0119
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "E-07"
           bimbr.objeto: "Armadura"
@@ -12020,6 +12278,8 @@ Ontologia:
         nome: IDS_0120
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "E-07"
           bimbr.objeto: "Armadura"
@@ -12033,6 +12293,8 @@ Ontologia:
         nome: IDS_0121
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "E-07"
           bimbr.objeto: "Armadura"
@@ -12046,6 +12308,8 @@ Ontologia:
         nome: IDS_0122
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "E-07"
           bimbr.objeto: "Armadura"
@@ -12059,6 +12323,8 @@ Ontologia:
         nome: IDS_0123
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "E-07"
           bimbr.objeto: "Armadura"
@@ -12072,6 +12338,8 @@ Ontologia:
         nome: IDS_0124
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "E-07"
           bimbr.objeto: "Armadura"
@@ -12085,6 +12353,8 @@ Ontologia:
         nome: IDS_0125
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-01"
           bimbr.objeto: "Tubulação de água"
@@ -12098,6 +12368,8 @@ Ontologia:
         nome: IDS_0126
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-01"
           bimbr.objeto: "Tubulação de água"
@@ -12111,6 +12383,8 @@ Ontologia:
         nome: IDS_0127
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-01"
           bimbr.objeto: "Tubulação de água"
@@ -12124,6 +12398,8 @@ Ontologia:
         nome: IDS_0128
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-01"
           bimbr.objeto: "Tubulação de água"
@@ -12137,6 +12413,8 @@ Ontologia:
         nome: IDS_0129
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-01"
           bimbr.objeto: "Tubulação de água"
@@ -12150,6 +12428,8 @@ Ontologia:
         nome: IDS_0130
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-01"
           bimbr.objeto: "Tubulação de água"
@@ -12163,6 +12443,8 @@ Ontologia:
         nome: IDS_0131
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-02"
           bimbr.objeto: "Conexão hidráulica"
@@ -12176,6 +12458,8 @@ Ontologia:
         nome: IDS_0132
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-02"
           bimbr.objeto: "Conexão hidráulica"
@@ -12189,6 +12473,8 @@ Ontologia:
         nome: IDS_0133
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-02"
           bimbr.objeto: "Conexão hidráulica"
@@ -12202,6 +12488,8 @@ Ontologia:
         nome: IDS_0134
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-02"
           bimbr.objeto: "Conexão hidráulica"
@@ -12215,6 +12503,8 @@ Ontologia:
         nome: IDS_0135
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-02"
           bimbr.objeto: "Conexão hidráulica"
@@ -12228,6 +12518,8 @@ Ontologia:
         nome: IDS_0136
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-02"
           bimbr.objeto: "Conexão hidráulica"
@@ -12241,6 +12533,8 @@ Ontologia:
         nome: IDS_0137
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-03"
           bimbr.objeto: "Registro / válvula"
@@ -12254,6 +12548,8 @@ Ontologia:
         nome: IDS_0138
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-03"
           bimbr.objeto: "Registro / válvula"
@@ -12267,6 +12563,8 @@ Ontologia:
         nome: IDS_0139
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-03"
           bimbr.objeto: "Registro / válvula"
@@ -12280,6 +12578,8 @@ Ontologia:
         nome: IDS_0140
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-03"
           bimbr.objeto: "Registro / válvula"
@@ -12293,6 +12593,8 @@ Ontologia:
         nome: IDS_0141
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-03"
           bimbr.objeto: "Registro / válvula"
@@ -12306,6 +12608,8 @@ Ontologia:
         nome: IDS_0142
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-03"
           bimbr.objeto: "Registro / válvula"
@@ -12319,6 +12623,8 @@ Ontologia:
         nome: IDS_0143
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-04"
           bimbr.objeto: "Reservatório"
@@ -12332,6 +12638,8 @@ Ontologia:
         nome: IDS_0144
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-04"
           bimbr.objeto: "Reservatório"
@@ -12345,6 +12653,8 @@ Ontologia:
         nome: IDS_0145
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-04"
           bimbr.objeto: "Reservatório"
@@ -12358,6 +12668,8 @@ Ontologia:
         nome: IDS_0146
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-04"
           bimbr.objeto: "Reservatório"
@@ -12371,6 +12683,8 @@ Ontologia:
         nome: IDS_0147
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-04"
           bimbr.objeto: "Reservatório"
@@ -12384,6 +12698,8 @@ Ontologia:
         nome: IDS_0148
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-04"
           bimbr.objeto: "Reservatório"
@@ -12397,6 +12713,8 @@ Ontologia:
         nome: IDS_0149
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-05"
           bimbr.objeto: "Tubulação de esgoto / pluvial"
@@ -12410,6 +12728,8 @@ Ontologia:
         nome: IDS_0150
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-05"
           bimbr.objeto: "Tubulação de esgoto / pluvial"
@@ -12423,6 +12743,8 @@ Ontologia:
         nome: IDS_0151
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-05"
           bimbr.objeto: "Tubulação de esgoto / pluvial"
@@ -12436,6 +12758,8 @@ Ontologia:
         nome: IDS_0152
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-05"
           bimbr.objeto: "Tubulação de esgoto / pluvial"
@@ -12449,6 +12773,8 @@ Ontologia:
         nome: IDS_0153
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-05"
           bimbr.objeto: "Tubulação de esgoto / pluvial"
@@ -12462,6 +12788,8 @@ Ontologia:
         nome: IDS_0154
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-05"
           bimbr.objeto: "Tubulação de esgoto / pluvial"
@@ -12475,6 +12803,8 @@ Ontologia:
         nome: IDS_0155
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-06"
           bimbr.objeto: "Caixa de inspeção / gordura / passagem"
@@ -12488,6 +12818,8 @@ Ontologia:
         nome: IDS_0156
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-06"
           bimbr.objeto: "Caixa de inspeção / gordura / passagem"
@@ -12501,6 +12833,8 @@ Ontologia:
         nome: IDS_0157
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-06"
           bimbr.objeto: "Caixa de inspeção / gordura / passagem"
@@ -12514,6 +12848,8 @@ Ontologia:
         nome: IDS_0158
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-06"
           bimbr.objeto: "Caixa de inspeção / gordura / passagem"
@@ -12527,6 +12863,8 @@ Ontologia:
         nome: IDS_0159
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-06"
           bimbr.objeto: "Caixa de inspeção / gordura / passagem"
@@ -12540,6 +12878,8 @@ Ontologia:
         nome: IDS_0160
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-06"
           bimbr.objeto: "Caixa de inspeção / gordura / passagem"
@@ -12553,6 +12893,8 @@ Ontologia:
         nome: IDS_0161
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-07"
           bimbr.objeto: "Quadro de distribuição"
@@ -12566,6 +12908,8 @@ Ontologia:
         nome: IDS_0162
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-07"
           bimbr.objeto: "Quadro de distribuição"
@@ -12579,6 +12923,8 @@ Ontologia:
         nome: IDS_0163
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-07"
           bimbr.objeto: "Quadro de distribuição"
@@ -12592,6 +12938,8 @@ Ontologia:
         nome: IDS_0164
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-07"
           bimbr.objeto: "Quadro de distribuição"
@@ -12605,6 +12953,8 @@ Ontologia:
         nome: IDS_0165
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-07"
           bimbr.objeto: "Quadro de distribuição"
@@ -12618,6 +12968,8 @@ Ontologia:
         nome: IDS_0166
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-07"
           bimbr.objeto: "Quadro de distribuição"
@@ -12631,6 +12983,8 @@ Ontologia:
         nome: IDS_0167
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-07"
           bimbr.objeto: "Quadro de distribuição"
@@ -12644,6 +12998,8 @@ Ontologia:
         nome: IDS_0168
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-08"
           bimbr.objeto: "Disjuntor / dispositivo de proteção"
@@ -12657,6 +13013,8 @@ Ontologia:
         nome: IDS_0169
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-08"
           bimbr.objeto: "Disjuntor / dispositivo de proteção"
@@ -12670,6 +13028,8 @@ Ontologia:
         nome: IDS_0170
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-08"
           bimbr.objeto: "Disjuntor / dispositivo de proteção"
@@ -12683,6 +13043,8 @@ Ontologia:
         nome: IDS_0171
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-08"
           bimbr.objeto: "Disjuntor / dispositivo de proteção"
@@ -12696,6 +13058,8 @@ Ontologia:
         nome: IDS_0172
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-08"
           bimbr.objeto: "Disjuntor / dispositivo de proteção"
@@ -12709,6 +13073,8 @@ Ontologia:
         nome: IDS_0173
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-08"
           bimbr.objeto: "Disjuntor / dispositivo de proteção"
@@ -12722,6 +13088,8 @@ Ontologia:
         nome: IDS_0174
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-09"
           bimbr.objeto: "Eletroduto / eletrocalha"
@@ -12735,6 +13103,8 @@ Ontologia:
         nome: IDS_0175
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-09"
           bimbr.objeto: "Eletroduto / eletrocalha"
@@ -12748,6 +13118,8 @@ Ontologia:
         nome: IDS_0176
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-09"
           bimbr.objeto: "Eletroduto / eletrocalha"
@@ -12761,6 +13133,8 @@ Ontologia:
         nome: IDS_0177
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-09"
           bimbr.objeto: "Eletroduto / eletrocalha"
@@ -12774,6 +13148,8 @@ Ontologia:
         nome: IDS_0178
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-09"
           bimbr.objeto: "Eletroduto / eletrocalha"
@@ -12787,6 +13163,8 @@ Ontologia:
         nome: IDS_0179
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-09"
           bimbr.objeto: "Eletroduto / eletrocalha"
@@ -12800,6 +13178,8 @@ Ontologia:
         nome: IDS_0180
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-10"
           bimbr.objeto: "Circuito / condutor"
@@ -12813,6 +13193,8 @@ Ontologia:
         nome: IDS_0181
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-10"
           bimbr.objeto: "Circuito / condutor"
@@ -12826,6 +13208,8 @@ Ontologia:
         nome: IDS_0182
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-10"
           bimbr.objeto: "Circuito / condutor"
@@ -12839,6 +13223,8 @@ Ontologia:
         nome: IDS_0183
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-10"
           bimbr.objeto: "Circuito / condutor"
@@ -12852,6 +13238,8 @@ Ontologia:
         nome: IDS_0184
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-10"
           bimbr.objeto: "Circuito / condutor"
@@ -12865,6 +13253,8 @@ Ontologia:
         nome: IDS_0185
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-10"
           bimbr.objeto: "Circuito / condutor"
@@ -12878,6 +13268,8 @@ Ontologia:
         nome: IDS_0186
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-11"
           bimbr.objeto: "Tomada"
@@ -12891,6 +13283,8 @@ Ontologia:
         nome: IDS_0187
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-11"
           bimbr.objeto: "Tomada"
@@ -12904,6 +13298,8 @@ Ontologia:
         nome: IDS_0188
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-11"
           bimbr.objeto: "Tomada"
@@ -12917,6 +13313,8 @@ Ontologia:
         nome: IDS_0189
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-11"
           bimbr.objeto: "Tomada"
@@ -12930,6 +13328,8 @@ Ontologia:
         nome: IDS_0190
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-11"
           bimbr.objeto: "Tomada"
@@ -12943,6 +13343,8 @@ Ontologia:
         nome: IDS_0191
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-11"
           bimbr.objeto: "Tomada"
@@ -12956,6 +13358,8 @@ Ontologia:
         nome: IDS_0192
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-12"
           bimbr.objeto: "Interruptor"
@@ -12969,6 +13373,8 @@ Ontologia:
         nome: IDS_0193
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-12"
           bimbr.objeto: "Interruptor"
@@ -12982,6 +13388,8 @@ Ontologia:
         nome: IDS_0194
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-12"
           bimbr.objeto: "Interruptor"
@@ -12995,6 +13403,8 @@ Ontologia:
         nome: IDS_0195
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-12"
           bimbr.objeto: "Interruptor"
@@ -13008,6 +13418,8 @@ Ontologia:
         nome: IDS_0196
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-12"
           bimbr.objeto: "Interruptor"
@@ -13021,6 +13433,8 @@ Ontologia:
         nome: IDS_0197
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-12"
           bimbr.objeto: "Interruptor"
@@ -13034,6 +13448,8 @@ Ontologia:
         nome: IDS_0198
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-13"
           bimbr.objeto: "Luminária"
@@ -13047,6 +13463,8 @@ Ontologia:
         nome: IDS_0199
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-13"
           bimbr.objeto: "Luminária"
@@ -13060,6 +13478,8 @@ Ontologia:
         nome: IDS_0200
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-13"
           bimbr.objeto: "Luminária"
@@ -13073,6 +13493,8 @@ Ontologia:
         nome: IDS_0201
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-13"
           bimbr.objeto: "Luminária"
@@ -13086,6 +13508,8 @@ Ontologia:
         nome: IDS_0202
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-13"
           bimbr.objeto: "Luminária"
@@ -13099,6 +13523,8 @@ Ontologia:
         nome: IDS_0203
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-13"
           bimbr.objeto: "Luminária"
@@ -13112,6 +13538,8 @@ Ontologia:
         nome: IDS_0204
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-14"
           bimbr.objeto: "Equipamento de climatização"
@@ -13125,6 +13553,8 @@ Ontologia:
         nome: IDS_0205
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-14"
           bimbr.objeto: "Equipamento de climatização"
@@ -13138,6 +13568,8 @@ Ontologia:
         nome: IDS_0206
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-14"
           bimbr.objeto: "Equipamento de climatização"
@@ -13151,6 +13583,8 @@ Ontologia:
         nome: IDS_0207
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-14"
           bimbr.objeto: "Equipamento de climatização"
@@ -13164,6 +13598,8 @@ Ontologia:
         nome: IDS_0208
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-14"
           bimbr.objeto: "Equipamento de climatização"
@@ -13177,6 +13613,8 @@ Ontologia:
         nome: IDS_0209
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-14"
           bimbr.objeto: "Equipamento de climatização"
@@ -13190,6 +13628,8 @@ Ontologia:
         nome: IDS_0210
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-15"
           bimbr.objeto: "Duto de ar"
@@ -13203,6 +13643,8 @@ Ontologia:
         nome: IDS_0211
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-15"
           bimbr.objeto: "Duto de ar"
@@ -13216,6 +13658,8 @@ Ontologia:
         nome: IDS_0212
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-15"
           bimbr.objeto: "Duto de ar"
@@ -13229,6 +13673,8 @@ Ontologia:
         nome: IDS_0213
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-15"
           bimbr.objeto: "Duto de ar"
@@ -13242,6 +13688,8 @@ Ontologia:
         nome: IDS_0214
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-15"
           bimbr.objeto: "Duto de ar"
@@ -13255,6 +13703,8 @@ Ontologia:
         nome: IDS_0215
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-15"
           bimbr.objeto: "Duto de ar"
@@ -13268,6 +13718,8 @@ Ontologia:
         nome: IDS_0216
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-16"
           bimbr.objeto: "Difusor / grelha"
@@ -13281,6 +13733,8 @@ Ontologia:
         nome: IDS_0217
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-16"
           bimbr.objeto: "Difusor / grelha"
@@ -13294,6 +13748,8 @@ Ontologia:
         nome: IDS_0218
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-16"
           bimbr.objeto: "Difusor / grelha"
@@ -13307,6 +13763,8 @@ Ontologia:
         nome: IDS_0219
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-16"
           bimbr.objeto: "Difusor / grelha"
@@ -13320,6 +13778,8 @@ Ontologia:
         nome: IDS_0220
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-16"
           bimbr.objeto: "Difusor / grelha"
@@ -13333,6 +13793,8 @@ Ontologia:
         nome: IDS_0221
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-16"
           bimbr.objeto: "Difusor / grelha"
@@ -13346,6 +13808,8 @@ Ontologia:
         nome: IDS_0222
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-17"
           bimbr.objeto: "Hidrante / extintor"
@@ -13359,6 +13823,8 @@ Ontologia:
         nome: IDS_0223
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-17"
           bimbr.objeto: "Hidrante / extintor"
@@ -13372,6 +13838,8 @@ Ontologia:
         nome: IDS_0224
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-17"
           bimbr.objeto: "Hidrante / extintor"
@@ -13385,6 +13853,8 @@ Ontologia:
         nome: IDS_0225
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-17"
           bimbr.objeto: "Hidrante / extintor"
@@ -13398,6 +13868,8 @@ Ontologia:
         nome: IDS_0226
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-17"
           bimbr.objeto: "Hidrante / extintor"
@@ -13411,6 +13883,8 @@ Ontologia:
         nome: IDS_0227
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-17"
           bimbr.objeto: "Hidrante / extintor"
@@ -13424,6 +13898,8 @@ Ontologia:
         nome: IDS_0228
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-18"
           bimbr.objeto: "Detector / alarme / sinalização de emergência"
@@ -13437,6 +13913,8 @@ Ontologia:
         nome: IDS_0229
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-18"
           bimbr.objeto: "Detector / alarme / sinalização de emergência"
@@ -13450,6 +13928,8 @@ Ontologia:
         nome: IDS_0230
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-18"
           bimbr.objeto: "Detector / alarme / sinalização de emergência"
@@ -13463,6 +13943,8 @@ Ontologia:
         nome: IDS_0231
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-18"
           bimbr.objeto: "Detector / alarme / sinalização de emergência"
@@ -13476,6 +13958,8 @@ Ontologia:
         nome: IDS_0232
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-18"
           bimbr.objeto: "Detector / alarme / sinalização de emergência"
@@ -13489,6 +13973,8 @@ Ontologia:
         nome: IDS_0233
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-18"
           bimbr.objeto: "Detector / alarme / sinalização de emergência"
@@ -13502,6 +13988,8 @@ Ontologia:
         nome: IDS_0234
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-19"
           bimbr.objeto: "SPDA (captação, descida, aterramento)"
@@ -13515,6 +14003,8 @@ Ontologia:
         nome: IDS_0235
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-19"
           bimbr.objeto: "SPDA (captação, descida, aterramento)"
@@ -13528,6 +14018,8 @@ Ontologia:
         nome: IDS_0236
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-19"
           bimbr.objeto: "SPDA (captação, descida, aterramento)"
@@ -13541,6 +14033,8 @@ Ontologia:
         nome: IDS_0237
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-19"
           bimbr.objeto: "SPDA (captação, descida, aterramento)"
@@ -13554,6 +14048,8 @@ Ontologia:
         nome: IDS_0238
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-19"
           bimbr.objeto: "SPDA (captação, descida, aterramento)"
@@ -13567,6 +14063,8 @@ Ontologia:
         nome: IDS_0239
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-19"
           bimbr.objeto: "SPDA (captação, descida, aterramento)"
@@ -13580,6 +14078,8 @@ Ontologia:
         nome: IDS_0240
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F1"
           é.bimbr.código: "C-01"
           bimbr.objeto: "Projeto"
@@ -13593,6 +14093,8 @@ Ontologia:
         nome: IDS_0241
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F1"
           é.bimbr.código: "C-01"
           bimbr.objeto: "Projeto"
@@ -13606,6 +14108,8 @@ Ontologia:
         nome: IDS_0242
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F1"
           é.bimbr.código: "C-01"
           bimbr.objeto: "Projeto"
@@ -13619,6 +14123,8 @@ Ontologia:
         nome: IDS_0243
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F1"
           é.bimbr.código: "C-01"
           bimbr.objeto: "Projeto"
@@ -13632,6 +14138,8 @@ Ontologia:
         nome: IDS_0244
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F1"
           é.bimbr.código: "C-01"
           bimbr.objeto: "Projeto"
@@ -13645,6 +14153,8 @@ Ontologia:
         nome: IDS_0245
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F1"
           é.bimbr.código: "C-01"
           bimbr.objeto: "Projeto"
@@ -13658,6 +14168,8 @@ Ontologia:
         nome: IDS_0246
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F1"
           é.bimbr.código: "C-01"
           bimbr.objeto: "Projeto"
@@ -13671,6 +14183,8 @@ Ontologia:
         nome: IDS_0247
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F1"
           é.bimbr.código: "C-01"
           bimbr.objeto: "Projeto"
@@ -13684,6 +14198,8 @@ Ontologia:
         nome: IDS_0248
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F1"
           é.bimbr.código: "C-02"
           bimbr.objeto: "Terreno"
@@ -13697,6 +14213,8 @@ Ontologia:
         nome: IDS_0249
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F1"
           é.bimbr.código: "C-02"
           bimbr.objeto: "Terreno"
@@ -13710,6 +14228,8 @@ Ontologia:
         nome: IDS_0250
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F1"
           é.bimbr.código: "C-02"
           bimbr.objeto: "Terreno"
@@ -13723,6 +14243,8 @@ Ontologia:
         nome: IDS_0251
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F1"
           é.bimbr.código: "C-02"
           bimbr.objeto: "Terreno"
@@ -13736,6 +14258,8 @@ Ontologia:
         nome: IDS_0252
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F1"
           é.bimbr.código: "C-03"
           bimbr.objeto: "Edificação"
@@ -13749,6 +14273,8 @@ Ontologia:
         nome: IDS_0253
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F1"
           é.bimbr.código: "C-03"
           bimbr.objeto: "Edificação"
@@ -13762,6 +14288,8 @@ Ontologia:
         nome: IDS_0254
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F1"
           é.bimbr.código: "C-03"
           bimbr.objeto: "Edificação"
@@ -13775,6 +14303,8 @@ Ontologia:
         nome: IDS_0255
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F1"
           é.bimbr.código: "C-04"
           bimbr.objeto: "Pavimento"
@@ -13788,6 +14318,8 @@ Ontologia:
         nome: IDS_0256
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F1"
           é.bimbr.código: "C-04"
           bimbr.objeto: "Pavimento"
@@ -13801,6 +14333,8 @@ Ontologia:
         nome: IDS_0257
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F1"
           é.bimbr.código: "C-05"
           bimbr.objeto: "Ambiente"
@@ -13814,6 +14348,8 @@ Ontologia:
         nome: IDS_0258
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F1"
           é.bimbr.código: "C-05"
           bimbr.objeto: "Ambiente"
@@ -13827,6 +14363,8 @@ Ontologia:
         nome: IDS_0259
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F1"
           é.bimbr.código: "C-05"
           bimbr.objeto: "Ambiente"
@@ -13840,6 +14378,8 @@ Ontologia:
         nome: IDS_0260
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F1"
           é.bimbr.código: "C-05"
           bimbr.objeto: "Ambiente"
@@ -13853,6 +14393,8 @@ Ontologia:
         nome: IDS_0261
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F1"
           é.bimbr.código: "C-05"
           bimbr.objeto: "Ambiente"
@@ -13866,6 +14408,8 @@ Ontologia:
         nome: IDS_0262
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F1"
           é.bimbr.código: "C-05"
           bimbr.objeto: "Ambiente"
@@ -13879,6 +14423,8 @@ Ontologia:
         nome: IDS_0263
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F2"
           é.bimbr.código: "C-01"
           bimbr.objeto: "Projeto"
@@ -13892,6 +14438,8 @@ Ontologia:
         nome: IDS_0264
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F2"
           é.bimbr.código: "C-01"
           bimbr.objeto: "Projeto"
@@ -13905,6 +14453,8 @@ Ontologia:
         nome: IDS_0265
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F2"
           é.bimbr.código: "C-01"
           bimbr.objeto: "Projeto"
@@ -13918,6 +14468,8 @@ Ontologia:
         nome: IDS_0266
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F2"
           é.bimbr.código: "C-01"
           bimbr.objeto: "Projeto"
@@ -13931,6 +14483,8 @@ Ontologia:
         nome: IDS_0267
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F2"
           é.bimbr.código: "C-01"
           bimbr.objeto: "Projeto"
@@ -13944,6 +14498,8 @@ Ontologia:
         nome: IDS_0268
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F2"
           é.bimbr.código: "C-01"
           bimbr.objeto: "Projeto"
@@ -13957,6 +14513,8 @@ Ontologia:
         nome: IDS_0269
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F2"
           é.bimbr.código: "C-01"
           bimbr.objeto: "Projeto"
@@ -13970,6 +14528,8 @@ Ontologia:
         nome: IDS_0270
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F2"
           é.bimbr.código: "C-01"
           bimbr.objeto: "Projeto"
@@ -13983,6 +14543,8 @@ Ontologia:
         nome: IDS_0271
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F2"
           é.bimbr.código: "C-02"
           bimbr.objeto: "Terreno"
@@ -13996,6 +14558,8 @@ Ontologia:
         nome: IDS_0272
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F2"
           é.bimbr.código: "C-02"
           bimbr.objeto: "Terreno"
@@ -14009,6 +14573,8 @@ Ontologia:
         nome: IDS_0273
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F2"
           é.bimbr.código: "C-02"
           bimbr.objeto: "Terreno"
@@ -14022,6 +14588,8 @@ Ontologia:
         nome: IDS_0274
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F2"
           é.bimbr.código: "C-02"
           bimbr.objeto: "Terreno"
@@ -14035,6 +14603,8 @@ Ontologia:
         nome: IDS_0275
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F2"
           é.bimbr.código: "C-03"
           bimbr.objeto: "Edificação"
@@ -14048,6 +14618,8 @@ Ontologia:
         nome: IDS_0276
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F2"
           é.bimbr.código: "C-03"
           bimbr.objeto: "Edificação"
@@ -14061,6 +14633,8 @@ Ontologia:
         nome: IDS_0277
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F2"
           é.bimbr.código: "C-03"
           bimbr.objeto: "Edificação"
@@ -14074,6 +14648,8 @@ Ontologia:
         nome: IDS_0278
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F2"
           é.bimbr.código: "C-04"
           bimbr.objeto: "Pavimento"
@@ -14087,6 +14663,8 @@ Ontologia:
         nome: IDS_0279
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F2"
           é.bimbr.código: "C-04"
           bimbr.objeto: "Pavimento"
@@ -14100,6 +14678,8 @@ Ontologia:
         nome: IDS_0280
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F2"
           é.bimbr.código: "C-05"
           bimbr.objeto: "Ambiente"
@@ -14113,6 +14693,8 @@ Ontologia:
         nome: IDS_0281
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F2"
           é.bimbr.código: "C-05"
           bimbr.objeto: "Ambiente"
@@ -14126,6 +14708,8 @@ Ontologia:
         nome: IDS_0282
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F2"
           é.bimbr.código: "C-05"
           bimbr.objeto: "Ambiente"
@@ -14139,6 +14723,8 @@ Ontologia:
         nome: IDS_0283
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F2"
           é.bimbr.código: "C-05"
           bimbr.objeto: "Ambiente"
@@ -14152,6 +14738,8 @@ Ontologia:
         nome: IDS_0284
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F2"
           é.bimbr.código: "C-05"
           bimbr.objeto: "Ambiente"
@@ -14165,6 +14753,8 @@ Ontologia:
         nome: IDS_0285
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F2"
           é.bimbr.código: "C-05"
           bimbr.objeto: "Ambiente"
@@ -14178,6 +14768,8 @@ Ontologia:
         nome: IDS_0286
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F2"
           é.bimbr.código: "A-01"
           bimbr.objeto: "Parede de vedação"
@@ -14191,6 +14783,8 @@ Ontologia:
         nome: IDS_0287
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F2"
           é.bimbr.código: "A-01"
           bimbr.objeto: "Parede de vedação"
@@ -14204,6 +14798,8 @@ Ontologia:
         nome: IDS_0288
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F2"
           é.bimbr.código: "A-01"
           bimbr.objeto: "Parede de vedação"
@@ -14217,6 +14813,8 @@ Ontologia:
         nome: IDS_0289
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F2"
           é.bimbr.código: "A-01"
           bimbr.objeto: "Parede de vedação"
@@ -14230,6 +14828,8 @@ Ontologia:
         nome: IDS_0290
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F2"
           é.bimbr.código: "A-02"
           bimbr.objeto: "Porta"
@@ -14243,6 +14843,8 @@ Ontologia:
         nome: IDS_0291
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F2"
           é.bimbr.código: "A-02"
           bimbr.objeto: "Porta"
@@ -14256,6 +14858,8 @@ Ontologia:
         nome: IDS_0292
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F2"
           é.bimbr.código: "A-02"
           bimbr.objeto: "Porta"
@@ -14269,6 +14873,8 @@ Ontologia:
         nome: IDS_0293
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F2"
           é.bimbr.código: "A-02"
           bimbr.objeto: "Porta"
@@ -14282,6 +14888,8 @@ Ontologia:
         nome: IDS_0294
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F2"
           é.bimbr.código: "A-03"
           bimbr.objeto: "Janela"
@@ -14295,6 +14903,8 @@ Ontologia:
         nome: IDS_0295
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F2"
           é.bimbr.código: "A-03"
           bimbr.objeto: "Janela"
@@ -14308,6 +14918,8 @@ Ontologia:
         nome: IDS_0296
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F2"
           é.bimbr.código: "A-03"
           bimbr.objeto: "Janela"
@@ -14321,6 +14933,8 @@ Ontologia:
         nome: IDS_0297
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F2"
           é.bimbr.código: "A-03"
           bimbr.objeto: "Janela"
@@ -14334,6 +14948,8 @@ Ontologia:
         nome: IDS_0298
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F2"
           é.bimbr.código: "A-04"
           bimbr.objeto: "Revestimento de piso"
@@ -14347,6 +14963,8 @@ Ontologia:
         nome: IDS_0299
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F2"
           é.bimbr.código: "A-04"
           bimbr.objeto: "Revestimento de piso"
@@ -14360,6 +14978,8 @@ Ontologia:
         nome: IDS_0300
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F2"
           é.bimbr.código: "A-04"
           bimbr.objeto: "Revestimento de piso"
@@ -14373,6 +14993,8 @@ Ontologia:
         nome: IDS_0301
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F2"
           é.bimbr.código: "A-05"
           bimbr.objeto: "Forro"
@@ -14386,6 +15008,8 @@ Ontologia:
         nome: IDS_0302
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F2"
           é.bimbr.código: "A-05"
           bimbr.objeto: "Forro"
@@ -14399,6 +15023,8 @@ Ontologia:
         nome: IDS_0303
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F2"
           é.bimbr.código: "A-05"
           bimbr.objeto: "Forro"
@@ -14412,6 +15038,8 @@ Ontologia:
         nome: IDS_0304
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F2"
           é.bimbr.código: "A-06"
           bimbr.objeto: "Revestimento de parede"
@@ -14425,6 +15053,8 @@ Ontologia:
         nome: IDS_0305
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F2"
           é.bimbr.código: "A-06"
           bimbr.objeto: "Revestimento de parede"
@@ -14438,6 +15068,8 @@ Ontologia:
         nome: IDS_0306
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F2"
           é.bimbr.código: "A-06"
           bimbr.objeto: "Revestimento de parede"
@@ -14451,6 +15083,8 @@ Ontologia:
         nome: IDS_0307
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F2"
           é.bimbr.código: "A-07"
           bimbr.objeto: "Cobertura / telhado"
@@ -14464,6 +15098,8 @@ Ontologia:
         nome: IDS_0308
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F2"
           é.bimbr.código: "A-07"
           bimbr.objeto: "Cobertura / telhado"
@@ -14477,6 +15113,8 @@ Ontologia:
         nome: IDS_0309
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F2"
           é.bimbr.código: "A-07"
           bimbr.objeto: "Cobertura / telhado"
@@ -14490,6 +15128,8 @@ Ontologia:
         nome: IDS_0310
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F2"
           é.bimbr.código: "A-07"
           bimbr.objeto: "Cobertura / telhado"
@@ -14503,6 +15143,8 @@ Ontologia:
         nome: IDS_0311
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F2"
           é.bimbr.código: "A-08"
           bimbr.objeto: "Escada"
@@ -14516,6 +15158,8 @@ Ontologia:
         nome: IDS_0312
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F2"
           é.bimbr.código: "A-08"
           bimbr.objeto: "Escada"
@@ -14529,6 +15173,8 @@ Ontologia:
         nome: IDS_0313
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F2"
           é.bimbr.código: "A-08"
           bimbr.objeto: "Escada"
@@ -14542,6 +15188,8 @@ Ontologia:
         nome: IDS_0314
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F2"
           é.bimbr.código: "A-08"
           bimbr.objeto: "Escada"
@@ -14555,6 +15203,8 @@ Ontologia:
         nome: IDS_0315
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F2"
           é.bimbr.código: "A-09"
           bimbr.objeto: "Rampa"
@@ -14568,6 +15218,8 @@ Ontologia:
         nome: IDS_0316
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F2"
           é.bimbr.código: "A-09"
           bimbr.objeto: "Rampa"
@@ -14581,6 +15233,8 @@ Ontologia:
         nome: IDS_0317
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F2"
           é.bimbr.código: "A-09"
           bimbr.objeto: "Rampa"
@@ -14594,6 +15248,8 @@ Ontologia:
         nome: IDS_0318
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F2"
           é.bimbr.código: "A-09"
           bimbr.objeto: "Rampa"
@@ -14607,6 +15263,8 @@ Ontologia:
         nome: IDS_0319
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F2"
           é.bimbr.código: "A-10"
           bimbr.objeto: "Guarda-corpo / corrimão"
@@ -14620,6 +15278,8 @@ Ontologia:
         nome: IDS_0320
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F2"
           é.bimbr.código: "A-10"
           bimbr.objeto: "Guarda-corpo / corrimão"
@@ -14633,6 +15293,8 @@ Ontologia:
         nome: IDS_0321
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F2"
           é.bimbr.código: "A-10"
           bimbr.objeto: "Guarda-corpo / corrimão"
@@ -14646,6 +15308,8 @@ Ontologia:
         nome: IDS_0322
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F2"
           é.bimbr.código: "A-11"
           bimbr.objeto: "Aparelho sanitário"
@@ -14659,6 +15323,8 @@ Ontologia:
         nome: IDS_0323
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F2"
           é.bimbr.código: "A-11"
           bimbr.objeto: "Aparelho sanitário"
@@ -14672,6 +15338,8 @@ Ontologia:
         nome: IDS_0324
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F2"
           é.bimbr.código: "A-11"
           bimbr.objeto: "Aparelho sanitário"
@@ -14685,6 +15353,8 @@ Ontologia:
         nome: IDS_0325
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F2"
           é.bimbr.código: "E-01"
           bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
@@ -14698,6 +15368,8 @@ Ontologia:
         nome: IDS_0326
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F2"
           é.bimbr.código: "E-01"
           bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
@@ -14711,6 +15383,8 @@ Ontologia:
         nome: IDS_0327
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F2"
           é.bimbr.código: "E-01"
           bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
@@ -14724,6 +15398,8 @@ Ontologia:
         nome: IDS_0328
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F2"
           é.bimbr.código: "E-02"
           bimbr.objeto: "Estaca"
@@ -14737,6 +15413,8 @@ Ontologia:
         nome: IDS_0329
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F2"
           é.bimbr.código: "E-02"
           bimbr.objeto: "Estaca"
@@ -14750,6 +15428,8 @@ Ontologia:
         nome: IDS_0330
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F2"
           é.bimbr.código: "E-02"
           bimbr.objeto: "Estaca"
@@ -14763,6 +15443,8 @@ Ontologia:
         nome: IDS_0331
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F2"
           é.bimbr.código: "E-03"
           bimbr.objeto: "Pilar"
@@ -14776,6 +15458,8 @@ Ontologia:
         nome: IDS_0332
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F2"
           é.bimbr.código: "E-03"
           bimbr.objeto: "Pilar"
@@ -14789,6 +15473,8 @@ Ontologia:
         nome: IDS_0333
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F2"
           é.bimbr.código: "E-03"
           bimbr.objeto: "Pilar"
@@ -14802,6 +15488,8 @@ Ontologia:
         nome: IDS_0334
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F2"
           é.bimbr.código: "E-03"
           bimbr.objeto: "Pilar"
@@ -14815,6 +15503,8 @@ Ontologia:
         nome: IDS_0335
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F2"
           é.bimbr.código: "E-04"
           bimbr.objeto: "Viga"
@@ -14828,6 +15518,8 @@ Ontologia:
         nome: IDS_0336
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F2"
           é.bimbr.código: "E-04"
           bimbr.objeto: "Viga"
@@ -14841,6 +15533,8 @@ Ontologia:
         nome: IDS_0337
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F2"
           é.bimbr.código: "E-04"
           bimbr.objeto: "Viga"
@@ -14854,6 +15548,8 @@ Ontologia:
         nome: IDS_0338
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F2"
           é.bimbr.código: "E-04"
           bimbr.objeto: "Viga"
@@ -14867,6 +15563,8 @@ Ontologia:
         nome: IDS_0339
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F2"
           é.bimbr.código: "E-05"
           bimbr.objeto: "Laje"
@@ -14880,6 +15578,8 @@ Ontologia:
         nome: IDS_0340
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F2"
           é.bimbr.código: "E-05"
           bimbr.objeto: "Laje"
@@ -14893,6 +15593,8 @@ Ontologia:
         nome: IDS_0341
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F2"
           é.bimbr.código: "E-05"
           bimbr.objeto: "Laje"
@@ -14906,6 +15608,8 @@ Ontologia:
         nome: IDS_0342
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F2"
           é.bimbr.código: "E-05"
           bimbr.objeto: "Laje"
@@ -14919,6 +15623,8 @@ Ontologia:
         nome: IDS_0343
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F2"
           é.bimbr.código: "E-06"
           bimbr.objeto: "Parede estrutural"
@@ -14932,6 +15638,8 @@ Ontologia:
         nome: IDS_0344
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F2"
           é.bimbr.código: "E-06"
           bimbr.objeto: "Parede estrutural"
@@ -14945,6 +15653,8 @@ Ontologia:
         nome: IDS_0345
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F2"
           é.bimbr.código: "E-06"
           bimbr.objeto: "Parede estrutural"
@@ -14958,6 +15668,8 @@ Ontologia:
         nome: IDS_0346
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F2"
           é.bimbr.código: "E-06"
           bimbr.objeto: "Parede estrutural"
@@ -14971,6 +15683,8 @@ Ontologia:
         nome: IDS_0347
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F2"
           é.bimbr.código: "E-07"
           bimbr.objeto: "Armadura"
@@ -14984,6 +15698,8 @@ Ontologia:
         nome: IDS_0348
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F2"
           é.bimbr.código: "E-07"
           bimbr.objeto: "Armadura"
@@ -14997,6 +15713,8 @@ Ontologia:
         nome: IDS_0349
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F2"
           é.bimbr.código: "E-07"
           bimbr.objeto: "Armadura"
@@ -15010,6 +15728,8 @@ Ontologia:
         nome: IDS_0350
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F2"
           é.bimbr.código: "I-01"
           bimbr.objeto: "Tubulação de água"
@@ -15023,6 +15743,8 @@ Ontologia:
         nome: IDS_0351
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F2"
           é.bimbr.código: "I-01"
           bimbr.objeto: "Tubulação de água"
@@ -15036,6 +15758,8 @@ Ontologia:
         nome: IDS_0352
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F2"
           é.bimbr.código: "I-01"
           bimbr.objeto: "Tubulação de água"
@@ -15049,6 +15773,8 @@ Ontologia:
         nome: IDS_0353
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F2"
           é.bimbr.código: "I-02"
           bimbr.objeto: "Conexão hidráulica"
@@ -15062,6 +15788,8 @@ Ontologia:
         nome: IDS_0354
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F2"
           é.bimbr.código: "I-02"
           bimbr.objeto: "Conexão hidráulica"
@@ -15075,6 +15803,8 @@ Ontologia:
         nome: IDS_0355
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F2"
           é.bimbr.código: "I-02"
           bimbr.objeto: "Conexão hidráulica"
@@ -15088,6 +15818,8 @@ Ontologia:
         nome: IDS_0356
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F2"
           é.bimbr.código: "I-03"
           bimbr.objeto: "Registro / válvula"
@@ -15101,6 +15833,8 @@ Ontologia:
         nome: IDS_0357
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F2"
           é.bimbr.código: "I-03"
           bimbr.objeto: "Registro / válvula"
@@ -15114,6 +15848,8 @@ Ontologia:
         nome: IDS_0358
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F2"
           é.bimbr.código: "I-03"
           bimbr.objeto: "Registro / válvula"
@@ -15127,6 +15863,8 @@ Ontologia:
         nome: IDS_0359
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F2"
           é.bimbr.código: "I-04"
           bimbr.objeto: "Reservatório"
@@ -15140,6 +15878,8 @@ Ontologia:
         nome: IDS_0360
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F2"
           é.bimbr.código: "I-04"
           bimbr.objeto: "Reservatório"
@@ -15153,6 +15893,8 @@ Ontologia:
         nome: IDS_0361
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F2"
           é.bimbr.código: "I-04"
           bimbr.objeto: "Reservatório"
@@ -15166,6 +15908,8 @@ Ontologia:
         nome: IDS_0362
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F2"
           é.bimbr.código: "I-04"
           bimbr.objeto: "Reservatório"
@@ -15179,6 +15923,8 @@ Ontologia:
         nome: IDS_0363
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F2"
           é.bimbr.código: "I-05"
           bimbr.objeto: "Tubulação de esgoto / pluvial"
@@ -15192,6 +15938,8 @@ Ontologia:
         nome: IDS_0364
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F2"
           é.bimbr.código: "I-05"
           bimbr.objeto: "Tubulação de esgoto / pluvial"
@@ -15205,6 +15953,8 @@ Ontologia:
         nome: IDS_0365
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F2"
           é.bimbr.código: "I-05"
           bimbr.objeto: "Tubulação de esgoto / pluvial"
@@ -15218,6 +15968,8 @@ Ontologia:
         nome: IDS_0366
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F2"
           é.bimbr.código: "I-06"
           bimbr.objeto: "Caixa de inspeção / gordura / passagem"
@@ -15231,6 +15983,8 @@ Ontologia:
         nome: IDS_0367
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F2"
           é.bimbr.código: "I-06"
           bimbr.objeto: "Caixa de inspeção / gordura / passagem"
@@ -15244,6 +15998,8 @@ Ontologia:
         nome: IDS_0368
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F2"
           é.bimbr.código: "I-06"
           bimbr.objeto: "Caixa de inspeção / gordura / passagem"
@@ -15257,6 +16013,8 @@ Ontologia:
         nome: IDS_0369
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F2"
           é.bimbr.código: "I-07"
           bimbr.objeto: "Quadro de distribuição"
@@ -15270,6 +16028,8 @@ Ontologia:
         nome: IDS_0370
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F2"
           é.bimbr.código: "I-07"
           bimbr.objeto: "Quadro de distribuição"
@@ -15283,6 +16043,8 @@ Ontologia:
         nome: IDS_0371
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F2"
           é.bimbr.código: "I-07"
           bimbr.objeto: "Quadro de distribuição"
@@ -15296,6 +16058,8 @@ Ontologia:
         nome: IDS_0372
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F2"
           é.bimbr.código: "I-07"
           bimbr.objeto: "Quadro de distribuição"
@@ -15309,6 +16073,8 @@ Ontologia:
         nome: IDS_0373
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F2"
           é.bimbr.código: "I-08"
           bimbr.objeto: "Disjuntor / dispositivo de proteção"
@@ -15322,6 +16088,8 @@ Ontologia:
         nome: IDS_0374
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F2"
           é.bimbr.código: "I-08"
           bimbr.objeto: "Disjuntor / dispositivo de proteção"
@@ -15335,6 +16103,8 @@ Ontologia:
         nome: IDS_0375
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F2"
           é.bimbr.código: "I-08"
           bimbr.objeto: "Disjuntor / dispositivo de proteção"
@@ -15348,6 +16118,8 @@ Ontologia:
         nome: IDS_0376
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F2"
           é.bimbr.código: "I-09"
           bimbr.objeto: "Eletroduto / eletrocalha"
@@ -15361,6 +16133,8 @@ Ontologia:
         nome: IDS_0377
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F2"
           é.bimbr.código: "I-09"
           bimbr.objeto: "Eletroduto / eletrocalha"
@@ -15374,6 +16148,8 @@ Ontologia:
         nome: IDS_0378
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F2"
           é.bimbr.código: "I-09"
           bimbr.objeto: "Eletroduto / eletrocalha"
@@ -15387,6 +16163,8 @@ Ontologia:
         nome: IDS_0379
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F2"
           é.bimbr.código: "I-10"
           bimbr.objeto: "Circuito / condutor"
@@ -15400,6 +16178,8 @@ Ontologia:
         nome: IDS_0380
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F2"
           é.bimbr.código: "I-10"
           bimbr.objeto: "Circuito / condutor"
@@ -15413,6 +16193,8 @@ Ontologia:
         nome: IDS_0381
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F2"
           é.bimbr.código: "I-10"
           bimbr.objeto: "Circuito / condutor"
@@ -15426,6 +16208,8 @@ Ontologia:
         nome: IDS_0382
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F2"
           é.bimbr.código: "I-11"
           bimbr.objeto: "Tomada"
@@ -15439,6 +16223,8 @@ Ontologia:
         nome: IDS_0383
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F2"
           é.bimbr.código: "I-11"
           bimbr.objeto: "Tomada"
@@ -15452,6 +16238,8 @@ Ontologia:
         nome: IDS_0384
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F2"
           é.bimbr.código: "I-11"
           bimbr.objeto: "Tomada"
@@ -15465,6 +16253,8 @@ Ontologia:
         nome: IDS_0385
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F2"
           é.bimbr.código: "I-12"
           bimbr.objeto: "Interruptor"
@@ -15478,6 +16268,8 @@ Ontologia:
         nome: IDS_0386
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F2"
           é.bimbr.código: "I-12"
           bimbr.objeto: "Interruptor"
@@ -15491,6 +16283,8 @@ Ontologia:
         nome: IDS_0387
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F2"
           é.bimbr.código: "I-12"
           bimbr.objeto: "Interruptor"
@@ -15504,6 +16298,8 @@ Ontologia:
         nome: IDS_0388
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F2"
           é.bimbr.código: "I-13"
           bimbr.objeto: "Luminária"
@@ -15517,6 +16313,8 @@ Ontologia:
         nome: IDS_0389
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F2"
           é.bimbr.código: "I-13"
           bimbr.objeto: "Luminária"
@@ -15530,6 +16328,8 @@ Ontologia:
         nome: IDS_0390
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F2"
           é.bimbr.código: "I-13"
           bimbr.objeto: "Luminária"
@@ -15543,6 +16343,8 @@ Ontologia:
         nome: IDS_0391
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F2"
           é.bimbr.código: "I-14"
           bimbr.objeto: "Equipamento de climatização"
@@ -15556,6 +16358,8 @@ Ontologia:
         nome: IDS_0392
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F2"
           é.bimbr.código: "I-14"
           bimbr.objeto: "Equipamento de climatização"
@@ -15569,6 +16373,8 @@ Ontologia:
         nome: IDS_0393
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F2"
           é.bimbr.código: "I-14"
           bimbr.objeto: "Equipamento de climatização"
@@ -15582,6 +16388,8 @@ Ontologia:
         nome: IDS_0394
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F2"
           é.bimbr.código: "I-14"
           bimbr.objeto: "Equipamento de climatização"
@@ -15595,6 +16403,8 @@ Ontologia:
         nome: IDS_0395
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F2"
           é.bimbr.código: "I-15"
           bimbr.objeto: "Duto de ar"
@@ -15608,6 +16418,8 @@ Ontologia:
         nome: IDS_0396
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F2"
           é.bimbr.código: "I-15"
           bimbr.objeto: "Duto de ar"
@@ -15621,6 +16433,8 @@ Ontologia:
         nome: IDS_0397
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F2"
           é.bimbr.código: "I-15"
           bimbr.objeto: "Duto de ar"
@@ -15634,6 +16448,8 @@ Ontologia:
         nome: IDS_0398
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F2"
           é.bimbr.código: "I-16"
           bimbr.objeto: "Difusor / grelha"
@@ -15647,6 +16463,8 @@ Ontologia:
         nome: IDS_0399
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F2"
           é.bimbr.código: "I-16"
           bimbr.objeto: "Difusor / grelha"
@@ -15660,6 +16478,8 @@ Ontologia:
         nome: IDS_0400
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F2"
           é.bimbr.código: "I-16"
           bimbr.objeto: "Difusor / grelha"
@@ -15673,6 +16493,8 @@ Ontologia:
         nome: IDS_0401
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F2"
           é.bimbr.código: "I-17"
           bimbr.objeto: "Hidrante / extintor"
@@ -15686,6 +16508,8 @@ Ontologia:
         nome: IDS_0402
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F2"
           é.bimbr.código: "I-17"
           bimbr.objeto: "Hidrante / extintor"
@@ -15699,6 +16523,8 @@ Ontologia:
         nome: IDS_0403
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F2"
           é.bimbr.código: "I-17"
           bimbr.objeto: "Hidrante / extintor"
@@ -15712,6 +16538,8 @@ Ontologia:
         nome: IDS_0404
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F2"
           é.bimbr.código: "I-18"
           bimbr.objeto: "Detector / alarme / sinalização de emergência"
@@ -15725,6 +16553,8 @@ Ontologia:
         nome: IDS_0405
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F2"
           é.bimbr.código: "I-18"
           bimbr.objeto: "Detector / alarme / sinalização de emergência"
@@ -15738,6 +16568,8 @@ Ontologia:
         nome: IDS_0406
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F2"
           é.bimbr.código: "I-18"
           bimbr.objeto: "Detector / alarme / sinalização de emergência"
@@ -15751,6 +16583,8 @@ Ontologia:
         nome: IDS_0407
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F2"
           é.bimbr.código: "I-19"
           bimbr.objeto: "SPDA (captação, descida, aterramento)"
@@ -15764,6 +16598,8 @@ Ontologia:
         nome: IDS_0408
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F2"
           é.bimbr.código: "I-19"
           bimbr.objeto: "SPDA (captação, descida, aterramento)"
@@ -15777,6 +16613,8 @@ Ontologia:
         nome: IDS_0409
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F2"
           é.bimbr.código: "I-19"
           bimbr.objeto: "SPDA (captação, descida, aterramento)"
@@ -15790,6 +16628,8 @@ Ontologia:
         nome: IDS_0410
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "C-01"
           bimbr.objeto: "Projeto"
@@ -15803,6 +16643,8 @@ Ontologia:
         nome: IDS_0411
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "C-01"
           bimbr.objeto: "Projeto"
@@ -15816,6 +16658,8 @@ Ontologia:
         nome: IDS_0412
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "C-01"
           bimbr.objeto: "Projeto"
@@ -15829,6 +16673,8 @@ Ontologia:
         nome: IDS_0413
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "C-01"
           bimbr.objeto: "Projeto"
@@ -15842,6 +16688,8 @@ Ontologia:
         nome: IDS_0414
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "C-01"
           bimbr.objeto: "Projeto"
@@ -15855,6 +16703,8 @@ Ontologia:
         nome: IDS_0415
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "C-01"
           bimbr.objeto: "Projeto"
@@ -15868,6 +16718,8 @@ Ontologia:
         nome: IDS_0416
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "C-01"
           bimbr.objeto: "Projeto"
@@ -15881,6 +16733,8 @@ Ontologia:
         nome: IDS_0417
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "C-01"
           bimbr.objeto: "Projeto"
@@ -15894,6 +16748,8 @@ Ontologia:
         nome: IDS_0418
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "C-02"
           bimbr.objeto: "Terreno"
@@ -15907,6 +16763,8 @@ Ontologia:
         nome: IDS_0419
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "C-02"
           bimbr.objeto: "Terreno"
@@ -15920,6 +16778,8 @@ Ontologia:
         nome: IDS_0420
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "C-02"
           bimbr.objeto: "Terreno"
@@ -15933,6 +16793,8 @@ Ontologia:
         nome: IDS_0421
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "C-02"
           bimbr.objeto: "Terreno"
@@ -15946,6 +16808,8 @@ Ontologia:
         nome: IDS_0422
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "C-02"
           bimbr.objeto: "Terreno"
@@ -15959,6 +16823,8 @@ Ontologia:
         nome: IDS_0423
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "C-03"
           bimbr.objeto: "Edificação"
@@ -15972,6 +16838,8 @@ Ontologia:
         nome: IDS_0424
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "C-03"
           bimbr.objeto: "Edificação"
@@ -15985,6 +16853,8 @@ Ontologia:
         nome: IDS_0425
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "C-03"
           bimbr.objeto: "Edificação"
@@ -15998,6 +16868,8 @@ Ontologia:
         nome: IDS_0426
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "C-03"
           bimbr.objeto: "Edificação"
@@ -16011,6 +16883,8 @@ Ontologia:
         nome: IDS_0427
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "C-04"
           bimbr.objeto: "Pavimento"
@@ -16024,6 +16898,8 @@ Ontologia:
         nome: IDS_0428
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "C-04"
           bimbr.objeto: "Pavimento"
@@ -16037,6 +16913,8 @@ Ontologia:
         nome: IDS_0429
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "C-05"
           bimbr.objeto: "Ambiente"
@@ -16050,6 +16928,8 @@ Ontologia:
         nome: IDS_0430
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "C-05"
           bimbr.objeto: "Ambiente"
@@ -16063,6 +16943,8 @@ Ontologia:
         nome: IDS_0431
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "C-05"
           bimbr.objeto: "Ambiente"
@@ -16076,6 +16958,8 @@ Ontologia:
         nome: IDS_0432
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "C-05"
           bimbr.objeto: "Ambiente"
@@ -16089,6 +16973,8 @@ Ontologia:
         nome: IDS_0433
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "C-05"
           bimbr.objeto: "Ambiente"
@@ -16102,6 +16988,8 @@ Ontologia:
         nome: IDS_0434
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "C-05"
           bimbr.objeto: "Ambiente"
@@ -16115,6 +17003,8 @@ Ontologia:
         nome: IDS_0435
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "C-05"
           bimbr.objeto: "Ambiente"
@@ -16128,6 +17018,8 @@ Ontologia:
         nome: IDS_0436
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "C-05"
           bimbr.objeto: "Ambiente"
@@ -16141,6 +17033,8 @@ Ontologia:
         nome: IDS_0437
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-01"
           bimbr.objeto: "Parede de vedação"
@@ -16154,6 +17048,8 @@ Ontologia:
         nome: IDS_0438
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-01"
           bimbr.objeto: "Parede de vedação"
@@ -16167,6 +17063,8 @@ Ontologia:
         nome: IDS_0439
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-01"
           bimbr.objeto: "Parede de vedação"
@@ -16180,6 +17078,8 @@ Ontologia:
         nome: IDS_0440
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-01"
           bimbr.objeto: "Parede de vedação"
@@ -16193,6 +17093,8 @@ Ontologia:
         nome: IDS_0441
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-01"
           bimbr.objeto: "Parede de vedação"
@@ -16206,6 +17108,8 @@ Ontologia:
         nome: IDS_0442
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-01"
           bimbr.objeto: "Parede de vedação"
@@ -16219,6 +17123,8 @@ Ontologia:
         nome: IDS_0443
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-01"
           bimbr.objeto: "Parede de vedação"
@@ -16232,6 +17138,8 @@ Ontologia:
         nome: IDS_0444
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-01"
           bimbr.objeto: "Parede de vedação"
@@ -16245,6 +17153,8 @@ Ontologia:
         nome: IDS_0445
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-01"
           bimbr.objeto: "Parede de vedação"
@@ -16258,6 +17168,8 @@ Ontologia:
         nome: IDS_0446
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-01"
           bimbr.objeto: "Parede de vedação"
@@ -16271,6 +17183,8 @@ Ontologia:
         nome: IDS_0447
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-01"
           bimbr.objeto: "Parede de vedação"
@@ -16284,6 +17198,8 @@ Ontologia:
         nome: IDS_0448
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-01"
           bimbr.objeto: "Parede de vedação"
@@ -16297,6 +17213,8 @@ Ontologia:
         nome: IDS_0449
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-02"
           bimbr.objeto: "Porta"
@@ -16310,6 +17228,8 @@ Ontologia:
         nome: IDS_0450
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-02"
           bimbr.objeto: "Porta"
@@ -16323,6 +17243,8 @@ Ontologia:
         nome: IDS_0451
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-02"
           bimbr.objeto: "Porta"
@@ -16336,6 +17258,8 @@ Ontologia:
         nome: IDS_0452
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-02"
           bimbr.objeto: "Porta"
@@ -16349,6 +17273,8 @@ Ontologia:
         nome: IDS_0453
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-02"
           bimbr.objeto: "Porta"
@@ -16362,6 +17288,8 @@ Ontologia:
         nome: IDS_0454
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-02"
           bimbr.objeto: "Porta"
@@ -16375,6 +17303,8 @@ Ontologia:
         nome: IDS_0455
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-02"
           bimbr.objeto: "Porta"
@@ -16388,6 +17318,8 @@ Ontologia:
         nome: IDS_0456
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-02"
           bimbr.objeto: "Porta"
@@ -16401,6 +17333,8 @@ Ontologia:
         nome: IDS_0457
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-02"
           bimbr.objeto: "Porta"
@@ -16414,6 +17348,8 @@ Ontologia:
         nome: IDS_0458
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-02"
           bimbr.objeto: "Porta"
@@ -16427,6 +17363,8 @@ Ontologia:
         nome: IDS_0459
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-02"
           bimbr.objeto: "Porta"
@@ -16440,6 +17378,8 @@ Ontologia:
         nome: IDS_0460
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-02"
           bimbr.objeto: "Porta"
@@ -16453,6 +17393,8 @@ Ontologia:
         nome: IDS_0461
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-02"
           bimbr.objeto: "Porta"
@@ -16466,6 +17408,8 @@ Ontologia:
         nome: IDS_0462
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-03"
           bimbr.objeto: "Janela"
@@ -16479,6 +17423,8 @@ Ontologia:
         nome: IDS_0463
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-03"
           bimbr.objeto: "Janela"
@@ -16492,6 +17438,8 @@ Ontologia:
         nome: IDS_0464
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-03"
           bimbr.objeto: "Janela"
@@ -16505,6 +17453,8 @@ Ontologia:
         nome: IDS_0465
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-03"
           bimbr.objeto: "Janela"
@@ -16518,6 +17468,8 @@ Ontologia:
         nome: IDS_0466
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-03"
           bimbr.objeto: "Janela"
@@ -16531,6 +17483,8 @@ Ontologia:
         nome: IDS_0467
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-03"
           bimbr.objeto: "Janela"
@@ -16544,6 +17498,8 @@ Ontologia:
         nome: IDS_0468
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-03"
           bimbr.objeto: "Janela"
@@ -16557,6 +17513,8 @@ Ontologia:
         nome: IDS_0469
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-03"
           bimbr.objeto: "Janela"
@@ -16570,6 +17528,8 @@ Ontologia:
         nome: IDS_0470
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-03"
           bimbr.objeto: "Janela"
@@ -16583,6 +17543,8 @@ Ontologia:
         nome: IDS_0471
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-03"
           bimbr.objeto: "Janela"
@@ -16596,6 +17558,8 @@ Ontologia:
         nome: IDS_0472
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-03"
           bimbr.objeto: "Janela"
@@ -16609,6 +17573,8 @@ Ontologia:
         nome: IDS_0473
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-03"
           bimbr.objeto: "Janela"
@@ -16622,6 +17588,8 @@ Ontologia:
         nome: IDS_0474
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-04"
           bimbr.objeto: "Revestimento de piso"
@@ -16635,6 +17603,8 @@ Ontologia:
         nome: IDS_0475
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-04"
           bimbr.objeto: "Revestimento de piso"
@@ -16648,6 +17618,8 @@ Ontologia:
         nome: IDS_0476
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-04"
           bimbr.objeto: "Revestimento de piso"
@@ -16661,6 +17633,8 @@ Ontologia:
         nome: IDS_0477
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-04"
           bimbr.objeto: "Revestimento de piso"
@@ -16674,6 +17648,8 @@ Ontologia:
         nome: IDS_0478
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-04"
           bimbr.objeto: "Revestimento de piso"
@@ -16687,6 +17663,8 @@ Ontologia:
         nome: IDS_0479
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-04"
           bimbr.objeto: "Revestimento de piso"
@@ -16700,6 +17678,8 @@ Ontologia:
         nome: IDS_0480
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-04"
           bimbr.objeto: "Revestimento de piso"
@@ -16713,6 +17693,8 @@ Ontologia:
         nome: IDS_0481
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-04"
           bimbr.objeto: "Revestimento de piso"
@@ -16726,6 +17708,8 @@ Ontologia:
         nome: IDS_0482
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-04"
           bimbr.objeto: "Revestimento de piso"
@@ -16739,6 +17723,8 @@ Ontologia:
         nome: IDS_0483
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-05"
           bimbr.objeto: "Forro"
@@ -16752,6 +17738,8 @@ Ontologia:
         nome: IDS_0484
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-05"
           bimbr.objeto: "Forro"
@@ -16765,6 +17753,8 @@ Ontologia:
         nome: IDS_0485
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-05"
           bimbr.objeto: "Forro"
@@ -16778,6 +17768,8 @@ Ontologia:
         nome: IDS_0486
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-05"
           bimbr.objeto: "Forro"
@@ -16791,6 +17783,8 @@ Ontologia:
         nome: IDS_0487
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-05"
           bimbr.objeto: "Forro"
@@ -16804,6 +17798,8 @@ Ontologia:
         nome: IDS_0488
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-05"
           bimbr.objeto: "Forro"
@@ -16817,6 +17813,8 @@ Ontologia:
         nome: IDS_0489
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-05"
           bimbr.objeto: "Forro"
@@ -16830,6 +17828,8 @@ Ontologia:
         nome: IDS_0490
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-05"
           bimbr.objeto: "Forro"
@@ -16843,6 +17843,8 @@ Ontologia:
         nome: IDS_0491
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-05"
           bimbr.objeto: "Forro"
@@ -16856,6 +17858,8 @@ Ontologia:
         nome: IDS_0492
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-06"
           bimbr.objeto: "Revestimento de parede"
@@ -16869,6 +17873,8 @@ Ontologia:
         nome: IDS_0493
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-06"
           bimbr.objeto: "Revestimento de parede"
@@ -16882,6 +17888,8 @@ Ontologia:
         nome: IDS_0494
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-06"
           bimbr.objeto: "Revestimento de parede"
@@ -16895,6 +17903,8 @@ Ontologia:
         nome: IDS_0495
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-06"
           bimbr.objeto: "Revestimento de parede"
@@ -16908,6 +17918,8 @@ Ontologia:
         nome: IDS_0496
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-06"
           bimbr.objeto: "Revestimento de parede"
@@ -16921,6 +17933,8 @@ Ontologia:
         nome: IDS_0497
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-06"
           bimbr.objeto: "Revestimento de parede"
@@ -16934,6 +17948,8 @@ Ontologia:
         nome: IDS_0498
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-06"
           bimbr.objeto: "Revestimento de parede"
@@ -16947,6 +17963,8 @@ Ontologia:
         nome: IDS_0499
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-06"
           bimbr.objeto: "Revestimento de parede"
@@ -16960,6 +17978,8 @@ Ontologia:
         nome: IDS_0500
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-06"
           bimbr.objeto: "Revestimento de parede"
@@ -16973,6 +17993,8 @@ Ontologia:
         nome: IDS_0501
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-07"
           bimbr.objeto: "Cobertura / telhado"
@@ -16986,6 +18008,8 @@ Ontologia:
         nome: IDS_0502
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-07"
           bimbr.objeto: "Cobertura / telhado"
@@ -16999,6 +18023,8 @@ Ontologia:
         nome: IDS_0503
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-07"
           bimbr.objeto: "Cobertura / telhado"
@@ -17012,6 +18038,8 @@ Ontologia:
         nome: IDS_0504
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-07"
           bimbr.objeto: "Cobertura / telhado"
@@ -17025,6 +18053,8 @@ Ontologia:
         nome: IDS_0505
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-07"
           bimbr.objeto: "Cobertura / telhado"
@@ -17038,6 +18068,8 @@ Ontologia:
         nome: IDS_0506
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-07"
           bimbr.objeto: "Cobertura / telhado"
@@ -17051,6 +18083,8 @@ Ontologia:
         nome: IDS_0507
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-07"
           bimbr.objeto: "Cobertura / telhado"
@@ -17064,6 +18098,8 @@ Ontologia:
         nome: IDS_0508
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-07"
           bimbr.objeto: "Cobertura / telhado"
@@ -17077,6 +18113,8 @@ Ontologia:
         nome: IDS_0509
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-07"
           bimbr.objeto: "Cobertura / telhado"
@@ -17090,6 +18128,8 @@ Ontologia:
         nome: IDS_0510
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-08"
           bimbr.objeto: "Escada"
@@ -17103,6 +18143,8 @@ Ontologia:
         nome: IDS_0511
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-08"
           bimbr.objeto: "Escada"
@@ -17116,6 +18158,8 @@ Ontologia:
         nome: IDS_0512
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-08"
           bimbr.objeto: "Escada"
@@ -17129,6 +18173,8 @@ Ontologia:
         nome: IDS_0513
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-08"
           bimbr.objeto: "Escada"
@@ -17142,6 +18188,8 @@ Ontologia:
         nome: IDS_0514
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-08"
           bimbr.objeto: "Escada"
@@ -17155,6 +18203,8 @@ Ontologia:
         nome: IDS_0515
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-08"
           bimbr.objeto: "Escada"
@@ -17168,6 +18218,8 @@ Ontologia:
         nome: IDS_0516
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-08"
           bimbr.objeto: "Escada"
@@ -17181,6 +18233,8 @@ Ontologia:
         nome: IDS_0517
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-08"
           bimbr.objeto: "Escada"
@@ -17194,6 +18248,8 @@ Ontologia:
         nome: IDS_0518
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-08"
           bimbr.objeto: "Escada"
@@ -17207,6 +18263,8 @@ Ontologia:
         nome: IDS_0519
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-08"
           bimbr.objeto: "Escada"
@@ -17220,6 +18278,8 @@ Ontologia:
         nome: IDS_0520
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-08"
           bimbr.objeto: "Escada"
@@ -17233,6 +18293,8 @@ Ontologia:
         nome: IDS_0521
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-08"
           bimbr.objeto: "Escada"
@@ -17246,6 +18308,8 @@ Ontologia:
         nome: IDS_0522
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-09"
           bimbr.objeto: "Rampa"
@@ -17259,6 +18323,8 @@ Ontologia:
         nome: IDS_0523
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-09"
           bimbr.objeto: "Rampa"
@@ -17272,6 +18338,8 @@ Ontologia:
         nome: IDS_0524
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-09"
           bimbr.objeto: "Rampa"
@@ -17285,6 +18353,8 @@ Ontologia:
         nome: IDS_0525
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-09"
           bimbr.objeto: "Rampa"
@@ -17298,6 +18368,8 @@ Ontologia:
         nome: IDS_0526
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-09"
           bimbr.objeto: "Rampa"
@@ -17311,6 +18383,8 @@ Ontologia:
         nome: IDS_0527
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-09"
           bimbr.objeto: "Rampa"
@@ -17324,6 +18398,8 @@ Ontologia:
         nome: IDS_0528
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-09"
           bimbr.objeto: "Rampa"
@@ -17337,6 +18413,8 @@ Ontologia:
         nome: IDS_0529
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-09"
           bimbr.objeto: "Rampa"
@@ -17350,6 +18428,8 @@ Ontologia:
         nome: IDS_0530
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-09"
           bimbr.objeto: "Rampa"
@@ -17363,6 +18443,8 @@ Ontologia:
         nome: IDS_0531
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-10"
           bimbr.objeto: "Guarda-corpo / corrimão"
@@ -17376,6 +18458,8 @@ Ontologia:
         nome: IDS_0532
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-10"
           bimbr.objeto: "Guarda-corpo / corrimão"
@@ -17389,6 +18473,8 @@ Ontologia:
         nome: IDS_0533
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-10"
           bimbr.objeto: "Guarda-corpo / corrimão"
@@ -17402,6 +18488,8 @@ Ontologia:
         nome: IDS_0534
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-10"
           bimbr.objeto: "Guarda-corpo / corrimão"
@@ -17415,6 +18503,8 @@ Ontologia:
         nome: IDS_0535
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-10"
           bimbr.objeto: "Guarda-corpo / corrimão"
@@ -17428,6 +18518,8 @@ Ontologia:
         nome: IDS_0536
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-10"
           bimbr.objeto: "Guarda-corpo / corrimão"
@@ -17441,6 +18533,8 @@ Ontologia:
         nome: IDS_0537
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-10"
           bimbr.objeto: "Guarda-corpo / corrimão"
@@ -17454,6 +18548,8 @@ Ontologia:
         nome: IDS_0538
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-10"
           bimbr.objeto: "Guarda-corpo / corrimão"
@@ -17467,6 +18563,8 @@ Ontologia:
         nome: IDS_0539
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-10"
           bimbr.objeto: "Guarda-corpo / corrimão"
@@ -17480,6 +18578,8 @@ Ontologia:
         nome: IDS_0540
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-11"
           bimbr.objeto: "Aparelho sanitário"
@@ -17493,6 +18593,8 @@ Ontologia:
         nome: IDS_0541
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-11"
           bimbr.objeto: "Aparelho sanitário"
@@ -17506,6 +18608,8 @@ Ontologia:
         nome: IDS_0542
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-11"
           bimbr.objeto: "Aparelho sanitário"
@@ -17519,6 +18623,8 @@ Ontologia:
         nome: IDS_0543
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-11"
           bimbr.objeto: "Aparelho sanitário"
@@ -17532,6 +18638,8 @@ Ontologia:
         nome: IDS_0544
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-11"
           bimbr.objeto: "Aparelho sanitário"
@@ -17545,6 +18653,8 @@ Ontologia:
         nome: IDS_0545
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-11"
           bimbr.objeto: "Aparelho sanitário"
@@ -17558,6 +18668,8 @@ Ontologia:
         nome: IDS_0546
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-11"
           bimbr.objeto: "Aparelho sanitário"
@@ -17571,6 +18683,8 @@ Ontologia:
         nome: IDS_0547
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-11"
           bimbr.objeto: "Aparelho sanitário"
@@ -17584,6 +18698,8 @@ Ontologia:
         nome: IDS_0548
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "E-01"
           bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
@@ -17597,6 +18713,8 @@ Ontologia:
         nome: IDS_0549
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "E-01"
           bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
@@ -17610,6 +18728,8 @@ Ontologia:
         nome: IDS_0550
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "E-01"
           bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
@@ -17623,6 +18743,8 @@ Ontologia:
         nome: IDS_0551
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "E-01"
           bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
@@ -17636,6 +18758,8 @@ Ontologia:
         nome: IDS_0552
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "E-01"
           bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
@@ -17649,6 +18773,8 @@ Ontologia:
         nome: IDS_0553
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "E-01"
           bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
@@ -17662,6 +18788,8 @@ Ontologia:
         nome: IDS_0554
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "E-01"
           bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
@@ -17675,6 +18803,8 @@ Ontologia:
         nome: IDS_0555
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "E-01"
           bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
@@ -17688,6 +18818,8 @@ Ontologia:
         nome: IDS_0556
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "E-01"
           bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
@@ -17701,6 +18833,8 @@ Ontologia:
         nome: IDS_0557
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "E-01"
           bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
@@ -17714,6 +18848,8 @@ Ontologia:
         nome: IDS_0558
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "E-02"
           bimbr.objeto: "Estaca"
@@ -17727,6 +18863,8 @@ Ontologia:
         nome: IDS_0559
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "E-02"
           bimbr.objeto: "Estaca"
@@ -17740,6 +18878,8 @@ Ontologia:
         nome: IDS_0560
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "E-02"
           bimbr.objeto: "Estaca"
@@ -17753,6 +18893,8 @@ Ontologia:
         nome: IDS_0561
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "E-02"
           bimbr.objeto: "Estaca"
@@ -17766,6 +18908,8 @@ Ontologia:
         nome: IDS_0562
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "E-02"
           bimbr.objeto: "Estaca"
@@ -17779,6 +18923,8 @@ Ontologia:
         nome: IDS_0563
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "E-02"
           bimbr.objeto: "Estaca"
@@ -17792,6 +18938,8 @@ Ontologia:
         nome: IDS_0564
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "E-02"
           bimbr.objeto: "Estaca"
@@ -17805,6 +18953,8 @@ Ontologia:
         nome: IDS_0565
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "E-02"
           bimbr.objeto: "Estaca"
@@ -17818,6 +18968,8 @@ Ontologia:
         nome: IDS_0566
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "E-02"
           bimbr.objeto: "Estaca"
@@ -17831,6 +18983,8 @@ Ontologia:
         nome: IDS_0567
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "E-02"
           bimbr.objeto: "Estaca"
@@ -17844,6 +18998,8 @@ Ontologia:
         nome: IDS_0568
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "E-03"
           bimbr.objeto: "Pilar"
@@ -17857,6 +19013,8 @@ Ontologia:
         nome: IDS_0569
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "E-03"
           bimbr.objeto: "Pilar"
@@ -17870,6 +19028,8 @@ Ontologia:
         nome: IDS_0570
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "E-03"
           bimbr.objeto: "Pilar"
@@ -17883,6 +19043,8 @@ Ontologia:
         nome: IDS_0571
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "E-03"
           bimbr.objeto: "Pilar"
@@ -17896,6 +19058,8 @@ Ontologia:
         nome: IDS_0572
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "E-03"
           bimbr.objeto: "Pilar"
@@ -17909,6 +19073,8 @@ Ontologia:
         nome: IDS_0573
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "E-03"
           bimbr.objeto: "Pilar"
@@ -17922,6 +19088,8 @@ Ontologia:
         nome: IDS_0574
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "E-03"
           bimbr.objeto: "Pilar"
@@ -17935,6 +19103,8 @@ Ontologia:
         nome: IDS_0575
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "E-03"
           bimbr.objeto: "Pilar"
@@ -17948,6 +19118,8 @@ Ontologia:
         nome: IDS_0576
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "E-03"
           bimbr.objeto: "Pilar"
@@ -17961,6 +19133,8 @@ Ontologia:
         nome: IDS_0577
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "E-03"
           bimbr.objeto: "Pilar"
@@ -17974,6 +19148,8 @@ Ontologia:
         nome: IDS_0578
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "E-03"
           bimbr.objeto: "Pilar"
@@ -17987,6 +19163,8 @@ Ontologia:
         nome: IDS_0579
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "E-03"
           bimbr.objeto: "Pilar"
@@ -18000,6 +19178,8 @@ Ontologia:
         nome: IDS_0580
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "E-03"
           bimbr.objeto: "Pilar"
@@ -18013,6 +19193,8 @@ Ontologia:
         nome: IDS_0581
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "E-04"
           bimbr.objeto: "Viga"
@@ -18026,6 +19208,8 @@ Ontologia:
         nome: IDS_0582
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "E-04"
           bimbr.objeto: "Viga"
@@ -18039,6 +19223,8 @@ Ontologia:
         nome: IDS_0583
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "E-04"
           bimbr.objeto: "Viga"
@@ -18052,6 +19238,8 @@ Ontologia:
         nome: IDS_0584
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "E-04"
           bimbr.objeto: "Viga"
@@ -18065,6 +19253,8 @@ Ontologia:
         nome: IDS_0585
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "E-04"
           bimbr.objeto: "Viga"
@@ -18078,6 +19268,8 @@ Ontologia:
         nome: IDS_0586
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "E-04"
           bimbr.objeto: "Viga"
@@ -18091,6 +19283,8 @@ Ontologia:
         nome: IDS_0587
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "E-04"
           bimbr.objeto: "Viga"
@@ -18104,6 +19298,8 @@ Ontologia:
         nome: IDS_0588
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "E-04"
           bimbr.objeto: "Viga"
@@ -18117,6 +19313,8 @@ Ontologia:
         nome: IDS_0589
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "E-04"
           bimbr.objeto: "Viga"
@@ -18130,6 +19328,8 @@ Ontologia:
         nome: IDS_0590
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "E-04"
           bimbr.objeto: "Viga"
@@ -18143,6 +19343,8 @@ Ontologia:
         nome: IDS_0591
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "E-04"
           bimbr.objeto: "Viga"
@@ -18156,6 +19358,8 @@ Ontologia:
         nome: IDS_0592
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "E-04"
           bimbr.objeto: "Viga"
@@ -18169,6 +19373,8 @@ Ontologia:
         nome: IDS_0593
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "E-04"
           bimbr.objeto: "Viga"
@@ -18182,6 +19388,8 @@ Ontologia:
         nome: IDS_0594
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "E-05"
           bimbr.objeto: "Laje"
@@ -18195,6 +19403,8 @@ Ontologia:
         nome: IDS_0595
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "E-05"
           bimbr.objeto: "Laje"
@@ -18208,6 +19418,8 @@ Ontologia:
         nome: IDS_0596
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "E-05"
           bimbr.objeto: "Laje"
@@ -18221,6 +19433,8 @@ Ontologia:
         nome: IDS_0597
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "E-05"
           bimbr.objeto: "Laje"
@@ -18234,6 +19448,8 @@ Ontologia:
         nome: IDS_0598
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "E-05"
           bimbr.objeto: "Laje"
@@ -18247,6 +19463,8 @@ Ontologia:
         nome: IDS_0599
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "E-05"
           bimbr.objeto: "Laje"
@@ -18260,6 +19478,8 @@ Ontologia:
         nome: IDS_0600
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "E-05"
           bimbr.objeto: "Laje"
@@ -18273,6 +19493,8 @@ Ontologia:
         nome: IDS_0601
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "E-05"
           bimbr.objeto: "Laje"
@@ -18286,6 +19508,8 @@ Ontologia:
         nome: IDS_0602
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "E-05"
           bimbr.objeto: "Laje"
@@ -18299,6 +19523,8 @@ Ontologia:
         nome: IDS_0603
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "E-05"
           bimbr.objeto: "Laje"
@@ -18312,6 +19538,8 @@ Ontologia:
         nome: IDS_0604
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "E-05"
           bimbr.objeto: "Laje"
@@ -18325,6 +19553,8 @@ Ontologia:
         nome: IDS_0605
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "E-05"
           bimbr.objeto: "Laje"
@@ -18338,6 +19568,8 @@ Ontologia:
         nome: IDS_0606
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "E-05"
           bimbr.objeto: "Laje"
@@ -18351,6 +19583,8 @@ Ontologia:
         nome: IDS_0607
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "E-06"
           bimbr.objeto: "Parede estrutural"
@@ -18364,6 +19598,8 @@ Ontologia:
         nome: IDS_0608
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "E-06"
           bimbr.objeto: "Parede estrutural"
@@ -18377,6 +19613,8 @@ Ontologia:
         nome: IDS_0609
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "E-06"
           bimbr.objeto: "Parede estrutural"
@@ -18390,6 +19628,8 @@ Ontologia:
         nome: IDS_0610
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "E-06"
           bimbr.objeto: "Parede estrutural"
@@ -18403,6 +19643,8 @@ Ontologia:
         nome: IDS_0611
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "E-06"
           bimbr.objeto: "Parede estrutural"
@@ -18416,6 +19658,8 @@ Ontologia:
         nome: IDS_0612
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "E-06"
           bimbr.objeto: "Parede estrutural"
@@ -18429,6 +19673,8 @@ Ontologia:
         nome: IDS_0613
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "E-06"
           bimbr.objeto: "Parede estrutural"
@@ -18442,6 +19688,8 @@ Ontologia:
         nome: IDS_0614
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "E-06"
           bimbr.objeto: "Parede estrutural"
@@ -18455,6 +19703,8 @@ Ontologia:
         nome: IDS_0615
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "E-06"
           bimbr.objeto: "Parede estrutural"
@@ -18468,6 +19718,8 @@ Ontologia:
         nome: IDS_0616
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "E-06"
           bimbr.objeto: "Parede estrutural"
@@ -18481,6 +19733,8 @@ Ontologia:
         nome: IDS_0617
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "E-07"
           bimbr.objeto: "Armadura"
@@ -18494,6 +19748,8 @@ Ontologia:
         nome: IDS_0618
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "E-07"
           bimbr.objeto: "Armadura"
@@ -18507,6 +19763,8 @@ Ontologia:
         nome: IDS_0619
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "E-07"
           bimbr.objeto: "Armadura"
@@ -18520,6 +19778,8 @@ Ontologia:
         nome: IDS_0620
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "E-07"
           bimbr.objeto: "Armadura"
@@ -18533,6 +19793,8 @@ Ontologia:
         nome: IDS_0621
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "E-07"
           bimbr.objeto: "Armadura"
@@ -18546,6 +19808,8 @@ Ontologia:
         nome: IDS_0622
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "E-07"
           bimbr.objeto: "Armadura"
@@ -18559,6 +19823,8 @@ Ontologia:
         nome: IDS_0623
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-01"
           bimbr.objeto: "Tubulação de água"
@@ -18572,6 +19838,8 @@ Ontologia:
         nome: IDS_0624
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-01"
           bimbr.objeto: "Tubulação de água"
@@ -18585,6 +19853,8 @@ Ontologia:
         nome: IDS_0625
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-01"
           bimbr.objeto: "Tubulação de água"
@@ -18598,6 +19868,8 @@ Ontologia:
         nome: IDS_0626
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-01"
           bimbr.objeto: "Tubulação de água"
@@ -18611,6 +19883,8 @@ Ontologia:
         nome: IDS_0627
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-01"
           bimbr.objeto: "Tubulação de água"
@@ -18624,6 +19898,8 @@ Ontologia:
         nome: IDS_0628
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-01"
           bimbr.objeto: "Tubulação de água"
@@ -18637,6 +19913,8 @@ Ontologia:
         nome: IDS_0629
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-01"
           bimbr.objeto: "Tubulação de água"
@@ -18650,6 +19928,8 @@ Ontologia:
         nome: IDS_0630
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-01"
           bimbr.objeto: "Tubulação de água"
@@ -18663,6 +19943,8 @@ Ontologia:
         nome: IDS_0631
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-01"
           bimbr.objeto: "Tubulação de água"
@@ -18676,6 +19958,8 @@ Ontologia:
         nome: IDS_0632
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-01"
           bimbr.objeto: "Tubulação de água"
@@ -18689,6 +19973,8 @@ Ontologia:
         nome: IDS_0633
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-01"
           bimbr.objeto: "Tubulação de água"
@@ -18702,6 +19988,8 @@ Ontologia:
         nome: IDS_0634
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-02"
           bimbr.objeto: "Conexão hidráulica"
@@ -18715,6 +20003,8 @@ Ontologia:
         nome: IDS_0635
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-02"
           bimbr.objeto: "Conexão hidráulica"
@@ -18728,6 +20018,8 @@ Ontologia:
         nome: IDS_0636
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-02"
           bimbr.objeto: "Conexão hidráulica"
@@ -18741,6 +20033,8 @@ Ontologia:
         nome: IDS_0637
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-02"
           bimbr.objeto: "Conexão hidráulica"
@@ -18754,6 +20048,8 @@ Ontologia:
         nome: IDS_0638
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-02"
           bimbr.objeto: "Conexão hidráulica"
@@ -18767,6 +20063,8 @@ Ontologia:
         nome: IDS_0639
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-02"
           bimbr.objeto: "Conexão hidráulica"
@@ -18780,6 +20078,8 @@ Ontologia:
         nome: IDS_0640
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-02"
           bimbr.objeto: "Conexão hidráulica"
@@ -18793,6 +20093,8 @@ Ontologia:
         nome: IDS_0641
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-03"
           bimbr.objeto: "Registro / válvula"
@@ -18806,6 +20108,8 @@ Ontologia:
         nome: IDS_0642
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-03"
           bimbr.objeto: "Registro / válvula"
@@ -18819,6 +20123,8 @@ Ontologia:
         nome: IDS_0643
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-03"
           bimbr.objeto: "Registro / válvula"
@@ -18832,6 +20138,8 @@ Ontologia:
         nome: IDS_0644
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-03"
           bimbr.objeto: "Registro / válvula"
@@ -18845,6 +20153,8 @@ Ontologia:
         nome: IDS_0645
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-03"
           bimbr.objeto: "Registro / válvula"
@@ -18858,6 +20168,8 @@ Ontologia:
         nome: IDS_0646
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-03"
           bimbr.objeto: "Registro / válvula"
@@ -18871,6 +20183,8 @@ Ontologia:
         nome: IDS_0647
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-03"
           bimbr.objeto: "Registro / válvula"
@@ -18884,6 +20198,8 @@ Ontologia:
         nome: IDS_0648
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-04"
           bimbr.objeto: "Reservatório"
@@ -18897,6 +20213,8 @@ Ontologia:
         nome: IDS_0649
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-04"
           bimbr.objeto: "Reservatório"
@@ -18910,6 +20228,8 @@ Ontologia:
         nome: IDS_0650
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-04"
           bimbr.objeto: "Reservatório"
@@ -18923,6 +20243,8 @@ Ontologia:
         nome: IDS_0651
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-04"
           bimbr.objeto: "Reservatório"
@@ -18936,6 +20258,8 @@ Ontologia:
         nome: IDS_0652
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-04"
           bimbr.objeto: "Reservatório"
@@ -18949,6 +20273,8 @@ Ontologia:
         nome: IDS_0653
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-04"
           bimbr.objeto: "Reservatório"
@@ -18962,6 +20288,8 @@ Ontologia:
         nome: IDS_0654
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-04"
           bimbr.objeto: "Reservatório"
@@ -18975,6 +20303,8 @@ Ontologia:
         nome: IDS_0655
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-04"
           bimbr.objeto: "Reservatório"
@@ -18988,6 +20318,8 @@ Ontologia:
         nome: IDS_0656
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-05"
           bimbr.objeto: "Tubulação de esgoto / pluvial"
@@ -19001,6 +20333,8 @@ Ontologia:
         nome: IDS_0657
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-05"
           bimbr.objeto: "Tubulação de esgoto / pluvial"
@@ -19014,6 +20348,8 @@ Ontologia:
         nome: IDS_0658
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-05"
           bimbr.objeto: "Tubulação de esgoto / pluvial"
@@ -19027,6 +20363,8 @@ Ontologia:
         nome: IDS_0659
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-05"
           bimbr.objeto: "Tubulação de esgoto / pluvial"
@@ -19040,6 +20378,8 @@ Ontologia:
         nome: IDS_0660
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-05"
           bimbr.objeto: "Tubulação de esgoto / pluvial"
@@ -19053,6 +20393,8 @@ Ontologia:
         nome: IDS_0661
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-05"
           bimbr.objeto: "Tubulação de esgoto / pluvial"
@@ -19066,6 +20408,8 @@ Ontologia:
         nome: IDS_0662
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-05"
           bimbr.objeto: "Tubulação de esgoto / pluvial"
@@ -19079,6 +20423,8 @@ Ontologia:
         nome: IDS_0663
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-05"
           bimbr.objeto: "Tubulação de esgoto / pluvial"
@@ -19092,6 +20438,8 @@ Ontologia:
         nome: IDS_0664
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-05"
           bimbr.objeto: "Tubulação de esgoto / pluvial"
@@ -19105,6 +20453,8 @@ Ontologia:
         nome: IDS_0665
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-05"
           bimbr.objeto: "Tubulação de esgoto / pluvial"
@@ -19118,6 +20468,8 @@ Ontologia:
         nome: IDS_0666
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-06"
           bimbr.objeto: "Caixa de inspeção / gordura / passagem"
@@ -19131,6 +20483,8 @@ Ontologia:
         nome: IDS_0667
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-06"
           bimbr.objeto: "Caixa de inspeção / gordura / passagem"
@@ -19144,6 +20498,8 @@ Ontologia:
         nome: IDS_0668
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-06"
           bimbr.objeto: "Caixa de inspeção / gordura / passagem"
@@ -19157,6 +20513,8 @@ Ontologia:
         nome: IDS_0669
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-06"
           bimbr.objeto: "Caixa de inspeção / gordura / passagem"
@@ -19170,6 +20528,8 @@ Ontologia:
         nome: IDS_0670
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-06"
           bimbr.objeto: "Caixa de inspeção / gordura / passagem"
@@ -19183,6 +20543,8 @@ Ontologia:
         nome: IDS_0671
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-06"
           bimbr.objeto: "Caixa de inspeção / gordura / passagem"
@@ -19196,6 +20558,8 @@ Ontologia:
         nome: IDS_0672
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-06"
           bimbr.objeto: "Caixa de inspeção / gordura / passagem"
@@ -19209,6 +20573,8 @@ Ontologia:
         nome: IDS_0673
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-06"
           bimbr.objeto: "Caixa de inspeção / gordura / passagem"
@@ -19222,6 +20588,8 @@ Ontologia:
         nome: IDS_0674
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-07"
           bimbr.objeto: "Quadro de distribuição"
@@ -19235,6 +20603,8 @@ Ontologia:
         nome: IDS_0675
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-07"
           bimbr.objeto: "Quadro de distribuição"
@@ -19248,6 +20618,8 @@ Ontologia:
         nome: IDS_0676
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-07"
           bimbr.objeto: "Quadro de distribuição"
@@ -19261,6 +20633,8 @@ Ontologia:
         nome: IDS_0677
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-07"
           bimbr.objeto: "Quadro de distribuição"
@@ -19274,6 +20648,8 @@ Ontologia:
         nome: IDS_0678
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-07"
           bimbr.objeto: "Quadro de distribuição"
@@ -19287,6 +20663,8 @@ Ontologia:
         nome: IDS_0679
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-07"
           bimbr.objeto: "Quadro de distribuição"
@@ -19300,6 +20678,8 @@ Ontologia:
         nome: IDS_0680
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-07"
           bimbr.objeto: "Quadro de distribuição"
@@ -19313,6 +20693,8 @@ Ontologia:
         nome: IDS_0681
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-07"
           bimbr.objeto: "Quadro de distribuição"
@@ -19326,6 +20708,8 @@ Ontologia:
         nome: IDS_0682
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-07"
           bimbr.objeto: "Quadro de distribuição"
@@ -19339,6 +20723,8 @@ Ontologia:
         nome: IDS_0683
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-08"
           bimbr.objeto: "Disjuntor / dispositivo de proteção"
@@ -19352,6 +20738,8 @@ Ontologia:
         nome: IDS_0684
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-08"
           bimbr.objeto: "Disjuntor / dispositivo de proteção"
@@ -19365,6 +20753,8 @@ Ontologia:
         nome: IDS_0685
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-08"
           bimbr.objeto: "Disjuntor / dispositivo de proteção"
@@ -19378,6 +20768,8 @@ Ontologia:
         nome: IDS_0686
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-08"
           bimbr.objeto: "Disjuntor / dispositivo de proteção"
@@ -19391,6 +20783,8 @@ Ontologia:
         nome: IDS_0687
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-08"
           bimbr.objeto: "Disjuntor / dispositivo de proteção"
@@ -19404,6 +20798,8 @@ Ontologia:
         nome: IDS_0688
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-08"
           bimbr.objeto: "Disjuntor / dispositivo de proteção"
@@ -19417,6 +20813,8 @@ Ontologia:
         nome: IDS_0689
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-09"
           bimbr.objeto: "Eletroduto / eletrocalha"
@@ -19430,6 +20828,8 @@ Ontologia:
         nome: IDS_0690
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-09"
           bimbr.objeto: "Eletroduto / eletrocalha"
@@ -19443,6 +20843,8 @@ Ontologia:
         nome: IDS_0691
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-09"
           bimbr.objeto: "Eletroduto / eletrocalha"
@@ -19456,6 +20858,8 @@ Ontologia:
         nome: IDS_0692
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-09"
           bimbr.objeto: "Eletroduto / eletrocalha"
@@ -19469,6 +20873,8 @@ Ontologia:
         nome: IDS_0693
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-09"
           bimbr.objeto: "Eletroduto / eletrocalha"
@@ -19482,6 +20888,8 @@ Ontologia:
         nome: IDS_0694
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-09"
           bimbr.objeto: "Eletroduto / eletrocalha"
@@ -19495,6 +20903,8 @@ Ontologia:
         nome: IDS_0695
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-09"
           bimbr.objeto: "Eletroduto / eletrocalha"
@@ -19508,6 +20918,8 @@ Ontologia:
         nome: IDS_0696
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-09"
           bimbr.objeto: "Eletroduto / eletrocalha"
@@ -19521,6 +20933,8 @@ Ontologia:
         nome: IDS_0697
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-10"
           bimbr.objeto: "Circuito / condutor"
@@ -19534,6 +20948,8 @@ Ontologia:
         nome: IDS_0698
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-10"
           bimbr.objeto: "Circuito / condutor"
@@ -19547,6 +20963,8 @@ Ontologia:
         nome: IDS_0699
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-10"
           bimbr.objeto: "Circuito / condutor"
@@ -19560,6 +20978,8 @@ Ontologia:
         nome: IDS_0700
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-10"
           bimbr.objeto: "Circuito / condutor"
@@ -19573,6 +20993,8 @@ Ontologia:
         nome: IDS_0701
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-10"
           bimbr.objeto: "Circuito / condutor"
@@ -19586,6 +21008,8 @@ Ontologia:
         nome: IDS_0702
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-10"
           bimbr.objeto: "Circuito / condutor"
@@ -19599,6 +21023,8 @@ Ontologia:
         nome: IDS_0703
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-11"
           bimbr.objeto: "Tomada"
@@ -19612,6 +21038,8 @@ Ontologia:
         nome: IDS_0704
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-11"
           bimbr.objeto: "Tomada"
@@ -19625,6 +21053,8 @@ Ontologia:
         nome: IDS_0705
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-11"
           bimbr.objeto: "Tomada"
@@ -19638,6 +21068,8 @@ Ontologia:
         nome: IDS_0706
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-11"
           bimbr.objeto: "Tomada"
@@ -19651,6 +21083,8 @@ Ontologia:
         nome: IDS_0707
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-11"
           bimbr.objeto: "Tomada"
@@ -19664,6 +21098,8 @@ Ontologia:
         nome: IDS_0708
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-11"
           bimbr.objeto: "Tomada"
@@ -19677,6 +21113,8 @@ Ontologia:
         nome: IDS_0709
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-11"
           bimbr.objeto: "Tomada"
@@ -19690,6 +21128,8 @@ Ontologia:
         nome: IDS_0710
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-12"
           bimbr.objeto: "Interruptor"
@@ -19703,6 +21143,8 @@ Ontologia:
         nome: IDS_0711
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-12"
           bimbr.objeto: "Interruptor"
@@ -19716,6 +21158,8 @@ Ontologia:
         nome: IDS_0712
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-12"
           bimbr.objeto: "Interruptor"
@@ -19729,6 +21173,8 @@ Ontologia:
         nome: IDS_0713
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-12"
           bimbr.objeto: "Interruptor"
@@ -19742,6 +21188,8 @@ Ontologia:
         nome: IDS_0714
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-12"
           bimbr.objeto: "Interruptor"
@@ -19755,6 +21203,8 @@ Ontologia:
         nome: IDS_0715
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-12"
           bimbr.objeto: "Interruptor"
@@ -19768,6 +21218,8 @@ Ontologia:
         nome: IDS_0716
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-12"
           bimbr.objeto: "Interruptor"
@@ -19781,6 +21233,8 @@ Ontologia:
         nome: IDS_0717
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-13"
           bimbr.objeto: "Luminária"
@@ -19794,6 +21248,8 @@ Ontologia:
         nome: IDS_0718
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-13"
           bimbr.objeto: "Luminária"
@@ -19807,6 +21263,8 @@ Ontologia:
         nome: IDS_0719
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-13"
           bimbr.objeto: "Luminária"
@@ -19820,6 +21278,8 @@ Ontologia:
         nome: IDS_0720
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-13"
           bimbr.objeto: "Luminária"
@@ -19833,6 +21293,8 @@ Ontologia:
         nome: IDS_0721
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-13"
           bimbr.objeto: "Luminária"
@@ -19846,6 +21308,8 @@ Ontologia:
         nome: IDS_0722
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-13"
           bimbr.objeto: "Luminária"
@@ -19859,6 +21323,8 @@ Ontologia:
         nome: IDS_0723
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-13"
           bimbr.objeto: "Luminária"
@@ -19872,6 +21338,8 @@ Ontologia:
         nome: IDS_0724
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-13"
           bimbr.objeto: "Luminária"
@@ -19885,6 +21353,8 @@ Ontologia:
         nome: IDS_0725
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-14"
           bimbr.objeto: "Equipamento de climatização"
@@ -19898,6 +21368,8 @@ Ontologia:
         nome: IDS_0726
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-14"
           bimbr.objeto: "Equipamento de climatização"
@@ -19911,6 +21383,8 @@ Ontologia:
         nome: IDS_0727
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-14"
           bimbr.objeto: "Equipamento de climatização"
@@ -19924,6 +21398,8 @@ Ontologia:
         nome: IDS_0728
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-14"
           bimbr.objeto: "Equipamento de climatização"
@@ -19937,6 +21413,8 @@ Ontologia:
         nome: IDS_0729
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-14"
           bimbr.objeto: "Equipamento de climatização"
@@ -19950,6 +21428,8 @@ Ontologia:
         nome: IDS_0730
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-14"
           bimbr.objeto: "Equipamento de climatização"
@@ -19963,6 +21443,8 @@ Ontologia:
         nome: IDS_0731
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-14"
           bimbr.objeto: "Equipamento de climatização"
@@ -19976,6 +21458,8 @@ Ontologia:
         nome: IDS_0732
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-14"
           bimbr.objeto: "Equipamento de climatização"
@@ -19989,6 +21473,8 @@ Ontologia:
         nome: IDS_0733
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-15"
           bimbr.objeto: "Duto de ar"
@@ -20002,6 +21488,8 @@ Ontologia:
         nome: IDS_0734
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-15"
           bimbr.objeto: "Duto de ar"
@@ -20015,6 +21503,8 @@ Ontologia:
         nome: IDS_0735
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-15"
           bimbr.objeto: "Duto de ar"
@@ -20028,6 +21518,8 @@ Ontologia:
         nome: IDS_0736
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-15"
           bimbr.objeto: "Duto de ar"
@@ -20041,6 +21533,8 @@ Ontologia:
         nome: IDS_0737
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-15"
           bimbr.objeto: "Duto de ar"
@@ -20054,6 +21548,8 @@ Ontologia:
         nome: IDS_0738
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-15"
           bimbr.objeto: "Duto de ar"
@@ -20067,6 +21563,8 @@ Ontologia:
         nome: IDS_0739
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-15"
           bimbr.objeto: "Duto de ar"
@@ -20080,6 +21578,8 @@ Ontologia:
         nome: IDS_0740
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-16"
           bimbr.objeto: "Difusor / grelha"
@@ -20093,6 +21593,8 @@ Ontologia:
         nome: IDS_0741
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-16"
           bimbr.objeto: "Difusor / grelha"
@@ -20106,6 +21608,8 @@ Ontologia:
         nome: IDS_0742
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-16"
           bimbr.objeto: "Difusor / grelha"
@@ -20119,6 +21623,8 @@ Ontologia:
         nome: IDS_0743
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-16"
           bimbr.objeto: "Difusor / grelha"
@@ -20132,6 +21638,8 @@ Ontologia:
         nome: IDS_0744
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-16"
           bimbr.objeto: "Difusor / grelha"
@@ -20145,6 +21653,8 @@ Ontologia:
         nome: IDS_0745
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-16"
           bimbr.objeto: "Difusor / grelha"
@@ -20158,6 +21668,8 @@ Ontologia:
         nome: IDS_0746
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-16"
           bimbr.objeto: "Difusor / grelha"
@@ -20171,6 +21683,8 @@ Ontologia:
         nome: IDS_0747
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-16"
           bimbr.objeto: "Difusor / grelha"
@@ -20184,6 +21698,8 @@ Ontologia:
         nome: IDS_0748
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-17"
           bimbr.objeto: "Hidrante / extintor"
@@ -20197,6 +21713,8 @@ Ontologia:
         nome: IDS_0749
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-17"
           bimbr.objeto: "Hidrante / extintor"
@@ -20210,6 +21728,8 @@ Ontologia:
         nome: IDS_0750
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-17"
           bimbr.objeto: "Hidrante / extintor"
@@ -20223,6 +21743,8 @@ Ontologia:
         nome: IDS_0751
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-17"
           bimbr.objeto: "Hidrante / extintor"
@@ -20236,6 +21758,8 @@ Ontologia:
         nome: IDS_0752
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-17"
           bimbr.objeto: "Hidrante / extintor"
@@ -20249,6 +21773,8 @@ Ontologia:
         nome: IDS_0753
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-17"
           bimbr.objeto: "Hidrante / extintor"
@@ -20262,6 +21788,8 @@ Ontologia:
         nome: IDS_0754
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-17"
           bimbr.objeto: "Hidrante / extintor"
@@ -20275,6 +21803,8 @@ Ontologia:
         nome: IDS_0755
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-17"
           bimbr.objeto: "Hidrante / extintor"
@@ -20288,6 +21818,8 @@ Ontologia:
         nome: IDS_0756
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-18"
           bimbr.objeto: "Detector / alarme / sinalização de emergência"
@@ -20301,6 +21833,8 @@ Ontologia:
         nome: IDS_0757
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-18"
           bimbr.objeto: "Detector / alarme / sinalização de emergência"
@@ -20314,6 +21848,8 @@ Ontologia:
         nome: IDS_0758
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-18"
           bimbr.objeto: "Detector / alarme / sinalização de emergência"
@@ -20327,6 +21863,8 @@ Ontologia:
         nome: IDS_0759
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-18"
           bimbr.objeto: "Detector / alarme / sinalização de emergência"
@@ -20340,6 +21878,8 @@ Ontologia:
         nome: IDS_0760
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-18"
           bimbr.objeto: "Detector / alarme / sinalização de emergência"
@@ -20353,6 +21893,8 @@ Ontologia:
         nome: IDS_0761
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-18"
           bimbr.objeto: "Detector / alarme / sinalização de emergência"
@@ -20366,6 +21908,8 @@ Ontologia:
         nome: IDS_0762
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-19"
           bimbr.objeto: "SPDA (captação, descida, aterramento)"
@@ -20379,6 +21923,8 @@ Ontologia:
         nome: IDS_0763
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-19"
           bimbr.objeto: "SPDA (captação, descida, aterramento)"
@@ -20392,6 +21938,8 @@ Ontologia:
         nome: IDS_0764
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-19"
           bimbr.objeto: "SPDA (captação, descida, aterramento)"
@@ -20405,6 +21953,8 @@ Ontologia:
         nome: IDS_0765
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-19"
           bimbr.objeto: "SPDA (captação, descida, aterramento)"
@@ -20418,6 +21968,8 @@ Ontologia:
         nome: IDS_0766
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-19"
           bimbr.objeto: "SPDA (captação, descida, aterramento)"
@@ -20431,6 +21983,8 @@ Ontologia:
         nome: IDS_0767
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-19"
           bimbr.objeto: "SPDA (captação, descida, aterramento)"
@@ -20444,6 +21998,8 @@ Ontologia:
         nome: IDS_0768
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "C-01"
           bimbr.objeto: "Projeto"
@@ -20457,6 +22013,8 @@ Ontologia:
         nome: IDS_0769
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "C-01"
           bimbr.objeto: "Projeto"
@@ -20470,6 +22028,8 @@ Ontologia:
         nome: IDS_0770
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "C-01"
           bimbr.objeto: "Projeto"
@@ -20483,6 +22043,8 @@ Ontologia:
         nome: IDS_0771
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "C-01"
           bimbr.objeto: "Projeto"
@@ -20496,6 +22058,8 @@ Ontologia:
         nome: IDS_0772
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "C-01"
           bimbr.objeto: "Projeto"
@@ -20509,6 +22073,8 @@ Ontologia:
         nome: IDS_0773
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "C-01"
           bimbr.objeto: "Projeto"
@@ -20522,6 +22088,8 @@ Ontologia:
         nome: IDS_0774
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "C-01"
           bimbr.objeto: "Projeto"
@@ -20535,6 +22103,8 @@ Ontologia:
         nome: IDS_0775
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "C-01"
           bimbr.objeto: "Projeto"
@@ -20548,6 +22118,8 @@ Ontologia:
         nome: IDS_0776
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "C-02"
           bimbr.objeto: "Terreno"
@@ -20561,6 +22133,8 @@ Ontologia:
         nome: IDS_0777
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "C-02"
           bimbr.objeto: "Terreno"
@@ -20574,6 +22148,8 @@ Ontologia:
         nome: IDS_0778
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "C-02"
           bimbr.objeto: "Terreno"
@@ -20587,6 +22163,8 @@ Ontologia:
         nome: IDS_0779
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "C-02"
           bimbr.objeto: "Terreno"
@@ -20600,6 +22178,8 @@ Ontologia:
         nome: IDS_0780
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "C-02"
           bimbr.objeto: "Terreno"
@@ -20613,6 +22193,8 @@ Ontologia:
         nome: IDS_0781
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "C-03"
           bimbr.objeto: "Edificação"
@@ -20626,6 +22208,8 @@ Ontologia:
         nome: IDS_0782
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "C-03"
           bimbr.objeto: "Edificação"
@@ -20639,6 +22223,8 @@ Ontologia:
         nome: IDS_0783
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "C-03"
           bimbr.objeto: "Edificação"
@@ -20652,6 +22238,8 @@ Ontologia:
         nome: IDS_0784
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "C-03"
           bimbr.objeto: "Edificação"
@@ -20665,6 +22253,8 @@ Ontologia:
         nome: IDS_0785
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "C-04"
           bimbr.objeto: "Pavimento"
@@ -20678,6 +22268,8 @@ Ontologia:
         nome: IDS_0786
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "C-04"
           bimbr.objeto: "Pavimento"
@@ -20691,6 +22283,8 @@ Ontologia:
         nome: IDS_0787
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "C-05"
           bimbr.objeto: "Ambiente"
@@ -20704,6 +22298,8 @@ Ontologia:
         nome: IDS_0788
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "C-05"
           bimbr.objeto: "Ambiente"
@@ -20717,6 +22313,8 @@ Ontologia:
         nome: IDS_0789
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "C-05"
           bimbr.objeto: "Ambiente"
@@ -20730,6 +22328,8 @@ Ontologia:
         nome: IDS_0790
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "C-05"
           bimbr.objeto: "Ambiente"
@@ -20743,6 +22343,8 @@ Ontologia:
         nome: IDS_0791
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "C-05"
           bimbr.objeto: "Ambiente"
@@ -20756,6 +22358,8 @@ Ontologia:
         nome: IDS_0792
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "C-05"
           bimbr.objeto: "Ambiente"
@@ -20769,6 +22373,8 @@ Ontologia:
         nome: IDS_0793
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "C-05"
           bimbr.objeto: "Ambiente"
@@ -20782,6 +22388,8 @@ Ontologia:
         nome: IDS_0794
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "C-05"
           bimbr.objeto: "Ambiente"
@@ -20795,6 +22403,8 @@ Ontologia:
         nome: IDS_0795
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "C-05"
           bimbr.objeto: "Ambiente"
@@ -20808,6 +22418,8 @@ Ontologia:
         nome: IDS_0796
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-01"
           bimbr.objeto: "Parede de vedação"
@@ -20821,6 +22433,8 @@ Ontologia:
         nome: IDS_0797
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-01"
           bimbr.objeto: "Parede de vedação"
@@ -20834,6 +22448,8 @@ Ontologia:
         nome: IDS_0798
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-01"
           bimbr.objeto: "Parede de vedação"
@@ -20847,6 +22463,8 @@ Ontologia:
         nome: IDS_0799
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-01"
           bimbr.objeto: "Parede de vedação"
@@ -20860,6 +22478,8 @@ Ontologia:
         nome: IDS_0800
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-01"
           bimbr.objeto: "Parede de vedação"
@@ -20873,6 +22493,8 @@ Ontologia:
         nome: IDS_0801
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-01"
           bimbr.objeto: "Parede de vedação"
@@ -20886,6 +22508,8 @@ Ontologia:
         nome: IDS_0802
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-01"
           bimbr.objeto: "Parede de vedação"
@@ -20899,6 +22523,8 @@ Ontologia:
         nome: IDS_0803
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-01"
           bimbr.objeto: "Parede de vedação"
@@ -20912,6 +22538,8 @@ Ontologia:
         nome: IDS_0804
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-01"
           bimbr.objeto: "Parede de vedação"
@@ -20925,6 +22553,8 @@ Ontologia:
         nome: IDS_0805
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-01"
           bimbr.objeto: "Parede de vedação"
@@ -20938,6 +22568,8 @@ Ontologia:
         nome: IDS_0806
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-01"
           bimbr.objeto: "Parede de vedação"
@@ -20951,6 +22583,8 @@ Ontologia:
         nome: IDS_0807
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-01"
           bimbr.objeto: "Parede de vedação"
@@ -20964,6 +22598,8 @@ Ontologia:
         nome: IDS_0808
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-01"
           bimbr.objeto: "Parede de vedação"
@@ -20977,6 +22613,8 @@ Ontologia:
         nome: IDS_0809
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-02"
           bimbr.objeto: "Porta"
@@ -20990,6 +22628,8 @@ Ontologia:
         nome: IDS_0810
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-02"
           bimbr.objeto: "Porta"
@@ -21003,6 +22643,8 @@ Ontologia:
         nome: IDS_0811
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-02"
           bimbr.objeto: "Porta"
@@ -21016,6 +22658,8 @@ Ontologia:
         nome: IDS_0812
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-02"
           bimbr.objeto: "Porta"
@@ -21029,6 +22673,8 @@ Ontologia:
         nome: IDS_0813
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-02"
           bimbr.objeto: "Porta"
@@ -21042,6 +22688,8 @@ Ontologia:
         nome: IDS_0814
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-02"
           bimbr.objeto: "Porta"
@@ -21055,6 +22703,8 @@ Ontologia:
         nome: IDS_0815
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-02"
           bimbr.objeto: "Porta"
@@ -21068,6 +22718,8 @@ Ontologia:
         nome: IDS_0816
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-02"
           bimbr.objeto: "Porta"
@@ -21081,6 +22733,8 @@ Ontologia:
         nome: IDS_0817
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-02"
           bimbr.objeto: "Porta"
@@ -21094,6 +22748,8 @@ Ontologia:
         nome: IDS_0818
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-02"
           bimbr.objeto: "Porta"
@@ -21107,6 +22763,8 @@ Ontologia:
         nome: IDS_0819
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-02"
           bimbr.objeto: "Porta"
@@ -21120,6 +22778,8 @@ Ontologia:
         nome: IDS_0820
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-02"
           bimbr.objeto: "Porta"
@@ -21133,6 +22793,8 @@ Ontologia:
         nome: IDS_0821
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-02"
           bimbr.objeto: "Porta"
@@ -21146,6 +22808,8 @@ Ontologia:
         nome: IDS_0822
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-03"
           bimbr.objeto: "Janela"
@@ -21159,6 +22823,8 @@ Ontologia:
         nome: IDS_0823
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-03"
           bimbr.objeto: "Janela"
@@ -21172,6 +22838,8 @@ Ontologia:
         nome: IDS_0824
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-03"
           bimbr.objeto: "Janela"
@@ -21185,6 +22853,8 @@ Ontologia:
         nome: IDS_0825
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-03"
           bimbr.objeto: "Janela"
@@ -21198,6 +22868,8 @@ Ontologia:
         nome: IDS_0826
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-03"
           bimbr.objeto: "Janela"
@@ -21211,6 +22883,8 @@ Ontologia:
         nome: IDS_0827
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-03"
           bimbr.objeto: "Janela"
@@ -21224,6 +22898,8 @@ Ontologia:
         nome: IDS_0828
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-03"
           bimbr.objeto: "Janela"
@@ -21237,6 +22913,8 @@ Ontologia:
         nome: IDS_0829
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-03"
           bimbr.objeto: "Janela"
@@ -21250,6 +22928,8 @@ Ontologia:
         nome: IDS_0830
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-03"
           bimbr.objeto: "Janela"
@@ -21263,6 +22943,8 @@ Ontologia:
         nome: IDS_0831
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-03"
           bimbr.objeto: "Janela"
@@ -21276,6 +22958,8 @@ Ontologia:
         nome: IDS_0832
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-03"
           bimbr.objeto: "Janela"
@@ -21289,6 +22973,8 @@ Ontologia:
         nome: IDS_0833
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-03"
           bimbr.objeto: "Janela"
@@ -21302,6 +22988,8 @@ Ontologia:
         nome: IDS_0834
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-04"
           bimbr.objeto: "Revestimento de piso"
@@ -21315,6 +23003,8 @@ Ontologia:
         nome: IDS_0835
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-04"
           bimbr.objeto: "Revestimento de piso"
@@ -21328,6 +23018,8 @@ Ontologia:
         nome: IDS_0836
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-04"
           bimbr.objeto: "Revestimento de piso"
@@ -21341,6 +23033,8 @@ Ontologia:
         nome: IDS_0837
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-04"
           bimbr.objeto: "Revestimento de piso"
@@ -21354,6 +23048,8 @@ Ontologia:
         nome: IDS_0838
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-04"
           bimbr.objeto: "Revestimento de piso"
@@ -21367,6 +23063,8 @@ Ontologia:
         nome: IDS_0839
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-04"
           bimbr.objeto: "Revestimento de piso"
@@ -21380,6 +23078,8 @@ Ontologia:
         nome: IDS_0840
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-04"
           bimbr.objeto: "Revestimento de piso"
@@ -21393,6 +23093,8 @@ Ontologia:
         nome: IDS_0841
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-04"
           bimbr.objeto: "Revestimento de piso"
@@ -21406,6 +23108,8 @@ Ontologia:
         nome: IDS_0842
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-04"
           bimbr.objeto: "Revestimento de piso"
@@ -21419,6 +23123,8 @@ Ontologia:
         nome: IDS_0843
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-04"
           bimbr.objeto: "Revestimento de piso"
@@ -21432,6 +23138,8 @@ Ontologia:
         nome: IDS_0844
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-05"
           bimbr.objeto: "Forro"
@@ -21445,6 +23153,8 @@ Ontologia:
         nome: IDS_0845
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-05"
           bimbr.objeto: "Forro"
@@ -21458,6 +23168,8 @@ Ontologia:
         nome: IDS_0846
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-05"
           bimbr.objeto: "Forro"
@@ -21471,6 +23183,8 @@ Ontologia:
         nome: IDS_0847
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-05"
           bimbr.objeto: "Forro"
@@ -21484,6 +23198,8 @@ Ontologia:
         nome: IDS_0848
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-05"
           bimbr.objeto: "Forro"
@@ -21497,6 +23213,8 @@ Ontologia:
         nome: IDS_0849
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-05"
           bimbr.objeto: "Forro"
@@ -21510,6 +23228,8 @@ Ontologia:
         nome: IDS_0850
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-05"
           bimbr.objeto: "Forro"
@@ -21523,6 +23243,8 @@ Ontologia:
         nome: IDS_0851
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-05"
           bimbr.objeto: "Forro"
@@ -21536,6 +23258,8 @@ Ontologia:
         nome: IDS_0852
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-05"
           bimbr.objeto: "Forro"
@@ -21549,6 +23273,8 @@ Ontologia:
         nome: IDS_0853
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-06"
           bimbr.objeto: "Revestimento de parede"
@@ -21562,6 +23288,8 @@ Ontologia:
         nome: IDS_0854
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-06"
           bimbr.objeto: "Revestimento de parede"
@@ -21575,6 +23303,8 @@ Ontologia:
         nome: IDS_0855
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-06"
           bimbr.objeto: "Revestimento de parede"
@@ -21588,6 +23318,8 @@ Ontologia:
         nome: IDS_0856
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-06"
           bimbr.objeto: "Revestimento de parede"
@@ -21601,6 +23333,8 @@ Ontologia:
         nome: IDS_0857
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-06"
           bimbr.objeto: "Revestimento de parede"
@@ -21614,6 +23348,8 @@ Ontologia:
         nome: IDS_0858
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-06"
           bimbr.objeto: "Revestimento de parede"
@@ -21627,6 +23363,8 @@ Ontologia:
         nome: IDS_0859
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-06"
           bimbr.objeto: "Revestimento de parede"
@@ -21640,6 +23378,8 @@ Ontologia:
         nome: IDS_0860
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-06"
           bimbr.objeto: "Revestimento de parede"
@@ -21653,6 +23393,8 @@ Ontologia:
         nome: IDS_0861
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-06"
           bimbr.objeto: "Revestimento de parede"
@@ -21666,6 +23408,8 @@ Ontologia:
         nome: IDS_0862
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-07"
           bimbr.objeto: "Cobertura / telhado"
@@ -21679,6 +23423,8 @@ Ontologia:
         nome: IDS_0863
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-07"
           bimbr.objeto: "Cobertura / telhado"
@@ -21692,6 +23438,8 @@ Ontologia:
         nome: IDS_0864
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-07"
           bimbr.objeto: "Cobertura / telhado"
@@ -21705,6 +23453,8 @@ Ontologia:
         nome: IDS_0865
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-07"
           bimbr.objeto: "Cobertura / telhado"
@@ -21718,6 +23468,8 @@ Ontologia:
         nome: IDS_0866
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-07"
           bimbr.objeto: "Cobertura / telhado"
@@ -21731,6 +23483,8 @@ Ontologia:
         nome: IDS_0867
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-07"
           bimbr.objeto: "Cobertura / telhado"
@@ -21744,6 +23498,8 @@ Ontologia:
         nome: IDS_0868
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-07"
           bimbr.objeto: "Cobertura / telhado"
@@ -21757,6 +23513,8 @@ Ontologia:
         nome: IDS_0869
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-07"
           bimbr.objeto: "Cobertura / telhado"
@@ -21770,6 +23528,8 @@ Ontologia:
         nome: IDS_0870
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-07"
           bimbr.objeto: "Cobertura / telhado"
@@ -21783,6 +23543,8 @@ Ontologia:
         nome: IDS_0871
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-07"
           bimbr.objeto: "Cobertura / telhado"
@@ -21796,6 +23558,8 @@ Ontologia:
         nome: IDS_0872
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-08"
           bimbr.objeto: "Escada"
@@ -21809,6 +23573,8 @@ Ontologia:
         nome: IDS_0873
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-08"
           bimbr.objeto: "Escada"
@@ -21822,6 +23588,8 @@ Ontologia:
         nome: IDS_0874
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-08"
           bimbr.objeto: "Escada"
@@ -21835,6 +23603,8 @@ Ontologia:
         nome: IDS_0875
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-08"
           bimbr.objeto: "Escada"
@@ -21848,6 +23618,8 @@ Ontologia:
         nome: IDS_0876
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-08"
           bimbr.objeto: "Escada"
@@ -21861,6 +23633,8 @@ Ontologia:
         nome: IDS_0877
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-08"
           bimbr.objeto: "Escada"
@@ -21874,6 +23648,8 @@ Ontologia:
         nome: IDS_0878
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-08"
           bimbr.objeto: "Escada"
@@ -21887,6 +23663,8 @@ Ontologia:
         nome: IDS_0879
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-08"
           bimbr.objeto: "Escada"
@@ -21900,6 +23678,8 @@ Ontologia:
         nome: IDS_0880
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-08"
           bimbr.objeto: "Escada"
@@ -21913,6 +23693,8 @@ Ontologia:
         nome: IDS_0881
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-08"
           bimbr.objeto: "Escada"
@@ -21926,6 +23708,8 @@ Ontologia:
         nome: IDS_0882
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-08"
           bimbr.objeto: "Escada"
@@ -21939,6 +23723,8 @@ Ontologia:
         nome: IDS_0883
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-08"
           bimbr.objeto: "Escada"
@@ -21952,6 +23738,8 @@ Ontologia:
         nome: IDS_0884
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-09"
           bimbr.objeto: "Rampa"
@@ -21965,6 +23753,8 @@ Ontologia:
         nome: IDS_0885
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-09"
           bimbr.objeto: "Rampa"
@@ -21978,6 +23768,8 @@ Ontologia:
         nome: IDS_0886
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-09"
           bimbr.objeto: "Rampa"
@@ -21991,6 +23783,8 @@ Ontologia:
         nome: IDS_0887
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-09"
           bimbr.objeto: "Rampa"
@@ -22004,6 +23798,8 @@ Ontologia:
         nome: IDS_0888
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-09"
           bimbr.objeto: "Rampa"
@@ -22017,6 +23813,8 @@ Ontologia:
         nome: IDS_0889
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-09"
           bimbr.objeto: "Rampa"
@@ -22030,6 +23828,8 @@ Ontologia:
         nome: IDS_0890
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-09"
           bimbr.objeto: "Rampa"
@@ -22043,6 +23843,8 @@ Ontologia:
         nome: IDS_0891
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-09"
           bimbr.objeto: "Rampa"
@@ -22056,6 +23858,8 @@ Ontologia:
         nome: IDS_0892
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-09"
           bimbr.objeto: "Rampa"
@@ -22069,6 +23873,8 @@ Ontologia:
         nome: IDS_0893
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-10"
           bimbr.objeto: "Guarda-corpo / corrimão"
@@ -22082,6 +23888,8 @@ Ontologia:
         nome: IDS_0894
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-10"
           bimbr.objeto: "Guarda-corpo / corrimão"
@@ -22095,6 +23903,8 @@ Ontologia:
         nome: IDS_0895
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-10"
           bimbr.objeto: "Guarda-corpo / corrimão"
@@ -22108,6 +23918,8 @@ Ontologia:
         nome: IDS_0896
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-10"
           bimbr.objeto: "Guarda-corpo / corrimão"
@@ -22121,6 +23933,8 @@ Ontologia:
         nome: IDS_0897
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-10"
           bimbr.objeto: "Guarda-corpo / corrimão"
@@ -22134,6 +23948,8 @@ Ontologia:
         nome: IDS_0898
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-10"
           bimbr.objeto: "Guarda-corpo / corrimão"
@@ -22147,6 +23963,8 @@ Ontologia:
         nome: IDS_0899
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-10"
           bimbr.objeto: "Guarda-corpo / corrimão"
@@ -22160,6 +23978,8 @@ Ontologia:
         nome: IDS_0900
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-10"
           bimbr.objeto: "Guarda-corpo / corrimão"
@@ -22173,6 +23993,8 @@ Ontologia:
         nome: IDS_0901
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-10"
           bimbr.objeto: "Guarda-corpo / corrimão"
@@ -22186,6 +24008,8 @@ Ontologia:
         nome: IDS_0902
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-11"
           bimbr.objeto: "Aparelho sanitário"
@@ -22199,6 +24023,8 @@ Ontologia:
         nome: IDS_0903
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-11"
           bimbr.objeto: "Aparelho sanitário"
@@ -22212,6 +24038,8 @@ Ontologia:
         nome: IDS_0904
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-11"
           bimbr.objeto: "Aparelho sanitário"
@@ -22225,6 +24053,8 @@ Ontologia:
         nome: IDS_0905
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-11"
           bimbr.objeto: "Aparelho sanitário"
@@ -22238,6 +24068,8 @@ Ontologia:
         nome: IDS_0906
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-11"
           bimbr.objeto: "Aparelho sanitário"
@@ -22251,6 +24083,8 @@ Ontologia:
         nome: IDS_0907
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-11"
           bimbr.objeto: "Aparelho sanitário"
@@ -22264,6 +24098,8 @@ Ontologia:
         nome: IDS_0908
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-11"
           bimbr.objeto: "Aparelho sanitário"
@@ -22277,6 +24113,8 @@ Ontologia:
         nome: IDS_0909
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-11"
           bimbr.objeto: "Aparelho sanitário"
@@ -22290,6 +24128,8 @@ Ontologia:
         nome: IDS_0910
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "E-01"
           bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
@@ -22303,6 +24143,8 @@ Ontologia:
         nome: IDS_0911
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "E-01"
           bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
@@ -22316,6 +24158,8 @@ Ontologia:
         nome: IDS_0912
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "E-01"
           bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
@@ -22329,6 +24173,8 @@ Ontologia:
         nome: IDS_0913
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "E-01"
           bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
@@ -22342,6 +24188,8 @@ Ontologia:
         nome: IDS_0914
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "E-01"
           bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
@@ -22355,6 +24203,8 @@ Ontologia:
         nome: IDS_0915
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "E-01"
           bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
@@ -22368,6 +24218,8 @@ Ontologia:
         nome: IDS_0916
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "E-01"
           bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
@@ -22381,6 +24233,8 @@ Ontologia:
         nome: IDS_0917
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "E-01"
           bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
@@ -22394,6 +24248,8 @@ Ontologia:
         nome: IDS_0918
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "E-01"
           bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
@@ -22407,6 +24263,8 @@ Ontologia:
         nome: IDS_0919
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "E-01"
           bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
@@ -22420,6 +24278,8 @@ Ontologia:
         nome: IDS_0920
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "E-02"
           bimbr.objeto: "Estaca"
@@ -22433,6 +24293,8 @@ Ontologia:
         nome: IDS_0921
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "E-02"
           bimbr.objeto: "Estaca"
@@ -22446,6 +24308,8 @@ Ontologia:
         nome: IDS_0922
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "E-02"
           bimbr.objeto: "Estaca"
@@ -22459,6 +24323,8 @@ Ontologia:
         nome: IDS_0923
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "E-02"
           bimbr.objeto: "Estaca"
@@ -22472,6 +24338,8 @@ Ontologia:
         nome: IDS_0924
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "E-02"
           bimbr.objeto: "Estaca"
@@ -22485,6 +24353,8 @@ Ontologia:
         nome: IDS_0925
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "E-02"
           bimbr.objeto: "Estaca"
@@ -22498,6 +24368,8 @@ Ontologia:
         nome: IDS_0926
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "E-02"
           bimbr.objeto: "Estaca"
@@ -22511,6 +24383,8 @@ Ontologia:
         nome: IDS_0927
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "E-02"
           bimbr.objeto: "Estaca"
@@ -22524,6 +24398,8 @@ Ontologia:
         nome: IDS_0928
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "E-02"
           bimbr.objeto: "Estaca"
@@ -22537,6 +24413,8 @@ Ontologia:
         nome: IDS_0929
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "E-02"
           bimbr.objeto: "Estaca"
@@ -22550,6 +24428,8 @@ Ontologia:
         nome: IDS_0930
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "E-03"
           bimbr.objeto: "Pilar"
@@ -22563,6 +24443,8 @@ Ontologia:
         nome: IDS_0931
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "E-03"
           bimbr.objeto: "Pilar"
@@ -22576,6 +24458,8 @@ Ontologia:
         nome: IDS_0932
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "E-03"
           bimbr.objeto: "Pilar"
@@ -22589,6 +24473,8 @@ Ontologia:
         nome: IDS_0933
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "E-03"
           bimbr.objeto: "Pilar"
@@ -22602,6 +24488,8 @@ Ontologia:
         nome: IDS_0934
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "E-03"
           bimbr.objeto: "Pilar"
@@ -22615,6 +24503,8 @@ Ontologia:
         nome: IDS_0935
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "E-03"
           bimbr.objeto: "Pilar"
@@ -22628,6 +24518,8 @@ Ontologia:
         nome: IDS_0936
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "E-03"
           bimbr.objeto: "Pilar"
@@ -22641,6 +24533,8 @@ Ontologia:
         nome: IDS_0937
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "E-03"
           bimbr.objeto: "Pilar"
@@ -22654,6 +24548,8 @@ Ontologia:
         nome: IDS_0938
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "E-03"
           bimbr.objeto: "Pilar"
@@ -22667,6 +24563,8 @@ Ontologia:
         nome: IDS_0939
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "E-03"
           bimbr.objeto: "Pilar"
@@ -22680,6 +24578,8 @@ Ontologia:
         nome: IDS_0940
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "E-03"
           bimbr.objeto: "Pilar"
@@ -22693,6 +24593,8 @@ Ontologia:
         nome: IDS_0941
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "E-03"
           bimbr.objeto: "Pilar"
@@ -22706,6 +24608,8 @@ Ontologia:
         nome: IDS_0942
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "E-03"
           bimbr.objeto: "Pilar"
@@ -22719,6 +24623,8 @@ Ontologia:
         nome: IDS_0943
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "E-04"
           bimbr.objeto: "Viga"
@@ -22732,6 +24638,8 @@ Ontologia:
         nome: IDS_0944
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "E-04"
           bimbr.objeto: "Viga"
@@ -22745,6 +24653,8 @@ Ontologia:
         nome: IDS_0945
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "E-04"
           bimbr.objeto: "Viga"
@@ -22758,6 +24668,8 @@ Ontologia:
         nome: IDS_0946
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "E-04"
           bimbr.objeto: "Viga"
@@ -22771,6 +24683,8 @@ Ontologia:
         nome: IDS_0947
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "E-04"
           bimbr.objeto: "Viga"
@@ -22784,6 +24698,8 @@ Ontologia:
         nome: IDS_0948
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "E-04"
           bimbr.objeto: "Viga"
@@ -22797,6 +24713,8 @@ Ontologia:
         nome: IDS_0949
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "E-04"
           bimbr.objeto: "Viga"
@@ -22810,6 +24728,8 @@ Ontologia:
         nome: IDS_0950
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "E-04"
           bimbr.objeto: "Viga"
@@ -22823,6 +24743,8 @@ Ontologia:
         nome: IDS_0951
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "E-04"
           bimbr.objeto: "Viga"
@@ -22836,6 +24758,8 @@ Ontologia:
         nome: IDS_0952
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "E-04"
           bimbr.objeto: "Viga"
@@ -22849,6 +24773,8 @@ Ontologia:
         nome: IDS_0953
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "E-04"
           bimbr.objeto: "Viga"
@@ -22862,6 +24788,8 @@ Ontologia:
         nome: IDS_0954
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "E-04"
           bimbr.objeto: "Viga"
@@ -22875,6 +24803,8 @@ Ontologia:
         nome: IDS_0955
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "E-04"
           bimbr.objeto: "Viga"
@@ -22888,6 +24818,8 @@ Ontologia:
         nome: IDS_0956
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "E-05"
           bimbr.objeto: "Laje"
@@ -22901,6 +24833,8 @@ Ontologia:
         nome: IDS_0957
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "E-05"
           bimbr.objeto: "Laje"
@@ -22914,6 +24848,8 @@ Ontologia:
         nome: IDS_0958
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "E-05"
           bimbr.objeto: "Laje"
@@ -22927,6 +24863,8 @@ Ontologia:
         nome: IDS_0959
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "E-05"
           bimbr.objeto: "Laje"
@@ -22940,6 +24878,8 @@ Ontologia:
         nome: IDS_0960
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "E-05"
           bimbr.objeto: "Laje"
@@ -22953,6 +24893,8 @@ Ontologia:
         nome: IDS_0961
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "E-05"
           bimbr.objeto: "Laje"
@@ -22966,6 +24908,8 @@ Ontologia:
         nome: IDS_0962
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "E-05"
           bimbr.objeto: "Laje"
@@ -22979,6 +24923,8 @@ Ontologia:
         nome: IDS_0963
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "E-05"
           bimbr.objeto: "Laje"
@@ -22992,6 +24938,8 @@ Ontologia:
         nome: IDS_0964
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "E-05"
           bimbr.objeto: "Laje"
@@ -23005,6 +24953,8 @@ Ontologia:
         nome: IDS_0965
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "E-05"
           bimbr.objeto: "Laje"
@@ -23018,6 +24968,8 @@ Ontologia:
         nome: IDS_0966
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "E-05"
           bimbr.objeto: "Laje"
@@ -23031,6 +24983,8 @@ Ontologia:
         nome: IDS_0967
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "E-05"
           bimbr.objeto: "Laje"
@@ -23044,6 +24998,8 @@ Ontologia:
         nome: IDS_0968
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "E-05"
           bimbr.objeto: "Laje"
@@ -23057,6 +25013,8 @@ Ontologia:
         nome: IDS_0969
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "E-06"
           bimbr.objeto: "Parede estrutural"
@@ -23070,6 +25028,8 @@ Ontologia:
         nome: IDS_0970
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "E-06"
           bimbr.objeto: "Parede estrutural"
@@ -23083,6 +25043,8 @@ Ontologia:
         nome: IDS_0971
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "E-06"
           bimbr.objeto: "Parede estrutural"
@@ -23096,6 +25058,8 @@ Ontologia:
         nome: IDS_0972
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "E-06"
           bimbr.objeto: "Parede estrutural"
@@ -23109,6 +25073,8 @@ Ontologia:
         nome: IDS_0973
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "E-06"
           bimbr.objeto: "Parede estrutural"
@@ -23122,6 +25088,8 @@ Ontologia:
         nome: IDS_0974
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "E-06"
           bimbr.objeto: "Parede estrutural"
@@ -23135,6 +25103,8 @@ Ontologia:
         nome: IDS_0975
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "E-06"
           bimbr.objeto: "Parede estrutural"
@@ -23148,6 +25118,8 @@ Ontologia:
         nome: IDS_0976
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "E-06"
           bimbr.objeto: "Parede estrutural"
@@ -23161,6 +25133,8 @@ Ontologia:
         nome: IDS_0977
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "E-06"
           bimbr.objeto: "Parede estrutural"
@@ -23174,6 +25148,8 @@ Ontologia:
         nome: IDS_0978
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "E-06"
           bimbr.objeto: "Parede estrutural"
@@ -23187,6 +25163,8 @@ Ontologia:
         nome: IDS_0979
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "E-07"
           bimbr.objeto: "Armadura"
@@ -23200,6 +25178,8 @@ Ontologia:
         nome: IDS_0980
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "E-07"
           bimbr.objeto: "Armadura"
@@ -23213,6 +25193,8 @@ Ontologia:
         nome: IDS_0981
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "E-07"
           bimbr.objeto: "Armadura"
@@ -23226,6 +25208,8 @@ Ontologia:
         nome: IDS_0982
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "E-07"
           bimbr.objeto: "Armadura"
@@ -23239,6 +25223,8 @@ Ontologia:
         nome: IDS_0983
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "E-07"
           bimbr.objeto: "Armadura"
@@ -23252,6 +25238,8 @@ Ontologia:
         nome: IDS_0984
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "E-07"
           bimbr.objeto: "Armadura"
@@ -23265,6 +25253,8 @@ Ontologia:
         nome: IDS_0985
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "E-07"
           bimbr.objeto: "Armadura"
@@ -23278,6 +25268,8 @@ Ontologia:
         nome: IDS_0986
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "E-07"
           bimbr.objeto: "Armadura"
@@ -23291,6 +25283,8 @@ Ontologia:
         nome: IDS_0987
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-01"
           bimbr.objeto: "Tubulação de água"
@@ -23304,6 +25298,8 @@ Ontologia:
         nome: IDS_0988
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-01"
           bimbr.objeto: "Tubulação de água"
@@ -23317,6 +25313,8 @@ Ontologia:
         nome: IDS_0989
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-01"
           bimbr.objeto: "Tubulação de água"
@@ -23330,6 +25328,8 @@ Ontologia:
         nome: IDS_0990
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-01"
           bimbr.objeto: "Tubulação de água"
@@ -23343,6 +25343,8 @@ Ontologia:
         nome: IDS_0991
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-01"
           bimbr.objeto: "Tubulação de água"
@@ -23356,6 +25358,8 @@ Ontologia:
         nome: IDS_0992
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-01"
           bimbr.objeto: "Tubulação de água"
@@ -23369,6 +25373,8 @@ Ontologia:
         nome: IDS_0993
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-01"
           bimbr.objeto: "Tubulação de água"
@@ -23382,6 +25388,8 @@ Ontologia:
         nome: IDS_0994
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-01"
           bimbr.objeto: "Tubulação de água"
@@ -23395,6 +25403,8 @@ Ontologia:
         nome: IDS_0995
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-01"
           bimbr.objeto: "Tubulação de água"
@@ -23408,6 +25418,8 @@ Ontologia:
         nome: IDS_0996
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-01"
           bimbr.objeto: "Tubulação de água"
@@ -23421,6 +25433,8 @@ Ontologia:
         nome: IDS_0997
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-01"
           bimbr.objeto: "Tubulação de água"
@@ -23434,6 +25448,8 @@ Ontologia:
         nome: IDS_0998
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-02"
           bimbr.objeto: "Conexão hidráulica"
@@ -23447,6 +25463,8 @@ Ontologia:
         nome: IDS_0999
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-02"
           bimbr.objeto: "Conexão hidráulica"
@@ -23460,6 +25478,8 @@ Ontologia:
         nome: IDS_1000
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-02"
           bimbr.objeto: "Conexão hidráulica"
@@ -23473,6 +25493,8 @@ Ontologia:
         nome: IDS_1001
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-02"
           bimbr.objeto: "Conexão hidráulica"
@@ -23486,6 +25508,8 @@ Ontologia:
         nome: IDS_1002
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-02"
           bimbr.objeto: "Conexão hidráulica"
@@ -23499,6 +25523,8 @@ Ontologia:
         nome: IDS_1003
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-02"
           bimbr.objeto: "Conexão hidráulica"
@@ -23512,6 +25538,8 @@ Ontologia:
         nome: IDS_1004
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-02"
           bimbr.objeto: "Conexão hidráulica"
@@ -23525,6 +25553,8 @@ Ontologia:
         nome: IDS_1005
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-02"
           bimbr.objeto: "Conexão hidráulica"
@@ -23538,6 +25568,8 @@ Ontologia:
         nome: IDS_1006
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-03"
           bimbr.objeto: "Registro / válvula"
@@ -23551,6 +25583,8 @@ Ontologia:
         nome: IDS_1007
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-03"
           bimbr.objeto: "Registro / válvula"
@@ -23564,6 +25598,8 @@ Ontologia:
         nome: IDS_1008
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-03"
           bimbr.objeto: "Registro / válvula"
@@ -23577,6 +25613,8 @@ Ontologia:
         nome: IDS_1009
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-03"
           bimbr.objeto: "Registro / válvula"
@@ -23590,6 +25628,8 @@ Ontologia:
         nome: IDS_1010
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-03"
           bimbr.objeto: "Registro / válvula"
@@ -23603,6 +25643,8 @@ Ontologia:
         nome: IDS_1011
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-03"
           bimbr.objeto: "Registro / válvula"
@@ -23616,6 +25658,8 @@ Ontologia:
         nome: IDS_1012
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-03"
           bimbr.objeto: "Registro / válvula"
@@ -23629,6 +25673,8 @@ Ontologia:
         nome: IDS_1013
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-03"
           bimbr.objeto: "Registro / válvula"
@@ -23642,6 +25688,8 @@ Ontologia:
         nome: IDS_1014
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-04"
           bimbr.objeto: "Reservatório"
@@ -23655,6 +25703,8 @@ Ontologia:
         nome: IDS_1015
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-04"
           bimbr.objeto: "Reservatório"
@@ -23668,6 +25718,8 @@ Ontologia:
         nome: IDS_1016
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-04"
           bimbr.objeto: "Reservatório"
@@ -23681,6 +25733,8 @@ Ontologia:
         nome: IDS_1017
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-04"
           bimbr.objeto: "Reservatório"
@@ -23694,6 +25748,8 @@ Ontologia:
         nome: IDS_1018
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-04"
           bimbr.objeto: "Reservatório"
@@ -23707,6 +25763,8 @@ Ontologia:
         nome: IDS_1019
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-04"
           bimbr.objeto: "Reservatório"
@@ -23720,6 +25778,8 @@ Ontologia:
         nome: IDS_1020
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-04"
           bimbr.objeto: "Reservatório"
@@ -23733,6 +25793,8 @@ Ontologia:
         nome: IDS_1021
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-04"
           bimbr.objeto: "Reservatório"
@@ -23746,6 +25808,8 @@ Ontologia:
         nome: IDS_1022
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-05"
           bimbr.objeto: "Tubulação de esgoto / pluvial"
@@ -23759,6 +25823,8 @@ Ontologia:
         nome: IDS_1023
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-05"
           bimbr.objeto: "Tubulação de esgoto / pluvial"
@@ -23772,6 +25838,8 @@ Ontologia:
         nome: IDS_1024
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-05"
           bimbr.objeto: "Tubulação de esgoto / pluvial"
@@ -23785,6 +25853,8 @@ Ontologia:
         nome: IDS_1025
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-05"
           bimbr.objeto: "Tubulação de esgoto / pluvial"
@@ -23798,6 +25868,8 @@ Ontologia:
         nome: IDS_1026
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-05"
           bimbr.objeto: "Tubulação de esgoto / pluvial"
@@ -23811,6 +25883,8 @@ Ontologia:
         nome: IDS_1027
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-05"
           bimbr.objeto: "Tubulação de esgoto / pluvial"
@@ -23824,6 +25898,8 @@ Ontologia:
         nome: IDS_1028
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-05"
           bimbr.objeto: "Tubulação de esgoto / pluvial"
@@ -23837,6 +25913,8 @@ Ontologia:
         nome: IDS_1029
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-05"
           bimbr.objeto: "Tubulação de esgoto / pluvial"
@@ -23850,6 +25928,8 @@ Ontologia:
         nome: IDS_1030
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-05"
           bimbr.objeto: "Tubulação de esgoto / pluvial"
@@ -23863,6 +25943,8 @@ Ontologia:
         nome: IDS_1031
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-05"
           bimbr.objeto: "Tubulação de esgoto / pluvial"
@@ -23876,6 +25958,8 @@ Ontologia:
         nome: IDS_1032
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-06"
           bimbr.objeto: "Caixa de inspeção / gordura / passagem"
@@ -23889,6 +25973,8 @@ Ontologia:
         nome: IDS_1033
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-06"
           bimbr.objeto: "Caixa de inspeção / gordura / passagem"
@@ -23902,6 +25988,8 @@ Ontologia:
         nome: IDS_1034
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-06"
           bimbr.objeto: "Caixa de inspeção / gordura / passagem"
@@ -23915,6 +26003,8 @@ Ontologia:
         nome: IDS_1035
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-06"
           bimbr.objeto: "Caixa de inspeção / gordura / passagem"
@@ -23928,6 +26018,8 @@ Ontologia:
         nome: IDS_1036
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-06"
           bimbr.objeto: "Caixa de inspeção / gordura / passagem"
@@ -23941,6 +26033,8 @@ Ontologia:
         nome: IDS_1037
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-06"
           bimbr.objeto: "Caixa de inspeção / gordura / passagem"
@@ -23954,6 +26048,8 @@ Ontologia:
         nome: IDS_1038
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-06"
           bimbr.objeto: "Caixa de inspeção / gordura / passagem"
@@ -23967,6 +26063,8 @@ Ontologia:
         nome: IDS_1039
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-06"
           bimbr.objeto: "Caixa de inspeção / gordura / passagem"
@@ -23980,6 +26078,8 @@ Ontologia:
         nome: IDS_1040
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-07"
           bimbr.objeto: "Quadro de distribuição"
@@ -23993,6 +26093,8 @@ Ontologia:
         nome: IDS_1041
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-07"
           bimbr.objeto: "Quadro de distribuição"
@@ -24006,6 +26108,8 @@ Ontologia:
         nome: IDS_1042
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-07"
           bimbr.objeto: "Quadro de distribuição"
@@ -24019,6 +26123,8 @@ Ontologia:
         nome: IDS_1043
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-07"
           bimbr.objeto: "Quadro de distribuição"
@@ -24032,6 +26138,8 @@ Ontologia:
         nome: IDS_1044
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-07"
           bimbr.objeto: "Quadro de distribuição"
@@ -24045,6 +26153,8 @@ Ontologia:
         nome: IDS_1045
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-07"
           bimbr.objeto: "Quadro de distribuição"
@@ -24058,6 +26168,8 @@ Ontologia:
         nome: IDS_1046
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-07"
           bimbr.objeto: "Quadro de distribuição"
@@ -24071,6 +26183,8 @@ Ontologia:
         nome: IDS_1047
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-07"
           bimbr.objeto: "Quadro de distribuição"
@@ -24084,6 +26198,8 @@ Ontologia:
         nome: IDS_1048
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-07"
           bimbr.objeto: "Quadro de distribuição"
@@ -24097,6 +26213,8 @@ Ontologia:
         nome: IDS_1049
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-08"
           bimbr.objeto: "Disjuntor / dispositivo de proteção"
@@ -24110,6 +26228,8 @@ Ontologia:
         nome: IDS_1050
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-08"
           bimbr.objeto: "Disjuntor / dispositivo de proteção"
@@ -24123,6 +26243,8 @@ Ontologia:
         nome: IDS_1051
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-08"
           bimbr.objeto: "Disjuntor / dispositivo de proteção"
@@ -24136,6 +26258,8 @@ Ontologia:
         nome: IDS_1052
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-08"
           bimbr.objeto: "Disjuntor / dispositivo de proteção"
@@ -24149,6 +26273,8 @@ Ontologia:
         nome: IDS_1053
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-08"
           bimbr.objeto: "Disjuntor / dispositivo de proteção"
@@ -24162,6 +26288,8 @@ Ontologia:
         nome: IDS_1054
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-08"
           bimbr.objeto: "Disjuntor / dispositivo de proteção"
@@ -24175,6 +26303,8 @@ Ontologia:
         nome: IDS_1055
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-08"
           bimbr.objeto: "Disjuntor / dispositivo de proteção"
@@ -24188,6 +26318,8 @@ Ontologia:
         nome: IDS_1056
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-08"
           bimbr.objeto: "Disjuntor / dispositivo de proteção"
@@ -24201,6 +26333,8 @@ Ontologia:
         nome: IDS_1057
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-09"
           bimbr.objeto: "Eletroduto / eletrocalha"
@@ -24214,6 +26348,8 @@ Ontologia:
         nome: IDS_1058
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-09"
           bimbr.objeto: "Eletroduto / eletrocalha"
@@ -24227,6 +26363,8 @@ Ontologia:
         nome: IDS_1059
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-09"
           bimbr.objeto: "Eletroduto / eletrocalha"
@@ -24240,6 +26378,8 @@ Ontologia:
         nome: IDS_1060
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-09"
           bimbr.objeto: "Eletroduto / eletrocalha"
@@ -24253,6 +26393,8 @@ Ontologia:
         nome: IDS_1061
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-09"
           bimbr.objeto: "Eletroduto / eletrocalha"
@@ -24266,6 +26408,8 @@ Ontologia:
         nome: IDS_1062
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-09"
           bimbr.objeto: "Eletroduto / eletrocalha"
@@ -24279,6 +26423,8 @@ Ontologia:
         nome: IDS_1063
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-09"
           bimbr.objeto: "Eletroduto / eletrocalha"
@@ -24292,6 +26438,8 @@ Ontologia:
         nome: IDS_1064
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-09"
           bimbr.objeto: "Eletroduto / eletrocalha"
@@ -24305,6 +26453,8 @@ Ontologia:
         nome: IDS_1065
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-09"
           bimbr.objeto: "Eletroduto / eletrocalha"
@@ -24318,6 +26468,8 @@ Ontologia:
         nome: IDS_1066
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-10"
           bimbr.objeto: "Circuito / condutor"
@@ -24331,6 +26483,8 @@ Ontologia:
         nome: IDS_1067
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-10"
           bimbr.objeto: "Circuito / condutor"
@@ -24344,6 +26498,8 @@ Ontologia:
         nome: IDS_1068
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-10"
           bimbr.objeto: "Circuito / condutor"
@@ -24357,6 +26513,8 @@ Ontologia:
         nome: IDS_1069
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-10"
           bimbr.objeto: "Circuito / condutor"
@@ -24370,6 +26528,8 @@ Ontologia:
         nome: IDS_1070
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-10"
           bimbr.objeto: "Circuito / condutor"
@@ -24383,6 +26543,8 @@ Ontologia:
         nome: IDS_1071
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-10"
           bimbr.objeto: "Circuito / condutor"
@@ -24396,6 +26558,8 @@ Ontologia:
         nome: IDS_1072
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-10"
           bimbr.objeto: "Circuito / condutor"
@@ -24409,6 +26573,8 @@ Ontologia:
         nome: IDS_1073
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-10"
           bimbr.objeto: "Circuito / condutor"
@@ -24422,6 +26588,8 @@ Ontologia:
         nome: IDS_1074
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-11"
           bimbr.objeto: "Tomada"
@@ -24435,6 +26603,8 @@ Ontologia:
         nome: IDS_1075
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-11"
           bimbr.objeto: "Tomada"
@@ -24448,6 +26618,8 @@ Ontologia:
         nome: IDS_1076
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-11"
           bimbr.objeto: "Tomada"
@@ -24461,6 +26633,8 @@ Ontologia:
         nome: IDS_1077
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-11"
           bimbr.objeto: "Tomada"
@@ -24474,6 +26648,8 @@ Ontologia:
         nome: IDS_1078
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-11"
           bimbr.objeto: "Tomada"
@@ -24487,6 +26663,8 @@ Ontologia:
         nome: IDS_1079
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-11"
           bimbr.objeto: "Tomada"
@@ -24500,6 +26678,8 @@ Ontologia:
         nome: IDS_1080
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-11"
           bimbr.objeto: "Tomada"
@@ -24513,6 +26693,8 @@ Ontologia:
         nome: IDS_1081
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-11"
           bimbr.objeto: "Tomada"
@@ -24526,6 +26708,8 @@ Ontologia:
         nome: IDS_1082
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-11"
           bimbr.objeto: "Tomada"
@@ -24539,6 +26723,8 @@ Ontologia:
         nome: IDS_1083
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-12"
           bimbr.objeto: "Interruptor"
@@ -24552,6 +26738,8 @@ Ontologia:
         nome: IDS_1084
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-12"
           bimbr.objeto: "Interruptor"
@@ -24565,6 +26753,8 @@ Ontologia:
         nome: IDS_1085
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-12"
           bimbr.objeto: "Interruptor"
@@ -24578,6 +26768,8 @@ Ontologia:
         nome: IDS_1086
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-12"
           bimbr.objeto: "Interruptor"
@@ -24591,6 +26783,8 @@ Ontologia:
         nome: IDS_1087
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-12"
           bimbr.objeto: "Interruptor"
@@ -24604,6 +26798,8 @@ Ontologia:
         nome: IDS_1088
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-12"
           bimbr.objeto: "Interruptor"
@@ -24617,6 +26813,8 @@ Ontologia:
         nome: IDS_1089
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-12"
           bimbr.objeto: "Interruptor"
@@ -24630,6 +26828,8 @@ Ontologia:
         nome: IDS_1090
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-12"
           bimbr.objeto: "Interruptor"
@@ -24643,6 +26843,8 @@ Ontologia:
         nome: IDS_1091
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-13"
           bimbr.objeto: "Luminária"
@@ -24656,6 +26858,8 @@ Ontologia:
         nome: IDS_1092
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-13"
           bimbr.objeto: "Luminária"
@@ -24669,6 +26873,8 @@ Ontologia:
         nome: IDS_1093
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-13"
           bimbr.objeto: "Luminária"
@@ -24682,6 +26888,8 @@ Ontologia:
         nome: IDS_1094
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-13"
           bimbr.objeto: "Luminária"
@@ -24695,6 +26903,8 @@ Ontologia:
         nome: IDS_1095
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-13"
           bimbr.objeto: "Luminária"
@@ -24708,6 +26918,8 @@ Ontologia:
         nome: IDS_1096
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-13"
           bimbr.objeto: "Luminária"
@@ -24721,6 +26933,8 @@ Ontologia:
         nome: IDS_1097
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-13"
           bimbr.objeto: "Luminária"
@@ -24734,6 +26948,8 @@ Ontologia:
         nome: IDS_1098
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-13"
           bimbr.objeto: "Luminária"
@@ -24747,6 +26963,8 @@ Ontologia:
         nome: IDS_1099
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-13"
           bimbr.objeto: "Luminária"
@@ -24760,6 +26978,8 @@ Ontologia:
         nome: IDS_1100
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-14"
           bimbr.objeto: "Equipamento de climatização"
@@ -24773,6 +26993,8 @@ Ontologia:
         nome: IDS_1101
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-14"
           bimbr.objeto: "Equipamento de climatização"
@@ -24786,6 +27008,8 @@ Ontologia:
         nome: IDS_1102
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-14"
           bimbr.objeto: "Equipamento de climatização"
@@ -24799,6 +27023,8 @@ Ontologia:
         nome: IDS_1103
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-14"
           bimbr.objeto: "Equipamento de climatização"
@@ -24812,6 +27038,8 @@ Ontologia:
         nome: IDS_1104
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-14"
           bimbr.objeto: "Equipamento de climatização"
@@ -24825,6 +27053,8 @@ Ontologia:
         nome: IDS_1105
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-14"
           bimbr.objeto: "Equipamento de climatização"
@@ -24838,6 +27068,8 @@ Ontologia:
         nome: IDS_1106
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-14"
           bimbr.objeto: "Equipamento de climatização"
@@ -24851,6 +27083,8 @@ Ontologia:
         nome: IDS_1107
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-14"
           bimbr.objeto: "Equipamento de climatização"
@@ -24864,6 +27098,8 @@ Ontologia:
         nome: IDS_1108
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-15"
           bimbr.objeto: "Duto de ar"
@@ -24877,6 +27113,8 @@ Ontologia:
         nome: IDS_1109
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-15"
           bimbr.objeto: "Duto de ar"
@@ -24890,6 +27128,8 @@ Ontologia:
         nome: IDS_1110
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-15"
           bimbr.objeto: "Duto de ar"
@@ -24903,6 +27143,8 @@ Ontologia:
         nome: IDS_1111
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-15"
           bimbr.objeto: "Duto de ar"
@@ -24916,6 +27158,8 @@ Ontologia:
         nome: IDS_1112
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-15"
           bimbr.objeto: "Duto de ar"
@@ -24929,6 +27173,8 @@ Ontologia:
         nome: IDS_1113
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-15"
           bimbr.objeto: "Duto de ar"
@@ -24942,6 +27188,8 @@ Ontologia:
         nome: IDS_1114
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-15"
           bimbr.objeto: "Duto de ar"
@@ -24955,6 +27203,8 @@ Ontologia:
         nome: IDS_1115
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-15"
           bimbr.objeto: "Duto de ar"
@@ -24968,6 +27218,8 @@ Ontologia:
         nome: IDS_1116
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-15"
           bimbr.objeto: "Duto de ar"
@@ -24981,6 +27233,8 @@ Ontologia:
         nome: IDS_1117
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-16"
           bimbr.objeto: "Difusor / grelha"
@@ -24994,6 +27248,8 @@ Ontologia:
         nome: IDS_1118
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-16"
           bimbr.objeto: "Difusor / grelha"
@@ -25007,6 +27263,8 @@ Ontologia:
         nome: IDS_1119
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-16"
           bimbr.objeto: "Difusor / grelha"
@@ -25020,6 +27278,8 @@ Ontologia:
         nome: IDS_1120
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-16"
           bimbr.objeto: "Difusor / grelha"
@@ -25033,6 +27293,8 @@ Ontologia:
         nome: IDS_1121
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-16"
           bimbr.objeto: "Difusor / grelha"
@@ -25046,6 +27308,8 @@ Ontologia:
         nome: IDS_1122
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-16"
           bimbr.objeto: "Difusor / grelha"
@@ -25059,6 +27323,8 @@ Ontologia:
         nome: IDS_1123
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-16"
           bimbr.objeto: "Difusor / grelha"
@@ -25072,6 +27338,8 @@ Ontologia:
         nome: IDS_1124
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-16"
           bimbr.objeto: "Difusor / grelha"
@@ -25085,6 +27353,8 @@ Ontologia:
         nome: IDS_1125
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-17"
           bimbr.objeto: "Hidrante / extintor"
@@ -25098,6 +27368,8 @@ Ontologia:
         nome: IDS_1126
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-17"
           bimbr.objeto: "Hidrante / extintor"
@@ -25111,6 +27383,8 @@ Ontologia:
         nome: IDS_1127
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-17"
           bimbr.objeto: "Hidrante / extintor"
@@ -25124,6 +27398,8 @@ Ontologia:
         nome: IDS_1128
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-17"
           bimbr.objeto: "Hidrante / extintor"
@@ -25137,6 +27413,8 @@ Ontologia:
         nome: IDS_1129
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-17"
           bimbr.objeto: "Hidrante / extintor"
@@ -25150,6 +27428,8 @@ Ontologia:
         nome: IDS_1130
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-17"
           bimbr.objeto: "Hidrante / extintor"
@@ -25163,6 +27443,8 @@ Ontologia:
         nome: IDS_1131
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-17"
           bimbr.objeto: "Hidrante / extintor"
@@ -25176,6 +27458,8 @@ Ontologia:
         nome: IDS_1132
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-17"
           bimbr.objeto: "Hidrante / extintor"
@@ -25189,6 +27473,8 @@ Ontologia:
         nome: IDS_1133
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-18"
           bimbr.objeto: "Detector / alarme / sinalização de emergência"
@@ -25202,6 +27488,8 @@ Ontologia:
         nome: IDS_1134
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-18"
           bimbr.objeto: "Detector / alarme / sinalização de emergência"
@@ -25215,6 +27503,8 @@ Ontologia:
         nome: IDS_1135
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-18"
           bimbr.objeto: "Detector / alarme / sinalização de emergência"
@@ -25228,6 +27518,8 @@ Ontologia:
         nome: IDS_1136
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-18"
           bimbr.objeto: "Detector / alarme / sinalização de emergência"
@@ -25241,6 +27533,8 @@ Ontologia:
         nome: IDS_1137
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-18"
           bimbr.objeto: "Detector / alarme / sinalização de emergência"
@@ -25254,6 +27548,8 @@ Ontologia:
         nome: IDS_1138
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-18"
           bimbr.objeto: "Detector / alarme / sinalização de emergência"
@@ -25267,6 +27563,8 @@ Ontologia:
         nome: IDS_1139
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-18"
           bimbr.objeto: "Detector / alarme / sinalização de emergência"
@@ -25280,6 +27578,8 @@ Ontologia:
         nome: IDS_1140
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-18"
           bimbr.objeto: "Detector / alarme / sinalização de emergência"
@@ -25293,6 +27593,8 @@ Ontologia:
         nome: IDS_1141
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-19"
           bimbr.objeto: "SPDA (captação, descida, aterramento)"
@@ -25306,6 +27608,8 @@ Ontologia:
         nome: IDS_1142
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-19"
           bimbr.objeto: "SPDA (captação, descida, aterramento)"
@@ -25319,6 +27623,8 @@ Ontologia:
         nome: IDS_1143
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-19"
           bimbr.objeto: "SPDA (captação, descida, aterramento)"
@@ -25332,6 +27638,8 @@ Ontologia:
         nome: IDS_1144
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-19"
           bimbr.objeto: "SPDA (captação, descida, aterramento)"
@@ -25345,6 +27653,8 @@ Ontologia:
         nome: IDS_1145
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-19"
           bimbr.objeto: "SPDA (captação, descida, aterramento)"
@@ -25358,6 +27668,8 @@ Ontologia:
         nome: IDS_1146
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-19"
           bimbr.objeto: "SPDA (captação, descida, aterramento)"
@@ -25371,6 +27683,8 @@ Ontologia:
         nome: IDS_1147
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-19"
           bimbr.objeto: "SPDA (captação, descida, aterramento)"
@@ -25384,6 +27698,8 @@ Ontologia:
         nome: IDS_1148
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-19"
           bimbr.objeto: "SPDA (captação, descida, aterramento)"
@@ -25397,6 +27713,8 @@ Ontologia:
         nome: IDS_1149
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "C-01"
           bimbr.objeto: "Projeto"
@@ -25410,6 +27728,8 @@ Ontologia:
         nome: IDS_1150
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "C-01"
           bimbr.objeto: "Projeto"
@@ -25423,6 +27743,8 @@ Ontologia:
         nome: IDS_1151
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "C-01"
           bimbr.objeto: "Projeto"
@@ -25436,6 +27758,8 @@ Ontologia:
         nome: IDS_1152
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "C-01"
           bimbr.objeto: "Projeto"
@@ -25449,6 +27773,8 @@ Ontologia:
         nome: IDS_1153
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "C-01"
           bimbr.objeto: "Projeto"
@@ -25462,6 +27788,8 @@ Ontologia:
         nome: IDS_1154
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "C-01"
           bimbr.objeto: "Projeto"
@@ -25475,6 +27803,8 @@ Ontologia:
         nome: IDS_1155
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "C-01"
           bimbr.objeto: "Projeto"
@@ -25488,6 +27818,8 @@ Ontologia:
         nome: IDS_1156
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "C-01"
           bimbr.objeto: "Projeto"
@@ -25501,6 +27833,8 @@ Ontologia:
         nome: IDS_1157
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "C-02"
           bimbr.objeto: "Terreno"
@@ -25514,6 +27848,8 @@ Ontologia:
         nome: IDS_1158
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "C-02"
           bimbr.objeto: "Terreno"
@@ -25527,6 +27863,8 @@ Ontologia:
         nome: IDS_1159
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "C-02"
           bimbr.objeto: "Terreno"
@@ -25540,6 +27878,8 @@ Ontologia:
         nome: IDS_1160
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "C-02"
           bimbr.objeto: "Terreno"
@@ -25553,6 +27893,8 @@ Ontologia:
         nome: IDS_1161
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "C-02"
           bimbr.objeto: "Terreno"
@@ -25566,6 +27908,8 @@ Ontologia:
         nome: IDS_1162
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "C-03"
           bimbr.objeto: "Edificação"
@@ -25579,6 +27923,8 @@ Ontologia:
         nome: IDS_1163
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "C-03"
           bimbr.objeto: "Edificação"
@@ -25592,6 +27938,8 @@ Ontologia:
         nome: IDS_1164
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "C-03"
           bimbr.objeto: "Edificação"
@@ -25605,6 +27953,8 @@ Ontologia:
         nome: IDS_1165
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "C-03"
           bimbr.objeto: "Edificação"
@@ -25618,6 +27968,8 @@ Ontologia:
         nome: IDS_1166
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "C-04"
           bimbr.objeto: "Pavimento"
@@ -25631,6 +27983,8 @@ Ontologia:
         nome: IDS_1167
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "C-04"
           bimbr.objeto: "Pavimento"
@@ -25644,6 +27998,8 @@ Ontologia:
         nome: IDS_1168
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "C-05"
           bimbr.objeto: "Ambiente"
@@ -25657,6 +28013,8 @@ Ontologia:
         nome: IDS_1169
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "C-05"
           bimbr.objeto: "Ambiente"
@@ -25670,6 +28028,8 @@ Ontologia:
         nome: IDS_1170
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "C-05"
           bimbr.objeto: "Ambiente"
@@ -25683,6 +28043,8 @@ Ontologia:
         nome: IDS_1171
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "C-05"
           bimbr.objeto: "Ambiente"
@@ -25696,6 +28058,8 @@ Ontologia:
         nome: IDS_1172
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "C-05"
           bimbr.objeto: "Ambiente"
@@ -25709,6 +28073,8 @@ Ontologia:
         nome: IDS_1173
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "C-05"
           bimbr.objeto: "Ambiente"
@@ -25722,6 +28088,8 @@ Ontologia:
         nome: IDS_1174
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "C-05"
           bimbr.objeto: "Ambiente"
@@ -25735,6 +28103,8 @@ Ontologia:
         nome: IDS_1175
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "C-05"
           bimbr.objeto: "Ambiente"
@@ -25748,6 +28118,8 @@ Ontologia:
         nome: IDS_1176
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "C-05"
           bimbr.objeto: "Ambiente"
@@ -25761,6 +28133,8 @@ Ontologia:
         nome: IDS_1177
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-01"
           bimbr.objeto: "Parede de vedação"
@@ -25774,6 +28148,8 @@ Ontologia:
         nome: IDS_1178
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-01"
           bimbr.objeto: "Parede de vedação"
@@ -25787,6 +28163,8 @@ Ontologia:
         nome: IDS_1179
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-01"
           bimbr.objeto: "Parede de vedação"
@@ -25800,6 +28178,8 @@ Ontologia:
         nome: IDS_1180
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-01"
           bimbr.objeto: "Parede de vedação"
@@ -25813,6 +28193,8 @@ Ontologia:
         nome: IDS_1181
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-01"
           bimbr.objeto: "Parede de vedação"
@@ -25826,6 +28208,8 @@ Ontologia:
         nome: IDS_1182
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-01"
           bimbr.objeto: "Parede de vedação"
@@ -25839,6 +28223,8 @@ Ontologia:
         nome: IDS_1183
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-01"
           bimbr.objeto: "Parede de vedação"
@@ -25852,6 +28238,8 @@ Ontologia:
         nome: IDS_1184
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-01"
           bimbr.objeto: "Parede de vedação"
@@ -25865,6 +28253,8 @@ Ontologia:
         nome: IDS_1185
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-01"
           bimbr.objeto: "Parede de vedação"
@@ -25878,6 +28268,8 @@ Ontologia:
         nome: IDS_1186
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-01"
           bimbr.objeto: "Parede de vedação"
@@ -25891,6 +28283,8 @@ Ontologia:
         nome: IDS_1187
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-01"
           bimbr.objeto: "Parede de vedação"
@@ -25904,6 +28298,8 @@ Ontologia:
         nome: IDS_1188
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-01"
           bimbr.objeto: "Parede de vedação"
@@ -25917,6 +28313,8 @@ Ontologia:
         nome: IDS_1189
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-01"
           bimbr.objeto: "Parede de vedação"
@@ -25930,6 +28328,8 @@ Ontologia:
         nome: IDS_1190
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-01"
           bimbr.objeto: "Parede de vedação"
@@ -25943,6 +28343,8 @@ Ontologia:
         nome: IDS_1191
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-01"
           bimbr.objeto: "Parede de vedação"
@@ -25956,6 +28358,8 @@ Ontologia:
         nome: IDS_1192
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-02"
           bimbr.objeto: "Porta"
@@ -25969,6 +28373,8 @@ Ontologia:
         nome: IDS_1193
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-02"
           bimbr.objeto: "Porta"
@@ -25982,6 +28388,8 @@ Ontologia:
         nome: IDS_1194
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-02"
           bimbr.objeto: "Porta"
@@ -25995,6 +28403,8 @@ Ontologia:
         nome: IDS_1195
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-02"
           bimbr.objeto: "Porta"
@@ -26008,6 +28418,8 @@ Ontologia:
         nome: IDS_1196
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-02"
           bimbr.objeto: "Porta"
@@ -26021,6 +28433,8 @@ Ontologia:
         nome: IDS_1197
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-02"
           bimbr.objeto: "Porta"
@@ -26034,6 +28448,8 @@ Ontologia:
         nome: IDS_1198
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-02"
           bimbr.objeto: "Porta"
@@ -26047,6 +28463,8 @@ Ontologia:
         nome: IDS_1199
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-02"
           bimbr.objeto: "Porta"
@@ -26060,6 +28478,8 @@ Ontologia:
         nome: IDS_1200
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-02"
           bimbr.objeto: "Porta"
@@ -26073,6 +28493,8 @@ Ontologia:
         nome: IDS_1201
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-02"
           bimbr.objeto: "Porta"
@@ -26086,6 +28508,8 @@ Ontologia:
         nome: IDS_1202
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-02"
           bimbr.objeto: "Porta"
@@ -26099,6 +28523,8 @@ Ontologia:
         nome: IDS_1203
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-02"
           bimbr.objeto: "Porta"
@@ -26112,6 +28538,8 @@ Ontologia:
         nome: IDS_1204
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-02"
           bimbr.objeto: "Porta"
@@ -26125,6 +28553,8 @@ Ontologia:
         nome: IDS_1205
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-02"
           bimbr.objeto: "Porta"
@@ -26138,6 +28568,8 @@ Ontologia:
         nome: IDS_1206
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-02"
           bimbr.objeto: "Porta"
@@ -26151,6 +28583,8 @@ Ontologia:
         nome: IDS_1207
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-03"
           bimbr.objeto: "Janela"
@@ -26164,6 +28598,8 @@ Ontologia:
         nome: IDS_1208
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-03"
           bimbr.objeto: "Janela"
@@ -26177,6 +28613,8 @@ Ontologia:
         nome: IDS_1209
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-03"
           bimbr.objeto: "Janela"
@@ -26190,6 +28628,8 @@ Ontologia:
         nome: IDS_1210
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-03"
           bimbr.objeto: "Janela"
@@ -26203,6 +28643,8 @@ Ontologia:
         nome: IDS_1211
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-03"
           bimbr.objeto: "Janela"
@@ -26216,6 +28658,8 @@ Ontologia:
         nome: IDS_1212
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-03"
           bimbr.objeto: "Janela"
@@ -26229,6 +28673,8 @@ Ontologia:
         nome: IDS_1213
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-03"
           bimbr.objeto: "Janela"
@@ -26242,6 +28688,8 @@ Ontologia:
         nome: IDS_1214
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-03"
           bimbr.objeto: "Janela"
@@ -26255,6 +28703,8 @@ Ontologia:
         nome: IDS_1215
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-03"
           bimbr.objeto: "Janela"
@@ -26268,6 +28718,8 @@ Ontologia:
         nome: IDS_1216
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-03"
           bimbr.objeto: "Janela"
@@ -26281,6 +28733,8 @@ Ontologia:
         nome: IDS_1217
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-03"
           bimbr.objeto: "Janela"
@@ -26294,6 +28748,8 @@ Ontologia:
         nome: IDS_1218
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-03"
           bimbr.objeto: "Janela"
@@ -26307,6 +28763,8 @@ Ontologia:
         nome: IDS_1219
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-03"
           bimbr.objeto: "Janela"
@@ -26320,6 +28778,8 @@ Ontologia:
         nome: IDS_1220
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-03"
           bimbr.objeto: "Janela"
@@ -26333,6 +28793,8 @@ Ontologia:
         nome: IDS_1221
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-04"
           bimbr.objeto: "Revestimento de piso"
@@ -26346,6 +28808,8 @@ Ontologia:
         nome: IDS_1222
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-04"
           bimbr.objeto: "Revestimento de piso"
@@ -26359,6 +28823,8 @@ Ontologia:
         nome: IDS_1223
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-04"
           bimbr.objeto: "Revestimento de piso"
@@ -26372,6 +28838,8 @@ Ontologia:
         nome: IDS_1224
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-04"
           bimbr.objeto: "Revestimento de piso"
@@ -26385,6 +28853,8 @@ Ontologia:
         nome: IDS_1225
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-04"
           bimbr.objeto: "Revestimento de piso"
@@ -26398,6 +28868,8 @@ Ontologia:
         nome: IDS_1226
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-04"
           bimbr.objeto: "Revestimento de piso"
@@ -26411,6 +28883,8 @@ Ontologia:
         nome: IDS_1227
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-04"
           bimbr.objeto: "Revestimento de piso"
@@ -26424,6 +28898,8 @@ Ontologia:
         nome: IDS_1228
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-04"
           bimbr.objeto: "Revestimento de piso"
@@ -26437,6 +28913,8 @@ Ontologia:
         nome: IDS_1229
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-04"
           bimbr.objeto: "Revestimento de piso"
@@ -26450,6 +28928,8 @@ Ontologia:
         nome: IDS_1230
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-04"
           bimbr.objeto: "Revestimento de piso"
@@ -26463,6 +28943,8 @@ Ontologia:
         nome: IDS_1231
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-04"
           bimbr.objeto: "Revestimento de piso"
@@ -26476,6 +28958,8 @@ Ontologia:
         nome: IDS_1232
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-04"
           bimbr.objeto: "Revestimento de piso"
@@ -26489,6 +28973,8 @@ Ontologia:
         nome: IDS_1233
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-05"
           bimbr.objeto: "Forro"
@@ -26502,6 +28988,8 @@ Ontologia:
         nome: IDS_1234
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-05"
           bimbr.objeto: "Forro"
@@ -26515,6 +29003,8 @@ Ontologia:
         nome: IDS_1235
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-05"
           bimbr.objeto: "Forro"
@@ -26528,6 +29018,8 @@ Ontologia:
         nome: IDS_1236
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-05"
           bimbr.objeto: "Forro"
@@ -26541,6 +29033,8 @@ Ontologia:
         nome: IDS_1237
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-05"
           bimbr.objeto: "Forro"
@@ -26554,6 +29048,8 @@ Ontologia:
         nome: IDS_1238
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-05"
           bimbr.objeto: "Forro"
@@ -26567,6 +29063,8 @@ Ontologia:
         nome: IDS_1239
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-05"
           bimbr.objeto: "Forro"
@@ -26580,6 +29078,8 @@ Ontologia:
         nome: IDS_1240
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-05"
           bimbr.objeto: "Forro"
@@ -26593,6 +29093,8 @@ Ontologia:
         nome: IDS_1241
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-05"
           bimbr.objeto: "Forro"
@@ -26606,6 +29108,8 @@ Ontologia:
         nome: IDS_1242
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-05"
           bimbr.objeto: "Forro"
@@ -26619,6 +29123,8 @@ Ontologia:
         nome: IDS_1243
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-05"
           bimbr.objeto: "Forro"
@@ -26632,6 +29138,8 @@ Ontologia:
         nome: IDS_1244
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-06"
           bimbr.objeto: "Revestimento de parede"
@@ -26645,6 +29153,8 @@ Ontologia:
         nome: IDS_1245
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-06"
           bimbr.objeto: "Revestimento de parede"
@@ -26658,6 +29168,8 @@ Ontologia:
         nome: IDS_1246
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-06"
           bimbr.objeto: "Revestimento de parede"
@@ -26671,6 +29183,8 @@ Ontologia:
         nome: IDS_1247
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-06"
           bimbr.objeto: "Revestimento de parede"
@@ -26684,6 +29198,8 @@ Ontologia:
         nome: IDS_1248
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-06"
           bimbr.objeto: "Revestimento de parede"
@@ -26697,6 +29213,8 @@ Ontologia:
         nome: IDS_1249
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-06"
           bimbr.objeto: "Revestimento de parede"
@@ -26710,6 +29228,8 @@ Ontologia:
         nome: IDS_1250
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-06"
           bimbr.objeto: "Revestimento de parede"
@@ -26723,6 +29243,8 @@ Ontologia:
         nome: IDS_1251
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-06"
           bimbr.objeto: "Revestimento de parede"
@@ -26736,6 +29258,8 @@ Ontologia:
         nome: IDS_1252
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-06"
           bimbr.objeto: "Revestimento de parede"
@@ -26749,6 +29273,8 @@ Ontologia:
         nome: IDS_1253
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-06"
           bimbr.objeto: "Revestimento de parede"
@@ -26762,6 +29288,8 @@ Ontologia:
         nome: IDS_1254
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-06"
           bimbr.objeto: "Revestimento de parede"
@@ -26775,6 +29303,8 @@ Ontologia:
         nome: IDS_1255
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-07"
           bimbr.objeto: "Cobertura / telhado"
@@ -26788,6 +29318,8 @@ Ontologia:
         nome: IDS_1256
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-07"
           bimbr.objeto: "Cobertura / telhado"
@@ -26801,6 +29333,8 @@ Ontologia:
         nome: IDS_1257
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-07"
           bimbr.objeto: "Cobertura / telhado"
@@ -26814,6 +29348,8 @@ Ontologia:
         nome: IDS_1258
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-07"
           bimbr.objeto: "Cobertura / telhado"
@@ -26827,6 +29363,8 @@ Ontologia:
         nome: IDS_1259
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-07"
           bimbr.objeto: "Cobertura / telhado"
@@ -26840,6 +29378,8 @@ Ontologia:
         nome: IDS_1260
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-07"
           bimbr.objeto: "Cobertura / telhado"
@@ -26853,6 +29393,8 @@ Ontologia:
         nome: IDS_1261
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-07"
           bimbr.objeto: "Cobertura / telhado"
@@ -26866,6 +29408,8 @@ Ontologia:
         nome: IDS_1262
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-07"
           bimbr.objeto: "Cobertura / telhado"
@@ -26879,6 +29423,8 @@ Ontologia:
         nome: IDS_1263
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-07"
           bimbr.objeto: "Cobertura / telhado"
@@ -26892,6 +29438,8 @@ Ontologia:
         nome: IDS_1264
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-07"
           bimbr.objeto: "Cobertura / telhado"
@@ -26905,6 +29453,8 @@ Ontologia:
         nome: IDS_1265
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-07"
           bimbr.objeto: "Cobertura / telhado"
@@ -26918,6 +29468,8 @@ Ontologia:
         nome: IDS_1266
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-07"
           bimbr.objeto: "Cobertura / telhado"
@@ -26931,6 +29483,8 @@ Ontologia:
         nome: IDS_1267
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-08"
           bimbr.objeto: "Escada"
@@ -26944,6 +29498,8 @@ Ontologia:
         nome: IDS_1268
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-08"
           bimbr.objeto: "Escada"
@@ -26957,6 +29513,8 @@ Ontologia:
         nome: IDS_1269
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-08"
           bimbr.objeto: "Escada"
@@ -26970,6 +29528,8 @@ Ontologia:
         nome: IDS_1270
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-08"
           bimbr.objeto: "Escada"
@@ -26983,6 +29543,8 @@ Ontologia:
         nome: IDS_1271
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-08"
           bimbr.objeto: "Escada"
@@ -26996,6 +29558,8 @@ Ontologia:
         nome: IDS_1272
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-08"
           bimbr.objeto: "Escada"
@@ -27009,6 +29573,8 @@ Ontologia:
         nome: IDS_1273
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-08"
           bimbr.objeto: "Escada"
@@ -27022,6 +29588,8 @@ Ontologia:
         nome: IDS_1274
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-08"
           bimbr.objeto: "Escada"
@@ -27035,6 +29603,8 @@ Ontologia:
         nome: IDS_1275
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-08"
           bimbr.objeto: "Escada"
@@ -27048,6 +29618,8 @@ Ontologia:
         nome: IDS_1276
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-08"
           bimbr.objeto: "Escada"
@@ -27061,6 +29633,8 @@ Ontologia:
         nome: IDS_1277
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-08"
           bimbr.objeto: "Escada"
@@ -27074,6 +29648,8 @@ Ontologia:
         nome: IDS_1278
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-08"
           bimbr.objeto: "Escada"
@@ -27087,6 +29663,8 @@ Ontologia:
         nome: IDS_1279
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-08"
           bimbr.objeto: "Escada"
@@ -27100,6 +29678,8 @@ Ontologia:
         nome: IDS_1280
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-08"
           bimbr.objeto: "Escada"
@@ -27113,6 +29693,8 @@ Ontologia:
         nome: IDS_1281
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-09"
           bimbr.objeto: "Rampa"
@@ -27126,6 +29708,8 @@ Ontologia:
         nome: IDS_1282
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-09"
           bimbr.objeto: "Rampa"
@@ -27139,6 +29723,8 @@ Ontologia:
         nome: IDS_1283
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-09"
           bimbr.objeto: "Rampa"
@@ -27152,6 +29738,8 @@ Ontologia:
         nome: IDS_1284
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-09"
           bimbr.objeto: "Rampa"
@@ -27165,6 +29753,8 @@ Ontologia:
         nome: IDS_1285
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-09"
           bimbr.objeto: "Rampa"
@@ -27178,6 +29768,8 @@ Ontologia:
         nome: IDS_1286
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-09"
           bimbr.objeto: "Rampa"
@@ -27191,6 +29783,8 @@ Ontologia:
         nome: IDS_1287
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-09"
           bimbr.objeto: "Rampa"
@@ -27204,6 +29798,8 @@ Ontologia:
         nome: IDS_1288
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-09"
           bimbr.objeto: "Rampa"
@@ -27217,6 +29813,8 @@ Ontologia:
         nome: IDS_1289
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-09"
           bimbr.objeto: "Rampa"
@@ -27230,6 +29828,8 @@ Ontologia:
         nome: IDS_1290
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-09"
           bimbr.objeto: "Rampa"
@@ -27243,6 +29843,8 @@ Ontologia:
         nome: IDS_1291
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-09"
           bimbr.objeto: "Rampa"
@@ -27256,6 +29858,8 @@ Ontologia:
         nome: IDS_1292
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-10"
           bimbr.objeto: "Guarda-corpo / corrimão"
@@ -27269,6 +29873,8 @@ Ontologia:
         nome: IDS_1293
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-10"
           bimbr.objeto: "Guarda-corpo / corrimão"
@@ -27282,6 +29888,8 @@ Ontologia:
         nome: IDS_1294
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-10"
           bimbr.objeto: "Guarda-corpo / corrimão"
@@ -27295,6 +29903,8 @@ Ontologia:
         nome: IDS_1295
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-10"
           bimbr.objeto: "Guarda-corpo / corrimão"
@@ -27308,6 +29918,8 @@ Ontologia:
         nome: IDS_1296
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-10"
           bimbr.objeto: "Guarda-corpo / corrimão"
@@ -27321,6 +29933,8 @@ Ontologia:
         nome: IDS_1297
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-10"
           bimbr.objeto: "Guarda-corpo / corrimão"
@@ -27334,6 +29948,8 @@ Ontologia:
         nome: IDS_1298
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-10"
           bimbr.objeto: "Guarda-corpo / corrimão"
@@ -27347,6 +29963,8 @@ Ontologia:
         nome: IDS_1299
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-10"
           bimbr.objeto: "Guarda-corpo / corrimão"
@@ -27360,6 +29978,8 @@ Ontologia:
         nome: IDS_1300
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-10"
           bimbr.objeto: "Guarda-corpo / corrimão"
@@ -27373,6 +29993,8 @@ Ontologia:
         nome: IDS_1301
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-10"
           bimbr.objeto: "Guarda-corpo / corrimão"
@@ -27386,6 +30008,8 @@ Ontologia:
         nome: IDS_1302
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-10"
           bimbr.objeto: "Guarda-corpo / corrimão"
@@ -27399,6 +30023,8 @@ Ontologia:
         nome: IDS_1303
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-11"
           bimbr.objeto: "Aparelho sanitário"
@@ -27412,6 +30038,8 @@ Ontologia:
         nome: IDS_1304
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-11"
           bimbr.objeto: "Aparelho sanitário"
@@ -27425,6 +30053,8 @@ Ontologia:
         nome: IDS_1305
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-11"
           bimbr.objeto: "Aparelho sanitário"
@@ -27438,6 +30068,8 @@ Ontologia:
         nome: IDS_1306
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-11"
           bimbr.objeto: "Aparelho sanitário"
@@ -27451,6 +30083,8 @@ Ontologia:
         nome: IDS_1307
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-11"
           bimbr.objeto: "Aparelho sanitário"
@@ -27464,6 +30098,8 @@ Ontologia:
         nome: IDS_1308
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-11"
           bimbr.objeto: "Aparelho sanitário"
@@ -27477,6 +30113,8 @@ Ontologia:
         nome: IDS_1309
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-11"
           bimbr.objeto: "Aparelho sanitário"
@@ -27490,6 +30128,8 @@ Ontologia:
         nome: IDS_1310
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-11"
           bimbr.objeto: "Aparelho sanitário"
@@ -27503,6 +30143,8 @@ Ontologia:
         nome: IDS_1311
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-11"
           bimbr.objeto: "Aparelho sanitário"
@@ -27516,6 +30158,8 @@ Ontologia:
         nome: IDS_1312
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-11"
           bimbr.objeto: "Aparelho sanitário"
@@ -27529,6 +30173,8 @@ Ontologia:
         nome: IDS_1313
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-01"
           bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
@@ -27542,6 +30188,8 @@ Ontologia:
         nome: IDS_1314
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-01"
           bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
@@ -27555,6 +30203,8 @@ Ontologia:
         nome: IDS_1315
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-01"
           bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
@@ -27568,6 +30218,8 @@ Ontologia:
         nome: IDS_1316
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-01"
           bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
@@ -27581,6 +30233,8 @@ Ontologia:
         nome: IDS_1317
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-01"
           bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
@@ -27594,6 +30248,8 @@ Ontologia:
         nome: IDS_1318
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-01"
           bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
@@ -27607,6 +30263,8 @@ Ontologia:
         nome: IDS_1319
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-01"
           bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
@@ -27620,6 +30278,8 @@ Ontologia:
         nome: IDS_1320
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-01"
           bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
@@ -27633,6 +30293,8 @@ Ontologia:
         nome: IDS_1321
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-01"
           bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
@@ -27646,6 +30308,8 @@ Ontologia:
         nome: IDS_1322
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-01"
           bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
@@ -27659,6 +30323,8 @@ Ontologia:
         nome: IDS_1323
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-01"
           bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
@@ -27672,6 +30338,8 @@ Ontologia:
         nome: IDS_1324
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-01"
           bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
@@ -27685,6 +30353,8 @@ Ontologia:
         nome: IDS_1325
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-02"
           bimbr.objeto: "Estaca"
@@ -27698,6 +30368,8 @@ Ontologia:
         nome: IDS_1326
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-02"
           bimbr.objeto: "Estaca"
@@ -27711,6 +30383,8 @@ Ontologia:
         nome: IDS_1327
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-02"
           bimbr.objeto: "Estaca"
@@ -27724,6 +30398,8 @@ Ontologia:
         nome: IDS_1328
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-02"
           bimbr.objeto: "Estaca"
@@ -27737,6 +30413,8 @@ Ontologia:
         nome: IDS_1329
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-02"
           bimbr.objeto: "Estaca"
@@ -27750,6 +30428,8 @@ Ontologia:
         nome: IDS_1330
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-02"
           bimbr.objeto: "Estaca"
@@ -27763,6 +30443,8 @@ Ontologia:
         nome: IDS_1331
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-02"
           bimbr.objeto: "Estaca"
@@ -27776,6 +30458,8 @@ Ontologia:
         nome: IDS_1332
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-02"
           bimbr.objeto: "Estaca"
@@ -27789,6 +30473,8 @@ Ontologia:
         nome: IDS_1333
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-02"
           bimbr.objeto: "Estaca"
@@ -27802,6 +30488,8 @@ Ontologia:
         nome: IDS_1334
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-02"
           bimbr.objeto: "Estaca"
@@ -27815,6 +30503,8 @@ Ontologia:
         nome: IDS_1335
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-02"
           bimbr.objeto: "Estaca"
@@ -27828,6 +30518,8 @@ Ontologia:
         nome: IDS_1336
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-02"
           bimbr.objeto: "Estaca"
@@ -27841,6 +30533,8 @@ Ontologia:
         nome: IDS_1337
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-03"
           bimbr.objeto: "Pilar"
@@ -27854,6 +30548,8 @@ Ontologia:
         nome: IDS_1338
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-03"
           bimbr.objeto: "Pilar"
@@ -27867,6 +30563,8 @@ Ontologia:
         nome: IDS_1339
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-03"
           bimbr.objeto: "Pilar"
@@ -27880,6 +30578,8 @@ Ontologia:
         nome: IDS_1340
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-03"
           bimbr.objeto: "Pilar"
@@ -27893,6 +30593,8 @@ Ontologia:
         nome: IDS_1341
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-03"
           bimbr.objeto: "Pilar"
@@ -27906,6 +30608,8 @@ Ontologia:
         nome: IDS_1342
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-03"
           bimbr.objeto: "Pilar"
@@ -27919,6 +30623,8 @@ Ontologia:
         nome: IDS_1343
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-03"
           bimbr.objeto: "Pilar"
@@ -27932,6 +30638,8 @@ Ontologia:
         nome: IDS_1344
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-03"
           bimbr.objeto: "Pilar"
@@ -27945,6 +30653,8 @@ Ontologia:
         nome: IDS_1345
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-03"
           bimbr.objeto: "Pilar"
@@ -27958,6 +30668,8 @@ Ontologia:
         nome: IDS_1346
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-03"
           bimbr.objeto: "Pilar"
@@ -27971,6 +30683,8 @@ Ontologia:
         nome: IDS_1347
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-03"
           bimbr.objeto: "Pilar"
@@ -27984,6 +30698,8 @@ Ontologia:
         nome: IDS_1348
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-03"
           bimbr.objeto: "Pilar"
@@ -27997,6 +30713,8 @@ Ontologia:
         nome: IDS_1349
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-03"
           bimbr.objeto: "Pilar"
@@ -28010,6 +30728,8 @@ Ontologia:
         nome: IDS_1350
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-03"
           bimbr.objeto: "Pilar"
@@ -28023,6 +30743,8 @@ Ontologia:
         nome: IDS_1351
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-03"
           bimbr.objeto: "Pilar"
@@ -28036,6 +30758,8 @@ Ontologia:
         nome: IDS_1352
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-04"
           bimbr.objeto: "Viga"
@@ -28049,6 +30773,8 @@ Ontologia:
         nome: IDS_1353
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-04"
           bimbr.objeto: "Viga"
@@ -28062,6 +30788,8 @@ Ontologia:
         nome: IDS_1354
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-04"
           bimbr.objeto: "Viga"
@@ -28075,6 +30803,8 @@ Ontologia:
         nome: IDS_1355
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-04"
           bimbr.objeto: "Viga"
@@ -28088,6 +30818,8 @@ Ontologia:
         nome: IDS_1356
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-04"
           bimbr.objeto: "Viga"
@@ -28101,6 +30833,8 @@ Ontologia:
         nome: IDS_1357
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-04"
           bimbr.objeto: "Viga"
@@ -28114,6 +30848,8 @@ Ontologia:
         nome: IDS_1358
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-04"
           bimbr.objeto: "Viga"
@@ -28127,6 +30863,8 @@ Ontologia:
         nome: IDS_1359
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-04"
           bimbr.objeto: "Viga"
@@ -28140,6 +30878,8 @@ Ontologia:
         nome: IDS_1360
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-04"
           bimbr.objeto: "Viga"
@@ -28153,6 +30893,8 @@ Ontologia:
         nome: IDS_1361
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-04"
           bimbr.objeto: "Viga"
@@ -28166,6 +30908,8 @@ Ontologia:
         nome: IDS_1362
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-04"
           bimbr.objeto: "Viga"
@@ -28179,6 +30923,8 @@ Ontologia:
         nome: IDS_1363
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-04"
           bimbr.objeto: "Viga"
@@ -28192,6 +30938,8 @@ Ontologia:
         nome: IDS_1364
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-04"
           bimbr.objeto: "Viga"
@@ -28205,6 +30953,8 @@ Ontologia:
         nome: IDS_1365
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-04"
           bimbr.objeto: "Viga"
@@ -28218,6 +30968,8 @@ Ontologia:
         nome: IDS_1366
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-04"
           bimbr.objeto: "Viga"
@@ -28231,6 +30983,8 @@ Ontologia:
         nome: IDS_1367
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-05"
           bimbr.objeto: "Laje"
@@ -28244,6 +30998,8 @@ Ontologia:
         nome: IDS_1368
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-05"
           bimbr.objeto: "Laje"
@@ -28257,6 +31013,8 @@ Ontologia:
         nome: IDS_1369
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-05"
           bimbr.objeto: "Laje"
@@ -28270,6 +31028,8 @@ Ontologia:
         nome: IDS_1370
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-05"
           bimbr.objeto: "Laje"
@@ -28283,6 +31043,8 @@ Ontologia:
         nome: IDS_1371
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-05"
           bimbr.objeto: "Laje"
@@ -28296,6 +31058,8 @@ Ontologia:
         nome: IDS_1372
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-05"
           bimbr.objeto: "Laje"
@@ -28309,6 +31073,8 @@ Ontologia:
         nome: IDS_1373
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-05"
           bimbr.objeto: "Laje"
@@ -28322,6 +31088,8 @@ Ontologia:
         nome: IDS_1374
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-05"
           bimbr.objeto: "Laje"
@@ -28335,6 +31103,8 @@ Ontologia:
         nome: IDS_1375
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-05"
           bimbr.objeto: "Laje"
@@ -28348,6 +31118,8 @@ Ontologia:
         nome: IDS_1376
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-05"
           bimbr.objeto: "Laje"
@@ -28361,6 +31133,8 @@ Ontologia:
         nome: IDS_1377
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-05"
           bimbr.objeto: "Laje"
@@ -28374,6 +31148,8 @@ Ontologia:
         nome: IDS_1378
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-05"
           bimbr.objeto: "Laje"
@@ -28387,6 +31163,8 @@ Ontologia:
         nome: IDS_1379
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-05"
           bimbr.objeto: "Laje"
@@ -28400,6 +31178,8 @@ Ontologia:
         nome: IDS_1380
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-05"
           bimbr.objeto: "Laje"
@@ -28413,6 +31193,8 @@ Ontologia:
         nome: IDS_1381
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-05"
           bimbr.objeto: "Laje"
@@ -28426,6 +31208,8 @@ Ontologia:
         nome: IDS_1382
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-06"
           bimbr.objeto: "Parede estrutural"
@@ -28439,6 +31223,8 @@ Ontologia:
         nome: IDS_1383
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-06"
           bimbr.objeto: "Parede estrutural"
@@ -28452,6 +31238,8 @@ Ontologia:
         nome: IDS_1384
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-06"
           bimbr.objeto: "Parede estrutural"
@@ -28465,6 +31253,8 @@ Ontologia:
         nome: IDS_1385
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-06"
           bimbr.objeto: "Parede estrutural"
@@ -28478,6 +31268,8 @@ Ontologia:
         nome: IDS_1386
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-06"
           bimbr.objeto: "Parede estrutural"
@@ -28491,6 +31283,8 @@ Ontologia:
         nome: IDS_1387
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-06"
           bimbr.objeto: "Parede estrutural"
@@ -28504,6 +31298,8 @@ Ontologia:
         nome: IDS_1388
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-06"
           bimbr.objeto: "Parede estrutural"
@@ -28517,6 +31313,8 @@ Ontologia:
         nome: IDS_1389
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-06"
           bimbr.objeto: "Parede estrutural"
@@ -28530,6 +31328,8 @@ Ontologia:
         nome: IDS_1390
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-06"
           bimbr.objeto: "Parede estrutural"
@@ -28543,6 +31343,8 @@ Ontologia:
         nome: IDS_1391
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-06"
           bimbr.objeto: "Parede estrutural"
@@ -28556,6 +31358,8 @@ Ontologia:
         nome: IDS_1392
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-06"
           bimbr.objeto: "Parede estrutural"
@@ -28569,6 +31373,8 @@ Ontologia:
         nome: IDS_1393
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-06"
           bimbr.objeto: "Parede estrutural"
@@ -28582,6 +31388,8 @@ Ontologia:
         nome: IDS_1394
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-07"
           bimbr.objeto: "Armadura"
@@ -28595,6 +31403,8 @@ Ontologia:
         nome: IDS_1395
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-07"
           bimbr.objeto: "Armadura"
@@ -28608,6 +31418,8 @@ Ontologia:
         nome: IDS_1396
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-07"
           bimbr.objeto: "Armadura"
@@ -28621,6 +31433,8 @@ Ontologia:
         nome: IDS_1397
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-07"
           bimbr.objeto: "Armadura"
@@ -28634,6 +31448,8 @@ Ontologia:
         nome: IDS_1398
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-07"
           bimbr.objeto: "Armadura"
@@ -28647,6 +31463,8 @@ Ontologia:
         nome: IDS_1399
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-07"
           bimbr.objeto: "Armadura"
@@ -28660,6 +31478,8 @@ Ontologia:
         nome: IDS_1400
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-07"
           bimbr.objeto: "Armadura"
@@ -28673,6 +31493,8 @@ Ontologia:
         nome: IDS_1401
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-07"
           bimbr.objeto: "Armadura"
@@ -28686,6 +31508,8 @@ Ontologia:
         nome: IDS_1402
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-07"
           bimbr.objeto: "Armadura"
@@ -28699,6 +31523,8 @@ Ontologia:
         nome: IDS_1403
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-07"
           bimbr.objeto: "Armadura"
@@ -28712,6 +31538,8 @@ Ontologia:
         nome: IDS_1404
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-01"
           bimbr.objeto: "Tubulação de água"
@@ -28725,6 +31553,8 @@ Ontologia:
         nome: IDS_1405
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-01"
           bimbr.objeto: "Tubulação de água"
@@ -28738,6 +31568,8 @@ Ontologia:
         nome: IDS_1406
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-01"
           bimbr.objeto: "Tubulação de água"
@@ -28751,6 +31583,8 @@ Ontologia:
         nome: IDS_1407
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-01"
           bimbr.objeto: "Tubulação de água"
@@ -28764,6 +31598,8 @@ Ontologia:
         nome: IDS_1408
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-01"
           bimbr.objeto: "Tubulação de água"
@@ -28777,6 +31613,8 @@ Ontologia:
         nome: IDS_1409
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-01"
           bimbr.objeto: "Tubulação de água"
@@ -28790,6 +31628,8 @@ Ontologia:
         nome: IDS_1410
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-01"
           bimbr.objeto: "Tubulação de água"
@@ -28803,6 +31643,8 @@ Ontologia:
         nome: IDS_1411
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-01"
           bimbr.objeto: "Tubulação de água"
@@ -28816,6 +31658,8 @@ Ontologia:
         nome: IDS_1412
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-01"
           bimbr.objeto: "Tubulação de água"
@@ -28829,6 +31673,8 @@ Ontologia:
         nome: IDS_1413
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-01"
           bimbr.objeto: "Tubulação de água"
@@ -28842,6 +31688,8 @@ Ontologia:
         nome: IDS_1414
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-01"
           bimbr.objeto: "Tubulação de água"
@@ -28855,6 +31703,8 @@ Ontologia:
         nome: IDS_1415
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-01"
           bimbr.objeto: "Tubulação de água"
@@ -28868,6 +31718,8 @@ Ontologia:
         nome: IDS_1416
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-01"
           bimbr.objeto: "Tubulação de água"
@@ -28881,6 +31733,8 @@ Ontologia:
         nome: IDS_1417
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-02"
           bimbr.objeto: "Conexão hidráulica"
@@ -28894,6 +31748,8 @@ Ontologia:
         nome: IDS_1418
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-02"
           bimbr.objeto: "Conexão hidráulica"
@@ -28907,6 +31763,8 @@ Ontologia:
         nome: IDS_1419
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-02"
           bimbr.objeto: "Conexão hidráulica"
@@ -28920,6 +31778,8 @@ Ontologia:
         nome: IDS_1420
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-02"
           bimbr.objeto: "Conexão hidráulica"
@@ -28933,6 +31793,8 @@ Ontologia:
         nome: IDS_1421
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-02"
           bimbr.objeto: "Conexão hidráulica"
@@ -28946,6 +31808,8 @@ Ontologia:
         nome: IDS_1422
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-02"
           bimbr.objeto: "Conexão hidráulica"
@@ -28959,6 +31823,8 @@ Ontologia:
         nome: IDS_1423
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-02"
           bimbr.objeto: "Conexão hidráulica"
@@ -28972,6 +31838,8 @@ Ontologia:
         nome: IDS_1424
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-02"
           bimbr.objeto: "Conexão hidráulica"
@@ -28985,6 +31853,8 @@ Ontologia:
         nome: IDS_1425
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-02"
           bimbr.objeto: "Conexão hidráulica"
@@ -28998,6 +31868,8 @@ Ontologia:
         nome: IDS_1426
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-02"
           bimbr.objeto: "Conexão hidráulica"
@@ -29011,6 +31883,8 @@ Ontologia:
         nome: IDS_1427
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-03"
           bimbr.objeto: "Registro / válvula"
@@ -29024,6 +31898,8 @@ Ontologia:
         nome: IDS_1428
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-03"
           bimbr.objeto: "Registro / válvula"
@@ -29037,6 +31913,8 @@ Ontologia:
         nome: IDS_1429
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-03"
           bimbr.objeto: "Registro / válvula"
@@ -29050,6 +31928,8 @@ Ontologia:
         nome: IDS_1430
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-03"
           bimbr.objeto: "Registro / válvula"
@@ -29063,6 +31943,8 @@ Ontologia:
         nome: IDS_1431
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-03"
           bimbr.objeto: "Registro / válvula"
@@ -29076,6 +31958,8 @@ Ontologia:
         nome: IDS_1432
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-03"
           bimbr.objeto: "Registro / válvula"
@@ -29089,6 +31973,8 @@ Ontologia:
         nome: IDS_1433
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-03"
           bimbr.objeto: "Registro / válvula"
@@ -29102,6 +31988,8 @@ Ontologia:
         nome: IDS_1434
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-03"
           bimbr.objeto: "Registro / válvula"
@@ -29115,6 +32003,8 @@ Ontologia:
         nome: IDS_1435
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-03"
           bimbr.objeto: "Registro / válvula"
@@ -29128,6 +32018,8 @@ Ontologia:
         nome: IDS_1436
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-03"
           bimbr.objeto: "Registro / válvula"
@@ -29141,6 +32033,8 @@ Ontologia:
         nome: IDS_1437
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-04"
           bimbr.objeto: "Reservatório"
@@ -29154,6 +32048,8 @@ Ontologia:
         nome: IDS_1438
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-04"
           bimbr.objeto: "Reservatório"
@@ -29167,6 +32063,8 @@ Ontologia:
         nome: IDS_1439
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-04"
           bimbr.objeto: "Reservatório"
@@ -29180,6 +32078,8 @@ Ontologia:
         nome: IDS_1440
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-04"
           bimbr.objeto: "Reservatório"
@@ -29193,6 +32093,8 @@ Ontologia:
         nome: IDS_1441
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-04"
           bimbr.objeto: "Reservatório"
@@ -29206,6 +32108,8 @@ Ontologia:
         nome: IDS_1442
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-04"
           bimbr.objeto: "Reservatório"
@@ -29219,6 +32123,8 @@ Ontologia:
         nome: IDS_1443
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-04"
           bimbr.objeto: "Reservatório"
@@ -29232,6 +32138,8 @@ Ontologia:
         nome: IDS_1444
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-04"
           bimbr.objeto: "Reservatório"
@@ -29245,6 +32153,8 @@ Ontologia:
         nome: IDS_1445
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-04"
           bimbr.objeto: "Reservatório"
@@ -29258,6 +32168,8 @@ Ontologia:
         nome: IDS_1446
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-04"
           bimbr.objeto: "Reservatório"
@@ -29271,6 +32183,8 @@ Ontologia:
         nome: IDS_1447
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-05"
           bimbr.objeto: "Tubulação de esgoto / pluvial"
@@ -29284,6 +32198,8 @@ Ontologia:
         nome: IDS_1448
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-05"
           bimbr.objeto: "Tubulação de esgoto / pluvial"
@@ -29297,6 +32213,8 @@ Ontologia:
         nome: IDS_1449
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-05"
           bimbr.objeto: "Tubulação de esgoto / pluvial"
@@ -29310,6 +32228,8 @@ Ontologia:
         nome: IDS_1450
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-05"
           bimbr.objeto: "Tubulação de esgoto / pluvial"
@@ -29323,6 +32243,8 @@ Ontologia:
         nome: IDS_1451
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-05"
           bimbr.objeto: "Tubulação de esgoto / pluvial"
@@ -29336,6 +32258,8 @@ Ontologia:
         nome: IDS_1452
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-05"
           bimbr.objeto: "Tubulação de esgoto / pluvial"
@@ -29349,6 +32273,8 @@ Ontologia:
         nome: IDS_1453
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-05"
           bimbr.objeto: "Tubulação de esgoto / pluvial"
@@ -29362,6 +32288,8 @@ Ontologia:
         nome: IDS_1454
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-05"
           bimbr.objeto: "Tubulação de esgoto / pluvial"
@@ -29375,6 +32303,8 @@ Ontologia:
         nome: IDS_1455
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-05"
           bimbr.objeto: "Tubulação de esgoto / pluvial"
@@ -29388,6 +32318,8 @@ Ontologia:
         nome: IDS_1456
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-05"
           bimbr.objeto: "Tubulação de esgoto / pluvial"
@@ -29401,6 +32333,8 @@ Ontologia:
         nome: IDS_1457
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-05"
           bimbr.objeto: "Tubulação de esgoto / pluvial"
@@ -29414,6 +32348,8 @@ Ontologia:
         nome: IDS_1458
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-05"
           bimbr.objeto: "Tubulação de esgoto / pluvial"
@@ -29427,6 +32363,8 @@ Ontologia:
         nome: IDS_1459
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-06"
           bimbr.objeto: "Caixa de inspeção / gordura / passagem"
@@ -29440,6 +32378,8 @@ Ontologia:
         nome: IDS_1460
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-06"
           bimbr.objeto: "Caixa de inspeção / gordura / passagem"
@@ -29453,6 +32393,8 @@ Ontologia:
         nome: IDS_1461
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-06"
           bimbr.objeto: "Caixa de inspeção / gordura / passagem"
@@ -29466,6 +32408,8 @@ Ontologia:
         nome: IDS_1462
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-06"
           bimbr.objeto: "Caixa de inspeção / gordura / passagem"
@@ -29479,6 +32423,8 @@ Ontologia:
         nome: IDS_1463
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-06"
           bimbr.objeto: "Caixa de inspeção / gordura / passagem"
@@ -29492,6 +32438,8 @@ Ontologia:
         nome: IDS_1464
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-06"
           bimbr.objeto: "Caixa de inspeção / gordura / passagem"
@@ -29505,6 +32453,8 @@ Ontologia:
         nome: IDS_1465
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-06"
           bimbr.objeto: "Caixa de inspeção / gordura / passagem"
@@ -29518,6 +32468,8 @@ Ontologia:
         nome: IDS_1466
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-06"
           bimbr.objeto: "Caixa de inspeção / gordura / passagem"
@@ -29531,6 +32483,8 @@ Ontologia:
         nome: IDS_1467
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-06"
           bimbr.objeto: "Caixa de inspeção / gordura / passagem"
@@ -29544,6 +32498,8 @@ Ontologia:
         nome: IDS_1468
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-06"
           bimbr.objeto: "Caixa de inspeção / gordura / passagem"
@@ -29557,6 +32513,8 @@ Ontologia:
         nome: IDS_1469
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-07"
           bimbr.objeto: "Quadro de distribuição"
@@ -29570,6 +32528,8 @@ Ontologia:
         nome: IDS_1470
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-07"
           bimbr.objeto: "Quadro de distribuição"
@@ -29583,6 +32543,8 @@ Ontologia:
         nome: IDS_1471
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-07"
           bimbr.objeto: "Quadro de distribuição"
@@ -29596,6 +32558,8 @@ Ontologia:
         nome: IDS_1472
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-07"
           bimbr.objeto: "Quadro de distribuição"
@@ -29609,6 +32573,8 @@ Ontologia:
         nome: IDS_1473
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-07"
           bimbr.objeto: "Quadro de distribuição"
@@ -29622,6 +32588,8 @@ Ontologia:
         nome: IDS_1474
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-07"
           bimbr.objeto: "Quadro de distribuição"
@@ -29635,6 +32603,8 @@ Ontologia:
         nome: IDS_1475
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-07"
           bimbr.objeto: "Quadro de distribuição"
@@ -29648,6 +32618,8 @@ Ontologia:
         nome: IDS_1476
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-07"
           bimbr.objeto: "Quadro de distribuição"
@@ -29661,6 +32633,8 @@ Ontologia:
         nome: IDS_1477
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-07"
           bimbr.objeto: "Quadro de distribuição"
@@ -29674,6 +32648,8 @@ Ontologia:
         nome: IDS_1478
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-07"
           bimbr.objeto: "Quadro de distribuição"
@@ -29687,6 +32663,8 @@ Ontologia:
         nome: IDS_1479
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-07"
           bimbr.objeto: "Quadro de distribuição"
@@ -29700,6 +32678,8 @@ Ontologia:
         nome: IDS_1480
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-08"
           bimbr.objeto: "Disjuntor / dispositivo de proteção"
@@ -29713,6 +32693,8 @@ Ontologia:
         nome: IDS_1481
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-08"
           bimbr.objeto: "Disjuntor / dispositivo de proteção"
@@ -29726,6 +32708,8 @@ Ontologia:
         nome: IDS_1482
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-08"
           bimbr.objeto: "Disjuntor / dispositivo de proteção"
@@ -29739,6 +32723,8 @@ Ontologia:
         nome: IDS_1483
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-08"
           bimbr.objeto: "Disjuntor / dispositivo de proteção"
@@ -29752,6 +32738,8 @@ Ontologia:
         nome: IDS_1484
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-08"
           bimbr.objeto: "Disjuntor / dispositivo de proteção"
@@ -29765,6 +32753,8 @@ Ontologia:
         nome: IDS_1485
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-08"
           bimbr.objeto: "Disjuntor / dispositivo de proteção"
@@ -29778,6 +32768,8 @@ Ontologia:
         nome: IDS_1486
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-08"
           bimbr.objeto: "Disjuntor / dispositivo de proteção"
@@ -29791,6 +32783,8 @@ Ontologia:
         nome: IDS_1487
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-08"
           bimbr.objeto: "Disjuntor / dispositivo de proteção"
@@ -29804,6 +32798,8 @@ Ontologia:
         nome: IDS_1488
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-08"
           bimbr.objeto: "Disjuntor / dispositivo de proteção"
@@ -29817,6 +32813,8 @@ Ontologia:
         nome: IDS_1489
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-08"
           bimbr.objeto: "Disjuntor / dispositivo de proteção"
@@ -29830,6 +32828,8 @@ Ontologia:
         nome: IDS_1490
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-09"
           bimbr.objeto: "Eletroduto / eletrocalha"
@@ -29843,6 +32843,8 @@ Ontologia:
         nome: IDS_1491
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-09"
           bimbr.objeto: "Eletroduto / eletrocalha"
@@ -29856,6 +32858,8 @@ Ontologia:
         nome: IDS_1492
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-09"
           bimbr.objeto: "Eletroduto / eletrocalha"
@@ -29869,6 +32873,8 @@ Ontologia:
         nome: IDS_1493
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-09"
           bimbr.objeto: "Eletroduto / eletrocalha"
@@ -29882,6 +32888,8 @@ Ontologia:
         nome: IDS_1494
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-09"
           bimbr.objeto: "Eletroduto / eletrocalha"
@@ -29895,6 +32903,8 @@ Ontologia:
         nome: IDS_1495
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-09"
           bimbr.objeto: "Eletroduto / eletrocalha"
@@ -29908,6 +32918,8 @@ Ontologia:
         nome: IDS_1496
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-09"
           bimbr.objeto: "Eletroduto / eletrocalha"
@@ -29921,6 +32933,8 @@ Ontologia:
         nome: IDS_1497
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-09"
           bimbr.objeto: "Eletroduto / eletrocalha"
@@ -29934,6 +32948,8 @@ Ontologia:
         nome: IDS_1498
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-09"
           bimbr.objeto: "Eletroduto / eletrocalha"
@@ -29947,6 +32963,8 @@ Ontologia:
         nome: IDS_1499
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-09"
           bimbr.objeto: "Eletroduto / eletrocalha"
@@ -29960,6 +32978,8 @@ Ontologia:
         nome: IDS_1500
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-09"
           bimbr.objeto: "Eletroduto / eletrocalha"
@@ -29973,6 +32993,8 @@ Ontologia:
         nome: IDS_1501
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-10"
           bimbr.objeto: "Circuito / condutor"
@@ -29986,6 +33008,8 @@ Ontologia:
         nome: IDS_1502
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-10"
           bimbr.objeto: "Circuito / condutor"
@@ -29999,6 +33023,8 @@ Ontologia:
         nome: IDS_1503
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-10"
           bimbr.objeto: "Circuito / condutor"
@@ -30012,6 +33038,8 @@ Ontologia:
         nome: IDS_1504
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-10"
           bimbr.objeto: "Circuito / condutor"
@@ -30025,6 +33053,8 @@ Ontologia:
         nome: IDS_1505
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-10"
           bimbr.objeto: "Circuito / condutor"
@@ -30038,6 +33068,8 @@ Ontologia:
         nome: IDS_1506
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-10"
           bimbr.objeto: "Circuito / condutor"
@@ -30051,6 +33083,8 @@ Ontologia:
         nome: IDS_1507
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-10"
           bimbr.objeto: "Circuito / condutor"
@@ -30064,6 +33098,8 @@ Ontologia:
         nome: IDS_1508
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-10"
           bimbr.objeto: "Circuito / condutor"
@@ -30077,6 +33113,8 @@ Ontologia:
         nome: IDS_1509
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-10"
           bimbr.objeto: "Circuito / condutor"
@@ -30090,6 +33128,8 @@ Ontologia:
         nome: IDS_1510
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-10"
           bimbr.objeto: "Circuito / condutor"
@@ -30103,6 +33143,8 @@ Ontologia:
         nome: IDS_1511
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-11"
           bimbr.objeto: "Tomada"
@@ -30116,6 +33158,8 @@ Ontologia:
         nome: IDS_1512
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-11"
           bimbr.objeto: "Tomada"
@@ -30129,6 +33173,8 @@ Ontologia:
         nome: IDS_1513
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-11"
           bimbr.objeto: "Tomada"
@@ -30142,6 +33188,8 @@ Ontologia:
         nome: IDS_1514
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-11"
           bimbr.objeto: "Tomada"
@@ -30155,6 +33203,8 @@ Ontologia:
         nome: IDS_1515
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-11"
           bimbr.objeto: "Tomada"
@@ -30168,6 +33218,8 @@ Ontologia:
         nome: IDS_1516
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-11"
           bimbr.objeto: "Tomada"
@@ -30181,6 +33233,8 @@ Ontologia:
         nome: IDS_1517
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-11"
           bimbr.objeto: "Tomada"
@@ -30194,6 +33248,8 @@ Ontologia:
         nome: IDS_1518
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-11"
           bimbr.objeto: "Tomada"
@@ -30207,6 +33263,8 @@ Ontologia:
         nome: IDS_1519
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-11"
           bimbr.objeto: "Tomada"
@@ -30220,6 +33278,8 @@ Ontologia:
         nome: IDS_1520
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-11"
           bimbr.objeto: "Tomada"
@@ -30233,6 +33293,8 @@ Ontologia:
         nome: IDS_1521
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-11"
           bimbr.objeto: "Tomada"
@@ -30246,6 +33308,8 @@ Ontologia:
         nome: IDS_1522
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-12"
           bimbr.objeto: "Interruptor"
@@ -30259,6 +33323,8 @@ Ontologia:
         nome: IDS_1523
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-12"
           bimbr.objeto: "Interruptor"
@@ -30272,6 +33338,8 @@ Ontologia:
         nome: IDS_1524
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-12"
           bimbr.objeto: "Interruptor"
@@ -30285,6 +33353,8 @@ Ontologia:
         nome: IDS_1525
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-12"
           bimbr.objeto: "Interruptor"
@@ -30298,6 +33368,8 @@ Ontologia:
         nome: IDS_1526
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-12"
           bimbr.objeto: "Interruptor"
@@ -30311,6 +33383,8 @@ Ontologia:
         nome: IDS_1527
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-12"
           bimbr.objeto: "Interruptor"
@@ -30324,6 +33398,8 @@ Ontologia:
         nome: IDS_1528
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-12"
           bimbr.objeto: "Interruptor"
@@ -30337,6 +33413,8 @@ Ontologia:
         nome: IDS_1529
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-12"
           bimbr.objeto: "Interruptor"
@@ -30350,6 +33428,8 @@ Ontologia:
         nome: IDS_1530
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-12"
           bimbr.objeto: "Interruptor"
@@ -30363,6 +33443,8 @@ Ontologia:
         nome: IDS_1531
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-12"
           bimbr.objeto: "Interruptor"
@@ -30376,6 +33458,8 @@ Ontologia:
         nome: IDS_1532
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-13"
           bimbr.objeto: "Luminária"
@@ -30389,6 +33473,8 @@ Ontologia:
         nome: IDS_1533
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-13"
           bimbr.objeto: "Luminária"
@@ -30402,6 +33488,8 @@ Ontologia:
         nome: IDS_1534
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-13"
           bimbr.objeto: "Luminária"
@@ -30415,6 +33503,8 @@ Ontologia:
         nome: IDS_1535
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-13"
           bimbr.objeto: "Luminária"
@@ -30428,6 +33518,8 @@ Ontologia:
         nome: IDS_1536
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-13"
           bimbr.objeto: "Luminária"
@@ -30441,6 +33533,8 @@ Ontologia:
         nome: IDS_1537
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-13"
           bimbr.objeto: "Luminária"
@@ -30454,6 +33548,8 @@ Ontologia:
         nome: IDS_1538
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-13"
           bimbr.objeto: "Luminária"
@@ -30467,6 +33563,8 @@ Ontologia:
         nome: IDS_1539
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-13"
           bimbr.objeto: "Luminária"
@@ -30480,6 +33578,8 @@ Ontologia:
         nome: IDS_1540
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-13"
           bimbr.objeto: "Luminária"
@@ -30493,6 +33593,8 @@ Ontologia:
         nome: IDS_1541
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-13"
           bimbr.objeto: "Luminária"
@@ -30506,6 +33608,8 @@ Ontologia:
         nome: IDS_1542
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-13"
           bimbr.objeto: "Luminária"
@@ -30519,6 +33623,8 @@ Ontologia:
         nome: IDS_1543
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-14"
           bimbr.objeto: "Equipamento de climatização"
@@ -30532,6 +33638,8 @@ Ontologia:
         nome: IDS_1544
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-14"
           bimbr.objeto: "Equipamento de climatização"
@@ -30545,6 +33653,8 @@ Ontologia:
         nome: IDS_1545
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-14"
           bimbr.objeto: "Equipamento de climatização"
@@ -30558,6 +33668,8 @@ Ontologia:
         nome: IDS_1546
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-14"
           bimbr.objeto: "Equipamento de climatização"
@@ -30571,6 +33683,8 @@ Ontologia:
         nome: IDS_1547
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-14"
           bimbr.objeto: "Equipamento de climatização"
@@ -30584,6 +33698,8 @@ Ontologia:
         nome: IDS_1548
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-14"
           bimbr.objeto: "Equipamento de climatização"
@@ -30597,6 +33713,8 @@ Ontologia:
         nome: IDS_1549
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-14"
           bimbr.objeto: "Equipamento de climatização"
@@ -30610,6 +33728,8 @@ Ontologia:
         nome: IDS_1550
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-14"
           bimbr.objeto: "Equipamento de climatização"
@@ -30623,6 +33743,8 @@ Ontologia:
         nome: IDS_1551
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-14"
           bimbr.objeto: "Equipamento de climatização"
@@ -30636,6 +33758,8 @@ Ontologia:
         nome: IDS_1552
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-14"
           bimbr.objeto: "Equipamento de climatização"
@@ -30649,6 +33773,8 @@ Ontologia:
         nome: IDS_1553
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-15"
           bimbr.objeto: "Duto de ar"
@@ -30662,6 +33788,8 @@ Ontologia:
         nome: IDS_1554
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-15"
           bimbr.objeto: "Duto de ar"
@@ -30675,6 +33803,8 @@ Ontologia:
         nome: IDS_1555
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-15"
           bimbr.objeto: "Duto de ar"
@@ -30688,6 +33818,8 @@ Ontologia:
         nome: IDS_1556
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-15"
           bimbr.objeto: "Duto de ar"
@@ -30701,6 +33833,8 @@ Ontologia:
         nome: IDS_1557
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-15"
           bimbr.objeto: "Duto de ar"
@@ -30714,6 +33848,8 @@ Ontologia:
         nome: IDS_1558
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-15"
           bimbr.objeto: "Duto de ar"
@@ -30727,6 +33863,8 @@ Ontologia:
         nome: IDS_1559
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-15"
           bimbr.objeto: "Duto de ar"
@@ -30740,6 +33878,8 @@ Ontologia:
         nome: IDS_1560
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-15"
           bimbr.objeto: "Duto de ar"
@@ -30753,6 +33893,8 @@ Ontologia:
         nome: IDS_1561
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-15"
           bimbr.objeto: "Duto de ar"
@@ -30766,6 +33908,8 @@ Ontologia:
         nome: IDS_1562
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-15"
           bimbr.objeto: "Duto de ar"
@@ -30779,6 +33923,8 @@ Ontologia:
         nome: IDS_1563
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-15"
           bimbr.objeto: "Duto de ar"
@@ -30792,6 +33938,8 @@ Ontologia:
         nome: IDS_1564
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-16"
           bimbr.objeto: "Difusor / grelha"
@@ -30805,6 +33953,8 @@ Ontologia:
         nome: IDS_1565
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-16"
           bimbr.objeto: "Difusor / grelha"
@@ -30818,6 +33968,8 @@ Ontologia:
         nome: IDS_1566
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-16"
           bimbr.objeto: "Difusor / grelha"
@@ -30831,6 +33983,8 @@ Ontologia:
         nome: IDS_1567
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-16"
           bimbr.objeto: "Difusor / grelha"
@@ -30844,6 +33998,8 @@ Ontologia:
         nome: IDS_1568
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-16"
           bimbr.objeto: "Difusor / grelha"
@@ -30857,6 +34013,8 @@ Ontologia:
         nome: IDS_1569
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-16"
           bimbr.objeto: "Difusor / grelha"
@@ -30870,6 +34028,8 @@ Ontologia:
         nome: IDS_1570
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-16"
           bimbr.objeto: "Difusor / grelha"
@@ -30883,6 +34043,8 @@ Ontologia:
         nome: IDS_1571
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-16"
           bimbr.objeto: "Difusor / grelha"
@@ -30896,6 +34058,8 @@ Ontologia:
         nome: IDS_1572
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-16"
           bimbr.objeto: "Difusor / grelha"
@@ -30909,6 +34073,8 @@ Ontologia:
         nome: IDS_1573
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-16"
           bimbr.objeto: "Difusor / grelha"
@@ -30922,6 +34088,8 @@ Ontologia:
         nome: IDS_1574
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-17"
           bimbr.objeto: "Hidrante / extintor"
@@ -30935,6 +34103,8 @@ Ontologia:
         nome: IDS_1575
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-17"
           bimbr.objeto: "Hidrante / extintor"
@@ -30948,6 +34118,8 @@ Ontologia:
         nome: IDS_1576
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-17"
           bimbr.objeto: "Hidrante / extintor"
@@ -30961,6 +34133,8 @@ Ontologia:
         nome: IDS_1577
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-17"
           bimbr.objeto: "Hidrante / extintor"
@@ -30974,6 +34148,8 @@ Ontologia:
         nome: IDS_1578
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-17"
           bimbr.objeto: "Hidrante / extintor"
@@ -30987,6 +34163,8 @@ Ontologia:
         nome: IDS_1579
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-17"
           bimbr.objeto: "Hidrante / extintor"
@@ -31000,6 +34178,8 @@ Ontologia:
         nome: IDS_1580
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-17"
           bimbr.objeto: "Hidrante / extintor"
@@ -31013,6 +34193,8 @@ Ontologia:
         nome: IDS_1581
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-17"
           bimbr.objeto: "Hidrante / extintor"
@@ -31026,6 +34208,8 @@ Ontologia:
         nome: IDS_1582
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-17"
           bimbr.objeto: "Hidrante / extintor"
@@ -31039,6 +34223,8 @@ Ontologia:
         nome: IDS_1583
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-17"
           bimbr.objeto: "Hidrante / extintor"
@@ -31052,6 +34238,8 @@ Ontologia:
         nome: IDS_1584
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-18"
           bimbr.objeto: "Detector / alarme / sinalização de emergência"
@@ -31065,6 +34253,8 @@ Ontologia:
         nome: IDS_1585
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-18"
           bimbr.objeto: "Detector / alarme / sinalização de emergência"
@@ -31078,6 +34268,8 @@ Ontologia:
         nome: IDS_1586
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-18"
           bimbr.objeto: "Detector / alarme / sinalização de emergência"
@@ -31091,6 +34283,8 @@ Ontologia:
         nome: IDS_1587
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-18"
           bimbr.objeto: "Detector / alarme / sinalização de emergência"
@@ -31104,6 +34298,8 @@ Ontologia:
         nome: IDS_1588
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-18"
           bimbr.objeto: "Detector / alarme / sinalização de emergência"
@@ -31117,6 +34313,8 @@ Ontologia:
         nome: IDS_1589
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-18"
           bimbr.objeto: "Detector / alarme / sinalização de emergência"
@@ -31130,6 +34328,8 @@ Ontologia:
         nome: IDS_1590
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-18"
           bimbr.objeto: "Detector / alarme / sinalização de emergência"
@@ -31143,6 +34343,8 @@ Ontologia:
         nome: IDS_1591
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-18"
           bimbr.objeto: "Detector / alarme / sinalização de emergência"
@@ -31156,6 +34358,8 @@ Ontologia:
         nome: IDS_1592
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-18"
           bimbr.objeto: "Detector / alarme / sinalização de emergência"
@@ -31169,6 +34373,8 @@ Ontologia:
         nome: IDS_1593
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-18"
           bimbr.objeto: "Detector / alarme / sinalização de emergência"
@@ -31182,6 +34388,8 @@ Ontologia:
         nome: IDS_1594
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-19"
           bimbr.objeto: "SPDA (captação, descida, aterramento)"
@@ -31195,6 +34403,8 @@ Ontologia:
         nome: IDS_1595
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-19"
           bimbr.objeto: "SPDA (captação, descida, aterramento)"
@@ -31208,6 +34418,8 @@ Ontologia:
         nome: IDS_1596
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-19"
           bimbr.objeto: "SPDA (captação, descida, aterramento)"
@@ -31221,6 +34433,8 @@ Ontologia:
         nome: IDS_1597
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-19"
           bimbr.objeto: "SPDA (captação, descida, aterramento)"
@@ -31234,6 +34448,8 @@ Ontologia:
         nome: IDS_1598
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-19"
           bimbr.objeto: "SPDA (captação, descida, aterramento)"
@@ -31247,6 +34463,8 @@ Ontologia:
         nome: IDS_1599
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-19"
           bimbr.objeto: "SPDA (captação, descida, aterramento)"
@@ -31260,6 +34478,8 @@ Ontologia:
         nome: IDS_1600
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-19"
           bimbr.objeto: "SPDA (captação, descida, aterramento)"
@@ -31273,6 +34493,8 @@ Ontologia:
         nome: IDS_1601
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-19"
           bimbr.objeto: "SPDA (captação, descida, aterramento)"
@@ -31286,6 +34508,8 @@ Ontologia:
         nome: IDS_1602
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-19"
           bimbr.objeto: "SPDA (captação, descida, aterramento)"
@@ -31299,6 +34523,8 @@ Ontologia:
         nome: IDS_1603
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-19"
           bimbr.objeto: "SPDA (captação, descida, aterramento)"
@@ -31312,6 +34538,8 @@ Ontologia:
         nome: IDS_1604
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "C-01"
           bimbr.objeto: "Projeto"
@@ -31325,6 +34553,8 @@ Ontologia:
         nome: IDS_1605
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "C-01"
           bimbr.objeto: "Projeto"
@@ -31338,6 +34568,8 @@ Ontologia:
         nome: IDS_1606
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "C-01"
           bimbr.objeto: "Projeto"
@@ -31351,6 +34583,8 @@ Ontologia:
         nome: IDS_1607
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "C-01"
           bimbr.objeto: "Projeto"
@@ -31364,6 +34598,8 @@ Ontologia:
         nome: IDS_1608
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "C-01"
           bimbr.objeto: "Projeto"
@@ -31377,6 +34613,8 @@ Ontologia:
         nome: IDS_1609
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "C-01"
           bimbr.objeto: "Projeto"
@@ -31390,6 +34628,8 @@ Ontologia:
         nome: IDS_1610
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "C-01"
           bimbr.objeto: "Projeto"
@@ -31403,6 +34643,8 @@ Ontologia:
         nome: IDS_1611
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "C-01"
           bimbr.objeto: "Projeto"
@@ -31416,6 +34658,8 @@ Ontologia:
         nome: IDS_1612
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "C-02"
           bimbr.objeto: "Terreno"
@@ -31429,6 +34673,8 @@ Ontologia:
         nome: IDS_1613
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "C-02"
           bimbr.objeto: "Terreno"
@@ -31442,6 +34688,8 @@ Ontologia:
         nome: IDS_1614
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "C-02"
           bimbr.objeto: "Terreno"
@@ -31455,6 +34703,8 @@ Ontologia:
         nome: IDS_1615
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "C-02"
           bimbr.objeto: "Terreno"
@@ -31468,6 +34718,8 @@ Ontologia:
         nome: IDS_1616
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "C-02"
           bimbr.objeto: "Terreno"
@@ -31481,6 +34733,8 @@ Ontologia:
         nome: IDS_1617
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "C-03"
           bimbr.objeto: "Edificação"
@@ -31494,6 +34748,8 @@ Ontologia:
         nome: IDS_1618
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "C-03"
           bimbr.objeto: "Edificação"
@@ -31507,6 +34763,8 @@ Ontologia:
         nome: IDS_1619
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "C-03"
           bimbr.objeto: "Edificação"
@@ -31520,6 +34778,8 @@ Ontologia:
         nome: IDS_1620
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "C-03"
           bimbr.objeto: "Edificação"
@@ -31533,6 +34793,8 @@ Ontologia:
         nome: IDS_1621
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "C-04"
           bimbr.objeto: "Pavimento"
@@ -31546,6 +34808,8 @@ Ontologia:
         nome: IDS_1622
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "C-04"
           bimbr.objeto: "Pavimento"
@@ -31559,6 +34823,8 @@ Ontologia:
         nome: IDS_1623
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "C-05"
           bimbr.objeto: "Ambiente"
@@ -31572,6 +34838,8 @@ Ontologia:
         nome: IDS_1624
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "C-05"
           bimbr.objeto: "Ambiente"
@@ -31585,6 +34853,8 @@ Ontologia:
         nome: IDS_1625
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "C-05"
           bimbr.objeto: "Ambiente"
@@ -31598,6 +34868,8 @@ Ontologia:
         nome: IDS_1626
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "C-05"
           bimbr.objeto: "Ambiente"
@@ -31611,6 +34883,8 @@ Ontologia:
         nome: IDS_1627
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "C-05"
           bimbr.objeto: "Ambiente"
@@ -31624,6 +34898,8 @@ Ontologia:
         nome: IDS_1628
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "C-05"
           bimbr.objeto: "Ambiente"
@@ -31637,6 +34913,8 @@ Ontologia:
         nome: IDS_1629
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "C-05"
           bimbr.objeto: "Ambiente"
@@ -31650,6 +34928,8 @@ Ontologia:
         nome: IDS_1630
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "C-05"
           bimbr.objeto: "Ambiente"
@@ -31663,6 +34943,8 @@ Ontologia:
         nome: IDS_1631
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "C-05"
           bimbr.objeto: "Ambiente"
@@ -31676,6 +34958,8 @@ Ontologia:
         nome: IDS_1632
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-01"
           bimbr.objeto: "Parede de vedação"
@@ -31689,6 +34973,8 @@ Ontologia:
         nome: IDS_1633
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-01"
           bimbr.objeto: "Parede de vedação"
@@ -31702,6 +34988,8 @@ Ontologia:
         nome: IDS_1634
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-01"
           bimbr.objeto: "Parede de vedação"
@@ -31715,6 +35003,8 @@ Ontologia:
         nome: IDS_1635
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-01"
           bimbr.objeto: "Parede de vedação"
@@ -31728,6 +35018,8 @@ Ontologia:
         nome: IDS_1636
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-01"
           bimbr.objeto: "Parede de vedação"
@@ -31741,6 +35033,8 @@ Ontologia:
         nome: IDS_1637
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-01"
           bimbr.objeto: "Parede de vedação"
@@ -31754,6 +35048,8 @@ Ontologia:
         nome: IDS_1638
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-01"
           bimbr.objeto: "Parede de vedação"
@@ -31767,6 +35063,8 @@ Ontologia:
         nome: IDS_1639
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-01"
           bimbr.objeto: "Parede de vedação"
@@ -31780,6 +35078,8 @@ Ontologia:
         nome: IDS_1640
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-01"
           bimbr.objeto: "Parede de vedação"
@@ -31793,6 +35093,8 @@ Ontologia:
         nome: IDS_1641
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-01"
           bimbr.objeto: "Parede de vedação"
@@ -31806,6 +35108,8 @@ Ontologia:
         nome: IDS_1642
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-01"
           bimbr.objeto: "Parede de vedação"
@@ -31819,6 +35123,8 @@ Ontologia:
         nome: IDS_1643
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-01"
           bimbr.objeto: "Parede de vedação"
@@ -31832,6 +35138,8 @@ Ontologia:
         nome: IDS_1644
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-01"
           bimbr.objeto: "Parede de vedação"
@@ -31845,6 +35153,8 @@ Ontologia:
         nome: IDS_1645
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-01"
           bimbr.objeto: "Parede de vedação"
@@ -31858,6 +35168,8 @@ Ontologia:
         nome: IDS_1646
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-01"
           bimbr.objeto: "Parede de vedação"
@@ -31871,6 +35183,8 @@ Ontologia:
         nome: IDS_1647
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-02"
           bimbr.objeto: "Porta"
@@ -31884,6 +35198,8 @@ Ontologia:
         nome: IDS_1648
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-02"
           bimbr.objeto: "Porta"
@@ -31897,6 +35213,8 @@ Ontologia:
         nome: IDS_1649
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-02"
           bimbr.objeto: "Porta"
@@ -31910,6 +35228,8 @@ Ontologia:
         nome: IDS_1650
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-02"
           bimbr.objeto: "Porta"
@@ -31923,6 +35243,8 @@ Ontologia:
         nome: IDS_1651
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-02"
           bimbr.objeto: "Porta"
@@ -31936,6 +35258,8 @@ Ontologia:
         nome: IDS_1652
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-02"
           bimbr.objeto: "Porta"
@@ -31949,6 +35273,8 @@ Ontologia:
         nome: IDS_1653
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-02"
           bimbr.objeto: "Porta"
@@ -31962,6 +35288,8 @@ Ontologia:
         nome: IDS_1654
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-02"
           bimbr.objeto: "Porta"
@@ -31975,6 +35303,8 @@ Ontologia:
         nome: IDS_1655
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-02"
           bimbr.objeto: "Porta"
@@ -31988,6 +35318,8 @@ Ontologia:
         nome: IDS_1656
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-02"
           bimbr.objeto: "Porta"
@@ -32001,6 +35333,8 @@ Ontologia:
         nome: IDS_1657
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-02"
           bimbr.objeto: "Porta"
@@ -32014,6 +35348,8 @@ Ontologia:
         nome: IDS_1658
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-02"
           bimbr.objeto: "Porta"
@@ -32027,6 +35363,8 @@ Ontologia:
         nome: IDS_1659
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-02"
           bimbr.objeto: "Porta"
@@ -32040,6 +35378,8 @@ Ontologia:
         nome: IDS_1660
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-02"
           bimbr.objeto: "Porta"
@@ -32053,6 +35393,8 @@ Ontologia:
         nome: IDS_1661
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-02"
           bimbr.objeto: "Porta"
@@ -32066,6 +35408,8 @@ Ontologia:
         nome: IDS_1662
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-03"
           bimbr.objeto: "Janela"
@@ -32079,6 +35423,8 @@ Ontologia:
         nome: IDS_1663
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-03"
           bimbr.objeto: "Janela"
@@ -32092,6 +35438,8 @@ Ontologia:
         nome: IDS_1664
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-03"
           bimbr.objeto: "Janela"
@@ -32105,6 +35453,8 @@ Ontologia:
         nome: IDS_1665
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-03"
           bimbr.objeto: "Janela"
@@ -32118,6 +35468,8 @@ Ontologia:
         nome: IDS_1666
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-03"
           bimbr.objeto: "Janela"
@@ -32131,6 +35483,8 @@ Ontologia:
         nome: IDS_1667
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-03"
           bimbr.objeto: "Janela"
@@ -32144,6 +35498,8 @@ Ontologia:
         nome: IDS_1668
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-03"
           bimbr.objeto: "Janela"
@@ -32157,6 +35513,8 @@ Ontologia:
         nome: IDS_1669
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-03"
           bimbr.objeto: "Janela"
@@ -32170,6 +35528,8 @@ Ontologia:
         nome: IDS_1670
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-03"
           bimbr.objeto: "Janela"
@@ -32183,6 +35543,8 @@ Ontologia:
         nome: IDS_1671
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-03"
           bimbr.objeto: "Janela"
@@ -32196,6 +35558,8 @@ Ontologia:
         nome: IDS_1672
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-03"
           bimbr.objeto: "Janela"
@@ -32209,6 +35573,8 @@ Ontologia:
         nome: IDS_1673
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-03"
           bimbr.objeto: "Janela"
@@ -32222,6 +35588,8 @@ Ontologia:
         nome: IDS_1674
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-03"
           bimbr.objeto: "Janela"
@@ -32235,6 +35603,8 @@ Ontologia:
         nome: IDS_1675
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-03"
           bimbr.objeto: "Janela"
@@ -32248,6 +35618,8 @@ Ontologia:
         nome: IDS_1676
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-04"
           bimbr.objeto: "Revestimento de piso"
@@ -32261,6 +35633,8 @@ Ontologia:
         nome: IDS_1677
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-04"
           bimbr.objeto: "Revestimento de piso"
@@ -32274,6 +35648,8 @@ Ontologia:
         nome: IDS_1678
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-04"
           bimbr.objeto: "Revestimento de piso"
@@ -32287,6 +35663,8 @@ Ontologia:
         nome: IDS_1679
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-04"
           bimbr.objeto: "Revestimento de piso"
@@ -32300,6 +35678,8 @@ Ontologia:
         nome: IDS_1680
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-04"
           bimbr.objeto: "Revestimento de piso"
@@ -32313,6 +35693,8 @@ Ontologia:
         nome: IDS_1681
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-04"
           bimbr.objeto: "Revestimento de piso"
@@ -32326,6 +35708,8 @@ Ontologia:
         nome: IDS_1682
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-04"
           bimbr.objeto: "Revestimento de piso"
@@ -32339,6 +35723,8 @@ Ontologia:
         nome: IDS_1683
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-04"
           bimbr.objeto: "Revestimento de piso"
@@ -32352,6 +35738,8 @@ Ontologia:
         nome: IDS_1684
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-04"
           bimbr.objeto: "Revestimento de piso"
@@ -32365,6 +35753,8 @@ Ontologia:
         nome: IDS_1685
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-04"
           bimbr.objeto: "Revestimento de piso"
@@ -32378,6 +35768,8 @@ Ontologia:
         nome: IDS_1686
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-04"
           bimbr.objeto: "Revestimento de piso"
@@ -32391,6 +35783,8 @@ Ontologia:
         nome: IDS_1687
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-04"
           bimbr.objeto: "Revestimento de piso"
@@ -32404,6 +35798,8 @@ Ontologia:
         nome: IDS_1688
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-05"
           bimbr.objeto: "Forro"
@@ -32417,6 +35813,8 @@ Ontologia:
         nome: IDS_1689
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-05"
           bimbr.objeto: "Forro"
@@ -32430,6 +35828,8 @@ Ontologia:
         nome: IDS_1690
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-05"
           bimbr.objeto: "Forro"
@@ -32443,6 +35843,8 @@ Ontologia:
         nome: IDS_1691
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-05"
           bimbr.objeto: "Forro"
@@ -32456,6 +35858,8 @@ Ontologia:
         nome: IDS_1692
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-05"
           bimbr.objeto: "Forro"
@@ -32469,6 +35873,8 @@ Ontologia:
         nome: IDS_1693
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-05"
           bimbr.objeto: "Forro"
@@ -32482,6 +35888,8 @@ Ontologia:
         nome: IDS_1694
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-05"
           bimbr.objeto: "Forro"
@@ -32495,6 +35903,8 @@ Ontologia:
         nome: IDS_1695
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-05"
           bimbr.objeto: "Forro"
@@ -32508,6 +35918,8 @@ Ontologia:
         nome: IDS_1696
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-05"
           bimbr.objeto: "Forro"
@@ -32521,6 +35933,8 @@ Ontologia:
         nome: IDS_1697
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-05"
           bimbr.objeto: "Forro"
@@ -32534,6 +35948,8 @@ Ontologia:
         nome: IDS_1698
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-05"
           bimbr.objeto: "Forro"
@@ -32547,6 +35963,8 @@ Ontologia:
         nome: IDS_1699
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-06"
           bimbr.objeto: "Revestimento de parede"
@@ -32560,6 +35978,8 @@ Ontologia:
         nome: IDS_1700
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-06"
           bimbr.objeto: "Revestimento de parede"
@@ -32573,6 +35993,8 @@ Ontologia:
         nome: IDS_1701
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-06"
           bimbr.objeto: "Revestimento de parede"
@@ -32586,6 +36008,8 @@ Ontologia:
         nome: IDS_1702
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-06"
           bimbr.objeto: "Revestimento de parede"
@@ -32599,6 +36023,8 @@ Ontologia:
         nome: IDS_1703
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-06"
           bimbr.objeto: "Revestimento de parede"
@@ -32612,6 +36038,8 @@ Ontologia:
         nome: IDS_1704
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-06"
           bimbr.objeto: "Revestimento de parede"
@@ -32625,6 +36053,8 @@ Ontologia:
         nome: IDS_1705
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-06"
           bimbr.objeto: "Revestimento de parede"
@@ -32638,6 +36068,8 @@ Ontologia:
         nome: IDS_1706
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-06"
           bimbr.objeto: "Revestimento de parede"
@@ -32651,6 +36083,8 @@ Ontologia:
         nome: IDS_1707
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-06"
           bimbr.objeto: "Revestimento de parede"
@@ -32664,6 +36098,8 @@ Ontologia:
         nome: IDS_1708
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-06"
           bimbr.objeto: "Revestimento de parede"
@@ -32677,6 +36113,8 @@ Ontologia:
         nome: IDS_1709
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-06"
           bimbr.objeto: "Revestimento de parede"
@@ -32690,6 +36128,8 @@ Ontologia:
         nome: IDS_1710
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-07"
           bimbr.objeto: "Cobertura / telhado"
@@ -32703,6 +36143,8 @@ Ontologia:
         nome: IDS_1711
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-07"
           bimbr.objeto: "Cobertura / telhado"
@@ -32716,6 +36158,8 @@ Ontologia:
         nome: IDS_1712
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-07"
           bimbr.objeto: "Cobertura / telhado"
@@ -32729,6 +36173,8 @@ Ontologia:
         nome: IDS_1713
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-07"
           bimbr.objeto: "Cobertura / telhado"
@@ -32742,6 +36188,8 @@ Ontologia:
         nome: IDS_1714
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-07"
           bimbr.objeto: "Cobertura / telhado"
@@ -32755,6 +36203,8 @@ Ontologia:
         nome: IDS_1715
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-07"
           bimbr.objeto: "Cobertura / telhado"
@@ -32768,6 +36218,8 @@ Ontologia:
         nome: IDS_1716
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-07"
           bimbr.objeto: "Cobertura / telhado"
@@ -32781,6 +36233,8 @@ Ontologia:
         nome: IDS_1717
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-07"
           bimbr.objeto: "Cobertura / telhado"
@@ -32794,6 +36248,8 @@ Ontologia:
         nome: IDS_1718
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-07"
           bimbr.objeto: "Cobertura / telhado"
@@ -32807,6 +36263,8 @@ Ontologia:
         nome: IDS_1719
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-07"
           bimbr.objeto: "Cobertura / telhado"
@@ -32820,6 +36278,8 @@ Ontologia:
         nome: IDS_1720
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-07"
           bimbr.objeto: "Cobertura / telhado"
@@ -32833,6 +36293,8 @@ Ontologia:
         nome: IDS_1721
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-07"
           bimbr.objeto: "Cobertura / telhado"
@@ -32846,6 +36308,8 @@ Ontologia:
         nome: IDS_1722
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-08"
           bimbr.objeto: "Escada"
@@ -32859,6 +36323,8 @@ Ontologia:
         nome: IDS_1723
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-08"
           bimbr.objeto: "Escada"
@@ -32872,6 +36338,8 @@ Ontologia:
         nome: IDS_1724
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-08"
           bimbr.objeto: "Escada"
@@ -32885,6 +36353,8 @@ Ontologia:
         nome: IDS_1725
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-08"
           bimbr.objeto: "Escada"
@@ -32898,6 +36368,8 @@ Ontologia:
         nome: IDS_1726
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-08"
           bimbr.objeto: "Escada"
@@ -32911,6 +36383,8 @@ Ontologia:
         nome: IDS_1727
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-08"
           bimbr.objeto: "Escada"
@@ -32924,6 +36398,8 @@ Ontologia:
         nome: IDS_1728
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-08"
           bimbr.objeto: "Escada"
@@ -32937,6 +36413,8 @@ Ontologia:
         nome: IDS_1729
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-08"
           bimbr.objeto: "Escada"
@@ -32950,6 +36428,8 @@ Ontologia:
         nome: IDS_1730
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-08"
           bimbr.objeto: "Escada"
@@ -32963,6 +36443,8 @@ Ontologia:
         nome: IDS_1731
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-08"
           bimbr.objeto: "Escada"
@@ -32976,6 +36458,8 @@ Ontologia:
         nome: IDS_1732
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-08"
           bimbr.objeto: "Escada"
@@ -32989,6 +36473,8 @@ Ontologia:
         nome: IDS_1733
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-08"
           bimbr.objeto: "Escada"
@@ -33002,6 +36488,8 @@ Ontologia:
         nome: IDS_1734
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-08"
           bimbr.objeto: "Escada"
@@ -33015,6 +36503,8 @@ Ontologia:
         nome: IDS_1735
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-08"
           bimbr.objeto: "Escada"
@@ -33028,6 +36518,8 @@ Ontologia:
         nome: IDS_1736
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-09"
           bimbr.objeto: "Rampa"
@@ -33041,6 +36533,8 @@ Ontologia:
         nome: IDS_1737
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-09"
           bimbr.objeto: "Rampa"
@@ -33054,6 +36548,8 @@ Ontologia:
         nome: IDS_1738
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-09"
           bimbr.objeto: "Rampa"
@@ -33067,6 +36563,8 @@ Ontologia:
         nome: IDS_1739
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-09"
           bimbr.objeto: "Rampa"
@@ -33080,6 +36578,8 @@ Ontologia:
         nome: IDS_1740
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-09"
           bimbr.objeto: "Rampa"
@@ -33093,6 +36593,8 @@ Ontologia:
         nome: IDS_1741
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-09"
           bimbr.objeto: "Rampa"
@@ -33106,6 +36608,8 @@ Ontologia:
         nome: IDS_1742
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-09"
           bimbr.objeto: "Rampa"
@@ -33119,6 +36623,8 @@ Ontologia:
         nome: IDS_1743
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-09"
           bimbr.objeto: "Rampa"
@@ -33132,6 +36638,8 @@ Ontologia:
         nome: IDS_1744
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-09"
           bimbr.objeto: "Rampa"
@@ -33145,6 +36653,8 @@ Ontologia:
         nome: IDS_1745
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-09"
           bimbr.objeto: "Rampa"
@@ -33158,6 +36668,8 @@ Ontologia:
         nome: IDS_1746
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-09"
           bimbr.objeto: "Rampa"
@@ -33171,6 +36683,8 @@ Ontologia:
         nome: IDS_1747
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-10"
           bimbr.objeto: "Guarda-corpo / corrimão"
@@ -33184,6 +36698,8 @@ Ontologia:
         nome: IDS_1748
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-10"
           bimbr.objeto: "Guarda-corpo / corrimão"
@@ -33197,6 +36713,8 @@ Ontologia:
         nome: IDS_1749
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-10"
           bimbr.objeto: "Guarda-corpo / corrimão"
@@ -33210,6 +36728,8 @@ Ontologia:
         nome: IDS_1750
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-10"
           bimbr.objeto: "Guarda-corpo / corrimão"
@@ -33223,6 +36743,8 @@ Ontologia:
         nome: IDS_1751
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-10"
           bimbr.objeto: "Guarda-corpo / corrimão"
@@ -33236,6 +36758,8 @@ Ontologia:
         nome: IDS_1752
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-10"
           bimbr.objeto: "Guarda-corpo / corrimão"
@@ -33249,6 +36773,8 @@ Ontologia:
         nome: IDS_1753
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-10"
           bimbr.objeto: "Guarda-corpo / corrimão"
@@ -33262,6 +36788,8 @@ Ontologia:
         nome: IDS_1754
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-10"
           bimbr.objeto: "Guarda-corpo / corrimão"
@@ -33275,6 +36803,8 @@ Ontologia:
         nome: IDS_1755
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-10"
           bimbr.objeto: "Guarda-corpo / corrimão"
@@ -33288,6 +36818,8 @@ Ontologia:
         nome: IDS_1756
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-10"
           bimbr.objeto: "Guarda-corpo / corrimão"
@@ -33301,6 +36833,8 @@ Ontologia:
         nome: IDS_1757
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-10"
           bimbr.objeto: "Guarda-corpo / corrimão"
@@ -33314,6 +36848,8 @@ Ontologia:
         nome: IDS_1758
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-11"
           bimbr.objeto: "Aparelho sanitário"
@@ -33327,6 +36863,8 @@ Ontologia:
         nome: IDS_1759
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-11"
           bimbr.objeto: "Aparelho sanitário"
@@ -33340,6 +36878,8 @@ Ontologia:
         nome: IDS_1760
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-11"
           bimbr.objeto: "Aparelho sanitário"
@@ -33353,6 +36893,8 @@ Ontologia:
         nome: IDS_1761
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-11"
           bimbr.objeto: "Aparelho sanitário"
@@ -33366,6 +36908,8 @@ Ontologia:
         nome: IDS_1762
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-11"
           bimbr.objeto: "Aparelho sanitário"
@@ -33379,6 +36923,8 @@ Ontologia:
         nome: IDS_1763
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-11"
           bimbr.objeto: "Aparelho sanitário"
@@ -33392,6 +36938,8 @@ Ontologia:
         nome: IDS_1764
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-11"
           bimbr.objeto: "Aparelho sanitário"
@@ -33405,6 +36953,8 @@ Ontologia:
         nome: IDS_1765
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-11"
           bimbr.objeto: "Aparelho sanitário"
@@ -33418,6 +36968,8 @@ Ontologia:
         nome: IDS_1766
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-11"
           bimbr.objeto: "Aparelho sanitário"
@@ -33431,6 +36983,8 @@ Ontologia:
         nome: IDS_1767
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-11"
           bimbr.objeto: "Aparelho sanitário"
@@ -33444,6 +36998,8 @@ Ontologia:
         nome: IDS_1768
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-01"
           bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
@@ -33457,6 +37013,8 @@ Ontologia:
         nome: IDS_1769
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-01"
           bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
@@ -33470,6 +37028,8 @@ Ontologia:
         nome: IDS_1770
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-01"
           bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
@@ -33483,6 +37043,8 @@ Ontologia:
         nome: IDS_1771
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-01"
           bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
@@ -33496,6 +37058,8 @@ Ontologia:
         nome: IDS_1772
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-01"
           bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
@@ -33509,6 +37073,8 @@ Ontologia:
         nome: IDS_1773
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-01"
           bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
@@ -33522,6 +37088,8 @@ Ontologia:
         nome: IDS_1774
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-01"
           bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
@@ -33535,6 +37103,8 @@ Ontologia:
         nome: IDS_1775
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-01"
           bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
@@ -33548,6 +37118,8 @@ Ontologia:
         nome: IDS_1776
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-01"
           bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
@@ -33561,6 +37133,8 @@ Ontologia:
         nome: IDS_1777
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-01"
           bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
@@ -33574,6 +37148,8 @@ Ontologia:
         nome: IDS_1778
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-01"
           bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
@@ -33587,6 +37163,8 @@ Ontologia:
         nome: IDS_1779
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-01"
           bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
@@ -33600,6 +37178,8 @@ Ontologia:
         nome: IDS_1780
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-02"
           bimbr.objeto: "Estaca"
@@ -33613,6 +37193,8 @@ Ontologia:
         nome: IDS_1781
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-02"
           bimbr.objeto: "Estaca"
@@ -33626,6 +37208,8 @@ Ontologia:
         nome: IDS_1782
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-02"
           bimbr.objeto: "Estaca"
@@ -33639,6 +37223,8 @@ Ontologia:
         nome: IDS_1783
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-02"
           bimbr.objeto: "Estaca"
@@ -33652,6 +37238,8 @@ Ontologia:
         nome: IDS_1784
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-02"
           bimbr.objeto: "Estaca"
@@ -33665,6 +37253,8 @@ Ontologia:
         nome: IDS_1785
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-02"
           bimbr.objeto: "Estaca"
@@ -33678,6 +37268,8 @@ Ontologia:
         nome: IDS_1786
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-02"
           bimbr.objeto: "Estaca"
@@ -33691,6 +37283,8 @@ Ontologia:
         nome: IDS_1787
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-02"
           bimbr.objeto: "Estaca"
@@ -33704,6 +37298,8 @@ Ontologia:
         nome: IDS_1788
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-02"
           bimbr.objeto: "Estaca"
@@ -33717,6 +37313,8 @@ Ontologia:
         nome: IDS_1789
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-02"
           bimbr.objeto: "Estaca"
@@ -33730,6 +37328,8 @@ Ontologia:
         nome: IDS_1790
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-02"
           bimbr.objeto: "Estaca"
@@ -33743,6 +37343,8 @@ Ontologia:
         nome: IDS_1791
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-02"
           bimbr.objeto: "Estaca"
@@ -33756,6 +37358,8 @@ Ontologia:
         nome: IDS_1792
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-03"
           bimbr.objeto: "Pilar"
@@ -33769,6 +37373,8 @@ Ontologia:
         nome: IDS_1793
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-03"
           bimbr.objeto: "Pilar"
@@ -33782,6 +37388,8 @@ Ontologia:
         nome: IDS_1794
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-03"
           bimbr.objeto: "Pilar"
@@ -33795,6 +37403,8 @@ Ontologia:
         nome: IDS_1795
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-03"
           bimbr.objeto: "Pilar"
@@ -33808,6 +37418,8 @@ Ontologia:
         nome: IDS_1796
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-03"
           bimbr.objeto: "Pilar"
@@ -33821,6 +37433,8 @@ Ontologia:
         nome: IDS_1797
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-03"
           bimbr.objeto: "Pilar"
@@ -33834,6 +37448,8 @@ Ontologia:
         nome: IDS_1798
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-03"
           bimbr.objeto: "Pilar"
@@ -33847,6 +37463,8 @@ Ontologia:
         nome: IDS_1799
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-03"
           bimbr.objeto: "Pilar"
@@ -33860,6 +37478,8 @@ Ontologia:
         nome: IDS_1800
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-03"
           bimbr.objeto: "Pilar"
@@ -33873,6 +37493,8 @@ Ontologia:
         nome: IDS_1801
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-03"
           bimbr.objeto: "Pilar"
@@ -33886,6 +37508,8 @@ Ontologia:
         nome: IDS_1802
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-03"
           bimbr.objeto: "Pilar"
@@ -33899,6 +37523,8 @@ Ontologia:
         nome: IDS_1803
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-03"
           bimbr.objeto: "Pilar"
@@ -33912,6 +37538,8 @@ Ontologia:
         nome: IDS_1804
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-03"
           bimbr.objeto: "Pilar"
@@ -33925,6 +37553,8 @@ Ontologia:
         nome: IDS_1805
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-03"
           bimbr.objeto: "Pilar"
@@ -33938,6 +37568,8 @@ Ontologia:
         nome: IDS_1806
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-03"
           bimbr.objeto: "Pilar"
@@ -33951,6 +37583,8 @@ Ontologia:
         nome: IDS_1807
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-04"
           bimbr.objeto: "Viga"
@@ -33964,6 +37598,8 @@ Ontologia:
         nome: IDS_1808
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-04"
           bimbr.objeto: "Viga"
@@ -33977,6 +37613,8 @@ Ontologia:
         nome: IDS_1809
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-04"
           bimbr.objeto: "Viga"
@@ -33990,6 +37628,8 @@ Ontologia:
         nome: IDS_1810
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-04"
           bimbr.objeto: "Viga"
@@ -34003,6 +37643,8 @@ Ontologia:
         nome: IDS_1811
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-04"
           bimbr.objeto: "Viga"
@@ -34016,6 +37658,8 @@ Ontologia:
         nome: IDS_1812
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-04"
           bimbr.objeto: "Viga"
@@ -34029,6 +37673,8 @@ Ontologia:
         nome: IDS_1813
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-04"
           bimbr.objeto: "Viga"
@@ -34042,6 +37688,8 @@ Ontologia:
         nome: IDS_1814
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-04"
           bimbr.objeto: "Viga"
@@ -34055,6 +37703,8 @@ Ontologia:
         nome: IDS_1815
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-04"
           bimbr.objeto: "Viga"
@@ -34068,6 +37718,8 @@ Ontologia:
         nome: IDS_1816
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-04"
           bimbr.objeto: "Viga"
@@ -34081,6 +37733,8 @@ Ontologia:
         nome: IDS_1817
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-04"
           bimbr.objeto: "Viga"
@@ -34094,6 +37748,8 @@ Ontologia:
         nome: IDS_1818
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-04"
           bimbr.objeto: "Viga"
@@ -34107,6 +37763,8 @@ Ontologia:
         nome: IDS_1819
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-04"
           bimbr.objeto: "Viga"
@@ -34120,6 +37778,8 @@ Ontologia:
         nome: IDS_1820
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-04"
           bimbr.objeto: "Viga"
@@ -34133,6 +37793,8 @@ Ontologia:
         nome: IDS_1821
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-04"
           bimbr.objeto: "Viga"
@@ -34146,6 +37808,8 @@ Ontologia:
         nome: IDS_1822
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-05"
           bimbr.objeto: "Laje"
@@ -34159,6 +37823,8 @@ Ontologia:
         nome: IDS_1823
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-05"
           bimbr.objeto: "Laje"
@@ -34172,6 +37838,8 @@ Ontologia:
         nome: IDS_1824
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-05"
           bimbr.objeto: "Laje"
@@ -34185,6 +37853,8 @@ Ontologia:
         nome: IDS_1825
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-05"
           bimbr.objeto: "Laje"
@@ -34198,6 +37868,8 @@ Ontologia:
         nome: IDS_1826
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-05"
           bimbr.objeto: "Laje"
@@ -34211,6 +37883,8 @@ Ontologia:
         nome: IDS_1827
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-05"
           bimbr.objeto: "Laje"
@@ -34224,6 +37898,8 @@ Ontologia:
         nome: IDS_1828
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-05"
           bimbr.objeto: "Laje"
@@ -34237,6 +37913,8 @@ Ontologia:
         nome: IDS_1829
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-05"
           bimbr.objeto: "Laje"
@@ -34250,6 +37928,8 @@ Ontologia:
         nome: IDS_1830
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-05"
           bimbr.objeto: "Laje"
@@ -34263,6 +37943,8 @@ Ontologia:
         nome: IDS_1831
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-05"
           bimbr.objeto: "Laje"
@@ -34276,6 +37958,8 @@ Ontologia:
         nome: IDS_1832
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-05"
           bimbr.objeto: "Laje"
@@ -34289,6 +37973,8 @@ Ontologia:
         nome: IDS_1833
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-05"
           bimbr.objeto: "Laje"
@@ -34302,6 +37988,8 @@ Ontologia:
         nome: IDS_1834
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-05"
           bimbr.objeto: "Laje"
@@ -34315,6 +38003,8 @@ Ontologia:
         nome: IDS_1835
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-05"
           bimbr.objeto: "Laje"
@@ -34328,6 +38018,8 @@ Ontologia:
         nome: IDS_1836
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-05"
           bimbr.objeto: "Laje"
@@ -34341,6 +38033,8 @@ Ontologia:
         nome: IDS_1837
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-06"
           bimbr.objeto: "Parede estrutural"
@@ -34354,6 +38048,8 @@ Ontologia:
         nome: IDS_1838
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-06"
           bimbr.objeto: "Parede estrutural"
@@ -34367,6 +38063,8 @@ Ontologia:
         nome: IDS_1839
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-06"
           bimbr.objeto: "Parede estrutural"
@@ -34380,6 +38078,8 @@ Ontologia:
         nome: IDS_1840
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-06"
           bimbr.objeto: "Parede estrutural"
@@ -34393,6 +38093,8 @@ Ontologia:
         nome: IDS_1841
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-06"
           bimbr.objeto: "Parede estrutural"
@@ -34406,6 +38108,8 @@ Ontologia:
         nome: IDS_1842
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-06"
           bimbr.objeto: "Parede estrutural"
@@ -34419,6 +38123,8 @@ Ontologia:
         nome: IDS_1843
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-06"
           bimbr.objeto: "Parede estrutural"
@@ -34432,6 +38138,8 @@ Ontologia:
         nome: IDS_1844
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-06"
           bimbr.objeto: "Parede estrutural"
@@ -34445,6 +38153,8 @@ Ontologia:
         nome: IDS_1845
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-06"
           bimbr.objeto: "Parede estrutural"
@@ -34458,6 +38168,8 @@ Ontologia:
         nome: IDS_1846
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-06"
           bimbr.objeto: "Parede estrutural"
@@ -34471,6 +38183,8 @@ Ontologia:
         nome: IDS_1847
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-06"
           bimbr.objeto: "Parede estrutural"
@@ -34484,6 +38198,8 @@ Ontologia:
         nome: IDS_1848
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-06"
           bimbr.objeto: "Parede estrutural"
@@ -34497,6 +38213,8 @@ Ontologia:
         nome: IDS_1849
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-07"
           bimbr.objeto: "Armadura"
@@ -34510,6 +38228,8 @@ Ontologia:
         nome: IDS_1850
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-07"
           bimbr.objeto: "Armadura"
@@ -34523,6 +38243,8 @@ Ontologia:
         nome: IDS_1851
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-07"
           bimbr.objeto: "Armadura"
@@ -34536,6 +38258,8 @@ Ontologia:
         nome: IDS_1852
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-07"
           bimbr.objeto: "Armadura"
@@ -34549,6 +38273,8 @@ Ontologia:
         nome: IDS_1853
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-07"
           bimbr.objeto: "Armadura"
@@ -34562,6 +38288,8 @@ Ontologia:
         nome: IDS_1854
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-07"
           bimbr.objeto: "Armadura"
@@ -34575,6 +38303,8 @@ Ontologia:
         nome: IDS_1855
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-07"
           bimbr.objeto: "Armadura"
@@ -34588,6 +38318,8 @@ Ontologia:
         nome: IDS_1856
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-07"
           bimbr.objeto: "Armadura"
@@ -34601,6 +38333,8 @@ Ontologia:
         nome: IDS_1857
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-07"
           bimbr.objeto: "Armadura"
@@ -34614,6 +38348,8 @@ Ontologia:
         nome: IDS_1858
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-07"
           bimbr.objeto: "Armadura"
@@ -34627,6 +38363,8 @@ Ontologia:
         nome: IDS_1859
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-01"
           bimbr.objeto: "Tubulação de água"
@@ -34640,6 +38378,8 @@ Ontologia:
         nome: IDS_1860
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-01"
           bimbr.objeto: "Tubulação de água"
@@ -34653,6 +38393,8 @@ Ontologia:
         nome: IDS_1861
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-01"
           bimbr.objeto: "Tubulação de água"
@@ -34666,6 +38408,8 @@ Ontologia:
         nome: IDS_1862
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-01"
           bimbr.objeto: "Tubulação de água"
@@ -34679,6 +38423,8 @@ Ontologia:
         nome: IDS_1863
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-01"
           bimbr.objeto: "Tubulação de água"
@@ -34692,6 +38438,8 @@ Ontologia:
         nome: IDS_1864
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-01"
           bimbr.objeto: "Tubulação de água"
@@ -34705,6 +38453,8 @@ Ontologia:
         nome: IDS_1865
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-01"
           bimbr.objeto: "Tubulação de água"
@@ -34718,6 +38468,8 @@ Ontologia:
         nome: IDS_1866
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-01"
           bimbr.objeto: "Tubulação de água"
@@ -34731,6 +38483,8 @@ Ontologia:
         nome: IDS_1867
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-01"
           bimbr.objeto: "Tubulação de água"
@@ -34744,6 +38498,8 @@ Ontologia:
         nome: IDS_1868
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-01"
           bimbr.objeto: "Tubulação de água"
@@ -34757,6 +38513,8 @@ Ontologia:
         nome: IDS_1869
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-01"
           bimbr.objeto: "Tubulação de água"
@@ -34770,6 +38528,8 @@ Ontologia:
         nome: IDS_1870
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-01"
           bimbr.objeto: "Tubulação de água"
@@ -34783,6 +38543,8 @@ Ontologia:
         nome: IDS_1871
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-01"
           bimbr.objeto: "Tubulação de água"
@@ -34796,6 +38558,8 @@ Ontologia:
         nome: IDS_1872
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-02"
           bimbr.objeto: "Conexão hidráulica"
@@ -34809,6 +38573,8 @@ Ontologia:
         nome: IDS_1873
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-02"
           bimbr.objeto: "Conexão hidráulica"
@@ -34822,6 +38588,8 @@ Ontologia:
         nome: IDS_1874
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-02"
           bimbr.objeto: "Conexão hidráulica"
@@ -34835,6 +38603,8 @@ Ontologia:
         nome: IDS_1875
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-02"
           bimbr.objeto: "Conexão hidráulica"
@@ -34848,6 +38618,8 @@ Ontologia:
         nome: IDS_1876
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-02"
           bimbr.objeto: "Conexão hidráulica"
@@ -34861,6 +38633,8 @@ Ontologia:
         nome: IDS_1877
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-02"
           bimbr.objeto: "Conexão hidráulica"
@@ -34874,6 +38648,8 @@ Ontologia:
         nome: IDS_1878
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-02"
           bimbr.objeto: "Conexão hidráulica"
@@ -34887,6 +38663,8 @@ Ontologia:
         nome: IDS_1879
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-02"
           bimbr.objeto: "Conexão hidráulica"
@@ -34900,6 +38678,8 @@ Ontologia:
         nome: IDS_1880
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-02"
           bimbr.objeto: "Conexão hidráulica"
@@ -34913,6 +38693,8 @@ Ontologia:
         nome: IDS_1881
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-02"
           bimbr.objeto: "Conexão hidráulica"
@@ -34926,6 +38708,8 @@ Ontologia:
         nome: IDS_1882
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-03"
           bimbr.objeto: "Registro / válvula"
@@ -34939,6 +38723,8 @@ Ontologia:
         nome: IDS_1883
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-03"
           bimbr.objeto: "Registro / válvula"
@@ -34952,6 +38738,8 @@ Ontologia:
         nome: IDS_1884
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-03"
           bimbr.objeto: "Registro / válvula"
@@ -34965,6 +38753,8 @@ Ontologia:
         nome: IDS_1885
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-03"
           bimbr.objeto: "Registro / válvula"
@@ -34978,6 +38768,8 @@ Ontologia:
         nome: IDS_1886
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-03"
           bimbr.objeto: "Registro / válvula"
@@ -34991,6 +38783,8 @@ Ontologia:
         nome: IDS_1887
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-03"
           bimbr.objeto: "Registro / válvula"
@@ -35004,6 +38798,8 @@ Ontologia:
         nome: IDS_1888
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-03"
           bimbr.objeto: "Registro / válvula"
@@ -35017,6 +38813,8 @@ Ontologia:
         nome: IDS_1889
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-03"
           bimbr.objeto: "Registro / válvula"
@@ -35030,6 +38828,8 @@ Ontologia:
         nome: IDS_1890
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-03"
           bimbr.objeto: "Registro / válvula"
@@ -35043,6 +38843,8 @@ Ontologia:
         nome: IDS_1891
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-03"
           bimbr.objeto: "Registro / válvula"
@@ -35056,6 +38858,8 @@ Ontologia:
         nome: IDS_1892
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-04"
           bimbr.objeto: "Reservatório"
@@ -35069,6 +38873,8 @@ Ontologia:
         nome: IDS_1893
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-04"
           bimbr.objeto: "Reservatório"
@@ -35082,6 +38888,8 @@ Ontologia:
         nome: IDS_1894
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-04"
           bimbr.objeto: "Reservatório"
@@ -35095,6 +38903,8 @@ Ontologia:
         nome: IDS_1895
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-04"
           bimbr.objeto: "Reservatório"
@@ -35108,6 +38918,8 @@ Ontologia:
         nome: IDS_1896
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-04"
           bimbr.objeto: "Reservatório"
@@ -35121,6 +38933,8 @@ Ontologia:
         nome: IDS_1897
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-04"
           bimbr.objeto: "Reservatório"
@@ -35134,6 +38948,8 @@ Ontologia:
         nome: IDS_1898
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-04"
           bimbr.objeto: "Reservatório"
@@ -35147,6 +38963,8 @@ Ontologia:
         nome: IDS_1899
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-04"
           bimbr.objeto: "Reservatório"
@@ -35160,6 +38978,8 @@ Ontologia:
         nome: IDS_1900
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-04"
           bimbr.objeto: "Reservatório"
@@ -35173,6 +38993,8 @@ Ontologia:
         nome: IDS_1901
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-04"
           bimbr.objeto: "Reservatório"
@@ -35186,6 +39008,8 @@ Ontologia:
         nome: IDS_1902
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-05"
           bimbr.objeto: "Tubulação de esgoto / pluvial"
@@ -35199,6 +39023,8 @@ Ontologia:
         nome: IDS_1903
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-05"
           bimbr.objeto: "Tubulação de esgoto / pluvial"
@@ -35212,6 +39038,8 @@ Ontologia:
         nome: IDS_1904
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-05"
           bimbr.objeto: "Tubulação de esgoto / pluvial"
@@ -35225,6 +39053,8 @@ Ontologia:
         nome: IDS_1905
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-05"
           bimbr.objeto: "Tubulação de esgoto / pluvial"
@@ -35238,6 +39068,8 @@ Ontologia:
         nome: IDS_1906
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-05"
           bimbr.objeto: "Tubulação de esgoto / pluvial"
@@ -35251,6 +39083,8 @@ Ontologia:
         nome: IDS_1907
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-05"
           bimbr.objeto: "Tubulação de esgoto / pluvial"
@@ -35264,6 +39098,8 @@ Ontologia:
         nome: IDS_1908
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-05"
           bimbr.objeto: "Tubulação de esgoto / pluvial"
@@ -35277,6 +39113,8 @@ Ontologia:
         nome: IDS_1909
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-05"
           bimbr.objeto: "Tubulação de esgoto / pluvial"
@@ -35290,6 +39128,8 @@ Ontologia:
         nome: IDS_1910
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-05"
           bimbr.objeto: "Tubulação de esgoto / pluvial"
@@ -35303,6 +39143,8 @@ Ontologia:
         nome: IDS_1911
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-05"
           bimbr.objeto: "Tubulação de esgoto / pluvial"
@@ -35316,6 +39158,8 @@ Ontologia:
         nome: IDS_1912
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-05"
           bimbr.objeto: "Tubulação de esgoto / pluvial"
@@ -35329,6 +39173,8 @@ Ontologia:
         nome: IDS_1913
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-05"
           bimbr.objeto: "Tubulação de esgoto / pluvial"
@@ -35342,6 +39188,8 @@ Ontologia:
         nome: IDS_1914
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-06"
           bimbr.objeto: "Caixa de inspeção / gordura / passagem"
@@ -35355,6 +39203,8 @@ Ontologia:
         nome: IDS_1915
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-06"
           bimbr.objeto: "Caixa de inspeção / gordura / passagem"
@@ -35368,6 +39218,8 @@ Ontologia:
         nome: IDS_1916
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-06"
           bimbr.objeto: "Caixa de inspeção / gordura / passagem"
@@ -35381,6 +39233,8 @@ Ontologia:
         nome: IDS_1917
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-06"
           bimbr.objeto: "Caixa de inspeção / gordura / passagem"
@@ -35394,6 +39248,8 @@ Ontologia:
         nome: IDS_1918
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-06"
           bimbr.objeto: "Caixa de inspeção / gordura / passagem"
@@ -35407,6 +39263,8 @@ Ontologia:
         nome: IDS_1919
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-06"
           bimbr.objeto: "Caixa de inspeção / gordura / passagem"
@@ -35420,6 +39278,8 @@ Ontologia:
         nome: IDS_1920
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-06"
           bimbr.objeto: "Caixa de inspeção / gordura / passagem"
@@ -35433,6 +39293,8 @@ Ontologia:
         nome: IDS_1921
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-06"
           bimbr.objeto: "Caixa de inspeção / gordura / passagem"
@@ -35446,6 +39308,8 @@ Ontologia:
         nome: IDS_1922
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-06"
           bimbr.objeto: "Caixa de inspeção / gordura / passagem"
@@ -35459,6 +39323,8 @@ Ontologia:
         nome: IDS_1923
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-06"
           bimbr.objeto: "Caixa de inspeção / gordura / passagem"
@@ -35472,6 +39338,8 @@ Ontologia:
         nome: IDS_1924
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-07"
           bimbr.objeto: "Quadro de distribuição"
@@ -35485,6 +39353,8 @@ Ontologia:
         nome: IDS_1925
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-07"
           bimbr.objeto: "Quadro de distribuição"
@@ -35498,6 +39368,8 @@ Ontologia:
         nome: IDS_1926
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-07"
           bimbr.objeto: "Quadro de distribuição"
@@ -35511,6 +39383,8 @@ Ontologia:
         nome: IDS_1927
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-07"
           bimbr.objeto: "Quadro de distribuição"
@@ -35524,6 +39398,8 @@ Ontologia:
         nome: IDS_1928
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-07"
           bimbr.objeto: "Quadro de distribuição"
@@ -35537,6 +39413,8 @@ Ontologia:
         nome: IDS_1929
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-07"
           bimbr.objeto: "Quadro de distribuição"
@@ -35550,6 +39428,8 @@ Ontologia:
         nome: IDS_1930
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-07"
           bimbr.objeto: "Quadro de distribuição"
@@ -35563,6 +39443,8 @@ Ontologia:
         nome: IDS_1931
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-07"
           bimbr.objeto: "Quadro de distribuição"
@@ -35576,6 +39458,8 @@ Ontologia:
         nome: IDS_1932
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-07"
           bimbr.objeto: "Quadro de distribuição"
@@ -35589,6 +39473,8 @@ Ontologia:
         nome: IDS_1933
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-07"
           bimbr.objeto: "Quadro de distribuição"
@@ -35602,6 +39488,8 @@ Ontologia:
         nome: IDS_1934
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-07"
           bimbr.objeto: "Quadro de distribuição"
@@ -35615,6 +39503,8 @@ Ontologia:
         nome: IDS_1935
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-08"
           bimbr.objeto: "Disjuntor / dispositivo de proteção"
@@ -35628,6 +39518,8 @@ Ontologia:
         nome: IDS_1936
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-08"
           bimbr.objeto: "Disjuntor / dispositivo de proteção"
@@ -35641,6 +39533,8 @@ Ontologia:
         nome: IDS_1937
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-08"
           bimbr.objeto: "Disjuntor / dispositivo de proteção"
@@ -35654,6 +39548,8 @@ Ontologia:
         nome: IDS_1938
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-08"
           bimbr.objeto: "Disjuntor / dispositivo de proteção"
@@ -35667,6 +39563,8 @@ Ontologia:
         nome: IDS_1939
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-08"
           bimbr.objeto: "Disjuntor / dispositivo de proteção"
@@ -35680,6 +39578,8 @@ Ontologia:
         nome: IDS_1940
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-08"
           bimbr.objeto: "Disjuntor / dispositivo de proteção"
@@ -35693,6 +39593,8 @@ Ontologia:
         nome: IDS_1941
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-08"
           bimbr.objeto: "Disjuntor / dispositivo de proteção"
@@ -35706,6 +39608,8 @@ Ontologia:
         nome: IDS_1942
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-08"
           bimbr.objeto: "Disjuntor / dispositivo de proteção"
@@ -35719,6 +39623,8 @@ Ontologia:
         nome: IDS_1943
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-08"
           bimbr.objeto: "Disjuntor / dispositivo de proteção"
@@ -35732,6 +39638,8 @@ Ontologia:
         nome: IDS_1944
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-08"
           bimbr.objeto: "Disjuntor / dispositivo de proteção"
@@ -35745,6 +39653,8 @@ Ontologia:
         nome: IDS_1945
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-09"
           bimbr.objeto: "Eletroduto / eletrocalha"
@@ -35758,6 +39668,8 @@ Ontologia:
         nome: IDS_1946
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-09"
           bimbr.objeto: "Eletroduto / eletrocalha"
@@ -35771,6 +39683,8 @@ Ontologia:
         nome: IDS_1947
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-09"
           bimbr.objeto: "Eletroduto / eletrocalha"
@@ -35784,6 +39698,8 @@ Ontologia:
         nome: IDS_1948
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-09"
           bimbr.objeto: "Eletroduto / eletrocalha"
@@ -35797,6 +39713,8 @@ Ontologia:
         nome: IDS_1949
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-09"
           bimbr.objeto: "Eletroduto / eletrocalha"
@@ -35810,6 +39728,8 @@ Ontologia:
         nome: IDS_1950
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-09"
           bimbr.objeto: "Eletroduto / eletrocalha"
@@ -35823,6 +39743,8 @@ Ontologia:
         nome: IDS_1951
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-09"
           bimbr.objeto: "Eletroduto / eletrocalha"
@@ -35836,6 +39758,8 @@ Ontologia:
         nome: IDS_1952
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-09"
           bimbr.objeto: "Eletroduto / eletrocalha"
@@ -35849,6 +39773,8 @@ Ontologia:
         nome: IDS_1953
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-09"
           bimbr.objeto: "Eletroduto / eletrocalha"
@@ -35862,6 +39788,8 @@ Ontologia:
         nome: IDS_1954
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-09"
           bimbr.objeto: "Eletroduto / eletrocalha"
@@ -35875,6 +39803,8 @@ Ontologia:
         nome: IDS_1955
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-09"
           bimbr.objeto: "Eletroduto / eletrocalha"
@@ -35888,6 +39818,8 @@ Ontologia:
         nome: IDS_1956
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-10"
           bimbr.objeto: "Circuito / condutor"
@@ -35901,6 +39833,8 @@ Ontologia:
         nome: IDS_1957
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-10"
           bimbr.objeto: "Circuito / condutor"
@@ -35914,6 +39848,8 @@ Ontologia:
         nome: IDS_1958
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-10"
           bimbr.objeto: "Circuito / condutor"
@@ -35927,6 +39863,8 @@ Ontologia:
         nome: IDS_1959
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-10"
           bimbr.objeto: "Circuito / condutor"
@@ -35940,6 +39878,8 @@ Ontologia:
         nome: IDS_1960
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-10"
           bimbr.objeto: "Circuito / condutor"
@@ -35953,6 +39893,8 @@ Ontologia:
         nome: IDS_1961
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-10"
           bimbr.objeto: "Circuito / condutor"
@@ -35966,6 +39908,8 @@ Ontologia:
         nome: IDS_1962
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-10"
           bimbr.objeto: "Circuito / condutor"
@@ -35979,6 +39923,8 @@ Ontologia:
         nome: IDS_1963
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-10"
           bimbr.objeto: "Circuito / condutor"
@@ -35992,6 +39938,8 @@ Ontologia:
         nome: IDS_1964
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-10"
           bimbr.objeto: "Circuito / condutor"
@@ -36005,6 +39953,8 @@ Ontologia:
         nome: IDS_1965
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-10"
           bimbr.objeto: "Circuito / condutor"
@@ -36018,6 +39968,8 @@ Ontologia:
         nome: IDS_1966
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-11"
           bimbr.objeto: "Tomada"
@@ -36031,6 +39983,8 @@ Ontologia:
         nome: IDS_1967
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-11"
           bimbr.objeto: "Tomada"
@@ -36044,6 +39998,8 @@ Ontologia:
         nome: IDS_1968
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-11"
           bimbr.objeto: "Tomada"
@@ -36057,6 +40013,8 @@ Ontologia:
         nome: IDS_1969
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-11"
           bimbr.objeto: "Tomada"
@@ -36070,6 +40028,8 @@ Ontologia:
         nome: IDS_1970
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-11"
           bimbr.objeto: "Tomada"
@@ -36083,6 +40043,8 @@ Ontologia:
         nome: IDS_1971
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-11"
           bimbr.objeto: "Tomada"
@@ -36096,6 +40058,8 @@ Ontologia:
         nome: IDS_1972
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-11"
           bimbr.objeto: "Tomada"
@@ -36109,6 +40073,8 @@ Ontologia:
         nome: IDS_1973
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-11"
           bimbr.objeto: "Tomada"
@@ -36122,6 +40088,8 @@ Ontologia:
         nome: IDS_1974
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-11"
           bimbr.objeto: "Tomada"
@@ -36135,6 +40103,8 @@ Ontologia:
         nome: IDS_1975
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-11"
           bimbr.objeto: "Tomada"
@@ -36148,6 +40118,8 @@ Ontologia:
         nome: IDS_1976
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-11"
           bimbr.objeto: "Tomada"
@@ -36161,6 +40133,8 @@ Ontologia:
         nome: IDS_1977
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-12"
           bimbr.objeto: "Interruptor"
@@ -36174,6 +40148,8 @@ Ontologia:
         nome: IDS_1978
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-12"
           bimbr.objeto: "Interruptor"
@@ -36187,6 +40163,8 @@ Ontologia:
         nome: IDS_1979
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-12"
           bimbr.objeto: "Interruptor"
@@ -36200,6 +40178,8 @@ Ontologia:
         nome: IDS_1980
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-12"
           bimbr.objeto: "Interruptor"
@@ -36213,6 +40193,8 @@ Ontologia:
         nome: IDS_1981
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-12"
           bimbr.objeto: "Interruptor"
@@ -36226,6 +40208,8 @@ Ontologia:
         nome: IDS_1982
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-12"
           bimbr.objeto: "Interruptor"
@@ -36239,6 +40223,8 @@ Ontologia:
         nome: IDS_1983
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-12"
           bimbr.objeto: "Interruptor"
@@ -36252,6 +40238,8 @@ Ontologia:
         nome: IDS_1984
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-12"
           bimbr.objeto: "Interruptor"
@@ -36265,6 +40253,8 @@ Ontologia:
         nome: IDS_1985
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-12"
           bimbr.objeto: "Interruptor"
@@ -36278,6 +40268,8 @@ Ontologia:
         nome: IDS_1986
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-12"
           bimbr.objeto: "Interruptor"
@@ -36291,6 +40283,8 @@ Ontologia:
         nome: IDS_1987
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-13"
           bimbr.objeto: "Luminária"
@@ -36304,6 +40298,8 @@ Ontologia:
         nome: IDS_1988
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-13"
           bimbr.objeto: "Luminária"
@@ -36317,6 +40313,8 @@ Ontologia:
         nome: IDS_1989
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-13"
           bimbr.objeto: "Luminária"
@@ -36330,6 +40328,8 @@ Ontologia:
         nome: IDS_1990
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-13"
           bimbr.objeto: "Luminária"
@@ -36343,6 +40343,8 @@ Ontologia:
         nome: IDS_1991
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-13"
           bimbr.objeto: "Luminária"
@@ -36356,6 +40358,8 @@ Ontologia:
         nome: IDS_1992
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-13"
           bimbr.objeto: "Luminária"
@@ -36369,6 +40373,8 @@ Ontologia:
         nome: IDS_1993
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-13"
           bimbr.objeto: "Luminária"
@@ -36382,6 +40388,8 @@ Ontologia:
         nome: IDS_1994
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-13"
           bimbr.objeto: "Luminária"
@@ -36395,6 +40403,8 @@ Ontologia:
         nome: IDS_1995
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-13"
           bimbr.objeto: "Luminária"
@@ -36408,6 +40418,8 @@ Ontologia:
         nome: IDS_1996
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-13"
           bimbr.objeto: "Luminária"
@@ -36421,6 +40433,8 @@ Ontologia:
         nome: IDS_1997
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-13"
           bimbr.objeto: "Luminária"
@@ -36434,6 +40448,8 @@ Ontologia:
         nome: IDS_1998
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-14"
           bimbr.objeto: "Equipamento de climatização"
@@ -36447,6 +40463,8 @@ Ontologia:
         nome: IDS_1999
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-14"
           bimbr.objeto: "Equipamento de climatização"
@@ -36460,6 +40478,8 @@ Ontologia:
         nome: IDS_2000
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-14"
           bimbr.objeto: "Equipamento de climatização"
@@ -36473,6 +40493,8 @@ Ontologia:
         nome: IDS_2001
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-14"
           bimbr.objeto: "Equipamento de climatização"
@@ -36486,6 +40508,8 @@ Ontologia:
         nome: IDS_2002
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-14"
           bimbr.objeto: "Equipamento de climatização"
@@ -36499,6 +40523,8 @@ Ontologia:
         nome: IDS_2003
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-14"
           bimbr.objeto: "Equipamento de climatização"
@@ -36512,6 +40538,8 @@ Ontologia:
         nome: IDS_2004
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-14"
           bimbr.objeto: "Equipamento de climatização"
@@ -36525,6 +40553,8 @@ Ontologia:
         nome: IDS_2005
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-14"
           bimbr.objeto: "Equipamento de climatização"
@@ -36538,6 +40568,8 @@ Ontologia:
         nome: IDS_2006
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-14"
           bimbr.objeto: "Equipamento de climatização"
@@ -36551,6 +40583,8 @@ Ontologia:
         nome: IDS_2007
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-14"
           bimbr.objeto: "Equipamento de climatização"
@@ -36564,6 +40598,8 @@ Ontologia:
         nome: IDS_2008
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-15"
           bimbr.objeto: "Duto de ar"
@@ -36577,6 +40613,8 @@ Ontologia:
         nome: IDS_2009
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-15"
           bimbr.objeto: "Duto de ar"
@@ -36590,6 +40628,8 @@ Ontologia:
         nome: IDS_2010
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-15"
           bimbr.objeto: "Duto de ar"
@@ -36603,6 +40643,8 @@ Ontologia:
         nome: IDS_2011
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-15"
           bimbr.objeto: "Duto de ar"
@@ -36616,6 +40658,8 @@ Ontologia:
         nome: IDS_2012
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-15"
           bimbr.objeto: "Duto de ar"
@@ -36629,6 +40673,8 @@ Ontologia:
         nome: IDS_2013
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-15"
           bimbr.objeto: "Duto de ar"
@@ -36642,6 +40688,8 @@ Ontologia:
         nome: IDS_2014
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-15"
           bimbr.objeto: "Duto de ar"
@@ -36655,6 +40703,8 @@ Ontologia:
         nome: IDS_2015
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-15"
           bimbr.objeto: "Duto de ar"
@@ -36668,6 +40718,8 @@ Ontologia:
         nome: IDS_2016
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-15"
           bimbr.objeto: "Duto de ar"
@@ -36681,6 +40733,8 @@ Ontologia:
         nome: IDS_2017
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-15"
           bimbr.objeto: "Duto de ar"
@@ -36694,6 +40748,8 @@ Ontologia:
         nome: IDS_2018
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-15"
           bimbr.objeto: "Duto de ar"
@@ -36707,6 +40763,8 @@ Ontologia:
         nome: IDS_2019
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-16"
           bimbr.objeto: "Difusor / grelha"
@@ -36720,6 +40778,8 @@ Ontologia:
         nome: IDS_2020
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-16"
           bimbr.objeto: "Difusor / grelha"
@@ -36733,6 +40793,8 @@ Ontologia:
         nome: IDS_2021
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-16"
           bimbr.objeto: "Difusor / grelha"
@@ -36746,6 +40808,8 @@ Ontologia:
         nome: IDS_2022
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-16"
           bimbr.objeto: "Difusor / grelha"
@@ -36759,6 +40823,8 @@ Ontologia:
         nome: IDS_2023
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-16"
           bimbr.objeto: "Difusor / grelha"
@@ -36772,6 +40838,8 @@ Ontologia:
         nome: IDS_2024
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-16"
           bimbr.objeto: "Difusor / grelha"
@@ -36785,6 +40853,8 @@ Ontologia:
         nome: IDS_2025
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-16"
           bimbr.objeto: "Difusor / grelha"
@@ -36798,6 +40868,8 @@ Ontologia:
         nome: IDS_2026
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-16"
           bimbr.objeto: "Difusor / grelha"
@@ -36811,6 +40883,8 @@ Ontologia:
         nome: IDS_2027
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-16"
           bimbr.objeto: "Difusor / grelha"
@@ -36824,6 +40898,8 @@ Ontologia:
         nome: IDS_2028
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-16"
           bimbr.objeto: "Difusor / grelha"
@@ -36837,6 +40913,8 @@ Ontologia:
         nome: IDS_2029
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-17"
           bimbr.objeto: "Hidrante / extintor"
@@ -36850,6 +40928,8 @@ Ontologia:
         nome: IDS_2030
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-17"
           bimbr.objeto: "Hidrante / extintor"
@@ -36863,6 +40943,8 @@ Ontologia:
         nome: IDS_2031
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-17"
           bimbr.objeto: "Hidrante / extintor"
@@ -36876,6 +40958,8 @@ Ontologia:
         nome: IDS_2032
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-17"
           bimbr.objeto: "Hidrante / extintor"
@@ -36889,6 +40973,8 @@ Ontologia:
         nome: IDS_2033
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-17"
           bimbr.objeto: "Hidrante / extintor"
@@ -36902,6 +40988,8 @@ Ontologia:
         nome: IDS_2034
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-17"
           bimbr.objeto: "Hidrante / extintor"
@@ -36915,6 +41003,8 @@ Ontologia:
         nome: IDS_2035
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-17"
           bimbr.objeto: "Hidrante / extintor"
@@ -36928,6 +41018,8 @@ Ontologia:
         nome: IDS_2036
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-17"
           bimbr.objeto: "Hidrante / extintor"
@@ -36941,6 +41033,8 @@ Ontologia:
         nome: IDS_2037
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-17"
           bimbr.objeto: "Hidrante / extintor"
@@ -36954,6 +41048,8 @@ Ontologia:
         nome: IDS_2038
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-17"
           bimbr.objeto: "Hidrante / extintor"
@@ -36967,6 +41063,8 @@ Ontologia:
         nome: IDS_2039
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-18"
           bimbr.objeto: "Detector / alarme / sinalização de emergência"
@@ -36980,6 +41078,8 @@ Ontologia:
         nome: IDS_2040
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-18"
           bimbr.objeto: "Detector / alarme / sinalização de emergência"
@@ -36993,6 +41093,8 @@ Ontologia:
         nome: IDS_2041
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-18"
           bimbr.objeto: "Detector / alarme / sinalização de emergência"
@@ -37006,6 +41108,8 @@ Ontologia:
         nome: IDS_2042
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-18"
           bimbr.objeto: "Detector / alarme / sinalização de emergência"
@@ -37019,6 +41123,8 @@ Ontologia:
         nome: IDS_2043
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-18"
           bimbr.objeto: "Detector / alarme / sinalização de emergência"
@@ -37032,6 +41138,8 @@ Ontologia:
         nome: IDS_2044
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-18"
           bimbr.objeto: "Detector / alarme / sinalização de emergência"
@@ -37045,6 +41153,8 @@ Ontologia:
         nome: IDS_2045
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-18"
           bimbr.objeto: "Detector / alarme / sinalização de emergência"
@@ -37058,6 +41168,8 @@ Ontologia:
         nome: IDS_2046
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-18"
           bimbr.objeto: "Detector / alarme / sinalização de emergência"
@@ -37071,6 +41183,8 @@ Ontologia:
         nome: IDS_2047
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-18"
           bimbr.objeto: "Detector / alarme / sinalização de emergência"
@@ -37084,6 +41198,8 @@ Ontologia:
         nome: IDS_2048
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-18"
           bimbr.objeto: "Detector / alarme / sinalização de emergência"
@@ -37097,6 +41213,8 @@ Ontologia:
         nome: IDS_2049
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-19"
           bimbr.objeto: "SPDA (captação, descida, aterramento)"
@@ -37110,6 +41228,8 @@ Ontologia:
         nome: IDS_2050
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-19"
           bimbr.objeto: "SPDA (captação, descida, aterramento)"
@@ -37123,6 +41243,8 @@ Ontologia:
         nome: IDS_2051
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-19"
           bimbr.objeto: "SPDA (captação, descida, aterramento)"
@@ -37136,6 +41258,8 @@ Ontologia:
         nome: IDS_2052
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-19"
           bimbr.objeto: "SPDA (captação, descida, aterramento)"
@@ -37149,6 +41273,8 @@ Ontologia:
         nome: IDS_2053
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-19"
           bimbr.objeto: "SPDA (captação, descida, aterramento)"
@@ -37162,6 +41288,8 @@ Ontologia:
         nome: IDS_2054
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-19"
           bimbr.objeto: "SPDA (captação, descida, aterramento)"
@@ -37175,6 +41303,8 @@ Ontologia:
         nome: IDS_2055
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-19"
           bimbr.objeto: "SPDA (captação, descida, aterramento)"
@@ -37188,6 +41318,8 @@ Ontologia:
         nome: IDS_2056
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-19"
           bimbr.objeto: "SPDA (captação, descida, aterramento)"
@@ -37201,6 +41333,8 @@ Ontologia:
         nome: IDS_2057
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-19"
           bimbr.objeto: "SPDA (captação, descida, aterramento)"
@@ -37214,6 +41348,8 @@ Ontologia:
         nome: IDS_2058
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-19"
           bimbr.objeto: "SPDA (captação, descida, aterramento)"
@@ -37227,6 +41363,8 @@ Ontologia:
         nome: IDS_2059
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "C-01"
           bimbr.objeto: "Projeto"
@@ -37240,6 +41378,8 @@ Ontologia:
         nome: IDS_2060
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "C-01"
           bimbr.objeto: "Projeto"
@@ -37253,6 +41393,8 @@ Ontologia:
         nome: IDS_2061
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "C-01"
           bimbr.objeto: "Projeto"
@@ -37266,6 +41408,8 @@ Ontologia:
         nome: IDS_2062
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "C-01"
           bimbr.objeto: "Projeto"
@@ -37279,6 +41423,8 @@ Ontologia:
         nome: IDS_2063
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "C-01"
           bimbr.objeto: "Projeto"
@@ -37292,6 +41438,8 @@ Ontologia:
         nome: IDS_2064
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "C-01"
           bimbr.objeto: "Projeto"
@@ -37305,6 +41453,8 @@ Ontologia:
         nome: IDS_2065
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "C-01"
           bimbr.objeto: "Projeto"
@@ -37318,6 +41468,8 @@ Ontologia:
         nome: IDS_2066
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "C-01"
           bimbr.objeto: "Projeto"
@@ -37331,6 +41483,8 @@ Ontologia:
         nome: IDS_2067
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "C-02"
           bimbr.objeto: "Terreno"
@@ -37344,6 +41498,8 @@ Ontologia:
         nome: IDS_2068
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "C-02"
           bimbr.objeto: "Terreno"
@@ -37357,6 +41513,8 @@ Ontologia:
         nome: IDS_2069
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "C-02"
           bimbr.objeto: "Terreno"
@@ -37370,6 +41528,8 @@ Ontologia:
         nome: IDS_2070
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "C-02"
           bimbr.objeto: "Terreno"
@@ -37383,6 +41543,8 @@ Ontologia:
         nome: IDS_2071
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "C-02"
           bimbr.objeto: "Terreno"
@@ -37396,6 +41558,8 @@ Ontologia:
         nome: IDS_2072
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "C-03"
           bimbr.objeto: "Edificação"
@@ -37409,6 +41573,8 @@ Ontologia:
         nome: IDS_2073
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "C-03"
           bimbr.objeto: "Edificação"
@@ -37422,6 +41588,8 @@ Ontologia:
         nome: IDS_2074
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "C-03"
           bimbr.objeto: "Edificação"
@@ -37435,6 +41603,8 @@ Ontologia:
         nome: IDS_2075
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "C-03"
           bimbr.objeto: "Edificação"
@@ -37448,6 +41618,8 @@ Ontologia:
         nome: IDS_2076
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "C-04"
           bimbr.objeto: "Pavimento"
@@ -37461,6 +41633,8 @@ Ontologia:
         nome: IDS_2077
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "C-04"
           bimbr.objeto: "Pavimento"
@@ -37474,6 +41648,8 @@ Ontologia:
         nome: IDS_2078
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "C-05"
           bimbr.objeto: "Ambiente"
@@ -37487,6 +41663,8 @@ Ontologia:
         nome: IDS_2079
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "C-05"
           bimbr.objeto: "Ambiente"
@@ -37500,6 +41678,8 @@ Ontologia:
         nome: IDS_2080
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "C-05"
           bimbr.objeto: "Ambiente"
@@ -37513,6 +41693,8 @@ Ontologia:
         nome: IDS_2081
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "C-05"
           bimbr.objeto: "Ambiente"
@@ -37526,6 +41708,8 @@ Ontologia:
         nome: IDS_2082
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "C-05"
           bimbr.objeto: "Ambiente"
@@ -37539,6 +41723,8 @@ Ontologia:
         nome: IDS_2083
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "C-05"
           bimbr.objeto: "Ambiente"
@@ -37552,6 +41738,8 @@ Ontologia:
         nome: IDS_2084
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "C-05"
           bimbr.objeto: "Ambiente"
@@ -37565,6 +41753,8 @@ Ontologia:
         nome: IDS_2085
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "C-05"
           bimbr.objeto: "Ambiente"
@@ -37578,6 +41768,8 @@ Ontologia:
         nome: IDS_2086
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "C-05"
           bimbr.objeto: "Ambiente"
@@ -37591,6 +41783,8 @@ Ontologia:
         nome: IDS_2087
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "A-01"
           bimbr.objeto: "Parede de vedação"
@@ -37604,6 +41798,8 @@ Ontologia:
         nome: IDS_2088
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "A-01"
           bimbr.objeto: "Parede de vedação"
@@ -37617,6 +41813,8 @@ Ontologia:
         nome: IDS_2089
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "A-01"
           bimbr.objeto: "Parede de vedação"
@@ -37630,6 +41828,8 @@ Ontologia:
         nome: IDS_2090
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "A-01"
           bimbr.objeto: "Parede de vedação"
@@ -37643,6 +41843,8 @@ Ontologia:
         nome: IDS_2091
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "A-01"
           bimbr.objeto: "Parede de vedação"
@@ -37656,6 +41858,8 @@ Ontologia:
         nome: IDS_2092
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "A-01"
           bimbr.objeto: "Parede de vedação"
@@ -37669,6 +41873,8 @@ Ontologia:
         nome: IDS_2093
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "A-02"
           bimbr.objeto: "Porta"
@@ -37682,6 +41888,8 @@ Ontologia:
         nome: IDS_2094
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "A-02"
           bimbr.objeto: "Porta"
@@ -37695,6 +41903,8 @@ Ontologia:
         nome: IDS_2095
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "A-02"
           bimbr.objeto: "Porta"
@@ -37708,6 +41918,8 @@ Ontologia:
         nome: IDS_2096
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "A-02"
           bimbr.objeto: "Porta"
@@ -37721,6 +41933,8 @@ Ontologia:
         nome: IDS_2097
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "A-02"
           bimbr.objeto: "Porta"
@@ -37734,6 +41948,8 @@ Ontologia:
         nome: IDS_2098
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "A-02"
           bimbr.objeto: "Porta"
@@ -37747,6 +41963,8 @@ Ontologia:
         nome: IDS_2099
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "A-02"
           bimbr.objeto: "Porta"
@@ -37760,6 +41978,8 @@ Ontologia:
         nome: IDS_2100
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "A-03"
           bimbr.objeto: "Janela"
@@ -37773,6 +41993,8 @@ Ontologia:
         nome: IDS_2101
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "A-03"
           bimbr.objeto: "Janela"
@@ -37786,6 +42008,8 @@ Ontologia:
         nome: IDS_2102
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "A-03"
           bimbr.objeto: "Janela"
@@ -37799,6 +42023,8 @@ Ontologia:
         nome: IDS_2103
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "A-03"
           bimbr.objeto: "Janela"
@@ -37812,6 +42038,8 @@ Ontologia:
         nome: IDS_2104
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "A-03"
           bimbr.objeto: "Janela"
@@ -37825,6 +42053,8 @@ Ontologia:
         nome: IDS_2105
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "A-03"
           bimbr.objeto: "Janela"
@@ -37838,6 +42068,8 @@ Ontologia:
         nome: IDS_2106
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "A-03"
           bimbr.objeto: "Janela"
@@ -37851,6 +42083,8 @@ Ontologia:
         nome: IDS_2107
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "A-04"
           bimbr.objeto: "Revestimento de piso"
@@ -37864,6 +42098,8 @@ Ontologia:
         nome: IDS_2108
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "A-04"
           bimbr.objeto: "Revestimento de piso"
@@ -37877,6 +42113,8 @@ Ontologia:
         nome: IDS_2109
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "A-04"
           bimbr.objeto: "Revestimento de piso"
@@ -37890,6 +42128,8 @@ Ontologia:
         nome: IDS_2110
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "A-04"
           bimbr.objeto: "Revestimento de piso"
@@ -37903,6 +42143,8 @@ Ontologia:
         nome: IDS_2111
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "A-04"
           bimbr.objeto: "Revestimento de piso"
@@ -37916,6 +42158,8 @@ Ontologia:
         nome: IDS_2112
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "A-04"
           bimbr.objeto: "Revestimento de piso"
@@ -37929,6 +42173,8 @@ Ontologia:
         nome: IDS_2113
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "A-05"
           bimbr.objeto: "Forro"
@@ -37942,6 +42188,8 @@ Ontologia:
         nome: IDS_2114
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "A-05"
           bimbr.objeto: "Forro"
@@ -37955,6 +42203,8 @@ Ontologia:
         nome: IDS_2115
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "A-05"
           bimbr.objeto: "Forro"
@@ -37968,6 +42218,8 @@ Ontologia:
         nome: IDS_2116
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "A-05"
           bimbr.objeto: "Forro"
@@ -37981,6 +42233,8 @@ Ontologia:
         nome: IDS_2117
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "A-05"
           bimbr.objeto: "Forro"
@@ -37994,6 +42248,8 @@ Ontologia:
         nome: IDS_2118
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "A-05"
           bimbr.objeto: "Forro"
@@ -38007,6 +42263,8 @@ Ontologia:
         nome: IDS_2119
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "A-06"
           bimbr.objeto: "Revestimento de parede"
@@ -38020,6 +42278,8 @@ Ontologia:
         nome: IDS_2120
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "A-06"
           bimbr.objeto: "Revestimento de parede"
@@ -38033,6 +42293,8 @@ Ontologia:
         nome: IDS_2121
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "A-06"
           bimbr.objeto: "Revestimento de parede"
@@ -38046,6 +42308,8 @@ Ontologia:
         nome: IDS_2122
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "A-06"
           bimbr.objeto: "Revestimento de parede"
@@ -38059,6 +42323,8 @@ Ontologia:
         nome: IDS_2123
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "A-06"
           bimbr.objeto: "Revestimento de parede"
@@ -38072,6 +42338,8 @@ Ontologia:
         nome: IDS_2124
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "A-06"
           bimbr.objeto: "Revestimento de parede"
@@ -38085,6 +42353,8 @@ Ontologia:
         nome: IDS_2125
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "A-07"
           bimbr.objeto: "Cobertura / telhado"
@@ -38098,6 +42368,8 @@ Ontologia:
         nome: IDS_2126
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "A-07"
           bimbr.objeto: "Cobertura / telhado"
@@ -38111,6 +42383,8 @@ Ontologia:
         nome: IDS_2127
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "A-07"
           bimbr.objeto: "Cobertura / telhado"
@@ -38124,6 +42398,8 @@ Ontologia:
         nome: IDS_2128
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "A-07"
           bimbr.objeto: "Cobertura / telhado"
@@ -38137,6 +42413,8 @@ Ontologia:
         nome: IDS_2129
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "A-07"
           bimbr.objeto: "Cobertura / telhado"
@@ -38150,6 +42428,8 @@ Ontologia:
         nome: IDS_2130
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "A-07"
           bimbr.objeto: "Cobertura / telhado"
@@ -38163,6 +42443,8 @@ Ontologia:
         nome: IDS_2131
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "A-08"
           bimbr.objeto: "Escada"
@@ -38176,6 +42458,8 @@ Ontologia:
         nome: IDS_2132
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "A-08"
           bimbr.objeto: "Escada"
@@ -38189,6 +42473,8 @@ Ontologia:
         nome: IDS_2133
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "A-08"
           bimbr.objeto: "Escada"
@@ -38202,6 +42488,8 @@ Ontologia:
         nome: IDS_2134
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "A-08"
           bimbr.objeto: "Escada"
@@ -38215,6 +42503,8 @@ Ontologia:
         nome: IDS_2135
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "A-08"
           bimbr.objeto: "Escada"
@@ -38228,6 +42518,8 @@ Ontologia:
         nome: IDS_2136
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "A-08"
           bimbr.objeto: "Escada"
@@ -38241,6 +42533,8 @@ Ontologia:
         nome: IDS_2137
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "A-09"
           bimbr.objeto: "Rampa"
@@ -38254,6 +42548,8 @@ Ontologia:
         nome: IDS_2138
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "A-09"
           bimbr.objeto: "Rampa"
@@ -38267,6 +42563,8 @@ Ontologia:
         nome: IDS_2139
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "A-09"
           bimbr.objeto: "Rampa"
@@ -38280,6 +42578,8 @@ Ontologia:
         nome: IDS_2140
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "A-09"
           bimbr.objeto: "Rampa"
@@ -38293,6 +42593,8 @@ Ontologia:
         nome: IDS_2141
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "A-09"
           bimbr.objeto: "Rampa"
@@ -38306,6 +42608,8 @@ Ontologia:
         nome: IDS_2142
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "A-09"
           bimbr.objeto: "Rampa"
@@ -38319,6 +42623,8 @@ Ontologia:
         nome: IDS_2143
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "A-10"
           bimbr.objeto: "Guarda-corpo / corrimão"
@@ -38332,6 +42638,8 @@ Ontologia:
         nome: IDS_2144
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "A-10"
           bimbr.objeto: "Guarda-corpo / corrimão"
@@ -38345,6 +42653,8 @@ Ontologia:
         nome: IDS_2145
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "A-10"
           bimbr.objeto: "Guarda-corpo / corrimão"
@@ -38358,6 +42668,8 @@ Ontologia:
         nome: IDS_2146
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "A-10"
           bimbr.objeto: "Guarda-corpo / corrimão"
@@ -38371,6 +42683,8 @@ Ontologia:
         nome: IDS_2147
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "A-10"
           bimbr.objeto: "Guarda-corpo / corrimão"
@@ -38384,6 +42698,8 @@ Ontologia:
         nome: IDS_2148
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "A-10"
           bimbr.objeto: "Guarda-corpo / corrimão"
@@ -38397,6 +42713,8 @@ Ontologia:
         nome: IDS_2149
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "A-11"
           bimbr.objeto: "Aparelho sanitário"
@@ -38410,6 +42728,8 @@ Ontologia:
         nome: IDS_2150
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "A-11"
           bimbr.objeto: "Aparelho sanitário"
@@ -38423,6 +42743,8 @@ Ontologia:
         nome: IDS_2151
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "A-11"
           bimbr.objeto: "Aparelho sanitário"
@@ -38436,6 +42758,8 @@ Ontologia:
         nome: IDS_2152
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "A-11"
           bimbr.objeto: "Aparelho sanitário"
@@ -38449,6 +42773,8 @@ Ontologia:
         nome: IDS_2153
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "A-11"
           bimbr.objeto: "Aparelho sanitário"
@@ -38462,6 +42788,8 @@ Ontologia:
         nome: IDS_2154
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "A-11"
           bimbr.objeto: "Aparelho sanitário"
@@ -38475,6 +42803,8 @@ Ontologia:
         nome: IDS_2155
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "A-11"
           bimbr.objeto: "Aparelho sanitário"
@@ -38488,6 +42818,8 @@ Ontologia:
         nome: IDS_2156
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "E-01"
           bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
@@ -38501,6 +42833,8 @@ Ontologia:
         nome: IDS_2157
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "E-01"
           bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
@@ -38514,6 +42848,8 @@ Ontologia:
         nome: IDS_2158
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "E-01"
           bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
@@ -38527,6 +42863,8 @@ Ontologia:
         nome: IDS_2159
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "E-01"
           bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
@@ -38540,6 +42878,8 @@ Ontologia:
         nome: IDS_2160
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "E-01"
           bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
@@ -38553,6 +42893,8 @@ Ontologia:
         nome: IDS_2161
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "E-01"
           bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
@@ -38566,6 +42908,8 @@ Ontologia:
         nome: IDS_2162
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "E-02"
           bimbr.objeto: "Estaca"
@@ -38579,6 +42923,8 @@ Ontologia:
         nome: IDS_2163
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "E-02"
           bimbr.objeto: "Estaca"
@@ -38592,6 +42938,8 @@ Ontologia:
         nome: IDS_2164
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "E-02"
           bimbr.objeto: "Estaca"
@@ -38605,6 +42953,8 @@ Ontologia:
         nome: IDS_2165
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "E-02"
           bimbr.objeto: "Estaca"
@@ -38618,6 +42968,8 @@ Ontologia:
         nome: IDS_2166
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "E-02"
           bimbr.objeto: "Estaca"
@@ -38631,6 +42983,8 @@ Ontologia:
         nome: IDS_2167
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "E-02"
           bimbr.objeto: "Estaca"
@@ -38644,6 +42998,8 @@ Ontologia:
         nome: IDS_2168
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "E-03"
           bimbr.objeto: "Pilar"
@@ -38657,6 +43013,8 @@ Ontologia:
         nome: IDS_2169
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "E-03"
           bimbr.objeto: "Pilar"
@@ -38670,6 +43028,8 @@ Ontologia:
         nome: IDS_2170
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "E-03"
           bimbr.objeto: "Pilar"
@@ -38683,6 +43043,8 @@ Ontologia:
         nome: IDS_2171
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "E-03"
           bimbr.objeto: "Pilar"
@@ -38696,6 +43058,8 @@ Ontologia:
         nome: IDS_2172
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "E-03"
           bimbr.objeto: "Pilar"
@@ -38709,6 +43073,8 @@ Ontologia:
         nome: IDS_2173
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "E-03"
           bimbr.objeto: "Pilar"
@@ -38722,6 +43088,8 @@ Ontologia:
         nome: IDS_2174
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "E-04"
           bimbr.objeto: "Viga"
@@ -38735,6 +43103,8 @@ Ontologia:
         nome: IDS_2175
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "E-04"
           bimbr.objeto: "Viga"
@@ -38748,6 +43118,8 @@ Ontologia:
         nome: IDS_2176
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "E-04"
           bimbr.objeto: "Viga"
@@ -38761,6 +43133,8 @@ Ontologia:
         nome: IDS_2177
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "E-04"
           bimbr.objeto: "Viga"
@@ -38774,6 +43148,8 @@ Ontologia:
         nome: IDS_2178
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "E-04"
           bimbr.objeto: "Viga"
@@ -38787,6 +43163,8 @@ Ontologia:
         nome: IDS_2179
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "E-04"
           bimbr.objeto: "Viga"
@@ -38800,6 +43178,8 @@ Ontologia:
         nome: IDS_2180
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "E-05"
           bimbr.objeto: "Laje"
@@ -38813,6 +43193,8 @@ Ontologia:
         nome: IDS_2181
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "E-05"
           bimbr.objeto: "Laje"
@@ -38826,6 +43208,8 @@ Ontologia:
         nome: IDS_2182
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "E-05"
           bimbr.objeto: "Laje"
@@ -38839,6 +43223,8 @@ Ontologia:
         nome: IDS_2183
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "E-05"
           bimbr.objeto: "Laje"
@@ -38852,6 +43238,8 @@ Ontologia:
         nome: IDS_2184
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "E-05"
           bimbr.objeto: "Laje"
@@ -38865,6 +43253,8 @@ Ontologia:
         nome: IDS_2185
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "E-05"
           bimbr.objeto: "Laje"
@@ -38878,6 +43268,8 @@ Ontologia:
         nome: IDS_2186
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "E-06"
           bimbr.objeto: "Parede estrutural"
@@ -38891,6 +43283,8 @@ Ontologia:
         nome: IDS_2187
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "E-06"
           bimbr.objeto: "Parede estrutural"
@@ -38904,6 +43298,8 @@ Ontologia:
         nome: IDS_2188
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "E-06"
           bimbr.objeto: "Parede estrutural"
@@ -38917,6 +43313,8 @@ Ontologia:
         nome: IDS_2189
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "E-06"
           bimbr.objeto: "Parede estrutural"
@@ -38930,6 +43328,8 @@ Ontologia:
         nome: IDS_2190
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "E-06"
           bimbr.objeto: "Parede estrutural"
@@ -38943,6 +43343,8 @@ Ontologia:
         nome: IDS_2191
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "E-06"
           bimbr.objeto: "Parede estrutural"
@@ -38956,6 +43358,8 @@ Ontologia:
         nome: IDS_2192
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "E-07"
           bimbr.objeto: "Armadura"
@@ -38969,6 +43373,8 @@ Ontologia:
         nome: IDS_2193
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "E-07"
           bimbr.objeto: "Armadura"
@@ -38982,6 +43388,8 @@ Ontologia:
         nome: IDS_2194
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "E-07"
           bimbr.objeto: "Armadura"
@@ -38995,6 +43403,8 @@ Ontologia:
         nome: IDS_2195
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "E-07"
           bimbr.objeto: "Armadura"
@@ -39008,6 +43418,8 @@ Ontologia:
         nome: IDS_2196
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "E-07"
           bimbr.objeto: "Armadura"
@@ -39021,6 +43433,8 @@ Ontologia:
         nome: IDS_2197
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "E-07"
           bimbr.objeto: "Armadura"
@@ -39034,6 +43448,8 @@ Ontologia:
         nome: IDS_2198
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-01"
           bimbr.objeto: "Tubulação de água"
@@ -39047,6 +43463,8 @@ Ontologia:
         nome: IDS_2199
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-01"
           bimbr.objeto: "Tubulação de água"
@@ -39060,6 +43478,8 @@ Ontologia:
         nome: IDS_2200
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-01"
           bimbr.objeto: "Tubulação de água"
@@ -39073,6 +43493,8 @@ Ontologia:
         nome: IDS_2201
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-01"
           bimbr.objeto: "Tubulação de água"
@@ -39086,6 +43508,8 @@ Ontologia:
         nome: IDS_2202
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-01"
           bimbr.objeto: "Tubulação de água"
@@ -39099,6 +43523,8 @@ Ontologia:
         nome: IDS_2203
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-01"
           bimbr.objeto: "Tubulação de água"
@@ -39112,6 +43538,8 @@ Ontologia:
         nome: IDS_2204
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-01"
           bimbr.objeto: "Tubulação de água"
@@ -39125,6 +43553,8 @@ Ontologia:
         nome: IDS_2205
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-02"
           bimbr.objeto: "Conexão hidráulica"
@@ -39138,6 +43568,8 @@ Ontologia:
         nome: IDS_2206
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-02"
           bimbr.objeto: "Conexão hidráulica"
@@ -39151,6 +43583,8 @@ Ontologia:
         nome: IDS_2207
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-02"
           bimbr.objeto: "Conexão hidráulica"
@@ -39164,6 +43598,8 @@ Ontologia:
         nome: IDS_2208
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-02"
           bimbr.objeto: "Conexão hidráulica"
@@ -39177,6 +43613,8 @@ Ontologia:
         nome: IDS_2209
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-02"
           bimbr.objeto: "Conexão hidráulica"
@@ -39190,6 +43628,8 @@ Ontologia:
         nome: IDS_2210
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-02"
           bimbr.objeto: "Conexão hidráulica"
@@ -39203,6 +43643,8 @@ Ontologia:
         nome: IDS_2211
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-02"
           bimbr.objeto: "Conexão hidráulica"
@@ -39216,6 +43658,8 @@ Ontologia:
         nome: IDS_2212
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-03"
           bimbr.objeto: "Registro / válvula"
@@ -39229,6 +43673,8 @@ Ontologia:
         nome: IDS_2213
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-03"
           bimbr.objeto: "Registro / válvula"
@@ -39242,6 +43688,8 @@ Ontologia:
         nome: IDS_2214
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-03"
           bimbr.objeto: "Registro / válvula"
@@ -39255,6 +43703,8 @@ Ontologia:
         nome: IDS_2215
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-03"
           bimbr.objeto: "Registro / válvula"
@@ -39268,6 +43718,8 @@ Ontologia:
         nome: IDS_2216
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-03"
           bimbr.objeto: "Registro / válvula"
@@ -39281,6 +43733,8 @@ Ontologia:
         nome: IDS_2217
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-03"
           bimbr.objeto: "Registro / válvula"
@@ -39294,6 +43748,8 @@ Ontologia:
         nome: IDS_2218
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-04"
           bimbr.objeto: "Reservatório"
@@ -39307,6 +43763,8 @@ Ontologia:
         nome: IDS_2219
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-04"
           bimbr.objeto: "Reservatório"
@@ -39320,6 +43778,8 @@ Ontologia:
         nome: IDS_2220
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-04"
           bimbr.objeto: "Reservatório"
@@ -39333,6 +43793,8 @@ Ontologia:
         nome: IDS_2221
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-04"
           bimbr.objeto: "Reservatório"
@@ -39346,6 +43808,8 @@ Ontologia:
         nome: IDS_2222
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-04"
           bimbr.objeto: "Reservatório"
@@ -39359,6 +43823,8 @@ Ontologia:
         nome: IDS_2223
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-04"
           bimbr.objeto: "Reservatório"
@@ -39372,6 +43838,8 @@ Ontologia:
         nome: IDS_2224
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-05"
           bimbr.objeto: "Tubulação de esgoto / pluvial"
@@ -39385,6 +43853,8 @@ Ontologia:
         nome: IDS_2225
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-05"
           bimbr.objeto: "Tubulação de esgoto / pluvial"
@@ -39398,6 +43868,8 @@ Ontologia:
         nome: IDS_2226
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-05"
           bimbr.objeto: "Tubulação de esgoto / pluvial"
@@ -39411,6 +43883,8 @@ Ontologia:
         nome: IDS_2227
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-05"
           bimbr.objeto: "Tubulação de esgoto / pluvial"
@@ -39424,6 +43898,8 @@ Ontologia:
         nome: IDS_2228
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-05"
           bimbr.objeto: "Tubulação de esgoto / pluvial"
@@ -39437,6 +43913,8 @@ Ontologia:
         nome: IDS_2229
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-05"
           bimbr.objeto: "Tubulação de esgoto / pluvial"
@@ -39450,6 +43928,8 @@ Ontologia:
         nome: IDS_2230
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-05"
           bimbr.objeto: "Tubulação de esgoto / pluvial"
@@ -39463,6 +43943,8 @@ Ontologia:
         nome: IDS_2231
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-06"
           bimbr.objeto: "Caixa de inspeção / gordura / passagem"
@@ -39476,6 +43958,8 @@ Ontologia:
         nome: IDS_2232
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-06"
           bimbr.objeto: "Caixa de inspeção / gordura / passagem"
@@ -39489,6 +43973,8 @@ Ontologia:
         nome: IDS_2233
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-06"
           bimbr.objeto: "Caixa de inspeção / gordura / passagem"
@@ -39502,6 +43988,8 @@ Ontologia:
         nome: IDS_2234
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-06"
           bimbr.objeto: "Caixa de inspeção / gordura / passagem"
@@ -39515,6 +44003,8 @@ Ontologia:
         nome: IDS_2235
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-06"
           bimbr.objeto: "Caixa de inspeção / gordura / passagem"
@@ -39528,6 +44018,8 @@ Ontologia:
         nome: IDS_2236
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-06"
           bimbr.objeto: "Caixa de inspeção / gordura / passagem"
@@ -39541,6 +44033,8 @@ Ontologia:
         nome: IDS_2237
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-06"
           bimbr.objeto: "Caixa de inspeção / gordura / passagem"
@@ -39554,6 +44048,8 @@ Ontologia:
         nome: IDS_2238
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-07"
           bimbr.objeto: "Quadro de distribuição"
@@ -39567,6 +44063,8 @@ Ontologia:
         nome: IDS_2239
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-07"
           bimbr.objeto: "Quadro de distribuição"
@@ -39580,6 +44078,8 @@ Ontologia:
         nome: IDS_2240
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-07"
           bimbr.objeto: "Quadro de distribuição"
@@ -39593,6 +44093,8 @@ Ontologia:
         nome: IDS_2241
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-07"
           bimbr.objeto: "Quadro de distribuição"
@@ -39606,6 +44108,8 @@ Ontologia:
         nome: IDS_2242
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-07"
           bimbr.objeto: "Quadro de distribuição"
@@ -39619,6 +44123,8 @@ Ontologia:
         nome: IDS_2243
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-07"
           bimbr.objeto: "Quadro de distribuição"
@@ -39632,6 +44138,8 @@ Ontologia:
         nome: IDS_2244
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-07"
           bimbr.objeto: "Quadro de distribuição"
@@ -39645,6 +44153,8 @@ Ontologia:
         nome: IDS_2245
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-08"
           bimbr.objeto: "Disjuntor / dispositivo de proteção"
@@ -39658,6 +44168,8 @@ Ontologia:
         nome: IDS_2246
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-08"
           bimbr.objeto: "Disjuntor / dispositivo de proteção"
@@ -39671,6 +44183,8 @@ Ontologia:
         nome: IDS_2247
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-08"
           bimbr.objeto: "Disjuntor / dispositivo de proteção"
@@ -39684,6 +44198,8 @@ Ontologia:
         nome: IDS_2248
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-08"
           bimbr.objeto: "Disjuntor / dispositivo de proteção"
@@ -39697,6 +44213,8 @@ Ontologia:
         nome: IDS_2249
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-08"
           bimbr.objeto: "Disjuntor / dispositivo de proteção"
@@ -39710,6 +44228,8 @@ Ontologia:
         nome: IDS_2250
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-08"
           bimbr.objeto: "Disjuntor / dispositivo de proteção"
@@ -39723,6 +44243,8 @@ Ontologia:
         nome: IDS_2251
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-08"
           bimbr.objeto: "Disjuntor / dispositivo de proteção"
@@ -39736,6 +44258,8 @@ Ontologia:
         nome: IDS_2252
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-09"
           bimbr.objeto: "Eletroduto / eletrocalha"
@@ -39749,6 +44273,8 @@ Ontologia:
         nome: IDS_2253
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-09"
           bimbr.objeto: "Eletroduto / eletrocalha"
@@ -39762,6 +44288,8 @@ Ontologia:
         nome: IDS_2254
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-09"
           bimbr.objeto: "Eletroduto / eletrocalha"
@@ -39775,6 +44303,8 @@ Ontologia:
         nome: IDS_2255
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-09"
           bimbr.objeto: "Eletroduto / eletrocalha"
@@ -39788,6 +44318,8 @@ Ontologia:
         nome: IDS_2256
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-09"
           bimbr.objeto: "Eletroduto / eletrocalha"
@@ -39801,6 +44333,8 @@ Ontologia:
         nome: IDS_2257
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-09"
           bimbr.objeto: "Eletroduto / eletrocalha"
@@ -39814,6 +44348,8 @@ Ontologia:
         nome: IDS_2258
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-10"
           bimbr.objeto: "Circuito / condutor"
@@ -39827,6 +44363,8 @@ Ontologia:
         nome: IDS_2259
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-10"
           bimbr.objeto: "Circuito / condutor"
@@ -39840,6 +44378,8 @@ Ontologia:
         nome: IDS_2260
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-10"
           bimbr.objeto: "Circuito / condutor"
@@ -39853,6 +44393,8 @@ Ontologia:
         nome: IDS_2261
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-10"
           bimbr.objeto: "Circuito / condutor"
@@ -39866,6 +44408,8 @@ Ontologia:
         nome: IDS_2262
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-10"
           bimbr.objeto: "Circuito / condutor"
@@ -39879,6 +44423,8 @@ Ontologia:
         nome: IDS_2263
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-10"
           bimbr.objeto: "Circuito / condutor"
@@ -39892,6 +44438,8 @@ Ontologia:
         nome: IDS_2264
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-10"
           bimbr.objeto: "Circuito / condutor"
@@ -39905,6 +44453,8 @@ Ontologia:
         nome: IDS_2265
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-11"
           bimbr.objeto: "Tomada"
@@ -39918,6 +44468,8 @@ Ontologia:
         nome: IDS_2266
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-11"
           bimbr.objeto: "Tomada"
@@ -39931,6 +44483,8 @@ Ontologia:
         nome: IDS_2267
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-11"
           bimbr.objeto: "Tomada"
@@ -39944,6 +44498,8 @@ Ontologia:
         nome: IDS_2268
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-11"
           bimbr.objeto: "Tomada"
@@ -39957,6 +44513,8 @@ Ontologia:
         nome: IDS_2269
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-11"
           bimbr.objeto: "Tomada"
@@ -39970,6 +44528,8 @@ Ontologia:
         nome: IDS_2270
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-11"
           bimbr.objeto: "Tomada"
@@ -39983,6 +44543,8 @@ Ontologia:
         nome: IDS_2271
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-11"
           bimbr.objeto: "Tomada"
@@ -39996,6 +44558,8 @@ Ontologia:
         nome: IDS_2272
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-12"
           bimbr.objeto: "Interruptor"
@@ -40009,6 +44573,8 @@ Ontologia:
         nome: IDS_2273
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-12"
           bimbr.objeto: "Interruptor"
@@ -40022,6 +44588,8 @@ Ontologia:
         nome: IDS_2274
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-12"
           bimbr.objeto: "Interruptor"
@@ -40035,6 +44603,8 @@ Ontologia:
         nome: IDS_2275
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-12"
           bimbr.objeto: "Interruptor"
@@ -40048,6 +44618,8 @@ Ontologia:
         nome: IDS_2276
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-12"
           bimbr.objeto: "Interruptor"
@@ -40061,6 +44633,8 @@ Ontologia:
         nome: IDS_2277
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-12"
           bimbr.objeto: "Interruptor"
@@ -40074,6 +44648,8 @@ Ontologia:
         nome: IDS_2278
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-13"
           bimbr.objeto: "Luminária"
@@ -40087,6 +44663,8 @@ Ontologia:
         nome: IDS_2279
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-13"
           bimbr.objeto: "Luminária"
@@ -40100,6 +44678,8 @@ Ontologia:
         nome: IDS_2280
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-13"
           bimbr.objeto: "Luminária"
@@ -40113,6 +44693,8 @@ Ontologia:
         nome: IDS_2281
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-13"
           bimbr.objeto: "Luminária"
@@ -40126,6 +44708,8 @@ Ontologia:
         nome: IDS_2282
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-13"
           bimbr.objeto: "Luminária"
@@ -40139,6 +44723,8 @@ Ontologia:
         nome: IDS_2283
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-13"
           bimbr.objeto: "Luminária"
@@ -40152,6 +44738,8 @@ Ontologia:
         nome: IDS_2284
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-13"
           bimbr.objeto: "Luminária"
@@ -40165,6 +44753,8 @@ Ontologia:
         nome: IDS_2285
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-14"
           bimbr.objeto: "Equipamento de climatização"
@@ -40178,6 +44768,8 @@ Ontologia:
         nome: IDS_2286
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-14"
           bimbr.objeto: "Equipamento de climatização"
@@ -40191,6 +44783,8 @@ Ontologia:
         nome: IDS_2287
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-14"
           bimbr.objeto: "Equipamento de climatização"
@@ -40204,6 +44798,8 @@ Ontologia:
         nome: IDS_2288
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-14"
           bimbr.objeto: "Equipamento de climatização"
@@ -40217,6 +44813,8 @@ Ontologia:
         nome: IDS_2289
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-14"
           bimbr.objeto: "Equipamento de climatização"
@@ -40230,6 +44828,8 @@ Ontologia:
         nome: IDS_2290
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-14"
           bimbr.objeto: "Equipamento de climatização"
@@ -40243,6 +44843,8 @@ Ontologia:
         nome: IDS_2291
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-14"
           bimbr.objeto: "Equipamento de climatização"
@@ -40256,6 +44858,8 @@ Ontologia:
         nome: IDS_2292
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-15"
           bimbr.objeto: "Duto de ar"
@@ -40269,6 +44873,8 @@ Ontologia:
         nome: IDS_2293
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-15"
           bimbr.objeto: "Duto de ar"
@@ -40282,6 +44888,8 @@ Ontologia:
         nome: IDS_2294
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-15"
           bimbr.objeto: "Duto de ar"
@@ -40295,6 +44903,8 @@ Ontologia:
         nome: IDS_2295
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-15"
           bimbr.objeto: "Duto de ar"
@@ -40308,6 +44918,8 @@ Ontologia:
         nome: IDS_2296
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-15"
           bimbr.objeto: "Duto de ar"
@@ -40321,6 +44933,8 @@ Ontologia:
         nome: IDS_2297
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-15"
           bimbr.objeto: "Duto de ar"
@@ -40334,6 +44948,8 @@ Ontologia:
         nome: IDS_2298
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-16"
           bimbr.objeto: "Difusor / grelha"
@@ -40347,6 +44963,8 @@ Ontologia:
         nome: IDS_2299
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-16"
           bimbr.objeto: "Difusor / grelha"
@@ -40360,6 +44978,8 @@ Ontologia:
         nome: IDS_2300
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-16"
           bimbr.objeto: "Difusor / grelha"
@@ -40373,6 +44993,8 @@ Ontologia:
         nome: IDS_2301
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-16"
           bimbr.objeto: "Difusor / grelha"
@@ -40386,6 +45008,8 @@ Ontologia:
         nome: IDS_2302
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-16"
           bimbr.objeto: "Difusor / grelha"
@@ -40399,6 +45023,8 @@ Ontologia:
         nome: IDS_2303
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-16"
           bimbr.objeto: "Difusor / grelha"
@@ -40412,6 +45038,8 @@ Ontologia:
         nome: IDS_2304
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-16"
           bimbr.objeto: "Difusor / grelha"
@@ -40425,6 +45053,8 @@ Ontologia:
         nome: IDS_2305
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-17"
           bimbr.objeto: "Hidrante / extintor"
@@ -40438,6 +45068,8 @@ Ontologia:
         nome: IDS_2306
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-17"
           bimbr.objeto: "Hidrante / extintor"
@@ -40451,6 +45083,8 @@ Ontologia:
         nome: IDS_2307
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-17"
           bimbr.objeto: "Hidrante / extintor"
@@ -40464,6 +45098,8 @@ Ontologia:
         nome: IDS_2308
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-17"
           bimbr.objeto: "Hidrante / extintor"
@@ -40477,6 +45113,8 @@ Ontologia:
         nome: IDS_2309
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-17"
           bimbr.objeto: "Hidrante / extintor"
@@ -40490,6 +45128,8 @@ Ontologia:
         nome: IDS_2310
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-17"
           bimbr.objeto: "Hidrante / extintor"
@@ -40503,6 +45143,8 @@ Ontologia:
         nome: IDS_2311
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-17"
           bimbr.objeto: "Hidrante / extintor"
@@ -40516,6 +45158,8 @@ Ontologia:
         nome: IDS_2312
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-18"
           bimbr.objeto: "Detector / alarme / sinalização de emergência"
@@ -40529,6 +45173,8 @@ Ontologia:
         nome: IDS_2313
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-18"
           bimbr.objeto: "Detector / alarme / sinalização de emergência"
@@ -40542,6 +45188,8 @@ Ontologia:
         nome: IDS_2314
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-18"
           bimbr.objeto: "Detector / alarme / sinalização de emergência"
@@ -40555,6 +45203,8 @@ Ontologia:
         nome: IDS_2315
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-18"
           bimbr.objeto: "Detector / alarme / sinalização de emergência"
@@ -40568,6 +45218,8 @@ Ontologia:
         nome: IDS_2316
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-18"
           bimbr.objeto: "Detector / alarme / sinalização de emergência"
@@ -40581,6 +45233,8 @@ Ontologia:
         nome: IDS_2317
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-18"
           bimbr.objeto: "Detector / alarme / sinalização de emergência"
@@ -40594,6 +45248,8 @@ Ontologia:
         nome: IDS_2318
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-18"
           bimbr.objeto: "Detector / alarme / sinalização de emergência"
@@ -40607,6 +45263,8 @@ Ontologia:
         nome: IDS_2319
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-19"
           bimbr.objeto: "SPDA (captação, descida, aterramento)"
@@ -40620,6 +45278,8 @@ Ontologia:
         nome: IDS_2320
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-19"
           bimbr.objeto: "SPDA (captação, descida, aterramento)"
@@ -40633,6 +45293,8 @@ Ontologia:
         nome: IDS_2321
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-19"
           bimbr.objeto: "SPDA (captação, descida, aterramento)"
@@ -40646,6 +45308,8 @@ Ontologia:
         nome: IDS_2322
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-19"
           bimbr.objeto: "SPDA (captação, descida, aterramento)"
@@ -40659,6 +45323,8 @@ Ontologia:
         nome: IDS_2323
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-19"
           bimbr.objeto: "SPDA (captação, descida, aterramento)"
@@ -40672,6 +45338,8 @@ Ontologia:
         nome: IDS_2324
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-19"
           bimbr.objeto: "SPDA (captação, descida, aterramento)"
@@ -40685,6 +45353,8 @@ Ontologia:
         nome: IDS_2325
         classe: BIMBR.Especificação
         Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          é.pertencente.a: "IDS_NAC_Anexo_C"
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-19"
           bimbr.objeto: "SPDA (captação, descida, aterramento)"
