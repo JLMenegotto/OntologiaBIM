@@ -2,13 +2,13 @@
 type: IDS
 título: Arquivo de consulta do tema IDS
 autor: Prof. José Luis Menegotto (UFRJ/POLI/DEG)
-data: 15/12/2026 13:55:54
+data: 15/12/2026 14:01:35
 ---
 ```yaml
 
 Ontologia:
   Informação:
-          DataHora: "15/12/2026 13:54:40"
+          DataHora: "15/12/2026 14:00:25"
           Projeto-Cidade: "Rio de Janeiro"
           Projeto-Endereço: "Athos da Silveira Ramos 149"
           Projeto-Prédio: "Centro de Tecnologia"
@@ -10314,7 +10314,7 @@ Ontologia:
           é.bimbr.código: "C-01"
           é.bimbr.objeto: "Projeto"
           descrição: "Projeto"
-          unidades: "(unidades)"
+          bimbr.unidades: "(unidades)"
           ids.item: "IfcUnitAssignment — SI (m, m², m³)"
           é.bimbr.tratamento: "Verificação_T"
           ids.detalhe: "Item não computável por IDS 1.0 ((unidades))."
@@ -13421,7 +13421,7 @@ Ontologia:
           é.bimbr.código: "C-01"
           é.bimbr.objeto: "Projeto"
           descrição: "Projeto"
-          unidades: "(unidades)"
+          bimbr.unidades: "(unidades)"
           ids.item: "IfcUnitAssignment — SI (m, m², m³)"
           é.bimbr.tratamento: "Verificação_T"
           ids.detalhe: "Item não computável por IDS 1.0 ((unidades))."
@@ -13720,7 +13720,7 @@ Ontologia:
           é.bimbr.código: "C-01"
           é.bimbr.objeto: "Projeto"
           descrição: "Projeto"
-          unidades: "(unidades)"
+          bimbr.unidades: "(unidades)"
           ids.item: "IfcUnitAssignment — SI (m, m², m³)"
           é.bimbr.tratamento: "Verificação_T"
           ids.detalhe: "Item não computável por IDS 1.0 ((unidades))."
@@ -15631,7 +15631,7 @@ Ontologia:
           é.bimbr.código: "C-01"
           é.bimbr.objeto: "Projeto"
           descrição: "Projeto"
-          unidades: "(unidades)"
+          bimbr.unidades: "(unidades)"
           ids.item: "IfcUnitAssignment — SI (m, m², m³)"
           é.bimbr.tratamento: "Verificação_T"
           ids.detalhe: "Item não computável por IDS 1.0 ((unidades))."
@@ -20285,7 +20285,7 @@ Ontologia:
           é.bimbr.código: "C-01"
           é.bimbr.objeto: "Projeto"
           descrição: "Projeto"
-          unidades: "(unidades)"
+          bimbr.unidades: "(unidades)"
           ids.item: "IfcUnitAssignment — SI (m, m², m³)"
           é.bimbr.tratamento: "Verificação_T"
           ids.detalhe: "Item não computável por IDS 1.0 ((unidades))."
@@ -25238,7 +25238,7 @@ Ontologia:
           é.bimbr.código: "C-01"
           é.bimbr.objeto: "Projeto"
           descrição: "Projeto"
-          unidades: "(unidades)"
+          bimbr.unidades: "(unidades)"
           ids.item: "IfcUnitAssignment — SI (m, m², m³)"
           é.bimbr.tratamento: "Verificação_T"
           ids.detalhe: "Item não computável por IDS 1.0 ((unidades))."
@@ -31153,7 +31153,7 @@ Ontologia:
           é.bimbr.código: "C-01"
           é.bimbr.objeto: "Projeto"
           descrição: "Projeto"
-          unidades: "(unidades)"
+          bimbr.unidades: "(unidades)"
           ids.item: "IfcUnitAssignment — SI (m, m², m³)"
           é.bimbr.tratamento: "Verificação_T"
           ids.detalhe: "Item não computável por IDS 1.0 ((unidades))."
@@ -37068,7 +37068,7 @@ Ontologia:
           é.bimbr.código: "C-01"
           é.bimbr.objeto: "Projeto"
           descrição: "Projeto"
-          unidades: "(unidades)"
+          bimbr.unidades: "(unidades)"
           ids.item: "IfcUnitAssignment — SI (m, m², m³)"
           é.bimbr.tratamento: "Verificação_T"
           ids.detalhe: "Item não computável por IDS 1.0 ((unidades))."
