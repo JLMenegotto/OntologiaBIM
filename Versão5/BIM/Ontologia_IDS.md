@@ -2,13 +2,13 @@
 type: IDS
 título: Arquivo de consulta do tema IDS
 autor: Prof. José Luis Menegotto (UFRJ/POLI/DEG)
-data: 14/12/2026 11:14:40
+data: 15/12/2026 9:25:06
 ---
 ```yaml
 
 Ontologia:
   Informação:
-          DataHora: "14/12/2026 11:12:02"
+          DataHora: "15/12/2026 9:24:05"
           Projeto-Cidade: "Rio de Janeiro"
           Projeto-Endereço: "Athos da Silveira Ramos 149"
           Projeto-Prédio: "Centro de Tecnologia"
@@ -2772,6 +2772,28 @@ Ontologia:
         es: "Declara que es un Anexo catalogado en la definición de la Estrategia Nacional BIM BR."
         en: "Declare that it is an Annex cataloged in the definition of the National BIM BR Strategy."
 
+    - Classe: BIMBR.Ativo
+      Hierarquia:
+        Niv1: Projeto
+        Niv2: De.Especificação
+        Niv3: BIMBR.Especificações
+        Niv4: BIMBR.Especificação
+      Definição:
+        pt: "Declara se o Elemento é um Ativo construído ou não pela Estratégia Nacional BIM BR."
+        es: "Declara si el Elemento es um Activo construido o no por la Estrategia Nacional BIM BR."
+        en: "Declare whether the Element is an Asset built or not by the National BIM BR Strategy."
+
+    - Classe: BIMBR.Edital
+      Hierarquia:
+        Niv1: Projeto
+        Niv2: De.Especificação
+        Niv3: BIMBR.Especificações
+        Niv4: BIMBR.Especificação
+      Definição:
+        pt: "Declara que é um Edital catalogado na definição da Estratégia Nacional BIM BR."
+        es: "Declara que es un Edital catalogado en la definición de la Estrategia Nacional BIM BR."
+        en: "Declare that it is an Contest cataloged in the definition of the National BIM BR Strategy."
+
     - Classe: BIMBR.Fase
       Hierarquia:
         Niv1: Projeto
@@ -3238,6 +3260,34 @@ Ontologia:
 
   Individuos:
     - Indivíduo:
+        nome: Edital_001_Antes
+        classe: BIMBR.Edital
+        Fatos:
+          código: "ED-01012"
+          descrição: "Edital utilizado como exemplo para a formualção do IDS. Indica a Fase previa do edital (preparação, decisões de participação, etc)."
+
+    - Indivíduo:
+        nome: Edital_001_F1
+        classe: BIMBR.Edital
+        Fatos:
+          código: "ED-01013"
+          descrição: "Edital utilizado como exemplo para a formualção do IDS. Indica a Fase 1 do edital."
+
+    - Indivíduo:
+        nome: Edital_001_EAP
+        classe: BIMBR.Edital
+        Fatos:
+          código: "ED-01014"
+          descrição: "Edital utilizado como exemplo para a formualção do IDS. Indica a Fase 2 do edital."
+
+    - Indivíduo:
+        nome: Edital_001_Finalizado
+        classe: BIMBR.Edital
+        Fatos:
+          código: "ED-01015"
+          descrição: "Edital utilizado como exemplo para a formualção do IDS. Indica que o edital foi finalizado."
+
+    - Indivíduo:
         nome: G_Erro.01
         classe: Erro
         Fatos:
@@ -3299,6 +3349,28 @@ Ontologia:
           descrição: "Conteiner dos requisitos catalogadas para requisitos BIM na administração publica."
 
     - Indivíduo:
+        nome: IDS_NAC_Ativo
+        classe: BIMBR.Ativo
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Conteiner do apêndice A de requisitos BIM para administração publica."
+          usado.para: "Identificar, objetos, circunstâncias, fases, usos e todos os campos codificados. É o que ativa o resto da planilha."
+          quem.preenche: "Parte requerente; no repasse, o gestor do programa pode entregá-la pronta"
+          é.quando.preencher: "Edital_001_Antes"
+          quando.preencher: "Antes do edital."
+
+    - Indivíduo:
+        nome: IDS_NAC_Não_Ativo
+        classe: BIMBR.Ativo
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Conteiner do apêndice B de requisitos BIM para administração publica."
+          usado.para: "Para cada uso selecionado: decisão apoiada, resultado, marco, evidência."
+          quem.preenche: "Parte requerente"
+          é.quando.preencher: "Edital_001_Antes"
+          quando.preencher: "Antes do edital."
+
+    - Indivíduo:
         nome: IDS_NAC_Anexo_A
         classe: BIMBR.Anexo
         Fatos:
@@ -3306,6 +3378,7 @@ Ontologia:
           descrição: "Conteiner do apêndice A de requisitos BIM para administração publica."
           usado.para: "Identificar, objetos, circunstâncias, fases, usos e todos os campos codificados. É o que ativa o resto da planilha."
           quem.preenche: "Parte requerente; no repasse, o gestor do programa pode entregá-la pronta"
+          é.quando.preencher: "Edital_001_Antes"
           quando.preencher: "Antes do edital."
 
     - Indivíduo:
@@ -3316,6 +3389,7 @@ Ontologia:
           descrição: "Conteiner do apêndice B de requisitos BIM para administração publica."
           usado.para: "Para cada uso selecionado: decisão apoiada, resultado, marco, evidência."
           quem.preenche: "Parte requerente"
+          é.quando.preencher: "Edital_001_Antes"
           quando.preencher: "Antes do edital."
 
     - Indivíduo:
@@ -3326,6 +3400,7 @@ Ontologia:
           descrição: "Conteiner do apêndice C de requisitos BIM para administração publica."
           usado.para: "Declara o que cada objeto do modelo deve conter em cada fase. O órgão que preenche só amplia."
           quem.preenche: "Padrão nacional; o órgão pode ampliar"
+          é.quando.preencher: "Edital_001_Antes"
           quando.preencher: "Antes do edital."
 
     - Indivíduo:
@@ -3336,6 +3411,7 @@ Ontologia:
           descrição: "Conteiner do apêndice D de requisitos BIM para administração publica."
           usado.para: "Marcos, contêineres, formatos, responsáveis."
           quem.preenche: "Órgão fixa os marcos; a fornecedora detalha na mobilização"
+          é.quando.preencher: "Edital_001_Antes"
           quando.preencher: "Base antes do edital; detalhe após a assinatura."
 
     - Indivíduo:
@@ -3346,6 +3422,7 @@ Ontologia:
           descrição: "Conteiner do apêndice E de requisitos BIM para administração publica."
           usado.para: "Como a fornecedora líder vai atender ao Anexo. A aba E é a lista de conferência do órgão."
           quem.preenche: "Parte fornecedora líder elabora; o órgão confere na aba E e aprova"
+          é.quando.preencher: "Edital_001_F1"
           quando.preencher: "Após a assinatura (pré-contratual só se a ficha exigir)."
 
     - Indivíduo:
@@ -3356,6 +3433,7 @@ Ontologia:
           descrição: "Conteiner do apêndice F de requisitos BIM para administração publica."
           usado.para: "EAP, seleção dos elementos, extração, composição, trilha de medição."
           quem.preenche: "Parte requerente fixa a EAP e a medição; a fornecedora líder completa a seleção dos elementos e a regra de extração"
+          é.quando.preencher: "Edital_001_EAP"
           quando.preencher: "EAP e medição antes do edital; o restante antes da extração."
 
     - Indivíduo:
@@ -3366,6 +3444,7 @@ Ontologia:
           descrição: "Conteiner do apêndice G de requisitos BIM para administração publica."
           usado.para: "Definir os métodos, as tolerâncias, as evidências e a gravidade de cada verificação."
           quem.preenche: "Parte requerente fixa; a fornecedora autoverifica"
+          é.quando.preencher: "Edital_001_Antes"
           quando.preencher: "Antes do edital (padrão nacional pré-preenchido)."
 
     - Indivíduo:
@@ -3376,6 +3455,7 @@ Ontologia:
           descrição: "Conteiner do apêndice H de requisitos BIM para administração publica."
           usado.para: "Modelos, levantamentos, bibliotecas e documentos que o órgão entrega."
           quem.preenche: "Parte requerente"
+          é.quando.preencher: "Edital_001_Antes"
           quando.preencher: "Antes do edital."
 
     - Indivíduo:
@@ -3386,6 +3466,7 @@ Ontologia:
           descrição: "Conteiner do apêndice I de requisitos BIM para administração publica."
           usado.para: "Dados e documentos para a operação, sistema de destino, responsável pela atualização."
           quem.preenche: "Operação/manutenção define; a fornecedora entrega"
+          é.quando.preencher: "Edital_001_Antes"
           quando.preencher: "Antes do edital, se houver transição para a operação."
 
     - Indivíduo:
@@ -3396,6 +3477,7 @@ Ontologia:
           descrição: "Conteiner do apêndice J de requisitos BIM para administração publica."
           usado.para: "Decisões que alteram prazo, escopo ou conteúdo da informação."
           quem.preenche: "Quem decide"
+          é.quando.preencher: "Edital_001_Antes"
           quando.preencher: "Iniciado antes do edital. Mantido durante o contrato."
 
     - Indivíduo:
