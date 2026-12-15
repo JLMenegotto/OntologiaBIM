@@ -2,13 +2,13 @@
 type: IDS
 título: Arquivo de consulta do tema IDS
 autor: Prof. José Luis Menegotto (UFRJ/POLI/DEG)
-data: 15/12/2026 14:01:35
+data: 15/12/2026 14:05:47
 ---
 ```yaml
 
 Ontologia:
   Informação:
-          DataHora: "15/12/2026 14:00:25"
+          DataHora: "15/12/2026 14:04:23"
           Projeto-Cidade: "Rio de Janeiro"
           Projeto-Endereço: "Athos da Silveira Ramos 149"
           Projeto-Prédio: "Centro de Tecnologia"
@@ -10260,7 +10260,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "C-01"
-          é.bimbr.objeto: "Projeto"
+          bimbr.objeto: "Projeto"
           descrição: "Projeto"
           ifc.atributo: "(atributo)"
           ids.item: "Name — código do empreendimento"
@@ -10273,7 +10273,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "C-01"
-          é.bimbr.objeto: "Projeto"
+          bimbr.objeto: "Projeto"
           descrição: "Projeto"
           ifc.atributo: "(atributo)"
           ids.item: "LongName — nome do empreendimento"
@@ -10286,7 +10286,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "C-01"
-          é.bimbr.objeto: "Projeto"
+          bimbr.objeto: "Projeto"
           descrição: "Projeto"
           ifc.atributo: "(atributo)"
           ids.item: "Phase — nome da fase (lista F0–F7 da ficha)"
@@ -10299,7 +10299,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "C-01"
-          é.bimbr.objeto: "Projeto"
+          bimbr.objeto: "Projeto"
           descrição: "Projeto"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "IdentificadorCIPI"
@@ -10312,7 +10312,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "C-01"
-          é.bimbr.objeto: "Projeto"
+          bimbr.objeto: "Projeto"
           descrição: "Projeto"
           bimbr.unidades: "(unidades)"
           ids.item: "IfcUnitAssignment — SI (m, m², m³)"
@@ -10325,7 +10325,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "C-01"
-          é.bimbr.objeto: "Projeto"
+          bimbr.objeto: "Projeto"
           descrição: "Projeto"
           agente.de: "(atores)"
           ids.item: "IfcActor — partes requerente e fornecedora líder (CNPJ); gestor, fiscal e responsável técnico quando designados (matrícula ou registro)"
@@ -10338,7 +10338,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "C-01"
-          é.bimbr.objeto: "Projeto"
+          bimbr.objeto: "Projeto"
           descrição: "Projeto"
           ids.instrução: "(intervenção)"
           ids.item: "Pset_ProjectCommon.ProjectType — tipo de intervenção (só no IFC4X3_ADD2)"
@@ -10351,7 +10351,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "C-01"
-          é.bimbr.objeto: "Projeto"
+          bimbr.objeto: "Projeto"
           descrição: "Projeto"
           contrato.documento: "(documento)"
           ids.item: "IfcDocumentInformation — instrumento contratual (tipo e número) e ART/RRT (número)"
@@ -10364,7 +10364,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "C-02"
-          é.bimbr.objeto: "Terreno"
+          bimbr.objeto: "Terreno"
           descrição: "Terreno"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -10377,7 +10377,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "C-02"
-          é.bimbr.objeto: "Terreno"
+          bimbr.objeto: "Terreno"
           descrição: "Terreno"
           ifc.atributo: "(atributos)"
           ids.item: "RefLatitude, RefLongitude, RefElevation — SIRGAS 2000"
@@ -10390,7 +10390,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "C-02"
-          é.bimbr.objeto: "Terreno"
+          bimbr.objeto: "Terreno"
           descrição: "Terreno"
           endereço: "(endereço)"
           ids.item: "Endereço do empreendimento (país, UF, município, CEP, logradouro) — no IFC4, SiteAddress (IfcPostalAddress); no IFC4X3_ADD2, Pset_Address"
@@ -10403,7 +10403,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "C-02"
-          é.bimbr.objeto: "Terreno"
+          bimbr.objeto: "Terreno"
           descrição: "Terreno"
           geometria: "(geometria)"
           ids.item: "G·3D·A"
@@ -10416,7 +10416,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "C-03"
-          é.bimbr.objeto: "Edificação"
+          bimbr.objeto: "Edificação"
           descrição: "Edificação"
           ifc.atributo: "(atributo)"
           ids.item: "LongName — nome da edificação ou do conjunto de blocos"
@@ -10429,7 +10429,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "C-03"
-          é.bimbr.objeto: "Edificação"
+          bimbr.objeto: "Edificação"
           descrição: "Edificação"
           ifc.pset: "Pset_BuildingCommon"
           ids.item: "OccupancyType — uso da edificação"
@@ -10442,7 +10442,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "C-04"
-          é.bimbr.objeto: "Pavimento"
+          bimbr.objeto: "Pavimento"
           descrição: "Pavimento"
           ifc.atributo: "(atributo)"
           ids.item: "Name — convenção da ficha"
@@ -10455,7 +10455,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "C-04"
-          é.bimbr.objeto: "Pavimento"
+          bimbr.objeto: "Pavimento"
           descrição: "Pavimento"
           ifc.atributo: "(atributo)"
           ids.item: "Elevation — cota real"
@@ -10468,7 +10468,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "A-01"
-          é.bimbr.objeto: "Parede de vedação"
+          bimbr.objeto: "Parede de vedação"
           descrição: "Parede de vedação"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -10481,7 +10481,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "A-01"
-          é.bimbr.objeto: "Parede de vedação"
+          bimbr.objeto: "Parede de vedação"
           descrição: "Parede de vedação"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -10494,7 +10494,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "A-01"
-          é.bimbr.objeto: "Parede de vedação"
+          bimbr.objeto: "Parede de vedação"
           descrição: "Parede de vedação"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -10507,7 +10507,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "A-01"
-          é.bimbr.objeto: "Parede de vedação"
+          bimbr.objeto: "Parede de vedação"
           descrição: "Parede de vedação"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -10520,7 +10520,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "A-01"
-          é.bimbr.objeto: "Parede de vedação"
+          bimbr.objeto: "Parede de vedação"
           descrição: "Parede de vedação"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -10533,7 +10533,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "A-01"
-          é.bimbr.objeto: "Parede de vedação"
+          bimbr.objeto: "Parede de vedação"
           descrição: "Parede de vedação"
           geometria: "(geometria)"
           ids.item: "G·3D·A"
@@ -10546,7 +10546,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "A-02"
-          é.bimbr.objeto: "Porta"
+          bimbr.objeto: "Porta"
           descrição: "Porta"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -10559,7 +10559,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "A-02"
-          é.bimbr.objeto: "Porta"
+          bimbr.objeto: "Porta"
           descrição: "Porta"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -10572,7 +10572,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "A-02"
-          é.bimbr.objeto: "Porta"
+          bimbr.objeto: "Porta"
           descrição: "Porta"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -10585,7 +10585,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "A-02"
-          é.bimbr.objeto: "Porta"
+          bimbr.objeto: "Porta"
           descrição: "Porta"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -10598,7 +10598,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "A-02"
-          é.bimbr.objeto: "Porta"
+          bimbr.objeto: "Porta"
           descrição: "Porta"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -10611,7 +10611,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "A-02"
-          é.bimbr.objeto: "Porta"
+          bimbr.objeto: "Porta"
           descrição: "Porta"
           geometria: "(geometria)"
           ids.item: "G·3D·A"
@@ -10624,7 +10624,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "A-03"
-          é.bimbr.objeto: "Janela"
+          bimbr.objeto: "Janela"
           descrição: "Janela"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -10637,7 +10637,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "A-03"
-          é.bimbr.objeto: "Janela"
+          bimbr.objeto: "Janela"
           descrição: "Janela"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -10650,7 +10650,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "A-03"
-          é.bimbr.objeto: "Janela"
+          bimbr.objeto: "Janela"
           descrição: "Janela"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -10663,7 +10663,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "A-03"
-          é.bimbr.objeto: "Janela"
+          bimbr.objeto: "Janela"
           descrição: "Janela"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -10676,7 +10676,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "A-03"
-          é.bimbr.objeto: "Janela"
+          bimbr.objeto: "Janela"
           descrição: "Janela"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -10689,7 +10689,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "A-03"
-          é.bimbr.objeto: "Janela"
+          bimbr.objeto: "Janela"
           descrição: "Janela"
           geometria: "(geometria)"
           ids.item: "G·3D·A"
@@ -10702,7 +10702,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "A-04"
-          é.bimbr.objeto: "Revestimento de piso"
+          bimbr.objeto: "Revestimento de piso"
           descrição: "Revestimento de piso"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -10715,7 +10715,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "A-04"
-          é.bimbr.objeto: "Revestimento de piso"
+          bimbr.objeto: "Revestimento de piso"
           descrição: "Revestimento de piso"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -10728,7 +10728,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "A-04"
-          é.bimbr.objeto: "Revestimento de piso"
+          bimbr.objeto: "Revestimento de piso"
           descrição: "Revestimento de piso"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -10741,7 +10741,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "A-04"
-          é.bimbr.objeto: "Revestimento de piso"
+          bimbr.objeto: "Revestimento de piso"
           descrição: "Revestimento de piso"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -10754,7 +10754,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "A-04"
-          é.bimbr.objeto: "Revestimento de piso"
+          bimbr.objeto: "Revestimento de piso"
           descrição: "Revestimento de piso"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -10767,7 +10767,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "A-04"
-          é.bimbr.objeto: "Revestimento de piso"
+          bimbr.objeto: "Revestimento de piso"
           descrição: "Revestimento de piso"
           geometria: "(geometria)"
           ids.item: "G·3D·A"
@@ -10780,7 +10780,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "A-05"
-          é.bimbr.objeto: "Forro"
+          bimbr.objeto: "Forro"
           descrição: "Forro"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -10793,7 +10793,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "A-05"
-          é.bimbr.objeto: "Forro"
+          bimbr.objeto: "Forro"
           descrição: "Forro"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -10806,7 +10806,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "A-05"
-          é.bimbr.objeto: "Forro"
+          bimbr.objeto: "Forro"
           descrição: "Forro"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -10819,7 +10819,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "A-05"
-          é.bimbr.objeto: "Forro"
+          bimbr.objeto: "Forro"
           descrição: "Forro"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -10832,7 +10832,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "A-05"
-          é.bimbr.objeto: "Forro"
+          bimbr.objeto: "Forro"
           descrição: "Forro"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -10845,7 +10845,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "A-05"
-          é.bimbr.objeto: "Forro"
+          bimbr.objeto: "Forro"
           descrição: "Forro"
           geometria: "(geometria)"
           ids.item: "G·3D·A"
@@ -10858,7 +10858,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "A-06"
-          é.bimbr.objeto: "Revestimento de parede"
+          bimbr.objeto: "Revestimento de parede"
           descrição: "Revestimento de parede"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -10871,7 +10871,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "A-06"
-          é.bimbr.objeto: "Revestimento de parede"
+          bimbr.objeto: "Revestimento de parede"
           descrição: "Revestimento de parede"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -10884,7 +10884,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "A-06"
-          é.bimbr.objeto: "Revestimento de parede"
+          bimbr.objeto: "Revestimento de parede"
           descrição: "Revestimento de parede"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -10897,7 +10897,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "A-06"
-          é.bimbr.objeto: "Revestimento de parede"
+          bimbr.objeto: "Revestimento de parede"
           descrição: "Revestimento de parede"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -10910,7 +10910,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "A-06"
-          é.bimbr.objeto: "Revestimento de parede"
+          bimbr.objeto: "Revestimento de parede"
           descrição: "Revestimento de parede"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -10923,7 +10923,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "A-06"
-          é.bimbr.objeto: "Revestimento de parede"
+          bimbr.objeto: "Revestimento de parede"
           descrição: "Revestimento de parede"
           geometria: "(geometria)"
           ids.item: "G·3D·A"
@@ -10936,7 +10936,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "A-07"
-          é.bimbr.objeto: "Cobertura / telhado"
+          bimbr.objeto: "Cobertura / telhado"
           descrição: "Cobertura / telhado"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -10949,7 +10949,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "A-07"
-          é.bimbr.objeto: "Cobertura / telhado"
+          bimbr.objeto: "Cobertura / telhado"
           descrição: "Cobertura / telhado"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -10962,7 +10962,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "A-07"
-          é.bimbr.objeto: "Cobertura / telhado"
+          bimbr.objeto: "Cobertura / telhado"
           descrição: "Cobertura / telhado"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -10975,7 +10975,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "A-07"
-          é.bimbr.objeto: "Cobertura / telhado"
+          bimbr.objeto: "Cobertura / telhado"
           descrição: "Cobertura / telhado"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -10988,7 +10988,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "A-07"
-          é.bimbr.objeto: "Cobertura / telhado"
+          bimbr.objeto: "Cobertura / telhado"
           descrição: "Cobertura / telhado"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -11001,7 +11001,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "A-07"
-          é.bimbr.objeto: "Cobertura / telhado"
+          bimbr.objeto: "Cobertura / telhado"
           descrição: "Cobertura / telhado"
           geometria: "(geometria)"
           ids.item: "G·3D·A"
@@ -11014,7 +11014,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "A-08"
-          é.bimbr.objeto: "Escada"
+          bimbr.objeto: "Escada"
           descrição: "Escada"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -11027,7 +11027,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "A-08"
-          é.bimbr.objeto: "Escada"
+          bimbr.objeto: "Escada"
           descrição: "Escada"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -11040,7 +11040,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "A-08"
-          é.bimbr.objeto: "Escada"
+          bimbr.objeto: "Escada"
           descrição: "Escada"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -11053,7 +11053,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "A-08"
-          é.bimbr.objeto: "Escada"
+          bimbr.objeto: "Escada"
           descrição: "Escada"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -11066,7 +11066,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "A-08"
-          é.bimbr.objeto: "Escada"
+          bimbr.objeto: "Escada"
           descrição: "Escada"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -11079,7 +11079,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "A-08"
-          é.bimbr.objeto: "Escada"
+          bimbr.objeto: "Escada"
           descrição: "Escada"
           geometria: "(geometria)"
           ids.item: "G·3D·A"
@@ -11092,7 +11092,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "A-09"
-          é.bimbr.objeto: "Rampa"
+          bimbr.objeto: "Rampa"
           descrição: "Rampa"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -11105,7 +11105,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "A-09"
-          é.bimbr.objeto: "Rampa"
+          bimbr.objeto: "Rampa"
           descrição: "Rampa"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -11118,7 +11118,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "A-09"
-          é.bimbr.objeto: "Rampa"
+          bimbr.objeto: "Rampa"
           descrição: "Rampa"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -11131,7 +11131,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "A-09"
-          é.bimbr.objeto: "Rampa"
+          bimbr.objeto: "Rampa"
           descrição: "Rampa"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -11144,7 +11144,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "A-09"
-          é.bimbr.objeto: "Rampa"
+          bimbr.objeto: "Rampa"
           descrição: "Rampa"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -11157,7 +11157,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "A-09"
-          é.bimbr.objeto: "Rampa"
+          bimbr.objeto: "Rampa"
           descrição: "Rampa"
           geometria: "(geometria)"
           ids.item: "G·3D·A"
@@ -11170,7 +11170,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "A-10"
-          é.bimbr.objeto: "Guarda-corpo / corrimão"
+          bimbr.objeto: "Guarda-corpo / corrimão"
           descrição: "Guarda-corpo / corrimão"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -11183,7 +11183,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "A-10"
-          é.bimbr.objeto: "Guarda-corpo / corrimão"
+          bimbr.objeto: "Guarda-corpo / corrimão"
           descrição: "Guarda-corpo / corrimão"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -11196,7 +11196,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "A-10"
-          é.bimbr.objeto: "Guarda-corpo / corrimão"
+          bimbr.objeto: "Guarda-corpo / corrimão"
           descrição: "Guarda-corpo / corrimão"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -11209,7 +11209,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "A-10"
-          é.bimbr.objeto: "Guarda-corpo / corrimão"
+          bimbr.objeto: "Guarda-corpo / corrimão"
           descrição: "Guarda-corpo / corrimão"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -11222,7 +11222,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "A-10"
-          é.bimbr.objeto: "Guarda-corpo / corrimão"
+          bimbr.objeto: "Guarda-corpo / corrimão"
           descrição: "Guarda-corpo / corrimão"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -11235,7 +11235,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "A-10"
-          é.bimbr.objeto: "Guarda-corpo / corrimão"
+          bimbr.objeto: "Guarda-corpo / corrimão"
           descrição: "Guarda-corpo / corrimão"
           geometria: "(geometria)"
           ids.item: "G·3D·A"
@@ -11248,7 +11248,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "A-11"
-          é.bimbr.objeto: "Aparelho sanitário"
+          bimbr.objeto: "Aparelho sanitário"
           descrição: "Aparelho sanitário"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -11261,7 +11261,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "A-11"
-          é.bimbr.objeto: "Aparelho sanitário"
+          bimbr.objeto: "Aparelho sanitário"
           descrição: "Aparelho sanitário"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -11274,7 +11274,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "A-11"
-          é.bimbr.objeto: "Aparelho sanitário"
+          bimbr.objeto: "Aparelho sanitário"
           descrição: "Aparelho sanitário"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -11287,7 +11287,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "A-11"
-          é.bimbr.objeto: "Aparelho sanitário"
+          bimbr.objeto: "Aparelho sanitário"
           descrição: "Aparelho sanitário"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -11300,7 +11300,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "A-11"
-          é.bimbr.objeto: "Aparelho sanitário"
+          bimbr.objeto: "Aparelho sanitário"
           descrição: "Aparelho sanitário"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -11313,7 +11313,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "A-11"
-          é.bimbr.objeto: "Aparelho sanitário"
+          bimbr.objeto: "Aparelho sanitário"
           descrição: "Aparelho sanitário"
           geometria: "(geometria)"
           ids.item: "G·3D·A"
@@ -11326,7 +11326,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "E-01"
-          é.bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
+          bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
           descrição: "Fundação direta (sapata, bloco, radier)"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -11339,7 +11339,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "E-01"
-          é.bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
+          bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
           descrição: "Fundação direta (sapata, bloco, radier)"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -11352,7 +11352,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "E-01"
-          é.bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
+          bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
           descrição: "Fundação direta (sapata, bloco, radier)"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -11365,7 +11365,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "E-01"
-          é.bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
+          bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
           descrição: "Fundação direta (sapata, bloco, radier)"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -11378,7 +11378,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "E-01"
-          é.bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
+          bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
           descrição: "Fundação direta (sapata, bloco, radier)"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -11391,7 +11391,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "E-01"
-          é.bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
+          bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
           descrição: "Fundação direta (sapata, bloco, radier)"
           geometria: "(geometria)"
           ids.item: "G·3D·A"
@@ -11404,7 +11404,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "E-02"
-          é.bimbr.objeto: "Estaca"
+          bimbr.objeto: "Estaca"
           descrição: "Estaca"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -11417,7 +11417,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "E-02"
-          é.bimbr.objeto: "Estaca"
+          bimbr.objeto: "Estaca"
           descrição: "Estaca"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -11430,7 +11430,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "E-02"
-          é.bimbr.objeto: "Estaca"
+          bimbr.objeto: "Estaca"
           descrição: "Estaca"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -11443,7 +11443,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "E-02"
-          é.bimbr.objeto: "Estaca"
+          bimbr.objeto: "Estaca"
           descrição: "Estaca"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -11456,7 +11456,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "E-02"
-          é.bimbr.objeto: "Estaca"
+          bimbr.objeto: "Estaca"
           descrição: "Estaca"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -11469,7 +11469,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "E-02"
-          é.bimbr.objeto: "Estaca"
+          bimbr.objeto: "Estaca"
           descrição: "Estaca"
           geometria: "(geometria)"
           ids.item: "G·3D·A"
@@ -11482,7 +11482,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "E-03"
-          é.bimbr.objeto: "Pilar"
+          bimbr.objeto: "Pilar"
           descrição: "Pilar"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -11495,7 +11495,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "E-03"
-          é.bimbr.objeto: "Pilar"
+          bimbr.objeto: "Pilar"
           descrição: "Pilar"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -11508,7 +11508,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "E-03"
-          é.bimbr.objeto: "Pilar"
+          bimbr.objeto: "Pilar"
           descrição: "Pilar"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -11521,7 +11521,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "E-03"
-          é.bimbr.objeto: "Pilar"
+          bimbr.objeto: "Pilar"
           descrição: "Pilar"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -11534,7 +11534,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "E-03"
-          é.bimbr.objeto: "Pilar"
+          bimbr.objeto: "Pilar"
           descrição: "Pilar"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -11547,7 +11547,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "E-03"
-          é.bimbr.objeto: "Pilar"
+          bimbr.objeto: "Pilar"
           descrição: "Pilar"
           geometria: "(geometria)"
           ids.item: "G·3D·A"
@@ -11560,7 +11560,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "E-04"
-          é.bimbr.objeto: "Viga"
+          bimbr.objeto: "Viga"
           descrição: "Viga"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -11573,7 +11573,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "E-04"
-          é.bimbr.objeto: "Viga"
+          bimbr.objeto: "Viga"
           descrição: "Viga"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -11586,7 +11586,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "E-04"
-          é.bimbr.objeto: "Viga"
+          bimbr.objeto: "Viga"
           descrição: "Viga"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -11599,7 +11599,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "E-04"
-          é.bimbr.objeto: "Viga"
+          bimbr.objeto: "Viga"
           descrição: "Viga"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -11612,7 +11612,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "E-04"
-          é.bimbr.objeto: "Viga"
+          bimbr.objeto: "Viga"
           descrição: "Viga"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -11625,7 +11625,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "E-04"
-          é.bimbr.objeto: "Viga"
+          bimbr.objeto: "Viga"
           descrição: "Viga"
           geometria: "(geometria)"
           ids.item: "G·3D·A"
@@ -11638,7 +11638,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "E-05"
-          é.bimbr.objeto: "Laje"
+          bimbr.objeto: "Laje"
           descrição: "Laje"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -11651,7 +11651,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "E-05"
-          é.bimbr.objeto: "Laje"
+          bimbr.objeto: "Laje"
           descrição: "Laje"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -11664,7 +11664,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "E-05"
-          é.bimbr.objeto: "Laje"
+          bimbr.objeto: "Laje"
           descrição: "Laje"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -11677,7 +11677,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "E-05"
-          é.bimbr.objeto: "Laje"
+          bimbr.objeto: "Laje"
           descrição: "Laje"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -11690,7 +11690,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "E-05"
-          é.bimbr.objeto: "Laje"
+          bimbr.objeto: "Laje"
           descrição: "Laje"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -11703,7 +11703,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "E-05"
-          é.bimbr.objeto: "Laje"
+          bimbr.objeto: "Laje"
           descrição: "Laje"
           geometria: "(geometria)"
           ids.item: "G·3D·A"
@@ -11716,7 +11716,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "E-06"
-          é.bimbr.objeto: "Parede estrutural"
+          bimbr.objeto: "Parede estrutural"
           descrição: "Parede estrutural"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -11729,7 +11729,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "E-06"
-          é.bimbr.objeto: "Parede estrutural"
+          bimbr.objeto: "Parede estrutural"
           descrição: "Parede estrutural"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -11742,7 +11742,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "E-06"
-          é.bimbr.objeto: "Parede estrutural"
+          bimbr.objeto: "Parede estrutural"
           descrição: "Parede estrutural"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -11755,7 +11755,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "E-06"
-          é.bimbr.objeto: "Parede estrutural"
+          bimbr.objeto: "Parede estrutural"
           descrição: "Parede estrutural"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -11768,7 +11768,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "E-06"
-          é.bimbr.objeto: "Parede estrutural"
+          bimbr.objeto: "Parede estrutural"
           descrição: "Parede estrutural"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -11781,7 +11781,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "E-06"
-          é.bimbr.objeto: "Parede estrutural"
+          bimbr.objeto: "Parede estrutural"
           descrição: "Parede estrutural"
           geometria: "(geometria)"
           ids.item: "G·3D·A"
@@ -11794,7 +11794,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "E-07"
-          é.bimbr.objeto: "Armadura"
+          bimbr.objeto: "Armadura"
           descrição: "Armadura"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -11807,7 +11807,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "E-07"
-          é.bimbr.objeto: "Armadura"
+          bimbr.objeto: "Armadura"
           descrição: "Armadura"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -11820,7 +11820,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "E-07"
-          é.bimbr.objeto: "Armadura"
+          bimbr.objeto: "Armadura"
           descrição: "Armadura"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -11833,7 +11833,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "E-07"
-          é.bimbr.objeto: "Armadura"
+          bimbr.objeto: "Armadura"
           descrição: "Armadura"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -11846,7 +11846,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "E-07"
-          é.bimbr.objeto: "Armadura"
+          bimbr.objeto: "Armadura"
           descrição: "Armadura"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -11859,7 +11859,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "E-07"
-          é.bimbr.objeto: "Armadura"
+          bimbr.objeto: "Armadura"
           descrição: "Armadura"
           geometria: "(geometria)"
           ids.item: "G·3D·A"
@@ -11872,7 +11872,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-01"
-          é.bimbr.objeto: "Tubulação de água"
+          bimbr.objeto: "Tubulação de água"
           descrição: "Tubulação de água"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -11885,7 +11885,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-01"
-          é.bimbr.objeto: "Tubulação de água"
+          bimbr.objeto: "Tubulação de água"
           descrição: "Tubulação de água"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -11898,7 +11898,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-01"
-          é.bimbr.objeto: "Tubulação de água"
+          bimbr.objeto: "Tubulação de água"
           descrição: "Tubulação de água"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -11911,7 +11911,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-01"
-          é.bimbr.objeto: "Tubulação de água"
+          bimbr.objeto: "Tubulação de água"
           descrição: "Tubulação de água"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -11924,7 +11924,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-01"
-          é.bimbr.objeto: "Tubulação de água"
+          bimbr.objeto: "Tubulação de água"
           descrição: "Tubulação de água"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -11937,7 +11937,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-01"
-          é.bimbr.objeto: "Tubulação de água"
+          bimbr.objeto: "Tubulação de água"
           descrição: "Tubulação de água"
           geometria: "(geometria)"
           ids.item: "G·3D·A"
@@ -11950,7 +11950,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-02"
-          é.bimbr.objeto: "Conexão hidráulica"
+          bimbr.objeto: "Conexão hidráulica"
           descrição: "Conexão hidráulica"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -11963,7 +11963,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-02"
-          é.bimbr.objeto: "Conexão hidráulica"
+          bimbr.objeto: "Conexão hidráulica"
           descrição: "Conexão hidráulica"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -11976,7 +11976,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-02"
-          é.bimbr.objeto: "Conexão hidráulica"
+          bimbr.objeto: "Conexão hidráulica"
           descrição: "Conexão hidráulica"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -11989,7 +11989,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-02"
-          é.bimbr.objeto: "Conexão hidráulica"
+          bimbr.objeto: "Conexão hidráulica"
           descrição: "Conexão hidráulica"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -12002,7 +12002,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-02"
-          é.bimbr.objeto: "Conexão hidráulica"
+          bimbr.objeto: "Conexão hidráulica"
           descrição: "Conexão hidráulica"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -12015,7 +12015,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-02"
-          é.bimbr.objeto: "Conexão hidráulica"
+          bimbr.objeto: "Conexão hidráulica"
           descrição: "Conexão hidráulica"
           geometria: "(geometria)"
           ids.item: "G·3D·A"
@@ -12028,7 +12028,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-03"
-          é.bimbr.objeto: "Registro / válvula"
+          bimbr.objeto: "Registro / válvula"
           descrição: "Registro / válvula"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -12041,7 +12041,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-03"
-          é.bimbr.objeto: "Registro / válvula"
+          bimbr.objeto: "Registro / válvula"
           descrição: "Registro / válvula"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -12054,7 +12054,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-03"
-          é.bimbr.objeto: "Registro / válvula"
+          bimbr.objeto: "Registro / válvula"
           descrição: "Registro / válvula"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -12067,7 +12067,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-03"
-          é.bimbr.objeto: "Registro / válvula"
+          bimbr.objeto: "Registro / válvula"
           descrição: "Registro / válvula"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -12080,7 +12080,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-03"
-          é.bimbr.objeto: "Registro / válvula"
+          bimbr.objeto: "Registro / válvula"
           descrição: "Registro / válvula"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -12093,7 +12093,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-03"
-          é.bimbr.objeto: "Registro / válvula"
+          bimbr.objeto: "Registro / válvula"
           descrição: "Registro / válvula"
           geometria: "(geometria)"
           ids.item: "G·3D·A"
@@ -12106,7 +12106,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-04"
-          é.bimbr.objeto: "Reservatório"
+          bimbr.objeto: "Reservatório"
           descrição: "Reservatório"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -12119,7 +12119,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-04"
-          é.bimbr.objeto: "Reservatório"
+          bimbr.objeto: "Reservatório"
           descrição: "Reservatório"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -12132,7 +12132,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-04"
-          é.bimbr.objeto: "Reservatório"
+          bimbr.objeto: "Reservatório"
           descrição: "Reservatório"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -12145,7 +12145,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-04"
-          é.bimbr.objeto: "Reservatório"
+          bimbr.objeto: "Reservatório"
           descrição: "Reservatório"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -12158,7 +12158,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-04"
-          é.bimbr.objeto: "Reservatório"
+          bimbr.objeto: "Reservatório"
           descrição: "Reservatório"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -12171,7 +12171,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-04"
-          é.bimbr.objeto: "Reservatório"
+          bimbr.objeto: "Reservatório"
           descrição: "Reservatório"
           geometria: "(geometria)"
           ids.item: "G·3D·A"
@@ -12184,7 +12184,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-05"
-          é.bimbr.objeto: "Tubulação de esgoto / pluvial"
+          bimbr.objeto: "Tubulação de esgoto / pluvial"
           descrição: "Tubulação de esgoto / pluvial"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -12197,7 +12197,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-05"
-          é.bimbr.objeto: "Tubulação de esgoto / pluvial"
+          bimbr.objeto: "Tubulação de esgoto / pluvial"
           descrição: "Tubulação de esgoto / pluvial"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -12210,7 +12210,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-05"
-          é.bimbr.objeto: "Tubulação de esgoto / pluvial"
+          bimbr.objeto: "Tubulação de esgoto / pluvial"
           descrição: "Tubulação de esgoto / pluvial"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -12223,7 +12223,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-05"
-          é.bimbr.objeto: "Tubulação de esgoto / pluvial"
+          bimbr.objeto: "Tubulação de esgoto / pluvial"
           descrição: "Tubulação de esgoto / pluvial"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -12236,7 +12236,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-05"
-          é.bimbr.objeto: "Tubulação de esgoto / pluvial"
+          bimbr.objeto: "Tubulação de esgoto / pluvial"
           descrição: "Tubulação de esgoto / pluvial"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -12249,7 +12249,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-05"
-          é.bimbr.objeto: "Tubulação de esgoto / pluvial"
+          bimbr.objeto: "Tubulação de esgoto / pluvial"
           descrição: "Tubulação de esgoto / pluvial"
           geometria: "(geometria)"
           ids.item: "G·3D·A"
@@ -12262,7 +12262,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-06"
-          é.bimbr.objeto: "Caixa de inspeção / gordura / passagem"
+          bimbr.objeto: "Caixa de inspeção / gordura / passagem"
           descrição: "Caixa de inspeção / gordura / passagem"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -12275,7 +12275,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-06"
-          é.bimbr.objeto: "Caixa de inspeção / gordura / passagem"
+          bimbr.objeto: "Caixa de inspeção / gordura / passagem"
           descrição: "Caixa de inspeção / gordura / passagem"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -12288,7 +12288,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-06"
-          é.bimbr.objeto: "Caixa de inspeção / gordura / passagem"
+          bimbr.objeto: "Caixa de inspeção / gordura / passagem"
           descrição: "Caixa de inspeção / gordura / passagem"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -12301,7 +12301,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-06"
-          é.bimbr.objeto: "Caixa de inspeção / gordura / passagem"
+          bimbr.objeto: "Caixa de inspeção / gordura / passagem"
           descrição: "Caixa de inspeção / gordura / passagem"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -12314,7 +12314,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-06"
-          é.bimbr.objeto: "Caixa de inspeção / gordura / passagem"
+          bimbr.objeto: "Caixa de inspeção / gordura / passagem"
           descrição: "Caixa de inspeção / gordura / passagem"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -12327,7 +12327,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-06"
-          é.bimbr.objeto: "Caixa de inspeção / gordura / passagem"
+          bimbr.objeto: "Caixa de inspeção / gordura / passagem"
           descrição: "Caixa de inspeção / gordura / passagem"
           geometria: "(geometria)"
           ids.item: "G·3D·A"
@@ -12340,7 +12340,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-07"
-          é.bimbr.objeto: "Quadro de distribuição"
+          bimbr.objeto: "Quadro de distribuição"
           descrição: "Quadro de distribuição"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -12353,7 +12353,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-07"
-          é.bimbr.objeto: "Quadro de distribuição"
+          bimbr.objeto: "Quadro de distribuição"
           descrição: "Quadro de distribuição"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -12366,7 +12366,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-07"
-          é.bimbr.objeto: "Quadro de distribuição"
+          bimbr.objeto: "Quadro de distribuição"
           descrição: "Quadro de distribuição"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -12379,7 +12379,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-07"
-          é.bimbr.objeto: "Quadro de distribuição"
+          bimbr.objeto: "Quadro de distribuição"
           descrição: "Quadro de distribuição"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -12392,7 +12392,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-07"
-          é.bimbr.objeto: "Quadro de distribuição"
+          bimbr.objeto: "Quadro de distribuição"
           descrição: "Quadro de distribuição"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -12405,7 +12405,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-07"
-          é.bimbr.objeto: "Quadro de distribuição"
+          bimbr.objeto: "Quadro de distribuição"
           descrição: "Quadro de distribuição"
           ifc.atributo: "(atributo)"
           ids.item: "Name — identificação do quadro (QD-nn)"
@@ -12418,7 +12418,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-07"
-          é.bimbr.objeto: "Quadro de distribuição"
+          bimbr.objeto: "Quadro de distribuição"
           descrição: "Quadro de distribuição"
           geometria: "(geometria)"
           ids.item: "G·3D·A"
@@ -12431,7 +12431,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-08"
-          é.bimbr.objeto: "Disjuntor / dispositivo de proteção"
+          bimbr.objeto: "Disjuntor / dispositivo de proteção"
           descrição: "Disjuntor / dispositivo de proteção"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -12444,7 +12444,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-08"
-          é.bimbr.objeto: "Disjuntor / dispositivo de proteção"
+          bimbr.objeto: "Disjuntor / dispositivo de proteção"
           descrição: "Disjuntor / dispositivo de proteção"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -12457,7 +12457,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-08"
-          é.bimbr.objeto: "Disjuntor / dispositivo de proteção"
+          bimbr.objeto: "Disjuntor / dispositivo de proteção"
           descrição: "Disjuntor / dispositivo de proteção"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -12470,7 +12470,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-08"
-          é.bimbr.objeto: "Disjuntor / dispositivo de proteção"
+          bimbr.objeto: "Disjuntor / dispositivo de proteção"
           descrição: "Disjuntor / dispositivo de proteção"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -12483,7 +12483,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-08"
-          é.bimbr.objeto: "Disjuntor / dispositivo de proteção"
+          bimbr.objeto: "Disjuntor / dispositivo de proteção"
           descrição: "Disjuntor / dispositivo de proteção"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -12496,7 +12496,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-08"
-          é.bimbr.objeto: "Disjuntor / dispositivo de proteção"
+          bimbr.objeto: "Disjuntor / dispositivo de proteção"
           descrição: "Disjuntor / dispositivo de proteção"
           geometria: "(geometria)"
           ids.item: "G·3D·A"
@@ -12509,7 +12509,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-09"
-          é.bimbr.objeto: "Eletroduto / eletrocalha"
+          bimbr.objeto: "Eletroduto / eletrocalha"
           descrição: "Eletroduto / eletrocalha"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -12522,7 +12522,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-09"
-          é.bimbr.objeto: "Eletroduto / eletrocalha"
+          bimbr.objeto: "Eletroduto / eletrocalha"
           descrição: "Eletroduto / eletrocalha"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -12535,7 +12535,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-09"
-          é.bimbr.objeto: "Eletroduto / eletrocalha"
+          bimbr.objeto: "Eletroduto / eletrocalha"
           descrição: "Eletroduto / eletrocalha"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -12548,7 +12548,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-09"
-          é.bimbr.objeto: "Eletroduto / eletrocalha"
+          bimbr.objeto: "Eletroduto / eletrocalha"
           descrição: "Eletroduto / eletrocalha"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -12561,7 +12561,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-09"
-          é.bimbr.objeto: "Eletroduto / eletrocalha"
+          bimbr.objeto: "Eletroduto / eletrocalha"
           descrição: "Eletroduto / eletrocalha"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -12574,7 +12574,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-09"
-          é.bimbr.objeto: "Eletroduto / eletrocalha"
+          bimbr.objeto: "Eletroduto / eletrocalha"
           descrição: "Eletroduto / eletrocalha"
           geometria: "(geometria)"
           ids.item: "G·3D·A"
@@ -12587,7 +12587,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-10"
-          é.bimbr.objeto: "Circuito / condutor"
+          bimbr.objeto: "Circuito / condutor"
           descrição: "Circuito / condutor"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -12600,7 +12600,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-10"
-          é.bimbr.objeto: "Circuito / condutor"
+          bimbr.objeto: "Circuito / condutor"
           descrição: "Circuito / condutor"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -12613,7 +12613,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-10"
-          é.bimbr.objeto: "Circuito / condutor"
+          bimbr.objeto: "Circuito / condutor"
           descrição: "Circuito / condutor"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -12626,7 +12626,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-10"
-          é.bimbr.objeto: "Circuito / condutor"
+          bimbr.objeto: "Circuito / condutor"
           descrição: "Circuito / condutor"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -12639,7 +12639,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-10"
-          é.bimbr.objeto: "Circuito / condutor"
+          bimbr.objeto: "Circuito / condutor"
           descrição: "Circuito / condutor"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -12652,7 +12652,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-10"
-          é.bimbr.objeto: "Circuito / condutor"
+          bimbr.objeto: "Circuito / condutor"
           descrição: "Circuito / condutor"
           geometria: "(geometria)"
           ids.item: "G·3D·A"
@@ -12665,7 +12665,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-11"
-          é.bimbr.objeto: "Tomada"
+          bimbr.objeto: "Tomada"
           descrição: "Tomada"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -12678,7 +12678,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-11"
-          é.bimbr.objeto: "Tomada"
+          bimbr.objeto: "Tomada"
           descrição: "Tomada"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -12691,7 +12691,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-11"
-          é.bimbr.objeto: "Tomada"
+          bimbr.objeto: "Tomada"
           descrição: "Tomada"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -12704,7 +12704,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-11"
-          é.bimbr.objeto: "Tomada"
+          bimbr.objeto: "Tomada"
           descrição: "Tomada"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -12717,7 +12717,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-11"
-          é.bimbr.objeto: "Tomada"
+          bimbr.objeto: "Tomada"
           descrição: "Tomada"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -12730,7 +12730,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-11"
-          é.bimbr.objeto: "Tomada"
+          bimbr.objeto: "Tomada"
           descrição: "Tomada"
           geometria: "(geometria)"
           ids.item: "G·3D·A"
@@ -12743,7 +12743,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-12"
-          é.bimbr.objeto: "Interruptor"
+          bimbr.objeto: "Interruptor"
           descrição: "Interruptor"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -12756,7 +12756,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-12"
-          é.bimbr.objeto: "Interruptor"
+          bimbr.objeto: "Interruptor"
           descrição: "Interruptor"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -12769,7 +12769,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-12"
-          é.bimbr.objeto: "Interruptor"
+          bimbr.objeto: "Interruptor"
           descrição: "Interruptor"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -12782,7 +12782,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-12"
-          é.bimbr.objeto: "Interruptor"
+          bimbr.objeto: "Interruptor"
           descrição: "Interruptor"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -12795,7 +12795,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-12"
-          é.bimbr.objeto: "Interruptor"
+          bimbr.objeto: "Interruptor"
           descrição: "Interruptor"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -12808,7 +12808,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-12"
-          é.bimbr.objeto: "Interruptor"
+          bimbr.objeto: "Interruptor"
           descrição: "Interruptor"
           geometria: "(geometria)"
           ids.item: "G·3D·A"
@@ -12821,7 +12821,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-13"
-          é.bimbr.objeto: "Luminária"
+          bimbr.objeto: "Luminária"
           descrição: "Luminária"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -12834,7 +12834,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-13"
-          é.bimbr.objeto: "Luminária"
+          bimbr.objeto: "Luminária"
           descrição: "Luminária"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -12847,7 +12847,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-13"
-          é.bimbr.objeto: "Luminária"
+          bimbr.objeto: "Luminária"
           descrição: "Luminária"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -12860,7 +12860,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-13"
-          é.bimbr.objeto: "Luminária"
+          bimbr.objeto: "Luminária"
           descrição: "Luminária"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -12873,7 +12873,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-13"
-          é.bimbr.objeto: "Luminária"
+          bimbr.objeto: "Luminária"
           descrição: "Luminária"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -12886,7 +12886,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-13"
-          é.bimbr.objeto: "Luminária"
+          bimbr.objeto: "Luminária"
           descrição: "Luminária"
           geometria: "(geometria)"
           ids.item: "G·3D·A"
@@ -12899,7 +12899,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-14"
-          é.bimbr.objeto: "Equipamento de climatização"
+          bimbr.objeto: "Equipamento de climatização"
           descrição: "Equipamento de climatização"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -12912,7 +12912,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-14"
-          é.bimbr.objeto: "Equipamento de climatização"
+          bimbr.objeto: "Equipamento de climatização"
           descrição: "Equipamento de climatização"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -12925,7 +12925,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-14"
-          é.bimbr.objeto: "Equipamento de climatização"
+          bimbr.objeto: "Equipamento de climatização"
           descrição: "Equipamento de climatização"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -12938,7 +12938,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-14"
-          é.bimbr.objeto: "Equipamento de climatização"
+          bimbr.objeto: "Equipamento de climatização"
           descrição: "Equipamento de climatização"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -12951,7 +12951,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-14"
-          é.bimbr.objeto: "Equipamento de climatização"
+          bimbr.objeto: "Equipamento de climatização"
           descrição: "Equipamento de climatização"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -12964,7 +12964,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-14"
-          é.bimbr.objeto: "Equipamento de climatização"
+          bimbr.objeto: "Equipamento de climatização"
           descrição: "Equipamento de climatização"
           geometria: "(geometria)"
           ids.item: "G·3D·A"
@@ -12977,7 +12977,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-15"
-          é.bimbr.objeto: "Duto de ar"
+          bimbr.objeto: "Duto de ar"
           descrição: "Duto de ar"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -12990,7 +12990,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-15"
-          é.bimbr.objeto: "Duto de ar"
+          bimbr.objeto: "Duto de ar"
           descrição: "Duto de ar"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -13003,7 +13003,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-15"
-          é.bimbr.objeto: "Duto de ar"
+          bimbr.objeto: "Duto de ar"
           descrição: "Duto de ar"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -13016,7 +13016,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-15"
-          é.bimbr.objeto: "Duto de ar"
+          bimbr.objeto: "Duto de ar"
           descrição: "Duto de ar"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -13029,7 +13029,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-15"
-          é.bimbr.objeto: "Duto de ar"
+          bimbr.objeto: "Duto de ar"
           descrição: "Duto de ar"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -13042,7 +13042,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-15"
-          é.bimbr.objeto: "Duto de ar"
+          bimbr.objeto: "Duto de ar"
           descrição: "Duto de ar"
           geometria: "(geometria)"
           ids.item: "G·3D·A"
@@ -13055,7 +13055,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-16"
-          é.bimbr.objeto: "Difusor / grelha"
+          bimbr.objeto: "Difusor / grelha"
           descrição: "Difusor / grelha"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -13068,7 +13068,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-16"
-          é.bimbr.objeto: "Difusor / grelha"
+          bimbr.objeto: "Difusor / grelha"
           descrição: "Difusor / grelha"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -13081,7 +13081,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-16"
-          é.bimbr.objeto: "Difusor / grelha"
+          bimbr.objeto: "Difusor / grelha"
           descrição: "Difusor / grelha"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -13094,7 +13094,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-16"
-          é.bimbr.objeto: "Difusor / grelha"
+          bimbr.objeto: "Difusor / grelha"
           descrição: "Difusor / grelha"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -13107,7 +13107,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-16"
-          é.bimbr.objeto: "Difusor / grelha"
+          bimbr.objeto: "Difusor / grelha"
           descrição: "Difusor / grelha"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -13120,7 +13120,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-16"
-          é.bimbr.objeto: "Difusor / grelha"
+          bimbr.objeto: "Difusor / grelha"
           descrição: "Difusor / grelha"
           geometria: "(geometria)"
           ids.item: "G·3D·A"
@@ -13133,7 +13133,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-17"
-          é.bimbr.objeto: "Hidrante / extintor"
+          bimbr.objeto: "Hidrante / extintor"
           descrição: "Hidrante / extintor"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -13146,7 +13146,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-17"
-          é.bimbr.objeto: "Hidrante / extintor"
+          bimbr.objeto: "Hidrante / extintor"
           descrição: "Hidrante / extintor"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -13159,7 +13159,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-17"
-          é.bimbr.objeto: "Hidrante / extintor"
+          bimbr.objeto: "Hidrante / extintor"
           descrição: "Hidrante / extintor"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -13172,7 +13172,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-17"
-          é.bimbr.objeto: "Hidrante / extintor"
+          bimbr.objeto: "Hidrante / extintor"
           descrição: "Hidrante / extintor"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -13185,7 +13185,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-17"
-          é.bimbr.objeto: "Hidrante / extintor"
+          bimbr.objeto: "Hidrante / extintor"
           descrição: "Hidrante / extintor"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -13198,7 +13198,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-17"
-          é.bimbr.objeto: "Hidrante / extintor"
+          bimbr.objeto: "Hidrante / extintor"
           descrição: "Hidrante / extintor"
           geometria: "(geometria)"
           ids.item: "G·3D·A"
@@ -13211,7 +13211,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-18"
-          é.bimbr.objeto: "Detector / alarme / sinalização de emergência"
+          bimbr.objeto: "Detector / alarme / sinalização de emergência"
           descrição: "Detector / alarme / sinalização de emergência"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -13224,7 +13224,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-18"
-          é.bimbr.objeto: "Detector / alarme / sinalização de emergência"
+          bimbr.objeto: "Detector / alarme / sinalização de emergência"
           descrição: "Detector / alarme / sinalização de emergência"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -13237,7 +13237,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-18"
-          é.bimbr.objeto: "Detector / alarme / sinalização de emergência"
+          bimbr.objeto: "Detector / alarme / sinalização de emergência"
           descrição: "Detector / alarme / sinalização de emergência"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -13250,7 +13250,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-18"
-          é.bimbr.objeto: "Detector / alarme / sinalização de emergência"
+          bimbr.objeto: "Detector / alarme / sinalização de emergência"
           descrição: "Detector / alarme / sinalização de emergência"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -13263,7 +13263,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-18"
-          é.bimbr.objeto: "Detector / alarme / sinalização de emergência"
+          bimbr.objeto: "Detector / alarme / sinalização de emergência"
           descrição: "Detector / alarme / sinalização de emergência"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -13276,7 +13276,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-18"
-          é.bimbr.objeto: "Detector / alarme / sinalização de emergência"
+          bimbr.objeto: "Detector / alarme / sinalização de emergência"
           descrição: "Detector / alarme / sinalização de emergência"
           geometria: "(geometria)"
           ids.item: "G·3D·A"
@@ -13289,7 +13289,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-19"
-          é.bimbr.objeto: "SPDA (captação, descida, aterramento)"
+          bimbr.objeto: "SPDA (captação, descida, aterramento)"
           descrição: "SPDA (captação, descida, aterramento)"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -13302,7 +13302,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-19"
-          é.bimbr.objeto: "SPDA (captação, descida, aterramento)"
+          bimbr.objeto: "SPDA (captação, descida, aterramento)"
           descrição: "SPDA (captação, descida, aterramento)"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -13315,7 +13315,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-19"
-          é.bimbr.objeto: "SPDA (captação, descida, aterramento)"
+          bimbr.objeto: "SPDA (captação, descida, aterramento)"
           descrição: "SPDA (captação, descida, aterramento)"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -13328,7 +13328,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-19"
-          é.bimbr.objeto: "SPDA (captação, descida, aterramento)"
+          bimbr.objeto: "SPDA (captação, descida, aterramento)"
           descrição: "SPDA (captação, descida, aterramento)"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -13341,7 +13341,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-19"
-          é.bimbr.objeto: "SPDA (captação, descida, aterramento)"
+          bimbr.objeto: "SPDA (captação, descida, aterramento)"
           descrição: "SPDA (captação, descida, aterramento)"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -13354,7 +13354,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F0"
           é.bimbr.código: "I-19"
-          é.bimbr.objeto: "SPDA (captação, descida, aterramento)"
+          bimbr.objeto: "SPDA (captação, descida, aterramento)"
           descrição: "SPDA (captação, descida, aterramento)"
           geometria: "(geometria)"
           ids.item: "G·3D·A"
@@ -13367,7 +13367,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F1"
           é.bimbr.código: "C-01"
-          é.bimbr.objeto: "Projeto"
+          bimbr.objeto: "Projeto"
           descrição: "Projeto"
           ifc.atributo: "(atributo)"
           ids.item: "Name — código do empreendimento"
@@ -13380,7 +13380,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F1"
           é.bimbr.código: "C-01"
-          é.bimbr.objeto: "Projeto"
+          bimbr.objeto: "Projeto"
           descrição: "Projeto"
           ifc.atributo: "(atributo)"
           ids.item: "LongName — nome do empreendimento"
@@ -13393,7 +13393,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F1"
           é.bimbr.código: "C-01"
-          é.bimbr.objeto: "Projeto"
+          bimbr.objeto: "Projeto"
           descrição: "Projeto"
           ifc.atributo: "(atributo)"
           ids.item: "Phase — nome da fase (lista F0–F7 da ficha)"
@@ -13406,7 +13406,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F1"
           é.bimbr.código: "C-01"
-          é.bimbr.objeto: "Projeto"
+          bimbr.objeto: "Projeto"
           descrição: "Projeto"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "IdentificadorCIPI"
@@ -13419,7 +13419,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F1"
           é.bimbr.código: "C-01"
-          é.bimbr.objeto: "Projeto"
+          bimbr.objeto: "Projeto"
           descrição: "Projeto"
           bimbr.unidades: "(unidades)"
           ids.item: "IfcUnitAssignment — SI (m, m², m³)"
@@ -13432,7 +13432,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F1"
           é.bimbr.código: "C-01"
-          é.bimbr.objeto: "Projeto"
+          bimbr.objeto: "Projeto"
           descrição: "Projeto"
           agente.de: "(atores)"
           ids.item: "IfcActor — partes requerente e fornecedora líder (CNPJ); gestor, fiscal e responsável técnico quando designados (matrícula ou registro)"
@@ -13445,7 +13445,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F1"
           é.bimbr.código: "C-01"
-          é.bimbr.objeto: "Projeto"
+          bimbr.objeto: "Projeto"
           descrição: "Projeto"
           ids.instrução: "(intervenção)"
           ids.item: "Pset_ProjectCommon.ProjectType — tipo de intervenção (só no IFC4X3_ADD2)"
@@ -13458,7 +13458,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F1"
           é.bimbr.código: "C-01"
-          é.bimbr.objeto: "Projeto"
+          bimbr.objeto: "Projeto"
           descrição: "Projeto"
           contrato.documento: "(documento)"
           ids.item: "IfcDocumentInformation — instrumento contratual (tipo e número) e ART/RRT (número)"
@@ -13471,7 +13471,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F1"
           é.bimbr.código: "C-02"
-          é.bimbr.objeto: "Terreno"
+          bimbr.objeto: "Terreno"
           descrição: "Terreno"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -13484,7 +13484,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F1"
           é.bimbr.código: "C-02"
-          é.bimbr.objeto: "Terreno"
+          bimbr.objeto: "Terreno"
           descrição: "Terreno"
           ifc.atributo: "(atributos)"
           ids.item: "RefLatitude, RefLongitude, RefElevation — SIRGAS 2000"
@@ -13497,7 +13497,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F1"
           é.bimbr.código: "C-02"
-          é.bimbr.objeto: "Terreno"
+          bimbr.objeto: "Terreno"
           descrição: "Terreno"
           endereço: "(endereço)"
           ids.item: "Endereço do empreendimento (país, UF, município, CEP, logradouro) — no IFC4, SiteAddress (IfcPostalAddress); no IFC4X3_ADD2, Pset_Address"
@@ -13510,7 +13510,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F1"
           é.bimbr.código: "C-02"
-          é.bimbr.objeto: "Terreno"
+          bimbr.objeto: "Terreno"
           descrição: "Terreno"
           geometria: "(geometria)"
           ids.item: "G·3D·A"
@@ -13523,7 +13523,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F1"
           é.bimbr.código: "C-03"
-          é.bimbr.objeto: "Edificação"
+          bimbr.objeto: "Edificação"
           descrição: "Edificação"
           ifc.atributo: "(atributo)"
           ids.item: "LongName — nome da edificação ou do conjunto de blocos"
@@ -13536,7 +13536,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F1"
           é.bimbr.código: "C-03"
-          é.bimbr.objeto: "Edificação"
+          bimbr.objeto: "Edificação"
           descrição: "Edificação"
           ifc.pset: "Pset_BuildingCommon"
           ids.item: "OccupancyType — uso da edificação"
@@ -13549,7 +13549,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F1"
           é.bimbr.código: "C-03"
-          é.bimbr.objeto: "Edificação"
+          bimbr.objeto: "Edificação"
           descrição: "Edificação"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema declarado na ficha (tabela de tipos de edificação)"
@@ -13562,7 +13562,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F1"
           é.bimbr.código: "C-04"
-          é.bimbr.objeto: "Pavimento"
+          bimbr.objeto: "Pavimento"
           descrição: "Pavimento"
           ifc.atributo: "(atributo)"
           ids.item: "Name — convenção da ficha"
@@ -13575,7 +13575,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F1"
           é.bimbr.código: "C-04"
-          é.bimbr.objeto: "Pavimento"
+          bimbr.objeto: "Pavimento"
           descrição: "Pavimento"
           ifc.atributo: "(atributo)"
           ids.item: "Elevation — cota real"
@@ -13588,7 +13588,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F1"
           é.bimbr.código: "C-05"
-          é.bimbr.objeto: "Ambiente"
+          bimbr.objeto: "Ambiente"
           descrição: "Ambiente"
           ifc.atributo: "(atributo)"
           ids.item: "Name — identificador único do ambiente (número da planta)"
@@ -13601,7 +13601,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F1"
           é.bimbr.código: "C-05"
-          é.bimbr.objeto: "Ambiente"
+          bimbr.objeto: "Ambiente"
           descrição: "Ambiente"
           ifc.atributo: "(atributo)"
           ids.item: "LongName — denominação"
@@ -13614,7 +13614,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F1"
           é.bimbr.código: "C-05"
-          é.bimbr.objeto: "Ambiente"
+          bimbr.objeto: "Ambiente"
           descrição: "Ambiente"
           ambiente.tipo: "(tipo de ambiente)"
           ids.item: "ObjectType ou propriedade declarada na ficha (A3.06) — código de catálogo do tipo de ambiente (programa de necessidades)"
@@ -13627,7 +13627,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F1"
           é.bimbr.código: "C-05"
-          é.bimbr.objeto: "Ambiente"
+          bimbr.objeto: "Ambiente"
           descrição: "Ambiente"
           ifc.qto: "Qto_SpaceBaseQuantities"
           ids.item: "NetFloorArea"
@@ -13640,7 +13640,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F1"
           é.bimbr.código: "C-05"
-          é.bimbr.objeto: "Ambiente"
+          bimbr.objeto: "Ambiente"
           descrição: "Ambiente"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -13653,7 +13653,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F1"
           é.bimbr.código: "C-05"
-          é.bimbr.objeto: "Ambiente"
+          bimbr.objeto: "Ambiente"
           descrição: "Ambiente"
           geometria: "(geometria)"
           ids.item: "S·3D·R"
@@ -13666,7 +13666,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F2"
           é.bimbr.código: "C-01"
-          é.bimbr.objeto: "Projeto"
+          bimbr.objeto: "Projeto"
           descrição: "Projeto"
           ifc.atributo: "(atributo)"
           ids.item: "Name — código do empreendimento"
@@ -13679,7 +13679,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F2"
           é.bimbr.código: "C-01"
-          é.bimbr.objeto: "Projeto"
+          bimbr.objeto: "Projeto"
           descrição: "Projeto"
           ifc.atributo: "(atributo)"
           ids.item: "LongName — nome do empreendimento"
@@ -13692,7 +13692,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F2"
           é.bimbr.código: "C-01"
-          é.bimbr.objeto: "Projeto"
+          bimbr.objeto: "Projeto"
           descrição: "Projeto"
           ifc.atributo: "(atributo)"
           ids.item: "Phase — nome da fase (lista F0–F7 da ficha)"
@@ -13705,7 +13705,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F2"
           é.bimbr.código: "C-01"
-          é.bimbr.objeto: "Projeto"
+          bimbr.objeto: "Projeto"
           descrição: "Projeto"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "IdentificadorCIPI"
@@ -13718,7 +13718,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F2"
           é.bimbr.código: "C-01"
-          é.bimbr.objeto: "Projeto"
+          bimbr.objeto: "Projeto"
           descrição: "Projeto"
           bimbr.unidades: "(unidades)"
           ids.item: "IfcUnitAssignment — SI (m, m², m³)"
@@ -13731,7 +13731,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F2"
           é.bimbr.código: "C-01"
-          é.bimbr.objeto: "Projeto"
+          bimbr.objeto: "Projeto"
           descrição: "Projeto"
           agente.de: "(atores)"
           ids.item: "IfcActor — partes requerente e fornecedora líder (CNPJ); gestor, fiscal e responsável técnico quando designados (matrícula ou registro)"
@@ -13744,7 +13744,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F2"
           é.bimbr.código: "C-01"
-          é.bimbr.objeto: "Projeto"
+          bimbr.objeto: "Projeto"
           descrição: "Projeto"
           ids.instrução: "(intervenção)"
           ids.item: "Pset_ProjectCommon.ProjectType — tipo de intervenção (só no IFC4X3_ADD2)"
@@ -13757,7 +13757,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F2"
           é.bimbr.código: "C-01"
-          é.bimbr.objeto: "Projeto"
+          bimbr.objeto: "Projeto"
           descrição: "Projeto"
           contrato.documento: "(documento)"
           ids.item: "IfcDocumentInformation — instrumento contratual (tipo e número) e ART/RRT (número)"
@@ -13770,7 +13770,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F2"
           é.bimbr.código: "C-02"
-          é.bimbr.objeto: "Terreno"
+          bimbr.objeto: "Terreno"
           descrição: "Terreno"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -13783,7 +13783,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F2"
           é.bimbr.código: "C-02"
-          é.bimbr.objeto: "Terreno"
+          bimbr.objeto: "Terreno"
           descrição: "Terreno"
           ifc.atributo: "(atributos)"
           ids.item: "RefLatitude, RefLongitude, RefElevation — SIRGAS 2000"
@@ -13796,7 +13796,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F2"
           é.bimbr.código: "C-02"
-          é.bimbr.objeto: "Terreno"
+          bimbr.objeto: "Terreno"
           descrição: "Terreno"
           endereço: "(endereço)"
           ids.item: "Endereço do empreendimento (país, UF, município, CEP, logradouro) — no IFC4, SiteAddress (IfcPostalAddress); no IFC4X3_ADD2, Pset_Address"
@@ -13809,7 +13809,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F2"
           é.bimbr.código: "C-02"
-          é.bimbr.objeto: "Terreno"
+          bimbr.objeto: "Terreno"
           descrição: "Terreno"
           geometria: "(geometria)"
           ids.item: "G·3D·A"
@@ -13822,7 +13822,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F2"
           é.bimbr.código: "C-03"
-          é.bimbr.objeto: "Edificação"
+          bimbr.objeto: "Edificação"
           descrição: "Edificação"
           ifc.atributo: "(atributo)"
           ids.item: "LongName — nome da edificação ou do conjunto de blocos"
@@ -13835,7 +13835,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F2"
           é.bimbr.código: "C-03"
-          é.bimbr.objeto: "Edificação"
+          bimbr.objeto: "Edificação"
           descrição: "Edificação"
           ifc.pset: "Pset_BuildingCommon"
           ids.item: "OccupancyType — uso da edificação"
@@ -13848,7 +13848,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F2"
           é.bimbr.código: "C-03"
-          é.bimbr.objeto: "Edificação"
+          bimbr.objeto: "Edificação"
           descrição: "Edificação"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema declarado na ficha (tabela de tipos de edificação)"
@@ -13861,7 +13861,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F2"
           é.bimbr.código: "C-04"
-          é.bimbr.objeto: "Pavimento"
+          bimbr.objeto: "Pavimento"
           descrição: "Pavimento"
           ifc.atributo: "(atributo)"
           ids.item: "Name — convenção da ficha"
@@ -13874,7 +13874,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F2"
           é.bimbr.código: "C-04"
-          é.bimbr.objeto: "Pavimento"
+          bimbr.objeto: "Pavimento"
           descrição: "Pavimento"
           ifc.atributo: "(atributo)"
           ids.item: "Elevation — cota real"
@@ -13887,7 +13887,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F2"
           é.bimbr.código: "C-05"
-          é.bimbr.objeto: "Ambiente"
+          bimbr.objeto: "Ambiente"
           descrição: "Ambiente"
           ifc.atributo: "(atributo)"
           ids.item: "Name — identificador único do ambiente (número da planta)"
@@ -13900,7 +13900,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F2"
           é.bimbr.código: "C-05"
-          é.bimbr.objeto: "Ambiente"
+          bimbr.objeto: "Ambiente"
           descrição: "Ambiente"
           ifc.atributo: "(atributo)"
           ids.item: "LongName — denominação"
@@ -13913,7 +13913,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F2"
           é.bimbr.código: "C-05"
-          é.bimbr.objeto: "Ambiente"
+          bimbr.objeto: "Ambiente"
           descrição: "Ambiente"
           ambiente.tipo: "(tipo de ambiente)"
           ids.item: "ObjectType ou propriedade declarada na ficha (A3.06) — código de catálogo do tipo de ambiente (programa de necessidades)"
@@ -13926,7 +13926,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F2"
           é.bimbr.código: "C-05"
-          é.bimbr.objeto: "Ambiente"
+          bimbr.objeto: "Ambiente"
           descrição: "Ambiente"
           ifc.qto: "Qto_SpaceBaseQuantities"
           ids.item: "NetFloorArea"
@@ -13939,7 +13939,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F2"
           é.bimbr.código: "C-05"
-          é.bimbr.objeto: "Ambiente"
+          bimbr.objeto: "Ambiente"
           descrição: "Ambiente"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -13952,7 +13952,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F2"
           é.bimbr.código: "C-05"
-          é.bimbr.objeto: "Ambiente"
+          bimbr.objeto: "Ambiente"
           descrição: "Ambiente"
           geometria: "(geometria)"
           ids.item: "G·3D·R"
@@ -13965,7 +13965,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F2"
           é.bimbr.código: "A-01"
-          é.bimbr.objeto: "Parede de vedação"
+          bimbr.objeto: "Parede de vedação"
           descrição: "Parede de vedação"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -13978,7 +13978,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F2"
           é.bimbr.código: "A-01"
-          é.bimbr.objeto: "Parede de vedação"
+          bimbr.objeto: "Parede de vedação"
           descrição: "Parede de vedação"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -13991,7 +13991,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F2"
           é.bimbr.código: "A-01"
-          é.bimbr.objeto: "Parede de vedação"
+          bimbr.objeto: "Parede de vedação"
           descrição: "Parede de vedação"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -14004,7 +14004,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F2"
           é.bimbr.código: "A-01"
-          é.bimbr.objeto: "Parede de vedação"
+          bimbr.objeto: "Parede de vedação"
           descrição: "Parede de vedação"
           geometria: "(geometria)"
           ids.item: "G·3D·R"
@@ -14017,7 +14017,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F2"
           é.bimbr.código: "A-02"
-          é.bimbr.objeto: "Porta"
+          bimbr.objeto: "Porta"
           descrição: "Porta"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -14030,7 +14030,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F2"
           é.bimbr.código: "A-02"
-          é.bimbr.objeto: "Porta"
+          bimbr.objeto: "Porta"
           descrição: "Porta"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -14043,7 +14043,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F2"
           é.bimbr.código: "A-02"
-          é.bimbr.objeto: "Porta"
+          bimbr.objeto: "Porta"
           descrição: "Porta"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -14056,7 +14056,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F2"
           é.bimbr.código: "A-02"
-          é.bimbr.objeto: "Porta"
+          bimbr.objeto: "Porta"
           descrição: "Porta"
           geometria: "(geometria)"
           ids.item: "S·3D·R"
@@ -14069,7 +14069,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F2"
           é.bimbr.código: "A-03"
-          é.bimbr.objeto: "Janela"
+          bimbr.objeto: "Janela"
           descrição: "Janela"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -14082,7 +14082,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F2"
           é.bimbr.código: "A-03"
-          é.bimbr.objeto: "Janela"
+          bimbr.objeto: "Janela"
           descrição: "Janela"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -14095,7 +14095,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F2"
           é.bimbr.código: "A-03"
-          é.bimbr.objeto: "Janela"
+          bimbr.objeto: "Janela"
           descrição: "Janela"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -14108,7 +14108,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F2"
           é.bimbr.código: "A-03"
-          é.bimbr.objeto: "Janela"
+          bimbr.objeto: "Janela"
           descrição: "Janela"
           geometria: "(geometria)"
           ids.item: "S·3D·R"
@@ -14121,7 +14121,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F2"
           é.bimbr.código: "A-04"
-          é.bimbr.objeto: "Revestimento de piso"
+          bimbr.objeto: "Revestimento de piso"
           descrição: "Revestimento de piso"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -14134,7 +14134,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F2"
           é.bimbr.código: "A-04"
-          é.bimbr.objeto: "Revestimento de piso"
+          bimbr.objeto: "Revestimento de piso"
           descrição: "Revestimento de piso"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -14147,7 +14147,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F2"
           é.bimbr.código: "A-04"
-          é.bimbr.objeto: "Revestimento de piso"
+          bimbr.objeto: "Revestimento de piso"
           descrição: "Revestimento de piso"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -14160,7 +14160,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F2"
           é.bimbr.código: "A-05"
-          é.bimbr.objeto: "Forro"
+          bimbr.objeto: "Forro"
           descrição: "Forro"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -14173,7 +14173,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F2"
           é.bimbr.código: "A-05"
-          é.bimbr.objeto: "Forro"
+          bimbr.objeto: "Forro"
           descrição: "Forro"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -14186,7 +14186,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F2"
           é.bimbr.código: "A-05"
-          é.bimbr.objeto: "Forro"
+          bimbr.objeto: "Forro"
           descrição: "Forro"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -14199,7 +14199,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F2"
           é.bimbr.código: "A-06"
-          é.bimbr.objeto: "Revestimento de parede"
+          bimbr.objeto: "Revestimento de parede"
           descrição: "Revestimento de parede"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -14212,7 +14212,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F2"
           é.bimbr.código: "A-06"
-          é.bimbr.objeto: "Revestimento de parede"
+          bimbr.objeto: "Revestimento de parede"
           descrição: "Revestimento de parede"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -14225,7 +14225,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F2"
           é.bimbr.código: "A-06"
-          é.bimbr.objeto: "Revestimento de parede"
+          bimbr.objeto: "Revestimento de parede"
           descrição: "Revestimento de parede"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -14238,7 +14238,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F2"
           é.bimbr.código: "A-07"
-          é.bimbr.objeto: "Cobertura / telhado"
+          bimbr.objeto: "Cobertura / telhado"
           descrição: "Cobertura / telhado"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -14251,7 +14251,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F2"
           é.bimbr.código: "A-07"
-          é.bimbr.objeto: "Cobertura / telhado"
+          bimbr.objeto: "Cobertura / telhado"
           descrição: "Cobertura / telhado"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -14264,7 +14264,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F2"
           é.bimbr.código: "A-07"
-          é.bimbr.objeto: "Cobertura / telhado"
+          bimbr.objeto: "Cobertura / telhado"
           descrição: "Cobertura / telhado"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -14277,7 +14277,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F2"
           é.bimbr.código: "A-07"
-          é.bimbr.objeto: "Cobertura / telhado"
+          bimbr.objeto: "Cobertura / telhado"
           descrição: "Cobertura / telhado"
           geometria: "(geometria)"
           ids.item: "G·3D·R"
@@ -14290,7 +14290,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F2"
           é.bimbr.código: "A-08"
-          é.bimbr.objeto: "Escada"
+          bimbr.objeto: "Escada"
           descrição: "Escada"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -14303,7 +14303,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F2"
           é.bimbr.código: "A-08"
-          é.bimbr.objeto: "Escada"
+          bimbr.objeto: "Escada"
           descrição: "Escada"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -14316,7 +14316,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F2"
           é.bimbr.código: "A-08"
-          é.bimbr.objeto: "Escada"
+          bimbr.objeto: "Escada"
           descrição: "Escada"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -14329,7 +14329,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F2"
           é.bimbr.código: "A-08"
-          é.bimbr.objeto: "Escada"
+          bimbr.objeto: "Escada"
           descrição: "Escada"
           geometria: "(geometria)"
           ids.item: "G·3D·R"
@@ -14342,7 +14342,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F2"
           é.bimbr.código: "A-09"
-          é.bimbr.objeto: "Rampa"
+          bimbr.objeto: "Rampa"
           descrição: "Rampa"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -14355,7 +14355,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F2"
           é.bimbr.código: "A-09"
-          é.bimbr.objeto: "Rampa"
+          bimbr.objeto: "Rampa"
           descrição: "Rampa"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -14368,7 +14368,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F2"
           é.bimbr.código: "A-09"
-          é.bimbr.objeto: "Rampa"
+          bimbr.objeto: "Rampa"
           descrição: "Rampa"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -14381,7 +14381,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F2"
           é.bimbr.código: "A-09"
-          é.bimbr.objeto: "Rampa"
+          bimbr.objeto: "Rampa"
           descrição: "Rampa"
           geometria: "(geometria)"
           ids.item: "G·3D·R"
@@ -14394,7 +14394,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F2"
           é.bimbr.código: "A-10"
-          é.bimbr.objeto: "Guarda-corpo / corrimão"
+          bimbr.objeto: "Guarda-corpo / corrimão"
           descrição: "Guarda-corpo / corrimão"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -14407,7 +14407,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F2"
           é.bimbr.código: "A-10"
-          é.bimbr.objeto: "Guarda-corpo / corrimão"
+          bimbr.objeto: "Guarda-corpo / corrimão"
           descrição: "Guarda-corpo / corrimão"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -14420,7 +14420,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F2"
           é.bimbr.código: "A-10"
-          é.bimbr.objeto: "Guarda-corpo / corrimão"
+          bimbr.objeto: "Guarda-corpo / corrimão"
           descrição: "Guarda-corpo / corrimão"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -14433,7 +14433,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F2"
           é.bimbr.código: "A-11"
-          é.bimbr.objeto: "Aparelho sanitário"
+          bimbr.objeto: "Aparelho sanitário"
           descrição: "Aparelho sanitário"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -14446,7 +14446,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F2"
           é.bimbr.código: "A-11"
-          é.bimbr.objeto: "Aparelho sanitário"
+          bimbr.objeto: "Aparelho sanitário"
           descrição: "Aparelho sanitário"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -14459,7 +14459,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F2"
           é.bimbr.código: "A-11"
-          é.bimbr.objeto: "Aparelho sanitário"
+          bimbr.objeto: "Aparelho sanitário"
           descrição: "Aparelho sanitário"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -14472,7 +14472,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F2"
           é.bimbr.código: "E-01"
-          é.bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
+          bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
           descrição: "Fundação direta (sapata, bloco, radier)"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -14485,7 +14485,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F2"
           é.bimbr.código: "E-01"
-          é.bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
+          bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
           descrição: "Fundação direta (sapata, bloco, radier)"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -14498,7 +14498,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F2"
           é.bimbr.código: "E-01"
-          é.bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
+          bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
           descrição: "Fundação direta (sapata, bloco, radier)"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -14511,7 +14511,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F2"
           é.bimbr.código: "E-02"
-          é.bimbr.objeto: "Estaca"
+          bimbr.objeto: "Estaca"
           descrição: "Estaca"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -14524,7 +14524,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F2"
           é.bimbr.código: "E-02"
-          é.bimbr.objeto: "Estaca"
+          bimbr.objeto: "Estaca"
           descrição: "Estaca"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -14537,7 +14537,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F2"
           é.bimbr.código: "E-02"
-          é.bimbr.objeto: "Estaca"
+          bimbr.objeto: "Estaca"
           descrição: "Estaca"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -14550,7 +14550,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F2"
           é.bimbr.código: "E-03"
-          é.bimbr.objeto: "Pilar"
+          bimbr.objeto: "Pilar"
           descrição: "Pilar"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -14563,7 +14563,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F2"
           é.bimbr.código: "E-03"
-          é.bimbr.objeto: "Pilar"
+          bimbr.objeto: "Pilar"
           descrição: "Pilar"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -14576,7 +14576,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F2"
           é.bimbr.código: "E-03"
-          é.bimbr.objeto: "Pilar"
+          bimbr.objeto: "Pilar"
           descrição: "Pilar"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -14589,7 +14589,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F2"
           é.bimbr.código: "E-03"
-          é.bimbr.objeto: "Pilar"
+          bimbr.objeto: "Pilar"
           descrição: "Pilar"
           geometria: "(geometria)"
           ids.item: "G·3D·R"
@@ -14602,7 +14602,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F2"
           é.bimbr.código: "E-04"
-          é.bimbr.objeto: "Viga"
+          bimbr.objeto: "Viga"
           descrição: "Viga"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -14615,7 +14615,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F2"
           é.bimbr.código: "E-04"
-          é.bimbr.objeto: "Viga"
+          bimbr.objeto: "Viga"
           descrição: "Viga"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -14628,7 +14628,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F2"
           é.bimbr.código: "E-04"
-          é.bimbr.objeto: "Viga"
+          bimbr.objeto: "Viga"
           descrição: "Viga"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -14641,7 +14641,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F2"
           é.bimbr.código: "E-04"
-          é.bimbr.objeto: "Viga"
+          bimbr.objeto: "Viga"
           descrição: "Viga"
           geometria: "(geometria)"
           ids.item: "G·3D·R"
@@ -14654,7 +14654,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F2"
           é.bimbr.código: "E-05"
-          é.bimbr.objeto: "Laje"
+          bimbr.objeto: "Laje"
           descrição: "Laje"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -14667,7 +14667,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F2"
           é.bimbr.código: "E-05"
-          é.bimbr.objeto: "Laje"
+          bimbr.objeto: "Laje"
           descrição: "Laje"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -14680,7 +14680,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F2"
           é.bimbr.código: "E-05"
-          é.bimbr.objeto: "Laje"
+          bimbr.objeto: "Laje"
           descrição: "Laje"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -14693,7 +14693,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F2"
           é.bimbr.código: "E-05"
-          é.bimbr.objeto: "Laje"
+          bimbr.objeto: "Laje"
           descrição: "Laje"
           geometria: "(geometria)"
           ids.item: "G·3D·R"
@@ -14706,7 +14706,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F2"
           é.bimbr.código: "E-06"
-          é.bimbr.objeto: "Parede estrutural"
+          bimbr.objeto: "Parede estrutural"
           descrição: "Parede estrutural"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -14719,7 +14719,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F2"
           é.bimbr.código: "E-06"
-          é.bimbr.objeto: "Parede estrutural"
+          bimbr.objeto: "Parede estrutural"
           descrição: "Parede estrutural"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -14732,7 +14732,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F2"
           é.bimbr.código: "E-06"
-          é.bimbr.objeto: "Parede estrutural"
+          bimbr.objeto: "Parede estrutural"
           descrição: "Parede estrutural"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -14745,7 +14745,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F2"
           é.bimbr.código: "E-06"
-          é.bimbr.objeto: "Parede estrutural"
+          bimbr.objeto: "Parede estrutural"
           descrição: "Parede estrutural"
           geometria: "(geometria)"
           ids.item: "G·3D·R"
@@ -14758,7 +14758,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F2"
           é.bimbr.código: "E-07"
-          é.bimbr.objeto: "Armadura"
+          bimbr.objeto: "Armadura"
           descrição: "Armadura"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -14771,7 +14771,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F2"
           é.bimbr.código: "E-07"
-          é.bimbr.objeto: "Armadura"
+          bimbr.objeto: "Armadura"
           descrição: "Armadura"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -14784,7 +14784,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F2"
           é.bimbr.código: "E-07"
-          é.bimbr.objeto: "Armadura"
+          bimbr.objeto: "Armadura"
           descrição: "Armadura"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -14797,7 +14797,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F2"
           é.bimbr.código: "I-01"
-          é.bimbr.objeto: "Tubulação de água"
+          bimbr.objeto: "Tubulação de água"
           descrição: "Tubulação de água"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -14810,7 +14810,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F2"
           é.bimbr.código: "I-01"
-          é.bimbr.objeto: "Tubulação de água"
+          bimbr.objeto: "Tubulação de água"
           descrição: "Tubulação de água"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -14823,7 +14823,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F2"
           é.bimbr.código: "I-01"
-          é.bimbr.objeto: "Tubulação de água"
+          bimbr.objeto: "Tubulação de água"
           descrição: "Tubulação de água"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -14836,7 +14836,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F2"
           é.bimbr.código: "I-02"
-          é.bimbr.objeto: "Conexão hidráulica"
+          bimbr.objeto: "Conexão hidráulica"
           descrição: "Conexão hidráulica"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -14849,7 +14849,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F2"
           é.bimbr.código: "I-02"
-          é.bimbr.objeto: "Conexão hidráulica"
+          bimbr.objeto: "Conexão hidráulica"
           descrição: "Conexão hidráulica"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -14862,7 +14862,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F2"
           é.bimbr.código: "I-02"
-          é.bimbr.objeto: "Conexão hidráulica"
+          bimbr.objeto: "Conexão hidráulica"
           descrição: "Conexão hidráulica"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -14875,7 +14875,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F2"
           é.bimbr.código: "I-03"
-          é.bimbr.objeto: "Registro / válvula"
+          bimbr.objeto: "Registro / válvula"
           descrição: "Registro / válvula"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -14888,7 +14888,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F2"
           é.bimbr.código: "I-03"
-          é.bimbr.objeto: "Registro / válvula"
+          bimbr.objeto: "Registro / válvula"
           descrição: "Registro / válvula"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -14901,7 +14901,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F2"
           é.bimbr.código: "I-03"
-          é.bimbr.objeto: "Registro / válvula"
+          bimbr.objeto: "Registro / válvula"
           descrição: "Registro / válvula"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -14914,7 +14914,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F2"
           é.bimbr.código: "I-04"
-          é.bimbr.objeto: "Reservatório"
+          bimbr.objeto: "Reservatório"
           descrição: "Reservatório"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -14927,7 +14927,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F2"
           é.bimbr.código: "I-04"
-          é.bimbr.objeto: "Reservatório"
+          bimbr.objeto: "Reservatório"
           descrição: "Reservatório"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -14940,7 +14940,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F2"
           é.bimbr.código: "I-04"
-          é.bimbr.objeto: "Reservatório"
+          bimbr.objeto: "Reservatório"
           descrição: "Reservatório"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -14953,7 +14953,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F2"
           é.bimbr.código: "I-04"
-          é.bimbr.objeto: "Reservatório"
+          bimbr.objeto: "Reservatório"
           descrição: "Reservatório"
           geometria: "(geometria)"
           ids.item: "G·3D·R"
@@ -14966,7 +14966,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F2"
           é.bimbr.código: "I-05"
-          é.bimbr.objeto: "Tubulação de esgoto / pluvial"
+          bimbr.objeto: "Tubulação de esgoto / pluvial"
           descrição: "Tubulação de esgoto / pluvial"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -14979,7 +14979,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F2"
           é.bimbr.código: "I-05"
-          é.bimbr.objeto: "Tubulação de esgoto / pluvial"
+          bimbr.objeto: "Tubulação de esgoto / pluvial"
           descrição: "Tubulação de esgoto / pluvial"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -14992,7 +14992,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F2"
           é.bimbr.código: "I-05"
-          é.bimbr.objeto: "Tubulação de esgoto / pluvial"
+          bimbr.objeto: "Tubulação de esgoto / pluvial"
           descrição: "Tubulação de esgoto / pluvial"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -15005,7 +15005,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F2"
           é.bimbr.código: "I-06"
-          é.bimbr.objeto: "Caixa de inspeção / gordura / passagem"
+          bimbr.objeto: "Caixa de inspeção / gordura / passagem"
           descrição: "Caixa de inspeção / gordura / passagem"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -15018,7 +15018,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F2"
           é.bimbr.código: "I-06"
-          é.bimbr.objeto: "Caixa de inspeção / gordura / passagem"
+          bimbr.objeto: "Caixa de inspeção / gordura / passagem"
           descrição: "Caixa de inspeção / gordura / passagem"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -15031,7 +15031,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F2"
           é.bimbr.código: "I-06"
-          é.bimbr.objeto: "Caixa de inspeção / gordura / passagem"
+          bimbr.objeto: "Caixa de inspeção / gordura / passagem"
           descrição: "Caixa de inspeção / gordura / passagem"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -15044,7 +15044,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F2"
           é.bimbr.código: "I-07"
-          é.bimbr.objeto: "Quadro de distribuição"
+          bimbr.objeto: "Quadro de distribuição"
           descrição: "Quadro de distribuição"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -15057,7 +15057,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F2"
           é.bimbr.código: "I-07"
-          é.bimbr.objeto: "Quadro de distribuição"
+          bimbr.objeto: "Quadro de distribuição"
           descrição: "Quadro de distribuição"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -15070,7 +15070,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F2"
           é.bimbr.código: "I-07"
-          é.bimbr.objeto: "Quadro de distribuição"
+          bimbr.objeto: "Quadro de distribuição"
           descrição: "Quadro de distribuição"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -15083,7 +15083,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F2"
           é.bimbr.código: "I-07"
-          é.bimbr.objeto: "Quadro de distribuição"
+          bimbr.objeto: "Quadro de distribuição"
           descrição: "Quadro de distribuição"
           geometria: "(geometria)"
           ids.item: "S·3D·R"
@@ -15096,7 +15096,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F2"
           é.bimbr.código: "I-08"
-          é.bimbr.objeto: "Disjuntor / dispositivo de proteção"
+          bimbr.objeto: "Disjuntor / dispositivo de proteção"
           descrição: "Disjuntor / dispositivo de proteção"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -15109,7 +15109,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F2"
           é.bimbr.código: "I-08"
-          é.bimbr.objeto: "Disjuntor / dispositivo de proteção"
+          bimbr.objeto: "Disjuntor / dispositivo de proteção"
           descrição: "Disjuntor / dispositivo de proteção"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -15122,7 +15122,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F2"
           é.bimbr.código: "I-08"
-          é.bimbr.objeto: "Disjuntor / dispositivo de proteção"
+          bimbr.objeto: "Disjuntor / dispositivo de proteção"
           descrição: "Disjuntor / dispositivo de proteção"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -15135,7 +15135,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F2"
           é.bimbr.código: "I-09"
-          é.bimbr.objeto: "Eletroduto / eletrocalha"
+          bimbr.objeto: "Eletroduto / eletrocalha"
           descrição: "Eletroduto / eletrocalha"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -15148,7 +15148,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F2"
           é.bimbr.código: "I-09"
-          é.bimbr.objeto: "Eletroduto / eletrocalha"
+          bimbr.objeto: "Eletroduto / eletrocalha"
           descrição: "Eletroduto / eletrocalha"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -15161,7 +15161,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F2"
           é.bimbr.código: "I-09"
-          é.bimbr.objeto: "Eletroduto / eletrocalha"
+          bimbr.objeto: "Eletroduto / eletrocalha"
           descrição: "Eletroduto / eletrocalha"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -15174,7 +15174,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F2"
           é.bimbr.código: "I-10"
-          é.bimbr.objeto: "Circuito / condutor"
+          bimbr.objeto: "Circuito / condutor"
           descrição: "Circuito / condutor"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -15187,7 +15187,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F2"
           é.bimbr.código: "I-10"
-          é.bimbr.objeto: "Circuito / condutor"
+          bimbr.objeto: "Circuito / condutor"
           descrição: "Circuito / condutor"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -15200,7 +15200,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F2"
           é.bimbr.código: "I-10"
-          é.bimbr.objeto: "Circuito / condutor"
+          bimbr.objeto: "Circuito / condutor"
           descrição: "Circuito / condutor"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -15213,7 +15213,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F2"
           é.bimbr.código: "I-11"
-          é.bimbr.objeto: "Tomada"
+          bimbr.objeto: "Tomada"
           descrição: "Tomada"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -15226,7 +15226,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F2"
           é.bimbr.código: "I-11"
-          é.bimbr.objeto: "Tomada"
+          bimbr.objeto: "Tomada"
           descrição: "Tomada"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -15239,7 +15239,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F2"
           é.bimbr.código: "I-11"
-          é.bimbr.objeto: "Tomada"
+          bimbr.objeto: "Tomada"
           descrição: "Tomada"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -15252,7 +15252,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F2"
           é.bimbr.código: "I-12"
-          é.bimbr.objeto: "Interruptor"
+          bimbr.objeto: "Interruptor"
           descrição: "Interruptor"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -15265,7 +15265,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F2"
           é.bimbr.código: "I-12"
-          é.bimbr.objeto: "Interruptor"
+          bimbr.objeto: "Interruptor"
           descrição: "Interruptor"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -15278,7 +15278,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F2"
           é.bimbr.código: "I-12"
-          é.bimbr.objeto: "Interruptor"
+          bimbr.objeto: "Interruptor"
           descrição: "Interruptor"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -15291,7 +15291,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F2"
           é.bimbr.código: "I-13"
-          é.bimbr.objeto: "Luminária"
+          bimbr.objeto: "Luminária"
           descrição: "Luminária"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -15304,7 +15304,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F2"
           é.bimbr.código: "I-13"
-          é.bimbr.objeto: "Luminária"
+          bimbr.objeto: "Luminária"
           descrição: "Luminária"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -15317,7 +15317,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F2"
           é.bimbr.código: "I-13"
-          é.bimbr.objeto: "Luminária"
+          bimbr.objeto: "Luminária"
           descrição: "Luminária"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -15330,7 +15330,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F2"
           é.bimbr.código: "I-14"
-          é.bimbr.objeto: "Equipamento de climatização"
+          bimbr.objeto: "Equipamento de climatização"
           descrição: "Equipamento de climatização"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -15343,7 +15343,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F2"
           é.bimbr.código: "I-14"
-          é.bimbr.objeto: "Equipamento de climatização"
+          bimbr.objeto: "Equipamento de climatização"
           descrição: "Equipamento de climatização"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -15356,7 +15356,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F2"
           é.bimbr.código: "I-14"
-          é.bimbr.objeto: "Equipamento de climatização"
+          bimbr.objeto: "Equipamento de climatização"
           descrição: "Equipamento de climatização"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -15369,7 +15369,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F2"
           é.bimbr.código: "I-14"
-          é.bimbr.objeto: "Equipamento de climatização"
+          bimbr.objeto: "Equipamento de climatização"
           descrição: "Equipamento de climatização"
           geometria: "(geometria)"
           ids.item: "S·3D·R"
@@ -15382,7 +15382,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F2"
           é.bimbr.código: "I-15"
-          é.bimbr.objeto: "Duto de ar"
+          bimbr.objeto: "Duto de ar"
           descrição: "Duto de ar"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -15395,7 +15395,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F2"
           é.bimbr.código: "I-15"
-          é.bimbr.objeto: "Duto de ar"
+          bimbr.objeto: "Duto de ar"
           descrição: "Duto de ar"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -15408,7 +15408,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F2"
           é.bimbr.código: "I-15"
-          é.bimbr.objeto: "Duto de ar"
+          bimbr.objeto: "Duto de ar"
           descrição: "Duto de ar"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -15421,7 +15421,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F2"
           é.bimbr.código: "I-16"
-          é.bimbr.objeto: "Difusor / grelha"
+          bimbr.objeto: "Difusor / grelha"
           descrição: "Difusor / grelha"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -15434,7 +15434,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F2"
           é.bimbr.código: "I-16"
-          é.bimbr.objeto: "Difusor / grelha"
+          bimbr.objeto: "Difusor / grelha"
           descrição: "Difusor / grelha"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -15447,7 +15447,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F2"
           é.bimbr.código: "I-16"
-          é.bimbr.objeto: "Difusor / grelha"
+          bimbr.objeto: "Difusor / grelha"
           descrição: "Difusor / grelha"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -15460,7 +15460,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F2"
           é.bimbr.código: "I-17"
-          é.bimbr.objeto: "Hidrante / extintor"
+          bimbr.objeto: "Hidrante / extintor"
           descrição: "Hidrante / extintor"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -15473,7 +15473,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F2"
           é.bimbr.código: "I-17"
-          é.bimbr.objeto: "Hidrante / extintor"
+          bimbr.objeto: "Hidrante / extintor"
           descrição: "Hidrante / extintor"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -15486,7 +15486,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F2"
           é.bimbr.código: "I-17"
-          é.bimbr.objeto: "Hidrante / extintor"
+          bimbr.objeto: "Hidrante / extintor"
           descrição: "Hidrante / extintor"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -15499,7 +15499,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F2"
           é.bimbr.código: "I-18"
-          é.bimbr.objeto: "Detector / alarme / sinalização de emergência"
+          bimbr.objeto: "Detector / alarme / sinalização de emergência"
           descrição: "Detector / alarme / sinalização de emergência"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -15512,7 +15512,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F2"
           é.bimbr.código: "I-18"
-          é.bimbr.objeto: "Detector / alarme / sinalização de emergência"
+          bimbr.objeto: "Detector / alarme / sinalização de emergência"
           descrição: "Detector / alarme / sinalização de emergência"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -15525,7 +15525,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F2"
           é.bimbr.código: "I-18"
-          é.bimbr.objeto: "Detector / alarme / sinalização de emergência"
+          bimbr.objeto: "Detector / alarme / sinalização de emergência"
           descrição: "Detector / alarme / sinalização de emergência"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -15538,7 +15538,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F2"
           é.bimbr.código: "I-19"
-          é.bimbr.objeto: "SPDA (captação, descida, aterramento)"
+          bimbr.objeto: "SPDA (captação, descida, aterramento)"
           descrição: "SPDA (captação, descida, aterramento)"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -15551,7 +15551,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F2"
           é.bimbr.código: "I-19"
-          é.bimbr.objeto: "SPDA (captação, descida, aterramento)"
+          bimbr.objeto: "SPDA (captação, descida, aterramento)"
           descrição: "SPDA (captação, descida, aterramento)"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -15564,7 +15564,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F2"
           é.bimbr.código: "I-19"
-          é.bimbr.objeto: "SPDA (captação, descida, aterramento)"
+          bimbr.objeto: "SPDA (captação, descida, aterramento)"
           descrição: "SPDA (captação, descida, aterramento)"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -15577,7 +15577,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "C-01"
-          é.bimbr.objeto: "Projeto"
+          bimbr.objeto: "Projeto"
           descrição: "Projeto"
           ifc.atributo: "(atributo)"
           ids.item: "Name — código do empreendimento"
@@ -15590,7 +15590,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "C-01"
-          é.bimbr.objeto: "Projeto"
+          bimbr.objeto: "Projeto"
           descrição: "Projeto"
           ifc.atributo: "(atributo)"
           ids.item: "LongName — nome do empreendimento"
@@ -15603,7 +15603,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "C-01"
-          é.bimbr.objeto: "Projeto"
+          bimbr.objeto: "Projeto"
           descrição: "Projeto"
           ifc.atributo: "(atributo)"
           ids.item: "Phase — nome da fase (lista F0–F7 da ficha)"
@@ -15616,7 +15616,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "C-01"
-          é.bimbr.objeto: "Projeto"
+          bimbr.objeto: "Projeto"
           descrição: "Projeto"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "IdentificadorCIPI"
@@ -15629,7 +15629,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "C-01"
-          é.bimbr.objeto: "Projeto"
+          bimbr.objeto: "Projeto"
           descrição: "Projeto"
           bimbr.unidades: "(unidades)"
           ids.item: "IfcUnitAssignment — SI (m, m², m³)"
@@ -15642,7 +15642,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "C-01"
-          é.bimbr.objeto: "Projeto"
+          bimbr.objeto: "Projeto"
           descrição: "Projeto"
           agente.de: "(atores)"
           ids.item: "IfcActor — partes requerente e fornecedora líder (CNPJ); gestor, fiscal e responsável técnico quando designados (matrícula ou registro)"
@@ -15655,7 +15655,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "C-01"
-          é.bimbr.objeto: "Projeto"
+          bimbr.objeto: "Projeto"
           descrição: "Projeto"
           ids.instrução: "(intervenção)"
           ids.item: "Pset_ProjectCommon.ProjectType — tipo de intervenção (só no IFC4X3_ADD2)"
@@ -15668,7 +15668,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "C-01"
-          é.bimbr.objeto: "Projeto"
+          bimbr.objeto: "Projeto"
           descrição: "Projeto"
           contrato.documento: "(documento)"
           ids.item: "IfcDocumentInformation — instrumento contratual (tipo e número) e ART/RRT (número)"
@@ -15681,7 +15681,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "C-02"
-          é.bimbr.objeto: "Terreno"
+          bimbr.objeto: "Terreno"
           descrição: "Terreno"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -15694,7 +15694,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "C-02"
-          é.bimbr.objeto: "Terreno"
+          bimbr.objeto: "Terreno"
           descrição: "Terreno"
           ifc.atributo: "(atributos)"
           ids.item: "RefLatitude, RefLongitude, RefElevation — SIRGAS 2000"
@@ -15707,7 +15707,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "C-02"
-          é.bimbr.objeto: "Terreno"
+          bimbr.objeto: "Terreno"
           descrição: "Terreno"
           endereço: "(endereço)"
           ids.item: "Endereço do empreendimento (país, UF, município, CEP, logradouro) — no IFC4, SiteAddress (IfcPostalAddress); no IFC4X3_ADD2, Pset_Address"
@@ -15720,7 +15720,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "C-02"
-          é.bimbr.objeto: "Terreno"
+          bimbr.objeto: "Terreno"
           descrição: "Terreno"
           georreferenciamento: "(georreferenciamento)"
           ids.item: "IfcMapConversion / IfcProjectedCRS — EPSG da zona UTM"
@@ -15733,7 +15733,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "C-02"
-          é.bimbr.objeto: "Terreno"
+          bimbr.objeto: "Terreno"
           descrição: "Terreno"
           geometria: "(geometria)"
           ids.item: "G·3D·A"
@@ -15746,7 +15746,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "C-03"
-          é.bimbr.objeto: "Edificação"
+          bimbr.objeto: "Edificação"
           descrição: "Edificação"
           ifc.atributo: "(atributo)"
           ids.item: "LongName — nome da edificação ou do conjunto de blocos"
@@ -15759,7 +15759,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "C-03"
-          é.bimbr.objeto: "Edificação"
+          bimbr.objeto: "Edificação"
           descrição: "Edificação"
           ifc.pset: "Pset_BuildingCommon"
           ids.item: "OccupancyType — uso da edificação"
@@ -15772,7 +15772,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "C-03"
-          é.bimbr.objeto: "Edificação"
+          bimbr.objeto: "Edificação"
           descrição: "Edificação"
           ifc.atributo: "(atributo)"
           ids.item: "ElevationOfRefHeight"
@@ -15785,7 +15785,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "C-03"
-          é.bimbr.objeto: "Edificação"
+          bimbr.objeto: "Edificação"
           descrição: "Edificação"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema declarado na ficha (tabela de tipos de edificação)"
@@ -15798,7 +15798,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "C-04"
-          é.bimbr.objeto: "Pavimento"
+          bimbr.objeto: "Pavimento"
           descrição: "Pavimento"
           ifc.atributo: "(atributo)"
           ids.item: "Name — convenção da ficha"
@@ -15811,7 +15811,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "C-04"
-          é.bimbr.objeto: "Pavimento"
+          bimbr.objeto: "Pavimento"
           descrição: "Pavimento"
           ifc.atributo: "(atributo)"
           ids.item: "Elevation — cota real"
@@ -15824,7 +15824,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "C-05"
-          é.bimbr.objeto: "Ambiente"
+          bimbr.objeto: "Ambiente"
           descrição: "Ambiente"
           ifc.atributo: "(atributo)"
           ids.item: "Name — identificador único do ambiente (número da planta)"
@@ -15837,7 +15837,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "C-05"
-          é.bimbr.objeto: "Ambiente"
+          bimbr.objeto: "Ambiente"
           descrição: "Ambiente"
           ifc.atributo: "(atributo)"
           ids.item: "LongName — denominação"
@@ -15850,7 +15850,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "C-05"
-          é.bimbr.objeto: "Ambiente"
+          bimbr.objeto: "Ambiente"
           descrição: "Ambiente"
           ambiente.tipo: "(tipo de ambiente)"
           ids.item: "ObjectType ou propriedade declarada na ficha (A3.06) — código de catálogo do tipo de ambiente (programa de necessidades)"
@@ -15863,7 +15863,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "C-05"
-          é.bimbr.objeto: "Ambiente"
+          bimbr.objeto: "Ambiente"
           descrição: "Ambiente"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema declarado na ficha (tabela de espaços)"
@@ -15876,7 +15876,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "C-05"
-          é.bimbr.objeto: "Ambiente"
+          bimbr.objeto: "Ambiente"
           descrição: "Ambiente"
           ifc.qto: "Qto_SpaceBaseQuantities"
           ids.item: "NetFloorArea"
@@ -15889,7 +15889,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "C-05"
-          é.bimbr.objeto: "Ambiente"
+          bimbr.objeto: "Ambiente"
           descrição: "Ambiente"
           ifc.qto: "Qto_SpaceBaseQuantities"
           ids.item: "Height"
@@ -15902,7 +15902,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "C-05"
-          é.bimbr.objeto: "Ambiente"
+          bimbr.objeto: "Ambiente"
           descrição: "Ambiente"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -15915,7 +15915,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "C-05"
-          é.bimbr.objeto: "Ambiente"
+          bimbr.objeto: "Ambiente"
           descrição: "Ambiente"
           geometria: "(geometria)"
           ids.item: "E·3D·A"
@@ -15928,7 +15928,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-01"
-          é.bimbr.objeto: "Parede de vedação"
+          bimbr.objeto: "Parede de vedação"
           descrição: "Parede de vedação"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -15941,7 +15941,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-01"
-          é.bimbr.objeto: "Parede de vedação"
+          bimbr.objeto: "Parede de vedação"
           descrição: "Parede de vedação"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -15954,7 +15954,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-01"
-          é.bimbr.objeto: "Parede de vedação"
+          bimbr.objeto: "Parede de vedação"
           descrição: "Parede de vedação"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -15967,7 +15967,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-01"
-          é.bimbr.objeto: "Parede de vedação"
+          bimbr.objeto: "Parede de vedação"
           descrição: "Parede de vedação"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -15980,7 +15980,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-01"
-          é.bimbr.objeto: "Parede de vedação"
+          bimbr.objeto: "Parede de vedação"
           descrição: "Parede de vedação"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -15993,7 +15993,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-01"
-          é.bimbr.objeto: "Parede de vedação"
+          bimbr.objeto: "Parede de vedação"
           descrição: "Parede de vedação"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "CodigoEAP"
@@ -16006,7 +16006,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-01"
-          é.bimbr.objeto: "Parede de vedação"
+          bimbr.objeto: "Parede de vedação"
           descrição: "Parede de vedação"
           ifc.pset: "Pset_WallCommon"
           ids.item: "IsExternal"
@@ -16019,7 +16019,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-01"
-          é.bimbr.objeto: "Parede de vedação"
+          bimbr.objeto: "Parede de vedação"
           descrição: "Parede de vedação"
           ifc.pset: "Pset_WallCommon"
           ids.item: "LoadBearing"
@@ -16032,7 +16032,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-01"
-          é.bimbr.objeto: "Parede de vedação"
+          bimbr.objeto: "Parede de vedação"
           descrição: "Parede de vedação"
           ifc.qto: "Qto_WallBaseQuantities"
           ids.item: "NetSideArea"
@@ -16045,7 +16045,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-01"
-          é.bimbr.objeto: "Parede de vedação"
+          bimbr.objeto: "Parede de vedação"
           descrição: "Parede de vedação"
           ifc.qto: "Qto_WallBaseQuantities"
           ids.item: "Width"
@@ -16058,7 +16058,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-01"
-          é.bimbr.objeto: "Parede de vedação"
+          bimbr.objeto: "Parede de vedação"
           descrição: "Parede de vedação"
           material: "(material)"
           ids.item: "IfcMaterialLayerSet — camadas"
@@ -16071,7 +16071,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-01"
-          é.bimbr.objeto: "Parede de vedação"
+          bimbr.objeto: "Parede de vedação"
           descrição: "Parede de vedação"
           geometria: "(geometria)"
           ids.item: "G·3D·A"
@@ -16084,7 +16084,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-02"
-          é.bimbr.objeto: "Porta"
+          bimbr.objeto: "Porta"
           descrição: "Porta"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -16097,7 +16097,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-02"
-          é.bimbr.objeto: "Porta"
+          bimbr.objeto: "Porta"
           descrição: "Porta"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -16110,7 +16110,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-02"
-          é.bimbr.objeto: "Porta"
+          bimbr.objeto: "Porta"
           descrição: "Porta"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -16123,7 +16123,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-02"
-          é.bimbr.objeto: "Porta"
+          bimbr.objeto: "Porta"
           descrição: "Porta"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -16136,7 +16136,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-02"
-          é.bimbr.objeto: "Porta"
+          bimbr.objeto: "Porta"
           descrição: "Porta"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -16149,7 +16149,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-02"
-          é.bimbr.objeto: "Porta"
+          bimbr.objeto: "Porta"
           descrição: "Porta"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "CodigoEAP"
@@ -16162,7 +16162,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-02"
-          é.bimbr.objeto: "Porta"
+          bimbr.objeto: "Porta"
           descrição: "Porta"
           ifc.pset: "Pset_DoorCommon"
           ids.item: "IsExternal"
@@ -16175,7 +16175,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-02"
-          é.bimbr.objeto: "Porta"
+          bimbr.objeto: "Porta"
           descrição: "Porta"
           ifc.pset: "Pset_DoorCommon"
           ids.item: "HandicapAccessible"
@@ -16188,7 +16188,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-02"
-          é.bimbr.objeto: "Porta"
+          bimbr.objeto: "Porta"
           descrição: "Porta"
           ifc.pset: "Pset_DoorCommon"
           ids.item: "FireExit"
@@ -16201,7 +16201,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-02"
-          é.bimbr.objeto: "Porta"
+          bimbr.objeto: "Porta"
           descrição: "Porta"
           ifc.qto: "Qto_DoorBaseQuantities"
           ids.item: "Width"
@@ -16214,7 +16214,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-02"
-          é.bimbr.objeto: "Porta"
+          bimbr.objeto: "Porta"
           descrição: "Porta"
           ifc.qto: "Qto_DoorBaseQuantities"
           ids.item: "Height"
@@ -16227,7 +16227,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-02"
-          é.bimbr.objeto: "Porta"
+          bimbr.objeto: "Porta"
           descrição: "Porta"
           tipo: "(tipo)"
           ids.item: "IfcDoorType — Name do tipo"
@@ -16240,7 +16240,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-02"
-          é.bimbr.objeto: "Porta"
+          bimbr.objeto: "Porta"
           descrição: "Porta"
           geometria: "(geometria)"
           ids.item: "G·3D·A"
@@ -16253,7 +16253,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-03"
-          é.bimbr.objeto: "Janela"
+          bimbr.objeto: "Janela"
           descrição: "Janela"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -16266,7 +16266,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-03"
-          é.bimbr.objeto: "Janela"
+          bimbr.objeto: "Janela"
           descrição: "Janela"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -16279,7 +16279,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-03"
-          é.bimbr.objeto: "Janela"
+          bimbr.objeto: "Janela"
           descrição: "Janela"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -16292,7 +16292,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-03"
-          é.bimbr.objeto: "Janela"
+          bimbr.objeto: "Janela"
           descrição: "Janela"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -16305,7 +16305,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-03"
-          é.bimbr.objeto: "Janela"
+          bimbr.objeto: "Janela"
           descrição: "Janela"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -16318,7 +16318,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-03"
-          é.bimbr.objeto: "Janela"
+          bimbr.objeto: "Janela"
           descrição: "Janela"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "CodigoEAP"
@@ -16331,7 +16331,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-03"
-          é.bimbr.objeto: "Janela"
+          bimbr.objeto: "Janela"
           descrição: "Janela"
           ifc.pset: "Pset_WindowCommon"
           ids.item: "IsExternal"
@@ -16344,7 +16344,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-03"
-          é.bimbr.objeto: "Janela"
+          bimbr.objeto: "Janela"
           descrição: "Janela"
           ifc.qto: "Qto_WindowBaseQuantities"
           ids.item: "Width"
@@ -16357,7 +16357,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-03"
-          é.bimbr.objeto: "Janela"
+          bimbr.objeto: "Janela"
           descrição: "Janela"
           ifc.qto: "Qto_WindowBaseQuantities"
           ids.item: "Height"
@@ -16370,7 +16370,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-03"
-          é.bimbr.objeto: "Janela"
+          bimbr.objeto: "Janela"
           descrição: "Janela"
           ifc.qto: "Qto_WindowBaseQuantities"
           ids.item: "Area"
@@ -16383,7 +16383,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-03"
-          é.bimbr.objeto: "Janela"
+          bimbr.objeto: "Janela"
           descrição: "Janela"
           tipo: "(tipo)"
           ids.item: "IfcWindowType — Name do tipo"
@@ -16396,7 +16396,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-03"
-          é.bimbr.objeto: "Janela"
+          bimbr.objeto: "Janela"
           descrição: "Janela"
           geometria: "(geometria)"
           ids.item: "G·3D·A"
@@ -16409,7 +16409,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-04"
-          é.bimbr.objeto: "Revestimento de piso"
+          bimbr.objeto: "Revestimento de piso"
           descrição: "Revestimento de piso"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -16422,7 +16422,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-04"
-          é.bimbr.objeto: "Revestimento de piso"
+          bimbr.objeto: "Revestimento de piso"
           descrição: "Revestimento de piso"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -16435,7 +16435,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-04"
-          é.bimbr.objeto: "Revestimento de piso"
+          bimbr.objeto: "Revestimento de piso"
           descrição: "Revestimento de piso"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -16448,7 +16448,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-04"
-          é.bimbr.objeto: "Revestimento de piso"
+          bimbr.objeto: "Revestimento de piso"
           descrição: "Revestimento de piso"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -16461,7 +16461,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-04"
-          é.bimbr.objeto: "Revestimento de piso"
+          bimbr.objeto: "Revestimento de piso"
           descrição: "Revestimento de piso"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -16474,7 +16474,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-04"
-          é.bimbr.objeto: "Revestimento de piso"
+          bimbr.objeto: "Revestimento de piso"
           descrição: "Revestimento de piso"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "CodigoEAP"
@@ -16487,7 +16487,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-04"
-          é.bimbr.objeto: "Revestimento de piso"
+          bimbr.objeto: "Revestimento de piso"
           descrição: "Revestimento de piso"
           ifc.pset: "Pset_CoveringCommon"
           ids.item: "Finish"
@@ -16500,7 +16500,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-04"
-          é.bimbr.objeto: "Revestimento de piso"
+          bimbr.objeto: "Revestimento de piso"
           descrição: "Revestimento de piso"
           ifc.qto: "Qto_CoveringBaseQuantities"
           ids.item: "NetArea"
@@ -16513,7 +16513,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-04"
-          é.bimbr.objeto: "Revestimento de piso"
+          bimbr.objeto: "Revestimento de piso"
           descrição: "Revestimento de piso"
           geometria: "(geometria)"
           ids.item: "G·3D·A"
@@ -16526,7 +16526,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-05"
-          é.bimbr.objeto: "Forro"
+          bimbr.objeto: "Forro"
           descrição: "Forro"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -16539,7 +16539,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-05"
-          é.bimbr.objeto: "Forro"
+          bimbr.objeto: "Forro"
           descrição: "Forro"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -16552,7 +16552,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-05"
-          é.bimbr.objeto: "Forro"
+          bimbr.objeto: "Forro"
           descrição: "Forro"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -16565,7 +16565,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-05"
-          é.bimbr.objeto: "Forro"
+          bimbr.objeto: "Forro"
           descrição: "Forro"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -16578,7 +16578,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-05"
-          é.bimbr.objeto: "Forro"
+          bimbr.objeto: "Forro"
           descrição: "Forro"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -16591,7 +16591,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-05"
-          é.bimbr.objeto: "Forro"
+          bimbr.objeto: "Forro"
           descrição: "Forro"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "CodigoEAP"
@@ -16604,7 +16604,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-05"
-          é.bimbr.objeto: "Forro"
+          bimbr.objeto: "Forro"
           descrição: "Forro"
           ifc.pset: "Pset_CoveringCommon"
           ids.item: "Finish"
@@ -16617,7 +16617,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-05"
-          é.bimbr.objeto: "Forro"
+          bimbr.objeto: "Forro"
           descrição: "Forro"
           ifc.qto: "Qto_CoveringBaseQuantities"
           ids.item: "NetArea"
@@ -16630,7 +16630,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-05"
-          é.bimbr.objeto: "Forro"
+          bimbr.objeto: "Forro"
           descrição: "Forro"
           geometria: "(geometria)"
           ids.item: "G·3D·A"
@@ -16643,7 +16643,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-06"
-          é.bimbr.objeto: "Revestimento de parede"
+          bimbr.objeto: "Revestimento de parede"
           descrição: "Revestimento de parede"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -16656,7 +16656,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-06"
-          é.bimbr.objeto: "Revestimento de parede"
+          bimbr.objeto: "Revestimento de parede"
           descrição: "Revestimento de parede"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -16669,7 +16669,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-06"
-          é.bimbr.objeto: "Revestimento de parede"
+          bimbr.objeto: "Revestimento de parede"
           descrição: "Revestimento de parede"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -16682,7 +16682,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-06"
-          é.bimbr.objeto: "Revestimento de parede"
+          bimbr.objeto: "Revestimento de parede"
           descrição: "Revestimento de parede"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -16695,7 +16695,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-06"
-          é.bimbr.objeto: "Revestimento de parede"
+          bimbr.objeto: "Revestimento de parede"
           descrição: "Revestimento de parede"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -16708,7 +16708,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-06"
-          é.bimbr.objeto: "Revestimento de parede"
+          bimbr.objeto: "Revestimento de parede"
           descrição: "Revestimento de parede"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "CodigoEAP"
@@ -16721,7 +16721,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-06"
-          é.bimbr.objeto: "Revestimento de parede"
+          bimbr.objeto: "Revestimento de parede"
           descrição: "Revestimento de parede"
           ifc.pset: "Pset_CoveringCommon"
           ids.item: "Finish"
@@ -16734,7 +16734,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-06"
-          é.bimbr.objeto: "Revestimento de parede"
+          bimbr.objeto: "Revestimento de parede"
           descrição: "Revestimento de parede"
           ifc.qto: "Qto_CoveringBaseQuantities"
           ids.item: "NetArea"
@@ -16747,7 +16747,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-06"
-          é.bimbr.objeto: "Revestimento de parede"
+          bimbr.objeto: "Revestimento de parede"
           descrição: "Revestimento de parede"
           geometria: "(geometria)"
           ids.item: "G·3D·A"
@@ -16760,7 +16760,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-07"
-          é.bimbr.objeto: "Cobertura / telhado"
+          bimbr.objeto: "Cobertura / telhado"
           descrição: "Cobertura / telhado"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -16773,7 +16773,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-07"
-          é.bimbr.objeto: "Cobertura / telhado"
+          bimbr.objeto: "Cobertura / telhado"
           descrição: "Cobertura / telhado"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -16786,7 +16786,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-07"
-          é.bimbr.objeto: "Cobertura / telhado"
+          bimbr.objeto: "Cobertura / telhado"
           descrição: "Cobertura / telhado"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -16799,7 +16799,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-07"
-          é.bimbr.objeto: "Cobertura / telhado"
+          bimbr.objeto: "Cobertura / telhado"
           descrição: "Cobertura / telhado"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -16812,7 +16812,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-07"
-          é.bimbr.objeto: "Cobertura / telhado"
+          bimbr.objeto: "Cobertura / telhado"
           descrição: "Cobertura / telhado"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -16825,7 +16825,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-07"
-          é.bimbr.objeto: "Cobertura / telhado"
+          bimbr.objeto: "Cobertura / telhado"
           descrição: "Cobertura / telhado"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "CodigoEAP"
@@ -16838,7 +16838,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-07"
-          é.bimbr.objeto: "Cobertura / telhado"
+          bimbr.objeto: "Cobertura / telhado"
           descrição: "Cobertura / telhado"
           ifc.pset: "Pset_RoofCommon"
           ids.item: "IsExternal"
@@ -16851,7 +16851,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-07"
-          é.bimbr.objeto: "Cobertura / telhado"
+          bimbr.objeto: "Cobertura / telhado"
           descrição: "Cobertura / telhado"
           ifc.qto: "Qto_RoofBaseQuantities"
           ids.item: "ProjectedArea"
@@ -16864,7 +16864,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-07"
-          é.bimbr.objeto: "Cobertura / telhado"
+          bimbr.objeto: "Cobertura / telhado"
           descrição: "Cobertura / telhado"
           geometria: "(geometria)"
           ids.item: "G·3D·A"
@@ -16877,7 +16877,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-08"
-          é.bimbr.objeto: "Escada"
+          bimbr.objeto: "Escada"
           descrição: "Escada"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -16890,7 +16890,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-08"
-          é.bimbr.objeto: "Escada"
+          bimbr.objeto: "Escada"
           descrição: "Escada"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -16903,7 +16903,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-08"
-          é.bimbr.objeto: "Escada"
+          bimbr.objeto: "Escada"
           descrição: "Escada"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -16916,7 +16916,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-08"
-          é.bimbr.objeto: "Escada"
+          bimbr.objeto: "Escada"
           descrição: "Escada"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -16929,7 +16929,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-08"
-          é.bimbr.objeto: "Escada"
+          bimbr.objeto: "Escada"
           descrição: "Escada"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -16942,7 +16942,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-08"
-          é.bimbr.objeto: "Escada"
+          bimbr.objeto: "Escada"
           descrição: "Escada"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "CodigoEAP"
@@ -16955,7 +16955,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-08"
-          é.bimbr.objeto: "Escada"
+          bimbr.objeto: "Escada"
           descrição: "Escada"
           ifc.pset: "Pset_StairCommon"
           ids.item: "NumberOfRiser"
@@ -16968,7 +16968,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-08"
-          é.bimbr.objeto: "Escada"
+          bimbr.objeto: "Escada"
           descrição: "Escada"
           ifc.pset: "Pset_StairCommon"
           ids.item: "RiserHeight"
@@ -16981,7 +16981,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-08"
-          é.bimbr.objeto: "Escada"
+          bimbr.objeto: "Escada"
           descrição: "Escada"
           ifc.pset: "Pset_StairCommon"
           ids.item: "TreadLength"
@@ -16994,7 +16994,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-08"
-          é.bimbr.objeto: "Escada"
+          bimbr.objeto: "Escada"
           descrição: "Escada"
           ifc.pset: "Pset_StairCommon"
           ids.item: "FireExit"
@@ -17007,7 +17007,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-08"
-          é.bimbr.objeto: "Escada"
+          bimbr.objeto: "Escada"
           descrição: "Escada"
           ifc.pset: "Pset_StairCommon"
           ids.item: "HandicapAccessible"
@@ -17020,7 +17020,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-08"
-          é.bimbr.objeto: "Escada"
+          bimbr.objeto: "Escada"
           descrição: "Escada"
           geometria: "(geometria)"
           ids.item: "G·3D·A"
@@ -17033,7 +17033,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-09"
-          é.bimbr.objeto: "Rampa"
+          bimbr.objeto: "Rampa"
           descrição: "Rampa"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -17046,7 +17046,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-09"
-          é.bimbr.objeto: "Rampa"
+          bimbr.objeto: "Rampa"
           descrição: "Rampa"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -17059,7 +17059,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-09"
-          é.bimbr.objeto: "Rampa"
+          bimbr.objeto: "Rampa"
           descrição: "Rampa"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -17072,7 +17072,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-09"
-          é.bimbr.objeto: "Rampa"
+          bimbr.objeto: "Rampa"
           descrição: "Rampa"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -17085,7 +17085,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-09"
-          é.bimbr.objeto: "Rampa"
+          bimbr.objeto: "Rampa"
           descrição: "Rampa"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -17098,7 +17098,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-09"
-          é.bimbr.objeto: "Rampa"
+          bimbr.objeto: "Rampa"
           descrição: "Rampa"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "CodigoEAP"
@@ -17111,7 +17111,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-09"
-          é.bimbr.objeto: "Rampa"
+          bimbr.objeto: "Rampa"
           descrição: "Rampa"
           ifc.pset: "Pset_RampCommon"
           ids.item: "RequiredSlope"
@@ -17124,7 +17124,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-09"
-          é.bimbr.objeto: "Rampa"
+          bimbr.objeto: "Rampa"
           descrição: "Rampa"
           ifc.pset: "Pset_RampCommon"
           ids.item: "HandicapAccessible"
@@ -17137,7 +17137,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-09"
-          é.bimbr.objeto: "Rampa"
+          bimbr.objeto: "Rampa"
           descrição: "Rampa"
           geometria: "(geometria)"
           ids.item: "G·3D·A"
@@ -17150,7 +17150,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-10"
-          é.bimbr.objeto: "Guarda-corpo / corrimão"
+          bimbr.objeto: "Guarda-corpo / corrimão"
           descrição: "Guarda-corpo / corrimão"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -17163,7 +17163,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-10"
-          é.bimbr.objeto: "Guarda-corpo / corrimão"
+          bimbr.objeto: "Guarda-corpo / corrimão"
           descrição: "Guarda-corpo / corrimão"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -17176,7 +17176,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-10"
-          é.bimbr.objeto: "Guarda-corpo / corrimão"
+          bimbr.objeto: "Guarda-corpo / corrimão"
           descrição: "Guarda-corpo / corrimão"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -17189,7 +17189,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-10"
-          é.bimbr.objeto: "Guarda-corpo / corrimão"
+          bimbr.objeto: "Guarda-corpo / corrimão"
           descrição: "Guarda-corpo / corrimão"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -17202,7 +17202,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-10"
-          é.bimbr.objeto: "Guarda-corpo / corrimão"
+          bimbr.objeto: "Guarda-corpo / corrimão"
           descrição: "Guarda-corpo / corrimão"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -17215,7 +17215,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-10"
-          é.bimbr.objeto: "Guarda-corpo / corrimão"
+          bimbr.objeto: "Guarda-corpo / corrimão"
           descrição: "Guarda-corpo / corrimão"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "CodigoEAP"
@@ -17228,7 +17228,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-10"
-          é.bimbr.objeto: "Guarda-corpo / corrimão"
+          bimbr.objeto: "Guarda-corpo / corrimão"
           descrição: "Guarda-corpo / corrimão"
           ifc.pset: "Pset_RailingCommon"
           ids.item: "Height"
@@ -17241,7 +17241,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-10"
-          é.bimbr.objeto: "Guarda-corpo / corrimão"
+          bimbr.objeto: "Guarda-corpo / corrimão"
           descrição: "Guarda-corpo / corrimão"
           ifc.qto: "Qto_RailingBaseQuantities"
           ids.item: "Length"
@@ -17254,7 +17254,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-10"
-          é.bimbr.objeto: "Guarda-corpo / corrimão"
+          bimbr.objeto: "Guarda-corpo / corrimão"
           descrição: "Guarda-corpo / corrimão"
           geometria: "(geometria)"
           ids.item: "G·3D·A"
@@ -17267,7 +17267,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-11"
-          é.bimbr.objeto: "Aparelho sanitário"
+          bimbr.objeto: "Aparelho sanitário"
           descrição: "Aparelho sanitário"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -17280,7 +17280,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-11"
-          é.bimbr.objeto: "Aparelho sanitário"
+          bimbr.objeto: "Aparelho sanitário"
           descrição: "Aparelho sanitário"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -17293,7 +17293,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-11"
-          é.bimbr.objeto: "Aparelho sanitário"
+          bimbr.objeto: "Aparelho sanitário"
           descrição: "Aparelho sanitário"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -17306,7 +17306,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-11"
-          é.bimbr.objeto: "Aparelho sanitário"
+          bimbr.objeto: "Aparelho sanitário"
           descrição: "Aparelho sanitário"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -17319,7 +17319,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-11"
-          é.bimbr.objeto: "Aparelho sanitário"
+          bimbr.objeto: "Aparelho sanitário"
           descrição: "Aparelho sanitário"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -17332,7 +17332,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-11"
-          é.bimbr.objeto: "Aparelho sanitário"
+          bimbr.objeto: "Aparelho sanitário"
           descrição: "Aparelho sanitário"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "CodigoEAP"
@@ -17345,7 +17345,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-11"
-          é.bimbr.objeto: "Aparelho sanitário"
+          bimbr.objeto: "Aparelho sanitário"
           descrição: "Aparelho sanitário"
           tipo: "(tipo)"
           ids.item: "IfcSanitaryTerminalType — Name do tipo"
@@ -17358,7 +17358,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "A-11"
-          é.bimbr.objeto: "Aparelho sanitário"
+          bimbr.objeto: "Aparelho sanitário"
           descrição: "Aparelho sanitário"
           geometria: "(geometria)"
           ids.item: "G·3D·A"
@@ -17371,7 +17371,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "E-01"
-          é.bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
+          bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
           descrição: "Fundação direta (sapata, bloco, radier)"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -17384,7 +17384,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "E-01"
-          é.bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
+          bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
           descrição: "Fundação direta (sapata, bloco, radier)"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -17397,7 +17397,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "E-01"
-          é.bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
+          bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
           descrição: "Fundação direta (sapata, bloco, radier)"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -17410,7 +17410,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "E-01"
-          é.bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
+          bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
           descrição: "Fundação direta (sapata, bloco, radier)"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -17423,7 +17423,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "E-01"
-          é.bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
+          bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
           descrição: "Fundação direta (sapata, bloco, radier)"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -17436,7 +17436,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "E-01"
-          é.bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
+          bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
           descrição: "Fundação direta (sapata, bloco, radier)"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "CodigoEAP"
@@ -17449,7 +17449,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "E-01"
-          é.bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
+          bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
           descrição: "Fundação direta (sapata, bloco, radier)"
           ifc.pset: "Pset_FootingCommon"
           ids.item: "LoadBearing"
@@ -17462,7 +17462,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "E-01"
-          é.bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
+          bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
           descrição: "Fundação direta (sapata, bloco, radier)"
           ifc.qto: "Qto_FootingBaseQuantities"
           ids.item: "GrossVolume"
@@ -17475,7 +17475,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "E-01"
-          é.bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
+          bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
           descrição: "Fundação direta (sapata, bloco, radier)"
           material: "(material)"
           ids.item: "IfcMaterial — classe do concreto"
@@ -17488,7 +17488,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "E-01"
-          é.bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
+          bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
           descrição: "Fundação direta (sapata, bloco, radier)"
           geometria: "(geometria)"
           ids.item: "G·3D·A"
@@ -17501,7 +17501,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "E-02"
-          é.bimbr.objeto: "Estaca"
+          bimbr.objeto: "Estaca"
           descrição: "Estaca"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -17514,7 +17514,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "E-02"
-          é.bimbr.objeto: "Estaca"
+          bimbr.objeto: "Estaca"
           descrição: "Estaca"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -17527,7 +17527,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "E-02"
-          é.bimbr.objeto: "Estaca"
+          bimbr.objeto: "Estaca"
           descrição: "Estaca"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -17540,7 +17540,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "E-02"
-          é.bimbr.objeto: "Estaca"
+          bimbr.objeto: "Estaca"
           descrição: "Estaca"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -17553,7 +17553,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "E-02"
-          é.bimbr.objeto: "Estaca"
+          bimbr.objeto: "Estaca"
           descrição: "Estaca"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -17566,7 +17566,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "E-02"
-          é.bimbr.objeto: "Estaca"
+          bimbr.objeto: "Estaca"
           descrição: "Estaca"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "CodigoEAP"
@@ -17579,7 +17579,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "E-02"
-          é.bimbr.objeto: "Estaca"
+          bimbr.objeto: "Estaca"
           descrição: "Estaca"
           ifc.pset: "Pset_PileCommon"
           ids.item: "LoadBearing"
@@ -17592,7 +17592,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "E-02"
-          é.bimbr.objeto: "Estaca"
+          bimbr.objeto: "Estaca"
           descrição: "Estaca"
           ifc.qto: "Qto_PileBaseQuantities"
           ids.item: "Length"
@@ -17605,7 +17605,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "E-02"
-          é.bimbr.objeto: "Estaca"
+          bimbr.objeto: "Estaca"
           descrição: "Estaca"
           ifc.qto: "Qto_PileBaseQuantities"
           ids.item: "CrossSectionArea"
@@ -17618,7 +17618,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "E-02"
-          é.bimbr.objeto: "Estaca"
+          bimbr.objeto: "Estaca"
           descrição: "Estaca"
           geometria: "(geometria)"
           ids.item: "G·3D·A"
@@ -17631,7 +17631,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "E-03"
-          é.bimbr.objeto: "Pilar"
+          bimbr.objeto: "Pilar"
           descrição: "Pilar"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -17644,7 +17644,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "E-03"
-          é.bimbr.objeto: "Pilar"
+          bimbr.objeto: "Pilar"
           descrição: "Pilar"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -17657,7 +17657,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "E-03"
-          é.bimbr.objeto: "Pilar"
+          bimbr.objeto: "Pilar"
           descrição: "Pilar"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -17670,7 +17670,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "E-03"
-          é.bimbr.objeto: "Pilar"
+          bimbr.objeto: "Pilar"
           descrição: "Pilar"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -17683,7 +17683,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "E-03"
-          é.bimbr.objeto: "Pilar"
+          bimbr.objeto: "Pilar"
           descrição: "Pilar"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -17696,7 +17696,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "E-03"
-          é.bimbr.objeto: "Pilar"
+          bimbr.objeto: "Pilar"
           descrição: "Pilar"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "CodigoEAP"
@@ -17709,7 +17709,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "E-03"
-          é.bimbr.objeto: "Pilar"
+          bimbr.objeto: "Pilar"
           descrição: "Pilar"
           ifc.pset: "Pset_ColumnCommon"
           ids.item: "LoadBearing"
@@ -17722,7 +17722,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "E-03"
-          é.bimbr.objeto: "Pilar"
+          bimbr.objeto: "Pilar"
           descrição: "Pilar"
           ifc.pset: "Pset_ColumnCommon"
           ids.item: "IsExternal"
@@ -17735,7 +17735,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "E-03"
-          é.bimbr.objeto: "Pilar"
+          bimbr.objeto: "Pilar"
           descrição: "Pilar"
           ifc.qto: "Qto_ColumnBaseQuantities"
           ids.item: "Length"
@@ -17748,7 +17748,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "E-03"
-          é.bimbr.objeto: "Pilar"
+          bimbr.objeto: "Pilar"
           descrição: "Pilar"
           ifc.qto: "Qto_ColumnBaseQuantities"
           ids.item: "CrossSectionArea"
@@ -17761,7 +17761,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "E-03"
-          é.bimbr.objeto: "Pilar"
+          bimbr.objeto: "Pilar"
           descrição: "Pilar"
           ifc.qto: "Qto_ColumnBaseQuantities"
           ids.item: "GrossVolume"
@@ -17774,7 +17774,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "E-03"
-          é.bimbr.objeto: "Pilar"
+          bimbr.objeto: "Pilar"
           descrição: "Pilar"
           material: "(material)"
           ids.item: "IfcMaterial — classe do concreto / aço"
@@ -17787,7 +17787,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "E-03"
-          é.bimbr.objeto: "Pilar"
+          bimbr.objeto: "Pilar"
           descrição: "Pilar"
           geometria: "(geometria)"
           ids.item: "G·3D·A"
@@ -17800,7 +17800,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "E-04"
-          é.bimbr.objeto: "Viga"
+          bimbr.objeto: "Viga"
           descrição: "Viga"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -17813,7 +17813,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "E-04"
-          é.bimbr.objeto: "Viga"
+          bimbr.objeto: "Viga"
           descrição: "Viga"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -17826,7 +17826,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "E-04"
-          é.bimbr.objeto: "Viga"
+          bimbr.objeto: "Viga"
           descrição: "Viga"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -17839,7 +17839,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "E-04"
-          é.bimbr.objeto: "Viga"
+          bimbr.objeto: "Viga"
           descrição: "Viga"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -17852,7 +17852,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "E-04"
-          é.bimbr.objeto: "Viga"
+          bimbr.objeto: "Viga"
           descrição: "Viga"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -17865,7 +17865,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "E-04"
-          é.bimbr.objeto: "Viga"
+          bimbr.objeto: "Viga"
           descrição: "Viga"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "CodigoEAP"
@@ -17878,7 +17878,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "E-04"
-          é.bimbr.objeto: "Viga"
+          bimbr.objeto: "Viga"
           descrição: "Viga"
           ifc.pset: "Pset_BeamCommon"
           ids.item: "LoadBearing"
@@ -17891,7 +17891,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "E-04"
-          é.bimbr.objeto: "Viga"
+          bimbr.objeto: "Viga"
           descrição: "Viga"
           ifc.pset: "Pset_BeamCommon"
           ids.item: "Span"
@@ -17904,7 +17904,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "E-04"
-          é.bimbr.objeto: "Viga"
+          bimbr.objeto: "Viga"
           descrição: "Viga"
           ifc.qto: "Qto_BeamBaseQuantities"
           ids.item: "Length"
@@ -17917,7 +17917,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "E-04"
-          é.bimbr.objeto: "Viga"
+          bimbr.objeto: "Viga"
           descrição: "Viga"
           ifc.qto: "Qto_BeamBaseQuantities"
           ids.item: "CrossSectionArea"
@@ -17930,7 +17930,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "E-04"
-          é.bimbr.objeto: "Viga"
+          bimbr.objeto: "Viga"
           descrição: "Viga"
           ifc.qto: "Qto_BeamBaseQuantities"
           ids.item: "GrossVolume"
@@ -17943,7 +17943,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "E-04"
-          é.bimbr.objeto: "Viga"
+          bimbr.objeto: "Viga"
           descrição: "Viga"
           material: "(material)"
           ids.item: "IfcMaterial — classe do concreto / aço"
@@ -17956,7 +17956,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "E-04"
-          é.bimbr.objeto: "Viga"
+          bimbr.objeto: "Viga"
           descrição: "Viga"
           geometria: "(geometria)"
           ids.item: "G·3D·A"
@@ -17969,7 +17969,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "E-05"
-          é.bimbr.objeto: "Laje"
+          bimbr.objeto: "Laje"
           descrição: "Laje"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -17982,7 +17982,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "E-05"
-          é.bimbr.objeto: "Laje"
+          bimbr.objeto: "Laje"
           descrição: "Laje"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -17995,7 +17995,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "E-05"
-          é.bimbr.objeto: "Laje"
+          bimbr.objeto: "Laje"
           descrição: "Laje"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -18008,7 +18008,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "E-05"
-          é.bimbr.objeto: "Laje"
+          bimbr.objeto: "Laje"
           descrição: "Laje"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -18021,7 +18021,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "E-05"
-          é.bimbr.objeto: "Laje"
+          bimbr.objeto: "Laje"
           descrição: "Laje"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -18034,7 +18034,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "E-05"
-          é.bimbr.objeto: "Laje"
+          bimbr.objeto: "Laje"
           descrição: "Laje"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "CodigoEAP"
@@ -18047,7 +18047,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "E-05"
-          é.bimbr.objeto: "Laje"
+          bimbr.objeto: "Laje"
           descrição: "Laje"
           ifc.pset: "Pset_SlabCommon"
           ids.item: "LoadBearing"
@@ -18060,7 +18060,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "E-05"
-          é.bimbr.objeto: "Laje"
+          bimbr.objeto: "Laje"
           descrição: "Laje"
           ifc.pset: "Pset_SlabCommon"
           ids.item: "IsExternal"
@@ -18073,7 +18073,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "E-05"
-          é.bimbr.objeto: "Laje"
+          bimbr.objeto: "Laje"
           descrição: "Laje"
           ifc.qto: "Qto_SlabBaseQuantities"
           ids.item: "NetArea"
@@ -18086,7 +18086,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "E-05"
-          é.bimbr.objeto: "Laje"
+          bimbr.objeto: "Laje"
           descrição: "Laje"
           ifc.qto: "Qto_SlabBaseQuantities"
           ids.item: "Depth"
@@ -18099,7 +18099,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "E-05"
-          é.bimbr.objeto: "Laje"
+          bimbr.objeto: "Laje"
           descrição: "Laje"
           ifc.qto: "Qto_SlabBaseQuantities"
           ids.item: "GrossVolume"
@@ -18112,7 +18112,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "E-05"
-          é.bimbr.objeto: "Laje"
+          bimbr.objeto: "Laje"
           descrição: "Laje"
           material: "(material)"
           ids.item: "IfcMaterial — classe do concreto"
@@ -18125,7 +18125,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "E-05"
-          é.bimbr.objeto: "Laje"
+          bimbr.objeto: "Laje"
           descrição: "Laje"
           geometria: "(geometria)"
           ids.item: "G·3D·A"
@@ -18138,7 +18138,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "E-06"
-          é.bimbr.objeto: "Parede estrutural"
+          bimbr.objeto: "Parede estrutural"
           descrição: "Parede estrutural"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -18151,7 +18151,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "E-06"
-          é.bimbr.objeto: "Parede estrutural"
+          bimbr.objeto: "Parede estrutural"
           descrição: "Parede estrutural"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -18164,7 +18164,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "E-06"
-          é.bimbr.objeto: "Parede estrutural"
+          bimbr.objeto: "Parede estrutural"
           descrição: "Parede estrutural"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -18177,7 +18177,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "E-06"
-          é.bimbr.objeto: "Parede estrutural"
+          bimbr.objeto: "Parede estrutural"
           descrição: "Parede estrutural"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -18190,7 +18190,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "E-06"
-          é.bimbr.objeto: "Parede estrutural"
+          bimbr.objeto: "Parede estrutural"
           descrição: "Parede estrutural"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -18203,7 +18203,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "E-06"
-          é.bimbr.objeto: "Parede estrutural"
+          bimbr.objeto: "Parede estrutural"
           descrição: "Parede estrutural"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "CodigoEAP"
@@ -18216,7 +18216,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "E-06"
-          é.bimbr.objeto: "Parede estrutural"
+          bimbr.objeto: "Parede estrutural"
           descrição: "Parede estrutural"
           ifc.pset: "Pset_WallCommon"
           ids.item: "LoadBearing"
@@ -18229,7 +18229,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "E-06"
-          é.bimbr.objeto: "Parede estrutural"
+          bimbr.objeto: "Parede estrutural"
           descrição: "Parede estrutural"
           ifc.qto: "Qto_WallBaseQuantities"
           ids.item: "NetVolume"
@@ -18242,7 +18242,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "E-06"
-          é.bimbr.objeto: "Parede estrutural"
+          bimbr.objeto: "Parede estrutural"
           descrição: "Parede estrutural"
           material: "(material)"
           ids.item: "IfcMaterial — classe do concreto / bloco estrutural"
@@ -18255,7 +18255,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "E-06"
-          é.bimbr.objeto: "Parede estrutural"
+          bimbr.objeto: "Parede estrutural"
           descrição: "Parede estrutural"
           geometria: "(geometria)"
           ids.item: "G·3D·A"
@@ -18268,7 +18268,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "E-07"
-          é.bimbr.objeto: "Armadura"
+          bimbr.objeto: "Armadura"
           descrição: "Armadura"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -18281,7 +18281,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "E-07"
-          é.bimbr.objeto: "Armadura"
+          bimbr.objeto: "Armadura"
           descrição: "Armadura"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -18294,7 +18294,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "E-07"
-          é.bimbr.objeto: "Armadura"
+          bimbr.objeto: "Armadura"
           descrição: "Armadura"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -18307,7 +18307,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "E-07"
-          é.bimbr.objeto: "Armadura"
+          bimbr.objeto: "Armadura"
           descrição: "Armadura"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -18320,7 +18320,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "E-07"
-          é.bimbr.objeto: "Armadura"
+          bimbr.objeto: "Armadura"
           descrição: "Armadura"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -18333,7 +18333,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "E-07"
-          é.bimbr.objeto: "Armadura"
+          bimbr.objeto: "Armadura"
           descrição: "Armadura"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "CodigoEAP"
@@ -18346,7 +18346,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-01"
-          é.bimbr.objeto: "Tubulação de água"
+          bimbr.objeto: "Tubulação de água"
           descrição: "Tubulação de água"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -18359,7 +18359,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-01"
-          é.bimbr.objeto: "Tubulação de água"
+          bimbr.objeto: "Tubulação de água"
           descrição: "Tubulação de água"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -18372,7 +18372,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-01"
-          é.bimbr.objeto: "Tubulação de água"
+          bimbr.objeto: "Tubulação de água"
           descrição: "Tubulação de água"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -18385,7 +18385,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-01"
-          é.bimbr.objeto: "Tubulação de água"
+          bimbr.objeto: "Tubulação de água"
           descrição: "Tubulação de água"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -18398,7 +18398,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-01"
-          é.bimbr.objeto: "Tubulação de água"
+          bimbr.objeto: "Tubulação de água"
           descrição: "Tubulação de água"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -18411,7 +18411,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-01"
-          é.bimbr.objeto: "Tubulação de água"
+          bimbr.objeto: "Tubulação de água"
           descrição: "Tubulação de água"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "CodigoEAP"
@@ -18424,7 +18424,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-01"
-          é.bimbr.objeto: "Tubulação de água"
+          bimbr.objeto: "Tubulação de água"
           descrição: "Tubulação de água"
           ifc.pset: "Pset_PipeSegmentTypeCommon"
           ids.item: "NominalDiameter"
@@ -18437,7 +18437,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-01"
-          é.bimbr.objeto: "Tubulação de água"
+          bimbr.objeto: "Tubulação de água"
           descrição: "Tubulação de água"
           ifc.qto: "Qto_PipeSegmentBaseQuantities"
           ids.item: "Length"
@@ -18450,7 +18450,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-01"
-          é.bimbr.objeto: "Tubulação de água"
+          bimbr.objeto: "Tubulação de água"
           descrição: "Tubulação de água"
           material: "(material)"
           ids.item: "IfcMaterial"
@@ -18463,7 +18463,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-01"
-          é.bimbr.objeto: "Tubulação de água"
+          bimbr.objeto: "Tubulação de água"
           descrição: "Tubulação de água"
           sistema: "(sistema)"
           ids.item: "IfcSystem / IfcDistributionSystem — pertencimento"
@@ -18476,7 +18476,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-01"
-          é.bimbr.objeto: "Tubulação de água"
+          bimbr.objeto: "Tubulação de água"
           descrição: "Tubulação de água"
           geometria: "(geometria)"
           ids.item: "G·3D·A"
@@ -18489,7 +18489,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-02"
-          é.bimbr.objeto: "Conexão hidráulica"
+          bimbr.objeto: "Conexão hidráulica"
           descrição: "Conexão hidráulica"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -18502,7 +18502,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-02"
-          é.bimbr.objeto: "Conexão hidráulica"
+          bimbr.objeto: "Conexão hidráulica"
           descrição: "Conexão hidráulica"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -18515,7 +18515,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-02"
-          é.bimbr.objeto: "Conexão hidráulica"
+          bimbr.objeto: "Conexão hidráulica"
           descrição: "Conexão hidráulica"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -18528,7 +18528,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-02"
-          é.bimbr.objeto: "Conexão hidráulica"
+          bimbr.objeto: "Conexão hidráulica"
           descrição: "Conexão hidráulica"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -18541,7 +18541,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-02"
-          é.bimbr.objeto: "Conexão hidráulica"
+          bimbr.objeto: "Conexão hidráulica"
           descrição: "Conexão hidráulica"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -18554,7 +18554,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-02"
-          é.bimbr.objeto: "Conexão hidráulica"
+          bimbr.objeto: "Conexão hidráulica"
           descrição: "Conexão hidráulica"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "CodigoEAP"
@@ -18567,7 +18567,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-02"
-          é.bimbr.objeto: "Conexão hidráulica"
+          bimbr.objeto: "Conexão hidráulica"
           descrição: "Conexão hidráulica"
           geometria: "(geometria)"
           ids.item: "G·3D·A"
@@ -18580,7 +18580,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-03"
-          é.bimbr.objeto: "Registro / válvula"
+          bimbr.objeto: "Registro / válvula"
           descrição: "Registro / válvula"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -18593,7 +18593,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-03"
-          é.bimbr.objeto: "Registro / válvula"
+          bimbr.objeto: "Registro / válvula"
           descrição: "Registro / válvula"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -18606,7 +18606,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-03"
-          é.bimbr.objeto: "Registro / válvula"
+          bimbr.objeto: "Registro / válvula"
           descrição: "Registro / válvula"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -18619,7 +18619,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-03"
-          é.bimbr.objeto: "Registro / válvula"
+          bimbr.objeto: "Registro / válvula"
           descrição: "Registro / válvula"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -18632,7 +18632,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-03"
-          é.bimbr.objeto: "Registro / válvula"
+          bimbr.objeto: "Registro / válvula"
           descrição: "Registro / válvula"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -18645,7 +18645,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-03"
-          é.bimbr.objeto: "Registro / válvula"
+          bimbr.objeto: "Registro / válvula"
           descrição: "Registro / válvula"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "CodigoEAP"
@@ -18658,7 +18658,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-03"
-          é.bimbr.objeto: "Registro / válvula"
+          bimbr.objeto: "Registro / válvula"
           descrição: "Registro / válvula"
           geometria: "(geometria)"
           ids.item: "G·3D·A"
@@ -18671,7 +18671,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-04"
-          é.bimbr.objeto: "Reservatório"
+          bimbr.objeto: "Reservatório"
           descrição: "Reservatório"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -18684,7 +18684,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-04"
-          é.bimbr.objeto: "Reservatório"
+          bimbr.objeto: "Reservatório"
           descrição: "Reservatório"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -18697,7 +18697,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-04"
-          é.bimbr.objeto: "Reservatório"
+          bimbr.objeto: "Reservatório"
           descrição: "Reservatório"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -18710,7 +18710,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-04"
-          é.bimbr.objeto: "Reservatório"
+          bimbr.objeto: "Reservatório"
           descrição: "Reservatório"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -18723,7 +18723,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-04"
-          é.bimbr.objeto: "Reservatório"
+          bimbr.objeto: "Reservatório"
           descrição: "Reservatório"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -18736,7 +18736,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-04"
-          é.bimbr.objeto: "Reservatório"
+          bimbr.objeto: "Reservatório"
           descrição: "Reservatório"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "CodigoEAP"
@@ -18749,7 +18749,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-04"
-          é.bimbr.objeto: "Reservatório"
+          bimbr.objeto: "Reservatório"
           descrição: "Reservatório"
           ifc.pset: "Pset_TankTypeCommon"
           ids.item: "NominalCapacity"
@@ -18762,7 +18762,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-04"
-          é.bimbr.objeto: "Reservatório"
+          bimbr.objeto: "Reservatório"
           descrição: "Reservatório"
           geometria: "(geometria)"
           ids.item: "G·3D·A"
@@ -18775,7 +18775,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-05"
-          é.bimbr.objeto: "Tubulação de esgoto / pluvial"
+          bimbr.objeto: "Tubulação de esgoto / pluvial"
           descrição: "Tubulação de esgoto / pluvial"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -18788,7 +18788,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-05"
-          é.bimbr.objeto: "Tubulação de esgoto / pluvial"
+          bimbr.objeto: "Tubulação de esgoto / pluvial"
           descrição: "Tubulação de esgoto / pluvial"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -18801,7 +18801,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-05"
-          é.bimbr.objeto: "Tubulação de esgoto / pluvial"
+          bimbr.objeto: "Tubulação de esgoto / pluvial"
           descrição: "Tubulação de esgoto / pluvial"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -18814,7 +18814,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-05"
-          é.bimbr.objeto: "Tubulação de esgoto / pluvial"
+          bimbr.objeto: "Tubulação de esgoto / pluvial"
           descrição: "Tubulação de esgoto / pluvial"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -18827,7 +18827,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-05"
-          é.bimbr.objeto: "Tubulação de esgoto / pluvial"
+          bimbr.objeto: "Tubulação de esgoto / pluvial"
           descrição: "Tubulação de esgoto / pluvial"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -18840,7 +18840,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-05"
-          é.bimbr.objeto: "Tubulação de esgoto / pluvial"
+          bimbr.objeto: "Tubulação de esgoto / pluvial"
           descrição: "Tubulação de esgoto / pluvial"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "CodigoEAP"
@@ -18853,7 +18853,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-05"
-          é.bimbr.objeto: "Tubulação de esgoto / pluvial"
+          bimbr.objeto: "Tubulação de esgoto / pluvial"
           descrição: "Tubulação de esgoto / pluvial"
           ifc.pset: "Pset_PipeSegmentTypeCommon"
           ids.item: "NominalDiameter"
@@ -18866,7 +18866,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-05"
-          é.bimbr.objeto: "Tubulação de esgoto / pluvial"
+          bimbr.objeto: "Tubulação de esgoto / pluvial"
           descrição: "Tubulação de esgoto / pluvial"
           ifc.qto: "Qto_PipeSegmentBaseQuantities"
           ids.item: "Length"
@@ -18879,7 +18879,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-05"
-          é.bimbr.objeto: "Tubulação de esgoto / pluvial"
+          bimbr.objeto: "Tubulação de esgoto / pluvial"
           descrição: "Tubulação de esgoto / pluvial"
           sistema: "(sistema)"
           ids.item: "IfcDistributionSystem — esgoto, ventilação, pluvial"
@@ -18892,7 +18892,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-05"
-          é.bimbr.objeto: "Tubulação de esgoto / pluvial"
+          bimbr.objeto: "Tubulação de esgoto / pluvial"
           descrição: "Tubulação de esgoto / pluvial"
           geometria: "(geometria)"
           ids.item: "G·3D·A"
@@ -18905,7 +18905,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-06"
-          é.bimbr.objeto: "Caixa de inspeção / gordura / passagem"
+          bimbr.objeto: "Caixa de inspeção / gordura / passagem"
           descrição: "Caixa de inspeção / gordura / passagem"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -18918,7 +18918,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-06"
-          é.bimbr.objeto: "Caixa de inspeção / gordura / passagem"
+          bimbr.objeto: "Caixa de inspeção / gordura / passagem"
           descrição: "Caixa de inspeção / gordura / passagem"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -18931,7 +18931,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-06"
-          é.bimbr.objeto: "Caixa de inspeção / gordura / passagem"
+          bimbr.objeto: "Caixa de inspeção / gordura / passagem"
           descrição: "Caixa de inspeção / gordura / passagem"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -18944,7 +18944,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-06"
-          é.bimbr.objeto: "Caixa de inspeção / gordura / passagem"
+          bimbr.objeto: "Caixa de inspeção / gordura / passagem"
           descrição: "Caixa de inspeção / gordura / passagem"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -18957,7 +18957,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-06"
-          é.bimbr.objeto: "Caixa de inspeção / gordura / passagem"
+          bimbr.objeto: "Caixa de inspeção / gordura / passagem"
           descrição: "Caixa de inspeção / gordura / passagem"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -18970,7 +18970,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-06"
-          é.bimbr.objeto: "Caixa de inspeção / gordura / passagem"
+          bimbr.objeto: "Caixa de inspeção / gordura / passagem"
           descrição: "Caixa de inspeção / gordura / passagem"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "CodigoEAP"
@@ -18983,7 +18983,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-06"
-          é.bimbr.objeto: "Caixa de inspeção / gordura / passagem"
+          bimbr.objeto: "Caixa de inspeção / gordura / passagem"
           descrição: "Caixa de inspeção / gordura / passagem"
           tipo: "(tipo)"
           ids.item: "IfcDistributionChamberElementType — Name do tipo"
@@ -18996,7 +18996,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-06"
-          é.bimbr.objeto: "Caixa de inspeção / gordura / passagem"
+          bimbr.objeto: "Caixa de inspeção / gordura / passagem"
           descrição: "Caixa de inspeção / gordura / passagem"
           geometria: "(geometria)"
           ids.item: "G·3D·A"
@@ -19009,7 +19009,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-07"
-          é.bimbr.objeto: "Quadro de distribuição"
+          bimbr.objeto: "Quadro de distribuição"
           descrição: "Quadro de distribuição"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -19022,7 +19022,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-07"
-          é.bimbr.objeto: "Quadro de distribuição"
+          bimbr.objeto: "Quadro de distribuição"
           descrição: "Quadro de distribuição"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -19035,7 +19035,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-07"
-          é.bimbr.objeto: "Quadro de distribuição"
+          bimbr.objeto: "Quadro de distribuição"
           descrição: "Quadro de distribuição"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -19048,7 +19048,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-07"
-          é.bimbr.objeto: "Quadro de distribuição"
+          bimbr.objeto: "Quadro de distribuição"
           descrição: "Quadro de distribuição"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -19061,7 +19061,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-07"
-          é.bimbr.objeto: "Quadro de distribuição"
+          bimbr.objeto: "Quadro de distribuição"
           descrição: "Quadro de distribuição"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -19074,7 +19074,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-07"
-          é.bimbr.objeto: "Quadro de distribuição"
+          bimbr.objeto: "Quadro de distribuição"
           descrição: "Quadro de distribuição"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "CodigoEAP"
@@ -19087,7 +19087,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-07"
-          é.bimbr.objeto: "Quadro de distribuição"
+          bimbr.objeto: "Quadro de distribuição"
           descrição: "Quadro de distribuição"
           ifc.atributo: "(atributo)"
           ids.item: "Name — identificação do quadro (QD-nn)"
@@ -19100,7 +19100,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-07"
-          é.bimbr.objeto: "Quadro de distribuição"
+          bimbr.objeto: "Quadro de distribuição"
           descrição: "Quadro de distribuição"
           ifc.pset: "Pset_ElectricDistributionBoardTypeCommon"
           ids.item: "Reference"
@@ -19113,7 +19113,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-07"
-          é.bimbr.objeto: "Quadro de distribuição"
+          bimbr.objeto: "Quadro de distribuição"
           descrição: "Quadro de distribuição"
           geometria: "(geometria)"
           ids.item: "G·3D·A"
@@ -19126,7 +19126,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-08"
-          é.bimbr.objeto: "Disjuntor / dispositivo de proteção"
+          bimbr.objeto: "Disjuntor / dispositivo de proteção"
           descrição: "Disjuntor / dispositivo de proteção"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -19139,7 +19139,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-08"
-          é.bimbr.objeto: "Disjuntor / dispositivo de proteção"
+          bimbr.objeto: "Disjuntor / dispositivo de proteção"
           descrição: "Disjuntor / dispositivo de proteção"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -19152,7 +19152,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-08"
-          é.bimbr.objeto: "Disjuntor / dispositivo de proteção"
+          bimbr.objeto: "Disjuntor / dispositivo de proteção"
           descrição: "Disjuntor / dispositivo de proteção"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -19165,7 +19165,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-08"
-          é.bimbr.objeto: "Disjuntor / dispositivo de proteção"
+          bimbr.objeto: "Disjuntor / dispositivo de proteção"
           descrição: "Disjuntor / dispositivo de proteção"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -19178,7 +19178,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-08"
-          é.bimbr.objeto: "Disjuntor / dispositivo de proteção"
+          bimbr.objeto: "Disjuntor / dispositivo de proteção"
           descrição: "Disjuntor / dispositivo de proteção"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -19191,7 +19191,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-08"
-          é.bimbr.objeto: "Disjuntor / dispositivo de proteção"
+          bimbr.objeto: "Disjuntor / dispositivo de proteção"
           descrição: "Disjuntor / dispositivo de proteção"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "CodigoEAP"
@@ -19204,7 +19204,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-09"
-          é.bimbr.objeto: "Eletroduto / eletrocalha"
+          bimbr.objeto: "Eletroduto / eletrocalha"
           descrição: "Eletroduto / eletrocalha"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -19217,7 +19217,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-09"
-          é.bimbr.objeto: "Eletroduto / eletrocalha"
+          bimbr.objeto: "Eletroduto / eletrocalha"
           descrição: "Eletroduto / eletrocalha"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -19230,7 +19230,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-09"
-          é.bimbr.objeto: "Eletroduto / eletrocalha"
+          bimbr.objeto: "Eletroduto / eletrocalha"
           descrição: "Eletroduto / eletrocalha"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -19243,7 +19243,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-09"
-          é.bimbr.objeto: "Eletroduto / eletrocalha"
+          bimbr.objeto: "Eletroduto / eletrocalha"
           descrição: "Eletroduto / eletrocalha"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -19256,7 +19256,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-09"
-          é.bimbr.objeto: "Eletroduto / eletrocalha"
+          bimbr.objeto: "Eletroduto / eletrocalha"
           descrição: "Eletroduto / eletrocalha"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -19269,7 +19269,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-09"
-          é.bimbr.objeto: "Eletroduto / eletrocalha"
+          bimbr.objeto: "Eletroduto / eletrocalha"
           descrição: "Eletroduto / eletrocalha"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "CodigoEAP"
@@ -19282,7 +19282,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-09"
-          é.bimbr.objeto: "Eletroduto / eletrocalha"
+          bimbr.objeto: "Eletroduto / eletrocalha"
           descrição: "Eletroduto / eletrocalha"
           ifc.qto: "Qto_CableCarrierSegmentBaseQuantities"
           ids.item: "Length"
@@ -19295,7 +19295,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-09"
-          é.bimbr.objeto: "Eletroduto / eletrocalha"
+          bimbr.objeto: "Eletroduto / eletrocalha"
           descrição: "Eletroduto / eletrocalha"
           geometria: "(geometria)"
           ids.item: "G·3D·A"
@@ -19308,7 +19308,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-10"
-          é.bimbr.objeto: "Circuito / condutor"
+          bimbr.objeto: "Circuito / condutor"
           descrição: "Circuito / condutor"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -19321,7 +19321,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-10"
-          é.bimbr.objeto: "Circuito / condutor"
+          bimbr.objeto: "Circuito / condutor"
           descrição: "Circuito / condutor"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -19334,7 +19334,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-10"
-          é.bimbr.objeto: "Circuito / condutor"
+          bimbr.objeto: "Circuito / condutor"
           descrição: "Circuito / condutor"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -19347,7 +19347,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-10"
-          é.bimbr.objeto: "Circuito / condutor"
+          bimbr.objeto: "Circuito / condutor"
           descrição: "Circuito / condutor"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -19360,7 +19360,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-10"
-          é.bimbr.objeto: "Circuito / condutor"
+          bimbr.objeto: "Circuito / condutor"
           descrição: "Circuito / condutor"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -19373,7 +19373,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-10"
-          é.bimbr.objeto: "Circuito / condutor"
+          bimbr.objeto: "Circuito / condutor"
           descrição: "Circuito / condutor"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "CodigoEAP"
@@ -19386,7 +19386,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-11"
-          é.bimbr.objeto: "Tomada"
+          bimbr.objeto: "Tomada"
           descrição: "Tomada"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -19399,7 +19399,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-11"
-          é.bimbr.objeto: "Tomada"
+          bimbr.objeto: "Tomada"
           descrição: "Tomada"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -19412,7 +19412,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-11"
-          é.bimbr.objeto: "Tomada"
+          bimbr.objeto: "Tomada"
           descrição: "Tomada"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -19425,7 +19425,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-11"
-          é.bimbr.objeto: "Tomada"
+          bimbr.objeto: "Tomada"
           descrição: "Tomada"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -19438,7 +19438,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-11"
-          é.bimbr.objeto: "Tomada"
+          bimbr.objeto: "Tomada"
           descrição: "Tomada"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -19451,7 +19451,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-11"
-          é.bimbr.objeto: "Tomada"
+          bimbr.objeto: "Tomada"
           descrição: "Tomada"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "CodigoEAP"
@@ -19464,7 +19464,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-11"
-          é.bimbr.objeto: "Tomada"
+          bimbr.objeto: "Tomada"
           descrição: "Tomada"
           geometria: "(geometria)"
           ids.item: "G·3D·A"
@@ -19477,7 +19477,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-12"
-          é.bimbr.objeto: "Interruptor"
+          bimbr.objeto: "Interruptor"
           descrição: "Interruptor"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -19490,7 +19490,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-12"
-          é.bimbr.objeto: "Interruptor"
+          bimbr.objeto: "Interruptor"
           descrição: "Interruptor"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -19503,7 +19503,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-12"
-          é.bimbr.objeto: "Interruptor"
+          bimbr.objeto: "Interruptor"
           descrição: "Interruptor"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -19516,7 +19516,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-12"
-          é.bimbr.objeto: "Interruptor"
+          bimbr.objeto: "Interruptor"
           descrição: "Interruptor"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -19529,7 +19529,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-12"
-          é.bimbr.objeto: "Interruptor"
+          bimbr.objeto: "Interruptor"
           descrição: "Interruptor"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -19542,7 +19542,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-12"
-          é.bimbr.objeto: "Interruptor"
+          bimbr.objeto: "Interruptor"
           descrição: "Interruptor"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "CodigoEAP"
@@ -19555,7 +19555,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-12"
-          é.bimbr.objeto: "Interruptor"
+          bimbr.objeto: "Interruptor"
           descrição: "Interruptor"
           geometria: "(geometria)"
           ids.item: "G·3D·A"
@@ -19568,7 +19568,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-13"
-          é.bimbr.objeto: "Luminária"
+          bimbr.objeto: "Luminária"
           descrição: "Luminária"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -19581,7 +19581,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-13"
-          é.bimbr.objeto: "Luminária"
+          bimbr.objeto: "Luminária"
           descrição: "Luminária"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -19594,7 +19594,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-13"
-          é.bimbr.objeto: "Luminária"
+          bimbr.objeto: "Luminária"
           descrição: "Luminária"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -19607,7 +19607,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-13"
-          é.bimbr.objeto: "Luminária"
+          bimbr.objeto: "Luminária"
           descrição: "Luminária"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -19620,7 +19620,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-13"
-          é.bimbr.objeto: "Luminária"
+          bimbr.objeto: "Luminária"
           descrição: "Luminária"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -19633,7 +19633,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-13"
-          é.bimbr.objeto: "Luminária"
+          bimbr.objeto: "Luminária"
           descrição: "Luminária"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "CodigoEAP"
@@ -19646,7 +19646,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-13"
-          é.bimbr.objeto: "Luminária"
+          bimbr.objeto: "Luminária"
           descrição: "Luminária"
           tipo: "(tipo)"
           ids.item: "IfcLightFixtureType — Name do tipo"
@@ -19659,7 +19659,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-13"
-          é.bimbr.objeto: "Luminária"
+          bimbr.objeto: "Luminária"
           descrição: "Luminária"
           geometria: "(geometria)"
           ids.item: "G·3D·A"
@@ -19672,7 +19672,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-14"
-          é.bimbr.objeto: "Equipamento de climatização"
+          bimbr.objeto: "Equipamento de climatização"
           descrição: "Equipamento de climatização"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -19685,7 +19685,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-14"
-          é.bimbr.objeto: "Equipamento de climatização"
+          bimbr.objeto: "Equipamento de climatização"
           descrição: "Equipamento de climatização"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -19698,7 +19698,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-14"
-          é.bimbr.objeto: "Equipamento de climatização"
+          bimbr.objeto: "Equipamento de climatização"
           descrição: "Equipamento de climatização"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -19711,7 +19711,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-14"
-          é.bimbr.objeto: "Equipamento de climatização"
+          bimbr.objeto: "Equipamento de climatização"
           descrição: "Equipamento de climatização"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -19724,7 +19724,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-14"
-          é.bimbr.objeto: "Equipamento de climatização"
+          bimbr.objeto: "Equipamento de climatização"
           descrição: "Equipamento de climatização"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -19737,7 +19737,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-14"
-          é.bimbr.objeto: "Equipamento de climatização"
+          bimbr.objeto: "Equipamento de climatização"
           descrição: "Equipamento de climatização"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "CodigoEAP"
@@ -19750,7 +19750,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-14"
-          é.bimbr.objeto: "Equipamento de climatização"
+          bimbr.objeto: "Equipamento de climatização"
           descrição: "Equipamento de climatização"
           tipo: "(tipo)"
           ids.item: "IfcUnitaryEquipmentType — Name do tipo (capacidade)"
@@ -19763,7 +19763,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-14"
-          é.bimbr.objeto: "Equipamento de climatização"
+          bimbr.objeto: "Equipamento de climatização"
           descrição: "Equipamento de climatização"
           geometria: "(geometria)"
           ids.item: "G·3D·A"
@@ -19776,7 +19776,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-15"
-          é.bimbr.objeto: "Duto de ar"
+          bimbr.objeto: "Duto de ar"
           descrição: "Duto de ar"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -19789,7 +19789,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-15"
-          é.bimbr.objeto: "Duto de ar"
+          bimbr.objeto: "Duto de ar"
           descrição: "Duto de ar"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -19802,7 +19802,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-15"
-          é.bimbr.objeto: "Duto de ar"
+          bimbr.objeto: "Duto de ar"
           descrição: "Duto de ar"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -19815,7 +19815,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-15"
-          é.bimbr.objeto: "Duto de ar"
+          bimbr.objeto: "Duto de ar"
           descrição: "Duto de ar"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -19828,7 +19828,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-15"
-          é.bimbr.objeto: "Duto de ar"
+          bimbr.objeto: "Duto de ar"
           descrição: "Duto de ar"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -19841,7 +19841,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-15"
-          é.bimbr.objeto: "Duto de ar"
+          bimbr.objeto: "Duto de ar"
           descrição: "Duto de ar"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "CodigoEAP"
@@ -19854,7 +19854,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-15"
-          é.bimbr.objeto: "Duto de ar"
+          bimbr.objeto: "Duto de ar"
           descrição: "Duto de ar"
           geometria: "(geometria)"
           ids.item: "G·3D·A"
@@ -19867,7 +19867,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-16"
-          é.bimbr.objeto: "Difusor / grelha"
+          bimbr.objeto: "Difusor / grelha"
           descrição: "Difusor / grelha"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -19880,7 +19880,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-16"
-          é.bimbr.objeto: "Difusor / grelha"
+          bimbr.objeto: "Difusor / grelha"
           descrição: "Difusor / grelha"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -19893,7 +19893,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-16"
-          é.bimbr.objeto: "Difusor / grelha"
+          bimbr.objeto: "Difusor / grelha"
           descrição: "Difusor / grelha"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -19906,7 +19906,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-16"
-          é.bimbr.objeto: "Difusor / grelha"
+          bimbr.objeto: "Difusor / grelha"
           descrição: "Difusor / grelha"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -19919,7 +19919,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-16"
-          é.bimbr.objeto: "Difusor / grelha"
+          bimbr.objeto: "Difusor / grelha"
           descrição: "Difusor / grelha"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -19932,7 +19932,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-16"
-          é.bimbr.objeto: "Difusor / grelha"
+          bimbr.objeto: "Difusor / grelha"
           descrição: "Difusor / grelha"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "CodigoEAP"
@@ -19945,7 +19945,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-16"
-          é.bimbr.objeto: "Difusor / grelha"
+          bimbr.objeto: "Difusor / grelha"
           descrição: "Difusor / grelha"
           tipo: "(tipo)"
           ids.item: "IfcAirTerminalType — Name do tipo"
@@ -19958,7 +19958,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-16"
-          é.bimbr.objeto: "Difusor / grelha"
+          bimbr.objeto: "Difusor / grelha"
           descrição: "Difusor / grelha"
           geometria: "(geometria)"
           ids.item: "G·3D·A"
@@ -19971,7 +19971,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-17"
-          é.bimbr.objeto: "Hidrante / extintor"
+          bimbr.objeto: "Hidrante / extintor"
           descrição: "Hidrante / extintor"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -19984,7 +19984,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-17"
-          é.bimbr.objeto: "Hidrante / extintor"
+          bimbr.objeto: "Hidrante / extintor"
           descrição: "Hidrante / extintor"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -19997,7 +19997,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-17"
-          é.bimbr.objeto: "Hidrante / extintor"
+          bimbr.objeto: "Hidrante / extintor"
           descrição: "Hidrante / extintor"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -20010,7 +20010,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-17"
-          é.bimbr.objeto: "Hidrante / extintor"
+          bimbr.objeto: "Hidrante / extintor"
           descrição: "Hidrante / extintor"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -20023,7 +20023,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-17"
-          é.bimbr.objeto: "Hidrante / extintor"
+          bimbr.objeto: "Hidrante / extintor"
           descrição: "Hidrante / extintor"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -20036,7 +20036,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-17"
-          é.bimbr.objeto: "Hidrante / extintor"
+          bimbr.objeto: "Hidrante / extintor"
           descrição: "Hidrante / extintor"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "CodigoEAP"
@@ -20049,7 +20049,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-17"
-          é.bimbr.objeto: "Hidrante / extintor"
+          bimbr.objeto: "Hidrante / extintor"
           descrição: "Hidrante / extintor"
           tipo: "(tipo)"
           ids.item: "IfcFireSuppressionTerminalType — Name do tipo"
@@ -20062,7 +20062,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-17"
-          é.bimbr.objeto: "Hidrante / extintor"
+          bimbr.objeto: "Hidrante / extintor"
           descrição: "Hidrante / extintor"
           geometria: "(geometria)"
           ids.item: "G·3D·A"
@@ -20075,7 +20075,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-18"
-          é.bimbr.objeto: "Detector / alarme / sinalização de emergência"
+          bimbr.objeto: "Detector / alarme / sinalização de emergência"
           descrição: "Detector / alarme / sinalização de emergência"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -20088,7 +20088,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-18"
-          é.bimbr.objeto: "Detector / alarme / sinalização de emergência"
+          bimbr.objeto: "Detector / alarme / sinalização de emergência"
           descrição: "Detector / alarme / sinalização de emergência"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -20101,7 +20101,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-18"
-          é.bimbr.objeto: "Detector / alarme / sinalização de emergência"
+          bimbr.objeto: "Detector / alarme / sinalização de emergência"
           descrição: "Detector / alarme / sinalização de emergência"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -20114,7 +20114,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-18"
-          é.bimbr.objeto: "Detector / alarme / sinalização de emergência"
+          bimbr.objeto: "Detector / alarme / sinalização de emergência"
           descrição: "Detector / alarme / sinalização de emergência"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -20127,7 +20127,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-18"
-          é.bimbr.objeto: "Detector / alarme / sinalização de emergência"
+          bimbr.objeto: "Detector / alarme / sinalização de emergência"
           descrição: "Detector / alarme / sinalização de emergência"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -20140,7 +20140,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-18"
-          é.bimbr.objeto: "Detector / alarme / sinalização de emergência"
+          bimbr.objeto: "Detector / alarme / sinalização de emergência"
           descrição: "Detector / alarme / sinalização de emergência"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "CodigoEAP"
@@ -20153,7 +20153,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-19"
-          é.bimbr.objeto: "SPDA (captação, descida, aterramento)"
+          bimbr.objeto: "SPDA (captação, descida, aterramento)"
           descrição: "SPDA (captação, descida, aterramento)"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -20166,7 +20166,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-19"
-          é.bimbr.objeto: "SPDA (captação, descida, aterramento)"
+          bimbr.objeto: "SPDA (captação, descida, aterramento)"
           descrição: "SPDA (captação, descida, aterramento)"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -20179,7 +20179,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-19"
-          é.bimbr.objeto: "SPDA (captação, descida, aterramento)"
+          bimbr.objeto: "SPDA (captação, descida, aterramento)"
           descrição: "SPDA (captação, descida, aterramento)"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -20192,7 +20192,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-19"
-          é.bimbr.objeto: "SPDA (captação, descida, aterramento)"
+          bimbr.objeto: "SPDA (captação, descida, aterramento)"
           descrição: "SPDA (captação, descida, aterramento)"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -20205,7 +20205,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-19"
-          é.bimbr.objeto: "SPDA (captação, descida, aterramento)"
+          bimbr.objeto: "SPDA (captação, descida, aterramento)"
           descrição: "SPDA (captação, descida, aterramento)"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -20218,7 +20218,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F3"
           é.bimbr.código: "I-19"
-          é.bimbr.objeto: "SPDA (captação, descida, aterramento)"
+          bimbr.objeto: "SPDA (captação, descida, aterramento)"
           descrição: "SPDA (captação, descida, aterramento)"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "CodigoEAP"
@@ -20231,7 +20231,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "C-01"
-          é.bimbr.objeto: "Projeto"
+          bimbr.objeto: "Projeto"
           descrição: "Projeto"
           ifc.atributo: "(atributo)"
           ids.item: "Name — código do empreendimento"
@@ -20244,7 +20244,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "C-01"
-          é.bimbr.objeto: "Projeto"
+          bimbr.objeto: "Projeto"
           descrição: "Projeto"
           ifc.atributo: "(atributo)"
           ids.item: "LongName — nome do empreendimento"
@@ -20257,7 +20257,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "C-01"
-          é.bimbr.objeto: "Projeto"
+          bimbr.objeto: "Projeto"
           descrição: "Projeto"
           ifc.atributo: "(atributo)"
           ids.item: "Phase — nome da fase (lista F0–F7 da ficha)"
@@ -20270,7 +20270,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "C-01"
-          é.bimbr.objeto: "Projeto"
+          bimbr.objeto: "Projeto"
           descrição: "Projeto"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "IdentificadorCIPI"
@@ -20283,7 +20283,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "C-01"
-          é.bimbr.objeto: "Projeto"
+          bimbr.objeto: "Projeto"
           descrição: "Projeto"
           bimbr.unidades: "(unidades)"
           ids.item: "IfcUnitAssignment — SI (m, m², m³)"
@@ -20296,7 +20296,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "C-01"
-          é.bimbr.objeto: "Projeto"
+          bimbr.objeto: "Projeto"
           descrição: "Projeto"
           agente.de: "(atores)"
           ids.item: "IfcActor — partes requerente e fornecedora líder (CNPJ); gestor, fiscal e responsável técnico quando designados (matrícula ou registro)"
@@ -20309,7 +20309,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "C-01"
-          é.bimbr.objeto: "Projeto"
+          bimbr.objeto: "Projeto"
           descrição: "Projeto"
           ids.instrução: "(intervenção)"
           ids.item: "Pset_ProjectCommon.ProjectType — tipo de intervenção (só no IFC4X3_ADD2)"
@@ -20322,7 +20322,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "C-01"
-          é.bimbr.objeto: "Projeto"
+          bimbr.objeto: "Projeto"
           descrição: "Projeto"
           contrato.documento: "(documento)"
           ids.item: "IfcDocumentInformation — instrumento contratual (tipo e número) e ART/RRT (número)"
@@ -20335,7 +20335,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "C-02"
-          é.bimbr.objeto: "Terreno"
+          bimbr.objeto: "Terreno"
           descrição: "Terreno"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -20348,7 +20348,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "C-02"
-          é.bimbr.objeto: "Terreno"
+          bimbr.objeto: "Terreno"
           descrição: "Terreno"
           ifc.atributo: "(atributos)"
           ids.item: "RefLatitude, RefLongitude, RefElevation — SIRGAS 2000"
@@ -20361,7 +20361,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "C-02"
-          é.bimbr.objeto: "Terreno"
+          bimbr.objeto: "Terreno"
           descrição: "Terreno"
           endereço: "(endereço)"
           ids.item: "Endereço do empreendimento (país, UF, município, CEP, logradouro) — no IFC4, SiteAddress (IfcPostalAddress); no IFC4X3_ADD2, Pset_Address"
@@ -20374,7 +20374,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "C-02"
-          é.bimbr.objeto: "Terreno"
+          bimbr.objeto: "Terreno"
           descrição: "Terreno"
           georreferenciamento: "(georreferenciamento)"
           ids.item: "IfcMapConversion / IfcProjectedCRS — EPSG da zona UTM"
@@ -20387,7 +20387,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "C-02"
-          é.bimbr.objeto: "Terreno"
+          bimbr.objeto: "Terreno"
           descrição: "Terreno"
           geometria: "(geometria)"
           ids.item: "E·3D·A"
@@ -20400,7 +20400,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "C-03"
-          é.bimbr.objeto: "Edificação"
+          bimbr.objeto: "Edificação"
           descrição: "Edificação"
           ifc.atributo: "(atributo)"
           ids.item: "LongName — nome da edificação ou do conjunto de blocos"
@@ -20413,7 +20413,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "C-03"
-          é.bimbr.objeto: "Edificação"
+          bimbr.objeto: "Edificação"
           descrição: "Edificação"
           ifc.pset: "Pset_BuildingCommon"
           ids.item: "OccupancyType — uso da edificação"
@@ -20426,7 +20426,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "C-03"
-          é.bimbr.objeto: "Edificação"
+          bimbr.objeto: "Edificação"
           descrição: "Edificação"
           ifc.atributo: "(atributo)"
           ids.item: "ElevationOfRefHeight"
@@ -20439,7 +20439,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "C-03"
-          é.bimbr.objeto: "Edificação"
+          bimbr.objeto: "Edificação"
           descrição: "Edificação"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema declarado na ficha (tabela de tipos de edificação)"
@@ -20452,7 +20452,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "C-04"
-          é.bimbr.objeto: "Pavimento"
+          bimbr.objeto: "Pavimento"
           descrição: "Pavimento"
           ifc.atributo: "(atributo)"
           ids.item: "Name — convenção da ficha"
@@ -20465,7 +20465,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "C-04"
-          é.bimbr.objeto: "Pavimento"
+          bimbr.objeto: "Pavimento"
           descrição: "Pavimento"
           ifc.atributo: "(atributo)"
           ids.item: "Elevation — cota real"
@@ -20478,7 +20478,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "C-05"
-          é.bimbr.objeto: "Ambiente"
+          bimbr.objeto: "Ambiente"
           descrição: "Ambiente"
           ifc.atributo: "(atributo)"
           ids.item: "Name — identificador único do ambiente (número da planta)"
@@ -20491,7 +20491,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "C-05"
-          é.bimbr.objeto: "Ambiente"
+          bimbr.objeto: "Ambiente"
           descrição: "Ambiente"
           ifc.atributo: "(atributo)"
           ids.item: "LongName — denominação"
@@ -20504,7 +20504,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "C-05"
-          é.bimbr.objeto: "Ambiente"
+          bimbr.objeto: "Ambiente"
           descrição: "Ambiente"
           ambiente.tipo: "(tipo de ambiente)"
           ids.item: "ObjectType ou propriedade declarada na ficha (A3.06) — código de catálogo do tipo de ambiente (programa de necessidades)"
@@ -20517,7 +20517,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "C-05"
-          é.bimbr.objeto: "Ambiente"
+          bimbr.objeto: "Ambiente"
           descrição: "Ambiente"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema declarado na ficha (tabela de espaços)"
@@ -20530,7 +20530,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "C-05"
-          é.bimbr.objeto: "Ambiente"
+          bimbr.objeto: "Ambiente"
           descrição: "Ambiente"
           ifc.qto: "Qto_SpaceBaseQuantities"
           ids.item: "NetFloorArea"
@@ -20543,7 +20543,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "C-05"
-          é.bimbr.objeto: "Ambiente"
+          bimbr.objeto: "Ambiente"
           descrição: "Ambiente"
           ifc.qto: "Qto_SpaceBaseQuantities"
           ids.item: "Height"
@@ -20556,7 +20556,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "C-05"
-          é.bimbr.objeto: "Ambiente"
+          bimbr.objeto: "Ambiente"
           descrição: "Ambiente"
           ifc.qto: "Qto_SpaceBaseQuantities"
           ids.item: "NetVolume"
@@ -20569,7 +20569,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "C-05"
-          é.bimbr.objeto: "Ambiente"
+          bimbr.objeto: "Ambiente"
           descrição: "Ambiente"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -20582,7 +20582,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "C-05"
-          é.bimbr.objeto: "Ambiente"
+          bimbr.objeto: "Ambiente"
           descrição: "Ambiente"
           geometria: "(geometria)"
           ids.item: "E·3D·A"
@@ -20595,7 +20595,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-01"
-          é.bimbr.objeto: "Parede de vedação"
+          bimbr.objeto: "Parede de vedação"
           descrição: "Parede de vedação"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -20608,7 +20608,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-01"
-          é.bimbr.objeto: "Parede de vedação"
+          bimbr.objeto: "Parede de vedação"
           descrição: "Parede de vedação"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -20621,7 +20621,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-01"
-          é.bimbr.objeto: "Parede de vedação"
+          bimbr.objeto: "Parede de vedação"
           descrição: "Parede de vedação"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -20634,7 +20634,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-01"
-          é.bimbr.objeto: "Parede de vedação"
+          bimbr.objeto: "Parede de vedação"
           descrição: "Parede de vedação"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -20647,7 +20647,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-01"
-          é.bimbr.objeto: "Parede de vedação"
+          bimbr.objeto: "Parede de vedação"
           descrição: "Parede de vedação"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -20660,7 +20660,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-01"
-          é.bimbr.objeto: "Parede de vedação"
+          bimbr.objeto: "Parede de vedação"
           descrição: "Parede de vedação"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "CodigoEAP"
@@ -20673,7 +20673,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-01"
-          é.bimbr.objeto: "Parede de vedação"
+          bimbr.objeto: "Parede de vedação"
           descrição: "Parede de vedação"
           ifc.pset: "Pset_WallCommon"
           ids.item: "IsExternal"
@@ -20686,7 +20686,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-01"
-          é.bimbr.objeto: "Parede de vedação"
+          bimbr.objeto: "Parede de vedação"
           descrição: "Parede de vedação"
           ifc.pset: "Pset_WallCommon"
           ids.item: "LoadBearing"
@@ -20699,7 +20699,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-01"
-          é.bimbr.objeto: "Parede de vedação"
+          bimbr.objeto: "Parede de vedação"
           descrição: "Parede de vedação"
           ifc.qto: "Qto_WallBaseQuantities"
           ids.item: "NetSideArea"
@@ -20712,7 +20712,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-01"
-          é.bimbr.objeto: "Parede de vedação"
+          bimbr.objeto: "Parede de vedação"
           descrição: "Parede de vedação"
           ifc.qto: "Qto_WallBaseQuantities"
           ids.item: "NetVolume"
@@ -20725,7 +20725,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-01"
-          é.bimbr.objeto: "Parede de vedação"
+          bimbr.objeto: "Parede de vedação"
           descrição: "Parede de vedação"
           ifc.qto: "Qto_WallBaseQuantities"
           ids.item: "Width"
@@ -20738,7 +20738,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-01"
-          é.bimbr.objeto: "Parede de vedação"
+          bimbr.objeto: "Parede de vedação"
           descrição: "Parede de vedação"
           material: "(material)"
           ids.item: "IfcMaterialLayerSet — camadas"
@@ -20751,7 +20751,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-01"
-          é.bimbr.objeto: "Parede de vedação"
+          bimbr.objeto: "Parede de vedação"
           descrição: "Parede de vedação"
           geometria: "(geometria)"
           ids.item: "E·3D·A"
@@ -20764,7 +20764,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-02"
-          é.bimbr.objeto: "Porta"
+          bimbr.objeto: "Porta"
           descrição: "Porta"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -20777,7 +20777,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-02"
-          é.bimbr.objeto: "Porta"
+          bimbr.objeto: "Porta"
           descrição: "Porta"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -20790,7 +20790,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-02"
-          é.bimbr.objeto: "Porta"
+          bimbr.objeto: "Porta"
           descrição: "Porta"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -20803,7 +20803,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-02"
-          é.bimbr.objeto: "Porta"
+          bimbr.objeto: "Porta"
           descrição: "Porta"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -20816,7 +20816,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-02"
-          é.bimbr.objeto: "Porta"
+          bimbr.objeto: "Porta"
           descrição: "Porta"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -20829,7 +20829,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-02"
-          é.bimbr.objeto: "Porta"
+          bimbr.objeto: "Porta"
           descrição: "Porta"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "CodigoEAP"
@@ -20842,7 +20842,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-02"
-          é.bimbr.objeto: "Porta"
+          bimbr.objeto: "Porta"
           descrição: "Porta"
           ifc.pset: "Pset_DoorCommon"
           ids.item: "IsExternal"
@@ -20855,7 +20855,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-02"
-          é.bimbr.objeto: "Porta"
+          bimbr.objeto: "Porta"
           descrição: "Porta"
           ifc.pset: "Pset_DoorCommon"
           ids.item: "HandicapAccessible"
@@ -20868,7 +20868,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-02"
-          é.bimbr.objeto: "Porta"
+          bimbr.objeto: "Porta"
           descrição: "Porta"
           ifc.pset: "Pset_DoorCommon"
           ids.item: "FireExit"
@@ -20881,7 +20881,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-02"
-          é.bimbr.objeto: "Porta"
+          bimbr.objeto: "Porta"
           descrição: "Porta"
           ifc.qto: "Qto_DoorBaseQuantities"
           ids.item: "Width"
@@ -20894,7 +20894,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-02"
-          é.bimbr.objeto: "Porta"
+          bimbr.objeto: "Porta"
           descrição: "Porta"
           ifc.qto: "Qto_DoorBaseQuantities"
           ids.item: "Height"
@@ -20907,7 +20907,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-02"
-          é.bimbr.objeto: "Porta"
+          bimbr.objeto: "Porta"
           descrição: "Porta"
           tipo: "(tipo)"
           ids.item: "IfcDoorType — Name do tipo"
@@ -20920,7 +20920,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-02"
-          é.bimbr.objeto: "Porta"
+          bimbr.objeto: "Porta"
           descrição: "Porta"
           geometria: "(geometria)"
           ids.item: "E·3D·A"
@@ -20933,7 +20933,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-03"
-          é.bimbr.objeto: "Janela"
+          bimbr.objeto: "Janela"
           descrição: "Janela"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -20946,7 +20946,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-03"
-          é.bimbr.objeto: "Janela"
+          bimbr.objeto: "Janela"
           descrição: "Janela"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -20959,7 +20959,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-03"
-          é.bimbr.objeto: "Janela"
+          bimbr.objeto: "Janela"
           descrição: "Janela"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -20972,7 +20972,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-03"
-          é.bimbr.objeto: "Janela"
+          bimbr.objeto: "Janela"
           descrição: "Janela"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -20985,7 +20985,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-03"
-          é.bimbr.objeto: "Janela"
+          bimbr.objeto: "Janela"
           descrição: "Janela"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -20998,7 +20998,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-03"
-          é.bimbr.objeto: "Janela"
+          bimbr.objeto: "Janela"
           descrição: "Janela"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "CodigoEAP"
@@ -21011,7 +21011,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-03"
-          é.bimbr.objeto: "Janela"
+          bimbr.objeto: "Janela"
           descrição: "Janela"
           ifc.pset: "Pset_WindowCommon"
           ids.item: "IsExternal"
@@ -21024,7 +21024,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-03"
-          é.bimbr.objeto: "Janela"
+          bimbr.objeto: "Janela"
           descrição: "Janela"
           ifc.qto: "Qto_WindowBaseQuantities"
           ids.item: "Width"
@@ -21037,7 +21037,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-03"
-          é.bimbr.objeto: "Janela"
+          bimbr.objeto: "Janela"
           descrição: "Janela"
           ifc.qto: "Qto_WindowBaseQuantities"
           ids.item: "Height"
@@ -21050,7 +21050,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-03"
-          é.bimbr.objeto: "Janela"
+          bimbr.objeto: "Janela"
           descrição: "Janela"
           ifc.qto: "Qto_WindowBaseQuantities"
           ids.item: "Area"
@@ -21063,7 +21063,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-03"
-          é.bimbr.objeto: "Janela"
+          bimbr.objeto: "Janela"
           descrição: "Janela"
           tipo: "(tipo)"
           ids.item: "IfcWindowType — Name do tipo"
@@ -21076,7 +21076,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-03"
-          é.bimbr.objeto: "Janela"
+          bimbr.objeto: "Janela"
           descrição: "Janela"
           geometria: "(geometria)"
           ids.item: "E·3D·A"
@@ -21089,7 +21089,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-04"
-          é.bimbr.objeto: "Revestimento de piso"
+          bimbr.objeto: "Revestimento de piso"
           descrição: "Revestimento de piso"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -21102,7 +21102,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-04"
-          é.bimbr.objeto: "Revestimento de piso"
+          bimbr.objeto: "Revestimento de piso"
           descrição: "Revestimento de piso"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -21115,7 +21115,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-04"
-          é.bimbr.objeto: "Revestimento de piso"
+          bimbr.objeto: "Revestimento de piso"
           descrição: "Revestimento de piso"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -21128,7 +21128,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-04"
-          é.bimbr.objeto: "Revestimento de piso"
+          bimbr.objeto: "Revestimento de piso"
           descrição: "Revestimento de piso"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -21141,7 +21141,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-04"
-          é.bimbr.objeto: "Revestimento de piso"
+          bimbr.objeto: "Revestimento de piso"
           descrição: "Revestimento de piso"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -21154,7 +21154,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-04"
-          é.bimbr.objeto: "Revestimento de piso"
+          bimbr.objeto: "Revestimento de piso"
           descrição: "Revestimento de piso"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "CodigoEAP"
@@ -21167,7 +21167,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-04"
-          é.bimbr.objeto: "Revestimento de piso"
+          bimbr.objeto: "Revestimento de piso"
           descrição: "Revestimento de piso"
           ifc.pset: "Pset_CoveringCommon"
           ids.item: "Finish"
@@ -21180,7 +21180,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-04"
-          é.bimbr.objeto: "Revestimento de piso"
+          bimbr.objeto: "Revestimento de piso"
           descrição: "Revestimento de piso"
           ifc.qto: "Qto_CoveringBaseQuantities"
           ids.item: "NetArea"
@@ -21193,7 +21193,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-04"
-          é.bimbr.objeto: "Revestimento de piso"
+          bimbr.objeto: "Revestimento de piso"
           descrição: "Revestimento de piso"
           ifc.qto: "Qto_CoveringBaseQuantities"
           ids.item: "Width"
@@ -21206,7 +21206,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-04"
-          é.bimbr.objeto: "Revestimento de piso"
+          bimbr.objeto: "Revestimento de piso"
           descrição: "Revestimento de piso"
           geometria: "(geometria)"
           ids.item: "E·3D·A"
@@ -21219,7 +21219,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-05"
-          é.bimbr.objeto: "Forro"
+          bimbr.objeto: "Forro"
           descrição: "Forro"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -21232,7 +21232,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-05"
-          é.bimbr.objeto: "Forro"
+          bimbr.objeto: "Forro"
           descrição: "Forro"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -21245,7 +21245,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-05"
-          é.bimbr.objeto: "Forro"
+          bimbr.objeto: "Forro"
           descrição: "Forro"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -21258,7 +21258,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-05"
-          é.bimbr.objeto: "Forro"
+          bimbr.objeto: "Forro"
           descrição: "Forro"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -21271,7 +21271,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-05"
-          é.bimbr.objeto: "Forro"
+          bimbr.objeto: "Forro"
           descrição: "Forro"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -21284,7 +21284,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-05"
-          é.bimbr.objeto: "Forro"
+          bimbr.objeto: "Forro"
           descrição: "Forro"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "CodigoEAP"
@@ -21297,7 +21297,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-05"
-          é.bimbr.objeto: "Forro"
+          bimbr.objeto: "Forro"
           descrição: "Forro"
           ifc.pset: "Pset_CoveringCommon"
           ids.item: "Finish"
@@ -21310,7 +21310,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-05"
-          é.bimbr.objeto: "Forro"
+          bimbr.objeto: "Forro"
           descrição: "Forro"
           ifc.qto: "Qto_CoveringBaseQuantities"
           ids.item: "NetArea"
@@ -21323,7 +21323,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-05"
-          é.bimbr.objeto: "Forro"
+          bimbr.objeto: "Forro"
           descrição: "Forro"
           geometria: "(geometria)"
           ids.item: "E·3D·A"
@@ -21336,7 +21336,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-06"
-          é.bimbr.objeto: "Revestimento de parede"
+          bimbr.objeto: "Revestimento de parede"
           descrição: "Revestimento de parede"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -21349,7 +21349,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-06"
-          é.bimbr.objeto: "Revestimento de parede"
+          bimbr.objeto: "Revestimento de parede"
           descrição: "Revestimento de parede"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -21362,7 +21362,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-06"
-          é.bimbr.objeto: "Revestimento de parede"
+          bimbr.objeto: "Revestimento de parede"
           descrição: "Revestimento de parede"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -21375,7 +21375,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-06"
-          é.bimbr.objeto: "Revestimento de parede"
+          bimbr.objeto: "Revestimento de parede"
           descrição: "Revestimento de parede"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -21388,7 +21388,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-06"
-          é.bimbr.objeto: "Revestimento de parede"
+          bimbr.objeto: "Revestimento de parede"
           descrição: "Revestimento de parede"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -21401,7 +21401,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-06"
-          é.bimbr.objeto: "Revestimento de parede"
+          bimbr.objeto: "Revestimento de parede"
           descrição: "Revestimento de parede"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "CodigoEAP"
@@ -21414,7 +21414,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-06"
-          é.bimbr.objeto: "Revestimento de parede"
+          bimbr.objeto: "Revestimento de parede"
           descrição: "Revestimento de parede"
           ifc.pset: "Pset_CoveringCommon"
           ids.item: "Finish"
@@ -21427,7 +21427,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-06"
-          é.bimbr.objeto: "Revestimento de parede"
+          bimbr.objeto: "Revestimento de parede"
           descrição: "Revestimento de parede"
           ifc.qto: "Qto_CoveringBaseQuantities"
           ids.item: "NetArea"
@@ -21440,7 +21440,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-06"
-          é.bimbr.objeto: "Revestimento de parede"
+          bimbr.objeto: "Revestimento de parede"
           descrição: "Revestimento de parede"
           geometria: "(geometria)"
           ids.item: "E·3D·A"
@@ -21453,7 +21453,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-07"
-          é.bimbr.objeto: "Cobertura / telhado"
+          bimbr.objeto: "Cobertura / telhado"
           descrição: "Cobertura / telhado"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -21466,7 +21466,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-07"
-          é.bimbr.objeto: "Cobertura / telhado"
+          bimbr.objeto: "Cobertura / telhado"
           descrição: "Cobertura / telhado"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -21479,7 +21479,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-07"
-          é.bimbr.objeto: "Cobertura / telhado"
+          bimbr.objeto: "Cobertura / telhado"
           descrição: "Cobertura / telhado"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -21492,7 +21492,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-07"
-          é.bimbr.objeto: "Cobertura / telhado"
+          bimbr.objeto: "Cobertura / telhado"
           descrição: "Cobertura / telhado"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -21505,7 +21505,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-07"
-          é.bimbr.objeto: "Cobertura / telhado"
+          bimbr.objeto: "Cobertura / telhado"
           descrição: "Cobertura / telhado"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -21518,7 +21518,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-07"
-          é.bimbr.objeto: "Cobertura / telhado"
+          bimbr.objeto: "Cobertura / telhado"
           descrição: "Cobertura / telhado"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "CodigoEAP"
@@ -21531,7 +21531,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-07"
-          é.bimbr.objeto: "Cobertura / telhado"
+          bimbr.objeto: "Cobertura / telhado"
           descrição: "Cobertura / telhado"
           ifc.pset: "Pset_RoofCommon"
           ids.item: "IsExternal"
@@ -21544,7 +21544,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-07"
-          é.bimbr.objeto: "Cobertura / telhado"
+          bimbr.objeto: "Cobertura / telhado"
           descrição: "Cobertura / telhado"
           ifc.qto: "Qto_RoofBaseQuantities"
           ids.item: "ProjectedArea"
@@ -21557,7 +21557,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-07"
-          é.bimbr.objeto: "Cobertura / telhado"
+          bimbr.objeto: "Cobertura / telhado"
           descrição: "Cobertura / telhado"
           ifc.qto: "Qto_RoofBaseQuantities"
           ids.item: "NetArea"
@@ -21570,7 +21570,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-07"
-          é.bimbr.objeto: "Cobertura / telhado"
+          bimbr.objeto: "Cobertura / telhado"
           descrição: "Cobertura / telhado"
           geometria: "(geometria)"
           ids.item: "E·3D·A"
@@ -21583,7 +21583,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-08"
-          é.bimbr.objeto: "Escada"
+          bimbr.objeto: "Escada"
           descrição: "Escada"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -21596,7 +21596,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-08"
-          é.bimbr.objeto: "Escada"
+          bimbr.objeto: "Escada"
           descrição: "Escada"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -21609,7 +21609,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-08"
-          é.bimbr.objeto: "Escada"
+          bimbr.objeto: "Escada"
           descrição: "Escada"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -21622,7 +21622,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-08"
-          é.bimbr.objeto: "Escada"
+          bimbr.objeto: "Escada"
           descrição: "Escada"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -21635,7 +21635,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-08"
-          é.bimbr.objeto: "Escada"
+          bimbr.objeto: "Escada"
           descrição: "Escada"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -21648,7 +21648,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-08"
-          é.bimbr.objeto: "Escada"
+          bimbr.objeto: "Escada"
           descrição: "Escada"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "CodigoEAP"
@@ -21661,7 +21661,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-08"
-          é.bimbr.objeto: "Escada"
+          bimbr.objeto: "Escada"
           descrição: "Escada"
           ifc.pset: "Pset_StairCommon"
           ids.item: "NumberOfRiser"
@@ -21674,7 +21674,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-08"
-          é.bimbr.objeto: "Escada"
+          bimbr.objeto: "Escada"
           descrição: "Escada"
           ifc.pset: "Pset_StairCommon"
           ids.item: "RiserHeight"
@@ -21687,7 +21687,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-08"
-          é.bimbr.objeto: "Escada"
+          bimbr.objeto: "Escada"
           descrição: "Escada"
           ifc.pset: "Pset_StairCommon"
           ids.item: "TreadLength"
@@ -21700,7 +21700,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-08"
-          é.bimbr.objeto: "Escada"
+          bimbr.objeto: "Escada"
           descrição: "Escada"
           ifc.pset: "Pset_StairCommon"
           ids.item: "FireExit"
@@ -21713,7 +21713,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-08"
-          é.bimbr.objeto: "Escada"
+          bimbr.objeto: "Escada"
           descrição: "Escada"
           ifc.pset: "Pset_StairCommon"
           ids.item: "HandicapAccessible"
@@ -21726,7 +21726,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-08"
-          é.bimbr.objeto: "Escada"
+          bimbr.objeto: "Escada"
           descrição: "Escada"
           geometria: "(geometria)"
           ids.item: "E·3D·A"
@@ -21739,7 +21739,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-09"
-          é.bimbr.objeto: "Rampa"
+          bimbr.objeto: "Rampa"
           descrição: "Rampa"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -21752,7 +21752,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-09"
-          é.bimbr.objeto: "Rampa"
+          bimbr.objeto: "Rampa"
           descrição: "Rampa"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -21765,7 +21765,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-09"
-          é.bimbr.objeto: "Rampa"
+          bimbr.objeto: "Rampa"
           descrição: "Rampa"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -21778,7 +21778,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-09"
-          é.bimbr.objeto: "Rampa"
+          bimbr.objeto: "Rampa"
           descrição: "Rampa"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -21791,7 +21791,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-09"
-          é.bimbr.objeto: "Rampa"
+          bimbr.objeto: "Rampa"
           descrição: "Rampa"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -21804,7 +21804,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-09"
-          é.bimbr.objeto: "Rampa"
+          bimbr.objeto: "Rampa"
           descrição: "Rampa"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "CodigoEAP"
@@ -21817,7 +21817,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-09"
-          é.bimbr.objeto: "Rampa"
+          bimbr.objeto: "Rampa"
           descrição: "Rampa"
           ifc.pset: "Pset_RampCommon"
           ids.item: "RequiredSlope"
@@ -21830,7 +21830,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-09"
-          é.bimbr.objeto: "Rampa"
+          bimbr.objeto: "Rampa"
           descrição: "Rampa"
           ifc.pset: "Pset_RampCommon"
           ids.item: "HandicapAccessible"
@@ -21843,7 +21843,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-09"
-          é.bimbr.objeto: "Rampa"
+          bimbr.objeto: "Rampa"
           descrição: "Rampa"
           geometria: "(geometria)"
           ids.item: "E·3D·A"
@@ -21856,7 +21856,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-10"
-          é.bimbr.objeto: "Guarda-corpo / corrimão"
+          bimbr.objeto: "Guarda-corpo / corrimão"
           descrição: "Guarda-corpo / corrimão"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -21869,7 +21869,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-10"
-          é.bimbr.objeto: "Guarda-corpo / corrimão"
+          bimbr.objeto: "Guarda-corpo / corrimão"
           descrição: "Guarda-corpo / corrimão"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -21882,7 +21882,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-10"
-          é.bimbr.objeto: "Guarda-corpo / corrimão"
+          bimbr.objeto: "Guarda-corpo / corrimão"
           descrição: "Guarda-corpo / corrimão"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -21895,7 +21895,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-10"
-          é.bimbr.objeto: "Guarda-corpo / corrimão"
+          bimbr.objeto: "Guarda-corpo / corrimão"
           descrição: "Guarda-corpo / corrimão"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -21908,7 +21908,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-10"
-          é.bimbr.objeto: "Guarda-corpo / corrimão"
+          bimbr.objeto: "Guarda-corpo / corrimão"
           descrição: "Guarda-corpo / corrimão"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -21921,7 +21921,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-10"
-          é.bimbr.objeto: "Guarda-corpo / corrimão"
+          bimbr.objeto: "Guarda-corpo / corrimão"
           descrição: "Guarda-corpo / corrimão"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "CodigoEAP"
@@ -21934,7 +21934,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-10"
-          é.bimbr.objeto: "Guarda-corpo / corrimão"
+          bimbr.objeto: "Guarda-corpo / corrimão"
           descrição: "Guarda-corpo / corrimão"
           ifc.pset: "Pset_RailingCommon"
           ids.item: "Height"
@@ -21947,7 +21947,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-10"
-          é.bimbr.objeto: "Guarda-corpo / corrimão"
+          bimbr.objeto: "Guarda-corpo / corrimão"
           descrição: "Guarda-corpo / corrimão"
           ifc.qto: "Qto_RailingBaseQuantities"
           ids.item: "Length"
@@ -21960,7 +21960,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-10"
-          é.bimbr.objeto: "Guarda-corpo / corrimão"
+          bimbr.objeto: "Guarda-corpo / corrimão"
           descrição: "Guarda-corpo / corrimão"
           geometria: "(geometria)"
           ids.item: "E·3D·A"
@@ -21973,7 +21973,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-11"
-          é.bimbr.objeto: "Aparelho sanitário"
+          bimbr.objeto: "Aparelho sanitário"
           descrição: "Aparelho sanitário"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -21986,7 +21986,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-11"
-          é.bimbr.objeto: "Aparelho sanitário"
+          bimbr.objeto: "Aparelho sanitário"
           descrição: "Aparelho sanitário"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -21999,7 +21999,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-11"
-          é.bimbr.objeto: "Aparelho sanitário"
+          bimbr.objeto: "Aparelho sanitário"
           descrição: "Aparelho sanitário"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -22012,7 +22012,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-11"
-          é.bimbr.objeto: "Aparelho sanitário"
+          bimbr.objeto: "Aparelho sanitário"
           descrição: "Aparelho sanitário"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -22025,7 +22025,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-11"
-          é.bimbr.objeto: "Aparelho sanitário"
+          bimbr.objeto: "Aparelho sanitário"
           descrição: "Aparelho sanitário"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -22038,7 +22038,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-11"
-          é.bimbr.objeto: "Aparelho sanitário"
+          bimbr.objeto: "Aparelho sanitário"
           descrição: "Aparelho sanitário"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "CodigoEAP"
@@ -22051,7 +22051,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-11"
-          é.bimbr.objeto: "Aparelho sanitário"
+          bimbr.objeto: "Aparelho sanitário"
           descrição: "Aparelho sanitário"
           tipo: "(tipo)"
           ids.item: "IfcSanitaryTerminalType — Name do tipo"
@@ -22064,7 +22064,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "A-11"
-          é.bimbr.objeto: "Aparelho sanitário"
+          bimbr.objeto: "Aparelho sanitário"
           descrição: "Aparelho sanitário"
           geometria: "(geometria)"
           ids.item: "E·3D·A"
@@ -22077,7 +22077,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "E-01"
-          é.bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
+          bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
           descrição: "Fundação direta (sapata, bloco, radier)"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -22090,7 +22090,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "E-01"
-          é.bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
+          bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
           descrição: "Fundação direta (sapata, bloco, radier)"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -22103,7 +22103,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "E-01"
-          é.bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
+          bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
           descrição: "Fundação direta (sapata, bloco, radier)"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -22116,7 +22116,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "E-01"
-          é.bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
+          bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
           descrição: "Fundação direta (sapata, bloco, radier)"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -22129,7 +22129,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "E-01"
-          é.bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
+          bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
           descrição: "Fundação direta (sapata, bloco, radier)"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -22142,7 +22142,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "E-01"
-          é.bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
+          bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
           descrição: "Fundação direta (sapata, bloco, radier)"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "CodigoEAP"
@@ -22155,7 +22155,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "E-01"
-          é.bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
+          bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
           descrição: "Fundação direta (sapata, bloco, radier)"
           ifc.pset: "Pset_FootingCommon"
           ids.item: "LoadBearing"
@@ -22168,7 +22168,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "E-01"
-          é.bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
+          bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
           descrição: "Fundação direta (sapata, bloco, radier)"
           ifc.qto: "Qto_FootingBaseQuantities"
           ids.item: "GrossVolume"
@@ -22181,7 +22181,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "E-01"
-          é.bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
+          bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
           descrição: "Fundação direta (sapata, bloco, radier)"
           material: "(material)"
           ids.item: "IfcMaterial — classe do concreto"
@@ -22194,7 +22194,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "E-01"
-          é.bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
+          bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
           descrição: "Fundação direta (sapata, bloco, radier)"
           geometria: "(geometria)"
           ids.item: "E·3D·A"
@@ -22207,7 +22207,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "E-02"
-          é.bimbr.objeto: "Estaca"
+          bimbr.objeto: "Estaca"
           descrição: "Estaca"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -22220,7 +22220,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "E-02"
-          é.bimbr.objeto: "Estaca"
+          bimbr.objeto: "Estaca"
           descrição: "Estaca"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -22233,7 +22233,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "E-02"
-          é.bimbr.objeto: "Estaca"
+          bimbr.objeto: "Estaca"
           descrição: "Estaca"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -22246,7 +22246,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "E-02"
-          é.bimbr.objeto: "Estaca"
+          bimbr.objeto: "Estaca"
           descrição: "Estaca"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -22259,7 +22259,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "E-02"
-          é.bimbr.objeto: "Estaca"
+          bimbr.objeto: "Estaca"
           descrição: "Estaca"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -22272,7 +22272,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "E-02"
-          é.bimbr.objeto: "Estaca"
+          bimbr.objeto: "Estaca"
           descrição: "Estaca"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "CodigoEAP"
@@ -22285,7 +22285,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "E-02"
-          é.bimbr.objeto: "Estaca"
+          bimbr.objeto: "Estaca"
           descrição: "Estaca"
           ifc.pset: "Pset_PileCommon"
           ids.item: "LoadBearing"
@@ -22298,7 +22298,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "E-02"
-          é.bimbr.objeto: "Estaca"
+          bimbr.objeto: "Estaca"
           descrição: "Estaca"
           ifc.qto: "Qto_PileBaseQuantities"
           ids.item: "Length"
@@ -22311,7 +22311,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "E-02"
-          é.bimbr.objeto: "Estaca"
+          bimbr.objeto: "Estaca"
           descrição: "Estaca"
           ifc.qto: "Qto_PileBaseQuantities"
           ids.item: "CrossSectionArea"
@@ -22324,7 +22324,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "E-02"
-          é.bimbr.objeto: "Estaca"
+          bimbr.objeto: "Estaca"
           descrição: "Estaca"
           geometria: "(geometria)"
           ids.item: "E·3D·A"
@@ -22337,7 +22337,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "E-03"
-          é.bimbr.objeto: "Pilar"
+          bimbr.objeto: "Pilar"
           descrição: "Pilar"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -22350,7 +22350,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "E-03"
-          é.bimbr.objeto: "Pilar"
+          bimbr.objeto: "Pilar"
           descrição: "Pilar"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -22363,7 +22363,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "E-03"
-          é.bimbr.objeto: "Pilar"
+          bimbr.objeto: "Pilar"
           descrição: "Pilar"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -22376,7 +22376,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "E-03"
-          é.bimbr.objeto: "Pilar"
+          bimbr.objeto: "Pilar"
           descrição: "Pilar"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -22389,7 +22389,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "E-03"
-          é.bimbr.objeto: "Pilar"
+          bimbr.objeto: "Pilar"
           descrição: "Pilar"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -22402,7 +22402,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "E-03"
-          é.bimbr.objeto: "Pilar"
+          bimbr.objeto: "Pilar"
           descrição: "Pilar"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "CodigoEAP"
@@ -22415,7 +22415,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "E-03"
-          é.bimbr.objeto: "Pilar"
+          bimbr.objeto: "Pilar"
           descrição: "Pilar"
           ifc.pset: "Pset_ColumnCommon"
           ids.item: "LoadBearing"
@@ -22428,7 +22428,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "E-03"
-          é.bimbr.objeto: "Pilar"
+          bimbr.objeto: "Pilar"
           descrição: "Pilar"
           ifc.pset: "Pset_ColumnCommon"
           ids.item: "IsExternal"
@@ -22441,7 +22441,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "E-03"
-          é.bimbr.objeto: "Pilar"
+          bimbr.objeto: "Pilar"
           descrição: "Pilar"
           ifc.qto: "Qto_ColumnBaseQuantities"
           ids.item: "Length"
@@ -22454,7 +22454,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "E-03"
-          é.bimbr.objeto: "Pilar"
+          bimbr.objeto: "Pilar"
           descrição: "Pilar"
           ifc.qto: "Qto_ColumnBaseQuantities"
           ids.item: "CrossSectionArea"
@@ -22467,7 +22467,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "E-03"
-          é.bimbr.objeto: "Pilar"
+          bimbr.objeto: "Pilar"
           descrição: "Pilar"
           ifc.qto: "Qto_ColumnBaseQuantities"
           ids.item: "GrossVolume"
@@ -22480,7 +22480,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "E-03"
-          é.bimbr.objeto: "Pilar"
+          bimbr.objeto: "Pilar"
           descrição: "Pilar"
           material: "(material)"
           ids.item: "IfcMaterial — classe do concreto / aço"
@@ -22493,7 +22493,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "E-03"
-          é.bimbr.objeto: "Pilar"
+          bimbr.objeto: "Pilar"
           descrição: "Pilar"
           geometria: "(geometria)"
           ids.item: "E·3D·A"
@@ -22506,7 +22506,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "E-04"
-          é.bimbr.objeto: "Viga"
+          bimbr.objeto: "Viga"
           descrição: "Viga"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -22519,7 +22519,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "E-04"
-          é.bimbr.objeto: "Viga"
+          bimbr.objeto: "Viga"
           descrição: "Viga"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -22532,7 +22532,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "E-04"
-          é.bimbr.objeto: "Viga"
+          bimbr.objeto: "Viga"
           descrição: "Viga"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -22545,7 +22545,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "E-04"
-          é.bimbr.objeto: "Viga"
+          bimbr.objeto: "Viga"
           descrição: "Viga"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -22558,7 +22558,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "E-04"
-          é.bimbr.objeto: "Viga"
+          bimbr.objeto: "Viga"
           descrição: "Viga"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -22571,7 +22571,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "E-04"
-          é.bimbr.objeto: "Viga"
+          bimbr.objeto: "Viga"
           descrição: "Viga"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "CodigoEAP"
@@ -22584,7 +22584,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "E-04"
-          é.bimbr.objeto: "Viga"
+          bimbr.objeto: "Viga"
           descrição: "Viga"
           ifc.pset: "Pset_BeamCommon"
           ids.item: "LoadBearing"
@@ -22597,7 +22597,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "E-04"
-          é.bimbr.objeto: "Viga"
+          bimbr.objeto: "Viga"
           descrição: "Viga"
           ifc.pset: "Pset_BeamCommon"
           ids.item: "Span"
@@ -22610,7 +22610,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "E-04"
-          é.bimbr.objeto: "Viga"
+          bimbr.objeto: "Viga"
           descrição: "Viga"
           ifc.qto: "Qto_BeamBaseQuantities"
           ids.item: "Length"
@@ -22623,7 +22623,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "E-04"
-          é.bimbr.objeto: "Viga"
+          bimbr.objeto: "Viga"
           descrição: "Viga"
           ifc.qto: "Qto_BeamBaseQuantities"
           ids.item: "CrossSectionArea"
@@ -22636,7 +22636,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "E-04"
-          é.bimbr.objeto: "Viga"
+          bimbr.objeto: "Viga"
           descrição: "Viga"
           ifc.qto: "Qto_BeamBaseQuantities"
           ids.item: "GrossVolume"
@@ -22649,7 +22649,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "E-04"
-          é.bimbr.objeto: "Viga"
+          bimbr.objeto: "Viga"
           descrição: "Viga"
           material: "(material)"
           ids.item: "IfcMaterial — classe do concreto / aço"
@@ -22662,7 +22662,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "E-04"
-          é.bimbr.objeto: "Viga"
+          bimbr.objeto: "Viga"
           descrição: "Viga"
           geometria: "(geometria)"
           ids.item: "E·3D·A"
@@ -22675,7 +22675,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "E-05"
-          é.bimbr.objeto: "Laje"
+          bimbr.objeto: "Laje"
           descrição: "Laje"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -22688,7 +22688,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "E-05"
-          é.bimbr.objeto: "Laje"
+          bimbr.objeto: "Laje"
           descrição: "Laje"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -22701,7 +22701,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "E-05"
-          é.bimbr.objeto: "Laje"
+          bimbr.objeto: "Laje"
           descrição: "Laje"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -22714,7 +22714,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "E-05"
-          é.bimbr.objeto: "Laje"
+          bimbr.objeto: "Laje"
           descrição: "Laje"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -22727,7 +22727,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "E-05"
-          é.bimbr.objeto: "Laje"
+          bimbr.objeto: "Laje"
           descrição: "Laje"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -22740,7 +22740,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "E-05"
-          é.bimbr.objeto: "Laje"
+          bimbr.objeto: "Laje"
           descrição: "Laje"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "CodigoEAP"
@@ -22753,7 +22753,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "E-05"
-          é.bimbr.objeto: "Laje"
+          bimbr.objeto: "Laje"
           descrição: "Laje"
           ifc.pset: "Pset_SlabCommon"
           ids.item: "LoadBearing"
@@ -22766,7 +22766,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "E-05"
-          é.bimbr.objeto: "Laje"
+          bimbr.objeto: "Laje"
           descrição: "Laje"
           ifc.pset: "Pset_SlabCommon"
           ids.item: "IsExternal"
@@ -22779,7 +22779,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "E-05"
-          é.bimbr.objeto: "Laje"
+          bimbr.objeto: "Laje"
           descrição: "Laje"
           ifc.qto: "Qto_SlabBaseQuantities"
           ids.item: "NetArea"
@@ -22792,7 +22792,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "E-05"
-          é.bimbr.objeto: "Laje"
+          bimbr.objeto: "Laje"
           descrição: "Laje"
           ifc.qto: "Qto_SlabBaseQuantities"
           ids.item: "Depth"
@@ -22805,7 +22805,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "E-05"
-          é.bimbr.objeto: "Laje"
+          bimbr.objeto: "Laje"
           descrição: "Laje"
           ifc.qto: "Qto_SlabBaseQuantities"
           ids.item: "GrossVolume"
@@ -22818,7 +22818,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "E-05"
-          é.bimbr.objeto: "Laje"
+          bimbr.objeto: "Laje"
           descrição: "Laje"
           material: "(material)"
           ids.item: "IfcMaterial — classe do concreto"
@@ -22831,7 +22831,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "E-05"
-          é.bimbr.objeto: "Laje"
+          bimbr.objeto: "Laje"
           descrição: "Laje"
           geometria: "(geometria)"
           ids.item: "E·3D·A"
@@ -22844,7 +22844,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "E-06"
-          é.bimbr.objeto: "Parede estrutural"
+          bimbr.objeto: "Parede estrutural"
           descrição: "Parede estrutural"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -22857,7 +22857,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "E-06"
-          é.bimbr.objeto: "Parede estrutural"
+          bimbr.objeto: "Parede estrutural"
           descrição: "Parede estrutural"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -22870,7 +22870,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "E-06"
-          é.bimbr.objeto: "Parede estrutural"
+          bimbr.objeto: "Parede estrutural"
           descrição: "Parede estrutural"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -22883,7 +22883,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "E-06"
-          é.bimbr.objeto: "Parede estrutural"
+          bimbr.objeto: "Parede estrutural"
           descrição: "Parede estrutural"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -22896,7 +22896,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "E-06"
-          é.bimbr.objeto: "Parede estrutural"
+          bimbr.objeto: "Parede estrutural"
           descrição: "Parede estrutural"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -22909,7 +22909,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "E-06"
-          é.bimbr.objeto: "Parede estrutural"
+          bimbr.objeto: "Parede estrutural"
           descrição: "Parede estrutural"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "CodigoEAP"
@@ -22922,7 +22922,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "E-06"
-          é.bimbr.objeto: "Parede estrutural"
+          bimbr.objeto: "Parede estrutural"
           descrição: "Parede estrutural"
           ifc.pset: "Pset_WallCommon"
           ids.item: "LoadBearing"
@@ -22935,7 +22935,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "E-06"
-          é.bimbr.objeto: "Parede estrutural"
+          bimbr.objeto: "Parede estrutural"
           descrição: "Parede estrutural"
           ifc.qto: "Qto_WallBaseQuantities"
           ids.item: "NetVolume"
@@ -22948,7 +22948,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "E-06"
-          é.bimbr.objeto: "Parede estrutural"
+          bimbr.objeto: "Parede estrutural"
           descrição: "Parede estrutural"
           material: "(material)"
           ids.item: "IfcMaterial — classe do concreto / bloco estrutural"
@@ -22961,7 +22961,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "E-06"
-          é.bimbr.objeto: "Parede estrutural"
+          bimbr.objeto: "Parede estrutural"
           descrição: "Parede estrutural"
           geometria: "(geometria)"
           ids.item: "E·3D·A"
@@ -22974,7 +22974,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "E-07"
-          é.bimbr.objeto: "Armadura"
+          bimbr.objeto: "Armadura"
           descrição: "Armadura"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -22987,7 +22987,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "E-07"
-          é.bimbr.objeto: "Armadura"
+          bimbr.objeto: "Armadura"
           descrição: "Armadura"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -23000,7 +23000,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "E-07"
-          é.bimbr.objeto: "Armadura"
+          bimbr.objeto: "Armadura"
           descrição: "Armadura"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -23013,7 +23013,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "E-07"
-          é.bimbr.objeto: "Armadura"
+          bimbr.objeto: "Armadura"
           descrição: "Armadura"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -23026,7 +23026,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "E-07"
-          é.bimbr.objeto: "Armadura"
+          bimbr.objeto: "Armadura"
           descrição: "Armadura"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -23039,7 +23039,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "E-07"
-          é.bimbr.objeto: "Armadura"
+          bimbr.objeto: "Armadura"
           descrição: "Armadura"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "CodigoEAP"
@@ -23052,7 +23052,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "E-07"
-          é.bimbr.objeto: "Armadura"
+          bimbr.objeto: "Armadura"
           descrição: "Armadura"
           ifc.atributo: "(atributo)"
           ids.item: "NominalDiameter"
@@ -23065,7 +23065,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "E-07"
-          é.bimbr.objeto: "Armadura"
+          bimbr.objeto: "Armadura"
           descrição: "Armadura"
           geometria: "(geometria)"
           ids.item: "E·3D·A"
@@ -23078,7 +23078,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-01"
-          é.bimbr.objeto: "Tubulação de água"
+          bimbr.objeto: "Tubulação de água"
           descrição: "Tubulação de água"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -23091,7 +23091,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-01"
-          é.bimbr.objeto: "Tubulação de água"
+          bimbr.objeto: "Tubulação de água"
           descrição: "Tubulação de água"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -23104,7 +23104,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-01"
-          é.bimbr.objeto: "Tubulação de água"
+          bimbr.objeto: "Tubulação de água"
           descrição: "Tubulação de água"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -23117,7 +23117,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-01"
-          é.bimbr.objeto: "Tubulação de água"
+          bimbr.objeto: "Tubulação de água"
           descrição: "Tubulação de água"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -23130,7 +23130,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-01"
-          é.bimbr.objeto: "Tubulação de água"
+          bimbr.objeto: "Tubulação de água"
           descrição: "Tubulação de água"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -23143,7 +23143,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-01"
-          é.bimbr.objeto: "Tubulação de água"
+          bimbr.objeto: "Tubulação de água"
           descrição: "Tubulação de água"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "CodigoEAP"
@@ -23156,7 +23156,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-01"
-          é.bimbr.objeto: "Tubulação de água"
+          bimbr.objeto: "Tubulação de água"
           descrição: "Tubulação de água"
           ifc.pset: "Pset_PipeSegmentTypeCommon"
           ids.item: "NominalDiameter"
@@ -23169,7 +23169,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-01"
-          é.bimbr.objeto: "Tubulação de água"
+          bimbr.objeto: "Tubulação de água"
           descrição: "Tubulação de água"
           ifc.qto: "Qto_PipeSegmentBaseQuantities"
           ids.item: "Length"
@@ -23182,7 +23182,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-01"
-          é.bimbr.objeto: "Tubulação de água"
+          bimbr.objeto: "Tubulação de água"
           descrição: "Tubulação de água"
           material: "(material)"
           ids.item: "IfcMaterial"
@@ -23195,7 +23195,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-01"
-          é.bimbr.objeto: "Tubulação de água"
+          bimbr.objeto: "Tubulação de água"
           descrição: "Tubulação de água"
           sistema: "(sistema)"
           ids.item: "IfcSystem / IfcDistributionSystem — pertencimento"
@@ -23208,7 +23208,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-01"
-          é.bimbr.objeto: "Tubulação de água"
+          bimbr.objeto: "Tubulação de água"
           descrição: "Tubulação de água"
           geometria: "(geometria)"
           ids.item: "E·3D·A"
@@ -23221,7 +23221,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-02"
-          é.bimbr.objeto: "Conexão hidráulica"
+          bimbr.objeto: "Conexão hidráulica"
           descrição: "Conexão hidráulica"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -23234,7 +23234,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-02"
-          é.bimbr.objeto: "Conexão hidráulica"
+          bimbr.objeto: "Conexão hidráulica"
           descrição: "Conexão hidráulica"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -23247,7 +23247,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-02"
-          é.bimbr.objeto: "Conexão hidráulica"
+          bimbr.objeto: "Conexão hidráulica"
           descrição: "Conexão hidráulica"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -23260,7 +23260,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-02"
-          é.bimbr.objeto: "Conexão hidráulica"
+          bimbr.objeto: "Conexão hidráulica"
           descrição: "Conexão hidráulica"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -23273,7 +23273,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-02"
-          é.bimbr.objeto: "Conexão hidráulica"
+          bimbr.objeto: "Conexão hidráulica"
           descrição: "Conexão hidráulica"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -23286,7 +23286,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-02"
-          é.bimbr.objeto: "Conexão hidráulica"
+          bimbr.objeto: "Conexão hidráulica"
           descrição: "Conexão hidráulica"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "CodigoEAP"
@@ -23299,7 +23299,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-02"
-          é.bimbr.objeto: "Conexão hidráulica"
+          bimbr.objeto: "Conexão hidráulica"
           descrição: "Conexão hidráulica"
           tipo: "(tipo)"
           ids.item: "IfcPipeFittingType — Name do tipo (diâmetro nominal no nome do tipo)"
@@ -23312,7 +23312,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-02"
-          é.bimbr.objeto: "Conexão hidráulica"
+          bimbr.objeto: "Conexão hidráulica"
           descrição: "Conexão hidráulica"
           geometria: "(geometria)"
           ids.item: "E·3D·A"
@@ -23325,7 +23325,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-03"
-          é.bimbr.objeto: "Registro / válvula"
+          bimbr.objeto: "Registro / válvula"
           descrição: "Registro / válvula"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -23338,7 +23338,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-03"
-          é.bimbr.objeto: "Registro / válvula"
+          bimbr.objeto: "Registro / válvula"
           descrição: "Registro / válvula"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -23351,7 +23351,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-03"
-          é.bimbr.objeto: "Registro / válvula"
+          bimbr.objeto: "Registro / válvula"
           descrição: "Registro / válvula"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -23364,7 +23364,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-03"
-          é.bimbr.objeto: "Registro / válvula"
+          bimbr.objeto: "Registro / válvula"
           descrição: "Registro / válvula"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -23377,7 +23377,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-03"
-          é.bimbr.objeto: "Registro / válvula"
+          bimbr.objeto: "Registro / válvula"
           descrição: "Registro / válvula"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -23390,7 +23390,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-03"
-          é.bimbr.objeto: "Registro / válvula"
+          bimbr.objeto: "Registro / válvula"
           descrição: "Registro / válvula"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "CodigoEAP"
@@ -23403,7 +23403,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-03"
-          é.bimbr.objeto: "Registro / válvula"
+          bimbr.objeto: "Registro / válvula"
           descrição: "Registro / válvula"
           ifc.pset: "Pset_ValveTypeCommon"
           ids.item: "Size"
@@ -23416,7 +23416,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-03"
-          é.bimbr.objeto: "Registro / válvula"
+          bimbr.objeto: "Registro / válvula"
           descrição: "Registro / válvula"
           geometria: "(geometria)"
           ids.item: "E·3D·A"
@@ -23429,7 +23429,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-04"
-          é.bimbr.objeto: "Reservatório"
+          bimbr.objeto: "Reservatório"
           descrição: "Reservatório"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -23442,7 +23442,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-04"
-          é.bimbr.objeto: "Reservatório"
+          bimbr.objeto: "Reservatório"
           descrição: "Reservatório"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -23455,7 +23455,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-04"
-          é.bimbr.objeto: "Reservatório"
+          bimbr.objeto: "Reservatório"
           descrição: "Reservatório"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -23468,7 +23468,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-04"
-          é.bimbr.objeto: "Reservatório"
+          bimbr.objeto: "Reservatório"
           descrição: "Reservatório"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -23481,7 +23481,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-04"
-          é.bimbr.objeto: "Reservatório"
+          bimbr.objeto: "Reservatório"
           descrição: "Reservatório"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -23494,7 +23494,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-04"
-          é.bimbr.objeto: "Reservatório"
+          bimbr.objeto: "Reservatório"
           descrição: "Reservatório"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "CodigoEAP"
@@ -23507,7 +23507,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-04"
-          é.bimbr.objeto: "Reservatório"
+          bimbr.objeto: "Reservatório"
           descrição: "Reservatório"
           ifc.pset: "Pset_TankTypeCommon"
           ids.item: "NominalCapacity"
@@ -23520,7 +23520,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-04"
-          é.bimbr.objeto: "Reservatório"
+          bimbr.objeto: "Reservatório"
           descrição: "Reservatório"
           geometria: "(geometria)"
           ids.item: "E·3D·A"
@@ -23533,7 +23533,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-05"
-          é.bimbr.objeto: "Tubulação de esgoto / pluvial"
+          bimbr.objeto: "Tubulação de esgoto / pluvial"
           descrição: "Tubulação de esgoto / pluvial"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -23546,7 +23546,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-05"
-          é.bimbr.objeto: "Tubulação de esgoto / pluvial"
+          bimbr.objeto: "Tubulação de esgoto / pluvial"
           descrição: "Tubulação de esgoto / pluvial"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -23559,7 +23559,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-05"
-          é.bimbr.objeto: "Tubulação de esgoto / pluvial"
+          bimbr.objeto: "Tubulação de esgoto / pluvial"
           descrição: "Tubulação de esgoto / pluvial"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -23572,7 +23572,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-05"
-          é.bimbr.objeto: "Tubulação de esgoto / pluvial"
+          bimbr.objeto: "Tubulação de esgoto / pluvial"
           descrição: "Tubulação de esgoto / pluvial"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -23585,7 +23585,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-05"
-          é.bimbr.objeto: "Tubulação de esgoto / pluvial"
+          bimbr.objeto: "Tubulação de esgoto / pluvial"
           descrição: "Tubulação de esgoto / pluvial"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -23598,7 +23598,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-05"
-          é.bimbr.objeto: "Tubulação de esgoto / pluvial"
+          bimbr.objeto: "Tubulação de esgoto / pluvial"
           descrição: "Tubulação de esgoto / pluvial"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "CodigoEAP"
@@ -23611,7 +23611,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-05"
-          é.bimbr.objeto: "Tubulação de esgoto / pluvial"
+          bimbr.objeto: "Tubulação de esgoto / pluvial"
           descrição: "Tubulação de esgoto / pluvial"
           ifc.pset: "Pset_PipeSegmentTypeCommon"
           ids.item: "NominalDiameter"
@@ -23624,7 +23624,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-05"
-          é.bimbr.objeto: "Tubulação de esgoto / pluvial"
+          bimbr.objeto: "Tubulação de esgoto / pluvial"
           descrição: "Tubulação de esgoto / pluvial"
           ifc.qto: "Qto_PipeSegmentBaseQuantities"
           ids.item: "Length"
@@ -23637,7 +23637,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-05"
-          é.bimbr.objeto: "Tubulação de esgoto / pluvial"
+          bimbr.objeto: "Tubulação de esgoto / pluvial"
           descrição: "Tubulação de esgoto / pluvial"
           sistema: "(sistema)"
           ids.item: "IfcDistributionSystem — esgoto, ventilação, pluvial"
@@ -23650,7 +23650,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-05"
-          é.bimbr.objeto: "Tubulação de esgoto / pluvial"
+          bimbr.objeto: "Tubulação de esgoto / pluvial"
           descrição: "Tubulação de esgoto / pluvial"
           geometria: "(geometria)"
           ids.item: "E·3D·A"
@@ -23663,7 +23663,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-06"
-          é.bimbr.objeto: "Caixa de inspeção / gordura / passagem"
+          bimbr.objeto: "Caixa de inspeção / gordura / passagem"
           descrição: "Caixa de inspeção / gordura / passagem"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -23676,7 +23676,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-06"
-          é.bimbr.objeto: "Caixa de inspeção / gordura / passagem"
+          bimbr.objeto: "Caixa de inspeção / gordura / passagem"
           descrição: "Caixa de inspeção / gordura / passagem"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -23689,7 +23689,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-06"
-          é.bimbr.objeto: "Caixa de inspeção / gordura / passagem"
+          bimbr.objeto: "Caixa de inspeção / gordura / passagem"
           descrição: "Caixa de inspeção / gordura / passagem"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -23702,7 +23702,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-06"
-          é.bimbr.objeto: "Caixa de inspeção / gordura / passagem"
+          bimbr.objeto: "Caixa de inspeção / gordura / passagem"
           descrição: "Caixa de inspeção / gordura / passagem"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -23715,7 +23715,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-06"
-          é.bimbr.objeto: "Caixa de inspeção / gordura / passagem"
+          bimbr.objeto: "Caixa de inspeção / gordura / passagem"
           descrição: "Caixa de inspeção / gordura / passagem"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -23728,7 +23728,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-06"
-          é.bimbr.objeto: "Caixa de inspeção / gordura / passagem"
+          bimbr.objeto: "Caixa de inspeção / gordura / passagem"
           descrição: "Caixa de inspeção / gordura / passagem"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "CodigoEAP"
@@ -23741,7 +23741,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-06"
-          é.bimbr.objeto: "Caixa de inspeção / gordura / passagem"
+          bimbr.objeto: "Caixa de inspeção / gordura / passagem"
           descrição: "Caixa de inspeção / gordura / passagem"
           tipo: "(tipo)"
           ids.item: "IfcDistributionChamberElementType — Name do tipo"
@@ -23754,7 +23754,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-06"
-          é.bimbr.objeto: "Caixa de inspeção / gordura / passagem"
+          bimbr.objeto: "Caixa de inspeção / gordura / passagem"
           descrição: "Caixa de inspeção / gordura / passagem"
           geometria: "(geometria)"
           ids.item: "E·3D·A"
@@ -23767,7 +23767,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-07"
-          é.bimbr.objeto: "Quadro de distribuição"
+          bimbr.objeto: "Quadro de distribuição"
           descrição: "Quadro de distribuição"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -23780,7 +23780,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-07"
-          é.bimbr.objeto: "Quadro de distribuição"
+          bimbr.objeto: "Quadro de distribuição"
           descrição: "Quadro de distribuição"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -23793,7 +23793,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-07"
-          é.bimbr.objeto: "Quadro de distribuição"
+          bimbr.objeto: "Quadro de distribuição"
           descrição: "Quadro de distribuição"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -23806,7 +23806,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-07"
-          é.bimbr.objeto: "Quadro de distribuição"
+          bimbr.objeto: "Quadro de distribuição"
           descrição: "Quadro de distribuição"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -23819,7 +23819,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-07"
-          é.bimbr.objeto: "Quadro de distribuição"
+          bimbr.objeto: "Quadro de distribuição"
           descrição: "Quadro de distribuição"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -23832,7 +23832,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-07"
-          é.bimbr.objeto: "Quadro de distribuição"
+          bimbr.objeto: "Quadro de distribuição"
           descrição: "Quadro de distribuição"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "CodigoEAP"
@@ -23845,7 +23845,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-07"
-          é.bimbr.objeto: "Quadro de distribuição"
+          bimbr.objeto: "Quadro de distribuição"
           descrição: "Quadro de distribuição"
           ifc.atributo: "(atributo)"
           ids.item: "Name — identificação do quadro (QD-nn)"
@@ -23858,7 +23858,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-07"
-          é.bimbr.objeto: "Quadro de distribuição"
+          bimbr.objeto: "Quadro de distribuição"
           descrição: "Quadro de distribuição"
           ifc.pset: "Pset_ElectricDistributionBoardTypeCommon"
           ids.item: "Reference"
@@ -23871,7 +23871,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-07"
-          é.bimbr.objeto: "Quadro de distribuição"
+          bimbr.objeto: "Quadro de distribuição"
           descrição: "Quadro de distribuição"
           geometria: "(geometria)"
           ids.item: "E·3D·A"
@@ -23884,7 +23884,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-08"
-          é.bimbr.objeto: "Disjuntor / dispositivo de proteção"
+          bimbr.objeto: "Disjuntor / dispositivo de proteção"
           descrição: "Disjuntor / dispositivo de proteção"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -23897,7 +23897,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-08"
-          é.bimbr.objeto: "Disjuntor / dispositivo de proteção"
+          bimbr.objeto: "Disjuntor / dispositivo de proteção"
           descrição: "Disjuntor / dispositivo de proteção"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -23910,7 +23910,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-08"
-          é.bimbr.objeto: "Disjuntor / dispositivo de proteção"
+          bimbr.objeto: "Disjuntor / dispositivo de proteção"
           descrição: "Disjuntor / dispositivo de proteção"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -23923,7 +23923,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-08"
-          é.bimbr.objeto: "Disjuntor / dispositivo de proteção"
+          bimbr.objeto: "Disjuntor / dispositivo de proteção"
           descrição: "Disjuntor / dispositivo de proteção"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -23936,7 +23936,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-08"
-          é.bimbr.objeto: "Disjuntor / dispositivo de proteção"
+          bimbr.objeto: "Disjuntor / dispositivo de proteção"
           descrição: "Disjuntor / dispositivo de proteção"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -23949,7 +23949,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-08"
-          é.bimbr.objeto: "Disjuntor / dispositivo de proteção"
+          bimbr.objeto: "Disjuntor / dispositivo de proteção"
           descrição: "Disjuntor / dispositivo de proteção"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "CodigoEAP"
@@ -23962,7 +23962,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-08"
-          é.bimbr.objeto: "Disjuntor / dispositivo de proteção"
+          bimbr.objeto: "Disjuntor / dispositivo de proteção"
           descrição: "Disjuntor / dispositivo de proteção"
           tipo: "(tipo)"
           ids.item: "IfcProtectiveDeviceType — Name do tipo (corrente nominal)"
@@ -23975,7 +23975,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-08"
-          é.bimbr.objeto: "Disjuntor / dispositivo de proteção"
+          bimbr.objeto: "Disjuntor / dispositivo de proteção"
           descrição: "Disjuntor / dispositivo de proteção"
           geometria: "(geometria)"
           ids.item: "E·3D·A"
@@ -23988,7 +23988,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-09"
-          é.bimbr.objeto: "Eletroduto / eletrocalha"
+          bimbr.objeto: "Eletroduto / eletrocalha"
           descrição: "Eletroduto / eletrocalha"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -24001,7 +24001,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-09"
-          é.bimbr.objeto: "Eletroduto / eletrocalha"
+          bimbr.objeto: "Eletroduto / eletrocalha"
           descrição: "Eletroduto / eletrocalha"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -24014,7 +24014,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-09"
-          é.bimbr.objeto: "Eletroduto / eletrocalha"
+          bimbr.objeto: "Eletroduto / eletrocalha"
           descrição: "Eletroduto / eletrocalha"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -24027,7 +24027,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-09"
-          é.bimbr.objeto: "Eletroduto / eletrocalha"
+          bimbr.objeto: "Eletroduto / eletrocalha"
           descrição: "Eletroduto / eletrocalha"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -24040,7 +24040,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-09"
-          é.bimbr.objeto: "Eletroduto / eletrocalha"
+          bimbr.objeto: "Eletroduto / eletrocalha"
           descrição: "Eletroduto / eletrocalha"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -24053,7 +24053,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-09"
-          é.bimbr.objeto: "Eletroduto / eletrocalha"
+          bimbr.objeto: "Eletroduto / eletrocalha"
           descrição: "Eletroduto / eletrocalha"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "CodigoEAP"
@@ -24066,7 +24066,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-09"
-          é.bimbr.objeto: "Eletroduto / eletrocalha"
+          bimbr.objeto: "Eletroduto / eletrocalha"
           descrição: "Eletroduto / eletrocalha"
           ifc.pset: "Pset_CableCarrierSegmentTypeConduitSegment"
           ids.item: "NominalWidth"
@@ -24079,7 +24079,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-09"
-          é.bimbr.objeto: "Eletroduto / eletrocalha"
+          bimbr.objeto: "Eletroduto / eletrocalha"
           descrição: "Eletroduto / eletrocalha"
           ifc.qto: "Qto_CableCarrierSegmentBaseQuantities"
           ids.item: "Length"
@@ -24092,7 +24092,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-09"
-          é.bimbr.objeto: "Eletroduto / eletrocalha"
+          bimbr.objeto: "Eletroduto / eletrocalha"
           descrição: "Eletroduto / eletrocalha"
           geometria: "(geometria)"
           ids.item: "E·3D·A"
@@ -24105,7 +24105,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-10"
-          é.bimbr.objeto: "Circuito / condutor"
+          bimbr.objeto: "Circuito / condutor"
           descrição: "Circuito / condutor"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -24118,7 +24118,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-10"
-          é.bimbr.objeto: "Circuito / condutor"
+          bimbr.objeto: "Circuito / condutor"
           descrição: "Circuito / condutor"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -24131,7 +24131,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-10"
-          é.bimbr.objeto: "Circuito / condutor"
+          bimbr.objeto: "Circuito / condutor"
           descrição: "Circuito / condutor"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -24144,7 +24144,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-10"
-          é.bimbr.objeto: "Circuito / condutor"
+          bimbr.objeto: "Circuito / condutor"
           descrição: "Circuito / condutor"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -24157,7 +24157,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-10"
-          é.bimbr.objeto: "Circuito / condutor"
+          bimbr.objeto: "Circuito / condutor"
           descrição: "Circuito / condutor"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -24170,7 +24170,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-10"
-          é.bimbr.objeto: "Circuito / condutor"
+          bimbr.objeto: "Circuito / condutor"
           descrição: "Circuito / condutor"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "CodigoEAP"
@@ -24183,7 +24183,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-10"
-          é.bimbr.objeto: "Circuito / condutor"
+          bimbr.objeto: "Circuito / condutor"
           descrição: "Circuito / condutor"
           sistema: "(sistema)"
           ids.item: "IfcDistributionSystem — circuito e quadro de origem"
@@ -24196,7 +24196,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-10"
-          é.bimbr.objeto: "Circuito / condutor"
+          bimbr.objeto: "Circuito / condutor"
           descrição: "Circuito / condutor"
           geometria: "(geometria)"
           ids.item: "E·3D·A"
@@ -24209,7 +24209,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-11"
-          é.bimbr.objeto: "Tomada"
+          bimbr.objeto: "Tomada"
           descrição: "Tomada"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -24222,7 +24222,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-11"
-          é.bimbr.objeto: "Tomada"
+          bimbr.objeto: "Tomada"
           descrição: "Tomada"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -24235,7 +24235,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-11"
-          é.bimbr.objeto: "Tomada"
+          bimbr.objeto: "Tomada"
           descrição: "Tomada"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -24248,7 +24248,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-11"
-          é.bimbr.objeto: "Tomada"
+          bimbr.objeto: "Tomada"
           descrição: "Tomada"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -24261,7 +24261,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-11"
-          é.bimbr.objeto: "Tomada"
+          bimbr.objeto: "Tomada"
           descrição: "Tomada"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -24274,7 +24274,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-11"
-          é.bimbr.objeto: "Tomada"
+          bimbr.objeto: "Tomada"
           descrição: "Tomada"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "CodigoEAP"
@@ -24287,7 +24287,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-11"
-          é.bimbr.objeto: "Tomada"
+          bimbr.objeto: "Tomada"
           descrição: "Tomada"
           ifc.pset: "Pset_OutletTypeCommon"
           ids.item: "NumberOfSockets"
@@ -24300,7 +24300,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-11"
-          é.bimbr.objeto: "Tomada"
+          bimbr.objeto: "Tomada"
           descrição: "Tomada"
           sistema: "(sistema)"
           ids.item: "IfcDistributionSystem — circuito"
@@ -24313,7 +24313,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-11"
-          é.bimbr.objeto: "Tomada"
+          bimbr.objeto: "Tomada"
           descrição: "Tomada"
           geometria: "(geometria)"
           ids.item: "E·3D·A"
@@ -24326,7 +24326,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-12"
-          é.bimbr.objeto: "Interruptor"
+          bimbr.objeto: "Interruptor"
           descrição: "Interruptor"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -24339,7 +24339,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-12"
-          é.bimbr.objeto: "Interruptor"
+          bimbr.objeto: "Interruptor"
           descrição: "Interruptor"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -24352,7 +24352,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-12"
-          é.bimbr.objeto: "Interruptor"
+          bimbr.objeto: "Interruptor"
           descrição: "Interruptor"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -24365,7 +24365,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-12"
-          é.bimbr.objeto: "Interruptor"
+          bimbr.objeto: "Interruptor"
           descrição: "Interruptor"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -24378,7 +24378,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-12"
-          é.bimbr.objeto: "Interruptor"
+          bimbr.objeto: "Interruptor"
           descrição: "Interruptor"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -24391,7 +24391,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-12"
-          é.bimbr.objeto: "Interruptor"
+          bimbr.objeto: "Interruptor"
           descrição: "Interruptor"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "CodigoEAP"
@@ -24404,7 +24404,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-12"
-          é.bimbr.objeto: "Interruptor"
+          bimbr.objeto: "Interruptor"
           descrição: "Interruptor"
           ifc.pset: "Pset_SwitchingDeviceTypeCommon"
           ids.item: "NumberOfGangs"
@@ -24417,7 +24417,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-12"
-          é.bimbr.objeto: "Interruptor"
+          bimbr.objeto: "Interruptor"
           descrição: "Interruptor"
           geometria: "(geometria)"
           ids.item: "E·3D·A"
@@ -24430,7 +24430,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-13"
-          é.bimbr.objeto: "Luminária"
+          bimbr.objeto: "Luminária"
           descrição: "Luminária"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -24443,7 +24443,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-13"
-          é.bimbr.objeto: "Luminária"
+          bimbr.objeto: "Luminária"
           descrição: "Luminária"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -24456,7 +24456,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-13"
-          é.bimbr.objeto: "Luminária"
+          bimbr.objeto: "Luminária"
           descrição: "Luminária"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -24469,7 +24469,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-13"
-          é.bimbr.objeto: "Luminária"
+          bimbr.objeto: "Luminária"
           descrição: "Luminária"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -24482,7 +24482,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-13"
-          é.bimbr.objeto: "Luminária"
+          bimbr.objeto: "Luminária"
           descrição: "Luminária"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -24495,7 +24495,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-13"
-          é.bimbr.objeto: "Luminária"
+          bimbr.objeto: "Luminária"
           descrição: "Luminária"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "CodigoEAP"
@@ -24508,7 +24508,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-13"
-          é.bimbr.objeto: "Luminária"
+          bimbr.objeto: "Luminária"
           descrição: "Luminária"
           ifc.pset: "Pset_LightFixtureTypeCommon"
           ids.item: "TotalWattage"
@@ -24521,7 +24521,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-13"
-          é.bimbr.objeto: "Luminária"
+          bimbr.objeto: "Luminária"
           descrição: "Luminária"
           tipo: "(tipo)"
           ids.item: "IfcLightFixtureType — Name do tipo"
@@ -24534,7 +24534,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-13"
-          é.bimbr.objeto: "Luminária"
+          bimbr.objeto: "Luminária"
           descrição: "Luminária"
           geometria: "(geometria)"
           ids.item: "E·3D·A"
@@ -24547,7 +24547,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-14"
-          é.bimbr.objeto: "Equipamento de climatização"
+          bimbr.objeto: "Equipamento de climatização"
           descrição: "Equipamento de climatização"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -24560,7 +24560,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-14"
-          é.bimbr.objeto: "Equipamento de climatização"
+          bimbr.objeto: "Equipamento de climatização"
           descrição: "Equipamento de climatização"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -24573,7 +24573,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-14"
-          é.bimbr.objeto: "Equipamento de climatização"
+          bimbr.objeto: "Equipamento de climatização"
           descrição: "Equipamento de climatização"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -24586,7 +24586,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-14"
-          é.bimbr.objeto: "Equipamento de climatização"
+          bimbr.objeto: "Equipamento de climatização"
           descrição: "Equipamento de climatização"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -24599,7 +24599,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-14"
-          é.bimbr.objeto: "Equipamento de climatização"
+          bimbr.objeto: "Equipamento de climatização"
           descrição: "Equipamento de climatização"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -24612,7 +24612,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-14"
-          é.bimbr.objeto: "Equipamento de climatização"
+          bimbr.objeto: "Equipamento de climatização"
           descrição: "Equipamento de climatização"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "CodigoEAP"
@@ -24625,7 +24625,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-14"
-          é.bimbr.objeto: "Equipamento de climatização"
+          bimbr.objeto: "Equipamento de climatização"
           descrição: "Equipamento de climatização"
           tipo: "(tipo)"
           ids.item: "IfcUnitaryEquipmentType — Name do tipo (capacidade)"
@@ -24638,7 +24638,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-14"
-          é.bimbr.objeto: "Equipamento de climatização"
+          bimbr.objeto: "Equipamento de climatização"
           descrição: "Equipamento de climatização"
           geometria: "(geometria)"
           ids.item: "E·3D·A"
@@ -24651,7 +24651,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-15"
-          é.bimbr.objeto: "Duto de ar"
+          bimbr.objeto: "Duto de ar"
           descrição: "Duto de ar"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -24664,7 +24664,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-15"
-          é.bimbr.objeto: "Duto de ar"
+          bimbr.objeto: "Duto de ar"
           descrição: "Duto de ar"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -24677,7 +24677,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-15"
-          é.bimbr.objeto: "Duto de ar"
+          bimbr.objeto: "Duto de ar"
           descrição: "Duto de ar"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -24690,7 +24690,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-15"
-          é.bimbr.objeto: "Duto de ar"
+          bimbr.objeto: "Duto de ar"
           descrição: "Duto de ar"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -24703,7 +24703,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-15"
-          é.bimbr.objeto: "Duto de ar"
+          bimbr.objeto: "Duto de ar"
           descrição: "Duto de ar"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -24716,7 +24716,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-15"
-          é.bimbr.objeto: "Duto de ar"
+          bimbr.objeto: "Duto de ar"
           descrição: "Duto de ar"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "CodigoEAP"
@@ -24729,7 +24729,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-15"
-          é.bimbr.objeto: "Duto de ar"
+          bimbr.objeto: "Duto de ar"
           descrição: "Duto de ar"
           ifc.pset: "Pset_DuctSegmentTypeCommon"
           ids.item: "NominalDiameterOrWidth"
@@ -24742,7 +24742,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-15"
-          é.bimbr.objeto: "Duto de ar"
+          bimbr.objeto: "Duto de ar"
           descrição: "Duto de ar"
           ifc.qto: "Qto_DuctSegmentBaseQuantities"
           ids.item: "Length"
@@ -24755,7 +24755,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-15"
-          é.bimbr.objeto: "Duto de ar"
+          bimbr.objeto: "Duto de ar"
           descrição: "Duto de ar"
           geometria: "(geometria)"
           ids.item: "E·3D·A"
@@ -24768,7 +24768,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-16"
-          é.bimbr.objeto: "Difusor / grelha"
+          bimbr.objeto: "Difusor / grelha"
           descrição: "Difusor / grelha"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -24781,7 +24781,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-16"
-          é.bimbr.objeto: "Difusor / grelha"
+          bimbr.objeto: "Difusor / grelha"
           descrição: "Difusor / grelha"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -24794,7 +24794,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-16"
-          é.bimbr.objeto: "Difusor / grelha"
+          bimbr.objeto: "Difusor / grelha"
           descrição: "Difusor / grelha"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -24807,7 +24807,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-16"
-          é.bimbr.objeto: "Difusor / grelha"
+          bimbr.objeto: "Difusor / grelha"
           descrição: "Difusor / grelha"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -24820,7 +24820,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-16"
-          é.bimbr.objeto: "Difusor / grelha"
+          bimbr.objeto: "Difusor / grelha"
           descrição: "Difusor / grelha"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -24833,7 +24833,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-16"
-          é.bimbr.objeto: "Difusor / grelha"
+          bimbr.objeto: "Difusor / grelha"
           descrição: "Difusor / grelha"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "CodigoEAP"
@@ -24846,7 +24846,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-16"
-          é.bimbr.objeto: "Difusor / grelha"
+          bimbr.objeto: "Difusor / grelha"
           descrição: "Difusor / grelha"
           tipo: "(tipo)"
           ids.item: "IfcAirTerminalType — Name do tipo"
@@ -24859,7 +24859,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-16"
-          é.bimbr.objeto: "Difusor / grelha"
+          bimbr.objeto: "Difusor / grelha"
           descrição: "Difusor / grelha"
           geometria: "(geometria)"
           ids.item: "E·3D·A"
@@ -24872,7 +24872,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-17"
-          é.bimbr.objeto: "Hidrante / extintor"
+          bimbr.objeto: "Hidrante / extintor"
           descrição: "Hidrante / extintor"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -24885,7 +24885,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-17"
-          é.bimbr.objeto: "Hidrante / extintor"
+          bimbr.objeto: "Hidrante / extintor"
           descrição: "Hidrante / extintor"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -24898,7 +24898,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-17"
-          é.bimbr.objeto: "Hidrante / extintor"
+          bimbr.objeto: "Hidrante / extintor"
           descrição: "Hidrante / extintor"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -24911,7 +24911,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-17"
-          é.bimbr.objeto: "Hidrante / extintor"
+          bimbr.objeto: "Hidrante / extintor"
           descrição: "Hidrante / extintor"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -24924,7 +24924,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-17"
-          é.bimbr.objeto: "Hidrante / extintor"
+          bimbr.objeto: "Hidrante / extintor"
           descrição: "Hidrante / extintor"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -24937,7 +24937,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-17"
-          é.bimbr.objeto: "Hidrante / extintor"
+          bimbr.objeto: "Hidrante / extintor"
           descrição: "Hidrante / extintor"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "CodigoEAP"
@@ -24950,7 +24950,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-17"
-          é.bimbr.objeto: "Hidrante / extintor"
+          bimbr.objeto: "Hidrante / extintor"
           descrição: "Hidrante / extintor"
           tipo: "(tipo)"
           ids.item: "IfcFireSuppressionTerminalType — Name do tipo"
@@ -24963,7 +24963,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-17"
-          é.bimbr.objeto: "Hidrante / extintor"
+          bimbr.objeto: "Hidrante / extintor"
           descrição: "Hidrante / extintor"
           geometria: "(geometria)"
           ids.item: "E·3D·A"
@@ -24976,7 +24976,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-18"
-          é.bimbr.objeto: "Detector / alarme / sinalização de emergência"
+          bimbr.objeto: "Detector / alarme / sinalização de emergência"
           descrição: "Detector / alarme / sinalização de emergência"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -24989,7 +24989,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-18"
-          é.bimbr.objeto: "Detector / alarme / sinalização de emergência"
+          bimbr.objeto: "Detector / alarme / sinalização de emergência"
           descrição: "Detector / alarme / sinalização de emergência"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -25002,7 +25002,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-18"
-          é.bimbr.objeto: "Detector / alarme / sinalização de emergência"
+          bimbr.objeto: "Detector / alarme / sinalização de emergência"
           descrição: "Detector / alarme / sinalização de emergência"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -25015,7 +25015,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-18"
-          é.bimbr.objeto: "Detector / alarme / sinalização de emergência"
+          bimbr.objeto: "Detector / alarme / sinalização de emergência"
           descrição: "Detector / alarme / sinalização de emergência"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -25028,7 +25028,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-18"
-          é.bimbr.objeto: "Detector / alarme / sinalização de emergência"
+          bimbr.objeto: "Detector / alarme / sinalização de emergência"
           descrição: "Detector / alarme / sinalização de emergência"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -25041,7 +25041,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-18"
-          é.bimbr.objeto: "Detector / alarme / sinalização de emergência"
+          bimbr.objeto: "Detector / alarme / sinalização de emergência"
           descrição: "Detector / alarme / sinalização de emergência"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "CodigoEAP"
@@ -25054,7 +25054,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-18"
-          é.bimbr.objeto: "Detector / alarme / sinalização de emergência"
+          bimbr.objeto: "Detector / alarme / sinalização de emergência"
           descrição: "Detector / alarme / sinalização de emergência"
           tipo: "(tipo)"
           ids.item: "IfcSensorType / IfcAlarmType — Name do tipo"
@@ -25067,7 +25067,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-18"
-          é.bimbr.objeto: "Detector / alarme / sinalização de emergência"
+          bimbr.objeto: "Detector / alarme / sinalização de emergência"
           descrição: "Detector / alarme / sinalização de emergência"
           geometria: "(geometria)"
           ids.item: "E·3D·A"
@@ -25080,7 +25080,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-19"
-          é.bimbr.objeto: "SPDA (captação, descida, aterramento)"
+          bimbr.objeto: "SPDA (captação, descida, aterramento)"
           descrição: "SPDA (captação, descida, aterramento)"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -25093,7 +25093,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-19"
-          é.bimbr.objeto: "SPDA (captação, descida, aterramento)"
+          bimbr.objeto: "SPDA (captação, descida, aterramento)"
           descrição: "SPDA (captação, descida, aterramento)"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -25106,7 +25106,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-19"
-          é.bimbr.objeto: "SPDA (captação, descida, aterramento)"
+          bimbr.objeto: "SPDA (captação, descida, aterramento)"
           descrição: "SPDA (captação, descida, aterramento)"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -25119,7 +25119,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-19"
-          é.bimbr.objeto: "SPDA (captação, descida, aterramento)"
+          bimbr.objeto: "SPDA (captação, descida, aterramento)"
           descrição: "SPDA (captação, descida, aterramento)"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -25132,7 +25132,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-19"
-          é.bimbr.objeto: "SPDA (captação, descida, aterramento)"
+          bimbr.objeto: "SPDA (captação, descida, aterramento)"
           descrição: "SPDA (captação, descida, aterramento)"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -25145,7 +25145,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-19"
-          é.bimbr.objeto: "SPDA (captação, descida, aterramento)"
+          bimbr.objeto: "SPDA (captação, descida, aterramento)"
           descrição: "SPDA (captação, descida, aterramento)"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "CodigoEAP"
@@ -25158,7 +25158,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-19"
-          é.bimbr.objeto: "SPDA (captação, descida, aterramento)"
+          bimbr.objeto: "SPDA (captação, descida, aterramento)"
           descrição: "SPDA (captação, descida, aterramento)"
           sistema: "(sistema)"
           ids.item: "IfcDistributionSystem — SPDA"
@@ -25171,7 +25171,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F4"
           é.bimbr.código: "I-19"
-          é.bimbr.objeto: "SPDA (captação, descida, aterramento)"
+          bimbr.objeto: "SPDA (captação, descida, aterramento)"
           descrição: "SPDA (captação, descida, aterramento)"
           geometria: "(geometria)"
           ids.item: "E·3D·A"
@@ -25184,7 +25184,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "C-01"
-          é.bimbr.objeto: "Projeto"
+          bimbr.objeto: "Projeto"
           descrição: "Projeto"
           ifc.atributo: "(atributo)"
           ids.item: "Name — código do empreendimento"
@@ -25197,7 +25197,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "C-01"
-          é.bimbr.objeto: "Projeto"
+          bimbr.objeto: "Projeto"
           descrição: "Projeto"
           ifc.atributo: "(atributo)"
           ids.item: "LongName — nome do empreendimento"
@@ -25210,7 +25210,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "C-01"
-          é.bimbr.objeto: "Projeto"
+          bimbr.objeto: "Projeto"
           descrição: "Projeto"
           ifc.atributo: "(atributo)"
           ids.item: "Phase — nome da fase (lista F0–F7 da ficha)"
@@ -25223,7 +25223,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "C-01"
-          é.bimbr.objeto: "Projeto"
+          bimbr.objeto: "Projeto"
           descrição: "Projeto"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "IdentificadorCIPI"
@@ -25236,7 +25236,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "C-01"
-          é.bimbr.objeto: "Projeto"
+          bimbr.objeto: "Projeto"
           descrição: "Projeto"
           bimbr.unidades: "(unidades)"
           ids.item: "IfcUnitAssignment — SI (m, m², m³)"
@@ -25249,7 +25249,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "C-01"
-          é.bimbr.objeto: "Projeto"
+          bimbr.objeto: "Projeto"
           descrição: "Projeto"
           agente.de: "(atores)"
           ids.item: "IfcActor — partes requerente e fornecedora líder (CNPJ); gestor, fiscal e responsável técnico quando designados (matrícula ou registro)"
@@ -25262,7 +25262,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "C-01"
-          é.bimbr.objeto: "Projeto"
+          bimbr.objeto: "Projeto"
           descrição: "Projeto"
           ids.instrução: "(intervenção)"
           ids.item: "Pset_ProjectCommon.ProjectType — tipo de intervenção (só no IFC4X3_ADD2)"
@@ -25275,7 +25275,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "C-01"
-          é.bimbr.objeto: "Projeto"
+          bimbr.objeto: "Projeto"
           descrição: "Projeto"
           contrato.documento: "(documento)"
           ids.item: "IfcDocumentInformation — instrumento contratual (tipo e número) e ART/RRT (número)"
@@ -25288,7 +25288,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "C-02"
-          é.bimbr.objeto: "Terreno"
+          bimbr.objeto: "Terreno"
           descrição: "Terreno"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -25301,7 +25301,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "C-02"
-          é.bimbr.objeto: "Terreno"
+          bimbr.objeto: "Terreno"
           descrição: "Terreno"
           ifc.atributo: "(atributos)"
           ids.item: "RefLatitude, RefLongitude, RefElevation — SIRGAS 2000"
@@ -25314,7 +25314,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "C-02"
-          é.bimbr.objeto: "Terreno"
+          bimbr.objeto: "Terreno"
           descrição: "Terreno"
           endereço: "(endereço)"
           ids.item: "Endereço do empreendimento (país, UF, município, CEP, logradouro) — no IFC4, SiteAddress (IfcPostalAddress); no IFC4X3_ADD2, Pset_Address"
@@ -25327,7 +25327,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "C-02"
-          é.bimbr.objeto: "Terreno"
+          bimbr.objeto: "Terreno"
           descrição: "Terreno"
           georreferenciamento: "(georreferenciamento)"
           ids.item: "IfcMapConversion / IfcProjectedCRS — EPSG da zona UTM"
@@ -25340,7 +25340,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "C-02"
-          é.bimbr.objeto: "Terreno"
+          bimbr.objeto: "Terreno"
           descrição: "Terreno"
           geometria: "(geometria)"
           ids.item: "E·3D·A"
@@ -25353,7 +25353,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "C-03"
-          é.bimbr.objeto: "Edificação"
+          bimbr.objeto: "Edificação"
           descrição: "Edificação"
           ifc.atributo: "(atributo)"
           ids.item: "LongName — nome da edificação ou do conjunto de blocos"
@@ -25366,7 +25366,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "C-03"
-          é.bimbr.objeto: "Edificação"
+          bimbr.objeto: "Edificação"
           descrição: "Edificação"
           ifc.pset: "Pset_BuildingCommon"
           ids.item: "OccupancyType — uso da edificação"
@@ -25379,7 +25379,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "C-03"
-          é.bimbr.objeto: "Edificação"
+          bimbr.objeto: "Edificação"
           descrição: "Edificação"
           ifc.atributo: "(atributo)"
           ids.item: "ElevationOfRefHeight"
@@ -25392,7 +25392,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "C-03"
-          é.bimbr.objeto: "Edificação"
+          bimbr.objeto: "Edificação"
           descrição: "Edificação"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema declarado na ficha (tabela de tipos de edificação)"
@@ -25405,7 +25405,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "C-04"
-          é.bimbr.objeto: "Pavimento"
+          bimbr.objeto: "Pavimento"
           descrição: "Pavimento"
           ifc.atributo: "(atributo)"
           ids.item: "Name — convenção da ficha"
@@ -25418,7 +25418,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "C-04"
-          é.bimbr.objeto: "Pavimento"
+          bimbr.objeto: "Pavimento"
           descrição: "Pavimento"
           ifc.atributo: "(atributo)"
           ids.item: "Elevation — cota real"
@@ -25431,7 +25431,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "C-05"
-          é.bimbr.objeto: "Ambiente"
+          bimbr.objeto: "Ambiente"
           descrição: "Ambiente"
           ifc.atributo: "(atributo)"
           ids.item: "Name — identificador único do ambiente (número da planta)"
@@ -25444,7 +25444,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "C-05"
-          é.bimbr.objeto: "Ambiente"
+          bimbr.objeto: "Ambiente"
           descrição: "Ambiente"
           ifc.atributo: "(atributo)"
           ids.item: "LongName — denominação"
@@ -25457,7 +25457,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "C-05"
-          é.bimbr.objeto: "Ambiente"
+          bimbr.objeto: "Ambiente"
           descrição: "Ambiente"
           ambiente.tipo: "(tipo de ambiente)"
           ids.item: "ObjectType ou propriedade declarada na ficha (A3.06) — código de catálogo do tipo de ambiente (programa de necessidades)"
@@ -25470,7 +25470,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "C-05"
-          é.bimbr.objeto: "Ambiente"
+          bimbr.objeto: "Ambiente"
           descrição: "Ambiente"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema declarado na ficha (tabela de espaços)"
@@ -25483,7 +25483,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "C-05"
-          é.bimbr.objeto: "Ambiente"
+          bimbr.objeto: "Ambiente"
           descrição: "Ambiente"
           ifc.qto: "Qto_SpaceBaseQuantities"
           ids.item: "NetFloorArea"
@@ -25496,7 +25496,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "C-05"
-          é.bimbr.objeto: "Ambiente"
+          bimbr.objeto: "Ambiente"
           descrição: "Ambiente"
           ifc.qto: "Qto_SpaceBaseQuantities"
           ids.item: "Height"
@@ -25509,7 +25509,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "C-05"
-          é.bimbr.objeto: "Ambiente"
+          bimbr.objeto: "Ambiente"
           descrição: "Ambiente"
           ifc.qto: "Qto_SpaceBaseQuantities"
           ids.item: "NetVolume"
@@ -25522,7 +25522,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "C-05"
-          é.bimbr.objeto: "Ambiente"
+          bimbr.objeto: "Ambiente"
           descrição: "Ambiente"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -25535,7 +25535,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "C-05"
-          é.bimbr.objeto: "Ambiente"
+          bimbr.objeto: "Ambiente"
           descrição: "Ambiente"
           geometria: "(geometria)"
           ids.item: "E·3D·A"
@@ -25548,7 +25548,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-01"
-          é.bimbr.objeto: "Parede de vedação"
+          bimbr.objeto: "Parede de vedação"
           descrição: "Parede de vedação"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -25561,7 +25561,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-01"
-          é.bimbr.objeto: "Parede de vedação"
+          bimbr.objeto: "Parede de vedação"
           descrição: "Parede de vedação"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -25574,7 +25574,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-01"
-          é.bimbr.objeto: "Parede de vedação"
+          bimbr.objeto: "Parede de vedação"
           descrição: "Parede de vedação"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -25587,7 +25587,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-01"
-          é.bimbr.objeto: "Parede de vedação"
+          bimbr.objeto: "Parede de vedação"
           descrição: "Parede de vedação"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -25600,7 +25600,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-01"
-          é.bimbr.objeto: "Parede de vedação"
+          bimbr.objeto: "Parede de vedação"
           descrição: "Parede de vedação"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -25613,7 +25613,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-01"
-          é.bimbr.objeto: "Parede de vedação"
+          bimbr.objeto: "Parede de vedação"
           descrição: "Parede de vedação"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "CodigoEAP"
@@ -25626,7 +25626,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-01"
-          é.bimbr.objeto: "Parede de vedação"
+          bimbr.objeto: "Parede de vedação"
           descrição: "Parede de vedação"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "StatusExecucao"
@@ -25639,7 +25639,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-01"
-          é.bimbr.objeto: "Parede de vedação"
+          bimbr.objeto: "Parede de vedação"
           descrição: "Parede de vedação"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "DataConclusao"
@@ -25652,7 +25652,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-01"
-          é.bimbr.objeto: "Parede de vedação"
+          bimbr.objeto: "Parede de vedação"
           descrição: "Parede de vedação"
           ifc.pset: "Pset_WallCommon"
           ids.item: "IsExternal"
@@ -25665,7 +25665,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-01"
-          é.bimbr.objeto: "Parede de vedação"
+          bimbr.objeto: "Parede de vedação"
           descrição: "Parede de vedação"
           ifc.pset: "Pset_WallCommon"
           ids.item: "LoadBearing"
@@ -25678,7 +25678,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-01"
-          é.bimbr.objeto: "Parede de vedação"
+          bimbr.objeto: "Parede de vedação"
           descrição: "Parede de vedação"
           ifc.qto: "Qto_WallBaseQuantities"
           ids.item: "NetSideArea"
@@ -25691,7 +25691,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-01"
-          é.bimbr.objeto: "Parede de vedação"
+          bimbr.objeto: "Parede de vedação"
           descrição: "Parede de vedação"
           ifc.qto: "Qto_WallBaseQuantities"
           ids.item: "NetVolume"
@@ -25704,7 +25704,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-01"
-          é.bimbr.objeto: "Parede de vedação"
+          bimbr.objeto: "Parede de vedação"
           descrição: "Parede de vedação"
           ifc.qto: "Qto_WallBaseQuantities"
           ids.item: "Width"
@@ -25717,7 +25717,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-01"
-          é.bimbr.objeto: "Parede de vedação"
+          bimbr.objeto: "Parede de vedação"
           descrição: "Parede de vedação"
           material: "(material)"
           ids.item: "IfcMaterialLayerSet — camadas"
@@ -25730,7 +25730,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-01"
-          é.bimbr.objeto: "Parede de vedação"
+          bimbr.objeto: "Parede de vedação"
           descrição: "Parede de vedação"
           geometria: "(geometria)"
           ids.item: "E·3D·A"
@@ -25743,7 +25743,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-02"
-          é.bimbr.objeto: "Porta"
+          bimbr.objeto: "Porta"
           descrição: "Porta"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -25756,7 +25756,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-02"
-          é.bimbr.objeto: "Porta"
+          bimbr.objeto: "Porta"
           descrição: "Porta"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -25769,7 +25769,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-02"
-          é.bimbr.objeto: "Porta"
+          bimbr.objeto: "Porta"
           descrição: "Porta"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -25782,7 +25782,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-02"
-          é.bimbr.objeto: "Porta"
+          bimbr.objeto: "Porta"
           descrição: "Porta"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -25795,7 +25795,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-02"
-          é.bimbr.objeto: "Porta"
+          bimbr.objeto: "Porta"
           descrição: "Porta"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -25808,7 +25808,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-02"
-          é.bimbr.objeto: "Porta"
+          bimbr.objeto: "Porta"
           descrição: "Porta"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "CodigoEAP"
@@ -25821,7 +25821,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-02"
-          é.bimbr.objeto: "Porta"
+          bimbr.objeto: "Porta"
           descrição: "Porta"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "StatusExecucao"
@@ -25834,7 +25834,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-02"
-          é.bimbr.objeto: "Porta"
+          bimbr.objeto: "Porta"
           descrição: "Porta"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "DataConclusao"
@@ -25847,7 +25847,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-02"
-          é.bimbr.objeto: "Porta"
+          bimbr.objeto: "Porta"
           descrição: "Porta"
           ifc.pset: "Pset_DoorCommon"
           ids.item: "IsExternal"
@@ -25860,7 +25860,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-02"
-          é.bimbr.objeto: "Porta"
+          bimbr.objeto: "Porta"
           descrição: "Porta"
           ifc.pset: "Pset_DoorCommon"
           ids.item: "HandicapAccessible"
@@ -25873,7 +25873,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-02"
-          é.bimbr.objeto: "Porta"
+          bimbr.objeto: "Porta"
           descrição: "Porta"
           ifc.pset: "Pset_DoorCommon"
           ids.item: "FireExit"
@@ -25886,7 +25886,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-02"
-          é.bimbr.objeto: "Porta"
+          bimbr.objeto: "Porta"
           descrição: "Porta"
           ifc.qto: "Qto_DoorBaseQuantities"
           ids.item: "Width"
@@ -25899,7 +25899,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-02"
-          é.bimbr.objeto: "Porta"
+          bimbr.objeto: "Porta"
           descrição: "Porta"
           ifc.qto: "Qto_DoorBaseQuantities"
           ids.item: "Height"
@@ -25912,7 +25912,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-02"
-          é.bimbr.objeto: "Porta"
+          bimbr.objeto: "Porta"
           descrição: "Porta"
           tipo: "(tipo)"
           ids.item: "IfcDoorType — Name do tipo"
@@ -25925,7 +25925,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-02"
-          é.bimbr.objeto: "Porta"
+          bimbr.objeto: "Porta"
           descrição: "Porta"
           geometria: "(geometria)"
           ids.item: "E·3D·A"
@@ -25938,7 +25938,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-03"
-          é.bimbr.objeto: "Janela"
+          bimbr.objeto: "Janela"
           descrição: "Janela"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -25951,7 +25951,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-03"
-          é.bimbr.objeto: "Janela"
+          bimbr.objeto: "Janela"
           descrição: "Janela"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -25964,7 +25964,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-03"
-          é.bimbr.objeto: "Janela"
+          bimbr.objeto: "Janela"
           descrição: "Janela"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -25977,7 +25977,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-03"
-          é.bimbr.objeto: "Janela"
+          bimbr.objeto: "Janela"
           descrição: "Janela"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -25990,7 +25990,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-03"
-          é.bimbr.objeto: "Janela"
+          bimbr.objeto: "Janela"
           descrição: "Janela"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -26003,7 +26003,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-03"
-          é.bimbr.objeto: "Janela"
+          bimbr.objeto: "Janela"
           descrição: "Janela"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "CodigoEAP"
@@ -26016,7 +26016,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-03"
-          é.bimbr.objeto: "Janela"
+          bimbr.objeto: "Janela"
           descrição: "Janela"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "StatusExecucao"
@@ -26029,7 +26029,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-03"
-          é.bimbr.objeto: "Janela"
+          bimbr.objeto: "Janela"
           descrição: "Janela"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "DataConclusao"
@@ -26042,7 +26042,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-03"
-          é.bimbr.objeto: "Janela"
+          bimbr.objeto: "Janela"
           descrição: "Janela"
           ifc.pset: "Pset_WindowCommon"
           ids.item: "IsExternal"
@@ -26055,7 +26055,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-03"
-          é.bimbr.objeto: "Janela"
+          bimbr.objeto: "Janela"
           descrição: "Janela"
           ifc.qto: "Qto_WindowBaseQuantities"
           ids.item: "Width"
@@ -26068,7 +26068,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-03"
-          é.bimbr.objeto: "Janela"
+          bimbr.objeto: "Janela"
           descrição: "Janela"
           ifc.qto: "Qto_WindowBaseQuantities"
           ids.item: "Height"
@@ -26081,7 +26081,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-03"
-          é.bimbr.objeto: "Janela"
+          bimbr.objeto: "Janela"
           descrição: "Janela"
           ifc.qto: "Qto_WindowBaseQuantities"
           ids.item: "Area"
@@ -26094,7 +26094,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-03"
-          é.bimbr.objeto: "Janela"
+          bimbr.objeto: "Janela"
           descrição: "Janela"
           tipo: "(tipo)"
           ids.item: "IfcWindowType — Name do tipo"
@@ -26107,7 +26107,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-03"
-          é.bimbr.objeto: "Janela"
+          bimbr.objeto: "Janela"
           descrição: "Janela"
           geometria: "(geometria)"
           ids.item: "E·3D·A"
@@ -26120,7 +26120,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-04"
-          é.bimbr.objeto: "Revestimento de piso"
+          bimbr.objeto: "Revestimento de piso"
           descrição: "Revestimento de piso"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -26133,7 +26133,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-04"
-          é.bimbr.objeto: "Revestimento de piso"
+          bimbr.objeto: "Revestimento de piso"
           descrição: "Revestimento de piso"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -26146,7 +26146,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-04"
-          é.bimbr.objeto: "Revestimento de piso"
+          bimbr.objeto: "Revestimento de piso"
           descrição: "Revestimento de piso"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -26159,7 +26159,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-04"
-          é.bimbr.objeto: "Revestimento de piso"
+          bimbr.objeto: "Revestimento de piso"
           descrição: "Revestimento de piso"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -26172,7 +26172,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-04"
-          é.bimbr.objeto: "Revestimento de piso"
+          bimbr.objeto: "Revestimento de piso"
           descrição: "Revestimento de piso"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -26185,7 +26185,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-04"
-          é.bimbr.objeto: "Revestimento de piso"
+          bimbr.objeto: "Revestimento de piso"
           descrição: "Revestimento de piso"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "CodigoEAP"
@@ -26198,7 +26198,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-04"
-          é.bimbr.objeto: "Revestimento de piso"
+          bimbr.objeto: "Revestimento de piso"
           descrição: "Revestimento de piso"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "StatusExecucao"
@@ -26211,7 +26211,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-04"
-          é.bimbr.objeto: "Revestimento de piso"
+          bimbr.objeto: "Revestimento de piso"
           descrição: "Revestimento de piso"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "DataConclusao"
@@ -26224,7 +26224,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-04"
-          é.bimbr.objeto: "Revestimento de piso"
+          bimbr.objeto: "Revestimento de piso"
           descrição: "Revestimento de piso"
           ifc.pset: "Pset_CoveringCommon"
           ids.item: "Finish"
@@ -26237,7 +26237,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-04"
-          é.bimbr.objeto: "Revestimento de piso"
+          bimbr.objeto: "Revestimento de piso"
           descrição: "Revestimento de piso"
           ifc.qto: "Qto_CoveringBaseQuantities"
           ids.item: "NetArea"
@@ -26250,7 +26250,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-04"
-          é.bimbr.objeto: "Revestimento de piso"
+          bimbr.objeto: "Revestimento de piso"
           descrição: "Revestimento de piso"
           ifc.qto: "Qto_CoveringBaseQuantities"
           ids.item: "Width"
@@ -26263,7 +26263,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-04"
-          é.bimbr.objeto: "Revestimento de piso"
+          bimbr.objeto: "Revestimento de piso"
           descrição: "Revestimento de piso"
           geometria: "(geometria)"
           ids.item: "E·3D·A"
@@ -26276,7 +26276,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-05"
-          é.bimbr.objeto: "Forro"
+          bimbr.objeto: "Forro"
           descrição: "Forro"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -26289,7 +26289,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-05"
-          é.bimbr.objeto: "Forro"
+          bimbr.objeto: "Forro"
           descrição: "Forro"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -26302,7 +26302,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-05"
-          é.bimbr.objeto: "Forro"
+          bimbr.objeto: "Forro"
           descrição: "Forro"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -26315,7 +26315,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-05"
-          é.bimbr.objeto: "Forro"
+          bimbr.objeto: "Forro"
           descrição: "Forro"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -26328,7 +26328,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-05"
-          é.bimbr.objeto: "Forro"
+          bimbr.objeto: "Forro"
           descrição: "Forro"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -26341,7 +26341,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-05"
-          é.bimbr.objeto: "Forro"
+          bimbr.objeto: "Forro"
           descrição: "Forro"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "CodigoEAP"
@@ -26354,7 +26354,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-05"
-          é.bimbr.objeto: "Forro"
+          bimbr.objeto: "Forro"
           descrição: "Forro"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "StatusExecucao"
@@ -26367,7 +26367,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-05"
-          é.bimbr.objeto: "Forro"
+          bimbr.objeto: "Forro"
           descrição: "Forro"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "DataConclusao"
@@ -26380,7 +26380,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-05"
-          é.bimbr.objeto: "Forro"
+          bimbr.objeto: "Forro"
           descrição: "Forro"
           ifc.pset: "Pset_CoveringCommon"
           ids.item: "Finish"
@@ -26393,7 +26393,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-05"
-          é.bimbr.objeto: "Forro"
+          bimbr.objeto: "Forro"
           descrição: "Forro"
           ifc.qto: "Qto_CoveringBaseQuantities"
           ids.item: "NetArea"
@@ -26406,7 +26406,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-05"
-          é.bimbr.objeto: "Forro"
+          bimbr.objeto: "Forro"
           descrição: "Forro"
           geometria: "(geometria)"
           ids.item: "E·3D·A"
@@ -26419,7 +26419,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-06"
-          é.bimbr.objeto: "Revestimento de parede"
+          bimbr.objeto: "Revestimento de parede"
           descrição: "Revestimento de parede"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -26432,7 +26432,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-06"
-          é.bimbr.objeto: "Revestimento de parede"
+          bimbr.objeto: "Revestimento de parede"
           descrição: "Revestimento de parede"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -26445,7 +26445,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-06"
-          é.bimbr.objeto: "Revestimento de parede"
+          bimbr.objeto: "Revestimento de parede"
           descrição: "Revestimento de parede"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -26458,7 +26458,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-06"
-          é.bimbr.objeto: "Revestimento de parede"
+          bimbr.objeto: "Revestimento de parede"
           descrição: "Revestimento de parede"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -26471,7 +26471,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-06"
-          é.bimbr.objeto: "Revestimento de parede"
+          bimbr.objeto: "Revestimento de parede"
           descrição: "Revestimento de parede"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -26484,7 +26484,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-06"
-          é.bimbr.objeto: "Revestimento de parede"
+          bimbr.objeto: "Revestimento de parede"
           descrição: "Revestimento de parede"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "CodigoEAP"
@@ -26497,7 +26497,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-06"
-          é.bimbr.objeto: "Revestimento de parede"
+          bimbr.objeto: "Revestimento de parede"
           descrição: "Revestimento de parede"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "StatusExecucao"
@@ -26510,7 +26510,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-06"
-          é.bimbr.objeto: "Revestimento de parede"
+          bimbr.objeto: "Revestimento de parede"
           descrição: "Revestimento de parede"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "DataConclusao"
@@ -26523,7 +26523,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-06"
-          é.bimbr.objeto: "Revestimento de parede"
+          bimbr.objeto: "Revestimento de parede"
           descrição: "Revestimento de parede"
           ifc.pset: "Pset_CoveringCommon"
           ids.item: "Finish"
@@ -26536,7 +26536,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-06"
-          é.bimbr.objeto: "Revestimento de parede"
+          bimbr.objeto: "Revestimento de parede"
           descrição: "Revestimento de parede"
           ifc.qto: "Qto_CoveringBaseQuantities"
           ids.item: "NetArea"
@@ -26549,7 +26549,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-06"
-          é.bimbr.objeto: "Revestimento de parede"
+          bimbr.objeto: "Revestimento de parede"
           descrição: "Revestimento de parede"
           geometria: "(geometria)"
           ids.item: "E·3D·A"
@@ -26562,7 +26562,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-07"
-          é.bimbr.objeto: "Cobertura / telhado"
+          bimbr.objeto: "Cobertura / telhado"
           descrição: "Cobertura / telhado"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -26575,7 +26575,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-07"
-          é.bimbr.objeto: "Cobertura / telhado"
+          bimbr.objeto: "Cobertura / telhado"
           descrição: "Cobertura / telhado"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -26588,7 +26588,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-07"
-          é.bimbr.objeto: "Cobertura / telhado"
+          bimbr.objeto: "Cobertura / telhado"
           descrição: "Cobertura / telhado"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -26601,7 +26601,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-07"
-          é.bimbr.objeto: "Cobertura / telhado"
+          bimbr.objeto: "Cobertura / telhado"
           descrição: "Cobertura / telhado"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -26614,7 +26614,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-07"
-          é.bimbr.objeto: "Cobertura / telhado"
+          bimbr.objeto: "Cobertura / telhado"
           descrição: "Cobertura / telhado"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -26627,7 +26627,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-07"
-          é.bimbr.objeto: "Cobertura / telhado"
+          bimbr.objeto: "Cobertura / telhado"
           descrição: "Cobertura / telhado"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "CodigoEAP"
@@ -26640,7 +26640,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-07"
-          é.bimbr.objeto: "Cobertura / telhado"
+          bimbr.objeto: "Cobertura / telhado"
           descrição: "Cobertura / telhado"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "StatusExecucao"
@@ -26653,7 +26653,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-07"
-          é.bimbr.objeto: "Cobertura / telhado"
+          bimbr.objeto: "Cobertura / telhado"
           descrição: "Cobertura / telhado"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "DataConclusao"
@@ -26666,7 +26666,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-07"
-          é.bimbr.objeto: "Cobertura / telhado"
+          bimbr.objeto: "Cobertura / telhado"
           descrição: "Cobertura / telhado"
           ifc.pset: "Pset_RoofCommon"
           ids.item: "IsExternal"
@@ -26679,7 +26679,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-07"
-          é.bimbr.objeto: "Cobertura / telhado"
+          bimbr.objeto: "Cobertura / telhado"
           descrição: "Cobertura / telhado"
           ifc.qto: "Qto_RoofBaseQuantities"
           ids.item: "ProjectedArea"
@@ -26692,7 +26692,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-07"
-          é.bimbr.objeto: "Cobertura / telhado"
+          bimbr.objeto: "Cobertura / telhado"
           descrição: "Cobertura / telhado"
           ifc.qto: "Qto_RoofBaseQuantities"
           ids.item: "NetArea"
@@ -26705,7 +26705,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-07"
-          é.bimbr.objeto: "Cobertura / telhado"
+          bimbr.objeto: "Cobertura / telhado"
           descrição: "Cobertura / telhado"
           geometria: "(geometria)"
           ids.item: "E·3D·A"
@@ -26718,7 +26718,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-08"
-          é.bimbr.objeto: "Escada"
+          bimbr.objeto: "Escada"
           descrição: "Escada"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -26731,7 +26731,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-08"
-          é.bimbr.objeto: "Escada"
+          bimbr.objeto: "Escada"
           descrição: "Escada"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -26744,7 +26744,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-08"
-          é.bimbr.objeto: "Escada"
+          bimbr.objeto: "Escada"
           descrição: "Escada"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -26757,7 +26757,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-08"
-          é.bimbr.objeto: "Escada"
+          bimbr.objeto: "Escada"
           descrição: "Escada"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -26770,7 +26770,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-08"
-          é.bimbr.objeto: "Escada"
+          bimbr.objeto: "Escada"
           descrição: "Escada"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -26783,7 +26783,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-08"
-          é.bimbr.objeto: "Escada"
+          bimbr.objeto: "Escada"
           descrição: "Escada"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "CodigoEAP"
@@ -26796,7 +26796,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-08"
-          é.bimbr.objeto: "Escada"
+          bimbr.objeto: "Escada"
           descrição: "Escada"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "StatusExecucao"
@@ -26809,7 +26809,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-08"
-          é.bimbr.objeto: "Escada"
+          bimbr.objeto: "Escada"
           descrição: "Escada"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "DataConclusao"
@@ -26822,7 +26822,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-08"
-          é.bimbr.objeto: "Escada"
+          bimbr.objeto: "Escada"
           descrição: "Escada"
           ifc.pset: "Pset_StairCommon"
           ids.item: "NumberOfRiser"
@@ -26835,7 +26835,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-08"
-          é.bimbr.objeto: "Escada"
+          bimbr.objeto: "Escada"
           descrição: "Escada"
           ifc.pset: "Pset_StairCommon"
           ids.item: "RiserHeight"
@@ -26848,7 +26848,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-08"
-          é.bimbr.objeto: "Escada"
+          bimbr.objeto: "Escada"
           descrição: "Escada"
           ifc.pset: "Pset_StairCommon"
           ids.item: "TreadLength"
@@ -26861,7 +26861,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-08"
-          é.bimbr.objeto: "Escada"
+          bimbr.objeto: "Escada"
           descrição: "Escada"
           ifc.pset: "Pset_StairCommon"
           ids.item: "FireExit"
@@ -26874,7 +26874,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-08"
-          é.bimbr.objeto: "Escada"
+          bimbr.objeto: "Escada"
           descrição: "Escada"
           ifc.pset: "Pset_StairCommon"
           ids.item: "HandicapAccessible"
@@ -26887,7 +26887,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-08"
-          é.bimbr.objeto: "Escada"
+          bimbr.objeto: "Escada"
           descrição: "Escada"
           geometria: "(geometria)"
           ids.item: "E·3D·A"
@@ -26900,7 +26900,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-09"
-          é.bimbr.objeto: "Rampa"
+          bimbr.objeto: "Rampa"
           descrição: "Rampa"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -26913,7 +26913,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-09"
-          é.bimbr.objeto: "Rampa"
+          bimbr.objeto: "Rampa"
           descrição: "Rampa"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -26926,7 +26926,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-09"
-          é.bimbr.objeto: "Rampa"
+          bimbr.objeto: "Rampa"
           descrição: "Rampa"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -26939,7 +26939,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-09"
-          é.bimbr.objeto: "Rampa"
+          bimbr.objeto: "Rampa"
           descrição: "Rampa"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -26952,7 +26952,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-09"
-          é.bimbr.objeto: "Rampa"
+          bimbr.objeto: "Rampa"
           descrição: "Rampa"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -26965,7 +26965,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-09"
-          é.bimbr.objeto: "Rampa"
+          bimbr.objeto: "Rampa"
           descrição: "Rampa"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "CodigoEAP"
@@ -26978,7 +26978,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-09"
-          é.bimbr.objeto: "Rampa"
+          bimbr.objeto: "Rampa"
           descrição: "Rampa"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "StatusExecucao"
@@ -26991,7 +26991,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-09"
-          é.bimbr.objeto: "Rampa"
+          bimbr.objeto: "Rampa"
           descrição: "Rampa"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "DataConclusao"
@@ -27004,7 +27004,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-09"
-          é.bimbr.objeto: "Rampa"
+          bimbr.objeto: "Rampa"
           descrição: "Rampa"
           ifc.pset: "Pset_RampCommon"
           ids.item: "RequiredSlope"
@@ -27017,7 +27017,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-09"
-          é.bimbr.objeto: "Rampa"
+          bimbr.objeto: "Rampa"
           descrição: "Rampa"
           ifc.pset: "Pset_RampCommon"
           ids.item: "HandicapAccessible"
@@ -27030,7 +27030,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-09"
-          é.bimbr.objeto: "Rampa"
+          bimbr.objeto: "Rampa"
           descrição: "Rampa"
           geometria: "(geometria)"
           ids.item: "E·3D·A"
@@ -27043,7 +27043,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-10"
-          é.bimbr.objeto: "Guarda-corpo / corrimão"
+          bimbr.objeto: "Guarda-corpo / corrimão"
           descrição: "Guarda-corpo / corrimão"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -27056,7 +27056,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-10"
-          é.bimbr.objeto: "Guarda-corpo / corrimão"
+          bimbr.objeto: "Guarda-corpo / corrimão"
           descrição: "Guarda-corpo / corrimão"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -27069,7 +27069,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-10"
-          é.bimbr.objeto: "Guarda-corpo / corrimão"
+          bimbr.objeto: "Guarda-corpo / corrimão"
           descrição: "Guarda-corpo / corrimão"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -27082,7 +27082,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-10"
-          é.bimbr.objeto: "Guarda-corpo / corrimão"
+          bimbr.objeto: "Guarda-corpo / corrimão"
           descrição: "Guarda-corpo / corrimão"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -27095,7 +27095,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-10"
-          é.bimbr.objeto: "Guarda-corpo / corrimão"
+          bimbr.objeto: "Guarda-corpo / corrimão"
           descrição: "Guarda-corpo / corrimão"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -27108,7 +27108,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-10"
-          é.bimbr.objeto: "Guarda-corpo / corrimão"
+          bimbr.objeto: "Guarda-corpo / corrimão"
           descrição: "Guarda-corpo / corrimão"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "CodigoEAP"
@@ -27121,7 +27121,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-10"
-          é.bimbr.objeto: "Guarda-corpo / corrimão"
+          bimbr.objeto: "Guarda-corpo / corrimão"
           descrição: "Guarda-corpo / corrimão"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "StatusExecucao"
@@ -27134,7 +27134,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-10"
-          é.bimbr.objeto: "Guarda-corpo / corrimão"
+          bimbr.objeto: "Guarda-corpo / corrimão"
           descrição: "Guarda-corpo / corrimão"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "DataConclusao"
@@ -27147,7 +27147,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-10"
-          é.bimbr.objeto: "Guarda-corpo / corrimão"
+          bimbr.objeto: "Guarda-corpo / corrimão"
           descrição: "Guarda-corpo / corrimão"
           ifc.pset: "Pset_RailingCommon"
           ids.item: "Height"
@@ -27160,7 +27160,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-10"
-          é.bimbr.objeto: "Guarda-corpo / corrimão"
+          bimbr.objeto: "Guarda-corpo / corrimão"
           descrição: "Guarda-corpo / corrimão"
           ifc.qto: "Qto_RailingBaseQuantities"
           ids.item: "Length"
@@ -27173,7 +27173,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-10"
-          é.bimbr.objeto: "Guarda-corpo / corrimão"
+          bimbr.objeto: "Guarda-corpo / corrimão"
           descrição: "Guarda-corpo / corrimão"
           geometria: "(geometria)"
           ids.item: "E·3D·A"
@@ -27186,7 +27186,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-11"
-          é.bimbr.objeto: "Aparelho sanitário"
+          bimbr.objeto: "Aparelho sanitário"
           descrição: "Aparelho sanitário"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -27199,7 +27199,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-11"
-          é.bimbr.objeto: "Aparelho sanitário"
+          bimbr.objeto: "Aparelho sanitário"
           descrição: "Aparelho sanitário"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -27212,7 +27212,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-11"
-          é.bimbr.objeto: "Aparelho sanitário"
+          bimbr.objeto: "Aparelho sanitário"
           descrição: "Aparelho sanitário"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -27225,7 +27225,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-11"
-          é.bimbr.objeto: "Aparelho sanitário"
+          bimbr.objeto: "Aparelho sanitário"
           descrição: "Aparelho sanitário"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -27238,7 +27238,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-11"
-          é.bimbr.objeto: "Aparelho sanitário"
+          bimbr.objeto: "Aparelho sanitário"
           descrição: "Aparelho sanitário"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -27251,7 +27251,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-11"
-          é.bimbr.objeto: "Aparelho sanitário"
+          bimbr.objeto: "Aparelho sanitário"
           descrição: "Aparelho sanitário"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "CodigoEAP"
@@ -27264,7 +27264,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-11"
-          é.bimbr.objeto: "Aparelho sanitário"
+          bimbr.objeto: "Aparelho sanitário"
           descrição: "Aparelho sanitário"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "StatusExecucao"
@@ -27277,7 +27277,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-11"
-          é.bimbr.objeto: "Aparelho sanitário"
+          bimbr.objeto: "Aparelho sanitário"
           descrição: "Aparelho sanitário"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "DataConclusao"
@@ -27290,7 +27290,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-11"
-          é.bimbr.objeto: "Aparelho sanitário"
+          bimbr.objeto: "Aparelho sanitário"
           descrição: "Aparelho sanitário"
           tipo: "(tipo)"
           ids.item: "IfcSanitaryTerminalType — Name do tipo"
@@ -27303,7 +27303,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "A-11"
-          é.bimbr.objeto: "Aparelho sanitário"
+          bimbr.objeto: "Aparelho sanitário"
           descrição: "Aparelho sanitário"
           geometria: "(geometria)"
           ids.item: "E·3D·A"
@@ -27316,7 +27316,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-01"
-          é.bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
+          bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
           descrição: "Fundação direta (sapata, bloco, radier)"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -27329,7 +27329,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-01"
-          é.bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
+          bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
           descrição: "Fundação direta (sapata, bloco, radier)"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -27342,7 +27342,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-01"
-          é.bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
+          bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
           descrição: "Fundação direta (sapata, bloco, radier)"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -27355,7 +27355,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-01"
-          é.bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
+          bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
           descrição: "Fundação direta (sapata, bloco, radier)"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -27368,7 +27368,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-01"
-          é.bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
+          bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
           descrição: "Fundação direta (sapata, bloco, radier)"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -27381,7 +27381,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-01"
-          é.bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
+          bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
           descrição: "Fundação direta (sapata, bloco, radier)"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "CodigoEAP"
@@ -27394,7 +27394,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-01"
-          é.bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
+          bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
           descrição: "Fundação direta (sapata, bloco, radier)"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "StatusExecucao"
@@ -27407,7 +27407,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-01"
-          é.bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
+          bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
           descrição: "Fundação direta (sapata, bloco, radier)"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "DataConclusao"
@@ -27420,7 +27420,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-01"
-          é.bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
+          bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
           descrição: "Fundação direta (sapata, bloco, radier)"
           ifc.pset: "Pset_FootingCommon"
           ids.item: "LoadBearing"
@@ -27433,7 +27433,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-01"
-          é.bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
+          bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
           descrição: "Fundação direta (sapata, bloco, radier)"
           ifc.qto: "Qto_FootingBaseQuantities"
           ids.item: "GrossVolume"
@@ -27446,7 +27446,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-01"
-          é.bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
+          bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
           descrição: "Fundação direta (sapata, bloco, radier)"
           material: "(material)"
           ids.item: "IfcMaterial — classe do concreto"
@@ -27459,7 +27459,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-01"
-          é.bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
+          bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
           descrição: "Fundação direta (sapata, bloco, radier)"
           geometria: "(geometria)"
           ids.item: "E·3D·A"
@@ -27472,7 +27472,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-02"
-          é.bimbr.objeto: "Estaca"
+          bimbr.objeto: "Estaca"
           descrição: "Estaca"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -27485,7 +27485,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-02"
-          é.bimbr.objeto: "Estaca"
+          bimbr.objeto: "Estaca"
           descrição: "Estaca"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -27498,7 +27498,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-02"
-          é.bimbr.objeto: "Estaca"
+          bimbr.objeto: "Estaca"
           descrição: "Estaca"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -27511,7 +27511,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-02"
-          é.bimbr.objeto: "Estaca"
+          bimbr.objeto: "Estaca"
           descrição: "Estaca"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -27524,7 +27524,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-02"
-          é.bimbr.objeto: "Estaca"
+          bimbr.objeto: "Estaca"
           descrição: "Estaca"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -27537,7 +27537,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-02"
-          é.bimbr.objeto: "Estaca"
+          bimbr.objeto: "Estaca"
           descrição: "Estaca"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "CodigoEAP"
@@ -27550,7 +27550,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-02"
-          é.bimbr.objeto: "Estaca"
+          bimbr.objeto: "Estaca"
           descrição: "Estaca"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "StatusExecucao"
@@ -27563,7 +27563,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-02"
-          é.bimbr.objeto: "Estaca"
+          bimbr.objeto: "Estaca"
           descrição: "Estaca"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "DataConclusao"
@@ -27576,7 +27576,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-02"
-          é.bimbr.objeto: "Estaca"
+          bimbr.objeto: "Estaca"
           descrição: "Estaca"
           ifc.pset: "Pset_PileCommon"
           ids.item: "LoadBearing"
@@ -27589,7 +27589,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-02"
-          é.bimbr.objeto: "Estaca"
+          bimbr.objeto: "Estaca"
           descrição: "Estaca"
           ifc.qto: "Qto_PileBaseQuantities"
           ids.item: "Length"
@@ -27602,7 +27602,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-02"
-          é.bimbr.objeto: "Estaca"
+          bimbr.objeto: "Estaca"
           descrição: "Estaca"
           ifc.qto: "Qto_PileBaseQuantities"
           ids.item: "CrossSectionArea"
@@ -27615,7 +27615,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-02"
-          é.bimbr.objeto: "Estaca"
+          bimbr.objeto: "Estaca"
           descrição: "Estaca"
           geometria: "(geometria)"
           ids.item: "E·3D·A"
@@ -27628,7 +27628,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-03"
-          é.bimbr.objeto: "Pilar"
+          bimbr.objeto: "Pilar"
           descrição: "Pilar"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -27641,7 +27641,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-03"
-          é.bimbr.objeto: "Pilar"
+          bimbr.objeto: "Pilar"
           descrição: "Pilar"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -27654,7 +27654,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-03"
-          é.bimbr.objeto: "Pilar"
+          bimbr.objeto: "Pilar"
           descrição: "Pilar"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -27667,7 +27667,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-03"
-          é.bimbr.objeto: "Pilar"
+          bimbr.objeto: "Pilar"
           descrição: "Pilar"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -27680,7 +27680,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-03"
-          é.bimbr.objeto: "Pilar"
+          bimbr.objeto: "Pilar"
           descrição: "Pilar"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -27693,7 +27693,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-03"
-          é.bimbr.objeto: "Pilar"
+          bimbr.objeto: "Pilar"
           descrição: "Pilar"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "CodigoEAP"
@@ -27706,7 +27706,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-03"
-          é.bimbr.objeto: "Pilar"
+          bimbr.objeto: "Pilar"
           descrição: "Pilar"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "StatusExecucao"
@@ -27719,7 +27719,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-03"
-          é.bimbr.objeto: "Pilar"
+          bimbr.objeto: "Pilar"
           descrição: "Pilar"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "DataConclusao"
@@ -27732,7 +27732,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-03"
-          é.bimbr.objeto: "Pilar"
+          bimbr.objeto: "Pilar"
           descrição: "Pilar"
           ifc.pset: "Pset_ColumnCommon"
           ids.item: "LoadBearing"
@@ -27745,7 +27745,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-03"
-          é.bimbr.objeto: "Pilar"
+          bimbr.objeto: "Pilar"
           descrição: "Pilar"
           ifc.pset: "Pset_ColumnCommon"
           ids.item: "IsExternal"
@@ -27758,7 +27758,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-03"
-          é.bimbr.objeto: "Pilar"
+          bimbr.objeto: "Pilar"
           descrição: "Pilar"
           ifc.qto: "Qto_ColumnBaseQuantities"
           ids.item: "Length"
@@ -27771,7 +27771,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-03"
-          é.bimbr.objeto: "Pilar"
+          bimbr.objeto: "Pilar"
           descrição: "Pilar"
           ifc.qto: "Qto_ColumnBaseQuantities"
           ids.item: "CrossSectionArea"
@@ -27784,7 +27784,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-03"
-          é.bimbr.objeto: "Pilar"
+          bimbr.objeto: "Pilar"
           descrição: "Pilar"
           ifc.qto: "Qto_ColumnBaseQuantities"
           ids.item: "GrossVolume"
@@ -27797,7 +27797,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-03"
-          é.bimbr.objeto: "Pilar"
+          bimbr.objeto: "Pilar"
           descrição: "Pilar"
           material: "(material)"
           ids.item: "IfcMaterial — classe do concreto / aço"
@@ -27810,7 +27810,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-03"
-          é.bimbr.objeto: "Pilar"
+          bimbr.objeto: "Pilar"
           descrição: "Pilar"
           geometria: "(geometria)"
           ids.item: "E·3D·A"
@@ -27823,7 +27823,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-04"
-          é.bimbr.objeto: "Viga"
+          bimbr.objeto: "Viga"
           descrição: "Viga"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -27836,7 +27836,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-04"
-          é.bimbr.objeto: "Viga"
+          bimbr.objeto: "Viga"
           descrição: "Viga"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -27849,7 +27849,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-04"
-          é.bimbr.objeto: "Viga"
+          bimbr.objeto: "Viga"
           descrição: "Viga"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -27862,7 +27862,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-04"
-          é.bimbr.objeto: "Viga"
+          bimbr.objeto: "Viga"
           descrição: "Viga"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -27875,7 +27875,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-04"
-          é.bimbr.objeto: "Viga"
+          bimbr.objeto: "Viga"
           descrição: "Viga"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -27888,7 +27888,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-04"
-          é.bimbr.objeto: "Viga"
+          bimbr.objeto: "Viga"
           descrição: "Viga"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "CodigoEAP"
@@ -27901,7 +27901,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-04"
-          é.bimbr.objeto: "Viga"
+          bimbr.objeto: "Viga"
           descrição: "Viga"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "StatusExecucao"
@@ -27914,7 +27914,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-04"
-          é.bimbr.objeto: "Viga"
+          bimbr.objeto: "Viga"
           descrição: "Viga"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "DataConclusao"
@@ -27927,7 +27927,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-04"
-          é.bimbr.objeto: "Viga"
+          bimbr.objeto: "Viga"
           descrição: "Viga"
           ifc.pset: "Pset_BeamCommon"
           ids.item: "LoadBearing"
@@ -27940,7 +27940,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-04"
-          é.bimbr.objeto: "Viga"
+          bimbr.objeto: "Viga"
           descrição: "Viga"
           ifc.pset: "Pset_BeamCommon"
           ids.item: "Span"
@@ -27953,7 +27953,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-04"
-          é.bimbr.objeto: "Viga"
+          bimbr.objeto: "Viga"
           descrição: "Viga"
           ifc.qto: "Qto_BeamBaseQuantities"
           ids.item: "Length"
@@ -27966,7 +27966,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-04"
-          é.bimbr.objeto: "Viga"
+          bimbr.objeto: "Viga"
           descrição: "Viga"
           ifc.qto: "Qto_BeamBaseQuantities"
           ids.item: "CrossSectionArea"
@@ -27979,7 +27979,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-04"
-          é.bimbr.objeto: "Viga"
+          bimbr.objeto: "Viga"
           descrição: "Viga"
           ifc.qto: "Qto_BeamBaseQuantities"
           ids.item: "GrossVolume"
@@ -27992,7 +27992,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-04"
-          é.bimbr.objeto: "Viga"
+          bimbr.objeto: "Viga"
           descrição: "Viga"
           material: "(material)"
           ids.item: "IfcMaterial — classe do concreto / aço"
@@ -28005,7 +28005,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-04"
-          é.bimbr.objeto: "Viga"
+          bimbr.objeto: "Viga"
           descrição: "Viga"
           geometria: "(geometria)"
           ids.item: "E·3D·A"
@@ -28018,7 +28018,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-05"
-          é.bimbr.objeto: "Laje"
+          bimbr.objeto: "Laje"
           descrição: "Laje"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -28031,7 +28031,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-05"
-          é.bimbr.objeto: "Laje"
+          bimbr.objeto: "Laje"
           descrição: "Laje"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -28044,7 +28044,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-05"
-          é.bimbr.objeto: "Laje"
+          bimbr.objeto: "Laje"
           descrição: "Laje"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -28057,7 +28057,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-05"
-          é.bimbr.objeto: "Laje"
+          bimbr.objeto: "Laje"
           descrição: "Laje"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -28070,7 +28070,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-05"
-          é.bimbr.objeto: "Laje"
+          bimbr.objeto: "Laje"
           descrição: "Laje"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -28083,7 +28083,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-05"
-          é.bimbr.objeto: "Laje"
+          bimbr.objeto: "Laje"
           descrição: "Laje"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "CodigoEAP"
@@ -28096,7 +28096,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-05"
-          é.bimbr.objeto: "Laje"
+          bimbr.objeto: "Laje"
           descrição: "Laje"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "StatusExecucao"
@@ -28109,7 +28109,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-05"
-          é.bimbr.objeto: "Laje"
+          bimbr.objeto: "Laje"
           descrição: "Laje"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "DataConclusao"
@@ -28122,7 +28122,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-05"
-          é.bimbr.objeto: "Laje"
+          bimbr.objeto: "Laje"
           descrição: "Laje"
           ifc.pset: "Pset_SlabCommon"
           ids.item: "LoadBearing"
@@ -28135,7 +28135,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-05"
-          é.bimbr.objeto: "Laje"
+          bimbr.objeto: "Laje"
           descrição: "Laje"
           ifc.pset: "Pset_SlabCommon"
           ids.item: "IsExternal"
@@ -28148,7 +28148,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-05"
-          é.bimbr.objeto: "Laje"
+          bimbr.objeto: "Laje"
           descrição: "Laje"
           ifc.qto: "Qto_SlabBaseQuantities"
           ids.item: "NetArea"
@@ -28161,7 +28161,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-05"
-          é.bimbr.objeto: "Laje"
+          bimbr.objeto: "Laje"
           descrição: "Laje"
           ifc.qto: "Qto_SlabBaseQuantities"
           ids.item: "Depth"
@@ -28174,7 +28174,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-05"
-          é.bimbr.objeto: "Laje"
+          bimbr.objeto: "Laje"
           descrição: "Laje"
           ifc.qto: "Qto_SlabBaseQuantities"
           ids.item: "GrossVolume"
@@ -28187,7 +28187,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-05"
-          é.bimbr.objeto: "Laje"
+          bimbr.objeto: "Laje"
           descrição: "Laje"
           material: "(material)"
           ids.item: "IfcMaterial — classe do concreto"
@@ -28200,7 +28200,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-05"
-          é.bimbr.objeto: "Laje"
+          bimbr.objeto: "Laje"
           descrição: "Laje"
           geometria: "(geometria)"
           ids.item: "E·3D·A"
@@ -28213,7 +28213,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-06"
-          é.bimbr.objeto: "Parede estrutural"
+          bimbr.objeto: "Parede estrutural"
           descrição: "Parede estrutural"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -28226,7 +28226,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-06"
-          é.bimbr.objeto: "Parede estrutural"
+          bimbr.objeto: "Parede estrutural"
           descrição: "Parede estrutural"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -28239,7 +28239,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-06"
-          é.bimbr.objeto: "Parede estrutural"
+          bimbr.objeto: "Parede estrutural"
           descrição: "Parede estrutural"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -28252,7 +28252,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-06"
-          é.bimbr.objeto: "Parede estrutural"
+          bimbr.objeto: "Parede estrutural"
           descrição: "Parede estrutural"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -28265,7 +28265,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-06"
-          é.bimbr.objeto: "Parede estrutural"
+          bimbr.objeto: "Parede estrutural"
           descrição: "Parede estrutural"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -28278,7 +28278,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-06"
-          é.bimbr.objeto: "Parede estrutural"
+          bimbr.objeto: "Parede estrutural"
           descrição: "Parede estrutural"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "CodigoEAP"
@@ -28291,7 +28291,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-06"
-          é.bimbr.objeto: "Parede estrutural"
+          bimbr.objeto: "Parede estrutural"
           descrição: "Parede estrutural"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "StatusExecucao"
@@ -28304,7 +28304,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-06"
-          é.bimbr.objeto: "Parede estrutural"
+          bimbr.objeto: "Parede estrutural"
           descrição: "Parede estrutural"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "DataConclusao"
@@ -28317,7 +28317,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-06"
-          é.bimbr.objeto: "Parede estrutural"
+          bimbr.objeto: "Parede estrutural"
           descrição: "Parede estrutural"
           ifc.pset: "Pset_WallCommon"
           ids.item: "LoadBearing"
@@ -28330,7 +28330,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-06"
-          é.bimbr.objeto: "Parede estrutural"
+          bimbr.objeto: "Parede estrutural"
           descrição: "Parede estrutural"
           ifc.qto: "Qto_WallBaseQuantities"
           ids.item: "NetVolume"
@@ -28343,7 +28343,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-06"
-          é.bimbr.objeto: "Parede estrutural"
+          bimbr.objeto: "Parede estrutural"
           descrição: "Parede estrutural"
           material: "(material)"
           ids.item: "IfcMaterial — classe do concreto / bloco estrutural"
@@ -28356,7 +28356,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-06"
-          é.bimbr.objeto: "Parede estrutural"
+          bimbr.objeto: "Parede estrutural"
           descrição: "Parede estrutural"
           geometria: "(geometria)"
           ids.item: "E·3D·A"
@@ -28369,7 +28369,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-07"
-          é.bimbr.objeto: "Armadura"
+          bimbr.objeto: "Armadura"
           descrição: "Armadura"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -28382,7 +28382,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-07"
-          é.bimbr.objeto: "Armadura"
+          bimbr.objeto: "Armadura"
           descrição: "Armadura"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -28395,7 +28395,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-07"
-          é.bimbr.objeto: "Armadura"
+          bimbr.objeto: "Armadura"
           descrição: "Armadura"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -28408,7 +28408,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-07"
-          é.bimbr.objeto: "Armadura"
+          bimbr.objeto: "Armadura"
           descrição: "Armadura"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -28421,7 +28421,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-07"
-          é.bimbr.objeto: "Armadura"
+          bimbr.objeto: "Armadura"
           descrição: "Armadura"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -28434,7 +28434,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-07"
-          é.bimbr.objeto: "Armadura"
+          bimbr.objeto: "Armadura"
           descrição: "Armadura"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "CodigoEAP"
@@ -28447,7 +28447,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-07"
-          é.bimbr.objeto: "Armadura"
+          bimbr.objeto: "Armadura"
           descrição: "Armadura"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "StatusExecucao"
@@ -28460,7 +28460,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-07"
-          é.bimbr.objeto: "Armadura"
+          bimbr.objeto: "Armadura"
           descrição: "Armadura"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "DataConclusao"
@@ -28473,7 +28473,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-07"
-          é.bimbr.objeto: "Armadura"
+          bimbr.objeto: "Armadura"
           descrição: "Armadura"
           ifc.atributo: "(atributo)"
           ids.item: "NominalDiameter"
@@ -28486,7 +28486,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "E-07"
-          é.bimbr.objeto: "Armadura"
+          bimbr.objeto: "Armadura"
           descrição: "Armadura"
           geometria: "(geometria)"
           ids.item: "E·3D·A"
@@ -28499,7 +28499,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-01"
-          é.bimbr.objeto: "Tubulação de água"
+          bimbr.objeto: "Tubulação de água"
           descrição: "Tubulação de água"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -28512,7 +28512,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-01"
-          é.bimbr.objeto: "Tubulação de água"
+          bimbr.objeto: "Tubulação de água"
           descrição: "Tubulação de água"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -28525,7 +28525,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-01"
-          é.bimbr.objeto: "Tubulação de água"
+          bimbr.objeto: "Tubulação de água"
           descrição: "Tubulação de água"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -28538,7 +28538,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-01"
-          é.bimbr.objeto: "Tubulação de água"
+          bimbr.objeto: "Tubulação de água"
           descrição: "Tubulação de água"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -28551,7 +28551,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-01"
-          é.bimbr.objeto: "Tubulação de água"
+          bimbr.objeto: "Tubulação de água"
           descrição: "Tubulação de água"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -28564,7 +28564,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-01"
-          é.bimbr.objeto: "Tubulação de água"
+          bimbr.objeto: "Tubulação de água"
           descrição: "Tubulação de água"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "CodigoEAP"
@@ -28577,7 +28577,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-01"
-          é.bimbr.objeto: "Tubulação de água"
+          bimbr.objeto: "Tubulação de água"
           descrição: "Tubulação de água"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "StatusExecucao"
@@ -28590,7 +28590,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-01"
-          é.bimbr.objeto: "Tubulação de água"
+          bimbr.objeto: "Tubulação de água"
           descrição: "Tubulação de água"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "DataConclusao"
@@ -28603,7 +28603,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-01"
-          é.bimbr.objeto: "Tubulação de água"
+          bimbr.objeto: "Tubulação de água"
           descrição: "Tubulação de água"
           ifc.pset: "Pset_PipeSegmentTypeCommon"
           ids.item: "NominalDiameter"
@@ -28616,7 +28616,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-01"
-          é.bimbr.objeto: "Tubulação de água"
+          bimbr.objeto: "Tubulação de água"
           descrição: "Tubulação de água"
           ifc.qto: "Qto_PipeSegmentBaseQuantities"
           ids.item: "Length"
@@ -28629,7 +28629,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-01"
-          é.bimbr.objeto: "Tubulação de água"
+          bimbr.objeto: "Tubulação de água"
           descrição: "Tubulação de água"
           material: "(material)"
           ids.item: "IfcMaterial"
@@ -28642,7 +28642,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-01"
-          é.bimbr.objeto: "Tubulação de água"
+          bimbr.objeto: "Tubulação de água"
           descrição: "Tubulação de água"
           sistema: "(sistema)"
           ids.item: "IfcSystem / IfcDistributionSystem — pertencimento"
@@ -28655,7 +28655,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-01"
-          é.bimbr.objeto: "Tubulação de água"
+          bimbr.objeto: "Tubulação de água"
           descrição: "Tubulação de água"
           geometria: "(geometria)"
           ids.item: "E·3D·A"
@@ -28668,7 +28668,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-02"
-          é.bimbr.objeto: "Conexão hidráulica"
+          bimbr.objeto: "Conexão hidráulica"
           descrição: "Conexão hidráulica"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -28681,7 +28681,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-02"
-          é.bimbr.objeto: "Conexão hidráulica"
+          bimbr.objeto: "Conexão hidráulica"
           descrição: "Conexão hidráulica"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -28694,7 +28694,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-02"
-          é.bimbr.objeto: "Conexão hidráulica"
+          bimbr.objeto: "Conexão hidráulica"
           descrição: "Conexão hidráulica"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -28707,7 +28707,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-02"
-          é.bimbr.objeto: "Conexão hidráulica"
+          bimbr.objeto: "Conexão hidráulica"
           descrição: "Conexão hidráulica"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -28720,7 +28720,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-02"
-          é.bimbr.objeto: "Conexão hidráulica"
+          bimbr.objeto: "Conexão hidráulica"
           descrição: "Conexão hidráulica"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -28733,7 +28733,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-02"
-          é.bimbr.objeto: "Conexão hidráulica"
+          bimbr.objeto: "Conexão hidráulica"
           descrição: "Conexão hidráulica"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "CodigoEAP"
@@ -28746,7 +28746,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-02"
-          é.bimbr.objeto: "Conexão hidráulica"
+          bimbr.objeto: "Conexão hidráulica"
           descrição: "Conexão hidráulica"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "StatusExecucao"
@@ -28759,7 +28759,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-02"
-          é.bimbr.objeto: "Conexão hidráulica"
+          bimbr.objeto: "Conexão hidráulica"
           descrição: "Conexão hidráulica"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "DataConclusao"
@@ -28772,7 +28772,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-02"
-          é.bimbr.objeto: "Conexão hidráulica"
+          bimbr.objeto: "Conexão hidráulica"
           descrição: "Conexão hidráulica"
           tipo: "(tipo)"
           ids.item: "IfcPipeFittingType — Name do tipo (diâmetro nominal no nome do tipo)"
@@ -28785,7 +28785,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-02"
-          é.bimbr.objeto: "Conexão hidráulica"
+          bimbr.objeto: "Conexão hidráulica"
           descrição: "Conexão hidráulica"
           geometria: "(geometria)"
           ids.item: "E·3D·A"
@@ -28798,7 +28798,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-03"
-          é.bimbr.objeto: "Registro / válvula"
+          bimbr.objeto: "Registro / válvula"
           descrição: "Registro / válvula"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -28811,7 +28811,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-03"
-          é.bimbr.objeto: "Registro / válvula"
+          bimbr.objeto: "Registro / válvula"
           descrição: "Registro / válvula"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -28824,7 +28824,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-03"
-          é.bimbr.objeto: "Registro / válvula"
+          bimbr.objeto: "Registro / válvula"
           descrição: "Registro / válvula"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -28837,7 +28837,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-03"
-          é.bimbr.objeto: "Registro / válvula"
+          bimbr.objeto: "Registro / válvula"
           descrição: "Registro / válvula"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -28850,7 +28850,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-03"
-          é.bimbr.objeto: "Registro / válvula"
+          bimbr.objeto: "Registro / válvula"
           descrição: "Registro / válvula"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -28863,7 +28863,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-03"
-          é.bimbr.objeto: "Registro / válvula"
+          bimbr.objeto: "Registro / válvula"
           descrição: "Registro / válvula"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "CodigoEAP"
@@ -28876,7 +28876,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-03"
-          é.bimbr.objeto: "Registro / válvula"
+          bimbr.objeto: "Registro / válvula"
           descrição: "Registro / válvula"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "StatusExecucao"
@@ -28889,7 +28889,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-03"
-          é.bimbr.objeto: "Registro / válvula"
+          bimbr.objeto: "Registro / válvula"
           descrição: "Registro / válvula"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "DataConclusao"
@@ -28902,7 +28902,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-03"
-          é.bimbr.objeto: "Registro / válvula"
+          bimbr.objeto: "Registro / válvula"
           descrição: "Registro / válvula"
           ifc.pset: "Pset_ValveTypeCommon"
           ids.item: "Size"
@@ -28915,7 +28915,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-03"
-          é.bimbr.objeto: "Registro / válvula"
+          bimbr.objeto: "Registro / válvula"
           descrição: "Registro / válvula"
           geometria: "(geometria)"
           ids.item: "E·3D·A"
@@ -28928,7 +28928,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-04"
-          é.bimbr.objeto: "Reservatório"
+          bimbr.objeto: "Reservatório"
           descrição: "Reservatório"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -28941,7 +28941,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-04"
-          é.bimbr.objeto: "Reservatório"
+          bimbr.objeto: "Reservatório"
           descrição: "Reservatório"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -28954,7 +28954,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-04"
-          é.bimbr.objeto: "Reservatório"
+          bimbr.objeto: "Reservatório"
           descrição: "Reservatório"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -28967,7 +28967,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-04"
-          é.bimbr.objeto: "Reservatório"
+          bimbr.objeto: "Reservatório"
           descrição: "Reservatório"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -28980,7 +28980,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-04"
-          é.bimbr.objeto: "Reservatório"
+          bimbr.objeto: "Reservatório"
           descrição: "Reservatório"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -28993,7 +28993,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-04"
-          é.bimbr.objeto: "Reservatório"
+          bimbr.objeto: "Reservatório"
           descrição: "Reservatório"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "CodigoEAP"
@@ -29006,7 +29006,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-04"
-          é.bimbr.objeto: "Reservatório"
+          bimbr.objeto: "Reservatório"
           descrição: "Reservatório"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "StatusExecucao"
@@ -29019,7 +29019,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-04"
-          é.bimbr.objeto: "Reservatório"
+          bimbr.objeto: "Reservatório"
           descrição: "Reservatório"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "DataConclusao"
@@ -29032,7 +29032,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-04"
-          é.bimbr.objeto: "Reservatório"
+          bimbr.objeto: "Reservatório"
           descrição: "Reservatório"
           ifc.pset: "Pset_TankTypeCommon"
           ids.item: "NominalCapacity"
@@ -29045,7 +29045,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-04"
-          é.bimbr.objeto: "Reservatório"
+          bimbr.objeto: "Reservatório"
           descrição: "Reservatório"
           geometria: "(geometria)"
           ids.item: "E·3D·A"
@@ -29058,7 +29058,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-05"
-          é.bimbr.objeto: "Tubulação de esgoto / pluvial"
+          bimbr.objeto: "Tubulação de esgoto / pluvial"
           descrição: "Tubulação de esgoto / pluvial"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -29071,7 +29071,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-05"
-          é.bimbr.objeto: "Tubulação de esgoto / pluvial"
+          bimbr.objeto: "Tubulação de esgoto / pluvial"
           descrição: "Tubulação de esgoto / pluvial"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -29084,7 +29084,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-05"
-          é.bimbr.objeto: "Tubulação de esgoto / pluvial"
+          bimbr.objeto: "Tubulação de esgoto / pluvial"
           descrição: "Tubulação de esgoto / pluvial"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -29097,7 +29097,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-05"
-          é.bimbr.objeto: "Tubulação de esgoto / pluvial"
+          bimbr.objeto: "Tubulação de esgoto / pluvial"
           descrição: "Tubulação de esgoto / pluvial"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -29110,7 +29110,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-05"
-          é.bimbr.objeto: "Tubulação de esgoto / pluvial"
+          bimbr.objeto: "Tubulação de esgoto / pluvial"
           descrição: "Tubulação de esgoto / pluvial"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -29123,7 +29123,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-05"
-          é.bimbr.objeto: "Tubulação de esgoto / pluvial"
+          bimbr.objeto: "Tubulação de esgoto / pluvial"
           descrição: "Tubulação de esgoto / pluvial"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "CodigoEAP"
@@ -29136,7 +29136,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-05"
-          é.bimbr.objeto: "Tubulação de esgoto / pluvial"
+          bimbr.objeto: "Tubulação de esgoto / pluvial"
           descrição: "Tubulação de esgoto / pluvial"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "StatusExecucao"
@@ -29149,7 +29149,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-05"
-          é.bimbr.objeto: "Tubulação de esgoto / pluvial"
+          bimbr.objeto: "Tubulação de esgoto / pluvial"
           descrição: "Tubulação de esgoto / pluvial"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "DataConclusao"
@@ -29162,7 +29162,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-05"
-          é.bimbr.objeto: "Tubulação de esgoto / pluvial"
+          bimbr.objeto: "Tubulação de esgoto / pluvial"
           descrição: "Tubulação de esgoto / pluvial"
           ifc.pset: "Pset_PipeSegmentTypeCommon"
           ids.item: "NominalDiameter"
@@ -29175,7 +29175,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-05"
-          é.bimbr.objeto: "Tubulação de esgoto / pluvial"
+          bimbr.objeto: "Tubulação de esgoto / pluvial"
           descrição: "Tubulação de esgoto / pluvial"
           ifc.qto: "Qto_PipeSegmentBaseQuantities"
           ids.item: "Length"
@@ -29188,7 +29188,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-05"
-          é.bimbr.objeto: "Tubulação de esgoto / pluvial"
+          bimbr.objeto: "Tubulação de esgoto / pluvial"
           descrição: "Tubulação de esgoto / pluvial"
           sistema: "(sistema)"
           ids.item: "IfcDistributionSystem — esgoto, ventilação, pluvial"
@@ -29201,7 +29201,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-05"
-          é.bimbr.objeto: "Tubulação de esgoto / pluvial"
+          bimbr.objeto: "Tubulação de esgoto / pluvial"
           descrição: "Tubulação de esgoto / pluvial"
           geometria: "(geometria)"
           ids.item: "E·3D·A"
@@ -29214,7 +29214,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-06"
-          é.bimbr.objeto: "Caixa de inspeção / gordura / passagem"
+          bimbr.objeto: "Caixa de inspeção / gordura / passagem"
           descrição: "Caixa de inspeção / gordura / passagem"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -29227,7 +29227,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-06"
-          é.bimbr.objeto: "Caixa de inspeção / gordura / passagem"
+          bimbr.objeto: "Caixa de inspeção / gordura / passagem"
           descrição: "Caixa de inspeção / gordura / passagem"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -29240,7 +29240,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-06"
-          é.bimbr.objeto: "Caixa de inspeção / gordura / passagem"
+          bimbr.objeto: "Caixa de inspeção / gordura / passagem"
           descrição: "Caixa de inspeção / gordura / passagem"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -29253,7 +29253,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-06"
-          é.bimbr.objeto: "Caixa de inspeção / gordura / passagem"
+          bimbr.objeto: "Caixa de inspeção / gordura / passagem"
           descrição: "Caixa de inspeção / gordura / passagem"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -29266,7 +29266,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-06"
-          é.bimbr.objeto: "Caixa de inspeção / gordura / passagem"
+          bimbr.objeto: "Caixa de inspeção / gordura / passagem"
           descrição: "Caixa de inspeção / gordura / passagem"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -29279,7 +29279,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-06"
-          é.bimbr.objeto: "Caixa de inspeção / gordura / passagem"
+          bimbr.objeto: "Caixa de inspeção / gordura / passagem"
           descrição: "Caixa de inspeção / gordura / passagem"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "CodigoEAP"
@@ -29292,7 +29292,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-06"
-          é.bimbr.objeto: "Caixa de inspeção / gordura / passagem"
+          bimbr.objeto: "Caixa de inspeção / gordura / passagem"
           descrição: "Caixa de inspeção / gordura / passagem"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "StatusExecucao"
@@ -29305,7 +29305,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-06"
-          é.bimbr.objeto: "Caixa de inspeção / gordura / passagem"
+          bimbr.objeto: "Caixa de inspeção / gordura / passagem"
           descrição: "Caixa de inspeção / gordura / passagem"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "DataConclusao"
@@ -29318,7 +29318,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-06"
-          é.bimbr.objeto: "Caixa de inspeção / gordura / passagem"
+          bimbr.objeto: "Caixa de inspeção / gordura / passagem"
           descrição: "Caixa de inspeção / gordura / passagem"
           tipo: "(tipo)"
           ids.item: "IfcDistributionChamberElementType — Name do tipo"
@@ -29331,7 +29331,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-06"
-          é.bimbr.objeto: "Caixa de inspeção / gordura / passagem"
+          bimbr.objeto: "Caixa de inspeção / gordura / passagem"
           descrição: "Caixa de inspeção / gordura / passagem"
           geometria: "(geometria)"
           ids.item: "E·3D·A"
@@ -29344,7 +29344,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-07"
-          é.bimbr.objeto: "Quadro de distribuição"
+          bimbr.objeto: "Quadro de distribuição"
           descrição: "Quadro de distribuição"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -29357,7 +29357,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-07"
-          é.bimbr.objeto: "Quadro de distribuição"
+          bimbr.objeto: "Quadro de distribuição"
           descrição: "Quadro de distribuição"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -29370,7 +29370,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-07"
-          é.bimbr.objeto: "Quadro de distribuição"
+          bimbr.objeto: "Quadro de distribuição"
           descrição: "Quadro de distribuição"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -29383,7 +29383,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-07"
-          é.bimbr.objeto: "Quadro de distribuição"
+          bimbr.objeto: "Quadro de distribuição"
           descrição: "Quadro de distribuição"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -29396,7 +29396,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-07"
-          é.bimbr.objeto: "Quadro de distribuição"
+          bimbr.objeto: "Quadro de distribuição"
           descrição: "Quadro de distribuição"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -29409,7 +29409,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-07"
-          é.bimbr.objeto: "Quadro de distribuição"
+          bimbr.objeto: "Quadro de distribuição"
           descrição: "Quadro de distribuição"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "CodigoEAP"
@@ -29422,7 +29422,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-07"
-          é.bimbr.objeto: "Quadro de distribuição"
+          bimbr.objeto: "Quadro de distribuição"
           descrição: "Quadro de distribuição"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "StatusExecucao"
@@ -29435,7 +29435,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-07"
-          é.bimbr.objeto: "Quadro de distribuição"
+          bimbr.objeto: "Quadro de distribuição"
           descrição: "Quadro de distribuição"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "DataConclusao"
@@ -29448,7 +29448,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-07"
-          é.bimbr.objeto: "Quadro de distribuição"
+          bimbr.objeto: "Quadro de distribuição"
           descrição: "Quadro de distribuição"
           ifc.atributo: "(atributo)"
           ids.item: "Name — identificação do quadro (QD-nn)"
@@ -29461,7 +29461,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-07"
-          é.bimbr.objeto: "Quadro de distribuição"
+          bimbr.objeto: "Quadro de distribuição"
           descrição: "Quadro de distribuição"
           ifc.pset: "Pset_ElectricDistributionBoardTypeCommon"
           ids.item: "Reference"
@@ -29474,7 +29474,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-07"
-          é.bimbr.objeto: "Quadro de distribuição"
+          bimbr.objeto: "Quadro de distribuição"
           descrição: "Quadro de distribuição"
           geometria: "(geometria)"
           ids.item: "E·3D·A"
@@ -29487,7 +29487,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-08"
-          é.bimbr.objeto: "Disjuntor / dispositivo de proteção"
+          bimbr.objeto: "Disjuntor / dispositivo de proteção"
           descrição: "Disjuntor / dispositivo de proteção"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -29500,7 +29500,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-08"
-          é.bimbr.objeto: "Disjuntor / dispositivo de proteção"
+          bimbr.objeto: "Disjuntor / dispositivo de proteção"
           descrição: "Disjuntor / dispositivo de proteção"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -29513,7 +29513,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-08"
-          é.bimbr.objeto: "Disjuntor / dispositivo de proteção"
+          bimbr.objeto: "Disjuntor / dispositivo de proteção"
           descrição: "Disjuntor / dispositivo de proteção"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -29526,7 +29526,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-08"
-          é.bimbr.objeto: "Disjuntor / dispositivo de proteção"
+          bimbr.objeto: "Disjuntor / dispositivo de proteção"
           descrição: "Disjuntor / dispositivo de proteção"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -29539,7 +29539,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-08"
-          é.bimbr.objeto: "Disjuntor / dispositivo de proteção"
+          bimbr.objeto: "Disjuntor / dispositivo de proteção"
           descrição: "Disjuntor / dispositivo de proteção"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -29552,7 +29552,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-08"
-          é.bimbr.objeto: "Disjuntor / dispositivo de proteção"
+          bimbr.objeto: "Disjuntor / dispositivo de proteção"
           descrição: "Disjuntor / dispositivo de proteção"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "CodigoEAP"
@@ -29565,7 +29565,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-08"
-          é.bimbr.objeto: "Disjuntor / dispositivo de proteção"
+          bimbr.objeto: "Disjuntor / dispositivo de proteção"
           descrição: "Disjuntor / dispositivo de proteção"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "StatusExecucao"
@@ -29578,7 +29578,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-08"
-          é.bimbr.objeto: "Disjuntor / dispositivo de proteção"
+          bimbr.objeto: "Disjuntor / dispositivo de proteção"
           descrição: "Disjuntor / dispositivo de proteção"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "DataConclusao"
@@ -29591,7 +29591,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-08"
-          é.bimbr.objeto: "Disjuntor / dispositivo de proteção"
+          bimbr.objeto: "Disjuntor / dispositivo de proteção"
           descrição: "Disjuntor / dispositivo de proteção"
           tipo: "(tipo)"
           ids.item: "IfcProtectiveDeviceType — Name do tipo (corrente nominal)"
@@ -29604,7 +29604,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-08"
-          é.bimbr.objeto: "Disjuntor / dispositivo de proteção"
+          bimbr.objeto: "Disjuntor / dispositivo de proteção"
           descrição: "Disjuntor / dispositivo de proteção"
           geometria: "(geometria)"
           ids.item: "E·3D·A"
@@ -29617,7 +29617,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-09"
-          é.bimbr.objeto: "Eletroduto / eletrocalha"
+          bimbr.objeto: "Eletroduto / eletrocalha"
           descrição: "Eletroduto / eletrocalha"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -29630,7 +29630,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-09"
-          é.bimbr.objeto: "Eletroduto / eletrocalha"
+          bimbr.objeto: "Eletroduto / eletrocalha"
           descrição: "Eletroduto / eletrocalha"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -29643,7 +29643,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-09"
-          é.bimbr.objeto: "Eletroduto / eletrocalha"
+          bimbr.objeto: "Eletroduto / eletrocalha"
           descrição: "Eletroduto / eletrocalha"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -29656,7 +29656,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-09"
-          é.bimbr.objeto: "Eletroduto / eletrocalha"
+          bimbr.objeto: "Eletroduto / eletrocalha"
           descrição: "Eletroduto / eletrocalha"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -29669,7 +29669,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-09"
-          é.bimbr.objeto: "Eletroduto / eletrocalha"
+          bimbr.objeto: "Eletroduto / eletrocalha"
           descrição: "Eletroduto / eletrocalha"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -29682,7 +29682,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-09"
-          é.bimbr.objeto: "Eletroduto / eletrocalha"
+          bimbr.objeto: "Eletroduto / eletrocalha"
           descrição: "Eletroduto / eletrocalha"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "CodigoEAP"
@@ -29695,7 +29695,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-09"
-          é.bimbr.objeto: "Eletroduto / eletrocalha"
+          bimbr.objeto: "Eletroduto / eletrocalha"
           descrição: "Eletroduto / eletrocalha"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "StatusExecucao"
@@ -29708,7 +29708,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-09"
-          é.bimbr.objeto: "Eletroduto / eletrocalha"
+          bimbr.objeto: "Eletroduto / eletrocalha"
           descrição: "Eletroduto / eletrocalha"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "DataConclusao"
@@ -29721,7 +29721,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-09"
-          é.bimbr.objeto: "Eletroduto / eletrocalha"
+          bimbr.objeto: "Eletroduto / eletrocalha"
           descrição: "Eletroduto / eletrocalha"
           ifc.pset: "Pset_CableCarrierSegmentTypeConduitSegment"
           ids.item: "NominalWidth"
@@ -29734,7 +29734,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-09"
-          é.bimbr.objeto: "Eletroduto / eletrocalha"
+          bimbr.objeto: "Eletroduto / eletrocalha"
           descrição: "Eletroduto / eletrocalha"
           ifc.qto: "Qto_CableCarrierSegmentBaseQuantities"
           ids.item: "Length"
@@ -29747,7 +29747,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-09"
-          é.bimbr.objeto: "Eletroduto / eletrocalha"
+          bimbr.objeto: "Eletroduto / eletrocalha"
           descrição: "Eletroduto / eletrocalha"
           geometria: "(geometria)"
           ids.item: "E·3D·A"
@@ -29760,7 +29760,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-10"
-          é.bimbr.objeto: "Circuito / condutor"
+          bimbr.objeto: "Circuito / condutor"
           descrição: "Circuito / condutor"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -29773,7 +29773,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-10"
-          é.bimbr.objeto: "Circuito / condutor"
+          bimbr.objeto: "Circuito / condutor"
           descrição: "Circuito / condutor"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -29786,7 +29786,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-10"
-          é.bimbr.objeto: "Circuito / condutor"
+          bimbr.objeto: "Circuito / condutor"
           descrição: "Circuito / condutor"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -29799,7 +29799,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-10"
-          é.bimbr.objeto: "Circuito / condutor"
+          bimbr.objeto: "Circuito / condutor"
           descrição: "Circuito / condutor"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -29812,7 +29812,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-10"
-          é.bimbr.objeto: "Circuito / condutor"
+          bimbr.objeto: "Circuito / condutor"
           descrição: "Circuito / condutor"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -29825,7 +29825,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-10"
-          é.bimbr.objeto: "Circuito / condutor"
+          bimbr.objeto: "Circuito / condutor"
           descrição: "Circuito / condutor"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "CodigoEAP"
@@ -29838,7 +29838,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-10"
-          é.bimbr.objeto: "Circuito / condutor"
+          bimbr.objeto: "Circuito / condutor"
           descrição: "Circuito / condutor"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "StatusExecucao"
@@ -29851,7 +29851,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-10"
-          é.bimbr.objeto: "Circuito / condutor"
+          bimbr.objeto: "Circuito / condutor"
           descrição: "Circuito / condutor"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "DataConclusao"
@@ -29864,7 +29864,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-10"
-          é.bimbr.objeto: "Circuito / condutor"
+          bimbr.objeto: "Circuito / condutor"
           descrição: "Circuito / condutor"
           sistema: "(sistema)"
           ids.item: "IfcDistributionSystem — circuito e quadro de origem"
@@ -29877,7 +29877,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-10"
-          é.bimbr.objeto: "Circuito / condutor"
+          bimbr.objeto: "Circuito / condutor"
           descrição: "Circuito / condutor"
           geometria: "(geometria)"
           ids.item: "E·3D·A"
@@ -29890,7 +29890,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-11"
-          é.bimbr.objeto: "Tomada"
+          bimbr.objeto: "Tomada"
           descrição: "Tomada"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -29903,7 +29903,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-11"
-          é.bimbr.objeto: "Tomada"
+          bimbr.objeto: "Tomada"
           descrição: "Tomada"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -29916,7 +29916,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-11"
-          é.bimbr.objeto: "Tomada"
+          bimbr.objeto: "Tomada"
           descrição: "Tomada"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -29929,7 +29929,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-11"
-          é.bimbr.objeto: "Tomada"
+          bimbr.objeto: "Tomada"
           descrição: "Tomada"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -29942,7 +29942,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-11"
-          é.bimbr.objeto: "Tomada"
+          bimbr.objeto: "Tomada"
           descrição: "Tomada"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -29955,7 +29955,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-11"
-          é.bimbr.objeto: "Tomada"
+          bimbr.objeto: "Tomada"
           descrição: "Tomada"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "CodigoEAP"
@@ -29968,7 +29968,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-11"
-          é.bimbr.objeto: "Tomada"
+          bimbr.objeto: "Tomada"
           descrição: "Tomada"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "StatusExecucao"
@@ -29981,7 +29981,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-11"
-          é.bimbr.objeto: "Tomada"
+          bimbr.objeto: "Tomada"
           descrição: "Tomada"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "DataConclusao"
@@ -29994,7 +29994,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-11"
-          é.bimbr.objeto: "Tomada"
+          bimbr.objeto: "Tomada"
           descrição: "Tomada"
           ifc.pset: "Pset_OutletTypeCommon"
           ids.item: "NumberOfSockets"
@@ -30007,7 +30007,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-11"
-          é.bimbr.objeto: "Tomada"
+          bimbr.objeto: "Tomada"
           descrição: "Tomada"
           sistema: "(sistema)"
           ids.item: "IfcDistributionSystem — circuito"
@@ -30020,7 +30020,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-11"
-          é.bimbr.objeto: "Tomada"
+          bimbr.objeto: "Tomada"
           descrição: "Tomada"
           geometria: "(geometria)"
           ids.item: "E·3D·A"
@@ -30033,7 +30033,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-12"
-          é.bimbr.objeto: "Interruptor"
+          bimbr.objeto: "Interruptor"
           descrição: "Interruptor"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -30046,7 +30046,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-12"
-          é.bimbr.objeto: "Interruptor"
+          bimbr.objeto: "Interruptor"
           descrição: "Interruptor"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -30059,7 +30059,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-12"
-          é.bimbr.objeto: "Interruptor"
+          bimbr.objeto: "Interruptor"
           descrição: "Interruptor"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -30072,7 +30072,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-12"
-          é.bimbr.objeto: "Interruptor"
+          bimbr.objeto: "Interruptor"
           descrição: "Interruptor"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -30085,7 +30085,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-12"
-          é.bimbr.objeto: "Interruptor"
+          bimbr.objeto: "Interruptor"
           descrição: "Interruptor"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -30098,7 +30098,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-12"
-          é.bimbr.objeto: "Interruptor"
+          bimbr.objeto: "Interruptor"
           descrição: "Interruptor"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "CodigoEAP"
@@ -30111,7 +30111,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-12"
-          é.bimbr.objeto: "Interruptor"
+          bimbr.objeto: "Interruptor"
           descrição: "Interruptor"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "StatusExecucao"
@@ -30124,7 +30124,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-12"
-          é.bimbr.objeto: "Interruptor"
+          bimbr.objeto: "Interruptor"
           descrição: "Interruptor"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "DataConclusao"
@@ -30137,7 +30137,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-12"
-          é.bimbr.objeto: "Interruptor"
+          bimbr.objeto: "Interruptor"
           descrição: "Interruptor"
           ifc.pset: "Pset_SwitchingDeviceTypeCommon"
           ids.item: "NumberOfGangs"
@@ -30150,7 +30150,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-12"
-          é.bimbr.objeto: "Interruptor"
+          bimbr.objeto: "Interruptor"
           descrição: "Interruptor"
           geometria: "(geometria)"
           ids.item: "E·3D·A"
@@ -30163,7 +30163,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-13"
-          é.bimbr.objeto: "Luminária"
+          bimbr.objeto: "Luminária"
           descrição: "Luminária"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -30176,7 +30176,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-13"
-          é.bimbr.objeto: "Luminária"
+          bimbr.objeto: "Luminária"
           descrição: "Luminária"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -30189,7 +30189,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-13"
-          é.bimbr.objeto: "Luminária"
+          bimbr.objeto: "Luminária"
           descrição: "Luminária"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -30202,7 +30202,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-13"
-          é.bimbr.objeto: "Luminária"
+          bimbr.objeto: "Luminária"
           descrição: "Luminária"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -30215,7 +30215,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-13"
-          é.bimbr.objeto: "Luminária"
+          bimbr.objeto: "Luminária"
           descrição: "Luminária"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -30228,7 +30228,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-13"
-          é.bimbr.objeto: "Luminária"
+          bimbr.objeto: "Luminária"
           descrição: "Luminária"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "CodigoEAP"
@@ -30241,7 +30241,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-13"
-          é.bimbr.objeto: "Luminária"
+          bimbr.objeto: "Luminária"
           descrição: "Luminária"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "StatusExecucao"
@@ -30254,7 +30254,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-13"
-          é.bimbr.objeto: "Luminária"
+          bimbr.objeto: "Luminária"
           descrição: "Luminária"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "DataConclusao"
@@ -30267,7 +30267,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-13"
-          é.bimbr.objeto: "Luminária"
+          bimbr.objeto: "Luminária"
           descrição: "Luminária"
           ifc.pset: "Pset_LightFixtureTypeCommon"
           ids.item: "TotalWattage"
@@ -30280,7 +30280,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-13"
-          é.bimbr.objeto: "Luminária"
+          bimbr.objeto: "Luminária"
           descrição: "Luminária"
           tipo: "(tipo)"
           ids.item: "IfcLightFixtureType — Name do tipo"
@@ -30293,7 +30293,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-13"
-          é.bimbr.objeto: "Luminária"
+          bimbr.objeto: "Luminária"
           descrição: "Luminária"
           geometria: "(geometria)"
           ids.item: "E·3D·A"
@@ -30306,7 +30306,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-14"
-          é.bimbr.objeto: "Equipamento de climatização"
+          bimbr.objeto: "Equipamento de climatização"
           descrição: "Equipamento de climatização"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -30319,7 +30319,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-14"
-          é.bimbr.objeto: "Equipamento de climatização"
+          bimbr.objeto: "Equipamento de climatização"
           descrição: "Equipamento de climatização"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -30332,7 +30332,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-14"
-          é.bimbr.objeto: "Equipamento de climatização"
+          bimbr.objeto: "Equipamento de climatização"
           descrição: "Equipamento de climatização"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -30345,7 +30345,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-14"
-          é.bimbr.objeto: "Equipamento de climatização"
+          bimbr.objeto: "Equipamento de climatização"
           descrição: "Equipamento de climatização"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -30358,7 +30358,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-14"
-          é.bimbr.objeto: "Equipamento de climatização"
+          bimbr.objeto: "Equipamento de climatização"
           descrição: "Equipamento de climatização"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -30371,7 +30371,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-14"
-          é.bimbr.objeto: "Equipamento de climatização"
+          bimbr.objeto: "Equipamento de climatização"
           descrição: "Equipamento de climatização"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "CodigoEAP"
@@ -30384,7 +30384,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-14"
-          é.bimbr.objeto: "Equipamento de climatização"
+          bimbr.objeto: "Equipamento de climatização"
           descrição: "Equipamento de climatização"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "StatusExecucao"
@@ -30397,7 +30397,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-14"
-          é.bimbr.objeto: "Equipamento de climatização"
+          bimbr.objeto: "Equipamento de climatização"
           descrição: "Equipamento de climatização"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "DataConclusao"
@@ -30410,7 +30410,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-14"
-          é.bimbr.objeto: "Equipamento de climatização"
+          bimbr.objeto: "Equipamento de climatização"
           descrição: "Equipamento de climatização"
           tipo: "(tipo)"
           ids.item: "IfcUnitaryEquipmentType — Name do tipo (capacidade)"
@@ -30423,7 +30423,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-14"
-          é.bimbr.objeto: "Equipamento de climatização"
+          bimbr.objeto: "Equipamento de climatização"
           descrição: "Equipamento de climatização"
           geometria: "(geometria)"
           ids.item: "E·3D·A"
@@ -30436,7 +30436,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-15"
-          é.bimbr.objeto: "Duto de ar"
+          bimbr.objeto: "Duto de ar"
           descrição: "Duto de ar"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -30449,7 +30449,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-15"
-          é.bimbr.objeto: "Duto de ar"
+          bimbr.objeto: "Duto de ar"
           descrição: "Duto de ar"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -30462,7 +30462,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-15"
-          é.bimbr.objeto: "Duto de ar"
+          bimbr.objeto: "Duto de ar"
           descrição: "Duto de ar"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -30475,7 +30475,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-15"
-          é.bimbr.objeto: "Duto de ar"
+          bimbr.objeto: "Duto de ar"
           descrição: "Duto de ar"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -30488,7 +30488,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-15"
-          é.bimbr.objeto: "Duto de ar"
+          bimbr.objeto: "Duto de ar"
           descrição: "Duto de ar"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -30501,7 +30501,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-15"
-          é.bimbr.objeto: "Duto de ar"
+          bimbr.objeto: "Duto de ar"
           descrição: "Duto de ar"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "CodigoEAP"
@@ -30514,7 +30514,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-15"
-          é.bimbr.objeto: "Duto de ar"
+          bimbr.objeto: "Duto de ar"
           descrição: "Duto de ar"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "StatusExecucao"
@@ -30527,7 +30527,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-15"
-          é.bimbr.objeto: "Duto de ar"
+          bimbr.objeto: "Duto de ar"
           descrição: "Duto de ar"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "DataConclusao"
@@ -30540,7 +30540,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-15"
-          é.bimbr.objeto: "Duto de ar"
+          bimbr.objeto: "Duto de ar"
           descrição: "Duto de ar"
           ifc.pset: "Pset_DuctSegmentTypeCommon"
           ids.item: "NominalDiameterOrWidth"
@@ -30553,7 +30553,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-15"
-          é.bimbr.objeto: "Duto de ar"
+          bimbr.objeto: "Duto de ar"
           descrição: "Duto de ar"
           ifc.qto: "Qto_DuctSegmentBaseQuantities"
           ids.item: "Length"
@@ -30566,7 +30566,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-15"
-          é.bimbr.objeto: "Duto de ar"
+          bimbr.objeto: "Duto de ar"
           descrição: "Duto de ar"
           geometria: "(geometria)"
           ids.item: "E·3D·A"
@@ -30579,7 +30579,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-16"
-          é.bimbr.objeto: "Difusor / grelha"
+          bimbr.objeto: "Difusor / grelha"
           descrição: "Difusor / grelha"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -30592,7 +30592,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-16"
-          é.bimbr.objeto: "Difusor / grelha"
+          bimbr.objeto: "Difusor / grelha"
           descrição: "Difusor / grelha"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -30605,7 +30605,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-16"
-          é.bimbr.objeto: "Difusor / grelha"
+          bimbr.objeto: "Difusor / grelha"
           descrição: "Difusor / grelha"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -30618,7 +30618,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-16"
-          é.bimbr.objeto: "Difusor / grelha"
+          bimbr.objeto: "Difusor / grelha"
           descrição: "Difusor / grelha"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -30631,7 +30631,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-16"
-          é.bimbr.objeto: "Difusor / grelha"
+          bimbr.objeto: "Difusor / grelha"
           descrição: "Difusor / grelha"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -30644,7 +30644,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-16"
-          é.bimbr.objeto: "Difusor / grelha"
+          bimbr.objeto: "Difusor / grelha"
           descrição: "Difusor / grelha"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "CodigoEAP"
@@ -30657,7 +30657,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-16"
-          é.bimbr.objeto: "Difusor / grelha"
+          bimbr.objeto: "Difusor / grelha"
           descrição: "Difusor / grelha"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "StatusExecucao"
@@ -30670,7 +30670,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-16"
-          é.bimbr.objeto: "Difusor / grelha"
+          bimbr.objeto: "Difusor / grelha"
           descrição: "Difusor / grelha"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "DataConclusao"
@@ -30683,7 +30683,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-16"
-          é.bimbr.objeto: "Difusor / grelha"
+          bimbr.objeto: "Difusor / grelha"
           descrição: "Difusor / grelha"
           tipo: "(tipo)"
           ids.item: "IfcAirTerminalType — Name do tipo"
@@ -30696,7 +30696,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-16"
-          é.bimbr.objeto: "Difusor / grelha"
+          bimbr.objeto: "Difusor / grelha"
           descrição: "Difusor / grelha"
           geometria: "(geometria)"
           ids.item: "E·3D·A"
@@ -30709,7 +30709,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-17"
-          é.bimbr.objeto: "Hidrante / extintor"
+          bimbr.objeto: "Hidrante / extintor"
           descrição: "Hidrante / extintor"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -30722,7 +30722,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-17"
-          é.bimbr.objeto: "Hidrante / extintor"
+          bimbr.objeto: "Hidrante / extintor"
           descrição: "Hidrante / extintor"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -30735,7 +30735,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-17"
-          é.bimbr.objeto: "Hidrante / extintor"
+          bimbr.objeto: "Hidrante / extintor"
           descrição: "Hidrante / extintor"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -30748,7 +30748,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-17"
-          é.bimbr.objeto: "Hidrante / extintor"
+          bimbr.objeto: "Hidrante / extintor"
           descrição: "Hidrante / extintor"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -30761,7 +30761,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-17"
-          é.bimbr.objeto: "Hidrante / extintor"
+          bimbr.objeto: "Hidrante / extintor"
           descrição: "Hidrante / extintor"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -30774,7 +30774,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-17"
-          é.bimbr.objeto: "Hidrante / extintor"
+          bimbr.objeto: "Hidrante / extintor"
           descrição: "Hidrante / extintor"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "CodigoEAP"
@@ -30787,7 +30787,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-17"
-          é.bimbr.objeto: "Hidrante / extintor"
+          bimbr.objeto: "Hidrante / extintor"
           descrição: "Hidrante / extintor"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "StatusExecucao"
@@ -30800,7 +30800,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-17"
-          é.bimbr.objeto: "Hidrante / extintor"
+          bimbr.objeto: "Hidrante / extintor"
           descrição: "Hidrante / extintor"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "DataConclusao"
@@ -30813,7 +30813,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-17"
-          é.bimbr.objeto: "Hidrante / extintor"
+          bimbr.objeto: "Hidrante / extintor"
           descrição: "Hidrante / extintor"
           tipo: "(tipo)"
           ids.item: "IfcFireSuppressionTerminalType — Name do tipo"
@@ -30826,7 +30826,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-17"
-          é.bimbr.objeto: "Hidrante / extintor"
+          bimbr.objeto: "Hidrante / extintor"
           descrição: "Hidrante / extintor"
           geometria: "(geometria)"
           ids.item: "E·3D·A"
@@ -30839,7 +30839,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-18"
-          é.bimbr.objeto: "Detector / alarme / sinalização de emergência"
+          bimbr.objeto: "Detector / alarme / sinalização de emergência"
           descrição: "Detector / alarme / sinalização de emergência"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -30852,7 +30852,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-18"
-          é.bimbr.objeto: "Detector / alarme / sinalização de emergência"
+          bimbr.objeto: "Detector / alarme / sinalização de emergência"
           descrição: "Detector / alarme / sinalização de emergência"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -30865,7 +30865,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-18"
-          é.bimbr.objeto: "Detector / alarme / sinalização de emergência"
+          bimbr.objeto: "Detector / alarme / sinalização de emergência"
           descrição: "Detector / alarme / sinalização de emergência"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -30878,7 +30878,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-18"
-          é.bimbr.objeto: "Detector / alarme / sinalização de emergência"
+          bimbr.objeto: "Detector / alarme / sinalização de emergência"
           descrição: "Detector / alarme / sinalização de emergência"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -30891,7 +30891,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-18"
-          é.bimbr.objeto: "Detector / alarme / sinalização de emergência"
+          bimbr.objeto: "Detector / alarme / sinalização de emergência"
           descrição: "Detector / alarme / sinalização de emergência"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -30904,7 +30904,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-18"
-          é.bimbr.objeto: "Detector / alarme / sinalização de emergência"
+          bimbr.objeto: "Detector / alarme / sinalização de emergência"
           descrição: "Detector / alarme / sinalização de emergência"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "CodigoEAP"
@@ -30917,7 +30917,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-18"
-          é.bimbr.objeto: "Detector / alarme / sinalização de emergência"
+          bimbr.objeto: "Detector / alarme / sinalização de emergência"
           descrição: "Detector / alarme / sinalização de emergência"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "StatusExecucao"
@@ -30930,7 +30930,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-18"
-          é.bimbr.objeto: "Detector / alarme / sinalização de emergência"
+          bimbr.objeto: "Detector / alarme / sinalização de emergência"
           descrição: "Detector / alarme / sinalização de emergência"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "DataConclusao"
@@ -30943,7 +30943,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-18"
-          é.bimbr.objeto: "Detector / alarme / sinalização de emergência"
+          bimbr.objeto: "Detector / alarme / sinalização de emergência"
           descrição: "Detector / alarme / sinalização de emergência"
           tipo: "(tipo)"
           ids.item: "IfcSensorType / IfcAlarmType — Name do tipo"
@@ -30956,7 +30956,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-18"
-          é.bimbr.objeto: "Detector / alarme / sinalização de emergência"
+          bimbr.objeto: "Detector / alarme / sinalização de emergência"
           descrição: "Detector / alarme / sinalização de emergência"
           geometria: "(geometria)"
           ids.item: "E·3D·A"
@@ -30969,7 +30969,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-19"
-          é.bimbr.objeto: "SPDA (captação, descida, aterramento)"
+          bimbr.objeto: "SPDA (captação, descida, aterramento)"
           descrição: "SPDA (captação, descida, aterramento)"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -30982,7 +30982,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-19"
-          é.bimbr.objeto: "SPDA (captação, descida, aterramento)"
+          bimbr.objeto: "SPDA (captação, descida, aterramento)"
           descrição: "SPDA (captação, descida, aterramento)"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -30995,7 +30995,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-19"
-          é.bimbr.objeto: "SPDA (captação, descida, aterramento)"
+          bimbr.objeto: "SPDA (captação, descida, aterramento)"
           descrição: "SPDA (captação, descida, aterramento)"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -31008,7 +31008,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-19"
-          é.bimbr.objeto: "SPDA (captação, descida, aterramento)"
+          bimbr.objeto: "SPDA (captação, descida, aterramento)"
           descrição: "SPDA (captação, descida, aterramento)"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -31021,7 +31021,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-19"
-          é.bimbr.objeto: "SPDA (captação, descida, aterramento)"
+          bimbr.objeto: "SPDA (captação, descida, aterramento)"
           descrição: "SPDA (captação, descida, aterramento)"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -31034,7 +31034,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-19"
-          é.bimbr.objeto: "SPDA (captação, descida, aterramento)"
+          bimbr.objeto: "SPDA (captação, descida, aterramento)"
           descrição: "SPDA (captação, descida, aterramento)"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "CodigoEAP"
@@ -31047,7 +31047,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-19"
-          é.bimbr.objeto: "SPDA (captação, descida, aterramento)"
+          bimbr.objeto: "SPDA (captação, descida, aterramento)"
           descrição: "SPDA (captação, descida, aterramento)"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "StatusExecucao"
@@ -31060,7 +31060,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-19"
-          é.bimbr.objeto: "SPDA (captação, descida, aterramento)"
+          bimbr.objeto: "SPDA (captação, descida, aterramento)"
           descrição: "SPDA (captação, descida, aterramento)"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "DataConclusao"
@@ -31073,7 +31073,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-19"
-          é.bimbr.objeto: "SPDA (captação, descida, aterramento)"
+          bimbr.objeto: "SPDA (captação, descida, aterramento)"
           descrição: "SPDA (captação, descida, aterramento)"
           sistema: "(sistema)"
           ids.item: "IfcDistributionSystem — SPDA"
@@ -31086,7 +31086,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F5"
           é.bimbr.código: "I-19"
-          é.bimbr.objeto: "SPDA (captação, descida, aterramento)"
+          bimbr.objeto: "SPDA (captação, descida, aterramento)"
           descrição: "SPDA (captação, descida, aterramento)"
           geometria: "(geometria)"
           ids.item: "E·3D·A"
@@ -31099,7 +31099,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "C-01"
-          é.bimbr.objeto: "Projeto"
+          bimbr.objeto: "Projeto"
           descrição: "Projeto"
           ifc.atributo: "(atributo)"
           ids.item: "Name — código do empreendimento"
@@ -31112,7 +31112,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "C-01"
-          é.bimbr.objeto: "Projeto"
+          bimbr.objeto: "Projeto"
           descrição: "Projeto"
           ifc.atributo: "(atributo)"
           ids.item: "LongName — nome do empreendimento"
@@ -31125,7 +31125,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "C-01"
-          é.bimbr.objeto: "Projeto"
+          bimbr.objeto: "Projeto"
           descrição: "Projeto"
           ifc.atributo: "(atributo)"
           ids.item: "Phase — nome da fase (lista F0–F7 da ficha)"
@@ -31138,7 +31138,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "C-01"
-          é.bimbr.objeto: "Projeto"
+          bimbr.objeto: "Projeto"
           descrição: "Projeto"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "IdentificadorCIPI"
@@ -31151,7 +31151,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "C-01"
-          é.bimbr.objeto: "Projeto"
+          bimbr.objeto: "Projeto"
           descrição: "Projeto"
           bimbr.unidades: "(unidades)"
           ids.item: "IfcUnitAssignment — SI (m, m², m³)"
@@ -31164,7 +31164,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "C-01"
-          é.bimbr.objeto: "Projeto"
+          bimbr.objeto: "Projeto"
           descrição: "Projeto"
           agente.de: "(atores)"
           ids.item: "IfcActor — partes requerente e fornecedora líder (CNPJ); gestor, fiscal e responsável técnico quando designados (matrícula ou registro)"
@@ -31177,7 +31177,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "C-01"
-          é.bimbr.objeto: "Projeto"
+          bimbr.objeto: "Projeto"
           descrição: "Projeto"
           ids.instrução: "(intervenção)"
           ids.item: "Pset_ProjectCommon.ProjectType — tipo de intervenção (só no IFC4X3_ADD2)"
@@ -31190,7 +31190,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "C-01"
-          é.bimbr.objeto: "Projeto"
+          bimbr.objeto: "Projeto"
           descrição: "Projeto"
           contrato.documento: "(documento)"
           ids.item: "IfcDocumentInformation — instrumento contratual (tipo e número) e ART/RRT (número)"
@@ -31203,7 +31203,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "C-02"
-          é.bimbr.objeto: "Terreno"
+          bimbr.objeto: "Terreno"
           descrição: "Terreno"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -31216,7 +31216,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "C-02"
-          é.bimbr.objeto: "Terreno"
+          bimbr.objeto: "Terreno"
           descrição: "Terreno"
           ifc.atributo: "(atributos)"
           ids.item: "RefLatitude, RefLongitude, RefElevation — SIRGAS 2000"
@@ -31229,7 +31229,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "C-02"
-          é.bimbr.objeto: "Terreno"
+          bimbr.objeto: "Terreno"
           descrição: "Terreno"
           endereço: "(endereço)"
           ids.item: "Endereço do empreendimento (país, UF, município, CEP, logradouro) — no IFC4, SiteAddress (IfcPostalAddress); no IFC4X3_ADD2, Pset_Address"
@@ -31242,7 +31242,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "C-02"
-          é.bimbr.objeto: "Terreno"
+          bimbr.objeto: "Terreno"
           descrição: "Terreno"
           georreferenciamento: "(georreferenciamento)"
           ids.item: "IfcMapConversion / IfcProjectedCRS — EPSG da zona UTM"
@@ -31255,7 +31255,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "C-02"
-          é.bimbr.objeto: "Terreno"
+          bimbr.objeto: "Terreno"
           descrição: "Terreno"
           geometria: "(geometria)"
           ids.item: "E·3D·A"
@@ -31268,7 +31268,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "C-03"
-          é.bimbr.objeto: "Edificação"
+          bimbr.objeto: "Edificação"
           descrição: "Edificação"
           ifc.atributo: "(atributo)"
           ids.item: "LongName — nome da edificação ou do conjunto de blocos"
@@ -31281,7 +31281,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "C-03"
-          é.bimbr.objeto: "Edificação"
+          bimbr.objeto: "Edificação"
           descrição: "Edificação"
           ifc.pset: "Pset_BuildingCommon"
           ids.item: "OccupancyType — uso da edificação"
@@ -31294,7 +31294,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "C-03"
-          é.bimbr.objeto: "Edificação"
+          bimbr.objeto: "Edificação"
           descrição: "Edificação"
           ifc.atributo: "(atributo)"
           ids.item: "ElevationOfRefHeight"
@@ -31307,7 +31307,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "C-03"
-          é.bimbr.objeto: "Edificação"
+          bimbr.objeto: "Edificação"
           descrição: "Edificação"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema declarado na ficha (tabela de tipos de edificação)"
@@ -31320,7 +31320,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "C-04"
-          é.bimbr.objeto: "Pavimento"
+          bimbr.objeto: "Pavimento"
           descrição: "Pavimento"
           ifc.atributo: "(atributo)"
           ids.item: "Name — convenção da ficha"
@@ -31333,7 +31333,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "C-04"
-          é.bimbr.objeto: "Pavimento"
+          bimbr.objeto: "Pavimento"
           descrição: "Pavimento"
           ifc.atributo: "(atributo)"
           ids.item: "Elevation — cota real"
@@ -31346,7 +31346,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "C-05"
-          é.bimbr.objeto: "Ambiente"
+          bimbr.objeto: "Ambiente"
           descrição: "Ambiente"
           ifc.atributo: "(atributo)"
           ids.item: "Name — identificador único do ambiente (número da planta)"
@@ -31359,7 +31359,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "C-05"
-          é.bimbr.objeto: "Ambiente"
+          bimbr.objeto: "Ambiente"
           descrição: "Ambiente"
           ifc.atributo: "(atributo)"
           ids.item: "LongName — denominação"
@@ -31372,7 +31372,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "C-05"
-          é.bimbr.objeto: "Ambiente"
+          bimbr.objeto: "Ambiente"
           descrição: "Ambiente"
           ambiente.tipo: "(tipo de ambiente)"
           ids.item: "ObjectType ou propriedade declarada na ficha (A3.06) — código de catálogo do tipo de ambiente (programa de necessidades)"
@@ -31385,7 +31385,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "C-05"
-          é.bimbr.objeto: "Ambiente"
+          bimbr.objeto: "Ambiente"
           descrição: "Ambiente"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema declarado na ficha (tabela de espaços)"
@@ -31398,7 +31398,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "C-05"
-          é.bimbr.objeto: "Ambiente"
+          bimbr.objeto: "Ambiente"
           descrição: "Ambiente"
           ifc.qto: "Qto_SpaceBaseQuantities"
           ids.item: "NetFloorArea"
@@ -31411,7 +31411,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "C-05"
-          é.bimbr.objeto: "Ambiente"
+          bimbr.objeto: "Ambiente"
           descrição: "Ambiente"
           ifc.qto: "Qto_SpaceBaseQuantities"
           ids.item: "Height"
@@ -31424,7 +31424,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "C-05"
-          é.bimbr.objeto: "Ambiente"
+          bimbr.objeto: "Ambiente"
           descrição: "Ambiente"
           ifc.qto: "Qto_SpaceBaseQuantities"
           ids.item: "NetVolume"
@@ -31437,7 +31437,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "C-05"
-          é.bimbr.objeto: "Ambiente"
+          bimbr.objeto: "Ambiente"
           descrição: "Ambiente"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -31450,7 +31450,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "C-05"
-          é.bimbr.objeto: "Ambiente"
+          bimbr.objeto: "Ambiente"
           descrição: "Ambiente"
           geometria: "(geometria)"
           ids.item: "E·3D·A"
@@ -31463,7 +31463,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-01"
-          é.bimbr.objeto: "Parede de vedação"
+          bimbr.objeto: "Parede de vedação"
           descrição: "Parede de vedação"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -31476,7 +31476,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-01"
-          é.bimbr.objeto: "Parede de vedação"
+          bimbr.objeto: "Parede de vedação"
           descrição: "Parede de vedação"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -31489,7 +31489,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-01"
-          é.bimbr.objeto: "Parede de vedação"
+          bimbr.objeto: "Parede de vedação"
           descrição: "Parede de vedação"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -31502,7 +31502,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-01"
-          é.bimbr.objeto: "Parede de vedação"
+          bimbr.objeto: "Parede de vedação"
           descrição: "Parede de vedação"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -31515,7 +31515,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-01"
-          é.bimbr.objeto: "Parede de vedação"
+          bimbr.objeto: "Parede de vedação"
           descrição: "Parede de vedação"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -31528,7 +31528,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-01"
-          é.bimbr.objeto: "Parede de vedação"
+          bimbr.objeto: "Parede de vedação"
           descrição: "Parede de vedação"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "CodigoEAP"
@@ -31541,7 +31541,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-01"
-          é.bimbr.objeto: "Parede de vedação"
+          bimbr.objeto: "Parede de vedação"
           descrição: "Parede de vedação"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "StatusExecucao"
@@ -31554,7 +31554,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-01"
-          é.bimbr.objeto: "Parede de vedação"
+          bimbr.objeto: "Parede de vedação"
           descrição: "Parede de vedação"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "DataConclusao"
@@ -31567,7 +31567,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-01"
-          é.bimbr.objeto: "Parede de vedação"
+          bimbr.objeto: "Parede de vedação"
           descrição: "Parede de vedação"
           ifc.pset: "Pset_WallCommon"
           ids.item: "IsExternal"
@@ -31580,7 +31580,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-01"
-          é.bimbr.objeto: "Parede de vedação"
+          bimbr.objeto: "Parede de vedação"
           descrição: "Parede de vedação"
           ifc.pset: "Pset_WallCommon"
           ids.item: "LoadBearing"
@@ -31593,7 +31593,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-01"
-          é.bimbr.objeto: "Parede de vedação"
+          bimbr.objeto: "Parede de vedação"
           descrição: "Parede de vedação"
           ifc.qto: "Qto_WallBaseQuantities"
           ids.item: "NetSideArea"
@@ -31606,7 +31606,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-01"
-          é.bimbr.objeto: "Parede de vedação"
+          bimbr.objeto: "Parede de vedação"
           descrição: "Parede de vedação"
           ifc.qto: "Qto_WallBaseQuantities"
           ids.item: "NetVolume"
@@ -31619,7 +31619,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-01"
-          é.bimbr.objeto: "Parede de vedação"
+          bimbr.objeto: "Parede de vedação"
           descrição: "Parede de vedação"
           ifc.qto: "Qto_WallBaseQuantities"
           ids.item: "Width"
@@ -31632,7 +31632,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-01"
-          é.bimbr.objeto: "Parede de vedação"
+          bimbr.objeto: "Parede de vedação"
           descrição: "Parede de vedação"
           material: "(material)"
           ids.item: "IfcMaterialLayerSet — camadas"
@@ -31645,7 +31645,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-01"
-          é.bimbr.objeto: "Parede de vedação"
+          bimbr.objeto: "Parede de vedação"
           descrição: "Parede de vedação"
           geometria: "(geometria)"
           ids.item: "E·3D·A"
@@ -31658,7 +31658,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-02"
-          é.bimbr.objeto: "Porta"
+          bimbr.objeto: "Porta"
           descrição: "Porta"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -31671,7 +31671,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-02"
-          é.bimbr.objeto: "Porta"
+          bimbr.objeto: "Porta"
           descrição: "Porta"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -31684,7 +31684,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-02"
-          é.bimbr.objeto: "Porta"
+          bimbr.objeto: "Porta"
           descrição: "Porta"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -31697,7 +31697,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-02"
-          é.bimbr.objeto: "Porta"
+          bimbr.objeto: "Porta"
           descrição: "Porta"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -31710,7 +31710,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-02"
-          é.bimbr.objeto: "Porta"
+          bimbr.objeto: "Porta"
           descrição: "Porta"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -31723,7 +31723,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-02"
-          é.bimbr.objeto: "Porta"
+          bimbr.objeto: "Porta"
           descrição: "Porta"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "CodigoEAP"
@@ -31736,7 +31736,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-02"
-          é.bimbr.objeto: "Porta"
+          bimbr.objeto: "Porta"
           descrição: "Porta"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "StatusExecucao"
@@ -31749,7 +31749,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-02"
-          é.bimbr.objeto: "Porta"
+          bimbr.objeto: "Porta"
           descrição: "Porta"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "DataConclusao"
@@ -31762,7 +31762,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-02"
-          é.bimbr.objeto: "Porta"
+          bimbr.objeto: "Porta"
           descrição: "Porta"
           ifc.pset: "Pset_DoorCommon"
           ids.item: "IsExternal"
@@ -31775,7 +31775,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-02"
-          é.bimbr.objeto: "Porta"
+          bimbr.objeto: "Porta"
           descrição: "Porta"
           ifc.pset: "Pset_DoorCommon"
           ids.item: "HandicapAccessible"
@@ -31788,7 +31788,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-02"
-          é.bimbr.objeto: "Porta"
+          bimbr.objeto: "Porta"
           descrição: "Porta"
           ifc.pset: "Pset_DoorCommon"
           ids.item: "FireExit"
@@ -31801,7 +31801,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-02"
-          é.bimbr.objeto: "Porta"
+          bimbr.objeto: "Porta"
           descrição: "Porta"
           ifc.qto: "Qto_DoorBaseQuantities"
           ids.item: "Width"
@@ -31814,7 +31814,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-02"
-          é.bimbr.objeto: "Porta"
+          bimbr.objeto: "Porta"
           descrição: "Porta"
           ifc.qto: "Qto_DoorBaseQuantities"
           ids.item: "Height"
@@ -31827,7 +31827,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-02"
-          é.bimbr.objeto: "Porta"
+          bimbr.objeto: "Porta"
           descrição: "Porta"
           tipo: "(tipo)"
           ids.item: "IfcDoorType — Name do tipo"
@@ -31840,7 +31840,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-02"
-          é.bimbr.objeto: "Porta"
+          bimbr.objeto: "Porta"
           descrição: "Porta"
           geometria: "(geometria)"
           ids.item: "E·3D·A"
@@ -31853,7 +31853,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-03"
-          é.bimbr.objeto: "Janela"
+          bimbr.objeto: "Janela"
           descrição: "Janela"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -31866,7 +31866,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-03"
-          é.bimbr.objeto: "Janela"
+          bimbr.objeto: "Janela"
           descrição: "Janela"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -31879,7 +31879,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-03"
-          é.bimbr.objeto: "Janela"
+          bimbr.objeto: "Janela"
           descrição: "Janela"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -31892,7 +31892,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-03"
-          é.bimbr.objeto: "Janela"
+          bimbr.objeto: "Janela"
           descrição: "Janela"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -31905,7 +31905,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-03"
-          é.bimbr.objeto: "Janela"
+          bimbr.objeto: "Janela"
           descrição: "Janela"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -31918,7 +31918,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-03"
-          é.bimbr.objeto: "Janela"
+          bimbr.objeto: "Janela"
           descrição: "Janela"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "CodigoEAP"
@@ -31931,7 +31931,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-03"
-          é.bimbr.objeto: "Janela"
+          bimbr.objeto: "Janela"
           descrição: "Janela"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "StatusExecucao"
@@ -31944,7 +31944,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-03"
-          é.bimbr.objeto: "Janela"
+          bimbr.objeto: "Janela"
           descrição: "Janela"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "DataConclusao"
@@ -31957,7 +31957,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-03"
-          é.bimbr.objeto: "Janela"
+          bimbr.objeto: "Janela"
           descrição: "Janela"
           ifc.pset: "Pset_WindowCommon"
           ids.item: "IsExternal"
@@ -31970,7 +31970,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-03"
-          é.bimbr.objeto: "Janela"
+          bimbr.objeto: "Janela"
           descrição: "Janela"
           ifc.qto: "Qto_WindowBaseQuantities"
           ids.item: "Width"
@@ -31983,7 +31983,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-03"
-          é.bimbr.objeto: "Janela"
+          bimbr.objeto: "Janela"
           descrição: "Janela"
           ifc.qto: "Qto_WindowBaseQuantities"
           ids.item: "Height"
@@ -31996,7 +31996,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-03"
-          é.bimbr.objeto: "Janela"
+          bimbr.objeto: "Janela"
           descrição: "Janela"
           ifc.qto: "Qto_WindowBaseQuantities"
           ids.item: "Area"
@@ -32009,7 +32009,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-03"
-          é.bimbr.objeto: "Janela"
+          bimbr.objeto: "Janela"
           descrição: "Janela"
           tipo: "(tipo)"
           ids.item: "IfcWindowType — Name do tipo"
@@ -32022,7 +32022,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-03"
-          é.bimbr.objeto: "Janela"
+          bimbr.objeto: "Janela"
           descrição: "Janela"
           geometria: "(geometria)"
           ids.item: "E·3D·A"
@@ -32035,7 +32035,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-04"
-          é.bimbr.objeto: "Revestimento de piso"
+          bimbr.objeto: "Revestimento de piso"
           descrição: "Revestimento de piso"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -32048,7 +32048,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-04"
-          é.bimbr.objeto: "Revestimento de piso"
+          bimbr.objeto: "Revestimento de piso"
           descrição: "Revestimento de piso"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -32061,7 +32061,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-04"
-          é.bimbr.objeto: "Revestimento de piso"
+          bimbr.objeto: "Revestimento de piso"
           descrição: "Revestimento de piso"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -32074,7 +32074,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-04"
-          é.bimbr.objeto: "Revestimento de piso"
+          bimbr.objeto: "Revestimento de piso"
           descrição: "Revestimento de piso"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -32087,7 +32087,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-04"
-          é.bimbr.objeto: "Revestimento de piso"
+          bimbr.objeto: "Revestimento de piso"
           descrição: "Revestimento de piso"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -32100,7 +32100,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-04"
-          é.bimbr.objeto: "Revestimento de piso"
+          bimbr.objeto: "Revestimento de piso"
           descrição: "Revestimento de piso"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "CodigoEAP"
@@ -32113,7 +32113,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-04"
-          é.bimbr.objeto: "Revestimento de piso"
+          bimbr.objeto: "Revestimento de piso"
           descrição: "Revestimento de piso"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "StatusExecucao"
@@ -32126,7 +32126,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-04"
-          é.bimbr.objeto: "Revestimento de piso"
+          bimbr.objeto: "Revestimento de piso"
           descrição: "Revestimento de piso"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "DataConclusao"
@@ -32139,7 +32139,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-04"
-          é.bimbr.objeto: "Revestimento de piso"
+          bimbr.objeto: "Revestimento de piso"
           descrição: "Revestimento de piso"
           ifc.pset: "Pset_CoveringCommon"
           ids.item: "Finish"
@@ -32152,7 +32152,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-04"
-          é.bimbr.objeto: "Revestimento de piso"
+          bimbr.objeto: "Revestimento de piso"
           descrição: "Revestimento de piso"
           ifc.qto: "Qto_CoveringBaseQuantities"
           ids.item: "NetArea"
@@ -32165,7 +32165,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-04"
-          é.bimbr.objeto: "Revestimento de piso"
+          bimbr.objeto: "Revestimento de piso"
           descrição: "Revestimento de piso"
           ifc.qto: "Qto_CoveringBaseQuantities"
           ids.item: "Width"
@@ -32178,7 +32178,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-04"
-          é.bimbr.objeto: "Revestimento de piso"
+          bimbr.objeto: "Revestimento de piso"
           descrição: "Revestimento de piso"
           geometria: "(geometria)"
           ids.item: "E·3D·A"
@@ -32191,7 +32191,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-05"
-          é.bimbr.objeto: "Forro"
+          bimbr.objeto: "Forro"
           descrição: "Forro"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -32204,7 +32204,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-05"
-          é.bimbr.objeto: "Forro"
+          bimbr.objeto: "Forro"
           descrição: "Forro"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -32217,7 +32217,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-05"
-          é.bimbr.objeto: "Forro"
+          bimbr.objeto: "Forro"
           descrição: "Forro"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -32230,7 +32230,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-05"
-          é.bimbr.objeto: "Forro"
+          bimbr.objeto: "Forro"
           descrição: "Forro"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -32243,7 +32243,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-05"
-          é.bimbr.objeto: "Forro"
+          bimbr.objeto: "Forro"
           descrição: "Forro"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -32256,7 +32256,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-05"
-          é.bimbr.objeto: "Forro"
+          bimbr.objeto: "Forro"
           descrição: "Forro"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "CodigoEAP"
@@ -32269,7 +32269,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-05"
-          é.bimbr.objeto: "Forro"
+          bimbr.objeto: "Forro"
           descrição: "Forro"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "StatusExecucao"
@@ -32282,7 +32282,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-05"
-          é.bimbr.objeto: "Forro"
+          bimbr.objeto: "Forro"
           descrição: "Forro"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "DataConclusao"
@@ -32295,7 +32295,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-05"
-          é.bimbr.objeto: "Forro"
+          bimbr.objeto: "Forro"
           descrição: "Forro"
           ifc.pset: "Pset_CoveringCommon"
           ids.item: "Finish"
@@ -32308,7 +32308,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-05"
-          é.bimbr.objeto: "Forro"
+          bimbr.objeto: "Forro"
           descrição: "Forro"
           ifc.qto: "Qto_CoveringBaseQuantities"
           ids.item: "NetArea"
@@ -32321,7 +32321,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-05"
-          é.bimbr.objeto: "Forro"
+          bimbr.objeto: "Forro"
           descrição: "Forro"
           geometria: "(geometria)"
           ids.item: "E·3D·A"
@@ -32334,7 +32334,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-06"
-          é.bimbr.objeto: "Revestimento de parede"
+          bimbr.objeto: "Revestimento de parede"
           descrição: "Revestimento de parede"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -32347,7 +32347,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-06"
-          é.bimbr.objeto: "Revestimento de parede"
+          bimbr.objeto: "Revestimento de parede"
           descrição: "Revestimento de parede"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -32360,7 +32360,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-06"
-          é.bimbr.objeto: "Revestimento de parede"
+          bimbr.objeto: "Revestimento de parede"
           descrição: "Revestimento de parede"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -32373,7 +32373,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-06"
-          é.bimbr.objeto: "Revestimento de parede"
+          bimbr.objeto: "Revestimento de parede"
           descrição: "Revestimento de parede"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -32386,7 +32386,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-06"
-          é.bimbr.objeto: "Revestimento de parede"
+          bimbr.objeto: "Revestimento de parede"
           descrição: "Revestimento de parede"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -32399,7 +32399,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-06"
-          é.bimbr.objeto: "Revestimento de parede"
+          bimbr.objeto: "Revestimento de parede"
           descrição: "Revestimento de parede"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "CodigoEAP"
@@ -32412,7 +32412,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-06"
-          é.bimbr.objeto: "Revestimento de parede"
+          bimbr.objeto: "Revestimento de parede"
           descrição: "Revestimento de parede"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "StatusExecucao"
@@ -32425,7 +32425,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-06"
-          é.bimbr.objeto: "Revestimento de parede"
+          bimbr.objeto: "Revestimento de parede"
           descrição: "Revestimento de parede"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "DataConclusao"
@@ -32438,7 +32438,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-06"
-          é.bimbr.objeto: "Revestimento de parede"
+          bimbr.objeto: "Revestimento de parede"
           descrição: "Revestimento de parede"
           ifc.pset: "Pset_CoveringCommon"
           ids.item: "Finish"
@@ -32451,7 +32451,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-06"
-          é.bimbr.objeto: "Revestimento de parede"
+          bimbr.objeto: "Revestimento de parede"
           descrição: "Revestimento de parede"
           ifc.qto: "Qto_CoveringBaseQuantities"
           ids.item: "NetArea"
@@ -32464,7 +32464,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-06"
-          é.bimbr.objeto: "Revestimento de parede"
+          bimbr.objeto: "Revestimento de parede"
           descrição: "Revestimento de parede"
           geometria: "(geometria)"
           ids.item: "E·3D·A"
@@ -32477,7 +32477,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-07"
-          é.bimbr.objeto: "Cobertura / telhado"
+          bimbr.objeto: "Cobertura / telhado"
           descrição: "Cobertura / telhado"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -32490,7 +32490,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-07"
-          é.bimbr.objeto: "Cobertura / telhado"
+          bimbr.objeto: "Cobertura / telhado"
           descrição: "Cobertura / telhado"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -32503,7 +32503,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-07"
-          é.bimbr.objeto: "Cobertura / telhado"
+          bimbr.objeto: "Cobertura / telhado"
           descrição: "Cobertura / telhado"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -32516,7 +32516,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-07"
-          é.bimbr.objeto: "Cobertura / telhado"
+          bimbr.objeto: "Cobertura / telhado"
           descrição: "Cobertura / telhado"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -32529,7 +32529,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-07"
-          é.bimbr.objeto: "Cobertura / telhado"
+          bimbr.objeto: "Cobertura / telhado"
           descrição: "Cobertura / telhado"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -32542,7 +32542,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-07"
-          é.bimbr.objeto: "Cobertura / telhado"
+          bimbr.objeto: "Cobertura / telhado"
           descrição: "Cobertura / telhado"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "CodigoEAP"
@@ -32555,7 +32555,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-07"
-          é.bimbr.objeto: "Cobertura / telhado"
+          bimbr.objeto: "Cobertura / telhado"
           descrição: "Cobertura / telhado"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "StatusExecucao"
@@ -32568,7 +32568,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-07"
-          é.bimbr.objeto: "Cobertura / telhado"
+          bimbr.objeto: "Cobertura / telhado"
           descrição: "Cobertura / telhado"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "DataConclusao"
@@ -32581,7 +32581,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-07"
-          é.bimbr.objeto: "Cobertura / telhado"
+          bimbr.objeto: "Cobertura / telhado"
           descrição: "Cobertura / telhado"
           ifc.pset: "Pset_RoofCommon"
           ids.item: "IsExternal"
@@ -32594,7 +32594,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-07"
-          é.bimbr.objeto: "Cobertura / telhado"
+          bimbr.objeto: "Cobertura / telhado"
           descrição: "Cobertura / telhado"
           ifc.qto: "Qto_RoofBaseQuantities"
           ids.item: "ProjectedArea"
@@ -32607,7 +32607,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-07"
-          é.bimbr.objeto: "Cobertura / telhado"
+          bimbr.objeto: "Cobertura / telhado"
           descrição: "Cobertura / telhado"
           ifc.qto: "Qto_RoofBaseQuantities"
           ids.item: "NetArea"
@@ -32620,7 +32620,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-07"
-          é.bimbr.objeto: "Cobertura / telhado"
+          bimbr.objeto: "Cobertura / telhado"
           descrição: "Cobertura / telhado"
           geometria: "(geometria)"
           ids.item: "E·3D·A"
@@ -32633,7 +32633,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-08"
-          é.bimbr.objeto: "Escada"
+          bimbr.objeto: "Escada"
           descrição: "Escada"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -32646,7 +32646,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-08"
-          é.bimbr.objeto: "Escada"
+          bimbr.objeto: "Escada"
           descrição: "Escada"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -32659,7 +32659,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-08"
-          é.bimbr.objeto: "Escada"
+          bimbr.objeto: "Escada"
           descrição: "Escada"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -32672,7 +32672,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-08"
-          é.bimbr.objeto: "Escada"
+          bimbr.objeto: "Escada"
           descrição: "Escada"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -32685,7 +32685,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-08"
-          é.bimbr.objeto: "Escada"
+          bimbr.objeto: "Escada"
           descrição: "Escada"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -32698,7 +32698,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-08"
-          é.bimbr.objeto: "Escada"
+          bimbr.objeto: "Escada"
           descrição: "Escada"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "CodigoEAP"
@@ -32711,7 +32711,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-08"
-          é.bimbr.objeto: "Escada"
+          bimbr.objeto: "Escada"
           descrição: "Escada"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "StatusExecucao"
@@ -32724,7 +32724,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-08"
-          é.bimbr.objeto: "Escada"
+          bimbr.objeto: "Escada"
           descrição: "Escada"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "DataConclusao"
@@ -32737,7 +32737,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-08"
-          é.bimbr.objeto: "Escada"
+          bimbr.objeto: "Escada"
           descrição: "Escada"
           ifc.pset: "Pset_StairCommon"
           ids.item: "NumberOfRiser"
@@ -32750,7 +32750,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-08"
-          é.bimbr.objeto: "Escada"
+          bimbr.objeto: "Escada"
           descrição: "Escada"
           ifc.pset: "Pset_StairCommon"
           ids.item: "RiserHeight"
@@ -32763,7 +32763,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-08"
-          é.bimbr.objeto: "Escada"
+          bimbr.objeto: "Escada"
           descrição: "Escada"
           ifc.pset: "Pset_StairCommon"
           ids.item: "TreadLength"
@@ -32776,7 +32776,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-08"
-          é.bimbr.objeto: "Escada"
+          bimbr.objeto: "Escada"
           descrição: "Escada"
           ifc.pset: "Pset_StairCommon"
           ids.item: "FireExit"
@@ -32789,7 +32789,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-08"
-          é.bimbr.objeto: "Escada"
+          bimbr.objeto: "Escada"
           descrição: "Escada"
           ifc.pset: "Pset_StairCommon"
           ids.item: "HandicapAccessible"
@@ -32802,7 +32802,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-08"
-          é.bimbr.objeto: "Escada"
+          bimbr.objeto: "Escada"
           descrição: "Escada"
           geometria: "(geometria)"
           ids.item: "E·3D·A"
@@ -32815,7 +32815,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-09"
-          é.bimbr.objeto: "Rampa"
+          bimbr.objeto: "Rampa"
           descrição: "Rampa"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -32828,7 +32828,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-09"
-          é.bimbr.objeto: "Rampa"
+          bimbr.objeto: "Rampa"
           descrição: "Rampa"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -32841,7 +32841,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-09"
-          é.bimbr.objeto: "Rampa"
+          bimbr.objeto: "Rampa"
           descrição: "Rampa"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -32854,7 +32854,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-09"
-          é.bimbr.objeto: "Rampa"
+          bimbr.objeto: "Rampa"
           descrição: "Rampa"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -32867,7 +32867,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-09"
-          é.bimbr.objeto: "Rampa"
+          bimbr.objeto: "Rampa"
           descrição: "Rampa"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -32880,7 +32880,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-09"
-          é.bimbr.objeto: "Rampa"
+          bimbr.objeto: "Rampa"
           descrição: "Rampa"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "CodigoEAP"
@@ -32893,7 +32893,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-09"
-          é.bimbr.objeto: "Rampa"
+          bimbr.objeto: "Rampa"
           descrição: "Rampa"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "StatusExecucao"
@@ -32906,7 +32906,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-09"
-          é.bimbr.objeto: "Rampa"
+          bimbr.objeto: "Rampa"
           descrição: "Rampa"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "DataConclusao"
@@ -32919,7 +32919,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-09"
-          é.bimbr.objeto: "Rampa"
+          bimbr.objeto: "Rampa"
           descrição: "Rampa"
           ifc.pset: "Pset_RampCommon"
           ids.item: "RequiredSlope"
@@ -32932,7 +32932,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-09"
-          é.bimbr.objeto: "Rampa"
+          bimbr.objeto: "Rampa"
           descrição: "Rampa"
           ifc.pset: "Pset_RampCommon"
           ids.item: "HandicapAccessible"
@@ -32945,7 +32945,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-09"
-          é.bimbr.objeto: "Rampa"
+          bimbr.objeto: "Rampa"
           descrição: "Rampa"
           geometria: "(geometria)"
           ids.item: "E·3D·A"
@@ -32958,7 +32958,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-10"
-          é.bimbr.objeto: "Guarda-corpo / corrimão"
+          bimbr.objeto: "Guarda-corpo / corrimão"
           descrição: "Guarda-corpo / corrimão"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -32971,7 +32971,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-10"
-          é.bimbr.objeto: "Guarda-corpo / corrimão"
+          bimbr.objeto: "Guarda-corpo / corrimão"
           descrição: "Guarda-corpo / corrimão"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -32984,7 +32984,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-10"
-          é.bimbr.objeto: "Guarda-corpo / corrimão"
+          bimbr.objeto: "Guarda-corpo / corrimão"
           descrição: "Guarda-corpo / corrimão"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -32997,7 +32997,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-10"
-          é.bimbr.objeto: "Guarda-corpo / corrimão"
+          bimbr.objeto: "Guarda-corpo / corrimão"
           descrição: "Guarda-corpo / corrimão"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -33010,7 +33010,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-10"
-          é.bimbr.objeto: "Guarda-corpo / corrimão"
+          bimbr.objeto: "Guarda-corpo / corrimão"
           descrição: "Guarda-corpo / corrimão"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -33023,7 +33023,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-10"
-          é.bimbr.objeto: "Guarda-corpo / corrimão"
+          bimbr.objeto: "Guarda-corpo / corrimão"
           descrição: "Guarda-corpo / corrimão"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "CodigoEAP"
@@ -33036,7 +33036,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-10"
-          é.bimbr.objeto: "Guarda-corpo / corrimão"
+          bimbr.objeto: "Guarda-corpo / corrimão"
           descrição: "Guarda-corpo / corrimão"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "StatusExecucao"
@@ -33049,7 +33049,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-10"
-          é.bimbr.objeto: "Guarda-corpo / corrimão"
+          bimbr.objeto: "Guarda-corpo / corrimão"
           descrição: "Guarda-corpo / corrimão"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "DataConclusao"
@@ -33062,7 +33062,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-10"
-          é.bimbr.objeto: "Guarda-corpo / corrimão"
+          bimbr.objeto: "Guarda-corpo / corrimão"
           descrição: "Guarda-corpo / corrimão"
           ifc.pset: "Pset_RailingCommon"
           ids.item: "Height"
@@ -33075,7 +33075,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-10"
-          é.bimbr.objeto: "Guarda-corpo / corrimão"
+          bimbr.objeto: "Guarda-corpo / corrimão"
           descrição: "Guarda-corpo / corrimão"
           ifc.qto: "Qto_RailingBaseQuantities"
           ids.item: "Length"
@@ -33088,7 +33088,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-10"
-          é.bimbr.objeto: "Guarda-corpo / corrimão"
+          bimbr.objeto: "Guarda-corpo / corrimão"
           descrição: "Guarda-corpo / corrimão"
           geometria: "(geometria)"
           ids.item: "E·3D·A"
@@ -33101,7 +33101,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-11"
-          é.bimbr.objeto: "Aparelho sanitário"
+          bimbr.objeto: "Aparelho sanitário"
           descrição: "Aparelho sanitário"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -33114,7 +33114,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-11"
-          é.bimbr.objeto: "Aparelho sanitário"
+          bimbr.objeto: "Aparelho sanitário"
           descrição: "Aparelho sanitário"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -33127,7 +33127,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-11"
-          é.bimbr.objeto: "Aparelho sanitário"
+          bimbr.objeto: "Aparelho sanitário"
           descrição: "Aparelho sanitário"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -33140,7 +33140,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-11"
-          é.bimbr.objeto: "Aparelho sanitário"
+          bimbr.objeto: "Aparelho sanitário"
           descrição: "Aparelho sanitário"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -33153,7 +33153,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-11"
-          é.bimbr.objeto: "Aparelho sanitário"
+          bimbr.objeto: "Aparelho sanitário"
           descrição: "Aparelho sanitário"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -33166,7 +33166,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-11"
-          é.bimbr.objeto: "Aparelho sanitário"
+          bimbr.objeto: "Aparelho sanitário"
           descrição: "Aparelho sanitário"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "CodigoEAP"
@@ -33179,7 +33179,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-11"
-          é.bimbr.objeto: "Aparelho sanitário"
+          bimbr.objeto: "Aparelho sanitário"
           descrição: "Aparelho sanitário"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "StatusExecucao"
@@ -33192,7 +33192,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-11"
-          é.bimbr.objeto: "Aparelho sanitário"
+          bimbr.objeto: "Aparelho sanitário"
           descrição: "Aparelho sanitário"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "DataConclusao"
@@ -33205,7 +33205,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-11"
-          é.bimbr.objeto: "Aparelho sanitário"
+          bimbr.objeto: "Aparelho sanitário"
           descrição: "Aparelho sanitário"
           tipo: "(tipo)"
           ids.item: "IfcSanitaryTerminalType — Name do tipo"
@@ -33218,7 +33218,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "A-11"
-          é.bimbr.objeto: "Aparelho sanitário"
+          bimbr.objeto: "Aparelho sanitário"
           descrição: "Aparelho sanitário"
           geometria: "(geometria)"
           ids.item: "E·3D·A"
@@ -33231,7 +33231,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-01"
-          é.bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
+          bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
           descrição: "Fundação direta (sapata, bloco, radier)"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -33244,7 +33244,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-01"
-          é.bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
+          bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
           descrição: "Fundação direta (sapata, bloco, radier)"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -33257,7 +33257,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-01"
-          é.bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
+          bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
           descrição: "Fundação direta (sapata, bloco, radier)"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -33270,7 +33270,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-01"
-          é.bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
+          bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
           descrição: "Fundação direta (sapata, bloco, radier)"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -33283,7 +33283,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-01"
-          é.bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
+          bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
           descrição: "Fundação direta (sapata, bloco, radier)"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -33296,7 +33296,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-01"
-          é.bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
+          bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
           descrição: "Fundação direta (sapata, bloco, radier)"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "CodigoEAP"
@@ -33309,7 +33309,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-01"
-          é.bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
+          bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
           descrição: "Fundação direta (sapata, bloco, radier)"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "StatusExecucao"
@@ -33322,7 +33322,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-01"
-          é.bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
+          bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
           descrição: "Fundação direta (sapata, bloco, radier)"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "DataConclusao"
@@ -33335,7 +33335,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-01"
-          é.bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
+          bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
           descrição: "Fundação direta (sapata, bloco, radier)"
           ifc.pset: "Pset_FootingCommon"
           ids.item: "LoadBearing"
@@ -33348,7 +33348,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-01"
-          é.bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
+          bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
           descrição: "Fundação direta (sapata, bloco, radier)"
           ifc.qto: "Qto_FootingBaseQuantities"
           ids.item: "GrossVolume"
@@ -33361,7 +33361,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-01"
-          é.bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
+          bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
           descrição: "Fundação direta (sapata, bloco, radier)"
           material: "(material)"
           ids.item: "IfcMaterial — classe do concreto"
@@ -33374,7 +33374,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-01"
-          é.bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
+          bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
           descrição: "Fundação direta (sapata, bloco, radier)"
           geometria: "(geometria)"
           ids.item: "E·3D·A"
@@ -33387,7 +33387,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-02"
-          é.bimbr.objeto: "Estaca"
+          bimbr.objeto: "Estaca"
           descrição: "Estaca"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -33400,7 +33400,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-02"
-          é.bimbr.objeto: "Estaca"
+          bimbr.objeto: "Estaca"
           descrição: "Estaca"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -33413,7 +33413,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-02"
-          é.bimbr.objeto: "Estaca"
+          bimbr.objeto: "Estaca"
           descrição: "Estaca"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -33426,7 +33426,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-02"
-          é.bimbr.objeto: "Estaca"
+          bimbr.objeto: "Estaca"
           descrição: "Estaca"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -33439,7 +33439,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-02"
-          é.bimbr.objeto: "Estaca"
+          bimbr.objeto: "Estaca"
           descrição: "Estaca"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -33452,7 +33452,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-02"
-          é.bimbr.objeto: "Estaca"
+          bimbr.objeto: "Estaca"
           descrição: "Estaca"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "CodigoEAP"
@@ -33465,7 +33465,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-02"
-          é.bimbr.objeto: "Estaca"
+          bimbr.objeto: "Estaca"
           descrição: "Estaca"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "StatusExecucao"
@@ -33478,7 +33478,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-02"
-          é.bimbr.objeto: "Estaca"
+          bimbr.objeto: "Estaca"
           descrição: "Estaca"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "DataConclusao"
@@ -33491,7 +33491,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-02"
-          é.bimbr.objeto: "Estaca"
+          bimbr.objeto: "Estaca"
           descrição: "Estaca"
           ifc.pset: "Pset_PileCommon"
           ids.item: "LoadBearing"
@@ -33504,7 +33504,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-02"
-          é.bimbr.objeto: "Estaca"
+          bimbr.objeto: "Estaca"
           descrição: "Estaca"
           ifc.qto: "Qto_PileBaseQuantities"
           ids.item: "Length"
@@ -33517,7 +33517,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-02"
-          é.bimbr.objeto: "Estaca"
+          bimbr.objeto: "Estaca"
           descrição: "Estaca"
           ifc.qto: "Qto_PileBaseQuantities"
           ids.item: "CrossSectionArea"
@@ -33530,7 +33530,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-02"
-          é.bimbr.objeto: "Estaca"
+          bimbr.objeto: "Estaca"
           descrição: "Estaca"
           geometria: "(geometria)"
           ids.item: "E·3D·A"
@@ -33543,7 +33543,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-03"
-          é.bimbr.objeto: "Pilar"
+          bimbr.objeto: "Pilar"
           descrição: "Pilar"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -33556,7 +33556,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-03"
-          é.bimbr.objeto: "Pilar"
+          bimbr.objeto: "Pilar"
           descrição: "Pilar"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -33569,7 +33569,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-03"
-          é.bimbr.objeto: "Pilar"
+          bimbr.objeto: "Pilar"
           descrição: "Pilar"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -33582,7 +33582,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-03"
-          é.bimbr.objeto: "Pilar"
+          bimbr.objeto: "Pilar"
           descrição: "Pilar"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -33595,7 +33595,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-03"
-          é.bimbr.objeto: "Pilar"
+          bimbr.objeto: "Pilar"
           descrição: "Pilar"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -33608,7 +33608,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-03"
-          é.bimbr.objeto: "Pilar"
+          bimbr.objeto: "Pilar"
           descrição: "Pilar"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "CodigoEAP"
@@ -33621,7 +33621,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-03"
-          é.bimbr.objeto: "Pilar"
+          bimbr.objeto: "Pilar"
           descrição: "Pilar"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "StatusExecucao"
@@ -33634,7 +33634,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-03"
-          é.bimbr.objeto: "Pilar"
+          bimbr.objeto: "Pilar"
           descrição: "Pilar"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "DataConclusao"
@@ -33647,7 +33647,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-03"
-          é.bimbr.objeto: "Pilar"
+          bimbr.objeto: "Pilar"
           descrição: "Pilar"
           ifc.pset: "Pset_ColumnCommon"
           ids.item: "LoadBearing"
@@ -33660,7 +33660,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-03"
-          é.bimbr.objeto: "Pilar"
+          bimbr.objeto: "Pilar"
           descrição: "Pilar"
           ifc.pset: "Pset_ColumnCommon"
           ids.item: "IsExternal"
@@ -33673,7 +33673,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-03"
-          é.bimbr.objeto: "Pilar"
+          bimbr.objeto: "Pilar"
           descrição: "Pilar"
           ifc.qto: "Qto_ColumnBaseQuantities"
           ids.item: "Length"
@@ -33686,7 +33686,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-03"
-          é.bimbr.objeto: "Pilar"
+          bimbr.objeto: "Pilar"
           descrição: "Pilar"
           ifc.qto: "Qto_ColumnBaseQuantities"
           ids.item: "CrossSectionArea"
@@ -33699,7 +33699,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-03"
-          é.bimbr.objeto: "Pilar"
+          bimbr.objeto: "Pilar"
           descrição: "Pilar"
           ifc.qto: "Qto_ColumnBaseQuantities"
           ids.item: "GrossVolume"
@@ -33712,7 +33712,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-03"
-          é.bimbr.objeto: "Pilar"
+          bimbr.objeto: "Pilar"
           descrição: "Pilar"
           material: "(material)"
           ids.item: "IfcMaterial — classe do concreto / aço"
@@ -33725,7 +33725,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-03"
-          é.bimbr.objeto: "Pilar"
+          bimbr.objeto: "Pilar"
           descrição: "Pilar"
           geometria: "(geometria)"
           ids.item: "E·3D·A"
@@ -33738,7 +33738,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-04"
-          é.bimbr.objeto: "Viga"
+          bimbr.objeto: "Viga"
           descrição: "Viga"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -33751,7 +33751,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-04"
-          é.bimbr.objeto: "Viga"
+          bimbr.objeto: "Viga"
           descrição: "Viga"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -33764,7 +33764,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-04"
-          é.bimbr.objeto: "Viga"
+          bimbr.objeto: "Viga"
           descrição: "Viga"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -33777,7 +33777,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-04"
-          é.bimbr.objeto: "Viga"
+          bimbr.objeto: "Viga"
           descrição: "Viga"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -33790,7 +33790,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-04"
-          é.bimbr.objeto: "Viga"
+          bimbr.objeto: "Viga"
           descrição: "Viga"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -33803,7 +33803,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-04"
-          é.bimbr.objeto: "Viga"
+          bimbr.objeto: "Viga"
           descrição: "Viga"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "CodigoEAP"
@@ -33816,7 +33816,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-04"
-          é.bimbr.objeto: "Viga"
+          bimbr.objeto: "Viga"
           descrição: "Viga"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "StatusExecucao"
@@ -33829,7 +33829,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-04"
-          é.bimbr.objeto: "Viga"
+          bimbr.objeto: "Viga"
           descrição: "Viga"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "DataConclusao"
@@ -33842,7 +33842,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-04"
-          é.bimbr.objeto: "Viga"
+          bimbr.objeto: "Viga"
           descrição: "Viga"
           ifc.pset: "Pset_BeamCommon"
           ids.item: "LoadBearing"
@@ -33855,7 +33855,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-04"
-          é.bimbr.objeto: "Viga"
+          bimbr.objeto: "Viga"
           descrição: "Viga"
           ifc.pset: "Pset_BeamCommon"
           ids.item: "Span"
@@ -33868,7 +33868,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-04"
-          é.bimbr.objeto: "Viga"
+          bimbr.objeto: "Viga"
           descrição: "Viga"
           ifc.qto: "Qto_BeamBaseQuantities"
           ids.item: "Length"
@@ -33881,7 +33881,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-04"
-          é.bimbr.objeto: "Viga"
+          bimbr.objeto: "Viga"
           descrição: "Viga"
           ifc.qto: "Qto_BeamBaseQuantities"
           ids.item: "CrossSectionArea"
@@ -33894,7 +33894,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-04"
-          é.bimbr.objeto: "Viga"
+          bimbr.objeto: "Viga"
           descrição: "Viga"
           ifc.qto: "Qto_BeamBaseQuantities"
           ids.item: "GrossVolume"
@@ -33907,7 +33907,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-04"
-          é.bimbr.objeto: "Viga"
+          bimbr.objeto: "Viga"
           descrição: "Viga"
           material: "(material)"
           ids.item: "IfcMaterial — classe do concreto / aço"
@@ -33920,7 +33920,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-04"
-          é.bimbr.objeto: "Viga"
+          bimbr.objeto: "Viga"
           descrição: "Viga"
           geometria: "(geometria)"
           ids.item: "E·3D·A"
@@ -33933,7 +33933,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-05"
-          é.bimbr.objeto: "Laje"
+          bimbr.objeto: "Laje"
           descrição: "Laje"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -33946,7 +33946,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-05"
-          é.bimbr.objeto: "Laje"
+          bimbr.objeto: "Laje"
           descrição: "Laje"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -33959,7 +33959,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-05"
-          é.bimbr.objeto: "Laje"
+          bimbr.objeto: "Laje"
           descrição: "Laje"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -33972,7 +33972,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-05"
-          é.bimbr.objeto: "Laje"
+          bimbr.objeto: "Laje"
           descrição: "Laje"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -33985,7 +33985,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-05"
-          é.bimbr.objeto: "Laje"
+          bimbr.objeto: "Laje"
           descrição: "Laje"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -33998,7 +33998,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-05"
-          é.bimbr.objeto: "Laje"
+          bimbr.objeto: "Laje"
           descrição: "Laje"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "CodigoEAP"
@@ -34011,7 +34011,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-05"
-          é.bimbr.objeto: "Laje"
+          bimbr.objeto: "Laje"
           descrição: "Laje"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "StatusExecucao"
@@ -34024,7 +34024,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-05"
-          é.bimbr.objeto: "Laje"
+          bimbr.objeto: "Laje"
           descrição: "Laje"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "DataConclusao"
@@ -34037,7 +34037,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-05"
-          é.bimbr.objeto: "Laje"
+          bimbr.objeto: "Laje"
           descrição: "Laje"
           ifc.pset: "Pset_SlabCommon"
           ids.item: "LoadBearing"
@@ -34050,7 +34050,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-05"
-          é.bimbr.objeto: "Laje"
+          bimbr.objeto: "Laje"
           descrição: "Laje"
           ifc.pset: "Pset_SlabCommon"
           ids.item: "IsExternal"
@@ -34063,7 +34063,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-05"
-          é.bimbr.objeto: "Laje"
+          bimbr.objeto: "Laje"
           descrição: "Laje"
           ifc.qto: "Qto_SlabBaseQuantities"
           ids.item: "NetArea"
@@ -34076,7 +34076,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-05"
-          é.bimbr.objeto: "Laje"
+          bimbr.objeto: "Laje"
           descrição: "Laje"
           ifc.qto: "Qto_SlabBaseQuantities"
           ids.item: "Depth"
@@ -34089,7 +34089,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-05"
-          é.bimbr.objeto: "Laje"
+          bimbr.objeto: "Laje"
           descrição: "Laje"
           ifc.qto: "Qto_SlabBaseQuantities"
           ids.item: "GrossVolume"
@@ -34102,7 +34102,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-05"
-          é.bimbr.objeto: "Laje"
+          bimbr.objeto: "Laje"
           descrição: "Laje"
           material: "(material)"
           ids.item: "IfcMaterial — classe do concreto"
@@ -34115,7 +34115,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-05"
-          é.bimbr.objeto: "Laje"
+          bimbr.objeto: "Laje"
           descrição: "Laje"
           geometria: "(geometria)"
           ids.item: "E·3D·A"
@@ -34128,7 +34128,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-06"
-          é.bimbr.objeto: "Parede estrutural"
+          bimbr.objeto: "Parede estrutural"
           descrição: "Parede estrutural"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -34141,7 +34141,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-06"
-          é.bimbr.objeto: "Parede estrutural"
+          bimbr.objeto: "Parede estrutural"
           descrição: "Parede estrutural"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -34154,7 +34154,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-06"
-          é.bimbr.objeto: "Parede estrutural"
+          bimbr.objeto: "Parede estrutural"
           descrição: "Parede estrutural"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -34167,7 +34167,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-06"
-          é.bimbr.objeto: "Parede estrutural"
+          bimbr.objeto: "Parede estrutural"
           descrição: "Parede estrutural"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -34180,7 +34180,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-06"
-          é.bimbr.objeto: "Parede estrutural"
+          bimbr.objeto: "Parede estrutural"
           descrição: "Parede estrutural"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -34193,7 +34193,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-06"
-          é.bimbr.objeto: "Parede estrutural"
+          bimbr.objeto: "Parede estrutural"
           descrição: "Parede estrutural"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "CodigoEAP"
@@ -34206,7 +34206,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-06"
-          é.bimbr.objeto: "Parede estrutural"
+          bimbr.objeto: "Parede estrutural"
           descrição: "Parede estrutural"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "StatusExecucao"
@@ -34219,7 +34219,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-06"
-          é.bimbr.objeto: "Parede estrutural"
+          bimbr.objeto: "Parede estrutural"
           descrição: "Parede estrutural"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "DataConclusao"
@@ -34232,7 +34232,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-06"
-          é.bimbr.objeto: "Parede estrutural"
+          bimbr.objeto: "Parede estrutural"
           descrição: "Parede estrutural"
           ifc.pset: "Pset_WallCommon"
           ids.item: "LoadBearing"
@@ -34245,7 +34245,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-06"
-          é.bimbr.objeto: "Parede estrutural"
+          bimbr.objeto: "Parede estrutural"
           descrição: "Parede estrutural"
           ifc.qto: "Qto_WallBaseQuantities"
           ids.item: "NetVolume"
@@ -34258,7 +34258,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-06"
-          é.bimbr.objeto: "Parede estrutural"
+          bimbr.objeto: "Parede estrutural"
           descrição: "Parede estrutural"
           material: "(material)"
           ids.item: "IfcMaterial — classe do concreto / bloco estrutural"
@@ -34271,7 +34271,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-06"
-          é.bimbr.objeto: "Parede estrutural"
+          bimbr.objeto: "Parede estrutural"
           descrição: "Parede estrutural"
           geometria: "(geometria)"
           ids.item: "E·3D·A"
@@ -34284,7 +34284,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-07"
-          é.bimbr.objeto: "Armadura"
+          bimbr.objeto: "Armadura"
           descrição: "Armadura"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -34297,7 +34297,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-07"
-          é.bimbr.objeto: "Armadura"
+          bimbr.objeto: "Armadura"
           descrição: "Armadura"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -34310,7 +34310,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-07"
-          é.bimbr.objeto: "Armadura"
+          bimbr.objeto: "Armadura"
           descrição: "Armadura"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -34323,7 +34323,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-07"
-          é.bimbr.objeto: "Armadura"
+          bimbr.objeto: "Armadura"
           descrição: "Armadura"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -34336,7 +34336,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-07"
-          é.bimbr.objeto: "Armadura"
+          bimbr.objeto: "Armadura"
           descrição: "Armadura"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -34349,7 +34349,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-07"
-          é.bimbr.objeto: "Armadura"
+          bimbr.objeto: "Armadura"
           descrição: "Armadura"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "CodigoEAP"
@@ -34362,7 +34362,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-07"
-          é.bimbr.objeto: "Armadura"
+          bimbr.objeto: "Armadura"
           descrição: "Armadura"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "StatusExecucao"
@@ -34375,7 +34375,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-07"
-          é.bimbr.objeto: "Armadura"
+          bimbr.objeto: "Armadura"
           descrição: "Armadura"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "DataConclusao"
@@ -34388,7 +34388,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-07"
-          é.bimbr.objeto: "Armadura"
+          bimbr.objeto: "Armadura"
           descrição: "Armadura"
           ifc.atributo: "(atributo)"
           ids.item: "NominalDiameter"
@@ -34401,7 +34401,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "E-07"
-          é.bimbr.objeto: "Armadura"
+          bimbr.objeto: "Armadura"
           descrição: "Armadura"
           geometria: "(geometria)"
           ids.item: "E·3D·A"
@@ -34414,7 +34414,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-01"
-          é.bimbr.objeto: "Tubulação de água"
+          bimbr.objeto: "Tubulação de água"
           descrição: "Tubulação de água"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -34427,7 +34427,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-01"
-          é.bimbr.objeto: "Tubulação de água"
+          bimbr.objeto: "Tubulação de água"
           descrição: "Tubulação de água"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -34440,7 +34440,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-01"
-          é.bimbr.objeto: "Tubulação de água"
+          bimbr.objeto: "Tubulação de água"
           descrição: "Tubulação de água"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -34453,7 +34453,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-01"
-          é.bimbr.objeto: "Tubulação de água"
+          bimbr.objeto: "Tubulação de água"
           descrição: "Tubulação de água"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -34466,7 +34466,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-01"
-          é.bimbr.objeto: "Tubulação de água"
+          bimbr.objeto: "Tubulação de água"
           descrição: "Tubulação de água"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -34479,7 +34479,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-01"
-          é.bimbr.objeto: "Tubulação de água"
+          bimbr.objeto: "Tubulação de água"
           descrição: "Tubulação de água"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "CodigoEAP"
@@ -34492,7 +34492,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-01"
-          é.bimbr.objeto: "Tubulação de água"
+          bimbr.objeto: "Tubulação de água"
           descrição: "Tubulação de água"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "StatusExecucao"
@@ -34505,7 +34505,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-01"
-          é.bimbr.objeto: "Tubulação de água"
+          bimbr.objeto: "Tubulação de água"
           descrição: "Tubulação de água"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "DataConclusao"
@@ -34518,7 +34518,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-01"
-          é.bimbr.objeto: "Tubulação de água"
+          bimbr.objeto: "Tubulação de água"
           descrição: "Tubulação de água"
           ifc.pset: "Pset_PipeSegmentTypeCommon"
           ids.item: "NominalDiameter"
@@ -34531,7 +34531,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-01"
-          é.bimbr.objeto: "Tubulação de água"
+          bimbr.objeto: "Tubulação de água"
           descrição: "Tubulação de água"
           ifc.qto: "Qto_PipeSegmentBaseQuantities"
           ids.item: "Length"
@@ -34544,7 +34544,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-01"
-          é.bimbr.objeto: "Tubulação de água"
+          bimbr.objeto: "Tubulação de água"
           descrição: "Tubulação de água"
           material: "(material)"
           ids.item: "IfcMaterial"
@@ -34557,7 +34557,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-01"
-          é.bimbr.objeto: "Tubulação de água"
+          bimbr.objeto: "Tubulação de água"
           descrição: "Tubulação de água"
           sistema: "(sistema)"
           ids.item: "IfcSystem / IfcDistributionSystem — pertencimento"
@@ -34570,7 +34570,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-01"
-          é.bimbr.objeto: "Tubulação de água"
+          bimbr.objeto: "Tubulação de água"
           descrição: "Tubulação de água"
           geometria: "(geometria)"
           ids.item: "E·3D·A"
@@ -34583,7 +34583,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-02"
-          é.bimbr.objeto: "Conexão hidráulica"
+          bimbr.objeto: "Conexão hidráulica"
           descrição: "Conexão hidráulica"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -34596,7 +34596,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-02"
-          é.bimbr.objeto: "Conexão hidráulica"
+          bimbr.objeto: "Conexão hidráulica"
           descrição: "Conexão hidráulica"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -34609,7 +34609,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-02"
-          é.bimbr.objeto: "Conexão hidráulica"
+          bimbr.objeto: "Conexão hidráulica"
           descrição: "Conexão hidráulica"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -34622,7 +34622,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-02"
-          é.bimbr.objeto: "Conexão hidráulica"
+          bimbr.objeto: "Conexão hidráulica"
           descrição: "Conexão hidráulica"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -34635,7 +34635,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-02"
-          é.bimbr.objeto: "Conexão hidráulica"
+          bimbr.objeto: "Conexão hidráulica"
           descrição: "Conexão hidráulica"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -34648,7 +34648,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-02"
-          é.bimbr.objeto: "Conexão hidráulica"
+          bimbr.objeto: "Conexão hidráulica"
           descrição: "Conexão hidráulica"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "CodigoEAP"
@@ -34661,7 +34661,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-02"
-          é.bimbr.objeto: "Conexão hidráulica"
+          bimbr.objeto: "Conexão hidráulica"
           descrição: "Conexão hidráulica"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "StatusExecucao"
@@ -34674,7 +34674,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-02"
-          é.bimbr.objeto: "Conexão hidráulica"
+          bimbr.objeto: "Conexão hidráulica"
           descrição: "Conexão hidráulica"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "DataConclusao"
@@ -34687,7 +34687,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-02"
-          é.bimbr.objeto: "Conexão hidráulica"
+          bimbr.objeto: "Conexão hidráulica"
           descrição: "Conexão hidráulica"
           tipo: "(tipo)"
           ids.item: "IfcPipeFittingType — Name do tipo (diâmetro nominal no nome do tipo)"
@@ -34700,7 +34700,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-02"
-          é.bimbr.objeto: "Conexão hidráulica"
+          bimbr.objeto: "Conexão hidráulica"
           descrição: "Conexão hidráulica"
           geometria: "(geometria)"
           ids.item: "E·3D·A"
@@ -34713,7 +34713,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-03"
-          é.bimbr.objeto: "Registro / válvula"
+          bimbr.objeto: "Registro / válvula"
           descrição: "Registro / válvula"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -34726,7 +34726,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-03"
-          é.bimbr.objeto: "Registro / válvula"
+          bimbr.objeto: "Registro / válvula"
           descrição: "Registro / válvula"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -34739,7 +34739,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-03"
-          é.bimbr.objeto: "Registro / válvula"
+          bimbr.objeto: "Registro / válvula"
           descrição: "Registro / válvula"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -34752,7 +34752,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-03"
-          é.bimbr.objeto: "Registro / válvula"
+          bimbr.objeto: "Registro / válvula"
           descrição: "Registro / válvula"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -34765,7 +34765,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-03"
-          é.bimbr.objeto: "Registro / válvula"
+          bimbr.objeto: "Registro / válvula"
           descrição: "Registro / válvula"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -34778,7 +34778,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-03"
-          é.bimbr.objeto: "Registro / válvula"
+          bimbr.objeto: "Registro / válvula"
           descrição: "Registro / válvula"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "CodigoEAP"
@@ -34791,7 +34791,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-03"
-          é.bimbr.objeto: "Registro / válvula"
+          bimbr.objeto: "Registro / válvula"
           descrição: "Registro / válvula"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "StatusExecucao"
@@ -34804,7 +34804,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-03"
-          é.bimbr.objeto: "Registro / válvula"
+          bimbr.objeto: "Registro / válvula"
           descrição: "Registro / válvula"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "DataConclusao"
@@ -34817,7 +34817,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-03"
-          é.bimbr.objeto: "Registro / válvula"
+          bimbr.objeto: "Registro / válvula"
           descrição: "Registro / válvula"
           ifc.pset: "Pset_ValveTypeCommon"
           ids.item: "Size"
@@ -34830,7 +34830,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-03"
-          é.bimbr.objeto: "Registro / válvula"
+          bimbr.objeto: "Registro / válvula"
           descrição: "Registro / válvula"
           geometria: "(geometria)"
           ids.item: "E·3D·A"
@@ -34843,7 +34843,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-04"
-          é.bimbr.objeto: "Reservatório"
+          bimbr.objeto: "Reservatório"
           descrição: "Reservatório"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -34856,7 +34856,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-04"
-          é.bimbr.objeto: "Reservatório"
+          bimbr.objeto: "Reservatório"
           descrição: "Reservatório"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -34869,7 +34869,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-04"
-          é.bimbr.objeto: "Reservatório"
+          bimbr.objeto: "Reservatório"
           descrição: "Reservatório"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -34882,7 +34882,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-04"
-          é.bimbr.objeto: "Reservatório"
+          bimbr.objeto: "Reservatório"
           descrição: "Reservatório"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -34895,7 +34895,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-04"
-          é.bimbr.objeto: "Reservatório"
+          bimbr.objeto: "Reservatório"
           descrição: "Reservatório"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -34908,7 +34908,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-04"
-          é.bimbr.objeto: "Reservatório"
+          bimbr.objeto: "Reservatório"
           descrição: "Reservatório"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "CodigoEAP"
@@ -34921,7 +34921,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-04"
-          é.bimbr.objeto: "Reservatório"
+          bimbr.objeto: "Reservatório"
           descrição: "Reservatório"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "StatusExecucao"
@@ -34934,7 +34934,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-04"
-          é.bimbr.objeto: "Reservatório"
+          bimbr.objeto: "Reservatório"
           descrição: "Reservatório"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "DataConclusao"
@@ -34947,7 +34947,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-04"
-          é.bimbr.objeto: "Reservatório"
+          bimbr.objeto: "Reservatório"
           descrição: "Reservatório"
           ifc.pset: "Pset_TankTypeCommon"
           ids.item: "NominalCapacity"
@@ -34960,7 +34960,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-04"
-          é.bimbr.objeto: "Reservatório"
+          bimbr.objeto: "Reservatório"
           descrição: "Reservatório"
           geometria: "(geometria)"
           ids.item: "E·3D·A"
@@ -34973,7 +34973,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-05"
-          é.bimbr.objeto: "Tubulação de esgoto / pluvial"
+          bimbr.objeto: "Tubulação de esgoto / pluvial"
           descrição: "Tubulação de esgoto / pluvial"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -34986,7 +34986,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-05"
-          é.bimbr.objeto: "Tubulação de esgoto / pluvial"
+          bimbr.objeto: "Tubulação de esgoto / pluvial"
           descrição: "Tubulação de esgoto / pluvial"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -34999,7 +34999,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-05"
-          é.bimbr.objeto: "Tubulação de esgoto / pluvial"
+          bimbr.objeto: "Tubulação de esgoto / pluvial"
           descrição: "Tubulação de esgoto / pluvial"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -35012,7 +35012,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-05"
-          é.bimbr.objeto: "Tubulação de esgoto / pluvial"
+          bimbr.objeto: "Tubulação de esgoto / pluvial"
           descrição: "Tubulação de esgoto / pluvial"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -35025,7 +35025,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-05"
-          é.bimbr.objeto: "Tubulação de esgoto / pluvial"
+          bimbr.objeto: "Tubulação de esgoto / pluvial"
           descrição: "Tubulação de esgoto / pluvial"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -35038,7 +35038,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-05"
-          é.bimbr.objeto: "Tubulação de esgoto / pluvial"
+          bimbr.objeto: "Tubulação de esgoto / pluvial"
           descrição: "Tubulação de esgoto / pluvial"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "CodigoEAP"
@@ -35051,7 +35051,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-05"
-          é.bimbr.objeto: "Tubulação de esgoto / pluvial"
+          bimbr.objeto: "Tubulação de esgoto / pluvial"
           descrição: "Tubulação de esgoto / pluvial"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "StatusExecucao"
@@ -35064,7 +35064,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-05"
-          é.bimbr.objeto: "Tubulação de esgoto / pluvial"
+          bimbr.objeto: "Tubulação de esgoto / pluvial"
           descrição: "Tubulação de esgoto / pluvial"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "DataConclusao"
@@ -35077,7 +35077,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-05"
-          é.bimbr.objeto: "Tubulação de esgoto / pluvial"
+          bimbr.objeto: "Tubulação de esgoto / pluvial"
           descrição: "Tubulação de esgoto / pluvial"
           ifc.pset: "Pset_PipeSegmentTypeCommon"
           ids.item: "NominalDiameter"
@@ -35090,7 +35090,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-05"
-          é.bimbr.objeto: "Tubulação de esgoto / pluvial"
+          bimbr.objeto: "Tubulação de esgoto / pluvial"
           descrição: "Tubulação de esgoto / pluvial"
           ifc.qto: "Qto_PipeSegmentBaseQuantities"
           ids.item: "Length"
@@ -35103,7 +35103,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-05"
-          é.bimbr.objeto: "Tubulação de esgoto / pluvial"
+          bimbr.objeto: "Tubulação de esgoto / pluvial"
           descrição: "Tubulação de esgoto / pluvial"
           sistema: "(sistema)"
           ids.item: "IfcDistributionSystem — esgoto, ventilação, pluvial"
@@ -35116,7 +35116,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-05"
-          é.bimbr.objeto: "Tubulação de esgoto / pluvial"
+          bimbr.objeto: "Tubulação de esgoto / pluvial"
           descrição: "Tubulação de esgoto / pluvial"
           geometria: "(geometria)"
           ids.item: "E·3D·A"
@@ -35129,7 +35129,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-06"
-          é.bimbr.objeto: "Caixa de inspeção / gordura / passagem"
+          bimbr.objeto: "Caixa de inspeção / gordura / passagem"
           descrição: "Caixa de inspeção / gordura / passagem"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -35142,7 +35142,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-06"
-          é.bimbr.objeto: "Caixa de inspeção / gordura / passagem"
+          bimbr.objeto: "Caixa de inspeção / gordura / passagem"
           descrição: "Caixa de inspeção / gordura / passagem"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -35155,7 +35155,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-06"
-          é.bimbr.objeto: "Caixa de inspeção / gordura / passagem"
+          bimbr.objeto: "Caixa de inspeção / gordura / passagem"
           descrição: "Caixa de inspeção / gordura / passagem"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -35168,7 +35168,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-06"
-          é.bimbr.objeto: "Caixa de inspeção / gordura / passagem"
+          bimbr.objeto: "Caixa de inspeção / gordura / passagem"
           descrição: "Caixa de inspeção / gordura / passagem"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -35181,7 +35181,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-06"
-          é.bimbr.objeto: "Caixa de inspeção / gordura / passagem"
+          bimbr.objeto: "Caixa de inspeção / gordura / passagem"
           descrição: "Caixa de inspeção / gordura / passagem"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -35194,7 +35194,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-06"
-          é.bimbr.objeto: "Caixa de inspeção / gordura / passagem"
+          bimbr.objeto: "Caixa de inspeção / gordura / passagem"
           descrição: "Caixa de inspeção / gordura / passagem"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "CodigoEAP"
@@ -35207,7 +35207,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-06"
-          é.bimbr.objeto: "Caixa de inspeção / gordura / passagem"
+          bimbr.objeto: "Caixa de inspeção / gordura / passagem"
           descrição: "Caixa de inspeção / gordura / passagem"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "StatusExecucao"
@@ -35220,7 +35220,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-06"
-          é.bimbr.objeto: "Caixa de inspeção / gordura / passagem"
+          bimbr.objeto: "Caixa de inspeção / gordura / passagem"
           descrição: "Caixa de inspeção / gordura / passagem"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "DataConclusao"
@@ -35233,7 +35233,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-06"
-          é.bimbr.objeto: "Caixa de inspeção / gordura / passagem"
+          bimbr.objeto: "Caixa de inspeção / gordura / passagem"
           descrição: "Caixa de inspeção / gordura / passagem"
           tipo: "(tipo)"
           ids.item: "IfcDistributionChamberElementType — Name do tipo"
@@ -35246,7 +35246,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-06"
-          é.bimbr.objeto: "Caixa de inspeção / gordura / passagem"
+          bimbr.objeto: "Caixa de inspeção / gordura / passagem"
           descrição: "Caixa de inspeção / gordura / passagem"
           geometria: "(geometria)"
           ids.item: "E·3D·A"
@@ -35259,7 +35259,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-07"
-          é.bimbr.objeto: "Quadro de distribuição"
+          bimbr.objeto: "Quadro de distribuição"
           descrição: "Quadro de distribuição"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -35272,7 +35272,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-07"
-          é.bimbr.objeto: "Quadro de distribuição"
+          bimbr.objeto: "Quadro de distribuição"
           descrição: "Quadro de distribuição"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -35285,7 +35285,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-07"
-          é.bimbr.objeto: "Quadro de distribuição"
+          bimbr.objeto: "Quadro de distribuição"
           descrição: "Quadro de distribuição"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -35298,7 +35298,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-07"
-          é.bimbr.objeto: "Quadro de distribuição"
+          bimbr.objeto: "Quadro de distribuição"
           descrição: "Quadro de distribuição"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -35311,7 +35311,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-07"
-          é.bimbr.objeto: "Quadro de distribuição"
+          bimbr.objeto: "Quadro de distribuição"
           descrição: "Quadro de distribuição"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -35324,7 +35324,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-07"
-          é.bimbr.objeto: "Quadro de distribuição"
+          bimbr.objeto: "Quadro de distribuição"
           descrição: "Quadro de distribuição"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "CodigoEAP"
@@ -35337,7 +35337,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-07"
-          é.bimbr.objeto: "Quadro de distribuição"
+          bimbr.objeto: "Quadro de distribuição"
           descrição: "Quadro de distribuição"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "StatusExecucao"
@@ -35350,7 +35350,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-07"
-          é.bimbr.objeto: "Quadro de distribuição"
+          bimbr.objeto: "Quadro de distribuição"
           descrição: "Quadro de distribuição"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "DataConclusao"
@@ -35363,7 +35363,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-07"
-          é.bimbr.objeto: "Quadro de distribuição"
+          bimbr.objeto: "Quadro de distribuição"
           descrição: "Quadro de distribuição"
           ifc.atributo: "(atributo)"
           ids.item: "Name — identificação do quadro (QD-nn)"
@@ -35376,7 +35376,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-07"
-          é.bimbr.objeto: "Quadro de distribuição"
+          bimbr.objeto: "Quadro de distribuição"
           descrição: "Quadro de distribuição"
           ifc.pset: "Pset_ElectricDistributionBoardTypeCommon"
           ids.item: "Reference"
@@ -35389,7 +35389,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-07"
-          é.bimbr.objeto: "Quadro de distribuição"
+          bimbr.objeto: "Quadro de distribuição"
           descrição: "Quadro de distribuição"
           geometria: "(geometria)"
           ids.item: "E·3D·A"
@@ -35402,7 +35402,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-08"
-          é.bimbr.objeto: "Disjuntor / dispositivo de proteção"
+          bimbr.objeto: "Disjuntor / dispositivo de proteção"
           descrição: "Disjuntor / dispositivo de proteção"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -35415,7 +35415,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-08"
-          é.bimbr.objeto: "Disjuntor / dispositivo de proteção"
+          bimbr.objeto: "Disjuntor / dispositivo de proteção"
           descrição: "Disjuntor / dispositivo de proteção"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -35428,7 +35428,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-08"
-          é.bimbr.objeto: "Disjuntor / dispositivo de proteção"
+          bimbr.objeto: "Disjuntor / dispositivo de proteção"
           descrição: "Disjuntor / dispositivo de proteção"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -35441,7 +35441,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-08"
-          é.bimbr.objeto: "Disjuntor / dispositivo de proteção"
+          bimbr.objeto: "Disjuntor / dispositivo de proteção"
           descrição: "Disjuntor / dispositivo de proteção"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -35454,7 +35454,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-08"
-          é.bimbr.objeto: "Disjuntor / dispositivo de proteção"
+          bimbr.objeto: "Disjuntor / dispositivo de proteção"
           descrição: "Disjuntor / dispositivo de proteção"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -35467,7 +35467,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-08"
-          é.bimbr.objeto: "Disjuntor / dispositivo de proteção"
+          bimbr.objeto: "Disjuntor / dispositivo de proteção"
           descrição: "Disjuntor / dispositivo de proteção"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "CodigoEAP"
@@ -35480,7 +35480,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-08"
-          é.bimbr.objeto: "Disjuntor / dispositivo de proteção"
+          bimbr.objeto: "Disjuntor / dispositivo de proteção"
           descrição: "Disjuntor / dispositivo de proteção"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "StatusExecucao"
@@ -35493,7 +35493,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-08"
-          é.bimbr.objeto: "Disjuntor / dispositivo de proteção"
+          bimbr.objeto: "Disjuntor / dispositivo de proteção"
           descrição: "Disjuntor / dispositivo de proteção"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "DataConclusao"
@@ -35506,7 +35506,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-08"
-          é.bimbr.objeto: "Disjuntor / dispositivo de proteção"
+          bimbr.objeto: "Disjuntor / dispositivo de proteção"
           descrição: "Disjuntor / dispositivo de proteção"
           tipo: "(tipo)"
           ids.item: "IfcProtectiveDeviceType — Name do tipo (corrente nominal)"
@@ -35519,7 +35519,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-08"
-          é.bimbr.objeto: "Disjuntor / dispositivo de proteção"
+          bimbr.objeto: "Disjuntor / dispositivo de proteção"
           descrição: "Disjuntor / dispositivo de proteção"
           geometria: "(geometria)"
           ids.item: "E·3D·A"
@@ -35532,7 +35532,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-09"
-          é.bimbr.objeto: "Eletroduto / eletrocalha"
+          bimbr.objeto: "Eletroduto / eletrocalha"
           descrição: "Eletroduto / eletrocalha"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -35545,7 +35545,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-09"
-          é.bimbr.objeto: "Eletroduto / eletrocalha"
+          bimbr.objeto: "Eletroduto / eletrocalha"
           descrição: "Eletroduto / eletrocalha"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -35558,7 +35558,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-09"
-          é.bimbr.objeto: "Eletroduto / eletrocalha"
+          bimbr.objeto: "Eletroduto / eletrocalha"
           descrição: "Eletroduto / eletrocalha"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -35571,7 +35571,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-09"
-          é.bimbr.objeto: "Eletroduto / eletrocalha"
+          bimbr.objeto: "Eletroduto / eletrocalha"
           descrição: "Eletroduto / eletrocalha"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -35584,7 +35584,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-09"
-          é.bimbr.objeto: "Eletroduto / eletrocalha"
+          bimbr.objeto: "Eletroduto / eletrocalha"
           descrição: "Eletroduto / eletrocalha"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -35597,7 +35597,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-09"
-          é.bimbr.objeto: "Eletroduto / eletrocalha"
+          bimbr.objeto: "Eletroduto / eletrocalha"
           descrição: "Eletroduto / eletrocalha"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "CodigoEAP"
@@ -35610,7 +35610,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-09"
-          é.bimbr.objeto: "Eletroduto / eletrocalha"
+          bimbr.objeto: "Eletroduto / eletrocalha"
           descrição: "Eletroduto / eletrocalha"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "StatusExecucao"
@@ -35623,7 +35623,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-09"
-          é.bimbr.objeto: "Eletroduto / eletrocalha"
+          bimbr.objeto: "Eletroduto / eletrocalha"
           descrição: "Eletroduto / eletrocalha"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "DataConclusao"
@@ -35636,7 +35636,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-09"
-          é.bimbr.objeto: "Eletroduto / eletrocalha"
+          bimbr.objeto: "Eletroduto / eletrocalha"
           descrição: "Eletroduto / eletrocalha"
           ifc.pset: "Pset_CableCarrierSegmentTypeConduitSegment"
           ids.item: "NominalWidth"
@@ -35649,7 +35649,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-09"
-          é.bimbr.objeto: "Eletroduto / eletrocalha"
+          bimbr.objeto: "Eletroduto / eletrocalha"
           descrição: "Eletroduto / eletrocalha"
           ifc.qto: "Qto_CableCarrierSegmentBaseQuantities"
           ids.item: "Length"
@@ -35662,7 +35662,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-09"
-          é.bimbr.objeto: "Eletroduto / eletrocalha"
+          bimbr.objeto: "Eletroduto / eletrocalha"
           descrição: "Eletroduto / eletrocalha"
           geometria: "(geometria)"
           ids.item: "E·3D·A"
@@ -35675,7 +35675,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-10"
-          é.bimbr.objeto: "Circuito / condutor"
+          bimbr.objeto: "Circuito / condutor"
           descrição: "Circuito / condutor"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -35688,7 +35688,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-10"
-          é.bimbr.objeto: "Circuito / condutor"
+          bimbr.objeto: "Circuito / condutor"
           descrição: "Circuito / condutor"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -35701,7 +35701,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-10"
-          é.bimbr.objeto: "Circuito / condutor"
+          bimbr.objeto: "Circuito / condutor"
           descrição: "Circuito / condutor"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -35714,7 +35714,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-10"
-          é.bimbr.objeto: "Circuito / condutor"
+          bimbr.objeto: "Circuito / condutor"
           descrição: "Circuito / condutor"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -35727,7 +35727,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-10"
-          é.bimbr.objeto: "Circuito / condutor"
+          bimbr.objeto: "Circuito / condutor"
           descrição: "Circuito / condutor"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -35740,7 +35740,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-10"
-          é.bimbr.objeto: "Circuito / condutor"
+          bimbr.objeto: "Circuito / condutor"
           descrição: "Circuito / condutor"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "CodigoEAP"
@@ -35753,7 +35753,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-10"
-          é.bimbr.objeto: "Circuito / condutor"
+          bimbr.objeto: "Circuito / condutor"
           descrição: "Circuito / condutor"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "StatusExecucao"
@@ -35766,7 +35766,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-10"
-          é.bimbr.objeto: "Circuito / condutor"
+          bimbr.objeto: "Circuito / condutor"
           descrição: "Circuito / condutor"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "DataConclusao"
@@ -35779,7 +35779,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-10"
-          é.bimbr.objeto: "Circuito / condutor"
+          bimbr.objeto: "Circuito / condutor"
           descrição: "Circuito / condutor"
           sistema: "(sistema)"
           ids.item: "IfcDistributionSystem — circuito e quadro de origem"
@@ -35792,7 +35792,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-10"
-          é.bimbr.objeto: "Circuito / condutor"
+          bimbr.objeto: "Circuito / condutor"
           descrição: "Circuito / condutor"
           geometria: "(geometria)"
           ids.item: "E·3D·A"
@@ -35805,7 +35805,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-11"
-          é.bimbr.objeto: "Tomada"
+          bimbr.objeto: "Tomada"
           descrição: "Tomada"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -35818,7 +35818,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-11"
-          é.bimbr.objeto: "Tomada"
+          bimbr.objeto: "Tomada"
           descrição: "Tomada"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -35831,7 +35831,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-11"
-          é.bimbr.objeto: "Tomada"
+          bimbr.objeto: "Tomada"
           descrição: "Tomada"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -35844,7 +35844,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-11"
-          é.bimbr.objeto: "Tomada"
+          bimbr.objeto: "Tomada"
           descrição: "Tomada"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -35857,7 +35857,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-11"
-          é.bimbr.objeto: "Tomada"
+          bimbr.objeto: "Tomada"
           descrição: "Tomada"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -35870,7 +35870,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-11"
-          é.bimbr.objeto: "Tomada"
+          bimbr.objeto: "Tomada"
           descrição: "Tomada"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "CodigoEAP"
@@ -35883,7 +35883,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-11"
-          é.bimbr.objeto: "Tomada"
+          bimbr.objeto: "Tomada"
           descrição: "Tomada"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "StatusExecucao"
@@ -35896,7 +35896,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-11"
-          é.bimbr.objeto: "Tomada"
+          bimbr.objeto: "Tomada"
           descrição: "Tomada"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "DataConclusao"
@@ -35909,7 +35909,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-11"
-          é.bimbr.objeto: "Tomada"
+          bimbr.objeto: "Tomada"
           descrição: "Tomada"
           ifc.pset: "Pset_OutletTypeCommon"
           ids.item: "NumberOfSockets"
@@ -35922,7 +35922,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-11"
-          é.bimbr.objeto: "Tomada"
+          bimbr.objeto: "Tomada"
           descrição: "Tomada"
           sistema: "(sistema)"
           ids.item: "IfcDistributionSystem — circuito"
@@ -35935,7 +35935,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-11"
-          é.bimbr.objeto: "Tomada"
+          bimbr.objeto: "Tomada"
           descrição: "Tomada"
           geometria: "(geometria)"
           ids.item: "E·3D·A"
@@ -35948,7 +35948,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-12"
-          é.bimbr.objeto: "Interruptor"
+          bimbr.objeto: "Interruptor"
           descrição: "Interruptor"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -35961,7 +35961,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-12"
-          é.bimbr.objeto: "Interruptor"
+          bimbr.objeto: "Interruptor"
           descrição: "Interruptor"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -35974,7 +35974,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-12"
-          é.bimbr.objeto: "Interruptor"
+          bimbr.objeto: "Interruptor"
           descrição: "Interruptor"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -35987,7 +35987,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-12"
-          é.bimbr.objeto: "Interruptor"
+          bimbr.objeto: "Interruptor"
           descrição: "Interruptor"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -36000,7 +36000,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-12"
-          é.bimbr.objeto: "Interruptor"
+          bimbr.objeto: "Interruptor"
           descrição: "Interruptor"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -36013,7 +36013,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-12"
-          é.bimbr.objeto: "Interruptor"
+          bimbr.objeto: "Interruptor"
           descrição: "Interruptor"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "CodigoEAP"
@@ -36026,7 +36026,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-12"
-          é.bimbr.objeto: "Interruptor"
+          bimbr.objeto: "Interruptor"
           descrição: "Interruptor"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "StatusExecucao"
@@ -36039,7 +36039,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-12"
-          é.bimbr.objeto: "Interruptor"
+          bimbr.objeto: "Interruptor"
           descrição: "Interruptor"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "DataConclusao"
@@ -36052,7 +36052,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-12"
-          é.bimbr.objeto: "Interruptor"
+          bimbr.objeto: "Interruptor"
           descrição: "Interruptor"
           ifc.pset: "Pset_SwitchingDeviceTypeCommon"
           ids.item: "NumberOfGangs"
@@ -36065,7 +36065,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-12"
-          é.bimbr.objeto: "Interruptor"
+          bimbr.objeto: "Interruptor"
           descrição: "Interruptor"
           geometria: "(geometria)"
           ids.item: "E·3D·A"
@@ -36078,7 +36078,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-13"
-          é.bimbr.objeto: "Luminária"
+          bimbr.objeto: "Luminária"
           descrição: "Luminária"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -36091,7 +36091,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-13"
-          é.bimbr.objeto: "Luminária"
+          bimbr.objeto: "Luminária"
           descrição: "Luminária"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -36104,7 +36104,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-13"
-          é.bimbr.objeto: "Luminária"
+          bimbr.objeto: "Luminária"
           descrição: "Luminária"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -36117,7 +36117,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-13"
-          é.bimbr.objeto: "Luminária"
+          bimbr.objeto: "Luminária"
           descrição: "Luminária"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -36130,7 +36130,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-13"
-          é.bimbr.objeto: "Luminária"
+          bimbr.objeto: "Luminária"
           descrição: "Luminária"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -36143,7 +36143,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-13"
-          é.bimbr.objeto: "Luminária"
+          bimbr.objeto: "Luminária"
           descrição: "Luminária"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "CodigoEAP"
@@ -36156,7 +36156,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-13"
-          é.bimbr.objeto: "Luminária"
+          bimbr.objeto: "Luminária"
           descrição: "Luminária"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "StatusExecucao"
@@ -36169,7 +36169,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-13"
-          é.bimbr.objeto: "Luminária"
+          bimbr.objeto: "Luminária"
           descrição: "Luminária"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "DataConclusao"
@@ -36182,7 +36182,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-13"
-          é.bimbr.objeto: "Luminária"
+          bimbr.objeto: "Luminária"
           descrição: "Luminária"
           ifc.pset: "Pset_LightFixtureTypeCommon"
           ids.item: "TotalWattage"
@@ -36195,7 +36195,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-13"
-          é.bimbr.objeto: "Luminária"
+          bimbr.objeto: "Luminária"
           descrição: "Luminária"
           tipo: "(tipo)"
           ids.item: "IfcLightFixtureType — Name do tipo"
@@ -36208,7 +36208,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-13"
-          é.bimbr.objeto: "Luminária"
+          bimbr.objeto: "Luminária"
           descrição: "Luminária"
           geometria: "(geometria)"
           ids.item: "E·3D·A"
@@ -36221,7 +36221,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-14"
-          é.bimbr.objeto: "Equipamento de climatização"
+          bimbr.objeto: "Equipamento de climatização"
           descrição: "Equipamento de climatização"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -36234,7 +36234,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-14"
-          é.bimbr.objeto: "Equipamento de climatização"
+          bimbr.objeto: "Equipamento de climatização"
           descrição: "Equipamento de climatização"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -36247,7 +36247,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-14"
-          é.bimbr.objeto: "Equipamento de climatização"
+          bimbr.objeto: "Equipamento de climatização"
           descrição: "Equipamento de climatização"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -36260,7 +36260,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-14"
-          é.bimbr.objeto: "Equipamento de climatização"
+          bimbr.objeto: "Equipamento de climatização"
           descrição: "Equipamento de climatização"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -36273,7 +36273,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-14"
-          é.bimbr.objeto: "Equipamento de climatização"
+          bimbr.objeto: "Equipamento de climatização"
           descrição: "Equipamento de climatização"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -36286,7 +36286,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-14"
-          é.bimbr.objeto: "Equipamento de climatização"
+          bimbr.objeto: "Equipamento de climatização"
           descrição: "Equipamento de climatização"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "CodigoEAP"
@@ -36299,7 +36299,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-14"
-          é.bimbr.objeto: "Equipamento de climatização"
+          bimbr.objeto: "Equipamento de climatização"
           descrição: "Equipamento de climatização"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "StatusExecucao"
@@ -36312,7 +36312,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-14"
-          é.bimbr.objeto: "Equipamento de climatização"
+          bimbr.objeto: "Equipamento de climatização"
           descrição: "Equipamento de climatização"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "DataConclusao"
@@ -36325,7 +36325,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-14"
-          é.bimbr.objeto: "Equipamento de climatização"
+          bimbr.objeto: "Equipamento de climatização"
           descrição: "Equipamento de climatização"
           tipo: "(tipo)"
           ids.item: "IfcUnitaryEquipmentType — Name do tipo (capacidade)"
@@ -36338,7 +36338,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-14"
-          é.bimbr.objeto: "Equipamento de climatização"
+          bimbr.objeto: "Equipamento de climatização"
           descrição: "Equipamento de climatização"
           geometria: "(geometria)"
           ids.item: "E·3D·A"
@@ -36351,7 +36351,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-15"
-          é.bimbr.objeto: "Duto de ar"
+          bimbr.objeto: "Duto de ar"
           descrição: "Duto de ar"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -36364,7 +36364,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-15"
-          é.bimbr.objeto: "Duto de ar"
+          bimbr.objeto: "Duto de ar"
           descrição: "Duto de ar"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -36377,7 +36377,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-15"
-          é.bimbr.objeto: "Duto de ar"
+          bimbr.objeto: "Duto de ar"
           descrição: "Duto de ar"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -36390,7 +36390,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-15"
-          é.bimbr.objeto: "Duto de ar"
+          bimbr.objeto: "Duto de ar"
           descrição: "Duto de ar"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -36403,7 +36403,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-15"
-          é.bimbr.objeto: "Duto de ar"
+          bimbr.objeto: "Duto de ar"
           descrição: "Duto de ar"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -36416,7 +36416,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-15"
-          é.bimbr.objeto: "Duto de ar"
+          bimbr.objeto: "Duto de ar"
           descrição: "Duto de ar"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "CodigoEAP"
@@ -36429,7 +36429,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-15"
-          é.bimbr.objeto: "Duto de ar"
+          bimbr.objeto: "Duto de ar"
           descrição: "Duto de ar"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "StatusExecucao"
@@ -36442,7 +36442,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-15"
-          é.bimbr.objeto: "Duto de ar"
+          bimbr.objeto: "Duto de ar"
           descrição: "Duto de ar"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "DataConclusao"
@@ -36455,7 +36455,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-15"
-          é.bimbr.objeto: "Duto de ar"
+          bimbr.objeto: "Duto de ar"
           descrição: "Duto de ar"
           ifc.pset: "Pset_DuctSegmentTypeCommon"
           ids.item: "NominalDiameterOrWidth"
@@ -36468,7 +36468,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-15"
-          é.bimbr.objeto: "Duto de ar"
+          bimbr.objeto: "Duto de ar"
           descrição: "Duto de ar"
           ifc.qto: "Qto_DuctSegmentBaseQuantities"
           ids.item: "Length"
@@ -36481,7 +36481,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-15"
-          é.bimbr.objeto: "Duto de ar"
+          bimbr.objeto: "Duto de ar"
           descrição: "Duto de ar"
           geometria: "(geometria)"
           ids.item: "E·3D·A"
@@ -36494,7 +36494,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-16"
-          é.bimbr.objeto: "Difusor / grelha"
+          bimbr.objeto: "Difusor / grelha"
           descrição: "Difusor / grelha"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -36507,7 +36507,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-16"
-          é.bimbr.objeto: "Difusor / grelha"
+          bimbr.objeto: "Difusor / grelha"
           descrição: "Difusor / grelha"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -36520,7 +36520,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-16"
-          é.bimbr.objeto: "Difusor / grelha"
+          bimbr.objeto: "Difusor / grelha"
           descrição: "Difusor / grelha"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -36533,7 +36533,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-16"
-          é.bimbr.objeto: "Difusor / grelha"
+          bimbr.objeto: "Difusor / grelha"
           descrição: "Difusor / grelha"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -36546,7 +36546,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-16"
-          é.bimbr.objeto: "Difusor / grelha"
+          bimbr.objeto: "Difusor / grelha"
           descrição: "Difusor / grelha"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -36559,7 +36559,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-16"
-          é.bimbr.objeto: "Difusor / grelha"
+          bimbr.objeto: "Difusor / grelha"
           descrição: "Difusor / grelha"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "CodigoEAP"
@@ -36572,7 +36572,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-16"
-          é.bimbr.objeto: "Difusor / grelha"
+          bimbr.objeto: "Difusor / grelha"
           descrição: "Difusor / grelha"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "StatusExecucao"
@@ -36585,7 +36585,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-16"
-          é.bimbr.objeto: "Difusor / grelha"
+          bimbr.objeto: "Difusor / grelha"
           descrição: "Difusor / grelha"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "DataConclusao"
@@ -36598,7 +36598,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-16"
-          é.bimbr.objeto: "Difusor / grelha"
+          bimbr.objeto: "Difusor / grelha"
           descrição: "Difusor / grelha"
           tipo: "(tipo)"
           ids.item: "IfcAirTerminalType — Name do tipo"
@@ -36611,7 +36611,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-16"
-          é.bimbr.objeto: "Difusor / grelha"
+          bimbr.objeto: "Difusor / grelha"
           descrição: "Difusor / grelha"
           geometria: "(geometria)"
           ids.item: "E·3D·A"
@@ -36624,7 +36624,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-17"
-          é.bimbr.objeto: "Hidrante / extintor"
+          bimbr.objeto: "Hidrante / extintor"
           descrição: "Hidrante / extintor"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -36637,7 +36637,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-17"
-          é.bimbr.objeto: "Hidrante / extintor"
+          bimbr.objeto: "Hidrante / extintor"
           descrição: "Hidrante / extintor"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -36650,7 +36650,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-17"
-          é.bimbr.objeto: "Hidrante / extintor"
+          bimbr.objeto: "Hidrante / extintor"
           descrição: "Hidrante / extintor"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -36663,7 +36663,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-17"
-          é.bimbr.objeto: "Hidrante / extintor"
+          bimbr.objeto: "Hidrante / extintor"
           descrição: "Hidrante / extintor"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -36676,7 +36676,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-17"
-          é.bimbr.objeto: "Hidrante / extintor"
+          bimbr.objeto: "Hidrante / extintor"
           descrição: "Hidrante / extintor"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -36689,7 +36689,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-17"
-          é.bimbr.objeto: "Hidrante / extintor"
+          bimbr.objeto: "Hidrante / extintor"
           descrição: "Hidrante / extintor"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "CodigoEAP"
@@ -36702,7 +36702,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-17"
-          é.bimbr.objeto: "Hidrante / extintor"
+          bimbr.objeto: "Hidrante / extintor"
           descrição: "Hidrante / extintor"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "StatusExecucao"
@@ -36715,7 +36715,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-17"
-          é.bimbr.objeto: "Hidrante / extintor"
+          bimbr.objeto: "Hidrante / extintor"
           descrição: "Hidrante / extintor"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "DataConclusao"
@@ -36728,7 +36728,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-17"
-          é.bimbr.objeto: "Hidrante / extintor"
+          bimbr.objeto: "Hidrante / extintor"
           descrição: "Hidrante / extintor"
           tipo: "(tipo)"
           ids.item: "IfcFireSuppressionTerminalType — Name do tipo"
@@ -36741,7 +36741,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-17"
-          é.bimbr.objeto: "Hidrante / extintor"
+          bimbr.objeto: "Hidrante / extintor"
           descrição: "Hidrante / extintor"
           geometria: "(geometria)"
           ids.item: "E·3D·A"
@@ -36754,7 +36754,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-18"
-          é.bimbr.objeto: "Detector / alarme / sinalização de emergência"
+          bimbr.objeto: "Detector / alarme / sinalização de emergência"
           descrição: "Detector / alarme / sinalização de emergência"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -36767,7 +36767,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-18"
-          é.bimbr.objeto: "Detector / alarme / sinalização de emergência"
+          bimbr.objeto: "Detector / alarme / sinalização de emergência"
           descrição: "Detector / alarme / sinalização de emergência"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -36780,7 +36780,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-18"
-          é.bimbr.objeto: "Detector / alarme / sinalização de emergência"
+          bimbr.objeto: "Detector / alarme / sinalização de emergência"
           descrição: "Detector / alarme / sinalização de emergência"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -36793,7 +36793,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-18"
-          é.bimbr.objeto: "Detector / alarme / sinalização de emergência"
+          bimbr.objeto: "Detector / alarme / sinalização de emergência"
           descrição: "Detector / alarme / sinalização de emergência"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -36806,7 +36806,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-18"
-          é.bimbr.objeto: "Detector / alarme / sinalização de emergência"
+          bimbr.objeto: "Detector / alarme / sinalização de emergência"
           descrição: "Detector / alarme / sinalização de emergência"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -36819,7 +36819,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-18"
-          é.bimbr.objeto: "Detector / alarme / sinalização de emergência"
+          bimbr.objeto: "Detector / alarme / sinalização de emergência"
           descrição: "Detector / alarme / sinalização de emergência"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "CodigoEAP"
@@ -36832,7 +36832,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-18"
-          é.bimbr.objeto: "Detector / alarme / sinalização de emergência"
+          bimbr.objeto: "Detector / alarme / sinalização de emergência"
           descrição: "Detector / alarme / sinalização de emergência"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "StatusExecucao"
@@ -36845,7 +36845,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-18"
-          é.bimbr.objeto: "Detector / alarme / sinalização de emergência"
+          bimbr.objeto: "Detector / alarme / sinalização de emergência"
           descrição: "Detector / alarme / sinalização de emergência"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "DataConclusao"
@@ -36858,7 +36858,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-18"
-          é.bimbr.objeto: "Detector / alarme / sinalização de emergência"
+          bimbr.objeto: "Detector / alarme / sinalização de emergência"
           descrição: "Detector / alarme / sinalização de emergência"
           tipo: "(tipo)"
           ids.item: "IfcSensorType / IfcAlarmType — Name do tipo"
@@ -36871,7 +36871,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-18"
-          é.bimbr.objeto: "Detector / alarme / sinalização de emergência"
+          bimbr.objeto: "Detector / alarme / sinalização de emergência"
           descrição: "Detector / alarme / sinalização de emergência"
           geometria: "(geometria)"
           ids.item: "E·3D·A"
@@ -36884,7 +36884,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-19"
-          é.bimbr.objeto: "SPDA (captação, descida, aterramento)"
+          bimbr.objeto: "SPDA (captação, descida, aterramento)"
           descrição: "SPDA (captação, descida, aterramento)"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -36897,7 +36897,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-19"
-          é.bimbr.objeto: "SPDA (captação, descida, aterramento)"
+          bimbr.objeto: "SPDA (captação, descida, aterramento)"
           descrição: "SPDA (captação, descida, aterramento)"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -36910,7 +36910,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-19"
-          é.bimbr.objeto: "SPDA (captação, descida, aterramento)"
+          bimbr.objeto: "SPDA (captação, descida, aterramento)"
           descrição: "SPDA (captação, descida, aterramento)"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -36923,7 +36923,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-19"
-          é.bimbr.objeto: "SPDA (captação, descida, aterramento)"
+          bimbr.objeto: "SPDA (captação, descida, aterramento)"
           descrição: "SPDA (captação, descida, aterramento)"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -36936,7 +36936,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-19"
-          é.bimbr.objeto: "SPDA (captação, descida, aterramento)"
+          bimbr.objeto: "SPDA (captação, descida, aterramento)"
           descrição: "SPDA (captação, descida, aterramento)"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -36949,7 +36949,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-19"
-          é.bimbr.objeto: "SPDA (captação, descida, aterramento)"
+          bimbr.objeto: "SPDA (captação, descida, aterramento)"
           descrição: "SPDA (captação, descida, aterramento)"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "CodigoEAP"
@@ -36962,7 +36962,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-19"
-          é.bimbr.objeto: "SPDA (captação, descida, aterramento)"
+          bimbr.objeto: "SPDA (captação, descida, aterramento)"
           descrição: "SPDA (captação, descida, aterramento)"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "StatusExecucao"
@@ -36975,7 +36975,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-19"
-          é.bimbr.objeto: "SPDA (captação, descida, aterramento)"
+          bimbr.objeto: "SPDA (captação, descida, aterramento)"
           descrição: "SPDA (captação, descida, aterramento)"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "DataConclusao"
@@ -36988,7 +36988,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-19"
-          é.bimbr.objeto: "SPDA (captação, descida, aterramento)"
+          bimbr.objeto: "SPDA (captação, descida, aterramento)"
           descrição: "SPDA (captação, descida, aterramento)"
           sistema: "(sistema)"
           ids.item: "IfcDistributionSystem — SPDA"
@@ -37001,7 +37001,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F6"
           é.bimbr.código: "I-19"
-          é.bimbr.objeto: "SPDA (captação, descida, aterramento)"
+          bimbr.objeto: "SPDA (captação, descida, aterramento)"
           descrição: "SPDA (captação, descida, aterramento)"
           geometria: "(geometria)"
           ids.item: "E·3D·A"
@@ -37014,7 +37014,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "C-01"
-          é.bimbr.objeto: "Projeto"
+          bimbr.objeto: "Projeto"
           descrição: "Projeto"
           ifc.atributo: "(atributo)"
           ids.item: "Name — código do empreendimento"
@@ -37027,7 +37027,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "C-01"
-          é.bimbr.objeto: "Projeto"
+          bimbr.objeto: "Projeto"
           descrição: "Projeto"
           ifc.atributo: "(atributo)"
           ids.item: "LongName — nome do empreendimento"
@@ -37040,7 +37040,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "C-01"
-          é.bimbr.objeto: "Projeto"
+          bimbr.objeto: "Projeto"
           descrição: "Projeto"
           ifc.atributo: "(atributo)"
           ids.item: "Phase — nome da fase (lista F0–F7 da ficha)"
@@ -37053,7 +37053,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "C-01"
-          é.bimbr.objeto: "Projeto"
+          bimbr.objeto: "Projeto"
           descrição: "Projeto"
           ifc.pset.contratante: "[Pset da contratação]"
           ids.item: "IdentificadorCIPI"
@@ -37066,7 +37066,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "C-01"
-          é.bimbr.objeto: "Projeto"
+          bimbr.objeto: "Projeto"
           descrição: "Projeto"
           bimbr.unidades: "(unidades)"
           ids.item: "IfcUnitAssignment — SI (m, m², m³)"
@@ -37079,7 +37079,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "C-01"
-          é.bimbr.objeto: "Projeto"
+          bimbr.objeto: "Projeto"
           descrição: "Projeto"
           agente.de: "(atores)"
           ids.item: "IfcActor — partes requerente e fornecedora líder (CNPJ); gestor, fiscal e responsável técnico quando designados (matrícula ou registro)"
@@ -37092,7 +37092,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "C-01"
-          é.bimbr.objeto: "Projeto"
+          bimbr.objeto: "Projeto"
           descrição: "Projeto"
           ids.instrução: "(intervenção)"
           ids.item: "Pset_ProjectCommon.ProjectType — tipo de intervenção (só no IFC4X3_ADD2)"
@@ -37105,7 +37105,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "C-01"
-          é.bimbr.objeto: "Projeto"
+          bimbr.objeto: "Projeto"
           descrição: "Projeto"
           contrato.documento: "(documento)"
           ids.item: "IfcDocumentInformation — instrumento contratual (tipo e número) e ART/RRT (número)"
@@ -37118,7 +37118,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "C-02"
-          é.bimbr.objeto: "Terreno"
+          bimbr.objeto: "Terreno"
           descrição: "Terreno"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -37131,7 +37131,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "C-02"
-          é.bimbr.objeto: "Terreno"
+          bimbr.objeto: "Terreno"
           descrição: "Terreno"
           ifc.atributo: "(atributos)"
           ids.item: "RefLatitude, RefLongitude, RefElevation — SIRGAS 2000"
@@ -37144,7 +37144,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "C-02"
-          é.bimbr.objeto: "Terreno"
+          bimbr.objeto: "Terreno"
           descrição: "Terreno"
           endereço: "(endereço)"
           ids.item: "Endereço do empreendimento (país, UF, município, CEP, logradouro) — no IFC4, SiteAddress (IfcPostalAddress); no IFC4X3_ADD2, Pset_Address"
@@ -37157,7 +37157,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "C-02"
-          é.bimbr.objeto: "Terreno"
+          bimbr.objeto: "Terreno"
           descrição: "Terreno"
           georreferenciamento: "(georreferenciamento)"
           ids.item: "IfcMapConversion / IfcProjectedCRS — EPSG da zona UTM"
@@ -37170,7 +37170,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "C-02"
-          é.bimbr.objeto: "Terreno"
+          bimbr.objeto: "Terreno"
           descrição: "Terreno"
           geometria: "(geometria)"
           ids.item: "E·3D·A"
@@ -37183,7 +37183,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "C-03"
-          é.bimbr.objeto: "Edificação"
+          bimbr.objeto: "Edificação"
           descrição: "Edificação"
           ifc.atributo: "(atributo)"
           ids.item: "LongName — nome da edificação ou do conjunto de blocos"
@@ -37196,7 +37196,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "C-03"
-          é.bimbr.objeto: "Edificação"
+          bimbr.objeto: "Edificação"
           descrição: "Edificação"
           ifc.pset: "Pset_BuildingCommon"
           ids.item: "OccupancyType — uso da edificação"
@@ -37209,7 +37209,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "C-03"
-          é.bimbr.objeto: "Edificação"
+          bimbr.objeto: "Edificação"
           descrição: "Edificação"
           ifc.atributo: "(atributo)"
           ids.item: "ElevationOfRefHeight"
@@ -37222,7 +37222,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "C-03"
-          é.bimbr.objeto: "Edificação"
+          bimbr.objeto: "Edificação"
           descrição: "Edificação"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema declarado na ficha (tabela de tipos de edificação)"
@@ -37235,7 +37235,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "C-04"
-          é.bimbr.objeto: "Pavimento"
+          bimbr.objeto: "Pavimento"
           descrição: "Pavimento"
           ifc.atributo: "(atributo)"
           ids.item: "Name — convenção da ficha"
@@ -37248,7 +37248,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "C-04"
-          é.bimbr.objeto: "Pavimento"
+          bimbr.objeto: "Pavimento"
           descrição: "Pavimento"
           ifc.atributo: "(atributo)"
           ids.item: "Elevation — cota real"
@@ -37261,7 +37261,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "C-05"
-          é.bimbr.objeto: "Ambiente"
+          bimbr.objeto: "Ambiente"
           descrição: "Ambiente"
           ifc.atributo: "(atributo)"
           ids.item: "Name — identificador único do ambiente (número da planta)"
@@ -37274,7 +37274,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "C-05"
-          é.bimbr.objeto: "Ambiente"
+          bimbr.objeto: "Ambiente"
           descrição: "Ambiente"
           ifc.atributo: "(atributo)"
           ids.item: "LongName — denominação"
@@ -37287,7 +37287,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "C-05"
-          é.bimbr.objeto: "Ambiente"
+          bimbr.objeto: "Ambiente"
           descrição: "Ambiente"
           ambiente.tipo: "(tipo de ambiente)"
           ids.item: "ObjectType ou propriedade declarada na ficha (A3.06) — código de catálogo do tipo de ambiente (programa de necessidades)"
@@ -37300,7 +37300,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "C-05"
-          é.bimbr.objeto: "Ambiente"
+          bimbr.objeto: "Ambiente"
           descrição: "Ambiente"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema declarado na ficha (tabela de espaços)"
@@ -37313,7 +37313,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "C-05"
-          é.bimbr.objeto: "Ambiente"
+          bimbr.objeto: "Ambiente"
           descrição: "Ambiente"
           ifc.qto: "Qto_SpaceBaseQuantities"
           ids.item: "NetFloorArea"
@@ -37326,7 +37326,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "C-05"
-          é.bimbr.objeto: "Ambiente"
+          bimbr.objeto: "Ambiente"
           descrição: "Ambiente"
           ifc.qto: "Qto_SpaceBaseQuantities"
           ids.item: "Height"
@@ -37339,7 +37339,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "C-05"
-          é.bimbr.objeto: "Ambiente"
+          bimbr.objeto: "Ambiente"
           descrição: "Ambiente"
           ifc.qto: "Qto_SpaceBaseQuantities"
           ids.item: "NetVolume"
@@ -37352,7 +37352,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "C-05"
-          é.bimbr.objeto: "Ambiente"
+          bimbr.objeto: "Ambiente"
           descrição: "Ambiente"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -37365,7 +37365,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "C-05"
-          é.bimbr.objeto: "Ambiente"
+          bimbr.objeto: "Ambiente"
           descrição: "Ambiente"
           geometria: "(geometria)"
           ids.item: "E·3D·A"
@@ -37378,7 +37378,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "A-01"
-          é.bimbr.objeto: "Parede de vedação"
+          bimbr.objeto: "Parede de vedação"
           descrição: "Parede de vedação"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -37391,7 +37391,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "A-01"
-          é.bimbr.objeto: "Parede de vedação"
+          bimbr.objeto: "Parede de vedação"
           descrição: "Parede de vedação"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -37404,7 +37404,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "A-01"
-          é.bimbr.objeto: "Parede de vedação"
+          bimbr.objeto: "Parede de vedação"
           descrição: "Parede de vedação"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -37417,7 +37417,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "A-01"
-          é.bimbr.objeto: "Parede de vedação"
+          bimbr.objeto: "Parede de vedação"
           descrição: "Parede de vedação"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -37430,7 +37430,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "A-01"
-          é.bimbr.objeto: "Parede de vedação"
+          bimbr.objeto: "Parede de vedação"
           descrição: "Parede de vedação"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -37443,7 +37443,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "A-01"
-          é.bimbr.objeto: "Parede de vedação"
+          bimbr.objeto: "Parede de vedação"
           descrição: "Parede de vedação"
           geometria: "(geometria)"
           ids.item: "E·3D·A"
@@ -37456,7 +37456,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "A-02"
-          é.bimbr.objeto: "Porta"
+          bimbr.objeto: "Porta"
           descrição: "Porta"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -37469,7 +37469,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "A-02"
-          é.bimbr.objeto: "Porta"
+          bimbr.objeto: "Porta"
           descrição: "Porta"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -37482,7 +37482,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "A-02"
-          é.bimbr.objeto: "Porta"
+          bimbr.objeto: "Porta"
           descrição: "Porta"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -37495,7 +37495,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "A-02"
-          é.bimbr.objeto: "Porta"
+          bimbr.objeto: "Porta"
           descrição: "Porta"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -37508,7 +37508,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "A-02"
-          é.bimbr.objeto: "Porta"
+          bimbr.objeto: "Porta"
           descrição: "Porta"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -37521,7 +37521,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "A-02"
-          é.bimbr.objeto: "Porta"
+          bimbr.objeto: "Porta"
           descrição: "Porta"
           tipo: "(tipo)"
           ids.item: "IfcDoorType — Name do tipo"
@@ -37534,7 +37534,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "A-02"
-          é.bimbr.objeto: "Porta"
+          bimbr.objeto: "Porta"
           descrição: "Porta"
           geometria: "(geometria)"
           ids.item: "E·3D·A"
@@ -37547,7 +37547,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "A-03"
-          é.bimbr.objeto: "Janela"
+          bimbr.objeto: "Janela"
           descrição: "Janela"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -37560,7 +37560,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "A-03"
-          é.bimbr.objeto: "Janela"
+          bimbr.objeto: "Janela"
           descrição: "Janela"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -37573,7 +37573,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "A-03"
-          é.bimbr.objeto: "Janela"
+          bimbr.objeto: "Janela"
           descrição: "Janela"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -37586,7 +37586,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "A-03"
-          é.bimbr.objeto: "Janela"
+          bimbr.objeto: "Janela"
           descrição: "Janela"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -37599,7 +37599,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "A-03"
-          é.bimbr.objeto: "Janela"
+          bimbr.objeto: "Janela"
           descrição: "Janela"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -37612,7 +37612,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "A-03"
-          é.bimbr.objeto: "Janela"
+          bimbr.objeto: "Janela"
           descrição: "Janela"
           tipo: "(tipo)"
           ids.item: "IfcWindowType — Name do tipo"
@@ -37625,7 +37625,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "A-03"
-          é.bimbr.objeto: "Janela"
+          bimbr.objeto: "Janela"
           descrição: "Janela"
           geometria: "(geometria)"
           ids.item: "E·3D·A"
@@ -37638,7 +37638,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "A-04"
-          é.bimbr.objeto: "Revestimento de piso"
+          bimbr.objeto: "Revestimento de piso"
           descrição: "Revestimento de piso"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -37651,7 +37651,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "A-04"
-          é.bimbr.objeto: "Revestimento de piso"
+          bimbr.objeto: "Revestimento de piso"
           descrição: "Revestimento de piso"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -37664,7 +37664,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "A-04"
-          é.bimbr.objeto: "Revestimento de piso"
+          bimbr.objeto: "Revestimento de piso"
           descrição: "Revestimento de piso"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -37677,7 +37677,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "A-04"
-          é.bimbr.objeto: "Revestimento de piso"
+          bimbr.objeto: "Revestimento de piso"
           descrição: "Revestimento de piso"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -37690,7 +37690,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "A-04"
-          é.bimbr.objeto: "Revestimento de piso"
+          bimbr.objeto: "Revestimento de piso"
           descrição: "Revestimento de piso"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -37703,7 +37703,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "A-04"
-          é.bimbr.objeto: "Revestimento de piso"
+          bimbr.objeto: "Revestimento de piso"
           descrição: "Revestimento de piso"
           geometria: "(geometria)"
           ids.item: "E·3D·A"
@@ -37716,7 +37716,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "A-05"
-          é.bimbr.objeto: "Forro"
+          bimbr.objeto: "Forro"
           descrição: "Forro"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -37729,7 +37729,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "A-05"
-          é.bimbr.objeto: "Forro"
+          bimbr.objeto: "Forro"
           descrição: "Forro"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -37742,7 +37742,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "A-05"
-          é.bimbr.objeto: "Forro"
+          bimbr.objeto: "Forro"
           descrição: "Forro"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -37755,7 +37755,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "A-05"
-          é.bimbr.objeto: "Forro"
+          bimbr.objeto: "Forro"
           descrição: "Forro"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -37768,7 +37768,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "A-05"
-          é.bimbr.objeto: "Forro"
+          bimbr.objeto: "Forro"
           descrição: "Forro"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -37781,7 +37781,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "A-05"
-          é.bimbr.objeto: "Forro"
+          bimbr.objeto: "Forro"
           descrição: "Forro"
           geometria: "(geometria)"
           ids.item: "E·3D·A"
@@ -37794,7 +37794,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "A-06"
-          é.bimbr.objeto: "Revestimento de parede"
+          bimbr.objeto: "Revestimento de parede"
           descrição: "Revestimento de parede"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -37807,7 +37807,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "A-06"
-          é.bimbr.objeto: "Revestimento de parede"
+          bimbr.objeto: "Revestimento de parede"
           descrição: "Revestimento de parede"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -37820,7 +37820,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "A-06"
-          é.bimbr.objeto: "Revestimento de parede"
+          bimbr.objeto: "Revestimento de parede"
           descrição: "Revestimento de parede"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -37833,7 +37833,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "A-06"
-          é.bimbr.objeto: "Revestimento de parede"
+          bimbr.objeto: "Revestimento de parede"
           descrição: "Revestimento de parede"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -37846,7 +37846,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "A-06"
-          é.bimbr.objeto: "Revestimento de parede"
+          bimbr.objeto: "Revestimento de parede"
           descrição: "Revestimento de parede"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -37859,7 +37859,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "A-06"
-          é.bimbr.objeto: "Revestimento de parede"
+          bimbr.objeto: "Revestimento de parede"
           descrição: "Revestimento de parede"
           geometria: "(geometria)"
           ids.item: "E·3D·A"
@@ -37872,7 +37872,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "A-07"
-          é.bimbr.objeto: "Cobertura / telhado"
+          bimbr.objeto: "Cobertura / telhado"
           descrição: "Cobertura / telhado"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -37885,7 +37885,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "A-07"
-          é.bimbr.objeto: "Cobertura / telhado"
+          bimbr.objeto: "Cobertura / telhado"
           descrição: "Cobertura / telhado"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -37898,7 +37898,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "A-07"
-          é.bimbr.objeto: "Cobertura / telhado"
+          bimbr.objeto: "Cobertura / telhado"
           descrição: "Cobertura / telhado"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -37911,7 +37911,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "A-07"
-          é.bimbr.objeto: "Cobertura / telhado"
+          bimbr.objeto: "Cobertura / telhado"
           descrição: "Cobertura / telhado"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -37924,7 +37924,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "A-07"
-          é.bimbr.objeto: "Cobertura / telhado"
+          bimbr.objeto: "Cobertura / telhado"
           descrição: "Cobertura / telhado"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -37937,7 +37937,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "A-07"
-          é.bimbr.objeto: "Cobertura / telhado"
+          bimbr.objeto: "Cobertura / telhado"
           descrição: "Cobertura / telhado"
           geometria: "(geometria)"
           ids.item: "E·3D·A"
@@ -37950,7 +37950,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "A-08"
-          é.bimbr.objeto: "Escada"
+          bimbr.objeto: "Escada"
           descrição: "Escada"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -37963,7 +37963,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "A-08"
-          é.bimbr.objeto: "Escada"
+          bimbr.objeto: "Escada"
           descrição: "Escada"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -37976,7 +37976,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "A-08"
-          é.bimbr.objeto: "Escada"
+          bimbr.objeto: "Escada"
           descrição: "Escada"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -37989,7 +37989,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "A-08"
-          é.bimbr.objeto: "Escada"
+          bimbr.objeto: "Escada"
           descrição: "Escada"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -38002,7 +38002,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "A-08"
-          é.bimbr.objeto: "Escada"
+          bimbr.objeto: "Escada"
           descrição: "Escada"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -38015,7 +38015,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "A-08"
-          é.bimbr.objeto: "Escada"
+          bimbr.objeto: "Escada"
           descrição: "Escada"
           geometria: "(geometria)"
           ids.item: "E·3D·A"
@@ -38028,7 +38028,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "A-09"
-          é.bimbr.objeto: "Rampa"
+          bimbr.objeto: "Rampa"
           descrição: "Rampa"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -38041,7 +38041,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "A-09"
-          é.bimbr.objeto: "Rampa"
+          bimbr.objeto: "Rampa"
           descrição: "Rampa"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -38054,7 +38054,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "A-09"
-          é.bimbr.objeto: "Rampa"
+          bimbr.objeto: "Rampa"
           descrição: "Rampa"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -38067,7 +38067,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "A-09"
-          é.bimbr.objeto: "Rampa"
+          bimbr.objeto: "Rampa"
           descrição: "Rampa"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -38080,7 +38080,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "A-09"
-          é.bimbr.objeto: "Rampa"
+          bimbr.objeto: "Rampa"
           descrição: "Rampa"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -38093,7 +38093,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "A-09"
-          é.bimbr.objeto: "Rampa"
+          bimbr.objeto: "Rampa"
           descrição: "Rampa"
           geometria: "(geometria)"
           ids.item: "E·3D·A"
@@ -38106,7 +38106,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "A-10"
-          é.bimbr.objeto: "Guarda-corpo / corrimão"
+          bimbr.objeto: "Guarda-corpo / corrimão"
           descrição: "Guarda-corpo / corrimão"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -38119,7 +38119,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "A-10"
-          é.bimbr.objeto: "Guarda-corpo / corrimão"
+          bimbr.objeto: "Guarda-corpo / corrimão"
           descrição: "Guarda-corpo / corrimão"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -38132,7 +38132,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "A-10"
-          é.bimbr.objeto: "Guarda-corpo / corrimão"
+          bimbr.objeto: "Guarda-corpo / corrimão"
           descrição: "Guarda-corpo / corrimão"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -38145,7 +38145,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "A-10"
-          é.bimbr.objeto: "Guarda-corpo / corrimão"
+          bimbr.objeto: "Guarda-corpo / corrimão"
           descrição: "Guarda-corpo / corrimão"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -38158,7 +38158,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "A-10"
-          é.bimbr.objeto: "Guarda-corpo / corrimão"
+          bimbr.objeto: "Guarda-corpo / corrimão"
           descrição: "Guarda-corpo / corrimão"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -38171,7 +38171,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "A-10"
-          é.bimbr.objeto: "Guarda-corpo / corrimão"
+          bimbr.objeto: "Guarda-corpo / corrimão"
           descrição: "Guarda-corpo / corrimão"
           geometria: "(geometria)"
           ids.item: "E·3D·A"
@@ -38184,7 +38184,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "A-11"
-          é.bimbr.objeto: "Aparelho sanitário"
+          bimbr.objeto: "Aparelho sanitário"
           descrição: "Aparelho sanitário"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -38197,7 +38197,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "A-11"
-          é.bimbr.objeto: "Aparelho sanitário"
+          bimbr.objeto: "Aparelho sanitário"
           descrição: "Aparelho sanitário"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -38210,7 +38210,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "A-11"
-          é.bimbr.objeto: "Aparelho sanitário"
+          bimbr.objeto: "Aparelho sanitário"
           descrição: "Aparelho sanitário"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -38223,7 +38223,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "A-11"
-          é.bimbr.objeto: "Aparelho sanitário"
+          bimbr.objeto: "Aparelho sanitário"
           descrição: "Aparelho sanitário"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -38236,7 +38236,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "A-11"
-          é.bimbr.objeto: "Aparelho sanitário"
+          bimbr.objeto: "Aparelho sanitário"
           descrição: "Aparelho sanitário"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -38249,7 +38249,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "A-11"
-          é.bimbr.objeto: "Aparelho sanitário"
+          bimbr.objeto: "Aparelho sanitário"
           descrição: "Aparelho sanitário"
           tipo: "(tipo)"
           ids.item: "IfcSanitaryTerminalType — Name do tipo"
@@ -38262,7 +38262,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "A-11"
-          é.bimbr.objeto: "Aparelho sanitário"
+          bimbr.objeto: "Aparelho sanitário"
           descrição: "Aparelho sanitário"
           geometria: "(geometria)"
           ids.item: "E·3D·A"
@@ -38275,7 +38275,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "E-01"
-          é.bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
+          bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
           descrição: "Fundação direta (sapata, bloco, radier)"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -38288,7 +38288,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "E-01"
-          é.bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
+          bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
           descrição: "Fundação direta (sapata, bloco, radier)"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -38301,7 +38301,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "E-01"
-          é.bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
+          bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
           descrição: "Fundação direta (sapata, bloco, radier)"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -38314,7 +38314,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "E-01"
-          é.bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
+          bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
           descrição: "Fundação direta (sapata, bloco, radier)"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -38327,7 +38327,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "E-01"
-          é.bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
+          bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
           descrição: "Fundação direta (sapata, bloco, radier)"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -38340,7 +38340,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "E-01"
-          é.bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
+          bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
           descrição: "Fundação direta (sapata, bloco, radier)"
           geometria: "(geometria)"
           ids.item: "E·3D·A"
@@ -38353,7 +38353,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "E-02"
-          é.bimbr.objeto: "Estaca"
+          bimbr.objeto: "Estaca"
           descrição: "Estaca"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -38366,7 +38366,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "E-02"
-          é.bimbr.objeto: "Estaca"
+          bimbr.objeto: "Estaca"
           descrição: "Estaca"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -38379,7 +38379,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "E-02"
-          é.bimbr.objeto: "Estaca"
+          bimbr.objeto: "Estaca"
           descrição: "Estaca"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -38392,7 +38392,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "E-02"
-          é.bimbr.objeto: "Estaca"
+          bimbr.objeto: "Estaca"
           descrição: "Estaca"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -38405,7 +38405,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "E-02"
-          é.bimbr.objeto: "Estaca"
+          bimbr.objeto: "Estaca"
           descrição: "Estaca"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -38418,7 +38418,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "E-02"
-          é.bimbr.objeto: "Estaca"
+          bimbr.objeto: "Estaca"
           descrição: "Estaca"
           geometria: "(geometria)"
           ids.item: "E·3D·A"
@@ -38431,7 +38431,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "E-03"
-          é.bimbr.objeto: "Pilar"
+          bimbr.objeto: "Pilar"
           descrição: "Pilar"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -38444,7 +38444,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "E-03"
-          é.bimbr.objeto: "Pilar"
+          bimbr.objeto: "Pilar"
           descrição: "Pilar"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -38457,7 +38457,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "E-03"
-          é.bimbr.objeto: "Pilar"
+          bimbr.objeto: "Pilar"
           descrição: "Pilar"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -38470,7 +38470,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "E-03"
-          é.bimbr.objeto: "Pilar"
+          bimbr.objeto: "Pilar"
           descrição: "Pilar"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -38483,7 +38483,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "E-03"
-          é.bimbr.objeto: "Pilar"
+          bimbr.objeto: "Pilar"
           descrição: "Pilar"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -38496,7 +38496,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "E-03"
-          é.bimbr.objeto: "Pilar"
+          bimbr.objeto: "Pilar"
           descrição: "Pilar"
           geometria: "(geometria)"
           ids.item: "E·3D·A"
@@ -38509,7 +38509,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "E-04"
-          é.bimbr.objeto: "Viga"
+          bimbr.objeto: "Viga"
           descrição: "Viga"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -38522,7 +38522,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "E-04"
-          é.bimbr.objeto: "Viga"
+          bimbr.objeto: "Viga"
           descrição: "Viga"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -38535,7 +38535,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "E-04"
-          é.bimbr.objeto: "Viga"
+          bimbr.objeto: "Viga"
           descrição: "Viga"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -38548,7 +38548,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "E-04"
-          é.bimbr.objeto: "Viga"
+          bimbr.objeto: "Viga"
           descrição: "Viga"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -38561,7 +38561,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "E-04"
-          é.bimbr.objeto: "Viga"
+          bimbr.objeto: "Viga"
           descrição: "Viga"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -38574,7 +38574,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "E-04"
-          é.bimbr.objeto: "Viga"
+          bimbr.objeto: "Viga"
           descrição: "Viga"
           geometria: "(geometria)"
           ids.item: "E·3D·A"
@@ -38587,7 +38587,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "E-05"
-          é.bimbr.objeto: "Laje"
+          bimbr.objeto: "Laje"
           descrição: "Laje"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -38600,7 +38600,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "E-05"
-          é.bimbr.objeto: "Laje"
+          bimbr.objeto: "Laje"
           descrição: "Laje"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -38613,7 +38613,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "E-05"
-          é.bimbr.objeto: "Laje"
+          bimbr.objeto: "Laje"
           descrição: "Laje"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -38626,7 +38626,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "E-05"
-          é.bimbr.objeto: "Laje"
+          bimbr.objeto: "Laje"
           descrição: "Laje"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -38639,7 +38639,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "E-05"
-          é.bimbr.objeto: "Laje"
+          bimbr.objeto: "Laje"
           descrição: "Laje"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -38652,7 +38652,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "E-05"
-          é.bimbr.objeto: "Laje"
+          bimbr.objeto: "Laje"
           descrição: "Laje"
           geometria: "(geometria)"
           ids.item: "E·3D·A"
@@ -38665,7 +38665,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "E-06"
-          é.bimbr.objeto: "Parede estrutural"
+          bimbr.objeto: "Parede estrutural"
           descrição: "Parede estrutural"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -38678,7 +38678,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "E-06"
-          é.bimbr.objeto: "Parede estrutural"
+          bimbr.objeto: "Parede estrutural"
           descrição: "Parede estrutural"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -38691,7 +38691,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "E-06"
-          é.bimbr.objeto: "Parede estrutural"
+          bimbr.objeto: "Parede estrutural"
           descrição: "Parede estrutural"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -38704,7 +38704,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "E-06"
-          é.bimbr.objeto: "Parede estrutural"
+          bimbr.objeto: "Parede estrutural"
           descrição: "Parede estrutural"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -38717,7 +38717,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "E-06"
-          é.bimbr.objeto: "Parede estrutural"
+          bimbr.objeto: "Parede estrutural"
           descrição: "Parede estrutural"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -38730,7 +38730,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "E-06"
-          é.bimbr.objeto: "Parede estrutural"
+          bimbr.objeto: "Parede estrutural"
           descrição: "Parede estrutural"
           geometria: "(geometria)"
           ids.item: "E·3D·A"
@@ -38743,7 +38743,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "E-07"
-          é.bimbr.objeto: "Armadura"
+          bimbr.objeto: "Armadura"
           descrição: "Armadura"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -38756,7 +38756,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "E-07"
-          é.bimbr.objeto: "Armadura"
+          bimbr.objeto: "Armadura"
           descrição: "Armadura"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -38769,7 +38769,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "E-07"
-          é.bimbr.objeto: "Armadura"
+          bimbr.objeto: "Armadura"
           descrição: "Armadura"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -38782,7 +38782,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "E-07"
-          é.bimbr.objeto: "Armadura"
+          bimbr.objeto: "Armadura"
           descrição: "Armadura"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -38795,7 +38795,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "E-07"
-          é.bimbr.objeto: "Armadura"
+          bimbr.objeto: "Armadura"
           descrição: "Armadura"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -38808,7 +38808,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "E-07"
-          é.bimbr.objeto: "Armadura"
+          bimbr.objeto: "Armadura"
           descrição: "Armadura"
           geometria: "(geometria)"
           ids.item: "E·3D·A"
@@ -38821,7 +38821,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-01"
-          é.bimbr.objeto: "Tubulação de água"
+          bimbr.objeto: "Tubulação de água"
           descrição: "Tubulação de água"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -38834,7 +38834,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-01"
-          é.bimbr.objeto: "Tubulação de água"
+          bimbr.objeto: "Tubulação de água"
           descrição: "Tubulação de água"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -38847,7 +38847,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-01"
-          é.bimbr.objeto: "Tubulação de água"
+          bimbr.objeto: "Tubulação de água"
           descrição: "Tubulação de água"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -38860,7 +38860,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-01"
-          é.bimbr.objeto: "Tubulação de água"
+          bimbr.objeto: "Tubulação de água"
           descrição: "Tubulação de água"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -38873,7 +38873,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-01"
-          é.bimbr.objeto: "Tubulação de água"
+          bimbr.objeto: "Tubulação de água"
           descrição: "Tubulação de água"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -38886,7 +38886,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-01"
-          é.bimbr.objeto: "Tubulação de água"
+          bimbr.objeto: "Tubulação de água"
           descrição: "Tubulação de água"
           sistema: "(sistema)"
           ids.item: "IfcSystem / IfcDistributionSystem — pertencimento"
@@ -38899,7 +38899,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-01"
-          é.bimbr.objeto: "Tubulação de água"
+          bimbr.objeto: "Tubulação de água"
           descrição: "Tubulação de água"
           geometria: "(geometria)"
           ids.item: "E·3D·A"
@@ -38912,7 +38912,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-02"
-          é.bimbr.objeto: "Conexão hidráulica"
+          bimbr.objeto: "Conexão hidráulica"
           descrição: "Conexão hidráulica"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -38925,7 +38925,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-02"
-          é.bimbr.objeto: "Conexão hidráulica"
+          bimbr.objeto: "Conexão hidráulica"
           descrição: "Conexão hidráulica"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -38938,7 +38938,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-02"
-          é.bimbr.objeto: "Conexão hidráulica"
+          bimbr.objeto: "Conexão hidráulica"
           descrição: "Conexão hidráulica"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -38951,7 +38951,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-02"
-          é.bimbr.objeto: "Conexão hidráulica"
+          bimbr.objeto: "Conexão hidráulica"
           descrição: "Conexão hidráulica"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -38964,7 +38964,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-02"
-          é.bimbr.objeto: "Conexão hidráulica"
+          bimbr.objeto: "Conexão hidráulica"
           descrição: "Conexão hidráulica"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -38977,7 +38977,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-02"
-          é.bimbr.objeto: "Conexão hidráulica"
+          bimbr.objeto: "Conexão hidráulica"
           descrição: "Conexão hidráulica"
           tipo: "(tipo)"
           ids.item: "IfcPipeFittingType — Name do tipo (diâmetro nominal no nome do tipo)"
@@ -38990,7 +38990,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-02"
-          é.bimbr.objeto: "Conexão hidráulica"
+          bimbr.objeto: "Conexão hidráulica"
           descrição: "Conexão hidráulica"
           geometria: "(geometria)"
           ids.item: "E·3D·A"
@@ -39003,7 +39003,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-03"
-          é.bimbr.objeto: "Registro / válvula"
+          bimbr.objeto: "Registro / válvula"
           descrição: "Registro / válvula"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -39016,7 +39016,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-03"
-          é.bimbr.objeto: "Registro / válvula"
+          bimbr.objeto: "Registro / válvula"
           descrição: "Registro / válvula"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -39029,7 +39029,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-03"
-          é.bimbr.objeto: "Registro / válvula"
+          bimbr.objeto: "Registro / válvula"
           descrição: "Registro / válvula"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -39042,7 +39042,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-03"
-          é.bimbr.objeto: "Registro / válvula"
+          bimbr.objeto: "Registro / válvula"
           descrição: "Registro / válvula"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -39055,7 +39055,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-03"
-          é.bimbr.objeto: "Registro / válvula"
+          bimbr.objeto: "Registro / válvula"
           descrição: "Registro / válvula"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -39068,7 +39068,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-03"
-          é.bimbr.objeto: "Registro / válvula"
+          bimbr.objeto: "Registro / válvula"
           descrição: "Registro / válvula"
           geometria: "(geometria)"
           ids.item: "E·3D·A"
@@ -39081,7 +39081,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-04"
-          é.bimbr.objeto: "Reservatório"
+          bimbr.objeto: "Reservatório"
           descrição: "Reservatório"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -39094,7 +39094,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-04"
-          é.bimbr.objeto: "Reservatório"
+          bimbr.objeto: "Reservatório"
           descrição: "Reservatório"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -39107,7 +39107,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-04"
-          é.bimbr.objeto: "Reservatório"
+          bimbr.objeto: "Reservatório"
           descrição: "Reservatório"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -39120,7 +39120,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-04"
-          é.bimbr.objeto: "Reservatório"
+          bimbr.objeto: "Reservatório"
           descrição: "Reservatório"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -39133,7 +39133,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-04"
-          é.bimbr.objeto: "Reservatório"
+          bimbr.objeto: "Reservatório"
           descrição: "Reservatório"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -39146,7 +39146,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-04"
-          é.bimbr.objeto: "Reservatório"
+          bimbr.objeto: "Reservatório"
           descrição: "Reservatório"
           geometria: "(geometria)"
           ids.item: "E·3D·A"
@@ -39159,7 +39159,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-05"
-          é.bimbr.objeto: "Tubulação de esgoto / pluvial"
+          bimbr.objeto: "Tubulação de esgoto / pluvial"
           descrição: "Tubulação de esgoto / pluvial"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -39172,7 +39172,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-05"
-          é.bimbr.objeto: "Tubulação de esgoto / pluvial"
+          bimbr.objeto: "Tubulação de esgoto / pluvial"
           descrição: "Tubulação de esgoto / pluvial"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -39185,7 +39185,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-05"
-          é.bimbr.objeto: "Tubulação de esgoto / pluvial"
+          bimbr.objeto: "Tubulação de esgoto / pluvial"
           descrição: "Tubulação de esgoto / pluvial"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -39198,7 +39198,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-05"
-          é.bimbr.objeto: "Tubulação de esgoto / pluvial"
+          bimbr.objeto: "Tubulação de esgoto / pluvial"
           descrição: "Tubulação de esgoto / pluvial"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -39211,7 +39211,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-05"
-          é.bimbr.objeto: "Tubulação de esgoto / pluvial"
+          bimbr.objeto: "Tubulação de esgoto / pluvial"
           descrição: "Tubulação de esgoto / pluvial"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -39224,7 +39224,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-05"
-          é.bimbr.objeto: "Tubulação de esgoto / pluvial"
+          bimbr.objeto: "Tubulação de esgoto / pluvial"
           descrição: "Tubulação de esgoto / pluvial"
           sistema: "(sistema)"
           ids.item: "IfcDistributionSystem — esgoto, ventilação, pluvial"
@@ -39237,7 +39237,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-05"
-          é.bimbr.objeto: "Tubulação de esgoto / pluvial"
+          bimbr.objeto: "Tubulação de esgoto / pluvial"
           descrição: "Tubulação de esgoto / pluvial"
           geometria: "(geometria)"
           ids.item: "E·3D·A"
@@ -39250,7 +39250,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-06"
-          é.bimbr.objeto: "Caixa de inspeção / gordura / passagem"
+          bimbr.objeto: "Caixa de inspeção / gordura / passagem"
           descrição: "Caixa de inspeção / gordura / passagem"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -39263,7 +39263,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-06"
-          é.bimbr.objeto: "Caixa de inspeção / gordura / passagem"
+          bimbr.objeto: "Caixa de inspeção / gordura / passagem"
           descrição: "Caixa de inspeção / gordura / passagem"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -39276,7 +39276,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-06"
-          é.bimbr.objeto: "Caixa de inspeção / gordura / passagem"
+          bimbr.objeto: "Caixa de inspeção / gordura / passagem"
           descrição: "Caixa de inspeção / gordura / passagem"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -39289,7 +39289,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-06"
-          é.bimbr.objeto: "Caixa de inspeção / gordura / passagem"
+          bimbr.objeto: "Caixa de inspeção / gordura / passagem"
           descrição: "Caixa de inspeção / gordura / passagem"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -39302,7 +39302,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-06"
-          é.bimbr.objeto: "Caixa de inspeção / gordura / passagem"
+          bimbr.objeto: "Caixa de inspeção / gordura / passagem"
           descrição: "Caixa de inspeção / gordura / passagem"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -39315,7 +39315,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-06"
-          é.bimbr.objeto: "Caixa de inspeção / gordura / passagem"
+          bimbr.objeto: "Caixa de inspeção / gordura / passagem"
           descrição: "Caixa de inspeção / gordura / passagem"
           tipo: "(tipo)"
           ids.item: "IfcDistributionChamberElementType — Name do tipo"
@@ -39328,7 +39328,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-06"
-          é.bimbr.objeto: "Caixa de inspeção / gordura / passagem"
+          bimbr.objeto: "Caixa de inspeção / gordura / passagem"
           descrição: "Caixa de inspeção / gordura / passagem"
           geometria: "(geometria)"
           ids.item: "E·3D·A"
@@ -39341,7 +39341,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-07"
-          é.bimbr.objeto: "Quadro de distribuição"
+          bimbr.objeto: "Quadro de distribuição"
           descrição: "Quadro de distribuição"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -39354,7 +39354,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-07"
-          é.bimbr.objeto: "Quadro de distribuição"
+          bimbr.objeto: "Quadro de distribuição"
           descrição: "Quadro de distribuição"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -39367,7 +39367,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-07"
-          é.bimbr.objeto: "Quadro de distribuição"
+          bimbr.objeto: "Quadro de distribuição"
           descrição: "Quadro de distribuição"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -39380,7 +39380,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-07"
-          é.bimbr.objeto: "Quadro de distribuição"
+          bimbr.objeto: "Quadro de distribuição"
           descrição: "Quadro de distribuição"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -39393,7 +39393,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-07"
-          é.bimbr.objeto: "Quadro de distribuição"
+          bimbr.objeto: "Quadro de distribuição"
           descrição: "Quadro de distribuição"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -39406,7 +39406,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-07"
-          é.bimbr.objeto: "Quadro de distribuição"
+          bimbr.objeto: "Quadro de distribuição"
           descrição: "Quadro de distribuição"
           ifc.atributo: "(atributo)"
           ids.item: "Name — identificação do quadro (QD-nn)"
@@ -39419,7 +39419,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-07"
-          é.bimbr.objeto: "Quadro de distribuição"
+          bimbr.objeto: "Quadro de distribuição"
           descrição: "Quadro de distribuição"
           geometria: "(geometria)"
           ids.item: "E·3D·A"
@@ -39432,7 +39432,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-08"
-          é.bimbr.objeto: "Disjuntor / dispositivo de proteção"
+          bimbr.objeto: "Disjuntor / dispositivo de proteção"
           descrição: "Disjuntor / dispositivo de proteção"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -39445,7 +39445,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-08"
-          é.bimbr.objeto: "Disjuntor / dispositivo de proteção"
+          bimbr.objeto: "Disjuntor / dispositivo de proteção"
           descrição: "Disjuntor / dispositivo de proteção"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -39458,7 +39458,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-08"
-          é.bimbr.objeto: "Disjuntor / dispositivo de proteção"
+          bimbr.objeto: "Disjuntor / dispositivo de proteção"
           descrição: "Disjuntor / dispositivo de proteção"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -39471,7 +39471,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-08"
-          é.bimbr.objeto: "Disjuntor / dispositivo de proteção"
+          bimbr.objeto: "Disjuntor / dispositivo de proteção"
           descrição: "Disjuntor / dispositivo de proteção"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -39484,7 +39484,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-08"
-          é.bimbr.objeto: "Disjuntor / dispositivo de proteção"
+          bimbr.objeto: "Disjuntor / dispositivo de proteção"
           descrição: "Disjuntor / dispositivo de proteção"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -39497,7 +39497,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-08"
-          é.bimbr.objeto: "Disjuntor / dispositivo de proteção"
+          bimbr.objeto: "Disjuntor / dispositivo de proteção"
           descrição: "Disjuntor / dispositivo de proteção"
           tipo: "(tipo)"
           ids.item: "IfcProtectiveDeviceType — Name do tipo (corrente nominal)"
@@ -39510,7 +39510,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-08"
-          é.bimbr.objeto: "Disjuntor / dispositivo de proteção"
+          bimbr.objeto: "Disjuntor / dispositivo de proteção"
           descrição: "Disjuntor / dispositivo de proteção"
           geometria: "(geometria)"
           ids.item: "E·3D·A"
@@ -39523,7 +39523,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-09"
-          é.bimbr.objeto: "Eletroduto / eletrocalha"
+          bimbr.objeto: "Eletroduto / eletrocalha"
           descrição: "Eletroduto / eletrocalha"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -39536,7 +39536,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-09"
-          é.bimbr.objeto: "Eletroduto / eletrocalha"
+          bimbr.objeto: "Eletroduto / eletrocalha"
           descrição: "Eletroduto / eletrocalha"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -39549,7 +39549,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-09"
-          é.bimbr.objeto: "Eletroduto / eletrocalha"
+          bimbr.objeto: "Eletroduto / eletrocalha"
           descrição: "Eletroduto / eletrocalha"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -39562,7 +39562,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-09"
-          é.bimbr.objeto: "Eletroduto / eletrocalha"
+          bimbr.objeto: "Eletroduto / eletrocalha"
           descrição: "Eletroduto / eletrocalha"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -39575,7 +39575,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-09"
-          é.bimbr.objeto: "Eletroduto / eletrocalha"
+          bimbr.objeto: "Eletroduto / eletrocalha"
           descrição: "Eletroduto / eletrocalha"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -39588,7 +39588,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-09"
-          é.bimbr.objeto: "Eletroduto / eletrocalha"
+          bimbr.objeto: "Eletroduto / eletrocalha"
           descrição: "Eletroduto / eletrocalha"
           geometria: "(geometria)"
           ids.item: "E·3D·A"
@@ -39601,7 +39601,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-10"
-          é.bimbr.objeto: "Circuito / condutor"
+          bimbr.objeto: "Circuito / condutor"
           descrição: "Circuito / condutor"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -39614,7 +39614,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-10"
-          é.bimbr.objeto: "Circuito / condutor"
+          bimbr.objeto: "Circuito / condutor"
           descrição: "Circuito / condutor"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -39627,7 +39627,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-10"
-          é.bimbr.objeto: "Circuito / condutor"
+          bimbr.objeto: "Circuito / condutor"
           descrição: "Circuito / condutor"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -39640,7 +39640,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-10"
-          é.bimbr.objeto: "Circuito / condutor"
+          bimbr.objeto: "Circuito / condutor"
           descrição: "Circuito / condutor"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -39653,7 +39653,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-10"
-          é.bimbr.objeto: "Circuito / condutor"
+          bimbr.objeto: "Circuito / condutor"
           descrição: "Circuito / condutor"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -39666,7 +39666,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-10"
-          é.bimbr.objeto: "Circuito / condutor"
+          bimbr.objeto: "Circuito / condutor"
           descrição: "Circuito / condutor"
           sistema: "(sistema)"
           ids.item: "IfcDistributionSystem — circuito e quadro de origem"
@@ -39679,7 +39679,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-10"
-          é.bimbr.objeto: "Circuito / condutor"
+          bimbr.objeto: "Circuito / condutor"
           descrição: "Circuito / condutor"
           geometria: "(geometria)"
           ids.item: "E·3D·A"
@@ -39692,7 +39692,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-11"
-          é.bimbr.objeto: "Tomada"
+          bimbr.objeto: "Tomada"
           descrição: "Tomada"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -39705,7 +39705,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-11"
-          é.bimbr.objeto: "Tomada"
+          bimbr.objeto: "Tomada"
           descrição: "Tomada"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -39718,7 +39718,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-11"
-          é.bimbr.objeto: "Tomada"
+          bimbr.objeto: "Tomada"
           descrição: "Tomada"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -39731,7 +39731,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-11"
-          é.bimbr.objeto: "Tomada"
+          bimbr.objeto: "Tomada"
           descrição: "Tomada"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -39744,7 +39744,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-11"
-          é.bimbr.objeto: "Tomada"
+          bimbr.objeto: "Tomada"
           descrição: "Tomada"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -39757,7 +39757,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-11"
-          é.bimbr.objeto: "Tomada"
+          bimbr.objeto: "Tomada"
           descrição: "Tomada"
           sistema: "(sistema)"
           ids.item: "IfcDistributionSystem — circuito"
@@ -39770,7 +39770,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-11"
-          é.bimbr.objeto: "Tomada"
+          bimbr.objeto: "Tomada"
           descrição: "Tomada"
           geometria: "(geometria)"
           ids.item: "E·3D·A"
@@ -39783,7 +39783,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-12"
-          é.bimbr.objeto: "Interruptor"
+          bimbr.objeto: "Interruptor"
           descrição: "Interruptor"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -39796,7 +39796,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-12"
-          é.bimbr.objeto: "Interruptor"
+          bimbr.objeto: "Interruptor"
           descrição: "Interruptor"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -39809,7 +39809,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-12"
-          é.bimbr.objeto: "Interruptor"
+          bimbr.objeto: "Interruptor"
           descrição: "Interruptor"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -39822,7 +39822,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-12"
-          é.bimbr.objeto: "Interruptor"
+          bimbr.objeto: "Interruptor"
           descrição: "Interruptor"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -39835,7 +39835,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-12"
-          é.bimbr.objeto: "Interruptor"
+          bimbr.objeto: "Interruptor"
           descrição: "Interruptor"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -39848,7 +39848,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-12"
-          é.bimbr.objeto: "Interruptor"
+          bimbr.objeto: "Interruptor"
           descrição: "Interruptor"
           geometria: "(geometria)"
           ids.item: "E·3D·A"
@@ -39861,7 +39861,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-13"
-          é.bimbr.objeto: "Luminária"
+          bimbr.objeto: "Luminária"
           descrição: "Luminária"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -39874,7 +39874,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-13"
-          é.bimbr.objeto: "Luminária"
+          bimbr.objeto: "Luminária"
           descrição: "Luminária"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -39887,7 +39887,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-13"
-          é.bimbr.objeto: "Luminária"
+          bimbr.objeto: "Luminária"
           descrição: "Luminária"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -39900,7 +39900,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-13"
-          é.bimbr.objeto: "Luminária"
+          bimbr.objeto: "Luminária"
           descrição: "Luminária"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -39913,7 +39913,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-13"
-          é.bimbr.objeto: "Luminária"
+          bimbr.objeto: "Luminária"
           descrição: "Luminária"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -39926,7 +39926,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-13"
-          é.bimbr.objeto: "Luminária"
+          bimbr.objeto: "Luminária"
           descrição: "Luminária"
           tipo: "(tipo)"
           ids.item: "IfcLightFixtureType — Name do tipo"
@@ -39939,7 +39939,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-13"
-          é.bimbr.objeto: "Luminária"
+          bimbr.objeto: "Luminária"
           descrição: "Luminária"
           geometria: "(geometria)"
           ids.item: "E·3D·A"
@@ -39952,7 +39952,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-14"
-          é.bimbr.objeto: "Equipamento de climatização"
+          bimbr.objeto: "Equipamento de climatização"
           descrição: "Equipamento de climatização"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -39965,7 +39965,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-14"
-          é.bimbr.objeto: "Equipamento de climatização"
+          bimbr.objeto: "Equipamento de climatização"
           descrição: "Equipamento de climatização"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -39978,7 +39978,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-14"
-          é.bimbr.objeto: "Equipamento de climatização"
+          bimbr.objeto: "Equipamento de climatização"
           descrição: "Equipamento de climatização"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -39991,7 +39991,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-14"
-          é.bimbr.objeto: "Equipamento de climatização"
+          bimbr.objeto: "Equipamento de climatização"
           descrição: "Equipamento de climatização"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -40004,7 +40004,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-14"
-          é.bimbr.objeto: "Equipamento de climatização"
+          bimbr.objeto: "Equipamento de climatização"
           descrição: "Equipamento de climatização"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -40017,7 +40017,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-14"
-          é.bimbr.objeto: "Equipamento de climatização"
+          bimbr.objeto: "Equipamento de climatização"
           descrição: "Equipamento de climatização"
           tipo: "(tipo)"
           ids.item: "IfcUnitaryEquipmentType — Name do tipo (capacidade)"
@@ -40030,7 +40030,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-14"
-          é.bimbr.objeto: "Equipamento de climatização"
+          bimbr.objeto: "Equipamento de climatização"
           descrição: "Equipamento de climatização"
           geometria: "(geometria)"
           ids.item: "E·3D·A"
@@ -40043,7 +40043,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-15"
-          é.bimbr.objeto: "Duto de ar"
+          bimbr.objeto: "Duto de ar"
           descrição: "Duto de ar"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -40056,7 +40056,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-15"
-          é.bimbr.objeto: "Duto de ar"
+          bimbr.objeto: "Duto de ar"
           descrição: "Duto de ar"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -40069,7 +40069,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-15"
-          é.bimbr.objeto: "Duto de ar"
+          bimbr.objeto: "Duto de ar"
           descrição: "Duto de ar"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -40082,7 +40082,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-15"
-          é.bimbr.objeto: "Duto de ar"
+          bimbr.objeto: "Duto de ar"
           descrição: "Duto de ar"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -40095,7 +40095,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-15"
-          é.bimbr.objeto: "Duto de ar"
+          bimbr.objeto: "Duto de ar"
           descrição: "Duto de ar"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -40108,7 +40108,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-15"
-          é.bimbr.objeto: "Duto de ar"
+          bimbr.objeto: "Duto de ar"
           descrição: "Duto de ar"
           geometria: "(geometria)"
           ids.item: "E·3D·A"
@@ -40121,7 +40121,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-16"
-          é.bimbr.objeto: "Difusor / grelha"
+          bimbr.objeto: "Difusor / grelha"
           descrição: "Difusor / grelha"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -40134,7 +40134,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-16"
-          é.bimbr.objeto: "Difusor / grelha"
+          bimbr.objeto: "Difusor / grelha"
           descrição: "Difusor / grelha"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -40147,7 +40147,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-16"
-          é.bimbr.objeto: "Difusor / grelha"
+          bimbr.objeto: "Difusor / grelha"
           descrição: "Difusor / grelha"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -40160,7 +40160,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-16"
-          é.bimbr.objeto: "Difusor / grelha"
+          bimbr.objeto: "Difusor / grelha"
           descrição: "Difusor / grelha"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -40173,7 +40173,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-16"
-          é.bimbr.objeto: "Difusor / grelha"
+          bimbr.objeto: "Difusor / grelha"
           descrição: "Difusor / grelha"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -40186,7 +40186,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-16"
-          é.bimbr.objeto: "Difusor / grelha"
+          bimbr.objeto: "Difusor / grelha"
           descrição: "Difusor / grelha"
           tipo: "(tipo)"
           ids.item: "IfcAirTerminalType — Name do tipo"
@@ -40199,7 +40199,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-16"
-          é.bimbr.objeto: "Difusor / grelha"
+          bimbr.objeto: "Difusor / grelha"
           descrição: "Difusor / grelha"
           geometria: "(geometria)"
           ids.item: "E·3D·A"
@@ -40212,7 +40212,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-17"
-          é.bimbr.objeto: "Hidrante / extintor"
+          bimbr.objeto: "Hidrante / extintor"
           descrição: "Hidrante / extintor"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -40225,7 +40225,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-17"
-          é.bimbr.objeto: "Hidrante / extintor"
+          bimbr.objeto: "Hidrante / extintor"
           descrição: "Hidrante / extintor"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -40238,7 +40238,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-17"
-          é.bimbr.objeto: "Hidrante / extintor"
+          bimbr.objeto: "Hidrante / extintor"
           descrição: "Hidrante / extintor"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -40251,7 +40251,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-17"
-          é.bimbr.objeto: "Hidrante / extintor"
+          bimbr.objeto: "Hidrante / extintor"
           descrição: "Hidrante / extintor"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -40264,7 +40264,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-17"
-          é.bimbr.objeto: "Hidrante / extintor"
+          bimbr.objeto: "Hidrante / extintor"
           descrição: "Hidrante / extintor"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -40277,7 +40277,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-17"
-          é.bimbr.objeto: "Hidrante / extintor"
+          bimbr.objeto: "Hidrante / extintor"
           descrição: "Hidrante / extintor"
           tipo: "(tipo)"
           ids.item: "IfcFireSuppressionTerminalType — Name do tipo"
@@ -40290,7 +40290,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-17"
-          é.bimbr.objeto: "Hidrante / extintor"
+          bimbr.objeto: "Hidrante / extintor"
           descrição: "Hidrante / extintor"
           geometria: "(geometria)"
           ids.item: "E·3D·A"
@@ -40303,7 +40303,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-18"
-          é.bimbr.objeto: "Detector / alarme / sinalização de emergência"
+          bimbr.objeto: "Detector / alarme / sinalização de emergência"
           descrição: "Detector / alarme / sinalização de emergência"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -40316,7 +40316,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-18"
-          é.bimbr.objeto: "Detector / alarme / sinalização de emergência"
+          bimbr.objeto: "Detector / alarme / sinalização de emergência"
           descrição: "Detector / alarme / sinalização de emergência"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -40329,7 +40329,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-18"
-          é.bimbr.objeto: "Detector / alarme / sinalização de emergência"
+          bimbr.objeto: "Detector / alarme / sinalização de emergência"
           descrição: "Detector / alarme / sinalização de emergência"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -40342,7 +40342,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-18"
-          é.bimbr.objeto: "Detector / alarme / sinalização de emergência"
+          bimbr.objeto: "Detector / alarme / sinalização de emergência"
           descrição: "Detector / alarme / sinalização de emergência"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -40355,7 +40355,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-18"
-          é.bimbr.objeto: "Detector / alarme / sinalização de emergência"
+          bimbr.objeto: "Detector / alarme / sinalização de emergência"
           descrição: "Detector / alarme / sinalização de emergência"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -40368,7 +40368,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-18"
-          é.bimbr.objeto: "Detector / alarme / sinalização de emergência"
+          bimbr.objeto: "Detector / alarme / sinalização de emergência"
           descrição: "Detector / alarme / sinalização de emergência"
           tipo: "(tipo)"
           ids.item: "IfcSensorType / IfcAlarmType — Name do tipo"
@@ -40381,7 +40381,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-18"
-          é.bimbr.objeto: "Detector / alarme / sinalização de emergência"
+          bimbr.objeto: "Detector / alarme / sinalização de emergência"
           descrição: "Detector / alarme / sinalização de emergência"
           geometria: "(geometria)"
           ids.item: "E·3D·A"
@@ -40394,7 +40394,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-19"
-          é.bimbr.objeto: "SPDA (captação, descida, aterramento)"
+          bimbr.objeto: "SPDA (captação, descida, aterramento)"
           descrição: "SPDA (captação, descida, aterramento)"
           ifc.atributo: "(atributo)"
           ids.item: "GlobalId"
@@ -40407,7 +40407,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-19"
-          é.bimbr.objeto: "SPDA (captação, descida, aterramento)"
+          bimbr.objeto: "SPDA (captação, descida, aterramento)"
           descrição: "SPDA (captação, descida, aterramento)"
           ifc.atributo: "(atributo)"
           ids.item: "Name"
@@ -40420,7 +40420,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-19"
-          é.bimbr.objeto: "SPDA (captação, descida, aterramento)"
+          bimbr.objeto: "SPDA (captação, descida, aterramento)"
           descrição: "SPDA (captação, descida, aterramento)"
           ifc.atributo: "(atributo)"
           ids.item: "PredefinedType"
@@ -40433,7 +40433,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-19"
-          é.bimbr.objeto: "SPDA (captação, descida, aterramento)"
+          bimbr.objeto: "SPDA (captação, descida, aterramento)"
           descrição: "SPDA (captação, descida, aterramento)"
           req.classificação: "(classificação)"
           ids.item: "IfcClassificationReference — sistema de classificação declarado na ficha (tabela de elementos)"
@@ -40446,7 +40446,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-19"
-          é.bimbr.objeto: "SPDA (captação, descida, aterramento)"
+          bimbr.objeto: "SPDA (captação, descida, aterramento)"
           descrição: "SPDA (captação, descida, aterramento)"
           ids.contenção: "(contenção)"
           ids.item: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
@@ -40459,7 +40459,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-19"
-          é.bimbr.objeto: "SPDA (captação, descida, aterramento)"
+          bimbr.objeto: "SPDA (captação, descida, aterramento)"
           descrição: "SPDA (captação, descida, aterramento)"
           sistema: "(sistema)"
           ids.item: "IfcDistributionSystem — SPDA"
@@ -40472,7 +40472,7 @@ Ontologia:
         Fatos:
           é.bimbr.fase: "F7"
           é.bimbr.código: "I-19"
-          é.bimbr.objeto: "SPDA (captação, descida, aterramento)"
+          bimbr.objeto: "SPDA (captação, descida, aterramento)"
           descrição: "SPDA (captação, descida, aterramento)"
           geometria: "(geometria)"
           ids.item: "E·3D·A"
