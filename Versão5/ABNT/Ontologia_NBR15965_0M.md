@@ -2,13 +2,13 @@
 type: NBR15965_0M
 título: Arquivo de consulta do tema NBR15965_0M
 autor: Prof. José Luis Menegotto (UFRJ/POLI/DEG)
-data: 16/12/2026 16:16:05
+data: 16/12/2026 16:21:34
 ---
 ```yaml
 
 Ontologia:
   Informação:
-          DataHora: "16/12/2026 16:14:45"
+          DataHora: "16/12/2026 16:20:16"
           Projeto-Cidade: "Rio de Janeiro"
           Projeto-Endereço: "Athos da Silveira Ramos 149"
           Projeto-Prédio: "Centro de Tecnologia"
@@ -3115,7 +3115,7 @@ Ontologia:
         es: "Declara que es un requisito relacionado con la estructura de pilares"
         en: "Declare that it is a Requirement related to Pillar Structure"
 
-    - Classe: BIMBR.Requisito.de.Vigas
+    - Classe: BIMBR.Requisito.de.Estrutura.Vigas
       Hierarquia:
         Niv1: Projeto
         Niv2: De.Especificação
@@ -3126,7 +3126,7 @@ Ontologia:
         es: "Declara que es un requisito relacionado con las vigas de depuradora"
         en: "Declare that it is a Requirement related to Sewage Beams"
 
-    - Classe: BIMBR.Requisito.de.Lajes
+    - Classe: BIMBR.Requisito.de.Estrutura.Lajes
       Hierarquia:
         Niv1: Projeto
         Niv2: De.Especificação
@@ -12210,7 +12210,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Ind_0762
-        classe: BIMBR.Requisito.de.Esgotos.Vigas
+        classe: BIMBR.Requisito.de.Estrutura.Vigas
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -12225,7 +12225,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Ind_0763
-        classe: BIMBR.Requisito.de.Esgotos.Vigas
+        classe: BIMBR.Requisito.de.Estrutura.Vigas
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -12240,7 +12240,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Ind_0764
-        classe: BIMBR.Requisito.de.Esgotos.Vigas
+        classe: BIMBR.Requisito.de.Estrutura.Vigas
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -12255,7 +12255,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Ind_0765
-        classe: BIMBR.Requisito.de.Esgotos.Vigas
+        classe: BIMBR.Requisito.de.Estrutura.Vigas
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -12270,7 +12270,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Ind_0766
-        classe: BIMBR.Requisito.de.Esgotos.Vigas
+        classe: BIMBR.Requisito.de.Estrutura.Vigas
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -12285,7 +12285,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Ind_0767
-        classe: BIMBR.Requisito.de.Esgotos.Vigas
+        classe: BIMBR.Requisito.de.Estrutura.Vigas
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -12300,7 +12300,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Ind_0768
-        classe: BIMBR.Requisito.de.Lajes
+        classe: BIMBR.Requisito.de.Estrutura.Lajes
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -12315,7 +12315,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Ind_0769
-        classe: BIMBR.Requisito.de.Lajes
+        classe: BIMBR.Requisito.de.Estrutura.Lajes
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -12330,7 +12330,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Ind_0770
-        classe: BIMBR.Requisito.de.Lajes
+        classe: BIMBR.Requisito.de.Estrutura.Lajes
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -12345,7 +12345,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Ind_0771
-        classe: BIMBR.Requisito.de.Lajes
+        classe: BIMBR.Requisito.de.Estrutura.Lajes
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -12360,7 +12360,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Ind_0772
-        classe: BIMBR.Requisito.de.Lajes
+        classe: BIMBR.Requisito.de.Estrutura.Lajes
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -12375,7 +12375,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Ind_0773
-        classe: BIMBR.Requisito.de.Lajes
+        classe: BIMBR.Requisito.de.Estrutura.Lajes
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -15720,7 +15720,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Ind_0996
-        classe: BIMBR.Requisito.de.Esgotos.Vigas
+        classe: BIMBR.Requisito.de.Estrutura.Vigas
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -15735,7 +15735,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Ind_0997
-        classe: BIMBR.Requisito.de.Esgotos.Vigas
+        classe: BIMBR.Requisito.de.Estrutura.Vigas
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -15750,7 +15750,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Ind_0998
-        classe: BIMBR.Requisito.de.Esgotos.Vigas
+        classe: BIMBR.Requisito.de.Estrutura.Vigas
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -15765,7 +15765,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Ind_0999
-        classe: BIMBR.Requisito.de.Esgotos.Vigas
+        classe: BIMBR.Requisito.de.Estrutura.Vigas
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -15780,7 +15780,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Ind_1000
-        classe: BIMBR.Requisito.de.Lajes
+        classe: BIMBR.Requisito.de.Estrutura.Lajes
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -15795,7 +15795,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Ind_1001
-        classe: BIMBR.Requisito.de.Lajes
+        classe: BIMBR.Requisito.de.Estrutura.Lajes
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -15810,7 +15810,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Ind_1002
-        classe: BIMBR.Requisito.de.Lajes
+        classe: BIMBR.Requisito.de.Estrutura.Lajes
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -15825,7 +15825,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Ind_1003
-        classe: BIMBR.Requisito.de.Lajes
+        classe: BIMBR.Requisito.de.Estrutura.Lajes
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -19410,7 +19410,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Ind_1242
-        classe: BIMBR.Requisito.de.Esgotos.Vigas
+        classe: BIMBR.Requisito.de.Estrutura.Vigas
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -19425,7 +19425,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Ind_1243
-        classe: BIMBR.Requisito.de.Esgotos.Vigas
+        classe: BIMBR.Requisito.de.Estrutura.Vigas
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -19440,7 +19440,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Ind_1244
-        classe: BIMBR.Requisito.de.Esgotos.Vigas
+        classe: BIMBR.Requisito.de.Estrutura.Vigas
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -19455,7 +19455,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Ind_1245
-        classe: BIMBR.Requisito.de.Esgotos.Vigas
+        classe: BIMBR.Requisito.de.Estrutura.Vigas
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -19470,7 +19470,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Ind_1246
-        classe: BIMBR.Requisito.de.Esgotos.Vigas
+        classe: BIMBR.Requisito.de.Estrutura.Vigas
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -19485,7 +19485,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Ind_1247
-        classe: BIMBR.Requisito.de.Esgotos.Vigas
+        classe: BIMBR.Requisito.de.Estrutura.Vigas
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -19500,7 +19500,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Ind_1248
-        classe: BIMBR.Requisito.de.Esgotos.Vigas
+        classe: BIMBR.Requisito.de.Estrutura.Vigas
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -19515,7 +19515,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Ind_1249
-        classe: BIMBR.Requisito.de.Esgotos.Vigas
+        classe: BIMBR.Requisito.de.Estrutura.Vigas
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -19530,7 +19530,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Ind_1250
-        classe: BIMBR.Requisito.de.Esgotos.Vigas
+        classe: BIMBR.Requisito.de.Estrutura.Vigas
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -19545,7 +19545,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Ind_1251
-        classe: BIMBR.Requisito.de.Esgotos.Vigas
+        classe: BIMBR.Requisito.de.Estrutura.Vigas
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -19560,7 +19560,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Ind_1252
-        classe: BIMBR.Requisito.de.Esgotos.Vigas
+        classe: BIMBR.Requisito.de.Estrutura.Vigas
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -19575,7 +19575,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Ind_1253
-        classe: BIMBR.Requisito.de.Esgotos.Vigas
+        classe: BIMBR.Requisito.de.Estrutura.Vigas
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -19590,7 +19590,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Ind_1254
-        classe: BIMBR.Requisito.de.Esgotos.Vigas
+        classe: BIMBR.Requisito.de.Estrutura.Vigas
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -19605,7 +19605,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Ind_1255
-        classe: BIMBR.Requisito.de.Lajes
+        classe: BIMBR.Requisito.de.Estrutura.Lajes
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -19620,7 +19620,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Ind_1256
-        classe: BIMBR.Requisito.de.Lajes
+        classe: BIMBR.Requisito.de.Estrutura.Lajes
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -19635,7 +19635,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Ind_1257
-        classe: BIMBR.Requisito.de.Lajes
+        classe: BIMBR.Requisito.de.Estrutura.Lajes
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -19650,7 +19650,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Ind_1258
-        classe: BIMBR.Requisito.de.Lajes
+        classe: BIMBR.Requisito.de.Estrutura.Lajes
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -19665,7 +19665,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Ind_1259
-        classe: BIMBR.Requisito.de.Lajes
+        classe: BIMBR.Requisito.de.Estrutura.Lajes
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -19680,7 +19680,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Ind_1260
-        classe: BIMBR.Requisito.de.Lajes
+        classe: BIMBR.Requisito.de.Estrutura.Lajes
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -19695,7 +19695,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Ind_1261
-        classe: BIMBR.Requisito.de.Lajes
+        classe: BIMBR.Requisito.de.Estrutura.Lajes
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -19710,7 +19710,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Ind_1262
-        classe: BIMBR.Requisito.de.Lajes
+        classe: BIMBR.Requisito.de.Estrutura.Lajes
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -19725,7 +19725,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Ind_1263
-        classe: BIMBR.Requisito.de.Lajes
+        classe: BIMBR.Requisito.de.Estrutura.Lajes
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -19740,7 +19740,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Ind_1264
-        classe: BIMBR.Requisito.de.Lajes
+        classe: BIMBR.Requisito.de.Estrutura.Lajes
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -19755,7 +19755,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Ind_1265
-        classe: BIMBR.Requisito.de.Lajes
+        classe: BIMBR.Requisito.de.Estrutura.Lajes
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -19770,7 +19770,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Ind_1266
-        classe: BIMBR.Requisito.de.Lajes
+        classe: BIMBR.Requisito.de.Estrutura.Lajes
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -19785,7 +19785,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Ind_1267
-        classe: BIMBR.Requisito.de.Lajes
+        classe: BIMBR.Requisito.de.Estrutura.Lajes
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -24840,7 +24840,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Ind_1604
-        classe: BIMBR.Requisito.de.Esgotos.Vigas
+        classe: BIMBR.Requisito.de.Estrutura.Vigas
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -24855,7 +24855,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Ind_1605
-        classe: BIMBR.Requisito.de.Esgotos.Vigas
+        classe: BIMBR.Requisito.de.Estrutura.Vigas
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -24870,7 +24870,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Ind_1606
-        classe: BIMBR.Requisito.de.Esgotos.Vigas
+        classe: BIMBR.Requisito.de.Estrutura.Vigas
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -24885,7 +24885,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Ind_1607
-        classe: BIMBR.Requisito.de.Esgotos.Vigas
+        classe: BIMBR.Requisito.de.Estrutura.Vigas
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -24900,7 +24900,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Ind_1608
-        classe: BIMBR.Requisito.de.Esgotos.Vigas
+        classe: BIMBR.Requisito.de.Estrutura.Vigas
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -24915,7 +24915,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Ind_1609
-        classe: BIMBR.Requisito.de.Esgotos.Vigas
+        classe: BIMBR.Requisito.de.Estrutura.Vigas
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -24930,7 +24930,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Ind_1610
-        classe: BIMBR.Requisito.de.Esgotos.Vigas
+        classe: BIMBR.Requisito.de.Estrutura.Vigas
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -24945,7 +24945,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Ind_1611
-        classe: BIMBR.Requisito.de.Esgotos.Vigas
+        classe: BIMBR.Requisito.de.Estrutura.Vigas
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -24960,7 +24960,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Ind_1612
-        classe: BIMBR.Requisito.de.Esgotos.Vigas
+        classe: BIMBR.Requisito.de.Estrutura.Vigas
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -24975,7 +24975,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Ind_1613
-        classe: BIMBR.Requisito.de.Esgotos.Vigas
+        classe: BIMBR.Requisito.de.Estrutura.Vigas
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -24990,7 +24990,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Ind_1614
-        classe: BIMBR.Requisito.de.Esgotos.Vigas
+        classe: BIMBR.Requisito.de.Estrutura.Vigas
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -25005,7 +25005,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Ind_1615
-        classe: BIMBR.Requisito.de.Esgotos.Vigas
+        classe: BIMBR.Requisito.de.Estrutura.Vigas
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -25020,7 +25020,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Ind_1616
-        classe: BIMBR.Requisito.de.Esgotos.Vigas
+        classe: BIMBR.Requisito.de.Estrutura.Vigas
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -25035,7 +25035,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Ind_1617
-        classe: BIMBR.Requisito.de.Lajes
+        classe: BIMBR.Requisito.de.Estrutura.Lajes
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -25050,7 +25050,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Ind_1618
-        classe: BIMBR.Requisito.de.Lajes
+        classe: BIMBR.Requisito.de.Estrutura.Lajes
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -25065,7 +25065,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Ind_1619
-        classe: BIMBR.Requisito.de.Lajes
+        classe: BIMBR.Requisito.de.Estrutura.Lajes
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -25080,7 +25080,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Ind_1620
-        classe: BIMBR.Requisito.de.Lajes
+        classe: BIMBR.Requisito.de.Estrutura.Lajes
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -25095,7 +25095,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Ind_1621
-        classe: BIMBR.Requisito.de.Lajes
+        classe: BIMBR.Requisito.de.Estrutura.Lajes
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -25110,7 +25110,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Ind_1622
-        classe: BIMBR.Requisito.de.Lajes
+        classe: BIMBR.Requisito.de.Estrutura.Lajes
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -25125,7 +25125,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Ind_1623
-        classe: BIMBR.Requisito.de.Lajes
+        classe: BIMBR.Requisito.de.Estrutura.Lajes
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -25140,7 +25140,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Ind_1624
-        classe: BIMBR.Requisito.de.Lajes
+        classe: BIMBR.Requisito.de.Estrutura.Lajes
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -25155,7 +25155,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Ind_1625
-        classe: BIMBR.Requisito.de.Lajes
+        classe: BIMBR.Requisito.de.Estrutura.Lajes
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -25170,7 +25170,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Ind_1626
-        classe: BIMBR.Requisito.de.Lajes
+        classe: BIMBR.Requisito.de.Estrutura.Lajes
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -25185,7 +25185,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Ind_1627
-        classe: BIMBR.Requisito.de.Lajes
+        classe: BIMBR.Requisito.de.Estrutura.Lajes
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -25200,7 +25200,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Ind_1628
-        classe: BIMBR.Requisito.de.Lajes
+        classe: BIMBR.Requisito.de.Estrutura.Lajes
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -25215,7 +25215,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Ind_1629
-        classe: BIMBR.Requisito.de.Lajes
+        classe: BIMBR.Requisito.de.Estrutura.Lajes
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -30975,7 +30975,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Ind_2013
-        classe: BIMBR.Requisito.de.Esgotos.Vigas
+        classe: BIMBR.Requisito.de.Estrutura.Vigas
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -30990,7 +30990,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Ind_2014
-        classe: BIMBR.Requisito.de.Esgotos.Vigas
+        classe: BIMBR.Requisito.de.Estrutura.Vigas
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -31005,7 +31005,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Ind_2015
-        classe: BIMBR.Requisito.de.Esgotos.Vigas
+        classe: BIMBR.Requisito.de.Estrutura.Vigas
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -31020,7 +31020,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Ind_2016
-        classe: BIMBR.Requisito.de.Esgotos.Vigas
+        classe: BIMBR.Requisito.de.Estrutura.Vigas
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -31035,7 +31035,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Ind_2017
-        classe: BIMBR.Requisito.de.Esgotos.Vigas
+        classe: BIMBR.Requisito.de.Estrutura.Vigas
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -31050,7 +31050,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Ind_2018
-        classe: BIMBR.Requisito.de.Esgotos.Vigas
+        classe: BIMBR.Requisito.de.Estrutura.Vigas
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -31065,7 +31065,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Ind_2019
-        classe: BIMBR.Requisito.de.Esgotos.Vigas
+        classe: BIMBR.Requisito.de.Estrutura.Vigas
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -31080,7 +31080,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Ind_2020
-        classe: BIMBR.Requisito.de.Esgotos.Vigas
+        classe: BIMBR.Requisito.de.Estrutura.Vigas
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -31095,7 +31095,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Ind_2021
-        classe: BIMBR.Requisito.de.Esgotos.Vigas
+        classe: BIMBR.Requisito.de.Estrutura.Vigas
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -31110,7 +31110,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Ind_2022
-        classe: BIMBR.Requisito.de.Esgotos.Vigas
+        classe: BIMBR.Requisito.de.Estrutura.Vigas
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -31125,7 +31125,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Ind_2023
-        classe: BIMBR.Requisito.de.Esgotos.Vigas
+        classe: BIMBR.Requisito.de.Estrutura.Vigas
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -31140,7 +31140,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Ind_2024
-        classe: BIMBR.Requisito.de.Esgotos.Vigas
+        classe: BIMBR.Requisito.de.Estrutura.Vigas
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -31155,7 +31155,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Ind_2025
-        classe: BIMBR.Requisito.de.Esgotos.Vigas
+        classe: BIMBR.Requisito.de.Estrutura.Vigas
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -31170,7 +31170,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Ind_2026
-        classe: BIMBR.Requisito.de.Esgotos.Vigas
+        classe: BIMBR.Requisito.de.Estrutura.Vigas
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -31185,7 +31185,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Ind_2027
-        classe: BIMBR.Requisito.de.Esgotos.Vigas
+        classe: BIMBR.Requisito.de.Estrutura.Vigas
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -31200,7 +31200,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Ind_2028
-        classe: BIMBR.Requisito.de.Lajes
+        classe: BIMBR.Requisito.de.Estrutura.Lajes
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -31215,7 +31215,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Ind_2029
-        classe: BIMBR.Requisito.de.Lajes
+        classe: BIMBR.Requisito.de.Estrutura.Lajes
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -31230,7 +31230,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Ind_2030
-        classe: BIMBR.Requisito.de.Lajes
+        classe: BIMBR.Requisito.de.Estrutura.Lajes
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -31245,7 +31245,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Ind_2031
-        classe: BIMBR.Requisito.de.Lajes
+        classe: BIMBR.Requisito.de.Estrutura.Lajes
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -31260,7 +31260,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Ind_2032
-        classe: BIMBR.Requisito.de.Lajes
+        classe: BIMBR.Requisito.de.Estrutura.Lajes
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -31275,7 +31275,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Ind_2033
-        classe: BIMBR.Requisito.de.Lajes
+        classe: BIMBR.Requisito.de.Estrutura.Lajes
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -31290,7 +31290,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Ind_2034
-        classe: BIMBR.Requisito.de.Lajes
+        classe: BIMBR.Requisito.de.Estrutura.Lajes
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -31305,7 +31305,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Ind_2035
-        classe: BIMBR.Requisito.de.Lajes
+        classe: BIMBR.Requisito.de.Estrutura.Lajes
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -31320,7 +31320,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Ind_2036
-        classe: BIMBR.Requisito.de.Lajes
+        classe: BIMBR.Requisito.de.Estrutura.Lajes
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -31335,7 +31335,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Ind_2037
-        classe: BIMBR.Requisito.de.Lajes
+        classe: BIMBR.Requisito.de.Estrutura.Lajes
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -31350,7 +31350,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Ind_2038
-        classe: BIMBR.Requisito.de.Lajes
+        classe: BIMBR.Requisito.de.Estrutura.Lajes
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -31365,7 +31365,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Ind_2039
-        classe: BIMBR.Requisito.de.Lajes
+        classe: BIMBR.Requisito.de.Estrutura.Lajes
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -31380,7 +31380,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Ind_2040
-        classe: BIMBR.Requisito.de.Lajes
+        classe: BIMBR.Requisito.de.Estrutura.Lajes
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -31395,7 +31395,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Ind_2041
-        classe: BIMBR.Requisito.de.Lajes
+        classe: BIMBR.Requisito.de.Estrutura.Lajes
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -31410,7 +31410,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Ind_2042
-        classe: BIMBR.Requisito.de.Lajes
+        classe: BIMBR.Requisito.de.Estrutura.Lajes
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -37800,7 +37800,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Ind_2468
-        classe: BIMBR.Requisito.de.Esgotos.Vigas
+        classe: BIMBR.Requisito.de.Estrutura.Vigas
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -37815,7 +37815,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Ind_2469
-        classe: BIMBR.Requisito.de.Esgotos.Vigas
+        classe: BIMBR.Requisito.de.Estrutura.Vigas
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -37830,7 +37830,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Ind_2470
-        classe: BIMBR.Requisito.de.Esgotos.Vigas
+        classe: BIMBR.Requisito.de.Estrutura.Vigas
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -37845,7 +37845,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Ind_2471
-        classe: BIMBR.Requisito.de.Esgotos.Vigas
+        classe: BIMBR.Requisito.de.Estrutura.Vigas
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -37860,7 +37860,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Ind_2472
-        classe: BIMBR.Requisito.de.Esgotos.Vigas
+        classe: BIMBR.Requisito.de.Estrutura.Vigas
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -37875,7 +37875,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Ind_2473
-        classe: BIMBR.Requisito.de.Esgotos.Vigas
+        classe: BIMBR.Requisito.de.Estrutura.Vigas
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -37890,7 +37890,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Ind_2474
-        classe: BIMBR.Requisito.de.Esgotos.Vigas
+        classe: BIMBR.Requisito.de.Estrutura.Vigas
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -37905,7 +37905,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Ind_2475
-        classe: BIMBR.Requisito.de.Esgotos.Vigas
+        classe: BIMBR.Requisito.de.Estrutura.Vigas
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -37920,7 +37920,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Ind_2476
-        classe: BIMBR.Requisito.de.Esgotos.Vigas
+        classe: BIMBR.Requisito.de.Estrutura.Vigas
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -37935,7 +37935,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Ind_2477
-        classe: BIMBR.Requisito.de.Esgotos.Vigas
+        classe: BIMBR.Requisito.de.Estrutura.Vigas
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -37950,7 +37950,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Ind_2478
-        classe: BIMBR.Requisito.de.Esgotos.Vigas
+        classe: BIMBR.Requisito.de.Estrutura.Vigas
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -37965,7 +37965,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Ind_2479
-        classe: BIMBR.Requisito.de.Esgotos.Vigas
+        classe: BIMBR.Requisito.de.Estrutura.Vigas
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -37980,7 +37980,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Ind_2480
-        classe: BIMBR.Requisito.de.Esgotos.Vigas
+        classe: BIMBR.Requisito.de.Estrutura.Vigas
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -37995,7 +37995,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Ind_2481
-        classe: BIMBR.Requisito.de.Esgotos.Vigas
+        classe: BIMBR.Requisito.de.Estrutura.Vigas
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -38010,7 +38010,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Ind_2482
-        classe: BIMBR.Requisito.de.Esgotos.Vigas
+        classe: BIMBR.Requisito.de.Estrutura.Vigas
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -38025,7 +38025,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Ind_2483
-        classe: BIMBR.Requisito.de.Lajes
+        classe: BIMBR.Requisito.de.Estrutura.Lajes
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -38040,7 +38040,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Ind_2484
-        classe: BIMBR.Requisito.de.Lajes
+        classe: BIMBR.Requisito.de.Estrutura.Lajes
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -38055,7 +38055,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Ind_2485
-        classe: BIMBR.Requisito.de.Lajes
+        classe: BIMBR.Requisito.de.Estrutura.Lajes
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -38070,7 +38070,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Ind_2486
-        classe: BIMBR.Requisito.de.Lajes
+        classe: BIMBR.Requisito.de.Estrutura.Lajes
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -38085,7 +38085,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Ind_2487
-        classe: BIMBR.Requisito.de.Lajes
+        classe: BIMBR.Requisito.de.Estrutura.Lajes
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -38100,7 +38100,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Ind_2488
-        classe: BIMBR.Requisito.de.Lajes
+        classe: BIMBR.Requisito.de.Estrutura.Lajes
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -38115,7 +38115,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Ind_2489
-        classe: BIMBR.Requisito.de.Lajes
+        classe: BIMBR.Requisito.de.Estrutura.Lajes
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -38130,7 +38130,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Ind_2490
-        classe: BIMBR.Requisito.de.Lajes
+        classe: BIMBR.Requisito.de.Estrutura.Lajes
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -38145,7 +38145,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Ind_2491
-        classe: BIMBR.Requisito.de.Lajes
+        classe: BIMBR.Requisito.de.Estrutura.Lajes
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -38160,7 +38160,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Ind_2492
-        classe: BIMBR.Requisito.de.Lajes
+        classe: BIMBR.Requisito.de.Estrutura.Lajes
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -38175,7 +38175,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Ind_2493
-        classe: BIMBR.Requisito.de.Lajes
+        classe: BIMBR.Requisito.de.Estrutura.Lajes
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -38190,7 +38190,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Ind_2494
-        classe: BIMBR.Requisito.de.Lajes
+        classe: BIMBR.Requisito.de.Estrutura.Lajes
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -38205,7 +38205,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Ind_2495
-        classe: BIMBR.Requisito.de.Lajes
+        classe: BIMBR.Requisito.de.Estrutura.Lajes
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -38220,7 +38220,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Ind_2496
-        classe: BIMBR.Requisito.de.Lajes
+        classe: BIMBR.Requisito.de.Estrutura.Lajes
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -38235,7 +38235,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Ind_2497
-        classe: BIMBR.Requisito.de.Lajes
+        classe: BIMBR.Requisito.de.Estrutura.Lajes
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -43305,7 +43305,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Ind_2835
-        classe: BIMBR.Requisito.de.Esgotos.Vigas
+        classe: BIMBR.Requisito.de.Estrutura.Vigas
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -43320,7 +43320,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Ind_2836
-        classe: BIMBR.Requisito.de.Esgotos.Vigas
+        classe: BIMBR.Requisito.de.Estrutura.Vigas
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -43335,7 +43335,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Ind_2837
-        classe: BIMBR.Requisito.de.Esgotos.Vigas
+        classe: BIMBR.Requisito.de.Estrutura.Vigas
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -43350,7 +43350,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Ind_2838
-        classe: BIMBR.Requisito.de.Esgotos.Vigas
+        classe: BIMBR.Requisito.de.Estrutura.Vigas
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -43365,7 +43365,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Ind_2839
-        classe: BIMBR.Requisito.de.Esgotos.Vigas
+        classe: BIMBR.Requisito.de.Estrutura.Vigas
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -43380,7 +43380,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Ind_2840
-        classe: BIMBR.Requisito.de.Esgotos.Vigas
+        classe: BIMBR.Requisito.de.Estrutura.Vigas
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -43395,7 +43395,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Ind_2841
-        classe: BIMBR.Requisito.de.Lajes
+        classe: BIMBR.Requisito.de.Estrutura.Lajes
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -43410,7 +43410,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Ind_2842
-        classe: BIMBR.Requisito.de.Lajes
+        classe: BIMBR.Requisito.de.Estrutura.Lajes
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -43425,7 +43425,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Ind_2843
-        classe: BIMBR.Requisito.de.Lajes
+        classe: BIMBR.Requisito.de.Estrutura.Lajes
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -43440,7 +43440,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Ind_2844
-        classe: BIMBR.Requisito.de.Lajes
+        classe: BIMBR.Requisito.de.Estrutura.Lajes
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -43455,7 +43455,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Ind_2845
-        classe: BIMBR.Requisito.de.Lajes
+        classe: BIMBR.Requisito.de.Estrutura.Lajes
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -43470,7 +43470,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Ind_2846
-        classe: BIMBR.Requisito.de.Lajes
+        classe: BIMBR.Requisito.de.Estrutura.Lajes
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
