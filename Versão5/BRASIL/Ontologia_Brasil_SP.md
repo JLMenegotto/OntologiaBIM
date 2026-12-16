@@ -2,13 +2,13 @@
 type: Brasil_SP
 título: Arquivo de consulta do tema Brasil_SP
 autor: Prof. José Luis Menegotto (UFRJ/POLI/DEG)
-data: 16/12/2026 8:44:17
+data: 16/12/2026 11:36:53
 ---
 ```yaml
 
 Ontologia:
   Informação:
-          DataHora: "16/12/2026 8:25:32"
+          DataHora: "16/12/2026 11:20:32"
           Projeto-Cidade: "Rio de Janeiro"
           Projeto-Endereço: "Athos da Silveira Ramos 149"
           Projeto-Prédio: "Centro de Tecnologia"
