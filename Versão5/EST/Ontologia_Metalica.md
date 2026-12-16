@@ -2,13 +2,13 @@
 type: Metalica
 título: Arquivo de consulta do tema Metalica
 autor: Prof. José Luis Menegotto (UFRJ/POLI/DEG)
-data: 16/12/2026 8:44:03
+data: 16/12/2026 15:04:36
 ---
 ```yaml
 
 Ontologia:
   Informação:
-          DataHora: "16/12/2026 8:31:57"
+          DataHora: "16/12/2026 15:01:15"
           Projeto-Cidade: "Rio de Janeiro"
           Projeto-Endereço: "Athos da Silveira Ramos 149"
           Projeto-Prédio: "Centro de Tecnologia"
