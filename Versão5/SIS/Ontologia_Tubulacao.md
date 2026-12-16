@@ -2,13 +2,13 @@
 type: Tubulacao
 título: Arquivo de consulta do tema Tubulacao
 autor: Prof. José Luis Menegotto (UFRJ/POLI/DEG)
-data: 15/12/2026 16:56:43
+data: 16/12/2026 8:44:51
 ---
 ```yaml
 
 Ontologia:
   Informação:
-          DataHora: "15/12/2026 16:51:11"
+          DataHora: "16/12/2026 8:37:32"
           Projeto-Cidade: "Rio de Janeiro"
           Projeto-Endereço: "Athos da Silveira Ramos 149"
           Projeto-Prédio: "Centro de Tecnologia"
@@ -9587,7 +9587,7 @@ Ontologia:
         classe: BIMBR.Anexo
         Fatos:
           é.pertencente.a: "IDS_NAC_Anexo_A"
-          descrição: "Conteiner do Bloco 1 do apêndice A de requisitos BIM para administração publica."
+          descrição: "Conteiner do Bloco 1 do apêndice A de requisitos BIM para administração publica. Identificação (dados do Termo de Referência e, no repasse, o Transferegov/ObrasGov já registram)"
           bimbr.eixo: "Modificador"
           descrição: "MD-2 Lotes ou contratos simultâneos"
           como.registrar: "S ou N (seção 4.3)"
@@ -9599,7 +9599,7 @@ Ontologia:
         classe: BIMBR.Anexo
         Fatos:
           é.pertencente.a: "IDS_NAC_Anexo_A"
-          descrição: "Conteiner do Bloco 2 do apêndice A de requisitos BIM para administração publica."
+          descrição: "Conteiner do Bloco 2 do apêndice A de requisitos BIM para administração publica. Caracterização da contratação (eixos de aplicação: objeto, modificadores, fases, usos)."
           bimbr.eixo: "Modificador"
           descrição: "MD-3 Financiador, gestor do programa ou mandatária (repasse)"
           como.registrar: "S ou N (seção 4.3)"
@@ -9611,7 +9611,7 @@ Ontologia:
         classe: BIMBR.Anexo
         Fatos:
           é.pertencente.a: "IDS_NAC_Anexo_A"
-          descrição: "Conteiner do Bloco 3 do apêndice A de requisitos BIM para administração publica."
+          descrição: "Conteiner do Bloco 3 do apêndice A de requisitos BIM para administração publica. Parâmetros técnicos da contratação (valores padrão nacionais quando o órgão não fixar outro)."
           bimbr.eixo: "Modificador"
           descrição: "MD-3 Financiador, gestor do programa ou mandatária (repasse)"
           como.registrar: "S ou N (seção 4.3)"
@@ -9623,7 +9623,7 @@ Ontologia:
         classe: BIMBR.Anexo
         Fatos:
           é.pertencente.a: "IDS_NAC_Anexo_A"
-          descrição: "Conteiner do Bloco 4 do apêndice A de requisitos BIM para administração publica."
+          descrição: "Conteiner do Bloco 4 do apêndice A de requisitos BIM para administração publica. Informação para a análise do repasse (só com MD-3)."
           bimbr.eixo: "Modificador"
           descrição: "MD-3 Financiador, gestor do programa ou mandatária (repasse)"
           como.registrar: "S ou N (seção 4.3)"
@@ -13835,7 +13835,7 @@ Ontologia:
           entidade.ifc: "IfcWall"
           tipo.ifc: "[ STANDARD : PARTITIONING ]"
           descrição: "Parede"
-          código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
+          código.do.órgão: "Código no sistema adotado (preenchido pelo órgão)"
           bimbr.tabela.do.sistema: "Elementos da construção"
 
     - Indivíduo:
@@ -13849,7 +13849,7 @@ Ontologia:
           entidade.ifc: "IfcDoor"
           tipo.ifc: "[ DOOR ]"
           descrição: "Portas"
-          código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
+          código.do.órgão: "Código no sistema adotado (preenchido pelo órgão)"
           bimbr.tabela.do.sistema: "Elementos da construção"
 
     - Indivíduo:
@@ -13863,7 +13863,7 @@ Ontologia:
           entidade.ifc: "IfcWindow"
           tipo.ifc: "[ WINDOW ]"
           descrição: "Janelas"
-          código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
+          código.do.órgão: "Código no sistema adotado (preenchido pelo órgão)"
           bimbr.tabela.do.sistema: "Elementos da construção"
 
     - Indivíduo:
@@ -13877,7 +13877,7 @@ Ontologia:
           entidade.ifc: "IfcCovering"
           tipo.ifc: "[ FLOORING ]"
           descrição: "Revestimento de piso"
-          código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
+          código.do.órgão: "Código no sistema adotado (preenchido pelo órgão)"
           bimbr.tabela.do.sistema: "Elementos da construção"
 
     - Indivíduo:
@@ -13891,7 +13891,7 @@ Ontologia:
           entidade.ifc: "IfcCovering"
           tipo.ifc: "[ CEILING ]"
           descrição: "Forros"
-          código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
+          código.do.órgão: "Código no sistema adotado (preenchido pelo órgão)"
           bimbr.tabela.do.sistema: "Elementos da construção"
 
     - Indivíduo:
@@ -13905,7 +13905,7 @@ Ontologia:
           entidade.ifc: "IfcCovering"
           tipo.ifc: "[ CLADDING ]"
           descrição: "Acabamento de parede"
-          código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
+          código.do.órgão: "Código no sistema adotado (preenchido pelo órgão)"
           bimbr.tabela.do.sistema: "Elementos da construção"
 
     - Indivíduo:
@@ -13919,7 +13919,7 @@ Ontologia:
           entidade.ifc: "IfcRoof"
           tipo.ifc: "[ — ]"
           descrição: "Telhado"
-          código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
+          código.do.órgão: "Código no sistema adotado (preenchido pelo órgão)"
           bimbr.tabela.do.sistema: "Elementos da construção"
 
     - Indivíduo:
@@ -13933,7 +13933,7 @@ Ontologia:
           entidade.ifc: "IfcStair"
           tipo.ifc: "[ — ]"
           descrição: "Escada"
-          código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
+          código.do.órgão: "Código no sistema adotado (preenchido pelo órgão)"
           bimbr.tabela.do.sistema: "Elementos da construção"
 
     - Indivíduo:
@@ -13947,7 +13947,7 @@ Ontologia:
           entidade.ifc: "IfcRamp"
           tipo.ifc: "[ — ]"
           descrição: "Rampa"
-          código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
+          código.do.órgão: "Código no sistema adotado (preenchido pelo órgão)"
           bimbr.tabela.do.sistema: "Elementos da construção"
 
     - Indivíduo:
@@ -13961,7 +13961,7 @@ Ontologia:
           entidade.ifc: "IfcRailing"
           tipo.ifc: "[ GUARDRAIL : HANDRAIL ]"
           descrição: "Guarda-corpo · Corrimão"
-          código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
+          código.do.órgão: "Código no sistema adotado (preenchido pelo órgão)"
           bimbr.tabela.do.sistema: "Elementos da construção"
 
     - Indivíduo:
@@ -13975,7 +13975,7 @@ Ontologia:
           entidade.ifc: "IfcSanitaryTerminal"
           tipo.ifc: "[ WASHHANDBASIN : TOILETPAN : SINK : SHOWER ]"
           descrição: "Elementos terminais em instalações hidráulicas"
-          código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
+          código.do.órgão: "Código no sistema adotado (preenchido pelo órgão)"
           bimbr.tabela.do.sistema: "Elementos da construção"
 
     - Indivíduo:
@@ -13989,7 +13989,7 @@ Ontologia:
           entidade.ifc: "Verificar"
           tipo.ifc: "Verificar"
           descrição: "Verificar"
-          código.órgão: "Verificar"
+          código.do.órgão: "Verificar"
           bimbr.tabela.do.sistema: "Verificar"
 
     - Indivíduo:
@@ -14003,7 +14003,7 @@ Ontologia:
           entidade.ifc: "Verificar"
           tipo.ifc: "Verificar"
           descrição: "Verificar"
-          código.órgão: "Verificar"
+          código.do.órgão: "Verificar"
           bimbr.tabela.do.sistema: "Verificar"
 
     - Indivíduo:
@@ -14017,7 +14017,7 @@ Ontologia:
           entidade.ifc: "IfcBuilding"
           tipo.ifc: "[ — ]"
           descrição: "Classe de tipo de edificação (tabela de edificações do sistema adotado) — um código por edificação"
-          código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
+          código.do.órgão: "Código no sistema adotado (preenchido pelo órgão)"
           bimbr.tabela.do.sistema: "Tipos de edificação"
 
     - Indivíduo:
@@ -14031,7 +14031,7 @@ Ontologia:
           entidade.ifc: "Verificar"
           tipo.ifc: "Verificar"
           descrição: "Verificar"
-          código.órgão: "Verificar"
+          código.do.órgão: "Verificar"
           bimbr.tabela.do.sistema: "Verificar"
 
     - Indivíduo:
@@ -14045,7 +14045,7 @@ Ontologia:
           entidade.ifc: "IfcSpace"
           tipo.ifc: "[ — ]"
           descrição: "Classe de espaço (tabela de espaços do sistema adotado)"
-          código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
+          código.do.órgão: "Código no sistema adotado (preenchido pelo órgão)"
           bimbr.tabela.do.sistema: "Espaços"
 
     - Indivíduo:
@@ -14059,7 +14059,7 @@ Ontologia:
           entidade.ifc: "IfcFooting"
           tipo.ifc: "[ PAD_FOOTING : STRIP_FOOTING : FOOTING_BEAM : PILE_CAP ]"
           descrição: "Sapata · Bloco de fundação · Radier"
-          código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
+          código.do.órgão: "Código no sistema adotado (preenchido pelo órgão)"
           bimbr.tabela.do.sistema: "Elementos da construção"
 
     - Indivíduo:
@@ -14073,7 +14073,7 @@ Ontologia:
           entidade.ifc: "IfcPile"
           tipo.ifc: "[ — ]"
           descrição: "Estaca"
-          código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
+          código.do.órgão: "Código no sistema adotado (preenchido pelo órgão)"
           bimbr.tabela.do.sistema: "Elementos da construção"
 
     - Indivíduo:
@@ -14087,7 +14087,7 @@ Ontologia:
           entidade.ifc: "IfcColumn"
           tipo.ifc: "[ COLUMN ]"
           descrição: "Pilar"
-          código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
+          código.do.órgão: "Código no sistema adotado (preenchido pelo órgão)"
           bimbr.tabela.do.sistema: "Elementos da construção"
 
     - Indivíduo:
@@ -14101,7 +14101,7 @@ Ontologia:
           entidade.ifc: "IfcBeam"
           tipo.ifc: "[ BEAM ]"
           descrição: "Viga"
-          código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
+          código.do.órgão: "Código no sistema adotado (preenchido pelo órgão)"
           bimbr.tabela.do.sistema: "Elementos da construção"
 
     - Indivíduo:
@@ -14115,7 +14115,7 @@ Ontologia:
           entidade.ifc: "IfcSlab"
           tipo.ifc: "[ FLOOR : ROOF : BASESLAB ]"
           descrição: "Laje"
-          código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
+          código.do.órgão: "Código no sistema adotado (preenchido pelo órgão)"
           bimbr.tabela.do.sistema: "Elementos da construção"
 
     - Indivíduo:
@@ -14129,7 +14129,7 @@ Ontologia:
           entidade.ifc: "IfcWall"
           tipo.ifc: "[ STANDARD : SHEAR ]"
           descrição: "Parede"
-          código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
+          código.do.órgão: "Código no sistema adotado (preenchido pelo órgão)"
           bimbr.tabela.do.sistema: "Elementos da construção"
 
     - Indivíduo:
@@ -14143,7 +14143,7 @@ Ontologia:
           entidade.ifc: "Verificar"
           tipo.ifc: "Verificar"
           descrição: "Verificar"
-          código.órgão: "Verificar"
+          código.do.órgão: "Verificar"
           bimbr.tabela.do.sistema: "Verificar"
 
     - Indivíduo:
@@ -14157,7 +14157,7 @@ Ontologia:
           entidade.ifc: "IfcPipeSegment"
           tipo.ifc: "[ RIGIDSEGMENT ]"
           descrição: "Elementos distribuidores em instalações hidráulicas"
-          código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
+          código.do.órgão: "Código no sistema adotado (preenchido pelo órgão)"
           bimbr.tabela.do.sistema: "Elementos da construção"
 
     - Indivíduo:
@@ -14171,7 +14171,7 @@ Ontologia:
           entidade.ifc: "IfcPipeFitting"
           tipo.ifc: "[ — ]"
           descrição: "Elementos conectores em instalações hidráulicas"
-          código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
+          código.do.órgão: "Código no sistema adotado (preenchido pelo órgão)"
           bimbr.tabela.do.sistema: "Elementos da construção"
 
     - Indivíduo:
@@ -14185,7 +14185,7 @@ Ontologia:
           entidade.ifc: "IfcValve"
           tipo.ifc: "[ — ]"
           descrição: "Elementos controladores de fluxo em instalações hidráulicas"
-          código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
+          código.do.órgão: "Código no sistema adotado (preenchido pelo órgão)"
           bimbr.tabela.do.sistema: "Elementos da construção"
 
     - Indivíduo:
@@ -14199,7 +14199,7 @@ Ontologia:
           entidade.ifc: "IfcTank"
           tipo.ifc: "[ STORAGE ]"
           descrição: "Elementos para reservação de água potável"
-          código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
+          código.do.órgão: "Código no sistema adotado (preenchido pelo órgão)"
           bimbr.tabela.do.sistema: "Elementos da construção"
 
     - Indivíduo:
@@ -14213,7 +14213,7 @@ Ontologia:
           entidade.ifc: "IfcPipeSegment"
           tipo.ifc: "[ RIGIDSEGMENT : GUTTER ]"
           descrição: "Elementos distribuidores em instalações sanitárias · Esgotamento de águas pluviais"
-          código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
+          código.do.órgão: "Código no sistema adotado (preenchido pelo órgão)"
           bimbr.tabela.do.sistema: "Elementos da construção"
 
     - Indivíduo:
@@ -14227,7 +14227,7 @@ Ontologia:
           entidade.ifc: "IfcDistributionChamberElement"
           tipo.ifc: "[ INSPECTIONCHAMBER : TRENCH : SUMP ]"
           descrição: "Elementos de inspeção de instalações sanitárias"
-          código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
+          código.do.órgão: "Código no sistema adotado (preenchido pelo órgão)"
           bimbr.tabela.do.sistema: "Elementos da construção"
 
     - Indivíduo:
@@ -14241,7 +14241,7 @@ Ontologia:
           entidade.ifc: "IfcElectricDistributionBoard"
           tipo.ifc: "[ DISTRIBUTIONBOARD : CONSUMERUNIT ]"
           descrição: "Quadro de distribuição residencial · Painel geral de baixa tensão"
-          código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
+          código.do.órgão: "Código no sistema adotado (preenchido pelo órgão)"
           bimbr.tabela.do.sistema: "Elementos da construção"
 
     - Indivíduo:
@@ -14255,7 +14255,7 @@ Ontologia:
           entidade.ifc: "IfcProtectiveDevice"
           tipo.ifc: "[ CIRCUITBREAKER : RESIDUALCURRENTCIRCUITBREAKER ]"
           descrição: "Disjuntores"
-          código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
+          código.do.órgão: "Código no sistema adotado (preenchido pelo órgão)"
           bimbr.tabela.do.sistema: "Elementos da construção"
 
     - Indivíduo:
@@ -14269,7 +14269,7 @@ Ontologia:
           entidade.ifc: "IfcCableCarrierSegment"
           tipo.ifc: "[ CONDUITSEGMENT : CABLETRAYSEGMENT ]"
           descrição: "Condutos"
-          código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
+          código.do.órgão: "Código no sistema adotado (preenchido pelo órgão)"
           bimbr.tabela.do.sistema: "Elementos da construção"
 
     - Indivíduo:
@@ -14283,7 +14283,7 @@ Ontologia:
           entidade.ifc: "IfcCableSegment"
           tipo.ifc: "[ CABLESEGMENT : CONDUCTORSEGMENT ]"
           descrição: "Circuitos · Elementos condutores de corrente"
-          código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
+          código.do.órgão: "Código no sistema adotado (preenchido pelo órgão)"
           bimbr.tabela.do.sistema: "Elementos da construção"
 
     - Indivíduo:
@@ -14297,7 +14297,7 @@ Ontologia:
           entidade.ifc: "IfcOutlet"
           tipo.ifc: "[ POWEROUTLET : DATAOUTLET ]"
           descrição: "Elementos para o fornecimento de corrente"
-          código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
+          código.do.órgão: "Código no sistema adotado (preenchido pelo órgão)"
           bimbr.tabela.do.sistema: "Elementos da construção"
 
     - Indivíduo:
@@ -14311,7 +14311,7 @@ Ontologia:
           entidade.ifc: "IfcSwitchingDevice"
           tipo.ifc: "[ TOGGLESWITCH ]"
           descrição: "Interruptores"
-          código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
+          código.do.órgão: "Código no sistema adotado (preenchido pelo órgão)"
           bimbr.tabela.do.sistema: "Elementos da construção"
 
     - Indivíduo:
@@ -14325,7 +14325,7 @@ Ontologia:
           entidade.ifc: "IfcLightFixture"
           tipo.ifc: "[ POINTSOURCE : DIRECTIONSOURCE ]"
           descrição: "Elementos de iluminação de uso geral · Iluminação de emergência"
-          código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
+          código.do.órgão: "Código no sistema adotado (preenchido pelo órgão)"
           bimbr.tabela.do.sistema: "Elementos da construção"
 
     - Indivíduo:
@@ -14339,7 +14339,7 @@ Ontologia:
           entidade.ifc: "IfcUnitaryEquipment"
           tipo.ifc: "[ SPLITSYSTEM : AIRCONDITIONINGUNIT ]"
           descrição: "Elementos de expansão direta – unidades compactas"
-          código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
+          código.do.órgão: "Código no sistema adotado (preenchido pelo órgão)"
           bimbr.tabela.do.sistema: "Elementos da construção"
 
     - Indivíduo:
@@ -14353,7 +14353,7 @@ Ontologia:
           entidade.ifc: "IfcDuctSegment"
           tipo.ifc: "[ RIGIDSEGMENT ]"
           descrição: "Duto rígido · Duto de ar de exaustão"
-          código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
+          código.do.órgão: "Código no sistema adotado (preenchido pelo órgão)"
           bimbr.tabela.do.sistema: "Elementos da construção"
 
     - Indivíduo:
@@ -14367,7 +14367,7 @@ Ontologia:
           entidade.ifc: "IfcAirTerminal"
           tipo.ifc: "[ DIFFUSER : GRILLE : REGISTER ]"
           descrição: "Elementos para difusão de ar"
-          código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
+          código.do.órgão: "Código no sistema adotado (preenchido pelo órgão)"
           bimbr.tabela.do.sistema: "Elementos da construção"
 
     - Indivíduo:
@@ -14381,7 +14381,7 @@ Ontologia:
           entidade.ifc: "IfcFireSuppressionTerminal"
           tipo.ifc: "[ HOSEREEL : FIREHYDRANT ]"
           descrição: "Elementos para controle de crescimento e supressão de incêndio"
-          código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
+          código.do.órgão: "Código no sistema adotado (preenchido pelo órgão)"
           bimbr.tabela.do.sistema: "Elementos da construção"
 
     - Indivíduo:
@@ -14395,7 +14395,7 @@ Ontologia:
           entidade.ifc: "IfcSensor / IfcAlarm"
           tipo.ifc: "[ SMOKESENSOR : BELL : LIGHT ]"
           descrição: "Detecção de incêndio · Alerta de incêndio"
-          código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
+          código.do.órgão: "Código no sistema adotado (preenchido pelo órgão)"
           bimbr.tabela.do.sistema: "Elementos da construção"
 
     - Indivíduo:
@@ -14409,7 +14409,7 @@ Ontologia:
           entidade.ifc: "IfcCableSegment / IfcJunctionBox"
           tipo.ifc: "[ — ]"
           descrição: "Elementos de sistemas de proteção a descargas atmosféricas"
-          código.órgão: "Código no sistema adotado (preenchido pelo órgão)"
+          código.do.órgão: "Código no sistema adotado (preenchido pelo órgão)"
           bimbr.tabela.do.sistema: "Elementos da construção"
 
     - Indivíduo:
