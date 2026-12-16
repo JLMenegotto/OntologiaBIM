@@ -2,13 +2,13 @@
 type: NBR15965_0M
 título: Arquivo de consulta do tema NBR15965_0M
 autor: Prof. José Luis Menegotto (UFRJ/POLI/DEG)
-data: 15/12/2026 16:25:14
+data: 16/12/2026 8:08:06
 ---
 ```yaml
 
 Ontologia:
   Informação:
-          DataHora: "15/12/2026 16:16:25"
+          DataHora: "16/12/2026 8:06:32"
           Projeto-Cidade: "Rio de Janeiro"
           Projeto-Endereço: "Athos da Silveira Ramos 149"
           Projeto-Prédio: "Centro de Tecnologia"
@@ -3504,7 +3504,7 @@ Ontologia:
         classe: BIMBR.Anexo
         Fatos:
           é.pertencente.a: "IDS_NAC_Anexo_A"
-          descrição: "Conteiner do Bloco 1 do apêndice A de requisitos BIM para administração publica."
+          descrição: "Conteiner do Bloco 1 do apêndice A de requisitos BIM para administração publica. Identificação (dados do Termo de Referência e, no repasse, o Transferegov/ObrasGov já registram)"
           bimbr.eixo: "Modificador"
           descrição: "MD-2 Lotes ou contratos simultâneos"
           como.registrar: "S ou N (seção 4.3)"
@@ -3516,7 +3516,7 @@ Ontologia:
         classe: BIMBR.Anexo
         Fatos:
           é.pertencente.a: "IDS_NAC_Anexo_A"
-          descrição: "Conteiner do Bloco 2 do apêndice A de requisitos BIM para administração publica."
+          descrição: "Conteiner do Bloco 2 do apêndice A de requisitos BIM para administração publica. Caracterização da contratação (eixos de aplicação: objeto, modificadores, fases, usos)."
           bimbr.eixo: "Modificador"
           descrição: "MD-3 Financiador, gestor do programa ou mandatária (repasse)"
           como.registrar: "S ou N (seção 4.3)"
@@ -3528,7 +3528,7 @@ Ontologia:
         classe: BIMBR.Anexo
         Fatos:
           é.pertencente.a: "IDS_NAC_Anexo_A"
-          descrição: "Conteiner do Bloco 3 do apêndice A de requisitos BIM para administração publica."
+          descrição: "Conteiner do Bloco 3 do apêndice A de requisitos BIM para administração publica. Parâmetros técnicos da contratação (valores padrão nacionais quando o órgão não fixar outro)."
           bimbr.eixo: "Modificador"
           descrição: "MD-3 Financiador, gestor do programa ou mandatária (repasse)"
           como.registrar: "S ou N (seção 4.3)"
@@ -3540,7 +3540,7 @@ Ontologia:
         classe: BIMBR.Anexo
         Fatos:
           é.pertencente.a: "IDS_NAC_Anexo_A"
-          descrição: "Conteiner do Bloco 4 do apêndice A de requisitos BIM para administração publica."
+          descrição: "Conteiner do Bloco 4 do apêndice A de requisitos BIM para administração publica. Informação para a análise do repasse (só com MD-3)."
           bimbr.eixo: "Modificador"
           descrição: "MD-3 Financiador, gestor do programa ou mandatária (repasse)"
           como.registrar: "S ou N (seção 4.3)"
