@@ -2,13 +2,13 @@
 type: NBR15965_0M
 título: Arquivo de consulta do tema NBR15965_0M
 autor: Prof. José Luis Menegotto (UFRJ/POLI/DEG)
-data: 16/12/2026 16:12:14
+data: 16/12/2026 16:16:05
 ---
 ```yaml
 
 Ontologia:
   Informação:
-          DataHora: "16/12/2026 16:10:57"
+          DataHora: "16/12/2026 16:14:45"
           Projeto-Cidade: "Rio de Janeiro"
           Projeto-Endereço: "Athos da Silveira Ramos 149"
           Projeto-Prédio: "Centro de Tecnologia"
@@ -3115,14 +3115,14 @@ Ontologia:
         es: "Declara que es un requisito relacionado con la estructura de pilares"
         en: "Declare that it is a Requirement related to Pillar Structure"
 
-    - Classe: BIMBR.Requisito.de.Esgotos.Vigas
+    - Classe: BIMBR.Requisito.de.Vigas
       Hierarquia:
         Niv1: Projeto
         Niv2: De.Especificação
         Niv3: BIMBR.Especificações
         Niv4: BIMBR.Especificação
       Definição:
-        pt: "Declara que é um Requisito relativo a Esgotos Vigas"
+        pt: "Declara que é um Requisito relativo a Vigas"
         es: "Declara que es un requisito relacionado con las vigas de depuradora"
         en: "Declare that it is a Requirement related to Sewage Beams"
 
@@ -3214,7 +3214,7 @@ Ontologia:
         es: "Declara que es un requisito relacionado con las tuberías de aguas residuales"
         en: "Declare that it is a Requirement related to Sewage Pipelines"
 
-    - Classe: BIMBR.Requisito.de.Esgoto.Caixas
+    - Classe: BIMBR.Requisito.de.Esgotos.Caixas
       Hierarquia:
         Niv1: Projeto
         Niv2: De.Especificação
