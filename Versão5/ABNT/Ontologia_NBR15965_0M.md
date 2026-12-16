@@ -2,13 +2,13 @@
 type: NBR15965_0M
 título: Arquivo de consulta do tema NBR15965_0M
 autor: Prof. José Luis Menegotto (UFRJ/POLI/DEG)
-data: 16/12/2026 16:08:55
+data: 16/12/2026 16:12:14
 ---
 ```yaml
 
 Ontologia:
   Informação:
-          DataHora: "16/12/2026 16:07:38"
+          DataHora: "16/12/2026 16:10:57"
           Projeto-Cidade: "Rio de Janeiro"
           Projeto-Endereço: "Athos da Silveira Ramos 149"
           Projeto-Prédio: "Centro de Tecnologia"
@@ -3170,7 +3170,7 @@ Ontologia:
         es: "Declara que es un requisito relacionado con las tuberías hidráulicas"
         en: "Declare that it is a Requirement related to Hydraulic Pipelines"
 
-    - Classe: BIMBR.Requisito.de.Conexão.Hidráulica
+    - Classe: BIMBR.Requisito.de.Hidráulica.Conexão
       Hierarquia:
         Niv1: Projeto
         Niv2: De.Especificação
