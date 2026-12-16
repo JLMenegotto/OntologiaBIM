@@ -2,13 +2,13 @@
 type: CT_Ambientes
 título: Arquivo de consulta do tema CT_Ambientes
 autor: Prof. José Luis Menegotto (UFRJ/POLI/DEG)
-data: 16/12/2026 8:43:04
+data: 16/12/2026 11:36:16
 ---
 ```yaml
 
 Ontologia:
   Informação:
-          DataHora: "16/12/2026 8:39:35"
+          DataHora: "16/12/2026 11:31:44"
           Projeto-Cidade: "Rio de Janeiro"
           Projeto-Endereço: "Athos da Silveira Ramos 149"
           Projeto-Prédio: "Centro de Tecnologia"
