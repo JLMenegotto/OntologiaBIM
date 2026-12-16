@@ -2,13 +2,13 @@
 type: Agentes
 título: Arquivo de consulta do tema Agentes
 autor: Prof. José Luis Menegotto (UFRJ/POLI/DEG)
-data: 16/12/2026 8:43:53
+data: 16/12/2026 12:05:06
 ---
 ```yaml
 
 Ontologia:
   Informação:
-          DataHora: "16/12/2026 8:33:47"
+          DataHora: "16/12/2026 12:03:41"
           Projeto-Cidade: "Rio de Janeiro"
           Projeto-Endereço: "Athos da Silveira Ramos 149"
           Projeto-Prédio: "Centro de Tecnologia"
@@ -44930,6 +44930,14 @@ Ontologia:
           categoria.revit: "[ OST_ProjectInformation : OST_ProjectBasePoint : OST_SitePoint : OST_SharedBasePoint ]"
           classe.ifc: "[ IfcProject : IfcText : IfcLabel ]"
           código.abnt: "[ 4U.70.10.02 ]"
+
+    - Indivíduo:
+        nome: API_Ambiente
+        classe: Projeto
+        Fatos:
+          descrição: "Uma API ou interface preparada para gerenciar ambientes."
+          categoria.revit: "[ OST_Rooms ]"
+          classe.ifc: "[ IfcSpace ]"
 
     - Indivíduo:
         nome: HU-01
