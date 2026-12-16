@@ -2,13 +2,13 @@
 type: Geotecnica
 título: Arquivo de consulta do tema Geotecnica
 autor: Prof. José Luis Menegotto (UFRJ/POLI/DEG)
-data: 16/12/2026 8:42:46
+data: 16/12/2026 11:35:16
 ---
 ```yaml
 
 Ontologia:
   Informação:
-          DataHora: "16/12/2026 8:31:32"
+          DataHora: "16/12/2026 11:24:45"
           Projeto-Cidade: "Rio de Janeiro"
           Projeto-Endereço: "Athos da Silveira Ramos 149"
           Projeto-Prédio: "Centro de Tecnologia"
