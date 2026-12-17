@@ -14,7 +14,7 @@ Ontology:  <https://github.com/JLMenegotto/RepoOnto#Geral>
 	Annotations: bim:Info "RaizProp: BIMProp"@pt
 	Annotations: bim:Info "RaizData: BIMData"@pt
 	Annotations: bim:Info "URI: https://github.com/JLMenegotto/RepoOnto#"@pt
-	Annotations: bim:Info "DataHora: 17/12/2026 14:07:18"@pt
+	Annotations: bim:Info "DataHora: 17/12/2026 14:19:18"@pt
 	Annotations: bim:Projeto "Projeto-Cidade: Rio de Janeiro"@pt
 	Annotations: bim:Projeto "Projeto-Endereço: Athos da Silveira Ramos 149"@pt
 	Annotations: bim:Projeto "Projeto-Prédio: Centro de Tecnologia"@pt
@@ -59,7 +59,7 @@ Ontology:  <https://github.com/JLMenegotto/RepoOnto#Geral>
 	Annotations: bim:Norma "Norma-Explicação: Formaliza a Norma brasileira NBR15965 no domínio do Sistema de classificação ABNT da construção."@pt
 	Annotations: bim:Norma "Norma-Explicación: Formaliza el NBR15965 Estándar Brasileño en el ámbito del sistema de clasificación ABNT para la construcción."@es
 	Annotations: bim:Norma "Norma-Explanation: Formalizes the Brazilian Standard NBR15965 in the field of the ABNT classification system for construction."@en
-	Annotations: bim:Norma "Norma-DataHora: 17/12/2026 14:07:19"@pt
+	Annotations: bim:Norma "Norma-DataHora: 17/12/2026 14:19:18"@pt
 
 Datatype:  xsd:string
 Datatype:  xsd:decimal
@@ -55964,7 +55964,7 @@ ObjectProperty: bim:é.gov.órgão.carona
 	Annotations: bim:Definição "Declara o órgão público que não participou da IRP, mas solicita adesão posterior à ARP vigente."@pt
 	Annotations: bim:Definición "Declara la agencia pública declara que no participó en el IRP, pero solicita su posterior adhesión al ARP actual."@es
 	Annotations: bim:Definition "Declare the public agency that it did not participate in the IRP, but requests subsequent adherence to the current ARP."@en
-	EquivalentTo: bim:é.gov.órgão.não.participante
+	EquivalentTo: bim:é.entidade.não.participante
 
 DataProperty: bim:d.contratar
 	SubPropertyOf: bim:BIMData
@@ -56042,6 +56042,37 @@ DataProperty: bim:gov.órgão.não.participante
 	Annotations: bim:Definição "Declara o órgão público que não participou da IRP, mas solicita adesão posterior à ARP vigente."@pt
 	Annotations: bim:Definición "Declara la agencia pública declara que no participó en el IRP, pero solicita su posterior adhesión al ARP actual."@es
 	Annotations: bim:Definition "Declare the public agency that it did not participate in the IRP, but requests subsequent adherence to the current ARP."@en
+
+ObjectProperty: bim:p.contratar
+	SubPropertyOf: bim:BIMProp
+
+
+
+ObjectProperty: bim:é.gov.órgão.participante
+	SubPropertyOf: bim:p.contratar
+	domain: bim:BIM
+	Annotations: bim:Info "Propriedade destinada a contratar: é.gov.órgão.participante"@pt
+	Annotations: bim:Chave "d.contratar.124"
+	Annotations: bim:Ação "Ação de contratar"@pt
+	Annotations: bim:Definição "Declara o órgão que respondeu à IRP na fase inicial, envia sua estimativa de consumo e passa a ter direito garantido aos itens na ARP."@pt
+	Annotations: bim:Definición "Declara a la agencia que respondió al IRP en la fase inicial, envía su estimación de consumo y obtiene derechos garantizados sobre los elementos incluidos en el ARP."@es
+	Annotations: bim:Definition "Declare the agency that responded to the IRP in the initial phase, sends its consumption estimate, and gains guaranteed rights to the items in the ARP."@en
+	EquivalentTo: bim:é.entidade.participante
+
+DataProperty: bim:d.contratar
+	SubPropertyOf: bim:BIMData
+
+
+
+DataProperty: bim:gov.órgão.participante
+	SubPropertyOf: bim:d.contratar
+	range: rdfs:Literal or xsd:string
+	Annotations: bim:Info "Dado para contratar: gov.órgão.participante -- Formatado como (rdfs:Literal or xsd:string)"@pt
+	Annotations: bim:Chave "d.contratar.124"
+	Annotations: bim:Ação "Ação de contratar"@pt
+	Annotations: bim:Definição "Declara o órgão que respondeu à IRP na fase inicial, envia sua estimativa de consumo e passa a ter direito garantido aos itens na ARP."@pt
+	Annotations: bim:Definición "Declara a la agencia que respondió al IRP en la fase inicial, envía su estimación de consumo y obtiene derechos garantizados sobre los elementos incluidos en el ARP."@es
+	Annotations: bim:Definition "Declare the agency that responded to the IRP in the initial phase, sends its consumption estimate, and gains guaranteed rights to the items in the ARP."@en
 
 ObjectProperty: bim:p.contratar
 	SubPropertyOf: bim:BIMProp
@@ -74675,6 +74706,99 @@ DataProperty: bim:fase.recursal
 	Annotations: bim:Definição "Declara Fase em que os licitantes tem a oportunidade de contestar as decisões tomadas durante o processo apresentando um recurso."@pt
 	Annotations: bim:Definición "Declara la Fase en la que los licitadores tienen la oportunidad de impugnar las decisiones tomadas durante el proceso mediante una apelación."@es
 	Annotations: bim:Definition "Declare Stage in which bidders have the opportunity to challenge decisions made during the process by filing an appeal."@en
+
+ObjectProperty: bim:p.licitar
+	SubPropertyOf: bim:BIMProp
+
+
+
+ObjectProperty: bim:é.órgão.gerenciador
+	SubPropertyOf: bim:p.licitar
+	domain: bim:BIM
+	Annotations: bim:Info "Propriedade destinada a licitar: é.órgão.gerenciador"@pt
+	Annotations: bim:Chave "d.licitar.131"
+	Annotations: bim:Ação "Ação de licitar"@pt
+	Annotations: bim:Definição "Declara Lei 14.133/2021 de licitação. Órgão da Administração Pública responsável pela condução do conjunto de procedimentos para registro de preços e pelo gerenciamento da ata de registro de preços dele decorrente."@pt
+	Annotations: bim:Definición "Declara la Ley 14.133/2021 sobre la puja. El órgano de la Administración Pública responsable de llevar a cabo el conjunto de procedimientos para el registro de precios y de gestionar las actas resultantes de la inscripción de precios."@es
+	Annotations: bim:Definition "Declare Law 14.133/2021 on bidding. Public Administration body responsible for conducting the set of procedures for price registration and for managing the resulting price registration minutes."@en
+	EquivalentTo: bim:é.gov.órgão.gerenciador
+
+DataProperty: bim:d.licitar
+	SubPropertyOf: bim:BIMData
+
+
+
+DataProperty: bim:órgão.gerenciador
+	SubPropertyOf: bim:d.licitar
+	range: rdfs:Literal or xsd:string
+	Annotations: bim:Info "Dado para licitar: órgão.gerenciador -- Formatado como (rdfs:Literal or xsd:string)"@pt
+	Annotations: bim:Chave "d.licitar.131"
+	Annotations: bim:Ação "Ação de licitar"@pt
+	Annotations: bim:Definição "Declara Lei 14.133/2021 de licitação. Órgão da Administração Pública responsável pela condução do conjunto de procedimentos para registro de preços e pelo gerenciamento da ata de registro de preços dele decorrente."@pt
+	Annotations: bim:Definición "Declara la Ley 14.133/2021 sobre la puja. El órgano de la Administración Pública responsable de llevar a cabo el conjunto de procedimientos para el registro de precios y de gestionar las actas resultantes de la inscripción de precios."@es
+	Annotations: bim:Definition "Declare Law 14.133/2021 on bidding. Public Administration body responsible for conducting the set of procedures for price registration and for managing the resulting price registration minutes."@en
+
+ObjectProperty: bim:p.licitar
+	SubPropertyOf: bim:BIMProp
+
+
+
+ObjectProperty: bim:é.órgão.não.participante
+	SubPropertyOf: bim:p.licitar
+	domain: bim:BIM
+	Annotations: bim:Info "Propriedade destinada a licitar: é.órgão.não.participante"@pt
+	Annotations: bim:Chave "d.licitar.132"
+	Annotations: bim:Ação "Ação de licitar"@pt
+	Annotations: bim:Definição "Declara Lei 14.133/2021 de licitação. Órgão da Administração Pública que não participa dos procedimentos iniciais da licitação para registro de preços e não integra a ata de registro de preços."@pt
+	Annotations: bim:Definición "Declara la Ley 14.133/2021 sobre la puja. Órgano de la Administración Pública que no participa en los procedimientos iniciales de licitación para el registro de precios y que no forma parte de las actas de registro de precios."@es
+	Annotations: bim:Definition "Declare Law 14.133/2021 on bidding. Public Administration body that does not participate in the initial bidding procedures for price registration and is not part of the price registration minutes."@en
+	EquivalentTo: bim:é.gov.órgão.não.participante
+
+DataProperty: bim:d.licitar
+	SubPropertyOf: bim:BIMData
+
+
+
+DataProperty: bim:órgão.não.participante
+	SubPropertyOf: bim:d.licitar
+	range: rdfs:Literal or xsd:string
+	Annotations: bim:Info "Dado para licitar: órgão.não.participante -- Formatado como (rdfs:Literal or xsd:string)"@pt
+	Annotations: bim:Chave "d.licitar.132"
+	Annotations: bim:Ação "Ação de licitar"@pt
+	Annotations: bim:Definição "Declara Lei 14.133/2021 de licitação. Órgão da Administração Pública que não participa dos procedimentos iniciais da licitação para registro de preços e não integra a ata de registro de preços."@pt
+	Annotations: bim:Definición "Declara la Ley 14.133/2021 sobre la puja. Órgano de la Administración Pública que no participa en los procedimientos iniciales de licitación para el registro de precios y que no forma parte de las actas de registro de precios."@es
+	Annotations: bim:Definition "Declare Law 14.133/2021 on bidding. Public Administration body that does not participate in the initial bidding procedures for price registration and is not part of the price registration minutes."@en
+
+ObjectProperty: bim:p.licitar
+	SubPropertyOf: bim:BIMProp
+
+
+
+ObjectProperty: bim:é.órgão.participante
+	SubPropertyOf: bim:p.licitar
+	domain: bim:BIM
+	Annotations: bim:Info "Propriedade destinada a licitar: é.órgão.participante"@pt
+	Annotations: bim:Chave "d.licitar.133"
+	Annotations: bim:Ação "Ação de licitar"@pt
+	Annotations: bim:Definição "Declara Lei 14.133/2021 de licitação. Órgão da Administração Pública que participa dos procedimentos iniciais da contratação para registro de preços e integra a ata de registro de preços."@pt
+	Annotations: bim:Definición "Declara la Ley 14.133/2021 sobre la puja. Órgano de Administración Pública que participa en los procedimientos iniciales de contratación para el registro de precios y forma parte del acta de registro de precios."@es
+	Annotations: bim:Definition "Declare Law 14.133/2021 on bidding. Public Administration body that participates in the initial contracting procedures for price registration and is part of the price registration minutes."@en
+	EquivalentTo: bim:é.gov.órgão.participante
+
+DataProperty: bim:d.licitar
+	SubPropertyOf: bim:BIMData
+
+
+
+DataProperty: bim:órgão.participante
+	SubPropertyOf: bim:d.licitar
+	range: rdfs:Literal or xsd:string
+	Annotations: bim:Info "Dado para licitar: órgão.participante -- Formatado como (rdfs:Literal or xsd:string)"@pt
+	Annotations: bim:Chave "d.licitar.133"
+	Annotations: bim:Ação "Ação de licitar"@pt
+	Annotations: bim:Definição "Declara Lei 14.133/2021 de licitação. Órgão da Administração Pública que participa dos procedimentos iniciais da contratação para registro de preços e integra a ata de registro de preços."@pt
+	Annotations: bim:Definición "Declara la Ley 14.133/2021 sobre la puja. Órgano de Administración Pública que participa en los procedimientos iniciales de contratación para el registro de precios y forma parte del acta de registro de precios."@es
+	Annotations: bim:Definition "Declare Law 14.133/2021 on bidding. Public Administration body that participates in the initial contracting procedures for price registration and is part of the price registration minutes."@en
 
 ObjectProperty: bim:p.limitar
 	SubPropertyOf: bim:BIMProp
@@ -100968,5 +101092,5 @@ DataProperty: bim:zona.pública
 
 #################################################################
 ##  Fim da Ontologia NBR15965_0M
-##  Criada em 17/12/2026 14:07:43
+##  Criada em 17/12/2026 14:19:42
 #################################################################
