@@ -14,7 +14,7 @@ Ontology:  <https://github.com/JLMenegotto/RepoOnto#Geral>
 	Annotations: bim:Info "RaizProp: BIMProp"@pt
 	Annotations: bim:Info "RaizData: BIMData"@pt
 	Annotations: bim:Info "URI: https://github.com/JLMenegotto/RepoOnto#"@pt
-	Annotations: bim:Info "DataHora: 17/12/2026 9:08:35"@pt
+	Annotations: bim:Info "DataHora: 17/12/2026 9:51:50"@pt
 	Annotations: bim:Projeto "Projeto-Cidade: Rio de Janeiro"@pt
 	Annotations: bim:Projeto "Projeto-Endereço: Athos da Silveira Ramos 149"@pt
 	Annotations: bim:Projeto "Projeto-Prédio: Centro de Tecnologia"@pt
@@ -59,7 +59,7 @@ Ontology:  <https://github.com/JLMenegotto/RepoOnto#Geral>
 	Annotations: bim:Norma "Norma-Explicação: Formaliza a Norma brasileira NBR15965 no domínio do Sistema de classificação ABNT da construção."@pt
 	Annotations: bim:Norma "Norma-Explicación: Formaliza el NBR15965 Estándar Brasileño en el ámbito del sistema de clasificación ABNT para la construcción."@es
 	Annotations: bim:Norma "Norma-Explanation: Formalizes the Brazilian Standard NBR15965 in the field of the ABNT classification system for construction."@en
-	Annotations: bim:Norma "Norma-DataHora: 17/12/2026 9:08:37"@pt
+	Annotations: bim:Norma "Norma-DataHora: 17/12/2026 9:51:51"@pt
 
 Datatype:  xsd:string
 Datatype:  xsd:decimal
@@ -225,7 +225,7 @@ Individual: bim:VER_T
 	Facts: bim:significado "Define que a verificação é Técnica e documental."
 	Facts: bim:descrição "Definição do dicionário de siglas para o Anexo IDS BIM Nacional."
 
-Individual: bim:VER_—
+Individual: bim:VER_NA
 	Types: bim:BIMBR.Glossário
 	Facts: bim:sigla "—"
 	Facts: bim:significado "Define que a verificação é Não se aplica."
@@ -416,36 +416,52 @@ Individual: bim:IDS_BR_Requisitos
 	Facts: bim:é.pertencente.a bim:IDS_NACIONAL
 	Facts: bim:descrição "Conteiner dos requisitos catalogadas para requisitos BIM na administração publica."
 
-Individual: bim:Edital_001_Antes
+Individual: bim:Edital_Antes
 	Types: bim:BIMBR.Edital
 	Facts: bim:é.pertencente.a bim:IDS_NACIONAL
-	Facts: bim:código "ED-01012X"
 	Facts: bim:descrição "Edital utilizado como exemplo para a formualção do IDS. Indica a Fase previa do edital (preparação, decisões de participação, etc)."
 
-Individual: bim:Edital_001_F1
+Individual: bim:Edital_Antes_Assin
 	Types: bim:BIMBR.Edital
 	Facts: bim:é.pertencente.a bim:IDS_NACIONAL
-	Facts: bim:código "ED-01012X"
+	Facts: bim:descrição "Edital utilizado como exemplo para a formualção do IDS. Indica a Fase previa do edital (preparação, decisões de participação, etc)."
+
+Individual: bim:Edital_Antes_EAP
+	Types: bim:BIMBR.Edital
+	Facts: bim:é.pertencente.a bim:IDS_NACIONAL
 	Facts: bim:descrição "Edital utilizado como exemplo para a formualção do IDS. Indica a Fase 1 do edital."
 
-Individual: bim:Edital_001_EAP
+Individual: bim:Edital_Antes_Trans
 	Types: bim:BIMBR.Edital
 	Facts: bim:é.pertencente.a bim:IDS_NACIONAL
-	Facts: bim:código "ED-01012X"
 	Facts: bim:descrição "Edital utilizado como exemplo para a formualção do IDS. Indica a Fase EAP do edital."
 
-Individual: bim:Edital_001_Finalizado
+Individual: bim:Edital_Antes_Cont
 	Types: bim:BIMBR.Edital
 	Facts: bim:é.pertencente.a bim:IDS_NACIONAL
-	Facts: bim:código "ED-01012X"
 	Facts: bim:descrição "Edital utilizado como exemplo para a formualção do IDS. Indica que o edital foi finalizado."
 
-Individual: bim:IDS_BR_Ativo
+Individual: bim:Edital_Após_Assin
+	Types: bim:BIMBR.Edital
+	Facts: bim:é.pertencente.a bim:IDS_NACIONAL
+	Facts: bim:descrição "Edital utilizado como exemplo para a formualção do IDS. Indica a Fase previa do edital (preparação, decisões de participação, etc)."
+
+Individual: bim:Edital_Em_EAP
+	Types: bim:BIMBR.Edital
+	Facts: bim:é.pertencente.a bim:IDS_NACIONAL
+	Facts: bim:descrição "Edital utilizado como exemplo para a formualção do IDS. Indica a Fase EAP do edital."
+
+Individual: bim:Edital_Finalizado
+	Types: bim:BIMBR.Edital
+	Facts: bim:é.pertencente.a bim:IDS_NACIONAL
+	Facts: bim:descrição "Edital utilizado como exemplo para a formualção do IDS. Indica que o edital foi finalizado."
+
+Individual: bim:IDS_BR_ATIVO
 	Types: bim:BIMBR.Ativo
 	Facts: bim:é.pertencente.a bim:IDS_NACIONAL
 	Facts: bim:descrição "Indivíduo que indica que É Ativo de acordo ao Anexo BIM BR."
 
-Individual: bim:IDS_BR_Não_Ativo
+Individual: bim:IDS_BR_NAOATIVO
 	Types: bim:BIMBR.Ativo
 	Facts: bim:é.pertencente.a bim:IDS_NACIONAL
 	Facts: bim:descrição "Indivíduo que indica que NÃO É Ativo de acordo ao Anexo BIM BR."
@@ -454,108 +470,108 @@ Individual: bim:IDS_BR_A
 	Types: bim:BIMBR.Anexo
 	Facts: bim:é.pertencente.a bim:IDS_NACIONAL
 	Facts: bim:é.pertencente.a bim:IDS_BR_Anexos
-	Facts: bim:é.quando.preencher bim:Edital_001_Antes
+	Facts: bim:é.quando.preencher bim:Edital_Antes
+	Facts: bim:quando.preencher "Preencher antes do Edital."
 	Facts: bim:usado.para "Declarar a identificação dos objetos, circunstâncias, fases, usos e todos os campos codificados. É o que ativa o resto da planilha."
 	Facts: bim:quem.preenche "Parte requerente; no repasse, o gestor do programa pode entregá-la pronta"
-	Facts: bim:quando.preencher "Antes do edital."
 	Facts: bim:descrição "Ficha A de aplicabilidade - Identificação, objeto, circunstâncias, fases, usos e todos os campos codificados. É o que ativa o resto."
 
 Individual: bim:IDS_BR_B
 	Types: bim:BIMBR.Anexo
 	Facts: bim:é.pertencente.a bim:IDS_NACIONAL
 	Facts: bim:é.pertencente.a bim:IDS_BR_Anexos
-	Facts: bim:é.quando.preencher bim:Edital_001_Antes
+	Facts: bim:é.quando.preencher bim:Edital_Antes
+	Facts: bim:quando.preencher "Preencher antes do Edital."
 	Facts: bim:usado.para "Declarar cada uso selecionado: decisão apoiada, resultado, marco, evidência."
 	Facts: bim:quem.preenche "Parte requerente"
-	Facts: bim:quando.preencher "Antes do edital."
 	Facts: bim:descrição "Anexo B de Requisitos e usos. Para cada uso selecionado: decisão apoiada, resultado, marco, evidência."
 
 Individual: bim:IDS_BR_C
 	Types: bim:BIMBR.Anexo
 	Facts: bim:é.pertencente.a bim:IDS_NACIONAL
 	Facts: bim:é.pertencente.a bim:IDS_BR_Anexos
-	Facts: bim:é.quando.preencher bim:Edital_001_Antes
-	Facts: bim:usado.para "Que o órgão complete a ficha de requisitos (que preenche só ampliando)."
+	Facts: bim:é.quando.preencher bim:Edital_Antes
+	Facts: bim:quando.preencher "Preencher antes do Edital."
+	Facts: bim:usado.para "Completar a ficha de requisitos por parte do órgão (que preenche só ampliando)."
 	Facts: bim:quem.preenche "Padrão nacional; o órgão pode ampliar"
-	Facts: bim:quando.preencher "Antes do edital."
 	Facts: bim:descrição "Anexo C com a Tabela Nacional de Informação (planilha própria). O que cada objeto do modelo deve conter em cada fase. O órgão só amplia."
 
 Individual: bim:IDS_BR_D
 	Types: bim:BIMBR.Anexo
 	Facts: bim:é.pertencente.a bim:IDS_NACIONAL
 	Facts: bim:é.pertencente.a bim:IDS_BR_Anexos
-	Facts: bim:é.quando.preencher bim:Edital_001_Antes
+	Facts: bim:é.quando.preencher bim:Edital_Antes_Assin
+	Facts: bim:quando.preencher "Preencher a base antes do Edital - Detalhe após a assinatura."
 	Facts: bim:usado.para "Declarar marcos, contêineres, formatos, responsáveis."
 	Facts: bim:quem.preenche "Órgão fixa os marcos; a fornecedora detalha na mobilização"
-	Facts: bim:quando.preencher "Base antes do edital; detalhe após a assinatura."
 	Facts: bim:descrição "Anexo D com o Plano de entregas - Marcos, contêineres, formatos, responsáveis."
 
 Individual: bim:IDS_BR_E
 	Types: bim:BIMBR.Anexo
 	Facts: bim:é.pertencente.a bim:IDS_NACIONAL
 	Facts: bim:é.pertencente.a bim:IDS_BR_Anexos
-	Facts: bim:é.quando.preencher bim:Edital_001_F1
+	Facts: bim:é.quando.preencher bim:Edital_Após_Assin
+	Facts: bim:quando.preencher "Preencher após a assinatura - Pré-contratual somente se a ficha exigir."
 	Facts: bim:usado.para "Declarar como a fornecedora líder vai atender ao Anexo. A aba E é a lista de conferência do órgão."
 	Facts: bim:quem.preenche "Parte fornecedora líder elabora; o órgão confere na aba E e aprova"
-	Facts: bim:quando.preencher "Após a assinatura (pré-contratual só se a ficha exigir)."
 	Facts: bim:descrição "Anexo E de Como a fornecedora líder vai atender ao Anexo. A aba E é a lista de conferência do órgão."
 
 Individual: bim:IDS_BR_F
 	Types: bim:BIMBR.Anexo
 	Facts: bim:é.pertencente.a bim:IDS_NACIONAL
 	Facts: bim:é.pertencente.a bim:IDS_BR_Anexos
-	Facts: bim:é.quando.preencher bim:Edital_001_EAP
+	Facts: bim:é.quando.preencher bim:Edital_Antes_EAP
+	Facts: bim:quando.preencher "Preencher antes do edital o EAP e a medição. Restante antes da extração."
 	Facts: bim:usado.para "Declarar o EAP, seleção dos elementos, extração, composição, trilha de medição."
 	Facts: bim:quem.preenche "Parte requerente fixa a EAP e a medição; a fornecedora líder completa a seleção dos elementos e a regra de extração"
-	Facts: bim:quando.preencher "EAP e medição antes do edital; o restante antes da extração."
 	Facts: bim:descrição "Anexo F Rastreabilidade orçamentária - EAP, seleção dos elementos, extração, composição, trilha de medição."
 
 Individual: bim:IDS_BR_G
 	Types: bim:BIMBR.Anexo
 	Facts: bim:é.pertencente.a bim:IDS_NACIONAL
 	Facts: bim:é.pertencente.a bim:IDS_BR_Anexos
-	Facts: bim:é.quando.preencher bim:Edital_001_Antes
+	Facts: bim:é.quando.preencher bim:Edital_Antes
+	Facts: bim:quando.preencher "Preencher antes do edital (padrão nacional pré-preenchido)."
 	Facts: bim:usado.para "Declarar os métodos, as tolerâncias, as evidências e a gravidade de cada verificação."
 	Facts: bim:quem.preenche "Parte requerente fixa; a fornecedora autoverifica"
-	Facts: bim:quando.preencher "Antes do edital (padrão nacional pré-preenchido)."
 	Facts: bim:descrição "Anexo G Verificação e aceite -  Método, tolerância, evidência e gravidade de cada verificação."
 
 Individual: bim:IDS_BR_H
 	Types: bim:BIMBR.Anexo
 	Facts: bim:é.pertencente.a bim:IDS_NACIONAL
 	Facts: bim:é.pertencente.a bim:IDS_BR_Anexos
-	Facts: bim:é.quando.preencher bim:Edital_001_Antes
+	Facts: bim:é.quando.preencher bim:Edital_Antes
+	Facts: bim:quando.preencher "Preencher antes do Edital."
 	Facts: bim:usado.para "Declarar os modelos, levantamentos, bibliotecas e documentos que o órgão entrega."
 	Facts: bim:quem.preenche "Parte requerente"
-	Facts: bim:quando.preencher "Antes do edital."
 	Facts: bim:descrição "Anexo H com Recursos fornecidos - Modelos, levantamentos, bibliotecas e documentos que o órgão entrega."
 
 Individual: bim:IDS_BR_I
 	Types: bim:BIMBR.Anexo
 	Facts: bim:é.pertencente.a bim:IDS_NACIONAL
 	Facts: bim:é.pertencente.a bim:IDS_BR_Anexos
-	Facts: bim:é.quando.preencher bim:Edital_001_Antes
+	Facts: bim:é.quando.preencher bim:Edital_Antes_Trans
+	Facts: bim:quando.preencher "Preencher antes do edital se houver transição para a operação."
 	Facts: bim:usado.para "Declarar dados e documentos para a operação, sistema de destino, responsável pela atualização."
 	Facts: bim:quem.preenche "Operação/manutenção define; a fornecedora entrega"
-	Facts: bim:quando.preencher "Antes do edital, se houver transição para a operação."
 	Facts: bim:descrição "Anexo I com Informação do ativo - Dados e documentos para a operação, sistema de destino, responsável pela atualização."
 
 Individual: bim:IDS_BR_J
 	Types: bim:BIMBR.Anexo
 	Facts: bim:é.pertencente.a bim:IDS_NACIONAL
 	Facts: bim:é.pertencente.a bim:IDS_BR_Anexos
-	Facts: bim:é.quando.preencher bim:Edital_001_Antes
+	Facts: bim:é.quando.preencher bim:Edital_Antes_Cont
+	Facts: bim:quando.preencher "Preencher antes do edital iniciar. Manter durante o contrato."
 	Facts: bim:usado.para "Declarar cada decisão que altera prazo, escopo ou conteúdo da informação."
 	Facts: bim:quem.preenche "Quem decide"
-	Facts: bim:quando.preencher "Iniciado antes do edital. Mantido durante o contrato."
 	Facts: bim:descrição "Anexo J com Registro de decisões - Decisões que alteram prazo, escopo ou conteúdo da informação."
 
 Individual: bim:IDS_BR_Bloco_1
 	Types: bim:BIMBR.Anexo
 	Facts: bim:é.pertencente.a bim:IDS_NACIONAL
 	Facts: bim:é.pertencente.a bim:IDS_BR_A
-	Facts: bim:bimbr.eixo "Modificador"
 	Facts: bim:bimbr.ficha.bloco "Bloco 1 — Identificação (reaproveitar o que o Termo de Referência e, no repasse, o Transferegov/ObrasGov já registram)"
+	Facts: bim:bimbr.eixo "Modificador"
 	Facts: bim:como.registrar "S ou N (seção 4.3)"
 	Facts: bim:bimbr.valor "Colocar o valor do projeto"
 	Facts: bim:descrição "MD-2 Lotes ou contratos simultâneos"
@@ -564,8 +580,8 @@ Individual: bim:IDS_BR_Bloco_2
 	Types: bim:BIMBR.Anexo
 	Facts: bim:é.pertencente.a bim:IDS_NACIONAL
 	Facts: bim:é.pertencente.a bim:IDS_BR_A
-	Facts: bim:bimbr.eixo "Modificador"
 	Facts: bim:bimbr.ficha.bloco "Bloco 2 — Caracterização da contratação (eixos de aplicação: objeto, modificadores, fases, usos)."
+	Facts: bim:bimbr.eixo "Modificador"
 	Facts: bim:como.registrar "S ou N (seção 4.3)"
 	Facts: bim:bimbr.valor "Colocar o valor do projeto"
 	Facts: bim:descrição "MD-3 Financiador, gestor do programa ou mandatária (repasse)"
@@ -574,8 +590,8 @@ Individual: bim:IDS_BR_Bloco_3
 	Types: bim:BIMBR.Anexo
 	Facts: bim:é.pertencente.a bim:IDS_NACIONAL
 	Facts: bim:é.pertencente.a bim:IDS_BR_A
-	Facts: bim:bimbr.eixo "Modificador"
 	Facts: bim:bimbr.ficha.bloco "Bloco 3 — Parâmetros técnicos da contratação (valores padrão nacionais quando o órgão não fixar outro)"
+	Facts: bim:bimbr.eixo "Modificador"
 	Facts: bim:como.registrar "S ou N (seção 4.3)"
 	Facts: bim:bimbr.valor "Colocar o valor do projeto"
 	Facts: bim:descrição "MD-3 Financiador, gestor do programa ou mandatária (repasse)"
@@ -584,8 +600,8 @@ Individual: bim:IDS_BR_Bloco_4
 	Types: bim:BIMBR.Anexo
 	Facts: bim:é.pertencente.a bim:IDS_NACIONAL
 	Facts: bim:é.pertencente.a bim:IDS_BR_A
-	Facts: bim:bimbr.eixo "Modificador"
 	Facts: bim:bimbr.ficha.bloco "Bloco 4 — Informação para a análise do repasse (só com MD-3)"
+	Facts: bim:bimbr.eixo "Modificador"
 	Facts: bim:como.registrar "S ou N (seção 4.3)"
 	Facts: bim:bimbr.valor "Colocar o valor do projeto"
 	Facts: bim:descrição "MD-3 Financiador, gestor do programa ou mandatária (repasse)"
@@ -1699,7 +1715,7 @@ Individual: bim:IDS_BR_A3.13
 	Facts: bim:descrição "código EPSG da zona UTM"
 
 Individual: bim:IDS_BR_A3.14
-	Types: bim:BIMBR.Código
+	Types: bim:BIMBR.Código, bim:Erro
 	Facts: bim:é.pertencente.a bim:IDS_NACIONAL
 	Facts: bim:é.pertencente.a bim:IDS_BR_A
 	Facts: bim:é.pertencente.a bim:IDS_BR_Bloco_3
@@ -1707,7 +1723,12 @@ Individual: bim:IDS_BR_A3.14
 	Facts: bim:bimbr.código "A3.14"
 	Facts: bim:bimbr.apêndice "Anexo A"
 	Facts: bim:bimbr.ficha.bloco "Bloco 3"
-	Facts: bim:como.registrar 0
+	Types: bim:Erro
+	Facts: bim:erro.tipo "PropriedadeSemValor"
+	Facts: bim:erro.número 2
+	Facts: bim:erro.de.preenchimento "Indivíduo 
+
+Individual: bim:IDS_BR_A3.14 declarado com algúm erro"
 	Facts: bim:bimbr.valor "Colocar o valor do projeto"
 	Facts: bim:descrição "estrutura do primeiro nível da EAP (referência orientativa: grupos B.2 a B.10 do Anexo B da ABNT NBR 12721)"
 
@@ -95536,5 +95557,5 @@ DataProperty: bim:zona.pública
 
 #################################################################
 ##  Fim da Ontologia NBR15965_0M
-##  Criada em 17/12/2026 9:09:17
+##  Criada em 17/12/2026 9:52:21
 #################################################################
