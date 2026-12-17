@@ -2,13 +2,13 @@
 type: Paisagismo
 título: Arquivo de consulta do tema Paisagismo
 autor: Prof. José Luis Menegotto (UFRJ/POLI/DEG)
-data: 17/12/2026 11:48:59
+data: 17/12/2026 13:34:46
 ---
 ```yaml
 
 Ontologia:
   Informação:
-          DataHora: "17/12/2026 11:24:40"
+          DataHora: "17/12/2026 13:27:56"
           Projeto-Cidade: "Rio de Janeiro"
           Projeto-Endereço: "Athos da Silveira Ramos 149"
           Projeto-Prédio: "Centro de Tecnologia"
