@@ -2,13 +2,13 @@
 type: SomaSUS_4AU
 título: Arquivo de consulta do tema SomaSUS_4AU
 autor: Prof. José Luis Menegotto (UFRJ/POLI/DEG)
-data: 17/12/2026 11:50:19
+data: 17/12/2026 15:28:20
 ---
 ```yaml
 
 Ontologia:
   Informação:
-          DataHora: "17/12/2026 11:42:10"
+          DataHora: "17/12/2026 15:25:01"
           Projeto-Cidade: "Rio de Janeiro"
           Projeto-Endereço: "Athos da Silveira Ramos 149"
           Projeto-Prédio: "Centro de Tecnologia"
