@@ -2,13 +2,13 @@
 type: NBR15965_0M
 título: Arquivo de consulta do tema NBR15965_0M
 autor: Prof. José Luis Menegotto (UFRJ/POLI/DEG)
-data: 17/12/2026 17:55:16
+data: 17/12/2026 18:00:14
 ---
 ```yaml
 
 Ontologia:
   Informação:
-          DataHora: "17/12/2026 17:54:11"
+          DataHora: "17/12/2026 17:59:06"
           Projeto-Cidade: "Rio de Janeiro"
           Projeto-Endereço: "Athos da Silveira Ramos 149"
           Projeto-Prédio: "Centro de Tecnologia"
@@ -3975,63 +3975,63 @@ Ontologia:
 
     - Indivíduo:
         nome: OB-1
-        classe: objeto
+        classe: BIMBR.Objeto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           descrição: "O objeto é um Levantamento."
 
     - Indivíduo:
         nome: OB-2
-        classe: objeto
+        classe: BIMBR.Objeto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           descrição: "O objeto é Somente Projeto."
 
     - Indivíduo:
         nome: OB-3
-        classe: objeto
+        classe: BIMBR.Objeto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           descrição: "O objeto é Adaptação de projeto de referência e obra."
 
     - Indivíduo:
         nome: OB-4
-        classe: objeto
+        classe: BIMBR.Objeto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           descrição: "O objeto é Obra com projeto em modelos BIM."
 
     - Indivíduo:
         nome: OB-5
-        classe: objeto
+        classe: BIMBR.Objeto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           descrição: "O objeto é Obra com projeto em desenhos 2D."
 
     - Indivíduo:
         nome: OB-6
-        classe: objeto
+        classe: BIMBR.Objeto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           descrição: "O objeto é Projeto e obra."
 
     - Indivíduo:
         nome: OB-7
-        classe: objeto
+        classe: BIMBR.Objeto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           descrição: "O objeto é Operação e manutenção."
 
     - Indivíduo:
         nome: OB-8
-        classe: objeto
+        classe: BIMBR.Objeto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           descrição: "O objeto é Concessão - Parceria Público Privada (PPP)."
 
     - Indivíduo:
         nome: OB-9
-        classe: objeto
+        classe: BIMBR.Objeto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           descrição: "O objeto é Gerenciamento ou apoio."
@@ -4050,7 +4050,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_BR_Objeto
-        classe: objeto
+        classe: BIMBR.Objeto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
 
@@ -5798,8 +5798,6 @@ Ontologia:
           bimbr.apêndice: "Anexo B"
           bimbr.coluna: "Uso BIM"
           que.registrar: "Código da lista nacional (U-01 a U-15, seção 5.1) ou uso adicional declarado (RQ-5.03)."
-          quem.registra: "null requerente"
-          quando.registrar: "null requerente"
 
     - Indivíduo:
         nome: IDS_BR_B_02
@@ -5810,8 +5808,6 @@ Ontologia:
           bimbr.apêndice: "Anexo B"
           bimbr.coluna: "Decisão apoiada"
           que.registrar: "Uma das decisões do RQ-4.02, com a fase em que ocorre."
-          quem.registra: "null requerente"
-          quando.registrar: "null requerente"
 
     - Indivíduo:
         nome: IDS_BR_B_03
@@ -5822,8 +5818,6 @@ Ontologia:
           bimbr.apêndice: "Anexo B"
           bimbr.coluna: "Requisitos"
           que.registrar: "Identificadores RQ deste Anexo que o uso ativa (seção 5.1). Requisitos fixos do cap. 6 são listados uma vez, na linha 'Padrão de informação'."
-          quem.registra: "null requerente"
-          quando.registrar: "null requerente"
 
     - Indivíduo:
         nome: IDS_BR_B_04
@@ -5834,8 +5828,6 @@ Ontologia:
           bimbr.apêndice: "Anexo B"
           bimbr.coluna: "Resultado esperado"
           que.registrar: "O que o uso produz, em uma frase verificável (seção 5.1 ou definição do uso adicional)."
-          quem.registra: "null requerente"
-          quando.registrar: "null requerente"
 
     - Indivíduo:
         nome: IDS_BR_B_05
@@ -5846,8 +5838,6 @@ Ontologia:
           bimbr.apêndice: "Anexo B"
           bimbr.coluna: "Marco de entrega"
           que.registrar: "Marco do Apêndice D em que o resultado é submetido."
-          quem.registra: "null requerente"
-          quando.registrar: "null requerente"
 
     - Indivíduo:
         nome: IDS_BR_B_06
@@ -5858,8 +5848,6 @@ Ontologia:
           bimbr.apêndice: "Anexo B"
           bimbr.coluna: "Verificação"
           que.registrar: "Tipos de verificação (A, G, T) e linha do Apêndice G."
-          quem.registra: "null requerente"
-          quando.registrar: "null requerente"
 
     - Indivíduo:
         nome: IDS_BR_B_07
@@ -5870,8 +5858,6 @@ Ontologia:
           bimbr.apêndice: "Anexo B"
           bimbr.coluna: "Evidência"
           que.registrar: "Documento ou registro que prova o atendimento (relatório IDS, relatório de coordenação, planilha com ART, ata de aceite)."
-          quem.registra: "null requerente"
-          quando.registrar: "null requerente"
 
     - Indivíduo:
         nome: IDS_BR_B_08
@@ -5882,8 +5868,6 @@ Ontologia:
           bimbr.apêndice: "Anexo B"
           bimbr.coluna: "Responsável"
           que.registrar: "PFL para produzir; PR para aceitar; financiador quando executa a verificação A (RQ-1.05)."
-          quem.registra: "null requerente"
-          quando.registrar: "null requerente"
 
     - Indivíduo:
         nome: IDS_BR_RQ-1.01
