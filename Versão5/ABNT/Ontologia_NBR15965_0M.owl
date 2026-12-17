@@ -14,7 +14,7 @@ Ontology:  <https://github.com/JLMenegotto/RepoOnto#Geral>
 	Annotations: bim:Info "RaizProp: BIMProp"@pt
 	Annotations: bim:Info "RaizData: BIMData"@pt
 	Annotations: bim:Info "URI: https://github.com/JLMenegotto/RepoOnto#"@pt
-	Annotations: bim:Info "DataHora: 17/12/2026 17:54:11"@pt
+	Annotations: bim:Info "DataHora: 17/12/2026 17:59:06"@pt
 	Annotations: bim:Projeto "Projeto-Cidade: Rio de Janeiro"@pt
 	Annotations: bim:Projeto "Projeto-Endereço: Athos da Silveira Ramos 149"@pt
 	Annotations: bim:Projeto "Projeto-Prédio: Centro de Tecnologia"@pt
@@ -59,7 +59,7 @@ Ontology:  <https://github.com/JLMenegotto/RepoOnto#Geral>
 	Annotations: bim:Norma "Norma-Explicação: Formaliza a Norma brasileira NBR15965 no domínio do Sistema de classificação ABNT da construção."@pt
 	Annotations: bim:Norma "Norma-Explicación: Formaliza el NBR15965 Estándar Brasileño en el ámbito del sistema de clasificación ABNT para la construcción."@es
 	Annotations: bim:Norma "Norma-Explanation: Formalizes the Brazilian Standard NBR15965 in the field of the ABNT classification system for construction."@en
-	Annotations: bim:Norma "Norma-DataHora: 17/12/2026 17:54:11"@pt
+	Annotations: bim:Norma "Norma-DataHora: 17/12/2026 17:59:07"@pt
 
 Datatype:  xsd:string
 Datatype:  xsd:decimal
@@ -4912,47 +4912,47 @@ Individual: bim:USO_U
 	Facts: bim:descrição "Definição de dicionário de siglas para o Anexo IDS BIM Nacional."
 
 Individual: bim:OB-1
-	Types: bim:objeto
+	Types: bim:BIMBR.Objeto
 	Facts: bim:é.pertencente.a bim:IDS_NACIONAL
 	Facts: bim:descrição "O objeto é um Levantamento."
 
 Individual: bim:OB-2
-	Types: bim:objeto
+	Types: bim:BIMBR.Objeto
 	Facts: bim:é.pertencente.a bim:IDS_NACIONAL
 	Facts: bim:descrição "O objeto é Somente Projeto."
 
 Individual: bim:OB-3
-	Types: bim:objeto
+	Types: bim:BIMBR.Objeto
 	Facts: bim:é.pertencente.a bim:IDS_NACIONAL
 	Facts: bim:descrição "O objeto é Adaptação de projeto de referência e obra."
 
 Individual: bim:OB-4
-	Types: bim:objeto
+	Types: bim:BIMBR.Objeto
 	Facts: bim:é.pertencente.a bim:IDS_NACIONAL
 	Facts: bim:descrição "O objeto é Obra com projeto em modelos BIM."
 
 Individual: bim:OB-5
-	Types: bim:objeto
+	Types: bim:BIMBR.Objeto
 	Facts: bim:é.pertencente.a bim:IDS_NACIONAL
 	Facts: bim:descrição "O objeto é Obra com projeto em desenhos 2D."
 
 Individual: bim:OB-6
-	Types: bim:objeto
+	Types: bim:BIMBR.Objeto
 	Facts: bim:é.pertencente.a bim:IDS_NACIONAL
 	Facts: bim:descrição "O objeto é Projeto e obra."
 
 Individual: bim:OB-7
-	Types: bim:objeto
+	Types: bim:BIMBR.Objeto
 	Facts: bim:é.pertencente.a bim:IDS_NACIONAL
 	Facts: bim:descrição "O objeto é Operação e manutenção."
 
 Individual: bim:OB-8
-	Types: bim:objeto
+	Types: bim:BIMBR.Objeto
 	Facts: bim:é.pertencente.a bim:IDS_NACIONAL
 	Facts: bim:descrição "O objeto é Concessão - Parceria Público Privada (PPP)."
 
 Individual: bim:OB-9
-	Types: bim:objeto
+	Types: bim:BIMBR.Objeto
 	Facts: bim:é.pertencente.a bim:IDS_NACIONAL
 	Facts: bim:descrição "O objeto é Gerenciamento ou apoio."
 
@@ -4965,7 +4965,7 @@ Individual: bim:IDS_BR_Modificador
 	Facts: bim:é.pertencente.a bim:IDS_NACIONAL
 
 Individual: bim:IDS_BR_Objeto
-	Types: bim:objeto
+	Types: bim:BIMBR.Objeto
 	Facts: bim:é.pertencente.a bim:IDS_NACIONAL
 
 Individual: bim:IDS_BR_Regime
@@ -6455,84 +6455,116 @@ Individual: bim:IDS_BR_A4.01
 	Facts: bim:descrição "condições do financiador: CDE, IDS e pontos de decisão em que atua"
 
 Individual: bim:IDS_BR_B_01
-	Types: bim:BIMBR.Código
+	Types: bim:BIMBR.Código, bim:Erro
 	Facts: bim:é.pertencente.a bim:IDS_NACIONAL
 	Facts: bim:é.pertencente.a bim:IDS_BR_B
 	Facts: bim:bimbr.apêndice "Anexo B"
 	Facts: bim:bimbr.coluna "Uso BIM"
 	Facts: bim:que.registrar "Código da lista nacional (U-01 a U-15, seção 5.1) ou uso adicional declarado (RQ-5.03)."
-	Facts: bim:quem.registra "null requerente"
-	Facts: bim:quando.registrar "null requerente"
+	Types: bim:Erro
+	Facts: bim:erro.tipo "ValorSemPropriedade"
+	Facts: bim:erro.número 1
+	Facts: bim:erro.de.preenchimento "Indivíduo 
+
+Individual: bim:IDS_BR_B_01 declarado com algúm erro"
 
 Individual: bim:IDS_BR_B_02
-	Types: bim:BIMBR.Código
+	Types: bim:BIMBR.Código, bim:Erro
 	Facts: bim:é.pertencente.a bim:IDS_NACIONAL
 	Facts: bim:é.pertencente.a bim:IDS_BR_B
 	Facts: bim:bimbr.apêndice "Anexo B"
 	Facts: bim:bimbr.coluna "Decisão apoiada"
 	Facts: bim:que.registrar "Uma das decisões do RQ-4.02, com a fase em que ocorre."
-	Facts: bim:quem.registra "null requerente"
-	Facts: bim:quando.registrar "null requerente"
+	Types: bim:Erro
+	Facts: bim:erro.tipo "ValorSemPropriedade"
+	Facts: bim:erro.número 1
+	Facts: bim:erro.de.preenchimento "Indivíduo 
+
+Individual: bim:IDS_BR_B_02 declarado com algúm erro"
 
 Individual: bim:IDS_BR_B_03
-	Types: bim:BIMBR.Código
+	Types: bim:BIMBR.Código, bim:Erro
 	Facts: bim:é.pertencente.a bim:IDS_NACIONAL
 	Facts: bim:é.pertencente.a bim:IDS_BR_B
 	Facts: bim:bimbr.apêndice "Anexo B"
 	Facts: bim:bimbr.coluna "Requisitos"
 	Facts: bim:que.registrar "Identificadores RQ deste Anexo que o uso ativa (seção 5.1). Requisitos fixos do cap. 6 são listados uma vez, na linha 'Padrão de informação'."
-	Facts: bim:quem.registra "null requerente"
-	Facts: bim:quando.registrar "null requerente"
+	Types: bim:Erro
+	Facts: bim:erro.tipo "ValorSemPropriedade"
+	Facts: bim:erro.número 1
+	Facts: bim:erro.de.preenchimento "Indivíduo 
+
+Individual: bim:IDS_BR_B_03 declarado com algúm erro"
 
 Individual: bim:IDS_BR_B_04
-	Types: bim:BIMBR.Código
+	Types: bim:BIMBR.Código, bim:Erro
 	Facts: bim:é.pertencente.a bim:IDS_NACIONAL
 	Facts: bim:é.pertencente.a bim:IDS_BR_B
 	Facts: bim:bimbr.apêndice "Anexo B"
 	Facts: bim:bimbr.coluna "Resultado esperado"
 	Facts: bim:que.registrar "O que o uso produz, em uma frase verificável (seção 5.1 ou definição do uso adicional)."
-	Facts: bim:quem.registra "null requerente"
-	Facts: bim:quando.registrar "null requerente"
+	Types: bim:Erro
+	Facts: bim:erro.tipo "ValorSemPropriedade"
+	Facts: bim:erro.número 1
+	Facts: bim:erro.de.preenchimento "Indivíduo 
+
+Individual: bim:IDS_BR_B_04 declarado com algúm erro"
 
 Individual: bim:IDS_BR_B_05
-	Types: bim:BIMBR.Código
+	Types: bim:BIMBR.Código, bim:Erro
 	Facts: bim:é.pertencente.a bim:IDS_NACIONAL
 	Facts: bim:é.pertencente.a bim:IDS_BR_B
 	Facts: bim:bimbr.apêndice "Anexo B"
 	Facts: bim:bimbr.coluna "Marco de entrega"
 	Facts: bim:que.registrar "Marco do Apêndice D em que o resultado é submetido."
-	Facts: bim:quem.registra "null requerente"
-	Facts: bim:quando.registrar "null requerente"
+	Types: bim:Erro
+	Facts: bim:erro.tipo "ValorSemPropriedade"
+	Facts: bim:erro.número 1
+	Facts: bim:erro.de.preenchimento "Indivíduo 
+
+Individual: bim:IDS_BR_B_05 declarado com algúm erro"
 
 Individual: bim:IDS_BR_B_06
-	Types: bim:BIMBR.Código
+	Types: bim:BIMBR.Código, bim:Erro
 	Facts: bim:é.pertencente.a bim:IDS_NACIONAL
 	Facts: bim:é.pertencente.a bim:IDS_BR_B
 	Facts: bim:bimbr.apêndice "Anexo B"
 	Facts: bim:bimbr.coluna "Verificação"
 	Facts: bim:que.registrar "Tipos de verificação (A, G, T) e linha do Apêndice G."
-	Facts: bim:quem.registra "null requerente"
-	Facts: bim:quando.registrar "null requerente"
+	Types: bim:Erro
+	Facts: bim:erro.tipo "ValorSemPropriedade"
+	Facts: bim:erro.número 1
+	Facts: bim:erro.de.preenchimento "Indivíduo 
+
+Individual: bim:IDS_BR_B_06 declarado com algúm erro"
 
 Individual: bim:IDS_BR_B_07
-	Types: bim:BIMBR.Código
+	Types: bim:BIMBR.Código, bim:Erro
 	Facts: bim:é.pertencente.a bim:IDS_NACIONAL
 	Facts: bim:é.pertencente.a bim:IDS_BR_B
 	Facts: bim:bimbr.apêndice "Anexo B"
 	Facts: bim:bimbr.coluna "Evidência"
 	Facts: bim:que.registrar "Documento ou registro que prova o atendimento (relatório IDS, relatório de coordenação, planilha com ART, ata de aceite)."
-	Facts: bim:quem.registra "null requerente"
-	Facts: bim:quando.registrar "null requerente"
+	Types: bim:Erro
+	Facts: bim:erro.tipo "ValorSemPropriedade"
+	Facts: bim:erro.número 1
+	Facts: bim:erro.de.preenchimento "Indivíduo 
+
+Individual: bim:IDS_BR_B_07 declarado com algúm erro"
 
 Individual: bim:IDS_BR_B_08
-	Types: bim:BIMBR.Código
+	Types: bim:BIMBR.Código, bim:Erro
 	Facts: bim:é.pertencente.a bim:IDS_NACIONAL
 	Facts: bim:é.pertencente.a bim:IDS_BR_B
 	Facts: bim:bimbr.apêndice "Anexo B"
 	Facts: bim:bimbr.coluna "Responsável"
 	Facts: bim:que.registrar "PFL para produzir; PR para aceitar; financiador quando executa a verificação A (RQ-1.05)."
-	Facts: bim:quem.registra "null requerente"
-	Facts: bim:quando.registrar "null requerente"
+	Types: bim:Erro
+	Facts: bim:erro.tipo "ValorSemPropriedade"
+	Facts: bim:erro.número 1
+	Facts: bim:erro.de.preenchimento "Indivíduo 
+
+Individual: bim:IDS_BR_B_08 declarado com algúm erro"
 
 Individual: bim:IDS_BR_RQ-1.01
 	Types: bim:BIMBR.Requer
@@ -101281,5 +101313,5 @@ DataProperty: bim:zona.pública
 
 #################################################################
 ##  Fim da Ontologia NBR15965_0M
-##  Criada em 17/12/2026 17:54:20
+##  Criada em 17/12/2026 17:59:16
 #################################################################
