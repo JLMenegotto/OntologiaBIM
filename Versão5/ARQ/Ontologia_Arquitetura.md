@@ -2,13 +2,13 @@
 type: Arquitetura
 título: Arquivo de consulta do tema Arquitetura
 autor: Prof. José Luis Menegotto (UFRJ/POLI/DEG)
-data: 16/12/2026 20:13:52
+data: 16/12/2026 21:48:08
 ---
 ```yaml
 
 Ontologia:
   Informação:
-          DataHora: "16/12/2026 19:50:41"
+          DataHora: "16/12/2026 21:22:33"
           Projeto-Cidade: "Rio de Janeiro"
           Projeto-Endereço: "Athos da Silveira Ramos 149"
           Projeto-Prédio: "Centro de Tecnologia"
@@ -8971,6 +8971,34 @@ Ontologia:
           descrição: "Conteiner principal da Especificação mínima de requisitos BIM para administração publica."
 
     - Indivíduo:
+        nome: IDS_BR_Anexos
+        classe: BIMBR.Anexo
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Conteiner dos apêndices de requisitos BIM para administração publica."
+
+    - Indivíduo:
+        nome: IDS_BR_Aplicabilidade
+        classe: BIMBR.Anexo
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Conteiner das condições de aplicabilidade dos requisitos catalogadas."
+
+    - Indivíduo:
+        nome: IDS_BR_Disciplinas
+        classe: BIMBR.Anexo
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Conteiner das disciplinas catalogadas para requisitos BIM na administração publica."
+
+    - Indivíduo:
+        nome: IDS_BR_Requisitos
+        classe: BIMBR.Anexo
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Conteiner dos requisitos catalogadas para requisitos BIM na administração publica."
+
+    - Indivíduo:
         nome: Edital_001_Antes
         classe: BIMBR.Edital
         Fatos:
@@ -9036,34 +9064,6 @@ Ontologia:
         Fatos:
           descrição: "Coordinate Reference System (CRS) ou Sistema de Referência de Coordenadas (SRC)"
           descrição: "Rio de Janeiro = EPSG:4326 - WGS 84 / Pseudo-Mercator (Usado em Google Maps, OpenStreetMap e mapas web)."
-
-    - Indivíduo:
-        nome: IDS_BR_Anexos
-        classe: BIMBR.Anexo
-        Fatos:
-          é.pertencente.a: "IDS_NACIONAL"
-          descrição: "Conteiner dos apêndices de requisitos BIM para administração publica."
-
-    - Indivíduo:
-        nome: IDS_BR_Aplicabilidade
-        classe: BIMBR.Anexo
-        Fatos:
-          é.pertencente.a: "IDS_NACIONAL"
-          descrição: "Conteiner das condições de aplicabilidade dos requisitos catalogadas."
-
-    - Indivíduo:
-        nome: IDS_BR_Disciplinas
-        classe: BIMBR.Anexo
-        Fatos:
-          é.pertencente.a: "IDS_NACIONAL"
-          descrição: "Conteiner das disciplinas catalogadas para requisitos BIM na administração publica."
-
-    - Indivíduo:
-        nome: IDS_BR_Requisitos
-        classe: BIMBR.Anexo
-        Fatos:
-          é.pertencente.a: "IDS_NACIONAL"
-          descrição: "Conteiner dos requisitos catalogadas para requisitos BIM na administração publica."
 
     - Indivíduo:
         nome: IDS_BR_A
@@ -9181,10 +9181,10 @@ Ontologia:
         Fatos:
           é.pertencente.a: "IDS_BR_A"
           bimbr.eixo: "Modificador"
-          descrição: "MD-2 Lotes ou contratos simultâneos"
+          bimbr.ficha.bloco: "Bloco 1 — Identificação (reaproveitar o que o Termo de Referência e, no repasse, o Transferegov/ObrasGov já registram)"
           como.registrar: "S ou N (seção 4.3)"
           bimbr.valor: "Colocar o valor do projeto"
-          bimbr.ficha.bloco: "Bloco 1 — Identificação (reaproveitar o que o Termo de Referência e, no repasse, o Transferegov/ObrasGov já registram)"
+          descrição: "MD-2 Lotes ou contratos simultâneos"
 
     - Indivíduo:
         nome: IDS_BR_Bloco_2
@@ -9192,10 +9192,10 @@ Ontologia:
         Fatos:
           é.pertencente.a: "IDS_BR_A"
           bimbr.eixo: "Modificador"
-          descrição: "MD-3 Financiador, gestor do programa ou mandatária (repasse)"
+          bimbr.ficha.bloco: "Bloco 2 — Caracterização da contratação (eixos de aplicação: objeto, modificadores, fases, usos)."
           como.registrar: "S ou N (seção 4.3)"
           bimbr.valor: "Colocar o valor do projeto"
-          bimbr.ficha.bloco: "Bloco 2 — Caracterização da contratação (eixos de aplicação: objeto, modificadores, fases, usos)."
+          descrição: "MD-3 Financiador, gestor do programa ou mandatária (repasse)"
 
     - Indivíduo:
         nome: IDS_BR_Bloco_3
@@ -9203,10 +9203,10 @@ Ontologia:
         Fatos:
           é.pertencente.a: "IDS_BR_A"
           bimbr.eixo: "Modificador"
-          descrição: "MD-3 Financiador, gestor do programa ou mandatária (repasse)"
+          bimbr.ficha.bloco: "Bloco 3 — Parâmetros técnicos da contratação (valores padrão nacionais quando o órgão não fixar outro)"
           como.registrar: "S ou N (seção 4.3)"
           bimbr.valor: "Colocar o valor do projeto"
-          bimbr.ficha.bloco: "Bloco 3 — Parâmetros técnicos da contratação (valores padrão nacionais quando o órgão não fixar outro)"
+          descrição: "MD-3 Financiador, gestor do programa ou mandatária (repasse)"
 
     - Indivíduo:
         nome: IDS_BR_Bloco_4
@@ -9214,10 +9214,10 @@ Ontologia:
         Fatos:
           é.pertencente.a: "IDS_BR_A"
           bimbr.eixo: "Modificador"
-          descrição: "MD-3 Financiador, gestor do programa ou mandatária (repasse)"
+          bimbr.ficha.bloco: "Bloco 4 — Informação para a análise do repasse (só com MD-3)"
           como.registrar: "S ou N (seção 4.3)"
           bimbr.valor: "Colocar o valor do projeto"
-          bimbr.ficha.bloco: "Bloco 4 — Informação para a análise do repasse (só com MD-3)"
+          descrição: "MD-3 Financiador, gestor do programa ou mandatária (repasse)"
 
     - Indivíduo:
         nome: IDS_BR_B_01
@@ -9867,9 +9867,9 @@ Ontologia:
           bimbr.código: "A1.01"
           bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 1"
-          descrição: "identificação do TR e do processo"
           como.registrar: "Número do Termo de Referência e do processo administrativo. Copiar do TR."
           bimbr.valor: "Colocar o valor do projeto"
+          descrição: "identificação do TR e do processo"
 
     - Indivíduo:
         nome: IDS_BR_A1.02
@@ -9881,9 +9881,9 @@ Ontologia:
           bimbr.código: "A1.02"
           bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 1"
-          descrição: "objeto: projeto, obra, projeto e obra, fiscalização, outro"
           como.registrar: "Uma das opções: projeto, obra, projeto e obra, fiscalização ou outro. O detalhe (OB-1 a OB-9) vai no campo A2.02."
           bimbr.valor: "Colocar o valor do projeto"
+          descrição: "objeto: projeto, obra, projeto e obra, fiscalização, outro"
 
     - Indivíduo:
         nome: IDS_BR_A1.03
@@ -9895,9 +9895,9 @@ Ontologia:
           bimbr.código: "A1.03"
           bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 1"
-          descrição: "nome e código do empreendimento"
           como.registrar: "Nome e código do empreendimento. O código é o mesmo usado em IfcProject.Name (RQ-6.06) e nos nomes dos contêineres."
           bimbr.valor: "Colocar o valor do projeto"
+          descrição: "nome e código do empreendimento"
 
     - Indivíduo:
         nome: IDS_BR_A2.OB
@@ -9909,9 +9909,9 @@ Ontologia:
           bimbr.código: "A2.OB"
           bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 2"
-          descrição: "Objeto da contratação (seção 4.2)"
           como.registrar: "OB-1 levantamento · OB-2 só projeto · OB-3 adaptação de projeto de referência e obra · OB-4 obra com projeto em modelos BIM · OB-5 obra com projeto em desenhos 2D · OB-6 projeto e obra · OB-7 operação e manutenção · OB-8 concessão/PPP · OB-9 gerenciamento ou apoio"
           bimbr.valor: "Colocar o valor do projeto"
+          descrição: "Objeto da contratação (seção 4.2)"
 
     - Indivíduo:
         nome: IDS_BR_A2.RG
@@ -9923,9 +9923,9 @@ Ontologia:
           bimbr.código: "A2.RG"
           bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 2"
-          descrição: "Regime de execução (Lei nº 14.133/2021, art. 46)"
           como.registrar: "Define a trilha de medição (RQ-10.15): preço unitário → quantidade por pacote; demais regimes → eventos de pagamento."
           bimbr.valor: "Colocar o valor do projeto"
+          descrição: "Regime de execução (Lei nº 14.133/2021, art. 46)"
 
     - Indivíduo:
         nome: IDS_BR_A2.MD1
@@ -9937,9 +9937,9 @@ Ontologia:
           bimbr.código: "A2.MD1"
           bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 2"
-          descrição: "MD-1 Edificação existente ou terreno com interferências"
           como.registrar: "S ou N (seção 4.3)"
           bimbr.valor: "Colocar o valor do projeto"
+          descrição: "MD-1 Edificação existente ou terreno com interferências"
 
     - Indivíduo:
         nome: IDS_BR_A2.MD2
@@ -9951,9 +9951,9 @@ Ontologia:
           bimbr.código: "A2.MD2"
           bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 2"
-          descrição: "MD-2 Lotes ou contratos simultâneos"
           como.registrar: "S ou N (seção 4.3)"
           bimbr.valor: "Colocar o valor do projeto"
+          descrição: "MD-2 Lotes ou contratos simultâneos"
 
     - Indivíduo:
         nome: IDS_BR_A2.MD3
@@ -9965,9 +9965,9 @@ Ontologia:
           bimbr.código: "A2.MD3"
           bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 2"
-          descrição: "MD-3 Financiador, gestor do programa ou mandatária (repasse)"
           como.registrar: "S ou N (seção 4.3)"
           bimbr.valor: "Colocar o valor do projeto"
+          descrição: "MD-3 Financiador, gestor do programa ou mandatária (repasse)"
 
     - Indivíduo:
         nome: IDS_BR_A2.MD4
@@ -9979,9 +9979,9 @@ Ontologia:
           bimbr.código: "A2.MD4"
           bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 2"
-          descrição: "MD-4 Execução direta pela equipe do órgão"
           como.registrar: "S ou N (seção 4.3)"
           bimbr.valor: "Colocar o valor do projeto"
+          descrição: "MD-4 Execução direta pela equipe do órgão"
 
     - Indivíduo:
         nome: IDS_BR_A2.F0
@@ -9993,9 +9993,9 @@ Ontologia:
           bimbr.código: "A2.F0"
           bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 2"
-          descrição: "F0 Planejamento e condições existentes"
           como.registrar: "S ou N (seção 4.4; RQ-1.02)"
           bimbr.valor: "Colocar o valor do projeto"
+          descrição: "F0 Planejamento e condições existentes"
 
     - Indivíduo:
         nome: IDS_BR_A2.F1
@@ -10007,9 +10007,9 @@ Ontologia:
           bimbr.código: "A2.F1"
           bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 2"
-          descrição: "F1 Estudo preliminar"
           como.registrar: "S ou N (seção 4.4; RQ-1.02)"
           bimbr.valor: "Colocar o valor do projeto"
+          descrição: "F1 Estudo preliminar"
 
     - Indivíduo:
         nome: IDS_BR_A2.F2
@@ -10021,9 +10021,9 @@ Ontologia:
           bimbr.código: "A2.F2"
           bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 2"
-          descrição: "F2 Anteprojeto"
           como.registrar: "S ou N (seção 4.4; RQ-1.02)"
           bimbr.valor: "Colocar o valor do projeto"
+          descrição: "F2 Anteprojeto"
 
     - Indivíduo:
         nome: IDS_BR_A2.F3
@@ -10035,9 +10035,9 @@ Ontologia:
           bimbr.código: "A2.F3"
           bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 2"
-          descrição: "F3 Projeto básico"
           como.registrar: "S ou N (seção 4.4; RQ-1.02)"
           bimbr.valor: "Colocar o valor do projeto"
+          descrição: "F3 Projeto básico"
 
     - Indivíduo:
         nome: IDS_BR_A2.F4
@@ -10049,9 +10049,9 @@ Ontologia:
           bimbr.código: "A2.F4"
           bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 2"
-          descrição: "F4 Projeto executivo"
           como.registrar: "S ou N (seção 4.4; RQ-1.02)"
           bimbr.valor: "Colocar o valor do projeto"
+          descrição: "F4 Projeto executivo"
 
     - Indivíduo:
         nome: IDS_BR_A2.F5
@@ -10063,9 +10063,9 @@ Ontologia:
           bimbr.código: "A2.F5"
           bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 2"
-          descrição: "F5 Execução"
           como.registrar: "S ou N (seção 4.4; RQ-1.02)"
           bimbr.valor: "Colocar o valor do projeto"
+          descrição: "F5 Execução"
 
     - Indivíduo:
         nome: IDS_BR_A2.F6
@@ -10077,9 +10077,9 @@ Ontologia:
           bimbr.código: "A2.F6"
           bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 2"
-          descrição: "F6 Como construído e recebimento"
           como.registrar: "S ou N (seção 4.4; RQ-1.02)"
           bimbr.valor: "Colocar o valor do projeto"
+          descrição: "F6 Como construído e recebimento"
 
     - Indivíduo:
         nome: IDS_BR_A2.F7
@@ -10091,9 +10091,9 @@ Ontologia:
           bimbr.código: "A2.F7"
           bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 2"
-          descrição: "F7 Operação e manutenção"
           como.registrar: "S ou N (seção 4.4; RQ-1.02)"
           bimbr.valor: "Colocar o valor do projeto"
+          descrição: "F7 Operação e manutenção"
 
     - Indivíduo:
         nome: IDS_BR_A2.U01
@@ -10105,9 +10105,9 @@ Ontologia:
           bimbr.código: "A2.U01"
           bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 2"
-          descrição: "U-01 Levantamento das condições existentes"
           como.registrar: "S ou N (seção 5.1; RQ-5.01). Com produção de projeto, U-03 a U-07 são obrigatórios."
           bimbr.valor: "Colocar o valor do projeto"
+          descrição: "U-01 Levantamento das condições existentes"
 
     - Indivíduo:
         nome: IDS_BR_A2.U02
@@ -10119,9 +10119,9 @@ Ontologia:
           bimbr.código: "A2.U02"
           bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 2"
-          descrição: "U-02 Programa, alternativas e desempenho"
           como.registrar: "S ou N (seção 5.1; RQ-5.01). Com produção de projeto, U-03 a U-07 são obrigatórios."
           bimbr.valor: "Colocar o valor do projeto"
+          descrição: "U-02 Programa, alternativas e desempenho"
 
     - Indivíduo:
         nome: IDS_BR_A2.U03
@@ -10133,9 +10133,9 @@ Ontologia:
           bimbr.código: "A2.U03"
           bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 2"
-          descrição: "U-03 Elaboração dos modelos das disciplinas"
           como.registrar: "S ou N (seção 5.1; RQ-5.01). Com produção de projeto, U-03 a U-07 são obrigatórios."
           bimbr.valor: "Colocar o valor do projeto"
+          descrição: "U-03 Elaboração dos modelos das disciplinas"
 
     - Indivíduo:
         nome: IDS_BR_A2.U04
@@ -10147,9 +10147,9 @@ Ontologia:
           bimbr.código: "A2.U04"
           bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 2"
-          descrição: "U-04 Detecção de interferências e compatibilização"
           como.registrar: "S ou N (seção 5.1; RQ-5.01). Com produção de projeto, U-03 a U-07 são obrigatórios."
           bimbr.valor: "Colocar o valor do projeto"
+          descrição: "U-04 Detecção de interferências e compatibilização"
 
     - Indivíduo:
         nome: IDS_BR_A2.U05
@@ -10161,9 +10161,9 @@ Ontologia:
           bimbr.código: "A2.U05"
           bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 2"
-          descrição: "U-05 Revisão dos modelos"
           como.registrar: "S ou N (seção 5.1; RQ-5.01). Com produção de projeto, U-03 a U-07 são obrigatórios."
           bimbr.valor: "Colocar o valor do projeto"
+          descrição: "U-05 Revisão dos modelos"
 
     - Indivíduo:
         nome: IDS_BR_A2.U06
@@ -10175,9 +10175,9 @@ Ontologia:
           bimbr.código: "A2.U06"
           bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 2"
-          descrição: "U-06 Extração de quantitativos"
           como.registrar: "S ou N (seção 5.1; RQ-5.01). Com produção de projeto, U-03 a U-07 são obrigatórios."
           bimbr.valor: "Colocar o valor do projeto"
+          descrição: "U-06 Extração de quantitativos"
 
     - Indivíduo:
         nome: IDS_BR_A2.U07
@@ -10189,9 +10189,9 @@ Ontologia:
           bimbr.código: "A2.U07"
           bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 2"
-          descrição: "U-07 Documentação gráfica extraída dos modelos"
           como.registrar: "S ou N (seção 5.1; RQ-5.01). Com produção de projeto, U-03 a U-07 são obrigatórios."
           bimbr.valor: "Colocar o valor do projeto"
+          descrição: "U-07 Documentação gráfica extraída dos modelos"
 
     - Indivíduo:
         nome: IDS_BR_A2.U08
@@ -10203,9 +10203,9 @@ Ontologia:
           bimbr.código: "A2.U08"
           bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 2"
-          descrição: "U-08 Orçamentação"
           como.registrar: "S ou N (seção 5.1; RQ-5.01). Com produção de projeto, U-03 a U-07 são obrigatórios."
           bimbr.valor: "Colocar o valor do projeto"
+          descrição: "U-08 Orçamentação"
 
     - Indivíduo:
         nome: IDS_BR_A2.U09
@@ -10217,9 +10217,9 @@ Ontologia:
           bimbr.código: "A2.U09"
           bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 2"
-          descrição: "U-09 Planejamento da execução"
           como.registrar: "S ou N (seção 5.1; RQ-5.01). Com produção de projeto, U-03 a U-07 são obrigatórios."
           bimbr.valor: "Colocar o valor do projeto"
+          descrição: "U-09 Planejamento da execução"
 
     - Indivíduo:
         nome: IDS_BR_A2.U10
@@ -10231,9 +10231,9 @@ Ontologia:
           bimbr.código: "A2.U10"
           bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 2"
-          descrição: "U-10 Controle da execução"
           como.registrar: "S ou N (seção 5.1; RQ-5.01). Com produção de projeto, U-03 a U-07 são obrigatórios."
           bimbr.valor: "Colocar o valor do projeto"
+          descrição: "U-10 Controle da execução"
 
     - Indivíduo:
         nome: IDS_BR_A2.U11
@@ -10245,9 +10245,9 @@ Ontologia:
           bimbr.código: "A2.U11"
           bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 2"
-          descrição: "U-11 Atualização como construído"
           como.registrar: "S ou N (seção 5.1; RQ-5.01). Com produção de projeto, U-03 a U-07 são obrigatórios."
           bimbr.valor: "Colocar o valor do projeto"
+          descrição: "U-11 Atualização como construído"
 
     - Indivíduo:
         nome: IDS_BR_A2.U12
@@ -10259,9 +10259,9 @@ Ontologia:
           bimbr.código: "A2.U12"
           bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 2"
-          descrição: "U-12 Gerenciamento e manutenção"
           como.registrar: "S ou N (seção 5.1; RQ-5.01). Com produção de projeto, U-03 a U-07 são obrigatórios."
           bimbr.valor: "Colocar o valor do projeto"
+          descrição: "U-12 Gerenciamento e manutenção"
 
     - Indivíduo:
         nome: IDS_BR_A2.U13
@@ -10273,9 +10273,9 @@ Ontologia:
           bimbr.código: "A2.U13"
           bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 2"
-          descrição: "U-13 Renovação e fim de vida"
           como.registrar: "S ou N (seção 5.1; RQ-5.01). Com produção de projeto, U-03 a U-07 são obrigatórios."
           bimbr.valor: "Colocar o valor do projeto"
+          descrição: "U-13 Renovação e fim de vida"
 
     - Indivíduo:
         nome: IDS_BR_A2.U14
@@ -10287,9 +10287,9 @@ Ontologia:
           bimbr.código: "A2.U14"
           bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 2"
-          descrição: "U-14 Saúde e segurança"
           como.registrar: "S ou N (seção 5.1; RQ-5.01). Com produção de projeto, U-03 a U-07 são obrigatórios."
           bimbr.valor: "Colocar o valor do projeto"
+          descrição: "U-14 Saúde e segurança"
 
     - Indivíduo:
         nome: IDS_BR_A2.U15
@@ -10301,9 +10301,9 @@ Ontologia:
           bimbr.código: "A2.U15"
           bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 2"
-          descrição: "U-15 Visualização e comunicação"
           como.registrar: "S ou N (seção 5.1; RQ-5.01). Com produção de projeto, U-03 a U-07 são obrigatórios."
           bimbr.valor: "Colocar o valor do projeto"
+          descrição: "U-15 Visualização e comunicação"
 
     - Indivíduo:
         nome: IDS_BR_A2.TR
@@ -10315,9 +10315,9 @@ Ontologia:
           bimbr.código: "A2.TR"
           bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 2"
-          descrição: "Há transição para operação/manutenção ao fim do contrato?"
           como.registrar: "S ativa o Apêndice I (RQ-7.08, RQ-12.07)."
           bimbr.valor: "Colocar o valor do projeto"
+          descrição: "Há transição para operação/manutenção ao fim do contrato?"
 
     - Indivíduo:
         nome: IDS_BR_A2.01
@@ -10329,9 +10329,9 @@ Ontologia:
           bimbr.código: "A2.01"
           bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 2"
-          descrição: "fases abrangidas"
           como.registrar: "Preenchido automaticamente a partir dos seletores do bloco 2."
           bimbr.valor: "Colocar o valor do projeto"
+          descrição: "fases abrangidas"
 
     - Indivíduo:
         nome: IDS_BR_A2.02
@@ -10343,9 +10343,9 @@ Ontologia:
           bimbr.código: "A2.02"
           bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 2"
-          descrição: "OB-1 a OB-9"
           como.registrar: "Preenchido automaticamente a partir dos seletores do bloco 2."
           bimbr.valor: "Colocar o valor do projeto"
+          descrição: "OB-1 a OB-9"
 
     - Indivíduo:
         nome: IDS_BR_A2.03
@@ -10357,9 +10357,9 @@ Ontologia:
           bimbr.código: "A2.03"
           bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 2"
-          descrição: "MD-1 a MD-4, se houver"
           como.registrar: "Preenchido automaticamente a partir dos seletores do bloco 2."
           bimbr.valor: "Colocar o valor do projeto"
+          descrição: "MD-1 a MD-4, se houver"
 
     - Indivíduo:
         nome: IDS_BR_A2.04
@@ -10371,9 +10371,9 @@ Ontologia:
           bimbr.código: "A2.04"
           bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 2"
-          descrição: "regime do art. 46 da Lei nº 14.133/2021"
           como.registrar: "Preenchido automaticamente a partir dos seletores do bloco 2."
           bimbr.valor: "Colocar o valor do projeto"
+          descrição: "regime do art. 46 da Lei nº 14.133/2021"
 
     - Indivíduo:
         nome: IDS_BR_A2.05
@@ -10385,9 +10385,9 @@ Ontologia:
           bimbr.código: "A2.05"
           bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 2"
-          descrição: "outras decisões do órgão, se houver"
           como.registrar: "Lista do RQ-4.02 mais as do órgão; cada uma ligada a um marco do Apêndice D."
           bimbr.valor: "Colocar o valor do projeto"
+          descrição: "outras decisões do órgão, se houver"
 
     - Indivíduo:
         nome: IDS_BR_A2.06
@@ -10399,9 +10399,9 @@ Ontologia:
           bimbr.código: "A2.06"
           bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 2"
-          descrição: "precisão posicional e dimensional"
           como.registrar: "Tolerância do levantamento, em centímetros, por tipo de elemento se necessário (por exemplo, ± 2 cm em elementos construídos; ± 5 cm em redes enterradas)."
           bimbr.valor: "Colocar o valor do projeto"
+          descrição: "precisão posicional e dimensional"
 
     - Indivíduo:
         nome: IDS_BR_A2.07
@@ -10413,9 +10413,9 @@ Ontologia:
           bimbr.código: "A2.07"
           bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 2"
-          descrição: "o que se levanta: envoltória, interiores, redes, terreno"
           como.registrar: "O que entra no levantamento: envoltória, interiores, redes, terreno, ou combinação. O que não entra é declarado como não levantado."
           bimbr.valor: "Colocar o valor do projeto"
+          descrição: "o que se levanta: envoltória, interiores, redes, terreno"
 
     - Indivíduo:
         nome: IDS_BR_A2.08
@@ -10427,9 +10427,9 @@ Ontologia:
           bimbr.código: "A2.08"
           bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 2"
-          descrição: "topografia, varredura a laser, fotogrametria, cadastro"
           como.registrar: "Métodos admitidos; mais de um pode ser indicado. Em branco, qualquer método que atinja a precisão declarada."
           bimbr.valor: "Colocar o valor do projeto"
+          descrição: "topografia, varredura a laser, fotogrametria, cadastro"
 
     - Indivíduo:
         nome: IDS_BR_A2.09
@@ -10441,8 +10441,8 @@ Ontologia:
           bimbr.código: "A2.09"
           bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 2"
-          descrição: "o que pode e o que não pode ser alterado na adaptação"
           bimbr.valor: "Colocar o valor do projeto"
+          descrição: "o que pode e o que não pode ser alterado na adaptação"
 
     - Indivíduo:
         nome: IDS_BR_A2.10
@@ -10454,8 +10454,8 @@ Ontologia:
           bimbr.código: "A2.10"
           bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 2"
-          descrição: "periodicidade ou evento de atualização"
           bimbr.valor: "Colocar o valor do projeto"
+          descrição: "periodicidade ou evento de atualização"
 
     - Indivíduo:
         nome: IDS_BR_A2.11
@@ -10467,8 +10467,8 @@ Ontologia:
           bimbr.código: "A2.11"
           bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 2"
-          descrição: "periodicidade da auditoria"
           bimbr.valor: "Colocar o valor do projeto"
+          descrição: "periodicidade da auditoria"
 
     - Indivíduo:
         nome: IDS_BR_A2.12
@@ -10480,8 +10480,8 @@ Ontologia:
           bimbr.código: "A2.12"
           bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 2"
-          descrição: "propriedade e valores, por exemplo: Existente, Demolir, Novo"
           bimbr.valor: "Colocar o valor do projeto"
+          descrição: "propriedade e valores, por exemplo: Existente, Demolir, Novo"
 
     - Indivíduo:
         nome: IDS_BR_A2.13
@@ -10493,8 +10493,8 @@ Ontologia:
           bimbr.código: "A2.13"
           bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 2"
-          descrição: "parte requerente, gerenciadora (OB-9) ou lote líder"
           bimbr.valor: "Colocar o valor do projeto"
+          descrição: "parte requerente, gerenciadora (OB-9) ou lote líder"
 
     - Indivíduo:
         nome: IDS_BR_A2.14
@@ -10506,9 +10506,9 @@ Ontologia:
           bimbr.código: "A2.14"
           bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 2"
-          descrição: "usos selecionados U-01 a U-15"
           como.registrar: "Preenchido automaticamente a partir dos seletores do bloco 2."
           bimbr.valor: "Colocar o valor do projeto"
+          descrição: "usos selecionados U-01 a U-15"
 
     - Indivíduo:
         nome: IDS_BR_A2.15
@@ -10520,9 +10520,9 @@ Ontologia:
           bimbr.código: "A2.15"
           bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 2"
-          descrição: "usos adicionais do órgão, se houver"
           como.registrar: "Seis itens obrigatórios por uso: nome, definição, fases, resultado, evidência, requisitos no Apêndice C."
           bimbr.valor: "Colocar o valor do projeto"
+          descrição: "usos adicionais do órgão, se houver"
 
     - Indivíduo:
         nome: IDS_BR_A2.16
@@ -10534,9 +10534,9 @@ Ontologia:
           bimbr.código: "A2.16"
           bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 2"
-          descrição: "marcos intermediários, se houver"
           como.registrar: "Além do marco de aceite de cada fase, que é sempre exigido. Detalhar no Apêndice D."
           bimbr.valor: "Colocar o valor do projeto"
+          descrição: "marcos intermediários, se houver"
 
     - Indivíduo:
         nome: IDS_BR_A2.17
@@ -10548,9 +10548,9 @@ Ontologia:
           bimbr.código: "A2.17"
           bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 2"
-          descrição: "ampliações do órgão ao Apêndice C, se houver"
           como.registrar: "Só ampliação; a tabela nacional mínima não pode ser reduzida."
           bimbr.valor: "Colocar o valor do projeto"
+          descrição: "ampliações do órgão ao Apêndice C, se houver"
 
     - Indivíduo:
         nome: IDS_BR_A2.18
@@ -10562,9 +10562,9 @@ Ontologia:
           bimbr.código: "A2.18"
           bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 2"
-          descrição: "parte requerente (padrão) ou parte fornecedora líder, com as condições de acesso e de entrega do acervo"
           como.registrar: "Parte requerente por padrão."
           bimbr.valor: "Colocar o valor do projeto"
+          descrição: "parte requerente (padrão) ou parte fornecedora líder, com as condições de acesso e de entrega do acervo"
 
     - Indivíduo:
         nome: IDS_BR_A2.19
@@ -10576,9 +10576,9 @@ Ontologia:
           bimbr.código: "A2.19"
           bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 2"
-          descrição: "correspondência dos rótulos da plataforma; estações internas de verificação, se houver"
           como.registrar: "Só quando a plataforma usar rótulos diferentes de E, C, P e A: indicar a correspondência. Estações internas de verificação, se houver, como subdivisões de Compartilhado."
           bimbr.valor: "Colocar o valor do projeto"
+          descrição: "correspondência dos rótulos da plataforma; estações internas de verificação, se houver"
 
     - Indivíduo:
         nome: IDS_BR_A2.20
@@ -10590,9 +10590,9 @@ Ontologia:
           bimbr.código: "A2.20"
           bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 2"
-          descrição: "regra de nomenclatura de arquivos: a mesma do A3.04"
           como.registrar: "Preenchido automaticamente: igual ao A3.04 (RQ-6.08). Complementar aos metadados."
           bimbr.valor: "Colocar o valor do projeto"
+          descrição: "regra de nomenclatura de arquivos: a mesma do A3.04"
 
     - Indivíduo:
         nome: IDS_BR_A2.21
@@ -10604,9 +10604,9 @@ Ontologia:
           bimbr.código: "A2.21"
           bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 2"
-          descrição: "periodicidade"
           como.registrar: "Periodicidade da cópia de segurança do acervo, compatível com o ritmo de entregas (por exemplo, diária ou semanal)."
           bimbr.valor: "Colocar o valor do projeto"
+          descrição: "periodicidade"
 
     - Indivíduo:
         nome: IDS_BR_A2.22
@@ -10618,9 +10618,9 @@ Ontologia:
           bimbr.código: "A2.22"
           bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 2"
-          descrição: "localização da hospedagem dos dados e regime de transferência internacional, conforme a Lei nº 13.709/2018"
           como.registrar: "Onde os dados ficam hospedados (país) e se há transferência internacional, conforme a Lei nº 13.709/2018."
           bimbr.valor: "Colocar o valor do projeto"
+          descrição: "localização da hospedagem dos dados e regime de transferência internacional, conforme a Lei nº 13.709/2018"
 
     - Indivíduo:
         nome: IDS_BR_A2.23
@@ -10632,9 +10632,9 @@ Ontologia:
           bimbr.código: "A2.23"
           bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 2"
-          descrição: "BEP pré-contratual exigido na proposta: sim / não"
           como.registrar: "Sim ou não. Se sim, dizer se é pontuado, nos limites da Lei nº 14.133/2021."
           bimbr.valor: "Colocar o valor do projeto"
+          descrição: "BEP pré-contratual exigido na proposta: sim / não"
 
     - Indivíduo:
         nome: IDS_BR_A2.24
@@ -10646,9 +10646,9 @@ Ontologia:
           bimbr.código: "A2.24"
           bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 2"
-          descrição: "prazo de entrega do BEP"
           como.registrar: "Fixado no TR; após a reunião de partida e antes da primeira entrega. [No TR]"
           bimbr.valor: "Colocar o valor do projeto"
+          descrição: "prazo de entrega do BEP"
 
     - Indivíduo:
         nome: IDS_BR_A2.25
@@ -10660,9 +10660,9 @@ Ontologia:
           bimbr.código: "A2.25"
           bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 2"
-          descrição: "treinamento da equipe do órgão: não exigido / exigido, com carga mínima"
           como.registrar: "Exigido automaticamente se o CDE for da fornecedora; caso contrário, o órgão decide.  [No TR ou no BEP]"
           bimbr.valor: "Colocar o valor do projeto"
+          descrição: "treinamento da equipe do órgão: não exigido / exigido, com carga mínima"
 
     - Indivíduo:
         nome: IDS_BR_A2.26
@@ -10674,9 +10674,9 @@ Ontologia:
           bimbr.código: "A2.26"
           bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 2"
-          descrição: "prazo de verificação, em dias úteis"
           como.registrar: "Prazo da parte requerente para verificar cada entrega, em dias úteis. Compatibilizar com o cronograma do TR."
           bimbr.valor: "Colocar o valor do projeto"
+          descrição: "prazo de verificação, em dias úteis"
 
     - Indivíduo:
         nome: IDS_BR_A2.27
@@ -10688,9 +10688,9 @@ Ontologia:
           bimbr.código: "A2.27"
           bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 2"
-          descrição: "prazo de reapresentação, em dias úteis"
           como.registrar: "Prazo da parte fornecedora líder para reapresentar uma entrega devolvida, em dias úteis."
           bimbr.valor: "Colocar o valor do projeto"
+          descrição: "prazo de reapresentação, em dias úteis"
 
     - Indivíduo:
         nome: IDS_BR_A2.28
@@ -10702,9 +10702,9 @@ Ontologia:
           bimbr.código: "A2.28"
           bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 2"
-          descrição: "número máximo de reapresentações"
           como.registrar: "Número máximo de reapresentações da mesma entrega antes de configurar inexecução parcial."
           bimbr.valor: "Colocar o valor do projeto"
+          descrição: "número máximo de reapresentações"
 
     - Indivíduo:
         nome: IDS_BR_A2.29
@@ -10716,9 +10716,9 @@ Ontologia:
           bimbr.código: "A2.29"
           bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 2"
-          descrição: "modelo de registro de decisão"
           como.registrar: "Modelo do órgão ou o modelo nacional (Apêndice J)."
           bimbr.valor: "Colocar o valor do projeto"
+          descrição: "modelo de registro de decisão"
 
     - Indivíduo:
         nome: IDS_BR_A2.30
@@ -10730,9 +10730,9 @@ Ontologia:
           bimbr.código: "A2.30"
           bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 2"
-          descrição: "marco de atualização do como construído"
           como.registrar: "Marco em que o como construído é atualizado durante a execução; sugestão: a cada medição.  [Antes do edital (obra)]"
           bimbr.valor: "Colocar o valor do projeto"
+          descrição: "marco de atualização do como construído"
 
     - Indivíduo:
         nome: IDS_BR_A2.31
@@ -10744,9 +10744,9 @@ Ontologia:
           bimbr.código: "A2.31"
           bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 2"
-          descrição: "prazo de guarda, conforme tabela de temporalidade do órgão"
           como.registrar: "Prazo de guarda dos modelos e registros conforme a tabela de temporalidade do órgão."
           bimbr.valor: "Colocar o valor do projeto"
+          descrição: "prazo de guarda, conforme tabela de temporalidade do órgão"
 
     - Indivíduo:
         nome: IDS_BR_A3.01
@@ -10758,9 +10758,9 @@ Ontologia:
           bimbr.código: "A3.01"
           bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 3"
-          descrição: "esquema IFC (hoje IFC4 ou IFC4X3_ADD2)"
           como.registrar: "Esquema vigente na data do edital (hoje IFC4 ou IFC4X3_ADD2); mudança entre marcos só pelo próprio RQ-6.01."
           bimbr.valor: "Colocar o valor do projeto"
+          descrição: "esquema IFC (hoje IFC4 ou IFC4X3_ADD2)"
 
     - Indivíduo:
         nome: IDS_BR_A3.02
@@ -10772,9 +10772,9 @@ Ontologia:
           bimbr.código: "A3.02"
           bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 3"
-          descrição: "disciplinas e sistemas da contratação"
           como.registrar: "Lista fechada; cada item gera um contêiner IFC."
           bimbr.valor: "Colocar o valor do projeto"
+          descrição: "disciplinas e sistemas da contratação"
 
     - Indivíduo:
         nome: IDS_BR_A3.03
@@ -10786,9 +10786,9 @@ Ontologia:
           bimbr.código: "A3.03"
           bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 3"
-          descrição: "código"
           como.registrar: "Código do empreendimento, gravado em IfcProject.Name. Sem código próprio do órgão, é o número do contrato ou, na falta dele, o do processo."
           bimbr.valor: "Colocar o valor do projeto"
+          descrição: "código"
 
     - Indivíduo:
         nome: IDS_BR_A3.04
@@ -10800,9 +10800,9 @@ Ontologia:
           bimbr.código: "A3.04"
           bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 3"
-          descrição: "regra de nomenclatura do órgão ou 'conforme BEP'"
           como.registrar: "Regra do órgão ou 'conforme BEP'."
           bimbr.valor: "Colocar o valor do projeto"
+          descrição: "regra de nomenclatura do órgão ou 'conforme BEP'"
 
     - Indivíduo:
         nome: IDS_BR_A3.05
@@ -10814,9 +10814,9 @@ Ontologia:
           bimbr.código: "A3.05"
           bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 3"
-          descrição: "convenção de nomes de pavimento"
           como.registrar: "Por exemplo: '00 Térreo', '01 Pavimento 1', '-01 Subsolo'."
           bimbr.valor: "Colocar o valor do projeto"
+          descrição: "convenção de nomes de pavimento"
 
     - Indivíduo:
         nome: IDS_BR_A3.06
@@ -10828,9 +10828,9 @@ Ontologia:
           bimbr.código: "A3.06"
           bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 3"
-          descrição: "nome da propriedade de catálogo do órgão; sugestão CodigoAmbiente"
           como.registrar: "Só quando o órgão já mantém o código do tipo de ambiente como propriedade; caso contrário, em branco e o código vai em ObjectType."
           bimbr.valor: "Colocar o valor do projeto"
+          descrição: "nome da propriedade de catálogo do órgão; sugestão CodigoAmbiente"
 
     - Indivíduo:
         nome: IDS_BR_A3.07
@@ -10842,9 +10842,9 @@ Ontologia:
           bimbr.código: "A3.07"
           bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 3"
-          descrição: "programa de necessidades e seu catálogo de ambientes"
           como.registrar: "Programa de necessidades anexo ao TR e o catálogo de tipos de ambiente. Vários ambientes podem ter o mesmo código de catálogo; o Name é único por ambiente."
           bimbr.valor: "Colocar o valor do projeto"
+          descrição: "programa de necessidades e seu catálogo de ambientes"
 
     - Indivíduo:
         nome: IDS_BR_A3.08
@@ -10856,9 +10856,9 @@ Ontologia:
           bimbr.código: "A3.08"
           bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 3"
-          descrição: "sistema de classificação adotado: nome e edição ou versão"
           como.registrar: "Nome do sistema de classificação da informação da construção e edição ou versão adotada. A correspondência IFC → classes é fornecida no Apêndice C (aba de correspondência) ou no Apêndice H."
           bimbr.valor: "Colocar o valor do projeto"
+          descrição: "sistema de classificação adotado: nome e edição ou versão"
 
     - Indivíduo:
         nome: IDS_BR_A3.09
@@ -10870,9 +10870,9 @@ Ontologia:
           bimbr.código: "A3.09"
           bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 3"
-          descrição: "nome do conjunto de propriedades da contratação, por exemplo SIGLA_Contratacao"
           como.registrar: "Nome do conjunto de propriedades da contratação, por exemplo SIGLA_Contratacao. Ativo apenas com uso de quantitativos, orçamento, planejamento ou medição."
           bimbr.valor: "Colocar o valor do projeto"
+          descrição: "nome do conjunto de propriedades da contratação, por exemplo SIGLA_Contratacao"
 
     - Indivíduo:
         nome: IDS_BR_A3.10
@@ -10884,9 +10884,9 @@ Ontologia:
           bimbr.código: "A3.10"
           bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 3"
-          descrição: "referência da EAP"
           como.registrar: "Referência da EAP: 'Apêndice F' ou o documento do órgão que a define."
           bimbr.valor: "Colocar o valor do projeto"
+          descrição: "referência da EAP"
 
     - Indivíduo:
         nome: IDS_BR_A3.11
@@ -10898,9 +10898,9 @@ Ontologia:
           bimbr.código: "A3.11"
           bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 3"
-          descrição: "metro ou milímetro"
           como.registrar: "Unidade de comprimento dos modelos: metro ou milímetro, a mesma em todos os contêineres."
           bimbr.valor: "Colocar o valor do projeto"
+          descrição: "metro ou milímetro"
 
     - Indivíduo:
         nome: IDS_BR_A3.12
@@ -10912,9 +10912,9 @@ Ontologia:
           bimbr.código: "A3.12"
           bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 3"
-          descrição: "fase"
           como.registrar: "Fase em que a origem comum de projeto é fixada; em geral a primeira fase abrangida."
           bimbr.valor: "Colocar o valor do projeto"
+          descrição: "fase"
 
     - Indivíduo:
         nome: IDS_BR_A3.13
@@ -10926,9 +10926,9 @@ Ontologia:
           bimbr.código: "A3.13"
           bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 3"
-          descrição: "código EPSG da zona UTM"
           como.registrar: "Código EPSG da zona UTM do empreendimento em SIRGAS 2000 (por exemplo, 31982 para a zona 22S)."
           bimbr.valor: "Colocar o valor do projeto"
+          descrição: "código EPSG da zona UTM"
 
     - Indivíduo:
         nome: IDS_BR_A3.14
@@ -10940,9 +10940,9 @@ Ontologia:
           bimbr.código: "A3.14"
           bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 3"
-          descrição: "estrutura do primeiro nível da EAP (referência orientativa: grupos B.2 a B.10 do Anexo B da ABNT NBR 12721)"
           como.registrar: "0"
           bimbr.valor: "Colocar o valor do projeto"
+          descrição: "estrutura do primeiro nível da EAP (referência orientativa: grupos B.2 a B.10 do Anexo B da ABNT NBR 12721)"
 
     - Indivíduo:
         nome: IDS_BR_A3.15
@@ -10954,9 +10954,9 @@ Ontologia:
           bimbr.código: "A3.15"
           bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 3"
-          descrição: "estrutura do código, por exemplo GG.PP.pp"
           como.registrar: "Estrutura do código, por exemplo GG.PP.pp; o primeiro nível é o declarado no RQ-10.01."
           bimbr.valor: "Colocar o valor do projeto"
+          descrição: "estrutura do código, por exemplo GG.PP.pp"
 
     - Indivíduo:
         nome: IDS_BR_A3.16
@@ -10968,9 +10968,9 @@ Ontologia:
           bimbr.código: "A3.16"
           bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 3"
-          descrição: "fase a partir da qual os quantitativos do modelo são a referência"
           como.registrar: "Em geral, projeto executivo."
           bimbr.valor: "Colocar o valor do projeto"
+          descrição: "fase a partir da qual os quantitativos do modelo são a referência"
 
     - Indivíduo:
         nome: IDS_BR_A3.17
@@ -10982,9 +10982,9 @@ Ontologia:
           bimbr.código: "A3.17"
           bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 3"
-          descrição: "sistema de referência de custo e data-base"
           como.registrar: "Sistema de custos de referência (SINAPI, SICRO ou sistema do ente) e mês e ano de referência dos preços. Com recursos da União, o sistema segue o Decreto nº 7.983/2013."
           bimbr.valor: "Colocar o valor do projeto"
+          descrição: "sistema de referência de custo e data-base"
 
     - Indivíduo:
         nome: IDS_BR_A3.18
@@ -10996,9 +10996,9 @@ Ontologia:
           bimbr.código: "A3.18"
           bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 3"
-          descrição: "lista, por exemplo: NaoIniciado, EmExecucao, Concluido, Removido"
           como.registrar: "Lista fechada dos valores de StatusExecucao; sugestão: NaoIniciado, EmExecucao, Concluido, Removido."
           bimbr.valor: "Colocar o valor do projeto"
+          descrição: "lista, por exemplo: NaoIniciado, EmExecucao, Concluido, Removido"
 
     - Indivíduo:
         nome: IDS_BR_A3.19
@@ -11010,9 +11010,9 @@ Ontologia:
           bimbr.código: "A3.19"
           bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 3"
-          descrição: "periodicidade ou marco de atualização"
           como.registrar: "Quando a parte fornecedora líder atualiza StatusExecucao e DataConclusao; sugestão: a cada medição."
           bimbr.valor: "Colocar o valor do projeto"
+          descrição: "periodicidade ou marco de atualização"
 
     - Indivíduo:
         nome: IDS_BR_A3.20
@@ -11024,9 +11024,9 @@ Ontologia:
           bimbr.código: "A3.20"
           bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 3"
-          descrição: "trilha de medição: quantidade por pacote (preço unitário) ou eventos de pagamento (demais regimes)"
           como.registrar: "Decorre do regime: preço unitário → quantidade por pacote; demais regimes → tabela de eventos de pagamento (art. 46, § 9º). Detalhe no Apêndice F."
           bimbr.valor: "Colocar o valor do projeto"
+          descrição: "trilha de medição: quantidade por pacote (preço unitário) ou eventos de pagamento (demais regimes)"
 
     - Indivíduo:
         nome: IDS_BR_A3.21
@@ -11038,9 +11038,9 @@ Ontologia:
           bimbr.código: "A3.21"
           bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 3"
-          descrição: "registros de campo digitais admitidos: fotografias, imagens 360°, vídeo, ortomosaico, nuvem de pontos"
           como.registrar: "Lista dos tipos de registro de campo admitidos como evidência complementar (fotografia, 360°, vídeo, ortomosaico, nuvem de pontos) ou 'não admitidos'. Não substituem o StatusExecucao nem o fiscal."
           bimbr.valor: "Colocar o valor do projeto"
+          descrição: "registros de campo digitais admitidos: fotografias, imagens 360°, vídeo, ortomosaico, nuvem de pontos"
 
     - Indivíduo:
         nome: IDS_BR_A3.22
@@ -11052,9 +11052,9 @@ Ontologia:
           bimbr.código: "A3.22"
           bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 3"
-          descrição: "IDS aplicável"
           como.registrar: "Em branco se for o IDS nacional do esquema declarado; preencher só se o órgão usar IDS próprio ampliado."
           bimbr.valor: "Colocar o valor do projeto"
+          descrição: "IDS aplicável"
 
     - Indivíduo:
         nome: IDS_BR_A3.23
@@ -11066,9 +11066,9 @@ Ontologia:
           bimbr.código: "A3.23"
           bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 3"
-          descrição: "tolerâncias de interferência e posição"
           como.registrar: "Tolerâncias por par de disciplinas; o detalhe vai na matriz de verificação (Apêndice G)."
           bimbr.valor: "Colocar o valor do projeto"
+          descrição: "tolerâncias de interferência e posição"
 
     - Indivíduo:
         nome: IDS_BR_A4.01
@@ -11080,9 +11080,9 @@ Ontologia:
           bimbr.código: "A4.01"
           bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 4"
-          descrição: "condições do financiador: CDE, IDS e pontos de decisão em que atua"
           como.registrar: "Só com o modificador MD-3 (transferência de recursos da União ou de outro ente). Indicar o CDE do financiador, o IDS que ele executa e em que marcos atua."
           bimbr.valor: "Colocar o valor do projeto"
+          descrição: "condições do financiador: CDE, IDS e pontos de decisão em que atua"
 
     - Indivíduo:
         nome: IDS_BR_Fase
@@ -11125,7 +11125,7 @@ Ontologia:
         classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_BR_Requisitos"
-          é.quando.aplica: "IDS_BR_Aplica_Sempre-A"
+          é.quando.aplica: "Aplica_Sempre-A"
           bimbr.código: "RQ-1.01"
           bimbr.natureza: "P"
           bimbr.responsável: "[ PR ]"
@@ -11138,7 +11138,7 @@ Ontologia:
         classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_BR_Requisitos"
-          é.quando.aplica: "IDS_BR_Aplica_Sempre-A"
+          é.quando.aplica: "Aplica_Sempre-A"
           bimbr.código: "RQ-1.02"
           bimbr.natureza: "P"
           bimbr.responsável: "[ PR ]"
@@ -11151,7 +11151,7 @@ Ontologia:
         classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_BR_Requisitos"
-          é.quando.aplica: "IDS_BR_Aplica_Sempre"
+          é.quando.aplica: "Aplica_Sempre"
           bimbr.código: "RQ-1.03"
           bimbr.natureza: "F"
           bimbr.responsável: "[ PR ]"
@@ -11165,7 +11165,7 @@ Ontologia:
         classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_BR_Requisitos"
-          é.quando.aplica: "IDS_BR_Aplica_Sempre"
+          é.quando.aplica: "Aplica_Sempre"
           bimbr.código: "RQ-1.04"
           bimbr.natureza: "F"
           bimbr.responsável: "[ PFL ]"
@@ -11179,7 +11179,7 @@ Ontologia:
         classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_BR_Requisitos"
-          é.quando.aplica: "IDS_BR_Aplica_MD3-T"
+          é.quando.aplica: "Aplica_MD3-T"
           bimbr.código: "RQ-1.05"
           bimbr.natureza: "C"
           bimbr.responsável: "[ PR : GP ]"
@@ -11193,7 +11193,7 @@ Ontologia:
         classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_BR_Requisitos"
-          é.quando.aplica: "IDS_BR_Aplica_U_06-08-09-10"
+          é.quando.aplica: "Aplica_U_06-08-09-10"
           bimbr.código: "RQ-10.01"
           bimbr.natureza: "C"
           bimbr.responsável: "[ PR ]"
@@ -11207,7 +11207,7 @@ Ontologia:
         classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_BR_Requisitos"
-          é.quando.aplica: "IDS_BR_Aplica_U_06-08-09-10"
+          é.quando.aplica: "Aplica_U_06-08-09-10"
           bimbr.código: "RQ-10.02"
           bimbr.natureza: "C"
           bimbr.responsável: "[ PR ]"
@@ -11221,7 +11221,7 @@ Ontologia:
         classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_BR_Requisitos"
-          é.quando.aplica: "IDS_BR_Aplica_U_06-08-09-10"
+          é.quando.aplica: "Aplica_U_06-08-09-10"
           bimbr.código: "RQ-10.03"
           bimbr.natureza: "C"
           bimbr.responsável: "[ PR : PFL ]"
@@ -11235,7 +11235,7 @@ Ontologia:
         classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_BR_Requisitos"
-          é.quando.aplica: "IDS_BR_Aplica_U_06-F"
+          é.quando.aplica: "Aplica_U_06-F"
           bimbr.código: "RQ-10.04"
           bimbr.natureza: "C"
           bimbr.responsável: "[ PFL ]"
@@ -11249,7 +11249,7 @@ Ontologia:
         classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_BR_Requisitos"
-          é.quando.aplica: "IDS_BR_Aplica_U_06"
+          é.quando.aplica: "Aplica_U_06"
           bimbr.código: "RQ-10.05"
           bimbr.natureza: "C"
           bimbr.responsável: "[ PR : PFL ]"
@@ -11263,7 +11263,7 @@ Ontologia:
         classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_BR_Requisitos"
-          é.quando.aplica: "IDS_BR_Aplica_U_06"
+          é.quando.aplica: "Aplica_U_06"
           bimbr.código: "RQ-10.06"
           bimbr.natureza: "C"
           bimbr.responsável: "[ PR : PFL ]"
@@ -11277,7 +11277,7 @@ Ontologia:
         classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_BR_Requisitos"
-          é.quando.aplica: "IDS_BR_Aplica_U_06"
+          é.quando.aplica: "Aplica_U_06"
           bimbr.código: "RQ-10.07"
           bimbr.natureza: "C"
           bimbr.responsável: "[ PFL ]"
@@ -11291,7 +11291,7 @@ Ontologia:
         classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_BR_Requisitos"
-          é.quando.aplica: "IDS_BR_Aplica_U_06"
+          é.quando.aplica: "Aplica_U_06"
           bimbr.código: "RQ-10.08"
           bimbr.natureza: "C"
           bimbr.responsável: "[ PFL ]"
@@ -11305,7 +11305,7 @@ Ontologia:
         classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_BR_Requisitos"
-          é.quando.aplica: "IDS_BR_Aplica_U_08"
+          é.quando.aplica: "Aplica_U_08"
           bimbr.código: "RQ-10.09"
           bimbr.natureza: "C"
           bimbr.responsável: "[ PR : PFL ]"
@@ -11319,7 +11319,7 @@ Ontologia:
         classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_BR_Requisitos"
-          é.quando.aplica: "IDS_BR_Aplica_U_08"
+          é.quando.aplica: "Aplica_U_08"
           bimbr.código: "RQ-10.10"
           bimbr.natureza: "C"
           bimbr.responsável: "[ PR : PFL ]"
@@ -11333,7 +11333,7 @@ Ontologia:
         classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_BR_Requisitos"
-          é.quando.aplica: "IDS_BR_Aplica_U_08"
+          é.quando.aplica: "Aplica_U_08"
           bimbr.código: "RQ-10.11"
           bimbr.natureza: "C"
           bimbr.responsável: "[ PR : PFL ]"
@@ -11347,7 +11347,7 @@ Ontologia:
         classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_BR_Requisitos"
-          é.quando.aplica: "IDS_BR_Aplica_U_08"
+          é.quando.aplica: "Aplica_U_08"
           bimbr.código: "RQ-10.12"
           bimbr.natureza: "C"
           bimbr.responsável: "[ PFL ]"
@@ -11361,7 +11361,7 @@ Ontologia:
         classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_BR_Requisitos"
-          é.quando.aplica: "IDS_BR_Aplica_U_08-09"
+          é.quando.aplica: "Aplica_U_08-09"
           bimbr.código: "RQ-10.13"
           bimbr.natureza: "C"
           bimbr.responsável: "[ PFL ]"
@@ -11375,7 +11375,7 @@ Ontologia:
         classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_BR_Requisitos"
-          é.quando.aplica: "IDS_BR_Aplica_U_10"
+          é.quando.aplica: "Aplica_U_10"
           bimbr.código: "RQ-10.14"
           bimbr.natureza: "C"
           bimbr.responsável: "[ PFL ]"
@@ -11389,7 +11389,7 @@ Ontologia:
         classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_BR_Requisitos"
-          é.quando.aplica: "IDS_BR_Aplica_U_10"
+          é.quando.aplica: "Aplica_U_10"
           bimbr.código: "RQ-10.15"
           bimbr.natureza: "C"
           bimbr.responsável: "[ PR ]"
@@ -11403,7 +11403,7 @@ Ontologia:
         classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_BR_Requisitos"
-          é.quando.aplica: "IDS_BR_Aplica_U_06-10"
+          é.quando.aplica: "Aplica_U_06-10"
           bimbr.código: "RQ-10.16"
           bimbr.natureza: "C"
           bimbr.responsável: "[ PR : PFL ]"
@@ -11417,7 +11417,7 @@ Ontologia:
         classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_BR_Requisitos"
-          é.quando.aplica: "IDS_BR_Aplica_U_10"
+          é.quando.aplica: "Aplica_U_10"
           bimbr.código: "RQ-10.17"
           bimbr.natureza: "C"
           bimbr.responsável: "[ PR : PFL ]"
@@ -11431,7 +11431,7 @@ Ontologia:
         classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_BR_Requisitos"
-          é.quando.aplica: "IDS_BR_Aplica_GEO"
+          é.quando.aplica: "Aplica_GEO"
           bimbr.código: "RQ-10.18"
           bimbr.natureza: "C"
           bimbr.responsável: "[ PFL : PR ]"
@@ -11445,7 +11445,7 @@ Ontologia:
         classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_BR_Requisitos"
-          é.quando.aplica: "IDS_BR_Aplica_Sempre"
+          é.quando.aplica: "Aplica_Sempre"
           bimbr.código: "RQ-11.01"
           bimbr.natureza: "F"
           bimbr.responsável: "[ PR ]"
@@ -11459,7 +11459,7 @@ Ontologia:
         classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_BR_Requisitos"
-          é.quando.aplica: "IDS_BR_Aplica_Sempre"
+          é.quando.aplica: "Aplica_Sempre"
           bimbr.código: "RQ-11.02"
           bimbr.natureza: "F"
           bimbr.responsável: "[ PFL ]"
@@ -11473,7 +11473,7 @@ Ontologia:
         classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_BR_Requisitos"
-          é.quando.aplica: "IDS_BR_Aplica_Sempre"
+          é.quando.aplica: "Aplica_Sempre"
           bimbr.código: "RQ-11.03"
           bimbr.natureza: "F"
           bimbr.responsável: "[ PFL ]"
@@ -11487,7 +11487,7 @@ Ontologia:
         classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_BR_Requisitos"
-          é.quando.aplica: "IDS_BR_Aplica_Sempre-A"
+          é.quando.aplica: "Aplica_Sempre-A"
           bimbr.código: "RQ-11.04"
           bimbr.natureza: "P"
           bimbr.responsável: "[ PR : PFL ]"
@@ -11501,7 +11501,7 @@ Ontologia:
         classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_BR_Requisitos"
-          é.quando.aplica: "IDS_BR_Aplica_Sempre"
+          é.quando.aplica: "Aplica_Sempre"
           bimbr.código: "RQ-11.05"
           bimbr.natureza: "F"
           bimbr.responsável: "[ PFL ]"
@@ -11515,7 +11515,7 @@ Ontologia:
         classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_BR_Requisitos"
-          é.quando.aplica: "IDS_BR_Aplica_Sempre"
+          é.quando.aplica: "Aplica_Sempre"
           bimbr.código: "RQ-11.06"
           bimbr.natureza: "F"
           bimbr.responsável: "[ PR ]"
@@ -11529,7 +11529,7 @@ Ontologia:
         classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_BR_Requisitos"
-          é.quando.aplica: "IDS_BR_Aplica_Sempre"
+          é.quando.aplica: "Aplica_Sempre"
           bimbr.código: "RQ-11.07"
           bimbr.natureza: "F"
           bimbr.responsável: "[ PR ]"
@@ -11543,7 +11543,7 @@ Ontologia:
         classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_BR_Requisitos"
-          é.quando.aplica: "IDS_BR_Aplica_Sempre"
+          é.quando.aplica: "Aplica_Sempre"
           bimbr.código: "RQ-11.08"
           bimbr.natureza: "F"
           bimbr.responsável: "[ PR ]"
@@ -11557,7 +11557,7 @@ Ontologia:
         classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_BR_Requisitos"
-          é.quando.aplica: "IDS_BR_Aplica_Sempre"
+          é.quando.aplica: "Aplica_Sempre"
           bimbr.código: "RQ-11.09"
           bimbr.natureza: "F"
           bimbr.responsável: "[ PR ]"
@@ -11571,7 +11571,7 @@ Ontologia:
         classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_BR_Requisitos"
-          é.quando.aplica: "IDS_BR_Aplica_Sempre-A"
+          é.quando.aplica: "Aplica_Sempre-A"
           bimbr.código: "RQ-11.10"
           bimbr.natureza: "P"
           bimbr.responsável: "[ PR : PFL ]"
@@ -11585,7 +11585,7 @@ Ontologia:
         classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_BR_Requisitos"
-          é.quando.aplica: "IDS_BR_Aplica_Sempre"
+          é.quando.aplica: "Aplica_Sempre"
           bimbr.código: "RQ-11.11"
           bimbr.natureza: "F"
           bimbr.responsável: "[ PR ]"
@@ -11599,7 +11599,7 @@ Ontologia:
         classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_BR_Requisitos"
-          é.quando.aplica: "IDS_BR_Aplica_Sempre-A"
+          é.quando.aplica: "Aplica_Sempre-A"
           bimbr.código: "RQ-11.12"
           bimbr.natureza: "P"
           bimbr.responsável: "[ PR ]"
@@ -11613,7 +11613,7 @@ Ontologia:
         classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_BR_Requisitos"
-          é.quando.aplica: "IDS_BR_Aplica_MD4-Sem"
+          é.quando.aplica: "Aplica_MD4-Sem"
           bimbr.código: "RQ-12.01"
           bimbr.natureza: "C"
           bimbr.responsável: "[ PR ]"
@@ -11627,7 +11627,7 @@ Ontologia:
         classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_BR_Requisitos"
-          é.quando.aplica: "IDS_BR_Aplica_U_10a"
+          é.quando.aplica: "Aplica_U_10a"
           bimbr.código: "RQ-12.02"
           bimbr.natureza: "C"
           bimbr.responsável: "[ PR ]"
@@ -11641,7 +11641,7 @@ Ontologia:
         classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_BR_Requisitos"
-          é.quando.aplica: "IDS_BR_Aplica_MD4-Sem"
+          é.quando.aplica: "Aplica_MD4-Sem"
           bimbr.código: "RQ-12.03"
           bimbr.natureza: "C"
           bimbr.responsável: "[ PR ]"
@@ -11655,7 +11655,7 @@ Ontologia:
         classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_BR_Requisitos"
-          é.quando.aplica: "IDS_BR_Aplica_U_11-F5-F6"
+          é.quando.aplica: "Aplica_U_11-F5-F6"
           bimbr.código: "RQ-12.04"
           bimbr.natureza: "C"
           bimbr.responsável: "[ PFL ]"
@@ -11669,7 +11669,7 @@ Ontologia:
         classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_BR_Requisitos"
-          é.quando.aplica: "IDS_BR_Aplica_U_11-F5-F6"
+          é.quando.aplica: "Aplica_U_11-F5-F6"
           bimbr.código: "RQ-12.05"
           bimbr.natureza: "C"
           bimbr.responsável: "[ PFL ]"
@@ -11683,7 +11683,7 @@ Ontologia:
         classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_BR_Requisitos"
-          é.quando.aplica: "IDS_BR_Aplica_MD4-Sem"
+          é.quando.aplica: "Aplica_MD4-Sem"
           bimbr.código: "RQ-12.06"
           bimbr.natureza: "C"
           bimbr.responsável: "[ PR ]"
@@ -11697,7 +11697,7 @@ Ontologia:
         classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_BR_Requisitos"
-          é.quando.aplica: "IDS_BR_Aplica_Sempre"
+          é.quando.aplica: "Aplica_Sempre"
           bimbr.código: "RQ-12.07"
           bimbr.natureza: "F"
           bimbr.responsável: "[ PFL : PR ]"
@@ -11711,7 +11711,7 @@ Ontologia:
         classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_BR_Requisitos"
-          é.quando.aplica: "IDS_BR_Aplica_Sempre-A"
+          é.quando.aplica: "Aplica_Sempre-A"
           bimbr.código: "RQ-12.08"
           bimbr.natureza: "P"
           bimbr.responsável: "[ PR ]"
@@ -11725,7 +11725,7 @@ Ontologia:
         classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_BR_Requisitos"
-          é.quando.aplica: "IDS_BR_Aplica_MD4-Sem"
+          é.quando.aplica: "Aplica_MD4-Sem"
           bimbr.código: "RQ-12.09"
           bimbr.natureza: "C"
           bimbr.responsável: "[ PR : PFL ]"
@@ -11739,7 +11739,7 @@ Ontologia:
         classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_BR_Requisitos"
-          é.quando.aplica: "IDS_BR_Aplica_Sempre"
+          é.quando.aplica: "Aplica_Sempre"
           bimbr.código: "RQ-12.10"
           bimbr.natureza: "F"
           bimbr.responsável: "[ PR ]"
@@ -11753,7 +11753,7 @@ Ontologia:
         classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_BR_Requisitos"
-          é.quando.aplica: "IDS_BR_Aplica_Sempre-A"
+          é.quando.aplica: "Aplica_Sempre-A"
           bimbr.código: "RQ-4.01"
           bimbr.natureza: "P"
           bimbr.responsável: "[ PR ]"
@@ -11767,7 +11767,7 @@ Ontologia:
         classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_BR_Requisitos"
-          é.quando.aplica: "IDS_BR_Aplica_Sempre-A"
+          é.quando.aplica: "Aplica_Sempre-A"
           bimbr.código: "RQ-4.02"
           bimbr.natureza: "P"
           bimbr.responsável: "[ PR ]"
@@ -11781,7 +11781,7 @@ Ontologia:
         classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_BR_Requisitos"
-          é.quando.aplica: "IDS_BR_Aplica_Sempre"
+          é.quando.aplica: "Aplica_Sempre"
           bimbr.código: "RQ-4.03"
           bimbr.natureza: "F"
           bimbr.responsável: "[ PR ]"
@@ -11795,7 +11795,7 @@ Ontologia:
         classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_BR_Requisitos"
-          é.quando.aplica: "IDS_BR_Aplica_Sempre"
+          é.quando.aplica: "Aplica_Sempre"
           bimbr.código: "RQ-4.04"
           bimbr.natureza: "F"
           bimbr.responsável: "[ PR ]"
@@ -11809,7 +11809,7 @@ Ontologia:
         classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_BR_Requisitos"
-          é.quando.aplica: "IDS_BR_Aplica_MD3"
+          é.quando.aplica: "Aplica_MD3"
           bimbr.código: "RQ-4.05"
           bimbr.natureza: "C"
           bimbr.responsável: "[ PR : GP : MA ]"
@@ -11823,7 +11823,7 @@ Ontologia:
         classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_BR_Requisitos"
-          é.quando.aplica: "IDS_BR_Aplica_OB_03-04"
+          é.quando.aplica: "Aplica_OB_03-04"
           bimbr.código: "RQ-4.06"
           bimbr.natureza: "C"
           bimbr.responsável: "[ PR ]"
@@ -11837,7 +11837,7 @@ Ontologia:
         classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_BR_Requisitos"
-          é.quando.aplica: "IDS_BR_Aplica_MD1"
+          é.quando.aplica: "Aplica_MD1"
           bimbr.código: "RQ-4.07"
           bimbr.natureza: "C"
           bimbr.responsável: "[ PR ]"
@@ -11851,7 +11851,7 @@ Ontologia:
         classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_BR_Requisitos"
-          é.quando.aplica: "IDS_BR_Aplica_OB_06"
+          é.quando.aplica: "Aplica_OB_06"
           bimbr.código: "RQ-4.08"
           bimbr.natureza: "C"
           bimbr.responsável: "[ PR ]"
@@ -11865,7 +11865,7 @@ Ontologia:
         classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_BR_Requisitos"
-          é.quando.aplica: "IDS_BR_Aplica_OB_01"
+          é.quando.aplica: "Aplica_OB_01"
           bimbr.código: "RQ-4.09"
           bimbr.natureza: "C"
           bimbr.responsável: "[ PR : PFL ]"
@@ -11879,7 +11879,7 @@ Ontologia:
         classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_BR_Requisitos"
-          é.quando.aplica: "IDS_BR_Aplica_OB_03"
+          é.quando.aplica: "Aplica_OB_03"
           bimbr.código: "RQ-4.10"
           bimbr.natureza: "C"
           bimbr.responsável: "[ PR : PFL ]"
@@ -11893,7 +11893,7 @@ Ontologia:
         classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_BR_Requisitos"
-          é.quando.aplica: "IDS_BR_Aplica_OB_05"
+          é.quando.aplica: "Aplica_OB_05"
           bimbr.código: "RQ-4.11"
           bimbr.natureza: "C"
           bimbr.responsável: "[ PFL ]"
@@ -11907,7 +11907,7 @@ Ontologia:
         classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_BR_Requisitos"
-          é.quando.aplica: "IDS_BR_Aplica_OB_07"
+          é.quando.aplica: "Aplica_OB_07"
           bimbr.código: "RQ-4.12"
           bimbr.natureza: "C"
           bimbr.responsável: "[ PFL ]"
@@ -11921,7 +11921,7 @@ Ontologia:
         classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_BR_Requisitos"
-          é.quando.aplica: "IDS_BR_Aplica_OB_08"
+          é.quando.aplica: "Aplica_OB_08"
           bimbr.código: "RQ-4.13"
           bimbr.natureza: "C"
           bimbr.responsável: "[ PFL ]"
@@ -11935,7 +11935,7 @@ Ontologia:
         classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_BR_Requisitos"
-          é.quando.aplica: "IDS_BR_Aplica_MD1"
+          é.quando.aplica: "Aplica_MD1"
           bimbr.código: "RQ-4.14"
           bimbr.natureza: "C"
           bimbr.responsável: "[ PFL ]"
@@ -11949,7 +11949,7 @@ Ontologia:
         classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_BR_Requisitos"
-          é.quando.aplica: "IDS_BR_Aplica_MD2"
+          é.quando.aplica: "Aplica_MD2"
           bimbr.código: "RQ-4.15"
           bimbr.natureza: "C"
           bimbr.responsável: "[ PR ]"
@@ -11963,7 +11963,7 @@ Ontologia:
         classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_BR_Requisitos"
-          é.quando.aplica: "IDS_BR_Aplica_MD4"
+          é.quando.aplica: "Aplica_MD4"
           bimbr.código: "RQ-4.16"
           bimbr.natureza: "C"
           bimbr.responsável: "[ PR ]"
@@ -11977,7 +11977,7 @@ Ontologia:
         classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_BR_Requisitos"
-          é.quando.aplica: "IDS_BR_Aplica_Sempre"
+          é.quando.aplica: "Aplica_Sempre"
           bimbr.código: "RQ-4.17"
           bimbr.natureza: "F"
           bimbr.responsável: "[ PR ]"
@@ -11991,7 +11991,7 @@ Ontologia:
         classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_BR_Requisitos"
-          é.quando.aplica: "IDS_BR_Aplica_Sempre-A"
+          é.quando.aplica: "Aplica_Sempre-A"
           bimbr.código: "RQ-5.01"
           bimbr.natureza: "P"
           bimbr.responsável: "[ PR ]"
@@ -12005,7 +12005,7 @@ Ontologia:
         classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_BR_Requisitos"
-          é.quando.aplica: "IDS_BR_Aplica_Sempre"
+          é.quando.aplica: "Aplica_Sempre"
           bimbr.código: "RQ-5.02"
           bimbr.natureza: "F"
           bimbr.responsável: "[ PR ]"
@@ -12018,7 +12018,7 @@ Ontologia:
         classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_BR_Requisitos"
-          é.quando.aplica: "IDS_BR_Aplica_Sempre-A"
+          é.quando.aplica: "Aplica_Sempre-A"
           bimbr.código: "RQ-5.03"
           bimbr.natureza: "P"
           bimbr.responsável: "[ PR ]"
@@ -12032,7 +12032,7 @@ Ontologia:
         classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_BR_Requisitos"
-          é.quando.aplica: "IDS_BR_Aplica_Sempre"
+          é.quando.aplica: "Aplica_Sempre"
           bimbr.código: "RQ-5.04"
           bimbr.natureza: "F"
           bimbr.responsável: "[ PR ]"
@@ -12046,7 +12046,7 @@ Ontologia:
         classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_BR_Requisitos"
-          é.quando.aplica: "IDS_BR_Aplica_Sempre"
+          é.quando.aplica: "Aplica_Sempre"
           bimbr.código: "RQ-5.05"
           bimbr.natureza: "F"
           bimbr.responsável: "[ PR ]"
@@ -12060,7 +12060,7 @@ Ontologia:
         classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_BR_Requisitos"
-          é.quando.aplica: "IDS_BR_Aplica_Sempre-A"
+          é.quando.aplica: "Aplica_Sempre-A"
           bimbr.código: "RQ-6.01"
           bimbr.natureza: "P"
           bimbr.responsável: "[ PFL ]"
@@ -12074,7 +12074,7 @@ Ontologia:
         classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_BR_Requisitos"
-          é.quando.aplica: "IDS_BR_Aplica_Sempre"
+          é.quando.aplica: "Aplica_Sempre"
           bimbr.código: "RQ-6.02"
           bimbr.natureza: "F"
           bimbr.responsável: "[ PFL ]"
@@ -12088,7 +12088,7 @@ Ontologia:
         classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_BR_Requisitos"
-          é.quando.aplica: "IDS_BR_Aplica_Sempre-A"
+          é.quando.aplica: "Aplica_Sempre-A"
           bimbr.código: "RQ-6.03"
           bimbr.natureza: "P"
           bimbr.responsável: "[ PFL ]"
@@ -12102,7 +12102,7 @@ Ontologia:
         classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_BR_Requisitos"
-          é.quando.aplica: "IDS_BR_Aplica_Sempre"
+          é.quando.aplica: "Aplica_Sempre"
           bimbr.código: "RQ-6.04"
           bimbr.natureza: "F"
           bimbr.responsável: "[ PR ]"
@@ -12116,7 +12116,7 @@ Ontologia:
         classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_BR_Requisitos"
-          é.quando.aplica: "IDS_BR_Aplica_Sempre"
+          é.quando.aplica: "Aplica_Sempre"
           bimbr.código: "RQ-6.05"
           bimbr.natureza: "F"
           bimbr.responsável: "[ PFL ]"
@@ -12130,7 +12130,7 @@ Ontologia:
         classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_BR_Requisitos"
-          é.quando.aplica: "IDS_BR_Aplica_Sempre-A"
+          é.quando.aplica: "Aplica_Sempre-A"
           bimbr.código: "RQ-6.06"
           bimbr.natureza: "P"
           bimbr.responsável: "[ PFL ]"
@@ -12144,7 +12144,7 @@ Ontologia:
         classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_BR_Requisitos"
-          é.quando.aplica: "IDS_BR_Aplica_Sempre"
+          é.quando.aplica: "Aplica_Sempre"
           bimbr.código: "RQ-6.07"
           bimbr.natureza: "F"
           bimbr.responsável: "[ PFL ]"
@@ -12158,7 +12158,7 @@ Ontologia:
         classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_BR_Requisitos"
-          é.quando.aplica: "IDS_BR_Aplica_Sempre-A"
+          é.quando.aplica: "Aplica_Sempre-A"
           bimbr.código: "RQ-6.08"
           bimbr.natureza: "P"
           bimbr.responsável: "[ PFL ]"
@@ -12172,7 +12172,7 @@ Ontologia:
         classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_BR_Requisitos"
-          é.quando.aplica: "IDS_BR_Aplica_Sempre"
+          é.quando.aplica: "Aplica_Sempre"
           bimbr.código: "RQ-6.09"
           bimbr.natureza: "F"
           bimbr.responsável: "[ PFL ]"
@@ -12186,7 +12186,7 @@ Ontologia:
         classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_BR_Requisitos"
-          é.quando.aplica: "IDS_BR_Aplica_Sempre-A"
+          é.quando.aplica: "Aplica_Sempre-A"
           bimbr.código: "RQ-6.10"
           bimbr.natureza: "P"
           bimbr.responsável: "[ PFL ]"
@@ -12200,7 +12200,7 @@ Ontologia:
         classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_BR_Requisitos"
-          é.quando.aplica: "IDS_BR_Aplica_Sempre-A"
+          é.quando.aplica: "Aplica_Sempre-A"
           bimbr.código: "RQ-6.11"
           bimbr.natureza: "P"
           bimbr.responsável: "[ PFL ]"
@@ -12214,7 +12214,7 @@ Ontologia:
         classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_BR_Requisitos"
-          é.quando.aplica: "IDS_BR_Aplica_Sempre-A"
+          é.quando.aplica: "Aplica_Sempre-A"
           bimbr.código: "RQ-6.12"
           bimbr.natureza: "P"
           bimbr.responsável: "[ PFL ]"
@@ -12228,7 +12228,7 @@ Ontologia:
         classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_BR_Requisitos"
-          é.quando.aplica: "IDS_BR_Aplica_Sempre"
+          é.quando.aplica: "Aplica_Sempre"
           bimbr.código: "RQ-6.13"
           bimbr.natureza: "F"
           bimbr.responsável: "[ PFL ]"
@@ -12242,7 +12242,7 @@ Ontologia:
         classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_BR_Requisitos"
-          é.quando.aplica: "IDS_BR_Aplica_Sempre"
+          é.quando.aplica: "Aplica_Sempre"
           bimbr.código: "RQ-6.14"
           bimbr.natureza: "F"
           bimbr.responsável: "[ PFL ]"
@@ -12256,7 +12256,7 @@ Ontologia:
         classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_BR_Requisitos"
-          é.quando.aplica: "IDS_BR_Aplica_U_06-08-09-10"
+          é.quando.aplica: "Aplica_U_06-08-09-10"
           bimbr.código: "RQ-6.15"
           bimbr.natureza: "C"
           bimbr.responsável: "[ PFL ]"
@@ -12270,7 +12270,7 @@ Ontologia:
         classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_BR_Requisitos"
-          é.quando.aplica: "IDS_BR_Aplica_Sempre"
+          é.quando.aplica: "Aplica_Sempre"
           bimbr.código: "RQ-6.16"
           bimbr.natureza: "F"
           bimbr.responsável: "[ PR ]"
@@ -12284,7 +12284,7 @@ Ontologia:
         classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_BR_Requisitos"
-          é.quando.aplica: "IDS_BR_Aplica_Sempre-A"
+          é.quando.aplica: "Aplica_Sempre-A"
           bimbr.código: "RQ-6.17"
           bimbr.natureza: "P"
           bimbr.responsável: "[ PFL ]"
@@ -12298,7 +12298,7 @@ Ontologia:
         classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_BR_Requisitos"
-          é.quando.aplica: "IDS_BR_Aplica_Sempre-A"
+          é.quando.aplica: "Aplica_Sempre-A"
           bimbr.código: "RQ-6.18"
           bimbr.natureza: "P"
           bimbr.responsável: "[ PFL ]"
@@ -12312,7 +12312,7 @@ Ontologia:
         classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_BR_Requisitos"
-          é.quando.aplica: "IDS_BR_Aplica_Sempre-A"
+          é.quando.aplica: "Aplica_Sempre-A"
           bimbr.código: "RQ-6.19"
           bimbr.natureza: "P"
           bimbr.responsável: "[ PFL ]"
@@ -12326,7 +12326,7 @@ Ontologia:
         classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_BR_Requisitos"
-          é.quando.aplica: "IDS_BR_Aplica_Sempre"
+          é.quando.aplica: "Aplica_Sempre"
           bimbr.código: "RQ-6.20"
           bimbr.natureza: "F"
           bimbr.responsável: "[ PFL ]"
@@ -12340,7 +12340,7 @@ Ontologia:
         classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_BR_Requisitos"
-          é.quando.aplica: "IDS_BR_Aplica_Sempre"
+          é.quando.aplica: "Aplica_Sempre"
           bimbr.código: "RQ-6.21"
           bimbr.natureza: "F"
           bimbr.responsável: "[ PFL ]"
@@ -12354,7 +12354,7 @@ Ontologia:
         classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_BR_Requisitos"
-          é.quando.aplica: "IDS_BR_Aplica_Sempre-A"
+          é.quando.aplica: "Aplica_Sempre-A"
           bimbr.código: "RQ-7.01"
           bimbr.natureza: "P"
           bimbr.responsável: "[ PR ]"
@@ -12368,7 +12368,7 @@ Ontologia:
         classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_BR_Requisitos"
-          é.quando.aplica: "IDS_BR_Aplica_Sempre"
+          é.quando.aplica: "Aplica_Sempre"
           bimbr.código: "RQ-7.02"
           bimbr.natureza: "F"
           bimbr.responsável: "[ PR : PFL ]"
@@ -12382,7 +12382,7 @@ Ontologia:
         classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_BR_Requisitos"
-          é.quando.aplica: "IDS_BR_Aplica_Sempre"
+          é.quando.aplica: "Aplica_Sempre"
           bimbr.código: "RQ-7.03"
           bimbr.natureza: "F"
           bimbr.responsável: "[ PFL ]"
@@ -12396,7 +12396,7 @@ Ontologia:
         classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_BR_Requisitos"
-          é.quando.aplica: "IDS_BR_Aplica_Sempre"
+          é.quando.aplica: "Aplica_Sempre"
           bimbr.código: "RQ-7.04"
           bimbr.natureza: "F"
           bimbr.responsável: "[ PFL ]"
@@ -12410,7 +12410,7 @@ Ontologia:
         classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_BR_Requisitos"
-          é.quando.aplica: "IDS_BR_Aplica_Sempre"
+          é.quando.aplica: "Aplica_Sempre"
           bimbr.código: "RQ-7.05"
           bimbr.natureza: "F"
           bimbr.responsável: "[ PR ]"
@@ -12424,7 +12424,7 @@ Ontologia:
         classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_BR_Requisitos"
-          é.quando.aplica: "IDS_BR_Aplica_Sempre-A"
+          é.quando.aplica: "Aplica_Sempre-A"
           bimbr.código: "RQ-7.06"
           bimbr.natureza: "P"
           bimbr.responsável: "[ PR ]"
@@ -12438,7 +12438,7 @@ Ontologia:
         classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_BR_Requisitos"
-          é.quando.aplica: "IDS_BR_Aplica_Sempre"
+          é.quando.aplica: "Aplica_Sempre"
           bimbr.código: "RQ-7.07"
           bimbr.natureza: "F"
           bimbr.responsável: "[ PR ]"
@@ -12452,7 +12452,7 @@ Ontologia:
         classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_BR_Requisitos"
-          é.quando.aplica: "IDS_BR_Aplica_Sempre"
+          é.quando.aplica: "Aplica_Sempre"
           bimbr.código: "RQ-7.08"
           bimbr.natureza: "F"
           bimbr.responsável: "[ PFL ]"
@@ -12466,7 +12466,7 @@ Ontologia:
         classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_BR_Requisitos"
-          é.quando.aplica: "IDS_BR_Aplica_Sempre"
+          é.quando.aplica: "Aplica_Sempre"
           bimbr.código: "RQ-7.09"
           bimbr.natureza: "F"
           bimbr.responsável: "[ PFL ]"
@@ -12480,7 +12480,7 @@ Ontologia:
         classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_BR_Requisitos"
-          é.quando.aplica: "IDS_BR_Aplica_U_14"
+          é.quando.aplica: "Aplica_U_14"
           bimbr.código: "RQ-7.10"
           bimbr.natureza: "C"
           bimbr.responsável: "[ PFL ]"
@@ -12494,7 +12494,7 @@ Ontologia:
         classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_BR_Requisitos"
-          é.quando.aplica: "IDS_BR_Aplica_Sempre-A"
+          é.quando.aplica: "Aplica_Sempre-A"
           bimbr.código: "RQ-8.01"
           bimbr.natureza: "P"
           bimbr.responsável: "[ PR ]"
@@ -12508,7 +12508,7 @@ Ontologia:
         classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_BR_Requisitos"
-          é.quando.aplica: "IDS_BR_Aplica_Sempre"
+          é.quando.aplica: "Aplica_Sempre"
           bimbr.código: "RQ-8.02"
           bimbr.natureza: "F"
           bimbr.responsável: "[ PR ]"
@@ -12522,7 +12522,7 @@ Ontologia:
         classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_BR_Requisitos"
-          é.quando.aplica: "IDS_BR_Aplica_Sempre"
+          é.quando.aplica: "Aplica_Sempre"
           bimbr.código: "RQ-8.03"
           bimbr.natureza: "F"
           bimbr.responsável: "[ PR : PFL ]"
@@ -12536,7 +12536,7 @@ Ontologia:
         classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_BR_Requisitos"
-          é.quando.aplica: "IDS_BR_Aplica_Sempre-A"
+          é.quando.aplica: "Aplica_Sempre-A"
           bimbr.código: "RQ-8.04"
           bimbr.natureza: "P"
           bimbr.responsável: "[ PR ]"
@@ -12550,7 +12550,7 @@ Ontologia:
         classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_BR_Requisitos"
-          é.quando.aplica: "IDS_BR_Aplica_Sempre"
+          é.quando.aplica: "Aplica_Sempre"
           bimbr.código: "RQ-8.05"
           bimbr.natureza: "F"
           bimbr.responsável: "[ PR : PFL ]"
@@ -12564,7 +12564,7 @@ Ontologia:
         classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_BR_Requisitos"
-          é.quando.aplica: "IDS_BR_Aplica_Sempre-A"
+          é.quando.aplica: "Aplica_Sempre-A"
           bimbr.código: "RQ-8.06"
           bimbr.natureza: "P"
           bimbr.responsável: "[ PFL ]"
@@ -12578,7 +12578,7 @@ Ontologia:
         classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_BR_Requisitos"
-          é.quando.aplica: "IDS_BR_Aplica_Sempre"
+          é.quando.aplica: "Aplica_Sempre"
           bimbr.código: "RQ-8.07"
           bimbr.natureza: "F"
           bimbr.responsável: "[ PR ]"
@@ -12592,7 +12592,7 @@ Ontologia:
         classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_BR_Requisitos"
-          é.quando.aplica: "IDS_BR_Aplica_Sempre"
+          é.quando.aplica: "Aplica_Sempre"
           bimbr.código: "RQ-8.08"
           bimbr.natureza: "F"
           bimbr.responsável: "[ PR : PFL ]"
@@ -12606,7 +12606,7 @@ Ontologia:
         classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_BR_Requisitos"
-          é.quando.aplica: "IDS_BR_Aplica_Sempre"
+          é.quando.aplica: "Aplica_Sempre"
           bimbr.código: "RQ-8.09"
           bimbr.natureza: "F"
           bimbr.responsável: "[ PR : PFL ]"
@@ -12620,7 +12620,7 @@ Ontologia:
         classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_BR_Requisitos"
-          é.quando.aplica: "IDS_BR_Aplica_Sempre"
+          é.quando.aplica: "Aplica_Sempre"
           bimbr.código: "RQ-8.10"
           bimbr.natureza: "F"
           bimbr.responsável: "[ PR ]"
@@ -12634,7 +12634,7 @@ Ontologia:
         classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_BR_Requisitos"
-          é.quando.aplica: "IDS_BR_Aplica_Sempre"
+          é.quando.aplica: "Aplica_Sempre"
           bimbr.código: "RQ-8.11"
           bimbr.natureza: "F"
           bimbr.responsável: "[ PR : PFL ]"
@@ -12648,7 +12648,7 @@ Ontologia:
         classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_BR_Requisitos"
-          é.quando.aplica: "IDS_BR_Aplica_Sempre-A"
+          é.quando.aplica: "Aplica_Sempre-A"
           bimbr.código: "RQ-8.12"
           bimbr.natureza: "P"
           bimbr.responsável: "[ PR ]"
@@ -12662,7 +12662,7 @@ Ontologia:
         classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_BR_Requisitos"
-          é.quando.aplica: "IDS_BR_Aplica_Sempre"
+          é.quando.aplica: "Aplica_Sempre"
           bimbr.código: "RQ-8.13"
           bimbr.natureza: "F"
           bimbr.responsável: "[ PR : PFL ]"
@@ -12676,7 +12676,7 @@ Ontologia:
         classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_BR_Requisitos"
-          é.quando.aplica: "IDS_BR_Aplica_BEP"
+          é.quando.aplica: "Aplica_BEP"
           bimbr.código: "RQ-9.01"
           bimbr.natureza: "C"
           bimbr.responsável: "[ PFL ]"
@@ -12690,7 +12690,7 @@ Ontologia:
         classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_BR_Requisitos"
-          é.quando.aplica: "IDS_BR_Aplica_Sempre-A"
+          é.quando.aplica: "Aplica_Sempre-A"
           bimbr.código: "RQ-9.02"
           bimbr.natureza: "P"
           bimbr.responsável: "[ PFL ]"
@@ -12704,7 +12704,7 @@ Ontologia:
         classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_BR_Requisitos"
-          é.quando.aplica: "IDS_BR_Aplica_Sempre"
+          é.quando.aplica: "Aplica_Sempre"
           bimbr.código: "RQ-9.03"
           bimbr.natureza: "F"
           bimbr.responsável: "[ PFL ]"
@@ -12718,7 +12718,7 @@ Ontologia:
         classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_BR_Requisitos"
-          é.quando.aplica: "IDS_BR_Aplica_Sempre"
+          é.quando.aplica: "Aplica_Sempre"
           bimbr.código: "RQ-9.04"
           bimbr.natureza: "F"
           bimbr.responsável: "[ PR ]"
@@ -12732,7 +12732,7 @@ Ontologia:
         classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_BR_Requisitos"
-          é.quando.aplica: "IDS_BR_Aplica_Sempre"
+          é.quando.aplica: "Aplica_Sempre"
           bimbr.código: "RQ-9.05"
           bimbr.natureza: "F"
           bimbr.responsável: "[ PFL ]"
@@ -12746,7 +12746,7 @@ Ontologia:
         classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_BR_Requisitos"
-          é.quando.aplica: "IDS_BR_Aplica_Sempre"
+          é.quando.aplica: "Aplica_Sempre"
           bimbr.código: "RQ-9.06"
           bimbr.natureza: "F"
           bimbr.responsável: "[ PFL ]"
@@ -12760,7 +12760,7 @@ Ontologia:
         classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_BR_Requisitos"
-          é.quando.aplica: "IDS_BR_Aplica_CDE"
+          é.quando.aplica: "Aplica_CDE"
           bimbr.código: "RQ-9.07"
           bimbr.natureza: "C"
           bimbr.responsável: "[ PFL ]"
@@ -12774,7 +12774,7 @@ Ontologia:
         classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_BR_Requisitos"
-          é.quando.aplica: "IDS_BR_Aplica_Sempre"
+          é.quando.aplica: "Aplica_Sempre"
           bimbr.código: "RQ-9.08"
           bimbr.natureza: "F"
           bimbr.responsável: "[ PR ]"
@@ -12788,7 +12788,7 @@ Ontologia:
         classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_BR_Requisitos"
-          é.quando.aplica: "IDS_BR_Aplica_Sempre"
+          é.quando.aplica: "Aplica_Sempre"
           bimbr.código: "RQ-9.09"
           bimbr.natureza: "F"
           bimbr.responsável: "[ PFL ]"
@@ -12802,7 +12802,7 @@ Ontologia:
         classe: BIMBR.Requer
         Fatos:
           é.pertencente.a: "IDS_BR_Requisitos"
-          é.quando.aplica: "IDS_BR_Aplica_Sempre"
+          é.quando.aplica: "Aplica_Sempre"
           bimbr.código: "RQ-9.10"
           bimbr.natureza: "F"
           bimbr.responsável: "[ PFL : PR ]"
@@ -12812,196 +12812,196 @@ Ontologia:
           bimbr.requisito: "Os recursos fornecidos pela parte requerente e declarados verificados no Apêndice H (modelo de referência, bibliotecas com classificação e propriedades da contratação, modelos de documento) devem ser usados como fornecidos. A parte fornecedora líder comunica, na mobilização, inconsistência encontrada neles; a correção é da parte requerente e registrada em registro de decisão."
 
     - Indivíduo:
-        nome: IDS_BR_Aplica_BEP
+        nome: Aplica_BEP
         classe: BIMBR.Aplicar
         Fatos:
           é.pertencente.a: "IDS_BR_Aplicabilidade"
           quando.aplica: "[ Ficha exige BEP pré-contratual ]"
 
     - Indivíduo:
-        nome: IDS_BR_Aplica_CDE
+        nome: Aplica_CDE
         classe: BIMBR.Aplicar
         Fatos:
           é.pertencente.a: "IDS_BR_Aplicabilidade"
           quando.aplica: "[ CDE fornecido pela parte fornecedora líder ou treinamento exigido na ficha ]"
 
     - Indivíduo:
-        nome: IDS_BR_Aplica_GEO
+        nome: Aplica_GEO
         classe: BIMBR.Aplicar
         Fatos:
           é.pertencente.a: "IDS_BR_Aplicabilidade"
           quando.aplica: "[ Ficha admite registros de campo georreferenciados ]"
 
     - Indivíduo:
-        nome: IDS_BR_Aplica_MD1
+        nome: Aplica_MD1
         classe: BIMBR.Aplicar
         Fatos:
           é.pertencente.a: "IDS_BR_Aplicabilidade"
           quando.aplica: "[ Modificador MD-1 ]"
 
     - Indivíduo:
-        nome: IDS_BR_Aplica_MD2
+        nome: Aplica_MD2
         classe: BIMBR.Aplicar
         Fatos:
           é.pertencente.a: "IDS_BR_Aplicabilidade"
           quando.aplica: "[ Modificador MD-2 ]"
 
     - Indivíduo:
-        nome: IDS_BR_Aplica_MD3
+        nome: Aplica_MD3
         classe: BIMBR.Aplicar
         Fatos:
           é.pertencente.a: "IDS_BR_Aplicabilidade"
           quando.aplica: "[ Modificador MD-3 ]"
 
     - Indivíduo:
-        nome: IDS_BR_Aplica_MD3-T
+        nome: Aplica_MD3-T
         classe: BIMBR.Aplicar
         Fatos:
           é.pertencente.a: "IDS_BR_Aplicabilidade"
           quando.aplica: "[ Modificador MD-3 Recursos de transferência ]"
 
     - Indivíduo:
-        nome: IDS_BR_Aplica_MD4
+        nome: Aplica_MD4
         classe: BIMBR.Aplicar
         Fatos:
           é.pertencente.a: "IDS_BR_Aplicabilidade"
           quando.aplica: "[ Modificador MD-4 ]"
 
     - Indivíduo:
-        nome: IDS_BR_Aplica_MD4-Sem
+        nome: Aplica_MD4-Sem
         classe: BIMBR.Aplicar
         Fatos:
           é.pertencente.a: "IDS_BR_Aplicabilidade"
           quando.aplica: "[ MD-4 Sem Modificador ]"
 
     - Indivíduo:
-        nome: IDS_BR_Aplica_OB_01
+        nome: Aplica_OB_01
         classe: BIMBR.Aplicar
         Fatos:
           é.pertencente.a: "IDS_BR_Aplicabilidade"
           quando.aplica: "[ OB-1 ]"
 
     - Indivíduo:
-        nome: IDS_BR_Aplica_OB_03
+        nome: Aplica_OB_03
         classe: BIMBR.Aplicar
         Fatos:
           é.pertencente.a: "IDS_BR_Aplicabilidade"
           quando.aplica: "[ OB-3 ]"
 
     - Indivíduo:
-        nome: IDS_BR_Aplica_OB_03-04
+        nome: Aplica_OB_03-04
         classe: BIMBR.Aplicar
         Fatos:
           é.pertencente.a: "IDS_BR_Aplicabilidade"
           quando.aplica: "[ OB-3 : OB-4 modelos fornecidos ]"
 
     - Indivíduo:
-        nome: IDS_BR_Aplica_OB_05
+        nome: Aplica_OB_05
         classe: BIMBR.Aplicar
         Fatos:
           é.pertencente.a: "IDS_BR_Aplicabilidade"
           quando.aplica: "[ OB-5 ]"
 
     - Indivíduo:
-        nome: IDS_BR_Aplica_OB_06
+        nome: Aplica_OB_06
         classe: BIMBR.Aplicar
         Fatos:
           é.pertencente.a: "IDS_BR_Aplicabilidade"
           quando.aplica: "[ OB-6 ]"
 
     - Indivíduo:
-        nome: IDS_BR_Aplica_OB_07
+        nome: Aplica_OB_07
         classe: BIMBR.Aplicar
         Fatos:
           é.pertencente.a: "IDS_BR_Aplicabilidade"
           quando.aplica: "[ OB-7 ]"
 
     - Indivíduo:
-        nome: IDS_BR_Aplica_OB_08
+        nome: Aplica_OB_08
         classe: BIMBR.Aplicar
         Fatos:
           é.pertencente.a: "IDS_BR_Aplicabilidade"
           quando.aplica: "[ OB-8 ]"
 
     - Indivíduo:
-        nome: IDS_BR_Aplica_Sempre
+        nome: Aplica_Sempre
         classe: BIMBR.Aplicar
         Fatos:
           é.pertencente.a: "IDS_BR_Aplicabilidade"
           quando.aplica: "[ Sempre ]"
 
     - Indivíduo:
-        nome: IDS_BR_Aplica_Sempre-A
+        nome: Aplica_Sempre-A
         classe: BIMBR.Aplicar
         Fatos:
           é.pertencente.a: "IDS_BR_Aplicabilidade"
           quando.aplica: "[ Sempre - valor no Apêndice A ]"
 
     - Indivíduo:
-        nome: IDS_BR_Aplica_U_06
+        nome: Aplica_U_06
         classe: BIMBR.Aplicar
         Fatos:
           é.pertencente.a: "IDS_BR_Aplicabilidade"
           quando.aplica: "[ U-06 Selecionado ]"
 
     - Indivíduo:
-        nome: IDS_BR_Aplica_U_06-08-09-10
+        nome: Aplica_U_06-08-09-10
         classe: BIMBR.Aplicar
         Fatos:
           é.pertencente.a: "IDS_BR_Aplicabilidade"
           quando.aplica: "[ U-06 : U-08 : U-09 : U-10 ]"
 
     - Indivíduo:
-        nome: IDS_BR_Aplica_U_06-10
+        nome: Aplica_U_06-10
         classe: BIMBR.Aplicar
         Fatos:
           é.pertencente.a: "IDS_BR_Aplicabilidade"
           quando.aplica: "[ U-06 : U-10 Selecionados ]"
 
     - Indivíduo:
-        nome: IDS_BR_Aplica_U_06-F
+        nome: Aplica_U_06-F
         classe: BIMBR.Aplicar
         Fatos:
           é.pertencente.a: "IDS_BR_Aplicabilidade"
           quando.aplica: "[ U-06 Selecionado Apêndice F preenchido]"
 
     - Indivíduo:
-        nome: IDS_BR_Aplica_U_08
+        nome: Aplica_U_08
         classe: BIMBR.Aplicar
         Fatos:
           é.pertencente.a: "IDS_BR_Aplicabilidade"
           quando.aplica: "[ U-08 Selecionado ]"
 
     - Indivíduo:
-        nome: IDS_BR_Aplica_U_08-09
+        nome: Aplica_U_08-09
         classe: BIMBR.Aplicar
         Fatos:
           é.pertencente.a: "IDS_BR_Aplicabilidade"
           quando.aplica: "[ U-08 : U09 Selecionados ]"
 
     - Indivíduo:
-        nome: IDS_BR_Aplica_U_10
+        nome: Aplica_U_10
         classe: BIMBR.Aplicar
         Fatos:
           é.pertencente.a: "IDS_BR_Aplicabilidade"
           quando.aplica: "[ U-10 Selecionado ]"
 
     - Indivíduo:
-        nome: IDS_BR_Aplica_U_10a
+        nome: Aplica_U_10a
         classe: BIMBR.Aplicar
         Fatos:
           é.pertencente.a: "IDS_BR_Aplicabilidade"
           quando.aplica: "[ U-10 Selecionado-sem modificador MD-4 ]"
 
     - Indivíduo:
-        nome: IDS_BR_Aplica_U_11-F5-F6
+        nome: Aplica_U_11-F5-F6
         classe: BIMBR.Aplicar
         Fatos:
           é.pertencente.a: "IDS_BR_Aplicabilidade"
           quando.aplica: "[ U-11 : F5 : F6 abrangidas ]"
 
     - Indivíduo:
-        nome: IDS_BR_Aplica_U_14
+        nome: Aplica_U_14
         classe: BIMBR.Aplicar
         Fatos:
           é.pertencente.a: "IDS_BR_Aplicabilidade"
@@ -13012,120 +13012,120 @@ Ontologia:
         classe: BIMBR.Fase
         Fatos:
           é.pertencente.a: "IDS_BR_A"
-          é.antes.de: "F1"
           é.pertencente.a: "IDS_BR_Bloco_2"
           é.bimbr.eixo: "IDS_BR_Fase"
+          é.antes.de: "F1"
           bimbr.código: "A2.F0"
           bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 2"
-          descrição: "F0 Planejamento e condições existentes"
           como.registrar: "S ou N (seção 4.4; RQ-1.02)"
           bimbr.valor: "Colocar o valor do projeto"
+          descrição: "F0 Planejamento e condições existentes"
 
     - Indivíduo:
         nome: F1
         classe: BIMBR.Fase
         Fatos:
           é.pertencente.a: "IDS_BR_A"
-          é.antes.de: "F2"
           é.pertencente.a: "IDS_BR_Bloco_2"
           é.bimbr.eixo: "IDS_BR_Fase"
+          é.antes.de: "F2"
           bimbr.código: "A2.F1"
           bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 2"
-          descrição: "F1 Estudo preliminar"
           como.registrar: "S ou N (seção 4.4; RQ-1.02)"
           bimbr.valor: "Colocar o valor do projeto"
+          descrição: "F1 Estudo preliminar"
 
     - Indivíduo:
         nome: F2
         classe: BIMBR.Fase
         Fatos:
           é.pertencente.a: "IDS_BR_A"
-          é.antes.de: "F3"
           é.pertencente.a: "IDS_BR_Bloco_2"
           é.bimbr.eixo: "IDS_BR_Fase"
+          é.antes.de: "F3"
           bimbr.código: "A2.F2"
           bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 2"
-          descrição: "F2 Anteprojeto"
           como.registrar: "S ou N (seção 4.4; RQ-1.02)"
           bimbr.valor: "Colocar o valor do projeto"
+          descrição: "F2 Anteprojeto"
 
     - Indivíduo:
         nome: F3
         classe: BIMBR.Fase
         Fatos:
           é.pertencente.a: "IDS_BR_A"
-          é.antes.de: "F4"
           é.pertencente.a: "IDS_BR_Bloco_2"
           é.bimbr.eixo: "IDS_BR_Fase"
+          é.antes.de: "F4"
           bimbr.código: "A2.F3"
           bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 2"
-          descrição: "F3 Projeto básico"
           como.registrar: "S ou N (seção 4.4; RQ-1.02)"
           bimbr.valor: "Colocar o valor do projeto"
+          descrição: "F3 Projeto básico"
 
     - Indivíduo:
         nome: F4
         classe: BIMBR.Fase
         Fatos:
           é.pertencente.a: "IDS_BR_A"
-          é.antes.de: "F5"
           é.pertencente.a: "IDS_BR_Bloco_2"
           é.bimbr.eixo: "IDS_BR_Fase"
+          é.antes.de: "F5"
           bimbr.código: "A2.F4"
           bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 2"
-          descrição: "F4 Projeto executivo"
           como.registrar: "S ou N (seção 4.4; RQ-1.02)"
           bimbr.valor: "Colocar o valor do projeto"
+          descrição: "F4 Projeto executivo"
 
     - Indivíduo:
         nome: F5
         classe: BIMBR.Fase
         Fatos:
           é.pertencente.a: "IDS_BR_A"
-          é.antes.de: "F6"
           é.pertencente.a: "IDS_BR_Bloco_2"
           é.bimbr.eixo: "IDS_BR_Fase"
+          é.antes.de: "F6"
           bimbr.código: "A2.F5"
           bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 2"
-          descrição: "F5 Execução"
           como.registrar: "S ou N (seção 4.4; RQ-1.02)"
           bimbr.valor: "Colocar o valor do projeto"
+          descrição: "F5 Execução"
 
     - Indivíduo:
         nome: F6
         classe: BIMBR.Fase
         Fatos:
           é.pertencente.a: "IDS_BR_A"
-          é.antes.de: "F7"
           é.pertencente.a: "IDS_BR_Bloco_2"
           é.bimbr.eixo: "IDS_BR_Fase"
+          é.antes.de: "F7"
           bimbr.código: "A2.F6"
           bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 2"
-          descrição: "F6 Como construído e recebimento"
           como.registrar: "S ou N (seção 4.4; RQ-1.02)"
           bimbr.valor: "Colocar o valor do projeto"
+          descrição: "F6 Como construído e recebimento"
 
     - Indivíduo:
         nome: F7
         classe: BIMBR.Fase
         Fatos:
           é.pertencente.a: "IDS_BR_A"
-          é.depois.de: "F6"
           é.pertencente.a: "IDS_BR_Bloco_2"
           é.bimbr.eixo: "IDS_BR_Fase"
+          é.depois.de: "F6"
           bimbr.código: "A2.F7"
           bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 2"
-          descrição: "F7 Operação e manutenção"
           como.registrar: "S ou N (seção 4.4; RQ-1.02)"
           bimbr.valor: "Colocar o valor do projeto"
+          descrição: "F7 Operação e manutenção"
 
     - Indivíduo:
         nome: Projeto
@@ -13380,21 +13380,21 @@ Ontologia:
           descrição: "Luminária"
 
     - Indivíduo:
-        nome: AVAC_Equipo
+        nome: Avac_Equipo
         classe: BIMBR.Objeto
         Fatos:
           é.pertencente.a: "IDS_BR_C"
           descrição: "Equipamento de climatização"
 
     - Indivíduo:
-        nome: AVAC_Duto
+        nome: Avac_Duto
         classe: BIMBR.Objeto
         Fatos:
           é.pertencente.a: "IDS_BR_C"
           descrição: "Duto de ar"
 
     - Indivíduo:
-        nome: AVAC_Difusor
+        nome: Avac_Difusor
         classe: BIMBR.Objeto
         Fatos:
           é.pertencente.a: "IDS_BR_C"
