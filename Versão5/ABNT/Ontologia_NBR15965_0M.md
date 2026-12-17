@@ -2,13 +2,13 @@
 type: NBR15965_0M
 título: Arquivo de consulta do tema NBR15965_0M
 autor: Prof. José Luis Menegotto (UFRJ/POLI/DEG)
-data: 17/12/2026 10:35:01
+data: 17/12/2026 11:14:23
 ---
 ```yaml
 
 Ontologia:
   Informação:
-          DataHora: "17/12/2026 10:33:47"
+          DataHora: "17/12/2026 11:12:59"
           Projeto-Cidade: "Rio de Janeiro"
           Projeto-Endereço: "Athos da Silveira Ramos 149"
           Projeto-Prédio: "Centro de Tecnologia"
@@ -4392,6 +4392,7 @@ Ontologia:
           é.pertencente.a: "IDS_BR_Bloco_2"
           é.bimbr.eixo: "IDS_BR_Fase"
           é.antes.de: "F1"
+          é.primeira: "F0"
           bimbr.código: "A2.F0"
           bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 2"
@@ -4408,6 +4409,7 @@ Ontologia:
           é.pertencente.a: "IDS_BR_Bloco_2"
           é.bimbr.eixo: "IDS_BR_Fase"
           é.antes.de: "F2"
+          é.depois.de: "F0"
           bimbr.código: "A2.F1"
           bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 2"
@@ -4424,6 +4426,7 @@ Ontologia:
           é.pertencente.a: "IDS_BR_Bloco_2"
           é.bimbr.eixo: "IDS_BR_Fase"
           é.antes.de: "F3"
+          é.depois.de: "F1"
           bimbr.código: "A2.F2"
           bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 2"
@@ -4440,6 +4443,7 @@ Ontologia:
           é.pertencente.a: "IDS_BR_Bloco_2"
           é.bimbr.eixo: "IDS_BR_Fase"
           é.antes.de: "F4"
+          é.depois.de: "F2"
           bimbr.código: "A2.F3"
           bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 2"
@@ -4456,6 +4460,7 @@ Ontologia:
           é.pertencente.a: "IDS_BR_Bloco_2"
           é.bimbr.eixo: "IDS_BR_Fase"
           é.antes.de: "F5"
+          é.depois.de: "F3"
           bimbr.código: "A2.F4"
           bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 2"
@@ -4472,6 +4477,7 @@ Ontologia:
           é.pertencente.a: "IDS_BR_Bloco_2"
           é.bimbr.eixo: "IDS_BR_Fase"
           é.antes.de: "F6"
+          é.depois.de: "F4"
           bimbr.código: "A2.F5"
           bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 2"
@@ -4488,6 +4494,7 @@ Ontologia:
           é.pertencente.a: "IDS_BR_Bloco_2"
           é.bimbr.eixo: "IDS_BR_Fase"
           é.antes.de: "F7"
+          é.depois.de: "F5"
           bimbr.código: "A2.F6"
           bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 2"
@@ -4504,6 +4511,7 @@ Ontologia:
           é.pertencente.a: "IDS_BR_Bloco_2"
           é.bimbr.eixo: "IDS_BR_Fase"
           é.depois.de: "F6"
+          é.última: "F7"
           bimbr.código: "A2.F7"
           bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 2"
