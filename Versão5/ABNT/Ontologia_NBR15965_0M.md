@@ -2,13 +2,13 @@
 type: NBR15965_0M
 título: Arquivo de consulta do tema NBR15965_0M
 autor: Prof. José Luis Menegotto (UFRJ/POLI/DEG)
-data: 17/12/2026 9:59:01
+data: 17/12/2026 10:02:11
 ---
 ```yaml
 
 Ontologia:
   Informação:
-          DataHora: "17/12/2026 9:58:00"
+          DataHora: "17/12/2026 10:01:10"
           Projeto-Cidade: "Rio de Janeiro"
           Projeto-Endereço: "Athos da Silveira Ramos 149"
           Projeto-Prédio: "Centro de Tecnologia"
@@ -28,7 +28,7 @@ Ontologia:
         nome: G_Rio.Sirgas
         classe: Geo.CRS
         Fatos:
-          descrição: "Sistema (CRS) oficial adotado pelo Instituto Pereira Passos - IPP, Prefeitura do Rio e IBGE. Coordinate Reference System (CRS) ou Sistema de Referência de Coordenadas (SRC). Rio de Janeiro = EPSG:31983 - SIRGAS 2000 / UTM zone 23S"
+          descrição: "Sistema (CRS) oficial adotado pelo Instituto Pereira Passos - IPP, Prefeitura do Rio e IBGE. Coordinate Reference System (CRS) ou Sistema de Referência de Coordenadas (SRC). Rio de Janeiro = EPSG:31983 - SIRGAS 2000 / UTM zone 23S."
 
     - Indivíduo:
         nome: G_Rio.WGS84
@@ -41,108 +41,6 @@ Ontologia:
         classe: Geo.CRS
         Fatos:
           descrição: "Coordinate Reference System (CRS) ou Sistema de Referência de Coordenadas (SRC). Rio de Janeiro = EPSG:4326 - WGS 84 / Pseudo-Mercator (Usado em Google Maps, OpenStreetMap e mapas web)."
-
-    - Indivíduo:
-        nome: IDS_NACIONAL
-        classe: BIMBR.Especificações
-        Fatos:
-          descrição: "Conteiner principal da Especificação mínima de requisitos BIM para administração publica."
-
-    - Indivíduo:
-        nome: NAT_F
-        classe: BIMBR.Glossário
-        Fatos:
-          sigla: "F"
-          significado: "Define que é Fixo."
-          descrição: "Definição do dicionário de siglas para o Anexo IDS BIM Nacional."
-
-    - Indivíduo:
-        nome: NAT_P
-        classe: BIMBR.Glossário
-        Fatos:
-          sigla: "P"
-          significado: "Define que é Parametrizável."
-          descrição: "Definição do dicionário de siglas para o Anexo IDS BIM Nacional."
-
-    - Indivíduo:
-        nome: NAT_C
-        classe: BIMBR.Glossário
-        Fatos:
-          sigla: "C"
-          significado: "Define que é Condicional."
-          descrição: "Definição do dicionário de siglas para o Anexo IDS BIM Nacional."
-
-    - Indivíduo:
-        nome: VER_A
-        classe: BIMBR.Glossário
-        Fatos:
-          sigla: "A"
-          significado: "Define que a verificação é Automatizada."
-          descrição: "Definição do dicionário de siglas para o Anexo IDS BIM Nacional."
-
-    - Indivíduo:
-        nome: VER_G
-        classe: BIMBR.Glossário
-        Fatos:
-          sigla: "G"
-          significado: "Define que a verificação é Geométrica e de coordenação."
-          descrição: "Definição do dicionário de siglas para o Anexo IDS BIM Nacional."
-
-    - Indivíduo:
-        nome: VER_T
-        classe: BIMBR.Glossário
-        Fatos:
-          sigla: "T"
-          significado: "Define que a verificação é Técnica e documental."
-          descrição: "Definição do dicionário de siglas para o Anexo IDS BIM Nacional."
-
-    - Indivíduo:
-        nome: VER_NA
-        classe: BIMBR.Glossário
-        Fatos:
-          sigla: "Na"
-          significado: "Define que a verificação é Não se aplica."
-          descrição: "Definição do dicionário de siglas para o Anexo IDS BIM Nacional."
-
-    - Indivíduo:
-        nome: RES_PR
-        classe: BIMBR.Glossário
-        Fatos:
-          sigla: "PR"
-          significado: "Define que o responsável é a Parte requerente."
-          descrição: "Definição do dicionário de siglas para o Anexo IDS BIM Nacional."
-
-    - Indivíduo:
-        nome: RES_PFL
-        classe: BIMBR.Glossário
-        Fatos:
-          sigla: "PFL"
-          significado: "Define que o responsável é a Parte Fornecedora Líder."
-          descrição: "Definição do dicionário de siglas para o Anexo IDS BIM Nacional."
-
-    - Indivíduo:
-        nome: RES_GP
-        classe: BIMBR.Glossário
-        Fatos:
-          sigla: "GP"
-          significado: "Define que o responsável é o Gestor do Programa."
-          descrição: "Definição do dicionário de siglas para o Anexo IDS BIM Nacional."
-
-    - Indivíduo:
-        nome: RES_MA
-        classe: BIMBR.Glossário
-        Fatos:
-          sigla: "MA"
-          significado: "Define que o responsável é a Mandatária ou Agente financeiro."
-          descrição: "Definição do dicionário de siglas para o Anexo IDS BIM Nacional."
-
-    - Indivíduo:
-        nome: RES_AP
-        classe: BIMBR.Glossário
-        Fatos:
-          sigla: "AP"
-          significado: "Define que o responsável é do Apoio Técnico ou Gerenciadora (ver E34seção 4.1)."
-          descrição: "Definição do dicionário de siglas para o Anexo IDS BIM Nacional."
 
     - Indivíduo:
         nome: NBR15965
