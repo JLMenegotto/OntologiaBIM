@@ -14,7 +14,7 @@ Ontology:  <https://github.com/JLMenegotto/RepoOnto#Geral>
 	Annotations: bim:Info "RaizProp: BIMProp"@pt
 	Annotations: bim:Info "RaizData: BIMData"@pt
 	Annotations: bim:Info "URI: https://github.com/JLMenegotto/RepoOnto#"@pt
-	Annotations: bim:Info "DataHora: 17/12/2026 10:33:47"@pt
+	Annotations: bim:Info "DataHora: 17/12/2026 11:12:59"@pt
 	Annotations: bim:Projeto "Projeto-Cidade: Rio de Janeiro"@pt
 	Annotations: bim:Projeto "Projeto-Endereço: Athos da Silveira Ramos 149"@pt
 	Annotations: bim:Projeto "Projeto-Prédio: Centro de Tecnologia"@pt
@@ -59,7 +59,7 @@ Ontology:  <https://github.com/JLMenegotto/RepoOnto#Geral>
 	Annotations: bim:Norma "Norma-Explicação: Formaliza a Norma brasileira NBR15965 no domínio do Sistema de classificação ABNT da construção."@pt
 	Annotations: bim:Norma "Norma-Explicación: Formaliza el NBR15965 Estándar Brasileño en el ámbito del sistema de clasificación ABNT para la construcción."@es
 	Annotations: bim:Norma "Norma-Explanation: Formalizes the Brazilian Standard NBR15965 in the field of the ABNT classification system for construction."@en
-	Annotations: bim:Norma "Norma-DataHora: 17/12/2026 10:33:47"@pt
+	Annotations: bim:Norma "Norma-DataHora: 17/12/2026 11:13:00"@pt
 
 Datatype:  xsd:string
 Datatype:  xsd:decimal
@@ -5236,6 +5236,7 @@ Individual: bim:F0
 	Facts: bim:é.pertencente.a bim:IDS_BR_Bloco_2
 	Facts: bim:é.bimbr.eixo bim:IDS_BR_Fase
 	Facts: bim:é.antes.de bim:F1
+	Facts: bim:é.primeira bim:F0
 	Facts: bim:bimbr.código "A2.F0"
 	Facts: bim:bimbr.apêndice "Anexo A"
 	Facts: bim:bimbr.ficha.bloco "Bloco 2"
@@ -5250,6 +5251,7 @@ Individual: bim:F1
 	Facts: bim:é.pertencente.a bim:IDS_BR_Bloco_2
 	Facts: bim:é.bimbr.eixo bim:IDS_BR_Fase
 	Facts: bim:é.antes.de bim:F2
+	Facts: bim:é.depois.de bim:F0
 	Facts: bim:bimbr.código "A2.F1"
 	Facts: bim:bimbr.apêndice "Anexo A"
 	Facts: bim:bimbr.ficha.bloco "Bloco 2"
@@ -5264,6 +5266,7 @@ Individual: bim:F2
 	Facts: bim:é.pertencente.a bim:IDS_BR_Bloco_2
 	Facts: bim:é.bimbr.eixo bim:IDS_BR_Fase
 	Facts: bim:é.antes.de bim:F3
+	Facts: bim:é.depois.de bim:F1
 	Facts: bim:bimbr.código "A2.F2"
 	Facts: bim:bimbr.apêndice "Anexo A"
 	Facts: bim:bimbr.ficha.bloco "Bloco 2"
@@ -5278,6 +5281,7 @@ Individual: bim:F3
 	Facts: bim:é.pertencente.a bim:IDS_BR_Bloco_2
 	Facts: bim:é.bimbr.eixo bim:IDS_BR_Fase
 	Facts: bim:é.antes.de bim:F4
+	Facts: bim:é.depois.de bim:F2
 	Facts: bim:bimbr.código "A2.F3"
 	Facts: bim:bimbr.apêndice "Anexo A"
 	Facts: bim:bimbr.ficha.bloco "Bloco 2"
@@ -5292,6 +5296,7 @@ Individual: bim:F4
 	Facts: bim:é.pertencente.a bim:IDS_BR_Bloco_2
 	Facts: bim:é.bimbr.eixo bim:IDS_BR_Fase
 	Facts: bim:é.antes.de bim:F5
+	Facts: bim:é.depois.de bim:F3
 	Facts: bim:bimbr.código "A2.F4"
 	Facts: bim:bimbr.apêndice "Anexo A"
 	Facts: bim:bimbr.ficha.bloco "Bloco 2"
@@ -5306,6 +5311,7 @@ Individual: bim:F5
 	Facts: bim:é.pertencente.a bim:IDS_BR_Bloco_2
 	Facts: bim:é.bimbr.eixo bim:IDS_BR_Fase
 	Facts: bim:é.antes.de bim:F6
+	Facts: bim:é.depois.de bim:F4
 	Facts: bim:bimbr.código "A2.F5"
 	Facts: bim:bimbr.apêndice "Anexo A"
 	Facts: bim:bimbr.ficha.bloco "Bloco 2"
@@ -5320,6 +5326,7 @@ Individual: bim:F6
 	Facts: bim:é.pertencente.a bim:IDS_BR_Bloco_2
 	Facts: bim:é.bimbr.eixo bim:IDS_BR_Fase
 	Facts: bim:é.antes.de bim:F7
+	Facts: bim:é.depois.de bim:F5
 	Facts: bim:bimbr.código "A2.F6"
 	Facts: bim:bimbr.apêndice "Anexo A"
 	Facts: bim:bimbr.ficha.bloco "Bloco 2"
@@ -5334,6 +5341,7 @@ Individual: bim:F7
 	Facts: bim:é.pertencente.a bim:IDS_BR_Bloco_2
 	Facts: bim:é.bimbr.eixo bim:IDS_BR_Fase
 	Facts: bim:é.depois.de bim:F6
+	Facts: bim:é.última bim:F7
 	Facts: bim:bimbr.código "A2.F7"
 	Facts: bim:bimbr.apêndice "Anexo A"
 	Facts: bim:bimbr.ficha.bloco "Bloco 2"
@@ -96481,6 +96489,134 @@ DataProperty: bim:monitoramento.trimestral
 	Annotations: bim:Definición "Declara que es un documento o elemento que describe el seguimiento temporal trimestral de una situación."@es
 	Annotations: bim:Definition "Declare that it is a document or element that describes the quarterly temporal monitoring of a situation."@en
 
+ObjectProperty: bim:p.temporalizar
+	SubPropertyOf: bim:BIMProp
+
+
+
+ObjectProperty: bim:é.primeira
+	SubPropertyOf: bim:p.temporalizar
+	domain: bim:BIM
+	Annotations: bim:Info "Propriedade destinada a temporalizar: é.primeira"@pt
+	Annotations: bim:Chave "d.temporalizar.130"
+	Annotations: bim:Ação "Ação de temporalizar"@pt
+	Annotations: bim:Definição "Declara um elemento como a primeira / primeiro de uma série de eventos ou posições."@pt
+	Annotations: bim:Definición "Declara un elemento como el primero/primero de una serie de eventos o posiciones."@es
+	Annotations: bim:Definition "Declare an item as the first/first in a series of events or positions."@en
+	InverseOf: bim:é.última
+	EquivalentTo: bim:é.primeiro
+
+DataProperty: bim:d.temporalizar
+	SubPropertyOf: bim:BIMData
+
+
+
+DataProperty: bim:primeira
+	SubPropertyOf: bim:d.temporalizar
+	range: rdfs:Literal or xsd:string
+	Annotations: bim:Info "Dado para temporalizar: primeira -- Formatado como (rdfs:Literal or xsd:string)"@pt
+	Annotations: bim:Chave "d.temporalizar.130"
+	Annotations: bim:Ação "Ação de temporalizar"@pt
+	Annotations: bim:Definição "Declara um elemento como a primeira / primeiro de uma série de eventos ou posições."@pt
+	Annotations: bim:Definición "Declara un elemento como el primero/primero de una serie de eventos o posiciones."@es
+	Annotations: bim:Definition "Declare an item as the first/first in a series of events or positions."@en
+
+ObjectProperty: bim:p.temporalizar
+	SubPropertyOf: bim:BIMProp
+
+
+
+ObjectProperty: bim:é.primeiro
+	SubPropertyOf: bim:p.temporalizar
+	domain: bim:BIM
+	Annotations: bim:Info "Propriedade destinada a temporalizar: é.primeiro"@pt
+	Annotations: bim:Chave "d.temporalizar.131"
+	Annotations: bim:Ação "Ação de temporalizar"@pt
+	Annotations: bim:Definição "Declara um elemento como a primeira / primeiro de uma série de eventos ou posições."@pt
+	Annotations: bim:Definición "Declara un elemento como el primero/primero de una serie de eventos o posiciones."@es
+	Annotations: bim:Definition "Declare an item as the first/first in a series of events or positions."@en
+	InverseOf: bim:é.último
+	EquivalentTo: bim:é.primeira
+
+DataProperty: bim:d.temporalizar
+	SubPropertyOf: bim:BIMData
+
+
+
+DataProperty: bim:primeiro
+	SubPropertyOf: bim:d.temporalizar
+	range: rdfs:Literal or xsd:string
+	Annotations: bim:Info "Dado para temporalizar: primeiro -- Formatado como (rdfs:Literal or xsd:string)"@pt
+	Annotations: bim:Chave "d.temporalizar.131"
+	Annotations: bim:Ação "Ação de temporalizar"@pt
+	Annotations: bim:Definição "Declara um elemento como a primeira / primeiro de uma série de eventos ou posições."@pt
+	Annotations: bim:Definición "Declara un elemento como el primero/primero de una serie de eventos o posiciones."@es
+	Annotations: bim:Definition "Declare an item as the first/first in a series of events or positions."@en
+
+ObjectProperty: bim:p.temporalizar
+	SubPropertyOf: bim:BIMProp
+
+
+
+ObjectProperty: bim:é.última
+	SubPropertyOf: bim:p.temporalizar
+	domain: bim:BIM
+	Annotations: bim:Info "Propriedade destinada a temporalizar: é.última"@pt
+	Annotations: bim:Chave "d.temporalizar.132"
+	Annotations: bim:Ação "Ação de temporalizar"@pt
+	Annotations: bim:Definição "Declara um elemento como a última / último de uma série de eventos ou posições."@pt
+	Annotations: bim:Definición "Declara un elemento como el último / último en una serie de eventos o posiciones."@es
+	Annotations: bim:Definition "Declare an item as the last / last in a series of events or positions."@en
+	InverseOf: bim:é.primeira
+	EquivalentTo: bim:é.último
+
+DataProperty: bim:d.temporalizar
+	SubPropertyOf: bim:BIMData
+
+
+
+DataProperty: bim:última
+	SubPropertyOf: bim:d.temporalizar
+	range: rdfs:Literal or xsd:string
+	Annotations: bim:Info "Dado para temporalizar: última -- Formatado como (rdfs:Literal or xsd:string)"@pt
+	Annotations: bim:Chave "d.temporalizar.132"
+	Annotations: bim:Ação "Ação de temporalizar"@pt
+	Annotations: bim:Definição "Declara um elemento como a última / último de uma série de eventos ou posições."@pt
+	Annotations: bim:Definición "Declara un elemento como el último / último en una serie de eventos o posiciones."@es
+	Annotations: bim:Definition "Declare an item as the last / last in a series of events or positions."@en
+
+ObjectProperty: bim:p.temporalizar
+	SubPropertyOf: bim:BIMProp
+
+
+
+ObjectProperty: bim:é.último
+	SubPropertyOf: bim:p.temporalizar
+	domain: bim:BIM
+	Annotations: bim:Info "Propriedade destinada a temporalizar: é.último"@pt
+	Annotations: bim:Chave "d.temporalizar.133"
+	Annotations: bim:Ação "Ação de temporalizar"@pt
+	Annotations: bim:Definição "Declara um elemento como a última / último de uma série de eventos ou posições."@pt
+	Annotations: bim:Definición "Declara un elemento como el último / último en una serie de eventos o posiciones."@es
+	Annotations: bim:Definition "Declare an item as the last / last in a series of events or positions."@en
+	InverseOf: bim:é.primeiro
+	EquivalentTo: bim:é.última
+
+DataProperty: bim:d.temporalizar
+	SubPropertyOf: bim:BIMData
+
+
+
+DataProperty: bim:último
+	SubPropertyOf: bim:d.temporalizar
+	range: rdfs:Literal or xsd:string
+	Annotations: bim:Info "Dado para temporalizar: último -- Formatado como (rdfs:Literal or xsd:string)"@pt
+	Annotations: bim:Chave "d.temporalizar.133"
+	Annotations: bim:Ação "Ação de temporalizar"@pt
+	Annotations: bim:Definição "Declara um elemento como a última / último de uma série de eventos ou posições."@pt
+	Annotations: bim:Definición "Declara un elemento como el último / último en una serie de eventos o posiciones."@es
+	Annotations: bim:Definition "Declare an item as the last / last in a series of events or positions."@en
+
 ObjectProperty: bim:p.ter
 	SubPropertyOf: bim:BIMProp
 
@@ -100243,5 +100379,5 @@ DataProperty: bim:zona.pública
 
 #################################################################
 ##  Fim da Ontologia NBR15965_0M
-##  Criada em 17/12/2026 10:34:09
+##  Criada em 17/12/2026 11:13:22
 #################################################################
