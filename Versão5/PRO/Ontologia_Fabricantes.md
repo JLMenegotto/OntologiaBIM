@@ -2,13 +2,13 @@
 type: Fabricantes
 título: Arquivo de consulta do tema Fabricantes
 autor: Prof. José Luis Menegotto (UFRJ/POLI/DEG)
-data: 17/12/2026 11:48:22
+data: 17/12/2026 15:01:28
 ---
 ```yaml
 
 Ontologia:
   Informação:
-          DataHora: "17/12/2026 11:39:05"
+          DataHora: "17/12/2026 14:56:49"
           Projeto-Cidade: "Rio de Janeiro"
           Projeto-Endereço: "Athos da Silveira Ramos 149"
           Projeto-Prédio: "Centro de Tecnologia"
