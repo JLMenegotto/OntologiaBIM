@@ -1,7 +1,7 @@
 
 Ontologia:
   Informação:
-          DataHora: "17/12/2026 9:08:35"
+          DataHora: "17/12/2026 9:51:50"
           Projeto-Cidade: "Rio de Janeiro"
           Projeto-Endereço: "Athos da Silveira Ramos 149"
           Projeto-Prédio: "Centro de Tecnologia"
@@ -90,7 +90,7 @@ Ontologia:
           descrição: "Definição do dicionário de siglas para o Anexo IDS BIM Nacional."
 
     - Indivíduo:
-        nome: VER_—
+        nome: VER_NA
         classe: BIMBR.Glossário
         Fatos:
           sigla: "—"
@@ -353,46 +353,70 @@ Ontologia:
           descrição: "Conteiner dos requisitos catalogadas para requisitos BIM na administração publica."
 
     - Indivíduo:
-        nome: Edital_001_Antes
+        nome: Edital_Antes
         classe: BIMBR.Edital
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
-          código: "ED-01012X"
           descrição: "Edital utilizado como exemplo para a formualção do IDS. Indica a Fase previa do edital (preparação, decisões de participação, etc)."
 
     - Indivíduo:
-        nome: Edital_001_F1
+        nome: Edital_Antes_Assin
         classe: BIMBR.Edital
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
-          código: "ED-01012X"
+          descrição: "Edital utilizado como exemplo para a formualção do IDS. Indica a Fase previa do edital (preparação, decisões de participação, etc)."
+
+    - Indivíduo:
+        nome: Edital_Antes_EAP
+        classe: BIMBR.Edital
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
           descrição: "Edital utilizado como exemplo para a formualção do IDS. Indica a Fase 1 do edital."
 
     - Indivíduo:
-        nome: Edital_001_EAP
+        nome: Edital_Antes_Trans
         classe: BIMBR.Edital
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
-          código: "ED-01012X"
           descrição: "Edital utilizado como exemplo para a formualção do IDS. Indica a Fase EAP do edital."
 
     - Indivíduo:
-        nome: Edital_001_Finalizado
+        nome: Edital_Antes_Cont
         classe: BIMBR.Edital
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
-          código: "ED-01012X"
           descrição: "Edital utilizado como exemplo para a formualção do IDS. Indica que o edital foi finalizado."
 
     - Indivíduo:
-        nome: IDS_BR_Ativo
+        nome: Edital_Após_Assin
+        classe: BIMBR.Edital
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Edital utilizado como exemplo para a formualção do IDS. Indica a Fase previa do edital (preparação, decisões de participação, etc)."
+
+    - Indivíduo:
+        nome: Edital_Em_EAP
+        classe: BIMBR.Edital
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Edital utilizado como exemplo para a formualção do IDS. Indica a Fase EAP do edital."
+
+    - Indivíduo:
+        nome: Edital_Finalizado
+        classe: BIMBR.Edital
+        Fatos:
+          é.pertencente.a: "IDS_NACIONAL"
+          descrição: "Edital utilizado como exemplo para a formualção do IDS. Indica que o edital foi finalizado."
+
+    - Indivíduo:
+        nome: IDS_BR_ATIVO
         classe: BIMBR.Ativo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           descrição: "Indivíduo que indica que É Ativo de acordo ao Anexo BIM BR."
 
     - Indivíduo:
-        nome: IDS_BR_Não_Ativo
+        nome: IDS_BR_NAOATIVO
         classe: BIMBR.Ativo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -404,10 +428,10 @@ Ontologia:
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_Anexos"
-          é.quando.preencher: "Edital_001_Antes"
+          é.quando.preencher: "Edital_Antes"
+          quando.preencher: "Preencher antes do Edital."
           usado.para: "Declarar a identificação dos objetos, circunstâncias, fases, usos e todos os campos codificados. É o que ativa o resto da planilha."
           quem.preenche: "Parte requerente; no repasse, o gestor do programa pode entregá-la pronta"
-          quando.preencher: "Antes do edital."
           descrição: "Ficha A de aplicabilidade - Identificação, objeto, circunstâncias, fases, usos e todos os campos codificados. É o que ativa o resto."
 
     - Indivíduo:
@@ -416,10 +440,10 @@ Ontologia:
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_Anexos"
-          é.quando.preencher: "Edital_001_Antes"
+          é.quando.preencher: "Edital_Antes"
+          quando.preencher: "Preencher antes do Edital."
           usado.para: "Declarar cada uso selecionado: decisão apoiada, resultado, marco, evidência."
           quem.preenche: "Parte requerente"
-          quando.preencher: "Antes do edital."
           descrição: "Anexo B de Requisitos e usos. Para cada uso selecionado: decisão apoiada, resultado, marco, evidência."
 
     - Indivíduo:
@@ -428,10 +452,10 @@ Ontologia:
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_Anexos"
-          é.quando.preencher: "Edital_001_Antes"
-          usado.para: "Que o órgão complete a ficha de requisitos (que preenche só ampliando)."
+          é.quando.preencher: "Edital_Antes"
+          quando.preencher: "Preencher antes do Edital."
+          usado.para: "Completar a ficha de requisitos por parte do órgão (que preenche só ampliando)."
           quem.preenche: "Padrão nacional; o órgão pode ampliar"
-          quando.preencher: "Antes do edital."
           descrição: "Anexo C com a Tabela Nacional de Informação (planilha própria). O que cada objeto do modelo deve conter em cada fase. O órgão só amplia."
 
     - Indivíduo:
@@ -440,10 +464,10 @@ Ontologia:
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_Anexos"
-          é.quando.preencher: "Edital_001_Antes"
+          é.quando.preencher: "Edital_Antes_Assin"
+          quando.preencher: "Preencher a base antes do Edital - Detalhe após a assinatura."
           usado.para: "Declarar marcos, contêineres, formatos, responsáveis."
           quem.preenche: "Órgão fixa os marcos; a fornecedora detalha na mobilização"
-          quando.preencher: "Base antes do edital; detalhe após a assinatura."
           descrição: "Anexo D com o Plano de entregas - Marcos, contêineres, formatos, responsáveis."
 
     - Indivíduo:
@@ -452,10 +476,10 @@ Ontologia:
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_Anexos"
-          é.quando.preencher: "Edital_001_F1"
+          é.quando.preencher: "Edital_Após_Assin"
+          quando.preencher: "Preencher após a assinatura - Pré-contratual somente se a ficha exigir."
           usado.para: "Declarar como a fornecedora líder vai atender ao Anexo. A aba E é a lista de conferência do órgão."
           quem.preenche: "Parte fornecedora líder elabora; o órgão confere na aba E e aprova"
-          quando.preencher: "Após a assinatura (pré-contratual só se a ficha exigir)."
           descrição: "Anexo E de Como a fornecedora líder vai atender ao Anexo. A aba E é a lista de conferência do órgão."
 
     - Indivíduo:
@@ -464,10 +488,10 @@ Ontologia:
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_Anexos"
-          é.quando.preencher: "Edital_001_EAP"
+          é.quando.preencher: "Edital_Antes_EAP"
+          quando.preencher: "Preencher antes do edital o EAP e a medição. Restante antes da extração."
           usado.para: "Declarar o EAP, seleção dos elementos, extração, composição, trilha de medição."
           quem.preenche: "Parte requerente fixa a EAP e a medição; a fornecedora líder completa a seleção dos elementos e a regra de extração"
-          quando.preencher: "EAP e medição antes do edital; o restante antes da extração."
           descrição: "Anexo F Rastreabilidade orçamentária - EAP, seleção dos elementos, extração, composição, trilha de medição."
 
     - Indivíduo:
@@ -476,10 +500,10 @@ Ontologia:
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_Anexos"
-          é.quando.preencher: "Edital_001_Antes"
+          é.quando.preencher: "Edital_Antes"
+          quando.preencher: "Preencher antes do edital (padrão nacional pré-preenchido)."
           usado.para: "Declarar os métodos, as tolerâncias, as evidências e a gravidade de cada verificação."
           quem.preenche: "Parte requerente fixa; a fornecedora autoverifica"
-          quando.preencher: "Antes do edital (padrão nacional pré-preenchido)."
           descrição: "Anexo G Verificação e aceite -  Método, tolerância, evidência e gravidade de cada verificação."
 
     - Indivíduo:
@@ -488,10 +512,10 @@ Ontologia:
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_Anexos"
-          é.quando.preencher: "Edital_001_Antes"
+          é.quando.preencher: "Edital_Antes"
+          quando.preencher: "Preencher antes do Edital."
           usado.para: "Declarar os modelos, levantamentos, bibliotecas e documentos que o órgão entrega."
           quem.preenche: "Parte requerente"
-          quando.preencher: "Antes do edital."
           descrição: "Anexo H com Recursos fornecidos - Modelos, levantamentos, bibliotecas e documentos que o órgão entrega."
 
     - Indivíduo:
@@ -500,10 +524,10 @@ Ontologia:
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_Anexos"
-          é.quando.preencher: "Edital_001_Antes"
+          é.quando.preencher: "Edital_Antes_Trans"
+          quando.preencher: "Preencher antes do edital se houver transição para a operação."
           usado.para: "Declarar dados e documentos para a operação, sistema de destino, responsável pela atualização."
           quem.preenche: "Operação/manutenção define; a fornecedora entrega"
-          quando.preencher: "Antes do edital, se houver transição para a operação."
           descrição: "Anexo I com Informação do ativo - Dados e documentos para a operação, sistema de destino, responsável pela atualização."
 
     - Indivíduo:
@@ -512,10 +536,10 @@ Ontologia:
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_Anexos"
-          é.quando.preencher: "Edital_001_Antes"
+          é.quando.preencher: "Edital_Antes_Cont"
+          quando.preencher: "Preencher antes do edital iniciar. Manter durante o contrato."
           usado.para: "Declarar cada decisão que altera prazo, escopo ou conteúdo da informação."
           quem.preenche: "Quem decide"
-          quando.preencher: "Iniciado antes do edital. Mantido durante o contrato."
           descrição: "Anexo J com Registro de decisões - Decisões que alteram prazo, escopo ou conteúdo da informação."
 
     - Indivíduo:
@@ -524,8 +548,8 @@ Ontologia:
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_A"
-          bimbr.eixo: "Modificador"
           bimbr.ficha.bloco: "Bloco 1 — Identificação (reaproveitar o que o Termo de Referência e, no repasse, o Transferegov/ObrasGov já registram)"
+          bimbr.eixo: "Modificador"
           como.registrar: "S ou N (seção 4.3)"
           bimbr.valor: "Colocar o valor do projeto"
           descrição: "MD-2 Lotes ou contratos simultâneos"
@@ -536,8 +560,8 @@ Ontologia:
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_A"
-          bimbr.eixo: "Modificador"
           bimbr.ficha.bloco: "Bloco 2 — Caracterização da contratação (eixos de aplicação: objeto, modificadores, fases, usos)."
+          bimbr.eixo: "Modificador"
           como.registrar: "S ou N (seção 4.3)"
           bimbr.valor: "Colocar o valor do projeto"
           descrição: "MD-3 Financiador, gestor do programa ou mandatária (repasse)"
@@ -548,8 +572,8 @@ Ontologia:
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_A"
-          bimbr.eixo: "Modificador"
           bimbr.ficha.bloco: "Bloco 3 — Parâmetros técnicos da contratação (valores padrão nacionais quando o órgão não fixar outro)"
+          bimbr.eixo: "Modificador"
           como.registrar: "S ou N (seção 4.3)"
           bimbr.valor: "Colocar o valor do projeto"
           descrição: "MD-3 Financiador, gestor do programa ou mandatária (repasse)"
@@ -560,8 +584,8 @@ Ontologia:
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_A"
-          bimbr.eixo: "Modificador"
           bimbr.ficha.bloco: "Bloco 4 — Informação para a análise do repasse (só com MD-3)"
+          bimbr.eixo: "Modificador"
           como.registrar: "S ou N (seção 4.3)"
           bimbr.valor: "Colocar o valor do projeto"
           descrição: "MD-3 Financiador, gestor do programa ou mandatária (repasse)"
@@ -1855,7 +1879,7 @@ Ontologia:
           bimbr.código: "A3.14"
           bimbr.apêndice: "Anexo A"
           bimbr.ficha.bloco: "Bloco 3"
-          como.registrar: "0"
+          como.registrar: "null"
           bimbr.valor: "Colocar o valor do projeto"
           descrição: "estrutura do primeiro nível da EAP (referência orientativa: grupos B.2 a B.10 do Anexo B da ABNT NBR 12721)"
 
