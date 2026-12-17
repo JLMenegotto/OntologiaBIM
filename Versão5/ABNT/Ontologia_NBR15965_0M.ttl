@@ -16,7 +16,7 @@
 	  bim:Info "RaizProp: BIMProp"@pt ;
 	  bim:Info "RaizData: BIMData"@pt ;
 	  bim:Info "URI: https://github.com/JLMenegotto/RepoOnto#"@pt ;
-	  bim:Info "DataHora: 17/12/2026 14:02:18"@pt ;
+	  bim:Info "DataHora: 17/12/2026 14:07:18"@pt ;
 	  bim:Projeto "Projeto-Cidade: Rio de Janeiro"@pt ;
 	  bim:Projeto "Projeto-Endereço: Athos da Silveira Ramos 149"@pt ;
 	  bim:Projeto "Projeto-Prédio: Centro de Tecnologia"@pt ;
@@ -61,7 +61,7 @@
 	  bim:Norma "Norma-Explicação: Formaliza a Norma brasileira NBR15965 no domínio do Sistema de classificação ABNT da construção."@pt ;
 	  bim:Norma "Norma-Explicación: Formaliza el NBR15965 Estándar Brasileño en el ámbito del sistema de clasificación ABNT para la construcción."@es ;
 	  bim:Norma "Norma-Explanation: Formalizes the Brazilian Standard NBR15965 in the field of the ABNT classification system for construction."@en ;
-	  bim:Norma "Norma-DataHora: 17/12/2026 14:02:18"@pt .
+	  bim:Norma "Norma-DataHora: 17/12/2026 14:07:19"@pt .
 
 rdf:PlainLiteral        rdf:type  rdfs:Datatype .
 rdfs:Literal            rdf:type  rdfs:Datatype .
@@ -56981,6 +56981,35 @@ bim:p.contratar   rdf:type  owl:ObjectProperty ;
                     rdfs:subPropertyOf      bim:BIMProp ; . 
 
 
+bim:é.gov.órgão.gerenciador   rdf:type  owl:ObjectProperty ; 
+                    rdfs:subPropertyOf      bim:p.contratar ; 
+                    rdfs:domain             bim:BIM ; 
+                    rdfs:label              "Propriedade destinada a contratar: é.gov.órgão.gerenciador" ; 
+                    bim:Chave               "d.contratar.122" ; 
+                    bim:Ação                "Ação de contratar" ; 
+                    bim:Definição           "Declara o órgão que conduz o planejamento, abre a IRP, consolida as quantidades, realiza a licitação e administra a ARP."@pt ; 
+                    bim:Definición          "Declara la agencia que realiza la planificación, abre el IRP, consolida las cantidades, realiza la licitación y gestiona el ARP."@es ; bim:Definition          "Declare the agency that conducts the planning, opens the IRP, consolidates the quantities, conducts the bidding, and manages the ARP."@en ; 
+                    owl:equivalentProperty  bim:é.entidade.gerenciadora ; . 
+
+
+bim:d.contratar   rdf:type  owl:DatatypeProperty ; 
+                    rdfs:subPropertyOf      bim:BIMData ; . 
+
+
+bim:gov.órgão.gerenciador   rdf:type  owl:DatatypeProperty ; 
+                    rdfs:subPropertyOf      bim:d.contratar ; 
+                    rdfs:range               [rdf:type rdfs:Datatype ; owl:unionOf ( rdfs:Literalxsd:string) ]  ; 
+                    rdfs:label              " [rdf:type rdfs:Datatype ; owl:unionOf ( Dado para contratar: gov.órgão.gerenciador -- Formatado como (rdfs:Literalxsd:string)) ] " ; 
+                    bim:Chave               "d.contratar.122" ; 
+                    bim:Ação                "Ação de contratar" ; 
+                    bim:Definição           "Declara o órgão que conduz o planejamento, abre a IRP, consolida as quantidades, realiza a licitação e administra a ARP."@pt ; 
+                    bim:Definición          "Declara la agencia que realiza la planificación, abre el IRP, consolida las cantidades, realiza la licitación y gestiona el ARP."@es ; bim:Definition          "Declare the agency that conducts the planning, opens the IRP, consolidates the quantities, conducts the bidding, and manages the ARP."@en ; . 
+
+
+bim:p.contratar   rdf:type  owl:ObjectProperty ; 
+                    rdfs:subPropertyOf      bim:BIMProp ; . 
+
+
 bim:é.gov.órgão.não.participante   rdf:type  owl:ObjectProperty ; 
                     rdfs:subPropertyOf      bim:p.contratar ; 
                     rdfs:domain             bim:BIM ; 
@@ -98916,5 +98945,5 @@ bim:zona.pública   rdf:type  owl:DatatypeProperty ;
 
 #################################################################
 ##  Fim da Ontologia NBR15965_0M
-##  Criada em 17/12/2026 14:02:49
+##  Criada em 17/12/2026 14:07:43
 #################################################################
