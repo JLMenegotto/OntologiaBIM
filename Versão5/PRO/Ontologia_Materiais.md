@@ -2,13 +2,13 @@
 type: Materiais
 título: Arquivo de consulta do tema Materiais
 autor: Prof. José Luis Menegotto (UFRJ/POLI/DEG)
-data: 17/12/2026 11:48:25
+data: 17/12/2026 15:01:05
 ---
 ```yaml
 
 Ontologia:
   Informação:
-          DataHora: "17/12/2026 11:39:53"
+          DataHora: "17/12/2026 14:57:30"
           Projeto-Cidade: "Rio de Janeiro"
           Projeto-Endereço: "Athos da Silveira Ramos 149"
           Projeto-Prédio: "Centro de Tecnologia"
