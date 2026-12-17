@@ -2,13 +2,13 @@
 type: Drones
 título: Arquivo de consulta do tema Drones
 autor: Prof. José Luis Menegotto (UFRJ/POLI/DEG)
-data: 17/12/2026 11:48:42
+data: 17/12/2026 13:36:15
 ---
 ```yaml
 
 Ontologia:
   Informação:
-          DataHora: "17/12/2026 11:24:22"
+          DataHora: "17/12/2026 13:27:21"
           Projeto-Cidade: "Rio de Janeiro"
           Projeto-Endereço: "Athos da Silveira Ramos 149"
           Projeto-Prédio: "Centro de Tecnologia"
