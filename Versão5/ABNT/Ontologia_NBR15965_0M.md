@@ -2,13 +2,13 @@
 type: NBR15965_0M
 título: Arquivo de consulta do tema NBR15965_0M
 autor: Prof. José Luis Menegotto (UFRJ/POLI/DEG)
-data: 17/12/2026 14:30:27
+data: 17/12/2026 17:43:37
 ---
 ```yaml
 
 Ontologia:
   Informação:
-          DataHora: "17/12/2026 14:29:10"
+          DataHora: "17/12/2026 17:42:35"
           Projeto-Cidade: "Rio de Janeiro"
           Projeto-Endereço: "Athos da Silveira Ramos 149"
           Projeto-Prédio: "Centro de Tecnologia"
@@ -2772,7 +2772,7 @@ Ontologia:
         es: "Declara que es un código catalogado en la definición de la Estrategia Nacional BIM BR."
         en: "Declare that it is a code cataloged in the definition of the National BIM BR Strategy."
 
-    - Classe: BIMBR.Detalhe
+    - Classe: BIMBR.Propriedade
       Hierarquia:
         Niv1: Projeto
         Niv2: De.Especificação
@@ -2840,7 +2840,7 @@ Ontologia:
         es: "Declara que es un ID catalogado en la definición de la Estrategia Nacional BIM BR."
         en: "Declare that it is an ID cataloged in the definition of the National BIM BR Strategy."
 
-    - Classe: BIMBR.Item
+    - Classe: BIMBR.Parâmetro.Atribuído
       Hierarquia:
         Niv1: Projeto
         Niv2: De.Especificação
@@ -8264,8 +8264,8 @@ Ontologia:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
           é.pertencente.a: "IDS_BR_Disciplinas"
-          bimbr.disciplina: "Arquitetura"
-          bimbr.objeto: "Parede de vedação"
+          disciplina: "Arquitetura"
+          objeto: "Parede de vedação"
           entidade.ifc: "IfcWall"
           tipo.ifc: "[ STANDARD : PARTITIONING ]"
           código.do.órgão: "Código no sistema adotado (preenchido pelo órgão)"
@@ -8279,8 +8279,8 @@ Ontologia:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
           é.pertencente.a: "IDS_BR_Disciplinas"
-          bimbr.disciplina: "Arquitetura"
-          bimbr.objeto: "Porta"
+          disciplina: "Arquitetura"
+          objeto: "Porta"
           entidade.ifc: "IfcDoor"
           tipo.ifc: "[ DOOR ]"
           código.do.órgão: "Código no sistema adotado (preenchido pelo órgão)"
@@ -8294,8 +8294,8 @@ Ontologia:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
           é.pertencente.a: "IDS_BR_Disciplinas"
-          bimbr.disciplina: "Arquitetura"
-          bimbr.objeto: "Janela"
+          disciplina: "Arquitetura"
+          objeto: "Janela"
           entidade.ifc: "IfcWindow"
           tipo.ifc: "[ WINDOW ]"
           código.do.órgão: "Código no sistema adotado (preenchido pelo órgão)"
@@ -8309,8 +8309,8 @@ Ontologia:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
           é.pertencente.a: "IDS_BR_Disciplinas"
-          bimbr.disciplina: "Arquitetura"
-          bimbr.objeto: "Revestimento de piso"
+          disciplina: "Arquitetura"
+          objeto: "Revestimento de piso"
           entidade.ifc: "IfcCovering"
           tipo.ifc: "[ FLOORING ]"
           código.do.órgão: "Código no sistema adotado (preenchido pelo órgão)"
@@ -8324,8 +8324,8 @@ Ontologia:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
           é.pertencente.a: "IDS_BR_Disciplinas"
-          bimbr.disciplina: "Arquitetura"
-          bimbr.objeto: "Forro"
+          disciplina: "Arquitetura"
+          objeto: "Forro"
           entidade.ifc: "IfcCovering"
           tipo.ifc: "[ CEILING ]"
           código.do.órgão: "Código no sistema adotado (preenchido pelo órgão)"
@@ -8339,8 +8339,8 @@ Ontologia:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
           é.pertencente.a: "IDS_BR_Disciplinas"
-          bimbr.disciplina: "Arquitetura"
-          bimbr.objeto: "Revestimento de parede"
+          disciplina: "Arquitetura"
+          objeto: "Revestimento de parede"
           entidade.ifc: "IfcCovering"
           tipo.ifc: "[ CLADDING ]"
           código.do.órgão: "Código no sistema adotado (preenchido pelo órgão)"
@@ -8354,8 +8354,8 @@ Ontologia:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
           é.pertencente.a: "IDS_BR_Disciplinas"
-          bimbr.disciplina: "Arquitetura"
-          bimbr.objeto: "Cobertura / telhado"
+          disciplina: "Arquitetura"
+          objeto: "Cobertura / telhado"
           entidade.ifc: "IfcRoof"
           tipo.ifc: "[ — ]"
           código.do.órgão: "Código no sistema adotado (preenchido pelo órgão)"
@@ -8369,8 +8369,8 @@ Ontologia:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
           é.pertencente.a: "IDS_BR_Disciplinas"
-          bimbr.disciplina: "Arquitetura"
-          bimbr.objeto: "Escada"
+          disciplina: "Arquitetura"
+          objeto: "Escada"
           entidade.ifc: "IfcStair"
           tipo.ifc: "[ — ]"
           código.do.órgão: "Código no sistema adotado (preenchido pelo órgão)"
@@ -8384,8 +8384,8 @@ Ontologia:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
           é.pertencente.a: "IDS_BR_Disciplinas"
-          bimbr.disciplina: "Arquitetura"
-          bimbr.objeto: "Rampa"
+          disciplina: "Arquitetura"
+          objeto: "Rampa"
           entidade.ifc: "IfcRamp"
           tipo.ifc: "[ — ]"
           código.do.órgão: "Código no sistema adotado (preenchido pelo órgão)"
@@ -8399,8 +8399,8 @@ Ontologia:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
           é.pertencente.a: "IDS_BR_Disciplinas"
-          bimbr.disciplina: "Arquitetura"
-          bimbr.objeto: "Guarda-corpo / corrimão"
+          disciplina: "Arquitetura"
+          objeto: "Guarda-corpo / corrimão"
           entidade.ifc: "IfcRailing"
           tipo.ifc: "[ GUARDRAIL : HANDRAIL ]"
           código.do.órgão: "Código no sistema adotado (preenchido pelo órgão)"
@@ -8414,8 +8414,8 @@ Ontologia:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
           é.pertencente.a: "IDS_BR_Disciplinas"
-          bimbr.disciplina: "Arquitetura"
-          bimbr.objeto: "Aparelho sanitário"
+          disciplina: "Arquitetura"
+          objeto: "Aparelho sanitário"
           entidade.ifc: "IfcSanitaryTerminal"
           tipo.ifc: "[ WASHHANDBASIN : TOILETPAN : SINK : SHOWER ]"
           código.do.órgão: "Código no sistema adotado (preenchido pelo órgão)"
@@ -8429,13 +8429,13 @@ Ontologia:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
           é.pertencente.a: "IDS_BR_Disciplinas"
-          descrição: "Verificar"
-          bimbr.objeto: "Verificar"
-          entidade.ifc: "Verificar"
-          tipo.ifc: "Verificar"
-          código.do.órgão: "Verificar"
+          disciplina: "Comum"
+          objeto: "Projeto"
+          entidade.ifc: "IfcProject"
+          tipo.ifc: "[ Verificar ]"
+          código.do.órgão: "Código no sistema adotado (preenchido pelo órgão)"
           bimbr.tabela.do.sistema: "Verificar"
-          descrição: "Verificar"
+          descrição: "Projeto"
 
     - Indivíduo:
         nome: C-02
@@ -8444,13 +8444,13 @@ Ontologia:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
           é.pertencente.a: "IDS_BR_Disciplinas"
-          descrição: "Verificar"
-          bimbr.objeto: "Verificar"
-          entidade.ifc: "Verificar"
-          tipo.ifc: "Verificar"
-          código.do.órgão: "Verificar"
+          disciplina: "Comum"
+          objeto: "Terreno"
+          entidade.ifc: "IfcSite"
+          tipo.ifc: "[ Verificar ]"
+          código.do.órgão: "Código no sistema adotado (preenchido pelo órgão)"
           bimbr.tabela.do.sistema: "Verificar"
-          descrição: "Verificar"
+          descrição: "Terreno"
 
     - Indivíduo:
         nome: C-03
@@ -8459,8 +8459,8 @@ Ontologia:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
           é.pertencente.a: "IDS_BR_Disciplinas"
-          bimbr.disciplina: "Comum"
-          bimbr.objeto: "Edificação"
+          disciplina: "Comum"
+          objeto: "Edificação"
           entidade.ifc: "IfcBuilding"
           tipo.ifc: "[ — ]"
           código.do.órgão: "Código no sistema adotado (preenchido pelo órgão)"
@@ -8474,13 +8474,13 @@ Ontologia:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
           é.pertencente.a: "IDS_BR_Disciplinas"
-          descrição: "Verificar"
-          bimbr.objeto: "Verificar"
-          entidade.ifc: "Verificar"
-          tipo.ifc: "Verificar"
-          código.do.órgão: "Verificar"
+          disciplina: "Comum"
+          objeto: "Pavimento"
+          entidade.ifc: "IfcBuildingStorey"
+          tipo.ifc: "[ Verificar ]"
+          código.do.órgão: "Código no sistema adotado (preenchido pelo órgão)"
           bimbr.tabela.do.sistema: "Verificar"
-          descrição: "Verificar"
+          descrição: "Pavimentos"
 
     - Indivíduo:
         nome: C-05
@@ -8489,8 +8489,8 @@ Ontologia:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
           é.pertencente.a: "IDS_BR_Disciplinas"
-          bimbr.disciplina: "Comum"
-          bimbr.objeto: "Ambiente"
+          disciplina: "Comum"
+          objeto: "Ambiente"
           entidade.ifc: "IfcSpace"
           tipo.ifc: "[ — ]"
           código.do.órgão: "Código no sistema adotado (preenchido pelo órgão)"
@@ -8504,8 +8504,8 @@ Ontologia:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
           é.pertencente.a: "IDS_BR_Disciplinas"
-          bimbr.disciplina: "Estrutura"
-          bimbr.objeto: "Fundação direta (sapata, bloco, radier)"
+          disciplina: "Estrutura"
+          objeto: "Fundação direta (sapata, bloco, radier)"
           entidade.ifc: "IfcFooting"
           tipo.ifc: "[ PAD_FOOTING : STRIP_FOOTING : FOOTING_BEAM : PILE_CAP ]"
           código.do.órgão: "Código no sistema adotado (preenchido pelo órgão)"
@@ -8519,8 +8519,8 @@ Ontologia:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
           é.pertencente.a: "IDS_BR_Disciplinas"
-          bimbr.disciplina: "Estrutura"
-          bimbr.objeto: "Estaca"
+          disciplina: "Estrutura"
+          objeto: "Estaca"
           entidade.ifc: "IfcPile"
           tipo.ifc: "[ — ]"
           código.do.órgão: "Código no sistema adotado (preenchido pelo órgão)"
@@ -8534,8 +8534,8 @@ Ontologia:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
           é.pertencente.a: "IDS_BR_Disciplinas"
-          bimbr.disciplina: "Estrutura"
-          bimbr.objeto: "Pilar"
+          disciplina: "Estrutura"
+          objeto: "Pilar"
           entidade.ifc: "IfcColumn"
           tipo.ifc: "[ COLUMN ]"
           código.do.órgão: "Código no sistema adotado (preenchido pelo órgão)"
@@ -8549,8 +8549,8 @@ Ontologia:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
           é.pertencente.a: "IDS_BR_Disciplinas"
-          bimbr.disciplina: "Estrutura"
-          bimbr.objeto: "Viga"
+          disciplina: "Estrutura"
+          objeto: "Viga"
           entidade.ifc: "IfcBeam"
           tipo.ifc: "[ BEAM ]"
           código.do.órgão: "Código no sistema adotado (preenchido pelo órgão)"
@@ -8564,8 +8564,8 @@ Ontologia:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
           é.pertencente.a: "IDS_BR_Disciplinas"
-          bimbr.disciplina: "Estrutura"
-          bimbr.objeto: "Laje"
+          disciplina: "Estrutura"
+          objeto: "Laje"
           entidade.ifc: "IfcSlab"
           tipo.ifc: "[ FLOOR : ROOF : BASESLAB ]"
           código.do.órgão: "Código no sistema adotado (preenchido pelo órgão)"
@@ -8579,8 +8579,8 @@ Ontologia:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
           é.pertencente.a: "IDS_BR_Disciplinas"
-          bimbr.disciplina: "Estrutura"
-          bimbr.objeto: "Parede estrutural"
+          disciplina: "Estrutura"
+          objeto: "Parede estrutural"
           entidade.ifc: "IfcWall"
           tipo.ifc: "[ STANDARD : SHEAR ]"
           código.do.órgão: "Código no sistema adotado (preenchido pelo órgão)"
@@ -8594,13 +8594,13 @@ Ontologia:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
           é.pertencente.a: "IDS_BR_Disciplinas"
-          bimbr.disciplina: "Verificar"
-          bimbr.objeto: "Verificar"
-          entidade.ifc: "Verificar"
-          tipo.ifc: "Verificar"
-          código.do.órgão: "Verificar"
+          disciplina: "Estrutura"
+          objeto: "Armadura"
+          entidade.ifc: "IfcReinforcingBar"
+          tipo.ifc: "[ Verificar ]"
+          código.do.órgão: "Código no sistema adotado (preenchido pelo órgão)"
           bimbr.tabela.do.sistema: "Verificar"
-          descrição: "Verificar"
+          descrição: "Armadura"
 
     - Indivíduo:
         nome: I-01
@@ -8609,8 +8609,8 @@ Ontologia:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
           é.pertencente.a: "IDS_BR_Disciplinas"
-          bimbr.disciplina: "Instalações"
-          bimbr.objeto: "Tubulação de água"
+          disciplina: "Instalações"
+          objeto: "Tubulação de água"
           entidade.ifc: "IfcPipeSegment"
           tipo.ifc: "[ RIGIDSEGMENT ]"
           código.do.órgão: "Código no sistema adotado (preenchido pelo órgão)"
@@ -8624,8 +8624,8 @@ Ontologia:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
           é.pertencente.a: "IDS_BR_Disciplinas"
-          bimbr.disciplina: "Instalações"
-          bimbr.objeto: "Conexão hidráulica"
+          disciplina: "Instalações"
+          objeto: "Conexão hidráulica"
           entidade.ifc: "IfcPipeFitting"
           tipo.ifc: "[ — ]"
           código.do.órgão: "Código no sistema adotado (preenchido pelo órgão)"
@@ -8639,8 +8639,8 @@ Ontologia:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
           é.pertencente.a: "IDS_BR_Disciplinas"
-          bimbr.disciplina: "Instalações"
-          bimbr.objeto: "Registro / válvula"
+          disciplina: "Instalações"
+          objeto: "Registro / válvula"
           entidade.ifc: "IfcValve"
           tipo.ifc: "[ — ]"
           código.do.órgão: "Código no sistema adotado (preenchido pelo órgão)"
@@ -8654,8 +8654,8 @@ Ontologia:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
           é.pertencente.a: "IDS_BR_Disciplinas"
-          bimbr.disciplina: "Instalações"
-          bimbr.objeto: "Reservatório"
+          disciplina: "Instalações"
+          objeto: "Reservatório"
           entidade.ifc: "IfcTank"
           tipo.ifc: "[ STORAGE ]"
           código.do.órgão: "Código no sistema adotado (preenchido pelo órgão)"
@@ -8669,8 +8669,8 @@ Ontologia:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
           é.pertencente.a: "IDS_BR_Disciplinas"
-          bimbr.disciplina: "Instalações"
-          bimbr.objeto: "Tubulação de esgoto / pluvial"
+          disciplina: "Instalações"
+          objeto: "Tubulação de esgoto / pluvial"
           entidade.ifc: "IfcPipeSegment"
           tipo.ifc: "[ RIGIDSEGMENT : GUTTER ]"
           código.do.órgão: "Código no sistema adotado (preenchido pelo órgão)"
@@ -8684,8 +8684,8 @@ Ontologia:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
           é.pertencente.a: "IDS_BR_Disciplinas"
-          bimbr.disciplina: "Instalações"
-          bimbr.objeto: "Caixa de inspeção / gordura / passagem"
+          disciplina: "Instalações"
+          objeto: "Caixa de inspeção / gordura / passagem"
           entidade.ifc: "IfcDistributionChamberElement"
           tipo.ifc: "[ INSPECTIONCHAMBER : TRENCH : SUMP ]"
           código.do.órgão: "Código no sistema adotado (preenchido pelo órgão)"
@@ -8699,8 +8699,8 @@ Ontologia:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
           é.pertencente.a: "IDS_BR_Disciplinas"
-          bimbr.disciplina: "Instalações"
-          bimbr.objeto: "Quadro de distribuição"
+          disciplina: "Instalações"
+          objeto: "Quadro de distribuição"
           entidade.ifc: "IfcElectricDistributionBoard"
           tipo.ifc: "[ DISTRIBUTIONBOARD : CONSUMERUNIT ]"
           código.do.órgão: "Código no sistema adotado (preenchido pelo órgão)"
@@ -8714,8 +8714,8 @@ Ontologia:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
           é.pertencente.a: "IDS_BR_Disciplinas"
-          bimbr.disciplina: "Instalações"
-          bimbr.objeto: "Disjuntor / dispositivo de proteção"
+          disciplina: "Instalações"
+          objeto: "Disjuntor / dispositivo de proteção"
           entidade.ifc: "IfcProtectiveDevice"
           tipo.ifc: "[ CIRCUITBREAKER : RESIDUALCURRENTCIRCUITBREAKER ]"
           código.do.órgão: "Código no sistema adotado (preenchido pelo órgão)"
@@ -8729,8 +8729,8 @@ Ontologia:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
           é.pertencente.a: "IDS_BR_Disciplinas"
-          bimbr.disciplina: "Instalações"
-          bimbr.objeto: "Eletroduto / eletrocalha"
+          disciplina: "Instalações"
+          objeto: "Eletroduto / eletrocalha"
           entidade.ifc: "IfcCableCarrierSegment"
           tipo.ifc: "[ CONDUITSEGMENT : CABLETRAYSEGMENT ]"
           código.do.órgão: "Código no sistema adotado (preenchido pelo órgão)"
@@ -8744,8 +8744,8 @@ Ontologia:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
           é.pertencente.a: "IDS_BR_Disciplinas"
-          bimbr.disciplina: "Instalações"
-          bimbr.objeto: "Circuito / condutor"
+          disciplina: "Instalações"
+          objeto: "Circuito / condutor"
           entidade.ifc: "IfcCableSegment"
           tipo.ifc: "[ CABLESEGMENT : CONDUCTORSEGMENT ]"
           código.do.órgão: "Código no sistema adotado (preenchido pelo órgão)"
@@ -8759,8 +8759,8 @@ Ontologia:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
           é.pertencente.a: "IDS_BR_Disciplinas"
-          bimbr.disciplina: "Instalações"
-          bimbr.objeto: "Tomada"
+          disciplina: "Instalações"
+          objeto: "Tomada"
           entidade.ifc: "IfcOutlet"
           tipo.ifc: "[ POWEROUTLET : DATAOUTLET ]"
           código.do.órgão: "Código no sistema adotado (preenchido pelo órgão)"
@@ -8774,8 +8774,8 @@ Ontologia:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
           é.pertencente.a: "IDS_BR_Disciplinas"
-          bimbr.disciplina: "Instalações"
-          bimbr.objeto: "Interruptor"
+          disciplina: "Instalações"
+          objeto: "Interruptor"
           entidade.ifc: "IfcSwitchingDevice"
           tipo.ifc: "[ TOGGLESWITCH ]"
           código.do.órgão: "Código no sistema adotado (preenchido pelo órgão)"
@@ -8789,8 +8789,8 @@ Ontologia:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
           é.pertencente.a: "IDS_BR_Disciplinas"
-          bimbr.disciplina: "Instalações"
-          bimbr.objeto: "Luminária"
+          disciplina: "Instalações"
+          objeto: "Luminária"
           entidade.ifc: "IfcLightFixture"
           tipo.ifc: "[ POINTSOURCE : DIRECTIONSOURCE ]"
           código.do.órgão: "Código no sistema adotado (preenchido pelo órgão)"
@@ -8804,8 +8804,8 @@ Ontologia:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
           é.pertencente.a: "IDS_BR_Disciplinas"
-          bimbr.disciplina: "Instalações"
-          bimbr.objeto: "Equipamento de climatização"
+          disciplina: "Instalações"
+          objeto: "Equipamento de climatização"
           entidade.ifc: "IfcUnitaryEquipment"
           tipo.ifc: "[ SPLITSYSTEM : AIRCONDITIONINGUNIT ]"
           código.do.órgão: "Código no sistema adotado (preenchido pelo órgão)"
@@ -8819,8 +8819,8 @@ Ontologia:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
           é.pertencente.a: "IDS_BR_Disciplinas"
-          bimbr.disciplina: "Instalações"
-          bimbr.objeto: "Duto de ar"
+          disciplina: "Instalações"
+          objeto: "Duto de ar"
           entidade.ifc: "IfcDuctSegment"
           tipo.ifc: "[ RIGIDSEGMENT ]"
           código.do.órgão: "Código no sistema adotado (preenchido pelo órgão)"
@@ -8834,8 +8834,8 @@ Ontologia:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
           é.pertencente.a: "IDS_BR_Disciplinas"
-          bimbr.disciplina: "Instalações"
-          bimbr.objeto: "Difusor / grelha"
+          disciplina: "Instalações"
+          objeto: "Difusor / grelha"
           entidade.ifc: "IfcAirTerminal"
           tipo.ifc: "[ DIFFUSER : GRILLE : REGISTER ]"
           código.do.órgão: "Código no sistema adotado (preenchido pelo órgão)"
@@ -8849,8 +8849,8 @@ Ontologia:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
           é.pertencente.a: "IDS_BR_Disciplinas"
-          bimbr.disciplina: "Instalações"
-          bimbr.objeto: "Hidrante / extintor"
+          disciplina: "Instalações"
+          objeto: "Hidrante / extintor"
           entidade.ifc: "IfcFireSuppressionTerminal"
           tipo.ifc: "[ HOSEREEL : FIREHYDRANT ]"
           código.do.órgão: "Código no sistema adotado (preenchido pelo órgão)"
@@ -8864,8 +8864,8 @@ Ontologia:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
           é.pertencente.a: "IDS_BR_Disciplinas"
-          bimbr.disciplina: "Instalações"
-          bimbr.objeto: "Detector / alarme / sinalização de emergência"
+          disciplina: "Instalações"
+          objeto: "Detector / alarme / sinalização de emergência"
           entidade.ifc: "IfcSensor / IfcAlarm"
           tipo.ifc: "[ SMOKESENSOR : BELL : LIGHT ]"
           código.do.órgão: "Código no sistema adotado (preenchido pelo órgão)"
@@ -8879,8 +8879,8 @@ Ontologia:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
           é.pertencente.a: "IDS_BR_Disciplinas"
-          bimbr.disciplina: "Instalações"
-          bimbr.objeto: "SPDA (captação, descida, aterramento)"
+          disciplina: "Instalações"
+          objeto: "SPDA (captação, descida, aterramento)"
           entidade.ifc: "IfcCableSegment / IfcJunctionBox"
           tipo.ifc: "[ — ]"
           código.do.órgão: "Código no sistema adotado (preenchido pelo órgão)"
@@ -8894,7 +8894,6 @@ Ontologia:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
           descrição: "IDS complementar EAP"
-          descrição: "Forma de tratamento da informação do Sistema Nacional IDS da Estratégia BIM BR."
 
     - Indivíduo:
         nome: IDS_CEX
@@ -8903,7 +8902,6 @@ Ontologia:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
           descrição: "IDS complementar Execução"
-          descrição: "Forma de tratamento da informação do Sistema Nacional IDS da Estratégia BIM BR."
 
     - Indivíduo:
         nome: IDS_F0
@@ -8912,7 +8910,6 @@ Ontologia:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
           descrição: "IDS F0"
-          descrição: "Forma de tratamento da informação do Sistema Nacional IDS da Estratégia BIM BR."
 
     - Indivíduo:
         nome: IDS_F1
@@ -8921,7 +8918,6 @@ Ontologia:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
           descrição: "IDS F1"
-          descrição: "Forma de tratamento da informação do Sistema Nacional IDS da Estratégia BIM BR."
 
     - Indivíduo:
         nome: IDS_F2
@@ -8930,7 +8926,6 @@ Ontologia:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
           descrição: "IDS F2"
-          descrição: "Forma de tratamento da informação do Sistema Nacional IDS da Estratégia BIM BR."
 
     - Indivíduo:
         nome: IDS_F3
@@ -8939,7 +8934,6 @@ Ontologia:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
           descrição: "IDS F3"
-          descrição: "Forma de tratamento da informação do Sistema Nacional IDS da Estratégia BIM BR."
 
     - Indivíduo:
         nome: IDS_F4
@@ -8948,7 +8942,6 @@ Ontologia:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
           descrição: "IDS F4"
-          descrição: "Forma de tratamento da informação do Sistema Nacional IDS da Estratégia BIM BR."
 
     - Indivíduo:
         nome: IDS_F5
@@ -8957,7 +8950,6 @@ Ontologia:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
           descrição: "IDS F5"
-          descrição: "Forma de tratamento da informação do Sistema Nacional IDS da Estratégia BIM BR."
 
     - Indivíduo:
         nome: IDS_F6
@@ -8966,7 +8958,6 @@ Ontologia:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
           descrição: "IDS F6"
-          descrição: "Forma de tratamento da informação do Sistema Nacional IDS da Estratégia BIM BR."
 
     - Indivíduo:
         nome: IDS_F7
@@ -8975,7 +8966,6 @@ Ontologia:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
           descrição: "IDS F7"
-          descrição: "Forma de tratamento da informação do Sistema Nacional IDS da Estratégia BIM BR."
 
     - Indivíduo:
         nome: Esquema
@@ -8984,7 +8974,6 @@ Ontologia:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
           descrição: "Inerente ao esquema"
-          descrição: "Forma de tratamento da informação do Sistema Nacional IDS da Estratégia BIM BR."
 
     - Indivíduo:
         nome: Verificação_G
@@ -8993,7 +8982,6 @@ Ontologia:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
           descrição: "Verificação G"
-          descrição: "Forma de tratamento da informação do Sistema Nacional IDS da Estratégia BIM BR."
 
     - Indivíduo:
         nome: Verificação_T
@@ -9002,7 +8990,6 @@ Ontologia:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
           descrição: "Verificação_T"
-          descrição: "Forma de tratamento da informação do Sistema Nacional IDS da Estratégia BIM BR."
 
     - Indivíduo:
         nome: Ator
@@ -9438,7 +9425,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Item_Acabamento
-        classe: BIMBR.Item
+        classe: BIMBR.Parâmetro.Atribuído
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -9446,7 +9433,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Item_Acessível_para_PNE
-        classe: BIMBR.Item
+        classe: BIMBR.Parâmetro.Atribuído
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -9454,7 +9441,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Item_Altura
-        classe: BIMBR.Item
+        classe: BIMBR.Parâmetro.Atribuído
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -9462,7 +9449,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Item_Area
-        classe: BIMBR.Item
+        classe: BIMBR.Parâmetro.Atribuído
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -9470,7 +9457,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Item_Area_Lateral
-        classe: BIMBR.Item
+        classe: BIMBR.Parâmetro.Atribuído
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -9478,7 +9465,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Item_Area_Projetada
-        classe: BIMBR.Item
+        classe: BIMBR.Parâmetro.Atribuído
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -9486,7 +9473,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Item_Area_da_Seção
-        classe: BIMBR.Item
+        classe: BIMBR.Parâmetro.Atribuído
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -9494,7 +9481,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Item_Area_Util
-        classe: BIMBR.Item
+        classe: BIMBR.Parâmetro.Atribuído
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -9502,7 +9489,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Item_Area_Util_Piso
-        classe: BIMBR.Item
+        classe: BIMBR.Parâmetro.Atribuído
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -9510,7 +9497,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Item_Capacidade_Nominal
-        classe: BIMBR.Item
+        classe: BIMBR.Parâmetro.Atribuído
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -9518,7 +9505,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Item_Carregamento
-        classe: BIMBR.Item
+        classe: BIMBR.Parâmetro.Atribuído
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -9526,7 +9513,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Item_Classificação_Ambiente
-        classe: BIMBR.Item
+        classe: BIMBR.Parâmetro.Atribuído
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -9534,7 +9521,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Item_Classificação_Edificação
-        classe: BIMBR.Item
+        classe: BIMBR.Parâmetro.Atribuído
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -9542,7 +9529,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Item_Classificação_Elemento
-        classe: BIMBR.Item
+        classe: BIMBR.Parâmetro.Atribuído
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -9550,7 +9537,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Item_Codigo_EAP
-        classe: BIMBR.Item
+        classe: BIMBR.Parâmetro.Atribuído
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -9558,7 +9545,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Item_Comprimento
-        classe: BIMBR.Item
+        classe: BIMBR.Parâmetro.Atribuído
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -9566,7 +9553,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Item_Cota_Real
-        classe: BIMBR.Item
+        classe: BIMBR.Parâmetro.Atribuído
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -9574,7 +9561,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Item_Data_de_Conclusão
-        classe: BIMBR.Item
+        classe: BIMBR.Parâmetro.Atribuído
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -9582,7 +9569,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Item_Degrau_Espelho
-        classe: BIMBR.Item
+        classe: BIMBR.Parâmetro.Atribuído
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -9590,7 +9577,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Item_Degrau_Piso
-        classe: BIMBR.Item
+        classe: BIMBR.Parâmetro.Atribuído
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -9598,7 +9585,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Item_Degrau_Quantidade
-        classe: BIMBR.Item
+        classe: BIMBR.Parâmetro.Atribuído
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -9606,7 +9593,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Item_Deste_Andar
-        classe: BIMBR.Item
+        classe: BIMBR.Parâmetro.Atribuído
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -9614,7 +9601,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Item_Diâmetro_Nominal
-        classe: BIMBR.Item
+        classe: BIMBR.Parâmetro.Atribuído
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -9622,7 +9609,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Item_Diâmetro_Nominal_L
-        classe: BIMBR.Item
+        classe: BIMBR.Parâmetro.Atribuído
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -9630,7 +9617,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Item_E3DA
-        classe: BIMBR.Item
+        classe: BIMBR.Parâmetro.Atribuído
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -9638,7 +9625,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Item_Edifício_Cota
-        classe: BIMBR.Item
+        classe: BIMBR.Parâmetro.Atribuído
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -9646,7 +9633,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Item_Edifício_Endereço
-        classe: BIMBR.Item
+        classe: BIMBR.Parâmetro.Atribuído
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -9654,7 +9641,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Item_Externo
-        classe: BIMBR.Item
+        classe: BIMBR.Parâmetro.Atribuído
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -9662,7 +9649,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Item_Fase
-        classe: BIMBR.Item
+        classe: BIMBR.Parâmetro.Atribuído
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -9670,7 +9657,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Item_G3DA
-        classe: BIMBR.Item
+        classe: BIMBR.Parâmetro.Atribuído
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -9678,7 +9665,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Item_G3DR
-        classe: BIMBR.Item
+        classe: BIMBR.Parâmetro.Atribuído
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -9686,7 +9673,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Item_Identifica_CIPI
-        classe: BIMBR.Item
+        classe: BIMBR.Parâmetro.Atribuído
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -9694,7 +9681,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Item_Identifica_GlobalId
-        classe: BIMBR.Item
+        classe: BIMBR.Parâmetro.Atribuído
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -9702,7 +9689,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Item_Identifica_Lider
-        classe: BIMBR.Item
+        classe: BIMBR.Parâmetro.Atribuído
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -9710,7 +9697,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Item_IfcDistributionSystem_01
-        classe: BIMBR.Item
+        classe: BIMBR.Parâmetro.Atribuído
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -9718,7 +9705,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Item_IfcDistributionSystem_02
-        classe: BIMBR.Item
+        classe: BIMBR.Parâmetro.Atribuído
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -9726,7 +9713,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Item_IfcDistributionSystem_03
-        classe: BIMBR.Item
+        classe: BIMBR.Parâmetro.Atribuído
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -9734,7 +9721,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Item_IfcDistributionSystem_04
-        classe: BIMBR.Item
+        classe: BIMBR.Parâmetro.Atribuído
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -9742,7 +9729,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Item_IfcDocumentInformation
-        classe: BIMBR.Item
+        classe: BIMBR.Parâmetro.Atribuído
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -9750,7 +9737,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Item_IfcMapConversion
-        classe: BIMBR.Item
+        classe: BIMBR.Parâmetro.Atribuído
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -9758,7 +9745,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Item_IfcMaterial_01
-        classe: BIMBR.Item
+        classe: BIMBR.Parâmetro.Atribuído
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -9766,7 +9753,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Item_IfcMaterial_02
-        classe: BIMBR.Item
+        classe: BIMBR.Parâmetro.Atribuído
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -9774,7 +9761,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Item_IfcMaterial_03
-        classe: BIMBR.Item
+        classe: BIMBR.Parâmetro.Atribuído
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -9782,7 +9769,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Item_IfcMaterial_04
-        classe: BIMBR.Item
+        classe: BIMBR.Parâmetro.Atribuído
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -9790,7 +9777,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Item_IfcMaterialLayerSet_Camadas
-        classe: BIMBR.Item
+        classe: BIMBR.Parâmetro.Atribuído
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -9798,7 +9785,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Item_Inclinação
-        classe: BIMBR.Item
+        classe: BIMBR.Parâmetro.Atribuído
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -9806,7 +9793,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Item_Largura
-        classe: BIMBR.Item
+        classe: BIMBR.Parâmetro.Atribuído
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -9814,7 +9801,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Item_Largura_Nominal
-        classe: BIMBR.Item
+        classe: BIMBR.Parâmetro.Atribuído
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -9822,7 +9809,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Item_Nome_01
-        classe: BIMBR.Item
+        classe: BIMBR.Parâmetro.Atribuído
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -9830,7 +9817,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Item_Nome_02
-        classe: BIMBR.Item
+        classe: BIMBR.Parâmetro.Atribuído
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -9838,7 +9825,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Item_Nome_03
-        classe: BIMBR.Item
+        classe: BIMBR.Parâmetro.Atribuído
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -9846,7 +9833,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Item_Nome_04
-        classe: BIMBR.Item
+        classe: BIMBR.Parâmetro.Atribuído
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -9854,7 +9841,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Item_Nome_05
-        classe: BIMBR.Item
+        classe: BIMBR.Parâmetro.Atribuído
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -9862,7 +9849,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Item_Nome_Longo_01
-        classe: BIMBR.Item
+        classe: BIMBR.Parâmetro.Atribuído
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -9870,7 +9857,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Item_Nome_Longo_02
-        classe: BIMBR.Item
+        classe: BIMBR.Parâmetro.Atribuído
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -9878,7 +9865,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Item_Nome_Longo_03
-        classe: BIMBR.Item
+        classe: BIMBR.Parâmetro.Atribuído
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -9886,7 +9873,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Item_ObjectType_A3.06
-        classe: BIMBR.Item
+        classe: BIMBR.Parâmetro.Atribuído
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -9894,7 +9881,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Item_Potência_Total
-        classe: BIMBR.Item
+        classe: BIMBR.Parâmetro.Atribuído
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -9902,7 +9889,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Item_Profundidade
-        classe: BIMBR.Item
+        classe: BIMBR.Parâmetro.Atribuído
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -9910,7 +9897,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Item_Quantidade_de_Conectores
-        classe: BIMBR.Item
+        classe: BIMBR.Parâmetro.Atribuído
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -9918,7 +9905,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Item_Quantidade_de_Módulos
-        classe: BIMBR.Item
+        classe: BIMBR.Parâmetro.Atribuído
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -9926,7 +9913,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Item_Referência
-        classe: BIMBR.Item
+        classe: BIMBR.Parâmetro.Atribuído
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -9934,7 +9921,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Item_S3DR
-        classe: BIMBR.Item
+        classe: BIMBR.Parâmetro.Atribuído
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -9942,7 +9929,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Item_Saída_de_Emergência
-        classe: BIMBR.Item
+        classe: BIMBR.Parâmetro.Atribuído
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -9950,7 +9937,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Item_SIRGAS2000
-        classe: BIMBR.Item
+        classe: BIMBR.Parâmetro.Atribuído
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -9958,7 +9945,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Item_Sistema
-        classe: BIMBR.Item
+        classe: BIMBR.Parâmetro.Atribuído
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -9966,7 +9953,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Item_Status_de_Execução
-        classe: BIMBR.Item
+        classe: BIMBR.Parâmetro.Atribuído
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -9974,7 +9961,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Item_Tamanho
-        classe: BIMBR.Item
+        classe: BIMBR.Parâmetro.Atribuído
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -9982,7 +9969,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Item_Tipo_de_Caixa
-        classe: BIMBR.Item
+        classe: BIMBR.Parâmetro.Atribuído
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -9990,7 +9977,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Item_Tipo_de_Conexão
-        classe: BIMBR.Item
+        classe: BIMBR.Parâmetro.Atribuído
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -9998,7 +9985,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Item_Tipo_de_Dispositivo_Protetor
-        classe: BIMBR.Item
+        classe: BIMBR.Parâmetro.Atribuído
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -10006,7 +9993,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Item_Tipo_de_Equipamento_Avac
-        classe: BIMBR.Item
+        classe: BIMBR.Parâmetro.Atribuído
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -10014,7 +10001,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Item_Tipo_de_Janela
-        classe: BIMBR.Item
+        classe: BIMBR.Parâmetro.Atribuído
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -10022,7 +10009,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Item_Tipo_de_Luminária
-        classe: BIMBR.Item
+        classe: BIMBR.Parâmetro.Atribuído
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -10030,7 +10017,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Item_Tipo_de_Ocupação
-        classe: BIMBR.Item
+        classe: BIMBR.Parâmetro.Atribuído
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -10038,7 +10025,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Item_Tipo_de_Porta
-        classe: BIMBR.Item
+        classe: BIMBR.Parâmetro.Atribuído
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -10046,7 +10033,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Item_Tipo_de_Predefinido
-        classe: BIMBR.Item
+        classe: BIMBR.Parâmetro.Atribuído
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -10054,7 +10041,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Item_Tipo_de_Projeto
-        classe: BIMBR.Item
+        classe: BIMBR.Parâmetro.Atribuído
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -10062,7 +10049,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Item_Tipo_de_Sensor
-        classe: BIMBR.Item
+        classe: BIMBR.Parâmetro.Atribuído
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -10070,7 +10057,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Item_Tipo_de_Terminal_Avac
-        classe: BIMBR.Item
+        classe: BIMBR.Parâmetro.Atribuído
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -10078,7 +10065,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Item_Tipo_de_Terminal_Incêndio
-        classe: BIMBR.Item
+        classe: BIMBR.Parâmetro.Atribuído
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -10086,7 +10073,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Item_Tipo_de_Terminal_Sanitário
-        classe: BIMBR.Item
+        classe: BIMBR.Parâmetro.Atribuído
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -10094,7 +10081,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Item_Unidade
-        classe: BIMBR.Item
+        classe: BIMBR.Parâmetro.Atribuído
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -10102,7 +10089,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Item_Vão
-        classe: BIMBR.Item
+        classe: BIMBR.Parâmetro.Atribuído
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -10110,7 +10097,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Item_Volume_Bruto
-        classe: BIMBR.Item
+        classe: BIMBR.Parâmetro.Atribuído
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -10118,7 +10105,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Item_Volume_Neto
-        classe: BIMBR.Item
+        classe: BIMBR.Parâmetro.Atribuído
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -10126,7 +10113,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Det_01
-        classe: BIMBR.Detalhe
+        classe: BIMBR.Propriedade
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -10134,7 +10121,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Det_02
-        classe: BIMBR.Detalhe
+        classe: BIMBR.Propriedade
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -10142,7 +10129,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Det_03
-        classe: BIMBR.Detalhe
+        classe: BIMBR.Propriedade
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -10150,7 +10137,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Det_04
-        classe: BIMBR.Detalhe
+        classe: BIMBR.Propriedade
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -10158,7 +10145,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Det_05
-        classe: BIMBR.Detalhe
+        classe: BIMBR.Propriedade
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -10166,7 +10153,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Det_06
-        classe: BIMBR.Detalhe
+        classe: BIMBR.Propriedade
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -10174,7 +10161,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Det_07
-        classe: BIMBR.Detalhe
+        classe: BIMBR.Propriedade
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -10182,7 +10169,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Det_08
-        classe: BIMBR.Detalhe
+        classe: BIMBR.Propriedade
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -10190,7 +10177,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Det_09
-        classe: BIMBR.Detalhe
+        classe: BIMBR.Propriedade
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -10198,7 +10185,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Det_10
-        classe: BIMBR.Detalhe
+        classe: BIMBR.Propriedade
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -10206,7 +10193,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Det_11
-        classe: BIMBR.Detalhe
+        classe: BIMBR.Propriedade
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -10214,7 +10201,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Det_12
-        classe: BIMBR.Detalhe
+        classe: BIMBR.Propriedade
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -10222,7 +10209,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Det_13
-        classe: BIMBR.Detalhe
+        classe: BIMBR.Propriedade
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -10230,7 +10217,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Det_14
-        classe: BIMBR.Detalhe
+        classe: BIMBR.Propriedade
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -10238,7 +10225,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Det_15
-        classe: BIMBR.Detalhe
+        classe: BIMBR.Propriedade
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -10246,7 +10233,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Det_16
-        classe: BIMBR.Detalhe
+        classe: BIMBR.Propriedade
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -10254,7 +10241,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Det_17
-        classe: BIMBR.Detalhe
+        classe: BIMBR.Propriedade
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -10262,7 +10249,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Det_18
-        classe: BIMBR.Detalhe
+        classe: BIMBR.Propriedade
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -10270,7 +10257,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Det_19
-        classe: BIMBR.Detalhe
+        classe: BIMBR.Propriedade
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -10278,7 +10265,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Det_20
-        classe: BIMBR.Detalhe
+        classe: BIMBR.Propriedade
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -10286,7 +10273,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Det_21
-        classe: BIMBR.Detalhe
+        classe: BIMBR.Propriedade
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -10294,7 +10281,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Det_22
-        classe: BIMBR.Detalhe
+        classe: BIMBR.Propriedade
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -10302,7 +10289,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Det_23
-        classe: BIMBR.Detalhe
+        classe: BIMBR.Propriedade
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -10310,7 +10297,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Det_24
-        classe: BIMBR.Detalhe
+        classe: BIMBR.Propriedade
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -10318,7 +10305,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Det_25
-        classe: BIMBR.Detalhe
+        classe: BIMBR.Propriedade
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -10326,7 +10313,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Det_26
-        classe: BIMBR.Detalhe
+        classe: BIMBR.Propriedade
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -10334,7 +10321,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Det_27
-        classe: BIMBR.Detalhe
+        classe: BIMBR.Propriedade
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -10342,7 +10329,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Det_28
-        classe: BIMBR.Detalhe
+        classe: BIMBR.Propriedade
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -10350,7 +10337,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Det_29
-        classe: BIMBR.Detalhe
+        classe: BIMBR.Propriedade
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -10358,7 +10345,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Det_30
-        classe: BIMBR.Detalhe
+        classe: BIMBR.Propriedade
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -10366,7 +10353,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Det_31
-        classe: BIMBR.Detalhe
+        classe: BIMBR.Propriedade
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -10374,7 +10361,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Det_32
-        classe: BIMBR.Detalhe
+        classe: BIMBR.Propriedade
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -10382,7 +10369,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Det_33
-        classe: BIMBR.Detalhe
+        classe: BIMBR.Propriedade
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -10390,7 +10377,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Det_34
-        classe: BIMBR.Detalhe
+        classe: BIMBR.Propriedade
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -10398,7 +10385,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Det_35
-        classe: BIMBR.Detalhe
+        classe: BIMBR.Propriedade
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -10406,7 +10393,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Det_36
-        classe: BIMBR.Detalhe
+        classe: BIMBR.Propriedade
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -10414,7 +10401,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Det_37
-        classe: BIMBR.Detalhe
+        classe: BIMBR.Propriedade
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -10422,7 +10409,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Det_38
-        classe: BIMBR.Detalhe
+        classe: BIMBR.Propriedade
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -10430,7 +10417,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Det_39
-        classe: BIMBR.Detalhe
+        classe: BIMBR.Propriedade
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -10438,7 +10425,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Det_40
-        classe: BIMBR.Detalhe
+        classe: BIMBR.Propriedade
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -10446,7 +10433,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Det_41
-        classe: BIMBR.Detalhe
+        classe: BIMBR.Propriedade
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -10454,7 +10441,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Det_42
-        classe: BIMBR.Detalhe
+        classe: BIMBR.Propriedade
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -10462,7 +10449,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Det_43
-        classe: BIMBR.Detalhe
+        classe: BIMBR.Propriedade
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -10470,7 +10457,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Det_44
-        classe: BIMBR.Detalhe
+        classe: BIMBR.Propriedade
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -10478,7 +10465,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Det_45
-        classe: BIMBR.Detalhe
+        classe: BIMBR.Propriedade
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -10486,7 +10473,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Det_46
-        classe: BIMBR.Detalhe
+        classe: BIMBR.Propriedade
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -10494,7 +10481,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Det_47
-        classe: BIMBR.Detalhe
+        classe: BIMBR.Propriedade
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -10502,7 +10489,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Det_48
-        classe: BIMBR.Detalhe
+        classe: BIMBR.Propriedade
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -10510,7 +10497,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Det_49
-        classe: BIMBR.Detalhe
+        classe: BIMBR.Propriedade
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -10518,7 +10505,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Det_50
-        classe: BIMBR.Detalhe
+        classe: BIMBR.Propriedade
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -10526,7 +10513,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Det_51
-        classe: BIMBR.Detalhe
+        classe: BIMBR.Propriedade
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -10534,7 +10521,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Det_52
-        classe: BIMBR.Detalhe
+        classe: BIMBR.Propriedade
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -10542,7 +10529,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Det_53
-        classe: BIMBR.Detalhe
+        classe: BIMBR.Propriedade
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -10550,7 +10537,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Det_54
-        classe: BIMBR.Detalhe
+        classe: BIMBR.Propriedade
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -10558,7 +10545,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Det_55
-        classe: BIMBR.Detalhe
+        classe: BIMBR.Propriedade
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -10566,7 +10553,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Det_56
-        classe: BIMBR.Detalhe
+        classe: BIMBR.Propriedade
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -10574,7 +10561,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Det_57
-        classe: BIMBR.Detalhe
+        classe: BIMBR.Propriedade
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -10582,7 +10569,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Det_58
-        classe: BIMBR.Detalhe
+        classe: BIMBR.Propriedade
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -10590,7 +10577,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Det_59
-        classe: BIMBR.Detalhe
+        classe: BIMBR.Propriedade
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -10598,7 +10585,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Det_60
-        classe: BIMBR.Detalhe
+        classe: BIMBR.Propriedade
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -10606,7 +10593,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Det_61
-        classe: BIMBR.Detalhe
+        classe: BIMBR.Propriedade
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -10614,7 +10601,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Det_62
-        classe: BIMBR.Detalhe
+        classe: BIMBR.Propriedade
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -10622,7 +10609,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Det_63
-        classe: BIMBR.Detalhe
+        classe: BIMBR.Propriedade
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -10630,7 +10617,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Det_64
-        classe: BIMBR.Detalhe
+        classe: BIMBR.Propriedade
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -10638,7 +10625,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Det_65
-        classe: BIMBR.Detalhe
+        classe: BIMBR.Propriedade
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -10646,7 +10633,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Det_66
-        classe: BIMBR.Detalhe
+        classe: BIMBR.Propriedade
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -10654,7 +10641,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Det_67
-        classe: BIMBR.Detalhe
+        classe: BIMBR.Propriedade
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -10662,7 +10649,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Det_68
-        classe: BIMBR.Detalhe
+        classe: BIMBR.Propriedade
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -10670,7 +10657,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Det_69
-        classe: BIMBR.Detalhe
+        classe: BIMBR.Propriedade
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -10678,7 +10665,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Det_70
-        classe: BIMBR.Detalhe
+        classe: BIMBR.Propriedade
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -10686,7 +10673,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Det_71
-        classe: BIMBR.Detalhe
+        classe: BIMBR.Propriedade
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -10694,7 +10681,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Det_72
-        classe: BIMBR.Detalhe
+        classe: BIMBR.Propriedade
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -10702,7 +10689,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Det_73
-        classe: BIMBR.Detalhe
+        classe: BIMBR.Propriedade
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -10710,7 +10697,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Det_74
-        classe: BIMBR.Detalhe
+        classe: BIMBR.Propriedade
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -10718,7 +10705,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Det_75
-        classe: BIMBR.Detalhe
+        classe: BIMBR.Propriedade
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -10726,7 +10713,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Det_76
-        classe: BIMBR.Detalhe
+        classe: BIMBR.Propriedade
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -10734,7 +10721,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Det_77
-        classe: BIMBR.Detalhe
+        classe: BIMBR.Propriedade
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -10742,7 +10729,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Det_78
-        classe: BIMBR.Detalhe
+        classe: BIMBR.Propriedade
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -10750,7 +10737,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Det_79
-        classe: BIMBR.Detalhe
+        classe: BIMBR.Propriedade
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -10758,7 +10745,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Det_80
-        classe: BIMBR.Detalhe
+        classe: BIMBR.Propriedade
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -10766,7 +10753,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Det_81
-        classe: BIMBR.Detalhe
+        classe: BIMBR.Propriedade
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -10774,7 +10761,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Det_82
-        classe: BIMBR.Detalhe
+        classe: BIMBR.Propriedade
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -10782,7 +10769,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Det_83
-        classe: BIMBR.Detalhe
+        classe: BIMBR.Propriedade
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -10790,7 +10777,7 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Det_84
-        classe: BIMBR.Detalhe
+        classe: BIMBR.Propriedade
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -10798,14 +10785,14 @@ Ontologia:
 
     - Indivíduo:
         nome: IDS_Det_85
-        classe: BIMBR.Detalhe
+        classe: BIMBR.Propriedade
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
           descrição: "Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0001
+        nome: IDS_Req_0001
         classe: BIMBR.Requisito.A.Ambiente
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -10820,7 +10807,7 @@ Ontologia:
           descrição: "Ambiente"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0002
+        nome: IDS_Req_0002
         classe: BIMBR.Requisito.A.Ambiente
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -10835,7 +10822,7 @@ Ontologia:
           descrição: "Ambiente"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0003
+        nome: IDS_Req_0003
         classe: BIMBR.Requisito.A.Ambiente
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -10850,7 +10837,7 @@ Ontologia:
           descrição: "Ambiente"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0004
+        nome: IDS_Req_0004
         classe: BIMBR.Requisito.A.Ambiente
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -10865,7 +10852,7 @@ Ontologia:
           descrição: "Ambiente"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0005
+        nome: IDS_Req_0005
         classe: BIMBR.Requisito.A.Ambiente
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -10880,7 +10867,7 @@ Ontologia:
           descrição: "Ambiente"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0006
+        nome: IDS_Req_0006
         classe: BIMBR.Requisito.A.Ambiente
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -10895,7 +10882,7 @@ Ontologia:
           descrição: "Ambiente"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0007
+        nome: IDS_Req_0007
         classe: BIMBR.Requisito.A.Ambiente
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -10910,7 +10897,7 @@ Ontologia:
           descrição: "Ambiente"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0008
+        nome: IDS_Req_0008
         classe: BIMBR.Requisito.A.Ambiente
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -10925,7 +10912,7 @@ Ontologia:
           descrição: "Ambiente"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0009
+        nome: IDS_Req_0009
         classe: BIMBR.Requisito.A.Ambiente
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -10940,7 +10927,7 @@ Ontologia:
           descrição: "Ambiente"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0010
+        nome: IDS_Req_0010
         classe: BIMBR.Requisito.A.Ambiente
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -10955,7 +10942,7 @@ Ontologia:
           descrição: "Ambiente"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0011
+        nome: IDS_Req_0011
         classe: BIMBR.Requisito.A.Ambiente
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -10970,7 +10957,7 @@ Ontologia:
           descrição: "Ambiente"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0012
+        nome: IDS_Req_0012
         classe: BIMBR.Requisito.A.Ambiente
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -10985,7 +10972,7 @@ Ontologia:
           descrição: "Ambiente"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0013
+        nome: IDS_Req_0013
         classe: BIMBR.Requisito.A.Ambiente
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -11000,7 +10987,7 @@ Ontologia:
           descrição: "Ambiente"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0014
+        nome: IDS_Req_0014
         classe: BIMBR.Requisito.A.Ambiente
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -11015,7 +11002,7 @@ Ontologia:
           descrição: "Ambiente"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0015
+        nome: IDS_Req_0015
         classe: BIMBR.Requisito.A.Ambiente
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -11030,7 +11017,7 @@ Ontologia:
           descrição: "Ambiente"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0016
+        nome: IDS_Req_0016
         classe: BIMBR.Requisito.A.Ambiente
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -11045,7 +11032,7 @@ Ontologia:
           descrição: "Ambiente"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0017
+        nome: IDS_Req_0017
         classe: BIMBR.Requisito.A.Ambiente
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -11060,7 +11047,7 @@ Ontologia:
           descrição: "Ambiente"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0018
+        nome: IDS_Req_0018
         classe: BIMBR.Requisito.A.Ambiente
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -11075,7 +11062,7 @@ Ontologia:
           descrição: "Ambiente"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0019
+        nome: IDS_Req_0019
         classe: BIMBR.Requisito.A.Ambiente
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -11090,7 +11077,7 @@ Ontologia:
           descrição: "Ambiente"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0020
+        nome: IDS_Req_0020
         classe: BIMBR.Requisito.A.Ambiente
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -11105,7 +11092,7 @@ Ontologia:
           descrição: "Ambiente"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0021
+        nome: IDS_Req_0021
         classe: BIMBR.Requisito.A.Ambiente
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -11120,7 +11107,7 @@ Ontologia:
           descrição: "Ambiente"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0022
+        nome: IDS_Req_0022
         classe: BIMBR.Requisito.A.Ambiente
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -11135,7 +11122,7 @@ Ontologia:
           descrição: "Ambiente"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0023
+        nome: IDS_Req_0023
         classe: BIMBR.Requisito.A.Ambiente
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -11150,7 +11137,7 @@ Ontologia:
           descrição: "Ambiente"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0024
+        nome: IDS_Req_0024
         classe: BIMBR.Requisito.A.Ambiente
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -11165,7 +11152,7 @@ Ontologia:
           descrição: "Ambiente"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0025
+        nome: IDS_Req_0025
         classe: BIMBR.Requisito.A.Ambiente
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -11180,7 +11167,7 @@ Ontologia:
           descrição: "Ambiente"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0026
+        nome: IDS_Req_0026
         classe: BIMBR.Requisito.A.Ambiente
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -11195,7 +11182,7 @@ Ontologia:
           descrição: "Ambiente"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0027
+        nome: IDS_Req_0027
         classe: BIMBR.Requisito.A.Ambiente
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -11210,7 +11197,7 @@ Ontologia:
           descrição: "Ambiente"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0028
+        nome: IDS_Req_0028
         classe: BIMBR.Requisito.A.Ambiente
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -11225,7 +11212,7 @@ Ontologia:
           descrição: "Ambiente"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0029
+        nome: IDS_Req_0029
         classe: BIMBR.Requisito.A.Ambiente
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -11240,7 +11227,7 @@ Ontologia:
           descrição: "Ambiente"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0030
+        nome: IDS_Req_0030
         classe: BIMBR.Requisito.A.Ambiente
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -11255,7 +11242,7 @@ Ontologia:
           descrição: "Ambiente"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0031
+        nome: IDS_Req_0031
         classe: BIMBR.Requisito.A.Ambiente
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -11270,7 +11257,7 @@ Ontologia:
           descrição: "Ambiente"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0032
+        nome: IDS_Req_0032
         classe: BIMBR.Requisito.A.Ambiente
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -11285,7 +11272,7 @@ Ontologia:
           descrição: "Ambiente"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0033
+        nome: IDS_Req_0033
         classe: BIMBR.Requisito.A.Ambiente
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -11300,7 +11287,7 @@ Ontologia:
           descrição: "Ambiente"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0034
+        nome: IDS_Req_0034
         classe: BIMBR.Requisito.A.Ambiente
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -11315,7 +11302,7 @@ Ontologia:
           descrição: "Ambiente"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0035
+        nome: IDS_Req_0035
         classe: BIMBR.Requisito.A.Ambiente
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -11330,7 +11317,7 @@ Ontologia:
           descrição: "Ambiente"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0036
+        nome: IDS_Req_0036
         classe: BIMBR.Requisito.A.Ambiente
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -11345,7 +11332,7 @@ Ontologia:
           descrição: "Ambiente"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0037
+        nome: IDS_Req_0037
         classe: BIMBR.Requisito.A.Ambiente
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -11360,7 +11347,7 @@ Ontologia:
           descrição: "Ambiente"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0038
+        nome: IDS_Req_0038
         classe: BIMBR.Requisito.A.Ambiente
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -11375,7 +11362,7 @@ Ontologia:
           descrição: "Ambiente"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0039
+        nome: IDS_Req_0039
         classe: BIMBR.Requisito.A.Ambiente
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -11390,7 +11377,7 @@ Ontologia:
           descrição: "Ambiente"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0040
+        nome: IDS_Req_0040
         classe: BIMBR.Requisito.A.Ambiente
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -11405,7 +11392,7 @@ Ontologia:
           descrição: "Ambiente"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0041
+        nome: IDS_Req_0041
         classe: BIMBR.Requisito.A.Ambiente
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -11420,7 +11407,7 @@ Ontologia:
           descrição: "Ambiente"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0042
+        nome: IDS_Req_0042
         classe: BIMBR.Requisito.A.Ambiente
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -11435,7 +11422,7 @@ Ontologia:
           descrição: "Ambiente"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0043
+        nome: IDS_Req_0043
         classe: BIMBR.Requisito.A.Ambiente
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -11450,7 +11437,7 @@ Ontologia:
           descrição: "Ambiente"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0044
+        nome: IDS_Req_0044
         classe: BIMBR.Requisito.A.Ambiente
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -11465,7 +11452,7 @@ Ontologia:
           descrição: "Ambiente"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0045
+        nome: IDS_Req_0045
         classe: BIMBR.Requisito.A.Ambiente
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -11480,7 +11467,7 @@ Ontologia:
           descrição: "Ambiente"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0046
+        nome: IDS_Req_0046
         classe: BIMBR.Requisito.A.Ambiente
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -11495,7 +11482,7 @@ Ontologia:
           descrição: "Ambiente"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0047
+        nome: IDS_Req_0047
         classe: BIMBR.Requisito.A.Ambiente
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -11510,7 +11497,7 @@ Ontologia:
           descrição: "Ambiente"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0048
+        nome: IDS_Req_0048
         classe: BIMBR.Requisito.A.Ambiente
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -11525,7 +11512,7 @@ Ontologia:
           descrição: "Ambiente"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0049
+        nome: IDS_Req_0049
         classe: BIMBR.Requisito.A.Ambiente
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -11540,7 +11527,7 @@ Ontologia:
           descrição: "Ambiente"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0050
+        nome: IDS_Req_0050
         classe: BIMBR.Requisito.A.Ambiente
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -11555,7 +11542,7 @@ Ontologia:
           descrição: "Ambiente"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0051
+        nome: IDS_Req_0051
         classe: BIMBR.Requisito.A.Ambiente
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -11570,7 +11557,7 @@ Ontologia:
           descrição: "Ambiente"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0052
+        nome: IDS_Req_0052
         classe: BIMBR.Requisito.A.Ambiente
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -11585,7 +11572,7 @@ Ontologia:
           descrição: "Ambiente"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0053
+        nome: IDS_Req_0053
         classe: BIMBR.Requisito.A.Ambiente
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -11600,7 +11587,7 @@ Ontologia:
           descrição: "Ambiente"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0054
+        nome: IDS_Req_0054
         classe: BIMBR.Requisito.A.Ambiente
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -11615,7 +11602,7 @@ Ontologia:
           descrição: "Ambiente"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0055
+        nome: IDS_Req_0055
         classe: BIMBR.Requisito.A.Ambiente
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -11630,7 +11617,7 @@ Ontologia:
           descrição: "Ambiente"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0056
+        nome: IDS_Req_0056
         classe: BIMBR.Requisito.A.Ambiente
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -11645,7 +11632,7 @@ Ontologia:
           descrição: "Ambiente"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0057
+        nome: IDS_Req_0057
         classe: BIMBR.Requisito.A.Cobertura
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -11660,7 +11647,7 @@ Ontologia:
           descrição: "Cobertura ou telhado"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0058
+        nome: IDS_Req_0058
         classe: BIMBR.Requisito.A.Cobertura
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -11675,7 +11662,7 @@ Ontologia:
           descrição: "Cobertura ou telhado"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0059
+        nome: IDS_Req_0059
         classe: BIMBR.Requisito.A.Cobertura
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -11690,7 +11677,7 @@ Ontologia:
           descrição: "Cobertura ou telhado"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0060
+        nome: IDS_Req_0060
         classe: BIMBR.Requisito.A.Cobertura
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -11705,7 +11692,7 @@ Ontologia:
           descrição: "Cobertura ou telhado"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0061
+        nome: IDS_Req_0061
         classe: BIMBR.Requisito.A.Cobertura
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -11720,7 +11707,7 @@ Ontologia:
           descrição: "Cobertura ou telhado"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0062
+        nome: IDS_Req_0062
         classe: BIMBR.Requisito.A.Cobertura
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -11735,7 +11722,7 @@ Ontologia:
           descrição: "Cobertura ou telhado"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0063
+        nome: IDS_Req_0063
         classe: BIMBR.Requisito.A.Cobertura
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -11750,7 +11737,7 @@ Ontologia:
           descrição: "Cobertura ou telhado"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0064
+        nome: IDS_Req_0064
         classe: BIMBR.Requisito.A.Cobertura
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -11765,7 +11752,7 @@ Ontologia:
           descrição: "Cobertura ou telhado"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0065
+        nome: IDS_Req_0065
         classe: BIMBR.Requisito.A.Cobertura
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -11780,7 +11767,7 @@ Ontologia:
           descrição: "Cobertura ou telhado"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0066
+        nome: IDS_Req_0066
         classe: BIMBR.Requisito.A.Cobertura
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -11795,7 +11782,7 @@ Ontologia:
           descrição: "Cobertura ou telhado"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0067
+        nome: IDS_Req_0067
         classe: BIMBR.Requisito.A.Cobertura
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -11810,7 +11797,7 @@ Ontologia:
           descrição: "Cobertura ou telhado"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0068
+        nome: IDS_Req_0068
         classe: BIMBR.Requisito.A.Cobertura
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -11825,7 +11812,7 @@ Ontologia:
           descrição: "Cobertura ou telhado"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0069
+        nome: IDS_Req_0069
         classe: BIMBR.Requisito.A.Cobertura
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -11840,7 +11827,7 @@ Ontologia:
           descrição: "Cobertura ou telhado"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0070
+        nome: IDS_Req_0070
         classe: BIMBR.Requisito.A.Cobertura
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -11855,7 +11842,7 @@ Ontologia:
           descrição: "Cobertura ou telhado"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0071
+        nome: IDS_Req_0071
         classe: BIMBR.Requisito.A.Cobertura
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -11870,7 +11857,7 @@ Ontologia:
           descrição: "Cobertura ou telhado"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0072
+        nome: IDS_Req_0072
         classe: BIMBR.Requisito.A.Cobertura
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -11885,7 +11872,7 @@ Ontologia:
           descrição: "Cobertura ou telhado"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0073
+        nome: IDS_Req_0073
         classe: BIMBR.Requisito.A.Cobertura
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -11900,7 +11887,7 @@ Ontologia:
           descrição: "Cobertura ou telhado"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0074
+        nome: IDS_Req_0074
         classe: BIMBR.Requisito.A.Cobertura
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -11915,7 +11902,7 @@ Ontologia:
           descrição: "Cobertura ou telhado"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0075
+        nome: IDS_Req_0075
         classe: BIMBR.Requisito.A.Cobertura
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -11930,7 +11917,7 @@ Ontologia:
           descrição: "Cobertura ou telhado"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0076
+        nome: IDS_Req_0076
         classe: BIMBR.Requisito.A.Cobertura
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -11945,7 +11932,7 @@ Ontologia:
           descrição: "Cobertura ou telhado"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0077
+        nome: IDS_Req_0077
         classe: BIMBR.Requisito.A.Cobertura
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -11960,7 +11947,7 @@ Ontologia:
           descrição: "Cobertura ou telhado"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0078
+        nome: IDS_Req_0078
         classe: BIMBR.Requisito.A.Cobertura
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -11975,7 +11962,7 @@ Ontologia:
           descrição: "Cobertura ou telhado"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0079
+        nome: IDS_Req_0079
         classe: BIMBR.Requisito.A.Cobertura
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -11990,7 +11977,7 @@ Ontologia:
           descrição: "Cobertura ou telhado"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0080
+        nome: IDS_Req_0080
         classe: BIMBR.Requisito.A.Cobertura
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -12005,7 +11992,7 @@ Ontologia:
           descrição: "Cobertura ou telhado"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0081
+        nome: IDS_Req_0081
         classe: BIMBR.Requisito.A.Cobertura
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -12020,7 +12007,7 @@ Ontologia:
           descrição: "Cobertura ou telhado"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0082
+        nome: IDS_Req_0082
         classe: BIMBR.Requisito.A.Cobertura
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -12035,7 +12022,7 @@ Ontologia:
           descrição: "Cobertura ou telhado"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0083
+        nome: IDS_Req_0083
         classe: BIMBR.Requisito.A.Cobertura
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -12050,7 +12037,7 @@ Ontologia:
           descrição: "Cobertura ou telhado"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0084
+        nome: IDS_Req_0084
         classe: BIMBR.Requisito.A.Cobertura
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -12065,7 +12052,7 @@ Ontologia:
           descrição: "Cobertura ou telhado"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0085
+        nome: IDS_Req_0085
         classe: BIMBR.Requisito.A.Cobertura
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -12080,7 +12067,7 @@ Ontologia:
           descrição: "Cobertura ou telhado"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0086
+        nome: IDS_Req_0086
         classe: BIMBR.Requisito.A.Cobertura
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -12095,7 +12082,7 @@ Ontologia:
           descrição: "Cobertura ou telhado"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0087
+        nome: IDS_Req_0087
         classe: BIMBR.Requisito.A.Cobertura
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -12110,7 +12097,7 @@ Ontologia:
           descrição: "Cobertura ou telhado"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0088
+        nome: IDS_Req_0088
         classe: BIMBR.Requisito.A.Cobertura
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -12125,7 +12112,7 @@ Ontologia:
           descrição: "Cobertura ou telhado"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0089
+        nome: IDS_Req_0089
         classe: BIMBR.Requisito.A.Cobertura
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -12140,7 +12127,7 @@ Ontologia:
           descrição: "Cobertura ou telhado"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0090
+        nome: IDS_Req_0090
         classe: BIMBR.Requisito.A.Cobertura
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -12155,7 +12142,7 @@ Ontologia:
           descrição: "Cobertura ou telhado"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0091
+        nome: IDS_Req_0091
         classe: BIMBR.Requisito.A.Cobertura
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -12170,7 +12157,7 @@ Ontologia:
           descrição: "Cobertura ou telhado"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0092
+        nome: IDS_Req_0092
         classe: BIMBR.Requisito.A.Cobertura
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -12185,7 +12172,7 @@ Ontologia:
           descrição: "Cobertura ou telhado"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0093
+        nome: IDS_Req_0093
         classe: BIMBR.Requisito.A.Cobertura
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -12200,7 +12187,7 @@ Ontologia:
           descrição: "Cobertura ou telhado"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0094
+        nome: IDS_Req_0094
         classe: BIMBR.Requisito.A.Cobertura
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -12215,7 +12202,7 @@ Ontologia:
           descrição: "Cobertura ou telhado"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0095
+        nome: IDS_Req_0095
         classe: BIMBR.Requisito.A.Cobertura
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -12230,7 +12217,7 @@ Ontologia:
           descrição: "Cobertura ou telhado"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0096
+        nome: IDS_Req_0096
         classe: BIMBR.Requisito.A.Cobertura
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -12245,7 +12232,7 @@ Ontologia:
           descrição: "Cobertura ou telhado"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0097
+        nome: IDS_Req_0097
         classe: BIMBR.Requisito.A.Cobertura
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -12260,7 +12247,7 @@ Ontologia:
           descrição: "Cobertura ou telhado"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0098
+        nome: IDS_Req_0098
         classe: BIMBR.Requisito.A.Cobertura
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -12275,7 +12262,7 @@ Ontologia:
           descrição: "Cobertura ou telhado"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0099
+        nome: IDS_Req_0099
         classe: BIMBR.Requisito.A.Cobertura
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -12290,7 +12277,7 @@ Ontologia:
           descrição: "Cobertura ou telhado"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0100
+        nome: IDS_Req_0100
         classe: BIMBR.Requisito.A.Cobertura
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -12305,7 +12292,7 @@ Ontologia:
           descrição: "Cobertura ou telhado"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0101
+        nome: IDS_Req_0101
         classe: BIMBR.Requisito.A.Cobertura
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -12320,7 +12307,7 @@ Ontologia:
           descrição: "Cobertura ou telhado"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0102
+        nome: IDS_Req_0102
         classe: BIMBR.Requisito.A.Cobertura
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -12335,7 +12322,7 @@ Ontologia:
           descrição: "Cobertura ou telhado"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0103
+        nome: IDS_Req_0103
         classe: BIMBR.Requisito.A.Cobertura
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -12350,7 +12337,7 @@ Ontologia:
           descrição: "Cobertura ou telhado"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0104
+        nome: IDS_Req_0104
         classe: BIMBR.Requisito.A.Cobertura
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -12365,7 +12352,7 @@ Ontologia:
           descrição: "Cobertura ou telhado"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0105
+        nome: IDS_Req_0105
         classe: BIMBR.Requisito.A.Cobertura
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -12380,7 +12367,7 @@ Ontologia:
           descrição: "Cobertura ou telhado"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0106
+        nome: IDS_Req_0106
         classe: BIMBR.Requisito.A.Cobertura
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -12395,7 +12382,7 @@ Ontologia:
           descrição: "Cobertura ou telhado"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0107
+        nome: IDS_Req_0107
         classe: BIMBR.Requisito.A.Cobertura
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -12410,7 +12397,7 @@ Ontologia:
           descrição: "Cobertura ou telhado"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0108
+        nome: IDS_Req_0108
         classe: BIMBR.Requisito.A.Cobertura
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -12425,7 +12412,7 @@ Ontologia:
           descrição: "Cobertura ou telhado"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0109
+        nome: IDS_Req_0109
         classe: BIMBR.Requisito.A.Cobertura
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -12440,7 +12427,7 @@ Ontologia:
           descrição: "Cobertura ou telhado"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0110
+        nome: IDS_Req_0110
         classe: BIMBR.Requisito.A.Cobertura
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -12455,7 +12442,7 @@ Ontologia:
           descrição: "Cobertura ou telhado"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0111
+        nome: IDS_Req_0111
         classe: BIMBR.Requisito.A.Cobertura
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -12470,7 +12457,7 @@ Ontologia:
           descrição: "Cobertura ou telhado"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0112
+        nome: IDS_Req_0112
         classe: BIMBR.Requisito.A.Cobertura
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -12485,7 +12472,7 @@ Ontologia:
           descrição: "Cobertura ou telhado"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0113
+        nome: IDS_Req_0113
         classe: BIMBR.Requisito.A.Cobertura
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -12500,7 +12487,7 @@ Ontologia:
           descrição: "Cobertura ou telhado"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0114
+        nome: IDS_Req_0114
         classe: BIMBR.Requisito.A.Cobertura
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -12515,7 +12502,7 @@ Ontologia:
           descrição: "Cobertura ou telhado"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0115
+        nome: IDS_Req_0115
         classe: BIMBR.Requisito.A.Cobertura
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -12530,7 +12517,7 @@ Ontologia:
           descrição: "Cobertura ou telhado"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0116
+        nome: IDS_Req_0116
         classe: BIMBR.Requisito.A.Edificação
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -12545,7 +12532,7 @@ Ontologia:
           descrição: "Edificação"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0117
+        nome: IDS_Req_0117
         classe: BIMBR.Requisito.A.Edificação
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -12560,7 +12547,7 @@ Ontologia:
           descrição: "Edificação"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0118
+        nome: IDS_Req_0118
         classe: BIMBR.Requisito.A.Edificação
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -12575,7 +12562,7 @@ Ontologia:
           descrição: "Edificação"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0119
+        nome: IDS_Req_0119
         classe: BIMBR.Requisito.A.Edificação
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -12590,7 +12577,7 @@ Ontologia:
           descrição: "Edificação"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0120
+        nome: IDS_Req_0120
         classe: BIMBR.Requisito.A.Edificação
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -12605,7 +12592,7 @@ Ontologia:
           descrição: "Edificação"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0121
+        nome: IDS_Req_0121
         classe: BIMBR.Requisito.A.Edificação
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -12620,7 +12607,7 @@ Ontologia:
           descrição: "Edificação"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0122
+        nome: IDS_Req_0122
         classe: BIMBR.Requisito.A.Edificação
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -12635,7 +12622,7 @@ Ontologia:
           descrição: "Edificação"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0123
+        nome: IDS_Req_0123
         classe: BIMBR.Requisito.A.Edificação
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -12650,7 +12637,7 @@ Ontologia:
           descrição: "Edificação"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0124
+        nome: IDS_Req_0124
         classe: BIMBR.Requisito.A.Edificação
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -12665,7 +12652,7 @@ Ontologia:
           descrição: "Edificação"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0125
+        nome: IDS_Req_0125
         classe: BIMBR.Requisito.A.Edificação
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -12680,7 +12667,7 @@ Ontologia:
           descrição: "Edificação"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0126
+        nome: IDS_Req_0126
         classe: BIMBR.Requisito.A.Edificação
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -12695,7 +12682,7 @@ Ontologia:
           descrição: "Edificação"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0127
+        nome: IDS_Req_0127
         classe: BIMBR.Requisito.A.Edificação
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -12710,7 +12697,7 @@ Ontologia:
           descrição: "Edificação"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0128
+        nome: IDS_Req_0128
         classe: BIMBR.Requisito.A.Edificação
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -12725,7 +12712,7 @@ Ontologia:
           descrição: "Edificação"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0129
+        nome: IDS_Req_0129
         classe: BIMBR.Requisito.A.Edificação
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -12740,7 +12727,7 @@ Ontologia:
           descrição: "Edificação"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0130
+        nome: IDS_Req_0130
         classe: BIMBR.Requisito.A.Edificação
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -12755,7 +12742,7 @@ Ontologia:
           descrição: "Edificação"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0131
+        nome: IDS_Req_0131
         classe: BIMBR.Requisito.A.Edificação
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -12770,7 +12757,7 @@ Ontologia:
           descrição: "Edificação"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0132
+        nome: IDS_Req_0132
         classe: BIMBR.Requisito.A.Edificação
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -12785,7 +12772,7 @@ Ontologia:
           descrição: "Edificação"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0133
+        nome: IDS_Req_0133
         classe: BIMBR.Requisito.A.Edificação
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -12800,7 +12787,7 @@ Ontologia:
           descrição: "Edificação"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0134
+        nome: IDS_Req_0134
         classe: BIMBR.Requisito.A.Edificação
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -12815,7 +12802,7 @@ Ontologia:
           descrição: "Edificação"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0135
+        nome: IDS_Req_0135
         classe: BIMBR.Requisito.A.Edificação
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -12830,7 +12817,7 @@ Ontologia:
           descrição: "Edificação"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0136
+        nome: IDS_Req_0136
         classe: BIMBR.Requisito.A.Edificação
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -12845,7 +12832,7 @@ Ontologia:
           descrição: "Edificação"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0137
+        nome: IDS_Req_0137
         classe: BIMBR.Requisito.A.Edificação
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -12860,7 +12847,7 @@ Ontologia:
           descrição: "Edificação"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0138
+        nome: IDS_Req_0138
         classe: BIMBR.Requisito.A.Edificação
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -12875,7 +12862,7 @@ Ontologia:
           descrição: "Edificação"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0139
+        nome: IDS_Req_0139
         classe: BIMBR.Requisito.A.Edificação
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -12890,7 +12877,7 @@ Ontologia:
           descrição: "Edificação"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0140
+        nome: IDS_Req_0140
         classe: BIMBR.Requisito.A.Edificação
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -12905,7 +12892,7 @@ Ontologia:
           descrição: "Edificação"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0141
+        nome: IDS_Req_0141
         classe: BIMBR.Requisito.A.Edificação
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -12920,7 +12907,7 @@ Ontologia:
           descrição: "Edificação"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0142
+        nome: IDS_Req_0142
         classe: BIMBR.Requisito.A.Edificação
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -12935,7 +12922,7 @@ Ontologia:
           descrição: "Edificação"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0143
+        nome: IDS_Req_0143
         classe: BIMBR.Requisito.A.Edificação
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -12950,7 +12937,7 @@ Ontologia:
           descrição: "Edificação"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0144
+        nome: IDS_Req_0144
         classe: BIMBR.Requisito.A.Edificação.Pavimento
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -12965,7 +12952,7 @@ Ontologia:
           descrição: "Pavimento"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0145
+        nome: IDS_Req_0145
         classe: BIMBR.Requisito.A.Edificação.Pavimento
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -12980,7 +12967,7 @@ Ontologia:
           descrição: "Pavimento"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0146
+        nome: IDS_Req_0146
         classe: BIMBR.Requisito.A.Edificação.Pavimento
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -12995,7 +12982,7 @@ Ontologia:
           descrição: "Pavimento"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0147
+        nome: IDS_Req_0147
         classe: BIMBR.Requisito.A.Edificação.Pavimento
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -13010,7 +12997,7 @@ Ontologia:
           descrição: "Pavimento"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0148
+        nome: IDS_Req_0148
         classe: BIMBR.Requisito.A.Edificação.Pavimento
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -13025,7 +13012,7 @@ Ontologia:
           descrição: "Pavimento"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0149
+        nome: IDS_Req_0149
         classe: BIMBR.Requisito.A.Edificação.Pavimento
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -13040,7 +13027,7 @@ Ontologia:
           descrição: "Pavimento"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0150
+        nome: IDS_Req_0150
         classe: BIMBR.Requisito.A.Edificação.Pavimento
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -13055,7 +13042,7 @@ Ontologia:
           descrição: "Pavimento"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0151
+        nome: IDS_Req_0151
         classe: BIMBR.Requisito.A.Edificação.Pavimento
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -13070,7 +13057,7 @@ Ontologia:
           descrição: "Pavimento"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0152
+        nome: IDS_Req_0152
         classe: BIMBR.Requisito.A.Edificação.Pavimento
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -13085,7 +13072,7 @@ Ontologia:
           descrição: "Pavimento"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0153
+        nome: IDS_Req_0153
         classe: BIMBR.Requisito.A.Edificação.Pavimento
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -13100,7 +13087,7 @@ Ontologia:
           descrição: "Pavimento"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0154
+        nome: IDS_Req_0154
         classe: BIMBR.Requisito.A.Edificação.Pavimento
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -13115,7 +13102,7 @@ Ontologia:
           descrição: "Pavimento"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0155
+        nome: IDS_Req_0155
         classe: BIMBR.Requisito.A.Edificação.Pavimento
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -13130,7 +13117,7 @@ Ontologia:
           descrição: "Pavimento"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0156
+        nome: IDS_Req_0156
         classe: BIMBR.Requisito.A.Edificação.Pavimento
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -13145,7 +13132,7 @@ Ontologia:
           descrição: "Pavimento"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0157
+        nome: IDS_Req_0157
         classe: BIMBR.Requisito.A.Edificação.Pavimento
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -13160,7 +13147,7 @@ Ontologia:
           descrição: "Pavimento"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0158
+        nome: IDS_Req_0158
         classe: BIMBR.Requisito.A.Edificação.Pavimento
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -13175,7 +13162,7 @@ Ontologia:
           descrição: "Pavimento"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0159
+        nome: IDS_Req_0159
         classe: BIMBR.Requisito.A.Edificação.Pavimento
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -13190,7 +13177,7 @@ Ontologia:
           descrição: "Pavimento"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0160
+        nome: IDS_Req_0160
         classe: BIMBR.Requisito.A.Escada
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -13205,7 +13192,7 @@ Ontologia:
           descrição: "Escada"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0161
+        nome: IDS_Req_0161
         classe: BIMBR.Requisito.A.Escada
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -13220,7 +13207,7 @@ Ontologia:
           descrição: "Escada"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0162
+        nome: IDS_Req_0162
         classe: BIMBR.Requisito.A.Escada
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -13235,7 +13222,7 @@ Ontologia:
           descrição: "Escada"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0163
+        nome: IDS_Req_0163
         classe: BIMBR.Requisito.A.Escada
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -13250,7 +13237,7 @@ Ontologia:
           descrição: "Escada"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0164
+        nome: IDS_Req_0164
         classe: BIMBR.Requisito.A.Escada
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -13265,7 +13252,7 @@ Ontologia:
           descrição: "Escada"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0165
+        nome: IDS_Req_0165
         classe: BIMBR.Requisito.A.Escada
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -13280,7 +13267,7 @@ Ontologia:
           descrição: "Escada"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0166
+        nome: IDS_Req_0166
         classe: BIMBR.Requisito.A.Escada
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -13295,7 +13282,7 @@ Ontologia:
           descrição: "Escada"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0167
+        nome: IDS_Req_0167
         classe: BIMBR.Requisito.A.Escada
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -13310,7 +13297,7 @@ Ontologia:
           descrição: "Escada"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0168
+        nome: IDS_Req_0168
         classe: BIMBR.Requisito.A.Escada
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -13325,7 +13312,7 @@ Ontologia:
           descrição: "Escada"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0169
+        nome: IDS_Req_0169
         classe: BIMBR.Requisito.A.Escada
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -13340,7 +13327,7 @@ Ontologia:
           descrição: "Escada"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0170
+        nome: IDS_Req_0170
         classe: BIMBR.Requisito.A.Escada
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -13355,7 +13342,7 @@ Ontologia:
           descrição: "Escada"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0171
+        nome: IDS_Req_0171
         classe: BIMBR.Requisito.A.Escada
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -13370,7 +13357,7 @@ Ontologia:
           descrição: "Escada"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0172
+        nome: IDS_Req_0172
         classe: BIMBR.Requisito.A.Escada
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -13385,7 +13372,7 @@ Ontologia:
           descrição: "Escada"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0173
+        nome: IDS_Req_0173
         classe: BIMBR.Requisito.A.Escada
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -13400,7 +13387,7 @@ Ontologia:
           descrição: "Escada"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0174
+        nome: IDS_Req_0174
         classe: BIMBR.Requisito.A.Escada
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -13415,7 +13402,7 @@ Ontologia:
           descrição: "Escada"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0175
+        nome: IDS_Req_0175
         classe: BIMBR.Requisito.A.Escada
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -13430,7 +13417,7 @@ Ontologia:
           descrição: "Escada"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0176
+        nome: IDS_Req_0176
         classe: BIMBR.Requisito.A.Escada
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -13445,7 +13432,7 @@ Ontologia:
           descrição: "Escada"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0177
+        nome: IDS_Req_0177
         classe: BIMBR.Requisito.A.Escada
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -13460,7 +13447,7 @@ Ontologia:
           descrição: "Escada"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0178
+        nome: IDS_Req_0178
         classe: BIMBR.Requisito.A.Escada
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -13475,7 +13462,7 @@ Ontologia:
           descrição: "Escada"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0179
+        nome: IDS_Req_0179
         classe: BIMBR.Requisito.A.Escada
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -13490,7 +13477,7 @@ Ontologia:
           descrição: "Escada"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0180
+        nome: IDS_Req_0180
         classe: BIMBR.Requisito.A.Escada
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -13505,7 +13492,7 @@ Ontologia:
           descrição: "Escada"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0181
+        nome: IDS_Req_0181
         classe: BIMBR.Requisito.A.Escada
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -13520,7 +13507,7 @@ Ontologia:
           descrição: "Escada"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0182
+        nome: IDS_Req_0182
         classe: BIMBR.Requisito.A.Escada
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -13535,7 +13522,7 @@ Ontologia:
           descrição: "Escada"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0183
+        nome: IDS_Req_0183
         classe: BIMBR.Requisito.A.Escada
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -13550,7 +13537,7 @@ Ontologia:
           descrição: "Escada"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0184
+        nome: IDS_Req_0184
         classe: BIMBR.Requisito.A.Escada
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -13565,7 +13552,7 @@ Ontologia:
           descrição: "Escada"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0185
+        nome: IDS_Req_0185
         classe: BIMBR.Requisito.A.Escada
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -13580,7 +13567,7 @@ Ontologia:
           descrição: "Escada"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0186
+        nome: IDS_Req_0186
         classe: BIMBR.Requisito.A.Escada
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -13595,7 +13582,7 @@ Ontologia:
           descrição: "Escada"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0187
+        nome: IDS_Req_0187
         classe: BIMBR.Requisito.A.Escada
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -13610,7 +13597,7 @@ Ontologia:
           descrição: "Escada"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0188
+        nome: IDS_Req_0188
         classe: BIMBR.Requisito.A.Escada
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -13625,7 +13612,7 @@ Ontologia:
           descrição: "Escada"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0189
+        nome: IDS_Req_0189
         classe: BIMBR.Requisito.A.Escada
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -13640,7 +13627,7 @@ Ontologia:
           descrição: "Escada"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0190
+        nome: IDS_Req_0190
         classe: BIMBR.Requisito.A.Escada
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -13655,7 +13642,7 @@ Ontologia:
           descrição: "Escada"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0191
+        nome: IDS_Req_0191
         classe: BIMBR.Requisito.A.Escada
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -13670,7 +13657,7 @@ Ontologia:
           descrição: "Escada"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0192
+        nome: IDS_Req_0192
         classe: BIMBR.Requisito.A.Escada
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -13685,7 +13672,7 @@ Ontologia:
           descrição: "Escada"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0193
+        nome: IDS_Req_0193
         classe: BIMBR.Requisito.A.Escada
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -13700,7 +13687,7 @@ Ontologia:
           descrição: "Escada"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0194
+        nome: IDS_Req_0194
         classe: BIMBR.Requisito.A.Escada
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -13715,7 +13702,7 @@ Ontologia:
           descrição: "Escada"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0195
+        nome: IDS_Req_0195
         classe: BIMBR.Requisito.A.Escada
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -13730,7 +13717,7 @@ Ontologia:
           descrição: "Escada"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0196
+        nome: IDS_Req_0196
         classe: BIMBR.Requisito.A.Escada
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -13745,7 +13732,7 @@ Ontologia:
           descrição: "Escada"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0197
+        nome: IDS_Req_0197
         classe: BIMBR.Requisito.A.Escada
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -13760,7 +13747,7 @@ Ontologia:
           descrição: "Escada"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0198
+        nome: IDS_Req_0198
         classe: BIMBR.Requisito.A.Escada
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -13775,7 +13762,7 @@ Ontologia:
           descrição: "Escada"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0199
+        nome: IDS_Req_0199
         classe: BIMBR.Requisito.A.Escada
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -13790,7 +13777,7 @@ Ontologia:
           descrição: "Escada"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0200
+        nome: IDS_Req_0200
         classe: BIMBR.Requisito.A.Escada
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -13805,7 +13792,7 @@ Ontologia:
           descrição: "Escada"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0201
+        nome: IDS_Req_0201
         classe: BIMBR.Requisito.A.Escada
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -13820,7 +13807,7 @@ Ontologia:
           descrição: "Escada"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0202
+        nome: IDS_Req_0202
         classe: BIMBR.Requisito.A.Escada
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -13835,7 +13822,7 @@ Ontologia:
           descrição: "Escada"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0203
+        nome: IDS_Req_0203
         classe: BIMBR.Requisito.A.Escada
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -13850,7 +13837,7 @@ Ontologia:
           descrição: "Escada"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0204
+        nome: IDS_Req_0204
         classe: BIMBR.Requisito.A.Escada
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -13865,7 +13852,7 @@ Ontologia:
           descrição: "Escada"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0205
+        nome: IDS_Req_0205
         classe: BIMBR.Requisito.A.Escada
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -13880,7 +13867,7 @@ Ontologia:
           descrição: "Escada"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0206
+        nome: IDS_Req_0206
         classe: BIMBR.Requisito.A.Escada
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -13895,7 +13882,7 @@ Ontologia:
           descrição: "Escada"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0207
+        nome: IDS_Req_0207
         classe: BIMBR.Requisito.A.Escada
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -13910,7 +13897,7 @@ Ontologia:
           descrição: "Escada"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0208
+        nome: IDS_Req_0208
         classe: BIMBR.Requisito.A.Escada
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -13925,7 +13912,7 @@ Ontologia:
           descrição: "Escada"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0209
+        nome: IDS_Req_0209
         classe: BIMBR.Requisito.A.Escada
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -13940,7 +13927,7 @@ Ontologia:
           descrição: "Escada"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0210
+        nome: IDS_Req_0210
         classe: BIMBR.Requisito.A.Escada
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -13955,7 +13942,7 @@ Ontologia:
           descrição: "Escada"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0211
+        nome: IDS_Req_0211
         classe: BIMBR.Requisito.A.Escada
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -13970,7 +13957,7 @@ Ontologia:
           descrição: "Escada"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0212
+        nome: IDS_Req_0212
         classe: BIMBR.Requisito.A.Escada
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -13985,7 +13972,7 @@ Ontologia:
           descrição: "Escada"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0213
+        nome: IDS_Req_0213
         classe: BIMBR.Requisito.A.Escada
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -14000,7 +13987,7 @@ Ontologia:
           descrição: "Escada"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0214
+        nome: IDS_Req_0214
         classe: BIMBR.Requisito.A.Escada
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -14015,7 +14002,7 @@ Ontologia:
           descrição: "Escada"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0215
+        nome: IDS_Req_0215
         classe: BIMBR.Requisito.A.Escada
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -14030,7 +14017,7 @@ Ontologia:
           descrição: "Escada"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0216
+        nome: IDS_Req_0216
         classe: BIMBR.Requisito.A.Escada
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -14045,7 +14032,7 @@ Ontologia:
           descrição: "Escada"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0217
+        nome: IDS_Req_0217
         classe: BIMBR.Requisito.A.Escada
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -14060,7 +14047,7 @@ Ontologia:
           descrição: "Escada"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0218
+        nome: IDS_Req_0218
         classe: BIMBR.Requisito.A.Escada
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -14075,7 +14062,7 @@ Ontologia:
           descrição: "Escada"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0219
+        nome: IDS_Req_0219
         classe: BIMBR.Requisito.A.Escada
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -14090,7 +14077,7 @@ Ontologia:
           descrição: "Escada"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0220
+        nome: IDS_Req_0220
         classe: BIMBR.Requisito.A.Escada
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -14105,7 +14092,7 @@ Ontologia:
           descrição: "Escada"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0221
+        nome: IDS_Req_0221
         classe: BIMBR.Requisito.A.Escada
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -14120,7 +14107,7 @@ Ontologia:
           descrição: "Escada"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0222
+        nome: IDS_Req_0222
         classe: BIMBR.Requisito.A.Escada
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -14135,7 +14122,7 @@ Ontologia:
           descrição: "Escada"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0223
+        nome: IDS_Req_0223
         classe: BIMBR.Requisito.A.Escada
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -14150,7 +14137,7 @@ Ontologia:
           descrição: "Escada"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0224
+        nome: IDS_Req_0224
         classe: BIMBR.Requisito.A.Escada
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -14165,7 +14152,7 @@ Ontologia:
           descrição: "Escada"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0225
+        nome: IDS_Req_0225
         classe: BIMBR.Requisito.A.Escada
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -14180,7 +14167,7 @@ Ontologia:
           descrição: "Escada"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0226
+        nome: IDS_Req_0226
         classe: BIMBR.Requisito.A.Escada
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -14195,7 +14182,7 @@ Ontologia:
           descrição: "Escada"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0227
+        nome: IDS_Req_0227
         classe: BIMBR.Requisito.A.Escada
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -14210,7 +14197,7 @@ Ontologia:
           descrição: "Escada"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0228
+        nome: IDS_Req_0228
         classe: BIMBR.Requisito.A.Forro
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -14225,7 +14212,7 @@ Ontologia:
           descrição: "Forro"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0229
+        nome: IDS_Req_0229
         classe: BIMBR.Requisito.A.Forro
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -14240,7 +14227,7 @@ Ontologia:
           descrição: "Forro"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0230
+        nome: IDS_Req_0230
         classe: BIMBR.Requisito.A.Forro
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -14255,7 +14242,7 @@ Ontologia:
           descrição: "Forro"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0231
+        nome: IDS_Req_0231
         classe: BIMBR.Requisito.A.Forro
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -14270,7 +14257,7 @@ Ontologia:
           descrição: "Forro"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0232
+        nome: IDS_Req_0232
         classe: BIMBR.Requisito.A.Forro
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -14285,7 +14272,7 @@ Ontologia:
           descrição: "Forro"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0233
+        nome: IDS_Req_0233
         classe: BIMBR.Requisito.A.Forro
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -14300,7 +14287,7 @@ Ontologia:
           descrição: "Forro"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0234
+        nome: IDS_Req_0234
         classe: BIMBR.Requisito.A.Forro
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -14315,7 +14302,7 @@ Ontologia:
           descrição: "Forro"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0235
+        nome: IDS_Req_0235
         classe: BIMBR.Requisito.A.Forro
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -14330,7 +14317,7 @@ Ontologia:
           descrição: "Forro"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0236
+        nome: IDS_Req_0236
         classe: BIMBR.Requisito.A.Forro
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -14345,7 +14332,7 @@ Ontologia:
           descrição: "Forro"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0237
+        nome: IDS_Req_0237
         classe: BIMBR.Requisito.A.Forro
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -14360,7 +14347,7 @@ Ontologia:
           descrição: "Forro"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0238
+        nome: IDS_Req_0238
         classe: BIMBR.Requisito.A.Forro
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -14375,7 +14362,7 @@ Ontologia:
           descrição: "Forro"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0239
+        nome: IDS_Req_0239
         classe: BIMBR.Requisito.A.Forro
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -14390,7 +14377,7 @@ Ontologia:
           descrição: "Forro"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0240
+        nome: IDS_Req_0240
         classe: BIMBR.Requisito.A.Forro
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -14405,7 +14392,7 @@ Ontologia:
           descrição: "Forro"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0241
+        nome: IDS_Req_0241
         classe: BIMBR.Requisito.A.Forro
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -14420,7 +14407,7 @@ Ontologia:
           descrição: "Forro"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0242
+        nome: IDS_Req_0242
         classe: BIMBR.Requisito.A.Forro
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -14435,7 +14422,7 @@ Ontologia:
           descrição: "Forro"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0243
+        nome: IDS_Req_0243
         classe: BIMBR.Requisito.A.Forro
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -14450,7 +14437,7 @@ Ontologia:
           descrição: "Forro"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0244
+        nome: IDS_Req_0244
         classe: BIMBR.Requisito.A.Forro
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -14465,7 +14452,7 @@ Ontologia:
           descrição: "Forro"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0245
+        nome: IDS_Req_0245
         classe: BIMBR.Requisito.A.Forro
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -14480,7 +14467,7 @@ Ontologia:
           descrição: "Forro"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0246
+        nome: IDS_Req_0246
         classe: BIMBR.Requisito.A.Forro
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -14495,7 +14482,7 @@ Ontologia:
           descrição: "Forro"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0247
+        nome: IDS_Req_0247
         classe: BIMBR.Requisito.A.Forro
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -14510,7 +14497,7 @@ Ontologia:
           descrição: "Forro"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0248
+        nome: IDS_Req_0248
         classe: BIMBR.Requisito.A.Forro
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -14525,7 +14512,7 @@ Ontologia:
           descrição: "Forro"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0249
+        nome: IDS_Req_0249
         classe: BIMBR.Requisito.A.Forro
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -14540,7 +14527,7 @@ Ontologia:
           descrição: "Forro"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0250
+        nome: IDS_Req_0250
         classe: BIMBR.Requisito.A.Forro
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -14555,7 +14542,7 @@ Ontologia:
           descrição: "Forro"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0251
+        nome: IDS_Req_0251
         classe: BIMBR.Requisito.A.Forro
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -14570,7 +14557,7 @@ Ontologia:
           descrição: "Forro"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0252
+        nome: IDS_Req_0252
         classe: BIMBR.Requisito.A.Forro
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -14585,7 +14572,7 @@ Ontologia:
           descrição: "Forro"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0253
+        nome: IDS_Req_0253
         classe: BIMBR.Requisito.A.Forro
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -14600,7 +14587,7 @@ Ontologia:
           descrição: "Forro"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0254
+        nome: IDS_Req_0254
         classe: BIMBR.Requisito.A.Forro
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -14615,7 +14602,7 @@ Ontologia:
           descrição: "Forro"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0255
+        nome: IDS_Req_0255
         classe: BIMBR.Requisito.A.Forro
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -14630,7 +14617,7 @@ Ontologia:
           descrição: "Forro"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0256
+        nome: IDS_Req_0256
         classe: BIMBR.Requisito.A.Forro
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -14645,7 +14632,7 @@ Ontologia:
           descrição: "Forro"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0257
+        nome: IDS_Req_0257
         classe: BIMBR.Requisito.A.Forro
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -14660,7 +14647,7 @@ Ontologia:
           descrição: "Forro"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0258
+        nome: IDS_Req_0258
         classe: BIMBR.Requisito.A.Forro
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -14675,7 +14662,7 @@ Ontologia:
           descrição: "Forro"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0259
+        nome: IDS_Req_0259
         classe: BIMBR.Requisito.A.Forro
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -14690,7 +14677,7 @@ Ontologia:
           descrição: "Forro"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0260
+        nome: IDS_Req_0260
         classe: BIMBR.Requisito.A.Forro
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -14705,7 +14692,7 @@ Ontologia:
           descrição: "Forro"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0261
+        nome: IDS_Req_0261
         classe: BIMBR.Requisito.A.Forro
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -14720,7 +14707,7 @@ Ontologia:
           descrição: "Forro"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0262
+        nome: IDS_Req_0262
         classe: BIMBR.Requisito.A.Forro
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -14735,7 +14722,7 @@ Ontologia:
           descrição: "Forro"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0263
+        nome: IDS_Req_0263
         classe: BIMBR.Requisito.A.Forro
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -14750,7 +14737,7 @@ Ontologia:
           descrição: "Forro"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0264
+        nome: IDS_Req_0264
         classe: BIMBR.Requisito.A.Forro
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -14765,7 +14752,7 @@ Ontologia:
           descrição: "Forro"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0265
+        nome: IDS_Req_0265
         classe: BIMBR.Requisito.A.Forro
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -14780,7 +14767,7 @@ Ontologia:
           descrição: "Forro"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0266
+        nome: IDS_Req_0266
         classe: BIMBR.Requisito.A.Forro
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -14795,7 +14782,7 @@ Ontologia:
           descrição: "Forro"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0267
+        nome: IDS_Req_0267
         classe: BIMBR.Requisito.A.Forro
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -14810,7 +14797,7 @@ Ontologia:
           descrição: "Forro"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0268
+        nome: IDS_Req_0268
         classe: BIMBR.Requisito.A.Forro
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -14825,7 +14812,7 @@ Ontologia:
           descrição: "Forro"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0269
+        nome: IDS_Req_0269
         classe: BIMBR.Requisito.A.Forro
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -14840,7 +14827,7 @@ Ontologia:
           descrição: "Forro"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0270
+        nome: IDS_Req_0270
         classe: BIMBR.Requisito.A.Forro
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -14855,7 +14842,7 @@ Ontologia:
           descrição: "Forro"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0271
+        nome: IDS_Req_0271
         classe: BIMBR.Requisito.A.Forro
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -14870,7 +14857,7 @@ Ontologia:
           descrição: "Forro"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0272
+        nome: IDS_Req_0272
         classe: BIMBR.Requisito.A.Forro
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -14885,7 +14872,7 @@ Ontologia:
           descrição: "Forro"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0273
+        nome: IDS_Req_0273
         classe: BIMBR.Requisito.A.Forro
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -14900,7 +14887,7 @@ Ontologia:
           descrição: "Forro"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0274
+        nome: IDS_Req_0274
         classe: BIMBR.Requisito.A.Forro
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -14915,7 +14902,7 @@ Ontologia:
           descrição: "Forro"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0275
+        nome: IDS_Req_0275
         classe: BIMBR.Requisito.A.Forro
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -14930,7 +14917,7 @@ Ontologia:
           descrição: "Forro"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0276
+        nome: IDS_Req_0276
         classe: BIMBR.Requisito.A.Forro
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -14945,7 +14932,7 @@ Ontologia:
           descrição: "Forro"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0277
+        nome: IDS_Req_0277
         classe: BIMBR.Requisito.A.Forro
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -14960,7 +14947,7 @@ Ontologia:
           descrição: "Forro"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0278
+        nome: IDS_Req_0278
         classe: BIMBR.Requisito.A.Forro
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -14975,7 +14962,7 @@ Ontologia:
           descrição: "Forro"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0279
+        nome: IDS_Req_0279
         classe: BIMBR.Requisito.A.Forro
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -14990,7 +14977,7 @@ Ontologia:
           descrição: "Forro"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0280
+        nome: IDS_Req_0280
         classe: BIMBR.Requisito.A.Forro
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -15005,7 +14992,7 @@ Ontologia:
           descrição: "Forro"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0281
+        nome: IDS_Req_0281
         classe: BIMBR.Requisito.A.Forro
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -15020,7 +15007,7 @@ Ontologia:
           descrição: "Forro"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0282
+        nome: IDS_Req_0282
         classe: BIMBR.Requisito.A.Forro
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -15035,7 +15022,7 @@ Ontologia:
           descrição: "Forro"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0283
+        nome: IDS_Req_0283
         classe: BIMBR.Requisito.A.Guarda.Corpo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -15050,7 +15037,7 @@ Ontologia:
           descrição: "Guarda-corpo ou corrimão"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0284
+        nome: IDS_Req_0284
         classe: BIMBR.Requisito.A.Guarda.Corpo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -15065,7 +15052,7 @@ Ontologia:
           descrição: "Guarda-corpo ou corrimão"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0285
+        nome: IDS_Req_0285
         classe: BIMBR.Requisito.A.Guarda.Corpo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -15080,7 +15067,7 @@ Ontologia:
           descrição: "Guarda-corpo ou corrimão"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0286
+        nome: IDS_Req_0286
         classe: BIMBR.Requisito.A.Guarda.Corpo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -15095,7 +15082,7 @@ Ontologia:
           descrição: "Guarda-corpo ou corrimão"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0287
+        nome: IDS_Req_0287
         classe: BIMBR.Requisito.A.Guarda.Corpo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -15110,7 +15097,7 @@ Ontologia:
           descrição: "Guarda-corpo ou corrimão"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0288
+        nome: IDS_Req_0288
         classe: BIMBR.Requisito.A.Guarda.Corpo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -15125,7 +15112,7 @@ Ontologia:
           descrição: "Guarda-corpo ou corrimão"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0289
+        nome: IDS_Req_0289
         classe: BIMBR.Requisito.A.Guarda.Corpo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -15140,7 +15127,7 @@ Ontologia:
           descrição: "Guarda-corpo ou corrimão"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0290
+        nome: IDS_Req_0290
         classe: BIMBR.Requisito.A.Guarda.Corpo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -15155,7 +15142,7 @@ Ontologia:
           descrição: "Guarda-corpo ou corrimão"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0291
+        nome: IDS_Req_0291
         classe: BIMBR.Requisito.A.Guarda.Corpo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -15170,7 +15157,7 @@ Ontologia:
           descrição: "Guarda-corpo ou corrimão"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0292
+        nome: IDS_Req_0292
         classe: BIMBR.Requisito.A.Guarda.Corpo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -15185,7 +15172,7 @@ Ontologia:
           descrição: "Guarda-corpo ou corrimão"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0293
+        nome: IDS_Req_0293
         classe: BIMBR.Requisito.A.Guarda.Corpo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -15200,7 +15187,7 @@ Ontologia:
           descrição: "Guarda-corpo ou corrimão"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0294
+        nome: IDS_Req_0294
         classe: BIMBR.Requisito.A.Guarda.Corpo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -15215,7 +15202,7 @@ Ontologia:
           descrição: "Guarda-corpo ou corrimão"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0295
+        nome: IDS_Req_0295
         classe: BIMBR.Requisito.A.Guarda.Corpo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -15230,7 +15217,7 @@ Ontologia:
           descrição: "Guarda-corpo ou corrimão"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0296
+        nome: IDS_Req_0296
         classe: BIMBR.Requisito.A.Guarda.Corpo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -15245,7 +15232,7 @@ Ontologia:
           descrição: "Guarda-corpo ou corrimão"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0297
+        nome: IDS_Req_0297
         classe: BIMBR.Requisito.A.Guarda.Corpo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -15260,7 +15247,7 @@ Ontologia:
           descrição: "Guarda-corpo ou corrimão"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0298
+        nome: IDS_Req_0298
         classe: BIMBR.Requisito.A.Guarda.Corpo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -15275,7 +15262,7 @@ Ontologia:
           descrição: "Guarda-corpo ou corrimão"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0299
+        nome: IDS_Req_0299
         classe: BIMBR.Requisito.A.Guarda.Corpo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -15290,7 +15277,7 @@ Ontologia:
           descrição: "Guarda-corpo ou corrimão"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0300
+        nome: IDS_Req_0300
         classe: BIMBR.Requisito.A.Guarda.Corpo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -15305,7 +15292,7 @@ Ontologia:
           descrição: "Guarda-corpo ou corrimão"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0301
+        nome: IDS_Req_0301
         classe: BIMBR.Requisito.A.Guarda.Corpo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -15320,7 +15307,7 @@ Ontologia:
           descrição: "Guarda-corpo ou corrimão"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0302
+        nome: IDS_Req_0302
         classe: BIMBR.Requisito.A.Guarda.Corpo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -15335,7 +15322,7 @@ Ontologia:
           descrição: "Guarda-corpo ou corrimão"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0303
+        nome: IDS_Req_0303
         classe: BIMBR.Requisito.A.Guarda.Corpo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -15350,7 +15337,7 @@ Ontologia:
           descrição: "Guarda-corpo ou corrimão"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0304
+        nome: IDS_Req_0304
         classe: BIMBR.Requisito.A.Guarda.Corpo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -15365,7 +15352,7 @@ Ontologia:
           descrição: "Guarda-corpo ou corrimão"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0305
+        nome: IDS_Req_0305
         classe: BIMBR.Requisito.A.Guarda.Corpo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -15380,7 +15367,7 @@ Ontologia:
           descrição: "Guarda-corpo ou corrimão"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0306
+        nome: IDS_Req_0306
         classe: BIMBR.Requisito.A.Guarda.Corpo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -15395,7 +15382,7 @@ Ontologia:
           descrição: "Guarda-corpo ou corrimão"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0307
+        nome: IDS_Req_0307
         classe: BIMBR.Requisito.A.Guarda.Corpo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -15410,7 +15397,7 @@ Ontologia:
           descrição: "Guarda-corpo ou corrimão"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0308
+        nome: IDS_Req_0308
         classe: BIMBR.Requisito.A.Guarda.Corpo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -15425,7 +15412,7 @@ Ontologia:
           descrição: "Guarda-corpo ou corrimão"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0309
+        nome: IDS_Req_0309
         classe: BIMBR.Requisito.A.Guarda.Corpo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -15440,7 +15427,7 @@ Ontologia:
           descrição: "Guarda-corpo ou corrimão"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0310
+        nome: IDS_Req_0310
         classe: BIMBR.Requisito.A.Guarda.Corpo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -15455,7 +15442,7 @@ Ontologia:
           descrição: "Guarda-corpo ou corrimão"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0311
+        nome: IDS_Req_0311
         classe: BIMBR.Requisito.A.Guarda.Corpo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -15470,7 +15457,7 @@ Ontologia:
           descrição: "Guarda-corpo ou corrimão"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0312
+        nome: IDS_Req_0312
         classe: BIMBR.Requisito.A.Guarda.Corpo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -15485,7 +15472,7 @@ Ontologia:
           descrição: "Guarda-corpo ou corrimão"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0313
+        nome: IDS_Req_0313
         classe: BIMBR.Requisito.A.Guarda.Corpo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -15500,7 +15487,7 @@ Ontologia:
           descrição: "Guarda-corpo ou corrimão"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0314
+        nome: IDS_Req_0314
         classe: BIMBR.Requisito.A.Guarda.Corpo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -15515,7 +15502,7 @@ Ontologia:
           descrição: "Guarda-corpo ou corrimão"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0315
+        nome: IDS_Req_0315
         classe: BIMBR.Requisito.A.Guarda.Corpo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -15530,7 +15517,7 @@ Ontologia:
           descrição: "Guarda-corpo ou corrimão"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0316
+        nome: IDS_Req_0316
         classe: BIMBR.Requisito.A.Guarda.Corpo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -15545,7 +15532,7 @@ Ontologia:
           descrição: "Guarda-corpo ou corrimão"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0317
+        nome: IDS_Req_0317
         classe: BIMBR.Requisito.A.Guarda.Corpo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -15560,7 +15547,7 @@ Ontologia:
           descrição: "Guarda-corpo ou corrimão"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0318
+        nome: IDS_Req_0318
         classe: BIMBR.Requisito.A.Guarda.Corpo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -15575,7 +15562,7 @@ Ontologia:
           descrição: "Guarda-corpo ou corrimão"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0319
+        nome: IDS_Req_0319
         classe: BIMBR.Requisito.A.Guarda.Corpo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -15590,7 +15577,7 @@ Ontologia:
           descrição: "Guarda-corpo ou corrimão"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0320
+        nome: IDS_Req_0320
         classe: BIMBR.Requisito.A.Guarda.Corpo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -15605,7 +15592,7 @@ Ontologia:
           descrição: "Guarda-corpo ou corrimão"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0321
+        nome: IDS_Req_0321
         classe: BIMBR.Requisito.A.Guarda.Corpo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -15620,7 +15607,7 @@ Ontologia:
           descrição: "Guarda-corpo ou corrimão"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0322
+        nome: IDS_Req_0322
         classe: BIMBR.Requisito.A.Guarda.Corpo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -15635,7 +15622,7 @@ Ontologia:
           descrição: "Guarda-corpo ou corrimão"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0323
+        nome: IDS_Req_0323
         classe: BIMBR.Requisito.A.Guarda.Corpo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -15650,7 +15637,7 @@ Ontologia:
           descrição: "Guarda-corpo ou corrimão"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0324
+        nome: IDS_Req_0324
         classe: BIMBR.Requisito.A.Guarda.Corpo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -15665,7 +15652,7 @@ Ontologia:
           descrição: "Guarda-corpo ou corrimão"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0325
+        nome: IDS_Req_0325
         classe: BIMBR.Requisito.A.Guarda.Corpo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -15680,7 +15667,7 @@ Ontologia:
           descrição: "Guarda-corpo ou corrimão"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0326
+        nome: IDS_Req_0326
         classe: BIMBR.Requisito.A.Guarda.Corpo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -15695,7 +15682,7 @@ Ontologia:
           descrição: "Guarda-corpo ou corrimão"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0327
+        nome: IDS_Req_0327
         classe: BIMBR.Requisito.A.Guarda.Corpo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -15710,7 +15697,7 @@ Ontologia:
           descrição: "Guarda-corpo ou corrimão"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0328
+        nome: IDS_Req_0328
         classe: BIMBR.Requisito.A.Guarda.Corpo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -15725,7 +15712,7 @@ Ontologia:
           descrição: "Guarda-corpo ou corrimão"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0329
+        nome: IDS_Req_0329
         classe: BIMBR.Requisito.A.Guarda.Corpo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -15740,7 +15727,7 @@ Ontologia:
           descrição: "Guarda-corpo ou corrimão"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0330
+        nome: IDS_Req_0330
         classe: BIMBR.Requisito.A.Guarda.Corpo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -15755,7 +15742,7 @@ Ontologia:
           descrição: "Guarda-corpo ou corrimão"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0331
+        nome: IDS_Req_0331
         classe: BIMBR.Requisito.A.Guarda.Corpo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -15770,7 +15757,7 @@ Ontologia:
           descrição: "Guarda-corpo ou corrimão"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0332
+        nome: IDS_Req_0332
         classe: BIMBR.Requisito.A.Guarda.Corpo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -15785,7 +15772,7 @@ Ontologia:
           descrição: "Guarda-corpo ou corrimão"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0333
+        nome: IDS_Req_0333
         classe: BIMBR.Requisito.A.Guarda.Corpo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -15800,7 +15787,7 @@ Ontologia:
           descrição: "Guarda-corpo ou corrimão"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0334
+        nome: IDS_Req_0334
         classe: BIMBR.Requisito.A.Guarda.Corpo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -15815,7 +15802,7 @@ Ontologia:
           descrição: "Guarda-corpo ou corrimão"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0335
+        nome: IDS_Req_0335
         classe: BIMBR.Requisito.A.Guarda.Corpo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -15830,7 +15817,7 @@ Ontologia:
           descrição: "Guarda-corpo ou corrimão"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0336
+        nome: IDS_Req_0336
         classe: BIMBR.Requisito.A.Guarda.Corpo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -15845,7 +15832,7 @@ Ontologia:
           descrição: "Guarda-corpo ou corrimão"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0337
+        nome: IDS_Req_0337
         classe: BIMBR.Requisito.A.Guarda.Corpo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -15860,7 +15847,7 @@ Ontologia:
           descrição: "Guarda-corpo ou corrimão"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0338
+        nome: IDS_Req_0338
         classe: BIMBR.Requisito.A.Janela
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -15875,7 +15862,7 @@ Ontologia:
           descrição: "Janela"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0339
+        nome: IDS_Req_0339
         classe: BIMBR.Requisito.A.Janela
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -15890,7 +15877,7 @@ Ontologia:
           descrição: "Janela"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0340
+        nome: IDS_Req_0340
         classe: BIMBR.Requisito.A.Janela
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -15905,7 +15892,7 @@ Ontologia:
           descrição: "Janela"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0341
+        nome: IDS_Req_0341
         classe: BIMBR.Requisito.A.Janela
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -15920,7 +15907,7 @@ Ontologia:
           descrição: "Janela"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0342
+        nome: IDS_Req_0342
         classe: BIMBR.Requisito.A.Janela
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -15935,7 +15922,7 @@ Ontologia:
           descrição: "Janela"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0343
+        nome: IDS_Req_0343
         classe: BIMBR.Requisito.A.Janela
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -15950,7 +15937,7 @@ Ontologia:
           descrição: "Janela"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0344
+        nome: IDS_Req_0344
         classe: BIMBR.Requisito.A.Janela
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -15965,7 +15952,7 @@ Ontologia:
           descrição: "Janela"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0345
+        nome: IDS_Req_0345
         classe: BIMBR.Requisito.A.Janela
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -15980,7 +15967,7 @@ Ontologia:
           descrição: "Janela"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0346
+        nome: IDS_Req_0346
         classe: BIMBR.Requisito.A.Janela
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -15995,7 +15982,7 @@ Ontologia:
           descrição: "Janela"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0347
+        nome: IDS_Req_0347
         classe: BIMBR.Requisito.A.Janela
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -16010,7 +15997,7 @@ Ontologia:
           descrição: "Janela"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0348
+        nome: IDS_Req_0348
         classe: BIMBR.Requisito.A.Janela
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -16025,7 +16012,7 @@ Ontologia:
           descrição: "Janela"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0349
+        nome: IDS_Req_0349
         classe: BIMBR.Requisito.A.Janela
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -16040,7 +16027,7 @@ Ontologia:
           descrição: "Janela"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0350
+        nome: IDS_Req_0350
         classe: BIMBR.Requisito.A.Janela
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -16055,7 +16042,7 @@ Ontologia:
           descrição: "Janela"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0351
+        nome: IDS_Req_0351
         classe: BIMBR.Requisito.A.Janela
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -16070,7 +16057,7 @@ Ontologia:
           descrição: "Janela"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0352
+        nome: IDS_Req_0352
         classe: BIMBR.Requisito.A.Janela
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -16085,7 +16072,7 @@ Ontologia:
           descrição: "Janela"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0353
+        nome: IDS_Req_0353
         classe: BIMBR.Requisito.A.Janela
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -16100,7 +16087,7 @@ Ontologia:
           descrição: "Janela"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0354
+        nome: IDS_Req_0354
         classe: BIMBR.Requisito.A.Janela
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -16115,7 +16102,7 @@ Ontologia:
           descrição: "Janela"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0355
+        nome: IDS_Req_0355
         classe: BIMBR.Requisito.A.Janela
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -16130,7 +16117,7 @@ Ontologia:
           descrição: "Janela"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0356
+        nome: IDS_Req_0356
         classe: BIMBR.Requisito.A.Janela
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -16145,7 +16132,7 @@ Ontologia:
           descrição: "Janela"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0357
+        nome: IDS_Req_0357
         classe: BIMBR.Requisito.A.Janela
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -16160,7 +16147,7 @@ Ontologia:
           descrição: "Janela"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0358
+        nome: IDS_Req_0358
         classe: BIMBR.Requisito.A.Janela
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -16175,7 +16162,7 @@ Ontologia:
           descrição: "Janela"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0359
+        nome: IDS_Req_0359
         classe: BIMBR.Requisito.A.Janela
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -16190,7 +16177,7 @@ Ontologia:
           descrição: "Janela"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0360
+        nome: IDS_Req_0360
         classe: BIMBR.Requisito.A.Janela
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -16205,7 +16192,7 @@ Ontologia:
           descrição: "Janela"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0361
+        nome: IDS_Req_0361
         classe: BIMBR.Requisito.A.Janela
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -16220,7 +16207,7 @@ Ontologia:
           descrição: "Janela"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0362
+        nome: IDS_Req_0362
         classe: BIMBR.Requisito.A.Janela
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -16235,7 +16222,7 @@ Ontologia:
           descrição: "Janela"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0363
+        nome: IDS_Req_0363
         classe: BIMBR.Requisito.A.Janela
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -16250,7 +16237,7 @@ Ontologia:
           descrição: "Janela"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0364
+        nome: IDS_Req_0364
         classe: BIMBR.Requisito.A.Janela
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -16265,7 +16252,7 @@ Ontologia:
           descrição: "Janela"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0365
+        nome: IDS_Req_0365
         classe: BIMBR.Requisito.A.Janela
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -16280,7 +16267,7 @@ Ontologia:
           descrição: "Janela"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0366
+        nome: IDS_Req_0366
         classe: BIMBR.Requisito.A.Janela
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -16295,7 +16282,7 @@ Ontologia:
           descrição: "Janela"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0367
+        nome: IDS_Req_0367
         classe: BIMBR.Requisito.A.Janela
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -16310,7 +16297,7 @@ Ontologia:
           descrição: "Janela"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0368
+        nome: IDS_Req_0368
         classe: BIMBR.Requisito.A.Janela
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -16325,7 +16312,7 @@ Ontologia:
           descrição: "Janela"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0369
+        nome: IDS_Req_0369
         classe: BIMBR.Requisito.A.Janela
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -16340,7 +16327,7 @@ Ontologia:
           descrição: "Janela"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0370
+        nome: IDS_Req_0370
         classe: BIMBR.Requisito.A.Janela
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -16355,7 +16342,7 @@ Ontologia:
           descrição: "Janela"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0371
+        nome: IDS_Req_0371
         classe: BIMBR.Requisito.A.Janela
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -16370,7 +16357,7 @@ Ontologia:
           descrição: "Janela"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0372
+        nome: IDS_Req_0372
         classe: BIMBR.Requisito.A.Janela
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -16385,7 +16372,7 @@ Ontologia:
           descrição: "Janela"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0373
+        nome: IDS_Req_0373
         classe: BIMBR.Requisito.A.Janela
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -16400,7 +16387,7 @@ Ontologia:
           descrição: "Janela"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0374
+        nome: IDS_Req_0374
         classe: BIMBR.Requisito.A.Janela
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -16415,7 +16402,7 @@ Ontologia:
           descrição: "Janela"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0375
+        nome: IDS_Req_0375
         classe: BIMBR.Requisito.A.Janela
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -16430,7 +16417,7 @@ Ontologia:
           descrição: "Janela"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0376
+        nome: IDS_Req_0376
         classe: BIMBR.Requisito.A.Janela
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -16445,7 +16432,7 @@ Ontologia:
           descrição: "Janela"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0377
+        nome: IDS_Req_0377
         classe: BIMBR.Requisito.A.Janela
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -16460,7 +16447,7 @@ Ontologia:
           descrição: "Janela"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0378
+        nome: IDS_Req_0378
         classe: BIMBR.Requisito.A.Janela
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -16475,7 +16462,7 @@ Ontologia:
           descrição: "Janela"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0379
+        nome: IDS_Req_0379
         classe: BIMBR.Requisito.A.Janela
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -16490,7 +16477,7 @@ Ontologia:
           descrição: "Janela"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0380
+        nome: IDS_Req_0380
         classe: BIMBR.Requisito.A.Janela
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -16505,7 +16492,7 @@ Ontologia:
           descrição: "Janela"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0381
+        nome: IDS_Req_0381
         classe: BIMBR.Requisito.A.Janela
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -16520,7 +16507,7 @@ Ontologia:
           descrição: "Janela"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0382
+        nome: IDS_Req_0382
         classe: BIMBR.Requisito.A.Janela
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -16535,7 +16522,7 @@ Ontologia:
           descrição: "Janela"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0383
+        nome: IDS_Req_0383
         classe: BIMBR.Requisito.A.Janela
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -16550,7 +16537,7 @@ Ontologia:
           descrição: "Janela"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0384
+        nome: IDS_Req_0384
         classe: BIMBR.Requisito.A.Janela
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -16565,7 +16552,7 @@ Ontologia:
           descrição: "Janela"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0385
+        nome: IDS_Req_0385
         classe: BIMBR.Requisito.A.Janela
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -16580,7 +16567,7 @@ Ontologia:
           descrição: "Janela"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0386
+        nome: IDS_Req_0386
         classe: BIMBR.Requisito.A.Janela
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -16595,7 +16582,7 @@ Ontologia:
           descrição: "Janela"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0387
+        nome: IDS_Req_0387
         classe: BIMBR.Requisito.A.Janela
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -16610,7 +16597,7 @@ Ontologia:
           descrição: "Janela"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0388
+        nome: IDS_Req_0388
         classe: BIMBR.Requisito.A.Janela
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -16625,7 +16612,7 @@ Ontologia:
           descrição: "Janela"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0389
+        nome: IDS_Req_0389
         classe: BIMBR.Requisito.A.Janela
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -16640,7 +16627,7 @@ Ontologia:
           descrição: "Janela"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0390
+        nome: IDS_Req_0390
         classe: BIMBR.Requisito.A.Janela
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -16655,7 +16642,7 @@ Ontologia:
           descrição: "Janela"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0391
+        nome: IDS_Req_0391
         classe: BIMBR.Requisito.A.Janela
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -16670,7 +16657,7 @@ Ontologia:
           descrição: "Janela"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0392
+        nome: IDS_Req_0392
         classe: BIMBR.Requisito.A.Janela
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -16685,7 +16672,7 @@ Ontologia:
           descrição: "Janela"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0393
+        nome: IDS_Req_0393
         classe: BIMBR.Requisito.A.Janela
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -16700,7 +16687,7 @@ Ontologia:
           descrição: "Janela"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0394
+        nome: IDS_Req_0394
         classe: BIMBR.Requisito.A.Janela
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -16715,7 +16702,7 @@ Ontologia:
           descrição: "Janela"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0395
+        nome: IDS_Req_0395
         classe: BIMBR.Requisito.A.Janela
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -16730,7 +16717,7 @@ Ontologia:
           descrição: "Janela"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0396
+        nome: IDS_Req_0396
         classe: BIMBR.Requisito.A.Janela
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -16745,7 +16732,7 @@ Ontologia:
           descrição: "Janela"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0397
+        nome: IDS_Req_0397
         classe: BIMBR.Requisito.A.Janela
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -16760,7 +16747,7 @@ Ontologia:
           descrição: "Janela"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0398
+        nome: IDS_Req_0398
         classe: BIMBR.Requisito.A.Janela
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -16775,7 +16762,7 @@ Ontologia:
           descrição: "Janela"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0399
+        nome: IDS_Req_0399
         classe: BIMBR.Requisito.A.Janela
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -16790,7 +16777,7 @@ Ontologia:
           descrição: "Janela"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0400
+        nome: IDS_Req_0400
         classe: BIMBR.Requisito.A.Janela
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -16805,7 +16792,7 @@ Ontologia:
           descrição: "Janela"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0401
+        nome: IDS_Req_0401
         classe: BIMBR.Requisito.A.Janela
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -16820,7 +16807,7 @@ Ontologia:
           descrição: "Janela"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0402
+        nome: IDS_Req_0402
         classe: BIMBR.Requisito.A.Janela
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -16835,7 +16822,7 @@ Ontologia:
           descrição: "Janela"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0403
+        nome: IDS_Req_0403
         classe: BIMBR.Requisito.A.Janela
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -16850,7 +16837,7 @@ Ontologia:
           descrição: "Janela"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0404
+        nome: IDS_Req_0404
         classe: BIMBR.Requisito.A.Janela
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -16865,7 +16852,7 @@ Ontologia:
           descrição: "Janela"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0405
+        nome: IDS_Req_0405
         classe: BIMBR.Requisito.A.Janela
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -16880,7 +16867,7 @@ Ontologia:
           descrição: "Janela"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0406
+        nome: IDS_Req_0406
         classe: BIMBR.Requisito.A.Janela
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -16895,7 +16882,7 @@ Ontologia:
           descrição: "Janela"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0407
+        nome: IDS_Req_0407
         classe: BIMBR.Requisito.A.Parede
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -16910,7 +16897,7 @@ Ontologia:
           descrição: "Parede de vedação"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0408
+        nome: IDS_Req_0408
         classe: BIMBR.Requisito.A.Parede
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -16925,7 +16912,7 @@ Ontologia:
           descrição: "Parede de vedação"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0409
+        nome: IDS_Req_0409
         classe: BIMBR.Requisito.A.Parede
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -16940,7 +16927,7 @@ Ontologia:
           descrição: "Parede de vedação"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0410
+        nome: IDS_Req_0410
         classe: BIMBR.Requisito.A.Parede
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -16955,7 +16942,7 @@ Ontologia:
           descrição: "Parede de vedação"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0411
+        nome: IDS_Req_0411
         classe: BIMBR.Requisito.A.Parede
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -16970,7 +16957,7 @@ Ontologia:
           descrição: "Parede de vedação"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0412
+        nome: IDS_Req_0412
         classe: BIMBR.Requisito.A.Parede
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -16985,7 +16972,7 @@ Ontologia:
           descrição: "Parede de vedação"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0413
+        nome: IDS_Req_0413
         classe: BIMBR.Requisito.A.Parede
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -17000,7 +16987,7 @@ Ontologia:
           descrição: "Parede de vedação"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0414
+        nome: IDS_Req_0414
         classe: BIMBR.Requisito.A.Parede
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -17015,7 +17002,7 @@ Ontologia:
           descrição: "Parede de vedação"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0415
+        nome: IDS_Req_0415
         classe: BIMBR.Requisito.A.Parede
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -17030,7 +17017,7 @@ Ontologia:
           descrição: "Parede de vedação"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0416
+        nome: IDS_Req_0416
         classe: BIMBR.Requisito.A.Parede
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -17045,7 +17032,7 @@ Ontologia:
           descrição: "Parede de vedação"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0417
+        nome: IDS_Req_0417
         classe: BIMBR.Requisito.A.Parede
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -17060,7 +17047,7 @@ Ontologia:
           descrição: "Parede de vedação"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0418
+        nome: IDS_Req_0418
         classe: BIMBR.Requisito.A.Parede
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -17075,7 +17062,7 @@ Ontologia:
           descrição: "Parede de vedação"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0419
+        nome: IDS_Req_0419
         classe: BIMBR.Requisito.A.Parede
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -17090,7 +17077,7 @@ Ontologia:
           descrição: "Parede de vedação"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0420
+        nome: IDS_Req_0420
         classe: BIMBR.Requisito.A.Parede
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -17105,7 +17092,7 @@ Ontologia:
           descrição: "Parede de vedação"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0421
+        nome: IDS_Req_0421
         classe: BIMBR.Requisito.A.Parede
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -17120,7 +17107,7 @@ Ontologia:
           descrição: "Parede de vedação"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0422
+        nome: IDS_Req_0422
         classe: BIMBR.Requisito.A.Parede
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -17135,7 +17122,7 @@ Ontologia:
           descrição: "Parede de vedação"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0423
+        nome: IDS_Req_0423
         classe: BIMBR.Requisito.A.Parede
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -17150,7 +17137,7 @@ Ontologia:
           descrição: "Parede de vedação"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0424
+        nome: IDS_Req_0424
         classe: BIMBR.Requisito.A.Parede
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -17165,7 +17152,7 @@ Ontologia:
           descrição: "Parede de vedação"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0425
+        nome: IDS_Req_0425
         classe: BIMBR.Requisito.A.Parede
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -17180,7 +17167,7 @@ Ontologia:
           descrição: "Parede de vedação"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0426
+        nome: IDS_Req_0426
         classe: BIMBR.Requisito.A.Parede
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -17195,7 +17182,7 @@ Ontologia:
           descrição: "Parede de vedação"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0427
+        nome: IDS_Req_0427
         classe: BIMBR.Requisito.A.Parede
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -17210,7 +17197,7 @@ Ontologia:
           descrição: "Parede de vedação"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0428
+        nome: IDS_Req_0428
         classe: BIMBR.Requisito.A.Parede
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -17225,7 +17212,7 @@ Ontologia:
           descrição: "Parede de vedação"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0429
+        nome: IDS_Req_0429
         classe: BIMBR.Requisito.A.Parede
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -17240,7 +17227,7 @@ Ontologia:
           descrição: "Parede de vedação"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0430
+        nome: IDS_Req_0430
         classe: BIMBR.Requisito.A.Parede
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -17255,7 +17242,7 @@ Ontologia:
           descrição: "Parede de vedação"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0431
+        nome: IDS_Req_0431
         classe: BIMBR.Requisito.A.Parede
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -17270,7 +17257,7 @@ Ontologia:
           descrição: "Parede de vedação"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0432
+        nome: IDS_Req_0432
         classe: BIMBR.Requisito.A.Parede
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -17285,7 +17272,7 @@ Ontologia:
           descrição: "Parede de vedação"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0433
+        nome: IDS_Req_0433
         classe: BIMBR.Requisito.A.Parede
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -17300,7 +17287,7 @@ Ontologia:
           descrição: "Parede de vedação"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0434
+        nome: IDS_Req_0434
         classe: BIMBR.Requisito.A.Parede
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -17315,7 +17302,7 @@ Ontologia:
           descrição: "Parede de vedação"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0435
+        nome: IDS_Req_0435
         classe: BIMBR.Requisito.A.Parede
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -17330,7 +17317,7 @@ Ontologia:
           descrição: "Parede de vedação"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0436
+        nome: IDS_Req_0436
         classe: BIMBR.Requisito.A.Parede
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -17345,7 +17332,7 @@ Ontologia:
           descrição: "Parede de vedação"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0437
+        nome: IDS_Req_0437
         classe: BIMBR.Requisito.A.Parede
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -17360,7 +17347,7 @@ Ontologia:
           descrição: "Parede de vedação"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0438
+        nome: IDS_Req_0438
         classe: BIMBR.Requisito.A.Parede
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -17375,7 +17362,7 @@ Ontologia:
           descrição: "Parede de vedação"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0439
+        nome: IDS_Req_0439
         classe: BIMBR.Requisito.A.Parede
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -17390,7 +17377,7 @@ Ontologia:
           descrição: "Parede de vedação"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0440
+        nome: IDS_Req_0440
         classe: BIMBR.Requisito.A.Parede
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -17405,7 +17392,7 @@ Ontologia:
           descrição: "Parede de vedação"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0441
+        nome: IDS_Req_0441
         classe: BIMBR.Requisito.A.Parede
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -17420,7 +17407,7 @@ Ontologia:
           descrição: "Parede de vedação"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0442
+        nome: IDS_Req_0442
         classe: BIMBR.Requisito.A.Parede
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -17435,7 +17422,7 @@ Ontologia:
           descrição: "Parede de vedação"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0443
+        nome: IDS_Req_0443
         classe: BIMBR.Requisito.A.Parede
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -17450,7 +17437,7 @@ Ontologia:
           descrição: "Parede de vedação"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0444
+        nome: IDS_Req_0444
         classe: BIMBR.Requisito.A.Parede
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -17465,7 +17452,7 @@ Ontologia:
           descrição: "Parede de vedação"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0445
+        nome: IDS_Req_0445
         classe: BIMBR.Requisito.A.Parede
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -17480,7 +17467,7 @@ Ontologia:
           descrição: "Parede de vedação"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0446
+        nome: IDS_Req_0446
         classe: BIMBR.Requisito.A.Parede
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -17495,7 +17482,7 @@ Ontologia:
           descrição: "Parede de vedação"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0447
+        nome: IDS_Req_0447
         classe: BIMBR.Requisito.A.Parede
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -17510,7 +17497,7 @@ Ontologia:
           descrição: "Parede de vedação"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0448
+        nome: IDS_Req_0448
         classe: BIMBR.Requisito.A.Parede
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -17525,7 +17512,7 @@ Ontologia:
           descrição: "Parede de vedação"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0449
+        nome: IDS_Req_0449
         classe: BIMBR.Requisito.A.Parede
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -17540,7 +17527,7 @@ Ontologia:
           descrição: "Parede de vedação"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0450
+        nome: IDS_Req_0450
         classe: BIMBR.Requisito.A.Parede
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -17555,7 +17542,7 @@ Ontologia:
           descrição: "Parede de vedação"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0451
+        nome: IDS_Req_0451
         classe: BIMBR.Requisito.A.Parede
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -17570,7 +17557,7 @@ Ontologia:
           descrição: "Parede de vedação"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0452
+        nome: IDS_Req_0452
         classe: BIMBR.Requisito.A.Parede
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -17585,7 +17572,7 @@ Ontologia:
           descrição: "Parede de vedação"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0453
+        nome: IDS_Req_0453
         classe: BIMBR.Requisito.A.Parede
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -17600,7 +17587,7 @@ Ontologia:
           descrição: "Parede de vedação"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0454
+        nome: IDS_Req_0454
         classe: BIMBR.Requisito.A.Parede
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -17615,7 +17602,7 @@ Ontologia:
           descrição: "Parede de vedação"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0455
+        nome: IDS_Req_0455
         classe: BIMBR.Requisito.A.Parede
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -17630,7 +17617,7 @@ Ontologia:
           descrição: "Parede de vedação"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0456
+        nome: IDS_Req_0456
         classe: BIMBR.Requisito.A.Parede
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -17645,7 +17632,7 @@ Ontologia:
           descrição: "Parede de vedação"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0457
+        nome: IDS_Req_0457
         classe: BIMBR.Requisito.A.Parede
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -17660,7 +17647,7 @@ Ontologia:
           descrição: "Parede de vedação"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0458
+        nome: IDS_Req_0458
         classe: BIMBR.Requisito.A.Parede
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -17675,7 +17662,7 @@ Ontologia:
           descrição: "Parede de vedação"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0459
+        nome: IDS_Req_0459
         classe: BIMBR.Requisito.A.Parede
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -17690,7 +17677,7 @@ Ontologia:
           descrição: "Parede de vedação"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0460
+        nome: IDS_Req_0460
         classe: BIMBR.Requisito.A.Parede
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -17705,7 +17692,7 @@ Ontologia:
           descrição: "Parede de vedação"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0461
+        nome: IDS_Req_0461
         classe: BIMBR.Requisito.A.Parede
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -17720,7 +17707,7 @@ Ontologia:
           descrição: "Parede de vedação"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0462
+        nome: IDS_Req_0462
         classe: BIMBR.Requisito.A.Parede
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -17735,7 +17722,7 @@ Ontologia:
           descrição: "Parede de vedação"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0463
+        nome: IDS_Req_0463
         classe: BIMBR.Requisito.A.Parede
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -17750,7 +17737,7 @@ Ontologia:
           descrição: "Parede de vedação"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0464
+        nome: IDS_Req_0464
         classe: BIMBR.Requisito.A.Parede
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -17765,7 +17752,7 @@ Ontologia:
           descrição: "Parede de vedação"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0465
+        nome: IDS_Req_0465
         classe: BIMBR.Requisito.A.Parede
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -17780,7 +17767,7 @@ Ontologia:
           descrição: "Parede de vedação"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0466
+        nome: IDS_Req_0466
         classe: BIMBR.Requisito.A.Parede
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -17795,7 +17782,7 @@ Ontologia:
           descrição: "Parede de vedação"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0467
+        nome: IDS_Req_0467
         classe: BIMBR.Requisito.A.Parede
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -17810,7 +17797,7 @@ Ontologia:
           descrição: "Parede de vedação"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0468
+        nome: IDS_Req_0468
         classe: BIMBR.Requisito.A.Parede
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -17825,7 +17812,7 @@ Ontologia:
           descrição: "Parede de vedação"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0469
+        nome: IDS_Req_0469
         classe: BIMBR.Requisito.A.Parede
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -17840,7 +17827,7 @@ Ontologia:
           descrição: "Parede de vedação"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0470
+        nome: IDS_Req_0470
         classe: BIMBR.Requisito.A.Parede
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -17855,7 +17842,7 @@ Ontologia:
           descrição: "Parede de vedação"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0471
+        nome: IDS_Req_0471
         classe: BIMBR.Requisito.A.Parede
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -17870,7 +17857,7 @@ Ontologia:
           descrição: "Parede de vedação"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0472
+        nome: IDS_Req_0472
         classe: BIMBR.Requisito.A.Parede
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -17885,7 +17872,7 @@ Ontologia:
           descrição: "Parede de vedação"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0473
+        nome: IDS_Req_0473
         classe: BIMBR.Requisito.A.Parede
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -17900,7 +17887,7 @@ Ontologia:
           descrição: "Parede de vedação"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0474
+        nome: IDS_Req_0474
         classe: BIMBR.Requisito.A.Parede
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -17915,7 +17902,7 @@ Ontologia:
           descrição: "Parede de vedação"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0475
+        nome: IDS_Req_0475
         classe: BIMBR.Requisito.A.Parede
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -17930,7 +17917,7 @@ Ontologia:
           descrição: "Parede de vedação"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0476
+        nome: IDS_Req_0476
         classe: BIMBR.Requisito.A.Parede
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -17945,7 +17932,7 @@ Ontologia:
           descrição: "Parede de vedação"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0477
+        nome: IDS_Req_0477
         classe: BIMBR.Requisito.A.Parede
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -17960,7 +17947,7 @@ Ontologia:
           descrição: "Parede de vedação"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0478
+        nome: IDS_Req_0478
         classe: BIMBR.Requisito.A.Porta
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -17975,7 +17962,7 @@ Ontologia:
           descrição: "Porta"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0479
+        nome: IDS_Req_0479
         classe: BIMBR.Requisito.A.Porta
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -17990,7 +17977,7 @@ Ontologia:
           descrição: "Porta"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0480
+        nome: IDS_Req_0480
         classe: BIMBR.Requisito.A.Porta
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -18005,7 +17992,7 @@ Ontologia:
           descrição: "Porta"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0481
+        nome: IDS_Req_0481
         classe: BIMBR.Requisito.A.Porta
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -18020,7 +18007,7 @@ Ontologia:
           descrição: "Porta"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0482
+        nome: IDS_Req_0482
         classe: BIMBR.Requisito.A.Porta
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -18035,7 +18022,7 @@ Ontologia:
           descrição: "Porta"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0483
+        nome: IDS_Req_0483
         classe: BIMBR.Requisito.A.Porta
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -18050,7 +18037,7 @@ Ontologia:
           descrição: "Porta"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0484
+        nome: IDS_Req_0484
         classe: BIMBR.Requisito.A.Porta
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -18065,7 +18052,7 @@ Ontologia:
           descrição: "Porta"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0485
+        nome: IDS_Req_0485
         classe: BIMBR.Requisito.A.Porta
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -18080,7 +18067,7 @@ Ontologia:
           descrição: "Porta"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0486
+        nome: IDS_Req_0486
         classe: BIMBR.Requisito.A.Porta
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -18095,7 +18082,7 @@ Ontologia:
           descrição: "Porta"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0487
+        nome: IDS_Req_0487
         classe: BIMBR.Requisito.A.Porta
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -18110,7 +18097,7 @@ Ontologia:
           descrição: "Porta"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0488
+        nome: IDS_Req_0488
         classe: BIMBR.Requisito.A.Porta
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -18125,7 +18112,7 @@ Ontologia:
           descrição: "Porta"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0489
+        nome: IDS_Req_0489
         classe: BIMBR.Requisito.A.Porta
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -18140,7 +18127,7 @@ Ontologia:
           descrição: "Porta"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0490
+        nome: IDS_Req_0490
         classe: BIMBR.Requisito.A.Porta
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -18155,7 +18142,7 @@ Ontologia:
           descrição: "Porta"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0491
+        nome: IDS_Req_0491
         classe: BIMBR.Requisito.A.Porta
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -18170,7 +18157,7 @@ Ontologia:
           descrição: "Porta"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0492
+        nome: IDS_Req_0492
         classe: BIMBR.Requisito.A.Porta
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -18185,7 +18172,7 @@ Ontologia:
           descrição: "Porta"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0493
+        nome: IDS_Req_0493
         classe: BIMBR.Requisito.A.Porta
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -18200,7 +18187,7 @@ Ontologia:
           descrição: "Porta"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0494
+        nome: IDS_Req_0494
         classe: BIMBR.Requisito.A.Porta
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -18215,7 +18202,7 @@ Ontologia:
           descrição: "Porta"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0495
+        nome: IDS_Req_0495
         classe: BIMBR.Requisito.A.Porta
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -18230,7 +18217,7 @@ Ontologia:
           descrição: "Porta"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0496
+        nome: IDS_Req_0496
         classe: BIMBR.Requisito.A.Porta
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -18245,7 +18232,7 @@ Ontologia:
           descrição: "Porta"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0497
+        nome: IDS_Req_0497
         classe: BIMBR.Requisito.A.Porta
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -18260,7 +18247,7 @@ Ontologia:
           descrição: "Porta"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0498
+        nome: IDS_Req_0498
         classe: BIMBR.Requisito.A.Porta
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -18275,7 +18262,7 @@ Ontologia:
           descrição: "Porta"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0499
+        nome: IDS_Req_0499
         classe: BIMBR.Requisito.A.Porta
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -18290,7 +18277,7 @@ Ontologia:
           descrição: "Porta"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0500
+        nome: IDS_Req_0500
         classe: BIMBR.Requisito.A.Porta
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -18305,7 +18292,7 @@ Ontologia:
           descrição: "Porta"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0501
+        nome: IDS_Req_0501
         classe: BIMBR.Requisito.A.Porta
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -18320,7 +18307,7 @@ Ontologia:
           descrição: "Porta"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0502
+        nome: IDS_Req_0502
         classe: BIMBR.Requisito.A.Porta
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -18335,7 +18322,7 @@ Ontologia:
           descrição: "Porta"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0503
+        nome: IDS_Req_0503
         classe: BIMBR.Requisito.A.Porta
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -18350,7 +18337,7 @@ Ontologia:
           descrição: "Porta"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0504
+        nome: IDS_Req_0504
         classe: BIMBR.Requisito.A.Porta
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -18365,7 +18352,7 @@ Ontologia:
           descrição: "Porta"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0505
+        nome: IDS_Req_0505
         classe: BIMBR.Requisito.A.Porta
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -18380,7 +18367,7 @@ Ontologia:
           descrição: "Porta"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0506
+        nome: IDS_Req_0506
         classe: BIMBR.Requisito.A.Porta
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -18395,7 +18382,7 @@ Ontologia:
           descrição: "Porta"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0507
+        nome: IDS_Req_0507
         classe: BIMBR.Requisito.A.Porta
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -18410,7 +18397,7 @@ Ontologia:
           descrição: "Porta"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0508
+        nome: IDS_Req_0508
         classe: BIMBR.Requisito.A.Porta
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -18425,7 +18412,7 @@ Ontologia:
           descrição: "Porta"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0509
+        nome: IDS_Req_0509
         classe: BIMBR.Requisito.A.Porta
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -18440,7 +18427,7 @@ Ontologia:
           descrição: "Porta"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0510
+        nome: IDS_Req_0510
         classe: BIMBR.Requisito.A.Porta
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -18455,7 +18442,7 @@ Ontologia:
           descrição: "Porta"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0511
+        nome: IDS_Req_0511
         classe: BIMBR.Requisito.A.Porta
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -18470,7 +18457,7 @@ Ontologia:
           descrição: "Porta"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0512
+        nome: IDS_Req_0512
         classe: BIMBR.Requisito.A.Porta
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -18485,7 +18472,7 @@ Ontologia:
           descrição: "Porta"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0513
+        nome: IDS_Req_0513
         classe: BIMBR.Requisito.A.Porta
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -18500,7 +18487,7 @@ Ontologia:
           descrição: "Porta"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0514
+        nome: IDS_Req_0514
         classe: BIMBR.Requisito.A.Porta
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -18515,7 +18502,7 @@ Ontologia:
           descrição: "Porta"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0515
+        nome: IDS_Req_0515
         classe: BIMBR.Requisito.A.Porta
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -18530,7 +18517,7 @@ Ontologia:
           descrição: "Porta"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0516
+        nome: IDS_Req_0516
         classe: BIMBR.Requisito.A.Porta
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -18545,7 +18532,7 @@ Ontologia:
           descrição: "Porta"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0517
+        nome: IDS_Req_0517
         classe: BIMBR.Requisito.A.Porta
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -18560,7 +18547,7 @@ Ontologia:
           descrição: "Porta"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0518
+        nome: IDS_Req_0518
         classe: BIMBR.Requisito.A.Porta
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -18575,7 +18562,7 @@ Ontologia:
           descrição: "Porta"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0519
+        nome: IDS_Req_0519
         classe: BIMBR.Requisito.A.Porta
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -18590,7 +18577,7 @@ Ontologia:
           descrição: "Porta"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0520
+        nome: IDS_Req_0520
         classe: BIMBR.Requisito.A.Porta
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -18605,7 +18592,7 @@ Ontologia:
           descrição: "Porta"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0521
+        nome: IDS_Req_0521
         classe: BIMBR.Requisito.A.Porta
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -18620,7 +18607,7 @@ Ontologia:
           descrição: "Porta"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0522
+        nome: IDS_Req_0522
         classe: BIMBR.Requisito.A.Porta
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -18635,7 +18622,7 @@ Ontologia:
           descrição: "Porta"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0523
+        nome: IDS_Req_0523
         classe: BIMBR.Requisito.A.Porta
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -18650,7 +18637,7 @@ Ontologia:
           descrição: "Porta"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0524
+        nome: IDS_Req_0524
         classe: BIMBR.Requisito.A.Porta
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -18665,7 +18652,7 @@ Ontologia:
           descrição: "Porta"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0525
+        nome: IDS_Req_0525
         classe: BIMBR.Requisito.A.Porta
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -18680,7 +18667,7 @@ Ontologia:
           descrição: "Porta"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0526
+        nome: IDS_Req_0526
         classe: BIMBR.Requisito.A.Porta
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -18695,7 +18682,7 @@ Ontologia:
           descrição: "Porta"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0527
+        nome: IDS_Req_0527
         classe: BIMBR.Requisito.A.Porta
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -18710,7 +18697,7 @@ Ontologia:
           descrição: "Porta"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0528
+        nome: IDS_Req_0528
         classe: BIMBR.Requisito.A.Porta
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -18725,7 +18712,7 @@ Ontologia:
           descrição: "Porta"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0529
+        nome: IDS_Req_0529
         classe: BIMBR.Requisito.A.Porta
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -18740,7 +18727,7 @@ Ontologia:
           descrição: "Porta"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0530
+        nome: IDS_Req_0530
         classe: BIMBR.Requisito.A.Porta
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -18755,7 +18742,7 @@ Ontologia:
           descrição: "Porta"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0531
+        nome: IDS_Req_0531
         classe: BIMBR.Requisito.A.Porta
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -18770,7 +18757,7 @@ Ontologia:
           descrição: "Porta"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0532
+        nome: IDS_Req_0532
         classe: BIMBR.Requisito.A.Porta
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -18785,7 +18772,7 @@ Ontologia:
           descrição: "Porta"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0533
+        nome: IDS_Req_0533
         classe: BIMBR.Requisito.A.Porta
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -18800,7 +18787,7 @@ Ontologia:
           descrição: "Porta"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0534
+        nome: IDS_Req_0534
         classe: BIMBR.Requisito.A.Porta
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -18815,7 +18802,7 @@ Ontologia:
           descrição: "Porta"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0535
+        nome: IDS_Req_0535
         classe: BIMBR.Requisito.A.Porta
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -18830,7 +18817,7 @@ Ontologia:
           descrição: "Porta"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0536
+        nome: IDS_Req_0536
         classe: BIMBR.Requisito.A.Porta
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -18845,7 +18832,7 @@ Ontologia:
           descrição: "Porta"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0537
+        nome: IDS_Req_0537
         classe: BIMBR.Requisito.A.Porta
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -18860,7 +18847,7 @@ Ontologia:
           descrição: "Porta"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0538
+        nome: IDS_Req_0538
         classe: BIMBR.Requisito.A.Porta
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -18875,7 +18862,7 @@ Ontologia:
           descrição: "Porta"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0539
+        nome: IDS_Req_0539
         classe: BIMBR.Requisito.A.Porta
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -18890,7 +18877,7 @@ Ontologia:
           descrição: "Porta"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0540
+        nome: IDS_Req_0540
         classe: BIMBR.Requisito.A.Porta
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -18905,7 +18892,7 @@ Ontologia:
           descrição: "Porta"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0541
+        nome: IDS_Req_0541
         classe: BIMBR.Requisito.A.Porta
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -18920,7 +18907,7 @@ Ontologia:
           descrição: "Porta"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0542
+        nome: IDS_Req_0542
         classe: BIMBR.Requisito.A.Porta
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -18935,7 +18922,7 @@ Ontologia:
           descrição: "Porta"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0543
+        nome: IDS_Req_0543
         classe: BIMBR.Requisito.A.Porta
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -18950,7 +18937,7 @@ Ontologia:
           descrição: "Porta"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0544
+        nome: IDS_Req_0544
         classe: BIMBR.Requisito.A.Porta
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -18965,7 +18952,7 @@ Ontologia:
           descrição: "Porta"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0545
+        nome: IDS_Req_0545
         classe: BIMBR.Requisito.A.Porta
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -18980,7 +18967,7 @@ Ontologia:
           descrição: "Porta"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0546
+        nome: IDS_Req_0546
         classe: BIMBR.Requisito.A.Porta
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -18995,7 +18982,7 @@ Ontologia:
           descrição: "Porta"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0547
+        nome: IDS_Req_0547
         classe: BIMBR.Requisito.A.Porta
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -19010,7 +18997,7 @@ Ontologia:
           descrição: "Porta"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0548
+        nome: IDS_Req_0548
         classe: BIMBR.Requisito.A.Porta
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -19025,7 +19012,7 @@ Ontologia:
           descrição: "Porta"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0549
+        nome: IDS_Req_0549
         classe: BIMBR.Requisito.A.Porta
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -19040,7 +19027,7 @@ Ontologia:
           descrição: "Porta"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0550
+        nome: IDS_Req_0550
         classe: BIMBR.Requisito.A.Porta
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -19055,7 +19042,7 @@ Ontologia:
           descrição: "Porta"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0551
+        nome: IDS_Req_0551
         classe: BIMBR.Requisito.A.Projeto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -19070,7 +19057,7 @@ Ontologia:
           descrição: "Projeto"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0552
+        nome: IDS_Req_0552
         classe: BIMBR.Requisito.A.Projeto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -19085,7 +19072,7 @@ Ontologia:
           descrição: "Projeto"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0553
+        nome: IDS_Req_0553
         classe: BIMBR.Requisito.A.Projeto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -19100,7 +19087,7 @@ Ontologia:
           descrição: "Projeto"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0554
+        nome: IDS_Req_0554
         classe: BIMBR.Requisito.A.Projeto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -19115,7 +19102,7 @@ Ontologia:
           descrição: "Projeto"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0555
+        nome: IDS_Req_0555
         classe: BIMBR.Requisito.A.Projeto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -19130,7 +19117,7 @@ Ontologia:
           descrição: "Projeto"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0556
+        nome: IDS_Req_0556
         classe: BIMBR.Requisito.A.Projeto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -19145,7 +19132,7 @@ Ontologia:
           descrição: "Projeto"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0557
+        nome: IDS_Req_0557
         classe: BIMBR.Requisito.A.Projeto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -19160,7 +19147,7 @@ Ontologia:
           descrição: "Projeto"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0558
+        nome: IDS_Req_0558
         classe: BIMBR.Requisito.A.Projeto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -19175,7 +19162,7 @@ Ontologia:
           descrição: "Projeto"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0559
+        nome: IDS_Req_0559
         classe: BIMBR.Requisito.A.Projeto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -19190,7 +19177,7 @@ Ontologia:
           descrição: "Projeto"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0560
+        nome: IDS_Req_0560
         classe: BIMBR.Requisito.A.Projeto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -19205,7 +19192,7 @@ Ontologia:
           descrição: "Projeto"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0561
+        nome: IDS_Req_0561
         classe: BIMBR.Requisito.A.Projeto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -19220,7 +19207,7 @@ Ontologia:
           descrição: "Projeto"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0562
+        nome: IDS_Req_0562
         classe: BIMBR.Requisito.A.Projeto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -19235,7 +19222,7 @@ Ontologia:
           descrição: "Projeto"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0563
+        nome: IDS_Req_0563
         classe: BIMBR.Requisito.A.Projeto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -19250,7 +19237,7 @@ Ontologia:
           descrição: "Projeto"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0564
+        nome: IDS_Req_0564
         classe: BIMBR.Requisito.A.Projeto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -19265,7 +19252,7 @@ Ontologia:
           descrição: "Projeto"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0565
+        nome: IDS_Req_0565
         classe: BIMBR.Requisito.A.Projeto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -19280,7 +19267,7 @@ Ontologia:
           descrição: "Projeto"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0566
+        nome: IDS_Req_0566
         classe: BIMBR.Requisito.A.Projeto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -19295,7 +19282,7 @@ Ontologia:
           descrição: "Projeto"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0567
+        nome: IDS_Req_0567
         classe: BIMBR.Requisito.A.Projeto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -19310,7 +19297,7 @@ Ontologia:
           descrição: "Projeto"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0568
+        nome: IDS_Req_0568
         classe: BIMBR.Requisito.A.Projeto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -19325,7 +19312,7 @@ Ontologia:
           descrição: "Projeto"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0569
+        nome: IDS_Req_0569
         classe: BIMBR.Requisito.A.Projeto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -19340,7 +19327,7 @@ Ontologia:
           descrição: "Projeto"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0570
+        nome: IDS_Req_0570
         classe: BIMBR.Requisito.A.Projeto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -19355,7 +19342,7 @@ Ontologia:
           descrição: "Projeto"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0571
+        nome: IDS_Req_0571
         classe: BIMBR.Requisito.A.Projeto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -19370,7 +19357,7 @@ Ontologia:
           descrição: "Projeto"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0572
+        nome: IDS_Req_0572
         classe: BIMBR.Requisito.A.Projeto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -19385,7 +19372,7 @@ Ontologia:
           descrição: "Projeto"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0573
+        nome: IDS_Req_0573
         classe: BIMBR.Requisito.A.Projeto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -19400,7 +19387,7 @@ Ontologia:
           descrição: "Projeto"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0574
+        nome: IDS_Req_0574
         classe: BIMBR.Requisito.A.Projeto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -19415,7 +19402,7 @@ Ontologia:
           descrição: "Projeto"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0575
+        nome: IDS_Req_0575
         classe: BIMBR.Requisito.A.Projeto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -19430,7 +19417,7 @@ Ontologia:
           descrição: "Projeto"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0576
+        nome: IDS_Req_0576
         classe: BIMBR.Requisito.A.Projeto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -19445,7 +19432,7 @@ Ontologia:
           descrição: "Projeto"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0577
+        nome: IDS_Req_0577
         classe: BIMBR.Requisito.A.Projeto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -19460,7 +19447,7 @@ Ontologia:
           descrição: "Projeto"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0578
+        nome: IDS_Req_0578
         classe: BIMBR.Requisito.A.Projeto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -19475,7 +19462,7 @@ Ontologia:
           descrição: "Projeto"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0579
+        nome: IDS_Req_0579
         classe: BIMBR.Requisito.A.Projeto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -19490,7 +19477,7 @@ Ontologia:
           descrição: "Projeto"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0580
+        nome: IDS_Req_0580
         classe: BIMBR.Requisito.A.Projeto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -19505,7 +19492,7 @@ Ontologia:
           descrição: "Projeto"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0581
+        nome: IDS_Req_0581
         classe: BIMBR.Requisito.A.Projeto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -19520,7 +19507,7 @@ Ontologia:
           descrição: "Projeto"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0582
+        nome: IDS_Req_0582
         classe: BIMBR.Requisito.A.Projeto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -19535,7 +19522,7 @@ Ontologia:
           descrição: "Projeto"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0583
+        nome: IDS_Req_0583
         classe: BIMBR.Requisito.A.Projeto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -19550,7 +19537,7 @@ Ontologia:
           descrição: "Projeto"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0584
+        nome: IDS_Req_0584
         classe: BIMBR.Requisito.A.Projeto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -19565,7 +19552,7 @@ Ontologia:
           descrição: "Projeto"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0585
+        nome: IDS_Req_0585
         classe: BIMBR.Requisito.A.Projeto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -19580,7 +19567,7 @@ Ontologia:
           descrição: "Projeto"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0586
+        nome: IDS_Req_0586
         classe: BIMBR.Requisito.A.Projeto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -19595,7 +19582,7 @@ Ontologia:
           descrição: "Projeto"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0587
+        nome: IDS_Req_0587
         classe: BIMBR.Requisito.A.Projeto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -19610,7 +19597,7 @@ Ontologia:
           descrição: "Projeto"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0588
+        nome: IDS_Req_0588
         classe: BIMBR.Requisito.A.Projeto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -19625,7 +19612,7 @@ Ontologia:
           descrição: "Projeto"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0589
+        nome: IDS_Req_0589
         classe: BIMBR.Requisito.A.Projeto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -19640,7 +19627,7 @@ Ontologia:
           descrição: "Projeto"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0590
+        nome: IDS_Req_0590
         classe: BIMBR.Requisito.A.Projeto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -19655,7 +19642,7 @@ Ontologia:
           descrição: "Projeto"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0591
+        nome: IDS_Req_0591
         classe: BIMBR.Requisito.A.Projeto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -19670,7 +19657,7 @@ Ontologia:
           descrição: "Projeto"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0592
+        nome: IDS_Req_0592
         classe: BIMBR.Requisito.A.Projeto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -19685,7 +19672,7 @@ Ontologia:
           descrição: "Projeto"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0593
+        nome: IDS_Req_0593
         classe: BIMBR.Requisito.A.Projeto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -19700,7 +19687,7 @@ Ontologia:
           descrição: "Projeto"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0594
+        nome: IDS_Req_0594
         classe: BIMBR.Requisito.A.Projeto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -19715,7 +19702,7 @@ Ontologia:
           descrição: "Projeto"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0595
+        nome: IDS_Req_0595
         classe: BIMBR.Requisito.A.Projeto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -19730,7 +19717,7 @@ Ontologia:
           descrição: "Projeto"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0596
+        nome: IDS_Req_0596
         classe: BIMBR.Requisito.A.Projeto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -19745,7 +19732,7 @@ Ontologia:
           descrição: "Projeto"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0597
+        nome: IDS_Req_0597
         classe: BIMBR.Requisito.A.Projeto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -19760,7 +19747,7 @@ Ontologia:
           descrição: "Projeto"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0598
+        nome: IDS_Req_0598
         classe: BIMBR.Requisito.A.Projeto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -19775,7 +19762,7 @@ Ontologia:
           descrição: "Projeto"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0599
+        nome: IDS_Req_0599
         classe: BIMBR.Requisito.A.Projeto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -19790,7 +19777,7 @@ Ontologia:
           descrição: "Projeto"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0600
+        nome: IDS_Req_0600
         classe: BIMBR.Requisito.A.Projeto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -19805,7 +19792,7 @@ Ontologia:
           descrição: "Projeto"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0601
+        nome: IDS_Req_0601
         classe: BIMBR.Requisito.A.Projeto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -19820,7 +19807,7 @@ Ontologia:
           descrição: "Projeto"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0602
+        nome: IDS_Req_0602
         classe: BIMBR.Requisito.A.Projeto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -19835,7 +19822,7 @@ Ontologia:
           descrição: "Projeto"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0603
+        nome: IDS_Req_0603
         classe: BIMBR.Requisito.A.Projeto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -19850,7 +19837,7 @@ Ontologia:
           descrição: "Projeto"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0604
+        nome: IDS_Req_0604
         classe: BIMBR.Requisito.A.Projeto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -19865,7 +19852,7 @@ Ontologia:
           descrição: "Projeto"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0605
+        nome: IDS_Req_0605
         classe: BIMBR.Requisito.A.Projeto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -19880,7 +19867,7 @@ Ontologia:
           descrição: "Projeto"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0606
+        nome: IDS_Req_0606
         classe: BIMBR.Requisito.A.Projeto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -19895,7 +19882,7 @@ Ontologia:
           descrição: "Projeto"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0607
+        nome: IDS_Req_0607
         classe: BIMBR.Requisito.A.Projeto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -19910,7 +19897,7 @@ Ontologia:
           descrição: "Projeto"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0608
+        nome: IDS_Req_0608
         classe: BIMBR.Requisito.A.Projeto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -19925,7 +19912,7 @@ Ontologia:
           descrição: "Projeto"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0609
+        nome: IDS_Req_0609
         classe: BIMBR.Requisito.A.Projeto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -19940,7 +19927,7 @@ Ontologia:
           descrição: "Projeto"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0610
+        nome: IDS_Req_0610
         classe: BIMBR.Requisito.A.Projeto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -19955,7 +19942,7 @@ Ontologia:
           descrição: "Projeto"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0611
+        nome: IDS_Req_0611
         classe: BIMBR.Requisito.A.Projeto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -19970,7 +19957,7 @@ Ontologia:
           descrição: "Projeto"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0612
+        nome: IDS_Req_0612
         classe: BIMBR.Requisito.A.Projeto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -19985,7 +19972,7 @@ Ontologia:
           descrição: "Projeto"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0613
+        nome: IDS_Req_0613
         classe: BIMBR.Requisito.A.Projeto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -20000,7 +19987,7 @@ Ontologia:
           descrição: "Projeto"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0614
+        nome: IDS_Req_0614
         classe: BIMBR.Requisito.A.Projeto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -20015,7 +20002,7 @@ Ontologia:
           descrição: "Projeto"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0615
+        nome: IDS_Req_0615
         classe: BIMBR.Requisito.A.Rampa
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -20030,7 +20017,7 @@ Ontologia:
           descrição: "Rampa"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0616
+        nome: IDS_Req_0616
         classe: BIMBR.Requisito.A.Rampa
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -20045,7 +20032,7 @@ Ontologia:
           descrição: "Rampa"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0617
+        nome: IDS_Req_0617
         classe: BIMBR.Requisito.A.Rampa
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -20060,7 +20047,7 @@ Ontologia:
           descrição: "Rampa"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0618
+        nome: IDS_Req_0618
         classe: BIMBR.Requisito.A.Rampa
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -20075,7 +20062,7 @@ Ontologia:
           descrição: "Rampa"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0619
+        nome: IDS_Req_0619
         classe: BIMBR.Requisito.A.Rampa
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -20090,7 +20077,7 @@ Ontologia:
           descrição: "Rampa"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0620
+        nome: IDS_Req_0620
         classe: BIMBR.Requisito.A.Rampa
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -20105,7 +20092,7 @@ Ontologia:
           descrição: "Rampa"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0621
+        nome: IDS_Req_0621
         classe: BIMBR.Requisito.A.Rampa
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -20120,7 +20107,7 @@ Ontologia:
           descrição: "Rampa"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0622
+        nome: IDS_Req_0622
         classe: BIMBR.Requisito.A.Rampa
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -20135,7 +20122,7 @@ Ontologia:
           descrição: "Rampa"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0623
+        nome: IDS_Req_0623
         classe: BIMBR.Requisito.A.Rampa
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -20150,7 +20137,7 @@ Ontologia:
           descrição: "Rampa"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0624
+        nome: IDS_Req_0624
         classe: BIMBR.Requisito.A.Rampa
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -20165,7 +20152,7 @@ Ontologia:
           descrição: "Rampa"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0625
+        nome: IDS_Req_0625
         classe: BIMBR.Requisito.A.Rampa
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -20180,7 +20167,7 @@ Ontologia:
           descrição: "Rampa"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0626
+        nome: IDS_Req_0626
         classe: BIMBR.Requisito.A.Rampa
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -20195,7 +20182,7 @@ Ontologia:
           descrição: "Rampa"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0627
+        nome: IDS_Req_0627
         classe: BIMBR.Requisito.A.Rampa
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -20210,7 +20197,7 @@ Ontologia:
           descrição: "Rampa"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0628
+        nome: IDS_Req_0628
         classe: BIMBR.Requisito.A.Rampa
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -20225,7 +20212,7 @@ Ontologia:
           descrição: "Rampa"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0629
+        nome: IDS_Req_0629
         classe: BIMBR.Requisito.A.Rampa
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -20240,7 +20227,7 @@ Ontologia:
           descrição: "Rampa"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0630
+        nome: IDS_Req_0630
         classe: BIMBR.Requisito.A.Rampa
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -20255,7 +20242,7 @@ Ontologia:
           descrição: "Rampa"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0631
+        nome: IDS_Req_0631
         classe: BIMBR.Requisito.A.Rampa
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -20270,7 +20257,7 @@ Ontologia:
           descrição: "Rampa"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0632
+        nome: IDS_Req_0632
         classe: BIMBR.Requisito.A.Rampa
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -20285,7 +20272,7 @@ Ontologia:
           descrição: "Rampa"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0633
+        nome: IDS_Req_0633
         classe: BIMBR.Requisito.A.Rampa
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -20300,7 +20287,7 @@ Ontologia:
           descrição: "Rampa"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0634
+        nome: IDS_Req_0634
         classe: BIMBR.Requisito.A.Rampa
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -20315,7 +20302,7 @@ Ontologia:
           descrição: "Rampa"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0635
+        nome: IDS_Req_0635
         classe: BIMBR.Requisito.A.Rampa
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -20330,7 +20317,7 @@ Ontologia:
           descrição: "Rampa"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0636
+        nome: IDS_Req_0636
         classe: BIMBR.Requisito.A.Rampa
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -20345,7 +20332,7 @@ Ontologia:
           descrição: "Rampa"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0637
+        nome: IDS_Req_0637
         classe: BIMBR.Requisito.A.Rampa
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -20360,7 +20347,7 @@ Ontologia:
           descrição: "Rampa"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0638
+        nome: IDS_Req_0638
         classe: BIMBR.Requisito.A.Rampa
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -20375,7 +20362,7 @@ Ontologia:
           descrição: "Rampa"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0639
+        nome: IDS_Req_0639
         classe: BIMBR.Requisito.A.Rampa
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -20390,7 +20377,7 @@ Ontologia:
           descrição: "Rampa"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0640
+        nome: IDS_Req_0640
         classe: BIMBR.Requisito.A.Rampa
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -20405,7 +20392,7 @@ Ontologia:
           descrição: "Rampa"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0641
+        nome: IDS_Req_0641
         classe: BIMBR.Requisito.A.Rampa
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -20420,7 +20407,7 @@ Ontologia:
           descrição: "Rampa"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0642
+        nome: IDS_Req_0642
         classe: BIMBR.Requisito.A.Rampa
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -20435,7 +20422,7 @@ Ontologia:
           descrição: "Rampa"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0643
+        nome: IDS_Req_0643
         classe: BIMBR.Requisito.A.Rampa
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -20450,7 +20437,7 @@ Ontologia:
           descrição: "Rampa"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0644
+        nome: IDS_Req_0644
         classe: BIMBR.Requisito.A.Rampa
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -20465,7 +20452,7 @@ Ontologia:
           descrição: "Rampa"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0645
+        nome: IDS_Req_0645
         classe: BIMBR.Requisito.A.Rampa
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -20480,7 +20467,7 @@ Ontologia:
           descrição: "Rampa"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0646
+        nome: IDS_Req_0646
         classe: BIMBR.Requisito.A.Rampa
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -20495,7 +20482,7 @@ Ontologia:
           descrição: "Rampa"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0647
+        nome: IDS_Req_0647
         classe: BIMBR.Requisito.A.Rampa
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -20510,7 +20497,7 @@ Ontologia:
           descrição: "Rampa"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0648
+        nome: IDS_Req_0648
         classe: BIMBR.Requisito.A.Rampa
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -20525,7 +20512,7 @@ Ontologia:
           descrição: "Rampa"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0649
+        nome: IDS_Req_0649
         classe: BIMBR.Requisito.A.Rampa
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -20540,7 +20527,7 @@ Ontologia:
           descrição: "Rampa"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0650
+        nome: IDS_Req_0650
         classe: BIMBR.Requisito.A.Rampa
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -20555,7 +20542,7 @@ Ontologia:
           descrição: "Rampa"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0651
+        nome: IDS_Req_0651
         classe: BIMBR.Requisito.A.Rampa
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -20570,7 +20557,7 @@ Ontologia:
           descrição: "Rampa"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0652
+        nome: IDS_Req_0652
         classe: BIMBR.Requisito.A.Rampa
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -20585,7 +20572,7 @@ Ontologia:
           descrição: "Rampa"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0653
+        nome: IDS_Req_0653
         classe: BIMBR.Requisito.A.Rampa
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -20600,7 +20587,7 @@ Ontologia:
           descrição: "Rampa"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0654
+        nome: IDS_Req_0654
         classe: BIMBR.Requisito.A.Rampa
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -20615,7 +20602,7 @@ Ontologia:
           descrição: "Rampa"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0655
+        nome: IDS_Req_0655
         classe: BIMBR.Requisito.A.Rampa
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -20630,7 +20617,7 @@ Ontologia:
           descrição: "Rampa"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0656
+        nome: IDS_Req_0656
         classe: BIMBR.Requisito.A.Rampa
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -20645,7 +20632,7 @@ Ontologia:
           descrição: "Rampa"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0657
+        nome: IDS_Req_0657
         classe: BIMBR.Requisito.A.Rampa
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -20660,7 +20647,7 @@ Ontologia:
           descrição: "Rampa"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0658
+        nome: IDS_Req_0658
         classe: BIMBR.Requisito.A.Rampa
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -20675,7 +20662,7 @@ Ontologia:
           descrição: "Rampa"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0659
+        nome: IDS_Req_0659
         classe: BIMBR.Requisito.A.Rampa
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -20690,7 +20677,7 @@ Ontologia:
           descrição: "Rampa"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0660
+        nome: IDS_Req_0660
         classe: BIMBR.Requisito.A.Rampa
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -20705,7 +20692,7 @@ Ontologia:
           descrição: "Rampa"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0661
+        nome: IDS_Req_0661
         classe: BIMBR.Requisito.A.Rampa
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -20720,7 +20707,7 @@ Ontologia:
           descrição: "Rampa"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0662
+        nome: IDS_Req_0662
         classe: BIMBR.Requisito.A.Rampa
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -20735,7 +20722,7 @@ Ontologia:
           descrição: "Rampa"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0663
+        nome: IDS_Req_0663
         classe: BIMBR.Requisito.A.Rampa
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -20750,7 +20737,7 @@ Ontologia:
           descrição: "Rampa"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0664
+        nome: IDS_Req_0664
         classe: BIMBR.Requisito.A.Rampa
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -20765,7 +20752,7 @@ Ontologia:
           descrição: "Rampa"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0665
+        nome: IDS_Req_0665
         classe: BIMBR.Requisito.A.Rampa
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -20780,7 +20767,7 @@ Ontologia:
           descrição: "Rampa"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0666
+        nome: IDS_Req_0666
         classe: BIMBR.Requisito.A.Rampa
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -20795,7 +20782,7 @@ Ontologia:
           descrição: "Rampa"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0667
+        nome: IDS_Req_0667
         classe: BIMBR.Requisito.A.Rampa
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -20810,7 +20797,7 @@ Ontologia:
           descrição: "Rampa"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0668
+        nome: IDS_Req_0668
         classe: BIMBR.Requisito.A.Rampa
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -20825,7 +20812,7 @@ Ontologia:
           descrição: "Rampa"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0669
+        nome: IDS_Req_0669
         classe: BIMBR.Requisito.A.Rampa
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -20840,7 +20827,7 @@ Ontologia:
           descrição: "Rampa"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0670
+        nome: IDS_Req_0670
         classe: BIMBR.Requisito.A.Rampa
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -20855,7 +20842,7 @@ Ontologia:
           descrição: "Rampa"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0671
+        nome: IDS_Req_0671
         classe: BIMBR.Requisito.A.Terreno
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -20870,7 +20857,7 @@ Ontologia:
           descrição: "Terreno"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0672
+        nome: IDS_Req_0672
         classe: BIMBR.Requisito.A.Terreno
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -20885,7 +20872,7 @@ Ontologia:
           descrição: "Terreno"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0673
+        nome: IDS_Req_0673
         classe: BIMBR.Requisito.A.Terreno
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -20900,7 +20887,7 @@ Ontologia:
           descrição: "Terreno"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0674
+        nome: IDS_Req_0674
         classe: BIMBR.Requisito.A.Terreno
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -20915,7 +20902,7 @@ Ontologia:
           descrição: "Terreno"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0675
+        nome: IDS_Req_0675
         classe: BIMBR.Requisito.A.Terreno
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -20930,7 +20917,7 @@ Ontologia:
           descrição: "Terreno"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0676
+        nome: IDS_Req_0676
         classe: BIMBR.Requisito.A.Terreno
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -20945,7 +20932,7 @@ Ontologia:
           descrição: "Terreno"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0677
+        nome: IDS_Req_0677
         classe: BIMBR.Requisito.A.Terreno
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -20960,7 +20947,7 @@ Ontologia:
           descrição: "Terreno"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0678
+        nome: IDS_Req_0678
         classe: BIMBR.Requisito.A.Terreno
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -20975,7 +20962,7 @@ Ontologia:
           descrição: "Terreno"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0679
+        nome: IDS_Req_0679
         classe: BIMBR.Requisito.A.Terreno
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -20990,7 +20977,7 @@ Ontologia:
           descrição: "Terreno"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0680
+        nome: IDS_Req_0680
         classe: BIMBR.Requisito.A.Terreno
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -21005,7 +20992,7 @@ Ontologia:
           descrição: "Terreno"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0681
+        nome: IDS_Req_0681
         classe: BIMBR.Requisito.A.Terreno
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -21020,7 +21007,7 @@ Ontologia:
           descrição: "Terreno"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0682
+        nome: IDS_Req_0682
         classe: BIMBR.Requisito.A.Terreno
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -21035,7 +21022,7 @@ Ontologia:
           descrição: "Terreno"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0683
+        nome: IDS_Req_0683
         classe: BIMBR.Requisito.A.Terreno
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -21050,7 +21037,7 @@ Ontologia:
           descrição: "Terreno"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0684
+        nome: IDS_Req_0684
         classe: BIMBR.Requisito.A.Terreno
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -21065,7 +21052,7 @@ Ontologia:
           descrição: "Terreno"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0685
+        nome: IDS_Req_0685
         classe: BIMBR.Requisito.A.Terreno
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -21080,7 +21067,7 @@ Ontologia:
           descrição: "Terreno"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0686
+        nome: IDS_Req_0686
         classe: BIMBR.Requisito.A.Terreno
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -21095,7 +21082,7 @@ Ontologia:
           descrição: "Terreno"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0687
+        nome: IDS_Req_0687
         classe: BIMBR.Requisito.A.Terreno
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -21110,7 +21097,7 @@ Ontologia:
           descrição: "Terreno"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0688
+        nome: IDS_Req_0688
         classe: BIMBR.Requisito.A.Terreno
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -21125,7 +21112,7 @@ Ontologia:
           descrição: "Terreno"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0689
+        nome: IDS_Req_0689
         classe: BIMBR.Requisito.A.Terreno
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -21140,7 +21127,7 @@ Ontologia:
           descrição: "Terreno"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0690
+        nome: IDS_Req_0690
         classe: BIMBR.Requisito.A.Terreno
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -21155,7 +21142,7 @@ Ontologia:
           descrição: "Terreno"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0691
+        nome: IDS_Req_0691
         classe: BIMBR.Requisito.A.Terreno
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -21170,7 +21157,7 @@ Ontologia:
           descrição: "Terreno"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0692
+        nome: IDS_Req_0692
         classe: BIMBR.Requisito.A.Terreno
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -21185,7 +21172,7 @@ Ontologia:
           descrição: "Terreno"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0693
+        nome: IDS_Req_0693
         classe: BIMBR.Requisito.A.Terreno
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -21200,7 +21187,7 @@ Ontologia:
           descrição: "Terreno"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0694
+        nome: IDS_Req_0694
         classe: BIMBR.Requisito.A.Terreno
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -21215,7 +21202,7 @@ Ontologia:
           descrição: "Terreno"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0695
+        nome: IDS_Req_0695
         classe: BIMBR.Requisito.A.Terreno
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -21230,7 +21217,7 @@ Ontologia:
           descrição: "Terreno"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0696
+        nome: IDS_Req_0696
         classe: BIMBR.Requisito.A.Terreno
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -21245,7 +21232,7 @@ Ontologia:
           descrição: "Terreno"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0697
+        nome: IDS_Req_0697
         classe: BIMBR.Requisito.A.Terreno
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -21260,7 +21247,7 @@ Ontologia:
           descrição: "Terreno"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0698
+        nome: IDS_Req_0698
         classe: BIMBR.Requisito.A.Terreno
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -21275,7 +21262,7 @@ Ontologia:
           descrição: "Terreno"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0699
+        nome: IDS_Req_0699
         classe: BIMBR.Requisito.A.Terreno
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -21290,7 +21277,7 @@ Ontologia:
           descrição: "Terreno"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0700
+        nome: IDS_Req_0700
         classe: BIMBR.Requisito.A.Terreno
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -21305,7 +21292,7 @@ Ontologia:
           descrição: "Terreno"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0701
+        nome: IDS_Req_0701
         classe: BIMBR.Requisito.A.Terreno
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -21320,7 +21307,7 @@ Ontologia:
           descrição: "Terreno"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0702
+        nome: IDS_Req_0702
         classe: BIMBR.Requisito.A.Terreno
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -21335,7 +21322,7 @@ Ontologia:
           descrição: "Terreno"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0703
+        nome: IDS_Req_0703
         classe: BIMBR.Requisito.A.Terreno
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -21350,7 +21337,7 @@ Ontologia:
           descrição: "Terreno"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0704
+        nome: IDS_Req_0704
         classe: BIMBR.Requisito.A.Terreno
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -21365,7 +21352,7 @@ Ontologia:
           descrição: "Terreno"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0705
+        nome: IDS_Req_0705
         classe: BIMBR.Requisito.A.Terreno
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -21380,7 +21367,7 @@ Ontologia:
           descrição: "Terreno"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0706
+        nome: IDS_Req_0706
         classe: BIMBR.Requisito.A.Terreno
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -21395,7 +21382,7 @@ Ontologia:
           descrição: "Terreno"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0707
+        nome: IDS_Req_0707
         classe: BIMBR.Requisito.A.Terreno
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -21410,7 +21397,7 @@ Ontologia:
           descrição: "Terreno"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0708
+        nome: IDS_Req_0708
         classe: BIMBR.Requisito.A.Acabamento
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -21425,7 +21412,7 @@ Ontologia:
           descrição: "Revestimento de parede"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0709
+        nome: IDS_Req_0709
         classe: BIMBR.Requisito.A.Acabamento
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -21440,7 +21427,7 @@ Ontologia:
           descrição: "Revestimento de parede"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0710
+        nome: IDS_Req_0710
         classe: BIMBR.Requisito.A.Acabamento
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -21455,7 +21442,7 @@ Ontologia:
           descrição: "Revestimento de parede"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0711
+        nome: IDS_Req_0711
         classe: BIMBR.Requisito.A.Acabamento
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -21470,7 +21457,7 @@ Ontologia:
           descrição: "Revestimento de parede"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0712
+        nome: IDS_Req_0712
         classe: BIMBR.Requisito.A.Acabamento
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -21485,7 +21472,7 @@ Ontologia:
           descrição: "Revestimento de parede"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0713
+        nome: IDS_Req_0713
         classe: BIMBR.Requisito.A.Acabamento
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -21500,7 +21487,7 @@ Ontologia:
           descrição: "Revestimento de parede"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0714
+        nome: IDS_Req_0714
         classe: BIMBR.Requisito.A.Acabamento
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -21515,7 +21502,7 @@ Ontologia:
           descrição: "Revestimento de parede"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0715
+        nome: IDS_Req_0715
         classe: BIMBR.Requisito.A.Acabamento
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -21530,7 +21517,7 @@ Ontologia:
           descrição: "Revestimento de parede"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0716
+        nome: IDS_Req_0716
         classe: BIMBR.Requisito.A.Acabamento
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -21545,7 +21532,7 @@ Ontologia:
           descrição: "Revestimento de parede"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0717
+        nome: IDS_Req_0717
         classe: BIMBR.Requisito.A.Acabamento
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -21560,7 +21547,7 @@ Ontologia:
           descrição: "Revestimento de parede"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0718
+        nome: IDS_Req_0718
         classe: BIMBR.Requisito.A.Acabamento
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -21575,7 +21562,7 @@ Ontologia:
           descrição: "Revestimento de parede"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0719
+        nome: IDS_Req_0719
         classe: BIMBR.Requisito.A.Acabamento
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -21590,7 +21577,7 @@ Ontologia:
           descrição: "Revestimento de parede"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0720
+        nome: IDS_Req_0720
         classe: BIMBR.Requisito.A.Acabamento
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -21605,7 +21592,7 @@ Ontologia:
           descrição: "Revestimento de parede"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0721
+        nome: IDS_Req_0721
         classe: BIMBR.Requisito.A.Acabamento
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -21620,7 +21607,7 @@ Ontologia:
           descrição: "Revestimento de parede"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0722
+        nome: IDS_Req_0722
         classe: BIMBR.Requisito.A.Acabamento
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -21635,7 +21622,7 @@ Ontologia:
           descrição: "Revestimento de parede"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0723
+        nome: IDS_Req_0723
         classe: BIMBR.Requisito.A.Acabamento
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -21650,7 +21637,7 @@ Ontologia:
           descrição: "Revestimento de parede"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0724
+        nome: IDS_Req_0724
         classe: BIMBR.Requisito.A.Acabamento
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -21665,7 +21652,7 @@ Ontologia:
           descrição: "Revestimento de parede"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0725
+        nome: IDS_Req_0725
         classe: BIMBR.Requisito.A.Acabamento
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -21680,7 +21667,7 @@ Ontologia:
           descrição: "Revestimento de parede"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0726
+        nome: IDS_Req_0726
         classe: BIMBR.Requisito.A.Acabamento
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -21695,7 +21682,7 @@ Ontologia:
           descrição: "Revestimento de parede"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0727
+        nome: IDS_Req_0727
         classe: BIMBR.Requisito.A.Acabamento
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -21710,7 +21697,7 @@ Ontologia:
           descrição: "Revestimento de parede"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0728
+        nome: IDS_Req_0728
         classe: BIMBR.Requisito.A.Acabamento
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -21725,7 +21712,7 @@ Ontologia:
           descrição: "Revestimento de parede"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0729
+        nome: IDS_Req_0729
         classe: BIMBR.Requisito.A.Acabamento
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -21740,7 +21727,7 @@ Ontologia:
           descrição: "Revestimento de parede"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0730
+        nome: IDS_Req_0730
         classe: BIMBR.Requisito.A.Acabamento
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -21755,7 +21742,7 @@ Ontologia:
           descrição: "Revestimento de parede"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0731
+        nome: IDS_Req_0731
         classe: BIMBR.Requisito.A.Acabamento
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -21770,7 +21757,7 @@ Ontologia:
           descrição: "Revestimento de parede"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0732
+        nome: IDS_Req_0732
         classe: BIMBR.Requisito.A.Acabamento
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -21785,7 +21772,7 @@ Ontologia:
           descrição: "Revestimento de parede"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0733
+        nome: IDS_Req_0733
         classe: BIMBR.Requisito.A.Acabamento
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -21800,7 +21787,7 @@ Ontologia:
           descrição: "Revestimento de parede"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0734
+        nome: IDS_Req_0734
         classe: BIMBR.Requisito.A.Acabamento
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -21815,7 +21802,7 @@ Ontologia:
           descrição: "Revestimento de parede"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0735
+        nome: IDS_Req_0735
         classe: BIMBR.Requisito.A.Acabamento
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -21830,7 +21817,7 @@ Ontologia:
           descrição: "Revestimento de parede"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0736
+        nome: IDS_Req_0736
         classe: BIMBR.Requisito.A.Acabamento
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -21845,7 +21832,7 @@ Ontologia:
           descrição: "Revestimento de parede"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0737
+        nome: IDS_Req_0737
         classe: BIMBR.Requisito.A.Acabamento
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -21860,7 +21847,7 @@ Ontologia:
           descrição: "Revestimento de parede"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0738
+        nome: IDS_Req_0738
         classe: BIMBR.Requisito.A.Acabamento
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -21875,7 +21862,7 @@ Ontologia:
           descrição: "Revestimento de parede"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0739
+        nome: IDS_Req_0739
         classe: BIMBR.Requisito.A.Acabamento
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -21890,7 +21877,7 @@ Ontologia:
           descrição: "Revestimento de parede"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0740
+        nome: IDS_Req_0740
         classe: BIMBR.Requisito.A.Acabamento
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -21905,7 +21892,7 @@ Ontologia:
           descrição: "Revestimento de parede"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0741
+        nome: IDS_Req_0741
         classe: BIMBR.Requisito.A.Acabamento
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -21920,7 +21907,7 @@ Ontologia:
           descrição: "Revestimento de parede"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0742
+        nome: IDS_Req_0742
         classe: BIMBR.Requisito.A.Acabamento
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -21935,7 +21922,7 @@ Ontologia:
           descrição: "Revestimento de parede"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0743
+        nome: IDS_Req_0743
         classe: BIMBR.Requisito.A.Acabamento
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -21950,7 +21937,7 @@ Ontologia:
           descrição: "Revestimento de parede"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0744
+        nome: IDS_Req_0744
         classe: BIMBR.Requisito.A.Acabamento
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -21965,7 +21952,7 @@ Ontologia:
           descrição: "Revestimento de parede"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0745
+        nome: IDS_Req_0745
         classe: BIMBR.Requisito.A.Acabamento
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -21980,7 +21967,7 @@ Ontologia:
           descrição: "Revestimento de parede"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0746
+        nome: IDS_Req_0746
         classe: BIMBR.Requisito.A.Acabamento
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -21995,7 +21982,7 @@ Ontologia:
           descrição: "Revestimento de parede"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0747
+        nome: IDS_Req_0747
         classe: BIMBR.Requisito.A.Acabamento
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -22010,7 +21997,7 @@ Ontologia:
           descrição: "Revestimento de parede"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0748
+        nome: IDS_Req_0748
         classe: BIMBR.Requisito.A.Acabamento
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -22025,7 +22012,7 @@ Ontologia:
           descrição: "Revestimento de parede"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0749
+        nome: IDS_Req_0749
         classe: BIMBR.Requisito.A.Acabamento
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -22040,7 +22027,7 @@ Ontologia:
           descrição: "Revestimento de parede"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0750
+        nome: IDS_Req_0750
         classe: BIMBR.Requisito.A.Acabamento
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -22055,7 +22042,7 @@ Ontologia:
           descrição: "Revestimento de parede"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0751
+        nome: IDS_Req_0751
         classe: BIMBR.Requisito.A.Acabamento
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -22070,7 +22057,7 @@ Ontologia:
           descrição: "Revestimento de parede"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0752
+        nome: IDS_Req_0752
         classe: BIMBR.Requisito.A.Acabamento
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -22085,7 +22072,7 @@ Ontologia:
           descrição: "Revestimento de parede"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0753
+        nome: IDS_Req_0753
         classe: BIMBR.Requisito.A.Acabamento
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -22100,7 +22087,7 @@ Ontologia:
           descrição: "Revestimento de parede"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0754
+        nome: IDS_Req_0754
         classe: BIMBR.Requisito.A.Acabamento
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -22115,7 +22102,7 @@ Ontologia:
           descrição: "Revestimento de parede"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0755
+        nome: IDS_Req_0755
         classe: BIMBR.Requisito.A.Acabamento
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -22130,7 +22117,7 @@ Ontologia:
           descrição: "Revestimento de parede"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0756
+        nome: IDS_Req_0756
         classe: BIMBR.Requisito.A.Acabamento
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -22145,7 +22132,7 @@ Ontologia:
           descrição: "Revestimento de parede"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0757
+        nome: IDS_Req_0757
         classe: BIMBR.Requisito.A.Acabamento
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -22160,7 +22147,7 @@ Ontologia:
           descrição: "Revestimento de parede"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0758
+        nome: IDS_Req_0758
         classe: BIMBR.Requisito.A.Acabamento
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -22175,7 +22162,7 @@ Ontologia:
           descrição: "Revestimento de parede"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0759
+        nome: IDS_Req_0759
         classe: BIMBR.Requisito.A.Acabamento
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -22190,7 +22177,7 @@ Ontologia:
           descrição: "Revestimento de parede"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0760
+        nome: IDS_Req_0760
         classe: BIMBR.Requisito.A.Acabamento
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -22205,7 +22192,7 @@ Ontologia:
           descrição: "Revestimento de parede"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0761
+        nome: IDS_Req_0761
         classe: BIMBR.Requisito.A.Acabamento
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -22220,7 +22207,7 @@ Ontologia:
           descrição: "Revestimento de parede"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0762
+        nome: IDS_Req_0762
         classe: BIMBR.Requisito.A.Acabamento
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -22235,7 +22222,7 @@ Ontologia:
           descrição: "Revestimento de parede"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0763
+        nome: IDS_Req_0763
         classe: BIMBR.Requisito.A.Acabamento.de.Piso
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -22250,7 +22237,7 @@ Ontologia:
           descrição: "Revestimento de piso"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0764
+        nome: IDS_Req_0764
         classe: BIMBR.Requisito.A.Acabamento.de.Piso
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -22265,7 +22252,7 @@ Ontologia:
           descrição: "Revestimento de piso"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0765
+        nome: IDS_Req_0765
         classe: BIMBR.Requisito.A.Acabamento.de.Piso
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -22280,7 +22267,7 @@ Ontologia:
           descrição: "Revestimento de piso"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0766
+        nome: IDS_Req_0766
         classe: BIMBR.Requisito.A.Acabamento.de.Piso
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -22295,7 +22282,7 @@ Ontologia:
           descrição: "Revestimento de piso"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0767
+        nome: IDS_Req_0767
         classe: BIMBR.Requisito.A.Acabamento.de.Piso
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -22310,7 +22297,7 @@ Ontologia:
           descrição: "Revestimento de piso"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0768
+        nome: IDS_Req_0768
         classe: BIMBR.Requisito.A.Acabamento.de.Piso
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -22325,7 +22312,7 @@ Ontologia:
           descrição: "Revestimento de piso"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0769
+        nome: IDS_Req_0769
         classe: BIMBR.Requisito.A.Acabamento.de.Piso
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -22340,7 +22327,7 @@ Ontologia:
           descrição: "Revestimento de piso"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0770
+        nome: IDS_Req_0770
         classe: BIMBR.Requisito.A.Acabamento.de.Piso
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -22355,7 +22342,7 @@ Ontologia:
           descrição: "Revestimento de piso"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0771
+        nome: IDS_Req_0771
         classe: BIMBR.Requisito.A.Acabamento.de.Piso
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -22370,7 +22357,7 @@ Ontologia:
           descrição: "Revestimento de piso"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0772
+        nome: IDS_Req_0772
         classe: BIMBR.Requisito.A.Acabamento.de.Piso
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -22385,7 +22372,7 @@ Ontologia:
           descrição: "Revestimento de piso"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0773
+        nome: IDS_Req_0773
         classe: BIMBR.Requisito.A.Acabamento.de.Piso
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -22400,7 +22387,7 @@ Ontologia:
           descrição: "Revestimento de piso"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0774
+        nome: IDS_Req_0774
         classe: BIMBR.Requisito.A.Acabamento.de.Piso
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -22415,7 +22402,7 @@ Ontologia:
           descrição: "Revestimento de piso"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0775
+        nome: IDS_Req_0775
         classe: BIMBR.Requisito.A.Acabamento.de.Piso
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -22430,7 +22417,7 @@ Ontologia:
           descrição: "Revestimento de piso"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0776
+        nome: IDS_Req_0776
         classe: BIMBR.Requisito.A.Acabamento.de.Piso
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -22445,7 +22432,7 @@ Ontologia:
           descrição: "Revestimento de piso"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0777
+        nome: IDS_Req_0777
         classe: BIMBR.Requisito.A.Acabamento.de.Piso
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -22460,7 +22447,7 @@ Ontologia:
           descrição: "Revestimento de piso"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0778
+        nome: IDS_Req_0778
         classe: BIMBR.Requisito.A.Acabamento.de.Piso
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -22475,7 +22462,7 @@ Ontologia:
           descrição: "Revestimento de piso"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0779
+        nome: IDS_Req_0779
         classe: BIMBR.Requisito.A.Acabamento.de.Piso
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -22490,7 +22477,7 @@ Ontologia:
           descrição: "Revestimento de piso"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0780
+        nome: IDS_Req_0780
         classe: BIMBR.Requisito.A.Acabamento.de.Piso
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -22505,7 +22492,7 @@ Ontologia:
           descrição: "Revestimento de piso"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0781
+        nome: IDS_Req_0781
         classe: BIMBR.Requisito.A.Acabamento.de.Piso
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -22520,7 +22507,7 @@ Ontologia:
           descrição: "Revestimento de piso"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0782
+        nome: IDS_Req_0782
         classe: BIMBR.Requisito.A.Acabamento.de.Piso
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -22535,7 +22522,7 @@ Ontologia:
           descrição: "Revestimento de piso"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0783
+        nome: IDS_Req_0783
         classe: BIMBR.Requisito.A.Acabamento.de.Piso
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -22550,7 +22537,7 @@ Ontologia:
           descrição: "Revestimento de piso"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0784
+        nome: IDS_Req_0784
         classe: BIMBR.Requisito.A.Acabamento.de.Piso
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -22565,7 +22552,7 @@ Ontologia:
           descrição: "Revestimento de piso"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0785
+        nome: IDS_Req_0785
         classe: BIMBR.Requisito.A.Acabamento.de.Piso
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -22580,7 +22567,7 @@ Ontologia:
           descrição: "Revestimento de piso"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0786
+        nome: IDS_Req_0786
         classe: BIMBR.Requisito.A.Acabamento.de.Piso
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -22595,7 +22582,7 @@ Ontologia:
           descrição: "Revestimento de piso"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0787
+        nome: IDS_Req_0787
         classe: BIMBR.Requisito.A.Acabamento.de.Piso
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -22610,7 +22597,7 @@ Ontologia:
           descrição: "Revestimento de piso"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0788
+        nome: IDS_Req_0788
         classe: BIMBR.Requisito.A.Acabamento.de.Piso
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -22625,7 +22612,7 @@ Ontologia:
           descrição: "Revestimento de piso"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0789
+        nome: IDS_Req_0789
         classe: BIMBR.Requisito.A.Acabamento.de.Piso
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -22640,7 +22627,7 @@ Ontologia:
           descrição: "Revestimento de piso"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0790
+        nome: IDS_Req_0790
         classe: BIMBR.Requisito.A.Acabamento.de.Piso
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -22655,7 +22642,7 @@ Ontologia:
           descrição: "Revestimento de piso"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0791
+        nome: IDS_Req_0791
         classe: BIMBR.Requisito.A.Acabamento.de.Piso
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -22670,7 +22657,7 @@ Ontologia:
           descrição: "Revestimento de piso"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0792
+        nome: IDS_Req_0792
         classe: BIMBR.Requisito.A.Acabamento.de.Piso
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -22685,7 +22672,7 @@ Ontologia:
           descrição: "Revestimento de piso"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0793
+        nome: IDS_Req_0793
         classe: BIMBR.Requisito.A.Acabamento.de.Piso
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -22700,7 +22687,7 @@ Ontologia:
           descrição: "Revestimento de piso"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0794
+        nome: IDS_Req_0794
         classe: BIMBR.Requisito.A.Acabamento.de.Piso
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -22715,7 +22702,7 @@ Ontologia:
           descrição: "Revestimento de piso"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0795
+        nome: IDS_Req_0795
         classe: BIMBR.Requisito.A.Acabamento.de.Piso
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -22730,7 +22717,7 @@ Ontologia:
           descrição: "Revestimento de piso"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0796
+        nome: IDS_Req_0796
         classe: BIMBR.Requisito.A.Acabamento.de.Piso
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -22745,7 +22732,7 @@ Ontologia:
           descrição: "Revestimento de piso"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0797
+        nome: IDS_Req_0797
         classe: BIMBR.Requisito.A.Acabamento.de.Piso
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -22760,7 +22747,7 @@ Ontologia:
           descrição: "Revestimento de piso"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0798
+        nome: IDS_Req_0798
         classe: BIMBR.Requisito.A.Acabamento.de.Piso
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -22775,7 +22762,7 @@ Ontologia:
           descrição: "Revestimento de piso"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0799
+        nome: IDS_Req_0799
         classe: BIMBR.Requisito.A.Acabamento.de.Piso
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -22790,7 +22777,7 @@ Ontologia:
           descrição: "Revestimento de piso"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0800
+        nome: IDS_Req_0800
         classe: BIMBR.Requisito.A.Acabamento.de.Piso
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -22805,7 +22792,7 @@ Ontologia:
           descrição: "Revestimento de piso"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0801
+        nome: IDS_Req_0801
         classe: BIMBR.Requisito.A.Acabamento.de.Piso
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -22820,7 +22807,7 @@ Ontologia:
           descrição: "Revestimento de piso"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0802
+        nome: IDS_Req_0802
         classe: BIMBR.Requisito.A.Acabamento.de.Piso
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -22835,7 +22822,7 @@ Ontologia:
           descrição: "Revestimento de piso"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0803
+        nome: IDS_Req_0803
         classe: BIMBR.Requisito.A.Acabamento.de.Piso
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -22850,7 +22837,7 @@ Ontologia:
           descrição: "Revestimento de piso"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0804
+        nome: IDS_Req_0804
         classe: BIMBR.Requisito.A.Acabamento.de.Piso
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -22865,7 +22852,7 @@ Ontologia:
           descrição: "Revestimento de piso"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0805
+        nome: IDS_Req_0805
         classe: BIMBR.Requisito.A.Acabamento.de.Piso
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -22880,7 +22867,7 @@ Ontologia:
           descrição: "Revestimento de piso"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0806
+        nome: IDS_Req_0806
         classe: BIMBR.Requisito.A.Acabamento.de.Piso
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -22895,7 +22882,7 @@ Ontologia:
           descrição: "Revestimento de piso"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0807
+        nome: IDS_Req_0807
         classe: BIMBR.Requisito.A.Acabamento.de.Piso
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -22910,7 +22897,7 @@ Ontologia:
           descrição: "Revestimento de piso"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0808
+        nome: IDS_Req_0808
         classe: BIMBR.Requisito.A.Acabamento.de.Piso
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -22925,7 +22912,7 @@ Ontologia:
           descrição: "Revestimento de piso"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0809
+        nome: IDS_Req_0809
         classe: BIMBR.Requisito.A.Acabamento.de.Piso
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -22940,7 +22927,7 @@ Ontologia:
           descrição: "Revestimento de piso"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0810
+        nome: IDS_Req_0810
         classe: BIMBR.Requisito.A.Acabamento.de.Piso
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -22955,7 +22942,7 @@ Ontologia:
           descrição: "Revestimento de piso"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0811
+        nome: IDS_Req_0811
         classe: BIMBR.Requisito.A.Acabamento.de.Piso
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -22970,7 +22957,7 @@ Ontologia:
           descrição: "Revestimento de piso"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0812
+        nome: IDS_Req_0812
         classe: BIMBR.Requisito.A.Acabamento.de.Piso
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -22985,7 +22972,7 @@ Ontologia:
           descrição: "Revestimento de piso"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0813
+        nome: IDS_Req_0813
         classe: BIMBR.Requisito.A.Acabamento.de.Piso
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -23000,7 +22987,7 @@ Ontologia:
           descrição: "Revestimento de piso"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0814
+        nome: IDS_Req_0814
         classe: BIMBR.Requisito.A.Acabamento.de.Piso
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -23015,7 +23002,7 @@ Ontologia:
           descrição: "Revestimento de piso"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0815
+        nome: IDS_Req_0815
         classe: BIMBR.Requisito.A.Acabamento.de.Piso
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -23030,7 +23017,7 @@ Ontologia:
           descrição: "Revestimento de piso"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0816
+        nome: IDS_Req_0816
         classe: BIMBR.Requisito.A.Acabamento.de.Piso
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -23045,7 +23032,7 @@ Ontologia:
           descrição: "Revestimento de piso"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0817
+        nome: IDS_Req_0817
         classe: BIMBR.Requisito.A.Acabamento.de.Piso
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -23060,7 +23047,7 @@ Ontologia:
           descrição: "Revestimento de piso"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0818
+        nome: IDS_Req_0818
         classe: BIMBR.Requisito.A.Acabamento.de.Piso
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -23075,7 +23062,7 @@ Ontologia:
           descrição: "Revestimento de piso"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0819
+        nome: IDS_Req_0819
         classe: BIMBR.Requisito.A.Acabamento.de.Piso
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -23090,7 +23077,7 @@ Ontologia:
           descrição: "Revestimento de piso"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0820
+        nome: IDS_Req_0820
         classe: BIMBR.Requisito.A.Acabamento.de.Piso
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -23105,7 +23092,7 @@ Ontologia:
           descrição: "Revestimento de piso"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0821
+        nome: IDS_Req_0821
         classe: BIMBR.Requisito.E.Armadura
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -23120,7 +23107,7 @@ Ontologia:
           descrição: "Armadura"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0822
+        nome: IDS_Req_0822
         classe: BIMBR.Requisito.E.Armadura
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -23135,7 +23122,7 @@ Ontologia:
           descrição: "Armadura"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0823
+        nome: IDS_Req_0823
         classe: BIMBR.Requisito.E.Armadura
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -23150,7 +23137,7 @@ Ontologia:
           descrição: "Armadura"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0824
+        nome: IDS_Req_0824
         classe: BIMBR.Requisito.E.Armadura
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -23165,7 +23152,7 @@ Ontologia:
           descrição: "Armadura"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0825
+        nome: IDS_Req_0825
         classe: BIMBR.Requisito.E.Armadura
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -23180,7 +23167,7 @@ Ontologia:
           descrição: "Armadura"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0826
+        nome: IDS_Req_0826
         classe: BIMBR.Requisito.E.Armadura
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -23195,7 +23182,7 @@ Ontologia:
           descrição: "Armadura"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0827
+        nome: IDS_Req_0827
         classe: BIMBR.Requisito.E.Armadura
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -23210,7 +23197,7 @@ Ontologia:
           descrição: "Armadura"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0828
+        nome: IDS_Req_0828
         classe: BIMBR.Requisito.E.Armadura
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -23225,7 +23212,7 @@ Ontologia:
           descrição: "Armadura"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0829
+        nome: IDS_Req_0829
         classe: BIMBR.Requisito.E.Armadura
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -23240,7 +23227,7 @@ Ontologia:
           descrição: "Armadura"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0830
+        nome: IDS_Req_0830
         classe: BIMBR.Requisito.E.Armadura
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -23255,7 +23242,7 @@ Ontologia:
           descrição: "Armadura"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0831
+        nome: IDS_Req_0831
         classe: BIMBR.Requisito.E.Armadura
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -23270,7 +23257,7 @@ Ontologia:
           descrição: "Armadura"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0832
+        nome: IDS_Req_0832
         classe: BIMBR.Requisito.E.Armadura
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -23285,7 +23272,7 @@ Ontologia:
           descrição: "Armadura"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0833
+        nome: IDS_Req_0833
         classe: BIMBR.Requisito.E.Armadura
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -23300,7 +23287,7 @@ Ontologia:
           descrição: "Armadura"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0834
+        nome: IDS_Req_0834
         classe: BIMBR.Requisito.E.Armadura
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -23315,7 +23302,7 @@ Ontologia:
           descrição: "Armadura"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0835
+        nome: IDS_Req_0835
         classe: BIMBR.Requisito.E.Armadura
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -23330,7 +23317,7 @@ Ontologia:
           descrição: "Armadura"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0836
+        nome: IDS_Req_0836
         classe: BIMBR.Requisito.E.Armadura
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -23345,7 +23332,7 @@ Ontologia:
           descrição: "Armadura"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0837
+        nome: IDS_Req_0837
         classe: BIMBR.Requisito.E.Armadura
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -23360,7 +23347,7 @@ Ontologia:
           descrição: "Armadura"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0838
+        nome: IDS_Req_0838
         classe: BIMBR.Requisito.E.Armadura
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -23375,7 +23362,7 @@ Ontologia:
           descrição: "Armadura"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0839
+        nome: IDS_Req_0839
         classe: BIMBR.Requisito.E.Armadura
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -23390,7 +23377,7 @@ Ontologia:
           descrição: "Armadura"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0840
+        nome: IDS_Req_0840
         classe: BIMBR.Requisito.E.Armadura
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -23405,7 +23392,7 @@ Ontologia:
           descrição: "Armadura"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0841
+        nome: IDS_Req_0841
         classe: BIMBR.Requisito.E.Armadura
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -23420,7 +23407,7 @@ Ontologia:
           descrição: "Armadura"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0842
+        nome: IDS_Req_0842
         classe: BIMBR.Requisito.E.Armadura
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -23435,7 +23422,7 @@ Ontologia:
           descrição: "Armadura"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0843
+        nome: IDS_Req_0843
         classe: BIMBR.Requisito.E.Armadura
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -23450,7 +23437,7 @@ Ontologia:
           descrição: "Armadura"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0844
+        nome: IDS_Req_0844
         classe: BIMBR.Requisito.E.Armadura
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -23465,7 +23452,7 @@ Ontologia:
           descrição: "Armadura"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0845
+        nome: IDS_Req_0845
         classe: BIMBR.Requisito.E.Armadura
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -23480,7 +23467,7 @@ Ontologia:
           descrição: "Armadura"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0846
+        nome: IDS_Req_0846
         classe: BIMBR.Requisito.E.Armadura
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -23495,7 +23482,7 @@ Ontologia:
           descrição: "Armadura"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0847
+        nome: IDS_Req_0847
         classe: BIMBR.Requisito.E.Armadura
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -23510,7 +23497,7 @@ Ontologia:
           descrição: "Armadura"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0848
+        nome: IDS_Req_0848
         classe: BIMBR.Requisito.E.Armadura
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -23525,7 +23512,7 @@ Ontologia:
           descrição: "Armadura"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0849
+        nome: IDS_Req_0849
         classe: BIMBR.Requisito.E.Armadura
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -23540,7 +23527,7 @@ Ontologia:
           descrição: "Armadura"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0850
+        nome: IDS_Req_0850
         classe: BIMBR.Requisito.E.Armadura
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -23555,7 +23542,7 @@ Ontologia:
           descrição: "Armadura"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0851
+        nome: IDS_Req_0851
         classe: BIMBR.Requisito.E.Armadura
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -23570,7 +23557,7 @@ Ontologia:
           descrição: "Armadura"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0852
+        nome: IDS_Req_0852
         classe: BIMBR.Requisito.E.Armadura
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -23585,7 +23572,7 @@ Ontologia:
           descrição: "Armadura"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0853
+        nome: IDS_Req_0853
         classe: BIMBR.Requisito.E.Armadura
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -23600,7 +23587,7 @@ Ontologia:
           descrição: "Armadura"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0854
+        nome: IDS_Req_0854
         classe: BIMBR.Requisito.E.Armadura
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -23615,7 +23602,7 @@ Ontologia:
           descrição: "Armadura"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0855
+        nome: IDS_Req_0855
         classe: BIMBR.Requisito.E.Armadura
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -23630,7 +23617,7 @@ Ontologia:
           descrição: "Armadura"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0856
+        nome: IDS_Req_0856
         classe: BIMBR.Requisito.E.Armadura
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -23645,7 +23632,7 @@ Ontologia:
           descrição: "Armadura"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0857
+        nome: IDS_Req_0857
         classe: BIMBR.Requisito.E.Armadura
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -23660,7 +23647,7 @@ Ontologia:
           descrição: "Armadura"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0858
+        nome: IDS_Req_0858
         classe: BIMBR.Requisito.E.Armadura
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -23675,7 +23662,7 @@ Ontologia:
           descrição: "Armadura"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0859
+        nome: IDS_Req_0859
         classe: BIMBR.Requisito.E.Armadura
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -23690,7 +23677,7 @@ Ontologia:
           descrição: "Armadura"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0860
+        nome: IDS_Req_0860
         classe: BIMBR.Requisito.E.Armadura
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -23705,7 +23692,7 @@ Ontologia:
           descrição: "Armadura"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0861
+        nome: IDS_Req_0861
         classe: BIMBR.Requisito.E.Armadura
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -23720,7 +23707,7 @@ Ontologia:
           descrição: "Armadura"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0862
+        nome: IDS_Req_0862
         classe: BIMBR.Requisito.E.Armadura
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -23735,7 +23722,7 @@ Ontologia:
           descrição: "Armadura"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0863
+        nome: IDS_Req_0863
         classe: BIMBR.Requisito.E.Armadura
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -23750,7 +23737,7 @@ Ontologia:
           descrição: "Armadura"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0864
+        nome: IDS_Req_0864
         classe: BIMBR.Requisito.E.Armadura
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -23765,7 +23752,7 @@ Ontologia:
           descrição: "Armadura"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0865
+        nome: IDS_Req_0865
         classe: BIMBR.Requisito.E.Armadura
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -23780,7 +23767,7 @@ Ontologia:
           descrição: "Armadura"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0866
+        nome: IDS_Req_0866
         classe: BIMBR.Requisito.E.Armadura
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -23795,7 +23782,7 @@ Ontologia:
           descrição: "Armadura"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0867
+        nome: IDS_Req_0867
         classe: BIMBR.Requisito.E.Armadura
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -23810,7 +23797,7 @@ Ontologia:
           descrição: "Armadura"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0868
+        nome: IDS_Req_0868
         classe: BIMBR.Requisito.E.Armadura
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -23825,7 +23812,7 @@ Ontologia:
           descrição: "Armadura"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0869
+        nome: IDS_Req_0869
         classe: BIMBR.Requisito.E.Armadura
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -23840,7 +23827,7 @@ Ontologia:
           descrição: "Armadura"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0870
+        nome: IDS_Req_0870
         classe: BIMBR.Requisito.E.Estaca
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -23855,7 +23842,7 @@ Ontologia:
           descrição: "Estaca"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0871
+        nome: IDS_Req_0871
         classe: BIMBR.Requisito.E.Estaca
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -23870,7 +23857,7 @@ Ontologia:
           descrição: "Estaca"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0872
+        nome: IDS_Req_0872
         classe: BIMBR.Requisito.E.Estaca
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -23885,7 +23872,7 @@ Ontologia:
           descrição: "Estaca"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0873
+        nome: IDS_Req_0873
         classe: BIMBR.Requisito.E.Estaca
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -23900,7 +23887,7 @@ Ontologia:
           descrição: "Estaca"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0874
+        nome: IDS_Req_0874
         classe: BIMBR.Requisito.E.Estaca
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -23915,7 +23902,7 @@ Ontologia:
           descrição: "Estaca"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0875
+        nome: IDS_Req_0875
         classe: BIMBR.Requisito.E.Estaca
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -23930,7 +23917,7 @@ Ontologia:
           descrição: "Estaca"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0876
+        nome: IDS_Req_0876
         classe: BIMBR.Requisito.E.Estaca
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -23945,7 +23932,7 @@ Ontologia:
           descrição: "Estaca"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0877
+        nome: IDS_Req_0877
         classe: BIMBR.Requisito.E.Estaca
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -23960,7 +23947,7 @@ Ontologia:
           descrição: "Estaca"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0878
+        nome: IDS_Req_0878
         classe: BIMBR.Requisito.E.Estaca
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -23975,7 +23962,7 @@ Ontologia:
           descrição: "Estaca"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0879
+        nome: IDS_Req_0879
         classe: BIMBR.Requisito.E.Estaca
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -23990,7 +23977,7 @@ Ontologia:
           descrição: "Estaca"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0880
+        nome: IDS_Req_0880
         classe: BIMBR.Requisito.E.Estaca
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -24005,7 +23992,7 @@ Ontologia:
           descrição: "Estaca"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0881
+        nome: IDS_Req_0881
         classe: BIMBR.Requisito.E.Estaca
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -24020,7 +24007,7 @@ Ontologia:
           descrição: "Estaca"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0882
+        nome: IDS_Req_0882
         classe: BIMBR.Requisito.E.Estaca
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -24035,7 +24022,7 @@ Ontologia:
           descrição: "Estaca"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0883
+        nome: IDS_Req_0883
         classe: BIMBR.Requisito.E.Estaca
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -24050,7 +24037,7 @@ Ontologia:
           descrição: "Estaca"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0884
+        nome: IDS_Req_0884
         classe: BIMBR.Requisito.E.Estaca
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -24065,7 +24052,7 @@ Ontologia:
           descrição: "Estaca"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0885
+        nome: IDS_Req_0885
         classe: BIMBR.Requisito.E.Estaca
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -24080,7 +24067,7 @@ Ontologia:
           descrição: "Estaca"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0886
+        nome: IDS_Req_0886
         classe: BIMBR.Requisito.E.Estaca
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -24095,7 +24082,7 @@ Ontologia:
           descrição: "Estaca"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0887
+        nome: IDS_Req_0887
         classe: BIMBR.Requisito.E.Estaca
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -24110,7 +24097,7 @@ Ontologia:
           descrição: "Estaca"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0888
+        nome: IDS_Req_0888
         classe: BIMBR.Requisito.E.Estaca
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -24125,7 +24112,7 @@ Ontologia:
           descrição: "Estaca"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0889
+        nome: IDS_Req_0889
         classe: BIMBR.Requisito.E.Estaca
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -24140,7 +24127,7 @@ Ontologia:
           descrição: "Estaca"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0890
+        nome: IDS_Req_0890
         classe: BIMBR.Requisito.E.Estaca
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -24155,7 +24142,7 @@ Ontologia:
           descrição: "Estaca"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0891
+        nome: IDS_Req_0891
         classe: BIMBR.Requisito.E.Estaca
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -24170,7 +24157,7 @@ Ontologia:
           descrição: "Estaca"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0892
+        nome: IDS_Req_0892
         classe: BIMBR.Requisito.E.Estaca
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -24185,7 +24172,7 @@ Ontologia:
           descrição: "Estaca"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0893
+        nome: IDS_Req_0893
         classe: BIMBR.Requisito.E.Estaca
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -24200,7 +24187,7 @@ Ontologia:
           descrição: "Estaca"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0894
+        nome: IDS_Req_0894
         classe: BIMBR.Requisito.E.Estaca
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -24215,7 +24202,7 @@ Ontologia:
           descrição: "Estaca"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0895
+        nome: IDS_Req_0895
         classe: BIMBR.Requisito.E.Estaca
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -24230,7 +24217,7 @@ Ontologia:
           descrição: "Estaca"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0896
+        nome: IDS_Req_0896
         classe: BIMBR.Requisito.E.Estaca
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -24245,7 +24232,7 @@ Ontologia:
           descrição: "Estaca"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0897
+        nome: IDS_Req_0897
         classe: BIMBR.Requisito.E.Estaca
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -24260,7 +24247,7 @@ Ontologia:
           descrição: "Estaca"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0898
+        nome: IDS_Req_0898
         classe: BIMBR.Requisito.E.Estaca
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -24275,7 +24262,7 @@ Ontologia:
           descrição: "Estaca"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0899
+        nome: IDS_Req_0899
         classe: BIMBR.Requisito.E.Estaca
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -24290,7 +24277,7 @@ Ontologia:
           descrição: "Estaca"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0900
+        nome: IDS_Req_0900
         classe: BIMBR.Requisito.E.Estaca
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -24305,7 +24292,7 @@ Ontologia:
           descrição: "Estaca"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0901
+        nome: IDS_Req_0901
         classe: BIMBR.Requisito.E.Estaca
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -24320,7 +24307,7 @@ Ontologia:
           descrição: "Estaca"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0902
+        nome: IDS_Req_0902
         classe: BIMBR.Requisito.E.Estaca
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -24335,7 +24322,7 @@ Ontologia:
           descrição: "Estaca"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0903
+        nome: IDS_Req_0903
         classe: BIMBR.Requisito.E.Estaca
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -24350,7 +24337,7 @@ Ontologia:
           descrição: "Estaca"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0904
+        nome: IDS_Req_0904
         classe: BIMBR.Requisito.E.Estaca
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -24365,7 +24352,7 @@ Ontologia:
           descrição: "Estaca"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0905
+        nome: IDS_Req_0905
         classe: BIMBR.Requisito.E.Estaca
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -24380,7 +24367,7 @@ Ontologia:
           descrição: "Estaca"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0906
+        nome: IDS_Req_0906
         classe: BIMBR.Requisito.E.Estaca
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -24395,7 +24382,7 @@ Ontologia:
           descrição: "Estaca"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0907
+        nome: IDS_Req_0907
         classe: BIMBR.Requisito.E.Estaca
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -24410,7 +24397,7 @@ Ontologia:
           descrição: "Estaca"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0908
+        nome: IDS_Req_0908
         classe: BIMBR.Requisito.E.Estaca
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -24425,7 +24412,7 @@ Ontologia:
           descrição: "Estaca"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0909
+        nome: IDS_Req_0909
         classe: BIMBR.Requisito.E.Estaca
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -24440,7 +24427,7 @@ Ontologia:
           descrição: "Estaca"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0910
+        nome: IDS_Req_0910
         classe: BIMBR.Requisito.E.Estaca
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -24455,7 +24442,7 @@ Ontologia:
           descrição: "Estaca"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0911
+        nome: IDS_Req_0911
         classe: BIMBR.Requisito.E.Estaca
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -24470,7 +24457,7 @@ Ontologia:
           descrição: "Estaca"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0912
+        nome: IDS_Req_0912
         classe: BIMBR.Requisito.E.Estaca
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -24485,7 +24472,7 @@ Ontologia:
           descrição: "Estaca"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0913
+        nome: IDS_Req_0913
         classe: BIMBR.Requisito.E.Estaca
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -24500,7 +24487,7 @@ Ontologia:
           descrição: "Estaca"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0914
+        nome: IDS_Req_0914
         classe: BIMBR.Requisito.E.Estaca
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -24515,7 +24502,7 @@ Ontologia:
           descrição: "Estaca"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0915
+        nome: IDS_Req_0915
         classe: BIMBR.Requisito.E.Estaca
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -24530,7 +24517,7 @@ Ontologia:
           descrição: "Estaca"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0916
+        nome: IDS_Req_0916
         classe: BIMBR.Requisito.E.Estaca
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -24545,7 +24532,7 @@ Ontologia:
           descrição: "Estaca"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0917
+        nome: IDS_Req_0917
         classe: BIMBR.Requisito.E.Estaca
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -24560,7 +24547,7 @@ Ontologia:
           descrição: "Estaca"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0918
+        nome: IDS_Req_0918
         classe: BIMBR.Requisito.E.Estaca
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -24575,7 +24562,7 @@ Ontologia:
           descrição: "Estaca"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0919
+        nome: IDS_Req_0919
         classe: BIMBR.Requisito.E.Estaca
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -24590,7 +24577,7 @@ Ontologia:
           descrição: "Estaca"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0920
+        nome: IDS_Req_0920
         classe: BIMBR.Requisito.E.Estaca
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -24605,7 +24592,7 @@ Ontologia:
           descrição: "Estaca"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0921
+        nome: IDS_Req_0921
         classe: BIMBR.Requisito.E.Estaca
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -24620,7 +24607,7 @@ Ontologia:
           descrição: "Estaca"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0922
+        nome: IDS_Req_0922
         classe: BIMBR.Requisito.E.Estaca
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -24635,7 +24622,7 @@ Ontologia:
           descrição: "Estaca"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0923
+        nome: IDS_Req_0923
         classe: BIMBR.Requisito.E.Estaca
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -24650,7 +24637,7 @@ Ontologia:
           descrição: "Estaca"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0924
+        nome: IDS_Req_0924
         classe: BIMBR.Requisito.E.Estaca
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -24665,7 +24652,7 @@ Ontologia:
           descrição: "Estaca"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0925
+        nome: IDS_Req_0925
         classe: BIMBR.Requisito.E.Estaca
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -24680,7 +24667,7 @@ Ontologia:
           descrição: "Estaca"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0926
+        nome: IDS_Req_0926
         classe: BIMBR.Requisito.E.Estaca
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -24695,7 +24682,7 @@ Ontologia:
           descrição: "Estaca"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0927
+        nome: IDS_Req_0927
         classe: BIMBR.Requisito.E.Estaca
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -24710,7 +24697,7 @@ Ontologia:
           descrição: "Estaca"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0928
+        nome: IDS_Req_0928
         classe: BIMBR.Requisito.E.Estaca
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -24725,7 +24712,7 @@ Ontologia:
           descrição: "Estaca"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0929
+        nome: IDS_Req_0929
         classe: BIMBR.Requisito.E.Fundação.Direta
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -24740,7 +24727,7 @@ Ontologia:
           descrição: "Fundação direta (sapata, bloco, radier)"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0930
+        nome: IDS_Req_0930
         classe: BIMBR.Requisito.E.Fundação.Direta
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -24755,7 +24742,7 @@ Ontologia:
           descrição: "Fundação direta (sapata, bloco, radier)"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0931
+        nome: IDS_Req_0931
         classe: BIMBR.Requisito.E.Fundação.Direta
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -24770,7 +24757,7 @@ Ontologia:
           descrição: "Fundação direta (sapata, bloco, radier)"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0932
+        nome: IDS_Req_0932
         classe: BIMBR.Requisito.E.Fundação.Direta
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -24785,7 +24772,7 @@ Ontologia:
           descrição: "Fundação direta (sapata, bloco, radier)"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0933
+        nome: IDS_Req_0933
         classe: BIMBR.Requisito.E.Fundação.Direta
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -24800,7 +24787,7 @@ Ontologia:
           descrição: "Fundação direta (sapata, bloco, radier)"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0934
+        nome: IDS_Req_0934
         classe: BIMBR.Requisito.E.Fundação.Direta
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -24815,7 +24802,7 @@ Ontologia:
           descrição: "Fundação direta (sapata, bloco, radier)"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0935
+        nome: IDS_Req_0935
         classe: BIMBR.Requisito.E.Fundação.Direta
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -24830,7 +24817,7 @@ Ontologia:
           descrição: "Fundação direta (sapata, bloco, radier)"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0936
+        nome: IDS_Req_0936
         classe: BIMBR.Requisito.E.Fundação.Direta
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -24845,7 +24832,7 @@ Ontologia:
           descrição: "Fundação direta (sapata, bloco, radier)"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0937
+        nome: IDS_Req_0937
         classe: BIMBR.Requisito.E.Fundação.Direta
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -24860,7 +24847,7 @@ Ontologia:
           descrição: "Fundação direta (sapata, bloco, radier)"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0938
+        nome: IDS_Req_0938
         classe: BIMBR.Requisito.E.Fundação.Direta
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -24875,7 +24862,7 @@ Ontologia:
           descrição: "Fundação direta (sapata, bloco, radier)"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0939
+        nome: IDS_Req_0939
         classe: BIMBR.Requisito.E.Fundação.Direta
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -24890,7 +24877,7 @@ Ontologia:
           descrição: "Fundação direta (sapata, bloco, radier)"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0940
+        nome: IDS_Req_0940
         classe: BIMBR.Requisito.E.Fundação.Direta
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -24905,7 +24892,7 @@ Ontologia:
           descrição: "Fundação direta (sapata, bloco, radier)"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0941
+        nome: IDS_Req_0941
         classe: BIMBR.Requisito.E.Fundação.Direta
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -24920,7 +24907,7 @@ Ontologia:
           descrição: "Fundação direta (sapata, bloco, radier)"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0942
+        nome: IDS_Req_0942
         classe: BIMBR.Requisito.E.Fundação.Direta
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -24935,7 +24922,7 @@ Ontologia:
           descrição: "Fundação direta (sapata, bloco, radier)"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0943
+        nome: IDS_Req_0943
         classe: BIMBR.Requisito.E.Fundação.Direta
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -24950,7 +24937,7 @@ Ontologia:
           descrição: "Fundação direta (sapata, bloco, radier)"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0944
+        nome: IDS_Req_0944
         classe: BIMBR.Requisito.E.Fundação.Direta
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -24965,7 +24952,7 @@ Ontologia:
           descrição: "Fundação direta (sapata, bloco, radier)"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0945
+        nome: IDS_Req_0945
         classe: BIMBR.Requisito.E.Fundação.Direta
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -24980,7 +24967,7 @@ Ontologia:
           descrição: "Fundação direta (sapata, bloco, radier)"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0946
+        nome: IDS_Req_0946
         classe: BIMBR.Requisito.E.Fundação.Direta
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -24995,7 +24982,7 @@ Ontologia:
           descrição: "Fundação direta (sapata, bloco, radier)"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0947
+        nome: IDS_Req_0947
         classe: BIMBR.Requisito.E.Fundação.Direta
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -25010,7 +24997,7 @@ Ontologia:
           descrição: "Fundação direta (sapata, bloco, radier)"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0948
+        nome: IDS_Req_0948
         classe: BIMBR.Requisito.E.Fundação.Direta
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -25025,7 +25012,7 @@ Ontologia:
           descrição: "Fundação direta (sapata, bloco, radier)"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0949
+        nome: IDS_Req_0949
         classe: BIMBR.Requisito.E.Fundação.Direta
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -25040,7 +25027,7 @@ Ontologia:
           descrição: "Fundação direta (sapata, bloco, radier)"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0950
+        nome: IDS_Req_0950
         classe: BIMBR.Requisito.E.Fundação.Direta
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -25055,7 +25042,7 @@ Ontologia:
           descrição: "Fundação direta (sapata, bloco, radier)"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0951
+        nome: IDS_Req_0951
         classe: BIMBR.Requisito.E.Fundação.Direta
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -25070,7 +25057,7 @@ Ontologia:
           descrição: "Fundação direta (sapata, bloco, radier)"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0952
+        nome: IDS_Req_0952
         classe: BIMBR.Requisito.E.Fundação.Direta
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -25085,7 +25072,7 @@ Ontologia:
           descrição: "Fundação direta (sapata, bloco, radier)"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0953
+        nome: IDS_Req_0953
         classe: BIMBR.Requisito.E.Fundação.Direta
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -25100,7 +25087,7 @@ Ontologia:
           descrição: "Fundação direta (sapata, bloco, radier)"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0954
+        nome: IDS_Req_0954
         classe: BIMBR.Requisito.E.Fundação.Direta
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -25115,7 +25102,7 @@ Ontologia:
           descrição: "Fundação direta (sapata, bloco, radier)"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0955
+        nome: IDS_Req_0955
         classe: BIMBR.Requisito.E.Fundação.Direta
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -25130,7 +25117,7 @@ Ontologia:
           descrição: "Fundação direta (sapata, bloco, radier)"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0956
+        nome: IDS_Req_0956
         classe: BIMBR.Requisito.E.Fundação.Direta
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -25145,7 +25132,7 @@ Ontologia:
           descrição: "Fundação direta (sapata, bloco, radier)"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0957
+        nome: IDS_Req_0957
         classe: BIMBR.Requisito.E.Fundação.Direta
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -25160,7 +25147,7 @@ Ontologia:
           descrição: "Fundação direta (sapata, bloco, radier)"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0958
+        nome: IDS_Req_0958
         classe: BIMBR.Requisito.E.Fundação.Direta
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -25175,7 +25162,7 @@ Ontologia:
           descrição: "Fundação direta (sapata, bloco, radier)"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0959
+        nome: IDS_Req_0959
         classe: BIMBR.Requisito.E.Fundação.Direta
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -25190,7 +25177,7 @@ Ontologia:
           descrição: "Fundação direta (sapata, bloco, radier)"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0960
+        nome: IDS_Req_0960
         classe: BIMBR.Requisito.E.Fundação.Direta
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -25205,7 +25192,7 @@ Ontologia:
           descrição: "Fundação direta (sapata, bloco, radier)"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0961
+        nome: IDS_Req_0961
         classe: BIMBR.Requisito.E.Fundação.Direta
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -25220,7 +25207,7 @@ Ontologia:
           descrição: "Fundação direta (sapata, bloco, radier)"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0962
+        nome: IDS_Req_0962
         classe: BIMBR.Requisito.E.Fundação.Direta
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -25235,7 +25222,7 @@ Ontologia:
           descrição: "Fundação direta (sapata, bloco, radier)"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0963
+        nome: IDS_Req_0963
         classe: BIMBR.Requisito.E.Fundação.Direta
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -25250,7 +25237,7 @@ Ontologia:
           descrição: "Fundação direta (sapata, bloco, radier)"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0964
+        nome: IDS_Req_0964
         classe: BIMBR.Requisito.E.Fundação.Direta
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -25265,7 +25252,7 @@ Ontologia:
           descrição: "Fundação direta (sapata, bloco, radier)"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0965
+        nome: IDS_Req_0965
         classe: BIMBR.Requisito.E.Fundação.Direta
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -25280,7 +25267,7 @@ Ontologia:
           descrição: "Fundação direta (sapata, bloco, radier)"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0966
+        nome: IDS_Req_0966
         classe: BIMBR.Requisito.E.Fundação.Direta
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -25295,7 +25282,7 @@ Ontologia:
           descrição: "Fundação direta (sapata, bloco, radier)"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0967
+        nome: IDS_Req_0967
         classe: BIMBR.Requisito.E.Fundação.Direta
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -25310,7 +25297,7 @@ Ontologia:
           descrição: "Fundação direta (sapata, bloco, radier)"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0968
+        nome: IDS_Req_0968
         classe: BIMBR.Requisito.E.Fundação.Direta
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -25325,7 +25312,7 @@ Ontologia:
           descrição: "Fundação direta (sapata, bloco, radier)"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0969
+        nome: IDS_Req_0969
         classe: BIMBR.Requisito.E.Fundação.Direta
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -25340,7 +25327,7 @@ Ontologia:
           descrição: "Fundação direta (sapata, bloco, radier)"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0970
+        nome: IDS_Req_0970
         classe: BIMBR.Requisito.E.Fundação.Direta
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -25355,7 +25342,7 @@ Ontologia:
           descrição: "Fundação direta (sapata, bloco, radier)"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0971
+        nome: IDS_Req_0971
         classe: BIMBR.Requisito.E.Fundação.Direta
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -25370,7 +25357,7 @@ Ontologia:
           descrição: "Fundação direta (sapata, bloco, radier)"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0972
+        nome: IDS_Req_0972
         classe: BIMBR.Requisito.E.Fundação.Direta
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -25385,7 +25372,7 @@ Ontologia:
           descrição: "Fundação direta (sapata, bloco, radier)"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0973
+        nome: IDS_Req_0973
         classe: BIMBR.Requisito.E.Fundação.Direta
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -25400,7 +25387,7 @@ Ontologia:
           descrição: "Fundação direta (sapata, bloco, radier)"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0974
+        nome: IDS_Req_0974
         classe: BIMBR.Requisito.E.Fundação.Direta
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -25415,7 +25402,7 @@ Ontologia:
           descrição: "Fundação direta (sapata, bloco, radier)"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0975
+        nome: IDS_Req_0975
         classe: BIMBR.Requisito.E.Fundação.Direta
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -25430,7 +25417,7 @@ Ontologia:
           descrição: "Fundação direta (sapata, bloco, radier)"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0976
+        nome: IDS_Req_0976
         classe: BIMBR.Requisito.E.Fundação.Direta
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -25445,7 +25432,7 @@ Ontologia:
           descrição: "Fundação direta (sapata, bloco, radier)"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0977
+        nome: IDS_Req_0977
         classe: BIMBR.Requisito.E.Fundação.Direta
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -25460,7 +25447,7 @@ Ontologia:
           descrição: "Fundação direta (sapata, bloco, radier)"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0978
+        nome: IDS_Req_0978
         classe: BIMBR.Requisito.E.Fundação.Direta
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -25475,7 +25462,7 @@ Ontologia:
           descrição: "Fundação direta (sapata, bloco, radier)"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0979
+        nome: IDS_Req_0979
         classe: BIMBR.Requisito.E.Fundação.Direta
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -25490,7 +25477,7 @@ Ontologia:
           descrição: "Fundação direta (sapata, bloco, radier)"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0980
+        nome: IDS_Req_0980
         classe: BIMBR.Requisito.E.Fundação.Direta
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -25505,7 +25492,7 @@ Ontologia:
           descrição: "Fundação direta (sapata, bloco, radier)"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0981
+        nome: IDS_Req_0981
         classe: BIMBR.Requisito.E.Fundação.Direta
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -25520,7 +25507,7 @@ Ontologia:
           descrição: "Fundação direta (sapata, bloco, radier)"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0982
+        nome: IDS_Req_0982
         classe: BIMBR.Requisito.E.Fundação.Direta
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -25535,7 +25522,7 @@ Ontologia:
           descrição: "Fundação direta (sapata, bloco, radier)"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0983
+        nome: IDS_Req_0983
         classe: BIMBR.Requisito.E.Fundação.Direta
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -25550,7 +25537,7 @@ Ontologia:
           descrição: "Fundação direta (sapata, bloco, radier)"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0984
+        nome: IDS_Req_0984
         classe: BIMBR.Requisito.E.Fundação.Direta
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -25565,7 +25552,7 @@ Ontologia:
           descrição: "Fundação direta (sapata, bloco, radier)"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0985
+        nome: IDS_Req_0985
         classe: BIMBR.Requisito.E.Fundação.Direta
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -25580,7 +25567,7 @@ Ontologia:
           descrição: "Fundação direta (sapata, bloco, radier)"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0986
+        nome: IDS_Req_0986
         classe: BIMBR.Requisito.E.Fundação.Direta
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -25595,7 +25582,7 @@ Ontologia:
           descrição: "Fundação direta (sapata, bloco, radier)"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0987
+        nome: IDS_Req_0987
         classe: BIMBR.Requisito.E.Fundação.Direta
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -25610,7 +25597,7 @@ Ontologia:
           descrição: "Fundação direta (sapata, bloco, radier)"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0988
+        nome: IDS_Req_0988
         classe: BIMBR.Requisito.E.Laje
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -25625,7 +25612,7 @@ Ontologia:
           descrição: "Laje"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0989
+        nome: IDS_Req_0989
         classe: BIMBR.Requisito.E.Laje
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -25640,7 +25627,7 @@ Ontologia:
           descrição: "Laje"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0990
+        nome: IDS_Req_0990
         classe: BIMBR.Requisito.E.Laje
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -25655,7 +25642,7 @@ Ontologia:
           descrição: "Laje"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0991
+        nome: IDS_Req_0991
         classe: BIMBR.Requisito.E.Laje
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -25670,7 +25657,7 @@ Ontologia:
           descrição: "Laje"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0992
+        nome: IDS_Req_0992
         classe: BIMBR.Requisito.E.Laje
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -25685,7 +25672,7 @@ Ontologia:
           descrição: "Laje"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0993
+        nome: IDS_Req_0993
         classe: BIMBR.Requisito.E.Laje
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -25700,7 +25687,7 @@ Ontologia:
           descrição: "Laje"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0994
+        nome: IDS_Req_0994
         classe: BIMBR.Requisito.E.Laje
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -25715,7 +25702,7 @@ Ontologia:
           descrição: "Laje"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0995
+        nome: IDS_Req_0995
         classe: BIMBR.Requisito.E.Laje
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -25730,7 +25717,7 @@ Ontologia:
           descrição: "Laje"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0996
+        nome: IDS_Req_0996
         classe: BIMBR.Requisito.E.Laje
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -25745,7 +25732,7 @@ Ontologia:
           descrição: "Laje"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0997
+        nome: IDS_Req_0997
         classe: BIMBR.Requisito.E.Laje
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -25760,7 +25747,7 @@ Ontologia:
           descrição: "Laje"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0998
+        nome: IDS_Req_0998
         classe: BIMBR.Requisito.E.Laje
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -25775,7 +25762,7 @@ Ontologia:
           descrição: "Laje"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_0999
+        nome: IDS_Req_0999
         classe: BIMBR.Requisito.E.Laje
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -25790,7 +25777,7 @@ Ontologia:
           descrição: "Laje"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1000
+        nome: IDS_Req_1000
         classe: BIMBR.Requisito.E.Laje
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -25805,7 +25792,7 @@ Ontologia:
           descrição: "Laje"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1001
+        nome: IDS_Req_1001
         classe: BIMBR.Requisito.E.Laje
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -25820,7 +25807,7 @@ Ontologia:
           descrição: "Laje"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1002
+        nome: IDS_Req_1002
         classe: BIMBR.Requisito.E.Laje
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -25835,7 +25822,7 @@ Ontologia:
           descrição: "Laje"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1003
+        nome: IDS_Req_1003
         classe: BIMBR.Requisito.E.Laje
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -25850,7 +25837,7 @@ Ontologia:
           descrição: "Laje"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1004
+        nome: IDS_Req_1004
         classe: BIMBR.Requisito.E.Laje
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -25865,7 +25852,7 @@ Ontologia:
           descrição: "Laje"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1005
+        nome: IDS_Req_1005
         classe: BIMBR.Requisito.E.Laje
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -25880,7 +25867,7 @@ Ontologia:
           descrição: "Laje"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1006
+        nome: IDS_Req_1006
         classe: BIMBR.Requisito.E.Laje
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -25895,7 +25882,7 @@ Ontologia:
           descrição: "Laje"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1007
+        nome: IDS_Req_1007
         classe: BIMBR.Requisito.E.Laje
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -25910,7 +25897,7 @@ Ontologia:
           descrição: "Laje"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1008
+        nome: IDS_Req_1008
         classe: BIMBR.Requisito.E.Laje
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -25925,7 +25912,7 @@ Ontologia:
           descrição: "Laje"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1009
+        nome: IDS_Req_1009
         classe: BIMBR.Requisito.E.Laje
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -25940,7 +25927,7 @@ Ontologia:
           descrição: "Laje"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1010
+        nome: IDS_Req_1010
         classe: BIMBR.Requisito.E.Laje
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -25955,7 +25942,7 @@ Ontologia:
           descrição: "Laje"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1011
+        nome: IDS_Req_1011
         classe: BIMBR.Requisito.E.Laje
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -25970,7 +25957,7 @@ Ontologia:
           descrição: "Laje"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1012
+        nome: IDS_Req_1012
         classe: BIMBR.Requisito.E.Laje
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -25985,7 +25972,7 @@ Ontologia:
           descrição: "Laje"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1013
+        nome: IDS_Req_1013
         classe: BIMBR.Requisito.E.Laje
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -26000,7 +25987,7 @@ Ontologia:
           descrição: "Laje"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1014
+        nome: IDS_Req_1014
         classe: BIMBR.Requisito.E.Laje
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -26015,7 +26002,7 @@ Ontologia:
           descrição: "Laje"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1015
+        nome: IDS_Req_1015
         classe: BIMBR.Requisito.E.Laje
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -26030,7 +26017,7 @@ Ontologia:
           descrição: "Laje"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1016
+        nome: IDS_Req_1016
         classe: BIMBR.Requisito.E.Laje
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -26045,7 +26032,7 @@ Ontologia:
           descrição: "Laje"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1017
+        nome: IDS_Req_1017
         classe: BIMBR.Requisito.E.Laje
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -26060,7 +26047,7 @@ Ontologia:
           descrição: "Laje"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1018
+        nome: IDS_Req_1018
         classe: BIMBR.Requisito.E.Laje
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -26075,7 +26062,7 @@ Ontologia:
           descrição: "Laje"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1019
+        nome: IDS_Req_1019
         classe: BIMBR.Requisito.E.Laje
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -26090,7 +26077,7 @@ Ontologia:
           descrição: "Laje"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1020
+        nome: IDS_Req_1020
         classe: BIMBR.Requisito.E.Laje
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -26105,7 +26092,7 @@ Ontologia:
           descrição: "Laje"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1021
+        nome: IDS_Req_1021
         classe: BIMBR.Requisito.E.Laje
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -26120,7 +26107,7 @@ Ontologia:
           descrição: "Laje"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1022
+        nome: IDS_Req_1022
         classe: BIMBR.Requisito.E.Laje
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -26135,7 +26122,7 @@ Ontologia:
           descrição: "Laje"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1023
+        nome: IDS_Req_1023
         classe: BIMBR.Requisito.E.Laje
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -26150,7 +26137,7 @@ Ontologia:
           descrição: "Laje"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1024
+        nome: IDS_Req_1024
         classe: BIMBR.Requisito.E.Laje
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -26165,7 +26152,7 @@ Ontologia:
           descrição: "Laje"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1025
+        nome: IDS_Req_1025
         classe: BIMBR.Requisito.E.Laje
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -26180,7 +26167,7 @@ Ontologia:
           descrição: "Laje"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1026
+        nome: IDS_Req_1026
         classe: BIMBR.Requisito.E.Laje
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -26195,7 +26182,7 @@ Ontologia:
           descrição: "Laje"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1027
+        nome: IDS_Req_1027
         classe: BIMBR.Requisito.E.Laje
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -26210,7 +26197,7 @@ Ontologia:
           descrição: "Laje"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1028
+        nome: IDS_Req_1028
         classe: BIMBR.Requisito.E.Laje
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -26225,7 +26212,7 @@ Ontologia:
           descrição: "Laje"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1029
+        nome: IDS_Req_1029
         classe: BIMBR.Requisito.E.Laje
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -26240,7 +26227,7 @@ Ontologia:
           descrição: "Laje"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1030
+        nome: IDS_Req_1030
         classe: BIMBR.Requisito.E.Laje
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -26255,7 +26242,7 @@ Ontologia:
           descrição: "Laje"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1031
+        nome: IDS_Req_1031
         classe: BIMBR.Requisito.E.Laje
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -26270,7 +26257,7 @@ Ontologia:
           descrição: "Laje"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1032
+        nome: IDS_Req_1032
         classe: BIMBR.Requisito.E.Laje
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -26285,7 +26272,7 @@ Ontologia:
           descrição: "Laje"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1033
+        nome: IDS_Req_1033
         classe: BIMBR.Requisito.E.Laje
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -26300,7 +26287,7 @@ Ontologia:
           descrição: "Laje"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1034
+        nome: IDS_Req_1034
         classe: BIMBR.Requisito.E.Laje
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -26315,7 +26302,7 @@ Ontologia:
           descrição: "Laje"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1035
+        nome: IDS_Req_1035
         classe: BIMBR.Requisito.E.Laje
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -26330,7 +26317,7 @@ Ontologia:
           descrição: "Laje"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1036
+        nome: IDS_Req_1036
         classe: BIMBR.Requisito.E.Laje
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -26345,7 +26332,7 @@ Ontologia:
           descrição: "Laje"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1037
+        nome: IDS_Req_1037
         classe: BIMBR.Requisito.E.Laje
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -26360,7 +26347,7 @@ Ontologia:
           descrição: "Laje"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1038
+        nome: IDS_Req_1038
         classe: BIMBR.Requisito.E.Laje
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -26375,7 +26362,7 @@ Ontologia:
           descrição: "Laje"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1039
+        nome: IDS_Req_1039
         classe: BIMBR.Requisito.E.Laje
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -26390,7 +26377,7 @@ Ontologia:
           descrição: "Laje"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1040
+        nome: IDS_Req_1040
         classe: BIMBR.Requisito.E.Laje
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -26405,7 +26392,7 @@ Ontologia:
           descrição: "Laje"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1041
+        nome: IDS_Req_1041
         classe: BIMBR.Requisito.E.Laje
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -26420,7 +26407,7 @@ Ontologia:
           descrição: "Laje"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1042
+        nome: IDS_Req_1042
         classe: BIMBR.Requisito.E.Laje
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -26435,7 +26422,7 @@ Ontologia:
           descrição: "Laje"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1043
+        nome: IDS_Req_1043
         classe: BIMBR.Requisito.E.Laje
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -26450,7 +26437,7 @@ Ontologia:
           descrição: "Laje"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1044
+        nome: IDS_Req_1044
         classe: BIMBR.Requisito.E.Laje
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -26465,7 +26452,7 @@ Ontologia:
           descrição: "Laje"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1045
+        nome: IDS_Req_1045
         classe: BIMBR.Requisito.E.Laje
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -26480,7 +26467,7 @@ Ontologia:
           descrição: "Laje"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1046
+        nome: IDS_Req_1046
         classe: BIMBR.Requisito.E.Laje
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -26495,7 +26482,7 @@ Ontologia:
           descrição: "Laje"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1047
+        nome: IDS_Req_1047
         classe: BIMBR.Requisito.E.Laje
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -26510,7 +26497,7 @@ Ontologia:
           descrição: "Laje"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1048
+        nome: IDS_Req_1048
         classe: BIMBR.Requisito.E.Laje
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -26525,7 +26512,7 @@ Ontologia:
           descrição: "Laje"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1049
+        nome: IDS_Req_1049
         classe: BIMBR.Requisito.E.Laje
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -26540,7 +26527,7 @@ Ontologia:
           descrição: "Laje"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1050
+        nome: IDS_Req_1050
         classe: BIMBR.Requisito.E.Laje
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -26555,7 +26542,7 @@ Ontologia:
           descrição: "Laje"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1051
+        nome: IDS_Req_1051
         classe: BIMBR.Requisito.E.Laje
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -26570,7 +26557,7 @@ Ontologia:
           descrição: "Laje"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1052
+        nome: IDS_Req_1052
         classe: BIMBR.Requisito.E.Laje
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -26585,7 +26572,7 @@ Ontologia:
           descrição: "Laje"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1053
+        nome: IDS_Req_1053
         classe: BIMBR.Requisito.E.Laje
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -26600,7 +26587,7 @@ Ontologia:
           descrição: "Laje"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1054
+        nome: IDS_Req_1054
         classe: BIMBR.Requisito.E.Laje
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -26615,7 +26602,7 @@ Ontologia:
           descrição: "Laje"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1055
+        nome: IDS_Req_1055
         classe: BIMBR.Requisito.E.Laje
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -26630,7 +26617,7 @@ Ontologia:
           descrição: "Laje"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1056
+        nome: IDS_Req_1056
         classe: BIMBR.Requisito.E.Laje
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -26645,7 +26632,7 @@ Ontologia:
           descrição: "Laje"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1057
+        nome: IDS_Req_1057
         classe: BIMBR.Requisito.E.Laje
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -26660,7 +26647,7 @@ Ontologia:
           descrição: "Laje"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1058
+        nome: IDS_Req_1058
         classe: BIMBR.Requisito.E.Laje
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -26675,7 +26662,7 @@ Ontologia:
           descrição: "Laje"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1059
+        nome: IDS_Req_1059
         classe: BIMBR.Requisito.E.Laje
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -26690,7 +26677,7 @@ Ontologia:
           descrição: "Laje"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1060
+        nome: IDS_Req_1060
         classe: BIMBR.Requisito.E.Parede
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -26705,7 +26692,7 @@ Ontologia:
           descrição: "Parede estrutural"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1061
+        nome: IDS_Req_1061
         classe: BIMBR.Requisito.E.Parede
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -26720,7 +26707,7 @@ Ontologia:
           descrição: "Parede estrutural"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1062
+        nome: IDS_Req_1062
         classe: BIMBR.Requisito.E.Parede
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -26735,7 +26722,7 @@ Ontologia:
           descrição: "Parede estrutural"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1063
+        nome: IDS_Req_1063
         classe: BIMBR.Requisito.E.Parede
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -26750,7 +26737,7 @@ Ontologia:
           descrição: "Parede estrutural"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1064
+        nome: IDS_Req_1064
         classe: BIMBR.Requisito.E.Parede
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -26765,7 +26752,7 @@ Ontologia:
           descrição: "Parede estrutural"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1065
+        nome: IDS_Req_1065
         classe: BIMBR.Requisito.E.Parede
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -26780,7 +26767,7 @@ Ontologia:
           descrição: "Parede estrutural"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1066
+        nome: IDS_Req_1066
         classe: BIMBR.Requisito.E.Parede
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -26795,7 +26782,7 @@ Ontologia:
           descrição: "Parede estrutural"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1067
+        nome: IDS_Req_1067
         classe: BIMBR.Requisito.E.Parede
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -26810,7 +26797,7 @@ Ontologia:
           descrição: "Parede estrutural"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1068
+        nome: IDS_Req_1068
         classe: BIMBR.Requisito.E.Parede
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -26825,7 +26812,7 @@ Ontologia:
           descrição: "Parede estrutural"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1069
+        nome: IDS_Req_1069
         classe: BIMBR.Requisito.E.Parede
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -26840,7 +26827,7 @@ Ontologia:
           descrição: "Parede estrutural"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1070
+        nome: IDS_Req_1070
         classe: BIMBR.Requisito.E.Parede
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -26855,7 +26842,7 @@ Ontologia:
           descrição: "Parede estrutural"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1071
+        nome: IDS_Req_1071
         classe: BIMBR.Requisito.E.Parede
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -26870,7 +26857,7 @@ Ontologia:
           descrição: "Parede estrutural"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1072
+        nome: IDS_Req_1072
         classe: BIMBR.Requisito.E.Parede
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -26885,7 +26872,7 @@ Ontologia:
           descrição: "Parede estrutural"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1073
+        nome: IDS_Req_1073
         classe: BIMBR.Requisito.E.Parede
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -26900,7 +26887,7 @@ Ontologia:
           descrição: "Parede estrutural"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1074
+        nome: IDS_Req_1074
         classe: BIMBR.Requisito.E.Parede
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -26915,7 +26902,7 @@ Ontologia:
           descrição: "Parede estrutural"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1075
+        nome: IDS_Req_1075
         classe: BIMBR.Requisito.E.Parede
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -26930,7 +26917,7 @@ Ontologia:
           descrição: "Parede estrutural"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1076
+        nome: IDS_Req_1076
         classe: BIMBR.Requisito.E.Parede
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -26945,7 +26932,7 @@ Ontologia:
           descrição: "Parede estrutural"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1077
+        nome: IDS_Req_1077
         classe: BIMBR.Requisito.E.Parede
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -26960,7 +26947,7 @@ Ontologia:
           descrição: "Parede estrutural"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1078
+        nome: IDS_Req_1078
         classe: BIMBR.Requisito.E.Parede
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -26975,7 +26962,7 @@ Ontologia:
           descrição: "Parede estrutural"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1079
+        nome: IDS_Req_1079
         classe: BIMBR.Requisito.E.Parede
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -26990,7 +26977,7 @@ Ontologia:
           descrição: "Parede estrutural"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1080
+        nome: IDS_Req_1080
         classe: BIMBR.Requisito.E.Parede
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -27005,7 +26992,7 @@ Ontologia:
           descrição: "Parede estrutural"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1081
+        nome: IDS_Req_1081
         classe: BIMBR.Requisito.E.Parede
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -27020,7 +27007,7 @@ Ontologia:
           descrição: "Parede estrutural"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1082
+        nome: IDS_Req_1082
         classe: BIMBR.Requisito.E.Parede
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -27035,7 +27022,7 @@ Ontologia:
           descrição: "Parede estrutural"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1083
+        nome: IDS_Req_1083
         classe: BIMBR.Requisito.E.Parede
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -27050,7 +27037,7 @@ Ontologia:
           descrição: "Parede estrutural"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1084
+        nome: IDS_Req_1084
         classe: BIMBR.Requisito.E.Parede
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -27065,7 +27052,7 @@ Ontologia:
           descrição: "Parede estrutural"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1085
+        nome: IDS_Req_1085
         classe: BIMBR.Requisito.E.Parede
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -27080,7 +27067,7 @@ Ontologia:
           descrição: "Parede estrutural"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1086
+        nome: IDS_Req_1086
         classe: BIMBR.Requisito.E.Parede
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -27095,7 +27082,7 @@ Ontologia:
           descrição: "Parede estrutural"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1087
+        nome: IDS_Req_1087
         classe: BIMBR.Requisito.E.Parede
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -27110,7 +27097,7 @@ Ontologia:
           descrição: "Parede estrutural"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1088
+        nome: IDS_Req_1088
         classe: BIMBR.Requisito.E.Parede
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -27125,7 +27112,7 @@ Ontologia:
           descrição: "Parede estrutural"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1089
+        nome: IDS_Req_1089
         classe: BIMBR.Requisito.E.Parede
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -27140,7 +27127,7 @@ Ontologia:
           descrição: "Parede estrutural"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1090
+        nome: IDS_Req_1090
         classe: BIMBR.Requisito.E.Parede
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -27155,7 +27142,7 @@ Ontologia:
           descrição: "Parede estrutural"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1091
+        nome: IDS_Req_1091
         classe: BIMBR.Requisito.E.Parede
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -27170,7 +27157,7 @@ Ontologia:
           descrição: "Parede estrutural"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1092
+        nome: IDS_Req_1092
         classe: BIMBR.Requisito.E.Parede
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -27185,7 +27172,7 @@ Ontologia:
           descrição: "Parede estrutural"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1093
+        nome: IDS_Req_1093
         classe: BIMBR.Requisito.E.Parede
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -27200,7 +27187,7 @@ Ontologia:
           descrição: "Parede estrutural"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1094
+        nome: IDS_Req_1094
         classe: BIMBR.Requisito.E.Parede
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -27215,7 +27202,7 @@ Ontologia:
           descrição: "Parede estrutural"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1095
+        nome: IDS_Req_1095
         classe: BIMBR.Requisito.E.Parede
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -27230,7 +27217,7 @@ Ontologia:
           descrição: "Parede estrutural"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1096
+        nome: IDS_Req_1096
         classe: BIMBR.Requisito.E.Parede
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -27245,7 +27232,7 @@ Ontologia:
           descrição: "Parede estrutural"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1097
+        nome: IDS_Req_1097
         classe: BIMBR.Requisito.E.Parede
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -27260,7 +27247,7 @@ Ontologia:
           descrição: "Parede estrutural"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1098
+        nome: IDS_Req_1098
         classe: BIMBR.Requisito.E.Parede
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -27275,7 +27262,7 @@ Ontologia:
           descrição: "Parede estrutural"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1099
+        nome: IDS_Req_1099
         classe: BIMBR.Requisito.E.Parede
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -27290,7 +27277,7 @@ Ontologia:
           descrição: "Parede estrutural"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1100
+        nome: IDS_Req_1100
         classe: BIMBR.Requisito.E.Parede
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -27305,7 +27292,7 @@ Ontologia:
           descrição: "Parede estrutural"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1101
+        nome: IDS_Req_1101
         classe: BIMBR.Requisito.E.Parede
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -27320,7 +27307,7 @@ Ontologia:
           descrição: "Parede estrutural"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1102
+        nome: IDS_Req_1102
         classe: BIMBR.Requisito.E.Parede
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -27335,7 +27322,7 @@ Ontologia:
           descrição: "Parede estrutural"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1103
+        nome: IDS_Req_1103
         classe: BIMBR.Requisito.E.Parede
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -27350,7 +27337,7 @@ Ontologia:
           descrição: "Parede estrutural"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1104
+        nome: IDS_Req_1104
         classe: BIMBR.Requisito.E.Parede
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -27365,7 +27352,7 @@ Ontologia:
           descrição: "Parede estrutural"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1105
+        nome: IDS_Req_1105
         classe: BIMBR.Requisito.E.Parede
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -27380,7 +27367,7 @@ Ontologia:
           descrição: "Parede estrutural"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1106
+        nome: IDS_Req_1106
         classe: BIMBR.Requisito.E.Parede
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -27395,7 +27382,7 @@ Ontologia:
           descrição: "Parede estrutural"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1107
+        nome: IDS_Req_1107
         classe: BIMBR.Requisito.E.Parede
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -27410,7 +27397,7 @@ Ontologia:
           descrição: "Parede estrutural"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1108
+        nome: IDS_Req_1108
         classe: BIMBR.Requisito.E.Parede
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -27425,7 +27412,7 @@ Ontologia:
           descrição: "Parede estrutural"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1109
+        nome: IDS_Req_1109
         classe: BIMBR.Requisito.E.Parede
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -27440,7 +27427,7 @@ Ontologia:
           descrição: "Parede estrutural"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1110
+        nome: IDS_Req_1110
         classe: BIMBR.Requisito.E.Parede
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -27455,7 +27442,7 @@ Ontologia:
           descrição: "Parede estrutural"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1111
+        nome: IDS_Req_1111
         classe: BIMBR.Requisito.E.Parede
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -27470,7 +27457,7 @@ Ontologia:
           descrição: "Parede estrutural"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1112
+        nome: IDS_Req_1112
         classe: BIMBR.Requisito.E.Parede
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -27485,7 +27472,7 @@ Ontologia:
           descrição: "Parede estrutural"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1113
+        nome: IDS_Req_1113
         classe: BIMBR.Requisito.E.Parede
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -27500,7 +27487,7 @@ Ontologia:
           descrição: "Parede estrutural"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1114
+        nome: IDS_Req_1114
         classe: BIMBR.Requisito.E.Parede
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -27515,7 +27502,7 @@ Ontologia:
           descrição: "Parede estrutural"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1115
+        nome: IDS_Req_1115
         classe: BIMBR.Requisito.E.Parede
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -27530,7 +27517,7 @@ Ontologia:
           descrição: "Parede estrutural"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1116
+        nome: IDS_Req_1116
         classe: BIMBR.Requisito.E.Parede
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -27545,7 +27532,7 @@ Ontologia:
           descrição: "Parede estrutural"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1117
+        nome: IDS_Req_1117
         classe: BIMBR.Requisito.E.Parede
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -27560,7 +27547,7 @@ Ontologia:
           descrição: "Parede estrutural"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1118
+        nome: IDS_Req_1118
         classe: BIMBR.Requisito.E.Parede
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -27575,7 +27562,7 @@ Ontologia:
           descrição: "Parede estrutural"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1119
+        nome: IDS_Req_1119
         classe: BIMBR.Requisito.E.Parede
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -27590,7 +27577,7 @@ Ontologia:
           descrição: "Parede estrutural"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1120
+        nome: IDS_Req_1120
         classe: BIMBR.Requisito.E.Pilar
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -27605,7 +27592,7 @@ Ontologia:
           descrição: "Pilar"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1121
+        nome: IDS_Req_1121
         classe: BIMBR.Requisito.E.Pilar
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -27620,7 +27607,7 @@ Ontologia:
           descrição: "Pilar"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1122
+        nome: IDS_Req_1122
         classe: BIMBR.Requisito.E.Pilar
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -27635,7 +27622,7 @@ Ontologia:
           descrição: "Pilar"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1123
+        nome: IDS_Req_1123
         classe: BIMBR.Requisito.E.Pilar
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -27650,7 +27637,7 @@ Ontologia:
           descrição: "Pilar"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1124
+        nome: IDS_Req_1124
         classe: BIMBR.Requisito.E.Pilar
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -27665,7 +27652,7 @@ Ontologia:
           descrição: "Pilar"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1125
+        nome: IDS_Req_1125
         classe: BIMBR.Requisito.E.Pilar
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -27680,7 +27667,7 @@ Ontologia:
           descrição: "Pilar"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1126
+        nome: IDS_Req_1126
         classe: BIMBR.Requisito.E.Pilar
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -27695,7 +27682,7 @@ Ontologia:
           descrição: "Pilar"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1127
+        nome: IDS_Req_1127
         classe: BIMBR.Requisito.E.Pilar
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -27710,7 +27697,7 @@ Ontologia:
           descrição: "Pilar"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1128
+        nome: IDS_Req_1128
         classe: BIMBR.Requisito.E.Pilar
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -27725,7 +27712,7 @@ Ontologia:
           descrição: "Pilar"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1129
+        nome: IDS_Req_1129
         classe: BIMBR.Requisito.E.Pilar
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -27740,7 +27727,7 @@ Ontologia:
           descrição: "Pilar"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1130
+        nome: IDS_Req_1130
         classe: BIMBR.Requisito.E.Pilar
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -27755,7 +27742,7 @@ Ontologia:
           descrição: "Pilar"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1131
+        nome: IDS_Req_1131
         classe: BIMBR.Requisito.E.Pilar
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -27770,7 +27757,7 @@ Ontologia:
           descrição: "Pilar"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1132
+        nome: IDS_Req_1132
         classe: BIMBR.Requisito.E.Pilar
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -27785,7 +27772,7 @@ Ontologia:
           descrição: "Pilar"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1133
+        nome: IDS_Req_1133
         classe: BIMBR.Requisito.E.Pilar
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -27800,7 +27787,7 @@ Ontologia:
           descrição: "Pilar"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1134
+        nome: IDS_Req_1134
         classe: BIMBR.Requisito.E.Pilar
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -27815,7 +27802,7 @@ Ontologia:
           descrição: "Pilar"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1135
+        nome: IDS_Req_1135
         classe: BIMBR.Requisito.E.Pilar
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -27830,7 +27817,7 @@ Ontologia:
           descrição: "Pilar"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1136
+        nome: IDS_Req_1136
         classe: BIMBR.Requisito.E.Pilar
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -27845,7 +27832,7 @@ Ontologia:
           descrição: "Pilar"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1137
+        nome: IDS_Req_1137
         classe: BIMBR.Requisito.E.Pilar
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -27860,7 +27847,7 @@ Ontologia:
           descrição: "Pilar"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1138
+        nome: IDS_Req_1138
         classe: BIMBR.Requisito.E.Pilar
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -27875,7 +27862,7 @@ Ontologia:
           descrição: "Pilar"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1139
+        nome: IDS_Req_1139
         classe: BIMBR.Requisito.E.Pilar
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -27890,7 +27877,7 @@ Ontologia:
           descrição: "Pilar"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1140
+        nome: IDS_Req_1140
         classe: BIMBR.Requisito.E.Pilar
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -27905,7 +27892,7 @@ Ontologia:
           descrição: "Pilar"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1141
+        nome: IDS_Req_1141
         classe: BIMBR.Requisito.E.Pilar
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -27920,7 +27907,7 @@ Ontologia:
           descrição: "Pilar"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1142
+        nome: IDS_Req_1142
         classe: BIMBR.Requisito.E.Pilar
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -27935,7 +27922,7 @@ Ontologia:
           descrição: "Pilar"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1143
+        nome: IDS_Req_1143
         classe: BIMBR.Requisito.E.Pilar
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -27950,7 +27937,7 @@ Ontologia:
           descrição: "Pilar"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1144
+        nome: IDS_Req_1144
         classe: BIMBR.Requisito.E.Pilar
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -27965,7 +27952,7 @@ Ontologia:
           descrição: "Pilar"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1145
+        nome: IDS_Req_1145
         classe: BIMBR.Requisito.E.Pilar
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -27980,7 +27967,7 @@ Ontologia:
           descrição: "Pilar"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1146
+        nome: IDS_Req_1146
         classe: BIMBR.Requisito.E.Pilar
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -27995,7 +27982,7 @@ Ontologia:
           descrição: "Pilar"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1147
+        nome: IDS_Req_1147
         classe: BIMBR.Requisito.E.Pilar
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -28010,7 +27997,7 @@ Ontologia:
           descrição: "Pilar"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1148
+        nome: IDS_Req_1148
         classe: BIMBR.Requisito.E.Pilar
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -28025,7 +28012,7 @@ Ontologia:
           descrição: "Pilar"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1149
+        nome: IDS_Req_1149
         classe: BIMBR.Requisito.E.Pilar
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -28040,7 +28027,7 @@ Ontologia:
           descrição: "Pilar"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1150
+        nome: IDS_Req_1150
         classe: BIMBR.Requisito.E.Pilar
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -28055,7 +28042,7 @@ Ontologia:
           descrição: "Pilar"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1151
+        nome: IDS_Req_1151
         classe: BIMBR.Requisito.E.Pilar
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -28070,7 +28057,7 @@ Ontologia:
           descrição: "Pilar"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1152
+        nome: IDS_Req_1152
         classe: BIMBR.Requisito.E.Pilar
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -28085,7 +28072,7 @@ Ontologia:
           descrição: "Pilar"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1153
+        nome: IDS_Req_1153
         classe: BIMBR.Requisito.E.Pilar
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -28100,7 +28087,7 @@ Ontologia:
           descrição: "Pilar"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1154
+        nome: IDS_Req_1154
         classe: BIMBR.Requisito.E.Pilar
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -28115,7 +28102,7 @@ Ontologia:
           descrição: "Pilar"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1155
+        nome: IDS_Req_1155
         classe: BIMBR.Requisito.E.Pilar
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -28130,7 +28117,7 @@ Ontologia:
           descrição: "Pilar"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1156
+        nome: IDS_Req_1156
         classe: BIMBR.Requisito.E.Pilar
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -28145,7 +28132,7 @@ Ontologia:
           descrição: "Pilar"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1157
+        nome: IDS_Req_1157
         classe: BIMBR.Requisito.E.Pilar
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -28160,7 +28147,7 @@ Ontologia:
           descrição: "Pilar"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1158
+        nome: IDS_Req_1158
         classe: BIMBR.Requisito.E.Pilar
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -28175,7 +28162,7 @@ Ontologia:
           descrição: "Pilar"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1159
+        nome: IDS_Req_1159
         classe: BIMBR.Requisito.E.Pilar
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -28190,7 +28177,7 @@ Ontologia:
           descrição: "Pilar"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1160
+        nome: IDS_Req_1160
         classe: BIMBR.Requisito.E.Pilar
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -28205,7 +28192,7 @@ Ontologia:
           descrição: "Pilar"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1161
+        nome: IDS_Req_1161
         classe: BIMBR.Requisito.E.Pilar
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -28220,7 +28207,7 @@ Ontologia:
           descrição: "Pilar"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1162
+        nome: IDS_Req_1162
         classe: BIMBR.Requisito.E.Pilar
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -28235,7 +28222,7 @@ Ontologia:
           descrição: "Pilar"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1163
+        nome: IDS_Req_1163
         classe: BIMBR.Requisito.E.Pilar
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -28250,7 +28237,7 @@ Ontologia:
           descrição: "Pilar"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1164
+        nome: IDS_Req_1164
         classe: BIMBR.Requisito.E.Pilar
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -28265,7 +28252,7 @@ Ontologia:
           descrição: "Pilar"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1165
+        nome: IDS_Req_1165
         classe: BIMBR.Requisito.E.Pilar
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -28280,7 +28267,7 @@ Ontologia:
           descrição: "Pilar"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1166
+        nome: IDS_Req_1166
         classe: BIMBR.Requisito.E.Pilar
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -28295,7 +28282,7 @@ Ontologia:
           descrição: "Pilar"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1167
+        nome: IDS_Req_1167
         classe: BIMBR.Requisito.E.Pilar
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -28310,7 +28297,7 @@ Ontologia:
           descrição: "Pilar"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1168
+        nome: IDS_Req_1168
         classe: BIMBR.Requisito.E.Pilar
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -28325,7 +28312,7 @@ Ontologia:
           descrição: "Pilar"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1169
+        nome: IDS_Req_1169
         classe: BIMBR.Requisito.E.Pilar
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -28340,7 +28327,7 @@ Ontologia:
           descrição: "Pilar"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1170
+        nome: IDS_Req_1170
         classe: BIMBR.Requisito.E.Pilar
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -28355,7 +28342,7 @@ Ontologia:
           descrição: "Pilar"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1171
+        nome: IDS_Req_1171
         classe: BIMBR.Requisito.E.Pilar
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -28370,7 +28357,7 @@ Ontologia:
           descrição: "Pilar"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1172
+        nome: IDS_Req_1172
         classe: BIMBR.Requisito.E.Pilar
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -28385,7 +28372,7 @@ Ontologia:
           descrição: "Pilar"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1173
+        nome: IDS_Req_1173
         classe: BIMBR.Requisito.E.Pilar
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -28400,7 +28387,7 @@ Ontologia:
           descrição: "Pilar"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1174
+        nome: IDS_Req_1174
         classe: BIMBR.Requisito.E.Pilar
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -28415,7 +28402,7 @@ Ontologia:
           descrição: "Pilar"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1175
+        nome: IDS_Req_1175
         classe: BIMBR.Requisito.E.Pilar
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -28430,7 +28417,7 @@ Ontologia:
           descrição: "Pilar"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1176
+        nome: IDS_Req_1176
         classe: BIMBR.Requisito.E.Pilar
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -28445,7 +28432,7 @@ Ontologia:
           descrição: "Pilar"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1177
+        nome: IDS_Req_1177
         classe: BIMBR.Requisito.E.Pilar
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -28460,7 +28447,7 @@ Ontologia:
           descrição: "Pilar"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1178
+        nome: IDS_Req_1178
         classe: BIMBR.Requisito.E.Pilar
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -28475,7 +28462,7 @@ Ontologia:
           descrição: "Pilar"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1179
+        nome: IDS_Req_1179
         classe: BIMBR.Requisito.E.Pilar
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -28490,7 +28477,7 @@ Ontologia:
           descrição: "Pilar"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1180
+        nome: IDS_Req_1180
         classe: BIMBR.Requisito.E.Pilar
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -28505,7 +28492,7 @@ Ontologia:
           descrição: "Pilar"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1181
+        nome: IDS_Req_1181
         classe: BIMBR.Requisito.E.Pilar
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -28520,7 +28507,7 @@ Ontologia:
           descrição: "Pilar"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1182
+        nome: IDS_Req_1182
         classe: BIMBR.Requisito.E.Pilar
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -28535,7 +28522,7 @@ Ontologia:
           descrição: "Pilar"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1183
+        nome: IDS_Req_1183
         classe: BIMBR.Requisito.E.Pilar
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -28550,7 +28537,7 @@ Ontologia:
           descrição: "Pilar"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1184
+        nome: IDS_Req_1184
         classe: BIMBR.Requisito.E.Pilar
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -28565,7 +28552,7 @@ Ontologia:
           descrição: "Pilar"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1185
+        nome: IDS_Req_1185
         classe: BIMBR.Requisito.E.Pilar
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -28580,7 +28567,7 @@ Ontologia:
           descrição: "Pilar"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1186
+        nome: IDS_Req_1186
         classe: BIMBR.Requisito.E.Pilar
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -28595,7 +28582,7 @@ Ontologia:
           descrição: "Pilar"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1187
+        nome: IDS_Req_1187
         classe: BIMBR.Requisito.E.Pilar
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -28610,7 +28597,7 @@ Ontologia:
           descrição: "Pilar"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1188
+        nome: IDS_Req_1188
         classe: BIMBR.Requisito.E.Pilar
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -28625,7 +28612,7 @@ Ontologia:
           descrição: "Pilar"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1189
+        nome: IDS_Req_1189
         classe: BIMBR.Requisito.E.Pilar
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -28640,7 +28627,7 @@ Ontologia:
           descrição: "Pilar"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1190
+        nome: IDS_Req_1190
         classe: BIMBR.Requisito.E.Pilar
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -28655,7 +28642,7 @@ Ontologia:
           descrição: "Pilar"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1191
+        nome: IDS_Req_1191
         classe: BIMBR.Requisito.E.Pilar
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -28670,7 +28657,7 @@ Ontologia:
           descrição: "Pilar"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1192
+        nome: IDS_Req_1192
         classe: BIMBR.Requisito.E.Viga
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -28685,7 +28672,7 @@ Ontologia:
           descrição: "Viga"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1193
+        nome: IDS_Req_1193
         classe: BIMBR.Requisito.E.Viga
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -28700,7 +28687,7 @@ Ontologia:
           descrição: "Viga"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1194
+        nome: IDS_Req_1194
         classe: BIMBR.Requisito.E.Viga
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -28715,7 +28702,7 @@ Ontologia:
           descrição: "Viga"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1195
+        nome: IDS_Req_1195
         classe: BIMBR.Requisito.E.Viga
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -28730,7 +28717,7 @@ Ontologia:
           descrição: "Viga"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1196
+        nome: IDS_Req_1196
         classe: BIMBR.Requisito.E.Viga
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -28745,7 +28732,7 @@ Ontologia:
           descrição: "Viga"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1197
+        nome: IDS_Req_1197
         classe: BIMBR.Requisito.E.Viga
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -28760,7 +28747,7 @@ Ontologia:
           descrição: "Viga"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1198
+        nome: IDS_Req_1198
         classe: BIMBR.Requisito.E.Viga
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -28775,7 +28762,7 @@ Ontologia:
           descrição: "Viga"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1199
+        nome: IDS_Req_1199
         classe: BIMBR.Requisito.E.Viga
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -28790,7 +28777,7 @@ Ontologia:
           descrição: "Viga"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1200
+        nome: IDS_Req_1200
         classe: BIMBR.Requisito.E.Viga
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -28805,7 +28792,7 @@ Ontologia:
           descrição: "Viga"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1201
+        nome: IDS_Req_1201
         classe: BIMBR.Requisito.E.Viga
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -28820,7 +28807,7 @@ Ontologia:
           descrição: "Viga"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1202
+        nome: IDS_Req_1202
         classe: BIMBR.Requisito.E.Viga
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -28835,7 +28822,7 @@ Ontologia:
           descrição: "Viga"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1203
+        nome: IDS_Req_1203
         classe: BIMBR.Requisito.E.Viga
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -28850,7 +28837,7 @@ Ontologia:
           descrição: "Viga"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1204
+        nome: IDS_Req_1204
         classe: BIMBR.Requisito.E.Viga
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -28865,7 +28852,7 @@ Ontologia:
           descrição: "Viga"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1205
+        nome: IDS_Req_1205
         classe: BIMBR.Requisito.E.Viga
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -28880,7 +28867,7 @@ Ontologia:
           descrição: "Viga"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1206
+        nome: IDS_Req_1206
         classe: BIMBR.Requisito.E.Viga
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -28895,7 +28882,7 @@ Ontologia:
           descrição: "Viga"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1207
+        nome: IDS_Req_1207
         classe: BIMBR.Requisito.E.Viga
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -28910,7 +28897,7 @@ Ontologia:
           descrição: "Viga"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1208
+        nome: IDS_Req_1208
         classe: BIMBR.Requisito.E.Viga
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -28925,7 +28912,7 @@ Ontologia:
           descrição: "Viga"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1209
+        nome: IDS_Req_1209
         classe: BIMBR.Requisito.E.Viga
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -28940,7 +28927,7 @@ Ontologia:
           descrição: "Viga"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1210
+        nome: IDS_Req_1210
         classe: BIMBR.Requisito.E.Viga
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -28955,7 +28942,7 @@ Ontologia:
           descrição: "Viga"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1211
+        nome: IDS_Req_1211
         classe: BIMBR.Requisito.E.Viga
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -28970,7 +28957,7 @@ Ontologia:
           descrição: "Viga"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1212
+        nome: IDS_Req_1212
         classe: BIMBR.Requisito.E.Viga
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -28985,7 +28972,7 @@ Ontologia:
           descrição: "Viga"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1213
+        nome: IDS_Req_1213
         classe: BIMBR.Requisito.E.Viga
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -29000,7 +28987,7 @@ Ontologia:
           descrição: "Viga"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1214
+        nome: IDS_Req_1214
         classe: BIMBR.Requisito.E.Viga
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -29015,7 +29002,7 @@ Ontologia:
           descrição: "Viga"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1215
+        nome: IDS_Req_1215
         classe: BIMBR.Requisito.E.Viga
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -29030,7 +29017,7 @@ Ontologia:
           descrição: "Viga"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1216
+        nome: IDS_Req_1216
         classe: BIMBR.Requisito.E.Viga
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -29045,7 +29032,7 @@ Ontologia:
           descrição: "Viga"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1217
+        nome: IDS_Req_1217
         classe: BIMBR.Requisito.E.Viga
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -29060,7 +29047,7 @@ Ontologia:
           descrição: "Viga"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1218
+        nome: IDS_Req_1218
         classe: BIMBR.Requisito.E.Viga
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -29075,7 +29062,7 @@ Ontologia:
           descrição: "Viga"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1219
+        nome: IDS_Req_1219
         classe: BIMBR.Requisito.E.Viga
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -29090,7 +29077,7 @@ Ontologia:
           descrição: "Viga"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1220
+        nome: IDS_Req_1220
         classe: BIMBR.Requisito.E.Viga
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -29105,7 +29092,7 @@ Ontologia:
           descrição: "Viga"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1221
+        nome: IDS_Req_1221
         classe: BIMBR.Requisito.E.Viga
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -29120,7 +29107,7 @@ Ontologia:
           descrição: "Viga"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1222
+        nome: IDS_Req_1222
         classe: BIMBR.Requisito.E.Viga
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -29135,7 +29122,7 @@ Ontologia:
           descrição: "Viga"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1223
+        nome: IDS_Req_1223
         classe: BIMBR.Requisito.E.Viga
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -29150,7 +29137,7 @@ Ontologia:
           descrição: "Viga"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1224
+        nome: IDS_Req_1224
         classe: BIMBR.Requisito.E.Viga
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -29165,7 +29152,7 @@ Ontologia:
           descrição: "Viga"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1225
+        nome: IDS_Req_1225
         classe: BIMBR.Requisito.E.Viga
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -29180,7 +29167,7 @@ Ontologia:
           descrição: "Viga"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1226
+        nome: IDS_Req_1226
         classe: BIMBR.Requisito.E.Viga
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -29195,7 +29182,7 @@ Ontologia:
           descrição: "Viga"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1227
+        nome: IDS_Req_1227
         classe: BIMBR.Requisito.E.Viga
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -29210,7 +29197,7 @@ Ontologia:
           descrição: "Viga"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1228
+        nome: IDS_Req_1228
         classe: BIMBR.Requisito.E.Viga
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -29225,7 +29212,7 @@ Ontologia:
           descrição: "Viga"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1229
+        nome: IDS_Req_1229
         classe: BIMBR.Requisito.E.Viga
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -29240,7 +29227,7 @@ Ontologia:
           descrição: "Viga"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1230
+        nome: IDS_Req_1230
         classe: BIMBR.Requisito.E.Viga
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -29255,7 +29242,7 @@ Ontologia:
           descrição: "Viga"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1231
+        nome: IDS_Req_1231
         classe: BIMBR.Requisito.E.Viga
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -29270,7 +29257,7 @@ Ontologia:
           descrição: "Viga"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1232
+        nome: IDS_Req_1232
         classe: BIMBR.Requisito.E.Viga
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -29285,7 +29272,7 @@ Ontologia:
           descrição: "Viga"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1233
+        nome: IDS_Req_1233
         classe: BIMBR.Requisito.E.Viga
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -29300,7 +29287,7 @@ Ontologia:
           descrição: "Viga"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1234
+        nome: IDS_Req_1234
         classe: BIMBR.Requisito.E.Viga
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -29315,7 +29302,7 @@ Ontologia:
           descrição: "Viga"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1235
+        nome: IDS_Req_1235
         classe: BIMBR.Requisito.E.Viga
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -29330,7 +29317,7 @@ Ontologia:
           descrição: "Viga"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1236
+        nome: IDS_Req_1236
         classe: BIMBR.Requisito.E.Viga
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -29345,7 +29332,7 @@ Ontologia:
           descrição: "Viga"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1237
+        nome: IDS_Req_1237
         classe: BIMBR.Requisito.E.Viga
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -29360,7 +29347,7 @@ Ontologia:
           descrição: "Viga"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1238
+        nome: IDS_Req_1238
         classe: BIMBR.Requisito.E.Viga
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -29375,7 +29362,7 @@ Ontologia:
           descrição: "Viga"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1239
+        nome: IDS_Req_1239
         classe: BIMBR.Requisito.E.Viga
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -29390,7 +29377,7 @@ Ontologia:
           descrição: "Viga"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1240
+        nome: IDS_Req_1240
         classe: BIMBR.Requisito.E.Viga
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -29405,7 +29392,7 @@ Ontologia:
           descrição: "Viga"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1241
+        nome: IDS_Req_1241
         classe: BIMBR.Requisito.E.Viga
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -29420,7 +29407,7 @@ Ontologia:
           descrição: "Viga"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1242
+        nome: IDS_Req_1242
         classe: BIMBR.Requisito.E.Viga
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -29435,7 +29422,7 @@ Ontologia:
           descrição: "Viga"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1243
+        nome: IDS_Req_1243
         classe: BIMBR.Requisito.E.Viga
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -29450,7 +29437,7 @@ Ontologia:
           descrição: "Viga"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1244
+        nome: IDS_Req_1244
         classe: BIMBR.Requisito.E.Viga
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -29465,7 +29452,7 @@ Ontologia:
           descrição: "Viga"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1245
+        nome: IDS_Req_1245
         classe: BIMBR.Requisito.E.Viga
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -29480,7 +29467,7 @@ Ontologia:
           descrição: "Viga"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1246
+        nome: IDS_Req_1246
         classe: BIMBR.Requisito.E.Viga
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -29495,7 +29482,7 @@ Ontologia:
           descrição: "Viga"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1247
+        nome: IDS_Req_1247
         classe: BIMBR.Requisito.E.Viga
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -29510,7 +29497,7 @@ Ontologia:
           descrição: "Viga"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1248
+        nome: IDS_Req_1248
         classe: BIMBR.Requisito.E.Viga
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -29525,7 +29512,7 @@ Ontologia:
           descrição: "Viga"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1249
+        nome: IDS_Req_1249
         classe: BIMBR.Requisito.E.Viga
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -29540,7 +29527,7 @@ Ontologia:
           descrição: "Viga"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1250
+        nome: IDS_Req_1250
         classe: BIMBR.Requisito.E.Viga
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -29555,7 +29542,7 @@ Ontologia:
           descrição: "Viga"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1251
+        nome: IDS_Req_1251
         classe: BIMBR.Requisito.E.Viga
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -29570,7 +29557,7 @@ Ontologia:
           descrição: "Viga"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1252
+        nome: IDS_Req_1252
         classe: BIMBR.Requisito.E.Viga
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -29585,7 +29572,7 @@ Ontologia:
           descrição: "Viga"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1253
+        nome: IDS_Req_1253
         classe: BIMBR.Requisito.E.Viga
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -29600,7 +29587,7 @@ Ontologia:
           descrição: "Viga"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1254
+        nome: IDS_Req_1254
         classe: BIMBR.Requisito.E.Viga
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -29615,7 +29602,7 @@ Ontologia:
           descrição: "Viga"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1255
+        nome: IDS_Req_1255
         classe: BIMBR.Requisito.E.Viga
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -29630,7 +29617,7 @@ Ontologia:
           descrição: "Viga"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1256
+        nome: IDS_Req_1256
         classe: BIMBR.Requisito.E.Viga
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -29645,7 +29632,7 @@ Ontologia:
           descrição: "Viga"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1257
+        nome: IDS_Req_1257
         classe: BIMBR.Requisito.E.Viga
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -29660,7 +29647,7 @@ Ontologia:
           descrição: "Viga"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1258
+        nome: IDS_Req_1258
         classe: BIMBR.Requisito.E.Viga
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -29675,7 +29662,7 @@ Ontologia:
           descrição: "Viga"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1259
+        nome: IDS_Req_1259
         classe: BIMBR.Requisito.E.Viga
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -29690,7 +29677,7 @@ Ontologia:
           descrição: "Viga"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1260
+        nome: IDS_Req_1260
         classe: BIMBR.Requisito.E.Viga
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -29705,7 +29692,7 @@ Ontologia:
           descrição: "Viga"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1261
+        nome: IDS_Req_1261
         classe: BIMBR.Requisito.E.Viga
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -29720,7 +29707,7 @@ Ontologia:
           descrição: "Viga"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1262
+        nome: IDS_Req_1262
         classe: BIMBR.Requisito.E.Viga
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -29735,7 +29722,7 @@ Ontologia:
           descrição: "Viga"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1263
+        nome: IDS_Req_1263
         classe: BIMBR.Requisito.E.Viga
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -29750,7 +29737,7 @@ Ontologia:
           descrição: "Viga"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1264
+        nome: IDS_Req_1264
         classe: BIMBR.Requisito.I.Avac.Difusor
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -29765,7 +29752,7 @@ Ontologia:
           descrição: "Difusor ou grelha"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1265
+        nome: IDS_Req_1265
         classe: BIMBR.Requisito.I.Avac.Difusor
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -29780,7 +29767,7 @@ Ontologia:
           descrição: "Difusor ou grelha"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1266
+        nome: IDS_Req_1266
         classe: BIMBR.Requisito.I.Avac.Difusor
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -29795,7 +29782,7 @@ Ontologia:
           descrição: "Difusor ou grelha"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1267
+        nome: IDS_Req_1267
         classe: BIMBR.Requisito.I.Avac.Difusor
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -29810,7 +29797,7 @@ Ontologia:
           descrição: "Difusor ou grelha"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1268
+        nome: IDS_Req_1268
         classe: BIMBR.Requisito.I.Avac.Difusor
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -29825,7 +29812,7 @@ Ontologia:
           descrição: "Difusor ou grelha"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1269
+        nome: IDS_Req_1269
         classe: BIMBR.Requisito.I.Avac.Difusor
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -29840,7 +29827,7 @@ Ontologia:
           descrição: "Difusor ou grelha"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1270
+        nome: IDS_Req_1270
         classe: BIMBR.Requisito.I.Avac.Difusor
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -29855,7 +29842,7 @@ Ontologia:
           descrição: "Difusor ou grelha"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1271
+        nome: IDS_Req_1271
         classe: BIMBR.Requisito.I.Avac.Difusor
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -29870,7 +29857,7 @@ Ontologia:
           descrição: "Difusor ou grelha"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1272
+        nome: IDS_Req_1272
         classe: BIMBR.Requisito.I.Avac.Difusor
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -29885,7 +29872,7 @@ Ontologia:
           descrição: "Difusor ou grelha"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1273
+        nome: IDS_Req_1273
         classe: BIMBR.Requisito.I.Avac.Difusor
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -29900,7 +29887,7 @@ Ontologia:
           descrição: "Difusor ou grelha"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1274
+        nome: IDS_Req_1274
         classe: BIMBR.Requisito.I.Avac.Difusor
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -29915,7 +29902,7 @@ Ontologia:
           descrição: "Difusor ou grelha"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1275
+        nome: IDS_Req_1275
         classe: BIMBR.Requisito.I.Avac.Difusor
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -29930,7 +29917,7 @@ Ontologia:
           descrição: "Difusor ou grelha"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1276
+        nome: IDS_Req_1276
         classe: BIMBR.Requisito.I.Avac.Difusor
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -29945,7 +29932,7 @@ Ontologia:
           descrição: "Difusor ou grelha"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1277
+        nome: IDS_Req_1277
         classe: BIMBR.Requisito.I.Avac.Difusor
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -29960,7 +29947,7 @@ Ontologia:
           descrição: "Difusor ou grelha"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1278
+        nome: IDS_Req_1278
         classe: BIMBR.Requisito.I.Avac.Difusor
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -29975,7 +29962,7 @@ Ontologia:
           descrição: "Difusor ou grelha"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1279
+        nome: IDS_Req_1279
         classe: BIMBR.Requisito.I.Avac.Difusor
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -29990,7 +29977,7 @@ Ontologia:
           descrição: "Difusor ou grelha"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1280
+        nome: IDS_Req_1280
         classe: BIMBR.Requisito.I.Avac.Difusor
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -30005,7 +29992,7 @@ Ontologia:
           descrição: "Difusor ou grelha"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1281
+        nome: IDS_Req_1281
         classe: BIMBR.Requisito.I.Avac.Difusor
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -30020,7 +30007,7 @@ Ontologia:
           descrição: "Difusor ou grelha"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1282
+        nome: IDS_Req_1282
         classe: BIMBR.Requisito.I.Avac.Difusor
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -30035,7 +30022,7 @@ Ontologia:
           descrição: "Difusor ou grelha"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1283
+        nome: IDS_Req_1283
         classe: BIMBR.Requisito.I.Avac.Difusor
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -30050,7 +30037,7 @@ Ontologia:
           descrição: "Difusor ou grelha"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1284
+        nome: IDS_Req_1284
         classe: BIMBR.Requisito.I.Avac.Difusor
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -30065,7 +30052,7 @@ Ontologia:
           descrição: "Difusor ou grelha"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1285
+        nome: IDS_Req_1285
         classe: BIMBR.Requisito.I.Avac.Difusor
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -30080,7 +30067,7 @@ Ontologia:
           descrição: "Difusor ou grelha"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1286
+        nome: IDS_Req_1286
         classe: BIMBR.Requisito.I.Avac.Difusor
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -30095,7 +30082,7 @@ Ontologia:
           descrição: "Difusor ou grelha"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1287
+        nome: IDS_Req_1287
         classe: BIMBR.Requisito.I.Avac.Difusor
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -30110,7 +30097,7 @@ Ontologia:
           descrição: "Difusor ou grelha"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1288
+        nome: IDS_Req_1288
         classe: BIMBR.Requisito.I.Avac.Difusor
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -30125,7 +30112,7 @@ Ontologia:
           descrição: "Difusor ou grelha"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1289
+        nome: IDS_Req_1289
         classe: BIMBR.Requisito.I.Avac.Difusor
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -30140,7 +30127,7 @@ Ontologia:
           descrição: "Difusor ou grelha"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1290
+        nome: IDS_Req_1290
         classe: BIMBR.Requisito.I.Avac.Difusor
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -30155,7 +30142,7 @@ Ontologia:
           descrição: "Difusor ou grelha"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1291
+        nome: IDS_Req_1291
         classe: BIMBR.Requisito.I.Avac.Difusor
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -30170,7 +30157,7 @@ Ontologia:
           descrição: "Difusor ou grelha"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1292
+        nome: IDS_Req_1292
         classe: BIMBR.Requisito.I.Avac.Difusor
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -30185,7 +30172,7 @@ Ontologia:
           descrição: "Difusor ou grelha"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1293
+        nome: IDS_Req_1293
         classe: BIMBR.Requisito.I.Avac.Difusor
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -30200,7 +30187,7 @@ Ontologia:
           descrição: "Difusor ou grelha"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1294
+        nome: IDS_Req_1294
         classe: BIMBR.Requisito.I.Avac.Difusor
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -30215,7 +30202,7 @@ Ontologia:
           descrição: "Difusor ou grelha"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1295
+        nome: IDS_Req_1295
         classe: BIMBR.Requisito.I.Avac.Difusor
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -30230,7 +30217,7 @@ Ontologia:
           descrição: "Difusor ou grelha"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1296
+        nome: IDS_Req_1296
         classe: BIMBR.Requisito.I.Avac.Difusor
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -30245,7 +30232,7 @@ Ontologia:
           descrição: "Difusor ou grelha"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1297
+        nome: IDS_Req_1297
         classe: BIMBR.Requisito.I.Avac.Difusor
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -30260,7 +30247,7 @@ Ontologia:
           descrição: "Difusor ou grelha"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1298
+        nome: IDS_Req_1298
         classe: BIMBR.Requisito.I.Avac.Difusor
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -30275,7 +30262,7 @@ Ontologia:
           descrição: "Difusor ou grelha"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1299
+        nome: IDS_Req_1299
         classe: BIMBR.Requisito.I.Avac.Difusor
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -30290,7 +30277,7 @@ Ontologia:
           descrição: "Difusor ou grelha"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1300
+        nome: IDS_Req_1300
         classe: BIMBR.Requisito.I.Avac.Difusor
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -30305,7 +30292,7 @@ Ontologia:
           descrição: "Difusor ou grelha"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1301
+        nome: IDS_Req_1301
         classe: BIMBR.Requisito.I.Avac.Difusor
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -30320,7 +30307,7 @@ Ontologia:
           descrição: "Difusor ou grelha"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1302
+        nome: IDS_Req_1302
         classe: BIMBR.Requisito.I.Avac.Difusor
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -30335,7 +30322,7 @@ Ontologia:
           descrição: "Difusor ou grelha"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1303
+        nome: IDS_Req_1303
         classe: BIMBR.Requisito.I.Avac.Difusor
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -30350,7 +30337,7 @@ Ontologia:
           descrição: "Difusor ou grelha"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1304
+        nome: IDS_Req_1304
         classe: BIMBR.Requisito.I.Avac.Difusor
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -30365,7 +30352,7 @@ Ontologia:
           descrição: "Difusor ou grelha"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1305
+        nome: IDS_Req_1305
         classe: BIMBR.Requisito.I.Avac.Difusor
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -30380,7 +30367,7 @@ Ontologia:
           descrição: "Difusor ou grelha"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1306
+        nome: IDS_Req_1306
         classe: BIMBR.Requisito.I.Avac.Difusor
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -30395,7 +30382,7 @@ Ontologia:
           descrição: "Difusor ou grelha"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1307
+        nome: IDS_Req_1307
         classe: BIMBR.Requisito.I.Avac.Difusor
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -30410,7 +30397,7 @@ Ontologia:
           descrição: "Difusor ou grelha"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1308
+        nome: IDS_Req_1308
         classe: BIMBR.Requisito.I.Avac.Difusor
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -30425,7 +30412,7 @@ Ontologia:
           descrição: "Difusor ou grelha"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1309
+        nome: IDS_Req_1309
         classe: BIMBR.Requisito.I.Avac.Difusor
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -30440,7 +30427,7 @@ Ontologia:
           descrição: "Difusor ou grelha"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1310
+        nome: IDS_Req_1310
         classe: BIMBR.Requisito.I.Avac.Difusor
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -30455,7 +30442,7 @@ Ontologia:
           descrição: "Difusor ou grelha"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1311
+        nome: IDS_Req_1311
         classe: BIMBR.Requisito.I.Avac.Difusor
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -30470,7 +30457,7 @@ Ontologia:
           descrição: "Difusor ou grelha"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1312
+        nome: IDS_Req_1312
         classe: BIMBR.Requisito.I.Avac.Difusor
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -30485,7 +30472,7 @@ Ontologia:
           descrição: "Difusor ou grelha"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1313
+        nome: IDS_Req_1313
         classe: BIMBR.Requisito.I.Avac.Difusor
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -30500,7 +30487,7 @@ Ontologia:
           descrição: "Difusor ou grelha"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1314
+        nome: IDS_Req_1314
         classe: BIMBR.Requisito.I.Avac.Difusor
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -30515,7 +30502,7 @@ Ontologia:
           descrição: "Difusor ou grelha"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1315
+        nome: IDS_Req_1315
         classe: BIMBR.Requisito.I.Avac.Difusor
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -30530,7 +30517,7 @@ Ontologia:
           descrição: "Difusor ou grelha"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1316
+        nome: IDS_Req_1316
         classe: BIMBR.Requisito.I.Avac.Duto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -30545,7 +30532,7 @@ Ontologia:
           descrição: "Duto de ar"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1317
+        nome: IDS_Req_1317
         classe: BIMBR.Requisito.I.Avac.Duto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -30560,7 +30547,7 @@ Ontologia:
           descrição: "Duto de ar"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1318
+        nome: IDS_Req_1318
         classe: BIMBR.Requisito.I.Avac.Duto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -30575,7 +30562,7 @@ Ontologia:
           descrição: "Duto de ar"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1319
+        nome: IDS_Req_1319
         classe: BIMBR.Requisito.I.Avac.Duto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -30590,7 +30577,7 @@ Ontologia:
           descrição: "Duto de ar"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1320
+        nome: IDS_Req_1320
         classe: BIMBR.Requisito.I.Avac.Duto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -30605,7 +30592,7 @@ Ontologia:
           descrição: "Duto de ar"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1321
+        nome: IDS_Req_1321
         classe: BIMBR.Requisito.I.Avac.Duto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -30620,7 +30607,7 @@ Ontologia:
           descrição: "Duto de ar"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1322
+        nome: IDS_Req_1322
         classe: BIMBR.Requisito.I.Avac.Duto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -30635,7 +30622,7 @@ Ontologia:
           descrição: "Duto de ar"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1323
+        nome: IDS_Req_1323
         classe: BIMBR.Requisito.I.Avac.Duto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -30650,7 +30637,7 @@ Ontologia:
           descrição: "Duto de ar"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1324
+        nome: IDS_Req_1324
         classe: BIMBR.Requisito.I.Avac.Duto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -30665,7 +30652,7 @@ Ontologia:
           descrição: "Duto de ar"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1325
+        nome: IDS_Req_1325
         classe: BIMBR.Requisito.I.Avac.Duto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -30680,7 +30667,7 @@ Ontologia:
           descrição: "Duto de ar"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1326
+        nome: IDS_Req_1326
         classe: BIMBR.Requisito.I.Avac.Duto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -30695,7 +30682,7 @@ Ontologia:
           descrição: "Duto de ar"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1327
+        nome: IDS_Req_1327
         classe: BIMBR.Requisito.I.Avac.Duto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -30710,7 +30697,7 @@ Ontologia:
           descrição: "Duto de ar"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1328
+        nome: IDS_Req_1328
         classe: BIMBR.Requisito.I.Avac.Duto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -30725,7 +30712,7 @@ Ontologia:
           descrição: "Duto de ar"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1329
+        nome: IDS_Req_1329
         classe: BIMBR.Requisito.I.Avac.Duto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -30740,7 +30727,7 @@ Ontologia:
           descrição: "Duto de ar"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1330
+        nome: IDS_Req_1330
         classe: BIMBR.Requisito.I.Avac.Duto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -30755,7 +30742,7 @@ Ontologia:
           descrição: "Duto de ar"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1331
+        nome: IDS_Req_1331
         classe: BIMBR.Requisito.I.Avac.Duto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -30770,7 +30757,7 @@ Ontologia:
           descrição: "Duto de ar"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1332
+        nome: IDS_Req_1332
         classe: BIMBR.Requisito.I.Avac.Duto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -30785,7 +30772,7 @@ Ontologia:
           descrição: "Duto de ar"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1333
+        nome: IDS_Req_1333
         classe: BIMBR.Requisito.I.Avac.Duto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -30800,7 +30787,7 @@ Ontologia:
           descrição: "Duto de ar"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1334
+        nome: IDS_Req_1334
         classe: BIMBR.Requisito.I.Avac.Duto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -30815,7 +30802,7 @@ Ontologia:
           descrição: "Duto de ar"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1335
+        nome: IDS_Req_1335
         classe: BIMBR.Requisito.I.Avac.Duto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -30830,7 +30817,7 @@ Ontologia:
           descrição: "Duto de ar"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1336
+        nome: IDS_Req_1336
         classe: BIMBR.Requisito.I.Avac.Duto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -30845,7 +30832,7 @@ Ontologia:
           descrição: "Duto de ar"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1337
+        nome: IDS_Req_1337
         classe: BIMBR.Requisito.I.Avac.Duto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -30860,7 +30847,7 @@ Ontologia:
           descrição: "Duto de ar"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1338
+        nome: IDS_Req_1338
         classe: BIMBR.Requisito.I.Avac.Duto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -30875,7 +30862,7 @@ Ontologia:
           descrição: "Duto de ar"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1339
+        nome: IDS_Req_1339
         classe: BIMBR.Requisito.I.Avac.Duto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -30890,7 +30877,7 @@ Ontologia:
           descrição: "Duto de ar"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1340
+        nome: IDS_Req_1340
         classe: BIMBR.Requisito.I.Avac.Duto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -30905,7 +30892,7 @@ Ontologia:
           descrição: "Duto de ar"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1341
+        nome: IDS_Req_1341
         classe: BIMBR.Requisito.I.Avac.Duto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -30920,7 +30907,7 @@ Ontologia:
           descrição: "Duto de ar"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1342
+        nome: IDS_Req_1342
         classe: BIMBR.Requisito.I.Avac.Duto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -30935,7 +30922,7 @@ Ontologia:
           descrição: "Duto de ar"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1343
+        nome: IDS_Req_1343
         classe: BIMBR.Requisito.I.Avac.Duto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -30950,7 +30937,7 @@ Ontologia:
           descrição: "Duto de ar"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1344
+        nome: IDS_Req_1344
         classe: BIMBR.Requisito.I.Avac.Duto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -30965,7 +30952,7 @@ Ontologia:
           descrição: "Duto de ar"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1345
+        nome: IDS_Req_1345
         classe: BIMBR.Requisito.I.Avac.Duto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -30980,7 +30967,7 @@ Ontologia:
           descrição: "Duto de ar"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1346
+        nome: IDS_Req_1346
         classe: BIMBR.Requisito.I.Avac.Duto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -30995,7 +30982,7 @@ Ontologia:
           descrição: "Duto de ar"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1347
+        nome: IDS_Req_1347
         classe: BIMBR.Requisito.I.Avac.Duto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -31010,7 +30997,7 @@ Ontologia:
           descrição: "Duto de ar"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1348
+        nome: IDS_Req_1348
         classe: BIMBR.Requisito.I.Avac.Duto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -31025,7 +31012,7 @@ Ontologia:
           descrição: "Duto de ar"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1349
+        nome: IDS_Req_1349
         classe: BIMBR.Requisito.I.Avac.Duto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -31040,7 +31027,7 @@ Ontologia:
           descrição: "Duto de ar"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1350
+        nome: IDS_Req_1350
         classe: BIMBR.Requisito.I.Avac.Duto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -31055,7 +31042,7 @@ Ontologia:
           descrição: "Duto de ar"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1351
+        nome: IDS_Req_1351
         classe: BIMBR.Requisito.I.Avac.Duto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -31070,7 +31057,7 @@ Ontologia:
           descrição: "Duto de ar"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1352
+        nome: IDS_Req_1352
         classe: BIMBR.Requisito.I.Avac.Duto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -31085,7 +31072,7 @@ Ontologia:
           descrição: "Duto de ar"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1353
+        nome: IDS_Req_1353
         classe: BIMBR.Requisito.I.Avac.Duto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -31100,7 +31087,7 @@ Ontologia:
           descrição: "Duto de ar"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1354
+        nome: IDS_Req_1354
         classe: BIMBR.Requisito.I.Avac.Duto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -31115,7 +31102,7 @@ Ontologia:
           descrição: "Duto de ar"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1355
+        nome: IDS_Req_1355
         classe: BIMBR.Requisito.I.Avac.Duto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -31130,7 +31117,7 @@ Ontologia:
           descrição: "Duto de ar"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1356
+        nome: IDS_Req_1356
         classe: BIMBR.Requisito.I.Avac.Duto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -31145,7 +31132,7 @@ Ontologia:
           descrição: "Duto de ar"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1357
+        nome: IDS_Req_1357
         classe: BIMBR.Requisito.I.Avac.Duto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -31160,7 +31147,7 @@ Ontologia:
           descrição: "Duto de ar"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1358
+        nome: IDS_Req_1358
         classe: BIMBR.Requisito.I.Avac.Duto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -31175,7 +31162,7 @@ Ontologia:
           descrição: "Duto de ar"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1359
+        nome: IDS_Req_1359
         classe: BIMBR.Requisito.I.Avac.Duto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -31190,7 +31177,7 @@ Ontologia:
           descrição: "Duto de ar"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1360
+        nome: IDS_Req_1360
         classe: BIMBR.Requisito.I.Avac.Duto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -31205,7 +31192,7 @@ Ontologia:
           descrição: "Duto de ar"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1361
+        nome: IDS_Req_1361
         classe: BIMBR.Requisito.I.Avac.Duto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -31220,7 +31207,7 @@ Ontologia:
           descrição: "Duto de ar"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1362
+        nome: IDS_Req_1362
         classe: BIMBR.Requisito.I.Avac.Duto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -31235,7 +31222,7 @@ Ontologia:
           descrição: "Duto de ar"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1363
+        nome: IDS_Req_1363
         classe: BIMBR.Requisito.I.Avac.Duto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -31250,7 +31237,7 @@ Ontologia:
           descrição: "Duto de ar"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1364
+        nome: IDS_Req_1364
         classe: BIMBR.Requisito.I.Avac.Duto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -31265,7 +31252,7 @@ Ontologia:
           descrição: "Duto de ar"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1365
+        nome: IDS_Req_1365
         classe: BIMBR.Requisito.I.Avac.Duto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -31280,7 +31267,7 @@ Ontologia:
           descrição: "Duto de ar"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1366
+        nome: IDS_Req_1366
         classe: BIMBR.Requisito.I.Avac.Duto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -31295,7 +31282,7 @@ Ontologia:
           descrição: "Duto de ar"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1367
+        nome: IDS_Req_1367
         classe: BIMBR.Requisito.I.Avac.Duto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -31310,7 +31297,7 @@ Ontologia:
           descrição: "Duto de ar"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1368
+        nome: IDS_Req_1368
         classe: BIMBR.Requisito.I.Avac.Duto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -31325,7 +31312,7 @@ Ontologia:
           descrição: "Duto de ar"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1369
+        nome: IDS_Req_1369
         classe: BIMBR.Requisito.I.Avac.Equipamento
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -31340,7 +31327,7 @@ Ontologia:
           descrição: "Equipamento de climatização"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1370
+        nome: IDS_Req_1370
         classe: BIMBR.Requisito.I.Avac.Equipamento
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -31355,7 +31342,7 @@ Ontologia:
           descrição: "Equipamento de climatização"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1371
+        nome: IDS_Req_1371
         classe: BIMBR.Requisito.I.Avac.Equipamento
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -31370,7 +31357,7 @@ Ontologia:
           descrição: "Equipamento de climatização"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1372
+        nome: IDS_Req_1372
         classe: BIMBR.Requisito.I.Avac.Equipamento
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -31385,7 +31372,7 @@ Ontologia:
           descrição: "Equipamento de climatização"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1373
+        nome: IDS_Req_1373
         classe: BIMBR.Requisito.I.Avac.Equipamento
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -31400,7 +31387,7 @@ Ontologia:
           descrição: "Equipamento de climatização"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1374
+        nome: IDS_Req_1374
         classe: BIMBR.Requisito.I.Avac.Equipamento
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -31415,7 +31402,7 @@ Ontologia:
           descrição: "Equipamento de climatização"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1375
+        nome: IDS_Req_1375
         classe: BIMBR.Requisito.I.Avac.Equipamento
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -31430,7 +31417,7 @@ Ontologia:
           descrição: "Equipamento de climatização"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1376
+        nome: IDS_Req_1376
         classe: BIMBR.Requisito.I.Avac.Equipamento
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -31445,7 +31432,7 @@ Ontologia:
           descrição: "Equipamento de climatização"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1377
+        nome: IDS_Req_1377
         classe: BIMBR.Requisito.I.Avac.Equipamento
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -31460,7 +31447,7 @@ Ontologia:
           descrição: "Equipamento de climatização"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1378
+        nome: IDS_Req_1378
         classe: BIMBR.Requisito.I.Avac.Equipamento
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -31475,7 +31462,7 @@ Ontologia:
           descrição: "Equipamento de climatização"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1379
+        nome: IDS_Req_1379
         classe: BIMBR.Requisito.I.Avac.Equipamento
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -31490,7 +31477,7 @@ Ontologia:
           descrição: "Equipamento de climatização"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1380
+        nome: IDS_Req_1380
         classe: BIMBR.Requisito.I.Avac.Equipamento
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -31505,7 +31492,7 @@ Ontologia:
           descrição: "Equipamento de climatização"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1381
+        nome: IDS_Req_1381
         classe: BIMBR.Requisito.I.Avac.Equipamento
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -31520,7 +31507,7 @@ Ontologia:
           descrição: "Equipamento de climatização"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1382
+        nome: IDS_Req_1382
         classe: BIMBR.Requisito.I.Avac.Equipamento
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -31535,7 +31522,7 @@ Ontologia:
           descrição: "Equipamento de climatização"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1383
+        nome: IDS_Req_1383
         classe: BIMBR.Requisito.I.Avac.Equipamento
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -31550,7 +31537,7 @@ Ontologia:
           descrição: "Equipamento de climatização"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1384
+        nome: IDS_Req_1384
         classe: BIMBR.Requisito.I.Avac.Equipamento
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -31565,7 +31552,7 @@ Ontologia:
           descrição: "Equipamento de climatização"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1385
+        nome: IDS_Req_1385
         classe: BIMBR.Requisito.I.Avac.Equipamento
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -31580,7 +31567,7 @@ Ontologia:
           descrição: "Equipamento de climatização"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1386
+        nome: IDS_Req_1386
         classe: BIMBR.Requisito.I.Avac.Equipamento
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -31595,7 +31582,7 @@ Ontologia:
           descrição: "Equipamento de climatização"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1387
+        nome: IDS_Req_1387
         classe: BIMBR.Requisito.I.Avac.Equipamento
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -31610,7 +31597,7 @@ Ontologia:
           descrição: "Equipamento de climatização"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1388
+        nome: IDS_Req_1388
         classe: BIMBR.Requisito.I.Avac.Equipamento
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -31625,7 +31612,7 @@ Ontologia:
           descrição: "Equipamento de climatização"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1389
+        nome: IDS_Req_1389
         classe: BIMBR.Requisito.I.Avac.Equipamento
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -31640,7 +31627,7 @@ Ontologia:
           descrição: "Equipamento de climatização"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1390
+        nome: IDS_Req_1390
         classe: BIMBR.Requisito.I.Avac.Equipamento
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -31655,7 +31642,7 @@ Ontologia:
           descrição: "Equipamento de climatização"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1391
+        nome: IDS_Req_1391
         classe: BIMBR.Requisito.I.Avac.Equipamento
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -31670,7 +31657,7 @@ Ontologia:
           descrição: "Equipamento de climatização"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1392
+        nome: IDS_Req_1392
         classe: BIMBR.Requisito.I.Avac.Equipamento
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -31685,7 +31672,7 @@ Ontologia:
           descrição: "Equipamento de climatização"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1393
+        nome: IDS_Req_1393
         classe: BIMBR.Requisito.I.Avac.Equipamento
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -31700,7 +31687,7 @@ Ontologia:
           descrição: "Equipamento de climatização"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1394
+        nome: IDS_Req_1394
         classe: BIMBR.Requisito.I.Avac.Equipamento
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -31715,7 +31702,7 @@ Ontologia:
           descrição: "Equipamento de climatização"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1395
+        nome: IDS_Req_1395
         classe: BIMBR.Requisito.I.Avac.Equipamento
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -31730,7 +31717,7 @@ Ontologia:
           descrição: "Equipamento de climatização"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1396
+        nome: IDS_Req_1396
         classe: BIMBR.Requisito.I.Avac.Equipamento
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -31745,7 +31732,7 @@ Ontologia:
           descrição: "Equipamento de climatização"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1397
+        nome: IDS_Req_1397
         classe: BIMBR.Requisito.I.Avac.Equipamento
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -31760,7 +31747,7 @@ Ontologia:
           descrição: "Equipamento de climatização"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1398
+        nome: IDS_Req_1398
         classe: BIMBR.Requisito.I.Avac.Equipamento
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -31775,7 +31762,7 @@ Ontologia:
           descrição: "Equipamento de climatização"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1399
+        nome: IDS_Req_1399
         classe: BIMBR.Requisito.I.Avac.Equipamento
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -31790,7 +31777,7 @@ Ontologia:
           descrição: "Equipamento de climatização"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1400
+        nome: IDS_Req_1400
         classe: BIMBR.Requisito.I.Avac.Equipamento
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -31805,7 +31792,7 @@ Ontologia:
           descrição: "Equipamento de climatização"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1401
+        nome: IDS_Req_1401
         classe: BIMBR.Requisito.I.Avac.Equipamento
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -31820,7 +31807,7 @@ Ontologia:
           descrição: "Equipamento de climatização"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1402
+        nome: IDS_Req_1402
         classe: BIMBR.Requisito.I.Avac.Equipamento
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -31835,7 +31822,7 @@ Ontologia:
           descrição: "Equipamento de climatização"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1403
+        nome: IDS_Req_1403
         classe: BIMBR.Requisito.I.Avac.Equipamento
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -31850,7 +31837,7 @@ Ontologia:
           descrição: "Equipamento de climatização"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1404
+        nome: IDS_Req_1404
         classe: BIMBR.Requisito.I.Avac.Equipamento
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -31865,7 +31852,7 @@ Ontologia:
           descrição: "Equipamento de climatização"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1405
+        nome: IDS_Req_1405
         classe: BIMBR.Requisito.I.Avac.Equipamento
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -31880,7 +31867,7 @@ Ontologia:
           descrição: "Equipamento de climatização"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1406
+        nome: IDS_Req_1406
         classe: BIMBR.Requisito.I.Avac.Equipamento
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -31895,7 +31882,7 @@ Ontologia:
           descrição: "Equipamento de climatização"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1407
+        nome: IDS_Req_1407
         classe: BIMBR.Requisito.I.Avac.Equipamento
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -31910,7 +31897,7 @@ Ontologia:
           descrição: "Equipamento de climatização"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1408
+        nome: IDS_Req_1408
         classe: BIMBR.Requisito.I.Avac.Equipamento
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -31925,7 +31912,7 @@ Ontologia:
           descrição: "Equipamento de climatização"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1409
+        nome: IDS_Req_1409
         classe: BIMBR.Requisito.I.Avac.Equipamento
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -31940,7 +31927,7 @@ Ontologia:
           descrição: "Equipamento de climatização"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1410
+        nome: IDS_Req_1410
         classe: BIMBR.Requisito.I.Avac.Equipamento
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -31955,7 +31942,7 @@ Ontologia:
           descrição: "Equipamento de climatização"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1411
+        nome: IDS_Req_1411
         classe: BIMBR.Requisito.I.Avac.Equipamento
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -31970,7 +31957,7 @@ Ontologia:
           descrição: "Equipamento de climatização"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1412
+        nome: IDS_Req_1412
         classe: BIMBR.Requisito.I.Avac.Equipamento
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -31985,7 +31972,7 @@ Ontologia:
           descrição: "Equipamento de climatização"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1413
+        nome: IDS_Req_1413
         classe: BIMBR.Requisito.I.Avac.Equipamento
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -32000,7 +31987,7 @@ Ontologia:
           descrição: "Equipamento de climatização"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1414
+        nome: IDS_Req_1414
         classe: BIMBR.Requisito.I.Avac.Equipamento
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -32015,7 +32002,7 @@ Ontologia:
           descrição: "Equipamento de climatização"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1415
+        nome: IDS_Req_1415
         classe: BIMBR.Requisito.I.Avac.Equipamento
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -32030,7 +32017,7 @@ Ontologia:
           descrição: "Equipamento de climatização"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1416
+        nome: IDS_Req_1416
         classe: BIMBR.Requisito.I.Avac.Equipamento
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -32045,7 +32032,7 @@ Ontologia:
           descrição: "Equipamento de climatização"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1417
+        nome: IDS_Req_1417
         classe: BIMBR.Requisito.I.Avac.Equipamento
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -32060,7 +32047,7 @@ Ontologia:
           descrição: "Equipamento de climatização"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1418
+        nome: IDS_Req_1418
         classe: BIMBR.Requisito.I.Avac.Equipamento
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -32075,7 +32062,7 @@ Ontologia:
           descrição: "Equipamento de climatização"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1419
+        nome: IDS_Req_1419
         classe: BIMBR.Requisito.I.Avac.Equipamento
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -32090,7 +32077,7 @@ Ontologia:
           descrição: "Equipamento de climatização"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1420
+        nome: IDS_Req_1420
         classe: BIMBR.Requisito.I.Avac.Equipamento
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -32105,7 +32092,7 @@ Ontologia:
           descrição: "Equipamento de climatização"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1421
+        nome: IDS_Req_1421
         classe: BIMBR.Requisito.I.Avac.Equipamento
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -32120,7 +32107,7 @@ Ontologia:
           descrição: "Equipamento de climatização"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1422
+        nome: IDS_Req_1422
         classe: BIMBR.Requisito.I.Elétrica.Circuito
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -32135,7 +32122,7 @@ Ontologia:
           descrição: "Circuito ou condutor"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1423
+        nome: IDS_Req_1423
         classe: BIMBR.Requisito.I.Elétrica.Circuito
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -32150,7 +32137,7 @@ Ontologia:
           descrição: "Circuito ou condutor"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1424
+        nome: IDS_Req_1424
         classe: BIMBR.Requisito.I.Elétrica.Circuito
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -32165,7 +32152,7 @@ Ontologia:
           descrição: "Circuito ou condutor"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1425
+        nome: IDS_Req_1425
         classe: BIMBR.Requisito.I.Elétrica.Circuito
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -32180,7 +32167,7 @@ Ontologia:
           descrição: "Circuito ou condutor"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1426
+        nome: IDS_Req_1426
         classe: BIMBR.Requisito.I.Elétrica.Circuito
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -32195,7 +32182,7 @@ Ontologia:
           descrição: "Circuito ou condutor"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1427
+        nome: IDS_Req_1427
         classe: BIMBR.Requisito.I.Elétrica.Circuito
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -32210,7 +32197,7 @@ Ontologia:
           descrição: "Circuito ou condutor"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1428
+        nome: IDS_Req_1428
         classe: BIMBR.Requisito.I.Elétrica.Circuito
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -32225,7 +32212,7 @@ Ontologia:
           descrição: "Circuito ou condutor"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1429
+        nome: IDS_Req_1429
         classe: BIMBR.Requisito.I.Elétrica.Circuito
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -32240,7 +32227,7 @@ Ontologia:
           descrição: "Circuito ou condutor"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1430
+        nome: IDS_Req_1430
         classe: BIMBR.Requisito.I.Elétrica.Circuito
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -32255,7 +32242,7 @@ Ontologia:
           descrição: "Circuito ou condutor"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1431
+        nome: IDS_Req_1431
         classe: BIMBR.Requisito.I.Elétrica.Circuito
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -32270,7 +32257,7 @@ Ontologia:
           descrição: "Circuito ou condutor"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1432
+        nome: IDS_Req_1432
         classe: BIMBR.Requisito.I.Elétrica.Circuito
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -32285,7 +32272,7 @@ Ontologia:
           descrição: "Circuito ou condutor"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1433
+        nome: IDS_Req_1433
         classe: BIMBR.Requisito.I.Elétrica.Circuito
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -32300,7 +32287,7 @@ Ontologia:
           descrição: "Circuito ou condutor"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1434
+        nome: IDS_Req_1434
         classe: BIMBR.Requisito.I.Elétrica.Circuito
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -32315,7 +32302,7 @@ Ontologia:
           descrição: "Circuito ou condutor"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1435
+        nome: IDS_Req_1435
         classe: BIMBR.Requisito.I.Elétrica.Circuito
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -32330,7 +32317,7 @@ Ontologia:
           descrição: "Circuito ou condutor"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1436
+        nome: IDS_Req_1436
         classe: BIMBR.Requisito.I.Elétrica.Circuito
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -32345,7 +32332,7 @@ Ontologia:
           descrição: "Circuito ou condutor"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1437
+        nome: IDS_Req_1437
         classe: BIMBR.Requisito.I.Elétrica.Circuito
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -32360,7 +32347,7 @@ Ontologia:
           descrição: "Circuito ou condutor"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1438
+        nome: IDS_Req_1438
         classe: BIMBR.Requisito.I.Elétrica.Circuito
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -32375,7 +32362,7 @@ Ontologia:
           descrição: "Circuito ou condutor"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1439
+        nome: IDS_Req_1439
         classe: BIMBR.Requisito.I.Elétrica.Circuito
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -32390,7 +32377,7 @@ Ontologia:
           descrição: "Circuito ou condutor"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1440
+        nome: IDS_Req_1440
         classe: BIMBR.Requisito.I.Elétrica.Circuito
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -32405,7 +32392,7 @@ Ontologia:
           descrição: "Circuito ou condutor"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1441
+        nome: IDS_Req_1441
         classe: BIMBR.Requisito.I.Elétrica.Circuito
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -32420,7 +32407,7 @@ Ontologia:
           descrição: "Circuito ou condutor"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1442
+        nome: IDS_Req_1442
         classe: BIMBR.Requisito.I.Elétrica.Circuito
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -32435,7 +32422,7 @@ Ontologia:
           descrição: "Circuito ou condutor"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1443
+        nome: IDS_Req_1443
         classe: BIMBR.Requisito.I.Elétrica.Circuito
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -32450,7 +32437,7 @@ Ontologia:
           descrição: "Circuito ou condutor"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1444
+        nome: IDS_Req_1444
         classe: BIMBR.Requisito.I.Elétrica.Circuito
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -32465,7 +32452,7 @@ Ontologia:
           descrição: "Circuito ou condutor"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1445
+        nome: IDS_Req_1445
         classe: BIMBR.Requisito.I.Elétrica.Circuito
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -32480,7 +32467,7 @@ Ontologia:
           descrição: "Circuito ou condutor"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1446
+        nome: IDS_Req_1446
         classe: BIMBR.Requisito.I.Elétrica.Circuito
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -32495,7 +32482,7 @@ Ontologia:
           descrição: "Circuito ou condutor"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1447
+        nome: IDS_Req_1447
         classe: BIMBR.Requisito.I.Elétrica.Circuito
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -32510,7 +32497,7 @@ Ontologia:
           descrição: "Circuito ou condutor"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1448
+        nome: IDS_Req_1448
         classe: BIMBR.Requisito.I.Elétrica.Circuito
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -32525,7 +32512,7 @@ Ontologia:
           descrição: "Circuito ou condutor"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1449
+        nome: IDS_Req_1449
         classe: BIMBR.Requisito.I.Elétrica.Circuito
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -32540,7 +32527,7 @@ Ontologia:
           descrição: "Circuito ou condutor"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1450
+        nome: IDS_Req_1450
         classe: BIMBR.Requisito.I.Elétrica.Circuito
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -32555,7 +32542,7 @@ Ontologia:
           descrição: "Circuito ou condutor"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1451
+        nome: IDS_Req_1451
         classe: BIMBR.Requisito.I.Elétrica.Circuito
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -32570,7 +32557,7 @@ Ontologia:
           descrição: "Circuito ou condutor"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1452
+        nome: IDS_Req_1452
         classe: BIMBR.Requisito.I.Elétrica.Circuito
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -32585,7 +32572,7 @@ Ontologia:
           descrição: "Circuito ou condutor"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1453
+        nome: IDS_Req_1453
         classe: BIMBR.Requisito.I.Elétrica.Circuito
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -32600,7 +32587,7 @@ Ontologia:
           descrição: "Circuito ou condutor"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1454
+        nome: IDS_Req_1454
         classe: BIMBR.Requisito.I.Elétrica.Circuito
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -32615,7 +32602,7 @@ Ontologia:
           descrição: "Circuito ou condutor"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1455
+        nome: IDS_Req_1455
         classe: BIMBR.Requisito.I.Elétrica.Circuito
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -32630,7 +32617,7 @@ Ontologia:
           descrição: "Circuito ou condutor"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1456
+        nome: IDS_Req_1456
         classe: BIMBR.Requisito.I.Elétrica.Circuito
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -32645,7 +32632,7 @@ Ontologia:
           descrição: "Circuito ou condutor"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1457
+        nome: IDS_Req_1457
         classe: BIMBR.Requisito.I.Elétrica.Circuito
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -32660,7 +32647,7 @@ Ontologia:
           descrição: "Circuito ou condutor"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1458
+        nome: IDS_Req_1458
         classe: BIMBR.Requisito.I.Elétrica.Circuito
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -32675,7 +32662,7 @@ Ontologia:
           descrição: "Circuito ou condutor"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1459
+        nome: IDS_Req_1459
         classe: BIMBR.Requisito.I.Elétrica.Circuito
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -32690,7 +32677,7 @@ Ontologia:
           descrição: "Circuito ou condutor"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1460
+        nome: IDS_Req_1460
         classe: BIMBR.Requisito.I.Elétrica.Circuito
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -32705,7 +32692,7 @@ Ontologia:
           descrição: "Circuito ou condutor"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1461
+        nome: IDS_Req_1461
         classe: BIMBR.Requisito.I.Elétrica.Circuito
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -32720,7 +32707,7 @@ Ontologia:
           descrição: "Circuito ou condutor"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1462
+        nome: IDS_Req_1462
         classe: BIMBR.Requisito.I.Elétrica.Circuito
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -32735,7 +32722,7 @@ Ontologia:
           descrição: "Circuito ou condutor"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1463
+        nome: IDS_Req_1463
         classe: BIMBR.Requisito.I.Elétrica.Circuito
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -32750,7 +32737,7 @@ Ontologia:
           descrição: "Circuito ou condutor"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1464
+        nome: IDS_Req_1464
         classe: BIMBR.Requisito.I.Elétrica.Circuito
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -32765,7 +32752,7 @@ Ontologia:
           descrição: "Circuito ou condutor"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1465
+        nome: IDS_Req_1465
         classe: BIMBR.Requisito.I.Elétrica.Circuito
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -32780,7 +32767,7 @@ Ontologia:
           descrição: "Circuito ou condutor"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1466
+        nome: IDS_Req_1466
         classe: BIMBR.Requisito.I.Elétrica.Circuito
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -32795,7 +32782,7 @@ Ontologia:
           descrição: "Circuito ou condutor"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1467
+        nome: IDS_Req_1467
         classe: BIMBR.Requisito.I.Elétrica.Circuito
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -32810,7 +32797,7 @@ Ontologia:
           descrição: "Circuito ou condutor"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1468
+        nome: IDS_Req_1468
         classe: BIMBR.Requisito.I.Elétrica.Circuito
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -32825,7 +32812,7 @@ Ontologia:
           descrição: "Circuito ou condutor"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1469
+        nome: IDS_Req_1469
         classe: BIMBR.Requisito.I.Elétrica.Circuito
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -32840,7 +32827,7 @@ Ontologia:
           descrição: "Circuito ou condutor"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1470
+        nome: IDS_Req_1470
         classe: BIMBR.Requisito.I.Elétrica.Circuito
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -32855,7 +32842,7 @@ Ontologia:
           descrição: "Circuito ou condutor"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1471
+        nome: IDS_Req_1471
         classe: BIMBR.Requisito.I.Elétrica.Circuito
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -32870,7 +32857,7 @@ Ontologia:
           descrição: "Circuito ou condutor"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1472
+        nome: IDS_Req_1472
         classe: BIMBR.Requisito.I.Elétrica.Disjuntor
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -32885,7 +32872,7 @@ Ontologia:
           descrição: "Disjuntor ou dispositivo de proteção"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1473
+        nome: IDS_Req_1473
         classe: BIMBR.Requisito.I.Elétrica.Disjuntor
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -32900,7 +32887,7 @@ Ontologia:
           descrição: "Disjuntor ou dispositivo de proteção"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1474
+        nome: IDS_Req_1474
         classe: BIMBR.Requisito.I.Elétrica.Disjuntor
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -32915,7 +32902,7 @@ Ontologia:
           descrição: "Disjuntor ou dispositivo de proteção"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1475
+        nome: IDS_Req_1475
         classe: BIMBR.Requisito.I.Elétrica.Disjuntor
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -32930,7 +32917,7 @@ Ontologia:
           descrição: "Disjuntor ou dispositivo de proteção"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1476
+        nome: IDS_Req_1476
         classe: BIMBR.Requisito.I.Elétrica.Disjuntor
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -32945,7 +32932,7 @@ Ontologia:
           descrição: "Disjuntor ou dispositivo de proteção"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1477
+        nome: IDS_Req_1477
         classe: BIMBR.Requisito.I.Elétrica.Disjuntor
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -32960,7 +32947,7 @@ Ontologia:
           descrição: "Disjuntor ou dispositivo de proteção"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1478
+        nome: IDS_Req_1478
         classe: BIMBR.Requisito.I.Elétrica.Disjuntor
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -32975,7 +32962,7 @@ Ontologia:
           descrição: "Disjuntor ou dispositivo de proteção"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1479
+        nome: IDS_Req_1479
         classe: BIMBR.Requisito.I.Elétrica.Disjuntor
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -32990,7 +32977,7 @@ Ontologia:
           descrição: "Disjuntor ou dispositivo de proteção"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1480
+        nome: IDS_Req_1480
         classe: BIMBR.Requisito.I.Elétrica.Disjuntor
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -33005,7 +32992,7 @@ Ontologia:
           descrição: "Disjuntor ou dispositivo de proteção"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1481
+        nome: IDS_Req_1481
         classe: BIMBR.Requisito.I.Elétrica.Disjuntor
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -33020,7 +33007,7 @@ Ontologia:
           descrição: "Disjuntor ou dispositivo de proteção"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1482
+        nome: IDS_Req_1482
         classe: BIMBR.Requisito.I.Elétrica.Disjuntor
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -33035,7 +33022,7 @@ Ontologia:
           descrição: "Disjuntor ou dispositivo de proteção"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1483
+        nome: IDS_Req_1483
         classe: BIMBR.Requisito.I.Elétrica.Disjuntor
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -33050,7 +33037,7 @@ Ontologia:
           descrição: "Disjuntor ou dispositivo de proteção"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1484
+        nome: IDS_Req_1484
         classe: BIMBR.Requisito.I.Elétrica.Disjuntor
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -33065,7 +33052,7 @@ Ontologia:
           descrição: "Disjuntor ou dispositivo de proteção"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1485
+        nome: IDS_Req_1485
         classe: BIMBR.Requisito.I.Elétrica.Disjuntor
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -33080,7 +33067,7 @@ Ontologia:
           descrição: "Disjuntor ou dispositivo de proteção"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1486
+        nome: IDS_Req_1486
         classe: BIMBR.Requisito.I.Elétrica.Disjuntor
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -33095,7 +33082,7 @@ Ontologia:
           descrição: "Disjuntor ou dispositivo de proteção"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1487
+        nome: IDS_Req_1487
         classe: BIMBR.Requisito.I.Elétrica.Disjuntor
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -33110,7 +33097,7 @@ Ontologia:
           descrição: "Disjuntor ou dispositivo de proteção"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1488
+        nome: IDS_Req_1488
         classe: BIMBR.Requisito.I.Elétrica.Disjuntor
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -33125,7 +33112,7 @@ Ontologia:
           descrição: "Disjuntor ou dispositivo de proteção"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1489
+        nome: IDS_Req_1489
         classe: BIMBR.Requisito.I.Elétrica.Disjuntor
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -33140,7 +33127,7 @@ Ontologia:
           descrição: "Disjuntor ou dispositivo de proteção"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1490
+        nome: IDS_Req_1490
         classe: BIMBR.Requisito.I.Elétrica.Disjuntor
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -33155,7 +33142,7 @@ Ontologia:
           descrição: "Disjuntor ou dispositivo de proteção"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1491
+        nome: IDS_Req_1491
         classe: BIMBR.Requisito.I.Elétrica.Disjuntor
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -33170,7 +33157,7 @@ Ontologia:
           descrição: "Disjuntor ou dispositivo de proteção"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1492
+        nome: IDS_Req_1492
         classe: BIMBR.Requisito.I.Elétrica.Disjuntor
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -33185,7 +33172,7 @@ Ontologia:
           descrição: "Disjuntor ou dispositivo de proteção"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1493
+        nome: IDS_Req_1493
         classe: BIMBR.Requisito.I.Elétrica.Disjuntor
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -33200,7 +33187,7 @@ Ontologia:
           descrição: "Disjuntor ou dispositivo de proteção"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1494
+        nome: IDS_Req_1494
         classe: BIMBR.Requisito.I.Elétrica.Disjuntor
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -33215,7 +33202,7 @@ Ontologia:
           descrição: "Disjuntor ou dispositivo de proteção"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1495
+        nome: IDS_Req_1495
         classe: BIMBR.Requisito.I.Elétrica.Disjuntor
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -33230,7 +33217,7 @@ Ontologia:
           descrição: "Disjuntor ou dispositivo de proteção"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1496
+        nome: IDS_Req_1496
         classe: BIMBR.Requisito.I.Elétrica.Disjuntor
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -33245,7 +33232,7 @@ Ontologia:
           descrição: "Disjuntor ou dispositivo de proteção"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1497
+        nome: IDS_Req_1497
         classe: BIMBR.Requisito.I.Elétrica.Disjuntor
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -33260,7 +33247,7 @@ Ontologia:
           descrição: "Disjuntor ou dispositivo de proteção"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1498
+        nome: IDS_Req_1498
         classe: BIMBR.Requisito.I.Elétrica.Disjuntor
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -33275,7 +33262,7 @@ Ontologia:
           descrição: "Disjuntor ou dispositivo de proteção"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1499
+        nome: IDS_Req_1499
         classe: BIMBR.Requisito.I.Elétrica.Disjuntor
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -33290,7 +33277,7 @@ Ontologia:
           descrição: "Disjuntor ou dispositivo de proteção"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1500
+        nome: IDS_Req_1500
         classe: BIMBR.Requisito.I.Elétrica.Disjuntor
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -33305,7 +33292,7 @@ Ontologia:
           descrição: "Disjuntor ou dispositivo de proteção"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1501
+        nome: IDS_Req_1501
         classe: BIMBR.Requisito.I.Elétrica.Disjuntor
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -33320,7 +33307,7 @@ Ontologia:
           descrição: "Disjuntor ou dispositivo de proteção"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1502
+        nome: IDS_Req_1502
         classe: BIMBR.Requisito.I.Elétrica.Disjuntor
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -33335,7 +33322,7 @@ Ontologia:
           descrição: "Disjuntor ou dispositivo de proteção"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1503
+        nome: IDS_Req_1503
         classe: BIMBR.Requisito.I.Elétrica.Disjuntor
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -33350,7 +33337,7 @@ Ontologia:
           descrição: "Disjuntor ou dispositivo de proteção"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1504
+        nome: IDS_Req_1504
         classe: BIMBR.Requisito.I.Elétrica.Disjuntor
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -33365,7 +33352,7 @@ Ontologia:
           descrição: "Disjuntor ou dispositivo de proteção"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1505
+        nome: IDS_Req_1505
         classe: BIMBR.Requisito.I.Elétrica.Disjuntor
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -33380,7 +33367,7 @@ Ontologia:
           descrição: "Disjuntor ou dispositivo de proteção"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1506
+        nome: IDS_Req_1506
         classe: BIMBR.Requisito.I.Elétrica.Disjuntor
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -33395,7 +33382,7 @@ Ontologia:
           descrição: "Disjuntor ou dispositivo de proteção"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1507
+        nome: IDS_Req_1507
         classe: BIMBR.Requisito.I.Elétrica.Disjuntor
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -33410,7 +33397,7 @@ Ontologia:
           descrição: "Disjuntor ou dispositivo de proteção"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1508
+        nome: IDS_Req_1508
         classe: BIMBR.Requisito.I.Elétrica.Disjuntor
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -33425,7 +33412,7 @@ Ontologia:
           descrição: "Disjuntor ou dispositivo de proteção"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1509
+        nome: IDS_Req_1509
         classe: BIMBR.Requisito.I.Elétrica.Disjuntor
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -33440,7 +33427,7 @@ Ontologia:
           descrição: "Disjuntor ou dispositivo de proteção"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1510
+        nome: IDS_Req_1510
         classe: BIMBR.Requisito.I.Elétrica.Disjuntor
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -33455,7 +33442,7 @@ Ontologia:
           descrição: "Disjuntor ou dispositivo de proteção"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1511
+        nome: IDS_Req_1511
         classe: BIMBR.Requisito.I.Elétrica.Disjuntor
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -33470,7 +33457,7 @@ Ontologia:
           descrição: "Disjuntor ou dispositivo de proteção"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1512
+        nome: IDS_Req_1512
         classe: BIMBR.Requisito.I.Elétrica.Disjuntor
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -33485,7 +33472,7 @@ Ontologia:
           descrição: "Disjuntor ou dispositivo de proteção"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1513
+        nome: IDS_Req_1513
         classe: BIMBR.Requisito.I.Elétrica.Disjuntor
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -33500,7 +33487,7 @@ Ontologia:
           descrição: "Disjuntor ou dispositivo de proteção"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1514
+        nome: IDS_Req_1514
         classe: BIMBR.Requisito.I.Elétrica.Disjuntor
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -33515,7 +33502,7 @@ Ontologia:
           descrição: "Disjuntor ou dispositivo de proteção"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1515
+        nome: IDS_Req_1515
         classe: BIMBR.Requisito.I.Elétrica.Disjuntor
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -33530,7 +33517,7 @@ Ontologia:
           descrição: "Disjuntor ou dispositivo de proteção"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1516
+        nome: IDS_Req_1516
         classe: BIMBR.Requisito.I.Elétrica.Disjuntor
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -33545,7 +33532,7 @@ Ontologia:
           descrição: "Disjuntor ou dispositivo de proteção"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1517
+        nome: IDS_Req_1517
         classe: BIMBR.Requisito.I.Elétrica.Disjuntor
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -33560,7 +33547,7 @@ Ontologia:
           descrição: "Disjuntor ou dispositivo de proteção"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1518
+        nome: IDS_Req_1518
         classe: BIMBR.Requisito.I.Elétrica.Disjuntor
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -33575,7 +33562,7 @@ Ontologia:
           descrição: "Disjuntor ou dispositivo de proteção"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1519
+        nome: IDS_Req_1519
         classe: BIMBR.Requisito.I.Elétrica.Disjuntor
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -33590,7 +33577,7 @@ Ontologia:
           descrição: "Disjuntor ou dispositivo de proteção"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1520
+        nome: IDS_Req_1520
         classe: BIMBR.Requisito.I.Elétrica.Disjuntor
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -33605,7 +33592,7 @@ Ontologia:
           descrição: "Disjuntor ou dispositivo de proteção"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1521
+        nome: IDS_Req_1521
         classe: BIMBR.Requisito.I.Elétrica.Disjuntor
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -33620,7 +33607,7 @@ Ontologia:
           descrição: "Disjuntor ou dispositivo de proteção"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1522
+        nome: IDS_Req_1522
         classe: BIMBR.Requisito.I.Elétrica.Eletroduto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -33635,7 +33622,7 @@ Ontologia:
           descrição: "Eletroduto ou eletrocalha"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1523
+        nome: IDS_Req_1523
         classe: BIMBR.Requisito.I.Elétrica.Eletroduto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -33650,7 +33637,7 @@ Ontologia:
           descrição: "Eletroduto ou eletrocalha"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1524
+        nome: IDS_Req_1524
         classe: BIMBR.Requisito.I.Elétrica.Eletroduto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -33665,7 +33652,7 @@ Ontologia:
           descrição: "Eletroduto ou eletrocalha"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1525
+        nome: IDS_Req_1525
         classe: BIMBR.Requisito.I.Elétrica.Eletroduto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -33680,7 +33667,7 @@ Ontologia:
           descrição: "Eletroduto ou eletrocalha"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1526
+        nome: IDS_Req_1526
         classe: BIMBR.Requisito.I.Elétrica.Eletroduto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -33695,7 +33682,7 @@ Ontologia:
           descrição: "Eletroduto ou eletrocalha"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1527
+        nome: IDS_Req_1527
         classe: BIMBR.Requisito.I.Elétrica.Eletroduto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -33710,7 +33697,7 @@ Ontologia:
           descrição: "Eletroduto ou eletrocalha"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1528
+        nome: IDS_Req_1528
         classe: BIMBR.Requisito.I.Elétrica.Eletroduto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -33725,7 +33712,7 @@ Ontologia:
           descrição: "Eletroduto ou eletrocalha"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1529
+        nome: IDS_Req_1529
         classe: BIMBR.Requisito.I.Elétrica.Eletroduto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -33740,7 +33727,7 @@ Ontologia:
           descrição: "Eletroduto ou eletrocalha"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1530
+        nome: IDS_Req_1530
         classe: BIMBR.Requisito.I.Elétrica.Eletroduto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -33755,7 +33742,7 @@ Ontologia:
           descrição: "Eletroduto ou eletrocalha"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1531
+        nome: IDS_Req_1531
         classe: BIMBR.Requisito.I.Elétrica.Eletroduto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -33770,7 +33757,7 @@ Ontologia:
           descrição: "Eletroduto ou eletrocalha"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1532
+        nome: IDS_Req_1532
         classe: BIMBR.Requisito.I.Elétrica.Eletroduto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -33785,7 +33772,7 @@ Ontologia:
           descrição: "Eletroduto ou eletrocalha"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1533
+        nome: IDS_Req_1533
         classe: BIMBR.Requisito.I.Elétrica.Eletroduto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -33800,7 +33787,7 @@ Ontologia:
           descrição: "Eletroduto ou eletrocalha"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1534
+        nome: IDS_Req_1534
         classe: BIMBR.Requisito.I.Elétrica.Eletroduto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -33815,7 +33802,7 @@ Ontologia:
           descrição: "Eletroduto ou eletrocalha"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1535
+        nome: IDS_Req_1535
         classe: BIMBR.Requisito.I.Elétrica.Eletroduto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -33830,7 +33817,7 @@ Ontologia:
           descrição: "Eletroduto ou eletrocalha"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1536
+        nome: IDS_Req_1536
         classe: BIMBR.Requisito.I.Elétrica.Eletroduto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -33845,7 +33832,7 @@ Ontologia:
           descrição: "Eletroduto ou eletrocalha"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1537
+        nome: IDS_Req_1537
         classe: BIMBR.Requisito.I.Elétrica.Eletroduto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -33860,7 +33847,7 @@ Ontologia:
           descrição: "Eletroduto ou eletrocalha"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1538
+        nome: IDS_Req_1538
         classe: BIMBR.Requisito.I.Elétrica.Eletroduto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -33875,7 +33862,7 @@ Ontologia:
           descrição: "Eletroduto ou eletrocalha"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1539
+        nome: IDS_Req_1539
         classe: BIMBR.Requisito.I.Elétrica.Eletroduto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -33890,7 +33877,7 @@ Ontologia:
           descrição: "Eletroduto ou eletrocalha"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1540
+        nome: IDS_Req_1540
         classe: BIMBR.Requisito.I.Elétrica.Eletroduto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -33905,7 +33892,7 @@ Ontologia:
           descrição: "Eletroduto ou eletrocalha"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1541
+        nome: IDS_Req_1541
         classe: BIMBR.Requisito.I.Elétrica.Eletroduto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -33920,7 +33907,7 @@ Ontologia:
           descrição: "Eletroduto ou eletrocalha"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1542
+        nome: IDS_Req_1542
         classe: BIMBR.Requisito.I.Elétrica.Eletroduto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -33935,7 +33922,7 @@ Ontologia:
           descrição: "Eletroduto ou eletrocalha"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1543
+        nome: IDS_Req_1543
         classe: BIMBR.Requisito.I.Elétrica.Eletroduto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -33950,7 +33937,7 @@ Ontologia:
           descrição: "Eletroduto ou eletrocalha"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1544
+        nome: IDS_Req_1544
         classe: BIMBR.Requisito.I.Elétrica.Eletroduto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -33965,7 +33952,7 @@ Ontologia:
           descrição: "Eletroduto ou eletrocalha"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1545
+        nome: IDS_Req_1545
         classe: BIMBR.Requisito.I.Elétrica.Eletroduto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -33980,7 +33967,7 @@ Ontologia:
           descrição: "Eletroduto ou eletrocalha"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1546
+        nome: IDS_Req_1546
         classe: BIMBR.Requisito.I.Elétrica.Eletroduto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -33995,7 +33982,7 @@ Ontologia:
           descrição: "Eletroduto ou eletrocalha"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1547
+        nome: IDS_Req_1547
         classe: BIMBR.Requisito.I.Elétrica.Eletroduto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -34010,7 +33997,7 @@ Ontologia:
           descrição: "Eletroduto ou eletrocalha"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1548
+        nome: IDS_Req_1548
         classe: BIMBR.Requisito.I.Elétrica.Eletroduto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -34025,7 +34012,7 @@ Ontologia:
           descrição: "Eletroduto ou eletrocalha"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1549
+        nome: IDS_Req_1549
         classe: BIMBR.Requisito.I.Elétrica.Eletroduto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -34040,7 +34027,7 @@ Ontologia:
           descrição: "Eletroduto ou eletrocalha"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1550
+        nome: IDS_Req_1550
         classe: BIMBR.Requisito.I.Elétrica.Eletroduto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -34055,7 +34042,7 @@ Ontologia:
           descrição: "Eletroduto ou eletrocalha"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1551
+        nome: IDS_Req_1551
         classe: BIMBR.Requisito.I.Elétrica.Eletroduto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -34070,7 +34057,7 @@ Ontologia:
           descrição: "Eletroduto ou eletrocalha"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1552
+        nome: IDS_Req_1552
         classe: BIMBR.Requisito.I.Elétrica.Eletroduto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -34085,7 +34072,7 @@ Ontologia:
           descrição: "Eletroduto ou eletrocalha"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1553
+        nome: IDS_Req_1553
         classe: BIMBR.Requisito.I.Elétrica.Eletroduto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -34100,7 +34087,7 @@ Ontologia:
           descrição: "Eletroduto ou eletrocalha"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1554
+        nome: IDS_Req_1554
         classe: BIMBR.Requisito.I.Elétrica.Eletroduto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -34115,7 +34102,7 @@ Ontologia:
           descrição: "Eletroduto ou eletrocalha"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1555
+        nome: IDS_Req_1555
         classe: BIMBR.Requisito.I.Elétrica.Eletroduto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -34130,7 +34117,7 @@ Ontologia:
           descrição: "Eletroduto ou eletrocalha"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1556
+        nome: IDS_Req_1556
         classe: BIMBR.Requisito.I.Elétrica.Eletroduto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -34145,7 +34132,7 @@ Ontologia:
           descrição: "Eletroduto ou eletrocalha"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1557
+        nome: IDS_Req_1557
         classe: BIMBR.Requisito.I.Elétrica.Eletroduto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -34160,7 +34147,7 @@ Ontologia:
           descrição: "Eletroduto ou eletrocalha"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1558
+        nome: IDS_Req_1558
         classe: BIMBR.Requisito.I.Elétrica.Eletroduto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -34175,7 +34162,7 @@ Ontologia:
           descrição: "Eletroduto ou eletrocalha"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1559
+        nome: IDS_Req_1559
         classe: BIMBR.Requisito.I.Elétrica.Eletroduto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -34190,7 +34177,7 @@ Ontologia:
           descrição: "Eletroduto ou eletrocalha"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1560
+        nome: IDS_Req_1560
         classe: BIMBR.Requisito.I.Elétrica.Eletroduto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -34205,7 +34192,7 @@ Ontologia:
           descrição: "Eletroduto ou eletrocalha"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1561
+        nome: IDS_Req_1561
         classe: BIMBR.Requisito.I.Elétrica.Eletroduto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -34220,7 +34207,7 @@ Ontologia:
           descrição: "Eletroduto ou eletrocalha"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1562
+        nome: IDS_Req_1562
         classe: BIMBR.Requisito.I.Elétrica.Eletroduto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -34235,7 +34222,7 @@ Ontologia:
           descrição: "Eletroduto ou eletrocalha"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1563
+        nome: IDS_Req_1563
         classe: BIMBR.Requisito.I.Elétrica.Eletroduto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -34250,7 +34237,7 @@ Ontologia:
           descrição: "Eletroduto ou eletrocalha"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1564
+        nome: IDS_Req_1564
         classe: BIMBR.Requisito.I.Elétrica.Eletroduto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -34265,7 +34252,7 @@ Ontologia:
           descrição: "Eletroduto ou eletrocalha"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1565
+        nome: IDS_Req_1565
         classe: BIMBR.Requisito.I.Elétrica.Eletroduto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -34280,7 +34267,7 @@ Ontologia:
           descrição: "Eletroduto ou eletrocalha"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1566
+        nome: IDS_Req_1566
         classe: BIMBR.Requisito.I.Elétrica.Eletroduto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -34295,7 +34282,7 @@ Ontologia:
           descrição: "Eletroduto ou eletrocalha"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1567
+        nome: IDS_Req_1567
         classe: BIMBR.Requisito.I.Elétrica.Eletroduto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -34310,7 +34297,7 @@ Ontologia:
           descrição: "Eletroduto ou eletrocalha"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1568
+        nome: IDS_Req_1568
         classe: BIMBR.Requisito.I.Elétrica.Eletroduto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -34325,7 +34312,7 @@ Ontologia:
           descrição: "Eletroduto ou eletrocalha"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1569
+        nome: IDS_Req_1569
         classe: BIMBR.Requisito.I.Elétrica.Eletroduto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -34340,7 +34327,7 @@ Ontologia:
           descrição: "Eletroduto ou eletrocalha"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1570
+        nome: IDS_Req_1570
         classe: BIMBR.Requisito.I.Elétrica.Eletroduto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -34355,7 +34342,7 @@ Ontologia:
           descrição: "Eletroduto ou eletrocalha"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1571
+        nome: IDS_Req_1571
         classe: BIMBR.Requisito.I.Elétrica.Eletroduto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -34370,7 +34357,7 @@ Ontologia:
           descrição: "Eletroduto ou eletrocalha"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1572
+        nome: IDS_Req_1572
         classe: BIMBR.Requisito.I.Elétrica.Eletroduto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -34385,7 +34372,7 @@ Ontologia:
           descrição: "Eletroduto ou eletrocalha"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1573
+        nome: IDS_Req_1573
         classe: BIMBR.Requisito.I.Elétrica.Eletroduto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -34400,7 +34387,7 @@ Ontologia:
           descrição: "Eletroduto ou eletrocalha"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1574
+        nome: IDS_Req_1574
         classe: BIMBR.Requisito.I.Elétrica.Eletroduto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -34415,7 +34402,7 @@ Ontologia:
           descrição: "Eletroduto ou eletrocalha"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1575
+        nome: IDS_Req_1575
         classe: BIMBR.Requisito.I.Elétrica.Eletroduto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -34430,7 +34417,7 @@ Ontologia:
           descrição: "Eletroduto ou eletrocalha"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1576
+        nome: IDS_Req_1576
         classe: BIMBR.Requisito.I.Elétrica.Interruptor
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -34445,7 +34432,7 @@ Ontologia:
           descrição: "Interruptor"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1577
+        nome: IDS_Req_1577
         classe: BIMBR.Requisito.I.Elétrica.Interruptor
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -34460,7 +34447,7 @@ Ontologia:
           descrição: "Interruptor"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1578
+        nome: IDS_Req_1578
         classe: BIMBR.Requisito.I.Elétrica.Interruptor
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -34475,7 +34462,7 @@ Ontologia:
           descrição: "Interruptor"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1579
+        nome: IDS_Req_1579
         classe: BIMBR.Requisito.I.Elétrica.Interruptor
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -34490,7 +34477,7 @@ Ontologia:
           descrição: "Interruptor"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1580
+        nome: IDS_Req_1580
         classe: BIMBR.Requisito.I.Elétrica.Interruptor
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -34505,7 +34492,7 @@ Ontologia:
           descrição: "Interruptor"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1581
+        nome: IDS_Req_1581
         classe: BIMBR.Requisito.I.Elétrica.Interruptor
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -34520,7 +34507,7 @@ Ontologia:
           descrição: "Interruptor"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1582
+        nome: IDS_Req_1582
         classe: BIMBR.Requisito.I.Elétrica.Interruptor
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -34535,7 +34522,7 @@ Ontologia:
           descrição: "Interruptor"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1583
+        nome: IDS_Req_1583
         classe: BIMBR.Requisito.I.Elétrica.Interruptor
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -34550,7 +34537,7 @@ Ontologia:
           descrição: "Interruptor"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1584
+        nome: IDS_Req_1584
         classe: BIMBR.Requisito.I.Elétrica.Interruptor
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -34565,7 +34552,7 @@ Ontologia:
           descrição: "Interruptor"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1585
+        nome: IDS_Req_1585
         classe: BIMBR.Requisito.I.Elétrica.Interruptor
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -34580,7 +34567,7 @@ Ontologia:
           descrição: "Interruptor"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1586
+        nome: IDS_Req_1586
         classe: BIMBR.Requisito.I.Elétrica.Interruptor
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -34595,7 +34582,7 @@ Ontologia:
           descrição: "Interruptor"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1587
+        nome: IDS_Req_1587
         classe: BIMBR.Requisito.I.Elétrica.Interruptor
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -34610,7 +34597,7 @@ Ontologia:
           descrição: "Interruptor"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1588
+        nome: IDS_Req_1588
         classe: BIMBR.Requisito.I.Elétrica.Interruptor
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -34625,7 +34612,7 @@ Ontologia:
           descrição: "Interruptor"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1589
+        nome: IDS_Req_1589
         classe: BIMBR.Requisito.I.Elétrica.Interruptor
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -34640,7 +34627,7 @@ Ontologia:
           descrição: "Interruptor"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1590
+        nome: IDS_Req_1590
         classe: BIMBR.Requisito.I.Elétrica.Interruptor
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -34655,7 +34642,7 @@ Ontologia:
           descrição: "Interruptor"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1591
+        nome: IDS_Req_1591
         classe: BIMBR.Requisito.I.Elétrica.Interruptor
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -34670,7 +34657,7 @@ Ontologia:
           descrição: "Interruptor"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1592
+        nome: IDS_Req_1592
         classe: BIMBR.Requisito.I.Elétrica.Interruptor
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -34685,7 +34672,7 @@ Ontologia:
           descrição: "Interruptor"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1593
+        nome: IDS_Req_1593
         classe: BIMBR.Requisito.I.Elétrica.Interruptor
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -34700,7 +34687,7 @@ Ontologia:
           descrição: "Interruptor"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1594
+        nome: IDS_Req_1594
         classe: BIMBR.Requisito.I.Elétrica.Interruptor
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -34715,7 +34702,7 @@ Ontologia:
           descrição: "Interruptor"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1595
+        nome: IDS_Req_1595
         classe: BIMBR.Requisito.I.Elétrica.Interruptor
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -34730,7 +34717,7 @@ Ontologia:
           descrição: "Interruptor"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1596
+        nome: IDS_Req_1596
         classe: BIMBR.Requisito.I.Elétrica.Interruptor
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -34745,7 +34732,7 @@ Ontologia:
           descrição: "Interruptor"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1597
+        nome: IDS_Req_1597
         classe: BIMBR.Requisito.I.Elétrica.Interruptor
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -34760,7 +34747,7 @@ Ontologia:
           descrição: "Interruptor"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1598
+        nome: IDS_Req_1598
         classe: BIMBR.Requisito.I.Elétrica.Interruptor
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -34775,7 +34762,7 @@ Ontologia:
           descrição: "Interruptor"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1599
+        nome: IDS_Req_1599
         classe: BIMBR.Requisito.I.Elétrica.Interruptor
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -34790,7 +34777,7 @@ Ontologia:
           descrição: "Interruptor"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1600
+        nome: IDS_Req_1600
         classe: BIMBR.Requisito.I.Elétrica.Interruptor
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -34805,7 +34792,7 @@ Ontologia:
           descrição: "Interruptor"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1601
+        nome: IDS_Req_1601
         classe: BIMBR.Requisito.I.Elétrica.Interruptor
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -34820,7 +34807,7 @@ Ontologia:
           descrição: "Interruptor"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1602
+        nome: IDS_Req_1602
         classe: BIMBR.Requisito.I.Elétrica.Interruptor
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -34835,7 +34822,7 @@ Ontologia:
           descrição: "Interruptor"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1603
+        nome: IDS_Req_1603
         classe: BIMBR.Requisito.I.Elétrica.Interruptor
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -34850,7 +34837,7 @@ Ontologia:
           descrição: "Interruptor"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1604
+        nome: IDS_Req_1604
         classe: BIMBR.Requisito.I.Elétrica.Interruptor
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -34865,7 +34852,7 @@ Ontologia:
           descrição: "Interruptor"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1605
+        nome: IDS_Req_1605
         classe: BIMBR.Requisito.I.Elétrica.Interruptor
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -34880,7 +34867,7 @@ Ontologia:
           descrição: "Interruptor"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1606
+        nome: IDS_Req_1606
         classe: BIMBR.Requisito.I.Elétrica.Interruptor
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -34895,7 +34882,7 @@ Ontologia:
           descrição: "Interruptor"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1607
+        nome: IDS_Req_1607
         classe: BIMBR.Requisito.I.Elétrica.Interruptor
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -34910,7 +34897,7 @@ Ontologia:
           descrição: "Interruptor"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1608
+        nome: IDS_Req_1608
         classe: BIMBR.Requisito.I.Elétrica.Interruptor
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -34925,7 +34912,7 @@ Ontologia:
           descrição: "Interruptor"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1609
+        nome: IDS_Req_1609
         classe: BIMBR.Requisito.I.Elétrica.Interruptor
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -34940,7 +34927,7 @@ Ontologia:
           descrição: "Interruptor"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1610
+        nome: IDS_Req_1610
         classe: BIMBR.Requisito.I.Elétrica.Interruptor
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -34955,7 +34942,7 @@ Ontologia:
           descrição: "Interruptor"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1611
+        nome: IDS_Req_1611
         classe: BIMBR.Requisito.I.Elétrica.Interruptor
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -34970,7 +34957,7 @@ Ontologia:
           descrição: "Interruptor"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1612
+        nome: IDS_Req_1612
         classe: BIMBR.Requisito.I.Elétrica.Interruptor
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -34985,7 +34972,7 @@ Ontologia:
           descrição: "Interruptor"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1613
+        nome: IDS_Req_1613
         classe: BIMBR.Requisito.I.Elétrica.Interruptor
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -35000,7 +34987,7 @@ Ontologia:
           descrição: "Interruptor"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1614
+        nome: IDS_Req_1614
         classe: BIMBR.Requisito.I.Elétrica.Interruptor
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -35015,7 +35002,7 @@ Ontologia:
           descrição: "Interruptor"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1615
+        nome: IDS_Req_1615
         classe: BIMBR.Requisito.I.Elétrica.Interruptor
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -35030,7 +35017,7 @@ Ontologia:
           descrição: "Interruptor"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1616
+        nome: IDS_Req_1616
         classe: BIMBR.Requisito.I.Elétrica.Interruptor
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -35045,7 +35032,7 @@ Ontologia:
           descrição: "Interruptor"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1617
+        nome: IDS_Req_1617
         classe: BIMBR.Requisito.I.Elétrica.Interruptor
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -35060,7 +35047,7 @@ Ontologia:
           descrição: "Interruptor"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1618
+        nome: IDS_Req_1618
         classe: BIMBR.Requisito.I.Elétrica.Interruptor
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -35075,7 +35062,7 @@ Ontologia:
           descrição: "Interruptor"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1619
+        nome: IDS_Req_1619
         classe: BIMBR.Requisito.I.Elétrica.Interruptor
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -35090,7 +35077,7 @@ Ontologia:
           descrição: "Interruptor"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1620
+        nome: IDS_Req_1620
         classe: BIMBR.Requisito.I.Elétrica.Interruptor
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -35105,7 +35092,7 @@ Ontologia:
           descrição: "Interruptor"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1621
+        nome: IDS_Req_1621
         classe: BIMBR.Requisito.I.Elétrica.Interruptor
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -35120,7 +35107,7 @@ Ontologia:
           descrição: "Interruptor"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1622
+        nome: IDS_Req_1622
         classe: BIMBR.Requisito.I.Elétrica.Interruptor
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -35135,7 +35122,7 @@ Ontologia:
           descrição: "Interruptor"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1623
+        nome: IDS_Req_1623
         classe: BIMBR.Requisito.I.Elétrica.Interruptor
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -35150,7 +35137,7 @@ Ontologia:
           descrição: "Interruptor"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1624
+        nome: IDS_Req_1624
         classe: BIMBR.Requisito.I.Elétrica.Interruptor
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -35165,7 +35152,7 @@ Ontologia:
           descrição: "Interruptor"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1625
+        nome: IDS_Req_1625
         classe: BIMBR.Requisito.I.Elétrica.Interruptor
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -35180,7 +35167,7 @@ Ontologia:
           descrição: "Interruptor"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1626
+        nome: IDS_Req_1626
         classe: BIMBR.Requisito.I.Elétrica.Quadro
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -35195,7 +35182,7 @@ Ontologia:
           descrição: "Quadro de distribuição"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1627
+        nome: IDS_Req_1627
         classe: BIMBR.Requisito.I.Elétrica.Quadro
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -35210,7 +35197,7 @@ Ontologia:
           descrição: "Quadro de distribuição"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1628
+        nome: IDS_Req_1628
         classe: BIMBR.Requisito.I.Elétrica.Quadro
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -35225,7 +35212,7 @@ Ontologia:
           descrição: "Quadro de distribuição"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1629
+        nome: IDS_Req_1629
         classe: BIMBR.Requisito.I.Elétrica.Quadro
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -35240,7 +35227,7 @@ Ontologia:
           descrição: "Quadro de distribuição"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1630
+        nome: IDS_Req_1630
         classe: BIMBR.Requisito.I.Elétrica.Quadro
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -35255,7 +35242,7 @@ Ontologia:
           descrição: "Quadro de distribuição"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1631
+        nome: IDS_Req_1631
         classe: BIMBR.Requisito.I.Elétrica.Quadro
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -35270,7 +35257,7 @@ Ontologia:
           descrição: "Quadro de distribuição"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1632
+        nome: IDS_Req_1632
         classe: BIMBR.Requisito.I.Elétrica.Quadro
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -35285,7 +35272,7 @@ Ontologia:
           descrição: "Quadro de distribuição"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1633
+        nome: IDS_Req_1633
         classe: BIMBR.Requisito.I.Elétrica.Quadro
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -35300,7 +35287,7 @@ Ontologia:
           descrição: "Quadro de distribuição"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1634
+        nome: IDS_Req_1634
         classe: BIMBR.Requisito.I.Elétrica.Quadro
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -35315,7 +35302,7 @@ Ontologia:
           descrição: "Quadro de distribuição"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1635
+        nome: IDS_Req_1635
         classe: BIMBR.Requisito.I.Elétrica.Quadro
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -35330,7 +35317,7 @@ Ontologia:
           descrição: "Quadro de distribuição"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1636
+        nome: IDS_Req_1636
         classe: BIMBR.Requisito.I.Elétrica.Quadro
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -35345,7 +35332,7 @@ Ontologia:
           descrição: "Quadro de distribuição"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1637
+        nome: IDS_Req_1637
         classe: BIMBR.Requisito.I.Elétrica.Quadro
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -35360,7 +35347,7 @@ Ontologia:
           descrição: "Quadro de distribuição"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1638
+        nome: IDS_Req_1638
         classe: BIMBR.Requisito.I.Elétrica.Quadro
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -35375,7 +35362,7 @@ Ontologia:
           descrição: "Quadro de distribuição"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1639
+        nome: IDS_Req_1639
         classe: BIMBR.Requisito.I.Elétrica.Quadro
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -35390,7 +35377,7 @@ Ontologia:
           descrição: "Quadro de distribuição"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1640
+        nome: IDS_Req_1640
         classe: BIMBR.Requisito.I.Elétrica.Quadro
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -35405,7 +35392,7 @@ Ontologia:
           descrição: "Quadro de distribuição"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1641
+        nome: IDS_Req_1641
         classe: BIMBR.Requisito.I.Elétrica.Quadro
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -35420,7 +35407,7 @@ Ontologia:
           descrição: "Quadro de distribuição"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1642
+        nome: IDS_Req_1642
         classe: BIMBR.Requisito.I.Elétrica.Quadro
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -35435,7 +35422,7 @@ Ontologia:
           descrição: "Quadro de distribuição"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1643
+        nome: IDS_Req_1643
         classe: BIMBR.Requisito.I.Elétrica.Quadro
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -35450,7 +35437,7 @@ Ontologia:
           descrição: "Quadro de distribuição"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1644
+        nome: IDS_Req_1644
         classe: BIMBR.Requisito.I.Elétrica.Quadro
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -35465,7 +35452,7 @@ Ontologia:
           descrição: "Quadro de distribuição"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1645
+        nome: IDS_Req_1645
         classe: BIMBR.Requisito.I.Elétrica.Quadro
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -35480,7 +35467,7 @@ Ontologia:
           descrição: "Quadro de distribuição"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1646
+        nome: IDS_Req_1646
         classe: BIMBR.Requisito.I.Elétrica.Quadro
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -35495,7 +35482,7 @@ Ontologia:
           descrição: "Quadro de distribuição"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1647
+        nome: IDS_Req_1647
         classe: BIMBR.Requisito.I.Elétrica.Quadro
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -35510,7 +35497,7 @@ Ontologia:
           descrição: "Quadro de distribuição"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1648
+        nome: IDS_Req_1648
         classe: BIMBR.Requisito.I.Elétrica.Quadro
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -35525,7 +35512,7 @@ Ontologia:
           descrição: "Quadro de distribuição"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1649
+        nome: IDS_Req_1649
         classe: BIMBR.Requisito.I.Elétrica.Quadro
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -35540,7 +35527,7 @@ Ontologia:
           descrição: "Quadro de distribuição"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1650
+        nome: IDS_Req_1650
         classe: BIMBR.Requisito.I.Elétrica.Quadro
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -35555,7 +35542,7 @@ Ontologia:
           descrição: "Quadro de distribuição"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1651
+        nome: IDS_Req_1651
         classe: BIMBR.Requisito.I.Elétrica.Quadro
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -35570,7 +35557,7 @@ Ontologia:
           descrição: "Quadro de distribuição"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1652
+        nome: IDS_Req_1652
         classe: BIMBR.Requisito.I.Elétrica.Quadro
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -35585,7 +35572,7 @@ Ontologia:
           descrição: "Quadro de distribuição"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1653
+        nome: IDS_Req_1653
         classe: BIMBR.Requisito.I.Elétrica.Quadro
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -35600,7 +35587,7 @@ Ontologia:
           descrição: "Quadro de distribuição"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1654
+        nome: IDS_Req_1654
         classe: BIMBR.Requisito.I.Elétrica.Quadro
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -35615,7 +35602,7 @@ Ontologia:
           descrição: "Quadro de distribuição"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1655
+        nome: IDS_Req_1655
         classe: BIMBR.Requisito.I.Elétrica.Quadro
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -35630,7 +35617,7 @@ Ontologia:
           descrição: "Quadro de distribuição"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1656
+        nome: IDS_Req_1656
         classe: BIMBR.Requisito.I.Elétrica.Quadro
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -35645,7 +35632,7 @@ Ontologia:
           descrição: "Quadro de distribuição"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1657
+        nome: IDS_Req_1657
         classe: BIMBR.Requisito.I.Elétrica.Quadro
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -35660,7 +35647,7 @@ Ontologia:
           descrição: "Quadro de distribuição"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1658
+        nome: IDS_Req_1658
         classe: BIMBR.Requisito.I.Elétrica.Quadro
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -35675,7 +35662,7 @@ Ontologia:
           descrição: "Quadro de distribuição"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1659
+        nome: IDS_Req_1659
         classe: BIMBR.Requisito.I.Elétrica.Quadro
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -35690,7 +35677,7 @@ Ontologia:
           descrição: "Quadro de distribuição"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1660
+        nome: IDS_Req_1660
         classe: BIMBR.Requisito.I.Elétrica.Quadro
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -35705,7 +35692,7 @@ Ontologia:
           descrição: "Quadro de distribuição"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1661
+        nome: IDS_Req_1661
         classe: BIMBR.Requisito.I.Elétrica.Quadro
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -35720,7 +35707,7 @@ Ontologia:
           descrição: "Quadro de distribuição"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1662
+        nome: IDS_Req_1662
         classe: BIMBR.Requisito.I.Elétrica.Quadro
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -35735,7 +35722,7 @@ Ontologia:
           descrição: "Quadro de distribuição"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1663
+        nome: IDS_Req_1663
         classe: BIMBR.Requisito.I.Elétrica.Quadro
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -35750,7 +35737,7 @@ Ontologia:
           descrição: "Quadro de distribuição"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1664
+        nome: IDS_Req_1664
         classe: BIMBR.Requisito.I.Elétrica.Quadro
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -35765,7 +35752,7 @@ Ontologia:
           descrição: "Quadro de distribuição"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1665
+        nome: IDS_Req_1665
         classe: BIMBR.Requisito.I.Elétrica.Quadro
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -35780,7 +35767,7 @@ Ontologia:
           descrição: "Quadro de distribuição"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1666
+        nome: IDS_Req_1666
         classe: BIMBR.Requisito.I.Elétrica.Quadro
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -35795,7 +35782,7 @@ Ontologia:
           descrição: "Quadro de distribuição"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1667
+        nome: IDS_Req_1667
         classe: BIMBR.Requisito.I.Elétrica.Quadro
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -35810,7 +35797,7 @@ Ontologia:
           descrição: "Quadro de distribuição"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1668
+        nome: IDS_Req_1668
         classe: BIMBR.Requisito.I.Elétrica.Quadro
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -35825,7 +35812,7 @@ Ontologia:
           descrição: "Quadro de distribuição"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1669
+        nome: IDS_Req_1669
         classe: BIMBR.Requisito.I.Elétrica.Quadro
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -35840,7 +35827,7 @@ Ontologia:
           descrição: "Quadro de distribuição"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1670
+        nome: IDS_Req_1670
         classe: BIMBR.Requisito.I.Elétrica.Quadro
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -35855,7 +35842,7 @@ Ontologia:
           descrição: "Quadro de distribuição"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1671
+        nome: IDS_Req_1671
         classe: BIMBR.Requisito.I.Elétrica.Quadro
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -35870,7 +35857,7 @@ Ontologia:
           descrição: "Quadro de distribuição"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1672
+        nome: IDS_Req_1672
         classe: BIMBR.Requisito.I.Elétrica.Quadro
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -35885,7 +35872,7 @@ Ontologia:
           descrição: "Quadro de distribuição"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1673
+        nome: IDS_Req_1673
         classe: BIMBR.Requisito.I.Elétrica.Quadro
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -35900,7 +35887,7 @@ Ontologia:
           descrição: "Quadro de distribuição"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1674
+        nome: IDS_Req_1674
         classe: BIMBR.Requisito.I.Elétrica.Quadro
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -35915,7 +35902,7 @@ Ontologia:
           descrição: "Quadro de distribuição"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1675
+        nome: IDS_Req_1675
         classe: BIMBR.Requisito.I.Elétrica.Quadro
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -35930,7 +35917,7 @@ Ontologia:
           descrição: "Quadro de distribuição"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1676
+        nome: IDS_Req_1676
         classe: BIMBR.Requisito.I.Elétrica.Quadro
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -35945,7 +35932,7 @@ Ontologia:
           descrição: "Quadro de distribuição"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1677
+        nome: IDS_Req_1677
         classe: BIMBR.Requisito.I.Elétrica.Quadro
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -35960,7 +35947,7 @@ Ontologia:
           descrição: "Quadro de distribuição"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1678
+        nome: IDS_Req_1678
         classe: BIMBR.Requisito.I.Elétrica.Quadro
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -35975,7 +35962,7 @@ Ontologia:
           descrição: "Quadro de distribuição"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1679
+        nome: IDS_Req_1679
         classe: BIMBR.Requisito.I.Elétrica.Quadro
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -35990,7 +35977,7 @@ Ontologia:
           descrição: "Quadro de distribuição"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1680
+        nome: IDS_Req_1680
         classe: BIMBR.Requisito.I.Elétrica.Quadro
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -36005,7 +35992,7 @@ Ontologia:
           descrição: "Quadro de distribuição"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1681
+        nome: IDS_Req_1681
         classe: BIMBR.Requisito.I.Elétrica.Quadro
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -36020,7 +36007,7 @@ Ontologia:
           descrição: "Quadro de distribuição"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1682
+        nome: IDS_Req_1682
         classe: BIMBR.Requisito.I.Elétrica.Quadro
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -36035,7 +36022,7 @@ Ontologia:
           descrição: "Quadro de distribuição"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1683
+        nome: IDS_Req_1683
         classe: BIMBR.Requisito.I.Elétrica.Quadro
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -36050,7 +36037,7 @@ Ontologia:
           descrição: "Quadro de distribuição"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1684
+        nome: IDS_Req_1684
         classe: BIMBR.Requisito.I.Elétrica.Tomada
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -36065,7 +36052,7 @@ Ontologia:
           descrição: "Tomada"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1685
+        nome: IDS_Req_1685
         classe: BIMBR.Requisito.I.Elétrica.Tomada
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -36080,7 +36067,7 @@ Ontologia:
           descrição: "Tomada"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1686
+        nome: IDS_Req_1686
         classe: BIMBR.Requisito.I.Elétrica.Tomada
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -36095,7 +36082,7 @@ Ontologia:
           descrição: "Tomada"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1687
+        nome: IDS_Req_1687
         classe: BIMBR.Requisito.I.Elétrica.Tomada
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -36110,7 +36097,7 @@ Ontologia:
           descrição: "Tomada"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1688
+        nome: IDS_Req_1688
         classe: BIMBR.Requisito.I.Elétrica.Tomada
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -36125,7 +36112,7 @@ Ontologia:
           descrição: "Tomada"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1689
+        nome: IDS_Req_1689
         classe: BIMBR.Requisito.I.Elétrica.Tomada
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -36140,7 +36127,7 @@ Ontologia:
           descrição: "Tomada"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1690
+        nome: IDS_Req_1690
         classe: BIMBR.Requisito.I.Elétrica.Tomada
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -36155,7 +36142,7 @@ Ontologia:
           descrição: "Tomada"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1691
+        nome: IDS_Req_1691
         classe: BIMBR.Requisito.I.Elétrica.Tomada
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -36170,7 +36157,7 @@ Ontologia:
           descrição: "Tomada"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1692
+        nome: IDS_Req_1692
         classe: BIMBR.Requisito.I.Elétrica.Tomada
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -36185,7 +36172,7 @@ Ontologia:
           descrição: "Tomada"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1693
+        nome: IDS_Req_1693
         classe: BIMBR.Requisito.I.Elétrica.Tomada
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -36200,7 +36187,7 @@ Ontologia:
           descrição: "Tomada"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1694
+        nome: IDS_Req_1694
         classe: BIMBR.Requisito.I.Elétrica.Tomada
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -36215,7 +36202,7 @@ Ontologia:
           descrição: "Tomada"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1695
+        nome: IDS_Req_1695
         classe: BIMBR.Requisito.I.Elétrica.Tomada
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -36230,7 +36217,7 @@ Ontologia:
           descrição: "Tomada"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1696
+        nome: IDS_Req_1696
         classe: BIMBR.Requisito.I.Elétrica.Tomada
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -36245,7 +36232,7 @@ Ontologia:
           descrição: "Tomada"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1697
+        nome: IDS_Req_1697
         classe: BIMBR.Requisito.I.Elétrica.Tomada
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -36260,7 +36247,7 @@ Ontologia:
           descrição: "Tomada"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1698
+        nome: IDS_Req_1698
         classe: BIMBR.Requisito.I.Elétrica.Tomada
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -36275,7 +36262,7 @@ Ontologia:
           descrição: "Tomada"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1699
+        nome: IDS_Req_1699
         classe: BIMBR.Requisito.I.Elétrica.Tomada
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -36290,7 +36277,7 @@ Ontologia:
           descrição: "Tomada"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1700
+        nome: IDS_Req_1700
         classe: BIMBR.Requisito.I.Elétrica.Tomada
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -36305,7 +36292,7 @@ Ontologia:
           descrição: "Tomada"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1701
+        nome: IDS_Req_1701
         classe: BIMBR.Requisito.I.Elétrica.Tomada
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -36320,7 +36307,7 @@ Ontologia:
           descrição: "Tomada"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1702
+        nome: IDS_Req_1702
         classe: BIMBR.Requisito.I.Elétrica.Tomada
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -36335,7 +36322,7 @@ Ontologia:
           descrição: "Tomada"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1703
+        nome: IDS_Req_1703
         classe: BIMBR.Requisito.I.Elétrica.Tomada
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -36350,7 +36337,7 @@ Ontologia:
           descrição: "Tomada"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1704
+        nome: IDS_Req_1704
         classe: BIMBR.Requisito.I.Elétrica.Tomada
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -36365,7 +36352,7 @@ Ontologia:
           descrição: "Tomada"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1705
+        nome: IDS_Req_1705
         classe: BIMBR.Requisito.I.Elétrica.Tomada
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -36380,7 +36367,7 @@ Ontologia:
           descrição: "Tomada"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1706
+        nome: IDS_Req_1706
         classe: BIMBR.Requisito.I.Elétrica.Tomada
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -36395,7 +36382,7 @@ Ontologia:
           descrição: "Tomada"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1707
+        nome: IDS_Req_1707
         classe: BIMBR.Requisito.I.Elétrica.Tomada
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -36410,7 +36397,7 @@ Ontologia:
           descrição: "Tomada"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1708
+        nome: IDS_Req_1708
         classe: BIMBR.Requisito.I.Elétrica.Tomada
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -36425,7 +36412,7 @@ Ontologia:
           descrição: "Tomada"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1709
+        nome: IDS_Req_1709
         classe: BIMBR.Requisito.I.Elétrica.Tomada
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -36440,7 +36427,7 @@ Ontologia:
           descrição: "Tomada"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1710
+        nome: IDS_Req_1710
         classe: BIMBR.Requisito.I.Elétrica.Tomada
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -36455,7 +36442,7 @@ Ontologia:
           descrição: "Tomada"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1711
+        nome: IDS_Req_1711
         classe: BIMBR.Requisito.I.Elétrica.Tomada
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -36470,7 +36457,7 @@ Ontologia:
           descrição: "Tomada"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1712
+        nome: IDS_Req_1712
         classe: BIMBR.Requisito.I.Elétrica.Tomada
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -36485,7 +36472,7 @@ Ontologia:
           descrição: "Tomada"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1713
+        nome: IDS_Req_1713
         classe: BIMBR.Requisito.I.Elétrica.Tomada
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -36500,7 +36487,7 @@ Ontologia:
           descrição: "Tomada"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1714
+        nome: IDS_Req_1714
         classe: BIMBR.Requisito.I.Elétrica.Tomada
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -36515,7 +36502,7 @@ Ontologia:
           descrição: "Tomada"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1715
+        nome: IDS_Req_1715
         classe: BIMBR.Requisito.I.Elétrica.Tomada
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -36530,7 +36517,7 @@ Ontologia:
           descrição: "Tomada"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1716
+        nome: IDS_Req_1716
         classe: BIMBR.Requisito.I.Elétrica.Tomada
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -36545,7 +36532,7 @@ Ontologia:
           descrição: "Tomada"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1717
+        nome: IDS_Req_1717
         classe: BIMBR.Requisito.I.Elétrica.Tomada
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -36560,7 +36547,7 @@ Ontologia:
           descrição: "Tomada"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1718
+        nome: IDS_Req_1718
         classe: BIMBR.Requisito.I.Elétrica.Tomada
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -36575,7 +36562,7 @@ Ontologia:
           descrição: "Tomada"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1719
+        nome: IDS_Req_1719
         classe: BIMBR.Requisito.I.Elétrica.Tomada
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -36590,7 +36577,7 @@ Ontologia:
           descrição: "Tomada"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1720
+        nome: IDS_Req_1720
         classe: BIMBR.Requisito.I.Elétrica.Tomada
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -36605,7 +36592,7 @@ Ontologia:
           descrição: "Tomada"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1721
+        nome: IDS_Req_1721
         classe: BIMBR.Requisito.I.Elétrica.Tomada
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -36620,7 +36607,7 @@ Ontologia:
           descrição: "Tomada"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1722
+        nome: IDS_Req_1722
         classe: BIMBR.Requisito.I.Elétrica.Tomada
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -36635,7 +36622,7 @@ Ontologia:
           descrição: "Tomada"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1723
+        nome: IDS_Req_1723
         classe: BIMBR.Requisito.I.Elétrica.Tomada
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -36650,7 +36637,7 @@ Ontologia:
           descrição: "Tomada"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1724
+        nome: IDS_Req_1724
         classe: BIMBR.Requisito.I.Elétrica.Tomada
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -36665,7 +36652,7 @@ Ontologia:
           descrição: "Tomada"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1725
+        nome: IDS_Req_1725
         classe: BIMBR.Requisito.I.Elétrica.Tomada
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -36680,7 +36667,7 @@ Ontologia:
           descrição: "Tomada"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1726
+        nome: IDS_Req_1726
         classe: BIMBR.Requisito.I.Elétrica.Tomada
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -36695,7 +36682,7 @@ Ontologia:
           descrição: "Tomada"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1727
+        nome: IDS_Req_1727
         classe: BIMBR.Requisito.I.Elétrica.Tomada
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -36710,7 +36697,7 @@ Ontologia:
           descrição: "Tomada"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1728
+        nome: IDS_Req_1728
         classe: BIMBR.Requisito.I.Elétrica.Tomada
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -36725,7 +36712,7 @@ Ontologia:
           descrição: "Tomada"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1729
+        nome: IDS_Req_1729
         classe: BIMBR.Requisito.I.Elétrica.Tomada
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -36740,7 +36727,7 @@ Ontologia:
           descrição: "Tomada"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1730
+        nome: IDS_Req_1730
         classe: BIMBR.Requisito.I.Elétrica.Tomada
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -36755,7 +36742,7 @@ Ontologia:
           descrição: "Tomada"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1731
+        nome: IDS_Req_1731
         classe: BIMBR.Requisito.I.Elétrica.Tomada
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -36770,7 +36757,7 @@ Ontologia:
           descrição: "Tomada"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1732
+        nome: IDS_Req_1732
         classe: BIMBR.Requisito.I.Elétrica.Tomada
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -36785,7 +36772,7 @@ Ontologia:
           descrição: "Tomada"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1733
+        nome: IDS_Req_1733
         classe: BIMBR.Requisito.I.Elétrica.Tomada
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -36800,7 +36787,7 @@ Ontologia:
           descrição: "Tomada"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1734
+        nome: IDS_Req_1734
         classe: BIMBR.Requisito.I.Elétrica.Tomada
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -36815,7 +36802,7 @@ Ontologia:
           descrição: "Tomada"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1735
+        nome: IDS_Req_1735
         classe: BIMBR.Requisito.I.Elétrica.Tomada
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -36830,7 +36817,7 @@ Ontologia:
           descrição: "Tomada"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1736
+        nome: IDS_Req_1736
         classe: BIMBR.Requisito.I.Elétrica.Tomada
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -36845,7 +36832,7 @@ Ontologia:
           descrição: "Tomada"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1737
+        nome: IDS_Req_1737
         classe: BIMBR.Requisito.I.Elétrica.Tomada
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -36860,7 +36847,7 @@ Ontologia:
           descrição: "Tomada"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1738
+        nome: IDS_Req_1738
         classe: BIMBR.Requisito.I.Luminotécnica
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -36875,7 +36862,7 @@ Ontologia:
           descrição: "Luminária"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1739
+        nome: IDS_Req_1739
         classe: BIMBR.Requisito.I.Equipamento.Sanitário
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -36890,7 +36877,7 @@ Ontologia:
           descrição: "Aparelho sanitário"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1740
+        nome: IDS_Req_1740
         classe: BIMBR.Requisito.I.Equipamento.Sanitário
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -36905,7 +36892,7 @@ Ontologia:
           descrição: "Aparelho sanitário"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1741
+        nome: IDS_Req_1741
         classe: BIMBR.Requisito.I.Equipamento.Sanitário
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -36920,7 +36907,7 @@ Ontologia:
           descrição: "Aparelho sanitário"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1742
+        nome: IDS_Req_1742
         classe: BIMBR.Requisito.I.Equipamento.Sanitário
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -36935,7 +36922,7 @@ Ontologia:
           descrição: "Aparelho sanitário"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1743
+        nome: IDS_Req_1743
         classe: BIMBR.Requisito.I.Equipamento.Sanitário
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -36950,7 +36937,7 @@ Ontologia:
           descrição: "Aparelho sanitário"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1744
+        nome: IDS_Req_1744
         classe: BIMBR.Requisito.I.Equipamento.Sanitário
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -36965,7 +36952,7 @@ Ontologia:
           descrição: "Aparelho sanitário"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1745
+        nome: IDS_Req_1745
         classe: BIMBR.Requisito.I.Equipamento.Sanitário
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -36980,7 +36967,7 @@ Ontologia:
           descrição: "Aparelho sanitário"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1746
+        nome: IDS_Req_1746
         classe: BIMBR.Requisito.I.Equipamento.Sanitário
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -36995,7 +36982,7 @@ Ontologia:
           descrição: "Aparelho sanitário"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1747
+        nome: IDS_Req_1747
         classe: BIMBR.Requisito.I.Equipamento.Sanitário
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -37010,7 +36997,7 @@ Ontologia:
           descrição: "Aparelho sanitário"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1748
+        nome: IDS_Req_1748
         classe: BIMBR.Requisito.I.Equipamento.Sanitário
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -37025,7 +37012,7 @@ Ontologia:
           descrição: "Aparelho sanitário"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1749
+        nome: IDS_Req_1749
         classe: BIMBR.Requisito.I.Equipamento.Sanitário
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -37040,7 +37027,7 @@ Ontologia:
           descrição: "Aparelho sanitário"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1750
+        nome: IDS_Req_1750
         classe: BIMBR.Requisito.I.Equipamento.Sanitário
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -37055,7 +37042,7 @@ Ontologia:
           descrição: "Aparelho sanitário"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1751
+        nome: IDS_Req_1751
         classe: BIMBR.Requisito.I.Equipamento.Sanitário
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -37070,7 +37057,7 @@ Ontologia:
           descrição: "Aparelho sanitário"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1752
+        nome: IDS_Req_1752
         classe: BIMBR.Requisito.I.Equipamento.Sanitário
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -37085,7 +37072,7 @@ Ontologia:
           descrição: "Aparelho sanitário"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1753
+        nome: IDS_Req_1753
         classe: BIMBR.Requisito.I.Equipamento.Sanitário
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -37100,7 +37087,7 @@ Ontologia:
           descrição: "Aparelho sanitário"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1754
+        nome: IDS_Req_1754
         classe: BIMBR.Requisito.I.Equipamento.Sanitário
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -37115,7 +37102,7 @@ Ontologia:
           descrição: "Aparelho sanitário"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1755
+        nome: IDS_Req_1755
         classe: BIMBR.Requisito.I.Equipamento.Sanitário
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -37130,7 +37117,7 @@ Ontologia:
           descrição: "Aparelho sanitário"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1756
+        nome: IDS_Req_1756
         classe: BIMBR.Requisito.I.Equipamento.Sanitário
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -37145,7 +37132,7 @@ Ontologia:
           descrição: "Aparelho sanitário"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1757
+        nome: IDS_Req_1757
         classe: BIMBR.Requisito.I.Equipamento.Sanitário
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -37160,7 +37147,7 @@ Ontologia:
           descrição: "Aparelho sanitário"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1758
+        nome: IDS_Req_1758
         classe: BIMBR.Requisito.I.Equipamento.Sanitário
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -37175,7 +37162,7 @@ Ontologia:
           descrição: "Aparelho sanitário"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1759
+        nome: IDS_Req_1759
         classe: BIMBR.Requisito.I.Equipamento.Sanitário
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -37190,7 +37177,7 @@ Ontologia:
           descrição: "Aparelho sanitário"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1760
+        nome: IDS_Req_1760
         classe: BIMBR.Requisito.I.Equipamento.Sanitário
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -37205,7 +37192,7 @@ Ontologia:
           descrição: "Aparelho sanitário"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1761
+        nome: IDS_Req_1761
         classe: BIMBR.Requisito.I.Equipamento.Sanitário
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -37220,7 +37207,7 @@ Ontologia:
           descrição: "Aparelho sanitário"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1762
+        nome: IDS_Req_1762
         classe: BIMBR.Requisito.I.Equipamento.Sanitário
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -37235,7 +37222,7 @@ Ontologia:
           descrição: "Aparelho sanitário"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1763
+        nome: IDS_Req_1763
         classe: BIMBR.Requisito.I.Equipamento.Sanitário
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -37250,7 +37237,7 @@ Ontologia:
           descrição: "Aparelho sanitário"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1764
+        nome: IDS_Req_1764
         classe: BIMBR.Requisito.I.Equipamento.Sanitário
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -37265,7 +37252,7 @@ Ontologia:
           descrição: "Aparelho sanitário"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1765
+        nome: IDS_Req_1765
         classe: BIMBR.Requisito.I.Equipamento.Sanitário
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -37280,7 +37267,7 @@ Ontologia:
           descrição: "Aparelho sanitário"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1766
+        nome: IDS_Req_1766
         classe: BIMBR.Requisito.I.Equipamento.Sanitário
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -37295,7 +37282,7 @@ Ontologia:
           descrição: "Aparelho sanitário"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1767
+        nome: IDS_Req_1767
         classe: BIMBR.Requisito.I.Equipamento.Sanitário
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -37310,7 +37297,7 @@ Ontologia:
           descrição: "Aparelho sanitário"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1768
+        nome: IDS_Req_1768
         classe: BIMBR.Requisito.I.Equipamento.Sanitário
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -37325,7 +37312,7 @@ Ontologia:
           descrição: "Aparelho sanitário"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1769
+        nome: IDS_Req_1769
         classe: BIMBR.Requisito.I.Equipamento.Sanitário
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -37340,7 +37327,7 @@ Ontologia:
           descrição: "Aparelho sanitário"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1770
+        nome: IDS_Req_1770
         classe: BIMBR.Requisito.I.Equipamento.Sanitário
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -37355,7 +37342,7 @@ Ontologia:
           descrição: "Aparelho sanitário"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1771
+        nome: IDS_Req_1771
         classe: BIMBR.Requisito.I.Equipamento.Sanitário
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -37370,7 +37357,7 @@ Ontologia:
           descrição: "Aparelho sanitário"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1772
+        nome: IDS_Req_1772
         classe: BIMBR.Requisito.I.Equipamento.Sanitário
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -37385,7 +37372,7 @@ Ontologia:
           descrição: "Aparelho sanitário"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1773
+        nome: IDS_Req_1773
         classe: BIMBR.Requisito.I.Equipamento.Sanitário
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -37400,7 +37387,7 @@ Ontologia:
           descrição: "Aparelho sanitário"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1774
+        nome: IDS_Req_1774
         classe: BIMBR.Requisito.I.Equipamento.Sanitário
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -37415,7 +37402,7 @@ Ontologia:
           descrição: "Aparelho sanitário"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1775
+        nome: IDS_Req_1775
         classe: BIMBR.Requisito.I.Equipamento.Sanitário
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -37430,7 +37417,7 @@ Ontologia:
           descrição: "Aparelho sanitário"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1776
+        nome: IDS_Req_1776
         classe: BIMBR.Requisito.I.Equipamento.Sanitário
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -37445,7 +37432,7 @@ Ontologia:
           descrição: "Aparelho sanitário"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1777
+        nome: IDS_Req_1777
         classe: BIMBR.Requisito.I.Equipamento.Sanitário
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -37460,7 +37447,7 @@ Ontologia:
           descrição: "Aparelho sanitário"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1778
+        nome: IDS_Req_1778
         classe: BIMBR.Requisito.I.Equipamento.Sanitário
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -37475,7 +37462,7 @@ Ontologia:
           descrição: "Aparelho sanitário"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1779
+        nome: IDS_Req_1779
         classe: BIMBR.Requisito.I.Equipamento.Sanitário
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -37490,7 +37477,7 @@ Ontologia:
           descrição: "Aparelho sanitário"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1780
+        nome: IDS_Req_1780
         classe: BIMBR.Requisito.I.Equipamento.Sanitário
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -37505,7 +37492,7 @@ Ontologia:
           descrição: "Aparelho sanitário"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1781
+        nome: IDS_Req_1781
         classe: BIMBR.Requisito.I.Equipamento.Sanitário
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -37520,7 +37507,7 @@ Ontologia:
           descrição: "Aparelho sanitário"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1782
+        nome: IDS_Req_1782
         classe: BIMBR.Requisito.I.Equipamento.Sanitário
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -37535,7 +37522,7 @@ Ontologia:
           descrição: "Aparelho sanitário"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1783
+        nome: IDS_Req_1783
         classe: BIMBR.Requisito.I.Equipamento.Sanitário
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -37550,7 +37537,7 @@ Ontologia:
           descrição: "Aparelho sanitário"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1784
+        nome: IDS_Req_1784
         classe: BIMBR.Requisito.I.Equipamento.Sanitário
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -37565,7 +37552,7 @@ Ontologia:
           descrição: "Aparelho sanitário"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1785
+        nome: IDS_Req_1785
         classe: BIMBR.Requisito.I.Equipamento.Sanitário
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -37580,7 +37567,7 @@ Ontologia:
           descrição: "Aparelho sanitário"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1786
+        nome: IDS_Req_1786
         classe: BIMBR.Requisito.I.Equipamento.Sanitário
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -37595,7 +37582,7 @@ Ontologia:
           descrição: "Aparelho sanitário"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1787
+        nome: IDS_Req_1787
         classe: BIMBR.Requisito.I.Equipamento.Sanitário
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -37610,7 +37597,7 @@ Ontologia:
           descrição: "Aparelho sanitário"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1788
+        nome: IDS_Req_1788
         classe: BIMBR.Requisito.I.Equipamento.Sanitário
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -37625,7 +37612,7 @@ Ontologia:
           descrição: "Aparelho sanitário"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1789
+        nome: IDS_Req_1789
         classe: BIMBR.Requisito.I.Equipamento.Sanitário
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -37640,7 +37627,7 @@ Ontologia:
           descrição: "Aparelho sanitário"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1790
+        nome: IDS_Req_1790
         classe: BIMBR.Requisito.I.Equipamento.Sanitário
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -37655,7 +37642,7 @@ Ontologia:
           descrição: "Aparelho sanitário"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1791
+        nome: IDS_Req_1791
         classe: BIMBR.Requisito.I.Esgotos.Caixa
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -37670,7 +37657,7 @@ Ontologia:
           descrição: "Caixa de inspeção ou gordura ou passagem"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1792
+        nome: IDS_Req_1792
         classe: BIMBR.Requisito.I.Esgotos.Caixa
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -37685,7 +37672,7 @@ Ontologia:
           descrição: "Caixa de inspeção ou gordura ou passagem"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1793
+        nome: IDS_Req_1793
         classe: BIMBR.Requisito.I.Esgotos.Caixa
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -37700,7 +37687,7 @@ Ontologia:
           descrição: "Caixa de inspeção ou gordura ou passagem"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1794
+        nome: IDS_Req_1794
         classe: BIMBR.Requisito.I.Esgotos.Caixa
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -37715,7 +37702,7 @@ Ontologia:
           descrição: "Caixa de inspeção ou gordura ou passagem"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1795
+        nome: IDS_Req_1795
         classe: BIMBR.Requisito.I.Esgotos.Caixa
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -37730,7 +37717,7 @@ Ontologia:
           descrição: "Caixa de inspeção ou gordura ou passagem"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1796
+        nome: IDS_Req_1796
         classe: BIMBR.Requisito.I.Esgotos.Caixa
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -37745,7 +37732,7 @@ Ontologia:
           descrição: "Caixa de inspeção ou gordura ou passagem"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1797
+        nome: IDS_Req_1797
         classe: BIMBR.Requisito.I.Esgotos.Caixa
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -37760,7 +37747,7 @@ Ontologia:
           descrição: "Caixa de inspeção ou gordura ou passagem"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1798
+        nome: IDS_Req_1798
         classe: BIMBR.Requisito.I.Esgotos.Caixa
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -37775,7 +37762,7 @@ Ontologia:
           descrição: "Caixa de inspeção ou gordura ou passagem"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1799
+        nome: IDS_Req_1799
         classe: BIMBR.Requisito.I.Esgotos.Caixa
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -37790,7 +37777,7 @@ Ontologia:
           descrição: "Caixa de inspeção ou gordura ou passagem"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1800
+        nome: IDS_Req_1800
         classe: BIMBR.Requisito.I.Esgotos.Caixa
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -37805,7 +37792,7 @@ Ontologia:
           descrição: "Caixa de inspeção ou gordura ou passagem"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1801
+        nome: IDS_Req_1801
         classe: BIMBR.Requisito.I.Esgotos.Caixa
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -37820,7 +37807,7 @@ Ontologia:
           descrição: "Caixa de inspeção ou gordura ou passagem"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1802
+        nome: IDS_Req_1802
         classe: BIMBR.Requisito.I.Esgotos.Caixa
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -37835,7 +37822,7 @@ Ontologia:
           descrição: "Caixa de inspeção ou gordura ou passagem"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1803
+        nome: IDS_Req_1803
         classe: BIMBR.Requisito.I.Esgotos.Caixa
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -37850,7 +37837,7 @@ Ontologia:
           descrição: "Caixa de inspeção ou gordura ou passagem"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1804
+        nome: IDS_Req_1804
         classe: BIMBR.Requisito.I.Esgotos.Caixa
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -37865,7 +37852,7 @@ Ontologia:
           descrição: "Caixa de inspeção ou gordura ou passagem"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1805
+        nome: IDS_Req_1805
         classe: BIMBR.Requisito.I.Esgotos.Caixa
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -37880,7 +37867,7 @@ Ontologia:
           descrição: "Caixa de inspeção ou gordura ou passagem"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1806
+        nome: IDS_Req_1806
         classe: BIMBR.Requisito.I.Esgotos.Caixa
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -37895,7 +37882,7 @@ Ontologia:
           descrição: "Caixa de inspeção ou gordura ou passagem"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1807
+        nome: IDS_Req_1807
         classe: BIMBR.Requisito.I.Esgotos.Caixa
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -37910,7 +37897,7 @@ Ontologia:
           descrição: "Caixa de inspeção ou gordura ou passagem"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1808
+        nome: IDS_Req_1808
         classe: BIMBR.Requisito.I.Esgotos.Caixa
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -37925,7 +37912,7 @@ Ontologia:
           descrição: "Caixa de inspeção ou gordura ou passagem"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1809
+        nome: IDS_Req_1809
         classe: BIMBR.Requisito.I.Esgotos.Caixa
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -37940,7 +37927,7 @@ Ontologia:
           descrição: "Caixa de inspeção ou gordura ou passagem"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1810
+        nome: IDS_Req_1810
         classe: BIMBR.Requisito.I.Esgotos.Caixa
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -37955,7 +37942,7 @@ Ontologia:
           descrição: "Caixa de inspeção ou gordura ou passagem"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1811
+        nome: IDS_Req_1811
         classe: BIMBR.Requisito.I.Esgotos.Caixa
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -37970,7 +37957,7 @@ Ontologia:
           descrição: "Caixa de inspeção ou gordura ou passagem"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1812
+        nome: IDS_Req_1812
         classe: BIMBR.Requisito.I.Esgotos.Caixa
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -37985,7 +37972,7 @@ Ontologia:
           descrição: "Caixa de inspeção ou gordura ou passagem"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1813
+        nome: IDS_Req_1813
         classe: BIMBR.Requisito.I.Esgotos.Caixa
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -38000,7 +37987,7 @@ Ontologia:
           descrição: "Caixa de inspeção ou gordura ou passagem"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1814
+        nome: IDS_Req_1814
         classe: BIMBR.Requisito.I.Esgotos.Caixa
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -38015,7 +38002,7 @@ Ontologia:
           descrição: "Caixa de inspeção ou gordura ou passagem"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1815
+        nome: IDS_Req_1815
         classe: BIMBR.Requisito.I.Esgotos.Caixa
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -38030,7 +38017,7 @@ Ontologia:
           descrição: "Caixa de inspeção ou gordura ou passagem"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1816
+        nome: IDS_Req_1816
         classe: BIMBR.Requisito.I.Esgotos.Caixa
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -38045,7 +38032,7 @@ Ontologia:
           descrição: "Caixa de inspeção ou gordura ou passagem"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1817
+        nome: IDS_Req_1817
         classe: BIMBR.Requisito.I.Esgotos.Caixa
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -38060,7 +38047,7 @@ Ontologia:
           descrição: "Caixa de inspeção ou gordura ou passagem"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1818
+        nome: IDS_Req_1818
         classe: BIMBR.Requisito.I.Esgotos.Caixa
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -38075,7 +38062,7 @@ Ontologia:
           descrição: "Caixa de inspeção ou gordura ou passagem"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1819
+        nome: IDS_Req_1819
         classe: BIMBR.Requisito.I.Esgotos.Caixa
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -38090,7 +38077,7 @@ Ontologia:
           descrição: "Caixa de inspeção ou gordura ou passagem"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1820
+        nome: IDS_Req_1820
         classe: BIMBR.Requisito.I.Esgotos.Caixa
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -38105,7 +38092,7 @@ Ontologia:
           descrição: "Caixa de inspeção ou gordura ou passagem"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1821
+        nome: IDS_Req_1821
         classe: BIMBR.Requisito.I.Esgotos.Caixa
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -38120,7 +38107,7 @@ Ontologia:
           descrição: "Caixa de inspeção ou gordura ou passagem"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1822
+        nome: IDS_Req_1822
         classe: BIMBR.Requisito.I.Esgotos.Caixa
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -38135,7 +38122,7 @@ Ontologia:
           descrição: "Caixa de inspeção ou gordura ou passagem"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1823
+        nome: IDS_Req_1823
         classe: BIMBR.Requisito.I.Esgotos.Caixa
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -38150,7 +38137,7 @@ Ontologia:
           descrição: "Caixa de inspeção ou gordura ou passagem"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1824
+        nome: IDS_Req_1824
         classe: BIMBR.Requisito.I.Esgotos.Caixa
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -38165,7 +38152,7 @@ Ontologia:
           descrição: "Caixa de inspeção ou gordura ou passagem"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1825
+        nome: IDS_Req_1825
         classe: BIMBR.Requisito.I.Esgotos.Caixa
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -38180,7 +38167,7 @@ Ontologia:
           descrição: "Caixa de inspeção ou gordura ou passagem"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1826
+        nome: IDS_Req_1826
         classe: BIMBR.Requisito.I.Esgotos.Caixa
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -38195,7 +38182,7 @@ Ontologia:
           descrição: "Caixa de inspeção ou gordura ou passagem"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1827
+        nome: IDS_Req_1827
         classe: BIMBR.Requisito.I.Esgotos.Caixa
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -38210,7 +38197,7 @@ Ontologia:
           descrição: "Caixa de inspeção ou gordura ou passagem"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1828
+        nome: IDS_Req_1828
         classe: BIMBR.Requisito.I.Esgotos.Caixa
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -38225,7 +38212,7 @@ Ontologia:
           descrição: "Caixa de inspeção ou gordura ou passagem"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1829
+        nome: IDS_Req_1829
         classe: BIMBR.Requisito.I.Esgotos.Caixa
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -38240,7 +38227,7 @@ Ontologia:
           descrição: "Caixa de inspeção ou gordura ou passagem"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1830
+        nome: IDS_Req_1830
         classe: BIMBR.Requisito.I.Esgotos.Caixa
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -38255,7 +38242,7 @@ Ontologia:
           descrição: "Caixa de inspeção ou gordura ou passagem"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1831
+        nome: IDS_Req_1831
         classe: BIMBR.Requisito.I.Esgotos.Caixa
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -38270,7 +38257,7 @@ Ontologia:
           descrição: "Caixa de inspeção ou gordura ou passagem"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1832
+        nome: IDS_Req_1832
         classe: BIMBR.Requisito.I.Esgotos.Caixa
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -38285,7 +38272,7 @@ Ontologia:
           descrição: "Caixa de inspeção ou gordura ou passagem"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1833
+        nome: IDS_Req_1833
         classe: BIMBR.Requisito.I.Esgotos.Caixa
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -38300,7 +38287,7 @@ Ontologia:
           descrição: "Caixa de inspeção ou gordura ou passagem"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1834
+        nome: IDS_Req_1834
         classe: BIMBR.Requisito.I.Esgotos.Caixa
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -38315,7 +38302,7 @@ Ontologia:
           descrição: "Caixa de inspeção ou gordura ou passagem"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1835
+        nome: IDS_Req_1835
         classe: BIMBR.Requisito.I.Esgotos.Caixa
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -38330,7 +38317,7 @@ Ontologia:
           descrição: "Caixa de inspeção ou gordura ou passagem"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1836
+        nome: IDS_Req_1836
         classe: BIMBR.Requisito.I.Esgotos.Caixa
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -38345,7 +38332,7 @@ Ontologia:
           descrição: "Caixa de inspeção ou gordura ou passagem"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1837
+        nome: IDS_Req_1837
         classe: BIMBR.Requisito.I.Esgotos.Caixa
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -38360,7 +38347,7 @@ Ontologia:
           descrição: "Caixa de inspeção ou gordura ou passagem"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1838
+        nome: IDS_Req_1838
         classe: BIMBR.Requisito.I.Esgotos.Caixa
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -38375,7 +38362,7 @@ Ontologia:
           descrição: "Caixa de inspeção ou gordura ou passagem"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1839
+        nome: IDS_Req_1839
         classe: BIMBR.Requisito.I.Esgotos.Caixa
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -38390,7 +38377,7 @@ Ontologia:
           descrição: "Caixa de inspeção ou gordura ou passagem"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1840
+        nome: IDS_Req_1840
         classe: BIMBR.Requisito.I.Esgotos.Caixa
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -38405,7 +38392,7 @@ Ontologia:
           descrição: "Caixa de inspeção ou gordura ou passagem"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1841
+        nome: IDS_Req_1841
         classe: BIMBR.Requisito.I.Esgotos.Caixa
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -38420,7 +38407,7 @@ Ontologia:
           descrição: "Caixa de inspeção ou gordura ou passagem"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1842
+        nome: IDS_Req_1842
         classe: BIMBR.Requisito.I.Esgotos.Caixa
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -38435,7 +38422,7 @@ Ontologia:
           descrição: "Caixa de inspeção ou gordura ou passagem"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1843
+        nome: IDS_Req_1843
         classe: BIMBR.Requisito.I.Esgotos.Tubo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -38450,7 +38437,7 @@ Ontologia:
           descrição: "Tubulação de esgoto ou pluvial"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1844
+        nome: IDS_Req_1844
         classe: BIMBR.Requisito.I.Esgotos.Tubo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -38465,7 +38452,7 @@ Ontologia:
           descrição: "Tubulação de esgoto ou pluvial"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1845
+        nome: IDS_Req_1845
         classe: BIMBR.Requisito.I.Esgotos.Tubo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -38480,7 +38467,7 @@ Ontologia:
           descrição: "Tubulação de esgoto ou pluvial"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1846
+        nome: IDS_Req_1846
         classe: BIMBR.Requisito.I.Esgotos.Tubo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -38495,7 +38482,7 @@ Ontologia:
           descrição: "Tubulação de esgoto ou pluvial"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1847
+        nome: IDS_Req_1847
         classe: BIMBR.Requisito.I.Esgotos.Tubo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -38510,7 +38497,7 @@ Ontologia:
           descrição: "Tubulação de esgoto ou pluvial"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1848
+        nome: IDS_Req_1848
         classe: BIMBR.Requisito.I.Esgotos.Tubo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -38525,7 +38512,7 @@ Ontologia:
           descrição: "Tubulação de esgoto ou pluvial"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1849
+        nome: IDS_Req_1849
         classe: BIMBR.Requisito.I.Esgotos.Tubo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -38540,7 +38527,7 @@ Ontologia:
           descrição: "Tubulação de esgoto ou pluvial"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1850
+        nome: IDS_Req_1850
         classe: BIMBR.Requisito.I.Esgotos.Tubo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -38555,7 +38542,7 @@ Ontologia:
           descrição: "Tubulação de esgoto ou pluvial"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1851
+        nome: IDS_Req_1851
         classe: BIMBR.Requisito.I.Esgotos.Tubo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -38570,7 +38557,7 @@ Ontologia:
           descrição: "Tubulação de esgoto ou pluvial"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1852
+        nome: IDS_Req_1852
         classe: BIMBR.Requisito.I.Esgotos.Tubo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -38585,7 +38572,7 @@ Ontologia:
           descrição: "Tubulação de esgoto ou pluvial"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1853
+        nome: IDS_Req_1853
         classe: BIMBR.Requisito.I.Esgotos.Tubo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -38600,7 +38587,7 @@ Ontologia:
           descrição: "Tubulação de esgoto ou pluvial"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1854
+        nome: IDS_Req_1854
         classe: BIMBR.Requisito.I.Esgotos.Tubo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -38615,7 +38602,7 @@ Ontologia:
           descrição: "Tubulação de esgoto ou pluvial"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1855
+        nome: IDS_Req_1855
         classe: BIMBR.Requisito.I.Esgotos.Tubo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -38630,7 +38617,7 @@ Ontologia:
           descrição: "Tubulação de esgoto ou pluvial"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1856
+        nome: IDS_Req_1856
         classe: BIMBR.Requisito.I.Esgotos.Tubo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -38645,7 +38632,7 @@ Ontologia:
           descrição: "Tubulação de esgoto ou pluvial"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1857
+        nome: IDS_Req_1857
         classe: BIMBR.Requisito.I.Esgotos.Tubo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -38660,7 +38647,7 @@ Ontologia:
           descrição: "Tubulação de esgoto ou pluvial"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1858
+        nome: IDS_Req_1858
         classe: BIMBR.Requisito.I.Esgotos.Tubo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -38675,7 +38662,7 @@ Ontologia:
           descrição: "Tubulação de esgoto ou pluvial"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1859
+        nome: IDS_Req_1859
         classe: BIMBR.Requisito.I.Esgotos.Tubo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -38690,7 +38677,7 @@ Ontologia:
           descrição: "Tubulação de esgoto ou pluvial"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1860
+        nome: IDS_Req_1860
         classe: BIMBR.Requisito.I.Esgotos.Tubo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -38705,7 +38692,7 @@ Ontologia:
           descrição: "Tubulação de esgoto ou pluvial"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1861
+        nome: IDS_Req_1861
         classe: BIMBR.Requisito.I.Esgotos.Tubo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -38720,7 +38707,7 @@ Ontologia:
           descrição: "Tubulação de esgoto ou pluvial"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1862
+        nome: IDS_Req_1862
         classe: BIMBR.Requisito.I.Esgotos.Tubo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -38735,7 +38722,7 @@ Ontologia:
           descrição: "Tubulação de esgoto ou pluvial"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1863
+        nome: IDS_Req_1863
         classe: BIMBR.Requisito.I.Esgotos.Tubo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -38750,7 +38737,7 @@ Ontologia:
           descrição: "Tubulação de esgoto ou pluvial"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1864
+        nome: IDS_Req_1864
         classe: BIMBR.Requisito.I.Esgotos.Tubo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -38765,7 +38752,7 @@ Ontologia:
           descrição: "Tubulação de esgoto ou pluvial"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1865
+        nome: IDS_Req_1865
         classe: BIMBR.Requisito.I.Esgotos.Tubo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -38780,7 +38767,7 @@ Ontologia:
           descrição: "Tubulação de esgoto ou pluvial"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1866
+        nome: IDS_Req_1866
         classe: BIMBR.Requisito.I.Esgotos.Tubo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -38795,7 +38782,7 @@ Ontologia:
           descrição: "Tubulação de esgoto ou pluvial"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1867
+        nome: IDS_Req_1867
         classe: BIMBR.Requisito.I.Esgotos.Tubo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -38810,7 +38797,7 @@ Ontologia:
           descrição: "Tubulação de esgoto ou pluvial"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1868
+        nome: IDS_Req_1868
         classe: BIMBR.Requisito.I.Esgotos.Tubo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -38825,7 +38812,7 @@ Ontologia:
           descrição: "Tubulação de esgoto ou pluvial"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1869
+        nome: IDS_Req_1869
         classe: BIMBR.Requisito.I.Esgotos.Tubo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -38840,7 +38827,7 @@ Ontologia:
           descrição: "Tubulação de esgoto ou pluvial"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1870
+        nome: IDS_Req_1870
         classe: BIMBR.Requisito.I.Esgotos.Tubo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -38855,7 +38842,7 @@ Ontologia:
           descrição: "Tubulação de esgoto ou pluvial"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1871
+        nome: IDS_Req_1871
         classe: BIMBR.Requisito.I.Esgotos.Tubo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -38870,7 +38857,7 @@ Ontologia:
           descrição: "Tubulação de esgoto ou pluvial"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1872
+        nome: IDS_Req_1872
         classe: BIMBR.Requisito.I.Esgotos.Tubo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -38885,7 +38872,7 @@ Ontologia:
           descrição: "Tubulação de esgoto ou pluvial"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1873
+        nome: IDS_Req_1873
         classe: BIMBR.Requisito.I.Esgotos.Tubo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -38900,7 +38887,7 @@ Ontologia:
           descrição: "Tubulação de esgoto ou pluvial"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1874
+        nome: IDS_Req_1874
         classe: BIMBR.Requisito.I.Esgotos.Tubo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -38915,7 +38902,7 @@ Ontologia:
           descrição: "Tubulação de esgoto ou pluvial"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1875
+        nome: IDS_Req_1875
         classe: BIMBR.Requisito.I.Esgotos.Tubo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -38930,7 +38917,7 @@ Ontologia:
           descrição: "Tubulação de esgoto ou pluvial"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1876
+        nome: IDS_Req_1876
         classe: BIMBR.Requisito.I.Esgotos.Tubo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -38945,7 +38932,7 @@ Ontologia:
           descrição: "Tubulação de esgoto ou pluvial"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1877
+        nome: IDS_Req_1877
         classe: BIMBR.Requisito.I.Esgotos.Tubo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -38960,7 +38947,7 @@ Ontologia:
           descrição: "Tubulação de esgoto ou pluvial"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1878
+        nome: IDS_Req_1878
         classe: BIMBR.Requisito.I.Esgotos.Tubo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -38975,7 +38962,7 @@ Ontologia:
           descrição: "Tubulação de esgoto ou pluvial"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1879
+        nome: IDS_Req_1879
         classe: BIMBR.Requisito.I.Esgotos.Tubo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -38990,7 +38977,7 @@ Ontologia:
           descrição: "Tubulação de esgoto ou pluvial"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1880
+        nome: IDS_Req_1880
         classe: BIMBR.Requisito.I.Esgotos.Tubo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -39005,7 +38992,7 @@ Ontologia:
           descrição: "Tubulação de esgoto ou pluvial"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1881
+        nome: IDS_Req_1881
         classe: BIMBR.Requisito.I.Esgotos.Tubo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -39020,7 +39007,7 @@ Ontologia:
           descrição: "Tubulação de esgoto ou pluvial"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1882
+        nome: IDS_Req_1882
         classe: BIMBR.Requisito.I.Esgotos.Tubo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -39035,7 +39022,7 @@ Ontologia:
           descrição: "Tubulação de esgoto ou pluvial"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1883
+        nome: IDS_Req_1883
         classe: BIMBR.Requisito.I.Esgotos.Tubo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -39050,7 +39037,7 @@ Ontologia:
           descrição: "Tubulação de esgoto ou pluvial"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1884
+        nome: IDS_Req_1884
         classe: BIMBR.Requisito.I.Esgotos.Tubo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -39065,7 +39052,7 @@ Ontologia:
           descrição: "Tubulação de esgoto ou pluvial"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1885
+        nome: IDS_Req_1885
         classe: BIMBR.Requisito.I.Esgotos.Tubo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -39080,7 +39067,7 @@ Ontologia:
           descrição: "Tubulação de esgoto ou pluvial"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1886
+        nome: IDS_Req_1886
         classe: BIMBR.Requisito.I.Esgotos.Tubo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -39095,7 +39082,7 @@ Ontologia:
           descrição: "Tubulação de esgoto ou pluvial"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1887
+        nome: IDS_Req_1887
         classe: BIMBR.Requisito.I.Esgotos.Tubo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -39110,7 +39097,7 @@ Ontologia:
           descrição: "Tubulação de esgoto ou pluvial"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1888
+        nome: IDS_Req_1888
         classe: BIMBR.Requisito.I.Esgotos.Tubo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -39125,7 +39112,7 @@ Ontologia:
           descrição: "Tubulação de esgoto ou pluvial"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1889
+        nome: IDS_Req_1889
         classe: BIMBR.Requisito.I.Esgotos.Tubo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -39140,7 +39127,7 @@ Ontologia:
           descrição: "Tubulação de esgoto ou pluvial"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1890
+        nome: IDS_Req_1890
         classe: BIMBR.Requisito.I.Esgotos.Tubo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -39155,7 +39142,7 @@ Ontologia:
           descrição: "Tubulação de esgoto ou pluvial"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1891
+        nome: IDS_Req_1891
         classe: BIMBR.Requisito.I.Esgotos.Tubo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -39170,7 +39157,7 @@ Ontologia:
           descrição: "Tubulação de esgoto ou pluvial"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1892
+        nome: IDS_Req_1892
         classe: BIMBR.Requisito.I.Esgotos.Tubo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -39185,7 +39172,7 @@ Ontologia:
           descrição: "Tubulação de esgoto ou pluvial"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1893
+        nome: IDS_Req_1893
         classe: BIMBR.Requisito.I.Esgotos.Tubo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -39200,7 +39187,7 @@ Ontologia:
           descrição: "Tubulação de esgoto ou pluvial"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1894
+        nome: IDS_Req_1894
         classe: BIMBR.Requisito.I.Esgotos.Tubo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -39215,7 +39202,7 @@ Ontologia:
           descrição: "Tubulação de esgoto ou pluvial"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1895
+        nome: IDS_Req_1895
         classe: BIMBR.Requisito.I.Esgotos.Tubo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -39230,7 +39217,7 @@ Ontologia:
           descrição: "Tubulação de esgoto ou pluvial"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1896
+        nome: IDS_Req_1896
         classe: BIMBR.Requisito.I.Esgotos.Tubo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -39245,7 +39232,7 @@ Ontologia:
           descrição: "Tubulação de esgoto ou pluvial"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1897
+        nome: IDS_Req_1897
         classe: BIMBR.Requisito.I.Esgotos.Tubo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -39260,7 +39247,7 @@ Ontologia:
           descrição: "Tubulação de esgoto ou pluvial"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1898
+        nome: IDS_Req_1898
         classe: BIMBR.Requisito.I.Esgotos.Tubo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -39275,7 +39262,7 @@ Ontologia:
           descrição: "Tubulação de esgoto ou pluvial"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1899
+        nome: IDS_Req_1899
         classe: BIMBR.Requisito.I.Esgotos.Tubo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -39290,7 +39277,7 @@ Ontologia:
           descrição: "Tubulação de esgoto ou pluvial"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1900
+        nome: IDS_Req_1900
         classe: BIMBR.Requisito.I.Esgotos.Tubo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -39305,7 +39292,7 @@ Ontologia:
           descrição: "Tubulação de esgoto ou pluvial"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1901
+        nome: IDS_Req_1901
         classe: BIMBR.Requisito.I.Esgotos.Tubo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -39320,7 +39307,7 @@ Ontologia:
           descrição: "Tubulação de esgoto ou pluvial"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1902
+        nome: IDS_Req_1902
         classe: BIMBR.Requisito.I.Esgotos.Tubo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -39335,7 +39322,7 @@ Ontologia:
           descrição: "Tubulação de esgoto ou pluvial"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1903
+        nome: IDS_Req_1903
         classe: BIMBR.Requisito.I.Hidráulica.Conexão
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -39350,7 +39337,7 @@ Ontologia:
           descrição: "Conexão hidráulica"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1904
+        nome: IDS_Req_1904
         classe: BIMBR.Requisito.I.Hidráulica.Conexão
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -39365,7 +39352,7 @@ Ontologia:
           descrição: "Conexão hidráulica"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1905
+        nome: IDS_Req_1905
         classe: BIMBR.Requisito.I.Hidráulica.Conexão
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -39380,7 +39367,7 @@ Ontologia:
           descrição: "Conexão hidráulica"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1906
+        nome: IDS_Req_1906
         classe: BIMBR.Requisito.I.Hidráulica.Conexão
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -39395,7 +39382,7 @@ Ontologia:
           descrição: "Conexão hidráulica"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1907
+        nome: IDS_Req_1907
         classe: BIMBR.Requisito.I.Hidráulica.Conexão
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -39410,7 +39397,7 @@ Ontologia:
           descrição: "Conexão hidráulica"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1908
+        nome: IDS_Req_1908
         classe: BIMBR.Requisito.I.Hidráulica.Conexão
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -39425,7 +39412,7 @@ Ontologia:
           descrição: "Conexão hidráulica"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1909
+        nome: IDS_Req_1909
         classe: BIMBR.Requisito.I.Hidráulica.Conexão
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -39440,7 +39427,7 @@ Ontologia:
           descrição: "Conexão hidráulica"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1910
+        nome: IDS_Req_1910
         classe: BIMBR.Requisito.I.Hidráulica.Conexão
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -39455,7 +39442,7 @@ Ontologia:
           descrição: "Conexão hidráulica"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1911
+        nome: IDS_Req_1911
         classe: BIMBR.Requisito.I.Hidráulica.Conexão
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -39470,7 +39457,7 @@ Ontologia:
           descrição: "Conexão hidráulica"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1912
+        nome: IDS_Req_1912
         classe: BIMBR.Requisito.I.Hidráulica.Conexão
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -39485,7 +39472,7 @@ Ontologia:
           descrição: "Conexão hidráulica"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1913
+        nome: IDS_Req_1913
         classe: BIMBR.Requisito.I.Hidráulica.Conexão
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -39500,7 +39487,7 @@ Ontologia:
           descrição: "Conexão hidráulica"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1914
+        nome: IDS_Req_1914
         classe: BIMBR.Requisito.I.Hidráulica.Conexão
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -39515,7 +39502,7 @@ Ontologia:
           descrição: "Conexão hidráulica"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1915
+        nome: IDS_Req_1915
         classe: BIMBR.Requisito.I.Hidráulica.Conexão
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -39530,7 +39517,7 @@ Ontologia:
           descrição: "Conexão hidráulica"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1916
+        nome: IDS_Req_1916
         classe: BIMBR.Requisito.I.Hidráulica.Conexão
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -39545,7 +39532,7 @@ Ontologia:
           descrição: "Conexão hidráulica"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1917
+        nome: IDS_Req_1917
         classe: BIMBR.Requisito.I.Hidráulica.Conexão
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -39560,7 +39547,7 @@ Ontologia:
           descrição: "Conexão hidráulica"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1918
+        nome: IDS_Req_1918
         classe: BIMBR.Requisito.I.Hidráulica.Conexão
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -39575,7 +39562,7 @@ Ontologia:
           descrição: "Conexão hidráulica"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1919
+        nome: IDS_Req_1919
         classe: BIMBR.Requisito.I.Hidráulica.Conexão
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -39590,7 +39577,7 @@ Ontologia:
           descrição: "Conexão hidráulica"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1920
+        nome: IDS_Req_1920
         classe: BIMBR.Requisito.I.Hidráulica.Conexão
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -39605,7 +39592,7 @@ Ontologia:
           descrição: "Conexão hidráulica"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1921
+        nome: IDS_Req_1921
         classe: BIMBR.Requisito.I.Hidráulica.Conexão
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -39620,7 +39607,7 @@ Ontologia:
           descrição: "Conexão hidráulica"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1922
+        nome: IDS_Req_1922
         classe: BIMBR.Requisito.I.Hidráulica.Conexão
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -39635,7 +39622,7 @@ Ontologia:
           descrição: "Conexão hidráulica"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1923
+        nome: IDS_Req_1923
         classe: BIMBR.Requisito.I.Hidráulica.Conexão
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -39650,7 +39637,7 @@ Ontologia:
           descrição: "Conexão hidráulica"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1924
+        nome: IDS_Req_1924
         classe: BIMBR.Requisito.I.Hidráulica.Conexão
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -39665,7 +39652,7 @@ Ontologia:
           descrição: "Conexão hidráulica"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1925
+        nome: IDS_Req_1925
         classe: BIMBR.Requisito.I.Hidráulica.Conexão
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -39680,7 +39667,7 @@ Ontologia:
           descrição: "Conexão hidráulica"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1926
+        nome: IDS_Req_1926
         classe: BIMBR.Requisito.I.Hidráulica.Conexão
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -39695,7 +39682,7 @@ Ontologia:
           descrição: "Conexão hidráulica"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1927
+        nome: IDS_Req_1927
         classe: BIMBR.Requisito.I.Hidráulica.Conexão
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -39710,7 +39697,7 @@ Ontologia:
           descrição: "Conexão hidráulica"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1928
+        nome: IDS_Req_1928
         classe: BIMBR.Requisito.I.Hidráulica.Conexão
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -39725,7 +39712,7 @@ Ontologia:
           descrição: "Conexão hidráulica"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1929
+        nome: IDS_Req_1929
         classe: BIMBR.Requisito.I.Hidráulica.Conexão
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -39740,7 +39727,7 @@ Ontologia:
           descrição: "Conexão hidráulica"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1930
+        nome: IDS_Req_1930
         classe: BIMBR.Requisito.I.Hidráulica.Conexão
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -39755,7 +39742,7 @@ Ontologia:
           descrição: "Conexão hidráulica"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1931
+        nome: IDS_Req_1931
         classe: BIMBR.Requisito.I.Hidráulica.Conexão
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -39770,7 +39757,7 @@ Ontologia:
           descrição: "Conexão hidráulica"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1932
+        nome: IDS_Req_1932
         classe: BIMBR.Requisito.I.Hidráulica.Conexão
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -39785,7 +39772,7 @@ Ontologia:
           descrição: "Conexão hidráulica"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1933
+        nome: IDS_Req_1933
         classe: BIMBR.Requisito.I.Hidráulica.Conexão
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -39800,7 +39787,7 @@ Ontologia:
           descrição: "Conexão hidráulica"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1934
+        nome: IDS_Req_1934
         classe: BIMBR.Requisito.I.Hidráulica.Conexão
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -39815,7 +39802,7 @@ Ontologia:
           descrição: "Conexão hidráulica"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1935
+        nome: IDS_Req_1935
         classe: BIMBR.Requisito.I.Hidráulica.Conexão
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -39830,7 +39817,7 @@ Ontologia:
           descrição: "Conexão hidráulica"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1936
+        nome: IDS_Req_1936
         classe: BIMBR.Requisito.I.Hidráulica.Conexão
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -39845,7 +39832,7 @@ Ontologia:
           descrição: "Conexão hidráulica"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1937
+        nome: IDS_Req_1937
         classe: BIMBR.Requisito.I.Hidráulica.Conexão
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -39860,7 +39847,7 @@ Ontologia:
           descrição: "Conexão hidráulica"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1938
+        nome: IDS_Req_1938
         classe: BIMBR.Requisito.I.Hidráulica.Conexão
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -39875,7 +39862,7 @@ Ontologia:
           descrição: "Conexão hidráulica"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1939
+        nome: IDS_Req_1939
         classe: BIMBR.Requisito.I.Hidráulica.Conexão
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -39890,7 +39877,7 @@ Ontologia:
           descrição: "Conexão hidráulica"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1940
+        nome: IDS_Req_1940
         classe: BIMBR.Requisito.I.Hidráulica.Conexão
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -39905,7 +39892,7 @@ Ontologia:
           descrição: "Conexão hidráulica"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1941
+        nome: IDS_Req_1941
         classe: BIMBR.Requisito.I.Hidráulica.Conexão
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -39920,7 +39907,7 @@ Ontologia:
           descrição: "Conexão hidráulica"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1942
+        nome: IDS_Req_1942
         classe: BIMBR.Requisito.I.Hidráulica.Conexão
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -39935,7 +39922,7 @@ Ontologia:
           descrição: "Conexão hidráulica"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1943
+        nome: IDS_Req_1943
         classe: BIMBR.Requisito.I.Hidráulica.Conexão
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -39950,7 +39937,7 @@ Ontologia:
           descrição: "Conexão hidráulica"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1944
+        nome: IDS_Req_1944
         classe: BIMBR.Requisito.I.Hidráulica.Conexão
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -39965,7 +39952,7 @@ Ontologia:
           descrição: "Conexão hidráulica"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1945
+        nome: IDS_Req_1945
         classe: BIMBR.Requisito.I.Hidráulica.Conexão
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -39980,7 +39967,7 @@ Ontologia:
           descrição: "Conexão hidráulica"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1946
+        nome: IDS_Req_1946
         classe: BIMBR.Requisito.I.Hidráulica.Conexão
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -39995,7 +39982,7 @@ Ontologia:
           descrição: "Conexão hidráulica"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1947
+        nome: IDS_Req_1947
         classe: BIMBR.Requisito.I.Hidráulica.Conexão
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -40010,7 +39997,7 @@ Ontologia:
           descrição: "Conexão hidráulica"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1948
+        nome: IDS_Req_1948
         classe: BIMBR.Requisito.I.Hidráulica.Conexão
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -40025,7 +40012,7 @@ Ontologia:
           descrição: "Conexão hidráulica"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1949
+        nome: IDS_Req_1949
         classe: BIMBR.Requisito.I.Hidráulica.Conexão
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -40040,7 +40027,7 @@ Ontologia:
           descrição: "Conexão hidráulica"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1950
+        nome: IDS_Req_1950
         classe: BIMBR.Requisito.I.Hidráulica.Conexão
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -40055,7 +40042,7 @@ Ontologia:
           descrição: "Conexão hidráulica"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1951
+        nome: IDS_Req_1951
         classe: BIMBR.Requisito.I.Hidráulica.Conexão
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -40070,7 +40057,7 @@ Ontologia:
           descrição: "Conexão hidráulica"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1952
+        nome: IDS_Req_1952
         classe: BIMBR.Requisito.I.Hidráulica.Conexão
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -40085,7 +40072,7 @@ Ontologia:
           descrição: "Conexão hidráulica"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1953
+        nome: IDS_Req_1953
         classe: BIMBR.Requisito.I.Hidráulica.Conexão
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -40100,7 +40087,7 @@ Ontologia:
           descrição: "Conexão hidráulica"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1954
+        nome: IDS_Req_1954
         classe: BIMBR.Requisito.I.Hidráulica.Registro
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -40115,7 +40102,7 @@ Ontologia:
           descrição: "Registro ou válvula"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1955
+        nome: IDS_Req_1955
         classe: BIMBR.Requisito.I.Hidráulica.Registro
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -40130,7 +40117,7 @@ Ontologia:
           descrição: "Registro ou válvula"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1956
+        nome: IDS_Req_1956
         classe: BIMBR.Requisito.I.Hidráulica.Registro
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -40145,7 +40132,7 @@ Ontologia:
           descrição: "Registro ou válvula"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1957
+        nome: IDS_Req_1957
         classe: BIMBR.Requisito.I.Hidráulica.Registro
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -40160,7 +40147,7 @@ Ontologia:
           descrição: "Registro ou válvula"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1958
+        nome: IDS_Req_1958
         classe: BIMBR.Requisito.I.Hidráulica.Registro
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -40175,7 +40162,7 @@ Ontologia:
           descrição: "Registro ou válvula"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1959
+        nome: IDS_Req_1959
         classe: BIMBR.Requisito.I.Hidráulica.Registro
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -40190,7 +40177,7 @@ Ontologia:
           descrição: "Registro ou válvula"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1960
+        nome: IDS_Req_1960
         classe: BIMBR.Requisito.I.Hidráulica.Registro
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -40205,7 +40192,7 @@ Ontologia:
           descrição: "Registro ou válvula"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1961
+        nome: IDS_Req_1961
         classe: BIMBR.Requisito.I.Hidráulica.Registro
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -40220,7 +40207,7 @@ Ontologia:
           descrição: "Registro ou válvula"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1962
+        nome: IDS_Req_1962
         classe: BIMBR.Requisito.I.Hidráulica.Registro
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -40235,7 +40222,7 @@ Ontologia:
           descrição: "Registro ou válvula"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1963
+        nome: IDS_Req_1963
         classe: BIMBR.Requisito.I.Hidráulica.Registro
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -40250,7 +40237,7 @@ Ontologia:
           descrição: "Registro ou válvula"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1964
+        nome: IDS_Req_1964
         classe: BIMBR.Requisito.I.Hidráulica.Registro
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -40265,7 +40252,7 @@ Ontologia:
           descrição: "Registro ou válvula"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1965
+        nome: IDS_Req_1965
         classe: BIMBR.Requisito.I.Hidráulica.Registro
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -40280,7 +40267,7 @@ Ontologia:
           descrição: "Registro ou válvula"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1966
+        nome: IDS_Req_1966
         classe: BIMBR.Requisito.I.Hidráulica.Registro
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -40295,7 +40282,7 @@ Ontologia:
           descrição: "Registro ou válvula"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1967
+        nome: IDS_Req_1967
         classe: BIMBR.Requisito.I.Hidráulica.Registro
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -40310,7 +40297,7 @@ Ontologia:
           descrição: "Registro ou válvula"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1968
+        nome: IDS_Req_1968
         classe: BIMBR.Requisito.I.Hidráulica.Registro
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -40325,7 +40312,7 @@ Ontologia:
           descrição: "Registro ou válvula"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1969
+        nome: IDS_Req_1969
         classe: BIMBR.Requisito.I.Hidráulica.Registro
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -40340,7 +40327,7 @@ Ontologia:
           descrição: "Registro ou válvula"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1970
+        nome: IDS_Req_1970
         classe: BIMBR.Requisito.I.Hidráulica.Registro
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -40355,7 +40342,7 @@ Ontologia:
           descrição: "Registro ou válvula"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1971
+        nome: IDS_Req_1971
         classe: BIMBR.Requisito.I.Hidráulica.Registro
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -40370,7 +40357,7 @@ Ontologia:
           descrição: "Registro ou válvula"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1972
+        nome: IDS_Req_1972
         classe: BIMBR.Requisito.I.Hidráulica.Registro
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -40385,7 +40372,7 @@ Ontologia:
           descrição: "Registro ou válvula"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1973
+        nome: IDS_Req_1973
         classe: BIMBR.Requisito.I.Hidráulica.Registro
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -40400,7 +40387,7 @@ Ontologia:
           descrição: "Registro ou válvula"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1974
+        nome: IDS_Req_1974
         classe: BIMBR.Requisito.I.Hidráulica.Registro
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -40415,7 +40402,7 @@ Ontologia:
           descrição: "Registro ou válvula"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1975
+        nome: IDS_Req_1975
         classe: BIMBR.Requisito.I.Hidráulica.Registro
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -40430,7 +40417,7 @@ Ontologia:
           descrição: "Registro ou válvula"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1976
+        nome: IDS_Req_1976
         classe: BIMBR.Requisito.I.Hidráulica.Registro
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -40445,7 +40432,7 @@ Ontologia:
           descrição: "Registro ou válvula"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1977
+        nome: IDS_Req_1977
         classe: BIMBR.Requisito.I.Hidráulica.Registro
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -40460,7 +40447,7 @@ Ontologia:
           descrição: "Registro ou válvula"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1978
+        nome: IDS_Req_1978
         classe: BIMBR.Requisito.I.Hidráulica.Registro
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -40475,7 +40462,7 @@ Ontologia:
           descrição: "Registro ou válvula"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1979
+        nome: IDS_Req_1979
         classe: BIMBR.Requisito.I.Hidráulica.Registro
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -40490,7 +40477,7 @@ Ontologia:
           descrição: "Registro ou válvula"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1980
+        nome: IDS_Req_1980
         classe: BIMBR.Requisito.I.Hidráulica.Registro
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -40505,7 +40492,7 @@ Ontologia:
           descrição: "Registro ou válvula"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1981
+        nome: IDS_Req_1981
         classe: BIMBR.Requisito.I.Hidráulica.Registro
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -40520,7 +40507,7 @@ Ontologia:
           descrição: "Registro ou válvula"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1982
+        nome: IDS_Req_1982
         classe: BIMBR.Requisito.I.Hidráulica.Registro
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -40535,7 +40522,7 @@ Ontologia:
           descrição: "Registro ou válvula"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1983
+        nome: IDS_Req_1983
         classe: BIMBR.Requisito.I.Hidráulica.Registro
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -40550,7 +40537,7 @@ Ontologia:
           descrição: "Registro ou válvula"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1984
+        nome: IDS_Req_1984
         classe: BIMBR.Requisito.I.Hidráulica.Registro
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -40565,7 +40552,7 @@ Ontologia:
           descrição: "Registro ou válvula"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1985
+        nome: IDS_Req_1985
         classe: BIMBR.Requisito.I.Hidráulica.Registro
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -40580,7 +40567,7 @@ Ontologia:
           descrição: "Registro ou válvula"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1986
+        nome: IDS_Req_1986
         classe: BIMBR.Requisito.I.Hidráulica.Registro
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -40595,7 +40582,7 @@ Ontologia:
           descrição: "Registro ou válvula"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1987
+        nome: IDS_Req_1987
         classe: BIMBR.Requisito.I.Hidráulica.Registro
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -40610,7 +40597,7 @@ Ontologia:
           descrição: "Registro ou válvula"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1988
+        nome: IDS_Req_1988
         classe: BIMBR.Requisito.I.Hidráulica.Registro
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -40625,7 +40612,7 @@ Ontologia:
           descrição: "Registro ou válvula"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1989
+        nome: IDS_Req_1989
         classe: BIMBR.Requisito.I.Hidráulica.Registro
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -40640,7 +40627,7 @@ Ontologia:
           descrição: "Registro ou válvula"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1990
+        nome: IDS_Req_1990
         classe: BIMBR.Requisito.I.Hidráulica.Registro
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -40655,7 +40642,7 @@ Ontologia:
           descrição: "Registro ou válvula"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1991
+        nome: IDS_Req_1991
         classe: BIMBR.Requisito.I.Hidráulica.Registro
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -40670,7 +40657,7 @@ Ontologia:
           descrição: "Registro ou válvula"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1992
+        nome: IDS_Req_1992
         classe: BIMBR.Requisito.I.Hidráulica.Registro
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -40685,7 +40672,7 @@ Ontologia:
           descrição: "Registro ou válvula"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1993
+        nome: IDS_Req_1993
         classe: BIMBR.Requisito.I.Hidráulica.Registro
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -40700,7 +40687,7 @@ Ontologia:
           descrição: "Registro ou válvula"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1994
+        nome: IDS_Req_1994
         classe: BIMBR.Requisito.I.Hidráulica.Registro
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -40715,7 +40702,7 @@ Ontologia:
           descrição: "Registro ou válvula"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1995
+        nome: IDS_Req_1995
         classe: BIMBR.Requisito.I.Hidráulica.Registro
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -40730,7 +40717,7 @@ Ontologia:
           descrição: "Registro ou válvula"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1996
+        nome: IDS_Req_1996
         classe: BIMBR.Requisito.I.Hidráulica.Registro
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -40745,7 +40732,7 @@ Ontologia:
           descrição: "Registro ou válvula"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1997
+        nome: IDS_Req_1997
         classe: BIMBR.Requisito.I.Hidráulica.Registro
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -40760,7 +40747,7 @@ Ontologia:
           descrição: "Registro ou válvula"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1998
+        nome: IDS_Req_1998
         classe: BIMBR.Requisito.I.Hidráulica.Registro
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -40775,7 +40762,7 @@ Ontologia:
           descrição: "Registro ou válvula"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_1999
+        nome: IDS_Req_1999
         classe: BIMBR.Requisito.I.Hidráulica.Registro
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -40790,7 +40777,7 @@ Ontologia:
           descrição: "Registro ou válvula"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2000
+        nome: IDS_Req_2000
         classe: BIMBR.Requisito.I.Hidráulica.Registro
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -40805,7 +40792,7 @@ Ontologia:
           descrição: "Registro ou válvula"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2001
+        nome: IDS_Req_2001
         classe: BIMBR.Requisito.I.Hidráulica.Registro
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -40820,7 +40807,7 @@ Ontologia:
           descrição: "Registro ou válvula"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2002
+        nome: IDS_Req_2002
         classe: BIMBR.Requisito.I.Hidráulica.Registro
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -40835,7 +40822,7 @@ Ontologia:
           descrição: "Registro ou válvula"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2003
+        nome: IDS_Req_2003
         classe: BIMBR.Requisito.I.Hidráulica.Registro
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -40850,7 +40837,7 @@ Ontologia:
           descrição: "Registro ou válvula"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2004
+        nome: IDS_Req_2004
         classe: BIMBR.Requisito.I.Hidráulica.Reserva
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -40865,7 +40852,7 @@ Ontologia:
           descrição: "Reservatório"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2005
+        nome: IDS_Req_2005
         classe: BIMBR.Requisito.I.Hidráulica.Reserva
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -40880,7 +40867,7 @@ Ontologia:
           descrição: "Reservatório"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2006
+        nome: IDS_Req_2006
         classe: BIMBR.Requisito.I.Hidráulica.Reserva
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -40895,7 +40882,7 @@ Ontologia:
           descrição: "Reservatório"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2007
+        nome: IDS_Req_2007
         classe: BIMBR.Requisito.I.Hidráulica.Reserva
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -40910,7 +40897,7 @@ Ontologia:
           descrição: "Reservatório"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2008
+        nome: IDS_Req_2008
         classe: BIMBR.Requisito.I.Hidráulica.Reserva
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -40925,7 +40912,7 @@ Ontologia:
           descrição: "Reservatório"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2009
+        nome: IDS_Req_2009
         classe: BIMBR.Requisito.I.Hidráulica.Reserva
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -40940,7 +40927,7 @@ Ontologia:
           descrição: "Reservatório"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2010
+        nome: IDS_Req_2010
         classe: BIMBR.Requisito.I.Hidráulica.Reserva
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -40955,7 +40942,7 @@ Ontologia:
           descrição: "Reservatório"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2011
+        nome: IDS_Req_2011
         classe: BIMBR.Requisito.I.Hidráulica.Reserva
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -40970,7 +40957,7 @@ Ontologia:
           descrição: "Reservatório"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2012
+        nome: IDS_Req_2012
         classe: BIMBR.Requisito.I.Hidráulica.Reserva
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -40985,7 +40972,7 @@ Ontologia:
           descrição: "Reservatório"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2013
+        nome: IDS_Req_2013
         classe: BIMBR.Requisito.I.Hidráulica.Reserva
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -41000,7 +40987,7 @@ Ontologia:
           descrição: "Reservatório"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2014
+        nome: IDS_Req_2014
         classe: BIMBR.Requisito.I.Hidráulica.Reserva
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -41015,7 +41002,7 @@ Ontologia:
           descrição: "Reservatório"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2015
+        nome: IDS_Req_2015
         classe: BIMBR.Requisito.I.Hidráulica.Reserva
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -41030,7 +41017,7 @@ Ontologia:
           descrição: "Reservatório"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2016
+        nome: IDS_Req_2016
         classe: BIMBR.Requisito.I.Hidráulica.Reserva
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -41045,7 +41032,7 @@ Ontologia:
           descrição: "Reservatório"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2017
+        nome: IDS_Req_2017
         classe: BIMBR.Requisito.I.Hidráulica.Reserva
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -41060,7 +41047,7 @@ Ontologia:
           descrição: "Reservatório"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2018
+        nome: IDS_Req_2018
         classe: BIMBR.Requisito.I.Hidráulica.Reserva
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -41075,7 +41062,7 @@ Ontologia:
           descrição: "Reservatório"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2019
+        nome: IDS_Req_2019
         classe: BIMBR.Requisito.I.Hidráulica.Reserva
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -41090,7 +41077,7 @@ Ontologia:
           descrição: "Reservatório"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2020
+        nome: IDS_Req_2020
         classe: BIMBR.Requisito.I.Hidráulica.Reserva
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -41105,7 +41092,7 @@ Ontologia:
           descrição: "Reservatório"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2021
+        nome: IDS_Req_2021
         classe: BIMBR.Requisito.I.Hidráulica.Reserva
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -41120,7 +41107,7 @@ Ontologia:
           descrição: "Reservatório"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2022
+        nome: IDS_Req_2022
         classe: BIMBR.Requisito.I.Hidráulica.Reserva
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -41135,7 +41122,7 @@ Ontologia:
           descrição: "Reservatório"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2023
+        nome: IDS_Req_2023
         classe: BIMBR.Requisito.I.Hidráulica.Reserva
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -41150,7 +41137,7 @@ Ontologia:
           descrição: "Reservatório"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2024
+        nome: IDS_Req_2024
         classe: BIMBR.Requisito.I.Hidráulica.Reserva
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -41165,7 +41152,7 @@ Ontologia:
           descrição: "Reservatório"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2025
+        nome: IDS_Req_2025
         classe: BIMBR.Requisito.I.Hidráulica.Reserva
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -41180,7 +41167,7 @@ Ontologia:
           descrição: "Reservatório"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2026
+        nome: IDS_Req_2026
         classe: BIMBR.Requisito.I.Hidráulica.Reserva
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -41195,7 +41182,7 @@ Ontologia:
           descrição: "Reservatório"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2027
+        nome: IDS_Req_2027
         classe: BIMBR.Requisito.I.Hidráulica.Reserva
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -41210,7 +41197,7 @@ Ontologia:
           descrição: "Reservatório"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2028
+        nome: IDS_Req_2028
         classe: BIMBR.Requisito.I.Hidráulica.Reserva
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -41225,7 +41212,7 @@ Ontologia:
           descrição: "Reservatório"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2029
+        nome: IDS_Req_2029
         classe: BIMBR.Requisito.I.Hidráulica.Reserva
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -41240,7 +41227,7 @@ Ontologia:
           descrição: "Reservatório"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2030
+        nome: IDS_Req_2030
         classe: BIMBR.Requisito.I.Hidráulica.Reserva
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -41255,7 +41242,7 @@ Ontologia:
           descrição: "Reservatório"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2031
+        nome: IDS_Req_2031
         classe: BIMBR.Requisito.I.Hidráulica.Reserva
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -41270,7 +41257,7 @@ Ontologia:
           descrição: "Reservatório"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2032
+        nome: IDS_Req_2032
         classe: BIMBR.Requisito.I.Hidráulica.Reserva
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -41285,7 +41272,7 @@ Ontologia:
           descrição: "Reservatório"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2033
+        nome: IDS_Req_2033
         classe: BIMBR.Requisito.I.Hidráulica.Reserva
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -41300,7 +41287,7 @@ Ontologia:
           descrição: "Reservatório"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2034
+        nome: IDS_Req_2034
         classe: BIMBR.Requisito.I.Hidráulica.Reserva
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -41315,7 +41302,7 @@ Ontologia:
           descrição: "Reservatório"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2035
+        nome: IDS_Req_2035
         classe: BIMBR.Requisito.I.Hidráulica.Reserva
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -41330,7 +41317,7 @@ Ontologia:
           descrição: "Reservatório"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2036
+        nome: IDS_Req_2036
         classe: BIMBR.Requisito.I.Hidráulica.Reserva
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -41345,7 +41332,7 @@ Ontologia:
           descrição: "Reservatório"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2037
+        nome: IDS_Req_2037
         classe: BIMBR.Requisito.I.Hidráulica.Reserva
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -41360,7 +41347,7 @@ Ontologia:
           descrição: "Reservatório"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2038
+        nome: IDS_Req_2038
         classe: BIMBR.Requisito.I.Hidráulica.Reserva
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -41375,7 +41362,7 @@ Ontologia:
           descrição: "Reservatório"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2039
+        nome: IDS_Req_2039
         classe: BIMBR.Requisito.I.Hidráulica.Reserva
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -41390,7 +41377,7 @@ Ontologia:
           descrição: "Reservatório"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2040
+        nome: IDS_Req_2040
         classe: BIMBR.Requisito.I.Hidráulica.Reserva
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -41405,7 +41392,7 @@ Ontologia:
           descrição: "Reservatório"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2041
+        nome: IDS_Req_2041
         classe: BIMBR.Requisito.I.Hidráulica.Reserva
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -41420,7 +41407,7 @@ Ontologia:
           descrição: "Reservatório"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2042
+        nome: IDS_Req_2042
         classe: BIMBR.Requisito.I.Hidráulica.Reserva
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -41435,7 +41422,7 @@ Ontologia:
           descrição: "Reservatório"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2043
+        nome: IDS_Req_2043
         classe: BIMBR.Requisito.I.Hidráulica.Reserva
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -41450,7 +41437,7 @@ Ontologia:
           descrição: "Reservatório"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2044
+        nome: IDS_Req_2044
         classe: BIMBR.Requisito.I.Hidráulica.Reserva
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -41465,7 +41452,7 @@ Ontologia:
           descrição: "Reservatório"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2045
+        nome: IDS_Req_2045
         classe: BIMBR.Requisito.I.Hidráulica.Reserva
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -41480,7 +41467,7 @@ Ontologia:
           descrição: "Reservatório"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2046
+        nome: IDS_Req_2046
         classe: BIMBR.Requisito.I.Hidráulica.Reserva
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -41495,7 +41482,7 @@ Ontologia:
           descrição: "Reservatório"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2047
+        nome: IDS_Req_2047
         classe: BIMBR.Requisito.I.Hidráulica.Reserva
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -41510,7 +41497,7 @@ Ontologia:
           descrição: "Reservatório"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2048
+        nome: IDS_Req_2048
         classe: BIMBR.Requisito.I.Hidráulica.Reserva
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -41525,7 +41512,7 @@ Ontologia:
           descrição: "Reservatório"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2049
+        nome: IDS_Req_2049
         classe: BIMBR.Requisito.I.Hidráulica.Reserva
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -41540,7 +41527,7 @@ Ontologia:
           descrição: "Reservatório"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2050
+        nome: IDS_Req_2050
         classe: BIMBR.Requisito.I.Hidráulica.Reserva
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -41555,7 +41542,7 @@ Ontologia:
           descrição: "Reservatório"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2051
+        nome: IDS_Req_2051
         classe: BIMBR.Requisito.I.Hidráulica.Reserva
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -41570,7 +41557,7 @@ Ontologia:
           descrição: "Reservatório"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2052
+        nome: IDS_Req_2052
         classe: BIMBR.Requisito.I.Hidráulica.Reserva
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -41585,7 +41572,7 @@ Ontologia:
           descrição: "Reservatório"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2053
+        nome: IDS_Req_2053
         classe: BIMBR.Requisito.I.Hidráulica.Reserva
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -41600,7 +41587,7 @@ Ontologia:
           descrição: "Reservatório"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2054
+        nome: IDS_Req_2054
         classe: BIMBR.Requisito.I.Hidráulica.Reserva
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -41615,7 +41602,7 @@ Ontologia:
           descrição: "Reservatório"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2055
+        nome: IDS_Req_2055
         classe: BIMBR.Requisito.I.Hidráulica.Reserva
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -41630,7 +41617,7 @@ Ontologia:
           descrição: "Reservatório"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2056
+        nome: IDS_Req_2056
         classe: BIMBR.Requisito.I.Hidráulica.Tubo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -41645,7 +41632,7 @@ Ontologia:
           descrição: "Tubulação de água"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2057
+        nome: IDS_Req_2057
         classe: BIMBR.Requisito.I.Hidráulica.Tubo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -41660,7 +41647,7 @@ Ontologia:
           descrição: "Tubulação de água"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2058
+        nome: IDS_Req_2058
         classe: BIMBR.Requisito.I.Hidráulica.Tubo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -41675,7 +41662,7 @@ Ontologia:
           descrição: "Tubulação de água"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2059
+        nome: IDS_Req_2059
         classe: BIMBR.Requisito.I.Hidráulica.Tubo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -41690,7 +41677,7 @@ Ontologia:
           descrição: "Tubulação de água"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2060
+        nome: IDS_Req_2060
         classe: BIMBR.Requisito.I.Hidráulica.Tubo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -41705,7 +41692,7 @@ Ontologia:
           descrição: "Tubulação de água"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2061
+        nome: IDS_Req_2061
         classe: BIMBR.Requisito.I.Hidráulica.Tubo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -41720,7 +41707,7 @@ Ontologia:
           descrição: "Tubulação de água"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2062
+        nome: IDS_Req_2062
         classe: BIMBR.Requisito.I.Hidráulica.Tubo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -41735,7 +41722,7 @@ Ontologia:
           descrição: "Tubulação de água"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2063
+        nome: IDS_Req_2063
         classe: BIMBR.Requisito.I.Hidráulica.Tubo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -41750,7 +41737,7 @@ Ontologia:
           descrição: "Tubulação de água"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2064
+        nome: IDS_Req_2064
         classe: BIMBR.Requisito.I.Hidráulica.Tubo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -41765,7 +41752,7 @@ Ontologia:
           descrição: "Tubulação de água"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2065
+        nome: IDS_Req_2065
         classe: BIMBR.Requisito.I.Hidráulica.Tubo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -41780,7 +41767,7 @@ Ontologia:
           descrição: "Tubulação de água"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2066
+        nome: IDS_Req_2066
         classe: BIMBR.Requisito.I.Hidráulica.Tubo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -41795,7 +41782,7 @@ Ontologia:
           descrição: "Tubulação de água"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2067
+        nome: IDS_Req_2067
         classe: BIMBR.Requisito.I.Hidráulica.Tubo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -41810,7 +41797,7 @@ Ontologia:
           descrição: "Tubulação de água"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2068
+        nome: IDS_Req_2068
         classe: BIMBR.Requisito.I.Hidráulica.Tubo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -41825,7 +41812,7 @@ Ontologia:
           descrição: "Tubulação de água"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2069
+        nome: IDS_Req_2069
         classe: BIMBR.Requisito.I.Hidráulica.Tubo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -41840,7 +41827,7 @@ Ontologia:
           descrição: "Tubulação de água"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2070
+        nome: IDS_Req_2070
         classe: BIMBR.Requisito.I.Hidráulica.Tubo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -41855,7 +41842,7 @@ Ontologia:
           descrição: "Tubulação de água"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2071
+        nome: IDS_Req_2071
         classe: BIMBR.Requisito.I.Hidráulica.Tubo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -41870,7 +41857,7 @@ Ontologia:
           descrição: "Tubulação de água"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2072
+        nome: IDS_Req_2072
         classe: BIMBR.Requisito.I.Hidráulica.Tubo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -41885,7 +41872,7 @@ Ontologia:
           descrição: "Tubulação de água"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2073
+        nome: IDS_Req_2073
         classe: BIMBR.Requisito.I.Hidráulica.Tubo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -41900,7 +41887,7 @@ Ontologia:
           descrição: "Tubulação de água"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2074
+        nome: IDS_Req_2074
         classe: BIMBR.Requisito.I.Hidráulica.Tubo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -41915,7 +41902,7 @@ Ontologia:
           descrição: "Tubulação de água"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2075
+        nome: IDS_Req_2075
         classe: BIMBR.Requisito.I.Hidráulica.Tubo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -41930,7 +41917,7 @@ Ontologia:
           descrição: "Tubulação de água"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2076
+        nome: IDS_Req_2076
         classe: BIMBR.Requisito.I.Hidráulica.Tubo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -41945,7 +41932,7 @@ Ontologia:
           descrição: "Tubulação de água"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2077
+        nome: IDS_Req_2077
         classe: BIMBR.Requisito.I.Hidráulica.Tubo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -41960,7 +41947,7 @@ Ontologia:
           descrição: "Tubulação de água"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2078
+        nome: IDS_Req_2078
         classe: BIMBR.Requisito.I.Hidráulica.Tubo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -41975,7 +41962,7 @@ Ontologia:
           descrição: "Tubulação de água"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2079
+        nome: IDS_Req_2079
         classe: BIMBR.Requisito.I.Hidráulica.Tubo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -41990,7 +41977,7 @@ Ontologia:
           descrição: "Tubulação de água"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2080
+        nome: IDS_Req_2080
         classe: BIMBR.Requisito.I.Hidráulica.Tubo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -42005,7 +41992,7 @@ Ontologia:
           descrição: "Tubulação de água"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2081
+        nome: IDS_Req_2081
         classe: BIMBR.Requisito.I.Hidráulica.Tubo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -42020,7 +42007,7 @@ Ontologia:
           descrição: "Tubulação de água"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2082
+        nome: IDS_Req_2082
         classe: BIMBR.Requisito.I.Hidráulica.Tubo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -42035,7 +42022,7 @@ Ontologia:
           descrição: "Tubulação de água"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2083
+        nome: IDS_Req_2083
         classe: BIMBR.Requisito.I.Hidráulica.Tubo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -42050,7 +42037,7 @@ Ontologia:
           descrição: "Tubulação de água"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2084
+        nome: IDS_Req_2084
         classe: BIMBR.Requisito.I.Hidráulica.Tubo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -42065,7 +42052,7 @@ Ontologia:
           descrição: "Tubulação de água"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2085
+        nome: IDS_Req_2085
         classe: BIMBR.Requisito.I.Hidráulica.Tubo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -42080,7 +42067,7 @@ Ontologia:
           descrição: "Tubulação de água"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2086
+        nome: IDS_Req_2086
         classe: BIMBR.Requisito.I.Hidráulica.Tubo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -42095,7 +42082,7 @@ Ontologia:
           descrição: "Tubulação de água"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2087
+        nome: IDS_Req_2087
         classe: BIMBR.Requisito.I.Hidráulica.Tubo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -42110,7 +42097,7 @@ Ontologia:
           descrição: "Tubulação de água"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2088
+        nome: IDS_Req_2088
         classe: BIMBR.Requisito.I.Hidráulica.Tubo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -42125,7 +42112,7 @@ Ontologia:
           descrição: "Tubulação de água"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2089
+        nome: IDS_Req_2089
         classe: BIMBR.Requisito.I.Hidráulica.Tubo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -42140,7 +42127,7 @@ Ontologia:
           descrição: "Tubulação de água"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2090
+        nome: IDS_Req_2090
         classe: BIMBR.Requisito.I.Hidráulica.Tubo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -42155,7 +42142,7 @@ Ontologia:
           descrição: "Tubulação de água"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2091
+        nome: IDS_Req_2091
         classe: BIMBR.Requisito.I.Hidráulica.Tubo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -42170,7 +42157,7 @@ Ontologia:
           descrição: "Tubulação de água"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2092
+        nome: IDS_Req_2092
         classe: BIMBR.Requisito.I.Hidráulica.Tubo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -42185,7 +42172,7 @@ Ontologia:
           descrição: "Tubulação de água"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2093
+        nome: IDS_Req_2093
         classe: BIMBR.Requisito.I.Hidráulica.Tubo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -42200,7 +42187,7 @@ Ontologia:
           descrição: "Tubulação de água"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2094
+        nome: IDS_Req_2094
         classe: BIMBR.Requisito.I.Hidráulica.Tubo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -42215,7 +42202,7 @@ Ontologia:
           descrição: "Tubulação de água"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2095
+        nome: IDS_Req_2095
         classe: BIMBR.Requisito.I.Hidráulica.Tubo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -42230,7 +42217,7 @@ Ontologia:
           descrição: "Tubulação de água"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2096
+        nome: IDS_Req_2096
         classe: BIMBR.Requisito.I.Hidráulica.Tubo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -42245,7 +42232,7 @@ Ontologia:
           descrição: "Tubulação de água"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2097
+        nome: IDS_Req_2097
         classe: BIMBR.Requisito.I.Hidráulica.Tubo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -42260,7 +42247,7 @@ Ontologia:
           descrição: "Tubulação de água"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2098
+        nome: IDS_Req_2098
         classe: BIMBR.Requisito.I.Hidráulica.Tubo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -42275,7 +42262,7 @@ Ontologia:
           descrição: "Tubulação de água"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2099
+        nome: IDS_Req_2099
         classe: BIMBR.Requisito.I.Hidráulica.Tubo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -42290,7 +42277,7 @@ Ontologia:
           descrição: "Tubulação de água"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2100
+        nome: IDS_Req_2100
         classe: BIMBR.Requisito.I.Hidráulica.Tubo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -42305,7 +42292,7 @@ Ontologia:
           descrição: "Tubulação de água"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2101
+        nome: IDS_Req_2101
         classe: BIMBR.Requisito.I.Hidráulica.Tubo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -42320,7 +42307,7 @@ Ontologia:
           descrição: "Tubulação de água"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2102
+        nome: IDS_Req_2102
         classe: BIMBR.Requisito.I.Hidráulica.Tubo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -42335,7 +42322,7 @@ Ontologia:
           descrição: "Tubulação de água"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2103
+        nome: IDS_Req_2103
         classe: BIMBR.Requisito.I.Hidráulica.Tubo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -42350,7 +42337,7 @@ Ontologia:
           descrição: "Tubulação de água"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2104
+        nome: IDS_Req_2104
         classe: BIMBR.Requisito.I.Hidráulica.Tubo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -42365,7 +42352,7 @@ Ontologia:
           descrição: "Tubulação de água"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2105
+        nome: IDS_Req_2105
         classe: BIMBR.Requisito.I.Hidráulica.Tubo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -42380,7 +42367,7 @@ Ontologia:
           descrição: "Tubulação de água"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2106
+        nome: IDS_Req_2106
         classe: BIMBR.Requisito.I.Hidráulica.Tubo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -42395,7 +42382,7 @@ Ontologia:
           descrição: "Tubulação de água"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2107
+        nome: IDS_Req_2107
         classe: BIMBR.Requisito.I.Hidráulica.Tubo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -42410,7 +42397,7 @@ Ontologia:
           descrição: "Tubulação de água"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2108
+        nome: IDS_Req_2108
         classe: BIMBR.Requisito.I.Hidráulica.Tubo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -42425,7 +42412,7 @@ Ontologia:
           descrição: "Tubulação de água"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2109
+        nome: IDS_Req_2109
         classe: BIMBR.Requisito.I.Hidráulica.Tubo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -42440,7 +42427,7 @@ Ontologia:
           descrição: "Tubulação de água"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2110
+        nome: IDS_Req_2110
         classe: BIMBR.Requisito.I.Hidráulica.Tubo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -42455,7 +42442,7 @@ Ontologia:
           descrição: "Tubulação de água"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2111
+        nome: IDS_Req_2111
         classe: BIMBR.Requisito.I.Hidráulica.Tubo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -42470,7 +42457,7 @@ Ontologia:
           descrição: "Tubulação de água"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2112
+        nome: IDS_Req_2112
         classe: BIMBR.Requisito.I.Hidráulica.Tubo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -42485,7 +42472,7 @@ Ontologia:
           descrição: "Tubulação de água"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2113
+        nome: IDS_Req_2113
         classe: BIMBR.Requisito.I.Hidráulica.Tubo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -42500,7 +42487,7 @@ Ontologia:
           descrição: "Tubulação de água"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2114
+        nome: IDS_Req_2114
         classe: BIMBR.Requisito.I.Hidráulica.Tubo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -42515,7 +42502,7 @@ Ontologia:
           descrição: "Tubulação de água"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2115
+        nome: IDS_Req_2115
         classe: BIMBR.Requisito.I.Hidráulica.Tubo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -42530,7 +42517,7 @@ Ontologia:
           descrição: "Tubulação de água"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2116
+        nome: IDS_Req_2116
         classe: BIMBR.Requisito.I.Hidráulica.Tubo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -42545,7 +42532,7 @@ Ontologia:
           descrição: "Tubulação de água"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2117
+        nome: IDS_Req_2117
         classe: BIMBR.Requisito.I.Hidráulica.Tubo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -42560,7 +42547,7 @@ Ontologia:
           descrição: "Tubulação de água"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2118
+        nome: IDS_Req_2118
         classe: BIMBR.Requisito.I.Hidráulica.Tubo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -42575,7 +42562,7 @@ Ontologia:
           descrição: "Tubulação de água"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2119
+        nome: IDS_Req_2119
         classe: BIMBR.Requisito.I.Hidráulica.Tubo
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -42590,7 +42577,7 @@ Ontologia:
           descrição: "Tubulação de água"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2120
+        nome: IDS_Req_2120
         classe: BIMBR.Requisito.I.Luminotécnica
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -42605,7 +42592,7 @@ Ontologia:
           descrição: "Luminária"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2121
+        nome: IDS_Req_2121
         classe: BIMBR.Requisito.I.Luminotécnica
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -42620,7 +42607,7 @@ Ontologia:
           descrição: "Luminária"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2122
+        nome: IDS_Req_2122
         classe: BIMBR.Requisito.I.Luminotécnica
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -42635,7 +42622,7 @@ Ontologia:
           descrição: "Luminária"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2123
+        nome: IDS_Req_2123
         classe: BIMBR.Requisito.I.Luminotécnica
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -42650,7 +42637,7 @@ Ontologia:
           descrição: "Luminária"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2124
+        nome: IDS_Req_2124
         classe: BIMBR.Requisito.I.Luminotécnica
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -42665,7 +42652,7 @@ Ontologia:
           descrição: "Luminária"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2125
+        nome: IDS_Req_2125
         classe: BIMBR.Requisito.I.Luminotécnica
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -42680,7 +42667,7 @@ Ontologia:
           descrição: "Luminária"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2126
+        nome: IDS_Req_2126
         classe: BIMBR.Requisito.I.Luminotécnica
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -42695,7 +42682,7 @@ Ontologia:
           descrição: "Luminária"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2127
+        nome: IDS_Req_2127
         classe: BIMBR.Requisito.I.Luminotécnica
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -42710,7 +42697,7 @@ Ontologia:
           descrição: "Luminária"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2128
+        nome: IDS_Req_2128
         classe: BIMBR.Requisito.I.Luminotécnica
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -42725,7 +42712,7 @@ Ontologia:
           descrição: "Luminária"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2129
+        nome: IDS_Req_2129
         classe: BIMBR.Requisito.I.Luminotécnica
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -42740,7 +42727,7 @@ Ontologia:
           descrição: "Luminária"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2130
+        nome: IDS_Req_2130
         classe: BIMBR.Requisito.I.Luminotécnica
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -42755,7 +42742,7 @@ Ontologia:
           descrição: "Luminária"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2131
+        nome: IDS_Req_2131
         classe: BIMBR.Requisito.I.Luminotécnica
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -42770,7 +42757,7 @@ Ontologia:
           descrição: "Luminária"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2132
+        nome: IDS_Req_2132
         classe: BIMBR.Requisito.I.Luminotécnica
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -42785,7 +42772,7 @@ Ontologia:
           descrição: "Luminária"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2133
+        nome: IDS_Req_2133
         classe: BIMBR.Requisito.I.Luminotécnica
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -42800,7 +42787,7 @@ Ontologia:
           descrição: "Luminária"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2134
+        nome: IDS_Req_2134
         classe: BIMBR.Requisito.I.Luminotécnica
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -42815,7 +42802,7 @@ Ontologia:
           descrição: "Luminária"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2135
+        nome: IDS_Req_2135
         classe: BIMBR.Requisito.I.Luminotécnica
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -42830,7 +42817,7 @@ Ontologia:
           descrição: "Luminária"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2136
+        nome: IDS_Req_2136
         classe: BIMBR.Requisito.I.Luminotécnica
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -42845,7 +42832,7 @@ Ontologia:
           descrição: "Luminária"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2137
+        nome: IDS_Req_2137
         classe: BIMBR.Requisito.I.Luminotécnica
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -42860,7 +42847,7 @@ Ontologia:
           descrição: "Luminária"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2138
+        nome: IDS_Req_2138
         classe: BIMBR.Requisito.I.Luminotécnica
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -42875,7 +42862,7 @@ Ontologia:
           descrição: "Luminária"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2139
+        nome: IDS_Req_2139
         classe: BIMBR.Requisito.I.Luminotécnica
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -42890,7 +42877,7 @@ Ontologia:
           descrição: "Luminária"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2140
+        nome: IDS_Req_2140
         classe: BIMBR.Requisito.I.Luminotécnica
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -42905,7 +42892,7 @@ Ontologia:
           descrição: "Luminária"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2141
+        nome: IDS_Req_2141
         classe: BIMBR.Requisito.I.Luminotécnica
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -42920,7 +42907,7 @@ Ontologia:
           descrição: "Luminária"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2142
+        nome: IDS_Req_2142
         classe: BIMBR.Requisito.I.Luminotécnica
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -42935,7 +42922,7 @@ Ontologia:
           descrição: "Luminária"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2143
+        nome: IDS_Req_2143
         classe: BIMBR.Requisito.I.Luminotécnica
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -42950,7 +42937,7 @@ Ontologia:
           descrição: "Luminária"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2144
+        nome: IDS_Req_2144
         classe: BIMBR.Requisito.I.Luminotécnica
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -42965,7 +42952,7 @@ Ontologia:
           descrição: "Luminária"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2145
+        nome: IDS_Req_2145
         classe: BIMBR.Requisito.I.Luminotécnica
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -42980,7 +42967,7 @@ Ontologia:
           descrição: "Luminária"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2146
+        nome: IDS_Req_2146
         classe: BIMBR.Requisito.I.Luminotécnica
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -42995,7 +42982,7 @@ Ontologia:
           descrição: "Luminária"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2147
+        nome: IDS_Req_2147
         classe: BIMBR.Requisito.I.Luminotécnica
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -43010,7 +42997,7 @@ Ontologia:
           descrição: "Luminária"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2148
+        nome: IDS_Req_2148
         classe: BIMBR.Requisito.I.Luminotécnica
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -43025,7 +43012,7 @@ Ontologia:
           descrição: "Luminária"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2149
+        nome: IDS_Req_2149
         classe: BIMBR.Requisito.I.Luminotécnica
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -43040,7 +43027,7 @@ Ontologia:
           descrição: "Luminária"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2150
+        nome: IDS_Req_2150
         classe: BIMBR.Requisito.I.Luminotécnica
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -43055,7 +43042,7 @@ Ontologia:
           descrição: "Luminária"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2151
+        nome: IDS_Req_2151
         classe: BIMBR.Requisito.I.Luminotécnica
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -43070,7 +43057,7 @@ Ontologia:
           descrição: "Luminária"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2152
+        nome: IDS_Req_2152
         classe: BIMBR.Requisito.I.Luminotécnica
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -43085,7 +43072,7 @@ Ontologia:
           descrição: "Luminária"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2153
+        nome: IDS_Req_2153
         classe: BIMBR.Requisito.I.Luminotécnica
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -43100,7 +43087,7 @@ Ontologia:
           descrição: "Luminária"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2154
+        nome: IDS_Req_2154
         classe: BIMBR.Requisito.I.Luminotécnica
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -43115,7 +43102,7 @@ Ontologia:
           descrição: "Luminária"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2155
+        nome: IDS_Req_2155
         classe: BIMBR.Requisito.I.Luminotécnica
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -43130,7 +43117,7 @@ Ontologia:
           descrição: "Luminária"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2156
+        nome: IDS_Req_2156
         classe: BIMBR.Requisito.I.Luminotécnica
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -43145,7 +43132,7 @@ Ontologia:
           descrição: "Luminária"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2157
+        nome: IDS_Req_2157
         classe: BIMBR.Requisito.I.Luminotécnica
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -43160,7 +43147,7 @@ Ontologia:
           descrição: "Luminária"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2158
+        nome: IDS_Req_2158
         classe: BIMBR.Requisito.I.Luminotécnica
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -43175,7 +43162,7 @@ Ontologia:
           descrição: "Luminária"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2159
+        nome: IDS_Req_2159
         classe: BIMBR.Requisito.I.Luminotécnica
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -43190,7 +43177,7 @@ Ontologia:
           descrição: "Luminária"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2160
+        nome: IDS_Req_2160
         classe: BIMBR.Requisito.I.Luminotécnica
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -43205,7 +43192,7 @@ Ontologia:
           descrição: "Luminária"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2161
+        nome: IDS_Req_2161
         classe: BIMBR.Requisito.I.Luminotécnica
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -43220,7 +43207,7 @@ Ontologia:
           descrição: "Luminária"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2162
+        nome: IDS_Req_2162
         classe: BIMBR.Requisito.I.Luminotécnica
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -43235,7 +43222,7 @@ Ontologia:
           descrição: "Luminária"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2163
+        nome: IDS_Req_2163
         classe: BIMBR.Requisito.I.Luminotécnica
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -43250,7 +43237,7 @@ Ontologia:
           descrição: "Luminária"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2164
+        nome: IDS_Req_2164
         classe: BIMBR.Requisito.I.Luminotécnica
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -43265,7 +43252,7 @@ Ontologia:
           descrição: "Luminária"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2165
+        nome: IDS_Req_2165
         classe: BIMBR.Requisito.I.Luminotécnica
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -43280,7 +43267,7 @@ Ontologia:
           descrição: "Luminária"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2166
+        nome: IDS_Req_2166
         classe: BIMBR.Requisito.I.Luminotécnica
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -43295,7 +43282,7 @@ Ontologia:
           descrição: "Luminária"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2167
+        nome: IDS_Req_2167
         classe: BIMBR.Requisito.I.Luminotécnica
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -43310,7 +43297,7 @@ Ontologia:
           descrição: "Luminária"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2168
+        nome: IDS_Req_2168
         classe: BIMBR.Requisito.I.Luminotécnica
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -43325,7 +43312,7 @@ Ontologia:
           descrição: "Luminária"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2169
+        nome: IDS_Req_2169
         classe: BIMBR.Requisito.I.Luminotécnica
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -43340,7 +43327,7 @@ Ontologia:
           descrição: "Luminária"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2170
+        nome: IDS_Req_2170
         classe: BIMBR.Requisito.I.Luminotécnica
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -43355,7 +43342,7 @@ Ontologia:
           descrição: "Luminária"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2171
+        nome: IDS_Req_2171
         classe: BIMBR.Requisito.I.Luminotécnica
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -43370,7 +43357,7 @@ Ontologia:
           descrição: "Luminária"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2172
+        nome: IDS_Req_2172
         classe: BIMBR.Requisito.I.Luminotécnica
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -43385,7 +43372,7 @@ Ontologia:
           descrição: "Luminária"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2173
+        nome: IDS_Req_2173
         classe: BIMBR.Requisito.I.Luminotécnica
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -43400,7 +43387,7 @@ Ontologia:
           descrição: "Luminária"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2174
+        nome: IDS_Req_2174
         classe: BIMBR.Requisito.P.Incêndio.Combate
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -43415,7 +43402,7 @@ Ontologia:
           descrição: "Hidrante ou extintor"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2175
+        nome: IDS_Req_2175
         classe: BIMBR.Requisito.P.Incêndio.Combate
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -43430,7 +43417,7 @@ Ontologia:
           descrição: "Hidrante ou extintor"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2176
+        nome: IDS_Req_2176
         classe: BIMBR.Requisito.P.Incêndio.Combate
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -43445,7 +43432,7 @@ Ontologia:
           descrição: "Hidrante ou extintor"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2177
+        nome: IDS_Req_2177
         classe: BIMBR.Requisito.P.Incêndio.Combate
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -43460,7 +43447,7 @@ Ontologia:
           descrição: "Hidrante ou extintor"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2178
+        nome: IDS_Req_2178
         classe: BIMBR.Requisito.P.Incêndio.Combate
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -43475,7 +43462,7 @@ Ontologia:
           descrição: "Hidrante ou extintor"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2179
+        nome: IDS_Req_2179
         classe: BIMBR.Requisito.P.Incêndio.Combate
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -43490,7 +43477,7 @@ Ontologia:
           descrição: "Hidrante ou extintor"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2180
+        nome: IDS_Req_2180
         classe: BIMBR.Requisito.P.Incêndio.Combate
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -43505,7 +43492,7 @@ Ontologia:
           descrição: "Hidrante ou extintor"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2181
+        nome: IDS_Req_2181
         classe: BIMBR.Requisito.P.Incêndio.Combate
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -43520,7 +43507,7 @@ Ontologia:
           descrição: "Hidrante ou extintor"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2182
+        nome: IDS_Req_2182
         classe: BIMBR.Requisito.P.Incêndio.Combate
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -43535,7 +43522,7 @@ Ontologia:
           descrição: "Hidrante ou extintor"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2183
+        nome: IDS_Req_2183
         classe: BIMBR.Requisito.P.Incêndio.Combate
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -43550,7 +43537,7 @@ Ontologia:
           descrição: "Hidrante ou extintor"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2184
+        nome: IDS_Req_2184
         classe: BIMBR.Requisito.P.Incêndio.Combate
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -43565,7 +43552,7 @@ Ontologia:
           descrição: "Hidrante ou extintor"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2185
+        nome: IDS_Req_2185
         classe: BIMBR.Requisito.P.Incêndio.Combate
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -43580,7 +43567,7 @@ Ontologia:
           descrição: "Hidrante ou extintor"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2186
+        nome: IDS_Req_2186
         classe: BIMBR.Requisito.P.Incêndio.Combate
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -43595,7 +43582,7 @@ Ontologia:
           descrição: "Hidrante ou extintor"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2187
+        nome: IDS_Req_2187
         classe: BIMBR.Requisito.P.Incêndio.Combate
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -43610,7 +43597,7 @@ Ontologia:
           descrição: "Hidrante ou extintor"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2188
+        nome: IDS_Req_2188
         classe: BIMBR.Requisito.P.Incêndio.Combate
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -43625,7 +43612,7 @@ Ontologia:
           descrição: "Hidrante ou extintor"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2189
+        nome: IDS_Req_2189
         classe: BIMBR.Requisito.P.Incêndio.Combate
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -43640,7 +43627,7 @@ Ontologia:
           descrição: "Hidrante ou extintor"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2190
+        nome: IDS_Req_2190
         classe: BIMBR.Requisito.P.Incêndio.Combate
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -43655,7 +43642,7 @@ Ontologia:
           descrição: "Hidrante ou extintor"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2191
+        nome: IDS_Req_2191
         classe: BIMBR.Requisito.P.Incêndio.Combate
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -43670,7 +43657,7 @@ Ontologia:
           descrição: "Hidrante ou extintor"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2192
+        nome: IDS_Req_2192
         classe: BIMBR.Requisito.P.Incêndio.Combate
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -43685,7 +43672,7 @@ Ontologia:
           descrição: "Hidrante ou extintor"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2193
+        nome: IDS_Req_2193
         classe: BIMBR.Requisito.P.Incêndio.Combate
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -43700,7 +43687,7 @@ Ontologia:
           descrição: "Hidrante ou extintor"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2194
+        nome: IDS_Req_2194
         classe: BIMBR.Requisito.P.Incêndio.Combate
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -43715,7 +43702,7 @@ Ontologia:
           descrição: "Hidrante ou extintor"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2195
+        nome: IDS_Req_2195
         classe: BIMBR.Requisito.P.Incêndio.Combate
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -43730,7 +43717,7 @@ Ontologia:
           descrição: "Hidrante ou extintor"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2196
+        nome: IDS_Req_2196
         classe: BIMBR.Requisito.P.Incêndio.Combate
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -43745,7 +43732,7 @@ Ontologia:
           descrição: "Hidrante ou extintor"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2197
+        nome: IDS_Req_2197
         classe: BIMBR.Requisito.P.Incêndio.Combate
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -43760,7 +43747,7 @@ Ontologia:
           descrição: "Hidrante ou extintor"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2198
+        nome: IDS_Req_2198
         classe: BIMBR.Requisito.P.Incêndio.Combate
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -43775,7 +43762,7 @@ Ontologia:
           descrição: "Hidrante ou extintor"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2199
+        nome: IDS_Req_2199
         classe: BIMBR.Requisito.P.Incêndio.Combate
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -43790,7 +43777,7 @@ Ontologia:
           descrição: "Hidrante ou extintor"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2200
+        nome: IDS_Req_2200
         classe: BIMBR.Requisito.P.Incêndio.Combate
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -43805,7 +43792,7 @@ Ontologia:
           descrição: "Hidrante ou extintor"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2201
+        nome: IDS_Req_2201
         classe: BIMBR.Requisito.P.Incêndio.Combate
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -43820,7 +43807,7 @@ Ontologia:
           descrição: "Hidrante ou extintor"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2202
+        nome: IDS_Req_2202
         classe: BIMBR.Requisito.P.Incêndio.Combate
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -43835,7 +43822,7 @@ Ontologia:
           descrição: "Hidrante ou extintor"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2203
+        nome: IDS_Req_2203
         classe: BIMBR.Requisito.P.Incêndio.Combate
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -43850,7 +43837,7 @@ Ontologia:
           descrição: "Hidrante ou extintor"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2204
+        nome: IDS_Req_2204
         classe: BIMBR.Requisito.P.Incêndio.Combate
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -43865,7 +43852,7 @@ Ontologia:
           descrição: "Hidrante ou extintor"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2205
+        nome: IDS_Req_2205
         classe: BIMBR.Requisito.P.Incêndio.Combate
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -43880,7 +43867,7 @@ Ontologia:
           descrição: "Hidrante ou extintor"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2206
+        nome: IDS_Req_2206
         classe: BIMBR.Requisito.P.Incêndio.Combate
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -43895,7 +43882,7 @@ Ontologia:
           descrição: "Hidrante ou extintor"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2207
+        nome: IDS_Req_2207
         classe: BIMBR.Requisito.P.Incêndio.Combate
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -43910,7 +43897,7 @@ Ontologia:
           descrição: "Hidrante ou extintor"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2208
+        nome: IDS_Req_2208
         classe: BIMBR.Requisito.P.Incêndio.Combate
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -43925,7 +43912,7 @@ Ontologia:
           descrição: "Hidrante ou extintor"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2209
+        nome: IDS_Req_2209
         classe: BIMBR.Requisito.P.Incêndio.Combate
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -43940,7 +43927,7 @@ Ontologia:
           descrição: "Hidrante ou extintor"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2210
+        nome: IDS_Req_2210
         classe: BIMBR.Requisito.P.Incêndio.Combate
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -43955,7 +43942,7 @@ Ontologia:
           descrição: "Hidrante ou extintor"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2211
+        nome: IDS_Req_2211
         classe: BIMBR.Requisito.P.Incêndio.Combate
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -43970,7 +43957,7 @@ Ontologia:
           descrição: "Hidrante ou extintor"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2212
+        nome: IDS_Req_2212
         classe: BIMBR.Requisito.P.Incêndio.Combate
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -43985,7 +43972,7 @@ Ontologia:
           descrição: "Hidrante ou extintor"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2213
+        nome: IDS_Req_2213
         classe: BIMBR.Requisito.P.Incêndio.Combate
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -44000,7 +43987,7 @@ Ontologia:
           descrição: "Hidrante ou extintor"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2214
+        nome: IDS_Req_2214
         classe: BIMBR.Requisito.P.Incêndio.Combate
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -44015,7 +44002,7 @@ Ontologia:
           descrição: "Hidrante ou extintor"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2215
+        nome: IDS_Req_2215
         classe: BIMBR.Requisito.P.Incêndio.Combate
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -44030,7 +44017,7 @@ Ontologia:
           descrição: "Hidrante ou extintor"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2216
+        nome: IDS_Req_2216
         classe: BIMBR.Requisito.P.Incêndio.Combate
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -44045,7 +44032,7 @@ Ontologia:
           descrição: "Hidrante ou extintor"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2217
+        nome: IDS_Req_2217
         classe: BIMBR.Requisito.P.Incêndio.Combate
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -44060,7 +44047,7 @@ Ontologia:
           descrição: "Hidrante ou extintor"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2218
+        nome: IDS_Req_2218
         classe: BIMBR.Requisito.P.Incêndio.Combate
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -44075,7 +44062,7 @@ Ontologia:
           descrição: "Hidrante ou extintor"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2219
+        nome: IDS_Req_2219
         classe: BIMBR.Requisito.P.Incêndio.Combate
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -44090,7 +44077,7 @@ Ontologia:
           descrição: "Hidrante ou extintor"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2220
+        nome: IDS_Req_2220
         classe: BIMBR.Requisito.P.Incêndio.Combate
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -44105,7 +44092,7 @@ Ontologia:
           descrição: "Hidrante ou extintor"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2221
+        nome: IDS_Req_2221
         classe: BIMBR.Requisito.P.Incêndio.Combate
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -44120,7 +44107,7 @@ Ontologia:
           descrição: "Hidrante ou extintor"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2222
+        nome: IDS_Req_2222
         classe: BIMBR.Requisito.P.Incêndio.Combate
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -44135,7 +44122,7 @@ Ontologia:
           descrição: "Hidrante ou extintor"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2223
+        nome: IDS_Req_2223
         classe: BIMBR.Requisito.P.Incêndio.Combate
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -44150,7 +44137,7 @@ Ontologia:
           descrição: "Hidrante ou extintor"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2224
+        nome: IDS_Req_2224
         classe: BIMBR.Requisito.P.Incêndio.Combate
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -44165,7 +44152,7 @@ Ontologia:
           descrição: "Hidrante ou extintor"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2225
+        nome: IDS_Req_2225
         classe: BIMBR.Requisito.P.Incêndio.Combate
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -44180,7 +44167,7 @@ Ontologia:
           descrição: "Hidrante ou extintor"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2226
+        nome: IDS_Req_2226
         classe: BIMBR.Requisito.P.Incêndio.Detector
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -44195,7 +44182,7 @@ Ontologia:
           descrição: "Detector ou alarme ou sinalização de emergência"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2227
+        nome: IDS_Req_2227
         classe: BIMBR.Requisito.P.Incêndio.Detector
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -44210,7 +44197,7 @@ Ontologia:
           descrição: "Detector ou alarme ou sinalização de emergência"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2228
+        nome: IDS_Req_2228
         classe: BIMBR.Requisito.P.Incêndio.Detector
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -44225,7 +44212,7 @@ Ontologia:
           descrição: "Detector ou alarme ou sinalização de emergência"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2229
+        nome: IDS_Req_2229
         classe: BIMBR.Requisito.P.Incêndio.Detector
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -44240,7 +44227,7 @@ Ontologia:
           descrição: "Detector ou alarme ou sinalização de emergência"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2230
+        nome: IDS_Req_2230
         classe: BIMBR.Requisito.P.Incêndio.Detector
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -44255,7 +44242,7 @@ Ontologia:
           descrição: "Detector ou alarme ou sinalização de emergência"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2231
+        nome: IDS_Req_2231
         classe: BIMBR.Requisito.P.Incêndio.Detector
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -44270,7 +44257,7 @@ Ontologia:
           descrição: "Detector ou alarme ou sinalização de emergência"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2232
+        nome: IDS_Req_2232
         classe: BIMBR.Requisito.P.Incêndio.Detector
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -44285,7 +44272,7 @@ Ontologia:
           descrição: "Detector ou alarme ou sinalização de emergência"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2233
+        nome: IDS_Req_2233
         classe: BIMBR.Requisito.P.Incêndio.Detector
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -44300,7 +44287,7 @@ Ontologia:
           descrição: "Detector ou alarme ou sinalização de emergência"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2234
+        nome: IDS_Req_2234
         classe: BIMBR.Requisito.P.Incêndio.Detector
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -44315,7 +44302,7 @@ Ontologia:
           descrição: "Detector ou alarme ou sinalização de emergência"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2235
+        nome: IDS_Req_2235
         classe: BIMBR.Requisito.P.Incêndio.Detector
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -44330,7 +44317,7 @@ Ontologia:
           descrição: "Detector ou alarme ou sinalização de emergência"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2236
+        nome: IDS_Req_2236
         classe: BIMBR.Requisito.P.Incêndio.Detector
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -44345,7 +44332,7 @@ Ontologia:
           descrição: "Detector ou alarme ou sinalização de emergência"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2237
+        nome: IDS_Req_2237
         classe: BIMBR.Requisito.P.Incêndio.Detector
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -44360,7 +44347,7 @@ Ontologia:
           descrição: "Detector ou alarme ou sinalização de emergência"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2238
+        nome: IDS_Req_2238
         classe: BIMBR.Requisito.P.Incêndio.Detector
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -44375,7 +44362,7 @@ Ontologia:
           descrição: "Detector ou alarme ou sinalização de emergência"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2239
+        nome: IDS_Req_2239
         classe: BIMBR.Requisito.P.Incêndio.Detector
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -44390,7 +44377,7 @@ Ontologia:
           descrição: "Detector ou alarme ou sinalização de emergência"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2240
+        nome: IDS_Req_2240
         classe: BIMBR.Requisito.P.Incêndio.Detector
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -44405,7 +44392,7 @@ Ontologia:
           descrição: "Detector ou alarme ou sinalização de emergência"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2241
+        nome: IDS_Req_2241
         classe: BIMBR.Requisito.P.Incêndio.Detector
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -44420,7 +44407,7 @@ Ontologia:
           descrição: "Detector ou alarme ou sinalização de emergência"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2242
+        nome: IDS_Req_2242
         classe: BIMBR.Requisito.P.Incêndio.Detector
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -44435,7 +44422,7 @@ Ontologia:
           descrição: "Detector ou alarme ou sinalização de emergência"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2243
+        nome: IDS_Req_2243
         classe: BIMBR.Requisito.P.Incêndio.Detector
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -44450,7 +44437,7 @@ Ontologia:
           descrição: "Detector ou alarme ou sinalização de emergência"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2244
+        nome: IDS_Req_2244
         classe: BIMBR.Requisito.P.Incêndio.Detector
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -44465,7 +44452,7 @@ Ontologia:
           descrição: "Detector ou alarme ou sinalização de emergência"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2245
+        nome: IDS_Req_2245
         classe: BIMBR.Requisito.P.Incêndio.Detector
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -44480,7 +44467,7 @@ Ontologia:
           descrição: "Detector ou alarme ou sinalização de emergência"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2246
+        nome: IDS_Req_2246
         classe: BIMBR.Requisito.P.Incêndio.Detector
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -44495,7 +44482,7 @@ Ontologia:
           descrição: "Detector ou alarme ou sinalização de emergência"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2247
+        nome: IDS_Req_2247
         classe: BIMBR.Requisito.P.Incêndio.Detector
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -44510,7 +44497,7 @@ Ontologia:
           descrição: "Detector ou alarme ou sinalização de emergência"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2248
+        nome: IDS_Req_2248
         classe: BIMBR.Requisito.P.Incêndio.Detector
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -44525,7 +44512,7 @@ Ontologia:
           descrição: "Detector ou alarme ou sinalização de emergência"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2249
+        nome: IDS_Req_2249
         classe: BIMBR.Requisito.P.Incêndio.Detector
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -44540,7 +44527,7 @@ Ontologia:
           descrição: "Detector ou alarme ou sinalização de emergência"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2250
+        nome: IDS_Req_2250
         classe: BIMBR.Requisito.P.Incêndio.Detector
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -44555,7 +44542,7 @@ Ontologia:
           descrição: "Detector ou alarme ou sinalização de emergência"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2251
+        nome: IDS_Req_2251
         classe: BIMBR.Requisito.P.Incêndio.Detector
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -44570,7 +44557,7 @@ Ontologia:
           descrição: "Detector ou alarme ou sinalização de emergência"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2252
+        nome: IDS_Req_2252
         classe: BIMBR.Requisito.P.Incêndio.Detector
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -44585,7 +44572,7 @@ Ontologia:
           descrição: "Detector ou alarme ou sinalização de emergência"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2253
+        nome: IDS_Req_2253
         classe: BIMBR.Requisito.P.Incêndio.Detector
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -44600,7 +44587,7 @@ Ontologia:
           descrição: "Detector ou alarme ou sinalização de emergência"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2254
+        nome: IDS_Req_2254
         classe: BIMBR.Requisito.P.Incêndio.Detector
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -44615,7 +44602,7 @@ Ontologia:
           descrição: "Detector ou alarme ou sinalização de emergência"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2255
+        nome: IDS_Req_2255
         classe: BIMBR.Requisito.P.Incêndio.Detector
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -44630,7 +44617,7 @@ Ontologia:
           descrição: "Detector ou alarme ou sinalização de emergência"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2256
+        nome: IDS_Req_2256
         classe: BIMBR.Requisito.P.Incêndio.Detector
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -44645,7 +44632,7 @@ Ontologia:
           descrição: "Detector ou alarme ou sinalização de emergência"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2257
+        nome: IDS_Req_2257
         classe: BIMBR.Requisito.P.Incêndio.Detector
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -44660,7 +44647,7 @@ Ontologia:
           descrição: "Detector ou alarme ou sinalização de emergência"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2258
+        nome: IDS_Req_2258
         classe: BIMBR.Requisito.P.Incêndio.Detector
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -44675,7 +44662,7 @@ Ontologia:
           descrição: "Detector ou alarme ou sinalização de emergência"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2259
+        nome: IDS_Req_2259
         classe: BIMBR.Requisito.P.Incêndio.Detector
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -44690,7 +44677,7 @@ Ontologia:
           descrição: "Detector ou alarme ou sinalização de emergência"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2260
+        nome: IDS_Req_2260
         classe: BIMBR.Requisito.P.Incêndio.Detector
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -44705,7 +44692,7 @@ Ontologia:
           descrição: "Detector ou alarme ou sinalização de emergência"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2261
+        nome: IDS_Req_2261
         classe: BIMBR.Requisito.P.Incêndio.Detector
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -44720,7 +44707,7 @@ Ontologia:
           descrição: "Detector ou alarme ou sinalização de emergência"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2262
+        nome: IDS_Req_2262
         classe: BIMBR.Requisito.P.Incêndio.Detector
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -44735,7 +44722,7 @@ Ontologia:
           descrição: "Detector ou alarme ou sinalização de emergência"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2263
+        nome: IDS_Req_2263
         classe: BIMBR.Requisito.P.Incêndio.Detector
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -44750,7 +44737,7 @@ Ontologia:
           descrição: "Detector ou alarme ou sinalização de emergência"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2264
+        nome: IDS_Req_2264
         classe: BIMBR.Requisito.P.Incêndio.Detector
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -44765,7 +44752,7 @@ Ontologia:
           descrição: "Detector ou alarme ou sinalização de emergência"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2265
+        nome: IDS_Req_2265
         classe: BIMBR.Requisito.P.Incêndio.Detector
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -44780,7 +44767,7 @@ Ontologia:
           descrição: "Detector ou alarme ou sinalização de emergência"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2266
+        nome: IDS_Req_2266
         classe: BIMBR.Requisito.P.Incêndio.Detector
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -44795,7 +44782,7 @@ Ontologia:
           descrição: "Detector ou alarme ou sinalização de emergência"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2267
+        nome: IDS_Req_2267
         classe: BIMBR.Requisito.P.Incêndio.Detector
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -44810,7 +44797,7 @@ Ontologia:
           descrição: "Detector ou alarme ou sinalização de emergência"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2268
+        nome: IDS_Req_2268
         classe: BIMBR.Requisito.P.Incêndio.Detector
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -44825,7 +44812,7 @@ Ontologia:
           descrição: "Detector ou alarme ou sinalização de emergência"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2269
+        nome: IDS_Req_2269
         classe: BIMBR.Requisito.P.Incêndio.Detector
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -44840,7 +44827,7 @@ Ontologia:
           descrição: "Detector ou alarme ou sinalização de emergência"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2270
+        nome: IDS_Req_2270
         classe: BIMBR.Requisito.P.Incêndio.Detector
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -44855,7 +44842,7 @@ Ontologia:
           descrição: "Detector ou alarme ou sinalização de emergência"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2271
+        nome: IDS_Req_2271
         classe: BIMBR.Requisito.P.Incêndio.Detector
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -44870,7 +44857,7 @@ Ontologia:
           descrição: "Detector ou alarme ou sinalização de emergência"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2272
+        nome: IDS_Req_2272
         classe: BIMBR.Requisito.P.Incêndio.Detector
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -44885,7 +44872,7 @@ Ontologia:
           descrição: "Detector ou alarme ou sinalização de emergência"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2273
+        nome: IDS_Req_2273
         classe: BIMBR.Requisito.P.Incêndio.Detector
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -44900,7 +44887,7 @@ Ontologia:
           descrição: "Detector ou alarme ou sinalização de emergência"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2274
+        nome: IDS_Req_2274
         classe: BIMBR.Requisito.P.Incêndio.Detector
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -44915,7 +44902,7 @@ Ontologia:
           descrição: "Detector ou alarme ou sinalização de emergência"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2275
+        nome: IDS_Req_2275
         classe: BIMBR.Requisito.P.Incêndio.Detector
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -44930,7 +44917,7 @@ Ontologia:
           descrição: "Detector ou alarme ou sinalização de emergência"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2276
+        nome: IDS_Req_2276
         classe: BIMBR.Requisito.P.SPDA
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -44945,7 +44932,7 @@ Ontologia:
           descrição: "SPDA (captação, descida, aterramento)"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2277
+        nome: IDS_Req_2277
         classe: BIMBR.Requisito.P.SPDA
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -44960,7 +44947,7 @@ Ontologia:
           descrição: "SPDA (captação, descida, aterramento)"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2278
+        nome: IDS_Req_2278
         classe: BIMBR.Requisito.P.SPDA
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -44975,7 +44962,7 @@ Ontologia:
           descrição: "SPDA (captação, descida, aterramento)"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2279
+        nome: IDS_Req_2279
         classe: BIMBR.Requisito.P.SPDA
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -44990,7 +44977,7 @@ Ontologia:
           descrição: "SPDA (captação, descida, aterramento)"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2280
+        nome: IDS_Req_2280
         classe: BIMBR.Requisito.P.SPDA
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -45005,7 +44992,7 @@ Ontologia:
           descrição: "SPDA (captação, descida, aterramento)"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2281
+        nome: IDS_Req_2281
         classe: BIMBR.Requisito.P.SPDA
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -45020,7 +45007,7 @@ Ontologia:
           descrição: "SPDA (captação, descida, aterramento)"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2282
+        nome: IDS_Req_2282
         classe: BIMBR.Requisito.P.SPDA
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -45035,7 +45022,7 @@ Ontologia:
           descrição: "SPDA (captação, descida, aterramento)"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2283
+        nome: IDS_Req_2283
         classe: BIMBR.Requisito.P.SPDA
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -45050,7 +45037,7 @@ Ontologia:
           descrição: "SPDA (captação, descida, aterramento)"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2284
+        nome: IDS_Req_2284
         classe: BIMBR.Requisito.P.SPDA
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -45065,7 +45052,7 @@ Ontologia:
           descrição: "SPDA (captação, descida, aterramento)"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2285
+        nome: IDS_Req_2285
         classe: BIMBR.Requisito.P.SPDA
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -45080,7 +45067,7 @@ Ontologia:
           descrição: "SPDA (captação, descida, aterramento)"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2286
+        nome: IDS_Req_2286
         classe: BIMBR.Requisito.P.SPDA
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -45095,7 +45082,7 @@ Ontologia:
           descrição: "SPDA (captação, descida, aterramento)"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2287
+        nome: IDS_Req_2287
         classe: BIMBR.Requisito.P.SPDA
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -45110,7 +45097,7 @@ Ontologia:
           descrição: "SPDA (captação, descida, aterramento)"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2288
+        nome: IDS_Req_2288
         classe: BIMBR.Requisito.P.SPDA
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -45125,7 +45112,7 @@ Ontologia:
           descrição: "SPDA (captação, descida, aterramento)"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2289
+        nome: IDS_Req_2289
         classe: BIMBR.Requisito.P.SPDA
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -45140,7 +45127,7 @@ Ontologia:
           descrição: "SPDA (captação, descida, aterramento)"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2290
+        nome: IDS_Req_2290
         classe: BIMBR.Requisito.P.SPDA
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -45155,7 +45142,7 @@ Ontologia:
           descrição: "SPDA (captação, descida, aterramento)"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2291
+        nome: IDS_Req_2291
         classe: BIMBR.Requisito.P.SPDA
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -45170,7 +45157,7 @@ Ontologia:
           descrição: "SPDA (captação, descida, aterramento)"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2292
+        nome: IDS_Req_2292
         classe: BIMBR.Requisito.P.SPDA
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -45185,7 +45172,7 @@ Ontologia:
           descrição: "SPDA (captação, descida, aterramento)"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2293
+        nome: IDS_Req_2293
         classe: BIMBR.Requisito.P.SPDA
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -45200,7 +45187,7 @@ Ontologia:
           descrição: "SPDA (captação, descida, aterramento)"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2294
+        nome: IDS_Req_2294
         classe: BIMBR.Requisito.P.SPDA
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -45215,7 +45202,7 @@ Ontologia:
           descrição: "SPDA (captação, descida, aterramento)"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2295
+        nome: IDS_Req_2295
         classe: BIMBR.Requisito.P.SPDA
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -45230,7 +45217,7 @@ Ontologia:
           descrição: "SPDA (captação, descida, aterramento)"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2296
+        nome: IDS_Req_2296
         classe: BIMBR.Requisito.P.SPDA
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -45245,7 +45232,7 @@ Ontologia:
           descrição: "SPDA (captação, descida, aterramento)"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2297
+        nome: IDS_Req_2297
         classe: BIMBR.Requisito.P.SPDA
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -45260,7 +45247,7 @@ Ontologia:
           descrição: "SPDA (captação, descida, aterramento)"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2298
+        nome: IDS_Req_2298
         classe: BIMBR.Requisito.P.SPDA
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -45275,7 +45262,7 @@ Ontologia:
           descrição: "SPDA (captação, descida, aterramento)"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2299
+        nome: IDS_Req_2299
         classe: BIMBR.Requisito.P.SPDA
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -45290,7 +45277,7 @@ Ontologia:
           descrição: "SPDA (captação, descida, aterramento)"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2300
+        nome: IDS_Req_2300
         classe: BIMBR.Requisito.P.SPDA
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -45305,7 +45292,7 @@ Ontologia:
           descrição: "SPDA (captação, descida, aterramento)"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2301
+        nome: IDS_Req_2301
         classe: BIMBR.Requisito.P.SPDA
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -45320,7 +45307,7 @@ Ontologia:
           descrição: "SPDA (captação, descida, aterramento)"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2302
+        nome: IDS_Req_2302
         classe: BIMBR.Requisito.P.SPDA
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -45335,7 +45322,7 @@ Ontologia:
           descrição: "SPDA (captação, descida, aterramento)"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2303
+        nome: IDS_Req_2303
         classe: BIMBR.Requisito.P.SPDA
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -45350,7 +45337,7 @@ Ontologia:
           descrição: "SPDA (captação, descida, aterramento)"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2304
+        nome: IDS_Req_2304
         classe: BIMBR.Requisito.P.SPDA
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -45365,7 +45352,7 @@ Ontologia:
           descrição: "SPDA (captação, descida, aterramento)"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2305
+        nome: IDS_Req_2305
         classe: BIMBR.Requisito.P.SPDA
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -45380,7 +45367,7 @@ Ontologia:
           descrição: "SPDA (captação, descida, aterramento)"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2306
+        nome: IDS_Req_2306
         classe: BIMBR.Requisito.P.SPDA
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -45395,7 +45382,7 @@ Ontologia:
           descrição: "SPDA (captação, descida, aterramento)"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2307
+        nome: IDS_Req_2307
         classe: BIMBR.Requisito.P.SPDA
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -45410,7 +45397,7 @@ Ontologia:
           descrição: "SPDA (captação, descida, aterramento)"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2308
+        nome: IDS_Req_2308
         classe: BIMBR.Requisito.P.SPDA
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -45425,7 +45412,7 @@ Ontologia:
           descrição: "SPDA (captação, descida, aterramento)"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2309
+        nome: IDS_Req_2309
         classe: BIMBR.Requisito.P.SPDA
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -45440,7 +45427,7 @@ Ontologia:
           descrição: "SPDA (captação, descida, aterramento)"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2310
+        nome: IDS_Req_2310
         classe: BIMBR.Requisito.P.SPDA
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -45455,7 +45442,7 @@ Ontologia:
           descrição: "SPDA (captação, descida, aterramento)"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2311
+        nome: IDS_Req_2311
         classe: BIMBR.Requisito.P.SPDA
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -45470,7 +45457,7 @@ Ontologia:
           descrição: "SPDA (captação, descida, aterramento)"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2312
+        nome: IDS_Req_2312
         classe: BIMBR.Requisito.P.SPDA
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -45485,7 +45472,7 @@ Ontologia:
           descrição: "SPDA (captação, descida, aterramento)"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2313
+        nome: IDS_Req_2313
         classe: BIMBR.Requisito.P.SPDA
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -45500,7 +45487,7 @@ Ontologia:
           descrição: "SPDA (captação, descida, aterramento)"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2314
+        nome: IDS_Req_2314
         classe: BIMBR.Requisito.P.SPDA
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -45515,7 +45502,7 @@ Ontologia:
           descrição: "SPDA (captação, descida, aterramento)"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2315
+        nome: IDS_Req_2315
         classe: BIMBR.Requisito.P.SPDA
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -45530,7 +45517,7 @@ Ontologia:
           descrição: "SPDA (captação, descida, aterramento)"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2316
+        nome: IDS_Req_2316
         classe: BIMBR.Requisito.P.SPDA
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -45545,7 +45532,7 @@ Ontologia:
           descrição: "SPDA (captação, descida, aterramento)"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2317
+        nome: IDS_Req_2317
         classe: BIMBR.Requisito.P.SPDA
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -45560,7 +45547,7 @@ Ontologia:
           descrição: "SPDA (captação, descida, aterramento)"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2318
+        nome: IDS_Req_2318
         classe: BIMBR.Requisito.P.SPDA
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -45575,7 +45562,7 @@ Ontologia:
           descrição: "SPDA (captação, descida, aterramento)"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2319
+        nome: IDS_Req_2319
         classe: BIMBR.Requisito.P.SPDA
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -45590,7 +45577,7 @@ Ontologia:
           descrição: "SPDA (captação, descida, aterramento)"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2320
+        nome: IDS_Req_2320
         classe: BIMBR.Requisito.P.SPDA
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -45605,7 +45592,7 @@ Ontologia:
           descrição: "SPDA (captação, descida, aterramento)"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2321
+        nome: IDS_Req_2321
         classe: BIMBR.Requisito.P.SPDA
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -45620,7 +45607,7 @@ Ontologia:
           descrição: "SPDA (captação, descida, aterramento)"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2322
+        nome: IDS_Req_2322
         classe: BIMBR.Requisito.P.SPDA
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -45635,7 +45622,7 @@ Ontologia:
           descrição: "SPDA (captação, descida, aterramento)"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2323
+        nome: IDS_Req_2323
         classe: BIMBR.Requisito.P.SPDA
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -45650,7 +45637,7 @@ Ontologia:
           descrição: "SPDA (captação, descida, aterramento)"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2324
+        nome: IDS_Req_2324
         classe: BIMBR.Requisito.P.SPDA
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
@@ -45665,7 +45652,7 @@ Ontologia:
           descrição: "SPDA (captação, descida, aterramento)"
 
     - Indivíduo:
-        nome: IDS_Ind_Rq_2325
+        nome: IDS_Req_2325
         classe: BIMBR.Requisito.P.SPDA
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
