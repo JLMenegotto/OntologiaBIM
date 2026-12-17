@@ -16,7 +16,7 @@
 	  bim:Info "RaizProp: BIMProp"@pt ;
 	  bim:Info "RaizData: BIMData"@pt ;
 	  bim:Info "URI: https://github.com/JLMenegotto/RepoOnto#"@pt ;
-	  bim:Info "DataHora: 16/12/2026 19:54:07"@pt ;
+	  bim:Info "DataHora: 16/12/2026 21:26:21"@pt ;
 	  bim:Projeto "Projeto-Cidade: Rio de Janeiro"@pt ;
 	  bim:Projeto "Projeto-Endereço: Athos da Silveira Ramos 149"@pt ;
 	  bim:Projeto "Projeto-Prédio: Centro de Tecnologia"@pt ;
@@ -51,7 +51,7 @@
 	  bim:Fonte "Fonte-ObrasGov: https://www.gov.br/obrasgov/pt-br/assuntos/bim-obras-publicas/anexo-nacional-bim"@pt ;
 	  bim:Ontologia "Ontologia-Tema: TSB"@pt ;
 	  bim:Ontologia "Ontologia-Autor: Prof. José Luis Menegotto - DEG/POLI/UFRJ"@pt ;
-	  bim:Ontologia "Ontologia-DataHora: 16/12/2026 19:54:08"@pt ;
+	  bim:Ontologia "Ontologia-DataHora: 16/12/2026 21:26:22"@pt ;
 	  bim:Ontologia "Ontologia-Advertência: Conceitos de elementos da Taxonomia Sustentável Brasileira TSB T e do Sistema de Classificação de Atividades Econômicas"@pt ;
 	  bim:Ontologia "Ontologia-Aviso: Conceptos de elementos de la Taxonomía Sostenible Brasileña TSB T y del Sistema de Clasificación de Actividades Económicas"@es ;
 	  bim:Ontologia "Ontologia-Alert: Concepts of elements of the Brazilian Sustainable Taxonomy TSB T and the Economic Activities Classification System"@en ;
@@ -10516,6 +10516,22 @@ bim:Setor.Econômico rdf:type  owl:Class  ;
 bim:IDS_NACIONAL  rdf:type  owl:NamedIndividual , bim:BIMBR.Especificações ;
      bim:descrição   "Conteiner principal da Especificação mínima de requisitos BIM para administração publica."  . 
 
+bim:IDS_BR_Anexos  rdf:type  owl:NamedIndividual , bim:BIMBR.Anexo ;
+     bim:é.pertencente.a   bim:IDS_NACIONAL ;
+     bim:descrição   "Conteiner dos apêndices de requisitos BIM para administração publica."  . 
+
+bim:IDS_BR_Aplicabilidade  rdf:type  owl:NamedIndividual , bim:BIMBR.Anexo ;
+     bim:é.pertencente.a   bim:IDS_NACIONAL ;
+     bim:descrição   "Conteiner das condições de aplicabilidade dos requisitos catalogadas."  . 
+
+bim:IDS_BR_Disciplinas  rdf:type  owl:NamedIndividual , bim:BIMBR.Anexo ;
+     bim:é.pertencente.a   bim:IDS_NACIONAL ;
+     bim:descrição   "Conteiner das disciplinas catalogadas para requisitos BIM na administração publica."  . 
+
+bim:IDS_BR_Requisitos  rdf:type  owl:NamedIndividual , bim:BIMBR.Anexo ;
+     bim:é.pertencente.a   bim:IDS_NACIONAL ;
+     bim:descrição   "Conteiner dos requisitos catalogadas para requisitos BIM na administração publica."  . 
+
 bim:Edital_001_Antes  rdf:type  owl:NamedIndividual , bim:BIMBR.Edital ;
      bim:código   "ED-01012X" ;
      bim:descrição   "Edital utilizado como exemplo para a formualção do IDS. Indica a Fase previa do edital (preparação, decisões de participação, etc)."  . 
@@ -10552,22 +10568,6 @@ bim:G_Rio.WGS84  rdf:type  owl:NamedIndividual , bim:Geo.CRS ;
 bim:G_Rio.UTM  rdf:type  owl:NamedIndividual , bim:Geo.CRS ;
      bim:descrição   "Coordinate Reference System (CRS) ou Sistema de Referência de Coordenadas (SRC)" ;
      bim:descrição   "Rio de Janeiro = EPSG:4326 - WGS 84 / Pseudo-Mercator (Usado em Google Maps, OpenStreetMap e mapas web)."  . 
-
-bim:IDS_BR_Anexos  rdf:type  owl:NamedIndividual , bim:BIMBR.Anexo ;
-     bim:é.pertencente.a   bim:IDS_NACIONAL ;
-     bim:descrição   "Conteiner dos apêndices de requisitos BIM para administração publica."  . 
-
-bim:IDS_BR_Aplicabilidade  rdf:type  owl:NamedIndividual , bim:BIMBR.Anexo ;
-     bim:é.pertencente.a   bim:IDS_NACIONAL ;
-     bim:descrição   "Conteiner das condições de aplicabilidade dos requisitos catalogadas."  . 
-
-bim:IDS_BR_Disciplinas  rdf:type  owl:NamedIndividual , bim:BIMBR.Anexo ;
-     bim:é.pertencente.a   bim:IDS_NACIONAL ;
-     bim:descrição   "Conteiner das disciplinas catalogadas para requisitos BIM na administração publica."  . 
-
-bim:IDS_BR_Requisitos  rdf:type  owl:NamedIndividual , bim:BIMBR.Anexo ;
-     bim:é.pertencente.a   bim:IDS_NACIONAL ;
-     bim:descrição   "Conteiner dos requisitos catalogadas para requisitos BIM na administração publica."  . 
 
 bim:IDS_BR_A  rdf:type  owl:NamedIndividual , bim:BIMBR.Anexo ;
      bim:é.pertencente.a   bim:IDS_BR_Anexos ;
@@ -10652,34 +10652,34 @@ bim:IDS_BR_J  rdf:type  owl:NamedIndividual , bim:BIMBR.Anexo ;
 bim:IDS_BR_Bloco_1  rdf:type  owl:NamedIndividual , bim:BIMBR.Anexo ;
      bim:é.pertencente.a   bim:IDS_BR_A ;
      bim:bimbr.eixo   "Modificador" ;
-     bim:descrição   "MD-2 Lotes ou contratos simultâneos" ;
+     bim:bimbr.ficha.bloco   "Bloco 1 — Identificação (reaproveitar o que o Termo de Referência e, no repasse, o Transferegov/ObrasGov já registram)" ;
      bim:como.registrar   "S ou N (seção 4.3)" ;
      bim:bimbr.valor   "Colocar o valor do projeto" ;
-     bim:bimbr.ficha.bloco   "Bloco 1 — Identificação (reaproveitar o que o Termo de Referência e, no repasse, o Transferegov/ObrasGov já registram)"  . 
+     bim:descrição   "MD-2 Lotes ou contratos simultâneos"  . 
 
 bim:IDS_BR_Bloco_2  rdf:type  owl:NamedIndividual , bim:BIMBR.Anexo ;
      bim:é.pertencente.a   bim:IDS_BR_A ;
      bim:bimbr.eixo   "Modificador" ;
-     bim:descrição   "MD-3 Financiador, gestor do programa ou mandatária (repasse)" ;
+     bim:bimbr.ficha.bloco   "Bloco 2 — Caracterização da contratação (eixos de aplicação: objeto, modificadores, fases, usos)." ;
      bim:como.registrar   "S ou N (seção 4.3)" ;
      bim:bimbr.valor   "Colocar o valor do projeto" ;
-     bim:bimbr.ficha.bloco   "Bloco 2 — Caracterização da contratação (eixos de aplicação: objeto, modificadores, fases, usos)."  . 
+     bim:descrição   "MD-3 Financiador, gestor do programa ou mandatária (repasse)"  . 
 
 bim:IDS_BR_Bloco_3  rdf:type  owl:NamedIndividual , bim:BIMBR.Anexo ;
      bim:é.pertencente.a   bim:IDS_BR_A ;
      bim:bimbr.eixo   "Modificador" ;
-     bim:descrição   "MD-3 Financiador, gestor do programa ou mandatária (repasse)" ;
+     bim:bimbr.ficha.bloco   "Bloco 3 — Parâmetros técnicos da contratação (valores padrão nacionais quando o órgão não fixar outro)" ;
      bim:como.registrar   "S ou N (seção 4.3)" ;
      bim:bimbr.valor   "Colocar o valor do projeto" ;
-     bim:bimbr.ficha.bloco   "Bloco 3 — Parâmetros técnicos da contratação (valores padrão nacionais quando o órgão não fixar outro)"  . 
+     bim:descrição   "MD-3 Financiador, gestor do programa ou mandatária (repasse)"  . 
 
 bim:IDS_BR_Bloco_4  rdf:type  owl:NamedIndividual , bim:BIMBR.Anexo ;
      bim:é.pertencente.a   bim:IDS_BR_A ;
      bim:bimbr.eixo   "Modificador" ;
-     bim:descrição   "MD-3 Financiador, gestor do programa ou mandatária (repasse)" ;
+     bim:bimbr.ficha.bloco   "Bloco 4 — Informação para a análise do repasse (só com MD-3)" ;
      bim:como.registrar   "S ou N (seção 4.3)" ;
      bim:bimbr.valor   "Colocar o valor do projeto" ;
-     bim:bimbr.ficha.bloco   "Bloco 4 — Informação para a análise do repasse (só com MD-3)"  . 
+     bim:descrição   "MD-3 Financiador, gestor do programa ou mandatária (repasse)"  . 
 
 bim:IDS_BR_B_01  rdf:type  owl:NamedIndividual , bim:BIMBR.Código ;
      bim:é.pertencente.a   bim:IDS_BR_B ;
@@ -11152,9 +11152,9 @@ bim:IDS_BR_A1.01  rdf:type  owl:NamedIndividual , bim:BIMBR.Código ;
      bim:bimbr.código   "A1.01" ;
      bim:bimbr.apêndice   "Anexo A" ;
      bim:bimbr.ficha.bloco   "Bloco 1" ;
-     bim:descrição   "identificação do TR e do processo" ;
      bim:como.registrar   "Número do Termo de Referência e do processo administrativo. Copiar do TR." ;
-     bim:bimbr.valor   "Colocar o valor do projeto"  . 
+     bim:bimbr.valor   "Colocar o valor do projeto" ;
+     bim:descrição   "identificação do TR e do processo"  . 
 
 bim:IDS_BR_A1.02  rdf:type  owl:NamedIndividual , bim:BIMBR.Código ;
      bim:é.pertencente.a   bim:IDS_BR_A ;
@@ -11163,9 +11163,9 @@ bim:IDS_BR_A1.02  rdf:type  owl:NamedIndividual , bim:BIMBR.Código ;
      bim:bimbr.código   "A1.02" ;
      bim:bimbr.apêndice   "Anexo A" ;
      bim:bimbr.ficha.bloco   "Bloco 1" ;
-     bim:descrição   "objeto: projeto, obra, projeto e obra, fiscalização, outro" ;
      bim:como.registrar   "Uma das opções: projeto, obra, projeto e obra, fiscalização ou outro. O detalhe (OB-1 a OB-9) vai no campo A2.02." ;
-     bim:bimbr.valor   "Colocar o valor do projeto"  . 
+     bim:bimbr.valor   "Colocar o valor do projeto" ;
+     bim:descrição   "objeto: projeto, obra, projeto e obra, fiscalização, outro"  . 
 
 bim:IDS_BR_A1.03  rdf:type  owl:NamedIndividual , bim:BIMBR.Código ;
      bim:é.pertencente.a   bim:IDS_BR_A ;
@@ -11174,9 +11174,9 @@ bim:IDS_BR_A1.03  rdf:type  owl:NamedIndividual , bim:BIMBR.Código ;
      bim:bimbr.código   "A1.03" ;
      bim:bimbr.apêndice   "Anexo A" ;
      bim:bimbr.ficha.bloco   "Bloco 1" ;
-     bim:descrição   "nome e código do empreendimento" ;
      bim:como.registrar   "Nome e código do empreendimento. O código é o mesmo usado em IfcProject.Name (RQ-6.06) e nos nomes dos contêineres." ;
-     bim:bimbr.valor   "Colocar o valor do projeto"  . 
+     bim:bimbr.valor   "Colocar o valor do projeto" ;
+     bim:descrição   "nome e código do empreendimento"  . 
 
 bim:IDS_BR_A2.OB  rdf:type  owl:NamedIndividual , bim:BIMBR.Código ;
      bim:é.pertencente.a   bim:IDS_BR_A ;
@@ -11185,9 +11185,9 @@ bim:IDS_BR_A2.OB  rdf:type  owl:NamedIndividual , bim:BIMBR.Código ;
      bim:bimbr.código   "A2.OB" ;
      bim:bimbr.apêndice   "Anexo A" ;
      bim:bimbr.ficha.bloco   "Bloco 2" ;
-     bim:descrição   "Objeto da contratação (seção 4.2)" ;
      bim:como.registrar   "OB-1 levantamento · OB-2 só projeto · OB-3 adaptação de projeto de referência e obra · OB-4 obra com projeto em modelos BIM · OB-5 obra com projeto em desenhos 2D · OB-6 projeto e obra · OB-7 operação e manutenção · OB-8 concessão/PPP · OB-9 gerenciamento ou apoio" ;
-     bim:bimbr.valor   "Colocar o valor do projeto"  . 
+     bim:bimbr.valor   "Colocar o valor do projeto" ;
+     bim:descrição   "Objeto da contratação (seção 4.2)"  . 
 
 bim:IDS_BR_A2.RG  rdf:type  owl:NamedIndividual , bim:BIMBR.Código ;
      bim:é.pertencente.a   bim:IDS_BR_A ;
@@ -11196,9 +11196,9 @@ bim:IDS_BR_A2.RG  rdf:type  owl:NamedIndividual , bim:BIMBR.Código ;
      bim:bimbr.código   "A2.RG" ;
      bim:bimbr.apêndice   "Anexo A" ;
      bim:bimbr.ficha.bloco   "Bloco 2" ;
-     bim:descrição   "Regime de execução (Lei nº 14.133/2021, art. 46)" ;
      bim:como.registrar   "Define a trilha de medição (RQ-10.15): preço unitário → quantidade por pacote; demais regimes → eventos de pagamento." ;
-     bim:bimbr.valor   "Colocar o valor do projeto"  . 
+     bim:bimbr.valor   "Colocar o valor do projeto" ;
+     bim:descrição   "Regime de execução (Lei nº 14.133/2021, art. 46)"  . 
 
 bim:IDS_BR_A2.MD1  rdf:type  owl:NamedIndividual , bim:BIMBR.Código ;
      bim:é.pertencente.a   bim:IDS_BR_A ;
@@ -11207,9 +11207,9 @@ bim:IDS_BR_A2.MD1  rdf:type  owl:NamedIndividual , bim:BIMBR.Código ;
      bim:bimbr.código   "A2.MD1" ;
      bim:bimbr.apêndice   "Anexo A" ;
      bim:bimbr.ficha.bloco   "Bloco 2" ;
-     bim:descrição   "MD-1 Edificação existente ou terreno com interferências" ;
      bim:como.registrar   "S ou N (seção 4.3)" ;
-     bim:bimbr.valor   "Colocar o valor do projeto"  . 
+     bim:bimbr.valor   "Colocar o valor do projeto" ;
+     bim:descrição   "MD-1 Edificação existente ou terreno com interferências"  . 
 
 bim:IDS_BR_A2.MD2  rdf:type  owl:NamedIndividual , bim:BIMBR.Código ;
      bim:é.pertencente.a   bim:IDS_BR_A ;
@@ -11218,9 +11218,9 @@ bim:IDS_BR_A2.MD2  rdf:type  owl:NamedIndividual , bim:BIMBR.Código ;
      bim:bimbr.código   "A2.MD2" ;
      bim:bimbr.apêndice   "Anexo A" ;
      bim:bimbr.ficha.bloco   "Bloco 2" ;
-     bim:descrição   "MD-2 Lotes ou contratos simultâneos" ;
      bim:como.registrar   "S ou N (seção 4.3)" ;
-     bim:bimbr.valor   "Colocar o valor do projeto"  . 
+     bim:bimbr.valor   "Colocar o valor do projeto" ;
+     bim:descrição   "MD-2 Lotes ou contratos simultâneos"  . 
 
 bim:IDS_BR_A2.MD3  rdf:type  owl:NamedIndividual , bim:BIMBR.Código ;
      bim:é.pertencente.a   bim:IDS_BR_A ;
@@ -11229,9 +11229,9 @@ bim:IDS_BR_A2.MD3  rdf:type  owl:NamedIndividual , bim:BIMBR.Código ;
      bim:bimbr.código   "A2.MD3" ;
      bim:bimbr.apêndice   "Anexo A" ;
      bim:bimbr.ficha.bloco   "Bloco 2" ;
-     bim:descrição   "MD-3 Financiador, gestor do programa ou mandatária (repasse)" ;
      bim:como.registrar   "S ou N (seção 4.3)" ;
-     bim:bimbr.valor   "Colocar o valor do projeto"  . 
+     bim:bimbr.valor   "Colocar o valor do projeto" ;
+     bim:descrição   "MD-3 Financiador, gestor do programa ou mandatária (repasse)"  . 
 
 bim:IDS_BR_A2.MD4  rdf:type  owl:NamedIndividual , bim:BIMBR.Código ;
      bim:é.pertencente.a   bim:IDS_BR_A ;
@@ -11240,9 +11240,9 @@ bim:IDS_BR_A2.MD4  rdf:type  owl:NamedIndividual , bim:BIMBR.Código ;
      bim:bimbr.código   "A2.MD4" ;
      bim:bimbr.apêndice   "Anexo A" ;
      bim:bimbr.ficha.bloco   "Bloco 2" ;
-     bim:descrição   "MD-4 Execução direta pela equipe do órgão" ;
      bim:como.registrar   "S ou N (seção 4.3)" ;
-     bim:bimbr.valor   "Colocar o valor do projeto"  . 
+     bim:bimbr.valor   "Colocar o valor do projeto" ;
+     bim:descrição   "MD-4 Execução direta pela equipe do órgão"  . 
 
 bim:IDS_BR_A2.F0  rdf:type  owl:NamedIndividual , bim:BIMBR.Código ;
      bim:é.pertencente.a   bim:IDS_BR_A ;
@@ -11251,9 +11251,9 @@ bim:IDS_BR_A2.F0  rdf:type  owl:NamedIndividual , bim:BIMBR.Código ;
      bim:bimbr.código   "A2.F0" ;
      bim:bimbr.apêndice   "Anexo A" ;
      bim:bimbr.ficha.bloco   "Bloco 2" ;
-     bim:descrição   "F0 Planejamento e condições existentes" ;
      bim:como.registrar   "S ou N (seção 4.4; RQ-1.02)" ;
-     bim:bimbr.valor   "Colocar o valor do projeto"  . 
+     bim:bimbr.valor   "Colocar o valor do projeto" ;
+     bim:descrição   "F0 Planejamento e condições existentes"  . 
 
 bim:IDS_BR_A2.F1  rdf:type  owl:NamedIndividual , bim:BIMBR.Código ;
      bim:é.pertencente.a   bim:IDS_BR_A ;
@@ -11262,9 +11262,9 @@ bim:IDS_BR_A2.F1  rdf:type  owl:NamedIndividual , bim:BIMBR.Código ;
      bim:bimbr.código   "A2.F1" ;
      bim:bimbr.apêndice   "Anexo A" ;
      bim:bimbr.ficha.bloco   "Bloco 2" ;
-     bim:descrição   "F1 Estudo preliminar" ;
      bim:como.registrar   "S ou N (seção 4.4; RQ-1.02)" ;
-     bim:bimbr.valor   "Colocar o valor do projeto"  . 
+     bim:bimbr.valor   "Colocar o valor do projeto" ;
+     bim:descrição   "F1 Estudo preliminar"  . 
 
 bim:IDS_BR_A2.F2  rdf:type  owl:NamedIndividual , bim:BIMBR.Código ;
      bim:é.pertencente.a   bim:IDS_BR_A ;
@@ -11273,9 +11273,9 @@ bim:IDS_BR_A2.F2  rdf:type  owl:NamedIndividual , bim:BIMBR.Código ;
      bim:bimbr.código   "A2.F2" ;
      bim:bimbr.apêndice   "Anexo A" ;
      bim:bimbr.ficha.bloco   "Bloco 2" ;
-     bim:descrição   "F2 Anteprojeto" ;
      bim:como.registrar   "S ou N (seção 4.4; RQ-1.02)" ;
-     bim:bimbr.valor   "Colocar o valor do projeto"  . 
+     bim:bimbr.valor   "Colocar o valor do projeto" ;
+     bim:descrição   "F2 Anteprojeto"  . 
 
 bim:IDS_BR_A2.F3  rdf:type  owl:NamedIndividual , bim:BIMBR.Código ;
      bim:é.pertencente.a   bim:IDS_BR_A ;
@@ -11284,9 +11284,9 @@ bim:IDS_BR_A2.F3  rdf:type  owl:NamedIndividual , bim:BIMBR.Código ;
      bim:bimbr.código   "A2.F3" ;
      bim:bimbr.apêndice   "Anexo A" ;
      bim:bimbr.ficha.bloco   "Bloco 2" ;
-     bim:descrição   "F3 Projeto básico" ;
      bim:como.registrar   "S ou N (seção 4.4; RQ-1.02)" ;
-     bim:bimbr.valor   "Colocar o valor do projeto"  . 
+     bim:bimbr.valor   "Colocar o valor do projeto" ;
+     bim:descrição   "F3 Projeto básico"  . 
 
 bim:IDS_BR_A2.F4  rdf:type  owl:NamedIndividual , bim:BIMBR.Código ;
      bim:é.pertencente.a   bim:IDS_BR_A ;
@@ -11295,9 +11295,9 @@ bim:IDS_BR_A2.F4  rdf:type  owl:NamedIndividual , bim:BIMBR.Código ;
      bim:bimbr.código   "A2.F4" ;
      bim:bimbr.apêndice   "Anexo A" ;
      bim:bimbr.ficha.bloco   "Bloco 2" ;
-     bim:descrição   "F4 Projeto executivo" ;
      bim:como.registrar   "S ou N (seção 4.4; RQ-1.02)" ;
-     bim:bimbr.valor   "Colocar o valor do projeto"  . 
+     bim:bimbr.valor   "Colocar o valor do projeto" ;
+     bim:descrição   "F4 Projeto executivo"  . 
 
 bim:IDS_BR_A2.F5  rdf:type  owl:NamedIndividual , bim:BIMBR.Código ;
      bim:é.pertencente.a   bim:IDS_BR_A ;
@@ -11306,9 +11306,9 @@ bim:IDS_BR_A2.F5  rdf:type  owl:NamedIndividual , bim:BIMBR.Código ;
      bim:bimbr.código   "A2.F5" ;
      bim:bimbr.apêndice   "Anexo A" ;
      bim:bimbr.ficha.bloco   "Bloco 2" ;
-     bim:descrição   "F5 Execução" ;
      bim:como.registrar   "S ou N (seção 4.4; RQ-1.02)" ;
-     bim:bimbr.valor   "Colocar o valor do projeto"  . 
+     bim:bimbr.valor   "Colocar o valor do projeto" ;
+     bim:descrição   "F5 Execução"  . 
 
 bim:IDS_BR_A2.F6  rdf:type  owl:NamedIndividual , bim:BIMBR.Código ;
      bim:é.pertencente.a   bim:IDS_BR_A ;
@@ -11317,9 +11317,9 @@ bim:IDS_BR_A2.F6  rdf:type  owl:NamedIndividual , bim:BIMBR.Código ;
      bim:bimbr.código   "A2.F6" ;
      bim:bimbr.apêndice   "Anexo A" ;
      bim:bimbr.ficha.bloco   "Bloco 2" ;
-     bim:descrição   "F6 Como construído e recebimento" ;
      bim:como.registrar   "S ou N (seção 4.4; RQ-1.02)" ;
-     bim:bimbr.valor   "Colocar o valor do projeto"  . 
+     bim:bimbr.valor   "Colocar o valor do projeto" ;
+     bim:descrição   "F6 Como construído e recebimento"  . 
 
 bim:IDS_BR_A2.F7  rdf:type  owl:NamedIndividual , bim:BIMBR.Código ;
      bim:é.pertencente.a   bim:IDS_BR_A ;
@@ -11328,9 +11328,9 @@ bim:IDS_BR_A2.F7  rdf:type  owl:NamedIndividual , bim:BIMBR.Código ;
      bim:bimbr.código   "A2.F7" ;
      bim:bimbr.apêndice   "Anexo A" ;
      bim:bimbr.ficha.bloco   "Bloco 2" ;
-     bim:descrição   "F7 Operação e manutenção" ;
      bim:como.registrar   "S ou N (seção 4.4; RQ-1.02)" ;
-     bim:bimbr.valor   "Colocar o valor do projeto"  . 
+     bim:bimbr.valor   "Colocar o valor do projeto" ;
+     bim:descrição   "F7 Operação e manutenção"  . 
 
 bim:IDS_BR_A2.U01  rdf:type  owl:NamedIndividual , bim:BIMBR.Código ;
      bim:é.pertencente.a   bim:IDS_BR_A ;
@@ -11339,9 +11339,9 @@ bim:IDS_BR_A2.U01  rdf:type  owl:NamedIndividual , bim:BIMBR.Código ;
      bim:bimbr.código   "A2.U01" ;
      bim:bimbr.apêndice   "Anexo A" ;
      bim:bimbr.ficha.bloco   "Bloco 2" ;
-     bim:descrição   "U-01 Levantamento das condições existentes" ;
      bim:como.registrar   "S ou N (seção 5.1; RQ-5.01). Com produção de projeto, U-03 a U-07 são obrigatórios." ;
-     bim:bimbr.valor   "Colocar o valor do projeto"  . 
+     bim:bimbr.valor   "Colocar o valor do projeto" ;
+     bim:descrição   "U-01 Levantamento das condições existentes"  . 
 
 bim:IDS_BR_A2.U02  rdf:type  owl:NamedIndividual , bim:BIMBR.Código ;
      bim:é.pertencente.a   bim:IDS_BR_A ;
@@ -11350,9 +11350,9 @@ bim:IDS_BR_A2.U02  rdf:type  owl:NamedIndividual , bim:BIMBR.Código ;
      bim:bimbr.código   "A2.U02" ;
      bim:bimbr.apêndice   "Anexo A" ;
      bim:bimbr.ficha.bloco   "Bloco 2" ;
-     bim:descrição   "U-02 Programa, alternativas e desempenho" ;
      bim:como.registrar   "S ou N (seção 5.1; RQ-5.01). Com produção de projeto, U-03 a U-07 são obrigatórios." ;
-     bim:bimbr.valor   "Colocar o valor do projeto"  . 
+     bim:bimbr.valor   "Colocar o valor do projeto" ;
+     bim:descrição   "U-02 Programa, alternativas e desempenho"  . 
 
 bim:IDS_BR_A2.U03  rdf:type  owl:NamedIndividual , bim:BIMBR.Código ;
      bim:é.pertencente.a   bim:IDS_BR_A ;
@@ -11361,9 +11361,9 @@ bim:IDS_BR_A2.U03  rdf:type  owl:NamedIndividual , bim:BIMBR.Código ;
      bim:bimbr.código   "A2.U03" ;
      bim:bimbr.apêndice   "Anexo A" ;
      bim:bimbr.ficha.bloco   "Bloco 2" ;
-     bim:descrição   "U-03 Elaboração dos modelos das disciplinas" ;
      bim:como.registrar   "S ou N (seção 5.1; RQ-5.01). Com produção de projeto, U-03 a U-07 são obrigatórios." ;
-     bim:bimbr.valor   "Colocar o valor do projeto"  . 
+     bim:bimbr.valor   "Colocar o valor do projeto" ;
+     bim:descrição   "U-03 Elaboração dos modelos das disciplinas"  . 
 
 bim:IDS_BR_A2.U04  rdf:type  owl:NamedIndividual , bim:BIMBR.Código ;
      bim:é.pertencente.a   bim:IDS_BR_A ;
@@ -11372,9 +11372,9 @@ bim:IDS_BR_A2.U04  rdf:type  owl:NamedIndividual , bim:BIMBR.Código ;
      bim:bimbr.código   "A2.U04" ;
      bim:bimbr.apêndice   "Anexo A" ;
      bim:bimbr.ficha.bloco   "Bloco 2" ;
-     bim:descrição   "U-04 Detecção de interferências e compatibilização" ;
      bim:como.registrar   "S ou N (seção 5.1; RQ-5.01). Com produção de projeto, U-03 a U-07 são obrigatórios." ;
-     bim:bimbr.valor   "Colocar o valor do projeto"  . 
+     bim:bimbr.valor   "Colocar o valor do projeto" ;
+     bim:descrição   "U-04 Detecção de interferências e compatibilização"  . 
 
 bim:IDS_BR_A2.U05  rdf:type  owl:NamedIndividual , bim:BIMBR.Código ;
      bim:é.pertencente.a   bim:IDS_BR_A ;
@@ -11383,9 +11383,9 @@ bim:IDS_BR_A2.U05  rdf:type  owl:NamedIndividual , bim:BIMBR.Código ;
      bim:bimbr.código   "A2.U05" ;
      bim:bimbr.apêndice   "Anexo A" ;
      bim:bimbr.ficha.bloco   "Bloco 2" ;
-     bim:descrição   "U-05 Revisão dos modelos" ;
      bim:como.registrar   "S ou N (seção 5.1; RQ-5.01). Com produção de projeto, U-03 a U-07 são obrigatórios." ;
-     bim:bimbr.valor   "Colocar o valor do projeto"  . 
+     bim:bimbr.valor   "Colocar o valor do projeto" ;
+     bim:descrição   "U-05 Revisão dos modelos"  . 
 
 bim:IDS_BR_A2.U06  rdf:type  owl:NamedIndividual , bim:BIMBR.Código ;
      bim:é.pertencente.a   bim:IDS_BR_A ;
@@ -11394,9 +11394,9 @@ bim:IDS_BR_A2.U06  rdf:type  owl:NamedIndividual , bim:BIMBR.Código ;
      bim:bimbr.código   "A2.U06" ;
      bim:bimbr.apêndice   "Anexo A" ;
      bim:bimbr.ficha.bloco   "Bloco 2" ;
-     bim:descrição   "U-06 Extração de quantitativos" ;
      bim:como.registrar   "S ou N (seção 5.1; RQ-5.01). Com produção de projeto, U-03 a U-07 são obrigatórios." ;
-     bim:bimbr.valor   "Colocar o valor do projeto"  . 
+     bim:bimbr.valor   "Colocar o valor do projeto" ;
+     bim:descrição   "U-06 Extração de quantitativos"  . 
 
 bim:IDS_BR_A2.U07  rdf:type  owl:NamedIndividual , bim:BIMBR.Código ;
      bim:é.pertencente.a   bim:IDS_BR_A ;
@@ -11405,9 +11405,9 @@ bim:IDS_BR_A2.U07  rdf:type  owl:NamedIndividual , bim:BIMBR.Código ;
      bim:bimbr.código   "A2.U07" ;
      bim:bimbr.apêndice   "Anexo A" ;
      bim:bimbr.ficha.bloco   "Bloco 2" ;
-     bim:descrição   "U-07 Documentação gráfica extraída dos modelos" ;
      bim:como.registrar   "S ou N (seção 5.1; RQ-5.01). Com produção de projeto, U-03 a U-07 são obrigatórios." ;
-     bim:bimbr.valor   "Colocar o valor do projeto"  . 
+     bim:bimbr.valor   "Colocar o valor do projeto" ;
+     bim:descrição   "U-07 Documentação gráfica extraída dos modelos"  . 
 
 bim:IDS_BR_A2.U08  rdf:type  owl:NamedIndividual , bim:BIMBR.Código ;
      bim:é.pertencente.a   bim:IDS_BR_A ;
@@ -11416,9 +11416,9 @@ bim:IDS_BR_A2.U08  rdf:type  owl:NamedIndividual , bim:BIMBR.Código ;
      bim:bimbr.código   "A2.U08" ;
      bim:bimbr.apêndice   "Anexo A" ;
      bim:bimbr.ficha.bloco   "Bloco 2" ;
-     bim:descrição   "U-08 Orçamentação" ;
      bim:como.registrar   "S ou N (seção 5.1; RQ-5.01). Com produção de projeto, U-03 a U-07 são obrigatórios." ;
-     bim:bimbr.valor   "Colocar o valor do projeto"  . 
+     bim:bimbr.valor   "Colocar o valor do projeto" ;
+     bim:descrição   "U-08 Orçamentação"  . 
 
 bim:IDS_BR_A2.U09  rdf:type  owl:NamedIndividual , bim:BIMBR.Código ;
      bim:é.pertencente.a   bim:IDS_BR_A ;
@@ -11427,9 +11427,9 @@ bim:IDS_BR_A2.U09  rdf:type  owl:NamedIndividual , bim:BIMBR.Código ;
      bim:bimbr.código   "A2.U09" ;
      bim:bimbr.apêndice   "Anexo A" ;
      bim:bimbr.ficha.bloco   "Bloco 2" ;
-     bim:descrição   "U-09 Planejamento da execução" ;
      bim:como.registrar   "S ou N (seção 5.1; RQ-5.01). Com produção de projeto, U-03 a U-07 são obrigatórios." ;
-     bim:bimbr.valor   "Colocar o valor do projeto"  . 
+     bim:bimbr.valor   "Colocar o valor do projeto" ;
+     bim:descrição   "U-09 Planejamento da execução"  . 
 
 bim:IDS_BR_A2.U10  rdf:type  owl:NamedIndividual , bim:BIMBR.Código ;
      bim:é.pertencente.a   bim:IDS_BR_A ;
@@ -11438,9 +11438,9 @@ bim:IDS_BR_A2.U10  rdf:type  owl:NamedIndividual , bim:BIMBR.Código ;
      bim:bimbr.código   "A2.U10" ;
      bim:bimbr.apêndice   "Anexo A" ;
      bim:bimbr.ficha.bloco   "Bloco 2" ;
-     bim:descrição   "U-10 Controle da execução" ;
      bim:como.registrar   "S ou N (seção 5.1; RQ-5.01). Com produção de projeto, U-03 a U-07 são obrigatórios." ;
-     bim:bimbr.valor   "Colocar o valor do projeto"  . 
+     bim:bimbr.valor   "Colocar o valor do projeto" ;
+     bim:descrição   "U-10 Controle da execução"  . 
 
 bim:IDS_BR_A2.U11  rdf:type  owl:NamedIndividual , bim:BIMBR.Código ;
      bim:é.pertencente.a   bim:IDS_BR_A ;
@@ -11449,9 +11449,9 @@ bim:IDS_BR_A2.U11  rdf:type  owl:NamedIndividual , bim:BIMBR.Código ;
      bim:bimbr.código   "A2.U11" ;
      bim:bimbr.apêndice   "Anexo A" ;
      bim:bimbr.ficha.bloco   "Bloco 2" ;
-     bim:descrição   "U-11 Atualização como construído" ;
      bim:como.registrar   "S ou N (seção 5.1; RQ-5.01). Com produção de projeto, U-03 a U-07 são obrigatórios." ;
-     bim:bimbr.valor   "Colocar o valor do projeto"  . 
+     bim:bimbr.valor   "Colocar o valor do projeto" ;
+     bim:descrição   "U-11 Atualização como construído"  . 
 
 bim:IDS_BR_A2.U12  rdf:type  owl:NamedIndividual , bim:BIMBR.Código ;
      bim:é.pertencente.a   bim:IDS_BR_A ;
@@ -11460,9 +11460,9 @@ bim:IDS_BR_A2.U12  rdf:type  owl:NamedIndividual , bim:BIMBR.Código ;
      bim:bimbr.código   "A2.U12" ;
      bim:bimbr.apêndice   "Anexo A" ;
      bim:bimbr.ficha.bloco   "Bloco 2" ;
-     bim:descrição   "U-12 Gerenciamento e manutenção" ;
      bim:como.registrar   "S ou N (seção 5.1; RQ-5.01). Com produção de projeto, U-03 a U-07 são obrigatórios." ;
-     bim:bimbr.valor   "Colocar o valor do projeto"  . 
+     bim:bimbr.valor   "Colocar o valor do projeto" ;
+     bim:descrição   "U-12 Gerenciamento e manutenção"  . 
 
 bim:IDS_BR_A2.U13  rdf:type  owl:NamedIndividual , bim:BIMBR.Código ;
      bim:é.pertencente.a   bim:IDS_BR_A ;
@@ -11471,9 +11471,9 @@ bim:IDS_BR_A2.U13  rdf:type  owl:NamedIndividual , bim:BIMBR.Código ;
      bim:bimbr.código   "A2.U13" ;
      bim:bimbr.apêndice   "Anexo A" ;
      bim:bimbr.ficha.bloco   "Bloco 2" ;
-     bim:descrição   "U-13 Renovação e fim de vida" ;
      bim:como.registrar   "S ou N (seção 5.1; RQ-5.01). Com produção de projeto, U-03 a U-07 são obrigatórios." ;
-     bim:bimbr.valor   "Colocar o valor do projeto"  . 
+     bim:bimbr.valor   "Colocar o valor do projeto" ;
+     bim:descrição   "U-13 Renovação e fim de vida"  . 
 
 bim:IDS_BR_A2.U14  rdf:type  owl:NamedIndividual , bim:BIMBR.Código ;
      bim:é.pertencente.a   bim:IDS_BR_A ;
@@ -11482,9 +11482,9 @@ bim:IDS_BR_A2.U14  rdf:type  owl:NamedIndividual , bim:BIMBR.Código ;
      bim:bimbr.código   "A2.U14" ;
      bim:bimbr.apêndice   "Anexo A" ;
      bim:bimbr.ficha.bloco   "Bloco 2" ;
-     bim:descrição   "U-14 Saúde e segurança" ;
      bim:como.registrar   "S ou N (seção 5.1; RQ-5.01). Com produção de projeto, U-03 a U-07 são obrigatórios." ;
-     bim:bimbr.valor   "Colocar o valor do projeto"  . 
+     bim:bimbr.valor   "Colocar o valor do projeto" ;
+     bim:descrição   "U-14 Saúde e segurança"  . 
 
 bim:IDS_BR_A2.U15  rdf:type  owl:NamedIndividual , bim:BIMBR.Código ;
      bim:é.pertencente.a   bim:IDS_BR_A ;
@@ -11493,9 +11493,9 @@ bim:IDS_BR_A2.U15  rdf:type  owl:NamedIndividual , bim:BIMBR.Código ;
      bim:bimbr.código   "A2.U15" ;
      bim:bimbr.apêndice   "Anexo A" ;
      bim:bimbr.ficha.bloco   "Bloco 2" ;
-     bim:descrição   "U-15 Visualização e comunicação" ;
      bim:como.registrar   "S ou N (seção 5.1; RQ-5.01). Com produção de projeto, U-03 a U-07 são obrigatórios." ;
-     bim:bimbr.valor   "Colocar o valor do projeto"  . 
+     bim:bimbr.valor   "Colocar o valor do projeto" ;
+     bim:descrição   "U-15 Visualização e comunicação"  . 
 
 bim:IDS_BR_A2.TR  rdf:type  owl:NamedIndividual , bim:BIMBR.Código ;
      bim:é.pertencente.a   bim:IDS_BR_A ;
@@ -11504,9 +11504,9 @@ bim:IDS_BR_A2.TR  rdf:type  owl:NamedIndividual , bim:BIMBR.Código ;
      bim:bimbr.código   "A2.TR" ;
      bim:bimbr.apêndice   "Anexo A" ;
      bim:bimbr.ficha.bloco   "Bloco 2" ;
-     bim:descrição   "Há transição para operação/manutenção ao fim do contrato?" ;
      bim:como.registrar   "S ativa o Apêndice I (RQ-7.08, RQ-12.07)." ;
-     bim:bimbr.valor   "Colocar o valor do projeto"  . 
+     bim:bimbr.valor   "Colocar o valor do projeto" ;
+     bim:descrição   "Há transição para operação/manutenção ao fim do contrato?"  . 
 
 bim:IDS_BR_A2.01  rdf:type  owl:NamedIndividual , bim:BIMBR.Código ;
      bim:é.pertencente.a   bim:IDS_BR_A ;
@@ -11515,9 +11515,9 @@ bim:IDS_BR_A2.01  rdf:type  owl:NamedIndividual , bim:BIMBR.Código ;
      bim:bimbr.código   "A2.01" ;
      bim:bimbr.apêndice   "Anexo A" ;
      bim:bimbr.ficha.bloco   "Bloco 2" ;
-     bim:descrição   "fases abrangidas" ;
      bim:como.registrar   "Preenchido automaticamente a partir dos seletores do bloco 2." ;
-     bim:bimbr.valor   "Colocar o valor do projeto"  . 
+     bim:bimbr.valor   "Colocar o valor do projeto" ;
+     bim:descrição   "fases abrangidas"  . 
 
 bim:IDS_BR_A2.02  rdf:type  owl:NamedIndividual , bim:BIMBR.Código ;
      bim:é.pertencente.a   bim:IDS_BR_A ;
@@ -11526,9 +11526,9 @@ bim:IDS_BR_A2.02  rdf:type  owl:NamedIndividual , bim:BIMBR.Código ;
      bim:bimbr.código   "A2.02" ;
      bim:bimbr.apêndice   "Anexo A" ;
      bim:bimbr.ficha.bloco   "Bloco 2" ;
-     bim:descrição   "OB-1 a OB-9" ;
      bim:como.registrar   "Preenchido automaticamente a partir dos seletores do bloco 2." ;
-     bim:bimbr.valor   "Colocar o valor do projeto"  . 
+     bim:bimbr.valor   "Colocar o valor do projeto" ;
+     bim:descrição   "OB-1 a OB-9"  . 
 
 bim:IDS_BR_A2.03  rdf:type  owl:NamedIndividual , bim:BIMBR.Código ;
      bim:é.pertencente.a   bim:IDS_BR_A ;
@@ -11537,9 +11537,9 @@ bim:IDS_BR_A2.03  rdf:type  owl:NamedIndividual , bim:BIMBR.Código ;
      bim:bimbr.código   "A2.03" ;
      bim:bimbr.apêndice   "Anexo A" ;
      bim:bimbr.ficha.bloco   "Bloco 2" ;
-     bim:descrição   "MD-1 a MD-4, se houver" ;
      bim:como.registrar   "Preenchido automaticamente a partir dos seletores do bloco 2." ;
-     bim:bimbr.valor   "Colocar o valor do projeto"  . 
+     bim:bimbr.valor   "Colocar o valor do projeto" ;
+     bim:descrição   "MD-1 a MD-4, se houver"  . 
 
 bim:IDS_BR_A2.04  rdf:type  owl:NamedIndividual , bim:BIMBR.Código ;
      bim:é.pertencente.a   bim:IDS_BR_A ;
@@ -11548,9 +11548,9 @@ bim:IDS_BR_A2.04  rdf:type  owl:NamedIndividual , bim:BIMBR.Código ;
      bim:bimbr.código   "A2.04" ;
      bim:bimbr.apêndice   "Anexo A" ;
      bim:bimbr.ficha.bloco   "Bloco 2" ;
-     bim:descrição   "regime do art. 46 da Lei nº 14.133/2021" ;
      bim:como.registrar   "Preenchido automaticamente a partir dos seletores do bloco 2." ;
-     bim:bimbr.valor   "Colocar o valor do projeto"  . 
+     bim:bimbr.valor   "Colocar o valor do projeto" ;
+     bim:descrição   "regime do art. 46 da Lei nº 14.133/2021"  . 
 
 bim:IDS_BR_A2.05  rdf:type  owl:NamedIndividual , bim:BIMBR.Código ;
      bim:é.pertencente.a   bim:IDS_BR_A ;
@@ -11559,9 +11559,9 @@ bim:IDS_BR_A2.05  rdf:type  owl:NamedIndividual , bim:BIMBR.Código ;
      bim:bimbr.código   "A2.05" ;
      bim:bimbr.apêndice   "Anexo A" ;
      bim:bimbr.ficha.bloco   "Bloco 2" ;
-     bim:descrição   "outras decisões do órgão, se houver" ;
      bim:como.registrar   "Lista do RQ-4.02 mais as do órgão; cada uma ligada a um marco do Apêndice D." ;
-     bim:bimbr.valor   "Colocar o valor do projeto"  . 
+     bim:bimbr.valor   "Colocar o valor do projeto" ;
+     bim:descrição   "outras decisões do órgão, se houver"  . 
 
 bim:IDS_BR_A2.06  rdf:type  owl:NamedIndividual , bim:BIMBR.Código ;
      bim:é.pertencente.a   bim:IDS_BR_A ;
@@ -11570,9 +11570,9 @@ bim:IDS_BR_A2.06  rdf:type  owl:NamedIndividual , bim:BIMBR.Código ;
      bim:bimbr.código   "A2.06" ;
      bim:bimbr.apêndice   "Anexo A" ;
      bim:bimbr.ficha.bloco   "Bloco 2" ;
-     bim:descrição   "precisão posicional e dimensional" ;
      bim:como.registrar   "Tolerância do levantamento, em centímetros, por tipo de elemento se necessário (por exemplo, ± 2 cm em elementos construídos; ± 5 cm em redes enterradas)." ;
-     bim:bimbr.valor   "Colocar o valor do projeto"  . 
+     bim:bimbr.valor   "Colocar o valor do projeto" ;
+     bim:descrição   "precisão posicional e dimensional"  . 
 
 bim:IDS_BR_A2.07  rdf:type  owl:NamedIndividual , bim:BIMBR.Código ;
      bim:é.pertencente.a   bim:IDS_BR_A ;
@@ -11581,9 +11581,9 @@ bim:IDS_BR_A2.07  rdf:type  owl:NamedIndividual , bim:BIMBR.Código ;
      bim:bimbr.código   "A2.07" ;
      bim:bimbr.apêndice   "Anexo A" ;
      bim:bimbr.ficha.bloco   "Bloco 2" ;
-     bim:descrição   "o que se levanta: envoltória, interiores, redes, terreno" ;
      bim:como.registrar   "O que entra no levantamento: envoltória, interiores, redes, terreno, ou combinação. O que não entra é declarado como não levantado." ;
-     bim:bimbr.valor   "Colocar o valor do projeto"  . 
+     bim:bimbr.valor   "Colocar o valor do projeto" ;
+     bim:descrição   "o que se levanta: envoltória, interiores, redes, terreno"  . 
 
 bim:IDS_BR_A2.08  rdf:type  owl:NamedIndividual , bim:BIMBR.Código ;
      bim:é.pertencente.a   bim:IDS_BR_A ;
@@ -11592,9 +11592,9 @@ bim:IDS_BR_A2.08  rdf:type  owl:NamedIndividual , bim:BIMBR.Código ;
      bim:bimbr.código   "A2.08" ;
      bim:bimbr.apêndice   "Anexo A" ;
      bim:bimbr.ficha.bloco   "Bloco 2" ;
-     bim:descrição   "topografia, varredura a laser, fotogrametria, cadastro" ;
      bim:como.registrar   "Métodos admitidos; mais de um pode ser indicado. Em branco, qualquer método que atinja a precisão declarada." ;
-     bim:bimbr.valor   "Colocar o valor do projeto"  . 
+     bim:bimbr.valor   "Colocar o valor do projeto" ;
+     bim:descrição   "topografia, varredura a laser, fotogrametria, cadastro"  . 
 
 bim:IDS_BR_A2.09  rdf:type  owl:NamedIndividual , bim:BIMBR.Código ;
      bim:é.pertencente.a   bim:IDS_BR_A ;
@@ -11603,8 +11603,8 @@ bim:IDS_BR_A2.09  rdf:type  owl:NamedIndividual , bim:BIMBR.Código ;
      bim:bimbr.código   "A2.09" ;
      bim:bimbr.apêndice   "Anexo A" ;
      bim:bimbr.ficha.bloco   "Bloco 2" ;
-     bim:descrição   "o que pode e o que não pode ser alterado na adaptação" ;
-     bim:bimbr.valor   "Colocar o valor do projeto"  . 
+     bim:bimbr.valor   "Colocar o valor do projeto" ;
+     bim:descrição   "o que pode e o que não pode ser alterado na adaptação"  . 
 
 bim:IDS_BR_A2.10  rdf:type  owl:NamedIndividual , bim:BIMBR.Código ;
      bim:é.pertencente.a   bim:IDS_BR_A ;
@@ -11613,8 +11613,8 @@ bim:IDS_BR_A2.10  rdf:type  owl:NamedIndividual , bim:BIMBR.Código ;
      bim:bimbr.código   "A2.10" ;
      bim:bimbr.apêndice   "Anexo A" ;
      bim:bimbr.ficha.bloco   "Bloco 2" ;
-     bim:descrição   "periodicidade ou evento de atualização" ;
-     bim:bimbr.valor   "Colocar o valor do projeto"  . 
+     bim:bimbr.valor   "Colocar o valor do projeto" ;
+     bim:descrição   "periodicidade ou evento de atualização"  . 
 
 bim:IDS_BR_A2.11  rdf:type  owl:NamedIndividual , bim:BIMBR.Código ;
      bim:é.pertencente.a   bim:IDS_BR_A ;
@@ -11623,8 +11623,8 @@ bim:IDS_BR_A2.11  rdf:type  owl:NamedIndividual , bim:BIMBR.Código ;
      bim:bimbr.código   "A2.11" ;
      bim:bimbr.apêndice   "Anexo A" ;
      bim:bimbr.ficha.bloco   "Bloco 2" ;
-     bim:descrição   "periodicidade da auditoria" ;
-     bim:bimbr.valor   "Colocar o valor do projeto"  . 
+     bim:bimbr.valor   "Colocar o valor do projeto" ;
+     bim:descrição   "periodicidade da auditoria"  . 
 
 bim:IDS_BR_A2.12  rdf:type  owl:NamedIndividual , bim:BIMBR.Código ;
      bim:é.pertencente.a   bim:IDS_BR_A ;
@@ -11633,8 +11633,8 @@ bim:IDS_BR_A2.12  rdf:type  owl:NamedIndividual , bim:BIMBR.Código ;
      bim:bimbr.código   "A2.12" ;
      bim:bimbr.apêndice   "Anexo A" ;
      bim:bimbr.ficha.bloco   "Bloco 2" ;
-     bim:descrição   "propriedade e valores, por exemplo: Existente, Demolir, Novo" ;
-     bim:bimbr.valor   "Colocar o valor do projeto"  . 
+     bim:bimbr.valor   "Colocar o valor do projeto" ;
+     bim:descrição   "propriedade e valores, por exemplo: Existente, Demolir, Novo"  . 
 
 bim:IDS_BR_A2.13  rdf:type  owl:NamedIndividual , bim:BIMBR.Código ;
      bim:é.pertencente.a   bim:IDS_BR_A ;
@@ -11643,8 +11643,8 @@ bim:IDS_BR_A2.13  rdf:type  owl:NamedIndividual , bim:BIMBR.Código ;
      bim:bimbr.código   "A2.13" ;
      bim:bimbr.apêndice   "Anexo A" ;
      bim:bimbr.ficha.bloco   "Bloco 2" ;
-     bim:descrição   "parte requerente, gerenciadora (OB-9) ou lote líder" ;
-     bim:bimbr.valor   "Colocar o valor do projeto"  . 
+     bim:bimbr.valor   "Colocar o valor do projeto" ;
+     bim:descrição   "parte requerente, gerenciadora (OB-9) ou lote líder"  . 
 
 bim:IDS_BR_A2.14  rdf:type  owl:NamedIndividual , bim:BIMBR.Código ;
      bim:é.pertencente.a   bim:IDS_BR_A ;
@@ -11653,9 +11653,9 @@ bim:IDS_BR_A2.14  rdf:type  owl:NamedIndividual , bim:BIMBR.Código ;
      bim:bimbr.código   "A2.14" ;
      bim:bimbr.apêndice   "Anexo A" ;
      bim:bimbr.ficha.bloco   "Bloco 2" ;
-     bim:descrição   "usos selecionados U-01 a U-15" ;
      bim:como.registrar   "Preenchido automaticamente a partir dos seletores do bloco 2." ;
-     bim:bimbr.valor   "Colocar o valor do projeto"  . 
+     bim:bimbr.valor   "Colocar o valor do projeto" ;
+     bim:descrição   "usos selecionados U-01 a U-15"  . 
 
 bim:IDS_BR_A2.15  rdf:type  owl:NamedIndividual , bim:BIMBR.Código ;
      bim:é.pertencente.a   bim:IDS_BR_A ;
@@ -11664,9 +11664,9 @@ bim:IDS_BR_A2.15  rdf:type  owl:NamedIndividual , bim:BIMBR.Código ;
      bim:bimbr.código   "A2.15" ;
      bim:bimbr.apêndice   "Anexo A" ;
      bim:bimbr.ficha.bloco   "Bloco 2" ;
-     bim:descrição   "usos adicionais do órgão, se houver" ;
      bim:como.registrar   "Seis itens obrigatórios por uso: nome, definição, fases, resultado, evidência, requisitos no Apêndice C." ;
-     bim:bimbr.valor   "Colocar o valor do projeto"  . 
+     bim:bimbr.valor   "Colocar o valor do projeto" ;
+     bim:descrição   "usos adicionais do órgão, se houver"  . 
 
 bim:IDS_BR_A2.16  rdf:type  owl:NamedIndividual , bim:BIMBR.Código ;
      bim:é.pertencente.a   bim:IDS_BR_A ;
@@ -11675,9 +11675,9 @@ bim:IDS_BR_A2.16  rdf:type  owl:NamedIndividual , bim:BIMBR.Código ;
      bim:bimbr.código   "A2.16" ;
      bim:bimbr.apêndice   "Anexo A" ;
      bim:bimbr.ficha.bloco   "Bloco 2" ;
-     bim:descrição   "marcos intermediários, se houver" ;
      bim:como.registrar   "Além do marco de aceite de cada fase, que é sempre exigido. Detalhar no Apêndice D." ;
-     bim:bimbr.valor   "Colocar o valor do projeto"  . 
+     bim:bimbr.valor   "Colocar o valor do projeto" ;
+     bim:descrição   "marcos intermediários, se houver"  . 
 
 bim:IDS_BR_A2.17  rdf:type  owl:NamedIndividual , bim:BIMBR.Código ;
      bim:é.pertencente.a   bim:IDS_BR_A ;
@@ -11686,9 +11686,9 @@ bim:IDS_BR_A2.17  rdf:type  owl:NamedIndividual , bim:BIMBR.Código ;
      bim:bimbr.código   "A2.17" ;
      bim:bimbr.apêndice   "Anexo A" ;
      bim:bimbr.ficha.bloco   "Bloco 2" ;
-     bim:descrição   "ampliações do órgão ao Apêndice C, se houver" ;
      bim:como.registrar   "Só ampliação; a tabela nacional mínima não pode ser reduzida." ;
-     bim:bimbr.valor   "Colocar o valor do projeto"  . 
+     bim:bimbr.valor   "Colocar o valor do projeto" ;
+     bim:descrição   "ampliações do órgão ao Apêndice C, se houver"  . 
 
 bim:IDS_BR_A2.18  rdf:type  owl:NamedIndividual , bim:BIMBR.Código ;
      bim:é.pertencente.a   bim:IDS_BR_A ;
@@ -11697,9 +11697,9 @@ bim:IDS_BR_A2.18  rdf:type  owl:NamedIndividual , bim:BIMBR.Código ;
      bim:bimbr.código   "A2.18" ;
      bim:bimbr.apêndice   "Anexo A" ;
      bim:bimbr.ficha.bloco   "Bloco 2" ;
-     bim:descrição   "parte requerente (padrão) ou parte fornecedora líder, com as condições de acesso e de entrega do acervo" ;
      bim:como.registrar   "Parte requerente por padrão." ;
-     bim:bimbr.valor   "Colocar o valor do projeto"  . 
+     bim:bimbr.valor   "Colocar o valor do projeto" ;
+     bim:descrição   "parte requerente (padrão) ou parte fornecedora líder, com as condições de acesso e de entrega do acervo"  . 
 
 bim:IDS_BR_A2.19  rdf:type  owl:NamedIndividual , bim:BIMBR.Código ;
      bim:é.pertencente.a   bim:IDS_BR_A ;
@@ -11708,9 +11708,9 @@ bim:IDS_BR_A2.19  rdf:type  owl:NamedIndividual , bim:BIMBR.Código ;
      bim:bimbr.código   "A2.19" ;
      bim:bimbr.apêndice   "Anexo A" ;
      bim:bimbr.ficha.bloco   "Bloco 2" ;
-     bim:descrição   "correspondência dos rótulos da plataforma; estações internas de verificação, se houver" ;
      bim:como.registrar   "Só quando a plataforma usar rótulos diferentes de E, C, P e A: indicar a correspondência. Estações internas de verificação, se houver, como subdivisões de Compartilhado." ;
-     bim:bimbr.valor   "Colocar o valor do projeto"  . 
+     bim:bimbr.valor   "Colocar o valor do projeto" ;
+     bim:descrição   "correspondência dos rótulos da plataforma; estações internas de verificação, se houver"  . 
 
 bim:IDS_BR_A2.20  rdf:type  owl:NamedIndividual , bim:BIMBR.Código ;
      bim:é.pertencente.a   bim:IDS_BR_A ;
@@ -11719,9 +11719,9 @@ bim:IDS_BR_A2.20  rdf:type  owl:NamedIndividual , bim:BIMBR.Código ;
      bim:bimbr.código   "A2.20" ;
      bim:bimbr.apêndice   "Anexo A" ;
      bim:bimbr.ficha.bloco   "Bloco 2" ;
-     bim:descrição   "regra de nomenclatura de arquivos: a mesma do A3.04" ;
      bim:como.registrar   "Preenchido automaticamente: igual ao A3.04 (RQ-6.08). Complementar aos metadados." ;
-     bim:bimbr.valor   "Colocar o valor do projeto"  . 
+     bim:bimbr.valor   "Colocar o valor do projeto" ;
+     bim:descrição   "regra de nomenclatura de arquivos: a mesma do A3.04"  . 
 
 bim:IDS_BR_A2.21  rdf:type  owl:NamedIndividual , bim:BIMBR.Código ;
      bim:é.pertencente.a   bim:IDS_BR_A ;
@@ -11730,9 +11730,9 @@ bim:IDS_BR_A2.21  rdf:type  owl:NamedIndividual , bim:BIMBR.Código ;
      bim:bimbr.código   "A2.21" ;
      bim:bimbr.apêndice   "Anexo A" ;
      bim:bimbr.ficha.bloco   "Bloco 2" ;
-     bim:descrição   "periodicidade" ;
      bim:como.registrar   "Periodicidade da cópia de segurança do acervo, compatível com o ritmo de entregas (por exemplo, diária ou semanal)." ;
-     bim:bimbr.valor   "Colocar o valor do projeto"  . 
+     bim:bimbr.valor   "Colocar o valor do projeto" ;
+     bim:descrição   "periodicidade"  . 
 
 bim:IDS_BR_A2.22  rdf:type  owl:NamedIndividual , bim:BIMBR.Código ;
      bim:é.pertencente.a   bim:IDS_BR_A ;
@@ -11741,9 +11741,9 @@ bim:IDS_BR_A2.22  rdf:type  owl:NamedIndividual , bim:BIMBR.Código ;
      bim:bimbr.código   "A2.22" ;
      bim:bimbr.apêndice   "Anexo A" ;
      bim:bimbr.ficha.bloco   "Bloco 2" ;
-     bim:descrição   "localização da hospedagem dos dados e regime de transferência internacional, conforme a Lei nº 13.709/2018" ;
      bim:como.registrar   "Onde os dados ficam hospedados (país) e se há transferência internacional, conforme a Lei nº 13.709/2018." ;
-     bim:bimbr.valor   "Colocar o valor do projeto"  . 
+     bim:bimbr.valor   "Colocar o valor do projeto" ;
+     bim:descrição   "localização da hospedagem dos dados e regime de transferência internacional, conforme a Lei nº 13.709/2018"  . 
 
 bim:IDS_BR_A2.23  rdf:type  owl:NamedIndividual , bim:BIMBR.Código ;
      bim:é.pertencente.a   bim:IDS_BR_A ;
@@ -11752,9 +11752,9 @@ bim:IDS_BR_A2.23  rdf:type  owl:NamedIndividual , bim:BIMBR.Código ;
      bim:bimbr.código   "A2.23" ;
      bim:bimbr.apêndice   "Anexo A" ;
      bim:bimbr.ficha.bloco   "Bloco 2" ;
-     bim:descrição   "BEP pré-contratual exigido na proposta: sim / não" ;
      bim:como.registrar   "Sim ou não. Se sim, dizer se é pontuado, nos limites da Lei nº 14.133/2021." ;
-     bim:bimbr.valor   "Colocar o valor do projeto"  . 
+     bim:bimbr.valor   "Colocar o valor do projeto" ;
+     bim:descrição   "BEP pré-contratual exigido na proposta: sim / não"  . 
 
 bim:IDS_BR_A2.24  rdf:type  owl:NamedIndividual , bim:BIMBR.Código ;
      bim:é.pertencente.a   bim:IDS_BR_A ;
@@ -11763,9 +11763,9 @@ bim:IDS_BR_A2.24  rdf:type  owl:NamedIndividual , bim:BIMBR.Código ;
      bim:bimbr.código   "A2.24" ;
      bim:bimbr.apêndice   "Anexo A" ;
      bim:bimbr.ficha.bloco   "Bloco 2" ;
-     bim:descrição   "prazo de entrega do BEP" ;
      bim:como.registrar   "Fixado no TR; após a reunião de partida e antes da primeira entrega. [No TR]" ;
-     bim:bimbr.valor   "Colocar o valor do projeto"  . 
+     bim:bimbr.valor   "Colocar o valor do projeto" ;
+     bim:descrição   "prazo de entrega do BEP"  . 
 
 bim:IDS_BR_A2.25  rdf:type  owl:NamedIndividual , bim:BIMBR.Código ;
      bim:é.pertencente.a   bim:IDS_BR_A ;
@@ -11774,9 +11774,9 @@ bim:IDS_BR_A2.25  rdf:type  owl:NamedIndividual , bim:BIMBR.Código ;
      bim:bimbr.código   "A2.25" ;
      bim:bimbr.apêndice   "Anexo A" ;
      bim:bimbr.ficha.bloco   "Bloco 2" ;
-     bim:descrição   "treinamento da equipe do órgão: não exigido / exigido, com carga mínima" ;
      bim:como.registrar   "Exigido automaticamente se o CDE for da fornecedora; caso contrário, o órgão decide.  [No TR ou no BEP]" ;
-     bim:bimbr.valor   "Colocar o valor do projeto"  . 
+     bim:bimbr.valor   "Colocar o valor do projeto" ;
+     bim:descrição   "treinamento da equipe do órgão: não exigido / exigido, com carga mínima"  . 
 
 bim:IDS_BR_A2.26  rdf:type  owl:NamedIndividual , bim:BIMBR.Código ;
      bim:é.pertencente.a   bim:IDS_BR_A ;
@@ -11785,9 +11785,9 @@ bim:IDS_BR_A2.26  rdf:type  owl:NamedIndividual , bim:BIMBR.Código ;
      bim:bimbr.código   "A2.26" ;
      bim:bimbr.apêndice   "Anexo A" ;
      bim:bimbr.ficha.bloco   "Bloco 2" ;
-     bim:descrição   "prazo de verificação, em dias úteis" ;
      bim:como.registrar   "Prazo da parte requerente para verificar cada entrega, em dias úteis. Compatibilizar com o cronograma do TR." ;
-     bim:bimbr.valor   "Colocar o valor do projeto"  . 
+     bim:bimbr.valor   "Colocar o valor do projeto" ;
+     bim:descrição   "prazo de verificação, em dias úteis"  . 
 
 bim:IDS_BR_A2.27  rdf:type  owl:NamedIndividual , bim:BIMBR.Código ;
      bim:é.pertencente.a   bim:IDS_BR_A ;
@@ -11796,9 +11796,9 @@ bim:IDS_BR_A2.27  rdf:type  owl:NamedIndividual , bim:BIMBR.Código ;
      bim:bimbr.código   "A2.27" ;
      bim:bimbr.apêndice   "Anexo A" ;
      bim:bimbr.ficha.bloco   "Bloco 2" ;
-     bim:descrição   "prazo de reapresentação, em dias úteis" ;
      bim:como.registrar   "Prazo da parte fornecedora líder para reapresentar uma entrega devolvida, em dias úteis." ;
-     bim:bimbr.valor   "Colocar o valor do projeto"  . 
+     bim:bimbr.valor   "Colocar o valor do projeto" ;
+     bim:descrição   "prazo de reapresentação, em dias úteis"  . 
 
 bim:IDS_BR_A2.28  rdf:type  owl:NamedIndividual , bim:BIMBR.Código ;
      bim:é.pertencente.a   bim:IDS_BR_A ;
@@ -11807,9 +11807,9 @@ bim:IDS_BR_A2.28  rdf:type  owl:NamedIndividual , bim:BIMBR.Código ;
      bim:bimbr.código   "A2.28" ;
      bim:bimbr.apêndice   "Anexo A" ;
      bim:bimbr.ficha.bloco   "Bloco 2" ;
-     bim:descrição   "número máximo de reapresentações" ;
      bim:como.registrar   "Número máximo de reapresentações da mesma entrega antes de configurar inexecução parcial." ;
-     bim:bimbr.valor   "Colocar o valor do projeto"  . 
+     bim:bimbr.valor   "Colocar o valor do projeto" ;
+     bim:descrição   "número máximo de reapresentações"  . 
 
 bim:IDS_BR_A2.29  rdf:type  owl:NamedIndividual , bim:BIMBR.Código ;
      bim:é.pertencente.a   bim:IDS_BR_A ;
@@ -11818,9 +11818,9 @@ bim:IDS_BR_A2.29  rdf:type  owl:NamedIndividual , bim:BIMBR.Código ;
      bim:bimbr.código   "A2.29" ;
      bim:bimbr.apêndice   "Anexo A" ;
      bim:bimbr.ficha.bloco   "Bloco 2" ;
-     bim:descrição   "modelo de registro de decisão" ;
      bim:como.registrar   "Modelo do órgão ou o modelo nacional (Apêndice J)." ;
-     bim:bimbr.valor   "Colocar o valor do projeto"  . 
+     bim:bimbr.valor   "Colocar o valor do projeto" ;
+     bim:descrição   "modelo de registro de decisão"  . 
 
 bim:IDS_BR_A2.30  rdf:type  owl:NamedIndividual , bim:BIMBR.Código ;
      bim:é.pertencente.a   bim:IDS_BR_A ;
@@ -11829,9 +11829,9 @@ bim:IDS_BR_A2.30  rdf:type  owl:NamedIndividual , bim:BIMBR.Código ;
      bim:bimbr.código   "A2.30" ;
      bim:bimbr.apêndice   "Anexo A" ;
      bim:bimbr.ficha.bloco   "Bloco 2" ;
-     bim:descrição   "marco de atualização do como construído" ;
      bim:como.registrar   "Marco em que o como construído é atualizado durante a execução; sugestão: a cada medição.  [Antes do edital (obra)]" ;
-     bim:bimbr.valor   "Colocar o valor do projeto"  . 
+     bim:bimbr.valor   "Colocar o valor do projeto" ;
+     bim:descrição   "marco de atualização do como construído"  . 
 
 bim:IDS_BR_A2.31  rdf:type  owl:NamedIndividual , bim:BIMBR.Código ;
      bim:é.pertencente.a   bim:IDS_BR_A ;
@@ -11840,9 +11840,9 @@ bim:IDS_BR_A2.31  rdf:type  owl:NamedIndividual , bim:BIMBR.Código ;
      bim:bimbr.código   "A2.31" ;
      bim:bimbr.apêndice   "Anexo A" ;
      bim:bimbr.ficha.bloco   "Bloco 2" ;
-     bim:descrição   "prazo de guarda, conforme tabela de temporalidade do órgão" ;
      bim:como.registrar   "Prazo de guarda dos modelos e registros conforme a tabela de temporalidade do órgão." ;
-     bim:bimbr.valor   "Colocar o valor do projeto"  . 
+     bim:bimbr.valor   "Colocar o valor do projeto" ;
+     bim:descrição   "prazo de guarda, conforme tabela de temporalidade do órgão"  . 
 
 bim:IDS_BR_A3.01  rdf:type  owl:NamedIndividual , bim:BIMBR.Código ;
      bim:é.pertencente.a   bim:IDS_BR_A ;
@@ -11851,9 +11851,9 @@ bim:IDS_BR_A3.01  rdf:type  owl:NamedIndividual , bim:BIMBR.Código ;
      bim:bimbr.código   "A3.01" ;
      bim:bimbr.apêndice   "Anexo A" ;
      bim:bimbr.ficha.bloco   "Bloco 3" ;
-     bim:descrição   "esquema IFC (hoje IFC4 ou IFC4X3_ADD2)" ;
      bim:como.registrar   "Esquema vigente na data do edital (hoje IFC4 ou IFC4X3_ADD2); mudança entre marcos só pelo próprio RQ-6.01." ;
-     bim:bimbr.valor   "Colocar o valor do projeto"  . 
+     bim:bimbr.valor   "Colocar o valor do projeto" ;
+     bim:descrição   "esquema IFC (hoje IFC4 ou IFC4X3_ADD2)"  . 
 
 bim:IDS_BR_A3.02  rdf:type  owl:NamedIndividual , bim:BIMBR.Código ;
      bim:é.pertencente.a   bim:IDS_BR_A ;
@@ -11862,9 +11862,9 @@ bim:IDS_BR_A3.02  rdf:type  owl:NamedIndividual , bim:BIMBR.Código ;
      bim:bimbr.código   "A3.02" ;
      bim:bimbr.apêndice   "Anexo A" ;
      bim:bimbr.ficha.bloco   "Bloco 3" ;
-     bim:descrição   "disciplinas e sistemas da contratação" ;
      bim:como.registrar   "Lista fechada; cada item gera um contêiner IFC." ;
-     bim:bimbr.valor   "Colocar o valor do projeto"  . 
+     bim:bimbr.valor   "Colocar o valor do projeto" ;
+     bim:descrição   "disciplinas e sistemas da contratação"  . 
 
 bim:IDS_BR_A3.03  rdf:type  owl:NamedIndividual , bim:BIMBR.Código ;
      bim:é.pertencente.a   bim:IDS_BR_A ;
@@ -11873,9 +11873,9 @@ bim:IDS_BR_A3.03  rdf:type  owl:NamedIndividual , bim:BIMBR.Código ;
      bim:bimbr.código   "A3.03" ;
      bim:bimbr.apêndice   "Anexo A" ;
      bim:bimbr.ficha.bloco   "Bloco 3" ;
-     bim:descrição   "código" ;
      bim:como.registrar   "Código do empreendimento, gravado em IfcProject.Name. Sem código próprio do órgão, é o número do contrato ou, na falta dele, o do processo." ;
-     bim:bimbr.valor   "Colocar o valor do projeto"  . 
+     bim:bimbr.valor   "Colocar o valor do projeto" ;
+     bim:descrição   "código"  . 
 
 bim:IDS_BR_A3.04  rdf:type  owl:NamedIndividual , bim:BIMBR.Código ;
      bim:é.pertencente.a   bim:IDS_BR_A ;
@@ -11884,9 +11884,9 @@ bim:IDS_BR_A3.04  rdf:type  owl:NamedIndividual , bim:BIMBR.Código ;
      bim:bimbr.código   "A3.04" ;
      bim:bimbr.apêndice   "Anexo A" ;
      bim:bimbr.ficha.bloco   "Bloco 3" ;
-     bim:descrição   "regra de nomenclatura do órgão ou 'conforme BEP'" ;
      bim:como.registrar   "Regra do órgão ou 'conforme BEP'." ;
-     bim:bimbr.valor   "Colocar o valor do projeto"  . 
+     bim:bimbr.valor   "Colocar o valor do projeto" ;
+     bim:descrição   "regra de nomenclatura do órgão ou 'conforme BEP'"  . 
 
 bim:IDS_BR_A3.05  rdf:type  owl:NamedIndividual , bim:BIMBR.Código ;
      bim:é.pertencente.a   bim:IDS_BR_A ;
@@ -11895,9 +11895,9 @@ bim:IDS_BR_A3.05  rdf:type  owl:NamedIndividual , bim:BIMBR.Código ;
      bim:bimbr.código   "A3.05" ;
      bim:bimbr.apêndice   "Anexo A" ;
      bim:bimbr.ficha.bloco   "Bloco 3" ;
-     bim:descrição   "convenção de nomes de pavimento" ;
      bim:como.registrar   "Por exemplo: '00 Térreo', '01 Pavimento 1', '-01 Subsolo'." ;
-     bim:bimbr.valor   "Colocar o valor do projeto"  . 
+     bim:bimbr.valor   "Colocar o valor do projeto" ;
+     bim:descrição   "convenção de nomes de pavimento"  . 
 
 bim:IDS_BR_A3.06  rdf:type  owl:NamedIndividual , bim:BIMBR.Código ;
      bim:é.pertencente.a   bim:IDS_BR_A ;
@@ -11906,9 +11906,9 @@ bim:IDS_BR_A3.06  rdf:type  owl:NamedIndividual , bim:BIMBR.Código ;
      bim:bimbr.código   "A3.06" ;
      bim:bimbr.apêndice   "Anexo A" ;
      bim:bimbr.ficha.bloco   "Bloco 3" ;
-     bim:descrição   "nome da propriedade de catálogo do órgão; sugestão CodigoAmbiente" ;
      bim:como.registrar   "Só quando o órgão já mantém o código do tipo de ambiente como propriedade; caso contrário, em branco e o código vai em ObjectType." ;
-     bim:bimbr.valor   "Colocar o valor do projeto"  . 
+     bim:bimbr.valor   "Colocar o valor do projeto" ;
+     bim:descrição   "nome da propriedade de catálogo do órgão; sugestão CodigoAmbiente"  . 
 
 bim:IDS_BR_A3.07  rdf:type  owl:NamedIndividual , bim:BIMBR.Código ;
      bim:é.pertencente.a   bim:IDS_BR_A ;
@@ -11917,9 +11917,9 @@ bim:IDS_BR_A3.07  rdf:type  owl:NamedIndividual , bim:BIMBR.Código ;
      bim:bimbr.código   "A3.07" ;
      bim:bimbr.apêndice   "Anexo A" ;
      bim:bimbr.ficha.bloco   "Bloco 3" ;
-     bim:descrição   "programa de necessidades e seu catálogo de ambientes" ;
      bim:como.registrar   "Programa de necessidades anexo ao TR e o catálogo de tipos de ambiente. Vários ambientes podem ter o mesmo código de catálogo; o Name é único por ambiente." ;
-     bim:bimbr.valor   "Colocar o valor do projeto"  . 
+     bim:bimbr.valor   "Colocar o valor do projeto" ;
+     bim:descrição   "programa de necessidades e seu catálogo de ambientes"  . 
 
 bim:IDS_BR_A3.08  rdf:type  owl:NamedIndividual , bim:BIMBR.Código ;
      bim:é.pertencente.a   bim:IDS_BR_A ;
@@ -11928,9 +11928,9 @@ bim:IDS_BR_A3.08  rdf:type  owl:NamedIndividual , bim:BIMBR.Código ;
      bim:bimbr.código   "A3.08" ;
      bim:bimbr.apêndice   "Anexo A" ;
      bim:bimbr.ficha.bloco   "Bloco 3" ;
-     bim:descrição   "sistema de classificação adotado: nome e edição ou versão" ;
      bim:como.registrar   "Nome do sistema de classificação da informação da construção e edição ou versão adotada. A correspondência IFC → classes é fornecida no Apêndice C (aba de correspondência) ou no Apêndice H." ;
-     bim:bimbr.valor   "Colocar o valor do projeto"  . 
+     bim:bimbr.valor   "Colocar o valor do projeto" ;
+     bim:descrição   "sistema de classificação adotado: nome e edição ou versão"  . 
 
 bim:IDS_BR_A3.09  rdf:type  owl:NamedIndividual , bim:BIMBR.Código ;
      bim:é.pertencente.a   bim:IDS_BR_A ;
@@ -11939,9 +11939,9 @@ bim:IDS_BR_A3.09  rdf:type  owl:NamedIndividual , bim:BIMBR.Código ;
      bim:bimbr.código   "A3.09" ;
      bim:bimbr.apêndice   "Anexo A" ;
      bim:bimbr.ficha.bloco   "Bloco 3" ;
-     bim:descrição   "nome do conjunto de propriedades da contratação, por exemplo SIGLA_Contratacao" ;
      bim:como.registrar   "Nome do conjunto de propriedades da contratação, por exemplo SIGLA_Contratacao. Ativo apenas com uso de quantitativos, orçamento, planejamento ou medição." ;
-     bim:bimbr.valor   "Colocar o valor do projeto"  . 
+     bim:bimbr.valor   "Colocar o valor do projeto" ;
+     bim:descrição   "nome do conjunto de propriedades da contratação, por exemplo SIGLA_Contratacao"  . 
 
 bim:IDS_BR_A3.10  rdf:type  owl:NamedIndividual , bim:BIMBR.Código ;
      bim:é.pertencente.a   bim:IDS_BR_A ;
@@ -11950,9 +11950,9 @@ bim:IDS_BR_A3.10  rdf:type  owl:NamedIndividual , bim:BIMBR.Código ;
      bim:bimbr.código   "A3.10" ;
      bim:bimbr.apêndice   "Anexo A" ;
      bim:bimbr.ficha.bloco   "Bloco 3" ;
-     bim:descrição   "referência da EAP" ;
      bim:como.registrar   "Referência da EAP: 'Apêndice F' ou o documento do órgão que a define." ;
-     bim:bimbr.valor   "Colocar o valor do projeto"  . 
+     bim:bimbr.valor   "Colocar o valor do projeto" ;
+     bim:descrição   "referência da EAP"  . 
 
 bim:IDS_BR_A3.11  rdf:type  owl:NamedIndividual , bim:BIMBR.Código ;
      bim:é.pertencente.a   bim:IDS_BR_A ;
@@ -11961,9 +11961,9 @@ bim:IDS_BR_A3.11  rdf:type  owl:NamedIndividual , bim:BIMBR.Código ;
      bim:bimbr.código   "A3.11" ;
      bim:bimbr.apêndice   "Anexo A" ;
      bim:bimbr.ficha.bloco   "Bloco 3" ;
-     bim:descrição   "metro ou milímetro" ;
      bim:como.registrar   "Unidade de comprimento dos modelos: metro ou milímetro, a mesma em todos os contêineres." ;
-     bim:bimbr.valor   "Colocar o valor do projeto"  . 
+     bim:bimbr.valor   "Colocar o valor do projeto" ;
+     bim:descrição   "metro ou milímetro"  . 
 
 bim:IDS_BR_A3.12  rdf:type  owl:NamedIndividual , bim:BIMBR.Código ;
      bim:é.pertencente.a   bim:IDS_BR_A ;
@@ -11972,9 +11972,9 @@ bim:IDS_BR_A3.12  rdf:type  owl:NamedIndividual , bim:BIMBR.Código ;
      bim:bimbr.código   "A3.12" ;
      bim:bimbr.apêndice   "Anexo A" ;
      bim:bimbr.ficha.bloco   "Bloco 3" ;
-     bim:descrição   "fase" ;
      bim:como.registrar   "Fase em que a origem comum de projeto é fixada; em geral a primeira fase abrangida." ;
-     bim:bimbr.valor   "Colocar o valor do projeto"  . 
+     bim:bimbr.valor   "Colocar o valor do projeto" ;
+     bim:descrição   "fase"  . 
 
 bim:IDS_BR_A3.13  rdf:type  owl:NamedIndividual , bim:BIMBR.Código ;
      bim:é.pertencente.a   bim:IDS_BR_A ;
@@ -11983,9 +11983,9 @@ bim:IDS_BR_A3.13  rdf:type  owl:NamedIndividual , bim:BIMBR.Código ;
      bim:bimbr.código   "A3.13" ;
      bim:bimbr.apêndice   "Anexo A" ;
      bim:bimbr.ficha.bloco   "Bloco 3" ;
-     bim:descrição   "código EPSG da zona UTM" ;
      bim:como.registrar   "Código EPSG da zona UTM do empreendimento em SIRGAS 2000 (por exemplo, 31982 para a zona 22S)." ;
-     bim:bimbr.valor   "Colocar o valor do projeto"  . 
+     bim:bimbr.valor   "Colocar o valor do projeto" ;
+     bim:descrição   "código EPSG da zona UTM"  . 
 
 bim:IDS_BR_A3.14  rdf:type  owl:NamedIndividual , bim:BIMBR.Código ;
      bim:é.pertencente.a   bim:IDS_BR_A ;
@@ -11994,9 +11994,9 @@ bim:IDS_BR_A3.14  rdf:type  owl:NamedIndividual , bim:BIMBR.Código ;
      bim:bimbr.código   "A3.14" ;
      bim:bimbr.apêndice   "Anexo A" ;
      bim:bimbr.ficha.bloco   "Bloco 3" ;
-     bim:descrição   "estrutura do primeiro nível da EAP (referência orientativa: grupos B.2 a B.10 do Anexo B da ABNT NBR 12721)" ;
      bim:como.registrar   0 ;
-     bim:bimbr.valor   "Colocar o valor do projeto"  . 
+     bim:bimbr.valor   "Colocar o valor do projeto" ;
+     bim:descrição   "estrutura do primeiro nível da EAP (referência orientativa: grupos B.2 a B.10 do Anexo B da ABNT NBR 12721)"  . 
 
 bim:IDS_BR_A3.15  rdf:type  owl:NamedIndividual , bim:BIMBR.Código ;
      bim:é.pertencente.a   bim:IDS_BR_A ;
@@ -12005,9 +12005,9 @@ bim:IDS_BR_A3.15  rdf:type  owl:NamedIndividual , bim:BIMBR.Código ;
      bim:bimbr.código   "A3.15" ;
      bim:bimbr.apêndice   "Anexo A" ;
      bim:bimbr.ficha.bloco   "Bloco 3" ;
-     bim:descrição   "estrutura do código, por exemplo GG.PP.pp" ;
      bim:como.registrar   "Estrutura do código, por exemplo GG.PP.pp; o primeiro nível é o declarado no RQ-10.01." ;
-     bim:bimbr.valor   "Colocar o valor do projeto"  . 
+     bim:bimbr.valor   "Colocar o valor do projeto" ;
+     bim:descrição   "estrutura do código, por exemplo GG.PP.pp"  . 
 
 bim:IDS_BR_A3.16  rdf:type  owl:NamedIndividual , bim:BIMBR.Código ;
      bim:é.pertencente.a   bim:IDS_BR_A ;
@@ -12016,9 +12016,9 @@ bim:IDS_BR_A3.16  rdf:type  owl:NamedIndividual , bim:BIMBR.Código ;
      bim:bimbr.código   "A3.16" ;
      bim:bimbr.apêndice   "Anexo A" ;
      bim:bimbr.ficha.bloco   "Bloco 3" ;
-     bim:descrição   "fase a partir da qual os quantitativos do modelo são a referência" ;
      bim:como.registrar   "Em geral, projeto executivo." ;
-     bim:bimbr.valor   "Colocar o valor do projeto"  . 
+     bim:bimbr.valor   "Colocar o valor do projeto" ;
+     bim:descrição   "fase a partir da qual os quantitativos do modelo são a referência"  . 
 
 bim:IDS_BR_A3.17  rdf:type  owl:NamedIndividual , bim:BIMBR.Código ;
      bim:é.pertencente.a   bim:IDS_BR_A ;
@@ -12027,9 +12027,9 @@ bim:IDS_BR_A3.17  rdf:type  owl:NamedIndividual , bim:BIMBR.Código ;
      bim:bimbr.código   "A3.17" ;
      bim:bimbr.apêndice   "Anexo A" ;
      bim:bimbr.ficha.bloco   "Bloco 3" ;
-     bim:descrição   "sistema de referência de custo e data-base" ;
      bim:como.registrar   "Sistema de custos de referência (SINAPI, SICRO ou sistema do ente) e mês e ano de referência dos preços. Com recursos da União, o sistema segue o Decreto nº 7.983/2013." ;
-     bim:bimbr.valor   "Colocar o valor do projeto"  . 
+     bim:bimbr.valor   "Colocar o valor do projeto" ;
+     bim:descrição   "sistema de referência de custo e data-base"  . 
 
 bim:IDS_BR_A3.18  rdf:type  owl:NamedIndividual , bim:BIMBR.Código ;
      bim:é.pertencente.a   bim:IDS_BR_A ;
@@ -12038,9 +12038,9 @@ bim:IDS_BR_A3.18  rdf:type  owl:NamedIndividual , bim:BIMBR.Código ;
      bim:bimbr.código   "A3.18" ;
      bim:bimbr.apêndice   "Anexo A" ;
      bim:bimbr.ficha.bloco   "Bloco 3" ;
-     bim:descrição   "lista, por exemplo: NaoIniciado, EmExecucao, Concluido, Removido" ;
      bim:como.registrar   "Lista fechada dos valores de StatusExecucao; sugestão: NaoIniciado, EmExecucao, Concluido, Removido." ;
-     bim:bimbr.valor   "Colocar o valor do projeto"  . 
+     bim:bimbr.valor   "Colocar o valor do projeto" ;
+     bim:descrição   "lista, por exemplo: NaoIniciado, EmExecucao, Concluido, Removido"  . 
 
 bim:IDS_BR_A3.19  rdf:type  owl:NamedIndividual , bim:BIMBR.Código ;
      bim:é.pertencente.a   bim:IDS_BR_A ;
@@ -12049,9 +12049,9 @@ bim:IDS_BR_A3.19  rdf:type  owl:NamedIndividual , bim:BIMBR.Código ;
      bim:bimbr.código   "A3.19" ;
      bim:bimbr.apêndice   "Anexo A" ;
      bim:bimbr.ficha.bloco   "Bloco 3" ;
-     bim:descrição   "periodicidade ou marco de atualização" ;
      bim:como.registrar   "Quando a parte fornecedora líder atualiza StatusExecucao e DataConclusao; sugestão: a cada medição." ;
-     bim:bimbr.valor   "Colocar o valor do projeto"  . 
+     bim:bimbr.valor   "Colocar o valor do projeto" ;
+     bim:descrição   "periodicidade ou marco de atualização"  . 
 
 bim:IDS_BR_A3.20  rdf:type  owl:NamedIndividual , bim:BIMBR.Código ;
      bim:é.pertencente.a   bim:IDS_BR_A ;
@@ -12060,9 +12060,9 @@ bim:IDS_BR_A3.20  rdf:type  owl:NamedIndividual , bim:BIMBR.Código ;
      bim:bimbr.código   "A3.20" ;
      bim:bimbr.apêndice   "Anexo A" ;
      bim:bimbr.ficha.bloco   "Bloco 3" ;
-     bim:descrição   "trilha de medição: quantidade por pacote (preço unitário) ou eventos de pagamento (demais regimes)" ;
      bim:como.registrar   "Decorre do regime: preço unitário → quantidade por pacote; demais regimes → tabela de eventos de pagamento (art. 46, § 9º). Detalhe no Apêndice F." ;
-     bim:bimbr.valor   "Colocar o valor do projeto"  . 
+     bim:bimbr.valor   "Colocar o valor do projeto" ;
+     bim:descrição   "trilha de medição: quantidade por pacote (preço unitário) ou eventos de pagamento (demais regimes)"  . 
 
 bim:IDS_BR_A3.21  rdf:type  owl:NamedIndividual , bim:BIMBR.Código ;
      bim:é.pertencente.a   bim:IDS_BR_A ;
@@ -12071,9 +12071,9 @@ bim:IDS_BR_A3.21  rdf:type  owl:NamedIndividual , bim:BIMBR.Código ;
      bim:bimbr.código   "A3.21" ;
      bim:bimbr.apêndice   "Anexo A" ;
      bim:bimbr.ficha.bloco   "Bloco 3" ;
-     bim:descrição   "registros de campo digitais admitidos: fotografias, imagens 360°, vídeo, ortomosaico, nuvem de pontos" ;
      bim:como.registrar   "Lista dos tipos de registro de campo admitidos como evidência complementar (fotografia, 360°, vídeo, ortomosaico, nuvem de pontos) ou 'não admitidos'. Não substituem o StatusExecucao nem o fiscal." ;
-     bim:bimbr.valor   "Colocar o valor do projeto"  . 
+     bim:bimbr.valor   "Colocar o valor do projeto" ;
+     bim:descrição   "registros de campo digitais admitidos: fotografias, imagens 360°, vídeo, ortomosaico, nuvem de pontos"  . 
 
 bim:IDS_BR_A3.22  rdf:type  owl:NamedIndividual , bim:BIMBR.Código ;
      bim:é.pertencente.a   bim:IDS_BR_A ;
@@ -12082,9 +12082,9 @@ bim:IDS_BR_A3.22  rdf:type  owl:NamedIndividual , bim:BIMBR.Código ;
      bim:bimbr.código   "A3.22" ;
      bim:bimbr.apêndice   "Anexo A" ;
      bim:bimbr.ficha.bloco   "Bloco 3" ;
-     bim:descrição   "IDS aplicável" ;
      bim:como.registrar   "Em branco se for o IDS nacional do esquema declarado; preencher só se o órgão usar IDS próprio ampliado." ;
-     bim:bimbr.valor   "Colocar o valor do projeto"  . 
+     bim:bimbr.valor   "Colocar o valor do projeto" ;
+     bim:descrição   "IDS aplicável"  . 
 
 bim:IDS_BR_A3.23  rdf:type  owl:NamedIndividual , bim:BIMBR.Código ;
      bim:é.pertencente.a   bim:IDS_BR_A ;
@@ -12093,9 +12093,9 @@ bim:IDS_BR_A3.23  rdf:type  owl:NamedIndividual , bim:BIMBR.Código ;
      bim:bimbr.código   "A3.23" ;
      bim:bimbr.apêndice   "Anexo A" ;
      bim:bimbr.ficha.bloco   "Bloco 3" ;
-     bim:descrição   "tolerâncias de interferência e posição" ;
      bim:como.registrar   "Tolerâncias por par de disciplinas; o detalhe vai na matriz de verificação (Apêndice G)." ;
-     bim:bimbr.valor   "Colocar o valor do projeto"  . 
+     bim:bimbr.valor   "Colocar o valor do projeto" ;
+     bim:descrição   "tolerâncias de interferência e posição"  . 
 
 bim:IDS_BR_A4.01  rdf:type  owl:NamedIndividual , bim:BIMBR.Código ;
      bim:é.pertencente.a   bim:IDS_BR_A ;
@@ -12104,9 +12104,9 @@ bim:IDS_BR_A4.01  rdf:type  owl:NamedIndividual , bim:BIMBR.Código ;
      bim:bimbr.código   "A4.01" ;
      bim:bimbr.apêndice   "Anexo A" ;
      bim:bimbr.ficha.bloco   "Bloco 4" ;
-     bim:descrição   "condições do financiador: CDE, IDS e pontos de decisão em que atua" ;
      bim:como.registrar   "Só com o modificador MD-3 (transferência de recursos da União ou de outro ente). Indicar o CDE do financiador, o IDS que ele executa e em que marcos atua." ;
-     bim:bimbr.valor   "Colocar o valor do projeto"  . 
+     bim:bimbr.valor   "Colocar o valor do projeto" ;
+     bim:descrição   "condições do financiador: CDE, IDS e pontos de decisão em que atua"  . 
 
 bim:IDS_BR_Fase  rdf:type  owl:NamedIndividual , bim:BIMBR.Fase ;
      bim:é.pertencente.a   bim:IDS_NACIONAL  . 
@@ -12128,7 +12128,7 @@ bim:IDS_BR_UsoBIM  rdf:type  owl:NamedIndividual , bim:BIMBR.Uso ;
 
 bim:IDS_BR_RQ-1.01  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
      bim:é.pertencente.a   bim:IDS_BR_Requisitos ;
-     bim:é.quando.aplica   bim:IDS_BR_Aplica_Sempre-A ;
+     bim:é.quando.aplica   bim:Aplica_Sempre-A ;
      bim:bimbr.código   "RQ-1.01" ;
      bim:bimbr.natureza   "P" ;
      bim:bimbr.responsável   "[ PR ]" ;
@@ -12138,7 +12138,7 @@ bim:IDS_BR_RQ-1.01  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
 
 bim:IDS_BR_RQ-1.02  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
      bim:é.pertencente.a   bim:IDS_BR_Requisitos ;
-     bim:é.quando.aplica   bim:IDS_BR_Aplica_Sempre-A ;
+     bim:é.quando.aplica   bim:Aplica_Sempre-A ;
      bim:bimbr.código   "RQ-1.02" ;
      bim:bimbr.natureza   "P" ;
      bim:bimbr.responsável   "[ PR ]" ;
@@ -12148,7 +12148,7 @@ bim:IDS_BR_RQ-1.02  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
 
 bim:IDS_BR_RQ-1.03  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
      bim:é.pertencente.a   bim:IDS_BR_Requisitos ;
-     bim:é.quando.aplica   bim:IDS_BR_Aplica_Sempre ;
+     bim:é.quando.aplica   bim:Aplica_Sempre ;
      bim:bimbr.código   "RQ-1.03" ;
      bim:bimbr.natureza   "F" ;
      bim:bimbr.responsável   "[ PR ]" ;
@@ -12159,7 +12159,7 @@ bim:IDS_BR_RQ-1.03  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
 
 bim:IDS_BR_RQ-1.04  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
      bim:é.pertencente.a   bim:IDS_BR_Requisitos ;
-     bim:é.quando.aplica   bim:IDS_BR_Aplica_Sempre ;
+     bim:é.quando.aplica   bim:Aplica_Sempre ;
      bim:bimbr.código   "RQ-1.04" ;
      bim:bimbr.natureza   "F" ;
      bim:bimbr.responsável   "[ PFL ]" ;
@@ -12170,7 +12170,7 @@ bim:IDS_BR_RQ-1.04  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
 
 bim:IDS_BR_RQ-1.05  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
      bim:é.pertencente.a   bim:IDS_BR_Requisitos ;
-     bim:é.quando.aplica   bim:IDS_BR_Aplica_MD3-T ;
+     bim:é.quando.aplica   bim:Aplica_MD3-T ;
      bim:bimbr.código   "RQ-1.05" ;
      bim:bimbr.natureza   "C" ;
      bim:bimbr.responsável   "[ PR : GP ]" ;
@@ -12181,7 +12181,7 @@ bim:IDS_BR_RQ-1.05  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
 
 bim:IDS_BR_RQ-10.01  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
      bim:é.pertencente.a   bim:IDS_BR_Requisitos ;
-     bim:é.quando.aplica   bim:IDS_BR_Aplica_U_06-08-09-10 ;
+     bim:é.quando.aplica   bim:Aplica_U_06-08-09-10 ;
      bim:bimbr.código   "RQ-10.01" ;
      bim:bimbr.natureza   "C" ;
      bim:bimbr.responsável   "[ PR ]" ;
@@ -12192,7 +12192,7 @@ bim:IDS_BR_RQ-10.01  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
 
 bim:IDS_BR_RQ-10.02  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
      bim:é.pertencente.a   bim:IDS_BR_Requisitos ;
-     bim:é.quando.aplica   bim:IDS_BR_Aplica_U_06-08-09-10 ;
+     bim:é.quando.aplica   bim:Aplica_U_06-08-09-10 ;
      bim:bimbr.código   "RQ-10.02" ;
      bim:bimbr.natureza   "C" ;
      bim:bimbr.responsável   "[ PR ]" ;
@@ -12203,7 +12203,7 @@ bim:IDS_BR_RQ-10.02  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
 
 bim:IDS_BR_RQ-10.03  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
      bim:é.pertencente.a   bim:IDS_BR_Requisitos ;
-     bim:é.quando.aplica   bim:IDS_BR_Aplica_U_06-08-09-10 ;
+     bim:é.quando.aplica   bim:Aplica_U_06-08-09-10 ;
      bim:bimbr.código   "RQ-10.03" ;
      bim:bimbr.natureza   "C" ;
      bim:bimbr.responsável   "[ PR : PFL ]" ;
@@ -12214,7 +12214,7 @@ bim:IDS_BR_RQ-10.03  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
 
 bim:IDS_BR_RQ-10.04  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
      bim:é.pertencente.a   bim:IDS_BR_Requisitos ;
-     bim:é.quando.aplica   bim:IDS_BR_Aplica_U_06-F ;
+     bim:é.quando.aplica   bim:Aplica_U_06-F ;
      bim:bimbr.código   "RQ-10.04" ;
      bim:bimbr.natureza   "C" ;
      bim:bimbr.responsável   "[ PFL ]" ;
@@ -12225,7 +12225,7 @@ bim:IDS_BR_RQ-10.04  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
 
 bim:IDS_BR_RQ-10.05  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
      bim:é.pertencente.a   bim:IDS_BR_Requisitos ;
-     bim:é.quando.aplica   bim:IDS_BR_Aplica_U_06 ;
+     bim:é.quando.aplica   bim:Aplica_U_06 ;
      bim:bimbr.código   "RQ-10.05" ;
      bim:bimbr.natureza   "C" ;
      bim:bimbr.responsável   "[ PR : PFL ]" ;
@@ -12236,7 +12236,7 @@ bim:IDS_BR_RQ-10.05  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
 
 bim:IDS_BR_RQ-10.06  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
      bim:é.pertencente.a   bim:IDS_BR_Requisitos ;
-     bim:é.quando.aplica   bim:IDS_BR_Aplica_U_06 ;
+     bim:é.quando.aplica   bim:Aplica_U_06 ;
      bim:bimbr.código   "RQ-10.06" ;
      bim:bimbr.natureza   "C" ;
      bim:bimbr.responsável   "[ PR : PFL ]" ;
@@ -12247,7 +12247,7 @@ bim:IDS_BR_RQ-10.06  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
 
 bim:IDS_BR_RQ-10.07  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
      bim:é.pertencente.a   bim:IDS_BR_Requisitos ;
-     bim:é.quando.aplica   bim:IDS_BR_Aplica_U_06 ;
+     bim:é.quando.aplica   bim:Aplica_U_06 ;
      bim:bimbr.código   "RQ-10.07" ;
      bim:bimbr.natureza   "C" ;
      bim:bimbr.responsável   "[ PFL ]" ;
@@ -12258,7 +12258,7 @@ bim:IDS_BR_RQ-10.07  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
 
 bim:IDS_BR_RQ-10.08  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
      bim:é.pertencente.a   bim:IDS_BR_Requisitos ;
-     bim:é.quando.aplica   bim:IDS_BR_Aplica_U_06 ;
+     bim:é.quando.aplica   bim:Aplica_U_06 ;
      bim:bimbr.código   "RQ-10.08" ;
      bim:bimbr.natureza   "C" ;
      bim:bimbr.responsável   "[ PFL ]" ;
@@ -12269,7 +12269,7 @@ bim:IDS_BR_RQ-10.08  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
 
 bim:IDS_BR_RQ-10.09  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
      bim:é.pertencente.a   bim:IDS_BR_Requisitos ;
-     bim:é.quando.aplica   bim:IDS_BR_Aplica_U_08 ;
+     bim:é.quando.aplica   bim:Aplica_U_08 ;
      bim:bimbr.código   "RQ-10.09" ;
      bim:bimbr.natureza   "C" ;
      bim:bimbr.responsável   "[ PR : PFL ]" ;
@@ -12280,7 +12280,7 @@ bim:IDS_BR_RQ-10.09  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
 
 bim:IDS_BR_RQ-10.10  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
      bim:é.pertencente.a   bim:IDS_BR_Requisitos ;
-     bim:é.quando.aplica   bim:IDS_BR_Aplica_U_08 ;
+     bim:é.quando.aplica   bim:Aplica_U_08 ;
      bim:bimbr.código   "RQ-10.10" ;
      bim:bimbr.natureza   "C" ;
      bim:bimbr.responsável   "[ PR : PFL ]" ;
@@ -12291,7 +12291,7 @@ bim:IDS_BR_RQ-10.10  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
 
 bim:IDS_BR_RQ-10.11  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
      bim:é.pertencente.a   bim:IDS_BR_Requisitos ;
-     bim:é.quando.aplica   bim:IDS_BR_Aplica_U_08 ;
+     bim:é.quando.aplica   bim:Aplica_U_08 ;
      bim:bimbr.código   "RQ-10.11" ;
      bim:bimbr.natureza   "C" ;
      bim:bimbr.responsável   "[ PR : PFL ]" ;
@@ -12302,7 +12302,7 @@ bim:IDS_BR_RQ-10.11  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
 
 bim:IDS_BR_RQ-10.12  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
      bim:é.pertencente.a   bim:IDS_BR_Requisitos ;
-     bim:é.quando.aplica   bim:IDS_BR_Aplica_U_08 ;
+     bim:é.quando.aplica   bim:Aplica_U_08 ;
      bim:bimbr.código   "RQ-10.12" ;
      bim:bimbr.natureza   "C" ;
      bim:bimbr.responsável   "[ PFL ]" ;
@@ -12313,7 +12313,7 @@ bim:IDS_BR_RQ-10.12  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
 
 bim:IDS_BR_RQ-10.13  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
      bim:é.pertencente.a   bim:IDS_BR_Requisitos ;
-     bim:é.quando.aplica   bim:IDS_BR_Aplica_U_08-09 ;
+     bim:é.quando.aplica   bim:Aplica_U_08-09 ;
      bim:bimbr.código   "RQ-10.13" ;
      bim:bimbr.natureza   "C" ;
      bim:bimbr.responsável   "[ PFL ]" ;
@@ -12324,7 +12324,7 @@ bim:IDS_BR_RQ-10.13  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
 
 bim:IDS_BR_RQ-10.14  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
      bim:é.pertencente.a   bim:IDS_BR_Requisitos ;
-     bim:é.quando.aplica   bim:IDS_BR_Aplica_U_10 ;
+     bim:é.quando.aplica   bim:Aplica_U_10 ;
      bim:bimbr.código   "RQ-10.14" ;
      bim:bimbr.natureza   "C" ;
      bim:bimbr.responsável   "[ PFL ]" ;
@@ -12335,7 +12335,7 @@ bim:IDS_BR_RQ-10.14  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
 
 bim:IDS_BR_RQ-10.15  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
      bim:é.pertencente.a   bim:IDS_BR_Requisitos ;
-     bim:é.quando.aplica   bim:IDS_BR_Aplica_U_10 ;
+     bim:é.quando.aplica   bim:Aplica_U_10 ;
      bim:bimbr.código   "RQ-10.15" ;
      bim:bimbr.natureza   "C" ;
      bim:bimbr.responsável   "[ PR ]" ;
@@ -12346,7 +12346,7 @@ bim:IDS_BR_RQ-10.15  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
 
 bim:IDS_BR_RQ-10.16  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
      bim:é.pertencente.a   bim:IDS_BR_Requisitos ;
-     bim:é.quando.aplica   bim:IDS_BR_Aplica_U_06-10 ;
+     bim:é.quando.aplica   bim:Aplica_U_06-10 ;
      bim:bimbr.código   "RQ-10.16" ;
      bim:bimbr.natureza   "C" ;
      bim:bimbr.responsável   "[ PR : PFL ]" ;
@@ -12357,7 +12357,7 @@ bim:IDS_BR_RQ-10.16  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
 
 bim:IDS_BR_RQ-10.17  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
      bim:é.pertencente.a   bim:IDS_BR_Requisitos ;
-     bim:é.quando.aplica   bim:IDS_BR_Aplica_U_10 ;
+     bim:é.quando.aplica   bim:Aplica_U_10 ;
      bim:bimbr.código   "RQ-10.17" ;
      bim:bimbr.natureza   "C" ;
      bim:bimbr.responsável   "[ PR : PFL ]" ;
@@ -12368,7 +12368,7 @@ bim:IDS_BR_RQ-10.17  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
 
 bim:IDS_BR_RQ-10.18  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
      bim:é.pertencente.a   bim:IDS_BR_Requisitos ;
-     bim:é.quando.aplica   bim:IDS_BR_Aplica_GEO ;
+     bim:é.quando.aplica   bim:Aplica_GEO ;
      bim:bimbr.código   "RQ-10.18" ;
      bim:bimbr.natureza   "C" ;
      bim:bimbr.responsável   "[ PFL : PR ]" ;
@@ -12379,7 +12379,7 @@ bim:IDS_BR_RQ-10.18  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
 
 bim:IDS_BR_RQ-11.01  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
      bim:é.pertencente.a   bim:IDS_BR_Requisitos ;
-     bim:é.quando.aplica   bim:IDS_BR_Aplica_Sempre ;
+     bim:é.quando.aplica   bim:Aplica_Sempre ;
      bim:bimbr.código   "RQ-11.01" ;
      bim:bimbr.natureza   "F" ;
      bim:bimbr.responsável   "[ PR ]" ;
@@ -12390,7 +12390,7 @@ bim:IDS_BR_RQ-11.01  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
 
 bim:IDS_BR_RQ-11.02  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
      bim:é.pertencente.a   bim:IDS_BR_Requisitos ;
-     bim:é.quando.aplica   bim:IDS_BR_Aplica_Sempre ;
+     bim:é.quando.aplica   bim:Aplica_Sempre ;
      bim:bimbr.código   "RQ-11.02" ;
      bim:bimbr.natureza   "F" ;
      bim:bimbr.responsável   "[ PFL ]" ;
@@ -12401,7 +12401,7 @@ bim:IDS_BR_RQ-11.02  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
 
 bim:IDS_BR_RQ-11.03  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
      bim:é.pertencente.a   bim:IDS_BR_Requisitos ;
-     bim:é.quando.aplica   bim:IDS_BR_Aplica_Sempre ;
+     bim:é.quando.aplica   bim:Aplica_Sempre ;
      bim:bimbr.código   "RQ-11.03" ;
      bim:bimbr.natureza   "F" ;
      bim:bimbr.responsável   "[ PFL ]" ;
@@ -12412,7 +12412,7 @@ bim:IDS_BR_RQ-11.03  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
 
 bim:IDS_BR_RQ-11.04  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
      bim:é.pertencente.a   bim:IDS_BR_Requisitos ;
-     bim:é.quando.aplica   bim:IDS_BR_Aplica_Sempre-A ;
+     bim:é.quando.aplica   bim:Aplica_Sempre-A ;
      bim:bimbr.código   "RQ-11.04" ;
      bim:bimbr.natureza   "P" ;
      bim:bimbr.responsável   "[ PR : PFL ]" ;
@@ -12423,7 +12423,7 @@ bim:IDS_BR_RQ-11.04  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
 
 bim:IDS_BR_RQ-11.05  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
      bim:é.pertencente.a   bim:IDS_BR_Requisitos ;
-     bim:é.quando.aplica   bim:IDS_BR_Aplica_Sempre ;
+     bim:é.quando.aplica   bim:Aplica_Sempre ;
      bim:bimbr.código   "RQ-11.05" ;
      bim:bimbr.natureza   "F" ;
      bim:bimbr.responsável   "[ PFL ]" ;
@@ -12434,7 +12434,7 @@ bim:IDS_BR_RQ-11.05  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
 
 bim:IDS_BR_RQ-11.06  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
      bim:é.pertencente.a   bim:IDS_BR_Requisitos ;
-     bim:é.quando.aplica   bim:IDS_BR_Aplica_Sempre ;
+     bim:é.quando.aplica   bim:Aplica_Sempre ;
      bim:bimbr.código   "RQ-11.06" ;
      bim:bimbr.natureza   "F" ;
      bim:bimbr.responsável   "[ PR ]" ;
@@ -12445,7 +12445,7 @@ bim:IDS_BR_RQ-11.06  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
 
 bim:IDS_BR_RQ-11.07  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
      bim:é.pertencente.a   bim:IDS_BR_Requisitos ;
-     bim:é.quando.aplica   bim:IDS_BR_Aplica_Sempre ;
+     bim:é.quando.aplica   bim:Aplica_Sempre ;
      bim:bimbr.código   "RQ-11.07" ;
      bim:bimbr.natureza   "F" ;
      bim:bimbr.responsável   "[ PR ]" ;
@@ -12456,7 +12456,7 @@ bim:IDS_BR_RQ-11.07  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
 
 bim:IDS_BR_RQ-11.08  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
      bim:é.pertencente.a   bim:IDS_BR_Requisitos ;
-     bim:é.quando.aplica   bim:IDS_BR_Aplica_Sempre ;
+     bim:é.quando.aplica   bim:Aplica_Sempre ;
      bim:bimbr.código   "RQ-11.08" ;
      bim:bimbr.natureza   "F" ;
      bim:bimbr.responsável   "[ PR ]" ;
@@ -12467,7 +12467,7 @@ bim:IDS_BR_RQ-11.08  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
 
 bim:IDS_BR_RQ-11.09  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
      bim:é.pertencente.a   bim:IDS_BR_Requisitos ;
-     bim:é.quando.aplica   bim:IDS_BR_Aplica_Sempre ;
+     bim:é.quando.aplica   bim:Aplica_Sempre ;
      bim:bimbr.código   "RQ-11.09" ;
      bim:bimbr.natureza   "F" ;
      bim:bimbr.responsável   "[ PR ]" ;
@@ -12478,7 +12478,7 @@ bim:IDS_BR_RQ-11.09  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
 
 bim:IDS_BR_RQ-11.10  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
      bim:é.pertencente.a   bim:IDS_BR_Requisitos ;
-     bim:é.quando.aplica   bim:IDS_BR_Aplica_Sempre-A ;
+     bim:é.quando.aplica   bim:Aplica_Sempre-A ;
      bim:bimbr.código   "RQ-11.10" ;
      bim:bimbr.natureza   "P" ;
      bim:bimbr.responsável   "[ PR : PFL ]" ;
@@ -12489,7 +12489,7 @@ bim:IDS_BR_RQ-11.10  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
 
 bim:IDS_BR_RQ-11.11  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
      bim:é.pertencente.a   bim:IDS_BR_Requisitos ;
-     bim:é.quando.aplica   bim:IDS_BR_Aplica_Sempre ;
+     bim:é.quando.aplica   bim:Aplica_Sempre ;
      bim:bimbr.código   "RQ-11.11" ;
      bim:bimbr.natureza   "F" ;
      bim:bimbr.responsável   "[ PR ]" ;
@@ -12500,7 +12500,7 @@ bim:IDS_BR_RQ-11.11  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
 
 bim:IDS_BR_RQ-11.12  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
      bim:é.pertencente.a   bim:IDS_BR_Requisitos ;
-     bim:é.quando.aplica   bim:IDS_BR_Aplica_Sempre-A ;
+     bim:é.quando.aplica   bim:Aplica_Sempre-A ;
      bim:bimbr.código   "RQ-11.12" ;
      bim:bimbr.natureza   "P" ;
      bim:bimbr.responsável   "[ PR ]" ;
@@ -12511,7 +12511,7 @@ bim:IDS_BR_RQ-11.12  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
 
 bim:IDS_BR_RQ-12.01  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
      bim:é.pertencente.a   bim:IDS_BR_Requisitos ;
-     bim:é.quando.aplica   bim:IDS_BR_Aplica_MD4-Sem ;
+     bim:é.quando.aplica   bim:Aplica_MD4-Sem ;
      bim:bimbr.código   "RQ-12.01" ;
      bim:bimbr.natureza   "C" ;
      bim:bimbr.responsável   "[ PR ]" ;
@@ -12522,7 +12522,7 @@ bim:IDS_BR_RQ-12.01  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
 
 bim:IDS_BR_RQ-12.02  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
      bim:é.pertencente.a   bim:IDS_BR_Requisitos ;
-     bim:é.quando.aplica   bim:IDS_BR_Aplica_U_10a ;
+     bim:é.quando.aplica   bim:Aplica_U_10a ;
      bim:bimbr.código   "RQ-12.02" ;
      bim:bimbr.natureza   "C" ;
      bim:bimbr.responsável   "[ PR ]" ;
@@ -12533,7 +12533,7 @@ bim:IDS_BR_RQ-12.02  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
 
 bim:IDS_BR_RQ-12.03  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
      bim:é.pertencente.a   bim:IDS_BR_Requisitos ;
-     bim:é.quando.aplica   bim:IDS_BR_Aplica_MD4-Sem ;
+     bim:é.quando.aplica   bim:Aplica_MD4-Sem ;
      bim:bimbr.código   "RQ-12.03" ;
      bim:bimbr.natureza   "C" ;
      bim:bimbr.responsável   "[ PR ]" ;
@@ -12544,7 +12544,7 @@ bim:IDS_BR_RQ-12.03  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
 
 bim:IDS_BR_RQ-12.04  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
      bim:é.pertencente.a   bim:IDS_BR_Requisitos ;
-     bim:é.quando.aplica   bim:IDS_BR_Aplica_U_11-F5-F6 ;
+     bim:é.quando.aplica   bim:Aplica_U_11-F5-F6 ;
      bim:bimbr.código   "RQ-12.04" ;
      bim:bimbr.natureza   "C" ;
      bim:bimbr.responsável   "[ PFL ]" ;
@@ -12555,7 +12555,7 @@ bim:IDS_BR_RQ-12.04  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
 
 bim:IDS_BR_RQ-12.05  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
      bim:é.pertencente.a   bim:IDS_BR_Requisitos ;
-     bim:é.quando.aplica   bim:IDS_BR_Aplica_U_11-F5-F6 ;
+     bim:é.quando.aplica   bim:Aplica_U_11-F5-F6 ;
      bim:bimbr.código   "RQ-12.05" ;
      bim:bimbr.natureza   "C" ;
      bim:bimbr.responsável   "[ PFL ]" ;
@@ -12566,7 +12566,7 @@ bim:IDS_BR_RQ-12.05  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
 
 bim:IDS_BR_RQ-12.06  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
      bim:é.pertencente.a   bim:IDS_BR_Requisitos ;
-     bim:é.quando.aplica   bim:IDS_BR_Aplica_MD4-Sem ;
+     bim:é.quando.aplica   bim:Aplica_MD4-Sem ;
      bim:bimbr.código   "RQ-12.06" ;
      bim:bimbr.natureza   "C" ;
      bim:bimbr.responsável   "[ PR ]" ;
@@ -12577,7 +12577,7 @@ bim:IDS_BR_RQ-12.06  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
 
 bim:IDS_BR_RQ-12.07  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
      bim:é.pertencente.a   bim:IDS_BR_Requisitos ;
-     bim:é.quando.aplica   bim:IDS_BR_Aplica_Sempre ;
+     bim:é.quando.aplica   bim:Aplica_Sempre ;
      bim:bimbr.código   "RQ-12.07" ;
      bim:bimbr.natureza   "F" ;
      bim:bimbr.responsável   "[ PFL : PR ]" ;
@@ -12588,7 +12588,7 @@ bim:IDS_BR_RQ-12.07  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
 
 bim:IDS_BR_RQ-12.08  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
      bim:é.pertencente.a   bim:IDS_BR_Requisitos ;
-     bim:é.quando.aplica   bim:IDS_BR_Aplica_Sempre-A ;
+     bim:é.quando.aplica   bim:Aplica_Sempre-A ;
      bim:bimbr.código   "RQ-12.08" ;
      bim:bimbr.natureza   "P" ;
      bim:bimbr.responsável   "[ PR ]" ;
@@ -12599,7 +12599,7 @@ bim:IDS_BR_RQ-12.08  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
 
 bim:IDS_BR_RQ-12.09  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
      bim:é.pertencente.a   bim:IDS_BR_Requisitos ;
-     bim:é.quando.aplica   bim:IDS_BR_Aplica_MD4-Sem ;
+     bim:é.quando.aplica   bim:Aplica_MD4-Sem ;
      bim:bimbr.código   "RQ-12.09" ;
      bim:bimbr.natureza   "C" ;
      bim:bimbr.responsável   "[ PR : PFL ]" ;
@@ -12610,7 +12610,7 @@ bim:IDS_BR_RQ-12.09  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
 
 bim:IDS_BR_RQ-12.10  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
      bim:é.pertencente.a   bim:IDS_BR_Requisitos ;
-     bim:é.quando.aplica   bim:IDS_BR_Aplica_Sempre ;
+     bim:é.quando.aplica   bim:Aplica_Sempre ;
      bim:bimbr.código   "RQ-12.10" ;
      bim:bimbr.natureza   "F" ;
      bim:bimbr.responsável   "[ PR ]" ;
@@ -12621,7 +12621,7 @@ bim:IDS_BR_RQ-12.10  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
 
 bim:IDS_BR_RQ-4.01  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
      bim:é.pertencente.a   bim:IDS_BR_Requisitos ;
-     bim:é.quando.aplica   bim:IDS_BR_Aplica_Sempre-A ;
+     bim:é.quando.aplica   bim:Aplica_Sempre-A ;
      bim:bimbr.código   "RQ-4.01" ;
      bim:bimbr.natureza   "P" ;
      bim:bimbr.responsável   "[ PR ]" ;
@@ -12632,7 +12632,7 @@ bim:IDS_BR_RQ-4.01  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
 
 bim:IDS_BR_RQ-4.02  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
      bim:é.pertencente.a   bim:IDS_BR_Requisitos ;
-     bim:é.quando.aplica   bim:IDS_BR_Aplica_Sempre-A ;
+     bim:é.quando.aplica   bim:Aplica_Sempre-A ;
      bim:bimbr.código   "RQ-4.02" ;
      bim:bimbr.natureza   "P" ;
      bim:bimbr.responsável   "[ PR ]" ;
@@ -12643,7 +12643,7 @@ bim:IDS_BR_RQ-4.02  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
 
 bim:IDS_BR_RQ-4.03  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
      bim:é.pertencente.a   bim:IDS_BR_Requisitos ;
-     bim:é.quando.aplica   bim:IDS_BR_Aplica_Sempre ;
+     bim:é.quando.aplica   bim:Aplica_Sempre ;
      bim:bimbr.código   "RQ-4.03" ;
      bim:bimbr.natureza   "F" ;
      bim:bimbr.responsável   "[ PR ]" ;
@@ -12654,7 +12654,7 @@ bim:IDS_BR_RQ-4.03  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
 
 bim:IDS_BR_RQ-4.04  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
      bim:é.pertencente.a   bim:IDS_BR_Requisitos ;
-     bim:é.quando.aplica   bim:IDS_BR_Aplica_Sempre ;
+     bim:é.quando.aplica   bim:Aplica_Sempre ;
      bim:bimbr.código   "RQ-4.04" ;
      bim:bimbr.natureza   "F" ;
      bim:bimbr.responsável   "[ PR ]" ;
@@ -12665,7 +12665,7 @@ bim:IDS_BR_RQ-4.04  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
 
 bim:IDS_BR_RQ-4.05  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
      bim:é.pertencente.a   bim:IDS_BR_Requisitos ;
-     bim:é.quando.aplica   bim:IDS_BR_Aplica_MD3 ;
+     bim:é.quando.aplica   bim:Aplica_MD3 ;
      bim:bimbr.código   "RQ-4.05" ;
      bim:bimbr.natureza   "C" ;
      bim:bimbr.responsável   "[ PR : GP : MA ]" ;
@@ -12676,7 +12676,7 @@ bim:IDS_BR_RQ-4.05  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
 
 bim:IDS_BR_RQ-4.06  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
      bim:é.pertencente.a   bim:IDS_BR_Requisitos ;
-     bim:é.quando.aplica   bim:IDS_BR_Aplica_OB_03-04 ;
+     bim:é.quando.aplica   bim:Aplica_OB_03-04 ;
      bim:bimbr.código   "RQ-4.06" ;
      bim:bimbr.natureza   "C" ;
      bim:bimbr.responsável   "[ PR ]" ;
@@ -12687,7 +12687,7 @@ bim:IDS_BR_RQ-4.06  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
 
 bim:IDS_BR_RQ-4.07  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
      bim:é.pertencente.a   bim:IDS_BR_Requisitos ;
-     bim:é.quando.aplica   bim:IDS_BR_Aplica_MD1 ;
+     bim:é.quando.aplica   bim:Aplica_MD1 ;
      bim:bimbr.código   "RQ-4.07" ;
      bim:bimbr.natureza   "C" ;
      bim:bimbr.responsável   "[ PR ]" ;
@@ -12698,7 +12698,7 @@ bim:IDS_BR_RQ-4.07  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
 
 bim:IDS_BR_RQ-4.08  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
      bim:é.pertencente.a   bim:IDS_BR_Requisitos ;
-     bim:é.quando.aplica   bim:IDS_BR_Aplica_OB_06 ;
+     bim:é.quando.aplica   bim:Aplica_OB_06 ;
      bim:bimbr.código   "RQ-4.08" ;
      bim:bimbr.natureza   "C" ;
      bim:bimbr.responsável   "[ PR ]" ;
@@ -12709,7 +12709,7 @@ bim:IDS_BR_RQ-4.08  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
 
 bim:IDS_BR_RQ-4.09  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
      bim:é.pertencente.a   bim:IDS_BR_Requisitos ;
-     bim:é.quando.aplica   bim:IDS_BR_Aplica_OB_01 ;
+     bim:é.quando.aplica   bim:Aplica_OB_01 ;
      bim:bimbr.código   "RQ-4.09" ;
      bim:bimbr.natureza   "C" ;
      bim:bimbr.responsável   "[ PR : PFL ]" ;
@@ -12720,7 +12720,7 @@ bim:IDS_BR_RQ-4.09  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
 
 bim:IDS_BR_RQ-4.10  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
      bim:é.pertencente.a   bim:IDS_BR_Requisitos ;
-     bim:é.quando.aplica   bim:IDS_BR_Aplica_OB_03 ;
+     bim:é.quando.aplica   bim:Aplica_OB_03 ;
      bim:bimbr.código   "RQ-4.10" ;
      bim:bimbr.natureza   "C" ;
      bim:bimbr.responsável   "[ PR : PFL ]" ;
@@ -12731,7 +12731,7 @@ bim:IDS_BR_RQ-4.10  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
 
 bim:IDS_BR_RQ-4.11  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
      bim:é.pertencente.a   bim:IDS_BR_Requisitos ;
-     bim:é.quando.aplica   bim:IDS_BR_Aplica_OB_05 ;
+     bim:é.quando.aplica   bim:Aplica_OB_05 ;
      bim:bimbr.código   "RQ-4.11" ;
      bim:bimbr.natureza   "C" ;
      bim:bimbr.responsável   "[ PFL ]" ;
@@ -12742,7 +12742,7 @@ bim:IDS_BR_RQ-4.11  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
 
 bim:IDS_BR_RQ-4.12  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
      bim:é.pertencente.a   bim:IDS_BR_Requisitos ;
-     bim:é.quando.aplica   bim:IDS_BR_Aplica_OB_07 ;
+     bim:é.quando.aplica   bim:Aplica_OB_07 ;
      bim:bimbr.código   "RQ-4.12" ;
      bim:bimbr.natureza   "C" ;
      bim:bimbr.responsável   "[ PFL ]" ;
@@ -12753,7 +12753,7 @@ bim:IDS_BR_RQ-4.12  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
 
 bim:IDS_BR_RQ-4.13  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
      bim:é.pertencente.a   bim:IDS_BR_Requisitos ;
-     bim:é.quando.aplica   bim:IDS_BR_Aplica_OB_08 ;
+     bim:é.quando.aplica   bim:Aplica_OB_08 ;
      bim:bimbr.código   "RQ-4.13" ;
      bim:bimbr.natureza   "C" ;
      bim:bimbr.responsável   "[ PFL ]" ;
@@ -12764,7 +12764,7 @@ bim:IDS_BR_RQ-4.13  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
 
 bim:IDS_BR_RQ-4.14  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
      bim:é.pertencente.a   bim:IDS_BR_Requisitos ;
-     bim:é.quando.aplica   bim:IDS_BR_Aplica_MD1 ;
+     bim:é.quando.aplica   bim:Aplica_MD1 ;
      bim:bimbr.código   "RQ-4.14" ;
      bim:bimbr.natureza   "C" ;
      bim:bimbr.responsável   "[ PFL ]" ;
@@ -12775,7 +12775,7 @@ bim:IDS_BR_RQ-4.14  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
 
 bim:IDS_BR_RQ-4.15  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
      bim:é.pertencente.a   bim:IDS_BR_Requisitos ;
-     bim:é.quando.aplica   bim:IDS_BR_Aplica_MD2 ;
+     bim:é.quando.aplica   bim:Aplica_MD2 ;
      bim:bimbr.código   "RQ-4.15" ;
      bim:bimbr.natureza   "C" ;
      bim:bimbr.responsável   "[ PR ]" ;
@@ -12786,7 +12786,7 @@ bim:IDS_BR_RQ-4.15  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
 
 bim:IDS_BR_RQ-4.16  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
      bim:é.pertencente.a   bim:IDS_BR_Requisitos ;
-     bim:é.quando.aplica   bim:IDS_BR_Aplica_MD4 ;
+     bim:é.quando.aplica   bim:Aplica_MD4 ;
      bim:bimbr.código   "RQ-4.16" ;
      bim:bimbr.natureza   "C" ;
      bim:bimbr.responsável   "[ PR ]" ;
@@ -12797,7 +12797,7 @@ bim:IDS_BR_RQ-4.16  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
 
 bim:IDS_BR_RQ-4.17  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
      bim:é.pertencente.a   bim:IDS_BR_Requisitos ;
-     bim:é.quando.aplica   bim:IDS_BR_Aplica_Sempre ;
+     bim:é.quando.aplica   bim:Aplica_Sempre ;
      bim:bimbr.código   "RQ-4.17" ;
      bim:bimbr.natureza   "F" ;
      bim:bimbr.responsável   "[ PR ]" ;
@@ -12808,7 +12808,7 @@ bim:IDS_BR_RQ-4.17  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
 
 bim:IDS_BR_RQ-5.01  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
      bim:é.pertencente.a   bim:IDS_BR_Requisitos ;
-     bim:é.quando.aplica   bim:IDS_BR_Aplica_Sempre-A ;
+     bim:é.quando.aplica   bim:Aplica_Sempre-A ;
      bim:bimbr.código   "RQ-5.01" ;
      bim:bimbr.natureza   "P" ;
      bim:bimbr.responsável   "[ PR ]" ;
@@ -12819,7 +12819,7 @@ bim:IDS_BR_RQ-5.01  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
 
 bim:IDS_BR_RQ-5.02  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
      bim:é.pertencente.a   bim:IDS_BR_Requisitos ;
-     bim:é.quando.aplica   bim:IDS_BR_Aplica_Sempre ;
+     bim:é.quando.aplica   bim:Aplica_Sempre ;
      bim:bimbr.código   "RQ-5.02" ;
      bim:bimbr.natureza   "F" ;
      bim:bimbr.responsável   "[ PR ]" ;
@@ -12829,7 +12829,7 @@ bim:IDS_BR_RQ-5.02  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
 
 bim:IDS_BR_RQ-5.03  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
      bim:é.pertencente.a   bim:IDS_BR_Requisitos ;
-     bim:é.quando.aplica   bim:IDS_BR_Aplica_Sempre-A ;
+     bim:é.quando.aplica   bim:Aplica_Sempre-A ;
      bim:bimbr.código   "RQ-5.03" ;
      bim:bimbr.natureza   "P" ;
      bim:bimbr.responsável   "[ PR ]" ;
@@ -12840,7 +12840,7 @@ bim:IDS_BR_RQ-5.03  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
 
 bim:IDS_BR_RQ-5.04  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
      bim:é.pertencente.a   bim:IDS_BR_Requisitos ;
-     bim:é.quando.aplica   bim:IDS_BR_Aplica_Sempre ;
+     bim:é.quando.aplica   bim:Aplica_Sempre ;
      bim:bimbr.código   "RQ-5.04" ;
      bim:bimbr.natureza   "F" ;
      bim:bimbr.responsável   "[ PR ]" ;
@@ -12851,7 +12851,7 @@ bim:IDS_BR_RQ-5.04  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
 
 bim:IDS_BR_RQ-5.05  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
      bim:é.pertencente.a   bim:IDS_BR_Requisitos ;
-     bim:é.quando.aplica   bim:IDS_BR_Aplica_Sempre ;
+     bim:é.quando.aplica   bim:Aplica_Sempre ;
      bim:bimbr.código   "RQ-5.05" ;
      bim:bimbr.natureza   "F" ;
      bim:bimbr.responsável   "[ PR ]" ;
@@ -12862,7 +12862,7 @@ bim:IDS_BR_RQ-5.05  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
 
 bim:IDS_BR_RQ-6.01  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
      bim:é.pertencente.a   bim:IDS_BR_Requisitos ;
-     bim:é.quando.aplica   bim:IDS_BR_Aplica_Sempre-A ;
+     bim:é.quando.aplica   bim:Aplica_Sempre-A ;
      bim:bimbr.código   "RQ-6.01" ;
      bim:bimbr.natureza   "P" ;
      bim:bimbr.responsável   "[ PFL ]" ;
@@ -12873,7 +12873,7 @@ bim:IDS_BR_RQ-6.01  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
 
 bim:IDS_BR_RQ-6.02  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
      bim:é.pertencente.a   bim:IDS_BR_Requisitos ;
-     bim:é.quando.aplica   bim:IDS_BR_Aplica_Sempre ;
+     bim:é.quando.aplica   bim:Aplica_Sempre ;
      bim:bimbr.código   "RQ-6.02" ;
      bim:bimbr.natureza   "F" ;
      bim:bimbr.responsável   "[ PFL ]" ;
@@ -12884,7 +12884,7 @@ bim:IDS_BR_RQ-6.02  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
 
 bim:IDS_BR_RQ-6.03  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
      bim:é.pertencente.a   bim:IDS_BR_Requisitos ;
-     bim:é.quando.aplica   bim:IDS_BR_Aplica_Sempre-A ;
+     bim:é.quando.aplica   bim:Aplica_Sempre-A ;
      bim:bimbr.código   "RQ-6.03" ;
      bim:bimbr.natureza   "P" ;
      bim:bimbr.responsável   "[ PFL ]" ;
@@ -12895,7 +12895,7 @@ bim:IDS_BR_RQ-6.03  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
 
 bim:IDS_BR_RQ-6.04  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
      bim:é.pertencente.a   bim:IDS_BR_Requisitos ;
-     bim:é.quando.aplica   bim:IDS_BR_Aplica_Sempre ;
+     bim:é.quando.aplica   bim:Aplica_Sempre ;
      bim:bimbr.código   "RQ-6.04" ;
      bim:bimbr.natureza   "F" ;
      bim:bimbr.responsável   "[ PR ]" ;
@@ -12906,7 +12906,7 @@ bim:IDS_BR_RQ-6.04  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
 
 bim:IDS_BR_RQ-6.05  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
      bim:é.pertencente.a   bim:IDS_BR_Requisitos ;
-     bim:é.quando.aplica   bim:IDS_BR_Aplica_Sempre ;
+     bim:é.quando.aplica   bim:Aplica_Sempre ;
      bim:bimbr.código   "RQ-6.05" ;
      bim:bimbr.natureza   "F" ;
      bim:bimbr.responsável   "[ PFL ]" ;
@@ -12917,7 +12917,7 @@ bim:IDS_BR_RQ-6.05  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
 
 bim:IDS_BR_RQ-6.06  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
      bim:é.pertencente.a   bim:IDS_BR_Requisitos ;
-     bim:é.quando.aplica   bim:IDS_BR_Aplica_Sempre-A ;
+     bim:é.quando.aplica   bim:Aplica_Sempre-A ;
      bim:bimbr.código   "RQ-6.06" ;
      bim:bimbr.natureza   "P" ;
      bim:bimbr.responsável   "[ PFL ]" ;
@@ -12928,7 +12928,7 @@ bim:IDS_BR_RQ-6.06  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
 
 bim:IDS_BR_RQ-6.07  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
      bim:é.pertencente.a   bim:IDS_BR_Requisitos ;
-     bim:é.quando.aplica   bim:IDS_BR_Aplica_Sempre ;
+     bim:é.quando.aplica   bim:Aplica_Sempre ;
      bim:bimbr.código   "RQ-6.07" ;
      bim:bimbr.natureza   "F" ;
      bim:bimbr.responsável   "[ PFL ]" ;
@@ -12939,7 +12939,7 @@ bim:IDS_BR_RQ-6.07  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
 
 bim:IDS_BR_RQ-6.08  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
      bim:é.pertencente.a   bim:IDS_BR_Requisitos ;
-     bim:é.quando.aplica   bim:IDS_BR_Aplica_Sempre-A ;
+     bim:é.quando.aplica   bim:Aplica_Sempre-A ;
      bim:bimbr.código   "RQ-6.08" ;
      bim:bimbr.natureza   "P" ;
      bim:bimbr.responsável   "[ PFL ]" ;
@@ -12950,7 +12950,7 @@ bim:IDS_BR_RQ-6.08  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
 
 bim:IDS_BR_RQ-6.09  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
      bim:é.pertencente.a   bim:IDS_BR_Requisitos ;
-     bim:é.quando.aplica   bim:IDS_BR_Aplica_Sempre ;
+     bim:é.quando.aplica   bim:Aplica_Sempre ;
      bim:bimbr.código   "RQ-6.09" ;
      bim:bimbr.natureza   "F" ;
      bim:bimbr.responsável   "[ PFL ]" ;
@@ -12961,7 +12961,7 @@ bim:IDS_BR_RQ-6.09  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
 
 bim:IDS_BR_RQ-6.10  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
      bim:é.pertencente.a   bim:IDS_BR_Requisitos ;
-     bim:é.quando.aplica   bim:IDS_BR_Aplica_Sempre-A ;
+     bim:é.quando.aplica   bim:Aplica_Sempre-A ;
      bim:bimbr.código   "RQ-6.10" ;
      bim:bimbr.natureza   "P" ;
      bim:bimbr.responsável   "[ PFL ]" ;
@@ -12972,7 +12972,7 @@ bim:IDS_BR_RQ-6.10  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
 
 bim:IDS_BR_RQ-6.11  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
      bim:é.pertencente.a   bim:IDS_BR_Requisitos ;
-     bim:é.quando.aplica   bim:IDS_BR_Aplica_Sempre-A ;
+     bim:é.quando.aplica   bim:Aplica_Sempre-A ;
      bim:bimbr.código   "RQ-6.11" ;
      bim:bimbr.natureza   "P" ;
      bim:bimbr.responsável   "[ PFL ]" ;
@@ -12983,7 +12983,7 @@ bim:IDS_BR_RQ-6.11  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
 
 bim:IDS_BR_RQ-6.12  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
      bim:é.pertencente.a   bim:IDS_BR_Requisitos ;
-     bim:é.quando.aplica   bim:IDS_BR_Aplica_Sempre-A ;
+     bim:é.quando.aplica   bim:Aplica_Sempre-A ;
      bim:bimbr.código   "RQ-6.12" ;
      bim:bimbr.natureza   "P" ;
      bim:bimbr.responsável   "[ PFL ]" ;
@@ -12994,7 +12994,7 @@ bim:IDS_BR_RQ-6.12  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
 
 bim:IDS_BR_RQ-6.13  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
      bim:é.pertencente.a   bim:IDS_BR_Requisitos ;
-     bim:é.quando.aplica   bim:IDS_BR_Aplica_Sempre ;
+     bim:é.quando.aplica   bim:Aplica_Sempre ;
      bim:bimbr.código   "RQ-6.13" ;
      bim:bimbr.natureza   "F" ;
      bim:bimbr.responsável   "[ PFL ]" ;
@@ -13005,7 +13005,7 @@ bim:IDS_BR_RQ-6.13  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
 
 bim:IDS_BR_RQ-6.14  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
      bim:é.pertencente.a   bim:IDS_BR_Requisitos ;
-     bim:é.quando.aplica   bim:IDS_BR_Aplica_Sempre ;
+     bim:é.quando.aplica   bim:Aplica_Sempre ;
      bim:bimbr.código   "RQ-6.14" ;
      bim:bimbr.natureza   "F" ;
      bim:bimbr.responsável   "[ PFL ]" ;
@@ -13016,7 +13016,7 @@ bim:IDS_BR_RQ-6.14  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
 
 bim:IDS_BR_RQ-6.15  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
      bim:é.pertencente.a   bim:IDS_BR_Requisitos ;
-     bim:é.quando.aplica   bim:IDS_BR_Aplica_U_06-08-09-10 ;
+     bim:é.quando.aplica   bim:Aplica_U_06-08-09-10 ;
      bim:bimbr.código   "RQ-6.15" ;
      bim:bimbr.natureza   "C" ;
      bim:bimbr.responsável   "[ PFL ]" ;
@@ -13027,7 +13027,7 @@ bim:IDS_BR_RQ-6.15  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
 
 bim:IDS_BR_RQ-6.16  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
      bim:é.pertencente.a   bim:IDS_BR_Requisitos ;
-     bim:é.quando.aplica   bim:IDS_BR_Aplica_Sempre ;
+     bim:é.quando.aplica   bim:Aplica_Sempre ;
      bim:bimbr.código   "RQ-6.16" ;
      bim:bimbr.natureza   "F" ;
      bim:bimbr.responsável   "[ PR ]" ;
@@ -13038,7 +13038,7 @@ bim:IDS_BR_RQ-6.16  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
 
 bim:IDS_BR_RQ-6.17  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
      bim:é.pertencente.a   bim:IDS_BR_Requisitos ;
-     bim:é.quando.aplica   bim:IDS_BR_Aplica_Sempre-A ;
+     bim:é.quando.aplica   bim:Aplica_Sempre-A ;
      bim:bimbr.código   "RQ-6.17" ;
      bim:bimbr.natureza   "P" ;
      bim:bimbr.responsável   "[ PFL ]" ;
@@ -13049,7 +13049,7 @@ bim:IDS_BR_RQ-6.17  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
 
 bim:IDS_BR_RQ-6.18  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
      bim:é.pertencente.a   bim:IDS_BR_Requisitos ;
-     bim:é.quando.aplica   bim:IDS_BR_Aplica_Sempre-A ;
+     bim:é.quando.aplica   bim:Aplica_Sempre-A ;
      bim:bimbr.código   "RQ-6.18" ;
      bim:bimbr.natureza   "P" ;
      bim:bimbr.responsável   "[ PFL ]" ;
@@ -13060,7 +13060,7 @@ bim:IDS_BR_RQ-6.18  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
 
 bim:IDS_BR_RQ-6.19  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
      bim:é.pertencente.a   bim:IDS_BR_Requisitos ;
-     bim:é.quando.aplica   bim:IDS_BR_Aplica_Sempre-A ;
+     bim:é.quando.aplica   bim:Aplica_Sempre-A ;
      bim:bimbr.código   "RQ-6.19" ;
      bim:bimbr.natureza   "P" ;
      bim:bimbr.responsável   "[ PFL ]" ;
@@ -13071,7 +13071,7 @@ bim:IDS_BR_RQ-6.19  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
 
 bim:IDS_BR_RQ-6.20  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
      bim:é.pertencente.a   bim:IDS_BR_Requisitos ;
-     bim:é.quando.aplica   bim:IDS_BR_Aplica_Sempre ;
+     bim:é.quando.aplica   bim:Aplica_Sempre ;
      bim:bimbr.código   "RQ-6.20" ;
      bim:bimbr.natureza   "F" ;
      bim:bimbr.responsável   "[ PFL ]" ;
@@ -13082,7 +13082,7 @@ bim:IDS_BR_RQ-6.20  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
 
 bim:IDS_BR_RQ-6.21  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
      bim:é.pertencente.a   bim:IDS_BR_Requisitos ;
-     bim:é.quando.aplica   bim:IDS_BR_Aplica_Sempre ;
+     bim:é.quando.aplica   bim:Aplica_Sempre ;
      bim:bimbr.código   "RQ-6.21" ;
      bim:bimbr.natureza   "F" ;
      bim:bimbr.responsável   "[ PFL ]" ;
@@ -13093,7 +13093,7 @@ bim:IDS_BR_RQ-6.21  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
 
 bim:IDS_BR_RQ-7.01  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
      bim:é.pertencente.a   bim:IDS_BR_Requisitos ;
-     bim:é.quando.aplica   bim:IDS_BR_Aplica_Sempre-A ;
+     bim:é.quando.aplica   bim:Aplica_Sempre-A ;
      bim:bimbr.código   "RQ-7.01" ;
      bim:bimbr.natureza   "P" ;
      bim:bimbr.responsável   "[ PR ]" ;
@@ -13104,7 +13104,7 @@ bim:IDS_BR_RQ-7.01  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
 
 bim:IDS_BR_RQ-7.02  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
      bim:é.pertencente.a   bim:IDS_BR_Requisitos ;
-     bim:é.quando.aplica   bim:IDS_BR_Aplica_Sempre ;
+     bim:é.quando.aplica   bim:Aplica_Sempre ;
      bim:bimbr.código   "RQ-7.02" ;
      bim:bimbr.natureza   "F" ;
      bim:bimbr.responsável   "[ PR : PFL ]" ;
@@ -13115,7 +13115,7 @@ bim:IDS_BR_RQ-7.02  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
 
 bim:IDS_BR_RQ-7.03  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
      bim:é.pertencente.a   bim:IDS_BR_Requisitos ;
-     bim:é.quando.aplica   bim:IDS_BR_Aplica_Sempre ;
+     bim:é.quando.aplica   bim:Aplica_Sempre ;
      bim:bimbr.código   "RQ-7.03" ;
      bim:bimbr.natureza   "F" ;
      bim:bimbr.responsável   "[ PFL ]" ;
@@ -13126,7 +13126,7 @@ bim:IDS_BR_RQ-7.03  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
 
 bim:IDS_BR_RQ-7.04  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
      bim:é.pertencente.a   bim:IDS_BR_Requisitos ;
-     bim:é.quando.aplica   bim:IDS_BR_Aplica_Sempre ;
+     bim:é.quando.aplica   bim:Aplica_Sempre ;
      bim:bimbr.código   "RQ-7.04" ;
      bim:bimbr.natureza   "F" ;
      bim:bimbr.responsável   "[ PFL ]" ;
@@ -13137,7 +13137,7 @@ bim:IDS_BR_RQ-7.04  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
 
 bim:IDS_BR_RQ-7.05  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
      bim:é.pertencente.a   bim:IDS_BR_Requisitos ;
-     bim:é.quando.aplica   bim:IDS_BR_Aplica_Sempre ;
+     bim:é.quando.aplica   bim:Aplica_Sempre ;
      bim:bimbr.código   "RQ-7.05" ;
      bim:bimbr.natureza   "F" ;
      bim:bimbr.responsável   "[ PR ]" ;
@@ -13148,7 +13148,7 @@ bim:IDS_BR_RQ-7.05  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
 
 bim:IDS_BR_RQ-7.06  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
      bim:é.pertencente.a   bim:IDS_BR_Requisitos ;
-     bim:é.quando.aplica   bim:IDS_BR_Aplica_Sempre-A ;
+     bim:é.quando.aplica   bim:Aplica_Sempre-A ;
      bim:bimbr.código   "RQ-7.06" ;
      bim:bimbr.natureza   "P" ;
      bim:bimbr.responsável   "[ PR ]" ;
@@ -13159,7 +13159,7 @@ bim:IDS_BR_RQ-7.06  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
 
 bim:IDS_BR_RQ-7.07  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
      bim:é.pertencente.a   bim:IDS_BR_Requisitos ;
-     bim:é.quando.aplica   bim:IDS_BR_Aplica_Sempre ;
+     bim:é.quando.aplica   bim:Aplica_Sempre ;
      bim:bimbr.código   "RQ-7.07" ;
      bim:bimbr.natureza   "F" ;
      bim:bimbr.responsável   "[ PR ]" ;
@@ -13170,7 +13170,7 @@ bim:IDS_BR_RQ-7.07  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
 
 bim:IDS_BR_RQ-7.08  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
      bim:é.pertencente.a   bim:IDS_BR_Requisitos ;
-     bim:é.quando.aplica   bim:IDS_BR_Aplica_Sempre ;
+     bim:é.quando.aplica   bim:Aplica_Sempre ;
      bim:bimbr.código   "RQ-7.08" ;
      bim:bimbr.natureza   "F" ;
      bim:bimbr.responsável   "[ PFL ]" ;
@@ -13181,7 +13181,7 @@ bim:IDS_BR_RQ-7.08  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
 
 bim:IDS_BR_RQ-7.09  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
      bim:é.pertencente.a   bim:IDS_BR_Requisitos ;
-     bim:é.quando.aplica   bim:IDS_BR_Aplica_Sempre ;
+     bim:é.quando.aplica   bim:Aplica_Sempre ;
      bim:bimbr.código   "RQ-7.09" ;
      bim:bimbr.natureza   "F" ;
      bim:bimbr.responsável   "[ PFL ]" ;
@@ -13192,7 +13192,7 @@ bim:IDS_BR_RQ-7.09  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
 
 bim:IDS_BR_RQ-7.10  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
      bim:é.pertencente.a   bim:IDS_BR_Requisitos ;
-     bim:é.quando.aplica   bim:IDS_BR_Aplica_U_14 ;
+     bim:é.quando.aplica   bim:Aplica_U_14 ;
      bim:bimbr.código   "RQ-7.10" ;
      bim:bimbr.natureza   "C" ;
      bim:bimbr.responsável   "[ PFL ]" ;
@@ -13203,7 +13203,7 @@ bim:IDS_BR_RQ-7.10  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
 
 bim:IDS_BR_RQ-8.01  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
      bim:é.pertencente.a   bim:IDS_BR_Requisitos ;
-     bim:é.quando.aplica   bim:IDS_BR_Aplica_Sempre-A ;
+     bim:é.quando.aplica   bim:Aplica_Sempre-A ;
      bim:bimbr.código   "RQ-8.01" ;
      bim:bimbr.natureza   "P" ;
      bim:bimbr.responsável   "[ PR ]" ;
@@ -13214,7 +13214,7 @@ bim:IDS_BR_RQ-8.01  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
 
 bim:IDS_BR_RQ-8.02  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
      bim:é.pertencente.a   bim:IDS_BR_Requisitos ;
-     bim:é.quando.aplica   bim:IDS_BR_Aplica_Sempre ;
+     bim:é.quando.aplica   bim:Aplica_Sempre ;
      bim:bimbr.código   "RQ-8.02" ;
      bim:bimbr.natureza   "F" ;
      bim:bimbr.responsável   "[ PR ]" ;
@@ -13225,7 +13225,7 @@ bim:IDS_BR_RQ-8.02  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
 
 bim:IDS_BR_RQ-8.03  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
      bim:é.pertencente.a   bim:IDS_BR_Requisitos ;
-     bim:é.quando.aplica   bim:IDS_BR_Aplica_Sempre ;
+     bim:é.quando.aplica   bim:Aplica_Sempre ;
      bim:bimbr.código   "RQ-8.03" ;
      bim:bimbr.natureza   "F" ;
      bim:bimbr.responsável   "[ PR : PFL ]" ;
@@ -13236,7 +13236,7 @@ bim:IDS_BR_RQ-8.03  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
 
 bim:IDS_BR_RQ-8.04  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
      bim:é.pertencente.a   bim:IDS_BR_Requisitos ;
-     bim:é.quando.aplica   bim:IDS_BR_Aplica_Sempre-A ;
+     bim:é.quando.aplica   bim:Aplica_Sempre-A ;
      bim:bimbr.código   "RQ-8.04" ;
      bim:bimbr.natureza   "P" ;
      bim:bimbr.responsável   "[ PR ]" ;
@@ -13247,7 +13247,7 @@ bim:IDS_BR_RQ-8.04  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
 
 bim:IDS_BR_RQ-8.05  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
      bim:é.pertencente.a   bim:IDS_BR_Requisitos ;
-     bim:é.quando.aplica   bim:IDS_BR_Aplica_Sempre ;
+     bim:é.quando.aplica   bim:Aplica_Sempre ;
      bim:bimbr.código   "RQ-8.05" ;
      bim:bimbr.natureza   "F" ;
      bim:bimbr.responsável   "[ PR : PFL ]" ;
@@ -13258,7 +13258,7 @@ bim:IDS_BR_RQ-8.05  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
 
 bim:IDS_BR_RQ-8.06  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
      bim:é.pertencente.a   bim:IDS_BR_Requisitos ;
-     bim:é.quando.aplica   bim:IDS_BR_Aplica_Sempre-A ;
+     bim:é.quando.aplica   bim:Aplica_Sempre-A ;
      bim:bimbr.código   "RQ-8.06" ;
      bim:bimbr.natureza   "P" ;
      bim:bimbr.responsável   "[ PFL ]" ;
@@ -13269,7 +13269,7 @@ bim:IDS_BR_RQ-8.06  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
 
 bim:IDS_BR_RQ-8.07  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
      bim:é.pertencente.a   bim:IDS_BR_Requisitos ;
-     bim:é.quando.aplica   bim:IDS_BR_Aplica_Sempre ;
+     bim:é.quando.aplica   bim:Aplica_Sempre ;
      bim:bimbr.código   "RQ-8.07" ;
      bim:bimbr.natureza   "F" ;
      bim:bimbr.responsável   "[ PR ]" ;
@@ -13280,7 +13280,7 @@ bim:IDS_BR_RQ-8.07  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
 
 bim:IDS_BR_RQ-8.08  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
      bim:é.pertencente.a   bim:IDS_BR_Requisitos ;
-     bim:é.quando.aplica   bim:IDS_BR_Aplica_Sempre ;
+     bim:é.quando.aplica   bim:Aplica_Sempre ;
      bim:bimbr.código   "RQ-8.08" ;
      bim:bimbr.natureza   "F" ;
      bim:bimbr.responsável   "[ PR : PFL ]" ;
@@ -13291,7 +13291,7 @@ bim:IDS_BR_RQ-8.08  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
 
 bim:IDS_BR_RQ-8.09  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
      bim:é.pertencente.a   bim:IDS_BR_Requisitos ;
-     bim:é.quando.aplica   bim:IDS_BR_Aplica_Sempre ;
+     bim:é.quando.aplica   bim:Aplica_Sempre ;
      bim:bimbr.código   "RQ-8.09" ;
      bim:bimbr.natureza   "F" ;
      bim:bimbr.responsável   "[ PR : PFL ]" ;
@@ -13302,7 +13302,7 @@ bim:IDS_BR_RQ-8.09  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
 
 bim:IDS_BR_RQ-8.10  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
      bim:é.pertencente.a   bim:IDS_BR_Requisitos ;
-     bim:é.quando.aplica   bim:IDS_BR_Aplica_Sempre ;
+     bim:é.quando.aplica   bim:Aplica_Sempre ;
      bim:bimbr.código   "RQ-8.10" ;
      bim:bimbr.natureza   "F" ;
      bim:bimbr.responsável   "[ PR ]" ;
@@ -13313,7 +13313,7 @@ bim:IDS_BR_RQ-8.10  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
 
 bim:IDS_BR_RQ-8.11  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
      bim:é.pertencente.a   bim:IDS_BR_Requisitos ;
-     bim:é.quando.aplica   bim:IDS_BR_Aplica_Sempre ;
+     bim:é.quando.aplica   bim:Aplica_Sempre ;
      bim:bimbr.código   "RQ-8.11" ;
      bim:bimbr.natureza   "F" ;
      bim:bimbr.responsável   "[ PR : PFL ]" ;
@@ -13324,7 +13324,7 @@ bim:IDS_BR_RQ-8.11  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
 
 bim:IDS_BR_RQ-8.12  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
      bim:é.pertencente.a   bim:IDS_BR_Requisitos ;
-     bim:é.quando.aplica   bim:IDS_BR_Aplica_Sempre-A ;
+     bim:é.quando.aplica   bim:Aplica_Sempre-A ;
      bim:bimbr.código   "RQ-8.12" ;
      bim:bimbr.natureza   "P" ;
      bim:bimbr.responsável   "[ PR ]" ;
@@ -13335,7 +13335,7 @@ bim:IDS_BR_RQ-8.12  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
 
 bim:IDS_BR_RQ-8.13  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
      bim:é.pertencente.a   bim:IDS_BR_Requisitos ;
-     bim:é.quando.aplica   bim:IDS_BR_Aplica_Sempre ;
+     bim:é.quando.aplica   bim:Aplica_Sempre ;
      bim:bimbr.código   "RQ-8.13" ;
      bim:bimbr.natureza   "F" ;
      bim:bimbr.responsável   "[ PR : PFL ]" ;
@@ -13346,7 +13346,7 @@ bim:IDS_BR_RQ-8.13  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
 
 bim:IDS_BR_RQ-9.01  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
      bim:é.pertencente.a   bim:IDS_BR_Requisitos ;
-     bim:é.quando.aplica   bim:IDS_BR_Aplica_BEP ;
+     bim:é.quando.aplica   bim:Aplica_BEP ;
      bim:bimbr.código   "RQ-9.01" ;
      bim:bimbr.natureza   "C" ;
      bim:bimbr.responsável   "[ PFL ]" ;
@@ -13357,7 +13357,7 @@ bim:IDS_BR_RQ-9.01  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
 
 bim:IDS_BR_RQ-9.02  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
      bim:é.pertencente.a   bim:IDS_BR_Requisitos ;
-     bim:é.quando.aplica   bim:IDS_BR_Aplica_Sempre-A ;
+     bim:é.quando.aplica   bim:Aplica_Sempre-A ;
      bim:bimbr.código   "RQ-9.02" ;
      bim:bimbr.natureza   "P" ;
      bim:bimbr.responsável   "[ PFL ]" ;
@@ -13368,7 +13368,7 @@ bim:IDS_BR_RQ-9.02  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
 
 bim:IDS_BR_RQ-9.03  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
      bim:é.pertencente.a   bim:IDS_BR_Requisitos ;
-     bim:é.quando.aplica   bim:IDS_BR_Aplica_Sempre ;
+     bim:é.quando.aplica   bim:Aplica_Sempre ;
      bim:bimbr.código   "RQ-9.03" ;
      bim:bimbr.natureza   "F" ;
      bim:bimbr.responsável   "[ PFL ]" ;
@@ -13379,7 +13379,7 @@ bim:IDS_BR_RQ-9.03  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
 
 bim:IDS_BR_RQ-9.04  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
      bim:é.pertencente.a   bim:IDS_BR_Requisitos ;
-     bim:é.quando.aplica   bim:IDS_BR_Aplica_Sempre ;
+     bim:é.quando.aplica   bim:Aplica_Sempre ;
      bim:bimbr.código   "RQ-9.04" ;
      bim:bimbr.natureza   "F" ;
      bim:bimbr.responsável   "[ PR ]" ;
@@ -13390,7 +13390,7 @@ bim:IDS_BR_RQ-9.04  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
 
 bim:IDS_BR_RQ-9.05  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
      bim:é.pertencente.a   bim:IDS_BR_Requisitos ;
-     bim:é.quando.aplica   bim:IDS_BR_Aplica_Sempre ;
+     bim:é.quando.aplica   bim:Aplica_Sempre ;
      bim:bimbr.código   "RQ-9.05" ;
      bim:bimbr.natureza   "F" ;
      bim:bimbr.responsável   "[ PFL ]" ;
@@ -13401,7 +13401,7 @@ bim:IDS_BR_RQ-9.05  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
 
 bim:IDS_BR_RQ-9.06  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
      bim:é.pertencente.a   bim:IDS_BR_Requisitos ;
-     bim:é.quando.aplica   bim:IDS_BR_Aplica_Sempre ;
+     bim:é.quando.aplica   bim:Aplica_Sempre ;
      bim:bimbr.código   "RQ-9.06" ;
      bim:bimbr.natureza   "F" ;
      bim:bimbr.responsável   "[ PFL ]" ;
@@ -13412,7 +13412,7 @@ bim:IDS_BR_RQ-9.06  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
 
 bim:IDS_BR_RQ-9.07  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
      bim:é.pertencente.a   bim:IDS_BR_Requisitos ;
-     bim:é.quando.aplica   bim:IDS_BR_Aplica_CDE ;
+     bim:é.quando.aplica   bim:Aplica_CDE ;
      bim:bimbr.código   "RQ-9.07" ;
      bim:bimbr.natureza   "C" ;
      bim:bimbr.responsável   "[ PFL ]" ;
@@ -13423,7 +13423,7 @@ bim:IDS_BR_RQ-9.07  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
 
 bim:IDS_BR_RQ-9.08  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
      bim:é.pertencente.a   bim:IDS_BR_Requisitos ;
-     bim:é.quando.aplica   bim:IDS_BR_Aplica_Sempre ;
+     bim:é.quando.aplica   bim:Aplica_Sempre ;
      bim:bimbr.código   "RQ-9.08" ;
      bim:bimbr.natureza   "F" ;
      bim:bimbr.responsável   "[ PR ]" ;
@@ -13434,7 +13434,7 @@ bim:IDS_BR_RQ-9.08  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
 
 bim:IDS_BR_RQ-9.09  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
      bim:é.pertencente.a   bim:IDS_BR_Requisitos ;
-     bim:é.quando.aplica   bim:IDS_BR_Aplica_Sempre ;
+     bim:é.quando.aplica   bim:Aplica_Sempre ;
      bim:bimbr.código   "RQ-9.09" ;
      bim:bimbr.natureza   "F" ;
      bim:bimbr.responsável   "[ PFL ]" ;
@@ -13445,7 +13445,7 @@ bim:IDS_BR_RQ-9.09  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
 
 bim:IDS_BR_RQ-9.10  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
      bim:é.pertencente.a   bim:IDS_BR_Requisitos ;
-     bim:é.quando.aplica   bim:IDS_BR_Aplica_Sempre ;
+     bim:é.quando.aplica   bim:Aplica_Sempre ;
      bim:bimbr.código   "RQ-9.10" ;
      bim:bimbr.natureza   "F" ;
      bim:bimbr.responsável   "[ PFL : PR ]" ;
@@ -13454,213 +13454,213 @@ bim:IDS_BR_RQ-9.10  rdf:type  owl:NamedIndividual , bim:BIMBR.Requer ;
      bim:bimbr.ativo   "Sim" ;
      bim:bimbr.requisito   "Os recursos fornecidos pela parte requerente e declarados verificados no Apêndice H (modelo de referência, bibliotecas com classificação e propriedades da contratação, modelos de documento) devem ser usados como fornecidos. A parte fornecedora líder comunica, na mobilização, inconsistência encontrada neles; a correção é da parte requerente e registrada em registro de decisão."  . 
 
-bim:IDS_BR_Aplica_BEP  rdf:type  owl:NamedIndividual , bim:BIMBR.Aplicar ;
+bim:Aplica_BEP  rdf:type  owl:NamedIndividual , bim:BIMBR.Aplicar ;
      bim:é.pertencente.a   bim:IDS_BR_Aplicabilidade ;
      bim:quando.aplica   "[ Ficha exige BEP pré-contratual ]"  . 
 
-bim:IDS_BR_Aplica_CDE  rdf:type  owl:NamedIndividual , bim:BIMBR.Aplicar ;
+bim:Aplica_CDE  rdf:type  owl:NamedIndividual , bim:BIMBR.Aplicar ;
      bim:é.pertencente.a   bim:IDS_BR_Aplicabilidade ;
      bim:quando.aplica   "[ CDE fornecido pela parte fornecedora líder ou treinamento exigido na ficha ]"  . 
 
-bim:IDS_BR_Aplica_GEO  rdf:type  owl:NamedIndividual , bim:BIMBR.Aplicar ;
+bim:Aplica_GEO  rdf:type  owl:NamedIndividual , bim:BIMBR.Aplicar ;
      bim:é.pertencente.a   bim:IDS_BR_Aplicabilidade ;
      bim:quando.aplica   "[ Ficha admite registros de campo georreferenciados ]"  . 
 
-bim:IDS_BR_Aplica_MD1  rdf:type  owl:NamedIndividual , bim:BIMBR.Aplicar ;
+bim:Aplica_MD1  rdf:type  owl:NamedIndividual , bim:BIMBR.Aplicar ;
      bim:é.pertencente.a   bim:IDS_BR_Aplicabilidade ;
      bim:quando.aplica   "[ Modificador MD-1 ]"  . 
 
-bim:IDS_BR_Aplica_MD2  rdf:type  owl:NamedIndividual , bim:BIMBR.Aplicar ;
+bim:Aplica_MD2  rdf:type  owl:NamedIndividual , bim:BIMBR.Aplicar ;
      bim:é.pertencente.a   bim:IDS_BR_Aplicabilidade ;
      bim:quando.aplica   "[ Modificador MD-2 ]"  . 
 
-bim:IDS_BR_Aplica_MD3  rdf:type  owl:NamedIndividual , bim:BIMBR.Aplicar ;
+bim:Aplica_MD3  rdf:type  owl:NamedIndividual , bim:BIMBR.Aplicar ;
      bim:é.pertencente.a   bim:IDS_BR_Aplicabilidade ;
      bim:quando.aplica   "[ Modificador MD-3 ]"  . 
 
-bim:IDS_BR_Aplica_MD3-T  rdf:type  owl:NamedIndividual , bim:BIMBR.Aplicar ;
+bim:Aplica_MD3-T  rdf:type  owl:NamedIndividual , bim:BIMBR.Aplicar ;
      bim:é.pertencente.a   bim:IDS_BR_Aplicabilidade ;
      bim:quando.aplica   "[ Modificador MD-3 Recursos de transferência ]"  . 
 
-bim:IDS_BR_Aplica_MD4  rdf:type  owl:NamedIndividual , bim:BIMBR.Aplicar ;
+bim:Aplica_MD4  rdf:type  owl:NamedIndividual , bim:BIMBR.Aplicar ;
      bim:é.pertencente.a   bim:IDS_BR_Aplicabilidade ;
      bim:quando.aplica   "[ Modificador MD-4 ]"  . 
 
-bim:IDS_BR_Aplica_MD4-Sem  rdf:type  owl:NamedIndividual , bim:BIMBR.Aplicar ;
+bim:Aplica_MD4-Sem  rdf:type  owl:NamedIndividual , bim:BIMBR.Aplicar ;
      bim:é.pertencente.a   bim:IDS_BR_Aplicabilidade ;
      bim:quando.aplica   "[ MD-4 Sem Modificador ]"  . 
 
-bim:IDS_BR_Aplica_OB_01  rdf:type  owl:NamedIndividual , bim:BIMBR.Aplicar ;
+bim:Aplica_OB_01  rdf:type  owl:NamedIndividual , bim:BIMBR.Aplicar ;
      bim:é.pertencente.a   bim:IDS_BR_Aplicabilidade ;
      bim:quando.aplica   "[ OB-1 ]"  . 
 
-bim:IDS_BR_Aplica_OB_03  rdf:type  owl:NamedIndividual , bim:BIMBR.Aplicar ;
+bim:Aplica_OB_03  rdf:type  owl:NamedIndividual , bim:BIMBR.Aplicar ;
      bim:é.pertencente.a   bim:IDS_BR_Aplicabilidade ;
      bim:quando.aplica   "[ OB-3 ]"  . 
 
-bim:IDS_BR_Aplica_OB_03-04  rdf:type  owl:NamedIndividual , bim:BIMBR.Aplicar ;
+bim:Aplica_OB_03-04  rdf:type  owl:NamedIndividual , bim:BIMBR.Aplicar ;
      bim:é.pertencente.a   bim:IDS_BR_Aplicabilidade ;
      bim:quando.aplica   "[ OB-3 : OB-4 modelos fornecidos ]"  . 
 
-bim:IDS_BR_Aplica_OB_05  rdf:type  owl:NamedIndividual , bim:BIMBR.Aplicar ;
+bim:Aplica_OB_05  rdf:type  owl:NamedIndividual , bim:BIMBR.Aplicar ;
      bim:é.pertencente.a   bim:IDS_BR_Aplicabilidade ;
      bim:quando.aplica   "[ OB-5 ]"  . 
 
-bim:IDS_BR_Aplica_OB_06  rdf:type  owl:NamedIndividual , bim:BIMBR.Aplicar ;
+bim:Aplica_OB_06  rdf:type  owl:NamedIndividual , bim:BIMBR.Aplicar ;
      bim:é.pertencente.a   bim:IDS_BR_Aplicabilidade ;
      bim:quando.aplica   "[ OB-6 ]"  . 
 
-bim:IDS_BR_Aplica_OB_07  rdf:type  owl:NamedIndividual , bim:BIMBR.Aplicar ;
+bim:Aplica_OB_07  rdf:type  owl:NamedIndividual , bim:BIMBR.Aplicar ;
      bim:é.pertencente.a   bim:IDS_BR_Aplicabilidade ;
      bim:quando.aplica   "[ OB-7 ]"  . 
 
-bim:IDS_BR_Aplica_OB_08  rdf:type  owl:NamedIndividual , bim:BIMBR.Aplicar ;
+bim:Aplica_OB_08  rdf:type  owl:NamedIndividual , bim:BIMBR.Aplicar ;
      bim:é.pertencente.a   bim:IDS_BR_Aplicabilidade ;
      bim:quando.aplica   "[ OB-8 ]"  . 
 
-bim:IDS_BR_Aplica_Sempre  rdf:type  owl:NamedIndividual , bim:BIMBR.Aplicar ;
+bim:Aplica_Sempre  rdf:type  owl:NamedIndividual , bim:BIMBR.Aplicar ;
      bim:é.pertencente.a   bim:IDS_BR_Aplicabilidade ;
      bim:quando.aplica   "[ Sempre ]"  . 
 
-bim:IDS_BR_Aplica_Sempre-A  rdf:type  owl:NamedIndividual , bim:BIMBR.Aplicar ;
+bim:Aplica_Sempre-A  rdf:type  owl:NamedIndividual , bim:BIMBR.Aplicar ;
      bim:é.pertencente.a   bim:IDS_BR_Aplicabilidade ;
      bim:quando.aplica   "[ Sempre - valor no Apêndice A ]"  . 
 
-bim:IDS_BR_Aplica_U_06  rdf:type  owl:NamedIndividual , bim:BIMBR.Aplicar ;
+bim:Aplica_U_06  rdf:type  owl:NamedIndividual , bim:BIMBR.Aplicar ;
      bim:é.pertencente.a   bim:IDS_BR_Aplicabilidade ;
      bim:quando.aplica   "[ U-06 Selecionado ]"  . 
 
-bim:IDS_BR_Aplica_U_06-08-09-10  rdf:type  owl:NamedIndividual , bim:BIMBR.Aplicar ;
+bim:Aplica_U_06-08-09-10  rdf:type  owl:NamedIndividual , bim:BIMBR.Aplicar ;
      bim:é.pertencente.a   bim:IDS_BR_Aplicabilidade ;
      bim:quando.aplica   "[ U-06 : U-08 : U-09 : U-10 ]"  . 
 
-bim:IDS_BR_Aplica_U_06-10  rdf:type  owl:NamedIndividual , bim:BIMBR.Aplicar ;
+bim:Aplica_U_06-10  rdf:type  owl:NamedIndividual , bim:BIMBR.Aplicar ;
      bim:é.pertencente.a   bim:IDS_BR_Aplicabilidade ;
      bim:quando.aplica   "[ U-06 : U-10 Selecionados ]"  . 
 
-bim:IDS_BR_Aplica_U_06-F  rdf:type  owl:NamedIndividual , bim:BIMBR.Aplicar ;
+bim:Aplica_U_06-F  rdf:type  owl:NamedIndividual , bim:BIMBR.Aplicar ;
      bim:é.pertencente.a   bim:IDS_BR_Aplicabilidade ;
      bim:quando.aplica   "[ U-06 Selecionado Apêndice F preenchido]"  . 
 
-bim:IDS_BR_Aplica_U_08  rdf:type  owl:NamedIndividual , bim:BIMBR.Aplicar ;
+bim:Aplica_U_08  rdf:type  owl:NamedIndividual , bim:BIMBR.Aplicar ;
      bim:é.pertencente.a   bim:IDS_BR_Aplicabilidade ;
      bim:quando.aplica   "[ U-08 Selecionado ]"  . 
 
-bim:IDS_BR_Aplica_U_08-09  rdf:type  owl:NamedIndividual , bim:BIMBR.Aplicar ;
+bim:Aplica_U_08-09  rdf:type  owl:NamedIndividual , bim:BIMBR.Aplicar ;
      bim:é.pertencente.a   bim:IDS_BR_Aplicabilidade ;
      bim:quando.aplica   "[ U-08 : U09 Selecionados ]"  . 
 
-bim:IDS_BR_Aplica_U_10  rdf:type  owl:NamedIndividual , bim:BIMBR.Aplicar ;
+bim:Aplica_U_10  rdf:type  owl:NamedIndividual , bim:BIMBR.Aplicar ;
      bim:é.pertencente.a   bim:IDS_BR_Aplicabilidade ;
      bim:quando.aplica   "[ U-10 Selecionado ]"  . 
 
-bim:IDS_BR_Aplica_U_10a  rdf:type  owl:NamedIndividual , bim:BIMBR.Aplicar ;
+bim:Aplica_U_10a  rdf:type  owl:NamedIndividual , bim:BIMBR.Aplicar ;
      bim:é.pertencente.a   bim:IDS_BR_Aplicabilidade ;
      bim:quando.aplica   "[ U-10 Selecionado-sem modificador MD-4 ]"  . 
 
-bim:IDS_BR_Aplica_U_11-F5-F6  rdf:type  owl:NamedIndividual , bim:BIMBR.Aplicar ;
+bim:Aplica_U_11-F5-F6  rdf:type  owl:NamedIndividual , bim:BIMBR.Aplicar ;
      bim:é.pertencente.a   bim:IDS_BR_Aplicabilidade ;
      bim:quando.aplica   "[ U-11 : F5 : F6 abrangidas ]"  . 
 
-bim:IDS_BR_Aplica_U_14  rdf:type  owl:NamedIndividual , bim:BIMBR.Aplicar ;
+bim:Aplica_U_14  rdf:type  owl:NamedIndividual , bim:BIMBR.Aplicar ;
      bim:é.pertencente.a   bim:IDS_BR_Aplicabilidade ;
      bim:quando.aplica   "[ U-14 Selecionado ]"  . 
 
 bim:F0  rdf:type  owl:NamedIndividual , bim:BIMBR.Fase ;
      bim:é.pertencente.a   bim:IDS_BR_A ;
-     bim:é.antes.de   bim:F1 ;
      bim:é.pertencente.a   bim:IDS_BR_Bloco_2 ;
      bim:é.bimbr.eixo   bim:IDS_BR_Fase ;
+     bim:é.antes.de   bim:F1 ;
      bim:bimbr.código   "A2.F0" ;
      bim:bimbr.apêndice   "Anexo A" ;
      bim:bimbr.ficha.bloco   "Bloco 2" ;
-     bim:descrição   "F0 Planejamento e condições existentes" ;
      bim:como.registrar   "S ou N (seção 4.4; RQ-1.02)" ;
-     bim:bimbr.valor   "Colocar o valor do projeto"  . 
+     bim:bimbr.valor   "Colocar o valor do projeto" ;
+     bim:descrição   "F0 Planejamento e condições existentes"  . 
 
 bim:F1  rdf:type  owl:NamedIndividual , bim:BIMBR.Fase ;
      bim:é.pertencente.a   bim:IDS_BR_A ;
-     bim:é.antes.de   bim:F2 ;
      bim:é.pertencente.a   bim:IDS_BR_Bloco_2 ;
      bim:é.bimbr.eixo   bim:IDS_BR_Fase ;
+     bim:é.antes.de   bim:F2 ;
      bim:bimbr.código   "A2.F1" ;
      bim:bimbr.apêndice   "Anexo A" ;
      bim:bimbr.ficha.bloco   "Bloco 2" ;
-     bim:descrição   "F1 Estudo preliminar" ;
      bim:como.registrar   "S ou N (seção 4.4; RQ-1.02)" ;
-     bim:bimbr.valor   "Colocar o valor do projeto"  . 
+     bim:bimbr.valor   "Colocar o valor do projeto" ;
+     bim:descrição   "F1 Estudo preliminar"  . 
 
 bim:F2  rdf:type  owl:NamedIndividual , bim:BIMBR.Fase ;
      bim:é.pertencente.a   bim:IDS_BR_A ;
-     bim:é.antes.de   bim:F3 ;
      bim:é.pertencente.a   bim:IDS_BR_Bloco_2 ;
      bim:é.bimbr.eixo   bim:IDS_BR_Fase ;
+     bim:é.antes.de   bim:F3 ;
      bim:bimbr.código   "A2.F2" ;
      bim:bimbr.apêndice   "Anexo A" ;
      bim:bimbr.ficha.bloco   "Bloco 2" ;
-     bim:descrição   "F2 Anteprojeto" ;
      bim:como.registrar   "S ou N (seção 4.4; RQ-1.02)" ;
-     bim:bimbr.valor   "Colocar o valor do projeto"  . 
+     bim:bimbr.valor   "Colocar o valor do projeto" ;
+     bim:descrição   "F2 Anteprojeto"  . 
 
 bim:F3  rdf:type  owl:NamedIndividual , bim:BIMBR.Fase ;
      bim:é.pertencente.a   bim:IDS_BR_A ;
-     bim:é.antes.de   bim:F4 ;
      bim:é.pertencente.a   bim:IDS_BR_Bloco_2 ;
      bim:é.bimbr.eixo   bim:IDS_BR_Fase ;
+     bim:é.antes.de   bim:F4 ;
      bim:bimbr.código   "A2.F3" ;
      bim:bimbr.apêndice   "Anexo A" ;
      bim:bimbr.ficha.bloco   "Bloco 2" ;
-     bim:descrição   "F3 Projeto básico" ;
      bim:como.registrar   "S ou N (seção 4.4; RQ-1.02)" ;
-     bim:bimbr.valor   "Colocar o valor do projeto"  . 
+     bim:bimbr.valor   "Colocar o valor do projeto" ;
+     bim:descrição   "F3 Projeto básico"  . 
 
 bim:F4  rdf:type  owl:NamedIndividual , bim:BIMBR.Fase ;
      bim:é.pertencente.a   bim:IDS_BR_A ;
-     bim:é.antes.de   bim:F5 ;
      bim:é.pertencente.a   bim:IDS_BR_Bloco_2 ;
      bim:é.bimbr.eixo   bim:IDS_BR_Fase ;
+     bim:é.antes.de   bim:F5 ;
      bim:bimbr.código   "A2.F4" ;
      bim:bimbr.apêndice   "Anexo A" ;
      bim:bimbr.ficha.bloco   "Bloco 2" ;
-     bim:descrição   "F4 Projeto executivo" ;
      bim:como.registrar   "S ou N (seção 4.4; RQ-1.02)" ;
-     bim:bimbr.valor   "Colocar o valor do projeto"  . 
+     bim:bimbr.valor   "Colocar o valor do projeto" ;
+     bim:descrição   "F4 Projeto executivo"  . 
 
 bim:F5  rdf:type  owl:NamedIndividual , bim:BIMBR.Fase ;
      bim:é.pertencente.a   bim:IDS_BR_A ;
-     bim:é.antes.de   bim:F6 ;
      bim:é.pertencente.a   bim:IDS_BR_Bloco_2 ;
      bim:é.bimbr.eixo   bim:IDS_BR_Fase ;
+     bim:é.antes.de   bim:F6 ;
      bim:bimbr.código   "A2.F5" ;
      bim:bimbr.apêndice   "Anexo A" ;
      bim:bimbr.ficha.bloco   "Bloco 2" ;
-     bim:descrição   "F5 Execução" ;
      bim:como.registrar   "S ou N (seção 4.4; RQ-1.02)" ;
-     bim:bimbr.valor   "Colocar o valor do projeto"  . 
+     bim:bimbr.valor   "Colocar o valor do projeto" ;
+     bim:descrição   "F5 Execução"  . 
 
 bim:F6  rdf:type  owl:NamedIndividual , bim:BIMBR.Fase ;
      bim:é.pertencente.a   bim:IDS_BR_A ;
-     bim:é.antes.de   bim:F7 ;
      bim:é.pertencente.a   bim:IDS_BR_Bloco_2 ;
      bim:é.bimbr.eixo   bim:IDS_BR_Fase ;
+     bim:é.antes.de   bim:F7 ;
      bim:bimbr.código   "A2.F6" ;
      bim:bimbr.apêndice   "Anexo A" ;
      bim:bimbr.ficha.bloco   "Bloco 2" ;
-     bim:descrição   "F6 Como construído e recebimento" ;
      bim:como.registrar   "S ou N (seção 4.4; RQ-1.02)" ;
-     bim:bimbr.valor   "Colocar o valor do projeto"  . 
+     bim:bimbr.valor   "Colocar o valor do projeto" ;
+     bim:descrição   "F6 Como construído e recebimento"  . 
 
 bim:F7  rdf:type  owl:NamedIndividual , bim:BIMBR.Fase ;
      bim:é.pertencente.a   bim:IDS_BR_A ;
-     bim:é.depois.de   bim:F6 ;
      bim:é.pertencente.a   bim:IDS_BR_Bloco_2 ;
      bim:é.bimbr.eixo   bim:IDS_BR_Fase ;
+     bim:é.depois.de   bim:F6 ;
      bim:bimbr.código   "A2.F7" ;
      bim:bimbr.apêndice   "Anexo A" ;
      bim:bimbr.ficha.bloco   "Bloco 2" ;
-     bim:descrição   "F7 Operação e manutenção" ;
      bim:como.registrar   "S ou N (seção 4.4; RQ-1.02)" ;
-     bim:bimbr.valor   "Colocar o valor do projeto"  . 
+     bim:bimbr.valor   "Colocar o valor do projeto" ;
+     bim:descrição   "F7 Operação e manutenção"  . 
 
 bim:Projeto  rdf:type  owl:NamedIndividual , bim:BIMBR.Objeto ;
      bim:é.pertencente.a   bim:IDS_BR_C ;
@@ -13806,15 +13806,15 @@ bim:Ele_Luminária  rdf:type  owl:NamedIndividual , bim:BIMBR.Objeto ;
      bim:é.pertencente.a   bim:IDS_BR_C ;
      bim:descrição   "Luminária"  . 
 
-bim:AVAC_Equipo  rdf:type  owl:NamedIndividual , bim:BIMBR.Objeto ;
+bim:Avac_Equipo  rdf:type  owl:NamedIndividual , bim:BIMBR.Objeto ;
      bim:é.pertencente.a   bim:IDS_BR_C ;
      bim:descrição   "Equipamento de climatização"  . 
 
-bim:AVAC_Duto  rdf:type  owl:NamedIndividual , bim:BIMBR.Objeto ;
+bim:Avac_Duto  rdf:type  owl:NamedIndividual , bim:BIMBR.Objeto ;
      bim:é.pertencente.a   bim:IDS_BR_C ;
      bim:descrição   "Duto de ar"  . 
 
-bim:AVAC_Difusor  rdf:type  owl:NamedIndividual , bim:BIMBR.Objeto ;
+bim:Avac_Difusor  rdf:type  owl:NamedIndividual , bim:BIMBR.Objeto ;
      bim:é.pertencente.a   bim:IDS_BR_C ;
      bim:descrição   "Difusor / grelha"  . 
 
@@ -119526,5 +119526,5 @@ bim:zona.pública   rdf:type  owl:DatatypeProperty ;
 
 #################################################################
 ##  Fim da Ontologia TSB
-##  Criada em 16/12/2026 19:54:22
+##  Criada em 16/12/2026 21:26:35
 #################################################################
