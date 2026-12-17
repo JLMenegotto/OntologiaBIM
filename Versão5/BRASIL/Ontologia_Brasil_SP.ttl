@@ -16,7 +16,7 @@
 	  bim:Info "RaizProp: BIMProp"@pt ;
 	  bim:Info "RaizData: BIMData"@pt ;
 	  bim:Info "URI: https://github.com/JLMenegotto/RepoOnto#"@pt ;
-	  bim:Info "DataHora: 17/12/2026 11:29:23"@pt ;
+	  bim:Info "DataHora: 17/12/2026 14:48:39"@pt ;
 	  bim:Projeto "Projeto-Cidade: Rio de Janeiro"@pt ;
 	  bim:Projeto "Projeto-Endereço: Athos da Silveira Ramos 149"@pt ;
 	  bim:Projeto "Projeto-Prédio: Centro de Tecnologia"@pt ;
@@ -51,7 +51,7 @@
 	  bim:Fonte "Fonte-ObrasGov: https://www.gov.br/obrasgov/pt-br/assuntos/bim-obras-publicas/anexo-nacional-bim"@pt ;
 	  bim:Ontologia "Ontologia-Tema: Urbanismo_SP"@pt ;
 	  bim:Ontologia "Ontologia-Autor: Prof. José Luis Menegotto - DEG/POLI/UFRJ"@pt ;
-	  bim:Ontologia "Ontologia-DataHora: 17/12/2026 11:29:24"@pt ;
+	  bim:Ontologia "Ontologia-DataHora: 17/12/2026 14:48:39"@pt ;
 	  bim:Ontologia "Ontologia-Advertência: Conceitos de elementos urbanos de São Paulo."@pt ;
 	  bim:Ontologia "Ontologia-Aviso: Conceptos de elementos urbanos de São Paulo."@es ;
 	  bim:Ontologia "Ontologia-Alert: Concepts of urban elements of São Paulo."@en ;
@@ -51821,11 +51821,135 @@ bim:p.comunicar   rdf:type  owl:ObjectProperty ;
                     rdfs:subPropertyOf      bim:BIMProp ; . 
 
 
+bim:é.website   rdf:type  owl:ObjectProperty ; 
+                    rdfs:subPropertyOf      bim:p.comunicar ; 
+                    rdfs:domain             bim:BIM ; 
+                    rdfs:label              "Propriedade destinada a comunicar: é.website" ; 
+                    bim:Chave               "d.comunicar.111" ; 
+                    bim:Ação                "Ação de comunicar" ; 
+                    bim:Definição           "Declara o endereçamento de uma página na Web. "@pt ; 
+                    bim:Definición          "Declara la dirección de una página web."@es ; bim:Definition          "Declare the addressing of a Web page."@en ; 
+                    bim:ClasseIfc           "[ IfcTelecomAddress.WWWHomePageURL ]" ; 
+                    owl:equivalentProperty  bim:é.site ; . 
+
+
+bim:d.comunicar   rdf:type  owl:DatatypeProperty ; 
+                    rdfs:subPropertyOf      bim:BIMData ; . 
+
+
+bim:website   rdf:type  owl:DatatypeProperty ; 
+                    rdfs:subPropertyOf      bim:d.comunicar ; 
+                    rdfs:range               [rdf:type rdfs:Datatype ; owl:unionOf ( rdfs:Literalxsd:string) ]  ; 
+                    rdfs:label              " [rdf:type rdfs:Datatype ; owl:unionOf ( Dado para comunicar: website -- Formatado como (rdfs:Literalxsd:string)) ] " ; 
+                    bim:Chave               "d.comunicar.111" ; 
+                    bim:Ação                "Ação de comunicar" ; 
+                    bim:Definição           "Declara o endereçamento de uma página na Web. "@pt ; 
+                    bim:Definición          "Declara la dirección de una página web."@es ; bim:Definition          "Declare the addressing of a Web page."@en ; 
+                    bim:ClasseIfc           "[ IfcTelecomAddress.WWWHomePageURL ]" ; . 
+
+
+bim:p.comunicar   rdf:type  owl:ObjectProperty ; 
+                    rdfs:subPropertyOf      bim:BIMProp ; . 
+
+
+bim:é.site   rdf:type  owl:ObjectProperty ; 
+                    rdfs:subPropertyOf      bim:p.comunicar ; 
+                    rdfs:domain             bim:BIM ; 
+                    rdfs:label              "Propriedade destinada a comunicar: é.site" ; 
+                    bim:Chave               "d.comunicar.112" ; 
+                    bim:Ação                "Ação de comunicar" ; 
+                    bim:Definição           "Declara o endereçamento de uma página na Web. "@pt ; 
+                    bim:Definición          "Declara la dirección de una página web."@es ; bim:Definition          "Declare the addressing of a Web page."@en ; 
+                    bim:ClasseIfc           "[ IfcTelecomAddress.WWWHomePageURL ]" ; 
+                    owl:equivalentProperty  bim:é.website ; . 
+
+
+bim:d.comunicar   rdf:type  owl:DatatypeProperty ; 
+                    rdfs:subPropertyOf      bim:BIMData ; . 
+
+
+bim:site   rdf:type  owl:DatatypeProperty ; 
+                    rdfs:subPropertyOf      bim:d.comunicar ; 
+                    rdfs:range               [rdf:type rdfs:Datatype ; owl:unionOf ( rdfs:Literalxsd:string) ]  ; 
+                    rdfs:label              " [rdf:type rdfs:Datatype ; owl:unionOf ( Dado para comunicar: site -- Formatado como (rdfs:Literalxsd:string)) ] " ; 
+                    bim:Chave               "d.comunicar.112" ; 
+                    bim:Ação                "Ação de comunicar" ; 
+                    bim:Definição           "Declara o endereçamento de uma página na Web. "@pt ; 
+                    bim:Definición          "Declara la dirección de una página web."@es ; bim:Definition          "Declare the addressing of a Web page."@en ; 
+                    bim:ClasseIfc           "[ IfcTelecomAddress.WWWHomePageURL ]" ; . 
+
+
+bim:p.comunicar   rdf:type  owl:ObjectProperty ; 
+                    rdfs:subPropertyOf      bim:BIMProp ; . 
+
+
+bim:é.endereço.site   rdf:type  owl:ObjectProperty ; 
+                    rdfs:subPropertyOf      bim:p.comunicar ; 
+                    rdfs:domain             bim:BIM ; 
+                    rdfs:label              "Propriedade destinada a comunicar: é.endereço.site" ; 
+                    bim:Chave               "d.comunicar.113" ; 
+                    bim:Ação                "Ação de comunicar" ; 
+                    bim:Definição           "Declara o endereçamento de uma página na Web. "@pt ; 
+                    bim:Definición          "Declara la dirección de una página web."@es ; bim:Definition          "Declare the addressing of a Web page."@en ; 
+                    bim:ClasseIfc           "[ IfcTelecomAddress.WWWHomePageURL ]" ; 
+                    owl:equivalentProperty  bim:é.website ; . 
+
+
+bim:d.comunicar   rdf:type  owl:DatatypeProperty ; 
+                    rdfs:subPropertyOf      bim:BIMData ; . 
+
+
+bim:endereço.site   rdf:type  owl:DatatypeProperty ; 
+                    rdfs:subPropertyOf      bim:d.comunicar ; 
+                    rdfs:range               [rdf:type rdfs:Datatype ; owl:unionOf ( rdfs:Literalxsd:string) ]  ; 
+                    rdfs:label              " [rdf:type rdfs:Datatype ; owl:unionOf ( Dado para comunicar: endereço.site -- Formatado como (rdfs:Literalxsd:string)) ] " ; 
+                    bim:Chave               "d.comunicar.113" ; 
+                    bim:Ação                "Ação de comunicar" ; 
+                    bim:Definição           "Declara o endereçamento de uma página na Web. "@pt ; 
+                    bim:Definición          "Declara la dirección de una página web."@es ; bim:Definition          "Declare the addressing of a Web page."@en ; 
+                    bim:ClasseIfc           "[ IfcTelecomAddress.WWWHomePageURL ]" ; . 
+
+
+bim:p.comunicar   rdf:type  owl:ObjectProperty ; 
+                    rdfs:subPropertyOf      bim:BIMProp ; . 
+
+
+bim:é.endereço.website   rdf:type  owl:ObjectProperty ; 
+                    rdfs:subPropertyOf      bim:p.comunicar ; 
+                    rdfs:domain             bim:BIM ; 
+                    rdfs:label              "Propriedade destinada a comunicar: é.endereço.website" ; 
+                    bim:Chave               "d.comunicar.114" ; 
+                    bim:Ação                "Ação de comunicar" ; 
+                    bim:Definição           "Declara o endereçamento de uma página na Web. "@pt ; 
+                    bim:Definición          "Declara la dirección de una página web."@es ; bim:Definition          "Declare the addressing of a Web page."@en ; 
+                    bim:ClasseIfc           "[ IfcTelecomAddress.WWWHomePageURL ]" ; 
+                    owl:equivalentProperty  bim:é.website ; . 
+
+
+bim:d.comunicar   rdf:type  owl:DatatypeProperty ; 
+                    rdfs:subPropertyOf      bim:BIMData ; . 
+
+
+bim:endereço.website   rdf:type  owl:DatatypeProperty ; 
+                    rdfs:subPropertyOf      bim:d.comunicar ; 
+                    rdfs:range               [rdf:type rdfs:Datatype ; owl:unionOf ( rdfs:Literalxsd:string) ]  ; 
+                    rdfs:label              " [rdf:type rdfs:Datatype ; owl:unionOf ( Dado para comunicar: endereço.website -- Formatado como (rdfs:Literalxsd:string)) ] " ; 
+                    bim:Chave               "d.comunicar.114" ; 
+                    bim:Ação                "Ação de comunicar" ; 
+                    bim:Definição           "Declara o endereçamento de uma página na Web. "@pt ; 
+                    bim:Definición          "Declara la dirección de una página web."@es ; bim:Definition          "Declare the addressing of a Web page."@en ; 
+                    bim:ClasseIfc           "[ IfcTelecomAddress.WWWHomePageURL ]" ; . 
+
+
+bim:p.comunicar   rdf:type  owl:ObjectProperty ; 
+                    rdfs:subPropertyOf      bim:BIMProp ; . 
+
+
 bim:é.rede.urbana.de.dados   rdf:type  owl:ObjectProperty ; 
                     rdfs:subPropertyOf      bim:p.comunicar ; 
                     rdfs:domain             bim:BIM ; 
                     rdfs:label              "Propriedade destinada a comunicar: é.rede.urbana.de.dados" ; 
-                    bim:Chave               "d.comunicar.117" ; 
+                    bim:Chave               "d.comunicar.120" ; 
                     bim:Ação                "Ação de comunicar" ; 
                     bim:Definição           "Declara o ID de Revit ou GlobalId IFC ou identificador único de objeto. É um elemento de rede urbana de dados. "@pt ; 
                     bim:Definición          "Declara el ID de Revit o IFC GlobalId o un identificador único de objeto. Es un elemento de la red de datos urbana."@es ; bim:Definition          "Declare the Revit ID or IFC GlobalId or unique object identifier. It is an element of urban data network."@en ; 
@@ -51842,7 +51966,7 @@ bim:rede.urbana.de.dados   rdf:type  owl:DatatypeProperty ;
                     rdfs:subPropertyOf      bim:d.comunicar ; 
                     rdfs:range               [rdf:type rdfs:Datatype ; owl:unionOf ( rdfs:Literalxsd:string) ]  ; 
                     rdfs:label              " [rdf:type rdfs:Datatype ; owl:unionOf ( Dado para comunicar: rede.urbana.de.dados -- Formatado como (rdfs:Literalxsd:string)) ] " ; 
-                    bim:Chave               "d.comunicar.117" ; 
+                    bim:Chave               "d.comunicar.120" ; 
                     bim:Ação                "Ação de comunicar" ; 
                     bim:Definição           "Declara o ID de Revit ou GlobalId IFC ou identificador único de objeto. É um elemento de rede urbana de dados. "@pt ; 
                     bim:Definición          "Declara el ID de Revit o IFC GlobalId o un identificador único de objeto. Es un elemento de la red de datos urbana."@es ; bim:Definition          "Declare the Revit ID or IFC GlobalId or unique object identifier. It is an element of urban data network."@en ; 
@@ -51858,7 +51982,7 @@ bim:é.rede.urbana.de.telecom   rdf:type  owl:ObjectProperty ;
                     rdfs:subPropertyOf      bim:p.comunicar ; 
                     rdfs:domain             bim:BIM ; 
                     rdfs:label              "Propriedade destinada a comunicar: é.rede.urbana.de.telecom" ; 
-                    bim:Chave               "d.comunicar.118" ; 
+                    bim:Chave               "d.comunicar.121" ; 
                     bim:Ação                "Ação de comunicar" ; 
                     bim:Definição           "Declara o ID de Revit ou GlobalId IFC ou identificador único de objeto. É um elemento de rede urbana de dados. "@pt ; 
                     bim:Definición          "Declara el ID de Revit o IFC GlobalId o un identificador único de objeto. Es un elemento de la red de datos urbana."@es ; bim:Definition          "Declare the Revit ID or IFC GlobalId or unique object identifier. It is an element of urban data network."@en ; 
@@ -51875,7 +51999,7 @@ bim:rede.urbana.de.telecom   rdf:type  owl:DatatypeProperty ;
                     rdfs:subPropertyOf      bim:d.comunicar ; 
                     rdfs:range               [rdf:type rdfs:Datatype ; owl:unionOf ( rdfs:Literalxsd:string) ]  ; 
                     rdfs:label              " [rdf:type rdfs:Datatype ; owl:unionOf ( Dado para comunicar: rede.urbana.de.telecom -- Formatado como (rdfs:Literalxsd:string)) ] " ; 
-                    bim:Chave               "d.comunicar.118" ; 
+                    bim:Chave               "d.comunicar.121" ; 
                     bim:Ação                "Ação de comunicar" ; 
                     bim:Definição           "Declara o ID de Revit ou GlobalId IFC ou identificador único de objeto. É um elemento de rede urbana de dados. "@pt ; 
                     bim:Definición          "Declara el ID de Revit o IFC GlobalId o un identificador único de objeto. Es un elemento de la red de datos urbana."@es ; bim:Definition          "Declare the Revit ID or IFC GlobalId or unique object identifier. It is an element of urban data network."@en ; 
@@ -51891,7 +52015,7 @@ bim:é.rede.urbana.de.telefonia   rdf:type  owl:ObjectProperty ;
                     rdfs:subPropertyOf      bim:p.comunicar ; 
                     rdfs:domain             bim:BIM ; 
                     rdfs:label              "Propriedade destinada a comunicar: é.rede.urbana.de.telefonia" ; 
-                    bim:Chave               "d.comunicar.119" ; 
+                    bim:Chave               "d.comunicar.122" ; 
                     bim:Ação                "Ação de comunicar" ; 
                     bim:Definição           "Declara o ID de Revit ou GlobalId IFC ou identificador único de objeto. É um elemento de rede urbana de telefonia. "@pt ; 
                     bim:Definición          "Declara el ID de Revit o IFC GlobalId o un identificador único de objeto. Es un elemento de la red telefónica urbana."@es ; bim:Definition          "Declare the Revit ID or IFC GlobalId or unique object identifier. It is an element of the urban telephone network."@en ; 
@@ -51908,7 +52032,7 @@ bim:rede.urbana.de.telefonia   rdf:type  owl:DatatypeProperty ;
                     rdfs:subPropertyOf      bim:d.comunicar ; 
                     rdfs:range               [rdf:type rdfs:Datatype ; owl:unionOf ( rdfs:Literalxsd:string) ]  ; 
                     rdfs:label              " [rdf:type rdfs:Datatype ; owl:unionOf ( Dado para comunicar: rede.urbana.de.telefonia -- Formatado como (rdfs:Literalxsd:string)) ] " ; 
-                    bim:Chave               "d.comunicar.119" ; 
+                    bim:Chave               "d.comunicar.122" ; 
                     bim:Ação                "Ação de comunicar" ; 
                     bim:Definição           "Declara o ID de Revit ou GlobalId IFC ou identificador único de objeto. É um elemento de rede urbana de telefonia. "@pt ; 
                     bim:Definición          "Declara el ID de Revit o IFC GlobalId o un identificador único de objeto. Es un elemento de la red telefónica urbana."@es ; bim:Definition          "Declare the Revit ID or IFC GlobalId or unique object identifier. It is an element of the urban telephone network."@en ; 
@@ -51924,7 +52048,7 @@ bim:é.e-mail   rdf:type  owl:ObjectProperty ;
                     rdfs:subPropertyOf      bim:p.comunicar ; 
                     rdfs:domain             bim:BIM ; 
                     rdfs:label              "Propriedade destinada a comunicar: é.e-mail" ; 
-                    bim:Chave               "d.comunicar.123" ; 
+                    bim:Chave               "d.comunicar.126" ; 
                     bim:Ação                "Ação de comunicar" ; 
                     bim:Definição           "Declara a identificação da aplicação que lê e processa a mensagem."@pt ; 
                     bim:Definición          "Declara la identificación de la aplicación que lee y procesa el mensaje."@es ; bim:Definition          "Declare the identification of the application that reads and processes the message."@en ; . 
@@ -51938,7 +52062,7 @@ bim:e-mail   rdf:type  owl:DatatypeProperty ;
                     rdfs:subPropertyOf      bim:d.comunicar ; 
                     rdfs:range               [rdf:type rdfs:Datatype ; owl:unionOf ( rdfs:Literalxsd:string) ]  ; 
                     rdfs:label              " [rdf:type rdfs:Datatype ; owl:unionOf ( Dado para comunicar: e-mail -- Formatado como (rdfs:Literalxsd:string)) ] " ; 
-                    bim:Chave               "d.comunicar.123" ; 
+                    bim:Chave               "d.comunicar.126" ; 
                     bim:Ação                "Ação de comunicar" ; 
                     bim:Definição           "Declara a identificação da aplicação que lê e processa a mensagem."@pt ; 
                     bim:Definición          "Declara la identificación de la aplicación que lee y procesa el mensaje."@es ; bim:Definition          "Declare the identification of the application that reads and processes the message."@en ; . 
@@ -51952,7 +52076,7 @@ bim:é.mensagem.fila.rejeitada   rdf:type  owl:ObjectProperty ;
                     rdfs:subPropertyOf      bim:p.comunicar ; 
                     rdfs:domain             bim:BIM ; 
                     rdfs:label              "Propriedade destinada a comunicar: é.mensagem.fila.rejeitada" ; 
-                    bim:Chave               "d.comunicar.126" ; 
+                    bim:Chave               "d.comunicar.129" ; 
                     bim:Ação                "Ação de comunicar" ; 
                     bim:Definição           "Declara a identificação da fila de contingência (DLQ, Dead Letter Queue) para onde vão mensagens rejeitadas, expiradas ou com falha após múltiplas tentativas, evitando bloqueios na fila principal ou perda de dados."@pt ; 
                     bim:Definición          "Declara la identificación de la Cola de Letras Muertas (DLQ) donde se han rechazado, expirado o fallido mensajes tras varios intentos, evitando bloqueos en la cola principal o pérdida de datos."@es ; bim:Definition          "Declare the Contingency Queue Identification (DLQ) where messages have been rejected, expired, or failed after multiple attempts, preventing main queue locks or data loss."@en ; 
@@ -51967,7 +52091,7 @@ bim:mensagem.fila.rejeitada   rdf:type  owl:DatatypeProperty ;
                     rdfs:subPropertyOf      bim:d.comunicar ; 
                     rdfs:range               [rdf:type rdfs:Datatype ; owl:unionOf ( rdfs:Literalxsd:string) ]  ; 
                     rdfs:label              " [rdf:type rdfs:Datatype ; owl:unionOf ( Dado para comunicar: mensagem.fila.rejeitada -- Formatado como (rdfs:Literalxsd:string)) ] " ; 
-                    bim:Chave               "d.comunicar.126" ; 
+                    bim:Chave               "d.comunicar.129" ; 
                     bim:Ação                "Ação de comunicar" ; 
                     bim:Definição           "Declara a identificação da fila de contingência (DLQ, Dead Letter Queue) para onde vão mensagens rejeitadas, expiradas ou com falha após múltiplas tentativas, evitando bloqueios na fila principal ou perda de dados."@pt ; 
                     bim:Definición          "Declara la identificación de la Cola de Letras Muertas (DLQ) donde se han rechazado, expirado o fallido mensajes tras varios intentos, evitando bloqueos en la cola principal o pérdida de datos."@es ; bim:Definition          "Declare the Contingency Queue Identification (DLQ) where messages have been rejected, expired, or failed after multiple attempts, preventing main queue locks or data loss."@en ; . 
@@ -51981,7 +52105,7 @@ bim:é.mensagem.fila.dlq   rdf:type  owl:ObjectProperty ;
                     rdfs:subPropertyOf      bim:p.comunicar ; 
                     rdfs:domain             bim:BIM ; 
                     rdfs:label              "Propriedade destinada a comunicar: é.mensagem.fila.dlq" ; 
-                    bim:Chave               "d.comunicar.127" ; 
+                    bim:Chave               "d.comunicar.130" ; 
                     bim:Ação                "Ação de comunicar" ; 
                     bim:Definição           "Declara a identificação da fila de contingência (DLQ, Dead Letter Queue) para onde vão mensagens rejeitadas, expiradas ou com falha após múltiplas tentativas, evitando bloqueios na fila principal ou perda de dados."@pt ; 
                     bim:Definición          "Declara la identificación de la Cola de Letras Muertas (DLQ) donde se han rechazado, expirado o fallido mensajes tras varios intentos, evitando bloqueos en la cola principal o pérdida de datos."@es ; bim:Definition          "Declare the Contingency Queue Identification (DLQ) where messages have been rejected, expired, or failed after multiple attempts, preventing main queue locks or data loss."@en ; 
@@ -51996,7 +52120,7 @@ bim:mensagem.fila.dlq   rdf:type  owl:DatatypeProperty ;
                     rdfs:subPropertyOf      bim:d.comunicar ; 
                     rdfs:range               [rdf:type rdfs:Datatype ; owl:unionOf ( rdfs:Literalxsd:string) ]  ; 
                     rdfs:label              " [rdf:type rdfs:Datatype ; owl:unionOf ( Dado para comunicar: mensagem.fila.dlq -- Formatado como (rdfs:Literalxsd:string)) ] " ; 
-                    bim:Chave               "d.comunicar.127" ; 
+                    bim:Chave               "d.comunicar.130" ; 
                     bim:Ação                "Ação de comunicar" ; 
                     bim:Definição           "Declara a identificação da fila de contingência (DLQ, Dead Letter Queue) para onde vão mensagens rejeitadas, expiradas ou com falha após múltiplas tentativas, evitando bloqueios na fila principal ou perda de dados."@pt ; 
                     bim:Definición          "Declara la identificación de la Cola de Letras Muertas (DLQ) donde se han rechazado, expirado o fallido mensajes tras varios intentos, evitando bloqueos en la cola principal o pérdida de datos."@es ; bim:Definition          "Declare the Contingency Queue Identification (DLQ) where messages have been rejected, expired, or failed after multiple attempts, preventing main queue locks or data loss."@en ; . 
@@ -52856,6 +52980,528 @@ bim:contrato.documento   rdf:type  owl:DatatypeProperty ;
                     bim:Ação                "Ação de contratar" ; 
                     bim:Definição           "Declara que é um documento contratual."@pt ; 
                     bim:Definición          "Declara que es un documento contractual."@es ; bim:Definition          "Declare that it is a contractual document."@en ; . 
+
+
+bim:p.contratar   rdf:type  owl:ObjectProperty ; 
+                    rdfs:subPropertyOf      bim:BIMProp ; . 
+
+
+bim:é.gov.arp   rdf:type  owl:ObjectProperty ; 
+                    rdfs:subPropertyOf      bim:p.contratar ; 
+                    rdfs:domain             bim:BIM ; 
+                    rdfs:label              "Propriedade destinada a contratar: é.gov.arp" ; 
+                    bim:Chave               "d.contratar.111" ; 
+                    bim:Ação                "Ação de contratar" ; 
+                    bim:Definição           "Declara o documento vinculativo e obrigacional assinado após o encerramento da licitação ou contratação direta. Nele o fornecedor vencedor assume o compromisso de manter os preços, quantitativos e condições ofertados para futuras contratações."@pt ; 
+                    bim:Definición          "Declara el documento vinculante y obligatorio firmado tras la conclusión de la licitación o de la contratación directa. En él, el proveedor ganador se compromete a mantener los precios, cantidades y condiciones ofrecidos para contratos futuros."@es ; bim:Definition          "Declare the binding and obligatory document signed after the conclusion of the bidding or direct contracting. In it, the winning supplier commits to maintaining the prices, quantities, and conditions offered for future contracts."@en ; 
+                    owl:equivalentProperty  bim:é.gov.ata.registro.preço ; . 
+
+
+bim:d.contratar   rdf:type  owl:DatatypeProperty ; 
+                    rdfs:subPropertyOf      bim:BIMData ; . 
+
+
+bim:gov.arp   rdf:type  owl:DatatypeProperty ; 
+                    rdfs:subPropertyOf      bim:d.contratar ; 
+                    rdfs:range               [rdf:type rdfs:Datatype ; owl:unionOf ( rdfs:Literalxsd:string) ]  ; 
+                    rdfs:label              " [rdf:type rdfs:Datatype ; owl:unionOf ( Dado para contratar: gov.arp -- Formatado como (rdfs:Literalxsd:string)) ] " ; 
+                    bim:Chave               "d.contratar.111" ; 
+                    bim:Ação                "Ação de contratar" ; 
+                    bim:Definição           "Declara o documento vinculativo e obrigacional assinado após o encerramento da licitação ou contratação direta. Nele o fornecedor vencedor assume o compromisso de manter os preços, quantitativos e condições ofertados para futuras contratações."@pt ; 
+                    bim:Definición          "Declara el documento vinculante y obligatorio firmado tras la conclusión de la licitación o de la contratación directa. En él, el proveedor ganador se compromete a mantener los precios, cantidades y condiciones ofrecidos para contratos futuros."@es ; bim:Definition          "Declare the binding and obligatory document signed after the conclusion of the bidding or direct contracting. In it, the winning supplier commits to maintaining the prices, quantities, and conditions offered for future contracts."@en ; . 
+
+
+bim:p.contratar   rdf:type  owl:ObjectProperty ; 
+                    rdfs:subPropertyOf      bim:BIMProp ; . 
+
+
+bim:é.gov.ata.registro.preço   rdf:type  owl:ObjectProperty ; 
+                    rdfs:subPropertyOf      bim:p.contratar ; 
+                    rdfs:domain             bim:BIM ; 
+                    rdfs:label              "Propriedade destinada a contratar: é.gov.ata.registro.preço" ; 
+                    bim:Chave               "d.contratar.112" ; 
+                    bim:Ação                "Ação de contratar" ; 
+                    bim:Definição           "Declara o documento vinculativo e obrigacional assinado após o encerramento da licitação ou contratação direta. Nele o fornecedor vencedor assume o compromisso de manter os preços, quantitativos e condições ofertados para futuras contratações."@pt ; 
+                    bim:Definición          "Declara el documento vinculante y obligatorio firmado tras la conclusión de la licitación o de la contratación directa. En él, el proveedor ganador se compromete a mantener los precios, cantidades y condiciones ofrecidos para contratos futuros."@es ; bim:Definition          "Declare the binding and obligatory document signed after the conclusion of the bidding or direct contracting. In it, the winning supplier commits to maintaining the prices, quantities, and conditions offered for future contracts."@en ; 
+                    owl:equivalentProperty  bim:é.gov.arp ; . 
+
+
+bim:d.contratar   rdf:type  owl:DatatypeProperty ; 
+                    rdfs:subPropertyOf      bim:BIMData ; . 
+
+
+bim:gov.ata.registro.preço   rdf:type  owl:DatatypeProperty ; 
+                    rdfs:subPropertyOf      bim:d.contratar ; 
+                    rdfs:range               [rdf:type rdfs:Datatype ; owl:unionOf ( rdfs:Literalxsd:string) ]  ; 
+                    rdfs:label              " [rdf:type rdfs:Datatype ; owl:unionOf ( Dado para contratar: gov.ata.registro.preço -- Formatado como (rdfs:Literalxsd:string)) ] " ; 
+                    bim:Chave               "d.contratar.112" ; 
+                    bim:Ação                "Ação de contratar" ; 
+                    bim:Definição           "Declara o documento vinculativo e obrigacional assinado após o encerramento da licitação ou contratação direta. Nele o fornecedor vencedor assume o compromisso de manter os preços, quantitativos e condições ofertados para futuras contratações."@pt ; 
+                    bim:Definición          "Declara el documento vinculante y obligatorio firmado tras la conclusión de la licitación o de la contratación directa. En él, el proveedor ganador se compromete a mantener los precios, cantidades y condiciones ofrecidos para contratos futuros."@es ; bim:Definition          "Declare the binding and obligatory document signed after the conclusion of the bidding or direct contracting. In it, the winning supplier commits to maintaining the prices, quantities, and conditions offered for future contracts."@en ; . 
+
+
+bim:p.contratar   rdf:type  owl:ObjectProperty ; 
+                    rdfs:subPropertyOf      bim:BIMProp ; . 
+
+
+bim:é.gov.central.de.compras   rdf:type  owl:ObjectProperty ; 
+                    rdfs:subPropertyOf      bim:p.contratar ; 
+                    rdfs:domain             bim:BIM ; 
+                    rdfs:label              "Propriedade destinada a contratar: é.gov.central.de.compras" ; 
+                    bim:Chave               "d.contratar.113" ; 
+                    bim:Ação                "Ação de contratar" ; 
+                    bim:Definição           "Declara que é a central de compras do Governo."@pt ; 
+                    bim:Definición          "Declara que es el centro de compras del Gobierno."@es ; bim:Definition          "Declare that it is the Government's purchasing center."@en ; 
+                    owl:equivalentProperty  bim:é.gov.compras ; . 
+
+
+bim:d.contratar   rdf:type  owl:DatatypeProperty ; 
+                    rdfs:subPropertyOf      bim:BIMData ; . 
+
+
+bim:gov.central.de.compras   rdf:type  owl:DatatypeProperty ; 
+                    rdfs:subPropertyOf      bim:d.contratar ; 
+                    rdfs:range               [rdf:type rdfs:Datatype ; owl:unionOf ( rdfs:Literalxsd:string) ]  ; 
+                    rdfs:label              " [rdf:type rdfs:Datatype ; owl:unionOf ( Dado para contratar: gov.central.de.compras -- Formatado como (rdfs:Literalxsd:string)) ] " ; 
+                    bim:Chave               "d.contratar.113" ; 
+                    bim:Ação                "Ação de contratar" ; 
+                    bim:Definição           "Declara que é a central de compras do Governo."@pt ; 
+                    bim:Definición          "Declara que es el centro de compras del Gobierno."@es ; bim:Definition          "Declare that it is the Government's purchasing center."@en ; . 
+
+
+bim:p.contratar   rdf:type  owl:ObjectProperty ; 
+                    rdfs:subPropertyOf      bim:BIMProp ; . 
+
+
+bim:é.gov.compras   rdf:type  owl:ObjectProperty ; 
+                    rdfs:subPropertyOf      bim:p.contratar ; 
+                    rdfs:domain             bim:BIM ; 
+                    rdfs:label              "Propriedade destinada a contratar: é.gov.compras" ; 
+                    bim:Chave               "d.contratar.114" ; 
+                    bim:Ação                "Ação de contratar" ; 
+                    bim:Definição           "Declara que é a central de compras do Governo."@pt ; 
+                    bim:Definición          "Declara que es el centro de compras del Gobierno."@es ; bim:Definition          "Declare that it is the Government's purchasing center."@en ; 
+                    owl:equivalentProperty  bim:é.gov.central.de.compras ; . 
+
+
+bim:d.contratar   rdf:type  owl:DatatypeProperty ; 
+                    rdfs:subPropertyOf      bim:BIMData ; . 
+
+
+bim:gov.compras   rdf:type  owl:DatatypeProperty ; 
+                    rdfs:subPropertyOf      bim:d.contratar ; 
+                    rdfs:range               [rdf:type rdfs:Datatype ; owl:unionOf ( rdfs:Literalxsd:string) ]  ; 
+                    rdfs:label              " [rdf:type rdfs:Datatype ; owl:unionOf ( Dado para contratar: gov.compras -- Formatado como (rdfs:Literalxsd:string)) ] " ; 
+                    bim:Chave               "d.contratar.114" ; 
+                    bim:Ação                "Ação de contratar" ; 
+                    bim:Definição           "Declara que é a central de compras do Governo."@pt ; 
+                    bim:Definición          "Declara que es el centro de compras del Gobierno."@es ; bim:Definition          "Declare that it is the Government's purchasing center."@en ; . 
+
+
+bim:p.contratar   rdf:type  owl:ObjectProperty ; 
+                    rdfs:subPropertyOf      bim:BIMProp ; . 
+
+
+bim:é.gov.intenção.registro.preço   rdf:type  owl:ObjectProperty ; 
+                    rdfs:subPropertyOf      bim:p.contratar ; 
+                    rdfs:domain             bim:BIM ; 
+                    rdfs:label              "Propriedade destinada a contratar: é.gov.intenção.registro.preço" ; 
+                    bim:Chave               "d.contratar.115" ; 
+                    bim:Ação                "Ação de contratar" ; 
+                    bim:Definição           "Declara o procedimento obrigatório de consulta e divulgação prévia realizado pelo órgão gerenciador que pretende liderar uma licitação antes de publicar o edital."@pt ; 
+                    bim:Definición          "Declara el procedimiento obligatorio de consulta y divulgación previa llevado a cabo por el órgano gestor que tiene la intención de liderar un proceso de licitación antes de la publicación del aviso."@es ; bim:Definition          "Declare the mandatory consultation and prior disclosure procedure carried out by the managing body intending to lead a bidding process before publishing the notice."@en ; 
+                    owl:equivalentProperty  bim:é.gov.irp ; . 
+
+
+bim:d.contratar   rdf:type  owl:DatatypeProperty ; 
+                    rdfs:subPropertyOf      bim:BIMData ; . 
+
+
+bim:gov.intenção.registro.preço   rdf:type  owl:DatatypeProperty ; 
+                    rdfs:subPropertyOf      bim:d.contratar ; 
+                    rdfs:range               [rdf:type rdfs:Datatype ; owl:unionOf ( rdfs:Literalxsd:string) ]  ; 
+                    rdfs:label              " [rdf:type rdfs:Datatype ; owl:unionOf ( Dado para contratar: gov.intenção.registro.preço -- Formatado como (rdfs:Literalxsd:string)) ] " ; 
+                    bim:Chave               "d.contratar.115" ; 
+                    bim:Ação                "Ação de contratar" ; 
+                    bim:Definição           "Declara o procedimento obrigatório de consulta e divulgação prévia realizado pelo órgão gerenciador que pretende liderar uma licitação antes de publicar o edital."@pt ; 
+                    bim:Definición          "Declara el procedimiento obligatorio de consulta y divulgación previa llevado a cabo por el órgano gestor que tiene la intención de liderar un proceso de licitación antes de la publicación del aviso."@es ; bim:Definition          "Declare the mandatory consultation and prior disclosure procedure carried out by the managing body intending to lead a bidding process before publishing the notice."@en ; . 
+
+
+bim:p.contratar   rdf:type  owl:ObjectProperty ; 
+                    rdfs:subPropertyOf      bim:BIMProp ; . 
+
+
+bim:é.gov.irp   rdf:type  owl:ObjectProperty ; 
+                    rdfs:subPropertyOf      bim:p.contratar ; 
+                    rdfs:domain             bim:BIM ; 
+                    rdfs:label              "Propriedade destinada a contratar: é.gov.irp" ; 
+                    bim:Chave               "d.contratar.116" ; 
+                    bim:Ação                "Ação de contratar" ; 
+                    bim:Definição           "Declara o procedimento obrigatório de consulta e divulgação prévia realizado pelo órgão gerenciador que pretende liderar uma licitação antes de publicar o edital."@pt ; 
+                    bim:Definición          "Declara el procedimiento obligatorio de consulta y divulgación previa llevado a cabo por el órgano gestor que tiene la intención de liderar un proceso de licitación antes de la publicación del aviso."@es ; bim:Definition          "Declare the mandatory consultation and prior disclosure procedure carried out by the managing body intending to lead a bidding process before publishing the notice."@en ; 
+                    owl:equivalentProperty  bim:é.gov.intenção.registro.preço ; . 
+
+
+bim:d.contratar   rdf:type  owl:DatatypeProperty ; 
+                    rdfs:subPropertyOf      bim:BIMData ; . 
+
+
+bim:gov.irp   rdf:type  owl:DatatypeProperty ; 
+                    rdfs:subPropertyOf      bim:d.contratar ; 
+                    rdfs:range               [rdf:type rdfs:Datatype ; owl:unionOf ( rdfs:Literalxsd:string) ]  ; 
+                    rdfs:label              " [rdf:type rdfs:Datatype ; owl:unionOf ( Dado para contratar: gov.irp -- Formatado como (rdfs:Literalxsd:string)) ] " ; 
+                    bim:Chave               "d.contratar.116" ; 
+                    bim:Ação                "Ação de contratar" ; 
+                    bim:Definição           "Declara o procedimento obrigatório de consulta e divulgação prévia realizado pelo órgão gerenciador que pretende liderar uma licitação antes de publicar o edital."@pt ; 
+                    bim:Definición          "Declara el procedimiento obligatorio de consulta y divulgación previa llevado a cabo por el órgano gestor que tiene la intención de liderar un proceso de licitación antes de la publicación del aviso."@es ; bim:Definition          "Declare the mandatory consultation and prior disclosure procedure carried out by the managing body intending to lead a bidding process before publishing the notice."@en ; . 
+
+
+bim:p.contratar   rdf:type  owl:ObjectProperty ; 
+                    rdfs:subPropertyOf      bim:BIMProp ; . 
+
+
+bim:é.gov.irp.aberta   rdf:type  owl:ObjectProperty ; 
+                    rdfs:subPropertyOf      bim:p.contratar ; 
+                    rdfs:domain             bim:BIM ; 
+                    rdfs:label              "Propriedade destinada a contratar: é.gov.irp.aberta" ; 
+                    bim:Chave               "d.contratar.117" ; 
+                    bim:Ação                "Ação de contratar" ; 
+                    bim:Definição           "Declara que uma IRP está aberta em período de divulgação e manifestação de interesse."@pt ; 
+                    bim:Definición          "Declara que un IRP está abierto durante el período de divulgación y expresión de interés."@es ; bim:Definition          "Declare that an IRP is open during the period of disclosure and expression of interest."@en ; 
+                    owl:equivalentProperty  bim:é.gov.irp ; . 
+
+
+bim:d.contratar   rdf:type  owl:DatatypeProperty ; 
+                    rdfs:subPropertyOf      bim:BIMData ; . 
+
+
+bim:gov.irp.aberta   rdf:type  owl:DatatypeProperty ; 
+                    rdfs:subPropertyOf      bim:d.contratar ; 
+                    rdfs:range               [rdf:type rdfs:Datatype ; owl:unionOf ( rdfs:Literalxsd:string) ]  ; 
+                    rdfs:label              " [rdf:type rdfs:Datatype ; owl:unionOf ( Dado para contratar: gov.irp.aberta -- Formatado como (rdfs:Literalxsd:string)) ] " ; 
+                    bim:Chave               "d.contratar.117" ; 
+                    bim:Ação                "Ação de contratar" ; 
+                    bim:Definição           "Declara que uma IRP está aberta em período de divulgação e manifestação de interesse."@pt ; 
+                    bim:Definición          "Declara que un IRP está abierto durante el período de divulgación y expresión de interés."@es ; bim:Definition          "Declare that an IRP is open during the period of disclosure and expression of interest."@en ; . 
+
+
+bim:p.contratar   rdf:type  owl:ObjectProperty ; 
+                    rdfs:subPropertyOf      bim:BIMProp ; . 
+
+
+bim:é.gov.irp.finalizada   rdf:type  owl:ObjectProperty ; 
+                    rdfs:subPropertyOf      bim:p.contratar ; 
+                    rdfs:domain             bim:BIM ; 
+                    rdfs:label              "Propriedade destinada a contratar: é.gov.irp.finalizada" ; 
+                    bim:Chave               "d.contratar.118" ; 
+                    bim:Ação                "Ação de contratar" ; 
+                    bim:Definição           "Declara que o prazo de manifestação ou consulta de uma IRP está encerrado ou cuja etapa de intenção foi concluída."@pt ; 
+                    bim:Definición          "Declara que el plazo para presentar o consultar un IRP ha finalizado o que la fase de intención ha sido completada."@es ; bim:Definition          "Declare that the deadline for submitting or consulting an IRP has ended or that the intent stage has been completed."@en ; 
+                    owl:equivalentProperty  bim:é.gov.irp ; . 
+
+
+bim:d.contratar   rdf:type  owl:DatatypeProperty ; 
+                    rdfs:subPropertyOf      bim:BIMData ; . 
+
+
+bim:gov.irp.finalizada   rdf:type  owl:DatatypeProperty ; 
+                    rdfs:subPropertyOf      bim:d.contratar ; 
+                    rdfs:range               [rdf:type rdfs:Datatype ; owl:unionOf ( rdfs:Literalxsd:string) ]  ; 
+                    rdfs:label              " [rdf:type rdfs:Datatype ; owl:unionOf ( Dado para contratar: gov.irp.finalizada -- Formatado como (rdfs:Literalxsd:string)) ] " ; 
+                    bim:Chave               "d.contratar.118" ; 
+                    bim:Ação                "Ação de contratar" ; 
+                    bim:Definição           "Declara que o prazo de manifestação ou consulta de uma IRP está encerrado ou cuja etapa de intenção foi concluída."@pt ; 
+                    bim:Definición          "Declara que el plazo para presentar o consultar un IRP ha finalizado o que la fase de intención ha sido completada."@es ; bim:Definition          "Declare that the deadline for submitting or consulting an IRP has ended or that the intent stage has been completed."@en ; . 
+
+
+bim:p.contratar   rdf:type  owl:ObjectProperty ; 
+                    rdfs:subPropertyOf      bim:BIMProp ; . 
+
+
+bim:é.gov.irp.gerenciada   rdf:type  owl:ObjectProperty ; 
+                    rdfs:subPropertyOf      bim:p.contratar ; 
+                    rdfs:domain             bim:BIM ; 
+                    rdfs:label              "Propriedade destinada a contratar: é.gov.irp.gerenciada" ; 
+                    bim:Chave               "d.contratar.119" ; 
+                    bim:Ação                "Ação de contratar" ; 
+                    bim:Definição           "Declara o órgão público que responde à IRP na fase inicial, envia sua estimativa de consumo e passa a ter direito garantido aos itens na ARP."@pt ; 
+                    bim:Definición          "Declara al organismo público que responde al IRP en la fase inicial, envía su estimación de consumo y obtiene derechos garantizados sobre los elementos del ARP."@es ; bim:Definition          "Declare the public agency that responds to the IRP in the initial phase, sends its consumption estimate, and gains guaranteed rights to the items in the ARP."@en ; 
+                    owl:equivalentProperty  bim:é.gov.irp ; . 
+
+
+bim:d.contratar   rdf:type  owl:DatatypeProperty ; 
+                    rdfs:subPropertyOf      bim:BIMData ; . 
+
+
+bim:gov.irp.gerenciada   rdf:type  owl:DatatypeProperty ; 
+                    rdfs:subPropertyOf      bim:d.contratar ; 
+                    rdfs:range               [rdf:type rdfs:Datatype ; owl:unionOf ( rdfs:Literalxsd:string) ]  ; 
+                    rdfs:label              " [rdf:type rdfs:Datatype ; owl:unionOf ( Dado para contratar: gov.irp.gerenciada -- Formatado como (rdfs:Literalxsd:string)) ] " ; 
+                    bim:Chave               "d.contratar.119" ; 
+                    bim:Ação                "Ação de contratar" ; 
+                    bim:Definição           "Declara o órgão público que responde à IRP na fase inicial, envia sua estimativa de consumo e passa a ter direito garantido aos itens na ARP."@pt ; 
+                    bim:Definición          "Declara al organismo público que responde al IRP en la fase inicial, envía su estimación de consumo y obtiene derechos garantizados sobre los elementos del ARP."@es ; bim:Definition          "Declare the public agency that responds to the IRP in the initial phase, sends its consumption estimate, and gains guaranteed rights to the items in the ARP."@en ; . 
+
+
+bim:p.contratar   rdf:type  owl:ObjectProperty ; 
+                    rdfs:subPropertyOf      bim:BIMProp ; . 
+
+
+bim:é.gov.irp.partícipe   rdf:type  owl:ObjectProperty ; 
+                    rdfs:subPropertyOf      bim:p.contratar ; 
+                    rdfs:domain             bim:BIM ; 
+                    rdfs:label              "Propriedade destinada a contratar: é.gov.irp.partícipe" ; 
+                    bim:Chave               "d.contratar.120" ; 
+                    bim:Ação                "Ação de contratar" ; 
+                    bim:Definição           "Declara o órgão público que manifestou interesse dentro do prazo da IRP."@pt ; 
+                    bim:Definición          "Declara la agencia pública declara que mostró interés dentro del plazo del IRP."@es ; bim:Definition          "Declare the public agency Declare that it expressed interest within the IRP deadline."@en ; 
+                    owl:equivalentProperty  bim:é.gov.irp ; . 
+
+
+bim:d.contratar   rdf:type  owl:DatatypeProperty ; 
+                    rdfs:subPropertyOf      bim:BIMData ; . 
+
+
+bim:gov.irp.partícipe   rdf:type  owl:DatatypeProperty ; 
+                    rdfs:subPropertyOf      bim:d.contratar ; 
+                    rdfs:range               [rdf:type rdfs:Datatype ; owl:unionOf ( rdfs:Literalxsd:string) ]  ; 
+                    rdfs:label              " [rdf:type rdfs:Datatype ; owl:unionOf ( Dado para contratar: gov.irp.partícipe -- Formatado como (rdfs:Literalxsd:string)) ] " ; 
+                    bim:Chave               "d.contratar.120" ; 
+                    bim:Ação                "Ação de contratar" ; 
+                    bim:Definição           "Declara o órgão público que manifestou interesse dentro do prazo da IRP."@pt ; 
+                    bim:Definición          "Declara la agencia pública declara que mostró interés dentro del plazo del IRP."@es ; bim:Definition          "Declare the public agency Declare that it expressed interest within the IRP deadline."@en ; . 
+
+
+bim:p.contratar   rdf:type  owl:ObjectProperty ; 
+                    rdfs:subPropertyOf      bim:BIMProp ; . 
+
+
+bim:é.gov.órgão.carona   rdf:type  owl:ObjectProperty ; 
+                    rdfs:subPropertyOf      bim:p.contratar ; 
+                    rdfs:domain             bim:BIM ; 
+                    rdfs:label              "Propriedade destinada a contratar: é.gov.órgão.carona" ; 
+                    bim:Chave               "d.contratar.121" ; 
+                    bim:Ação                "Ação de contratar" ; 
+                    bim:Definição           "Declara o órgão público que não participou da IRP, mas solicita adesão posterior à ARP vigente."@pt ; 
+                    bim:Definición          "Declara la agencia pública declara que no participó en el IRP, pero solicita su posterior adhesión al ARP actual."@es ; bim:Definition          "Declare the public agency that it did not participate in the IRP, but requests subsequent adherence to the current ARP."@en ; 
+                    owl:equivalentProperty  bim:é.entidade.não.participante ; . 
+
+
+bim:d.contratar   rdf:type  owl:DatatypeProperty ; 
+                    rdfs:subPropertyOf      bim:BIMData ; . 
+
+
+bim:gov.órgão.carona   rdf:type  owl:DatatypeProperty ; 
+                    rdfs:subPropertyOf      bim:d.contratar ; 
+                    rdfs:range               [rdf:type rdfs:Datatype ; owl:unionOf ( rdfs:Literalxsd:string) ]  ; 
+                    rdfs:label              " [rdf:type rdfs:Datatype ; owl:unionOf ( Dado para contratar: gov.órgão.carona -- Formatado como (rdfs:Literalxsd:string)) ] " ; 
+                    bim:Chave               "d.contratar.121" ; 
+                    bim:Ação                "Ação de contratar" ; 
+                    bim:Definição           "Declara o órgão público que não participou da IRP, mas solicita adesão posterior à ARP vigente."@pt ; 
+                    bim:Definición          "Declara la agencia pública declara que no participó en el IRP, pero solicita su posterior adhesión al ARP actual."@es ; bim:Definition          "Declare the public agency that it did not participate in the IRP, but requests subsequent adherence to the current ARP."@en ; . 
+
+
+bim:p.contratar   rdf:type  owl:ObjectProperty ; 
+                    rdfs:subPropertyOf      bim:BIMProp ; . 
+
+
+bim:é.gov.órgão.gerenciador   rdf:type  owl:ObjectProperty ; 
+                    rdfs:subPropertyOf      bim:p.contratar ; 
+                    rdfs:domain             bim:BIM ; 
+                    rdfs:label              "Propriedade destinada a contratar: é.gov.órgão.gerenciador" ; 
+                    bim:Chave               "d.contratar.122" ; 
+                    bim:Ação                "Ação de contratar" ; 
+                    bim:Definição           "Declara o órgão que conduz o planejamento, abre a IRP, consolida as quantidades, realiza a licitação e administra a ARP."@pt ; 
+                    bim:Definición          "Declara la agencia que realiza la planificación, abre el IRP, consolida las cantidades, realiza la licitación y gestiona el ARP."@es ; bim:Definition          "Declare the agency that conducts the planning, opens the IRP, consolidates the quantities, conducts the bidding, and manages the ARP."@en ; 
+                    owl:equivalentProperty  bim:é.entidade.gerenciadora ; . 
+
+
+bim:d.contratar   rdf:type  owl:DatatypeProperty ; 
+                    rdfs:subPropertyOf      bim:BIMData ; . 
+
+
+bim:gov.órgão.gerenciador   rdf:type  owl:DatatypeProperty ; 
+                    rdfs:subPropertyOf      bim:d.contratar ; 
+                    rdfs:range               [rdf:type rdfs:Datatype ; owl:unionOf ( rdfs:Literalxsd:string) ]  ; 
+                    rdfs:label              " [rdf:type rdfs:Datatype ; owl:unionOf ( Dado para contratar: gov.órgão.gerenciador -- Formatado como (rdfs:Literalxsd:string)) ] " ; 
+                    bim:Chave               "d.contratar.122" ; 
+                    bim:Ação                "Ação de contratar" ; 
+                    bim:Definição           "Declara o órgão que conduz o planejamento, abre a IRP, consolida as quantidades, realiza a licitação e administra a ARP."@pt ; 
+                    bim:Definición          "Declara la agencia que realiza la planificación, abre el IRP, consolida las cantidades, realiza la licitación y gestiona el ARP."@es ; bim:Definition          "Declare the agency that conducts the planning, opens the IRP, consolidates the quantities, conducts the bidding, and manages the ARP."@en ; . 
+
+
+bim:p.contratar   rdf:type  owl:ObjectProperty ; 
+                    rdfs:subPropertyOf      bim:BIMProp ; . 
+
+
+bim:é.gov.órgão.não.participante   rdf:type  owl:ObjectProperty ; 
+                    rdfs:subPropertyOf      bim:p.contratar ; 
+                    rdfs:domain             bim:BIM ; 
+                    rdfs:label              "Propriedade destinada a contratar: é.gov.órgão.não.participante" ; 
+                    bim:Chave               "d.contratar.123" ; 
+                    bim:Ação                "Ação de contratar" ; 
+                    bim:Definição           "Declara o órgão público que não participou da IRP, mas solicita adesão posterior à ARP vigente."@pt ; 
+                    bim:Definición          "Declara la agencia pública declara que no participó en el IRP, pero solicita su posterior adhesión al ARP actual."@es ; bim:Definition          "Declare the public agency that it did not participate in the IRP, but requests subsequent adherence to the current ARP."@en ; 
+                    owl:equivalentProperty  bim:é.gov.órgão.carona ; . 
+
+
+bim:d.contratar   rdf:type  owl:DatatypeProperty ; 
+                    rdfs:subPropertyOf      bim:BIMData ; . 
+
+
+bim:gov.órgão.não.participante   rdf:type  owl:DatatypeProperty ; 
+                    rdfs:subPropertyOf      bim:d.contratar ; 
+                    rdfs:range               [rdf:type rdfs:Datatype ; owl:unionOf ( rdfs:Literalxsd:string) ]  ; 
+                    rdfs:label              " [rdf:type rdfs:Datatype ; owl:unionOf ( Dado para contratar: gov.órgão.não.participante -- Formatado como (rdfs:Literalxsd:string)) ] " ; 
+                    bim:Chave               "d.contratar.123" ; 
+                    bim:Ação                "Ação de contratar" ; 
+                    bim:Definição           "Declara o órgão público que não participou da IRP, mas solicita adesão posterior à ARP vigente."@pt ; 
+                    bim:Definición          "Declara la agencia pública declara que no participó en el IRP, pero solicita su posterior adhesión al ARP actual."@es ; bim:Definition          "Declare the public agency that it did not participate in the IRP, but requests subsequent adherence to the current ARP."@en ; . 
+
+
+bim:p.contratar   rdf:type  owl:ObjectProperty ; 
+                    rdfs:subPropertyOf      bim:BIMProp ; . 
+
+
+bim:é.gov.órgão.participante   rdf:type  owl:ObjectProperty ; 
+                    rdfs:subPropertyOf      bim:p.contratar ; 
+                    rdfs:domain             bim:BIM ; 
+                    rdfs:label              "Propriedade destinada a contratar: é.gov.órgão.participante" ; 
+                    bim:Chave               "d.contratar.124" ; 
+                    bim:Ação                "Ação de contratar" ; 
+                    bim:Definição           "Declara o órgão que respondeu à IRP na fase inicial, envia sua estimativa de consumo e passa a ter direito garantido aos itens na ARP."@pt ; 
+                    bim:Definición          "Declara a la agencia que respondió al IRP en la fase inicial, envía su estimación de consumo y obtiene derechos garantizados sobre los elementos incluidos en el ARP."@es ; bim:Definition          "Declare the agency that responded to the IRP in the initial phase, sends its consumption estimate, and gains guaranteed rights to the items in the ARP."@en ; 
+                    owl:equivalentProperty  bim:é.entidade.participante ; . 
+
+
+bim:d.contratar   rdf:type  owl:DatatypeProperty ; 
+                    rdfs:subPropertyOf      bim:BIMData ; . 
+
+
+bim:gov.órgão.participante   rdf:type  owl:DatatypeProperty ; 
+                    rdfs:subPropertyOf      bim:d.contratar ; 
+                    rdfs:range               [rdf:type rdfs:Datatype ; owl:unionOf ( rdfs:Literalxsd:string) ]  ; 
+                    rdfs:label              " [rdf:type rdfs:Datatype ; owl:unionOf ( Dado para contratar: gov.órgão.participante -- Formatado como (rdfs:Literalxsd:string)) ] " ; 
+                    bim:Chave               "d.contratar.124" ; 
+                    bim:Ação                "Ação de contratar" ; 
+                    bim:Definição           "Declara o órgão que respondeu à IRP na fase inicial, envia sua estimativa de consumo e passa a ter direito garantido aos itens na ARP."@pt ; 
+                    bim:Definición          "Declara a la agencia que respondió al IRP en la fase inicial, envía su estimación de consumo y obtiene derechos garantizados sobre los elementos incluidos en el ARP."@es ; bim:Definition          "Declare the agency that responded to the IRP in the initial phase, sends its consumption estimate, and gains guaranteed rights to the items in the ARP."@en ; . 
+
+
+bim:p.contratar   rdf:type  owl:ObjectProperty ; 
+                    rdfs:subPropertyOf      bim:BIMProp ; . 
+
+
+bim:é.gov.portal   rdf:type  owl:ObjectProperty ; 
+                    rdfs:subPropertyOf      bim:p.contratar ; 
+                    rdfs:domain             bim:BIM ; 
+                    rdfs:label              "Propriedade destinada a contratar: é.gov.portal" ; 
+                    bim:Chave               "d.contratar.125" ; 
+                    bim:Ação                "Ação de contratar" ; 
+                    bim:Definição           "Declara endereço de um portal eletrônico do governo."@pt ; 
+                    bim:Definición          "Declara la dirección de um portal de Internet del gobierno."@es ; bim:Definition          "Declare the address of a government electronic portal."@en ; 
+                    owl:equivalentProperty  bim:é.site ; . 
+
+
+bim:d.contratar   rdf:type  owl:DatatypeProperty ; 
+                    rdfs:subPropertyOf      bim:BIMData ; . 
+
+
+bim:gov.portal   rdf:type  owl:DatatypeProperty ; 
+                    rdfs:subPropertyOf      bim:d.contratar ; 
+                    rdfs:range               [rdf:type rdfs:Datatype ; owl:unionOf ( rdfs:Literalxsd:string) ]  ; 
+                    rdfs:label              " [rdf:type rdfs:Datatype ; owl:unionOf ( Dado para contratar: gov.portal -- Formatado como (rdfs:Literalxsd:string)) ] " ; 
+                    bim:Chave               "d.contratar.125" ; 
+                    bim:Ação                "Ação de contratar" ; 
+                    bim:Definição           "Declara endereço de um portal eletrônico do governo."@pt ; 
+                    bim:Definición          "Declara la dirección de um portal de Internet del gobierno."@es ; bim:Definition          "Declare the address of a government electronic portal."@en ; . 
+
+
+bim:p.contratar   rdf:type  owl:ObjectProperty ; 
+                    rdfs:subPropertyOf      bim:BIMProp ; . 
+
+
+bim:é.portal   rdf:type  owl:ObjectProperty ; 
+                    rdfs:subPropertyOf      bim:p.contratar ; 
+                    rdfs:domain             bim:BIM ; 
+                    rdfs:label              "Propriedade destinada a contratar: é.portal" ; 
+                    bim:Chave               "d.contratar.126" ; 
+                    bim:Ação                "Ação de contratar" ; 
+                    bim:Definição           "Declara endereço de um portal eletrônico."@pt ; 
+                    bim:Definición          "Declara la dirección de um portal de Internet."@es ; bim:Definition          "Declare the address of an electronic portal."@en ; 
+                    owl:equivalentProperty  bim:é.site ; . 
+
+
+bim:d.contratar   rdf:type  owl:DatatypeProperty ; 
+                    rdfs:subPropertyOf      bim:BIMData ; . 
+
+
+bim:portal   rdf:type  owl:DatatypeProperty ; 
+                    rdfs:subPropertyOf      bim:d.contratar ; 
+                    rdfs:range               [rdf:type rdfs:Datatype ; owl:unionOf ( rdfs:Literalxsd:string) ]  ; 
+                    rdfs:label              " [rdf:type rdfs:Datatype ; owl:unionOf ( Dado para contratar: portal -- Formatado como (rdfs:Literalxsd:string)) ] " ; 
+                    bim:Chave               "d.contratar.126" ; 
+                    bim:Ação                "Ação de contratar" ; 
+                    bim:Definição           "Declara endereço de um portal eletrônico."@pt ; 
+                    bim:Definición          "Declara la dirección de um portal de Internet."@es ; bim:Definition          "Declare the address of an electronic portal."@en ; . 
+
+
+bim:p.contratar   rdf:type  owl:ObjectProperty ; 
+                    rdfs:subPropertyOf      bim:BIMProp ; . 
+
+
+bim:é.saas   rdf:type  owl:ObjectProperty ; 
+                    rdfs:subPropertyOf      bim:p.contratar ; 
+                    rdfs:domain             bim:BIM ; 
+                    rdfs:label              "Propriedade destinada a contratar: é.saas" ; 
+                    bim:Chave               "d.contratar.127" ; 
+                    bim:Ação                "Ação de contratar" ; 
+                    bim:Definição           "Declara que é um contrato de Sorftware como Serviço."@pt ; 
+                    bim:Definición          "Declara que es un contrato de Fuente como Servicio."@es ; bim:Definition          "Declare that it is a Source as a Service contract."@en ; 
+                    owl:equivalentProperty  bim:é.software.como.serviço ; . 
+
+
+bim:d.contratar   rdf:type  owl:DatatypeProperty ; 
+                    rdfs:subPropertyOf      bim:BIMData ; . 
+
+
+bim:saas   rdf:type  owl:DatatypeProperty ; 
+                    rdfs:subPropertyOf      bim:d.contratar ; 
+                    rdfs:range               [rdf:type rdfs:Datatype ; owl:unionOf ( rdfs:Literalxsd:string) ]  ; 
+                    rdfs:label              " [rdf:type rdfs:Datatype ; owl:unionOf ( Dado para contratar: saas -- Formatado como (rdfs:Literalxsd:string)) ] " ; 
+                    bim:Chave               "d.contratar.127" ; 
+                    bim:Ação                "Ação de contratar" ; 
+                    bim:Definição           "Declara que é um contrato de Sorftware como Serviço."@pt ; 
+                    bim:Definición          "Declara que es un contrato de Fuente como Servicio."@es ; bim:Definition          "Declare that it is a Source as a Service contract."@en ; . 
+
+
+bim:p.contratar   rdf:type  owl:ObjectProperty ; 
+                    rdfs:subPropertyOf      bim:BIMProp ; . 
+
+
+bim:é.software.como.serviço   rdf:type  owl:ObjectProperty ; 
+                    rdfs:subPropertyOf      bim:p.contratar ; 
+                    rdfs:domain             bim:BIM ; 
+                    rdfs:label              "Propriedade destinada a contratar: é.software.como.serviço" ; 
+                    bim:Chave               "d.contratar.128" ; 
+                    bim:Ação                "Ação de contratar" ; 
+                    bim:Definição           "Declara que é um contrato de Sorftware como Serviço."@pt ; 
+                    bim:Definición          "Declara que es un contrato de Fuente como Servicio."@es ; bim:Definition          "Declare that it is a Source as a Service contract."@en ; 
+                    owl:equivalentProperty  bim:é.saas ; . 
+
+
+bim:d.contratar   rdf:type  owl:DatatypeProperty ; 
+                    rdfs:subPropertyOf      bim:BIMData ; . 
+
+
+bim:software.como.serviço   rdf:type  owl:DatatypeProperty ; 
+                    rdfs:subPropertyOf      bim:d.contratar ; 
+                    rdfs:range               [rdf:type rdfs:Datatype ; owl:unionOf ( rdfs:Literalxsd:string) ]  ; 
+                    rdfs:label              " [rdf:type rdfs:Datatype ; owl:unionOf ( Dado para contratar: software.como.serviço -- Formatado como (rdfs:Literalxsd:string)) ] " ; 
+                    bim:Chave               "d.contratar.128" ; 
+                    bim:Ação                "Ação de contratar" ; 
+                    bim:Definição           "Declara que é um contrato de Sorftware como Serviço."@pt ; 
+                    bim:Definición          "Declara que es un contrato de Fuente como Servicio."@es ; bim:Definition          "Declare that it is a Source as a Service contract."@en ; . 
 
 
 bim:p.datar   rdf:type  owl:ObjectProperty ; 
@@ -70172,6 +70818,122 @@ bim:p.licitar   rdf:type  owl:ObjectProperty ;
                     rdfs:subPropertyOf      bim:BIMProp ; . 
 
 
+bim:é.ata.de.registro.de.preço   rdf:type  owl:ObjectProperty ; 
+                    rdfs:subPropertyOf      bim:p.licitar ; 
+                    rdfs:domain             bim:BIM ; 
+                    rdfs:label              "Propriedade destinada a licitar: é.ata.de.registro.de.preço" ; 
+                    bim:Chave               "d.licitar.100" ; 
+                    bim:Ação                "Ação de licitar" ; 
+                    bim:Definição           "Declara Lei 14.133/2021 de licitação. Documento vinculativo e obrigacional, com característica de compromisso para futura contratação, no qual são registrados o objeto, os preços, os fornecedores, os órgãos participantes e as condições a serem praticadas, conforme as disposições contidas no edital da licitação, no aviso ou instrumento de contratação direta e nas propostas apresentadas. "@pt ; 
+                    bim:Definición          "Declara la Ley 14.133/2021 sobre la puja. Documento vinculante y obligatorio, con la característica de un compromiso de futura contratación, en el que se registren el objeto, precios, proveedores, organismos participantes y las condiciones a aplicar, conforme a las disposiciones contenidas en el aviso de licitación, en el aviso o instrumento de contratación directa y en las propuestas presentadas."@es ; bim:Definition          "Declare Law 14.133/2021 on bidding. Binding and obligatory document, with the characteristic of a commitment for future contracting, in which the object, prices, suppliers, participating bodies and the conditions to be practiced are recorded, according to the provisions contained in the bidding notice, in the notice or instrument of direct contracting and in the proposals presented."@en ; 
+                    owl:equivalentProperty  bim:é.gov.ata.registro.preço ; . 
+
+
+bim:d.licitar   rdf:type  owl:DatatypeProperty ; 
+                    rdfs:subPropertyOf      bim:BIMData ; . 
+
+
+bim:ata.de.registro.de.preço   rdf:type  owl:DatatypeProperty ; 
+                    rdfs:subPropertyOf      bim:d.licitar ; 
+                    rdfs:range               [rdf:type rdfs:Datatype ; owl:unionOf ( rdfs:Literalxsd:string) ]  ; 
+                    rdfs:label              " [rdf:type rdfs:Datatype ; owl:unionOf ( Dado para licitar: ata.de.registro.de.preço -- Formatado como (rdfs:Literalxsd:string)) ] " ; 
+                    bim:Chave               "d.licitar.100" ; 
+                    bim:Ação                "Ação de licitar" ; 
+                    bim:Definição           "Declara Lei 14.133/2021 de licitação. Documento vinculativo e obrigacional, com característica de compromisso para futura contratação, no qual são registrados o objeto, os preços, os fornecedores, os órgãos participantes e as condições a serem praticadas, conforme as disposições contidas no edital da licitação, no aviso ou instrumento de contratação direta e nas propostas apresentadas. "@pt ; 
+                    bim:Definición          "Declara la Ley 14.133/2021 sobre la puja. Documento vinculante y obligatorio, con la característica de un compromiso de futura contratación, en el que se registren el objeto, precios, proveedores, organismos participantes y las condiciones a aplicar, conforme a las disposiciones contenidas en el aviso de licitación, en el aviso o instrumento de contratación directa y en las propuestas presentadas."@es ; bim:Definition          "Declare Law 14.133/2021 on bidding. Binding and obligatory document, with the characteristic of a commitment for future contracting, in which the object, prices, suppliers, participating bodies and the conditions to be practiced are recorded, according to the provisions contained in the bidding notice, in the notice or instrument of direct contracting and in the proposals presented."@en ; . 
+
+
+bim:p.licitar   rdf:type  owl:ObjectProperty ; 
+                    rdfs:subPropertyOf      bim:BIMProp ; . 
+
+
+bim:é.entidade.gerenciadora   rdf:type  owl:ObjectProperty ; 
+                    rdfs:subPropertyOf      bim:p.licitar ; 
+                    rdfs:domain             bim:BIM ; 
+                    rdfs:label              "Propriedade destinada a licitar: é.entidade.gerenciadora" ; 
+                    bim:Chave               "d.licitar.107" ; 
+                    bim:Ação                "Ação de licitar" ; 
+                    bim:Definição           "Declara Lei 14.133/2021 de licitação. Entidade da Administração Pública responsável pela condução do conjunto de procedimentos para registro de preços e pelo gerenciamento da ata de registro de preços dele decorrente. "@pt ; 
+                    bim:Definición          "Declara la Ley 14.133/2021 sobre la puja. Entidad de Administración Pública responsable de llevar a cabo el conjunto de procedimientos para el registro de precios y de gestionar las actas de registro de precios derivadas de los mismos."@es ; bim:Definition          "Declare Law 14.133/2021 on bidding. Public Administration entity responsible for conducting the set of procedures for price registration and for managing the minutes of price registration resulting from it."@en ; 
+                    owl:equivalentProperty  bim:é.gov.órgão.gerenciador ; . 
+
+
+bim:d.licitar   rdf:type  owl:DatatypeProperty ; 
+                    rdfs:subPropertyOf      bim:BIMData ; . 
+
+
+bim:entidade.gerenciadora   rdf:type  owl:DatatypeProperty ; 
+                    rdfs:subPropertyOf      bim:d.licitar ; 
+                    rdfs:range               [rdf:type rdfs:Datatype ; owl:unionOf ( rdfs:Literalxsd:string) ]  ; 
+                    rdfs:label              " [rdf:type rdfs:Datatype ; owl:unionOf ( Dado para licitar: entidade.gerenciadora -- Formatado como (rdfs:Literalxsd:string)) ] " ; 
+                    bim:Chave               "d.licitar.107" ; 
+                    bim:Ação                "Ação de licitar" ; 
+                    bim:Definição           "Declara Lei 14.133/2021 de licitação. Entidade da Administração Pública responsável pela condução do conjunto de procedimentos para registro de preços e pelo gerenciamento da ata de registro de preços dele decorrente. "@pt ; 
+                    bim:Definición          "Declara la Ley 14.133/2021 sobre la puja. Entidad de Administración Pública responsable de llevar a cabo el conjunto de procedimientos para el registro de precios y de gestionar las actas de registro de precios derivadas de los mismos."@es ; bim:Definition          "Declare Law 14.133/2021 on bidding. Public Administration entity responsible for conducting the set of procedures for price registration and for managing the minutes of price registration resulting from it."@en ; . 
+
+
+bim:p.licitar   rdf:type  owl:ObjectProperty ; 
+                    rdfs:subPropertyOf      bim:BIMProp ; . 
+
+
+bim:é.entidade.não.participante   rdf:type  owl:ObjectProperty ; 
+                    rdfs:subPropertyOf      bim:p.licitar ; 
+                    rdfs:domain             bim:BIM ; 
+                    rdfs:label              "Propriedade destinada a licitar: é.entidade.não.participante" ; 
+                    bim:Chave               "d.licitar.108" ; 
+                    bim:Ação                "Ação de licitar" ; 
+                    bim:Definição           "Declara Lei 14.133/2021 de licitação. Entidade da Administração Pública que não participa dos procedimentos iniciais da licitação para registro de preços e não integra a ata de registro de preços. "@pt ; 
+                    bim:Definición          "Declara la Ley 14.133/2021 sobre la puja. Entidad de la Administración Pública que no participa en los procedimientos iniciales de puja para el registro de precios y que no forma parte de las actas de registro de precios."@es ; bim:Definition          "Declare Law 14.133/2021 on bidding. Public Administration entity that does not participate in the initial bidding procedures for price registration and is not part of the price registration minutes."@en ; 
+                    owl:equivalentProperty  bim:é.gov.órgão.não.participante ; . 
+
+
+bim:d.licitar   rdf:type  owl:DatatypeProperty ; 
+                    rdfs:subPropertyOf      bim:BIMData ; . 
+
+
+bim:entidade.não.participante   rdf:type  owl:DatatypeProperty ; 
+                    rdfs:subPropertyOf      bim:d.licitar ; 
+                    rdfs:range               [rdf:type rdfs:Datatype ; owl:unionOf ( rdfs:Literalxsd:string) ]  ; 
+                    rdfs:label              " [rdf:type rdfs:Datatype ; owl:unionOf ( Dado para licitar: entidade.não.participante -- Formatado como (rdfs:Literalxsd:string)) ] " ; 
+                    bim:Chave               "d.licitar.108" ; 
+                    bim:Ação                "Ação de licitar" ; 
+                    bim:Definição           "Declara Lei 14.133/2021 de licitação. Entidade da Administração Pública que não participa dos procedimentos iniciais da licitação para registro de preços e não integra a ata de registro de preços. "@pt ; 
+                    bim:Definición          "Declara la Ley 14.133/2021 sobre la puja. Entidad de la Administración Pública que no participa en los procedimientos iniciales de puja para el registro de precios y que no forma parte de las actas de registro de precios."@es ; bim:Definition          "Declare Law 14.133/2021 on bidding. Public Administration entity that does not participate in the initial bidding procedures for price registration and is not part of the price registration minutes."@en ; . 
+
+
+bim:p.licitar   rdf:type  owl:ObjectProperty ; 
+                    rdfs:subPropertyOf      bim:BIMProp ; . 
+
+
+bim:é.entidade.participante   rdf:type  owl:ObjectProperty ; 
+                    rdfs:subPropertyOf      bim:p.licitar ; 
+                    rdfs:domain             bim:BIM ; 
+                    rdfs:label              "Propriedade destinada a licitar: é.entidade.participante" ; 
+                    bim:Chave               "d.licitar.109" ; 
+                    bim:Ação                "Ação de licitar" ; 
+                    bim:Definição           "Declara Lei 14.133/2021 de licitação. Entidade da Administração Pública que participa dos procedimentos iniciais da contratação para registro de preços e integra a ata de registro de preços. "@pt ; 
+                    bim:Definición          "Declara la Ley 14.133/2021 sobre la puja. Entidad de la Administración Pública que participa en los procedimientos iniciales de contratación para el registro de precios y forma parte de las actas de registro de precios."@es ; bim:Definition          "Declare Law 14.133/2021 on bidding. Public Administration entity that participates in the initial contracting procedures for price registration and is part of the price registration minutes."@en ; 
+                    owl:equivalentProperty  bim:é.gov.órgão.participante ; . 
+
+
+bim:d.licitar   rdf:type  owl:DatatypeProperty ; 
+                    rdfs:subPropertyOf      bim:BIMData ; . 
+
+
+bim:entidade.participante   rdf:type  owl:DatatypeProperty ; 
+                    rdfs:subPropertyOf      bim:d.licitar ; 
+                    rdfs:range               [rdf:type rdfs:Datatype ; owl:unionOf ( rdfs:Literalxsd:string) ]  ; 
+                    rdfs:label              " [rdf:type rdfs:Datatype ; owl:unionOf ( Dado para licitar: entidade.participante -- Formatado como (rdfs:Literalxsd:string)) ] " ; 
+                    bim:Chave               "d.licitar.109" ; 
+                    bim:Ação                "Ação de licitar" ; 
+                    bim:Definição           "Declara Lei 14.133/2021 de licitação. Entidade da Administração Pública que participa dos procedimentos iniciais da contratação para registro de preços e integra a ata de registro de preços. "@pt ; 
+                    bim:Definición          "Declara la Ley 14.133/2021 sobre la puja. Entidad de la Administración Pública que participa en los procedimientos iniciales de contratación para el registro de precios y forma parte de las actas de registro de precios."@es ; bim:Definition          "Declare Law 14.133/2021 on bidding. Public Administration entity that participates in the initial contracting procedures for price registration and is part of the price registration minutes."@en ; . 
+
+
+bim:p.licitar   rdf:type  owl:ObjectProperty ; 
+                    rdfs:subPropertyOf      bim:BIMProp ; . 
+
+
 bim:é.fase.de.homologação   rdf:type  owl:ObjectProperty ; 
                     rdfs:subPropertyOf      bim:p.licitar ; 
                     rdfs:domain             bim:BIM ; 
@@ -70223,6 +70985,93 @@ bim:fase.recursal   rdf:type  owl:DatatypeProperty ;
                     bim:Ação                "Ação de licitar" ; 
                     bim:Definição           "Declara Fase em que os licitantes tem a oportunidade de contestar as decisões tomadas durante o processo apresentando um recurso. "@pt ; 
                     bim:Definición          "Declara la Fase en la que los licitadores tienen la oportunidad de impugnar las decisiones tomadas durante el proceso mediante una apelación."@es ; bim:Definition          "Declare Stage in which bidders have the opportunity to challenge decisions made during the process by filing an appeal."@en ; . 
+
+
+bim:p.licitar   rdf:type  owl:ObjectProperty ; 
+                    rdfs:subPropertyOf      bim:BIMProp ; . 
+
+
+bim:é.órgão.gerenciador   rdf:type  owl:ObjectProperty ; 
+                    rdfs:subPropertyOf      bim:p.licitar ; 
+                    rdfs:domain             bim:BIM ; 
+                    rdfs:label              "Propriedade destinada a licitar: é.órgão.gerenciador" ; 
+                    bim:Chave               "d.licitar.131" ; 
+                    bim:Ação                "Ação de licitar" ; 
+                    bim:Definição           "Declara Lei 14.133/2021 de licitação. Órgão da Administração Pública responsável pela condução do conjunto de procedimentos para registro de preços e pelo gerenciamento da ata de registro de preços dele decorrente. "@pt ; 
+                    bim:Definición          "Declara la Ley 14.133/2021 sobre la puja. El órgano de la Administración Pública responsable de llevar a cabo el conjunto de procedimientos para el registro de precios y de gestionar las actas resultantes de la inscripción de precios."@es ; bim:Definition          "Declare Law 14.133/2021 on bidding. Public Administration body responsible for conducting the set of procedures for price registration and for managing the resulting price registration minutes."@en ; 
+                    owl:equivalentProperty  bim:é.gov.órgão.gerenciador ; . 
+
+
+bim:d.licitar   rdf:type  owl:DatatypeProperty ; 
+                    rdfs:subPropertyOf      bim:BIMData ; . 
+
+
+bim:órgão.gerenciador   rdf:type  owl:DatatypeProperty ; 
+                    rdfs:subPropertyOf      bim:d.licitar ; 
+                    rdfs:range               [rdf:type rdfs:Datatype ; owl:unionOf ( rdfs:Literalxsd:string) ]  ; 
+                    rdfs:label              " [rdf:type rdfs:Datatype ; owl:unionOf ( Dado para licitar: órgão.gerenciador -- Formatado como (rdfs:Literalxsd:string)) ] " ; 
+                    bim:Chave               "d.licitar.131" ; 
+                    bim:Ação                "Ação de licitar" ; 
+                    bim:Definição           "Declara Lei 14.133/2021 de licitação. Órgão da Administração Pública responsável pela condução do conjunto de procedimentos para registro de preços e pelo gerenciamento da ata de registro de preços dele decorrente. "@pt ; 
+                    bim:Definición          "Declara la Ley 14.133/2021 sobre la puja. El órgano de la Administración Pública responsable de llevar a cabo el conjunto de procedimientos para el registro de precios y de gestionar las actas resultantes de la inscripción de precios."@es ; bim:Definition          "Declare Law 14.133/2021 on bidding. Public Administration body responsible for conducting the set of procedures for price registration and for managing the resulting price registration minutes."@en ; . 
+
+
+bim:p.licitar   rdf:type  owl:ObjectProperty ; 
+                    rdfs:subPropertyOf      bim:BIMProp ; . 
+
+
+bim:é.órgão.não.participante   rdf:type  owl:ObjectProperty ; 
+                    rdfs:subPropertyOf      bim:p.licitar ; 
+                    rdfs:domain             bim:BIM ; 
+                    rdfs:label              "Propriedade destinada a licitar: é.órgão.não.participante" ; 
+                    bim:Chave               "d.licitar.132" ; 
+                    bim:Ação                "Ação de licitar" ; 
+                    bim:Definição           "Declara Lei 14.133/2021 de licitação. Órgão da Administração Pública que não participa dos procedimentos iniciais da licitação para registro de preços e não integra a ata de registro de preços. "@pt ; 
+                    bim:Definición          "Declara la Ley 14.133/2021 sobre la puja. Órgano de la Administración Pública que no participa en los procedimientos iniciales de licitación para el registro de precios y que no forma parte de las actas de registro de precios."@es ; bim:Definition          "Declare Law 14.133/2021 on bidding. Public Administration body that does not participate in the initial bidding procedures for price registration and is not part of the price registration minutes."@en ; 
+                    owl:equivalentProperty  bim:é.gov.órgão.não.participante ; . 
+
+
+bim:d.licitar   rdf:type  owl:DatatypeProperty ; 
+                    rdfs:subPropertyOf      bim:BIMData ; . 
+
+
+bim:órgão.não.participante   rdf:type  owl:DatatypeProperty ; 
+                    rdfs:subPropertyOf      bim:d.licitar ; 
+                    rdfs:range               [rdf:type rdfs:Datatype ; owl:unionOf ( rdfs:Literalxsd:string) ]  ; 
+                    rdfs:label              " [rdf:type rdfs:Datatype ; owl:unionOf ( Dado para licitar: órgão.não.participante -- Formatado como (rdfs:Literalxsd:string)) ] " ; 
+                    bim:Chave               "d.licitar.132" ; 
+                    bim:Ação                "Ação de licitar" ; 
+                    bim:Definição           "Declara Lei 14.133/2021 de licitação. Órgão da Administração Pública que não participa dos procedimentos iniciais da licitação para registro de preços e não integra a ata de registro de preços. "@pt ; 
+                    bim:Definición          "Declara la Ley 14.133/2021 sobre la puja. Órgano de la Administración Pública que no participa en los procedimientos iniciales de licitación para el registro de precios y que no forma parte de las actas de registro de precios."@es ; bim:Definition          "Declare Law 14.133/2021 on bidding. Public Administration body that does not participate in the initial bidding procedures for price registration and is not part of the price registration minutes."@en ; . 
+
+
+bim:p.licitar   rdf:type  owl:ObjectProperty ; 
+                    rdfs:subPropertyOf      bim:BIMProp ; . 
+
+
+bim:é.órgão.participante   rdf:type  owl:ObjectProperty ; 
+                    rdfs:subPropertyOf      bim:p.licitar ; 
+                    rdfs:domain             bim:BIM ; 
+                    rdfs:label              "Propriedade destinada a licitar: é.órgão.participante" ; 
+                    bim:Chave               "d.licitar.133" ; 
+                    bim:Ação                "Ação de licitar" ; 
+                    bim:Definição           "Declara Lei 14.133/2021 de licitação. Órgão da Administração Pública que participa dos procedimentos iniciais da contratação para registro de preços e integra a ata de registro de preços. "@pt ; 
+                    bim:Definición          "Declara la Ley 14.133/2021 sobre la puja. Órgano de Administración Pública que participa en los procedimientos iniciales de contratación para el registro de precios y forma parte del acta de registro de precios."@es ; bim:Definition          "Declare Law 14.133/2021 on bidding. Public Administration body that participates in the initial contracting procedures for price registration and is part of the price registration minutes."@en ; 
+                    owl:equivalentProperty  bim:é.gov.órgão.participante ; . 
+
+
+bim:d.licitar   rdf:type  owl:DatatypeProperty ; 
+                    rdfs:subPropertyOf      bim:BIMData ; . 
+
+
+bim:órgão.participante   rdf:type  owl:DatatypeProperty ; 
+                    rdfs:subPropertyOf      bim:d.licitar ; 
+                    rdfs:range               [rdf:type rdfs:Datatype ; owl:unionOf ( rdfs:Literalxsd:string) ]  ; 
+                    rdfs:label              " [rdf:type rdfs:Datatype ; owl:unionOf ( Dado para licitar: órgão.participante -- Formatado como (rdfs:Literalxsd:string)) ] " ; 
+                    bim:Chave               "d.licitar.133" ; 
+                    bim:Ação                "Ação de licitar" ; 
+                    bim:Definição           "Declara Lei 14.133/2021 de licitação. Órgão da Administração Pública que participa dos procedimentos iniciais da contratação para registro de preços e integra a ata de registro de preços. "@pt ; 
+                    bim:Definición          "Declara la Ley 14.133/2021 sobre la puja. Órgano de Administración Pública que participa en los procedimientos iniciales de contratación para el registro de precios y forma parte del acta de registro de precios."@es ; bim:Definition          "Declare Law 14.133/2021 on bidding. Public Administration body that participates in the initial contracting procedures for price registration and is part of the price registration minutes."@en ; . 
 
 
 bim:p.limitar   rdf:type  owl:ObjectProperty ; 
@@ -94722,5 +95571,5 @@ bim:zona.pública   rdf:type  owl:DatatypeProperty ;
 
 #################################################################
 ##  Fim da Ontologia Brasil_SP
-##  Criada em 17/12/2026 11:29:49
+##  Criada em 17/12/2026 14:48:56
 #################################################################
