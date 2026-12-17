@@ -14,7 +14,7 @@ Ontology:  <https://github.com/JLMenegotto/RepoOnto#Geral>
 	Annotations: bim:Info "RaizProp: BIMProp"@pt
 	Annotations: bim:Info "RaizData: BIMData"@pt
 	Annotations: bim:Info "URI: https://github.com/JLMenegotto/RepoOnto#"@pt
-	Annotations: bim:Info "DataHora: 16/12/2026 19:55:04"@pt
+	Annotations: bim:Info "DataHora: 16/12/2026 21:27:14"@pt
 	Annotations: bim:Projeto "Projeto-Cidade: Rio de Janeiro"@pt
 	Annotations: bim:Projeto "Projeto-Endereço: Athos da Silveira Ramos 149"@pt
 	Annotations: bim:Projeto "Projeto-Prédio: Centro de Tecnologia"@pt
@@ -49,7 +49,7 @@ Ontology:  <https://github.com/JLMenegotto/RepoOnto#Geral>
 	Annotations: bim:Fonte "Fonte-ObrasGov: https://www.gov.br/obrasgov/pt-br/assuntos/bim-obras-publicas/anexo-nacional-bim"@pt
 	Annotations: bim:Ontologia "Ontologia-Tema: GIS_OSM"@pt
 	Annotations: bim:Ontologia "Ontologia-Autor: Prof. José Luis Menegotto - DEG/POLI/UFRJ"@pt
-	Annotations: bim:Ontologia "Ontologia-DataHora: 16/12/2026 19:55:04"@pt
+	Annotations: bim:Ontologia "Ontologia-DataHora: 16/12/2026 21:27:14"@pt
 	Annotations: bim:Ontologia "Ontologia-Advertência: Modelo de informação do Open Street Map Infrastruture."@pt
 	Annotations: bim:Ontologia "Ontologia-Aviso: Modelo de información de infraestructura Open Street Map."@es
 	Annotations: bim:Ontologia "Ontologia-Alert: Open Street Map Infrastructure information model."@en
@@ -4706,6 +4706,26 @@ Individual: bim:IDS_NACIONAL
 	Types: bim:BIMBR.Especificações
 	Facts: bim:descrição "Conteiner principal da Especificação mínima de requisitos BIM para administração publica."
 
+Individual: bim:IDS_BR_Anexos
+	Types: bim:BIMBR.Anexo
+	Facts: bim:é.pertencente.a bim:IDS_NACIONAL
+	Facts: bim:descrição "Conteiner dos apêndices de requisitos BIM para administração publica."
+
+Individual: bim:IDS_BR_Aplicabilidade
+	Types: bim:BIMBR.Anexo
+	Facts: bim:é.pertencente.a bim:IDS_NACIONAL
+	Facts: bim:descrição "Conteiner das condições de aplicabilidade dos requisitos catalogadas."
+
+Individual: bim:IDS_BR_Disciplinas
+	Types: bim:BIMBR.Anexo
+	Facts: bim:é.pertencente.a bim:IDS_NACIONAL
+	Facts: bim:descrição "Conteiner das disciplinas catalogadas para requisitos BIM na administração publica."
+
+Individual: bim:IDS_BR_Requisitos
+	Types: bim:BIMBR.Anexo
+	Facts: bim:é.pertencente.a bim:IDS_NACIONAL
+	Facts: bim:descrição "Conteiner dos requisitos catalogadas para requisitos BIM na administração publica."
+
 Individual: bim:Edital_001_Antes
 	Types: bim:BIMBR.Edital
 	Facts: bim:código "ED-01012X"
@@ -4752,26 +4772,6 @@ Individual: bim:G_Rio.UTM
 	Types: bim:Geo.CRS
 	Facts: bim:descrição "Coordinate Reference System (CRS) ou Sistema de Referência de Coordenadas (SRC)"
 	Facts: bim:descrição "Rio de Janeiro = EPSG:4326 - WGS 84 / Pseudo-Mercator (Usado em Google Maps, OpenStreetMap e mapas web)."
-
-Individual: bim:IDS_BR_Anexos
-	Types: bim:BIMBR.Anexo
-	Facts: bim:é.pertencente.a bim:IDS_NACIONAL
-	Facts: bim:descrição "Conteiner dos apêndices de requisitos BIM para administração publica."
-
-Individual: bim:IDS_BR_Aplicabilidade
-	Types: bim:BIMBR.Anexo
-	Facts: bim:é.pertencente.a bim:IDS_NACIONAL
-	Facts: bim:descrição "Conteiner das condições de aplicabilidade dos requisitos catalogadas."
-
-Individual: bim:IDS_BR_Disciplinas
-	Types: bim:BIMBR.Anexo
-	Facts: bim:é.pertencente.a bim:IDS_NACIONAL
-	Facts: bim:descrição "Conteiner das disciplinas catalogadas para requisitos BIM na administração publica."
-
-Individual: bim:IDS_BR_Requisitos
-	Types: bim:BIMBR.Anexo
-	Facts: bim:é.pertencente.a bim:IDS_NACIONAL
-	Facts: bim:descrição "Conteiner dos requisitos catalogadas para requisitos BIM na administração publica."
 
 Individual: bim:IDS_BR_A
 	Types: bim:BIMBR.Anexo
@@ -4867,37 +4867,37 @@ Individual: bim:IDS_BR_Bloco_1
 	Types: bim:BIMBR.Anexo
 	Facts: bim:é.pertencente.a bim:IDS_BR_A
 	Facts: bim:bimbr.eixo "Modificador"
-	Facts: bim:descrição "MD-2 Lotes ou contratos simultâneos"
+	Facts: bim:bimbr.ficha.bloco "Bloco 1 — Identificação (reaproveitar o que o Termo de Referência e, no repasse, o Transferegov/ObrasGov já registram)"
 	Facts: bim:como.registrar "S ou N (seção 4.3)"
 	Facts: bim:bimbr.valor "Colocar o valor do projeto"
-	Facts: bim:bimbr.ficha.bloco "Bloco 1 — Identificação (reaproveitar o que o Termo de Referência e, no repasse, o Transferegov/ObrasGov já registram)"
+	Facts: bim:descrição "MD-2 Lotes ou contratos simultâneos"
 
 Individual: bim:IDS_BR_Bloco_2
 	Types: bim:BIMBR.Anexo
 	Facts: bim:é.pertencente.a bim:IDS_BR_A
 	Facts: bim:bimbr.eixo "Modificador"
-	Facts: bim:descrição "MD-3 Financiador, gestor do programa ou mandatária (repasse)"
+	Facts: bim:bimbr.ficha.bloco "Bloco 2 — Caracterização da contratação (eixos de aplicação: objeto, modificadores, fases, usos)."
 	Facts: bim:como.registrar "S ou N (seção 4.3)"
 	Facts: bim:bimbr.valor "Colocar o valor do projeto"
-	Facts: bim:bimbr.ficha.bloco "Bloco 2 — Caracterização da contratação (eixos de aplicação: objeto, modificadores, fases, usos)."
+	Facts: bim:descrição "MD-3 Financiador, gestor do programa ou mandatária (repasse)"
 
 Individual: bim:IDS_BR_Bloco_3
 	Types: bim:BIMBR.Anexo
 	Facts: bim:é.pertencente.a bim:IDS_BR_A
 	Facts: bim:bimbr.eixo "Modificador"
-	Facts: bim:descrição "MD-3 Financiador, gestor do programa ou mandatária (repasse)"
+	Facts: bim:bimbr.ficha.bloco "Bloco 3 — Parâmetros técnicos da contratação (valores padrão nacionais quando o órgão não fixar outro)"
 	Facts: bim:como.registrar "S ou N (seção 4.3)"
 	Facts: bim:bimbr.valor "Colocar o valor do projeto"
-	Facts: bim:bimbr.ficha.bloco "Bloco 3 — Parâmetros técnicos da contratação (valores padrão nacionais quando o órgão não fixar outro)"
+	Facts: bim:descrição "MD-3 Financiador, gestor do programa ou mandatária (repasse)"
 
 Individual: bim:IDS_BR_Bloco_4
 	Types: bim:BIMBR.Anexo
 	Facts: bim:é.pertencente.a bim:IDS_BR_A
 	Facts: bim:bimbr.eixo "Modificador"
-	Facts: bim:descrição "MD-3 Financiador, gestor do programa ou mandatária (repasse)"
+	Facts: bim:bimbr.ficha.bloco "Bloco 4 — Informação para a análise do repasse (só com MD-3)"
 	Facts: bim:como.registrar "S ou N (seção 4.3)"
 	Facts: bim:bimbr.valor "Colocar o valor do projeto"
-	Facts: bim:bimbr.ficha.bloco "Bloco 4 — Informação para a análise do repasse (só com MD-3)"
+	Facts: bim:descrição "MD-3 Financiador, gestor do programa ou mandatária (repasse)"
 
 Individual: bim:IDS_BR_B_01
 	Types: bim:BIMBR.Código
@@ -5429,9 +5429,9 @@ Individual: bim:IDS_BR_A1.01
 	Facts: bim:bimbr.código "A1.01"
 	Facts: bim:bimbr.apêndice "Anexo A"
 	Facts: bim:bimbr.ficha.bloco "Bloco 1"
-	Facts: bim:descrição "identificação do TR e do processo"
 	Facts: bim:como.registrar "Número do Termo de Referência e do processo administrativo. Copiar do TR."
 	Facts: bim:bimbr.valor "Colocar o valor do projeto"
+	Facts: bim:descrição "identificação do TR e do processo"
 
 Individual: bim:IDS_BR_A1.02
 	Types: bim:BIMBR.Código
@@ -5441,9 +5441,9 @@ Individual: bim:IDS_BR_A1.02
 	Facts: bim:bimbr.código "A1.02"
 	Facts: bim:bimbr.apêndice "Anexo A"
 	Facts: bim:bimbr.ficha.bloco "Bloco 1"
-	Facts: bim:descrição "objeto: projeto, obra, projeto e obra, fiscalização, outro"
 	Facts: bim:como.registrar "Uma das opções: projeto, obra, projeto e obra, fiscalização ou outro. O detalhe (OB-1 a OB-9) vai no campo A2.02."
 	Facts: bim:bimbr.valor "Colocar o valor do projeto"
+	Facts: bim:descrição "objeto: projeto, obra, projeto e obra, fiscalização, outro"
 
 Individual: bim:IDS_BR_A1.03
 	Types: bim:BIMBR.Código
@@ -5453,9 +5453,9 @@ Individual: bim:IDS_BR_A1.03
 	Facts: bim:bimbr.código "A1.03"
 	Facts: bim:bimbr.apêndice "Anexo A"
 	Facts: bim:bimbr.ficha.bloco "Bloco 1"
-	Facts: bim:descrição "nome e código do empreendimento"
 	Facts: bim:como.registrar "Nome e código do empreendimento. O código é o mesmo usado em IfcProject.Name (RQ-6.06) e nos nomes dos contêineres."
 	Facts: bim:bimbr.valor "Colocar o valor do projeto"
+	Facts: bim:descrição "nome e código do empreendimento"
 
 Individual: bim:IDS_BR_A2.OB
 	Types: bim:BIMBR.Código
@@ -5465,9 +5465,9 @@ Individual: bim:IDS_BR_A2.OB
 	Facts: bim:bimbr.código "A2.OB"
 	Facts: bim:bimbr.apêndice "Anexo A"
 	Facts: bim:bimbr.ficha.bloco "Bloco 2"
-	Facts: bim:descrição "Objeto da contratação (seção 4.2)"
 	Facts: bim:como.registrar "OB-1 levantamento · OB-2 só projeto · OB-3 adaptação de projeto de referência e obra · OB-4 obra com projeto em modelos BIM · OB-5 obra com projeto em desenhos 2D · OB-6 projeto e obra · OB-7 operação e manutenção · OB-8 concessão/PPP · OB-9 gerenciamento ou apoio"
 	Facts: bim:bimbr.valor "Colocar o valor do projeto"
+	Facts: bim:descrição "Objeto da contratação (seção 4.2)"
 
 Individual: bim:IDS_BR_A2.RG
 	Types: bim:BIMBR.Código
@@ -5477,9 +5477,9 @@ Individual: bim:IDS_BR_A2.RG
 	Facts: bim:bimbr.código "A2.RG"
 	Facts: bim:bimbr.apêndice "Anexo A"
 	Facts: bim:bimbr.ficha.bloco "Bloco 2"
-	Facts: bim:descrição "Regime de execução (Lei nº 14.133/2021, art. 46)"
 	Facts: bim:como.registrar "Define a trilha de medição (RQ-10.15): preço unitário → quantidade por pacote; demais regimes → eventos de pagamento."
 	Facts: bim:bimbr.valor "Colocar o valor do projeto"
+	Facts: bim:descrição "Regime de execução (Lei nº 14.133/2021, art. 46)"
 
 Individual: bim:IDS_BR_A2.MD1
 	Types: bim:BIMBR.Código
@@ -5489,9 +5489,9 @@ Individual: bim:IDS_BR_A2.MD1
 	Facts: bim:bimbr.código "A2.MD1"
 	Facts: bim:bimbr.apêndice "Anexo A"
 	Facts: bim:bimbr.ficha.bloco "Bloco 2"
-	Facts: bim:descrição "MD-1 Edificação existente ou terreno com interferências"
 	Facts: bim:como.registrar "S ou N (seção 4.3)"
 	Facts: bim:bimbr.valor "Colocar o valor do projeto"
+	Facts: bim:descrição "MD-1 Edificação existente ou terreno com interferências"
 
 Individual: bim:IDS_BR_A2.MD2
 	Types: bim:BIMBR.Código
@@ -5501,9 +5501,9 @@ Individual: bim:IDS_BR_A2.MD2
 	Facts: bim:bimbr.código "A2.MD2"
 	Facts: bim:bimbr.apêndice "Anexo A"
 	Facts: bim:bimbr.ficha.bloco "Bloco 2"
-	Facts: bim:descrição "MD-2 Lotes ou contratos simultâneos"
 	Facts: bim:como.registrar "S ou N (seção 4.3)"
 	Facts: bim:bimbr.valor "Colocar o valor do projeto"
+	Facts: bim:descrição "MD-2 Lotes ou contratos simultâneos"
 
 Individual: bim:IDS_BR_A2.MD3
 	Types: bim:BIMBR.Código
@@ -5513,9 +5513,9 @@ Individual: bim:IDS_BR_A2.MD3
 	Facts: bim:bimbr.código "A2.MD3"
 	Facts: bim:bimbr.apêndice "Anexo A"
 	Facts: bim:bimbr.ficha.bloco "Bloco 2"
-	Facts: bim:descrição "MD-3 Financiador, gestor do programa ou mandatária (repasse)"
 	Facts: bim:como.registrar "S ou N (seção 4.3)"
 	Facts: bim:bimbr.valor "Colocar o valor do projeto"
+	Facts: bim:descrição "MD-3 Financiador, gestor do programa ou mandatária (repasse)"
 
 Individual: bim:IDS_BR_A2.MD4
 	Types: bim:BIMBR.Código
@@ -5525,9 +5525,9 @@ Individual: bim:IDS_BR_A2.MD4
 	Facts: bim:bimbr.código "A2.MD4"
 	Facts: bim:bimbr.apêndice "Anexo A"
 	Facts: bim:bimbr.ficha.bloco "Bloco 2"
-	Facts: bim:descrição "MD-4 Execução direta pela equipe do órgão"
 	Facts: bim:como.registrar "S ou N (seção 4.3)"
 	Facts: bim:bimbr.valor "Colocar o valor do projeto"
+	Facts: bim:descrição "MD-4 Execução direta pela equipe do órgão"
 
 Individual: bim:IDS_BR_A2.F0
 	Types: bim:BIMBR.Código
@@ -5537,9 +5537,9 @@ Individual: bim:IDS_BR_A2.F0
 	Facts: bim:bimbr.código "A2.F0"
 	Facts: bim:bimbr.apêndice "Anexo A"
 	Facts: bim:bimbr.ficha.bloco "Bloco 2"
-	Facts: bim:descrição "F0 Planejamento e condições existentes"
 	Facts: bim:como.registrar "S ou N (seção 4.4; RQ-1.02)"
 	Facts: bim:bimbr.valor "Colocar o valor do projeto"
+	Facts: bim:descrição "F0 Planejamento e condições existentes"
 
 Individual: bim:IDS_BR_A2.F1
 	Types: bim:BIMBR.Código
@@ -5549,9 +5549,9 @@ Individual: bim:IDS_BR_A2.F1
 	Facts: bim:bimbr.código "A2.F1"
 	Facts: bim:bimbr.apêndice "Anexo A"
 	Facts: bim:bimbr.ficha.bloco "Bloco 2"
-	Facts: bim:descrição "F1 Estudo preliminar"
 	Facts: bim:como.registrar "S ou N (seção 4.4; RQ-1.02)"
 	Facts: bim:bimbr.valor "Colocar o valor do projeto"
+	Facts: bim:descrição "F1 Estudo preliminar"
 
 Individual: bim:IDS_BR_A2.F2
 	Types: bim:BIMBR.Código
@@ -5561,9 +5561,9 @@ Individual: bim:IDS_BR_A2.F2
 	Facts: bim:bimbr.código "A2.F2"
 	Facts: bim:bimbr.apêndice "Anexo A"
 	Facts: bim:bimbr.ficha.bloco "Bloco 2"
-	Facts: bim:descrição "F2 Anteprojeto"
 	Facts: bim:como.registrar "S ou N (seção 4.4; RQ-1.02)"
 	Facts: bim:bimbr.valor "Colocar o valor do projeto"
+	Facts: bim:descrição "F2 Anteprojeto"
 
 Individual: bim:IDS_BR_A2.F3
 	Types: bim:BIMBR.Código
@@ -5573,9 +5573,9 @@ Individual: bim:IDS_BR_A2.F3
 	Facts: bim:bimbr.código "A2.F3"
 	Facts: bim:bimbr.apêndice "Anexo A"
 	Facts: bim:bimbr.ficha.bloco "Bloco 2"
-	Facts: bim:descrição "F3 Projeto básico"
 	Facts: bim:como.registrar "S ou N (seção 4.4; RQ-1.02)"
 	Facts: bim:bimbr.valor "Colocar o valor do projeto"
+	Facts: bim:descrição "F3 Projeto básico"
 
 Individual: bim:IDS_BR_A2.F4
 	Types: bim:BIMBR.Código
@@ -5585,9 +5585,9 @@ Individual: bim:IDS_BR_A2.F4
 	Facts: bim:bimbr.código "A2.F4"
 	Facts: bim:bimbr.apêndice "Anexo A"
 	Facts: bim:bimbr.ficha.bloco "Bloco 2"
-	Facts: bim:descrição "F4 Projeto executivo"
 	Facts: bim:como.registrar "S ou N (seção 4.4; RQ-1.02)"
 	Facts: bim:bimbr.valor "Colocar o valor do projeto"
+	Facts: bim:descrição "F4 Projeto executivo"
 
 Individual: bim:IDS_BR_A2.F5
 	Types: bim:BIMBR.Código
@@ -5597,9 +5597,9 @@ Individual: bim:IDS_BR_A2.F5
 	Facts: bim:bimbr.código "A2.F5"
 	Facts: bim:bimbr.apêndice "Anexo A"
 	Facts: bim:bimbr.ficha.bloco "Bloco 2"
-	Facts: bim:descrição "F5 Execução"
 	Facts: bim:como.registrar "S ou N (seção 4.4; RQ-1.02)"
 	Facts: bim:bimbr.valor "Colocar o valor do projeto"
+	Facts: bim:descrição "F5 Execução"
 
 Individual: bim:IDS_BR_A2.F6
 	Types: bim:BIMBR.Código
@@ -5609,9 +5609,9 @@ Individual: bim:IDS_BR_A2.F6
 	Facts: bim:bimbr.código "A2.F6"
 	Facts: bim:bimbr.apêndice "Anexo A"
 	Facts: bim:bimbr.ficha.bloco "Bloco 2"
-	Facts: bim:descrição "F6 Como construído e recebimento"
 	Facts: bim:como.registrar "S ou N (seção 4.4; RQ-1.02)"
 	Facts: bim:bimbr.valor "Colocar o valor do projeto"
+	Facts: bim:descrição "F6 Como construído e recebimento"
 
 Individual: bim:IDS_BR_A2.F7
 	Types: bim:BIMBR.Código
@@ -5621,9 +5621,9 @@ Individual: bim:IDS_BR_A2.F7
 	Facts: bim:bimbr.código "A2.F7"
 	Facts: bim:bimbr.apêndice "Anexo A"
 	Facts: bim:bimbr.ficha.bloco "Bloco 2"
-	Facts: bim:descrição "F7 Operação e manutenção"
 	Facts: bim:como.registrar "S ou N (seção 4.4; RQ-1.02)"
 	Facts: bim:bimbr.valor "Colocar o valor do projeto"
+	Facts: bim:descrição "F7 Operação e manutenção"
 
 Individual: bim:IDS_BR_A2.U01
 	Types: bim:BIMBR.Código
@@ -5633,9 +5633,9 @@ Individual: bim:IDS_BR_A2.U01
 	Facts: bim:bimbr.código "A2.U01"
 	Facts: bim:bimbr.apêndice "Anexo A"
 	Facts: bim:bimbr.ficha.bloco "Bloco 2"
-	Facts: bim:descrição "U-01 Levantamento das condições existentes"
 	Facts: bim:como.registrar "S ou N (seção 5.1; RQ-5.01). Com produção de projeto, U-03 a U-07 são obrigatórios."
 	Facts: bim:bimbr.valor "Colocar o valor do projeto"
+	Facts: bim:descrição "U-01 Levantamento das condições existentes"
 
 Individual: bim:IDS_BR_A2.U02
 	Types: bim:BIMBR.Código
@@ -5645,9 +5645,9 @@ Individual: bim:IDS_BR_A2.U02
 	Facts: bim:bimbr.código "A2.U02"
 	Facts: bim:bimbr.apêndice "Anexo A"
 	Facts: bim:bimbr.ficha.bloco "Bloco 2"
-	Facts: bim:descrição "U-02 Programa, alternativas e desempenho"
 	Facts: bim:como.registrar "S ou N (seção 5.1; RQ-5.01). Com produção de projeto, U-03 a U-07 são obrigatórios."
 	Facts: bim:bimbr.valor "Colocar o valor do projeto"
+	Facts: bim:descrição "U-02 Programa, alternativas e desempenho"
 
 Individual: bim:IDS_BR_A2.U03
 	Types: bim:BIMBR.Código
@@ -5657,9 +5657,9 @@ Individual: bim:IDS_BR_A2.U03
 	Facts: bim:bimbr.código "A2.U03"
 	Facts: bim:bimbr.apêndice "Anexo A"
 	Facts: bim:bimbr.ficha.bloco "Bloco 2"
-	Facts: bim:descrição "U-03 Elaboração dos modelos das disciplinas"
 	Facts: bim:como.registrar "S ou N (seção 5.1; RQ-5.01). Com produção de projeto, U-03 a U-07 são obrigatórios."
 	Facts: bim:bimbr.valor "Colocar o valor do projeto"
+	Facts: bim:descrição "U-03 Elaboração dos modelos das disciplinas"
 
 Individual: bim:IDS_BR_A2.U04
 	Types: bim:BIMBR.Código
@@ -5669,9 +5669,9 @@ Individual: bim:IDS_BR_A2.U04
 	Facts: bim:bimbr.código "A2.U04"
 	Facts: bim:bimbr.apêndice "Anexo A"
 	Facts: bim:bimbr.ficha.bloco "Bloco 2"
-	Facts: bim:descrição "U-04 Detecção de interferências e compatibilização"
 	Facts: bim:como.registrar "S ou N (seção 5.1; RQ-5.01). Com produção de projeto, U-03 a U-07 são obrigatórios."
 	Facts: bim:bimbr.valor "Colocar o valor do projeto"
+	Facts: bim:descrição "U-04 Detecção de interferências e compatibilização"
 
 Individual: bim:IDS_BR_A2.U05
 	Types: bim:BIMBR.Código
@@ -5681,9 +5681,9 @@ Individual: bim:IDS_BR_A2.U05
 	Facts: bim:bimbr.código "A2.U05"
 	Facts: bim:bimbr.apêndice "Anexo A"
 	Facts: bim:bimbr.ficha.bloco "Bloco 2"
-	Facts: bim:descrição "U-05 Revisão dos modelos"
 	Facts: bim:como.registrar "S ou N (seção 5.1; RQ-5.01). Com produção de projeto, U-03 a U-07 são obrigatórios."
 	Facts: bim:bimbr.valor "Colocar o valor do projeto"
+	Facts: bim:descrição "U-05 Revisão dos modelos"
 
 Individual: bim:IDS_BR_A2.U06
 	Types: bim:BIMBR.Código
@@ -5693,9 +5693,9 @@ Individual: bim:IDS_BR_A2.U06
 	Facts: bim:bimbr.código "A2.U06"
 	Facts: bim:bimbr.apêndice "Anexo A"
 	Facts: bim:bimbr.ficha.bloco "Bloco 2"
-	Facts: bim:descrição "U-06 Extração de quantitativos"
 	Facts: bim:como.registrar "S ou N (seção 5.1; RQ-5.01). Com produção de projeto, U-03 a U-07 são obrigatórios."
 	Facts: bim:bimbr.valor "Colocar o valor do projeto"
+	Facts: bim:descrição "U-06 Extração de quantitativos"
 
 Individual: bim:IDS_BR_A2.U07
 	Types: bim:BIMBR.Código
@@ -5705,9 +5705,9 @@ Individual: bim:IDS_BR_A2.U07
 	Facts: bim:bimbr.código "A2.U07"
 	Facts: bim:bimbr.apêndice "Anexo A"
 	Facts: bim:bimbr.ficha.bloco "Bloco 2"
-	Facts: bim:descrição "U-07 Documentação gráfica extraída dos modelos"
 	Facts: bim:como.registrar "S ou N (seção 5.1; RQ-5.01). Com produção de projeto, U-03 a U-07 são obrigatórios."
 	Facts: bim:bimbr.valor "Colocar o valor do projeto"
+	Facts: bim:descrição "U-07 Documentação gráfica extraída dos modelos"
 
 Individual: bim:IDS_BR_A2.U08
 	Types: bim:BIMBR.Código
@@ -5717,9 +5717,9 @@ Individual: bim:IDS_BR_A2.U08
 	Facts: bim:bimbr.código "A2.U08"
 	Facts: bim:bimbr.apêndice "Anexo A"
 	Facts: bim:bimbr.ficha.bloco "Bloco 2"
-	Facts: bim:descrição "U-08 Orçamentação"
 	Facts: bim:como.registrar "S ou N (seção 5.1; RQ-5.01). Com produção de projeto, U-03 a U-07 são obrigatórios."
 	Facts: bim:bimbr.valor "Colocar o valor do projeto"
+	Facts: bim:descrição "U-08 Orçamentação"
 
 Individual: bim:IDS_BR_A2.U09
 	Types: bim:BIMBR.Código
@@ -5729,9 +5729,9 @@ Individual: bim:IDS_BR_A2.U09
 	Facts: bim:bimbr.código "A2.U09"
 	Facts: bim:bimbr.apêndice "Anexo A"
 	Facts: bim:bimbr.ficha.bloco "Bloco 2"
-	Facts: bim:descrição "U-09 Planejamento da execução"
 	Facts: bim:como.registrar "S ou N (seção 5.1; RQ-5.01). Com produção de projeto, U-03 a U-07 são obrigatórios."
 	Facts: bim:bimbr.valor "Colocar o valor do projeto"
+	Facts: bim:descrição "U-09 Planejamento da execução"
 
 Individual: bim:IDS_BR_A2.U10
 	Types: bim:BIMBR.Código
@@ -5741,9 +5741,9 @@ Individual: bim:IDS_BR_A2.U10
 	Facts: bim:bimbr.código "A2.U10"
 	Facts: bim:bimbr.apêndice "Anexo A"
 	Facts: bim:bimbr.ficha.bloco "Bloco 2"
-	Facts: bim:descrição "U-10 Controle da execução"
 	Facts: bim:como.registrar "S ou N (seção 5.1; RQ-5.01). Com produção de projeto, U-03 a U-07 são obrigatórios."
 	Facts: bim:bimbr.valor "Colocar o valor do projeto"
+	Facts: bim:descrição "U-10 Controle da execução"
 
 Individual: bim:IDS_BR_A2.U11
 	Types: bim:BIMBR.Código
@@ -5753,9 +5753,9 @@ Individual: bim:IDS_BR_A2.U11
 	Facts: bim:bimbr.código "A2.U11"
 	Facts: bim:bimbr.apêndice "Anexo A"
 	Facts: bim:bimbr.ficha.bloco "Bloco 2"
-	Facts: bim:descrição "U-11 Atualização como construído"
 	Facts: bim:como.registrar "S ou N (seção 5.1; RQ-5.01). Com produção de projeto, U-03 a U-07 são obrigatórios."
 	Facts: bim:bimbr.valor "Colocar o valor do projeto"
+	Facts: bim:descrição "U-11 Atualização como construído"
 
 Individual: bim:IDS_BR_A2.U12
 	Types: bim:BIMBR.Código
@@ -5765,9 +5765,9 @@ Individual: bim:IDS_BR_A2.U12
 	Facts: bim:bimbr.código "A2.U12"
 	Facts: bim:bimbr.apêndice "Anexo A"
 	Facts: bim:bimbr.ficha.bloco "Bloco 2"
-	Facts: bim:descrição "U-12 Gerenciamento e manutenção"
 	Facts: bim:como.registrar "S ou N (seção 5.1; RQ-5.01). Com produção de projeto, U-03 a U-07 são obrigatórios."
 	Facts: bim:bimbr.valor "Colocar o valor do projeto"
+	Facts: bim:descrição "U-12 Gerenciamento e manutenção"
 
 Individual: bim:IDS_BR_A2.U13
 	Types: bim:BIMBR.Código
@@ -5777,9 +5777,9 @@ Individual: bim:IDS_BR_A2.U13
 	Facts: bim:bimbr.código "A2.U13"
 	Facts: bim:bimbr.apêndice "Anexo A"
 	Facts: bim:bimbr.ficha.bloco "Bloco 2"
-	Facts: bim:descrição "U-13 Renovação e fim de vida"
 	Facts: bim:como.registrar "S ou N (seção 5.1; RQ-5.01). Com produção de projeto, U-03 a U-07 são obrigatórios."
 	Facts: bim:bimbr.valor "Colocar o valor do projeto"
+	Facts: bim:descrição "U-13 Renovação e fim de vida"
 
 Individual: bim:IDS_BR_A2.U14
 	Types: bim:BIMBR.Código
@@ -5789,9 +5789,9 @@ Individual: bim:IDS_BR_A2.U14
 	Facts: bim:bimbr.código "A2.U14"
 	Facts: bim:bimbr.apêndice "Anexo A"
 	Facts: bim:bimbr.ficha.bloco "Bloco 2"
-	Facts: bim:descrição "U-14 Saúde e segurança"
 	Facts: bim:como.registrar "S ou N (seção 5.1; RQ-5.01). Com produção de projeto, U-03 a U-07 são obrigatórios."
 	Facts: bim:bimbr.valor "Colocar o valor do projeto"
+	Facts: bim:descrição "U-14 Saúde e segurança"
 
 Individual: bim:IDS_BR_A2.U15
 	Types: bim:BIMBR.Código
@@ -5801,9 +5801,9 @@ Individual: bim:IDS_BR_A2.U15
 	Facts: bim:bimbr.código "A2.U15"
 	Facts: bim:bimbr.apêndice "Anexo A"
 	Facts: bim:bimbr.ficha.bloco "Bloco 2"
-	Facts: bim:descrição "U-15 Visualização e comunicação"
 	Facts: bim:como.registrar "S ou N (seção 5.1; RQ-5.01). Com produção de projeto, U-03 a U-07 são obrigatórios."
 	Facts: bim:bimbr.valor "Colocar o valor do projeto"
+	Facts: bim:descrição "U-15 Visualização e comunicação"
 
 Individual: bim:IDS_BR_A2.TR
 	Types: bim:BIMBR.Código
@@ -5813,9 +5813,9 @@ Individual: bim:IDS_BR_A2.TR
 	Facts: bim:bimbr.código "A2.TR"
 	Facts: bim:bimbr.apêndice "Anexo A"
 	Facts: bim:bimbr.ficha.bloco "Bloco 2"
-	Facts: bim:descrição "Há transição para operação/manutenção ao fim do contrato?"
 	Facts: bim:como.registrar "S ativa o Apêndice I (RQ-7.08, RQ-12.07)."
 	Facts: bim:bimbr.valor "Colocar o valor do projeto"
+	Facts: bim:descrição "Há transição para operação/manutenção ao fim do contrato?"
 
 Individual: bim:IDS_BR_A2.01
 	Types: bim:BIMBR.Código
@@ -5825,9 +5825,9 @@ Individual: bim:IDS_BR_A2.01
 	Facts: bim:bimbr.código "A2.01"
 	Facts: bim:bimbr.apêndice "Anexo A"
 	Facts: bim:bimbr.ficha.bloco "Bloco 2"
-	Facts: bim:descrição "fases abrangidas"
 	Facts: bim:como.registrar "Preenchido automaticamente a partir dos seletores do bloco 2."
 	Facts: bim:bimbr.valor "Colocar o valor do projeto"
+	Facts: bim:descrição "fases abrangidas"
 
 Individual: bim:IDS_BR_A2.02
 	Types: bim:BIMBR.Código
@@ -5837,9 +5837,9 @@ Individual: bim:IDS_BR_A2.02
 	Facts: bim:bimbr.código "A2.02"
 	Facts: bim:bimbr.apêndice "Anexo A"
 	Facts: bim:bimbr.ficha.bloco "Bloco 2"
-	Facts: bim:descrição "OB-1 a OB-9"
 	Facts: bim:como.registrar "Preenchido automaticamente a partir dos seletores do bloco 2."
 	Facts: bim:bimbr.valor "Colocar o valor do projeto"
+	Facts: bim:descrição "OB-1 a OB-9"
 
 Individual: bim:IDS_BR_A2.03
 	Types: bim:BIMBR.Código
@@ -5849,9 +5849,9 @@ Individual: bim:IDS_BR_A2.03
 	Facts: bim:bimbr.código "A2.03"
 	Facts: bim:bimbr.apêndice "Anexo A"
 	Facts: bim:bimbr.ficha.bloco "Bloco 2"
-	Facts: bim:descrição "MD-1 a MD-4, se houver"
 	Facts: bim:como.registrar "Preenchido automaticamente a partir dos seletores do bloco 2."
 	Facts: bim:bimbr.valor "Colocar o valor do projeto"
+	Facts: bim:descrição "MD-1 a MD-4, se houver"
 
 Individual: bim:IDS_BR_A2.04
 	Types: bim:BIMBR.Código
@@ -5861,9 +5861,9 @@ Individual: bim:IDS_BR_A2.04
 	Facts: bim:bimbr.código "A2.04"
 	Facts: bim:bimbr.apêndice "Anexo A"
 	Facts: bim:bimbr.ficha.bloco "Bloco 2"
-	Facts: bim:descrição "regime do art. 46 da Lei nº 14.133/2021"
 	Facts: bim:como.registrar "Preenchido automaticamente a partir dos seletores do bloco 2."
 	Facts: bim:bimbr.valor "Colocar o valor do projeto"
+	Facts: bim:descrição "regime do art. 46 da Lei nº 14.133/2021"
 
 Individual: bim:IDS_BR_A2.05
 	Types: bim:BIMBR.Código
@@ -5873,9 +5873,9 @@ Individual: bim:IDS_BR_A2.05
 	Facts: bim:bimbr.código "A2.05"
 	Facts: bim:bimbr.apêndice "Anexo A"
 	Facts: bim:bimbr.ficha.bloco "Bloco 2"
-	Facts: bim:descrição "outras decisões do órgão, se houver"
 	Facts: bim:como.registrar "Lista do RQ-4.02 mais as do órgão; cada uma ligada a um marco do Apêndice D."
 	Facts: bim:bimbr.valor "Colocar o valor do projeto"
+	Facts: bim:descrição "outras decisões do órgão, se houver"
 
 Individual: bim:IDS_BR_A2.06
 	Types: bim:BIMBR.Código
@@ -5885,9 +5885,9 @@ Individual: bim:IDS_BR_A2.06
 	Facts: bim:bimbr.código "A2.06"
 	Facts: bim:bimbr.apêndice "Anexo A"
 	Facts: bim:bimbr.ficha.bloco "Bloco 2"
-	Facts: bim:descrição "precisão posicional e dimensional"
 	Facts: bim:como.registrar "Tolerância do levantamento, em centímetros, por tipo de elemento se necessário (por exemplo, ± 2 cm em elementos construídos; ± 5 cm em redes enterradas)."
 	Facts: bim:bimbr.valor "Colocar o valor do projeto"
+	Facts: bim:descrição "precisão posicional e dimensional"
 
 Individual: bim:IDS_BR_A2.07
 	Types: bim:BIMBR.Código
@@ -5897,9 +5897,9 @@ Individual: bim:IDS_BR_A2.07
 	Facts: bim:bimbr.código "A2.07"
 	Facts: bim:bimbr.apêndice "Anexo A"
 	Facts: bim:bimbr.ficha.bloco "Bloco 2"
-	Facts: bim:descrição "o que se levanta: envoltória, interiores, redes, terreno"
 	Facts: bim:como.registrar "O que entra no levantamento: envoltória, interiores, redes, terreno, ou combinação. O que não entra é declarado como não levantado."
 	Facts: bim:bimbr.valor "Colocar o valor do projeto"
+	Facts: bim:descrição "o que se levanta: envoltória, interiores, redes, terreno"
 
 Individual: bim:IDS_BR_A2.08
 	Types: bim:BIMBR.Código
@@ -5909,9 +5909,9 @@ Individual: bim:IDS_BR_A2.08
 	Facts: bim:bimbr.código "A2.08"
 	Facts: bim:bimbr.apêndice "Anexo A"
 	Facts: bim:bimbr.ficha.bloco "Bloco 2"
-	Facts: bim:descrição "topografia, varredura a laser, fotogrametria, cadastro"
 	Facts: bim:como.registrar "Métodos admitidos; mais de um pode ser indicado. Em branco, qualquer método que atinja a precisão declarada."
 	Facts: bim:bimbr.valor "Colocar o valor do projeto"
+	Facts: bim:descrição "topografia, varredura a laser, fotogrametria, cadastro"
 
 Individual: bim:IDS_BR_A2.09
 	Types: bim:BIMBR.Código
@@ -5921,8 +5921,8 @@ Individual: bim:IDS_BR_A2.09
 	Facts: bim:bimbr.código "A2.09"
 	Facts: bim:bimbr.apêndice "Anexo A"
 	Facts: bim:bimbr.ficha.bloco "Bloco 2"
-	Facts: bim:descrição "o que pode e o que não pode ser alterado na adaptação"
 	Facts: bim:bimbr.valor "Colocar o valor do projeto"
+	Facts: bim:descrição "o que pode e o que não pode ser alterado na adaptação"
 
 Individual: bim:IDS_BR_A2.10
 	Types: bim:BIMBR.Código
@@ -5932,8 +5932,8 @@ Individual: bim:IDS_BR_A2.10
 	Facts: bim:bimbr.código "A2.10"
 	Facts: bim:bimbr.apêndice "Anexo A"
 	Facts: bim:bimbr.ficha.bloco "Bloco 2"
-	Facts: bim:descrição "periodicidade ou evento de atualização"
 	Facts: bim:bimbr.valor "Colocar o valor do projeto"
+	Facts: bim:descrição "periodicidade ou evento de atualização"
 
 Individual: bim:IDS_BR_A2.11
 	Types: bim:BIMBR.Código
@@ -5943,8 +5943,8 @@ Individual: bim:IDS_BR_A2.11
 	Facts: bim:bimbr.código "A2.11"
 	Facts: bim:bimbr.apêndice "Anexo A"
 	Facts: bim:bimbr.ficha.bloco "Bloco 2"
-	Facts: bim:descrição "periodicidade da auditoria"
 	Facts: bim:bimbr.valor "Colocar o valor do projeto"
+	Facts: bim:descrição "periodicidade da auditoria"
 
 Individual: bim:IDS_BR_A2.12
 	Types: bim:BIMBR.Código
@@ -5954,8 +5954,8 @@ Individual: bim:IDS_BR_A2.12
 	Facts: bim:bimbr.código "A2.12"
 	Facts: bim:bimbr.apêndice "Anexo A"
 	Facts: bim:bimbr.ficha.bloco "Bloco 2"
-	Facts: bim:descrição "propriedade e valores, por exemplo: Existente, Demolir, Novo"
 	Facts: bim:bimbr.valor "Colocar o valor do projeto"
+	Facts: bim:descrição "propriedade e valores, por exemplo: Existente, Demolir, Novo"
 
 Individual: bim:IDS_BR_A2.13
 	Types: bim:BIMBR.Código
@@ -5965,8 +5965,8 @@ Individual: bim:IDS_BR_A2.13
 	Facts: bim:bimbr.código "A2.13"
 	Facts: bim:bimbr.apêndice "Anexo A"
 	Facts: bim:bimbr.ficha.bloco "Bloco 2"
-	Facts: bim:descrição "parte requerente, gerenciadora (OB-9) ou lote líder"
 	Facts: bim:bimbr.valor "Colocar o valor do projeto"
+	Facts: bim:descrição "parte requerente, gerenciadora (OB-9) ou lote líder"
 
 Individual: bim:IDS_BR_A2.14
 	Types: bim:BIMBR.Código
@@ -5976,9 +5976,9 @@ Individual: bim:IDS_BR_A2.14
 	Facts: bim:bimbr.código "A2.14"
 	Facts: bim:bimbr.apêndice "Anexo A"
 	Facts: bim:bimbr.ficha.bloco "Bloco 2"
-	Facts: bim:descrição "usos selecionados U-01 a U-15"
 	Facts: bim:como.registrar "Preenchido automaticamente a partir dos seletores do bloco 2."
 	Facts: bim:bimbr.valor "Colocar o valor do projeto"
+	Facts: bim:descrição "usos selecionados U-01 a U-15"
 
 Individual: bim:IDS_BR_A2.15
 	Types: bim:BIMBR.Código
@@ -5988,9 +5988,9 @@ Individual: bim:IDS_BR_A2.15
 	Facts: bim:bimbr.código "A2.15"
 	Facts: bim:bimbr.apêndice "Anexo A"
 	Facts: bim:bimbr.ficha.bloco "Bloco 2"
-	Facts: bim:descrição "usos adicionais do órgão, se houver"
 	Facts: bim:como.registrar "Seis itens obrigatórios por uso: nome, definição, fases, resultado, evidência, requisitos no Apêndice C."
 	Facts: bim:bimbr.valor "Colocar o valor do projeto"
+	Facts: bim:descrição "usos adicionais do órgão, se houver"
 
 Individual: bim:IDS_BR_A2.16
 	Types: bim:BIMBR.Código
@@ -6000,9 +6000,9 @@ Individual: bim:IDS_BR_A2.16
 	Facts: bim:bimbr.código "A2.16"
 	Facts: bim:bimbr.apêndice "Anexo A"
 	Facts: bim:bimbr.ficha.bloco "Bloco 2"
-	Facts: bim:descrição "marcos intermediários, se houver"
 	Facts: bim:como.registrar "Além do marco de aceite de cada fase, que é sempre exigido. Detalhar no Apêndice D."
 	Facts: bim:bimbr.valor "Colocar o valor do projeto"
+	Facts: bim:descrição "marcos intermediários, se houver"
 
 Individual: bim:IDS_BR_A2.17
 	Types: bim:BIMBR.Código
@@ -6012,9 +6012,9 @@ Individual: bim:IDS_BR_A2.17
 	Facts: bim:bimbr.código "A2.17"
 	Facts: bim:bimbr.apêndice "Anexo A"
 	Facts: bim:bimbr.ficha.bloco "Bloco 2"
-	Facts: bim:descrição "ampliações do órgão ao Apêndice C, se houver"
 	Facts: bim:como.registrar "Só ampliação; a tabela nacional mínima não pode ser reduzida."
 	Facts: bim:bimbr.valor "Colocar o valor do projeto"
+	Facts: bim:descrição "ampliações do órgão ao Apêndice C, se houver"
 
 Individual: bim:IDS_BR_A2.18
 	Types: bim:BIMBR.Código
@@ -6024,9 +6024,9 @@ Individual: bim:IDS_BR_A2.18
 	Facts: bim:bimbr.código "A2.18"
 	Facts: bim:bimbr.apêndice "Anexo A"
 	Facts: bim:bimbr.ficha.bloco "Bloco 2"
-	Facts: bim:descrição "parte requerente (padrão) ou parte fornecedora líder, com as condições de acesso e de entrega do acervo"
 	Facts: bim:como.registrar "Parte requerente por padrão."
 	Facts: bim:bimbr.valor "Colocar o valor do projeto"
+	Facts: bim:descrição "parte requerente (padrão) ou parte fornecedora líder, com as condições de acesso e de entrega do acervo"
 
 Individual: bim:IDS_BR_A2.19
 	Types: bim:BIMBR.Código
@@ -6036,9 +6036,9 @@ Individual: bim:IDS_BR_A2.19
 	Facts: bim:bimbr.código "A2.19"
 	Facts: bim:bimbr.apêndice "Anexo A"
 	Facts: bim:bimbr.ficha.bloco "Bloco 2"
-	Facts: bim:descrição "correspondência dos rótulos da plataforma; estações internas de verificação, se houver"
 	Facts: bim:como.registrar "Só quando a plataforma usar rótulos diferentes de E, C, P e A: indicar a correspondência. Estações internas de verificação, se houver, como subdivisões de Compartilhado."
 	Facts: bim:bimbr.valor "Colocar o valor do projeto"
+	Facts: bim:descrição "correspondência dos rótulos da plataforma; estações internas de verificação, se houver"
 
 Individual: bim:IDS_BR_A2.20
 	Types: bim:BIMBR.Código
@@ -6048,9 +6048,9 @@ Individual: bim:IDS_BR_A2.20
 	Facts: bim:bimbr.código "A2.20"
 	Facts: bim:bimbr.apêndice "Anexo A"
 	Facts: bim:bimbr.ficha.bloco "Bloco 2"
-	Facts: bim:descrição "regra de nomenclatura de arquivos: a mesma do A3.04"
 	Facts: bim:como.registrar "Preenchido automaticamente: igual ao A3.04 (RQ-6.08). Complementar aos metadados."
 	Facts: bim:bimbr.valor "Colocar o valor do projeto"
+	Facts: bim:descrição "regra de nomenclatura de arquivos: a mesma do A3.04"
 
 Individual: bim:IDS_BR_A2.21
 	Types: bim:BIMBR.Código
@@ -6060,9 +6060,9 @@ Individual: bim:IDS_BR_A2.21
 	Facts: bim:bimbr.código "A2.21"
 	Facts: bim:bimbr.apêndice "Anexo A"
 	Facts: bim:bimbr.ficha.bloco "Bloco 2"
-	Facts: bim:descrição "periodicidade"
 	Facts: bim:como.registrar "Periodicidade da cópia de segurança do acervo, compatível com o ritmo de entregas (por exemplo, diária ou semanal)."
 	Facts: bim:bimbr.valor "Colocar o valor do projeto"
+	Facts: bim:descrição "periodicidade"
 
 Individual: bim:IDS_BR_A2.22
 	Types: bim:BIMBR.Código
@@ -6072,9 +6072,9 @@ Individual: bim:IDS_BR_A2.22
 	Facts: bim:bimbr.código "A2.22"
 	Facts: bim:bimbr.apêndice "Anexo A"
 	Facts: bim:bimbr.ficha.bloco "Bloco 2"
-	Facts: bim:descrição "localização da hospedagem dos dados e regime de transferência internacional, conforme a Lei nº 13.709/2018"
 	Facts: bim:como.registrar "Onde os dados ficam hospedados (país) e se há transferência internacional, conforme a Lei nº 13.709/2018."
 	Facts: bim:bimbr.valor "Colocar o valor do projeto"
+	Facts: bim:descrição "localização da hospedagem dos dados e regime de transferência internacional, conforme a Lei nº 13.709/2018"
 
 Individual: bim:IDS_BR_A2.23
 	Types: bim:BIMBR.Código
@@ -6084,9 +6084,9 @@ Individual: bim:IDS_BR_A2.23
 	Facts: bim:bimbr.código "A2.23"
 	Facts: bim:bimbr.apêndice "Anexo A"
 	Facts: bim:bimbr.ficha.bloco "Bloco 2"
-	Facts: bim:descrição "BEP pré-contratual exigido na proposta: sim / não"
 	Facts: bim:como.registrar "Sim ou não. Se sim, dizer se é pontuado, nos limites da Lei nº 14.133/2021."
 	Facts: bim:bimbr.valor "Colocar o valor do projeto"
+	Facts: bim:descrição "BEP pré-contratual exigido na proposta: sim / não"
 
 Individual: bim:IDS_BR_A2.24
 	Types: bim:BIMBR.Código
@@ -6096,9 +6096,9 @@ Individual: bim:IDS_BR_A2.24
 	Facts: bim:bimbr.código "A2.24"
 	Facts: bim:bimbr.apêndice "Anexo A"
 	Facts: bim:bimbr.ficha.bloco "Bloco 2"
-	Facts: bim:descrição "prazo de entrega do BEP"
 	Facts: bim:como.registrar "Fixado no TR; após a reunião de partida e antes da primeira entrega. [No TR]"
 	Facts: bim:bimbr.valor "Colocar o valor do projeto"
+	Facts: bim:descrição "prazo de entrega do BEP"
 
 Individual: bim:IDS_BR_A2.25
 	Types: bim:BIMBR.Código
@@ -6108,9 +6108,9 @@ Individual: bim:IDS_BR_A2.25
 	Facts: bim:bimbr.código "A2.25"
 	Facts: bim:bimbr.apêndice "Anexo A"
 	Facts: bim:bimbr.ficha.bloco "Bloco 2"
-	Facts: bim:descrição "treinamento da equipe do órgão: não exigido / exigido, com carga mínima"
 	Facts: bim:como.registrar "Exigido automaticamente se o CDE for da fornecedora; caso contrário, o órgão decide.  [No TR ou no BEP]"
 	Facts: bim:bimbr.valor "Colocar o valor do projeto"
+	Facts: bim:descrição "treinamento da equipe do órgão: não exigido / exigido, com carga mínima"
 
 Individual: bim:IDS_BR_A2.26
 	Types: bim:BIMBR.Código
@@ -6120,9 +6120,9 @@ Individual: bim:IDS_BR_A2.26
 	Facts: bim:bimbr.código "A2.26"
 	Facts: bim:bimbr.apêndice "Anexo A"
 	Facts: bim:bimbr.ficha.bloco "Bloco 2"
-	Facts: bim:descrição "prazo de verificação, em dias úteis"
 	Facts: bim:como.registrar "Prazo da parte requerente para verificar cada entrega, em dias úteis. Compatibilizar com o cronograma do TR."
 	Facts: bim:bimbr.valor "Colocar o valor do projeto"
+	Facts: bim:descrição "prazo de verificação, em dias úteis"
 
 Individual: bim:IDS_BR_A2.27
 	Types: bim:BIMBR.Código
@@ -6132,9 +6132,9 @@ Individual: bim:IDS_BR_A2.27
 	Facts: bim:bimbr.código "A2.27"
 	Facts: bim:bimbr.apêndice "Anexo A"
 	Facts: bim:bimbr.ficha.bloco "Bloco 2"
-	Facts: bim:descrição "prazo de reapresentação, em dias úteis"
 	Facts: bim:como.registrar "Prazo da parte fornecedora líder para reapresentar uma entrega devolvida, em dias úteis."
 	Facts: bim:bimbr.valor "Colocar o valor do projeto"
+	Facts: bim:descrição "prazo de reapresentação, em dias úteis"
 
 Individual: bim:IDS_BR_A2.28
 	Types: bim:BIMBR.Código
@@ -6144,9 +6144,9 @@ Individual: bim:IDS_BR_A2.28
 	Facts: bim:bimbr.código "A2.28"
 	Facts: bim:bimbr.apêndice "Anexo A"
 	Facts: bim:bimbr.ficha.bloco "Bloco 2"
-	Facts: bim:descrição "número máximo de reapresentações"
 	Facts: bim:como.registrar "Número máximo de reapresentações da mesma entrega antes de configurar inexecução parcial."
 	Facts: bim:bimbr.valor "Colocar o valor do projeto"
+	Facts: bim:descrição "número máximo de reapresentações"
 
 Individual: bim:IDS_BR_A2.29
 	Types: bim:BIMBR.Código
@@ -6156,9 +6156,9 @@ Individual: bim:IDS_BR_A2.29
 	Facts: bim:bimbr.código "A2.29"
 	Facts: bim:bimbr.apêndice "Anexo A"
 	Facts: bim:bimbr.ficha.bloco "Bloco 2"
-	Facts: bim:descrição "modelo de registro de decisão"
 	Facts: bim:como.registrar "Modelo do órgão ou o modelo nacional (Apêndice J)."
 	Facts: bim:bimbr.valor "Colocar o valor do projeto"
+	Facts: bim:descrição "modelo de registro de decisão"
 
 Individual: bim:IDS_BR_A2.30
 	Types: bim:BIMBR.Código
@@ -6168,9 +6168,9 @@ Individual: bim:IDS_BR_A2.30
 	Facts: bim:bimbr.código "A2.30"
 	Facts: bim:bimbr.apêndice "Anexo A"
 	Facts: bim:bimbr.ficha.bloco "Bloco 2"
-	Facts: bim:descrição "marco de atualização do como construído"
 	Facts: bim:como.registrar "Marco em que o como construído é atualizado durante a execução; sugestão: a cada medição.  [Antes do edital (obra)]"
 	Facts: bim:bimbr.valor "Colocar o valor do projeto"
+	Facts: bim:descrição "marco de atualização do como construído"
 
 Individual: bim:IDS_BR_A2.31
 	Types: bim:BIMBR.Código
@@ -6180,9 +6180,9 @@ Individual: bim:IDS_BR_A2.31
 	Facts: bim:bimbr.código "A2.31"
 	Facts: bim:bimbr.apêndice "Anexo A"
 	Facts: bim:bimbr.ficha.bloco "Bloco 2"
-	Facts: bim:descrição "prazo de guarda, conforme tabela de temporalidade do órgão"
 	Facts: bim:como.registrar "Prazo de guarda dos modelos e registros conforme a tabela de temporalidade do órgão."
 	Facts: bim:bimbr.valor "Colocar o valor do projeto"
+	Facts: bim:descrição "prazo de guarda, conforme tabela de temporalidade do órgão"
 
 Individual: bim:IDS_BR_A3.01
 	Types: bim:BIMBR.Código
@@ -6192,9 +6192,9 @@ Individual: bim:IDS_BR_A3.01
 	Facts: bim:bimbr.código "A3.01"
 	Facts: bim:bimbr.apêndice "Anexo A"
 	Facts: bim:bimbr.ficha.bloco "Bloco 3"
-	Facts: bim:descrição "esquema IFC (hoje IFC4 ou IFC4X3_ADD2)"
 	Facts: bim:como.registrar "Esquema vigente na data do edital (hoje IFC4 ou IFC4X3_ADD2); mudança entre marcos só pelo próprio RQ-6.01."
 	Facts: bim:bimbr.valor "Colocar o valor do projeto"
+	Facts: bim:descrição "esquema IFC (hoje IFC4 ou IFC4X3_ADD2)"
 
 Individual: bim:IDS_BR_A3.02
 	Types: bim:BIMBR.Código
@@ -6204,9 +6204,9 @@ Individual: bim:IDS_BR_A3.02
 	Facts: bim:bimbr.código "A3.02"
 	Facts: bim:bimbr.apêndice "Anexo A"
 	Facts: bim:bimbr.ficha.bloco "Bloco 3"
-	Facts: bim:descrição "disciplinas e sistemas da contratação"
 	Facts: bim:como.registrar "Lista fechada; cada item gera um contêiner IFC."
 	Facts: bim:bimbr.valor "Colocar o valor do projeto"
+	Facts: bim:descrição "disciplinas e sistemas da contratação"
 
 Individual: bim:IDS_BR_A3.03
 	Types: bim:BIMBR.Código
@@ -6216,9 +6216,9 @@ Individual: bim:IDS_BR_A3.03
 	Facts: bim:bimbr.código "A3.03"
 	Facts: bim:bimbr.apêndice "Anexo A"
 	Facts: bim:bimbr.ficha.bloco "Bloco 3"
-	Facts: bim:descrição "código"
 	Facts: bim:como.registrar "Código do empreendimento, gravado em IfcProject.Name. Sem código próprio do órgão, é o número do contrato ou, na falta dele, o do processo."
 	Facts: bim:bimbr.valor "Colocar o valor do projeto"
+	Facts: bim:descrição "código"
 
 Individual: bim:IDS_BR_A3.04
 	Types: bim:BIMBR.Código
@@ -6228,9 +6228,9 @@ Individual: bim:IDS_BR_A3.04
 	Facts: bim:bimbr.código "A3.04"
 	Facts: bim:bimbr.apêndice "Anexo A"
 	Facts: bim:bimbr.ficha.bloco "Bloco 3"
-	Facts: bim:descrição "regra de nomenclatura do órgão ou 'conforme BEP'"
 	Facts: bim:como.registrar "Regra do órgão ou 'conforme BEP'."
 	Facts: bim:bimbr.valor "Colocar o valor do projeto"
+	Facts: bim:descrição "regra de nomenclatura do órgão ou 'conforme BEP'"
 
 Individual: bim:IDS_BR_A3.05
 	Types: bim:BIMBR.Código
@@ -6240,9 +6240,9 @@ Individual: bim:IDS_BR_A3.05
 	Facts: bim:bimbr.código "A3.05"
 	Facts: bim:bimbr.apêndice "Anexo A"
 	Facts: bim:bimbr.ficha.bloco "Bloco 3"
-	Facts: bim:descrição "convenção de nomes de pavimento"
 	Facts: bim:como.registrar "Por exemplo: '00 Térreo', '01 Pavimento 1', '-01 Subsolo'."
 	Facts: bim:bimbr.valor "Colocar o valor do projeto"
+	Facts: bim:descrição "convenção de nomes de pavimento"
 
 Individual: bim:IDS_BR_A3.06
 	Types: bim:BIMBR.Código
@@ -6252,9 +6252,9 @@ Individual: bim:IDS_BR_A3.06
 	Facts: bim:bimbr.código "A3.06"
 	Facts: bim:bimbr.apêndice "Anexo A"
 	Facts: bim:bimbr.ficha.bloco "Bloco 3"
-	Facts: bim:descrição "nome da propriedade de catálogo do órgão; sugestão CodigoAmbiente"
 	Facts: bim:como.registrar "Só quando o órgão já mantém o código do tipo de ambiente como propriedade; caso contrário, em branco e o código vai em ObjectType."
 	Facts: bim:bimbr.valor "Colocar o valor do projeto"
+	Facts: bim:descrição "nome da propriedade de catálogo do órgão; sugestão CodigoAmbiente"
 
 Individual: bim:IDS_BR_A3.07
 	Types: bim:BIMBR.Código
@@ -6264,9 +6264,9 @@ Individual: bim:IDS_BR_A3.07
 	Facts: bim:bimbr.código "A3.07"
 	Facts: bim:bimbr.apêndice "Anexo A"
 	Facts: bim:bimbr.ficha.bloco "Bloco 3"
-	Facts: bim:descrição "programa de necessidades e seu catálogo de ambientes"
 	Facts: bim:como.registrar "Programa de necessidades anexo ao TR e o catálogo de tipos de ambiente. Vários ambientes podem ter o mesmo código de catálogo; o Name é único por ambiente."
 	Facts: bim:bimbr.valor "Colocar o valor do projeto"
+	Facts: bim:descrição "programa de necessidades e seu catálogo de ambientes"
 
 Individual: bim:IDS_BR_A3.08
 	Types: bim:BIMBR.Código
@@ -6276,9 +6276,9 @@ Individual: bim:IDS_BR_A3.08
 	Facts: bim:bimbr.código "A3.08"
 	Facts: bim:bimbr.apêndice "Anexo A"
 	Facts: bim:bimbr.ficha.bloco "Bloco 3"
-	Facts: bim:descrição "sistema de classificação adotado: nome e edição ou versão"
 	Facts: bim:como.registrar "Nome do sistema de classificação da informação da construção e edição ou versão adotada. A correspondência IFC → classes é fornecida no Apêndice C (aba de correspondência) ou no Apêndice H."
 	Facts: bim:bimbr.valor "Colocar o valor do projeto"
+	Facts: bim:descrição "sistema de classificação adotado: nome e edição ou versão"
 
 Individual: bim:IDS_BR_A3.09
 	Types: bim:BIMBR.Código
@@ -6288,9 +6288,9 @@ Individual: bim:IDS_BR_A3.09
 	Facts: bim:bimbr.código "A3.09"
 	Facts: bim:bimbr.apêndice "Anexo A"
 	Facts: bim:bimbr.ficha.bloco "Bloco 3"
-	Facts: bim:descrição "nome do conjunto de propriedades da contratação, por exemplo SIGLA_Contratacao"
 	Facts: bim:como.registrar "Nome do conjunto de propriedades da contratação, por exemplo SIGLA_Contratacao. Ativo apenas com uso de quantitativos, orçamento, planejamento ou medição."
 	Facts: bim:bimbr.valor "Colocar o valor do projeto"
+	Facts: bim:descrição "nome do conjunto de propriedades da contratação, por exemplo SIGLA_Contratacao"
 
 Individual: bim:IDS_BR_A3.10
 	Types: bim:BIMBR.Código
@@ -6300,9 +6300,9 @@ Individual: bim:IDS_BR_A3.10
 	Facts: bim:bimbr.código "A3.10"
 	Facts: bim:bimbr.apêndice "Anexo A"
 	Facts: bim:bimbr.ficha.bloco "Bloco 3"
-	Facts: bim:descrição "referência da EAP"
 	Facts: bim:como.registrar "Referência da EAP: 'Apêndice F' ou o documento do órgão que a define."
 	Facts: bim:bimbr.valor "Colocar o valor do projeto"
+	Facts: bim:descrição "referência da EAP"
 
 Individual: bim:IDS_BR_A3.11
 	Types: bim:BIMBR.Código
@@ -6312,9 +6312,9 @@ Individual: bim:IDS_BR_A3.11
 	Facts: bim:bimbr.código "A3.11"
 	Facts: bim:bimbr.apêndice "Anexo A"
 	Facts: bim:bimbr.ficha.bloco "Bloco 3"
-	Facts: bim:descrição "metro ou milímetro"
 	Facts: bim:como.registrar "Unidade de comprimento dos modelos: metro ou milímetro, a mesma em todos os contêineres."
 	Facts: bim:bimbr.valor "Colocar o valor do projeto"
+	Facts: bim:descrição "metro ou milímetro"
 
 Individual: bim:IDS_BR_A3.12
 	Types: bim:BIMBR.Código
@@ -6324,9 +6324,9 @@ Individual: bim:IDS_BR_A3.12
 	Facts: bim:bimbr.código "A3.12"
 	Facts: bim:bimbr.apêndice "Anexo A"
 	Facts: bim:bimbr.ficha.bloco "Bloco 3"
-	Facts: bim:descrição "fase"
 	Facts: bim:como.registrar "Fase em que a origem comum de projeto é fixada; em geral a primeira fase abrangida."
 	Facts: bim:bimbr.valor "Colocar o valor do projeto"
+	Facts: bim:descrição "fase"
 
 Individual: bim:IDS_BR_A3.13
 	Types: bim:BIMBR.Código
@@ -6336,9 +6336,9 @@ Individual: bim:IDS_BR_A3.13
 	Facts: bim:bimbr.código "A3.13"
 	Facts: bim:bimbr.apêndice "Anexo A"
 	Facts: bim:bimbr.ficha.bloco "Bloco 3"
-	Facts: bim:descrição "código EPSG da zona UTM"
 	Facts: bim:como.registrar "Código EPSG da zona UTM do empreendimento em SIRGAS 2000 (por exemplo, 31982 para a zona 22S)."
 	Facts: bim:bimbr.valor "Colocar o valor do projeto"
+	Facts: bim:descrição "código EPSG da zona UTM"
 
 Individual: bim:IDS_BR_A3.14
 	Types: bim:BIMBR.Código
@@ -6348,9 +6348,9 @@ Individual: bim:IDS_BR_A3.14
 	Facts: bim:bimbr.código "A3.14"
 	Facts: bim:bimbr.apêndice "Anexo A"
 	Facts: bim:bimbr.ficha.bloco "Bloco 3"
-	Facts: bim:descrição "estrutura do primeiro nível da EAP (referência orientativa: grupos B.2 a B.10 do Anexo B da ABNT NBR 12721)"
 	Facts: bim:como.registrar 0
 	Facts: bim:bimbr.valor "Colocar o valor do projeto"
+	Facts: bim:descrição "estrutura do primeiro nível da EAP (referência orientativa: grupos B.2 a B.10 do Anexo B da ABNT NBR 12721)"
 
 Individual: bim:IDS_BR_A3.15
 	Types: bim:BIMBR.Código
@@ -6360,9 +6360,9 @@ Individual: bim:IDS_BR_A3.15
 	Facts: bim:bimbr.código "A3.15"
 	Facts: bim:bimbr.apêndice "Anexo A"
 	Facts: bim:bimbr.ficha.bloco "Bloco 3"
-	Facts: bim:descrição "estrutura do código, por exemplo GG.PP.pp"
 	Facts: bim:como.registrar "Estrutura do código, por exemplo GG.PP.pp; o primeiro nível é o declarado no RQ-10.01."
 	Facts: bim:bimbr.valor "Colocar o valor do projeto"
+	Facts: bim:descrição "estrutura do código, por exemplo GG.PP.pp"
 
 Individual: bim:IDS_BR_A3.16
 	Types: bim:BIMBR.Código
@@ -6372,9 +6372,9 @@ Individual: bim:IDS_BR_A3.16
 	Facts: bim:bimbr.código "A3.16"
 	Facts: bim:bimbr.apêndice "Anexo A"
 	Facts: bim:bimbr.ficha.bloco "Bloco 3"
-	Facts: bim:descrição "fase a partir da qual os quantitativos do modelo são a referência"
 	Facts: bim:como.registrar "Em geral, projeto executivo."
 	Facts: bim:bimbr.valor "Colocar o valor do projeto"
+	Facts: bim:descrição "fase a partir da qual os quantitativos do modelo são a referência"
 
 Individual: bim:IDS_BR_A3.17
 	Types: bim:BIMBR.Código
@@ -6384,9 +6384,9 @@ Individual: bim:IDS_BR_A3.17
 	Facts: bim:bimbr.código "A3.17"
 	Facts: bim:bimbr.apêndice "Anexo A"
 	Facts: bim:bimbr.ficha.bloco "Bloco 3"
-	Facts: bim:descrição "sistema de referência de custo e data-base"
 	Facts: bim:como.registrar "Sistema de custos de referência (SINAPI, SICRO ou sistema do ente) e mês e ano de referência dos preços. Com recursos da União, o sistema segue o Decreto nº 7.983/2013."
 	Facts: bim:bimbr.valor "Colocar o valor do projeto"
+	Facts: bim:descrição "sistema de referência de custo e data-base"
 
 Individual: bim:IDS_BR_A3.18
 	Types: bim:BIMBR.Código
@@ -6396,9 +6396,9 @@ Individual: bim:IDS_BR_A3.18
 	Facts: bim:bimbr.código "A3.18"
 	Facts: bim:bimbr.apêndice "Anexo A"
 	Facts: bim:bimbr.ficha.bloco "Bloco 3"
-	Facts: bim:descrição "lista, por exemplo: NaoIniciado, EmExecucao, Concluido, Removido"
 	Facts: bim:como.registrar "Lista fechada dos valores de StatusExecucao; sugestão: NaoIniciado, EmExecucao, Concluido, Removido."
 	Facts: bim:bimbr.valor "Colocar o valor do projeto"
+	Facts: bim:descrição "lista, por exemplo: NaoIniciado, EmExecucao, Concluido, Removido"
 
 Individual: bim:IDS_BR_A3.19
 	Types: bim:BIMBR.Código
@@ -6408,9 +6408,9 @@ Individual: bim:IDS_BR_A3.19
 	Facts: bim:bimbr.código "A3.19"
 	Facts: bim:bimbr.apêndice "Anexo A"
 	Facts: bim:bimbr.ficha.bloco "Bloco 3"
-	Facts: bim:descrição "periodicidade ou marco de atualização"
 	Facts: bim:como.registrar "Quando a parte fornecedora líder atualiza StatusExecucao e DataConclusao; sugestão: a cada medição."
 	Facts: bim:bimbr.valor "Colocar o valor do projeto"
+	Facts: bim:descrição "periodicidade ou marco de atualização"
 
 Individual: bim:IDS_BR_A3.20
 	Types: bim:BIMBR.Código
@@ -6420,9 +6420,9 @@ Individual: bim:IDS_BR_A3.20
 	Facts: bim:bimbr.código "A3.20"
 	Facts: bim:bimbr.apêndice "Anexo A"
 	Facts: bim:bimbr.ficha.bloco "Bloco 3"
-	Facts: bim:descrição "trilha de medição: quantidade por pacote (preço unitário) ou eventos de pagamento (demais regimes)"
 	Facts: bim:como.registrar "Decorre do regime: preço unitário → quantidade por pacote; demais regimes → tabela de eventos de pagamento (art. 46, § 9º). Detalhe no Apêndice F."
 	Facts: bim:bimbr.valor "Colocar o valor do projeto"
+	Facts: bim:descrição "trilha de medição: quantidade por pacote (preço unitário) ou eventos de pagamento (demais regimes)"
 
 Individual: bim:IDS_BR_A3.21
 	Types: bim:BIMBR.Código
@@ -6432,9 +6432,9 @@ Individual: bim:IDS_BR_A3.21
 	Facts: bim:bimbr.código "A3.21"
 	Facts: bim:bimbr.apêndice "Anexo A"
 	Facts: bim:bimbr.ficha.bloco "Bloco 3"
-	Facts: bim:descrição "registros de campo digitais admitidos: fotografias, imagens 360°, vídeo, ortomosaico, nuvem de pontos"
 	Facts: bim:como.registrar "Lista dos tipos de registro de campo admitidos como evidência complementar (fotografia, 360°, vídeo, ortomosaico, nuvem de pontos) ou 'não admitidos'. Não substituem o StatusExecucao nem o fiscal."
 	Facts: bim:bimbr.valor "Colocar o valor do projeto"
+	Facts: bim:descrição "registros de campo digitais admitidos: fotografias, imagens 360°, vídeo, ortomosaico, nuvem de pontos"
 
 Individual: bim:IDS_BR_A3.22
 	Types: bim:BIMBR.Código
@@ -6444,9 +6444,9 @@ Individual: bim:IDS_BR_A3.22
 	Facts: bim:bimbr.código "A3.22"
 	Facts: bim:bimbr.apêndice "Anexo A"
 	Facts: bim:bimbr.ficha.bloco "Bloco 3"
-	Facts: bim:descrição "IDS aplicável"
 	Facts: bim:como.registrar "Em branco se for o IDS nacional do esquema declarado; preencher só se o órgão usar IDS próprio ampliado."
 	Facts: bim:bimbr.valor "Colocar o valor do projeto"
+	Facts: bim:descrição "IDS aplicável"
 
 Individual: bim:IDS_BR_A3.23
 	Types: bim:BIMBR.Código
@@ -6456,9 +6456,9 @@ Individual: bim:IDS_BR_A3.23
 	Facts: bim:bimbr.código "A3.23"
 	Facts: bim:bimbr.apêndice "Anexo A"
 	Facts: bim:bimbr.ficha.bloco "Bloco 3"
-	Facts: bim:descrição "tolerâncias de interferência e posição"
 	Facts: bim:como.registrar "Tolerâncias por par de disciplinas; o detalhe vai na matriz de verificação (Apêndice G)."
 	Facts: bim:bimbr.valor "Colocar o valor do projeto"
+	Facts: bim:descrição "tolerâncias de interferência e posição"
 
 Individual: bim:IDS_BR_A4.01
 	Types: bim:BIMBR.Código
@@ -6468,9 +6468,9 @@ Individual: bim:IDS_BR_A4.01
 	Facts: bim:bimbr.código "A4.01"
 	Facts: bim:bimbr.apêndice "Anexo A"
 	Facts: bim:bimbr.ficha.bloco "Bloco 4"
-	Facts: bim:descrição "condições do financiador: CDE, IDS e pontos de decisão em que atua"
 	Facts: bim:como.registrar "Só com o modificador MD-3 (transferência de recursos da União ou de outro ente). Indicar o CDE do financiador, o IDS que ele executa e em que marcos atua."
 	Facts: bim:bimbr.valor "Colocar o valor do projeto"
+	Facts: bim:descrição "condições do financiador: CDE, IDS e pontos de decisão em que atua"
 
 Individual: bim:IDS_BR_Fase
 	Types: bim:BIMBR.Fase
@@ -6499,7 +6499,7 @@ Individual: bim:IDS_BR_UsoBIM
 Individual: bim:IDS_BR_RQ-1.01
 	Types: bim:BIMBR.Requer
 	Facts: bim:é.pertencente.a bim:IDS_BR_Requisitos
-	Facts: bim:é.quando.aplica bim:IDS_BR_Aplica_Sempre-A
+	Facts: bim:é.quando.aplica bim:Aplica_Sempre-A
 	Facts: bim:bimbr.código "RQ-1.01"
 	Facts: bim:bimbr.natureza "P"
 	Facts: bim:bimbr.responsável "[ PR ]"
@@ -6510,7 +6510,7 @@ Individual: bim:IDS_BR_RQ-1.01
 Individual: bim:IDS_BR_RQ-1.02
 	Types: bim:BIMBR.Requer
 	Facts: bim:é.pertencente.a bim:IDS_BR_Requisitos
-	Facts: bim:é.quando.aplica bim:IDS_BR_Aplica_Sempre-A
+	Facts: bim:é.quando.aplica bim:Aplica_Sempre-A
 	Facts: bim:bimbr.código "RQ-1.02"
 	Facts: bim:bimbr.natureza "P"
 	Facts: bim:bimbr.responsável "[ PR ]"
@@ -6521,7 +6521,7 @@ Individual: bim:IDS_BR_RQ-1.02
 Individual: bim:IDS_BR_RQ-1.03
 	Types: bim:BIMBR.Requer
 	Facts: bim:é.pertencente.a bim:IDS_BR_Requisitos
-	Facts: bim:é.quando.aplica bim:IDS_BR_Aplica_Sempre
+	Facts: bim:é.quando.aplica bim:Aplica_Sempre
 	Facts: bim:bimbr.código "RQ-1.03"
 	Facts: bim:bimbr.natureza "F"
 	Facts: bim:bimbr.responsável "[ PR ]"
@@ -6533,7 +6533,7 @@ Individual: bim:IDS_BR_RQ-1.03
 Individual: bim:IDS_BR_RQ-1.04
 	Types: bim:BIMBR.Requer
 	Facts: bim:é.pertencente.a bim:IDS_BR_Requisitos
-	Facts: bim:é.quando.aplica bim:IDS_BR_Aplica_Sempre
+	Facts: bim:é.quando.aplica bim:Aplica_Sempre
 	Facts: bim:bimbr.código "RQ-1.04"
 	Facts: bim:bimbr.natureza "F"
 	Facts: bim:bimbr.responsável "[ PFL ]"
@@ -6545,7 +6545,7 @@ Individual: bim:IDS_BR_RQ-1.04
 Individual: bim:IDS_BR_RQ-1.05
 	Types: bim:BIMBR.Requer
 	Facts: bim:é.pertencente.a bim:IDS_BR_Requisitos
-	Facts: bim:é.quando.aplica bim:IDS_BR_Aplica_MD3-T
+	Facts: bim:é.quando.aplica bim:Aplica_MD3-T
 	Facts: bim:bimbr.código "RQ-1.05"
 	Facts: bim:bimbr.natureza "C"
 	Facts: bim:bimbr.responsável "[ PR : GP ]"
@@ -6557,7 +6557,7 @@ Individual: bim:IDS_BR_RQ-1.05
 Individual: bim:IDS_BR_RQ-10.01
 	Types: bim:BIMBR.Requer
 	Facts: bim:é.pertencente.a bim:IDS_BR_Requisitos
-	Facts: bim:é.quando.aplica bim:IDS_BR_Aplica_U_06-08-09-10
+	Facts: bim:é.quando.aplica bim:Aplica_U_06-08-09-10
 	Facts: bim:bimbr.código "RQ-10.01"
 	Facts: bim:bimbr.natureza "C"
 	Facts: bim:bimbr.responsável "[ PR ]"
@@ -6569,7 +6569,7 @@ Individual: bim:IDS_BR_RQ-10.01
 Individual: bim:IDS_BR_RQ-10.02
 	Types: bim:BIMBR.Requer
 	Facts: bim:é.pertencente.a bim:IDS_BR_Requisitos
-	Facts: bim:é.quando.aplica bim:IDS_BR_Aplica_U_06-08-09-10
+	Facts: bim:é.quando.aplica bim:Aplica_U_06-08-09-10
 	Facts: bim:bimbr.código "RQ-10.02"
 	Facts: bim:bimbr.natureza "C"
 	Facts: bim:bimbr.responsável "[ PR ]"
@@ -6581,7 +6581,7 @@ Individual: bim:IDS_BR_RQ-10.02
 Individual: bim:IDS_BR_RQ-10.03
 	Types: bim:BIMBR.Requer
 	Facts: bim:é.pertencente.a bim:IDS_BR_Requisitos
-	Facts: bim:é.quando.aplica bim:IDS_BR_Aplica_U_06-08-09-10
+	Facts: bim:é.quando.aplica bim:Aplica_U_06-08-09-10
 	Facts: bim:bimbr.código "RQ-10.03"
 	Facts: bim:bimbr.natureza "C"
 	Facts: bim:bimbr.responsável "[ PR : PFL ]"
@@ -6593,7 +6593,7 @@ Individual: bim:IDS_BR_RQ-10.03
 Individual: bim:IDS_BR_RQ-10.04
 	Types: bim:BIMBR.Requer
 	Facts: bim:é.pertencente.a bim:IDS_BR_Requisitos
-	Facts: bim:é.quando.aplica bim:IDS_BR_Aplica_U_06-F
+	Facts: bim:é.quando.aplica bim:Aplica_U_06-F
 	Facts: bim:bimbr.código "RQ-10.04"
 	Facts: bim:bimbr.natureza "C"
 	Facts: bim:bimbr.responsável "[ PFL ]"
@@ -6605,7 +6605,7 @@ Individual: bim:IDS_BR_RQ-10.04
 Individual: bim:IDS_BR_RQ-10.05
 	Types: bim:BIMBR.Requer
 	Facts: bim:é.pertencente.a bim:IDS_BR_Requisitos
-	Facts: bim:é.quando.aplica bim:IDS_BR_Aplica_U_06
+	Facts: bim:é.quando.aplica bim:Aplica_U_06
 	Facts: bim:bimbr.código "RQ-10.05"
 	Facts: bim:bimbr.natureza "C"
 	Facts: bim:bimbr.responsável "[ PR : PFL ]"
@@ -6617,7 +6617,7 @@ Individual: bim:IDS_BR_RQ-10.05
 Individual: bim:IDS_BR_RQ-10.06
 	Types: bim:BIMBR.Requer
 	Facts: bim:é.pertencente.a bim:IDS_BR_Requisitos
-	Facts: bim:é.quando.aplica bim:IDS_BR_Aplica_U_06
+	Facts: bim:é.quando.aplica bim:Aplica_U_06
 	Facts: bim:bimbr.código "RQ-10.06"
 	Facts: bim:bimbr.natureza "C"
 	Facts: bim:bimbr.responsável "[ PR : PFL ]"
@@ -6629,7 +6629,7 @@ Individual: bim:IDS_BR_RQ-10.06
 Individual: bim:IDS_BR_RQ-10.07
 	Types: bim:BIMBR.Requer
 	Facts: bim:é.pertencente.a bim:IDS_BR_Requisitos
-	Facts: bim:é.quando.aplica bim:IDS_BR_Aplica_U_06
+	Facts: bim:é.quando.aplica bim:Aplica_U_06
 	Facts: bim:bimbr.código "RQ-10.07"
 	Facts: bim:bimbr.natureza "C"
 	Facts: bim:bimbr.responsável "[ PFL ]"
@@ -6641,7 +6641,7 @@ Individual: bim:IDS_BR_RQ-10.07
 Individual: bim:IDS_BR_RQ-10.08
 	Types: bim:BIMBR.Requer
 	Facts: bim:é.pertencente.a bim:IDS_BR_Requisitos
-	Facts: bim:é.quando.aplica bim:IDS_BR_Aplica_U_06
+	Facts: bim:é.quando.aplica bim:Aplica_U_06
 	Facts: bim:bimbr.código "RQ-10.08"
 	Facts: bim:bimbr.natureza "C"
 	Facts: bim:bimbr.responsável "[ PFL ]"
@@ -6653,7 +6653,7 @@ Individual: bim:IDS_BR_RQ-10.08
 Individual: bim:IDS_BR_RQ-10.09
 	Types: bim:BIMBR.Requer
 	Facts: bim:é.pertencente.a bim:IDS_BR_Requisitos
-	Facts: bim:é.quando.aplica bim:IDS_BR_Aplica_U_08
+	Facts: bim:é.quando.aplica bim:Aplica_U_08
 	Facts: bim:bimbr.código "RQ-10.09"
 	Facts: bim:bimbr.natureza "C"
 	Facts: bim:bimbr.responsável "[ PR : PFL ]"
@@ -6665,7 +6665,7 @@ Individual: bim:IDS_BR_RQ-10.09
 Individual: bim:IDS_BR_RQ-10.10
 	Types: bim:BIMBR.Requer
 	Facts: bim:é.pertencente.a bim:IDS_BR_Requisitos
-	Facts: bim:é.quando.aplica bim:IDS_BR_Aplica_U_08
+	Facts: bim:é.quando.aplica bim:Aplica_U_08
 	Facts: bim:bimbr.código "RQ-10.10"
 	Facts: bim:bimbr.natureza "C"
 	Facts: bim:bimbr.responsável "[ PR : PFL ]"
@@ -6677,7 +6677,7 @@ Individual: bim:IDS_BR_RQ-10.10
 Individual: bim:IDS_BR_RQ-10.11
 	Types: bim:BIMBR.Requer
 	Facts: bim:é.pertencente.a bim:IDS_BR_Requisitos
-	Facts: bim:é.quando.aplica bim:IDS_BR_Aplica_U_08
+	Facts: bim:é.quando.aplica bim:Aplica_U_08
 	Facts: bim:bimbr.código "RQ-10.11"
 	Facts: bim:bimbr.natureza "C"
 	Facts: bim:bimbr.responsável "[ PR : PFL ]"
@@ -6689,7 +6689,7 @@ Individual: bim:IDS_BR_RQ-10.11
 Individual: bim:IDS_BR_RQ-10.12
 	Types: bim:BIMBR.Requer
 	Facts: bim:é.pertencente.a bim:IDS_BR_Requisitos
-	Facts: bim:é.quando.aplica bim:IDS_BR_Aplica_U_08
+	Facts: bim:é.quando.aplica bim:Aplica_U_08
 	Facts: bim:bimbr.código "RQ-10.12"
 	Facts: bim:bimbr.natureza "C"
 	Facts: bim:bimbr.responsável "[ PFL ]"
@@ -6701,7 +6701,7 @@ Individual: bim:IDS_BR_RQ-10.12
 Individual: bim:IDS_BR_RQ-10.13
 	Types: bim:BIMBR.Requer
 	Facts: bim:é.pertencente.a bim:IDS_BR_Requisitos
-	Facts: bim:é.quando.aplica bim:IDS_BR_Aplica_U_08-09
+	Facts: bim:é.quando.aplica bim:Aplica_U_08-09
 	Facts: bim:bimbr.código "RQ-10.13"
 	Facts: bim:bimbr.natureza "C"
 	Facts: bim:bimbr.responsável "[ PFL ]"
@@ -6713,7 +6713,7 @@ Individual: bim:IDS_BR_RQ-10.13
 Individual: bim:IDS_BR_RQ-10.14
 	Types: bim:BIMBR.Requer
 	Facts: bim:é.pertencente.a bim:IDS_BR_Requisitos
-	Facts: bim:é.quando.aplica bim:IDS_BR_Aplica_U_10
+	Facts: bim:é.quando.aplica bim:Aplica_U_10
 	Facts: bim:bimbr.código "RQ-10.14"
 	Facts: bim:bimbr.natureza "C"
 	Facts: bim:bimbr.responsável "[ PFL ]"
@@ -6725,7 +6725,7 @@ Individual: bim:IDS_BR_RQ-10.14
 Individual: bim:IDS_BR_RQ-10.15
 	Types: bim:BIMBR.Requer
 	Facts: bim:é.pertencente.a bim:IDS_BR_Requisitos
-	Facts: bim:é.quando.aplica bim:IDS_BR_Aplica_U_10
+	Facts: bim:é.quando.aplica bim:Aplica_U_10
 	Facts: bim:bimbr.código "RQ-10.15"
 	Facts: bim:bimbr.natureza "C"
 	Facts: bim:bimbr.responsável "[ PR ]"
@@ -6737,7 +6737,7 @@ Individual: bim:IDS_BR_RQ-10.15
 Individual: bim:IDS_BR_RQ-10.16
 	Types: bim:BIMBR.Requer
 	Facts: bim:é.pertencente.a bim:IDS_BR_Requisitos
-	Facts: bim:é.quando.aplica bim:IDS_BR_Aplica_U_06-10
+	Facts: bim:é.quando.aplica bim:Aplica_U_06-10
 	Facts: bim:bimbr.código "RQ-10.16"
 	Facts: bim:bimbr.natureza "C"
 	Facts: bim:bimbr.responsável "[ PR : PFL ]"
@@ -6749,7 +6749,7 @@ Individual: bim:IDS_BR_RQ-10.16
 Individual: bim:IDS_BR_RQ-10.17
 	Types: bim:BIMBR.Requer
 	Facts: bim:é.pertencente.a bim:IDS_BR_Requisitos
-	Facts: bim:é.quando.aplica bim:IDS_BR_Aplica_U_10
+	Facts: bim:é.quando.aplica bim:Aplica_U_10
 	Facts: bim:bimbr.código "RQ-10.17"
 	Facts: bim:bimbr.natureza "C"
 	Facts: bim:bimbr.responsável "[ PR : PFL ]"
@@ -6761,7 +6761,7 @@ Individual: bim:IDS_BR_RQ-10.17
 Individual: bim:IDS_BR_RQ-10.18
 	Types: bim:BIMBR.Requer
 	Facts: bim:é.pertencente.a bim:IDS_BR_Requisitos
-	Facts: bim:é.quando.aplica bim:IDS_BR_Aplica_GEO
+	Facts: bim:é.quando.aplica bim:Aplica_GEO
 	Facts: bim:bimbr.código "RQ-10.18"
 	Facts: bim:bimbr.natureza "C"
 	Facts: bim:bimbr.responsável "[ PFL : PR ]"
@@ -6773,7 +6773,7 @@ Individual: bim:IDS_BR_RQ-10.18
 Individual: bim:IDS_BR_RQ-11.01
 	Types: bim:BIMBR.Requer
 	Facts: bim:é.pertencente.a bim:IDS_BR_Requisitos
-	Facts: bim:é.quando.aplica bim:IDS_BR_Aplica_Sempre
+	Facts: bim:é.quando.aplica bim:Aplica_Sempre
 	Facts: bim:bimbr.código "RQ-11.01"
 	Facts: bim:bimbr.natureza "F"
 	Facts: bim:bimbr.responsável "[ PR ]"
@@ -6785,7 +6785,7 @@ Individual: bim:IDS_BR_RQ-11.01
 Individual: bim:IDS_BR_RQ-11.02
 	Types: bim:BIMBR.Requer
 	Facts: bim:é.pertencente.a bim:IDS_BR_Requisitos
-	Facts: bim:é.quando.aplica bim:IDS_BR_Aplica_Sempre
+	Facts: bim:é.quando.aplica bim:Aplica_Sempre
 	Facts: bim:bimbr.código "RQ-11.02"
 	Facts: bim:bimbr.natureza "F"
 	Facts: bim:bimbr.responsável "[ PFL ]"
@@ -6797,7 +6797,7 @@ Individual: bim:IDS_BR_RQ-11.02
 Individual: bim:IDS_BR_RQ-11.03
 	Types: bim:BIMBR.Requer, bim:Erro
 	Facts: bim:é.pertencente.a bim:IDS_BR_Requisitos
-	Facts: bim:é.quando.aplica bim:IDS_BR_Aplica_Sempre
+	Facts: bim:é.quando.aplica bim:Aplica_Sempre
 	Facts: bim:bimbr.código "RQ-11.03"
 	Facts: bim:bimbr.natureza "F"
 	Facts: bim:bimbr.responsável "[ PFL ]"
@@ -6814,7 +6814,7 @@ Individual: bim:IDS_BR_RQ-11.03 declarado com algúm erro"
 Individual: bim:IDS_BR_RQ-11.04
 	Types: bim:BIMBR.Requer
 	Facts: bim:é.pertencente.a bim:IDS_BR_Requisitos
-	Facts: bim:é.quando.aplica bim:IDS_BR_Aplica_Sempre-A
+	Facts: bim:é.quando.aplica bim:Aplica_Sempre-A
 	Facts: bim:bimbr.código "RQ-11.04"
 	Facts: bim:bimbr.natureza "P"
 	Facts: bim:bimbr.responsável "[ PR : PFL ]"
@@ -6826,7 +6826,7 @@ Individual: bim:IDS_BR_RQ-11.04
 Individual: bim:IDS_BR_RQ-11.05
 	Types: bim:BIMBR.Requer
 	Facts: bim:é.pertencente.a bim:IDS_BR_Requisitos
-	Facts: bim:é.quando.aplica bim:IDS_BR_Aplica_Sempre
+	Facts: bim:é.quando.aplica bim:Aplica_Sempre
 	Facts: bim:bimbr.código "RQ-11.05"
 	Facts: bim:bimbr.natureza "F"
 	Facts: bim:bimbr.responsável "[ PFL ]"
@@ -6838,7 +6838,7 @@ Individual: bim:IDS_BR_RQ-11.05
 Individual: bim:IDS_BR_RQ-11.06
 	Types: bim:BIMBR.Requer
 	Facts: bim:é.pertencente.a bim:IDS_BR_Requisitos
-	Facts: bim:é.quando.aplica bim:IDS_BR_Aplica_Sempre
+	Facts: bim:é.quando.aplica bim:Aplica_Sempre
 	Facts: bim:bimbr.código "RQ-11.06"
 	Facts: bim:bimbr.natureza "F"
 	Facts: bim:bimbr.responsável "[ PR ]"
@@ -6850,7 +6850,7 @@ Individual: bim:IDS_BR_RQ-11.06
 Individual: bim:IDS_BR_RQ-11.07
 	Types: bim:BIMBR.Requer
 	Facts: bim:é.pertencente.a bim:IDS_BR_Requisitos
-	Facts: bim:é.quando.aplica bim:IDS_BR_Aplica_Sempre
+	Facts: bim:é.quando.aplica bim:Aplica_Sempre
 	Facts: bim:bimbr.código "RQ-11.07"
 	Facts: bim:bimbr.natureza "F"
 	Facts: bim:bimbr.responsável "[ PR ]"
@@ -6862,7 +6862,7 @@ Individual: bim:IDS_BR_RQ-11.07
 Individual: bim:IDS_BR_RQ-11.08
 	Types: bim:BIMBR.Requer
 	Facts: bim:é.pertencente.a bim:IDS_BR_Requisitos
-	Facts: bim:é.quando.aplica bim:IDS_BR_Aplica_Sempre
+	Facts: bim:é.quando.aplica bim:Aplica_Sempre
 	Facts: bim:bimbr.código "RQ-11.08"
 	Facts: bim:bimbr.natureza "F"
 	Facts: bim:bimbr.responsável "[ PR ]"
@@ -6874,7 +6874,7 @@ Individual: bim:IDS_BR_RQ-11.08
 Individual: bim:IDS_BR_RQ-11.09
 	Types: bim:BIMBR.Requer
 	Facts: bim:é.pertencente.a bim:IDS_BR_Requisitos
-	Facts: bim:é.quando.aplica bim:IDS_BR_Aplica_Sempre
+	Facts: bim:é.quando.aplica bim:Aplica_Sempre
 	Facts: bim:bimbr.código "RQ-11.09"
 	Facts: bim:bimbr.natureza "F"
 	Facts: bim:bimbr.responsável "[ PR ]"
@@ -6886,7 +6886,7 @@ Individual: bim:IDS_BR_RQ-11.09
 Individual: bim:IDS_BR_RQ-11.10
 	Types: bim:BIMBR.Requer
 	Facts: bim:é.pertencente.a bim:IDS_BR_Requisitos
-	Facts: bim:é.quando.aplica bim:IDS_BR_Aplica_Sempre-A
+	Facts: bim:é.quando.aplica bim:Aplica_Sempre-A
 	Facts: bim:bimbr.código "RQ-11.10"
 	Facts: bim:bimbr.natureza "P"
 	Facts: bim:bimbr.responsável "[ PR : PFL ]"
@@ -6898,7 +6898,7 @@ Individual: bim:IDS_BR_RQ-11.10
 Individual: bim:IDS_BR_RQ-11.11
 	Types: bim:BIMBR.Requer
 	Facts: bim:é.pertencente.a bim:IDS_BR_Requisitos
-	Facts: bim:é.quando.aplica bim:IDS_BR_Aplica_Sempre
+	Facts: bim:é.quando.aplica bim:Aplica_Sempre
 	Facts: bim:bimbr.código "RQ-11.11"
 	Facts: bim:bimbr.natureza "F"
 	Facts: bim:bimbr.responsável "[ PR ]"
@@ -6910,7 +6910,7 @@ Individual: bim:IDS_BR_RQ-11.11
 Individual: bim:IDS_BR_RQ-11.12
 	Types: bim:BIMBR.Requer
 	Facts: bim:é.pertencente.a bim:IDS_BR_Requisitos
-	Facts: bim:é.quando.aplica bim:IDS_BR_Aplica_Sempre-A
+	Facts: bim:é.quando.aplica bim:Aplica_Sempre-A
 	Facts: bim:bimbr.código "RQ-11.12"
 	Facts: bim:bimbr.natureza "P"
 	Facts: bim:bimbr.responsável "[ PR ]"
@@ -6922,7 +6922,7 @@ Individual: bim:IDS_BR_RQ-11.12
 Individual: bim:IDS_BR_RQ-12.01
 	Types: bim:BIMBR.Requer
 	Facts: bim:é.pertencente.a bim:IDS_BR_Requisitos
-	Facts: bim:é.quando.aplica bim:IDS_BR_Aplica_MD4-Sem
+	Facts: bim:é.quando.aplica bim:Aplica_MD4-Sem
 	Facts: bim:bimbr.código "RQ-12.01"
 	Facts: bim:bimbr.natureza "C"
 	Facts: bim:bimbr.responsável "[ PR ]"
@@ -6934,7 +6934,7 @@ Individual: bim:IDS_BR_RQ-12.01
 Individual: bim:IDS_BR_RQ-12.02
 	Types: bim:BIMBR.Requer
 	Facts: bim:é.pertencente.a bim:IDS_BR_Requisitos
-	Facts: bim:é.quando.aplica bim:IDS_BR_Aplica_U_10a
+	Facts: bim:é.quando.aplica bim:Aplica_U_10a
 	Facts: bim:bimbr.código "RQ-12.02"
 	Facts: bim:bimbr.natureza "C"
 	Facts: bim:bimbr.responsável "[ PR ]"
@@ -6946,7 +6946,7 @@ Individual: bim:IDS_BR_RQ-12.02
 Individual: bim:IDS_BR_RQ-12.03
 	Types: bim:BIMBR.Requer
 	Facts: bim:é.pertencente.a bim:IDS_BR_Requisitos
-	Facts: bim:é.quando.aplica bim:IDS_BR_Aplica_MD4-Sem
+	Facts: bim:é.quando.aplica bim:Aplica_MD4-Sem
 	Facts: bim:bimbr.código "RQ-12.03"
 	Facts: bim:bimbr.natureza "C"
 	Facts: bim:bimbr.responsável "[ PR ]"
@@ -6958,7 +6958,7 @@ Individual: bim:IDS_BR_RQ-12.03
 Individual: bim:IDS_BR_RQ-12.04
 	Types: bim:BIMBR.Requer
 	Facts: bim:é.pertencente.a bim:IDS_BR_Requisitos
-	Facts: bim:é.quando.aplica bim:IDS_BR_Aplica_U_11-F5-F6
+	Facts: bim:é.quando.aplica bim:Aplica_U_11-F5-F6
 	Facts: bim:bimbr.código "RQ-12.04"
 	Facts: bim:bimbr.natureza "C"
 	Facts: bim:bimbr.responsável "[ PFL ]"
@@ -6970,7 +6970,7 @@ Individual: bim:IDS_BR_RQ-12.04
 Individual: bim:IDS_BR_RQ-12.05
 	Types: bim:BIMBR.Requer
 	Facts: bim:é.pertencente.a bim:IDS_BR_Requisitos
-	Facts: bim:é.quando.aplica bim:IDS_BR_Aplica_U_11-F5-F6
+	Facts: bim:é.quando.aplica bim:Aplica_U_11-F5-F6
 	Facts: bim:bimbr.código "RQ-12.05"
 	Facts: bim:bimbr.natureza "C"
 	Facts: bim:bimbr.responsável "[ PFL ]"
@@ -6982,7 +6982,7 @@ Individual: bim:IDS_BR_RQ-12.05
 Individual: bim:IDS_BR_RQ-12.06
 	Types: bim:BIMBR.Requer
 	Facts: bim:é.pertencente.a bim:IDS_BR_Requisitos
-	Facts: bim:é.quando.aplica bim:IDS_BR_Aplica_MD4-Sem
+	Facts: bim:é.quando.aplica bim:Aplica_MD4-Sem
 	Facts: bim:bimbr.código "RQ-12.06"
 	Facts: bim:bimbr.natureza "C"
 	Facts: bim:bimbr.responsável "[ PR ]"
@@ -6994,7 +6994,7 @@ Individual: bim:IDS_BR_RQ-12.06
 Individual: bim:IDS_BR_RQ-12.07
 	Types: bim:BIMBR.Requer
 	Facts: bim:é.pertencente.a bim:IDS_BR_Requisitos
-	Facts: bim:é.quando.aplica bim:IDS_BR_Aplica_Sempre
+	Facts: bim:é.quando.aplica bim:Aplica_Sempre
 	Facts: bim:bimbr.código "RQ-12.07"
 	Facts: bim:bimbr.natureza "F"
 	Facts: bim:bimbr.responsável "[ PFL : PR ]"
@@ -7006,7 +7006,7 @@ Individual: bim:IDS_BR_RQ-12.07
 Individual: bim:IDS_BR_RQ-12.08
 	Types: bim:BIMBR.Requer
 	Facts: bim:é.pertencente.a bim:IDS_BR_Requisitos
-	Facts: bim:é.quando.aplica bim:IDS_BR_Aplica_Sempre-A
+	Facts: bim:é.quando.aplica bim:Aplica_Sempre-A
 	Facts: bim:bimbr.código "RQ-12.08"
 	Facts: bim:bimbr.natureza "P"
 	Facts: bim:bimbr.responsável "[ PR ]"
@@ -7018,7 +7018,7 @@ Individual: bim:IDS_BR_RQ-12.08
 Individual: bim:IDS_BR_RQ-12.09
 	Types: bim:BIMBR.Requer
 	Facts: bim:é.pertencente.a bim:IDS_BR_Requisitos
-	Facts: bim:é.quando.aplica bim:IDS_BR_Aplica_MD4-Sem
+	Facts: bim:é.quando.aplica bim:Aplica_MD4-Sem
 	Facts: bim:bimbr.código "RQ-12.09"
 	Facts: bim:bimbr.natureza "C"
 	Facts: bim:bimbr.responsável "[ PR : PFL ]"
@@ -7030,7 +7030,7 @@ Individual: bim:IDS_BR_RQ-12.09
 Individual: bim:IDS_BR_RQ-12.10
 	Types: bim:BIMBR.Requer
 	Facts: bim:é.pertencente.a bim:IDS_BR_Requisitos
-	Facts: bim:é.quando.aplica bim:IDS_BR_Aplica_Sempre
+	Facts: bim:é.quando.aplica bim:Aplica_Sempre
 	Facts: bim:bimbr.código "RQ-12.10"
 	Facts: bim:bimbr.natureza "F"
 	Facts: bim:bimbr.responsável "[ PR ]"
@@ -7042,7 +7042,7 @@ Individual: bim:IDS_BR_RQ-12.10
 Individual: bim:IDS_BR_RQ-4.01
 	Types: bim:BIMBR.Requer
 	Facts: bim:é.pertencente.a bim:IDS_BR_Requisitos
-	Facts: bim:é.quando.aplica bim:IDS_BR_Aplica_Sempre-A
+	Facts: bim:é.quando.aplica bim:Aplica_Sempre-A
 	Facts: bim:bimbr.código "RQ-4.01"
 	Facts: bim:bimbr.natureza "P"
 	Facts: bim:bimbr.responsável "[ PR ]"
@@ -7054,7 +7054,7 @@ Individual: bim:IDS_BR_RQ-4.01
 Individual: bim:IDS_BR_RQ-4.02
 	Types: bim:BIMBR.Requer
 	Facts: bim:é.pertencente.a bim:IDS_BR_Requisitos
-	Facts: bim:é.quando.aplica bim:IDS_BR_Aplica_Sempre-A
+	Facts: bim:é.quando.aplica bim:Aplica_Sempre-A
 	Facts: bim:bimbr.código "RQ-4.02"
 	Facts: bim:bimbr.natureza "P"
 	Facts: bim:bimbr.responsável "[ PR ]"
@@ -7066,7 +7066,7 @@ Individual: bim:IDS_BR_RQ-4.02
 Individual: bim:IDS_BR_RQ-4.03
 	Types: bim:BIMBR.Requer
 	Facts: bim:é.pertencente.a bim:IDS_BR_Requisitos
-	Facts: bim:é.quando.aplica bim:IDS_BR_Aplica_Sempre
+	Facts: bim:é.quando.aplica bim:Aplica_Sempre
 	Facts: bim:bimbr.código "RQ-4.03"
 	Facts: bim:bimbr.natureza "F"
 	Facts: bim:bimbr.responsável "[ PR ]"
@@ -7078,7 +7078,7 @@ Individual: bim:IDS_BR_RQ-4.03
 Individual: bim:IDS_BR_RQ-4.04
 	Types: bim:BIMBR.Requer
 	Facts: bim:é.pertencente.a bim:IDS_BR_Requisitos
-	Facts: bim:é.quando.aplica bim:IDS_BR_Aplica_Sempre
+	Facts: bim:é.quando.aplica bim:Aplica_Sempre
 	Facts: bim:bimbr.código "RQ-4.04"
 	Facts: bim:bimbr.natureza "F"
 	Facts: bim:bimbr.responsável "[ PR ]"
@@ -7090,7 +7090,7 @@ Individual: bim:IDS_BR_RQ-4.04
 Individual: bim:IDS_BR_RQ-4.05
 	Types: bim:BIMBR.Requer
 	Facts: bim:é.pertencente.a bim:IDS_BR_Requisitos
-	Facts: bim:é.quando.aplica bim:IDS_BR_Aplica_MD3
+	Facts: bim:é.quando.aplica bim:Aplica_MD3
 	Facts: bim:bimbr.código "RQ-4.05"
 	Facts: bim:bimbr.natureza "C"
 	Facts: bim:bimbr.responsável "[ PR : GP : MA ]"
@@ -7102,7 +7102,7 @@ Individual: bim:IDS_BR_RQ-4.05
 Individual: bim:IDS_BR_RQ-4.06
 	Types: bim:BIMBR.Requer
 	Facts: bim:é.pertencente.a bim:IDS_BR_Requisitos
-	Facts: bim:é.quando.aplica bim:IDS_BR_Aplica_OB_03-04
+	Facts: bim:é.quando.aplica bim:Aplica_OB_03-04
 	Facts: bim:bimbr.código "RQ-4.06"
 	Facts: bim:bimbr.natureza "C"
 	Facts: bim:bimbr.responsável "[ PR ]"
@@ -7114,7 +7114,7 @@ Individual: bim:IDS_BR_RQ-4.06
 Individual: bim:IDS_BR_RQ-4.07
 	Types: bim:BIMBR.Requer
 	Facts: bim:é.pertencente.a bim:IDS_BR_Requisitos
-	Facts: bim:é.quando.aplica bim:IDS_BR_Aplica_MD1
+	Facts: bim:é.quando.aplica bim:Aplica_MD1
 	Facts: bim:bimbr.código "RQ-4.07"
 	Facts: bim:bimbr.natureza "C"
 	Facts: bim:bimbr.responsável "[ PR ]"
@@ -7126,7 +7126,7 @@ Individual: bim:IDS_BR_RQ-4.07
 Individual: bim:IDS_BR_RQ-4.08
 	Types: bim:BIMBR.Requer
 	Facts: bim:é.pertencente.a bim:IDS_BR_Requisitos
-	Facts: bim:é.quando.aplica bim:IDS_BR_Aplica_OB_06
+	Facts: bim:é.quando.aplica bim:Aplica_OB_06
 	Facts: bim:bimbr.código "RQ-4.08"
 	Facts: bim:bimbr.natureza "C"
 	Facts: bim:bimbr.responsável "[ PR ]"
@@ -7138,7 +7138,7 @@ Individual: bim:IDS_BR_RQ-4.08
 Individual: bim:IDS_BR_RQ-4.09
 	Types: bim:BIMBR.Requer
 	Facts: bim:é.pertencente.a bim:IDS_BR_Requisitos
-	Facts: bim:é.quando.aplica bim:IDS_BR_Aplica_OB_01
+	Facts: bim:é.quando.aplica bim:Aplica_OB_01
 	Facts: bim:bimbr.código "RQ-4.09"
 	Facts: bim:bimbr.natureza "C"
 	Facts: bim:bimbr.responsável "[ PR : PFL ]"
@@ -7150,7 +7150,7 @@ Individual: bim:IDS_BR_RQ-4.09
 Individual: bim:IDS_BR_RQ-4.10
 	Types: bim:BIMBR.Requer
 	Facts: bim:é.pertencente.a bim:IDS_BR_Requisitos
-	Facts: bim:é.quando.aplica bim:IDS_BR_Aplica_OB_03
+	Facts: bim:é.quando.aplica bim:Aplica_OB_03
 	Facts: bim:bimbr.código "RQ-4.10"
 	Facts: bim:bimbr.natureza "C"
 	Facts: bim:bimbr.responsável "[ PR : PFL ]"
@@ -7162,7 +7162,7 @@ Individual: bim:IDS_BR_RQ-4.10
 Individual: bim:IDS_BR_RQ-4.11
 	Types: bim:BIMBR.Requer
 	Facts: bim:é.pertencente.a bim:IDS_BR_Requisitos
-	Facts: bim:é.quando.aplica bim:IDS_BR_Aplica_OB_05
+	Facts: bim:é.quando.aplica bim:Aplica_OB_05
 	Facts: bim:bimbr.código "RQ-4.11"
 	Facts: bim:bimbr.natureza "C"
 	Facts: bim:bimbr.responsável "[ PFL ]"
@@ -7174,7 +7174,7 @@ Individual: bim:IDS_BR_RQ-4.11
 Individual: bim:IDS_BR_RQ-4.12
 	Types: bim:BIMBR.Requer
 	Facts: bim:é.pertencente.a bim:IDS_BR_Requisitos
-	Facts: bim:é.quando.aplica bim:IDS_BR_Aplica_OB_07
+	Facts: bim:é.quando.aplica bim:Aplica_OB_07
 	Facts: bim:bimbr.código "RQ-4.12"
 	Facts: bim:bimbr.natureza "C"
 	Facts: bim:bimbr.responsável "[ PFL ]"
@@ -7186,7 +7186,7 @@ Individual: bim:IDS_BR_RQ-4.12
 Individual: bim:IDS_BR_RQ-4.13
 	Types: bim:BIMBR.Requer
 	Facts: bim:é.pertencente.a bim:IDS_BR_Requisitos
-	Facts: bim:é.quando.aplica bim:IDS_BR_Aplica_OB_08
+	Facts: bim:é.quando.aplica bim:Aplica_OB_08
 	Facts: bim:bimbr.código "RQ-4.13"
 	Facts: bim:bimbr.natureza "C"
 	Facts: bim:bimbr.responsável "[ PFL ]"
@@ -7198,7 +7198,7 @@ Individual: bim:IDS_BR_RQ-4.13
 Individual: bim:IDS_BR_RQ-4.14
 	Types: bim:BIMBR.Requer
 	Facts: bim:é.pertencente.a bim:IDS_BR_Requisitos
-	Facts: bim:é.quando.aplica bim:IDS_BR_Aplica_MD1
+	Facts: bim:é.quando.aplica bim:Aplica_MD1
 	Facts: bim:bimbr.código "RQ-4.14"
 	Facts: bim:bimbr.natureza "C"
 	Facts: bim:bimbr.responsável "[ PFL ]"
@@ -7210,7 +7210,7 @@ Individual: bim:IDS_BR_RQ-4.14
 Individual: bim:IDS_BR_RQ-4.15
 	Types: bim:BIMBR.Requer
 	Facts: bim:é.pertencente.a bim:IDS_BR_Requisitos
-	Facts: bim:é.quando.aplica bim:IDS_BR_Aplica_MD2
+	Facts: bim:é.quando.aplica bim:Aplica_MD2
 	Facts: bim:bimbr.código "RQ-4.15"
 	Facts: bim:bimbr.natureza "C"
 	Facts: bim:bimbr.responsável "[ PR ]"
@@ -7222,7 +7222,7 @@ Individual: bim:IDS_BR_RQ-4.15
 Individual: bim:IDS_BR_RQ-4.16
 	Types: bim:BIMBR.Requer
 	Facts: bim:é.pertencente.a bim:IDS_BR_Requisitos
-	Facts: bim:é.quando.aplica bim:IDS_BR_Aplica_MD4
+	Facts: bim:é.quando.aplica bim:Aplica_MD4
 	Facts: bim:bimbr.código "RQ-4.16"
 	Facts: bim:bimbr.natureza "C"
 	Facts: bim:bimbr.responsável "[ PR ]"
@@ -7234,7 +7234,7 @@ Individual: bim:IDS_BR_RQ-4.16
 Individual: bim:IDS_BR_RQ-4.17
 	Types: bim:BIMBR.Requer
 	Facts: bim:é.pertencente.a bim:IDS_BR_Requisitos
-	Facts: bim:é.quando.aplica bim:IDS_BR_Aplica_Sempre
+	Facts: bim:é.quando.aplica bim:Aplica_Sempre
 	Facts: bim:bimbr.código "RQ-4.17"
 	Facts: bim:bimbr.natureza "F"
 	Facts: bim:bimbr.responsável "[ PR ]"
@@ -7246,7 +7246,7 @@ Individual: bim:IDS_BR_RQ-4.17
 Individual: bim:IDS_BR_RQ-5.01
 	Types: bim:BIMBR.Requer
 	Facts: bim:é.pertencente.a bim:IDS_BR_Requisitos
-	Facts: bim:é.quando.aplica bim:IDS_BR_Aplica_Sempre-A
+	Facts: bim:é.quando.aplica bim:Aplica_Sempre-A
 	Facts: bim:bimbr.código "RQ-5.01"
 	Facts: bim:bimbr.natureza "P"
 	Facts: bim:bimbr.responsável "[ PR ]"
@@ -7258,7 +7258,7 @@ Individual: bim:IDS_BR_RQ-5.01
 Individual: bim:IDS_BR_RQ-5.02
 	Types: bim:BIMBR.Requer
 	Facts: bim:é.pertencente.a bim:IDS_BR_Requisitos
-	Facts: bim:é.quando.aplica bim:IDS_BR_Aplica_Sempre
+	Facts: bim:é.quando.aplica bim:Aplica_Sempre
 	Facts: bim:bimbr.código "RQ-5.02"
 	Facts: bim:bimbr.natureza "F"
 	Facts: bim:bimbr.responsável "[ PR ]"
@@ -7269,7 +7269,7 @@ Individual: bim:IDS_BR_RQ-5.02
 Individual: bim:IDS_BR_RQ-5.03
 	Types: bim:BIMBR.Requer
 	Facts: bim:é.pertencente.a bim:IDS_BR_Requisitos
-	Facts: bim:é.quando.aplica bim:IDS_BR_Aplica_Sempre-A
+	Facts: bim:é.quando.aplica bim:Aplica_Sempre-A
 	Facts: bim:bimbr.código "RQ-5.03"
 	Facts: bim:bimbr.natureza "P"
 	Facts: bim:bimbr.responsável "[ PR ]"
@@ -7281,7 +7281,7 @@ Individual: bim:IDS_BR_RQ-5.03
 Individual: bim:IDS_BR_RQ-5.04
 	Types: bim:BIMBR.Requer
 	Facts: bim:é.pertencente.a bim:IDS_BR_Requisitos
-	Facts: bim:é.quando.aplica bim:IDS_BR_Aplica_Sempre
+	Facts: bim:é.quando.aplica bim:Aplica_Sempre
 	Facts: bim:bimbr.código "RQ-5.04"
 	Facts: bim:bimbr.natureza "F"
 	Facts: bim:bimbr.responsável "[ PR ]"
@@ -7293,7 +7293,7 @@ Individual: bim:IDS_BR_RQ-5.04
 Individual: bim:IDS_BR_RQ-5.05
 	Types: bim:BIMBR.Requer
 	Facts: bim:é.pertencente.a bim:IDS_BR_Requisitos
-	Facts: bim:é.quando.aplica bim:IDS_BR_Aplica_Sempre
+	Facts: bim:é.quando.aplica bim:Aplica_Sempre
 	Facts: bim:bimbr.código "RQ-5.05"
 	Facts: bim:bimbr.natureza "F"
 	Facts: bim:bimbr.responsável "[ PR ]"
@@ -7305,7 +7305,7 @@ Individual: bim:IDS_BR_RQ-5.05
 Individual: bim:IDS_BR_RQ-6.01
 	Types: bim:BIMBR.Requer
 	Facts: bim:é.pertencente.a bim:IDS_BR_Requisitos
-	Facts: bim:é.quando.aplica bim:IDS_BR_Aplica_Sempre-A
+	Facts: bim:é.quando.aplica bim:Aplica_Sempre-A
 	Facts: bim:bimbr.código "RQ-6.01"
 	Facts: bim:bimbr.natureza "P"
 	Facts: bim:bimbr.responsável "[ PFL ]"
@@ -7317,7 +7317,7 @@ Individual: bim:IDS_BR_RQ-6.01
 Individual: bim:IDS_BR_RQ-6.02
 	Types: bim:BIMBR.Requer
 	Facts: bim:é.pertencente.a bim:IDS_BR_Requisitos
-	Facts: bim:é.quando.aplica bim:IDS_BR_Aplica_Sempre
+	Facts: bim:é.quando.aplica bim:Aplica_Sempre
 	Facts: bim:bimbr.código "RQ-6.02"
 	Facts: bim:bimbr.natureza "F"
 	Facts: bim:bimbr.responsável "[ PFL ]"
@@ -7329,7 +7329,7 @@ Individual: bim:IDS_BR_RQ-6.02
 Individual: bim:IDS_BR_RQ-6.03
 	Types: bim:BIMBR.Requer
 	Facts: bim:é.pertencente.a bim:IDS_BR_Requisitos
-	Facts: bim:é.quando.aplica bim:IDS_BR_Aplica_Sempre-A
+	Facts: bim:é.quando.aplica bim:Aplica_Sempre-A
 	Facts: bim:bimbr.código "RQ-6.03"
 	Facts: bim:bimbr.natureza "P"
 	Facts: bim:bimbr.responsável "[ PFL ]"
@@ -7341,7 +7341,7 @@ Individual: bim:IDS_BR_RQ-6.03
 Individual: bim:IDS_BR_RQ-6.04
 	Types: bim:BIMBR.Requer
 	Facts: bim:é.pertencente.a bim:IDS_BR_Requisitos
-	Facts: bim:é.quando.aplica bim:IDS_BR_Aplica_Sempre
+	Facts: bim:é.quando.aplica bim:Aplica_Sempre
 	Facts: bim:bimbr.código "RQ-6.04"
 	Facts: bim:bimbr.natureza "F"
 	Facts: bim:bimbr.responsável "[ PR ]"
@@ -7353,7 +7353,7 @@ Individual: bim:IDS_BR_RQ-6.04
 Individual: bim:IDS_BR_RQ-6.05
 	Types: bim:BIMBR.Requer
 	Facts: bim:é.pertencente.a bim:IDS_BR_Requisitos
-	Facts: bim:é.quando.aplica bim:IDS_BR_Aplica_Sempre
+	Facts: bim:é.quando.aplica bim:Aplica_Sempre
 	Facts: bim:bimbr.código "RQ-6.05"
 	Facts: bim:bimbr.natureza "F"
 	Facts: bim:bimbr.responsável "[ PFL ]"
@@ -7365,7 +7365,7 @@ Individual: bim:IDS_BR_RQ-6.05
 Individual: bim:IDS_BR_RQ-6.06
 	Types: bim:BIMBR.Requer
 	Facts: bim:é.pertencente.a bim:IDS_BR_Requisitos
-	Facts: bim:é.quando.aplica bim:IDS_BR_Aplica_Sempre-A
+	Facts: bim:é.quando.aplica bim:Aplica_Sempre-A
 	Facts: bim:bimbr.código "RQ-6.06"
 	Facts: bim:bimbr.natureza "P"
 	Facts: bim:bimbr.responsável "[ PFL ]"
@@ -7377,7 +7377,7 @@ Individual: bim:IDS_BR_RQ-6.06
 Individual: bim:IDS_BR_RQ-6.07
 	Types: bim:BIMBR.Requer
 	Facts: bim:é.pertencente.a bim:IDS_BR_Requisitos
-	Facts: bim:é.quando.aplica bim:IDS_BR_Aplica_Sempre
+	Facts: bim:é.quando.aplica bim:Aplica_Sempre
 	Facts: bim:bimbr.código "RQ-6.07"
 	Facts: bim:bimbr.natureza "F"
 	Facts: bim:bimbr.responsável "[ PFL ]"
@@ -7389,7 +7389,7 @@ Individual: bim:IDS_BR_RQ-6.07
 Individual: bim:IDS_BR_RQ-6.08
 	Types: bim:BIMBR.Requer
 	Facts: bim:é.pertencente.a bim:IDS_BR_Requisitos
-	Facts: bim:é.quando.aplica bim:IDS_BR_Aplica_Sempre-A
+	Facts: bim:é.quando.aplica bim:Aplica_Sempre-A
 	Facts: bim:bimbr.código "RQ-6.08"
 	Facts: bim:bimbr.natureza "P"
 	Facts: bim:bimbr.responsável "[ PFL ]"
@@ -7401,7 +7401,7 @@ Individual: bim:IDS_BR_RQ-6.08
 Individual: bim:IDS_BR_RQ-6.09
 	Types: bim:BIMBR.Requer
 	Facts: bim:é.pertencente.a bim:IDS_BR_Requisitos
-	Facts: bim:é.quando.aplica bim:IDS_BR_Aplica_Sempre
+	Facts: bim:é.quando.aplica bim:Aplica_Sempre
 	Facts: bim:bimbr.código "RQ-6.09"
 	Facts: bim:bimbr.natureza "F"
 	Facts: bim:bimbr.responsável "[ PFL ]"
@@ -7413,7 +7413,7 @@ Individual: bim:IDS_BR_RQ-6.09
 Individual: bim:IDS_BR_RQ-6.10
 	Types: bim:BIMBR.Requer
 	Facts: bim:é.pertencente.a bim:IDS_BR_Requisitos
-	Facts: bim:é.quando.aplica bim:IDS_BR_Aplica_Sempre-A
+	Facts: bim:é.quando.aplica bim:Aplica_Sempre-A
 	Facts: bim:bimbr.código "RQ-6.10"
 	Facts: bim:bimbr.natureza "P"
 	Facts: bim:bimbr.responsável "[ PFL ]"
@@ -7425,7 +7425,7 @@ Individual: bim:IDS_BR_RQ-6.10
 Individual: bim:IDS_BR_RQ-6.11
 	Types: bim:BIMBR.Requer
 	Facts: bim:é.pertencente.a bim:IDS_BR_Requisitos
-	Facts: bim:é.quando.aplica bim:IDS_BR_Aplica_Sempre-A
+	Facts: bim:é.quando.aplica bim:Aplica_Sempre-A
 	Facts: bim:bimbr.código "RQ-6.11"
 	Facts: bim:bimbr.natureza "P"
 	Facts: bim:bimbr.responsável "[ PFL ]"
@@ -7437,7 +7437,7 @@ Individual: bim:IDS_BR_RQ-6.11
 Individual: bim:IDS_BR_RQ-6.12
 	Types: bim:BIMBR.Requer
 	Facts: bim:é.pertencente.a bim:IDS_BR_Requisitos
-	Facts: bim:é.quando.aplica bim:IDS_BR_Aplica_Sempre-A
+	Facts: bim:é.quando.aplica bim:Aplica_Sempre-A
 	Facts: bim:bimbr.código "RQ-6.12"
 	Facts: bim:bimbr.natureza "P"
 	Facts: bim:bimbr.responsável "[ PFL ]"
@@ -7449,7 +7449,7 @@ Individual: bim:IDS_BR_RQ-6.12
 Individual: bim:IDS_BR_RQ-6.13
 	Types: bim:BIMBR.Requer
 	Facts: bim:é.pertencente.a bim:IDS_BR_Requisitos
-	Facts: bim:é.quando.aplica bim:IDS_BR_Aplica_Sempre
+	Facts: bim:é.quando.aplica bim:Aplica_Sempre
 	Facts: bim:bimbr.código "RQ-6.13"
 	Facts: bim:bimbr.natureza "F"
 	Facts: bim:bimbr.responsável "[ PFL ]"
@@ -7461,7 +7461,7 @@ Individual: bim:IDS_BR_RQ-6.13
 Individual: bim:IDS_BR_RQ-6.14
 	Types: bim:BIMBR.Requer
 	Facts: bim:é.pertencente.a bim:IDS_BR_Requisitos
-	Facts: bim:é.quando.aplica bim:IDS_BR_Aplica_Sempre
+	Facts: bim:é.quando.aplica bim:Aplica_Sempre
 	Facts: bim:bimbr.código "RQ-6.14"
 	Facts: bim:bimbr.natureza "F"
 	Facts: bim:bimbr.responsável "[ PFL ]"
@@ -7473,7 +7473,7 @@ Individual: bim:IDS_BR_RQ-6.14
 Individual: bim:IDS_BR_RQ-6.15
 	Types: bim:BIMBR.Requer
 	Facts: bim:é.pertencente.a bim:IDS_BR_Requisitos
-	Facts: bim:é.quando.aplica bim:IDS_BR_Aplica_U_06-08-09-10
+	Facts: bim:é.quando.aplica bim:Aplica_U_06-08-09-10
 	Facts: bim:bimbr.código "RQ-6.15"
 	Facts: bim:bimbr.natureza "C"
 	Facts: bim:bimbr.responsável "[ PFL ]"
@@ -7485,7 +7485,7 @@ Individual: bim:IDS_BR_RQ-6.15
 Individual: bim:IDS_BR_RQ-6.16
 	Types: bim:BIMBR.Requer
 	Facts: bim:é.pertencente.a bim:IDS_BR_Requisitos
-	Facts: bim:é.quando.aplica bim:IDS_BR_Aplica_Sempre
+	Facts: bim:é.quando.aplica bim:Aplica_Sempre
 	Facts: bim:bimbr.código "RQ-6.16"
 	Facts: bim:bimbr.natureza "F"
 	Facts: bim:bimbr.responsável "[ PR ]"
@@ -7497,7 +7497,7 @@ Individual: bim:IDS_BR_RQ-6.16
 Individual: bim:IDS_BR_RQ-6.17
 	Types: bim:BIMBR.Requer
 	Facts: bim:é.pertencente.a bim:IDS_BR_Requisitos
-	Facts: bim:é.quando.aplica bim:IDS_BR_Aplica_Sempre-A
+	Facts: bim:é.quando.aplica bim:Aplica_Sempre-A
 	Facts: bim:bimbr.código "RQ-6.17"
 	Facts: bim:bimbr.natureza "P"
 	Facts: bim:bimbr.responsável "[ PFL ]"
@@ -7509,7 +7509,7 @@ Individual: bim:IDS_BR_RQ-6.17
 Individual: bim:IDS_BR_RQ-6.18
 	Types: bim:BIMBR.Requer
 	Facts: bim:é.pertencente.a bim:IDS_BR_Requisitos
-	Facts: bim:é.quando.aplica bim:IDS_BR_Aplica_Sempre-A
+	Facts: bim:é.quando.aplica bim:Aplica_Sempre-A
 	Facts: bim:bimbr.código "RQ-6.18"
 	Facts: bim:bimbr.natureza "P"
 	Facts: bim:bimbr.responsável "[ PFL ]"
@@ -7521,7 +7521,7 @@ Individual: bim:IDS_BR_RQ-6.18
 Individual: bim:IDS_BR_RQ-6.19
 	Types: bim:BIMBR.Requer
 	Facts: bim:é.pertencente.a bim:IDS_BR_Requisitos
-	Facts: bim:é.quando.aplica bim:IDS_BR_Aplica_Sempre-A
+	Facts: bim:é.quando.aplica bim:Aplica_Sempre-A
 	Facts: bim:bimbr.código "RQ-6.19"
 	Facts: bim:bimbr.natureza "P"
 	Facts: bim:bimbr.responsável "[ PFL ]"
@@ -7533,7 +7533,7 @@ Individual: bim:IDS_BR_RQ-6.19
 Individual: bim:IDS_BR_RQ-6.20
 	Types: bim:BIMBR.Requer
 	Facts: bim:é.pertencente.a bim:IDS_BR_Requisitos
-	Facts: bim:é.quando.aplica bim:IDS_BR_Aplica_Sempre
+	Facts: bim:é.quando.aplica bim:Aplica_Sempre
 	Facts: bim:bimbr.código "RQ-6.20"
 	Facts: bim:bimbr.natureza "F"
 	Facts: bim:bimbr.responsável "[ PFL ]"
@@ -7545,7 +7545,7 @@ Individual: bim:IDS_BR_RQ-6.20
 Individual: bim:IDS_BR_RQ-6.21
 	Types: bim:BIMBR.Requer
 	Facts: bim:é.pertencente.a bim:IDS_BR_Requisitos
-	Facts: bim:é.quando.aplica bim:IDS_BR_Aplica_Sempre
+	Facts: bim:é.quando.aplica bim:Aplica_Sempre
 	Facts: bim:bimbr.código "RQ-6.21"
 	Facts: bim:bimbr.natureza "F"
 	Facts: bim:bimbr.responsável "[ PFL ]"
@@ -7557,7 +7557,7 @@ Individual: bim:IDS_BR_RQ-6.21
 Individual: bim:IDS_BR_RQ-7.01
 	Types: bim:BIMBR.Requer
 	Facts: bim:é.pertencente.a bim:IDS_BR_Requisitos
-	Facts: bim:é.quando.aplica bim:IDS_BR_Aplica_Sempre-A
+	Facts: bim:é.quando.aplica bim:Aplica_Sempre-A
 	Facts: bim:bimbr.código "RQ-7.01"
 	Facts: bim:bimbr.natureza "P"
 	Facts: bim:bimbr.responsável "[ PR ]"
@@ -7569,7 +7569,7 @@ Individual: bim:IDS_BR_RQ-7.01
 Individual: bim:IDS_BR_RQ-7.02
 	Types: bim:BIMBR.Requer
 	Facts: bim:é.pertencente.a bim:IDS_BR_Requisitos
-	Facts: bim:é.quando.aplica bim:IDS_BR_Aplica_Sempre
+	Facts: bim:é.quando.aplica bim:Aplica_Sempre
 	Facts: bim:bimbr.código "RQ-7.02"
 	Facts: bim:bimbr.natureza "F"
 	Facts: bim:bimbr.responsável "[ PR : PFL ]"
@@ -7581,7 +7581,7 @@ Individual: bim:IDS_BR_RQ-7.02
 Individual: bim:IDS_BR_RQ-7.03
 	Types: bim:BIMBR.Requer
 	Facts: bim:é.pertencente.a bim:IDS_BR_Requisitos
-	Facts: bim:é.quando.aplica bim:IDS_BR_Aplica_Sempre
+	Facts: bim:é.quando.aplica bim:Aplica_Sempre
 	Facts: bim:bimbr.código "RQ-7.03"
 	Facts: bim:bimbr.natureza "F"
 	Facts: bim:bimbr.responsável "[ PFL ]"
@@ -7593,7 +7593,7 @@ Individual: bim:IDS_BR_RQ-7.03
 Individual: bim:IDS_BR_RQ-7.04
 	Types: bim:BIMBR.Requer
 	Facts: bim:é.pertencente.a bim:IDS_BR_Requisitos
-	Facts: bim:é.quando.aplica bim:IDS_BR_Aplica_Sempre
+	Facts: bim:é.quando.aplica bim:Aplica_Sempre
 	Facts: bim:bimbr.código "RQ-7.04"
 	Facts: bim:bimbr.natureza "F"
 	Facts: bim:bimbr.responsável "[ PFL ]"
@@ -7605,7 +7605,7 @@ Individual: bim:IDS_BR_RQ-7.04
 Individual: bim:IDS_BR_RQ-7.05
 	Types: bim:BIMBR.Requer
 	Facts: bim:é.pertencente.a bim:IDS_BR_Requisitos
-	Facts: bim:é.quando.aplica bim:IDS_BR_Aplica_Sempre
+	Facts: bim:é.quando.aplica bim:Aplica_Sempre
 	Facts: bim:bimbr.código "RQ-7.05"
 	Facts: bim:bimbr.natureza "F"
 	Facts: bim:bimbr.responsável "[ PR ]"
@@ -7617,7 +7617,7 @@ Individual: bim:IDS_BR_RQ-7.05
 Individual: bim:IDS_BR_RQ-7.06
 	Types: bim:BIMBR.Requer
 	Facts: bim:é.pertencente.a bim:IDS_BR_Requisitos
-	Facts: bim:é.quando.aplica bim:IDS_BR_Aplica_Sempre-A
+	Facts: bim:é.quando.aplica bim:Aplica_Sempre-A
 	Facts: bim:bimbr.código "RQ-7.06"
 	Facts: bim:bimbr.natureza "P"
 	Facts: bim:bimbr.responsável "[ PR ]"
@@ -7629,7 +7629,7 @@ Individual: bim:IDS_BR_RQ-7.06
 Individual: bim:IDS_BR_RQ-7.07
 	Types: bim:BIMBR.Requer, bim:Erro
 	Facts: bim:é.pertencente.a bim:IDS_BR_Requisitos
-	Facts: bim:é.quando.aplica bim:IDS_BR_Aplica_Sempre
+	Facts: bim:é.quando.aplica bim:Aplica_Sempre
 	Facts: bim:bimbr.código "RQ-7.07"
 	Facts: bim:bimbr.natureza "F"
 	Facts: bim:bimbr.responsável "[ PR ]"
@@ -7646,7 +7646,7 @@ Individual: bim:IDS_BR_RQ-7.07 declarado com algúm erro"
 Individual: bim:IDS_BR_RQ-7.08
 	Types: bim:BIMBR.Requer
 	Facts: bim:é.pertencente.a bim:IDS_BR_Requisitos
-	Facts: bim:é.quando.aplica bim:IDS_BR_Aplica_Sempre
+	Facts: bim:é.quando.aplica bim:Aplica_Sempre
 	Facts: bim:bimbr.código "RQ-7.08"
 	Facts: bim:bimbr.natureza "F"
 	Facts: bim:bimbr.responsável "[ PFL ]"
@@ -7658,7 +7658,7 @@ Individual: bim:IDS_BR_RQ-7.08
 Individual: bim:IDS_BR_RQ-7.09
 	Types: bim:BIMBR.Requer
 	Facts: bim:é.pertencente.a bim:IDS_BR_Requisitos
-	Facts: bim:é.quando.aplica bim:IDS_BR_Aplica_Sempre
+	Facts: bim:é.quando.aplica bim:Aplica_Sempre
 	Facts: bim:bimbr.código "RQ-7.09"
 	Facts: bim:bimbr.natureza "F"
 	Facts: bim:bimbr.responsável "[ PFL ]"
@@ -7670,7 +7670,7 @@ Individual: bim:IDS_BR_RQ-7.09
 Individual: bim:IDS_BR_RQ-7.10
 	Types: bim:BIMBR.Requer
 	Facts: bim:é.pertencente.a bim:IDS_BR_Requisitos
-	Facts: bim:é.quando.aplica bim:IDS_BR_Aplica_U_14
+	Facts: bim:é.quando.aplica bim:Aplica_U_14
 	Facts: bim:bimbr.código "RQ-7.10"
 	Facts: bim:bimbr.natureza "C"
 	Facts: bim:bimbr.responsável "[ PFL ]"
@@ -7682,7 +7682,7 @@ Individual: bim:IDS_BR_RQ-7.10
 Individual: bim:IDS_BR_RQ-8.01
 	Types: bim:BIMBR.Requer
 	Facts: bim:é.pertencente.a bim:IDS_BR_Requisitos
-	Facts: bim:é.quando.aplica bim:IDS_BR_Aplica_Sempre-A
+	Facts: bim:é.quando.aplica bim:Aplica_Sempre-A
 	Facts: bim:bimbr.código "RQ-8.01"
 	Facts: bim:bimbr.natureza "P"
 	Facts: bim:bimbr.responsável "[ PR ]"
@@ -7694,7 +7694,7 @@ Individual: bim:IDS_BR_RQ-8.01
 Individual: bim:IDS_BR_RQ-8.02
 	Types: bim:BIMBR.Requer
 	Facts: bim:é.pertencente.a bim:IDS_BR_Requisitos
-	Facts: bim:é.quando.aplica bim:IDS_BR_Aplica_Sempre
+	Facts: bim:é.quando.aplica bim:Aplica_Sempre
 	Facts: bim:bimbr.código "RQ-8.02"
 	Facts: bim:bimbr.natureza "F"
 	Facts: bim:bimbr.responsável "[ PR ]"
@@ -7706,7 +7706,7 @@ Individual: bim:IDS_BR_RQ-8.02
 Individual: bim:IDS_BR_RQ-8.03
 	Types: bim:BIMBR.Requer
 	Facts: bim:é.pertencente.a bim:IDS_BR_Requisitos
-	Facts: bim:é.quando.aplica bim:IDS_BR_Aplica_Sempre
+	Facts: bim:é.quando.aplica bim:Aplica_Sempre
 	Facts: bim:bimbr.código "RQ-8.03"
 	Facts: bim:bimbr.natureza "F"
 	Facts: bim:bimbr.responsável "[ PR : PFL ]"
@@ -7718,7 +7718,7 @@ Individual: bim:IDS_BR_RQ-8.03
 Individual: bim:IDS_BR_RQ-8.04
 	Types: bim:BIMBR.Requer
 	Facts: bim:é.pertencente.a bim:IDS_BR_Requisitos
-	Facts: bim:é.quando.aplica bim:IDS_BR_Aplica_Sempre-A
+	Facts: bim:é.quando.aplica bim:Aplica_Sempre-A
 	Facts: bim:bimbr.código "RQ-8.04"
 	Facts: bim:bimbr.natureza "P"
 	Facts: bim:bimbr.responsável "[ PR ]"
@@ -7730,7 +7730,7 @@ Individual: bim:IDS_BR_RQ-8.04
 Individual: bim:IDS_BR_RQ-8.05
 	Types: bim:BIMBR.Requer
 	Facts: bim:é.pertencente.a bim:IDS_BR_Requisitos
-	Facts: bim:é.quando.aplica bim:IDS_BR_Aplica_Sempre
+	Facts: bim:é.quando.aplica bim:Aplica_Sempre
 	Facts: bim:bimbr.código "RQ-8.05"
 	Facts: bim:bimbr.natureza "F"
 	Facts: bim:bimbr.responsável "[ PR : PFL ]"
@@ -7742,7 +7742,7 @@ Individual: bim:IDS_BR_RQ-8.05
 Individual: bim:IDS_BR_RQ-8.06
 	Types: bim:BIMBR.Requer
 	Facts: bim:é.pertencente.a bim:IDS_BR_Requisitos
-	Facts: bim:é.quando.aplica bim:IDS_BR_Aplica_Sempre-A
+	Facts: bim:é.quando.aplica bim:Aplica_Sempre-A
 	Facts: bim:bimbr.código "RQ-8.06"
 	Facts: bim:bimbr.natureza "P"
 	Facts: bim:bimbr.responsável "[ PFL ]"
@@ -7754,7 +7754,7 @@ Individual: bim:IDS_BR_RQ-8.06
 Individual: bim:IDS_BR_RQ-8.07
 	Types: bim:BIMBR.Requer
 	Facts: bim:é.pertencente.a bim:IDS_BR_Requisitos
-	Facts: bim:é.quando.aplica bim:IDS_BR_Aplica_Sempre
+	Facts: bim:é.quando.aplica bim:Aplica_Sempre
 	Facts: bim:bimbr.código "RQ-8.07"
 	Facts: bim:bimbr.natureza "F"
 	Facts: bim:bimbr.responsável "[ PR ]"
@@ -7766,7 +7766,7 @@ Individual: bim:IDS_BR_RQ-8.07
 Individual: bim:IDS_BR_RQ-8.08
 	Types: bim:BIMBR.Requer
 	Facts: bim:é.pertencente.a bim:IDS_BR_Requisitos
-	Facts: bim:é.quando.aplica bim:IDS_BR_Aplica_Sempre
+	Facts: bim:é.quando.aplica bim:Aplica_Sempre
 	Facts: bim:bimbr.código "RQ-8.08"
 	Facts: bim:bimbr.natureza "F"
 	Facts: bim:bimbr.responsável "[ PR : PFL ]"
@@ -7778,7 +7778,7 @@ Individual: bim:IDS_BR_RQ-8.08
 Individual: bim:IDS_BR_RQ-8.09
 	Types: bim:BIMBR.Requer
 	Facts: bim:é.pertencente.a bim:IDS_BR_Requisitos
-	Facts: bim:é.quando.aplica bim:IDS_BR_Aplica_Sempre
+	Facts: bim:é.quando.aplica bim:Aplica_Sempre
 	Facts: bim:bimbr.código "RQ-8.09"
 	Facts: bim:bimbr.natureza "F"
 	Facts: bim:bimbr.responsável "[ PR : PFL ]"
@@ -7790,7 +7790,7 @@ Individual: bim:IDS_BR_RQ-8.09
 Individual: bim:IDS_BR_RQ-8.10
 	Types: bim:BIMBR.Requer
 	Facts: bim:é.pertencente.a bim:IDS_BR_Requisitos
-	Facts: bim:é.quando.aplica bim:IDS_BR_Aplica_Sempre
+	Facts: bim:é.quando.aplica bim:Aplica_Sempre
 	Facts: bim:bimbr.código "RQ-8.10"
 	Facts: bim:bimbr.natureza "F"
 	Facts: bim:bimbr.responsável "[ PR ]"
@@ -7802,7 +7802,7 @@ Individual: bim:IDS_BR_RQ-8.10
 Individual: bim:IDS_BR_RQ-8.11
 	Types: bim:BIMBR.Requer
 	Facts: bim:é.pertencente.a bim:IDS_BR_Requisitos
-	Facts: bim:é.quando.aplica bim:IDS_BR_Aplica_Sempre
+	Facts: bim:é.quando.aplica bim:Aplica_Sempre
 	Facts: bim:bimbr.código "RQ-8.11"
 	Facts: bim:bimbr.natureza "F"
 	Facts: bim:bimbr.responsável "[ PR : PFL ]"
@@ -7814,7 +7814,7 @@ Individual: bim:IDS_BR_RQ-8.11
 Individual: bim:IDS_BR_RQ-8.12
 	Types: bim:BIMBR.Requer
 	Facts: bim:é.pertencente.a bim:IDS_BR_Requisitos
-	Facts: bim:é.quando.aplica bim:IDS_BR_Aplica_Sempre-A
+	Facts: bim:é.quando.aplica bim:Aplica_Sempre-A
 	Facts: bim:bimbr.código "RQ-8.12"
 	Facts: bim:bimbr.natureza "P"
 	Facts: bim:bimbr.responsável "[ PR ]"
@@ -7826,7 +7826,7 @@ Individual: bim:IDS_BR_RQ-8.12
 Individual: bim:IDS_BR_RQ-8.13
 	Types: bim:BIMBR.Requer
 	Facts: bim:é.pertencente.a bim:IDS_BR_Requisitos
-	Facts: bim:é.quando.aplica bim:IDS_BR_Aplica_Sempre
+	Facts: bim:é.quando.aplica bim:Aplica_Sempre
 	Facts: bim:bimbr.código "RQ-8.13"
 	Facts: bim:bimbr.natureza "F"
 	Facts: bim:bimbr.responsável "[ PR : PFL ]"
@@ -7838,7 +7838,7 @@ Individual: bim:IDS_BR_RQ-8.13
 Individual: bim:IDS_BR_RQ-9.01
 	Types: bim:BIMBR.Requer
 	Facts: bim:é.pertencente.a bim:IDS_BR_Requisitos
-	Facts: bim:é.quando.aplica bim:IDS_BR_Aplica_BEP
+	Facts: bim:é.quando.aplica bim:Aplica_BEP
 	Facts: bim:bimbr.código "RQ-9.01"
 	Facts: bim:bimbr.natureza "C"
 	Facts: bim:bimbr.responsável "[ PFL ]"
@@ -7850,7 +7850,7 @@ Individual: bim:IDS_BR_RQ-9.01
 Individual: bim:IDS_BR_RQ-9.02
 	Types: bim:BIMBR.Requer
 	Facts: bim:é.pertencente.a bim:IDS_BR_Requisitos
-	Facts: bim:é.quando.aplica bim:IDS_BR_Aplica_Sempre-A
+	Facts: bim:é.quando.aplica bim:Aplica_Sempre-A
 	Facts: bim:bimbr.código "RQ-9.02"
 	Facts: bim:bimbr.natureza "P"
 	Facts: bim:bimbr.responsável "[ PFL ]"
@@ -7862,7 +7862,7 @@ Individual: bim:IDS_BR_RQ-9.02
 Individual: bim:IDS_BR_RQ-9.03
 	Types: bim:BIMBR.Requer
 	Facts: bim:é.pertencente.a bim:IDS_BR_Requisitos
-	Facts: bim:é.quando.aplica bim:IDS_BR_Aplica_Sempre
+	Facts: bim:é.quando.aplica bim:Aplica_Sempre
 	Facts: bim:bimbr.código "RQ-9.03"
 	Facts: bim:bimbr.natureza "F"
 	Facts: bim:bimbr.responsável "[ PFL ]"
@@ -7874,7 +7874,7 @@ Individual: bim:IDS_BR_RQ-9.03
 Individual: bim:IDS_BR_RQ-9.04
 	Types: bim:BIMBR.Requer
 	Facts: bim:é.pertencente.a bim:IDS_BR_Requisitos
-	Facts: bim:é.quando.aplica bim:IDS_BR_Aplica_Sempre
+	Facts: bim:é.quando.aplica bim:Aplica_Sempre
 	Facts: bim:bimbr.código "RQ-9.04"
 	Facts: bim:bimbr.natureza "F"
 	Facts: bim:bimbr.responsável "[ PR ]"
@@ -7886,7 +7886,7 @@ Individual: bim:IDS_BR_RQ-9.04
 Individual: bim:IDS_BR_RQ-9.05
 	Types: bim:BIMBR.Requer
 	Facts: bim:é.pertencente.a bim:IDS_BR_Requisitos
-	Facts: bim:é.quando.aplica bim:IDS_BR_Aplica_Sempre
+	Facts: bim:é.quando.aplica bim:Aplica_Sempre
 	Facts: bim:bimbr.código "RQ-9.05"
 	Facts: bim:bimbr.natureza "F"
 	Facts: bim:bimbr.responsável "[ PFL ]"
@@ -7898,7 +7898,7 @@ Individual: bim:IDS_BR_RQ-9.05
 Individual: bim:IDS_BR_RQ-9.06
 	Types: bim:BIMBR.Requer
 	Facts: bim:é.pertencente.a bim:IDS_BR_Requisitos
-	Facts: bim:é.quando.aplica bim:IDS_BR_Aplica_Sempre
+	Facts: bim:é.quando.aplica bim:Aplica_Sempre
 	Facts: bim:bimbr.código "RQ-9.06"
 	Facts: bim:bimbr.natureza "F"
 	Facts: bim:bimbr.responsável "[ PFL ]"
@@ -7910,7 +7910,7 @@ Individual: bim:IDS_BR_RQ-9.06
 Individual: bim:IDS_BR_RQ-9.07
 	Types: bim:BIMBR.Requer
 	Facts: bim:é.pertencente.a bim:IDS_BR_Requisitos
-	Facts: bim:é.quando.aplica bim:IDS_BR_Aplica_CDE
+	Facts: bim:é.quando.aplica bim:Aplica_CDE
 	Facts: bim:bimbr.código "RQ-9.07"
 	Facts: bim:bimbr.natureza "C"
 	Facts: bim:bimbr.responsável "[ PFL ]"
@@ -7922,7 +7922,7 @@ Individual: bim:IDS_BR_RQ-9.07
 Individual: bim:IDS_BR_RQ-9.08
 	Types: bim:BIMBR.Requer
 	Facts: bim:é.pertencente.a bim:IDS_BR_Requisitos
-	Facts: bim:é.quando.aplica bim:IDS_BR_Aplica_Sempre
+	Facts: bim:é.quando.aplica bim:Aplica_Sempre
 	Facts: bim:bimbr.código "RQ-9.08"
 	Facts: bim:bimbr.natureza "F"
 	Facts: bim:bimbr.responsável "[ PR ]"
@@ -7934,7 +7934,7 @@ Individual: bim:IDS_BR_RQ-9.08
 Individual: bim:IDS_BR_RQ-9.09
 	Types: bim:BIMBR.Requer
 	Facts: bim:é.pertencente.a bim:IDS_BR_Requisitos
-	Facts: bim:é.quando.aplica bim:IDS_BR_Aplica_Sempre
+	Facts: bim:é.quando.aplica bim:Aplica_Sempre
 	Facts: bim:bimbr.código "RQ-9.09"
 	Facts: bim:bimbr.natureza "F"
 	Facts: bim:bimbr.responsável "[ PFL ]"
@@ -7946,7 +7946,7 @@ Individual: bim:IDS_BR_RQ-9.09
 Individual: bim:IDS_BR_RQ-9.10
 	Types: bim:BIMBR.Requer
 	Facts: bim:é.pertencente.a bim:IDS_BR_Requisitos
-	Facts: bim:é.quando.aplica bim:IDS_BR_Aplica_Sempre
+	Facts: bim:é.quando.aplica bim:Aplica_Sempre
 	Facts: bim:bimbr.código "RQ-9.10"
 	Facts: bim:bimbr.natureza "F"
 	Facts: bim:bimbr.responsável "[ PFL : PR ]"
@@ -7955,142 +7955,142 @@ Individual: bim:IDS_BR_RQ-9.10
 	Facts: bim:bimbr.ativo "Sim"
 	Facts: bim:bimbr.requisito "Os recursos fornecidos pela parte requerente e declarados verificados no Apêndice H (modelo de referência, bibliotecas com classificação e propriedades da contratação, modelos de documento) devem ser usados como fornecidos. A parte fornecedora líder comunica, na mobilização, inconsistência encontrada neles; a correção é da parte requerente e registrada em registro de decisão."
 
-Individual: bim:IDS_BR_Aplica_BEP
+Individual: bim:Aplica_BEP
 	Types: bim:BIMBR.Aplicar
 	Facts: bim:é.pertencente.a bim:IDS_BR_Aplicabilidade
 	Facts: bim:quando.aplica "[ Ficha exige BEP pré-contratual ]"
 
-Individual: bim:IDS_BR_Aplica_CDE
+Individual: bim:Aplica_CDE
 	Types: bim:BIMBR.Aplicar
 	Facts: bim:é.pertencente.a bim:IDS_BR_Aplicabilidade
 	Facts: bim:quando.aplica "[ CDE fornecido pela parte fornecedora líder ou treinamento exigido na ficha ]"
 
-Individual: bim:IDS_BR_Aplica_GEO
+Individual: bim:Aplica_GEO
 	Types: bim:BIMBR.Aplicar
 	Facts: bim:é.pertencente.a bim:IDS_BR_Aplicabilidade
 	Facts: bim:quando.aplica "[ Ficha admite registros de campo georreferenciados ]"
 
-Individual: bim:IDS_BR_Aplica_MD1
+Individual: bim:Aplica_MD1
 	Types: bim:BIMBR.Aplicar
 	Facts: bim:é.pertencente.a bim:IDS_BR_Aplicabilidade
 	Facts: bim:quando.aplica "[ Modificador MD-1 ]"
 
-Individual: bim:IDS_BR_Aplica_MD2
+Individual: bim:Aplica_MD2
 	Types: bim:BIMBR.Aplicar
 	Facts: bim:é.pertencente.a bim:IDS_BR_Aplicabilidade
 	Facts: bim:quando.aplica "[ Modificador MD-2 ]"
 
-Individual: bim:IDS_BR_Aplica_MD3
+Individual: bim:Aplica_MD3
 	Types: bim:BIMBR.Aplicar
 	Facts: bim:é.pertencente.a bim:IDS_BR_Aplicabilidade
 	Facts: bim:quando.aplica "[ Modificador MD-3 ]"
 
-Individual: bim:IDS_BR_Aplica_MD3-T
+Individual: bim:Aplica_MD3-T
 	Types: bim:BIMBR.Aplicar
 	Facts: bim:é.pertencente.a bim:IDS_BR_Aplicabilidade
 	Facts: bim:quando.aplica "[ Modificador MD-3 Recursos de transferência ]"
 
-Individual: bim:IDS_BR_Aplica_MD4
+Individual: bim:Aplica_MD4
 	Types: bim:BIMBR.Aplicar
 	Facts: bim:é.pertencente.a bim:IDS_BR_Aplicabilidade
 	Facts: bim:quando.aplica "[ Modificador MD-4 ]"
 
-Individual: bim:IDS_BR_Aplica_MD4-Sem
+Individual: bim:Aplica_MD4-Sem
 	Types: bim:BIMBR.Aplicar
 	Facts: bim:é.pertencente.a bim:IDS_BR_Aplicabilidade
 	Facts: bim:quando.aplica "[ MD-4 Sem Modificador ]"
 
-Individual: bim:IDS_BR_Aplica_OB_01
+Individual: bim:Aplica_OB_01
 	Types: bim:BIMBR.Aplicar
 	Facts: bim:é.pertencente.a bim:IDS_BR_Aplicabilidade
 	Facts: bim:quando.aplica "[ OB-1 ]"
 
-Individual: bim:IDS_BR_Aplica_OB_03
+Individual: bim:Aplica_OB_03
 	Types: bim:BIMBR.Aplicar
 	Facts: bim:é.pertencente.a bim:IDS_BR_Aplicabilidade
 	Facts: bim:quando.aplica "[ OB-3 ]"
 
-Individual: bim:IDS_BR_Aplica_OB_03-04
+Individual: bim:Aplica_OB_03-04
 	Types: bim:BIMBR.Aplicar
 	Facts: bim:é.pertencente.a bim:IDS_BR_Aplicabilidade
 	Facts: bim:quando.aplica "[ OB-3 : OB-4 modelos fornecidos ]"
 
-Individual: bim:IDS_BR_Aplica_OB_05
+Individual: bim:Aplica_OB_05
 	Types: bim:BIMBR.Aplicar
 	Facts: bim:é.pertencente.a bim:IDS_BR_Aplicabilidade
 	Facts: bim:quando.aplica "[ OB-5 ]"
 
-Individual: bim:IDS_BR_Aplica_OB_06
+Individual: bim:Aplica_OB_06
 	Types: bim:BIMBR.Aplicar
 	Facts: bim:é.pertencente.a bim:IDS_BR_Aplicabilidade
 	Facts: bim:quando.aplica "[ OB-6 ]"
 
-Individual: bim:IDS_BR_Aplica_OB_07
+Individual: bim:Aplica_OB_07
 	Types: bim:BIMBR.Aplicar
 	Facts: bim:é.pertencente.a bim:IDS_BR_Aplicabilidade
 	Facts: bim:quando.aplica "[ OB-7 ]"
 
-Individual: bim:IDS_BR_Aplica_OB_08
+Individual: bim:Aplica_OB_08
 	Types: bim:BIMBR.Aplicar
 	Facts: bim:é.pertencente.a bim:IDS_BR_Aplicabilidade
 	Facts: bim:quando.aplica "[ OB-8 ]"
 
-Individual: bim:IDS_BR_Aplica_Sempre
+Individual: bim:Aplica_Sempre
 	Types: bim:BIMBR.Aplicar
 	Facts: bim:é.pertencente.a bim:IDS_BR_Aplicabilidade
 	Facts: bim:quando.aplica "[ Sempre ]"
 
-Individual: bim:IDS_BR_Aplica_Sempre-A
+Individual: bim:Aplica_Sempre-A
 	Types: bim:BIMBR.Aplicar
 	Facts: bim:é.pertencente.a bim:IDS_BR_Aplicabilidade
 	Facts: bim:quando.aplica "[ Sempre - valor no Apêndice A ]"
 
-Individual: bim:IDS_BR_Aplica_U_06
+Individual: bim:Aplica_U_06
 	Types: bim:BIMBR.Aplicar
 	Facts: bim:é.pertencente.a bim:IDS_BR_Aplicabilidade
 	Facts: bim:quando.aplica "[ U-06 Selecionado ]"
 
-Individual: bim:IDS_BR_Aplica_U_06-08-09-10
+Individual: bim:Aplica_U_06-08-09-10
 	Types: bim:BIMBR.Aplicar
 	Facts: bim:é.pertencente.a bim:IDS_BR_Aplicabilidade
 	Facts: bim:quando.aplica "[ U-06 : U-08 : U-09 : U-10 ]"
 
-Individual: bim:IDS_BR_Aplica_U_06-10
+Individual: bim:Aplica_U_06-10
 	Types: bim:BIMBR.Aplicar
 	Facts: bim:é.pertencente.a bim:IDS_BR_Aplicabilidade
 	Facts: bim:quando.aplica "[ U-06 : U-10 Selecionados ]"
 
-Individual: bim:IDS_BR_Aplica_U_06-F
+Individual: bim:Aplica_U_06-F
 	Types: bim:BIMBR.Aplicar
 	Facts: bim:é.pertencente.a bim:IDS_BR_Aplicabilidade
 	Facts: bim:quando.aplica "[ U-06 Selecionado Apêndice F preenchido]"
 
-Individual: bim:IDS_BR_Aplica_U_08
+Individual: bim:Aplica_U_08
 	Types: bim:BIMBR.Aplicar
 	Facts: bim:é.pertencente.a bim:IDS_BR_Aplicabilidade
 	Facts: bim:quando.aplica "[ U-08 Selecionado ]"
 
-Individual: bim:IDS_BR_Aplica_U_08-09
+Individual: bim:Aplica_U_08-09
 	Types: bim:BIMBR.Aplicar
 	Facts: bim:é.pertencente.a bim:IDS_BR_Aplicabilidade
 	Facts: bim:quando.aplica "[ U-08 : U09 Selecionados ]"
 
-Individual: bim:IDS_BR_Aplica_U_10
+Individual: bim:Aplica_U_10
 	Types: bim:BIMBR.Aplicar
 	Facts: bim:é.pertencente.a bim:IDS_BR_Aplicabilidade
 	Facts: bim:quando.aplica "[ U-10 Selecionado ]"
 
-Individual: bim:IDS_BR_Aplica_U_10a
+Individual: bim:Aplica_U_10a
 	Types: bim:BIMBR.Aplicar
 	Facts: bim:é.pertencente.a bim:IDS_BR_Aplicabilidade
 	Facts: bim:quando.aplica "[ U-10 Selecionado-sem modificador MD-4 ]"
 
-Individual: bim:IDS_BR_Aplica_U_11-F5-F6
+Individual: bim:Aplica_U_11-F5-F6
 	Types: bim:BIMBR.Aplicar
 	Facts: bim:é.pertencente.a bim:IDS_BR_Aplicabilidade
 	Facts: bim:quando.aplica "[ U-11 : F5 : F6 abrangidas ]"
 
-Individual: bim:IDS_BR_Aplica_U_14
+Individual: bim:Aplica_U_14
 	Types: bim:BIMBR.Aplicar
 	Facts: bim:é.pertencente.a bim:IDS_BR_Aplicabilidade
 	Facts: bim:quando.aplica "[ U-14 Selecionado ]"
@@ -8098,106 +8098,106 @@ Individual: bim:IDS_BR_Aplica_U_14
 Individual: bim:F0
 	Types: bim:BIMBR.Fase
 	Facts: bim:é.pertencente.a bim:IDS_BR_A
-	Facts: bim:é.antes.de bim:F1
 	Facts: bim:é.pertencente.a bim:IDS_BR_Bloco_2
 	Facts: bim:é.bimbr.eixo bim:IDS_BR_Fase
+	Facts: bim:é.antes.de bim:F1
 	Facts: bim:bimbr.código "A2.F0"
 	Facts: bim:bimbr.apêndice "Anexo A"
 	Facts: bim:bimbr.ficha.bloco "Bloco 2"
-	Facts: bim:descrição "F0 Planejamento e condições existentes"
 	Facts: bim:como.registrar "S ou N (seção 4.4; RQ-1.02)"
 	Facts: bim:bimbr.valor "Colocar o valor do projeto"
+	Facts: bim:descrição "F0 Planejamento e condições existentes"
 
 Individual: bim:F1
 	Types: bim:BIMBR.Fase
 	Facts: bim:é.pertencente.a bim:IDS_BR_A
-	Facts: bim:é.antes.de bim:F2
 	Facts: bim:é.pertencente.a bim:IDS_BR_Bloco_2
 	Facts: bim:é.bimbr.eixo bim:IDS_BR_Fase
+	Facts: bim:é.antes.de bim:F2
 	Facts: bim:bimbr.código "A2.F1"
 	Facts: bim:bimbr.apêndice "Anexo A"
 	Facts: bim:bimbr.ficha.bloco "Bloco 2"
-	Facts: bim:descrição "F1 Estudo preliminar"
 	Facts: bim:como.registrar "S ou N (seção 4.4; RQ-1.02)"
 	Facts: bim:bimbr.valor "Colocar o valor do projeto"
+	Facts: bim:descrição "F1 Estudo preliminar"
 
 Individual: bim:F2
 	Types: bim:BIMBR.Fase
 	Facts: bim:é.pertencente.a bim:IDS_BR_A
-	Facts: bim:é.antes.de bim:F3
 	Facts: bim:é.pertencente.a bim:IDS_BR_Bloco_2
 	Facts: bim:é.bimbr.eixo bim:IDS_BR_Fase
+	Facts: bim:é.antes.de bim:F3
 	Facts: bim:bimbr.código "A2.F2"
 	Facts: bim:bimbr.apêndice "Anexo A"
 	Facts: bim:bimbr.ficha.bloco "Bloco 2"
-	Facts: bim:descrição "F2 Anteprojeto"
 	Facts: bim:como.registrar "S ou N (seção 4.4; RQ-1.02)"
 	Facts: bim:bimbr.valor "Colocar o valor do projeto"
+	Facts: bim:descrição "F2 Anteprojeto"
 
 Individual: bim:F3
 	Types: bim:BIMBR.Fase
 	Facts: bim:é.pertencente.a bim:IDS_BR_A
-	Facts: bim:é.antes.de bim:F4
 	Facts: bim:é.pertencente.a bim:IDS_BR_Bloco_2
 	Facts: bim:é.bimbr.eixo bim:IDS_BR_Fase
+	Facts: bim:é.antes.de bim:F4
 	Facts: bim:bimbr.código "A2.F3"
 	Facts: bim:bimbr.apêndice "Anexo A"
 	Facts: bim:bimbr.ficha.bloco "Bloco 2"
-	Facts: bim:descrição "F3 Projeto básico"
 	Facts: bim:como.registrar "S ou N (seção 4.4; RQ-1.02)"
 	Facts: bim:bimbr.valor "Colocar o valor do projeto"
+	Facts: bim:descrição "F3 Projeto básico"
 
 Individual: bim:F4
 	Types: bim:BIMBR.Fase
 	Facts: bim:é.pertencente.a bim:IDS_BR_A
-	Facts: bim:é.antes.de bim:F5
 	Facts: bim:é.pertencente.a bim:IDS_BR_Bloco_2
 	Facts: bim:é.bimbr.eixo bim:IDS_BR_Fase
+	Facts: bim:é.antes.de bim:F5
 	Facts: bim:bimbr.código "A2.F4"
 	Facts: bim:bimbr.apêndice "Anexo A"
 	Facts: bim:bimbr.ficha.bloco "Bloco 2"
-	Facts: bim:descrição "F4 Projeto executivo"
 	Facts: bim:como.registrar "S ou N (seção 4.4; RQ-1.02)"
 	Facts: bim:bimbr.valor "Colocar o valor do projeto"
+	Facts: bim:descrição "F4 Projeto executivo"
 
 Individual: bim:F5
 	Types: bim:BIMBR.Fase
 	Facts: bim:é.pertencente.a bim:IDS_BR_A
-	Facts: bim:é.antes.de bim:F6
 	Facts: bim:é.pertencente.a bim:IDS_BR_Bloco_2
 	Facts: bim:é.bimbr.eixo bim:IDS_BR_Fase
+	Facts: bim:é.antes.de bim:F6
 	Facts: bim:bimbr.código "A2.F5"
 	Facts: bim:bimbr.apêndice "Anexo A"
 	Facts: bim:bimbr.ficha.bloco "Bloco 2"
-	Facts: bim:descrição "F5 Execução"
 	Facts: bim:como.registrar "S ou N (seção 4.4; RQ-1.02)"
 	Facts: bim:bimbr.valor "Colocar o valor do projeto"
+	Facts: bim:descrição "F5 Execução"
 
 Individual: bim:F6
 	Types: bim:BIMBR.Fase
 	Facts: bim:é.pertencente.a bim:IDS_BR_A
-	Facts: bim:é.antes.de bim:F7
 	Facts: bim:é.pertencente.a bim:IDS_BR_Bloco_2
 	Facts: bim:é.bimbr.eixo bim:IDS_BR_Fase
+	Facts: bim:é.antes.de bim:F7
 	Facts: bim:bimbr.código "A2.F6"
 	Facts: bim:bimbr.apêndice "Anexo A"
 	Facts: bim:bimbr.ficha.bloco "Bloco 2"
-	Facts: bim:descrição "F6 Como construído e recebimento"
 	Facts: bim:como.registrar "S ou N (seção 4.4; RQ-1.02)"
 	Facts: bim:bimbr.valor "Colocar o valor do projeto"
+	Facts: bim:descrição "F6 Como construído e recebimento"
 
 Individual: bim:F7
 	Types: bim:BIMBR.Fase
 	Facts: bim:é.pertencente.a bim:IDS_BR_A
-	Facts: bim:é.depois.de bim:F6
 	Facts: bim:é.pertencente.a bim:IDS_BR_Bloco_2
 	Facts: bim:é.bimbr.eixo bim:IDS_BR_Fase
+	Facts: bim:é.depois.de bim:F6
 	Facts: bim:bimbr.código "A2.F7"
 	Facts: bim:bimbr.apêndice "Anexo A"
 	Facts: bim:bimbr.ficha.bloco "Bloco 2"
-	Facts: bim:descrição "F7 Operação e manutenção"
 	Facts: bim:como.registrar "S ou N (seção 4.4; RQ-1.02)"
 	Facts: bim:bimbr.valor "Colocar o valor do projeto"
+	Facts: bim:descrição "F7 Operação e manutenção"
 
 Individual: bim:Projeto
 	Types: bim:BIMBR.Objeto
@@ -8379,17 +8379,17 @@ Individual: bim:Ele_Luminária
 	Facts: bim:é.pertencente.a bim:IDS_BR_C
 	Facts: bim:descrição "Luminária"
 
-Individual: bim:AVAC_Equipo
+Individual: bim:Avac_Equipo
 	Types: bim:BIMBR.Objeto
 	Facts: bim:é.pertencente.a bim:IDS_BR_C
 	Facts: bim:descrição "Equipamento de climatização"
 
-Individual: bim:AVAC_Duto
+Individual: bim:Avac_Duto
 	Types: bim:BIMBR.Objeto
 	Facts: bim:é.pertencente.a bim:IDS_BR_C
 	Facts: bim:descrição "Duto de ar"
 
-Individual: bim:AVAC_Difusor
+Individual: bim:Avac_Difusor
 	Types: bim:BIMBR.Objeto
 	Facts: bim:é.pertencente.a bim:IDS_BR_C
 	Facts: bim:descrição "Difusor / grelha"
@@ -95552,5 +95552,5 @@ DataProperty: bim:zona.pública
 
 #################################################################
 ##  Fim da Ontologia OSM
-##  Criada em 16/12/2026 19:55:11
+##  Criada em 16/12/2026 21:27:21
 #################################################################
