@@ -2,13 +2,13 @@
 type: NBR15965_0M
 título: Arquivo de consulta do tema NBR15965_0M
 autor: Prof. José Luis Menegotto (UFRJ/POLI/DEG)
-data: 17/12/2026 18:00:14
+data: 17/12/2026 18:03:02
 ---
 ```yaml
 
 Ontologia:
   Informação:
-          DataHora: "17/12/2026 17:59:06"
+          DataHora: "17/12/2026 18:01:50"
           Projeto-Cidade: "Rio de Janeiro"
           Projeto-Endereço: "Athos da Silveira Ramos 149"
           Projeto-Prédio: "Centro de Tecnologia"
@@ -7907,7 +7907,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Projeto
-        classe: objeto
+        classe: BIMBR.Objeto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -7915,7 +7915,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Terreno
-        classe: objeto
+        classe: BIMBR.Objeto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -7923,7 +7923,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Edifício
-        classe: objeto
+        classe: BIMBR.Objeto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -7931,7 +7931,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Pavimento
-        classe: objeto
+        classe: BIMBR.Objeto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -7939,7 +7939,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Pare_Ved
-        classe: objeto
+        classe: BIMBR.Objeto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -7947,7 +7947,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Ambi
-        classe: objeto
+        classe: BIMBR.Objeto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -7955,7 +7955,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Porta
-        classe: objeto
+        classe: BIMBR.Objeto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -7963,7 +7963,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Janela
-        classe: objeto
+        classe: BIMBR.Objeto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -7971,7 +7971,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Piso_Aca
-        classe: objeto
+        classe: BIMBR.Objeto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -7979,7 +7979,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Forro
-        classe: objeto
+        classe: BIMBR.Objeto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -7987,7 +7987,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Pare_Aca
-        classe: objeto
+        classe: BIMBR.Objeto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -7995,7 +7995,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Cobertura
-        classe: objeto
+        classe: BIMBR.Objeto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -8003,7 +8003,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Escada
-        classe: objeto
+        classe: BIMBR.Objeto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -8011,7 +8011,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Rampa
-        classe: objeto
+        classe: BIMBR.Objeto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -8019,7 +8019,7 @@ Ontologia:
 
     - Indivíduo:
         nome: GuardaCorpo
-        classe: objeto
+        classe: BIMBR.Objeto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -8027,7 +8027,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Equi_San
-        classe: objeto
+        classe: BIMBR.Objeto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -8035,7 +8035,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Estr_Fund
-        classe: objeto
+        classe: BIMBR.Objeto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -8043,7 +8043,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Estr_Esta
-        classe: objeto
+        classe: BIMBR.Objeto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -8051,7 +8051,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Estr_Pila
-        classe: objeto
+        classe: BIMBR.Objeto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -8059,7 +8059,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Estr_Viga
-        classe: objeto
+        classe: BIMBR.Objeto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -8067,7 +8067,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Estr_Laje
-        classe: objeto
+        classe: BIMBR.Objeto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -8075,7 +8075,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Estr_Pare
-        classe: objeto
+        classe: BIMBR.Objeto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -8083,7 +8083,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Estr_Arma
-        classe: objeto
+        classe: BIMBR.Objeto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -8091,7 +8091,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Hid_Tubo
-        classe: objeto
+        classe: BIMBR.Objeto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -8099,7 +8099,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Hid_Conexão
-        classe: objeto
+        classe: BIMBR.Objeto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -8107,7 +8107,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Hid_Registro
-        classe: objeto
+        classe: BIMBR.Objeto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -8115,7 +8115,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Hid_Reserva
-        classe: objeto
+        classe: BIMBR.Objeto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -8123,7 +8123,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Esg_Tubo
-        classe: objeto
+        classe: BIMBR.Objeto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -8131,7 +8131,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Esg_Caixa
-        classe: objeto
+        classe: BIMBR.Objeto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -8139,7 +8139,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Ele_Quadro
-        classe: objeto
+        classe: BIMBR.Objeto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -8147,7 +8147,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Ele_Disjuntor
-        classe: objeto
+        classe: BIMBR.Objeto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -8155,7 +8155,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Ele_Eletroduto
-        classe: objeto
+        classe: BIMBR.Objeto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -8163,7 +8163,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Ele_Circuito
-        classe: objeto
+        classe: BIMBR.Objeto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -8171,7 +8171,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Ele_Tomada
-        classe: objeto
+        classe: BIMBR.Objeto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -8179,7 +8179,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Ele_Interruptor
-        classe: objeto
+        classe: BIMBR.Objeto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -8187,7 +8187,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Ele_Luminária
-        classe: objeto
+        classe: BIMBR.Objeto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -8195,7 +8195,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Avac_Equipo
-        classe: objeto
+        classe: BIMBR.Objeto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -8203,7 +8203,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Avac_Duto
-        classe: objeto
+        classe: BIMBR.Objeto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -8211,7 +8211,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Avac_Difusor
-        classe: objeto
+        classe: BIMBR.Objeto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -8219,7 +8219,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Inc_Hidrante
-        classe: objeto
+        classe: BIMBR.Objeto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -8227,7 +8227,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Inc_Detetor
-        classe: objeto
+        classe: BIMBR.Objeto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
@@ -8235,7 +8235,7 @@ Ontologia:
 
     - Indivíduo:
         nome: SPDA
-        classe: objeto
+        classe: BIMBR.Objeto
         Fatos:
           é.pertencente.a: "IDS_NACIONAL"
           é.pertencente.a: "IDS_BR_C"
