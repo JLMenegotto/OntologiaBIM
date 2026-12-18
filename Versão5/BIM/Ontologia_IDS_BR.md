@@ -2,13 +2,13 @@
 type: IDS_BR
 título: Arquivo de consulta do tema IDS_BR
 autor: Prof. José Luis Menegotto (UFRJ/POLI/DEG)
-data: 18/12/2026 15:07:39
+data: 18/12/2026 15:48:28
 ---
 ```yaml
 
 Ontologia:
   Informação:
-          DataHora: "18/12/2026 15:06:39"
+          DataHora: "18/12/2026 15:47:32"
           Projeto-Cidade: "Rio de Janeiro"
           Projeto-Endereço: "Athos da Silveira Ramos 149"
           Projeto-Prédio: "Centro de Tecnologia"
@@ -6224,10 +6224,10 @@ Ontologia:
           ids.id: "BIM_BR - RQ_TER_016"
           ids.nome: "BIM_BR - RQ_TER_016"
           req.instrução: "Em Fase: F0 - Código: C-02 - Objeto: Terreno - Requisito: Endereço do empreendimento (país, UF, município, CEP, logradouro) — no IFC4, SiteAddress (IfcPostalAddress); no IFC4X3_ADD2, Pset_Address"
-          req.pset: "PEnum_AddressType"
-          req.propriedade.nome: "[ Country : Town : PostalCode : AddressLines ]"
-          req.dado.tipo: "IFCLABEL"
-          req.propriedade.valor: "Valor textual do endereço a verificar"
+          req.pset: "Pset_Address"
+          req.propriedade.nome: "[ Country : Region : Town : PostalCode : AddressLines ]"
+          req.dado.tipo: "[ IFCLABEL : IFCLABEL : IFCLABEL : IFCLABEL : IFCTEXT ]"
+          req.propriedade.valor: "[ Verifica1 : Verifica2 : Verifica3 : Verifica4 :  Verifica5 ]"
 
     - Indivíduo:
         nome: RQ_TER_017
@@ -6245,10 +6245,10 @@ Ontologia:
           ids.id: "BIM_BR - RQ_TER_017"
           ids.nome: "BIM_BR - RQ_TER_017"
           req.instrução: "Em Fase: F1 - Código: C-02 - Objeto: Terreno - Requisito: Endereço do empreendimento (país, UF, município, CEP, logradouro) — no IFC4, SiteAddress (IfcPostalAddress); no IFC4X3_ADD2, Pset_Address"
-          req.pset: "PEnum_AddressType"
-          req.propriedade.nome: "[ Country : Town : PostalCode : AddressLines ]"
-          req.dado.tipo: "IFCLABEL"
-          req.propriedade.valor: "Valor textual do endereço a verificar"
+          req.pset: "Pset_Address"
+          req.propriedade.nome: "[ Country : Region : Town : PostalCode : AddressLines ]"
+          req.dado.tipo: "[ IFCLABEL : IFCLABEL : IFCLABEL : IFCLABEL : IFCTEXT ]"
+          req.propriedade.valor: "[ Verifica1 : Verifica2 : Verifica3 :  : Verifica4 :  Verifica5 ]"
 
     - Indivíduo:
         nome: RQ_TER_018
@@ -6266,10 +6266,10 @@ Ontologia:
           ids.id: "BIM_BR - RQ_TER_018"
           ids.nome: "BIM_BR - RQ_TER_018"
           req.instrução: "Em Fase: F2 - Código: C-02 - Objeto: Terreno - Requisito: Endereço do empreendimento (país, UF, município, CEP, logradouro) — no IFC4, SiteAddress (IfcPostalAddress); no IFC4X3_ADD2, Pset_Address"
-          req.pset: "PEnum_AddressType"
-          req.propriedade.nome: "[ Country : Town : PostalCode : AddressLines ]"
-          req.dado.tipo: "IFCLABEL"
-          req.propriedade.valor: "Valor textual do endereço a verificar"
+          req.pset: "Pset_Address"
+          req.propriedade.nome: "[ Country : Region : Town : PostalCode : AddressLines ]"
+          req.dado.tipo: "[ IFCLABEL : IFCLABEL : IFCLABEL : IFCLABEL : IFCTEXT ]"
+          req.propriedade.valor: "[ Valor1 : Valor2 : Valor3 : Valor4 : Valor5 ]"
 
     - Indivíduo:
         nome: RQ_TER_019
@@ -6287,10 +6287,10 @@ Ontologia:
           ids.id: "BIM_BR - RQ_TER_019"
           ids.nome: "BIM_BR - RQ_TER_019"
           req.instrução: "Em Fase: F3 - Código: C-02 - Objeto: Terreno - Requisito: Endereço do empreendimento (país, UF, município, CEP, logradouro) — no IFC4, SiteAddress (IfcPostalAddress); no IFC4X3_ADD2, Pset_Address"
-          req.pset: "PEnum_AddressType"
-          req.propriedade.nome: "[ Country : Town : PostalCode : AddressLines ]"
-          req.dado.tipo: "IFCLABEL"
-          req.propriedade.valor: "Valor textual do endereço a verificar"
+          req.pset: "Pset_Address"
+          req.propriedade.nome: "[ Country : Region : Town : PostalCode : AddressLines ]"
+          req.dado.tipo: "[ IFCLABEL : IFCLABEL : IFCLABEL : IFCLABEL : IFCTEXT ]"
+          req.propriedade.valor: "[ Valor1 : Valor2 : Valor3 : Valor4 : Valor5 ]"
 
     - Indivíduo:
         nome: RQ_TER_020
@@ -6308,10 +6308,10 @@ Ontologia:
           ids.id: "BIM_BR - RQ_TER_020"
           ids.nome: "BIM_BR - RQ_TER_020"
           req.instrução: "Em Fase: F4 - Código: C-02 - Objeto: Terreno - Requisito: Endereço do empreendimento (país, UF, município, CEP, logradouro) — no IFC4, SiteAddress (IfcPostalAddress); no IFC4X3_ADD2, Pset_Address"
-          req.pset: "PEnum_AddressType"
-          req.propriedade.nome: "[ Country : Town : PostalCode : AddressLines ]"
-          req.dado.tipo: "IFCLABEL"
-          req.propriedade.valor: "Valor textual do endereço a verificar"
+          req.pset: "Pset_Address"
+          req.propriedade.nome: "[ Country : Region : Town : PostalCode : AddressLines ]"
+          req.dado.tipo: "[ IFCLABEL : IFCLABEL : IFCLABEL : IFCLABEL : IFCTEXT ]"
+          req.propriedade.valor: "[ Valor1 : Valor2 : Valor3 : Valor4 : Valor5 ]"
 
     - Indivíduo:
         nome: RQ_TER_021
@@ -6329,10 +6329,10 @@ Ontologia:
           ids.id: "BIM_BR - RQ_TER_021"
           ids.nome: "BIM_BR - RQ_TER_021"
           req.instrução: "Em Fase: F5 - Código: C-02 - Objeto: Terreno - Requisito: Endereço do empreendimento (país, UF, município, CEP, logradouro) — no IFC4, SiteAddress (IfcPostalAddress); no IFC4X3_ADD2, Pset_Address"
-          req.pset: "PEnum_AddressType"
-          req.propriedade.nome: "[ Country : Town : PostalCode : AddressLines ]"
-          req.dado.tipo: "IFCLABEL"
-          req.propriedade.valor: "Valor textual do endereço a verificar"
+          req.pset: "Pset_Address"
+          req.propriedade.nome: "[ Country : Region : Town : PostalCode : AddressLines ]"
+          req.dado.tipo: "[ IFCLABEL : IFCLABEL : IFCLABEL : IFCLABEL : IFCTEXT ]"
+          req.propriedade.valor: "[ Valor1 : Valor2 : Valor3 : Valor4 : Valor5 ]"
 
     - Indivíduo:
         nome: RQ_TER_022
@@ -6350,10 +6350,10 @@ Ontologia:
           ids.id: "BIM_BR - RQ_TER_022"
           ids.nome: "BIM_BR - RQ_TER_022"
           req.instrução: "Em Fase: F6 - Código: C-02 - Objeto: Terreno - Requisito: Endereço do empreendimento (país, UF, município, CEP, logradouro) — no IFC4, SiteAddress (IfcPostalAddress); no IFC4X3_ADD2, Pset_Address"
-          req.pset: "PEnum_AddressType"
-          req.propriedade.nome: "[ Country : Town : PostalCode : AddressLines ]"
-          req.dado.tipo: "IFCLABEL"
-          req.propriedade.valor: "Valor textual do endereço a verificar"
+          req.pset: "Pset_Address"
+          req.propriedade.nome: "[ Country : Region : Town : PostalCode : AddressLines ]"
+          req.dado.tipo: "[ IFCLABEL : IFCLABEL : IFCLABEL : IFCLABEL : IFCTEXT ]"
+          req.propriedade.valor: "[ Valor1 : Valor2 : Valor3 : Valor4 : Valor5 ]"
 
     - Indivíduo:
         nome: RQ_TER_023
@@ -6371,10 +6371,10 @@ Ontologia:
           ids.id: "BIM_BR - RQ_TER_023"
           ids.nome: "BIM_BR - RQ_TER_023"
           req.instrução: "Em Fase: F7 - Código: C-02 - Objeto: Terreno - Requisito: Endereço do empreendimento (país, UF, município, CEP, logradouro) — no IFC4, SiteAddress (IfcPostalAddress); no IFC4X3_ADD2, Pset_Address"
-          req.pset: "PEnum_AddressType"
-          req.propriedade.nome: "[ Country : Town : PostalCode : AddressLines ]"
-          req.dado.tipo: "IFCLABEL"
-          req.propriedade.valor: "Valor textual do endereço a verificar"
+          req.pset: "Pset_Address"
+          req.propriedade.nome: "[ Country : Region : Town : PostalCode : AddressLines ]"
+          req.dado.tipo: "[ IFCLABEL : IFCLABEL : IFCLABEL : IFCLABEL : IFCTEXT ]"
+          req.propriedade.valor: "[ Valor1 : Valor2 : Valor3 : Valor4 : Valor5 ]"
 
     - Indivíduo:
         nome: RQ_TER_024
