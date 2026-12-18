@@ -2,13 +2,13 @@
 type: IDS_BR
 título: Arquivo de consulta do tema IDS_BR
 autor: Prof. José Luis Menegotto (UFRJ/POLI/DEG)
-data: 18/12/2026 9:42:23
+data: 18/12/2026 9:50:57
 ---
 ```yaml
 
 Ontologia:
   Informação:
-          DataHora: "18/12/2026 9:41:19"
+          DataHora: "18/12/2026 9:49:54"
           Projeto-Cidade: "Rio de Janeiro"
           Projeto-Endereço: "Athos da Silveira Ramos 149"
           Projeto-Prédio: "Centro de Tecnologia"
@@ -46295,8 +46295,8 @@ Ontologia:
         Fatos:
           ids.seção.especificação: "raiz IDS"
           método.revit: "IDS_IDS_Abre"
-          ids.descrição: "Especificação IDS incorporando Requisitos definidos pele Estratégia BIM BR, sincronizado com ontologias"
-          ids.título: "Arquivo IDS BIM BR sincronizado com ontologia"
+          ids.descrição: "Especificação IDS incorporando Requisitos definidos pele Estratégia BIM BR, sincronizado com ontologias. Em Fase de desenvolvimento."
+          ids.título: "Arquivo IDS BIM BR sincronizado com ontologia. (Em desenvolvimento)."
           ids.autor: "jlmenegotto@poli.ufrj.br"
           ids.versão: "Esp. 1.0"
 
@@ -46305,7 +46305,7 @@ Ontologia:
         classe: BIMBR.Nacional
         Fatos:
           é.pertencente.a: "IDS_Projeto_A"
-          ids.descrição: "Conteiner de especificações do Catálogo Nacional de Requisitos."
+          ids.descrição: "Conteiner de especificações do Catálogo Nacional de Requisitos. Em Fase de desenvolvimento."
           ids.id: "Req_Nacional"
 
     - Indivíduo:
@@ -46313,7 +46313,7 @@ Ontologia:
         classe: Especificação.Espacial
         Fatos:
           é.pertencente.a: "Req_Nacional"
-          ids.descrição: "Conteiner de especificação dos Ambientes do projeto."
+          ids.descrição: "Conteiner de especificação dos Ambientes do projeto. Em Fase de desenvolvimento."
           ids.id: "BR_Ambientes"
 
     - Indivíduo:
