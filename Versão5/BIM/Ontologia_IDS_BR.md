@@ -2,13 +2,13 @@
 type: IDS_BR
 título: Arquivo de consulta do tema IDS_BR
 autor: Prof. José Luis Menegotto (UFRJ/POLI/DEG)
-data: 18/12/2026 16:28:17
+data: 18/12/2026 16:40:20
 ---
 ```yaml
 
 Ontologia:
   Informação:
-          DataHora: "18/12/2026 16:27:10"
+          DataHora: "18/12/2026 16:39:25"
           Projeto-Cidade: "Rio de Janeiro"
           Projeto-Endereço: "Athos da Silveira Ramos 149"
           Projeto-Prédio: "Centro de Tecnologia"
@@ -5936,7 +5936,7 @@ Ontologia:
           ids.cardinalidade.min: "1"
           ids.cardinalidade.max: "unbounded"
           req.atributo.nome: "Name"
-          req.atributo.valor: "LOT_[0-9]{3}_RJ"
+          req.atributo.valor: "Regex LOT_[0-9]{3}_RJ"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_TER_001"
           ids.nome: "BIM_BR - RQ_TER_001"
@@ -5955,7 +5955,7 @@ Ontologia:
           ids.cardinalidade.min: "1"
           ids.cardinalidade.max: "unbounded"
           req.atributo.nome: "Name"
-          req.atributo.valor: "LOT_[0-9]{3}_RJ"
+          req.atributo.valor: "Regex LOT_[0-9]{3}_RJ"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_TER_002"
           ids.nome: "BIM_BR - RQ_TER_002"
@@ -5974,7 +5974,7 @@ Ontologia:
           ids.cardinalidade.min: "1"
           ids.cardinalidade.max: "unbounded"
           req.atributo.nome: "Name"
-          req.atributo.valor: "LOT_[0-9]{3}_RJ"
+          req.atributo.valor: "Regex LOT_[0-9]{3}_RJ"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_TER_003"
           ids.nome: "BIM_BR - RQ_TER_003"
@@ -5993,7 +5993,7 @@ Ontologia:
           ids.cardinalidade.min: "1"
           ids.cardinalidade.max: "unbounded"
           req.atributo.nome: "Name"
-          req.atributo.valor: "LOT_[0-9]{3}_RJ"
+          req.atributo.valor: "Regex LOT_[0-9]{3}_RJ"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_TER_004"
           ids.nome: "BIM_BR - RQ_TER_004"
@@ -6012,7 +6012,7 @@ Ontologia:
           ids.cardinalidade.min: "1"
           ids.cardinalidade.max: "unbounded"
           req.atributo.nome: "Name"
-          req.atributo.valor: "LOT_[0-9]{3}_RJ"
+          req.atributo.valor: "Regex LOT_[0-9]{3}_RJ"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_TER_005"
           ids.nome: "BIM_BR - RQ_TER_005"
@@ -6031,7 +6031,7 @@ Ontologia:
           ids.cardinalidade.min: "1"
           ids.cardinalidade.max: "unbounded"
           req.atributo.nome: "Name"
-          req.atributo.valor: "LOT_[0-9]{3}_RJ"
+          req.atributo.valor: "Regex LOT_[0-9]{3}_RJ"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_TER_006"
           ids.nome: "BIM_BR - RQ_TER_006"
@@ -6050,7 +6050,7 @@ Ontologia:
           ids.cardinalidade.min: "1"
           ids.cardinalidade.max: "unbounded"
           req.atributo.nome: "Name"
-          req.atributo.valor: "LOT_[0-9]{3}_RJ"
+          req.atributo.valor: "Regex LOT_[0-9]{3}_RJ"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_TER_007"
           ids.nome: "BIM_BR - RQ_TER_007"
