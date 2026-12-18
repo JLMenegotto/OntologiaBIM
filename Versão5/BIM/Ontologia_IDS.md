@@ -2,13 +2,13 @@
 type: IDS
 título: Arquivo de consulta do tema IDS
 autor: Prof. José Luis Menegotto (UFRJ/POLI/DEG)
-data: 17/12/2026 18:38:22
+data: 18/12/2026 11:31:55
 ---
 ```yaml
 
 Ontologia:
   Informação:
-          DataHora: "17/12/2026 18:08:00"
+          DataHora: "18/12/2026 11:30:39"
           Projeto-Cidade: "Rio de Janeiro"
           Projeto-Endereço: "Athos da Silveira Ramos 149"
           Projeto-Prédio: "Centro de Tecnologia"
@@ -2521,7 +2521,7 @@ Ontologia:
         Niv1: Projeto
         Niv2: De.Especificação
         Niv3: Especificações.Funcionais
-        Niv4: Especificação.Espacial
+        Niv4: Especificação.Predial
       Definição:
         pt: "Declara especificações de Situação."
         es: "Declara las especificaciones del sitio."
@@ -2532,43 +2532,18 @@ Ontologia:
         Niv1: Projeto
         Niv2: De.Especificação
         Niv3: Especificações.Funcionais
-        Niv4: Especificação.Espacial
+        Niv4: Especificação.Predial
       Definição:
         pt: "Declara especificações gerais para o Edifício"
         es: "Declara las especificaciones de construcción"
         en: "Declare Building Specifications"
-
-    - Classe: Requer.Bloco
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação
-        Niv3: Especificações.Funcionais
-        Niv4: Especificação.Espacial
-      Definição:
-        pt: "Declara especificações de Bloco."
-        es: "Declara las especificaciones del bloque."
-        en: "Declare Block specifications."
-
-    - Classe: Requer.Zona
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação
-        Niv3: Especificações.Funcionais
-        Niv4: Especificação.Espacial
-      Definição:
-        pt: "Declara especificações de Zona."
-        es: "Declara las especificaciones de la zona."
-        en: "Declare Zone specifications."
-      Elementos:
-        categoria.revit: "[ OST_MEPZone ]"
-        classe.ifc: "[ IfcSpace ]"
 
     - Classe: Requer.Andar
       Hierarquia:
         Niv1: Projeto
         Niv2: De.Especificação
         Niv3: Especificações.Funcionais
-        Niv4: Especificação.Espacial
+        Niv4: Especificação.Predial
       Definição:
         pt: "Declara especificações gerais para o Andar."
         es: "Declara las especificaciones del suelo."
@@ -2578,6 +2553,17 @@ Ontologia:
         classe.ifc: "[ IfcBuildingStorey ]"
       Códigos:
         código.abnt: "[ 4A.07.10.07 ]"
+
+    - Classe: Requer.Bloco
+      Hierarquia:
+        Niv1: Projeto
+        Niv2: De.Especificação
+        Niv3: Especificações.Funcionais
+        Niv4: Especificação.Predial
+      Definição:
+        pt: "Declara especificações de Bloco."
+        es: "Declara las especificaciones del bloque."
+        en: "Declare Block specifications."
 
     - Classe: Requer.Ambiente
       Hierarquia:
@@ -2594,6 +2580,20 @@ Ontologia:
         classe.ifc: "[ IfcSpace ]"
       Códigos:
         código.abnt: "[ 4A.43.04 ]"
+
+    - Classe: Requer.Zona
+      Hierarquia:
+        Niv1: Projeto
+        Niv2: De.Especificação
+        Niv3: Especificações.Funcionais
+        Niv4: Especificação.Espacial
+      Definição:
+        pt: "Declara especificações de Zona."
+        es: "Declara las especificaciones de la zona."
+        en: "Declare Zone specifications."
+      Elementos:
+        categoria.revit: "[ OST_MEPZone ]"
+        classe.ifc: "[ IfcSpace ]"
 
     - Classe: Requer.Parede
       Hierarquia:
@@ -2772,17 +2772,6 @@ Ontologia:
         es: "Declara que es un código catalogado en la definición de la Estrategia Nacional BIM BR."
         en: "Declare that it is a code cataloged in the definition of the National BIM BR Strategy."
 
-    - Classe: BIMBR.Propriedade
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação
-        Niv3: BIMBR.Especificações
-        Niv4: BIMBR.Especificação
-      Definição:
-        pt: "Declara que é um Detalhe catalogado na definição da Estratégia Nacional BIM BR."
-        es: "Declara que es un detalle catalogado en la definición de la Estrategia Nacional BIM BR."
-        en: "Declare that it is a Detail cataloged in the definition of the National BIM BR Strategy."
-
     - Classe: BIMBR.Edital
       Hierarquia:
         Niv1: Projeto
@@ -2840,17 +2829,6 @@ Ontologia:
         es: "Declara que es un ID catalogado en la definición de la Estrategia Nacional BIM BR."
         en: "Declare that it is an ID cataloged in the definition of the National BIM BR Strategy."
 
-    - Classe: BIMBR.Parâmetro.Atribuído
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação
-        Niv3: BIMBR.Especificações
-        Niv4: BIMBR.Especificação
-      Definição:
-        pt: "Declara que é um Item catalogado na definição da Estratégia Nacional BIM BR."
-        es: "Declara que es un Artículo catalogado en la definición de la Estrategia Nacional BIM BR."
-        en: "Declare that it is an Item cataloged in the definition of the National BIM BR Strategy."
-
     - Classe: BIMBR.Modificador
       Hierarquia:
         Niv1: Projeto
@@ -2862,6 +2840,17 @@ Ontologia:
         es: "Declara que es un modificador catalogado en la definición de la Estrategia Nacional BIM BR."
         en: "Declare that it is a Modifier cataloged in the definition of the National BIM BR Strategy."
 
+    - Classe: BIMBR.Nacional
+      Hierarquia:
+        Niv1: Projeto
+        Niv2: De.Especificação
+        Niv3: BIMBR.Especificações
+        Niv4: BIMBR.Especificação
+      Definição:
+        pt: "Declara que é um Catálogo de requisitos da Estratégia Nacional BIM BR."
+        es: "Declara que es un Catálogo de requisitos da Estrategia Nacional BIM BR."
+        en: "Declare that it is a requirement cataloged of the National BIM BR Strategy."
+
     - Classe: BIMBR.Objeto
       Hierarquia:
         Niv1: Projeto
@@ -2872,6 +2861,28 @@ Ontologia:
         pt: "Declara que é um Objeto catalogado na definição da Estratégia Nacional BIM BR."
         es: "Declara que es un Objeto catalogado en la definición de la Estrategia Nacional BIM BR."
         en: "Declare that it is an Object cataloged in the definition of the National BIM BR Strategy."
+
+    - Classe: BIMBR.Parâmetro.Atribuído
+      Hierarquia:
+        Niv1: Projeto
+        Niv2: De.Especificação
+        Niv3: BIMBR.Especificações
+        Niv4: BIMBR.Especificação
+      Definição:
+        pt: "Declara que é um Item catalogado na definição da Estratégia Nacional BIM BR."
+        es: "Declara que es un Artículo catalogado en la definición de la Estrategia Nacional BIM BR."
+        en: "Declare that it is an Item cataloged in the definition of the National BIM BR Strategy."
+
+    - Classe: BIMBR.Propriedade
+      Hierarquia:
+        Niv1: Projeto
+        Niv2: De.Especificação
+        Niv3: BIMBR.Especificações
+        Niv4: BIMBR.Especificação
+      Definição:
+        pt: "Declara que é um Detalhe catalogado na definição da Estratégia Nacional BIM BR."
+        es: "Declara que es un detalle catalogado en la definición de la Estrategia Nacional BIM BR."
+        en: "Declare that it is a Detail cataloged in the definition of the National BIM BR Strategy."
 
     - Classe: BIMBR.Regime
       Hierarquia:
@@ -2895,61 +2906,6 @@ Ontologia:
         es: "Declara que es un requisito correspondiente a la definición de la Estrategia Nacional BIM BR."
         en: "Declare that it is a requirement corresponding to the definition of the National BIM BR Strategy."
 
-    - Classe: BIMBR.Requisito.A.Projeto
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação
-        Niv3: BIMBR.Especificações
-        Niv4: BIMBR.Especificação
-      Definição:
-        pt: "Declara que é um Requisito relativo ao Projeto."
-        es: "Declara que es un requisito relacionado con el proyecto."
-        en: "Declare that it is a Requirement related to the Project."
-
-    - Classe: BIMBR.Requisito.A.Terreno
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação
-        Niv3: BIMBR.Especificações
-        Niv4: BIMBR.Especificação
-      Definição:
-        pt: "Declara que é um Requisito relativo ao Terreno."
-        es: "Declara que es un requisito de tierra."
-        en: "Declare that it is a Land Requirement."
-
-    - Classe: BIMBR.Requisito.A.Edificação
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação
-        Niv3: BIMBR.Especificações
-        Niv4: BIMBR.Especificação
-      Definição:
-        pt: "Declara que é um Requisito relativo à Edificação."
-        es: "Declara que es un requisito de construcción."
-        en: "Declare that it is a Building Requirement."
-
-    - Classe: BIMBR.Requisito.A.Edificação.Pavimento
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação
-        Niv3: BIMBR.Especificações
-        Niv4: BIMBR.Especificação
-      Definição:
-        pt: "Declara que é um Requisito relativo aos Pavimentos da Edificação."
-        es: "Declara que es un requisito relacionado con los pisos del edificio."
-        en: "Declare that it is a Requirement related to the Building's Floors."
-
-    - Classe: BIMBR.Requisito.A.Ambiente
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação
-        Niv3: BIMBR.Especificações
-        Niv4: BIMBR.Especificação
-      Definição:
-        pt: "Declara que é um Requisito relativo a Ambientes e Programa de Necessidades."
-        es: "Declara que es un requisito relacionado con los Entornos y el Programa de Necesidades."
-        en: "Declare that it is a Requirement related to Environments and Program of Needs."
-
     - Classe: BIMBR.Requisito.A.Acabamento
       Hierarquia:
         Niv1: Projeto
@@ -2972,6 +2928,17 @@ Ontologia:
         es: "Declara que es un requisito relacionado con los acabados de suelo."
         en: "Declare that it is a Requirement related to Floor Finishes."
 
+    - Classe: BIMBR.Requisito.A.Ambiente
+      Hierarquia:
+        Niv1: Projeto
+        Niv2: De.Especificação
+        Niv3: BIMBR.Especificações
+        Niv4: BIMBR.Especificação
+      Definição:
+        pt: "Declara que é um Requisito relativo a Ambientes e Programa de Necessidades."
+        es: "Declara que es un requisito relacionado con los Entornos y el Programa de Necesidades."
+        en: "Declare that it is a Requirement related to Environments and Program of Needs."
+
     - Classe: BIMBR.Requisito.A.Cobertura
       Hierarquia:
         Niv1: Projeto
@@ -2982,6 +2949,28 @@ Ontologia:
         pt: "Declara que é um Requisito relativo a Coberturas e Telhados."
         es: "Declara que es un requisito relacionado con tejados y tejados."
         en: "Declare that it is a Requirement related to Roofs and Roofs."
+
+    - Classe: BIMBR.Requisito.A.Edificação
+      Hierarquia:
+        Niv1: Projeto
+        Niv2: De.Especificação
+        Niv3: BIMBR.Especificações
+        Niv4: BIMBR.Especificação
+      Definição:
+        pt: "Declara que é um Requisito relativo à Edificação."
+        es: "Declara que es un requisito de construcción."
+        en: "Declare that it is a Building Requirement."
+
+    - Classe: BIMBR.Requisito.A.Edificação.Pavimento
+      Hierarquia:
+        Niv1: Projeto
+        Niv2: De.Especificação
+        Niv3: BIMBR.Especificações
+        Niv4: BIMBR.Especificação
+      Definição:
+        pt: "Declara que é um Requisito relativo aos Pavimentos da Edificação."
+        es: "Declara que es un requisito relacionado con los pisos del edificio."
+        en: "Declare that it is a Requirement related to the Building's Floors."
 
     - Classe: BIMBR.Requisito.A.Escada
       Hierarquia:
@@ -3049,6 +3038,17 @@ Ontologia:
         es: "Declara que es un requisito de puerto."
         en: "Declare that it is a Port Requirement."
 
+    - Classe: BIMBR.Requisito.A.Projeto
+      Hierarquia:
+        Niv1: Projeto
+        Niv2: De.Especificação
+        Niv3: BIMBR.Especificações
+        Niv4: BIMBR.Especificação
+      Definição:
+        pt: "Declara que é um Requisito relativo ao Projeto."
+        es: "Declara que es un requisito relacionado con el proyecto."
+        en: "Declare that it is a Requirement related to the Project."
+
     - Classe: BIMBR.Requisito.A.Rampa
       Hierarquia:
         Niv1: Projeto
@@ -3059,6 +3059,17 @@ Ontologia:
         pt: "Declara que é um Requisito relativo a Rampas."
         es: "Declara que es un requisito de rampa."
         en: "Declare that it is a Ramp Requirement."
+
+    - Classe: BIMBR.Requisito.A.Terreno
+      Hierarquia:
+        Niv1: Projeto
+        Niv2: De.Especificação
+        Niv3: BIMBR.Especificações
+        Niv4: BIMBR.Especificação
+      Definição:
+        pt: "Declara que é um Requisito relativo ao Terreno."
+        es: "Declara que es un requisito de tierra."
+        en: "Declare that it is a Land Requirement."
 
     - Classe: BIMBR.Requisito.E.Armadura
       Hierarquia:
