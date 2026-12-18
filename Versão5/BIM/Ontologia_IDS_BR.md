@@ -2,13 +2,13 @@
 type: IDS_BR
 título: Arquivo de consulta do tema IDS_BR
 autor: Prof. José Luis Menegotto (UFRJ/POLI/DEG)
-data: 18/12/2026 15:54:03
+data: 18/12/2026 16:02:24
 ---
 ```yaml
 
 Ontologia:
   Informação:
-          DataHora: "18/12/2026 15:53:07"
+          DataHora: "18/12/2026 16:01:28"
           Projeto-Cidade: "Rio de Janeiro"
           Projeto-Endereço: "Athos da Silveira Ramos 149"
           Projeto-Prédio: "Centro de Tecnologia"
@@ -6226,8 +6226,8 @@ Ontologia:
           req.instrução: "Em Fase: F0 - Código: C-02 - Objeto: Terreno - Requisito: Endereço do empreendimento (país, UF, município, CEP, logradouro) — no IFC4, SiteAddress (IfcPostalAddress); no IFC4X3_ADD2, Pset_Address"
           req.pset: "Pset_Address"
           req.propriedade.nome: "[ Country : Region : Town : PostalCode : AddressLines ]"
-          req.dado.tipo: "[ IFCLABEL : IFCLABEL : IFCLABEL : IFCLABEL : IFCTEXT ]"
-          req.propriedade.valor: "[ Valor1 : Valor2 : Valor3 : Valor4 : Valor5 ]"
+          req.dado.tipo: "[ IFCLABEL : IFCLABEL : IFCLABEL : IFCLABEL : IFCLABEL ]"
+          req.propriedade.valor: "[ Brasil : RJ : Rio de Janeiro : 21941-909 : Athos da Silveira Ramos, 149 ]"
 
     - Indivíduo:
         nome: RQ_TER_017
@@ -6247,8 +6247,8 @@ Ontologia:
           req.instrução: "Em Fase: F1 - Código: C-02 - Objeto: Terreno - Requisito: Endereço do empreendimento (país, UF, município, CEP, logradouro) — no IFC4, SiteAddress (IfcPostalAddress); no IFC4X3_ADD2, Pset_Address"
           req.pset: "Pset_Address"
           req.propriedade.nome: "[ Country : Region : Town : PostalCode : AddressLines ]"
-          req.dado.tipo: "[ IFCLABEL : IFCLABEL : IFCLABEL : IFCLABEL : IFCTEXT ]"
-          req.propriedade.valor: "[ Valor1 : Valor2 : Valor3 : Valor4 : Valor5 ]"
+          req.dado.tipo: "[ IFCLABEL : IFCLABEL : IFCLABEL : IFCLABEL : IFCLABEL ]"
+          req.propriedade.valor: "[ Brasil : RJ : Rio de Janeiro : 21941-909 : Athos da Silveira Ramos, 149 ]"
 
     - Indivíduo:
         nome: RQ_TER_018
@@ -6268,8 +6268,8 @@ Ontologia:
           req.instrução: "Em Fase: F2 - Código: C-02 - Objeto: Terreno - Requisito: Endereço do empreendimento (país, UF, município, CEP, logradouro) — no IFC4, SiteAddress (IfcPostalAddress); no IFC4X3_ADD2, Pset_Address"
           req.pset: "Pset_Address"
           req.propriedade.nome: "[ Country : Region : Town : PostalCode : AddressLines ]"
-          req.dado.tipo: "[ IFCLABEL : IFCLABEL : IFCLABEL : IFCLABEL : IFCTEXT ]"
-          req.propriedade.valor: "[ Valor1 : Valor2 : Valor3 : Valor4 : Valor5 ]"
+          req.dado.tipo: "[ IFCLABEL : IFCLABEL : IFCLABEL : IFCLABEL : IFCLABEL ]"
+          req.propriedade.valor: "[ Brasil : RJ : Rio de Janeiro : 21941-909 : Athos da Silveira Ramos, 149 ]"
 
     - Indivíduo:
         nome: RQ_TER_019
@@ -6289,8 +6289,8 @@ Ontologia:
           req.instrução: "Em Fase: F3 - Código: C-02 - Objeto: Terreno - Requisito: Endereço do empreendimento (país, UF, município, CEP, logradouro) — no IFC4, SiteAddress (IfcPostalAddress); no IFC4X3_ADD2, Pset_Address"
           req.pset: "Pset_Address"
           req.propriedade.nome: "[ Country : Region : Town : PostalCode : AddressLines ]"
-          req.dado.tipo: "[ IFCLABEL : IFCLABEL : IFCLABEL : IFCLABEL : IFCTEXT ]"
-          req.propriedade.valor: "[ Valor1 : Valor2 : Valor3 : Valor4 : Valor5 ]"
+          req.dado.tipo: "[ IFCLABEL : IFCLABEL : IFCLABEL : IFCLABEL : IFCLABEL ]"
+          req.propriedade.valor: "[ Brasil : RJ : Rio de Janeiro : 21941-909 : Athos da Silveira Ramos, 149 ]"
 
     - Indivíduo:
         nome: RQ_TER_020
@@ -6310,8 +6310,8 @@ Ontologia:
           req.instrução: "Em Fase: F4 - Código: C-02 - Objeto: Terreno - Requisito: Endereço do empreendimento (país, UF, município, CEP, logradouro) — no IFC4, SiteAddress (IfcPostalAddress); no IFC4X3_ADD2, Pset_Address"
           req.pset: "Pset_Address"
           req.propriedade.nome: "[ Country : Region : Town : PostalCode : AddressLines ]"
-          req.dado.tipo: "[ IFCLABEL : IFCLABEL : IFCLABEL : IFCLABEL : IFCTEXT ]"
-          req.propriedade.valor: "[ Valor1 : Valor2 : Valor3 : Valor4 : Valor5 ]"
+          req.dado.tipo: "[ IFCLABEL : IFCLABEL : IFCLABEL : IFCLABEL : IFCLABEL ]"
+          req.propriedade.valor: "[ Brasil : RJ : Rio de Janeiro : 21941-909 : Athos da Silveira Ramos, 149 ]"
 
     - Indivíduo:
         nome: RQ_TER_021
@@ -6331,8 +6331,8 @@ Ontologia:
           req.instrução: "Em Fase: F5 - Código: C-02 - Objeto: Terreno - Requisito: Endereço do empreendimento (país, UF, município, CEP, logradouro) — no IFC4, SiteAddress (IfcPostalAddress); no IFC4X3_ADD2, Pset_Address"
           req.pset: "Pset_Address"
           req.propriedade.nome: "[ Country : Region : Town : PostalCode : AddressLines ]"
-          req.dado.tipo: "[ IFCLABEL : IFCLABEL : IFCLABEL : IFCLABEL : IFCTEXT ]"
-          req.propriedade.valor: "[ Valor1 : Valor2 : Valor3 : Valor4 : Valor5 ]"
+          req.dado.tipo: "[ IFCLABEL : IFCLABEL : IFCLABEL : IFCLABEL : IFCLABEL ]"
+          req.propriedade.valor: "[ Brasil : RJ : Rio de Janeiro : 21941-909 : Athos da Silveira Ramos, 149 ]"
 
     - Indivíduo:
         nome: RQ_TER_022
@@ -6352,8 +6352,8 @@ Ontologia:
           req.instrução: "Em Fase: F6 - Código: C-02 - Objeto: Terreno - Requisito: Endereço do empreendimento (país, UF, município, CEP, logradouro) — no IFC4, SiteAddress (IfcPostalAddress); no IFC4X3_ADD2, Pset_Address"
           req.pset: "Pset_Address"
           req.propriedade.nome: "[ Country : Region : Town : PostalCode : AddressLines ]"
-          req.dado.tipo: "[ IFCLABEL : IFCLABEL : IFCLABEL : IFCLABEL : IFCTEXT ]"
-          req.propriedade.valor: "[ Valor1 : Valor2 : Valor3 : Valor4 : Valor5 ]"
+          req.dado.tipo: "[ IFCLABEL : IFCLABEL : IFCLABEL : IFCLABEL : IFCLABEL ]"
+          req.propriedade.valor: "[ Brasil : RJ : Rio de Janeiro : 21941-909 : Athos da Silveira Ramos, 149 ]"
 
     - Indivíduo:
         nome: RQ_TER_023
@@ -6373,8 +6373,8 @@ Ontologia:
           req.instrução: "Em Fase: F7 - Código: C-02 - Objeto: Terreno - Requisito: Endereço do empreendimento (país, UF, município, CEP, logradouro) — no IFC4, SiteAddress (IfcPostalAddress); no IFC4X3_ADD2, Pset_Address"
           req.pset: "Pset_Address"
           req.propriedade.nome: "[ Country : Region : Town : PostalCode : AddressLines ]"
-          req.dado.tipo: "[ IFCLABEL : IFCLABEL : IFCLABEL : IFCLABEL : IFCTEXT ]"
-          req.propriedade.valor: "[ Valor1 : Valor2 : Valor3 : Valor4 : Valor5 ]"
+          req.dado.tipo: "[ IFCLABEL : IFCLABEL : IFCLABEL : IFCLABEL : IFCLABEL ]"
+          req.propriedade.valor: "[ Brasil : RJ : Rio de Janeiro : 21941-909 : Athos da Silveira Ramos, 149 ]"
 
     - Indivíduo:
         nome: RQ_TER_024
