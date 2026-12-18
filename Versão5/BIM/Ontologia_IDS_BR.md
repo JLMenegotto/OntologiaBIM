@@ -2,13 +2,13 @@
 type: IDS_BR
 título: Arquivo de consulta do tema IDS_BR
 autor: Prof. José Luis Menegotto (UFRJ/POLI/DEG)
-data: 18/12/2026 17:22:04
+data: 18/12/2026 18:03:40
 ---
 ```yaml
 
 Ontologia:
   Informação:
-          DataHora: "18/12/2026 17:21:07"
+          DataHora: "18/12/2026 17:45:43"
           Projeto-Cidade: "Rio de Janeiro"
           Projeto-Endereço: "Athos da Silveira Ramos 149"
           Projeto-Prédio: "Centro de Tecnologia"
@@ -6533,7 +6533,7 @@ Ontologia:
           ids.cardinalidade.min: "1"
           ids.cardinalidade.max: "1"
           req.atributo.nome: "[ OrthogonalHeight : Scale : Northings : Eastings ]"
-          req.atributo.valor: "Auditar conversão geográfica do Lote."
+          req.atributo.valor: "[ 5.30 : 1.0 : 30.0 : 50.0 ]"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_TER_032"
           ids.nome: "BIM_BR - RQ_TER_032"
@@ -6552,7 +6552,7 @@ Ontologia:
           ids.cardinalidade.min: "1"
           ids.cardinalidade.max: "1"
           req.atributo.nome: "[ OrthogonalHeight : Scale : Northings : Eastings ]"
-          req.atributo.valor: "Auditar conversão geográfica do Lote."
+          req.atributo.valor: "[ 5.30 : 1.0 : 30.0 : 50.0 ]"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_TER_033"
           ids.nome: "BIM_BR - RQ_TER_033"
@@ -6571,7 +6571,7 @@ Ontologia:
           ids.cardinalidade.min: "1"
           ids.cardinalidade.max: "1"
           req.atributo.nome: "[ OrthogonalHeight : Scale : Northings : Eastings ]"
-          req.atributo.valor: "Auditar conversão geográfica do Lote."
+          req.atributo.valor: "[ 5.30 : 1.0 : 30.0 : 50.0 ]"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_TER_034"
           ids.nome: "BIM_BR - RQ_TER_034"
@@ -6590,7 +6590,7 @@ Ontologia:
           ids.cardinalidade.min: "1"
           ids.cardinalidade.max: "1"
           req.atributo.nome: "[ OrthogonalHeight : Scale : Northings : Eastings ]"
-          req.atributo.valor: "Auditar conversão geográfica do Lote."
+          req.atributo.valor: "[ 5.30 : 1.0 : 30.0 : 50.0 ]"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_TER_035"
           ids.nome: "BIM_BR - RQ_TER_035"
@@ -6609,7 +6609,7 @@ Ontologia:
           ids.cardinalidade.min: "1"
           ids.cardinalidade.max: "1"
           req.atributo.nome: "[ OrthogonalHeight : Scale : Northings : Eastings ]"
-          req.atributo.valor: "Auditar conversão geográfica do Lote."
+          req.atributo.valor: "[ 5.30 : 1.0 : 30.0 : 50.0 ]"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_TER_036"
           ids.nome: "BIM_BR - RQ_TER_036"
