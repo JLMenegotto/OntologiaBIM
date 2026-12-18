@@ -2,13 +2,13 @@
 type: IDS_BR
 título: Arquivo de consulta do tema IDS_BR
 autor: Prof. José Luis Menegotto (UFRJ/POLI/DEG)
-data: 18/12/2026 16:47:49
+data: 18/12/2026 17:11:19
 ---
 ```yaml
 
 Ontologia:
   Informação:
-          DataHora: "18/12/2026 16:46:51"
+          DataHora: "18/12/2026 17:10:21"
           Projeto-Cidade: "Rio de Janeiro"
           Projeto-Endereço: "Athos da Silveira Ramos 149"
           Projeto-Prédio: "Centro de Tecnologia"
@@ -6069,6 +6069,7 @@ Ontologia:
           ids.cardinalidade.min: "1"
           ids.cardinalidade.max: "1"
           req.atributo.nome: "[ RefLatitude : RefLongitude : RefElevation ]"
+          req.atributo.valor: "[ -22.832782782 : -43.832782782 : 5.50 ]"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_TER_008"
           ids.nome: "BIM_BR - RQ_TER_008"
@@ -6087,6 +6088,7 @@ Ontologia:
           ids.cardinalidade.min: "1"
           ids.cardinalidade.max: "1"
           req.atributo.nome: "[ RefLatitude : RefLongitude : RefElevation ]"
+          req.atributo.valor: "[ -22.832782782 : -43.832782782 : 5.50 ]"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_TER_009"
           ids.nome: "BIM_BR - RQ_TER_009"
@@ -6105,6 +6107,7 @@ Ontologia:
           ids.cardinalidade.min: "1"
           ids.cardinalidade.max: "1"
           req.atributo.nome: "[ RefLatitude : RefLongitude : RefElevation ]"
+          req.atributo.valor: "[ -22.832782782 : -43.832782782 : 5.50 ]"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_TER_010"
           ids.nome: "BIM_BR - RQ_TER_010"
@@ -6123,6 +6126,7 @@ Ontologia:
           ids.cardinalidade.min: "1"
           ids.cardinalidade.max: "1"
           req.atributo.nome: "[ RefLatitude : RefLongitude : RefElevation ]"
+          req.atributo.valor: "[ -22.832782782 : -43.832782782 : 5.50 ]"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_TER_011"
           ids.nome: "BIM_BR - RQ_TER_011"
@@ -6141,6 +6145,7 @@ Ontologia:
           ids.cardinalidade.min: "1"
           ids.cardinalidade.max: "1"
           req.atributo.nome: "[ RefLatitude : RefLongitude : RefElevation ]"
+          req.atributo.valor: "[ -22.832782782 : -43.832782782 : 5.50 ]"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_TER_012"
           ids.nome: "BIM_BR - RQ_TER_012"
@@ -6159,6 +6164,7 @@ Ontologia:
           ids.cardinalidade.min: "1"
           ids.cardinalidade.max: "1"
           req.atributo.nome: "[ RefLatitude : RefLongitude : RefElevation ]"
+          req.atributo.valor: "[ -22.832782782 : -43.832782782 : 5.50 ]"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_TER_013"
           ids.nome: "BIM_BR - RQ_TER_013"
@@ -6177,6 +6183,7 @@ Ontologia:
           ids.cardinalidade.min: "1"
           ids.cardinalidade.max: "1"
           req.atributo.nome: "[ RefLatitude : RefLongitude : RefElevation ]"
+          req.atributo.valor: "[ -22.832782782 : -43.832782782 : 5.50 ]"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_TER_014"
           ids.nome: "BIM_BR - RQ_TER_014"
@@ -6195,6 +6202,7 @@ Ontologia:
           ids.cardinalidade.min: "1"
           ids.cardinalidade.max: "1"
           req.atributo.nome: "[ RefLatitude : RefLongitude : RefElevation ]"
+          req.atributo.valor: "[ -22.832782782 : -43.832782782 : 5.50 ]"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_TER_015"
           ids.nome: "BIM_BR - RQ_TER_015"
