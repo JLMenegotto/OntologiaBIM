@@ -2,13 +2,13 @@
 type: IDS_BR
 título: Arquivo de consulta do tema IDS_BR
 autor: Prof. José Luis Menegotto (UFRJ/POLI/DEG)
-data: 18/12/2026 14:35:42
+data: 18/12/2026 14:56:35
 ---
 ```yaml
 
 Ontologia:
   Informação:
-          DataHora: "18/12/2026 14:34:45"
+          DataHora: "18/12/2026 14:55:38"
           Projeto-Cidade: "Rio de Janeiro"
           Projeto-Endereço: "Athos da Silveira Ramos 149"
           Projeto-Prédio: "Centro de Tecnologia"
@@ -5934,8 +5934,8 @@ Ontologia:
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSITE"
           ids.cardinalidade.min: "1"
-          ids.cardinalidade.max: "1"
-          req.atributo.nome: "[ Name : LongName ]"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "Name"
           req.atributo.valor: "Auditar Nome do Lote. Pode ser uma expressão Regex."
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_TER_001"
@@ -5953,8 +5953,8 @@ Ontologia:
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSITE"
           ids.cardinalidade.min: "1"
-          ids.cardinalidade.max: "1"
-          req.atributo.nome: "[ Name : LongName ]"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "Name"
           req.atributo.valor: "Auditar Nome do Lote. Pode ser uma expressão Regex."
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_TER_002"
@@ -5972,8 +5972,8 @@ Ontologia:
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSITE"
           ids.cardinalidade.min: "1"
-          ids.cardinalidade.max: "1"
-          req.atributo.nome: "[ Name : LongName ]"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "Name"
           req.atributo.valor: "Auditar Nome do Lote. Pode ser uma expressão Regex."
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_TER_003"
@@ -5991,8 +5991,8 @@ Ontologia:
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSITE"
           ids.cardinalidade.min: "1"
-          ids.cardinalidade.max: "1"
-          req.atributo.nome: "[ Name : LongName ]"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "Name"
           req.atributo.valor: "Auditar Nome do Lote. Pode ser uma expressão Regex."
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_TER_004"
@@ -6010,8 +6010,8 @@ Ontologia:
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSITE"
           ids.cardinalidade.min: "1"
-          ids.cardinalidade.max: "1"
-          req.atributo.nome: "[ Name : LongName ]"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "Name"
           req.atributo.valor: "Auditar Nome do Lote. Pode ser uma expressão Regex."
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_TER_005"
@@ -6029,8 +6029,8 @@ Ontologia:
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSITE"
           ids.cardinalidade.min: "1"
-          ids.cardinalidade.max: "1"
-          req.atributo.nome: "[ Name : LongName ]"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "Name"
           req.atributo.valor: "Auditar Nome do Lote. Pode ser uma expressão Regex."
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_TER_006"
@@ -6048,8 +6048,8 @@ Ontologia:
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSITE"
           ids.cardinalidade.min: "1"
-          ids.cardinalidade.max: "1"
-          req.atributo.nome: "[ Name : LongName ]"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "Name"
           req.atributo.valor: "Auditar Nome do Lote. Pode ser uma expressão Regex."
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_TER_007"
@@ -6067,7 +6067,7 @@ Ontologia:
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCPROJECTEDCRS"
           ids.cardinalidade.min: "1"
-          ids.cardinalidade.max: "1"
+          ids.cardinalidade.max: "unbounded"
           req.atributo.nome: "[ GeodeticDatum : MapProjection :  RefLatitude : RefLongitude : RefElevation ]"
           req.atributo.valor: "Auditar Localização geográfica do Lote."
           req.cardinalidade: "required"
@@ -6086,7 +6086,7 @@ Ontologia:
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCPROJECTEDCRS"
           ids.cardinalidade.min: "1"
-          ids.cardinalidade.max: "1"
+          ids.cardinalidade.max: "unbounded"
           req.atributo.nome: "[ GeodeticDatum : MapProjection :  RefLatitude : RefLongitude : RefElevation ]"
           req.atributo.valor: "Auditar Localização geográfica do Lote."
           req.cardinalidade: "required"
@@ -6105,7 +6105,7 @@ Ontologia:
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCPROJECTEDCRS"
           ids.cardinalidade.min: "1"
-          ids.cardinalidade.max: "1"
+          ids.cardinalidade.max: "unbounded"
           req.atributo.nome: "[ GeodeticDatum : MapProjection :  RefLatitude : RefLongitude : RefElevation ]"
           req.atributo.valor: "Auditar Localização geográfica do Lote."
           req.cardinalidade: "required"
@@ -6124,7 +6124,7 @@ Ontologia:
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCPROJECTEDCRS"
           ids.cardinalidade.min: "1"
-          ids.cardinalidade.max: "1"
+          ids.cardinalidade.max: "unbounded"
           req.atributo.nome: "[ GeodeticDatum : MapProjection :  RefLatitude : RefLongitude : RefElevation ]"
           req.atributo.valor: "Auditar Localização geográfica do Lote."
           req.cardinalidade: "required"
@@ -6143,7 +6143,7 @@ Ontologia:
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCPROJECTEDCRS"
           ids.cardinalidade.min: "1"
-          ids.cardinalidade.max: "1"
+          ids.cardinalidade.max: "unbounded"
           req.atributo.nome: "[ GeodeticDatum : MapProjection :  RefLatitude : RefLongitude : RefElevation ]"
           req.atributo.valor: "Auditar Localização geográfica do Lote."
           req.cardinalidade: "required"
@@ -6162,7 +6162,7 @@ Ontologia:
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCPROJECTEDCRS"
           ids.cardinalidade.min: "1"
-          ids.cardinalidade.max: "1"
+          ids.cardinalidade.max: "unbounded"
           req.atributo.nome: "[ GeodeticDatum : MapProjection :  RefLatitude : RefLongitude : RefElevation ]"
           req.atributo.valor: "Auditar Localização geográfica do Lote."
           req.cardinalidade: "required"
@@ -6181,7 +6181,7 @@ Ontologia:
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCPROJECTEDCRS"
           ids.cardinalidade.min: "1"
-          ids.cardinalidade.max: "1"
+          ids.cardinalidade.max: "unbounded"
           req.atributo.nome: "[ GeodeticDatum : MapProjection :  RefLatitude : RefLongitude : RefElevation ]"
           req.atributo.valor: "Auditar Localização geográfica do Lote."
           req.cardinalidade: "required"
@@ -6201,6 +6201,8 @@ Ontologia:
           ids.entidade.classe: "IFCPROJECTEDCRS"
           ids.cardinalidade.min: "1"
           ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "[ GeodeticDatum : MapProjection :  RefLatitude : RefLongitude : RefElevation ]"
+          req.atributo.valor: "Auditar Localização geográfica do Lote."
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_TER_015"
           ids.nome: "BIM_BR - RQ_TER_015"
@@ -6222,10 +6224,10 @@ Ontologia:
           ids.id: "BIM_BR - RQ_TER_016"
           ids.nome: "BIM_BR - RQ_TER_016"
           req.instrução: "Em Fase: F0 - Código: C-02 - Objeto: Terreno - Requisito: Endereço do empreendimento (país, UF, município, CEP, logradouro) — no IFC4, SiteAddress (IfcPostalAddress); no IFC4X3_ADD2, Pset_Address"
-          req.pset: "Pset_Address"
-          req.propriedade.nome: "AddressLines"
-          req.dado.tipo: "IFCTEXT"
-          req.propriedade.valor: "Valor textual do endereço"
+          req.pset: "PEnum_AddressType"
+          req.propriedade.nome: "[ Country : Town : PostalCode : AddressLines ]"
+          req.dado.tipo: "IFCLABEL"
+          req.propriedade.valor: "Valor textual do endereço a verificar"
 
     - Indivíduo:
         nome: RQ_TER_017
@@ -6243,10 +6245,10 @@ Ontologia:
           ids.id: "BIM_BR - RQ_TER_017"
           ids.nome: "BIM_BR - RQ_TER_017"
           req.instrução: "Em Fase: F1 - Código: C-02 - Objeto: Terreno - Requisito: Endereço do empreendimento (país, UF, município, CEP, logradouro) — no IFC4, SiteAddress (IfcPostalAddress); no IFC4X3_ADD2, Pset_Address"
-          req.pset: "Pset_Address"
-          req.propriedade.nome: "AddressLines"
-          req.dado.tipo: "IFCTEXT"
-          req.propriedade.valor: "Valor textual do endereço"
+          req.pset: "PEnum_AddressType"
+          req.propriedade.nome: "[ Country : Town : PostalCode : AddressLines ]"
+          req.dado.tipo: "IFCLABEL"
+          req.propriedade.valor: "Valor textual do endereço a verificar"
 
     - Indivíduo:
         nome: RQ_TER_018
@@ -6264,10 +6266,10 @@ Ontologia:
           ids.id: "BIM_BR - RQ_TER_018"
           ids.nome: "BIM_BR - RQ_TER_018"
           req.instrução: "Em Fase: F2 - Código: C-02 - Objeto: Terreno - Requisito: Endereço do empreendimento (país, UF, município, CEP, logradouro) — no IFC4, SiteAddress (IfcPostalAddress); no IFC4X3_ADD2, Pset_Address"
-          req.pset: "Pset_Address"
-          req.propriedade.nome: "AddressLines"
-          req.dado.tipo: "IFCTEXT"
-          req.propriedade.valor: "Valor textual do endereço"
+          req.pset: "PEnum_AddressType"
+          req.propriedade.nome: "[ Country : Town : PostalCode : AddressLines ]"
+          req.dado.tipo: "IFCLABEL"
+          req.propriedade.valor: "Valor textual do endereço a verificar"
 
     - Indivíduo:
         nome: RQ_TER_019
@@ -6285,10 +6287,10 @@ Ontologia:
           ids.id: "BIM_BR - RQ_TER_019"
           ids.nome: "BIM_BR - RQ_TER_019"
           req.instrução: "Em Fase: F3 - Código: C-02 - Objeto: Terreno - Requisito: Endereço do empreendimento (país, UF, município, CEP, logradouro) — no IFC4, SiteAddress (IfcPostalAddress); no IFC4X3_ADD2, Pset_Address"
-          req.pset: "Pset_Address"
-          req.propriedade.nome: "AddressLines"
-          req.dado.tipo: "IFCTEXT"
-          req.propriedade.valor: "Valor textual do endereço"
+          req.pset: "PEnum_AddressType"
+          req.propriedade.nome: "[ Country : Town : PostalCode : AddressLines ]"
+          req.dado.tipo: "IFCLABEL"
+          req.propriedade.valor: "Valor textual do endereço a verificar"
 
     - Indivíduo:
         nome: RQ_TER_020
@@ -6306,10 +6308,10 @@ Ontologia:
           ids.id: "BIM_BR - RQ_TER_020"
           ids.nome: "BIM_BR - RQ_TER_020"
           req.instrução: "Em Fase: F4 - Código: C-02 - Objeto: Terreno - Requisito: Endereço do empreendimento (país, UF, município, CEP, logradouro) — no IFC4, SiteAddress (IfcPostalAddress); no IFC4X3_ADD2, Pset_Address"
-          req.pset: "Pset_Address"
-          req.propriedade.nome: "AddressLines"
-          req.dado.tipo: "IFCTEXT"
-          req.propriedade.valor: "Valor textual do endereço"
+          req.pset: "PEnum_AddressType"
+          req.propriedade.nome: "[ Country : Town : PostalCode : AddressLines ]"
+          req.dado.tipo: "IFCLABEL"
+          req.propriedade.valor: "Valor textual do endereço a verificar"
 
     - Indivíduo:
         nome: RQ_TER_021
@@ -6327,10 +6329,10 @@ Ontologia:
           ids.id: "BIM_BR - RQ_TER_021"
           ids.nome: "BIM_BR - RQ_TER_021"
           req.instrução: "Em Fase: F5 - Código: C-02 - Objeto: Terreno - Requisito: Endereço do empreendimento (país, UF, município, CEP, logradouro) — no IFC4, SiteAddress (IfcPostalAddress); no IFC4X3_ADD2, Pset_Address"
-          req.pset: "Pset_Address"
-          req.propriedade.nome: "AddressLines"
-          req.dado.tipo: "IFCTEXT"
-          req.propriedade.valor: "Valor textual do endereço"
+          req.pset: "PEnum_AddressType"
+          req.propriedade.nome: "[ Country : Town : PostalCode : AddressLines ]"
+          req.dado.tipo: "IFCLABEL"
+          req.propriedade.valor: "Valor textual do endereço a verificar"
 
     - Indivíduo:
         nome: RQ_TER_022
@@ -6348,10 +6350,10 @@ Ontologia:
           ids.id: "BIM_BR - RQ_TER_022"
           ids.nome: "BIM_BR - RQ_TER_022"
           req.instrução: "Em Fase: F6 - Código: C-02 - Objeto: Terreno - Requisito: Endereço do empreendimento (país, UF, município, CEP, logradouro) — no IFC4, SiteAddress (IfcPostalAddress); no IFC4X3_ADD2, Pset_Address"
-          req.pset: "Pset_Address"
-          req.propriedade.nome: "AddressLines"
-          req.dado.tipo: "IFCTEXT"
-          req.propriedade.valor: "Valor textual do endereço"
+          req.pset: "PEnum_AddressType"
+          req.propriedade.nome: "[ Country : Town : PostalCode : AddressLines ]"
+          req.dado.tipo: "IFCLABEL"
+          req.propriedade.valor: "Valor textual do endereço a verificar"
 
     - Indivíduo:
         nome: RQ_TER_023
@@ -6369,10 +6371,10 @@ Ontologia:
           ids.id: "BIM_BR - RQ_TER_023"
           ids.nome: "BIM_BR - RQ_TER_023"
           req.instrução: "Em Fase: F7 - Código: C-02 - Objeto: Terreno - Requisito: Endereço do empreendimento (país, UF, município, CEP, logradouro) — no IFC4, SiteAddress (IfcPostalAddress); no IFC4X3_ADD2, Pset_Address"
-          req.pset: "Pset_Address"
-          req.propriedade.nome: "AddressLines"
-          req.dado.tipo: "IFCTEXT"
-          req.propriedade.valor: "Valor textual do endereço"
+          req.pset: "PEnum_AddressType"
+          req.propriedade.nome: "[ Country : Town : PostalCode : AddressLines ]"
+          req.dado.tipo: "IFCLABEL"
+          req.propriedade.valor: "Valor textual do endereço a verificar"
 
     - Indivíduo:
         nome: RQ_TER_024
