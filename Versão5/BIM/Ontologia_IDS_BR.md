@@ -2,13 +2,13 @@
 type: IDS_BR
 título: Arquivo de consulta do tema IDS_BR
 autor: Prof. José Luis Menegotto (UFRJ/POLI/DEG)
-data: 18/12/2026 15:48:28
+data: 18/12/2026 15:54:03
 ---
 ```yaml
 
 Ontologia:
   Informação:
-          DataHora: "18/12/2026 15:47:32"
+          DataHora: "18/12/2026 15:53:07"
           Projeto-Cidade: "Rio de Janeiro"
           Projeto-Endereço: "Athos da Silveira Ramos 149"
           Projeto-Prédio: "Centro de Tecnologia"
@@ -6227,7 +6227,7 @@ Ontologia:
           req.pset: "Pset_Address"
           req.propriedade.nome: "[ Country : Region : Town : PostalCode : AddressLines ]"
           req.dado.tipo: "[ IFCLABEL : IFCLABEL : IFCLABEL : IFCLABEL : IFCTEXT ]"
-          req.propriedade.valor: "[ Verifica1 : Verifica2 : Verifica3 : Verifica4 :  Verifica5 ]"
+          req.propriedade.valor: "[ Valor1 : Valor2 : Valor3 : Valor4 : Valor5 ]"
 
     - Indivíduo:
         nome: RQ_TER_017
@@ -6248,7 +6248,7 @@ Ontologia:
           req.pset: "Pset_Address"
           req.propriedade.nome: "[ Country : Region : Town : PostalCode : AddressLines ]"
           req.dado.tipo: "[ IFCLABEL : IFCLABEL : IFCLABEL : IFCLABEL : IFCTEXT ]"
-          req.propriedade.valor: "[ Verifica1 : Verifica2 : Verifica3 :  : Verifica4 :  Verifica5 ]"
+          req.propriedade.valor: "[ Valor1 : Valor2 : Valor3 : Valor4 : Valor5 ]"
 
     - Indivíduo:
         nome: RQ_TER_018
