@@ -2,13 +2,13 @@
 type: IDS_BR
 título: Arquivo de consulta do tema IDS_BR
 autor: Prof. José Luis Menegotto (UFRJ/POLI/DEG)
-data: 19/12/2026 11:47:37
+data: 19/12/2026 11:51:52
 ---
 ```yaml
 
 Ontologia:
   Informação:
-          DataHora: "19/12/2026 11:46:21"
+          DataHora: "19/12/2026 11:50:41"
           Projeto-Cidade: "Rio de Janeiro"
           Projeto-Endereço: "Athos da Silveira Ramos 149"
           Projeto-Prédio: "Centro de Tecnologia"
@@ -4759,7 +4759,7 @@ Ontologia:
         es: "Declara que es una Especificación de Arquitectura catalogada por la Estrategia Nacional BIM BR."
         en: "Declares that it is an Architecture Specification cataloged by the National BIM Strategy BR."
 
-    - Classe: BIMBR.Especificação.Estrutura
+    - Classe: BIMBR.Estrutura
       Hierarquia:
         Niv1: Projeto
         Niv2: De.Especificação
