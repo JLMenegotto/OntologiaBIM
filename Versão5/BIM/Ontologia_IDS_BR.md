@@ -2,13 +2,13 @@
 type: IDS_BR
 título: Arquivo de consulta do tema IDS_BR
 autor: Prof. José Luis Menegotto (UFRJ/POLI/DEG)
-data: 19/12/2026 11:51:52
+data: 19/12/2026 11:57:52
 ---
 ```yaml
 
 Ontologia:
   Informação:
-          DataHora: "19/12/2026 11:50:41"
+          DataHora: "19/12/2026 11:56:44"
           Projeto-Cidade: "Rio de Janeiro"
           Projeto-Endereço: "Athos da Silveira Ramos 149"
           Projeto-Prédio: "Centro de Tecnologia"
@@ -34266,7 +34266,7 @@ Ontologia:
           req.instrução: "Em Fase: F7 - Código: I-08 - Objeto: Disjuntor ou dispositivo de proteção - Tratar: Verificação_T - Requisito: Name do tipo conferido no quadro de esquadrias/equipamentos; IDS 1.0 não expressa exigência de tipo com nome livre de forma útil."
 
     - Indivíduo:
-        nome: BR_Req_de_ELETub
+        nome: BR_Req_de_ELEDut
         classe: BIMBR.Instalação
         Fatos:
           é.pertencente.a: "Req_Nacional"
@@ -34274,8 +34274,8 @@ Ontologia:
           ids.versão: "IFC4"
           ids.entidade.classe: "IFCCABLECARRIERSEGMENT"
           req.cardinalidade: "required"
-          ids.id: "BIM_BR - BR_Req_de_ELETub"
-          ids.nome: "BIM_BR - BR_Req_de_ELETub"
+          ids.id: "BIM_BR - BR_Req_de_ELEDut"
+          ids.nome: "BIM_BR - BR_Req_de_ELEDut"
           req.instrução: "Conteiner de especificação de Eletrodutos e Eletrocalhas do projeto. Em Fase de desenvolvimento."
 
     - Indivíduo:
