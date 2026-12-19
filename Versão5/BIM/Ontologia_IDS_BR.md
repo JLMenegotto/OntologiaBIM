@@ -2,13 +2,13 @@
 type: IDS_BR
 título: Arquivo de consulta do tema IDS_BR
 autor: Prof. José Luis Menegotto (UFRJ/POLI/DEG)
-data: 19/12/2026 11:29:09
+data: 19/12/2026 11:47:37
 ---
 ```yaml
 
 Ontologia:
   Informação:
-          DataHora: "19/12/2026 11:28:02"
+          DataHora: "19/12/2026 11:46:21"
           Projeto-Cidade: "Rio de Janeiro"
           Projeto-Endereço: "Athos da Silveira Ramos 149"
           Projeto-Prédio: "Centro de Tecnologia"
@@ -4198,7 +4198,7 @@ Ontologia:
         es: "Declara que es un requisito correspondiente a la definición de la Estrategia Nacional BIM BR."
         en: "Declare that it is a requirement corresponding to the definition of the National BIM BR Strategy."
 
-    - Classe: BIMBR.Requisito.A.Acabamento
+    - Classe: BIMBR.A.Acabamento
       Hierarquia:
         Niv1: Projeto
         Niv2: De.Especificação
@@ -4209,7 +4209,7 @@ Ontologia:
         es: "Declara que es un requisito relacionado con los acabados."
         en: "Declare that it is a Requirement related to Finishes."
 
-    - Classe: BIMBR.Requisito.A.Acabamento.de.Piso
+    - Classe: BIMBR.A.Acabamento.de.Piso
       Hierarquia:
         Niv1: Projeto
         Niv2: De.Especificação
@@ -4220,7 +4220,7 @@ Ontologia:
         es: "Declara que es un requisito relacionado con los acabados de suelo."
         en: "Declare that it is a Requirement related to Floor Finishes."
 
-    - Classe: BIMBR.Requisito.A.Ambiente
+    - Classe: BIMBR.A.Ambiente
       Hierarquia:
         Niv1: Projeto
         Niv2: De.Especificação
@@ -4231,7 +4231,7 @@ Ontologia:
         es: "Declara que es un requisito relacionado con los Entornos y el Programa de Necesidades."
         en: "Declare that it is a Requirement related to Environments and Program of Needs."
 
-    - Classe: BIMBR.Requisito.A.Cobertura
+    - Classe: BIMBR.A.Cobertura
       Hierarquia:
         Niv1: Projeto
         Niv2: De.Especificação
@@ -4242,7 +4242,7 @@ Ontologia:
         es: "Declara que es un requisito relacionado con tejados y tejados."
         en: "Declare that it is a Requirement related to Roofs and Roofs."
 
-    - Classe: BIMBR.Requisito.A.Edificação
+    - Classe: BIMBR.A.Edificação
       Hierarquia:
         Niv1: Projeto
         Niv2: De.Especificação
@@ -4253,7 +4253,7 @@ Ontologia:
         es: "Declara que es un requisito de construcción."
         en: "Declare that it is a Building Requirement."
 
-    - Classe: BIMBR.Requisito.A.Edificação.Pavimento
+    - Classe: BIMBR.A.Edificação.Pavimento
       Hierarquia:
         Niv1: Projeto
         Niv2: De.Especificação
@@ -4264,7 +4264,7 @@ Ontologia:
         es: "Declara que es un requisito relacionado con los pisos del edificio."
         en: "Declare that it is a Requirement related to the Building's Floors."
 
-    - Classe: BIMBR.Requisito.A.Escada
+    - Classe: BIMBR.A.Escada
       Hierarquia:
         Niv1: Projeto
         Niv2: De.Especificação
@@ -4275,7 +4275,7 @@ Ontologia:
         es: "Declara que es un requisito de escalera."
         en: "Declare that it is a Ladder Requirement."
 
-    - Classe: BIMBR.Requisito.A.Forro
+    - Classe: BIMBR.A.Forro
       Hierarquia:
         Niv1: Projeto
         Niv2: De.Especificação
@@ -4286,7 +4286,7 @@ Ontologia:
         es: "Declara que es un requisito relacionado con los forros."
         en: "Declare that it is a Requirement related to Linings."
 
-    - Classe: BIMBR.Requisito.A.Guarda.Corpo
+    - Classe: BIMBR.A.Guarda.Corpo
       Hierarquia:
         Niv1: Projeto
         Niv2: De.Especificação
@@ -4297,7 +4297,7 @@ Ontologia:
         es: "Declara que es un requisito de guardaespaldas."
         en: "Declare that it is a Bodyguard Requirement."
 
-    - Classe: BIMBR.Requisito.A.Janela
+    - Classe: BIMBR.A.Janela
       Hierarquia:
         Niv1: Projeto
         Niv2: De.Especificação
@@ -4308,7 +4308,7 @@ Ontologia:
         es: "Declara que es un requisito relacionado con ventanas."
         en: "Declare that it is a Window-related Requirement."
 
-    - Classe: BIMBR.Requisito.A.Parede
+    - Classe: BIMBR.A.Parede
       Hierarquia:
         Niv1: Projeto
         Niv2: De.Especificação
@@ -4319,7 +4319,7 @@ Ontologia:
         es: "Declara que es un requisito de Pedes."
         en: "Declare that it is a Paredes Requirement."
 
-    - Classe: BIMBR.Requisito.A.Porta
+    - Classe: BIMBR.A.Porta
       Hierarquia:
         Niv1: Projeto
         Niv2: De.Especificação
@@ -4330,7 +4330,7 @@ Ontologia:
         es: "Declara que es un requisito de puerto."
         en: "Declare that it is a Port Requirement."
 
-    - Classe: BIMBR.Requisito.A.Projeto
+    - Classe: BIMBR.A.Projeto
       Hierarquia:
         Niv1: Projeto
         Niv2: De.Especificação
@@ -4341,7 +4341,7 @@ Ontologia:
         es: "Declara que es un requisito relacionado con el proyecto."
         en: "Declare that it is a Requirement related to the Project."
 
-    - Classe: BIMBR.Requisito.A.Rampa
+    - Classe: BIMBR.A.Rampa
       Hierarquia:
         Niv1: Projeto
         Niv2: De.Especificação
@@ -4352,7 +4352,7 @@ Ontologia:
         es: "Declara que es un requisito de rampa."
         en: "Declare that it is a Ramp Requirement."
 
-    - Classe: BIMBR.Requisito.A.Terreno
+    - Classe: BIMBR.A.Terreno
       Hierarquia:
         Niv1: Projeto
         Niv2: De.Especificação
@@ -4363,7 +4363,7 @@ Ontologia:
         es: "Declara que es un requisito de tierra."
         en: "Declare that it is a Land Requirement."
 
-    - Classe: BIMBR.Requisito.E.Armadura
+    - Classe: BIMBR.E.Armadura
       Hierarquia:
         Niv1: Projeto
         Niv2: De.Especificação
@@ -4374,7 +4374,7 @@ Ontologia:
         es: "Declara que es un requisito de armadura."
         en: "Declare that it is an Armor Requirement."
 
-    - Classe: BIMBR.Requisito.E.Estaca
+    - Classe: BIMBR.E.Estaca
       Hierarquia:
         Niv1: Projeto
         Niv2: De.Especificação
@@ -4385,7 +4385,7 @@ Ontologia:
         es: "Declara que es un Requisito relacionado con la Estructura de Estaca."
         en: "Declare that it is a Requirement related to the Stake Structure."
 
-    - Classe: BIMBR.Requisito.E.Fundação.Direta
+    - Classe: BIMBR.E.Fundação.Direta
       Hierarquia:
         Niv1: Projeto
         Niv2: De.Especificação
@@ -4396,7 +4396,7 @@ Ontologia:
         es: "Declara que es un requisito relacionado con la Estructura de Fundación Directa."
         en: "Declare that it is a Requirement related to the Direct Foundation Structure."
 
-    - Classe: BIMBR.Requisito.E.Laje
+    - Classe: BIMBR.E.Laje
       Hierarquia:
         Niv1: Projeto
         Niv2: De.Especificação
@@ -4407,7 +4407,7 @@ Ontologia:
         es: "Declara que es un requisito relacionado con Lajes."
         en: "Declare that it is a Requirement related to Lajes."
 
-    - Classe: BIMBR.Requisito.E.Parede
+    - Classe: BIMBR.E.Parede
       Hierarquia:
         Niv1: Projeto
         Niv2: De.Especificação
@@ -4418,7 +4418,7 @@ Ontologia:
         es: "Declara que es un requisito relacionado con la estructura del muro."
         en: "Declare that it is a Requirement related to Wall Structure."
 
-    - Classe: BIMBR.Requisito.E.Pilar
+    - Classe: BIMBR.E.Pilar
       Hierarquia:
         Niv1: Projeto
         Niv2: De.Especificação
@@ -4429,7 +4429,7 @@ Ontologia:
         es: "Declara que es un requisito relacionado con la estructura de pilares."
         en: "Declare that it is a Requirement related to the Pillar Structure."
 
-    - Classe: BIMBR.Requisito.E.Viga
+    - Classe: BIMBR.E.Viga
       Hierarquia:
         Niv1: Projeto
         Niv2: De.Especificação
@@ -4440,7 +4440,7 @@ Ontologia:
         es: "Declara que es un requisito relacionado con los Rayos."
         en: "Declare that it is a Requirement related to Beams."
 
-    - Classe: BIMBR.Requisito.I.Avac.Difusor
+    - Classe: BIMBR.I.Avac.Difusor
       Hierarquia:
         Niv1: Projeto
         Niv2: De.Especificação
@@ -4451,7 +4451,7 @@ Ontologia:
         es: "Declara que es un requisito relacionado con los difusores Avac."
         en: "Declare that it is a requirement related to Avac Diffusers."
 
-    - Classe: BIMBR.Requisito.I.Avac.Duto
+    - Classe: BIMBR.I.Avac.Duto
       Hierarquia:
         Niv1: Projeto
         Niv2: De.Especificação
@@ -4462,7 +4462,7 @@ Ontologia:
         es: "Declara que es un requisito relacionado con los conductos Avac."
         en: "Declare that it is a Requirement related to Avac Ducts."
 
-    - Classe: BIMBR.Requisito.I.Avac.Equipamento
+    - Classe: BIMBR.I.Avac.Equipamento
       Hierarquia:
         Niv1: Projeto
         Niv2: De.Especificação
@@ -4473,7 +4473,7 @@ Ontologia:
         es: "Declara que es un requisito relacionado con el equipo AVAC."
         en: "Declare that it is a Requirement related to AVAC Equipment."
 
-    - Classe: BIMBR.Requisito.I.Elétrica.Circuito
+    - Classe: BIMBR.I.Elétrica.Circuito
       Hierarquia:
         Niv1: Projeto
         Niv2: De.Especificação
@@ -4484,7 +4484,7 @@ Ontologia:
         es: "Declara que es un requisito relacionado con los circuitos eléctricos."
         en: "Declare that it is a Requirement related to Electrical Circuits."
 
-    - Classe: BIMBR.Requisito.I.Elétrica.Disjuntor
+    - Classe: BIMBR.I.Elétrica.Disjuntor
       Hierarquia:
         Niv1: Projeto
         Niv2: De.Especificação
@@ -4495,7 +4495,7 @@ Ontologia:
         es: "Declara que es un requisito relacionado con los interruptores eléctricos."
         en: "Declare that it is a requirement related to electrical circuit breakers."
 
-    - Classe: BIMBR.Requisito.I.Elétrica.Eletroduto
+    - Classe: BIMBR.I.Elétrica.Eletroduto
       Hierarquia:
         Niv1: Projeto
         Niv2: De.Especificação
@@ -4506,7 +4506,7 @@ Ontologia:
         es: "Declara que es un requisito relacionado con tuberías eléctricas."
         en: "Declare that it is a Requirement related to Electrical Pipelines."
 
-    - Classe: BIMBR.Requisito.I.Elétrica.Interruptor
+    - Classe: BIMBR.I.Elétrica.Interruptor
       Hierarquia:
         Niv1: Projeto
         Niv2: De.Especificação
@@ -4517,7 +4517,7 @@ Ontologia:
         es: "Declara que es un requisito relacionado con los interruptores eléctricos."
         en: "Declare that it is a requirement related to Electrical Switches."
 
-    - Classe: BIMBR.Requisito.I.Elétrica.Quadro
+    - Classe: BIMBR.I.Elétrica.Quadro
       Hierarquia:
         Niv1: Projeto
         Niv2: De.Especificação
@@ -4528,7 +4528,7 @@ Ontologia:
         es: "Declara que es un requisito relacionado con los marcos eléctricos."
         en: "Declare that it is a Requirement related to Electrical Frames."
 
-    - Classe: BIMBR.Requisito.I.Elétrica.Tomada
+    - Classe: BIMBR.I.Elétrica.Tomada
       Hierarquia:
         Niv1: Projeto
         Niv2: De.Especificação
@@ -4539,7 +4539,7 @@ Ontologia:
         es: "Declara que es un requisito relacionado con los enchufes eléctricos."
         en: "Declare that it is a Requirement related to electrical outlets."
 
-    - Classe: BIMBR.Requisito.I.Equipamento.Sanitário
+    - Classe: BIMBR.I.Equipamento.Sanitário
       Hierarquia:
         Niv1: Projeto
         Niv2: De.Especificação
@@ -4550,7 +4550,7 @@ Ontologia:
         es: "Declara que es un requisito relacionado con el equipo sanitario."
         en: "Declare that it is a Requirement related to Sanitary Equipment."
 
-    - Classe: BIMBR.Requisito.I.Esgotos.Caixa
+    - Classe: BIMBR.I.Esgotos.Caixa
       Hierarquia:
         Niv1: Projeto
         Niv2: De.Especificação
@@ -4561,7 +4561,7 @@ Ontologia:
         es: "Declara que es un requisito relacionado con las cajas residuales."
         en: "Declare that it is a Requirement related to Sewage Boxes."
 
-    - Classe: BIMBR.Requisito.I.Esgotos.Tubo
+    - Classe: BIMBR.I.Esgotos.Tubo
       Hierarquia:
         Niv1: Projeto
         Niv2: De.Especificação
@@ -4572,7 +4572,7 @@ Ontologia:
         es: "Declara que es un requisito relacionado con las tuberías de aguas residuales."
         en: "Declare that it is a Requirement related to Sewage Pipelines."
 
-    - Classe: BIMBR.Requisito.I.Hidráulica.Conexão
+    - Classe: BIMBR.I.Hidráulica.Conexão
       Hierarquia:
         Niv1: Projeto
         Niv2: De.Especificação
@@ -4583,7 +4583,7 @@ Ontologia:
         es: "Declara que es un requisito relacionado con las conexiones hidráulicas."
         en: "Declare that it is a Requirement related to Hydraulic Connections."
 
-    - Classe: BIMBR.Requisito.I.Hidráulica.Registro
+    - Classe: BIMBR.I.Hidráulica.Registro
       Hierarquia:
         Niv1: Projeto
         Niv2: De.Especificação
@@ -4594,7 +4594,7 @@ Ontologia:
         es: "Declara que es un requisito relacionado con las válvulas y válvulas hidráulicas."
         en: "Declare that it is a requirement related to Hydraulic Valves and Valves."
 
-    - Classe: BIMBR.Requisito.I.Hidráulica.Reserva
+    - Classe: BIMBR.I.Hidráulica.Reserva
       Hierarquia:
         Niv1: Projeto
         Niv2: De.Especificação
@@ -4605,7 +4605,7 @@ Ontologia:
         es: "Declara que es un requisito relacionado con los reservorios hidráulicos."
         en: "Declare that it is a Requirement related to Hydraulic Reservoirs."
 
-    - Classe: BIMBR.Requisito.I.Hidráulica.Tubo
+    - Classe: BIMBR.I.Hidráulica.Tubo
       Hierarquia:
         Niv1: Projeto
         Niv2: De.Especificação
@@ -4616,7 +4616,7 @@ Ontologia:
         es: "Declara que es un requisito relacionado con las Tuberías Hidráulicas."
         en: "Declare that it is a requirement related to Hydraulic Pipelines."
 
-    - Classe: BIMBR.Requisito.I.Luminotécnica
+    - Classe: BIMBR.I.Luminotécnica
       Hierarquia:
         Niv1: Projeto
         Niv2: De.Especificação
@@ -4627,7 +4627,7 @@ Ontologia:
         es: "Declara que es un requisito relacionado con las técnicas de iluminación."
         en: "Declare that it is a Requirement related to lighting technics."
 
-    - Classe: BIMBR.Requisito.P.Incêndio.Combate
+    - Classe: BIMBR.P.Incêndio.Combate
       Hierarquia:
         Niv1: Projeto
         Niv2: De.Especificação
@@ -4638,7 +4638,7 @@ Ontologia:
         es: "Declara que es un requisito relacionado con la lucha contra incendios."
         en: "Declare that it is a Requirement related to Fire Fighting."
 
-    - Classe: BIMBR.Requisito.P.Incêndio.Detector
+    - Classe: BIMBR.P.Incêndio.Detector
       Hierarquia:
         Niv1: Projeto
         Niv2: De.Especificação
@@ -4649,7 +4649,7 @@ Ontologia:
         es: "Declara que es un requisito relacionado con los detectores de incendio."
         en: "Declare that it is a Requirement related to Fire Detectors."
 
-    - Classe: BIMBR.Requisito.P.SPDA
+    - Classe: BIMBR.P.SPDA
       Hierarquia:
         Niv1: Projeto
         Niv2: De.Especificação
@@ -4693,7 +4693,7 @@ Ontologia:
         es: "Declara que es un Uso BIM catalogado en la definición de la Estrategia Nacional BIM BR."
         en: "Declare that it is a BIM Use cataloged in the definition of the National BIM BR Strategy."
 
-    - Classe: BIMBR.Especificação.Predial
+    - Classe: BIMBR.Predial
       Hierarquia:
         Niv1: Projeto
         Niv2: De.Especificação
@@ -4704,7 +4704,7 @@ Ontologia:
         es: "Declara que es una Especificación de Edificio catalogada por la Estrategia Nacional BIM BR."
         en: "Declare that it is a Building Specification cataloged by the National BIM BR Strategy."
 
-    - Classe: BIMBR.Especificação.Espacial
+    - Classe: BIMBR.Espacial
       Hierarquia:
         Niv1: Projeto
         Niv2: De.Especificação
@@ -4715,7 +4715,7 @@ Ontologia:
         es: "Declara que es una Especificación Espacial Funcional catalogada por la Estrategia Nacional BIM BR."
         en: "Declare that it is a Functional Spatial Specification cataloged by the National BIM BR Strategy."
 
-    - Classe: BIMBR.Especificação.Terreno
+    - Classe: BIMBR.Terreno
       Hierarquia:
         Niv1: Projeto
         Niv2: De.Especificação
@@ -4726,7 +4726,7 @@ Ontologia:
         es: "Declara que es una Especificación del Terreno catalogada por la Estrategia Nacional BIM BR."
         en: "Declare that it is a Site Specification cataloged by the National BIM BR Strategy."
 
-    - Classe: BIMBR.Especificação.Georeferenciamento
+    - Classe: BIMBR.Georeferenciamento
       Hierarquia:
         Niv1: Projeto
         Niv2: De.Especificação
@@ -4737,7 +4737,7 @@ Ontologia:
         es: "Indica que es una Especificación de Georreferenciación (GIS) catalogada por la Estrategia Nacional BIM BR."
         en: "Declare that it is a GIS Specification cataloged by the National BIM BR Strategy."
 
-    - Classe: BIMBR.Especificação.Projetual
+    - Classe: BIMBR.Projetual
       Hierarquia:
         Niv1: Projeto
         Niv2: De.Especificação
@@ -4748,7 +4748,7 @@ Ontologia:
         es: "Declara que es una Especificación de Proyecto catalogada por la Estrategia Nacional BIM BR."
         en: "Declare that it is a Project Specification cataloged by the National BIM BR Strategy."
 
-    - Classe: BIMBR.Especificação.Arquitetura
+    - Classe: BIMBR.Arquitetura
       Hierarquia:
         Niv1: Projeto
         Niv2: De.Especificação
@@ -4770,7 +4770,7 @@ Ontologia:
         es: "Declara que es una Especificación de Estructura catalogada por la Estrategia Nacional BIM BR."
         en: "Declares that it is a Structure Specification cataloged by the National BIM Strategy BR."
 
-    - Classe: BIMBR.Especificação.Instalação
+    - Classe: BIMBR.Instalação
       Hierarquia:
         Niv1: Projeto
         Niv2: De.Especificação
@@ -4781,7 +4781,7 @@ Ontologia:
         es: "Declara que es una Especificación de Instalación catalogada por la Estrategia Nacional BIM BR."
         en: "Declares that it is an Installation Specification cataloged by the National BIM BR Strategy."
 
-    - Classe: BIMBR.Especificação.Luminotécnica
+    - Classe: BIMBR.Luminotécnica
       Hierarquia:
         Niv1: Projeto
         Niv2: De.Especificação
@@ -4792,7 +4792,7 @@ Ontologia:
         es: "Declara que es una Especificación de Luminitechnics catalogada por la Estrategia Nacional BIM BR."
         en: "Declares that it is a Luminitechnics Specification cataloged by the National BIM BR Strategy."
 
-    - Classe: BIMBR.Especificação.Incêndio
+    - Classe: BIMBR.Incêndio
       Hierarquia:
         Niv1: Projeto
         Niv2: De.Especificação
@@ -4803,7 +4803,7 @@ Ontologia:
         es: "Declara que es una Especificación de Incendio catalogada por la Estrategia Nacional BIM BR."
         en: "Declares that it is a Fire Specification cataloged by the National BIM BR Strategy."
 
-    - Classe: BIMBR.Especificação.Proteção.Atmosfêrica
+    - Classe: BIMBR.Prot.Atmosférica
       Hierarquia:
         Niv1: Projeto
         Niv2: De.Especificação
@@ -4842,7 +4842,7 @@ Ontologia:
 
     - Indivíduo:
         nome: BR_Req_de_Projeto
-        classe: BIMBR.Especificação.Projetual
+        classe: BIMBR.Projetual
         Fatos:
           é.pertencente.a: "Req_Nacional"
           ids.descrição: "Conteiner de especificação Geral com dados do projeto. Em Fase de desenvolvimento."
@@ -4855,7 +4855,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_PRO_001
-        classe: BIMBR.Requisito.A.Projeto
+        classe: BIMBR.A.Projeto
         Fatos:
           é.pertencente.a: "BR_Req_de_Projeto"
           ids.seção.especificação: "especificação"
@@ -4874,7 +4874,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_PRO_002
-        classe: BIMBR.Requisito.A.Projeto
+        classe: BIMBR.A.Projeto
         Fatos:
           é.pertencente.a: "BR_Req_de_Projeto"
           ids.seção.especificação: "especificação"
@@ -4893,7 +4893,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_PRO_003
-        classe: BIMBR.Requisito.A.Projeto
+        classe: BIMBR.A.Projeto
         Fatos:
           é.pertencente.a: "BR_Req_de_Projeto"
           ids.seção.especificação: "especificação"
@@ -4912,7 +4912,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_PRO_004
-        classe: BIMBR.Requisito.A.Projeto
+        classe: BIMBR.A.Projeto
         Fatos:
           é.pertencente.a: "BR_Req_de_Projeto"
           ids.seção.especificação: "especificação"
@@ -4931,7 +4931,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_PRO_005
-        classe: BIMBR.Requisito.A.Projeto
+        classe: BIMBR.A.Projeto
         Fatos:
           é.pertencente.a: "BR_Req_de_Projeto"
           ids.seção.especificação: "especificação"
@@ -4950,7 +4950,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_PRO_006
-        classe: BIMBR.Requisito.A.Projeto
+        classe: BIMBR.A.Projeto
         Fatos:
           é.pertencente.a: "BR_Req_de_Projeto"
           ids.seção.especificação: "especificação"
@@ -4969,7 +4969,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_PRO_007
-        classe: BIMBR.Requisito.A.Projeto
+        classe: BIMBR.A.Projeto
         Fatos:
           é.pertencente.a: "BR_Req_de_Projeto"
           ids.seção.especificação: "especificação"
@@ -4988,7 +4988,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_PRO_008
-        classe: BIMBR.Requisito.A.Projeto
+        classe: BIMBR.A.Projeto
         Fatos:
           é.pertencente.a: "BR_Req_de_Projeto"
           ids.seção.especificação: "especificação"
@@ -5007,7 +5007,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_PRO_009
-        classe: BIMBR.Requisito.A.Projeto
+        classe: BIMBR.A.Projeto
         Fatos:
           é.pertencente.a: "BR_Req_de_Projeto"
           ids.seção.especificação: "especificação"
@@ -5026,7 +5026,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_PRO_010
-        classe: BIMBR.Requisito.A.Projeto
+        classe: BIMBR.A.Projeto
         Fatos:
           é.pertencente.a: "BR_Req_de_Projeto"
           ids.seção.especificação: "especificação"
@@ -5045,7 +5045,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_PRO_011
-        classe: BIMBR.Requisito.A.Projeto
+        classe: BIMBR.A.Projeto
         Fatos:
           é.pertencente.a: "BR_Req_de_Projeto"
           ids.seção.especificação: "especificação"
@@ -5064,7 +5064,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_PRO_012
-        classe: BIMBR.Requisito.A.Projeto
+        classe: BIMBR.A.Projeto
         Fatos:
           é.pertencente.a: "BR_Req_de_Projeto"
           ids.seção.especificação: "especificação"
@@ -5083,7 +5083,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_PRO_013
-        classe: BIMBR.Requisito.A.Projeto
+        classe: BIMBR.A.Projeto
         Fatos:
           é.pertencente.a: "BR_Req_de_Projeto"
           ids.seção.especificação: "especificação"
@@ -5102,7 +5102,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_PRO_014
-        classe: BIMBR.Requisito.A.Projeto
+        classe: BIMBR.A.Projeto
         Fatos:
           é.pertencente.a: "BR_Req_de_Projeto"
           ids.seção.especificação: "especificação"
@@ -5121,7 +5121,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_PRO_015
-        classe: BIMBR.Requisito.A.Projeto
+        classe: BIMBR.A.Projeto
         Fatos:
           é.pertencente.a: "BR_Req_de_Projeto"
           ids.seção.especificação: "especificação"
@@ -5140,7 +5140,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_PRO_016
-        classe: BIMBR.Requisito.A.Projeto
+        classe: BIMBR.A.Projeto
         Fatos:
           é.pertencente.a: "BR_Req_de_Projeto"
           ids.seção.especificação: "especificação"
@@ -5159,7 +5159,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_PRO_017
-        classe: BIMBR.Requisito.A.Projeto
+        classe: BIMBR.A.Projeto
         Fatos:
           é.pertencente.a: "BR_Req_de_Projeto"
           ids.seção.especificação: "especificação"
@@ -5179,7 +5179,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_PRO_018
-        classe: BIMBR.Requisito.A.Projeto
+        classe: BIMBR.A.Projeto
         Fatos:
           é.pertencente.a: "BR_Req_de_Projeto"
           ids.seção.especificação: "especificação"
@@ -5199,7 +5199,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_PRO_019
-        classe: BIMBR.Requisito.A.Projeto
+        classe: BIMBR.A.Projeto
         Fatos:
           é.pertencente.a: "BR_Req_de_Projeto"
           ids.seção.especificação: "especificação"
@@ -5219,7 +5219,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_PRO_020
-        classe: BIMBR.Requisito.A.Projeto
+        classe: BIMBR.A.Projeto
         Fatos:
           é.pertencente.a: "BR_Req_de_Projeto"
           ids.seção.especificação: "especificação"
@@ -5239,7 +5239,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_PRO_021
-        classe: BIMBR.Requisito.A.Projeto
+        classe: BIMBR.A.Projeto
         Fatos:
           é.pertencente.a: "BR_Req_de_Projeto"
           ids.seção.especificação: "especificação"
@@ -5259,7 +5259,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_PRO_022
-        classe: BIMBR.Requisito.A.Projeto
+        classe: BIMBR.A.Projeto
         Fatos:
           é.pertencente.a: "BR_Req_de_Projeto"
           ids.seção.especificação: "especificação"
@@ -5279,7 +5279,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_PRO_023
-        classe: BIMBR.Requisito.A.Projeto
+        classe: BIMBR.A.Projeto
         Fatos:
           é.pertencente.a: "BR_Req_de_Projeto"
           ids.seção.especificação: "especificação"
@@ -5299,7 +5299,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_PRO_024
-        classe: BIMBR.Requisito.A.Projeto
+        classe: BIMBR.A.Projeto
         Fatos:
           é.pertencente.a: "BR_Req_de_Projeto"
           ids.seção.especificação: "especificação"
@@ -5319,7 +5319,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_PRO_025
-        classe: BIMBR.Requisito.A.Projeto
+        classe: BIMBR.A.Projeto
         Fatos:
           é.pertencente.a: "BR_Req_de_Projeto"
           ids.seção.especificação: "especificação"
@@ -5339,7 +5339,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_PRO_026
-        classe: BIMBR.Requisito.A.Projeto
+        classe: BIMBR.A.Projeto
         Fatos:
           é.pertencente.a: "BR_Req_de_Projeto"
           ids.seção.especificação: "especificação"
@@ -5359,7 +5359,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_PRO_027
-        classe: BIMBR.Requisito.A.Projeto
+        classe: BIMBR.A.Projeto
         Fatos:
           é.pertencente.a: "BR_Req_de_Projeto"
           ids.seção.especificação: "especificação"
@@ -5379,7 +5379,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_PRO_028
-        classe: BIMBR.Requisito.A.Projeto
+        classe: BIMBR.A.Projeto
         Fatos:
           é.pertencente.a: "BR_Req_de_Projeto"
           ids.seção.especificação: "especificação"
@@ -5399,7 +5399,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_PRO_029
-        classe: BIMBR.Requisito.A.Projeto
+        classe: BIMBR.A.Projeto
         Fatos:
           é.pertencente.a: "BR_Req_de_Projeto"
           ids.seção.especificação: "especificação"
@@ -5419,7 +5419,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_PRO_030
-        classe: BIMBR.Requisito.A.Projeto
+        classe: BIMBR.A.Projeto
         Fatos:
           é.pertencente.a: "BR_Req_de_Projeto"
           ids.seção.especificação: "especificação"
@@ -5439,7 +5439,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_PRO_031
-        classe: BIMBR.Requisito.A.Projeto
+        classe: BIMBR.A.Projeto
         Fatos:
           é.pertencente.a: "BR_Req_de_Projeto"
           ids.seção.especificação: "especificação"
@@ -5459,7 +5459,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_PRO_032
-        classe: BIMBR.Requisito.A.Projeto
+        classe: BIMBR.A.Projeto
         Fatos:
           é.pertencente.a: "BR_Req_de_Projeto"
           ids.seção.especificação: "especificação"
@@ -5479,7 +5479,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_PRO_033
-        classe: BIMBR.Requisito.A.Projeto
+        classe: BIMBR.A.Projeto
         Fatos:
           é.pertencente.a: "BR_Req_de_Projeto"
           ids.seção.especificação: "especificação"
@@ -5499,7 +5499,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_PRO_034
-        classe: BIMBR.Requisito.A.Projeto
+        classe: BIMBR.A.Projeto
         Fatos:
           é.pertencente.a: "BR_Req_de_Projeto"
           ids.seção.especificação: "especificação"
@@ -5519,7 +5519,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_PRO_035
-        classe: BIMBR.Requisito.A.Projeto
+        classe: BIMBR.A.Projeto
         Fatos:
           é.pertencente.a: "BR_Req_de_Projeto"
           ids.seção.especificação: "especificação"
@@ -5539,7 +5539,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_PRO_036
-        classe: BIMBR.Requisito.A.Projeto
+        classe: BIMBR.A.Projeto
         Fatos:
           é.pertencente.a: "BR_Req_de_Projeto"
           ids.seção.especificação: "especificação"
@@ -5559,7 +5559,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_PRO_037
-        classe: BIMBR.Requisito.A.Projeto
+        classe: BIMBR.A.Projeto
         Fatos:
           é.pertencente.a: "BR_Req_de_Projeto"
           ids.seção.especificação: "especificação"
@@ -5579,7 +5579,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_PRO_038
-        classe: BIMBR.Requisito.A.Projeto
+        classe: BIMBR.A.Projeto
         Fatos:
           é.pertencente.a: "BR_Req_de_Projeto"
           ids.seção.especificação: "especificação"
@@ -5599,7 +5599,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_PRO_039
-        classe: BIMBR.Requisito.A.Projeto
+        classe: BIMBR.A.Projeto
         Fatos:
           é.pertencente.a: "BR_Req_de_Projeto"
           ids.seção.especificação: "especificação"
@@ -5619,7 +5619,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_PRO_040
-        classe: BIMBR.Requisito.A.Projeto
+        classe: BIMBR.A.Projeto
         Fatos:
           é.pertencente.a: "BR_Req_de_Projeto"
           ids.seção.especificação: "especificação"
@@ -5639,7 +5639,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_PRO_041
-        classe: BIMBR.Requisito.A.Projeto
+        classe: BIMBR.A.Projeto
         Fatos:
           é.pertencente.a: "BR_Req_de_Projeto"
           ids.seção.especificação: "especificação"
@@ -5658,7 +5658,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_PRO_042
-        classe: BIMBR.Requisito.A.Projeto
+        classe: BIMBR.A.Projeto
         Fatos:
           é.pertencente.a: "BR_Req_de_Projeto"
           ids.seção.especificação: "especificação"
@@ -5677,7 +5677,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_PRO_043
-        classe: BIMBR.Requisito.A.Projeto
+        classe: BIMBR.A.Projeto
         Fatos:
           é.pertencente.a: "BR_Req_de_Projeto"
           ids.seção.especificação: "especificação"
@@ -5696,7 +5696,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_PRO_044
-        classe: BIMBR.Requisito.A.Projeto
+        classe: BIMBR.A.Projeto
         Fatos:
           é.pertencente.a: "BR_Req_de_Projeto"
           ids.seção.especificação: "especificação"
@@ -5715,7 +5715,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_PRO_045
-        classe: BIMBR.Requisito.A.Projeto
+        classe: BIMBR.A.Projeto
         Fatos:
           é.pertencente.a: "BR_Req_de_Projeto"
           ids.seção.especificação: "especificação"
@@ -5734,7 +5734,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_PRO_046
-        classe: BIMBR.Requisito.A.Projeto
+        classe: BIMBR.A.Projeto
         Fatos:
           é.pertencente.a: "BR_Req_de_Projeto"
           ids.seção.especificação: "especificação"
@@ -5753,7 +5753,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_PRO_047
-        classe: BIMBR.Requisito.A.Projeto
+        classe: BIMBR.A.Projeto
         Fatos:
           é.pertencente.a: "BR_Req_de_Projeto"
           ids.seção.especificação: "especificação"
@@ -5772,7 +5772,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_PRO_048
-        classe: BIMBR.Requisito.A.Projeto
+        classe: BIMBR.A.Projeto
         Fatos:
           é.pertencente.a: "BR_Req_de_Projeto"
           ids.seção.especificação: "especificação"
@@ -5791,7 +5791,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_PRO_049
-        classe: BIMBR.Requisito.A.Projeto
+        classe: BIMBR.A.Projeto
         Fatos:
           é.pertencente.a: "BR_Req_de_Projeto"
           ids.seção.especificação: "especificação"
@@ -5811,7 +5811,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_PRO_050
-        classe: BIMBR.Requisito.A.Projeto
+        classe: BIMBR.A.Projeto
         Fatos:
           é.pertencente.a: "BR_Req_de_Projeto"
           ids.seção.especificação: "especificação"
@@ -5831,7 +5831,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_PRO_051
-        classe: BIMBR.Requisito.A.Projeto
+        classe: BIMBR.A.Projeto
         Fatos:
           é.pertencente.a: "BR_Req_de_Projeto"
           ids.seção.especificação: "especificação"
@@ -5851,7 +5851,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_PRO_052
-        classe: BIMBR.Requisito.A.Projeto
+        classe: BIMBR.A.Projeto
         Fatos:
           é.pertencente.a: "BR_Req_de_Projeto"
           ids.seção.especificação: "especificação"
@@ -5871,7 +5871,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_PRO_053
-        classe: BIMBR.Requisito.A.Projeto
+        classe: BIMBR.A.Projeto
         Fatos:
           é.pertencente.a: "BR_Req_de_Projeto"
           ids.seção.especificação: "especificação"
@@ -5891,7 +5891,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_PRO_054
-        classe: BIMBR.Requisito.A.Projeto
+        classe: BIMBR.A.Projeto
         Fatos:
           é.pertencente.a: "BR_Req_de_Projeto"
           ids.seção.especificação: "especificação"
@@ -5911,7 +5911,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_PRO_055
-        classe: BIMBR.Requisito.A.Projeto
+        classe: BIMBR.A.Projeto
         Fatos:
           é.pertencente.a: "BR_Req_de_Projeto"
           ids.seção.especificação: "especificação"
@@ -5931,7 +5931,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_PRO_056
-        classe: BIMBR.Requisito.A.Projeto
+        classe: BIMBR.A.Projeto
         Fatos:
           é.pertencente.a: "BR_Req_de_Projeto"
           ids.seção.especificação: "especificação"
@@ -5951,7 +5951,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_PRO_057
-        classe: BIMBR.Requisito.A.Projeto
+        classe: BIMBR.A.Projeto
         Fatos:
           é.pertencente.a: "BR_Req_de_Projeto"
           ids.seção.especificação: "especificação"
@@ -5970,7 +5970,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_PRO_058
-        classe: BIMBR.Requisito.A.Projeto
+        classe: BIMBR.A.Projeto
         Fatos:
           é.pertencente.a: "BR_Req_de_Projeto"
           ids.seção.especificação: "especificação"
@@ -5989,7 +5989,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_PRO_059
-        classe: BIMBR.Requisito.A.Projeto
+        classe: BIMBR.A.Projeto
         Fatos:
           é.pertencente.a: "BR_Req_de_Projeto"
           ids.seção.especificação: "especificação"
@@ -6008,7 +6008,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_PRO_060
-        classe: BIMBR.Requisito.A.Projeto
+        classe: BIMBR.A.Projeto
         Fatos:
           é.pertencente.a: "BR_Req_de_Projeto"
           ids.seção.especificação: "especificação"
@@ -6027,7 +6027,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_PRO_061
-        classe: BIMBR.Requisito.A.Projeto
+        classe: BIMBR.A.Projeto
         Fatos:
           é.pertencente.a: "BR_Req_de_Projeto"
           ids.seção.especificação: "especificação"
@@ -6046,7 +6046,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_PRO_062
-        classe: BIMBR.Requisito.A.Projeto
+        classe: BIMBR.A.Projeto
         Fatos:
           é.pertencente.a: "BR_Req_de_Projeto"
           ids.seção.especificação: "especificação"
@@ -6065,7 +6065,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_PRO_063
-        classe: BIMBR.Requisito.A.Projeto
+        classe: BIMBR.A.Projeto
         Fatos:
           é.pertencente.a: "BR_Req_de_Projeto"
           ids.seção.especificação: "especificação"
@@ -6084,7 +6084,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_PRO_064
-        classe: BIMBR.Requisito.A.Projeto
+        classe: BIMBR.A.Projeto
         Fatos:
           é.pertencente.a: "BR_Req_de_Projeto"
           ids.seção.especificação: "especificação"
@@ -6103,7 +6103,7 @@ Ontologia:
 
     - Indivíduo:
         nome: BR_Req_de_Terreno
-        classe: BIMBR.Especificação.Terreno
+        classe: BIMBR.Terreno
         Fatos:
           é.pertencente.a: "Req_Nacional"
           ids.descrição: "Conteiner de especificação do Terreno. Em Fase de desenvolvimento."
@@ -6112,7 +6112,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_TER_001
-        classe: BIMBR.Requisito.A.Terreno
+        classe: BIMBR.A.Terreno
         Fatos:
           é.pertencente.a: "BR_Req_de_Terreno"
           ids.seção.especificação: "especificação"
@@ -6132,7 +6132,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_TER_002
-        classe: BIMBR.Requisito.A.Terreno
+        classe: BIMBR.A.Terreno
         Fatos:
           é.pertencente.a: "BR_Req_de_Terreno"
           ids.seção.especificação: "especificação"
@@ -6152,7 +6152,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_TER_003
-        classe: BIMBR.Requisito.A.Terreno
+        classe: BIMBR.A.Terreno
         Fatos:
           é.pertencente.a: "BR_Req_de_Terreno"
           ids.seção.especificação: "especificação"
@@ -6172,7 +6172,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_TER_004
-        classe: BIMBR.Requisito.A.Terreno
+        classe: BIMBR.A.Terreno
         Fatos:
           é.pertencente.a: "BR_Req_de_Terreno"
           ids.seção.especificação: "especificação"
@@ -6192,7 +6192,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_TER_005
-        classe: BIMBR.Requisito.A.Terreno
+        classe: BIMBR.A.Terreno
         Fatos:
           é.pertencente.a: "BR_Req_de_Terreno"
           ids.seção.especificação: "especificação"
@@ -6212,7 +6212,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_TER_006
-        classe: BIMBR.Requisito.A.Terreno
+        classe: BIMBR.A.Terreno
         Fatos:
           é.pertencente.a: "BR_Req_de_Terreno"
           ids.seção.especificação: "especificação"
@@ -6232,7 +6232,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_TER_007
-        classe: BIMBR.Requisito.A.Terreno
+        classe: BIMBR.A.Terreno
         Fatos:
           é.pertencente.a: "BR_Req_de_Terreno"
           ids.seção.especificação: "especificação"
@@ -6252,7 +6252,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_TER_008
-        classe: BIMBR.Requisito.A.Terreno
+        classe: BIMBR.A.Terreno
         Fatos:
           é.pertencente.a: "BR_Req_de_Terreno"
           ids.seção.especificação: "especificação"
@@ -6272,7 +6272,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_TER_009
-        classe: BIMBR.Requisito.A.Terreno
+        classe: BIMBR.A.Terreno
         Fatos:
           é.pertencente.a: "BR_Req_de_Terreno"
           ids.seção.especificação: "especificação"
@@ -6292,7 +6292,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_TER_010
-        classe: BIMBR.Requisito.A.Terreno
+        classe: BIMBR.A.Terreno
         Fatos:
           é.pertencente.a: "BR_Req_de_Terreno"
           ids.seção.especificação: "especificação"
@@ -6312,7 +6312,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_TER_011
-        classe: BIMBR.Requisito.A.Terreno
+        classe: BIMBR.A.Terreno
         Fatos:
           é.pertencente.a: "BR_Req_de_Terreno"
           ids.seção.especificação: "especificação"
@@ -6332,7 +6332,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_TER_012
-        classe: BIMBR.Requisito.A.Terreno
+        classe: BIMBR.A.Terreno
         Fatos:
           é.pertencente.a: "BR_Req_de_Terreno"
           ids.seção.especificação: "especificação"
@@ -6352,7 +6352,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_TER_013
-        classe: BIMBR.Requisito.A.Terreno
+        classe: BIMBR.A.Terreno
         Fatos:
           é.pertencente.a: "BR_Req_de_Terreno"
           ids.seção.especificação: "especificação"
@@ -6372,7 +6372,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_TER_014
-        classe: BIMBR.Requisito.A.Terreno
+        classe: BIMBR.A.Terreno
         Fatos:
           é.pertencente.a: "BR_Req_de_Terreno"
           ids.seção.especificação: "especificação"
@@ -6392,7 +6392,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_TER_015
-        classe: BIMBR.Requisito.A.Terreno
+        classe: BIMBR.A.Terreno
         Fatos:
           é.pertencente.a: "BR_Req_de_Terreno"
           ids.seção.especificação: "especificação"
@@ -6412,7 +6412,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_TER_016
-        classe: BIMBR.Requisito.A.Terreno
+        classe: BIMBR.A.Terreno
         Fatos:
           é.pertencente.a: "BR_Req_de_Terreno"
           ids.seção.especificação: "especificação"
@@ -6434,7 +6434,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_TER_017
-        classe: BIMBR.Requisito.A.Terreno
+        classe: BIMBR.A.Terreno
         Fatos:
           é.pertencente.a: "BR_Req_de_Terreno"
           ids.seção.especificação: "especificação"
@@ -6456,7 +6456,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_TER_018
-        classe: BIMBR.Requisito.A.Terreno
+        classe: BIMBR.A.Terreno
         Fatos:
           é.pertencente.a: "BR_Req_de_Terreno"
           ids.seção.especificação: "especificação"
@@ -6478,7 +6478,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_TER_019
-        classe: BIMBR.Requisito.A.Terreno
+        classe: BIMBR.A.Terreno
         Fatos:
           é.pertencente.a: "BR_Req_de_Terreno"
           ids.seção.especificação: "especificação"
@@ -6500,7 +6500,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_TER_020
-        classe: BIMBR.Requisito.A.Terreno
+        classe: BIMBR.A.Terreno
         Fatos:
           é.pertencente.a: "BR_Req_de_Terreno"
           ids.seção.especificação: "especificação"
@@ -6522,7 +6522,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_TER_021
-        classe: BIMBR.Requisito.A.Terreno
+        classe: BIMBR.A.Terreno
         Fatos:
           é.pertencente.a: "BR_Req_de_Terreno"
           ids.seção.especificação: "especificação"
@@ -6544,7 +6544,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_TER_022
-        classe: BIMBR.Requisito.A.Terreno
+        classe: BIMBR.A.Terreno
         Fatos:
           é.pertencente.a: "BR_Req_de_Terreno"
           ids.seção.especificação: "especificação"
@@ -6566,7 +6566,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_TER_023
-        classe: BIMBR.Requisito.A.Terreno
+        classe: BIMBR.A.Terreno
         Fatos:
           é.pertencente.a: "BR_Req_de_Terreno"
           ids.seção.especificação: "especificação"
@@ -6588,7 +6588,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_TER_024
-        classe: BIMBR.Requisito.A.Terreno
+        classe: BIMBR.A.Terreno
         Fatos:
           é.pertencente.a: "BR_Req_de_Terreno"
           ids.seção.especificação: "especificação"
@@ -6606,7 +6606,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_TER_025
-        classe: BIMBR.Requisito.A.Terreno
+        classe: BIMBR.A.Terreno
         Fatos:
           é.pertencente.a: "BR_Req_de_Terreno"
           ids.seção.especificação: "especificação"
@@ -6624,7 +6624,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_TER_026
-        classe: BIMBR.Requisito.A.Terreno
+        classe: BIMBR.A.Terreno
         Fatos:
           é.pertencente.a: "BR_Req_de_Terreno"
           ids.seção.especificação: "especificação"
@@ -6642,7 +6642,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_TER_027
-        classe: BIMBR.Requisito.A.Terreno
+        classe: BIMBR.A.Terreno
         Fatos:
           é.pertencente.a: "BR_Req_de_Terreno"
           ids.seção.especificação: "especificação"
@@ -6660,7 +6660,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_TER_028
-        classe: BIMBR.Requisito.A.Terreno
+        classe: BIMBR.A.Terreno
         Fatos:
           é.pertencente.a: "BR_Req_de_Terreno"
           ids.seção.especificação: "especificação"
@@ -6678,7 +6678,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_TER_029
-        classe: BIMBR.Requisito.A.Terreno
+        classe: BIMBR.A.Terreno
         Fatos:
           é.pertencente.a: "BR_Req_de_Terreno"
           ids.seção.especificação: "especificação"
@@ -6696,7 +6696,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_TER_030
-        classe: BIMBR.Requisito.A.Terreno
+        classe: BIMBR.A.Terreno
         Fatos:
           é.pertencente.a: "BR_Req_de_Terreno"
           ids.seção.especificação: "especificação"
@@ -6714,7 +6714,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_TER_031
-        classe: BIMBR.Requisito.A.Terreno
+        classe: BIMBR.A.Terreno
         Fatos:
           é.pertencente.a: "BR_Req_de_Terreno"
           ids.seção.especificação: "especificação"
@@ -6732,7 +6732,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_TER_032
-        classe: BIMBR.Requisito.A.Terreno
+        classe: BIMBR.A.Terreno
         Fatos:
           é.pertencente.a: "BR_Req_de_Terreno"
           ids.seção.especificação: "especificação"
@@ -6752,7 +6752,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_TER_033
-        classe: BIMBR.Requisito.A.Terreno
+        classe: BIMBR.A.Terreno
         Fatos:
           é.pertencente.a: "BR_Req_de_Terreno"
           ids.seção.especificação: "especificação"
@@ -6772,7 +6772,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_TER_034
-        classe: BIMBR.Requisito.A.Terreno
+        classe: BIMBR.A.Terreno
         Fatos:
           é.pertencente.a: "BR_Req_de_Terreno"
           ids.seção.especificação: "especificação"
@@ -6792,7 +6792,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_TER_035
-        classe: BIMBR.Requisito.A.Terreno
+        classe: BIMBR.A.Terreno
         Fatos:
           é.pertencente.a: "BR_Req_de_Terreno"
           ids.seção.especificação: "especificação"
@@ -6812,7 +6812,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_TER_036
-        classe: BIMBR.Requisito.A.Terreno
+        classe: BIMBR.A.Terreno
         Fatos:
           é.pertencente.a: "BR_Req_de_Terreno"
           ids.seção.especificação: "especificação"
@@ -6832,7 +6832,7 @@ Ontologia:
 
     - Indivíduo:
         nome: BR_Req_de_Ambientes
-        classe: BIMBR.Especificação.Espacial
+        classe: BIMBR.Espacial
         Fatos:
           é.pertencente.a: "Req_Nacional"
           ids.descrição: "Conteiner de especificação Funcional de Ambientes do projeto. Em Fase de desenvolvimento."
@@ -6841,7 +6841,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_AMB_001
-        classe: BIMBR.Requisito.A.Ambiente
+        classe: BIMBR.A.Ambiente
         Fatos:
           é.pertencente.a: "BR_Req_de_Ambientes"
           ids.seção.especificação: "especificação"
@@ -6867,7 +6867,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_AMB_002
-        classe: BIMBR.Requisito.A.Ambiente
+        classe: BIMBR.A.Ambiente
         Fatos:
           é.pertencente.a: "BR_Req_de_Ambientes"
           ids.seção.especificação: "especificação"
@@ -6893,7 +6893,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_AMB_003
-        classe: BIMBR.Requisito.A.Ambiente
+        classe: BIMBR.A.Ambiente
         Fatos:
           é.pertencente.a: "BR_Req_de_Ambientes"
           ids.seção.especificação: "especificação"
@@ -6919,7 +6919,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_AMB_004
-        classe: BIMBR.Requisito.A.Ambiente
+        classe: BIMBR.A.Ambiente
         Fatos:
           é.pertencente.a: "BR_Req_de_Ambientes"
           ids.seção.especificação: "especificação"
@@ -6945,7 +6945,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_AMB_005
-        classe: BIMBR.Requisito.A.Ambiente
+        classe: BIMBR.A.Ambiente
         Fatos:
           é.pertencente.a: "BR_Req_de_Ambientes"
           ids.seção.especificação: "especificação"
@@ -6971,7 +6971,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_AMB_006
-        classe: BIMBR.Requisito.A.Ambiente
+        classe: BIMBR.A.Ambiente
         Fatos:
           é.pertencente.a: "BR_Req_de_Ambientes"
           ids.seção.especificação: "especificação"
@@ -6997,7 +6997,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_AMB_007
-        classe: BIMBR.Requisito.A.Ambiente
+        classe: BIMBR.A.Ambiente
         Fatos:
           é.pertencente.a: "BR_Req_de_Ambientes"
           ids.seção.especificação: "especificação"
@@ -7023,7 +7023,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_AMB_008
-        classe: BIMBR.Requisito.A.Ambiente
+        classe: BIMBR.A.Ambiente
         Fatos:
           é.pertencente.a: "BR_Req_de_Ambientes"
           ids.seção.especificação: "especificação"
@@ -7049,7 +7049,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_AMB_009
-        classe: BIMBR.Requisito.A.Ambiente
+        classe: BIMBR.A.Ambiente
         Fatos:
           é.pertencente.a: "BR_Req_de_Ambientes"
           ids.seção.especificação: "especificação"
@@ -7075,7 +7075,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_AMB_010
-        classe: BIMBR.Requisito.A.Ambiente
+        classe: BIMBR.A.Ambiente
         Fatos:
           é.pertencente.a: "BR_Req_de_Ambientes"
           ids.seção.especificação: "especificação"
@@ -7101,7 +7101,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_AMB_011
-        classe: BIMBR.Requisito.A.Ambiente
+        classe: BIMBR.A.Ambiente
         Fatos:
           é.pertencente.a: "BR_Req_de_Ambientes"
           ids.seção.especificação: "especificação"
@@ -7127,7 +7127,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_AMB_012
-        classe: BIMBR.Requisito.A.Ambiente
+        classe: BIMBR.A.Ambiente
         Fatos:
           é.pertencente.a: "BR_Req_de_Ambientes"
           ids.seção.especificação: "especificação"
@@ -7153,7 +7153,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_AMB_013
-        classe: BIMBR.Requisito.A.Ambiente
+        classe: BIMBR.A.Ambiente
         Fatos:
           é.pertencente.a: "BR_Req_de_Ambientes"
           ids.seção.especificação: "especificação"
@@ -7179,7 +7179,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_AMB_014
-        classe: BIMBR.Requisito.A.Ambiente
+        classe: BIMBR.A.Ambiente
         Fatos:
           é.pertencente.a: "BR_Req_de_Ambientes"
           ids.seção.especificação: "especificação"
@@ -7203,7 +7203,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_AMB_015
-        classe: BIMBR.Requisito.A.Ambiente
+        classe: BIMBR.A.Ambiente
         Fatos:
           é.pertencente.a: "BR_Req_de_Ambientes"
           ids.seção.especificação: "especificação"
@@ -7227,7 +7227,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_AMB_016
-        classe: BIMBR.Requisito.A.Ambiente
+        classe: BIMBR.A.Ambiente
         Fatos:
           é.pertencente.a: "BR_Req_de_Ambientes"
           ids.seção.especificação: "especificação"
@@ -7251,7 +7251,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_AMB_017
-        classe: BIMBR.Requisito.A.Ambiente
+        classe: BIMBR.A.Ambiente
         Fatos:
           é.pertencente.a: "BR_Req_de_Ambientes"
           ids.seção.especificação: "especificação"
@@ -7275,7 +7275,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_AMB_018
-        classe: BIMBR.Requisito.A.Ambiente
+        classe: BIMBR.A.Ambiente
         Fatos:
           é.pertencente.a: "BR_Req_de_Ambientes"
           ids.seção.especificação: "especificação"
@@ -7299,7 +7299,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_AMB_019
-        classe: BIMBR.Requisito.A.Ambiente
+        classe: BIMBR.A.Ambiente
         Fatos:
           é.pertencente.a: "BR_Req_de_Ambientes"
           ids.seção.especificação: "especificação"
@@ -7323,7 +7323,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_AMB_020
-        classe: BIMBR.Requisito.A.Ambiente
+        classe: BIMBR.A.Ambiente
         Fatos:
           é.pertencente.a: "BR_Req_de_Ambientes"
           ids.seção.especificação: "especificação"
@@ -7347,7 +7347,7 @@ Ontologia:
 
     - Indivíduo:
         nome: BR_Req_de_Edificação
-        classe: BIMBR.Especificação.Predial
+        classe: BIMBR.Predial
         Fatos:
           é.pertencente.a: "Req_Nacional"
           ids.descrição: "Conteiner de especificação Gerais do Predio. Em Fase de desenvolvimento."
@@ -7356,7 +7356,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_EDI_001
-        classe: BIMBR.Requisito.A.Edificação
+        classe: BIMBR.A.Edificação
         Fatos:
           é.pertencente.a: "BR_Req_de_Edificação"
           ids.seção.especificação: "especificação"
@@ -7374,7 +7374,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_EDI_002
-        classe: BIMBR.Requisito.A.Edificação
+        classe: BIMBR.A.Edificação
         Fatos:
           é.pertencente.a: "BR_Req_de_Edificação"
           ids.seção.especificação: "especificação"
@@ -7392,7 +7392,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_EDI_003
-        classe: BIMBR.Requisito.A.Edificação
+        classe: BIMBR.A.Edificação
         Fatos:
           é.pertencente.a: "BR_Req_de_Edificação"
           ids.seção.especificação: "especificação"
@@ -7410,7 +7410,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_EDI_004
-        classe: BIMBR.Requisito.A.Edificação
+        classe: BIMBR.A.Edificação
         Fatos:
           é.pertencente.a: "BR_Req_de_Edificação"
           ids.seção.especificação: "especificação"
@@ -7428,7 +7428,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_EDI_005
-        classe: BIMBR.Requisito.A.Edificação
+        classe: BIMBR.A.Edificação
         Fatos:
           é.pertencente.a: "BR_Req_de_Edificação"
           ids.seção.especificação: "especificação"
@@ -7446,7 +7446,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_EDI_006
-        classe: BIMBR.Requisito.A.Edificação
+        classe: BIMBR.A.Edificação
         Fatos:
           é.pertencente.a: "BR_Req_de_Edificação"
           ids.seção.especificação: "especificação"
@@ -7464,7 +7464,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_EDI_007
-        classe: BIMBR.Requisito.A.Edificação
+        classe: BIMBR.A.Edificação
         Fatos:
           é.pertencente.a: "BR_Req_de_Edificação"
           ids.seção.especificação: "especificação"
@@ -7482,7 +7482,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_EDI_008
-        classe: BIMBR.Requisito.A.Edificação
+        classe: BIMBR.A.Edificação
         Fatos:
           é.pertencente.a: "BR_Req_de_Edificação"
           ids.seção.especificação: "especificação"
@@ -7500,7 +7500,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_EDI_009
-        classe: BIMBR.Requisito.A.Edificação
+        classe: BIMBR.A.Edificação
         Fatos:
           é.pertencente.a: "BR_Req_de_Edificação"
           ids.seção.especificação: "especificação"
@@ -7518,7 +7518,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_EDI_010
-        classe: BIMBR.Requisito.A.Edificação
+        classe: BIMBR.A.Edificação
         Fatos:
           é.pertencente.a: "BR_Req_de_Edificação"
           ids.seção.especificação: "especificação"
@@ -7536,7 +7536,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_EDI_011
-        classe: BIMBR.Requisito.A.Edificação
+        classe: BIMBR.A.Edificação
         Fatos:
           é.pertencente.a: "BR_Req_de_Edificação"
           ids.seção.especificação: "especificação"
@@ -7554,7 +7554,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_EDI_012
-        classe: BIMBR.Requisito.A.Edificação
+        classe: BIMBR.A.Edificação
         Fatos:
           é.pertencente.a: "BR_Req_de_Edificação"
           ids.seção.especificação: "especificação"
@@ -7572,7 +7572,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_EDI_013
-        classe: BIMBR.Requisito.A.Edificação
+        classe: BIMBR.A.Edificação
         Fatos:
           é.pertencente.a: "BR_Req_de_Edificação"
           ids.seção.especificação: "especificação"
@@ -7590,7 +7590,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_EDI_014
-        classe: BIMBR.Requisito.A.Edificação
+        classe: BIMBR.A.Edificação
         Fatos:
           é.pertencente.a: "BR_Req_de_Edificação"
           ids.seção.especificação: "especificação"
@@ -7608,7 +7608,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_EDI_015
-        classe: BIMBR.Requisito.A.Edificação
+        classe: BIMBR.A.Edificação
         Fatos:
           é.pertencente.a: "BR_Req_de_Edificação"
           ids.seção.especificação: "especificação"
@@ -7626,7 +7626,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_EDI_016
-        classe: BIMBR.Requisito.A.Edificação
+        classe: BIMBR.A.Edificação
         Fatos:
           é.pertencente.a: "BR_Req_de_Edificação"
           ids.seção.especificação: "especificação"
@@ -7644,7 +7644,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_EDI_017
-        classe: BIMBR.Requisito.A.Edificação
+        classe: BIMBR.A.Edificação
         Fatos:
           é.pertencente.a: "BR_Req_de_Edificação"
           ids.seção.especificação: "especificação"
@@ -7662,7 +7662,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_EDI_018
-        classe: BIMBR.Requisito.A.Edificação
+        classe: BIMBR.A.Edificação
         Fatos:
           é.pertencente.a: "BR_Req_de_Edificação"
           ids.seção.especificação: "especificação"
@@ -7680,7 +7680,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_EDI_019
-        classe: BIMBR.Requisito.A.Edificação
+        classe: BIMBR.A.Edificação
         Fatos:
           é.pertencente.a: "BR_Req_de_Edificação"
           ids.seção.especificação: "especificação"
@@ -7698,7 +7698,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_EDI_020
-        classe: BIMBR.Requisito.A.Edificação
+        classe: BIMBR.A.Edificação
         Fatos:
           é.pertencente.a: "BR_Req_de_Edificação"
           ids.seção.especificação: "especificação"
@@ -7716,7 +7716,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_EDI_021
-        classe: BIMBR.Requisito.A.Edificação
+        classe: BIMBR.A.Edificação
         Fatos:
           é.pertencente.a: "BR_Req_de_Edificação"
           ids.seção.especificação: "especificação"
@@ -7736,7 +7736,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_EDI_022
-        classe: BIMBR.Requisito.A.Edificação
+        classe: BIMBR.A.Edificação
         Fatos:
           é.pertencente.a: "BR_Req_de_Edificação"
           ids.seção.especificação: "especificação"
@@ -7756,7 +7756,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_EDI_023
-        classe: BIMBR.Requisito.A.Edificação
+        classe: BIMBR.A.Edificação
         Fatos:
           é.pertencente.a: "BR_Req_de_Edificação"
           ids.seção.especificação: "especificação"
@@ -7776,7 +7776,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_EDI_024
-        classe: BIMBR.Requisito.A.Edificação
+        classe: BIMBR.A.Edificação
         Fatos:
           é.pertencente.a: "BR_Req_de_Edificação"
           ids.seção.especificação: "especificação"
@@ -7796,7 +7796,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_EDI_025
-        classe: BIMBR.Requisito.A.Edificação
+        classe: BIMBR.A.Edificação
         Fatos:
           é.pertencente.a: "BR_Req_de_Edificação"
           ids.seção.especificação: "especificação"
@@ -7816,7 +7816,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_EDI_026
-        classe: BIMBR.Requisito.A.Edificação
+        classe: BIMBR.A.Edificação
         Fatos:
           é.pertencente.a: "BR_Req_de_Edificação"
           ids.seção.especificação: "especificação"
@@ -7836,7 +7836,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_EDI_027
-        classe: BIMBR.Requisito.A.Edificação
+        classe: BIMBR.A.Edificação
         Fatos:
           é.pertencente.a: "BR_Req_de_Edificação"
           ids.seção.especificação: "especificação"
@@ -7856,7 +7856,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_EDI_028
-        classe: BIMBR.Requisito.A.Edificação
+        classe: BIMBR.A.Edificação
         Fatos:
           é.pertencente.a: "BR_Req_de_Edificação"
           ids.seção.especificação: "especificação"
@@ -7876,7 +7876,7 @@ Ontologia:
 
     - Indivíduo:
         nome: BR_Req_de_Pavimentos
-        classe: BIMBR.Especificação.Predial
+        classe: BIMBR.Predial
         Fatos:
           é.pertencente.a: "Req_Nacional"
           ids.descrição: "Conteiner de especificação dos Pavimentos do projeto. Em Fase de desenvolvimento."
@@ -7888,7 +7888,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_PAV_001
-        classe: BIMBR.Requisito.A.Edificação.Pavimento
+        classe: BIMBR.A.Edificação.Pavimento
         Fatos:
           é.pertencente.a: "BR_Req_de_Pavimentos"
           ids.seção.especificação: "especificação"
@@ -7906,7 +7906,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_PAV_002
-        classe: BIMBR.Requisito.A.Edificação.Pavimento
+        classe: BIMBR.A.Edificação.Pavimento
         Fatos:
           é.pertencente.a: "BR_Req_de_Pavimentos"
           ids.seção.especificação: "especificação"
@@ -7924,7 +7924,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_PAV_003
-        classe: BIMBR.Requisito.A.Edificação.Pavimento
+        classe: BIMBR.A.Edificação.Pavimento
         Fatos:
           é.pertencente.a: "BR_Req_de_Pavimentos"
           ids.seção.especificação: "especificação"
@@ -7942,7 +7942,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_PAV_004
-        classe: BIMBR.Requisito.A.Edificação.Pavimento
+        classe: BIMBR.A.Edificação.Pavimento
         Fatos:
           é.pertencente.a: "BR_Req_de_Pavimentos"
           ids.seção.especificação: "especificação"
@@ -7960,7 +7960,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_PAV_005
-        classe: BIMBR.Requisito.A.Edificação.Pavimento
+        classe: BIMBR.A.Edificação.Pavimento
         Fatos:
           é.pertencente.a: "BR_Req_de_Pavimentos"
           ids.seção.especificação: "especificação"
@@ -7978,7 +7978,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_PAV_006
-        classe: BIMBR.Requisito.A.Edificação.Pavimento
+        classe: BIMBR.A.Edificação.Pavimento
         Fatos:
           é.pertencente.a: "BR_Req_de_Pavimentos"
           ids.seção.especificação: "especificação"
@@ -7996,7 +7996,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_PAV_007
-        classe: BIMBR.Requisito.A.Edificação.Pavimento
+        classe: BIMBR.A.Edificação.Pavimento
         Fatos:
           é.pertencente.a: "BR_Req_de_Pavimentos"
           ids.seção.especificação: "especificação"
@@ -8014,7 +8014,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_PAV_008
-        classe: BIMBR.Requisito.A.Edificação.Pavimento
+        classe: BIMBR.A.Edificação.Pavimento
         Fatos:
           é.pertencente.a: "BR_Req_de_Pavimentos"
           ids.seção.especificação: "especificação"
@@ -8032,7 +8032,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_PAV_009
-        classe: BIMBR.Requisito.A.Edificação.Pavimento
+        classe: BIMBR.A.Edificação.Pavimento
         Fatos:
           é.pertencente.a: "BR_Req_de_Pavimentos"
           ids.seção.especificação: "especificação"
@@ -8050,7 +8050,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_PAV_010
-        classe: BIMBR.Requisito.A.Edificação.Pavimento
+        classe: BIMBR.A.Edificação.Pavimento
         Fatos:
           é.pertencente.a: "BR_Req_de_Pavimentos"
           ids.seção.especificação: "especificação"
@@ -8068,7 +8068,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_PAV_011
-        classe: BIMBR.Requisito.A.Edificação.Pavimento
+        classe: BIMBR.A.Edificação.Pavimento
         Fatos:
           é.pertencente.a: "BR_Req_de_Pavimentos"
           ids.seção.especificação: "especificação"
@@ -8086,7 +8086,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_PAV_012
-        classe: BIMBR.Requisito.A.Edificação.Pavimento
+        classe: BIMBR.A.Edificação.Pavimento
         Fatos:
           é.pertencente.a: "BR_Req_de_Pavimentos"
           ids.seção.especificação: "especificação"
@@ -8104,7 +8104,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_PAV_013
-        classe: BIMBR.Requisito.A.Edificação.Pavimento
+        classe: BIMBR.A.Edificação.Pavimento
         Fatos:
           é.pertencente.a: "BR_Req_de_Pavimentos"
           ids.seção.especificação: "especificação"
@@ -8122,7 +8122,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_PAV_014
-        classe: BIMBR.Requisito.A.Edificação.Pavimento
+        classe: BIMBR.A.Edificação.Pavimento
         Fatos:
           é.pertencente.a: "BR_Req_de_Pavimentos"
           ids.seção.especificação: "especificação"
@@ -8140,7 +8140,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_PAV_015
-        classe: BIMBR.Requisito.A.Edificação.Pavimento
+        classe: BIMBR.A.Edificação.Pavimento
         Fatos:
           é.pertencente.a: "BR_Req_de_Pavimentos"
           ids.seção.especificação: "especificação"
@@ -8158,7 +8158,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_PAV_016
-        classe: BIMBR.Requisito.A.Edificação.Pavimento
+        classe: BIMBR.A.Edificação.Pavimento
         Fatos:
           é.pertencente.a: "BR_Req_de_Pavimentos"
           ids.seção.especificação: "especificação"
@@ -8176,7 +8176,7 @@ Ontologia:
 
     - Indivíduo:
         nome: BR_Req_de_Paredes
-        classe: BIMBR.Especificação.Arquitetura
+        classe: BIMBR.Arquitetura
         Fatos:
           é.pertencente.a: "Req_Nacional"
           ids.descrição: "Conteiner de especificação das Paredes do projeto. Em Fase de desenvolvimento."
@@ -8188,7 +8188,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_PAR_001
-        classe: BIMBR.Requisito.A.Parede
+        classe: BIMBR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Paredes"
           ids.seção.especificação: "especificação"
@@ -8205,7 +8205,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_PAR_002
-        classe: BIMBR.Requisito.A.Parede
+        classe: BIMBR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Paredes"
           ids.seção.especificação: "especificação"
@@ -8222,7 +8222,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_PAR_003
-        classe: BIMBR.Requisito.A.Parede
+        classe: BIMBR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Paredes"
           ids.seção.especificação: "especificação"
@@ -8239,7 +8239,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_PAR_004
-        classe: BIMBR.Requisito.A.Parede
+        classe: BIMBR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Paredes"
           ids.seção.especificação: "especificação"
@@ -8256,7 +8256,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_PAR_005
-        classe: BIMBR.Requisito.A.Parede
+        classe: BIMBR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Paredes"
           ids.seção.especificação: "especificação"
@@ -8273,7 +8273,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_PAR_006
-        classe: BIMBR.Requisito.A.Parede
+        classe: BIMBR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Paredes"
           ids.seção.especificação: "especificação"
@@ -8290,7 +8290,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_PAR_007
-        classe: BIMBR.Requisito.A.Parede
+        classe: BIMBR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Paredes"
           ids.seção.especificação: "especificação"
@@ -8307,7 +8307,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_PAR_008
-        classe: BIMBR.Requisito.A.Parede
+        classe: BIMBR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Paredes"
           ids.seção.especificação: "especificação"
@@ -8324,7 +8324,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_PAR_009
-        classe: BIMBR.Requisito.A.Parede
+        classe: BIMBR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Paredes"
           ids.seção.especificação: "especificação"
@@ -8341,7 +8341,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_PAR_010
-        classe: BIMBR.Requisito.A.Parede
+        classe: BIMBR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Paredes"
           ids.seção.especificação: "especificação"
@@ -8358,7 +8358,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_PAR_011
-        classe: BIMBR.Requisito.A.Parede
+        classe: BIMBR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Paredes"
           ids.seção.especificação: "especificação"
@@ -8375,7 +8375,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_PAR_012
-        classe: BIMBR.Requisito.A.Parede
+        classe: BIMBR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Paredes"
           ids.seção.especificação: "especificação"
@@ -8392,7 +8392,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_PAR_013
-        classe: BIMBR.Requisito.A.Parede
+        classe: BIMBR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Paredes"
           ids.seção.especificação: "especificação"
@@ -8409,7 +8409,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_PAR_014
-        classe: BIMBR.Requisito.A.Parede
+        classe: BIMBR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Paredes"
           ids.seção.especificação: "especificação"
@@ -8426,7 +8426,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_PAR_015
-        classe: BIMBR.Requisito.A.Parede
+        classe: BIMBR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Paredes"
           ids.seção.especificação: "especificação"
@@ -8443,7 +8443,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_PAR_016
-        classe: BIMBR.Requisito.A.Parede
+        classe: BIMBR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Paredes"
           ids.seção.especificação: "especificação"
@@ -8460,7 +8460,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_PAR_017
-        classe: BIMBR.Requisito.A.Parede
+        classe: BIMBR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Paredes"
           ids.seção.especificação: "especificação"
@@ -8477,7 +8477,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_PAR_018
-        classe: BIMBR.Requisito.A.Parede
+        classe: BIMBR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Paredes"
           ids.seção.especificação: "especificação"
@@ -8494,7 +8494,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_PAR_019
-        classe: BIMBR.Requisito.A.Parede
+        classe: BIMBR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Paredes"
           ids.seção.especificação: "especificação"
@@ -8511,7 +8511,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_PAR_020
-        classe: BIMBR.Requisito.A.Parede
+        classe: BIMBR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Paredes"
           ids.seção.especificação: "especificação"
@@ -8528,7 +8528,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_PAR_021
-        classe: BIMBR.Requisito.A.Parede
+        classe: BIMBR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Paredes"
           ids.seção.especificação: "especificação"
@@ -8545,7 +8545,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_PAR_022
-        classe: BIMBR.Requisito.A.Parede
+        classe: BIMBR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Paredes"
           ids.seção.especificação: "especificação"
@@ -8562,7 +8562,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_PAR_023
-        classe: BIMBR.Requisito.A.Parede
+        classe: BIMBR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Paredes"
           ids.seção.especificação: "especificação"
@@ -8579,7 +8579,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_PAR_024
-        classe: BIMBR.Requisito.A.Parede
+        classe: BIMBR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Paredes"
           ids.seção.especificação: "especificação"
@@ -8596,7 +8596,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_PAR_025
-        classe: BIMBR.Requisito.A.Parede
+        classe: BIMBR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Paredes"
           ids.seção.especificação: "especificação"
@@ -8613,7 +8613,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_PAR_026
-        classe: BIMBR.Requisito.A.Parede
+        classe: BIMBR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Paredes"
           ids.seção.especificação: "especificação"
@@ -8630,7 +8630,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_PAR_027
-        classe: BIMBR.Requisito.A.Parede
+        classe: BIMBR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Paredes"
           ids.seção.especificação: "especificação"
@@ -8647,7 +8647,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_PAR_028
-        classe: BIMBR.Requisito.A.Parede
+        classe: BIMBR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Paredes"
           ids.seção.especificação: "especificação"
@@ -8664,7 +8664,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_PAR_029
-        classe: BIMBR.Requisito.A.Parede
+        classe: BIMBR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Paredes"
           ids.seção.especificação: "especificação"
@@ -8682,7 +8682,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_PAR_030
-        classe: BIMBR.Requisito.A.Parede
+        classe: BIMBR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Paredes"
           ids.seção.especificação: "especificação"
@@ -8700,7 +8700,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_PAR_031
-        classe: BIMBR.Requisito.A.Parede
+        classe: BIMBR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Paredes"
           ids.seção.especificação: "especificação"
@@ -8718,7 +8718,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_PAR_032
-        classe: BIMBR.Requisito.A.Parede
+        classe: BIMBR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Paredes"
           ids.seção.especificação: "especificação"
@@ -8736,7 +8736,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_PAR_033
-        classe: BIMBR.Requisito.A.Parede
+        classe: BIMBR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Paredes"
           ids.seção.especificação: "especificação"
@@ -8754,7 +8754,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_PAR_034
-        classe: BIMBR.Requisito.A.Parede
+        classe: BIMBR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Paredes"
           ids.seção.especificação: "especificação"
@@ -8772,7 +8772,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_PAR_035
-        classe: BIMBR.Requisito.A.Parede
+        classe: BIMBR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Paredes"
           ids.seção.especificação: "especificação"
@@ -8789,7 +8789,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_PAR_036
-        classe: BIMBR.Requisito.A.Parede
+        classe: BIMBR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Paredes"
           ids.seção.especificação: "especificação"
@@ -8806,7 +8806,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_PAR_037
-        classe: BIMBR.Requisito.A.Parede
+        classe: BIMBR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Paredes"
           ids.seção.especificação: "especificação"
@@ -8823,7 +8823,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_PAR_038
-        classe: BIMBR.Requisito.A.Parede
+        classe: BIMBR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Paredes"
           ids.seção.especificação: "especificação"
@@ -8840,7 +8840,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_PAR_039
-        classe: BIMBR.Requisito.A.Parede
+        classe: BIMBR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Paredes"
           ids.seção.especificação: "especificação"
@@ -8857,7 +8857,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_PAR_040
-        classe: BIMBR.Requisito.A.Parede
+        classe: BIMBR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Paredes"
           ids.seção.especificação: "especificação"
@@ -8874,7 +8874,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_PAR_041
-        classe: BIMBR.Requisito.A.Parede
+        classe: BIMBR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Paredes"
           ids.seção.especificação: "especificação"
@@ -8891,7 +8891,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_PAR_042
-        classe: BIMBR.Requisito.A.Parede
+        classe: BIMBR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Paredes"
           ids.seção.especificação: "especificação"
@@ -8908,7 +8908,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_PAR_043
-        classe: BIMBR.Requisito.A.Parede
+        classe: BIMBR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Paredes"
           ids.seção.especificação: "especificação"
@@ -8925,7 +8925,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_PAR_044
-        classe: BIMBR.Requisito.A.Parede
+        classe: BIMBR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Paredes"
           ids.seção.especificação: "especificação"
@@ -8942,7 +8942,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_PAR_045
-        classe: BIMBR.Requisito.A.Parede
+        classe: BIMBR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Paredes"
           ids.seção.especificação: "especificação"
@@ -8959,7 +8959,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_PAR_046
-        classe: BIMBR.Requisito.A.Parede
+        classe: BIMBR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Paredes"
           ids.seção.especificação: "especificação"
@@ -8976,7 +8976,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_PAR_047
-        classe: BIMBR.Requisito.A.Parede
+        classe: BIMBR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Paredes"
           ids.seção.especificação: "especificação"
@@ -8993,7 +8993,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_PAR_048
-        classe: BIMBR.Requisito.A.Parede
+        classe: BIMBR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Paredes"
           ids.seção.especificação: "especificação"
@@ -9010,7 +9010,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_PAR_049
-        classe: BIMBR.Requisito.A.Parede
+        classe: BIMBR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Paredes"
           ids.seção.especificação: "especificação"
@@ -9027,7 +9027,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_PAR_050
-        classe: BIMBR.Requisito.A.Parede
+        classe: BIMBR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Paredes"
           ids.seção.especificação: "especificação"
@@ -9044,7 +9044,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_PAR_051
-        classe: BIMBR.Requisito.A.Parede
+        classe: BIMBR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Paredes"
           ids.seção.especificação: "especificação"
@@ -9061,7 +9061,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_PAR_052
-        classe: BIMBR.Requisito.A.Parede
+        classe: BIMBR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Paredes"
           ids.seção.especificação: "especificação"
@@ -9078,7 +9078,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_PAR_053
-        classe: BIMBR.Requisito.A.Parede
+        classe: BIMBR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Paredes"
           ids.seção.especificação: "especificação"
@@ -9097,7 +9097,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_PAR_054
-        classe: BIMBR.Requisito.A.Parede
+        classe: BIMBR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Paredes"
           ids.seção.especificação: "especificação"
@@ -9116,7 +9116,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_PAR_055
-        classe: BIMBR.Requisito.A.Parede
+        classe: BIMBR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Paredes"
           ids.seção.especificação: "especificação"
@@ -9135,7 +9135,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_PAR_056
-        classe: BIMBR.Requisito.A.Parede
+        classe: BIMBR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Paredes"
           ids.seção.especificação: "especificação"
@@ -9154,7 +9154,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_PAR_057
-        classe: BIMBR.Requisito.A.Parede
+        classe: BIMBR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Paredes"
           ids.seção.especificação: "especificação"
@@ -9173,7 +9173,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_PAR_058
-        classe: BIMBR.Requisito.A.Parede
+        classe: BIMBR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Paredes"
           ids.seção.especificação: "especificação"
@@ -9192,7 +9192,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_PAR_059
-        classe: BIMBR.Requisito.A.Parede
+        classe: BIMBR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Paredes"
           ids.seção.especificação: "especificação"
@@ -9211,7 +9211,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_PAR_060
-        classe: BIMBR.Requisito.A.Parede
+        classe: BIMBR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Paredes"
           ids.seção.especificação: "especificação"
@@ -9230,7 +9230,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_PAR_061
-        classe: BIMBR.Requisito.A.Parede
+        classe: BIMBR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Paredes"
           ids.seção.especificação: "especificação"
@@ -9249,7 +9249,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_PAR_062
-        classe: BIMBR.Requisito.A.Parede
+        classe: BIMBR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Paredes"
           ids.seção.especificação: "especificação"
@@ -9268,7 +9268,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_PAR_063
-        classe: BIMBR.Requisito.A.Parede
+        classe: BIMBR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Paredes"
           ids.seção.especificação: "especificação"
@@ -9287,7 +9287,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_PAR_064
-        classe: BIMBR.Requisito.A.Parede
+        classe: BIMBR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Paredes"
           ids.seção.especificação: "especificação"
@@ -9306,7 +9306,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_PAR_065
-        classe: BIMBR.Requisito.A.Parede
+        classe: BIMBR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Paredes"
           ids.seção.especificação: "especificação"
@@ -9325,7 +9325,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_PAR_066
-        classe: BIMBR.Requisito.A.Parede
+        classe: BIMBR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Paredes"
           ids.seção.especificação: "especificação"
@@ -9344,7 +9344,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_PAR_067
-        classe: BIMBR.Requisito.A.Parede
+        classe: BIMBR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Paredes"
           ids.seção.especificação: "especificação"
@@ -9363,7 +9363,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_PAR_068
-        classe: BIMBR.Requisito.A.Parede
+        classe: BIMBR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Paredes"
           ids.seção.especificação: "especificação"
@@ -9382,7 +9382,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_PAR_069
-        classe: BIMBR.Requisito.A.Parede
+        classe: BIMBR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Paredes"
           ids.seção.especificação: "especificação"
@@ -9401,7 +9401,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_PAR_070
-        classe: BIMBR.Requisito.A.Parede
+        classe: BIMBR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Paredes"
           ids.seção.especificação: "especificação"
@@ -9420,7 +9420,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_PAR_071
-        classe: BIMBR.Requisito.A.Parede
+        classe: BIMBR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Paredes"
           ids.seção.especificação: "especificação"
@@ -9439,7 +9439,7 @@ Ontologia:
 
     - Indivíduo:
         nome: BR_Req_de_Cobertura
-        classe: BIMBR.Especificação.Arquitetura
+        classe: BIMBR.Arquitetura
         Fatos:
           é.pertencente.a: "Req_Nacional"
           ids.descrição: "Conteiner de especificação das Coberturas e Telhados do projeto. Em Fase de desenvolvimento."
@@ -9452,7 +9452,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_COB_001
-        classe: BIMBR.Requisito.A.Cobertura
+        classe: BIMBR.A.Cobertura
         Fatos:
           é.pertencente.a: "BR_Req_de_Cobertura"
           ids.seção.especificação: "especificação"
@@ -9472,7 +9472,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_COB_002
-        classe: BIMBR.Requisito.A.Cobertura
+        classe: BIMBR.A.Cobertura
         Fatos:
           é.pertencente.a: "BR_Req_de_Cobertura"
           ids.seção.especificação: "especificação"
@@ -9492,7 +9492,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_COB_003
-        classe: BIMBR.Requisito.A.Cobertura
+        classe: BIMBR.A.Cobertura
         Fatos:
           é.pertencente.a: "BR_Req_de_Cobertura"
           ids.seção.especificação: "especificação"
@@ -9512,7 +9512,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_COB_004
-        classe: BIMBR.Requisito.A.Cobertura
+        classe: BIMBR.A.Cobertura
         Fatos:
           é.pertencente.a: "BR_Req_de_Cobertura"
           ids.seção.especificação: "especificação"
@@ -9532,7 +9532,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_COB_005
-        classe: BIMBR.Requisito.A.Cobertura
+        classe: BIMBR.A.Cobertura
         Fatos:
           é.pertencente.a: "BR_Req_de_Cobertura"
           ids.seção.especificação: "especificação"
@@ -9552,7 +9552,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_COB_006
-        classe: BIMBR.Requisito.A.Cobertura
+        classe: BIMBR.A.Cobertura
         Fatos:
           é.pertencente.a: "BR_Req_de_Cobertura"
           ids.seção.especificação: "especificação"
@@ -9572,7 +9572,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_COB_007
-        classe: BIMBR.Requisito.A.Cobertura
+        classe: BIMBR.A.Cobertura
         Fatos:
           é.pertencente.a: "BR_Req_de_Cobertura"
           ids.seção.especificação: "especificação"
@@ -9592,7 +9592,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_COB_008
-        classe: BIMBR.Requisito.A.Cobertura
+        classe: BIMBR.A.Cobertura
         Fatos:
           é.pertencente.a: "BR_Req_de_Cobertura"
           ids.seção.especificação: "especificação"
@@ -9612,7 +9612,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_COB_009
-        classe: BIMBR.Requisito.A.Cobertura
+        classe: BIMBR.A.Cobertura
         Fatos:
           é.pertencente.a: "BR_Req_de_Cobertura"
           ids.seção.especificação: "especificação"
@@ -9631,7 +9631,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_COB_010
-        classe: BIMBR.Requisito.A.Cobertura
+        classe: BIMBR.A.Cobertura
         Fatos:
           é.pertencente.a: "BR_Req_de_Cobertura"
           ids.seção.especificação: "especificação"
@@ -9651,7 +9651,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_COB_011
-        classe: BIMBR.Requisito.A.Cobertura
+        classe: BIMBR.A.Cobertura
         Fatos:
           é.pertencente.a: "BR_Req_de_Cobertura"
           ids.seção.especificação: "especificação"
@@ -9671,7 +9671,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_COB_012
-        classe: BIMBR.Requisito.A.Cobertura
+        classe: BIMBR.A.Cobertura
         Fatos:
           é.pertencente.a: "BR_Req_de_Cobertura"
           ids.seção.especificação: "especificação"
@@ -9690,7 +9690,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_COB_013
-        classe: BIMBR.Requisito.A.Cobertura
+        classe: BIMBR.A.Cobertura
         Fatos:
           é.pertencente.a: "BR_Req_de_Cobertura"
           ids.seção.especificação: "especificação"
@@ -9710,7 +9710,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_COB_014
-        classe: BIMBR.Requisito.A.Cobertura
+        classe: BIMBR.A.Cobertura
         Fatos:
           é.pertencente.a: "BR_Req_de_Cobertura"
           ids.seção.especificação: "especificação"
@@ -9729,7 +9729,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_COB_015
-        classe: BIMBR.Requisito.A.Cobertura
+        classe: BIMBR.A.Cobertura
         Fatos:
           é.pertencente.a: "BR_Req_de_Cobertura"
           ids.seção.especificação: "especificação"
@@ -9749,7 +9749,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_COB_016
-        classe: BIMBR.Requisito.A.Cobertura
+        classe: BIMBR.A.Cobertura
         Fatos:
           é.pertencente.a: "BR_Req_de_Cobertura"
           ids.seção.especificação: "especificação"
@@ -9769,7 +9769,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_COB_017
-        classe: BIMBR.Requisito.A.Cobertura
+        classe: BIMBR.A.Cobertura
         Fatos:
           é.pertencente.a: "BR_Req_de_Cobertura"
           ids.seção.especificação: "especificação"
@@ -9788,7 +9788,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_COB_018
-        classe: BIMBR.Requisito.A.Cobertura
+        classe: BIMBR.A.Cobertura
         Fatos:
           é.pertencente.a: "BR_Req_de_Cobertura"
           ids.seção.especificação: "especificação"
@@ -9808,7 +9808,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_COB_019
-        classe: BIMBR.Requisito.A.Cobertura
+        classe: BIMBR.A.Cobertura
         Fatos:
           é.pertencente.a: "BR_Req_de_Cobertura"
           ids.seção.especificação: "especificação"
@@ -9828,7 +9828,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_COB_020
-        classe: BIMBR.Requisito.A.Cobertura
+        classe: BIMBR.A.Cobertura
         Fatos:
           é.pertencente.a: "BR_Req_de_Cobertura"
           ids.seção.especificação: "especificação"
@@ -9847,7 +9847,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_COB_021
-        classe: BIMBR.Requisito.A.Cobertura
+        classe: BIMBR.A.Cobertura
         Fatos:
           é.pertencente.a: "BR_Req_de_Cobertura"
           ids.seção.especificação: "especificação"
@@ -9867,7 +9867,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_COB_022
-        classe: BIMBR.Requisito.A.Cobertura
+        classe: BIMBR.A.Cobertura
         Fatos:
           é.pertencente.a: "BR_Req_de_Cobertura"
           ids.seção.especificação: "especificação"
@@ -9887,7 +9887,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_COB_023
-        classe: BIMBR.Requisito.A.Cobertura
+        classe: BIMBR.A.Cobertura
         Fatos:
           é.pertencente.a: "BR_Req_de_Cobertura"
           ids.seção.especificação: "especificação"
@@ -9906,7 +9906,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_COB_024
-        classe: BIMBR.Requisito.A.Cobertura
+        classe: BIMBR.A.Cobertura
         Fatos:
           é.pertencente.a: "BR_Req_de_Cobertura"
           ids.seção.especificação: "especificação"
@@ -9926,7 +9926,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_COB_025
-        classe: BIMBR.Requisito.A.Cobertura
+        classe: BIMBR.A.Cobertura
         Fatos:
           é.pertencente.a: "BR_Req_de_Cobertura"
           ids.seção.especificação: "especificação"
@@ -9946,7 +9946,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_COB_026
-        classe: BIMBR.Requisito.A.Cobertura
+        classe: BIMBR.A.Cobertura
         Fatos:
           é.pertencente.a: "BR_Req_de_Cobertura"
           ids.seção.especificação: "especificação"
@@ -9965,7 +9965,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_COB_027
-        classe: BIMBR.Requisito.A.Cobertura
+        classe: BIMBR.A.Cobertura
         Fatos:
           é.pertencente.a: "BR_Req_de_Cobertura"
           ids.seção.especificação: "especificação"
@@ -9985,7 +9985,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_COB_028
-        classe: BIMBR.Requisito.A.Cobertura
+        classe: BIMBR.A.Cobertura
         Fatos:
           é.pertencente.a: "BR_Req_de_Cobertura"
           ids.seção.especificação: "especificação"
@@ -10005,7 +10005,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_COB_029
-        classe: BIMBR.Requisito.A.Cobertura
+        classe: BIMBR.A.Cobertura
         Fatos:
           é.pertencente.a: "BR_Req_de_Cobertura"
           ids.seção.especificação: "especificação"
@@ -10025,7 +10025,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_COB_030
-        classe: BIMBR.Requisito.A.Cobertura
+        classe: BIMBR.A.Cobertura
         Fatos:
           é.pertencente.a: "BR_Req_de_Cobertura"
           ids.seção.especificação: "especificação"
@@ -10045,7 +10045,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_COB_031
-        classe: BIMBR.Requisito.A.Cobertura
+        classe: BIMBR.A.Cobertura
         Fatos:
           é.pertencente.a: "BR_Req_de_Cobertura"
           ids.seção.especificação: "especificação"
@@ -10065,7 +10065,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_COB_032
-        classe: BIMBR.Requisito.A.Cobertura
+        classe: BIMBR.A.Cobertura
         Fatos:
           é.pertencente.a: "BR_Req_de_Cobertura"
           ids.seção.especificação: "especificação"
@@ -10085,7 +10085,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_COB_033
-        classe: BIMBR.Requisito.A.Cobertura
+        classe: BIMBR.A.Cobertura
         Fatos:
           é.pertencente.a: "BR_Req_de_Cobertura"
           ids.seção.especificação: "especificação"
@@ -10105,7 +10105,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_COB_034
-        classe: BIMBR.Requisito.A.Cobertura
+        classe: BIMBR.A.Cobertura
         Fatos:
           é.pertencente.a: "BR_Req_de_Cobertura"
           ids.seção.especificação: "especificação"
@@ -10125,7 +10125,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_COB_035
-        classe: BIMBR.Requisito.A.Cobertura
+        classe: BIMBR.A.Cobertura
         Fatos:
           é.pertencente.a: "BR_Req_de_Cobertura"
           ids.seção.especificação: "especificação"
@@ -10145,7 +10145,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_COB_036
-        classe: BIMBR.Requisito.A.Cobertura
+        classe: BIMBR.A.Cobertura
         Fatos:
           é.pertencente.a: "BR_Req_de_Cobertura"
           ids.seção.especificação: "especificação"
@@ -10165,7 +10165,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_COB_037
-        classe: BIMBR.Requisito.A.Cobertura
+        classe: BIMBR.A.Cobertura
         Fatos:
           é.pertencente.a: "BR_Req_de_Cobertura"
           ids.seção.especificação: "especificação"
@@ -10185,7 +10185,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_COB_038
-        classe: BIMBR.Requisito.A.Cobertura
+        classe: BIMBR.A.Cobertura
         Fatos:
           é.pertencente.a: "BR_Req_de_Cobertura"
           ids.seção.especificação: "especificação"
@@ -10205,7 +10205,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_COB_039
-        classe: BIMBR.Requisito.A.Cobertura
+        classe: BIMBR.A.Cobertura
         Fatos:
           é.pertencente.a: "BR_Req_de_Cobertura"
           ids.seção.especificação: "especificação"
@@ -10225,7 +10225,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_COB_040
-        classe: BIMBR.Requisito.A.Cobertura
+        classe: BIMBR.A.Cobertura
         Fatos:
           é.pertencente.a: "BR_Req_de_Cobertura"
           ids.seção.especificação: "especificação"
@@ -10245,7 +10245,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_COB_041
-        classe: BIMBR.Requisito.A.Cobertura
+        classe: BIMBR.A.Cobertura
         Fatos:
           é.pertencente.a: "BR_Req_de_Cobertura"
           ids.seção.especificação: "especificação"
@@ -10265,7 +10265,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_COB_042
-        classe: BIMBR.Requisito.A.Cobertura
+        classe: BIMBR.A.Cobertura
         Fatos:
           é.pertencente.a: "BR_Req_de_Cobertura"
           ids.seção.especificação: "especificação"
@@ -10284,7 +10284,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_COB_043
-        classe: BIMBR.Requisito.A.Cobertura
+        classe: BIMBR.A.Cobertura
         Fatos:
           é.pertencente.a: "BR_Req_de_Cobertura"
           ids.seção.especificação: "especificação"
@@ -10303,7 +10303,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_COB_044
-        classe: BIMBR.Requisito.A.Cobertura
+        classe: BIMBR.A.Cobertura
         Fatos:
           é.pertencente.a: "BR_Req_de_Cobertura"
           ids.seção.especificação: "especificação"
@@ -10322,7 +10322,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_COB_045
-        classe: BIMBR.Requisito.A.Cobertura
+        classe: BIMBR.A.Cobertura
         Fatos:
           é.pertencente.a: "BR_Req_de_Cobertura"
           ids.seção.especificação: "especificação"
@@ -10341,7 +10341,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_COB_046
-        classe: BIMBR.Requisito.A.Cobertura
+        classe: BIMBR.A.Cobertura
         Fatos:
           é.pertencente.a: "BR_Req_de_Cobertura"
           ids.seção.especificação: "especificação"
@@ -10360,7 +10360,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_COB_047
-        classe: BIMBR.Requisito.A.Cobertura
+        classe: BIMBR.A.Cobertura
         Fatos:
           é.pertencente.a: "BR_Req_de_Cobertura"
           ids.seção.especificação: "especificação"
@@ -10379,7 +10379,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_COB_048
-        classe: BIMBR.Requisito.A.Cobertura
+        classe: BIMBR.A.Cobertura
         Fatos:
           é.pertencente.a: "BR_Req_de_Cobertura"
           ids.seção.especificação: "especificação"
@@ -10398,7 +10398,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_COB_049
-        classe: BIMBR.Requisito.A.Cobertura
+        classe: BIMBR.A.Cobertura
         Fatos:
           é.pertencente.a: "BR_Req_de_Cobertura"
           ids.seção.especificação: "especificação"
@@ -10418,7 +10418,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_COB_050
-        classe: BIMBR.Requisito.A.Cobertura
+        classe: BIMBR.A.Cobertura
         Fatos:
           é.pertencente.a: "BR_Req_de_Cobertura"
           ids.seção.especificação: "especificação"
@@ -10438,7 +10438,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_COB_051
-        classe: BIMBR.Requisito.A.Cobertura
+        classe: BIMBR.A.Cobertura
         Fatos:
           é.pertencente.a: "BR_Req_de_Cobertura"
           ids.seção.especificação: "especificação"
@@ -10458,7 +10458,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_COB_052
-        classe: BIMBR.Requisito.A.Cobertura
+        classe: BIMBR.A.Cobertura
         Fatos:
           é.pertencente.a: "BR_Req_de_Cobertura"
           ids.seção.especificação: "especificação"
@@ -10478,7 +10478,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_COB_053
-        classe: BIMBR.Requisito.A.Cobertura
+        classe: BIMBR.A.Cobertura
         Fatos:
           é.pertencente.a: "BR_Req_de_Cobertura"
           ids.seção.especificação: "especificação"
@@ -10497,7 +10497,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_COB_054
-        classe: BIMBR.Requisito.A.Cobertura
+        classe: BIMBR.A.Cobertura
         Fatos:
           é.pertencente.a: "BR_Req_de_Cobertura"
           ids.seção.especificação: "especificação"
@@ -10516,7 +10516,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_COB_055
-        classe: BIMBR.Requisito.A.Cobertura
+        classe: BIMBR.A.Cobertura
         Fatos:
           é.pertencente.a: "BR_Req_de_Cobertura"
           ids.seção.especificação: "especificação"
@@ -10535,7 +10535,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_COB_056
-        classe: BIMBR.Requisito.A.Cobertura
+        classe: BIMBR.A.Cobertura
         Fatos:
           é.pertencente.a: "BR_Req_de_Cobertura"
           ids.seção.especificação: "especificação"
@@ -10554,7 +10554,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_COB_057
-        classe: BIMBR.Requisito.A.Cobertura
+        classe: BIMBR.A.Cobertura
         Fatos:
           é.pertencente.a: "BR_Req_de_Cobertura"
           ids.seção.especificação: "especificação"
@@ -10573,7 +10573,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_COB_058
-        classe: BIMBR.Requisito.A.Cobertura
+        classe: BIMBR.A.Cobertura
         Fatos:
           é.pertencente.a: "BR_Req_de_Cobertura"
           ids.seção.especificação: "especificação"
@@ -10592,7 +10592,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_COB_059
-        classe: BIMBR.Requisito.A.Cobertura
+        classe: BIMBR.A.Cobertura
         Fatos:
           é.pertencente.a: "BR_Req_de_Cobertura"
           ids.seção.especificação: "especificação"
@@ -10611,7 +10611,7 @@ Ontologia:
 
     - Indivíduo:
         nome: BR_Req_de_Escada
-        classe: BIMBR.Especificação.Arquitetura
+        classe: BIMBR.Arquitetura
         Fatos:
           é.pertencente.a: "Req_Nacional"
           ids.descrição: "Conteiner de especificação das Escadas do projeto. Em Fase de desenvolvimento."
@@ -10624,7 +10624,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESC_001
-        classe: BIMBR.Requisito.A.Escada
+        classe: BIMBR.A.Escada
         Fatos:
           é.pertencente.a: "BR_Req_de_Escada"
           ids.seção.especificação: "especificação"
@@ -10644,7 +10644,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESC_002
-        classe: BIMBR.Requisito.A.Escada
+        classe: BIMBR.A.Escada
         Fatos:
           é.pertencente.a: "BR_Req_de_Escada"
           ids.seção.especificação: "especificação"
@@ -10664,7 +10664,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESC_003
-        classe: BIMBR.Requisito.A.Escada
+        classe: BIMBR.A.Escada
         Fatos:
           é.pertencente.a: "BR_Req_de_Escada"
           ids.seção.especificação: "especificação"
@@ -10684,7 +10684,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESC_004
-        classe: BIMBR.Requisito.A.Escada
+        classe: BIMBR.A.Escada
         Fatos:
           é.pertencente.a: "BR_Req_de_Escada"
           ids.seção.especificação: "especificação"
@@ -10704,7 +10704,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESC_005
-        classe: BIMBR.Requisito.A.Escada
+        classe: BIMBR.A.Escada
         Fatos:
           é.pertencente.a: "BR_Req_de_Escada"
           ids.seção.especificação: "especificação"
@@ -10724,7 +10724,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESC_006
-        classe: BIMBR.Requisito.A.Escada
+        classe: BIMBR.A.Escada
         Fatos:
           é.pertencente.a: "BR_Req_de_Escada"
           ids.seção.especificação: "especificação"
@@ -10744,7 +10744,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESC_007
-        classe: BIMBR.Requisito.A.Escada
+        classe: BIMBR.A.Escada
         Fatos:
           é.pertencente.a: "BR_Req_de_Escada"
           ids.seção.especificação: "especificação"
@@ -10764,7 +10764,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESC_008
-        classe: BIMBR.Requisito.A.Escada
+        classe: BIMBR.A.Escada
         Fatos:
           é.pertencente.a: "BR_Req_de_Escada"
           ids.seção.especificação: "especificação"
@@ -10784,7 +10784,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESC_009
-        classe: BIMBR.Requisito.A.Escada
+        classe: BIMBR.A.Escada
         Fatos:
           é.pertencente.a: "BR_Req_de_Escada"
           ids.seção.especificação: "especificação"
@@ -10803,7 +10803,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESC_010
-        classe: BIMBR.Requisito.A.Escada
+        classe: BIMBR.A.Escada
         Fatos:
           é.pertencente.a: "BR_Req_de_Escada"
           ids.seção.especificação: "especificação"
@@ -10823,7 +10823,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESC_011
-        classe: BIMBR.Requisito.A.Escada
+        classe: BIMBR.A.Escada
         Fatos:
           é.pertencente.a: "BR_Req_de_Escada"
           ids.seção.especificação: "especificação"
@@ -10843,7 +10843,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESC_012
-        classe: BIMBR.Requisito.A.Escada
+        classe: BIMBR.A.Escada
         Fatos:
           é.pertencente.a: "BR_Req_de_Escada"
           ids.seção.especificação: "especificação"
@@ -10862,7 +10862,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESC_013
-        classe: BIMBR.Requisito.A.Escada
+        classe: BIMBR.A.Escada
         Fatos:
           é.pertencente.a: "BR_Req_de_Escada"
           ids.seção.especificação: "especificação"
@@ -10882,7 +10882,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESC_014
-        classe: BIMBR.Requisito.A.Escada
+        classe: BIMBR.A.Escada
         Fatos:
           é.pertencente.a: "BR_Req_de_Escada"
           ids.seção.especificação: "especificação"
@@ -10901,7 +10901,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESC_015
-        classe: BIMBR.Requisito.A.Escada
+        classe: BIMBR.A.Escada
         Fatos:
           é.pertencente.a: "BR_Req_de_Escada"
           ids.seção.especificação: "especificação"
@@ -10921,7 +10921,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESC_016
-        classe: BIMBR.Requisito.A.Escada
+        classe: BIMBR.A.Escada
         Fatos:
           é.pertencente.a: "BR_Req_de_Escada"
           ids.seção.especificação: "especificação"
@@ -10941,7 +10941,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESC_017
-        classe: BIMBR.Requisito.A.Escada
+        classe: BIMBR.A.Escada
         Fatos:
           é.pertencente.a: "BR_Req_de_Escada"
           ids.seção.especificação: "especificação"
@@ -10960,7 +10960,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESC_018
-        classe: BIMBR.Requisito.A.Escada
+        classe: BIMBR.A.Escada
         Fatos:
           é.pertencente.a: "BR_Req_de_Escada"
           ids.seção.especificação: "especificação"
@@ -10980,7 +10980,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESC_019
-        classe: BIMBR.Requisito.A.Escada
+        classe: BIMBR.A.Escada
         Fatos:
           é.pertencente.a: "BR_Req_de_Escada"
           ids.seção.especificação: "especificação"
@@ -11000,7 +11000,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESC_020
-        classe: BIMBR.Requisito.A.Escada
+        classe: BIMBR.A.Escada
         Fatos:
           é.pertencente.a: "BR_Req_de_Escada"
           ids.seção.especificação: "especificação"
@@ -11019,7 +11019,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESC_021
-        classe: BIMBR.Requisito.A.Escada
+        classe: BIMBR.A.Escada
         Fatos:
           é.pertencente.a: "BR_Req_de_Escada"
           ids.seção.especificação: "especificação"
@@ -11039,7 +11039,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESC_022
-        classe: BIMBR.Requisito.A.Escada
+        classe: BIMBR.A.Escada
         Fatos:
           é.pertencente.a: "BR_Req_de_Escada"
           ids.seção.especificação: "especificação"
@@ -11059,7 +11059,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESC_023
-        classe: BIMBR.Requisito.A.Escada
+        classe: BIMBR.A.Escada
         Fatos:
           é.pertencente.a: "BR_Req_de_Escada"
           ids.seção.especificação: "especificação"
@@ -11078,7 +11078,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESC_024
-        classe: BIMBR.Requisito.A.Escada
+        classe: BIMBR.A.Escada
         Fatos:
           é.pertencente.a: "BR_Req_de_Escada"
           ids.seção.especificação: "especificação"
@@ -11098,7 +11098,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESC_025
-        classe: BIMBR.Requisito.A.Escada
+        classe: BIMBR.A.Escada
         Fatos:
           é.pertencente.a: "BR_Req_de_Escada"
           ids.seção.especificação: "especificação"
@@ -11118,7 +11118,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESC_026
-        classe: BIMBR.Requisito.A.Escada
+        classe: BIMBR.A.Escada
         Fatos:
           é.pertencente.a: "BR_Req_de_Escada"
           ids.seção.especificação: "especificação"
@@ -11137,7 +11137,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESC_027
-        classe: BIMBR.Requisito.A.Escada
+        classe: BIMBR.A.Escada
         Fatos:
           é.pertencente.a: "BR_Req_de_Escada"
           ids.seção.especificação: "especificação"
@@ -11157,7 +11157,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESC_028
-        classe: BIMBR.Requisito.A.Escada
+        classe: BIMBR.A.Escada
         Fatos:
           é.pertencente.a: "BR_Req_de_Escada"
           ids.seção.especificação: "especificação"
@@ -11177,7 +11177,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESC_029
-        classe: BIMBR.Requisito.A.Escada
+        classe: BIMBR.A.Escada
         Fatos:
           é.pertencente.a: "BR_Req_de_Escada"
           ids.seção.especificação: "especificação"
@@ -11197,7 +11197,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESC_030
-        classe: BIMBR.Requisito.A.Escada
+        classe: BIMBR.A.Escada
         Fatos:
           é.pertencente.a: "BR_Req_de_Escada"
           ids.seção.especificação: "especificação"
@@ -11217,7 +11217,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESC_031
-        classe: BIMBR.Requisito.A.Escada
+        classe: BIMBR.A.Escada
         Fatos:
           é.pertencente.a: "BR_Req_de_Escada"
           ids.seção.especificação: "especificação"
@@ -11237,7 +11237,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESC_032
-        classe: BIMBR.Requisito.A.Escada
+        classe: BIMBR.A.Escada
         Fatos:
           é.pertencente.a: "BR_Req_de_Escada"
           ids.seção.especificação: "especificação"
@@ -11257,7 +11257,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESC_033
-        classe: BIMBR.Requisito.A.Escada
+        classe: BIMBR.A.Escada
         Fatos:
           é.pertencente.a: "BR_Req_de_Escada"
           ids.seção.especificação: "especificação"
@@ -11277,7 +11277,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESC_034
-        classe: BIMBR.Requisito.A.Escada
+        classe: BIMBR.A.Escada
         Fatos:
           é.pertencente.a: "BR_Req_de_Escada"
           ids.seção.especificação: "especificação"
@@ -11297,7 +11297,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESC_035
-        classe: BIMBR.Requisito.A.Escada
+        classe: BIMBR.A.Escada
         Fatos:
           é.pertencente.a: "BR_Req_de_Escada"
           ids.seção.especificação: "especificação"
@@ -11317,7 +11317,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESC_036
-        classe: BIMBR.Requisito.A.Escada
+        classe: BIMBR.A.Escada
         Fatos:
           é.pertencente.a: "BR_Req_de_Escada"
           ids.seção.especificação: "especificação"
@@ -11337,7 +11337,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESC_037
-        classe: BIMBR.Requisito.A.Escada
+        classe: BIMBR.A.Escada
         Fatos:
           é.pertencente.a: "BR_Req_de_Escada"
           ids.seção.especificação: "especificação"
@@ -11357,7 +11357,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESC_038
-        classe: BIMBR.Requisito.A.Escada
+        classe: BIMBR.A.Escada
         Fatos:
           é.pertencente.a: "BR_Req_de_Escada"
           ids.seção.especificação: "especificação"
@@ -11377,7 +11377,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESC_039
-        classe: BIMBR.Requisito.A.Escada
+        classe: BIMBR.A.Escada
         Fatos:
           é.pertencente.a: "BR_Req_de_Escada"
           ids.seção.especificação: "especificação"
@@ -11397,7 +11397,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESC_040
-        classe: BIMBR.Requisito.A.Escada
+        classe: BIMBR.A.Escada
         Fatos:
           é.pertencente.a: "BR_Req_de_Escada"
           ids.seção.especificação: "especificação"
@@ -11417,7 +11417,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESC_041
-        classe: BIMBR.Requisito.A.Escada
+        classe: BIMBR.A.Escada
         Fatos:
           é.pertencente.a: "BR_Req_de_Escada"
           ids.seção.especificação: "especificação"
@@ -11437,7 +11437,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESC_042
-        classe: BIMBR.Requisito.A.Escada
+        classe: BIMBR.A.Escada
         Fatos:
           é.pertencente.a: "BR_Req_de_Escada"
           ids.seção.especificação: "especificação"
@@ -11456,7 +11456,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESC_043
-        classe: BIMBR.Requisito.A.Escada
+        classe: BIMBR.A.Escada
         Fatos:
           é.pertencente.a: "BR_Req_de_Escada"
           ids.seção.especificação: "especificação"
@@ -11475,7 +11475,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESC_044
-        classe: BIMBR.Requisito.A.Escada
+        classe: BIMBR.A.Escada
         Fatos:
           é.pertencente.a: "BR_Req_de_Escada"
           ids.seção.especificação: "especificação"
@@ -11494,7 +11494,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESC_045
-        classe: BIMBR.Requisito.A.Escada
+        classe: BIMBR.A.Escada
         Fatos:
           é.pertencente.a: "BR_Req_de_Escada"
           ids.seção.especificação: "especificação"
@@ -11513,7 +11513,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESC_046
-        classe: BIMBR.Requisito.A.Escada
+        classe: BIMBR.A.Escada
         Fatos:
           é.pertencente.a: "BR_Req_de_Escada"
           ids.seção.especificação: "especificação"
@@ -11532,7 +11532,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESC_047
-        classe: BIMBR.Requisito.A.Escada
+        classe: BIMBR.A.Escada
         Fatos:
           é.pertencente.a: "BR_Req_de_Escada"
           ids.seção.especificação: "especificação"
@@ -11551,7 +11551,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESC_048
-        classe: BIMBR.Requisito.A.Escada
+        classe: BIMBR.A.Escada
         Fatos:
           é.pertencente.a: "BR_Req_de_Escada"
           ids.seção.especificação: "especificação"
@@ -11570,7 +11570,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESC_049
-        classe: BIMBR.Requisito.A.Escada
+        classe: BIMBR.A.Escada
         Fatos:
           é.pertencente.a: "BR_Req_de_Escada"
           ids.seção.especificação: "especificação"
@@ -11590,7 +11590,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESC_050
-        classe: BIMBR.Requisito.A.Escada
+        classe: BIMBR.A.Escada
         Fatos:
           é.pertencente.a: "BR_Req_de_Escada"
           ids.seção.especificação: "especificação"
@@ -11610,7 +11610,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESC_051
-        classe: BIMBR.Requisito.A.Escada
+        classe: BIMBR.A.Escada
         Fatos:
           é.pertencente.a: "BR_Req_de_Escada"
           ids.seção.especificação: "especificação"
@@ -11630,7 +11630,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESC_052
-        classe: BIMBR.Requisito.A.Escada
+        classe: BIMBR.A.Escada
         Fatos:
           é.pertencente.a: "BR_Req_de_Escada"
           ids.seção.especificação: "especificação"
@@ -11650,7 +11650,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESC_053
-        classe: BIMBR.Requisito.A.Escada
+        classe: BIMBR.A.Escada
         Fatos:
           é.pertencente.a: "BR_Req_de_Escada"
           ids.seção.especificação: "especificação"
@@ -11670,7 +11670,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESC_054
-        classe: BIMBR.Requisito.A.Escada
+        classe: BIMBR.A.Escada
         Fatos:
           é.pertencente.a: "BR_Req_de_Escada"
           ids.seção.especificação: "especificação"
@@ -11690,7 +11690,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESC_055
-        classe: BIMBR.Requisito.A.Escada
+        classe: BIMBR.A.Escada
         Fatos:
           é.pertencente.a: "BR_Req_de_Escada"
           ids.seção.especificação: "especificação"
@@ -11710,7 +11710,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESC_056
-        classe: BIMBR.Requisito.A.Escada
+        classe: BIMBR.A.Escada
         Fatos:
           é.pertencente.a: "BR_Req_de_Escada"
           ids.seção.especificação: "especificação"
@@ -11730,7 +11730,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESC_057
-        classe: BIMBR.Requisito.A.Escada
+        classe: BIMBR.A.Escada
         Fatos:
           é.pertencente.a: "BR_Req_de_Escada"
           ids.seção.especificação: "especificação"
@@ -11750,7 +11750,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESC_058
-        classe: BIMBR.Requisito.A.Escada
+        classe: BIMBR.A.Escada
         Fatos:
           é.pertencente.a: "BR_Req_de_Escada"
           ids.seção.especificação: "especificação"
@@ -11770,7 +11770,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESC_059
-        classe: BIMBR.Requisito.A.Escada
+        classe: BIMBR.A.Escada
         Fatos:
           é.pertencente.a: "BR_Req_de_Escada"
           ids.seção.especificação: "especificação"
@@ -11790,7 +11790,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESC_060
-        classe: BIMBR.Requisito.A.Escada
+        classe: BIMBR.A.Escada
         Fatos:
           é.pertencente.a: "BR_Req_de_Escada"
           ids.seção.especificação: "especificação"
@@ -11810,7 +11810,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESC_061
-        classe: BIMBR.Requisito.A.Escada
+        classe: BIMBR.A.Escada
         Fatos:
           é.pertencente.a: "BR_Req_de_Escada"
           ids.seção.especificação: "especificação"
@@ -11830,7 +11830,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESC_062
-        classe: BIMBR.Requisito.A.Escada
+        classe: BIMBR.A.Escada
         Fatos:
           é.pertencente.a: "BR_Req_de_Escada"
           ids.seção.especificação: "especificação"
@@ -11850,7 +11850,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESC_063
-        classe: BIMBR.Requisito.A.Escada
+        classe: BIMBR.A.Escada
         Fatos:
           é.pertencente.a: "BR_Req_de_Escada"
           ids.seção.especificação: "especificação"
@@ -11870,7 +11870,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESC_064
-        classe: BIMBR.Requisito.A.Escada
+        classe: BIMBR.A.Escada
         Fatos:
           é.pertencente.a: "BR_Req_de_Escada"
           ids.seção.especificação: "especificação"
@@ -11890,7 +11890,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESC_065
-        classe: BIMBR.Requisito.A.Escada
+        classe: BIMBR.A.Escada
         Fatos:
           é.pertencente.a: "BR_Req_de_Escada"
           ids.seção.especificação: "especificação"
@@ -11910,7 +11910,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESC_066
-        classe: BIMBR.Requisito.A.Escada
+        classe: BIMBR.A.Escada
         Fatos:
           é.pertencente.a: "BR_Req_de_Escada"
           ids.seção.especificação: "especificação"
@@ -11930,7 +11930,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESC_067
-        classe: BIMBR.Requisito.A.Escada
+        classe: BIMBR.A.Escada
         Fatos:
           é.pertencente.a: "BR_Req_de_Escada"
           ids.seção.especificação: "especificação"
@@ -11950,7 +11950,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESC_068
-        classe: BIMBR.Requisito.A.Escada
+        classe: BIMBR.A.Escada
         Fatos:
           é.pertencente.a: "BR_Req_de_Escada"
           ids.seção.especificação: "especificação"
@@ -11970,7 +11970,7 @@ Ontologia:
 
     - Indivíduo:
         nome: BR_Req_de_Forro
-        classe: BIMBR.Especificação.Arquitetura
+        classe: BIMBR.Arquitetura
         Fatos:
           é.pertencente.a: "Req_Nacional"
           ids.descrição: "Conteiner de especificação dos Forror do projeto. Em Fase de desenvolvimento."
@@ -11983,7 +11983,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_FOR_001
-        classe: BIMBR.Requisito.A.Forro
+        classe: BIMBR.A.Forro
         Fatos:
           é.pertencente.a: "BR_Req_de_Forro"
           ids.seção.especificação: "especificação"
@@ -12003,7 +12003,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_FOR_002
-        classe: BIMBR.Requisito.A.Forro
+        classe: BIMBR.A.Forro
         Fatos:
           é.pertencente.a: "BR_Req_de_Forro"
           ids.seção.especificação: "especificação"
@@ -12023,7 +12023,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_FOR_003
-        classe: BIMBR.Requisito.A.Forro
+        classe: BIMBR.A.Forro
         Fatos:
           é.pertencente.a: "BR_Req_de_Forro"
           ids.seção.especificação: "especificação"
@@ -12043,7 +12043,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_FOR_004
-        classe: BIMBR.Requisito.A.Forro
+        classe: BIMBR.A.Forro
         Fatos:
           é.pertencente.a: "BR_Req_de_Forro"
           ids.seção.especificação: "especificação"
@@ -12063,7 +12063,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_FOR_005
-        classe: BIMBR.Requisito.A.Forro
+        classe: BIMBR.A.Forro
         Fatos:
           é.pertencente.a: "BR_Req_de_Forro"
           ids.seção.especificação: "especificação"
@@ -12083,7 +12083,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_FOR_006
-        classe: BIMBR.Requisito.A.Forro
+        classe: BIMBR.A.Forro
         Fatos:
           é.pertencente.a: "BR_Req_de_Forro"
           ids.seção.especificação: "especificação"
@@ -12103,7 +12103,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_FOR_007
-        classe: BIMBR.Requisito.A.Forro
+        classe: BIMBR.A.Forro
         Fatos:
           é.pertencente.a: "BR_Req_de_Forro"
           ids.seção.especificação: "especificação"
@@ -12123,7 +12123,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_FOR_008
-        classe: BIMBR.Requisito.A.Forro
+        classe: BIMBR.A.Forro
         Fatos:
           é.pertencente.a: "BR_Req_de_Forro"
           ids.seção.especificação: "especificação"
@@ -12143,7 +12143,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_FOR_009
-        classe: BIMBR.Requisito.A.Forro
+        classe: BIMBR.A.Forro
         Fatos:
           é.pertencente.a: "BR_Req_de_Forro"
           ids.seção.especificação: "especificação"
@@ -12162,7 +12162,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_FOR_010
-        classe: BIMBR.Requisito.A.Forro
+        classe: BIMBR.A.Forro
         Fatos:
           é.pertencente.a: "BR_Req_de_Forro"
           ids.seção.especificação: "especificação"
@@ -12182,7 +12182,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_FOR_011
-        classe: BIMBR.Requisito.A.Forro
+        classe: BIMBR.A.Forro
         Fatos:
           é.pertencente.a: "BR_Req_de_Forro"
           ids.seção.especificação: "especificação"
@@ -12202,7 +12202,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_FOR_012
-        classe: BIMBR.Requisito.A.Forro
+        classe: BIMBR.A.Forro
         Fatos:
           é.pertencente.a: "BR_Req_de_Forro"
           ids.seção.especificação: "especificação"
@@ -12221,7 +12221,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_FOR_013
-        classe: BIMBR.Requisito.A.Forro
+        classe: BIMBR.A.Forro
         Fatos:
           é.pertencente.a: "BR_Req_de_Forro"
           ids.seção.especificação: "especificação"
@@ -12241,7 +12241,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_FOR_014
-        classe: BIMBR.Requisito.A.Forro
+        classe: BIMBR.A.Forro
         Fatos:
           é.pertencente.a: "BR_Req_de_Forro"
           ids.seção.especificação: "especificação"
@@ -12260,7 +12260,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_FOR_015
-        classe: BIMBR.Requisito.A.Forro
+        classe: BIMBR.A.Forro
         Fatos:
           é.pertencente.a: "BR_Req_de_Forro"
           ids.seção.especificação: "especificação"
@@ -12280,7 +12280,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_FOR_016
-        classe: BIMBR.Requisito.A.Forro
+        classe: BIMBR.A.Forro
         Fatos:
           é.pertencente.a: "BR_Req_de_Forro"
           ids.seção.especificação: "especificação"
@@ -12300,7 +12300,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_FOR_017
-        classe: BIMBR.Requisito.A.Forro
+        classe: BIMBR.A.Forro
         Fatos:
           é.pertencente.a: "BR_Req_de_Forro"
           ids.seção.especificação: "especificação"
@@ -12319,7 +12319,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_FOR_018
-        classe: BIMBR.Requisito.A.Forro
+        classe: BIMBR.A.Forro
         Fatos:
           é.pertencente.a: "BR_Req_de_Forro"
           ids.seção.especificação: "especificação"
@@ -12339,7 +12339,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_FOR_019
-        classe: BIMBR.Requisito.A.Forro
+        classe: BIMBR.A.Forro
         Fatos:
           é.pertencente.a: "BR_Req_de_Forro"
           ids.seção.especificação: "especificação"
@@ -12359,7 +12359,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_FOR_020
-        classe: BIMBR.Requisito.A.Forro
+        classe: BIMBR.A.Forro
         Fatos:
           é.pertencente.a: "BR_Req_de_Forro"
           ids.seção.especificação: "especificação"
@@ -12378,7 +12378,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_FOR_021
-        classe: BIMBR.Requisito.A.Forro
+        classe: BIMBR.A.Forro
         Fatos:
           é.pertencente.a: "BR_Req_de_Forro"
           ids.seção.especificação: "especificação"
@@ -12398,7 +12398,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_FOR_022
-        classe: BIMBR.Requisito.A.Forro
+        classe: BIMBR.A.Forro
         Fatos:
           é.pertencente.a: "BR_Req_de_Forro"
           ids.seção.especificação: "especificação"
@@ -12418,7 +12418,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_FOR_023
-        classe: BIMBR.Requisito.A.Forro
+        classe: BIMBR.A.Forro
         Fatos:
           é.pertencente.a: "BR_Req_de_Forro"
           ids.seção.especificação: "especificação"
@@ -12437,7 +12437,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_FOR_024
-        classe: BIMBR.Requisito.A.Forro
+        classe: BIMBR.A.Forro
         Fatos:
           é.pertencente.a: "BR_Req_de_Forro"
           ids.seção.especificação: "especificação"
@@ -12457,7 +12457,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_FOR_025
-        classe: BIMBR.Requisito.A.Forro
+        classe: BIMBR.A.Forro
         Fatos:
           é.pertencente.a: "BR_Req_de_Forro"
           ids.seção.especificação: "especificação"
@@ -12477,7 +12477,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_FOR_026
-        classe: BIMBR.Requisito.A.Forro
+        classe: BIMBR.A.Forro
         Fatos:
           é.pertencente.a: "BR_Req_de_Forro"
           ids.seção.especificação: "especificação"
@@ -12496,7 +12496,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_FOR_027
-        classe: BIMBR.Requisito.A.Forro
+        classe: BIMBR.A.Forro
         Fatos:
           é.pertencente.a: "BR_Req_de_Forro"
           ids.seção.especificação: "especificação"
@@ -12516,7 +12516,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_FOR_028
-        classe: BIMBR.Requisito.A.Forro
+        classe: BIMBR.A.Forro
         Fatos:
           é.pertencente.a: "BR_Req_de_Forro"
           ids.seção.especificação: "especificação"
@@ -12536,7 +12536,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_FOR_029
-        classe: BIMBR.Requisito.A.Forro
+        classe: BIMBR.A.Forro
         Fatos:
           é.pertencente.a: "BR_Req_de_Forro"
           ids.seção.especificação: "especificação"
@@ -12556,7 +12556,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_FOR_030
-        classe: BIMBR.Requisito.A.Forro
+        classe: BIMBR.A.Forro
         Fatos:
           é.pertencente.a: "BR_Req_de_Forro"
           ids.seção.especificação: "especificação"
@@ -12576,7 +12576,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_FOR_031
-        classe: BIMBR.Requisito.A.Forro
+        classe: BIMBR.A.Forro
         Fatos:
           é.pertencente.a: "BR_Req_de_Forro"
           ids.seção.especificação: "especificação"
@@ -12596,7 +12596,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_FOR_032
-        classe: BIMBR.Requisito.A.Forro
+        classe: BIMBR.A.Forro
         Fatos:
           é.pertencente.a: "BR_Req_de_Forro"
           ids.seção.especificação: "especificação"
@@ -12616,7 +12616,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_FOR_033
-        classe: BIMBR.Requisito.A.Forro
+        classe: BIMBR.A.Forro
         Fatos:
           é.pertencente.a: "BR_Req_de_Forro"
           ids.seção.especificação: "especificação"
@@ -12636,7 +12636,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_FOR_034
-        classe: BIMBR.Requisito.A.Forro
+        classe: BIMBR.A.Forro
         Fatos:
           é.pertencente.a: "BR_Req_de_Forro"
           ids.seção.especificação: "especificação"
@@ -12656,7 +12656,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_FOR_035
-        classe: BIMBR.Requisito.A.Forro
+        classe: BIMBR.A.Forro
         Fatos:
           é.pertencente.a: "BR_Req_de_Forro"
           ids.seção.especificação: "especificação"
@@ -12676,7 +12676,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_FOR_036
-        classe: BIMBR.Requisito.A.Forro
+        classe: BIMBR.A.Forro
         Fatos:
           é.pertencente.a: "BR_Req_de_Forro"
           ids.seção.especificação: "especificação"
@@ -12696,7 +12696,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_FOR_037
-        classe: BIMBR.Requisito.A.Forro
+        classe: BIMBR.A.Forro
         Fatos:
           é.pertencente.a: "BR_Req_de_Forro"
           ids.seção.especificação: "especificação"
@@ -12716,7 +12716,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_FOR_038
-        classe: BIMBR.Requisito.A.Forro
+        classe: BIMBR.A.Forro
         Fatos:
           é.pertencente.a: "BR_Req_de_Forro"
           ids.seção.especificação: "especificação"
@@ -12736,7 +12736,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_FOR_039
-        classe: BIMBR.Requisito.A.Forro
+        classe: BIMBR.A.Forro
         Fatos:
           é.pertencente.a: "BR_Req_de_Forro"
           ids.seção.especificação: "especificação"
@@ -12756,7 +12756,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_FOR_040
-        classe: BIMBR.Requisito.A.Forro
+        classe: BIMBR.A.Forro
         Fatos:
           é.pertencente.a: "BR_Req_de_Forro"
           ids.seção.especificação: "especificação"
@@ -12776,7 +12776,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_FOR_041
-        classe: BIMBR.Requisito.A.Forro
+        classe: BIMBR.A.Forro
         Fatos:
           é.pertencente.a: "BR_Req_de_Forro"
           ids.seção.especificação: "especificação"
@@ -12796,7 +12796,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_FOR_042
-        classe: BIMBR.Requisito.A.Forro
+        classe: BIMBR.A.Forro
         Fatos:
           é.pertencente.a: "BR_Req_de_Forro"
           ids.seção.especificação: "especificação"
@@ -12815,7 +12815,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_FOR_043
-        classe: BIMBR.Requisito.A.Forro
+        classe: BIMBR.A.Forro
         Fatos:
           é.pertencente.a: "BR_Req_de_Forro"
           ids.seção.especificação: "especificação"
@@ -12834,7 +12834,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_FOR_044
-        classe: BIMBR.Requisito.A.Forro
+        classe: BIMBR.A.Forro
         Fatos:
           é.pertencente.a: "BR_Req_de_Forro"
           ids.seção.especificação: "especificação"
@@ -12853,7 +12853,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_FOR_045
-        classe: BIMBR.Requisito.A.Forro
+        classe: BIMBR.A.Forro
         Fatos:
           é.pertencente.a: "BR_Req_de_Forro"
           ids.seção.especificação: "especificação"
@@ -12872,7 +12872,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_FOR_046
-        classe: BIMBR.Requisito.A.Forro
+        classe: BIMBR.A.Forro
         Fatos:
           é.pertencente.a: "BR_Req_de_Forro"
           ids.seção.especificação: "especificação"
@@ -12891,7 +12891,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_FOR_047
-        classe: BIMBR.Requisito.A.Forro
+        classe: BIMBR.A.Forro
         Fatos:
           é.pertencente.a: "BR_Req_de_Forro"
           ids.seção.especificação: "especificação"
@@ -12910,7 +12910,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_FOR_048
-        classe: BIMBR.Requisito.A.Forro
+        classe: BIMBR.A.Forro
         Fatos:
           é.pertencente.a: "BR_Req_de_Forro"
           ids.seção.especificação: "especificação"
@@ -12930,7 +12930,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_FOR_049
-        classe: BIMBR.Requisito.A.Forro
+        classe: BIMBR.A.Forro
         Fatos:
           é.pertencente.a: "BR_Req_de_Forro"
           ids.seção.especificação: "especificação"
@@ -12950,7 +12950,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_FOR_050
-        classe: BIMBR.Requisito.A.Forro
+        classe: BIMBR.A.Forro
         Fatos:
           é.pertencente.a: "BR_Req_de_Forro"
           ids.seção.especificação: "especificação"
@@ -12970,7 +12970,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_FOR_051
-        classe: BIMBR.Requisito.A.Forro
+        classe: BIMBR.A.Forro
         Fatos:
           é.pertencente.a: "BR_Req_de_Forro"
           ids.seção.especificação: "especificação"
@@ -12990,7 +12990,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_FOR_052
-        classe: BIMBR.Requisito.A.Forro
+        classe: BIMBR.A.Forro
         Fatos:
           é.pertencente.a: "BR_Req_de_Forro"
           ids.seção.especificação: "especificação"
@@ -13009,7 +13009,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_FOR_053
-        classe: BIMBR.Requisito.A.Forro
+        classe: BIMBR.A.Forro
         Fatos:
           é.pertencente.a: "BR_Req_de_Forro"
           ids.seção.especificação: "especificação"
@@ -13028,7 +13028,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_FOR_054
-        classe: BIMBR.Requisito.A.Forro
+        classe: BIMBR.A.Forro
         Fatos:
           é.pertencente.a: "BR_Req_de_Forro"
           ids.seção.especificação: "especificação"
@@ -13047,7 +13047,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_FOR_055
-        classe: BIMBR.Requisito.A.Forro
+        classe: BIMBR.A.Forro
         Fatos:
           é.pertencente.a: "BR_Req_de_Forro"
           ids.seção.especificação: "especificação"
@@ -13066,7 +13066,7 @@ Ontologia:
 
     - Indivíduo:
         nome: BR_Req_de_GuardaC
-        classe: BIMBR.Especificação.Arquitetura
+        classe: BIMBR.Arquitetura
         Fatos:
           é.pertencente.a: "Req_Nacional"
           ids.descrição: "Conteiner de especificação dos Guarda-Corpos do projeto. Em Fase de desenvolvimento."
@@ -13079,7 +13079,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_GUC_001
-        classe: BIMBR.Requisito.A.Guarda.Corpo
+        classe: BIMBR.A.Guarda.Corpo
         Fatos:
           é.pertencente.a: "BR_Req_de_GuardaC"
           ids.seção.especificação: "especificação"
@@ -13099,7 +13099,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_GUC_002
-        classe: BIMBR.Requisito.A.Guarda.Corpo
+        classe: BIMBR.A.Guarda.Corpo
         Fatos:
           é.pertencente.a: "BR_Req_de_GuardaC"
           ids.seção.especificação: "especificação"
@@ -13119,7 +13119,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_GUC_003
-        classe: BIMBR.Requisito.A.Guarda.Corpo
+        classe: BIMBR.A.Guarda.Corpo
         Fatos:
           é.pertencente.a: "BR_Req_de_GuardaC"
           ids.seção.especificação: "especificação"
@@ -13139,7 +13139,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_GUC_004
-        classe: BIMBR.Requisito.A.Guarda.Corpo
+        classe: BIMBR.A.Guarda.Corpo
         Fatos:
           é.pertencente.a: "BR_Req_de_GuardaC"
           ids.seção.especificação: "especificação"
@@ -13159,7 +13159,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_GUC_005
-        classe: BIMBR.Requisito.A.Guarda.Corpo
+        classe: BIMBR.A.Guarda.Corpo
         Fatos:
           é.pertencente.a: "BR_Req_de_GuardaC"
           ids.seção.especificação: "especificação"
@@ -13179,7 +13179,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_GUC_006
-        classe: BIMBR.Requisito.A.Guarda.Corpo
+        classe: BIMBR.A.Guarda.Corpo
         Fatos:
           é.pertencente.a: "BR_Req_de_GuardaC"
           ids.seção.especificação: "especificação"
@@ -13199,7 +13199,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_GUC_007
-        classe: BIMBR.Requisito.A.Guarda.Corpo
+        classe: BIMBR.A.Guarda.Corpo
         Fatos:
           é.pertencente.a: "BR_Req_de_GuardaC"
           ids.seção.especificação: "especificação"
@@ -13219,7 +13219,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_GUC_008
-        classe: BIMBR.Requisito.A.Guarda.Corpo
+        classe: BIMBR.A.Guarda.Corpo
         Fatos:
           é.pertencente.a: "BR_Req_de_GuardaC"
           ids.seção.especificação: "especificação"
@@ -13239,7 +13239,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_GUC_009
-        classe: BIMBR.Requisito.A.Guarda.Corpo
+        classe: BIMBR.A.Guarda.Corpo
         Fatos:
           é.pertencente.a: "BR_Req_de_GuardaC"
           ids.seção.especificação: "especificação"
@@ -13258,7 +13258,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_GUC_010
-        classe: BIMBR.Requisito.A.Guarda.Corpo
+        classe: BIMBR.A.Guarda.Corpo
         Fatos:
           é.pertencente.a: "BR_Req_de_GuardaC"
           ids.seção.especificação: "especificação"
@@ -13278,7 +13278,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_GUC_011
-        classe: BIMBR.Requisito.A.Guarda.Corpo
+        classe: BIMBR.A.Guarda.Corpo
         Fatos:
           é.pertencente.a: "BR_Req_de_GuardaC"
           ids.seção.especificação: "especificação"
@@ -13298,7 +13298,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_GUC_012
-        classe: BIMBR.Requisito.A.Guarda.Corpo
+        classe: BIMBR.A.Guarda.Corpo
         Fatos:
           é.pertencente.a: "BR_Req_de_GuardaC"
           ids.seção.especificação: "especificação"
@@ -13317,7 +13317,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_GUC_013
-        classe: BIMBR.Requisito.A.Guarda.Corpo
+        classe: BIMBR.A.Guarda.Corpo
         Fatos:
           é.pertencente.a: "BR_Req_de_GuardaC"
           ids.seção.especificação: "especificação"
@@ -13337,7 +13337,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_GUC_014
-        classe: BIMBR.Requisito.A.Guarda.Corpo
+        classe: BIMBR.A.Guarda.Corpo
         Fatos:
           é.pertencente.a: "BR_Req_de_GuardaC"
           ids.seção.especificação: "especificação"
@@ -13356,7 +13356,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_GUC_015
-        classe: BIMBR.Requisito.A.Guarda.Corpo
+        classe: BIMBR.A.Guarda.Corpo
         Fatos:
           é.pertencente.a: "BR_Req_de_GuardaC"
           ids.seção.especificação: "especificação"
@@ -13376,7 +13376,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_GUC_016
-        classe: BIMBR.Requisito.A.Guarda.Corpo
+        classe: BIMBR.A.Guarda.Corpo
         Fatos:
           é.pertencente.a: "BR_Req_de_GuardaC"
           ids.seção.especificação: "especificação"
@@ -13396,7 +13396,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_GUC_017
-        classe: BIMBR.Requisito.A.Guarda.Corpo
+        classe: BIMBR.A.Guarda.Corpo
         Fatos:
           é.pertencente.a: "BR_Req_de_GuardaC"
           ids.seção.especificação: "especificação"
@@ -13415,7 +13415,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_GUC_018
-        classe: BIMBR.Requisito.A.Guarda.Corpo
+        classe: BIMBR.A.Guarda.Corpo
         Fatos:
           é.pertencente.a: "BR_Req_de_GuardaC"
           ids.seção.especificação: "especificação"
@@ -13435,7 +13435,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_GUC_019
-        classe: BIMBR.Requisito.A.Guarda.Corpo
+        classe: BIMBR.A.Guarda.Corpo
         Fatos:
           é.pertencente.a: "BR_Req_de_GuardaC"
           ids.seção.especificação: "especificação"
@@ -13455,7 +13455,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_GUC_020
-        classe: BIMBR.Requisito.A.Guarda.Corpo
+        classe: BIMBR.A.Guarda.Corpo
         Fatos:
           é.pertencente.a: "BR_Req_de_GuardaC"
           ids.seção.especificação: "especificação"
@@ -13474,7 +13474,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_GUC_021
-        classe: BIMBR.Requisito.A.Guarda.Corpo
+        classe: BIMBR.A.Guarda.Corpo
         Fatos:
           é.pertencente.a: "BR_Req_de_GuardaC"
           ids.seção.especificação: "especificação"
@@ -13494,7 +13494,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_GUC_022
-        classe: BIMBR.Requisito.A.Guarda.Corpo
+        classe: BIMBR.A.Guarda.Corpo
         Fatos:
           é.pertencente.a: "BR_Req_de_GuardaC"
           ids.seção.especificação: "especificação"
@@ -13514,7 +13514,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_GUC_023
-        classe: BIMBR.Requisito.A.Guarda.Corpo
+        classe: BIMBR.A.Guarda.Corpo
         Fatos:
           é.pertencente.a: "BR_Req_de_GuardaC"
           ids.seção.especificação: "especificação"
@@ -13533,7 +13533,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_GUC_024
-        classe: BIMBR.Requisito.A.Guarda.Corpo
+        classe: BIMBR.A.Guarda.Corpo
         Fatos:
           é.pertencente.a: "BR_Req_de_GuardaC"
           ids.seção.especificação: "especificação"
@@ -13553,7 +13553,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_GUC_025
-        classe: BIMBR.Requisito.A.Guarda.Corpo
+        classe: BIMBR.A.Guarda.Corpo
         Fatos:
           é.pertencente.a: "BR_Req_de_GuardaC"
           ids.seção.especificação: "especificação"
@@ -13573,7 +13573,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_GUC_026
-        classe: BIMBR.Requisito.A.Guarda.Corpo
+        classe: BIMBR.A.Guarda.Corpo
         Fatos:
           é.pertencente.a: "BR_Req_de_GuardaC"
           ids.seção.especificação: "especificação"
@@ -13592,7 +13592,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_GUC_027
-        classe: BIMBR.Requisito.A.Guarda.Corpo
+        classe: BIMBR.A.Guarda.Corpo
         Fatos:
           é.pertencente.a: "BR_Req_de_GuardaC"
           ids.seção.especificação: "especificação"
@@ -13612,7 +13612,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_GUC_028
-        classe: BIMBR.Requisito.A.Guarda.Corpo
+        classe: BIMBR.A.Guarda.Corpo
         Fatos:
           é.pertencente.a: "BR_Req_de_GuardaC"
           ids.seção.especificação: "especificação"
@@ -13632,7 +13632,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_GUC_029
-        classe: BIMBR.Requisito.A.Guarda.Corpo
+        classe: BIMBR.A.Guarda.Corpo
         Fatos:
           é.pertencente.a: "BR_Req_de_GuardaC"
           ids.seção.especificação: "especificação"
@@ -13652,7 +13652,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_GUC_030
-        classe: BIMBR.Requisito.A.Guarda.Corpo
+        classe: BIMBR.A.Guarda.Corpo
         Fatos:
           é.pertencente.a: "BR_Req_de_GuardaC"
           ids.seção.especificação: "especificação"
@@ -13672,7 +13672,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_GUC_031
-        classe: BIMBR.Requisito.A.Guarda.Corpo
+        classe: BIMBR.A.Guarda.Corpo
         Fatos:
           é.pertencente.a: "BR_Req_de_GuardaC"
           ids.seção.especificação: "especificação"
@@ -13692,7 +13692,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_GUC_032
-        classe: BIMBR.Requisito.A.Guarda.Corpo
+        classe: BIMBR.A.Guarda.Corpo
         Fatos:
           é.pertencente.a: "BR_Req_de_GuardaC"
           ids.seção.especificação: "especificação"
@@ -13712,7 +13712,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_GUC_033
-        classe: BIMBR.Requisito.A.Guarda.Corpo
+        classe: BIMBR.A.Guarda.Corpo
         Fatos:
           é.pertencente.a: "BR_Req_de_GuardaC"
           ids.seção.especificação: "especificação"
@@ -13732,7 +13732,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_GUC_034
-        classe: BIMBR.Requisito.A.Guarda.Corpo
+        classe: BIMBR.A.Guarda.Corpo
         Fatos:
           é.pertencente.a: "BR_Req_de_GuardaC"
           ids.seção.especificação: "especificação"
@@ -13752,7 +13752,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_GUC_035
-        classe: BIMBR.Requisito.A.Guarda.Corpo
+        classe: BIMBR.A.Guarda.Corpo
         Fatos:
           é.pertencente.a: "BR_Req_de_GuardaC"
           ids.seção.especificação: "especificação"
@@ -13772,7 +13772,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_GUC_036
-        classe: BIMBR.Requisito.A.Guarda.Corpo
+        classe: BIMBR.A.Guarda.Corpo
         Fatos:
           é.pertencente.a: "BR_Req_de_GuardaC"
           ids.seção.especificação: "especificação"
@@ -13792,7 +13792,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_GUC_037
-        classe: BIMBR.Requisito.A.Guarda.Corpo
+        classe: BIMBR.A.Guarda.Corpo
         Fatos:
           é.pertencente.a: "BR_Req_de_GuardaC"
           ids.seção.especificação: "especificação"
@@ -13812,7 +13812,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_GUC_038
-        classe: BIMBR.Requisito.A.Guarda.Corpo
+        classe: BIMBR.A.Guarda.Corpo
         Fatos:
           é.pertencente.a: "BR_Req_de_GuardaC"
           ids.seção.especificação: "especificação"
@@ -13832,7 +13832,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_GUC_039
-        classe: BIMBR.Requisito.A.Guarda.Corpo
+        classe: BIMBR.A.Guarda.Corpo
         Fatos:
           é.pertencente.a: "BR_Req_de_GuardaC"
           ids.seção.especificação: "especificação"
@@ -13852,7 +13852,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_GUC_040
-        classe: BIMBR.Requisito.A.Guarda.Corpo
+        classe: BIMBR.A.Guarda.Corpo
         Fatos:
           é.pertencente.a: "BR_Req_de_GuardaC"
           ids.seção.especificação: "especificação"
@@ -13872,7 +13872,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_GUC_041
-        classe: BIMBR.Requisito.A.Guarda.Corpo
+        classe: BIMBR.A.Guarda.Corpo
         Fatos:
           é.pertencente.a: "BR_Req_de_GuardaC"
           ids.seção.especificação: "especificação"
@@ -13892,7 +13892,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_GUC_042
-        classe: BIMBR.Requisito.A.Guarda.Corpo
+        classe: BIMBR.A.Guarda.Corpo
         Fatos:
           é.pertencente.a: "BR_Req_de_GuardaC"
           ids.seção.especificação: "especificação"
@@ -13911,7 +13911,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_GUC_043
-        classe: BIMBR.Requisito.A.Guarda.Corpo
+        classe: BIMBR.A.Guarda.Corpo
         Fatos:
           é.pertencente.a: "BR_Req_de_GuardaC"
           ids.seção.especificação: "especificação"
@@ -13930,7 +13930,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_GUC_044
-        classe: BIMBR.Requisito.A.Guarda.Corpo
+        classe: BIMBR.A.Guarda.Corpo
         Fatos:
           é.pertencente.a: "BR_Req_de_GuardaC"
           ids.seção.especificação: "especificação"
@@ -13949,7 +13949,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_GUC_045
-        classe: BIMBR.Requisito.A.Guarda.Corpo
+        classe: BIMBR.A.Guarda.Corpo
         Fatos:
           é.pertencente.a: "BR_Req_de_GuardaC"
           ids.seção.especificação: "especificação"
@@ -13968,7 +13968,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_GUC_046
-        classe: BIMBR.Requisito.A.Guarda.Corpo
+        classe: BIMBR.A.Guarda.Corpo
         Fatos:
           é.pertencente.a: "BR_Req_de_GuardaC"
           ids.seção.especificação: "especificação"
@@ -13987,7 +13987,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_GUC_047
-        classe: BIMBR.Requisito.A.Guarda.Corpo
+        classe: BIMBR.A.Guarda.Corpo
         Fatos:
           é.pertencente.a: "BR_Req_de_GuardaC"
           ids.seção.especificação: "especificação"
@@ -14006,7 +14006,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_GUC_048
-        classe: BIMBR.Requisito.A.Guarda.Corpo
+        classe: BIMBR.A.Guarda.Corpo
         Fatos:
           é.pertencente.a: "BR_Req_de_GuardaC"
           ids.seção.especificação: "especificação"
@@ -14026,7 +14026,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_GUC_049
-        classe: BIMBR.Requisito.A.Guarda.Corpo
+        classe: BIMBR.A.Guarda.Corpo
         Fatos:
           é.pertencente.a: "BR_Req_de_GuardaC"
           ids.seção.especificação: "especificação"
@@ -14046,7 +14046,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_GUC_050
-        classe: BIMBR.Requisito.A.Guarda.Corpo
+        classe: BIMBR.A.Guarda.Corpo
         Fatos:
           é.pertencente.a: "BR_Req_de_GuardaC"
           ids.seção.especificação: "especificação"
@@ -14066,7 +14066,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_GUC_051
-        classe: BIMBR.Requisito.A.Guarda.Corpo
+        classe: BIMBR.A.Guarda.Corpo
         Fatos:
           é.pertencente.a: "BR_Req_de_GuardaC"
           ids.seção.especificação: "especificação"
@@ -14086,7 +14086,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_GUC_052
-        classe: BIMBR.Requisito.A.Guarda.Corpo
+        classe: BIMBR.A.Guarda.Corpo
         Fatos:
           é.pertencente.a: "BR_Req_de_GuardaC"
           ids.seção.especificação: "especificação"
@@ -14105,7 +14105,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_GUC_053
-        classe: BIMBR.Requisito.A.Guarda.Corpo
+        classe: BIMBR.A.Guarda.Corpo
         Fatos:
           é.pertencente.a: "BR_Req_de_GuardaC"
           ids.seção.especificação: "especificação"
@@ -14124,7 +14124,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_GUC_054
-        classe: BIMBR.Requisito.A.Guarda.Corpo
+        classe: BIMBR.A.Guarda.Corpo
         Fatos:
           é.pertencente.a: "BR_Req_de_GuardaC"
           ids.seção.especificação: "especificação"
@@ -14143,7 +14143,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_GUC_055
-        classe: BIMBR.Requisito.A.Guarda.Corpo
+        classe: BIMBR.A.Guarda.Corpo
         Fatos:
           é.pertencente.a: "BR_Req_de_GuardaC"
           ids.seção.especificação: "especificação"
@@ -14162,7 +14162,7 @@ Ontologia:
 
     - Indivíduo:
         nome: BR_Req_de_Janela
-        classe: BIMBR.Especificação.Arquitetura
+        classe: BIMBR.Arquitetura
         Fatos:
           é.pertencente.a: "Req_Nacional"
           ids.descrição: "Conteiner de especificação das Janelas do projeto. Em Fase de desenvolvimento."
@@ -14175,7 +14175,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_JAN_001
-        classe: BIMBR.Requisito.A.Janela
+        classe: BIMBR.A.Janela
         Fatos:
           é.pertencente.a: "BR_Req_de_Janela"
           ids.seção.especificação: "especificação"
@@ -14195,7 +14195,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_JAN_002
-        classe: BIMBR.Requisito.A.Janela
+        classe: BIMBR.A.Janela
         Fatos:
           é.pertencente.a: "BR_Req_de_Janela"
           ids.seção.especificação: "especificação"
@@ -14215,7 +14215,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_JAN_003
-        classe: BIMBR.Requisito.A.Janela
+        classe: BIMBR.A.Janela
         Fatos:
           é.pertencente.a: "BR_Req_de_Janela"
           ids.seção.especificação: "especificação"
@@ -14235,7 +14235,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_JAN_004
-        classe: BIMBR.Requisito.A.Janela
+        classe: BIMBR.A.Janela
         Fatos:
           é.pertencente.a: "BR_Req_de_Janela"
           ids.seção.especificação: "especificação"
@@ -14255,7 +14255,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_JAN_005
-        classe: BIMBR.Requisito.A.Janela
+        classe: BIMBR.A.Janela
         Fatos:
           é.pertencente.a: "BR_Req_de_Janela"
           ids.seção.especificação: "especificação"
@@ -14275,7 +14275,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_JAN_006
-        classe: BIMBR.Requisito.A.Janela
+        classe: BIMBR.A.Janela
         Fatos:
           é.pertencente.a: "BR_Req_de_Janela"
           ids.seção.especificação: "especificação"
@@ -14295,7 +14295,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_JAN_007
-        classe: BIMBR.Requisito.A.Janela
+        classe: BIMBR.A.Janela
         Fatos:
           é.pertencente.a: "BR_Req_de_Janela"
           ids.seção.especificação: "especificação"
@@ -14315,7 +14315,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_JAN_008
-        classe: BIMBR.Requisito.A.Janela
+        classe: BIMBR.A.Janela
         Fatos:
           é.pertencente.a: "BR_Req_de_Janela"
           ids.seção.especificação: "especificação"
@@ -14335,7 +14335,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_JAN_009
-        classe: BIMBR.Requisito.A.Janela
+        classe: BIMBR.A.Janela
         Fatos:
           é.pertencente.a: "BR_Req_de_Janela"
           ids.seção.especificação: "especificação"
@@ -14354,7 +14354,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_JAN_010
-        classe: BIMBR.Requisito.A.Janela
+        classe: BIMBR.A.Janela
         Fatos:
           é.pertencente.a: "BR_Req_de_Janela"
           ids.seção.especificação: "especificação"
@@ -14374,7 +14374,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_JAN_011
-        classe: BIMBR.Requisito.A.Janela
+        classe: BIMBR.A.Janela
         Fatos:
           é.pertencente.a: "BR_Req_de_Janela"
           ids.seção.especificação: "especificação"
@@ -14394,7 +14394,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_JAN_012
-        classe: BIMBR.Requisito.A.Janela
+        classe: BIMBR.A.Janela
         Fatos:
           é.pertencente.a: "BR_Req_de_Janela"
           ids.seção.especificação: "especificação"
@@ -14413,7 +14413,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_JAN_013
-        classe: BIMBR.Requisito.A.Janela
+        classe: BIMBR.A.Janela
         Fatos:
           é.pertencente.a: "BR_Req_de_Janela"
           ids.seção.especificação: "especificação"
@@ -14433,7 +14433,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_JAN_014
-        classe: BIMBR.Requisito.A.Janela
+        classe: BIMBR.A.Janela
         Fatos:
           é.pertencente.a: "BR_Req_de_Janela"
           ids.seção.especificação: "especificação"
@@ -14452,7 +14452,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_JAN_015
-        classe: BIMBR.Requisito.A.Janela
+        classe: BIMBR.A.Janela
         Fatos:
           é.pertencente.a: "BR_Req_de_Janela"
           ids.seção.especificação: "especificação"
@@ -14472,7 +14472,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_JAN_016
-        classe: BIMBR.Requisito.A.Janela
+        classe: BIMBR.A.Janela
         Fatos:
           é.pertencente.a: "BR_Req_de_Janela"
           ids.seção.especificação: "especificação"
@@ -14492,7 +14492,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_JAN_017
-        classe: BIMBR.Requisito.A.Janela
+        classe: BIMBR.A.Janela
         Fatos:
           é.pertencente.a: "BR_Req_de_Janela"
           ids.seção.especificação: "especificação"
@@ -14511,7 +14511,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_JAN_018
-        classe: BIMBR.Requisito.A.Janela
+        classe: BIMBR.A.Janela
         Fatos:
           é.pertencente.a: "BR_Req_de_Janela"
           ids.seção.especificação: "especificação"
@@ -14531,7 +14531,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_JAN_019
-        classe: BIMBR.Requisito.A.Janela
+        classe: BIMBR.A.Janela
         Fatos:
           é.pertencente.a: "BR_Req_de_Janela"
           ids.seção.especificação: "especificação"
@@ -14551,7 +14551,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_JAN_020
-        classe: BIMBR.Requisito.A.Janela
+        classe: BIMBR.A.Janela
         Fatos:
           é.pertencente.a: "BR_Req_de_Janela"
           ids.seção.especificação: "especificação"
@@ -14570,7 +14570,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_JAN_021
-        classe: BIMBR.Requisito.A.Janela
+        classe: BIMBR.A.Janela
         Fatos:
           é.pertencente.a: "BR_Req_de_Janela"
           ids.seção.especificação: "especificação"
@@ -14590,7 +14590,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_JAN_022
-        classe: BIMBR.Requisito.A.Janela
+        classe: BIMBR.A.Janela
         Fatos:
           é.pertencente.a: "BR_Req_de_Janela"
           ids.seção.especificação: "especificação"
@@ -14610,7 +14610,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_JAN_023
-        classe: BIMBR.Requisito.A.Janela
+        classe: BIMBR.A.Janela
         Fatos:
           é.pertencente.a: "BR_Req_de_Janela"
           ids.seção.especificação: "especificação"
@@ -14629,7 +14629,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_JAN_024
-        classe: BIMBR.Requisito.A.Janela
+        classe: BIMBR.A.Janela
         Fatos:
           é.pertencente.a: "BR_Req_de_Janela"
           ids.seção.especificação: "especificação"
@@ -14649,7 +14649,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_JAN_025
-        classe: BIMBR.Requisito.A.Janela
+        classe: BIMBR.A.Janela
         Fatos:
           é.pertencente.a: "BR_Req_de_Janela"
           ids.seção.especificação: "especificação"
@@ -14669,7 +14669,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_JAN_026
-        classe: BIMBR.Requisito.A.Janela
+        classe: BIMBR.A.Janela
         Fatos:
           é.pertencente.a: "BR_Req_de_Janela"
           ids.seção.especificação: "especificação"
@@ -14688,7 +14688,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_JAN_027
-        classe: BIMBR.Requisito.A.Janela
+        classe: BIMBR.A.Janela
         Fatos:
           é.pertencente.a: "BR_Req_de_Janela"
           ids.seção.especificação: "especificação"
@@ -14708,7 +14708,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_JAN_028
-        classe: BIMBR.Requisito.A.Janela
+        classe: BIMBR.A.Janela
         Fatos:
           é.pertencente.a: "BR_Req_de_Janela"
           ids.seção.especificação: "especificação"
@@ -14728,7 +14728,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_JAN_029
-        classe: BIMBR.Requisito.A.Janela
+        classe: BIMBR.A.Janela
         Fatos:
           é.pertencente.a: "BR_Req_de_Janela"
           ids.seção.especificação: "especificação"
@@ -14748,7 +14748,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_JAN_030
-        classe: BIMBR.Requisito.A.Janela
+        classe: BIMBR.A.Janela
         Fatos:
           é.pertencente.a: "BR_Req_de_Janela"
           ids.seção.especificação: "especificação"
@@ -14768,7 +14768,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_JAN_031
-        classe: BIMBR.Requisito.A.Janela
+        classe: BIMBR.A.Janela
         Fatos:
           é.pertencente.a: "BR_Req_de_Janela"
           ids.seção.especificação: "especificação"
@@ -14788,7 +14788,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_JAN_032
-        classe: BIMBR.Requisito.A.Janela
+        classe: BIMBR.A.Janela
         Fatos:
           é.pertencente.a: "BR_Req_de_Janela"
           ids.seção.especificação: "especificação"
@@ -14808,7 +14808,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_JAN_033
-        classe: BIMBR.Requisito.A.Janela
+        classe: BIMBR.A.Janela
         Fatos:
           é.pertencente.a: "BR_Req_de_Janela"
           ids.seção.especificação: "especificação"
@@ -14828,7 +14828,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_JAN_034
-        classe: BIMBR.Requisito.A.Janela
+        classe: BIMBR.A.Janela
         Fatos:
           é.pertencente.a: "BR_Req_de_Janela"
           ids.seção.especificação: "especificação"
@@ -14848,7 +14848,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_JAN_035
-        classe: BIMBR.Requisito.A.Janela
+        classe: BIMBR.A.Janela
         Fatos:
           é.pertencente.a: "BR_Req_de_Janela"
           ids.seção.especificação: "especificação"
@@ -14868,7 +14868,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_JAN_036
-        classe: BIMBR.Requisito.A.Janela
+        classe: BIMBR.A.Janela
         Fatos:
           é.pertencente.a: "BR_Req_de_Janela"
           ids.seção.especificação: "especificação"
@@ -14888,7 +14888,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_JAN_037
-        classe: BIMBR.Requisito.A.Janela
+        classe: BIMBR.A.Janela
         Fatos:
           é.pertencente.a: "BR_Req_de_Janela"
           ids.seção.especificação: "especificação"
@@ -14908,7 +14908,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_JAN_038
-        classe: BIMBR.Requisito.A.Janela
+        classe: BIMBR.A.Janela
         Fatos:
           é.pertencente.a: "BR_Req_de_Janela"
           ids.seção.especificação: "especificação"
@@ -14928,7 +14928,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_JAN_039
-        classe: BIMBR.Requisito.A.Janela
+        classe: BIMBR.A.Janela
         Fatos:
           é.pertencente.a: "BR_Req_de_Janela"
           ids.seção.especificação: "especificação"
@@ -14948,7 +14948,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_JAN_040
-        classe: BIMBR.Requisito.A.Janela
+        classe: BIMBR.A.Janela
         Fatos:
           é.pertencente.a: "BR_Req_de_Janela"
           ids.seção.especificação: "especificação"
@@ -14968,7 +14968,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_JAN_041
-        classe: BIMBR.Requisito.A.Janela
+        classe: BIMBR.A.Janela
         Fatos:
           é.pertencente.a: "BR_Req_de_Janela"
           ids.seção.especificação: "especificação"
@@ -14988,7 +14988,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_JAN_042
-        classe: BIMBR.Requisito.A.Janela
+        classe: BIMBR.A.Janela
         Fatos:
           é.pertencente.a: "BR_Req_de_Janela"
           ids.seção.especificação: "especificação"
@@ -15007,7 +15007,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_JAN_043
-        classe: BIMBR.Requisito.A.Janela
+        classe: BIMBR.A.Janela
         Fatos:
           é.pertencente.a: "BR_Req_de_Janela"
           ids.seção.especificação: "especificação"
@@ -15026,7 +15026,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_JAN_044
-        classe: BIMBR.Requisito.A.Janela
+        classe: BIMBR.A.Janela
         Fatos:
           é.pertencente.a: "BR_Req_de_Janela"
           ids.seção.especificação: "especificação"
@@ -15045,7 +15045,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_JAN_045
-        classe: BIMBR.Requisito.A.Janela
+        classe: BIMBR.A.Janela
         Fatos:
           é.pertencente.a: "BR_Req_de_Janela"
           ids.seção.especificação: "especificação"
@@ -15064,7 +15064,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_JAN_046
-        classe: BIMBR.Requisito.A.Janela
+        classe: BIMBR.A.Janela
         Fatos:
           é.pertencente.a: "BR_Req_de_Janela"
           ids.seção.especificação: "especificação"
@@ -15083,7 +15083,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_JAN_047
-        classe: BIMBR.Requisito.A.Janela
+        classe: BIMBR.A.Janela
         Fatos:
           é.pertencente.a: "BR_Req_de_Janela"
           ids.seção.especificação: "especificação"
@@ -15102,7 +15102,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_JAN_048
-        classe: BIMBR.Requisito.A.Janela
+        classe: BIMBR.A.Janela
         Fatos:
           é.pertencente.a: "BR_Req_de_Janela"
           ids.seção.especificação: "especificação"
@@ -15121,7 +15121,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_JAN_049
-        classe: BIMBR.Requisito.A.Janela
+        classe: BIMBR.A.Janela
         Fatos:
           é.pertencente.a: "BR_Req_de_Janela"
           ids.seção.especificação: "especificação"
@@ -15141,7 +15141,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_JAN_050
-        classe: BIMBR.Requisito.A.Janela
+        classe: BIMBR.A.Janela
         Fatos:
           é.pertencente.a: "BR_Req_de_Janela"
           ids.seção.especificação: "especificação"
@@ -15161,7 +15161,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_JAN_051
-        classe: BIMBR.Requisito.A.Janela
+        classe: BIMBR.A.Janela
         Fatos:
           é.pertencente.a: "BR_Req_de_Janela"
           ids.seção.especificação: "especificação"
@@ -15181,7 +15181,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_JAN_052
-        classe: BIMBR.Requisito.A.Janela
+        classe: BIMBR.A.Janela
         Fatos:
           é.pertencente.a: "BR_Req_de_Janela"
           ids.seção.especificação: "especificação"
@@ -15201,7 +15201,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_JAN_053
-        classe: BIMBR.Requisito.A.Janela
+        classe: BIMBR.A.Janela
         Fatos:
           é.pertencente.a: "BR_Req_de_Janela"
           ids.seção.especificação: "especificação"
@@ -15220,7 +15220,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_JAN_054
-        classe: BIMBR.Requisito.A.Janela
+        classe: BIMBR.A.Janela
         Fatos:
           é.pertencente.a: "BR_Req_de_Janela"
           ids.seção.especificação: "especificação"
@@ -15239,7 +15239,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_JAN_055
-        classe: BIMBR.Requisito.A.Janela
+        classe: BIMBR.A.Janela
         Fatos:
           é.pertencente.a: "BR_Req_de_Janela"
           ids.seção.especificação: "especificação"
@@ -15258,7 +15258,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_JAN_056
-        classe: BIMBR.Requisito.A.Janela
+        classe: BIMBR.A.Janela
         Fatos:
           é.pertencente.a: "BR_Req_de_Janela"
           ids.seção.especificação: "especificação"
@@ -15277,7 +15277,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_JAN_057
-        classe: BIMBR.Requisito.A.Janela
+        classe: BIMBR.A.Janela
         Fatos:
           é.pertencente.a: "BR_Req_de_Janela"
           ids.seção.especificação: "especificação"
@@ -15296,7 +15296,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_JAN_058
-        classe: BIMBR.Requisito.A.Janela
+        classe: BIMBR.A.Janela
         Fatos:
           é.pertencente.a: "BR_Req_de_Janela"
           ids.seção.especificação: "especificação"
@@ -15315,7 +15315,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_JAN_059
-        classe: BIMBR.Requisito.A.Janela
+        classe: BIMBR.A.Janela
         Fatos:
           é.pertencente.a: "BR_Req_de_Janela"
           ids.seção.especificação: "especificação"
@@ -15334,7 +15334,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_JAN_060
-        classe: BIMBR.Requisito.A.Janela
+        classe: BIMBR.A.Janela
         Fatos:
           é.pertencente.a: "BR_Req_de_Janela"
           ids.seção.especificação: "especificação"
@@ -15353,7 +15353,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_JAN_061
-        classe: BIMBR.Requisito.A.Janela
+        classe: BIMBR.A.Janela
         Fatos:
           é.pertencente.a: "BR_Req_de_Janela"
           ids.seção.especificação: "especificação"
@@ -15372,7 +15372,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_JAN_062
-        classe: BIMBR.Requisito.A.Janela
+        classe: BIMBR.A.Janela
         Fatos:
           é.pertencente.a: "BR_Req_de_Janela"
           ids.seção.especificação: "especificação"
@@ -15391,7 +15391,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_JAN_063
-        classe: BIMBR.Requisito.A.Janela
+        classe: BIMBR.A.Janela
         Fatos:
           é.pertencente.a: "BR_Req_de_Janela"
           ids.seção.especificação: "especificação"
@@ -15410,7 +15410,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_JAN_064
-        classe: BIMBR.Requisito.A.Janela
+        classe: BIMBR.A.Janela
         Fatos:
           é.pertencente.a: "BR_Req_de_Janela"
           ids.seção.especificação: "especificação"
@@ -15429,7 +15429,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_JAN_065
-        classe: BIMBR.Requisito.A.Janela
+        classe: BIMBR.A.Janela
         Fatos:
           é.pertencente.a: "BR_Req_de_Janela"
           ids.seção.especificação: "especificação"
@@ -15448,7 +15448,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_JAN_066
-        classe: BIMBR.Requisito.A.Janela
+        classe: BIMBR.A.Janela
         Fatos:
           é.pertencente.a: "BR_Req_de_Janela"
           ids.seção.especificação: "especificação"
@@ -15467,7 +15467,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_JAN_067
-        classe: BIMBR.Requisito.A.Janela
+        classe: BIMBR.A.Janela
         Fatos:
           é.pertencente.a: "BR_Req_de_Janela"
           ids.seção.especificação: "especificação"
@@ -15486,7 +15486,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_JAN_068
-        classe: BIMBR.Requisito.A.Janela
+        classe: BIMBR.A.Janela
         Fatos:
           é.pertencente.a: "BR_Req_de_Janela"
           ids.seção.especificação: "especificação"
@@ -15505,7 +15505,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_JAN_069
-        classe: BIMBR.Requisito.A.Janela
+        classe: BIMBR.A.Janela
         Fatos:
           é.pertencente.a: "BR_Req_de_Porta"
           ids.seção.especificação: "especificação"
@@ -15524,7 +15524,7 @@ Ontologia:
 
     - Indivíduo:
         nome: BR_Req_de_Porta
-        classe: BIMBR.Especificação.Arquitetura
+        classe: BIMBR.Arquitetura
         Fatos:
           é.pertencente.a: "Req_Nacional"
           ids.descrição: "Conteiner de especificação das Portas do projeto. Em Fase de desenvolvimento."
@@ -15537,7 +15537,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_POR_001
-        classe: BIMBR.Requisito.A.Porta
+        classe: BIMBR.A.Porta
         Fatos:
           é.pertencente.a: "BR_Req_de_Porta"
           ids.seção.especificação: "especificação"
@@ -15557,7 +15557,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_POR_002
-        classe: BIMBR.Requisito.A.Porta
+        classe: BIMBR.A.Porta
         Fatos:
           é.pertencente.a: "BR_Req_de_Porta"
           ids.seção.especificação: "especificação"
@@ -15577,7 +15577,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_POR_003
-        classe: BIMBR.Requisito.A.Porta
+        classe: BIMBR.A.Porta
         Fatos:
           é.pertencente.a: "BR_Req_de_Porta"
           ids.seção.especificação: "especificação"
@@ -15597,7 +15597,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_POR_004
-        classe: BIMBR.Requisito.A.Porta
+        classe: BIMBR.A.Porta
         Fatos:
           é.pertencente.a: "BR_Req_de_Porta"
           ids.seção.especificação: "especificação"
@@ -15617,7 +15617,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_POR_005
-        classe: BIMBR.Requisito.A.Porta
+        classe: BIMBR.A.Porta
         Fatos:
           é.pertencente.a: "BR_Req_de_Porta"
           ids.seção.especificação: "especificação"
@@ -15637,7 +15637,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_POR_006
-        classe: BIMBR.Requisito.A.Porta
+        classe: BIMBR.A.Porta
         Fatos:
           é.pertencente.a: "BR_Req_de_Porta"
           ids.seção.especificação: "especificação"
@@ -15657,7 +15657,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_POR_007
-        classe: BIMBR.Requisito.A.Porta
+        classe: BIMBR.A.Porta
         Fatos:
           é.pertencente.a: "BR_Req_de_Porta"
           ids.seção.especificação: "especificação"
@@ -15677,7 +15677,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_POR_008
-        classe: BIMBR.Requisito.A.Porta
+        classe: BIMBR.A.Porta
         Fatos:
           é.pertencente.a: "BR_Req_de_Porta"
           ids.seção.especificação: "especificação"
@@ -15697,7 +15697,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_POR_009
-        classe: BIMBR.Requisito.A.Porta
+        classe: BIMBR.A.Porta
         Fatos:
           é.pertencente.a: "BR_Req_de_Porta"
           ids.seção.especificação: "especificação"
@@ -15716,7 +15716,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_POR_010
-        classe: BIMBR.Requisito.A.Porta
+        classe: BIMBR.A.Porta
         Fatos:
           é.pertencente.a: "BR_Req_de_Porta"
           ids.seção.especificação: "especificação"
@@ -15736,7 +15736,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_POR_011
-        classe: BIMBR.Requisito.A.Porta
+        classe: BIMBR.A.Porta
         Fatos:
           é.pertencente.a: "BR_Req_de_Porta"
           ids.seção.especificação: "especificação"
@@ -15756,7 +15756,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_POR_012
-        classe: BIMBR.Requisito.A.Porta
+        classe: BIMBR.A.Porta
         Fatos:
           é.pertencente.a: "BR_Req_de_Porta"
           ids.seção.especificação: "especificação"
@@ -15775,7 +15775,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_POR_013
-        classe: BIMBR.Requisito.A.Porta
+        classe: BIMBR.A.Porta
         Fatos:
           é.pertencente.a: "BR_Req_de_Porta"
           ids.seção.especificação: "especificação"
@@ -15795,7 +15795,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_POR_014
-        classe: BIMBR.Requisito.A.Porta
+        classe: BIMBR.A.Porta
         Fatos:
           é.pertencente.a: "BR_Req_de_Porta"
           ids.seção.especificação: "especificação"
@@ -15814,7 +15814,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_POR_015
-        classe: BIMBR.Requisito.A.Porta
+        classe: BIMBR.A.Porta
         Fatos:
           é.pertencente.a: "BR_Req_de_Porta"
           ids.seção.especificação: "especificação"
@@ -15834,7 +15834,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_POR_016
-        classe: BIMBR.Requisito.A.Porta
+        classe: BIMBR.A.Porta
         Fatos:
           é.pertencente.a: "BR_Req_de_Porta"
           ids.seção.especificação: "especificação"
@@ -15854,7 +15854,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_POR_017
-        classe: BIMBR.Requisito.A.Porta
+        classe: BIMBR.A.Porta
         Fatos:
           é.pertencente.a: "BR_Req_de_Porta"
           ids.seção.especificação: "especificação"
@@ -15873,7 +15873,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_POR_018
-        classe: BIMBR.Requisito.A.Porta
+        classe: BIMBR.A.Porta
         Fatos:
           é.pertencente.a: "BR_Req_de_Porta"
           ids.seção.especificação: "especificação"
@@ -15893,7 +15893,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_POR_019
-        classe: BIMBR.Requisito.A.Porta
+        classe: BIMBR.A.Porta
         Fatos:
           é.pertencente.a: "BR_Req_de_Porta"
           ids.seção.especificação: "especificação"
@@ -15913,7 +15913,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_POR_020
-        classe: BIMBR.Requisito.A.Porta
+        classe: BIMBR.A.Porta
         Fatos:
           é.pertencente.a: "BR_Req_de_Porta"
           ids.seção.especificação: "especificação"
@@ -15932,7 +15932,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_POR_021
-        classe: BIMBR.Requisito.A.Porta
+        classe: BIMBR.A.Porta
         Fatos:
           é.pertencente.a: "BR_Req_de_Porta"
           ids.seção.especificação: "especificação"
@@ -15952,7 +15952,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_POR_022
-        classe: BIMBR.Requisito.A.Porta
+        classe: BIMBR.A.Porta
         Fatos:
           é.pertencente.a: "BR_Req_de_Porta"
           ids.seção.especificação: "especificação"
@@ -15972,7 +15972,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_POR_023
-        classe: BIMBR.Requisito.A.Porta
+        classe: BIMBR.A.Porta
         Fatos:
           é.pertencente.a: "BR_Req_de_Porta"
           ids.seção.especificação: "especificação"
@@ -15991,7 +15991,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_POR_024
-        classe: BIMBR.Requisito.A.Porta
+        classe: BIMBR.A.Porta
         Fatos:
           é.pertencente.a: "BR_Req_de_Porta"
           ids.seção.especificação: "especificação"
@@ -16011,7 +16011,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_POR_025
-        classe: BIMBR.Requisito.A.Porta
+        classe: BIMBR.A.Porta
         Fatos:
           é.pertencente.a: "BR_Req_de_Porta"
           ids.seção.especificação: "especificação"
@@ -16031,7 +16031,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_POR_026
-        classe: BIMBR.Requisito.A.Porta
+        classe: BIMBR.A.Porta
         Fatos:
           é.pertencente.a: "BR_Req_de_Porta"
           ids.seção.especificação: "especificação"
@@ -16050,7 +16050,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_POR_027
-        classe: BIMBR.Requisito.A.Porta
+        classe: BIMBR.A.Porta
         Fatos:
           é.pertencente.a: "BR_Req_de_Porta"
           ids.seção.especificação: "especificação"
@@ -16070,7 +16070,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_POR_028
-        classe: BIMBR.Requisito.A.Porta
+        classe: BIMBR.A.Porta
         Fatos:
           é.pertencente.a: "BR_Req_de_Porta"
           ids.seção.especificação: "especificação"
@@ -16090,7 +16090,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_POR_029
-        classe: BIMBR.Requisito.A.Porta
+        classe: BIMBR.A.Porta
         Fatos:
           é.pertencente.a: "BR_Req_de_Porta"
           ids.seção.especificação: "especificação"
@@ -16110,7 +16110,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_POR_030
-        classe: BIMBR.Requisito.A.Porta
+        classe: BIMBR.A.Porta
         Fatos:
           é.pertencente.a: "BR_Req_de_Porta"
           ids.seção.especificação: "especificação"
@@ -16130,7 +16130,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_POR_031
-        classe: BIMBR.Requisito.A.Porta
+        classe: BIMBR.A.Porta
         Fatos:
           é.pertencente.a: "BR_Req_de_Porta"
           ids.seção.especificação: "especificação"
@@ -16150,7 +16150,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_POR_032
-        classe: BIMBR.Requisito.A.Porta
+        classe: BIMBR.A.Porta
         Fatos:
           é.pertencente.a: "BR_Req_de_Porta"
           ids.seção.especificação: "especificação"
@@ -16170,7 +16170,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_POR_033
-        classe: BIMBR.Requisito.A.Porta
+        classe: BIMBR.A.Porta
         Fatos:
           é.pertencente.a: "BR_Req_de_Porta"
           ids.seção.especificação: "especificação"
@@ -16190,7 +16190,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_POR_034
-        classe: BIMBR.Requisito.A.Porta
+        classe: BIMBR.A.Porta
         Fatos:
           é.pertencente.a: "BR_Req_de_Porta"
           ids.seção.especificação: "especificação"
@@ -16210,7 +16210,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_POR_035
-        classe: BIMBR.Requisito.A.Porta
+        classe: BIMBR.A.Porta
         Fatos:
           é.pertencente.a: "BR_Req_de_Porta"
           ids.seção.especificação: "especificação"
@@ -16230,7 +16230,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_POR_036
-        classe: BIMBR.Requisito.A.Porta
+        classe: BIMBR.A.Porta
         Fatos:
           é.pertencente.a: "BR_Req_de_Porta"
           ids.seção.especificação: "especificação"
@@ -16250,7 +16250,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_POR_037
-        classe: BIMBR.Requisito.A.Porta
+        classe: BIMBR.A.Porta
         Fatos:
           é.pertencente.a: "BR_Req_de_Porta"
           ids.seção.especificação: "especificação"
@@ -16270,7 +16270,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_POR_038
-        classe: BIMBR.Requisito.A.Porta
+        classe: BIMBR.A.Porta
         Fatos:
           é.pertencente.a: "BR_Req_de_Porta"
           ids.seção.especificação: "especificação"
@@ -16290,7 +16290,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_POR_039
-        classe: BIMBR.Requisito.A.Porta
+        classe: BIMBR.A.Porta
         Fatos:
           é.pertencente.a: "BR_Req_de_Porta"
           ids.seção.especificação: "especificação"
@@ -16310,7 +16310,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_POR_040
-        classe: BIMBR.Requisito.A.Porta
+        classe: BIMBR.A.Porta
         Fatos:
           é.pertencente.a: "BR_Req_de_Porta"
           ids.seção.especificação: "especificação"
@@ -16330,7 +16330,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_POR_041
-        classe: BIMBR.Requisito.A.Porta
+        classe: BIMBR.A.Porta
         Fatos:
           é.pertencente.a: "BR_Req_de_Porta"
           ids.seção.especificação: "especificação"
@@ -16350,7 +16350,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_POR_042
-        classe: BIMBR.Requisito.A.Porta
+        classe: BIMBR.A.Porta
         Fatos:
           é.pertencente.a: "BR_Req_de_Porta"
           ids.seção.especificação: "especificação"
@@ -16369,7 +16369,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_POR_043
-        classe: BIMBR.Requisito.A.Porta
+        classe: BIMBR.A.Porta
         Fatos:
           é.pertencente.a: "BR_Req_de_Porta"
           ids.seção.especificação: "especificação"
@@ -16388,7 +16388,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_POR_044
-        classe: BIMBR.Requisito.A.Porta
+        classe: BIMBR.A.Porta
         Fatos:
           é.pertencente.a: "BR_Req_de_Porta"
           ids.seção.especificação: "especificação"
@@ -16407,7 +16407,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_POR_045
-        classe: BIMBR.Requisito.A.Porta
+        classe: BIMBR.A.Porta
         Fatos:
           é.pertencente.a: "BR_Req_de_Porta"
           ids.seção.especificação: "especificação"
@@ -16426,7 +16426,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_POR_046
-        classe: BIMBR.Requisito.A.Porta
+        classe: BIMBR.A.Porta
         Fatos:
           é.pertencente.a: "BR_Req_de_Porta"
           ids.seção.especificação: "especificação"
@@ -16445,7 +16445,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_POR_047
-        classe: BIMBR.Requisito.A.Porta
+        classe: BIMBR.A.Porta
         Fatos:
           é.pertencente.a: "BR_Req_de_Porta"
           ids.seção.especificação: "especificação"
@@ -16464,7 +16464,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_POR_048
-        classe: BIMBR.Requisito.A.Porta
+        classe: BIMBR.A.Porta
         Fatos:
           é.pertencente.a: "BR_Req_de_Porta"
           ids.seção.especificação: "especificação"
@@ -16483,7 +16483,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_POR_049
-        classe: BIMBR.Requisito.A.Porta
+        classe: BIMBR.A.Porta
         Fatos:
           é.pertencente.a: "BR_Req_de_Porta"
           ids.seção.especificação: "especificação"
@@ -16503,7 +16503,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_POR_050
-        classe: BIMBR.Requisito.A.Porta
+        classe: BIMBR.A.Porta
         Fatos:
           é.pertencente.a: "BR_Req_de_Porta"
           ids.seção.especificação: "especificação"
@@ -16523,7 +16523,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_POR_051
-        classe: BIMBR.Requisito.A.Porta
+        classe: BIMBR.A.Porta
         Fatos:
           é.pertencente.a: "BR_Req_de_Porta"
           ids.seção.especificação: "especificação"
@@ -16543,7 +16543,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_POR_052
-        classe: BIMBR.Requisito.A.Porta
+        classe: BIMBR.A.Porta
         Fatos:
           é.pertencente.a: "BR_Req_de_Porta"
           ids.seção.especificação: "especificação"
@@ -16563,7 +16563,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_POR_053
-        classe: BIMBR.Requisito.A.Porta
+        classe: BIMBR.A.Porta
         Fatos:
           é.pertencente.a: "BR_Req_de_Porta"
           ids.seção.especificação: "especificação"
@@ -16583,7 +16583,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_POR_054
-        classe: BIMBR.Requisito.A.Porta
+        classe: BIMBR.A.Porta
         Fatos:
           é.pertencente.a: "BR_Req_de_Porta"
           ids.seção.especificação: "especificação"
@@ -16603,7 +16603,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_POR_055
-        classe: BIMBR.Requisito.A.Porta
+        classe: BIMBR.A.Porta
         Fatos:
           é.pertencente.a: "BR_Req_de_Porta"
           ids.seção.especificação: "especificação"
@@ -16623,7 +16623,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_POR_056
-        classe: BIMBR.Requisito.A.Porta
+        classe: BIMBR.A.Porta
         Fatos:
           é.pertencente.a: "BR_Req_de_Porta"
           ids.seção.especificação: "especificação"
@@ -16643,7 +16643,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_POR_057
-        classe: BIMBR.Requisito.A.Porta
+        classe: BIMBR.A.Porta
         Fatos:
           é.pertencente.a: "BR_Req_de_Porta"
           ids.seção.especificação: "especificação"
@@ -16663,7 +16663,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_POR_058
-        classe: BIMBR.Requisito.A.Porta
+        classe: BIMBR.A.Porta
         Fatos:
           é.pertencente.a: "BR_Req_de_Porta"
           ids.seção.especificação: "especificação"
@@ -16683,7 +16683,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_POR_059
-        classe: BIMBR.Requisito.A.Porta
+        classe: BIMBR.A.Porta
         Fatos:
           é.pertencente.a: "BR_Req_de_Porta"
           ids.seção.especificação: "especificação"
@@ -16703,7 +16703,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_POR_060
-        classe: BIMBR.Requisito.A.Porta
+        classe: BIMBR.A.Porta
         Fatos:
           é.pertencente.a: "BR_Req_de_Porta"
           ids.seção.especificação: "especificação"
@@ -16723,7 +16723,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_POR_061
-        classe: BIMBR.Requisito.A.Porta
+        classe: BIMBR.A.Porta
         Fatos:
           é.pertencente.a: "BR_Req_de_Porta"
           ids.seção.especificação: "especificação"
@@ -16742,7 +16742,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_POR_062
-        classe: BIMBR.Requisito.A.Porta
+        classe: BIMBR.A.Porta
         Fatos:
           é.pertencente.a: "BR_Req_de_Porta"
           ids.seção.especificação: "especificação"
@@ -16761,7 +16761,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_POR_063
-        classe: BIMBR.Requisito.A.Porta
+        classe: BIMBR.A.Porta
         Fatos:
           é.pertencente.a: "BR_Req_de_Porta"
           ids.seção.especificação: "especificação"
@@ -16780,7 +16780,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_POR_064
-        classe: BIMBR.Requisito.A.Porta
+        classe: BIMBR.A.Porta
         Fatos:
           é.pertencente.a: "BR_Req_de_Porta"
           ids.seção.especificação: "especificação"
@@ -16799,7 +16799,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_POR_065
-        classe: BIMBR.Requisito.A.Porta
+        classe: BIMBR.A.Porta
         Fatos:
           é.pertencente.a: "BR_Req_de_Porta"
           ids.seção.especificação: "especificação"
@@ -16818,7 +16818,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_POR_066
-        classe: BIMBR.Requisito.A.Porta
+        classe: BIMBR.A.Porta
         Fatos:
           é.pertencente.a: "BR_Req_de_Porta"
           ids.seção.especificação: "especificação"
@@ -16837,7 +16837,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_POR_067
-        classe: BIMBR.Requisito.A.Porta
+        classe: BIMBR.A.Porta
         Fatos:
           é.pertencente.a: "BR_Req_de_Porta"
           ids.seção.especificação: "especificação"
@@ -16856,7 +16856,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_POR_068
-        classe: BIMBR.Requisito.A.Porta
+        classe: BIMBR.A.Porta
         Fatos:
           é.pertencente.a: "BR_Req_de_Porta"
           ids.seção.especificação: "especificação"
@@ -16875,7 +16875,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_POR_069
-        classe: BIMBR.Requisito.A.Porta
+        classe: BIMBR.A.Porta
         Fatos:
           é.pertencente.a: "BR_Req_de_Porta"
           ids.seção.especificação: "especificação"
@@ -16894,7 +16894,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_POR_070
-        classe: BIMBR.Requisito.A.Porta
+        classe: BIMBR.A.Porta
         Fatos:
           é.pertencente.a: "BR_Req_de_Porta"
           ids.seção.especificação: "especificação"
@@ -16913,7 +16913,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_POR_071
-        classe: BIMBR.Requisito.A.Porta
+        classe: BIMBR.A.Porta
         Fatos:
           é.pertencente.a: "BR_Req_de_Porta"
           ids.seção.especificação: "especificação"
@@ -16932,7 +16932,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_POR_072
-        classe: BIMBR.Requisito.A.Porta
+        classe: BIMBR.A.Porta
         Fatos:
           é.pertencente.a: "BR_Req_de_Porta"
           ids.seção.especificação: "especificação"
@@ -16951,7 +16951,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_POR_073
-        classe: BIMBR.Requisito.A.Porta
+        classe: BIMBR.A.Porta
         Fatos:
           é.pertencente.a: "BR_Req_de_Porta"
           ids.seção.especificação: "especificação"
@@ -16970,7 +16970,7 @@ Ontologia:
 
     - Indivíduo:
         nome: BR_Req_de_Rampa
-        classe: BIMBR.Especificação.Arquitetura
+        classe: BIMBR.Arquitetura
         Fatos:
           é.pertencente.a: "Req_Nacional"
           ids.descrição: "Conteiner de especificação das Rampas do projeto. Em Fase de desenvolvimento."
@@ -16983,7 +16983,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_RAM_001
-        classe: BIMBR.Requisito.A.Rampa
+        classe: BIMBR.A.Rampa
         Fatos:
           é.pertencente.a: "BR_Req_de_Rampa"
           ids.seção.especificação: "especificação"
@@ -17003,7 +17003,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_RAM_002
-        classe: BIMBR.Requisito.A.Rampa
+        classe: BIMBR.A.Rampa
         Fatos:
           é.pertencente.a: "BR_Req_de_Rampa"
           ids.seção.especificação: "especificação"
@@ -17023,7 +17023,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_RAM_003
-        classe: BIMBR.Requisito.A.Rampa
+        classe: BIMBR.A.Rampa
         Fatos:
           é.pertencente.a: "BR_Req_de_Rampa"
           ids.seção.especificação: "especificação"
@@ -17043,7 +17043,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_RAM_004
-        classe: BIMBR.Requisito.A.Rampa
+        classe: BIMBR.A.Rampa
         Fatos:
           é.pertencente.a: "BR_Req_de_Rampa"
           ids.seção.especificação: "especificação"
@@ -17063,7 +17063,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_RAM_005
-        classe: BIMBR.Requisito.A.Rampa
+        classe: BIMBR.A.Rampa
         Fatos:
           é.pertencente.a: "BR_Req_de_Rampa"
           ids.seção.especificação: "especificação"
@@ -17083,7 +17083,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_RAM_006
-        classe: BIMBR.Requisito.A.Rampa
+        classe: BIMBR.A.Rampa
         Fatos:
           é.pertencente.a: "BR_Req_de_Rampa"
           ids.seção.especificação: "especificação"
@@ -17103,7 +17103,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_RAM_007
-        classe: BIMBR.Requisito.A.Rampa
+        classe: BIMBR.A.Rampa
         Fatos:
           é.pertencente.a: "BR_Req_de_Rampa"
           ids.seção.especificação: "especificação"
@@ -17123,7 +17123,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_RAM_008
-        classe: BIMBR.Requisito.A.Rampa
+        classe: BIMBR.A.Rampa
         Fatos:
           é.pertencente.a: "BR_Req_de_Rampa"
           ids.seção.especificação: "especificação"
@@ -17143,7 +17143,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_RAM_009
-        classe: BIMBR.Requisito.A.Rampa
+        classe: BIMBR.A.Rampa
         Fatos:
           é.pertencente.a: "BR_Req_de_Rampa"
           ids.seção.especificação: "especificação"
@@ -17162,7 +17162,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_RAM_010
-        classe: BIMBR.Requisito.A.Rampa
+        classe: BIMBR.A.Rampa
         Fatos:
           é.pertencente.a: "BR_Req_de_Rampa"
           ids.seção.especificação: "especificação"
@@ -17182,7 +17182,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_RAM_011
-        classe: BIMBR.Requisito.A.Rampa
+        classe: BIMBR.A.Rampa
         Fatos:
           é.pertencente.a: "BR_Req_de_Rampa"
           ids.seção.especificação: "especificação"
@@ -17202,7 +17202,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_RAM_012
-        classe: BIMBR.Requisito.A.Rampa
+        classe: BIMBR.A.Rampa
         Fatos:
           é.pertencente.a: "BR_Req_de_Rampa"
           ids.seção.especificação: "especificação"
@@ -17221,7 +17221,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_RAM_013
-        classe: BIMBR.Requisito.A.Rampa
+        classe: BIMBR.A.Rampa
         Fatos:
           é.pertencente.a: "BR_Req_de_Rampa"
           ids.seção.especificação: "especificação"
@@ -17241,7 +17241,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_RAM_014
-        classe: BIMBR.Requisito.A.Rampa
+        classe: BIMBR.A.Rampa
         Fatos:
           é.pertencente.a: "BR_Req_de_Rampa"
           ids.seção.especificação: "especificação"
@@ -17260,7 +17260,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_RAM_015
-        classe: BIMBR.Requisito.A.Rampa
+        classe: BIMBR.A.Rampa
         Fatos:
           é.pertencente.a: "BR_Req_de_Rampa"
           ids.seção.especificação: "especificação"
@@ -17280,7 +17280,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_RAM_016
-        classe: BIMBR.Requisito.A.Rampa
+        classe: BIMBR.A.Rampa
         Fatos:
           é.pertencente.a: "BR_Req_de_Rampa"
           ids.seção.especificação: "especificação"
@@ -17300,7 +17300,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_RAM_017
-        classe: BIMBR.Requisito.A.Rampa
+        classe: BIMBR.A.Rampa
         Fatos:
           é.pertencente.a: "BR_Req_de_Rampa"
           ids.seção.especificação: "especificação"
@@ -17319,7 +17319,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_RAM_018
-        classe: BIMBR.Requisito.A.Rampa
+        classe: BIMBR.A.Rampa
         Fatos:
           é.pertencente.a: "BR_Req_de_Rampa"
           ids.seção.especificação: "especificação"
@@ -17339,7 +17339,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_RAM_019
-        classe: BIMBR.Requisito.A.Rampa
+        classe: BIMBR.A.Rampa
         Fatos:
           é.pertencente.a: "BR_Req_de_Rampa"
           ids.seção.especificação: "especificação"
@@ -17359,7 +17359,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_RAM_020
-        classe: BIMBR.Requisito.A.Rampa
+        classe: BIMBR.A.Rampa
         Fatos:
           é.pertencente.a: "BR_Req_de_Rampa"
           ids.seção.especificação: "especificação"
@@ -17378,7 +17378,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_RAM_021
-        classe: BIMBR.Requisito.A.Rampa
+        classe: BIMBR.A.Rampa
         Fatos:
           é.pertencente.a: "BR_Req_de_Rampa"
           ids.seção.especificação: "especificação"
@@ -17398,7 +17398,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_RAM_022
-        classe: BIMBR.Requisito.A.Rampa
+        classe: BIMBR.A.Rampa
         Fatos:
           é.pertencente.a: "BR_Req_de_Rampa"
           ids.seção.especificação: "especificação"
@@ -17418,7 +17418,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_RAM_023
-        classe: BIMBR.Requisito.A.Rampa
+        classe: BIMBR.A.Rampa
         Fatos:
           é.pertencente.a: "BR_Req_de_Rampa"
           ids.seção.especificação: "especificação"
@@ -17437,7 +17437,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_RAM_024
-        classe: BIMBR.Requisito.A.Rampa
+        classe: BIMBR.A.Rampa
         Fatos:
           é.pertencente.a: "BR_Req_de_Rampa"
           ids.seção.especificação: "especificação"
@@ -17457,7 +17457,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_RAM_025
-        classe: BIMBR.Requisito.A.Rampa
+        classe: BIMBR.A.Rampa
         Fatos:
           é.pertencente.a: "BR_Req_de_Rampa"
           ids.seção.especificação: "especificação"
@@ -17477,7 +17477,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_RAM_026
-        classe: BIMBR.Requisito.A.Rampa
+        classe: BIMBR.A.Rampa
         Fatos:
           é.pertencente.a: "BR_Req_de_Rampa"
           ids.seção.especificação: "especificação"
@@ -17496,7 +17496,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_RAM_027
-        classe: BIMBR.Requisito.A.Rampa
+        classe: BIMBR.A.Rampa
         Fatos:
           é.pertencente.a: "BR_Req_de_Rampa"
           ids.seção.especificação: "especificação"
@@ -17516,7 +17516,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_RAM_028
-        classe: BIMBR.Requisito.A.Rampa
+        classe: BIMBR.A.Rampa
         Fatos:
           é.pertencente.a: "BR_Req_de_Rampa"
           ids.seção.especificação: "especificação"
@@ -17536,7 +17536,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_RAM_029
-        classe: BIMBR.Requisito.A.Rampa
+        classe: BIMBR.A.Rampa
         Fatos:
           é.pertencente.a: "BR_Req_de_Rampa"
           ids.seção.especificação: "especificação"
@@ -17556,7 +17556,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_RAM_030
-        classe: BIMBR.Requisito.A.Rampa
+        classe: BIMBR.A.Rampa
         Fatos:
           é.pertencente.a: "BR_Req_de_Rampa"
           ids.seção.especificação: "especificação"
@@ -17576,7 +17576,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_RAM_031
-        classe: BIMBR.Requisito.A.Rampa
+        classe: BIMBR.A.Rampa
         Fatos:
           é.pertencente.a: "BR_Req_de_Rampa"
           ids.seção.especificação: "especificação"
@@ -17596,7 +17596,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_RAM_032
-        classe: BIMBR.Requisito.A.Rampa
+        classe: BIMBR.A.Rampa
         Fatos:
           é.pertencente.a: "BR_Req_de_Rampa"
           ids.seção.especificação: "especificação"
@@ -17616,7 +17616,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_RAM_033
-        classe: BIMBR.Requisito.A.Rampa
+        classe: BIMBR.A.Rampa
         Fatos:
           é.pertencente.a: "BR_Req_de_Rampa"
           ids.seção.especificação: "especificação"
@@ -17636,7 +17636,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_RAM_034
-        classe: BIMBR.Requisito.A.Rampa
+        classe: BIMBR.A.Rampa
         Fatos:
           é.pertencente.a: "BR_Req_de_Rampa"
           ids.seção.especificação: "especificação"
@@ -17656,7 +17656,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_RAM_035
-        classe: BIMBR.Requisito.A.Rampa
+        classe: BIMBR.A.Rampa
         Fatos:
           é.pertencente.a: "BR_Req_de_Rampa"
           ids.seção.especificação: "especificação"
@@ -17676,7 +17676,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_RAM_036
-        classe: BIMBR.Requisito.A.Rampa
+        classe: BIMBR.A.Rampa
         Fatos:
           é.pertencente.a: "BR_Req_de_Rampa"
           ids.seção.especificação: "especificação"
@@ -17696,7 +17696,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_RAM_037
-        classe: BIMBR.Requisito.A.Rampa
+        classe: BIMBR.A.Rampa
         Fatos:
           é.pertencente.a: "BR_Req_de_Rampa"
           ids.seção.especificação: "especificação"
@@ -17716,7 +17716,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_RAM_038
-        classe: BIMBR.Requisito.A.Rampa
+        classe: BIMBR.A.Rampa
         Fatos:
           é.pertencente.a: "BR_Req_de_Rampa"
           ids.seção.especificação: "especificação"
@@ -17736,7 +17736,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_RAM_039
-        classe: BIMBR.Requisito.A.Rampa
+        classe: BIMBR.A.Rampa
         Fatos:
           é.pertencente.a: "BR_Req_de_Rampa"
           ids.seção.especificação: "especificação"
@@ -17756,7 +17756,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_RAM_040
-        classe: BIMBR.Requisito.A.Rampa
+        classe: BIMBR.A.Rampa
         Fatos:
           é.pertencente.a: "BR_Req_de_Rampa"
           ids.seção.especificação: "especificação"
@@ -17776,7 +17776,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_RAM_041
-        classe: BIMBR.Requisito.A.Rampa
+        classe: BIMBR.A.Rampa
         Fatos:
           é.pertencente.a: "BR_Req_de_Rampa"
           ids.seção.especificação: "especificação"
@@ -17796,7 +17796,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_RAM_042
-        classe: BIMBR.Requisito.A.Rampa
+        classe: BIMBR.A.Rampa
         Fatos:
           é.pertencente.a: "BR_Req_de_Rampa"
           ids.seção.especificação: "especificação"
@@ -17815,7 +17815,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_RAM_043
-        classe: BIMBR.Requisito.A.Rampa
+        classe: BIMBR.A.Rampa
         Fatos:
           é.pertencente.a: "BR_Req_de_Rampa"
           ids.seção.especificação: "especificação"
@@ -17834,7 +17834,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_RAM_044
-        classe: BIMBR.Requisito.A.Rampa
+        classe: BIMBR.A.Rampa
         Fatos:
           é.pertencente.a: "BR_Req_de_Rampa"
           ids.seção.especificação: "especificação"
@@ -17853,7 +17853,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_RAM_045
-        classe: BIMBR.Requisito.A.Rampa
+        classe: BIMBR.A.Rampa
         Fatos:
           é.pertencente.a: "BR_Req_de_Rampa"
           ids.seção.especificação: "especificação"
@@ -17872,7 +17872,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_RAM_046
-        classe: BIMBR.Requisito.A.Rampa
+        classe: BIMBR.A.Rampa
         Fatos:
           é.pertencente.a: "BR_Req_de_Rampa"
           ids.seção.especificação: "especificação"
@@ -17891,7 +17891,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_RAM_047
-        classe: BIMBR.Requisito.A.Rampa
+        classe: BIMBR.A.Rampa
         Fatos:
           é.pertencente.a: "BR_Req_de_Rampa"
           ids.seção.especificação: "especificação"
@@ -17910,7 +17910,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_RAM_048
-        classe: BIMBR.Requisito.A.Rampa
+        classe: BIMBR.A.Rampa
         Fatos:
           é.pertencente.a: "BR_Req_de_Rampa"
           ids.seção.especificação: "especificação"
@@ -17929,7 +17929,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_RAM_049
-        classe: BIMBR.Requisito.A.Rampa
+        classe: BIMBR.A.Rampa
         Fatos:
           é.pertencente.a: "BR_Req_de_Rampa"
           ids.seção.especificação: "especificação"
@@ -17949,7 +17949,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_RAM_050
-        classe: BIMBR.Requisito.A.Rampa
+        classe: BIMBR.A.Rampa
         Fatos:
           é.pertencente.a: "BR_Req_de_Rampa"
           ids.seção.especificação: "especificação"
@@ -17969,7 +17969,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_RAM_051
-        classe: BIMBR.Requisito.A.Rampa
+        classe: BIMBR.A.Rampa
         Fatos:
           é.pertencente.a: "BR_Req_de_Rampa"
           ids.seção.especificação: "especificação"
@@ -17989,7 +17989,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_RAM_052
-        classe: BIMBR.Requisito.A.Rampa
+        classe: BIMBR.A.Rampa
         Fatos:
           é.pertencente.a: "BR_Req_de_Rampa"
           ids.seção.especificação: "especificação"
@@ -18009,7 +18009,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_RAM_053
-        classe: BIMBR.Requisito.A.Rampa
+        classe: BIMBR.A.Rampa
         Fatos:
           é.pertencente.a: "BR_Req_de_Rampa"
           ids.seção.especificação: "especificação"
@@ -18029,7 +18029,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_RAM_054
-        classe: BIMBR.Requisito.A.Rampa
+        classe: BIMBR.A.Rampa
         Fatos:
           é.pertencente.a: "BR_Req_de_Rampa"
           ids.seção.especificação: "especificação"
@@ -18049,7 +18049,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_RAM_055
-        classe: BIMBR.Requisito.A.Rampa
+        classe: BIMBR.A.Rampa
         Fatos:
           é.pertencente.a: "BR_Req_de_Rampa"
           ids.seção.especificação: "especificação"
@@ -18069,7 +18069,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_RAM_056
-        classe: BIMBR.Requisito.A.Rampa
+        classe: BIMBR.A.Rampa
         Fatos:
           é.pertencente.a: "BR_Req_de_Rampa"
           ids.seção.especificação: "especificação"
@@ -18089,7 +18089,7 @@ Ontologia:
 
     - Indivíduo:
         nome: BR_Req_de_Acabamento
-        classe: BIMBR.Especificação.Arquitetura
+        classe: BIMBR.Arquitetura
         Fatos:
           é.pertencente.a: "Req_Nacional"
           ids.descrição: "Conteiner de especificação dos Acabamentos do projeto. Em Fase de desenvolvimento."
@@ -18102,7 +18102,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ACA_001
-        classe: BIMBR.Requisito.A.Acabamento
+        classe: BIMBR.A.Acabamento
         Fatos:
           é.pertencente.a: "BR_Req_de_Acabamento"
           ids.seção.especificação: "especificação"
@@ -18122,7 +18122,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ACA_002
-        classe: BIMBR.Requisito.A.Acabamento
+        classe: BIMBR.A.Acabamento
         Fatos:
           é.pertencente.a: "BR_Req_de_Acabamento"
           ids.seção.especificação: "especificação"
@@ -18142,7 +18142,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ACA_003
-        classe: BIMBR.Requisito.A.Acabamento
+        classe: BIMBR.A.Acabamento
         Fatos:
           é.pertencente.a: "BR_Req_de_Acabamento"
           ids.seção.especificação: "especificação"
@@ -18162,7 +18162,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ACA_004
-        classe: BIMBR.Requisito.A.Acabamento
+        classe: BIMBR.A.Acabamento
         Fatos:
           é.pertencente.a: "BR_Req_de_Acabamento"
           ids.seção.especificação: "especificação"
@@ -18182,7 +18182,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ACA_005
-        classe: BIMBR.Requisito.A.Acabamento
+        classe: BIMBR.A.Acabamento
         Fatos:
           é.pertencente.a: "BR_Req_de_Acabamento"
           ids.seção.especificação: "especificação"
@@ -18202,7 +18202,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ACA_006
-        classe: BIMBR.Requisito.A.Acabamento
+        classe: BIMBR.A.Acabamento
         Fatos:
           é.pertencente.a: "BR_Req_de_Acabamento"
           ids.seção.especificação: "especificação"
@@ -18222,7 +18222,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ACA_007
-        classe: BIMBR.Requisito.A.Acabamento
+        classe: BIMBR.A.Acabamento
         Fatos:
           é.pertencente.a: "BR_Req_de_Acabamento"
           ids.seção.especificação: "especificação"
@@ -18242,7 +18242,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ACA_008
-        classe: BIMBR.Requisito.A.Acabamento
+        classe: BIMBR.A.Acabamento
         Fatos:
           é.pertencente.a: "BR_Req_de_Acabamento"
           ids.seção.especificação: "especificação"
@@ -18262,7 +18262,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ACA_009
-        classe: BIMBR.Requisito.A.Acabamento
+        classe: BIMBR.A.Acabamento
         Fatos:
           é.pertencente.a: "BR_Req_de_Acabamento"
           ids.seção.especificação: "especificação"
@@ -18281,7 +18281,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ACA_010
-        classe: BIMBR.Requisito.A.Acabamento
+        classe: BIMBR.A.Acabamento
         Fatos:
           é.pertencente.a: "BR_Req_de_Acabamento"
           ids.seção.especificação: "especificação"
@@ -18301,7 +18301,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ACA_011
-        classe: BIMBR.Requisito.A.Acabamento
+        classe: BIMBR.A.Acabamento
         Fatos:
           é.pertencente.a: "BR_Req_de_Acabamento"
           ids.seção.especificação: "especificação"
@@ -18321,7 +18321,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ACA_012
-        classe: BIMBR.Requisito.A.Acabamento
+        classe: BIMBR.A.Acabamento
         Fatos:
           é.pertencente.a: "BR_Req_de_Acabamento"
           ids.seção.especificação: "especificação"
@@ -18340,7 +18340,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ACA_013
-        classe: BIMBR.Requisito.A.Acabamento
+        classe: BIMBR.A.Acabamento
         Fatos:
           é.pertencente.a: "BR_Req_de_Acabamento"
           ids.seção.especificação: "especificação"
@@ -18360,7 +18360,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ACA_014
-        classe: BIMBR.Requisito.A.Acabamento
+        classe: BIMBR.A.Acabamento
         Fatos:
           é.pertencente.a: "BR_Req_de_Acabamento"
           ids.seção.especificação: "especificação"
@@ -18379,7 +18379,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ACA_015
-        classe: BIMBR.Requisito.A.Acabamento
+        classe: BIMBR.A.Acabamento
         Fatos:
           é.pertencente.a: "BR_Req_de_Acabamento"
           ids.seção.especificação: "especificação"
@@ -18399,7 +18399,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ACA_016
-        classe: BIMBR.Requisito.A.Acabamento
+        classe: BIMBR.A.Acabamento
         Fatos:
           é.pertencente.a: "BR_Req_de_Acabamento"
           ids.seção.especificação: "especificação"
@@ -18419,7 +18419,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ACA_017
-        classe: BIMBR.Requisito.A.Acabamento
+        classe: BIMBR.A.Acabamento
         Fatos:
           é.pertencente.a: "BR_Req_de_Acabamento"
           ids.seção.especificação: "especificação"
@@ -18438,7 +18438,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ACA_018
-        classe: BIMBR.Requisito.A.Acabamento
+        classe: BIMBR.A.Acabamento
         Fatos:
           é.pertencente.a: "BR_Req_de_Acabamento"
           ids.seção.especificação: "especificação"
@@ -18458,7 +18458,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ACA_019
-        classe: BIMBR.Requisito.A.Acabamento
+        classe: BIMBR.A.Acabamento
         Fatos:
           é.pertencente.a: "BR_Req_de_Acabamento"
           ids.seção.especificação: "especificação"
@@ -18478,7 +18478,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ACA_020
-        classe: BIMBR.Requisito.A.Acabamento
+        classe: BIMBR.A.Acabamento
         Fatos:
           é.pertencente.a: "BR_Req_de_Acabamento"
           ids.seção.especificação: "especificação"
@@ -18497,7 +18497,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ACA_021
-        classe: BIMBR.Requisito.A.Acabamento
+        classe: BIMBR.A.Acabamento
         Fatos:
           é.pertencente.a: "BR_Req_de_Acabamento"
           ids.seção.especificação: "especificação"
@@ -18517,7 +18517,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ACA_022
-        classe: BIMBR.Requisito.A.Acabamento
+        classe: BIMBR.A.Acabamento
         Fatos:
           é.pertencente.a: "BR_Req_de_Acabamento"
           ids.seção.especificação: "especificação"
@@ -18537,7 +18537,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ACA_023
-        classe: BIMBR.Requisito.A.Acabamento
+        classe: BIMBR.A.Acabamento
         Fatos:
           é.pertencente.a: "BR_Req_de_Acabamento"
           ids.seção.especificação: "especificação"
@@ -18556,7 +18556,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ACA_024
-        classe: BIMBR.Requisito.A.Acabamento
+        classe: BIMBR.A.Acabamento
         Fatos:
           é.pertencente.a: "BR_Req_de_Acabamento"
           ids.seção.especificação: "especificação"
@@ -18576,7 +18576,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ACA_025
-        classe: BIMBR.Requisito.A.Acabamento
+        classe: BIMBR.A.Acabamento
         Fatos:
           é.pertencente.a: "BR_Req_de_Acabamento"
           ids.seção.especificação: "especificação"
@@ -18596,7 +18596,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ACA_026
-        classe: BIMBR.Requisito.A.Acabamento
+        classe: BIMBR.A.Acabamento
         Fatos:
           é.pertencente.a: "BR_Req_de_Acabamento"
           ids.seção.especificação: "especificação"
@@ -18615,7 +18615,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ACA_027
-        classe: BIMBR.Requisito.A.Acabamento
+        classe: BIMBR.A.Acabamento
         Fatos:
           é.pertencente.a: "BR_Req_de_Acabamento"
           ids.seção.especificação: "especificação"
@@ -18635,7 +18635,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ACA_028
-        classe: BIMBR.Requisito.A.Acabamento
+        classe: BIMBR.A.Acabamento
         Fatos:
           é.pertencente.a: "BR_Req_de_Acabamento"
           ids.seção.especificação: "especificação"
@@ -18655,7 +18655,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ACA_029
-        classe: BIMBR.Requisito.A.Acabamento
+        classe: BIMBR.A.Acabamento
         Fatos:
           é.pertencente.a: "BR_Req_de_Acabamento"
           ids.seção.especificação: "especificação"
@@ -18675,7 +18675,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ACA_030
-        classe: BIMBR.Requisito.A.Acabamento
+        classe: BIMBR.A.Acabamento
         Fatos:
           é.pertencente.a: "BR_Req_de_Acabamento"
           ids.seção.especificação: "especificação"
@@ -18695,7 +18695,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ACA_031
-        classe: BIMBR.Requisito.A.Acabamento
+        classe: BIMBR.A.Acabamento
         Fatos:
           é.pertencente.a: "BR_Req_de_Acabamento"
           ids.seção.especificação: "especificação"
@@ -18715,7 +18715,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ACA_032
-        classe: BIMBR.Requisito.A.Acabamento
+        classe: BIMBR.A.Acabamento
         Fatos:
           é.pertencente.a: "BR_Req_de_Acabamento"
           ids.seção.especificação: "especificação"
@@ -18735,7 +18735,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ACA_033
-        classe: BIMBR.Requisito.A.Acabamento
+        classe: BIMBR.A.Acabamento
         Fatos:
           é.pertencente.a: "BR_Req_de_Acabamento"
           ids.seção.especificação: "especificação"
@@ -18755,7 +18755,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ACA_034
-        classe: BIMBR.Requisito.A.Acabamento
+        classe: BIMBR.A.Acabamento
         Fatos:
           é.pertencente.a: "BR_Req_de_Acabamento"
           ids.seção.especificação: "especificação"
@@ -18775,7 +18775,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ACA_035
-        classe: BIMBR.Requisito.A.Acabamento
+        classe: BIMBR.A.Acabamento
         Fatos:
           é.pertencente.a: "BR_Req_de_Acabamento"
           ids.seção.especificação: "especificação"
@@ -18795,7 +18795,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ACA_036
-        classe: BIMBR.Requisito.A.Acabamento
+        classe: BIMBR.A.Acabamento
         Fatos:
           é.pertencente.a: "BR_Req_de_Acabamento"
           ids.seção.especificação: "especificação"
@@ -18815,7 +18815,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ACA_037
-        classe: BIMBR.Requisito.A.Acabamento
+        classe: BIMBR.A.Acabamento
         Fatos:
           é.pertencente.a: "BR_Req_de_Acabamento"
           ids.seção.especificação: "especificação"
@@ -18835,7 +18835,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ACA_038
-        classe: BIMBR.Requisito.A.Acabamento
+        classe: BIMBR.A.Acabamento
         Fatos:
           é.pertencente.a: "BR_Req_de_Acabamento"
           ids.seção.especificação: "especificação"
@@ -18855,7 +18855,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ACA_039
-        classe: BIMBR.Requisito.A.Acabamento
+        classe: BIMBR.A.Acabamento
         Fatos:
           é.pertencente.a: "BR_Req_de_Acabamento"
           ids.seção.especificação: "especificação"
@@ -18875,7 +18875,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ACA_040
-        classe: BIMBR.Requisito.A.Acabamento
+        classe: BIMBR.A.Acabamento
         Fatos:
           é.pertencente.a: "BR_Req_de_Acabamento"
           ids.seção.especificação: "especificação"
@@ -18895,7 +18895,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ACA_041
-        classe: BIMBR.Requisito.A.Acabamento
+        classe: BIMBR.A.Acabamento
         Fatos:
           é.pertencente.a: "BR_Req_de_Acabamento"
           ids.seção.especificação: "especificação"
@@ -18915,7 +18915,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ACA_042
-        classe: BIMBR.Requisito.A.Acabamento
+        classe: BIMBR.A.Acabamento
         Fatos:
           é.pertencente.a: "BR_Req_de_Acabamento"
           ids.seção.especificação: "especificação"
@@ -18934,7 +18934,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ACA_043
-        classe: BIMBR.Requisito.A.Acabamento
+        classe: BIMBR.A.Acabamento
         Fatos:
           é.pertencente.a: "BR_Req_de_Acabamento"
           ids.seção.especificação: "especificação"
@@ -18953,7 +18953,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ACA_044
-        classe: BIMBR.Requisito.A.Acabamento
+        classe: BIMBR.A.Acabamento
         Fatos:
           é.pertencente.a: "BR_Req_de_Acabamento"
           ids.seção.especificação: "especificação"
@@ -18972,7 +18972,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ACA_045
-        classe: BIMBR.Requisito.A.Acabamento
+        classe: BIMBR.A.Acabamento
         Fatos:
           é.pertencente.a: "BR_Req_de_Acabamento"
           ids.seção.especificação: "especificação"
@@ -18991,7 +18991,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ACA_046
-        classe: BIMBR.Requisito.A.Acabamento
+        classe: BIMBR.A.Acabamento
         Fatos:
           é.pertencente.a: "BR_Req_de_Acabamento"
           ids.seção.especificação: "especificação"
@@ -19010,7 +19010,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ACA_047
-        classe: BIMBR.Requisito.A.Acabamento
+        classe: BIMBR.A.Acabamento
         Fatos:
           é.pertencente.a: "BR_Req_de_Acabamento"
           ids.seção.especificação: "especificação"
@@ -19029,7 +19029,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ACA_048
-        classe: BIMBR.Requisito.A.Acabamento
+        classe: BIMBR.A.Acabamento
         Fatos:
           é.pertencente.a: "BR_Req_de_Acabamento"
           ids.seção.especificação: "especificação"
@@ -19049,7 +19049,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ACA_049
-        classe: BIMBR.Requisito.A.Acabamento
+        classe: BIMBR.A.Acabamento
         Fatos:
           é.pertencente.a: "BR_Req_de_Acabamento"
           ids.seção.especificação: "especificação"
@@ -19069,7 +19069,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ACA_050
-        classe: BIMBR.Requisito.A.Acabamento
+        classe: BIMBR.A.Acabamento
         Fatos:
           é.pertencente.a: "BR_Req_de_Acabamento"
           ids.seção.especificação: "especificação"
@@ -19089,7 +19089,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ACA_051
-        classe: BIMBR.Requisito.A.Acabamento
+        classe: BIMBR.A.Acabamento
         Fatos:
           é.pertencente.a: "BR_Req_de_Acabamento"
           ids.seção.especificação: "especificação"
@@ -19109,7 +19109,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ACA_052
-        classe: BIMBR.Requisito.A.Acabamento
+        classe: BIMBR.A.Acabamento
         Fatos:
           é.pertencente.a: "BR_Req_de_Acabamento"
           ids.seção.especificação: "especificação"
@@ -19128,7 +19128,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ACA_053
-        classe: BIMBR.Requisito.A.Acabamento
+        classe: BIMBR.A.Acabamento
         Fatos:
           é.pertencente.a: "BR_Req_de_Acabamento"
           ids.seção.especificação: "especificação"
@@ -19147,7 +19147,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ACA_054
-        classe: BIMBR.Requisito.A.Acabamento
+        classe: BIMBR.A.Acabamento
         Fatos:
           é.pertencente.a: "BR_Req_de_Acabamento"
           ids.seção.especificação: "especificação"
@@ -19166,7 +19166,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ACA_055
-        classe: BIMBR.Requisito.A.Acabamento
+        classe: BIMBR.A.Acabamento
         Fatos:
           é.pertencente.a: "BR_Req_de_Acabamento"
           ids.seção.especificação: "especificação"
@@ -19185,7 +19185,7 @@ Ontologia:
 
     - Indivíduo:
         nome: BR_Req_de_AcabPiso
-        classe: BIMBR.Especificação.Arquitetura
+        classe: BIMBR.Arquitetura
         Fatos:
           é.pertencente.a: "Req_Nacional"
           ids.descrição: "Conteiner de especificação dos Acabamentos de Pisos do projeto. Em Fase de desenvolvimento."
@@ -19198,7 +19198,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ACP_001
-        classe: BIMBR.Requisito.A.Acabamento.de.Piso
+        classe: BIMBR.A.Acabamento.de.Piso
         Fatos:
           é.pertencente.a: "BR_Req_de_AcabPiso"
           ids.seção.especificação: "especificação"
@@ -19218,7 +19218,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ACP_002
-        classe: BIMBR.Requisito.A.Acabamento.de.Piso
+        classe: BIMBR.A.Acabamento.de.Piso
         Fatos:
           é.pertencente.a: "BR_Req_de_AcabPiso"
           ids.seção.especificação: "especificação"
@@ -19238,7 +19238,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ACP_003
-        classe: BIMBR.Requisito.A.Acabamento.de.Piso
+        classe: BIMBR.A.Acabamento.de.Piso
         Fatos:
           é.pertencente.a: "BR_Req_de_AcabPiso"
           ids.seção.especificação: "especificação"
@@ -19258,7 +19258,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ACP_004
-        classe: BIMBR.Requisito.A.Acabamento.de.Piso
+        classe: BIMBR.A.Acabamento.de.Piso
         Fatos:
           é.pertencente.a: "BR_Req_de_AcabPiso"
           ids.seção.especificação: "especificação"
@@ -19278,7 +19278,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ACP_005
-        classe: BIMBR.Requisito.A.Acabamento.de.Piso
+        classe: BIMBR.A.Acabamento.de.Piso
         Fatos:
           é.pertencente.a: "BR_Req_de_AcabPiso"
           ids.seção.especificação: "especificação"
@@ -19298,7 +19298,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ACP_006
-        classe: BIMBR.Requisito.A.Acabamento.de.Piso
+        classe: BIMBR.A.Acabamento.de.Piso
         Fatos:
           é.pertencente.a: "BR_Req_de_AcabPiso"
           ids.seção.especificação: "especificação"
@@ -19318,7 +19318,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ACP_007
-        classe: BIMBR.Requisito.A.Acabamento.de.Piso
+        classe: BIMBR.A.Acabamento.de.Piso
         Fatos:
           é.pertencente.a: "BR_Req_de_AcabPiso"
           ids.seção.especificação: "especificação"
@@ -19338,7 +19338,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ACP_008
-        classe: BIMBR.Requisito.A.Acabamento.de.Piso
+        classe: BIMBR.A.Acabamento.de.Piso
         Fatos:
           é.pertencente.a: "BR_Req_de_AcabPiso"
           ids.seção.especificação: "especificação"
@@ -19358,7 +19358,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ACP_009
-        classe: BIMBR.Requisito.A.Acabamento.de.Piso
+        classe: BIMBR.A.Acabamento.de.Piso
         Fatos:
           é.pertencente.a: "BR_Req_de_AcabPiso"
           ids.seção.especificação: "especificação"
@@ -19377,7 +19377,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ACP_010
-        classe: BIMBR.Requisito.A.Acabamento.de.Piso
+        classe: BIMBR.A.Acabamento.de.Piso
         Fatos:
           é.pertencente.a: "BR_Req_de_AcabPiso"
           ids.seção.especificação: "especificação"
@@ -19397,7 +19397,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ACP_011
-        classe: BIMBR.Requisito.A.Acabamento.de.Piso
+        classe: BIMBR.A.Acabamento.de.Piso
         Fatos:
           é.pertencente.a: "BR_Req_de_AcabPiso"
           ids.seção.especificação: "especificação"
@@ -19417,7 +19417,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ACP_012
-        classe: BIMBR.Requisito.A.Acabamento.de.Piso
+        classe: BIMBR.A.Acabamento.de.Piso
         Fatos:
           é.pertencente.a: "BR_Req_de_AcabPiso"
           ids.seção.especificação: "especificação"
@@ -19436,7 +19436,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ACP_013
-        classe: BIMBR.Requisito.A.Acabamento.de.Piso
+        classe: BIMBR.A.Acabamento.de.Piso
         Fatos:
           é.pertencente.a: "BR_Req_de_AcabPiso"
           ids.seção.especificação: "especificação"
@@ -19456,7 +19456,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ACP_014
-        classe: BIMBR.Requisito.A.Acabamento.de.Piso
+        classe: BIMBR.A.Acabamento.de.Piso
         Fatos:
           é.pertencente.a: "BR_Req_de_AcabPiso"
           ids.seção.especificação: "especificação"
@@ -19475,7 +19475,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ACP_015
-        classe: BIMBR.Requisito.A.Acabamento.de.Piso
+        classe: BIMBR.A.Acabamento.de.Piso
         Fatos:
           é.pertencente.a: "BR_Req_de_AcabPiso"
           ids.seção.especificação: "especificação"
@@ -19495,7 +19495,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ACP_016
-        classe: BIMBR.Requisito.A.Acabamento.de.Piso
+        classe: BIMBR.A.Acabamento.de.Piso
         Fatos:
           é.pertencente.a: "BR_Req_de_AcabPiso"
           ids.seção.especificação: "especificação"
@@ -19515,7 +19515,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ACP_017
-        classe: BIMBR.Requisito.A.Acabamento.de.Piso
+        classe: BIMBR.A.Acabamento.de.Piso
         Fatos:
           é.pertencente.a: "BR_Req_de_AcabPiso"
           ids.seção.especificação: "especificação"
@@ -19534,7 +19534,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ACP_018
-        classe: BIMBR.Requisito.A.Acabamento.de.Piso
+        classe: BIMBR.A.Acabamento.de.Piso
         Fatos:
           é.pertencente.a: "BR_Req_de_AcabPiso"
           ids.seção.especificação: "especificação"
@@ -19554,7 +19554,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ACP_019
-        classe: BIMBR.Requisito.A.Acabamento.de.Piso
+        classe: BIMBR.A.Acabamento.de.Piso
         Fatos:
           é.pertencente.a: "BR_Req_de_AcabPiso"
           ids.seção.especificação: "especificação"
@@ -19574,7 +19574,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ACP_020
-        classe: BIMBR.Requisito.A.Acabamento.de.Piso
+        classe: BIMBR.A.Acabamento.de.Piso
         Fatos:
           é.pertencente.a: "BR_Req_de_AcabPiso"
           ids.seção.especificação: "especificação"
@@ -19593,7 +19593,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ACP_021
-        classe: BIMBR.Requisito.A.Acabamento.de.Piso
+        classe: BIMBR.A.Acabamento.de.Piso
         Fatos:
           é.pertencente.a: "BR_Req_de_AcabPiso"
           ids.seção.especificação: "especificação"
@@ -19613,7 +19613,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ACP_022
-        classe: BIMBR.Requisito.A.Acabamento.de.Piso
+        classe: BIMBR.A.Acabamento.de.Piso
         Fatos:
           é.pertencente.a: "BR_Req_de_AcabPiso"
           ids.seção.especificação: "especificação"
@@ -19633,7 +19633,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ACP_023
-        classe: BIMBR.Requisito.A.Acabamento.de.Piso
+        classe: BIMBR.A.Acabamento.de.Piso
         Fatos:
           é.pertencente.a: "BR_Req_de_AcabPiso"
           ids.seção.especificação: "especificação"
@@ -19652,7 +19652,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ACP_024
-        classe: BIMBR.Requisito.A.Acabamento.de.Piso
+        classe: BIMBR.A.Acabamento.de.Piso
         Fatos:
           é.pertencente.a: "BR_Req_de_AcabPiso"
           ids.seção.especificação: "especificação"
@@ -19672,7 +19672,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ACP_025
-        classe: BIMBR.Requisito.A.Acabamento.de.Piso
+        classe: BIMBR.A.Acabamento.de.Piso
         Fatos:
           é.pertencente.a: "BR_Req_de_AcabPiso"
           ids.seção.especificação: "especificação"
@@ -19692,7 +19692,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ACP_026
-        classe: BIMBR.Requisito.A.Acabamento.de.Piso
+        classe: BIMBR.A.Acabamento.de.Piso
         Fatos:
           é.pertencente.a: "BR_Req_de_AcabPiso"
           ids.seção.especificação: "especificação"
@@ -19711,7 +19711,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ACP_027
-        classe: BIMBR.Requisito.A.Acabamento.de.Piso
+        classe: BIMBR.A.Acabamento.de.Piso
         Fatos:
           é.pertencente.a: "BR_Req_de_AcabPiso"
           ids.seção.especificação: "especificação"
@@ -19731,7 +19731,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ACP_028
-        classe: BIMBR.Requisito.A.Acabamento.de.Piso
+        classe: BIMBR.A.Acabamento.de.Piso
         Fatos:
           é.pertencente.a: "BR_Req_de_AcabPiso"
           ids.seção.especificação: "especificação"
@@ -19751,7 +19751,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ACP_029
-        classe: BIMBR.Requisito.A.Acabamento.de.Piso
+        classe: BIMBR.A.Acabamento.de.Piso
         Fatos:
           é.pertencente.a: "BR_Req_de_AcabPiso"
           ids.seção.especificação: "especificação"
@@ -19771,7 +19771,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ACP_030
-        classe: BIMBR.Requisito.A.Acabamento.de.Piso
+        classe: BIMBR.A.Acabamento.de.Piso
         Fatos:
           é.pertencente.a: "BR_Req_de_AcabPiso"
           ids.seção.especificação: "especificação"
@@ -19791,7 +19791,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ACP_031
-        classe: BIMBR.Requisito.A.Acabamento.de.Piso
+        classe: BIMBR.A.Acabamento.de.Piso
         Fatos:
           é.pertencente.a: "BR_Req_de_AcabPiso"
           ids.seção.especificação: "especificação"
@@ -19811,7 +19811,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ACP_032
-        classe: BIMBR.Requisito.A.Acabamento.de.Piso
+        classe: BIMBR.A.Acabamento.de.Piso
         Fatos:
           é.pertencente.a: "BR_Req_de_AcabPiso"
           ids.seção.especificação: "especificação"
@@ -19831,7 +19831,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ACP_033
-        classe: BIMBR.Requisito.A.Acabamento.de.Piso
+        classe: BIMBR.A.Acabamento.de.Piso
         Fatos:
           é.pertencente.a: "BR_Req_de_AcabPiso"
           ids.seção.especificação: "especificação"
@@ -19851,7 +19851,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ACP_034
-        classe: BIMBR.Requisito.A.Acabamento.de.Piso
+        classe: BIMBR.A.Acabamento.de.Piso
         Fatos:
           é.pertencente.a: "BR_Req_de_AcabPiso"
           ids.seção.especificação: "especificação"
@@ -19871,7 +19871,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ACP_035
-        classe: BIMBR.Requisito.A.Acabamento.de.Piso
+        classe: BIMBR.A.Acabamento.de.Piso
         Fatos:
           é.pertencente.a: "BR_Req_de_AcabPiso"
           ids.seção.especificação: "especificação"
@@ -19891,7 +19891,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ACP_036
-        classe: BIMBR.Requisito.A.Acabamento.de.Piso
+        classe: BIMBR.A.Acabamento.de.Piso
         Fatos:
           é.pertencente.a: "BR_Req_de_AcabPiso"
           ids.seção.especificação: "especificação"
@@ -19911,7 +19911,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ACP_037
-        classe: BIMBR.Requisito.A.Acabamento.de.Piso
+        classe: BIMBR.A.Acabamento.de.Piso
         Fatos:
           é.pertencente.a: "BR_Req_de_AcabPiso"
           ids.seção.especificação: "especificação"
@@ -19931,7 +19931,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ACP_038
-        classe: BIMBR.Requisito.A.Acabamento.de.Piso
+        classe: BIMBR.A.Acabamento.de.Piso
         Fatos:
           é.pertencente.a: "BR_Req_de_AcabPiso"
           ids.seção.especificação: "especificação"
@@ -19951,7 +19951,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ACP_039
-        classe: BIMBR.Requisito.A.Acabamento.de.Piso
+        classe: BIMBR.A.Acabamento.de.Piso
         Fatos:
           é.pertencente.a: "BR_Req_de_AcabPiso"
           ids.seção.especificação: "especificação"
@@ -19971,7 +19971,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ACP_040
-        classe: BIMBR.Requisito.A.Acabamento.de.Piso
+        classe: BIMBR.A.Acabamento.de.Piso
         Fatos:
           é.pertencente.a: "BR_Req_de_AcabPiso"
           ids.seção.especificação: "especificação"
@@ -19991,7 +19991,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ACP_041
-        classe: BIMBR.Requisito.A.Acabamento.de.Piso
+        classe: BIMBR.A.Acabamento.de.Piso
         Fatos:
           é.pertencente.a: "BR_Req_de_AcabPiso"
           ids.seção.especificação: "especificação"
@@ -20011,7 +20011,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ACP_042
-        classe: BIMBR.Requisito.A.Acabamento.de.Piso
+        classe: BIMBR.A.Acabamento.de.Piso
         Fatos:
           é.pertencente.a: "BR_Req_de_AcabPiso"
           ids.seção.especificação: "especificação"
@@ -20030,7 +20030,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ACP_043
-        classe: BIMBR.Requisito.A.Acabamento.de.Piso
+        classe: BIMBR.A.Acabamento.de.Piso
         Fatos:
           é.pertencente.a: "BR_Req_de_AcabPiso"
           ids.seção.especificação: "especificação"
@@ -20049,7 +20049,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ACP_044
-        classe: BIMBR.Requisito.A.Acabamento.de.Piso
+        classe: BIMBR.A.Acabamento.de.Piso
         Fatos:
           é.pertencente.a: "BR_Req_de_AcabPiso"
           ids.seção.especificação: "especificação"
@@ -20068,7 +20068,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ACP_045
-        classe: BIMBR.Requisito.A.Acabamento.de.Piso
+        classe: BIMBR.A.Acabamento.de.Piso
         Fatos:
           é.pertencente.a: "BR_Req_de_AcabPiso"
           ids.seção.especificação: "especificação"
@@ -20087,7 +20087,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ACP_046
-        classe: BIMBR.Requisito.A.Acabamento.de.Piso
+        classe: BIMBR.A.Acabamento.de.Piso
         Fatos:
           é.pertencente.a: "BR_Req_de_AcabPiso"
           ids.seção.especificação: "especificação"
@@ -20106,7 +20106,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ACP_047
-        classe: BIMBR.Requisito.A.Acabamento.de.Piso
+        classe: BIMBR.A.Acabamento.de.Piso
         Fatos:
           é.pertencente.a: "BR_Req_de_AcabPiso"
           ids.seção.especificação: "especificação"
@@ -20125,7 +20125,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ACP_048
-        classe: BIMBR.Requisito.A.Acabamento.de.Piso
+        classe: BIMBR.A.Acabamento.de.Piso
         Fatos:
           é.pertencente.a: "BR_Req_de_AcabPiso"
           ids.seção.especificação: "especificação"
@@ -20145,7 +20145,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ACP_049
-        classe: BIMBR.Requisito.A.Acabamento.de.Piso
+        classe: BIMBR.A.Acabamento.de.Piso
         Fatos:
           é.pertencente.a: "BR_Req_de_AcabPiso"
           ids.seção.especificação: "especificação"
@@ -20165,7 +20165,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ACP_050
-        classe: BIMBR.Requisito.A.Acabamento.de.Piso
+        classe: BIMBR.A.Acabamento.de.Piso
         Fatos:
           é.pertencente.a: "BR_Req_de_AcabPiso"
           ids.seção.especificação: "especificação"
@@ -20185,7 +20185,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ACP_051
-        classe: BIMBR.Requisito.A.Acabamento.de.Piso
+        classe: BIMBR.A.Acabamento.de.Piso
         Fatos:
           é.pertencente.a: "BR_Req_de_AcabPiso"
           ids.seção.especificação: "especificação"
@@ -20205,7 +20205,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ACP_052
-        classe: BIMBR.Requisito.A.Acabamento.de.Piso
+        classe: BIMBR.A.Acabamento.de.Piso
         Fatos:
           é.pertencente.a: "BR_Req_de_AcabPiso"
           ids.seção.especificação: "especificação"
@@ -20224,7 +20224,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ACP_053
-        classe: BIMBR.Requisito.A.Acabamento.de.Piso
+        classe: BIMBR.A.Acabamento.de.Piso
         Fatos:
           é.pertencente.a: "BR_Req_de_AcabPiso"
           ids.seção.especificação: "especificação"
@@ -20243,7 +20243,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ACP_054
-        classe: BIMBR.Requisito.A.Acabamento.de.Piso
+        classe: BIMBR.A.Acabamento.de.Piso
         Fatos:
           é.pertencente.a: "BR_Req_de_AcabPiso"
           ids.seção.especificação: "especificação"
@@ -20262,7 +20262,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ACP_055
-        classe: BIMBR.Requisito.A.Acabamento.de.Piso
+        classe: BIMBR.A.Acabamento.de.Piso
         Fatos:
           é.pertencente.a: "BR_Req_de_AcabPiso"
           ids.seção.especificação: "especificação"
@@ -20281,7 +20281,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ACP_056
-        classe: BIMBR.Requisito.A.Acabamento.de.Piso
+        classe: BIMBR.A.Acabamento.de.Piso
         Fatos:
           é.pertencente.a: "BR_Req_de_AcabPiso"
           ids.seção.especificação: "especificação"
@@ -20300,7 +20300,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ACP_057
-        classe: BIMBR.Requisito.A.Acabamento.de.Piso
+        classe: BIMBR.A.Acabamento.de.Piso
         Fatos:
           é.pertencente.a: "BR_Req_de_AcabPiso"
           ids.seção.especificação: "especificação"
@@ -20319,7 +20319,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ACP_058
-        classe: BIMBR.Requisito.A.Acabamento.de.Piso
+        classe: BIMBR.A.Acabamento.de.Piso
         Fatos:
           é.pertencente.a: "BR_Req_de_AcabPiso"
           ids.seção.especificação: "especificação"
@@ -20338,7 +20338,7 @@ Ontologia:
 
     - Indivíduo:
         nome: BR_Req_de_Armadura
-        classe: BIMBR.Especificação.Estrutura
+        classe: BIMBR.Estrutura
         Fatos:
           é.pertencente.a: "Req_Nacional"
           ids.descrição: "Conteiner de especificação das Armaduras estruturais do projeto. Em Fase de desenvolvimento."
@@ -20351,7 +20351,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ARM_001
-        classe: BIMBR.Requisito.E.Armadura
+        classe: BIMBR.E.Armadura
         Fatos:
           é.pertencente.a: "BR_Req_de_Armadura"
           ids.seção.especificação: "especificação"
@@ -20371,7 +20371,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ARM_002
-        classe: BIMBR.Requisito.E.Armadura
+        classe: BIMBR.E.Armadura
         Fatos:
           é.pertencente.a: "BR_Req_de_Armadura"
           ids.seção.especificação: "especificação"
@@ -20391,7 +20391,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ARM_003
-        classe: BIMBR.Requisito.E.Armadura
+        classe: BIMBR.E.Armadura
         Fatos:
           é.pertencente.a: "BR_Req_de_Armadura"
           ids.seção.especificação: "especificação"
@@ -20411,7 +20411,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ARM_004
-        classe: BIMBR.Requisito.E.Armadura
+        classe: BIMBR.E.Armadura
         Fatos:
           é.pertencente.a: "BR_Req_de_Armadura"
           ids.seção.especificação: "especificação"
@@ -20431,7 +20431,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ARM_005
-        classe: BIMBR.Requisito.E.Armadura
+        classe: BIMBR.E.Armadura
         Fatos:
           é.pertencente.a: "BR_Req_de_Armadura"
           ids.seção.especificação: "especificação"
@@ -20451,7 +20451,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ARM_006
-        classe: BIMBR.Requisito.E.Armadura
+        classe: BIMBR.E.Armadura
         Fatos:
           é.pertencente.a: "BR_Req_de_Armadura"
           ids.seção.especificação: "especificação"
@@ -20471,7 +20471,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ARM_007
-        classe: BIMBR.Requisito.E.Armadura
+        classe: BIMBR.E.Armadura
         Fatos:
           é.pertencente.a: "BR_Req_de_Armadura"
           ids.seção.especificação: "especificação"
@@ -20491,7 +20491,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ARM_008
-        classe: BIMBR.Requisito.E.Armadura
+        classe: BIMBR.E.Armadura
         Fatos:
           é.pertencente.a: "BR_Req_de_Armadura"
           ids.seção.especificação: "especificação"
@@ -20511,7 +20511,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ARM_009
-        classe: BIMBR.Requisito.E.Armadura
+        classe: BIMBR.E.Armadura
         Fatos:
           é.pertencente.a: "BR_Req_de_Armadura"
           ids.seção.especificação: "especificação"
@@ -20530,7 +20530,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ARM_010
-        classe: BIMBR.Requisito.E.Armadura
+        classe: BIMBR.E.Armadura
         Fatos:
           é.pertencente.a: "BR_Req_de_Armadura"
           ids.seção.especificação: "especificação"
@@ -20550,7 +20550,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ARM_011
-        classe: BIMBR.Requisito.E.Armadura
+        classe: BIMBR.E.Armadura
         Fatos:
           é.pertencente.a: "BR_Req_de_Armadura"
           ids.seção.especificação: "especificação"
@@ -20570,7 +20570,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ARM_012
-        classe: BIMBR.Requisito.E.Armadura
+        classe: BIMBR.E.Armadura
         Fatos:
           é.pertencente.a: "BR_Req_de_Armadura"
           ids.seção.especificação: "especificação"
@@ -20589,7 +20589,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ARM_013
-        classe: BIMBR.Requisito.E.Armadura
+        classe: BIMBR.E.Armadura
         Fatos:
           é.pertencente.a: "BR_Req_de_Armadura"
           ids.seção.especificação: "especificação"
@@ -20609,7 +20609,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ARM_014
-        classe: BIMBR.Requisito.E.Armadura
+        classe: BIMBR.E.Armadura
         Fatos:
           é.pertencente.a: "BR_Req_de_Armadura"
           ids.seção.especificação: "especificação"
@@ -20628,7 +20628,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ARM_015
-        classe: BIMBR.Requisito.E.Armadura
+        classe: BIMBR.E.Armadura
         Fatos:
           é.pertencente.a: "BR_Req_de_Armadura"
           ids.seção.especificação: "especificação"
@@ -20648,7 +20648,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ARM_016
-        classe: BIMBR.Requisito.E.Armadura
+        classe: BIMBR.E.Armadura
         Fatos:
           é.pertencente.a: "BR_Req_de_Armadura"
           ids.seção.especificação: "especificação"
@@ -20668,7 +20668,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ARM_017
-        classe: BIMBR.Requisito.E.Armadura
+        classe: BIMBR.E.Armadura
         Fatos:
           é.pertencente.a: "BR_Req_de_Armadura"
           ids.seção.especificação: "especificação"
@@ -20687,7 +20687,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ARM_018
-        classe: BIMBR.Requisito.E.Armadura
+        classe: BIMBR.E.Armadura
         Fatos:
           é.pertencente.a: "BR_Req_de_Armadura"
           ids.seção.especificação: "especificação"
@@ -20707,7 +20707,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ARM_019
-        classe: BIMBR.Requisito.E.Armadura
+        classe: BIMBR.E.Armadura
         Fatos:
           é.pertencente.a: "BR_Req_de_Armadura"
           ids.seção.especificação: "especificação"
@@ -20727,7 +20727,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ARM_020
-        classe: BIMBR.Requisito.E.Armadura
+        classe: BIMBR.E.Armadura
         Fatos:
           é.pertencente.a: "BR_Req_de_Armadura"
           ids.seção.especificação: "especificação"
@@ -20747,7 +20747,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ARM_021
-        classe: BIMBR.Requisito.E.Armadura
+        classe: BIMBR.E.Armadura
         Fatos:
           é.pertencente.a: "BR_Req_de_Armadura"
           ids.seção.especificação: "especificação"
@@ -20766,7 +20766,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ARM_022
-        classe: BIMBR.Requisito.E.Armadura
+        classe: BIMBR.E.Armadura
         Fatos:
           é.pertencente.a: "BR_Req_de_Armadura"
           ids.seção.especificação: "especificação"
@@ -20786,7 +20786,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ARM_023
-        classe: BIMBR.Requisito.E.Armadura
+        classe: BIMBR.E.Armadura
         Fatos:
           é.pertencente.a: "BR_Req_de_Armadura"
           ids.seção.especificação: "especificação"
@@ -20806,7 +20806,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ARM_024
-        classe: BIMBR.Requisito.E.Armadura
+        classe: BIMBR.E.Armadura
         Fatos:
           é.pertencente.a: "BR_Req_de_Armadura"
           ids.seção.especificação: "especificação"
@@ -20826,7 +20826,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ARM_025
-        classe: BIMBR.Requisito.E.Armadura
+        classe: BIMBR.E.Armadura
         Fatos:
           é.pertencente.a: "BR_Req_de_Armadura"
           ids.seção.especificação: "especificação"
@@ -20845,7 +20845,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ARM_026
-        classe: BIMBR.Requisito.E.Armadura
+        classe: BIMBR.E.Armadura
         Fatos:
           é.pertencente.a: "BR_Req_de_Armadura"
           ids.seção.especificação: "especificação"
@@ -20865,7 +20865,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ARM_027
-        classe: BIMBR.Requisito.E.Armadura
+        classe: BIMBR.E.Armadura
         Fatos:
           é.pertencente.a: "BR_Req_de_Armadura"
           ids.seção.especificação: "especificação"
@@ -20885,7 +20885,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ARM_028
-        classe: BIMBR.Requisito.E.Armadura
+        classe: BIMBR.E.Armadura
         Fatos:
           é.pertencente.a: "BR_Req_de_Armadura"
           ids.seção.especificação: "especificação"
@@ -20905,7 +20905,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ARM_029
-        classe: BIMBR.Requisito.E.Armadura
+        classe: BIMBR.E.Armadura
         Fatos:
           é.pertencente.a: "BR_Req_de_Armadura"
           ids.seção.especificação: "especificação"
@@ -20924,7 +20924,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ARM_030
-        classe: BIMBR.Requisito.E.Armadura
+        classe: BIMBR.E.Armadura
         Fatos:
           é.pertencente.a: "BR_Req_de_Armadura"
           ids.seção.especificação: "especificação"
@@ -20944,7 +20944,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ARM_031
-        classe: BIMBR.Requisito.E.Armadura
+        classe: BIMBR.E.Armadura
         Fatos:
           é.pertencente.a: "BR_Req_de_Armadura"
           ids.seção.especificação: "especificação"
@@ -20964,7 +20964,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ARM_032
-        classe: BIMBR.Requisito.E.Armadura
+        classe: BIMBR.E.Armadura
         Fatos:
           é.pertencente.a: "BR_Req_de_Armadura"
           ids.seção.especificação: "especificação"
@@ -20984,7 +20984,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ARM_033
-        classe: BIMBR.Requisito.E.Armadura
+        classe: BIMBR.E.Armadura
         Fatos:
           é.pertencente.a: "BR_Req_de_Armadura"
           ids.seção.especificação: "especificação"
@@ -21004,7 +21004,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ARM_034
-        classe: BIMBR.Requisito.E.Armadura
+        classe: BIMBR.E.Armadura
         Fatos:
           é.pertencente.a: "BR_Req_de_Armadura"
           ids.seção.especificação: "especificação"
@@ -21024,7 +21024,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ARM_035
-        classe: BIMBR.Requisito.E.Armadura
+        classe: BIMBR.E.Armadura
         Fatos:
           é.pertencente.a: "BR_Req_de_Armadura"
           ids.seção.especificação: "especificação"
@@ -21044,7 +21044,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ARM_036
-        classe: BIMBR.Requisito.E.Armadura
+        classe: BIMBR.E.Armadura
         Fatos:
           é.pertencente.a: "BR_Req_de_Armadura"
           ids.seção.especificação: "especificação"
@@ -21064,7 +21064,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ARM_037
-        classe: BIMBR.Requisito.E.Armadura
+        classe: BIMBR.E.Armadura
         Fatos:
           é.pertencente.a: "BR_Req_de_Armadura"
           ids.seção.especificação: "especificação"
@@ -21084,7 +21084,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ARM_038
-        classe: BIMBR.Requisito.E.Armadura
+        classe: BIMBR.E.Armadura
         Fatos:
           é.pertencente.a: "BR_Req_de_Armadura"
           ids.seção.especificação: "especificação"
@@ -21104,7 +21104,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ARM_039
-        classe: BIMBR.Requisito.E.Armadura
+        classe: BIMBR.E.Armadura
         Fatos:
           é.pertencente.a: "BR_Req_de_Armadura"
           ids.seção.especificação: "especificação"
@@ -21124,7 +21124,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ARM_040
-        classe: BIMBR.Requisito.E.Armadura
+        classe: BIMBR.E.Armadura
         Fatos:
           é.pertencente.a: "BR_Req_de_Armadura"
           ids.seção.especificação: "especificação"
@@ -21144,7 +21144,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ARM_041
-        classe: BIMBR.Requisito.E.Armadura
+        classe: BIMBR.E.Armadura
         Fatos:
           é.pertencente.a: "BR_Req_de_Armadura"
           ids.seção.especificação: "especificação"
@@ -21164,7 +21164,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ARM_042
-        classe: BIMBR.Requisito.E.Armadura
+        classe: BIMBR.E.Armadura
         Fatos:
           é.pertencente.a: "BR_Req_de_Armadura"
           ids.seção.especificação: "especificação"
@@ -21184,7 +21184,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ARM_043
-        classe: BIMBR.Requisito.E.Armadura
+        classe: BIMBR.E.Armadura
         Fatos:
           é.pertencente.a: "BR_Req_de_Armadura"
           ids.seção.especificação: "especificação"
@@ -21204,7 +21204,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ARM_044
-        classe: BIMBR.Requisito.E.Armadura
+        classe: BIMBR.E.Armadura
         Fatos:
           é.pertencente.a: "BR_Req_de_Armadura"
           ids.seção.especificação: "especificação"
@@ -21224,7 +21224,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ARM_045
-        classe: BIMBR.Requisito.E.Armadura
+        classe: BIMBR.E.Armadura
         Fatos:
           é.pertencente.a: "BR_Req_de_Armadura"
           ids.seção.especificação: "especificação"
@@ -21243,7 +21243,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ARM_046
-        classe: BIMBR.Requisito.E.Armadura
+        classe: BIMBR.E.Armadura
         Fatos:
           é.pertencente.a: "BR_Req_de_Armadura"
           ids.seção.especificação: "especificação"
@@ -21262,7 +21262,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ARM_047
-        classe: BIMBR.Requisito.E.Armadura
+        classe: BIMBR.E.Armadura
         Fatos:
           é.pertencente.a: "BR_Req_de_Armadura"
           ids.seção.especificação: "especificação"
@@ -21281,7 +21281,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ARM_048
-        classe: BIMBR.Requisito.E.Armadura
+        classe: BIMBR.E.Armadura
         Fatos:
           é.pertencente.a: "BR_Req_de_Armadura"
           ids.seção.especificação: "especificação"
@@ -21300,7 +21300,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ARM_049
-        classe: BIMBR.Requisito.E.Armadura
+        classe: BIMBR.E.Armadura
         Fatos:
           é.pertencente.a: "BR_Req_de_Armadura"
           ids.seção.especificação: "especificação"
@@ -21319,7 +21319,7 @@ Ontologia:
 
     - Indivíduo:
         nome: BR_Req_de_Estaca
-        classe: BIMBR.Especificação.Estrutura
+        classe: BIMBR.Estrutura
         Fatos:
           é.pertencente.a: "Req_Nacional"
           ids.descrição: "Conteiner de especificação das Estacas estruturais do projeto. Em Fase de desenvolvimento."
@@ -21332,7 +21332,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_EST_001
-        classe: BIMBR.Requisito.E.Estaca
+        classe: BIMBR.E.Estaca
         Fatos:
           é.pertencente.a: "BR_Req_de_Estaca"
           ids.seção.especificação: "especificação"
@@ -21352,7 +21352,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_EST_002
-        classe: BIMBR.Requisito.E.Estaca
+        classe: BIMBR.E.Estaca
         Fatos:
           é.pertencente.a: "BR_Req_de_Estaca"
           ids.seção.especificação: "especificação"
@@ -21372,7 +21372,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_EST_003
-        classe: BIMBR.Requisito.E.Estaca
+        classe: BIMBR.E.Estaca
         Fatos:
           é.pertencente.a: "BR_Req_de_Estaca"
           ids.seção.especificação: "especificação"
@@ -21392,7 +21392,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_EST_004
-        classe: BIMBR.Requisito.E.Estaca
+        classe: BIMBR.E.Estaca
         Fatos:
           é.pertencente.a: "BR_Req_de_Estaca"
           ids.seção.especificação: "especificação"
@@ -21412,7 +21412,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_EST_005
-        classe: BIMBR.Requisito.E.Estaca
+        classe: BIMBR.E.Estaca
         Fatos:
           é.pertencente.a: "BR_Req_de_Estaca"
           ids.seção.especificação: "especificação"
@@ -21432,7 +21432,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_EST_006
-        classe: BIMBR.Requisito.E.Estaca
+        classe: BIMBR.E.Estaca
         Fatos:
           é.pertencente.a: "BR_Req_de_Estaca"
           ids.seção.especificação: "especificação"
@@ -21452,7 +21452,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_EST_007
-        classe: BIMBR.Requisito.E.Estaca
+        classe: BIMBR.E.Estaca
         Fatos:
           é.pertencente.a: "BR_Req_de_Estaca"
           ids.seção.especificação: "especificação"
@@ -21472,7 +21472,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_EST_008
-        classe: BIMBR.Requisito.E.Estaca
+        classe: BIMBR.E.Estaca
         Fatos:
           é.pertencente.a: "BR_Req_de_Estaca"
           ids.seção.especificação: "especificação"
@@ -21492,7 +21492,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_EST_009
-        classe: BIMBR.Requisito.E.Estaca
+        classe: BIMBR.E.Estaca
         Fatos:
           é.pertencente.a: "BR_Req_de_Estaca"
           ids.seção.especificação: "especificação"
@@ -21511,7 +21511,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_EST_010
-        classe: BIMBR.Requisito.E.Estaca
+        classe: BIMBR.E.Estaca
         Fatos:
           é.pertencente.a: "BR_Req_de_Estaca"
           ids.seção.especificação: "especificação"
@@ -21531,7 +21531,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_EST_011
-        classe: BIMBR.Requisito.E.Estaca
+        classe: BIMBR.E.Estaca
         Fatos:
           é.pertencente.a: "BR_Req_de_Estaca"
           ids.seção.especificação: "especificação"
@@ -21551,7 +21551,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_EST_012
-        classe: BIMBR.Requisito.E.Estaca
+        classe: BIMBR.E.Estaca
         Fatos:
           é.pertencente.a: "BR_Req_de_Estaca"
           ids.seção.especificação: "especificação"
@@ -21570,7 +21570,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_EST_013
-        classe: BIMBR.Requisito.E.Estaca
+        classe: BIMBR.E.Estaca
         Fatos:
           é.pertencente.a: "BR_Req_de_Estaca"
           ids.seção.especificação: "especificação"
@@ -21590,7 +21590,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_EST_014
-        classe: BIMBR.Requisito.E.Estaca
+        classe: BIMBR.E.Estaca
         Fatos:
           é.pertencente.a: "BR_Req_de_Estaca"
           ids.seção.especificação: "especificação"
@@ -21609,7 +21609,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_EST_015
-        classe: BIMBR.Requisito.E.Estaca
+        classe: BIMBR.E.Estaca
         Fatos:
           é.pertencente.a: "BR_Req_de_Estaca"
           ids.seção.especificação: "especificação"
@@ -21629,7 +21629,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_EST_016
-        classe: BIMBR.Requisito.E.Estaca
+        classe: BIMBR.E.Estaca
         Fatos:
           é.pertencente.a: "BR_Req_de_Estaca"
           ids.seção.especificação: "especificação"
@@ -21649,7 +21649,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_EST_017
-        classe: BIMBR.Requisito.E.Estaca
+        classe: BIMBR.E.Estaca
         Fatos:
           é.pertencente.a: "BR_Req_de_Estaca"
           ids.seção.especificação: "especificação"
@@ -21668,7 +21668,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_EST_018
-        classe: BIMBR.Requisito.E.Estaca
+        classe: BIMBR.E.Estaca
         Fatos:
           é.pertencente.a: "BR_Req_de_Estaca"
           ids.seção.especificação: "especificação"
@@ -21688,7 +21688,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_EST_019
-        classe: BIMBR.Requisito.E.Estaca
+        classe: BIMBR.E.Estaca
         Fatos:
           é.pertencente.a: "BR_Req_de_Estaca"
           ids.seção.especificação: "especificação"
@@ -21708,7 +21708,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_EST_020
-        classe: BIMBR.Requisito.E.Estaca
+        classe: BIMBR.E.Estaca
         Fatos:
           é.pertencente.a: "BR_Req_de_Estaca"
           ids.seção.especificação: "especificação"
@@ -21727,7 +21727,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_EST_021
-        classe: BIMBR.Requisito.E.Estaca
+        classe: BIMBR.E.Estaca
         Fatos:
           é.pertencente.a: "BR_Req_de_Estaca"
           ids.seção.especificação: "especificação"
@@ -21747,7 +21747,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_EST_022
-        classe: BIMBR.Requisito.E.Estaca
+        classe: BIMBR.E.Estaca
         Fatos:
           é.pertencente.a: "BR_Req_de_Estaca"
           ids.seção.especificação: "especificação"
@@ -21767,7 +21767,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_EST_023
-        classe: BIMBR.Requisito.E.Estaca
+        classe: BIMBR.E.Estaca
         Fatos:
           é.pertencente.a: "BR_Req_de_Estaca"
           ids.seção.especificação: "especificação"
@@ -21786,7 +21786,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_EST_024
-        classe: BIMBR.Requisito.E.Estaca
+        classe: BIMBR.E.Estaca
         Fatos:
           é.pertencente.a: "BR_Req_de_Estaca"
           ids.seção.especificação: "especificação"
@@ -21806,7 +21806,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_EST_025
-        classe: BIMBR.Requisito.E.Estaca
+        classe: BIMBR.E.Estaca
         Fatos:
           é.pertencente.a: "BR_Req_de_Estaca"
           ids.seção.especificação: "especificação"
@@ -21826,7 +21826,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_EST_026
-        classe: BIMBR.Requisito.E.Estaca
+        classe: BIMBR.E.Estaca
         Fatos:
           é.pertencente.a: "BR_Req_de_Estaca"
           ids.seção.especificação: "especificação"
@@ -21845,7 +21845,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_EST_027
-        classe: BIMBR.Requisito.E.Estaca
+        classe: BIMBR.E.Estaca
         Fatos:
           é.pertencente.a: "BR_Req_de_Estaca"
           ids.seção.especificação: "especificação"
@@ -21865,7 +21865,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_EST_028
-        classe: BIMBR.Requisito.E.Estaca
+        classe: BIMBR.E.Estaca
         Fatos:
           é.pertencente.a: "BR_Req_de_Estaca"
           ids.seção.especificação: "especificação"
@@ -21885,7 +21885,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_EST_029
-        classe: BIMBR.Requisito.E.Estaca
+        classe: BIMBR.E.Estaca
         Fatos:
           é.pertencente.a: "BR_Req_de_Estaca"
           ids.seção.especificação: "especificação"
@@ -21905,7 +21905,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_EST_030
-        classe: BIMBR.Requisito.E.Estaca
+        classe: BIMBR.E.Estaca
         Fatos:
           é.pertencente.a: "BR_Req_de_Estaca"
           ids.seção.especificação: "especificação"
@@ -21925,7 +21925,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_EST_031
-        classe: BIMBR.Requisito.E.Estaca
+        classe: BIMBR.E.Estaca
         Fatos:
           é.pertencente.a: "BR_Req_de_Estaca"
           ids.seção.especificação: "especificação"
@@ -21945,7 +21945,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_EST_032
-        classe: BIMBR.Requisito.E.Estaca
+        classe: BIMBR.E.Estaca
         Fatos:
           é.pertencente.a: "BR_Req_de_Estaca"
           ids.seção.especificação: "especificação"
@@ -21965,7 +21965,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_EST_033
-        classe: BIMBR.Requisito.E.Estaca
+        classe: BIMBR.E.Estaca
         Fatos:
           é.pertencente.a: "BR_Req_de_Estaca"
           ids.seção.especificação: "especificação"
@@ -21985,7 +21985,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_EST_034
-        classe: BIMBR.Requisito.E.Estaca
+        classe: BIMBR.E.Estaca
         Fatos:
           é.pertencente.a: "BR_Req_de_Estaca"
           ids.seção.especificação: "especificação"
@@ -22005,7 +22005,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_EST_035
-        classe: BIMBR.Requisito.E.Estaca
+        classe: BIMBR.E.Estaca
         Fatos:
           é.pertencente.a: "BR_Req_de_Estaca"
           ids.seção.especificação: "especificação"
@@ -22025,7 +22025,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_EST_036
-        classe: BIMBR.Requisito.E.Estaca
+        classe: BIMBR.E.Estaca
         Fatos:
           é.pertencente.a: "BR_Req_de_Estaca"
           ids.seção.especificação: "especificação"
@@ -22045,7 +22045,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_EST_037
-        classe: BIMBR.Requisito.E.Estaca
+        classe: BIMBR.E.Estaca
         Fatos:
           é.pertencente.a: "BR_Req_de_Estaca"
           ids.seção.especificação: "especificação"
@@ -22065,7 +22065,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_EST_038
-        classe: BIMBR.Requisito.E.Estaca
+        classe: BIMBR.E.Estaca
         Fatos:
           é.pertencente.a: "BR_Req_de_Estaca"
           ids.seção.especificação: "especificação"
@@ -22085,7 +22085,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_EST_039
-        classe: BIMBR.Requisito.E.Estaca
+        classe: BIMBR.E.Estaca
         Fatos:
           é.pertencente.a: "BR_Req_de_Estaca"
           ids.seção.especificação: "especificação"
@@ -22105,7 +22105,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_EST_040
-        classe: BIMBR.Requisito.E.Estaca
+        classe: BIMBR.E.Estaca
         Fatos:
           é.pertencente.a: "BR_Req_de_Estaca"
           ids.seção.especificação: "especificação"
@@ -22125,7 +22125,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_EST_041
-        classe: BIMBR.Requisito.E.Estaca
+        classe: BIMBR.E.Estaca
         Fatos:
           é.pertencente.a: "BR_Req_de_Estaca"
           ids.seção.especificação: "especificação"
@@ -22145,7 +22145,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_EST_042
-        classe: BIMBR.Requisito.E.Estaca
+        classe: BIMBR.E.Estaca
         Fatos:
           é.pertencente.a: "BR_Req_de_Estaca"
           ids.seção.especificação: "especificação"
@@ -22164,7 +22164,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_EST_043
-        classe: BIMBR.Requisito.E.Estaca
+        classe: BIMBR.E.Estaca
         Fatos:
           é.pertencente.a: "BR_Req_de_Estaca"
           ids.seção.especificação: "especificação"
@@ -22183,7 +22183,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_EST_044
-        classe: BIMBR.Requisito.E.Estaca
+        classe: BIMBR.E.Estaca
         Fatos:
           é.pertencente.a: "BR_Req_de_Estaca"
           ids.seção.especificação: "especificação"
@@ -22202,7 +22202,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_EST_045
-        classe: BIMBR.Requisito.E.Estaca
+        classe: BIMBR.E.Estaca
         Fatos:
           é.pertencente.a: "BR_Req_de_Estaca"
           ids.seção.especificação: "especificação"
@@ -22221,7 +22221,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_EST_046
-        classe: BIMBR.Requisito.E.Estaca
+        classe: BIMBR.E.Estaca
         Fatos:
           é.pertencente.a: "BR_Req_de_Estaca"
           ids.seção.especificação: "especificação"
@@ -22240,7 +22240,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_EST_047
-        classe: BIMBR.Requisito.E.Estaca
+        classe: BIMBR.E.Estaca
         Fatos:
           é.pertencente.a: "BR_Req_de_Estaca"
           ids.seção.especificação: "especificação"
@@ -22259,7 +22259,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_EST_048
-        classe: BIMBR.Requisito.E.Estaca
+        classe: BIMBR.E.Estaca
         Fatos:
           é.pertencente.a: "BR_Req_de_Estaca"
           ids.seção.especificação: "especificação"
@@ -22279,7 +22279,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_EST_049
-        classe: BIMBR.Requisito.E.Estaca
+        classe: BIMBR.E.Estaca
         Fatos:
           é.pertencente.a: "BR_Req_de_Estaca"
           ids.seção.especificação: "especificação"
@@ -22299,7 +22299,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_EST_050
-        classe: BIMBR.Requisito.E.Estaca
+        classe: BIMBR.E.Estaca
         Fatos:
           é.pertencente.a: "BR_Req_de_Estaca"
           ids.seção.especificação: "especificação"
@@ -22319,7 +22319,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_EST_051
-        classe: BIMBR.Requisito.E.Estaca
+        classe: BIMBR.E.Estaca
         Fatos:
           é.pertencente.a: "BR_Req_de_Estaca"
           ids.seção.especificação: "especificação"
@@ -22339,7 +22339,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_EST_052
-        classe: BIMBR.Requisito.E.Estaca
+        classe: BIMBR.E.Estaca
         Fatos:
           é.pertencente.a: "BR_Req_de_Estaca"
           ids.seção.especificação: "especificação"
@@ -22358,7 +22358,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_EST_053
-        classe: BIMBR.Requisito.E.Estaca
+        classe: BIMBR.E.Estaca
         Fatos:
           é.pertencente.a: "BR_Req_de_Estaca"
           ids.seção.especificação: "especificação"
@@ -22377,7 +22377,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_EST_054
-        classe: BIMBR.Requisito.E.Estaca
+        classe: BIMBR.E.Estaca
         Fatos:
           é.pertencente.a: "BR_Req_de_Estaca"
           ids.seção.especificação: "especificação"
@@ -22396,7 +22396,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_EST_055
-        classe: BIMBR.Requisito.E.Estaca
+        classe: BIMBR.E.Estaca
         Fatos:
           é.pertencente.a: "BR_Req_de_Estaca"
           ids.seção.especificação: "especificação"
@@ -22415,7 +22415,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_EST_056
-        classe: BIMBR.Requisito.E.Estaca
+        classe: BIMBR.E.Estaca
         Fatos:
           é.pertencente.a: "BR_Req_de_Estaca"
           ids.seção.especificação: "especificação"
@@ -22434,7 +22434,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_EST_057
-        classe: BIMBR.Requisito.E.Estaca
+        classe: BIMBR.E.Estaca
         Fatos:
           é.pertencente.a: "BR_Req_de_Estaca"
           ids.seção.especificação: "especificação"
@@ -22453,7 +22453,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_EST_058
-        classe: BIMBR.Requisito.E.Estaca
+        classe: BIMBR.E.Estaca
         Fatos:
           é.pertencente.a: "BR_Req_de_Estaca"
           ids.seção.especificação: "especificação"
@@ -22472,7 +22472,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_EST_059
-        classe: BIMBR.Requisito.E.Estaca
+        classe: BIMBR.E.Estaca
         Fatos:
           é.pertencente.a: "BR_Req_de_Estaca"
           ids.seção.especificação: "especificação"
@@ -22491,7 +22491,7 @@ Ontologia:
 
     - Indivíduo:
         nome: BR_Req_de_FunDireta
-        classe: BIMBR.Especificação.Estrutura
+        classe: BIMBR.Estrutura
         Fatos:
           é.pertencente.a: "Req_Nacional"
           ids.descrição: "Conteiner de especificação das Fundações diretas estruturais do projeto. Em Fase de desenvolvimento."
@@ -22504,7 +22504,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_FUN_001
-        classe: BIMBR.Requisito.E.Fundação.Direta
+        classe: BIMBR.E.Fundação.Direta
         Fatos:
           é.pertencente.a: "BR_Req_de_FunDireta"
           ids.seção.especificação: "especificação"
@@ -22524,7 +22524,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_FUN_002
-        classe: BIMBR.Requisito.E.Fundação.Direta
+        classe: BIMBR.E.Fundação.Direta
         Fatos:
           é.pertencente.a: "BR_Req_de_FunDireta"
           ids.seção.especificação: "especificação"
@@ -22544,7 +22544,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_FUN_003
-        classe: BIMBR.Requisito.E.Fundação.Direta
+        classe: BIMBR.E.Fundação.Direta
         Fatos:
           é.pertencente.a: "BR_Req_de_FunDireta"
           ids.seção.especificação: "especificação"
@@ -22564,7 +22564,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_FUN_004
-        classe: BIMBR.Requisito.E.Fundação.Direta
+        classe: BIMBR.E.Fundação.Direta
         Fatos:
           é.pertencente.a: "BR_Req_de_FunDireta"
           ids.seção.especificação: "especificação"
@@ -22584,7 +22584,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_FUN_005
-        classe: BIMBR.Requisito.E.Fundação.Direta
+        classe: BIMBR.E.Fundação.Direta
         Fatos:
           é.pertencente.a: "BR_Req_de_FunDireta"
           ids.seção.especificação: "especificação"
@@ -22604,7 +22604,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_FUN_006
-        classe: BIMBR.Requisito.E.Fundação.Direta
+        classe: BIMBR.E.Fundação.Direta
         Fatos:
           é.pertencente.a: "BR_Req_de_FunDireta"
           ids.seção.especificação: "especificação"
@@ -22624,7 +22624,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_FUN_007
-        classe: BIMBR.Requisito.E.Fundação.Direta
+        classe: BIMBR.E.Fundação.Direta
         Fatos:
           é.pertencente.a: "BR_Req_de_FunDireta"
           ids.seção.especificação: "especificação"
@@ -22644,7 +22644,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_FUN_008
-        classe: BIMBR.Requisito.E.Fundação.Direta
+        classe: BIMBR.E.Fundação.Direta
         Fatos:
           é.pertencente.a: "BR_Req_de_FunDireta"
           ids.seção.especificação: "especificação"
@@ -22664,7 +22664,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_FUN_009
-        classe: BIMBR.Requisito.E.Fundação.Direta
+        classe: BIMBR.E.Fundação.Direta
         Fatos:
           é.pertencente.a: "BR_Req_de_FunDireta"
           ids.seção.especificação: "especificação"
@@ -22683,7 +22683,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_FUN_010
-        classe: BIMBR.Requisito.E.Fundação.Direta
+        classe: BIMBR.E.Fundação.Direta
         Fatos:
           é.pertencente.a: "BR_Req_de_FunDireta"
           ids.seção.especificação: "especificação"
@@ -22703,7 +22703,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_FUN_011
-        classe: BIMBR.Requisito.E.Fundação.Direta
+        classe: BIMBR.E.Fundação.Direta
         Fatos:
           é.pertencente.a: "BR_Req_de_FunDireta"
           ids.seção.especificação: "especificação"
@@ -22723,7 +22723,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_FUN_012
-        classe: BIMBR.Requisito.E.Fundação.Direta
+        classe: BIMBR.E.Fundação.Direta
         Fatos:
           é.pertencente.a: "BR_Req_de_FunDireta"
           ids.seção.especificação: "especificação"
@@ -22742,7 +22742,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_FUN_013
-        classe: BIMBR.Requisito.E.Fundação.Direta
+        classe: BIMBR.E.Fundação.Direta
         Fatos:
           é.pertencente.a: "BR_Req_de_FunDireta"
           ids.seção.especificação: "especificação"
@@ -22762,7 +22762,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_FUN_014
-        classe: BIMBR.Requisito.E.Fundação.Direta
+        classe: BIMBR.E.Fundação.Direta
         Fatos:
           é.pertencente.a: "BR_Req_de_FunDireta"
           ids.seção.especificação: "especificação"
@@ -22781,7 +22781,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_FUN_015
-        classe: BIMBR.Requisito.E.Fundação.Direta
+        classe: BIMBR.E.Fundação.Direta
         Fatos:
           é.pertencente.a: "BR_Req_de_FunDireta"
           ids.seção.especificação: "especificação"
@@ -22801,7 +22801,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_FUN_016
-        classe: BIMBR.Requisito.E.Fundação.Direta
+        classe: BIMBR.E.Fundação.Direta
         Fatos:
           é.pertencente.a: "BR_Req_de_FunDireta"
           ids.seção.especificação: "especificação"
@@ -22821,7 +22821,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_FUN_017
-        classe: BIMBR.Requisito.E.Fundação.Direta
+        classe: BIMBR.E.Fundação.Direta
         Fatos:
           é.pertencente.a: "BR_Req_de_FunDireta"
           ids.seção.especificação: "especificação"
@@ -22840,7 +22840,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_FUN_018
-        classe: BIMBR.Requisito.E.Fundação.Direta
+        classe: BIMBR.E.Fundação.Direta
         Fatos:
           é.pertencente.a: "BR_Req_de_FunDireta"
           ids.seção.especificação: "especificação"
@@ -22860,7 +22860,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_FUN_019
-        classe: BIMBR.Requisito.E.Fundação.Direta
+        classe: BIMBR.E.Fundação.Direta
         Fatos:
           é.pertencente.a: "BR_Req_de_FunDireta"
           ids.seção.especificação: "especificação"
@@ -22880,7 +22880,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_FUN_020
-        classe: BIMBR.Requisito.E.Fundação.Direta
+        classe: BIMBR.E.Fundação.Direta
         Fatos:
           é.pertencente.a: "BR_Req_de_FunDireta"
           ids.seção.especificação: "especificação"
@@ -22899,7 +22899,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_FUN_021
-        classe: BIMBR.Requisito.E.Fundação.Direta
+        classe: BIMBR.E.Fundação.Direta
         Fatos:
           é.pertencente.a: "BR_Req_de_FunDireta"
           ids.seção.especificação: "especificação"
@@ -22919,7 +22919,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_FUN_022
-        classe: BIMBR.Requisito.E.Fundação.Direta
+        classe: BIMBR.E.Fundação.Direta
         Fatos:
           é.pertencente.a: "BR_Req_de_FunDireta"
           ids.seção.especificação: "especificação"
@@ -22939,7 +22939,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_FUN_023
-        classe: BIMBR.Requisito.E.Fundação.Direta
+        classe: BIMBR.E.Fundação.Direta
         Fatos:
           é.pertencente.a: "BR_Req_de_FunDireta"
           ids.seção.especificação: "especificação"
@@ -22958,7 +22958,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_FUN_024
-        classe: BIMBR.Requisito.E.Fundação.Direta
+        classe: BIMBR.E.Fundação.Direta
         Fatos:
           é.pertencente.a: "BR_Req_de_FunDireta"
           ids.seção.especificação: "especificação"
@@ -22978,7 +22978,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_FUN_025
-        classe: BIMBR.Requisito.E.Fundação.Direta
+        classe: BIMBR.E.Fundação.Direta
         Fatos:
           é.pertencente.a: "BR_Req_de_FunDireta"
           ids.seção.especificação: "especificação"
@@ -22998,7 +22998,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_FUN_026
-        classe: BIMBR.Requisito.E.Fundação.Direta
+        classe: BIMBR.E.Fundação.Direta
         Fatos:
           é.pertencente.a: "BR_Req_de_FunDireta"
           ids.seção.especificação: "especificação"
@@ -23017,7 +23017,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_FUN_027
-        classe: BIMBR.Requisito.E.Fundação.Direta
+        classe: BIMBR.E.Fundação.Direta
         Fatos:
           é.pertencente.a: "BR_Req_de_FunDireta"
           ids.seção.especificação: "especificação"
@@ -23037,7 +23037,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_FUN_028
-        classe: BIMBR.Requisito.E.Fundação.Direta
+        classe: BIMBR.E.Fundação.Direta
         Fatos:
           é.pertencente.a: "BR_Req_de_FunDireta"
           ids.seção.especificação: "especificação"
@@ -23057,7 +23057,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_FUN_029
-        classe: BIMBR.Requisito.E.Fundação.Direta
+        classe: BIMBR.E.Fundação.Direta
         Fatos:
           é.pertencente.a: "BR_Req_de_FunDireta"
           ids.seção.especificação: "especificação"
@@ -23077,7 +23077,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_FUN_030
-        classe: BIMBR.Requisito.E.Fundação.Direta
+        classe: BIMBR.E.Fundação.Direta
         Fatos:
           é.pertencente.a: "BR_Req_de_FunDireta"
           ids.seção.especificação: "especificação"
@@ -23097,7 +23097,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_FUN_031
-        classe: BIMBR.Requisito.E.Fundação.Direta
+        classe: BIMBR.E.Fundação.Direta
         Fatos:
           é.pertencente.a: "BR_Req_de_FunDireta"
           ids.seção.especificação: "especificação"
@@ -23117,7 +23117,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_FUN_032
-        classe: BIMBR.Requisito.E.Fundação.Direta
+        classe: BIMBR.E.Fundação.Direta
         Fatos:
           é.pertencente.a: "BR_Req_de_FunDireta"
           ids.seção.especificação: "especificação"
@@ -23137,7 +23137,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_FUN_033
-        classe: BIMBR.Requisito.E.Fundação.Direta
+        classe: BIMBR.E.Fundação.Direta
         Fatos:
           é.pertencente.a: "BR_Req_de_FunDireta"
           ids.seção.especificação: "especificação"
@@ -23157,7 +23157,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_FUN_034
-        classe: BIMBR.Requisito.E.Fundação.Direta
+        classe: BIMBR.E.Fundação.Direta
         Fatos:
           é.pertencente.a: "BR_Req_de_FunDireta"
           ids.seção.especificação: "especificação"
@@ -23177,7 +23177,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_FUN_035
-        classe: BIMBR.Requisito.E.Fundação.Direta
+        classe: BIMBR.E.Fundação.Direta
         Fatos:
           é.pertencente.a: "BR_Req_de_FunDireta"
           ids.seção.especificação: "especificação"
@@ -23197,7 +23197,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_FUN_036
-        classe: BIMBR.Requisito.E.Fundação.Direta
+        classe: BIMBR.E.Fundação.Direta
         Fatos:
           é.pertencente.a: "BR_Req_de_FunDireta"
           ids.seção.especificação: "especificação"
@@ -23217,7 +23217,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_FUN_037
-        classe: BIMBR.Requisito.E.Fundação.Direta
+        classe: BIMBR.E.Fundação.Direta
         Fatos:
           é.pertencente.a: "BR_Req_de_FunDireta"
           ids.seção.especificação: "especificação"
@@ -23237,7 +23237,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_FUN_038
-        classe: BIMBR.Requisito.E.Fundação.Direta
+        classe: BIMBR.E.Fundação.Direta
         Fatos:
           é.pertencente.a: "BR_Req_de_FunDireta"
           ids.seção.especificação: "especificação"
@@ -23257,7 +23257,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_FUN_039
-        classe: BIMBR.Requisito.E.Fundação.Direta
+        classe: BIMBR.E.Fundação.Direta
         Fatos:
           é.pertencente.a: "BR_Req_de_FunDireta"
           ids.seção.especificação: "especificação"
@@ -23277,7 +23277,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_FUN_040
-        classe: BIMBR.Requisito.E.Fundação.Direta
+        classe: BIMBR.E.Fundação.Direta
         Fatos:
           é.pertencente.a: "BR_Req_de_FunDireta"
           ids.seção.especificação: "especificação"
@@ -23297,7 +23297,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_FUN_041
-        classe: BIMBR.Requisito.E.Fundação.Direta
+        classe: BIMBR.E.Fundação.Direta
         Fatos:
           é.pertencente.a: "BR_Req_de_FunDireta"
           ids.seção.especificação: "especificação"
@@ -23317,7 +23317,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_FUN_042
-        classe: BIMBR.Requisito.E.Fundação.Direta
+        classe: BIMBR.E.Fundação.Direta
         Fatos:
           é.pertencente.a: "BR_Req_de_FunDireta"
           ids.seção.especificação: "especificação"
@@ -23336,7 +23336,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_FUN_043
-        classe: BIMBR.Requisito.E.Fundação.Direta
+        classe: BIMBR.E.Fundação.Direta
         Fatos:
           é.pertencente.a: "BR_Req_de_FunDireta"
           ids.seção.especificação: "especificação"
@@ -23355,7 +23355,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_FUN_044
-        classe: BIMBR.Requisito.E.Fundação.Direta
+        classe: BIMBR.E.Fundação.Direta
         Fatos:
           é.pertencente.a: "BR_Req_de_FunDireta"
           ids.seção.especificação: "especificação"
@@ -23374,7 +23374,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_FUN_045
-        classe: BIMBR.Requisito.E.Fundação.Direta
+        classe: BIMBR.E.Fundação.Direta
         Fatos:
           é.pertencente.a: "BR_Req_de_FunDireta"
           ids.seção.especificação: "especificação"
@@ -23393,7 +23393,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_FUN_046
-        classe: BIMBR.Requisito.E.Fundação.Direta
+        classe: BIMBR.E.Fundação.Direta
         Fatos:
           é.pertencente.a: "BR_Req_de_FunDireta"
           ids.seção.especificação: "especificação"
@@ -23412,7 +23412,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_FUN_047
-        classe: BIMBR.Requisito.E.Fundação.Direta
+        classe: BIMBR.E.Fundação.Direta
         Fatos:
           é.pertencente.a: "BR_Req_de_FunDireta"
           ids.seção.especificação: "especificação"
@@ -23431,7 +23431,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_FUN_048
-        classe: BIMBR.Requisito.E.Fundação.Direta
+        classe: BIMBR.E.Fundação.Direta
         Fatos:
           é.pertencente.a: "BR_Req_de_FunDireta"
           ids.seção.especificação: "especificação"
@@ -23450,7 +23450,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_FUN_049
-        classe: BIMBR.Requisito.E.Fundação.Direta
+        classe: BIMBR.E.Fundação.Direta
         Fatos:
           é.pertencente.a: "BR_Req_de_FunDireta"
           ids.seção.especificação: "especificação"
@@ -23469,7 +23469,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_FUN_050
-        classe: BIMBR.Requisito.E.Fundação.Direta
+        classe: BIMBR.E.Fundação.Direta
         Fatos:
           é.pertencente.a: "BR_Req_de_FunDireta"
           ids.seção.especificação: "especificação"
@@ -23488,7 +23488,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_FUN_051
-        classe: BIMBR.Requisito.E.Fundação.Direta
+        classe: BIMBR.E.Fundação.Direta
         Fatos:
           é.pertencente.a: "BR_Req_de_FunDireta"
           ids.seção.especificação: "especificação"
@@ -23507,7 +23507,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_FUN_052
-        classe: BIMBR.Requisito.E.Fundação.Direta
+        classe: BIMBR.E.Fundação.Direta
         Fatos:
           é.pertencente.a: "BR_Req_de_FunDireta"
           ids.seção.especificação: "especificação"
@@ -23527,7 +23527,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_FUN_053
-        classe: BIMBR.Requisito.E.Fundação.Direta
+        classe: BIMBR.E.Fundação.Direta
         Fatos:
           é.pertencente.a: "BR_Req_de_FunDireta"
           ids.seção.especificação: "especificação"
@@ -23547,7 +23547,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_FUN_054
-        classe: BIMBR.Requisito.E.Fundação.Direta
+        classe: BIMBR.E.Fundação.Direta
         Fatos:
           é.pertencente.a: "BR_Req_de_FunDireta"
           ids.seção.especificação: "especificação"
@@ -23567,7 +23567,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_FUN_055
-        classe: BIMBR.Requisito.E.Fundação.Direta
+        classe: BIMBR.E.Fundação.Direta
         Fatos:
           é.pertencente.a: "BR_Req_de_FunDireta"
           ids.seção.especificação: "especificação"
@@ -23587,7 +23587,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_FUN_056
-        classe: BIMBR.Requisito.E.Fundação.Direta
+        classe: BIMBR.E.Fundação.Direta
         Fatos:
           é.pertencente.a: "BR_Req_de_FunDireta"
           ids.seção.especificação: "especificação"
@@ -23606,7 +23606,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_FUN_057
-        classe: BIMBR.Requisito.E.Fundação.Direta
+        classe: BIMBR.E.Fundação.Direta
         Fatos:
           é.pertencente.a: "BR_Req_de_FunDireta"
           ids.seção.especificação: "especificação"
@@ -23625,7 +23625,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_FUN_058
-        classe: BIMBR.Requisito.E.Fundação.Direta
+        classe: BIMBR.E.Fundação.Direta
         Fatos:
           é.pertencente.a: "BR_Req_de_FunDireta"
           ids.seção.especificação: "especificação"
@@ -23644,7 +23644,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_FUN_059
-        classe: BIMBR.Requisito.E.Fundação.Direta
+        classe: BIMBR.E.Fundação.Direta
         Fatos:
           é.pertencente.a: "BR_Req_de_FunDireta"
           ids.seção.especificação: "especificação"
@@ -23663,7 +23663,7 @@ Ontologia:
 
     - Indivíduo:
         nome: BR_Req_de_Laje
-        classe: BIMBR.Especificação.Estrutura
+        classe: BIMBR.Estrutura
         Fatos:
           é.pertencente.a: "Req_Nacional"
           ids.descrição: "Conteiner de especificação das Lajes estruturais do projeto. Em Fase de desenvolvimento."
@@ -23676,7 +23676,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_LAJ_001
-        classe: BIMBR.Requisito.E.Laje
+        classe: BIMBR.E.Laje
         Fatos:
           é.pertencente.a: "BR_Req_de_Laje"
           ids.seção.especificação: "especificação"
@@ -23696,7 +23696,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_LAJ_002
-        classe: BIMBR.Requisito.E.Laje
+        classe: BIMBR.E.Laje
         Fatos:
           é.pertencente.a: "BR_Req_de_Laje"
           ids.seção.especificação: "especificação"
@@ -23716,7 +23716,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_LAJ_003
-        classe: BIMBR.Requisito.E.Laje
+        classe: BIMBR.E.Laje
         Fatos:
           é.pertencente.a: "BR_Req_de_Laje"
           ids.seção.especificação: "especificação"
@@ -23736,7 +23736,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_LAJ_004
-        classe: BIMBR.Requisito.E.Laje
+        classe: BIMBR.E.Laje
         Fatos:
           é.pertencente.a: "BR_Req_de_Laje"
           ids.seção.especificação: "especificação"
@@ -23756,7 +23756,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_LAJ_005
-        classe: BIMBR.Requisito.E.Laje
+        classe: BIMBR.E.Laje
         Fatos:
           é.pertencente.a: "BR_Req_de_Laje"
           ids.seção.especificação: "especificação"
@@ -23776,7 +23776,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_LAJ_006
-        classe: BIMBR.Requisito.E.Laje
+        classe: BIMBR.E.Laje
         Fatos:
           é.pertencente.a: "BR_Req_de_Laje"
           ids.seção.especificação: "especificação"
@@ -23796,7 +23796,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_LAJ_007
-        classe: BIMBR.Requisito.E.Laje
+        classe: BIMBR.E.Laje
         Fatos:
           é.pertencente.a: "BR_Req_de_Laje"
           ids.seção.especificação: "especificação"
@@ -23816,7 +23816,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_LAJ_008
-        classe: BIMBR.Requisito.E.Laje
+        classe: BIMBR.E.Laje
         Fatos:
           é.pertencente.a: "BR_Req_de_Laje"
           ids.seção.especificação: "especificação"
@@ -23836,7 +23836,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_LAJ_009
-        classe: BIMBR.Requisito.E.Laje
+        classe: BIMBR.E.Laje
         Fatos:
           é.pertencente.a: "BR_Req_de_Laje"
           ids.seção.especificação: "especificação"
@@ -23855,7 +23855,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_LAJ_010
-        classe: BIMBR.Requisito.E.Laje
+        classe: BIMBR.E.Laje
         Fatos:
           é.pertencente.a: "BR_Req_de_Laje"
           ids.seção.especificação: "especificação"
@@ -23875,7 +23875,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_LAJ_011
-        classe: BIMBR.Requisito.E.Laje
+        classe: BIMBR.E.Laje
         Fatos:
           é.pertencente.a: "BR_Req_de_Laje"
           ids.seção.especificação: "especificação"
@@ -23895,7 +23895,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_LAJ_012
-        classe: BIMBR.Requisito.E.Laje
+        classe: BIMBR.E.Laje
         Fatos:
           é.pertencente.a: "BR_Req_de_Laje"
           ids.seção.especificação: "especificação"
@@ -23914,7 +23914,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_LAJ_013
-        classe: BIMBR.Requisito.E.Laje
+        classe: BIMBR.E.Laje
         Fatos:
           é.pertencente.a: "BR_Req_de_Laje"
           ids.seção.especificação: "especificação"
@@ -23934,7 +23934,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_LAJ_014
-        classe: BIMBR.Requisito.E.Laje
+        classe: BIMBR.E.Laje
         Fatos:
           é.pertencente.a: "BR_Req_de_Laje"
           ids.seção.especificação: "especificação"
@@ -23953,7 +23953,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_LAJ_015
-        classe: BIMBR.Requisito.E.Laje
+        classe: BIMBR.E.Laje
         Fatos:
           é.pertencente.a: "BR_Req_de_Laje"
           ids.seção.especificação: "especificação"
@@ -23973,7 +23973,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_LAJ_016
-        classe: BIMBR.Requisito.E.Laje
+        classe: BIMBR.E.Laje
         Fatos:
           é.pertencente.a: "BR_Req_de_Laje"
           ids.seção.especificação: "especificação"
@@ -23993,7 +23993,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_LAJ_017
-        classe: BIMBR.Requisito.E.Laje
+        classe: BIMBR.E.Laje
         Fatos:
           é.pertencente.a: "BR_Req_de_Laje"
           ids.seção.especificação: "especificação"
@@ -24012,7 +24012,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_LAJ_018
-        classe: BIMBR.Requisito.E.Laje
+        classe: BIMBR.E.Laje
         Fatos:
           é.pertencente.a: "BR_Req_de_Laje"
           ids.seção.especificação: "especificação"
@@ -24032,7 +24032,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_LAJ_019
-        classe: BIMBR.Requisito.E.Laje
+        classe: BIMBR.E.Laje
         Fatos:
           é.pertencente.a: "BR_Req_de_Laje"
           ids.seção.especificação: "especificação"
@@ -24052,7 +24052,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_LAJ_020
-        classe: BIMBR.Requisito.E.Laje
+        classe: BIMBR.E.Laje
         Fatos:
           é.pertencente.a: "BR_Req_de_Laje"
           ids.seção.especificação: "especificação"
@@ -24071,7 +24071,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_LAJ_021
-        classe: BIMBR.Requisito.E.Laje
+        classe: BIMBR.E.Laje
         Fatos:
           é.pertencente.a: "BR_Req_de_Laje"
           ids.seção.especificação: "especificação"
@@ -24091,7 +24091,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_LAJ_022
-        classe: BIMBR.Requisito.E.Laje
+        classe: BIMBR.E.Laje
         Fatos:
           é.pertencente.a: "BR_Req_de_Laje"
           ids.seção.especificação: "especificação"
@@ -24111,7 +24111,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_LAJ_023
-        classe: BIMBR.Requisito.E.Laje
+        classe: BIMBR.E.Laje
         Fatos:
           é.pertencente.a: "BR_Req_de_Laje"
           ids.seção.especificação: "especificação"
@@ -24130,7 +24130,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_LAJ_024
-        classe: BIMBR.Requisito.E.Laje
+        classe: BIMBR.E.Laje
         Fatos:
           é.pertencente.a: "BR_Req_de_Laje"
           ids.seção.especificação: "especificação"
@@ -24150,7 +24150,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_LAJ_025
-        classe: BIMBR.Requisito.E.Laje
+        classe: BIMBR.E.Laje
         Fatos:
           é.pertencente.a: "BR_Req_de_Laje"
           ids.seção.especificação: "especificação"
@@ -24170,7 +24170,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_LAJ_026
-        classe: BIMBR.Requisito.E.Laje
+        classe: BIMBR.E.Laje
         Fatos:
           é.pertencente.a: "BR_Req_de_Laje"
           ids.seção.especificação: "especificação"
@@ -24189,7 +24189,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_LAJ_027
-        classe: BIMBR.Requisito.E.Laje
+        classe: BIMBR.E.Laje
         Fatos:
           é.pertencente.a: "BR_Req_de_Laje"
           ids.seção.especificação: "especificação"
@@ -24209,7 +24209,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_LAJ_028
-        classe: BIMBR.Requisito.E.Laje
+        classe: BIMBR.E.Laje
         Fatos:
           é.pertencente.a: "BR_Req_de_Laje"
           ids.seção.especificação: "especificação"
@@ -24229,7 +24229,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_LAJ_029
-        classe: BIMBR.Requisito.E.Laje
+        classe: BIMBR.E.Laje
         Fatos:
           é.pertencente.a: "BR_Req_de_Laje"
           ids.seção.especificação: "especificação"
@@ -24249,7 +24249,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_LAJ_030
-        classe: BIMBR.Requisito.E.Laje
+        classe: BIMBR.E.Laje
         Fatos:
           é.pertencente.a: "BR_Req_de_Laje"
           ids.seção.especificação: "especificação"
@@ -24269,7 +24269,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_LAJ_031
-        classe: BIMBR.Requisito.E.Laje
+        classe: BIMBR.E.Laje
         Fatos:
           é.pertencente.a: "BR_Req_de_Laje"
           ids.seção.especificação: "especificação"
@@ -24289,7 +24289,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_LAJ_032
-        classe: BIMBR.Requisito.E.Laje
+        classe: BIMBR.E.Laje
         Fatos:
           é.pertencente.a: "BR_Req_de_Laje"
           ids.seção.especificação: "especificação"
@@ -24309,7 +24309,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_LAJ_033
-        classe: BIMBR.Requisito.E.Laje
+        classe: BIMBR.E.Laje
         Fatos:
           é.pertencente.a: "BR_Req_de_Laje"
           ids.seção.especificação: "especificação"
@@ -24329,7 +24329,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_LAJ_034
-        classe: BIMBR.Requisito.E.Laje
+        classe: BIMBR.E.Laje
         Fatos:
           é.pertencente.a: "BR_Req_de_Laje"
           ids.seção.especificação: "especificação"
@@ -24349,7 +24349,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_LAJ_035
-        classe: BIMBR.Requisito.E.Laje
+        classe: BIMBR.E.Laje
         Fatos:
           é.pertencente.a: "BR_Req_de_Laje"
           ids.seção.especificação: "especificação"
@@ -24369,7 +24369,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_LAJ_036
-        classe: BIMBR.Requisito.E.Laje
+        classe: BIMBR.E.Laje
         Fatos:
           é.pertencente.a: "BR_Req_de_Laje"
           ids.seção.especificação: "especificação"
@@ -24389,7 +24389,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_LAJ_037
-        classe: BIMBR.Requisito.E.Laje
+        classe: BIMBR.E.Laje
         Fatos:
           é.pertencente.a: "BR_Req_de_Laje"
           ids.seção.especificação: "especificação"
@@ -24409,7 +24409,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_LAJ_038
-        classe: BIMBR.Requisito.E.Laje
+        classe: BIMBR.E.Laje
         Fatos:
           é.pertencente.a: "BR_Req_de_Laje"
           ids.seção.especificação: "especificação"
@@ -24429,7 +24429,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_LAJ_039
-        classe: BIMBR.Requisito.E.Laje
+        classe: BIMBR.E.Laje
         Fatos:
           é.pertencente.a: "BR_Req_de_Laje"
           ids.seção.especificação: "especificação"
@@ -24449,7 +24449,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_LAJ_040
-        classe: BIMBR.Requisito.E.Laje
+        classe: BIMBR.E.Laje
         Fatos:
           é.pertencente.a: "BR_Req_de_Laje"
           ids.seção.especificação: "especificação"
@@ -24469,7 +24469,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_LAJ_041
-        classe: BIMBR.Requisito.E.Laje
+        classe: BIMBR.E.Laje
         Fatos:
           é.pertencente.a: "BR_Req_de_Laje"
           ids.seção.especificação: "especificação"
@@ -24489,7 +24489,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_LAJ_042
-        classe: BIMBR.Requisito.E.Laje
+        classe: BIMBR.E.Laje
         Fatos:
           é.pertencente.a: "BR_Req_de_Laje"
           ids.seção.especificação: "especificação"
@@ -24508,7 +24508,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_LAJ_043
-        classe: BIMBR.Requisito.E.Laje
+        classe: BIMBR.E.Laje
         Fatos:
           é.pertencente.a: "BR_Req_de_Laje"
           ids.seção.especificação: "especificação"
@@ -24527,7 +24527,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_LAJ_044
-        classe: BIMBR.Requisito.E.Laje
+        classe: BIMBR.E.Laje
         Fatos:
           é.pertencente.a: "BR_Req_de_Laje"
           ids.seção.especificação: "especificação"
@@ -24546,7 +24546,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_LAJ_045
-        classe: BIMBR.Requisito.E.Laje
+        classe: BIMBR.E.Laje
         Fatos:
           é.pertencente.a: "BR_Req_de_Laje"
           ids.seção.especificação: "especificação"
@@ -24565,7 +24565,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_LAJ_046
-        classe: BIMBR.Requisito.E.Laje
+        classe: BIMBR.E.Laje
         Fatos:
           é.pertencente.a: "BR_Req_de_Laje"
           ids.seção.especificação: "especificação"
@@ -24584,7 +24584,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_LAJ_047
-        classe: BIMBR.Requisito.E.Laje
+        classe: BIMBR.E.Laje
         Fatos:
           é.pertencente.a: "BR_Req_de_Laje"
           ids.seção.especificação: "especificação"
@@ -24603,7 +24603,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_LAJ_048
-        classe: BIMBR.Requisito.E.Laje
+        classe: BIMBR.E.Laje
         Fatos:
           é.pertencente.a: "BR_Req_de_Laje"
           ids.seção.especificação: "especificação"
@@ -24622,7 +24622,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_LAJ_049
-        classe: BIMBR.Requisito.E.Laje
+        classe: BIMBR.E.Laje
         Fatos:
           é.pertencente.a: "BR_Req_de_Laje"
           ids.seção.especificação: "especificação"
@@ -24641,7 +24641,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_LAJ_050
-        classe: BIMBR.Requisito.E.Laje
+        classe: BIMBR.E.Laje
         Fatos:
           é.pertencente.a: "BR_Req_de_Laje"
           ids.seção.especificação: "especificação"
@@ -24660,7 +24660,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_LAJ_051
-        classe: BIMBR.Requisito.E.Laje
+        classe: BIMBR.E.Laje
         Fatos:
           é.pertencente.a: "BR_Req_de_Laje"
           ids.seção.especificação: "especificação"
@@ -24679,7 +24679,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_LAJ_052
-        classe: BIMBR.Requisito.E.Laje
+        classe: BIMBR.E.Laje
         Fatos:
           é.pertencente.a: "BR_Req_de_Laje"
           ids.seção.especificação: "especificação"
@@ -24698,7 +24698,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_LAJ_053
-        classe: BIMBR.Requisito.E.Laje
+        classe: BIMBR.E.Laje
         Fatos:
           é.pertencente.a: "BR_Req_de_Laje"
           ids.seção.especificação: "especificação"
@@ -24718,7 +24718,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_LAJ_054
-        classe: BIMBR.Requisito.E.Laje
+        classe: BIMBR.E.Laje
         Fatos:
           é.pertencente.a: "BR_Req_de_Laje"
           ids.seção.especificação: "especificação"
@@ -24738,7 +24738,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_LAJ_055
-        classe: BIMBR.Requisito.E.Laje
+        classe: BIMBR.E.Laje
         Fatos:
           é.pertencente.a: "BR_Req_de_Laje"
           ids.seção.especificação: "especificação"
@@ -24758,7 +24758,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_LAJ_056
-        classe: BIMBR.Requisito.E.Laje
+        classe: BIMBR.E.Laje
         Fatos:
           é.pertencente.a: "BR_Req_de_Laje"
           ids.seção.especificação: "especificação"
@@ -24778,7 +24778,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_LAJ_057
-        classe: BIMBR.Requisito.E.Laje
+        classe: BIMBR.E.Laje
         Fatos:
           é.pertencente.a: "BR_Req_de_Laje"
           ids.seção.especificação: "especificação"
@@ -24798,7 +24798,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_LAJ_058
-        classe: BIMBR.Requisito.E.Laje
+        classe: BIMBR.E.Laje
         Fatos:
           é.pertencente.a: "BR_Req_de_Laje"
           ids.seção.especificação: "especificação"
@@ -24818,7 +24818,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_LAJ_059
-        classe: BIMBR.Requisito.E.Laje
+        classe: BIMBR.E.Laje
         Fatos:
           é.pertencente.a: "BR_Req_de_Laje"
           ids.seção.especificação: "especificação"
@@ -24838,7 +24838,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_LAJ_060
-        classe: BIMBR.Requisito.E.Laje
+        classe: BIMBR.E.Laje
         Fatos:
           é.pertencente.a: "BR_Req_de_Laje"
           ids.seção.especificação: "especificação"
@@ -24858,7 +24858,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_LAJ_061
-        classe: BIMBR.Requisito.E.Laje
+        classe: BIMBR.E.Laje
         Fatos:
           é.pertencente.a: "BR_Req_de_Laje"
           ids.seção.especificação: "especificação"
@@ -24877,7 +24877,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_LAJ_062
-        classe: BIMBR.Requisito.E.Laje
+        classe: BIMBR.E.Laje
         Fatos:
           é.pertencente.a: "BR_Req_de_Laje"
           ids.seção.especificação: "especificação"
@@ -24896,7 +24896,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_LAJ_063
-        classe: BIMBR.Requisito.E.Laje
+        classe: BIMBR.E.Laje
         Fatos:
           é.pertencente.a: "BR_Req_de_Laje"
           ids.seção.especificação: "especificação"
@@ -24915,7 +24915,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_LAJ_064
-        classe: BIMBR.Requisito.E.Laje
+        classe: BIMBR.E.Laje
         Fatos:
           é.pertencente.a: "BR_Req_de_Laje"
           ids.seção.especificação: "especificação"
@@ -24934,7 +24934,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_LAJ_065
-        classe: BIMBR.Requisito.E.Laje
+        classe: BIMBR.E.Laje
         Fatos:
           é.pertencente.a: "BR_Req_de_Laje"
           ids.seção.especificação: "especificação"
@@ -24953,7 +24953,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_LAJ_066
-        classe: BIMBR.Requisito.E.Laje
+        classe: BIMBR.E.Laje
         Fatos:
           é.pertencente.a: "BR_Req_de_Laje"
           ids.seção.especificação: "especificação"
@@ -24972,7 +24972,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_LAJ_067
-        classe: BIMBR.Requisito.E.Laje
+        classe: BIMBR.E.Laje
         Fatos:
           é.pertencente.a: "BR_Req_de_Laje"
           ids.seção.especificação: "especificação"
@@ -24991,7 +24991,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_LAJ_068
-        classe: BIMBR.Requisito.E.Laje
+        classe: BIMBR.E.Laje
         Fatos:
           é.pertencente.a: "BR_Req_de_Laje"
           ids.seção.especificação: "especificação"
@@ -25010,7 +25010,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_LAJ_069
-        classe: BIMBR.Requisito.E.Laje
+        classe: BIMBR.E.Laje
         Fatos:
           é.pertencente.a: "BR_Req_de_Laje"
           ids.seção.especificação: "especificação"
@@ -25029,7 +25029,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_LAJ_070
-        classe: BIMBR.Requisito.E.Laje
+        classe: BIMBR.E.Laje
         Fatos:
           é.pertencente.a: "BR_Req_de_Laje"
           ids.seção.especificação: "especificação"
@@ -25048,7 +25048,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_LAJ_071
-        classe: BIMBR.Requisito.E.Laje
+        classe: BIMBR.E.Laje
         Fatos:
           é.pertencente.a: "BR_Req_de_Laje"
           ids.seção.especificação: "especificação"
@@ -25067,7 +25067,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_LAJ_072
-        classe: BIMBR.Requisito.E.Laje
+        classe: BIMBR.E.Laje
         Fatos:
           é.pertencente.a: "BR_Req_de_Laje"
           ids.seção.especificação: "especificação"
@@ -25086,7 +25086,7 @@ Ontologia:
 
     - Indivíduo:
         nome: BR_Req_de_ParedeE
-        classe: BIMBR.Especificação.Estrutura
+        classe: BIMBR.Estrutura
         Fatos:
           é.pertencente.a: "Req_Nacional"
           ids.descrição: "Conteiner de especificação das Paredes estruturais do projeto. Em Fase de desenvolvimento."
@@ -25099,7 +25099,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_PAE_001
-        classe: BIMBR.Requisito.E.Parede
+        classe: BIMBR.E.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_ParedeE"
           ids.seção.especificação: "especificação"
@@ -25119,7 +25119,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_PAE_002
-        classe: BIMBR.Requisito.E.Parede
+        classe: BIMBR.E.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_ParedeE"
           ids.seção.especificação: "especificação"
@@ -25139,7 +25139,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_PAE_003
-        classe: BIMBR.Requisito.E.Parede
+        classe: BIMBR.E.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_ParedeE"
           ids.seção.especificação: "especificação"
@@ -25159,7 +25159,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_PAE_004
-        classe: BIMBR.Requisito.E.Parede
+        classe: BIMBR.E.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_ParedeE"
           ids.seção.especificação: "especificação"
@@ -25179,7 +25179,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_PAE_005
-        classe: BIMBR.Requisito.E.Parede
+        classe: BIMBR.E.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_ParedeE"
           ids.seção.especificação: "especificação"
@@ -25199,7 +25199,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_PAE_006
-        classe: BIMBR.Requisito.E.Parede
+        classe: BIMBR.E.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_ParedeE"
           ids.seção.especificação: "especificação"
@@ -25219,7 +25219,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_PAE_007
-        classe: BIMBR.Requisito.E.Parede
+        classe: BIMBR.E.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_ParedeE"
           ids.seção.especificação: "especificação"
@@ -25239,7 +25239,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_PAE_008
-        classe: BIMBR.Requisito.E.Parede
+        classe: BIMBR.E.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_ParedeE"
           ids.seção.especificação: "especificação"
@@ -25259,7 +25259,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_PAE_009
-        classe: BIMBR.Requisito.E.Parede
+        classe: BIMBR.E.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_ParedeE"
           ids.seção.especificação: "especificação"
@@ -25278,7 +25278,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_PAE_010
-        classe: BIMBR.Requisito.E.Parede
+        classe: BIMBR.E.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_ParedeE"
           ids.seção.especificação: "especificação"
@@ -25298,7 +25298,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_PAE_011
-        classe: BIMBR.Requisito.E.Parede
+        classe: BIMBR.E.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_ParedeE"
           ids.seção.especificação: "especificação"
@@ -25318,7 +25318,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_PAE_012
-        classe: BIMBR.Requisito.E.Parede
+        classe: BIMBR.E.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_ParedeE"
           ids.seção.especificação: "especificação"
@@ -25337,7 +25337,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_PAE_013
-        classe: BIMBR.Requisito.E.Parede
+        classe: BIMBR.E.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_ParedeE"
           ids.seção.especificação: "especificação"
@@ -25357,7 +25357,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_PAE_014
-        classe: BIMBR.Requisito.E.Parede
+        classe: BIMBR.E.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_ParedeE"
           ids.seção.especificação: "especificação"
@@ -25376,7 +25376,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_PAE_015
-        classe: BIMBR.Requisito.E.Parede
+        classe: BIMBR.E.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_ParedeE"
           ids.seção.especificação: "especificação"
@@ -25396,7 +25396,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_PAE_016
-        classe: BIMBR.Requisito.E.Parede
+        classe: BIMBR.E.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_ParedeE"
           ids.seção.especificação: "especificação"
@@ -25416,7 +25416,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_PAE_017
-        classe: BIMBR.Requisito.E.Parede
+        classe: BIMBR.E.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_ParedeE"
           ids.seção.especificação: "especificação"
@@ -25435,7 +25435,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_PAE_018
-        classe: BIMBR.Requisito.E.Parede
+        classe: BIMBR.E.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_ParedeE"
           ids.seção.especificação: "especificação"
@@ -25455,7 +25455,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_PAE_019
-        classe: BIMBR.Requisito.E.Parede
+        classe: BIMBR.E.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_ParedeE"
           ids.seção.especificação: "especificação"
@@ -25475,7 +25475,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_PAE_020
-        classe: BIMBR.Requisito.E.Parede
+        classe: BIMBR.E.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_ParedeE"
           ids.seção.especificação: "especificação"
@@ -25494,7 +25494,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_PAE_021
-        classe: BIMBR.Requisito.E.Parede
+        classe: BIMBR.E.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_ParedeE"
           ids.seção.especificação: "especificação"
@@ -25514,7 +25514,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_PAE_022
-        classe: BIMBR.Requisito.E.Parede
+        classe: BIMBR.E.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_ParedeE"
           ids.seção.especificação: "especificação"
@@ -25534,7 +25534,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_PAE_023
-        classe: BIMBR.Requisito.E.Parede
+        classe: BIMBR.E.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_ParedeE"
           ids.seção.especificação: "especificação"
@@ -25553,7 +25553,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_PAE_024
-        classe: BIMBR.Requisito.E.Parede
+        classe: BIMBR.E.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_ParedeE"
           ids.seção.especificação: "especificação"
@@ -25573,7 +25573,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_PAE_025
-        classe: BIMBR.Requisito.E.Parede
+        classe: BIMBR.E.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_ParedeE"
           ids.seção.especificação: "especificação"
@@ -25593,7 +25593,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_PAE_026
-        classe: BIMBR.Requisito.E.Parede
+        classe: BIMBR.E.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_ParedeE"
           ids.seção.especificação: "especificação"
@@ -25612,7 +25612,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_PAE_027
-        classe: BIMBR.Requisito.E.Parede
+        classe: BIMBR.E.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_ParedeE"
           ids.seção.especificação: "especificação"
@@ -25632,7 +25632,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_PAE_028
-        classe: BIMBR.Requisito.E.Parede
+        classe: BIMBR.E.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_ParedeE"
           ids.seção.especificação: "especificação"
@@ -25652,7 +25652,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_PAE_029
-        classe: BIMBR.Requisito.E.Parede
+        classe: BIMBR.E.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_ParedeE"
           ids.seção.especificação: "especificação"
@@ -25672,7 +25672,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_PAE_030
-        classe: BIMBR.Requisito.E.Parede
+        classe: BIMBR.E.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_ParedeE"
           ids.seção.especificação: "especificação"
@@ -25692,7 +25692,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_PAE_031
-        classe: BIMBR.Requisito.E.Parede
+        classe: BIMBR.E.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_ParedeE"
           ids.seção.especificação: "especificação"
@@ -25712,7 +25712,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_PAE_032
-        classe: BIMBR.Requisito.E.Parede
+        classe: BIMBR.E.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_ParedeE"
           ids.seção.especificação: "especificação"
@@ -25732,7 +25732,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_PAE_033
-        classe: BIMBR.Requisito.E.Parede
+        classe: BIMBR.E.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_ParedeE"
           ids.seção.especificação: "especificação"
@@ -25752,7 +25752,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_PAE_034
-        classe: BIMBR.Requisito.E.Parede
+        classe: BIMBR.E.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_ParedeE"
           ids.seção.especificação: "especificação"
@@ -25772,7 +25772,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_PAE_035
-        classe: BIMBR.Requisito.E.Parede
+        classe: BIMBR.E.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_ParedeE"
           ids.seção.especificação: "especificação"
@@ -25792,7 +25792,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_PAE_036
-        classe: BIMBR.Requisito.E.Parede
+        classe: BIMBR.E.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_ParedeE"
           ids.seção.especificação: "especificação"
@@ -25812,7 +25812,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_PAE_037
-        classe: BIMBR.Requisito.E.Parede
+        classe: BIMBR.E.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_ParedeE"
           ids.seção.especificação: "especificação"
@@ -25832,7 +25832,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_PAE_038
-        classe: BIMBR.Requisito.E.Parede
+        classe: BIMBR.E.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_ParedeE"
           ids.seção.especificação: "especificação"
@@ -25852,7 +25852,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_PAE_039
-        classe: BIMBR.Requisito.E.Parede
+        classe: BIMBR.E.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_ParedeE"
           ids.seção.especificação: "especificação"
@@ -25872,7 +25872,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_PAE_040
-        classe: BIMBR.Requisito.E.Parede
+        classe: BIMBR.E.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_ParedeE"
           ids.seção.especificação: "especificação"
@@ -25892,7 +25892,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_PAE_041
-        classe: BIMBR.Requisito.E.Parede
+        classe: BIMBR.E.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_ParedeE"
           ids.seção.especificação: "especificação"
@@ -25912,7 +25912,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_PAE_042
-        classe: BIMBR.Requisito.E.Parede
+        classe: BIMBR.E.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_ParedeE"
           ids.seção.especificação: "especificação"
@@ -25931,7 +25931,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_PAE_043
-        classe: BIMBR.Requisito.E.Parede
+        classe: BIMBR.E.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_ParedeE"
           ids.seção.especificação: "especificação"
@@ -25950,7 +25950,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_PAE_044
-        classe: BIMBR.Requisito.E.Parede
+        classe: BIMBR.E.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_ParedeE"
           ids.seção.especificação: "especificação"
@@ -25969,7 +25969,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_PAE_045
-        classe: BIMBR.Requisito.E.Parede
+        classe: BIMBR.E.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_ParedeE"
           ids.seção.especificação: "especificação"
@@ -25988,7 +25988,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_PAE_046
-        classe: BIMBR.Requisito.E.Parede
+        classe: BIMBR.E.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_ParedeE"
           ids.seção.especificação: "especificação"
@@ -26007,7 +26007,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_PAE_047
-        classe: BIMBR.Requisito.E.Parede
+        classe: BIMBR.E.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_ParedeE"
           ids.seção.especificação: "especificação"
@@ -26026,7 +26026,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_PAE_048
-        classe: BIMBR.Requisito.E.Parede
+        classe: BIMBR.E.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_ParedeE"
           ids.seção.especificação: "especificação"
@@ -26045,7 +26045,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_PAE_049
-        classe: BIMBR.Requisito.E.Parede
+        classe: BIMBR.E.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_ParedeE"
           ids.seção.especificação: "especificação"
@@ -26064,7 +26064,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_PAE_050
-        classe: BIMBR.Requisito.E.Parede
+        classe: BIMBR.E.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_ParedeE"
           ids.seção.especificação: "especificação"
@@ -26083,7 +26083,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_PAE_051
-        classe: BIMBR.Requisito.E.Parede
+        classe: BIMBR.E.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_ParedeE"
           ids.seção.especificação: "especificação"
@@ -26102,7 +26102,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_PAE_052
-        classe: BIMBR.Requisito.E.Parede
+        classe: BIMBR.E.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_ParedeE"
           ids.seção.especificação: "especificação"
@@ -26121,7 +26121,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_PAE_053
-        classe: BIMBR.Requisito.E.Parede
+        classe: BIMBR.E.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_ParedeE"
           ids.seção.especificação: "especificação"
@@ -26141,7 +26141,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_PAE_054
-        classe: BIMBR.Requisito.E.Parede
+        classe: BIMBR.E.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_ParedeE"
           ids.seção.especificação: "especificação"
@@ -26161,7 +26161,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_PAE_055
-        classe: BIMBR.Requisito.E.Parede
+        classe: BIMBR.E.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_ParedeE"
           ids.seção.especificação: "especificação"
@@ -26181,7 +26181,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_PAE_056
-        classe: BIMBR.Requisito.E.Parede
+        classe: BIMBR.E.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_ParedeE"
           ids.seção.especificação: "especificação"
@@ -26201,7 +26201,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_PAE_057
-        classe: BIMBR.Requisito.E.Parede
+        classe: BIMBR.E.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_ParedeE"
           ids.seção.especificação: "especificação"
@@ -26220,7 +26220,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_PAE_058
-        classe: BIMBR.Requisito.E.Parede
+        classe: BIMBR.E.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_ParedeE"
           ids.seção.especificação: "especificação"
@@ -26239,7 +26239,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_PAE_059
-        classe: BIMBR.Requisito.E.Parede
+        classe: BIMBR.E.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_ParedeE"
           ids.seção.especificação: "especificação"
@@ -26258,7 +26258,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_PAE_060
-        classe: BIMBR.Requisito.E.Parede
+        classe: BIMBR.E.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_ParedeE"
           ids.seção.especificação: "especificação"
@@ -26277,7 +26277,7 @@ Ontologia:
 
     - Indivíduo:
         nome: BR_Req_de_Pilar
-        classe: BIMBR.Especificação.Estrutura
+        classe: BIMBR.Estrutura
         Fatos:
           é.pertencente.a: "Req_Nacional"
           ids.descrição: "Conteiner de especificação de Pilares estruturais do projeto. Em Fase de desenvolvimento."
@@ -26290,7 +26290,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_PIL_001
-        classe: BIMBR.Requisito.E.Pilar
+        classe: BIMBR.E.Pilar
         Fatos:
           é.pertencente.a: "BR_Req_de_Pilar"
           ids.seção.especificação: "especificação"
@@ -26310,7 +26310,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_PIL_002
-        classe: BIMBR.Requisito.E.Pilar
+        classe: BIMBR.E.Pilar
         Fatos:
           é.pertencente.a: "BR_Req_de_Pilar"
           ids.seção.especificação: "especificação"
@@ -26330,7 +26330,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_PIL_003
-        classe: BIMBR.Requisito.E.Pilar
+        classe: BIMBR.E.Pilar
         Fatos:
           é.pertencente.a: "BR_Req_de_Pilar"
           ids.seção.especificação: "especificação"
@@ -26350,7 +26350,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_PIL_004
-        classe: BIMBR.Requisito.E.Pilar
+        classe: BIMBR.E.Pilar
         Fatos:
           é.pertencente.a: "BR_Req_de_Pilar"
           ids.seção.especificação: "especificação"
@@ -26370,7 +26370,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_PIL_005
-        classe: BIMBR.Requisito.E.Pilar
+        classe: BIMBR.E.Pilar
         Fatos:
           é.pertencente.a: "BR_Req_de_Pilar"
           ids.seção.especificação: "especificação"
@@ -26390,7 +26390,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_PIL_006
-        classe: BIMBR.Requisito.E.Pilar
+        classe: BIMBR.E.Pilar
         Fatos:
           é.pertencente.a: "BR_Req_de_Pilar"
           ids.seção.especificação: "especificação"
@@ -26410,7 +26410,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_PIL_007
-        classe: BIMBR.Requisito.E.Pilar
+        classe: BIMBR.E.Pilar
         Fatos:
           é.pertencente.a: "BR_Req_de_Pilar"
           ids.seção.especificação: "especificação"
@@ -26430,7 +26430,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_PIL_008
-        classe: BIMBR.Requisito.E.Pilar
+        classe: BIMBR.E.Pilar
         Fatos:
           é.pertencente.a: "BR_Req_de_Pilar"
           ids.seção.especificação: "especificação"
@@ -26450,7 +26450,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_PIL_009
-        classe: BIMBR.Requisito.E.Pilar
+        classe: BIMBR.E.Pilar
         Fatos:
           é.pertencente.a: "BR_Req_de_Pilar"
           ids.seção.especificação: "especificação"
@@ -26469,7 +26469,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_PIL_010
-        classe: BIMBR.Requisito.E.Pilar
+        classe: BIMBR.E.Pilar
         Fatos:
           é.pertencente.a: "BR_Req_de_Pilar"
           ids.seção.especificação: "especificação"
@@ -26489,7 +26489,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_PIL_011
-        classe: BIMBR.Requisito.E.Pilar
+        classe: BIMBR.E.Pilar
         Fatos:
           é.pertencente.a: "BR_Req_de_Pilar"
           ids.seção.especificação: "especificação"
@@ -26509,7 +26509,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_PIL_012
-        classe: BIMBR.Requisito.E.Pilar
+        classe: BIMBR.E.Pilar
         Fatos:
           é.pertencente.a: "BR_Req_de_Pilar"
           ids.seção.especificação: "especificação"
@@ -26528,7 +26528,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_PIL_013
-        classe: BIMBR.Requisito.E.Pilar
+        classe: BIMBR.E.Pilar
         Fatos:
           é.pertencente.a: "BR_Req_de_Pilar"
           ids.seção.especificação: "especificação"
@@ -26548,7 +26548,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_PIL_014
-        classe: BIMBR.Requisito.E.Pilar
+        classe: BIMBR.E.Pilar
         Fatos:
           é.pertencente.a: "BR_Req_de_Pilar"
           ids.seção.especificação: "especificação"
@@ -26567,7 +26567,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_PIL_015
-        classe: BIMBR.Requisito.E.Pilar
+        classe: BIMBR.E.Pilar
         Fatos:
           é.pertencente.a: "BR_Req_de_Pilar"
           ids.seção.especificação: "especificação"
@@ -26587,7 +26587,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_PIL_016
-        classe: BIMBR.Requisito.E.Pilar
+        classe: BIMBR.E.Pilar
         Fatos:
           é.pertencente.a: "BR_Req_de_Pilar"
           ids.seção.especificação: "especificação"
@@ -26607,7 +26607,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_PIL_017
-        classe: BIMBR.Requisito.E.Pilar
+        classe: BIMBR.E.Pilar
         Fatos:
           é.pertencente.a: "BR_Req_de_Pilar"
           ids.seção.especificação: "especificação"
@@ -26626,7 +26626,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_PIL_018
-        classe: BIMBR.Requisito.E.Pilar
+        classe: BIMBR.E.Pilar
         Fatos:
           é.pertencente.a: "BR_Req_de_Pilar"
           ids.seção.especificação: "especificação"
@@ -26646,7 +26646,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_PIL_019
-        classe: BIMBR.Requisito.E.Pilar
+        classe: BIMBR.E.Pilar
         Fatos:
           é.pertencente.a: "BR_Req_de_Pilar"
           ids.seção.especificação: "especificação"
@@ -26666,7 +26666,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_PIL_020
-        classe: BIMBR.Requisito.E.Pilar
+        classe: BIMBR.E.Pilar
         Fatos:
           é.pertencente.a: "BR_Req_de_Pilar"
           ids.seção.especificação: "especificação"
@@ -26685,7 +26685,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_PIL_021
-        classe: BIMBR.Requisito.E.Pilar
+        classe: BIMBR.E.Pilar
         Fatos:
           é.pertencente.a: "BR_Req_de_Pilar"
           ids.seção.especificação: "especificação"
@@ -26705,7 +26705,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_PIL_022
-        classe: BIMBR.Requisito.E.Pilar
+        classe: BIMBR.E.Pilar
         Fatos:
           é.pertencente.a: "BR_Req_de_Pilar"
           ids.seção.especificação: "especificação"
@@ -26725,7 +26725,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_PIL_023
-        classe: BIMBR.Requisito.E.Pilar
+        classe: BIMBR.E.Pilar
         Fatos:
           é.pertencente.a: "BR_Req_de_Pilar"
           ids.seção.especificação: "especificação"
@@ -26744,7 +26744,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_PIL_024
-        classe: BIMBR.Requisito.E.Pilar
+        classe: BIMBR.E.Pilar
         Fatos:
           é.pertencente.a: "BR_Req_de_Pilar"
           ids.seção.especificação: "especificação"
@@ -26764,7 +26764,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_PIL_025
-        classe: BIMBR.Requisito.E.Pilar
+        classe: BIMBR.E.Pilar
         Fatos:
           é.pertencente.a: "BR_Req_de_Pilar"
           ids.seção.especificação: "especificação"
@@ -26784,7 +26784,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_PIL_026
-        classe: BIMBR.Requisito.E.Pilar
+        classe: BIMBR.E.Pilar
         Fatos:
           é.pertencente.a: "BR_Req_de_Pilar"
           ids.seção.especificação: "especificação"
@@ -26803,7 +26803,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_PIL_027
-        classe: BIMBR.Requisito.E.Pilar
+        classe: BIMBR.E.Pilar
         Fatos:
           é.pertencente.a: "BR_Req_de_Pilar"
           ids.seção.especificação: "especificação"
@@ -26823,7 +26823,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_PIL_028
-        classe: BIMBR.Requisito.E.Pilar
+        classe: BIMBR.E.Pilar
         Fatos:
           é.pertencente.a: "BR_Req_de_Pilar"
           ids.seção.especificação: "especificação"
@@ -26843,7 +26843,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_PIL_029
-        classe: BIMBR.Requisito.E.Pilar
+        classe: BIMBR.E.Pilar
         Fatos:
           é.pertencente.a: "BR_Req_de_Pilar"
           ids.seção.especificação: "especificação"
@@ -26863,7 +26863,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_PIL_030
-        classe: BIMBR.Requisito.E.Pilar
+        classe: BIMBR.E.Pilar
         Fatos:
           é.pertencente.a: "BR_Req_de_Pilar"
           ids.seção.especificação: "especificação"
@@ -26883,7 +26883,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_PIL_031
-        classe: BIMBR.Requisito.E.Pilar
+        classe: BIMBR.E.Pilar
         Fatos:
           é.pertencente.a: "BR_Req_de_Pilar"
           ids.seção.especificação: "especificação"
@@ -26903,7 +26903,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_PIL_032
-        classe: BIMBR.Requisito.E.Pilar
+        classe: BIMBR.E.Pilar
         Fatos:
           é.pertencente.a: "BR_Req_de_Pilar"
           ids.seção.especificação: "especificação"
@@ -26923,7 +26923,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_PIL_033
-        classe: BIMBR.Requisito.E.Pilar
+        classe: BIMBR.E.Pilar
         Fatos:
           é.pertencente.a: "BR_Req_de_Pilar"
           ids.seção.especificação: "especificação"
@@ -26943,7 +26943,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_PIL_034
-        classe: BIMBR.Requisito.E.Pilar
+        classe: BIMBR.E.Pilar
         Fatos:
           é.pertencente.a: "BR_Req_de_Pilar"
           ids.seção.especificação: "especificação"
@@ -26963,7 +26963,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_PIL_035
-        classe: BIMBR.Requisito.E.Pilar
+        classe: BIMBR.E.Pilar
         Fatos:
           é.pertencente.a: "BR_Req_de_Pilar"
           ids.seção.especificação: "especificação"
@@ -26983,7 +26983,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_PIL_036
-        classe: BIMBR.Requisito.E.Pilar
+        classe: BIMBR.E.Pilar
         Fatos:
           é.pertencente.a: "BR_Req_de_Pilar"
           ids.seção.especificação: "especificação"
@@ -27003,7 +27003,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_PIL_037
-        classe: BIMBR.Requisito.E.Pilar
+        classe: BIMBR.E.Pilar
         Fatos:
           é.pertencente.a: "BR_Req_de_Pilar"
           ids.seção.especificação: "especificação"
@@ -27023,7 +27023,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_PIL_038
-        classe: BIMBR.Requisito.E.Pilar
+        classe: BIMBR.E.Pilar
         Fatos:
           é.pertencente.a: "BR_Req_de_Pilar"
           ids.seção.especificação: "especificação"
@@ -27043,7 +27043,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_PIL_039
-        classe: BIMBR.Requisito.E.Pilar
+        classe: BIMBR.E.Pilar
         Fatos:
           é.pertencente.a: "BR_Req_de_Pilar"
           ids.seção.especificação: "especificação"
@@ -27063,7 +27063,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_PIL_040
-        classe: BIMBR.Requisito.E.Pilar
+        classe: BIMBR.E.Pilar
         Fatos:
           é.pertencente.a: "BR_Req_de_Pilar"
           ids.seção.especificação: "especificação"
@@ -27083,7 +27083,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_PIL_041
-        classe: BIMBR.Requisito.E.Pilar
+        classe: BIMBR.E.Pilar
         Fatos:
           é.pertencente.a: "BR_Req_de_Pilar"
           ids.seção.especificação: "especificação"
@@ -27103,7 +27103,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_PIL_042
-        classe: BIMBR.Requisito.E.Pilar
+        classe: BIMBR.E.Pilar
         Fatos:
           é.pertencente.a: "BR_Req_de_Pilar"
           ids.seção.especificação: "especificação"
@@ -27122,7 +27122,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_PIL_043
-        classe: BIMBR.Requisito.E.Pilar
+        classe: BIMBR.E.Pilar
         Fatos:
           é.pertencente.a: "BR_Req_de_Pilar"
           ids.seção.especificação: "especificação"
@@ -27141,7 +27141,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_PIL_044
-        classe: BIMBR.Requisito.E.Pilar
+        classe: BIMBR.E.Pilar
         Fatos:
           é.pertencente.a: "BR_Req_de_Pilar"
           ids.seção.especificação: "especificação"
@@ -27160,7 +27160,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_PIL_045
-        classe: BIMBR.Requisito.E.Pilar
+        classe: BIMBR.E.Pilar
         Fatos:
           é.pertencente.a: "BR_Req_de_Pilar"
           ids.seção.especificação: "especificação"
@@ -27179,7 +27179,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_PIL_046
-        classe: BIMBR.Requisito.E.Pilar
+        classe: BIMBR.E.Pilar
         Fatos:
           é.pertencente.a: "BR_Req_de_Pilar"
           ids.seção.especificação: "especificação"
@@ -27198,7 +27198,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_PIL_047
-        classe: BIMBR.Requisito.E.Pilar
+        classe: BIMBR.E.Pilar
         Fatos:
           é.pertencente.a: "BR_Req_de_Pilar"
           ids.seção.especificação: "especificação"
@@ -27217,7 +27217,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_PIL_048
-        classe: BIMBR.Requisito.E.Pilar
+        classe: BIMBR.E.Pilar
         Fatos:
           é.pertencente.a: "BR_Req_de_Pilar"
           ids.seção.especificação: "especificação"
@@ -27236,7 +27236,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_PIL_049
-        classe: BIMBR.Requisito.E.Pilar
+        classe: BIMBR.E.Pilar
         Fatos:
           é.pertencente.a: "BR_Req_de_Pilar"
           ids.seção.especificação: "especificação"
@@ -27255,7 +27255,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_PIL_050
-        classe: BIMBR.Requisito.E.Pilar
+        classe: BIMBR.E.Pilar
         Fatos:
           é.pertencente.a: "BR_Req_de_Pilar"
           ids.seção.especificação: "especificação"
@@ -27274,7 +27274,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_PIL_051
-        classe: BIMBR.Requisito.E.Pilar
+        classe: BIMBR.E.Pilar
         Fatos:
           é.pertencente.a: "BR_Req_de_Pilar"
           ids.seção.especificação: "especificação"
@@ -27293,7 +27293,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_PIL_052
-        classe: BIMBR.Requisito.E.Pilar
+        classe: BIMBR.E.Pilar
         Fatos:
           é.pertencente.a: "BR_Req_de_Pilar"
           ids.seção.especificação: "especificação"
@@ -27312,7 +27312,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_PIL_053
-        classe: BIMBR.Requisito.E.Pilar
+        classe: BIMBR.E.Pilar
         Fatos:
           é.pertencente.a: "BR_Req_de_Pilar"
           ids.seção.especificação: "especificação"
@@ -27332,7 +27332,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_PIL_054
-        classe: BIMBR.Requisito.E.Pilar
+        classe: BIMBR.E.Pilar
         Fatos:
           é.pertencente.a: "BR_Req_de_Pilar"
           ids.seção.especificação: "especificação"
@@ -27352,7 +27352,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_PIL_055
-        classe: BIMBR.Requisito.E.Pilar
+        classe: BIMBR.E.Pilar
         Fatos:
           é.pertencente.a: "BR_Req_de_Pilar"
           ids.seção.especificação: "especificação"
@@ -27372,7 +27372,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_PIL_056
-        classe: BIMBR.Requisito.E.Pilar
+        classe: BIMBR.E.Pilar
         Fatos:
           é.pertencente.a: "BR_Req_de_Pilar"
           ids.seção.especificação: "especificação"
@@ -27392,7 +27392,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_PIL_057
-        classe: BIMBR.Requisito.E.Pilar
+        classe: BIMBR.E.Pilar
         Fatos:
           é.pertencente.a: "BR_Req_de_Pilar"
           ids.seção.especificação: "especificação"
@@ -27412,7 +27412,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_PIL_058
-        classe: BIMBR.Requisito.E.Pilar
+        classe: BIMBR.E.Pilar
         Fatos:
           é.pertencente.a: "BR_Req_de_Pilar"
           ids.seção.especificação: "especificação"
@@ -27432,7 +27432,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_PIL_059
-        classe: BIMBR.Requisito.E.Pilar
+        classe: BIMBR.E.Pilar
         Fatos:
           é.pertencente.a: "BR_Req_de_Pilar"
           ids.seção.especificação: "especificação"
@@ -27452,7 +27452,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_PIL_060
-        classe: BIMBR.Requisito.E.Pilar
+        classe: BIMBR.E.Pilar
         Fatos:
           é.pertencente.a: "BR_Req_de_Pilar"
           ids.seção.especificação: "especificação"
@@ -27472,7 +27472,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_PIL_061
-        classe: BIMBR.Requisito.E.Pilar
+        classe: BIMBR.E.Pilar
         Fatos:
           é.pertencente.a: "BR_Req_de_Pilar"
           ids.seção.especificação: "especificação"
@@ -27491,7 +27491,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_PIL_062
-        classe: BIMBR.Requisito.E.Pilar
+        classe: BIMBR.E.Pilar
         Fatos:
           é.pertencente.a: "BR_Req_de_Pilar"
           ids.seção.especificação: "especificação"
@@ -27510,7 +27510,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_PIL_063
-        classe: BIMBR.Requisito.E.Pilar
+        classe: BIMBR.E.Pilar
         Fatos:
           é.pertencente.a: "BR_Req_de_Pilar"
           ids.seção.especificação: "especificação"
@@ -27529,7 +27529,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_PIL_064
-        classe: BIMBR.Requisito.E.Pilar
+        classe: BIMBR.E.Pilar
         Fatos:
           é.pertencente.a: "BR_Req_de_Pilar"
           ids.seção.especificação: "especificação"
@@ -27548,7 +27548,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_PIL_065
-        classe: BIMBR.Requisito.E.Pilar
+        classe: BIMBR.E.Pilar
         Fatos:
           é.pertencente.a: "BR_Req_de_Pilar"
           ids.seção.especificação: "especificação"
@@ -27567,7 +27567,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_PIL_066
-        classe: BIMBR.Requisito.E.Pilar
+        classe: BIMBR.E.Pilar
         Fatos:
           é.pertencente.a: "BR_Req_de_Pilar"
           ids.seção.especificação: "especificação"
@@ -27586,7 +27586,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_PIL_067
-        classe: BIMBR.Requisito.E.Pilar
+        classe: BIMBR.E.Pilar
         Fatos:
           é.pertencente.a: "BR_Req_de_Pilar"
           ids.seção.especificação: "especificação"
@@ -27605,7 +27605,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_PIL_068
-        classe: BIMBR.Requisito.E.Pilar
+        classe: BIMBR.E.Pilar
         Fatos:
           é.pertencente.a: "BR_Req_de_Pilar"
           ids.seção.especificação: "especificação"
@@ -27624,7 +27624,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_PIL_069
-        classe: BIMBR.Requisito.E.Pilar
+        classe: BIMBR.E.Pilar
         Fatos:
           é.pertencente.a: "BR_Req_de_Pilar"
           ids.seção.especificação: "especificação"
@@ -27643,7 +27643,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_PIL_070
-        classe: BIMBR.Requisito.E.Pilar
+        classe: BIMBR.E.Pilar
         Fatos:
           é.pertencente.a: "BR_Req_de_Pilar"
           ids.seção.especificação: "especificação"
@@ -27662,7 +27662,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_PIL_071
-        classe: BIMBR.Requisito.E.Pilar
+        classe: BIMBR.E.Pilar
         Fatos:
           é.pertencente.a: "BR_Req_de_Pilar"
           ids.seção.especificação: "especificação"
@@ -27681,7 +27681,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_PIL_072
-        classe: BIMBR.Requisito.E.Pilar
+        classe: BIMBR.E.Pilar
         Fatos:
           é.pertencente.a: "BR_Req_de_Pilar"
           ids.seção.especificação: "especificação"
@@ -27700,7 +27700,7 @@ Ontologia:
 
     - Indivíduo:
         nome: BR_Req_de_Viga
-        classe: BIMBR.Especificação.Estrutura
+        classe: BIMBR.Estrutura
         Fatos:
           é.pertencente.a: "Req_Nacional"
           ids.descrição: "Conteiner de especificação das Vigas estruturais do projeto. Em Fase de desenvolvimento."
@@ -27713,7 +27713,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_VIG_001
-        classe: BIMBR.Requisito.E.Viga
+        classe: BIMBR.E.Viga
         Fatos:
           é.pertencente.a: "BR_Req_de_Viga"
           ids.seção.especificação: "especificação"
@@ -27733,7 +27733,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_VIG_002
-        classe: BIMBR.Requisito.E.Viga
+        classe: BIMBR.E.Viga
         Fatos:
           é.pertencente.a: "BR_Req_de_Viga"
           ids.seção.especificação: "especificação"
@@ -27753,7 +27753,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_VIG_003
-        classe: BIMBR.Requisito.E.Viga
+        classe: BIMBR.E.Viga
         Fatos:
           é.pertencente.a: "BR_Req_de_Viga"
           ids.seção.especificação: "especificação"
@@ -27773,7 +27773,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_VIG_004
-        classe: BIMBR.Requisito.E.Viga
+        classe: BIMBR.E.Viga
         Fatos:
           é.pertencente.a: "BR_Req_de_Viga"
           ids.seção.especificação: "especificação"
@@ -27793,7 +27793,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_VIG_005
-        classe: BIMBR.Requisito.E.Viga
+        classe: BIMBR.E.Viga
         Fatos:
           é.pertencente.a: "BR_Req_de_Viga"
           ids.seção.especificação: "especificação"
@@ -27813,7 +27813,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_VIG_006
-        classe: BIMBR.Requisito.E.Viga
+        classe: BIMBR.E.Viga
         Fatos:
           é.pertencente.a: "BR_Req_de_Viga"
           ids.seção.especificação: "especificação"
@@ -27833,7 +27833,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_VIG_007
-        classe: BIMBR.Requisito.E.Viga
+        classe: BIMBR.E.Viga
         Fatos:
           é.pertencente.a: "BR_Req_de_Viga"
           ids.seção.especificação: "especificação"
@@ -27853,7 +27853,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_VIG_008
-        classe: BIMBR.Requisito.E.Viga
+        classe: BIMBR.E.Viga
         Fatos:
           é.pertencente.a: "BR_Req_de_Viga"
           ids.seção.especificação: "especificação"
@@ -27873,7 +27873,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_VIG_009
-        classe: BIMBR.Requisito.E.Viga
+        classe: BIMBR.E.Viga
         Fatos:
           é.pertencente.a: "BR_Req_de_Viga"
           ids.seção.especificação: "especificação"
@@ -27892,7 +27892,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_VIG_010
-        classe: BIMBR.Requisito.E.Viga
+        classe: BIMBR.E.Viga
         Fatos:
           é.pertencente.a: "BR_Req_de_Viga"
           ids.seção.especificação: "especificação"
@@ -27912,7 +27912,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_VIG_011
-        classe: BIMBR.Requisito.E.Viga
+        classe: BIMBR.E.Viga
         Fatos:
           é.pertencente.a: "BR_Req_de_Viga"
           ids.seção.especificação: "especificação"
@@ -27932,7 +27932,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_VIG_012
-        classe: BIMBR.Requisito.E.Viga
+        classe: BIMBR.E.Viga
         Fatos:
           é.pertencente.a: "BR_Req_de_Viga"
           ids.seção.especificação: "especificação"
@@ -27951,7 +27951,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_VIG_013
-        classe: BIMBR.Requisito.E.Viga
+        classe: BIMBR.E.Viga
         Fatos:
           é.pertencente.a: "BR_Req_de_Viga"
           ids.seção.especificação: "especificação"
@@ -27971,7 +27971,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_VIG_014
-        classe: BIMBR.Requisito.E.Viga
+        classe: BIMBR.E.Viga
         Fatos:
           é.pertencente.a: "BR_Req_de_Viga"
           ids.seção.especificação: "especificação"
@@ -27990,7 +27990,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_VIG_015
-        classe: BIMBR.Requisito.E.Viga
+        classe: BIMBR.E.Viga
         Fatos:
           é.pertencente.a: "BR_Req_de_Viga"
           ids.seção.especificação: "especificação"
@@ -28010,7 +28010,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_VIG_016
-        classe: BIMBR.Requisito.E.Viga
+        classe: BIMBR.E.Viga
         Fatos:
           é.pertencente.a: "BR_Req_de_Viga"
           ids.seção.especificação: "especificação"
@@ -28030,7 +28030,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_VIG_017
-        classe: BIMBR.Requisito.E.Viga
+        classe: BIMBR.E.Viga
         Fatos:
           é.pertencente.a: "BR_Req_de_Viga"
           ids.seção.especificação: "especificação"
@@ -28049,7 +28049,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_VIG_018
-        classe: BIMBR.Requisito.E.Viga
+        classe: BIMBR.E.Viga
         Fatos:
           é.pertencente.a: "BR_Req_de_Viga"
           ids.seção.especificação: "especificação"
@@ -28069,7 +28069,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_VIG_019
-        classe: BIMBR.Requisito.E.Viga
+        classe: BIMBR.E.Viga
         Fatos:
           é.pertencente.a: "BR_Req_de_Viga"
           ids.seção.especificação: "especificação"
@@ -28089,7 +28089,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_VIG_020
-        classe: BIMBR.Requisito.E.Viga
+        classe: BIMBR.E.Viga
         Fatos:
           é.pertencente.a: "BR_Req_de_Viga"
           ids.seção.especificação: "especificação"
@@ -28108,7 +28108,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_VIG_021
-        classe: BIMBR.Requisito.E.Viga
+        classe: BIMBR.E.Viga
         Fatos:
           é.pertencente.a: "BR_Req_de_Viga"
           ids.seção.especificação: "especificação"
@@ -28128,7 +28128,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_VIG_022
-        classe: BIMBR.Requisito.E.Viga
+        classe: BIMBR.E.Viga
         Fatos:
           é.pertencente.a: "BR_Req_de_Viga"
           ids.seção.especificação: "especificação"
@@ -28148,7 +28148,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_VIG_023
-        classe: BIMBR.Requisito.E.Viga
+        classe: BIMBR.E.Viga
         Fatos:
           é.pertencente.a: "BR_Req_de_Viga"
           ids.seção.especificação: "especificação"
@@ -28167,7 +28167,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_VIG_024
-        classe: BIMBR.Requisito.E.Viga
+        classe: BIMBR.E.Viga
         Fatos:
           é.pertencente.a: "BR_Req_de_Viga"
           ids.seção.especificação: "especificação"
@@ -28187,7 +28187,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_VIG_025
-        classe: BIMBR.Requisito.E.Viga
+        classe: BIMBR.E.Viga
         Fatos:
           é.pertencente.a: "BR_Req_de_Viga"
           ids.seção.especificação: "especificação"
@@ -28207,7 +28207,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_VIG_026
-        classe: BIMBR.Requisito.E.Viga
+        classe: BIMBR.E.Viga
         Fatos:
           é.pertencente.a: "BR_Req_de_Viga"
           ids.seção.especificação: "especificação"
@@ -28226,7 +28226,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_VIG_027
-        classe: BIMBR.Requisito.E.Viga
+        classe: BIMBR.E.Viga
         Fatos:
           é.pertencente.a: "BR_Req_de_Viga"
           ids.seção.especificação: "especificação"
@@ -28246,7 +28246,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_VIG_028
-        classe: BIMBR.Requisito.E.Viga
+        classe: BIMBR.E.Viga
         Fatos:
           é.pertencente.a: "BR_Req_de_Viga"
           ids.seção.especificação: "especificação"
@@ -28266,7 +28266,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_VIG_029
-        classe: BIMBR.Requisito.E.Viga
+        classe: BIMBR.E.Viga
         Fatos:
           é.pertencente.a: "BR_Req_de_Viga"
           ids.seção.especificação: "especificação"
@@ -28286,7 +28286,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_VIG_030
-        classe: BIMBR.Requisito.E.Viga
+        classe: BIMBR.E.Viga
         Fatos:
           é.pertencente.a: "BR_Req_de_Viga"
           ids.seção.especificação: "especificação"
@@ -28306,7 +28306,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_VIG_031
-        classe: BIMBR.Requisito.E.Viga
+        classe: BIMBR.E.Viga
         Fatos:
           é.pertencente.a: "BR_Req_de_Viga"
           ids.seção.especificação: "especificação"
@@ -28326,7 +28326,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_VIG_032
-        classe: BIMBR.Requisito.E.Viga
+        classe: BIMBR.E.Viga
         Fatos:
           é.pertencente.a: "BR_Req_de_Viga"
           ids.seção.especificação: "especificação"
@@ -28346,7 +28346,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_VIG_033
-        classe: BIMBR.Requisito.E.Viga
+        classe: BIMBR.E.Viga
         Fatos:
           é.pertencente.a: "BR_Req_de_Viga"
           ids.seção.especificação: "especificação"
@@ -28366,7 +28366,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_VIG_034
-        classe: BIMBR.Requisito.E.Viga
+        classe: BIMBR.E.Viga
         Fatos:
           é.pertencente.a: "BR_Req_de_Viga"
           ids.seção.especificação: "especificação"
@@ -28386,7 +28386,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_VIG_035
-        classe: BIMBR.Requisito.E.Viga
+        classe: BIMBR.E.Viga
         Fatos:
           é.pertencente.a: "BR_Req_de_Viga"
           ids.seção.especificação: "especificação"
@@ -28406,7 +28406,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_VIG_036
-        classe: BIMBR.Requisito.E.Viga
+        classe: BIMBR.E.Viga
         Fatos:
           é.pertencente.a: "BR_Req_de_Viga"
           ids.seção.especificação: "especificação"
@@ -28426,7 +28426,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_VIG_037
-        classe: BIMBR.Requisito.E.Viga
+        classe: BIMBR.E.Viga
         Fatos:
           é.pertencente.a: "BR_Req_de_Viga"
           ids.seção.especificação: "especificação"
@@ -28446,7 +28446,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_VIG_038
-        classe: BIMBR.Requisito.E.Viga
+        classe: BIMBR.E.Viga
         Fatos:
           é.pertencente.a: "BR_Req_de_Viga"
           ids.seção.especificação: "especificação"
@@ -28466,7 +28466,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_VIG_039
-        classe: BIMBR.Requisito.E.Viga
+        classe: BIMBR.E.Viga
         Fatos:
           é.pertencente.a: "BR_Req_de_Viga"
           ids.seção.especificação: "especificação"
@@ -28486,7 +28486,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_VIG_040
-        classe: BIMBR.Requisito.E.Viga
+        classe: BIMBR.E.Viga
         Fatos:
           é.pertencente.a: "BR_Req_de_Viga"
           ids.seção.especificação: "especificação"
@@ -28506,7 +28506,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_VIG_041
-        classe: BIMBR.Requisito.E.Viga
+        classe: BIMBR.E.Viga
         Fatos:
           é.pertencente.a: "BR_Req_de_Viga"
           ids.seção.especificação: "especificação"
@@ -28526,7 +28526,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_VIG_042
-        classe: BIMBR.Requisito.E.Viga
+        classe: BIMBR.E.Viga
         Fatos:
           é.pertencente.a: "BR_Req_de_Viga"
           ids.seção.especificação: "especificação"
@@ -28545,7 +28545,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_VIG_043
-        classe: BIMBR.Requisito.E.Viga
+        classe: BIMBR.E.Viga
         Fatos:
           é.pertencente.a: "BR_Req_de_Viga"
           ids.seção.especificação: "especificação"
@@ -28564,7 +28564,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_VIG_044
-        classe: BIMBR.Requisito.E.Viga
+        classe: BIMBR.E.Viga
         Fatos:
           é.pertencente.a: "BR_Req_de_Viga"
           ids.seção.especificação: "especificação"
@@ -28583,7 +28583,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_VIG_045
-        classe: BIMBR.Requisito.E.Viga
+        classe: BIMBR.E.Viga
         Fatos:
           é.pertencente.a: "BR_Req_de_Viga"
           ids.seção.especificação: "especificação"
@@ -28602,7 +28602,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_VIG_046
-        classe: BIMBR.Requisito.E.Viga
+        classe: BIMBR.E.Viga
         Fatos:
           é.pertencente.a: "BR_Req_de_Viga"
           ids.seção.especificação: "especificação"
@@ -28621,7 +28621,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_VIG_047
-        classe: BIMBR.Requisito.E.Viga
+        classe: BIMBR.E.Viga
         Fatos:
           é.pertencente.a: "BR_Req_de_Viga"
           ids.seção.especificação: "especificação"
@@ -28640,7 +28640,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_VIG_048
-        classe: BIMBR.Requisito.E.Viga
+        classe: BIMBR.E.Viga
         Fatos:
           é.pertencente.a: "BR_Req_de_Viga"
           ids.seção.especificação: "especificação"
@@ -28659,7 +28659,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_VIG_049
-        classe: BIMBR.Requisito.E.Viga
+        classe: BIMBR.E.Viga
         Fatos:
           é.pertencente.a: "BR_Req_de_Viga"
           ids.seção.especificação: "especificação"
@@ -28678,7 +28678,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_VIG_050
-        classe: BIMBR.Requisito.E.Viga
+        classe: BIMBR.E.Viga
         Fatos:
           é.pertencente.a: "BR_Req_de_Viga"
           ids.seção.especificação: "especificação"
@@ -28697,7 +28697,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_VIG_051
-        classe: BIMBR.Requisito.E.Viga
+        classe: BIMBR.E.Viga
         Fatos:
           é.pertencente.a: "BR_Req_de_Viga"
           ids.seção.especificação: "especificação"
@@ -28716,7 +28716,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_VIG_052
-        classe: BIMBR.Requisito.E.Viga
+        classe: BIMBR.E.Viga
         Fatos:
           é.pertencente.a: "BR_Req_de_Viga"
           ids.seção.especificação: "especificação"
@@ -28735,7 +28735,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_VIG_053
-        classe: BIMBR.Requisito.E.Viga
+        classe: BIMBR.E.Viga
         Fatos:
           é.pertencente.a: "BR_Req_de_Viga"
           ids.seção.especificação: "especificação"
@@ -28755,7 +28755,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_VIG_054
-        classe: BIMBR.Requisito.E.Viga
+        classe: BIMBR.E.Viga
         Fatos:
           é.pertencente.a: "BR_Req_de_Viga"
           ids.seção.especificação: "especificação"
@@ -28775,7 +28775,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_VIG_055
-        classe: BIMBR.Requisito.E.Viga
+        classe: BIMBR.E.Viga
         Fatos:
           é.pertencente.a: "BR_Req_de_Viga"
           ids.seção.especificação: "especificação"
@@ -28795,7 +28795,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_VIG_056
-        classe: BIMBR.Requisito.E.Viga
+        classe: BIMBR.E.Viga
         Fatos:
           é.pertencente.a: "BR_Req_de_Viga"
           ids.seção.especificação: "especificação"
@@ -28815,7 +28815,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_VIG_057
-        classe: BIMBR.Requisito.E.Viga
+        classe: BIMBR.E.Viga
         Fatos:
           é.pertencente.a: "BR_Req_de_Viga"
           ids.seção.especificação: "especificação"
@@ -28835,7 +28835,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_VIG_058
-        classe: BIMBR.Requisito.E.Viga
+        classe: BIMBR.E.Viga
         Fatos:
           é.pertencente.a: "BR_Req_de_Viga"
           ids.seção.especificação: "especificação"
@@ -28855,7 +28855,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_VIG_059
-        classe: BIMBR.Requisito.E.Viga
+        classe: BIMBR.E.Viga
         Fatos:
           é.pertencente.a: "BR_Req_de_Viga"
           ids.seção.especificação: "especificação"
@@ -28875,7 +28875,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_VIG_060
-        classe: BIMBR.Requisito.E.Viga
+        classe: BIMBR.E.Viga
         Fatos:
           é.pertencente.a: "BR_Req_de_Viga"
           ids.seção.especificação: "especificação"
@@ -28895,7 +28895,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_VIG_061
-        classe: BIMBR.Requisito.E.Viga
+        classe: BIMBR.E.Viga
         Fatos:
           é.pertencente.a: "BR_Req_de_Viga"
           ids.seção.especificação: "especificação"
@@ -28914,7 +28914,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_VIG_062
-        classe: BIMBR.Requisito.E.Viga
+        classe: BIMBR.E.Viga
         Fatos:
           é.pertencente.a: "BR_Req_de_Viga"
           ids.seção.especificação: "especificação"
@@ -28933,7 +28933,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_VIG_063
-        classe: BIMBR.Requisito.E.Viga
+        classe: BIMBR.E.Viga
         Fatos:
           é.pertencente.a: "BR_Req_de_Viga"
           ids.seção.especificação: "especificação"
@@ -28952,7 +28952,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_VIG_064
-        classe: BIMBR.Requisito.E.Viga
+        classe: BIMBR.E.Viga
         Fatos:
           é.pertencente.a: "BR_Req_de_Viga"
           ids.seção.especificação: "especificação"
@@ -28971,7 +28971,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_VIG_065
-        classe: BIMBR.Requisito.E.Viga
+        classe: BIMBR.E.Viga
         Fatos:
           é.pertencente.a: "BR_Req_de_Viga"
           ids.seção.especificação: "especificação"
@@ -28990,7 +28990,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_VIG_066
-        classe: BIMBR.Requisito.E.Viga
+        classe: BIMBR.E.Viga
         Fatos:
           é.pertencente.a: "BR_Req_de_Viga"
           ids.seção.especificação: "especificação"
@@ -29009,7 +29009,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_VIG_067
-        classe: BIMBR.Requisito.E.Viga
+        classe: BIMBR.E.Viga
         Fatos:
           é.pertencente.a: "BR_Req_de_Viga"
           ids.seção.especificação: "especificação"
@@ -29028,7 +29028,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_VIG_068
-        classe: BIMBR.Requisito.E.Viga
+        classe: BIMBR.E.Viga
         Fatos:
           é.pertencente.a: "BR_Req_de_Viga"
           ids.seção.especificação: "especificação"
@@ -29047,7 +29047,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_VIG_069
-        classe: BIMBR.Requisito.E.Viga
+        classe: BIMBR.E.Viga
         Fatos:
           é.pertencente.a: "BR_Req_de_Viga"
           ids.seção.especificação: "especificação"
@@ -29066,7 +29066,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_VIG_070
-        classe: BIMBR.Requisito.E.Viga
+        classe: BIMBR.E.Viga
         Fatos:
           é.pertencente.a: "BR_Req_de_Viga"
           ids.seção.especificação: "especificação"
@@ -29085,7 +29085,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_VIG_071
-        classe: BIMBR.Requisito.E.Viga
+        classe: BIMBR.E.Viga
         Fatos:
           é.pertencente.a: "BR_Req_de_Viga"
           ids.seção.especificação: "especificação"
@@ -29104,7 +29104,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_VIG_072
-        classe: BIMBR.Requisito.E.Viga
+        classe: BIMBR.E.Viga
         Fatos:
           é.pertencente.a: "BR_Req_de_Viga"
           ids.seção.especificação: "especificação"
@@ -29123,7 +29123,7 @@ Ontologia:
 
     - Indivíduo:
         nome: BR_Req_de_AVACTer
-        classe: BIMBR.Especificação.Instalação
+        classe: BIMBR.Instalação
         Fatos:
           é.pertencente.a: "Req_Nacional"
           ids.descrição: "Conteiner de especificação das Terminais de Avac do projeto. Em Fase de desenvolvimento."
@@ -29136,7 +29136,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVT_001
-        classe: BIMBR.Requisito.I.Avac.Difusor
+        classe: BIMBR.I.Avac.Difusor
         Fatos:
           é.pertencente.a: "BR_Req_de_AVACTer"
           ids.seção.especificação: "especificação"
@@ -29156,7 +29156,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVT_002
-        classe: BIMBR.Requisito.I.Avac.Difusor
+        classe: BIMBR.I.Avac.Difusor
         Fatos:
           é.pertencente.a: "BR_Req_de_AVACTer"
           ids.seção.especificação: "especificação"
@@ -29176,7 +29176,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVT_003
-        classe: BIMBR.Requisito.I.Avac.Difusor
+        classe: BIMBR.I.Avac.Difusor
         Fatos:
           é.pertencente.a: "BR_Req_de_AVACTer"
           ids.seção.especificação: "especificação"
@@ -29196,7 +29196,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVT_004
-        classe: BIMBR.Requisito.I.Avac.Difusor
+        classe: BIMBR.I.Avac.Difusor
         Fatos:
           é.pertencente.a: "BR_Req_de_AVACTer"
           ids.seção.especificação: "especificação"
@@ -29216,7 +29216,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVT_005
-        classe: BIMBR.Requisito.I.Avac.Difusor
+        classe: BIMBR.I.Avac.Difusor
         Fatos:
           é.pertencente.a: "BR_Req_de_AVACTer"
           ids.seção.especificação: "especificação"
@@ -29236,7 +29236,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVT_006
-        classe: BIMBR.Requisito.I.Avac.Difusor
+        classe: BIMBR.I.Avac.Difusor
         Fatos:
           é.pertencente.a: "BR_Req_de_AVACTer"
           ids.seção.especificação: "especificação"
@@ -29256,7 +29256,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVT_007
-        classe: BIMBR.Requisito.I.Avac.Difusor
+        classe: BIMBR.I.Avac.Difusor
         Fatos:
           é.pertencente.a: "BR_Req_de_AVACTer"
           ids.seção.especificação: "especificação"
@@ -29276,7 +29276,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVT_008
-        classe: BIMBR.Requisito.I.Avac.Difusor
+        classe: BIMBR.I.Avac.Difusor
         Fatos:
           é.pertencente.a: "BR_Req_de_AVACTer"
           ids.seção.especificação: "especificação"
@@ -29296,7 +29296,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVT_009
-        classe: BIMBR.Requisito.I.Avac.Difusor
+        classe: BIMBR.I.Avac.Difusor
         Fatos:
           é.pertencente.a: "BR_Req_de_AVACTer"
           ids.seção.especificação: "especificação"
@@ -29315,7 +29315,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVT_010
-        classe: BIMBR.Requisito.I.Avac.Difusor
+        classe: BIMBR.I.Avac.Difusor
         Fatos:
           é.pertencente.a: "BR_Req_de_AVACTer"
           ids.seção.especificação: "especificação"
@@ -29335,7 +29335,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVT_011
-        classe: BIMBR.Requisito.I.Avac.Difusor
+        classe: BIMBR.I.Avac.Difusor
         Fatos:
           é.pertencente.a: "BR_Req_de_AVACTer"
           ids.seção.especificação: "especificação"
@@ -29355,7 +29355,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVT_012
-        classe: BIMBR.Requisito.I.Avac.Difusor
+        classe: BIMBR.I.Avac.Difusor
         Fatos:
           é.pertencente.a: "BR_Req_de_AVACTer"
           ids.seção.especificação: "especificação"
@@ -29374,7 +29374,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVT_013
-        classe: BIMBR.Requisito.I.Avac.Difusor
+        classe: BIMBR.I.Avac.Difusor
         Fatos:
           é.pertencente.a: "BR_Req_de_AVACTer"
           ids.seção.especificação: "especificação"
@@ -29394,7 +29394,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVT_014
-        classe: BIMBR.Requisito.I.Avac.Difusor
+        classe: BIMBR.I.Avac.Difusor
         Fatos:
           é.pertencente.a: "BR_Req_de_AVACTer"
           ids.seção.especificação: "especificação"
@@ -29413,7 +29413,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVT_015
-        classe: BIMBR.Requisito.I.Avac.Difusor
+        classe: BIMBR.I.Avac.Difusor
         Fatos:
           é.pertencente.a: "BR_Req_de_AVACTer"
           ids.seção.especificação: "especificação"
@@ -29433,7 +29433,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVT_016
-        classe: BIMBR.Requisito.I.Avac.Difusor
+        classe: BIMBR.I.Avac.Difusor
         Fatos:
           é.pertencente.a: "BR_Req_de_AVACTer"
           ids.seção.especificação: "especificação"
@@ -29453,7 +29453,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVT_017
-        classe: BIMBR.Requisito.I.Avac.Difusor
+        classe: BIMBR.I.Avac.Difusor
         Fatos:
           é.pertencente.a: "BR_Req_de_AVACTer"
           ids.seção.especificação: "especificação"
@@ -29472,7 +29472,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVT_018
-        classe: BIMBR.Requisito.I.Avac.Difusor
+        classe: BIMBR.I.Avac.Difusor
         Fatos:
           é.pertencente.a: "BR_Req_de_AVACTer"
           ids.seção.especificação: "especificação"
@@ -29492,7 +29492,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVT_019
-        classe: BIMBR.Requisito.I.Avac.Difusor
+        classe: BIMBR.I.Avac.Difusor
         Fatos:
           é.pertencente.a: "BR_Req_de_AVACTer"
           ids.seção.especificação: "especificação"
@@ -29512,7 +29512,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVT_020
-        classe: BIMBR.Requisito.I.Avac.Difusor
+        classe: BIMBR.I.Avac.Difusor
         Fatos:
           é.pertencente.a: "BR_Req_de_AVACTer"
           ids.seção.especificação: "especificação"
@@ -29531,7 +29531,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVT_021
-        classe: BIMBR.Requisito.I.Avac.Difusor
+        classe: BIMBR.I.Avac.Difusor
         Fatos:
           é.pertencente.a: "BR_Req_de_AVACTer"
           ids.seção.especificação: "especificação"
@@ -29551,7 +29551,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVT_022
-        classe: BIMBR.Requisito.I.Avac.Difusor
+        classe: BIMBR.I.Avac.Difusor
         Fatos:
           é.pertencente.a: "BR_Req_de_AVACTer"
           ids.seção.especificação: "especificação"
@@ -29571,7 +29571,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVT_023
-        classe: BIMBR.Requisito.I.Avac.Difusor
+        classe: BIMBR.I.Avac.Difusor
         Fatos:
           é.pertencente.a: "BR_Req_de_AVACTer"
           ids.seção.especificação: "especificação"
@@ -29590,7 +29590,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVT_024
-        classe: BIMBR.Requisito.I.Avac.Difusor
+        classe: BIMBR.I.Avac.Difusor
         Fatos:
           é.pertencente.a: "BR_Req_de_AVACTer"
           ids.seção.especificação: "especificação"
@@ -29610,7 +29610,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVT_025
-        classe: BIMBR.Requisito.I.Avac.Difusor
+        classe: BIMBR.I.Avac.Difusor
         Fatos:
           é.pertencente.a: "BR_Req_de_AVACTer"
           ids.seção.especificação: "especificação"
@@ -29630,7 +29630,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVT_026
-        classe: BIMBR.Requisito.I.Avac.Difusor
+        classe: BIMBR.I.Avac.Difusor
         Fatos:
           é.pertencente.a: "BR_Req_de_AVACTer"
           ids.seção.especificação: "especificação"
@@ -29649,7 +29649,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVT_027
-        classe: BIMBR.Requisito.I.Avac.Difusor
+        classe: BIMBR.I.Avac.Difusor
         Fatos:
           é.pertencente.a: "BR_Req_de_AVACTer"
           ids.seção.especificação: "especificação"
@@ -29669,7 +29669,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVT_028
-        classe: BIMBR.Requisito.I.Avac.Difusor
+        classe: BIMBR.I.Avac.Difusor
         Fatos:
           é.pertencente.a: "BR_Req_de_AVACTer"
           ids.seção.especificação: "especificação"
@@ -29689,7 +29689,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVT_029
-        classe: BIMBR.Requisito.I.Avac.Difusor
+        classe: BIMBR.I.Avac.Difusor
         Fatos:
           é.pertencente.a: "BR_Req_de_AVACTer"
           ids.seção.especificação: "especificação"
@@ -29709,7 +29709,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVT_030
-        classe: BIMBR.Requisito.I.Avac.Difusor
+        classe: BIMBR.I.Avac.Difusor
         Fatos:
           é.pertencente.a: "BR_Req_de_AVACTer"
           ids.seção.especificação: "especificação"
@@ -29729,7 +29729,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVT_031
-        classe: BIMBR.Requisito.I.Avac.Difusor
+        classe: BIMBR.I.Avac.Difusor
         Fatos:
           é.pertencente.a: "BR_Req_de_AVACTer"
           ids.seção.especificação: "especificação"
@@ -29749,7 +29749,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVT_032
-        classe: BIMBR.Requisito.I.Avac.Difusor
+        classe: BIMBR.I.Avac.Difusor
         Fatos:
           é.pertencente.a: "BR_Req_de_AVACTer"
           ids.seção.especificação: "especificação"
@@ -29769,7 +29769,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVT_033
-        classe: BIMBR.Requisito.I.Avac.Difusor
+        classe: BIMBR.I.Avac.Difusor
         Fatos:
           é.pertencente.a: "BR_Req_de_AVACTer"
           ids.seção.especificação: "especificação"
@@ -29789,7 +29789,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVT_034
-        classe: BIMBR.Requisito.I.Avac.Difusor
+        classe: BIMBR.I.Avac.Difusor
         Fatos:
           é.pertencente.a: "BR_Req_de_AVACTer"
           ids.seção.especificação: "especificação"
@@ -29809,7 +29809,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVT_035
-        classe: BIMBR.Requisito.I.Avac.Difusor
+        classe: BIMBR.I.Avac.Difusor
         Fatos:
           é.pertencente.a: "BR_Req_de_AVACTer"
           ids.seção.especificação: "especificação"
@@ -29829,7 +29829,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVT_036
-        classe: BIMBR.Requisito.I.Avac.Difusor
+        classe: BIMBR.I.Avac.Difusor
         Fatos:
           é.pertencente.a: "BR_Req_de_AVACTer"
           ids.seção.especificação: "especificação"
@@ -29849,7 +29849,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVT_037
-        classe: BIMBR.Requisito.I.Avac.Difusor
+        classe: BIMBR.I.Avac.Difusor
         Fatos:
           é.pertencente.a: "BR_Req_de_AVACTer"
           ids.seção.especificação: "especificação"
@@ -29869,7 +29869,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVT_038
-        classe: BIMBR.Requisito.I.Avac.Difusor
+        classe: BIMBR.I.Avac.Difusor
         Fatos:
           é.pertencente.a: "BR_Req_de_AVACTer"
           ids.seção.especificação: "especificação"
@@ -29889,7 +29889,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVT_039
-        classe: BIMBR.Requisito.I.Avac.Difusor
+        classe: BIMBR.I.Avac.Difusor
         Fatos:
           é.pertencente.a: "BR_Req_de_AVACTer"
           ids.seção.especificação: "especificação"
@@ -29909,7 +29909,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVT_040
-        classe: BIMBR.Requisito.I.Avac.Difusor
+        classe: BIMBR.I.Avac.Difusor
         Fatos:
           é.pertencente.a: "BR_Req_de_AVACTer"
           ids.seção.especificação: "especificação"
@@ -29929,7 +29929,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVT_041
-        classe: BIMBR.Requisito.I.Avac.Difusor
+        classe: BIMBR.I.Avac.Difusor
         Fatos:
           é.pertencente.a: "BR_Req_de_AVACTer"
           ids.seção.especificação: "especificação"
@@ -29949,7 +29949,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVT_042
-        classe: BIMBR.Requisito.I.Avac.Difusor
+        classe: BIMBR.I.Avac.Difusor
         Fatos:
           é.pertencente.a: "BR_Req_de_AVACTer"
           ids.seção.especificação: "especificação"
@@ -29968,7 +29968,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVT_043
-        classe: BIMBR.Requisito.I.Avac.Difusor
+        classe: BIMBR.I.Avac.Difusor
         Fatos:
           é.pertencente.a: "BR_Req_de_AVACTer"
           ids.seção.especificação: "especificação"
@@ -29987,7 +29987,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVT_044
-        classe: BIMBR.Requisito.I.Avac.Difusor
+        classe: BIMBR.I.Avac.Difusor
         Fatos:
           é.pertencente.a: "BR_Req_de_AVACTer"
           ids.seção.especificação: "especificação"
@@ -30006,7 +30006,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVT_045
-        classe: BIMBR.Requisito.I.Avac.Difusor
+        classe: BIMBR.I.Avac.Difusor
         Fatos:
           é.pertencente.a: "BR_Req_de_AVACTer"
           ids.seção.especificação: "especificação"
@@ -30025,7 +30025,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVT_046
-        classe: BIMBR.Requisito.I.Avac.Difusor
+        classe: BIMBR.I.Avac.Difusor
         Fatos:
           é.pertencente.a: "BR_Req_de_AVACTer"
           ids.seção.especificação: "especificação"
@@ -30044,7 +30044,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVT_047
-        classe: BIMBR.Requisito.I.Avac.Difusor
+        classe: BIMBR.I.Avac.Difusor
         Fatos:
           é.pertencente.a: "BR_Req_de_AVACTer"
           ids.seção.especificação: "especificação"
@@ -30063,7 +30063,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVT_048
-        classe: BIMBR.Requisito.I.Avac.Difusor
+        classe: BIMBR.I.Avac.Difusor
         Fatos:
           é.pertencente.a: "BR_Req_de_AVACTer"
           ids.seção.especificação: "especificação"
@@ -30082,7 +30082,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVT_049
-        classe: BIMBR.Requisito.I.Avac.Difusor
+        classe: BIMBR.I.Avac.Difusor
         Fatos:
           é.pertencente.a: "BR_Req_de_AVACTer"
           ids.seção.especificação: "especificação"
@@ -30101,7 +30101,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVT_050
-        classe: BIMBR.Requisito.I.Avac.Difusor
+        classe: BIMBR.I.Avac.Difusor
         Fatos:
           é.pertencente.a: "BR_Req_de_AVACTer"
           ids.seção.especificação: "especificação"
@@ -30120,7 +30120,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVT_051
-        classe: BIMBR.Requisito.I.Avac.Difusor
+        classe: BIMBR.I.Avac.Difusor
         Fatos:
           é.pertencente.a: "BR_Req_de_AVACTer"
           ids.seção.especificação: "especificação"
@@ -30139,7 +30139,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVT_052
-        classe: BIMBR.Requisito.I.Avac.Difusor
+        classe: BIMBR.I.Avac.Difusor
         Fatos:
           é.pertencente.a: "BR_Req_de_AVACTer"
           ids.seção.especificação: "especificação"
@@ -30158,7 +30158,7 @@ Ontologia:
 
     - Indivíduo:
         nome: BR_Req_de_AVACDut
-        classe: BIMBR.Especificação.Instalação
+        classe: BIMBR.Instalação
         Fatos:
           é.pertencente.a: "Req_Nacional"
           ids.descrição: "Conteiner de especificação de Dutos de Avac do projeto. Em Fase de desenvolvimento."
@@ -30171,7 +30171,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVD_001
-        classe: BIMBR.Requisito.I.Avac.Duto
+        classe: BIMBR.I.Avac.Duto
         Fatos:
           é.pertencente.a: "BR_Req_de_AVACDut"
           ids.seção.especificação: "especificação"
@@ -30191,7 +30191,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVD_002
-        classe: BIMBR.Requisito.I.Avac.Duto
+        classe: BIMBR.I.Avac.Duto
         Fatos:
           é.pertencente.a: "BR_Req_de_AVACDut"
           ids.seção.especificação: "especificação"
@@ -30211,7 +30211,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVD_003
-        classe: BIMBR.Requisito.I.Avac.Duto
+        classe: BIMBR.I.Avac.Duto
         Fatos:
           é.pertencente.a: "BR_Req_de_AVACDut"
           ids.seção.especificação: "especificação"
@@ -30231,7 +30231,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVD_004
-        classe: BIMBR.Requisito.I.Avac.Duto
+        classe: BIMBR.I.Avac.Duto
         Fatos:
           é.pertencente.a: "BR_Req_de_AVACDut"
           ids.seção.especificação: "especificação"
@@ -30251,7 +30251,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVD_005
-        classe: BIMBR.Requisito.I.Avac.Duto
+        classe: BIMBR.I.Avac.Duto
         Fatos:
           é.pertencente.a: "BR_Req_de_AVACDut"
           ids.seção.especificação: "especificação"
@@ -30271,7 +30271,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVD_006
-        classe: BIMBR.Requisito.I.Avac.Duto
+        classe: BIMBR.I.Avac.Duto
         Fatos:
           é.pertencente.a: "BR_Req_de_AVACDut"
           ids.seção.especificação: "especificação"
@@ -30291,7 +30291,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVD_007
-        classe: BIMBR.Requisito.I.Avac.Duto
+        classe: BIMBR.I.Avac.Duto
         Fatos:
           é.pertencente.a: "BR_Req_de_AVACDut"
           ids.seção.especificação: "especificação"
@@ -30311,7 +30311,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVD_008
-        classe: BIMBR.Requisito.I.Avac.Duto
+        classe: BIMBR.I.Avac.Duto
         Fatos:
           é.pertencente.a: "BR_Req_de_AVACDut"
           ids.seção.especificação: "especificação"
@@ -30331,7 +30331,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVD_009
-        classe: BIMBR.Requisito.I.Avac.Duto
+        classe: BIMBR.I.Avac.Duto
         Fatos:
           é.pertencente.a: "BR_Req_de_AVACDut"
           ids.seção.especificação: "especificação"
@@ -30350,7 +30350,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVD_010
-        classe: BIMBR.Requisito.I.Avac.Duto
+        classe: BIMBR.I.Avac.Duto
         Fatos:
           é.pertencente.a: "BR_Req_de_AVACDut"
           ids.seção.especificação: "especificação"
@@ -30370,7 +30370,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVD_011
-        classe: BIMBR.Requisito.I.Avac.Duto
+        classe: BIMBR.I.Avac.Duto
         Fatos:
           é.pertencente.a: "BR_Req_de_AVACDut"
           ids.seção.especificação: "especificação"
@@ -30390,7 +30390,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVD_012
-        classe: BIMBR.Requisito.I.Avac.Duto
+        classe: BIMBR.I.Avac.Duto
         Fatos:
           é.pertencente.a: "BR_Req_de_AVACDut"
           ids.seção.especificação: "especificação"
@@ -30409,7 +30409,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVD_013
-        classe: BIMBR.Requisito.I.Avac.Duto
+        classe: BIMBR.I.Avac.Duto
         Fatos:
           é.pertencente.a: "BR_Req_de_AVACDut"
           ids.seção.especificação: "especificação"
@@ -30429,7 +30429,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVD_014
-        classe: BIMBR.Requisito.I.Avac.Duto
+        classe: BIMBR.I.Avac.Duto
         Fatos:
           é.pertencente.a: "BR_Req_de_AVACDut"
           ids.seção.especificação: "especificação"
@@ -30448,7 +30448,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVD_015
-        classe: BIMBR.Requisito.I.Avac.Duto
+        classe: BIMBR.I.Avac.Duto
         Fatos:
           é.pertencente.a: "BR_Req_de_AVACDut"
           ids.seção.especificação: "especificação"
@@ -30468,7 +30468,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVD_016
-        classe: BIMBR.Requisito.I.Avac.Duto
+        classe: BIMBR.I.Avac.Duto
         Fatos:
           é.pertencente.a: "BR_Req_de_AVACDut"
           ids.seção.especificação: "especificação"
@@ -30488,7 +30488,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVD_017
-        classe: BIMBR.Requisito.I.Avac.Duto
+        classe: BIMBR.I.Avac.Duto
         Fatos:
           é.pertencente.a: "BR_Req_de_AVACDut"
           ids.seção.especificação: "especificação"
@@ -30507,7 +30507,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVD_018
-        classe: BIMBR.Requisito.I.Avac.Duto
+        classe: BIMBR.I.Avac.Duto
         Fatos:
           é.pertencente.a: "BR_Req_de_AVACDut"
           ids.seção.especificação: "especificação"
@@ -30527,7 +30527,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVD_019
-        classe: BIMBR.Requisito.I.Avac.Duto
+        classe: BIMBR.I.Avac.Duto
         Fatos:
           é.pertencente.a: "BR_Req_de_AVACDut"
           ids.seção.especificação: "especificação"
@@ -30547,7 +30547,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVD_020
-        classe: BIMBR.Requisito.I.Avac.Duto
+        classe: BIMBR.I.Avac.Duto
         Fatos:
           é.pertencente.a: "BR_Req_de_AVACDut"
           ids.seção.especificação: "especificação"
@@ -30566,7 +30566,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVD_021
-        classe: BIMBR.Requisito.I.Avac.Duto
+        classe: BIMBR.I.Avac.Duto
         Fatos:
           é.pertencente.a: "BR_Req_de_AVACDut"
           ids.seção.especificação: "especificação"
@@ -30586,7 +30586,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVD_022
-        classe: BIMBR.Requisito.I.Avac.Duto
+        classe: BIMBR.I.Avac.Duto
         Fatos:
           é.pertencente.a: "BR_Req_de_AVACDut"
           ids.seção.especificação: "especificação"
@@ -30606,7 +30606,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVD_023
-        classe: BIMBR.Requisito.I.Avac.Duto
+        classe: BIMBR.I.Avac.Duto
         Fatos:
           é.pertencente.a: "BR_Req_de_AVACDut"
           ids.seção.especificação: "especificação"
@@ -30625,7 +30625,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVD_024
-        classe: BIMBR.Requisito.I.Avac.Duto
+        classe: BIMBR.I.Avac.Duto
         Fatos:
           é.pertencente.a: "BR_Req_de_AVACDut"
           ids.seção.especificação: "especificação"
@@ -30645,7 +30645,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVD_025
-        classe: BIMBR.Requisito.I.Avac.Duto
+        classe: BIMBR.I.Avac.Duto
         Fatos:
           é.pertencente.a: "BR_Req_de_AVACDut"
           ids.seção.especificação: "especificação"
@@ -30665,7 +30665,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVD_026
-        classe: BIMBR.Requisito.I.Avac.Duto
+        classe: BIMBR.I.Avac.Duto
         Fatos:
           é.pertencente.a: "BR_Req_de_AVACDut"
           ids.seção.especificação: "especificação"
@@ -30684,7 +30684,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVD_027
-        classe: BIMBR.Requisito.I.Avac.Duto
+        classe: BIMBR.I.Avac.Duto
         Fatos:
           é.pertencente.a: "BR_Req_de_AVACDut"
           ids.seção.especificação: "especificação"
@@ -30704,7 +30704,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVD_028
-        classe: BIMBR.Requisito.I.Avac.Duto
+        classe: BIMBR.I.Avac.Duto
         Fatos:
           é.pertencente.a: "BR_Req_de_AVACDut"
           ids.seção.especificação: "especificação"
@@ -30724,7 +30724,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVD_029
-        classe: BIMBR.Requisito.I.Avac.Duto
+        classe: BIMBR.I.Avac.Duto
         Fatos:
           é.pertencente.a: "BR_Req_de_AVACDut"
           ids.seção.especificação: "especificação"
@@ -30744,7 +30744,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVD_030
-        classe: BIMBR.Requisito.I.Avac.Duto
+        classe: BIMBR.I.Avac.Duto
         Fatos:
           é.pertencente.a: "BR_Req_de_AVACDut"
           ids.seção.especificação: "especificação"
@@ -30764,7 +30764,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVD_031
-        classe: BIMBR.Requisito.I.Avac.Duto
+        classe: BIMBR.I.Avac.Duto
         Fatos:
           é.pertencente.a: "BR_Req_de_AVACDut"
           ids.seção.especificação: "especificação"
@@ -30784,7 +30784,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVD_032
-        classe: BIMBR.Requisito.I.Avac.Duto
+        classe: BIMBR.I.Avac.Duto
         Fatos:
           é.pertencente.a: "BR_Req_de_AVACDut"
           ids.seção.especificação: "especificação"
@@ -30804,7 +30804,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVD_033
-        classe: BIMBR.Requisito.I.Avac.Duto
+        classe: BIMBR.I.Avac.Duto
         Fatos:
           é.pertencente.a: "BR_Req_de_AVACDut"
           ids.seção.especificação: "especificação"
@@ -30824,7 +30824,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVD_034
-        classe: BIMBR.Requisito.I.Avac.Duto
+        classe: BIMBR.I.Avac.Duto
         Fatos:
           é.pertencente.a: "BR_Req_de_AVACDut"
           ids.seção.especificação: "especificação"
@@ -30844,7 +30844,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVD_035
-        classe: BIMBR.Requisito.I.Avac.Duto
+        classe: BIMBR.I.Avac.Duto
         Fatos:
           é.pertencente.a: "BR_Req_de_AVACDut"
           ids.seção.especificação: "especificação"
@@ -30864,7 +30864,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVD_036
-        classe: BIMBR.Requisito.I.Avac.Duto
+        classe: BIMBR.I.Avac.Duto
         Fatos:
           é.pertencente.a: "BR_Req_de_AVACDut"
           ids.seção.especificação: "especificação"
@@ -30884,7 +30884,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVD_037
-        classe: BIMBR.Requisito.I.Avac.Duto
+        classe: BIMBR.I.Avac.Duto
         Fatos:
           é.pertencente.a: "BR_Req_de_AVACDut"
           ids.seção.especificação: "especificação"
@@ -30904,7 +30904,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVD_038
-        classe: BIMBR.Requisito.I.Avac.Duto
+        classe: BIMBR.I.Avac.Duto
         Fatos:
           é.pertencente.a: "BR_Req_de_AVACDut"
           ids.seção.especificação: "especificação"
@@ -30924,7 +30924,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVD_039
-        classe: BIMBR.Requisito.I.Avac.Duto
+        classe: BIMBR.I.Avac.Duto
         Fatos:
           é.pertencente.a: "BR_Req_de_AVACDut"
           ids.seção.especificação: "especificação"
@@ -30944,7 +30944,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVD_040
-        classe: BIMBR.Requisito.I.Avac.Duto
+        classe: BIMBR.I.Avac.Duto
         Fatos:
           é.pertencente.a: "BR_Req_de_AVACDut"
           ids.seção.especificação: "especificação"
@@ -30964,7 +30964,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVD_041
-        classe: BIMBR.Requisito.I.Avac.Duto
+        classe: BIMBR.I.Avac.Duto
         Fatos:
           é.pertencente.a: "BR_Req_de_AVACDut"
           ids.seção.especificação: "especificação"
@@ -30984,7 +30984,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVD_042
-        classe: BIMBR.Requisito.I.Avac.Duto
+        classe: BIMBR.I.Avac.Duto
         Fatos:
           é.pertencente.a: "BR_Req_de_AVACDut"
           ids.seção.especificação: "especificação"
@@ -31003,7 +31003,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVD_043
-        classe: BIMBR.Requisito.I.Avac.Duto
+        classe: BIMBR.I.Avac.Duto
         Fatos:
           é.pertencente.a: "BR_Req_de_AVACDut"
           ids.seção.especificação: "especificação"
@@ -31022,7 +31022,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVD_044
-        classe: BIMBR.Requisito.I.Avac.Duto
+        classe: BIMBR.I.Avac.Duto
         Fatos:
           é.pertencente.a: "BR_Req_de_AVACDut"
           ids.seção.especificação: "especificação"
@@ -31041,7 +31041,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVD_045
-        classe: BIMBR.Requisito.I.Avac.Duto
+        classe: BIMBR.I.Avac.Duto
         Fatos:
           é.pertencente.a: "BR_Req_de_AVACDut"
           ids.seção.especificação: "especificação"
@@ -31060,7 +31060,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVD_046
-        classe: BIMBR.Requisito.I.Avac.Duto
+        classe: BIMBR.I.Avac.Duto
         Fatos:
           é.pertencente.a: "BR_Req_de_AVACDut"
           ids.seção.especificação: "especificação"
@@ -31079,7 +31079,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVD_047
-        classe: BIMBR.Requisito.I.Avac.Duto
+        classe: BIMBR.I.Avac.Duto
         Fatos:
           é.pertencente.a: "BR_Req_de_AVACDut"
           ids.seção.especificação: "especificação"
@@ -31098,7 +31098,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVD_048
-        classe: BIMBR.Requisito.I.Avac.Duto
+        classe: BIMBR.I.Avac.Duto
         Fatos:
           é.pertencente.a: "BR_Req_de_AVACDut"
           ids.seção.especificação: "especificação"
@@ -31118,7 +31118,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVD_049
-        classe: BIMBR.Requisito.I.Avac.Duto
+        classe: BIMBR.I.Avac.Duto
         Fatos:
           é.pertencente.a: "BR_Req_de_AVACDut"
           ids.seção.especificação: "especificação"
@@ -31138,7 +31138,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVD_050
-        classe: BIMBR.Requisito.I.Avac.Duto
+        classe: BIMBR.I.Avac.Duto
         Fatos:
           é.pertencente.a: "BR_Req_de_AVACDut"
           ids.seção.especificação: "especificação"
@@ -31158,7 +31158,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVD_051
-        classe: BIMBR.Requisito.I.Avac.Duto
+        classe: BIMBR.I.Avac.Duto
         Fatos:
           é.pertencente.a: "BR_Req_de_AVACDut"
           ids.seção.especificação: "especificação"
@@ -31177,7 +31177,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVD_052
-        classe: BIMBR.Requisito.I.Avac.Duto
+        classe: BIMBR.I.Avac.Duto
         Fatos:
           é.pertencente.a: "BR_Req_de_AVACDut"
           ids.seção.especificação: "especificação"
@@ -31196,7 +31196,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVD_053
-        classe: BIMBR.Requisito.I.Avac.Duto
+        classe: BIMBR.I.Avac.Duto
         Fatos:
           é.pertencente.a: "BR_Req_de_AVACDut"
           ids.seção.especificação: "especificação"
@@ -31215,7 +31215,7 @@ Ontologia:
 
     - Indivíduo:
         nome: BR_Req_de_AVACEqui
-        classe: BIMBR.Especificação.Instalação
+        classe: BIMBR.Instalação
         Fatos:
           é.pertencente.a: "Req_Nacional"
           ids.descrição: "Conteiner de especificação das Equipamentos de Avac do projeto. Em Fase de desenvolvimento."
@@ -31228,7 +31228,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVQ_001
-        classe: BIMBR.Requisito.I.Avac.Equipamento
+        classe: BIMBR.I.Avac.Equipamento
         Fatos:
           é.pertencente.a: "BR_Req_de_AVACEqui"
           ids.seção.especificação: "especificação"
@@ -31248,7 +31248,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVQ_002
-        classe: BIMBR.Requisito.I.Avac.Equipamento
+        classe: BIMBR.I.Avac.Equipamento
         Fatos:
           é.pertencente.a: "BR_Req_de_AVACEqui"
           ids.seção.especificação: "especificação"
@@ -31268,7 +31268,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVQ_003
-        classe: BIMBR.Requisito.I.Avac.Equipamento
+        classe: BIMBR.I.Avac.Equipamento
         Fatos:
           é.pertencente.a: "BR_Req_de_AVACEqui"
           ids.seção.especificação: "especificação"
@@ -31288,7 +31288,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVQ_004
-        classe: BIMBR.Requisito.I.Avac.Equipamento
+        classe: BIMBR.I.Avac.Equipamento
         Fatos:
           é.pertencente.a: "BR_Req_de_AVACEqui"
           ids.seção.especificação: "especificação"
@@ -31308,7 +31308,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVQ_005
-        classe: BIMBR.Requisito.I.Avac.Equipamento
+        classe: BIMBR.I.Avac.Equipamento
         Fatos:
           é.pertencente.a: "BR_Req_de_AVACEqui"
           ids.seção.especificação: "especificação"
@@ -31328,7 +31328,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVQ_006
-        classe: BIMBR.Requisito.I.Avac.Equipamento
+        classe: BIMBR.I.Avac.Equipamento
         Fatos:
           é.pertencente.a: "BR_Req_de_AVACEqui"
           ids.seção.especificação: "especificação"
@@ -31348,7 +31348,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVQ_007
-        classe: BIMBR.Requisito.I.Avac.Equipamento
+        classe: BIMBR.I.Avac.Equipamento
         Fatos:
           é.pertencente.a: "BR_Req_de_AVACEqui"
           ids.seção.especificação: "especificação"
@@ -31368,7 +31368,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVQ_008
-        classe: BIMBR.Requisito.I.Avac.Equipamento
+        classe: BIMBR.I.Avac.Equipamento
         Fatos:
           é.pertencente.a: "BR_Req_de_AVACEqui"
           ids.seção.especificação: "especificação"
@@ -31388,7 +31388,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVQ_009
-        classe: BIMBR.Requisito.I.Avac.Equipamento
+        classe: BIMBR.I.Avac.Equipamento
         Fatos:
           é.pertencente.a: "BR_Req_de_AVACEqui"
           ids.seção.especificação: "especificação"
@@ -31407,7 +31407,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVQ_010
-        classe: BIMBR.Requisito.I.Avac.Equipamento
+        classe: BIMBR.I.Avac.Equipamento
         Fatos:
           é.pertencente.a: "BR_Req_de_AVACEqui"
           ids.seção.especificação: "especificação"
@@ -31427,7 +31427,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVQ_011
-        classe: BIMBR.Requisito.I.Avac.Equipamento
+        classe: BIMBR.I.Avac.Equipamento
         Fatos:
           é.pertencente.a: "BR_Req_de_AVACEqui"
           ids.seção.especificação: "especificação"
@@ -31447,7 +31447,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVQ_012
-        classe: BIMBR.Requisito.I.Avac.Equipamento
+        classe: BIMBR.I.Avac.Equipamento
         Fatos:
           é.pertencente.a: "BR_Req_de_AVACEqui"
           ids.seção.especificação: "especificação"
@@ -31466,7 +31466,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVQ_013
-        classe: BIMBR.Requisito.I.Avac.Equipamento
+        classe: BIMBR.I.Avac.Equipamento
         Fatos:
           é.pertencente.a: "BR_Req_de_AVACEqui"
           ids.seção.especificação: "especificação"
@@ -31486,7 +31486,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVQ_014
-        classe: BIMBR.Requisito.I.Avac.Equipamento
+        classe: BIMBR.I.Avac.Equipamento
         Fatos:
           é.pertencente.a: "BR_Req_de_AVACEqui"
           ids.seção.especificação: "especificação"
@@ -31505,7 +31505,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVQ_015
-        classe: BIMBR.Requisito.I.Avac.Equipamento
+        classe: BIMBR.I.Avac.Equipamento
         Fatos:
           é.pertencente.a: "BR_Req_de_AVACEqui"
           ids.seção.especificação: "especificação"
@@ -31525,7 +31525,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVQ_016
-        classe: BIMBR.Requisito.I.Avac.Equipamento
+        classe: BIMBR.I.Avac.Equipamento
         Fatos:
           é.pertencente.a: "BR_Req_de_AVACEqui"
           ids.seção.especificação: "especificação"
@@ -31545,7 +31545,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVQ_017
-        classe: BIMBR.Requisito.I.Avac.Equipamento
+        classe: BIMBR.I.Avac.Equipamento
         Fatos:
           é.pertencente.a: "BR_Req_de_AVACEqui"
           ids.seção.especificação: "especificação"
@@ -31564,7 +31564,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVQ_018
-        classe: BIMBR.Requisito.I.Avac.Equipamento
+        classe: BIMBR.I.Avac.Equipamento
         Fatos:
           é.pertencente.a: "BR_Req_de_AVACEqui"
           ids.seção.especificação: "especificação"
@@ -31584,7 +31584,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVQ_019
-        classe: BIMBR.Requisito.I.Avac.Equipamento
+        classe: BIMBR.I.Avac.Equipamento
         Fatos:
           é.pertencente.a: "BR_Req_de_AVACEqui"
           ids.seção.especificação: "especificação"
@@ -31604,7 +31604,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVQ_020
-        classe: BIMBR.Requisito.I.Avac.Equipamento
+        classe: BIMBR.I.Avac.Equipamento
         Fatos:
           é.pertencente.a: "BR_Req_de_AVACEqui"
           ids.seção.especificação: "especificação"
@@ -31623,7 +31623,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVQ_021
-        classe: BIMBR.Requisito.I.Avac.Equipamento
+        classe: BIMBR.I.Avac.Equipamento
         Fatos:
           é.pertencente.a: "BR_Req_de_AVACEqui"
           ids.seção.especificação: "especificação"
@@ -31643,7 +31643,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVQ_022
-        classe: BIMBR.Requisito.I.Avac.Equipamento
+        classe: BIMBR.I.Avac.Equipamento
         Fatos:
           é.pertencente.a: "BR_Req_de_AVACEqui"
           ids.seção.especificação: "especificação"
@@ -31663,7 +31663,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVQ_023
-        classe: BIMBR.Requisito.I.Avac.Equipamento
+        classe: BIMBR.I.Avac.Equipamento
         Fatos:
           é.pertencente.a: "BR_Req_de_AVACEqui"
           ids.seção.especificação: "especificação"
@@ -31682,7 +31682,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVQ_024
-        classe: BIMBR.Requisito.I.Avac.Equipamento
+        classe: BIMBR.I.Avac.Equipamento
         Fatos:
           é.pertencente.a: "BR_Req_de_AVACEqui"
           ids.seção.especificação: "especificação"
@@ -31702,7 +31702,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVQ_025
-        classe: BIMBR.Requisito.I.Avac.Equipamento
+        classe: BIMBR.I.Avac.Equipamento
         Fatos:
           é.pertencente.a: "BR_Req_de_AVACEqui"
           ids.seção.especificação: "especificação"
@@ -31722,7 +31722,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVQ_026
-        classe: BIMBR.Requisito.I.Avac.Equipamento
+        classe: BIMBR.I.Avac.Equipamento
         Fatos:
           é.pertencente.a: "BR_Req_de_AVACEqui"
           ids.seção.especificação: "especificação"
@@ -31741,7 +31741,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVQ_027
-        classe: BIMBR.Requisito.I.Avac.Equipamento
+        classe: BIMBR.I.Avac.Equipamento
         Fatos:
           é.pertencente.a: "BR_Req_de_AVACEqui"
           ids.seção.especificação: "especificação"
@@ -31761,7 +31761,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVQ_028
-        classe: BIMBR.Requisito.I.Avac.Equipamento
+        classe: BIMBR.I.Avac.Equipamento
         Fatos:
           é.pertencente.a: "BR_Req_de_AVACEqui"
           ids.seção.especificação: "especificação"
@@ -31781,7 +31781,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVQ_029
-        classe: BIMBR.Requisito.I.Avac.Equipamento
+        classe: BIMBR.I.Avac.Equipamento
         Fatos:
           é.pertencente.a: "BR_Req_de_AVACEqui"
           ids.seção.especificação: "especificação"
@@ -31801,7 +31801,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVQ_030
-        classe: BIMBR.Requisito.I.Avac.Equipamento
+        classe: BIMBR.I.Avac.Equipamento
         Fatos:
           é.pertencente.a: "BR_Req_de_AVACEqui"
           ids.seção.especificação: "especificação"
@@ -31821,7 +31821,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVQ_031
-        classe: BIMBR.Requisito.I.Avac.Equipamento
+        classe: BIMBR.I.Avac.Equipamento
         Fatos:
           é.pertencente.a: "BR_Req_de_AVACEqui"
           ids.seção.especificação: "especificação"
@@ -31841,7 +31841,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVQ_032
-        classe: BIMBR.Requisito.I.Avac.Equipamento
+        classe: BIMBR.I.Avac.Equipamento
         Fatos:
           é.pertencente.a: "BR_Req_de_AVACEqui"
           ids.seção.especificação: "especificação"
@@ -31861,7 +31861,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVQ_033
-        classe: BIMBR.Requisito.I.Avac.Equipamento
+        classe: BIMBR.I.Avac.Equipamento
         Fatos:
           é.pertencente.a: "BR_Req_de_AVACEqui"
           ids.seção.especificação: "especificação"
@@ -31881,7 +31881,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVQ_034
-        classe: BIMBR.Requisito.I.Avac.Equipamento
+        classe: BIMBR.I.Avac.Equipamento
         Fatos:
           é.pertencente.a: "BR_Req_de_AVACEqui"
           ids.seção.especificação: "especificação"
@@ -31901,7 +31901,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVQ_035
-        classe: BIMBR.Requisito.I.Avac.Equipamento
+        classe: BIMBR.I.Avac.Equipamento
         Fatos:
           é.pertencente.a: "BR_Req_de_AVACEqui"
           ids.seção.especificação: "especificação"
@@ -31921,7 +31921,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVQ_036
-        classe: BIMBR.Requisito.I.Avac.Equipamento
+        classe: BIMBR.I.Avac.Equipamento
         Fatos:
           é.pertencente.a: "BR_Req_de_AVACEqui"
           ids.seção.especificação: "especificação"
@@ -31941,7 +31941,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVQ_037
-        classe: BIMBR.Requisito.I.Avac.Equipamento
+        classe: BIMBR.I.Avac.Equipamento
         Fatos:
           é.pertencente.a: "BR_Req_de_AVACEqui"
           ids.seção.especificação: "especificação"
@@ -31961,7 +31961,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVQ_038
-        classe: BIMBR.Requisito.I.Avac.Equipamento
+        classe: BIMBR.I.Avac.Equipamento
         Fatos:
           é.pertencente.a: "BR_Req_de_AVACEqui"
           ids.seção.especificação: "especificação"
@@ -31981,7 +31981,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVQ_039
-        classe: BIMBR.Requisito.I.Avac.Equipamento
+        classe: BIMBR.I.Avac.Equipamento
         Fatos:
           é.pertencente.a: "BR_Req_de_AVACEqui"
           ids.seção.especificação: "especificação"
@@ -32001,7 +32001,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVQ_040
-        classe: BIMBR.Requisito.I.Avac.Equipamento
+        classe: BIMBR.I.Avac.Equipamento
         Fatos:
           é.pertencente.a: "BR_Req_de_AVACEqui"
           ids.seção.especificação: "especificação"
@@ -32021,7 +32021,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVQ_041
-        classe: BIMBR.Requisito.I.Avac.Equipamento
+        classe: BIMBR.I.Avac.Equipamento
         Fatos:
           é.pertencente.a: "BR_Req_de_AVACEqui"
           ids.seção.especificação: "especificação"
@@ -32041,7 +32041,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVQ_042
-        classe: BIMBR.Requisito.I.Avac.Equipamento
+        classe: BIMBR.I.Avac.Equipamento
         Fatos:
           é.pertencente.a: "BR_Req_de_AVACEqui"
           ids.seção.especificação: "especificação"
@@ -32060,7 +32060,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVQ_043
-        classe: BIMBR.Requisito.I.Avac.Equipamento
+        classe: BIMBR.I.Avac.Equipamento
         Fatos:
           é.pertencente.a: "BR_Req_de_AVACEqui"
           ids.seção.especificação: "especificação"
@@ -32079,7 +32079,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVQ_044
-        classe: BIMBR.Requisito.I.Avac.Equipamento
+        classe: BIMBR.I.Avac.Equipamento
         Fatos:
           é.pertencente.a: "BR_Req_de_AVACEqui"
           ids.seção.especificação: "especificação"
@@ -32098,7 +32098,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVQ_045
-        classe: BIMBR.Requisito.I.Avac.Equipamento
+        classe: BIMBR.I.Avac.Equipamento
         Fatos:
           é.pertencente.a: "BR_Req_de_AVACEqui"
           ids.seção.especificação: "especificação"
@@ -32117,7 +32117,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVQ_046
-        classe: BIMBR.Requisito.I.Avac.Equipamento
+        classe: BIMBR.I.Avac.Equipamento
         Fatos:
           é.pertencente.a: "BR_Req_de_AVACEqui"
           ids.seção.especificação: "especificação"
@@ -32136,7 +32136,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVQ_047
-        classe: BIMBR.Requisito.I.Avac.Equipamento
+        classe: BIMBR.I.Avac.Equipamento
         Fatos:
           é.pertencente.a: "BR_Req_de_AVACEqui"
           ids.seção.especificação: "especificação"
@@ -32155,7 +32155,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVQ_048
-        classe: BIMBR.Requisito.I.Avac.Equipamento
+        classe: BIMBR.I.Avac.Equipamento
         Fatos:
           é.pertencente.a: "BR_Req_de_AVACEqui"
           ids.seção.especificação: "especificação"
@@ -32174,7 +32174,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVQ_049
-        classe: BIMBR.Requisito.I.Avac.Equipamento
+        classe: BIMBR.I.Avac.Equipamento
         Fatos:
           é.pertencente.a: "BR_Req_de_AVACEqui"
           ids.seção.especificação: "especificação"
@@ -32193,7 +32193,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVQ_050
-        classe: BIMBR.Requisito.I.Avac.Equipamento
+        classe: BIMBR.I.Avac.Equipamento
         Fatos:
           é.pertencente.a: "BR_Req_de_AVACEqui"
           ids.seção.especificação: "especificação"
@@ -32212,7 +32212,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVQ_051
-        classe: BIMBR.Requisito.I.Avac.Equipamento
+        classe: BIMBR.I.Avac.Equipamento
         Fatos:
           é.pertencente.a: "BR_Req_de_AVACEqui"
           ids.seção.especificação: "especificação"
@@ -32231,7 +32231,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVQ_052
-        classe: BIMBR.Requisito.I.Avac.Equipamento
+        classe: BIMBR.I.Avac.Equipamento
         Fatos:
           é.pertencente.a: "BR_Req_de_AVACEqui"
           ids.seção.especificação: "especificação"
@@ -32250,7 +32250,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVQ_053
-        classe: BIMBR.Requisito.I.Avac.Equipamento
+        classe: BIMBR.I.Avac.Equipamento
         Fatos:
           é.pertencente.a: "BR_Req_de_AVACEqui"
           ids.seção.especificação: "especificação"
@@ -32269,7 +32269,7 @@ Ontologia:
 
     - Indivíduo:
         nome: BR_Req_de_ELECirc
-        classe: BIMBR.Especificação.Instalação
+        classe: BIMBR.Instalação
         Fatos:
           é.pertencente.a: "Req_Nacional"
           ids.descrição: "Conteiner de especificação de Circuitos elétricos do projeto. Em Fase de desenvolvimento."
@@ -32282,7 +32282,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELC_001
-        classe: BIMBR.Requisito.I.Elétrica.Circuito
+        classe: BIMBR.I.Elétrica.Circuito
         Fatos:
           é.pertencente.a: "BR_Req_de_ELECirc"
           ids.seção.especificação: "especificação"
@@ -32302,7 +32302,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELC_002
-        classe: BIMBR.Requisito.I.Elétrica.Circuito
+        classe: BIMBR.I.Elétrica.Circuito
         Fatos:
           é.pertencente.a: "BR_Req_de_ELECirc"
           ids.seção.especificação: "especificação"
@@ -32322,7 +32322,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELC_003
-        classe: BIMBR.Requisito.I.Elétrica.Circuito
+        classe: BIMBR.I.Elétrica.Circuito
         Fatos:
           é.pertencente.a: "BR_Req_de_ELECirc"
           ids.seção.especificação: "especificação"
@@ -32342,7 +32342,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELC_004
-        classe: BIMBR.Requisito.I.Elétrica.Circuito
+        classe: BIMBR.I.Elétrica.Circuito
         Fatos:
           é.pertencente.a: "BR_Req_de_ELECirc"
           ids.seção.especificação: "especificação"
@@ -32362,7 +32362,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELC_005
-        classe: BIMBR.Requisito.I.Elétrica.Circuito
+        classe: BIMBR.I.Elétrica.Circuito
         Fatos:
           é.pertencente.a: "BR_Req_de_ELECirc"
           ids.seção.especificação: "especificação"
@@ -32382,7 +32382,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELC_006
-        classe: BIMBR.Requisito.I.Elétrica.Circuito
+        classe: BIMBR.I.Elétrica.Circuito
         Fatos:
           é.pertencente.a: "BR_Req_de_ELECirc"
           ids.seção.especificação: "especificação"
@@ -32402,7 +32402,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELC_007
-        classe: BIMBR.Requisito.I.Elétrica.Circuito
+        classe: BIMBR.I.Elétrica.Circuito
         Fatos:
           é.pertencente.a: "BR_Req_de_ELECirc"
           ids.seção.especificação: "especificação"
@@ -32422,7 +32422,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELC_008
-        classe: BIMBR.Requisito.I.Elétrica.Circuito
+        classe: BIMBR.I.Elétrica.Circuito
         Fatos:
           é.pertencente.a: "BR_Req_de_ELECirc"
           ids.seção.especificação: "especificação"
@@ -32442,7 +32442,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELC_009
-        classe: BIMBR.Requisito.I.Elétrica.Circuito
+        classe: BIMBR.I.Elétrica.Circuito
         Fatos:
           é.pertencente.a: "BR_Req_de_ELECirc"
           ids.seção.especificação: "especificação"
@@ -32461,7 +32461,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELC_010
-        classe: BIMBR.Requisito.I.Elétrica.Circuito
+        classe: BIMBR.I.Elétrica.Circuito
         Fatos:
           é.pertencente.a: "BR_Req_de_ELECirc"
           ids.seção.especificação: "especificação"
@@ -32481,7 +32481,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELC_011
-        classe: BIMBR.Requisito.I.Elétrica.Circuito
+        classe: BIMBR.I.Elétrica.Circuito
         Fatos:
           é.pertencente.a: "BR_Req_de_ELECirc"
           ids.seção.especificação: "especificação"
@@ -32501,7 +32501,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELC_012
-        classe: BIMBR.Requisito.I.Elétrica.Circuito
+        classe: BIMBR.I.Elétrica.Circuito
         Fatos:
           é.pertencente.a: "BR_Req_de_ELECirc"
           ids.seção.especificação: "especificação"
@@ -32520,7 +32520,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELC_013
-        classe: BIMBR.Requisito.I.Elétrica.Circuito
+        classe: BIMBR.I.Elétrica.Circuito
         Fatos:
           é.pertencente.a: "BR_Req_de_ELECirc"
           ids.seção.especificação: "especificação"
@@ -32540,7 +32540,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELC_014
-        classe: BIMBR.Requisito.I.Elétrica.Circuito
+        classe: BIMBR.I.Elétrica.Circuito
         Fatos:
           é.pertencente.a: "BR_Req_de_ELECirc"
           ids.seção.especificação: "especificação"
@@ -32559,7 +32559,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELC_015
-        classe: BIMBR.Requisito.I.Elétrica.Circuito
+        classe: BIMBR.I.Elétrica.Circuito
         Fatos:
           é.pertencente.a: "BR_Req_de_ELECirc"
           ids.seção.especificação: "especificação"
@@ -32579,7 +32579,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELC_016
-        classe: BIMBR.Requisito.I.Elétrica.Circuito
+        classe: BIMBR.I.Elétrica.Circuito
         Fatos:
           é.pertencente.a: "BR_Req_de_ELECirc"
           ids.seção.especificação: "especificação"
@@ -32599,7 +32599,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELC_017
-        classe: BIMBR.Requisito.I.Elétrica.Circuito
+        classe: BIMBR.I.Elétrica.Circuito
         Fatos:
           é.pertencente.a: "BR_Req_de_ELECirc"
           ids.seção.especificação: "especificação"
@@ -32618,7 +32618,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELC_018
-        classe: BIMBR.Requisito.I.Elétrica.Circuito
+        classe: BIMBR.I.Elétrica.Circuito
         Fatos:
           é.pertencente.a: "BR_Req_de_ELECirc"
           ids.seção.especificação: "especificação"
@@ -32638,7 +32638,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELC_019
-        classe: BIMBR.Requisito.I.Elétrica.Circuito
+        classe: BIMBR.I.Elétrica.Circuito
         Fatos:
           é.pertencente.a: "BR_Req_de_ELECirc"
           ids.seção.especificação: "especificação"
@@ -32658,7 +32658,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELC_020
-        classe: BIMBR.Requisito.I.Elétrica.Circuito
+        classe: BIMBR.I.Elétrica.Circuito
         Fatos:
           é.pertencente.a: "BR_Req_de_ELECirc"
           ids.seção.especificação: "especificação"
@@ -32677,7 +32677,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELC_021
-        classe: BIMBR.Requisito.I.Elétrica.Circuito
+        classe: BIMBR.I.Elétrica.Circuito
         Fatos:
           é.pertencente.a: "BR_Req_de_ELECirc"
           ids.seção.especificação: "especificação"
@@ -32697,7 +32697,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELC_022
-        classe: BIMBR.Requisito.I.Elétrica.Circuito
+        classe: BIMBR.I.Elétrica.Circuito
         Fatos:
           é.pertencente.a: "BR_Req_de_ELECirc"
           ids.seção.especificação: "especificação"
@@ -32717,7 +32717,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELC_023
-        classe: BIMBR.Requisito.I.Elétrica.Circuito
+        classe: BIMBR.I.Elétrica.Circuito
         Fatos:
           é.pertencente.a: "BR_Req_de_ELECirc"
           ids.seção.especificação: "especificação"
@@ -32736,7 +32736,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELC_024
-        classe: BIMBR.Requisito.I.Elétrica.Circuito
+        classe: BIMBR.I.Elétrica.Circuito
         Fatos:
           é.pertencente.a: "BR_Req_de_ELECirc"
           ids.seção.especificação: "especificação"
@@ -32756,7 +32756,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELC_025
-        classe: BIMBR.Requisito.I.Elétrica.Circuito
+        classe: BIMBR.I.Elétrica.Circuito
         Fatos:
           é.pertencente.a: "BR_Req_de_ELECirc"
           ids.seção.especificação: "especificação"
@@ -32776,7 +32776,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELC_026
-        classe: BIMBR.Requisito.I.Elétrica.Circuito
+        classe: BIMBR.I.Elétrica.Circuito
         Fatos:
           é.pertencente.a: "BR_Req_de_ELECirc"
           ids.seção.especificação: "especificação"
@@ -32795,7 +32795,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELC_027
-        classe: BIMBR.Requisito.I.Elétrica.Circuito
+        classe: BIMBR.I.Elétrica.Circuito
         Fatos:
           é.pertencente.a: "BR_Req_de_ELECirc"
           ids.seção.especificação: "especificação"
@@ -32815,7 +32815,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELC_028
-        classe: BIMBR.Requisito.I.Elétrica.Circuito
+        classe: BIMBR.I.Elétrica.Circuito
         Fatos:
           é.pertencente.a: "BR_Req_de_ELECirc"
           ids.seção.especificação: "especificação"
@@ -32835,7 +32835,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELC_029
-        classe: BIMBR.Requisito.I.Elétrica.Circuito
+        classe: BIMBR.I.Elétrica.Circuito
         Fatos:
           é.pertencente.a: "BR_Req_de_ELECirc"
           ids.seção.especificação: "especificação"
@@ -32855,7 +32855,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELC_030
-        classe: BIMBR.Requisito.I.Elétrica.Circuito
+        classe: BIMBR.I.Elétrica.Circuito
         Fatos:
           é.pertencente.a: "BR_Req_de_ELECirc"
           ids.seção.especificação: "especificação"
@@ -32875,7 +32875,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELC_031
-        classe: BIMBR.Requisito.I.Elétrica.Circuito
+        classe: BIMBR.I.Elétrica.Circuito
         Fatos:
           é.pertencente.a: "BR_Req_de_ELECirc"
           ids.seção.especificação: "especificação"
@@ -32895,7 +32895,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELC_032
-        classe: BIMBR.Requisito.I.Elétrica.Circuito
+        classe: BIMBR.I.Elétrica.Circuito
         Fatos:
           é.pertencente.a: "BR_Req_de_ELECirc"
           ids.seção.especificação: "especificação"
@@ -32915,7 +32915,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELC_033
-        classe: BIMBR.Requisito.I.Elétrica.Circuito
+        classe: BIMBR.I.Elétrica.Circuito
         Fatos:
           é.pertencente.a: "BR_Req_de_ELECirc"
           ids.seção.especificação: "especificação"
@@ -32935,7 +32935,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELC_034
-        classe: BIMBR.Requisito.I.Elétrica.Circuito
+        classe: BIMBR.I.Elétrica.Circuito
         Fatos:
           é.pertencente.a: "BR_Req_de_ELECirc"
           ids.seção.especificação: "especificação"
@@ -32955,7 +32955,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELC_035
-        classe: BIMBR.Requisito.I.Elétrica.Circuito
+        classe: BIMBR.I.Elétrica.Circuito
         Fatos:
           é.pertencente.a: "BR_Req_de_ELECirc"
           ids.seção.especificação: "especificação"
@@ -32975,7 +32975,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELC_036
-        classe: BIMBR.Requisito.I.Elétrica.Circuito
+        classe: BIMBR.I.Elétrica.Circuito
         Fatos:
           é.pertencente.a: "BR_Req_de_ELECirc"
           ids.seção.especificação: "especificação"
@@ -32995,7 +32995,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELC_037
-        classe: BIMBR.Requisito.I.Elétrica.Circuito
+        classe: BIMBR.I.Elétrica.Circuito
         Fatos:
           é.pertencente.a: "BR_Req_de_ELECirc"
           ids.seção.especificação: "especificação"
@@ -33015,7 +33015,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELC_038
-        classe: BIMBR.Requisito.I.Elétrica.Circuito
+        classe: BIMBR.I.Elétrica.Circuito
         Fatos:
           é.pertencente.a: "BR_Req_de_ELECirc"
           ids.seção.especificação: "especificação"
@@ -33035,7 +33035,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELC_039
-        classe: BIMBR.Requisito.I.Elétrica.Circuito
+        classe: BIMBR.I.Elétrica.Circuito
         Fatos:
           é.pertencente.a: "BR_Req_de_ELECirc"
           ids.seção.especificação: "especificação"
@@ -33055,7 +33055,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELC_040
-        classe: BIMBR.Requisito.I.Elétrica.Circuito
+        classe: BIMBR.I.Elétrica.Circuito
         Fatos:
           é.pertencente.a: "BR_Req_de_ELECirc"
           ids.seção.especificação: "especificação"
@@ -33075,7 +33075,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELC_041
-        classe: BIMBR.Requisito.I.Elétrica.Circuito
+        classe: BIMBR.I.Elétrica.Circuito
         Fatos:
           é.pertencente.a: "BR_Req_de_ELECirc"
           ids.seção.especificação: "especificação"
@@ -33095,7 +33095,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELC_042
-        classe: BIMBR.Requisito.I.Elétrica.Circuito
+        classe: BIMBR.I.Elétrica.Circuito
         Fatos:
           é.pertencente.a: "BR_Req_de_ELECirc"
           ids.seção.especificação: "especificação"
@@ -33114,7 +33114,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELC_043
-        classe: BIMBR.Requisito.I.Elétrica.Circuito
+        classe: BIMBR.I.Elétrica.Circuito
         Fatos:
           é.pertencente.a: "BR_Req_de_ELECirc"
           ids.seção.especificação: "especificação"
@@ -33133,7 +33133,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELC_044
-        classe: BIMBR.Requisito.I.Elétrica.Circuito
+        classe: BIMBR.I.Elétrica.Circuito
         Fatos:
           é.pertencente.a: "BR_Req_de_ELECirc"
           ids.seção.especificação: "especificação"
@@ -33152,7 +33152,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELC_045
-        classe: BIMBR.Requisito.I.Elétrica.Circuito
+        classe: BIMBR.I.Elétrica.Circuito
         Fatos:
           é.pertencente.a: "BR_Req_de_ELECirc"
           ids.seção.especificação: "especificação"
@@ -33171,7 +33171,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELC_046
-        classe: BIMBR.Requisito.I.Elétrica.Circuito
+        classe: BIMBR.I.Elétrica.Circuito
         Fatos:
           é.pertencente.a: "BR_Req_de_ELECirc"
           ids.seção.especificação: "especificação"
@@ -33190,7 +33190,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELC_047
-        classe: BIMBR.Requisito.I.Elétrica.Circuito
+        classe: BIMBR.I.Elétrica.Circuito
         Fatos:
           é.pertencente.a: "BR_Req_de_ELECirc"
           ids.seção.especificação: "especificação"
@@ -33210,7 +33210,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELC_048
-        classe: BIMBR.Requisito.I.Elétrica.Circuito
+        classe: BIMBR.I.Elétrica.Circuito
         Fatos:
           é.pertencente.a: "BR_Req_de_ELECirc"
           ids.seção.especificação: "especificação"
@@ -33230,7 +33230,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELC_049
-        classe: BIMBR.Requisito.I.Elétrica.Circuito
+        classe: BIMBR.I.Elétrica.Circuito
         Fatos:
           é.pertencente.a: "BR_Req_de_ELECirc"
           ids.seção.especificação: "especificação"
@@ -33250,7 +33250,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELC_050
-        classe: BIMBR.Requisito.I.Elétrica.Circuito
+        classe: BIMBR.I.Elétrica.Circuito
         Fatos:
           é.pertencente.a: "BR_Req_de_ELECirc"
           ids.seção.especificação: "especificação"
@@ -33270,7 +33270,7 @@ Ontologia:
 
     - Indivíduo:
         nome: BR_Req_de_ELEDisj
-        classe: BIMBR.Especificação.Instalação
+        classe: BIMBR.Instalação
         Fatos:
           é.pertencente.a: "Req_Nacional"
           ids.descrição: "Conteiner de especificação de Disjuntores elétricos do projeto. Em Fase de desenvolvimento."
@@ -33283,7 +33283,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELJ_001
-        classe: BIMBR.Requisito.I.Elétrica.Disjuntor
+        classe: BIMBR.I.Elétrica.Disjuntor
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEDisj"
           ids.seção.especificação: "especificação"
@@ -33303,7 +33303,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELJ_002
-        classe: BIMBR.Requisito.I.Elétrica.Disjuntor
+        classe: BIMBR.I.Elétrica.Disjuntor
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEDisj"
           ids.seção.especificação: "especificação"
@@ -33323,7 +33323,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELJ_003
-        classe: BIMBR.Requisito.I.Elétrica.Disjuntor
+        classe: BIMBR.I.Elétrica.Disjuntor
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEDisj"
           ids.seção.especificação: "especificação"
@@ -33343,7 +33343,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELJ_004
-        classe: BIMBR.Requisito.I.Elétrica.Disjuntor
+        classe: BIMBR.I.Elétrica.Disjuntor
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEDisj"
           ids.seção.especificação: "especificação"
@@ -33363,7 +33363,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELJ_005
-        classe: BIMBR.Requisito.I.Elétrica.Disjuntor
+        classe: BIMBR.I.Elétrica.Disjuntor
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEDisj"
           ids.seção.especificação: "especificação"
@@ -33383,7 +33383,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELJ_006
-        classe: BIMBR.Requisito.I.Elétrica.Disjuntor
+        classe: BIMBR.I.Elétrica.Disjuntor
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEDisj"
           ids.seção.especificação: "especificação"
@@ -33403,7 +33403,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELJ_007
-        classe: BIMBR.Requisito.I.Elétrica.Disjuntor
+        classe: BIMBR.I.Elétrica.Disjuntor
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEDisj"
           ids.seção.especificação: "especificação"
@@ -33423,7 +33423,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELJ_008
-        classe: BIMBR.Requisito.I.Elétrica.Disjuntor
+        classe: BIMBR.I.Elétrica.Disjuntor
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEDisj"
           ids.seção.especificação: "especificação"
@@ -33443,7 +33443,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELJ_009
-        classe: BIMBR.Requisito.I.Elétrica.Disjuntor
+        classe: BIMBR.I.Elétrica.Disjuntor
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEDisj"
           ids.seção.especificação: "especificação"
@@ -33462,7 +33462,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELJ_010
-        classe: BIMBR.Requisito.I.Elétrica.Disjuntor
+        classe: BIMBR.I.Elétrica.Disjuntor
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEDisj"
           ids.seção.especificação: "especificação"
@@ -33482,7 +33482,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELJ_011
-        classe: BIMBR.Requisito.I.Elétrica.Disjuntor
+        classe: BIMBR.I.Elétrica.Disjuntor
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEDisj"
           ids.seção.especificação: "especificação"
@@ -33502,7 +33502,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELJ_012
-        classe: BIMBR.Requisito.I.Elétrica.Disjuntor
+        classe: BIMBR.I.Elétrica.Disjuntor
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEDisj"
           ids.seção.especificação: "especificação"
@@ -33521,7 +33521,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELJ_013
-        classe: BIMBR.Requisito.I.Elétrica.Disjuntor
+        classe: BIMBR.I.Elétrica.Disjuntor
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEDisj"
           ids.seção.especificação: "especificação"
@@ -33541,7 +33541,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELJ_014
-        classe: BIMBR.Requisito.I.Elétrica.Disjuntor
+        classe: BIMBR.I.Elétrica.Disjuntor
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEDisj"
           ids.seção.especificação: "especificação"
@@ -33560,7 +33560,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELJ_015
-        classe: BIMBR.Requisito.I.Elétrica.Disjuntor
+        classe: BIMBR.I.Elétrica.Disjuntor
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEDisj"
           ids.seção.especificação: "especificação"
@@ -33580,7 +33580,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELJ_016
-        classe: BIMBR.Requisito.I.Elétrica.Disjuntor
+        classe: BIMBR.I.Elétrica.Disjuntor
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEDisj"
           ids.seção.especificação: "especificação"
@@ -33600,7 +33600,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELJ_017
-        classe: BIMBR.Requisito.I.Elétrica.Disjuntor
+        classe: BIMBR.I.Elétrica.Disjuntor
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEDisj"
           ids.seção.especificação: "especificação"
@@ -33619,7 +33619,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELJ_018
-        classe: BIMBR.Requisito.I.Elétrica.Disjuntor
+        classe: BIMBR.I.Elétrica.Disjuntor
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEDisj"
           ids.seção.especificação: "especificação"
@@ -33639,7 +33639,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELJ_019
-        classe: BIMBR.Requisito.I.Elétrica.Disjuntor
+        classe: BIMBR.I.Elétrica.Disjuntor
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEDisj"
           ids.seção.especificação: "especificação"
@@ -33659,7 +33659,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELJ_020
-        classe: BIMBR.Requisito.I.Elétrica.Disjuntor
+        classe: BIMBR.I.Elétrica.Disjuntor
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEDisj"
           ids.seção.especificação: "especificação"
@@ -33678,7 +33678,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELJ_021
-        classe: BIMBR.Requisito.I.Elétrica.Disjuntor
+        classe: BIMBR.I.Elétrica.Disjuntor
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEDisj"
           ids.seção.especificação: "especificação"
@@ -33698,7 +33698,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELJ_022
-        classe: BIMBR.Requisito.I.Elétrica.Disjuntor
+        classe: BIMBR.I.Elétrica.Disjuntor
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEDisj"
           ids.seção.especificação: "especificação"
@@ -33718,7 +33718,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELJ_023
-        classe: BIMBR.Requisito.I.Elétrica.Disjuntor
+        classe: BIMBR.I.Elétrica.Disjuntor
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEDisj"
           ids.seção.especificação: "especificação"
@@ -33737,7 +33737,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELJ_024
-        classe: BIMBR.Requisito.I.Elétrica.Disjuntor
+        classe: BIMBR.I.Elétrica.Disjuntor
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEDisj"
           ids.seção.especificação: "especificação"
@@ -33757,7 +33757,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELJ_025
-        classe: BIMBR.Requisito.I.Elétrica.Disjuntor
+        classe: BIMBR.I.Elétrica.Disjuntor
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEDisj"
           ids.seção.especificação: "especificação"
@@ -33777,7 +33777,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELJ_026
-        classe: BIMBR.Requisito.I.Elétrica.Disjuntor
+        classe: BIMBR.I.Elétrica.Disjuntor
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEDisj"
           ids.seção.especificação: "especificação"
@@ -33796,7 +33796,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELJ_027
-        classe: BIMBR.Requisito.I.Elétrica.Disjuntor
+        classe: BIMBR.I.Elétrica.Disjuntor
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEDisj"
           ids.seção.especificação: "especificação"
@@ -33816,7 +33816,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELJ_028
-        classe: BIMBR.Requisito.I.Elétrica.Disjuntor
+        classe: BIMBR.I.Elétrica.Disjuntor
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEDisj"
           ids.seção.especificação: "especificação"
@@ -33836,7 +33836,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELJ_029
-        classe: BIMBR.Requisito.I.Elétrica.Disjuntor
+        classe: BIMBR.I.Elétrica.Disjuntor
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEDisj"
           ids.seção.especificação: "especificação"
@@ -33856,7 +33856,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELJ_030
-        classe: BIMBR.Requisito.I.Elétrica.Disjuntor
+        classe: BIMBR.I.Elétrica.Disjuntor
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEDisj"
           ids.seção.especificação: "especificação"
@@ -33876,7 +33876,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELJ_031
-        classe: BIMBR.Requisito.I.Elétrica.Disjuntor
+        classe: BIMBR.I.Elétrica.Disjuntor
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEDisj"
           ids.seção.especificação: "especificação"
@@ -33896,7 +33896,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELJ_032
-        classe: BIMBR.Requisito.I.Elétrica.Disjuntor
+        classe: BIMBR.I.Elétrica.Disjuntor
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEDisj"
           ids.seção.especificação: "especificação"
@@ -33916,7 +33916,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELJ_033
-        classe: BIMBR.Requisito.I.Elétrica.Disjuntor
+        classe: BIMBR.I.Elétrica.Disjuntor
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEDisj"
           ids.seção.especificação: "especificação"
@@ -33936,7 +33936,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELJ_034
-        classe: BIMBR.Requisito.I.Elétrica.Disjuntor
+        classe: BIMBR.I.Elétrica.Disjuntor
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEDisj"
           ids.seção.especificação: "especificação"
@@ -33956,7 +33956,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELJ_035
-        classe: BIMBR.Requisito.I.Elétrica.Disjuntor
+        classe: BIMBR.I.Elétrica.Disjuntor
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEDisj"
           ids.seção.especificação: "especificação"
@@ -33976,7 +33976,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELJ_036
-        classe: BIMBR.Requisito.I.Elétrica.Disjuntor
+        classe: BIMBR.I.Elétrica.Disjuntor
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEDisj"
           ids.seção.especificação: "especificação"
@@ -33996,7 +33996,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELJ_037
-        classe: BIMBR.Requisito.I.Elétrica.Disjuntor
+        classe: BIMBR.I.Elétrica.Disjuntor
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEDisj"
           ids.seção.especificação: "especificação"
@@ -34016,7 +34016,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELJ_038
-        classe: BIMBR.Requisito.I.Elétrica.Disjuntor
+        classe: BIMBR.I.Elétrica.Disjuntor
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEDisj"
           ids.seção.especificação: "especificação"
@@ -34036,7 +34036,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELJ_039
-        classe: BIMBR.Requisito.I.Elétrica.Disjuntor
+        classe: BIMBR.I.Elétrica.Disjuntor
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEDisj"
           ids.seção.especificação: "especificação"
@@ -34056,7 +34056,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELJ_040
-        classe: BIMBR.Requisito.I.Elétrica.Disjuntor
+        classe: BIMBR.I.Elétrica.Disjuntor
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEDisj"
           ids.seção.especificação: "especificação"
@@ -34076,7 +34076,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELJ_041
-        classe: BIMBR.Requisito.I.Elétrica.Disjuntor
+        classe: BIMBR.I.Elétrica.Disjuntor
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEDisj"
           ids.seção.especificação: "especificação"
@@ -34096,7 +34096,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELJ_042
-        classe: BIMBR.Requisito.I.Elétrica.Disjuntor
+        classe: BIMBR.I.Elétrica.Disjuntor
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEDisj"
           ids.seção.especificação: "especificação"
@@ -34115,7 +34115,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELJ_043
-        classe: BIMBR.Requisito.I.Elétrica.Disjuntor
+        classe: BIMBR.I.Elétrica.Disjuntor
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEDisj"
           ids.seção.especificação: "especificação"
@@ -34134,7 +34134,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELJ_044
-        classe: BIMBR.Requisito.I.Elétrica.Disjuntor
+        classe: BIMBR.I.Elétrica.Disjuntor
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEDisj"
           ids.seção.especificação: "especificação"
@@ -34153,7 +34153,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELJ_045
-        classe: BIMBR.Requisito.I.Elétrica.Disjuntor
+        classe: BIMBR.I.Elétrica.Disjuntor
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEDisj"
           ids.seção.especificação: "especificação"
@@ -34172,7 +34172,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELJ_046
-        classe: BIMBR.Requisito.I.Elétrica.Disjuntor
+        classe: BIMBR.I.Elétrica.Disjuntor
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEDisj"
           ids.seção.especificação: "especificação"
@@ -34191,7 +34191,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELJ_047
-        classe: BIMBR.Requisito.I.Elétrica.Disjuntor
+        classe: BIMBR.I.Elétrica.Disjuntor
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEDisj"
           ids.seção.especificação: "especificação"
@@ -34210,7 +34210,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELJ_048
-        classe: BIMBR.Requisito.I.Elétrica.Disjuntor
+        classe: BIMBR.I.Elétrica.Disjuntor
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEDisj"
           ids.seção.especificação: "especificação"
@@ -34229,7 +34229,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELJ_049
-        classe: BIMBR.Requisito.I.Elétrica.Disjuntor
+        classe: BIMBR.I.Elétrica.Disjuntor
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEDisj"
           ids.seção.especificação: "especificação"
@@ -34248,7 +34248,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELJ_050
-        classe: BIMBR.Requisito.I.Elétrica.Disjuntor
+        classe: BIMBR.I.Elétrica.Disjuntor
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEDisj"
           ids.seção.especificação: "especificação"
@@ -34267,7 +34267,7 @@ Ontologia:
 
     - Indivíduo:
         nome: BR_Req_de_ELETub
-        classe: BIMBR.Especificação.Instalação
+        classe: BIMBR.Instalação
         Fatos:
           é.pertencente.a: "Req_Nacional"
           ids.descrição: "Conteiner de especificação de Eletrodutos e Eletrocalhas do projeto. Em Fase de desenvolvimento."
@@ -34280,7 +34280,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELT_001
-        classe: BIMBR.Requisito.I.Elétrica.Eletroduto
+        classe: BIMBR.I.Elétrica.Eletroduto
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEDut"
           ids.seção.especificação: "especificação"
@@ -34300,7 +34300,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELT_002
-        classe: BIMBR.Requisito.I.Elétrica.Eletroduto
+        classe: BIMBR.I.Elétrica.Eletroduto
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEDut"
           ids.seção.especificação: "especificação"
@@ -34320,7 +34320,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELT_003
-        classe: BIMBR.Requisito.I.Elétrica.Eletroduto
+        classe: BIMBR.I.Elétrica.Eletroduto
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEDut"
           ids.seção.especificação: "especificação"
@@ -34340,7 +34340,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELT_004
-        classe: BIMBR.Requisito.I.Elétrica.Eletroduto
+        classe: BIMBR.I.Elétrica.Eletroduto
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEDut"
           ids.seção.especificação: "especificação"
@@ -34360,7 +34360,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELT_005
-        classe: BIMBR.Requisito.I.Elétrica.Eletroduto
+        classe: BIMBR.I.Elétrica.Eletroduto
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEDut"
           ids.seção.especificação: "especificação"
@@ -34380,7 +34380,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELT_006
-        classe: BIMBR.Requisito.I.Elétrica.Eletroduto
+        classe: BIMBR.I.Elétrica.Eletroduto
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEDut"
           ids.seção.especificação: "especificação"
@@ -34400,7 +34400,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELT_007
-        classe: BIMBR.Requisito.I.Elétrica.Eletroduto
+        classe: BIMBR.I.Elétrica.Eletroduto
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEDut"
           ids.seção.especificação: "especificação"
@@ -34420,7 +34420,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELT_008
-        classe: BIMBR.Requisito.I.Elétrica.Eletroduto
+        classe: BIMBR.I.Elétrica.Eletroduto
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEDut"
           ids.seção.especificação: "especificação"
@@ -34440,7 +34440,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELT_009
-        classe: BIMBR.Requisito.I.Elétrica.Eletroduto
+        classe: BIMBR.I.Elétrica.Eletroduto
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEDut"
           ids.seção.especificação: "especificação"
@@ -34459,7 +34459,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELT_010
-        classe: BIMBR.Requisito.I.Elétrica.Eletroduto
+        classe: BIMBR.I.Elétrica.Eletroduto
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEDut"
           ids.seção.especificação: "especificação"
@@ -34479,7 +34479,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELT_011
-        classe: BIMBR.Requisito.I.Elétrica.Eletroduto
+        classe: BIMBR.I.Elétrica.Eletroduto
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEDut"
           ids.seção.especificação: "especificação"
@@ -34499,7 +34499,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELT_012
-        classe: BIMBR.Requisito.I.Elétrica.Eletroduto
+        classe: BIMBR.I.Elétrica.Eletroduto
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEDut"
           ids.seção.especificação: "especificação"
@@ -34518,7 +34518,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELT_013
-        classe: BIMBR.Requisito.I.Elétrica.Eletroduto
+        classe: BIMBR.I.Elétrica.Eletroduto
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEDut"
           ids.seção.especificação: "especificação"
@@ -34538,7 +34538,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELT_014
-        classe: BIMBR.Requisito.I.Elétrica.Eletroduto
+        classe: BIMBR.I.Elétrica.Eletroduto
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEDut"
           ids.seção.especificação: "especificação"
@@ -34557,7 +34557,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELT_015
-        classe: BIMBR.Requisito.I.Elétrica.Eletroduto
+        classe: BIMBR.I.Elétrica.Eletroduto
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEDut"
           ids.seção.especificação: "especificação"
@@ -34577,7 +34577,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELT_016
-        classe: BIMBR.Requisito.I.Elétrica.Eletroduto
+        classe: BIMBR.I.Elétrica.Eletroduto
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEDut"
           ids.seção.especificação: "especificação"
@@ -34597,7 +34597,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELT_017
-        classe: BIMBR.Requisito.I.Elétrica.Eletroduto
+        classe: BIMBR.I.Elétrica.Eletroduto
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEDut"
           ids.seção.especificação: "especificação"
@@ -34616,7 +34616,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELT_018
-        classe: BIMBR.Requisito.I.Elétrica.Eletroduto
+        classe: BIMBR.I.Elétrica.Eletroduto
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEDut"
           ids.seção.especificação: "especificação"
@@ -34636,7 +34636,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELT_019
-        classe: BIMBR.Requisito.I.Elétrica.Eletroduto
+        classe: BIMBR.I.Elétrica.Eletroduto
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEDut"
           ids.seção.especificação: "especificação"
@@ -34656,7 +34656,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELT_020
-        classe: BIMBR.Requisito.I.Elétrica.Eletroduto
+        classe: BIMBR.I.Elétrica.Eletroduto
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEDut"
           ids.seção.especificação: "especificação"
@@ -34675,7 +34675,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELT_021
-        classe: BIMBR.Requisito.I.Elétrica.Eletroduto
+        classe: BIMBR.I.Elétrica.Eletroduto
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEDut"
           ids.seção.especificação: "especificação"
@@ -34695,7 +34695,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELT_022
-        classe: BIMBR.Requisito.I.Elétrica.Eletroduto
+        classe: BIMBR.I.Elétrica.Eletroduto
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEDut"
           ids.seção.especificação: "especificação"
@@ -34715,7 +34715,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELT_023
-        classe: BIMBR.Requisito.I.Elétrica.Eletroduto
+        classe: BIMBR.I.Elétrica.Eletroduto
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEDut"
           ids.seção.especificação: "especificação"
@@ -34734,7 +34734,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELT_024
-        classe: BIMBR.Requisito.I.Elétrica.Eletroduto
+        classe: BIMBR.I.Elétrica.Eletroduto
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEDut"
           ids.seção.especificação: "especificação"
@@ -34754,7 +34754,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELT_025
-        classe: BIMBR.Requisito.I.Elétrica.Eletroduto
+        classe: BIMBR.I.Elétrica.Eletroduto
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEDut"
           ids.seção.especificação: "especificação"
@@ -34774,7 +34774,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELT_026
-        classe: BIMBR.Requisito.I.Elétrica.Eletroduto
+        classe: BIMBR.I.Elétrica.Eletroduto
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEDut"
           ids.seção.especificação: "especificação"
@@ -34793,7 +34793,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELT_027
-        classe: BIMBR.Requisito.I.Elétrica.Eletroduto
+        classe: BIMBR.I.Elétrica.Eletroduto
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEDut"
           ids.seção.especificação: "especificação"
@@ -34813,7 +34813,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELT_028
-        classe: BIMBR.Requisito.I.Elétrica.Eletroduto
+        classe: BIMBR.I.Elétrica.Eletroduto
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEDut"
           ids.seção.especificação: "especificação"
@@ -34833,7 +34833,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELT_029
-        classe: BIMBR.Requisito.I.Elétrica.Eletroduto
+        classe: BIMBR.I.Elétrica.Eletroduto
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEDut"
           ids.seção.especificação: "especificação"
@@ -34853,7 +34853,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELT_030
-        classe: BIMBR.Requisito.I.Elétrica.Eletroduto
+        classe: BIMBR.I.Elétrica.Eletroduto
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEDut"
           ids.seção.especificação: "especificação"
@@ -34873,7 +34873,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELT_031
-        classe: BIMBR.Requisito.I.Elétrica.Eletroduto
+        classe: BIMBR.I.Elétrica.Eletroduto
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEDut"
           ids.seção.especificação: "especificação"
@@ -34893,7 +34893,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELT_032
-        classe: BIMBR.Requisito.I.Elétrica.Eletroduto
+        classe: BIMBR.I.Elétrica.Eletroduto
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEDut"
           ids.seção.especificação: "especificação"
@@ -34913,7 +34913,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELT_033
-        classe: BIMBR.Requisito.I.Elétrica.Eletroduto
+        classe: BIMBR.I.Elétrica.Eletroduto
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEDut"
           ids.seção.especificação: "especificação"
@@ -34933,7 +34933,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELT_034
-        classe: BIMBR.Requisito.I.Elétrica.Eletroduto
+        classe: BIMBR.I.Elétrica.Eletroduto
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEDut"
           ids.seção.especificação: "especificação"
@@ -34953,7 +34953,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELT_035
-        classe: BIMBR.Requisito.I.Elétrica.Eletroduto
+        classe: BIMBR.I.Elétrica.Eletroduto
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEDut"
           ids.seção.especificação: "especificação"
@@ -34973,7 +34973,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELT_036
-        classe: BIMBR.Requisito.I.Elétrica.Eletroduto
+        classe: BIMBR.I.Elétrica.Eletroduto
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEDut"
           ids.seção.especificação: "especificação"
@@ -34993,7 +34993,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELT_037
-        classe: BIMBR.Requisito.I.Elétrica.Eletroduto
+        classe: BIMBR.I.Elétrica.Eletroduto
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEDut"
           ids.seção.especificação: "especificação"
@@ -35013,7 +35013,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELT_038
-        classe: BIMBR.Requisito.I.Elétrica.Eletroduto
+        classe: BIMBR.I.Elétrica.Eletroduto
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEDut"
           ids.seção.especificação: "especificação"
@@ -35033,7 +35033,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELT_039
-        classe: BIMBR.Requisito.I.Elétrica.Eletroduto
+        classe: BIMBR.I.Elétrica.Eletroduto
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEDut"
           ids.seção.especificação: "especificação"
@@ -35053,7 +35053,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELT_040
-        classe: BIMBR.Requisito.I.Elétrica.Eletroduto
+        classe: BIMBR.I.Elétrica.Eletroduto
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEDut"
           ids.seção.especificação: "especificação"
@@ -35073,7 +35073,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELT_041
-        classe: BIMBR.Requisito.I.Elétrica.Eletroduto
+        classe: BIMBR.I.Elétrica.Eletroduto
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEDut"
           ids.seção.especificação: "especificação"
@@ -35093,7 +35093,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELT_042
-        classe: BIMBR.Requisito.I.Elétrica.Eletroduto
+        classe: BIMBR.I.Elétrica.Eletroduto
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEDut"
           ids.seção.especificação: "especificação"
@@ -35112,7 +35112,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELT_043
-        classe: BIMBR.Requisito.I.Elétrica.Eletroduto
+        classe: BIMBR.I.Elétrica.Eletroduto
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEDut"
           ids.seção.especificação: "especificação"
@@ -35131,7 +35131,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELT_044
-        classe: BIMBR.Requisito.I.Elétrica.Eletroduto
+        classe: BIMBR.I.Elétrica.Eletroduto
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEDut"
           ids.seção.especificação: "especificação"
@@ -35150,7 +35150,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELT_045
-        classe: BIMBR.Requisito.I.Elétrica.Eletroduto
+        classe: BIMBR.I.Elétrica.Eletroduto
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEDut"
           ids.seção.especificação: "especificação"
@@ -35169,7 +35169,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELT_046
-        classe: BIMBR.Requisito.I.Elétrica.Eletroduto
+        classe: BIMBR.I.Elétrica.Eletroduto
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEDut"
           ids.seção.especificação: "especificação"
@@ -35188,7 +35188,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELT_047
-        classe: BIMBR.Requisito.I.Elétrica.Eletroduto
+        classe: BIMBR.I.Elétrica.Eletroduto
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEDut"
           ids.seção.especificação: "especificação"
@@ -35207,7 +35207,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELT_048
-        classe: BIMBR.Requisito.I.Elétrica.Eletroduto
+        classe: BIMBR.I.Elétrica.Eletroduto
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEDut"
           ids.seção.especificação: "especificação"
@@ -35227,7 +35227,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELT_049
-        classe: BIMBR.Requisito.I.Elétrica.Eletroduto
+        classe: BIMBR.I.Elétrica.Eletroduto
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEDut"
           ids.seção.especificação: "especificação"
@@ -35247,7 +35247,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELT_050
-        classe: BIMBR.Requisito.I.Elétrica.Eletroduto
+        classe: BIMBR.I.Elétrica.Eletroduto
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEDut"
           ids.seção.especificação: "especificação"
@@ -35267,7 +35267,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELT_051
-        classe: BIMBR.Requisito.I.Elétrica.Eletroduto
+        classe: BIMBR.I.Elétrica.Eletroduto
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEDut"
           ids.seção.especificação: "especificação"
@@ -35286,7 +35286,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELT_052
-        classe: BIMBR.Requisito.I.Elétrica.Eletroduto
+        classe: BIMBR.I.Elétrica.Eletroduto
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEDut"
           ids.seção.especificação: "especificação"
@@ -35305,7 +35305,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELT_053
-        classe: BIMBR.Requisito.I.Elétrica.Eletroduto
+        classe: BIMBR.I.Elétrica.Eletroduto
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEDut"
           ids.seção.especificação: "especificação"
@@ -35324,7 +35324,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELT_054
-        classe: BIMBR.Requisito.I.Elétrica.Eletroduto
+        classe: BIMBR.I.Elétrica.Eletroduto
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEDut"
           ids.seção.especificação: "especificação"
@@ -35343,7 +35343,7 @@ Ontologia:
 
     - Indivíduo:
         nome: BR_Req_de_ELEInte
-        classe: BIMBR.Especificação.Instalação
+        classe: BIMBR.Instalação
         Fatos:
           é.pertencente.a: "Req_Nacional"
           ids.descrição: "Conteiner de especificação de Interruptores elétricos do projeto. Em Fase de desenvolvimento."
@@ -35356,7 +35356,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELI_001
-        classe: BIMBR.Requisito.I.Elétrica.Interruptor
+        classe: BIMBR.I.Elétrica.Interruptor
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEInte"
           ids.seção.especificação: "especificação"
@@ -35376,7 +35376,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELI_002
-        classe: BIMBR.Requisito.I.Elétrica.Interruptor
+        classe: BIMBR.I.Elétrica.Interruptor
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEInte"
           ids.seção.especificação: "especificação"
@@ -35396,7 +35396,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELI_003
-        classe: BIMBR.Requisito.I.Elétrica.Interruptor
+        classe: BIMBR.I.Elétrica.Interruptor
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEInte"
           ids.seção.especificação: "especificação"
@@ -35416,7 +35416,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELI_004
-        classe: BIMBR.Requisito.I.Elétrica.Interruptor
+        classe: BIMBR.I.Elétrica.Interruptor
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEInte"
           ids.seção.especificação: "especificação"
@@ -35436,7 +35436,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELI_005
-        classe: BIMBR.Requisito.I.Elétrica.Interruptor
+        classe: BIMBR.I.Elétrica.Interruptor
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEInte"
           ids.seção.especificação: "especificação"
@@ -35456,7 +35456,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELI_006
-        classe: BIMBR.Requisito.I.Elétrica.Interruptor
+        classe: BIMBR.I.Elétrica.Interruptor
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEInte"
           ids.seção.especificação: "especificação"
@@ -35476,7 +35476,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELI_007
-        classe: BIMBR.Requisito.I.Elétrica.Interruptor
+        classe: BIMBR.I.Elétrica.Interruptor
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEInte"
           ids.seção.especificação: "especificação"
@@ -35496,7 +35496,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELI_008
-        classe: BIMBR.Requisito.I.Elétrica.Interruptor
+        classe: BIMBR.I.Elétrica.Interruptor
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEInte"
           ids.seção.especificação: "especificação"
@@ -35516,7 +35516,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELI_009
-        classe: BIMBR.Requisito.I.Elétrica.Interruptor
+        classe: BIMBR.I.Elétrica.Interruptor
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEInte"
           ids.seção.especificação: "especificação"
@@ -35535,7 +35535,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELI_010
-        classe: BIMBR.Requisito.I.Elétrica.Interruptor
+        classe: BIMBR.I.Elétrica.Interruptor
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEInte"
           ids.seção.especificação: "especificação"
@@ -35555,7 +35555,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELI_011
-        classe: BIMBR.Requisito.I.Elétrica.Interruptor
+        classe: BIMBR.I.Elétrica.Interruptor
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEInte"
           ids.seção.especificação: "especificação"
@@ -35575,7 +35575,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELI_012
-        classe: BIMBR.Requisito.I.Elétrica.Interruptor
+        classe: BIMBR.I.Elétrica.Interruptor
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEInte"
           ids.seção.especificação: "especificação"
@@ -35594,7 +35594,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELI_013
-        classe: BIMBR.Requisito.I.Elétrica.Interruptor
+        classe: BIMBR.I.Elétrica.Interruptor
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEInte"
           ids.seção.especificação: "especificação"
@@ -35614,7 +35614,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELI_014
-        classe: BIMBR.Requisito.I.Elétrica.Interruptor
+        classe: BIMBR.I.Elétrica.Interruptor
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEInte"
           ids.seção.especificação: "especificação"
@@ -35633,7 +35633,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELI_015
-        classe: BIMBR.Requisito.I.Elétrica.Interruptor
+        classe: BIMBR.I.Elétrica.Interruptor
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEInte"
           ids.seção.especificação: "especificação"
@@ -35653,7 +35653,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELI_016
-        classe: BIMBR.Requisito.I.Elétrica.Interruptor
+        classe: BIMBR.I.Elétrica.Interruptor
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEInte"
           ids.seção.especificação: "especificação"
@@ -35673,7 +35673,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELI_017
-        classe: BIMBR.Requisito.I.Elétrica.Interruptor
+        classe: BIMBR.I.Elétrica.Interruptor
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEInte"
           ids.seção.especificação: "especificação"
@@ -35692,7 +35692,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELI_018
-        classe: BIMBR.Requisito.I.Elétrica.Interruptor
+        classe: BIMBR.I.Elétrica.Interruptor
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEInte"
           ids.seção.especificação: "especificação"
@@ -35712,7 +35712,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELI_019
-        classe: BIMBR.Requisito.I.Elétrica.Interruptor
+        classe: BIMBR.I.Elétrica.Interruptor
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEInte"
           ids.seção.especificação: "especificação"
@@ -35732,7 +35732,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELI_020
-        classe: BIMBR.Requisito.I.Elétrica.Interruptor
+        classe: BIMBR.I.Elétrica.Interruptor
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEInte"
           ids.seção.especificação: "especificação"
@@ -35751,7 +35751,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELI_021
-        classe: BIMBR.Requisito.I.Elétrica.Interruptor
+        classe: BIMBR.I.Elétrica.Interruptor
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEInte"
           ids.seção.especificação: "especificação"
@@ -35771,7 +35771,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELI_022
-        classe: BIMBR.Requisito.I.Elétrica.Interruptor
+        classe: BIMBR.I.Elétrica.Interruptor
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEInte"
           ids.seção.especificação: "especificação"
@@ -35791,7 +35791,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELI_023
-        classe: BIMBR.Requisito.I.Elétrica.Interruptor
+        classe: BIMBR.I.Elétrica.Interruptor
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEInte"
           ids.seção.especificação: "especificação"
@@ -35810,7 +35810,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELI_024
-        classe: BIMBR.Requisito.I.Elétrica.Interruptor
+        classe: BIMBR.I.Elétrica.Interruptor
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEInte"
           ids.seção.especificação: "especificação"
@@ -35830,7 +35830,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELI_025
-        classe: BIMBR.Requisito.I.Elétrica.Interruptor
+        classe: BIMBR.I.Elétrica.Interruptor
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEInte"
           ids.seção.especificação: "especificação"
@@ -35850,7 +35850,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELI_026
-        classe: BIMBR.Requisito.I.Elétrica.Interruptor
+        classe: BIMBR.I.Elétrica.Interruptor
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEInte"
           ids.seção.especificação: "especificação"
@@ -35869,7 +35869,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELI_027
-        classe: BIMBR.Requisito.I.Elétrica.Interruptor
+        classe: BIMBR.I.Elétrica.Interruptor
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEInte"
           ids.seção.especificação: "especificação"
@@ -35889,7 +35889,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELI_028
-        classe: BIMBR.Requisito.I.Elétrica.Interruptor
+        classe: BIMBR.I.Elétrica.Interruptor
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEInte"
           ids.seção.especificação: "especificação"
@@ -35909,7 +35909,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELI_029
-        classe: BIMBR.Requisito.I.Elétrica.Interruptor
+        classe: BIMBR.I.Elétrica.Interruptor
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEInte"
           ids.seção.especificação: "especificação"
@@ -35929,7 +35929,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELI_030
-        classe: BIMBR.Requisito.I.Elétrica.Interruptor
+        classe: BIMBR.I.Elétrica.Interruptor
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEInte"
           ids.seção.especificação: "especificação"
@@ -35949,7 +35949,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELI_031
-        classe: BIMBR.Requisito.I.Elétrica.Interruptor
+        classe: BIMBR.I.Elétrica.Interruptor
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEInte"
           ids.seção.especificação: "especificação"
@@ -35969,7 +35969,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELI_032
-        classe: BIMBR.Requisito.I.Elétrica.Interruptor
+        classe: BIMBR.I.Elétrica.Interruptor
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEInte"
           ids.seção.especificação: "especificação"
@@ -35989,7 +35989,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELI_033
-        classe: BIMBR.Requisito.I.Elétrica.Interruptor
+        classe: BIMBR.I.Elétrica.Interruptor
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEInte"
           ids.seção.especificação: "especificação"
@@ -36009,7 +36009,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELI_034
-        classe: BIMBR.Requisito.I.Elétrica.Interruptor
+        classe: BIMBR.I.Elétrica.Interruptor
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEInte"
           ids.seção.especificação: "especificação"
@@ -36029,7 +36029,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELI_035
-        classe: BIMBR.Requisito.I.Elétrica.Interruptor
+        classe: BIMBR.I.Elétrica.Interruptor
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEInte"
           ids.seção.especificação: "especificação"
@@ -36049,7 +36049,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELI_036
-        classe: BIMBR.Requisito.I.Elétrica.Interruptor
+        classe: BIMBR.I.Elétrica.Interruptor
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEInte"
           ids.seção.especificação: "especificação"
@@ -36069,7 +36069,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELI_037
-        classe: BIMBR.Requisito.I.Elétrica.Interruptor
+        classe: BIMBR.I.Elétrica.Interruptor
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEInte"
           ids.seção.especificação: "especificação"
@@ -36089,7 +36089,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELI_038
-        classe: BIMBR.Requisito.I.Elétrica.Interruptor
+        classe: BIMBR.I.Elétrica.Interruptor
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEInte"
           ids.seção.especificação: "especificação"
@@ -36109,7 +36109,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELI_039
-        classe: BIMBR.Requisito.I.Elétrica.Interruptor
+        classe: BIMBR.I.Elétrica.Interruptor
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEInte"
           ids.seção.especificação: "especificação"
@@ -36129,7 +36129,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELI_040
-        classe: BIMBR.Requisito.I.Elétrica.Interruptor
+        classe: BIMBR.I.Elétrica.Interruptor
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEInte"
           ids.seção.especificação: "especificação"
@@ -36149,7 +36149,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELI_041
-        classe: BIMBR.Requisito.I.Elétrica.Interruptor
+        classe: BIMBR.I.Elétrica.Interruptor
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEInte"
           ids.seção.especificação: "especificação"
@@ -36169,7 +36169,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELI_042
-        classe: BIMBR.Requisito.I.Elétrica.Interruptor
+        classe: BIMBR.I.Elétrica.Interruptor
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEInte"
           ids.seção.especificação: "especificação"
@@ -36188,7 +36188,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELI_043
-        classe: BIMBR.Requisito.I.Elétrica.Interruptor
+        classe: BIMBR.I.Elétrica.Interruptor
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEInte"
           ids.seção.especificação: "especificação"
@@ -36207,7 +36207,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELI_044
-        classe: BIMBR.Requisito.I.Elétrica.Interruptor
+        classe: BIMBR.I.Elétrica.Interruptor
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEInte"
           ids.seção.especificação: "especificação"
@@ -36226,7 +36226,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELI_045
-        classe: BIMBR.Requisito.I.Elétrica.Interruptor
+        classe: BIMBR.I.Elétrica.Interruptor
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEInte"
           ids.seção.especificação: "especificação"
@@ -36245,7 +36245,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELI_046
-        classe: BIMBR.Requisito.I.Elétrica.Interruptor
+        classe: BIMBR.I.Elétrica.Interruptor
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEInte"
           ids.seção.especificação: "especificação"
@@ -36264,7 +36264,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELI_047
-        classe: BIMBR.Requisito.I.Elétrica.Interruptor
+        classe: BIMBR.I.Elétrica.Interruptor
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEInte"
           ids.seção.especificação: "especificação"
@@ -36283,7 +36283,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELI_048
-        classe: BIMBR.Requisito.I.Elétrica.Interruptor
+        classe: BIMBR.I.Elétrica.Interruptor
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEInte"
           ids.seção.especificação: "especificação"
@@ -36303,7 +36303,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELI_049
-        classe: BIMBR.Requisito.I.Elétrica.Interruptor
+        classe: BIMBR.I.Elétrica.Interruptor
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEInte"
           ids.seção.especificação: "especificação"
@@ -36323,7 +36323,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ELI_050
-        classe: BIMBR.Requisito.I.Elétrica.Interruptor
+        classe: BIMBR.I.Elétrica.Interruptor
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEInte"
           ids.seção.especificação: "especificação"
@@ -36343,7 +36343,7 @@ Ontologia:
 
     - Indivíduo:
         nome: BR_Req_de_ELEQua
-        classe: BIMBR.Especificação.Instalação
+        classe: BIMBR.Instalação
         Fatos:
           é.pertencente.a: "Req_Nacional"
           ids.descrição: "Conteiner de especificação de Quadros elétricos do projeto. Em Fase de desenvolvimento."
@@ -36356,7 +36356,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_QUA_001
-        classe: BIMBR.Requisito.I.Elétrica.Quadro
+        classe: BIMBR.I.Elétrica.Quadro
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEQua"
           ids.seção.especificação: "especificação"
@@ -36376,7 +36376,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_QUA_002
-        classe: BIMBR.Requisito.I.Elétrica.Quadro
+        classe: BIMBR.I.Elétrica.Quadro
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEQua"
           ids.seção.especificação: "especificação"
@@ -36396,7 +36396,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_QUA_003
-        classe: BIMBR.Requisito.I.Elétrica.Quadro
+        classe: BIMBR.I.Elétrica.Quadro
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEQua"
           ids.seção.especificação: "especificação"
@@ -36416,7 +36416,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_QUA_004
-        classe: BIMBR.Requisito.I.Elétrica.Quadro
+        classe: BIMBR.I.Elétrica.Quadro
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEQua"
           ids.seção.especificação: "especificação"
@@ -36436,7 +36436,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_QUA_005
-        classe: BIMBR.Requisito.I.Elétrica.Quadro
+        classe: BIMBR.I.Elétrica.Quadro
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEQua"
           ids.seção.especificação: "especificação"
@@ -36456,7 +36456,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_QUA_006
-        classe: BIMBR.Requisito.I.Elétrica.Quadro
+        classe: BIMBR.I.Elétrica.Quadro
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEQua"
           ids.seção.especificação: "especificação"
@@ -36476,7 +36476,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_QUA_007
-        classe: BIMBR.Requisito.I.Elétrica.Quadro
+        classe: BIMBR.I.Elétrica.Quadro
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEQua"
           ids.seção.especificação: "especificação"
@@ -36496,7 +36496,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_QUA_008
-        classe: BIMBR.Requisito.I.Elétrica.Quadro
+        classe: BIMBR.I.Elétrica.Quadro
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEQua"
           ids.seção.especificação: "especificação"
@@ -36516,7 +36516,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_QUA_009
-        classe: BIMBR.Requisito.I.Elétrica.Quadro
+        classe: BIMBR.I.Elétrica.Quadro
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEQua"
           ids.seção.especificação: "especificação"
@@ -36535,7 +36535,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_QUA_010
-        classe: BIMBR.Requisito.I.Elétrica.Quadro
+        classe: BIMBR.I.Elétrica.Quadro
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEQua"
           ids.seção.especificação: "especificação"
@@ -36555,7 +36555,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_QUA_011
-        classe: BIMBR.Requisito.I.Elétrica.Quadro
+        classe: BIMBR.I.Elétrica.Quadro
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEQua"
           ids.seção.especificação: "especificação"
@@ -36575,7 +36575,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_QUA_012
-        classe: BIMBR.Requisito.I.Elétrica.Quadro
+        classe: BIMBR.I.Elétrica.Quadro
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEQua"
           ids.seção.especificação: "especificação"
@@ -36595,7 +36595,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_QUA_013
-        classe: BIMBR.Requisito.I.Elétrica.Quadro
+        classe: BIMBR.I.Elétrica.Quadro
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEQua"
           ids.seção.especificação: "especificação"
@@ -36614,7 +36614,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_QUA_014
-        classe: BIMBR.Requisito.I.Elétrica.Quadro
+        classe: BIMBR.I.Elétrica.Quadro
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEQua"
           ids.seção.especificação: "especificação"
@@ -36634,7 +36634,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_QUA_015
-        classe: BIMBR.Requisito.I.Elétrica.Quadro
+        classe: BIMBR.I.Elétrica.Quadro
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEQua"
           ids.seção.especificação: "especificação"
@@ -36653,7 +36653,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_QUA_016
-        classe: BIMBR.Requisito.I.Elétrica.Quadro
+        classe: BIMBR.I.Elétrica.Quadro
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEQua"
           ids.seção.especificação: "especificação"
@@ -36673,7 +36673,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_QUA_017
-        classe: BIMBR.Requisito.I.Elétrica.Quadro
+        classe: BIMBR.I.Elétrica.Quadro
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEQua"
           ids.seção.especificação: "especificação"
@@ -36693,7 +36693,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_QUA_018
-        classe: BIMBR.Requisito.I.Elétrica.Quadro
+        classe: BIMBR.I.Elétrica.Quadro
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEQua"
           ids.seção.especificação: "especificação"
@@ -36713,7 +36713,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_QUA_019
-        classe: BIMBR.Requisito.I.Elétrica.Quadro
+        classe: BIMBR.I.Elétrica.Quadro
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEQua"
           ids.seção.especificação: "especificação"
@@ -36732,7 +36732,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_QUA_020
-        classe: BIMBR.Requisito.I.Elétrica.Quadro
+        classe: BIMBR.I.Elétrica.Quadro
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEQua"
           ids.seção.especificação: "especificação"
@@ -36752,7 +36752,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_QUA_021
-        classe: BIMBR.Requisito.I.Elétrica.Quadro
+        classe: BIMBR.I.Elétrica.Quadro
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEQua"
           ids.seção.especificação: "especificação"
@@ -36772,7 +36772,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_QUA_022
-        classe: BIMBR.Requisito.I.Elétrica.Quadro
+        classe: BIMBR.I.Elétrica.Quadro
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEQua"
           ids.seção.especificação: "especificação"
@@ -36792,7 +36792,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_QUA_023
-        classe: BIMBR.Requisito.I.Elétrica.Quadro
+        classe: BIMBR.I.Elétrica.Quadro
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEQua"
           ids.seção.especificação: "especificação"
@@ -36811,7 +36811,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_QUA_024
-        classe: BIMBR.Requisito.I.Elétrica.Quadro
+        classe: BIMBR.I.Elétrica.Quadro
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEQua"
           ids.seção.especificação: "especificação"
@@ -36831,7 +36831,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_QUA_025
-        classe: BIMBR.Requisito.I.Elétrica.Quadro
+        classe: BIMBR.I.Elétrica.Quadro
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEQua"
           ids.seção.especificação: "especificação"
@@ -36851,7 +36851,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_QUA_026
-        classe: BIMBR.Requisito.I.Elétrica.Quadro
+        classe: BIMBR.I.Elétrica.Quadro
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEQua"
           ids.seção.especificação: "especificação"
@@ -36871,7 +36871,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_QUA_027
-        classe: BIMBR.Requisito.I.Elétrica.Quadro
+        classe: BIMBR.I.Elétrica.Quadro
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEQua"
           ids.seção.especificação: "especificação"
@@ -36890,7 +36890,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_QUA_028
-        classe: BIMBR.Requisito.I.Elétrica.Quadro
+        classe: BIMBR.I.Elétrica.Quadro
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEQua"
           ids.seção.especificação: "especificação"
@@ -36910,7 +36910,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_QUA_029
-        classe: BIMBR.Requisito.I.Elétrica.Quadro
+        classe: BIMBR.I.Elétrica.Quadro
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEQua"
           ids.seção.especificação: "especificação"
@@ -36930,7 +36930,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_QUA_030
-        classe: BIMBR.Requisito.I.Elétrica.Quadro
+        classe: BIMBR.I.Elétrica.Quadro
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEQua"
           ids.seção.especificação: "especificação"
@@ -36950,7 +36950,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_QUA_031
-        classe: BIMBR.Requisito.I.Elétrica.Quadro
+        classe: BIMBR.I.Elétrica.Quadro
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEQua"
           ids.seção.especificação: "especificação"
@@ -36969,7 +36969,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_QUA_032
-        classe: BIMBR.Requisito.I.Elétrica.Quadro
+        classe: BIMBR.I.Elétrica.Quadro
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEQua"
           ids.seção.especificação: "especificação"
@@ -36989,7 +36989,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_QUA_033
-        classe: BIMBR.Requisito.I.Elétrica.Quadro
+        classe: BIMBR.I.Elétrica.Quadro
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEQua"
           ids.seção.especificação: "especificação"
@@ -37009,7 +37009,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_QUA_034
-        classe: BIMBR.Requisito.I.Elétrica.Quadro
+        classe: BIMBR.I.Elétrica.Quadro
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEQua"
           ids.seção.especificação: "especificação"
@@ -37029,7 +37029,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_QUA_035
-        classe: BIMBR.Requisito.I.Elétrica.Quadro
+        classe: BIMBR.I.Elétrica.Quadro
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEQua"
           ids.seção.especificação: "especificação"
@@ -37049,7 +37049,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_QUA_036
-        classe: BIMBR.Requisito.I.Elétrica.Quadro
+        classe: BIMBR.I.Elétrica.Quadro
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEQua"
           ids.seção.especificação: "especificação"
@@ -37069,7 +37069,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_QUA_037
-        classe: BIMBR.Requisito.I.Elétrica.Quadro
+        classe: BIMBR.I.Elétrica.Quadro
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEQua"
           ids.seção.especificação: "especificação"
@@ -37089,7 +37089,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_QUA_038
-        classe: BIMBR.Requisito.I.Elétrica.Quadro
+        classe: BIMBR.I.Elétrica.Quadro
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEQua"
           ids.seção.especificação: "especificação"
@@ -37109,7 +37109,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_QUA_039
-        classe: BIMBR.Requisito.I.Elétrica.Quadro
+        classe: BIMBR.I.Elétrica.Quadro
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEQua"
           ids.seção.especificação: "especificação"
@@ -37129,7 +37129,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_QUA_040
-        classe: BIMBR.Requisito.I.Elétrica.Quadro
+        classe: BIMBR.I.Elétrica.Quadro
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEQua"
           ids.seção.especificação: "especificação"
@@ -37149,7 +37149,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_QUA_041
-        classe: BIMBR.Requisito.I.Elétrica.Quadro
+        classe: BIMBR.I.Elétrica.Quadro
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEQua"
           ids.seção.especificação: "especificação"
@@ -37169,7 +37169,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_QUA_042
-        classe: BIMBR.Requisito.I.Elétrica.Quadro
+        classe: BIMBR.I.Elétrica.Quadro
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEQua"
           ids.seção.especificação: "especificação"
@@ -37189,7 +37189,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_QUA_043
-        classe: BIMBR.Requisito.I.Elétrica.Quadro
+        classe: BIMBR.I.Elétrica.Quadro
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEQua"
           ids.seção.especificação: "especificação"
@@ -37209,7 +37209,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_QUA_044
-        classe: BIMBR.Requisito.I.Elétrica.Quadro
+        classe: BIMBR.I.Elétrica.Quadro
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEQua"
           ids.seção.especificação: "especificação"
@@ -37229,7 +37229,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_QUA_045
-        classe: BIMBR.Requisito.I.Elétrica.Quadro
+        classe: BIMBR.I.Elétrica.Quadro
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEQua"
           ids.seção.especificação: "especificação"
@@ -37249,7 +37249,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_QUA_046
-        classe: BIMBR.Requisito.I.Elétrica.Quadro
+        classe: BIMBR.I.Elétrica.Quadro
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEQua"
           ids.seção.especificação: "especificação"
@@ -37269,7 +37269,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_QUA_047
-        classe: BIMBR.Requisito.I.Elétrica.Quadro
+        classe: BIMBR.I.Elétrica.Quadro
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEQua"
           ids.seção.especificação: "especificação"
@@ -37289,7 +37289,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_QUA_048
-        classe: BIMBR.Requisito.I.Elétrica.Quadro
+        classe: BIMBR.I.Elétrica.Quadro
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEQua"
           ids.seção.especificação: "especificação"
@@ -37308,7 +37308,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_QUA_049
-        classe: BIMBR.Requisito.I.Elétrica.Quadro
+        classe: BIMBR.I.Elétrica.Quadro
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEQua"
           ids.seção.especificação: "especificação"
@@ -37327,7 +37327,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_QUA_050
-        classe: BIMBR.Requisito.I.Elétrica.Quadro
+        classe: BIMBR.I.Elétrica.Quadro
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEQua"
           ids.seção.especificação: "especificação"
@@ -37346,7 +37346,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_QUA_051
-        classe: BIMBR.Requisito.I.Elétrica.Quadro
+        classe: BIMBR.I.Elétrica.Quadro
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEQua"
           ids.seção.especificação: "especificação"
@@ -37365,7 +37365,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_QUA_052
-        classe: BIMBR.Requisito.I.Elétrica.Quadro
+        classe: BIMBR.I.Elétrica.Quadro
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEQua"
           ids.seção.especificação: "especificação"
@@ -37384,7 +37384,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_QUA_053
-        classe: BIMBR.Requisito.I.Elétrica.Quadro
+        classe: BIMBR.I.Elétrica.Quadro
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEQua"
           ids.seção.especificação: "especificação"
@@ -37403,7 +37403,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_QUA_054
-        classe: BIMBR.Requisito.I.Elétrica.Quadro
+        classe: BIMBR.I.Elétrica.Quadro
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEQua"
           ids.seção.especificação: "especificação"
@@ -37422,7 +37422,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_QUA_055
-        classe: BIMBR.Requisito.I.Elétrica.Quadro
+        classe: BIMBR.I.Elétrica.Quadro
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEQua"
           ids.seção.especificação: "especificação"
@@ -37442,7 +37442,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_QUA_056
-        classe: BIMBR.Requisito.I.Elétrica.Quadro
+        classe: BIMBR.I.Elétrica.Quadro
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEQua"
           ids.seção.especificação: "especificação"
@@ -37462,7 +37462,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_QUA_057
-        classe: BIMBR.Requisito.I.Elétrica.Quadro
+        classe: BIMBR.I.Elétrica.Quadro
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEQua"
           ids.seção.especificação: "especificação"
@@ -37482,7 +37482,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_QUA_058
-        classe: BIMBR.Requisito.I.Elétrica.Quadro
+        classe: BIMBR.I.Elétrica.Quadro
         Fatos:
           é.pertencente.a: "BR_Req_de_ELEQua"
           ids.seção.especificação: "especificação"
@@ -37502,7 +37502,7 @@ Ontologia:
 
     - Indivíduo:
         nome: BR_Req_de_ELETom
-        classe: BIMBR.Especificação.Instalação
+        classe: BIMBR.Instalação
         Fatos:
           é.pertencente.a: "Req_Nacional"
           ids.descrição: "Conteiner de especificação de Tomadas de elétrica do projeto. Em Fase de desenvolvimento."
@@ -37515,7 +37515,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TOM_001
-        classe: BIMBR.Requisito.I.Elétrica.Tomada
+        classe: BIMBR.I.Elétrica.Tomada
         Fatos:
           é.pertencente.a: "BR_Req_de_ELETom"
           ids.seção.especificação: "especificação"
@@ -37535,7 +37535,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TOM_002
-        classe: BIMBR.Requisito.I.Elétrica.Tomada
+        classe: BIMBR.I.Elétrica.Tomada
         Fatos:
           é.pertencente.a: "BR_Req_de_ELETom"
           ids.seção.especificação: "especificação"
@@ -37555,7 +37555,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TOM_003
-        classe: BIMBR.Requisito.I.Elétrica.Tomada
+        classe: BIMBR.I.Elétrica.Tomada
         Fatos:
           é.pertencente.a: "BR_Req_de_ELETom"
           ids.seção.especificação: "especificação"
@@ -37575,7 +37575,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TOM_004
-        classe: BIMBR.Requisito.I.Elétrica.Tomada
+        classe: BIMBR.I.Elétrica.Tomada
         Fatos:
           é.pertencente.a: "BR_Req_de_ELETom"
           ids.seção.especificação: "especificação"
@@ -37595,7 +37595,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TOM_005
-        classe: BIMBR.Requisito.I.Elétrica.Tomada
+        classe: BIMBR.I.Elétrica.Tomada
         Fatos:
           é.pertencente.a: "BR_Req_de_ELETom"
           ids.seção.especificação: "especificação"
@@ -37615,7 +37615,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TOM_006
-        classe: BIMBR.Requisito.I.Elétrica.Tomada
+        classe: BIMBR.I.Elétrica.Tomada
         Fatos:
           é.pertencente.a: "BR_Req_de_ELETom"
           ids.seção.especificação: "especificação"
@@ -37635,7 +37635,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TOM_007
-        classe: BIMBR.Requisito.I.Elétrica.Tomada
+        classe: BIMBR.I.Elétrica.Tomada
         Fatos:
           é.pertencente.a: "BR_Req_de_ELETom"
           ids.seção.especificação: "especificação"
@@ -37655,7 +37655,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TOM_008
-        classe: BIMBR.Requisito.I.Elétrica.Tomada
+        classe: BIMBR.I.Elétrica.Tomada
         Fatos:
           é.pertencente.a: "BR_Req_de_ELETom"
           ids.seção.especificação: "especificação"
@@ -37675,7 +37675,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TOM_009
-        classe: BIMBR.Requisito.I.Elétrica.Tomada
+        classe: BIMBR.I.Elétrica.Tomada
         Fatos:
           é.pertencente.a: "BR_Req_de_ELETom"
           ids.seção.especificação: "especificação"
@@ -37694,7 +37694,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TOM_010
-        classe: BIMBR.Requisito.I.Elétrica.Tomada
+        classe: BIMBR.I.Elétrica.Tomada
         Fatos:
           é.pertencente.a: "BR_Req_de_ELETom"
           ids.seção.especificação: "especificação"
@@ -37714,7 +37714,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TOM_011
-        classe: BIMBR.Requisito.I.Elétrica.Tomada
+        classe: BIMBR.I.Elétrica.Tomada
         Fatos:
           é.pertencente.a: "BR_Req_de_ELETom"
           ids.seção.especificação: "especificação"
@@ -37734,7 +37734,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TOM_012
-        classe: BIMBR.Requisito.I.Elétrica.Tomada
+        classe: BIMBR.I.Elétrica.Tomada
         Fatos:
           é.pertencente.a: "BR_Req_de_ELETom"
           ids.seção.especificação: "especificação"
@@ -37753,7 +37753,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TOM_013
-        classe: BIMBR.Requisito.I.Elétrica.Tomada
+        classe: BIMBR.I.Elétrica.Tomada
         Fatos:
           é.pertencente.a: "BR_Req_de_ELETom"
           ids.seção.especificação: "especificação"
@@ -37773,7 +37773,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TOM_014
-        classe: BIMBR.Requisito.I.Elétrica.Tomada
+        classe: BIMBR.I.Elétrica.Tomada
         Fatos:
           é.pertencente.a: "BR_Req_de_ELETom"
           ids.seção.especificação: "especificação"
@@ -37792,7 +37792,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TOM_015
-        classe: BIMBR.Requisito.I.Elétrica.Tomada
+        classe: BIMBR.I.Elétrica.Tomada
         Fatos:
           é.pertencente.a: "BR_Req_de_ELETom"
           ids.seção.especificação: "especificação"
@@ -37812,7 +37812,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TOM_016
-        classe: BIMBR.Requisito.I.Elétrica.Tomada
+        classe: BIMBR.I.Elétrica.Tomada
         Fatos:
           é.pertencente.a: "BR_Req_de_ELETom"
           ids.seção.especificação: "especificação"
@@ -37832,7 +37832,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TOM_017
-        classe: BIMBR.Requisito.I.Elétrica.Tomada
+        classe: BIMBR.I.Elétrica.Tomada
         Fatos:
           é.pertencente.a: "BR_Req_de_ELETom"
           ids.seção.especificação: "especificação"
@@ -37851,7 +37851,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TOM_018
-        classe: BIMBR.Requisito.I.Elétrica.Tomada
+        classe: BIMBR.I.Elétrica.Tomada
         Fatos:
           é.pertencente.a: "BR_Req_de_ELETom"
           ids.seção.especificação: "especificação"
@@ -37871,7 +37871,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TOM_019
-        classe: BIMBR.Requisito.I.Elétrica.Tomada
+        classe: BIMBR.I.Elétrica.Tomada
         Fatos:
           é.pertencente.a: "BR_Req_de_ELETom"
           ids.seção.especificação: "especificação"
@@ -37891,7 +37891,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TOM_020
-        classe: BIMBR.Requisito.I.Elétrica.Tomada
+        classe: BIMBR.I.Elétrica.Tomada
         Fatos:
           é.pertencente.a: "BR_Req_de_ELETom"
           ids.seção.especificação: "especificação"
@@ -37910,7 +37910,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TOM_021
-        classe: BIMBR.Requisito.I.Elétrica.Tomada
+        classe: BIMBR.I.Elétrica.Tomada
         Fatos:
           é.pertencente.a: "BR_Req_de_ELETom"
           ids.seção.especificação: "especificação"
@@ -37930,7 +37930,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TOM_022
-        classe: BIMBR.Requisito.I.Elétrica.Tomada
+        classe: BIMBR.I.Elétrica.Tomada
         Fatos:
           é.pertencente.a: "BR_Req_de_ELETom"
           ids.seção.especificação: "especificação"
@@ -37950,7 +37950,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TOM_023
-        classe: BIMBR.Requisito.I.Elétrica.Tomada
+        classe: BIMBR.I.Elétrica.Tomada
         Fatos:
           é.pertencente.a: "BR_Req_de_ELETom"
           ids.seção.especificação: "especificação"
@@ -37969,7 +37969,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TOM_024
-        classe: BIMBR.Requisito.I.Elétrica.Tomada
+        classe: BIMBR.I.Elétrica.Tomada
         Fatos:
           é.pertencente.a: "BR_Req_de_ELETom"
           ids.seção.especificação: "especificação"
@@ -37989,7 +37989,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TOM_025
-        classe: BIMBR.Requisito.I.Elétrica.Tomada
+        classe: BIMBR.I.Elétrica.Tomada
         Fatos:
           é.pertencente.a: "BR_Req_de_ELETom"
           ids.seção.especificação: "especificação"
@@ -38009,7 +38009,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TOM_026
-        classe: BIMBR.Requisito.I.Elétrica.Tomada
+        classe: BIMBR.I.Elétrica.Tomada
         Fatos:
           é.pertencente.a: "BR_Req_de_ELETom"
           ids.seção.especificação: "especificação"
@@ -38028,7 +38028,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TOM_027
-        classe: BIMBR.Requisito.I.Elétrica.Tomada
+        classe: BIMBR.I.Elétrica.Tomada
         Fatos:
           é.pertencente.a: "BR_Req_de_ELETom"
           ids.seção.especificação: "especificação"
@@ -38048,7 +38048,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TOM_028
-        classe: BIMBR.Requisito.I.Elétrica.Tomada
+        classe: BIMBR.I.Elétrica.Tomada
         Fatos:
           é.pertencente.a: "BR_Req_de_ELETom"
           ids.seção.especificação: "especificação"
@@ -38068,7 +38068,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TOM_029
-        classe: BIMBR.Requisito.I.Elétrica.Tomada
+        classe: BIMBR.I.Elétrica.Tomada
         Fatos:
           é.pertencente.a: "BR_Req_de_ELETom"
           ids.seção.especificação: "especificação"
@@ -38088,7 +38088,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TOM_030
-        classe: BIMBR.Requisito.I.Elétrica.Tomada
+        classe: BIMBR.I.Elétrica.Tomada
         Fatos:
           é.pertencente.a: "BR_Req_de_ELETom"
           ids.seção.especificação: "especificação"
@@ -38108,7 +38108,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TOM_031
-        classe: BIMBR.Requisito.I.Elétrica.Tomada
+        classe: BIMBR.I.Elétrica.Tomada
         Fatos:
           é.pertencente.a: "BR_Req_de_ELETom"
           ids.seção.especificação: "especificação"
@@ -38128,7 +38128,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TOM_032
-        classe: BIMBR.Requisito.I.Elétrica.Tomada
+        classe: BIMBR.I.Elétrica.Tomada
         Fatos:
           é.pertencente.a: "BR_Req_de_ELETom"
           ids.seção.especificação: "especificação"
@@ -38148,7 +38148,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TOM_033
-        classe: BIMBR.Requisito.I.Elétrica.Tomada
+        classe: BIMBR.I.Elétrica.Tomada
         Fatos:
           é.pertencente.a: "BR_Req_de_ELETom"
           ids.seção.especificação: "especificação"
@@ -38168,7 +38168,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TOM_034
-        classe: BIMBR.Requisito.I.Elétrica.Tomada
+        classe: BIMBR.I.Elétrica.Tomada
         Fatos:
           é.pertencente.a: "BR_Req_de_ELETom"
           ids.seção.especificação: "especificação"
@@ -38188,7 +38188,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TOM_035
-        classe: BIMBR.Requisito.I.Elétrica.Tomada
+        classe: BIMBR.I.Elétrica.Tomada
         Fatos:
           é.pertencente.a: "BR_Req_de_ELETom"
           ids.seção.especificação: "especificação"
@@ -38208,7 +38208,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TOM_036
-        classe: BIMBR.Requisito.I.Elétrica.Tomada
+        classe: BIMBR.I.Elétrica.Tomada
         Fatos:
           é.pertencente.a: "BR_Req_de_ELETom"
           ids.seção.especificação: "especificação"
@@ -38228,7 +38228,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TOM_037
-        classe: BIMBR.Requisito.I.Elétrica.Tomada
+        classe: BIMBR.I.Elétrica.Tomada
         Fatos:
           é.pertencente.a: "BR_Req_de_ELETom"
           ids.seção.especificação: "especificação"
@@ -38248,7 +38248,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TOM_038
-        classe: BIMBR.Requisito.I.Elétrica.Tomada
+        classe: BIMBR.I.Elétrica.Tomada
         Fatos:
           é.pertencente.a: "BR_Req_de_ELETom"
           ids.seção.especificação: "especificação"
@@ -38268,7 +38268,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TOM_039
-        classe: BIMBR.Requisito.I.Elétrica.Tomada
+        classe: BIMBR.I.Elétrica.Tomada
         Fatos:
           é.pertencente.a: "BR_Req_de_ELETom"
           ids.seção.especificação: "especificação"
@@ -38288,7 +38288,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TOM_040
-        classe: BIMBR.Requisito.I.Elétrica.Tomada
+        classe: BIMBR.I.Elétrica.Tomada
         Fatos:
           é.pertencente.a: "BR_Req_de_ELETom"
           ids.seção.especificação: "especificação"
@@ -38308,7 +38308,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TOM_041
-        classe: BIMBR.Requisito.I.Elétrica.Tomada
+        classe: BIMBR.I.Elétrica.Tomada
         Fatos:
           é.pertencente.a: "BR_Req_de_ELETom"
           ids.seção.especificação: "especificação"
@@ -38328,7 +38328,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TOM_042
-        classe: BIMBR.Requisito.I.Elétrica.Tomada
+        classe: BIMBR.I.Elétrica.Tomada
         Fatos:
           é.pertencente.a: "BR_Req_de_ELETom"
           ids.seção.especificação: "especificação"
@@ -38347,7 +38347,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TOM_043
-        classe: BIMBR.Requisito.I.Elétrica.Tomada
+        classe: BIMBR.I.Elétrica.Tomada
         Fatos:
           é.pertencente.a: "BR_Req_de_ELETom"
           ids.seção.especificação: "especificação"
@@ -38366,7 +38366,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TOM_044
-        classe: BIMBR.Requisito.I.Elétrica.Tomada
+        classe: BIMBR.I.Elétrica.Tomada
         Fatos:
           é.pertencente.a: "BR_Req_de_ELETom"
           ids.seção.especificação: "especificação"
@@ -38385,7 +38385,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TOM_045
-        classe: BIMBR.Requisito.I.Elétrica.Tomada
+        classe: BIMBR.I.Elétrica.Tomada
         Fatos:
           é.pertencente.a: "BR_Req_de_ELETom"
           ids.seção.especificação: "especificação"
@@ -38404,7 +38404,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TOM_046
-        classe: BIMBR.Requisito.I.Elétrica.Tomada
+        classe: BIMBR.I.Elétrica.Tomada
         Fatos:
           é.pertencente.a: "BR_Req_de_ELETom"
           ids.seção.especificação: "especificação"
@@ -38423,7 +38423,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TOM_047
-        classe: BIMBR.Requisito.I.Elétrica.Tomada
+        classe: BIMBR.I.Elétrica.Tomada
         Fatos:
           é.pertencente.a: "BR_Req_de_ELETom"
           ids.seção.especificação: "especificação"
@@ -38442,7 +38442,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TOM_048
-        classe: BIMBR.Requisito.I.Elétrica.Tomada
+        classe: BIMBR.I.Elétrica.Tomada
         Fatos:
           é.pertencente.a: "BR_Req_de_ELETom"
           ids.seção.especificação: "especificação"
@@ -38462,7 +38462,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TOM_049
-        classe: BIMBR.Requisito.I.Elétrica.Tomada
+        classe: BIMBR.I.Elétrica.Tomada
         Fatos:
           é.pertencente.a: "BR_Req_de_ELETom"
           ids.seção.especificação: "especificação"
@@ -38482,7 +38482,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TOM_050
-        classe: BIMBR.Requisito.I.Elétrica.Tomada
+        classe: BIMBR.I.Elétrica.Tomada
         Fatos:
           é.pertencente.a: "BR_Req_de_ELETom"
           ids.seção.especificação: "especificação"
@@ -38502,7 +38502,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TOM_051
-        classe: BIMBR.Requisito.I.Elétrica.Tomada
+        classe: BIMBR.I.Elétrica.Tomada
         Fatos:
           é.pertencente.a: "BR_Req_de_ELETom"
           ids.seção.especificação: "especificação"
@@ -38522,7 +38522,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TOM_052
-        classe: BIMBR.Requisito.I.Elétrica.Tomada
+        classe: BIMBR.I.Elétrica.Tomada
         Fatos:
           é.pertencente.a: "BR_Req_de_ELETom"
           ids.seção.especificação: "especificação"
@@ -38542,7 +38542,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TOM_053
-        classe: BIMBR.Requisito.I.Elétrica.Tomada
+        classe: BIMBR.I.Elétrica.Tomada
         Fatos:
           é.pertencente.a: "BR_Req_de_ELETom"
           ids.seção.especificação: "especificação"
@@ -38562,7 +38562,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TOM_054
-        classe: BIMBR.Requisito.I.Elétrica.Tomada
+        classe: BIMBR.I.Elétrica.Tomada
         Fatos:
           é.pertencente.a: "BR_Req_de_ELETom"
           ids.seção.especificação: "especificação"
@@ -38582,7 +38582,7 @@ Ontologia:
 
     - Indivíduo:
         nome: BR_Req_de_EquiSan
-        classe: BIMBR.Especificação.Instalação
+        classe: BIMBR.Instalação
         Fatos:
           é.pertencente.a: "Req_Nacional"
           ids.descrição: "Conteiner de especificação das Equipamento sanitários do projeto. Em Fase de desenvolvimento."
@@ -38595,7 +38595,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_EQS_001
-        classe: BIMBR.Requisito.I.Equipamento.Sanitário
+        classe: BIMBR.I.Equipamento.Sanitário
         Fatos:
           é.pertencente.a: "BR_Req_de_EquiSan"
           ids.seção.especificação: "especificação"
@@ -38615,7 +38615,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_EQS_002
-        classe: BIMBR.Requisito.I.Equipamento.Sanitário
+        classe: BIMBR.I.Equipamento.Sanitário
         Fatos:
           é.pertencente.a: "BR_Req_de_EquiSan"
           ids.seção.especificação: "especificação"
@@ -38635,7 +38635,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_EQS_003
-        classe: BIMBR.Requisito.I.Equipamento.Sanitário
+        classe: BIMBR.I.Equipamento.Sanitário
         Fatos:
           é.pertencente.a: "BR_Req_de_EquiSan"
           ids.seção.especificação: "especificação"
@@ -38655,7 +38655,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_EQS_004
-        classe: BIMBR.Requisito.I.Equipamento.Sanitário
+        classe: BIMBR.I.Equipamento.Sanitário
         Fatos:
           é.pertencente.a: "BR_Req_de_EquiSan"
           ids.seção.especificação: "especificação"
@@ -38675,7 +38675,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_EQS_005
-        classe: BIMBR.Requisito.I.Equipamento.Sanitário
+        classe: BIMBR.I.Equipamento.Sanitário
         Fatos:
           é.pertencente.a: "BR_Req_de_EquiSan"
           ids.seção.especificação: "especificação"
@@ -38695,7 +38695,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_EQS_006
-        classe: BIMBR.Requisito.I.Equipamento.Sanitário
+        classe: BIMBR.I.Equipamento.Sanitário
         Fatos:
           é.pertencente.a: "BR_Req_de_EquiSan"
           ids.seção.especificação: "especificação"
@@ -38715,7 +38715,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_EQS_007
-        classe: BIMBR.Requisito.I.Equipamento.Sanitário
+        classe: BIMBR.I.Equipamento.Sanitário
         Fatos:
           é.pertencente.a: "BR_Req_de_EquiSan"
           ids.seção.especificação: "especificação"
@@ -38735,7 +38735,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_EQS_008
-        classe: BIMBR.Requisito.I.Equipamento.Sanitário
+        classe: BIMBR.I.Equipamento.Sanitário
         Fatos:
           é.pertencente.a: "BR_Req_de_EquiSan"
           ids.seção.especificação: "especificação"
@@ -38755,7 +38755,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_EQS_009
-        classe: BIMBR.Requisito.I.Equipamento.Sanitário
+        classe: BIMBR.I.Equipamento.Sanitário
         Fatos:
           é.pertencente.a: "BR_Req_de_EquiSan"
           ids.seção.especificação: "especificação"
@@ -38774,7 +38774,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_EQS_010
-        classe: BIMBR.Requisito.I.Equipamento.Sanitário
+        classe: BIMBR.I.Equipamento.Sanitário
         Fatos:
           é.pertencente.a: "BR_Req_de_EquiSan"
           ids.seção.especificação: "especificação"
@@ -38794,7 +38794,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_EQS_011
-        classe: BIMBR.Requisito.I.Equipamento.Sanitário
+        classe: BIMBR.I.Equipamento.Sanitário
         Fatos:
           é.pertencente.a: "BR_Req_de_EquiSan"
           ids.seção.especificação: "especificação"
@@ -38814,7 +38814,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_EQS_012
-        classe: BIMBR.Requisito.I.Equipamento.Sanitário
+        classe: BIMBR.I.Equipamento.Sanitário
         Fatos:
           é.pertencente.a: "BR_Req_de_EquiSan"
           ids.seção.especificação: "especificação"
@@ -38833,7 +38833,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_EQS_013
-        classe: BIMBR.Requisito.I.Equipamento.Sanitário
+        classe: BIMBR.I.Equipamento.Sanitário
         Fatos:
           é.pertencente.a: "BR_Req_de_EquiSan"
           ids.seção.especificação: "especificação"
@@ -38853,7 +38853,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_EQS_014
-        classe: BIMBR.Requisito.I.Equipamento.Sanitário
+        classe: BIMBR.I.Equipamento.Sanitário
         Fatos:
           é.pertencente.a: "BR_Req_de_EquiSan"
           ids.seção.especificação: "especificação"
@@ -38872,7 +38872,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_EQS_015
-        classe: BIMBR.Requisito.I.Equipamento.Sanitário
+        classe: BIMBR.I.Equipamento.Sanitário
         Fatos:
           é.pertencente.a: "BR_Req_de_EquiSan"
           ids.seção.especificação: "especificação"
@@ -38892,7 +38892,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_EQS_016
-        classe: BIMBR.Requisito.I.Equipamento.Sanitário
+        classe: BIMBR.I.Equipamento.Sanitário
         Fatos:
           é.pertencente.a: "BR_Req_de_EquiSan"
           ids.seção.especificação: "especificação"
@@ -38912,7 +38912,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_EQS_017
-        classe: BIMBR.Requisito.I.Equipamento.Sanitário
+        classe: BIMBR.I.Equipamento.Sanitário
         Fatos:
           é.pertencente.a: "BR_Req_de_EquiSan"
           ids.seção.especificação: "especificação"
@@ -38931,7 +38931,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_EQS_018
-        classe: BIMBR.Requisito.I.Equipamento.Sanitário
+        classe: BIMBR.I.Equipamento.Sanitário
         Fatos:
           é.pertencente.a: "BR_Req_de_EquiSan"
           ids.seção.especificação: "especificação"
@@ -38951,7 +38951,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_EQS_019
-        classe: BIMBR.Requisito.I.Equipamento.Sanitário
+        classe: BIMBR.I.Equipamento.Sanitário
         Fatos:
           é.pertencente.a: "BR_Req_de_EquiSan"
           ids.seção.especificação: "especificação"
@@ -38971,7 +38971,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_EQS_020
-        classe: BIMBR.Requisito.I.Equipamento.Sanitário
+        classe: BIMBR.I.Equipamento.Sanitário
         Fatos:
           é.pertencente.a: "BR_Req_de_EquiSan"
           ids.seção.especificação: "especificação"
@@ -38990,7 +38990,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_EQS_021
-        classe: BIMBR.Requisito.I.Equipamento.Sanitário
+        classe: BIMBR.I.Equipamento.Sanitário
         Fatos:
           é.pertencente.a: "BR_Req_de_EquiSan"
           ids.seção.especificação: "especificação"
@@ -39010,7 +39010,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_EQS_022
-        classe: BIMBR.Requisito.I.Equipamento.Sanitário
+        classe: BIMBR.I.Equipamento.Sanitário
         Fatos:
           é.pertencente.a: "BR_Req_de_EquiSan"
           ids.seção.especificação: "especificação"
@@ -39030,7 +39030,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_EQS_023
-        classe: BIMBR.Requisito.I.Equipamento.Sanitário
+        classe: BIMBR.I.Equipamento.Sanitário
         Fatos:
           é.pertencente.a: "BR_Req_de_EquiSan"
           ids.seção.especificação: "especificação"
@@ -39049,7 +39049,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_EQS_024
-        classe: BIMBR.Requisito.I.Equipamento.Sanitário
+        classe: BIMBR.I.Equipamento.Sanitário
         Fatos:
           é.pertencente.a: "BR_Req_de_EquiSan"
           ids.seção.especificação: "especificação"
@@ -39069,7 +39069,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_EQS_025
-        classe: BIMBR.Requisito.I.Equipamento.Sanitário
+        classe: BIMBR.I.Equipamento.Sanitário
         Fatos:
           é.pertencente.a: "BR_Req_de_EquiSan"
           ids.seção.especificação: "especificação"
@@ -39089,7 +39089,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_EQS_026
-        classe: BIMBR.Requisito.I.Equipamento.Sanitário
+        classe: BIMBR.I.Equipamento.Sanitário
         Fatos:
           é.pertencente.a: "BR_Req_de_EquiSan"
           ids.seção.especificação: "especificação"
@@ -39108,7 +39108,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_EQS_027
-        classe: BIMBR.Requisito.I.Equipamento.Sanitário
+        classe: BIMBR.I.Equipamento.Sanitário
         Fatos:
           é.pertencente.a: "BR_Req_de_EquiSan"
           ids.seção.especificação: "especificação"
@@ -39128,7 +39128,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_EQS_028
-        classe: BIMBR.Requisito.I.Equipamento.Sanitário
+        classe: BIMBR.I.Equipamento.Sanitário
         Fatos:
           é.pertencente.a: "BR_Req_de_EquiSan"
           ids.seção.especificação: "especificação"
@@ -39148,7 +39148,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_EQS_029
-        classe: BIMBR.Requisito.I.Equipamento.Sanitário
+        classe: BIMBR.I.Equipamento.Sanitário
         Fatos:
           é.pertencente.a: "BR_Req_de_EquiSan"
           ids.seção.especificação: "especificação"
@@ -39168,7 +39168,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_EQS_030
-        classe: BIMBR.Requisito.I.Equipamento.Sanitário
+        classe: BIMBR.I.Equipamento.Sanitário
         Fatos:
           é.pertencente.a: "BR_Req_de_EquiSan"
           ids.seção.especificação: "especificação"
@@ -39188,7 +39188,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_EQS_031
-        classe: BIMBR.Requisito.I.Equipamento.Sanitário
+        classe: BIMBR.I.Equipamento.Sanitário
         Fatos:
           é.pertencente.a: "BR_Req_de_EquiSan"
           ids.seção.especificação: "especificação"
@@ -39208,7 +39208,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_EQS_032
-        classe: BIMBR.Requisito.I.Equipamento.Sanitário
+        classe: BIMBR.I.Equipamento.Sanitário
         Fatos:
           é.pertencente.a: "BR_Req_de_EquiSan"
           ids.seção.especificação: "especificação"
@@ -39228,7 +39228,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_EQS_033
-        classe: BIMBR.Requisito.I.Equipamento.Sanitário
+        classe: BIMBR.I.Equipamento.Sanitário
         Fatos:
           é.pertencente.a: "BR_Req_de_EquiSan"
           ids.seção.especificação: "especificação"
@@ -39248,7 +39248,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_EQS_034
-        classe: BIMBR.Requisito.I.Equipamento.Sanitário
+        classe: BIMBR.I.Equipamento.Sanitário
         Fatos:
           é.pertencente.a: "BR_Req_de_EquiSan"
           ids.seção.especificação: "especificação"
@@ -39268,7 +39268,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_EQS_035
-        classe: BIMBR.Requisito.I.Equipamento.Sanitário
+        classe: BIMBR.I.Equipamento.Sanitário
         Fatos:
           é.pertencente.a: "BR_Req_de_EquiSan"
           ids.seção.especificação: "especificação"
@@ -39288,7 +39288,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_EQS_036
-        classe: BIMBR.Requisito.I.Equipamento.Sanitário
+        classe: BIMBR.I.Equipamento.Sanitário
         Fatos:
           é.pertencente.a: "BR_Req_de_EquiSan"
           ids.seção.especificação: "especificação"
@@ -39308,7 +39308,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_EQS_037
-        classe: BIMBR.Requisito.I.Equipamento.Sanitário
+        classe: BIMBR.I.Equipamento.Sanitário
         Fatos:
           é.pertencente.a: "BR_Req_de_EquiSan"
           ids.seção.especificação: "especificação"
@@ -39328,7 +39328,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_EQS_038
-        classe: BIMBR.Requisito.I.Equipamento.Sanitário
+        classe: BIMBR.I.Equipamento.Sanitário
         Fatos:
           é.pertencente.a: "BR_Req_de_EquiSan"
           ids.seção.especificação: "especificação"
@@ -39348,7 +39348,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_EQS_039
-        classe: BIMBR.Requisito.I.Equipamento.Sanitário
+        classe: BIMBR.I.Equipamento.Sanitário
         Fatos:
           é.pertencente.a: "BR_Req_de_EquiSan"
           ids.seção.especificação: "especificação"
@@ -39368,7 +39368,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_EQS_040
-        classe: BIMBR.Requisito.I.Equipamento.Sanitário
+        classe: BIMBR.I.Equipamento.Sanitário
         Fatos:
           é.pertencente.a: "BR_Req_de_EquiSan"
           ids.seção.especificação: "especificação"
@@ -39388,7 +39388,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_EQS_041
-        classe: BIMBR.Requisito.I.Equipamento.Sanitário
+        classe: BIMBR.I.Equipamento.Sanitário
         Fatos:
           é.pertencente.a: "BR_Req_de_EquiSan"
           ids.seção.especificação: "especificação"
@@ -39408,7 +39408,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_EQS_042
-        classe: BIMBR.Requisito.I.Equipamento.Sanitário
+        classe: BIMBR.I.Equipamento.Sanitário
         Fatos:
           é.pertencente.a: "BR_Req_de_EquiSan"
           ids.seção.especificação: "especificação"
@@ -39427,7 +39427,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_EQS_043
-        classe: BIMBR.Requisito.I.Equipamento.Sanitário
+        classe: BIMBR.I.Equipamento.Sanitário
         Fatos:
           é.pertencente.a: "BR_Req_de_EquiSan"
           ids.seção.especificação: "especificação"
@@ -39446,7 +39446,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_EQS_044
-        classe: BIMBR.Requisito.I.Equipamento.Sanitário
+        classe: BIMBR.I.Equipamento.Sanitário
         Fatos:
           é.pertencente.a: "BR_Req_de_EquiSan"
           ids.seção.especificação: "especificação"
@@ -39465,7 +39465,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_EQS_045
-        classe: BIMBR.Requisito.I.Equipamento.Sanitário
+        classe: BIMBR.I.Equipamento.Sanitário
         Fatos:
           é.pertencente.a: "BR_Req_de_EquiSan"
           ids.seção.especificação: "especificação"
@@ -39484,7 +39484,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_EQS_046
-        classe: BIMBR.Requisito.I.Equipamento.Sanitário
+        classe: BIMBR.I.Equipamento.Sanitário
         Fatos:
           é.pertencente.a: "BR_Req_de_EquiSan"
           ids.seção.especificação: "especificação"
@@ -39503,7 +39503,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_EQS_047
-        classe: BIMBR.Requisito.I.Equipamento.Sanitário
+        classe: BIMBR.I.Equipamento.Sanitário
         Fatos:
           é.pertencente.a: "BR_Req_de_EquiSan"
           ids.seção.especificação: "especificação"
@@ -39522,7 +39522,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_EQS_048
-        classe: BIMBR.Requisito.I.Equipamento.Sanitário
+        classe: BIMBR.I.Equipamento.Sanitário
         Fatos:
           é.pertencente.a: "BR_Req_de_EquiSan"
           ids.seção.especificação: "especificação"
@@ -39541,7 +39541,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_EQS_049
-        classe: BIMBR.Requisito.I.Equipamento.Sanitário
+        classe: BIMBR.I.Equipamento.Sanitário
         Fatos:
           é.pertencente.a: "BR_Req_de_EquiSan"
           ids.seção.especificação: "especificação"
@@ -39560,7 +39560,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_EQS_050
-        classe: BIMBR.Requisito.I.Equipamento.Sanitário
+        classe: BIMBR.I.Equipamento.Sanitário
         Fatos:
           é.pertencente.a: "BR_Req_de_EquiSan"
           ids.seção.especificação: "especificação"
@@ -39579,7 +39579,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_EQS_051
-        classe: BIMBR.Requisito.I.Equipamento.Sanitário
+        classe: BIMBR.I.Equipamento.Sanitário
         Fatos:
           é.pertencente.a: "BR_Req_de_EquiSan"
           ids.seção.especificação: "especificação"
@@ -39598,7 +39598,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_EQS_052
-        classe: BIMBR.Requisito.I.Equipamento.Sanitário
+        classe: BIMBR.I.Equipamento.Sanitário
         Fatos:
           é.pertencente.a: "BR_Req_de_EquiSan"
           ids.seção.especificação: "especificação"
@@ -39617,7 +39617,7 @@ Ontologia:
 
     - Indivíduo:
         nome: BR_Req_de_ESGCx
-        classe: BIMBR.Especificação.Instalação
+        classe: BIMBR.Instalação
         Fatos:
           é.pertencente.a: "Req_Nacional"
           ids.descrição: "Conteiner de especificação das Caixas de esgoto do projeto. Em Fase de desenvolvimento."
@@ -39630,7 +39630,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CAI_001
-        classe: BIMBR.Requisito.I.Esgotos.Caixa
+        classe: BIMBR.I.Esgotos.Caixa
         Fatos:
           é.pertencente.a: "BR_Req_de_ESGCx"
           ids.seção.especificação: "especificação"
@@ -39650,7 +39650,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CAI_002
-        classe: BIMBR.Requisito.I.Esgotos.Caixa
+        classe: BIMBR.I.Esgotos.Caixa
         Fatos:
           é.pertencente.a: "BR_Req_de_ESGCx"
           ids.seção.especificação: "especificação"
@@ -39670,7 +39670,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CAI_003
-        classe: BIMBR.Requisito.I.Esgotos.Caixa
+        classe: BIMBR.I.Esgotos.Caixa
         Fatos:
           é.pertencente.a: "BR_Req_de_ESGCx"
           ids.seção.especificação: "especificação"
@@ -39690,7 +39690,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CAI_004
-        classe: BIMBR.Requisito.I.Esgotos.Caixa
+        classe: BIMBR.I.Esgotos.Caixa
         Fatos:
           é.pertencente.a: "BR_Req_de_ESGCx"
           ids.seção.especificação: "especificação"
@@ -39710,7 +39710,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CAI_005
-        classe: BIMBR.Requisito.I.Esgotos.Caixa
+        classe: BIMBR.I.Esgotos.Caixa
         Fatos:
           é.pertencente.a: "BR_Req_de_ESGCx"
           ids.seção.especificação: "especificação"
@@ -39730,7 +39730,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CAI_006
-        classe: BIMBR.Requisito.I.Esgotos.Caixa
+        classe: BIMBR.I.Esgotos.Caixa
         Fatos:
           é.pertencente.a: "BR_Req_de_ESGCx"
           ids.seção.especificação: "especificação"
@@ -39750,7 +39750,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CAI_007
-        classe: BIMBR.Requisito.I.Esgotos.Caixa
+        classe: BIMBR.I.Esgotos.Caixa
         Fatos:
           é.pertencente.a: "BR_Req_de_ESGCx"
           ids.seção.especificação: "especificação"
@@ -39770,7 +39770,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CAI_008
-        classe: BIMBR.Requisito.I.Esgotos.Caixa
+        classe: BIMBR.I.Esgotos.Caixa
         Fatos:
           é.pertencente.a: "BR_Req_de_ESGCx"
           ids.seção.especificação: "especificação"
@@ -39790,7 +39790,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CAI_009
-        classe: BIMBR.Requisito.I.Esgotos.Caixa
+        classe: BIMBR.I.Esgotos.Caixa
         Fatos:
           é.pertencente.a: "BR_Req_de_ESGCx"
           ids.seção.especificação: "especificação"
@@ -39809,7 +39809,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CAI_010
-        classe: BIMBR.Requisito.I.Esgotos.Caixa
+        classe: BIMBR.I.Esgotos.Caixa
         Fatos:
           é.pertencente.a: "BR_Req_de_ESGCx"
           ids.seção.especificação: "especificação"
@@ -39829,7 +39829,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CAI_011
-        classe: BIMBR.Requisito.I.Esgotos.Caixa
+        classe: BIMBR.I.Esgotos.Caixa
         Fatos:
           é.pertencente.a: "BR_Req_de_ESGCx"
           ids.seção.especificação: "especificação"
@@ -39849,7 +39849,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CAI_012
-        classe: BIMBR.Requisito.I.Esgotos.Caixa
+        classe: BIMBR.I.Esgotos.Caixa
         Fatos:
           é.pertencente.a: "BR_Req_de_ESGCx"
           ids.seção.especificação: "especificação"
@@ -39868,7 +39868,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CAI_013
-        classe: BIMBR.Requisito.I.Esgotos.Caixa
+        classe: BIMBR.I.Esgotos.Caixa
         Fatos:
           é.pertencente.a: "BR_Req_de_ESGCx"
           ids.seção.especificação: "especificação"
@@ -39888,7 +39888,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CAI_014
-        classe: BIMBR.Requisito.I.Esgotos.Caixa
+        classe: BIMBR.I.Esgotos.Caixa
         Fatos:
           é.pertencente.a: "BR_Req_de_ESGCx"
           ids.seção.especificação: "especificação"
@@ -39907,7 +39907,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CAI_015
-        classe: BIMBR.Requisito.I.Esgotos.Caixa
+        classe: BIMBR.I.Esgotos.Caixa
         Fatos:
           é.pertencente.a: "BR_Req_de_ESGCx"
           ids.seção.especificação: "especificação"
@@ -39927,7 +39927,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CAI_016
-        classe: BIMBR.Requisito.I.Esgotos.Caixa
+        classe: BIMBR.I.Esgotos.Caixa
         Fatos:
           é.pertencente.a: "BR_Req_de_ESGCx"
           ids.seção.especificação: "especificação"
@@ -39947,7 +39947,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CAI_017
-        classe: BIMBR.Requisito.I.Esgotos.Caixa
+        classe: BIMBR.I.Esgotos.Caixa
         Fatos:
           é.pertencente.a: "BR_Req_de_ESGCx"
           ids.seção.especificação: "especificação"
@@ -39966,7 +39966,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CAI_018
-        classe: BIMBR.Requisito.I.Esgotos.Caixa
+        classe: BIMBR.I.Esgotos.Caixa
         Fatos:
           é.pertencente.a: "BR_Req_de_ESGCx"
           ids.seção.especificação: "especificação"
@@ -39986,7 +39986,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CAI_019
-        classe: BIMBR.Requisito.I.Esgotos.Caixa
+        classe: BIMBR.I.Esgotos.Caixa
         Fatos:
           é.pertencente.a: "BR_Req_de_ESGCx"
           ids.seção.especificação: "especificação"
@@ -40006,7 +40006,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CAI_020
-        classe: BIMBR.Requisito.I.Esgotos.Caixa
+        classe: BIMBR.I.Esgotos.Caixa
         Fatos:
           é.pertencente.a: "BR_Req_de_ESGCx"
           ids.seção.especificação: "especificação"
@@ -40025,7 +40025,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CAI_021
-        classe: BIMBR.Requisito.I.Esgotos.Caixa
+        classe: BIMBR.I.Esgotos.Caixa
         Fatos:
           é.pertencente.a: "BR_Req_de_ESGCx"
           ids.seção.especificação: "especificação"
@@ -40045,7 +40045,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CAI_022
-        classe: BIMBR.Requisito.I.Esgotos.Caixa
+        classe: BIMBR.I.Esgotos.Caixa
         Fatos:
           é.pertencente.a: "BR_Req_de_ESGCx"
           ids.seção.especificação: "especificação"
@@ -40065,7 +40065,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CAI_023
-        classe: BIMBR.Requisito.I.Esgotos.Caixa
+        classe: BIMBR.I.Esgotos.Caixa
         Fatos:
           é.pertencente.a: "BR_Req_de_ESGCx"
           ids.seção.especificação: "especificação"
@@ -40084,7 +40084,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CAI_024
-        classe: BIMBR.Requisito.I.Esgotos.Caixa
+        classe: BIMBR.I.Esgotos.Caixa
         Fatos:
           é.pertencente.a: "BR_Req_de_ESGCx"
           ids.seção.especificação: "especificação"
@@ -40104,7 +40104,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CAI_025
-        classe: BIMBR.Requisito.I.Esgotos.Caixa
+        classe: BIMBR.I.Esgotos.Caixa
         Fatos:
           é.pertencente.a: "BR_Req_de_ESGCx"
           ids.seção.especificação: "especificação"
@@ -40124,7 +40124,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CAI_026
-        classe: BIMBR.Requisito.I.Esgotos.Caixa
+        classe: BIMBR.I.Esgotos.Caixa
         Fatos:
           é.pertencente.a: "BR_Req_de_ESGCx"
           ids.seção.especificação: "especificação"
@@ -40143,7 +40143,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CAI_027
-        classe: BIMBR.Requisito.I.Esgotos.Caixa
+        classe: BIMBR.I.Esgotos.Caixa
         Fatos:
           é.pertencente.a: "BR_Req_de_ESGCx"
           ids.seção.especificação: "especificação"
@@ -40163,7 +40163,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CAI_028
-        classe: BIMBR.Requisito.I.Esgotos.Caixa
+        classe: BIMBR.I.Esgotos.Caixa
         Fatos:
           é.pertencente.a: "BR_Req_de_ESGCx"
           ids.seção.especificação: "especificação"
@@ -40183,7 +40183,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CAI_029
-        classe: BIMBR.Requisito.I.Esgotos.Caixa
+        classe: BIMBR.I.Esgotos.Caixa
         Fatos:
           é.pertencente.a: "BR_Req_de_ESGCx"
           ids.seção.especificação: "especificação"
@@ -40203,7 +40203,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CAI_030
-        classe: BIMBR.Requisito.I.Esgotos.Caixa
+        classe: BIMBR.I.Esgotos.Caixa
         Fatos:
           é.pertencente.a: "BR_Req_de_ESGCx"
           ids.seção.especificação: "especificação"
@@ -40223,7 +40223,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CAI_031
-        classe: BIMBR.Requisito.I.Esgotos.Caixa
+        classe: BIMBR.I.Esgotos.Caixa
         Fatos:
           é.pertencente.a: "BR_Req_de_ESGCx"
           ids.seção.especificação: "especificação"
@@ -40243,7 +40243,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CAI_032
-        classe: BIMBR.Requisito.I.Esgotos.Caixa
+        classe: BIMBR.I.Esgotos.Caixa
         Fatos:
           é.pertencente.a: "BR_Req_de_ESGCx"
           ids.seção.especificação: "especificação"
@@ -40263,7 +40263,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CAI_033
-        classe: BIMBR.Requisito.I.Esgotos.Caixa
+        classe: BIMBR.I.Esgotos.Caixa
         Fatos:
           é.pertencente.a: "BR_Req_de_ESGCx"
           ids.seção.especificação: "especificação"
@@ -40283,7 +40283,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CAI_034
-        classe: BIMBR.Requisito.I.Esgotos.Caixa
+        classe: BIMBR.I.Esgotos.Caixa
         Fatos:
           é.pertencente.a: "BR_Req_de_ESGCx"
           ids.seção.especificação: "especificação"
@@ -40303,7 +40303,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CAI_035
-        classe: BIMBR.Requisito.I.Esgotos.Caixa
+        classe: BIMBR.I.Esgotos.Caixa
         Fatos:
           é.pertencente.a: "BR_Req_de_ESGCx"
           ids.seção.especificação: "especificação"
@@ -40323,7 +40323,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CAI_036
-        classe: BIMBR.Requisito.I.Esgotos.Caixa
+        classe: BIMBR.I.Esgotos.Caixa
         Fatos:
           é.pertencente.a: "BR_Req_de_ESGCx"
           ids.seção.especificação: "especificação"
@@ -40343,7 +40343,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CAI_037
-        classe: BIMBR.Requisito.I.Esgotos.Caixa
+        classe: BIMBR.I.Esgotos.Caixa
         Fatos:
           é.pertencente.a: "BR_Req_de_ESGCx"
           ids.seção.especificação: "especificação"
@@ -40363,7 +40363,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CAI_038
-        classe: BIMBR.Requisito.I.Esgotos.Caixa
+        classe: BIMBR.I.Esgotos.Caixa
         Fatos:
           é.pertencente.a: "BR_Req_de_ESGCx"
           ids.seção.especificação: "especificação"
@@ -40383,7 +40383,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CAI_039
-        classe: BIMBR.Requisito.I.Esgotos.Caixa
+        classe: BIMBR.I.Esgotos.Caixa
         Fatos:
           é.pertencente.a: "BR_Req_de_ESGCx"
           ids.seção.especificação: "especificação"
@@ -40403,7 +40403,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CAI_040
-        classe: BIMBR.Requisito.I.Esgotos.Caixa
+        classe: BIMBR.I.Esgotos.Caixa
         Fatos:
           é.pertencente.a: "BR_Req_de_ESGCx"
           ids.seção.especificação: "especificação"
@@ -40423,7 +40423,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CAI_041
-        classe: BIMBR.Requisito.I.Esgotos.Caixa
+        classe: BIMBR.I.Esgotos.Caixa
         Fatos:
           é.pertencente.a: "BR_Req_de_ESGCx"
           ids.seção.especificação: "especificação"
@@ -40443,7 +40443,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CAI_042
-        classe: BIMBR.Requisito.I.Esgotos.Caixa
+        classe: BIMBR.I.Esgotos.Caixa
         Fatos:
           é.pertencente.a: "BR_Req_de_ESGCx"
           ids.seção.especificação: "especificação"
@@ -40462,7 +40462,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CAI_043
-        classe: BIMBR.Requisito.I.Esgotos.Caixa
+        classe: BIMBR.I.Esgotos.Caixa
         Fatos:
           é.pertencente.a: "BR_Req_de_ESGCx"
           ids.seção.especificação: "especificação"
@@ -40481,7 +40481,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CAI_044
-        classe: BIMBR.Requisito.I.Esgotos.Caixa
+        classe: BIMBR.I.Esgotos.Caixa
         Fatos:
           é.pertencente.a: "BR_Req_de_ESGCx"
           ids.seção.especificação: "especificação"
@@ -40500,7 +40500,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CAI_045
-        classe: BIMBR.Requisito.I.Esgotos.Caixa
+        classe: BIMBR.I.Esgotos.Caixa
         Fatos:
           é.pertencente.a: "BR_Req_de_ESGCx"
           ids.seção.especificação: "especificação"
@@ -40519,7 +40519,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CAI_046
-        classe: BIMBR.Requisito.I.Esgotos.Caixa
+        classe: BIMBR.I.Esgotos.Caixa
         Fatos:
           é.pertencente.a: "BR_Req_de_ESGCx"
           ids.seção.especificação: "especificação"
@@ -40538,7 +40538,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CAI_047
-        classe: BIMBR.Requisito.I.Esgotos.Caixa
+        classe: BIMBR.I.Esgotos.Caixa
         Fatos:
           é.pertencente.a: "BR_Req_de_ESGCx"
           ids.seção.especificação: "especificação"
@@ -40557,7 +40557,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CAI_048
-        classe: BIMBR.Requisito.I.Esgotos.Caixa
+        classe: BIMBR.I.Esgotos.Caixa
         Fatos:
           é.pertencente.a: "BR_Req_de_ESGCx"
           ids.seção.especificação: "especificação"
@@ -40576,7 +40576,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CAI_049
-        classe: BIMBR.Requisito.I.Esgotos.Caixa
+        classe: BIMBR.I.Esgotos.Caixa
         Fatos:
           é.pertencente.a: "BR_Req_de_ESGCx"
           ids.seção.especificação: "especificação"
@@ -40595,7 +40595,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CAI_050
-        classe: BIMBR.Requisito.I.Esgotos.Caixa
+        classe: BIMBR.I.Esgotos.Caixa
         Fatos:
           é.pertencente.a: "BR_Req_de_ESGCx"
           ids.seção.especificação: "especificação"
@@ -40614,7 +40614,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CAI_051
-        classe: BIMBR.Requisito.I.Esgotos.Caixa
+        classe: BIMBR.I.Esgotos.Caixa
         Fatos:
           é.pertencente.a: "BR_Req_de_ESGCx"
           ids.seção.especificação: "especificação"
@@ -40633,7 +40633,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CAI_052
-        classe: BIMBR.Requisito.I.Esgotos.Caixa
+        classe: BIMBR.I.Esgotos.Caixa
         Fatos:
           é.pertencente.a: "BR_Req_de_ESGCx"
           ids.seção.especificação: "especificação"
@@ -40652,7 +40652,7 @@ Ontologia:
 
     - Indivíduo:
         nome: BR_Req_de_ESGTub
-        classe: BIMBR.Especificação.Instalação
+        classe: BIMBR.Instalação
         Fatos:
           é.pertencente.a: "Req_Nacional"
           ids.descrição: "Conteiner de especificação das Tubulações de esgoto do projeto. Em Fase de desenvolvimento."
@@ -40665,7 +40665,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESG_001
-        classe: BIMBR.Requisito.I.Esgotos.Tubo
+        classe: BIMBR.I.Esgotos.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_ESGTub"
           ids.seção.especificação: "especificação"
@@ -40685,7 +40685,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESG_002
-        classe: BIMBR.Requisito.I.Esgotos.Tubo
+        classe: BIMBR.I.Esgotos.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_ESGTub"
           ids.seção.especificação: "especificação"
@@ -40705,7 +40705,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESG_003
-        classe: BIMBR.Requisito.I.Esgotos.Tubo
+        classe: BIMBR.I.Esgotos.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_ESGTub"
           ids.seção.especificação: "especificação"
@@ -40725,7 +40725,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESG_004
-        classe: BIMBR.Requisito.I.Esgotos.Tubo
+        classe: BIMBR.I.Esgotos.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_ESGTub"
           ids.seção.especificação: "especificação"
@@ -40745,7 +40745,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESG_005
-        classe: BIMBR.Requisito.I.Esgotos.Tubo
+        classe: BIMBR.I.Esgotos.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_ESGTub"
           ids.seção.especificação: "especificação"
@@ -40765,7 +40765,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESG_006
-        classe: BIMBR.Requisito.I.Esgotos.Tubo
+        classe: BIMBR.I.Esgotos.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_ESGTub"
           ids.seção.especificação: "especificação"
@@ -40785,7 +40785,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESG_007
-        classe: BIMBR.Requisito.I.Esgotos.Tubo
+        classe: BIMBR.I.Esgotos.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_ESGTub"
           ids.seção.especificação: "especificação"
@@ -40805,7 +40805,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESG_008
-        classe: BIMBR.Requisito.I.Esgotos.Tubo
+        classe: BIMBR.I.Esgotos.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_ESGTub"
           ids.seção.especificação: "especificação"
@@ -40825,7 +40825,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESG_009
-        classe: BIMBR.Requisito.I.Esgotos.Tubo
+        classe: BIMBR.I.Esgotos.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_ESGTub"
           ids.seção.especificação: "especificação"
@@ -40844,7 +40844,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESG_010
-        classe: BIMBR.Requisito.I.Esgotos.Tubo
+        classe: BIMBR.I.Esgotos.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_ESGTub"
           ids.seção.especificação: "especificação"
@@ -40864,7 +40864,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESG_011
-        classe: BIMBR.Requisito.I.Esgotos.Tubo
+        classe: BIMBR.I.Esgotos.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_ESGTub"
           ids.seção.especificação: "especificação"
@@ -40884,7 +40884,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESG_012
-        classe: BIMBR.Requisito.I.Esgotos.Tubo
+        classe: BIMBR.I.Esgotos.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_ESGTub"
           ids.seção.especificação: "especificação"
@@ -40903,7 +40903,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESG_013
-        classe: BIMBR.Requisito.I.Esgotos.Tubo
+        classe: BIMBR.I.Esgotos.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_ESGTub"
           ids.seção.especificação: "especificação"
@@ -40923,7 +40923,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESG_014
-        classe: BIMBR.Requisito.I.Esgotos.Tubo
+        classe: BIMBR.I.Esgotos.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_ESGTub"
           ids.seção.especificação: "especificação"
@@ -40942,7 +40942,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESG_015
-        classe: BIMBR.Requisito.I.Esgotos.Tubo
+        classe: BIMBR.I.Esgotos.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_ESGTub"
           ids.seção.especificação: "especificação"
@@ -40962,7 +40962,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESG_016
-        classe: BIMBR.Requisito.I.Esgotos.Tubo
+        classe: BIMBR.I.Esgotos.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_ESGTub"
           ids.seção.especificação: "especificação"
@@ -40982,7 +40982,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESG_017
-        classe: BIMBR.Requisito.I.Esgotos.Tubo
+        classe: BIMBR.I.Esgotos.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_ESGTub"
           ids.seção.especificação: "especificação"
@@ -41001,7 +41001,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESG_018
-        classe: BIMBR.Requisito.I.Esgotos.Tubo
+        classe: BIMBR.I.Esgotos.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_ESGTub"
           ids.seção.especificação: "especificação"
@@ -41021,7 +41021,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESG_019
-        classe: BIMBR.Requisito.I.Esgotos.Tubo
+        classe: BIMBR.I.Esgotos.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_ESGTub"
           ids.seção.especificação: "especificação"
@@ -41041,7 +41041,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESG_020
-        classe: BIMBR.Requisito.I.Esgotos.Tubo
+        classe: BIMBR.I.Esgotos.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_ESGTub"
           ids.seção.especificação: "especificação"
@@ -41060,7 +41060,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESG_021
-        classe: BIMBR.Requisito.I.Esgotos.Tubo
+        classe: BIMBR.I.Esgotos.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_ESGTub"
           ids.seção.especificação: "especificação"
@@ -41080,7 +41080,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESG_022
-        classe: BIMBR.Requisito.I.Esgotos.Tubo
+        classe: BIMBR.I.Esgotos.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_ESGTub"
           ids.seção.especificação: "especificação"
@@ -41100,7 +41100,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESG_023
-        classe: BIMBR.Requisito.I.Esgotos.Tubo
+        classe: BIMBR.I.Esgotos.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_ESGTub"
           ids.seção.especificação: "especificação"
@@ -41119,7 +41119,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESG_024
-        classe: BIMBR.Requisito.I.Esgotos.Tubo
+        classe: BIMBR.I.Esgotos.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_ESGTub"
           ids.seção.especificação: "especificação"
@@ -41139,7 +41139,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESG_025
-        classe: BIMBR.Requisito.I.Esgotos.Tubo
+        classe: BIMBR.I.Esgotos.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_ESGTub"
           ids.seção.especificação: "especificação"
@@ -41159,7 +41159,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESG_026
-        classe: BIMBR.Requisito.I.Esgotos.Tubo
+        classe: BIMBR.I.Esgotos.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_ESGTub"
           ids.seção.especificação: "especificação"
@@ -41178,7 +41178,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESG_027
-        classe: BIMBR.Requisito.I.Esgotos.Tubo
+        classe: BIMBR.I.Esgotos.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_ESGTub"
           ids.seção.especificação: "especificação"
@@ -41198,7 +41198,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESG_028
-        classe: BIMBR.Requisito.I.Esgotos.Tubo
+        classe: BIMBR.I.Esgotos.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_ESGTub"
           ids.seção.especificação: "especificação"
@@ -41218,7 +41218,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESG_029
-        classe: BIMBR.Requisito.I.Esgotos.Tubo
+        classe: BIMBR.I.Esgotos.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_ESGTub"
           ids.seção.especificação: "especificação"
@@ -41238,7 +41238,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESG_030
-        classe: BIMBR.Requisito.I.Esgotos.Tubo
+        classe: BIMBR.I.Esgotos.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_ESGTub"
           ids.seção.especificação: "especificação"
@@ -41258,7 +41258,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESG_031
-        classe: BIMBR.Requisito.I.Esgotos.Tubo
+        classe: BIMBR.I.Esgotos.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_ESGTub"
           ids.seção.especificação: "especificação"
@@ -41278,7 +41278,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESG_032
-        classe: BIMBR.Requisito.I.Esgotos.Tubo
+        classe: BIMBR.I.Esgotos.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_ESGTub"
           ids.seção.especificação: "especificação"
@@ -41298,7 +41298,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESG_033
-        classe: BIMBR.Requisito.I.Esgotos.Tubo
+        classe: BIMBR.I.Esgotos.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_ESGTub"
           ids.seção.especificação: "especificação"
@@ -41318,7 +41318,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESG_034
-        classe: BIMBR.Requisito.I.Esgotos.Tubo
+        classe: BIMBR.I.Esgotos.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_ESGTub"
           ids.seção.especificação: "especificação"
@@ -41338,7 +41338,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESG_035
-        classe: BIMBR.Requisito.I.Esgotos.Tubo
+        classe: BIMBR.I.Esgotos.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_ESGTub"
           ids.seção.especificação: "especificação"
@@ -41358,7 +41358,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESG_036
-        classe: BIMBR.Requisito.I.Esgotos.Tubo
+        classe: BIMBR.I.Esgotos.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_ESGTub"
           ids.seção.especificação: "especificação"
@@ -41378,7 +41378,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESG_037
-        classe: BIMBR.Requisito.I.Esgotos.Tubo
+        classe: BIMBR.I.Esgotos.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_ESGTub"
           ids.seção.especificação: "especificação"
@@ -41398,7 +41398,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESG_038
-        classe: BIMBR.Requisito.I.Esgotos.Tubo
+        classe: BIMBR.I.Esgotos.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_ESGTub"
           ids.seção.especificação: "especificação"
@@ -41418,7 +41418,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESG_039
-        classe: BIMBR.Requisito.I.Esgotos.Tubo
+        classe: BIMBR.I.Esgotos.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_ESGTub"
           ids.seção.especificação: "especificação"
@@ -41438,7 +41438,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESG_040
-        classe: BIMBR.Requisito.I.Esgotos.Tubo
+        classe: BIMBR.I.Esgotos.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_ESGTub"
           ids.seção.especificação: "especificação"
@@ -41458,7 +41458,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESG_041
-        classe: BIMBR.Requisito.I.Esgotos.Tubo
+        classe: BIMBR.I.Esgotos.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_ESGTub"
           ids.seção.especificação: "especificação"
@@ -41478,7 +41478,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESG_042
-        classe: BIMBR.Requisito.I.Esgotos.Tubo
+        classe: BIMBR.I.Esgotos.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_ESGTub"
           ids.seção.especificação: "especificação"
@@ -41497,7 +41497,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESG_043
-        classe: BIMBR.Requisito.I.Esgotos.Tubo
+        classe: BIMBR.I.Esgotos.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_ESGTub"
           ids.seção.especificação: "especificação"
@@ -41516,7 +41516,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESG_044
-        classe: BIMBR.Requisito.I.Esgotos.Tubo
+        classe: BIMBR.I.Esgotos.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_ESGTub"
           ids.seção.especificação: "especificação"
@@ -41535,7 +41535,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESG_045
-        classe: BIMBR.Requisito.I.Esgotos.Tubo
+        classe: BIMBR.I.Esgotos.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_ESGTub"
           ids.seção.especificação: "especificação"
@@ -41554,7 +41554,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESG_046
-        classe: BIMBR.Requisito.I.Esgotos.Tubo
+        classe: BIMBR.I.Esgotos.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_ESGTub"
           ids.seção.especificação: "especificação"
@@ -41573,7 +41573,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESG_047
-        classe: BIMBR.Requisito.I.Esgotos.Tubo
+        classe: BIMBR.I.Esgotos.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_ESGTub"
           ids.seção.especificação: "especificação"
@@ -41592,7 +41592,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESG_048
-        classe: BIMBR.Requisito.I.Esgotos.Tubo
+        classe: BIMBR.I.Esgotos.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_ESGTub"
           ids.seção.especificação: "especificação"
@@ -41612,7 +41612,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESG_049
-        classe: BIMBR.Requisito.I.Esgotos.Tubo
+        classe: BIMBR.I.Esgotos.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_ESGTub"
           ids.seção.especificação: "especificação"
@@ -41632,7 +41632,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESG_050
-        classe: BIMBR.Requisito.I.Esgotos.Tubo
+        classe: BIMBR.I.Esgotos.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_ESGTub"
           ids.seção.especificação: "especificação"
@@ -41652,7 +41652,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESG_051
-        classe: BIMBR.Requisito.I.Esgotos.Tubo
+        classe: BIMBR.I.Esgotos.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_ESGTub"
           ids.seção.especificação: "especificação"
@@ -41672,7 +41672,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESG_052
-        classe: BIMBR.Requisito.I.Esgotos.Tubo
+        classe: BIMBR.I.Esgotos.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_ESGTub"
           ids.seção.especificação: "especificação"
@@ -41691,7 +41691,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESG_053
-        classe: BIMBR.Requisito.I.Esgotos.Tubo
+        classe: BIMBR.I.Esgotos.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_ESGTub"
           ids.seção.especificação: "especificação"
@@ -41710,7 +41710,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESG_054
-        classe: BIMBR.Requisito.I.Esgotos.Tubo
+        classe: BIMBR.I.Esgotos.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_ESGTub"
           ids.seção.especificação: "especificação"
@@ -41729,7 +41729,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESG_055
-        classe: BIMBR.Requisito.I.Esgotos.Tubo
+        classe: BIMBR.I.Esgotos.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_ESGTub"
           ids.seção.especificação: "especificação"
@@ -41748,7 +41748,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESG_056
-        classe: BIMBR.Requisito.I.Esgotos.Tubo
+        classe: BIMBR.I.Esgotos.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_ESGTub"
           ids.seção.especificação: "especificação"
@@ -41768,7 +41768,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESG_057
-        classe: BIMBR.Requisito.I.Esgotos.Tubo
+        classe: BIMBR.I.Esgotos.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_ESGTub"
           ids.seção.especificação: "especificação"
@@ -41788,7 +41788,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESG_058
-        classe: BIMBR.Requisito.I.Esgotos.Tubo
+        classe: BIMBR.I.Esgotos.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_ESGTub"
           ids.seção.especificação: "especificação"
@@ -41808,7 +41808,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESG_059
-        classe: BIMBR.Requisito.I.Esgotos.Tubo
+        classe: BIMBR.I.Esgotos.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_ESGTub"
           ids.seção.especificação: "especificação"
@@ -41828,7 +41828,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESG_060
-        classe: BIMBR.Requisito.I.Esgotos.Tubo
+        classe: BIMBR.I.Esgotos.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_ESGTub"
           ids.seção.especificação: "especificação"
@@ -41848,7 +41848,7 @@ Ontologia:
 
     - Indivíduo:
         nome: BR_Req_de_Conex
-        classe: BIMBR.Especificação.Instalação
+        classe: BIMBR.Instalação
         Fatos:
           é.pertencente.a: "Req_Nacional"
           ids.descrição: "Conteiner de especificação das Conexões hidráulicas do projeto. Em Fase de desenvolvimento."
@@ -41861,7 +41861,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CNX_001
-        classe: BIMBR.Requisito.I.Hidráulica.Conexão
+        classe: BIMBR.I.Hidráulica.Conexão
         Fatos:
           é.pertencente.a: "BR_Req_de_Conex"
           ids.seção.especificação: "especificação"
@@ -41881,7 +41881,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CNX_002
-        classe: BIMBR.Requisito.I.Hidráulica.Conexão
+        classe: BIMBR.I.Hidráulica.Conexão
         Fatos:
           é.pertencente.a: "BR_Req_de_Conex"
           ids.seção.especificação: "especificação"
@@ -41901,7 +41901,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CNX_003
-        classe: BIMBR.Requisito.I.Hidráulica.Conexão
+        classe: BIMBR.I.Hidráulica.Conexão
         Fatos:
           é.pertencente.a: "BR_Req_de_Conex"
           ids.seção.especificação: "especificação"
@@ -41921,7 +41921,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CNX_004
-        classe: BIMBR.Requisito.I.Hidráulica.Conexão
+        classe: BIMBR.I.Hidráulica.Conexão
         Fatos:
           é.pertencente.a: "BR_Req_de_Conex"
           ids.seção.especificação: "especificação"
@@ -41941,7 +41941,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CNX_005
-        classe: BIMBR.Requisito.I.Hidráulica.Conexão
+        classe: BIMBR.I.Hidráulica.Conexão
         Fatos:
           é.pertencente.a: "BR_Req_de_Conex"
           ids.seção.especificação: "especificação"
@@ -41961,7 +41961,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CNX_006
-        classe: BIMBR.Requisito.I.Hidráulica.Conexão
+        classe: BIMBR.I.Hidráulica.Conexão
         Fatos:
           é.pertencente.a: "BR_Req_de_Conex"
           ids.seção.especificação: "especificação"
@@ -41981,7 +41981,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CNX_007
-        classe: BIMBR.Requisito.I.Hidráulica.Conexão
+        classe: BIMBR.I.Hidráulica.Conexão
         Fatos:
           é.pertencente.a: "BR_Req_de_Conex"
           ids.seção.especificação: "especificação"
@@ -42001,7 +42001,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CNX_008
-        classe: BIMBR.Requisito.I.Hidráulica.Conexão
+        classe: BIMBR.I.Hidráulica.Conexão
         Fatos:
           é.pertencente.a: "BR_Req_de_Conex"
           ids.seção.especificação: "especificação"
@@ -42021,7 +42021,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CNX_009
-        classe: BIMBR.Requisito.I.Hidráulica.Conexão
+        classe: BIMBR.I.Hidráulica.Conexão
         Fatos:
           é.pertencente.a: "BR_Req_de_Conex"
           ids.seção.especificação: "especificação"
@@ -42040,7 +42040,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CNX_010
-        classe: BIMBR.Requisito.I.Hidráulica.Conexão
+        classe: BIMBR.I.Hidráulica.Conexão
         Fatos:
           é.pertencente.a: "BR_Req_de_Conex"
           ids.seção.especificação: "especificação"
@@ -42060,7 +42060,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CNX_011
-        classe: BIMBR.Requisito.I.Hidráulica.Conexão
+        classe: BIMBR.I.Hidráulica.Conexão
         Fatos:
           é.pertencente.a: "BR_Req_de_Conex"
           ids.seção.especificação: "especificação"
@@ -42080,7 +42080,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CNX_012
-        classe: BIMBR.Requisito.I.Hidráulica.Conexão
+        classe: BIMBR.I.Hidráulica.Conexão
         Fatos:
           é.pertencente.a: "BR_Req_de_Conex"
           ids.seção.especificação: "especificação"
@@ -42099,7 +42099,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CNX_013
-        classe: BIMBR.Requisito.I.Hidráulica.Conexão
+        classe: BIMBR.I.Hidráulica.Conexão
         Fatos:
           é.pertencente.a: "BR_Req_de_Conex"
           ids.seção.especificação: "especificação"
@@ -42119,7 +42119,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CNX_014
-        classe: BIMBR.Requisito.I.Hidráulica.Conexão
+        classe: BIMBR.I.Hidráulica.Conexão
         Fatos:
           é.pertencente.a: "BR_Req_de_Conex"
           ids.seção.especificação: "especificação"
@@ -42138,7 +42138,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CNX_015
-        classe: BIMBR.Requisito.I.Hidráulica.Conexão
+        classe: BIMBR.I.Hidráulica.Conexão
         Fatos:
           é.pertencente.a: "BR_Req_de_Conex"
           ids.seção.especificação: "especificação"
@@ -42158,7 +42158,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CNX_016
-        classe: BIMBR.Requisito.I.Hidráulica.Conexão
+        classe: BIMBR.I.Hidráulica.Conexão
         Fatos:
           é.pertencente.a: "BR_Req_de_Conex"
           ids.seção.especificação: "especificação"
@@ -42178,7 +42178,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CNX_017
-        classe: BIMBR.Requisito.I.Hidráulica.Conexão
+        classe: BIMBR.I.Hidráulica.Conexão
         Fatos:
           é.pertencente.a: "BR_Req_de_Conex"
           ids.seção.especificação: "especificação"
@@ -42197,7 +42197,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CNX_018
-        classe: BIMBR.Requisito.I.Hidráulica.Conexão
+        classe: BIMBR.I.Hidráulica.Conexão
         Fatos:
           é.pertencente.a: "BR_Req_de_Conex"
           ids.seção.especificação: "especificação"
@@ -42217,7 +42217,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CNX_019
-        classe: BIMBR.Requisito.I.Hidráulica.Conexão
+        classe: BIMBR.I.Hidráulica.Conexão
         Fatos:
           é.pertencente.a: "BR_Req_de_Conex"
           ids.seção.especificação: "especificação"
@@ -42237,7 +42237,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CNX_020
-        classe: BIMBR.Requisito.I.Hidráulica.Conexão
+        classe: BIMBR.I.Hidráulica.Conexão
         Fatos:
           é.pertencente.a: "BR_Req_de_Conex"
           ids.seção.especificação: "especificação"
@@ -42256,7 +42256,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CNX_021
-        classe: BIMBR.Requisito.I.Hidráulica.Conexão
+        classe: BIMBR.I.Hidráulica.Conexão
         Fatos:
           é.pertencente.a: "BR_Req_de_Conex"
           ids.seção.especificação: "especificação"
@@ -42276,7 +42276,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CNX_022
-        classe: BIMBR.Requisito.I.Hidráulica.Conexão
+        classe: BIMBR.I.Hidráulica.Conexão
         Fatos:
           é.pertencente.a: "BR_Req_de_Conex"
           ids.seção.especificação: "especificação"
@@ -42296,7 +42296,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CNX_023
-        classe: BIMBR.Requisito.I.Hidráulica.Conexão
+        classe: BIMBR.I.Hidráulica.Conexão
         Fatos:
           é.pertencente.a: "BR_Req_de_Conex"
           ids.seção.especificação: "especificação"
@@ -42315,7 +42315,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CNX_024
-        classe: BIMBR.Requisito.I.Hidráulica.Conexão
+        classe: BIMBR.I.Hidráulica.Conexão
         Fatos:
           é.pertencente.a: "BR_Req_de_Conex"
           ids.seção.especificação: "especificação"
@@ -42335,7 +42335,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CNX_025
-        classe: BIMBR.Requisito.I.Hidráulica.Conexão
+        classe: BIMBR.I.Hidráulica.Conexão
         Fatos:
           é.pertencente.a: "BR_Req_de_Conex"
           ids.seção.especificação: "especificação"
@@ -42355,7 +42355,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CNX_026
-        classe: BIMBR.Requisito.I.Hidráulica.Conexão
+        classe: BIMBR.I.Hidráulica.Conexão
         Fatos:
           é.pertencente.a: "BR_Req_de_Conex"
           ids.seção.especificação: "especificação"
@@ -42374,7 +42374,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CNX_027
-        classe: BIMBR.Requisito.I.Hidráulica.Conexão
+        classe: BIMBR.I.Hidráulica.Conexão
         Fatos:
           é.pertencente.a: "BR_Req_de_Conex"
           ids.seção.especificação: "especificação"
@@ -42394,7 +42394,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CNX_028
-        classe: BIMBR.Requisito.I.Hidráulica.Conexão
+        classe: BIMBR.I.Hidráulica.Conexão
         Fatos:
           é.pertencente.a: "BR_Req_de_Conex"
           ids.seção.especificação: "especificação"
@@ -42414,7 +42414,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CNX_029
-        classe: BIMBR.Requisito.I.Hidráulica.Conexão
+        classe: BIMBR.I.Hidráulica.Conexão
         Fatos:
           é.pertencente.a: "BR_Req_de_Conex"
           ids.seção.especificação: "especificação"
@@ -42434,7 +42434,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CNX_030
-        classe: BIMBR.Requisito.I.Hidráulica.Conexão
+        classe: BIMBR.I.Hidráulica.Conexão
         Fatos:
           é.pertencente.a: "BR_Req_de_Conex"
           ids.seção.especificação: "especificação"
@@ -42454,7 +42454,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CNX_031
-        classe: BIMBR.Requisito.I.Hidráulica.Conexão
+        classe: BIMBR.I.Hidráulica.Conexão
         Fatos:
           é.pertencente.a: "BR_Req_de_Conex"
           ids.seção.especificação: "especificação"
@@ -42474,7 +42474,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CNX_032
-        classe: BIMBR.Requisito.I.Hidráulica.Conexão
+        classe: BIMBR.I.Hidráulica.Conexão
         Fatos:
           é.pertencente.a: "BR_Req_de_Conex"
           ids.seção.especificação: "especificação"
@@ -42494,7 +42494,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CNX_033
-        classe: BIMBR.Requisito.I.Hidráulica.Conexão
+        classe: BIMBR.I.Hidráulica.Conexão
         Fatos:
           é.pertencente.a: "BR_Req_de_Conex"
           ids.seção.especificação: "especificação"
@@ -42514,7 +42514,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CNX_034
-        classe: BIMBR.Requisito.I.Hidráulica.Conexão
+        classe: BIMBR.I.Hidráulica.Conexão
         Fatos:
           é.pertencente.a: "BR_Req_de_Conex"
           ids.seção.especificação: "especificação"
@@ -42534,7 +42534,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CNX_035
-        classe: BIMBR.Requisito.I.Hidráulica.Conexão
+        classe: BIMBR.I.Hidráulica.Conexão
         Fatos:
           é.pertencente.a: "BR_Req_de_Conex"
           ids.seção.especificação: "especificação"
@@ -42554,7 +42554,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CNX_036
-        classe: BIMBR.Requisito.I.Hidráulica.Conexão
+        classe: BIMBR.I.Hidráulica.Conexão
         Fatos:
           é.pertencente.a: "BR_Req_de_Conex"
           ids.seção.especificação: "especificação"
@@ -42574,7 +42574,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CNX_037
-        classe: BIMBR.Requisito.I.Hidráulica.Conexão
+        classe: BIMBR.I.Hidráulica.Conexão
         Fatos:
           é.pertencente.a: "BR_Req_de_Conex"
           ids.seção.especificação: "especificação"
@@ -42594,7 +42594,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CNX_038
-        classe: BIMBR.Requisito.I.Hidráulica.Conexão
+        classe: BIMBR.I.Hidráulica.Conexão
         Fatos:
           é.pertencente.a: "BR_Req_de_Conex"
           ids.seção.especificação: "especificação"
@@ -42614,7 +42614,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CNX_039
-        classe: BIMBR.Requisito.I.Hidráulica.Conexão
+        classe: BIMBR.I.Hidráulica.Conexão
         Fatos:
           é.pertencente.a: "BR_Req_de_Conex"
           ids.seção.especificação: "especificação"
@@ -42634,7 +42634,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CNX_040
-        classe: BIMBR.Requisito.I.Hidráulica.Conexão
+        classe: BIMBR.I.Hidráulica.Conexão
         Fatos:
           é.pertencente.a: "BR_Req_de_Conex"
           ids.seção.especificação: "especificação"
@@ -42654,7 +42654,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CNX_041
-        classe: BIMBR.Requisito.I.Hidráulica.Conexão
+        classe: BIMBR.I.Hidráulica.Conexão
         Fatos:
           é.pertencente.a: "BR_Req_de_Conex"
           ids.seção.especificação: "especificação"
@@ -42674,7 +42674,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CNX_042
-        classe: BIMBR.Requisito.I.Hidráulica.Conexão
+        classe: BIMBR.I.Hidráulica.Conexão
         Fatos:
           é.pertencente.a: "BR_Req_de_Conex"
           ids.seção.especificação: "especificação"
@@ -42693,7 +42693,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CNX_043
-        classe: BIMBR.Requisito.I.Hidráulica.Conexão
+        classe: BIMBR.I.Hidráulica.Conexão
         Fatos:
           é.pertencente.a: "BR_Req_de_Conex"
           ids.seção.especificação: "especificação"
@@ -42712,7 +42712,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CNX_044
-        classe: BIMBR.Requisito.I.Hidráulica.Conexão
+        classe: BIMBR.I.Hidráulica.Conexão
         Fatos:
           é.pertencente.a: "BR_Req_de_Conex"
           ids.seção.especificação: "especificação"
@@ -42731,7 +42731,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CNX_045
-        classe: BIMBR.Requisito.I.Hidráulica.Conexão
+        classe: BIMBR.I.Hidráulica.Conexão
         Fatos:
           é.pertencente.a: "BR_Req_de_Conex"
           ids.seção.especificação: "especificação"
@@ -42750,7 +42750,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CNX_046
-        classe: BIMBR.Requisito.I.Hidráulica.Conexão
+        classe: BIMBR.I.Hidráulica.Conexão
         Fatos:
           é.pertencente.a: "BR_Req_de_Conex"
           ids.seção.especificação: "especificação"
@@ -42769,7 +42769,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CNX_047
-        classe: BIMBR.Requisito.I.Hidráulica.Conexão
+        classe: BIMBR.I.Hidráulica.Conexão
         Fatos:
           é.pertencente.a: "BR_Req_de_Conex"
           ids.seção.especificação: "especificação"
@@ -42788,7 +42788,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CNX_048
-        classe: BIMBR.Requisito.I.Hidráulica.Conexão
+        classe: BIMBR.I.Hidráulica.Conexão
         Fatos:
           é.pertencente.a: "BR_Req_de_Conex"
           ids.seção.especificação: "especificação"
@@ -42807,7 +42807,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CNX_049
-        classe: BIMBR.Requisito.I.Hidráulica.Conexão
+        classe: BIMBR.I.Hidráulica.Conexão
         Fatos:
           é.pertencente.a: "BR_Req_de_Conex"
           ids.seção.especificação: "especificação"
@@ -42826,7 +42826,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CNX_050
-        classe: BIMBR.Requisito.I.Hidráulica.Conexão
+        classe: BIMBR.I.Hidráulica.Conexão
         Fatos:
           é.pertencente.a: "BR_Req_de_Conex"
           ids.seção.especificação: "especificação"
@@ -42845,7 +42845,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CNX_051
-        classe: BIMBR.Requisito.I.Hidráulica.Conexão
+        classe: BIMBR.I.Hidráulica.Conexão
         Fatos:
           é.pertencente.a: "BR_Req_de_Conex"
           ids.seção.especificação: "especificação"
@@ -42864,7 +42864,7 @@ Ontologia:
 
     - Indivíduo:
         nome: BR_Req_de_Válvula
-        classe: BIMBR.Especificação.Instalação
+        classe: BIMBR.Instalação
         Fatos:
           é.pertencente.a: "Req_Nacional"
           ids.descrição: "Conteiner de especificação de Válvulas e registros de hidráulica do projeto. Em Fase de desenvolvimento."
@@ -42877,7 +42877,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_VAL_001
-        classe: BIMBR.Requisito.I.Hidráulica.Registro
+        classe: BIMBR.I.Hidráulica.Registro
         Fatos:
           é.pertencente.a: "BR_Req_de_Válvula"
           ids.seção.especificação: "especificação"
@@ -42897,7 +42897,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_VAL_002
-        classe: BIMBR.Requisito.I.Hidráulica.Registro
+        classe: BIMBR.I.Hidráulica.Registro
         Fatos:
           é.pertencente.a: "BR_Req_de_Válvula"
           ids.seção.especificação: "especificação"
@@ -42917,7 +42917,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_VAL_003
-        classe: BIMBR.Requisito.I.Hidráulica.Registro
+        classe: BIMBR.I.Hidráulica.Registro
         Fatos:
           é.pertencente.a: "BR_Req_de_Válvula"
           ids.seção.especificação: "especificação"
@@ -42937,7 +42937,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_VAL_004
-        classe: BIMBR.Requisito.I.Hidráulica.Registro
+        classe: BIMBR.I.Hidráulica.Registro
         Fatos:
           é.pertencente.a: "BR_Req_de_Válvula"
           ids.seção.especificação: "especificação"
@@ -42957,7 +42957,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_VAL_005
-        classe: BIMBR.Requisito.I.Hidráulica.Registro
+        classe: BIMBR.I.Hidráulica.Registro
         Fatos:
           é.pertencente.a: "BR_Req_de_Válvula"
           ids.seção.especificação: "especificação"
@@ -42977,7 +42977,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_VAL_006
-        classe: BIMBR.Requisito.I.Hidráulica.Registro
+        classe: BIMBR.I.Hidráulica.Registro
         Fatos:
           é.pertencente.a: "BR_Req_de_Válvula"
           ids.seção.especificação: "especificação"
@@ -42997,7 +42997,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_VAL_007
-        classe: BIMBR.Requisito.I.Hidráulica.Registro
+        classe: BIMBR.I.Hidráulica.Registro
         Fatos:
           é.pertencente.a: "BR_Req_de_Válvula"
           ids.seção.especificação: "especificação"
@@ -43017,7 +43017,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_VAL_008
-        classe: BIMBR.Requisito.I.Hidráulica.Registro
+        classe: BIMBR.I.Hidráulica.Registro
         Fatos:
           é.pertencente.a: "BR_Req_de_Válvula"
           ids.seção.especificação: "especificação"
@@ -43037,7 +43037,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_VAL_009
-        classe: BIMBR.Requisito.I.Hidráulica.Registro
+        classe: BIMBR.I.Hidráulica.Registro
         Fatos:
           é.pertencente.a: "BR_Req_de_Válvula"
           ids.seção.especificação: "especificação"
@@ -43056,7 +43056,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_VAL_010
-        classe: BIMBR.Requisito.I.Hidráulica.Registro
+        classe: BIMBR.I.Hidráulica.Registro
         Fatos:
           é.pertencente.a: "BR_Req_de_Válvula"
           ids.seção.especificação: "especificação"
@@ -43076,7 +43076,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_VAL_011
-        classe: BIMBR.Requisito.I.Hidráulica.Registro
+        classe: BIMBR.I.Hidráulica.Registro
         Fatos:
           é.pertencente.a: "BR_Req_de_Válvula"
           ids.seção.especificação: "especificação"
@@ -43096,7 +43096,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_VAL_012
-        classe: BIMBR.Requisito.I.Hidráulica.Registro
+        classe: BIMBR.I.Hidráulica.Registro
         Fatos:
           é.pertencente.a: "BR_Req_de_Válvula"
           ids.seção.especificação: "especificação"
@@ -43115,7 +43115,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_VAL_013
-        classe: BIMBR.Requisito.I.Hidráulica.Registro
+        classe: BIMBR.I.Hidráulica.Registro
         Fatos:
           é.pertencente.a: "BR_Req_de_Válvula"
           ids.seção.especificação: "especificação"
@@ -43135,7 +43135,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_VAL_014
-        classe: BIMBR.Requisito.I.Hidráulica.Registro
+        classe: BIMBR.I.Hidráulica.Registro
         Fatos:
           é.pertencente.a: "BR_Req_de_Válvula"
           ids.seção.especificação: "especificação"
@@ -43154,7 +43154,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_VAL_015
-        classe: BIMBR.Requisito.I.Hidráulica.Registro
+        classe: BIMBR.I.Hidráulica.Registro
         Fatos:
           é.pertencente.a: "BR_Req_de_Válvula"
           ids.seção.especificação: "especificação"
@@ -43174,7 +43174,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_VAL_016
-        classe: BIMBR.Requisito.I.Hidráulica.Registro
+        classe: BIMBR.I.Hidráulica.Registro
         Fatos:
           é.pertencente.a: "BR_Req_de_Válvula"
           ids.seção.especificação: "especificação"
@@ -43194,7 +43194,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_VAL_017
-        classe: BIMBR.Requisito.I.Hidráulica.Registro
+        classe: BIMBR.I.Hidráulica.Registro
         Fatos:
           é.pertencente.a: "BR_Req_de_Válvula"
           ids.seção.especificação: "especificação"
@@ -43213,7 +43213,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_VAL_018
-        classe: BIMBR.Requisito.I.Hidráulica.Registro
+        classe: BIMBR.I.Hidráulica.Registro
         Fatos:
           é.pertencente.a: "BR_Req_de_Válvula"
           ids.seção.especificação: "especificação"
@@ -43233,7 +43233,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_VAL_019
-        classe: BIMBR.Requisito.I.Hidráulica.Registro
+        classe: BIMBR.I.Hidráulica.Registro
         Fatos:
           é.pertencente.a: "BR_Req_de_Válvula"
           ids.seção.especificação: "especificação"
@@ -43253,7 +43253,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_VAL_020
-        classe: BIMBR.Requisito.I.Hidráulica.Registro
+        classe: BIMBR.I.Hidráulica.Registro
         Fatos:
           é.pertencente.a: "BR_Req_de_Válvula"
           ids.seção.especificação: "especificação"
@@ -43272,7 +43272,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_VAL_021
-        classe: BIMBR.Requisito.I.Hidráulica.Registro
+        classe: BIMBR.I.Hidráulica.Registro
         Fatos:
           é.pertencente.a: "BR_Req_de_Válvula"
           ids.seção.especificação: "especificação"
@@ -43292,7 +43292,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_VAL_022
-        classe: BIMBR.Requisito.I.Hidráulica.Registro
+        classe: BIMBR.I.Hidráulica.Registro
         Fatos:
           é.pertencente.a: "BR_Req_de_Válvula"
           ids.seção.especificação: "especificação"
@@ -43312,7 +43312,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_VAL_023
-        classe: BIMBR.Requisito.I.Hidráulica.Registro
+        classe: BIMBR.I.Hidráulica.Registro
         Fatos:
           é.pertencente.a: "BR_Req_de_Válvula"
           ids.seção.especificação: "especificação"
@@ -43331,7 +43331,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_VAL_024
-        classe: BIMBR.Requisito.I.Hidráulica.Registro
+        classe: BIMBR.I.Hidráulica.Registro
         Fatos:
           é.pertencente.a: "BR_Req_de_Válvula"
           ids.seção.especificação: "especificação"
@@ -43351,7 +43351,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_VAL_025
-        classe: BIMBR.Requisito.I.Hidráulica.Registro
+        classe: BIMBR.I.Hidráulica.Registro
         Fatos:
           é.pertencente.a: "BR_Req_de_Válvula"
           ids.seção.especificação: "especificação"
@@ -43371,7 +43371,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_VAL_026
-        classe: BIMBR.Requisito.I.Hidráulica.Registro
+        classe: BIMBR.I.Hidráulica.Registro
         Fatos:
           é.pertencente.a: "BR_Req_de_Válvula"
           ids.seção.especificação: "especificação"
@@ -43390,7 +43390,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_VAL_027
-        classe: BIMBR.Requisito.I.Hidráulica.Registro
+        classe: BIMBR.I.Hidráulica.Registro
         Fatos:
           é.pertencente.a: "BR_Req_de_Válvula"
           ids.seção.especificação: "especificação"
@@ -43410,7 +43410,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_VAL_028
-        classe: BIMBR.Requisito.I.Hidráulica.Registro
+        classe: BIMBR.I.Hidráulica.Registro
         Fatos:
           é.pertencente.a: "BR_Req_de_Válvula"
           ids.seção.especificação: "especificação"
@@ -43430,7 +43430,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_VAL_029
-        classe: BIMBR.Requisito.I.Hidráulica.Registro
+        classe: BIMBR.I.Hidráulica.Registro
         Fatos:
           é.pertencente.a: "BR_Req_de_Válvula"
           ids.seção.especificação: "especificação"
@@ -43450,7 +43450,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_VAL_030
-        classe: BIMBR.Requisito.I.Hidráulica.Registro
+        classe: BIMBR.I.Hidráulica.Registro
         Fatos:
           é.pertencente.a: "BR_Req_de_Válvula"
           ids.seção.especificação: "especificação"
@@ -43470,7 +43470,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_VAL_031
-        classe: BIMBR.Requisito.I.Hidráulica.Registro
+        classe: BIMBR.I.Hidráulica.Registro
         Fatos:
           é.pertencente.a: "BR_Req_de_Válvula"
           ids.seção.especificação: "especificação"
@@ -43490,7 +43490,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_VAL_032
-        classe: BIMBR.Requisito.I.Hidráulica.Registro
+        classe: BIMBR.I.Hidráulica.Registro
         Fatos:
           é.pertencente.a: "BR_Req_de_Válvula"
           ids.seção.especificação: "especificação"
@@ -43510,7 +43510,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_VAL_033
-        classe: BIMBR.Requisito.I.Hidráulica.Registro
+        classe: BIMBR.I.Hidráulica.Registro
         Fatos:
           é.pertencente.a: "BR_Req_de_Válvula"
           ids.seção.especificação: "especificação"
@@ -43530,7 +43530,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_VAL_034
-        classe: BIMBR.Requisito.I.Hidráulica.Registro
+        classe: BIMBR.I.Hidráulica.Registro
         Fatos:
           é.pertencente.a: "BR_Req_de_Válvula"
           ids.seção.especificação: "especificação"
@@ -43550,7 +43550,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_VAL_035
-        classe: BIMBR.Requisito.I.Hidráulica.Registro
+        classe: BIMBR.I.Hidráulica.Registro
         Fatos:
           é.pertencente.a: "BR_Req_de_Válvula"
           ids.seção.especificação: "especificação"
@@ -43570,7 +43570,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_VAL_036
-        classe: BIMBR.Requisito.I.Hidráulica.Registro
+        classe: BIMBR.I.Hidráulica.Registro
         Fatos:
           é.pertencente.a: "BR_Req_de_Válvula"
           ids.seção.especificação: "especificação"
@@ -43590,7 +43590,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_VAL_037
-        classe: BIMBR.Requisito.I.Hidráulica.Registro
+        classe: BIMBR.I.Hidráulica.Registro
         Fatos:
           é.pertencente.a: "BR_Req_de_Válvula"
           ids.seção.especificação: "especificação"
@@ -43610,7 +43610,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_VAL_038
-        classe: BIMBR.Requisito.I.Hidráulica.Registro
+        classe: BIMBR.I.Hidráulica.Registro
         Fatos:
           é.pertencente.a: "BR_Req_de_Válvula"
           ids.seção.especificação: "especificação"
@@ -43630,7 +43630,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_VAL_039
-        classe: BIMBR.Requisito.I.Hidráulica.Registro
+        classe: BIMBR.I.Hidráulica.Registro
         Fatos:
           é.pertencente.a: "BR_Req_de_Válvula"
           ids.seção.especificação: "especificação"
@@ -43650,7 +43650,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_VAL_040
-        classe: BIMBR.Requisito.I.Hidráulica.Registro
+        classe: BIMBR.I.Hidráulica.Registro
         Fatos:
           é.pertencente.a: "BR_Req_de_Válvula"
           ids.seção.especificação: "especificação"
@@ -43670,7 +43670,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_VAL_041
-        classe: BIMBR.Requisito.I.Hidráulica.Registro
+        classe: BIMBR.I.Hidráulica.Registro
         Fatos:
           é.pertencente.a: "BR_Req_de_Válvula"
           ids.seção.especificação: "especificação"
@@ -43690,7 +43690,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_VAL_042
-        classe: BIMBR.Requisito.I.Hidráulica.Registro
+        classe: BIMBR.I.Hidráulica.Registro
         Fatos:
           é.pertencente.a: "BR_Req_de_Válvula"
           ids.seção.especificação: "especificação"
@@ -43709,7 +43709,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_VAL_043
-        classe: BIMBR.Requisito.I.Hidráulica.Registro
+        classe: BIMBR.I.Hidráulica.Registro
         Fatos:
           é.pertencente.a: "BR_Req_de_Válvula"
           ids.seção.especificação: "especificação"
@@ -43728,7 +43728,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_VAL_044
-        classe: BIMBR.Requisito.I.Hidráulica.Registro
+        classe: BIMBR.I.Hidráulica.Registro
         Fatos:
           é.pertencente.a: "BR_Req_de_Válvula"
           ids.seção.especificação: "especificação"
@@ -43747,7 +43747,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_VAL_045
-        classe: BIMBR.Requisito.I.Hidráulica.Registro
+        classe: BIMBR.I.Hidráulica.Registro
         Fatos:
           é.pertencente.a: "BR_Req_de_Válvula"
           ids.seção.especificação: "especificação"
@@ -43766,7 +43766,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_VAL_046
-        classe: BIMBR.Requisito.I.Hidráulica.Registro
+        classe: BIMBR.I.Hidráulica.Registro
         Fatos:
           é.pertencente.a: "BR_Req_de_Válvula"
           ids.seção.especificação: "especificação"
@@ -43785,7 +43785,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_VAL_047
-        classe: BIMBR.Requisito.I.Hidráulica.Registro
+        classe: BIMBR.I.Hidráulica.Registro
         Fatos:
           é.pertencente.a: "BR_Req_de_Válvula"
           ids.seção.especificação: "especificação"
@@ -43804,7 +43804,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_VAL_048
-        classe: BIMBR.Requisito.I.Hidráulica.Registro
+        classe: BIMBR.I.Hidráulica.Registro
         Fatos:
           é.pertencente.a: "BR_Req_de_Válvula"
           ids.seção.especificação: "especificação"
@@ -43824,7 +43824,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_VAL_049
-        classe: BIMBR.Requisito.I.Hidráulica.Registro
+        classe: BIMBR.I.Hidráulica.Registro
         Fatos:
           é.pertencente.a: "BR_Req_de_Válvula"
           ids.seção.especificação: "especificação"
@@ -43844,7 +43844,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_VAL_050
-        classe: BIMBR.Requisito.I.Hidráulica.Registro
+        classe: BIMBR.I.Hidráulica.Registro
         Fatos:
           é.pertencente.a: "BR_Req_de_Válvula"
           ids.seção.especificação: "especificação"
@@ -43864,7 +43864,7 @@ Ontologia:
 
     - Indivíduo:
         nome: BR_Req_de_Reserva
-        classe: BIMBR.Especificação.Instalação
+        classe: BIMBR.Instalação
         Fatos:
           é.pertencente.a: "Req_Nacional"
           ids.descrição: "Conteiner de especificação de Reservatórios de água do projeto. Em Fase de desenvolvimento."
@@ -43877,7 +43877,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_RES_001
-        classe: BIMBR.Requisito.I.Hidráulica.Reserva
+        classe: BIMBR.I.Hidráulica.Reserva
         Fatos:
           é.pertencente.a: "BR_Req_de_Reserva"
           ids.seção.especificação: "especificação"
@@ -43897,7 +43897,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_RES_002
-        classe: BIMBR.Requisito.I.Hidráulica.Reserva
+        classe: BIMBR.I.Hidráulica.Reserva
         Fatos:
           é.pertencente.a: "BR_Req_de_Reserva"
           ids.seção.especificação: "especificação"
@@ -43917,7 +43917,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_RES_003
-        classe: BIMBR.Requisito.I.Hidráulica.Reserva
+        classe: BIMBR.I.Hidráulica.Reserva
         Fatos:
           é.pertencente.a: "BR_Req_de_Reserva"
           ids.seção.especificação: "especificação"
@@ -43937,7 +43937,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_RES_004
-        classe: BIMBR.Requisito.I.Hidráulica.Reserva
+        classe: BIMBR.I.Hidráulica.Reserva
         Fatos:
           é.pertencente.a: "BR_Req_de_Reserva"
           ids.seção.especificação: "especificação"
@@ -43957,7 +43957,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_RES_005
-        classe: BIMBR.Requisito.I.Hidráulica.Reserva
+        classe: BIMBR.I.Hidráulica.Reserva
         Fatos:
           é.pertencente.a: "BR_Req_de_Reserva"
           ids.seção.especificação: "especificação"
@@ -43977,7 +43977,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_RES_006
-        classe: BIMBR.Requisito.I.Hidráulica.Reserva
+        classe: BIMBR.I.Hidráulica.Reserva
         Fatos:
           é.pertencente.a: "BR_Req_de_Reserva"
           ids.seção.especificação: "especificação"
@@ -43997,7 +43997,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_RES_007
-        classe: BIMBR.Requisito.I.Hidráulica.Reserva
+        classe: BIMBR.I.Hidráulica.Reserva
         Fatos:
           é.pertencente.a: "BR_Req_de_Reserva"
           ids.seção.especificação: "especificação"
@@ -44017,7 +44017,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_RES_008
-        classe: BIMBR.Requisito.I.Hidráulica.Reserva
+        classe: BIMBR.I.Hidráulica.Reserva
         Fatos:
           é.pertencente.a: "BR_Req_de_Reserva"
           ids.seção.especificação: "especificação"
@@ -44037,7 +44037,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_RES_009
-        classe: BIMBR.Requisito.I.Hidráulica.Reserva
+        classe: BIMBR.I.Hidráulica.Reserva
         Fatos:
           é.pertencente.a: "BR_Req_de_Reserva"
           ids.seção.especificação: "especificação"
@@ -44056,7 +44056,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_RES_010
-        classe: BIMBR.Requisito.I.Hidráulica.Reserva
+        classe: BIMBR.I.Hidráulica.Reserva
         Fatos:
           é.pertencente.a: "BR_Req_de_Reserva"
           ids.seção.especificação: "especificação"
@@ -44076,7 +44076,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_RES_011
-        classe: BIMBR.Requisito.I.Hidráulica.Reserva
+        classe: BIMBR.I.Hidráulica.Reserva
         Fatos:
           é.pertencente.a: "BR_Req_de_Reserva"
           ids.seção.especificação: "especificação"
@@ -44096,7 +44096,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_RES_012
-        classe: BIMBR.Requisito.I.Hidráulica.Reserva
+        classe: BIMBR.I.Hidráulica.Reserva
         Fatos:
           é.pertencente.a: "BR_Req_de_Reserva"
           ids.seção.especificação: "especificação"
@@ -44115,7 +44115,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_RES_013
-        classe: BIMBR.Requisito.I.Hidráulica.Reserva
+        classe: BIMBR.I.Hidráulica.Reserva
         Fatos:
           é.pertencente.a: "BR_Req_de_Reserva"
           ids.seção.especificação: "especificação"
@@ -44135,7 +44135,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_RES_014
-        classe: BIMBR.Requisito.I.Hidráulica.Reserva
+        classe: BIMBR.I.Hidráulica.Reserva
         Fatos:
           é.pertencente.a: "BR_Req_de_Reserva"
           ids.seção.especificação: "especificação"
@@ -44154,7 +44154,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_RES_015
-        classe: BIMBR.Requisito.I.Hidráulica.Reserva
+        classe: BIMBR.I.Hidráulica.Reserva
         Fatos:
           é.pertencente.a: "BR_Req_de_Reserva"
           ids.seção.especificação: "especificação"
@@ -44174,7 +44174,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_RES_016
-        classe: BIMBR.Requisito.I.Hidráulica.Reserva
+        classe: BIMBR.I.Hidráulica.Reserva
         Fatos:
           é.pertencente.a: "BR_Req_de_Reserva"
           ids.seção.especificação: "especificação"
@@ -44194,7 +44194,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_RES_017
-        classe: BIMBR.Requisito.I.Hidráulica.Reserva
+        classe: BIMBR.I.Hidráulica.Reserva
         Fatos:
           é.pertencente.a: "BR_Req_de_Reserva"
           ids.seção.especificação: "especificação"
@@ -44213,7 +44213,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_RES_018
-        classe: BIMBR.Requisito.I.Hidráulica.Reserva
+        classe: BIMBR.I.Hidráulica.Reserva
         Fatos:
           é.pertencente.a: "BR_Req_de_Reserva"
           ids.seção.especificação: "especificação"
@@ -44233,7 +44233,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_RES_019
-        classe: BIMBR.Requisito.I.Hidráulica.Reserva
+        classe: BIMBR.I.Hidráulica.Reserva
         Fatos:
           é.pertencente.a: "BR_Req_de_Reserva"
           ids.seção.especificação: "especificação"
@@ -44253,7 +44253,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_RES_020
-        classe: BIMBR.Requisito.I.Hidráulica.Reserva
+        classe: BIMBR.I.Hidráulica.Reserva
         Fatos:
           é.pertencente.a: "BR_Req_de_Reserva"
           ids.seção.especificação: "especificação"
@@ -44272,7 +44272,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_RES_021
-        classe: BIMBR.Requisito.I.Hidráulica.Reserva
+        classe: BIMBR.I.Hidráulica.Reserva
         Fatos:
           é.pertencente.a: "BR_Req_de_Reserva"
           ids.seção.especificação: "especificação"
@@ -44292,7 +44292,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_RES_022
-        classe: BIMBR.Requisito.I.Hidráulica.Reserva
+        classe: BIMBR.I.Hidráulica.Reserva
         Fatos:
           é.pertencente.a: "BR_Req_de_Reserva"
           ids.seção.especificação: "especificação"
@@ -44312,7 +44312,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_RES_023
-        classe: BIMBR.Requisito.I.Hidráulica.Reserva
+        classe: BIMBR.I.Hidráulica.Reserva
         Fatos:
           é.pertencente.a: "BR_Req_de_Reserva"
           ids.seção.especificação: "especificação"
@@ -44331,7 +44331,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_RES_024
-        classe: BIMBR.Requisito.I.Hidráulica.Reserva
+        classe: BIMBR.I.Hidráulica.Reserva
         Fatos:
           é.pertencente.a: "BR_Req_de_Reserva"
           ids.seção.especificação: "especificação"
@@ -44351,7 +44351,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_RES_025
-        classe: BIMBR.Requisito.I.Hidráulica.Reserva
+        classe: BIMBR.I.Hidráulica.Reserva
         Fatos:
           é.pertencente.a: "BR_Req_de_Reserva"
           ids.seção.especificação: "especificação"
@@ -44371,7 +44371,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_RES_026
-        classe: BIMBR.Requisito.I.Hidráulica.Reserva
+        classe: BIMBR.I.Hidráulica.Reserva
         Fatos:
           é.pertencente.a: "BR_Req_de_Reserva"
           ids.seção.especificação: "especificação"
@@ -44390,7 +44390,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_RES_027
-        classe: BIMBR.Requisito.I.Hidráulica.Reserva
+        classe: BIMBR.I.Hidráulica.Reserva
         Fatos:
           é.pertencente.a: "BR_Req_de_Reserva"
           ids.seção.especificação: "especificação"
@@ -44410,7 +44410,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_RES_028
-        classe: BIMBR.Requisito.I.Hidráulica.Reserva
+        classe: BIMBR.I.Hidráulica.Reserva
         Fatos:
           é.pertencente.a: "BR_Req_de_Reserva"
           ids.seção.especificação: "especificação"
@@ -44430,7 +44430,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_RES_029
-        classe: BIMBR.Requisito.I.Hidráulica.Reserva
+        classe: BIMBR.I.Hidráulica.Reserva
         Fatos:
           é.pertencente.a: "BR_Req_de_Reserva"
           ids.seção.especificação: "especificação"
@@ -44450,7 +44450,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_RES_030
-        classe: BIMBR.Requisito.I.Hidráulica.Reserva
+        classe: BIMBR.I.Hidráulica.Reserva
         Fatos:
           é.pertencente.a: "BR_Req_de_Reserva"
           ids.seção.especificação: "especificação"
@@ -44470,7 +44470,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_RES_031
-        classe: BIMBR.Requisito.I.Hidráulica.Reserva
+        classe: BIMBR.I.Hidráulica.Reserva
         Fatos:
           é.pertencente.a: "BR_Req_de_Reserva"
           ids.seção.especificação: "especificação"
@@ -44490,7 +44490,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_RES_032
-        classe: BIMBR.Requisito.I.Hidráulica.Reserva
+        classe: BIMBR.I.Hidráulica.Reserva
         Fatos:
           é.pertencente.a: "BR_Req_de_Reserva"
           ids.seção.especificação: "especificação"
@@ -44510,7 +44510,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_RES_033
-        classe: BIMBR.Requisito.I.Hidráulica.Reserva
+        classe: BIMBR.I.Hidráulica.Reserva
         Fatos:
           é.pertencente.a: "BR_Req_de_Reserva"
           ids.seção.especificação: "especificação"
@@ -44530,7 +44530,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_RES_034
-        classe: BIMBR.Requisito.I.Hidráulica.Reserva
+        classe: BIMBR.I.Hidráulica.Reserva
         Fatos:
           é.pertencente.a: "BR_Req_de_Reserva"
           ids.seção.especificação: "especificação"
@@ -44550,7 +44550,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_RES_035
-        classe: BIMBR.Requisito.I.Hidráulica.Reserva
+        classe: BIMBR.I.Hidráulica.Reserva
         Fatos:
           é.pertencente.a: "BR_Req_de_Reserva"
           ids.seção.especificação: "especificação"
@@ -44570,7 +44570,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_RES_036
-        classe: BIMBR.Requisito.I.Hidráulica.Reserva
+        classe: BIMBR.I.Hidráulica.Reserva
         Fatos:
           é.pertencente.a: "BR_Req_de_Reserva"
           ids.seção.especificação: "especificação"
@@ -44590,7 +44590,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_RES_037
-        classe: BIMBR.Requisito.I.Hidráulica.Reserva
+        classe: BIMBR.I.Hidráulica.Reserva
         Fatos:
           é.pertencente.a: "BR_Req_de_Reserva"
           ids.seção.especificação: "especificação"
@@ -44610,7 +44610,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_RES_038
-        classe: BIMBR.Requisito.I.Hidráulica.Reserva
+        classe: BIMBR.I.Hidráulica.Reserva
         Fatos:
           é.pertencente.a: "BR_Req_de_Reserva"
           ids.seção.especificação: "especificação"
@@ -44630,7 +44630,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_RES_039
-        classe: BIMBR.Requisito.I.Hidráulica.Reserva
+        classe: BIMBR.I.Hidráulica.Reserva
         Fatos:
           é.pertencente.a: "BR_Req_de_Reserva"
           ids.seção.especificação: "especificação"
@@ -44650,7 +44650,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_RES_040
-        classe: BIMBR.Requisito.I.Hidráulica.Reserva
+        classe: BIMBR.I.Hidráulica.Reserva
         Fatos:
           é.pertencente.a: "BR_Req_de_Reserva"
           ids.seção.especificação: "especificação"
@@ -44670,7 +44670,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_RES_041
-        classe: BIMBR.Requisito.I.Hidráulica.Reserva
+        classe: BIMBR.I.Hidráulica.Reserva
         Fatos:
           é.pertencente.a: "BR_Req_de_Reserva"
           ids.seção.especificação: "especificação"
@@ -44690,7 +44690,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_RES_042
-        classe: BIMBR.Requisito.I.Hidráulica.Reserva
+        classe: BIMBR.I.Hidráulica.Reserva
         Fatos:
           é.pertencente.a: "BR_Req_de_Reserva"
           ids.seção.especificação: "especificação"
@@ -44709,7 +44709,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_RES_043
-        classe: BIMBR.Requisito.I.Hidráulica.Reserva
+        classe: BIMBR.I.Hidráulica.Reserva
         Fatos:
           é.pertencente.a: "BR_Req_de_Reserva"
           ids.seção.especificação: "especificação"
@@ -44728,7 +44728,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_RES_044
-        classe: BIMBR.Requisito.I.Hidráulica.Reserva
+        classe: BIMBR.I.Hidráulica.Reserva
         Fatos:
           é.pertencente.a: "BR_Req_de_Reserva"
           ids.seção.especificação: "especificação"
@@ -44747,7 +44747,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_RES_045
-        classe: BIMBR.Requisito.I.Hidráulica.Reserva
+        classe: BIMBR.I.Hidráulica.Reserva
         Fatos:
           é.pertencente.a: "BR_Req_de_Reserva"
           ids.seção.especificação: "especificação"
@@ -44766,7 +44766,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_RES_046
-        classe: BIMBR.Requisito.I.Hidráulica.Reserva
+        classe: BIMBR.I.Hidráulica.Reserva
         Fatos:
           é.pertencente.a: "BR_Req_de_Reserva"
           ids.seção.especificação: "especificação"
@@ -44785,7 +44785,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_RES_047
-        classe: BIMBR.Requisito.I.Hidráulica.Reserva
+        classe: BIMBR.I.Hidráulica.Reserva
         Fatos:
           é.pertencente.a: "BR_Req_de_Reserva"
           ids.seção.especificação: "especificação"
@@ -44804,7 +44804,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_RES_048
-        classe: BIMBR.Requisito.I.Hidráulica.Reserva
+        classe: BIMBR.I.Hidráulica.Reserva
         Fatos:
           é.pertencente.a: "BR_Req_de_Reserva"
           ids.seção.especificação: "especificação"
@@ -44823,7 +44823,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_RES_049
-        classe: BIMBR.Requisito.I.Hidráulica.Reserva
+        classe: BIMBR.I.Hidráulica.Reserva
         Fatos:
           é.pertencente.a: "BR_Req_de_Reserva"
           ids.seção.especificação: "especificação"
@@ -44843,7 +44843,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_RES_050
-        classe: BIMBR.Requisito.I.Hidráulica.Reserva
+        classe: BIMBR.I.Hidráulica.Reserva
         Fatos:
           é.pertencente.a: "BR_Req_de_Reserva"
           ids.seção.especificação: "especificação"
@@ -44863,7 +44863,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_RES_051
-        classe: BIMBR.Requisito.I.Hidráulica.Reserva
+        classe: BIMBR.I.Hidráulica.Reserva
         Fatos:
           é.pertencente.a: "BR_Req_de_Reserva"
           ids.seção.especificação: "especificação"
@@ -44883,7 +44883,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_RES_052
-        classe: BIMBR.Requisito.I.Hidráulica.Reserva
+        classe: BIMBR.I.Hidráulica.Reserva
         Fatos:
           é.pertencente.a: "BR_Req_de_Reserva"
           ids.seção.especificação: "especificação"
@@ -44903,7 +44903,7 @@ Ontologia:
 
     - Indivíduo:
         nome: BR_Req_de_HIDTubo
-        classe: BIMBR.Especificação.Instalação
+        classe: BIMBR.Instalação
         Fatos:
           é.pertencente.a: "Req_Nacional"
           ids.descrição: "Conteiner de especificação de Tubulação hidráulica do projeto. Em Fase de desenvolvimento."
@@ -44916,7 +44916,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TUB_001
-        classe: BIMBR.Requisito.I.Hidráulica.Tubo
+        classe: BIMBR.I.Hidráulica.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_HIDTubo"
           ids.seção.especificação: "especificação"
@@ -44936,7 +44936,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TUB_002
-        classe: BIMBR.Requisito.I.Hidráulica.Tubo
+        classe: BIMBR.I.Hidráulica.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_HIDTubo"
           ids.seção.especificação: "especificação"
@@ -44956,7 +44956,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TUB_003
-        classe: BIMBR.Requisito.I.Hidráulica.Tubo
+        classe: BIMBR.I.Hidráulica.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_HIDTubo"
           ids.seção.especificação: "especificação"
@@ -44976,7 +44976,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TUB_004
-        classe: BIMBR.Requisito.I.Hidráulica.Tubo
+        classe: BIMBR.I.Hidráulica.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_HIDTubo"
           ids.seção.especificação: "especificação"
@@ -44996,7 +44996,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TUB_005
-        classe: BIMBR.Requisito.I.Hidráulica.Tubo
+        classe: BIMBR.I.Hidráulica.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_HIDTubo"
           ids.seção.especificação: "especificação"
@@ -45016,7 +45016,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TUB_006
-        classe: BIMBR.Requisito.I.Hidráulica.Tubo
+        classe: BIMBR.I.Hidráulica.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_HIDTubo"
           ids.seção.especificação: "especificação"
@@ -45036,7 +45036,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TUB_007
-        classe: BIMBR.Requisito.I.Hidráulica.Tubo
+        classe: BIMBR.I.Hidráulica.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_HIDTubo"
           ids.seção.especificação: "especificação"
@@ -45056,7 +45056,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TUB_008
-        classe: BIMBR.Requisito.I.Hidráulica.Tubo
+        classe: BIMBR.I.Hidráulica.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_HIDTubo"
           ids.seção.especificação: "especificação"
@@ -45076,7 +45076,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TUB_009
-        classe: BIMBR.Requisito.I.Hidráulica.Tubo
+        classe: BIMBR.I.Hidráulica.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_HIDTubo"
           ids.seção.especificação: "especificação"
@@ -45095,7 +45095,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TUB_010
-        classe: BIMBR.Requisito.I.Hidráulica.Tubo
+        classe: BIMBR.I.Hidráulica.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_HIDTubo"
           ids.seção.especificação: "especificação"
@@ -45115,7 +45115,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TUB_011
-        classe: BIMBR.Requisito.I.Hidráulica.Tubo
+        classe: BIMBR.I.Hidráulica.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_HIDTubo"
           ids.seção.especificação: "especificação"
@@ -45135,7 +45135,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TUB_012
-        classe: BIMBR.Requisito.I.Hidráulica.Tubo
+        classe: BIMBR.I.Hidráulica.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_HIDTubo"
           ids.seção.especificação: "especificação"
@@ -45154,7 +45154,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TUB_013
-        classe: BIMBR.Requisito.I.Hidráulica.Tubo
+        classe: BIMBR.I.Hidráulica.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_HIDTubo"
           ids.seção.especificação: "especificação"
@@ -45174,7 +45174,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TUB_014
-        classe: BIMBR.Requisito.I.Hidráulica.Tubo
+        classe: BIMBR.I.Hidráulica.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_HIDTubo"
           ids.seção.especificação: "especificação"
@@ -45193,7 +45193,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TUB_015
-        classe: BIMBR.Requisito.I.Hidráulica.Tubo
+        classe: BIMBR.I.Hidráulica.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_HIDTubo"
           ids.seção.especificação: "especificação"
@@ -45213,7 +45213,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TUB_016
-        classe: BIMBR.Requisito.I.Hidráulica.Tubo
+        classe: BIMBR.I.Hidráulica.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_HIDTubo"
           ids.seção.especificação: "especificação"
@@ -45233,7 +45233,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TUB_017
-        classe: BIMBR.Requisito.I.Hidráulica.Tubo
+        classe: BIMBR.I.Hidráulica.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_HIDTubo"
           ids.seção.especificação: "especificação"
@@ -45252,7 +45252,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TUB_018
-        classe: BIMBR.Requisito.I.Hidráulica.Tubo
+        classe: BIMBR.I.Hidráulica.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_HIDTubo"
           ids.seção.especificação: "especificação"
@@ -45272,7 +45272,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TUB_019
-        classe: BIMBR.Requisito.I.Hidráulica.Tubo
+        classe: BIMBR.I.Hidráulica.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_HIDTubo"
           ids.seção.especificação: "especificação"
@@ -45292,7 +45292,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TUB_020
-        classe: BIMBR.Requisito.I.Hidráulica.Tubo
+        classe: BIMBR.I.Hidráulica.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_HIDTubo"
           ids.seção.especificação: "especificação"
@@ -45311,7 +45311,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TUB_021
-        classe: BIMBR.Requisito.I.Hidráulica.Tubo
+        classe: BIMBR.I.Hidráulica.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_HIDTubo"
           ids.seção.especificação: "especificação"
@@ -45331,7 +45331,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TUB_022
-        classe: BIMBR.Requisito.I.Hidráulica.Tubo
+        classe: BIMBR.I.Hidráulica.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_HIDTubo"
           ids.seção.especificação: "especificação"
@@ -45351,7 +45351,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TUB_023
-        classe: BIMBR.Requisito.I.Hidráulica.Tubo
+        classe: BIMBR.I.Hidráulica.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_HIDTubo"
           ids.seção.especificação: "especificação"
@@ -45370,7 +45370,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TUB_024
-        classe: BIMBR.Requisito.I.Hidráulica.Tubo
+        classe: BIMBR.I.Hidráulica.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_HIDTubo"
           ids.seção.especificação: "especificação"
@@ -45390,7 +45390,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TUB_025
-        classe: BIMBR.Requisito.I.Hidráulica.Tubo
+        classe: BIMBR.I.Hidráulica.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_HIDTubo"
           ids.seção.especificação: "especificação"
@@ -45410,7 +45410,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TUB_026
-        classe: BIMBR.Requisito.I.Hidráulica.Tubo
+        classe: BIMBR.I.Hidráulica.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_HIDTubo"
           ids.seção.especificação: "especificação"
@@ -45429,7 +45429,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TUB_027
-        classe: BIMBR.Requisito.I.Hidráulica.Tubo
+        classe: BIMBR.I.Hidráulica.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_HIDTubo"
           ids.seção.especificação: "especificação"
@@ -45449,7 +45449,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TUB_028
-        classe: BIMBR.Requisito.I.Hidráulica.Tubo
+        classe: BIMBR.I.Hidráulica.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_HIDTubo"
           ids.seção.especificação: "especificação"
@@ -45469,7 +45469,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TUB_029
-        classe: BIMBR.Requisito.I.Hidráulica.Tubo
+        classe: BIMBR.I.Hidráulica.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_HIDTubo"
           ids.seção.especificação: "especificação"
@@ -45489,7 +45489,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TUB_030
-        classe: BIMBR.Requisito.I.Hidráulica.Tubo
+        classe: BIMBR.I.Hidráulica.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_HIDTubo"
           ids.seção.especificação: "especificação"
@@ -45509,7 +45509,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TUB_031
-        classe: BIMBR.Requisito.I.Hidráulica.Tubo
+        classe: BIMBR.I.Hidráulica.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_HIDTubo"
           ids.seção.especificação: "especificação"
@@ -45529,7 +45529,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TUB_032
-        classe: BIMBR.Requisito.I.Hidráulica.Tubo
+        classe: BIMBR.I.Hidráulica.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_HIDTubo"
           ids.seção.especificação: "especificação"
@@ -45549,7 +45549,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TUB_033
-        classe: BIMBR.Requisito.I.Hidráulica.Tubo
+        classe: BIMBR.I.Hidráulica.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_HIDTubo"
           ids.seção.especificação: "especificação"
@@ -45569,7 +45569,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TUB_034
-        classe: BIMBR.Requisito.I.Hidráulica.Tubo
+        classe: BIMBR.I.Hidráulica.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_HIDTubo"
           ids.seção.especificação: "especificação"
@@ -45589,7 +45589,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TUB_035
-        classe: BIMBR.Requisito.I.Hidráulica.Tubo
+        classe: BIMBR.I.Hidráulica.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_HIDTubo"
           ids.seção.especificação: "especificação"
@@ -45609,7 +45609,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TUB_036
-        classe: BIMBR.Requisito.I.Hidráulica.Tubo
+        classe: BIMBR.I.Hidráulica.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_HIDTubo"
           ids.seção.especificação: "especificação"
@@ -45629,7 +45629,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TUB_037
-        classe: BIMBR.Requisito.I.Hidráulica.Tubo
+        classe: BIMBR.I.Hidráulica.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_HIDTubo"
           ids.seção.especificação: "especificação"
@@ -45649,7 +45649,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TUB_038
-        classe: BIMBR.Requisito.I.Hidráulica.Tubo
+        classe: BIMBR.I.Hidráulica.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_HIDTubo"
           ids.seção.especificação: "especificação"
@@ -45669,7 +45669,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TUB_039
-        classe: BIMBR.Requisito.I.Hidráulica.Tubo
+        classe: BIMBR.I.Hidráulica.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_HIDTubo"
           ids.seção.especificação: "especificação"
@@ -45689,7 +45689,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TUB_040
-        classe: BIMBR.Requisito.I.Hidráulica.Tubo
+        classe: BIMBR.I.Hidráulica.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_HIDTubo"
           ids.seção.especificação: "especificação"
@@ -45709,7 +45709,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TUB_041
-        classe: BIMBR.Requisito.I.Hidráulica.Tubo
+        classe: BIMBR.I.Hidráulica.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_HIDTubo"
           ids.seção.especificação: "especificação"
@@ -45729,7 +45729,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TUB_042
-        classe: BIMBR.Requisito.I.Hidráulica.Tubo
+        classe: BIMBR.I.Hidráulica.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_HIDTubo"
           ids.seção.especificação: "especificação"
@@ -45748,7 +45748,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TUB_043
-        classe: BIMBR.Requisito.I.Hidráulica.Tubo
+        classe: BIMBR.I.Hidráulica.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_HIDTubo"
           ids.seção.especificação: "especificação"
@@ -45767,7 +45767,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TUB_044
-        classe: BIMBR.Requisito.I.Hidráulica.Tubo
+        classe: BIMBR.I.Hidráulica.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_HIDTubo"
           ids.seção.especificação: "especificação"
@@ -45786,7 +45786,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TUB_045
-        classe: BIMBR.Requisito.I.Hidráulica.Tubo
+        classe: BIMBR.I.Hidráulica.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_HIDTubo"
           ids.seção.especificação: "especificação"
@@ -45805,7 +45805,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TUB_046
-        classe: BIMBR.Requisito.I.Hidráulica.Tubo
+        classe: BIMBR.I.Hidráulica.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_HIDTubo"
           ids.seção.especificação: "especificação"
@@ -45824,7 +45824,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TUB_047
-        classe: BIMBR.Requisito.I.Hidráulica.Tubo
+        classe: BIMBR.I.Hidráulica.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_HIDTubo"
           ids.seção.especificação: "especificação"
@@ -45843,7 +45843,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TUB_048
-        classe: BIMBR.Requisito.I.Hidráulica.Tubo
+        classe: BIMBR.I.Hidráulica.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_HIDTubo"
           ids.seção.especificação: "especificação"
@@ -45862,7 +45862,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TUB_049
-        classe: BIMBR.Requisito.I.Hidráulica.Tubo
+        classe: BIMBR.I.Hidráulica.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_HIDTubo"
           ids.seção.especificação: "especificação"
@@ -45881,7 +45881,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TUB_050
-        classe: BIMBR.Requisito.I.Hidráulica.Tubo
+        classe: BIMBR.I.Hidráulica.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_HIDTubo"
           ids.seção.especificação: "especificação"
@@ -45900,7 +45900,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TUB_051
-        classe: BIMBR.Requisito.I.Hidráulica.Tubo
+        classe: BIMBR.I.Hidráulica.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_HIDTubo"
           ids.seção.especificação: "especificação"
@@ -45919,7 +45919,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TUB_052
-        classe: BIMBR.Requisito.I.Hidráulica.Tubo
+        classe: BIMBR.I.Hidráulica.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_HIDTubo"
           ids.seção.especificação: "especificação"
@@ -45939,7 +45939,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TUB_053
-        classe: BIMBR.Requisito.I.Hidráulica.Tubo
+        classe: BIMBR.I.Hidráulica.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_HIDTubo"
           ids.seção.especificação: "especificação"
@@ -45959,7 +45959,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TUB_054
-        classe: BIMBR.Requisito.I.Hidráulica.Tubo
+        classe: BIMBR.I.Hidráulica.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_HIDTubo"
           ids.seção.especificação: "especificação"
@@ -45979,7 +45979,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TUB_055
-        classe: BIMBR.Requisito.I.Hidráulica.Tubo
+        classe: BIMBR.I.Hidráulica.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_HIDTubo"
           ids.seção.especificação: "especificação"
@@ -45999,7 +45999,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TUB_056
-        classe: BIMBR.Requisito.I.Hidráulica.Tubo
+        classe: BIMBR.I.Hidráulica.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_HIDTubo"
           ids.seção.especificação: "especificação"
@@ -46018,7 +46018,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TUB_057
-        classe: BIMBR.Requisito.I.Hidráulica.Tubo
+        classe: BIMBR.I.Hidráulica.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_HIDTubo"
           ids.seção.especificação: "especificação"
@@ -46037,7 +46037,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TUB_058
-        classe: BIMBR.Requisito.I.Hidráulica.Tubo
+        classe: BIMBR.I.Hidráulica.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_HIDTubo"
           ids.seção.especificação: "especificação"
@@ -46056,7 +46056,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TUB_059
-        classe: BIMBR.Requisito.I.Hidráulica.Tubo
+        classe: BIMBR.I.Hidráulica.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_HIDTubo"
           ids.seção.especificação: "especificação"
@@ -46075,7 +46075,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TUB_060
-        classe: BIMBR.Requisito.I.Hidráulica.Tubo
+        classe: BIMBR.I.Hidráulica.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_HIDTubo"
           ids.seção.especificação: "especificação"
@@ -46095,7 +46095,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TUB_061
-        classe: BIMBR.Requisito.I.Hidráulica.Tubo
+        classe: BIMBR.I.Hidráulica.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_HIDTubo"
           ids.seção.especificação: "especificação"
@@ -46115,7 +46115,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TUB_062
-        classe: BIMBR.Requisito.I.Hidráulica.Tubo
+        classe: BIMBR.I.Hidráulica.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_HIDTubo"
           ids.seção.especificação: "especificação"
@@ -46135,7 +46135,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TUB_063
-        classe: BIMBR.Requisito.I.Hidráulica.Tubo
+        classe: BIMBR.I.Hidráulica.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_HIDTubo"
           ids.seção.especificação: "especificação"
@@ -46155,7 +46155,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TUB_064
-        classe: BIMBR.Requisito.I.Hidráulica.Tubo
+        classe: BIMBR.I.Hidráulica.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_HIDTubo"
           ids.seção.especificação: "especificação"
@@ -46175,7 +46175,7 @@ Ontologia:
 
     - Indivíduo:
         nome: BR_Req_de_Luz
-        classe: BIMBR.Especificação.Luminotécnica
+        classe: BIMBR.Luminotécnica
         Fatos:
           é.pertencente.a: "Req_Nacional"
           ids.descrição: "Conteiner de especificação de Luminotécnica do projeto. Em Fase de desenvolvimento."
@@ -46188,7 +46188,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_LUZ_001
-        classe: BIMBR.Requisito.I.Luminotécnica
+        classe: BIMBR.I.Luminotécnica
         Fatos:
           é.pertencente.a: "BR_Req_de_Luz"
           ids.seção.especificação: "especificação"
@@ -46207,7 +46207,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_LUZ_002
-        classe: BIMBR.Requisito.I.Luminotécnica
+        classe: BIMBR.I.Luminotécnica
         Fatos:
           é.pertencente.a: "BR_Req_de_Luz"
           ids.seção.especificação: "especificação"
@@ -46227,7 +46227,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_LUZ_003
-        classe: BIMBR.Requisito.I.Luminotécnica
+        classe: BIMBR.I.Luminotécnica
         Fatos:
           é.pertencente.a: "BR_Req_de_Luz"
           ids.seção.especificação: "especificação"
@@ -46247,7 +46247,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_LUZ_004
-        classe: BIMBR.Requisito.I.Luminotécnica
+        classe: BIMBR.I.Luminotécnica
         Fatos:
           é.pertencente.a: "BR_Req_de_Luz"
           ids.seção.especificação: "especificação"
@@ -46267,7 +46267,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_LUZ_005
-        classe: BIMBR.Requisito.I.Luminotécnica
+        classe: BIMBR.I.Luminotécnica
         Fatos:
           é.pertencente.a: "BR_Req_de_Luz"
           ids.seção.especificação: "especificação"
@@ -46287,7 +46287,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_LUZ_006
-        classe: BIMBR.Requisito.I.Luminotécnica
+        classe: BIMBR.I.Luminotécnica
         Fatos:
           é.pertencente.a: "BR_Req_de_Luz"
           ids.seção.especificação: "especificação"
@@ -46307,7 +46307,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_LUZ_007
-        classe: BIMBR.Requisito.I.Luminotécnica
+        classe: BIMBR.I.Luminotécnica
         Fatos:
           é.pertencente.a: "BR_Req_de_Luz"
           ids.seção.especificação: "especificação"
@@ -46327,7 +46327,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_LUZ_008
-        classe: BIMBR.Requisito.I.Luminotécnica
+        classe: BIMBR.I.Luminotécnica
         Fatos:
           é.pertencente.a: "BR_Req_de_Luz"
           ids.seção.especificação: "especificação"
@@ -46347,7 +46347,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_LUZ_009
-        classe: BIMBR.Requisito.I.Luminotécnica
+        classe: BIMBR.I.Luminotécnica
         Fatos:
           é.pertencente.a: "BR_Req_de_Luz"
           ids.seção.especificação: "especificação"
@@ -46367,7 +46367,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_LUZ_010
-        classe: BIMBR.Requisito.I.Luminotécnica
+        classe: BIMBR.I.Luminotécnica
         Fatos:
           é.pertencente.a: "BR_Req_de_Luz"
           ids.seção.especificação: "especificação"
@@ -46387,7 +46387,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_LUZ_011
-        classe: BIMBR.Requisito.I.Luminotécnica
+        classe: BIMBR.I.Luminotécnica
         Fatos:
           é.pertencente.a: "BR_Req_de_Luz"
           ids.seção.especificação: "especificação"
@@ -46407,7 +46407,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_LUZ_012
-        classe: BIMBR.Requisito.I.Luminotécnica
+        classe: BIMBR.I.Luminotécnica
         Fatos:
           é.pertencente.a: "BR_Req_de_Luz"
           ids.seção.especificação: "especificação"
@@ -46426,7 +46426,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_LUZ_013
-        classe: BIMBR.Requisito.I.Luminotécnica
+        classe: BIMBR.I.Luminotécnica
         Fatos:
           é.pertencente.a: "BR_Req_de_Luz"
           ids.seção.especificação: "especificação"
@@ -46446,7 +46446,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_LUZ_014
-        classe: BIMBR.Requisito.I.Luminotécnica
+        classe: BIMBR.I.Luminotécnica
         Fatos:
           é.pertencente.a: "BR_Req_de_Luz"
           ids.seção.especificação: "especificação"
@@ -46465,7 +46465,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_LUZ_015
-        classe: BIMBR.Requisito.I.Luminotécnica
+        classe: BIMBR.I.Luminotécnica
         Fatos:
           é.pertencente.a: "BR_Req_de_Luz"
           ids.seção.especificação: "especificação"
@@ -46485,7 +46485,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_LUZ_016
-        classe: BIMBR.Requisito.I.Luminotécnica
+        classe: BIMBR.I.Luminotécnica
         Fatos:
           é.pertencente.a: "BR_Req_de_Luz"
           ids.seção.especificação: "especificação"
@@ -46505,7 +46505,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_LUZ_017
-        classe: BIMBR.Requisito.I.Luminotécnica
+        classe: BIMBR.I.Luminotécnica
         Fatos:
           é.pertencente.a: "BR_Req_de_Luz"
           ids.seção.especificação: "especificação"
@@ -46524,7 +46524,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_LUZ_018
-        classe: BIMBR.Requisito.I.Luminotécnica
+        classe: BIMBR.I.Luminotécnica
         Fatos:
           é.pertencente.a: "BR_Req_de_Luz"
           ids.seção.especificação: "especificação"
@@ -46544,7 +46544,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_LUZ_019
-        classe: BIMBR.Requisito.I.Luminotécnica
+        classe: BIMBR.I.Luminotécnica
         Fatos:
           é.pertencente.a: "BR_Req_de_Luz"
           ids.seção.especificação: "especificação"
@@ -46564,7 +46564,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_LUZ_020
-        classe: BIMBR.Requisito.I.Luminotécnica
+        classe: BIMBR.I.Luminotécnica
         Fatos:
           é.pertencente.a: "BR_Req_de_Luz"
           ids.seção.especificação: "especificação"
@@ -46583,7 +46583,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_LUZ_021
-        classe: BIMBR.Requisito.I.Luminotécnica
+        classe: BIMBR.I.Luminotécnica
         Fatos:
           é.pertencente.a: "BR_Req_de_Luz"
           ids.seção.especificação: "especificação"
@@ -46603,7 +46603,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_LUZ_022
-        classe: BIMBR.Requisito.I.Luminotécnica
+        classe: BIMBR.I.Luminotécnica
         Fatos:
           é.pertencente.a: "BR_Req_de_Luz"
           ids.seção.especificação: "especificação"
@@ -46623,7 +46623,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_LUZ_023
-        classe: BIMBR.Requisito.I.Luminotécnica
+        classe: BIMBR.I.Luminotécnica
         Fatos:
           é.pertencente.a: "BR_Req_de_Luz"
           ids.seção.especificação: "especificação"
@@ -46642,7 +46642,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_LUZ_024
-        classe: BIMBR.Requisito.I.Luminotécnica
+        classe: BIMBR.I.Luminotécnica
         Fatos:
           é.pertencente.a: "BR_Req_de_Luz"
           ids.seção.especificação: "especificação"
@@ -46662,7 +46662,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_LUZ_025
-        classe: BIMBR.Requisito.I.Luminotécnica
+        classe: BIMBR.I.Luminotécnica
         Fatos:
           é.pertencente.a: "BR_Req_de_Luz"
           ids.seção.especificação: "especificação"
@@ -46682,7 +46682,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_LUZ_026
-        classe: BIMBR.Requisito.I.Luminotécnica
+        classe: BIMBR.I.Luminotécnica
         Fatos:
           é.pertencente.a: "BR_Req_de_Luz"
           ids.seção.especificação: "especificação"
@@ -46701,7 +46701,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_LUZ_027
-        classe: BIMBR.Requisito.I.Luminotécnica
+        classe: BIMBR.I.Luminotécnica
         Fatos:
           é.pertencente.a: "BR_Req_de_Luz"
           ids.seção.especificação: "especificação"
@@ -46721,7 +46721,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_LUZ_028
-        classe: BIMBR.Requisito.I.Luminotécnica
+        classe: BIMBR.I.Luminotécnica
         Fatos:
           é.pertencente.a: "BR_Req_de_Luz"
           ids.seção.especificação: "especificação"
@@ -46741,7 +46741,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_LUZ_029
-        classe: BIMBR.Requisito.I.Luminotécnica
+        classe: BIMBR.I.Luminotécnica
         Fatos:
           é.pertencente.a: "BR_Req_de_Luz"
           ids.seção.especificação: "especificação"
@@ -46761,7 +46761,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_LUZ_030
-        classe: BIMBR.Requisito.I.Luminotécnica
+        classe: BIMBR.I.Luminotécnica
         Fatos:
           é.pertencente.a: "BR_Req_de_Luz"
           ids.seção.especificação: "especificação"
@@ -46781,7 +46781,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_LUZ_031
-        classe: BIMBR.Requisito.I.Luminotécnica
+        classe: BIMBR.I.Luminotécnica
         Fatos:
           é.pertencente.a: "BR_Req_de_Luz"
           ids.seção.especificação: "especificação"
@@ -46801,7 +46801,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_LUZ_032
-        classe: BIMBR.Requisito.I.Luminotécnica
+        classe: BIMBR.I.Luminotécnica
         Fatos:
           é.pertencente.a: "BR_Req_de_Luz"
           ids.seção.especificação: "especificação"
@@ -46821,7 +46821,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_LUZ_033
-        classe: BIMBR.Requisito.I.Luminotécnica
+        classe: BIMBR.I.Luminotécnica
         Fatos:
           é.pertencente.a: "BR_Req_de_Luz"
           ids.seção.especificação: "especificação"
@@ -46841,7 +46841,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_LUZ_034
-        classe: BIMBR.Requisito.I.Luminotécnica
+        classe: BIMBR.I.Luminotécnica
         Fatos:
           é.pertencente.a: "BR_Req_de_Luz"
           ids.seção.especificação: "especificação"
@@ -46861,7 +46861,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_LUZ_035
-        classe: BIMBR.Requisito.I.Luminotécnica
+        classe: BIMBR.I.Luminotécnica
         Fatos:
           é.pertencente.a: "BR_Req_de_Luz"
           ids.seção.especificação: "especificação"
@@ -46881,7 +46881,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_LUZ_036
-        classe: BIMBR.Requisito.I.Luminotécnica
+        classe: BIMBR.I.Luminotécnica
         Fatos:
           é.pertencente.a: "BR_Req_de_Luz"
           ids.seção.especificação: "especificação"
@@ -46901,7 +46901,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_LUZ_037
-        classe: BIMBR.Requisito.I.Luminotécnica
+        classe: BIMBR.I.Luminotécnica
         Fatos:
           é.pertencente.a: "BR_Req_de_Luz"
           ids.seção.especificação: "especificação"
@@ -46921,7 +46921,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_LUZ_038
-        classe: BIMBR.Requisito.I.Luminotécnica
+        classe: BIMBR.I.Luminotécnica
         Fatos:
           é.pertencente.a: "BR_Req_de_Luz"
           ids.seção.especificação: "especificação"
@@ -46941,7 +46941,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_LUZ_039
-        classe: BIMBR.Requisito.I.Luminotécnica
+        classe: BIMBR.I.Luminotécnica
         Fatos:
           é.pertencente.a: "BR_Req_de_Luz"
           ids.seção.especificação: "especificação"
@@ -46961,7 +46961,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_LUZ_040
-        classe: BIMBR.Requisito.I.Luminotécnica
+        classe: BIMBR.I.Luminotécnica
         Fatos:
           é.pertencente.a: "BR_Req_de_Luz"
           ids.seção.especificação: "especificação"
@@ -46981,7 +46981,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_LUZ_041
-        classe: BIMBR.Requisito.I.Luminotécnica
+        classe: BIMBR.I.Luminotécnica
         Fatos:
           é.pertencente.a: "BR_Req_de_Luz"
           ids.seção.especificação: "especificação"
@@ -47001,7 +47001,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_LUZ_042
-        classe: BIMBR.Requisito.I.Luminotécnica
+        classe: BIMBR.I.Luminotécnica
         Fatos:
           é.pertencente.a: "BR_Req_de_Luz"
           ids.seção.especificação: "especificação"
@@ -47020,7 +47020,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_LUZ_043
-        classe: BIMBR.Requisito.I.Luminotécnica
+        classe: BIMBR.I.Luminotécnica
         Fatos:
           é.pertencente.a: "BR_Req_de_Luz"
           ids.seção.especificação: "especificação"
@@ -47039,7 +47039,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_LUZ_044
-        classe: BIMBR.Requisito.I.Luminotécnica
+        classe: BIMBR.I.Luminotécnica
         Fatos:
           é.pertencente.a: "BR_Req_de_Luz"
           ids.seção.especificação: "especificação"
@@ -47058,7 +47058,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_LUZ_045
-        classe: BIMBR.Requisito.I.Luminotécnica
+        classe: BIMBR.I.Luminotécnica
         Fatos:
           é.pertencente.a: "BR_Req_de_Luz"
           ids.seção.especificação: "especificação"
@@ -47077,7 +47077,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_LUZ_046
-        classe: BIMBR.Requisito.I.Luminotécnica
+        classe: BIMBR.I.Luminotécnica
         Fatos:
           é.pertencente.a: "BR_Req_de_Luz"
           ids.seção.especificação: "especificação"
@@ -47096,7 +47096,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_LUZ_047
-        classe: BIMBR.Requisito.I.Luminotécnica
+        classe: BIMBR.I.Luminotécnica
         Fatos:
           é.pertencente.a: "BR_Req_de_Luz"
           ids.seção.especificação: "especificação"
@@ -47115,7 +47115,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_LUZ_048
-        classe: BIMBR.Requisito.I.Luminotécnica
+        classe: BIMBR.I.Luminotécnica
         Fatos:
           é.pertencente.a: "BR_Req_de_Luz"
           ids.seção.especificação: "especificação"
@@ -47135,7 +47135,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_LUZ_049
-        classe: BIMBR.Requisito.I.Luminotécnica
+        classe: BIMBR.I.Luminotécnica
         Fatos:
           é.pertencente.a: "BR_Req_de_Luz"
           ids.seção.especificação: "especificação"
@@ -47155,7 +47155,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_LUZ_050
-        classe: BIMBR.Requisito.I.Luminotécnica
+        classe: BIMBR.I.Luminotécnica
         Fatos:
           é.pertencente.a: "BR_Req_de_Luz"
           ids.seção.especificação: "especificação"
@@ -47175,7 +47175,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_LUZ_051
-        classe: BIMBR.Requisito.I.Luminotécnica
+        classe: BIMBR.I.Luminotécnica
         Fatos:
           é.pertencente.a: "BR_Req_de_Luz"
           ids.seção.especificação: "especificação"
@@ -47194,7 +47194,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_LUZ_052
-        classe: BIMBR.Requisito.I.Luminotécnica
+        classe: BIMBR.I.Luminotécnica
         Fatos:
           é.pertencente.a: "BR_Req_de_Luz"
           ids.seção.especificação: "especificação"
@@ -47213,7 +47213,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_LUZ_053
-        classe: BIMBR.Requisito.I.Luminotécnica
+        classe: BIMBR.I.Luminotécnica
         Fatos:
           é.pertencente.a: "BR_Req_de_Luz"
           ids.seção.especificação: "especificação"
@@ -47232,7 +47232,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_LUZ_054
-        classe: BIMBR.Requisito.I.Luminotécnica
+        classe: BIMBR.I.Luminotécnica
         Fatos:
           é.pertencente.a: "BR_Req_de_Luz"
           ids.seção.especificação: "especificação"
@@ -47251,7 +47251,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_LUZ_055
-        classe: BIMBR.Requisito.I.Luminotécnica
+        classe: BIMBR.I.Luminotécnica
         Fatos:
           é.pertencente.a: "BR_Req_de_Luz"
           ids.seção.especificação: "especificação"
@@ -47270,7 +47270,7 @@ Ontologia:
 
     - Indivíduo:
         nome: BR_Req_de_IncComb
-        classe: BIMBR.Especificação.Incêndio
+        classe: BIMBR.Incêndio
         Fatos:
           é.pertencente.a: "Req_Nacional"
           ids.descrição: "Conteiner de especificação de Combate a incêndio do projeto. Em Fase de desenvolvimento."
@@ -47283,7 +47283,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ICB_001
-        classe: BIMBR.Requisito.P.Incêndio.Combate
+        classe: BIMBR.P.Incêndio.Combate
         Fatos:
           é.pertencente.a: "BR_Req_de_IncComb"
           ids.seção.especificação: "especificação"
@@ -47303,7 +47303,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ICB_002
-        classe: BIMBR.Requisito.P.Incêndio.Combate
+        classe: BIMBR.P.Incêndio.Combate
         Fatos:
           é.pertencente.a: "BR_Req_de_IncComb"
           ids.seção.especificação: "especificação"
@@ -47323,7 +47323,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ICB_003
-        classe: BIMBR.Requisito.P.Incêndio.Combate
+        classe: BIMBR.P.Incêndio.Combate
         Fatos:
           é.pertencente.a: "BR_Req_de_IncComb"
           ids.seção.especificação: "especificação"
@@ -47343,7 +47343,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ICB_004
-        classe: BIMBR.Requisito.P.Incêndio.Combate
+        classe: BIMBR.P.Incêndio.Combate
         Fatos:
           é.pertencente.a: "BR_Req_de_IncComb"
           ids.seção.especificação: "especificação"
@@ -47363,7 +47363,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ICB_005
-        classe: BIMBR.Requisito.P.Incêndio.Combate
+        classe: BIMBR.P.Incêndio.Combate
         Fatos:
           é.pertencente.a: "BR_Req_de_IncComb"
           ids.seção.especificação: "especificação"
@@ -47383,7 +47383,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ICB_006
-        classe: BIMBR.Requisito.P.Incêndio.Combate
+        classe: BIMBR.P.Incêndio.Combate
         Fatos:
           é.pertencente.a: "BR_Req_de_IncComb"
           ids.seção.especificação: "especificação"
@@ -47403,7 +47403,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ICB_007
-        classe: BIMBR.Requisito.P.Incêndio.Combate
+        classe: BIMBR.P.Incêndio.Combate
         Fatos:
           é.pertencente.a: "BR_Req_de_IncComb"
           ids.seção.especificação: "especificação"
@@ -47423,7 +47423,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ICB_008
-        classe: BIMBR.Requisito.P.Incêndio.Combate
+        classe: BIMBR.P.Incêndio.Combate
         Fatos:
           é.pertencente.a: "BR_Req_de_IncComb"
           ids.seção.especificação: "especificação"
@@ -47443,7 +47443,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ICB_009
-        classe: BIMBR.Requisito.P.Incêndio.Combate
+        classe: BIMBR.P.Incêndio.Combate
         Fatos:
           é.pertencente.a: "BR_Req_de_IncComb"
           ids.seção.especificação: "especificação"
@@ -47462,7 +47462,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ICB_010
-        classe: BIMBR.Requisito.P.Incêndio.Combate
+        classe: BIMBR.P.Incêndio.Combate
         Fatos:
           é.pertencente.a: "BR_Req_de_IncComb"
           ids.seção.especificação: "especificação"
@@ -47482,7 +47482,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ICB_011
-        classe: BIMBR.Requisito.P.Incêndio.Combate
+        classe: BIMBR.P.Incêndio.Combate
         Fatos:
           é.pertencente.a: "BR_Req_de_IncComb"
           ids.seção.especificação: "especificação"
@@ -47502,7 +47502,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ICB_012
-        classe: BIMBR.Requisito.P.Incêndio.Combate
+        classe: BIMBR.P.Incêndio.Combate
         Fatos:
           é.pertencente.a: "BR_Req_de_IncComb"
           ids.seção.especificação: "especificação"
@@ -47521,7 +47521,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ICB_013
-        classe: BIMBR.Requisito.P.Incêndio.Combate
+        classe: BIMBR.P.Incêndio.Combate
         Fatos:
           é.pertencente.a: "BR_Req_de_IncComb"
           ids.seção.especificação: "especificação"
@@ -47541,7 +47541,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ICB_014
-        classe: BIMBR.Requisito.P.Incêndio.Combate
+        classe: BIMBR.P.Incêndio.Combate
         Fatos:
           é.pertencente.a: "BR_Req_de_IncComb"
           ids.seção.especificação: "especificação"
@@ -47560,7 +47560,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ICB_015
-        classe: BIMBR.Requisito.P.Incêndio.Combate
+        classe: BIMBR.P.Incêndio.Combate
         Fatos:
           é.pertencente.a: "BR_Req_de_IncComb"
           ids.seção.especificação: "especificação"
@@ -47580,7 +47580,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ICB_016
-        classe: BIMBR.Requisito.P.Incêndio.Combate
+        classe: BIMBR.P.Incêndio.Combate
         Fatos:
           é.pertencente.a: "BR_Req_de_IncComb"
           ids.seção.especificação: "especificação"
@@ -47600,7 +47600,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ICB_017
-        classe: BIMBR.Requisito.P.Incêndio.Combate
+        classe: BIMBR.P.Incêndio.Combate
         Fatos:
           é.pertencente.a: "BR_Req_de_IncComb"
           ids.seção.especificação: "especificação"
@@ -47619,7 +47619,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ICB_018
-        classe: BIMBR.Requisito.P.Incêndio.Combate
+        classe: BIMBR.P.Incêndio.Combate
         Fatos:
           é.pertencente.a: "BR_Req_de_IncComb"
           ids.seção.especificação: "especificação"
@@ -47639,7 +47639,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ICB_019
-        classe: BIMBR.Requisito.P.Incêndio.Combate
+        classe: BIMBR.P.Incêndio.Combate
         Fatos:
           é.pertencente.a: "BR_Req_de_IncComb"
           ids.seção.especificação: "especificação"
@@ -47659,7 +47659,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ICB_020
-        classe: BIMBR.Requisito.P.Incêndio.Combate
+        classe: BIMBR.P.Incêndio.Combate
         Fatos:
           é.pertencente.a: "BR_Req_de_IncComb"
           ids.seção.especificação: "especificação"
@@ -47678,7 +47678,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ICB_021
-        classe: BIMBR.Requisito.P.Incêndio.Combate
+        classe: BIMBR.P.Incêndio.Combate
         Fatos:
           é.pertencente.a: "BR_Req_de_IncComb"
           ids.seção.especificação: "especificação"
@@ -47698,7 +47698,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ICB_022
-        classe: BIMBR.Requisito.P.Incêndio.Combate
+        classe: BIMBR.P.Incêndio.Combate
         Fatos:
           é.pertencente.a: "BR_Req_de_IncComb"
           ids.seção.especificação: "especificação"
@@ -47718,7 +47718,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ICB_023
-        classe: BIMBR.Requisito.P.Incêndio.Combate
+        classe: BIMBR.P.Incêndio.Combate
         Fatos:
           é.pertencente.a: "BR_Req_de_IncComb"
           ids.seção.especificação: "especificação"
@@ -47737,7 +47737,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ICB_024
-        classe: BIMBR.Requisito.P.Incêndio.Combate
+        classe: BIMBR.P.Incêndio.Combate
         Fatos:
           é.pertencente.a: "BR_Req_de_IncComb"
           ids.seção.especificação: "especificação"
@@ -47757,7 +47757,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ICB_025
-        classe: BIMBR.Requisito.P.Incêndio.Combate
+        classe: BIMBR.P.Incêndio.Combate
         Fatos:
           é.pertencente.a: "BR_Req_de_IncComb"
           ids.seção.especificação: "especificação"
@@ -47777,7 +47777,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ICB_026
-        classe: BIMBR.Requisito.P.Incêndio.Combate
+        classe: BIMBR.P.Incêndio.Combate
         Fatos:
           é.pertencente.a: "BR_Req_de_IncComb"
           ids.seção.especificação: "especificação"
@@ -47796,7 +47796,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ICB_027
-        classe: BIMBR.Requisito.P.Incêndio.Combate
+        classe: BIMBR.P.Incêndio.Combate
         Fatos:
           é.pertencente.a: "BR_Req_de_IncComb"
           ids.seção.especificação: "especificação"
@@ -47816,7 +47816,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ICB_028
-        classe: BIMBR.Requisito.P.Incêndio.Combate
+        classe: BIMBR.P.Incêndio.Combate
         Fatos:
           é.pertencente.a: "BR_Req_de_IncComb"
           ids.seção.especificação: "especificação"
@@ -47836,7 +47836,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ICB_029
-        classe: BIMBR.Requisito.P.Incêndio.Combate
+        classe: BIMBR.P.Incêndio.Combate
         Fatos:
           é.pertencente.a: "BR_Req_de_IncComb"
           ids.seção.especificação: "especificação"
@@ -47856,7 +47856,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ICB_030
-        classe: BIMBR.Requisito.P.Incêndio.Combate
+        classe: BIMBR.P.Incêndio.Combate
         Fatos:
           é.pertencente.a: "BR_Req_de_IncComb"
           ids.seção.especificação: "especificação"
@@ -47876,7 +47876,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ICB_031
-        classe: BIMBR.Requisito.P.Incêndio.Combate
+        classe: BIMBR.P.Incêndio.Combate
         Fatos:
           é.pertencente.a: "BR_Req_de_IncComb"
           ids.seção.especificação: "especificação"
@@ -47896,7 +47896,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ICB_032
-        classe: BIMBR.Requisito.P.Incêndio.Combate
+        classe: BIMBR.P.Incêndio.Combate
         Fatos:
           é.pertencente.a: "BR_Req_de_IncComb"
           ids.seção.especificação: "especificação"
@@ -47916,7 +47916,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ICB_033
-        classe: BIMBR.Requisito.P.Incêndio.Combate
+        classe: BIMBR.P.Incêndio.Combate
         Fatos:
           é.pertencente.a: "BR_Req_de_IncComb"
           ids.seção.especificação: "especificação"
@@ -47936,7 +47936,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ICB_034
-        classe: BIMBR.Requisito.P.Incêndio.Combate
+        classe: BIMBR.P.Incêndio.Combate
         Fatos:
           é.pertencente.a: "BR_Req_de_IncComb"
           ids.seção.especificação: "especificação"
@@ -47956,7 +47956,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ICB_035
-        classe: BIMBR.Requisito.P.Incêndio.Combate
+        classe: BIMBR.P.Incêndio.Combate
         Fatos:
           é.pertencente.a: "BR_Req_de_IncComb"
           ids.seção.especificação: "especificação"
@@ -47976,7 +47976,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ICB_036
-        classe: BIMBR.Requisito.P.Incêndio.Combate
+        classe: BIMBR.P.Incêndio.Combate
         Fatos:
           é.pertencente.a: "BR_Req_de_IncComb"
           ids.seção.especificação: "especificação"
@@ -47996,7 +47996,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ICB_037
-        classe: BIMBR.Requisito.P.Incêndio.Combate
+        classe: BIMBR.P.Incêndio.Combate
         Fatos:
           é.pertencente.a: "BR_Req_de_IncComb"
           ids.seção.especificação: "especificação"
@@ -48016,7 +48016,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ICB_038
-        classe: BIMBR.Requisito.P.Incêndio.Combate
+        classe: BIMBR.P.Incêndio.Combate
         Fatos:
           é.pertencente.a: "BR_Req_de_IncComb"
           ids.seção.especificação: "especificação"
@@ -48036,7 +48036,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ICB_039
-        classe: BIMBR.Requisito.P.Incêndio.Combate
+        classe: BIMBR.P.Incêndio.Combate
         Fatos:
           é.pertencente.a: "BR_Req_de_IncComb"
           ids.seção.especificação: "especificação"
@@ -48056,7 +48056,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ICB_040
-        classe: BIMBR.Requisito.P.Incêndio.Combate
+        classe: BIMBR.P.Incêndio.Combate
         Fatos:
           é.pertencente.a: "BR_Req_de_IncComb"
           ids.seção.especificação: "especificação"
@@ -48076,7 +48076,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ICB_041
-        classe: BIMBR.Requisito.P.Incêndio.Combate
+        classe: BIMBR.P.Incêndio.Combate
         Fatos:
           é.pertencente.a: "BR_Req_de_IncComb"
           ids.seção.especificação: "especificação"
@@ -48096,7 +48096,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ICB_042
-        classe: BIMBR.Requisito.P.Incêndio.Combate
+        classe: BIMBR.P.Incêndio.Combate
         Fatos:
           é.pertencente.a: "BR_Req_de_IncComb"
           ids.seção.especificação: "especificação"
@@ -48115,7 +48115,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ICB_043
-        classe: BIMBR.Requisito.P.Incêndio.Combate
+        classe: BIMBR.P.Incêndio.Combate
         Fatos:
           é.pertencente.a: "BR_Req_de_IncComb"
           ids.seção.especificação: "especificação"
@@ -48134,7 +48134,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ICB_044
-        classe: BIMBR.Requisito.P.Incêndio.Combate
+        classe: BIMBR.P.Incêndio.Combate
         Fatos:
           é.pertencente.a: "BR_Req_de_IncComb"
           ids.seção.especificação: "especificação"
@@ -48153,7 +48153,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ICB_045
-        classe: BIMBR.Requisito.P.Incêndio.Combate
+        classe: BIMBR.P.Incêndio.Combate
         Fatos:
           é.pertencente.a: "BR_Req_de_IncComb"
           ids.seção.especificação: "especificação"
@@ -48172,7 +48172,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ICB_046
-        classe: BIMBR.Requisito.P.Incêndio.Combate
+        classe: BIMBR.P.Incêndio.Combate
         Fatos:
           é.pertencente.a: "BR_Req_de_IncComb"
           ids.seção.especificação: "especificação"
@@ -48191,7 +48191,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ICB_047
-        classe: BIMBR.Requisito.P.Incêndio.Combate
+        classe: BIMBR.P.Incêndio.Combate
         Fatos:
           é.pertencente.a: "BR_Req_de_IncComb"
           ids.seção.especificação: "especificação"
@@ -48210,7 +48210,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ICB_048
-        classe: BIMBR.Requisito.P.Incêndio.Combate
+        classe: BIMBR.P.Incêndio.Combate
         Fatos:
           é.pertencente.a: "BR_Req_de_IncComb"
           ids.seção.especificação: "especificação"
@@ -48229,7 +48229,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ICB_049
-        classe: BIMBR.Requisito.P.Incêndio.Combate
+        classe: BIMBR.P.Incêndio.Combate
         Fatos:
           é.pertencente.a: "BR_Req_de_IncComb"
           ids.seção.especificação: "especificação"
@@ -48248,7 +48248,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ICB_050
-        classe: BIMBR.Requisito.P.Incêndio.Combate
+        classe: BIMBR.P.Incêndio.Combate
         Fatos:
           é.pertencente.a: "BR_Req_de_IncComb"
           ids.seção.especificação: "especificação"
@@ -48267,7 +48267,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ICB_051
-        classe: BIMBR.Requisito.P.Incêndio.Combate
+        classe: BIMBR.P.Incêndio.Combate
         Fatos:
           é.pertencente.a: "BR_Req_de_IncComb"
           ids.seção.especificação: "especificação"
@@ -48286,7 +48286,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ICB_052
-        classe: BIMBR.Requisito.P.Incêndio.Combate
+        classe: BIMBR.P.Incêndio.Combate
         Fatos:
           é.pertencente.a: "BR_Req_de_IncComb"
           ids.seção.especificação: "especificação"
@@ -48305,7 +48305,7 @@ Ontologia:
 
     - Indivíduo:
         nome: BR_Req_de_IncDet
-        classe: BIMBR.Especificação.Incêndio
+        classe: BIMBR.Incêndio
         Fatos:
           é.pertencente.a: "Req_Nacional"
           ids.descrição: "Conteiner de especificação de Detetores de Incêndio do projeto. Em Fase de desenvolvimento."
@@ -48318,7 +48318,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_IDT_001
-        classe: BIMBR.Requisito.P.Incêndio.Detector
+        classe: BIMBR.P.Incêndio.Detector
         Fatos:
           é.pertencente.a: "BR_Req_de_IncDet"
           ids.seção.especificação: "especificação"
@@ -48338,7 +48338,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_IDT_002
-        classe: BIMBR.Requisito.P.Incêndio.Detector
+        classe: BIMBR.P.Incêndio.Detector
         Fatos:
           é.pertencente.a: "BR_Req_de_IncDet"
           ids.seção.especificação: "especificação"
@@ -48358,7 +48358,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_IDT_003
-        classe: BIMBR.Requisito.P.Incêndio.Detector
+        classe: BIMBR.P.Incêndio.Detector
         Fatos:
           é.pertencente.a: "BR_Req_de_IncDet"
           ids.seção.especificação: "especificação"
@@ -48378,7 +48378,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_IDT_004
-        classe: BIMBR.Requisito.P.Incêndio.Detector
+        classe: BIMBR.P.Incêndio.Detector
         Fatos:
           é.pertencente.a: "BR_Req_de_IncDet"
           ids.seção.especificação: "especificação"
@@ -48398,7 +48398,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_IDT_005
-        classe: BIMBR.Requisito.P.Incêndio.Detector
+        classe: BIMBR.P.Incêndio.Detector
         Fatos:
           é.pertencente.a: "BR_Req_de_IncDet"
           ids.seção.especificação: "especificação"
@@ -48418,7 +48418,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_IDT_006
-        classe: BIMBR.Requisito.P.Incêndio.Detector
+        classe: BIMBR.P.Incêndio.Detector
         Fatos:
           é.pertencente.a: "BR_Req_de_IncDet"
           ids.seção.especificação: "especificação"
@@ -48438,7 +48438,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_IDT_007
-        classe: BIMBR.Requisito.P.Incêndio.Detector
+        classe: BIMBR.P.Incêndio.Detector
         Fatos:
           é.pertencente.a: "BR_Req_de_IncDet"
           ids.seção.especificação: "especificação"
@@ -48458,7 +48458,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_IDT_008
-        classe: BIMBR.Requisito.P.Incêndio.Detector
+        classe: BIMBR.P.Incêndio.Detector
         Fatos:
           é.pertencente.a: "BR_Req_de_IncDet"
           ids.seção.especificação: "especificação"
@@ -48478,7 +48478,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_IDT_009
-        classe: BIMBR.Requisito.P.Incêndio.Detector
+        classe: BIMBR.P.Incêndio.Detector
         Fatos:
           é.pertencente.a: "BR_Req_de_IncDet"
           ids.seção.especificação: "especificação"
@@ -48497,7 +48497,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_IDT_010
-        classe: BIMBR.Requisito.P.Incêndio.Detector
+        classe: BIMBR.P.Incêndio.Detector
         Fatos:
           é.pertencente.a: "BR_Req_de_IncDet"
           ids.seção.especificação: "especificação"
@@ -48517,7 +48517,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_IDT_011
-        classe: BIMBR.Requisito.P.Incêndio.Detector
+        classe: BIMBR.P.Incêndio.Detector
         Fatos:
           é.pertencente.a: "BR_Req_de_IncDet"
           ids.seção.especificação: "especificação"
@@ -48537,7 +48537,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_IDT_012
-        classe: BIMBR.Requisito.P.Incêndio.Detector
+        classe: BIMBR.P.Incêndio.Detector
         Fatos:
           é.pertencente.a: "BR_Req_de_IncDet"
           ids.seção.especificação: "especificação"
@@ -48556,7 +48556,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_IDT_013
-        classe: BIMBR.Requisito.P.Incêndio.Detector
+        classe: BIMBR.P.Incêndio.Detector
         Fatos:
           é.pertencente.a: "BR_Req_de_IncDet"
           ids.seção.especificação: "especificação"
@@ -48576,7 +48576,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_IDT_014
-        classe: BIMBR.Requisito.P.Incêndio.Detector
+        classe: BIMBR.P.Incêndio.Detector
         Fatos:
           é.pertencente.a: "BR_Req_de_IncDet"
           ids.seção.especificação: "especificação"
@@ -48595,7 +48595,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_IDT_015
-        classe: BIMBR.Requisito.P.Incêndio.Detector
+        classe: BIMBR.P.Incêndio.Detector
         Fatos:
           é.pertencente.a: "BR_Req_de_IncDet"
           ids.seção.especificação: "especificação"
@@ -48615,7 +48615,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_IDT_016
-        classe: BIMBR.Requisito.P.Incêndio.Detector
+        classe: BIMBR.P.Incêndio.Detector
         Fatos:
           é.pertencente.a: "BR_Req_de_IncDet"
           ids.seção.especificação: "especificação"
@@ -48635,7 +48635,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_IDT_017
-        classe: BIMBR.Requisito.P.Incêndio.Detector
+        classe: BIMBR.P.Incêndio.Detector
         Fatos:
           é.pertencente.a: "BR_Req_de_IncDet"
           ids.seção.especificação: "especificação"
@@ -48654,7 +48654,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_IDT_018
-        classe: BIMBR.Requisito.P.Incêndio.Detector
+        classe: BIMBR.P.Incêndio.Detector
         Fatos:
           é.pertencente.a: "BR_Req_de_IncDet"
           ids.seção.especificação: "especificação"
@@ -48674,7 +48674,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_IDT_019
-        classe: BIMBR.Requisito.P.Incêndio.Detector
+        classe: BIMBR.P.Incêndio.Detector
         Fatos:
           é.pertencente.a: "BR_Req_de_IncDet"
           ids.seção.especificação: "especificação"
@@ -48694,7 +48694,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_IDT_020
-        classe: BIMBR.Requisito.P.Incêndio.Detector
+        classe: BIMBR.P.Incêndio.Detector
         Fatos:
           é.pertencente.a: "BR_Req_de_IncDet"
           ids.seção.especificação: "especificação"
@@ -48713,7 +48713,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_IDT_021
-        classe: BIMBR.Requisito.P.Incêndio.Detector
+        classe: BIMBR.P.Incêndio.Detector
         Fatos:
           é.pertencente.a: "BR_Req_de_IncDet"
           ids.seção.especificação: "especificação"
@@ -48733,7 +48733,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_IDT_022
-        classe: BIMBR.Requisito.P.Incêndio.Detector
+        classe: BIMBR.P.Incêndio.Detector
         Fatos:
           é.pertencente.a: "BR_Req_de_IncDet"
           ids.seção.especificação: "especificação"
@@ -48753,7 +48753,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_IDT_023
-        classe: BIMBR.Requisito.P.Incêndio.Detector
+        classe: BIMBR.P.Incêndio.Detector
         Fatos:
           é.pertencente.a: "BR_Req_de_IncDet"
           ids.seção.especificação: "especificação"
@@ -48772,7 +48772,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_IDT_024
-        classe: BIMBR.Requisito.P.Incêndio.Detector
+        classe: BIMBR.P.Incêndio.Detector
         Fatos:
           é.pertencente.a: "BR_Req_de_IncDet"
           ids.seção.especificação: "especificação"
@@ -48792,7 +48792,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_IDT_025
-        classe: BIMBR.Requisito.P.Incêndio.Detector
+        classe: BIMBR.P.Incêndio.Detector
         Fatos:
           é.pertencente.a: "BR_Req_de_IncDet"
           ids.seção.especificação: "especificação"
@@ -48812,7 +48812,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_IDT_026
-        classe: BIMBR.Requisito.P.Incêndio.Detector
+        classe: BIMBR.P.Incêndio.Detector
         Fatos:
           é.pertencente.a: "BR_Req_de_IncDet"
           ids.seção.especificação: "especificação"
@@ -48831,7 +48831,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_IDT_027
-        classe: BIMBR.Requisito.P.Incêndio.Detector
+        classe: BIMBR.P.Incêndio.Detector
         Fatos:
           é.pertencente.a: "BR_Req_de_IncDet"
           ids.seção.especificação: "especificação"
@@ -48851,7 +48851,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_IDT_028
-        classe: BIMBR.Requisito.P.Incêndio.Detector
+        classe: BIMBR.P.Incêndio.Detector
         Fatos:
           é.pertencente.a: "BR_Req_de_IncDet"
           ids.seção.especificação: "especificação"
@@ -48871,7 +48871,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_IDT_029
-        classe: BIMBR.Requisito.P.Incêndio.Detector
+        classe: BIMBR.P.Incêndio.Detector
         Fatos:
           é.pertencente.a: "BR_Req_de_IncDet"
           ids.seção.especificação: "especificação"
@@ -48891,7 +48891,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_IDT_030
-        classe: BIMBR.Requisito.P.Incêndio.Detector
+        classe: BIMBR.P.Incêndio.Detector
         Fatos:
           é.pertencente.a: "BR_Req_de_IncDet"
           ids.seção.especificação: "especificação"
@@ -48911,7 +48911,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_IDT_031
-        classe: BIMBR.Requisito.P.Incêndio.Detector
+        classe: BIMBR.P.Incêndio.Detector
         Fatos:
           é.pertencente.a: "BR_Req_de_IncDet"
           ids.seção.especificação: "especificação"
@@ -48931,7 +48931,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_IDT_032
-        classe: BIMBR.Requisito.P.Incêndio.Detector
+        classe: BIMBR.P.Incêndio.Detector
         Fatos:
           é.pertencente.a: "BR_Req_de_IncDet"
           ids.seção.especificação: "especificação"
@@ -48951,7 +48951,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_IDT_033
-        classe: BIMBR.Requisito.P.Incêndio.Detector
+        classe: BIMBR.P.Incêndio.Detector
         Fatos:
           é.pertencente.a: "BR_Req_de_IncDet"
           ids.seção.especificação: "especificação"
@@ -48971,7 +48971,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_IDT_034
-        classe: BIMBR.Requisito.P.Incêndio.Detector
+        classe: BIMBR.P.Incêndio.Detector
         Fatos:
           é.pertencente.a: "BR_Req_de_IncDet"
           ids.seção.especificação: "especificação"
@@ -48991,7 +48991,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_IDT_035
-        classe: BIMBR.Requisito.P.Incêndio.Detector
+        classe: BIMBR.P.Incêndio.Detector
         Fatos:
           é.pertencente.a: "BR_Req_de_IncDet"
           ids.seção.especificação: "especificação"
@@ -49011,7 +49011,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_IDT_036
-        classe: BIMBR.Requisito.P.Incêndio.Detector
+        classe: BIMBR.P.Incêndio.Detector
         Fatos:
           é.pertencente.a: "BR_Req_de_IncDet"
           ids.seção.especificação: "especificação"
@@ -49031,7 +49031,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_IDT_037
-        classe: BIMBR.Requisito.P.Incêndio.Detector
+        classe: BIMBR.P.Incêndio.Detector
         Fatos:
           é.pertencente.a: "BR_Req_de_IncDet"
           ids.seção.especificação: "especificação"
@@ -49051,7 +49051,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_IDT_038
-        classe: BIMBR.Requisito.P.Incêndio.Detector
+        classe: BIMBR.P.Incêndio.Detector
         Fatos:
           é.pertencente.a: "BR_Req_de_IncDet"
           ids.seção.especificação: "especificação"
@@ -49071,7 +49071,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_IDT_039
-        classe: BIMBR.Requisito.P.Incêndio.Detector
+        classe: BIMBR.P.Incêndio.Detector
         Fatos:
           é.pertencente.a: "BR_Req_de_IncDet"
           ids.seção.especificação: "especificação"
@@ -49091,7 +49091,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_IDT_040
-        classe: BIMBR.Requisito.P.Incêndio.Detector
+        classe: BIMBR.P.Incêndio.Detector
         Fatos:
           é.pertencente.a: "BR_Req_de_IncDet"
           ids.seção.especificação: "especificação"
@@ -49111,7 +49111,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_IDT_041
-        classe: BIMBR.Requisito.P.Incêndio.Detector
+        classe: BIMBR.P.Incêndio.Detector
         Fatos:
           é.pertencente.a: "BR_Req_de_IncDet"
           ids.seção.especificação: "especificação"
@@ -49131,7 +49131,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_IDT_042
-        classe: BIMBR.Requisito.P.Incêndio.Detector
+        classe: BIMBR.P.Incêndio.Detector
         Fatos:
           é.pertencente.a: "BR_Req_de_IncDet"
           ids.seção.especificação: "especificação"
@@ -49150,7 +49150,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_IDT_043
-        classe: BIMBR.Requisito.P.Incêndio.Detector
+        classe: BIMBR.P.Incêndio.Detector
         Fatos:
           é.pertencente.a: "BR_Req_de_IncDet"
           ids.seção.especificação: "especificação"
@@ -49169,7 +49169,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_IDT_044
-        classe: BIMBR.Requisito.P.Incêndio.Detector
+        classe: BIMBR.P.Incêndio.Detector
         Fatos:
           é.pertencente.a: "BR_Req_de_IncDet"
           ids.seção.especificação: "especificação"
@@ -49188,7 +49188,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_IDT_045
-        classe: BIMBR.Requisito.P.Incêndio.Detector
+        classe: BIMBR.P.Incêndio.Detector
         Fatos:
           é.pertencente.a: "BR_Req_de_IncDet"
           ids.seção.especificação: "especificação"
@@ -49207,7 +49207,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_IDT_046
-        classe: BIMBR.Requisito.P.Incêndio.Detector
+        classe: BIMBR.P.Incêndio.Detector
         Fatos:
           é.pertencente.a: "BR_Req_de_IncDet"
           ids.seção.especificação: "especificação"
@@ -49226,7 +49226,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_IDT_047
-        classe: BIMBR.Requisito.P.Incêndio.Detector
+        classe: BIMBR.P.Incêndio.Detector
         Fatos:
           é.pertencente.a: "BR_Req_de_IncDet"
           ids.seção.especificação: "especificação"
@@ -49245,7 +49245,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_IDT_048
-        classe: BIMBR.Requisito.P.Incêndio.Detector
+        classe: BIMBR.P.Incêndio.Detector
         Fatos:
           é.pertencente.a: "BR_Req_de_IncDet"
           ids.seção.especificação: "especificação"
@@ -49264,7 +49264,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_IDT_049
-        classe: BIMBR.Requisito.P.Incêndio.Detector
+        classe: BIMBR.P.Incêndio.Detector
         Fatos:
           é.pertencente.a: "BR_Req_de_IncDet"
           ids.seção.especificação: "especificação"
@@ -49283,7 +49283,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_IDT_050
-        classe: BIMBR.Requisito.P.Incêndio.Detector
+        classe: BIMBR.P.Incêndio.Detector
         Fatos:
           é.pertencente.a: "BR_Req_de_IncDet"
           ids.seção.especificação: "especificação"
@@ -49302,7 +49302,7 @@ Ontologia:
 
     - Indivíduo:
         nome: BR_Req_de_SPDA
-        classe: BIMBR.Especificação.Proteção.Atmosfêrica
+        classe: BIMBR.Prot.Atmosférica
         Fatos:
           é.pertencente.a: "Req_Nacional"
           ids.descrição: "Conteiner de especificação de Proteção de descargas atmosféricas do projeto. Em Fase de desenvolvimento."
@@ -49315,7 +49315,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ATE_001
-        classe: BIMBR.Requisito.P.SPDA
+        classe: BIMBR.P.SPDA
         Fatos:
           é.pertencente.a: "BR_Req_de_SPDA"
           ids.seção.especificação: "especificação"
@@ -49335,7 +49335,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ATE_002
-        classe: BIMBR.Requisito.P.SPDA
+        classe: BIMBR.P.SPDA
         Fatos:
           é.pertencente.a: "BR_Req_de_SPDA"
           ids.seção.especificação: "especificação"
@@ -49355,7 +49355,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ATE_003
-        classe: BIMBR.Requisito.P.SPDA
+        classe: BIMBR.P.SPDA
         Fatos:
           é.pertencente.a: "BR_Req_de_SPDA"
           ids.seção.especificação: "especificação"
@@ -49375,7 +49375,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ATE_004
-        classe: BIMBR.Requisito.P.SPDA
+        classe: BIMBR.P.SPDA
         Fatos:
           é.pertencente.a: "BR_Req_de_SPDA"
           ids.seção.especificação: "especificação"
@@ -49395,7 +49395,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ATE_005
-        classe: BIMBR.Requisito.P.SPDA
+        classe: BIMBR.P.SPDA
         Fatos:
           é.pertencente.a: "BR_Req_de_SPDA"
           ids.seção.especificação: "especificação"
@@ -49415,7 +49415,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ATE_006
-        classe: BIMBR.Requisito.P.SPDA
+        classe: BIMBR.P.SPDA
         Fatos:
           é.pertencente.a: "BR_Req_de_SPDA"
           ids.seção.especificação: "especificação"
@@ -49435,7 +49435,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ATE_007
-        classe: BIMBR.Requisito.P.SPDA
+        classe: BIMBR.P.SPDA
         Fatos:
           é.pertencente.a: "BR_Req_de_SPDA"
           ids.seção.especificação: "especificação"
@@ -49455,7 +49455,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ATE_008
-        classe: BIMBR.Requisito.P.SPDA
+        classe: BIMBR.P.SPDA
         Fatos:
           é.pertencente.a: "BR_Req_de_SPDA"
           ids.seção.especificação: "especificação"
@@ -49475,7 +49475,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ATE_009
-        classe: BIMBR.Requisito.P.SPDA
+        classe: BIMBR.P.SPDA
         Fatos:
           é.pertencente.a: "BR_Req_de_SPDA"
           ids.seção.especificação: "especificação"
@@ -49494,7 +49494,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ATE_010
-        classe: BIMBR.Requisito.P.SPDA
+        classe: BIMBR.P.SPDA
         Fatos:
           é.pertencente.a: "BR_Req_de_SPDA"
           ids.seção.especificação: "especificação"
@@ -49514,7 +49514,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ATE_011
-        classe: BIMBR.Requisito.P.SPDA
+        classe: BIMBR.P.SPDA
         Fatos:
           é.pertencente.a: "BR_Req_de_SPDA"
           ids.seção.especificação: "especificação"
@@ -49534,7 +49534,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ATE_012
-        classe: BIMBR.Requisito.P.SPDA
+        classe: BIMBR.P.SPDA
         Fatos:
           é.pertencente.a: "BR_Req_de_SPDA"
           ids.seção.especificação: "especificação"
@@ -49553,7 +49553,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ATE_013
-        classe: BIMBR.Requisito.P.SPDA
+        classe: BIMBR.P.SPDA
         Fatos:
           é.pertencente.a: "BR_Req_de_SPDA"
           ids.seção.especificação: "especificação"
@@ -49573,7 +49573,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ATE_014
-        classe: BIMBR.Requisito.P.SPDA
+        classe: BIMBR.P.SPDA
         Fatos:
           é.pertencente.a: "BR_Req_de_SPDA"
           ids.seção.especificação: "especificação"
@@ -49592,7 +49592,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ATE_015
-        classe: BIMBR.Requisito.P.SPDA
+        classe: BIMBR.P.SPDA
         Fatos:
           é.pertencente.a: "BR_Req_de_SPDA"
           ids.seção.especificação: "especificação"
@@ -49612,7 +49612,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ATE_016
-        classe: BIMBR.Requisito.P.SPDA
+        classe: BIMBR.P.SPDA
         Fatos:
           é.pertencente.a: "BR_Req_de_SPDA"
           ids.seção.especificação: "especificação"
@@ -49632,7 +49632,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ATE_017
-        classe: BIMBR.Requisito.P.SPDA
+        classe: BIMBR.P.SPDA
         Fatos:
           é.pertencente.a: "BR_Req_de_SPDA"
           ids.seção.especificação: "especificação"
@@ -49651,7 +49651,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ATE_018
-        classe: BIMBR.Requisito.P.SPDA
+        classe: BIMBR.P.SPDA
         Fatos:
           é.pertencente.a: "BR_Req_de_SPDA"
           ids.seção.especificação: "especificação"
@@ -49671,7 +49671,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ATE_019
-        classe: BIMBR.Requisito.P.SPDA
+        classe: BIMBR.P.SPDA
         Fatos:
           é.pertencente.a: "BR_Req_de_SPDA"
           ids.seção.especificação: "especificação"
@@ -49691,7 +49691,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ATE_020
-        classe: BIMBR.Requisito.P.SPDA
+        classe: BIMBR.P.SPDA
         Fatos:
           é.pertencente.a: "BR_Req_de_SPDA"
           ids.seção.especificação: "especificação"
@@ -49710,7 +49710,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ATE_021
-        classe: BIMBR.Requisito.P.SPDA
+        classe: BIMBR.P.SPDA
         Fatos:
           é.pertencente.a: "BR_Req_de_SPDA"
           ids.seção.especificação: "especificação"
@@ -49730,7 +49730,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ATE_022
-        classe: BIMBR.Requisito.P.SPDA
+        classe: BIMBR.P.SPDA
         Fatos:
           é.pertencente.a: "BR_Req_de_SPDA"
           ids.seção.especificação: "especificação"
@@ -49750,7 +49750,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ATE_023
-        classe: BIMBR.Requisito.P.SPDA
+        classe: BIMBR.P.SPDA
         Fatos:
           é.pertencente.a: "BR_Req_de_SPDA"
           ids.seção.especificação: "especificação"
@@ -49769,7 +49769,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ATE_024
-        classe: BIMBR.Requisito.P.SPDA
+        classe: BIMBR.P.SPDA
         Fatos:
           é.pertencente.a: "BR_Req_de_SPDA"
           ids.seção.especificação: "especificação"
@@ -49789,7 +49789,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ATE_025
-        classe: BIMBR.Requisito.P.SPDA
+        classe: BIMBR.P.SPDA
         Fatos:
           é.pertencente.a: "BR_Req_de_SPDA"
           ids.seção.especificação: "especificação"
@@ -49809,7 +49809,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ATE_026
-        classe: BIMBR.Requisito.P.SPDA
+        classe: BIMBR.P.SPDA
         Fatos:
           é.pertencente.a: "BR_Req_de_SPDA"
           ids.seção.especificação: "especificação"
@@ -49828,7 +49828,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ATE_027
-        classe: BIMBR.Requisito.P.SPDA
+        classe: BIMBR.P.SPDA
         Fatos:
           é.pertencente.a: "BR_Req_de_SPDA"
           ids.seção.especificação: "especificação"
@@ -49848,7 +49848,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ATE_028
-        classe: BIMBR.Requisito.P.SPDA
+        classe: BIMBR.P.SPDA
         Fatos:
           é.pertencente.a: "BR_Req_de_SPDA"
           ids.seção.especificação: "especificação"
@@ -49868,7 +49868,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ATE_029
-        classe: BIMBR.Requisito.P.SPDA
+        classe: BIMBR.P.SPDA
         Fatos:
           é.pertencente.a: "BR_Req_de_SPDA"
           ids.seção.especificação: "especificação"
@@ -49888,7 +49888,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ATE_030
-        classe: BIMBR.Requisito.P.SPDA
+        classe: BIMBR.P.SPDA
         Fatos:
           é.pertencente.a: "BR_Req_de_SPDA"
           ids.seção.especificação: "especificação"
@@ -49908,7 +49908,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ATE_031
-        classe: BIMBR.Requisito.P.SPDA
+        classe: BIMBR.P.SPDA
         Fatos:
           é.pertencente.a: "BR_Req_de_SPDA"
           ids.seção.especificação: "especificação"
@@ -49928,7 +49928,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ATE_032
-        classe: BIMBR.Requisito.P.SPDA
+        classe: BIMBR.P.SPDA
         Fatos:
           é.pertencente.a: "BR_Req_de_SPDA"
           ids.seção.especificação: "especificação"
@@ -49948,7 +49948,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ATE_033
-        classe: BIMBR.Requisito.P.SPDA
+        classe: BIMBR.P.SPDA
         Fatos:
           é.pertencente.a: "BR_Req_de_SPDA"
           ids.seção.especificação: "especificação"
@@ -49968,7 +49968,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ATE_034
-        classe: BIMBR.Requisito.P.SPDA
+        classe: BIMBR.P.SPDA
         Fatos:
           é.pertencente.a: "BR_Req_de_SPDA"
           ids.seção.especificação: "especificação"
@@ -49988,7 +49988,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ATE_035
-        classe: BIMBR.Requisito.P.SPDA
+        classe: BIMBR.P.SPDA
         Fatos:
           é.pertencente.a: "BR_Req_de_SPDA"
           ids.seção.especificação: "especificação"
@@ -50008,7 +50008,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ATE_036
-        classe: BIMBR.Requisito.P.SPDA
+        classe: BIMBR.P.SPDA
         Fatos:
           é.pertencente.a: "BR_Req_de_SPDA"
           ids.seção.especificação: "especificação"
@@ -50028,7 +50028,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ATE_037
-        classe: BIMBR.Requisito.P.SPDA
+        classe: BIMBR.P.SPDA
         Fatos:
           é.pertencente.a: "BR_Req_de_SPDA"
           ids.seção.especificação: "especificação"
@@ -50048,7 +50048,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ATE_038
-        classe: BIMBR.Requisito.P.SPDA
+        classe: BIMBR.P.SPDA
         Fatos:
           é.pertencente.a: "BR_Req_de_SPDA"
           ids.seção.especificação: "especificação"
@@ -50068,7 +50068,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ATE_039
-        classe: BIMBR.Requisito.P.SPDA
+        classe: BIMBR.P.SPDA
         Fatos:
           é.pertencente.a: "BR_Req_de_SPDA"
           ids.seção.especificação: "especificação"
@@ -50088,7 +50088,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ATE_040
-        classe: BIMBR.Requisito.P.SPDA
+        classe: BIMBR.P.SPDA
         Fatos:
           é.pertencente.a: "BR_Req_de_SPDA"
           ids.seção.especificação: "especificação"
@@ -50108,7 +50108,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ATE_041
-        classe: BIMBR.Requisito.P.SPDA
+        classe: BIMBR.P.SPDA
         Fatos:
           é.pertencente.a: "BR_Req_de_SPDA"
           ids.seção.especificação: "especificação"
@@ -50128,7 +50128,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ATE_042
-        classe: BIMBR.Requisito.P.SPDA
+        classe: BIMBR.P.SPDA
         Fatos:
           é.pertencente.a: "BR_Req_de_SPDA"
           ids.seção.especificação: "especificação"
@@ -50147,7 +50147,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ATE_043
-        classe: BIMBR.Requisito.P.SPDA
+        classe: BIMBR.P.SPDA
         Fatos:
           é.pertencente.a: "BR_Req_de_SPDA"
           ids.seção.especificação: "especificação"
@@ -50166,7 +50166,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ATE_044
-        classe: BIMBR.Requisito.P.SPDA
+        classe: BIMBR.P.SPDA
         Fatos:
           é.pertencente.a: "BR_Req_de_SPDA"
           ids.seção.especificação: "especificação"
@@ -50185,7 +50185,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ATE_045
-        classe: BIMBR.Requisito.P.SPDA
+        classe: BIMBR.P.SPDA
         Fatos:
           é.pertencente.a: "BR_Req_de_SPDA"
           ids.seção.especificação: "especificação"
@@ -50204,7 +50204,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ATE_046
-        classe: BIMBR.Requisito.P.SPDA
+        classe: BIMBR.P.SPDA
         Fatos:
           é.pertencente.a: "BR_Req_de_SPDA"
           ids.seção.especificação: "especificação"
@@ -50223,7 +50223,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ATE_047
-        classe: BIMBR.Requisito.P.SPDA
+        classe: BIMBR.P.SPDA
         Fatos:
           é.pertencente.a: "BR_Req_de_SPDA"
           ids.seção.especificação: "especificação"
@@ -50242,7 +50242,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ATE_048
-        classe: BIMBR.Requisito.P.SPDA
+        classe: BIMBR.P.SPDA
         Fatos:
           é.pertencente.a: "BR_Req_de_SPDA"
           ids.seção.especificação: "especificação"
@@ -50261,7 +50261,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ATE_049
-        classe: BIMBR.Requisito.P.SPDA
+        classe: BIMBR.P.SPDA
         Fatos:
           é.pertencente.a: "BR_Req_de_SPDA"
           ids.seção.especificação: "especificação"
@@ -50280,7 +50280,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ATE_050
-        classe: BIMBR.Requisito.P.SPDA
+        classe: BIMBR.P.SPDA
         Fatos:
           é.pertencente.a: "BR_Req_de_SPDA"
           ids.seção.especificação: "especificação"
