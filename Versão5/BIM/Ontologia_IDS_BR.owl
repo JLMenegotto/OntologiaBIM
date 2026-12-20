@@ -14,7 +14,7 @@ Ontology:  <https://github.com/JLMenegotto/RepoOnto#Geral>
 	Annotations: bim:Info "RaizProp: BIMProp"@pt
 	Annotations: bim:Info "RaizData: BIMData"@pt
 	Annotations: bim:Info "URI: https://github.com/JLMenegotto/RepoOnto#"@pt
-	Annotations: bim:Info "DataHora: 20/12/2026 8:04:20"@pt
+	Annotations: bim:Info "DataHora: 20/12/2026 8:09:21"@pt
 	Annotations: bim:Projeto "Projeto-Cidade: Rio de Janeiro"@pt
 	Annotations: bim:Projeto "Projeto-Endereço: Athos da Silveira Ramos 149"@pt
 	Annotations: bim:Projeto "Projeto-Prédio: Centro de Tecnologia"@pt
@@ -49,7 +49,7 @@ Ontology:  <https://github.com/JLMenegotto/RepoOnto#Geral>
 	Annotations: bim:Fonte "Fonte-ObrasGov: https://www.gov.br/obrasgov/pt-br/assuntos/bim-obras-publicas/anexo-nacional-bim"@pt
 	Annotations: bim:Ontologia "Ontologia-Tema: IDS_BR"@pt
 	Annotations: bim:Ontologia "Ontologia-Autor: Prof. José Luis Menegotto - DEG/POLI/UFRJ"@pt
-	Annotations: bim:Ontologia "Ontologia-DataHora: 20/12/2026 8:04:21"@pt
+	Annotations: bim:Ontologia "Ontologia-DataHora: 20/12/2026 8:09:21"@pt
 	Annotations: bim:Ontologia "Ontologia-Advertência: Ontologia orientativa com definições do catálogo IDS criado pela Estratégia BIM BR fo Governo Federal. (Em desenvolvimento)."@pt
 	Annotations: bim:Ontologia "Ontologia-Aviso: Ontología guía con definiciones del catálogo IDS creado por la Estrategia BIM BR para el Gobierno Federal. (En desarrollo)."@es
 	Annotations: bim:Ontologia "Ontologia-Alert: Guiding ontology with definitions from the IDS catalog created by the BIM BR Strategy for the Federal Government. (In development)."@en
@@ -3527,9 +3527,14 @@ Class: bim:Requer.Incêndio
 	SubClassOf: bim:Requisito.Incêndio
 
 
-Class: bim:Requisito.Alternativo
-	Annotations: bim:Info "Requisito.Alternativo"@pt
-	SubClassOf: bim:Requisitos.Materiais
+Class: bim:Requisitos.Opcionais
+	Annotations: bim:Info "Requisitos.Opcionais"@pt
+	SubClassOf: bim:De.Especificação
+
+
+Class: bim:Requisito.Opcional
+	Annotations: bim:Info "Requisito.Opcional"@pt
+	SubClassOf: bim:Requisitos.Opcionais
 
 
 Class: bim:Requer.Opcional
@@ -3538,11 +3543,11 @@ Class: bim:Requer.Opcional
 	Annotations: bim:Definición "Declara especificaciones de elementos opcionales del proyecto. (ids.cardinalidade.min = '0' ids.cardinalidade.max = 'unbounded')"@es
 	Annotations: bim:Definition "Declare specifications for optional elements used in the project. (ids.cardinalidade.min = '0' ids.cardinalidade.max = 'unbounded')"@en
 	Annotations: bim:Natureza "De Especificação"@pt
-	Annotations: bim:Espécie "Requisitos.Materiais"@pt
+	Annotations: bim:Espécie "Requisitos.Opcionais"@pt
 	Annotations: bim:Tema "Requer Opcional"@pt
 	Annotations: bim:Disciplina "Especificação"@pt
 	Annotations: bim:Chave "Key-IDS-BR-209"
-	SubClassOf: bim:Requisito.Alternativo
+	SubClassOf: bim:Requisito.Opcional
 
 
 Class: bim:Requisitos.Proibidos
@@ -3555,27 +3560,27 @@ Class: bim:Requisito.Proibido
 	SubClassOf: bim:Requisitos.Proibidos
 
 
-Class: bim:Requer.Material.Proibido
-	Annotations: bim:Info "Requer.Material.Proibido"@pt
+Class: bim:Evitar.Material
+	Annotations: bim:Info "Evitar.Material"@pt
 	Annotations: bim:Definição "Declara especificações de elementos que não devem ser utilizados no projeto. (ids.cardinalidade.min = '0' ids.cardinalidade.max = '0')"@pt
 	Annotations: bim:Definición "Declara especificaciones de elementos que no deben ser utilizados em el proyecto. (ids.cardinalidade.min = '0' ids.cardinalidade.max = '0')"@es
 	Annotations: bim:Definition "Declare specifications for elements that should not be used in the project. (ids.cardinalidade.min = '0' ids.cardinalidade.max = '0')"@en
 	Annotations: bim:Natureza "De Especificação"@pt
 	Annotations: bim:Espécie "Requisitos.Proibidos"@pt
-	Annotations: bim:Tema "Requer Material Proibido"@pt
+	Annotations: bim:Tema "Evitar Material"@pt
 	Annotations: bim:Disciplina "Especificação"@pt
 	Annotations: bim:Chave "Key-IDS-BR-210"
 	SubClassOf: bim:Requisito.Proibido
 
 
-Class: bim:Requer.NãoUsar
-	Annotations: bim:Info "Requer.NãoUsar"@pt
+Class: bim:Evitar.Uso
+	Annotations: bim:Info "Evitar.Uso"@pt
 	Annotations: bim:Definição "Declara especificações de elementos que não devem ser utilizados no projeto. (ids.cardinalidade.min = '0' ids.cardinalidade.max = '0')"@pt
 	Annotations: bim:Definición "Declara especificaciones de elementos que no deben ser utilizados em el proyecto. (ids.cardinalidade.min = '0' ids.cardinalidade.max = '0')"@es
 	Annotations: bim:Definition "Declare specifications for elements that should not be used in the project. (ids.cardinalidade.min = '0' ids.cardinalidade.max = '0')"@en
 	Annotations: bim:Natureza "De Especificação"@pt
 	Annotations: bim:Espécie "Requisitos.Proibidos"@pt
-	Annotations: bim:Tema "Requer NãoUsar"@pt
+	Annotations: bim:Tema "Evitar Uso"@pt
 	Annotations: bim:Disciplina "Especificação"@pt
 	Annotations: bim:Chave "Key-IDS-BR-211"
 	SubClassOf: bim:Requisito.Proibido
@@ -60443,5 +60448,5 @@ DataProperty: bim:zona.pública
 
 #################################################################
 ##  Fim da Ontologia IDS_BR
-##  Criada em 20/12/2026 8:04:25
+##  Criada em 20/12/2026 8:09:26
 #################################################################
