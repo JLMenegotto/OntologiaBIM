@@ -2,13 +2,13 @@
 type: IDS_BR
 título: Arquivo de consulta do tema IDS_BR
 autor: Prof. José Luis Menegotto (UFRJ/POLI/DEG)
-data: 20/12/2026 15:29:43
+data: 20/12/2026 15:39:02
 ---
 ```yaml
 
 Ontologia:
   Informação:
-          DataHora: "20/12/2026 15:28:48"
+          DataHora: "20/12/2026 15:38:10"
           Projeto-Cidade: "Rio de Janeiro"
           Projeto-Endereço: "Athos da Silveira Ramos 149"
           Projeto-Prédio: "Centro de Tecnologia"
@@ -7191,13 +7191,436 @@ Ontologia:
           req.instrução: "Em Fase: F7 - Código: C-01 - Objeto: Projeto - Requisito: IfcUnitAssignment — SI metros cúbicos"
 
     - Indivíduo:
+        nome: RQ_TER_001
+        classe: BR.A.Terreno
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Terreno"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F1 - Código: C-02 - Objeto: Terreno - Requisito: Name"
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCSITE"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - RQ_TER_001"
+          ids.nome: "BIM_BR - RQ_TER_001"
+          req.instrução: "Em Fase: F1 - Código: C-02 - Objeto: Terreno - Requisito: Name"
+
+    - Indivíduo:
+        nome: RQ_TER_002
+        classe: BR.A.Terreno
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Terreno"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F2 - Código: C-02 - Objeto: Terreno - Requisito: Name"
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCSITE"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - RQ_TER_002"
+          ids.nome: "BIM_BR - RQ_TER_002"
+          req.instrução: "Em Fase: F2 - Código: C-02 - Objeto: Terreno - Requisito: Name"
+
+    - Indivíduo:
+        nome: RQ_TER_003
+        classe: BR.A.Terreno
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Terreno"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F3 - Código: C-02 - Objeto: Terreno - Requisito: Name"
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCSITE"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - RQ_TER_003"
+          ids.nome: "BIM_BR - RQ_TER_003"
+          req.instrução: "Em Fase: F3 - Código: C-02 - Objeto: Terreno - Requisito: Name"
+
+    - Indivíduo:
+        nome: RQ_TER_004
+        classe: BR.A.Terreno
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Terreno"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F4 - Código: C-02 - Objeto: Terreno - Requisito: Name"
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCSITE"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - RQ_TER_004"
+          ids.nome: "BIM_BR - RQ_TER_004"
+          req.instrução: "Em Fase: F4 - Código: C-02 - Objeto: Terreno - Requisito: Name"
+
+    - Indivíduo:
+        nome: RQ_TER_005
+        classe: BR.A.Terreno
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Terreno"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F5 - Código: C-02 - Objeto: Terreno - Requisito: Name"
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCSITE"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - RQ_TER_005"
+          ids.nome: "BIM_BR - RQ_TER_005"
+          req.instrução: "Em Fase: F5 - Código: C-02 - Objeto: Terreno - Requisito: Name"
+
+    - Indivíduo:
+        nome: RQ_TER_006
+        classe: BR.A.Terreno
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Terreno"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F6 - Código: C-02 - Objeto: Terreno - Requisito: Name"
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCSITE"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - RQ_TER_006"
+          ids.nome: "BIM_BR - RQ_TER_006"
+          req.instrução: "Em Fase: F6 - Código: C-02 - Objeto: Terreno - Requisito: Name"
+
+    - Indivíduo:
+        nome: RQ_TER_007
+        classe: BR.A.Terreno
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Terreno"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F7 - Código: C-02 - Objeto: Terreno - Requisito: Name"
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCSITE"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - RQ_TER_007"
+          ids.nome: "BIM_BR - RQ_TER_007"
+          req.instrução: "Em Fase: F7 - Código: C-02 - Objeto: Terreno - Requisito: Name"
+
+    - Indivíduo:
+        nome: RQ_TER_008
+        classe: BR.A.Terreno
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Terreno"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F0 - Código: C-02 - Objeto: Terreno - Requisito: Endereço do empreendimento (país, UF, município, CEP, logradouro) — no IFC4, SiteAddress (IfcPostalAddress); no IFC4X3_ADD2, Pset_Address"
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCSITE"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - RQ_TER_008"
+          ids.nome: "BIM_BR - RQ_TER_008"
+          req.instrução: "Em Fase: F0 - Código: C-02 - Objeto: Terreno - Requisito: Endereço do empreendimento (país, UF, município, CEP, logradouro) — no IFC4, SiteAddress (IfcPostalAddress); no IFC4X3_ADD2, Pset_Address"
+          req.pset: "Pset_Address"
+          req.propriedade.nome: "[ Country : Region : Town : PostalCode : AddressLines ]"
+          req.dado.tipo: "[ IFCLABEL : IFCLABEL : IFCLABEL : IFCLABEL : IFCLABEL ]"
+          req.propriedade.valor: "[ Brasil : RJ : Rio de Janeiro : 21941-909 : Athos da Silveira Ramos, 149 ]"
+
+    - Indivíduo:
+        nome: RQ_TER_009
+        classe: BR.A.Terreno
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Terreno"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F1 - Código: C-02 - Objeto: Terreno - Requisito: Endereço do empreendimento (país, UF, município, CEP, logradouro) — no IFC4, SiteAddress (IfcPostalAddress); no IFC4X3_ADD2, Pset_Address"
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCSITE"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - RQ_TER_009"
+          ids.nome: "BIM_BR - RQ_TER_009"
+          req.instrução: "Em Fase: F1 - Código: C-02 - Objeto: Terreno - Requisito: Endereço do empreendimento (país, UF, município, CEP, logradouro) — no IFC4, SiteAddress (IfcPostalAddress); no IFC4X3_ADD2, Pset_Address"
+          req.pset: "Pset_Address"
+          req.propriedade.nome: "[ Country : Region : Town : PostalCode : AddressLines ]"
+          req.dado.tipo: "[ IFCLABEL : IFCLABEL : IFCLABEL : IFCLABEL : IFCLABEL ]"
+          req.propriedade.valor: "[ Brasil : RJ : Rio de Janeiro : 21941-909 : Athos da Silveira Ramos, 149 ]"
+
+    - Indivíduo:
+        nome: RQ_TER_010
+        classe: BR.A.Terreno
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Terreno"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F2 - Código: C-02 - Objeto: Terreno - Requisito: Endereço do empreendimento (país, UF, município, CEP, logradouro) — no IFC4, SiteAddress (IfcPostalAddress); no IFC4X3_ADD2, Pset_Address"
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCSITE"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - RQ_TER_010"
+          ids.nome: "BIM_BR - RQ_TER_010"
+          req.instrução: "Em Fase: F2 - Código: C-02 - Objeto: Terreno - Requisito: Endereço do empreendimento (país, UF, município, CEP, logradouro) — no IFC4, SiteAddress (IfcPostalAddress); no IFC4X3_ADD2, Pset_Address"
+          req.pset: "Pset_Address"
+          req.propriedade.nome: "[ Country : Region : Town : PostalCode : AddressLines ]"
+          req.dado.tipo: "[ IFCLABEL : IFCLABEL : IFCLABEL : IFCLABEL : IFCLABEL ]"
+          req.propriedade.valor: "[ Brasil : RJ : Rio de Janeiro : 21941-909 : Athos da Silveira Ramos, 149 ]"
+
+    - Indivíduo:
+        nome: RQ_TER_011
+        classe: BR.A.Terreno
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Terreno"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F3 - Código: C-02 - Objeto: Terreno - Requisito: Endereço do empreendimento (país, UF, município, CEP, logradouro) — no IFC4, SiteAddress (IfcPostalAddress); no IFC4X3_ADD2, Pset_Address"
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCSITE"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - RQ_TER_011"
+          ids.nome: "BIM_BR - RQ_TER_011"
+          req.instrução: "Em Fase: F3 - Código: C-02 - Objeto: Terreno - Requisito: Endereço do empreendimento (país, UF, município, CEP, logradouro) — no IFC4, SiteAddress (IfcPostalAddress); no IFC4X3_ADD2, Pset_Address"
+          req.pset: "Pset_Address"
+          req.propriedade.nome: "[ Country : Region : Town : PostalCode : AddressLines ]"
+          req.dado.tipo: "[ IFCLABEL : IFCLABEL : IFCLABEL : IFCLABEL : IFCLABEL ]"
+          req.propriedade.valor: "[ Brasil : RJ : Rio de Janeiro : 21941-909 : Athos da Silveira Ramos, 149 ]"
+
+    - Indivíduo:
+        nome: RQ_TER_012
+        classe: BR.A.Terreno
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Terreno"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F4 - Código: C-02 - Objeto: Terreno - Requisito: Endereço do empreendimento (país, UF, município, CEP, logradouro) — no IFC4, SiteAddress (IfcPostalAddress); no IFC4X3_ADD2, Pset_Address"
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCSITE"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - RQ_TER_012"
+          ids.nome: "BIM_BR - RQ_TER_012"
+          req.instrução: "Em Fase: F4 - Código: C-02 - Objeto: Terreno - Requisito: Endereço do empreendimento (país, UF, município, CEP, logradouro) — no IFC4, SiteAddress (IfcPostalAddress); no IFC4X3_ADD2, Pset_Address"
+          req.pset: "Pset_Address"
+          req.propriedade.nome: "[ Country : Region : Town : PostalCode : AddressLines ]"
+          req.dado.tipo: "[ IFCLABEL : IFCLABEL : IFCLABEL : IFCLABEL : IFCLABEL ]"
+          req.propriedade.valor: "[ Brasil : RJ : Rio de Janeiro : 21941-909 : Athos da Silveira Ramos, 149 ]"
+
+    - Indivíduo:
+        nome: RQ_TER_013
+        classe: BR.A.Terreno
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Terreno"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F5 - Código: C-02 - Objeto: Terreno - Requisito: Endereço do empreendimento (país, UF, município, CEP, logradouro) — no IFC4, SiteAddress (IfcPostalAddress); no IFC4X3_ADD2, Pset_Address"
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCSITE"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - RQ_TER_013"
+          ids.nome: "BIM_BR - RQ_TER_013"
+          req.instrução: "Em Fase: F5 - Código: C-02 - Objeto: Terreno - Requisito: Endereço do empreendimento (país, UF, município, CEP, logradouro) — no IFC4, SiteAddress (IfcPostalAddress); no IFC4X3_ADD2, Pset_Address"
+          req.pset: "Pset_Address"
+          req.propriedade.nome: "[ Country : Region : Town : PostalCode : AddressLines ]"
+          req.dado.tipo: "[ IFCLABEL : IFCLABEL : IFCLABEL : IFCLABEL : IFCLABEL ]"
+          req.propriedade.valor: "[ Brasil : RJ : Rio de Janeiro : 21941-909 : Athos da Silveira Ramos, 149 ]"
+
+    - Indivíduo:
+        nome: RQ_TER_014
+        classe: BR.A.Terreno
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Terreno"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F6 - Código: C-02 - Objeto: Terreno - Requisito: Endereço do empreendimento (país, UF, município, CEP, logradouro) — no IFC4, SiteAddress (IfcPostalAddress); no IFC4X3_ADD2, Pset_Address"
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCSITE"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - RQ_TER_014"
+          ids.nome: "BIM_BR - RQ_TER_014"
+          req.instrução: "Em Fase: F6 - Código: C-02 - Objeto: Terreno - Requisito: Endereço do empreendimento (país, UF, município, CEP, logradouro) — no IFC4, SiteAddress (IfcPostalAddress); no IFC4X3_ADD2, Pset_Address"
+          req.pset: "Pset_Address"
+          req.propriedade.nome: "[ Country : Region : Town : PostalCode : AddressLines ]"
+          req.dado.tipo: "[ IFCLABEL : IFCLABEL : IFCLABEL : IFCLABEL : IFCLABEL ]"
+          req.propriedade.valor: "[ Brasil : RJ : Rio de Janeiro : 21941-909 : Athos da Silveira Ramos, 149 ]"
+
+    - Indivíduo:
+        nome: RQ_TER_015
+        classe: BR.A.Terreno
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Terreno"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F7 - Código: C-02 - Objeto: Terreno - Requisito: Endereço do empreendimento (país, UF, município, CEP, logradouro) — no IFC4, SiteAddress (IfcPostalAddress); no IFC4X3_ADD2, Pset_Address"
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCSITE"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - RQ_TER_015"
+          ids.nome: "BIM_BR - RQ_TER_015"
+          req.instrução: "Em Fase: F7 - Código: C-02 - Objeto: Terreno - Requisito: Endereço do empreendimento (país, UF, município, CEP, logradouro) — no IFC4, SiteAddress (IfcPostalAddress); no IFC4X3_ADD2, Pset_Address"
+          req.pset: "Pset_Address"
+          req.propriedade.nome: "[ Country : Region : Town : PostalCode : AddressLines ]"
+          req.dado.tipo: "[ IFCLABEL : IFCLABEL : IFCLABEL : IFCLABEL : IFCLABEL ]"
+          req.propriedade.valor: "[ Brasil : RJ : Rio de Janeiro : 21941-909 : Athos da Silveira Ramos, 149 ]"
+
+    - Indivíduo:
+        nome: RQ_TER_016
+        classe: BR.A.Terreno
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Terreno"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F0 - Código: C-02 - Objeto: Terreno - Requisito: G·3D·A"
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCSITE"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - RQ_TER_016"
+          ids.nome: "BIM_BR - RQ_TER_016"
+          req.instrução: "Em Fase: F0 - Código: C-02 - Objeto: Terreno - Requisito: G·3D·A"
+
+    - Indivíduo:
+        nome: RQ_TER_017
+        classe: BR.A.Terreno
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Terreno"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F1 - Código: C-02 - Objeto: Terreno - Requisito: G·3D·A"
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCSITE"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - RQ_TER_017"
+          ids.nome: "BIM_BR - RQ_TER_017"
+          req.instrução: "Em Fase: F1 - Código: C-02 - Objeto: Terreno - Requisito: G·3D·A"
+
+    - Indivíduo:
+        nome: RQ_TER_018
+        classe: BR.A.Terreno
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Terreno"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F2 - Código: C-02 - Objeto: Terreno - Requisito: G·3D·A"
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCSITE"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - RQ_TER_018"
+          ids.nome: "BIM_BR - RQ_TER_018"
+          req.instrução: "Em Fase: F2 - Código: C-02 - Objeto: Terreno - Requisito: G·3D·A"
+
+    - Indivíduo:
+        nome: RQ_TER_019
+        classe: BR.A.Terreno
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Terreno"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F3 - Código: C-02 - Objeto: Terreno - Requisito: G·3D·A"
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCSITE"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - RQ_TER_019"
+          ids.nome: "BIM_BR - RQ_TER_019"
+          req.instrução: "Em Fase: F3 - Código: C-02 - Objeto: Terreno - Requisito: G·3D·A"
+
+    - Indivíduo:
+        nome: RQ_TER_020
+        classe: BR.A.Terreno
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Terreno"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F4 - Código: C-02 - Objeto: Terreno - Requisito: E·3D·A"
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCSITE"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - RQ_TER_020"
+          ids.nome: "BIM_BR - RQ_TER_020"
+          req.instrução: "Em Fase: F4 - Código: C-02 - Objeto: Terreno - Requisito: E·3D·A"
+
+    - Indivíduo:
+        nome: RQ_TER_021
+        classe: BR.A.Terreno
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Terreno"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F5 - Código: C-02 - Objeto: Terreno - Requisito: E·3D·A"
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCSITE"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - RQ_TER_021"
+          ids.nome: "BIM_BR - RQ_TER_021"
+          req.instrução: "Em Fase: F5 - Código: C-02 - Objeto: Terreno - Requisito: E·3D·A"
+
+    - Indivíduo:
+        nome: RQ_TER_022
+        classe: BR.A.Terreno
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Terreno"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F6 - Código: C-02 - Objeto: Terreno - Requisito: E·3D·A"
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCSITE"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - RQ_TER_022"
+          ids.nome: "BIM_BR - RQ_TER_022"
+          req.instrução: "Em Fase: F6 - Código: C-02 - Objeto: Terreno - Requisito: E·3D·A"
+
+    - Indivíduo:
+        nome: RQ_TER_023
+        classe: BR.A.Terreno
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Terreno"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F7 - Código: C-02 - Objeto: Terreno - Requisito: E·3D·A"
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCSITE"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - RQ_TER_023"
+          ids.nome: "BIM_BR - RQ_TER_023"
+          req.instrução: "Em Fase: F7 - Código: C-02 - Objeto: Terreno - Requisito: E·3D·A"
+
+    - Indivíduo:
         nome: RQ_GIS_001
         classe: BR.G.GIS
         Fatos:
           é.pertencente.a: "BR_Req_de_GIS"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F0 - Código: C-02 - Objeto: Terreno - Requisito: RefLatitude, RefLongitude, RefElevation em SIRGAS 2000."
+          ids.descrição: "Em Fase: F0 - Código: C-02 - Objeto: Terreno - Requisito: RefLatitude, RefLongitude, RefElevation."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSITE"
           ids.entidade.tipo: "IfcCompoundPlaneAngleMeasure"
@@ -7208,7 +7631,7 @@ Ontologia:
           req.cardinalidade: "[ required : required : required ]"
           ids.id: "BIM_BR - RQ_GIS_001"
           ids.nome: "BIM_BR - RQ_GIS_001"
-          req.instrução: "Em Fase: F0 - Código: C-02 - Objeto: Terreno - Requisito: RefLatitude, RefLongitude, RefElevation em SIRGAS 2000."
+          req.instrução: "Em Fase: F0 - Código: C-02 - Objeto: Terreno - Requisito: RefLatitude, RefLongitude, RefElevation."
 
     - Indivíduo:
         nome: RQ_GIS_002
@@ -7217,7 +7640,7 @@ Ontologia:
           é.pertencente.a: "BR_Req_de_GIS"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F1 - Código: C-02 - Objeto: Terreno - Requisito: RefLatitude, RefLongitude, RefElevation em SIRGAS 2000."
+          ids.descrição: "Em Fase: F1 - Código: C-02 - Objeto: Terreno - Requisito: RefLatitude, RefLongitude, RefElevation."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSITE"
           ids.entidade.tipo: "IfcCompoundPlaneAngleMeasure"
@@ -7228,7 +7651,7 @@ Ontologia:
           req.cardinalidade: "[ required : required : required ]"
           ids.id: "BIM_BR - RQ_GIS_002"
           ids.nome: "BIM_BR - RQ_GIS_002"
-          req.instrução: "Em Fase: F1 - Código: C-02 - Objeto: Terreno - Requisito: RefLatitude, RefLongitude, RefElevation em SIRGAS 2000."
+          req.instrução: "Em Fase: F1 - Código: C-02 - Objeto: Terreno - Requisito: RefLatitude, RefLongitude, RefElevation."
 
     - Indivíduo:
         nome: RQ_GIS_003
@@ -7237,7 +7660,7 @@ Ontologia:
           é.pertencente.a: "BR_Req_de_GIS"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F2 - Código: C-02 - Objeto: Terreno - Requisito: RefLatitude, RefLongitude, RefElevation em SIRGAS 2000."
+          ids.descrição: "Em Fase: F2 - Código: C-02 - Objeto: Terreno - Requisito: RefLatitude, RefLongitude, RefElevation."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSITE"
           ids.entidade.tipo: "IfcCompoundPlaneAngleMeasure"
@@ -7248,7 +7671,7 @@ Ontologia:
           req.cardinalidade: "[ required : required : required ]"
           ids.id: "BIM_BR - RQ_GIS_003"
           ids.nome: "BIM_BR - RQ_GIS_003"
-          req.instrução: "Em Fase: F2 - Código: C-02 - Objeto: Terreno - Requisito: RefLatitude, RefLongitude, RefElevation em SIRGAS 2000."
+          req.instrução: "Em Fase: F2 - Código: C-02 - Objeto: Terreno - Requisito: RefLatitude, RefLongitude, RefElevation."
 
     - Indivíduo:
         nome: RQ_GIS_004
@@ -7257,7 +7680,7 @@ Ontologia:
           é.pertencente.a: "BR_Req_de_GIS"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F3 - Código: C-02 - Objeto: Terreno - Requisito: RefLatitude, RefLongitude, RefElevation em SIRGAS 2000."
+          ids.descrição: "Em Fase: F3 - Código: C-02 - Objeto: Terreno - Requisito: RefLatitude, RefLongitude, RefElevation."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSITE"
           ids.entidade.tipo: "IfcCompoundPlaneAngleMeasure"
@@ -7268,7 +7691,7 @@ Ontologia:
           req.cardinalidade: "[ required : required : required ]"
           ids.id: "BIM_BR - RQ_GIS_004"
           ids.nome: "BIM_BR - RQ_GIS_004"
-          req.instrução: "Em Fase: F3 - Código: C-02 - Objeto: Terreno - Requisito: RefLatitude, RefLongitude, RefElevation em SIRGAS 2000."
+          req.instrução: "Em Fase: F3 - Código: C-02 - Objeto: Terreno - Requisito: RefLatitude, RefLongitude, RefElevation."
 
     - Indivíduo:
         nome: RQ_GIS_005
@@ -7277,7 +7700,7 @@ Ontologia:
           é.pertencente.a: "BR_Req_de_GIS"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F4 - Código: C-02 - Objeto: Terreno - Requisito: RefLatitude, RefLongitude, RefElevation em SIRGAS 2000."
+          ids.descrição: "Em Fase: F4 - Código: C-02 - Objeto: Terreno - Requisito: RefLatitude, RefLongitude, RefElevation."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSITE"
           ids.entidade.tipo: "IfcCompoundPlaneAngleMeasure"
@@ -7288,7 +7711,7 @@ Ontologia:
           req.cardinalidade: "[ required : required : required ]"
           ids.id: "BIM_BR - RQ_GIS_005"
           ids.nome: "BIM_BR - RQ_GIS_005"
-          req.instrução: "Em Fase: F4 - Código: C-02 - Objeto: Terreno - Requisito: RefLatitude, RefLongitude, RefElevation em SIRGAS 2000."
+          req.instrução: "Em Fase: F4 - Código: C-02 - Objeto: Terreno - Requisito: RefLatitude, RefLongitude, RefElevation."
 
     - Indivíduo:
         nome: RQ_GIS_006
@@ -7297,7 +7720,7 @@ Ontologia:
           é.pertencente.a: "BR_Req_de_GIS"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F5 - Código: C-02 - Objeto: Terreno - Requisito: RefLatitude, RefLongitude, RefElevation em SIRGAS 2000."
+          ids.descrição: "Em Fase: F5 - Código: C-02 - Objeto: Terreno - Requisito: RefLatitude, RefLongitude, RefElevation."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSITE"
           ids.entidade.tipo: "IfcCompoundPlaneAngleMeasure"
@@ -7308,7 +7731,7 @@ Ontologia:
           req.cardinalidade: "[ required : required : required ]"
           ids.id: "BIM_BR - RQ_GIS_006"
           ids.nome: "BIM_BR - RQ_GIS_006"
-          req.instrução: "Em Fase: F5 - Código: C-02 - Objeto: Terreno - Requisito: RefLatitude, RefLongitude, RefElevation em SIRGAS 2000."
+          req.instrução: "Em Fase: F5 - Código: C-02 - Objeto: Terreno - Requisito: RefLatitude, RefLongitude, RefElevation."
 
     - Indivíduo:
         nome: RQ_GIS_007
@@ -7317,7 +7740,7 @@ Ontologia:
           é.pertencente.a: "BR_Req_de_GIS"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F6 - Código: C-02 - Objeto: Terreno - Requisito: RefLatitude, RefLongitude, RefElevation em SIRGAS 2000."
+          ids.descrição: "Em Fase: F6 - Código: C-02 - Objeto: Terreno - Requisito: RefLatitude, RefLongitude, RefElevation."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSITE"
           ids.entidade.tipo: "IfcCompoundPlaneAngleMeasure"
@@ -7328,7 +7751,7 @@ Ontologia:
           req.cardinalidade: "[ required : required : required ]"
           ids.id: "BIM_BR - RQ_GIS_007"
           ids.nome: "BIM_BR - RQ_GIS_007"
-          req.instrução: "Em Fase: F6 - Código: C-02 - Objeto: Terreno - Requisito: RefLatitude, RefLongitude, RefElevation em SIRGAS 2000."
+          req.instrução: "Em Fase: F6 - Código: C-02 - Objeto: Terreno - Requisito: RefLatitude, RefLongitude, RefElevation."
 
     - Indivíduo:
         nome: RQ_GIS_008
@@ -7337,7 +7760,7 @@ Ontologia:
           é.pertencente.a: "BR_Req_de_GIS"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F7 - Código: C-02 - Objeto: Terreno - Requisito: RefLatitude, RefLongitude, RefElevation em SIRGAS 2000."
+          ids.descrição: "Em Fase: F7 - Código: C-02 - Objeto: Terreno - Requisito: RefLatitude, RefLongitude, RefElevation."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSITE"
           ids.entidade.tipo: "IfcCompoundPlaneAngleMeasure"
@@ -7348,7 +7771,7 @@ Ontologia:
           req.cardinalidade: "[ required : required : required ]"
           ids.id: "BIM_BR - RQ_GIS_008"
           ids.nome: "BIM_BR - RQ_GIS_008"
-          req.instrução: "Em Fase: F7 - Código: C-02 - Objeto: Terreno - Requisito: RefLatitude, RefLongitude, RefElevation em SIRGAS 2000."
+          req.instrução: "Em Fase: F7 - Código: C-02 - Objeto: Terreno - Requisito: RefLatitude, RefLongitude, RefElevation."
 
     - Indivíduo:
         nome: RQ_GIS_009
@@ -7360,7 +7783,6 @@ Ontologia:
           ids.descrição: "Em Fase: F3 - Código: C-02 - Objeto: Terreno - Requisito: Cota elevação obrigatória. Coordenadas Norte e Leste obrigatórias. Escala Opcional."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCMAPCONVERSION"
-          ids.entidade.tipo: "[ Verificar ]"
           ids.cardinalidade.min: "1"
           ids.cardinalidade.max: "1"
           req.atributo.nome: "[ Northings : Eastings : OrthogonalHeight : Scale ]"
@@ -7383,7 +7805,6 @@ Ontologia:
           ids.descrição: "Em Fase: F4 - Código: C-02 - Objeto: Terreno - Requisito: Cota elevação obrigatória. Coordenadas Norte e Leste obrigatórias. Escala Opcional."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCMAPCONVERSION"
-          ids.entidade.tipo: "[ Verificar ]"
           ids.cardinalidade.min: "1"
           ids.cardinalidade.max: "1"
           req.atributo.nome: "[ Northings : Eastings : OrthogonalHeight : Scale ]"
@@ -7403,7 +7824,6 @@ Ontologia:
           ids.descrição: "Em Fase: F5 - Código: C-02 - Objeto: Terreno - Requisito: Cota elevação obrigatória. Coordenadas Norte e Leste obrigatórias. Escala Opcional."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCMAPCONVERSION"
-          ids.entidade.tipo: "[ Verificar ]"
           ids.cardinalidade.min: "1"
           ids.cardinalidade.max: "1"
           req.atributo.nome: "[ Northings : Eastings : OrthogonalHeight : Scale ]"
@@ -7423,7 +7843,6 @@ Ontologia:
           ids.descrição: "Em Fase: F6 - Código: C-02 - Objeto: Terreno - Requisito: Cota elevação obrigatória. Coordenadas Norte e Leste obrigatórias. Escala Opcional."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCMAPCONVERSION"
-          ids.entidade.tipo: "[ Verificar ]"
           ids.cardinalidade.min: "1"
           ids.cardinalidade.max: "1"
           req.atributo.nome: "[ Northings : Eastings : OrthogonalHeight : Scale ]"
@@ -7443,7 +7862,6 @@ Ontologia:
           ids.descrição: "Em Fase: F7 - Código: C-02 - Objeto: Terreno - Requisito: Cota elevação obrigatória. Coordenadas Norte e Leste obrigatórias. Escala Opcional."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCMAPCONVERSION"
-          ids.entidade.tipo: "[ Verificar ]"
           ids.cardinalidade.min: "1"
           ids.cardinalidade.max: "1"
           req.atributo.nome: "[ Northings : Eastings : OrthogonalHeight : Scale ]"
@@ -7460,21 +7878,20 @@ Ontologia:
           é.pertencente.a: "BR_Req_de_GIS"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F3 - Código: C-02 - Objeto: Terreno - Requisito: EPSG da zona UTM."
+          ids.descrição: "Em Fase: F3 - Código: C-02 - Objeto: Terreno - Requisito: EPSG da zona UTM de Rio de Janeiro."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCPROJECTEDCRS"
-          ids.entidade.tipo: "[ Verificar ]"
           ids.cardinalidade.min: "1"
           ids.cardinalidade.max: "1"
           req.atributo.nome: "Name"
-          req.atributo.valor: "Regex EPSG:[0-9]+"
+          req.atributo.valor: "EPSG:31983"
           req.cardinalidade: "required"
           Name: "Name"
           Name: "Name"
           Name: "Name"
           Name: "Name"
           Name: "BIM_BR - RQ_GIS_014"
-          req.instrução: "Em Fase: F3 - Código: C-02 - Objeto: Terreno - Requisito: EPSG da zona UTM."
+          req.instrução: "Em Fase: F3 - Código: C-02 - Objeto: Terreno - Requisito: EPSG da zona UTM de Rio de Janeiro."
 
     - Indivíduo:
         nome: RQ_GIS_015
@@ -7483,18 +7900,17 @@ Ontologia:
           é.pertencente.a: "BR_Req_de_GIS"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F4 - Código: C-02 - Objeto: Terreno - Requisito: EPSG da zona UTM."
+          ids.descrição: "Em Fase: F4 - Código: C-02 - Objeto: Terreno - Requisito: EPSG da zona UTM de Rio de Janeiro."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCPROJECTEDCRS"
-          ids.entidade.tipo: "[ Verificar ]"
           ids.cardinalidade.min: "1"
           ids.cardinalidade.max: "1"
           req.atributo.nome: "Name"
-          req.atributo.valor: "Regex EPSG:[0-9]+"
+          req.atributo.valor: "EPSG:31983"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_GIS_015"
           ids.nome: "BIM_BR - RQ_GIS_015"
-          req.instrução: "Em Fase: F4 - Código: C-02 - Objeto: Terreno - Requisito: EPSG da zona UTM."
+          req.instrução: "Em Fase: F4 - Código: C-02 - Objeto: Terreno - Requisito: EPSG da zona UTM de Rio de Janeiro."
 
     - Indivíduo:
         nome: RQ_GIS_016
@@ -7503,18 +7919,17 @@ Ontologia:
           é.pertencente.a: "BR_Req_de_GIS"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F5 - Código: C-02 - Objeto: Terreno - Requisito: EPSG da zona UTM."
+          ids.descrição: "Em Fase: F5 - Código: C-02 - Objeto: Terreno - Requisito: EPSG da zona UTM de Rio de Janeiro."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCPROJECTEDCRS"
-          ids.entidade.tipo: "[ Verificar ]"
           ids.cardinalidade.min: "1"
           ids.cardinalidade.max: "1"
           req.atributo.nome: "Name"
-          req.atributo.valor: "Regex EPSG:[0-9]+"
+          req.atributo.valor: "EPSG:31983"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_GIS_016"
           ids.nome: "BIM_BR - RQ_GIS_016"
-          req.instrução: "Em Fase: F5 - Código: C-02 - Objeto: Terreno - Requisito: EPSG da zona UTM."
+          req.instrução: "Em Fase: F5 - Código: C-02 - Objeto: Terreno - Requisito: EPSG da zona UTM de Rio de Janeiro."
 
     - Indivíduo:
         nome: RQ_GIS_017
@@ -7523,18 +7938,17 @@ Ontologia:
           é.pertencente.a: "BR_Req_de_GIS"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F6 - Código: C-02 - Objeto: Terreno - Requisito: EPSG da zona UTM."
+          ids.descrição: "Em Fase: F6 - Código: C-02 - Objeto: Terreno - Requisito: EPSG da zona UTM de Rio de Janeiro."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCPROJECTEDCRS"
-          ids.entidade.tipo: "[ Verificar ]"
           ids.cardinalidade.min: "1"
           ids.cardinalidade.max: "1"
           req.atributo.nome: "Name"
-          req.atributo.valor: "Regex EPSG:[0-9]+"
+          req.atributo.valor: "EPSG:31983"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_GIS_017"
           ids.nome: "BIM_BR - RQ_GIS_017"
-          req.instrução: "Em Fase: F6 - Código: C-02 - Objeto: Terreno - Requisito: EPSG da zona UTM."
+          req.instrução: "Em Fase: F6 - Código: C-02 - Objeto: Terreno - Requisito: EPSG da zona UTM de Rio de Janeiro."
 
     - Indivíduo:
         nome: RQ_GIS_018
@@ -7543,17 +7957,16 @@ Ontologia:
           é.pertencente.a: "BR_Req_de_GIS"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F7 - Código: C-02 - Objeto: Terreno - Requisito: EPSG da zona UTM."
+          ids.descrição: "Em Fase: F7 - Código: C-02 - Objeto: Terreno - Requisito: EPSG da zona UTM de Rio de Janeiro."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCPROJECTEDCRS"
-          ids.entidade.tipo: "[ Verificar ]"
           ids.cardinalidade.min: "1"
           ids.cardinalidade.max: "1"
           req.atributo.nome: "Name"
-          req.atributo.valor: "Regex EPSG:[0-9]+"
+          req.atributo.valor: "EPSG:31983"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_GIS_018"
           ids.nome: "BIM_BR - RQ_GIS_018"
-          req.instrução: "Em Fase: F7 - Código: C-02 - Objeto: Terreno - Requisito: EPSG da zona UTM."
+          req.instrução: "Em Fase: F7 - Código: C-02 - Objeto: Terreno - Requisito: EPSG da zona UTM de Rio de Janeiro."
 
 ---
