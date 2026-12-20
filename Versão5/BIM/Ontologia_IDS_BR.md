@@ -2,13 +2,13 @@
 type: IDS_BR
 título: Arquivo de consulta do tema IDS_BR
 autor: Prof. José Luis Menegotto (UFRJ/POLI/DEG)
-data: 20/12/2026 15:39:02
+data: 20/12/2026 15:47:05
 ---
 ```yaml
 
 Ontologia:
   Informação:
-          DataHora: "20/12/2026 15:38:10"
+          DataHora: "20/12/2026 15:46:07"
           Projeto-Cidade: "Rio de Janeiro"
           Projeto-Endereço: "Athos da Silveira Ramos 149"
           Projeto-Prédio: "Centro de Tecnologia"
@@ -7328,7 +7328,7 @@ Ontologia:
           req.pset: "Pset_Address"
           req.propriedade.nome: "[ Country : Region : Town : PostalCode : AddressLines ]"
           req.dado.tipo: "[ IFCLABEL : IFCLABEL : IFCLABEL : IFCLABEL : IFCLABEL ]"
-          req.propriedade.valor: "[ Brasil : RJ : Rio de Janeiro : 21941-909 : Athos da Silveira Ramos, 149 ]"
+          req.propriedade.valor: "[ BR : RJ : Rio de Janeiro : 21941-909 : Athos da Silveira Ramos, 149 ]"
 
     - Indivíduo:
         nome: RQ_TER_009
@@ -7349,7 +7349,7 @@ Ontologia:
           req.pset: "Pset_Address"
           req.propriedade.nome: "[ Country : Region : Town : PostalCode : AddressLines ]"
           req.dado.tipo: "[ IFCLABEL : IFCLABEL : IFCLABEL : IFCLABEL : IFCLABEL ]"
-          req.propriedade.valor: "[ Brasil : RJ : Rio de Janeiro : 21941-909 : Athos da Silveira Ramos, 149 ]"
+          req.propriedade.valor: "[ BR : RJ : Rio de Janeiro : 21941-909 : Athos da Silveira Ramos, 149 ]"
 
     - Indivíduo:
         nome: RQ_TER_010
@@ -7370,7 +7370,7 @@ Ontologia:
           req.pset: "Pset_Address"
           req.propriedade.nome: "[ Country : Region : Town : PostalCode : AddressLines ]"
           req.dado.tipo: "[ IFCLABEL : IFCLABEL : IFCLABEL : IFCLABEL : IFCLABEL ]"
-          req.propriedade.valor: "[ Brasil : RJ : Rio de Janeiro : 21941-909 : Athos da Silveira Ramos, 149 ]"
+          req.propriedade.valor: "[ BR : RJ : Rio de Janeiro : 21941-909 : Athos da Silveira Ramos, 149 ]"
 
     - Indivíduo:
         nome: RQ_TER_011
@@ -7391,7 +7391,7 @@ Ontologia:
           req.pset: "Pset_Address"
           req.propriedade.nome: "[ Country : Region : Town : PostalCode : AddressLines ]"
           req.dado.tipo: "[ IFCLABEL : IFCLABEL : IFCLABEL : IFCLABEL : IFCLABEL ]"
-          req.propriedade.valor: "[ Brasil : RJ : Rio de Janeiro : 21941-909 : Athos da Silveira Ramos, 149 ]"
+          req.propriedade.valor: "[ BR : RJ : Rio de Janeiro : 21941-909 : Athos da Silveira Ramos, 149 ]"
 
     - Indivíduo:
         nome: RQ_TER_012
@@ -7412,7 +7412,7 @@ Ontologia:
           req.pset: "Pset_Address"
           req.propriedade.nome: "[ Country : Region : Town : PostalCode : AddressLines ]"
           req.dado.tipo: "[ IFCLABEL : IFCLABEL : IFCLABEL : IFCLABEL : IFCLABEL ]"
-          req.propriedade.valor: "[ Brasil : RJ : Rio de Janeiro : 21941-909 : Athos da Silveira Ramos, 149 ]"
+          req.propriedade.valor: "[ BR : RJ : Rio de Janeiro : 21941-909 : Athos da Silveira Ramos, 149 ]"
 
     - Indivíduo:
         nome: RQ_TER_013
@@ -7433,7 +7433,7 @@ Ontologia:
           req.pset: "Pset_Address"
           req.propriedade.nome: "[ Country : Region : Town : PostalCode : AddressLines ]"
           req.dado.tipo: "[ IFCLABEL : IFCLABEL : IFCLABEL : IFCLABEL : IFCLABEL ]"
-          req.propriedade.valor: "[ Brasil : RJ : Rio de Janeiro : 21941-909 : Athos da Silveira Ramos, 149 ]"
+          req.propriedade.valor: "[ BR : RJ : Rio de Janeiro : 21941-909 : Athos da Silveira Ramos, 149 ]"
 
     - Indivíduo:
         nome: RQ_TER_014
@@ -7454,7 +7454,7 @@ Ontologia:
           req.pset: "Pset_Address"
           req.propriedade.nome: "[ Country : Region : Town : PostalCode : AddressLines ]"
           req.dado.tipo: "[ IFCLABEL : IFCLABEL : IFCLABEL : IFCLABEL : IFCLABEL ]"
-          req.propriedade.valor: "[ Brasil : RJ : Rio de Janeiro : 21941-909 : Athos da Silveira Ramos, 149 ]"
+          req.propriedade.valor: "[ BR : RJ : Rio de Janeiro : 21941-909 : Athos da Silveira Ramos, 149 ]"
 
     - Indivíduo:
         nome: RQ_TER_015
@@ -7475,7 +7475,7 @@ Ontologia:
           req.pset: "Pset_Address"
           req.propriedade.nome: "[ Country : Region : Town : PostalCode : AddressLines ]"
           req.dado.tipo: "[ IFCLABEL : IFCLABEL : IFCLABEL : IFCLABEL : IFCLABEL ]"
-          req.propriedade.valor: "[ Brasil : RJ : Rio de Janeiro : 21941-909 : Athos da Silveira Ramos, 149 ]"
+          req.propriedade.valor: "[ BR : RJ : Rio de Janeiro : 21941-909 : Athos da Silveira Ramos, 149 ]"
 
     - Indivíduo:
         nome: RQ_TER_016
