@@ -14,7 +14,7 @@ Ontology:  <https://github.com/JLMenegotto/RepoOnto#Geral>
 	Annotations: bim:Info "RaizProp: BIMProp"@pt
 	Annotations: bim:Info "RaizData: BIMData"@pt
 	Annotations: bim:Info "URI: https://github.com/JLMenegotto/RepoOnto#"@pt
-	Annotations: bim:Info "DataHora: 20/12/2026 7:40:32"@pt
+	Annotations: bim:Info "DataHora: 20/12/2026 7:52:59"@pt
 	Annotations: bim:Projeto "Projeto-Cidade: Rio de Janeiro"@pt
 	Annotations: bim:Projeto "Projeto-Endereço: Athos da Silveira Ramos 149"@pt
 	Annotations: bim:Projeto "Projeto-Prédio: Centro de Tecnologia"@pt
@@ -49,7 +49,7 @@ Ontology:  <https://github.com/JLMenegotto/RepoOnto#Geral>
 	Annotations: bim:Fonte "Fonte-ObrasGov: https://www.gov.br/obrasgov/pt-br/assuntos/bim-obras-publicas/anexo-nacional-bim"@pt
 	Annotations: bim:Ontologia "Ontologia-Tema: IDS_BR"@pt
 	Annotations: bim:Ontologia "Ontologia-Autor: Prof. José Luis Menegotto - DEG/POLI/UFRJ"@pt
-	Annotations: bim:Ontologia "Ontologia-DataHora: 20/12/2026 7:40:32"@pt
+	Annotations: bim:Ontologia "Ontologia-DataHora: 20/12/2026 7:53:00"@pt
 	Annotations: bim:Ontologia "Ontologia-Advertência: Ontologia orientativa com definições do catálogo IDS criado pela Estratégia BIM BR fo Governo Federal. (Em desenvolvimento)."@pt
 	Annotations: bim:Ontologia "Ontologia-Aviso: Ontología guía con definiciones del catálogo IDS creado por la Estrategia BIM BR para el Gobierno Federal. (En desarrollo)."@es
 	Annotations: bim:Ontologia "Ontologia-Alert: Guiding ontology with definitions from the IDS catalog created by the BIM BR Strategy for the Federal Government. (In development)."@en
@@ -4385,726 +4385,1059 @@ Class: bim:BIMBR.Uso
 	SubClassOf: bim:BIMBR.Especificação
 
 
+Class: bim:Requisitos.Formais
+	Annotations: bim:Info "Requisitos.Formais"@pt
+	SubClassOf: bim:De.Especificação
+
+
+Class: bim:Requisito.Dimensional
+	Annotations: bim:Info "Requisito.Dimensional"@pt
+	SubClassOf: bim:Requisitos.Formais
+
+
+Class: bim:Requisitos.Funcionais
+	Annotations: bim:Info "Requisitos.Funcionais"@pt
+	SubClassOf: bim:De.Especificação
+
+
+Class: bim:Requisito.Predial
+	Annotations: bim:Info "Requisito.Predial"@pt
+	SubClassOf: bim:Requisitos.Funcionais
+
+
+Class: bim:Requisito.Espacial
+	Annotations: bim:Info "Requisito.Espacial"@pt
+	SubClassOf: bim:Requisitos.Funcionais
+
+
+Class: bim:Requisitos.Materiais
+	Annotations: bim:Info "Requisitos.Materiais"@pt
+	SubClassOf: bim:De.Especificação
+
+
+Class: bim:Requisito.Alvenaria
+	Annotations: bim:Info "Requisito.Alvenaria"@pt
+	SubClassOf: bim:Requisitos.Materiais
+
+
+Class: bim:Requisito.Esquadria
+	Annotations: bim:Info "Requisito.Esquadria"@pt
+	SubClassOf: bim:Requisitos.Materiais
+
+
+Class: bim:Requisito.Material
+	Annotations: bim:Info "Requisito.Material"@pt
+	SubClassOf: bim:Requisitos.Materiais
+
+
+Class: bim:Requisito.Térmico
+	Annotations: bim:Info "Requisito.Térmico"@pt
+	SubClassOf: bim:Requisitos.Materiais
+
+
+Class: bim:Requisito.Acústico
+	Annotations: bim:Info "Requisito.Acústico"@pt
+	SubClassOf: bim:Requisitos.Materiais
+
+
+Class: bim:Requisito.Estrutural
+	Annotations: bim:Info "Requisito.Estrutural"@pt
+	SubClassOf: bim:Requisitos.Materiais
+
+
+Class: bim:Requisito.Incêndio
+	Annotations: bim:Info "Requisito.Incêndio"@pt
+	SubClassOf: bim:Requisitos.Materiais
+
+
+Class: bim:Requisito.Alternativo
+	Annotations: bim:Info "Requisito.Alternativo"@pt
+	SubClassOf: bim:Requisitos.Materiais
+
+
+Class: bim:Requisitos.Proibidos
+	Annotations: bim:Info "Requisitos.Proibidos"@pt
+	SubClassOf: bim:De.Especificação
+
+
+Class: bim:Requisito.Proibido
+	Annotations: bim:Info "Requisito.Proibido"@pt
+	SubClassOf: bim:Requisitos.Proibidos
+
+
 Class: bim:De.Especificação.BR
 	Annotations: bim:Info "De.Especificação.BR"@pt
 	SubClassOf: bim:Projeto
 
 
-Class: bim:BIMBR.Fichas
-	Annotations: bim:Info "BIMBR.Fichas"@pt
-	SubClassOf: bim:BIMBR.Especificações
+Class: bim:Requisitos.BR
+	Annotations: bim:Info "Requisitos.BR"@pt
+	SubClassOf: bim:De.Especificação.BR
 
 
-Class: bim:BIMBR.Específicas
-	Annotations: bim:Info "BIMBR.Específicas"@pt
-	SubClassOf: bim:BIMBR.Especificações
+Class: bim:BR.Fichas
+	Annotations: bim:Info "BR.Fichas"@pt
+	SubClassOf: bim:Requisitos.BR
 
 
-Class: bim:BIMBR.A.Acabamento
-	Annotations: bim:Info "BIMBR.A.Acabamento"@pt
+Class: bim:BR.Anexo
+	Annotations: bim:Info "BR.Anexo"@pt
+	Annotations: bim:Definição "Declara que é um Anexo catalogado na definição da Estratégia Nacional BIM BR."@pt
+	Annotations: bim:Definición "Declara que es un Anexo catalogado en la definición de la Estrategia Nacional BIM BR."@es
+	Annotations: bim:Definition "Declare that it is an Annex cataloged in the definition of the National BIM BR Strategy."@en
+	Annotations: bim:Natureza "De Especificação BR"@pt
+	Annotations: bim:Espécie "Requisitos.BR"@pt
+	Annotations: bim:Tema "BR Anexo"@pt
+	Annotations: bim:Disciplina "Especificação"@pt
+	Annotations: bim:Chave "Key-IDS-BR-56"
+	SubClassOf: bim:BR.Fichas
+
+
+Class: bim:BR.Aplicar
+	Annotations: bim:Info "BR.Aplicar"@pt
+	Annotations: bim:Definição "Declara que é uma condição de aplicabilidade do requisito correspondente à definição da Estratégia Nacional BIM BR."@pt
+	Annotations: bim:Definición "Declara que es una condición para la aplicabilidad del requisito correspondiente a la definición de la Estrategia Nacional BIM BR."@es
+	Annotations: bim:Definition "Declare that it is a condition for the applicability of the requirement corresponding to the definition of the National BIM BR Strategy."@en
+	Annotations: bim:Natureza "De Especificação BR"@pt
+	Annotations: bim:Espécie "Requisitos.BR"@pt
+	Annotations: bim:Tema "BR Aplicar"@pt
+	Annotations: bim:Disciplina "Especificação"@pt
+	Annotations: bim:Chave "Key-IDS-BR-57"
+	SubClassOf: bim:BR.Fichas
+
+
+Class: bim:BR.Ativo
+	Annotations: bim:Info "BR.Ativo"@pt
+	Annotations: bim:Definição "Declara se o elemento é um Ativo ou Não pela Estratégia Nacional BIM BR."@pt
+	Annotations: bim:Definición "Declara si el elemento es un Activo o no según la Estrategia Nacional BIM BR."@es
+	Annotations: bim:Definition "Declare whether the element is an Asset or Not by the National BIM BR Strategy."@en
+	Annotations: bim:Natureza "De Especificação BR"@pt
+	Annotations: bim:Espécie "Requisitos.BR"@pt
+	Annotations: bim:Tema "BR Ativo"@pt
+	Annotations: bim:Disciplina "Especificação"@pt
+	Annotations: bim:Chave "Key-IDS-BR-58"
+	SubClassOf: bim:BR.Fichas
+
+
+Class: bim:BR.Código
+	Annotations: bim:Info "BR.Código"@pt
+	Annotations: bim:Definição "Declara que é um código catalogado na definição da Estratégia Nacional BIM BR."@pt
+	Annotations: bim:Definición "Declara que es un código catalogado en la definición de la Estrategia Nacional BIM BR."@es
+	Annotations: bim:Definition "Declare that it is a code cataloged in the definition of the National BIM BR Strategy."@en
+	Annotations: bim:Natureza "De Especificação BR"@pt
+	Annotations: bim:Espécie "Requisitos.BR"@pt
+	Annotations: bim:Tema "BR Código"@pt
+	Annotations: bim:Disciplina "Especificação"@pt
+	Annotations: bim:Chave "Key-IDS-BR-59"
+	SubClassOf: bim:BR.Fichas
+
+
+Class: bim:BR.Edital
+	Annotations: bim:Info "BR.Edital"@pt
+	Annotations: bim:Definição "Declara que é um Edital catalogado na definição da Estratégia Nacional BIM BR."@pt
+	Annotations: bim:Definición "Declara que es un Aviso catalogado en la definición de la Estrategia Nacional BIM BR."@es
+	Annotations: bim:Definition "Declare that it is a Notice cataloged in the definition of the National BIM BR Strategy."@en
+	Annotations: bim:Natureza "De Especificação BR"@pt
+	Annotations: bim:Espécie "Requisitos.BR"@pt
+	Annotations: bim:Tema "BR Edital"@pt
+	Annotations: bim:Disciplina "Especificação"@pt
+	Annotations: bim:Chave "Key-IDS-BR-60"
+	SubClassOf: bim:BR.Fichas
+
+
+Class: bim:BR.Fase
+	Annotations: bim:Info "BR.Fase"@pt
+	Annotations: bim:Definição "Declara que é uma Fase catalogada na definição da Estratégia Nacional BIM BR."@pt
+	Annotations: bim:Definición "Declara que es una fase catalogada en la definición de la Estrategia Nacional BIM BR."@es
+	Annotations: bim:Definition "Declare that it is a Phase cataloged in the definition of the National BIM BR Strategy."@en
+	Annotations: bim:Natureza "De Especificação BR"@pt
+	Annotations: bim:Espécie "Requisitos.BR"@pt
+	Annotations: bim:Tema "BR Fase"@pt
+	Annotations: bim:Disciplina "Especificação"@pt
+	Annotations: bim:Chave "Key-IDS-BR-61"
+	Annotations: bim:CódigoABNT "[ 1F ]"
+	SubClassOf: bim:BR.Fichas
+
+
+Class: bim:BR.Glossário
+	Annotations: bim:Info "BR.Glossário"@pt
+	Annotations: bim:Definição "Declara que é uma Sigla ou abreviação catalogada na definição da Estratégia Nacional BIM BR."@pt
+	Annotations: bim:Definición "Declara que es un acrónimo o abreviatura catalogada en la definición de la Estrategia Nacional BIM BR."@es
+	Annotations: bim:Definition "Declare that it is an acronym or abbreviation cataloged in the definition of the National BIM BR Strategy."@en
+	Annotations: bim:Natureza "De Especificação BR"@pt
+	Annotations: bim:Espécie "Requisitos.BR"@pt
+	Annotations: bim:Tema "BR Glossário"@pt
+	Annotations: bim:Disciplina "Especificação"@pt
+	Annotations: bim:Chave "Key-IDS-BR-62"
+	SubClassOf: bim:BR.Fichas
+
+
+Class: bim:BR.Grupo
+	Annotations: bim:Info "BR.Grupo"@pt
+	Annotations: bim:Definição "Declara que é um Grupo catalogado na definição da Estratégia Nacional BIM BR."@pt
+	Annotations: bim:Definición "Declara que es un Grupo clasificado en la definición de la Estrategia Nacional BIM BR."@es
+	Annotations: bim:Definition "Declare that it is a Group classified in the definition of the National BIM BR Strategy."@en
+	Annotations: bim:Natureza "De Especificação BR"@pt
+	Annotations: bim:Espécie "Requisitos.BR"@pt
+	Annotations: bim:Tema "BR Grupo"@pt
+	Annotations: bim:Disciplina "Especificação"@pt
+	Annotations: bim:Chave "Key-IDS-BR-63"
+	SubClassOf: bim:BR.Fichas
+
+
+Class: bim:BR.ID
+	Annotations: bim:Info "BR.ID"@pt
+	Annotations: bim:Definição "Declara que é um ID catalogado na definição da Estratégia Nacional BIM BR."@pt
+	Annotations: bim:Definición "Declara que es un ID catalogado en la definición de la Estrategia Nacional BIM BR."@es
+	Annotations: bim:Definition "Declare that it is an ID cataloged in the definition of the National BIM BR Strategy."@en
+	Annotations: bim:Natureza "De Especificação BR"@pt
+	Annotations: bim:Espécie "Requisitos.BR"@pt
+	Annotations: bim:Tema "BR ID"@pt
+	Annotations: bim:Disciplina "Especificação"@pt
+	Annotations: bim:Chave "Key-IDS-BR-64"
+	SubClassOf: bim:BR.Fichas
+
+
+Class: bim:BR.Modificador
+	Annotations: bim:Info "BR.Modificador"@pt
+	Annotations: bim:Definição "Declara que é um Modificador catalogado na definição da Estratégia Nacional BIM BR."@pt
+	Annotations: bim:Definición "Declara que es un modificador catalogado en la definición de la Estrategia Nacional BIM BR."@es
+	Annotations: bim:Definition "Declare that it is a Modifier cataloged in the definition of the National BIM BR Strategy."@en
+	Annotations: bim:Natureza "De Especificação BR"@pt
+	Annotations: bim:Espécie "Requisitos.BR"@pt
+	Annotations: bim:Tema "BR Modificador"@pt
+	Annotations: bim:Disciplina "Especificação"@pt
+	Annotations: bim:Chave "Key-IDS-BR-65"
+	SubClassOf: bim:BR.Fichas
+
+
+Class: bim:BR.Nacional
+	Annotations: bim:Info "BR.Nacional"@pt
+	Annotations: bim:Definição "Declara que é um Catálogo de requisitos da Estratégia Nacional BIM BR."@pt
+	Annotations: bim:Definición "Declara que es un Catálogo de requisitos da Estrategia Nacional BIM BR."@es
+	Annotations: bim:Definition "Declare that it is a requirement cataloged of the National BIM BR Strategy."@en
+	Annotations: bim:Natureza "De Especificação BR"@pt
+	Annotations: bim:Espécie "Requisitos.BR"@pt
+	Annotations: bim:Tema "BR Nacional"@pt
+	Annotations: bim:Disciplina "Especificação"@pt
+	Annotations: bim:Chave "Key-IDS-BR-66"
+	SubClassOf: bim:BR.Fichas
+
+
+Class: bim:BR.Objeto
+	Annotations: bim:Info "BR.Objeto"@pt
+	Annotations: bim:Definição "Declara que é um Objeto catalogado na definição da Estratégia Nacional BIM BR."@pt
+	Annotations: bim:Definición "Declara que es un Objeto catalogado en la definición de la Estrategia Nacional BIM BR."@es
+	Annotations: bim:Definition "Declare that it is an Object cataloged in the definition of the National BIM BR Strategy."@en
+	Annotations: bim:Natureza "De Especificação BR"@pt
+	Annotations: bim:Espécie "Requisitos.BR"@pt
+	Annotations: bim:Tema "BR Objeto"@pt
+	Annotations: bim:Disciplina "Especificação"@pt
+	Annotations: bim:Chave "Key-IDS-BR-67"
+	SubClassOf: bim:BR.Fichas
+
+
+Class: bim:BR.Parâmetro.Atribuído
+	Annotations: bim:Info "BR.Parâmetro.Atribuído"@pt
+	Annotations: bim:Definição "Declara que é um Item catalogado na definição da Estratégia Nacional BIM BR."@pt
+	Annotations: bim:Definición "Declara que es un Artículo catalogado en la definición de la Estrategia Nacional BIM BR."@es
+	Annotations: bim:Definition "Declare that it is an Item cataloged in the definition of the National BIM BR Strategy."@en
+	Annotations: bim:Natureza "De Especificação BR"@pt
+	Annotations: bim:Espécie "Requisitos.BR"@pt
+	Annotations: bim:Tema "BR Parâmetro Atribuído"@pt
+	Annotations: bim:Disciplina "Especificação"@pt
+	Annotations: bim:Chave "Key-IDS-BR-68"
+	SubClassOf: bim:BR.Fichas
+
+
+Class: bim:BR.Propriedade
+	Annotations: bim:Info "BR.Propriedade"@pt
+	Annotations: bim:Definição "Declara que é um Detalhe catalogado na definição da Estratégia Nacional BIM BR."@pt
+	Annotations: bim:Definición "Declara que es un detalle catalogado en la definición de la Estrategia Nacional BIM BR."@es
+	Annotations: bim:Definition "Declare that it is a Detail cataloged in the definition of the National BIM BR Strategy."@en
+	Annotations: bim:Natureza "De Especificação BR"@pt
+	Annotations: bim:Espécie "Requisitos.BR"@pt
+	Annotations: bim:Tema "BR Propriedade"@pt
+	Annotations: bim:Disciplina "Especificação"@pt
+	Annotations: bim:Chave "Key-IDS-BR-69"
+	SubClassOf: bim:BR.Fichas
+
+
+Class: bim:BR.Regime
+	Annotations: bim:Info "BR.Regime"@pt
+	Annotations: bim:Definição "Declara que é um Regime catalogado na definição da Estratégia Nacional BIM BR."@pt
+	Annotations: bim:Definición "Declara que es un régimen catalogado en la definición de la Estrategia Nacional BIM BR."@es
+	Annotations: bim:Definition "Declare that it is a Regime cataloged in the definition of the National BIM BR Strategy."@en
+	Annotations: bim:Natureza "De Especificação BR"@pt
+	Annotations: bim:Espécie "Requisitos.BR"@pt
+	Annotations: bim:Tema "BR Regime"@pt
+	Annotations: bim:Disciplina "Especificação"@pt
+	Annotations: bim:Chave "Key-IDS-BR-70"
+	SubClassOf: bim:BR.Fichas
+
+
+Class: bim:BR.Requer
+	Annotations: bim:Info "BR.Requer"@pt
+	Annotations: bim:Definição "Declara que é um requisito correspondente à definição da Estratégia Nacional BIM BR."@pt
+	Annotations: bim:Definición "Declara que es un requisito correspondiente a la definición de la Estrategia Nacional BIM BR."@es
+	Annotations: bim:Definition "Declare that it is a requirement corresponding to the definition of the National BIM BR Strategy."@en
+	Annotations: bim:Natureza "De Especificação BR"@pt
+	Annotations: bim:Espécie "Requisitos.BR"@pt
+	Annotations: bim:Tema "BR Requer"@pt
+	Annotations: bim:Disciplina "Especificação"@pt
+	Annotations: bim:Chave "Key-IDS-BR-71"
+	SubClassOf: bim:BR.Fichas
+
+
+Class: bim:BR.Transição
+	Annotations: bim:Info "BR.Transição"@pt
+	Annotations: bim:Definição "Declara que é uma Transição catalogada na definição da Estratégia Nacional BIM BR."@pt
+	Annotations: bim:Definición "Declara que es una transición catalogada en la definición de la Estrategia Nacional BIM BR."@es
+	Annotations: bim:Definition "Declare that it is a Transition cataloged in the definition of the National BIM BR Strategy."@en
+	Annotations: bim:Natureza "De Especificação BR"@pt
+	Annotations: bim:Espécie "Requisitos.BR"@pt
+	Annotations: bim:Tema "BR Transição"@pt
+	Annotations: bim:Disciplina "Especificação"@pt
+	Annotations: bim:Chave "Key-IDS-BR-72"
+	SubClassOf: bim:BR.Fichas
+
+
+Class: bim:BR.Tratamento
+	Annotations: bim:Info "BR.Tratamento"@pt
+	Annotations: bim:Definição "Declara que é um Tratamento catalogado na definição da Estratégia Nacional BIM BR."@pt
+	Annotations: bim:Definición "Declara que es un tratamiento catalogado en la definición de la Estrategia Nacional BIM BR."@es
+	Annotations: bim:Definition "Declare that it is a Treatment cataloged in the definition of the National BIM BR Strategy."@en
+	Annotations: bim:Natureza "De Especificação BR"@pt
+	Annotations: bim:Espécie "Requisitos.BR"@pt
+	Annotations: bim:Tema "BR Tratamento"@pt
+	Annotations: bim:Disciplina "Especificação"@pt
+	Annotations: bim:Chave "Key-IDS-BR-73"
+	SubClassOf: bim:BR.Fichas
+
+
+Class: bim:BR.Uso
+	Annotations: bim:Info "BR.Uso"@pt
+	Annotations: bim:Definição "Declara que é um Uso de BIM catalogado na definição da Estratégia Nacional BIM BR."@pt
+	Annotations: bim:Definición "Declara que es un Uso BIM catalogado en la definición de la Estrategia Nacional BIM BR."@es
+	Annotations: bim:Definition "Declare that it is a BIM Use cataloged in the definition of the National BIM BR Strategy."@en
+	Annotations: bim:Natureza "De Especificação BR"@pt
+	Annotations: bim:Espécie "Requisitos.BR"@pt
+	Annotations: bim:Tema "BR Uso"@pt
+	Annotations: bim:Disciplina "Especificação"@pt
+	Annotations: bim:Chave "Key-IDS-BR-74"
+	SubClassOf: bim:BR.Fichas
+
+
+Class: bim:BR.Específico
+	Annotations: bim:Info "BR.Específico"@pt
+	SubClassOf: bim:Requisitos.BR
+
+
+Class: bim:BR.A.Acabamento
+	Annotations: bim:Info "BR.A.Acabamento"@pt
 	Annotations: bim:Definição "Declara que é um Requisito relativo aos Acabamentos."@pt
 	Annotations: bim:Definición "Declara que es un requisito relacionado con las terminaciones."@es
 	Annotations: bim:Definition "Declare that it is a Requirement related to Finishes."@en
 	Annotations: bim:Natureza "De Especificação BR"@pt
-	Annotations: bim:Espécie "BIMBR.Especificações"@pt
-	Annotations: bim:Tema "BIMBR A Acabamento"@pt
+	Annotations: bim:Espécie "Requisitos.BR"@pt
+	Annotations: bim:Tema "BR A Acabamento"@pt
 	Annotations: bim:Disciplina "Especificação"@pt
 	Annotations: bim:Chave "Key-IDS-BR-75"
-	SubClassOf: bim:BIMBR.Específicas
+	SubClassOf: bim:BR.Específico
 
 
-Class: bim:BIMBR.A.Acabamento.de.Piso
-	Annotations: bim:Info "BIMBR.A.Acabamento.de.Piso"@pt
+Class: bim:BR.A.Acabamento.de.Piso
+	Annotations: bim:Info "BR.A.Acabamento.de.Piso"@pt
 	Annotations: bim:Definição "Declara que é um Requisito relativo aos Acabamentos de Pisos."@pt
 	Annotations: bim:Definición "Declara que es un requisito relacionado con las terminaciones de los pisos."@es
 	Annotations: bim:Definition "Declare that it is a Requirement related to Floor Finishes."@en
 	Annotations: bim:Natureza "De Especificação BR"@pt
-	Annotations: bim:Espécie "BIMBR.Especificações"@pt
-	Annotations: bim:Tema "BIMBR A Acabamento de Piso"@pt
+	Annotations: bim:Espécie "Requisitos.BR"@pt
+	Annotations: bim:Tema "BR A Acabamento de Piso"@pt
 	Annotations: bim:Disciplina "Especificação"@pt
 	Annotations: bim:Chave "Key-IDS-BR-76"
-	SubClassOf: bim:BIMBR.Específicas
+	SubClassOf: bim:BR.Específico
 
 
-Class: bim:BIMBR.A.Ambiente
-	Annotations: bim:Info "BIMBR.A.Ambiente"@pt
+Class: bim:BR.A.Ambiente
+	Annotations: bim:Info "BR.A.Ambiente"@pt
 	Annotations: bim:Definição "Declara que é um Requisito relativo a Ambientes e Programa de Necessidades."@pt
 	Annotations: bim:Definición "Declara que es un requisito relacionado con las salas y locales del Programa de Necesidades."@es
 	Annotations: bim:Definition "Declare that it is a Requirement related to Environments and Program of Needs."@en
 	Annotations: bim:Natureza "De Especificação BR"@pt
-	Annotations: bim:Espécie "BIMBR.Especificações"@pt
-	Annotations: bim:Tema "BIMBR A Ambiente"@pt
+	Annotations: bim:Espécie "Requisitos.BR"@pt
+	Annotations: bim:Tema "BR A Ambiente"@pt
 	Annotations: bim:Disciplina "Especificação"@pt
 	Annotations: bim:Chave "Key-IDS-BR-77"
-	SubClassOf: bim:BIMBR.Específicas
+	SubClassOf: bim:BR.Específico
 
 
-Class: bim:BIMBR.A.Cobertura
-	Annotations: bim:Info "BIMBR.A.Cobertura"@pt
+Class: bim:BR.A.Cobertura
+	Annotations: bim:Info "BR.A.Cobertura"@pt
 	Annotations: bim:Definição "Declara que é um Requisito relativo a Coberturas e Telhados."@pt
 	Annotations: bim:Definición "Declara que es un requisito relacionado con tejados."@es
 	Annotations: bim:Definition "Declare that it is a Requirement related to Roofs and Roofs."@en
 	Annotations: bim:Natureza "De Especificação BR"@pt
-	Annotations: bim:Espécie "BIMBR.Especificações"@pt
-	Annotations: bim:Tema "BIMBR A Cobertura"@pt
+	Annotations: bim:Espécie "Requisitos.BR"@pt
+	Annotations: bim:Tema "BR A Cobertura"@pt
 	Annotations: bim:Disciplina "Especificação"@pt
 	Annotations: bim:Chave "Key-IDS-BR-78"
-	SubClassOf: bim:BIMBR.Específicas
+	SubClassOf: bim:BR.Específico
 
 
-Class: bim:BIMBR.A.Edificação
-	Annotations: bim:Info "BIMBR.A.Edificação"@pt
+Class: bim:BR.A.Edificação
+	Annotations: bim:Info "BR.A.Edificação"@pt
 	Annotations: bim:Definição "Declara que é um Requisito relativo à Edificação."@pt
 	Annotations: bim:Definición "Declara que es un requisito de construcción."@es
 	Annotations: bim:Definition "Declare that it is a Building Requirement."@en
 	Annotations: bim:Natureza "De Especificação BR"@pt
-	Annotations: bim:Espécie "BIMBR.Especificações"@pt
-	Annotations: bim:Tema "BIMBR A Edificação"@pt
+	Annotations: bim:Espécie "Requisitos.BR"@pt
+	Annotations: bim:Tema "BR A Edificação"@pt
 	Annotations: bim:Disciplina "Especificação"@pt
 	Annotations: bim:Chave "Key-IDS-BR-79"
-	SubClassOf: bim:BIMBR.Específicas
+	SubClassOf: bim:BR.Específico
 
 
-Class: bim:BIMBR.A.Edificação.Pavimento
-	Annotations: bim:Info "BIMBR.A.Edificação.Pavimento"@pt
+Class: bim:BR.A.Edificação.Pavimento
+	Annotations: bim:Info "BR.A.Edificação.Pavimento"@pt
 	Annotations: bim:Definição "Declara que é um Requisito relativo aos Pavimentos da Edificação."@pt
 	Annotations: bim:Definición "Declara que es un requisito relacionado con los pisos del edificio."@es
 	Annotations: bim:Definition "Declare that it is a Requirement related to the Building's Floors."@en
 	Annotations: bim:Natureza "De Especificação BR"@pt
-	Annotations: bim:Espécie "BIMBR.Especificações"@pt
-	Annotations: bim:Tema "BIMBR A Edificação Pavimento"@pt
+	Annotations: bim:Espécie "Requisitos.BR"@pt
+	Annotations: bim:Tema "BR A Edificação Pavimento"@pt
 	Annotations: bim:Disciplina "Especificação"@pt
 	Annotations: bim:Chave "Key-IDS-BR-80"
-	SubClassOf: bim:BIMBR.Específicas
+	SubClassOf: bim:BR.Específico
 
 
-Class: bim:BIMBR.A.Escada
-	Annotations: bim:Info "BIMBR.A.Escada"@pt
+Class: bim:BR.A.Escada
+	Annotations: bim:Info "BR.A.Escada"@pt
 	Annotations: bim:Definição "Declara que é um Requisito relativo a Escadas."@pt
 	Annotations: bim:Definición "Declara que es un requisito de escaleras."@es
 	Annotations: bim:Definition "Declare that it is a Ladder Requirement."@en
 	Annotations: bim:Natureza "De Especificação BR"@pt
-	Annotations: bim:Espécie "BIMBR.Especificações"@pt
-	Annotations: bim:Tema "BIMBR A Escada"@pt
+	Annotations: bim:Espécie "Requisitos.BR"@pt
+	Annotations: bim:Tema "BR A Escada"@pt
 	Annotations: bim:Disciplina "Especificação"@pt
 	Annotations: bim:Chave "Key-IDS-BR-81"
-	SubClassOf: bim:BIMBR.Específicas
+	SubClassOf: bim:BR.Específico
 
 
-Class: bim:BIMBR.A.Forro
-	Annotations: bim:Info "BIMBR.A.Forro"@pt
+Class: bim:BR.A.Forro
+	Annotations: bim:Info "BR.A.Forro"@pt
 	Annotations: bim:Definição "Declara que é um Requisito relativo a Forros."@pt
 	Annotations: bim:Definición "Declara que es un requisito relacionado con los forros."@es
 	Annotations: bim:Definition "Declare that it is a Requirement related to Linings."@en
 	Annotations: bim:Natureza "De Especificação BR"@pt
-	Annotations: bim:Espécie "BIMBR.Especificações"@pt
-	Annotations: bim:Tema "BIMBR A Forro"@pt
+	Annotations: bim:Espécie "Requisitos.BR"@pt
+	Annotations: bim:Tema "BR A Forro"@pt
 	Annotations: bim:Disciplina "Especificação"@pt
 	Annotations: bim:Chave "Key-IDS-BR-82"
-	SubClassOf: bim:BIMBR.Específicas
+	SubClassOf: bim:BR.Específico
 
 
-Class: bim:BIMBR.A.Guarda.Corpo
-	Annotations: bim:Info "BIMBR.A.Guarda.Corpo"@pt
+Class: bim:BR.A.Guarda.Corpo
+	Annotations: bim:Info "BR.A.Guarda.Corpo"@pt
 	Annotations: bim:Definição "Declara que é um Requisito relativo a Guarda Corpos."@pt
 	Annotations: bim:Definición "Declara que es un requisito de varandas y pasamanos."@es
 	Annotations: bim:Definition "Declare that it is a Bodyguard Requirement."@en
 	Annotations: bim:Natureza "De Especificação BR"@pt
-	Annotations: bim:Espécie "BIMBR.Especificações"@pt
-	Annotations: bim:Tema "BIMBR A Guarda Corpo"@pt
+	Annotations: bim:Espécie "Requisitos.BR"@pt
+	Annotations: bim:Tema "BR A Guarda Corpo"@pt
 	Annotations: bim:Disciplina "Especificação"@pt
 	Annotations: bim:Chave "Key-IDS-BR-83"
-	SubClassOf: bim:BIMBR.Específicas
+	SubClassOf: bim:BR.Específico
 
 
-Class: bim:BIMBR.A.Janela
-	Annotations: bim:Info "BIMBR.A.Janela"@pt
+Class: bim:BR.A.Janela
+	Annotations: bim:Info "BR.A.Janela"@pt
 	Annotations: bim:Definição "Declara que é um Requisito relativo a Janelas."@pt
 	Annotations: bim:Definición "Declara que es un requisito relacionado con ventanas."@es
 	Annotations: bim:Definition "Declare that it is a Window-related Requirement."@en
 	Annotations: bim:Natureza "De Especificação BR"@pt
-	Annotations: bim:Espécie "BIMBR.Especificações"@pt
-	Annotations: bim:Tema "BIMBR A Janela"@pt
+	Annotations: bim:Espécie "Requisitos.BR"@pt
+	Annotations: bim:Tema "BR A Janela"@pt
 	Annotations: bim:Disciplina "Especificação"@pt
 	Annotations: bim:Chave "Key-IDS-BR-84"
-	SubClassOf: bim:BIMBR.Específicas
+	SubClassOf: bim:BR.Específico
 
 
-Class: bim:BIMBR.A.Parede
-	Annotations: bim:Info "BIMBR.A.Parede"@pt
+Class: bim:BR.A.Parede
+	Annotations: bim:Info "BR.A.Parede"@pt
 	Annotations: bim:Definição "Declara que é um Requisito relativo a Paredes."@pt
 	Annotations: bim:Definición "Declara que es un requisito de paredes."@es
 	Annotations: bim:Definition "Declare that it is a Paredes Requirement."@en
 	Annotations: bim:Natureza "De Especificação BR"@pt
-	Annotations: bim:Espécie "BIMBR.Especificações"@pt
-	Annotations: bim:Tema "BIMBR A Parede"@pt
+	Annotations: bim:Espécie "Requisitos.BR"@pt
+	Annotations: bim:Tema "BR A Parede"@pt
 	Annotations: bim:Disciplina "Especificação"@pt
 	Annotations: bim:Chave "Key-IDS-BR-85"
-	SubClassOf: bim:BIMBR.Específicas
+	SubClassOf: bim:BR.Específico
 
 
-Class: bim:BIMBR.A.Porta
-	Annotations: bim:Info "BIMBR.A.Porta"@pt
+Class: bim:BR.A.Porta
+	Annotations: bim:Info "BR.A.Porta"@pt
 	Annotations: bim:Definição "Declara que é um Requisito relativo a Portas."@pt
 	Annotations: bim:Definición "Declara que es un requisito de puertas."@es
 	Annotations: bim:Definition "Declare that it is a Port Requirement."@en
 	Annotations: bim:Natureza "De Especificação BR"@pt
-	Annotations: bim:Espécie "BIMBR.Especificações"@pt
-	Annotations: bim:Tema "BIMBR A Porta"@pt
+	Annotations: bim:Espécie "Requisitos.BR"@pt
+	Annotations: bim:Tema "BR A Porta"@pt
 	Annotations: bim:Disciplina "Especificação"@pt
 	Annotations: bim:Chave "Key-IDS-BR-86"
-	SubClassOf: bim:BIMBR.Específicas
+	SubClassOf: bim:BR.Específico
 
 
-Class: bim:BIMBR.A.Projeto
-	Annotations: bim:Info "BIMBR.A.Projeto"@pt
+Class: bim:BR.A.Projeto
+	Annotations: bim:Info "BR.A.Projeto"@pt
 	Annotations: bim:Definição "Declara que é um Requisito relativo ao Projeto."@pt
 	Annotations: bim:Definición "Declara que es un requisito relacionado con el proyecto."@es
 	Annotations: bim:Definition "Declare that it is a Requirement related to the Project."@en
 	Annotations: bim:Natureza "De Especificação BR"@pt
-	Annotations: bim:Espécie "BIMBR.Especificações"@pt
-	Annotations: bim:Tema "BIMBR A Projeto"@pt
+	Annotations: bim:Espécie "Requisitos.BR"@pt
+	Annotations: bim:Tema "BR A Projeto"@pt
 	Annotations: bim:Disciplina "Especificação"@pt
 	Annotations: bim:Chave "Key-IDS-BR-87"
-	SubClassOf: bim:BIMBR.Específicas
+	SubClassOf: bim:BR.Específico
 
 
-Class: bim:BIMBR.A.Rampa
-	Annotations: bim:Info "BIMBR.A.Rampa"@pt
+Class: bim:BR.A.Rampa
+	Annotations: bim:Info "BR.A.Rampa"@pt
 	Annotations: bim:Definição "Declara que é um Requisito relativo a Rampas."@pt
 	Annotations: bim:Definición "Declara que es un requisito de rampa."@es
 	Annotations: bim:Definition "Declare that it is a Ramp Requirement."@en
 	Annotations: bim:Natureza "De Especificação BR"@pt
-	Annotations: bim:Espécie "BIMBR.Especificações"@pt
-	Annotations: bim:Tema "BIMBR A Rampa"@pt
+	Annotations: bim:Espécie "Requisitos.BR"@pt
+	Annotations: bim:Tema "BR A Rampa"@pt
 	Annotations: bim:Disciplina "Especificação"@pt
 	Annotations: bim:Chave "Key-IDS-BR-88"
-	SubClassOf: bim:BIMBR.Específicas
+	SubClassOf: bim:BR.Específico
 
 
-Class: bim:BIMBR.A.Terreno
-	Annotations: bim:Info "BIMBR.A.Terreno"@pt
+Class: bim:BR.A.Terreno
+	Annotations: bim:Info "BR.A.Terreno"@pt
 	Annotations: bim:Definição "Declara que é um Requisito relativo ao Terreno."@pt
 	Annotations: bim:Definición "Declara que es un requisito del terreno."@es
 	Annotations: bim:Definition "Declare that it is a Land Requirement."@en
 	Annotations: bim:Natureza "De Especificação BR"@pt
-	Annotations: bim:Espécie "BIMBR.Especificações"@pt
-	Annotations: bim:Tema "BIMBR A Terreno"@pt
+	Annotations: bim:Espécie "Requisitos.BR"@pt
+	Annotations: bim:Tema "BR A Terreno"@pt
 	Annotations: bim:Disciplina "Especificação"@pt
 	Annotations: bim:Chave "Key-IDS-BR-89"
-	SubClassOf: bim:BIMBR.Específicas
+	SubClassOf: bim:BR.Específico
 
 
-Class: bim:BIMBR.A.GIS
-	Annotations: bim:Info "BIMBR.A.GIS"@pt
+Class: bim:BR.A.GIS
+	Annotations: bim:Info "BR.A.GIS"@pt
 	Annotations: bim:Definição "Declara que é um Requisito relativo ao Georreferenciamento do Terreno."@pt
 	Annotations: bim:Definición "Declara que es un requisito de GIS del terreno."@es
 	Annotations: bim:Definition "Declare that it is a GIS Land Requirement."@en
 	Annotations: bim:Natureza "De Especificação BR"@pt
-	Annotations: bim:Espécie "BIMBR.Especificações"@pt
-	Annotations: bim:Tema "BIMBR A GIS"@pt
+	Annotations: bim:Espécie "Requisitos.BR"@pt
+	Annotations: bim:Tema "BR A GIS"@pt
 	Annotations: bim:Disciplina "Especificação"@pt
 	Annotations: bim:Chave "Key-IDS-BR-90"
-	SubClassOf: bim:BIMBR.Específicas
+	SubClassOf: bim:BR.Específico
 
 
-Class: bim:BIMBR.E.Armadura
-	Annotations: bim:Info "BIMBR.E.Armadura"@pt
+Class: bim:BR.E.Armadura
+	Annotations: bim:Info "BR.E.Armadura"@pt
 	Annotations: bim:Definição "Declara que é um Requisito relativo a Armadura."@pt
 	Annotations: bim:Definición "Declara que es un requisito de armadura."@es
 	Annotations: bim:Definition "Declare that it is an Armor Requirement."@en
 	Annotations: bim:Natureza "De Especificação BR"@pt
-	Annotations: bim:Espécie "BIMBR.Especificações"@pt
-	Annotations: bim:Tema "BIMBR E Armadura"@pt
+	Annotations: bim:Espécie "Requisitos.BR"@pt
+	Annotations: bim:Tema "BR E Armadura"@pt
 	Annotations: bim:Disciplina "Especificação"@pt
 	Annotations: bim:Chave "Key-IDS-BR-91"
-	SubClassOf: bim:BIMBR.Específicas
+	SubClassOf: bim:BR.Específico
 
 
-Class: bim:BIMBR.E.Estaca
-	Annotations: bim:Info "BIMBR.E.Estaca"@pt
+Class: bim:BR.E.Estaca
+	Annotations: bim:Info "BR.E.Estaca"@pt
 	Annotations: bim:Definição "Declara que é um Requisito relativo a Estrutura Estacas."@pt
 	Annotations: bim:Definición "Declara que es un requisito relacionado con estacas estructurales."@es
 	Annotations: bim:Definition "Declare that it is a Requirement related to the Stake Structure."@en
 	Annotations: bim:Natureza "De Especificação BR"@pt
-	Annotations: bim:Espécie "BIMBR.Especificações"@pt
-	Annotations: bim:Tema "BIMBR E Estaca"@pt
+	Annotations: bim:Espécie "Requisitos.BR"@pt
+	Annotations: bim:Tema "BR E Estaca"@pt
 	Annotations: bim:Disciplina "Especificação"@pt
 	Annotations: bim:Chave "Key-IDS-BR-92"
-	SubClassOf: bim:BIMBR.Específicas
+	SubClassOf: bim:BR.Específico
 
 
-Class: bim:BIMBR.E.Fundação.Direta
-	Annotations: bim:Info "BIMBR.E.Fundação.Direta"@pt
+Class: bim:BR.E.Fundação.Direta
+	Annotations: bim:Info "BR.E.Fundação.Direta"@pt
 	Annotations: bim:Definição "Declara que é um Requisito relativo a Estrutura Fundação Direta."@pt
 	Annotations: bim:Definición "Declara que es un requisito relacionado con fundaciones directas estructurales."@es
 	Annotations: bim:Definition "Declare that it is a Requirement related to the Direct Foundation Structure."@en
 	Annotations: bim:Natureza "De Especificação BR"@pt
-	Annotations: bim:Espécie "BIMBR.Especificações"@pt
-	Annotations: bim:Tema "BIMBR E Fundação Direta"@pt
+	Annotations: bim:Espécie "Requisitos.BR"@pt
+	Annotations: bim:Tema "BR E Fundação Direta"@pt
 	Annotations: bim:Disciplina "Especificação"@pt
 	Annotations: bim:Chave "Key-IDS-BR-93"
-	SubClassOf: bim:BIMBR.Específicas
+	SubClassOf: bim:BR.Específico
 
 
-Class: bim:BIMBR.E.Laje
-	Annotations: bim:Info "BIMBR.E.Laje"@pt
+Class: bim:BR.E.Laje
+	Annotations: bim:Info "BR.E.Laje"@pt
 	Annotations: bim:Definição "Declara que é um Requisito relativo a Lajes."@pt
 	Annotations: bim:Definición "Declara que es un requisito relacionado con losas estructurales."@es
 	Annotations: bim:Definition "Declare that it is a Requirement related to Lajes."@en
 	Annotations: bim:Natureza "De Especificação BR"@pt
-	Annotations: bim:Espécie "BIMBR.Especificações"@pt
-	Annotations: bim:Tema "BIMBR E Laje"@pt
+	Annotations: bim:Espécie "Requisitos.BR"@pt
+	Annotations: bim:Tema "BR E Laje"@pt
 	Annotations: bim:Disciplina "Especificação"@pt
 	Annotations: bim:Chave "Key-IDS-BR-94"
-	SubClassOf: bim:BIMBR.Específicas
+	SubClassOf: bim:BR.Específico
 
 
-Class: bim:BIMBR.E.Parede
-	Annotations: bim:Info "BIMBR.E.Parede"@pt
+Class: bim:BR.E.Parede
+	Annotations: bim:Info "BR.E.Parede"@pt
 	Annotations: bim:Definição "Declara que é um Requisito relativo a Estrutura Paredes."@pt
 	Annotations: bim:Definición "Declara que es un requisito relacionado con muros estructurales."@es
 	Annotations: bim:Definition "Declare that it is a Requirement related to Wall Structure."@en
 	Annotations: bim:Natureza "De Especificação BR"@pt
-	Annotations: bim:Espécie "BIMBR.Especificações"@pt
-	Annotations: bim:Tema "BIMBR E Parede"@pt
+	Annotations: bim:Espécie "Requisitos.BR"@pt
+	Annotations: bim:Tema "BR E Parede"@pt
 	Annotations: bim:Disciplina "Especificação"@pt
 	Annotations: bim:Chave "Key-IDS-BR-95"
-	SubClassOf: bim:BIMBR.Específicas
+	SubClassOf: bim:BR.Específico
 
 
-Class: bim:BIMBR.E.Pilar
-	Annotations: bim:Info "BIMBR.E.Pilar"@pt
+Class: bim:BR.E.Pilar
+	Annotations: bim:Info "BR.E.Pilar"@pt
 	Annotations: bim:Definição "Declara que é um Requisito relativo a Estrutura Pilares."@pt
 	Annotations: bim:Definición "Declara que es un requisito relacionado con pilares estructurales."@es
 	Annotations: bim:Definition "Declare that it is a Requirement related to the Pillar Structure."@en
 	Annotations: bim:Natureza "De Especificação BR"@pt
-	Annotations: bim:Espécie "BIMBR.Especificações"@pt
-	Annotations: bim:Tema "BIMBR E Pilar"@pt
+	Annotations: bim:Espécie "Requisitos.BR"@pt
+	Annotations: bim:Tema "BR E Pilar"@pt
 	Annotations: bim:Disciplina "Especificação"@pt
 	Annotations: bim:Chave "Key-IDS-BR-96"
-	SubClassOf: bim:BIMBR.Específicas
+	SubClassOf: bim:BR.Específico
 
 
-Class: bim:BIMBR.E.Viga
-	Annotations: bim:Info "BIMBR.E.Viga"@pt
+Class: bim:BR.E.Viga
+	Annotations: bim:Info "BR.E.Viga"@pt
 	Annotations: bim:Definição "Declara que é um Requisito relativo a Vigas."@pt
 	Annotations: bim:Definición "Declara que es un requisito relacionado con vigas estructurales."@es
 	Annotations: bim:Definition "Declare that it is a Requirement related to Beams."@en
 	Annotations: bim:Natureza "De Especificação BR"@pt
-	Annotations: bim:Espécie "BIMBR.Especificações"@pt
-	Annotations: bim:Tema "BIMBR E Viga"@pt
+	Annotations: bim:Espécie "Requisitos.BR"@pt
+	Annotations: bim:Tema "BR E Viga"@pt
 	Annotations: bim:Disciplina "Especificação"@pt
 	Annotations: bim:Chave "Key-IDS-BR-97"
-	SubClassOf: bim:BIMBR.Específicas
+	SubClassOf: bim:BR.Específico
 
 
-Class: bim:BIMBR.I.Avac.Difusor
-	Annotations: bim:Info "BIMBR.I.Avac.Difusor"@pt
+Class: bim:BR.I.Avac.Difusor
+	Annotations: bim:Info "BR.I.Avac.Difusor"@pt
 	Annotations: bim:Definição "Declara que é um Requisito relativo a Avac Difusores."@pt
 	Annotations: bim:Definición "Declara que es un requisito relacionado con difusores y terminales de Avac."@es
 	Annotations: bim:Definition "Declare that it is a requirement related to Avac Diffusers."@en
 	Annotations: bim:Natureza "De Especificação BR"@pt
-	Annotations: bim:Espécie "BIMBR.Especificações"@pt
-	Annotations: bim:Tema "BIMBR I Avac Difusor"@pt
+	Annotations: bim:Espécie "Requisitos.BR"@pt
+	Annotations: bim:Tema "BR I Avac Difusor"@pt
 	Annotations: bim:Disciplina "Especificação"@pt
 	Annotations: bim:Chave "Key-IDS-BR-98"
-	SubClassOf: bim:BIMBR.Específicas
+	SubClassOf: bim:BR.Específico
 
 
-Class: bim:BIMBR.I.Avac.Duto
-	Annotations: bim:Info "BIMBR.I.Avac.Duto"@pt
+Class: bim:BR.I.Avac.Duto
+	Annotations: bim:Info "BR.I.Avac.Duto"@pt
 	Annotations: bim:Definição "Declara que é um Requisito relativo a Avac Dutos."@pt
 	Annotations: bim:Definición "Declara que es un requisito relacionado con conductos de Avac."@es
 	Annotations: bim:Definition "Declare that it is a Requirement related to Avac Ducts."@en
 	Annotations: bim:Natureza "De Especificação BR"@pt
-	Annotations: bim:Espécie "BIMBR.Especificações"@pt
-	Annotations: bim:Tema "BIMBR I Avac Duto"@pt
+	Annotations: bim:Espécie "Requisitos.BR"@pt
+	Annotations: bim:Tema "BR I Avac Duto"@pt
 	Annotations: bim:Disciplina "Especificação"@pt
 	Annotations: bim:Chave "Key-IDS-BR-99"
-	SubClassOf: bim:BIMBR.Específicas
+	SubClassOf: bim:BR.Específico
 
 
-Class: bim:BIMBR.I.Avac.Equipamento
-	Annotations: bim:Info "BIMBR.I.Avac.Equipamento"@pt
+Class: bim:BR.I.Avac.Equipamento
+	Annotations: bim:Info "BR.I.Avac.Equipamento"@pt
 	Annotations: bim:Definição "Declara que é um Requisito relativo a Avac Equipamentos."@pt
 	Annotations: bim:Definición "Declara que es un requisito relacionado con equipos de AVAC."@es
 	Annotations: bim:Definition "Declare that it is a Requirement related to AVAC Equipment."@en
 	Annotations: bim:Natureza "De Especificação BR"@pt
-	Annotations: bim:Espécie "BIMBR.Especificações"@pt
-	Annotations: bim:Tema "BIMBR I Avac Equipamento"@pt
+	Annotations: bim:Espécie "Requisitos.BR"@pt
+	Annotations: bim:Tema "BR I Avac Equipamento"@pt
 	Annotations: bim:Disciplina "Especificação"@pt
 	Annotations: bim:Chave "Key-IDS-BR-100"
-	SubClassOf: bim:BIMBR.Específicas
+	SubClassOf: bim:BR.Específico
 
 
-Class: bim:BIMBR.I.Elétrica.Circuito
-	Annotations: bim:Info "BIMBR.I.Elétrica.Circuito"@pt
+Class: bim:BR.I.Elétrica.Circuito
+	Annotations: bim:Info "BR.I.Elétrica.Circuito"@pt
 	Annotations: bim:Definição "Declara que é um Requisito relativo a Elétrica Circuitos."@pt
 	Annotations: bim:Definición "Declara que es un requisito relacionado con circuitos eléctricos."@es
 	Annotations: bim:Definition "Declare that it is a Requirement related to Electrical Circuits."@en
 	Annotations: bim:Natureza "De Especificação BR"@pt
-	Annotations: bim:Espécie "BIMBR.Especificações"@pt
-	Annotations: bim:Tema "BIMBR I Elétrica Circuito"@pt
+	Annotations: bim:Espécie "Requisitos.BR"@pt
+	Annotations: bim:Tema "BR I Elétrica Circuito"@pt
 	Annotations: bim:Disciplina "Especificação"@pt
 	Annotations: bim:Chave "Key-IDS-BR-101"
-	SubClassOf: bim:BIMBR.Específicas
+	SubClassOf: bim:BR.Específico
 
 
-Class: bim:BIMBR.I.Elétrica.Disjuntor
-	Annotations: bim:Info "BIMBR.I.Elétrica.Disjuntor"@pt
+Class: bim:BR.I.Elétrica.Disjuntor
+	Annotations: bim:Info "BR.I.Elétrica.Disjuntor"@pt
 	Annotations: bim:Definição "Declara que é um Requisito relativo a Elétrica Disjuntores."@pt
 	Annotations: bim:Definición "Declara que es un requisito relacionado con interruptores eléctricos."@es
 	Annotations: bim:Definition "Declare that it is a requirement related to electrical circuit breakers."@en
 	Annotations: bim:Natureza "De Especificação BR"@pt
-	Annotations: bim:Espécie "BIMBR.Especificações"@pt
-	Annotations: bim:Tema "BIMBR I Elétrica Disjuntor"@pt
+	Annotations: bim:Espécie "Requisitos.BR"@pt
+	Annotations: bim:Tema "BR I Elétrica Disjuntor"@pt
 	Annotations: bim:Disciplina "Especificação"@pt
 	Annotations: bim:Chave "Key-IDS-BR-102"
-	SubClassOf: bim:BIMBR.Específicas
+	SubClassOf: bim:BR.Específico
 
 
-Class: bim:BIMBR.I.Elétrica.Eletroduto
-	Annotations: bim:Info "BIMBR.I.Elétrica.Eletroduto"@pt
+Class: bim:BR.I.Elétrica.Eletroduto
+	Annotations: bim:Info "BR.I.Elétrica.Eletroduto"@pt
 	Annotations: bim:Definição "Declara que é um Requisito relativo a Elétrica Eletrodutos."@pt
 	Annotations: bim:Definición "Declara que es un requisito relacionado con conductos de eléctrica."@es
 	Annotations: bim:Definition "Declare that it is a Requirement related to Electrical Pipelines."@en
 	Annotations: bim:Natureza "De Especificação BR"@pt
-	Annotations: bim:Espécie "BIMBR.Especificações"@pt
-	Annotations: bim:Tema "BIMBR I Elétrica Eletroduto"@pt
+	Annotations: bim:Espécie "Requisitos.BR"@pt
+	Annotations: bim:Tema "BR I Elétrica Eletroduto"@pt
 	Annotations: bim:Disciplina "Especificação"@pt
 	Annotations: bim:Chave "Key-IDS-BR-103"
-	SubClassOf: bim:BIMBR.Específicas
+	SubClassOf: bim:BR.Específico
 
 
-Class: bim:BIMBR.I.Elétrica.Interruptor
-	Annotations: bim:Info "BIMBR.I.Elétrica.Interruptor"@pt
+Class: bim:BR.I.Elétrica.Interruptor
+	Annotations: bim:Info "BR.I.Elétrica.Interruptor"@pt
 	Annotations: bim:Definição "Declara que é um Requisito relativo a Elétrica Interruptores."@pt
 	Annotations: bim:Definición "Declara que es un requisito relacionado con interruptores eléctricos."@es
 	Annotations: bim:Definition "Declare that it is a requirement related to Electrical Switches."@en
 	Annotations: bim:Natureza "De Especificação BR"@pt
-	Annotations: bim:Espécie "BIMBR.Especificações"@pt
-	Annotations: bim:Tema "BIMBR I Elétrica Interruptor"@pt
+	Annotations: bim:Espécie "Requisitos.BR"@pt
+	Annotations: bim:Tema "BR I Elétrica Interruptor"@pt
 	Annotations: bim:Disciplina "Especificação"@pt
 	Annotations: bim:Chave "Key-IDS-BR-104"
-	SubClassOf: bim:BIMBR.Específicas
+	SubClassOf: bim:BR.Específico
 
 
-Class: bim:BIMBR.I.Elétrica.Quadro
-	Annotations: bim:Info "BIMBR.I.Elétrica.Quadro"@pt
+Class: bim:BR.I.Elétrica.Quadro
+	Annotations: bim:Info "BR.I.Elétrica.Quadro"@pt
 	Annotations: bim:Definição "Declara que é um Requisito relativo a Elétrica Quadros."@pt
 	Annotations: bim:Definición "Declara que es un requisito relacionado con quadros e tableros eléctricos."@es
 	Annotations: bim:Definition "Declare that it is a Requirement related to Electrical Frames."@en
 	Annotations: bim:Natureza "De Especificação BR"@pt
-	Annotations: bim:Espécie "BIMBR.Especificações"@pt
-	Annotations: bim:Tema "BIMBR I Elétrica Quadro"@pt
+	Annotations: bim:Espécie "Requisitos.BR"@pt
+	Annotations: bim:Tema "BR I Elétrica Quadro"@pt
 	Annotations: bim:Disciplina "Especificação"@pt
 	Annotations: bim:Chave "Key-IDS-BR-105"
-	SubClassOf: bim:BIMBR.Específicas
+	SubClassOf: bim:BR.Específico
 
 
-Class: bim:BIMBR.I.Elétrica.Tomada
-	Annotations: bim:Info "BIMBR.I.Elétrica.Tomada"@pt
+Class: bim:BR.I.Elétrica.Tomada
+	Annotations: bim:Info "BR.I.Elétrica.Tomada"@pt
 	Annotations: bim:Definição "Declara que é um Requisito relativo a Elétrica Tomadas."@pt
 	Annotations: bim:Definición "Declara que es un requisito relacionado con enchufes eléctricos."@es
 	Annotations: bim:Definition "Declare that it is a Requirement related to electrical outlets."@en
 	Annotations: bim:Natureza "De Especificação BR"@pt
-	Annotations: bim:Espécie "BIMBR.Especificações"@pt
-	Annotations: bim:Tema "BIMBR I Elétrica Tomada"@pt
+	Annotations: bim:Espécie "Requisitos.BR"@pt
+	Annotations: bim:Tema "BR I Elétrica Tomada"@pt
 	Annotations: bim:Disciplina "Especificação"@pt
 	Annotations: bim:Chave "Key-IDS-BR-106"
-	SubClassOf: bim:BIMBR.Específicas
+	SubClassOf: bim:BR.Específico
 
 
-Class: bim:BIMBR.I.Equipamento.Sanitário
-	Annotations: bim:Info "BIMBR.I.Equipamento.Sanitário"@pt
+Class: bim:BR.I.Equipamento.Sanitário
+	Annotations: bim:Info "BR.I.Equipamento.Sanitário"@pt
 	Annotations: bim:Definição "Declara que é um Requisito relativo a Equipamento Sanitário."@pt
 	Annotations: bim:Definición "Declara que es un requisito relacionado con equipamiento sanitario."@es
 	Annotations: bim:Definition "Declare that it is a Requirement related to Sanitary Equipment."@en
 	Annotations: bim:Natureza "De Especificação BR"@pt
-	Annotations: bim:Espécie "BIMBR.Especificações"@pt
-	Annotations: bim:Tema "BIMBR I Equipamento Sanitário"@pt
+	Annotations: bim:Espécie "Requisitos.BR"@pt
+	Annotations: bim:Tema "BR I Equipamento Sanitário"@pt
 	Annotations: bim:Disciplina "Especificação"@pt
 	Annotations: bim:Chave "Key-IDS-BR-107"
-	SubClassOf: bim:BIMBR.Específicas
+	SubClassOf: bim:BR.Específico
 
 
-Class: bim:BIMBR.I.Esgotos.Caixa
-	Annotations: bim:Info "BIMBR.I.Esgotos.Caixa"@pt
+Class: bim:BR.I.Esgotos.Caixa
+	Annotations: bim:Info "BR.I.Esgotos.Caixa"@pt
 	Annotations: bim:Definição "Declara que é um Requisito relativo a Esgotos Caixas."@pt
 	Annotations: bim:Definición "Declara que es un requisito relacionado con cajas de desagües."@es
 	Annotations: bim:Definition "Declare that it is a Requirement related to Sewage Boxes."@en
 	Annotations: bim:Natureza "De Especificação BR"@pt
-	Annotations: bim:Espécie "BIMBR.Especificações"@pt
-	Annotations: bim:Tema "BIMBR I Esgotos Caixa"@pt
+	Annotations: bim:Espécie "Requisitos.BR"@pt
+	Annotations: bim:Tema "BR I Esgotos Caixa"@pt
 	Annotations: bim:Disciplina "Especificação"@pt
 	Annotations: bim:Chave "Key-IDS-BR-108"
-	SubClassOf: bim:BIMBR.Específicas
+	SubClassOf: bim:BR.Específico
 
 
-Class: bim:BIMBR.I.Esgotos.Tubo
-	Annotations: bim:Info "BIMBR.I.Esgotos.Tubo"@pt
+Class: bim:BR.I.Esgotos.Tubo
+	Annotations: bim:Info "BR.I.Esgotos.Tubo"@pt
 	Annotations: bim:Definição "Declara que é um Requisito relativo a Esgotos Tubulações."@pt
 	Annotations: bim:Definición "Declara que es un requisito relacionado con tuberías de desagües"@es
 	Annotations: bim:Definition "Declare that it is a Requirement related to Sewage Pipelines."@en
 	Annotations: bim:Natureza "De Especificação BR"@pt
-	Annotations: bim:Espécie "BIMBR.Especificações"@pt
-	Annotations: bim:Tema "BIMBR I Esgotos Tubo"@pt
+	Annotations: bim:Espécie "Requisitos.BR"@pt
+	Annotations: bim:Tema "BR I Esgotos Tubo"@pt
 	Annotations: bim:Disciplina "Especificação"@pt
 	Annotations: bim:Chave "Key-IDS-BR-109"
-	SubClassOf: bim:BIMBR.Específicas
+	SubClassOf: bim:BR.Específico
 
 
-Class: bim:BIMBR.I.Hidráulica.Conexão
-	Annotations: bim:Info "BIMBR.I.Hidráulica.Conexão"@pt
+Class: bim:BR.I.Hidráulica.Conexão
+	Annotations: bim:Info "BR.I.Hidráulica.Conexão"@pt
 	Annotations: bim:Definição "Declara que é um Requisito relativo a Hidráulica Conexões."@pt
 	Annotations: bim:Definición "Declara que es un requisito relacionado con conexiones hidráulicas."@es
 	Annotations: bim:Definition "Declare that it is a Requirement related to Hydraulic Connections."@en
 	Annotations: bim:Natureza "De Especificação BR"@pt
-	Annotations: bim:Espécie "BIMBR.Especificações"@pt
-	Annotations: bim:Tema "BIMBR I Hidráulica Conexão"@pt
+	Annotations: bim:Espécie "Requisitos.BR"@pt
+	Annotations: bim:Tema "BR I Hidráulica Conexão"@pt
 	Annotations: bim:Disciplina "Especificação"@pt
 	Annotations: bim:Chave "Key-IDS-BR-110"
-	SubClassOf: bim:BIMBR.Específicas
+	SubClassOf: bim:BR.Específico
 
 
-Class: bim:BIMBR.I.Hidráulica.Registro
-	Annotations: bim:Info "BIMBR.I.Hidráulica.Registro"@pt
+Class: bim:BR.I.Hidráulica.Registro
+	Annotations: bim:Info "BR.I.Hidráulica.Registro"@pt
 	Annotations: bim:Definição "Declara que é um Requisito relativo a Hidráulica Válvulas e Registros."@pt
 	Annotations: bim:Definición "Declara que es un requisito relacionado con registros y válvulas hidráulicas."@es
 	Annotations: bim:Definition "Declare that it is a requirement related to Hydraulic Valves and Valves."@en
 	Annotations: bim:Natureza "De Especificação BR"@pt
-	Annotations: bim:Espécie "BIMBR.Especificações"@pt
-	Annotations: bim:Tema "BIMBR I Hidráulica Registro"@pt
+	Annotations: bim:Espécie "Requisitos.BR"@pt
+	Annotations: bim:Tema "BR I Hidráulica Registro"@pt
 	Annotations: bim:Disciplina "Especificação"@pt
 	Annotations: bim:Chave "Key-IDS-BR-111"
-	SubClassOf: bim:BIMBR.Específicas
+	SubClassOf: bim:BR.Específico
 
 
-Class: bim:BIMBR.I.Hidráulica.Reserva
-	Annotations: bim:Info "BIMBR.I.Hidráulica.Reserva"@pt
+Class: bim:BR.I.Hidráulica.Reserva
+	Annotations: bim:Info "BR.I.Hidráulica.Reserva"@pt
 	Annotations: bim:Definição "Declara que é um Requisito relativo a Hidráulica Reservatórios."@pt
 	Annotations: bim:Definición "Declara que es un requisito relacionado con tanques de agua."@es
 	Annotations: bim:Definition "Declare that it is a Requirement related to Hydraulic Reservoirs."@en
 	Annotations: bim:Natureza "De Especificação BR"@pt
-	Annotations: bim:Espécie "BIMBR.Especificações"@pt
-	Annotations: bim:Tema "BIMBR I Hidráulica Reserva"@pt
+	Annotations: bim:Espécie "Requisitos.BR"@pt
+	Annotations: bim:Tema "BR I Hidráulica Reserva"@pt
 	Annotations: bim:Disciplina "Especificação"@pt
 	Annotations: bim:Chave "Key-IDS-BR-112"
-	SubClassOf: bim:BIMBR.Específicas
+	SubClassOf: bim:BR.Específico
 
 
-Class: bim:BIMBR.I.Hidráulica.Tubo
-	Annotations: bim:Info "BIMBR.I.Hidráulica.Tubo"@pt
+Class: bim:BR.I.Hidráulica.Tubo
+	Annotations: bim:Info "BR.I.Hidráulica.Tubo"@pt
 	Annotations: bim:Definição "Declara que é um Requisito relativo a Hidráulica Tubulações."@pt
 	Annotations: bim:Definición "Declara que es un requisito relacionado con tuberías hidráulicas."@es
 	Annotations: bim:Definition "Declare that it is a requirement related to Hydraulic Pipelines."@en
 	Annotations: bim:Natureza "De Especificação BR"@pt
-	Annotations: bim:Espécie "BIMBR.Especificações"@pt
-	Annotations: bim:Tema "BIMBR I Hidráulica Tubo"@pt
+	Annotations: bim:Espécie "Requisitos.BR"@pt
+	Annotations: bim:Tema "BR I Hidráulica Tubo"@pt
 	Annotations: bim:Disciplina "Especificação"@pt
 	Annotations: bim:Chave "Key-IDS-BR-113"
-	SubClassOf: bim:BIMBR.Específicas
+	SubClassOf: bim:BR.Específico
 
 
-Class: bim:BIMBR.I.Luminotécnica
-	Annotations: bim:Info "BIMBR.I.Luminotécnica"@pt
+Class: bim:BR.I.Luminotécnica
+	Annotations: bim:Info "BR.I.Luminotécnica"@pt
 	Annotations: bim:Definição "Declara que é um Requisito relativo a elementos de Luminotécnica."@pt
 	Annotations: bim:Definición "Declara que es un requisito relacionado con técnicas de iluminación."@es
 	Annotations: bim:Definition "Declare that it is a Requirement related to lighting technics."@en
 	Annotations: bim:Natureza "De Especificação BR"@pt
-	Annotations: bim:Espécie "BIMBR.Especificações"@pt
-	Annotations: bim:Tema "BIMBR I Luminotécnica"@pt
+	Annotations: bim:Espécie "Requisitos.BR"@pt
+	Annotations: bim:Tema "BR I Luminotécnica"@pt
 	Annotations: bim:Disciplina "Especificação"@pt
 	Annotations: bim:Chave "Key-IDS-BR-114"
-	SubClassOf: bim:BIMBR.Específicas
+	SubClassOf: bim:BR.Específico
 
 
-Class: bim:BIMBR.P.Incêndio.Combate
-	Annotations: bim:Info "BIMBR.P.Incêndio.Combate"@pt
+Class: bim:BR.P.Incêndio.Combate
+	Annotations: bim:Info "BR.P.Incêndio.Combate"@pt
 	Annotations: bim:Definição "Declara que é um Requisito relativo a Incêndio Combate."@pt
 	Annotations: bim:Definición "Declara que es un requisito relacionado con dispositivos de combate a incendios."@es
 	Annotations: bim:Definition "Declare that it is a Requirement related to Fire Fighting."@en
 	Annotations: bim:Natureza "De Especificação BR"@pt
-	Annotations: bim:Espécie "BIMBR.Especificações"@pt
-	Annotations: bim:Tema "BIMBR P Incêndio Combate"@pt
+	Annotations: bim:Espécie "Requisitos.BR"@pt
+	Annotations: bim:Tema "BR P Incêndio Combate"@pt
 	Annotations: bim:Disciplina "Especificação"@pt
 	Annotations: bim:Chave "Key-IDS-BR-115"
-	SubClassOf: bim:BIMBR.Específicas
+	SubClassOf: bim:BR.Específico
 
 
-Class: bim:BIMBR.P.Incêndio.Detector
-	Annotations: bim:Info "BIMBR.P.Incêndio.Detector"@pt
+Class: bim:BR.P.Incêndio.Detector
+	Annotations: bim:Info "BR.P.Incêndio.Detector"@pt
 	Annotations: bim:Definição "Declara que é um Requisito relativo a Incêndio Detectores."@pt
 	Annotations: bim:Definición "Declara que es un requisito relacionado con detectores para el combate a incendio."@es
 	Annotations: bim:Definition "Declare that it is a Requirement related to Fire Detectors."@en
 	Annotations: bim:Natureza "De Especificação BR"@pt
-	Annotations: bim:Espécie "BIMBR.Especificações"@pt
-	Annotations: bim:Tema "BIMBR P Incêndio Detector"@pt
+	Annotations: bim:Espécie "Requisitos.BR"@pt
+	Annotations: bim:Tema "BR P Incêndio Detector"@pt
 	Annotations: bim:Disciplina "Especificação"@pt
 	Annotations: bim:Chave "Key-IDS-BR-116"
-	SubClassOf: bim:BIMBR.Específicas
+	SubClassOf: bim:BR.Específico
 
 
-Class: bim:BIMBR.P.SPDA
-	Annotations: bim:Info "BIMBR.P.SPDA"@pt
+Class: bim:BR.P.SPDA
+	Annotations: bim:Info "BR.P.SPDA"@pt
 	Annotations: bim:Definição "Declara que é um Requisito relativo a SPDA."@pt
 	Annotations: bim:Definición "Declara que es un requisito relacionado con descargas atmosféricas SPDA."@es
 	Annotations: bim:Definition "Declare that it is a requirement related to SPDA."@en
 	Annotations: bim:Natureza "De Especificação BR"@pt
-	Annotations: bim:Espécie "BIMBR.Especificações"@pt
-	Annotations: bim:Tema "BIMBR P SPDA"@pt
+	Annotations: bim:Espécie "Requisitos.BR"@pt
+	Annotations: bim:Tema "BR P SPDA"@pt
 	Annotations: bim:Disciplina "Especificação"@pt
 	Annotations: bim:Chave "Key-IDS-BR-117"
-	SubClassOf: bim:BIMBR.Específicas
+	SubClassOf: bim:BR.Específico
 
 
-Class: bim:BIMBR.Disciplinares
-	Annotations: bim:Info "BIMBR.Disciplinares"@pt
-	SubClassOf: bim:BIMBR.Especificações
+Class: bim:BR.Disciplinar
+	Annotations: bim:Info "BR.Disciplinar"@pt
+	SubClassOf: bim:Requisitos.BR
 
 
-Class: bim:BIMBR.Predial
-	Annotations: bim:Info "BIMBR.Predial"@pt
+Class: bim:BR.Predial
+	Annotations: bim:Info "BR.Predial"@pt
 	Annotations: bim:Definição "Declara que é uma Especificação Predial catalogada pela da Estratégia Nacional BIM BR."@pt
 	Annotations: bim:Definición "Declara que es una Especificación de Edificio catalogada por la Estrategia Nacional BIM BR."@es
 	Annotations: bim:Definition "Declare that it is a Building Specification cataloged by the National BIM BR Strategy."@en
 	Annotations: bim:Natureza "De Especificação BR"@pt
-	Annotations: bim:Espécie "BIMBR.Especificações"@pt
-	Annotations: bim:Tema "BIMBR Predial"@pt
+	Annotations: bim:Espécie "Requisitos.BR"@pt
+	Annotations: bim:Tema "BR Predial"@pt
 	Annotations: bim:Disciplina "Especificação"@pt
 	Annotations: bim:Chave "Key-IDS-BR-118"
-	SubClassOf: bim:BIMBR.Disciplinares
+	SubClassOf: bim:BR.Disciplinar
 
 
-Class: bim:BIMBR.Espacial
-	Annotations: bim:Info "BIMBR.Espacial"@pt
+Class: bim:BR.Espacial
+	Annotations: bim:Info "BR.Espacial"@pt
 	Annotations: bim:Definição "Declara que é uma Especificação Espacial Funcional catalogada pela da Estratégia Nacional BIM BR."@pt
 	Annotations: bim:Definición "Declara que es una Especificación Espacial Funcional catalogada por la Estrategia Nacional BIM BR."@es
 	Annotations: bim:Definition "Declare that it is a Functional Spatial Specification cataloged by the National BIM BR Strategy."@en
 	Annotations: bim:Natureza "De Especificação BR"@pt
-	Annotations: bim:Espécie "BIMBR.Especificações"@pt
-	Annotations: bim:Tema "BIMBR Espacial"@pt
+	Annotations: bim:Espécie "Requisitos.BR"@pt
+	Annotations: bim:Tema "BR Espacial"@pt
 	Annotations: bim:Disciplina "Especificação"@pt
 	Annotations: bim:Chave "Key-IDS-BR-119"
-	SubClassOf: bim:BIMBR.Disciplinares
+	SubClassOf: bim:BR.Disciplinar
 
 
-Class: bim:BIMBR.Terreno
-	Annotations: bim:Info "BIMBR.Terreno"@pt
+Class: bim:BR.Terreno
+	Annotations: bim:Info "BR.Terreno"@pt
 	Annotations: bim:Definição "Declara que é uma Especificação do Terreno catalogado pela da Estratégia Nacional BIM BR."@pt
 	Annotations: bim:Definición "Declara que es una Especificación del Terreno catalogada por la Estrategia Nacional BIM BR."@es
 	Annotations: bim:Definition "Declare that it is a Site Specification cataloged by the National BIM BR Strategy."@en
 	Annotations: bim:Natureza "De Especificação BR"@pt
-	Annotations: bim:Espécie "BIMBR.Especificações"@pt
-	Annotations: bim:Tema "BIMBR Terreno"@pt
+	Annotations: bim:Espécie "Requisitos.BR"@pt
+	Annotations: bim:Tema "BR Terreno"@pt
 	Annotations: bim:Disciplina "Especificação"@pt
 	Annotations: bim:Chave "Key-IDS-BR-120"
-	SubClassOf: bim:BIMBR.Disciplinares
+	SubClassOf: bim:BR.Disciplinar
 
 
-Class: bim:BIMBR.Geo
-	Annotations: bim:Info "BIMBR.Geo"@pt
+Class: bim:BR.Geo
+	Annotations: bim:Info "BR.Geo"@pt
 	Annotations: bim:Definição "Declara que é uma Especificação de Georreferenciamento (GIS) catalogado pela da Estratégia Nacional BIM BR."@pt
 	Annotations: bim:Definición "Declara que es una Especificación de Georreferenciación (GIS) catalogada por la Estrategia Nacional BIM BR."@es
 	Annotations: bim:Definition "Declare that it is a GIS Specification cataloged by the National BIM BR Strategy."@en
 	Annotations: bim:Natureza "De Especificação BR"@pt
-	Annotations: bim:Espécie "BIMBR.Especificações"@pt
-	Annotations: bim:Tema "BIMBR Geo"@pt
+	Annotations: bim:Espécie "Requisitos.BR"@pt
+	Annotations: bim:Tema "BR Geo"@pt
 	Annotations: bim:Disciplina "Especificação"@pt
 	Annotations: bim:Chave "Key-IDS-BR-121"
-	SubClassOf: bim:BIMBR.Disciplinares
+	SubClassOf: bim:BR.Disciplinar
 
 
-Class: bim:BIMBR.Projetual
-	Annotations: bim:Info "BIMBR.Projetual"@pt
+Class: bim:BR.Projetual
+	Annotations: bim:Info "BR.Projetual"@pt
 	Annotations: bim:Definição "Declara que é uma Especificação de Projeto catalogado pela da Estratégia Nacional BIM BR."@pt
 	Annotations: bim:Definición "Declara que es una Especificación de Proyecto catalogada por la Estrategia Nacional BIM BR."@es
 	Annotations: bim:Definition "Declare that it is a Project Specification cataloged by the National BIM BR Strategy."@en
 	Annotations: bim:Natureza "De Especificação BR"@pt
-	Annotations: bim:Espécie "BIMBR.Especificações"@pt
-	Annotations: bim:Tema "BIMBR Projetual"@pt
+	Annotations: bim:Espécie "Requisitos.BR"@pt
+	Annotations: bim:Tema "BR Projetual"@pt
 	Annotations: bim:Disciplina "Especificação"@pt
 	Annotations: bim:Chave "Key-IDS-BR-122"
-	SubClassOf: bim:BIMBR.Disciplinares
+	SubClassOf: bim:BR.Disciplinar
 
 
-Class: bim:BIMBR.Luminotécnica
-	Annotations: bim:Info "BIMBR.Luminotécnica"@pt
+Class: bim:BR.Luminotécnica
+	Annotations: bim:Info "BR.Luminotécnica"@pt
 	Annotations: bim:Definição "Declara que é uma Especificação de Luminitécnica catalogada pela da Estratégia Nacional BIM BR."@pt
 	Annotations: bim:Definición "Declara que es una Especificación de Luminitechnics catalogada por la Estrategia Nacional BIM BR."@es
 	Annotations: bim:Definition "Declares that it is a Luminitechnics Specification cataloged by the National BIM BR Strategy."@en
 	Annotations: bim:Natureza "De Especificação BR"@pt
-	Annotations: bim:Espécie "BIMBR.Especificações"@pt
-	Annotations: bim:Tema "BIMBR Luminotécnica"@pt
+	Annotations: bim:Espécie "Requisitos.BR"@pt
+	Annotations: bim:Tema "BR Luminotécnica"@pt
 	Annotations: bim:Disciplina "Especificação"@pt
 	Annotations: bim:Chave "Key-IDS-BR-123"
-	SubClassOf: bim:BIMBR.Disciplinares
+	SubClassOf: bim:BR.Disciplinar
 
 
-Class: bim:BIMBR.Incêndio
-	Annotations: bim:Info "BIMBR.Incêndio"@pt
+Class: bim:BR.Incêndio
+	Annotations: bim:Info "BR.Incêndio"@pt
 	Annotations: bim:Definição "Declara que é uma Especificação de Incêndio catalogado pela da Estratégia Nacional BIM BR."@pt
 	Annotations: bim:Definición "Declara que es una Especificación de Incendio catalogada por la Estrategia Nacional BIM BR."@es
 	Annotations: bim:Definition "Declares that it is a Fire Specification cataloged by the National BIM BR Strategy."@en
 	Annotations: bim:Natureza "De Especificação BR"@pt
-	Annotations: bim:Espécie "BIMBR.Especificações"@pt
-	Annotations: bim:Tema "BIMBR Incêndio"@pt
+	Annotations: bim:Espécie "Requisitos.BR"@pt
+	Annotations: bim:Tema "BR Incêndio"@pt
 	Annotations: bim:Disciplina "Especificação"@pt
 	Annotations: bim:Chave "Key-IDS-BR-124"
-	SubClassOf: bim:BIMBR.Disciplinares
+	SubClassOf: bim:BR.Disciplinar
 
 
-Class: bim:BIMBR.Prot.Atmosférica
-	Annotations: bim:Info "BIMBR.Prot.Atmosférica"@pt
+Class: bim:BR.Prot.Atmosférica
+	Annotations: bim:Info "BR.Prot.Atmosférica"@pt
 	Annotations: bim:Definição "Declara que é uma Especificação de Proteção Atmosférica catalogada pela da Estratégia Nacional BIM BR."@pt
 	Annotations: bim:Definición "Declara que es una Especificación de Protección Atmosférica catalogada por la Estrategia Nacional BIM BR."@es
 	Annotations: bim:Definition "Declares that it is an Atmospheric Protection Specification cataloged by the National BIM BR Strategy."@en
 	Annotations: bim:Natureza "De Especificação BR"@pt
-	Annotations: bim:Espécie "BIMBR.Especificações"@pt
-	Annotations: bim:Tema "BIMBR Prot Atmosférica"@pt
+	Annotations: bim:Espécie "Requisitos.BR"@pt
+	Annotations: bim:Tema "BR Prot Atmosférica"@pt
 	Annotations: bim:Disciplina "Especificação"@pt
 	Annotations: bim:Chave "Key-IDS-BR-125"
-	SubClassOf: bim:BIMBR.Disciplinares
+	SubClassOf: bim:BR.Disciplinar
 
 
-Class: bim:BIMBR.Arquitetura
-	Annotations: bim:Info "BIMBR.Arquitetura"@pt
+Class: bim:BR.Arquitetura
+	Annotations: bim:Info "BR.Arquitetura"@pt
 	Annotations: bim:Definição "Declara que é uma Especificação de Arquitetura catalogado pela da Estratégia Nacional BIM BR."@pt
 	Annotations: bim:Definición "Declara que es una Especificación de Arquitectura catalogada por la Estrategia Nacional BIM BR."@es
 	Annotations: bim:Definition "Declares that it is an Architecture Specification cataloged by the National BIM Strategy BR."@en
 	Annotations: bim:Natureza "De Especificação BR"@pt
-	Annotations: bim:Espécie "BIMBR.Especificações"@pt
-	Annotations: bim:Tema "BIMBR Arquitetura"@pt
+	Annotations: bim:Espécie "Requisitos.BR"@pt
+	Annotations: bim:Tema "BR Arquitetura"@pt
 	Annotations: bim:Disciplina "Especificação"@pt
 	Annotations: bim:Chave "Key-IDS-BR-126"
-	SubClassOf: bim:BIMBR.Disciplinares
+	SubClassOf: bim:BR.Disciplinar
 
 
-Class: bim:BIMBR.Estrutura
-	Annotations: bim:Info "BIMBR.Estrutura"@pt
+Class: bim:BR.Estrutura
+	Annotations: bim:Info "BR.Estrutura"@pt
 	Annotations: bim:Definição "Declara que é uma Especificação de Estrutura catalogado pela da Estratégia Nacional BIM BR."@pt
 	Annotations: bim:Definición "Declara que es una Especificación de Estructura catalogada por la Estrategia Nacional BIM BR."@es
 	Annotations: bim:Definition "Declares that it is a Structure Specification cataloged by the National BIM Strategy BR."@en
 	Annotations: bim:Natureza "De Especificação BR"@pt
-	Annotations: bim:Espécie "BIMBR.Especificações"@pt
-	Annotations: bim:Tema "BIMBR Estrutura"@pt
+	Annotations: bim:Espécie "Requisitos.BR"@pt
+	Annotations: bim:Tema "BR Estrutura"@pt
 	Annotations: bim:Disciplina "Especificação"@pt
 	Annotations: bim:Chave "Key-IDS-BR-127"
-	SubClassOf: bim:BIMBR.Disciplinares
+	SubClassOf: bim:BR.Disciplinar
 
 
-Class: bim:BIMBR.Instalação
-	Annotations: bim:Info "BIMBR.Instalação"@pt
+Class: bim:BR.Instalação
+	Annotations: bim:Info "BR.Instalação"@pt
 	Annotations: bim:Definição "Declara que é uma Especificação de Instalação catalogado pela da Estratégia Nacional BIM BR."@pt
 	Annotations: bim:Definición "Declara que es una Especificación de Instalación catalogada por la Estrategia Nacional BIM BR."@es
 	Annotations: bim:Definition "Declares that it is an Installation Specification cataloged by the National BIM BR Strategy."@en
 	Annotations: bim:Natureza "De Especificação BR"@pt
-	Annotations: bim:Espécie "BIMBR.Especificações"@pt
-	Annotations: bim:Tema "BIMBR Instalação"@pt
+	Annotations: bim:Espécie "Requisitos.BR"@pt
+	Annotations: bim:Tema "BR Instalação"@pt
 	Annotations: bim:Disciplina "Especificação"@pt
 	Annotations: bim:Chave "Key-IDS-BR-128"
-	SubClassOf: bim:BIMBR.Disciplinares
+	SubClassOf: bim:BR.Disciplinar
 
 #################################################################
 #     Indivíduos em Sintaxe Manchester                           
@@ -5124,13 +5457,13 @@ Individual: bim:BR_Projeto_A
 	Facts: bim:ids.versão "Esp. 1.0"
 
 Individual: bim:BR_Req_Nacional
-	Types: bim:BIMBR.Nacional
+	Types: bim:BR.Nacional
 	Facts: bim:é.pertencente.a bim:BR_Projeto_A
 	Facts: bim:ids.descrição "Conteiner de especificações do Catálogo Nacional de Requisitos. Em Fase de desenvolvimento."
 	Facts: bim:ids.id "BIM_BR - BR_Req_Nacional"
 
 Individual: bim:BR_Req_de_Projeto
-	Types: bim:BIMBR.Projetual
+	Types: bim:BR.Projetual
 	Facts: bim:é.pertencente.a bim:BR_Req_Nacional
 	Facts: bim:ids.descrição "Conteiner de especificação Geral com dados do projeto. Em Fase de desenvolvimento."
 	Facts: bim:ids.versão "IFC4X3_ADD2"
@@ -5141,7 +5474,7 @@ Individual: bim:BR_Req_de_Projeto
 	Facts: bim:req.instrução "Conteiner de especificação Geral com dados do projeto. Em Fase de desenvolvimento."
 
 Individual: bim:BR_Req_de_Terreno
-	Types: bim:BIMBR.Terreno
+	Types: bim:BR.Terreno
 	Facts: bim:é.pertencente.a bim:BR_Req_Nacional
 	Facts: bim:ids.descrição "Conteiner de especificação do Terreno. Em Fase de desenvolvimento."
 	Facts: bim:ids.versão "IFC4X3_ADD2"
@@ -5152,7 +5485,7 @@ Individual: bim:BR_Req_de_Terreno
 	Facts: bim:req.instrução "Conteiner de especificação do Terreno. Em Fase de desenvolvimento."
 
 Individual: bim:BR_Req_de_GIS
-	Types: bim:BIMBR.Geo
+	Types: bim:BR.Geo
 	Facts: bim:é.pertencente.a bim:BR_Req_Nacional
 	Facts: bim:ids.descrição "Conteiner de especificação do Georreferenciamento do Terreno. Em Fase de desenvolvimento."
 	Facts: bim:ids.versão "IFC4X3_ADD2"
@@ -5163,7 +5496,7 @@ Individual: bim:BR_Req_de_GIS
 	Facts: bim:req.instrução "Conteiner de especificação do Georreferenciamento do Terreno. Em Fase de desenvolvimento."
 
 Individual: bim:BR_Req_de_Ambiente
-	Types: bim:BIMBR.Espacial
+	Types: bim:BR.Espacial
 	Facts: bim:é.pertencente.a bim:BR_Req_Nacional
 	Facts: bim:ids.descrição "Conteiner de especificação Funcional de Ambientes do projeto. Em Fase de desenvolvimento."
 	Facts: bim:ids.versão "IFC4X3_ADD2"
@@ -5174,7 +5507,7 @@ Individual: bim:BR_Req_de_Ambiente
 	Facts: bim:req.instrução "Conteiner de especificação Funcional de Ambientes do projeto. Em Fase de desenvolvimento."
 
 Individual: bim:BR_Req_de_Edificação
-	Types: bim:BIMBR.Predial
+	Types: bim:BR.Predial
 	Facts: bim:é.pertencente.a bim:BR_Req_Nacional
 	Facts: bim:ids.descrição "Conteiner de especificação Gerais do Predio. Em Fase de desenvolvimento."
 	Facts: bim:ids.versão "IFC4X3_ADD2"
@@ -5185,7 +5518,7 @@ Individual: bim:BR_Req_de_Edificação
 	Facts: bim:req.instrução "Conteiner de especificação Gerais do Predio. Em Fase de desenvolvimento."
 
 Individual: bim:BR_Req_de_Pavimento
-	Types: bim:BIMBR.Predial
+	Types: bim:BR.Predial
 	Facts: bim:é.pertencente.a bim:BR_Req_Nacional
 	Facts: bim:ids.descrição "Conteiner de especificação dos Pavimentos do projeto. Em Fase de desenvolvimento."
 	Facts: bim:ids.versão "IFC4X3_ADD2"
@@ -5196,7 +5529,7 @@ Individual: bim:BR_Req_de_Pavimento
 	Facts: bim:req.instrução "Conteiner de especificação dos Pavimentos do projeto. Em Fase de desenvolvimento."
 
 Individual: bim:BR_Req_de_Parede
-	Types: bim:BIMBR.Arquitetura
+	Types: bim:BR.Arquitetura
 	Facts: bim:é.pertencente.a bim:BR_Req_Nacional
 	Facts: bim:ids.descrição "Conteiner de especificação das Paredes do projeto. Em Fase de desenvolvimento."
 	Facts: bim:ids.versão "IFC4X3_ADD2"
@@ -5207,7 +5540,7 @@ Individual: bim:BR_Req_de_Parede
 	Facts: bim:req.instrução "Conteiner de especificação das Paredes do projeto. Em Fase de desenvolvimento."
 
 Individual: bim:BR_Req_de_Cobertura
-	Types: bim:BIMBR.Arquitetura
+	Types: bim:BR.Arquitetura
 	Facts: bim:é.pertencente.a bim:BR_Req_Nacional
 	Facts: bim:ids.descrição "Conteiner de especificação das Coberturas e Telhados do projeto. Em Fase de desenvolvimento."
 	Facts: bim:ids.versão "IFC4X3_ADD2"
@@ -5218,7 +5551,7 @@ Individual: bim:BR_Req_de_Cobertura
 	Facts: bim:req.instrução "Conteiner de especificação das Coberturas e Telhados do projeto. Em Fase de desenvolvimento."
 
 Individual: bim:BR_Req_de_Escada
-	Types: bim:BIMBR.Arquitetura
+	Types: bim:BR.Arquitetura
 	Facts: bim:é.pertencente.a bim:BR_Req_Nacional
 	Facts: bim:ids.descrição "Conteiner de especificação das Escadas do projeto. Em Fase de desenvolvimento."
 	Facts: bim:ids.versão "IFC4X3_ADD2"
@@ -5229,7 +5562,7 @@ Individual: bim:BR_Req_de_Escada
 	Facts: bim:req.instrução "Conteiner de especificação das Escadas do projeto. Em Fase de desenvolvimento."
 
 Individual: bim:BR_Req_de_Forro
-	Types: bim:BIMBR.Arquitetura
+	Types: bim:BR.Arquitetura
 	Facts: bim:é.pertencente.a bim:BR_Req_Nacional
 	Facts: bim:ids.descrição "Conteiner de especificação dos Forror do projeto. Em Fase de desenvolvimento."
 	Facts: bim:ids.versão "IFC4X3_ADD2"
@@ -5240,7 +5573,7 @@ Individual: bim:BR_Req_de_Forro
 	Facts: bim:req.instrução "Conteiner de especificação dos Forror do projeto. Em Fase de desenvolvimento."
 
 Individual: bim:BR_Req_de_GuardaC
-	Types: bim:BIMBR.Arquitetura
+	Types: bim:BR.Arquitetura
 	Facts: bim:é.pertencente.a bim:BR_Req_Nacional
 	Facts: bim:ids.descrição "Conteiner de especificação dos Guarda-Corpos do projeto. Em Fase de desenvolvimento."
 	Facts: bim:ids.versão "IFC4X3_ADD2"
@@ -5251,7 +5584,7 @@ Individual: bim:BR_Req_de_GuardaC
 	Facts: bim:req.instrução "Conteiner de especificação dos Guarda-Corpos do projeto. Em Fase de desenvolvimento."
 
 Individual: bim:BR_Req_de_Janela
-	Types: bim:BIMBR.Arquitetura
+	Types: bim:BR.Arquitetura
 	Facts: bim:é.pertencente.a bim:BR_Req_Nacional
 	Facts: bim:ids.descrição "Conteiner de especificação das Janelas do projeto. Em Fase de desenvolvimento."
 	Facts: bim:ids.versão "IFC4X3_ADD2"
@@ -5262,7 +5595,7 @@ Individual: bim:BR_Req_de_Janela
 	Facts: bim:req.instrução "Conteiner de especificação das Janelas do projeto. Em Fase de desenvolvimento."
 
 Individual: bim:BR_Req_de_Porta
-	Types: bim:BIMBR.Arquitetura
+	Types: bim:BR.Arquitetura
 	Facts: bim:é.pertencente.a bim:BR_Req_Nacional
 	Facts: bim:ids.descrição "Conteiner de especificação das Portas do projeto. Em Fase de desenvolvimento."
 	Facts: bim:ids.versão "IFC4X3_ADD2"
@@ -5273,7 +5606,7 @@ Individual: bim:BR_Req_de_Porta
 	Facts: bim:req.instrução "Conteiner de especificação das Portas do projeto. Em Fase de desenvolvimento."
 
 Individual: bim:BR_Req_de_Rampa
-	Types: bim:BIMBR.Arquitetura
+	Types: bim:BR.Arquitetura
 	Facts: bim:é.pertencente.a bim:BR_Req_Nacional
 	Facts: bim:ids.descrição "Conteiner de especificação das Rampas do projeto. Em Fase de desenvolvimento."
 	Facts: bim:ids.versão "IFC4X3_ADD2"
@@ -5284,7 +5617,7 @@ Individual: bim:BR_Req_de_Rampa
 	Facts: bim:req.instrução "Conteiner de especificação das Rampas do projeto. Em Fase de desenvolvimento."
 
 Individual: bim:BR_Req_de_Acab
-	Types: bim:BIMBR.Arquitetura
+	Types: bim:BR.Arquitetura
 	Facts: bim:é.pertencente.a bim:BR_Req_Nacional
 	Facts: bim:ids.descrição "Conteiner de especificação dos Acabamentos do projeto. Em Fase de desenvolvimento."
 	Facts: bim:ids.versão "IFC4X3_ADD2"
@@ -5295,7 +5628,7 @@ Individual: bim:BR_Req_de_Acab
 	Facts: bim:req.instrução "Conteiner de especificação dos Acabamentos do projeto. Em Fase de desenvolvimento."
 
 Individual: bim:BR_Req_de_AcabPiso
-	Types: bim:BIMBR.Arquitetura
+	Types: bim:BR.Arquitetura
 	Facts: bim:é.pertencente.a bim:BR_Req_Nacional
 	Facts: bim:ids.descrição "Conteiner de especificação dos Acabamentos de Pisos do projeto. Em Fase de desenvolvimento."
 	Facts: bim:ids.versão "IFC4X3_ADD2"
@@ -5306,7 +5639,7 @@ Individual: bim:BR_Req_de_AcabPiso
 	Facts: bim:req.instrução "Conteiner de especificação dos Acabamentos de Pisos do projeto. Em Fase de desenvolvimento."
 
 Individual: bim:BR_Req_de_Armadura
-	Types: bim:BIMBR.Estrutura
+	Types: bim:BR.Estrutura
 	Facts: bim:é.pertencente.a bim:BR_Req_Nacional
 	Facts: bim:ids.descrição "Conteiner de especificação das Armaduras estruturais do projeto. Em Fase de desenvolvimento."
 	Facts: bim:ids.versão "IFC4X3_ADD2"
@@ -5317,7 +5650,7 @@ Individual: bim:BR_Req_de_Armadura
 	Facts: bim:req.instrução "Conteiner de especificação das Armaduras estruturais do projeto. Em Fase de desenvolvimento."
 
 Individual: bim:BR_Req_de_Estaca
-	Types: bim:BIMBR.Estrutura
+	Types: bim:BR.Estrutura
 	Facts: bim:é.pertencente.a bim:BR_Req_Nacional
 	Facts: bim:ids.descrição "Conteiner de especificação das Estacas estruturais do projeto. Em Fase de desenvolvimento."
 	Facts: bim:ids.versão "IFC4X3_ADD2"
@@ -5328,7 +5661,7 @@ Individual: bim:BR_Req_de_Estaca
 	Facts: bim:req.instrução "Conteiner de especificação das Estacas estruturais do projeto. Em Fase de desenvolvimento."
 
 Individual: bim:BR_Req_de_Fundação
-	Types: bim:BIMBR.Estrutura
+	Types: bim:BR.Estrutura
 	Facts: bim:é.pertencente.a bim:BR_Req_Nacional
 	Facts: bim:ids.descrição "Conteiner de especificação das Fundações diretas estruturais do projeto. Em Fase de desenvolvimento."
 	Facts: bim:ids.versão "IFC4X3_ADD2"
@@ -5339,7 +5672,7 @@ Individual: bim:BR_Req_de_Fundação
 	Facts: bim:req.instrução "Conteiner de especificação das Fundações diretas estruturais do projeto. Em Fase de desenvolvimento."
 
 Individual: bim:BR_Req_de_Laje
-	Types: bim:BIMBR.Estrutura
+	Types: bim:BR.Estrutura
 	Facts: bim:é.pertencente.a bim:BR_Req_Nacional
 	Facts: bim:ids.descrição "Conteiner de especificação das Lajes estruturais do projeto. Em Fase de desenvolvimento."
 	Facts: bim:ids.versão "IFC4X3_ADD2"
@@ -5350,7 +5683,7 @@ Individual: bim:BR_Req_de_Laje
 	Facts: bim:req.instrução "Conteiner de especificação das Lajes estruturais do projeto. Em Fase de desenvolvimento."
 
 Individual: bim:BR_Req_de_ParedeE
-	Types: bim:BIMBR.Estrutura
+	Types: bim:BR.Estrutura
 	Facts: bim:é.pertencente.a bim:BR_Req_Nacional
 	Facts: bim:ids.descrição "Conteiner de especificação das Paredes estruturais do projeto. Em Fase de desenvolvimento."
 	Facts: bim:ids.versão "IFC4X3_ADD2"
@@ -5361,7 +5694,7 @@ Individual: bim:BR_Req_de_ParedeE
 	Facts: bim:req.instrução "Conteiner de especificação das Paredes estruturais do projeto. Em Fase de desenvolvimento."
 
 Individual: bim:BR_Req_de_Pilar
-	Types: bim:BIMBR.Estrutura
+	Types: bim:BR.Estrutura
 	Facts: bim:é.pertencente.a bim:BR_Req_Nacional
 	Facts: bim:ids.descrição "Conteiner de especificação de Pilares estruturais do projeto. Em Fase de desenvolvimento."
 	Facts: bim:ids.versão "IFC4X3_ADD2"
@@ -5372,7 +5705,7 @@ Individual: bim:BR_Req_de_Pilar
 	Facts: bim:req.instrução "Conteiner de especificação de Pilares estruturais do projeto. Em Fase de desenvolvimento."
 
 Individual: bim:BR_Req_de_Viga
-	Types: bim:BIMBR.Estrutura
+	Types: bim:BR.Estrutura
 	Facts: bim:é.pertencente.a bim:BR_Req_Nacional
 	Facts: bim:ids.descrição "Conteiner de especificação das Vigas estruturais do projeto. Em Fase de desenvolvimento."
 	Facts: bim:ids.versão "IFC4X3_ADD2"
@@ -5383,7 +5716,7 @@ Individual: bim:BR_Req_de_Viga
 	Facts: bim:req.instrução "Conteiner de especificação das Vigas estruturais do projeto. Em Fase de desenvolvimento."
 
 Individual: bim:BR_Req_de_AVA_Term
-	Types: bim:BIMBR.Instalação
+	Types: bim:BR.Instalação
 	Facts: bim:é.pertencente.a bim:BR_Req_Nacional
 	Facts: bim:ids.descrição "Conteiner de especificação das Terminais de Avac do projeto. Em Fase de desenvolvimento."
 	Facts: bim:ids.versão "IFC4X3_ADD2"
@@ -5394,7 +5727,7 @@ Individual: bim:BR_Req_de_AVA_Term
 	Facts: bim:req.instrução "Conteiner de especificação das Terminais de Avac do projeto. Em Fase de desenvolvimento."
 
 Individual: bim:BR_Req_de_AVA_Duto
-	Types: bim:BIMBR.Instalação
+	Types: bim:BR.Instalação
 	Facts: bim:é.pertencente.a bim:BR_Req_Nacional
 	Facts: bim:ids.descrição "Conteiner de especificação de Dutos de Avac do projeto. Em Fase de desenvolvimento."
 	Facts: bim:ids.versão "IFC4X3_ADD2"
@@ -5405,7 +5738,7 @@ Individual: bim:BR_Req_de_AVA_Duto
 	Facts: bim:req.instrução "Conteiner de especificação de Dutos de Avac do projeto. Em Fase de desenvolvimento."
 
 Individual: bim:BR_Req_de_AVA_Equi
-	Types: bim:BIMBR.Instalação
+	Types: bim:BR.Instalação
 	Facts: bim:é.pertencente.a bim:BR_Req_Nacional
 	Facts: bim:ids.descrição "Conteiner de especificação das Equipamentos de Avac do projeto. Em Fase de desenvolvimento."
 	Facts: bim:ids.versão "IFC4X3_ADD2"
@@ -5416,7 +5749,7 @@ Individual: bim:BR_Req_de_AVA_Equi
 	Facts: bim:req.instrução "Conteiner de especificação das Equipamentos de Avac do projeto. Em Fase de desenvolvimento."
 
 Individual: bim:BR_Req_de_ELE_Circ
-	Types: bim:BIMBR.Instalação
+	Types: bim:BR.Instalação
 	Facts: bim:é.pertencente.a bim:BR_Req_Nacional
 	Facts: bim:ids.descrição "Conteiner de especificação de Circuitos elétricos do projeto. Em Fase de desenvolvimento."
 	Facts: bim:ids.versão "IFC4X3_ADD2"
@@ -5427,7 +5760,7 @@ Individual: bim:BR_Req_de_ELE_Circ
 	Facts: bim:req.instrução "Conteiner de especificação de Circuitos elétricos do projeto. Em Fase de desenvolvimento."
 
 Individual: bim:BR_Req_de_ELE_Disj
-	Types: bim:BIMBR.Instalação
+	Types: bim:BR.Instalação
 	Facts: bim:é.pertencente.a bim:BR_Req_Nacional
 	Facts: bim:ids.descrição "Conteiner de especificação de Disjuntores elétricos do projeto. Em Fase de desenvolvimento."
 	Facts: bim:ids.versão "IFC4X3_ADD2"
@@ -5438,7 +5771,7 @@ Individual: bim:BR_Req_de_ELE_Disj
 	Facts: bim:req.instrução "Conteiner de especificação de Disjuntores elétricos do projeto. Em Fase de desenvolvimento."
 
 Individual: bim:BR_Req_de_ELE_Duto
-	Types: bim:BIMBR.Instalação
+	Types: bim:BR.Instalação
 	Facts: bim:é.pertencente.a bim:BR_Req_Nacional
 	Facts: bim:ids.descrição "Conteiner de especificação de Eletrodutos e Eletrocalhas do projeto. Em Fase de desenvolvimento."
 	Facts: bim:ids.versão "IFC4X3_ADD2"
@@ -5449,7 +5782,7 @@ Individual: bim:BR_Req_de_ELE_Duto
 	Facts: bim:req.instrução "Conteiner de especificação de Eletrodutos e Eletrocalhas do projeto. Em Fase de desenvolvimento."
 
 Individual: bim:BR_Req_de_ELE_Inter
-	Types: bim:BIMBR.Instalação
+	Types: bim:BR.Instalação
 	Facts: bim:é.pertencente.a bim:BR_Req_Nacional
 	Facts: bim:ids.descrição "Conteiner de especificação de Interruptores elétricos do projeto. Em Fase de desenvolvimento."
 	Facts: bim:ids.versão "IFC4X3_ADD2"
@@ -5460,7 +5793,7 @@ Individual: bim:BR_Req_de_ELE_Inter
 	Facts: bim:req.instrução "Conteiner de especificação de Interruptores elétricos do projeto. Em Fase de desenvolvimento."
 
 Individual: bim:BR_Req_de_ELE_Quad
-	Types: bim:BIMBR.Instalação
+	Types: bim:BR.Instalação
 	Facts: bim:é.pertencente.a bim:BR_Req_Nacional
 	Facts: bim:ids.descrição "Conteiner de especificação de Quadros elétricos do projeto. Em Fase de desenvolvimento."
 	Facts: bim:ids.versão "IFC4X3_ADD2"
@@ -5471,7 +5804,7 @@ Individual: bim:BR_Req_de_ELE_Quad
 	Facts: bim:req.instrução "Conteiner de especificação de Quadros elétricos do projeto. Em Fase de desenvolvimento."
 
 Individual: bim:BR_Req_de_ELE_Toma
-	Types: bim:BIMBR.Instalação
+	Types: bim:BR.Instalação
 	Facts: bim:é.pertencente.a bim:BR_Req_Nacional
 	Facts: bim:ids.descrição "Conteiner de especificação de Tomadas de elétrica do projeto. Em Fase de desenvolvimento."
 	Facts: bim:ids.versão "IFC4X3_ADD2"
@@ -5482,7 +5815,7 @@ Individual: bim:BR_Req_de_ELE_Toma
 	Facts: bim:req.instrução "Conteiner de especificação de Tomadas de elétrica do projeto. Em Fase de desenvolvimento."
 
 Individual: bim:BR_Req_de_ESG_Eqsa
-	Types: bim:BIMBR.Instalação
+	Types: bim:BR.Instalação
 	Facts: bim:é.pertencente.a bim:BR_Req_Nacional
 	Facts: bim:ids.descrição "Conteiner de especificação das Equipamento sanitários do projeto. Em Fase de desenvolvimento."
 	Facts: bim:ids.versão "IFC4X3_ADD2"
@@ -5493,7 +5826,7 @@ Individual: bim:BR_Req_de_ESG_Eqsa
 	Facts: bim:req.instrução "Conteiner de especificação das Equipamento sanitários do projeto. Em Fase de desenvolvimento."
 
 Individual: bim:BR_Req_de_ESG_Caix
-	Types: bim:BIMBR.Instalação
+	Types: bim:BR.Instalação
 	Facts: bim:é.pertencente.a bim:BR_Req_Nacional
 	Facts: bim:ids.descrição "Conteiner de especificação das Caixas de esgoto do projeto. Em Fase de desenvolvimento."
 	Facts: bim:ids.versão "IFC4X3_ADD2"
@@ -5504,7 +5837,7 @@ Individual: bim:BR_Req_de_ESG_Caix
 	Facts: bim:req.instrução "Conteiner de especificação das Caixas de esgoto do projeto. Em Fase de desenvolvimento."
 
 Individual: bim:BR_Req_de_ESG_Tubo
-	Types: bim:BIMBR.Instalação
+	Types: bim:BR.Instalação
 	Facts: bim:é.pertencente.a bim:BR_Req_Nacional
 	Facts: bim:ids.descrição "Conteiner de especificação das Tubulações de esgoto do projeto. Em Fase de desenvolvimento."
 	Facts: bim:ids.versão "IFC4X3_ADD2"
@@ -5515,7 +5848,7 @@ Individual: bim:BR_Req_de_ESG_Tubo
 	Facts: bim:req.instrução "Conteiner de especificação das Tubulações de esgoto do projeto. Em Fase de desenvolvimento."
 
 Individual: bim:BR_Req_de_Conexão
-	Types: bim:BIMBR.Instalação
+	Types: bim:BR.Instalação
 	Facts: bim:é.pertencente.a bim:BR_Req_Nacional
 	Facts: bim:ids.descrição "Conteiner de especificação das Conexões hidráulicas do projeto. Em Fase de desenvolvimento."
 	Facts: bim:ids.versão "IFC4X3_ADD2"
@@ -5526,7 +5859,7 @@ Individual: bim:BR_Req_de_Conexão
 	Facts: bim:req.instrução "Conteiner de especificação das Conexões hidráulicas do projeto. Em Fase de desenvolvimento."
 
 Individual: bim:BR_Req_de_Válvula
-	Types: bim:BIMBR.Instalação
+	Types: bim:BR.Instalação
 	Facts: bim:é.pertencente.a bim:BR_Req_Nacional
 	Facts: bim:ids.descrição "Conteiner de especificação de Válvulas e registros de hidráulica do projeto. Em Fase de desenvolvimento."
 	Facts: bim:ids.versão "IFC4X3_ADD2"
@@ -5537,7 +5870,7 @@ Individual: bim:BR_Req_de_Válvula
 	Facts: bim:req.instrução "Conteiner de especificação de Válvulas e registros de hidráulica do projeto. Em Fase de desenvolvimento."
 
 Individual: bim:BR_Req_de_Reserva
-	Types: bim:BIMBR.Instalação
+	Types: bim:BR.Instalação
 	Facts: bim:é.pertencente.a bim:BR_Req_Nacional
 	Facts: bim:ids.descrição "Conteiner de especificação de Reservatórios de água do projeto. Em Fase de desenvolvimento."
 	Facts: bim:ids.versão "IFC4X3_ADD2"
@@ -5548,7 +5881,7 @@ Individual: bim:BR_Req_de_Reserva
 	Facts: bim:req.instrução "Conteiner de especificação de Reservatórios de água do projeto. Em Fase de desenvolvimento."
 
 Individual: bim:BR_Req_de_Tubo
-	Types: bim:BIMBR.Instalação
+	Types: bim:BR.Instalação
 	Facts: bim:é.pertencente.a bim:BR_Req_Nacional
 	Facts: bim:ids.descrição "Conteiner de especificação de Tubulação hidráulica do projeto. Em Fase de desenvolvimento."
 	Facts: bim:ids.versão "IFC4X3_ADD2"
@@ -5559,7 +5892,7 @@ Individual: bim:BR_Req_de_Tubo
 	Facts: bim:req.instrução "Conteiner de especificação de Tubulação hidráulica do projeto. Em Fase de desenvolvimento."
 
 Individual: bim:BR_Req_de_Lumi
-	Types: bim:BIMBR.Luminotécnica
+	Types: bim:BR.Luminotécnica
 	Facts: bim:é.pertencente.a bim:BR_Req_Nacional
 	Facts: bim:ids.descrição "Conteiner de especificação de Luminotécnica do projeto. Em Fase de desenvolvimento."
 	Facts: bim:ids.versão "IFC4X3_ADD2"
@@ -5570,7 +5903,7 @@ Individual: bim:BR_Req_de_Lumi
 	Facts: bim:req.instrução "Conteiner de especificação de Luminotécnica do projeto. Em Fase de desenvolvimento."
 
 Individual: bim:BR_Req_de_INC_Comb
-	Types: bim:BIMBR.Incêndio
+	Types: bim:BR.Incêndio
 	Facts: bim:é.pertencente.a bim:BR_Req_Nacional
 	Facts: bim:ids.descrição "Conteiner de especificação de Combate a incêndio do projeto. Em Fase de desenvolvimento."
 	Facts: bim:ids.versão "IFC4X3_ADD2"
@@ -5581,7 +5914,7 @@ Individual: bim:BR_Req_de_INC_Comb
 	Facts: bim:req.instrução "Conteiner de especificação de Combate a incêndio do projeto. Em Fase de desenvolvimento."
 
 Individual: bim:BR_Req_de_INC_Detec
-	Types: bim:BIMBR.Incêndio
+	Types: bim:BR.Incêndio
 	Facts: bim:é.pertencente.a bim:BR_Req_Nacional
 	Facts: bim:ids.descrição "Conteiner de especificação de Detetores de Incêndio do projeto. Em Fase de desenvolvimento."
 	Facts: bim:ids.versão "IFC4X3_ADD2"
@@ -5592,7 +5925,7 @@ Individual: bim:BR_Req_de_INC_Detec
 	Facts: bim:req.instrução "Conteiner de especificação de Detetores de Incêndio do projeto. Em Fase de desenvolvimento."
 
 Individual: bim:BR_Req_de_PRO_SPDA
-	Types: bim:BIMBR.Prot.Atmosférica
+	Types: bim:BR.Prot.Atmosférica
 	Facts: bim:é.pertencente.a bim:BR_Req_Nacional
 	Facts: bim:ids.descrição "Conteiner de especificação de Proteção de descargas atmosféricas do projeto. Em Fase de desenvolvimento."
 	Facts: bim:ids.versão "IFC4X3_ADD2"
@@ -60994,5 +61327,5 @@ DataProperty: bim:zona.pública
 
 #################################################################
 ##  Fim da Ontologia IDS_BR
-##  Criada em 20/12/2026 7:40:36
+##  Criada em 20/12/2026 7:53:05
 #################################################################
