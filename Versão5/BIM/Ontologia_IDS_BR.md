@@ -2,13 +2,13 @@
 type: IDS_BR
 título: Arquivo de consulta do tema IDS_BR
 autor: Prof. José Luis Menegotto (UFRJ/POLI/DEG)
-data: 20/12/2026 8:22:28
+data: 20/12/2026 8:56:00
 ---
 ```yaml
 
 Ontologia:
   Informação:
-          DataHora: "20/12/2026 8:21:21"
+          DataHora: "20/12/2026 8:55:07"
           Projeto-Cidade: "Rio de Janeiro"
           Projeto-Endereço: "Athos da Silveira Ramos 149"
           Projeto-Prédio: "Centro de Tecnologia"
@@ -5541,5 +5541,1286 @@ Ontologia:
           ids.id: "BIM_BR - BR_Req_de_PRO_SPDA"
           ids.nome: "BIM_BR - BR_Req_de_PRO_SPDA"
           req.instrução: "Conteiner de especificação de Proteção de descargas atmosféricas do projeto. Em Fase de desenvolvimento."
+
+    - Indivíduo:
+        nome: RQ_PRO_001
+        classe: BR.A.Projeto
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Projeto"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F0 - Código: C-01 - Objeto: Projeto - Requisito: Identificador CIPI"
+          ids.versão: "IFC4"
+          ids.entidade.classe: "IFCPROJECT"
+          ids.entidade.tipo: "[ Verificar ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "CIPI"
+          req.atributo.valor: "Regex ^\d{6}-?\d$"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - RQ_PRO_001"
+          ids.nome: "BIM_BR - RQ_PRO_001"
+          req.instrução: "Em Fase: F0 - Código: C-01 - Objeto: Projeto - Requisito: Identificador CIPI"
+
+    - Indivíduo:
+        nome: RQ_PRO_002
+        classe: BR.A.Projeto
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Projeto"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F1 - Código: C-01 - Objeto: Projeto - Requisito: Identificador CIPI"
+          ids.versão: "IFC4"
+          ids.entidade.classe: "IFCPROJECT"
+          ids.entidade.tipo: "[ Verificar ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "CIPI"
+          req.atributo.valor: "Regex ^\d{6}-?\d$"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - RQ_PRO_002"
+          ids.nome: "BIM_BR - RQ_PRO_002"
+          req.instrução: "Em Fase: F1 - Código: C-01 - Objeto: Projeto - Requisito: Identificador CIPI"
+
+    - Indivíduo:
+        nome: RQ_PRO_003
+        classe: BR.A.Projeto
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Projeto"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F2 - Código: C-01 - Objeto: Projeto - Requisito: Identificador CIPI"
+          ids.versão: "IFC4"
+          ids.entidade.classe: "IFCPROJECT"
+          ids.entidade.tipo: "[ Verificar ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "CIPI"
+          req.atributo.valor: "Regex ^\d{6}-?\d$"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - RQ_PRO_003"
+          ids.nome: "BIM_BR - RQ_PRO_003"
+          req.instrução: "Em Fase: F2 - Código: C-01 - Objeto: Projeto - Requisito: Identificador CIPI"
+
+    - Indivíduo:
+        nome: RQ_PRO_004
+        classe: BR.A.Projeto
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Projeto"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F3 - Código: C-01 - Objeto: Projeto - Requisito: Identificador CIPI"
+          ids.versão: "IFC4"
+          ids.entidade.classe: "IFCPROJECT"
+          ids.entidade.tipo: "[ Verificar ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "CIPI"
+          req.atributo.valor: "Regex ^\d{6}-?\d$"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - RQ_PRO_004"
+          ids.nome: "BIM_BR - RQ_PRO_004"
+          req.instrução: "Em Fase: F3 - Código: C-01 - Objeto: Projeto - Requisito: Identificador CIPI"
+
+    - Indivíduo:
+        nome: RQ_PRO_005
+        classe: BR.A.Projeto
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Projeto"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F4 - Código: C-01 - Objeto: Projeto - Requisito: Identificador CIPI"
+          ids.versão: "IFC4"
+          ids.entidade.classe: "IFCPROJECT"
+          ids.entidade.tipo: "[ Verificar ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "CIPI"
+          req.atributo.valor: "Regex ^\d{6}-?\d$"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - RQ_PRO_005"
+          ids.nome: "BIM_BR - RQ_PRO_005"
+          req.instrução: "Em Fase: F4 - Código: C-01 - Objeto: Projeto - Requisito: Identificador CIPI"
+
+    - Indivíduo:
+        nome: RQ_PRO_006
+        classe: BR.A.Projeto
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Projeto"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F5 - Código: C-01 - Objeto: Projeto - Requisito: Identificador CIPI"
+          ids.versão: "IFC4"
+          ids.entidade.classe: "IFCPROJECT"
+          ids.entidade.tipo: "[ Verificar ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "CIPI"
+          req.atributo.valor: "Regex ^\d{6}-?\d$"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - RQ_PRO_006"
+          ids.nome: "BIM_BR - RQ_PRO_006"
+          req.instrução: "Em Fase: F5 - Código: C-01 - Objeto: Projeto - Requisito: Identificador CIPI"
+
+    - Indivíduo:
+        nome: RQ_PRO_007
+        classe: BR.A.Projeto
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Projeto"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F6 - Código: C-01 - Objeto: Projeto - Requisito: Identificador CIPI"
+          ids.versão: "IFC4"
+          ids.entidade.classe: "IFCPROJECT"
+          ids.entidade.tipo: "[ Verificar ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "CIPI"
+          req.atributo.valor: "Regex ^\d{6}-?\d$"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - RQ_PRO_007"
+          ids.nome: "BIM_BR - RQ_PRO_007"
+          req.instrução: "Em Fase: F6 - Código: C-01 - Objeto: Projeto - Requisito: Identificador CIPI"
+
+    - Indivíduo:
+        nome: RQ_PRO_008
+        classe: BR.A.Projeto
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Projeto"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F7 - Código: C-01 - Objeto: Projeto - Requisito: Identificador CIPI"
+          ids.versão: "IFC4"
+          ids.entidade.classe: "IFCPROJECT"
+          ids.entidade.tipo: "[ Verificar ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "CIPI"
+          req.atributo.valor: "Regex ^\d{6}-?\d$"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - RQ_PRO_008"
+          ids.nome: "BIM_BR - RQ_PRO_008"
+          req.instrução: "Em Fase: F7 - Código: C-01 - Objeto: Projeto - Requisito: Identificador CIPI"
+
+    - Indivíduo:
+        nome: RQ_PRO_009
+        classe: BR.A.Projeto
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Projeto"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F0 - Código: C-01 - Objeto: Projeto - Requisito: IfcActor — partes requerente e fornecedora líder (CNPJ); gestor, fiscal e responsável técnico quando designados (matrícula ou registro)"
+          ids.versão: "IFC4"
+          ids.entidade.classe: "IFCACTOR"
+          ids.entidade.tipo: "[ Verificar ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "[ Name : CNPJ ]"
+          req.atributo.valor: "[ agente-nome : agente-cnpj ]"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - RQ_PRO_009"
+          ids.nome: "BIM_BR - RQ_PRO_009"
+          req.instrução: "Em Fase: F0 - Código: C-01 - Objeto: Projeto - Requisito: IfcActor — partes requerente e fornecedora líder (CNPJ); gestor, fiscal e responsável técnico quando designados (matrícula ou registro)"
+
+    - Indivíduo:
+        nome: RQ_PRO_010
+        classe: BR.A.Projeto
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Projeto"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F1 - Código: C-01 - Objeto: Projeto - Requisito: IfcActor — partes requerente e fornecedora líder (CNPJ); gestor, fiscal e responsável técnico quando designados (matrícula ou registro)"
+          ids.versão: "IFC4"
+          ids.entidade.classe: "IFCACTOR"
+          ids.entidade.tipo: "[ Verificar ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "[ Name : CNPJ ]"
+          req.atributo.valor: "[ agente-nome : agente-cnpj ]"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - RQ_PRO_010"
+          ids.nome: "BIM_BR - RQ_PRO_010"
+          req.instrução: "Em Fase: F1 - Código: C-01 - Objeto: Projeto - Requisito: IfcActor — partes requerente e fornecedora líder (CNPJ); gestor, fiscal e responsável técnico quando designados (matrícula ou registro)"
+
+    - Indivíduo:
+        nome: RQ_PRO_011
+        classe: BR.A.Projeto
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Projeto"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F2 - Código: C-01 - Objeto: Projeto - Requisito: IfcActor — partes requerente e fornecedora líder (CNPJ); gestor, fiscal e responsável técnico quando designados (matrícula ou registro)"
+          ids.versão: "IFC4"
+          ids.entidade.classe: "IFCACTOR"
+          ids.entidade.tipo: "[ Verificar ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "[ Name : CNPJ ]"
+          req.atributo.valor: "[ agente-nome : agente-cnpj ]"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - RQ_PRO_011"
+          ids.nome: "BIM_BR - RQ_PRO_011"
+          req.instrução: "Em Fase: F2 - Código: C-01 - Objeto: Projeto - Requisito: IfcActor — partes requerente e fornecedora líder (CNPJ); gestor, fiscal e responsável técnico quando designados (matrícula ou registro)"
+
+    - Indivíduo:
+        nome: RQ_PRO_012
+        classe: BR.A.Projeto
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Projeto"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F3 - Código: C-01 - Objeto: Projeto - Requisito: IfcActor — partes requerente e fornecedora líder (CNPJ); gestor, fiscal e responsável técnico quando designados (matrícula ou registro)"
+          ids.versão: "IFC4"
+          ids.entidade.classe: "IFCACTOR"
+          ids.entidade.tipo: "[ Verificar ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "[ Name : CNPJ ]"
+          req.atributo.valor: "[ agente-nome : agente-cnpj ]"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - RQ_PRO_012"
+          ids.nome: "BIM_BR - RQ_PRO_012"
+          req.instrução: "Em Fase: F3 - Código: C-01 - Objeto: Projeto - Requisito: IfcActor — partes requerente e fornecedora líder (CNPJ); gestor, fiscal e responsável técnico quando designados (matrícula ou registro)"
+
+    - Indivíduo:
+        nome: RQ_PRO_013
+        classe: BR.A.Projeto
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Projeto"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F4 - Código: C-01 - Objeto: Projeto - Requisito: IfcActor — partes requerente e fornecedora líder (CNPJ); gestor, fiscal e responsável técnico quando designados (matrícula ou registro)"
+          ids.versão: "IFC4"
+          ids.entidade.classe: "IFCACTOR"
+          ids.entidade.tipo: "[ Verificar ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "[ Name : CNPJ ]"
+          req.atributo.valor: "[ agente-nome : agente-cnpj ]"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - RQ_PRO_013"
+          ids.nome: "BIM_BR - RQ_PRO_013"
+          req.instrução: "Em Fase: F4 - Código: C-01 - Objeto: Projeto - Requisito: IfcActor — partes requerente e fornecedora líder (CNPJ); gestor, fiscal e responsável técnico quando designados (matrícula ou registro)"
+
+    - Indivíduo:
+        nome: RQ_PRO_014
+        classe: BR.A.Projeto
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Projeto"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F5 - Código: C-01 - Objeto: Projeto - Requisito: IfcActor — partes requerente e fornecedora líder (CNPJ); gestor, fiscal e responsável técnico quando designados (matrícula ou registro)"
+          ids.versão: "IFC4"
+          ids.entidade.classe: "IFCACTOR"
+          ids.entidade.tipo: "[ Verificar ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "[ Name : CNPJ ]"
+          req.atributo.valor: "[ agente-nome : agente-cnpj ]"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - RQ_PRO_014"
+          ids.nome: "BIM_BR - RQ_PRO_014"
+          req.instrução: "Em Fase: F5 - Código: C-01 - Objeto: Projeto - Requisito: IfcActor — partes requerente e fornecedora líder (CNPJ); gestor, fiscal e responsável técnico quando designados (matrícula ou registro)"
+
+    - Indivíduo:
+        nome: RQ_PRO_015
+        classe: BR.A.Projeto
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Projeto"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F6 - Código: C-01 - Objeto: Projeto - Requisito: IfcActor — partes requerente e fornecedora líder (CNPJ); gestor, fiscal e responsável técnico quando designados (matrícula ou registro)"
+          ids.versão: "IFC4"
+          ids.entidade.classe: "IFCACTOR"
+          ids.entidade.tipo: "[ Verificar ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "[ Name : CNPJ ]"
+          req.atributo.valor: "[ agente-nome : agente-cnpj ]"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - RQ_PRO_015"
+          ids.nome: "BIM_BR - RQ_PRO_015"
+          req.instrução: "Em Fase: F6 - Código: C-01 - Objeto: Projeto - Requisito: IfcActor — partes requerente e fornecedora líder (CNPJ); gestor, fiscal e responsável técnico quando designados (matrícula ou registro)"
+
+    - Indivíduo:
+        nome: RQ_PRO_016
+        classe: BR.A.Projeto
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Projeto"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F7 - Código: C-01 - Objeto: Projeto - Requisito: IfcActor — partes requerente e fornecedora líder (CNPJ); gestor, fiscal e responsável técnico quando designados (matrícula ou registro)"
+          ids.versão: "IFC4"
+          ids.entidade.classe: "IFCACTOR"
+          ids.entidade.tipo: "[ Verificar ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "[ Name : CNPJ ]"
+          req.atributo.valor: "[ agente-nome : agente-cnpj ]"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - RQ_PRO_016"
+          ids.nome: "BIM_BR - RQ_PRO_016"
+          req.instrução: "Em Fase: F7 - Código: C-01 - Objeto: Projeto - Requisito: IfcActor — partes requerente e fornecedora líder (CNPJ); gestor, fiscal e responsável técnico quando designados (matrícula ou registro)"
+
+    - Indivíduo:
+        nome: RQ_PRO_017
+        classe: BR.A.Projeto
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Projeto"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F0 - Código: C-01 - Objeto: Projeto - Requisito: Name — código do empreendimento"
+          ids.versão: "IFC4"
+          ids.entidade.classe: "IFCPROJECT"
+          ids.entidade.tipo: "[ Verificar ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "Name"
+          req.atributo.valor: "[ projeto-código ]"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - RQ_PRO_017"
+          ids.nome: "BIM_BR - RQ_PRO_017"
+          req.instrução: "Em Fase: F0 - Código: C-01 - Objeto: Projeto - Requisito: Name — código do empreendimento"
+
+    - Indivíduo:
+        nome: RQ_PRO_018
+        classe: BR.A.Projeto
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Projeto"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F0 - Código: C-01 - Objeto: Projeto - Requisito: LongName — nome do empreendimento"
+          ids.versão: "IFC4"
+          ids.entidade.classe: "IFCPROJECT"
+          ids.entidade.tipo: "[ Verificar ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "LongName"
+          req.atributo.valor: "[ projeto-nomelongo ]"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - RQ_PRO_018"
+          ids.nome: "BIM_BR - RQ_PRO_018"
+          req.instrução: "Em Fase: F0 - Código: C-01 - Objeto: Projeto - Requisito: LongName — nome do empreendimento"
+
+    - Indivíduo:
+        nome: RQ_PRO_019
+        classe: BR.A.Projeto
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Projeto"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F0 - Código: C-01 - Objeto: Projeto - Requisito: Phase — nome da fase (lista F0–F7 da ficha)"
+          ids.versão: "IFC4"
+          ids.entidade.classe: "IFCPROJECT"
+          ids.entidade.tipo: "[ Verificar ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "Phase"
+          req.atributo.valor: "[ projeto-fase ]"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - RQ_PRO_019"
+          ids.nome: "BIM_BR - RQ_PRO_019"
+          req.instrução: "Em Fase: F0 - Código: C-01 - Objeto: Projeto - Requisito: Phase — nome da fase (lista F0–F7 da ficha)"
+
+    - Indivíduo:
+        nome: RQ_PRO_020
+        classe: BR.A.Projeto
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Projeto"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F1 - Código: C-01 - Objeto: Projeto - Requisito: Name — código do empreendimento"
+          ids.versão: "IFC4"
+          ids.entidade.classe: "IFCPROJECT"
+          ids.entidade.tipo: "[ Verificar ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "Name"
+          req.atributo.valor: "[ projeto-código ]"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - RQ_PRO_020"
+          ids.nome: "BIM_BR - RQ_PRO_020"
+          req.instrução: "Em Fase: F1 - Código: C-01 - Objeto: Projeto - Requisito: Name — código do empreendimento"
+
+    - Indivíduo:
+        nome: RQ_PRO_021
+        classe: BR.A.Projeto
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Projeto"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F1 - Código: C-01 - Objeto: Projeto - Requisito: LongName — nome do empreendimento"
+          ids.versão: "IFC4"
+          ids.entidade.classe: "IFCPROJECT"
+          ids.entidade.tipo: "[ Verificar ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "LongName"
+          req.atributo.valor: "[ projeto-nomelongo ]"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - RQ_PRO_021"
+          ids.nome: "BIM_BR - RQ_PRO_021"
+          req.instrução: "Em Fase: F1 - Código: C-01 - Objeto: Projeto - Requisito: LongName — nome do empreendimento"
+
+    - Indivíduo:
+        nome: RQ_PRO_022
+        classe: BR.A.Projeto
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Projeto"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F1 - Código: C-01 - Objeto: Projeto - Requisito: Phase — nome da fase (lista F0–F7 da ficha)"
+          ids.versão: "IFC4"
+          ids.entidade.classe: "IFCPROJECT"
+          ids.entidade.tipo: "[ Verificar ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "Phase"
+          req.atributo.valor: "[ projeto-fase ]"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - RQ_PRO_022"
+          ids.nome: "BIM_BR - RQ_PRO_022"
+          req.instrução: "Em Fase: F1 - Código: C-01 - Objeto: Projeto - Requisito: Phase — nome da fase (lista F0–F7 da ficha)"
+
+    - Indivíduo:
+        nome: RQ_PRO_023
+        classe: BR.A.Projeto
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Projeto"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F2 - Código: C-01 - Objeto: Projeto - Requisito: Name — código do empreendimento"
+          ids.versão: "IFC4"
+          ids.entidade.classe: "IFCPROJECT"
+          ids.entidade.tipo: "[ Verificar ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "Name"
+          req.atributo.valor: "[ projeto-código ]"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - RQ_PRO_023"
+          ids.nome: "BIM_BR - RQ_PRO_023"
+          req.instrução: "Em Fase: F2 - Código: C-01 - Objeto: Projeto - Requisito: Name — código do empreendimento"
+
+    - Indivíduo:
+        nome: RQ_PRO_024
+        classe: BR.A.Projeto
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Projeto"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F2 - Código: C-01 - Objeto: Projeto - Requisito: LongName — nome do empreendimento"
+          ids.versão: "IFC4"
+          ids.entidade.classe: "IFCPROJECT"
+          ids.entidade.tipo: "[ Verificar ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "LongName"
+          req.atributo.valor: "[ projeto-nomelongo ]"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - RQ_PRO_024"
+          ids.nome: "BIM_BR - RQ_PRO_024"
+          req.instrução: "Em Fase: F2 - Código: C-01 - Objeto: Projeto - Requisito: LongName — nome do empreendimento"
+
+    - Indivíduo:
+        nome: RQ_PRO_025
+        classe: BR.A.Projeto
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Projeto"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F2 - Código: C-01 - Objeto: Projeto - Requisito: Phase — nome da fase (lista F0–F7 da ficha)"
+          ids.versão: "IFC4"
+          ids.entidade.classe: "IFCPROJECT"
+          ids.entidade.tipo: "[ Verificar ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "Phase"
+          req.atributo.valor: "[ projeto-fase ]"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - RQ_PRO_025"
+          ids.nome: "BIM_BR - RQ_PRO_025"
+          req.instrução: "Em Fase: F2 - Código: C-01 - Objeto: Projeto - Requisito: Phase — nome da fase (lista F0–F7 da ficha)"
+
+    - Indivíduo:
+        nome: RQ_PRO_026
+        classe: BR.A.Projeto
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Projeto"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F3 - Código: C-01 - Objeto: Projeto - Requisito: Name — código do empreendimento"
+          ids.versão: "IFC4"
+          ids.entidade.classe: "IFCPROJECT"
+          ids.entidade.tipo: "[ Verificar ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "Name"
+          req.atributo.valor: "[ projeto-código ]"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - RQ_PRO_026"
+          ids.nome: "BIM_BR - RQ_PRO_026"
+          req.instrução: "Em Fase: F3 - Código: C-01 - Objeto: Projeto - Requisito: Name — código do empreendimento"
+
+    - Indivíduo:
+        nome: RQ_PRO_027
+        classe: BR.A.Projeto
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Projeto"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F3 - Código: C-01 - Objeto: Projeto - Requisito: LongName — nome do empreendimento"
+          ids.versão: "IFC4"
+          ids.entidade.classe: "IFCPROJECT"
+          ids.entidade.tipo: "[ Verificar ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "LongName"
+          req.atributo.valor: "[ projeto-nomelongo ]"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - RQ_PRO_027"
+          ids.nome: "BIM_BR - RQ_PRO_027"
+          req.instrução: "Em Fase: F3 - Código: C-01 - Objeto: Projeto - Requisito: LongName — nome do empreendimento"
+
+    - Indivíduo:
+        nome: RQ_PRO_028
+        classe: BR.A.Projeto
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Projeto"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F3 - Código: C-01 - Objeto: Projeto - Requisito: Phase — nome da fase (lista F0–F7 da ficha)"
+          ids.versão: "IFC4"
+          ids.entidade.classe: "IFCPROJECT"
+          ids.entidade.tipo: "[ Verificar ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "Phase"
+          req.atributo.valor: "[ projeto-fase ]"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - RQ_PRO_028"
+          ids.nome: "BIM_BR - RQ_PRO_028"
+          req.instrução: "Em Fase: F3 - Código: C-01 - Objeto: Projeto - Requisito: Phase — nome da fase (lista F0–F7 da ficha)"
+
+    - Indivíduo:
+        nome: RQ_PRO_029
+        classe: BR.A.Projeto
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Projeto"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F4 - Código: C-01 - Objeto: Projeto - Requisito: Name — código do empreendimento"
+          ids.versão: "IFC4"
+          ids.entidade.classe: "IFCPROJECT"
+          ids.entidade.tipo: "[ Verificar ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "Name"
+          req.atributo.valor: "[ projeto-código ]"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - RQ_PRO_029"
+          ids.nome: "BIM_BR - RQ_PRO_029"
+          req.instrução: "Em Fase: F4 - Código: C-01 - Objeto: Projeto - Requisito: Name — código do empreendimento"
+
+    - Indivíduo:
+        nome: RQ_PRO_030
+        classe: BR.A.Projeto
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Projeto"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F4 - Código: C-01 - Objeto: Projeto - Requisito: LongName — nome do empreendimento"
+          ids.versão: "IFC4"
+          ids.entidade.classe: "IFCPROJECT"
+          ids.entidade.tipo: "[ Verificar ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "LongName"
+          req.atributo.valor: "[ projeto-nomelongo ]"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - RQ_PRO_030"
+          ids.nome: "BIM_BR - RQ_PRO_030"
+          req.instrução: "Em Fase: F4 - Código: C-01 - Objeto: Projeto - Requisito: LongName — nome do empreendimento"
+
+    - Indivíduo:
+        nome: RQ_PRO_031
+        classe: BR.A.Projeto
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Projeto"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F4 - Código: C-01 - Objeto: Projeto - Requisito: Phase — nome da fase (lista F0–F7 da ficha)"
+          ids.versão: "IFC4"
+          ids.entidade.classe: "IFCPROJECT"
+          ids.entidade.tipo: "[ Verificar ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "Phase"
+          req.atributo.valor: "[ projeto-fase ]"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - RQ_PRO_031"
+          ids.nome: "BIM_BR - RQ_PRO_031"
+          req.instrução: "Em Fase: F4 - Código: C-01 - Objeto: Projeto - Requisito: Phase — nome da fase (lista F0–F7 da ficha)"
+
+    - Indivíduo:
+        nome: RQ_PRO_032
+        classe: BR.A.Projeto
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Projeto"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F5 - Código: C-01 - Objeto: Projeto - Requisito: Name — código do empreendimento"
+          ids.versão: "IFC4"
+          ids.entidade.classe: "IFCPROJECT"
+          ids.entidade.tipo: "[ Verificar ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "Name"
+          req.atributo.valor: "[ projeto-código ]"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - RQ_PRO_032"
+          ids.nome: "BIM_BR - RQ_PRO_032"
+          req.instrução: "Em Fase: F5 - Código: C-01 - Objeto: Projeto - Requisito: Name — código do empreendimento"
+
+    - Indivíduo:
+        nome: RQ_PRO_033
+        classe: BR.A.Projeto
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Projeto"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F5 - Código: C-01 - Objeto: Projeto - Requisito: LongName — nome do empreendimento"
+          ids.versão: "IFC4"
+          ids.entidade.classe: "IFCPROJECT"
+          ids.entidade.tipo: "[ Verificar ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "LongName"
+          req.atributo.valor: "[ projeto-nomelongo ]"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - RQ_PRO_033"
+          ids.nome: "BIM_BR - RQ_PRO_033"
+          req.instrução: "Em Fase: F5 - Código: C-01 - Objeto: Projeto - Requisito: LongName — nome do empreendimento"
+
+    - Indivíduo:
+        nome: RQ_PRO_034
+        classe: BR.A.Projeto
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Projeto"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F5 - Código: C-01 - Objeto: Projeto - Requisito: Phase — nome da fase (lista F0–F7 da ficha)"
+          ids.versão: "IFC4"
+          ids.entidade.classe: "IFCPROJECT"
+          ids.entidade.tipo: "[ Verificar ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "Phase"
+          req.atributo.valor: "[ projeto-fase ]"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - RQ_PRO_034"
+          ids.nome: "BIM_BR - RQ_PRO_034"
+          req.instrução: "Em Fase: F5 - Código: C-01 - Objeto: Projeto - Requisito: Phase — nome da fase (lista F0–F7 da ficha)"
+
+    - Indivíduo:
+        nome: RQ_PRO_035
+        classe: BR.A.Projeto
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Projeto"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F6 - Código: C-01 - Objeto: Projeto - Requisito: Name — código do empreendimento"
+          ids.versão: "IFC4"
+          ids.entidade.classe: "IFCPROJECT"
+          ids.entidade.tipo: "[ Verificar ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "Name"
+          req.atributo.valor: "[ projeto-código ]"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - RQ_PRO_035"
+          ids.nome: "BIM_BR - RQ_PRO_035"
+          req.instrução: "Em Fase: F6 - Código: C-01 - Objeto: Projeto - Requisito: Name — código do empreendimento"
+
+    - Indivíduo:
+        nome: RQ_PRO_036
+        classe: BR.A.Projeto
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Projeto"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F6 - Código: C-01 - Objeto: Projeto - Requisito: LongName — nome do empreendimento"
+          ids.versão: "IFC4"
+          ids.entidade.classe: "IFCPROJECT"
+          ids.entidade.tipo: "[ Verificar ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "LongName"
+          req.atributo.valor: "[ projeto-nomelongo ]"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - RQ_PRO_036"
+          ids.nome: "BIM_BR - RQ_PRO_036"
+          req.instrução: "Em Fase: F6 - Código: C-01 - Objeto: Projeto - Requisito: LongName — nome do empreendimento"
+
+    - Indivíduo:
+        nome: RQ_PRO_037
+        classe: BR.A.Projeto
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Projeto"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F6 - Código: C-01 - Objeto: Projeto - Requisito: Phase — nome da fase (lista F0–F7 da ficha)"
+          ids.versão: "IFC4"
+          ids.entidade.classe: "IFCPROJECT"
+          ids.entidade.tipo: "[ Verificar ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "Phase"
+          req.atributo.valor: "[ projeto-fase ]"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - RQ_PRO_037"
+          ids.nome: "BIM_BR - RQ_PRO_037"
+          req.instrução: "Em Fase: F6 - Código: C-01 - Objeto: Projeto - Requisito: Phase — nome da fase (lista F0–F7 da ficha)"
+
+    - Indivíduo:
+        nome: RQ_PRO_038
+        classe: BR.A.Projeto
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Projeto"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F7 - Código: C-01 - Objeto: Projeto - Requisito: Name — código do empreendimento"
+          ids.versão: "IFC4"
+          ids.entidade.classe: "IFCPROJECT"
+          ids.entidade.tipo: "[ Verificar ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "Name"
+          req.atributo.valor: "[ projeto-código ]"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - RQ_PRO_038"
+          ids.nome: "BIM_BR - RQ_PRO_038"
+          req.instrução: "Em Fase: F7 - Código: C-01 - Objeto: Projeto - Requisito: Name — código do empreendimento"
+
+    - Indivíduo:
+        nome: RQ_PRO_039
+        classe: BR.A.Projeto
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Projeto"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F7 - Código: C-01 - Objeto: Projeto - Requisito: LongName — nome do empreendimento"
+          ids.versão: "IFC4"
+          ids.entidade.classe: "IFCPROJECT"
+          ids.entidade.tipo: "[ Verificar ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "LongName"
+          req.atributo.valor: "[ projeto-nomelongo ]"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - RQ_PRO_039"
+          ids.nome: "BIM_BR - RQ_PRO_039"
+          req.instrução: "Em Fase: F7 - Código: C-01 - Objeto: Projeto - Requisito: LongName — nome do empreendimento"
+
+    - Indivíduo:
+        nome: RQ_PRO_040
+        classe: BR.A.Projeto
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Projeto"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F7 - Código: C-01 - Objeto: Projeto - Requisito: Phase — nome da fase (lista F0–F7 da ficha)"
+          ids.versão: "IFC4"
+          ids.entidade.classe: "IFCPROJECT"
+          ids.entidade.tipo: "[ Verificar ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "Phase"
+          req.atributo.valor: "[ projeto-fase ]"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - RQ_PRO_040"
+          ids.nome: "BIM_BR - RQ_PRO_040"
+          req.instrução: "Em Fase: F7 - Código: C-01 - Objeto: Projeto - Requisito: Phase — nome da fase (lista F0–F7 da ficha)"
+
+    - Indivíduo:
+        nome: RQ_PRO_041
+        classe: BR.A.Projeto
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Projeto"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F0 - Código: C-01 - Objeto: Projeto - Requisito: IfcDocumentInformation — instrumento contratual (tipo e número) e ART/RRT (número)"
+          ids.versão: "IFC4"
+          ids.entidade.classe: "IFCDOCUMENTINFORMATION"
+          ids.entidade.tipo: "[ Verificar ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "[ Name : Location : Revision ]"
+          req.atributo.valor: "[ doc-nome : doc-loc : doc-rev ]"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - RQ_PRO_041"
+          ids.nome: "BIM_BR - RQ_PRO_041"
+          req.instrução: "Em Fase: F0 - Código: C-01 - Objeto: Projeto - Requisito: IfcDocumentInformation — instrumento contratual (tipo e número) e ART/RRT (número)"
+
+    - Indivíduo:
+        nome: RQ_PRO_042
+        classe: BR.A.Projeto
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Projeto"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F1 - Código: C-01 - Objeto: Projeto - Requisito: IfcDocumentInformation — instrumento contratual (tipo e número) e ART/RRT (número)"
+          ids.versão: "IFC4"
+          ids.entidade.classe: "IFCDOCUMENTINFORMATION"
+          ids.entidade.tipo: "[ Verificar ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "[ Name : Location : Revision ]"
+          req.atributo.valor: "[ doc-nome : doc-loc : doc-rev ]"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - RQ_PRO_042"
+          ids.nome: "BIM_BR - RQ_PRO_042"
+          req.instrução: "Em Fase: F1 - Código: C-01 - Objeto: Projeto - Requisito: IfcDocumentInformation — instrumento contratual (tipo e número) e ART/RRT (número)"
+
+    - Indivíduo:
+        nome: RQ_PRO_043
+        classe: BR.A.Projeto
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Projeto"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F2 - Código: C-01 - Objeto: Projeto - Requisito: IfcDocumentInformation — instrumento contratual (tipo e número) e ART/RRT (número)"
+          ids.versão: "IFC4"
+          ids.entidade.classe: "IFCDOCUMENTINFORMATION"
+          ids.entidade.tipo: "[ Verificar ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "[ Name : Location : Revision ]"
+          req.atributo.valor: "[ doc-nome : doc-loc : doc-rev ]"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - RQ_PRO_043"
+          ids.nome: "BIM_BR - RQ_PRO_043"
+          req.instrução: "Em Fase: F2 - Código: C-01 - Objeto: Projeto - Requisito: IfcDocumentInformation — instrumento contratual (tipo e número) e ART/RRT (número)"
+
+    - Indivíduo:
+        nome: RQ_PRO_044
+        classe: BR.A.Projeto
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Projeto"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F3 - Código: C-01 - Objeto: Projeto - Requisito: IfcDocumentInformation — instrumento contratual (tipo e número) e ART/RRT (número)"
+          ids.versão: "IFC4"
+          ids.entidade.classe: "IFCDOCUMENTINFORMATION"
+          ids.entidade.tipo: "[ Verificar ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "[ Name : Location : Revision ]"
+          req.atributo.valor: "[ doc-nome : doc-loc : doc-rev ]"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - RQ_PRO_044"
+          ids.nome: "BIM_BR - RQ_PRO_044"
+          req.instrução: "Em Fase: F3 - Código: C-01 - Objeto: Projeto - Requisito: IfcDocumentInformation — instrumento contratual (tipo e número) e ART/RRT (número)"
+
+    - Indivíduo:
+        nome: RQ_PRO_045
+        classe: BR.A.Projeto
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Projeto"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F4 - Código: C-01 - Objeto: Projeto - Requisito: IfcDocumentInformation — instrumento contratual (tipo e número) e ART/RRT (número)"
+          ids.versão: "IFC4"
+          ids.entidade.classe: "IFCDOCUMENTINFORMATION"
+          ids.entidade.tipo: "[ Verificar ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "[ Name : Location : Revision ]"
+          req.atributo.valor: "[ doc-nome : doc-loc : doc-rev ]"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - RQ_PRO_045"
+          ids.nome: "BIM_BR - RQ_PRO_045"
+          req.instrução: "Em Fase: F4 - Código: C-01 - Objeto: Projeto - Requisito: IfcDocumentInformation — instrumento contratual (tipo e número) e ART/RRT (número)"
+
+    - Indivíduo:
+        nome: RQ_PRO_046
+        classe: BR.A.Projeto
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Projeto"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F5 - Código: C-01 - Objeto: Projeto - Requisito: IfcDocumentInformation — instrumento contratual (tipo e número) e ART/RRT (número)"
+          ids.versão: "IFC4"
+          ids.entidade.classe: "IFCDOCUMENTINFORMATION"
+          ids.entidade.tipo: "[ Verificar ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "[ Name : Location : Revision ]"
+          req.atributo.valor: "[ doc-nome : doc-loc : doc-rev ]"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - RQ_PRO_046"
+          ids.nome: "BIM_BR - RQ_PRO_046"
+          req.instrução: "Em Fase: F5 - Código: C-01 - Objeto: Projeto - Requisito: IfcDocumentInformation — instrumento contratual (tipo e número) e ART/RRT (número)"
+
+    - Indivíduo:
+        nome: RQ_PRO_047
+        classe: BR.A.Projeto
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Projeto"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F6 - Código: C-01 - Objeto: Projeto - Requisito: IfcDocumentInformation — instrumento contratual (tipo e número) e ART/RRT (número)"
+          ids.versão: "IFC4"
+          ids.entidade.classe: "IFCDOCUMENTINFORMATION"
+          ids.entidade.tipo: "[ Verificar ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "[ Name : Location : Revision ]"
+          req.atributo.valor: "[ doc-nome : doc-loc : doc-rev ]"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - RQ_PRO_047"
+          ids.nome: "BIM_BR - RQ_PRO_047"
+          req.instrução: "Em Fase: F6 - Código: C-01 - Objeto: Projeto - Requisito: IfcDocumentInformation — instrumento contratual (tipo e número) e ART/RRT (número)"
+
+    - Indivíduo:
+        nome: RQ_PRO_048
+        classe: BR.A.Projeto
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Projeto"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F7 - Código: C-01 - Objeto: Projeto - Requisito: IfcDocumentInformation — instrumento contratual (tipo e número) e ART/RRT (número)"
+          ids.versão: "IFC4"
+          ids.entidade.classe: "IFCDOCUMENTINFORMATION"
+          ids.entidade.tipo: "[ Verificar ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "[ Name : Location : Revision ]"
+          req.atributo.valor: "[ doc-nome : doc-loc : doc-rev ]"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - RQ_PRO_048"
+          ids.nome: "BIM_BR - RQ_PRO_048"
+          req.instrução: "Em Fase: F7 - Código: C-01 - Objeto: Projeto - Requisito: IfcDocumentInformation — instrumento contratual (tipo e número) e ART/RRT (número)"
+
+    - Indivíduo:
+        nome: RQ_PRO_049
+        classe: BR.A.Projeto
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Projeto"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F0 - Código: C-01 - Objeto: Projeto - Requisito: Pset_ProjectCommon.ProjectType — tipo de intervenção (só no IFC4X3_ADD2)"
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCPROJECT"
+          ids.entidade.tipo: "[ Verificar ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - RQ_PRO_049"
+          ids.nome: "BIM_BR - RQ_PRO_049"
+          req.instrução: "Em Fase: F0 - Código: C-01 - Objeto: Projeto - Requisito: Pset_ProjectCommon.ProjectType — tipo de intervenção (só no IFC4X3_ADD2)"
+          req.pset: "Pset_ProjectCommon.ProjectType"
+
+    - Indivíduo:
+        nome: RQ_PRO_050
+        classe: BR.A.Projeto
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Projeto"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F1 - Código: C-01 - Objeto: Projeto - Requisito: Pset_ProjectCommon.ProjectType — tipo de intervenção (só no IFC4X3_ADD2)"
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCPROJECT"
+          ids.entidade.tipo: "[ Verificar ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - RQ_PRO_050"
+          ids.nome: "BIM_BR - RQ_PRO_050"
+          req.instrução: "Em Fase: F1 - Código: C-01 - Objeto: Projeto - Requisito: Pset_ProjectCommon.ProjectType — tipo de intervenção (só no IFC4X3_ADD2)"
+          req.pset: "Pset_ProjectCommon.ProjectType"
+
+    - Indivíduo:
+        nome: RQ_PRO_051
+        classe: BR.A.Projeto
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Projeto"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F2 - Código: C-01 - Objeto: Projeto - Requisito: Pset_ProjectCommon.ProjectType — tipo de intervenção (só no IFC4X3_ADD2)"
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCPROJECT"
+          ids.entidade.tipo: "[ Verificar ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - RQ_PRO_051"
+          ids.nome: "BIM_BR - RQ_PRO_051"
+          req.instrução: "Em Fase: F2 - Código: C-01 - Objeto: Projeto - Requisito: Pset_ProjectCommon.ProjectType — tipo de intervenção (só no IFC4X3_ADD2)"
+          req.pset: "Pset_ProjectCommon.ProjectType"
+
+    - Indivíduo:
+        nome: RQ_PRO_052
+        classe: BR.A.Projeto
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Projeto"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F3 - Código: C-01 - Objeto: Projeto - Requisito: Pset_ProjectCommon.ProjectType — tipo de intervenção (só no IFC4X3_ADD2)"
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCPROJECT"
+          ids.entidade.tipo: "[ Verificar ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - RQ_PRO_052"
+          ids.nome: "BIM_BR - RQ_PRO_052"
+          req.instrução: "Em Fase: F3 - Código: C-01 - Objeto: Projeto - Requisito: Pset_ProjectCommon.ProjectType — tipo de intervenção (só no IFC4X3_ADD2)"
+          req.pset: "Pset_ProjectCommon.ProjectType"
+
+    - Indivíduo:
+        nome: RQ_PRO_053
+        classe: BR.A.Projeto
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Projeto"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F4 - Código: C-01 - Objeto: Projeto - Requisito: Pset_ProjectCommon.ProjectType — tipo de intervenção (só no IFC4X3_ADD2)"
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCPROJECT"
+          ids.entidade.tipo: "[ Verificar ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - RQ_PRO_053"
+          ids.nome: "BIM_BR - RQ_PRO_053"
+          req.instrução: "Em Fase: F4 - Código: C-01 - Objeto: Projeto - Requisito: Pset_ProjectCommon.ProjectType — tipo de intervenção (só no IFC4X3_ADD2)"
+          req.pset: "Pset_ProjectCommon.ProjectType"
+
+    - Indivíduo:
+        nome: RQ_PRO_054
+        classe: BR.A.Projeto
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Projeto"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F5 - Código: C-01 - Objeto: Projeto - Requisito: Pset_ProjectCommon.ProjectType — tipo de intervenção (só no IFC4X3_ADD2)"
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCPROJECT"
+          ids.entidade.tipo: "[ Verificar ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - RQ_PRO_054"
+          ids.nome: "BIM_BR - RQ_PRO_054"
+          req.instrução: "Em Fase: F5 - Código: C-01 - Objeto: Projeto - Requisito: Pset_ProjectCommon.ProjectType — tipo de intervenção (só no IFC4X3_ADD2)"
+          req.pset: "Pset_ProjectCommon.ProjectType"
+
+    - Indivíduo:
+        nome: RQ_PRO_055
+        classe: BR.A.Projeto
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Projeto"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F6 - Código: C-01 - Objeto: Projeto - Requisito: Pset_ProjectCommon.ProjectType — tipo de intervenção (só no IFC4X3_ADD2)"
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCPROJECT"
+          ids.entidade.tipo: "[ Verificar ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - RQ_PRO_055"
+          ids.nome: "BIM_BR - RQ_PRO_055"
+          req.instrução: "Em Fase: F6 - Código: C-01 - Objeto: Projeto - Requisito: Pset_ProjectCommon.ProjectType — tipo de intervenção (só no IFC4X3_ADD2)"
+          req.pset: "Pset_ProjectCommon.ProjectType"
+
+    - Indivíduo:
+        nome: RQ_PRO_056
+        classe: BR.A.Projeto
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Projeto"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F7 - Código: C-01 - Objeto: Projeto - Requisito: Pset_ProjectCommon.ProjectType — tipo de intervenção (só no IFC4X3_ADD2)"
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCPROJECT"
+          ids.entidade.tipo: "[ Verificar ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          ids.atributo.nome: "UnitType"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - RQ_PRO_056"
+          ids.nome: "BIM_BR - RQ_PRO_056"
+          req.instrução: "Em Fase: F7 - Código: C-01 - Objeto: Projeto - Requisito: Pset_ProjectCommon.ProjectType — tipo de intervenção (só no IFC4X3_ADD2)"
+          req.pset: "Pset_ProjectCommon.ProjectType"
+
+    - Indivíduo:
+        nome: RQ_PRO_057
+        classe: BR.A.Projeto
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Projeto"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F0 - Código: C-01 - Objeto: Projeto - Requisito: IfcUnitAssignment — SI (m, m², m³)"
+          ids.versão: "IFC4"
+          ids.entidade.classe: "IFCSIUNIT"
+          ids.entidade.tipo: "[ Verificar ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          ids.atributo.nome: "UnitType"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - RQ_PRO_057"
+          ids.nome: "BIM_BR - RQ_PRO_057"
+          req.instrução: "Em Fase: F0 - Código: C-01 - Objeto: Projeto - Requisito: IfcUnitAssignment — SI (m, m², m³)"
+          ids.dado.tipo: "[ LENGTHUNIT :  AREAUNIT : VOLUMEUNIT ]"
+          ids.propriedade.valor: "[ METRE : SQUARE_METRE : CUBIC_METRE ]"
+
+    - Indivíduo:
+        nome: RQ_PRO_058
+        classe: BR.A.Projeto
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Projeto"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F1 - Código: C-01 - Objeto: Projeto - Requisito: IfcUnitAssignment — SI (m, m², m³)"
+          ids.versão: "IFC4"
+          ids.entidade.classe: "IFCSIUNIT"
+          ids.entidade.tipo: "[ Verificar ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          ids.atributo.nome: "UnitType"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - RQ_PRO_058"
+          ids.nome: "BIM_BR - RQ_PRO_058"
+          req.instrução: "Em Fase: F1 - Código: C-01 - Objeto: Projeto - Requisito: IfcUnitAssignment — SI (m, m², m³)"
+          ids.dado.tipo: "[ LENGTHUNIT :  AREAUNIT : VOLUMEUNIT ]"
+          ids.propriedade.valor: "[ METRE : SQUARE_METRE : CUBIC_METRE ]"
+
+    - Indivíduo:
+        nome: RQ_PRO_059
+        classe: BR.A.Projeto
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Projeto"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F2 - Código: C-01 - Objeto: Projeto - Requisito: IfcUnitAssignment — SI (m, m², m³)"
+          ids.versão: "IFC4"
+          ids.entidade.classe: "IFCSIUNIT"
+          ids.entidade.tipo: "[ Verificar ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          ids.atributo.nome: "UnitType"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - RQ_PRO_059"
+          ids.nome: "BIM_BR - RQ_PRO_059"
+          req.instrução: "Em Fase: F2 - Código: C-01 - Objeto: Projeto - Requisito: IfcUnitAssignment — SI (m, m², m³)"
+          ids.dado.tipo: "[ LENGTHUNIT :  AREAUNIT : VOLUMEUNIT ]"
+          ids.propriedade.valor: "[ METRE : SQUARE_METRE : CUBIC_METRE ]"
+
+    - Indivíduo:
+        nome: RQ_PRO_060
+        classe: BR.A.Projeto
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Projeto"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F3 - Código: C-01 - Objeto: Projeto - Requisito: IfcUnitAssignment — SI (m, m², m³)"
+          ids.versão: "IFC4"
+          ids.entidade.classe: "IFCSIUNIT"
+          ids.entidade.tipo: "[ Verificar ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          ids.atributo.nome: "UnitType"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - RQ_PRO_060"
+          ids.nome: "BIM_BR - RQ_PRO_060"
+          req.instrução: "Em Fase: F3 - Código: C-01 - Objeto: Projeto - Requisito: IfcUnitAssignment — SI (m, m², m³)"
+          ids.dado.tipo: "[ LENGTHUNIT :  AREAUNIT : VOLUMEUNIT ]"
+          ids.propriedade.valor: "[ METRE : SQUARE_METRE : CUBIC_METRE ]"
+
+    - Indivíduo:
+        nome: RQ_PRO_061
+        classe: BR.A.Projeto
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Projeto"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F4 - Código: C-01 - Objeto: Projeto - Requisito: IfcUnitAssignment — SI (m, m², m³)"
+          ids.versão: "IFC4"
+          ids.entidade.classe: "IFCSIUNIT"
+          ids.entidade.tipo: "[ Verificar ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          ids.atributo.nome: "UnitType"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - RQ_PRO_061"
+          ids.nome: "BIM_BR - RQ_PRO_061"
+          req.instrução: "Em Fase: F4 - Código: C-01 - Objeto: Projeto - Requisito: IfcUnitAssignment — SI (m, m², m³)"
+          ids.dado.tipo: "[ LENGTHUNIT :  AREAUNIT : VOLUMEUNIT ]"
+          ids.propriedade.valor: "[ METRE : SQUARE_METRE : CUBIC_METRE ]"
+
+    - Indivíduo:
+        nome: RQ_PRO_062
+        classe: BR.A.Projeto
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Projeto"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F5 - Código: C-01 - Objeto: Projeto - Requisito: IfcUnitAssignment — SI (m, m², m³)"
+          ids.versão: "IFC4"
+          ids.entidade.classe: "IFCSIUNIT"
+          ids.entidade.tipo: "[ Verificar ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          ids.atributo.nome: "UnitType"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - RQ_PRO_062"
+          ids.nome: "BIM_BR - RQ_PRO_062"
+          req.instrução: "Em Fase: F5 - Código: C-01 - Objeto: Projeto - Requisito: IfcUnitAssignment — SI (m, m², m³)"
+          ids.dado.tipo: "[ LENGTHUNIT :  AREAUNIT : VOLUMEUNIT ]"
+          ids.propriedade.valor: "[ METRE : SQUARE_METRE : CUBIC_METRE ]"
+
+    - Indivíduo:
+        nome: RQ_PRO_063
+        classe: BR.A.Projeto
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Projeto"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F6 - Código: C-01 - Objeto: Projeto - Requisito: IfcUnitAssignment — SI (m, m², m³)"
+          ids.versão: "IFC4"
+          ids.entidade.classe: "IFCSIUNIT"
+          ids.entidade.tipo: "[ Verificar ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          ids.atributo.nome: "UnitType"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - RQ_PRO_063"
+          ids.nome: "BIM_BR - RQ_PRO_063"
+          req.instrução: "Em Fase: F6 - Código: C-01 - Objeto: Projeto - Requisito: IfcUnitAssignment — SI (m, m², m³)"
+          ids.dado.tipo: "[ LENGTHUNIT :  AREAUNIT : VOLUMEUNIT ]"
+          ids.propriedade.valor: "[ METRE : SQUARE_METRE : CUBIC_METRE ]"
+
+    - Indivíduo:
+        nome: RQ_PRO_064
+        classe: BR.A.Projeto
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Projeto"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F7 - Código: C-01 - Objeto: Projeto - Requisito: IfcUnitAssignment — SI (m, m², m³)"
+          ids.versão: "IFC4"
+          ids.entidade.classe: "IFCSIUNIT"
+          ids.entidade.tipo: "[ Verificar ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          ids.atributo.nome: "UnitType"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - RQ_PRO_064"
+          ids.nome: "BIM_BR - RQ_PRO_064"
+          req.instrução: "Em Fase: F7 - Código: C-01 - Objeto: Projeto - Requisito: IfcUnitAssignment — SI (m, m², m³)"
+          ids.dado.tipo: "[ LENGTHUNIT :  AREAUNIT : VOLUMEUNIT ]"
+          ids.propriedade.valor: "[ METRE : SQUARE_METRE : CUBIC_METRE ]"
 
 ---
