@@ -2,13 +2,13 @@
 type: IDS_BR
 título: Arquivo de consulta do tema IDS_BR
 autor: Prof. José Luis Menegotto (UFRJ/POLI/DEG)
-data: 20/12/2026 10:02:20
+data: 20/12/2026 10:13:03
 ---
 ```yaml
 
 Ontologia:
   Informação:
-          DataHora: "20/12/2026 10:01:25"
+          DataHora: "20/12/2026 10:12:10"
           Projeto-Cidade: "Rio de Janeiro"
           Projeto-Endereço: "Athos da Silveira Ramos 149"
           Projeto-Prédio: "Centro de Tecnologia"
@@ -5727,9 +5727,9 @@ Ontologia:
           ids.nome: "BIM_BR - RQ_PRO_009"
           req.instrução: "Em Fase: F0 - Código: C-01 - Objeto: Projeto - Requisito: IfcActor — partes requerente e fornecedora líder (CNPJ); gestor, fiscal e responsável técnico quando designados (matrícula ou registro)"
           req.pset: "CPset_DadosEmpresa"
-          req.propriedade.nome: "[ Lider : CNPJ-1 : Requerente : CNPJ-2 ]"
-          req.propriedade.tipo: "[ IFCLABEL : IFCLABEL : IFCLABEL : IFCLABEL ]"
-          req.propriedade.valor: "[ lider-nome : Regex [A-Z0-9]{12}[0-9]{2}|[A-Z0-9]{2}\.[A-Z0-9]{3}\.[A-Z0-9]{3}/[A-Z0-9]{4}-[0-9]{2}  : requerente-nome : Regex [A-Z0-9]{12}[0-9]{2}|[A-Z0-9]{2}\.[A-Z0-9]{3}\.[A-Z0-9]{3}/[A-Z0-9]{4}-[0-9]{2} ]"
+          req.propriedade.nome: "[ Lider : CNPJ : Gestor : Matrícula ]"
+          req.propriedade.tipo: "[ IFCLABEL : IFCIDENTIFIER : IFCLABEL : IFCIDENTIFIER ]"
+          req.propriedade.valor: "[ lider-nome : Regex [A-Z0-9]{12}[0-9]{2}|[A-Z0-9]{2}\.[A-Z0-9]{3}\.[A-Z0-9]{3}/[A-Z0-9]{4}-[0-9]{2} : gestor-nome : Regex [ (CREA|CAU)-[A-Z]{2}-[A-Z0-9]{5,12}] ]"
 
     - Indivíduo:
         nome: RQ_PRO_010
@@ -5748,9 +5748,9 @@ Ontologia:
           ids.nome: "BIM_BR - RQ_PRO_010"
           req.instrução: "Em Fase: F1 - Código: C-01 - Objeto: Projeto - Requisito: IfcActor — partes requerente e fornecedora líder (CNPJ); gestor, fiscal e responsável técnico quando designados (matrícula ou registro)"
           req.pset: "CPset_DadosEmpresa"
-          req.propriedade.nome: "[ Lider : CNPJ-1 : Requerente : CNPJ-2 ]"
-          req.propriedade.tipo: "[ IFCLABEL : IFCLABEL : IFCLABEL : IFCLABEL ]"
-          req.propriedade.valor: "[ lider-nome : Regex [A-Z0-9]{12}[0-9]{2}|[A-Z0-9]{2}\.[A-Z0-9]{3}\.[A-Z0-9]{3}/[A-Z0-9]{4}-[0-9]{2}  : requerente-nome : Regex [A-Z0-9]{12}[0-9]{2}|[A-Z0-9]{2}\.[A-Z0-9]{3}\.[A-Z0-9]{3}/[A-Z0-9]{4}-[0-9]{2} ]"
+          req.propriedade.nome: "[ Lider : CNPJ : Gestor : Matrícula ]"
+          req.propriedade.tipo: "[ IFCLABEL : IFCIDENTIFIER : IFCLABEL : IFCIDENTIFIER ]"
+          req.propriedade.valor: "[ lider-nome : Regex [A-Z0-9]{12}[0-9]{2}|[A-Z0-9]{2}\.[A-Z0-9]{3}\.[A-Z0-9]{3}/[A-Z0-9]{4}-[0-9]{2} : gestor-nome : Regex [ (CREA|CAU)-[A-Z]{2}-[A-Z0-9]{5,12}] ]"
 
     - Indivíduo:
         nome: RQ_PRO_011
@@ -5769,9 +5769,9 @@ Ontologia:
           ids.nome: "BIM_BR - RQ_PRO_011"
           req.instrução: "Em Fase: F2 - Código: C-01 - Objeto: Projeto - Requisito: IfcActor — partes requerente e fornecedora líder (CNPJ); gestor, fiscal e responsável técnico quando designados (matrícula ou registro)"
           req.pset: "CPset_DadosEmpresa"
-          req.propriedade.nome: "[ Lider : CNPJ-1 : Requerente : CNPJ-2 ]"
-          req.propriedade.tipo: "[ IFCLABEL : IFCLABEL : IFCLABEL : IFCLABEL ]"
-          req.propriedade.valor: "[ lider-nome : Regex [A-Z0-9]{12}[0-9]{2}|[A-Z0-9]{2}\.[A-Z0-9]{3}\.[A-Z0-9]{3}/[A-Z0-9]{4}-[0-9]{2}  : requerente-nome : Regex [A-Z0-9]{12}[0-9]{2}|[A-Z0-9]{2}\.[A-Z0-9]{3}\.[A-Z0-9]{3}/[A-Z0-9]{4}-[0-9]{2} ]"
+          req.propriedade.nome: "[ Lider : CNPJ : Gestor : Matrícula ]"
+          req.propriedade.tipo: "[ IFCLABEL : IFCIDENTIFIER : IFCLABEL : IFCIDENTIFIER ]"
+          req.propriedade.valor: "[ lider-nome : Regex [A-Z0-9]{12}[0-9]{2}|[A-Z0-9]{2}\.[A-Z0-9]{3}\.[A-Z0-9]{3}/[A-Z0-9]{4}-[0-9]{2} : gestor-nome : Regex [ (CREA|CAU)-[A-Z]{2}-[A-Z0-9]{5,12}] ]"
 
     - Indivíduo:
         nome: RQ_PRO_012
@@ -5790,9 +5790,9 @@ Ontologia:
           ids.nome: "BIM_BR - RQ_PRO_012"
           req.instrução: "Em Fase: F3 - Código: C-01 - Objeto: Projeto - Requisito: IfcActor — partes requerente e fornecedora líder (CNPJ); gestor, fiscal e responsável técnico quando designados (matrícula ou registro)"
           req.pset: "CPset_DadosEmpresa"
-          req.propriedade.nome: "[ Lider : CNPJ-1 : Requerente : CNPJ-2 ]"
-          req.propriedade.tipo: "[ IFCLABEL : IFCLABEL : IFCLABEL : IFCLABEL ]"
-          req.propriedade.valor: "[ lider-nome : Regex [A-Z0-9]{12}[0-9]{2}|[A-Z0-9]{2}\.[A-Z0-9]{3}\.[A-Z0-9]{3}/[A-Z0-9]{4}-[0-9]{2}  : requerente-nome : Regex [A-Z0-9]{12}[0-9]{2}|[A-Z0-9]{2}\.[A-Z0-9]{3}\.[A-Z0-9]{3}/[A-Z0-9]{4}-[0-9]{2} ]"
+          req.propriedade.nome: "[ Lider : CNPJ : Gestor : Matrícula ]"
+          req.propriedade.tipo: "[ IFCLABEL : IFCIDENTIFIER : IFCLABEL : IFCIDENTIFIER ]"
+          req.propriedade.valor: "[ lider-nome : Regex [A-Z0-9]{12}[0-9]{2}|[A-Z0-9]{2}\.[A-Z0-9]{3}\.[A-Z0-9]{3}/[A-Z0-9]{4}-[0-9]{2} : gestor-nome : Regex [ (CREA|CAU)-[A-Z]{2}-[A-Z0-9]{5,12}] ]"
 
     - Indivíduo:
         nome: RQ_PRO_013
@@ -5811,9 +5811,9 @@ Ontologia:
           ids.nome: "BIM_BR - RQ_PRO_013"
           req.instrução: "Em Fase: F4 - Código: C-01 - Objeto: Projeto - Requisito: IfcActor — partes requerente e fornecedora líder (CNPJ); gestor, fiscal e responsável técnico quando designados (matrícula ou registro)"
           req.pset: "CPset_DadosEmpresa"
-          req.propriedade.nome: "[ Lider : CNPJ-1 : Requerente : CNPJ-2 ]"
-          req.propriedade.tipo: "[ IFCLABEL : IFCLABEL : IFCLABEL : IFCLABEL ]"
-          req.propriedade.valor: "[ lider-nome : Regex [A-Z0-9]{12}[0-9]{2}|[A-Z0-9]{2}\.[A-Z0-9]{3}\.[A-Z0-9]{3}/[A-Z0-9]{4}-[0-9]{2}  : requerente-nome : Regex [A-Z0-9]{12}[0-9]{2}|[A-Z0-9]{2}\.[A-Z0-9]{3}\.[A-Z0-9]{3}/[A-Z0-9]{4}-[0-9]{2} ]"
+          req.propriedade.nome: "[ Lider : CNPJ : Gestor : Matrícula ]"
+          req.propriedade.tipo: "[ IFCLABEL : IFCIDENTIFIER : IFCLABEL : IFCIDENTIFIER ]"
+          req.propriedade.valor: "[ lider-nome : Regex [A-Z0-9]{12}[0-9]{2}|[A-Z0-9]{2}\.[A-Z0-9]{3}\.[A-Z0-9]{3}/[A-Z0-9]{4}-[0-9]{2} : gestor-nome : Regex [ (CREA|CAU)-[A-Z]{2}-[A-Z0-9]{5,12}] ]"
 
     - Indivíduo:
         nome: RQ_PRO_014
@@ -5832,9 +5832,9 @@ Ontologia:
           ids.nome: "BIM_BR - RQ_PRO_014"
           req.instrução: "Em Fase: F5 - Código: C-01 - Objeto: Projeto - Requisito: IfcActor — partes requerente e fornecedora líder (CNPJ); gestor, fiscal e responsável técnico quando designados (matrícula ou registro)"
           req.pset: "CPset_DadosEmpresa"
-          req.propriedade.nome: "[ Lider : CNPJ-1 : Requerente : CNPJ-2 ]"
-          req.propriedade.tipo: "[ IFCLABEL : IFCLABEL : IFCLABEL : IFCLABEL ]"
-          req.propriedade.valor: "[ lider-nome : Regex [A-Z0-9]{12}[0-9]{2}|[A-Z0-9]{2}\.[A-Z0-9]{3}\.[A-Z0-9]{3}/[A-Z0-9]{4}-[0-9]{2}  : requerente-nome : Regex [A-Z0-9]{12}[0-9]{2}|[A-Z0-9]{2}\.[A-Z0-9]{3}\.[A-Z0-9]{3}/[A-Z0-9]{4}-[0-9]{2} ]"
+          req.propriedade.nome: "[ Lider : CNPJ : Gestor : Matrícula ]"
+          req.propriedade.tipo: "[ IFCLABEL : IFCIDENTIFIER : IFCLABEL : IFCIDENTIFIER ]"
+          req.propriedade.valor: "[ lider-nome : Regex [A-Z0-9]{12}[0-9]{2}|[A-Z0-9]{2}\.[A-Z0-9]{3}\.[A-Z0-9]{3}/[A-Z0-9]{4}-[0-9]{2} : gestor-nome : Regex [ (CREA|CAU)-[A-Z]{2}-[A-Z0-9]{5,12}] ]"
 
     - Indivíduo:
         nome: RQ_PRO_015
@@ -5853,9 +5853,9 @@ Ontologia:
           ids.nome: "BIM_BR - RQ_PRO_015"
           req.instrução: "Em Fase: F6 - Código: C-01 - Objeto: Projeto - Requisito: IfcActor — partes requerente e fornecedora líder (CNPJ); gestor, fiscal e responsável técnico quando designados (matrícula ou registro)"
           req.pset: "CPset_DadosEmpresa"
-          req.propriedade.nome: "[ Lider : CNPJ-1 : Requerente : CNPJ-2 ]"
-          req.propriedade.tipo: "[ IFCLABEL : IFCLABEL : IFCLABEL : IFCLABEL ]"
-          req.propriedade.valor: "[ lider-nome : Regex [A-Z0-9]{12}[0-9]{2}|[A-Z0-9]{2}\.[A-Z0-9]{3}\.[A-Z0-9]{3}/[A-Z0-9]{4}-[0-9]{2}  : requerente-nome : Regex [A-Z0-9]{12}[0-9]{2}|[A-Z0-9]{2}\.[A-Z0-9]{3}\.[A-Z0-9]{3}/[A-Z0-9]{4}-[0-9]{2} ]"
+          req.propriedade.nome: "[ Lider : CNPJ : Gestor : Matrícula ]"
+          req.propriedade.tipo: "[ IFCLABEL : IFCIDENTIFIER : IFCLABEL : IFCIDENTIFIER ]"
+          req.propriedade.valor: "[ lider-nome : Regex [A-Z0-9]{12}[0-9]{2}|[A-Z0-9]{2}\.[A-Z0-9]{3}\.[A-Z0-9]{3}/[A-Z0-9]{4}-[0-9]{2} : gestor-nome : Regex [ (CREA|CAU)-[A-Z]{2}-[A-Z0-9]{5,12}] ]"
 
     - Indivíduo:
         nome: RQ_PRO_016
@@ -5874,9 +5874,9 @@ Ontologia:
           ids.nome: "BIM_BR - RQ_PRO_016"
           req.instrução: "Em Fase: F7 - Código: C-01 - Objeto: Projeto - Requisito: IfcActor — partes requerente e fornecedora líder (CNPJ); gestor, fiscal e responsável técnico quando designados (matrícula ou registro)"
           req.pset: "CPset_DadosEmpresa"
-          req.propriedade.nome: "[ Lider : CNPJ-1 : Requerente : CNPJ-2 ]"
-          req.propriedade.tipo: "[ IFCLABEL : IFCLABEL : IFCLABEL : IFCLABEL ]"
-          req.propriedade.valor: "[ lider-nome : Regex [A-Z0-9]{12}[0-9]{2}|[A-Z0-9]{2}\.[A-Z0-9]{3}\.[A-Z0-9]{3}/[A-Z0-9]{4}-[0-9]{2}  : requerente-nome : Regex [A-Z0-9]{12}[0-9]{2}|[A-Z0-9]{2}\.[A-Z0-9]{3}\.[A-Z0-9]{3}/[A-Z0-9]{4}-[0-9]{2} ]"
+          req.propriedade.nome: "[ Lider : CNPJ : Gestor : Matrícula ]"
+          req.propriedade.tipo: "[ IFCLABEL : IFCIDENTIFIER : IFCLABEL : IFCIDENTIFIER ]"
+          req.propriedade.valor: "[ lider-nome : Regex [A-Z0-9]{12}[0-9]{2}|[A-Z0-9]{2}\.[A-Z0-9]{3}\.[A-Z0-9]{3}/[A-Z0-9]{4}-[0-9]{2} : gestor-nome : Regex [ (CREA|CAU)-[A-Z]{2}-[A-Z0-9]{5,12}] ]"
 
     - Indivíduo:
         nome: RQ_PRO_017
