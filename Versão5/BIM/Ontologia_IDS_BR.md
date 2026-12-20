@@ -2,13 +2,13 @@
 type: IDS_BR
 título: Arquivo de consulta do tema IDS_BR
 autor: Prof. José Luis Menegotto (UFRJ/POLI/DEG)
-data: 20/12/2026 9:49:11
+data: 20/12/2026 9:53:18
 ---
 ```yaml
 
 Ontologia:
   Informação:
-          DataHora: "20/12/2026 9:48:17"
+          DataHora: "20/12/2026 9:52:24"
           Projeto-Cidade: "Rio de Janeiro"
           Projeto-Endereço: "Athos da Silveira Ramos 149"
           Projeto-Prédio: "Centro de Tecnologia"
@@ -5729,7 +5729,7 @@ Ontologia:
           req.pset: "CPset_DadosEmpresa"
           req.propriedade.nome: "[ Lider : CNPJ-1 : Requerente : CNPJ-2 ]"
           req.propriedade.tipo: "[ IFCLABEL : IFCLABEL : IFCLABEL : IFCLABEL ]"
-          req.propriedade.valor: "[ agente-nome : agente-cnpj ]"
+          req.propriedade.valor: "[ lider-nome : lider-cnpj : requerente-nome : requerente-cnpj ]"
 
     - Indivíduo:
         nome: RQ_PRO_010
@@ -5750,7 +5750,7 @@ Ontologia:
           req.pset: "CPset_DadosEmpresa"
           req.propriedade.nome: "[ Lider : CNPJ-1 : Requerente : CNPJ-2 ]"
           req.propriedade.tipo: "[ IFCLABEL : IFCLABEL : IFCLABEL : IFCLABEL ]"
-          req.propriedade.valor: "[ agente-nome : agente-cnpj ]"
+          req.propriedade.valor: "[ lider-nome : lider-cnpj : requerente-nome : requerente-cnpj ]"
 
     - Indivíduo:
         nome: RQ_PRO_011
@@ -5771,7 +5771,7 @@ Ontologia:
           req.pset: "CPset_DadosEmpresa"
           req.propriedade.nome: "[ Lider : CNPJ-1 : Requerente : CNPJ-2 ]"
           req.propriedade.tipo: "[ IFCLABEL : IFCLABEL : IFCLABEL : IFCLABEL ]"
-          req.propriedade.valor: "[ agente-nome : agente-cnpj ]"
+          req.propriedade.valor: "[ lider-nome : lider-cnpj : requerente-nome : requerente-cnpj ]"
 
     - Indivíduo:
         nome: RQ_PRO_012
@@ -5792,7 +5792,7 @@ Ontologia:
           req.pset: "CPset_DadosEmpresa"
           req.propriedade.nome: "[ Lider : CNPJ-1 : Requerente : CNPJ-2 ]"
           req.propriedade.tipo: "[ IFCLABEL : IFCLABEL : IFCLABEL : IFCLABEL ]"
-          req.propriedade.valor: "[ agente-nome : agente-cnpj ]"
+          req.propriedade.valor: "[ lider-nome : lider-cnpj : requerente-nome : requerente-cnpj ]"
 
     - Indivíduo:
         nome: RQ_PRO_013
@@ -5813,7 +5813,7 @@ Ontologia:
           req.pset: "CPset_DadosEmpresa"
           req.propriedade.nome: "[ Lider : CNPJ-1 : Requerente : CNPJ-2 ]"
           req.propriedade.tipo: "[ IFCLABEL : IFCLABEL : IFCLABEL : IFCLABEL ]"
-          req.propriedade.valor: "[ agente-nome : agente-cnpj ]"
+          req.propriedade.valor: "[ lider-nome : lider-cnpj : requerente-nome : requerente-cnpj ]"
 
     - Indivíduo:
         nome: RQ_PRO_014
@@ -5834,7 +5834,7 @@ Ontologia:
           req.pset: "CPset_DadosEmpresa"
           req.propriedade.nome: "[ Lider : CNPJ-1 : Requerente : CNPJ-2 ]"
           req.propriedade.tipo: "[ IFCLABEL : IFCLABEL : IFCLABEL : IFCLABEL ]"
-          req.propriedade.valor: "[ agente-nome : agente-cnpj ]"
+          req.propriedade.valor: "[ lider-nome : lider-cnpj : requerente-nome : requerente-cnpj ]"
 
     - Indivíduo:
         nome: RQ_PRO_015
@@ -5855,7 +5855,7 @@ Ontologia:
           req.pset: "CPset_DadosEmpresa"
           req.propriedade.nome: "[ Lider : CNPJ-1 : Requerente : CNPJ-2 ]"
           req.propriedade.tipo: "[ IFCLABEL : IFCLABEL : IFCLABEL : IFCLABEL ]"
-          req.propriedade.valor: "[ agente-nome : agente-cnpj ]"
+          req.propriedade.valor: "[ lider-nome : lider-cnpj : requerente-nome : requerente-cnpj ]"
 
     - Indivíduo:
         nome: RQ_PRO_016
@@ -5876,7 +5876,7 @@ Ontologia:
           req.pset: "CPset_DadosEmpresa"
           req.propriedade.nome: "[ Lider : CNPJ-1 : Requerente : CNPJ-2 ]"
           req.propriedade.tipo: "[ IFCLABEL : IFCLABEL : IFCLABEL : IFCLABEL ]"
-          req.propriedade.valor: "[ agente-nome : agente-cnpj ]"
+          req.propriedade.valor: "[ lider-nome : lider-cnpj : requerente-nome : requerente-cnpj ]"
 
     - Indivíduo:
         nome: RQ_PRO_017
