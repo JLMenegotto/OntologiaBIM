@@ -2,13 +2,13 @@
 type: IDS_BR
 título: Arquivo de consulta do tema IDS_BR
 autor: Prof. José Luis Menegotto (UFRJ/POLI/DEG)
-data: 20/12/2026 11:18:59
+data: 20/12/2026 11:21:49
 ---
 ```yaml
 
 Ontologia:
   Informação:
-          DataHora: "20/12/2026 11:18:06"
+          DataHora: "20/12/2026 11:20:52"
           Projeto-Cidade: "Rio de Janeiro"
           Projeto-Endereço: "Athos da Silveira Ramos 149"
           Projeto-Prédio: "Centro de Tecnologia"
@@ -5910,7 +5910,6 @@ Ontologia:
           ids.cardinalidade.min: "1"
           ids.cardinalidade.max: "1"
           req.atributo.nome: "LongName"
-          req.atributo.valor: "LongName"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_PRO_018"
           ids.nome: "BIM_BR - RQ_PRO_018"
