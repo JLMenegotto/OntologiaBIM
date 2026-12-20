@@ -2,13 +2,13 @@
 type: IDS_BR
 título: Arquivo de consulta do tema IDS_BR
 autor: Prof. José Luis Menegotto (UFRJ/POLI/DEG)
-data: 20/12/2026 15:47:05
+data: 20/12/2026 16:02:07
 ---
 ```yaml
 
 Ontologia:
   Informação:
-          DataHora: "20/12/2026 15:46:07"
+          DataHora: "20/12/2026 16:01:12"
           Projeto-Cidade: "Rio de Janeiro"
           Projeto-Endereço: "Athos da Silveira Ramos 149"
           Projeto-Prédio: "Centro de Tecnologia"
@@ -7615,7 +7615,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_GIS_001
-        classe: BR.G.GIS
+        classe: BR.A.GIS
         Fatos:
           é.pertencente.a: "BR_Req_de_GIS"
           ids.seção.especificação: "especificação"
@@ -7635,7 +7635,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_GIS_002
-        classe: BR.G.GIS
+        classe: BR.A.GIS
         Fatos:
           é.pertencente.a: "BR_Req_de_GIS"
           ids.seção.especificação: "especificação"
@@ -7655,7 +7655,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_GIS_003
-        classe: BR.G.GIS
+        classe: BR.A.GIS
         Fatos:
           é.pertencente.a: "BR_Req_de_GIS"
           ids.seção.especificação: "especificação"
@@ -7675,7 +7675,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_GIS_004
-        classe: BR.G.GIS
+        classe: BR.A.GIS
         Fatos:
           é.pertencente.a: "BR_Req_de_GIS"
           ids.seção.especificação: "especificação"
@@ -7695,7 +7695,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_GIS_005
-        classe: BR.G.GIS
+        classe: BR.A.GIS
         Fatos:
           é.pertencente.a: "BR_Req_de_GIS"
           ids.seção.especificação: "especificação"
@@ -7715,7 +7715,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_GIS_006
-        classe: BR.G.GIS
+        classe: BR.A.GIS
         Fatos:
           é.pertencente.a: "BR_Req_de_GIS"
           ids.seção.especificação: "especificação"
@@ -7735,7 +7735,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_GIS_007
-        classe: BR.G.GIS
+        classe: BR.A.GIS
         Fatos:
           é.pertencente.a: "BR_Req_de_GIS"
           ids.seção.especificação: "especificação"
@@ -7755,7 +7755,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_GIS_008
-        classe: BR.G.GIS
+        classe: BR.A.GIS
         Fatos:
           é.pertencente.a: "BR_Req_de_GIS"
           ids.seção.especificação: "especificação"
@@ -7775,7 +7775,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_GIS_009
-        classe: BR.G.GIS
+        classe: BR.A.GIS
         Fatos:
           é.pertencente.a: "BR_Req_de_GIS"
           ids.seção.especificação: "especificação"
@@ -7797,7 +7797,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_GIS_010
-        classe: BR.G.GIS
+        classe: BR.A.GIS
         Fatos:
           é.pertencente.a: "BR_Req_de_GIS"
           ids.seção.especificação: "especificação"
@@ -7816,7 +7816,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_GIS_011
-        classe: BR.G.GIS
+        classe: BR.A.GIS
         Fatos:
           é.pertencente.a: "BR_Req_de_GIS"
           ids.seção.especificação: "especificação"
@@ -7835,7 +7835,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_GIS_012
-        classe: BR.G.GIS
+        classe: BR.A.GIS
         Fatos:
           é.pertencente.a: "BR_Req_de_GIS"
           ids.seção.especificação: "especificação"
@@ -7854,7 +7854,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_GIS_013
-        classe: BR.G.GIS
+        classe: BR.A.GIS
         Fatos:
           é.pertencente.a: "BR_Req_de_GIS"
           ids.seção.especificação: "especificação"
@@ -7873,7 +7873,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_GIS_014
-        classe: BR.G.GIS
+        classe: BR.A.GIS
         Fatos:
           é.pertencente.a: "BR_Req_de_GIS"
           ids.seção.especificação: "especificação"
@@ -7895,7 +7895,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_GIS_015
-        classe: BR.G.GIS
+        classe: BR.A.GIS
         Fatos:
           é.pertencente.a: "BR_Req_de_GIS"
           ids.seção.especificação: "especificação"
@@ -7914,7 +7914,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_GIS_016
-        classe: BR.G.GIS
+        classe: BR.A.GIS
         Fatos:
           é.pertencente.a: "BR_Req_de_GIS"
           ids.seção.especificação: "especificação"
@@ -7933,7 +7933,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_GIS_017
-        classe: BR.G.GIS
+        classe: BR.A.GIS
         Fatos:
           é.pertencente.a: "BR_Req_de_GIS"
           ids.seção.especificação: "especificação"
@@ -7952,7 +7952,7 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_GIS_018
-        classe: BR.G.GIS
+        classe: BR.A.GIS
         Fatos:
           é.pertencente.a: "BR_Req_de_GIS"
           ids.seção.especificação: "especificação"
