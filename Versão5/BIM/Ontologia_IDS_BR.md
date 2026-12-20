@@ -2,13 +2,13 @@
 type: IDS_BR
 título: Arquivo de consulta do tema IDS_BR
 autor: Prof. José Luis Menegotto (UFRJ/POLI/DEG)
-data: 20/12/2026 16:02:07
+data: 20/12/2026 16:09:10
 ---
 ```yaml
 
 Ontologia:
   Informação:
-          DataHora: "20/12/2026 16:01:12"
+          DataHora: "20/12/2026 16:08:14"
           Projeto-Cidade: "Rio de Janeiro"
           Projeto-Endereço: "Athos da Silveira Ramos 149"
           Projeto-Prédio: "Centro de Tecnologia"
@@ -7788,11 +7788,8 @@ Ontologia:
           req.atributo.nome: "[ Northings : Eastings : OrthogonalHeight : Scale ]"
           req.atributo.valor: "[ null : null : null : null ]"
           req.cardinalidade: "[ required : required : required : optional ]"
-          [ required : required : required : optional ]: "[ required : required : required : optional ]"
-          [ required : required : required : optional ]: "[ required : required : required : optional ]"
-          [ required : required : required : optional ]: "[ required : required : required : optional ]"
-          [ required : required : required : optional ]: "[ required : required : required : optional ]"
-          [ required : required : required : optional ]: "BIM_BR - RQ_GIS_009"
+          ids.id: "BIM_BR - RQ_GIS_009"
+          ids.nome: "BIM_BR - RQ_GIS_009"
           req.instrução: "Em Fase: F3 - Código: C-02 - Objeto: Terreno - Requisito: Cota elevação obrigatória. Coordenadas Norte e Leste obrigatórias. Escala Opcional."
 
     - Indivíduo:
@@ -7886,11 +7883,8 @@ Ontologia:
           req.atributo.nome: "Name"
           req.atributo.valor: "EPSG:31983"
           req.cardinalidade: "required"
-          Name: "Name"
-          Name: "Name"
-          Name: "Name"
-          Name: "Name"
-          Name: "BIM_BR - RQ_GIS_014"
+          ids.id: "BIM_BR - RQ_GIS_014"
+          ids.nome: "BIM_BR - RQ_GIS_014"
           req.instrução: "Em Fase: F3 - Código: C-02 - Objeto: Terreno - Requisito: EPSG da zona UTM de Rio de Janeiro."
 
     - Indivíduo:
