@@ -2,13 +2,13 @@
 type: IDS_BR
 título: Arquivo de consulta do tema IDS_BR
 autor: Prof. José Luis Menegotto (UFRJ/POLI/DEG)
-data: 20/12/2026 8:05:17
+data: 20/12/2026 8:10:19
 ---
 ```yaml
 
 Ontologia:
   Informação:
-          DataHora: "20/12/2026 8:04:20"
+          DataHora: "20/12/2026 8:09:21"
           Projeto-Cidade: "Rio de Janeiro"
           Projeto-Endereço: "Athos da Silveira Ramos 149"
           Projeto-Prédio: "Centro de Tecnologia"
@@ -2699,14 +2699,14 @@ Ontologia:
       Hierarquia:
         Niv1: Projeto
         Niv2: De.Especificação
-        Niv3: Requisitos.Materiais
-        Niv4: Requisito.Alternativo
+        Niv3: Requisitos.Opcionais
+        Niv4: Requisito.Opcional
       Definição:
         pt: "Declara especificações de elementos opcionais do projeto. (ids.cardinalidade.min = '0' ids.cardinalidade.max = 'unbounded')"
         es: "Declara especificaciones de elementos opcionales del proyecto. (ids.cardinalidade.min = '0' ids.cardinalidade.max = 'unbounded')"
         en: "Declare specifications for optional elements used in the project. (ids.cardinalidade.min = '0' ids.cardinalidade.max = 'unbounded')"
 
-    - Classe: Requer.Material.Proibido
+    - Classe: Evitar.Material
       Hierarquia:
         Niv1: Projeto
         Niv2: De.Especificação
@@ -2717,7 +2717,7 @@ Ontologia:
         es: "Declara especificaciones de elementos que no deben ser utilizados em el proyecto. (ids.cardinalidade.min = '0' ids.cardinalidade.max = '0')"
         en: "Declare specifications for elements that should not be used in the project. (ids.cardinalidade.min = '0' ids.cardinalidade.max = '0')"
 
-    - Classe: Requer.NãoUsar
+    - Classe: Evitar.Uso
       Hierarquia:
         Niv1: Projeto
         Niv2: De.Especificação
@@ -4123,14 +4123,14 @@ Ontologia:
       Hierarquia:
         Niv1: Projeto
         Niv2: De.Especificação
-        Niv3: Requisitos.Materiais
-        Niv4: Requisito.Alternativo
+        Niv3: Requisitos.Opcionais
+        Niv4: Requisito.Opcional
       Definição:
         pt: "Declara especificações de elementos opcionais do projeto. (ids.cardinalidade.min = '0' ids.cardinalidade.max = 'unbounded')"
         es: "Declara especificaciones de elementos opcionales del proyecto. (ids.cardinalidade.min = '0' ids.cardinalidade.max = 'unbounded')"
         en: "Declare specifications for optional elements used in the project. (ids.cardinalidade.min = '0' ids.cardinalidade.max = 'unbounded')"
 
-    - Classe: Requer.Material.Proibido
+    - Classe: Evitar.Material
       Hierarquia:
         Niv1: Projeto
         Niv2: De.Especificação
@@ -4141,7 +4141,7 @@ Ontologia:
         es: "Declara especificaciones de elementos que no deben ser utilizados em el proyecto. (ids.cardinalidade.min = '0' ids.cardinalidade.max = '0')"
         en: "Declare specifications for elements that should not be used in the project. (ids.cardinalidade.min = '0' ids.cardinalidade.max = '0')"
 
-    - Classe: Requer.NãoUsar
+    - Classe: Evitar.Uso
       Hierarquia:
         Niv1: Projeto
         Niv2: De.Especificação
