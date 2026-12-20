@@ -2,13 +2,13 @@
 type: IDS_BR
 título: Arquivo de consulta do tema IDS_BR
 autor: Prof. José Luis Menegotto (UFRJ/POLI/DEG)
-data: 20/12/2026 9:06:15
+data: 20/12/2026 9:14:31
 ---
 ```yaml
 
 Ontologia:
   Informação:
-          DataHora: "20/12/2026 9:05:20"
+          DataHora: "20/12/2026 9:13:38"
           Projeto-Cidade: "Rio de Janeiro"
           Projeto-Endereço: "Athos da Silveira Ramos 149"
           Projeto-Prédio: "Centro de Tecnologia"
@@ -5558,9 +5558,9 @@ Ontologia:
           ids.id: "BIM_BR - RQ_PRO_001"
           ids.nome: "BIM_BR - RQ_PRO_001"
           req.instrução: "Em Fase: F0 - Código: C-01 - Objeto: Projeto - Requisito: Identificador CIPI"
-          ids.pset: "Pset_DadosProjeto"
+          req.pset: "Pset_DadosProjeto"
           req.propriedade.nome: "CIPI"
-          req.dado.tipo: "string"
+          req.dado.tipo: "STRING"
           req.propriedade.valor: "Regex \d{6}-?\d"
 
     - Indivíduo:
@@ -5579,9 +5579,9 @@ Ontologia:
           ids.id: "BIM_BR - RQ_PRO_002"
           ids.nome: "BIM_BR - RQ_PRO_002"
           req.instrução: "Em Fase: F1 - Código: C-01 - Objeto: Projeto - Requisito: Identificador CIPI"
-          ids.pset: "Pset_DadosProjeto"
+          req.pset: "Pset_DadosProjeto"
           req.propriedade.nome: "CIPI"
-          req.dado.tipo: "string"
+          req.dado.tipo: "STRING"
           req.propriedade.valor: "Regex \d{6}-?\d"
 
     - Indivíduo:
@@ -5600,9 +5600,9 @@ Ontologia:
           ids.id: "BIM_BR - RQ_PRO_003"
           ids.nome: "BIM_BR - RQ_PRO_003"
           req.instrução: "Em Fase: F2 - Código: C-01 - Objeto: Projeto - Requisito: Identificador CIPI"
-          ids.pset: "Pset_DadosProjeto"
+          req.pset: "Pset_DadosProjeto"
           req.propriedade.nome: "CIPI"
-          req.dado.tipo: "string"
+          req.dado.tipo: "STRING"
           req.propriedade.valor: "Regex \d{6}-?\d"
 
     - Indivíduo:
@@ -5621,9 +5621,9 @@ Ontologia:
           ids.id: "BIM_BR - RQ_PRO_004"
           ids.nome: "BIM_BR - RQ_PRO_004"
           req.instrução: "Em Fase: F3 - Código: C-01 - Objeto: Projeto - Requisito: Identificador CIPI"
-          ids.pset: "Pset_DadosProjeto"
+          req.pset: "Pset_DadosProjeto"
           req.propriedade.nome: "CIPI"
-          req.dado.tipo: "string"
+          req.dado.tipo: "STRING"
           req.propriedade.valor: "Regex \d{6}-?\d"
 
     - Indivíduo:
@@ -5642,9 +5642,9 @@ Ontologia:
           ids.id: "BIM_BR - RQ_PRO_005"
           ids.nome: "BIM_BR - RQ_PRO_005"
           req.instrução: "Em Fase: F4 - Código: C-01 - Objeto: Projeto - Requisito: Identificador CIPI"
-          ids.pset: "Pset_DadosProjeto"
+          req.pset: "Pset_DadosProjeto"
           req.propriedade.nome: "CIPI"
-          req.dado.tipo: "string"
+          req.dado.tipo: "STRING"
           req.propriedade.valor: "Regex \d{6}-?\d"
 
     - Indivíduo:
@@ -5663,9 +5663,9 @@ Ontologia:
           ids.id: "BIM_BR - RQ_PRO_006"
           ids.nome: "BIM_BR - RQ_PRO_006"
           req.instrução: "Em Fase: F5 - Código: C-01 - Objeto: Projeto - Requisito: Identificador CIPI"
-          ids.pset: "Pset_DadosProjeto"
+          req.pset: "Pset_DadosProjeto"
           req.propriedade.nome: "CIPI"
-          req.dado.tipo: "string"
+          req.dado.tipo: "STRING"
           req.propriedade.valor: "Regex \d{6}-?\d"
 
     - Indivíduo:
@@ -5684,9 +5684,9 @@ Ontologia:
           ids.id: "BIM_BR - RQ_PRO_007"
           ids.nome: "BIM_BR - RQ_PRO_007"
           req.instrução: "Em Fase: F6 - Código: C-01 - Objeto: Projeto - Requisito: Identificador CIPI"
-          ids.pset: "Pset_DadosProjeto"
+          req.pset: "Pset_DadosProjeto"
           req.propriedade.nome: "CIPI"
-          req.dado.tipo: "string"
+          req.dado.tipo: "STRING"
           req.propriedade.valor: "Regex \d{6}-?\d"
 
     - Indivíduo:
@@ -5705,9 +5705,9 @@ Ontologia:
           ids.id: "BIM_BR - RQ_PRO_008"
           ids.nome: "BIM_BR - RQ_PRO_008"
           req.instrução: "Em Fase: F7 - Código: C-01 - Objeto: Projeto - Requisito: Identificador CIPI"
-          ids.pset: "Pset_DadosProjeto"
+          req.pset: "Pset_DadosProjeto"
           req.propriedade.nome: "CIPI"
-          req.dado.tipo: "string"
+          req.dado.tipo: "STRING"
           req.propriedade.valor: "Regex \d{6}-?\d"
 
     - Indivíduo:
@@ -5726,9 +5726,9 @@ Ontologia:
           ids.id: "BIM_BR - RQ_PRO_009"
           ids.nome: "BIM_BR - RQ_PRO_009"
           req.instrução: "Em Fase: F0 - Código: C-01 - Objeto: Projeto - Requisito: IfcActor — partes requerente e fornecedora líder (CNPJ); gestor, fiscal e responsável técnico quando designados (matrícula ou registro)"
-          ids.pset: "Pset_DadosProjeto"
+          req.pset: "Pset_DadosProjeto"
           req.propriedade.nome: "[ Name : CNPJ ]"
-          req.dado.tipo: "string"
+          req.dado.tipo: "[ STRING : STRING ]"
           req.propriedade.valor: "[ agente-nome : agente-cnpj ]"
 
     - Indivíduo:
@@ -5747,9 +5747,9 @@ Ontologia:
           ids.id: "BIM_BR - RQ_PRO_010"
           ids.nome: "BIM_BR - RQ_PRO_010"
           req.instrução: "Em Fase: F1 - Código: C-01 - Objeto: Projeto - Requisito: IfcActor — partes requerente e fornecedora líder (CNPJ); gestor, fiscal e responsável técnico quando designados (matrícula ou registro)"
-          ids.pset: "Pset_DadosProjeto"
+          req.pset: "Pset_DadosProjeto"
           req.propriedade.nome: "[ Name : CNPJ ]"
-          req.dado.tipo: "string"
+          req.dado.tipo: "[ STRING : STRING ]"
           req.propriedade.valor: "[ agente-nome : agente-cnpj ]"
 
     - Indivíduo:
@@ -5768,9 +5768,9 @@ Ontologia:
           ids.id: "BIM_BR - RQ_PRO_011"
           ids.nome: "BIM_BR - RQ_PRO_011"
           req.instrução: "Em Fase: F2 - Código: C-01 - Objeto: Projeto - Requisito: IfcActor — partes requerente e fornecedora líder (CNPJ); gestor, fiscal e responsável técnico quando designados (matrícula ou registro)"
-          ids.pset: "Pset_DadosProjeto"
+          req.pset: "Pset_DadosProjeto"
           req.propriedade.nome: "[ Name : CNPJ ]"
-          req.dado.tipo: "string"
+          req.dado.tipo: "[ STRING : STRING ]"
           req.propriedade.valor: "[ agente-nome : agente-cnpj ]"
 
     - Indivíduo:
@@ -5789,9 +5789,9 @@ Ontologia:
           ids.id: "BIM_BR - RQ_PRO_012"
           ids.nome: "BIM_BR - RQ_PRO_012"
           req.instrução: "Em Fase: F3 - Código: C-01 - Objeto: Projeto - Requisito: IfcActor — partes requerente e fornecedora líder (CNPJ); gestor, fiscal e responsável técnico quando designados (matrícula ou registro)"
-          ids.pset: "Pset_DadosProjeto"
+          req.pset: "Pset_DadosProjeto"
           req.propriedade.nome: "[ Name : CNPJ ]"
-          req.dado.tipo: "string"
+          req.dado.tipo: "[ STRING : STRING ]"
           req.propriedade.valor: "[ agente-nome : agente-cnpj ]"
 
     - Indivíduo:
@@ -5810,9 +5810,9 @@ Ontologia:
           ids.id: "BIM_BR - RQ_PRO_013"
           ids.nome: "BIM_BR - RQ_PRO_013"
           req.instrução: "Em Fase: F4 - Código: C-01 - Objeto: Projeto - Requisito: IfcActor — partes requerente e fornecedora líder (CNPJ); gestor, fiscal e responsável técnico quando designados (matrícula ou registro)"
-          ids.pset: "Pset_DadosProjeto"
+          req.pset: "Pset_DadosProjeto"
           req.propriedade.nome: "[ Name : CNPJ ]"
-          req.dado.tipo: "string"
+          req.dado.tipo: "[ STRING : STRING ]"
           req.propriedade.valor: "[ agente-nome : agente-cnpj ]"
 
     - Indivíduo:
@@ -5831,9 +5831,9 @@ Ontologia:
           ids.id: "BIM_BR - RQ_PRO_014"
           ids.nome: "BIM_BR - RQ_PRO_014"
           req.instrução: "Em Fase: F5 - Código: C-01 - Objeto: Projeto - Requisito: IfcActor — partes requerente e fornecedora líder (CNPJ); gestor, fiscal e responsável técnico quando designados (matrícula ou registro)"
-          ids.pset: "Pset_DadosProjeto"
+          req.pset: "Pset_DadosProjeto"
           req.propriedade.nome: "[ Name : CNPJ ]"
-          req.dado.tipo: "string"
+          req.dado.tipo: "[ STRING : STRING ]"
           req.propriedade.valor: "[ agente-nome : agente-cnpj ]"
 
     - Indivíduo:
@@ -5852,9 +5852,9 @@ Ontologia:
           ids.id: "BIM_BR - RQ_PRO_015"
           ids.nome: "BIM_BR - RQ_PRO_015"
           req.instrução: "Em Fase: F6 - Código: C-01 - Objeto: Projeto - Requisito: IfcActor — partes requerente e fornecedora líder (CNPJ); gestor, fiscal e responsável técnico quando designados (matrícula ou registro)"
-          ids.pset: "Pset_DadosProjeto"
+          req.pset: "Pset_DadosProjeto"
           req.propriedade.nome: "[ Name : CNPJ ]"
-          req.dado.tipo: "string"
+          req.dado.tipo: "[ STRING : STRING ]"
           req.propriedade.valor: "[ agente-nome : agente-cnpj ]"
 
     - Indivíduo:
@@ -5873,9 +5873,9 @@ Ontologia:
           ids.id: "BIM_BR - RQ_PRO_016"
           ids.nome: "BIM_BR - RQ_PRO_016"
           req.instrução: "Em Fase: F7 - Código: C-01 - Objeto: Projeto - Requisito: IfcActor — partes requerente e fornecedora líder (CNPJ); gestor, fiscal e responsável técnico quando designados (matrícula ou registro)"
-          ids.pset: "Pset_DadosProjeto"
+          req.pset: "Pset_DadosProjeto"
           req.propriedade.nome: "[ Name : CNPJ ]"
-          req.dado.tipo: "string"
+          req.dado.tipo: "[ STRING : STRING ]"
           req.propriedade.valor: "[ agente-nome : agente-cnpj ]"
 
     - Indivíduo:
