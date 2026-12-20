@@ -2,13 +2,13 @@
 type: IDS_BR
 título: Arquivo de consulta do tema IDS_BR
 autor: Prof. José Luis Menegotto (UFRJ/POLI/DEG)
-data: 20/12/2026 13:46:12
+data: 20/12/2026 13:51:06
 ---
 ```yaml
 
 Ontologia:
   Informação:
-          DataHora: "20/12/2026 13:45:18"
+          DataHora: "20/12/2026 13:50:11"
           Projeto-Cidade: "Rio de Janeiro"
           Projeto-Endereço: "Athos da Silveira Ramos 149"
           Projeto-Prédio: "Centro de Tecnologia"
@@ -5910,7 +5910,7 @@ Ontologia:
           ids.cardinalidade.min: "1"
           ids.cardinalidade.max: "1"
           req.atributo.nome: "LongName"
-          req.atributo.valor: "deve ter"
+          req.atributo.valor: "-"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_PRO_018"
           ids.nome: "BIM_BR - RQ_PRO_018"
@@ -5967,7 +5967,7 @@ Ontologia:
           ids.cardinalidade.min: "1"
           ids.cardinalidade.max: "1"
           req.atributo.nome: "LongName"
-          req.atributo.valor: "deve ter"
+          req.atributo.valor: "-"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_PRO_021"
           ids.nome: "BIM_BR - RQ_PRO_021"
@@ -6024,7 +6024,7 @@ Ontologia:
           ids.cardinalidade.min: "1"
           ids.cardinalidade.max: "1"
           req.atributo.nome: "LongName"
-          req.atributo.valor: "deve ter"
+          req.atributo.valor: "-"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_PRO_024"
           ids.nome: "BIM_BR - RQ_PRO_024"
@@ -6081,7 +6081,7 @@ Ontologia:
           ids.cardinalidade.min: "1"
           ids.cardinalidade.max: "1"
           req.atributo.nome: "LongName"
-          req.atributo.valor: "deve ter"
+          req.atributo.valor: "-"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_PRO_027"
           ids.nome: "BIM_BR - RQ_PRO_027"
@@ -6138,7 +6138,7 @@ Ontologia:
           ids.cardinalidade.min: "1"
           ids.cardinalidade.max: "1"
           req.atributo.nome: "LongName"
-          req.atributo.valor: "deve ter"
+          req.atributo.valor: "-"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_PRO_030"
           ids.nome: "BIM_BR - RQ_PRO_030"
@@ -6195,7 +6195,7 @@ Ontologia:
           ids.cardinalidade.min: "1"
           ids.cardinalidade.max: "1"
           req.atributo.nome: "LongName"
-          req.atributo.valor: "deve ter"
+          req.atributo.valor: "-"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_PRO_033"
           ids.nome: "BIM_BR - RQ_PRO_033"
@@ -6252,7 +6252,7 @@ Ontologia:
           ids.cardinalidade.min: "1"
           ids.cardinalidade.max: "1"
           req.atributo.nome: "LongName"
-          req.atributo.valor: "deve ter"
+          req.atributo.valor: "-"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_PRO_036"
           ids.nome: "BIM_BR - RQ_PRO_036"
@@ -6309,7 +6309,7 @@ Ontologia:
           ids.cardinalidade.min: "1"
           ids.cardinalidade.max: "1"
           req.atributo.nome: "LongName"
-          req.atributo.valor: "deve ter"
+          req.atributo.valor: "-"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_PRO_039"
           ids.nome: "BIM_BR - RQ_PRO_039"
