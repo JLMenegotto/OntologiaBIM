@@ -2536,6 +2536,29 @@
 			</requirements>
 		</specification>
 
+		<!-- Em Fase: F3 - Código: C-02 - Objeto: Terreno - Requisito: Cota elevação obrigatória. Coordenadas Norte e Leste obrigatórias. Escala Opcional. -->
+		<specification name="BIM_BR - RQ_GIS_009" ifcVersion="IFC4X3_ADD2" identifier="BIM_BR - RQ_GIS_009" description="Em Fase: F3 - Código: C-02 - Objeto: Terreno - Requisito: Cota elevação obrigatória. Coordenadas Norte e Leste obrigatórias. Escala Opcional.">
+			<applicability minOccurs= "1" maxOccurs= "1">
+				<entity>
+					<name><simpleValue>IFCMAPCONVERSION</simpleValue></name>
+				</entity>
+			</applicability>
+			<requirements>
+				<attribute  cardinality="required">
+					<name><simpleValue>Northings</simpleValue></name>
+				</attribute>
+				<attribute  cardinality="required">
+					<name><simpleValue>Eastings</simpleValue></name>
+				</attribute>
+				<attribute  cardinality="required">
+					<name><simpleValue>OrthogonalHeight</simpleValue></name>
+				</attribute>
+				<attribute  cardinality="optional">
+					<name><simpleValue>Scale</simpleValue></name>
+				</attribute>
+			</requirements>
+		</specification>
+
 		<!-- Em Fase: F4 - Código: C-02 - Objeto: Terreno - Requisito: Cota elevação obrigatória. Coordenadas Norte e Leste obrigatórias. Escala Opcional. -->
 		<specification name="BIM_BR - RQ_GIS_010" ifcVersion="IFC4X3_ADD2" identifier="BIM_BR - RQ_GIS_010" description="Em Fase: F4 - Código: C-02 - Objeto: Terreno - Requisito: Cota elevação obrigatória. Coordenadas Norte e Leste obrigatórias. Escala Opcional.">
 			<applicability minOccurs= "1" maxOccurs= "1">
@@ -2624,6 +2647,26 @@
 				</attribute>
 				<attribute  cardinality="optional">
 					<name><simpleValue>Scale</simpleValue></name>
+				</attribute>
+			</requirements>
+		</specification>
+
+		<!-- Em Fase: F3 - Código: C-02 - Objeto: Terreno - Requisito: EPSG da zona UTM de Rio de Janeiro. -->
+		<specification name="BIM_BR - RQ_GIS_014" ifcVersion="IFC4X3_ADD2" identifier="BIM_BR - RQ_GIS_014" description="Em Fase: F3 - Código: C-02 - Objeto: Terreno - Requisito: EPSG da zona UTM de Rio de Janeiro.">
+			<applicability minOccurs= "1" maxOccurs= "1">
+				<entity>
+					<name><simpleValue>IFCPROJECTEDCRS</simpleValue></name>
+				</entity>
+			</applicability>
+			<requirements>
+				<attribute  cardinality="required">
+					<name><simpleValue>Name</simpleValue></name>
+				<value>
+					<xs:restriction base="xs:string">
+						<xs:enumeration value="EPSG"/>
+						<xs:enumeration value="31983"/>
+					</xs:restriction>
+				</value>
 				</attribute>
 			</requirements>
 		</specification>
