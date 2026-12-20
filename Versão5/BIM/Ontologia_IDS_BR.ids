@@ -811,9 +811,9 @@
 			</requirements>
 		</specification>
 
-		<!-- Em Fase: F0 - Código: C-01 - Objeto: Projeto - Requisito: IfcDocumentInformation — instrumento contratual (tipo e número) e ART/RRT (número) -->
-		<specification name="BIM_BR - RQ_PRO_041" ifcVersion="IFC4X3_ADD2" identifier="BIM_BR - RQ_PRO_041" description="Em Fase: F0 - Código: C-01 - Objeto: Projeto - Requisito: IfcDocumentInformation — instrumento contratual (tipo e número) e ART/RRT (número)">
-			<applicability minOccurs= "1" maxOccurs= "1">
+		<!-- Em Fase: F0 - Código: C-01 - Objeto: Projeto - Requisito: IfcDocumentInformation — Instrumento contratual (tipo e número) e ART/RRT (número) -->
+		<specification name="BIM_BR - RQ_PRO_041" ifcVersion="IFC4X3_ADD2" identifier="BIM_BR - RQ_PRO_041" description="Em Fase: F0 - Código: C-01 - Objeto: Projeto - Requisito: IfcDocumentInformation — Instrumento contratual (tipo e número) e ART/RRT (número)">
+			<applicability minOccurs= "1" maxOccurs= "unbounded">
 				<entity>
 					<name><simpleValue>IFCDOCUMENTINFORMATION</simpleValue></name>
 				</entity>
@@ -821,20 +821,32 @@
 			<requirements>
 				<attribute  cardinality="required">
 					<name><simpleValue>Identification</simpleValue></name>
-					<value><simpleValue>ide</simpleValue></value>
+					<value><simpleValue>Identifica</simpleValue></value>
 				</attribute>
 				<attribute  cardinality="required">
 					<name><simpleValue>Name</simpleValue></name>
-					<value><simpleValue>nome</simpleValue></value>
+					<value><simpleValue>Nome</simpleValue></value>
 				</attribute>
 				<attribute  cardinality="required">
 					<name><simpleValue>Location</simpleValue></name>
-					<value><simpleValue>loc</simpleValue></value>
+					<value><simpleValue>Locar</simpleValue></value>
 				</attribute>
 				<attribute  cardinality="required">
 					<name><simpleValue>Revision</simpleValue></name>
-					<value><simpleValue>rev</simpleValue></value>
+					<value><simpleValue>Revisão</simpleValue></value>
 				</attribute>
+				<property  dataType="IFCLABEL"  cardinality="required">
+					<propertySet><simpleValue>CPset_DadosEmpresa</simpleValue></propertySet>
+					<baseName><simpleValue>Contrato-Tipo</simpleValue></baseName>
+					<value><simpleValue>TipodeContrato</simpleValue></value>
+				</property>
+				<property  dataType="IFCIDENTIFIER"  cardinality="required">
+					<propertySet><simpleValue>CPset_DadosEmpresa</simpleValue></propertySet>
+					<baseName><simpleValue>Contrato-Num</simpleValue></baseName>
+					<value><xs:restriction base="xs:string">
+						<xs:pattern value="(Contrato)-[A-Z]{2}-[A-Z0-9]{5,12}"/>
+					</xs:restriction></value>
+				</property>
 				<property  dataType="IFCIDENTIFIER"  cardinality="required">
 					<propertySet><simpleValue>CPset_DadosEmpresa</simpleValue></propertySet>
 					<baseName><simpleValue>ART</simpleValue></baseName>
@@ -852,9 +864,9 @@
 			</requirements>
 		</specification>
 
-		<!-- Em Fase: F1 - Código: C-01 - Objeto: Projeto - Requisito: IfcDocumentInformation — instrumento contratual (tipo e número) e ART/RRT (número) -->
-		<specification name="BIM_BR - RQ_PRO_042" ifcVersion="IFC4X3_ADD2" identifier="BIM_BR - RQ_PRO_042" description="Em Fase: F1 - Código: C-01 - Objeto: Projeto - Requisito: IfcDocumentInformation — instrumento contratual (tipo e número) e ART/RRT (número)">
-			<applicability minOccurs= "1" maxOccurs= "1">
+		<!-- Em Fase: F1 - Código: C-01 - Objeto: Projeto - Requisito: IfcDocumentInformation — Instrumento contratual (tipo e número) e ART/RRT (número) -->
+		<specification name="BIM_BR - RQ_PRO_042" ifcVersion="IFC4X3_ADD2" identifier="BIM_BR - RQ_PRO_042" description="Em Fase: F1 - Código: C-01 - Objeto: Projeto - Requisito: IfcDocumentInformation — Instrumento contratual (tipo e número) e ART/RRT (número)">
+			<applicability minOccurs= "1" maxOccurs= "unbounded">
 				<entity>
 					<name><simpleValue>IFCDOCUMENTINFORMATION</simpleValue></name>
 				</entity>
@@ -862,20 +874,32 @@
 			<requirements>
 				<attribute  cardinality="required">
 					<name><simpleValue>Identification</simpleValue></name>
-					<value><simpleValue>ide</simpleValue></value>
+					<value><simpleValue>Identifica</simpleValue></value>
 				</attribute>
 				<attribute  cardinality="required">
 					<name><simpleValue>Name</simpleValue></name>
-					<value><simpleValue>nome</simpleValue></value>
+					<value><simpleValue>Nome</simpleValue></value>
 				</attribute>
 				<attribute  cardinality="required">
 					<name><simpleValue>Location</simpleValue></name>
-					<value><simpleValue>loc</simpleValue></value>
+					<value><simpleValue>Locar</simpleValue></value>
 				</attribute>
 				<attribute  cardinality="required">
 					<name><simpleValue>Revision</simpleValue></name>
-					<value><simpleValue>rev</simpleValue></value>
+					<value><simpleValue>Revisão</simpleValue></value>
 				</attribute>
+				<property  dataType="IFCLABEL"  cardinality="required">
+					<propertySet><simpleValue>CPset_DadosEmpresa</simpleValue></propertySet>
+					<baseName><simpleValue>Contrato-Tipo</simpleValue></baseName>
+					<value><simpleValue>TipodeContrato</simpleValue></value>
+				</property>
+				<property  dataType="IFCIDENTIFIER"  cardinality="required">
+					<propertySet><simpleValue>CPset_DadosEmpresa</simpleValue></propertySet>
+					<baseName><simpleValue>Contrato-Num</simpleValue></baseName>
+					<value><xs:restriction base="xs:string">
+						<xs:pattern value="(Contrato)-[A-Z]{2}-[A-Z0-9]{5,12}"/>
+					</xs:restriction></value>
+				</property>
 				<property  dataType="IFCIDENTIFIER"  cardinality="required">
 					<propertySet><simpleValue>CPset_DadosEmpresa</simpleValue></propertySet>
 					<baseName><simpleValue>ART</simpleValue></baseName>
@@ -893,9 +917,9 @@
 			</requirements>
 		</specification>
 
-		<!-- Em Fase: F2 - Código: C-01 - Objeto: Projeto - Requisito: IfcDocumentInformation — instrumento contratual (tipo e número) e ART/RRT (número) -->
-		<specification name="BIM_BR - RQ_PRO_043" ifcVersion="IFC4X3_ADD2" identifier="BIM_BR - RQ_PRO_043" description="Em Fase: F2 - Código: C-01 - Objeto: Projeto - Requisito: IfcDocumentInformation — instrumento contratual (tipo e número) e ART/RRT (número)">
-			<applicability minOccurs= "1" maxOccurs= "1">
+		<!-- Em Fase: F2 - Código: C-01 - Objeto: Projeto - Requisito: IfcDocumentInformation — Instrumento contratual (tipo e número) e ART/RRT (número) -->
+		<specification name="BIM_BR - RQ_PRO_043" ifcVersion="IFC4X3_ADD2" identifier="BIM_BR - RQ_PRO_043" description="Em Fase: F2 - Código: C-01 - Objeto: Projeto - Requisito: IfcDocumentInformation — Instrumento contratual (tipo e número) e ART/RRT (número)">
+			<applicability minOccurs= "1" maxOccurs= "unbounded">
 				<entity>
 					<name><simpleValue>IFCDOCUMENTINFORMATION</simpleValue></name>
 				</entity>
@@ -903,20 +927,32 @@
 			<requirements>
 				<attribute  cardinality="required">
 					<name><simpleValue>Identification</simpleValue></name>
-					<value><simpleValue>ide</simpleValue></value>
+					<value><simpleValue>Identifica</simpleValue></value>
 				</attribute>
 				<attribute  cardinality="required">
 					<name><simpleValue>Name</simpleValue></name>
-					<value><simpleValue>nome</simpleValue></value>
+					<value><simpleValue>Nome</simpleValue></value>
 				</attribute>
 				<attribute  cardinality="required">
 					<name><simpleValue>Location</simpleValue></name>
-					<value><simpleValue>loc</simpleValue></value>
+					<value><simpleValue>Locar</simpleValue></value>
 				</attribute>
 				<attribute  cardinality="required">
 					<name><simpleValue>Revision</simpleValue></name>
-					<value><simpleValue>rev</simpleValue></value>
+					<value><simpleValue>Revisão</simpleValue></value>
 				</attribute>
+				<property  dataType="IFCLABEL"  cardinality="required">
+					<propertySet><simpleValue>CPset_DadosEmpresa</simpleValue></propertySet>
+					<baseName><simpleValue>Contrato-Tipo</simpleValue></baseName>
+					<value><simpleValue>TipodeContrato</simpleValue></value>
+				</property>
+				<property  dataType="IFCIDENTIFIER"  cardinality="required">
+					<propertySet><simpleValue>CPset_DadosEmpresa</simpleValue></propertySet>
+					<baseName><simpleValue>Contrato-Num</simpleValue></baseName>
+					<value><xs:restriction base="xs:string">
+						<xs:pattern value="(Contrato)-[A-Z]{2}-[A-Z0-9]{5,12}"/>
+					</xs:restriction></value>
+				</property>
 				<property  dataType="IFCIDENTIFIER"  cardinality="required">
 					<propertySet><simpleValue>CPset_DadosEmpresa</simpleValue></propertySet>
 					<baseName><simpleValue>ART</simpleValue></baseName>
@@ -934,9 +970,9 @@
 			</requirements>
 		</specification>
 
-		<!-- Em Fase: F3 - Código: C-01 - Objeto: Projeto - Requisito: IfcDocumentInformation — instrumento contratual (tipo e número) e ART/RRT (número) -->
-		<specification name="BIM_BR - RQ_PRO_044" ifcVersion="IFC4X3_ADD2" identifier="BIM_BR - RQ_PRO_044" description="Em Fase: F3 - Código: C-01 - Objeto: Projeto - Requisito: IfcDocumentInformation — instrumento contratual (tipo e número) e ART/RRT (número)">
-			<applicability minOccurs= "1" maxOccurs= "1">
+		<!-- Em Fase: F3 - Código: C-01 - Objeto: Projeto - Requisito: IfcDocumentInformation — Instrumento contratual (tipo e número) e ART/RRT (número) -->
+		<specification name="BIM_BR - RQ_PRO_044" ifcVersion="IFC4X3_ADD2" identifier="BIM_BR - RQ_PRO_044" description="Em Fase: F3 - Código: C-01 - Objeto: Projeto - Requisito: IfcDocumentInformation — Instrumento contratual (tipo e número) e ART/RRT (número)">
+			<applicability minOccurs= "1" maxOccurs= "unbounded">
 				<entity>
 					<name><simpleValue>IFCDOCUMENTINFORMATION</simpleValue></name>
 				</entity>
@@ -944,20 +980,32 @@
 			<requirements>
 				<attribute  cardinality="required">
 					<name><simpleValue>Identification</simpleValue></name>
-					<value><simpleValue>ide</simpleValue></value>
+					<value><simpleValue>Identifica</simpleValue></value>
 				</attribute>
 				<attribute  cardinality="required">
 					<name><simpleValue>Name</simpleValue></name>
-					<value><simpleValue>nome</simpleValue></value>
+					<value><simpleValue>Nome</simpleValue></value>
 				</attribute>
 				<attribute  cardinality="required">
 					<name><simpleValue>Location</simpleValue></name>
-					<value><simpleValue>loc</simpleValue></value>
+					<value><simpleValue>Locar</simpleValue></value>
 				</attribute>
 				<attribute  cardinality="required">
 					<name><simpleValue>Revision</simpleValue></name>
-					<value><simpleValue>rev</simpleValue></value>
+					<value><simpleValue>Revisão</simpleValue></value>
 				</attribute>
+				<property  dataType="IFCLABEL"  cardinality="required">
+					<propertySet><simpleValue>CPset_DadosEmpresa</simpleValue></propertySet>
+					<baseName><simpleValue>Contrato-Tipo</simpleValue></baseName>
+					<value><simpleValue>TipodeContrato</simpleValue></value>
+				</property>
+				<property  dataType="IFCIDENTIFIER"  cardinality="required">
+					<propertySet><simpleValue>CPset_DadosEmpresa</simpleValue></propertySet>
+					<baseName><simpleValue>Contrato-Num</simpleValue></baseName>
+					<value><xs:restriction base="xs:string">
+						<xs:pattern value="(Contrato)-[A-Z]{2}-[A-Z0-9]{5,12}"/>
+					</xs:restriction></value>
+				</property>
 				<property  dataType="IFCIDENTIFIER"  cardinality="required">
 					<propertySet><simpleValue>CPset_DadosEmpresa</simpleValue></propertySet>
 					<baseName><simpleValue>ART</simpleValue></baseName>
@@ -975,9 +1023,9 @@
 			</requirements>
 		</specification>
 
-		<!-- Em Fase: F4 - Código: C-01 - Objeto: Projeto - Requisito: IfcDocumentInformation — instrumento contratual (tipo e número) e ART/RRT (número) -->
-		<specification name="BIM_BR - RQ_PRO_045" ifcVersion="IFC4X3_ADD2" identifier="BIM_BR - RQ_PRO_045" description="Em Fase: F4 - Código: C-01 - Objeto: Projeto - Requisito: IfcDocumentInformation — instrumento contratual (tipo e número) e ART/RRT (número)">
-			<applicability minOccurs= "1" maxOccurs= "1">
+		<!-- Em Fase: F4 - Código: C-01 - Objeto: Projeto - Requisito: IfcDocumentInformation — Instrumento contratual (tipo e número) e ART/RRT (número) -->
+		<specification name="BIM_BR - RQ_PRO_045" ifcVersion="IFC4X3_ADD2" identifier="BIM_BR - RQ_PRO_045" description="Em Fase: F4 - Código: C-01 - Objeto: Projeto - Requisito: IfcDocumentInformation — Instrumento contratual (tipo e número) e ART/RRT (número)">
+			<applicability minOccurs= "1" maxOccurs= "unbounded">
 				<entity>
 					<name><simpleValue>IFCDOCUMENTINFORMATION</simpleValue></name>
 				</entity>
@@ -985,20 +1033,32 @@
 			<requirements>
 				<attribute  cardinality="required">
 					<name><simpleValue>Identification</simpleValue></name>
-					<value><simpleValue>ide</simpleValue></value>
+					<value><simpleValue>Identifica</simpleValue></value>
 				</attribute>
 				<attribute  cardinality="required">
 					<name><simpleValue>Name</simpleValue></name>
-					<value><simpleValue>nome</simpleValue></value>
+					<value><simpleValue>Nome</simpleValue></value>
 				</attribute>
 				<attribute  cardinality="required">
 					<name><simpleValue>Location</simpleValue></name>
-					<value><simpleValue>loc</simpleValue></value>
+					<value><simpleValue>Locar</simpleValue></value>
 				</attribute>
 				<attribute  cardinality="required">
 					<name><simpleValue>Revision</simpleValue></name>
-					<value><simpleValue>rev</simpleValue></value>
+					<value><simpleValue>Revisão</simpleValue></value>
 				</attribute>
+				<property  dataType="IFCLABEL"  cardinality="required">
+					<propertySet><simpleValue>CPset_DadosEmpresa</simpleValue></propertySet>
+					<baseName><simpleValue>Contrato-Tipo</simpleValue></baseName>
+					<value><simpleValue>TipodeContrato</simpleValue></value>
+				</property>
+				<property  dataType="IFCIDENTIFIER"  cardinality="required">
+					<propertySet><simpleValue>CPset_DadosEmpresa</simpleValue></propertySet>
+					<baseName><simpleValue>Contrato-Num</simpleValue></baseName>
+					<value><xs:restriction base="xs:string">
+						<xs:pattern value="(Contrato)-[A-Z]{2}-[A-Z0-9]{5,12}"/>
+					</xs:restriction></value>
+				</property>
 				<property  dataType="IFCIDENTIFIER"  cardinality="required">
 					<propertySet><simpleValue>CPset_DadosEmpresa</simpleValue></propertySet>
 					<baseName><simpleValue>ART</simpleValue></baseName>
@@ -1016,9 +1076,9 @@
 			</requirements>
 		</specification>
 
-		<!-- Em Fase: F5 - Código: C-01 - Objeto: Projeto - Requisito: IfcDocumentInformation — instrumento contratual (tipo e número) e ART/RRT (número) -->
-		<specification name="BIM_BR - RQ_PRO_046" ifcVersion="IFC4X3_ADD2" identifier="BIM_BR - RQ_PRO_046" description="Em Fase: F5 - Código: C-01 - Objeto: Projeto - Requisito: IfcDocumentInformation — instrumento contratual (tipo e número) e ART/RRT (número)">
-			<applicability minOccurs= "1" maxOccurs= "1">
+		<!-- Em Fase: F5 - Código: C-01 - Objeto: Projeto - Requisito: IfcDocumentInformation — Instrumento contratual (tipo e número) e ART/RRT (número) -->
+		<specification name="BIM_BR - RQ_PRO_046" ifcVersion="IFC4X3_ADD2" identifier="BIM_BR - RQ_PRO_046" description="Em Fase: F5 - Código: C-01 - Objeto: Projeto - Requisito: IfcDocumentInformation — Instrumento contratual (tipo e número) e ART/RRT (número)">
+			<applicability minOccurs= "1" maxOccurs= "unbounded">
 				<entity>
 					<name><simpleValue>IFCDOCUMENTINFORMATION</simpleValue></name>
 				</entity>
@@ -1026,20 +1086,32 @@
 			<requirements>
 				<attribute  cardinality="required">
 					<name><simpleValue>Identification</simpleValue></name>
-					<value><simpleValue>ide</simpleValue></value>
+					<value><simpleValue>Identifica</simpleValue></value>
 				</attribute>
 				<attribute  cardinality="required">
 					<name><simpleValue>Name</simpleValue></name>
-					<value><simpleValue>nome</simpleValue></value>
+					<value><simpleValue>Nome</simpleValue></value>
 				</attribute>
 				<attribute  cardinality="required">
 					<name><simpleValue>Location</simpleValue></name>
-					<value><simpleValue>loc</simpleValue></value>
+					<value><simpleValue>Locar</simpleValue></value>
 				</attribute>
 				<attribute  cardinality="required">
 					<name><simpleValue>Revision</simpleValue></name>
-					<value><simpleValue>rev</simpleValue></value>
+					<value><simpleValue>Revisão</simpleValue></value>
 				</attribute>
+				<property  dataType="IFCLABEL"  cardinality="required">
+					<propertySet><simpleValue>CPset_DadosEmpresa</simpleValue></propertySet>
+					<baseName><simpleValue>Contrato-Tipo</simpleValue></baseName>
+					<value><simpleValue>TipodeContrato</simpleValue></value>
+				</property>
+				<property  dataType="IFCIDENTIFIER"  cardinality="required">
+					<propertySet><simpleValue>CPset_DadosEmpresa</simpleValue></propertySet>
+					<baseName><simpleValue>Contrato-Num</simpleValue></baseName>
+					<value><xs:restriction base="xs:string">
+						<xs:pattern value="(Contrato)-[A-Z]{2}-[A-Z0-9]{5,12}"/>
+					</xs:restriction></value>
+				</property>
 				<property  dataType="IFCIDENTIFIER"  cardinality="required">
 					<propertySet><simpleValue>CPset_DadosEmpresa</simpleValue></propertySet>
 					<baseName><simpleValue>ART</simpleValue></baseName>
@@ -1057,9 +1129,9 @@
 			</requirements>
 		</specification>
 
-		<!-- Em Fase: F6 - Código: C-01 - Objeto: Projeto - Requisito: IfcDocumentInformation — instrumento contratual (tipo e número) e ART/RRT (número) -->
-		<specification name="BIM_BR - RQ_PRO_047" ifcVersion="IFC4X3_ADD2" identifier="BIM_BR - RQ_PRO_047" description="Em Fase: F6 - Código: C-01 - Objeto: Projeto - Requisito: IfcDocumentInformation — instrumento contratual (tipo e número) e ART/RRT (número)">
-			<applicability minOccurs= "1" maxOccurs= "1">
+		<!-- Em Fase: F6 - Código: C-01 - Objeto: Projeto - Requisito: IfcDocumentInformation — Instrumento contratual (tipo e número) e ART/RRT (número) -->
+		<specification name="BIM_BR - RQ_PRO_047" ifcVersion="IFC4X3_ADD2" identifier="BIM_BR - RQ_PRO_047" description="Em Fase: F6 - Código: C-01 - Objeto: Projeto - Requisito: IfcDocumentInformation — Instrumento contratual (tipo e número) e ART/RRT (número)">
+			<applicability minOccurs= "1" maxOccurs= "unbounded">
 				<entity>
 					<name><simpleValue>IFCDOCUMENTINFORMATION</simpleValue></name>
 				</entity>
@@ -1067,20 +1139,32 @@
 			<requirements>
 				<attribute  cardinality="required">
 					<name><simpleValue>Identification</simpleValue></name>
-					<value><simpleValue>ide</simpleValue></value>
+					<value><simpleValue>Identifica</simpleValue></value>
 				</attribute>
 				<attribute  cardinality="required">
 					<name><simpleValue>Name</simpleValue></name>
-					<value><simpleValue>nome</simpleValue></value>
+					<value><simpleValue>Nome</simpleValue></value>
 				</attribute>
 				<attribute  cardinality="required">
 					<name><simpleValue>Location</simpleValue></name>
-					<value><simpleValue>loc</simpleValue></value>
+					<value><simpleValue>Locar</simpleValue></value>
 				</attribute>
 				<attribute  cardinality="required">
 					<name><simpleValue>Revision</simpleValue></name>
-					<value><simpleValue>rev</simpleValue></value>
+					<value><simpleValue>Revisão</simpleValue></value>
 				</attribute>
+				<property  dataType="IFCLABEL"  cardinality="required">
+					<propertySet><simpleValue>CPset_DadosEmpresa</simpleValue></propertySet>
+					<baseName><simpleValue>Contrato-Tipo</simpleValue></baseName>
+					<value><simpleValue>TipodeContrato</simpleValue></value>
+				</property>
+				<property  dataType="IFCIDENTIFIER"  cardinality="required">
+					<propertySet><simpleValue>CPset_DadosEmpresa</simpleValue></propertySet>
+					<baseName><simpleValue>Contrato-Num</simpleValue></baseName>
+					<value><xs:restriction base="xs:string">
+						<xs:pattern value="(Contrato)-[A-Z]{2}-[A-Z0-9]{5,12}"/>
+					</xs:restriction></value>
+				</property>
 				<property  dataType="IFCIDENTIFIER"  cardinality="required">
 					<propertySet><simpleValue>CPset_DadosEmpresa</simpleValue></propertySet>
 					<baseName><simpleValue>ART</simpleValue></baseName>
@@ -1098,9 +1182,9 @@
 			</requirements>
 		</specification>
 
-		<!-- Em Fase: F7 - Código: C-01 - Objeto: Projeto - Requisito: IfcDocumentInformation — instrumento contratual (tipo e número) e ART/RRT (número) -->
-		<specification name="BIM_BR - RQ_PRO_048" ifcVersion="IFC4X3_ADD2" identifier="BIM_BR - RQ_PRO_048" description="Em Fase: F7 - Código: C-01 - Objeto: Projeto - Requisito: IfcDocumentInformation — instrumento contratual (tipo e número) e ART/RRT (número)">
-			<applicability minOccurs= "1" maxOccurs= "1">
+		<!-- Em Fase: F7 - Código: C-01 - Objeto: Projeto - Requisito: IfcDocumentInformation — Instrumento contratual (tipo e número) e ART/RRT (número) -->
+		<specification name="BIM_BR - RQ_PRO_048" ifcVersion="IFC4X3_ADD2" identifier="BIM_BR - RQ_PRO_048" description="Em Fase: F7 - Código: C-01 - Objeto: Projeto - Requisito: IfcDocumentInformation — Instrumento contratual (tipo e número) e ART/RRT (número)">
+			<applicability minOccurs= "1" maxOccurs= "unbounded">
 				<entity>
 					<name><simpleValue>IFCDOCUMENTINFORMATION</simpleValue></name>
 				</entity>
@@ -1108,20 +1192,32 @@
 			<requirements>
 				<attribute  cardinality="required">
 					<name><simpleValue>Identification</simpleValue></name>
-					<value><simpleValue>ide</simpleValue></value>
+					<value><simpleValue>Identifica</simpleValue></value>
 				</attribute>
 				<attribute  cardinality="required">
 					<name><simpleValue>Name</simpleValue></name>
-					<value><simpleValue>nome</simpleValue></value>
+					<value><simpleValue>Nome</simpleValue></value>
 				</attribute>
 				<attribute  cardinality="required">
 					<name><simpleValue>Location</simpleValue></name>
-					<value><simpleValue>loc</simpleValue></value>
+					<value><simpleValue>Locar</simpleValue></value>
 				</attribute>
 				<attribute  cardinality="required">
 					<name><simpleValue>Revision</simpleValue></name>
-					<value><simpleValue>rev</simpleValue></value>
+					<value><simpleValue>Revisão</simpleValue></value>
 				</attribute>
+				<property  dataType="IFCLABEL"  cardinality="required">
+					<propertySet><simpleValue>CPset_DadosEmpresa</simpleValue></propertySet>
+					<baseName><simpleValue>Contrato-Tipo</simpleValue></baseName>
+					<value><simpleValue>TipodeContrato</simpleValue></value>
+				</property>
+				<property  dataType="IFCIDENTIFIER"  cardinality="required">
+					<propertySet><simpleValue>CPset_DadosEmpresa</simpleValue></propertySet>
+					<baseName><simpleValue>Contrato-Num</simpleValue></baseName>
+					<value><xs:restriction base="xs:string">
+						<xs:pattern value="(Contrato)-[A-Z]{2}-[A-Z0-9]{5,12}"/>
+					</xs:restriction></value>
+				</property>
 				<property  dataType="IFCIDENTIFIER"  cardinality="required">
 					<propertySet><simpleValue>CPset_DadosEmpresa</simpleValue></propertySet>
 					<baseName><simpleValue>ART</simpleValue></baseName>
