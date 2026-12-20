@@ -2,13 +2,13 @@
 type: IDS_BR
 título: Arquivo de consulta do tema IDS_BR
 autor: Prof. José Luis Menegotto (UFRJ/POLI/DEG)
-data: 20/12/2026 7:14:37
+data: 20/12/2026 7:38:26
 ---
 ```yaml
 
 Ontologia:
   Informação:
-          DataHora: "20/12/2026 7:13:43"
+          DataHora: "20/12/2026 7:37:29"
           Projeto-Cidade: "Rio de Janeiro"
           Projeto-Endereço: "Athos da Silveira Ramos 149"
           Projeto-Prédio: "Centro de Tecnologia"
@@ -4239,7 +4239,7 @@ Ontologia:
         Niv4: BIMBR.Específicas
       Definição:
         pt: "Declara que é um Requisito relativo aos Acabamentos."
-        es: "Declara que es un requisito relacionado con los acabados."
+        es: "Declara que es un requisito relacionado con las terminaciones."
         en: "Declare that it is a Requirement related to Finishes."
 
     - Classe: BIMBR.A.Acabamento.de.Piso
@@ -4250,7 +4250,7 @@ Ontologia:
         Niv4: BIMBR.Específicas
       Definição:
         pt: "Declara que é um Requisito relativo aos Acabamentos de Pisos."
-        es: "Declara que es un requisito relacionado con los acabados de suelo."
+        es: "Declara que es un requisito relacionado con las terminaciones de los pisos."
         en: "Declare that it is a Requirement related to Floor Finishes."
 
     - Classe: BIMBR.A.Ambiente
@@ -4261,7 +4261,7 @@ Ontologia:
         Niv4: BIMBR.Específicas
       Definição:
         pt: "Declara que é um Requisito relativo a Ambientes e Programa de Necessidades."
-        es: "Declara que es un requisito relacionado con los Entornos y el Programa de Necesidades."
+        es: "Declara que es un requisito relacionado con las salas y locales del Programa de Necesidades."
         en: "Declare that it is a Requirement related to Environments and Program of Needs."
 
     - Classe: BIMBR.A.Cobertura
@@ -4272,7 +4272,7 @@ Ontologia:
         Niv4: BIMBR.Específicas
       Definição:
         pt: "Declara que é um Requisito relativo a Coberturas e Telhados."
-        es: "Declara que es un requisito relacionado con tejados y tejados."
+        es: "Declara que es un requisito relacionado con tejados."
         en: "Declare that it is a Requirement related to Roofs and Roofs."
 
     - Classe: BIMBR.A.Edificação
@@ -4305,7 +4305,7 @@ Ontologia:
         Niv4: BIMBR.Específicas
       Definição:
         pt: "Declara que é um Requisito relativo a Escadas."
-        es: "Declara que es un requisito de escalera."
+        es: "Declara que es un requisito de escaleras."
         en: "Declare that it is a Ladder Requirement."
 
     - Classe: BIMBR.A.Forro
@@ -4327,7 +4327,7 @@ Ontologia:
         Niv4: BIMBR.Específicas
       Definição:
         pt: "Declara que é um Requisito relativo a Guarda Corpos."
-        es: "Declara que es un requisito de guardaespaldas."
+        es: "Declara que es un requisito de varandas y pasamanos."
         en: "Declare that it is a Bodyguard Requirement."
 
     - Classe: BIMBR.A.Janela
@@ -4349,7 +4349,7 @@ Ontologia:
         Niv4: BIMBR.Específicas
       Definição:
         pt: "Declara que é um Requisito relativo a Paredes."
-        es: "Declara que es un requisito de Pedes."
+        es: "Declara que es un requisito de paredes."
         en: "Declare that it is a Paredes Requirement."
 
     - Classe: BIMBR.A.Porta
@@ -4360,7 +4360,7 @@ Ontologia:
         Niv4: BIMBR.Específicas
       Definição:
         pt: "Declara que é um Requisito relativo a Portas."
-        es: "Declara que es un requisito de puerto."
+        es: "Declara que es un requisito de puertas."
         en: "Declare that it is a Port Requirement."
 
     - Classe: BIMBR.A.Projeto
@@ -4393,8 +4393,19 @@ Ontologia:
         Niv4: BIMBR.Específicas
       Definição:
         pt: "Declara que é um Requisito relativo ao Terreno."
-        es: "Declara que es un requisito de tierra."
+        es: "Declara que es un requisito del terreno."
         en: "Declare that it is a Land Requirement."
+
+    - Classe: BIMBR.A.GIS
+      Hierarquia:
+        Niv1: Projeto
+        Niv2: De.Especificação
+        Niv3: BIMBR.Especificações
+        Niv4: BIMBR.Específicas
+      Definição:
+        pt: "Declara que é um Requisito relativo ao Georreferenciamento do Terreno."
+        es: "Declara que es un requisito de GIS del terreno."
+        en: "Declare that it is a GIS Land Requirement."
 
     - Classe: BIMBR.E.Armadura
       Hierarquia:
@@ -4415,7 +4426,7 @@ Ontologia:
         Niv4: BIMBR.Específicas
       Definição:
         pt: "Declara que é um Requisito relativo a Estrutura Estacas."
-        es: "Declara que es un Requisito relacionado con la Estructura de Estaca."
+        es: "Declara que es un requisito relacionado con estacas estructurales."
         en: "Declare that it is a Requirement related to the Stake Structure."
 
     - Classe: BIMBR.E.Fundação.Direta
@@ -4426,7 +4437,7 @@ Ontologia:
         Niv4: BIMBR.Específicas
       Definição:
         pt: "Declara que é um Requisito relativo a Estrutura Fundação Direta."
-        es: "Declara que es un requisito relacionado con la Estructura de Fundación Directa."
+        es: "Declara que es un requisito relacionado con fundaciones directas estructurales."
         en: "Declare that it is a Requirement related to the Direct Foundation Structure."
 
     - Classe: BIMBR.E.Laje
@@ -4437,7 +4448,7 @@ Ontologia:
         Niv4: BIMBR.Específicas
       Definição:
         pt: "Declara que é um Requisito relativo a Lajes."
-        es: "Declara que es un requisito relacionado con Lajes."
+        es: "Declara que es un requisito relacionado con losas estructurales."
         en: "Declare that it is a Requirement related to Lajes."
 
     - Classe: BIMBR.E.Parede
@@ -4448,7 +4459,7 @@ Ontologia:
         Niv4: BIMBR.Específicas
       Definição:
         pt: "Declara que é um Requisito relativo a Estrutura Paredes."
-        es: "Declara que es un requisito relacionado con la estructura del muro."
+        es: "Declara que es un requisito relacionado con muros estructurales."
         en: "Declare that it is a Requirement related to Wall Structure."
 
     - Classe: BIMBR.E.Pilar
@@ -4459,7 +4470,7 @@ Ontologia:
         Niv4: BIMBR.Específicas
       Definição:
         pt: "Declara que é um Requisito relativo a Estrutura Pilares."
-        es: "Declara que es un requisito relacionado con la estructura de pilares."
+        es: "Declara que es un requisito relacionado con pilares estructurales."
         en: "Declare that it is a Requirement related to the Pillar Structure."
 
     - Classe: BIMBR.E.Viga
@@ -4470,7 +4481,7 @@ Ontologia:
         Niv4: BIMBR.Específicas
       Definição:
         pt: "Declara que é um Requisito relativo a Vigas."
-        es: "Declara que es un requisito relacionado con los Rayos."
+        es: "Declara que es un requisito relacionado con vigas estructurales."
         en: "Declare that it is a Requirement related to Beams."
 
     - Classe: BIMBR.I.Avac.Difusor
@@ -4481,7 +4492,7 @@ Ontologia:
         Niv4: BIMBR.Específicas
       Definição:
         pt: "Declara que é um Requisito relativo a Avac Difusores."
-        es: "Declara que es un requisito relacionado con los difusores Avac."
+        es: "Declara que es un requisito relacionado con difusores y terminales de Avac."
         en: "Declare that it is a requirement related to Avac Diffusers."
 
     - Classe: BIMBR.I.Avac.Duto
@@ -4492,7 +4503,7 @@ Ontologia:
         Niv4: BIMBR.Específicas
       Definição:
         pt: "Declara que é um Requisito relativo a Avac Dutos."
-        es: "Declara que es un requisito relacionado con los conductos Avac."
+        es: "Declara que es un requisito relacionado con conductos de Avac."
         en: "Declare that it is a Requirement related to Avac Ducts."
 
     - Classe: BIMBR.I.Avac.Equipamento
@@ -4503,7 +4514,7 @@ Ontologia:
         Niv4: BIMBR.Específicas
       Definição:
         pt: "Declara que é um Requisito relativo a Avac Equipamentos."
-        es: "Declara que es un requisito relacionado con el equipo AVAC."
+        es: "Declara que es un requisito relacionado con equipos de AVAC."
         en: "Declare that it is a Requirement related to AVAC Equipment."
 
     - Classe: BIMBR.I.Elétrica.Circuito
@@ -4514,7 +4525,7 @@ Ontologia:
         Niv4: BIMBR.Específicas
       Definição:
         pt: "Declara que é um Requisito relativo a Elétrica Circuitos."
-        es: "Declara que es un requisito relacionado con los circuitos eléctricos."
+        es: "Declara que es un requisito relacionado con circuitos eléctricos."
         en: "Declare that it is a Requirement related to Electrical Circuits."
 
     - Classe: BIMBR.I.Elétrica.Disjuntor
@@ -4525,7 +4536,7 @@ Ontologia:
         Niv4: BIMBR.Específicas
       Definição:
         pt: "Declara que é um Requisito relativo a Elétrica Disjuntores."
-        es: "Declara que es un requisito relacionado con los interruptores eléctricos."
+        es: "Declara que es un requisito relacionado con interruptores eléctricos."
         en: "Declare that it is a requirement related to electrical circuit breakers."
 
     - Classe: BIMBR.I.Elétrica.Eletroduto
@@ -4536,7 +4547,7 @@ Ontologia:
         Niv4: BIMBR.Específicas
       Definição:
         pt: "Declara que é um Requisito relativo a Elétrica Eletrodutos."
-        es: "Declara que es un requisito relacionado con tuberías eléctricas."
+        es: "Declara que es un requisito relacionado con conductos de eléctrica."
         en: "Declare that it is a Requirement related to Electrical Pipelines."
 
     - Classe: BIMBR.I.Elétrica.Interruptor
@@ -4547,7 +4558,7 @@ Ontologia:
         Niv4: BIMBR.Específicas
       Definição:
         pt: "Declara que é um Requisito relativo a Elétrica Interruptores."
-        es: "Declara que es un requisito relacionado con los interruptores eléctricos."
+        es: "Declara que es un requisito relacionado con interruptores eléctricos."
         en: "Declare that it is a requirement related to Electrical Switches."
 
     - Classe: BIMBR.I.Elétrica.Quadro
@@ -4558,7 +4569,7 @@ Ontologia:
         Niv4: BIMBR.Específicas
       Definição:
         pt: "Declara que é um Requisito relativo a Elétrica Quadros."
-        es: "Declara que es un requisito relacionado con los marcos eléctricos."
+        es: "Declara que es un requisito relacionado con quadros e tableros eléctricos."
         en: "Declare that it is a Requirement related to Electrical Frames."
 
     - Classe: BIMBR.I.Elétrica.Tomada
@@ -4569,7 +4580,7 @@ Ontologia:
         Niv4: BIMBR.Específicas
       Definição:
         pt: "Declara que é um Requisito relativo a Elétrica Tomadas."
-        es: "Declara que es un requisito relacionado con los enchufes eléctricos."
+        es: "Declara que es un requisito relacionado con enchufes eléctricos."
         en: "Declare that it is a Requirement related to electrical outlets."
 
     - Classe: BIMBR.I.Equipamento.Sanitário
@@ -4580,7 +4591,7 @@ Ontologia:
         Niv4: BIMBR.Específicas
       Definição:
         pt: "Declara que é um Requisito relativo a Equipamento Sanitário."
-        es: "Declara que es un requisito relacionado con el equipo sanitario."
+        es: "Declara que es un requisito relacionado con equipamiento sanitario."
         en: "Declare that it is a Requirement related to Sanitary Equipment."
 
     - Classe: BIMBR.I.Esgotos.Caixa
@@ -4591,7 +4602,7 @@ Ontologia:
         Niv4: BIMBR.Específicas
       Definição:
         pt: "Declara que é um Requisito relativo a Esgotos Caixas."
-        es: "Declara que es un requisito relacionado con las cajas residuales."
+        es: "Declara que es un requisito relacionado con cajas de desagües."
         en: "Declare that it is a Requirement related to Sewage Boxes."
 
     - Classe: BIMBR.I.Esgotos.Tubo
@@ -4602,7 +4613,7 @@ Ontologia:
         Niv4: BIMBR.Específicas
       Definição:
         pt: "Declara que é um Requisito relativo a Esgotos Tubulações."
-        es: "Declara que es un requisito relacionado con las tuberías de aguas residuales."
+        es: "Declara que es un requisito relacionado con tuberías de desagües"
         en: "Declare that it is a Requirement related to Sewage Pipelines."
 
     - Classe: BIMBR.I.Hidráulica.Conexão
@@ -4613,7 +4624,7 @@ Ontologia:
         Niv4: BIMBR.Específicas
       Definição:
         pt: "Declara que é um Requisito relativo a Hidráulica Conexões."
-        es: "Declara que es un requisito relacionado con las conexiones hidráulicas."
+        es: "Declara que es un requisito relacionado con conexiones hidráulicas."
         en: "Declare that it is a Requirement related to Hydraulic Connections."
 
     - Classe: BIMBR.I.Hidráulica.Registro
@@ -4624,7 +4635,7 @@ Ontologia:
         Niv4: BIMBR.Específicas
       Definição:
         pt: "Declara que é um Requisito relativo a Hidráulica Válvulas e Registros."
-        es: "Declara que es un requisito relacionado con las válvulas y válvulas hidráulicas."
+        es: "Declara que es un requisito relacionado con registros y válvulas hidráulicas."
         en: "Declare that it is a requirement related to Hydraulic Valves and Valves."
 
     - Classe: BIMBR.I.Hidráulica.Reserva
@@ -4635,7 +4646,7 @@ Ontologia:
         Niv4: BIMBR.Específicas
       Definição:
         pt: "Declara que é um Requisito relativo a Hidráulica Reservatórios."
-        es: "Declara que es un requisito relacionado con los reservorios hidráulicos."
+        es: "Declara que es un requisito relacionado con tanques de agua."
         en: "Declare that it is a Requirement related to Hydraulic Reservoirs."
 
     - Classe: BIMBR.I.Hidráulica.Tubo
@@ -4646,7 +4657,7 @@ Ontologia:
         Niv4: BIMBR.Específicas
       Definição:
         pt: "Declara que é um Requisito relativo a Hidráulica Tubulações."
-        es: "Declara que es un requisito relacionado con las Tuberías Hidráulicas."
+        es: "Declara que es un requisito relacionado con tuberías hidráulicas."
         en: "Declare that it is a requirement related to Hydraulic Pipelines."
 
     - Classe: BIMBR.I.Luminotécnica
@@ -4657,7 +4668,7 @@ Ontologia:
         Niv4: BIMBR.Específicas
       Definição:
         pt: "Declara que é um Requisito relativo a elementos de Luminotécnica."
-        es: "Declara que es un requisito relacionado con las técnicas de iluminación."
+        es: "Declara que es un requisito relacionado con técnicas de iluminación."
         en: "Declare that it is a Requirement related to lighting technics."
 
     - Classe: BIMBR.P.Incêndio.Combate
@@ -4668,7 +4679,7 @@ Ontologia:
         Niv4: BIMBR.Específicas
       Definição:
         pt: "Declara que é um Requisito relativo a Incêndio Combate."
-        es: "Declara que es un requisito relacionado con la lucha contra incendios."
+        es: "Declara que es un requisito relacionado con dispositivos de combate a incendios."
         en: "Declare that it is a Requirement related to Fire Fighting."
 
     - Classe: BIMBR.P.Incêndio.Detector
@@ -4679,7 +4690,7 @@ Ontologia:
         Niv4: BIMBR.Específicas
       Definição:
         pt: "Declara que é um Requisito relativo a Incêndio Detectores."
-        es: "Declara que es un requisito relacionado con los detectores de incendio."
+        es: "Declara que es un requisito relacionado con detectores para el combate a incendio."
         en: "Declare that it is a Requirement related to Fire Detectors."
 
     - Classe: BIMBR.P.SPDA
@@ -4690,7 +4701,7 @@ Ontologia:
         Niv4: BIMBR.Específicas
       Definição:
         pt: "Declara que é um Requisito relativo a SPDA."
-        es: "Declara que es un requisito relacionado con SPDA."
+        es: "Declara que es un requisito relacionado con descargas atmosféricas SPDA."
         en: "Declare that it is a requirement related to SPDA."
 
     - Classe: BIMBR.Predial
@@ -4726,7 +4737,7 @@ Ontologia:
         es: "Declara que es una Especificación del Terreno catalogada por la Estrategia Nacional BIM BR."
         en: "Declare that it is a Site Specification cataloged by the National BIM BR Strategy."
 
-    - Classe: BIMBR.Georeferenciamento
+    - Classe: BIMBR.Geo
       Hierarquia:
         Niv1: Projeto
         Niv2: De.Especificação
@@ -4734,7 +4745,7 @@ Ontologia:
         Niv4: BIMBR.Disciplinares
       Definição:
         pt: "Declara que é uma Especificação de Georreferenciamento (GIS) catalogado pela da Estratégia Nacional BIM BR."
-        es: "Indica que es una Especificación de Georreferenciación (GIS) catalogada por la Estrategia Nacional BIM BR."
+        es: "Declara que es una Especificación de Georreferenciación (GIS) catalogada por la Estrategia Nacional BIM BR."
         en: "Declare that it is a GIS Specification cataloged by the National BIM BR Strategy."
 
     - Classe: BIMBR.Projetual
@@ -4865,6 +4876,19 @@ Ontologia:
           ids.id: "BIM_BR - BR_Req_de_Terreno"
           ids.nome: "BIM_BR - BR_Req_de_Terreno"
           req.instrução: "Conteiner de especificação do Terreno. Em Fase de desenvolvimento."
+
+    - Indivíduo:
+        nome: BR_Req_de_GIS
+        classe: BIMBR.Geo
+        Fatos:
+          é.pertencente.a: "BR_Req_Nacional"
+          ids.descrição: "Conteiner de especificação do Georreferenciamento do Terreno. Em Fase de desenvolvimento."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCSITE"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - BR_Req_de_GIS"
+          ids.nome: "BIM_BR - BR_Req_de_GIS"
+          req.instrução: "Conteiner de especificação do Georreferenciamento do Terreno. Em Fase de desenvolvimento."
 
     - Indivíduo:
         nome: BR_Req_de_Ambiente
