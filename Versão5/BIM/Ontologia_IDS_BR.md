@@ -2,13 +2,13 @@
 type: IDS_BR
 título: Arquivo de consulta do tema IDS_BR
 autor: Prof. José Luis Menegotto (UFRJ/POLI/DEG)
-data: 20/12/2026 8:00:58
+data: 20/12/2026 8:05:17
 ---
 ```yaml
 
 Ontologia:
   Informação:
-          DataHora: "20/12/2026 8:00:02"
+          DataHora: "20/12/2026 8:04:20"
           Projeto-Cidade: "Rio de Janeiro"
           Projeto-Endereço: "Athos da Silveira Ramos 149"
           Projeto-Prédio: "Centro de Tecnologia"
@@ -4960,7 +4960,7 @@ Ontologia:
   Individuos:
     - Indivíduo:
         nome: BR_NACIONAL
-        classe: BIMBR.Especificações
+        classe: De.Especificação.BR
         Fatos:
           descrição: "Conteiner principal da Especificação mínima de requisitos BIM para projetos da administração publica (Em desenvolvimento)."
 
