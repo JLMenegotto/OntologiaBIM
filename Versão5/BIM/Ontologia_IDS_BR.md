@@ -2,13 +2,13 @@
 type: IDS_BR
 título: Arquivo de consulta do tema IDS_BR
 autor: Prof. José Luis Menegotto (UFRJ/POLI/DEG)
-data: 20/12/2026 9:14:31
+data: 20/12/2026 9:20:43
 ---
 ```yaml
 
 Ontologia:
   Informação:
-          DataHora: "20/12/2026 9:13:38"
+          DataHora: "20/12/2026 9:19:48"
           Projeto-Cidade: "Rio de Janeiro"
           Projeto-Endereço: "Athos da Silveira Ramos 149"
           Projeto-Prédio: "Centro de Tecnologia"
@@ -5560,7 +5560,7 @@ Ontologia:
           req.instrução: "Em Fase: F0 - Código: C-01 - Objeto: Projeto - Requisito: Identificador CIPI"
           req.pset: "Pset_DadosProjeto"
           req.propriedade.nome: "CIPI"
-          req.dado.tipo: "STRING"
+          req.propriedade.tipo: "IFCIDENTIFIER"
           req.propriedade.valor: "Regex \d{6}-?\d"
 
     - Indivíduo:
@@ -5581,7 +5581,7 @@ Ontologia:
           req.instrução: "Em Fase: F1 - Código: C-01 - Objeto: Projeto - Requisito: Identificador CIPI"
           req.pset: "Pset_DadosProjeto"
           req.propriedade.nome: "CIPI"
-          req.dado.tipo: "STRING"
+          req.propriedade.tipo: "IFCIDENTIFIER"
           req.propriedade.valor: "Regex \d{6}-?\d"
 
     - Indivíduo:
@@ -5602,7 +5602,7 @@ Ontologia:
           req.instrução: "Em Fase: F2 - Código: C-01 - Objeto: Projeto - Requisito: Identificador CIPI"
           req.pset: "Pset_DadosProjeto"
           req.propriedade.nome: "CIPI"
-          req.dado.tipo: "STRING"
+          req.propriedade.tipo: "IFCIDENTIFIER"
           req.propriedade.valor: "Regex \d{6}-?\d"
 
     - Indivíduo:
@@ -5623,7 +5623,7 @@ Ontologia:
           req.instrução: "Em Fase: F3 - Código: C-01 - Objeto: Projeto - Requisito: Identificador CIPI"
           req.pset: "Pset_DadosProjeto"
           req.propriedade.nome: "CIPI"
-          req.dado.tipo: "STRING"
+          req.propriedade.tipo: "IFCIDENTIFIER"
           req.propriedade.valor: "Regex \d{6}-?\d"
 
     - Indivíduo:
@@ -5644,7 +5644,7 @@ Ontologia:
           req.instrução: "Em Fase: F4 - Código: C-01 - Objeto: Projeto - Requisito: Identificador CIPI"
           req.pset: "Pset_DadosProjeto"
           req.propriedade.nome: "CIPI"
-          req.dado.tipo: "STRING"
+          req.propriedade.tipo: "IFCIDENTIFIER"
           req.propriedade.valor: "Regex \d{6}-?\d"
 
     - Indivíduo:
@@ -5665,7 +5665,7 @@ Ontologia:
           req.instrução: "Em Fase: F5 - Código: C-01 - Objeto: Projeto - Requisito: Identificador CIPI"
           req.pset: "Pset_DadosProjeto"
           req.propriedade.nome: "CIPI"
-          req.dado.tipo: "STRING"
+          req.propriedade.tipo: "IFCIDENTIFIER"
           req.propriedade.valor: "Regex \d{6}-?\d"
 
     - Indivíduo:
@@ -5686,7 +5686,7 @@ Ontologia:
           req.instrução: "Em Fase: F6 - Código: C-01 - Objeto: Projeto - Requisito: Identificador CIPI"
           req.pset: "Pset_DadosProjeto"
           req.propriedade.nome: "CIPI"
-          req.dado.tipo: "STRING"
+          req.propriedade.tipo: "IFCIDENTIFIER"
           req.propriedade.valor: "Regex \d{6}-?\d"
 
     - Indivíduo:
@@ -5707,7 +5707,7 @@ Ontologia:
           req.instrução: "Em Fase: F7 - Código: C-01 - Objeto: Projeto - Requisito: Identificador CIPI"
           req.pset: "Pset_DadosProjeto"
           req.propriedade.nome: "CIPI"
-          req.dado.tipo: "STRING"
+          req.propriedade.tipo: "IFCIDENTIFIER"
           req.propriedade.valor: "Regex \d{6}-?\d"
 
     - Indivíduo:
@@ -5728,7 +5728,7 @@ Ontologia:
           req.instrução: "Em Fase: F0 - Código: C-01 - Objeto: Projeto - Requisito: IfcActor — partes requerente e fornecedora líder (CNPJ); gestor, fiscal e responsável técnico quando designados (matrícula ou registro)"
           req.pset: "Pset_DadosProjeto"
           req.propriedade.nome: "[ Name : CNPJ ]"
-          req.dado.tipo: "[ STRING : STRING ]"
+          req.propriedade.tipo: "[ IFCIDENTIFIER : IFCIDENTIFIER ]"
           req.propriedade.valor: "[ agente-nome : agente-cnpj ]"
 
     - Indivíduo:
@@ -5749,7 +5749,7 @@ Ontologia:
           req.instrução: "Em Fase: F1 - Código: C-01 - Objeto: Projeto - Requisito: IfcActor — partes requerente e fornecedora líder (CNPJ); gestor, fiscal e responsável técnico quando designados (matrícula ou registro)"
           req.pset: "Pset_DadosProjeto"
           req.propriedade.nome: "[ Name : CNPJ ]"
-          req.dado.tipo: "[ STRING : STRING ]"
+          req.propriedade.tipo: "[ IFCIDENTIFIER : IFCIDENTIFIER ]"
           req.propriedade.valor: "[ agente-nome : agente-cnpj ]"
 
     - Indivíduo:
@@ -5770,7 +5770,7 @@ Ontologia:
           req.instrução: "Em Fase: F2 - Código: C-01 - Objeto: Projeto - Requisito: IfcActor — partes requerente e fornecedora líder (CNPJ); gestor, fiscal e responsável técnico quando designados (matrícula ou registro)"
           req.pset: "Pset_DadosProjeto"
           req.propriedade.nome: "[ Name : CNPJ ]"
-          req.dado.tipo: "[ STRING : STRING ]"
+          req.propriedade.tipo: "[ IFCIDENTIFIER : IFCIDENTIFIER ]"
           req.propriedade.valor: "[ agente-nome : agente-cnpj ]"
 
     - Indivíduo:
@@ -5791,7 +5791,7 @@ Ontologia:
           req.instrução: "Em Fase: F3 - Código: C-01 - Objeto: Projeto - Requisito: IfcActor — partes requerente e fornecedora líder (CNPJ); gestor, fiscal e responsável técnico quando designados (matrícula ou registro)"
           req.pset: "Pset_DadosProjeto"
           req.propriedade.nome: "[ Name : CNPJ ]"
-          req.dado.tipo: "[ STRING : STRING ]"
+          req.propriedade.tipo: "[ IFCIDENTIFIER : IFCIDENTIFIER ]"
           req.propriedade.valor: "[ agente-nome : agente-cnpj ]"
 
     - Indivíduo:
@@ -5812,7 +5812,7 @@ Ontologia:
           req.instrução: "Em Fase: F4 - Código: C-01 - Objeto: Projeto - Requisito: IfcActor — partes requerente e fornecedora líder (CNPJ); gestor, fiscal e responsável técnico quando designados (matrícula ou registro)"
           req.pset: "Pset_DadosProjeto"
           req.propriedade.nome: "[ Name : CNPJ ]"
-          req.dado.tipo: "[ STRING : STRING ]"
+          req.propriedade.tipo: "[ IFCIDENTIFIER : IFCIDENTIFIER ]"
           req.propriedade.valor: "[ agente-nome : agente-cnpj ]"
 
     - Indivíduo:
@@ -5833,7 +5833,7 @@ Ontologia:
           req.instrução: "Em Fase: F5 - Código: C-01 - Objeto: Projeto - Requisito: IfcActor — partes requerente e fornecedora líder (CNPJ); gestor, fiscal e responsável técnico quando designados (matrícula ou registro)"
           req.pset: "Pset_DadosProjeto"
           req.propriedade.nome: "[ Name : CNPJ ]"
-          req.dado.tipo: "[ STRING : STRING ]"
+          req.propriedade.tipo: "[ IFCIDENTIFIER : IFCIDENTIFIER ]"
           req.propriedade.valor: "[ agente-nome : agente-cnpj ]"
 
     - Indivíduo:
@@ -5854,7 +5854,7 @@ Ontologia:
           req.instrução: "Em Fase: F6 - Código: C-01 - Objeto: Projeto - Requisito: IfcActor — partes requerente e fornecedora líder (CNPJ); gestor, fiscal e responsável técnico quando designados (matrícula ou registro)"
           req.pset: "Pset_DadosProjeto"
           req.propriedade.nome: "[ Name : CNPJ ]"
-          req.dado.tipo: "[ STRING : STRING ]"
+          req.propriedade.tipo: "[ IFCIDENTIFIER : IFCIDENTIFIER ]"
           req.propriedade.valor: "[ agente-nome : agente-cnpj ]"
 
     - Indivíduo:
@@ -5875,7 +5875,7 @@ Ontologia:
           req.instrução: "Em Fase: F7 - Código: C-01 - Objeto: Projeto - Requisito: IfcActor — partes requerente e fornecedora líder (CNPJ); gestor, fiscal e responsável técnico quando designados (matrícula ou registro)"
           req.pset: "Pset_DadosProjeto"
           req.propriedade.nome: "[ Name : CNPJ ]"
-          req.dado.tipo: "[ STRING : STRING ]"
+          req.propriedade.tipo: "[ IFCIDENTIFIER : IFCIDENTIFIER ]"
           req.propriedade.valor: "[ agente-nome : agente-cnpj ]"
 
     - Indivíduo:
