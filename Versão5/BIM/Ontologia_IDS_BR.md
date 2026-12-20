@@ -2,13 +2,13 @@
 type: IDS_BR
 título: Arquivo de consulta do tema IDS_BR
 autor: Prof. José Luis Menegotto (UFRJ/POLI/DEG)
-data: 20/12/2026 7:38:26
+data: 20/12/2026 7:41:29
 ---
 ```yaml
 
 Ontologia:
   Informação:
-          DataHora: "20/12/2026 7:37:29"
+          DataHora: "20/12/2026 7:40:32"
           Projeto-Cidade: "Rio de Janeiro"
           Projeto-Endereço: "Athos da Silveira Ramos 149"
           Projeto-Prédio: "Centro de Tecnologia"
@@ -4023,7 +4023,7 @@ Ontologia:
     - Classe: BIMBR.Anexo
       Hierarquia:
         Niv1: Projeto
-        Niv2: De.Especificação
+        Niv2: De.Especificação.BR
         Niv3: BIMBR.Especificações
         Niv4: BIMBR.Fichas
       Definição:
@@ -4034,7 +4034,7 @@ Ontologia:
     - Classe: BIMBR.Aplicar
       Hierarquia:
         Niv1: Projeto
-        Niv2: De.Especificação
+        Niv2: De.Especificação.BR
         Niv3: BIMBR.Especificações
         Niv4: BIMBR.Fichas
       Definição:
@@ -4045,7 +4045,7 @@ Ontologia:
     - Classe: BIMBR.Ativo
       Hierarquia:
         Niv1: Projeto
-        Niv2: De.Especificação
+        Niv2: De.Especificação.BR
         Niv3: BIMBR.Especificações
         Niv4: BIMBR.Fichas
       Definição:
@@ -4056,7 +4056,7 @@ Ontologia:
     - Classe: BIMBR.Código
       Hierarquia:
         Niv1: Projeto
-        Niv2: De.Especificação
+        Niv2: De.Especificação.BR
         Niv3: BIMBR.Especificações
         Niv4: BIMBR.Fichas
       Definição:
@@ -4067,7 +4067,7 @@ Ontologia:
     - Classe: BIMBR.Edital
       Hierarquia:
         Niv1: Projeto
-        Niv2: De.Especificação
+        Niv2: De.Especificação.BR
         Niv3: BIMBR.Especificações
         Niv4: BIMBR.Fichas
       Definição:
@@ -4078,7 +4078,7 @@ Ontologia:
     - Classe: BIMBR.Fase
       Hierarquia:
         Niv1: Projeto
-        Niv2: De.Especificação
+        Niv2: De.Especificação.BR
         Niv3: BIMBR.Especificações
         Niv4: BIMBR.Fichas
       Definição:
@@ -4091,7 +4091,7 @@ Ontologia:
     - Classe: BIMBR.Glossário
       Hierarquia:
         Niv1: Projeto
-        Niv2: De.Especificação
+        Niv2: De.Especificação.BR
         Niv3: BIMBR.Especificações
         Niv4: BIMBR.Fichas
       Definição:
@@ -4102,7 +4102,7 @@ Ontologia:
     - Classe: BIMBR.Grupo
       Hierarquia:
         Niv1: Projeto
-        Niv2: De.Especificação
+        Niv2: De.Especificação.BR
         Niv3: BIMBR.Especificações
         Niv4: BIMBR.Fichas
       Definição:
@@ -4113,7 +4113,7 @@ Ontologia:
     - Classe: BIMBR.ID
       Hierarquia:
         Niv1: Projeto
-        Niv2: De.Especificação
+        Niv2: De.Especificação.BR
         Niv3: BIMBR.Especificações
         Niv4: BIMBR.Fichas
       Definição:
@@ -4124,7 +4124,7 @@ Ontologia:
     - Classe: BIMBR.Modificador
       Hierarquia:
         Niv1: Projeto
-        Niv2: De.Especificação
+        Niv2: De.Especificação.BR
         Niv3: BIMBR.Especificações
         Niv4: BIMBR.Fichas
       Definição:
@@ -4135,7 +4135,7 @@ Ontologia:
     - Classe: BIMBR.Nacional
       Hierarquia:
         Niv1: Projeto
-        Niv2: De.Especificação
+        Niv2: De.Especificação.BR
         Niv3: BIMBR.Especificações
         Niv4: BIMBR.Fichas
       Definição:
@@ -4146,7 +4146,7 @@ Ontologia:
     - Classe: BIMBR.Objeto
       Hierarquia:
         Niv1: Projeto
-        Niv2: De.Especificação
+        Niv2: De.Especificação.BR
         Niv3: BIMBR.Especificações
         Niv4: BIMBR.Fichas
       Definição:
@@ -4157,7 +4157,7 @@ Ontologia:
     - Classe: BIMBR.Parâmetro.Atribuído
       Hierarquia:
         Niv1: Projeto
-        Niv2: De.Especificação
+        Niv2: De.Especificação.BR
         Niv3: BIMBR.Especificações
         Niv4: BIMBR.Fichas
       Definição:
@@ -4168,7 +4168,7 @@ Ontologia:
     - Classe: BIMBR.Propriedade
       Hierarquia:
         Niv1: Projeto
-        Niv2: De.Especificação
+        Niv2: De.Especificação.BR
         Niv3: BIMBR.Especificações
         Niv4: BIMBR.Fichas
       Definição:
@@ -4179,7 +4179,7 @@ Ontologia:
     - Classe: BIMBR.Regime
       Hierarquia:
         Niv1: Projeto
-        Niv2: De.Especificação
+        Niv2: De.Especificação.BR
         Niv3: BIMBR.Especificações
         Niv4: BIMBR.Fichas
       Definição:
@@ -4190,7 +4190,7 @@ Ontologia:
     - Classe: BIMBR.Requer
       Hierarquia:
         Niv1: Projeto
-        Niv2: De.Especificação
+        Niv2: De.Especificação.BR
         Niv3: BIMBR.Especificações
         Niv4: BIMBR.Fichas
       Definição:
@@ -4201,7 +4201,7 @@ Ontologia:
     - Classe: BIMBR.Transição
       Hierarquia:
         Niv1: Projeto
-        Niv2: De.Especificação
+        Niv2: De.Especificação.BR
         Niv3: BIMBR.Especificações
         Niv4: BIMBR.Fichas
       Definição:
@@ -4212,7 +4212,7 @@ Ontologia:
     - Classe: BIMBR.Tratamento
       Hierarquia:
         Niv1: Projeto
-        Niv2: De.Especificação
+        Niv2: De.Especificação.BR
         Niv3: BIMBR.Especificações
         Niv4: BIMBR.Fichas
       Definição:
@@ -4223,7 +4223,7 @@ Ontologia:
     - Classe: BIMBR.Uso
       Hierarquia:
         Niv1: Projeto
-        Niv2: De.Especificação
+        Niv2: De.Especificação.BR
         Niv3: BIMBR.Especificações
         Niv4: BIMBR.Fichas
       Definição:
@@ -4234,7 +4234,7 @@ Ontologia:
     - Classe: BIMBR.A.Acabamento
       Hierarquia:
         Niv1: Projeto
-        Niv2: De.Especificação
+        Niv2: De.Especificação.BR
         Niv3: BIMBR.Especificações
         Niv4: BIMBR.Específicas
       Definição:
@@ -4245,7 +4245,7 @@ Ontologia:
     - Classe: BIMBR.A.Acabamento.de.Piso
       Hierarquia:
         Niv1: Projeto
-        Niv2: De.Especificação
+        Niv2: De.Especificação.BR
         Niv3: BIMBR.Especificações
         Niv4: BIMBR.Específicas
       Definição:
@@ -4256,7 +4256,7 @@ Ontologia:
     - Classe: BIMBR.A.Ambiente
       Hierarquia:
         Niv1: Projeto
-        Niv2: De.Especificação
+        Niv2: De.Especificação.BR
         Niv3: BIMBR.Especificações
         Niv4: BIMBR.Específicas
       Definição:
@@ -4267,7 +4267,7 @@ Ontologia:
     - Classe: BIMBR.A.Cobertura
       Hierarquia:
         Niv1: Projeto
-        Niv2: De.Especificação
+        Niv2: De.Especificação.BR
         Niv3: BIMBR.Especificações
         Niv4: BIMBR.Específicas
       Definição:
@@ -4278,7 +4278,7 @@ Ontologia:
     - Classe: BIMBR.A.Edificação
       Hierarquia:
         Niv1: Projeto
-        Niv2: De.Especificação
+        Niv2: De.Especificação.BR
         Niv3: BIMBR.Especificações
         Niv4: BIMBR.Específicas
       Definição:
@@ -4289,7 +4289,7 @@ Ontologia:
     - Classe: BIMBR.A.Edificação.Pavimento
       Hierarquia:
         Niv1: Projeto
-        Niv2: De.Especificação
+        Niv2: De.Especificação.BR
         Niv3: BIMBR.Especificações
         Niv4: BIMBR.Específicas
       Definição:
@@ -4300,7 +4300,7 @@ Ontologia:
     - Classe: BIMBR.A.Escada
       Hierarquia:
         Niv1: Projeto
-        Niv2: De.Especificação
+        Niv2: De.Especificação.BR
         Niv3: BIMBR.Especificações
         Niv4: BIMBR.Específicas
       Definição:
@@ -4311,7 +4311,7 @@ Ontologia:
     - Classe: BIMBR.A.Forro
       Hierarquia:
         Niv1: Projeto
-        Niv2: De.Especificação
+        Niv2: De.Especificação.BR
         Niv3: BIMBR.Especificações
         Niv4: BIMBR.Específicas
       Definição:
@@ -4322,7 +4322,7 @@ Ontologia:
     - Classe: BIMBR.A.Guarda.Corpo
       Hierarquia:
         Niv1: Projeto
-        Niv2: De.Especificação
+        Niv2: De.Especificação.BR
         Niv3: BIMBR.Especificações
         Niv4: BIMBR.Específicas
       Definição:
@@ -4333,7 +4333,7 @@ Ontologia:
     - Classe: BIMBR.A.Janela
       Hierarquia:
         Niv1: Projeto
-        Niv2: De.Especificação
+        Niv2: De.Especificação.BR
         Niv3: BIMBR.Especificações
         Niv4: BIMBR.Específicas
       Definição:
@@ -4344,7 +4344,7 @@ Ontologia:
     - Classe: BIMBR.A.Parede
       Hierarquia:
         Niv1: Projeto
-        Niv2: De.Especificação
+        Niv2: De.Especificação.BR
         Niv3: BIMBR.Especificações
         Niv4: BIMBR.Específicas
       Definição:
@@ -4355,7 +4355,7 @@ Ontologia:
     - Classe: BIMBR.A.Porta
       Hierarquia:
         Niv1: Projeto
-        Niv2: De.Especificação
+        Niv2: De.Especificação.BR
         Niv3: BIMBR.Especificações
         Niv4: BIMBR.Específicas
       Definição:
@@ -4366,7 +4366,7 @@ Ontologia:
     - Classe: BIMBR.A.Projeto
       Hierarquia:
         Niv1: Projeto
-        Niv2: De.Especificação
+        Niv2: De.Especificação.BR
         Niv3: BIMBR.Especificações
         Niv4: BIMBR.Específicas
       Definição:
@@ -4377,7 +4377,7 @@ Ontologia:
     - Classe: BIMBR.A.Rampa
       Hierarquia:
         Niv1: Projeto
-        Niv2: De.Especificação
+        Niv2: De.Especificação.BR
         Niv3: BIMBR.Especificações
         Niv4: BIMBR.Específicas
       Definição:
@@ -4388,7 +4388,7 @@ Ontologia:
     - Classe: BIMBR.A.Terreno
       Hierarquia:
         Niv1: Projeto
-        Niv2: De.Especificação
+        Niv2: De.Especificação.BR
         Niv3: BIMBR.Especificações
         Niv4: BIMBR.Específicas
       Definição:
@@ -4399,7 +4399,7 @@ Ontologia:
     - Classe: BIMBR.A.GIS
       Hierarquia:
         Niv1: Projeto
-        Niv2: De.Especificação
+        Niv2: De.Especificação.BR
         Niv3: BIMBR.Especificações
         Niv4: BIMBR.Específicas
       Definição:
@@ -4410,7 +4410,7 @@ Ontologia:
     - Classe: BIMBR.E.Armadura
       Hierarquia:
         Niv1: Projeto
-        Niv2: De.Especificação
+        Niv2: De.Especificação.BR
         Niv3: BIMBR.Especificações
         Niv4: BIMBR.Específicas
       Definição:
@@ -4421,7 +4421,7 @@ Ontologia:
     - Classe: BIMBR.E.Estaca
       Hierarquia:
         Niv1: Projeto
-        Niv2: De.Especificação
+        Niv2: De.Especificação.BR
         Niv3: BIMBR.Especificações
         Niv4: BIMBR.Específicas
       Definição:
@@ -4432,7 +4432,7 @@ Ontologia:
     - Classe: BIMBR.E.Fundação.Direta
       Hierarquia:
         Niv1: Projeto
-        Niv2: De.Especificação
+        Niv2: De.Especificação.BR
         Niv3: BIMBR.Especificações
         Niv4: BIMBR.Específicas
       Definição:
@@ -4443,7 +4443,7 @@ Ontologia:
     - Classe: BIMBR.E.Laje
       Hierarquia:
         Niv1: Projeto
-        Niv2: De.Especificação
+        Niv2: De.Especificação.BR
         Niv3: BIMBR.Especificações
         Niv4: BIMBR.Específicas
       Definição:
@@ -4454,7 +4454,7 @@ Ontologia:
     - Classe: BIMBR.E.Parede
       Hierarquia:
         Niv1: Projeto
-        Niv2: De.Especificação
+        Niv2: De.Especificação.BR
         Niv3: BIMBR.Especificações
         Niv4: BIMBR.Específicas
       Definição:
@@ -4465,7 +4465,7 @@ Ontologia:
     - Classe: BIMBR.E.Pilar
       Hierarquia:
         Niv1: Projeto
-        Niv2: De.Especificação
+        Niv2: De.Especificação.BR
         Niv3: BIMBR.Especificações
         Niv4: BIMBR.Específicas
       Definição:
@@ -4476,7 +4476,7 @@ Ontologia:
     - Classe: BIMBR.E.Viga
       Hierarquia:
         Niv1: Projeto
-        Niv2: De.Especificação
+        Niv2: De.Especificação.BR
         Niv3: BIMBR.Especificações
         Niv4: BIMBR.Específicas
       Definição:
@@ -4487,7 +4487,7 @@ Ontologia:
     - Classe: BIMBR.I.Avac.Difusor
       Hierarquia:
         Niv1: Projeto
-        Niv2: De.Especificação
+        Niv2: De.Especificação.BR
         Niv3: BIMBR.Especificações
         Niv4: BIMBR.Específicas
       Definição:
@@ -4498,7 +4498,7 @@ Ontologia:
     - Classe: BIMBR.I.Avac.Duto
       Hierarquia:
         Niv1: Projeto
-        Niv2: De.Especificação
+        Niv2: De.Especificação.BR
         Niv3: BIMBR.Especificações
         Niv4: BIMBR.Específicas
       Definição:
@@ -4509,7 +4509,7 @@ Ontologia:
     - Classe: BIMBR.I.Avac.Equipamento
       Hierarquia:
         Niv1: Projeto
-        Niv2: De.Especificação
+        Niv2: De.Especificação.BR
         Niv3: BIMBR.Especificações
         Niv4: BIMBR.Específicas
       Definição:
@@ -4520,7 +4520,7 @@ Ontologia:
     - Classe: BIMBR.I.Elétrica.Circuito
       Hierarquia:
         Niv1: Projeto
-        Niv2: De.Especificação
+        Niv2: De.Especificação.BR
         Niv3: BIMBR.Especificações
         Niv4: BIMBR.Específicas
       Definição:
@@ -4531,7 +4531,7 @@ Ontologia:
     - Classe: BIMBR.I.Elétrica.Disjuntor
       Hierarquia:
         Niv1: Projeto
-        Niv2: De.Especificação
+        Niv2: De.Especificação.BR
         Niv3: BIMBR.Especificações
         Niv4: BIMBR.Específicas
       Definição:
@@ -4542,7 +4542,7 @@ Ontologia:
     - Classe: BIMBR.I.Elétrica.Eletroduto
       Hierarquia:
         Niv1: Projeto
-        Niv2: De.Especificação
+        Niv2: De.Especificação.BR
         Niv3: BIMBR.Especificações
         Niv4: BIMBR.Específicas
       Definição:
@@ -4553,7 +4553,7 @@ Ontologia:
     - Classe: BIMBR.I.Elétrica.Interruptor
       Hierarquia:
         Niv1: Projeto
-        Niv2: De.Especificação
+        Niv2: De.Especificação.BR
         Niv3: BIMBR.Especificações
         Niv4: BIMBR.Específicas
       Definição:
@@ -4564,7 +4564,7 @@ Ontologia:
     - Classe: BIMBR.I.Elétrica.Quadro
       Hierarquia:
         Niv1: Projeto
-        Niv2: De.Especificação
+        Niv2: De.Especificação.BR
         Niv3: BIMBR.Especificações
         Niv4: BIMBR.Específicas
       Definição:
@@ -4575,7 +4575,7 @@ Ontologia:
     - Classe: BIMBR.I.Elétrica.Tomada
       Hierarquia:
         Niv1: Projeto
-        Niv2: De.Especificação
+        Niv2: De.Especificação.BR
         Niv3: BIMBR.Especificações
         Niv4: BIMBR.Específicas
       Definição:
@@ -4586,7 +4586,7 @@ Ontologia:
     - Classe: BIMBR.I.Equipamento.Sanitário
       Hierarquia:
         Niv1: Projeto
-        Niv2: De.Especificação
+        Niv2: De.Especificação.BR
         Niv3: BIMBR.Especificações
         Niv4: BIMBR.Específicas
       Definição:
@@ -4597,7 +4597,7 @@ Ontologia:
     - Classe: BIMBR.I.Esgotos.Caixa
       Hierarquia:
         Niv1: Projeto
-        Niv2: De.Especificação
+        Niv2: De.Especificação.BR
         Niv3: BIMBR.Especificações
         Niv4: BIMBR.Específicas
       Definição:
@@ -4608,7 +4608,7 @@ Ontologia:
     - Classe: BIMBR.I.Esgotos.Tubo
       Hierarquia:
         Niv1: Projeto
-        Niv2: De.Especificação
+        Niv2: De.Especificação.BR
         Niv3: BIMBR.Especificações
         Niv4: BIMBR.Específicas
       Definição:
@@ -4619,7 +4619,7 @@ Ontologia:
     - Classe: BIMBR.I.Hidráulica.Conexão
       Hierarquia:
         Niv1: Projeto
-        Niv2: De.Especificação
+        Niv2: De.Especificação.BR
         Niv3: BIMBR.Especificações
         Niv4: BIMBR.Específicas
       Definição:
@@ -4630,7 +4630,7 @@ Ontologia:
     - Classe: BIMBR.I.Hidráulica.Registro
       Hierarquia:
         Niv1: Projeto
-        Niv2: De.Especificação
+        Niv2: De.Especificação.BR
         Niv3: BIMBR.Especificações
         Niv4: BIMBR.Específicas
       Definição:
@@ -4641,7 +4641,7 @@ Ontologia:
     - Classe: BIMBR.I.Hidráulica.Reserva
       Hierarquia:
         Niv1: Projeto
-        Niv2: De.Especificação
+        Niv2: De.Especificação.BR
         Niv3: BIMBR.Especificações
         Niv4: BIMBR.Específicas
       Definição:
@@ -4652,7 +4652,7 @@ Ontologia:
     - Classe: BIMBR.I.Hidráulica.Tubo
       Hierarquia:
         Niv1: Projeto
-        Niv2: De.Especificação
+        Niv2: De.Especificação.BR
         Niv3: BIMBR.Especificações
         Niv4: BIMBR.Específicas
       Definição:
@@ -4663,7 +4663,7 @@ Ontologia:
     - Classe: BIMBR.I.Luminotécnica
       Hierarquia:
         Niv1: Projeto
-        Niv2: De.Especificação
+        Niv2: De.Especificação.BR
         Niv3: BIMBR.Especificações
         Niv4: BIMBR.Específicas
       Definição:
@@ -4674,7 +4674,7 @@ Ontologia:
     - Classe: BIMBR.P.Incêndio.Combate
       Hierarquia:
         Niv1: Projeto
-        Niv2: De.Especificação
+        Niv2: De.Especificação.BR
         Niv3: BIMBR.Especificações
         Niv4: BIMBR.Específicas
       Definição:
@@ -4685,7 +4685,7 @@ Ontologia:
     - Classe: BIMBR.P.Incêndio.Detector
       Hierarquia:
         Niv1: Projeto
-        Niv2: De.Especificação
+        Niv2: De.Especificação.BR
         Niv3: BIMBR.Especificações
         Niv4: BIMBR.Específicas
       Definição:
@@ -4696,7 +4696,7 @@ Ontologia:
     - Classe: BIMBR.P.SPDA
       Hierarquia:
         Niv1: Projeto
-        Niv2: De.Especificação
+        Niv2: De.Especificação.BR
         Niv3: BIMBR.Especificações
         Niv4: BIMBR.Específicas
       Definição:
@@ -4707,7 +4707,7 @@ Ontologia:
     - Classe: BIMBR.Predial
       Hierarquia:
         Niv1: Projeto
-        Niv2: De.Especificação
+        Niv2: De.Especificação.BR
         Niv3: BIMBR.Especificações
         Niv4: BIMBR.Disciplinares
       Definição:
@@ -4718,7 +4718,7 @@ Ontologia:
     - Classe: BIMBR.Espacial
       Hierarquia:
         Niv1: Projeto
-        Niv2: De.Especificação
+        Niv2: De.Especificação.BR
         Niv3: BIMBR.Especificações
         Niv4: BIMBR.Disciplinares
       Definição:
@@ -4729,7 +4729,7 @@ Ontologia:
     - Classe: BIMBR.Terreno
       Hierarquia:
         Niv1: Projeto
-        Niv2: De.Especificação
+        Niv2: De.Especificação.BR
         Niv3: BIMBR.Especificações
         Niv4: BIMBR.Disciplinares
       Definição:
@@ -4740,7 +4740,7 @@ Ontologia:
     - Classe: BIMBR.Geo
       Hierarquia:
         Niv1: Projeto
-        Niv2: De.Especificação
+        Niv2: De.Especificação.BR
         Niv3: BIMBR.Especificações
         Niv4: BIMBR.Disciplinares
       Definição:
@@ -4751,7 +4751,7 @@ Ontologia:
     - Classe: BIMBR.Projetual
       Hierarquia:
         Niv1: Projeto
-        Niv2: De.Especificação
+        Niv2: De.Especificação.BR
         Niv3: BIMBR.Especificações
         Niv4: BIMBR.Disciplinares
       Definição:
@@ -4762,7 +4762,7 @@ Ontologia:
     - Classe: BIMBR.Luminotécnica
       Hierarquia:
         Niv1: Projeto
-        Niv2: De.Especificação
+        Niv2: De.Especificação.BR
         Niv3: BIMBR.Especificações
         Niv4: BIMBR.Disciplinares
       Definição:
@@ -4773,7 +4773,7 @@ Ontologia:
     - Classe: BIMBR.Incêndio
       Hierarquia:
         Niv1: Projeto
-        Niv2: De.Especificação
+        Niv2: De.Especificação.BR
         Niv3: BIMBR.Especificações
         Niv4: BIMBR.Disciplinares
       Definição:
@@ -4784,7 +4784,7 @@ Ontologia:
     - Classe: BIMBR.Prot.Atmosférica
       Hierarquia:
         Niv1: Projeto
-        Niv2: De.Especificação
+        Niv2: De.Especificação.BR
         Niv3: BIMBR.Especificações
         Niv4: BIMBR.Disciplinares
       Definição:
@@ -4795,7 +4795,7 @@ Ontologia:
     - Classe: BIMBR.Arquitetura
       Hierarquia:
         Niv1: Projeto
-        Niv2: De.Especificação
+        Niv2: De.Especificação.BR
         Niv3: BIMBR.Especificações
         Niv4: BIMBR.Disciplinares
       Definição:
@@ -4806,7 +4806,7 @@ Ontologia:
     - Classe: BIMBR.Estrutura
       Hierarquia:
         Niv1: Projeto
-        Niv2: De.Especificação
+        Niv2: De.Especificação.BR
         Niv3: BIMBR.Especificações
         Niv4: BIMBR.Disciplinares
       Definição:
@@ -4817,7 +4817,7 @@ Ontologia:
     - Classe: BIMBR.Instalação
       Hierarquia:
         Niv1: Projeto
-        Niv2: De.Especificação
+        Niv2: De.Especificação.BR
         Niv3: BIMBR.Especificações
         Niv4: BIMBR.Disciplinares
       Definição:
