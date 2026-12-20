@@ -2,13 +2,13 @@
 type: IDS_BR
 título: Arquivo de consulta do tema IDS_BR
 autor: Prof. José Luis Menegotto (UFRJ/POLI/DEG)
-data: 20/12/2026 15:14:54
+data: 20/12/2026 15:29:43
 ---
 ```yaml
 
 Ontologia:
   Informação:
-          DataHora: "20/12/2026 15:13:59"
+          DataHora: "20/12/2026 15:28:48"
           Projeto-Cidade: "Rio de Janeiro"
           Projeto-Endereço: "Athos da Silveira Ramos 149"
           Projeto-Prédio: "Centro de Tecnologia"
@@ -7197,7 +7197,7 @@ Ontologia:
           é.pertencente.a: "BR_Req_de_GIS"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F0 - Código: C-02 - Objeto: Terreno - Requisito: RefLatitude, RefLongitude, RefElevation — SIRGAS 2000"
+          ids.descrição: "Em Fase: F0 - Código: C-02 - Objeto: Terreno - Requisito: RefLatitude, RefLongitude, RefElevation em SIRGAS 2000."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSITE"
           ids.entidade.tipo: "IfcCompoundPlaneAngleMeasure"
@@ -7208,7 +7208,7 @@ Ontologia:
           req.cardinalidade: "[ required : required : required ]"
           ids.id: "BIM_BR - RQ_GIS_001"
           ids.nome: "BIM_BR - RQ_GIS_001"
-          req.instrução: "Em Fase: F0 - Código: C-02 - Objeto: Terreno - Requisito: RefLatitude, RefLongitude, RefElevation — SIRGAS 2000"
+          req.instrução: "Em Fase: F0 - Código: C-02 - Objeto: Terreno - Requisito: RefLatitude, RefLongitude, RefElevation em SIRGAS 2000."
 
     - Indivíduo:
         nome: RQ_GIS_002
@@ -7217,7 +7217,7 @@ Ontologia:
           é.pertencente.a: "BR_Req_de_GIS"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F1 - Código: C-02 - Objeto: Terreno - Requisito: RefLatitude, RefLongitude, RefElevation — SIRGAS 2000"
+          ids.descrição: "Em Fase: F1 - Código: C-02 - Objeto: Terreno - Requisito: RefLatitude, RefLongitude, RefElevation em SIRGAS 2000."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSITE"
           ids.entidade.tipo: "IfcCompoundPlaneAngleMeasure"
@@ -7228,7 +7228,7 @@ Ontologia:
           req.cardinalidade: "[ required : required : required ]"
           ids.id: "BIM_BR - RQ_GIS_002"
           ids.nome: "BIM_BR - RQ_GIS_002"
-          req.instrução: "Em Fase: F1 - Código: C-02 - Objeto: Terreno - Requisito: RefLatitude, RefLongitude, RefElevation — SIRGAS 2000"
+          req.instrução: "Em Fase: F1 - Código: C-02 - Objeto: Terreno - Requisito: RefLatitude, RefLongitude, RefElevation em SIRGAS 2000."
 
     - Indivíduo:
         nome: RQ_GIS_003
@@ -7237,7 +7237,7 @@ Ontologia:
           é.pertencente.a: "BR_Req_de_GIS"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F2 - Código: C-02 - Objeto: Terreno - Requisito: RefLatitude, RefLongitude, RefElevation — SIRGAS 2000"
+          ids.descrição: "Em Fase: F2 - Código: C-02 - Objeto: Terreno - Requisito: RefLatitude, RefLongitude, RefElevation em SIRGAS 2000."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSITE"
           ids.entidade.tipo: "IfcCompoundPlaneAngleMeasure"
@@ -7248,7 +7248,7 @@ Ontologia:
           req.cardinalidade: "[ required : required : required ]"
           ids.id: "BIM_BR - RQ_GIS_003"
           ids.nome: "BIM_BR - RQ_GIS_003"
-          req.instrução: "Em Fase: F2 - Código: C-02 - Objeto: Terreno - Requisito: RefLatitude, RefLongitude, RefElevation — SIRGAS 2000"
+          req.instrução: "Em Fase: F2 - Código: C-02 - Objeto: Terreno - Requisito: RefLatitude, RefLongitude, RefElevation em SIRGAS 2000."
 
     - Indivíduo:
         nome: RQ_GIS_004
@@ -7257,7 +7257,7 @@ Ontologia:
           é.pertencente.a: "BR_Req_de_GIS"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F3 - Código: C-02 - Objeto: Terreno - Requisito: RefLatitude, RefLongitude, RefElevation — SIRGAS 2000"
+          ids.descrição: "Em Fase: F3 - Código: C-02 - Objeto: Terreno - Requisito: RefLatitude, RefLongitude, RefElevation em SIRGAS 2000."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSITE"
           ids.entidade.tipo: "IfcCompoundPlaneAngleMeasure"
@@ -7268,7 +7268,7 @@ Ontologia:
           req.cardinalidade: "[ required : required : required ]"
           ids.id: "BIM_BR - RQ_GIS_004"
           ids.nome: "BIM_BR - RQ_GIS_004"
-          req.instrução: "Em Fase: F3 - Código: C-02 - Objeto: Terreno - Requisito: RefLatitude, RefLongitude, RefElevation — SIRGAS 2000"
+          req.instrução: "Em Fase: F3 - Código: C-02 - Objeto: Terreno - Requisito: RefLatitude, RefLongitude, RefElevation em SIRGAS 2000."
 
     - Indivíduo:
         nome: RQ_GIS_005
@@ -7277,7 +7277,7 @@ Ontologia:
           é.pertencente.a: "BR_Req_de_GIS"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F4 - Código: C-02 - Objeto: Terreno - Requisito: RefLatitude, RefLongitude, RefElevation — SIRGAS 2000"
+          ids.descrição: "Em Fase: F4 - Código: C-02 - Objeto: Terreno - Requisito: RefLatitude, RefLongitude, RefElevation em SIRGAS 2000."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSITE"
           ids.entidade.tipo: "IfcCompoundPlaneAngleMeasure"
@@ -7288,7 +7288,7 @@ Ontologia:
           req.cardinalidade: "[ required : required : required ]"
           ids.id: "BIM_BR - RQ_GIS_005"
           ids.nome: "BIM_BR - RQ_GIS_005"
-          req.instrução: "Em Fase: F4 - Código: C-02 - Objeto: Terreno - Requisito: RefLatitude, RefLongitude, RefElevation — SIRGAS 2000"
+          req.instrução: "Em Fase: F4 - Código: C-02 - Objeto: Terreno - Requisito: RefLatitude, RefLongitude, RefElevation em SIRGAS 2000."
 
     - Indivíduo:
         nome: RQ_GIS_006
@@ -7297,7 +7297,7 @@ Ontologia:
           é.pertencente.a: "BR_Req_de_GIS"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F5 - Código: C-02 - Objeto: Terreno - Requisito: RefLatitude, RefLongitude, RefElevation — SIRGAS 2000"
+          ids.descrição: "Em Fase: F5 - Código: C-02 - Objeto: Terreno - Requisito: RefLatitude, RefLongitude, RefElevation em SIRGAS 2000."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSITE"
           ids.entidade.tipo: "IfcCompoundPlaneAngleMeasure"
@@ -7308,7 +7308,7 @@ Ontologia:
           req.cardinalidade: "[ required : required : required ]"
           ids.id: "BIM_BR - RQ_GIS_006"
           ids.nome: "BIM_BR - RQ_GIS_006"
-          req.instrução: "Em Fase: F5 - Código: C-02 - Objeto: Terreno - Requisito: RefLatitude, RefLongitude, RefElevation — SIRGAS 2000"
+          req.instrução: "Em Fase: F5 - Código: C-02 - Objeto: Terreno - Requisito: RefLatitude, RefLongitude, RefElevation em SIRGAS 2000."
 
     - Indivíduo:
         nome: RQ_GIS_007
@@ -7317,7 +7317,7 @@ Ontologia:
           é.pertencente.a: "BR_Req_de_GIS"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F6 - Código: C-02 - Objeto: Terreno - Requisito: RefLatitude, RefLongitude, RefElevation — SIRGAS 2000"
+          ids.descrição: "Em Fase: F6 - Código: C-02 - Objeto: Terreno - Requisito: RefLatitude, RefLongitude, RefElevation em SIRGAS 2000."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSITE"
           ids.entidade.tipo: "IfcCompoundPlaneAngleMeasure"
@@ -7328,7 +7328,7 @@ Ontologia:
           req.cardinalidade: "[ required : required : required ]"
           ids.id: "BIM_BR - RQ_GIS_007"
           ids.nome: "BIM_BR - RQ_GIS_007"
-          req.instrução: "Em Fase: F6 - Código: C-02 - Objeto: Terreno - Requisito: RefLatitude, RefLongitude, RefElevation — SIRGAS 2000"
+          req.instrução: "Em Fase: F6 - Código: C-02 - Objeto: Terreno - Requisito: RefLatitude, RefLongitude, RefElevation em SIRGAS 2000."
 
     - Indivíduo:
         nome: RQ_GIS_008
@@ -7337,7 +7337,7 @@ Ontologia:
           é.pertencente.a: "BR_Req_de_GIS"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F7 - Código: C-02 - Objeto: Terreno - Requisito: RefLatitude, RefLongitude, RefElevation — SIRGAS 2000"
+          ids.descrição: "Em Fase: F7 - Código: C-02 - Objeto: Terreno - Requisito: RefLatitude, RefLongitude, RefElevation em SIRGAS 2000."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSITE"
           ids.entidade.tipo: "IfcCompoundPlaneAngleMeasure"
@@ -7348,7 +7348,7 @@ Ontologia:
           req.cardinalidade: "[ required : required : required ]"
           ids.id: "BIM_BR - RQ_GIS_008"
           ids.nome: "BIM_BR - RQ_GIS_008"
-          req.instrução: "Em Fase: F7 - Código: C-02 - Objeto: Terreno - Requisito: RefLatitude, RefLongitude, RefElevation — SIRGAS 2000"
+          req.instrução: "Em Fase: F7 - Código: C-02 - Objeto: Terreno - Requisito: RefLatitude, RefLongitude, RefElevation em SIRGAS 2000."
 
     - Indivíduo:
         nome: RQ_GIS_009
@@ -7357,18 +7357,21 @@ Ontologia:
           é.pertencente.a: "BR_Req_de_GIS"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F3 - Código: C-02 - Objeto: Terreno - Requisito: IfcMapConversion / IfcProjectedCRS — EPSG da zona UTM - Cota ortométrica e elevação obrigatória. Coordenadas Norte e Leste obrigatórias."
+          ids.descrição: "Em Fase: F3 - Código: C-02 - Objeto: Terreno - Requisito: Cota elevação obrigatória. Coordenadas Norte e Leste obrigatórias. Escala Opcional."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCMAPCONVERSION"
           ids.entidade.tipo: "[ Verificar ]"
           ids.cardinalidade.min: "1"
           ids.cardinalidade.max: "1"
-          req.atributo.nome: "[ OrthogonalHeight : Scale : Northings : Eastings ]"
+          req.atributo.nome: "[ Northings : Eastings : OrthogonalHeight : Scale ]"
           req.atributo.valor: "[ null : null : null : null ]"
-          req.cardinalidade: "[ required : required : required : required ]"
-          ids.id: "BIM_BR - RQ_GIS_009"
-          ids.nome: "BIM_BR - RQ_GIS_009"
-          req.instrução: "Em Fase: F3 - Código: C-02 - Objeto: Terreno - Requisito: IfcMapConversion / IfcProjectedCRS — EPSG da zona UTM - Cota ortométrica e elevação obrigatória. Coordenadas Norte e Leste obrigatórias."
+          req.cardinalidade: "[ required : required : required : optional ]"
+          [ required : required : required : optional ]: "[ required : required : required : optional ]"
+          [ required : required : required : optional ]: "[ required : required : required : optional ]"
+          [ required : required : required : optional ]: "[ required : required : required : optional ]"
+          [ required : required : required : optional ]: "[ required : required : required : optional ]"
+          [ required : required : required : optional ]: "BIM_BR - RQ_GIS_009"
+          req.instrução: "Em Fase: F3 - Código: C-02 - Objeto: Terreno - Requisito: Cota elevação obrigatória. Coordenadas Norte e Leste obrigatórias. Escala Opcional."
 
     - Indivíduo:
         nome: RQ_GIS_010
@@ -7377,18 +7380,18 @@ Ontologia:
           é.pertencente.a: "BR_Req_de_GIS"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F4 - Código: C-02 - Objeto: Terreno - Requisito: IfcMapConversion / IfcProjectedCRS — EPSG da zona UTM - Cota ortométrica e elevação obrigatória. Coordenadas Norte e Leste obrigatórias."
+          ids.descrição: "Em Fase: F4 - Código: C-02 - Objeto: Terreno - Requisito: Cota elevação obrigatória. Coordenadas Norte e Leste obrigatórias. Escala Opcional."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCMAPCONVERSION"
           ids.entidade.tipo: "[ Verificar ]"
           ids.cardinalidade.min: "1"
           ids.cardinalidade.max: "1"
-          req.atributo.nome: "[ OrthogonalHeight : Scale : Northings : Eastings ]"
+          req.atributo.nome: "[ Northings : Eastings : OrthogonalHeight : Scale ]"
           req.atributo.valor: "[ null : null : null : null ]"
-          req.cardinalidade: "[ required : required : required : required ]"
+          req.cardinalidade: "[ required : required : required : optional ]"
           ids.id: "BIM_BR - RQ_GIS_010"
           ids.nome: "BIM_BR - RQ_GIS_010"
-          req.instrução: "Em Fase: F4 - Código: C-02 - Objeto: Terreno - Requisito: IfcMapConversion / IfcProjectedCRS — EPSG da zona UTM - Cota ortométrica e elevação obrigatória. Coordenadas Norte e Leste obrigatórias."
+          req.instrução: "Em Fase: F4 - Código: C-02 - Objeto: Terreno - Requisito: Cota elevação obrigatória. Coordenadas Norte e Leste obrigatórias. Escala Opcional."
 
     - Indivíduo:
         nome: RQ_GIS_011
@@ -7397,18 +7400,18 @@ Ontologia:
           é.pertencente.a: "BR_Req_de_GIS"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F5 - Código: C-02 - Objeto: Terreno - Requisito: IfcMapConversion / IfcProjectedCRS — EPSG da zona UTM - Cota ortométrica e elevação obrigatória. Coordenadas Norte e Leste obrigatórias."
+          ids.descrição: "Em Fase: F5 - Código: C-02 - Objeto: Terreno - Requisito: Cota elevação obrigatória. Coordenadas Norte e Leste obrigatórias. Escala Opcional."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCMAPCONVERSION"
           ids.entidade.tipo: "[ Verificar ]"
           ids.cardinalidade.min: "1"
           ids.cardinalidade.max: "1"
-          req.atributo.nome: "[ OrthogonalHeight : Scale : Northings : Eastings ]"
+          req.atributo.nome: "[ Northings : Eastings : OrthogonalHeight : Scale ]"
           req.atributo.valor: "[ null : null : null : null ]"
-          req.cardinalidade: "[ required : required : required : required ]"
+          req.cardinalidade: "[ required : required : required : optional ]"
           ids.id: "BIM_BR - RQ_GIS_011"
           ids.nome: "BIM_BR - RQ_GIS_011"
-          req.instrução: "Em Fase: F5 - Código: C-02 - Objeto: Terreno - Requisito: IfcMapConversion / IfcProjectedCRS — EPSG da zona UTM - Cota ortométrica e elevação obrigatória. Coordenadas Norte e Leste obrigatórias."
+          req.instrução: "Em Fase: F5 - Código: C-02 - Objeto: Terreno - Requisito: Cota elevação obrigatória. Coordenadas Norte e Leste obrigatórias. Escala Opcional."
 
     - Indivíduo:
         nome: RQ_GIS_012
@@ -7417,18 +7420,18 @@ Ontologia:
           é.pertencente.a: "BR_Req_de_GIS"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F6 - Código: C-02 - Objeto: Terreno - Requisito: IfcMapConversion / IfcProjectedCRS — EPSG da zona UTM - Cota ortométrica e elevação obrigatória. Coordenadas Norte e Leste obrigatórias."
+          ids.descrição: "Em Fase: F6 - Código: C-02 - Objeto: Terreno - Requisito: Cota elevação obrigatória. Coordenadas Norte e Leste obrigatórias. Escala Opcional."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCMAPCONVERSION"
           ids.entidade.tipo: "[ Verificar ]"
           ids.cardinalidade.min: "1"
           ids.cardinalidade.max: "1"
-          req.atributo.nome: "[ OrthogonalHeight : Scale : Northings : Eastings ]"
+          req.atributo.nome: "[ Northings : Eastings : OrthogonalHeight : Scale ]"
           req.atributo.valor: "[ null : null : null : null ]"
-          req.cardinalidade: "[ required : required : required : required ]"
+          req.cardinalidade: "[ required : required : required : optional ]"
           ids.id: "BIM_BR - RQ_GIS_012"
           ids.nome: "BIM_BR - RQ_GIS_012"
-          req.instrução: "Em Fase: F6 - Código: C-02 - Objeto: Terreno - Requisito: IfcMapConversion / IfcProjectedCRS — EPSG da zona UTM - Cota ortométrica e elevação obrigatória. Coordenadas Norte e Leste obrigatórias."
+          req.instrução: "Em Fase: F6 - Código: C-02 - Objeto: Terreno - Requisito: Cota elevação obrigatória. Coordenadas Norte e Leste obrigatórias. Escala Opcional."
 
     - Indivíduo:
         nome: RQ_GIS_013
@@ -7437,17 +7440,120 @@ Ontologia:
           é.pertencente.a: "BR_Req_de_GIS"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F7 - Código: C-02 - Objeto: Terreno - Requisito: IfcMapConversion / IfcProjectedCRS — EPSG da zona UTM - Cota ortométrica e elevação obrigatória. Coordenadas Norte e Leste obrigatórias."
+          ids.descrição: "Em Fase: F7 - Código: C-02 - Objeto: Terreno - Requisito: Cota elevação obrigatória. Coordenadas Norte e Leste obrigatórias. Escala Opcional."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCMAPCONVERSION"
           ids.entidade.tipo: "[ Verificar ]"
           ids.cardinalidade.min: "1"
           ids.cardinalidade.max: "1"
-          req.atributo.nome: "[ OrthogonalHeight : Scale : Northings : Eastings ]"
+          req.atributo.nome: "[ Northings : Eastings : OrthogonalHeight : Scale ]"
           req.atributo.valor: "[ null : null : null : null ]"
-          req.cardinalidade: "[ required : required : required : required ]"
+          req.cardinalidade: "[ required : required : required : optional ]"
           ids.id: "BIM_BR - RQ_GIS_013"
           ids.nome: "BIM_BR - RQ_GIS_013"
-          req.instrução: "Em Fase: F7 - Código: C-02 - Objeto: Terreno - Requisito: IfcMapConversion / IfcProjectedCRS — EPSG da zona UTM - Cota ortométrica e elevação obrigatória. Coordenadas Norte e Leste obrigatórias."
+          req.instrução: "Em Fase: F7 - Código: C-02 - Objeto: Terreno - Requisito: Cota elevação obrigatória. Coordenadas Norte e Leste obrigatórias. Escala Opcional."
+
+    - Indivíduo:
+        nome: RQ_GIS_014
+        classe: BR.G.GIS
+        Fatos:
+          é.pertencente.a: "BR_Req_de_GIS"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F3 - Código: C-02 - Objeto: Terreno - Requisito: EPSG da zona UTM."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCPROJECTEDCRS"
+          ids.entidade.tipo: "[ Verificar ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "1"
+          req.atributo.nome: "Name"
+          req.atributo.valor: "Regex EPSG:[0-9]+"
+          req.cardinalidade: "required"
+          Name: "Name"
+          Name: "Name"
+          Name: "Name"
+          Name: "Name"
+          Name: "BIM_BR - RQ_GIS_014"
+          req.instrução: "Em Fase: F3 - Código: C-02 - Objeto: Terreno - Requisito: EPSG da zona UTM."
+
+    - Indivíduo:
+        nome: RQ_GIS_015
+        classe: BR.G.GIS
+        Fatos:
+          é.pertencente.a: "BR_Req_de_GIS"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F4 - Código: C-02 - Objeto: Terreno - Requisito: EPSG da zona UTM."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCPROJECTEDCRS"
+          ids.entidade.tipo: "[ Verificar ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "1"
+          req.atributo.nome: "Name"
+          req.atributo.valor: "Regex EPSG:[0-9]+"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - RQ_GIS_015"
+          ids.nome: "BIM_BR - RQ_GIS_015"
+          req.instrução: "Em Fase: F4 - Código: C-02 - Objeto: Terreno - Requisito: EPSG da zona UTM."
+
+    - Indivíduo:
+        nome: RQ_GIS_016
+        classe: BR.G.GIS
+        Fatos:
+          é.pertencente.a: "BR_Req_de_GIS"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F5 - Código: C-02 - Objeto: Terreno - Requisito: EPSG da zona UTM."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCPROJECTEDCRS"
+          ids.entidade.tipo: "[ Verificar ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "1"
+          req.atributo.nome: "Name"
+          req.atributo.valor: "Regex EPSG:[0-9]+"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - RQ_GIS_016"
+          ids.nome: "BIM_BR - RQ_GIS_016"
+          req.instrução: "Em Fase: F5 - Código: C-02 - Objeto: Terreno - Requisito: EPSG da zona UTM."
+
+    - Indivíduo:
+        nome: RQ_GIS_017
+        classe: BR.G.GIS
+        Fatos:
+          é.pertencente.a: "BR_Req_de_GIS"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F6 - Código: C-02 - Objeto: Terreno - Requisito: EPSG da zona UTM."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCPROJECTEDCRS"
+          ids.entidade.tipo: "[ Verificar ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "1"
+          req.atributo.nome: "Name"
+          req.atributo.valor: "Regex EPSG:[0-9]+"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - RQ_GIS_017"
+          ids.nome: "BIM_BR - RQ_GIS_017"
+          req.instrução: "Em Fase: F6 - Código: C-02 - Objeto: Terreno - Requisito: EPSG da zona UTM."
+
+    - Indivíduo:
+        nome: RQ_GIS_018
+        classe: BR.G.GIS
+        Fatos:
+          é.pertencente.a: "BR_Req_de_GIS"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F7 - Código: C-02 - Objeto: Terreno - Requisito: EPSG da zona UTM."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCPROJECTEDCRS"
+          ids.entidade.tipo: "[ Verificar ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "1"
+          req.atributo.nome: "Name"
+          req.atributo.valor: "Regex EPSG:[0-9]+"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - RQ_GIS_018"
+          ids.nome: "BIM_BR - RQ_GIS_018"
+          req.instrução: "Em Fase: F7 - Código: C-02 - Objeto: Terreno - Requisito: EPSG da zona UTM."
 
 ---
