@@ -2,13 +2,13 @@
 type: IDS_BR
 título: Arquivo de consulta do tema IDS_BR
 autor: Prof. José Luis Menegotto (UFRJ/POLI/DEG)
-data: 20/12/2026 7:08:21
+data: 20/12/2026 7:14:37
 ---
 ```yaml
 
 Ontologia:
   Informação:
-          DataHora: "20/12/2026 7:07:12"
+          DataHora: "20/12/2026 7:13:43"
           Projeto-Cidade: "Rio de Janeiro"
           Projeto-Endereço: "Athos da Silveira Ramos 149"
           Projeto-Prédio: "Centro de Tecnologia"
@@ -4025,7 +4025,7 @@ Ontologia:
         Niv1: Projeto
         Niv2: De.Especificação
         Niv3: BIMBR.Especificações
-        Niv4: BIMBR.Especificação
+        Niv4: BIMBR.Fichas
       Definição:
         pt: "Declara que é um Anexo catalogado na definição da Estratégia Nacional BIM BR."
         es: "Declara que es un Anexo catalogado en la definición de la Estrategia Nacional BIM BR."
@@ -4036,7 +4036,7 @@ Ontologia:
         Niv1: Projeto
         Niv2: De.Especificação
         Niv3: BIMBR.Especificações
-        Niv4: BIMBR.Especificação
+        Niv4: BIMBR.Fichas
       Definição:
         pt: "Declara que é uma condição de aplicabilidade do requisito correspondente à definição da Estratégia Nacional BIM BR."
         es: "Declara que es una condición para la aplicabilidad del requisito correspondiente a la definición de la Estrategia Nacional BIM BR."
@@ -4047,7 +4047,7 @@ Ontologia:
         Niv1: Projeto
         Niv2: De.Especificação
         Niv3: BIMBR.Especificações
-        Niv4: BIMBR.Especificação
+        Niv4: BIMBR.Fichas
       Definição:
         pt: "Declara se o elemento é um Ativo ou Não pela Estratégia Nacional BIM BR."
         es: "Declara si el elemento es un Activo o no según la Estrategia Nacional BIM BR."
@@ -4058,7 +4058,7 @@ Ontologia:
         Niv1: Projeto
         Niv2: De.Especificação
         Niv3: BIMBR.Especificações
-        Niv4: BIMBR.Especificação
+        Niv4: BIMBR.Fichas
       Definição:
         pt: "Declara que é um código catalogado na definição da Estratégia Nacional BIM BR."
         es: "Declara que es un código catalogado en la definición de la Estrategia Nacional BIM BR."
@@ -4069,7 +4069,7 @@ Ontologia:
         Niv1: Projeto
         Niv2: De.Especificação
         Niv3: BIMBR.Especificações
-        Niv4: BIMBR.Especificação
+        Niv4: BIMBR.Fichas
       Definição:
         pt: "Declara que é um Edital catalogado na definição da Estratégia Nacional BIM BR."
         es: "Declara que es un Aviso catalogado en la definición de la Estrategia Nacional BIM BR."
@@ -4080,7 +4080,7 @@ Ontologia:
         Niv1: Projeto
         Niv2: De.Especificação
         Niv3: BIMBR.Especificações
-        Niv4: BIMBR.Especificação
+        Niv4: BIMBR.Fichas
       Definição:
         pt: "Declara que é uma Fase catalogada na definição da Estratégia Nacional BIM BR."
         es: "Declara que es una fase catalogada en la definición de la Estrategia Nacional BIM BR."
@@ -4093,7 +4093,7 @@ Ontologia:
         Niv1: Projeto
         Niv2: De.Especificação
         Niv3: BIMBR.Especificações
-        Niv4: BIMBR.Especificação
+        Niv4: BIMBR.Fichas
       Definição:
         pt: "Declara que é uma Sigla ou abreviação catalogada na definição da Estratégia Nacional BIM BR."
         es: "Declara que es un acrónimo o abreviatura catalogada en la definición de la Estrategia Nacional BIM BR."
@@ -4104,7 +4104,7 @@ Ontologia:
         Niv1: Projeto
         Niv2: De.Especificação
         Niv3: BIMBR.Especificações
-        Niv4: BIMBR.Especificação
+        Niv4: BIMBR.Fichas
       Definição:
         pt: "Declara que é um Grupo catalogado na definição da Estratégia Nacional BIM BR."
         es: "Declara que es un Grupo clasificado en la definición de la Estrategia Nacional BIM BR."
@@ -4115,7 +4115,7 @@ Ontologia:
         Niv1: Projeto
         Niv2: De.Especificação
         Niv3: BIMBR.Especificações
-        Niv4: BIMBR.Especificação
+        Niv4: BIMBR.Fichas
       Definição:
         pt: "Declara que é um ID catalogado na definição da Estratégia Nacional BIM BR."
         es: "Declara que es un ID catalogado en la definición de la Estrategia Nacional BIM BR."
@@ -4126,7 +4126,7 @@ Ontologia:
         Niv1: Projeto
         Niv2: De.Especificação
         Niv3: BIMBR.Especificações
-        Niv4: BIMBR.Especificação
+        Niv4: BIMBR.Fichas
       Definição:
         pt: "Declara que é um Modificador catalogado na definição da Estratégia Nacional BIM BR."
         es: "Declara que es un modificador catalogado en la definición de la Estrategia Nacional BIM BR."
@@ -4137,7 +4137,7 @@ Ontologia:
         Niv1: Projeto
         Niv2: De.Especificação
         Niv3: BIMBR.Especificações
-        Niv4: BIMBR.Especificação
+        Niv4: BIMBR.Fichas
       Definição:
         pt: "Declara que é um Catálogo de requisitos da Estratégia Nacional BIM BR."
         es: "Declara que es un Catálogo de requisitos da Estrategia Nacional BIM BR."
@@ -4148,7 +4148,7 @@ Ontologia:
         Niv1: Projeto
         Niv2: De.Especificação
         Niv3: BIMBR.Especificações
-        Niv4: BIMBR.Especificação
+        Niv4: BIMBR.Fichas
       Definição:
         pt: "Declara que é um Objeto catalogado na definição da Estratégia Nacional BIM BR."
         es: "Declara que es un Objeto catalogado en la definición de la Estrategia Nacional BIM BR."
@@ -4159,7 +4159,7 @@ Ontologia:
         Niv1: Projeto
         Niv2: De.Especificação
         Niv3: BIMBR.Especificações
-        Niv4: BIMBR.Especificação
+        Niv4: BIMBR.Fichas
       Definição:
         pt: "Declara que é um Item catalogado na definição da Estratégia Nacional BIM BR."
         es: "Declara que es un Artículo catalogado en la definición de la Estrategia Nacional BIM BR."
@@ -4170,7 +4170,7 @@ Ontologia:
         Niv1: Projeto
         Niv2: De.Especificação
         Niv3: BIMBR.Especificações
-        Niv4: BIMBR.Especificação
+        Niv4: BIMBR.Fichas
       Definição:
         pt: "Declara que é um Detalhe catalogado na definição da Estratégia Nacional BIM BR."
         es: "Declara que es un detalle catalogado en la definición de la Estrategia Nacional BIM BR."
@@ -4181,7 +4181,7 @@ Ontologia:
         Niv1: Projeto
         Niv2: De.Especificação
         Niv3: BIMBR.Especificações
-        Niv4: BIMBR.Especificação
+        Niv4: BIMBR.Fichas
       Definição:
         pt: "Declara que é um Regime catalogado na definição da Estratégia Nacional BIM BR."
         es: "Declara que es un régimen catalogado en la definición de la Estrategia Nacional BIM BR."
@@ -4192,11 +4192,44 @@ Ontologia:
         Niv1: Projeto
         Niv2: De.Especificação
         Niv3: BIMBR.Especificações
-        Niv4: BIMBR.Especificação
+        Niv4: BIMBR.Fichas
       Definição:
         pt: "Declara que é um requisito correspondente à definição da Estratégia Nacional BIM BR."
         es: "Declara que es un requisito correspondiente a la definición de la Estrategia Nacional BIM BR."
         en: "Declare that it is a requirement corresponding to the definition of the National BIM BR Strategy."
+
+    - Classe: BIMBR.Transição
+      Hierarquia:
+        Niv1: Projeto
+        Niv2: De.Especificação
+        Niv3: BIMBR.Especificações
+        Niv4: BIMBR.Fichas
+      Definição:
+        pt: "Declara que é uma Transição catalogada na definição da Estratégia Nacional BIM BR."
+        es: "Declara que es una transición catalogada en la definición de la Estrategia Nacional BIM BR."
+        en: "Declare that it is a Transition cataloged in the definition of the National BIM BR Strategy."
+
+    - Classe: BIMBR.Tratamento
+      Hierarquia:
+        Niv1: Projeto
+        Niv2: De.Especificação
+        Niv3: BIMBR.Especificações
+        Niv4: BIMBR.Fichas
+      Definição:
+        pt: "Declara que é um Tratamento catalogado na definição da Estratégia Nacional BIM BR."
+        es: "Declara que es un tratamiento catalogado en la definición de la Estrategia Nacional BIM BR."
+        en: "Declare that it is a Treatment cataloged in the definition of the National BIM BR Strategy."
+
+    - Classe: BIMBR.Uso
+      Hierarquia:
+        Niv1: Projeto
+        Niv2: De.Especificação
+        Niv3: BIMBR.Especificações
+        Niv4: BIMBR.Fichas
+      Definição:
+        pt: "Declara que é um Uso de BIM catalogado na definição da Estratégia Nacional BIM BR."
+        es: "Declara que es un Uso BIM catalogado en la definición de la Estrategia Nacional BIM BR."
+        en: "Declare that it is a BIM Use cataloged in the definition of the National BIM BR Strategy."
 
     - Classe: BIMBR.A.Acabamento
       Hierarquia:
@@ -4660,45 +4693,12 @@ Ontologia:
         es: "Declara que es un requisito relacionado con SPDA."
         en: "Declare that it is a requirement related to SPDA."
 
-    - Classe: BIMBR.Transição
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação
-        Niv3: BIMBR.Especificações
-        Niv4: BIMBR.Específicas
-      Definição:
-        pt: "Declara que é uma Transição catalogada na definição da Estratégia Nacional BIM BR."
-        es: "Declara que es una transición catalogada en la definición de la Estrategia Nacional BIM BR."
-        en: "Declare that it is a Transition cataloged in the definition of the National BIM BR Strategy."
-
-    - Classe: BIMBR.Tratamento
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação
-        Niv3: BIMBR.Especificações
-        Niv4: BIMBR.Específicas
-      Definição:
-        pt: "Declara que é um Tratamento catalogado na definição da Estratégia Nacional BIM BR."
-        es: "Declara que es un tratamiento catalogado en la definición de la Estrategia Nacional BIM BR."
-        en: "Declare that it is a Treatment cataloged in the definition of the National BIM BR Strategy."
-
-    - Classe: BIMBR.Uso
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação
-        Niv3: BIMBR.Especificações
-        Niv4: BIMBR.Específicas
-      Definição:
-        pt: "Declara que é um Uso de BIM catalogado na definição da Estratégia Nacional BIM BR."
-        es: "Declara que es un Uso BIM catalogado en la definición de la Estrategia Nacional BIM BR."
-        en: "Declare that it is a BIM Use cataloged in the definition of the National BIM BR Strategy."
-
     - Classe: BIMBR.Predial
       Hierarquia:
         Niv1: Projeto
         Niv2: De.Especificação
         Niv3: BIMBR.Especificações
-        Niv4: BIMBR.Específicas
+        Niv4: BIMBR.Disciplinares
       Definição:
         pt: "Declara que é uma Especificação Predial catalogada pela da Estratégia Nacional BIM BR."
         es: "Declara que es una Especificación de Edificio catalogada por la Estrategia Nacional BIM BR."
@@ -4709,7 +4709,7 @@ Ontologia:
         Niv1: Projeto
         Niv2: De.Especificação
         Niv3: BIMBR.Especificações
-        Niv4: BIMBR.Específicas
+        Niv4: BIMBR.Disciplinares
       Definição:
         pt: "Declara que é uma Especificação Espacial Funcional catalogada pela da Estratégia Nacional BIM BR."
         es: "Declara que es una Especificación Espacial Funcional catalogada por la Estrategia Nacional BIM BR."
@@ -4720,7 +4720,7 @@ Ontologia:
         Niv1: Projeto
         Niv2: De.Especificação
         Niv3: BIMBR.Especificações
-        Niv4: BIMBR.Específicas
+        Niv4: BIMBR.Disciplinares
       Definição:
         pt: "Declara que é uma Especificação do Terreno catalogado pela da Estratégia Nacional BIM BR."
         es: "Declara que es una Especificación del Terreno catalogada por la Estrategia Nacional BIM BR."
@@ -4731,7 +4731,7 @@ Ontologia:
         Niv1: Projeto
         Niv2: De.Especificação
         Niv3: BIMBR.Especificações
-        Niv4: BIMBR.Específicas
+        Niv4: BIMBR.Disciplinares
       Definição:
         pt: "Declara que é uma Especificação de Georreferenciamento (GIS) catalogado pela da Estratégia Nacional BIM BR."
         es: "Indica que es una Especificación de Georreferenciación (GIS) catalogada por la Estrategia Nacional BIM BR."
@@ -4742,7 +4742,7 @@ Ontologia:
         Niv1: Projeto
         Niv2: De.Especificação
         Niv3: BIMBR.Especificações
-        Niv4: BIMBR.Específicas
+        Niv4: BIMBR.Disciplinares
       Definição:
         pt: "Declara que é uma Especificação de Projeto catalogado pela da Estratégia Nacional BIM BR."
         es: "Declara que es una Especificación de Proyecto catalogada por la Estrategia Nacional BIM BR."
@@ -4753,7 +4753,7 @@ Ontologia:
         Niv1: Projeto
         Niv2: De.Especificação
         Niv3: BIMBR.Especificações
-        Niv4: BIMBR.Específicas
+        Niv4: BIMBR.Disciplinares
       Definição:
         pt: "Declara que é uma Especificação de Luminitécnica catalogada pela da Estratégia Nacional BIM BR."
         es: "Declara que es una Especificación de Luminitechnics catalogada por la Estrategia Nacional BIM BR."
@@ -4764,7 +4764,7 @@ Ontologia:
         Niv1: Projeto
         Niv2: De.Especificação
         Niv3: BIMBR.Especificações
-        Niv4: BIMBR.Específicas
+        Niv4: BIMBR.Disciplinares
       Definição:
         pt: "Declara que é uma Especificação de Incêndio catalogado pela da Estratégia Nacional BIM BR."
         es: "Declara que es una Especificación de Incendio catalogada por la Estrategia Nacional BIM BR."
@@ -4775,7 +4775,7 @@ Ontologia:
         Niv1: Projeto
         Niv2: De.Especificação
         Niv3: BIMBR.Especificações
-        Niv4: BIMBR.Específicas
+        Niv4: BIMBR.Disciplinares
       Definição:
         pt: "Declara que é uma Especificação de Proteção Atmosférica catalogada pela da Estratégia Nacional BIM BR."
         es: "Declara que es una Especificación de Protección Atmosférica catalogada por la Estrategia Nacional BIM BR."
