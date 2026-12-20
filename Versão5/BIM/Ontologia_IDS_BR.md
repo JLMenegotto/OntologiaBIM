@@ -2,13 +2,13 @@
 type: IDS_BR
 título: Arquivo de consulta do tema IDS_BR
 autor: Prof. José Luis Menegotto (UFRJ/POLI/DEG)
-data: 20/12/2026 14:32:31
+data: 20/12/2026 14:57:59
 ---
 ```yaml
 
 Ontologia:
   Informação:
-          DataHora: "20/12/2026 14:20:16"
+          DataHora: "20/12/2026 14:57:02"
           Projeto-Cidade: "Rio de Janeiro"
           Projeto-Endereço: "Athos da Silveira Ramos 149"
           Projeto-Prédio: "Centro de Tecnologia"
@@ -7189,5 +7189,265 @@ Ontologia:
           ids.id: "BIM_BR - RQ_PRO_080"
           ids.nome: "BIM_BR - RQ_PRO_080"
           req.instrução: "Em Fase: F7 - Código: C-01 - Objeto: Projeto - Requisito: IfcUnitAssignment — SI metros cúbicos"
+
+    - Indivíduo:
+        nome: RQ_GIS_001
+        classe: BR.G.GIS
+        Fatos:
+          é.pertencente.a: "BR_Req_de_GIS"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F0 - Código: C-02 - Objeto: Terreno - Requisito: RefLatitude, RefLongitude, RefElevation — SIRGAS 2000"
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCSITE"
+          ids.entidade.tipo: "IfcCompoundPlaneAngleMeasure"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "1"
+          req.atributo.nome: "[ RefLatitude : RefLongitude : RefElevation ]"
+          req.atributo.valor: "[ -22.860339 : -43.229979 : 5.50 ]"
+          req.cardinalidade: "[ required : required : required ]"
+          ids.id: "BIM_BR - RQ_GIS_001"
+          ids.nome: "BIM_BR - RQ_GIS_001"
+          req.instrução: "Em Fase: F0 - Código: C-02 - Objeto: Terreno - Requisito: RefLatitude, RefLongitude, RefElevation — SIRGAS 2000"
+
+    - Indivíduo:
+        nome: RQ_GIS_002
+        classe: BR.G.GIS
+        Fatos:
+          é.pertencente.a: "BR_Req_de_GIS"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F1 - Código: C-02 - Objeto: Terreno - Requisito: RefLatitude, RefLongitude, RefElevation — SIRGAS 2000"
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCSITE"
+          ids.entidade.tipo: "IfcCompoundPlaneAngleMeasure"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "1"
+          req.atributo.nome: "[ RefLatitude : RefLongitude : RefElevation ]"
+          req.atributo.valor: "[ -22.860339 : -43.229979 : 5.50 ]"
+          req.cardinalidade: "[ required : required : required ]"
+          ids.id: "BIM_BR - RQ_GIS_002"
+          ids.nome: "BIM_BR - RQ_GIS_002"
+          req.instrução: "Em Fase: F1 - Código: C-02 - Objeto: Terreno - Requisito: RefLatitude, RefLongitude, RefElevation — SIRGAS 2000"
+
+    - Indivíduo:
+        nome: RQ_GIS_003
+        classe: BR.G.GIS
+        Fatos:
+          é.pertencente.a: "BR_Req_de_GIS"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F2 - Código: C-02 - Objeto: Terreno - Requisito: RefLatitude, RefLongitude, RefElevation — SIRGAS 2000"
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCSITE"
+          ids.entidade.tipo: "IfcCompoundPlaneAngleMeasure"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "1"
+          req.atributo.nome: "[ RefLatitude : RefLongitude : RefElevation ]"
+          req.atributo.valor: "[ -22.860339 : -43.229979 : 5.50 ]"
+          req.cardinalidade: "[ required : required : required ]"
+          ids.id: "BIM_BR - RQ_GIS_003"
+          ids.nome: "BIM_BR - RQ_GIS_003"
+          req.instrução: "Em Fase: F2 - Código: C-02 - Objeto: Terreno - Requisito: RefLatitude, RefLongitude, RefElevation — SIRGAS 2000"
+
+    - Indivíduo:
+        nome: RQ_GIS_004
+        classe: BR.G.GIS
+        Fatos:
+          é.pertencente.a: "BR_Req_de_GIS"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F3 - Código: C-02 - Objeto: Terreno - Requisito: RefLatitude, RefLongitude, RefElevation — SIRGAS 2000"
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCSITE"
+          ids.entidade.tipo: "IfcCompoundPlaneAngleMeasure"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "1"
+          req.atributo.nome: "[ RefLatitude : RefLongitude : RefElevation ]"
+          req.atributo.valor: "[ -22.860339 : -43.229979 : 5.50 ]"
+          req.cardinalidade: "[ required : required : required ]"
+          ids.id: "BIM_BR - RQ_GIS_004"
+          ids.nome: "BIM_BR - RQ_GIS_004"
+          req.instrução: "Em Fase: F3 - Código: C-02 - Objeto: Terreno - Requisito: RefLatitude, RefLongitude, RefElevation — SIRGAS 2000"
+
+    - Indivíduo:
+        nome: RQ_GIS_005
+        classe: BR.G.GIS
+        Fatos:
+          é.pertencente.a: "BR_Req_de_GIS"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F4 - Código: C-02 - Objeto: Terreno - Requisito: RefLatitude, RefLongitude, RefElevation — SIRGAS 2000"
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCSITE"
+          ids.entidade.tipo: "IfcCompoundPlaneAngleMeasure"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "1"
+          req.atributo.nome: "[ RefLatitude : RefLongitude : RefElevation ]"
+          req.atributo.valor: "[ -22.860339 : -43.229979 : 5.50 ]"
+          req.cardinalidade: "[ required : required : required ]"
+          ids.id: "BIM_BR - RQ_GIS_005"
+          ids.nome: "BIM_BR - RQ_GIS_005"
+          req.instrução: "Em Fase: F4 - Código: C-02 - Objeto: Terreno - Requisito: RefLatitude, RefLongitude, RefElevation — SIRGAS 2000"
+
+    - Indivíduo:
+        nome: RQ_GIS_006
+        classe: BR.G.GIS
+        Fatos:
+          é.pertencente.a: "BR_Req_de_GIS"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F5 - Código: C-02 - Objeto: Terreno - Requisito: RefLatitude, RefLongitude, RefElevation — SIRGAS 2000"
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCSITE"
+          ids.entidade.tipo: "IfcCompoundPlaneAngleMeasure"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "1"
+          req.atributo.nome: "[ RefLatitude : RefLongitude : RefElevation ]"
+          req.atributo.valor: "[ -22.860339 : -43.229979 : 5.50 ]"
+          req.cardinalidade: "[ required : required : required ]"
+          ids.id: "BIM_BR - RQ_GIS_006"
+          ids.nome: "BIM_BR - RQ_GIS_006"
+          req.instrução: "Em Fase: F5 - Código: C-02 - Objeto: Terreno - Requisito: RefLatitude, RefLongitude, RefElevation — SIRGAS 2000"
+
+    - Indivíduo:
+        nome: RQ_GIS_007
+        classe: BR.G.GIS
+        Fatos:
+          é.pertencente.a: "BR_Req_de_GIS"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F6 - Código: C-02 - Objeto: Terreno - Requisito: RefLatitude, RefLongitude, RefElevation — SIRGAS 2000"
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCSITE"
+          ids.entidade.tipo: "IfcCompoundPlaneAngleMeasure"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "1"
+          req.atributo.nome: "[ RefLatitude : RefLongitude : RefElevation ]"
+          req.atributo.valor: "[ -22.860339 : -43.229979 : 5.50 ]"
+          req.cardinalidade: "[ required : required : required ]"
+          ids.id: "BIM_BR - RQ_GIS_007"
+          ids.nome: "BIM_BR - RQ_GIS_007"
+          req.instrução: "Em Fase: F6 - Código: C-02 - Objeto: Terreno - Requisito: RefLatitude, RefLongitude, RefElevation — SIRGAS 2000"
+
+    - Indivíduo:
+        nome: RQ_GIS_008
+        classe: BR.G.GIS
+        Fatos:
+          é.pertencente.a: "BR_Req_de_GIS"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F7 - Código: C-02 - Objeto: Terreno - Requisito: RefLatitude, RefLongitude, RefElevation — SIRGAS 2000"
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCSITE"
+          ids.entidade.tipo: "IfcCompoundPlaneAngleMeasure"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "1"
+          req.atributo.nome: "[ RefLatitude : RefLongitude : RefElevation ]"
+          req.atributo.valor: "[ -22.860339 : -43.229979 : 5.50 ]"
+          req.cardinalidade: "[ required : required : required ]"
+          ids.id: "BIM_BR - RQ_GIS_008"
+          ids.nome: "BIM_BR - RQ_GIS_008"
+          req.instrução: "Em Fase: F7 - Código: C-02 - Objeto: Terreno - Requisito: RefLatitude, RefLongitude, RefElevation — SIRGAS 2000"
+
+    - Indivíduo:
+        nome: RQ_GIS_009
+        classe: BR.G.GIS
+        Fatos:
+          é.pertencente.a: "BR_Req_de_GIS"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F3 - Código: C-02 - Objeto: Terreno - Requisito: IfcMapConversion / IfcProjectedCRS — EPSG da zona UTM - Cota ortométrica e elevação obrigatória. Coordenadas Norte e Leste obrigatórias."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCMAPCONVERSION"
+          ids.entidade.tipo: "[ Verificar ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "1"
+          req.atributo.nome: "[ OrthogonalHeight : Scale : Northings : Eastings ]"
+          req.atributo.valor: "[ 5.30 : 1.0 : 30.0 : 50.0 ]"
+          req.cardinalidade: "[ required : required : required : required ]"
+          ids.id: "BIM_BR - RQ_GIS_009"
+          ids.nome: "BIM_BR - RQ_GIS_009"
+          req.instrução: "Em Fase: F3 - Código: C-02 - Objeto: Terreno - Requisito: IfcMapConversion / IfcProjectedCRS — EPSG da zona UTM - Cota ortométrica e elevação obrigatória. Coordenadas Norte e Leste obrigatórias."
+
+    - Indivíduo:
+        nome: RQ_GIS_010
+        classe: BR.G.GIS
+        Fatos:
+          é.pertencente.a: "BR_Req_de_GIS"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F4 - Código: C-02 - Objeto: Terreno - Requisito: IfcMapConversion / IfcProjectedCRS — EPSG da zona UTM - Cota ortométrica e elevação obrigatória. Coordenadas Norte e Leste obrigatórias."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCMAPCONVERSION"
+          ids.entidade.tipo: "[ Verificar ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "1"
+          req.atributo.nome: "[ OrthogonalHeight : Scale : Northings : Eastings ]"
+          req.atributo.valor: "[ 5.30 : 1.0 : 30.0 : 50.0 ]"
+          req.cardinalidade: "[ required : required : required : required ]"
+          ids.id: "BIM_BR - RQ_GIS_010"
+          ids.nome: "BIM_BR - RQ_GIS_010"
+          req.instrução: "Em Fase: F4 - Código: C-02 - Objeto: Terreno - Requisito: IfcMapConversion / IfcProjectedCRS — EPSG da zona UTM - Cota ortométrica e elevação obrigatória. Coordenadas Norte e Leste obrigatórias."
+
+    - Indivíduo:
+        nome: RQ_GIS_011
+        classe: BR.G.GIS
+        Fatos:
+          é.pertencente.a: "BR_Req_de_GIS"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F5 - Código: C-02 - Objeto: Terreno - Requisito: IfcMapConversion / IfcProjectedCRS — EPSG da zona UTM - Cota ortométrica e elevação obrigatória. Coordenadas Norte e Leste obrigatórias."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCMAPCONVERSION"
+          ids.entidade.tipo: "[ Verificar ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "1"
+          req.atributo.nome: "[ OrthogonalHeight : Scale : Northings : Eastings ]"
+          req.atributo.valor: "[ 5.30 : 1.0 : 30.0 : 50.0 ]"
+          req.cardinalidade: "[ required : required : required : required ]"
+          ids.id: "BIM_BR - RQ_GIS_011"
+          ids.nome: "BIM_BR - RQ_GIS_011"
+          req.instrução: "Em Fase: F5 - Código: C-02 - Objeto: Terreno - Requisito: IfcMapConversion / IfcProjectedCRS — EPSG da zona UTM - Cota ortométrica e elevação obrigatória. Coordenadas Norte e Leste obrigatórias."
+
+    - Indivíduo:
+        nome: RQ_GIS_012
+        classe: BR.G.GIS
+        Fatos:
+          é.pertencente.a: "BR_Req_de_GIS"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F6 - Código: C-02 - Objeto: Terreno - Requisito: IfcMapConversion / IfcProjectedCRS — EPSG da zona UTM - Cota ortométrica e elevação obrigatória. Coordenadas Norte e Leste obrigatórias."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCMAPCONVERSION"
+          ids.entidade.tipo: "[ Verificar ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "1"
+          req.atributo.nome: "[ OrthogonalHeight : Scale : Northings : Eastings ]"
+          req.atributo.valor: "[ 5.30 : 1.0 : 30.0 : 50.0 ]"
+          req.cardinalidade: "[ required : required : required : required ]"
+          ids.id: "BIM_BR - RQ_GIS_012"
+          ids.nome: "BIM_BR - RQ_GIS_012"
+          req.instrução: "Em Fase: F6 - Código: C-02 - Objeto: Terreno - Requisito: IfcMapConversion / IfcProjectedCRS — EPSG da zona UTM - Cota ortométrica e elevação obrigatória. Coordenadas Norte e Leste obrigatórias."
+
+    - Indivíduo:
+        nome: RQ_GIS_013
+        classe: BR.G.GIS
+        Fatos:
+          é.pertencente.a: "BR_Req_de_GIS"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F7 - Código: C-02 - Objeto: Terreno - Requisito: IfcMapConversion / IfcProjectedCRS — EPSG da zona UTM - Cota ortométrica e elevação obrigatória. Coordenadas Norte e Leste obrigatórias."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCMAPCONVERSION"
+          ids.entidade.tipo: "[ Verificar ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "1"
+          req.atributo.nome: "[ OrthogonalHeight : Scale : Northings : Eastings ]"
+          req.atributo.valor: "[ 5.30 : 1.0 : 30.0 : 50.0 ]"
+          req.cardinalidade: "[ required : required : required : required ]"
+          ids.id: "BIM_BR - RQ_GIS_013"
+          ids.nome: "BIM_BR - RQ_GIS_013"
+          req.instrução: "Em Fase: F7 - Código: C-02 - Objeto: Terreno - Requisito: IfcMapConversion / IfcProjectedCRS — EPSG da zona UTM - Cota ortométrica e elevação obrigatória. Coordenadas Norte e Leste obrigatórias."
 
 ---
