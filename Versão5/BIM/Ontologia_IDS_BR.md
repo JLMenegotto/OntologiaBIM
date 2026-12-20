@@ -2,13 +2,13 @@
 type: IDS_BR
 título: Arquivo de consulta do tema IDS_BR
 autor: Prof. José Luis Menegotto (UFRJ/POLI/DEG)
-data: 20/12/2026 11:56:33
+data: 20/12/2026 12:08:34
 ---
 ```yaml
 
 Ontologia:
   Informação:
-          DataHora: "20/12/2026 11:55:36"
+          DataHora: "20/12/2026 12:07:41"
           Projeto-Cidade: "Rio de Janeiro"
           Projeto-Endereço: "Athos da Silveira Ramos 149"
           Projeto-Prédio: "Centro de Tecnologia"
@@ -6534,7 +6534,10 @@ Ontologia:
           ids.id: "BIM_BR - RQ_PRO_049"
           ids.nome: "BIM_BR - RQ_PRO_049"
           req.instrução: "Em Fase: F0 - Código: C-01 - Objeto: Projeto - Requisito: Pset_ProjectCommon.ProjectType — tipo de intervenção (só no IFC4X3_ADD2)"
-          req.pset: "Pset_ProjectCommon.ProjectType"
+          req.pset: "Pset_ProjectCommon"
+          req.propriedade.tipo: "ProjectType"
+          req.dado.tipo: "IFCLABEL"
+          req.propriedade.valor: "[ MODIFICATION :  NEWBUILD : OPERATIONMAINTENANCE : RENOVATION : REPAIR ]"
 
     - Indivíduo:
         nome: RQ_PRO_050
@@ -6552,7 +6555,10 @@ Ontologia:
           ids.id: "BIM_BR - RQ_PRO_050"
           ids.nome: "BIM_BR - RQ_PRO_050"
           req.instrução: "Em Fase: F1 - Código: C-01 - Objeto: Projeto - Requisito: Pset_ProjectCommon.ProjectType — tipo de intervenção (só no IFC4X3_ADD2)"
-          req.pset: "Pset_ProjectCommon.ProjectType"
+          req.pset: "Pset_ProjectCommon"
+          req.propriedade.tipo: "ProjectType"
+          req.dado.tipo: "IFCLABEL"
+          req.propriedade.valor: "[ MODIFICATION :  NEWBUILD : OPERATIONMAINTENANCE : RENOVATION : REPAIR ]"
 
     - Indivíduo:
         nome: RQ_PRO_051
@@ -6570,7 +6576,10 @@ Ontologia:
           ids.id: "BIM_BR - RQ_PRO_051"
           ids.nome: "BIM_BR - RQ_PRO_051"
           req.instrução: "Em Fase: F2 - Código: C-01 - Objeto: Projeto - Requisito: Pset_ProjectCommon.ProjectType — tipo de intervenção (só no IFC4X3_ADD2)"
-          req.pset: "Pset_ProjectCommon.ProjectType"
+          req.pset: "Pset_ProjectCommon"
+          req.propriedade.tipo: "ProjectType"
+          req.dado.tipo: "IFCLABEL"
+          req.propriedade.valor: "[ MODIFICATION :  NEWBUILD : OPERATIONMAINTENANCE : RENOVATION : REPAIR ]"
 
     - Indivíduo:
         nome: RQ_PRO_052
@@ -6588,7 +6597,10 @@ Ontologia:
           ids.id: "BIM_BR - RQ_PRO_052"
           ids.nome: "BIM_BR - RQ_PRO_052"
           req.instrução: "Em Fase: F3 - Código: C-01 - Objeto: Projeto - Requisito: Pset_ProjectCommon.ProjectType — tipo de intervenção (só no IFC4X3_ADD2)"
-          req.pset: "Pset_ProjectCommon.ProjectType"
+          req.pset: "Pset_ProjectCommon"
+          req.propriedade.tipo: "ProjectType"
+          req.dado.tipo: "IFCLABEL"
+          req.propriedade.valor: "[ MODIFICATION :  NEWBUILD : OPERATIONMAINTENANCE : RENOVATION : REPAIR ]"
 
     - Indivíduo:
         nome: RQ_PRO_053
@@ -6606,7 +6618,10 @@ Ontologia:
           ids.id: "BIM_BR - RQ_PRO_053"
           ids.nome: "BIM_BR - RQ_PRO_053"
           req.instrução: "Em Fase: F4 - Código: C-01 - Objeto: Projeto - Requisito: Pset_ProjectCommon.ProjectType — tipo de intervenção (só no IFC4X3_ADD2)"
-          req.pset: "Pset_ProjectCommon.ProjectType"
+          req.pset: "Pset_ProjectCommon"
+          req.propriedade.tipo: "ProjectType"
+          req.dado.tipo: "IFCLABEL"
+          req.propriedade.valor: "[ MODIFICATION :  NEWBUILD : OPERATIONMAINTENANCE : RENOVATION : REPAIR ]"
 
     - Indivíduo:
         nome: RQ_PRO_054
@@ -6624,7 +6639,10 @@ Ontologia:
           ids.id: "BIM_BR - RQ_PRO_054"
           ids.nome: "BIM_BR - RQ_PRO_054"
           req.instrução: "Em Fase: F5 - Código: C-01 - Objeto: Projeto - Requisito: Pset_ProjectCommon.ProjectType — tipo de intervenção (só no IFC4X3_ADD2)"
-          req.pset: "Pset_ProjectCommon.ProjectType"
+          req.pset: "Pset_ProjectCommon"
+          req.propriedade.tipo: "ProjectType"
+          req.dado.tipo: "IFCLABEL"
+          req.propriedade.valor: "[ MODIFICATION :  NEWBUILD : OPERATIONMAINTENANCE : RENOVATION : REPAIR ]"
 
     - Indivíduo:
         nome: RQ_PRO_055
@@ -6642,7 +6660,10 @@ Ontologia:
           ids.id: "BIM_BR - RQ_PRO_055"
           ids.nome: "BIM_BR - RQ_PRO_055"
           req.instrução: "Em Fase: F6 - Código: C-01 - Objeto: Projeto - Requisito: Pset_ProjectCommon.ProjectType — tipo de intervenção (só no IFC4X3_ADD2)"
-          req.pset: "Pset_ProjectCommon.ProjectType"
+          req.pset: "Pset_ProjectCommon"
+          req.propriedade.tipo: "ProjectType"
+          req.dado.tipo: "IFCLABEL"
+          req.propriedade.valor: "[ MODIFICATION :  NEWBUILD : OPERATIONMAINTENANCE : RENOVATION : REPAIR ]"
 
     - Indivíduo:
         nome: RQ_PRO_056
@@ -6656,12 +6677,16 @@ Ontologia:
           ids.entidade.classe: "IFCPROJECT"
           ids.cardinalidade.min: "1"
           ids.cardinalidade.max: "unbounded"
-          ids.atributo.nome: "UnitType"
+          req.atributo.nome: "[ UnitType : UnitType : UnitType ]"
+          req.atributo.valor: "[ METRE : SQUARE_METRE : CUBIC_METRE ]"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_PRO_056"
           ids.nome: "BIM_BR - RQ_PRO_056"
           req.instrução: "Em Fase: F7 - Código: C-01 - Objeto: Projeto - Requisito: Pset_ProjectCommon.ProjectType — tipo de intervenção (só no IFC4X3_ADD2)"
-          req.pset: "Pset_ProjectCommon.ProjectType"
+          req.pset: "Pset_ProjectCommon"
+          req.propriedade.tipo: "ProjectType"
+          req.dado.tipo: "IFCLABEL"
+          req.propriedade.valor: "[ MODIFICATION :  NEWBUILD : OPERATIONMAINTENANCE : RENOVATION : REPAIR ]"
 
     - Indivíduo:
         nome: RQ_PRO_057
@@ -6675,13 +6700,14 @@ Ontologia:
           ids.entidade.classe: "IFCSIUNIT"
           ids.cardinalidade.min: "1"
           ids.cardinalidade.max: "unbounded"
-          ids.atributo.nome: "UnitType"
+          req.atributo.nome: "[ UnitType : UnitType : UnitType ]"
+          req.atributo.valor: "[ METRE : SQUARE_METRE : CUBIC_METRE ]"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_PRO_057"
           ids.nome: "BIM_BR - RQ_PRO_057"
           req.instrução: "Em Fase: F0 - Código: C-01 - Objeto: Projeto - Requisito: IfcUnitAssignment — SI (m, m², m³)"
-          ids.dado.tipo: "[ LENGTHUNIT :  AREAUNIT : VOLUMEUNIT ]"
-          ids.propriedade.valor: "[ METRE : SQUARE_METRE : CUBIC_METRE ]"
+          req.dado.tipo: "[ LENGTHUNIT :  AREAUNIT : VOLUMEUNIT ]"
+          req.propriedade.valor: "[ METRE : SQUARE_METRE : CUBIC_METRE ]"
 
     - Indivíduo:
         nome: RQ_PRO_058
@@ -6695,13 +6721,14 @@ Ontologia:
           ids.entidade.classe: "IFCSIUNIT"
           ids.cardinalidade.min: "1"
           ids.cardinalidade.max: "unbounded"
-          ids.atributo.nome: "UnitType"
+          req.atributo.nome: "[ UnitType : UnitType : UnitType ]"
+          req.atributo.valor: "[ METRE : SQUARE_METRE : CUBIC_METRE ]"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_PRO_058"
           ids.nome: "BIM_BR - RQ_PRO_058"
           req.instrução: "Em Fase: F1 - Código: C-01 - Objeto: Projeto - Requisito: IfcUnitAssignment — SI (m, m², m³)"
-          ids.dado.tipo: "[ LENGTHUNIT :  AREAUNIT : VOLUMEUNIT ]"
-          ids.propriedade.valor: "[ METRE : SQUARE_METRE : CUBIC_METRE ]"
+          req.dado.tipo: "[ LENGTHUNIT :  AREAUNIT : VOLUMEUNIT ]"
+          req.propriedade.valor: "[ METRE : SQUARE_METRE : CUBIC_METRE ]"
 
     - Indivíduo:
         nome: RQ_PRO_059
@@ -6715,13 +6742,14 @@ Ontologia:
           ids.entidade.classe: "IFCSIUNIT"
           ids.cardinalidade.min: "1"
           ids.cardinalidade.max: "unbounded"
-          ids.atributo.nome: "UnitType"
+          req.atributo.nome: "[ UnitType : UnitType : UnitType ]"
+          req.atributo.valor: "[ METRE : SQUARE_METRE : CUBIC_METRE ]"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_PRO_059"
           ids.nome: "BIM_BR - RQ_PRO_059"
           req.instrução: "Em Fase: F2 - Código: C-01 - Objeto: Projeto - Requisito: IfcUnitAssignment — SI (m, m², m³)"
-          ids.dado.tipo: "[ LENGTHUNIT :  AREAUNIT : VOLUMEUNIT ]"
-          ids.propriedade.valor: "[ METRE : SQUARE_METRE : CUBIC_METRE ]"
+          req.dado.tipo: "[ LENGTHUNIT :  AREAUNIT : VOLUMEUNIT ]"
+          req.propriedade.valor: "[ METRE : SQUARE_METRE : CUBIC_METRE ]"
 
     - Indivíduo:
         nome: RQ_PRO_060
@@ -6735,13 +6763,14 @@ Ontologia:
           ids.entidade.classe: "IFCSIUNIT"
           ids.cardinalidade.min: "1"
           ids.cardinalidade.max: "unbounded"
-          ids.atributo.nome: "UnitType"
+          req.atributo.nome: "[ UnitType : UnitType : UnitType ]"
+          req.atributo.valor: "[ METRE : SQUARE_METRE : CUBIC_METRE ]"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_PRO_060"
           ids.nome: "BIM_BR - RQ_PRO_060"
           req.instrução: "Em Fase: F3 - Código: C-01 - Objeto: Projeto - Requisito: IfcUnitAssignment — SI (m, m², m³)"
-          ids.dado.tipo: "[ LENGTHUNIT :  AREAUNIT : VOLUMEUNIT ]"
-          ids.propriedade.valor: "[ METRE : SQUARE_METRE : CUBIC_METRE ]"
+          req.dado.tipo: "[ LENGTHUNIT :  AREAUNIT : VOLUMEUNIT ]"
+          req.propriedade.valor: "[ METRE : SQUARE_METRE : CUBIC_METRE ]"
 
     - Indivíduo:
         nome: RQ_PRO_061
@@ -6755,13 +6784,14 @@ Ontologia:
           ids.entidade.classe: "IFCSIUNIT"
           ids.cardinalidade.min: "1"
           ids.cardinalidade.max: "unbounded"
-          ids.atributo.nome: "UnitType"
+          req.atributo.nome: "[ UnitType : UnitType : UnitType ]"
+          req.atributo.valor: "[ METRE : SQUARE_METRE : CUBIC_METRE ]"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_PRO_061"
           ids.nome: "BIM_BR - RQ_PRO_061"
           req.instrução: "Em Fase: F4 - Código: C-01 - Objeto: Projeto - Requisito: IfcUnitAssignment — SI (m, m², m³)"
-          ids.dado.tipo: "[ LENGTHUNIT :  AREAUNIT : VOLUMEUNIT ]"
-          ids.propriedade.valor: "[ METRE : SQUARE_METRE : CUBIC_METRE ]"
+          req.dado.tipo: "[ LENGTHUNIT :  AREAUNIT : VOLUMEUNIT ]"
+          req.propriedade.valor: "[ METRE : SQUARE_METRE : CUBIC_METRE ]"
 
     - Indivíduo:
         nome: RQ_PRO_062
@@ -6775,13 +6805,14 @@ Ontologia:
           ids.entidade.classe: "IFCSIUNIT"
           ids.cardinalidade.min: "1"
           ids.cardinalidade.max: "unbounded"
-          ids.atributo.nome: "UnitType"
+          req.atributo.nome: "[ UnitType : UnitType : UnitType ]"
+          req.atributo.valor: "[ METRE : SQUARE_METRE : CUBIC_METRE ]"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_PRO_062"
           ids.nome: "BIM_BR - RQ_PRO_062"
           req.instrução: "Em Fase: F5 - Código: C-01 - Objeto: Projeto - Requisito: IfcUnitAssignment — SI (m, m², m³)"
-          ids.dado.tipo: "[ LENGTHUNIT :  AREAUNIT : VOLUMEUNIT ]"
-          ids.propriedade.valor: "[ METRE : SQUARE_METRE : CUBIC_METRE ]"
+          req.dado.tipo: "[ LENGTHUNIT :  AREAUNIT : VOLUMEUNIT ]"
+          req.propriedade.valor: "[ METRE : SQUARE_METRE : CUBIC_METRE ]"
 
     - Indivíduo:
         nome: RQ_PRO_063
@@ -6795,13 +6826,14 @@ Ontologia:
           ids.entidade.classe: "IFCSIUNIT"
           ids.cardinalidade.min: "1"
           ids.cardinalidade.max: "unbounded"
-          ids.atributo.nome: "UnitType"
+          req.atributo.nome: "[ UnitType : UnitType : UnitType ]"
+          req.atributo.valor: "[ METRE : SQUARE_METRE : CUBIC_METRE ]"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_PRO_063"
           ids.nome: "BIM_BR - RQ_PRO_063"
           req.instrução: "Em Fase: F6 - Código: C-01 - Objeto: Projeto - Requisito: IfcUnitAssignment — SI (m, m², m³)"
-          ids.dado.tipo: "[ LENGTHUNIT :  AREAUNIT : VOLUMEUNIT ]"
-          ids.propriedade.valor: "[ METRE : SQUARE_METRE : CUBIC_METRE ]"
+          req.dado.tipo: "[ LENGTHUNIT :  AREAUNIT : VOLUMEUNIT ]"
+          req.propriedade.valor: "[ METRE : SQUARE_METRE : CUBIC_METRE ]"
 
     - Indivíduo:
         nome: RQ_PRO_064
@@ -6815,12 +6847,13 @@ Ontologia:
           ids.entidade.classe: "IFCSIUNIT"
           ids.cardinalidade.min: "1"
           ids.cardinalidade.max: "unbounded"
-          ids.atributo.nome: "UnitType"
+          req.atributo.nome: "[ UnitType : UnitType : UnitType ]"
+          req.atributo.valor: "[ METRE : SQUARE_METRE : CUBIC_METRE ]"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_PRO_064"
           ids.nome: "BIM_BR - RQ_PRO_064"
           req.instrução: "Em Fase: F7 - Código: C-01 - Objeto: Projeto - Requisito: IfcUnitAssignment — SI (m, m², m³)"
-          ids.dado.tipo: "[ LENGTHUNIT :  AREAUNIT : VOLUMEUNIT ]"
-          ids.propriedade.valor: "[ METRE : SQUARE_METRE : CUBIC_METRE ]"
+          req.dado.tipo: "[ LENGTHUNIT :  AREAUNIT : VOLUMEUNIT ]"
+          req.propriedade.valor: "[ METRE : SQUARE_METRE : CUBIC_METRE ]"
 
 ---
