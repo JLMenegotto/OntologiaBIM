@@ -2,13 +2,13 @@
 type: Tubulacao
 título: Arquivo de consulta do tema Tubulacao
 autor: Prof. José Luis Menegotto (UFRJ/POLI/DEG)
-data: 20/12/2026 14:33:37
+data: 21/12/2026 15:49:52
 ---
 ```yaml
 
 Ontologia:
   Informação:
-          DataHora: "20/12/2026 14:24:28"
+          DataHora: "21/12/2026 15:37:07"
           Projeto-Cidade: "Rio de Janeiro"
           Projeto-Endereço: "Athos da Silveira Ramos 149"
           Projeto-Prédio: "Centro de Tecnologia"
