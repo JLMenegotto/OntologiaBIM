@@ -2,13 +2,13 @@
 type: IDS_BR
 título: Arquivo de consulta do tema IDS_BR
 autor: Prof. José Luis Menegotto (UFRJ/POLI/DEG)
-data: 21/12/2026 12:50:12
+data: 21/12/2026 13:05:08
 ---
 ```yaml
 
 Ontologia:
   Informação:
-          DataHora: "21/12/2026 12:49:15"
+          DataHora: "21/12/2026 13:04:11"
           Projeto-Cidade: "Rio de Janeiro"
           Projeto-Endereço: "Athos da Silveira Ramos 149"
           Projeto-Prédio: "Centro de Tecnologia"
@@ -9476,7 +9476,7 @@ Ontologia:
           é.pertencente.a: "BR_Req_de_Parede"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F3 - Código: A-01 - Objeto: Parede de vedação - Tratar: IDS_F3 - Detalhe: Propriedade Pset_WallCommon.IsExternal (IFCBOOLEAN)."
+          ids.descrição: "Em Fase: F3 - Código: A-01 - Objeto: Parede de vedação Externa - Tratar: IDS_F3 - Detalhe: Propriedade Pset_WallCommon.IsExternal (IFCBOOLEAN)."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCWALL"
           ids.entidade.tipo: "STANDARD"
@@ -9489,7 +9489,7 @@ Ontologia:
           req.classificação.código: "Regex 3E\.14\.02(\.[0-9]{2})*"
           ids.id: "BIM_BR - RQ_PAR_001"
           ids.nome: "BIM_BR - RQ_PAR_001"
-          req.instrução: "Em Fase: F3 - Código: A-01 - Objeto: Parede de vedação - Tratar: IDS_F3 - Detalhe: Propriedade Pset_WallCommon.IsExternal (IFCBOOLEAN)."
+          req.instrução: "Em Fase: F3 - Código: A-01 - Objeto: Parede de vedação Externa - Tratar: IDS_F3 - Detalhe: Propriedade Pset_WallCommon.IsExternal (IFCBOOLEAN)."
           req.pset: "Pset_WallCommon"
           req.propriedade.nome: "IsExternal"
           req.dado.tipo: "IFCBOOLEAN"
@@ -9502,7 +9502,7 @@ Ontologia:
           é.pertencente.a: "BR_Req_de_Parede"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F4 - Código: A-01 - Objeto: Parede de vedação - Tratar: IDS_F4 - Detalhe: Propriedade Pset_WallCommon.IsExternal (IFCBOOLEAN)."
+          ids.descrição: "Em Fase: F4 - Código: A-01 - Objeto: Parede de vedação Externa - Tratar: IDS_F4 - Detalhe: Propriedade Pset_WallCommon.IsExternal (IFCBOOLEAN)."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCWALL"
           ids.entidade.tipo: "null"
@@ -9515,7 +9515,7 @@ Ontologia:
           req.classificação.código: "Regex 3E\.14\.02(\.[0-9]{2})*"
           ids.id: "BIM_BR - RQ_PAR_002"
           ids.nome: "BIM_BR - RQ_PAR_002"
-          req.instrução: "Em Fase: F4 - Código: A-01 - Objeto: Parede de vedação - Tratar: IDS_F4 - Detalhe: Propriedade Pset_WallCommon.IsExternal (IFCBOOLEAN)."
+          req.instrução: "Em Fase: F4 - Código: A-01 - Objeto: Parede de vedação Externa - Tratar: IDS_F4 - Detalhe: Propriedade Pset_WallCommon.IsExternal (IFCBOOLEAN)."
           req.pset: "Pset_WallCommon"
           req.propriedade.nome: "IsExternal"
           req.dado.tipo: "IFCBOOLEAN"
@@ -9528,7 +9528,7 @@ Ontologia:
           é.pertencente.a: "BR_Req_de_Parede"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F5 - Código: A-01 - Objeto: Parede de vedação - Tratar: IDS_F5 - Detalhe: Propriedade Pset_WallCommon.IsExternal (IFCBOOLEAN)."
+          ids.descrição: "Em Fase: F5 - Código: A-01 - Objeto: Parede de vedação Externa - Tratar: IDS_F5 - Detalhe: Propriedade Pset_WallCommon.IsExternal (IFCBOOLEAN)."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCWALL"
           req,parte.de: "IFCRELCONTAINEDINSPATIALSTRUCTURE"
@@ -9540,7 +9540,7 @@ Ontologia:
           req.classificação.código: "Regex 3E\.14\.02(\.[0-9]{2})*"
           ids.id: "BIM_BR - RQ_PAR_003"
           ids.nome: "BIM_BR - RQ_PAR_003"
-          req.instrução: "Em Fase: F5 - Código: A-01 - Objeto: Parede de vedação - Tratar: IDS_F5 - Detalhe: Propriedade Pset_WallCommon.IsExternal (IFCBOOLEAN)."
+          req.instrução: "Em Fase: F5 - Código: A-01 - Objeto: Parede de vedação Externa - Tratar: IDS_F5 - Detalhe: Propriedade Pset_WallCommon.IsExternal (IFCBOOLEAN)."
           req.pset: "Pset_WallCommon"
           req.propriedade.nome: "IsExternal"
           req.dado.tipo: "IFCBOOLEAN"
@@ -9553,7 +9553,7 @@ Ontologia:
           é.pertencente.a: "BR_Req_de_Parede"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F6 - Código: A-01 - Objeto: Parede de vedação - Tratar: IDS_F6 - Detalhe: Propriedade Pset_WallCommon.IsExternal (IFCBOOLEAN)."
+          ids.descrição: "Em Fase: F6 - Código: A-01 - Objeto: Parede de vedação Externa - Tratar: IDS_F6 - Detalhe: Propriedade Pset_WallCommon.IsExternal (IFCBOOLEAN)."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCWALL"
           ids.entidade.tipo: "[ STANDARD : PARTITIONING ]"
@@ -9566,7 +9566,7 @@ Ontologia:
           req.classificação.código: "Regex 3E\.14\.02(\.[0-9]{2})*"
           ids.id: "BIM_BR - RQ_PAR_004"
           ids.nome: "BIM_BR - RQ_PAR_004"
-          req.instrução: "Em Fase: F6 - Código: A-01 - Objeto: Parede de vedação - Tratar: IDS_F6 - Detalhe: Propriedade Pset_WallCommon.IsExternal (IFCBOOLEAN)."
+          req.instrução: "Em Fase: F6 - Código: A-01 - Objeto: Parede de vedação Externa - Tratar: IDS_F6 - Detalhe: Propriedade Pset_WallCommon.IsExternal (IFCBOOLEAN)."
           req.pset: "Pset_WallCommon"
           req.propriedade.nome: "IsExternal"
           req.dado.tipo: "IFCBOOLEAN"
@@ -9574,6 +9574,109 @@ Ontologia:
 
     - Indivíduo:
         nome: RQ_PAR_005
+        classe: BR.A.Parede
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Parede"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F3 - Código: A-01 - Objeto: Parede de vedação Interna - Tratar: IDS_F3 - Detalhe: Propriedade Pset_WallCommon.IsExternal (IFCBOOLEAN)."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCWALL"
+          ids.entidade.tipo: "STANDARD"
+          req,parte.de: "IFCRELCONTAINEDINSPATIALSTRUCTURE"
+          req.relativo.de: "IFCBUILDINGSTOREY"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          req.classificação.sistema: "NBR-15965-3E"
+          req.classificação.código: "Regex 3E\.14\.02(\.[0-9]{2})*"
+          ids.id: "BIM_BR - RQ_PAR_005"
+          ids.nome: "BIM_BR - RQ_PAR_005"
+          req.instrução: "Em Fase: F3 - Código: A-01 - Objeto: Parede de vedação Interna - Tratar: IDS_F3 - Detalhe: Propriedade Pset_WallCommon.IsExternal (IFCBOOLEAN)."
+          req.pset: "Pset_WallCommon"
+          req.propriedade.nome: "IsExternal"
+          req.dado.tipo: "IFCBOOLEAN"
+          req.propriedade.valor: "FALSE"
+
+    - Indivíduo:
+        nome: RQ_PAR_006
+        classe: BR.A.Parede
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Parede"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F4 - Código: A-01 - Objeto: Parede de vedação Interna - Tratar: IDS_F4 - Detalhe: Propriedade Pset_WallCommon.IsExternal (IFCBOOLEAN)."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCWALL"
+          ids.entidade.tipo: "null"
+          req,parte.de: "IFCRELCONTAINEDINSPATIALSTRUCTURE"
+          req.relativo.de: "IFCBUILDINGSTOREY"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          req.classificação.sistema: "NBR-15965-3E"
+          req.classificação.código: "Regex 3E\.14\.02(\.[0-9]{2})*"
+          ids.id: "BIM_BR - RQ_PAR_006"
+          ids.nome: "BIM_BR - RQ_PAR_006"
+          req.instrução: "Em Fase: F4 - Código: A-01 - Objeto: Parede de vedação Interna - Tratar: IDS_F4 - Detalhe: Propriedade Pset_WallCommon.IsExternal (IFCBOOLEAN)."
+          req.pset: "Pset_WallCommon"
+          req.propriedade.nome: "IsExternal"
+          req.dado.tipo: "IFCBOOLEAN"
+          req.propriedade.valor: "FALSE"
+
+    - Indivíduo:
+        nome: RQ_PAR_007
+        classe: BR.A.Parede
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Parede"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F5 - Código: A-01 - Objeto: Parede de vedação Interna - Tratar: IDS_F5 - Detalhe: Propriedade Pset_WallCommon.IsExternal (IFCBOOLEAN)."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCWALL"
+          req,parte.de: "IFCRELCONTAINEDINSPATIALSTRUCTURE"
+          req.relativo.de: "IFCBUILDINGSTOREY"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          req.classificação.sistema: "NBR-15965-3E"
+          req.classificação.código: "Regex 3E\.14\.02(\.[0-9]{2})*"
+          ids.id: "BIM_BR - RQ_PAR_007"
+          ids.nome: "BIM_BR - RQ_PAR_007"
+          req.instrução: "Em Fase: F5 - Código: A-01 - Objeto: Parede de vedação Interna - Tratar: IDS_F5 - Detalhe: Propriedade Pset_WallCommon.IsExternal (IFCBOOLEAN)."
+          req.pset: "Pset_WallCommon"
+          req.propriedade.nome: "IsExternal"
+          req.dado.tipo: "IFCBOOLEAN"
+          req.propriedade.valor: "FALSE"
+
+    - Indivíduo:
+        nome: RQ_PAR_008
+        classe: BR.A.Parede
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Parede"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F6 - Código: A-01 - Objeto: Parede de vedação Interna - Tratar: IDS_F6 - Detalhe: Propriedade Pset_WallCommon.IsExternal (IFCBOOLEAN)."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCWALL"
+          ids.entidade.tipo: "[ STANDARD : PARTITIONING ]"
+          req,parte.de: "IFCRELCONTAINEDINSPATIALSTRUCTURE"
+          req.relativo.de: "IFCBUILDINGSTOREY"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          req.classificação.sistema: "NBR-15965-3E"
+          req.classificação.código: "Regex 3E\.14\.02(\.[0-9]{2})*"
+          ids.id: "BIM_BR - RQ_PAR_008"
+          ids.nome: "BIM_BR - RQ_PAR_008"
+          req.instrução: "Em Fase: F6 - Código: A-01 - Objeto: Parede de vedação Interna - Tratar: IDS_F6 - Detalhe: Propriedade Pset_WallCommon.IsExternal (IFCBOOLEAN)."
+          req.pset: "Pset_WallCommon"
+          req.propriedade.nome: "IsExternal"
+          req.dado.tipo: "IFCBOOLEAN"
+          req.propriedade.valor: "FALSE"
+
+    - Indivíduo:
+        nome: RQ_PAR_009
         classe: BR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Parede"
@@ -9590,8 +9693,8 @@ Ontologia:
           req.cardinalidade: "required"
           req.classificação.sistema: "NBR-15965-3E"
           req.classificação.código: "Regex 3E\.14\.02(\.[0-9]{2})*"
-          ids.id: "BIM_BR - RQ_PAR_005"
-          ids.nome: "BIM_BR - RQ_PAR_005"
+          ids.id: "BIM_BR - RQ_PAR_009"
+          ids.nome: "BIM_BR - RQ_PAR_009"
           req.instrução: "Em Fase: F3 - Código: A-01 - Objeto: Parede de vedação - Tratar: IDS_F3 - Detalhe: Propriedade Pset_WallCommon.LoadBearing (IFCBOOLEAN)."
           req.pset: "Pset_WallCommon"
           req.propriedade.nome: "LoadBearing"
@@ -9599,7 +9702,7 @@ Ontologia:
           req.propriedade.valor: "FALSE"
 
     - Indivíduo:
-        nome: RQ_PAR_006
+        nome: RQ_PAR_010
         classe: BR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Parede"
@@ -9616,8 +9719,8 @@ Ontologia:
           req.cardinalidade: "required"
           req.classificação.sistema: "NBR-15965-3E"
           req.classificação.código: "Regex 3E\.14\.02(\.[0-9]{2})*"
-          ids.id: "BIM_BR - RQ_PAR_006"
-          ids.nome: "BIM_BR - RQ_PAR_006"
+          ids.id: "BIM_BR - RQ_PAR_010"
+          ids.nome: "BIM_BR - RQ_PAR_010"
           req.instrução: "Em Fase: F4 - Código: A-01 - Objeto: Parede de vedação - Tratar: IDS_F4 - Detalhe: Propriedade Pset_WallCommon.LoadBearing (IFCBOOLEAN)."
           req.pset: "Pset_WallCommon"
           req.propriedade.nome: "LoadBearing"
@@ -9625,7 +9728,7 @@ Ontologia:
           req.propriedade.valor: "FALSE"
 
     - Indivíduo:
-        nome: RQ_PAR_007
+        nome: RQ_PAR_011
         classe: BR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Parede"
@@ -9642,8 +9745,8 @@ Ontologia:
           req.cardinalidade: "required"
           req.classificação.sistema: "NBR-15965-3E"
           req.classificação.código: "Regex 3E\.14\.02(\.[0-9]{2})*"
-          ids.id: "BIM_BR - RQ_PAR_007"
-          ids.nome: "BIM_BR - RQ_PAR_007"
+          ids.id: "BIM_BR - RQ_PAR_011"
+          ids.nome: "BIM_BR - RQ_PAR_011"
           req.instrução: "Em Fase: F5 - Código: A-01 - Objeto: Parede de vedação - Tratar: IDS_F5 - Detalhe: Propriedade Pset_WallCommon.LoadBearing (IFCBOOLEAN)."
           req.pset: "Pset_WallCommon"
           req.propriedade.nome: "LoadBearing"
@@ -9651,7 +9754,7 @@ Ontologia:
           req.propriedade.valor: "FALSE"
 
     - Indivíduo:
-        nome: RQ_PAR_008
+        nome: RQ_PAR_012
         classe: BR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Parede"
@@ -9668,8 +9771,8 @@ Ontologia:
           req.cardinalidade: "required"
           req.classificação.sistema: "NBR-15965-3E"
           req.classificação.código: "Regex 3E\.14\.02(\.[0-9]{2})*"
-          ids.id: "BIM_BR - RQ_PAR_008"
-          ids.nome: "BIM_BR - RQ_PAR_008"
+          ids.id: "BIM_BR - RQ_PAR_012"
+          ids.nome: "BIM_BR - RQ_PAR_012"
           req.instrução: "Em Fase: F6 - Código: A-01 - Objeto: Parede de vedação - Tratar: IDS_F6 - Detalhe: Propriedade Pset_WallCommon.LoadBearing (IFCBOOLEAN)."
           req.pset: "Pset_WallCommon"
           req.propriedade.nome: "LoadBearing"
@@ -9677,7 +9780,7 @@ Ontologia:
           req.propriedade.valor: "FALSE"
 
     - Indivíduo:
-        nome: RQ_PAR_009
+        nome: RQ_PAR_013
         classe: BR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Parede"
@@ -9694,8 +9797,8 @@ Ontologia:
           req.cardinalidade: "required"
           req.classificação.sistema: "NBR-15965-3E"
           req.classificação.código: "Regex 3E\.14\.02(\.[0-9]{2})*"
-          ids.id: "BIM_BR - RQ_PAR_009"
-          ids.nome: "BIM_BR - RQ_PAR_009"
+          ids.id: "BIM_BR - RQ_PAR_013"
+          ids.nome: "BIM_BR - RQ_PAR_013"
           req.instrução: "Em Fase: F3 - Código: A-01 - Objeto: Parede de vedação - Tratar: IDS_F3 - Detalhe: Propriedade Qto_WallBaseQuantities.NetSideArea (IFCAREAMEASURE)."
           req.pset: "Qto_WallBaseQuantities"
           req.propriedade.nome: "NetSideArea"
@@ -9703,7 +9806,7 @@ Ontologia:
           req.propriedade.valor: "maior a 0"
 
     - Indivíduo:
-        nome: RQ_PAR_010
+        nome: RQ_PAR_014
         classe: BR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Parede"
@@ -9720,8 +9823,8 @@ Ontologia:
           req.cardinalidade: "required"
           req.classificação.sistema: "NBR-15965-3E"
           req.classificação.código: "Regex 3E\.14\.02(\.[0-9]{2})*"
-          ids.id: "BIM_BR - RQ_PAR_010"
-          ids.nome: "BIM_BR - RQ_PAR_010"
+          ids.id: "BIM_BR - RQ_PAR_014"
+          ids.nome: "BIM_BR - RQ_PAR_014"
           req.instrução: "Em Fase: F4 - Código: A-01 - Objeto: Parede de vedação - Tratar: IDS_F4 - Detalhe: Propriedade Qto_WallBaseQuantities.NetSideArea (IFCAREAMEASURE)."
           req.pset: "Qto_WallBaseQuantities"
           req.propriedade.nome: "NetSideArea"
@@ -9729,7 +9832,7 @@ Ontologia:
           req.propriedade.valor: "maior a 0"
 
     - Indivíduo:
-        nome: RQ_PAR_011
+        nome: RQ_PAR_015
         classe: BR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Parede"
@@ -9746,8 +9849,8 @@ Ontologia:
           req.cardinalidade: "required"
           req.classificação.sistema: "NBR-15965-3E"
           req.classificação.código: "Regex 3E\.14\.02(\.[0-9]{2})*"
-          ids.id: "BIM_BR - RQ_PAR_011"
-          ids.nome: "BIM_BR - RQ_PAR_011"
+          ids.id: "BIM_BR - RQ_PAR_015"
+          ids.nome: "BIM_BR - RQ_PAR_015"
           req.instrução: "Em Fase: F5 - Código: A-01 - Objeto: Parede de vedação - Tratar: IDS_F5 - Detalhe: Propriedade Qto_WallBaseQuantities.NetSideArea (IFCAREAMEASURE)."
           req.pset: "Qto_WallBaseQuantities"
           req.propriedade.nome: "NetSideArea"
@@ -9755,7 +9858,7 @@ Ontologia:
           req.propriedade.valor: "maior a 0"
 
     - Indivíduo:
-        nome: RQ_PAR_012
+        nome: RQ_PAR_016
         classe: BR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Parede"
@@ -9772,8 +9875,8 @@ Ontologia:
           req.cardinalidade: "required"
           req.classificação.sistema: "NBR-15965-3E"
           req.classificação.código: "Regex 3E\.14\.02(\.[0-9]{2})*"
-          ids.id: "BIM_BR - RQ_PAR_012"
-          ids.nome: "BIM_BR - RQ_PAR_012"
+          ids.id: "BIM_BR - RQ_PAR_016"
+          ids.nome: "BIM_BR - RQ_PAR_016"
           req.instrução: "Em Fase: F6 - Código: A-01 - Objeto: Parede de vedação - Tratar: IDS_F6 - Detalhe: Propriedade Qto_WallBaseQuantities.NetSideArea (IFCAREAMEASURE)."
           req.pset: "Qto_WallBaseQuantities"
           req.propriedade.nome: "NetSideArea"
@@ -9781,7 +9884,7 @@ Ontologia:
           req.propriedade.valor: "maior a 0"
 
     - Indivíduo:
-        nome: RQ_PAR_013
+        nome: RQ_PAR_017
         classe: BR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Parede"
@@ -9798,8 +9901,8 @@ Ontologia:
           req.cardinalidade: "required"
           req.classificação.sistema: "NBR-15965-3E"
           req.classificação.código: "Regex 3E\.14\.02(\.[0-9]{2})*"
-          ids.id: "BIM_BR - RQ_PAR_013"
-          ids.nome: "BIM_BR - RQ_PAR_013"
+          ids.id: "BIM_BR - RQ_PAR_017"
+          ids.nome: "BIM_BR - RQ_PAR_017"
           req.instrução: "Em Fase: F4 - Código: A-01 - Objeto: Parede de vedação - Tratar: IDS_F4 - Detalhe: Propriedade Qto_WallBaseQuantities.NetVolume (IFCVOLUMEMEASURE)."
           req.pset: "Qto_WallBaseQuantities"
           req.propriedade.nome: "NetVolume"
@@ -9807,7 +9910,7 @@ Ontologia:
           req.propriedade.valor: "maior a 0"
 
     - Indivíduo:
-        nome: RQ_PAR_014
+        nome: RQ_PAR_018
         classe: BR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Parede"
@@ -9824,8 +9927,8 @@ Ontologia:
           req.cardinalidade: "required"
           req.classificação.sistema: "NBR-15965-3E"
           req.classificação.código: "Regex 3E\.14\.02(\.[0-9]{2})*"
-          ids.id: "BIM_BR - RQ_PAR_014"
-          ids.nome: "BIM_BR - RQ_PAR_014"
+          ids.id: "BIM_BR - RQ_PAR_018"
+          ids.nome: "BIM_BR - RQ_PAR_018"
           req.instrução: "Em Fase: F5 - Código: A-01 - Objeto: Parede de vedação - Tratar: IDS_F5 - Detalhe: Propriedade Qto_WallBaseQuantities.NetVolume (IFCVOLUMEMEASURE)."
           req.pset: "Qto_WallBaseQuantities"
           req.propriedade.nome: "NetVolume"
@@ -9833,7 +9936,7 @@ Ontologia:
           req.propriedade.valor: "maior a 0"
 
     - Indivíduo:
-        nome: RQ_PAR_015
+        nome: RQ_PAR_019
         classe: BR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Parede"
@@ -9850,8 +9953,8 @@ Ontologia:
           req.cardinalidade: "required"
           req.classificação.sistema: "NBR-15965-3E"
           req.classificação.código: "Regex 3E\.14\.02(\.[0-9]{2})*"
-          ids.id: "BIM_BR - RQ_PAR_015"
-          ids.nome: "BIM_BR - RQ_PAR_015"
+          ids.id: "BIM_BR - RQ_PAR_019"
+          ids.nome: "BIM_BR - RQ_PAR_019"
           req.instrução: "Em Fase: F6 - Código: A-01 - Objeto: Parede de vedação - Tratar: IDS_F6 - Detalhe: Propriedade Qto_WallBaseQuantities.NetVolume (IFCVOLUMEMEASURE)."
           req.pset: "Qto_WallBaseQuantities"
           req.propriedade.nome: "NetVolume"
@@ -9859,7 +9962,7 @@ Ontologia:
           req.propriedade.valor: "maior a 0"
 
     - Indivíduo:
-        nome: RQ_PAR_016
+        nome: RQ_PAR_020
         classe: BR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Parede"
@@ -9876,8 +9979,8 @@ Ontologia:
           req.cardinalidade: "required"
           req.classificação.sistema: "NBR-15965-3E"
           req.classificação.código: "Regex 3E\.14\.02(\.[0-9]{2})*"
-          ids.id: "BIM_BR - RQ_PAR_016"
-          ids.nome: "BIM_BR - RQ_PAR_016"
+          ids.id: "BIM_BR - RQ_PAR_020"
+          ids.nome: "BIM_BR - RQ_PAR_020"
           req.instrução: "Em Fase: F3 - Código: A-01 - Objeto: Parede de vedação - Tratar: IDS_F3 - Detalhe: Propriedade Qto_WallBaseQuantities.Width (IFCLENGTHMEASURE)."
           req.pset: "Qto_WallBaseQuantities"
           req.propriedade.nome: "Width"
@@ -9885,7 +9988,7 @@ Ontologia:
           req.propriedade.valor: "maior a 0.09"
 
     - Indivíduo:
-        nome: RQ_PAR_017
+        nome: RQ_PAR_021
         classe: BR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Parede"
@@ -9902,8 +10005,8 @@ Ontologia:
           req.cardinalidade: "required"
           req.classificação.sistema: "NBR-15965-3E"
           req.classificação.código: "Regex 3E\.14\.02(\.[0-9]{2})*"
-          ids.id: "BIM_BR - RQ_PAR_017"
-          ids.nome: "BIM_BR - RQ_PAR_017"
+          ids.id: "BIM_BR - RQ_PAR_021"
+          ids.nome: "BIM_BR - RQ_PAR_021"
           req.instrução: "Em Fase: F4 - Código: A-01 - Objeto: Parede de vedação - Tratar: IDS_F4 - Detalhe: Propriedade Qto_WallBaseQuantities.Width (IFCLENGTHMEASURE)."
           req.pset: "Qto_WallBaseQuantities"
           req.propriedade.nome: "Width"
@@ -9911,7 +10014,7 @@ Ontologia:
           req.propriedade.valor: "maior a 0.09"
 
     - Indivíduo:
-        nome: RQ_PAR_018
+        nome: RQ_PAR_022
         classe: BR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Parede"
@@ -9928,8 +10031,8 @@ Ontologia:
           req.cardinalidade: "required"
           req.classificação.sistema: "NBR-15965-3E"
           req.classificação.código: "Regex 3E\.14\.02(\.[0-9]{2})*"
-          ids.id: "BIM_BR - RQ_PAR_018"
-          ids.nome: "BIM_BR - RQ_PAR_018"
+          ids.id: "BIM_BR - RQ_PAR_022"
+          ids.nome: "BIM_BR - RQ_PAR_022"
           req.instrução: "Em Fase: F5 - Código: A-01 - Objeto: Parede de vedação - Tratar: IDS_F5 - Detalhe: Propriedade Qto_WallBaseQuantities.Width (IFCLENGTHMEASURE)."
           req.pset: "Qto_WallBaseQuantities"
           req.propriedade.nome: "Width"
@@ -9937,7 +10040,7 @@ Ontologia:
           req.propriedade.valor: "maior a 0.09"
 
     - Indivíduo:
-        nome: RQ_PAR_019
+        nome: RQ_PAR_023
         classe: BR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Parede"
@@ -9954,8 +10057,8 @@ Ontologia:
           req.cardinalidade: "required"
           req.classificação.sistema: "NBR-15965-3E"
           req.classificação.código: "Regex 3E\.14\.02(\.[0-9]{2})*"
-          ids.id: "BIM_BR - RQ_PAR_019"
-          ids.nome: "BIM_BR - RQ_PAR_019"
+          ids.id: "BIM_BR - RQ_PAR_023"
+          ids.nome: "BIM_BR - RQ_PAR_023"
           req.instrução: "Em Fase: F6 - Código: A-01 - Objeto: Parede de vedação - Tratar: IDS_F6 - Detalhe: Propriedade Qto_WallBaseQuantities.Width (IFCLENGTHMEASURE)."
           req.pset: "Qto_WallBaseQuantities"
           req.propriedade.nome: "Width"
@@ -9963,7 +10066,7 @@ Ontologia:
           req.propriedade.valor: "maior a 0.09"
 
     - Indivíduo:
-        nome: RQ_PAR_020
+        nome: RQ_PAR_024
         classe: BR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Parede"
@@ -9980,12 +10083,12 @@ Ontologia:
           req.cardinalidade: "required"
           req.classificação.sistema: "NBR-15965-3E"
           req.classificação.código: "Regex 3E\.14\.02(\.[0-9]{2})*"
-          ids.id: "BIM_BR - RQ_PAR_020"
-          ids.nome: "BIM_BR - RQ_PAR_020"
+          ids.id: "BIM_BR - RQ_PAR_024"
+          ids.nome: "BIM_BR - RQ_PAR_024"
           req.instrução: "Em Fase: F3 - Código: A-01 - Objeto: Parede de vedação - Tratar: IDS_EAP - Detalhe: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
 
     - Indivíduo:
-        nome: RQ_PAR_021
+        nome: RQ_PAR_025
         classe: BR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Parede"
@@ -10002,12 +10105,12 @@ Ontologia:
           req.cardinalidade: "required"
           req.classificação.sistema: "NBR-15965-3E"
           req.classificação.código: "Regex 3E\.14\.02(\.[0-9]{2})*"
-          ids.id: "BIM_BR - RQ_PAR_021"
-          ids.nome: "BIM_BR - RQ_PAR_021"
+          ids.id: "BIM_BR - RQ_PAR_025"
+          ids.nome: "BIM_BR - RQ_PAR_025"
           req.instrução: "Em Fase: F4 - Código: A-01 - Objeto: Parede de vedação - Tratar: IDS_EAP - Detalhe: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
 
     - Indivíduo:
-        nome: RQ_PAR_022
+        nome: RQ_PAR_026
         classe: BR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Parede"
@@ -10024,12 +10127,12 @@ Ontologia:
           req.cardinalidade: "required"
           req.classificação.sistema: "NBR-15965-3E"
           req.classificação.código: "Regex 3E\.14\.02(\.[0-9]{2})*"
-          ids.id: "BIM_BR - RQ_PAR_022"
-          ids.nome: "BIM_BR - RQ_PAR_022"
+          ids.id: "BIM_BR - RQ_PAR_026"
+          ids.nome: "BIM_BR - RQ_PAR_026"
           req.instrução: "Em Fase: F5 - Código: A-01 - Objeto: Parede de vedação - Tratar: IDS_EAP - Detalhe: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
 
     - Indivíduo:
-        nome: RQ_PAR_023
+        nome: RQ_PAR_027
         classe: BR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Parede"
@@ -10046,12 +10149,12 @@ Ontologia:
           req.cardinalidade: "required"
           req.classificação.sistema: "NBR-15965-3E"
           req.classificação.código: "Regex 3E\.14\.02(\.[0-9]{2})*"
-          ids.id: "BIM_BR - RQ_PAR_023"
-          ids.nome: "BIM_BR - RQ_PAR_023"
+          ids.id: "BIM_BR - RQ_PAR_027"
+          ids.nome: "BIM_BR - RQ_PAR_027"
           req.instrução: "Em Fase: F5 - Código: A-01 - Objeto: Parede de vedação - Tratar: IDS_CEX - Detalhe: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
 
     - Indivíduo:
-        nome: RQ_PAR_024
+        nome: RQ_PAR_028
         classe: BR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Parede"
@@ -10068,12 +10171,12 @@ Ontologia:
           req.cardinalidade: "required"
           req.classificação.sistema: "NBR-15965-3E"
           req.classificação.código: "Regex 3E\.14\.02(\.[0-9]{2})*"
-          ids.id: "BIM_BR - RQ_PAR_024"
-          ids.nome: "BIM_BR - RQ_PAR_024"
+          ids.id: "BIM_BR - RQ_PAR_028"
+          ids.nome: "BIM_BR - RQ_PAR_028"
           req.instrução: "Em Fase: F5 - Código: A-01 - Objeto: Parede de vedação - Tratar: IDS_CEX - Detalhe: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
 
     - Indivíduo:
-        nome: RQ_PAR_025
+        nome: RQ_PAR_029
         classe: BR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Parede"
@@ -10090,12 +10193,12 @@ Ontologia:
           req.cardinalidade: "required"
           req.classificação.sistema: "NBR-15965-3E"
           req.classificação.código: "Regex 3E\.14\.02(\.[0-9]{2})*"
-          ids.id: "BIM_BR - RQ_PAR_025"
-          ids.nome: "BIM_BR - RQ_PAR_025"
+          ids.id: "BIM_BR - RQ_PAR_029"
+          ids.nome: "BIM_BR - RQ_PAR_029"
           req.instrução: "Em Fase: F6 - Código: A-01 - Objeto: Parede de vedação - Tratar: IDS_EAP - Detalhe: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
 
     - Indivíduo:
-        nome: RQ_PAR_026
+        nome: RQ_PAR_030
         classe: BR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Parede"
@@ -10112,12 +10215,12 @@ Ontologia:
           req.cardinalidade: "required"
           req.classificação.sistema: "NBR-15965-3E"
           req.classificação.código: "Regex 3E\.14\.02(\.[0-9]{2})*"
-          ids.id: "BIM_BR - RQ_PAR_026"
-          ids.nome: "BIM_BR - RQ_PAR_026"
+          ids.id: "BIM_BR - RQ_PAR_030"
+          ids.nome: "BIM_BR - RQ_PAR_030"
           req.instrução: "Em Fase: F6 - Código: A-01 - Objeto: Parede de vedação - Tratar: IDS_CEX - Detalhe: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
 
     - Indivíduo:
-        nome: RQ_PAR_027
+        nome: RQ_PAR_031
         classe: BR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Parede"
@@ -10134,12 +10237,12 @@ Ontologia:
           req.cardinalidade: "required"
           req.classificação.sistema: "NBR-15965-3E"
           req.classificação.código: "Regex 3E\.14\.02(\.[0-9]{2})*"
-          ids.id: "BIM_BR - RQ_PAR_027"
-          ids.nome: "BIM_BR - RQ_PAR_027"
+          ids.id: "BIM_BR - RQ_PAR_031"
+          ids.nome: "BIM_BR - RQ_PAR_031"
           req.instrução: "Em Fase: F6 - Código: A-01 - Objeto: Parede de vedação - Tratar: IDS_CEX - Detalhe: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
 
     - Indivíduo:
-        nome: RQ_PAR_028
+        nome: RQ_PAR_032
         classe: BR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Parede"
@@ -10156,12 +10259,12 @@ Ontologia:
           req.cardinalidade: "required"
           req.classificação.sistema: "NBR-15965-3E"
           req.classificação.código: "Regex 3E\.14\.02(\.[0-9]{2})*"
-          ids.id: "BIM_BR - RQ_PAR_028"
-          ids.nome: "BIM_BR - RQ_PAR_028"
+          ids.id: "BIM_BR - RQ_PAR_032"
+          ids.nome: "BIM_BR - RQ_PAR_032"
           req.instrução: "Em Fase: F0 - Código: A-01 - Objeto: Parede de vedação - Tratar: Esquema - Detalhe: GlobalId é obrigatório no IFC; estabilidade entre revisões é verificada por comparação (Verificação_T)."
 
     - Indivíduo:
-        nome: RQ_PAR_029
+        nome: RQ_PAR_033
         classe: BR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Parede"
@@ -10178,12 +10281,12 @@ Ontologia:
           req.cardinalidade: "required"
           req.classificação.sistema: "NBR-15965-3E"
           req.classificação.código: "Regex 3E\.14\.02(\.[0-9]{2})*"
-          ids.id: "BIM_BR - RQ_PAR_029"
-          ids.nome: "BIM_BR - RQ_PAR_029"
+          ids.id: "BIM_BR - RQ_PAR_033"
+          ids.nome: "BIM_BR - RQ_PAR_033"
           req.instrução: "Em Fase: F0 - Código: A-01 - Objeto: Parede de vedação - Tratar: IDS_F0 - Detalhe: Atributo exigido (presença)."
 
     - Indivíduo:
-        nome: RQ_PAR_030
+        nome: RQ_PAR_034
         classe: BR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Parede"
@@ -10200,12 +10303,12 @@ Ontologia:
           req.cardinalidade: "required"
           req.classificação.sistema: "NBR-15965-3E"
           req.classificação.código: "Regex 3E\.14\.02(\.[0-9]{2})*"
-          ids.id: "BIM_BR - RQ_PAR_030"
-          ids.nome: "BIM_BR - RQ_PAR_030"
+          ids.id: "BIM_BR - RQ_PAR_034"
+          ids.nome: "BIM_BR - RQ_PAR_034"
           req.instrução: "Em Fase: F0 - Código: A-01 - Objeto: Parede de vedação - Tratar: IDS_F0 - Detalhe: Atributo exigido (presença)."
 
     - Indivíduo:
-        nome: RQ_PAR_031
+        nome: RQ_PAR_035
         classe: BR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Parede"
@@ -10222,12 +10325,12 @@ Ontologia:
           req.cardinalidade: "required"
           req.classificação.sistema: "NBR-15965-3E"
           req.classificação.código: "Regex 3E\.14\.02(\.[0-9]{2})*"
-          ids.id: "BIM_BR - RQ_PAR_031"
-          ids.nome: "BIM_BR - RQ_PAR_031"
+          ids.id: "BIM_BR - RQ_PAR_035"
+          ids.nome: "BIM_BR - RQ_PAR_035"
           req.instrução: "Em Fase: F2 - Código: A-01 - Objeto: Parede de vedação - Tratar: Esquema - Detalhe: GlobalId é obrigatório no IFC; estabilidade entre revisões é verificada por comparação (Verificação_T)."
 
     - Indivíduo:
-        nome: RQ_PAR_032
+        nome: RQ_PAR_036
         classe: BR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Parede"
@@ -10244,12 +10347,12 @@ Ontologia:
           req.cardinalidade: "required"
           req.classificação.sistema: "NBR-15965-3E"
           req.classificação.código: "Regex 3E\.14\.02(\.[0-9]{2})*"
-          ids.id: "BIM_BR - RQ_PAR_032"
-          ids.nome: "BIM_BR - RQ_PAR_032"
+          ids.id: "BIM_BR - RQ_PAR_036"
+          ids.nome: "BIM_BR - RQ_PAR_036"
           req.instrução: "Em Fase: F2 - Código: A-01 - Objeto: Parede de vedação - Tratar: IDS_F2 - Detalhe: Atributo exigido (presença)."
 
     - Indivíduo:
-        nome: RQ_PAR_033
+        nome: RQ_PAR_037
         classe: BR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Parede"
@@ -10266,12 +10369,12 @@ Ontologia:
           req.cardinalidade: "required"
           req.classificação.sistema: "NBR-15965-3E"
           req.classificação.código: "Regex 3E\.14\.02(\.[0-9]{2})*"
-          ids.id: "BIM_BR - RQ_PAR_033"
-          ids.nome: "BIM_BR - RQ_PAR_033"
+          ids.id: "BIM_BR - RQ_PAR_037"
+          ids.nome: "BIM_BR - RQ_PAR_037"
           req.instrução: "Em Fase: F3 - Código: A-01 - Objeto: Parede de vedação - Tratar: Esquema - Detalhe: GlobalId é obrigatório no IFC; estabilidade entre revisões é verificada por comparação (Verificação_T)."
 
     - Indivíduo:
-        nome: RQ_PAR_034
+        nome: RQ_PAR_038
         classe: BR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Parede"
@@ -10288,12 +10391,12 @@ Ontologia:
           req.cardinalidade: "required"
           req.classificação.sistema: "NBR-15965-3E"
           req.classificação.código: "Regex 3E\.14\.02(\.[0-9]{2})*"
-          ids.id: "BIM_BR - RQ_PAR_034"
-          ids.nome: "BIM_BR - RQ_PAR_034"
+          ids.id: "BIM_BR - RQ_PAR_038"
+          ids.nome: "BIM_BR - RQ_PAR_038"
           req.instrução: "Em Fase: F3 - Código: A-01 - Objeto: Parede de vedação - Tratar: IDS_F3 - Detalhe: Atributo exigido (presença)."
 
     - Indivíduo:
-        nome: RQ_PAR_035
+        nome: RQ_PAR_039
         classe: BR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Parede"
@@ -10310,12 +10413,12 @@ Ontologia:
           req.cardinalidade: "required"
           req.classificação.sistema: "NBR-15965-3E"
           req.classificação.código: "Regex 3E\.14\.02(\.[0-9]{2})*"
-          ids.id: "BIM_BR - RQ_PAR_035"
-          ids.nome: "BIM_BR - RQ_PAR_035"
+          ids.id: "BIM_BR - RQ_PAR_039"
+          ids.nome: "BIM_BR - RQ_PAR_039"
           req.instrução: "Em Fase: F3 - Código: A-01 - Objeto: Parede de vedação - Tratar: IDS_F3 - Detalhe: Atributo exigido (presença)."
 
     - Indivíduo:
-        nome: RQ_PAR_036
+        nome: RQ_PAR_040
         classe: BR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Parede"
@@ -10332,12 +10435,12 @@ Ontologia:
           req.cardinalidade: "required"
           req.classificação.sistema: "NBR-15965-3E"
           req.classificação.código: "Regex 3E\.14\.02(\.[0-9]{2})*"
-          ids.id: "BIM_BR - RQ_PAR_036"
-          ids.nome: "BIM_BR - RQ_PAR_036"
+          ids.id: "BIM_BR - RQ_PAR_040"
+          ids.nome: "BIM_BR - RQ_PAR_040"
           req.instrução: "Em Fase: F4 - Código: A-01 - Objeto: Parede de vedação - Tratar: Esquema - Detalhe: GlobalId é obrigatório no IFC; estabilidade entre revisões é verificada por comparação (Verificação_T)."
 
     - Indivíduo:
-        nome: RQ_PAR_037
+        nome: RQ_PAR_041
         classe: BR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Parede"
@@ -10354,12 +10457,12 @@ Ontologia:
           req.cardinalidade: "required"
           req.classificação.sistema: "NBR-15965-3E"
           req.classificação.código: "Regex 3E\.14\.02(\.[0-9]{2})*"
-          ids.id: "BIM_BR - RQ_PAR_037"
-          ids.nome: "BIM_BR - RQ_PAR_037"
+          ids.id: "BIM_BR - RQ_PAR_041"
+          ids.nome: "BIM_BR - RQ_PAR_041"
           req.instrução: "Em Fase: F4 - Código: A-01 - Objeto: Parede de vedação - Tratar: IDS_F4 - Detalhe: Atributo exigido (presença)."
 
     - Indivíduo:
-        nome: RQ_PAR_038
+        nome: RQ_PAR_042
         classe: BR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Parede"
@@ -10376,12 +10479,12 @@ Ontologia:
           req.cardinalidade: "required"
           req.classificação.sistema: "NBR-15965-3E"
           req.classificação.código: "Regex 3E\.14\.02(\.[0-9]{2})*"
-          ids.id: "BIM_BR - RQ_PAR_038"
-          ids.nome: "BIM_BR - RQ_PAR_038"
+          ids.id: "BIM_BR - RQ_PAR_042"
+          ids.nome: "BIM_BR - RQ_PAR_042"
           req.instrução: "Em Fase: F4 - Código: A-01 - Objeto: Parede de vedação - Tratar: IDS_F4 - Detalhe: Atributo exigido (presença)."
 
     - Indivíduo:
-        nome: RQ_PAR_039
+        nome: RQ_PAR_043
         classe: BR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Parede"
@@ -10398,12 +10501,12 @@ Ontologia:
           req.cardinalidade: "required"
           req.classificação.sistema: "NBR-15965-3E"
           req.classificação.código: "Regex 3E\.14\.02(\.[0-9]{2})*"
-          ids.id: "BIM_BR - RQ_PAR_039"
-          ids.nome: "BIM_BR - RQ_PAR_039"
+          ids.id: "BIM_BR - RQ_PAR_043"
+          ids.nome: "BIM_BR - RQ_PAR_043"
           req.instrução: "Em Fase: F5 - Código: A-01 - Objeto: Parede de vedação - Tratar: Esquema - Detalhe: GlobalId é obrigatório no IFC; estabilidade entre revisões é verificada por comparação (Verificação_T)."
 
     - Indivíduo:
-        nome: RQ_PAR_040
+        nome: RQ_PAR_044
         classe: BR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Parede"
@@ -10420,12 +10523,12 @@ Ontologia:
           req.cardinalidade: "required"
           req.classificação.sistema: "NBR-15965-3E"
           req.classificação.código: "Regex 3E\.14\.02(\.[0-9]{2})*"
-          ids.id: "BIM_BR - RQ_PAR_040"
-          ids.nome: "BIM_BR - RQ_PAR_040"
+          ids.id: "BIM_BR - RQ_PAR_044"
+          ids.nome: "BIM_BR - RQ_PAR_044"
           req.instrução: "Em Fase: F5 - Código: A-01 - Objeto: Parede de vedação - Tratar: IDS_F5 - Detalhe: Atributo exigido (presença)."
 
     - Indivíduo:
-        nome: RQ_PAR_041
+        nome: RQ_PAR_045
         classe: BR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Parede"
@@ -10442,12 +10545,12 @@ Ontologia:
           req.cardinalidade: "required"
           req.classificação.sistema: "NBR-15965-3E"
           req.classificação.código: "Regex 3E\.14\.02(\.[0-9]{2})*"
-          ids.id: "BIM_BR - RQ_PAR_041"
-          ids.nome: "BIM_BR - RQ_PAR_041"
+          ids.id: "BIM_BR - RQ_PAR_045"
+          ids.nome: "BIM_BR - RQ_PAR_045"
           req.instrução: "Em Fase: F5 - Código: A-01 - Objeto: Parede de vedação - Tratar: IDS_F5 - Detalhe: Atributo exigido (presença)."
 
     - Indivíduo:
-        nome: RQ_PAR_042
+        nome: RQ_PAR_046
         classe: BR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Parede"
@@ -10464,12 +10567,12 @@ Ontologia:
           req.cardinalidade: "required"
           req.classificação.sistema: "NBR-15965-3E"
           req.classificação.código: "Regex 3E\.14\.02(\.[0-9]{2})*"
-          ids.id: "BIM_BR - RQ_PAR_042"
-          ids.nome: "BIM_BR - RQ_PAR_042"
+          ids.id: "BIM_BR - RQ_PAR_046"
+          ids.nome: "BIM_BR - RQ_PAR_046"
           req.instrução: "Em Fase: F6 - Código: A-01 - Objeto: Parede de vedação - Tratar: Esquema - Detalhe: GlobalId é obrigatório no IFC; estabilidade entre revisões é verificada por comparação (Verificação_T)."
 
     - Indivíduo:
-        nome: RQ_PAR_043
+        nome: RQ_PAR_047
         classe: BR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Parede"
@@ -10486,12 +10589,12 @@ Ontologia:
           req.cardinalidade: "required"
           req.classificação.sistema: "NBR-15965-3E"
           req.classificação.código: "Regex 3E\.14\.02(\.[0-9]{2})*"
-          ids.id: "BIM_BR - RQ_PAR_043"
-          ids.nome: "BIM_BR - RQ_PAR_043"
+          ids.id: "BIM_BR - RQ_PAR_047"
+          ids.nome: "BIM_BR - RQ_PAR_047"
           req.instrução: "Em Fase: F6 - Código: A-01 - Objeto: Parede de vedação - Tratar: IDS_F6 - Detalhe: Atributo exigido (presença)."
 
     - Indivíduo:
-        nome: RQ_PAR_044
+        nome: RQ_PAR_048
         classe: BR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Parede"
@@ -10508,12 +10611,12 @@ Ontologia:
           req.cardinalidade: "required"
           req.classificação.sistema: "NBR-15965-3E"
           req.classificação.código: "Regex 3E\.14\.02(\.[0-9]{2})*"
-          ids.id: "BIM_BR - RQ_PAR_044"
-          ids.nome: "BIM_BR - RQ_PAR_044"
+          ids.id: "BIM_BR - RQ_PAR_048"
+          ids.nome: "BIM_BR - RQ_PAR_048"
           req.instrução: "Em Fase: F6 - Código: A-01 - Objeto: Parede de vedação - Tratar: IDS_F6 - Detalhe: Atributo exigido (presença)."
 
     - Indivíduo:
-        nome: RQ_PAR_045
+        nome: RQ_PAR_049
         classe: BR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Parede"
@@ -10530,12 +10633,12 @@ Ontologia:
           req.cardinalidade: "required"
           req.classificação.sistema: "NBR-15965-3E"
           req.classificação.código: "Regex 3E\.14\.02(\.[0-9]{2})*"
-          ids.id: "BIM_BR - RQ_PAR_045"
-          ids.nome: "BIM_BR - RQ_PAR_045"
+          ids.id: "BIM_BR - RQ_PAR_049"
+          ids.nome: "BIM_BR - RQ_PAR_049"
           req.instrução: "Em Fase: F7 - Código: A-01 - Objeto: Parede de vedação - Tratar: Esquema - Detalhe: GlobalId é obrigatório no IFC; estabilidade entre revisões é verificada por comparação (Verificação_T)."
 
     - Indivíduo:
-        nome: RQ_PAR_046
+        nome: RQ_PAR_050
         classe: BR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Parede"
@@ -10552,12 +10655,12 @@ Ontologia:
           req.cardinalidade: "required"
           req.classificação.sistema: "NBR-15965-3E"
           req.classificação.código: "Regex 3E\.14\.02(\.[0-9]{2})*"
-          ids.id: "BIM_BR - RQ_PAR_046"
-          ids.nome: "BIM_BR - RQ_PAR_046"
+          ids.id: "BIM_BR - RQ_PAR_050"
+          ids.nome: "BIM_BR - RQ_PAR_050"
           req.instrução: "Em Fase: F7 - Código: A-01 - Objeto: Parede de vedação - Tratar: IDS_F7 - Detalhe: Atributo exigido (presença)."
 
     - Indivíduo:
-        nome: RQ_PAR_047
+        nome: RQ_PAR_051
         classe: BR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Parede"
@@ -10574,12 +10677,12 @@ Ontologia:
           req.cardinalidade: "required"
           req.classificação.sistema: "NBR-15965-3E"
           req.classificação.código: "Regex 3E\.14\.02(\.[0-9]{2})*"
-          ids.id: "BIM_BR - RQ_PAR_047"
-          ids.nome: "BIM_BR - RQ_PAR_047"
+          ids.id: "BIM_BR - RQ_PAR_051"
+          ids.nome: "BIM_BR - RQ_PAR_051"
           req.instrução: "Em Fase: F7 - Código: A-01 - Objeto: Parede de vedação - Tratar: IDS_F7 - Detalhe: Atributo exigido (presença)."
 
     - Indivíduo:
-        nome: RQ_PAR_048
+        nome: RQ_PAR_052
         classe: BR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Parede"
@@ -10596,12 +10699,12 @@ Ontologia:
           req.cardinalidade: "required"
           req.classificação.sistema: "NBR-15965-3E"
           req.classificação.código: "Regex 3E\.14\.02(\.[0-9]{2})*"
-          ids.id: "BIM_BR - RQ_PAR_048"
-          ids.nome: "BIM_BR - RQ_PAR_048"
+          ids.id: "BIM_BR - RQ_PAR_052"
+          ids.nome: "BIM_BR - RQ_PAR_052"
           req.instrução: "Em Fase: F0 - Código: A-01 - Objeto: Parede de vedação - Tratar: IDS_F0 - Detalhe: Presença de classificação exigida; sistema declarado na ficha e fases do Apêndice C (RQ-6.12); código da tabela de correspondência, admitido o nível superior quando o sistema não detalhar (RQ-6.13), conferidos pela parte requerente ou por IDS próprio do órgão."
 
     - Indivíduo:
-        nome: RQ_PAR_049
+        nome: RQ_PAR_053
         classe: BR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Parede"
@@ -10618,12 +10721,12 @@ Ontologia:
           req.cardinalidade: "required"
           req.classificação.sistema: "NBR-15965-3E"
           req.classificação.código: "Regex 3E\.14\.02(\.[0-9]{2})*"
-          ids.id: "BIM_BR - RQ_PAR_049"
-          ids.nome: "BIM_BR - RQ_PAR_049"
+          ids.id: "BIM_BR - RQ_PAR_053"
+          ids.nome: "BIM_BR - RQ_PAR_053"
           req.instrução: "Em Fase: F3 - Código: A-01 - Objeto: Parede de vedação - Tratar: IDS_F3 - Detalhe: Presença de classificação exigida; sistema declarado na ficha e fases do Apêndice C (RQ-6.12); código da tabela de correspondência, admitido o nível superior quando o sistema não detalhar (RQ-6.13), conferidos pela parte requerente ou por IDS próprio do órgão."
 
     - Indivíduo:
-        nome: RQ_PAR_050
+        nome: RQ_PAR_054
         classe: BR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Parede"
@@ -10640,12 +10743,12 @@ Ontologia:
           req.cardinalidade: "required"
           req.classificação.sistema: "NBR-15965-3E"
           req.classificação.código: "Regex 3E\.14\.02(\.[0-9]{2})*"
-          ids.id: "BIM_BR - RQ_PAR_050"
-          ids.nome: "BIM_BR - RQ_PAR_050"
+          ids.id: "BIM_BR - RQ_PAR_054"
+          ids.nome: "BIM_BR - RQ_PAR_054"
           req.instrução: "Em Fase: F4 - Código: A-01 - Objeto: Parede de vedação - Tratar: IDS_F4 - Detalhe: Presença de classificação exigida; sistema declarado na ficha e fases do Apêndice C (RQ-6.12); código da tabela de correspondência, admitido o nível superior quando o sistema não detalhar (RQ-6.13), conferidos pela parte requerente ou por IDS próprio do órgão."
 
     - Indivíduo:
-        nome: RQ_PAR_051
+        nome: RQ_PAR_055
         classe: BR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Parede"
@@ -10662,12 +10765,12 @@ Ontologia:
           req.cardinalidade: "required"
           req.classificação.sistema: "NBR-15965-3E"
           req.classificação.código: "Regex 3E\.14\.02(\.[0-9]{2})*"
-          ids.id: "BIM_BR - RQ_PAR_051"
-          ids.nome: "BIM_BR - RQ_PAR_051"
+          ids.id: "BIM_BR - RQ_PAR_055"
+          ids.nome: "BIM_BR - RQ_PAR_055"
           req.instrução: "Em Fase: F5 - Código: A-01 - Objeto: Parede de vedação - Tratar: IDS_F5 - Detalhe: Presença de classificação exigida; sistema declarado na ficha e fases do Apêndice C (RQ-6.12); código da tabela de correspondência, admitido o nível superior quando o sistema não detalhar (RQ-6.13), conferidos pela parte requerente ou por IDS próprio do órgão."
 
     - Indivíduo:
-        nome: RQ_PAR_052
+        nome: RQ_PAR_056
         classe: BR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Parede"
@@ -10684,12 +10787,12 @@ Ontologia:
           req.cardinalidade: "required"
           req.classificação.sistema: "NBR-15965-3E"
           req.classificação.código: "Regex 3E\.14\.02(\.[0-9]{2})*"
-          ids.id: "BIM_BR - RQ_PAR_052"
-          ids.nome: "BIM_BR - RQ_PAR_052"
+          ids.id: "BIM_BR - RQ_PAR_056"
+          ids.nome: "BIM_BR - RQ_PAR_056"
           req.instrução: "Em Fase: F6 - Código: A-01 - Objeto: Parede de vedação - Tratar: IDS_F6 - Detalhe: Presença de classificação exigida; sistema declarado na ficha e fases do Apêndice C (RQ-6.12); código da tabela de correspondência, admitido o nível superior quando o sistema não detalhar (RQ-6.13), conferidos pela parte requerente ou por IDS próprio do órgão."
 
     - Indivíduo:
-        nome: RQ_PAR_053
+        nome: RQ_PAR_057
         classe: BR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Parede"
@@ -10706,12 +10809,12 @@ Ontologia:
           req.cardinalidade: "required"
           req.classificação.sistema: "NBR-15965-3E"
           req.classificação.código: "Regex 3E\.14\.02(\.[0-9]{2})*"
-          ids.id: "BIM_BR - RQ_PAR_053"
-          ids.nome: "BIM_BR - RQ_PAR_053"
+          ids.id: "BIM_BR - RQ_PAR_057"
+          ids.nome: "BIM_BR - RQ_PAR_057"
           req.instrução: "Em Fase: F7 - Código: A-01 - Objeto: Parede de vedação - Tratar: IDS_F7 - Detalhe: Presença de classificação exigida; sistema declarado na ficha e fases do Apêndice C (RQ-6.12); código da tabela de correspondência, admitido o nível superior quando o sistema não detalhar (RQ-6.13), conferidos pela parte requerente ou por IDS próprio do órgão."
 
     - Indivíduo:
-        nome: RQ_PAR_054
+        nome: RQ_PAR_058
         classe: BR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Parede"
@@ -10728,12 +10831,12 @@ Ontologia:
           req.cardinalidade: "required"
           req.classificação.sistema: "NBR-15965-3E"
           req.classificação.código: "Regex 3E\.14\.02(\.[0-9]{2})*"
-          ids.id: "BIM_BR - RQ_PAR_054"
-          ids.nome: "BIM_BR - RQ_PAR_054"
+          ids.id: "BIM_BR - RQ_PAR_058"
+          ids.nome: "BIM_BR - RQ_PAR_058"
           req.instrução: "Em Fase: F0 - Código: A-01 - Objeto: Parede de vedação - Tratar: IDS_F0 - Detalhe: partOf IfcBuildingStorey."
 
     - Indivíduo:
-        nome: RQ_PAR_055
+        nome: RQ_PAR_059
         classe: BR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Parede"
@@ -10750,12 +10853,12 @@ Ontologia:
           req.cardinalidade: "required"
           req.classificação.sistema: "NBR-15965-3E"
           req.classificação.código: "Regex 3E\.14\.02(\.[0-9]{2})*"
-          ids.id: "BIM_BR - RQ_PAR_055"
-          ids.nome: "BIM_BR - RQ_PAR_055"
+          ids.id: "BIM_BR - RQ_PAR_059"
+          ids.nome: "BIM_BR - RQ_PAR_059"
           req.instrução: "Em Fase: F2 - Código: A-01 - Objeto: Parede de vedação - Tratar: IDS_F2 - Detalhe: partOf IfcBuildingStorey."
 
     - Indivíduo:
-        nome: RQ_PAR_056
+        nome: RQ_PAR_060
         classe: BR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Parede"
@@ -10772,12 +10875,12 @@ Ontologia:
           req.cardinalidade: "required"
           req.classificação.sistema: "NBR-15965-3E"
           req.classificação.código: "Regex 3E\.14\.02(\.[0-9]{2})*"
-          ids.id: "BIM_BR - RQ_PAR_056"
-          ids.nome: "BIM_BR - RQ_PAR_056"
+          ids.id: "BIM_BR - RQ_PAR_060"
+          ids.nome: "BIM_BR - RQ_PAR_060"
           req.instrução: "Em Fase: F3 - Código: A-01 - Objeto: Parede de vedação - Tratar: IDS_F3 - Detalhe: partOf IfcBuildingStorey."
 
     - Indivíduo:
-        nome: RQ_PAR_057
+        nome: RQ_PAR_061
         classe: BR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Parede"
@@ -10794,12 +10897,12 @@ Ontologia:
           req.cardinalidade: "required"
           req.classificação.sistema: "NBR-15965-3E"
           req.classificação.código: "Regex 3E\.14\.02(\.[0-9]{2})*"
-          ids.id: "BIM_BR - RQ_PAR_057"
-          ids.nome: "BIM_BR - RQ_PAR_057"
+          ids.id: "BIM_BR - RQ_PAR_061"
+          ids.nome: "BIM_BR - RQ_PAR_061"
           req.instrução: "Em Fase: F4 - Código: A-01 - Objeto: Parede de vedação - Tratar: IDS_F4 - Detalhe: partOf IfcBuildingStorey."
 
     - Indivíduo:
-        nome: RQ_PAR_058
+        nome: RQ_PAR_062
         classe: BR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Parede"
@@ -10816,12 +10919,12 @@ Ontologia:
           req.cardinalidade: "required"
           req.classificação.sistema: "NBR-15965-3E"
           req.classificação.código: "Regex 3E\.14\.02(\.[0-9]{2})*"
-          ids.id: "BIM_BR - RQ_PAR_058"
-          ids.nome: "BIM_BR - RQ_PAR_058"
+          ids.id: "BIM_BR - RQ_PAR_062"
+          ids.nome: "BIM_BR - RQ_PAR_062"
           req.instrução: "Em Fase: F5 - Código: A-01 - Objeto: Parede de vedação - Tratar: IDS_F5 - Detalhe: partOf IfcBuildingStorey."
 
     - Indivíduo:
-        nome: RQ_PAR_059
+        nome: RQ_PAR_063
         classe: BR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Parede"
@@ -10838,12 +10941,12 @@ Ontologia:
           req.cardinalidade: "required"
           req.classificação.sistema: "NBR-15965-3E"
           req.classificação.código: "Regex 3E\.14\.02(\.[0-9]{2})*"
-          ids.id: "BIM_BR - RQ_PAR_059"
-          ids.nome: "BIM_BR - RQ_PAR_059"
+          ids.id: "BIM_BR - RQ_PAR_063"
+          ids.nome: "BIM_BR - RQ_PAR_063"
           req.instrução: "Em Fase: F6 - Código: A-01 - Objeto: Parede de vedação - Tratar: IDS_F6 - Detalhe: partOf IfcBuildingStorey."
 
     - Indivíduo:
-        nome: RQ_PAR_060
+        nome: RQ_PAR_064
         classe: BR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Parede"
@@ -10860,12 +10963,12 @@ Ontologia:
           req.cardinalidade: "required"
           req.classificação.sistema: "NBR-15965-3E"
           req.classificação.código: "Regex 3E\.14\.02(\.[0-9]{2})*"
-          ids.id: "BIM_BR - RQ_PAR_060"
-          ids.nome: "BIM_BR - RQ_PAR_060"
+          ids.id: "BIM_BR - RQ_PAR_064"
+          ids.nome: "BIM_BR - RQ_PAR_064"
           req.instrução: "Em Fase: F7 - Código: A-01 - Objeto: Parede de vedação - Tratar: IDS_F7 - Detalhe: partOf IfcBuildingStorey."
 
     - Indivíduo:
-        nome: RQ_PAR_061
+        nome: RQ_PAR_065
         classe: BR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Parede"
@@ -10882,12 +10985,12 @@ Ontologia:
           req.cardinalidade: "required"
           req.classificação.sistema: "NBR-15965-3E"
           req.classificação.código: "Regex 3E\.14\.02(\.[0-9]{2})*"
-          ids.id: "BIM_BR - RQ_PAR_061"
-          ids.nome: "BIM_BR - RQ_PAR_061"
+          ids.id: "BIM_BR - RQ_PAR_065"
+          ids.nome: "BIM_BR - RQ_PAR_065"
           req.instrução: "Em Fase: F0 - Código: A-01 - Objeto: Parede de vedação - Tratar: Verificação_G - Detalhe: Informação geométrica — verificação de coordenação/inspeção, não IDS."
 
     - Indivíduo:
-        nome: RQ_PAR_062
+        nome: RQ_PAR_066
         classe: BR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Parede"
@@ -10904,12 +11007,12 @@ Ontologia:
           req.cardinalidade: "required"
           req.classificação.sistema: "NBR-15965-3E"
           req.classificação.código: "Regex 3E\.14\.02(\.[0-9]{2})*"
-          ids.id: "BIM_BR - RQ_PAR_062"
-          ids.nome: "BIM_BR - RQ_PAR_062"
+          ids.id: "BIM_BR - RQ_PAR_066"
+          ids.nome: "BIM_BR - RQ_PAR_066"
           req.instrução: "Em Fase: F2 - Código: A-01 - Objeto: Parede de vedação - Tratar: Verificação_G - Detalhe: Informação geométrica — verificação de coordenação/inspeção, não IDS."
 
     - Indivíduo:
-        nome: RQ_PAR_063
+        nome: RQ_PAR_067
         classe: BR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Parede"
@@ -10926,12 +11029,12 @@ Ontologia:
           req.cardinalidade: "required"
           req.classificação.sistema: "NBR-15965-3E"
           req.classificação.código: "Regex 3E\.14\.02(\.[0-9]{2})*"
-          ids.id: "BIM_BR - RQ_PAR_063"
-          ids.nome: "BIM_BR - RQ_PAR_063"
+          ids.id: "BIM_BR - RQ_PAR_067"
+          ids.nome: "BIM_BR - RQ_PAR_067"
           req.instrução: "Em Fase: F3 - Código: A-01 - Objeto: Parede de vedação - Tratar: Verificação_G - Detalhe: Informação geométrica — verificação de coordenação/inspeção, não IDS."
 
     - Indivíduo:
-        nome: RQ_PAR_064
+        nome: RQ_PAR_068
         classe: BR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Parede"
@@ -10948,12 +11051,12 @@ Ontologia:
           req.cardinalidade: "required"
           req.classificação.sistema: "NBR-15965-3E"
           req.classificação.código: "Regex 3E\.14\.02(\.[0-9]{2})*"
-          ids.id: "BIM_BR - RQ_PAR_064"
-          ids.nome: "BIM_BR - RQ_PAR_064"
+          ids.id: "BIM_BR - RQ_PAR_068"
+          ids.nome: "BIM_BR - RQ_PAR_068"
           req.instrução: "Em Fase: F4 - Código: A-01 - Objeto: Parede de vedação - Tratar: Verificação_G - Detalhe: Informação geométrica — verificação de coordenação/inspeção, não IDS."
 
     - Indivíduo:
-        nome: RQ_PAR_065
+        nome: RQ_PAR_069
         classe: BR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Parede"
@@ -10970,12 +11073,12 @@ Ontologia:
           req.cardinalidade: "required"
           req.classificação.sistema: "NBR-15965-3E"
           req.classificação.código: "Regex 3E\.14\.02(\.[0-9]{2})*"
-          ids.id: "BIM_BR - RQ_PAR_065"
-          ids.nome: "BIM_BR - RQ_PAR_065"
+          ids.id: "BIM_BR - RQ_PAR_069"
+          ids.nome: "BIM_BR - RQ_PAR_069"
           req.instrução: "Em Fase: F5 - Código: A-01 - Objeto: Parede de vedação - Tratar: Verificação_G - Detalhe: Informação geométrica — verificação de coordenação/inspeção, não IDS."
 
     - Indivíduo:
-        nome: RQ_PAR_066
+        nome: RQ_PAR_070
         classe: BR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Parede"
@@ -10992,12 +11095,12 @@ Ontologia:
           req.cardinalidade: "required"
           req.classificação.sistema: "NBR-15965-3E"
           req.classificação.código: "Regex 3E\.14\.02(\.[0-9]{2})*"
-          ids.id: "BIM_BR - RQ_PAR_066"
-          ids.nome: "BIM_BR - RQ_PAR_066"
+          ids.id: "BIM_BR - RQ_PAR_070"
+          ids.nome: "BIM_BR - RQ_PAR_070"
           req.instrução: "Em Fase: F6 - Código: A-01 - Objeto: Parede de vedação - Tratar: Verificação_G - Detalhe: Informação geométrica — verificação de coordenação/inspeção, não IDS."
 
     - Indivíduo:
-        nome: RQ_PAR_067
+        nome: RQ_PAR_071
         classe: BR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Parede"
@@ -11014,12 +11117,12 @@ Ontologia:
           req.cardinalidade: "required"
           req.classificação.sistema: "NBR-15965-3E"
           req.classificação.código: "Regex 3E\.14\.02(\.[0-9]{2})*"
-          ids.id: "BIM_BR - RQ_PAR_067"
-          ids.nome: "BIM_BR - RQ_PAR_067"
+          ids.id: "BIM_BR - RQ_PAR_071"
+          ids.nome: "BIM_BR - RQ_PAR_071"
           req.instrução: "Em Fase: F7 - Código: A-01 - Objeto: Parede de vedação - Tratar: Verificação_G - Detalhe: Informação geométrica — verificação de coordenação/inspeção, não IDS."
 
     - Indivíduo:
-        nome: RQ_PAR_068
+        nome: RQ_PAR_072
         classe: BR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Parede"
@@ -11036,12 +11139,12 @@ Ontologia:
           req.cardinalidade: "required"
           req.classificação.sistema: "NBR-15965-3E"
           req.classificação.código: "Regex 3E\.14\.02(\.[0-9]{2})*"
-          ids.id: "BIM_BR - RQ_PAR_068"
-          ids.nome: "BIM_BR - RQ_PAR_068"
+          ids.id: "BIM_BR - RQ_PAR_072"
+          ids.nome: "BIM_BR - RQ_PAR_072"
           req.instrução: "Em Fase: F3 - Código: A-01 - Objeto: Parede de vedação - Tratar: IDS_F3 - Detalhe: Presença de material; composição verificada na Verificação_T."
 
     - Indivíduo:
-        nome: RQ_PAR_069
+        nome: RQ_PAR_073
         classe: BR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Parede"
@@ -11058,12 +11161,12 @@ Ontologia:
           req.cardinalidade: "required"
           req.classificação.sistema: "NBR-15965-3E"
           req.classificação.código: "Regex 3E\.14\.02(\.[0-9]{2})*"
-          ids.id: "BIM_BR - RQ_PAR_069"
-          ids.nome: "BIM_BR - RQ_PAR_069"
+          ids.id: "BIM_BR - RQ_PAR_073"
+          ids.nome: "BIM_BR - RQ_PAR_073"
           req.instrução: "Em Fase: F4 - Código: A-01 - Objeto: Parede de vedação - Tratar: IDS_F4 - Detalhe: Presença de material; composição verificada na Verificação_T."
 
     - Indivíduo:
-        nome: RQ_PAR_070
+        nome: RQ_PAR_074
         classe: BR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Parede"
@@ -11080,12 +11183,12 @@ Ontologia:
           req.cardinalidade: "required"
           req.classificação.sistema: "NBR-15965-3E"
           req.classificação.código: "Regex 3E\.14\.02(\.[0-9]{2})*"
-          ids.id: "BIM_BR - RQ_PAR_070"
-          ids.nome: "BIM_BR - RQ_PAR_070"
+          ids.id: "BIM_BR - RQ_PAR_074"
+          ids.nome: "BIM_BR - RQ_PAR_074"
           req.instrução: "Em Fase: F5 - Código: A-01 - Objeto: Parede de vedação - Tratar: IDS_F5 - Detalhe: Presença de material; composição verificada na Verificação_T."
 
     - Indivíduo:
-        nome: RQ_PAR_071
+        nome: RQ_PAR_075
         classe: BR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Parede"
@@ -11102,8 +11205,8 @@ Ontologia:
           req.cardinalidade: "required"
           req.classificação.sistema: "NBR-15965-3E"
           req.classificação.código: "Regex 3E\.14\.02(\.[0-9]{2})*"
-          ids.id: "BIM_BR - RQ_PAR_071"
-          ids.nome: "BIM_BR - RQ_PAR_071"
+          ids.id: "BIM_BR - RQ_PAR_075"
+          ids.nome: "BIM_BR - RQ_PAR_075"
           req.instrução: "Em Fase: F6 - Código: A-01 - Objeto: Parede de vedação - Tratar: IDS_F6 - Detalhe: Presença de material; composição verificada na Verificação_T."
 
 ---
