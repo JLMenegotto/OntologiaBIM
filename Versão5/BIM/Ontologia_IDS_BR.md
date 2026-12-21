@@ -2,13 +2,13 @@
 type: IDS_BR
 título: Arquivo de consulta do tema IDS_BR
 autor: Prof. José Luis Menegotto (UFRJ/POLI/DEG)
-data: 21/12/2026 12:17:32
+data: 21/12/2026 12:50:12
 ---
 ```yaml
 
 Ontologia:
   Informação:
-          DataHora: "21/12/2026 12:16:34"
+          DataHora: "21/12/2026 12:49:15"
           Projeto-Cidade: "Rio de Janeiro"
           Projeto-Endereço: "Athos da Silveira Ramos 149"
           Projeto-Prédio: "Centro de Tecnologia"
@@ -9505,7 +9505,7 @@ Ontologia:
           ids.descrição: "Em Fase: F4 - Código: A-01 - Objeto: Parede de vedação - Tratar: IDS_F4 - Detalhe: Propriedade Pset_WallCommon.IsExternal (IFCBOOLEAN)."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCWALL"
-          ids.entidade.tipo: "[ STANDARD : PARTITIONING ]"
+          ids.entidade.tipo: "null"
           req,parte.de: "IFCRELCONTAINEDINSPATIALSTRUCTURE"
           req.relativo.de: "IFCBUILDINGSTOREY"
           ids.cardinalidade.min: "1"
@@ -9531,7 +9531,6 @@ Ontologia:
           ids.descrição: "Em Fase: F5 - Código: A-01 - Objeto: Parede de vedação - Tratar: IDS_F5 - Detalhe: Propriedade Pset_WallCommon.IsExternal (IFCBOOLEAN)."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCWALL"
-          ids.entidade.tipo: "[ STANDARD : PARTITIONING ]"
           req,parte.de: "IFCRELCONTAINEDINSPATIALSTRUCTURE"
           req.relativo.de: "IFCBUILDINGSTOREY"
           ids.cardinalidade.min: "1"
