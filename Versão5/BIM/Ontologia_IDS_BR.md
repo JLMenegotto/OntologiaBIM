@@ -2,13 +2,13 @@
 type: IDS_BR
 título: Arquivo de consulta do tema IDS_BR
 autor: Prof. José Luis Menegotto (UFRJ/POLI/DEG)
-data: 21/12/2026 10:36:55
+data: 21/12/2026 10:48:19
 ---
 ```yaml
 
 Ontologia:
   Informação:
-          DataHora: "21/12/2026 10:35:53"
+          DataHora: "21/12/2026 10:47:16"
           Projeto-Cidade: "Rio de Janeiro"
           Projeto-Endereço: "Athos da Silveira Ramos 149"
           Projeto-Prédio: "Centro de Tecnologia"
@@ -9150,13 +9150,32 @@ Ontologia:
           req.propriedade.valor: "Regex [A-Z]{3}-[A-Z]{2}-[0-9]{8}"
 
     - Indivíduo:
+        nome: RQ_PAV_001
+        classe: BR.A.Edificação.Pavimento
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Pavimento"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F0 - Código: C-04 - Objeto: Pavimento - Cota real."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCBUILDINGSTOREY"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "Elevation"
+          req.atributo.valor: "presente"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - RQ_PAV_001"
+          ids.nome: "BIM_BR - RQ_PAV_001"
+          req.instrução: "Em Fase: F0 - Código: C-04 - Objeto: Pavimento - Cota real."
+
+    - Indivíduo:
         nome: RQ_PAV_002
         classe: BR.A.Edificação.Pavimento
         Fatos:
           é.pertencente.a: "BR_Req_de_Pavimento"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F0 - Código: C-04 - Objeto: Pavimento cota real."
+          ids.descrição: "Em Fase: F1 - Código: C-04 - Objeto: Pavimento - Cota real."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCBUILDINGSTOREY"
           ids.cardinalidade.min: "1"
@@ -9166,7 +9185,26 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_PAV_002"
           ids.nome: "BIM_BR - RQ_PAV_002"
-          req.instrução: "Em Fase: F0 - Código: C-04 - Objeto: Pavimento cota real."
+          req.instrução: "Em Fase: F1 - Código: C-04 - Objeto: Pavimento - Cota real."
+
+    - Indivíduo:
+        nome: RQ_PAV_003
+        classe: BR.A.Edificação.Pavimento
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Pavimento"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F2 - Código: C-04 - Objeto: Pavimento - Cota real."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCBUILDINGSTOREY"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "Elevation"
+          req.atributo.valor: "presente"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - RQ_PAV_003"
+          ids.nome: "BIM_BR - RQ_PAV_003"
+          req.instrução: "Em Fase: F2 - Código: C-04 - Objeto: Pavimento - Cota real."
 
     - Indivíduo:
         nome: RQ_PAV_004
@@ -9175,7 +9213,7 @@ Ontologia:
           é.pertencente.a: "BR_Req_de_Pavimento"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F1 - Código: C-04 - Objeto: Pavimento cota real."
+          ids.descrição: "Em Fase: F3 - Código: C-04 - Objeto: Pavimento - Cota real."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCBUILDINGSTOREY"
           ids.cardinalidade.min: "1"
@@ -9185,7 +9223,26 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_PAV_004"
           ids.nome: "BIM_BR - RQ_PAV_004"
-          req.instrução: "Em Fase: F1 - Código: C-04 - Objeto: Pavimento cota real."
+          req.instrução: "Em Fase: F3 - Código: C-04 - Objeto: Pavimento - Cota real."
+
+    - Indivíduo:
+        nome: RQ_PAV_005
+        classe: BR.A.Edificação.Pavimento
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Pavimento"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F4 - Código: C-04 - Objeto: Pavimento - Cota real."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCBUILDINGSTOREY"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "Elevation"
+          req.atributo.valor: "presente"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - RQ_PAV_005"
+          ids.nome: "BIM_BR - RQ_PAV_005"
+          req.instrução: "Em Fase: F4 - Código: C-04 - Objeto: Pavimento - Cota real."
 
     - Indivíduo:
         nome: RQ_PAV_006
@@ -9194,7 +9251,7 @@ Ontologia:
           é.pertencente.a: "BR_Req_de_Pavimento"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F2 - Código: C-04 - Objeto: Pavimento cota real."
+          ids.descrição: "Em Fase: F5 - Código: C-04 - Objeto: Pavimento - Cota real."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCBUILDINGSTOREY"
           ids.cardinalidade.min: "1"
@@ -9204,7 +9261,26 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_PAV_006"
           ids.nome: "BIM_BR - RQ_PAV_006"
-          req.instrução: "Em Fase: F2 - Código: C-04 - Objeto: Pavimento cota real."
+          req.instrução: "Em Fase: F5 - Código: C-04 - Objeto: Pavimento - Cota real."
+
+    - Indivíduo:
+        nome: RQ_PAV_007
+        classe: BR.A.Edificação.Pavimento
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Pavimento"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F6 - Código: C-04 - Objeto: Pavimento - Cota real."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCBUILDINGSTOREY"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "Elevation"
+          req.atributo.valor: "presente"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - RQ_PAV_007"
+          ids.nome: "BIM_BR - RQ_PAV_007"
+          req.instrução: "Em Fase: F6 - Código: C-04 - Objeto: Pavimento - Cota real."
 
     - Indivíduo:
         nome: RQ_PAV_008
@@ -9213,7 +9289,7 @@ Ontologia:
           é.pertencente.a: "BR_Req_de_Pavimento"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F3 - Código: C-04 - Objeto: Pavimento cota real."
+          ids.descrição: "Em Fase: F7 - Código: C-04 - Objeto: Pavimento - Cota real."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCBUILDINGSTOREY"
           ids.cardinalidade.min: "1"
@@ -9223,159 +9299,7 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_PAV_008"
           ids.nome: "BIM_BR - RQ_PAV_008"
-          req.instrução: "Em Fase: F3 - Código: C-04 - Objeto: Pavimento cota real."
-
-    - Indivíduo:
-        nome: RQ_PAV_010
-        classe: BR.A.Edificação.Pavimento
-        Fatos:
-          é.pertencente.a: "BR_Req_de_Pavimento"
-          ids.seção.especificação: "especificação"
-          método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F4 - Código: C-04 - Objeto: Pavimento cota real."
-          ids.versão: "IFC4X3_ADD2"
-          ids.entidade.classe: "IFCBUILDINGSTOREY"
-          ids.cardinalidade.min: "1"
-          ids.cardinalidade.max: "unbounded"
-          req.atributo.nome: "Elevation"
-          req.atributo.valor: "presente"
-          req.cardinalidade: "required"
-          ids.id: "BIM_BR - RQ_PAV_010"
-          ids.nome: "BIM_BR - RQ_PAV_010"
-          req.instrução: "Em Fase: F4 - Código: C-04 - Objeto: Pavimento cota real."
-
-    - Indivíduo:
-        nome: RQ_PAV_012
-        classe: BR.A.Edificação.Pavimento
-        Fatos:
-          é.pertencente.a: "BR_Req_de_Pavimento"
-          ids.seção.especificação: "especificação"
-          método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F5 - Código: C-04 - Objeto: Pavimento cota real."
-          ids.versão: "IFC4X3_ADD2"
-          ids.entidade.classe: "IFCBUILDINGSTOREY"
-          ids.cardinalidade.min: "1"
-          ids.cardinalidade.max: "unbounded"
-          req.atributo.nome: "Elevation"
-          req.atributo.valor: "presente"
-          req.cardinalidade: "required"
-          ids.id: "BIM_BR - RQ_PAV_012"
-          ids.nome: "BIM_BR - RQ_PAV_012"
-          req.instrução: "Em Fase: F5 - Código: C-04 - Objeto: Pavimento cota real."
-
-    - Indivíduo:
-        nome: RQ_PAV_014
-        classe: BR.A.Edificação.Pavimento
-        Fatos:
-          é.pertencente.a: "BR_Req_de_Pavimento"
-          ids.seção.especificação: "especificação"
-          método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F6 - Código: C-04 - Objeto: Pavimento cota real."
-          ids.versão: "IFC4X3_ADD2"
-          ids.entidade.classe: "IFCBUILDINGSTOREY"
-          ids.cardinalidade.min: "1"
-          ids.cardinalidade.max: "unbounded"
-          req.atributo.nome: "Elevation"
-          req.atributo.valor: "presente"
-          req.cardinalidade: "required"
-          ids.id: "BIM_BR - RQ_PAV_014"
-          ids.nome: "BIM_BR - RQ_PAV_014"
-          req.instrução: "Em Fase: F6 - Código: C-04 - Objeto: Pavimento cota real."
-
-    - Indivíduo:
-        nome: RQ_PAV_016
-        classe: BR.A.Edificação.Pavimento
-        Fatos:
-          é.pertencente.a: "BR_Req_de_Pavimento"
-          ids.seção.especificação: "especificação"
-          método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F7 - Código: C-04 - Objeto: Pavimento cota real."
-          ids.versão: "IFC4X3_ADD2"
-          ids.entidade.classe: "IFCBUILDINGSTOREY"
-          ids.cardinalidade.min: "1"
-          ids.cardinalidade.max: "unbounded"
-          req.atributo.nome: "Elevation"
-          req.atributo.valor: "presente"
-          req.cardinalidade: "required"
-          ids.id: "BIM_BR - RQ_PAV_016"
-          ids.nome: "BIM_BR - RQ_PAV_016"
-          req.instrução: "Em Fase: F7 - Código: C-04 - Objeto: Pavimento cota real."
-
-    - Indivíduo:
-        nome: RQ_PAV_001
-        classe: BR.A.Edificação.Pavimento
-        Fatos:
-          é.pertencente.a: "BR_Req_de_Pavimento"
-          ids.seção.especificação: "especificação"
-          método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F0 - Código: C-04 - Objeto: Pavimento nome definido na ficha."
-          ids.versão: "IFC4X3_ADD2"
-          ids.entidade.classe: "IFCBUILDINGSTOREY"
-          ids.cardinalidade.min: "1"
-          ids.cardinalidade.max: "unbounded"
-          req.atributo.nome: "Name"
-          req.atributo.valor: "Regex Pavto_[A-Za-zÀ-ÖØ-öø-ÿ0-9_-]+( [A-Za-zÀ-ÖØ-öø-ÿ0-9_-]+)*"
-          req.cardinalidade: "required"
-          ids.id: "BIM_BR - RQ_PAV_001"
-          ids.nome: "BIM_BR - RQ_PAV_001"
-          req.instrução: "Em Fase: F0 - Código: C-04 - Objeto: Pavimento nome definido na ficha."
-
-    - Indivíduo:
-        nome: RQ_PAV_003
-        classe: BR.A.Edificação.Pavimento
-        Fatos:
-          é.pertencente.a: "BR_Req_de_Pavimento"
-          ids.seção.especificação: "especificação"
-          método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F1 - Código: C-04 - Objeto: Pavimento nome definido na ficha."
-          ids.versão: "IFC4X3_ADD2"
-          ids.entidade.classe: "IFCBUILDINGSTOREY"
-          ids.cardinalidade.min: "1"
-          ids.cardinalidade.max: "unbounded"
-          req.atributo.nome: "Name"
-          req.atributo.valor: "Regex Pavto_[A-Za-zÀ-ÖØ-öø-ÿ0-9_-]+( [A-Za-zÀ-ÖØ-öø-ÿ0-9_-]+)*"
-          req.cardinalidade: "required"
-          ids.id: "BIM_BR - RQ_PAV_003"
-          ids.nome: "BIM_BR - RQ_PAV_003"
-          req.instrução: "Em Fase: F1 - Código: C-04 - Objeto: Pavimento nome definido na ficha."
-
-    - Indivíduo:
-        nome: RQ_PAV_005
-        classe: BR.A.Edificação.Pavimento
-        Fatos:
-          é.pertencente.a: "BR_Req_de_Pavimento"
-          ids.seção.especificação: "especificação"
-          método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F2 - Código: C-04 - Objeto: Pavimento nome definido na ficha."
-          ids.versão: "IFC4X3_ADD2"
-          ids.entidade.classe: "IFCBUILDINGSTOREY"
-          ids.cardinalidade.min: "1"
-          ids.cardinalidade.max: "unbounded"
-          req.atributo.nome: "Name"
-          req.atributo.valor: "Regex Pavto_[A-Za-zÀ-ÖØ-öø-ÿ0-9_-]+( [A-Za-zÀ-ÖØ-öø-ÿ0-9_-]+)*"
-          req.cardinalidade: "required"
-          ids.id: "BIM_BR - RQ_PAV_005"
-          ids.nome: "BIM_BR - RQ_PAV_005"
-          req.instrução: "Em Fase: F2 - Código: C-04 - Objeto: Pavimento nome definido na ficha."
-
-    - Indivíduo:
-        nome: RQ_PAV_007
-        classe: BR.A.Edificação.Pavimento
-        Fatos:
-          é.pertencente.a: "BR_Req_de_Pavimento"
-          ids.seção.especificação: "especificação"
-          método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F3 - Código: C-04 - Objeto: Pavimento nome definido na ficha."
-          ids.versão: "IFC4X3_ADD2"
-          ids.entidade.classe: "IFCBUILDINGSTOREY"
-          ids.cardinalidade.min: "1"
-          ids.cardinalidade.max: "unbounded"
-          req.atributo.nome: "Name"
-          req.atributo.valor: "Regex Pavto_[A-Za-zÀ-ÖØ-öø-ÿ0-9_-]+( [A-Za-zÀ-ÖØ-öø-ÿ0-9_-]+)*"
-          req.cardinalidade: "required"
-          ids.id: "BIM_BR - RQ_PAV_007"
-          ids.nome: "BIM_BR - RQ_PAV_007"
-          req.instrução: "Em Fase: F3 - Código: C-04 - Objeto: Pavimento nome definido na ficha."
+          req.instrução: "Em Fase: F7 - Código: C-04 - Objeto: Pavimento - Cota real."
 
     - Indivíduo:
         nome: RQ_PAV_009
@@ -9384,17 +9308,36 @@ Ontologia:
           é.pertencente.a: "BR_Req_de_Pavimento"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F4 - Código: C-04 - Objeto: Pavimento nome definido na ficha."
+          ids.descrição: "Em Fase: F0 - Código: C-04 - Objeto: Pavimento - Nome definido com controle de Regex."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCBUILDINGSTOREY"
           ids.cardinalidade.min: "1"
           ids.cardinalidade.max: "unbounded"
           req.atributo.nome: "Name"
-          req.atributo.valor: "Regex Pavto_[A-Za-zÀ-ÖØ-öø-ÿ0-9_-]+( [A-Za-zÀ-ÖØ-öø-ÿ0-9_-]+)*"
+          req.atributo.valor: "Regex (Subsolo|Tipo|Técnico|Térreo|Cobertura|Pavto [0-9]+|Andar [0-9]+|[0-9]+[°º] [Pp]avto)"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_PAV_009"
           ids.nome: "BIM_BR - RQ_PAV_009"
-          req.instrução: "Em Fase: F4 - Código: C-04 - Objeto: Pavimento nome definido na ficha."
+          req.instrução: "Em Fase: F0 - Código: C-04 - Objeto: Pavimento - Nome definido com controle de Regex."
+
+    - Indivíduo:
+        nome: RQ_PAV_010
+        classe: BR.A.Edificação.Pavimento
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Pavimento"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F1 - Código: C-04 - Objeto: Pavimento - Nome definido com controle de Regex."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCBUILDINGSTOREY"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "Name"
+          req.atributo.valor: "Regex (Subsolo|Tipo|Técnico|Térreo|Cobertura|Pavto [0-9]+|Andar [0-9]+|[0-9]+[°º] [Pp]avto)"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - RQ_PAV_010"
+          ids.nome: "BIM_BR - RQ_PAV_010"
+          req.instrução: "Em Fase: F1 - Código: C-04 - Objeto: Pavimento - Nome definido com controle de Regex."
 
     - Indivíduo:
         nome: RQ_PAV_011
@@ -9403,17 +9346,36 @@ Ontologia:
           é.pertencente.a: "BR_Req_de_Pavimento"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F5 - Código: C-04 - Objeto: Pavimento nome definido na ficha."
+          ids.descrição: "Em Fase: F2 - Código: C-04 - Objeto: Pavimento - Nome definido com controle de Regex."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCBUILDINGSTOREY"
           ids.cardinalidade.min: "1"
           ids.cardinalidade.max: "unbounded"
           req.atributo.nome: "Name"
-          req.atributo.valor: "Regex Pavto_[A-Za-zÀ-ÖØ-öø-ÿ0-9_-]+( [A-Za-zÀ-ÖØ-öø-ÿ0-9_-]+)*"
+          req.atributo.valor: "Regex (Subsolo|Tipo|Técnico|Térreo|Cobertura|Pavto [0-9]+|Andar [0-9]+|[0-9]+[°º] [Pp]avto)"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_PAV_011"
           ids.nome: "BIM_BR - RQ_PAV_011"
-          req.instrução: "Em Fase: F5 - Código: C-04 - Objeto: Pavimento nome definido na ficha."
+          req.instrução: "Em Fase: F2 - Código: C-04 - Objeto: Pavimento - Nome definido com controle de Regex."
+
+    - Indivíduo:
+        nome: RQ_PAV_012
+        classe: BR.A.Edificação.Pavimento
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Pavimento"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F3 - Código: C-04 - Objeto: Pavimento - Nome definido com controle de Regex."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCBUILDINGSTOREY"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "Name"
+          req.atributo.valor: "Regex (Subsolo|Tipo|Técnico|Térreo|Cobertura|Pavto [0-9]+|Andar [0-9]+|[0-9]+[°º] [Pp]avto)"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - RQ_PAV_012"
+          ids.nome: "BIM_BR - RQ_PAV_012"
+          req.instrução: "Em Fase: F3 - Código: C-04 - Objeto: Pavimento - Nome definido com controle de Regex."
 
     - Indivíduo:
         nome: RQ_PAV_013
@@ -9422,17 +9384,36 @@ Ontologia:
           é.pertencente.a: "BR_Req_de_Pavimento"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F6 - Código: C-04 - Objeto: Pavimento nome definido na ficha."
+          ids.descrição: "Em Fase: F4 - Código: C-04 - Objeto: Pavimento - Nome definido com controle de Regex."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCBUILDINGSTOREY"
           ids.cardinalidade.min: "1"
           ids.cardinalidade.max: "unbounded"
           req.atributo.nome: "Name"
-          req.atributo.valor: "Regex Pavto_[A-Za-zÀ-ÖØ-öø-ÿ0-9_-]+( [A-Za-zÀ-ÖØ-öø-ÿ0-9_-]+)*"
+          req.atributo.valor: "Regex (Subsolo|Tipo|Técnico|Térreo|Cobertura|Pavto [0-9]+|Andar [0-9]+|[0-9]+[°º] [Pp]avto)"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_PAV_013"
           ids.nome: "BIM_BR - RQ_PAV_013"
-          req.instrução: "Em Fase: F6 - Código: C-04 - Objeto: Pavimento nome definido na ficha."
+          req.instrução: "Em Fase: F4 - Código: C-04 - Objeto: Pavimento - Nome definido com controle de Regex."
+
+    - Indivíduo:
+        nome: RQ_PAV_014
+        classe: BR.A.Edificação.Pavimento
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Pavimento"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F5 - Código: C-04 - Objeto: Pavimento - Nome definido com controle de Regex."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCBUILDINGSTOREY"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "Name"
+          req.atributo.valor: "Regex (Subsolo|Tipo|Técnico|Térreo|Cobertura|Pavto [0-9]+|Andar [0-9]+|[0-9]+[°º] [Pp]avto)"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - RQ_PAV_014"
+          ids.nome: "BIM_BR - RQ_PAV_014"
+          req.instrução: "Em Fase: F5 - Código: C-04 - Objeto: Pavimento - Nome definido com controle de Regex."
 
     - Indivíduo:
         nome: RQ_PAV_015
@@ -9441,16 +9422,35 @@ Ontologia:
           é.pertencente.a: "BR_Req_de_Pavimento"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F7 - Código: C-04 - Objeto: Pavimento nome definido na ficha."
+          ids.descrição: "Em Fase: F6 - Código: C-04 - Objeto: Pavimento - Nome definido com controle de Regex."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCBUILDINGSTOREY"
           ids.cardinalidade.min: "1"
           ids.cardinalidade.max: "unbounded"
           req.atributo.nome: "Name"
-          req.atributo.valor: "Regex Pavto_[A-Za-zÀ-ÖØ-öø-ÿ0-9_-]+( [A-Za-zÀ-ÖØ-öø-ÿ0-9_-]+)*"
+          req.atributo.valor: "Regex (Subsolo|Tipo|Técnico|Térreo|Cobertura|Pavto [0-9]+|Andar [0-9]+|[0-9]+[°º] [Pp]avto)"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_PAV_015"
           ids.nome: "BIM_BR - RQ_PAV_015"
-          req.instrução: "Em Fase: F7 - Código: C-04 - Objeto: Pavimento nome definido na ficha."
+          req.instrução: "Em Fase: F6 - Código: C-04 - Objeto: Pavimento - Nome definido com controle de Regex."
+
+    - Indivíduo:
+        nome: RQ_PAV_016
+        classe: BR.A.Edificação.Pavimento
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Pavimento"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F7 - Código: C-04 - Objeto: Pavimento - Nome definido com controle de Regex."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCBUILDINGSTOREY"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "Name"
+          req.atributo.valor: "Regex (Subsolo|Tipo|Técnico|Térreo|Cobertura|Pavto [0-9]+|Andar [0-9]+|[0-9]+[°º] [Pp]avto)"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - RQ_PAV_016"
+          ids.nome: "BIM_BR - RQ_PAV_016"
+          req.instrução: "Em Fase: F7 - Código: C-04 - Objeto: Pavimento - Nome definido com controle de Regex."
 
 ---
