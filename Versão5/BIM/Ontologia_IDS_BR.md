@@ -2,13 +2,13 @@
 type: IDS_BR
 título: Arquivo de consulta do tema IDS_BR
 autor: Prof. José Luis Menegotto (UFRJ/POLI/DEG)
-data: 21/12/2026 8:28:05
+data: 21/12/2026 9:15:49
 ---
 ```yaml
 
 Ontologia:
   Informação:
-          DataHora: "21/12/2026 8:27:11"
+          DataHora: "21/12/2026 9:14:51"
           Projeto-Cidade: "Rio de Janeiro"
           Projeto-Endereço: "Athos da Silveira Ramos 149"
           Projeto-Prédio: "Centro de Tecnologia"
@@ -7986,7 +7986,7 @@ Ontologia:
           req.pset: "Qto_SpaceBaseQuantities"
           req.propriedade.nome: "Height"
           req.dado.tipo: "IFCLENGTHMEASURE"
-          req.propriedade.valor: ">10"
+          req.propriedade.valor: "maior a 0"
 
     - Indivíduo:
         nome: RQ_AMB_002
@@ -8011,7 +8011,7 @@ Ontologia:
           req.pset: "Pset_SpaceCommon"
           req.propriedade.nome: "NetFloorArea"
           req.dado.tipo: "IFCAREAMEASURE"
-          req.propriedade.valor: ">10"
+          req.propriedade.valor: "maior a 0"
 
     - Indivíduo:
         nome: RQ_AMB_003
@@ -8036,7 +8036,7 @@ Ontologia:
           req.pset: "Qto_SpaceBaseQuantities"
           req.propriedade.nome: "Height"
           req.dado.tipo: "IFCLENGTHMEASURE"
-          req.propriedade.valor: ">10"
+          req.propriedade.valor: "maior a 0"
 
     - Indivíduo:
         nome: RQ_AMB_004
@@ -8061,7 +8061,7 @@ Ontologia:
           req.pset: "Pset_SpaceCommon"
           req.propriedade.nome: "NetVolume"
           req.dado.tipo: "IFCVOLUMEMEASURE"
-          req.propriedade.valor: ">10"
+          req.propriedade.valor: "maior a 0"
 
     - Indivíduo:
         nome: RQ_AMB_005
@@ -8086,7 +8086,7 @@ Ontologia:
           req.pset: "Pset_SpaceCommon"
           req.propriedade.nome: "NetFloorArea"
           req.dado.tipo: "IFCAREAMEASURE"
-          req.propriedade.valor: ">10"
+          req.propriedade.valor: "maior a 0"
 
     - Indivíduo:
         nome: RQ_AMB_006
@@ -8111,7 +8111,7 @@ Ontologia:
           req.pset: "Qto_SpaceBaseQuantities"
           req.propriedade.nome: "Height"
           req.dado.tipo: "IFCLENGTHMEASURE"
-          req.propriedade.valor: ">10"
+          req.propriedade.valor: "maior a 0"
 
     - Indivíduo:
         nome: RQ_AMB_007
@@ -8136,7 +8136,7 @@ Ontologia:
           req.pset: "Pset_SpaceCommon"
           req.propriedade.nome: "NetVolume"
           req.dado.tipo: "IFCVOLUMEMEASURE"
-          req.propriedade.valor: ">10"
+          req.propriedade.valor: "maior a 0"
 
     - Indivíduo:
         nome: RQ_AMB_008
@@ -8161,7 +8161,7 @@ Ontologia:
           req.pset: "Pset_SpaceCommon"
           req.propriedade.nome: "NetFloorArea"
           req.dado.tipo: "IFCAREAMEASURE"
-          req.propriedade.valor: ">10"
+          req.propriedade.valor: "maior a 0"
 
     - Indivíduo:
         nome: RQ_AMB_009
@@ -8186,7 +8186,7 @@ Ontologia:
           req.pset: "Qto_SpaceBaseQuantities"
           req.propriedade.nome: "Height"
           req.dado.tipo: "IFCLENGTHMEASURE"
-          req.propriedade.valor: ">10"
+          req.propriedade.valor: "maior a 0"
 
     - Indivíduo:
         nome: RQ_AMB_010
@@ -8211,7 +8211,7 @@ Ontologia:
           req.pset: "Pset_SpaceCommon"
           req.propriedade.nome: "NetVolume"
           req.dado.tipo: "IFCVOLUMEMEASURE"
-          req.propriedade.valor: ">10"
+          req.propriedade.valor: "maior a 0"
 
     - Indivíduo:
         nome: RQ_AMB_011
@@ -8236,7 +8236,7 @@ Ontologia:
           req.pset: "Pset_SpaceCommon"
           req.propriedade.nome: "NetFloorArea"
           req.dado.tipo: "IFCAREAMEASURE"
-          req.propriedade.valor: ">10"
+          req.propriedade.valor: "maior a 0"
 
     - Indivíduo:
         nome: RQ_AMB_012
@@ -8261,7 +8261,7 @@ Ontologia:
           req.pset: "Qto_SpaceBaseQuantities"
           req.propriedade.nome: "Height"
           req.dado.tipo: "IFCLENGTHMEASURE"
-          req.propriedade.valor: ">10"
+          req.propriedade.valor: "maior a 0"
 
     - Indivíduo:
         nome: RQ_AMB_013
@@ -8286,7 +8286,7 @@ Ontologia:
           req.pset: "Pset_SpaceCommon"
           req.propriedade.nome: "NetVolume"
           req.dado.tipo: "IFCVOLUMEMEASURE"
-          req.propriedade.valor: ">10"
+          req.propriedade.valor: "maior a 0"
 
     - Indivíduo:
         nome: RQ_AMB_014
