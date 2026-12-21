@@ -2,13 +2,13 @@
 type: IDS_BR
 título: Arquivo de consulta do tema IDS_BR
 autor: Prof. José Luis Menegotto (UFRJ/POLI/DEG)
-data: 21/12/2026 8:20:46
+data: 21/12/2026 8:28:05
 ---
 ```yaml
 
 Ontologia:
   Informação:
-          DataHora: "21/12/2026 8:19:51"
+          DataHora: "21/12/2026 8:27:11"
           Projeto-Cidade: "Rio de Janeiro"
           Projeto-Endereço: "Athos da Silveira Ramos 149"
           Projeto-Prédio: "Centro de Tecnologia"
@@ -7983,7 +7983,7 @@ Ontologia:
           ids.id: "BIM_BR - RQ_AMB_001"
           ids.nome: "BIM_BR - RQ_AMB_001"
           req.instrução: "Em Fase: F3 - Código: C-05 - Objeto: Ambiente - Auditar valor de Height."
-          req.pset: "Pset_SpaceCommon"
+          req.pset: "Qto_SpaceBaseQuantities"
           req.propriedade.nome: "Height"
           req.dado.tipo: "IFCLENGTHMEASURE"
           req.propriedade.valor: ">10"
@@ -8033,7 +8033,7 @@ Ontologia:
           ids.id: "BIM_BR - RQ_AMB_003"
           ids.nome: "BIM_BR - RQ_AMB_003"
           req.instrução: "Em Fase: F4 - Código: C-05 - Objeto: Ambiente - Auditar valor de Height"
-          req.pset: "Pset_SpaceCommon"
+          req.pset: "Qto_SpaceBaseQuantities"
           req.propriedade.nome: "Height"
           req.dado.tipo: "IFCLENGTHMEASURE"
           req.propriedade.valor: ">10"
@@ -8108,7 +8108,7 @@ Ontologia:
           ids.id: "BIM_BR - RQ_AMB_006"
           ids.nome: "BIM_BR - RQ_AMB_006"
           req.instrução: "Em Fase: F5 - Código: C-05 - Objeto: Ambiente - Auditar valor de Height"
-          req.pset: "Pset_SpaceCommon"
+          req.pset: "Qto_SpaceBaseQuantities"
           req.propriedade.nome: "Height"
           req.dado.tipo: "IFCLENGTHMEASURE"
           req.propriedade.valor: ">10"
@@ -8183,7 +8183,7 @@ Ontologia:
           ids.id: "BIM_BR - RQ_AMB_009"
           ids.nome: "BIM_BR - RQ_AMB_009"
           req.instrução: "Em Fase: F6 - Código: C-05 - Objeto: Ambiente - Auditar valor de Height"
-          req.pset: "Pset_SpaceCommon"
+          req.pset: "Qto_SpaceBaseQuantities"
           req.propriedade.nome: "Height"
           req.dado.tipo: "IFCLENGTHMEASURE"
           req.propriedade.valor: ">10"
@@ -8258,7 +8258,7 @@ Ontologia:
           ids.id: "BIM_BR - RQ_AMB_012"
           ids.nome: "BIM_BR - RQ_AMB_012"
           req.instrução: "Em Fase: F7 - Código: C-05 - Objeto: Ambiente - Auditar valor de Height"
-          req.pset: "Pset_SpaceCommon"
+          req.pset: "Qto_SpaceBaseQuantities"
           req.propriedade.nome: "Height"
           req.dado.tipo: "IFCLENGTHMEASURE"
           req.propriedade.valor: ">10"
