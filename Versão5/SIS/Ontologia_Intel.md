@@ -2,13 +2,13 @@
 type: Intel
 título: Arquivo de consulta do tema Intel
 autor: Prof. José Luis Menegotto (UFRJ/POLI/DEG)
-data: 20/12/2026 14:33:31
+data: 21/12/2026 15:49:26
 ---
 ```yaml
 
 Ontologia:
   Informação:
-          DataHora: "20/12/2026 14:24:21"
+          DataHora: "21/12/2026 15:36:59"
           Projeto-Cidade: "Rio de Janeiro"
           Projeto-Endereço: "Athos da Silveira Ramos 149"
           Projeto-Prédio: "Centro de Tecnologia"
