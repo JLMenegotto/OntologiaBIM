@@ -14,7 +14,7 @@ Ontology:  <https://github.com/JLMenegotto/RepoOnto#Geral>
 	Annotations: bim:Info "RaizProp: BIMProp"@pt
 	Annotations: bim:Info "RaizData: BIMData"@pt
 	Annotations: bim:Info "URI: https://github.com/JLMenegotto/RepoOnto#"@pt
-	Annotations: bim:Info "DataHora: 21/12/2026 12:16:34"@pt
+	Annotations: bim:Info "DataHora: 21/12/2026 12:49:15"@pt
 	Annotations: bim:Projeto "Projeto-Cidade: Rio de Janeiro"@pt
 	Annotations: bim:Projeto "Projeto-Endereço: Athos da Silveira Ramos 149"@pt
 	Annotations: bim:Projeto "Projeto-Prédio: Centro de Tecnologia"@pt
@@ -49,7 +49,7 @@ Ontology:  <https://github.com/JLMenegotto/RepoOnto#Geral>
 	Annotations: bim:Fonte "Fonte-ObrasGov: https://www.gov.br/obrasgov/pt-br/assuntos/bim-obras-publicas/anexo-nacional-bim"@pt
 	Annotations: bim:Ontologia "Ontologia-Tema: IDS_BR"@pt
 	Annotations: bim:Ontologia "Ontologia-Autor: Prof. José Luis Menegotto - DEG/POLI/UFRJ"@pt
-	Annotations: bim:Ontologia "Ontologia-DataHora: 21/12/2026 12:16:35"@pt
+	Annotations: bim:Ontologia "Ontologia-DataHora: 21/12/2026 12:49:16"@pt
 	Annotations: bim:Ontologia "Ontologia-Advertência: Ontologia orientativa com definições do catálogo IDS criado pela Estratégia BIM BR fo Governo Federal. (Em desenvolvimento)."@pt
 	Annotations: bim:Ontologia "Ontologia-Aviso: Ontología guía con definiciones del catálogo IDS creado por la Estrategia BIM BR para el Gobierno Federal. (En desarrollo)."@es
 	Annotations: bim:Ontologia "Ontologia-Alert: Guiding ontology with definitions from the IDS catalog created by the BIM BR Strategy for the Federal Government. (In development)."@en
@@ -8756,14 +8756,19 @@ Individual: bim:RQ_PAR_001
 	Facts: bim:req.propriedade.valor "TRUE"
 
 Individual: bim:RQ_PAR_002
-	Types: bim:BR.A.Parede
+	Types: bim:BR.A.Parede, bim:Erro
 	Facts: bim:é.pertencente.a bim:BR_Req_de_Parede
 	Facts: bim:ids.seção.especificação "especificação"
 	Facts: bim:método.revit "Especificacao_BR"
 	Facts: bim:ids.descrição "Em Fase: F4 - Código: A-01 - Objeto: Parede de vedação - Tratar: IDS_F4 - Detalhe: Propriedade Pset_WallCommon.IsExternal (IFCBOOLEAN)."
 	Facts: bim:ids.versão "IFC4X3_ADD2"
 	Facts: bim:ids.entidade.classe "IFCWALL"
-	Facts: bim:ids.entidade.tipo "[ STANDARD : PARTITIONING ]"
+	Types: bim:Erro
+	Facts: bim:erro.tipo "PropriedadeSemValor"
+	Facts: bim:erro.número 2
+	Facts: bim:erro.de.preenchimento "Indivíduo 
+
+Individual: bim:RQ_PAR_002 declarado com algúm erro"
 	Facts: bim:req,parte.de "IFCRELCONTAINEDINSPATIALSTRUCTURE"
 	Facts: bim:req.relativo.de "IFCBUILDINGSTOREY"
 	Facts: bim:ids.cardinalidade.min 1
@@ -8787,7 +8792,6 @@ Individual: bim:RQ_PAR_003
 	Facts: bim:ids.descrição "Em Fase: F5 - Código: A-01 - Objeto: Parede de vedação - Tratar: IDS_F5 - Detalhe: Propriedade Pset_WallCommon.IsExternal (IFCBOOLEAN)."
 	Facts: bim:ids.versão "IFC4X3_ADD2"
 	Facts: bim:ids.entidade.classe "IFCWALL"
-	Facts: bim:ids.entidade.tipo "[ STANDARD : PARTITIONING ]"
 	Facts: bim:req,parte.de "IFCRELCONTAINEDINSPATIALSTRUCTURE"
 	Facts: bim:req.relativo.de "IFCBUILDINGSTOREY"
 	Facts: bim:ids.cardinalidade.min 1
@@ -66123,5 +66127,5 @@ DataProperty: bim:zona.pública
 
 #################################################################
 ##  Fim da Ontologia IDS_BR
-##  Criada em 21/12/2026 12:16:40
+##  Criada em 21/12/2026 12:49:20
 #################################################################
