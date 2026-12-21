@@ -2,13 +2,13 @@
 type: IDS_BR
 título: Arquivo de consulta do tema IDS_BR
 autor: Prof. José Luis Menegotto (UFRJ/POLI/DEG)
-data: 21/12/2026 12:07:09
+data: 21/12/2026 12:17:32
 ---
 ```yaml
 
 Ontologia:
   Informação:
-          DataHora: "21/12/2026 12:06:10"
+          DataHora: "21/12/2026 12:16:34"
           Projeto-Cidade: "Rio de Janeiro"
           Projeto-Endereço: "Athos da Silveira Ramos 149"
           Projeto-Prédio: "Centro de Tecnologia"
@@ -9493,6 +9493,7 @@ Ontologia:
           req.pset: "Pset_WallCommon"
           req.propriedade.nome: "IsExternal"
           req.dado.tipo: "IFCBOOLEAN"
+          req.propriedade.valor: "TRUE"
 
     - Indivíduo:
         nome: RQ_PAR_002
@@ -9518,6 +9519,7 @@ Ontologia:
           req.pset: "Pset_WallCommon"
           req.propriedade.nome: "IsExternal"
           req.dado.tipo: "IFCBOOLEAN"
+          req.propriedade.valor: "TRUE"
 
     - Indivíduo:
         nome: RQ_PAR_003
@@ -9543,6 +9545,7 @@ Ontologia:
           req.pset: "Pset_WallCommon"
           req.propriedade.nome: "IsExternal"
           req.dado.tipo: "IFCBOOLEAN"
+          req.propriedade.valor: "TRUE"
 
     - Indivíduo:
         nome: RQ_PAR_004
@@ -9568,6 +9571,7 @@ Ontologia:
           req.pset: "Pset_WallCommon"
           req.propriedade.nome: "IsExternal"
           req.dado.tipo: "IFCBOOLEAN"
+          req.propriedade.valor: "TRUE"
 
     - Indivíduo:
         nome: RQ_PAR_005
@@ -9593,6 +9597,7 @@ Ontologia:
           req.pset: "Pset_WallCommon"
           req.propriedade.nome: "LoadBearing"
           req.dado.tipo: "IFCBOOLEAN"
+          req.propriedade.valor: "FALSE"
 
     - Indivíduo:
         nome: RQ_PAR_006
@@ -9618,6 +9623,7 @@ Ontologia:
           req.pset: "Pset_WallCommon"
           req.propriedade.nome: "LoadBearing"
           req.dado.tipo: "IFCBOOLEAN"
+          req.propriedade.valor: "FALSE"
 
     - Indivíduo:
         nome: RQ_PAR_007
@@ -9643,6 +9649,7 @@ Ontologia:
           req.pset: "Pset_WallCommon"
           req.propriedade.nome: "LoadBearing"
           req.dado.tipo: "IFCBOOLEAN"
+          req.propriedade.valor: "FALSE"
 
     - Indivíduo:
         nome: RQ_PAR_008
@@ -9668,6 +9675,7 @@ Ontologia:
           req.pset: "Pset_WallCommon"
           req.propriedade.nome: "LoadBearing"
           req.dado.tipo: "IFCBOOLEAN"
+          req.propriedade.valor: "FALSE"
 
     - Indivíduo:
         nome: RQ_PAR_009
@@ -9693,6 +9701,7 @@ Ontologia:
           req.pset: "Qto_WallBaseQuantities"
           req.propriedade.nome: "NetSideArea"
           req.dado.tipo: "IFCAREAMEASURE"
+          req.propriedade.valor: "maior a 0"
 
     - Indivíduo:
         nome: RQ_PAR_010
@@ -9718,6 +9727,7 @@ Ontologia:
           req.pset: "Qto_WallBaseQuantities"
           req.propriedade.nome: "NetSideArea"
           req.dado.tipo: "IFCAREAMEASURE"
+          req.propriedade.valor: "maior a 0"
 
     - Indivíduo:
         nome: RQ_PAR_011
@@ -9743,6 +9753,7 @@ Ontologia:
           req.pset: "Qto_WallBaseQuantities"
           req.propriedade.nome: "NetSideArea"
           req.dado.tipo: "IFCAREAMEASURE"
+          req.propriedade.valor: "maior a 0"
 
     - Indivíduo:
         nome: RQ_PAR_012
@@ -9768,6 +9779,7 @@ Ontologia:
           req.pset: "Qto_WallBaseQuantities"
           req.propriedade.nome: "NetSideArea"
           req.dado.tipo: "IFCAREAMEASURE"
+          req.propriedade.valor: "maior a 0"
 
     - Indivíduo:
         nome: RQ_PAR_013
@@ -9793,6 +9805,7 @@ Ontologia:
           req.pset: "Qto_WallBaseQuantities"
           req.propriedade.nome: "NetVolume"
           req.dado.tipo: "IFCVOLUMEMEASURE"
+          req.propriedade.valor: "maior a 0"
 
     - Indivíduo:
         nome: RQ_PAR_014
@@ -9818,6 +9831,7 @@ Ontologia:
           req.pset: "Qto_WallBaseQuantities"
           req.propriedade.nome: "NetVolume"
           req.dado.tipo: "IFCVOLUMEMEASURE"
+          req.propriedade.valor: "maior a 0"
 
     - Indivíduo:
         nome: RQ_PAR_015
@@ -9843,6 +9857,7 @@ Ontologia:
           req.pset: "Qto_WallBaseQuantities"
           req.propriedade.nome: "NetVolume"
           req.dado.tipo: "IFCVOLUMEMEASURE"
+          req.propriedade.valor: "maior a 0"
 
     - Indivíduo:
         nome: RQ_PAR_016
@@ -9868,6 +9883,7 @@ Ontologia:
           req.pset: "Qto_WallBaseQuantities"
           req.propriedade.nome: "Width"
           req.dado.tipo: "IFCLENGTHMEASURE"
+          req.propriedade.valor: "maior a 0.09"
 
     - Indivíduo:
         nome: RQ_PAR_017
@@ -9893,6 +9909,7 @@ Ontologia:
           req.pset: "Qto_WallBaseQuantities"
           req.propriedade.nome: "Width"
           req.dado.tipo: "IFCLENGTHMEASURE"
+          req.propriedade.valor: "maior a 0.09"
 
     - Indivíduo:
         nome: RQ_PAR_018
@@ -9918,6 +9935,7 @@ Ontologia:
           req.pset: "Qto_WallBaseQuantities"
           req.propriedade.nome: "Width"
           req.dado.tipo: "IFCLENGTHMEASURE"
+          req.propriedade.valor: "maior a 0.09"
 
     - Indivíduo:
         nome: RQ_PAR_019
@@ -9943,6 +9961,7 @@ Ontologia:
           req.pset: "Qto_WallBaseQuantities"
           req.propriedade.nome: "Width"
           req.dado.tipo: "IFCLENGTHMEASURE"
+          req.propriedade.valor: "maior a 0.09"
 
     - Indivíduo:
         nome: RQ_PAR_020
