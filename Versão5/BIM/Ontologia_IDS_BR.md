@@ -2,13 +2,13 @@
 type: IDS_BR
 título: Arquivo de consulta do tema IDS_BR
 autor: Prof. José Luis Menegotto (UFRJ/POLI/DEG)
-data: 21/12/2026 17:28:17
+data: 21/12/2026 17:54:12
 ---
 ```yaml
 
 Ontologia:
   Informação:
-          DataHora: "21/12/2026 17:27:20"
+          DataHora: "21/12/2026 17:53:18"
           Projeto-Cidade: "Rio de Janeiro"
           Projeto-Endereço: "Athos da Silveira Ramos 149"
           Projeto-Prédio: "Centro de Tecnologia"
@@ -8288,7 +8288,7 @@ Ontologia:
           req.pset: "Pset_SpaceCommon"
           req.propriedade.nome: "Reference"
           req.propriedade.tipo: "IFCIDENTIFIER"
-          req.propriedade.valor: "Código do tipo de ambiente em ObjectType ou em propriedade do órgão (RQ-6.11). Declarado na ficha, conferência técnica."
+          req.propriedade.valor: "Ver RQ-6.11"
 
     - Indivíduo:
         nome: RQ_AMB_015
@@ -8311,7 +8311,7 @@ Ontologia:
           req.pset: "Pset_SpaceCommon"
           req.propriedade.nome: "Reference"
           req.propriedade.tipo: "IFCIDENTIFIER"
-          req.propriedade.valor: "Código do tipo de ambiente em ObjectType ou em propriedade do órgão (RQ-6.11). Declarado na ficha, conferência técnica."
+          req.propriedade.valor: "Ver RQ-6.11"
 
     - Indivíduo:
         nome: RQ_AMB_016
@@ -8334,7 +8334,7 @@ Ontologia:
           req.pset: "Pset_SpaceCommon"
           req.propriedade.nome: "Reference"
           req.propriedade.tipo: "IFCIDENTIFIER"
-          req.propriedade.valor: "Código do tipo de ambiente em ObjectType ou em propriedade do órgão (RQ-6.11). Declarado na ficha, conferência técnica."
+          req.propriedade.valor: "Ver RQ-6.11"
 
     - Indivíduo:
         nome: RQ_AMB_017
@@ -8357,7 +8357,7 @@ Ontologia:
           req.pset: "Pset_SpaceCommon"
           req.propriedade.nome: "Reference"
           req.propriedade.tipo: "IFCIDENTIFIER"
-          req.propriedade.valor: "Código do tipo de ambiente em ObjectType ou em propriedade do órgão (RQ-6.11). Declarado na ficha, conferência técnica."
+          req.propriedade.valor: "Ver RQ-6.11"
 
     - Indivíduo:
         nome: RQ_AMB_018
@@ -8380,7 +8380,7 @@ Ontologia:
           req.pset: "Pset_SpaceCommon"
           req.propriedade.nome: "Reference"
           req.propriedade.tipo: "IFCIDENTIFIER"
-          req.propriedade.valor: "Código do tipo de ambiente em ObjectType ou em propriedade do órgão (RQ-6.11). Declarado na ficha, conferência técnica."
+          req.propriedade.valor: "Ver RQ-6.11"
 
     - Indivíduo:
         nome: RQ_AMB_019
@@ -8403,7 +8403,7 @@ Ontologia:
           req.pset: "Pset_SpaceCommon"
           req.propriedade.nome: "Reference"
           req.propriedade.tipo: "IFCIDENTIFIER"
-          req.propriedade.valor: "Código do tipo de ambiente em ObjectType ou em propriedade do órgão (RQ-6.11). Declarado na ficha, conferência técnica."
+          req.propriedade.valor: "Ver RQ-6.11"
 
     - Indivíduo:
         nome: RQ_AMB_020
@@ -8426,7 +8426,7 @@ Ontologia:
           req.pset: "Pset_SpaceCommon"
           req.propriedade.nome: "Reference"
           req.propriedade.tipo: "IFCIDENTIFIER"
-          req.propriedade.valor: "Código do tipo de ambiente em ObjectType ou em propriedade do órgão (RQ-6.11). Declarado na ficha, conferência técnica."
+          req.propriedade.valor: "Ver RQ-6.11"
 
     - Indivíduo:
         nome: RQ_AMB_021
@@ -11415,7 +11415,7 @@ Ontologia:
           ids.cardinalidade.min: "1"
           ids.cardinalidade.max: "unbounded"
           req.atributo.nome: "GlobalId"
-          req.atributo.valor: "null"
+          req.atributo.valor: "exigido"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_COB_009"
           ids.nome: "BIM_BR - Req_COB_009"
@@ -11434,7 +11434,7 @@ Ontologia:
           ids.cardinalidade.min: "1"
           ids.cardinalidade.max: "unbounded"
           req.atributo.nome: "GlobalId"
-          req.atributo.valor: "null"
+          req.atributo.valor: "exigido"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_COB_010"
           ids.nome: "BIM_BR - Req_COB_010"
@@ -11453,7 +11453,7 @@ Ontologia:
           ids.cardinalidade.min: "1"
           ids.cardinalidade.max: "unbounded"
           req.atributo.nome: "GlobalId"
-          req.atributo.valor: "null"
+          req.atributo.valor: "exigido"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_COB_011"
           ids.nome: "BIM_BR - Req_COB_011"
@@ -11472,7 +11472,7 @@ Ontologia:
           ids.cardinalidade.min: "1"
           ids.cardinalidade.max: "unbounded"
           req.atributo.nome: "GlobalId"
-          req.atributo.valor: "null"
+          req.atributo.valor: "exigido"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_COB_012"
           ids.nome: "BIM_BR - Req_COB_012"
@@ -11491,7 +11491,7 @@ Ontologia:
           ids.cardinalidade.min: "1"
           ids.cardinalidade.max: "unbounded"
           req.atributo.nome: "GlobalId"
-          req.atributo.valor: "null"
+          req.atributo.valor: "exigido"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_COB_013"
           ids.nome: "BIM_BR - Req_COB_013"
@@ -11510,7 +11510,7 @@ Ontologia:
           ids.cardinalidade.min: "1"
           ids.cardinalidade.max: "unbounded"
           req.atributo.nome: "GlobalId"
-          req.atributo.valor: "null"
+          req.atributo.valor: "exigido"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_COB_014"
           ids.nome: "BIM_BR - Req_COB_014"
@@ -11529,7 +11529,7 @@ Ontologia:
           ids.cardinalidade.min: "1"
           ids.cardinalidade.max: "unbounded"
           req.atributo.nome: "GlobalId"
-          req.atributo.valor: "null"
+          req.atributo.valor: "exigido"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_COB_015"
           ids.nome: "BIM_BR - Req_COB_015"
@@ -11548,7 +11548,7 @@ Ontologia:
           ids.cardinalidade.min: "1"
           ids.cardinalidade.max: "unbounded"
           req.atributo.nome: "Name"
-          req.atributo.valor: "null"
+          req.atributo.valor: "exigido"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_COB_016"
           ids.nome: "BIM_BR - Req_COB_016"
@@ -11567,7 +11567,7 @@ Ontologia:
           ids.cardinalidade.min: "1"
           ids.cardinalidade.max: "unbounded"
           req.atributo.nome: "Name"
-          req.atributo.valor: "null"
+          req.atributo.valor: "exigido"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_COB_017"
           ids.nome: "BIM_BR - Req_COB_017"
@@ -11586,7 +11586,7 @@ Ontologia:
           ids.cardinalidade.min: "1"
           ids.cardinalidade.max: "unbounded"
           req.atributo.nome: "Name"
-          req.atributo.valor: "null"
+          req.atributo.valor: "exigido"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_COB_018"
           ids.nome: "BIM_BR - Req_COB_018"
@@ -11605,7 +11605,7 @@ Ontologia:
           ids.cardinalidade.min: "1"
           ids.cardinalidade.max: "unbounded"
           req.atributo.nome: "Name"
-          req.atributo.valor: "null"
+          req.atributo.valor: "exigido"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_COB_019"
           ids.nome: "BIM_BR - Req_COB_019"
@@ -11624,7 +11624,7 @@ Ontologia:
           ids.cardinalidade.min: "1"
           ids.cardinalidade.max: "unbounded"
           req.atributo.nome: "Name"
-          req.atributo.valor: "null"
+          req.atributo.valor: "exigido"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_COB_020"
           ids.nome: "BIM_BR - Req_COB_020"
@@ -11643,7 +11643,7 @@ Ontologia:
           ids.cardinalidade.min: "1"
           ids.cardinalidade.max: "unbounded"
           req.atributo.nome: "Name"
-          req.atributo.valor: "null"
+          req.atributo.valor: "exigido"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_COB_021"
           ids.nome: "BIM_BR - Req_COB_021"
@@ -11662,7 +11662,7 @@ Ontologia:
           ids.cardinalidade.min: "1"
           ids.cardinalidade.max: "unbounded"
           req.atributo.nome: "Name"
-          req.atributo.valor: "null"
+          req.atributo.valor: "exigido"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_COB_022"
           ids.nome: "BIM_BR - Req_COB_022"
@@ -11681,7 +11681,7 @@ Ontologia:
           ids.cardinalidade.min: "1"
           ids.cardinalidade.max: "unbounded"
           req.atributo.nome: "PredefinedType"
-          req.atributo.valor: "null"
+          req.atributo.valor: "exigido"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_COB_023"
           ids.nome: "BIM_BR - Req_COB_023"
@@ -11700,7 +11700,7 @@ Ontologia:
           ids.cardinalidade.min: "1"
           ids.cardinalidade.max: "unbounded"
           req.atributo.nome: "PredefinedType"
-          req.atributo.valor: "null"
+          req.atributo.valor: "exigido"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_COB_024"
           ids.nome: "BIM_BR - Req_COB_024"
@@ -11719,7 +11719,7 @@ Ontologia:
           ids.cardinalidade.min: "1"
           ids.cardinalidade.max: "unbounded"
           req.atributo.nome: "PredefinedType"
-          req.atributo.valor: "null"
+          req.atributo.valor: "exigido"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_COB_025"
           ids.nome: "BIM_BR - Req_COB_025"
@@ -11738,7 +11738,7 @@ Ontologia:
           ids.cardinalidade.min: "1"
           ids.cardinalidade.max: "unbounded"
           req.atributo.nome: "PredefinedType"
-          req.atributo.valor: "null"
+          req.atributo.valor: "exigido"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_COB_026"
           ids.nome: "BIM_BR - Req_COB_026"
@@ -11757,7 +11757,7 @@ Ontologia:
           ids.cardinalidade.min: "1"
           ids.cardinalidade.max: "unbounded"
           req.atributo.nome: "PredefinedType"
-          req.atributo.valor: "null"
+          req.atributo.valor: "exigido"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_COB_027"
           ids.nome: "BIM_BR - Req_COB_027"
@@ -11776,7 +11776,7 @@ Ontologia:
           ids.cardinalidade.min: "1"
           ids.cardinalidade.max: "unbounded"
           req.atributo.nome: "PredefinedType"
-          req.atributo.valor: "null"
+          req.atributo.valor: "exigido"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_COB_028"
           ids.nome: "BIM_BR - Req_COB_028"
@@ -11913,10 +11913,11 @@ Ontologia:
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCROOF"
           req,parte.de: "IFCRELCONTAINEDINSPATIALSTRUCTURE"
-          req.parte.de: "IFCBUILDINGSTOREY"
+          req.relativo.de: "IFCBUILDINGSTOREY"
           ids.cardinalidade.min: "1"
           ids.cardinalidade.max: "unbounded"
-          req.atributo.nome: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
+          req.atributo.nome: "PredefinedType"
+          req.atributo.valor: "exigido"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_COB_035"
           ids.nome: "BIM_BR - Req_COB_035"
@@ -11933,10 +11934,11 @@ Ontologia:
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCROOF"
           req,parte.de: "IFCRELCONTAINEDINSPATIALSTRUCTURE"
-          req.parte.de: "IFCBUILDINGSTOREY"
+          req.relativo.de: "IFCBUILDINGSTOREY"
           ids.cardinalidade.min: "1"
           ids.cardinalidade.max: "unbounded"
-          req.atributo.nome: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
+          req.atributo.nome: "PredefinedType"
+          req.atributo.valor: "exigido"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_COB_036"
           ids.nome: "BIM_BR - Req_COB_036"
@@ -11953,10 +11955,11 @@ Ontologia:
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCROOF"
           req,parte.de: "IFCRELCONTAINEDINSPATIALSTRUCTURE"
-          req.parte.de: "IFCBUILDINGSTOREY"
+          req.relativo.de: "IFCBUILDINGSTOREY"
           ids.cardinalidade.min: "1"
           ids.cardinalidade.max: "unbounded"
-          req.atributo.nome: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
+          req.atributo.nome: "PredefinedType"
+          req.atributo.valor: "exigido"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_COB_037"
           ids.nome: "BIM_BR - Req_COB_037"
@@ -11973,10 +11976,11 @@ Ontologia:
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCROOF"
           req,parte.de: "IFCRELCONTAINEDINSPATIALSTRUCTURE"
-          req.parte.de: "IFCBUILDINGSTOREY"
+          req.relativo.de: "IFCBUILDINGSTOREY"
           ids.cardinalidade.min: "1"
           ids.cardinalidade.max: "unbounded"
-          req.atributo.nome: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
+          req.atributo.nome: "PredefinedType"
+          req.atributo.valor: "exigido"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_COB_038"
           ids.nome: "BIM_BR - Req_COB_038"
@@ -11993,10 +11997,11 @@ Ontologia:
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCROOF"
           req,parte.de: "IFCRELCONTAINEDINSPATIALSTRUCTURE"
-          req.parte.de: "IFCBUILDINGSTOREY"
+          req.relativo.de: "IFCBUILDINGSTOREY"
           ids.cardinalidade.min: "1"
           ids.cardinalidade.max: "unbounded"
-          req.atributo.nome: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
+          req.atributo.nome: "PredefinedType"
+          req.atributo.valor: "exigido"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_COB_039"
           ids.nome: "BIM_BR - Req_COB_039"
@@ -12013,10 +12018,11 @@ Ontologia:
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCROOF"
           req,parte.de: "IFCRELCONTAINEDINSPATIALSTRUCTURE"
-          req.parte.de: "IFCBUILDINGSTOREY"
+          req.relativo.de: "IFCBUILDINGSTOREY"
           ids.cardinalidade.min: "1"
           ids.cardinalidade.max: "unbounded"
-          req.atributo.nome: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
+          req.atributo.nome: "PredefinedType"
+          req.atributo.valor: "exigido"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_COB_040"
           ids.nome: "BIM_BR - Req_COB_040"
@@ -12033,10 +12039,11 @@ Ontologia:
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCROOF"
           req,parte.de: "IFCRELCONTAINEDINSPATIALSTRUCTURE"
-          req.parte.de: "IFCBUILDINGSTOREY"
+          req.relativo.de: "IFCBUILDINGSTOREY"
           ids.cardinalidade.min: "1"
           ids.cardinalidade.max: "unbounded"
-          req.atributo.nome: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
+          req.atributo.nome: "PredefinedType"
+          req.atributo.valor: "exigido"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_COB_041"
           ids.nome: "BIM_BR - Req_COB_041"
@@ -12054,7 +12061,6 @@ Ontologia:
           ids.entidade.classe: "IFCROOF"
           ids.cardinalidade.min: "1"
           ids.cardinalidade.max: "unbounded"
-          req.atributo.nome: "G·3D·A"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_COB_042"
           ids.nome: "BIM_BR - Req_COB_042"
@@ -12072,7 +12078,6 @@ Ontologia:
           ids.entidade.classe: "IFCROOF"
           ids.cardinalidade.min: "1"
           ids.cardinalidade.max: "unbounded"
-          req.atributo.nome: "G·3D·R"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_COB_043"
           ids.nome: "BIM_BR - Req_COB_043"
@@ -12090,7 +12095,6 @@ Ontologia:
           ids.entidade.classe: "IFCROOF"
           ids.cardinalidade.min: "1"
           ids.cardinalidade.max: "unbounded"
-          req.atributo.nome: "G·3D·A"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_COB_044"
           ids.nome: "BIM_BR - Req_COB_044"
@@ -12108,7 +12112,6 @@ Ontologia:
           ids.entidade.classe: "IFCROOF"
           ids.cardinalidade.min: "1"
           ids.cardinalidade.max: "unbounded"
-          req.atributo.nome: "E·3D·A"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_COB_045"
           ids.nome: "BIM_BR - Req_COB_045"
@@ -12126,7 +12129,6 @@ Ontologia:
           ids.entidade.classe: "IFCROOF"
           ids.cardinalidade.min: "1"
           ids.cardinalidade.max: "unbounded"
-          req.atributo.nome: "E·3D·A"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_COB_046"
           ids.nome: "BIM_BR - Req_COB_046"
@@ -12144,7 +12146,6 @@ Ontologia:
           ids.entidade.classe: "IFCROOF"
           ids.cardinalidade.min: "1"
           ids.cardinalidade.max: "unbounded"
-          req.atributo.nome: "E·3D·A"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_COB_047"
           ids.nome: "BIM_BR - Req_COB_047"
@@ -12162,7 +12163,6 @@ Ontologia:
           ids.entidade.classe: "IFCROOF"
           ids.cardinalidade.min: "1"
           ids.cardinalidade.max: "unbounded"
-          req.atributo.nome: "E·3D·A"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_COB_048"
           ids.nome: "BIM_BR - Req_COB_048"
@@ -12180,13 +12180,13 @@ Ontologia:
           ids.entidade.classe: "IFCROOF"
           ids.cardinalidade.min: "1"
           ids.cardinalidade.max: "unbounded"
-          req.atributo.nome: "IsExternal"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_COB_049"
           ids.nome: "BIM_BR - Req_COB_049"
           req.instrução: "Em Fase: F3 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F3 - Requisito: de localização."
           req.pset: "Pset_RoofCommon"
           req.propriedade.nome: "IsExternal"
+          req.propriedade.valor: "TRUE"
 
     - Indivíduo:
         nome: Req_COB_050
@@ -12200,13 +12200,13 @@ Ontologia:
           ids.entidade.classe: "IFCROOF"
           ids.cardinalidade.min: "1"
           ids.cardinalidade.max: "unbounded"
-          req.atributo.nome: "IsExternal"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_COB_050"
           ids.nome: "BIM_BR - Req_COB_050"
           req.instrução: "Em Fase: F4 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F4 - Requisito: de localização."
           req.pset: "Pset_RoofCommon"
           req.propriedade.nome: "IsExternal"
+          req.propriedade.valor: "TRUE"
 
     - Indivíduo:
         nome: Req_COB_051
@@ -12220,13 +12220,13 @@ Ontologia:
           ids.entidade.classe: "IFCROOF"
           ids.cardinalidade.min: "1"
           ids.cardinalidade.max: "unbounded"
-          req.atributo.nome: "IsExternal"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_COB_051"
           ids.nome: "BIM_BR - Req_COB_051"
           req.instrução: "Em Fase: F5 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F5 - Requisito: de localização."
           req.pset: "Pset_RoofCommon"
           req.propriedade.nome: "IsExternal"
+          req.propriedade.valor: "TRUE"
 
     - Indivíduo:
         nome: Req_COB_052
@@ -12240,13 +12240,13 @@ Ontologia:
           ids.entidade.classe: "IFCROOF"
           ids.cardinalidade.min: "1"
           ids.cardinalidade.max: "unbounded"
-          req.atributo.nome: "IsExternal"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_COB_052"
           ids.nome: "BIM_BR - Req_COB_052"
           req.instrução: "Em Fase: F6 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F6 - Requisito: de localização."
           req.pset: "Pset_RoofCommon"
           req.propriedade.nome: "IsExternal"
+          req.propriedade.valor: "TRUE"
 
     - Indivíduo:
         nome: Req_COB_053
@@ -12260,13 +12260,13 @@ Ontologia:
           ids.entidade.classe: "IFCROOF"
           ids.cardinalidade.min: "1"
           ids.cardinalidade.max: "unbounded"
-          req.atributo.nome: "NetArea"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_COB_053"
           ids.nome: "BIM_BR - Req_COB_053"
           req.instrução: "Em Fase: F4 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F4 - Requisito: de área neta."
           req.pset: "Qto_RoofBaseQuantities"
           req.propriedade.nome: "NetArea"
+          req.propriedade.valor: "exigido"
 
     - Indivíduo:
         nome: Req_COB_054
@@ -12280,13 +12280,13 @@ Ontologia:
           ids.entidade.classe: "IFCROOF"
           ids.cardinalidade.min: "1"
           ids.cardinalidade.max: "unbounded"
-          req.atributo.nome: "NetArea"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_COB_054"
           ids.nome: "BIM_BR - Req_COB_054"
           req.instrução: "Em Fase: F5 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F5 - Requisito: de área neta."
           req.pset: "Qto_RoofBaseQuantities"
           req.propriedade.nome: "NetArea"
+          req.propriedade.valor: "exigido"
 
     - Indivíduo:
         nome: Req_COB_055
@@ -12300,13 +12300,13 @@ Ontologia:
           ids.entidade.classe: "IFCROOF"
           ids.cardinalidade.min: "1"
           ids.cardinalidade.max: "unbounded"
-          req.atributo.nome: "NetArea"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_COB_055"
           ids.nome: "BIM_BR - Req_COB_055"
           req.instrução: "Em Fase: F6 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F6 - Requisito: de área neta."
           req.pset: "Qto_RoofBaseQuantities"
           req.propriedade.nome: "NetArea"
+          req.propriedade.valor: "exigido"
 
     - Indivíduo:
         nome: Req_COB_056
@@ -12320,13 +12320,13 @@ Ontologia:
           ids.entidade.classe: "IFCROOF"
           ids.cardinalidade.min: "1"
           ids.cardinalidade.max: "unbounded"
-          req.atributo.nome: "ProjectedArea"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_COB_056"
           ids.nome: "BIM_BR - Req_COB_056"
           req.instrução: "Em Fase: F3 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F3 - Requisito: de área projetada."
           req.pset: "Qto_RoofBaseQuantities"
           req.propriedade.nome: "ProjectedArea"
+          req.propriedade.valor: "exigido"
 
     - Indivíduo:
         nome: Req_COB_057
@@ -12340,13 +12340,13 @@ Ontologia:
           ids.entidade.classe: "IFCROOF"
           ids.cardinalidade.min: "1"
           ids.cardinalidade.max: "unbounded"
-          req.atributo.nome: "ProjectedArea"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_COB_057"
           ids.nome: "BIM_BR - Req_COB_057"
           req.instrução: "Em Fase: F4 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F4 - Requisito: de área projetada."
           req.pset: "Qto_RoofBaseQuantities"
           req.propriedade.nome: "ProjectedArea"
+          req.propriedade.valor: "exigido"
 
     - Indivíduo:
         nome: Req_COB_058
@@ -12360,13 +12360,13 @@ Ontologia:
           ids.entidade.classe: "IFCROOF"
           ids.cardinalidade.min: "1"
           ids.cardinalidade.max: "unbounded"
-          req.atributo.nome: "ProjectedArea"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_COB_058"
           ids.nome: "BIM_BR - Req_COB_058"
           req.instrução: "Em Fase: F5 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F5 - Requisito: de área projetada."
           req.pset: "Qto_RoofBaseQuantities"
           req.propriedade.nome: "ProjectedArea"
+          req.propriedade.valor: "exigido"
 
     - Indivíduo:
         nome: Req_COB_059
@@ -12380,12 +12380,12 @@ Ontologia:
           ids.entidade.classe: "IFCROOF"
           ids.cardinalidade.min: "1"
           ids.cardinalidade.max: "unbounded"
-          req.atributo.nome: "ProjectedArea"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_COB_059"
           ids.nome: "BIM_BR - Req_COB_059"
           req.instrução: "Em Fase: F6 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F6 - Requisito: de área projetada."
           req.pset: "Qto_RoofBaseQuantities"
           req.propriedade.nome: "ProjectedArea"
+          req.propriedade.valor: "exigido"
 
 ---
