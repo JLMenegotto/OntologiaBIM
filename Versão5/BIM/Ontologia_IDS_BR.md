@@ -2,13 +2,13 @@
 type: IDS_BR
 título: Arquivo de consulta do tema IDS_BR
 autor: Prof. José Luis Menegotto (UFRJ/POLI/DEG)
-data: 21/12/2026 10:48:19
+data: 21/12/2026 11:04:00
 ---
 ```yaml
 
 Ontologia:
   Informação:
-          DataHora: "21/12/2026 10:47:16"
+          DataHora: "21/12/2026 11:02:55"
           Projeto-Cidade: "Rio de Janeiro"
           Projeto-Endereço: "Athos da Silveira Ramos 149"
           Projeto-Prédio: "Centro de Tecnologia"
@@ -8997,10 +8997,10 @@ Ontologia:
           ids.id: "BIM_BR - RQ_EDI_021"
           ids.nome: "BIM_BR - RQ_EDI_021"
           req.instrução: "Em Fase: F0 - Código: C-03 - Objeto: Edificação - Uso da edificação."
-          ifc.pset: "Pset_BuildingCommon"
+          req.pset: "Pset_BuildingCommon"
           req.propriedade.nome: "OccupancyType"
           req.propriedade.tipo: "IFCLABEL"
-          req.propriedade.valor: "Regex [A-Z]{3}-[A-Z]{2}-[0-9]{8}"
+          req.propriedade.valor: "[ Residencial : Comercial : Institucional : Industrial : Educacional : Saúde : Militar : Uso Misto ]"
 
     - Indivíduo:
         nome: RQ_EDI_022
@@ -9018,10 +9018,10 @@ Ontologia:
           ids.id: "BIM_BR - RQ_EDI_022"
           ids.nome: "BIM_BR - RQ_EDI_022"
           req.instrução: "Em Fase: F1 - Código: C-03 - Objeto: Edificação - Uso da edificação."
-          ifc.pset: "Pset_BuildingCommon"
+          req.pset: "Pset_BuildingCommon"
           req.propriedade.nome: "OccupancyType"
           req.propriedade.tipo: "IFCLABEL"
-          req.propriedade.valor: "Regex [A-Z]{3}-[A-Z]{2}-[0-9]{8}"
+          req.propriedade.valor: "[ Residencial : Comercial : Institucional : Industrial : Educacional : Saúde : Militar : Uso Misto ]"
 
     - Indivíduo:
         nome: RQ_EDI_023
@@ -9039,10 +9039,10 @@ Ontologia:
           ids.id: "BIM_BR - RQ_EDI_023"
           ids.nome: "BIM_BR - RQ_EDI_023"
           req.instrução: "Em Fase: F2 - Código: C-03 - Objeto: Edificação - Uso da edificação."
-          ifc.pset: "Pset_BuildingCommon"
+          req.pset: "Pset_BuildingCommon"
           req.propriedade.nome: "OccupancyType"
           req.propriedade.tipo: "IFCLABEL"
-          req.propriedade.valor: "Regex [A-Z]{3}-[A-Z]{2}-[0-9]{8}"
+          req.propriedade.valor: "[ Residencial : Comercial : Institucional : Industrial : Educacional : Saúde : Militar : Uso Misto ]"
 
     - Indivíduo:
         nome: RQ_EDI_024
@@ -9060,10 +9060,10 @@ Ontologia:
           ids.id: "BIM_BR - RQ_EDI_024"
           ids.nome: "BIM_BR - RQ_EDI_024"
           req.instrução: "Em Fase: F3 - Código: C-03 - Objeto: Edificação - Uso da edificação."
-          ifc.pset: "Pset_BuildingCommon"
+          req.pset: "Pset_BuildingCommon"
           req.propriedade.nome: "OccupancyType"
           req.propriedade.tipo: "IFCLABEL"
-          req.propriedade.valor: "Regex [A-Z]{3}-[A-Z]{2}-[0-9]{8}"
+          req.propriedade.valor: "[ Residencial : Comercial : Institucional : Industrial : Educacional : Saúde : Militar : Uso Misto ]"
 
     - Indivíduo:
         nome: RQ_EDI_025
@@ -9081,10 +9081,10 @@ Ontologia:
           ids.id: "BIM_BR - RQ_EDI_025"
           ids.nome: "BIM_BR - RQ_EDI_025"
           req.instrução: "Em Fase: F4 - Código: C-03 - Objeto: Edificação - Uso da edificação."
-          ifc.pset: "Pset_BuildingCommon"
+          req.pset: "Pset_BuildingCommon"
           req.propriedade.nome: "OccupancyType"
           req.propriedade.tipo: "IFCLABEL"
-          req.propriedade.valor: "Regex [A-Z]{3}-[A-Z]{2}-[0-9]{8}"
+          req.propriedade.valor: "[ Residencial : Comercial : Institucional : Industrial : Educacional : Saúde : Militar : Uso Misto ]"
 
     - Indivíduo:
         nome: RQ_EDI_026
@@ -9102,10 +9102,10 @@ Ontologia:
           ids.id: "BIM_BR - RQ_EDI_026"
           ids.nome: "BIM_BR - RQ_EDI_026"
           req.instrução: "Em Fase: F5 - Código: C-03 - Objeto: Edificação - Uso da edificação."
-          ifc.pset: "Pset_BuildingCommon"
+          req.pset: "Pset_BuildingCommon"
           req.propriedade.nome: "OccupancyType"
           req.propriedade.tipo: "IFCLABEL"
-          req.propriedade.valor: "Regex [A-Z]{3}-[A-Z]{2}-[0-9]{8}"
+          req.propriedade.valor: "[ Residencial : Comercial : Institucional : Industrial : Educacional : Saúde : Militar : Uso Misto ]"
 
     - Indivíduo:
         nome: RQ_EDI_027
@@ -9123,10 +9123,10 @@ Ontologia:
           ids.id: "BIM_BR - RQ_EDI_027"
           ids.nome: "BIM_BR - RQ_EDI_027"
           req.instrução: "Em Fase: F6 - Código: C-03 - Objeto: Edificação - Uso da edificação."
-          ifc.pset: "Pset_BuildingCommon"
+          req.pset: "Pset_BuildingCommon"
           req.propriedade.nome: "OccupancyType"
           req.propriedade.tipo: "IFCLABEL"
-          req.propriedade.valor: "Regex [A-Z]{3}-[A-Z]{2}-[0-9]{8}"
+          req.propriedade.valor: "[ Residencial : Comercial : Institucional : Industrial : Educacional : Saúde : Militar : Uso Misto ]"
 
     - Indivíduo:
         nome: RQ_EDI_028
@@ -9144,10 +9144,10 @@ Ontologia:
           ids.id: "BIM_BR - RQ_EDI_028"
           ids.nome: "BIM_BR - RQ_EDI_028"
           req.instrução: "Em Fase: F7 - Código: C-03 - Objeto: Edificação - Uso da edificação."
-          ifc.pset: "Pset_BuildingCommon"
+          req.pset: "Pset_BuildingCommon"
           req.propriedade.nome: "OccupancyType"
           req.propriedade.tipo: "IFCLABEL"
-          req.propriedade.valor: "Regex [A-Z]{3}-[A-Z]{2}-[0-9]{8}"
+          req.propriedade.valor: "[ Residencial : Comercial : Institucional : Industrial : Educacional : Saúde : Militar : Uso Misto ]"
 
     - Indivíduo:
         nome: RQ_PAV_001
@@ -9314,7 +9314,7 @@ Ontologia:
           ids.cardinalidade.min: "1"
           ids.cardinalidade.max: "unbounded"
           req.atributo.nome: "Name"
-          req.atributo.valor: "Regex (Subsolo|Tipo|Técnico|Térreo|Cobertura|Pavto [0-9]+|Andar [0-9]+|[0-9]+[°º] [Pp]avto)"
+          req.atributo.valor: "Regex (Subsolo|Pav. Tipo|Pav. Técnico|Térreo|Cobertura|Pavto [0-9]+|Andar [0-9]+|[0-9]+[°º] Pavto)"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_PAV_009"
           ids.nome: "BIM_BR - RQ_PAV_009"
@@ -9333,7 +9333,7 @@ Ontologia:
           ids.cardinalidade.min: "1"
           ids.cardinalidade.max: "unbounded"
           req.atributo.nome: "Name"
-          req.atributo.valor: "Regex (Subsolo|Tipo|Técnico|Térreo|Cobertura|Pavto [0-9]+|Andar [0-9]+|[0-9]+[°º] [Pp]avto)"
+          req.atributo.valor: "Regex (Subsolo|Pav. Tipo|Pav. Técnico|Térreo|Cobertura|Pavto [0-9]+|Andar [0-9]+|[0-9]+[°º] Pavto)"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_PAV_010"
           ids.nome: "BIM_BR - RQ_PAV_010"
@@ -9352,7 +9352,7 @@ Ontologia:
           ids.cardinalidade.min: "1"
           ids.cardinalidade.max: "unbounded"
           req.atributo.nome: "Name"
-          req.atributo.valor: "Regex (Subsolo|Tipo|Técnico|Térreo|Cobertura|Pavto [0-9]+|Andar [0-9]+|[0-9]+[°º] [Pp]avto)"
+          req.atributo.valor: "Regex (Subsolo|Pav. Tipo|Pav. Técnico|Térreo|Cobertura|Pavto [0-9]+|Andar [0-9]+|[0-9]+[°º] Pavto)"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_PAV_011"
           ids.nome: "BIM_BR - RQ_PAV_011"
@@ -9371,7 +9371,7 @@ Ontologia:
           ids.cardinalidade.min: "1"
           ids.cardinalidade.max: "unbounded"
           req.atributo.nome: "Name"
-          req.atributo.valor: "Regex (Subsolo|Tipo|Técnico|Térreo|Cobertura|Pavto [0-9]+|Andar [0-9]+|[0-9]+[°º] [Pp]avto)"
+          req.atributo.valor: "Regex (Subsolo|Pav. Tipo|Pav. Técnico|Térreo|Cobertura|Pavto [0-9]+|Andar [0-9]+|[0-9]+[°º] Pavto)"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_PAV_012"
           ids.nome: "BIM_BR - RQ_PAV_012"
@@ -9390,7 +9390,7 @@ Ontologia:
           ids.cardinalidade.min: "1"
           ids.cardinalidade.max: "unbounded"
           req.atributo.nome: "Name"
-          req.atributo.valor: "Regex (Subsolo|Tipo|Técnico|Térreo|Cobertura|Pavto [0-9]+|Andar [0-9]+|[0-9]+[°º] [Pp]avto)"
+          req.atributo.valor: "Regex (Subsolo|Pav. Tipo|Pav. Técnico|Térreo|Cobertura|Pavto [0-9]+|Andar [0-9]+|[0-9]+[°º] Pavto)"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_PAV_013"
           ids.nome: "BIM_BR - RQ_PAV_013"
@@ -9409,7 +9409,7 @@ Ontologia:
           ids.cardinalidade.min: "1"
           ids.cardinalidade.max: "unbounded"
           req.atributo.nome: "Name"
-          req.atributo.valor: "Regex (Subsolo|Tipo|Técnico|Térreo|Cobertura|Pavto [0-9]+|Andar [0-9]+|[0-9]+[°º] [Pp]avto)"
+          req.atributo.valor: "Regex (Subsolo|Pav. Tipo|Pav. Técnico|Térreo|Cobertura|Pavto [0-9]+|Andar [0-9]+|[0-9]+[°º] Pavto)"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_PAV_014"
           ids.nome: "BIM_BR - RQ_PAV_014"
@@ -9428,7 +9428,7 @@ Ontologia:
           ids.cardinalidade.min: "1"
           ids.cardinalidade.max: "unbounded"
           req.atributo.nome: "Name"
-          req.atributo.valor: "Regex (Subsolo|Tipo|Técnico|Térreo|Cobertura|Pavto [0-9]+|Andar [0-9]+|[0-9]+[°º] [Pp]avto)"
+          req.atributo.valor: "Regex (Subsolo|Pav. Tipo|Pav. Técnico|Térreo|Cobertura|Pavto [0-9]+|Andar [0-9]+|[0-9]+[°º] Pavto)"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_PAV_015"
           ids.nome: "BIM_BR - RQ_PAV_015"
@@ -9447,7 +9447,7 @@ Ontologia:
           ids.cardinalidade.min: "1"
           ids.cardinalidade.max: "unbounded"
           req.atributo.nome: "Name"
-          req.atributo.valor: "Regex (Subsolo|Tipo|Técnico|Térreo|Cobertura|Pavto [0-9]+|Andar [0-9]+|[0-9]+[°º] [Pp]avto)"
+          req.atributo.valor: "Regex (Subsolo|Pav. Tipo|Pav. Técnico|Térreo|Cobertura|Pavto [0-9]+|Andar [0-9]+|[0-9]+[°º] Pavto)"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_PAV_016"
           ids.nome: "BIM_BR - RQ_PAV_016"
