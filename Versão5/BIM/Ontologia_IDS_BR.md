@@ -2,13 +2,13 @@
 type: IDS_BR
 título: Arquivo de consulta do tema IDS_BR
 autor: Prof. José Luis Menegotto (UFRJ/POLI/DEG)
-data: 21/12/2026 15:49:29
+data: 21/12/2026 17:28:17
 ---
 ```yaml
 
 Ontologia:
   Informação:
-          DataHora: "21/12/2026 15:33:06"
+          DataHora: "21/12/2026 17:27:20"
           Projeto-Cidade: "Rio de Janeiro"
           Projeto-Endereço: "Athos da Silveira Ramos 149"
           Projeto-Prédio: "Centro de Tecnologia"
@@ -10060,7 +10060,7 @@ Ontologia:
           é.pertencente.a: "BR_Req_de_Parede"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F3 - Código: A-01 - Objeto: Parede de vedação - Tratar: IDS_EAP - Detalhe: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
+          ids.descrição: "Em Fase: F3 - Código: A-01 - Objeto: Parede de vedação - Tratar: IDS_EAP - Detalhe: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15) - Verificado por IDS complementar."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCWALL"
           ids.entidade.tipo: "[ STANDARD | PARTITIONING ]"
@@ -10073,7 +10073,7 @@ Ontologia:
           req.classificação.código: "Regex 3E\.14\.02(\.[0-9]{2})*"
           ids.id: "BIM_BR - RQ_PAR_024"
           ids.nome: "BIM_BR - RQ_PAR_024"
-          req.instrução: "Em Fase: F3 - Código: A-01 - Objeto: Parede de vedação - Tratar: IDS_EAP - Detalhe: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
+          req.instrução: "Em Fase: F3 - Código: A-01 - Objeto: Parede de vedação - Tratar: IDS_EAP - Detalhe: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15) - Verificado por IDS complementar."
           req.pset: "Pset_WallCommon"
           req.propriedade.nome: "Reference"
           req.propriedade.tipo: "IFCIDENTIFIER"
@@ -10086,7 +10086,7 @@ Ontologia:
           é.pertencente.a: "BR_Req_de_Parede"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F4 - Código: A-01 - Objeto: Parede de vedação - Tratar: IDS_EAP - Detalhe: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
+          ids.descrição: "Em Fase: F4 - Código: A-01 - Objeto: Parede de vedação - Tratar: IDS_EAP - Detalhe: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15) - Verificado por IDS complementar."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCWALL"
           ids.entidade.tipo: "[ STANDARD | PARTITIONING ]"
@@ -10099,7 +10099,7 @@ Ontologia:
           req.classificação.código: "Regex 3E\.14\.02(\.[0-9]{2})*"
           ids.id: "BIM_BR - RQ_PAR_025"
           ids.nome: "BIM_BR - RQ_PAR_025"
-          req.instrução: "Em Fase: F4 - Código: A-01 - Objeto: Parede de vedação - Tratar: IDS_EAP - Detalhe: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
+          req.instrução: "Em Fase: F4 - Código: A-01 - Objeto: Parede de vedação - Tratar: IDS_EAP - Detalhe: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15) - Verificado por IDS complementar."
           req.pset: "Pset_WallCommon"
           req.propriedade.nome: "Reference"
           req.propriedade.tipo: "IFCIDENTIFIER"
@@ -10112,7 +10112,7 @@ Ontologia:
           é.pertencente.a: "BR_Req_de_Parede"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F5 - Código: A-01 - Objeto: Parede de vedação - Tratar: IDS_EAP - Detalhe: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
+          ids.descrição: "Em Fase: F5 - Código: A-01 - Objeto: Parede de vedação - Tratar: IDS_EAP - Detalhe: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15) - Verificado por IDS complementar."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCWALL"
           ids.entidade.tipo: "[ STANDARD | PARTITIONING ]"
@@ -10125,7 +10125,7 @@ Ontologia:
           req.classificação.código: "Regex 3E\.14\.02(\.[0-9]{2})*"
           ids.id: "BIM_BR - RQ_PAR_026"
           ids.nome: "BIM_BR - RQ_PAR_026"
-          req.instrução: "Em Fase: F5 - Código: A-01 - Objeto: Parede de vedação - Tratar: IDS_EAP - Detalhe: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
+          req.instrução: "Em Fase: F5 - Código: A-01 - Objeto: Parede de vedação - Tratar: IDS_EAP - Detalhe: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15) - Verificado por IDS complementar."
           req.pset: "Pset_WallCommon"
           req.propriedade.nome: "Reference"
           req.propriedade.tipo: "IFCIDENTIFIER"
@@ -10138,7 +10138,7 @@ Ontologia:
           é.pertencente.a: "BR_Req_de_Parede"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F5 - Código: A-01 - Objeto: Parede de vedação - Tratar: IDS_CEX - Detalhe: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
+          ids.descrição: "Em Fase: F5 - Código: A-01 - Objeto: Parede de vedação - Tratar: IDS_CEX - Detalhe: Só com U-10 ativado (RQ-10.14) - Verificado por IDS complementar."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCWALL"
           ids.entidade.tipo: "[ STANDARD | PARTITIONING ]"
@@ -10151,7 +10151,7 @@ Ontologia:
           req.classificação.código: "Regex 3E\.14\.02(\.[0-9]{2})*"
           ids.id: "BIM_BR - RQ_PAR_027"
           ids.nome: "BIM_BR - RQ_PAR_027"
-          req.instrução: "Em Fase: F5 - Código: A-01 - Objeto: Parede de vedação - Tratar: IDS_CEX - Detalhe: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
+          req.instrução: "Em Fase: F5 - Código: A-01 - Objeto: Parede de vedação - Tratar: IDS_CEX - Detalhe: Só com U-10 ativado (RQ-10.14) - Verificado por IDS complementar."
           req.pset: "Pset_WallCommon"
           req.propriedade.nome: "Reference"
           req.propriedade.tipo: "IFCIDENTIFIER"
@@ -10164,7 +10164,7 @@ Ontologia:
           é.pertencente.a: "BR_Req_de_Parede"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F5 - Código: A-01 - Objeto: Parede de vedação - Tratar: IDS_CEX - Detalhe: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
+          ids.descrição: "Em Fase: F5 - Código: A-01 - Objeto: Parede de vedação - Tratar: IDS_CEX - Detalhe: Só com U-10 ativado (RQ-10.14) - Verificado por IDS complementar."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCWALL"
           ids.entidade.tipo: "[ STANDARD | PARTITIONING ]"
@@ -10177,7 +10177,7 @@ Ontologia:
           req.classificação.código: "Regex 3E\.14\.02(\.[0-9]{2})*"
           ids.id: "BIM_BR - RQ_PAR_028"
           ids.nome: "BIM_BR - RQ_PAR_028"
-          req.instrução: "Em Fase: F5 - Código: A-01 - Objeto: Parede de vedação - Tratar: IDS_CEX - Detalhe: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
+          req.instrução: "Em Fase: F5 - Código: A-01 - Objeto: Parede de vedação - Tratar: IDS_CEX - Detalhe: Só com U-10 ativado (RQ-10.14) - Verificado por IDS complementar."
           req.pset: "Pset_WallCommon"
           req.propriedade.nome: "Reference"
           req.propriedade.tipo: "IFCIDENTIFIER"
@@ -10190,7 +10190,7 @@ Ontologia:
           é.pertencente.a: "BR_Req_de_Parede"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F6 - Código: A-01 - Objeto: Parede de vedação - Tratar: IDS_EAP - Detalhe: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
+          ids.descrição: "Em Fase: F6 - Código: A-01 - Objeto: Parede de vedação - Tratar: IDS_EAP - Detalhe: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15) - Verificado por IDS complementar."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCWALL"
           ids.entidade.tipo: "[ STANDARD | PARTITIONING ]"
@@ -10203,7 +10203,7 @@ Ontologia:
           req.classificação.código: "Regex 3E\.14\.02(\.[0-9]{2})*"
           ids.id: "BIM_BR - RQ_PAR_029"
           ids.nome: "BIM_BR - RQ_PAR_029"
-          req.instrução: "Em Fase: F6 - Código: A-01 - Objeto: Parede de vedação - Tratar: IDS_EAP - Detalhe: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
+          req.instrução: "Em Fase: F6 - Código: A-01 - Objeto: Parede de vedação - Tratar: IDS_EAP - Detalhe: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15) - Verificado por IDS complementar."
           req.pset: "Pset_WallCommon"
           req.propriedade.nome: "Reference"
           req.propriedade.tipo: "IFCIDENTIFIER"
@@ -10216,7 +10216,7 @@ Ontologia:
           é.pertencente.a: "BR_Req_de_Parede"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F6 - Código: A-01 - Objeto: Parede de vedação - Tratar: IDS_CEX - Detalhe: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
+          ids.descrição: "Em Fase: F6 - Código: A-01 - Objeto: Parede de vedação - Tratar: IDS_CEX - Detalhe: Só com U-10 ativado (RQ-10.14) - Verificado por IDS complementar."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCWALL"
           ids.entidade.tipo: "[ STANDARD | PARTITIONING ]"
@@ -10229,7 +10229,7 @@ Ontologia:
           req.classificação.código: "Regex 3E\.14\.02(\.[0-9]{2})*"
           ids.id: "BIM_BR - RQ_PAR_030"
           ids.nome: "BIM_BR - RQ_PAR_030"
-          req.instrução: "Em Fase: F6 - Código: A-01 - Objeto: Parede de vedação - Tratar: IDS_CEX - Detalhe: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
+          req.instrução: "Em Fase: F6 - Código: A-01 - Objeto: Parede de vedação - Tratar: IDS_CEX - Detalhe: Só com U-10 ativado (RQ-10.14) - Verificado por IDS complementar."
           req.pset: "Pset_WallCommon"
           req.propriedade.nome: "Reference"
           req.propriedade.tipo: "IFCIDENTIFIER"
@@ -10242,7 +10242,7 @@ Ontologia:
           é.pertencente.a: "BR_Req_de_Parede"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F6 - Código: A-01 - Objeto: Parede de vedação - Tratar: IDS_CEX - Detalhe: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
+          ids.descrição: "Em Fase: F6 - Código: A-01 - Objeto: Parede de vedação - Tratar: IDS_CEX - Detalhe: Só com U-10 ativado (RQ-10.14) - Verificado por IDS complementar."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCWALL"
           ids.entidade.tipo: "[ STANDARD | PARTITIONING ]"
@@ -10255,7 +10255,7 @@ Ontologia:
           req.classificação.código: "Regex 3E\.14\.02(\.[0-9]{2})*"
           ids.id: "BIM_BR - RQ_PAR_031"
           ids.nome: "BIM_BR - RQ_PAR_031"
-          req.instrução: "Em Fase: F6 - Código: A-01 - Objeto: Parede de vedação - Tratar: IDS_CEX - Detalhe: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
+          req.instrução: "Em Fase: F6 - Código: A-01 - Objeto: Parede de vedação - Tratar: IDS_CEX - Detalhe: Só com U-10 ativado (RQ-10.14) - Verificado por IDS complementar."
           req.pset: "Pset_WallCommon"
           req.propriedade.nome: "Reference"
           req.propriedade.tipo: "IFCIDENTIFIER"
@@ -10268,7 +10268,7 @@ Ontologia:
           é.pertencente.a: "BR_Req_de_Parede"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F0 - Código: A-01 - Objeto: Parede de vedação - Tratar: Esquema - Detalhe: GlobalId é obrigatório no IFC; estabilidade entre revisões é verificada por comparação (Verificação_T)."
+          ids.descrição: "Em Fase: F0 - Código: A-01 - Objeto: Parede de vedação - Tratar: Esquema - Detalhe: GlobalId obrigatório - Estabilidade entre revisões verificada por comparação (Verificação_T)."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCWALL"
           ids.entidade.tipo: "[ STANDARD | PARTITIONING ]"
@@ -10281,7 +10281,7 @@ Ontologia:
           req.classificação.código: "Regex 3E\.14\.02(\.[0-9]{2})*"
           ids.id: "BIM_BR - RQ_PAR_032"
           ids.nome: "BIM_BR - RQ_PAR_032"
-          req.instrução: "Em Fase: F0 - Código: A-01 - Objeto: Parede de vedação - Tratar: Esquema - Detalhe: GlobalId é obrigatório no IFC; estabilidade entre revisões é verificada por comparação (Verificação_T)."
+          req.instrução: "Em Fase: F0 - Código: A-01 - Objeto: Parede de vedação - Tratar: Esquema - Detalhe: GlobalId obrigatório - Estabilidade entre revisões verificada por comparação (Verificação_T)."
 
     - Indivíduo:
         nome: RQ_PAR_033
@@ -10334,7 +10334,7 @@ Ontologia:
           é.pertencente.a: "BR_Req_de_Parede"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F2 - Código: A-01 - Objeto: Parede de vedação - Tratar: Esquema - Detalhe: GlobalId é obrigatório no IFC; estabilidade entre revisões é verificada por comparação (Verificação_T)."
+          ids.descrição: "Em Fase: F2 - Código: A-01 - Objeto: Parede de vedação - Tratar: Esquema - Detalhe: GlobalId obrigatório - Estabilidade entre revisões verificada por comparação (Verificação_T)."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCWALL"
           ids.entidade.tipo: "[ STANDARD | PARTITIONING ]"
@@ -10347,7 +10347,7 @@ Ontologia:
           req.classificação.código: "Regex 3E\.14\.02(\.[0-9]{2})*"
           ids.id: "BIM_BR - RQ_PAR_035"
           ids.nome: "BIM_BR - RQ_PAR_035"
-          req.instrução: "Em Fase: F2 - Código: A-01 - Objeto: Parede de vedação - Tratar: Esquema - Detalhe: GlobalId é obrigatório no IFC; estabilidade entre revisões é verificada por comparação (Verificação_T)."
+          req.instrução: "Em Fase: F2 - Código: A-01 - Objeto: Parede de vedação - Tratar: Esquema - Detalhe: GlobalId obrigatório - Estabilidade entre revisões verificada por comparação (Verificação_T)."
 
     - Indivíduo:
         nome: RQ_PAR_036
@@ -10378,7 +10378,7 @@ Ontologia:
           é.pertencente.a: "BR_Req_de_Parede"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F3 - Código: A-01 - Objeto: Parede de vedação - Tratar: Esquema - Detalhe: GlobalId é obrigatório no IFC; estabilidade entre revisões é verificada por comparação (Verificação_T)."
+          ids.descrição: "Em Fase: F3 - Código: A-01 - Objeto: Parede de vedação - Tratar: Esquema - Detalhe: GlobalId obrigatório - Estabilidade entre revisões verificada por comparação (Verificação_T)."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCWALL"
           ids.entidade.tipo: "[ STANDARD | PARTITIONING ]"
@@ -10391,7 +10391,7 @@ Ontologia:
           req.classificação.código: "Regex 3E\.14\.02(\.[0-9]{2})*"
           ids.id: "BIM_BR - RQ_PAR_037"
           ids.nome: "BIM_BR - RQ_PAR_037"
-          req.instrução: "Em Fase: F3 - Código: A-01 - Objeto: Parede de vedação - Tratar: Esquema - Detalhe: GlobalId é obrigatório no IFC; estabilidade entre revisões é verificada por comparação (Verificação_T)."
+          req.instrução: "Em Fase: F3 - Código: A-01 - Objeto: Parede de vedação - Tratar: Esquema - Detalhe: GlobalId obrigatório - Estabilidade entre revisões verificada por comparação (Verificação_T)."
 
     - Indivíduo:
         nome: RQ_PAR_038
@@ -10444,7 +10444,7 @@ Ontologia:
           é.pertencente.a: "BR_Req_de_Parede"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F4 - Código: A-01 - Objeto: Parede de vedação - Tratar: Esquema - Detalhe: GlobalId é obrigatório no IFC; estabilidade entre revisões é verificada por comparação (Verificação_T)."
+          ids.descrição: "Em Fase: F4 - Código: A-01 - Objeto: Parede de vedação - Tratar: Esquema - Detalhe: GlobalId obrigatório - Estabilidade entre revisões verificada por comparação (Verificação_T)."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCWALL"
           ids.entidade.tipo: "[ STANDARD | PARTITIONING ]"
@@ -10457,7 +10457,7 @@ Ontologia:
           req.classificação.código: "Regex 3E\.14\.02(\.[0-9]{2})*"
           ids.id: "BIM_BR - RQ_PAR_040"
           ids.nome: "BIM_BR - RQ_PAR_040"
-          req.instrução: "Em Fase: F4 - Código: A-01 - Objeto: Parede de vedação - Tratar: Esquema - Detalhe: GlobalId é obrigatório no IFC; estabilidade entre revisões é verificada por comparação (Verificação_T)."
+          req.instrução: "Em Fase: F4 - Código: A-01 - Objeto: Parede de vedação - Tratar: Esquema - Detalhe: GlobalId obrigatório - Estabilidade entre revisões verificada por comparação (Verificação_T)."
 
     - Indivíduo:
         nome: RQ_PAR_041
@@ -10510,7 +10510,7 @@ Ontologia:
           é.pertencente.a: "BR_Req_de_Parede"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F5 - Código: A-01 - Objeto: Parede de vedação - Tratar: Esquema - Detalhe: GlobalId é obrigatório no IFC; estabilidade entre revisões é verificada por comparação (Verificação_T)."
+          ids.descrição: "Em Fase: F5 - Código: A-01 - Objeto: Parede de vedação - Tratar: Esquema - Detalhe: GlobalId obrigatório - Estabilidade entre revisões verificada por comparação (Verificação_T)."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCWALL"
           ids.entidade.tipo: "[ STANDARD | PARTITIONING ]"
@@ -10523,7 +10523,7 @@ Ontologia:
           req.classificação.código: "Regex 3E\.14\.02(\.[0-9]{2})*"
           ids.id: "BIM_BR - RQ_PAR_043"
           ids.nome: "BIM_BR - RQ_PAR_043"
-          req.instrução: "Em Fase: F5 - Código: A-01 - Objeto: Parede de vedação - Tratar: Esquema - Detalhe: GlobalId é obrigatório no IFC; estabilidade entre revisões é verificada por comparação (Verificação_T)."
+          req.instrução: "Em Fase: F5 - Código: A-01 - Objeto: Parede de vedação - Tratar: Esquema - Detalhe: GlobalId obrigatório - Estabilidade entre revisões verificada por comparação (Verificação_T)."
 
     - Indivíduo:
         nome: RQ_PAR_044
@@ -10576,7 +10576,7 @@ Ontologia:
           é.pertencente.a: "BR_Req_de_Parede"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F6 - Código: A-01 - Objeto: Parede de vedação - Tratar: Esquema - Detalhe: GlobalId é obrigatório no IFC; estabilidade entre revisões é verificada por comparação (Verificação_T)."
+          ids.descrição: "Em Fase: F6 - Código: A-01 - Objeto: Parede de vedação - Tratar: Esquema - Detalhe: GlobalId obrigatório - Estabilidade entre revisões verificada por comparação (Verificação_T)."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCWALL"
           ids.entidade.tipo: "[ STANDARD | PARTITIONING ]"
@@ -10589,7 +10589,7 @@ Ontologia:
           req.classificação.código: "Regex 3E\.14\.02(\.[0-9]{2})*"
           ids.id: "BIM_BR - RQ_PAR_046"
           ids.nome: "BIM_BR - RQ_PAR_046"
-          req.instrução: "Em Fase: F6 - Código: A-01 - Objeto: Parede de vedação - Tratar: Esquema - Detalhe: GlobalId é obrigatório no IFC; estabilidade entre revisões é verificada por comparação (Verificação_T)."
+          req.instrução: "Em Fase: F6 - Código: A-01 - Objeto: Parede de vedação - Tratar: Esquema - Detalhe: GlobalId obrigatório - Estabilidade entre revisões verificada por comparação (Verificação_T)."
 
     - Indivíduo:
         nome: RQ_PAR_047
@@ -10642,7 +10642,7 @@ Ontologia:
           é.pertencente.a: "BR_Req_de_Parede"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F7 - Código: A-01 - Objeto: Parede de vedação - Tratar: Esquema - Detalhe: GlobalId é obrigatório no IFC; estabilidade entre revisões é verificada por comparação (Verificação_T)."
+          ids.descrição: "Em Fase: F7 - Código: A-01 - Objeto: Parede de vedação - Tratar: Esquema - Detalhe: GlobalId obrigatório - Estabilidade entre revisões verificada por comparação (Verificação_T)."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCWALL"
           ids.entidade.tipo: "[ STANDARD | PARTITIONING ]"
@@ -10655,7 +10655,7 @@ Ontologia:
           req.classificação.código: "Regex 3E\.14\.02(\.[0-9]{2})*"
           ids.id: "BIM_BR - RQ_PAR_049"
           ids.nome: "BIM_BR - RQ_PAR_049"
-          req.instrução: "Em Fase: F7 - Código: A-01 - Objeto: Parede de vedação - Tratar: Esquema - Detalhe: GlobalId é obrigatório no IFC; estabilidade entre revisões é verificada por comparação (Verificação_T)."
+          req.instrução: "Em Fase: F7 - Código: A-01 - Objeto: Parede de vedação - Tratar: Esquema - Detalhe: GlobalId obrigatório - Estabilidade entre revisões verificada por comparação (Verificação_T)."
 
     - Indivíduo:
         nome: RQ_PAR_050
@@ -10708,7 +10708,7 @@ Ontologia:
           é.pertencente.a: "BR_Req_de_Parede"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F0 - Código: A-01 - Objeto: Parede de vedação - Tratar: IDS_F0 - Detalhe: Presença de classificação exigida; sistema declarado na ficha e fases do Apêndice C (RQ-6.12); código da tabela de correspondência, admitido o nível superior quando o sistema não detalhar (RQ-6.13), conferidos pela parte requerente ou por IDS próprio do órgão."
+          ids.descrição: "Em Fase: F0 - Código: A-01 - Objeto: Parede de vedação - Tratar: IDS_F0 - Detalhe: Classificação exigida - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12); código da tabela de correspondência, admitido o nível superior quando o sistema não detalhar (RQ-6.13), conferidos pela parte requerente ou por IDS próprio do órgão."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCWALL"
           ids.entidade.tipo: "[ STANDARD | PARTITIONING ]"
@@ -10721,7 +10721,7 @@ Ontologia:
           req.classificação.código: "Regex 3E\.14\.02(\.[0-9]{2})*"
           ids.id: "BIM_BR - RQ_PAR_052"
           ids.nome: "BIM_BR - RQ_PAR_052"
-          req.instrução: "Em Fase: F0 - Código: A-01 - Objeto: Parede de vedação - Tratar: IDS_F0 - Detalhe: Presença de classificação exigida; sistema declarado na ficha e fases do Apêndice C (RQ-6.12); código da tabela de correspondência, admitido o nível superior quando o sistema não detalhar (RQ-6.13), conferidos pela parte requerente ou por IDS próprio do órgão."
+          req.instrução: "Em Fase: F0 - Código: A-01 - Objeto: Parede de vedação - Tratar: IDS_F0 - Detalhe: Classificação exigida - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12); código da tabela de correspondência, admitido o nível superior quando o sistema não detalhar (RQ-6.13), conferidos pela parte requerente ou por IDS próprio do órgão."
 
     - Indivíduo:
         nome: RQ_PAR_053
@@ -10730,7 +10730,7 @@ Ontologia:
           é.pertencente.a: "BR_Req_de_Parede"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F3 - Código: A-01 - Objeto: Parede de vedação - Tratar: IDS_F3 - Detalhe: Presença de classificação exigida; sistema declarado na ficha e fases do Apêndice C (RQ-6.12); código da tabela de correspondência, admitido o nível superior quando o sistema não detalhar (RQ-6.13), conferidos pela parte requerente ou por IDS próprio do órgão."
+          ids.descrição: "Em Fase: F3 - Código: A-01 - Objeto: Parede de vedação - Tratar: IDS_F3 - Detalhe: Classificação exigida - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12); código da tabela de correspondência, admitido o nível superior quando o sistema não detalhar (RQ-6.13), conferidos pela parte requerente ou por IDS próprio do órgão."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCWALL"
           ids.entidade.tipo: "[ STANDARD | PARTITIONING ]"
@@ -10743,7 +10743,7 @@ Ontologia:
           req.classificação.código: "Regex 3E\.14\.02(\.[0-9]{2})*"
           ids.id: "BIM_BR - RQ_PAR_053"
           ids.nome: "BIM_BR - RQ_PAR_053"
-          req.instrução: "Em Fase: F3 - Código: A-01 - Objeto: Parede de vedação - Tratar: IDS_F3 - Detalhe: Presença de classificação exigida; sistema declarado na ficha e fases do Apêndice C (RQ-6.12); código da tabela de correspondência, admitido o nível superior quando o sistema não detalhar (RQ-6.13), conferidos pela parte requerente ou por IDS próprio do órgão."
+          req.instrução: "Em Fase: F3 - Código: A-01 - Objeto: Parede de vedação - Tratar: IDS_F3 - Detalhe: Classificação exigida - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12); código da tabela de correspondência, admitido o nível superior quando o sistema não detalhar (RQ-6.13), conferidos pela parte requerente ou por IDS próprio do órgão."
 
     - Indivíduo:
         nome: RQ_PAR_054
@@ -10752,7 +10752,7 @@ Ontologia:
           é.pertencente.a: "BR_Req_de_Parede"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F4 - Código: A-01 - Objeto: Parede de vedação - Tratar: IDS_F4 - Detalhe: Presença de classificação exigida; sistema declarado na ficha e fases do Apêndice C (RQ-6.12); código da tabela de correspondência, admitido o nível superior quando o sistema não detalhar (RQ-6.13), conferidos pela parte requerente ou por IDS próprio do órgão."
+          ids.descrição: "Em Fase: F4 - Código: A-01 - Objeto: Parede de vedação - Tratar: IDS_F4 - Detalhe: Classificação exigida - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12); código da tabela de correspondência, admitido o nível superior quando o sistema não detalhar (RQ-6.13), conferidos pela parte requerente ou por IDS próprio do órgão."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCWALL"
           ids.entidade.tipo: "[ STANDARD | PARTITIONING ]"
@@ -10765,7 +10765,7 @@ Ontologia:
           req.classificação.código: "Regex 3E\.14\.02(\.[0-9]{2})*"
           ids.id: "BIM_BR - RQ_PAR_054"
           ids.nome: "BIM_BR - RQ_PAR_054"
-          req.instrução: "Em Fase: F4 - Código: A-01 - Objeto: Parede de vedação - Tratar: IDS_F4 - Detalhe: Presença de classificação exigida; sistema declarado na ficha e fases do Apêndice C (RQ-6.12); código da tabela de correspondência, admitido o nível superior quando o sistema não detalhar (RQ-6.13), conferidos pela parte requerente ou por IDS próprio do órgão."
+          req.instrução: "Em Fase: F4 - Código: A-01 - Objeto: Parede de vedação - Tratar: IDS_F4 - Detalhe: Classificação exigida - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12); código da tabela de correspondência, admitido o nível superior quando o sistema não detalhar (RQ-6.13), conferidos pela parte requerente ou por IDS próprio do órgão."
 
     - Indivíduo:
         nome: RQ_PAR_055
@@ -10774,7 +10774,7 @@ Ontologia:
           é.pertencente.a: "BR_Req_de_Parede"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F5 - Código: A-01 - Objeto: Parede de vedação - Tratar: IDS_F5 - Detalhe: Presença de classificação exigida; sistema declarado na ficha e fases do Apêndice C (RQ-6.12); código da tabela de correspondência, admitido o nível superior quando o sistema não detalhar (RQ-6.13), conferidos pela parte requerente ou por IDS próprio do órgão."
+          ids.descrição: "Em Fase: F5 - Código: A-01 - Objeto: Parede de vedação - Tratar: IDS_F5 - Detalhe: Classificação exigida - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12); código da tabela de correspondência, admitido o nível superior quando o sistema não detalhar (RQ-6.13), conferidos pela parte requerente ou por IDS próprio do órgão."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCWALL"
           ids.entidade.tipo: "[ STANDARD | PARTITIONING ]"
@@ -10787,7 +10787,7 @@ Ontologia:
           req.classificação.código: "Regex 3E\.14\.02(\.[0-9]{2})*"
           ids.id: "BIM_BR - RQ_PAR_055"
           ids.nome: "BIM_BR - RQ_PAR_055"
-          req.instrução: "Em Fase: F5 - Código: A-01 - Objeto: Parede de vedação - Tratar: IDS_F5 - Detalhe: Presença de classificação exigida; sistema declarado na ficha e fases do Apêndice C (RQ-6.12); código da tabela de correspondência, admitido o nível superior quando o sistema não detalhar (RQ-6.13), conferidos pela parte requerente ou por IDS próprio do órgão."
+          req.instrução: "Em Fase: F5 - Código: A-01 - Objeto: Parede de vedação - Tratar: IDS_F5 - Detalhe: Classificação exigida - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12); código da tabela de correspondência, admitido o nível superior quando o sistema não detalhar (RQ-6.13), conferidos pela parte requerente ou por IDS próprio do órgão."
 
     - Indivíduo:
         nome: RQ_PAR_056
@@ -10796,7 +10796,7 @@ Ontologia:
           é.pertencente.a: "BR_Req_de_Parede"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F6 - Código: A-01 - Objeto: Parede de vedação - Tratar: IDS_F6 - Detalhe: Presença de classificação exigida; sistema declarado na ficha e fases do Apêndice C (RQ-6.12); código da tabela de correspondência, admitido o nível superior quando o sistema não detalhar (RQ-6.13), conferidos pela parte requerente ou por IDS próprio do órgão."
+          ids.descrição: "Em Fase: F6 - Código: A-01 - Objeto: Parede de vedação - Tratar: IDS_F6 - Detalhe: Classificação exigida - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12); código da tabela de correspondência, admitido o nível superior quando o sistema não detalhar (RQ-6.13), conferidos pela parte requerente ou por IDS próprio do órgão."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCWALL"
           ids.entidade.tipo: "[ STANDARD | PARTITIONING ]"
@@ -10809,7 +10809,7 @@ Ontologia:
           req.classificação.código: "Regex 3E\.14\.02(\.[0-9]{2})*"
           ids.id: "BIM_BR - RQ_PAR_056"
           ids.nome: "BIM_BR - RQ_PAR_056"
-          req.instrução: "Em Fase: F6 - Código: A-01 - Objeto: Parede de vedação - Tratar: IDS_F6 - Detalhe: Presença de classificação exigida; sistema declarado na ficha e fases do Apêndice C (RQ-6.12); código da tabela de correspondência, admitido o nível superior quando o sistema não detalhar (RQ-6.13), conferidos pela parte requerente ou por IDS próprio do órgão."
+          req.instrução: "Em Fase: F6 - Código: A-01 - Objeto: Parede de vedação - Tratar: IDS_F6 - Detalhe: Classificação exigida - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12); código da tabela de correspondência, admitido o nível superior quando o sistema não detalhar (RQ-6.13), conferidos pela parte requerente ou por IDS próprio do órgão."
 
     - Indivíduo:
         nome: RQ_PAR_057
@@ -10818,7 +10818,7 @@ Ontologia:
           é.pertencente.a: "BR_Req_de_Parede"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F7 - Código: A-01 - Objeto: Parede de vedação - Tratar: IDS_F7 - Detalhe: Presença de classificação exigida; sistema declarado na ficha e fases do Apêndice C (RQ-6.12); código da tabela de correspondência, admitido o nível superior quando o sistema não detalhar (RQ-6.13), conferidos pela parte requerente ou por IDS próprio do órgão."
+          ids.descrição: "Em Fase: F7 - Código: A-01 - Objeto: Parede de vedação - Tratar: IDS_F7 - Detalhe: Classificação exigida - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12); código da tabela de correspondência, admitido o nível superior quando o sistema não detalhar (RQ-6.13), conferidos pela parte requerente ou por IDS próprio do órgão."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCWALL"
           ids.entidade.tipo: "[ STANDARD | PARTITIONING ]"
@@ -10831,7 +10831,7 @@ Ontologia:
           req.classificação.código: "Regex 3E\.14\.02(\.[0-9]{2})*"
           ids.id: "BIM_BR - RQ_PAR_057"
           ids.nome: "BIM_BR - RQ_PAR_057"
-          req.instrução: "Em Fase: F7 - Código: A-01 - Objeto: Parede de vedação - Tratar: IDS_F7 - Detalhe: Presença de classificação exigida; sistema declarado na ficha e fases do Apêndice C (RQ-6.12); código da tabela de correspondência, admitido o nível superior quando o sistema não detalhar (RQ-6.13), conferidos pela parte requerente ou por IDS próprio do órgão."
+          req.instrução: "Em Fase: F7 - Código: A-01 - Objeto: Parede de vedação - Tratar: IDS_F7 - Detalhe: Classificação exigida - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12); código da tabela de correspondência, admitido o nível superior quando o sistema não detalhar (RQ-6.13), conferidos pela parte requerente ou por IDS próprio do órgão."
 
     - Indivíduo:
         nome: RQ_PAR_058
@@ -11228,5 +11228,1164 @@ Ontologia:
           ids.id: "BIM_BR - RQ_PAR_075"
           ids.nome: "BIM_BR - RQ_PAR_075"
           req.instrução: "Em Fase: F6 - Código: A-01 - Objeto: Parede de vedação - Tratar: IDS_F6 - Detalhe: Presença de material; composição verificada na Verificação_T."
+
+    - Indivíduo:
+        nome: BR_Req_de_Cobertura
+        classe: BR.Arquitetura
+        Fatos:
+          é.pertencente.a: "BR_Req_Nacional"
+          ids.descrição: "Conteiner de especificação das Coberturas e Telhados do projeto. Em Fase de desenvolvimento."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCROOF"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - BR_Req_de_Cobertura"
+          ids.nome: "BIM_BR - BR_Req_de_Cobertura"
+          req.instrução: "Conteiner de especificação das Coberturas e Telhados do projeto. Em Fase de desenvolvimento."
+
+    - Indivíduo:
+        nome: Req_COB_001
+        classe: BR.A.Cobertura
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Cobertura"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F3 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15) - Verificado por IDS complementar."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCROOF"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_COB_001"
+          ids.nome: "BIM_BR - Req_COB_001"
+          req.instrução: "Em Fase: F3 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15) - Verificado por IDS complementar."
+          req.pset: "CPset_CoberturaCustomizados"
+          req.propriedade.nome: "CodigoEAP"
+          req.propriedade.tipo: "IFCLABEL"
+
+    - Indivíduo:
+        nome: Req_COB_002
+        classe: BR.A.Cobertura
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Cobertura"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F4 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15) - Verificado por IDS complementar."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCROOF"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_COB_002"
+          ids.nome: "BIM_BR - Req_COB_002"
+          req.instrução: "Em Fase: F4 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15) - Verificado por IDS complementar."
+          req.pset: "CPset_CoberturaCustomizados"
+          req.propriedade.nome: "CodigoEAP"
+          req.propriedade.tipo: "IFCLABEL"
+
+    - Indivíduo:
+        nome: Req_COB_003
+        classe: BR.A.Cobertura
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Cobertura"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F5 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15) - Verificado por IDS complementar."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCROOF"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_COB_003"
+          ids.nome: "BIM_BR - Req_COB_003"
+          req.instrução: "Em Fase: F5 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15) - Verificado por IDS complementar."
+          req.pset: "CPset_CoberturaCustomizados"
+          req.propriedade.nome: "CodigoEAP"
+          req.propriedade.tipo: "IFCLABEL"
+
+    - Indivíduo:
+        nome: Req_COB_004
+        classe: BR.A.Cobertura
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Cobertura"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F6 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15) - Verificado por IDS complementar."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCROOF"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_COB_004"
+          ids.nome: "BIM_BR - Req_COB_004"
+          req.instrução: "Em Fase: F6 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15) - Verificado por IDS complementar."
+          req.pset: "CPset_CoberturaCustomizados"
+          req.propriedade.nome: "CodigoEAP"
+          req.propriedade.tipo: "IFCLABEL"
+
+    - Indivíduo:
+        nome: Req_COB_005
+        classe: BR.A.Cobertura
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Cobertura"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F5 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14) - Verificado por IDS complementar."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCROOF"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_COB_005"
+          ids.nome: "BIM_BR - Req_COB_005"
+          req.instrução: "Em Fase: F5 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14) - Verificado por IDS complementar."
+          req.pset: "CPset_CoberturaCustomizados"
+          req.propriedade.nome: "DataConclusao"
+          req.propriedade.tipo: "IFCLABEL"
+
+    - Indivíduo:
+        nome: Req_COB_006
+        classe: BR.A.Cobertura
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Cobertura"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F6 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14) - Verificado por IDS complementar."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCROOF"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_COB_006"
+          ids.nome: "BIM_BR - Req_COB_006"
+          req.instrução: "Em Fase: F6 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14) - Verificado por IDS complementar."
+          req.pset: "CPset_CoberturaCustomizados"
+          req.propriedade.nome: "DataConclusao"
+          req.propriedade.tipo: "IFCLABEL"
+
+    - Indivíduo:
+        nome: Req_COB_007
+        classe: BR.A.Cobertura
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Cobertura"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F5 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14) - Verificado por IDS complementar."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCROOF"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_COB_007"
+          ids.nome: "BIM_BR - Req_COB_007"
+          req.instrução: "Em Fase: F5 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14) - Verificado por IDS complementar."
+          req.pset: "CPset_CoberturaCustomizados"
+          req.propriedade.nome: "StatusExecucao"
+          req.propriedade.tipo: "IFCLABEL"
+
+    - Indivíduo:
+        nome: Req_COB_008
+        classe: BR.A.Cobertura
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Cobertura"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F6 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14) - Verificado por IDS complementar."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCROOF"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_COB_008"
+          ids.nome: "BIM_BR - Req_COB_008"
+          req.instrução: "Em Fase: F6 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14) - Verificado por IDS complementar."
+          req.pset: "CPset_CoberturaCustomizados"
+          req.propriedade.nome: "StatusExecucao"
+          req.propriedade.tipo: "IFCLABEL"
+
+    - Indivíduo:
+        nome: Req_COB_009
+        classe: BR.A.Cobertura
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Cobertura"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F0 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: Esquema - Requisito: GlobalId obrigatório - Estabilidade entre revisões verificada por comparação (Verificação_T)."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCROOF"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "GlobalId"
+          req.atributo.valor: "null"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_COB_009"
+          ids.nome: "BIM_BR - Req_COB_009"
+          req.instrução: "Em Fase: F0 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: Esquema - Requisito: GlobalId obrigatório - Estabilidade entre revisões verificada por comparação (Verificação_T)."
+
+    - Indivíduo:
+        nome: Req_COB_010
+        classe: BR.A.Cobertura
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Cobertura"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F2 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: Esquema - Requisito: GlobalId obrigatório - Estabilidade entre revisões verificada por comparação (Verificação_T)."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCROOF"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "GlobalId"
+          req.atributo.valor: "null"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_COB_010"
+          ids.nome: "BIM_BR - Req_COB_010"
+          req.instrução: "Em Fase: F2 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: Esquema - Requisito: GlobalId obrigatório - Estabilidade entre revisões verificada por comparação (Verificação_T)."
+
+    - Indivíduo:
+        nome: Req_COB_011
+        classe: BR.A.Cobertura
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Cobertura"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F3 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: Esquema - Requisito: GlobalId obrigatório - Estabilidade entre revisões verificada por comparação (Verificação_T)."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCROOF"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "GlobalId"
+          req.atributo.valor: "null"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_COB_011"
+          ids.nome: "BIM_BR - Req_COB_011"
+          req.instrução: "Em Fase: F3 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: Esquema - Requisito: GlobalId obrigatório - Estabilidade entre revisões verificada por comparação (Verificação_T)."
+
+    - Indivíduo:
+        nome: Req_COB_012
+        classe: BR.A.Cobertura
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Cobertura"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F4 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: Esquema - Requisito: GlobalId obrigatório - Estabilidade entre revisões verificada por comparação (Verificação_T)."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCROOF"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "GlobalId"
+          req.atributo.valor: "null"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_COB_012"
+          ids.nome: "BIM_BR - Req_COB_012"
+          req.instrução: "Em Fase: F4 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: Esquema - Requisito: GlobalId obrigatório - Estabilidade entre revisões verificada por comparação (Verificação_T)."
+
+    - Indivíduo:
+        nome: Req_COB_013
+        classe: BR.A.Cobertura
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Cobertura"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F5 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: Esquema - Requisito: GlobalId obrigatório - Estabilidade entre revisões verificada por comparação (Verificação_T)."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCROOF"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "GlobalId"
+          req.atributo.valor: "null"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_COB_013"
+          ids.nome: "BIM_BR - Req_COB_013"
+          req.instrução: "Em Fase: F5 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: Esquema - Requisito: GlobalId obrigatório - Estabilidade entre revisões verificada por comparação (Verificação_T)."
+
+    - Indivíduo:
+        nome: Req_COB_014
+        classe: BR.A.Cobertura
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Cobertura"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F6 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: Esquema - Requisito: GlobalId obrigatório - Estabilidade entre revisões verificada por comparação (Verificação_T)."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCROOF"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "GlobalId"
+          req.atributo.valor: "null"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_COB_014"
+          ids.nome: "BIM_BR - Req_COB_014"
+          req.instrução: "Em Fase: F6 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: Esquema - Requisito: GlobalId obrigatório - Estabilidade entre revisões verificada por comparação (Verificação_T)."
+
+    - Indivíduo:
+        nome: Req_COB_015
+        classe: BR.A.Cobertura
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Cobertura"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F7 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: Esquema - Requisito: GlobalId obrigatório - Estabilidade entre revisões verificada por comparação (Verificação_T)."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCROOF"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "GlobalId"
+          req.atributo.valor: "null"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_COB_015"
+          ids.nome: "BIM_BR - Req_COB_015"
+          req.instrução: "Em Fase: F7 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: Esquema - Requisito: GlobalId obrigatório - Estabilidade entre revisões verificada por comparação (Verificação_T)."
+
+    - Indivíduo:
+        nome: Req_COB_016
+        classe: BR.A.Cobertura
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Cobertura"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F0 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F0 - Requisito: Atributo deve estar presente."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCROOF"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "Name"
+          req.atributo.valor: "null"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_COB_016"
+          ids.nome: "BIM_BR - Req_COB_016"
+          req.instrução: "Em Fase: F0 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F0 - Requisito: Atributo deve estar presente."
+
+    - Indivíduo:
+        nome: Req_COB_017
+        classe: BR.A.Cobertura
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Cobertura"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F2 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F2 - Requisito: Atributo deve estar presente."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCROOF"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "Name"
+          req.atributo.valor: "null"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_COB_017"
+          ids.nome: "BIM_BR - Req_COB_017"
+          req.instrução: "Em Fase: F2 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F2 - Requisito: Atributo deve estar presente."
+
+    - Indivíduo:
+        nome: Req_COB_018
+        classe: BR.A.Cobertura
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Cobertura"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F3 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F3 - Requisito: Atributo deve estar presente."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCROOF"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "Name"
+          req.atributo.valor: "null"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_COB_018"
+          ids.nome: "BIM_BR - Req_COB_018"
+          req.instrução: "Em Fase: F3 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F3 - Requisito: Atributo deve estar presente."
+
+    - Indivíduo:
+        nome: Req_COB_019
+        classe: BR.A.Cobertura
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Cobertura"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F4 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F4 - Requisito: Atributo deve estar presente."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCROOF"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "Name"
+          req.atributo.valor: "null"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_COB_019"
+          ids.nome: "BIM_BR - Req_COB_019"
+          req.instrução: "Em Fase: F4 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F4 - Requisito: Atributo deve estar presente."
+
+    - Indivíduo:
+        nome: Req_COB_020
+        classe: BR.A.Cobertura
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Cobertura"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F5 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F5 - Requisito: Atributo deve estar presente."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCROOF"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "Name"
+          req.atributo.valor: "null"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_COB_020"
+          ids.nome: "BIM_BR - Req_COB_020"
+          req.instrução: "Em Fase: F5 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F5 - Requisito: Atributo deve estar presente."
+
+    - Indivíduo:
+        nome: Req_COB_021
+        classe: BR.A.Cobertura
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Cobertura"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F6 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F6 - Requisito: Atributo deve estar presente."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCROOF"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "Name"
+          req.atributo.valor: "null"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_COB_021"
+          ids.nome: "BIM_BR - Req_COB_021"
+          req.instrução: "Em Fase: F6 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F6 - Requisito: Atributo deve estar presente."
+
+    - Indivíduo:
+        nome: Req_COB_022
+        classe: BR.A.Cobertura
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Cobertura"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F7 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F7 - Requisito: Atributo deve estar presente."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCROOF"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "Name"
+          req.atributo.valor: "null"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_COB_022"
+          ids.nome: "BIM_BR - Req_COB_022"
+          req.instrução: "Em Fase: F7 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F7 - Requisito: Atributo deve estar presente."
+
+    - Indivíduo:
+        nome: Req_COB_023
+        classe: BR.A.Cobertura
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Cobertura"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F0 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F0 - Requisito: Atributo deve estar presente."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCROOF"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "PredefinedType"
+          req.atributo.valor: "null"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_COB_023"
+          ids.nome: "BIM_BR - Req_COB_023"
+          req.instrução: "Em Fase: F0 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F0 - Requisito: Atributo deve estar presente."
+
+    - Indivíduo:
+        nome: Req_COB_024
+        classe: BR.A.Cobertura
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Cobertura"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F3 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F3 - Requisito: Atributo deve estar presente."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCROOF"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "PredefinedType"
+          req.atributo.valor: "null"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_COB_024"
+          ids.nome: "BIM_BR - Req_COB_024"
+          req.instrução: "Em Fase: F3 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F3 - Requisito: Atributo deve estar presente."
+
+    - Indivíduo:
+        nome: Req_COB_025
+        classe: BR.A.Cobertura
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Cobertura"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F4 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F4 - Requisito: Atributo deve estar presente."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCROOF"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "PredefinedType"
+          req.atributo.valor: "null"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_COB_025"
+          ids.nome: "BIM_BR - Req_COB_025"
+          req.instrução: "Em Fase: F4 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F4 - Requisito: Atributo deve estar presente."
+
+    - Indivíduo:
+        nome: Req_COB_026
+        classe: BR.A.Cobertura
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Cobertura"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F5 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F5 - Requisito: Atributo deve estar presente."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCROOF"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "PredefinedType"
+          req.atributo.valor: "null"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_COB_026"
+          ids.nome: "BIM_BR - Req_COB_026"
+          req.instrução: "Em Fase: F5 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F5 - Requisito: Atributo deve estar presente."
+
+    - Indivíduo:
+        nome: Req_COB_027
+        classe: BR.A.Cobertura
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Cobertura"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F6 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F6 - Requisito: Atributo deve estar presente."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCROOF"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "PredefinedType"
+          req.atributo.valor: "null"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_COB_027"
+          ids.nome: "BIM_BR - Req_COB_027"
+          req.instrução: "Em Fase: F6 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F6 - Requisito: Atributo deve estar presente."
+
+    - Indivíduo:
+        nome: Req_COB_028
+        classe: BR.A.Cobertura
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Cobertura"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F7 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F7 - Requisito: Atributo deve estar presente."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCROOF"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "PredefinedType"
+          req.atributo.valor: "null"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_COB_028"
+          ids.nome: "BIM_BR - Req_COB_028"
+          req.instrução: "Em Fase: F7 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F7 - Requisito: Atributo deve estar presente."
+
+    - Indivíduo:
+        nome: Req_COB_029
+        classe: BR.A.Cobertura
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Cobertura"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F0 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F0 - Requisito: Classificação exigida - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCROOF"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "null"
+          req.cardinalidade: "required"
+          req.classificação.sistema: "NBR-15965-3E"
+          req.classificação.código: "Regex 3E\.14\.04(\.[0-9]{2})*"
+          ids.id: "BIM_BR - Req_COB_029"
+          ids.nome: "BIM_BR - Req_COB_029"
+          req.instrução: "Em Fase: F0 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F0 - Requisito: Classificação exigida - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+
+    - Indivíduo:
+        nome: Req_COB_030
+        classe: BR.A.Cobertura
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Cobertura"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F3 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F3 - Requisito: Classificação exigida - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCROOF"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "null"
+          req.cardinalidade: "required"
+          req.classificação.sistema: "NBR-15965-3E"
+          req.classificação.código: "Regex 3E\.14\.04(\.[0-9]{2})*"
+          ids.id: "BIM_BR - Req_COB_030"
+          ids.nome: "BIM_BR - Req_COB_030"
+          req.instrução: "Em Fase: F3 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F3 - Requisito: Classificação exigida - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+
+    - Indivíduo:
+        nome: Req_COB_031
+        classe: BR.A.Cobertura
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Cobertura"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F4 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F4 - Requisito: Classificação exigida - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCROOF"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "null"
+          req.cardinalidade: "required"
+          req.classificação.sistema: "NBR-15965-3E"
+          req.classificação.código: "Regex 3E\.14\.04(\.[0-9]{2})*"
+          ids.id: "BIM_BR - Req_COB_031"
+          ids.nome: "BIM_BR - Req_COB_031"
+          req.instrução: "Em Fase: F4 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F4 - Requisito: Classificação exigida - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+
+    - Indivíduo:
+        nome: Req_COB_032
+        classe: BR.A.Cobertura
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Cobertura"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F5 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F5 - Requisito: Classificação exigida - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCROOF"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "null"
+          req.cardinalidade: "required"
+          req.classificação.sistema: "NBR-15965-3E"
+          req.classificação.código: "Regex 3E\.14\.04(\.[0-9]{2})*"
+          ids.id: "BIM_BR - Req_COB_032"
+          ids.nome: "BIM_BR - Req_COB_032"
+          req.instrução: "Em Fase: F5 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F5 - Requisito: Classificação exigida - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+
+    - Indivíduo:
+        nome: Req_COB_033
+        classe: BR.A.Cobertura
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Cobertura"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F6 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F6 - Requisito: Classificação exigida - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCROOF"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "null"
+          req.cardinalidade: "required"
+          req.classificação.sistema: "NBR-15965-3E"
+          req.classificação.código: "Regex 3E\.14\.04(\.[0-9]{2})*"
+          ids.id: "BIM_BR - Req_COB_033"
+          ids.nome: "BIM_BR - Req_COB_033"
+          req.instrução: "Em Fase: F6 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F6 - Requisito: Classificação exigida - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+
+    - Indivíduo:
+        nome: Req_COB_034
+        classe: BR.A.Cobertura
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Cobertura"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F7 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F7 - Requisito: Classificação exigida - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCROOF"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "null"
+          req.cardinalidade: "required"
+          req.classificação.sistema: "NBR-15965-3E"
+          req.classificação.código: "Regex 3E\.14\.04(\.[0-9]{2})*"
+          ids.id: "BIM_BR - Req_COB_034"
+          ids.nome: "BIM_BR - Req_COB_034"
+          req.instrução: "Em Fase: F7 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F7 - Requisito: Classificação exigida - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+
+    - Indivíduo:
+        nome: Req_COB_035
+        classe: BR.A.Cobertura
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Cobertura"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F0 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F0 - Requisito:  parte do Andar."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCROOF"
+          req,parte.de: "IFCRELCONTAINEDINSPATIALSTRUCTURE"
+          req.parte.de: "IFCBUILDINGSTOREY"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_COB_035"
+          ids.nome: "BIM_BR - Req_COB_035"
+          req.instrução: "Em Fase: F0 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F0 - Requisito:  parte do Andar."
+
+    - Indivíduo:
+        nome: Req_COB_036
+        classe: BR.A.Cobertura
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Cobertura"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F2 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F2 - Requisito:  parte do Andar."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCROOF"
+          req,parte.de: "IFCRELCONTAINEDINSPATIALSTRUCTURE"
+          req.parte.de: "IFCBUILDINGSTOREY"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_COB_036"
+          ids.nome: "BIM_BR - Req_COB_036"
+          req.instrução: "Em Fase: F2 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F2 - Requisito:  parte do Andar."
+
+    - Indivíduo:
+        nome: Req_COB_037
+        classe: BR.A.Cobertura
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Cobertura"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F3 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F3 - Requisito:  parte do Andar."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCROOF"
+          req,parte.de: "IFCRELCONTAINEDINSPATIALSTRUCTURE"
+          req.parte.de: "IFCBUILDINGSTOREY"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_COB_037"
+          ids.nome: "BIM_BR - Req_COB_037"
+          req.instrução: "Em Fase: F3 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F3 - Requisito:  parte do Andar."
+
+    - Indivíduo:
+        nome: Req_COB_038
+        classe: BR.A.Cobertura
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Cobertura"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F4 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F4 - Requisito:  parte do Andar."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCROOF"
+          req,parte.de: "IFCRELCONTAINEDINSPATIALSTRUCTURE"
+          req.parte.de: "IFCBUILDINGSTOREY"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_COB_038"
+          ids.nome: "BIM_BR - Req_COB_038"
+          req.instrução: "Em Fase: F4 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F4 - Requisito:  parte do Andar."
+
+    - Indivíduo:
+        nome: Req_COB_039
+        classe: BR.A.Cobertura
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Cobertura"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F5 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F5 - Requisito:  parte do Andar."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCROOF"
+          req,parte.de: "IFCRELCONTAINEDINSPATIALSTRUCTURE"
+          req.parte.de: "IFCBUILDINGSTOREY"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_COB_039"
+          ids.nome: "BIM_BR - Req_COB_039"
+          req.instrução: "Em Fase: F5 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F5 - Requisito:  parte do Andar."
+
+    - Indivíduo:
+        nome: Req_COB_040
+        classe: BR.A.Cobertura
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Cobertura"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F6 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F6 - Requisito:  parte do Andar."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCROOF"
+          req,parte.de: "IFCRELCONTAINEDINSPATIALSTRUCTURE"
+          req.parte.de: "IFCBUILDINGSTOREY"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_COB_040"
+          ids.nome: "BIM_BR - Req_COB_040"
+          req.instrução: "Em Fase: F6 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F6 - Requisito:  parte do Andar."
+
+    - Indivíduo:
+        nome: Req_COB_041
+        classe: BR.A.Cobertura
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Cobertura"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F7 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F7 - Requisito:  parte do Andar."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCROOF"
+          req,parte.de: "IFCRELCONTAINEDINSPATIALSTRUCTURE"
+          req.parte.de: "IFCBUILDINGSTOREY"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "IfcRelContainedInSpatialStructure → IfcBuildingStorey"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_COB_041"
+          ids.nome: "BIM_BR - Req_COB_041"
+          req.instrução: "Em Fase: F7 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F7 - Requisito:  parte do Andar."
+
+    - Indivíduo:
+        nome: Req_COB_042
+        classe: BR.A.Cobertura
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Cobertura"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F0 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: Verificação_G - Requisito: Informação geométrica - Verificação de coordenação/inspeção, não IDS."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCROOF"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "G·3D·A"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_COB_042"
+          ids.nome: "BIM_BR - Req_COB_042"
+          req.instrução: "Em Fase: F0 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: Verificação_G - Requisito: Informação geométrica - Verificação de coordenação/inspeção, não IDS."
+
+    - Indivíduo:
+        nome: Req_COB_043
+        classe: BR.A.Cobertura
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Cobertura"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F2 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: Verificação_G - Requisito: Informação geométrica - Verificação de coordenação/inspeção, não IDS."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCROOF"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "G·3D·R"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_COB_043"
+          ids.nome: "BIM_BR - Req_COB_043"
+          req.instrução: "Em Fase: F2 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: Verificação_G - Requisito: Informação geométrica - Verificação de coordenação/inspeção, não IDS."
+
+    - Indivíduo:
+        nome: Req_COB_044
+        classe: BR.A.Cobertura
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Cobertura"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F3 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: Verificação_G - Requisito: Informação geométrica - Verificação de coordenação/inspeção, não IDS."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCROOF"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "G·3D·A"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_COB_044"
+          ids.nome: "BIM_BR - Req_COB_044"
+          req.instrução: "Em Fase: F3 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: Verificação_G - Requisito: Informação geométrica - Verificação de coordenação/inspeção, não IDS."
+
+    - Indivíduo:
+        nome: Req_COB_045
+        classe: BR.A.Cobertura
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Cobertura"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F4 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: Verificação_G - Requisito: Informação geométrica - Verificação de coordenação/inspeção, não IDS."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCROOF"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "E·3D·A"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_COB_045"
+          ids.nome: "BIM_BR - Req_COB_045"
+          req.instrução: "Em Fase: F4 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: Verificação_G - Requisito: Informação geométrica - Verificação de coordenação/inspeção, não IDS."
+
+    - Indivíduo:
+        nome: Req_COB_046
+        classe: BR.A.Cobertura
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Cobertura"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F5 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: Verificação_G - Requisito: Informação geométrica - Verificação de coordenação/inspeção, não IDS."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCROOF"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "E·3D·A"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_COB_046"
+          ids.nome: "BIM_BR - Req_COB_046"
+          req.instrução: "Em Fase: F5 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: Verificação_G - Requisito: Informação geométrica - Verificação de coordenação/inspeção, não IDS."
+
+    - Indivíduo:
+        nome: Req_COB_047
+        classe: BR.A.Cobertura
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Cobertura"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F6 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: Verificação_G - Requisito: Informação geométrica - Verificação de coordenação/inspeção, não IDS."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCROOF"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "E·3D·A"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_COB_047"
+          ids.nome: "BIM_BR - Req_COB_047"
+          req.instrução: "Em Fase: F6 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: Verificação_G - Requisito: Informação geométrica - Verificação de coordenação/inspeção, não IDS."
+
+    - Indivíduo:
+        nome: Req_COB_048
+        classe: BR.A.Cobertura
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Cobertura"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F7 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: Verificação_G - Requisito: Informação geométrica - Verificação de coordenação/inspeção, não IDS."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCROOF"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "E·3D·A"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_COB_048"
+          ids.nome: "BIM_BR - Req_COB_048"
+          req.instrução: "Em Fase: F7 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: Verificação_G - Requisito: Informação geométrica - Verificação de coordenação/inspeção, não IDS."
+
+    - Indivíduo:
+        nome: Req_COB_049
+        classe: BR.A.Cobertura
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Cobertura"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F3 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F3 - Requisito: de localização."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCROOF"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "IsExternal"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_COB_049"
+          ids.nome: "BIM_BR - Req_COB_049"
+          req.instrução: "Em Fase: F3 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F3 - Requisito: de localização."
+          req.pset: "Pset_RoofCommon"
+          req.propriedade.nome: "IsExternal"
+
+    - Indivíduo:
+        nome: Req_COB_050
+        classe: BR.A.Cobertura
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Cobertura"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F4 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F4 - Requisito: de localização."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCROOF"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "IsExternal"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_COB_050"
+          ids.nome: "BIM_BR - Req_COB_050"
+          req.instrução: "Em Fase: F4 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F4 - Requisito: de localização."
+          req.pset: "Pset_RoofCommon"
+          req.propriedade.nome: "IsExternal"
+
+    - Indivíduo:
+        nome: Req_COB_051
+        classe: BR.A.Cobertura
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Cobertura"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F5 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F5 - Requisito: de localização."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCROOF"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "IsExternal"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_COB_051"
+          ids.nome: "BIM_BR - Req_COB_051"
+          req.instrução: "Em Fase: F5 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F5 - Requisito: de localização."
+          req.pset: "Pset_RoofCommon"
+          req.propriedade.nome: "IsExternal"
+
+    - Indivíduo:
+        nome: Req_COB_052
+        classe: BR.A.Cobertura
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Cobertura"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F6 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F6 - Requisito: de localização."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCROOF"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "IsExternal"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_COB_052"
+          ids.nome: "BIM_BR - Req_COB_052"
+          req.instrução: "Em Fase: F6 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F6 - Requisito: de localização."
+          req.pset: "Pset_RoofCommon"
+          req.propriedade.nome: "IsExternal"
+
+    - Indivíduo:
+        nome: Req_COB_053
+        classe: BR.A.Cobertura
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Cobertura"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F4 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F4 - Requisito: de área neta."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCROOF"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "NetArea"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_COB_053"
+          ids.nome: "BIM_BR - Req_COB_053"
+          req.instrução: "Em Fase: F4 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F4 - Requisito: de área neta."
+          req.pset: "Qto_RoofBaseQuantities"
+          req.propriedade.nome: "NetArea"
+
+    - Indivíduo:
+        nome: Req_COB_054
+        classe: BR.A.Cobertura
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Cobertura"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F5 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F5 - Requisito: de área neta."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCROOF"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "NetArea"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_COB_054"
+          ids.nome: "BIM_BR - Req_COB_054"
+          req.instrução: "Em Fase: F5 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F5 - Requisito: de área neta."
+          req.pset: "Qto_RoofBaseQuantities"
+          req.propriedade.nome: "NetArea"
+
+    - Indivíduo:
+        nome: Req_COB_055
+        classe: BR.A.Cobertura
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Cobertura"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F6 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F6 - Requisito: de área neta."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCROOF"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "NetArea"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_COB_055"
+          ids.nome: "BIM_BR - Req_COB_055"
+          req.instrução: "Em Fase: F6 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F6 - Requisito: de área neta."
+          req.pset: "Qto_RoofBaseQuantities"
+          req.propriedade.nome: "NetArea"
+
+    - Indivíduo:
+        nome: Req_COB_056
+        classe: BR.A.Cobertura
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Cobertura"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F3 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F3 - Requisito: de área projetada."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCROOF"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "ProjectedArea"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_COB_056"
+          ids.nome: "BIM_BR - Req_COB_056"
+          req.instrução: "Em Fase: F3 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F3 - Requisito: de área projetada."
+          req.pset: "Qto_RoofBaseQuantities"
+          req.propriedade.nome: "ProjectedArea"
+
+    - Indivíduo:
+        nome: Req_COB_057
+        classe: BR.A.Cobertura
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Cobertura"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F4 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F4 - Requisito: de área projetada."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCROOF"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "ProjectedArea"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_COB_057"
+          ids.nome: "BIM_BR - Req_COB_057"
+          req.instrução: "Em Fase: F4 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F4 - Requisito: de área projetada."
+          req.pset: "Qto_RoofBaseQuantities"
+          req.propriedade.nome: "ProjectedArea"
+
+    - Indivíduo:
+        nome: Req_COB_058
+        classe: BR.A.Cobertura
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Cobertura"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F5 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F5 - Requisito: de área projetada."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCROOF"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "ProjectedArea"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_COB_058"
+          ids.nome: "BIM_BR - Req_COB_058"
+          req.instrução: "Em Fase: F5 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F5 - Requisito: de área projetada."
+          req.pset: "Qto_RoofBaseQuantities"
+          req.propriedade.nome: "ProjectedArea"
+
+    - Indivíduo:
+        nome: Req_COB_059
+        classe: BR.A.Cobertura
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Cobertura"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F6 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F6 - Requisito: de área projetada."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCROOF"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "ProjectedArea"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_COB_059"
+          ids.nome: "BIM_BR - Req_COB_059"
+          req.instrução: "Em Fase: F6 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F6 - Requisito: de área projetada."
+          req.pset: "Qto_RoofBaseQuantities"
+          req.propriedade.nome: "ProjectedArea"
 
 ---
