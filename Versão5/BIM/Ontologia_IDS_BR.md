@@ -2,13 +2,13 @@
 type: IDS_BR
 título: Arquivo de consulta do tema IDS_BR
 autor: Prof. José Luis Menegotto (UFRJ/POLI/DEG)
-data: 21/12/2026 9:54:05
+data: 21/12/2026 10:10:16
 ---
 ```yaml
 
 Ontologia:
   Informação:
-          DataHora: "21/12/2026 9:53:06"
+          DataHora: "21/12/2026 10:09:16"
           Projeto-Cidade: "Rio de Janeiro"
           Projeto-Endereço: "Athos da Silveira Ramos 149"
           Projeto-Prédio: "Centro de Tecnologia"
@@ -7973,8 +7973,8 @@ Ontologia:
           ids.descrição: "Em Fase: F3 - Código: C-05 - Objeto: Ambiente - Auditar valor de Height."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSPACE"
-          ids.parte.de: "IFCBUILDINGSTOREY"
-          ids.relativo.de: "IFCRELAGGREGATES"
+          ids.parte.de: "IFCRELAGGREGATES"
+          ids.relativo.de: "IFCBUILDINGSTOREY"
           ids.cardinalidade.min: "1"
           ids.cardinalidade.max: "unbounded"
           req.atributo.nome: "Height"
@@ -7986,7 +7986,7 @@ Ontologia:
           req.pset: "Qto_SpaceBaseQuantities"
           req.propriedade.nome: "Height"
           req.dado.tipo: "IFCLENGTHMEASURE"
-          req.propriedade.valor: "> 0"
+          req.propriedade.valor: "maior a 3.0"
 
     - Indivíduo:
         nome: RQ_AMB_003
@@ -7998,8 +7998,8 @@ Ontologia:
           ids.descrição: "Em Fase: F4 - Código: C-05 - Objeto: Ambiente - Auditar valor de Height"
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSPACE"
-          ids.parte.de: "IFCBUILDINGSTOREY"
-          ids.relativo.de: "IFCRELAGGREGATES"
+          ids.parte.de: "IFCRELAGGREGATES"
+          ids.relativo.de: "IFCBUILDINGSTOREY"
           ids.cardinalidade.min: "1"
           ids.cardinalidade.max: "unbounded"
           req.atributo.nome: "Height"
@@ -8011,7 +8011,7 @@ Ontologia:
           req.pset: "Qto_SpaceBaseQuantities"
           req.propriedade.nome: "Height"
           req.dado.tipo: "IFCLENGTHMEASURE"
-          req.propriedade.valor: "> 0"
+          req.propriedade.valor: "maior a 3.0"
 
     - Indivíduo:
         nome: RQ_AMB_006
@@ -8023,8 +8023,8 @@ Ontologia:
           ids.descrição: "Em Fase: F5 - Código: C-05 - Objeto: Ambiente - Auditar valor de Height"
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSPACE"
-          ids.parte.de: "IFCBUILDINGSTOREY"
-          ids.relativo.de: "IFCRELAGGREGATES"
+          ids.parte.de: "IFCRELAGGREGATES"
+          ids.relativo.de: "IFCBUILDINGSTOREY"
           ids.cardinalidade.min: "1"
           ids.cardinalidade.max: "unbounded"
           req.atributo.nome: "Height"
@@ -8036,7 +8036,7 @@ Ontologia:
           req.pset: "Qto_SpaceBaseQuantities"
           req.propriedade.nome: "Height"
           req.dado.tipo: "IFCLENGTHMEASURE"
-          req.propriedade.valor: "> 0"
+          req.propriedade.valor: "maior a 3.0"
 
     - Indivíduo:
         nome: RQ_AMB_009
@@ -8048,8 +8048,8 @@ Ontologia:
           ids.descrição: "Em Fase: F6 - Código: C-05 - Objeto: Ambiente - Auditar valor de Height"
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSPACE"
-          ids.parte.de: "IFCBUILDINGSTOREY"
-          ids.relativo.de: "IFCRELAGGREGATES"
+          ids.parte.de: "IFCRELAGGREGATES"
+          ids.relativo.de: "IFCBUILDINGSTOREY"
           ids.cardinalidade.min: "1"
           ids.cardinalidade.max: "unbounded"
           req.atributo.nome: "Height"
@@ -8061,7 +8061,7 @@ Ontologia:
           req.pset: "Qto_SpaceBaseQuantities"
           req.propriedade.nome: "Height"
           req.dado.tipo: "IFCLENGTHMEASURE"
-          req.propriedade.valor: "> 0"
+          req.propriedade.valor: "maior a 3.0"
 
     - Indivíduo:
         nome: RQ_AMB_012
@@ -8073,8 +8073,8 @@ Ontologia:
           ids.descrição: "Em Fase: F7 - Código: C-05 - Objeto: Ambiente - Auditar valor de Height"
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSPACE"
-          ids.parte.de: "IFCBUILDINGSTOREY"
-          ids.relativo.de: "IFCRELAGGREGATES"
+          ids.parte.de: "IFCRELAGGREGATES"
+          ids.relativo.de: "IFCBUILDINGSTOREY"
           ids.cardinalidade.min: "1"
           ids.cardinalidade.max: "unbounded"
           req.atributo.nome: "Height"
@@ -8086,7 +8086,7 @@ Ontologia:
           req.pset: "Qto_SpaceBaseQuantities"
           req.propriedade.nome: "Height"
           req.dado.tipo: "IFCLENGTHMEASURE"
-          req.propriedade.valor: "> 0"
+          req.propriedade.valor: "maior a 3.0"
 
     - Indivíduo:
         nome: RQ_AMB_002
@@ -8098,8 +8098,8 @@ Ontologia:
           ids.descrição: "Em Fase: F4 - Código: C-05 - Objeto: Ambiente - Auditar valor de NetFloorArea"
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSPACE"
-          ids.parte.de: "IFCBUILDINGSTOREY"
-          ids.relativo.de: "IFCRELAGGREGATES"
+          ids.parte.de: "IFCRELAGGREGATES"
+          ids.relativo.de: "IFCBUILDINGSTOREY"
           ids.cardinalidade.min: "1"
           ids.cardinalidade.max: "unbounded"
           req.atributo.nome: "NetFloorArea"
@@ -8111,7 +8111,7 @@ Ontologia:
           req.pset: "Pset_SpaceCommon"
           req.propriedade.nome: "NetFloorArea"
           req.dado.tipo: "IFCAREAMEASURE"
-          req.propriedade.valor: "> 0"
+          req.propriedade.valor: "maior a 9.0"
 
     - Indivíduo:
         nome: RQ_AMB_005
@@ -8123,8 +8123,8 @@ Ontologia:
           ids.descrição: "Em Fase: F5 - Código: C-05 - Objeto: Ambiente - Auditar valor de NetFloorArea"
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSPACE"
-          ids.parte.de: "IFCBUILDINGSTOREY"
-          ids.relativo.de: "IFCRELAGGREGATES"
+          ids.parte.de: "IFCRELAGGREGATES"
+          ids.relativo.de: "IFCBUILDINGSTOREY"
           ids.cardinalidade.min: "1"
           ids.cardinalidade.max: "unbounded"
           req.atributo.nome: "NetFloorArea"
@@ -8136,7 +8136,7 @@ Ontologia:
           req.pset: "Pset_SpaceCommon"
           req.propriedade.nome: "NetFloorArea"
           req.dado.tipo: "IFCAREAMEASURE"
-          req.propriedade.valor: "> 0"
+          req.propriedade.valor: "maior a 9.0"
 
     - Indivíduo:
         nome: RQ_AMB_008
@@ -8148,8 +8148,8 @@ Ontologia:
           ids.descrição: "Em Fase: F6 - Código: C-05 - Objeto: Ambiente - Auditar valor de NetFloorArea"
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSPACE"
-          ids.parte.de: "IFCBUILDINGSTOREY"
-          ids.relativo.de: "IFCRELAGGREGATES"
+          ids.parte.de: "IFCRELAGGREGATES"
+          ids.relativo.de: "IFCBUILDINGSTOREY"
           ids.cardinalidade.min: "1"
           ids.cardinalidade.max: "unbounded"
           req.atributo.nome: "NetFloorArea"
@@ -8161,7 +8161,7 @@ Ontologia:
           req.pset: "Pset_SpaceCommon"
           req.propriedade.nome: "NetFloorArea"
           req.dado.tipo: "IFCAREAMEASURE"
-          req.propriedade.valor: "> 0"
+          req.propriedade.valor: "maior a 9.0"
 
     - Indivíduo:
         nome: RQ_AMB_011
@@ -8173,8 +8173,8 @@ Ontologia:
           ids.descrição: "Em Fase: F7 - Código: C-05 - Objeto: Ambiente - Auditar valor de NetFloorArea"
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSPACE"
-          ids.parte.de: "IFCBUILDINGSTOREY"
-          ids.relativo.de: "IFCRELAGGREGATES"
+          ids.parte.de: "IFCRELAGGREGATES"
+          ids.relativo.de: "IFCBUILDINGSTOREY"
           ids.cardinalidade.min: "1"
           ids.cardinalidade.max: "unbounded"
           req.atributo.nome: "NetFloorArea"
@@ -8186,7 +8186,7 @@ Ontologia:
           req.pset: "Pset_SpaceCommon"
           req.propriedade.nome: "NetFloorArea"
           req.dado.tipo: "IFCAREAMEASURE"
-          req.propriedade.valor: "> 0"
+          req.propriedade.valor: "maior a 9.0"
 
     - Indivíduo:
         nome: RQ_AMB_004
@@ -8198,8 +8198,8 @@ Ontologia:
           ids.descrição: "Em Fase: F4 - Código: C-05 - Objeto: Ambiente - Auditar valor de NetVolume"
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSPACE"
-          ids.parte.de: "IFCBUILDINGSTOREY"
-          ids.relativo.de: "IFCRELAGGREGATES"
+          ids.parte.de: "IFCRELAGGREGATES"
+          ids.relativo.de: "IFCBUILDINGSTOREY"
           ids.cardinalidade.min: "1"
           ids.cardinalidade.max: "unbounded"
           req.atributo.nome: "NetVolume"
@@ -8208,10 +8208,10 @@ Ontologia:
           ids.id: "BIM_BR - RQ_AMB_004"
           ids.nome: "BIM_BR - RQ_AMB_004"
           req.instrução: "Em Fase: F4 - Código: C-05 - Objeto: Ambiente - Auditar valor de NetVolume"
-          req.pset: "Pset_SpaceCommon"
+          req.pset: "Qto_SpaceBaseQuantities"
           req.propriedade.nome: "NetVolume"
           req.dado.tipo: "IFCVOLUMEMEASURE"
-          req.propriedade.valor: "> 0"
+          req.propriedade.valor: "maior a 27.0"
 
     - Indivíduo:
         nome: RQ_AMB_007
@@ -8223,8 +8223,8 @@ Ontologia:
           ids.descrição: "Em Fase: F5 - Código: C-05 - Objeto: Ambiente - Auditar valor de NetVolume"
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSPACE"
-          ids.parte.de: "IFCBUILDINGSTOREY"
-          ids.relativo.de: "IFCRELAGGREGATES"
+          ids.parte.de: "IFCRELAGGREGATES"
+          ids.relativo.de: "IFCBUILDINGSTOREY"
           ids.cardinalidade.min: "1"
           ids.cardinalidade.max: "unbounded"
           req.atributo.nome: "NetVolume"
@@ -8233,10 +8233,10 @@ Ontologia:
           ids.id: "BIM_BR - RQ_AMB_007"
           ids.nome: "BIM_BR - RQ_AMB_007"
           req.instrução: "Em Fase: F5 - Código: C-05 - Objeto: Ambiente - Auditar valor de NetVolume"
-          req.pset: "Pset_SpaceCommon"
+          req.pset: "Qto_SpaceBaseQuantities"
           req.propriedade.nome: "NetVolume"
           req.dado.tipo: "IFCVOLUMEMEASURE"
-          req.propriedade.valor: "> 0"
+          req.propriedade.valor: "maior a 27.0"
 
     - Indivíduo:
         nome: RQ_AMB_010
@@ -8248,8 +8248,8 @@ Ontologia:
           ids.descrição: "Em Fase: F6 - Código: C-05 - Objeto: Ambiente - Auditar valor de NetVolume"
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSPACE"
-          ids.parte.de: "IFCBUILDINGSTOREY"
-          ids.relativo.de: "IFCRELAGGREGATES"
+          ids.parte.de: "IFCRELAGGREGATES"
+          ids.relativo.de: "IFCBUILDINGSTOREY"
           ids.cardinalidade.min: "1"
           ids.cardinalidade.max: "unbounded"
           req.atributo.nome: "NetVolume"
@@ -8258,10 +8258,10 @@ Ontologia:
           ids.id: "BIM_BR - RQ_AMB_010"
           ids.nome: "BIM_BR - RQ_AMB_010"
           req.instrução: "Em Fase: F6 - Código: C-05 - Objeto: Ambiente - Auditar valor de NetVolume"
-          req.pset: "Pset_SpaceCommon"
+          req.pset: "Qto_SpaceBaseQuantities"
           req.propriedade.nome: "NetVolume"
           req.dado.tipo: "IFCVOLUMEMEASURE"
-          req.propriedade.valor: "> 0"
+          req.propriedade.valor: "maior a 27.0"
 
     - Indivíduo:
         nome: RQ_AMB_013
@@ -8273,8 +8273,8 @@ Ontologia:
           ids.descrição: "Em Fase: F7 - Código: C-05 - Objeto: Ambiente - Auditar valor de NetVolume"
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSPACE"
-          ids.parte.de: "IFCBUILDINGSTOREY"
-          ids.relativo.de: "IFCRELAGGREGATES"
+          ids.parte.de: "IFCRELAGGREGATES"
+          ids.relativo.de: "IFCBUILDINGSTOREY"
           ids.cardinalidade.min: "1"
           ids.cardinalidade.max: "unbounded"
           req.atributo.nome: "NetVolume"
@@ -8283,10 +8283,10 @@ Ontologia:
           ids.id: "BIM_BR - RQ_AMB_013"
           ids.nome: "BIM_BR - RQ_AMB_013"
           req.instrução: "Em Fase: F7 - Código: C-05 - Objeto: Ambiente - Auditar valor de NetVolume"
-          req.pset: "Pset_SpaceCommon"
+          req.pset: "Qto_SpaceBaseQuantities"
           req.propriedade.nome: "NetVolume"
           req.dado.tipo: "IFCVOLUMEMEASURE"
-          req.propriedade.valor: "> 0"
+          req.propriedade.valor: "maior a 27.0"
 
     - Indivíduo:
         nome: RQ_AMB_014
@@ -8298,8 +8298,8 @@ Ontologia:
           ids.descrição: "Em Fase: F1 - Código: C-05 - Objeto: Ambiente - Auditar valor de ObjectType ou propriedade declarada na ficha (A3.06). Código de tipo de ambiente definido em Programa de Necessidades."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSPACE"
-          ids.parte.de: "IFCBUILDINGSTOREY"
-          ids.relativo.de: "IFCRELAGGREGATES"
+          ids.parte.de: "IFCRELAGGREGATES"
+          ids.relativo.de: "IFCBUILDINGSTOREY"
           ids.cardinalidade.min: "1"
           ids.cardinalidade.max: "unbounded"
           req.cardinalidade: "required"
@@ -8321,8 +8321,8 @@ Ontologia:
           ids.descrição: "Em Fase: F2 - Código: C-05 - Objeto: Ambiente - Auditar valor de ObjectType ou propriedade declarada na ficha (A3.06). Código de tipo de ambiente definido em Programa de Necessidades."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSPACE"
-          ids.parte.de: "IFCBUILDINGSTOREY"
-          ids.relativo.de: "IFCRELAGGREGATES"
+          ids.parte.de: "IFCRELAGGREGATES"
+          ids.relativo.de: "IFCBUILDINGSTOREY"
           ids.cardinalidade.min: "1"
           ids.cardinalidade.max: "unbounded"
           req.cardinalidade: "required"
@@ -8344,8 +8344,8 @@ Ontologia:
           ids.descrição: "Em Fase: F3 - Código: C-05 - Objeto: Ambiente - Auditar valor de ObjectType ou propriedade declarada na ficha (A3.06). Código de tipo de ambiente definido em Programa de Necessidades."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSPACE"
-          ids.parte.de: "IFCBUILDINGSTOREY"
-          ids.relativo.de: "IFCRELAGGREGATES"
+          ids.parte.de: "IFCRELAGGREGATES"
+          ids.relativo.de: "IFCBUILDINGSTOREY"
           ids.cardinalidade.min: "1"
           ids.cardinalidade.max: "unbounded"
           req.cardinalidade: "required"
@@ -8367,8 +8367,8 @@ Ontologia:
           ids.descrição: "Em Fase: F4 - Código: C-05 - Objeto: Ambiente - Auditar valor de ObjectType ou propriedade declarada na ficha (A3.06). Código de tipo de ambiente definido em Programa de Necessidades."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSPACE"
-          ids.parte.de: "IFCBUILDINGSTOREY"
-          ids.relativo.de: "IFCRELAGGREGATES"
+          ids.parte.de: "IFCRELAGGREGATES"
+          ids.relativo.de: "IFCBUILDINGSTOREY"
           ids.cardinalidade.min: "1"
           ids.cardinalidade.max: "unbounded"
           req.cardinalidade: "required"
@@ -8390,8 +8390,8 @@ Ontologia:
           ids.descrição: "Em Fase: F5 - Código: C-05 - Objeto: Ambiente - Auditar valor de ObjectType ou propriedade declarada na ficha (A3.06). Código de tipo de ambiente definido em Programa de Necessidades."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSPACE"
-          ids.parte.de: "IFCBUILDINGSTOREY"
-          ids.relativo.de: "IFCRELAGGREGATES"
+          ids.parte.de: "IFCRELAGGREGATES"
+          ids.relativo.de: "IFCBUILDINGSTOREY"
           ids.cardinalidade.min: "1"
           ids.cardinalidade.max: "unbounded"
           req.cardinalidade: "required"
@@ -8413,8 +8413,8 @@ Ontologia:
           ids.descrição: "Em Fase: F6 - Código: C-05 - Objeto: Ambiente - Auditar valor de ObjectType ou propriedade declarada na ficha (A3.06). Código de tipo de ambiente definido em Programa de Necessidades."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSPACE"
-          ids.parte.de: "IFCBUILDINGSTOREY"
-          ids.relativo.de: "IFCRELAGGREGATES"
+          ids.parte.de: "IFCRELAGGREGATES"
+          ids.relativo.de: "IFCBUILDINGSTOREY"
           ids.cardinalidade.min: "1"
           ids.cardinalidade.max: "unbounded"
           req.cardinalidade: "required"
@@ -8436,8 +8436,8 @@ Ontologia:
           ids.descrição: "Em Fase: F7 - Código: C-05 - Objeto: Ambiente - Auditar valor de ObjectType ou propriedade declarada na ficha (A3.06). Código de tipo de ambiente definido em Programa de Necessidades."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSPACE"
-          ids.parte.de: "IFCBUILDINGSTOREY"
-          ids.relativo.de: "IFCRELAGGREGATES"
+          ids.parte.de: "IFCRELAGGREGATES"
+          ids.relativo.de: "IFCBUILDINGSTOREY"
           ids.cardinalidade.min: "1"
           ids.cardinalidade.max: "unbounded"
           req.cardinalidade: "required"
@@ -8459,8 +8459,8 @@ Ontologia:
           ids.descrição: "Em Fase: F2 - Código: C-03 - Objeto: Edificação"
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSPACE"
-          ids.parte.de: "IFCBUILDINGSTOREY"
-          ids.relativo.de: "IFCRELAGGREGATES"
+          ids.parte.de: "IFCRELAGGREGATES"
+          ids.relativo.de: "IFCBUILDINGSTOREY"
           ids.cardinalidade.min: "1"
           ids.cardinalidade.max: "unbounded"
           req.cardinalidade: "required"
@@ -8480,8 +8480,8 @@ Ontologia:
           ids.descrição: "Em Fase: F3 - Código: C-03 - Objeto: Edificação"
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSPACE"
-          ids.parte.de: "IFCBUILDINGSTOREY"
-          ids.relativo.de: "IFCRELAGGREGATES"
+          ids.parte.de: "IFCRELAGGREGATES"
+          ids.relativo.de: "IFCBUILDINGSTOREY"
           ids.cardinalidade.min: "1"
           ids.cardinalidade.max: "unbounded"
           req.cardinalidade: "required"
@@ -8501,8 +8501,8 @@ Ontologia:
           ids.descrição: "Em Fase: F4 - Código: C-03 - Objeto: Edificação"
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSPACE"
-          ids.parte.de: "IFCBUILDINGSTOREY"
-          ids.relativo.de: "IFCRELAGGREGATES"
+          ids.parte.de: "IFCRELAGGREGATES"
+          ids.relativo.de: "IFCBUILDINGSTOREY"
           ids.cardinalidade.min: "1"
           ids.cardinalidade.max: "unbounded"
           req.cardinalidade: "required"
@@ -8522,8 +8522,8 @@ Ontologia:
           ids.descrição: "Em Fase: F5 - Código: C-03 - Objeto: Edificação"
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSPACE"
-          ids.parte.de: "IFCBUILDINGSTOREY"
-          ids.relativo.de: "IFCRELAGGREGATES"
+          ids.parte.de: "IFCRELAGGREGATES"
+          ids.relativo.de: "IFCBUILDINGSTOREY"
           ids.cardinalidade.min: "1"
           ids.cardinalidade.max: "unbounded"
           req.cardinalidade: "required"
@@ -8543,8 +8543,8 @@ Ontologia:
           ids.descrição: "Em Fase: F6 - Código: C-03 - Objeto: Edificação"
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSPACE"
-          ids.parte.de: "IFCBUILDINGSTOREY"
-          ids.relativo.de: "IFCRELAGGREGATES"
+          ids.parte.de: "IFCRELAGGREGATES"
+          ids.relativo.de: "IFCBUILDINGSTOREY"
           ids.cardinalidade.min: "1"
           ids.cardinalidade.max: "unbounded"
           req.cardinalidade: "required"
@@ -8564,8 +8564,8 @@ Ontologia:
           ids.descrição: "Em Fase: F7 - Código: C-03 - Objeto: Edificação"
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSPACE"
-          ids.parte.de: "IFCBUILDINGSTOREY"
-          ids.relativo.de: "IFCRELAGGREGATES"
+          ids.parte.de: "IFCRELAGGREGATES"
+          ids.relativo.de: "IFCBUILDINGSTOREY"
           ids.cardinalidade.min: "1"
           ids.cardinalidade.max: "unbounded"
           req.cardinalidade: "required"
