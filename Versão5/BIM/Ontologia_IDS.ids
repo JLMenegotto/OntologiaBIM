@@ -7,7 +7,7 @@
 		<version>Esp. 1.0</version>
 		<description>Especificação IDS do projeto CT da UFRJ</description>
 		<author>jlmenegotto@poli.ufrj.br</author>
-		<date>2026-12-20</date>
+		<date>2026-12-21</date>
 	</info>
 	<specifications> 
 
@@ -25,16 +25,14 @@
 			<requirements>
 				<attribute  cardinality="required">
 					<name><simpleValue>Name</simpleValue></name>
-					<xs:restriction base="xs:string">
-						<xs:pattern value="Quarto.*.*"/>
-					</xs:restriction>
+					<value><simpleValue>Quarto.*</simpleValue></value>
 				</attribute>
 				<property  dataType="IFCAREAMEASURE"  cardinality="required">
 					<propertySet><simpleValue>Pset_SpaceCommon</simpleValue></propertySet>
 					<baseName><simpleValue>NetFloorArea</simpleValue></baseName>
 					<value>
 						<xs:restriction base="xs:double">
-							<xs:minInclusive value="10"/>
+							<xs:minExclusive value="10"/>
 						</xs:restriction>
 					</value>
 				</property>
@@ -55,9 +53,7 @@
 			<requirements>
 				<attribute  cardinality="required">
 					<name><simpleValue>Name</simpleValue></name>
-					<xs:restriction base="xs:string">
-						<xs:pattern value="Sala.*.*"/>
-					</xs:restriction>
+					<value><simpleValue>Sala.*</simpleValue></value>
 				</attribute>
 				<property  dataType="IFCAREAMEASURE"  cardinality="required">
 					<propertySet><simpleValue>Pset_SpaceCommon</simpleValue></propertySet>
@@ -88,7 +84,7 @@
 					<baseName><simpleValue>NetFloorArea</simpleValue></baseName>
 					<value>
 						<xs:restriction base="xs:double">
-							<xs:minInclusive value="3"/>
+							<xs:minExclusive value="3"/>
 						</xs:restriction>
 					</value>
 				</property>
@@ -530,9 +526,7 @@
 				</classification>
 				<attribute>
 					<name><simpleValue>Name</simpleValue></name>
-					<xs:restriction base="xs:string">
-						<xs:pattern value="Andar 5*.*"/>
-					</xs:restriction>
+					<value><simpleValue>Andar 5*</simpleValue></value>
 				</attribute>
 			</applicability>
 			<requirements>
