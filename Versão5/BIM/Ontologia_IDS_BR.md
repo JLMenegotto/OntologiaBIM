@@ -2,13 +2,13 @@
 type: IDS_BR
 título: Arquivo de consulta do tema IDS_BR
 autor: Prof. José Luis Menegotto (UFRJ/POLI/DEG)
-data: 21/12/2026 14:00:56
+data: 21/12/2026 14:30:38
 ---
 ```yaml
 
 Ontologia:
   Informação:
-          DataHora: "21/12/2026 13:59:49"
+          DataHora: "21/12/2026 14:29:24"
           Projeto-Cidade: "Rio de Janeiro"
           Projeto-Endereço: "Athos da Silveira Ramos 149"
           Projeto-Prédio: "Centro de Tecnologia"
@@ -4984,97 +4984,6 @@ Ontologia:
           ids.id: "BIM_BR - BR_Req_Nacional"
 
     - Indivíduo:
-        nome: BR_Req_de_Projeto
-        classe: BR.Projetual
-        Fatos:
-          é.pertencente.a: "BR_Req_Nacional"
-          ids.descrição: "Conteiner de especificação Geral com dados do projeto. Em Fase de desenvolvimento."
-          ids.versão: "IFC4X3_ADD2"
-          ids.entidade.classe: "IFCPROJECT"
-          req.cardinalidade: "required"
-          ids.id: "BIM_BR - BR_Req_de_Projeto"
-          ids.nome: "BIM_BR - BR_Req_de_Projeto"
-          req.instrução: "Conteiner de especificação Geral com dados do projeto. Em Fase de desenvolvimento."
-
-    - Indivíduo:
-        nome: BR_Req_de_Terreno
-        classe: BR.Terreno
-        Fatos:
-          é.pertencente.a: "BR_Req_Nacional"
-          ids.descrição: "Conteiner de especificação do Terreno. Em Fase de desenvolvimento."
-          ids.versão: "IFC4X3_ADD2"
-          ids.entidade.classe: "IFCSITE"
-          req.cardinalidade: "required"
-          ids.id: "BIM_BR - BR_Req_de_Terreno"
-          ids.nome: "BIM_BR - BR_Req_de_Terreno"
-          req.instrução: "Conteiner de especificação do Terreno. Em Fase de desenvolvimento."
-
-    - Indivíduo:
-        nome: BR_Req_de_GIS
-        classe: BR.Geo
-        Fatos:
-          é.pertencente.a: "BR_Req_Nacional"
-          ids.descrição: "Conteiner de especificação do Georreferenciamento do Terreno. Em Fase de desenvolvimento."
-          ids.versão: "IFC4X3_ADD2"
-          ids.entidade.classe: "IFCSITE"
-          req.cardinalidade: "required"
-          ids.id: "BIM_BR - BR_Req_de_GIS"
-          ids.nome: "BIM_BR - BR_Req_de_GIS"
-          req.instrução: "Conteiner de especificação do Georreferenciamento do Terreno. Em Fase de desenvolvimento."
-
-    - Indivíduo:
-        nome: BR_Req_de_Ambiente
-        classe: BR.Espacial
-        Fatos:
-          é.pertencente.a: "BR_Req_Nacional"
-          ids.descrição: "Conteiner de especificação Funcional de Ambientes do projeto. Em Fase de desenvolvimento."
-          ids.versão: "IFC4X3_ADD2"
-          ids.entidade.classe: "IFCSPACE"
-          req.cardinalidade: "required"
-          ids.id: "BIM_BR - BR_Req_de_Ambiente"
-          ids.nome: "BIM_BR - BR_Req_de_Ambiente"
-          req.instrução: "Conteiner de especificação Funcional de Ambientes do projeto. Em Fase de desenvolvimento."
-
-    - Indivíduo:
-        nome: BR_Req_de_Edificação
-        classe: BR.Predial
-        Fatos:
-          é.pertencente.a: "BR_Req_Nacional"
-          ids.descrição: "Conteiner de especificação Gerais do Predio. Em Fase de desenvolvimento."
-          ids.versão: "IFC4X3_ADD2"
-          ids.entidade.classe: "IFCBUILDING"
-          req.cardinalidade: "required"
-          ids.id: "BIM_BR - BR_Req_de_Edificação"
-          ids.nome: "BIM_BR - BR_Req_de_Edificação"
-          req.instrução: "Conteiner de especificação Gerais do Predio. Em Fase de desenvolvimento."
-
-    - Indivíduo:
-        nome: BR_Req_de_Pavimento
-        classe: BR.Predial
-        Fatos:
-          é.pertencente.a: "BR_Req_Nacional"
-          ids.descrição: "Conteiner de especificação dos Pavimentos do projeto. Em Fase de desenvolvimento."
-          ids.versão: "IFC4X3_ADD2"
-          ids.entidade.classe: "IFCBUILDINGSTOREY"
-          req.cardinalidade: "required"
-          ids.id: "BIM_BR - BR_Req_de_Pavimento"
-          ids.nome: "BIM_BR - BR_Req_de_Pavimento"
-          req.instrução: "Conteiner de especificação dos Pavimentos do projeto. Em Fase de desenvolvimento."
-
-    - Indivíduo:
-        nome: BR_Req_de_Parede
-        classe: BR.Arquitetura
-        Fatos:
-          é.pertencente.a: "BR_Req_Nacional"
-          ids.descrição: "Conteiner de especificação das Paredes do projeto. Em Fase de desenvolvimento."
-          ids.versão: "IFC4X3_ADD2"
-          ids.entidade.classe: "IFCWALL"
-          req.cardinalidade: "required"
-          ids.id: "BIM_BR - BR_Req_de_Parede"
-          ids.nome: "BIM_BR - BR_Req_de_Parede"
-          req.instrução: "Conteiner de especificação das Paredes do projeto. Em Fase de desenvolvimento."
-
-    - Indivíduo:
         nome: BR_Req_de_Cobertura
         classe: BR.Arquitetura
         Fatos:
@@ -5543,6 +5452,19 @@ Ontologia:
           req.instrução: "Conteiner de especificação de Proteção de descargas atmosféricas do projeto. Em Fase de desenvolvimento."
 
     - Indivíduo:
+        nome: BR_Req_de_Projeto
+        classe: BR.Projetual
+        Fatos:
+          é.pertencente.a: "BR_Req_Nacional"
+          ids.descrição: "Conteiner de especificação Geral com dados do projeto. Em Fase de desenvolvimento."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCPROJECT"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - BR_Req_de_Projeto"
+          ids.nome: "BIM_BR - BR_Req_de_Projeto"
+          req.instrução: "Conteiner de especificação Geral com dados do projeto. Em Fase de desenvolvimento."
+
+    - Indivíduo:
         nome: RQ_PRO_001
         classe: BR.A.Projeto
         Fatos:
@@ -5561,7 +5483,7 @@ Ontologia:
           req.pset: "CPset_DadosProjeto"
           req.propriedade.nome: "CIPI"
           req.propriedade.tipo: "IFCLABEL"
-          req.propriedade.valor: "Regex \d{6}-?\d"
+          req.propriedade.valor: "Regex [0-9]+"
 
     - Indivíduo:
         nome: RQ_PRO_002
@@ -5582,7 +5504,7 @@ Ontologia:
           req.pset: "CPset_DadosProjeto"
           req.propriedade.nome: "CIPI"
           req.propriedade.tipo: "IFCLABEL"
-          req.propriedade.valor: "Regex \d{6}-?\d"
+          req.propriedade.valor: "Regex [0-9]+"
 
     - Indivíduo:
         nome: RQ_PRO_003
@@ -5603,7 +5525,7 @@ Ontologia:
           req.pset: "CPset_DadosProjeto"
           req.propriedade.nome: "CIPI"
           req.propriedade.tipo: "IFCLABEL"
-          req.propriedade.valor: "Regex \d{6}-?\d"
+          req.propriedade.valor: "Regex [0-9]+"
 
     - Indivíduo:
         nome: RQ_PRO_004
@@ -5624,7 +5546,7 @@ Ontologia:
           req.pset: "CPset_DadosProjeto"
           req.propriedade.nome: "CIPI"
           req.propriedade.tipo: "IFCLABEL"
-          req.propriedade.valor: "Regex \d{6}-?\d"
+          req.propriedade.valor: "Regex [0-9]+"
 
     - Indivíduo:
         nome: RQ_PRO_005
@@ -5645,7 +5567,7 @@ Ontologia:
           req.pset: "CPset_DadosProjeto"
           req.propriedade.nome: "CIPI"
           req.propriedade.tipo: "IFCLABEL"
-          req.propriedade.valor: "Regex \d{6}-?\d"
+          req.propriedade.valor: "Regex [0-9]+"
 
     - Indivíduo:
         nome: RQ_PRO_006
@@ -5666,7 +5588,7 @@ Ontologia:
           req.pset: "CPset_DadosProjeto"
           req.propriedade.nome: "CIPI"
           req.propriedade.tipo: "IFCLABEL"
-          req.propriedade.valor: "Regex \d{6}-?\d"
+          req.propriedade.valor: "Regex [0-9]+"
 
     - Indivíduo:
         nome: RQ_PRO_007
@@ -5687,7 +5609,7 @@ Ontologia:
           req.pset: "CPset_DadosProjeto"
           req.propriedade.nome: "CIPI"
           req.propriedade.tipo: "IFCLABEL"
-          req.propriedade.valor: "Regex \d{6}-?\d"
+          req.propriedade.valor: "Regex [0-9]+"
 
     - Indivíduo:
         nome: RQ_PRO_008
@@ -5708,7 +5630,7 @@ Ontologia:
           req.pset: "CPset_DadosProjeto"
           req.propriedade.nome: "CIPI"
           req.propriedade.tipo: "IFCLABEL"
-          req.propriedade.valor: "Regex \d{6}-?\d"
+          req.propriedade.valor: "Regex [0-9]+"
 
     - Indivíduo:
         nome: RQ_PRO_009
@@ -7191,6 +7113,15 @@ Ontologia:
           req.instrução: "Em Fase: F7 - Código: C-01 - Objeto: Projeto - Requisito: IfcUnitAssignment — SI metros cúbicos"
 
     - Indivíduo:
+        nome: BR_Req_de_Terreno
+        classe: BR.Terreno
+        Fatos:
+          é.pertencente.a: "BR_Req_Nacional"
+          ids.descrição: "Conteiner de especificação do Terreno. Em Fase de desenvolvimento."
+          ids.entidade.classe: "IFCSITE"
+          ids.id: "BIM_BR - BR_Req_de_Terreno"
+
+    - Indivíduo:
         nome: RQ_TER_001
         classe: BR.A.Terreno
         Fatos:
@@ -7614,6 +7545,19 @@ Ontologia:
           req.instrução: "Em Fase: F7 - Código: C-02 - Objeto: Terreno - Requisito: E·3D·A"
 
     - Indivíduo:
+        nome: BR_Req_de_GIS
+        classe: BR.Geo
+        Fatos:
+          é.pertencente.a: "BR_Req_Nacional"
+          ids.descrição: "Conteiner de especificação do Georreferenciamento do Terreno. Em Fase de desenvolvimento."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCSITE"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - BR_Req_de_GIS"
+          ids.nome: "BIM_BR - BR_Req_de_GIS"
+          req.instrução: "Conteiner de especificação do Georreferenciamento do Terreno. Em Fase de desenvolvimento."
+
+    - Indivíduo:
         nome: RQ_GIS_001
         classe: BR.A.GIS
         Fatos:
@@ -7962,6 +7906,15 @@ Ontologia:
           ids.id: "BIM_BR - RQ_GIS_018"
           ids.nome: "BIM_BR - RQ_GIS_018"
           req.instrução: "Em Fase: F7 - Código: C-02 - Objeto: Terreno - Requisito: EPSG da zona UTM de Rio de Janeiro."
+
+    - Indivíduo:
+        nome: BR_Req_de_Ambiente
+        classe: BR.Espacial
+        Fatos:
+          é.pertencente.a: "BR_Req_Nacional"
+          ids.descrição: "Conteiner de especificação Funcional de Ambientes do projeto. Em Fase de desenvolvimento."
+          ids.entidade.classe: "IFCSPACE"
+          ids.id: "BIM_BR - BR_Req_de_Ambiente"
 
     - Indivíduo:
         nome: RQ_AMB_001
@@ -8602,6 +8555,15 @@ Ontologia:
           req.instrução: "Em Fase: F7 - Código: C-03 - Objeto: Edificação"
 
     - Indivíduo:
+        nome: BR_Req_de_Edificação
+        classe: BR.Predial
+        Fatos:
+          é.pertencente.a: "BR_Req_Nacional"
+          ids.descrição: "Conteiner de especificação Gerais do Predio. Em Fase de desenvolvimento."
+          ids.entidade.classe: "IFCBUILDING"
+          ids.id: "BIM_BR - BR_Req_de_Edificação"
+
+    - Indivíduo:
         nome: RQ_EDI_001
         classe: BR.A.Edificação
         Fatos:
@@ -9166,6 +9128,18 @@ Ontologia:
           req.propriedade.valor: "[ Residencial 4U.26 : Comercial 4U.34 : Institucional 4U.02.14.14 : Industrial 4U.14 : Educacional 4U.70 : Saúde 4U.74 : Militar 4U.66.34 : Uso Misto 4U.26.18 ]"
 
     - Indivíduo:
+        nome: BR_Req_de_Pavimento
+        classe: BR.Predial
+        Fatos:
+          é.pertencente.a: "BR_Req_Nacional"
+          ids.descrição: "Conteiner de especificação dos Pavimentos do projeto. Em Fase de desenvolvimento."
+          ids.versão: "IFC4"
+          ids.entidade.classe: "IFCBUILDINGSTOREY"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - BR_Req_de_Pavimento"
+          ids.nome: "BIM_BR - BR_Req_de_Pavimento"
+
+    - Indivíduo:
         nome: RQ_PAV_001
         classe: BR.A.Edificação.Pavimento
         Fatos:
@@ -9468,6 +9442,18 @@ Ontologia:
           ids.id: "BIM_BR - RQ_PAV_016"
           ids.nome: "BIM_BR - RQ_PAV_016"
           req.instrução: "Em Fase: F7 - Código: C-04 - Objeto: Pavimento - Nome definido com controle de Regex."
+
+    - Indivíduo:
+        nome: BR_Req_de_Parede
+        classe: BR.Arquitetura
+        Fatos:
+          é.pertencente.a: "BR_Req_Nacional"
+          ids.descrição: "Conteiner de especificação das Paredes do projeto. Em Fase de desenvolvimento."
+          ids.versão: "IFC4"
+          ids.entidade.classe: "IFCWALL"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - BR_Req_de_Parede"
+          ids.nome: "BIM_BR - BR_Req_de_Parede"
 
     - Indivíduo:
         nome: RQ_PAR_001
@@ -10088,6 +10074,10 @@ Ontologia:
           ids.id: "BIM_BR - RQ_PAR_024"
           ids.nome: "BIM_BR - RQ_PAR_024"
           req.instrução: "Em Fase: F3 - Código: A-01 - Objeto: Parede de vedação - Tratar: IDS_EAP - Detalhe: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
+          req.pset: "Pset_WallCommon"
+          req.propriedade.nome: "Reference"
+          req.propriedade.tipo: "IFCIDENTIFIER"
+          req.propriedade.valor: "[ PAR_10 |  PAR_15 |  PAR_20 ]"
 
     - Indivíduo:
         nome: RQ_PAR_025
@@ -10110,6 +10100,10 @@ Ontologia:
           ids.id: "BIM_BR - RQ_PAR_025"
           ids.nome: "BIM_BR - RQ_PAR_025"
           req.instrução: "Em Fase: F4 - Código: A-01 - Objeto: Parede de vedação - Tratar: IDS_EAP - Detalhe: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
+          req.pset: "Pset_WallCommon"
+          req.propriedade.nome: "Reference"
+          req.propriedade.tipo: "IFCIDENTIFIER"
+          req.propriedade.valor: "[ PAR_10 |  PAR_15 |  PAR_20 ]"
 
     - Indivíduo:
         nome: RQ_PAR_026
@@ -10132,6 +10126,10 @@ Ontologia:
           ids.id: "BIM_BR - RQ_PAR_026"
           ids.nome: "BIM_BR - RQ_PAR_026"
           req.instrução: "Em Fase: F5 - Código: A-01 - Objeto: Parede de vedação - Tratar: IDS_EAP - Detalhe: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
+          req.pset: "Pset_WallCommon"
+          req.propriedade.nome: "Reference"
+          req.propriedade.tipo: "IFCIDENTIFIER"
+          req.propriedade.valor: "[ PAR_10 |  PAR_15 |  PAR_20 ]"
 
     - Indivíduo:
         nome: RQ_PAR_027
@@ -10154,6 +10152,10 @@ Ontologia:
           ids.id: "BIM_BR - RQ_PAR_027"
           ids.nome: "BIM_BR - RQ_PAR_027"
           req.instrução: "Em Fase: F5 - Código: A-01 - Objeto: Parede de vedação - Tratar: IDS_CEX - Detalhe: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
+          req.pset: "Pset_WallCommon"
+          req.propriedade.nome: "Reference"
+          req.propriedade.tipo: "IFCIDENTIFIER"
+          req.propriedade.valor: "[ PAR_10 |  PAR_15 |  PAR_20 ]"
 
     - Indivíduo:
         nome: RQ_PAR_028
@@ -10176,6 +10178,10 @@ Ontologia:
           ids.id: "BIM_BR - RQ_PAR_028"
           ids.nome: "BIM_BR - RQ_PAR_028"
           req.instrução: "Em Fase: F5 - Código: A-01 - Objeto: Parede de vedação - Tratar: IDS_CEX - Detalhe: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
+          req.pset: "Pset_WallCommon"
+          req.propriedade.nome: "Reference"
+          req.propriedade.tipo: "IFCIDENTIFIER"
+          req.propriedade.valor: "[ PAR_10 |  PAR_15 |  PAR_20 ]"
 
     - Indivíduo:
         nome: RQ_PAR_029
@@ -10198,6 +10204,10 @@ Ontologia:
           ids.id: "BIM_BR - RQ_PAR_029"
           ids.nome: "BIM_BR - RQ_PAR_029"
           req.instrução: "Em Fase: F6 - Código: A-01 - Objeto: Parede de vedação - Tratar: IDS_EAP - Detalhe: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
+          req.pset: "Pset_WallCommon"
+          req.propriedade.nome: "Reference"
+          req.propriedade.tipo: "IFCIDENTIFIER"
+          req.propriedade.valor: "[ PAR_10 |  PAR_15 |  PAR_20 ]"
 
     - Indivíduo:
         nome: RQ_PAR_030
@@ -10220,6 +10230,10 @@ Ontologia:
           ids.id: "BIM_BR - RQ_PAR_030"
           ids.nome: "BIM_BR - RQ_PAR_030"
           req.instrução: "Em Fase: F6 - Código: A-01 - Objeto: Parede de vedação - Tratar: IDS_CEX - Detalhe: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
+          req.pset: "Pset_WallCommon"
+          req.propriedade.nome: "Reference"
+          req.propriedade.tipo: "IFCIDENTIFIER"
+          req.propriedade.valor: "[ PAR_10 |  PAR_15 |  PAR_20 ]"
 
     - Indivíduo:
         nome: RQ_PAR_031
@@ -10242,6 +10256,10 @@ Ontologia:
           ids.id: "BIM_BR - RQ_PAR_031"
           ids.nome: "BIM_BR - RQ_PAR_031"
           req.instrução: "Em Fase: F6 - Código: A-01 - Objeto: Parede de vedação - Tratar: IDS_CEX - Detalhe: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
+          req.pset: "Pset_WallCommon"
+          req.propriedade.nome: "Reference"
+          req.propriedade.tipo: "IFCIDENTIFIER"
+          req.propriedade.valor: "[ PAR_10 |  PAR_15 |  PAR_20 ]"
 
     - Indivíduo:
         nome: RQ_PAR_032
