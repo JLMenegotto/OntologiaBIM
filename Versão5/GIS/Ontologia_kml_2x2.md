@@ -2,13 +2,13 @@
 type: kml_2x2
 título: Arquivo de consulta do tema kml_2x2
 autor: Prof. José Luis Menegotto (UFRJ/POLI/DEG)
-data: 20/12/2026 14:31:51
+data: 21/12/2026 15:46:52
 ---
 ```yaml
 
 Ontologia:
   Informação:
-          DataHora: "20/12/2026 14:23:05"
+          DataHora: "21/12/2026 15:35:49"
           Projeto-Cidade: "Rio de Janeiro"
           Projeto-Endereço: "Athos da Silveira Ramos 149"
           Projeto-Prédio: "Centro de Tecnologia"
