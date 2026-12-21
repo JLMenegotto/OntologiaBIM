@@ -2,13 +2,13 @@
 type: IDS_BR
 título: Arquivo de consulta do tema IDS_BR
 autor: Prof. José Luis Menegotto (UFRJ/POLI/DEG)
-data: 20/12/2026 16:09:10
+data: 21/12/2026 7:48:46
 ---
 ```yaml
 
 Ontologia:
   Informação:
-          DataHora: "20/12/2026 16:08:14"
+          DataHora: "21/12/2026 7:47:39"
           Projeto-Cidade: "Rio de Janeiro"
           Projeto-Endereço: "Athos da Silveira Ramos 149"
           Projeto-Prédio: "Centro de Tecnologia"
@@ -7962,5 +7962,1469 @@ Ontologia:
           ids.id: "BIM_BR - RQ_GIS_018"
           ids.nome: "BIM_BR - RQ_GIS_018"
           req.instrução: "Em Fase: F7 - Código: C-02 - Objeto: Terreno - Requisito: EPSG da zona UTM de Rio de Janeiro."
+
+    - Indivíduo:
+        nome: RQ_AMB_001
+        classe: BR.A.Ambiente
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Ambiente"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F3 - Código: C-05 - Objeto: Ambiente - Auditar valor de Height."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCSPACE"
+          ids.parte.de: "IFCBUILDINGSTOREY"
+          ids.relativo.de: "IFCRELCONTAINEDINSPATIALSTRUCTURE"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "Height"
+          atributo.valor: "null"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - RQ_AMB_001"
+          ids.nome: "BIM_BR - RQ_AMB_001"
+          req.instrução: "Em Fase: F3 - Código: C-05 - Objeto: Ambiente - Auditar valor de Height."
+          req.pset: "Pset_SpaceCommon"
+          req.propriedade.nome: "Height"
+          req.dado.tipo: "IFCLENGTHMEASURE"
+          req.propriedade.valor: "Valor Mínimo ou Máximo definido pelo programa de necessidades"
+
+    - Indivíduo:
+        nome: RQ_AMB_002
+        classe: BR.A.Ambiente
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Ambiente"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F4 - Código: C-05 - Objeto: Ambiente - Auditar valor de NetFloorArea"
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCSPACE"
+          ids.parte.de: "IFCBUILDINGSTOREY"
+          ids.relativo.de: "IFCRELCONTAINEDINSPATIALSTRUCTURE"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "NetFloorArea"
+          atributo.valor: "null"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - RQ_AMB_002"
+          ids.nome: "BIM_BR - RQ_AMB_002"
+          req.instrução: "Em Fase: F4 - Código: C-05 - Objeto: Ambiente - Auditar valor de NetFloorArea"
+          req.pset: "Pset_SpaceCommon"
+          req.propriedade.nome: "NetFloorArea"
+          req.dado.tipo: "IFCAREAMEASURE"
+          req.propriedade.valor: "Valor Mínimo ou Máximo definido pelo programa de necessidades"
+
+    - Indivíduo:
+        nome: RQ_AMB_003
+        classe: BR.A.Ambiente
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Ambiente"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F4 - Código: C-05 - Objeto: Ambiente - Auditar valor de Height"
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCSPACE"
+          ids.parte.de: "IFCBUILDINGSTOREY"
+          ids.relativo.de: "IFCRELCONTAINEDINSPATIALSTRUCTURE"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "Height"
+          atributo.valor: "null"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - RQ_AMB_003"
+          ids.nome: "BIM_BR - RQ_AMB_003"
+          req.instrução: "Em Fase: F4 - Código: C-05 - Objeto: Ambiente - Auditar valor de Height"
+          req.pset: "Pset_SpaceCommon"
+          req.propriedade.nome: "Height"
+          req.dado.tipo: "IFCLENGTHMEASURE"
+          req.propriedade.valor: "Valor Mínimo ou Máximo definido pelo programa de necessidades"
+
+    - Indivíduo:
+        nome: RQ_AMB_004
+        classe: BR.A.Ambiente
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Ambiente"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F4 - Código: C-05 - Objeto: Ambiente - Auditar valor de NetVolume"
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCSPACE"
+          ids.parte.de: "IFCBUILDINGSTOREY"
+          ids.relativo.de: "IFCRELCONTAINEDINSPATIALSTRUCTURE"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "NetVolume"
+          atributo.valor: "null"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - RQ_AMB_004"
+          ids.nome: "BIM_BR - RQ_AMB_004"
+          req.instrução: "Em Fase: F4 - Código: C-05 - Objeto: Ambiente - Auditar valor de NetVolume"
+          req.pset: "Pset_SpaceCommon"
+          req.propriedade.nome: "NetVolume"
+          req.dado.tipo: "IFCVOLUMEMEASURE"
+          req.propriedade.valor: "Valor Mínimo ou Máximo definido pelo programa de necessidades"
+
+    - Indivíduo:
+        nome: RQ_AMB_005
+        classe: BR.A.Ambiente
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Ambiente"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F5 - Código: C-05 - Objeto: Ambiente - Auditar valor de NetFloorArea"
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCSPACE"
+          ids.parte.de: "IFCBUILDINGSTOREY"
+          ids.relativo.de: "IFCRELCONTAINEDINSPATIALSTRUCTURE"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "NetFloorArea"
+          atributo.valor: "null"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - RQ_AMB_005"
+          ids.nome: "BIM_BR - RQ_AMB_005"
+          req.instrução: "Em Fase: F5 - Código: C-05 - Objeto: Ambiente - Auditar valor de NetFloorArea"
+          req.pset: "Pset_SpaceCommon"
+          req.propriedade.nome: "NetFloorArea"
+          req.dado.tipo: "IFCAREAMEASURE"
+          req.propriedade.valor: "Valor Mínimo ou Máximo definido pelo programa de necessidades"
+
+    - Indivíduo:
+        nome: RQ_AMB_006
+        classe: BR.A.Ambiente
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Ambiente"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F5 - Código: C-05 - Objeto: Ambiente - Auditar valor de Height"
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCSPACE"
+          ids.parte.de: "IFCBUILDINGSTOREY"
+          ids.relativo.de: "IFCRELCONTAINEDINSPATIALSTRUCTURE"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "Height"
+          atributo.valor: "null"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - RQ_AMB_006"
+          ids.nome: "BIM_BR - RQ_AMB_006"
+          req.instrução: "Em Fase: F5 - Código: C-05 - Objeto: Ambiente - Auditar valor de Height"
+          req.pset: "Pset_SpaceCommon"
+          req.propriedade.nome: "Height"
+          req.dado.tipo: "IFCLENGTHMEASURE"
+          req.propriedade.valor: "Valor Mínimo ou Máximo definido pelo programa de necessidades"
+
+    - Indivíduo:
+        nome: RQ_AMB_007
+        classe: BR.A.Ambiente
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Ambiente"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F5 - Código: C-05 - Objeto: Ambiente - Auditar valor de NetVolume"
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCSPACE"
+          ids.parte.de: "IFCBUILDINGSTOREY"
+          ids.relativo.de: "IFCRELCONTAINEDINSPATIALSTRUCTURE"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "NetVolume"
+          atributo.valor: "null"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - RQ_AMB_007"
+          ids.nome: "BIM_BR - RQ_AMB_007"
+          req.instrução: "Em Fase: F5 - Código: C-05 - Objeto: Ambiente - Auditar valor de NetVolume"
+          req.pset: "Pset_SpaceCommon"
+          req.propriedade.nome: "NetVolume"
+          req.dado.tipo: "IFCVOLUMEMEASURE"
+          req.propriedade.valor: "Valor Mínimo ou Máximo definido pelo programa de necessidades"
+
+    - Indivíduo:
+        nome: RQ_AMB_008
+        classe: BR.A.Ambiente
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Ambiente"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F6 - Código: C-05 - Objeto: Ambiente - Auditar valor de NetFloorArea"
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCSPACE"
+          ids.parte.de: "IFCBUILDINGSTOREY"
+          ids.relativo.de: "IFCRELCONTAINEDINSPATIALSTRUCTURE"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "NetFloorArea"
+          atributo.valor: "null"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - RQ_AMB_008"
+          ids.nome: "BIM_BR - RQ_AMB_008"
+          req.instrução: "Em Fase: F6 - Código: C-05 - Objeto: Ambiente - Auditar valor de NetFloorArea"
+          req.pset: "Pset_SpaceCommon"
+          req.propriedade.nome: "NetFloorArea"
+          req.dado.tipo: "IFCAREAMEASURE"
+          req.propriedade.valor: "Valor Mínimo ou Máximo definido pelo programa de necessidades"
+
+    - Indivíduo:
+        nome: RQ_AMB_009
+        classe: BR.A.Ambiente
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Ambiente"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F6 - Código: C-05 - Objeto: Ambiente - Auditar valor de Height"
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCSPACE"
+          ids.parte.de: "IFCBUILDINGSTOREY"
+          ids.relativo.de: "IFCRELCONTAINEDINSPATIALSTRUCTURE"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "Height"
+          atributo.valor: "null"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - RQ_AMB_009"
+          ids.nome: "BIM_BR - RQ_AMB_009"
+          req.instrução: "Em Fase: F6 - Código: C-05 - Objeto: Ambiente - Auditar valor de Height"
+          req.pset: "Pset_SpaceCommon"
+          req.propriedade.nome: "Height"
+          req.dado.tipo: "IFCLENGTHMEASURE"
+          req.propriedade.valor: "Valor Mínimo ou Máximo definido pelo programa de necessidades"
+
+    - Indivíduo:
+        nome: RQ_AMB_010
+        classe: BR.A.Ambiente
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Ambiente"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F6 - Código: C-05 - Objeto: Ambiente - Auditar valor de NetVolume"
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCSPACE"
+          ids.parte.de: "IFCBUILDINGSTOREY"
+          ids.relativo.de: "IFCRELCONTAINEDINSPATIALSTRUCTURE"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "NetVolume"
+          atributo.valor: "null"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - RQ_AMB_010"
+          ids.nome: "BIM_BR - RQ_AMB_010"
+          req.instrução: "Em Fase: F6 - Código: C-05 - Objeto: Ambiente - Auditar valor de NetVolume"
+          req.pset: "Pset_SpaceCommon"
+          req.propriedade.nome: "NetVolume"
+          req.dado.tipo: "IFCVOLUMEMEASURE"
+          req.propriedade.valor: "Valor Mínimo ou Máximo definido pelo programa de necessidades"
+
+    - Indivíduo:
+        nome: RQ_AMB_011
+        classe: BR.A.Ambiente
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Ambiente"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F7 - Código: C-05 - Objeto: Ambiente - Auditar valor de NetFloorArea"
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCSPACE"
+          ids.parte.de: "IFCBUILDINGSTOREY"
+          ids.relativo.de: "IFCRELCONTAINEDINSPATIALSTRUCTURE"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "NetFloorArea"
+          atributo.valor: "null"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - RQ_AMB_011"
+          ids.nome: "BIM_BR - RQ_AMB_011"
+          req.instrução: "Em Fase: F7 - Código: C-05 - Objeto: Ambiente - Auditar valor de NetFloorArea"
+          req.pset: "Pset_SpaceCommon"
+          req.propriedade.nome: "NetFloorArea"
+          req.dado.tipo: "IFCAREAMEASURE"
+          req.propriedade.valor: "Valor Mínimo ou Máximo definido pelo programa de necessidades"
+
+    - Indivíduo:
+        nome: RQ_AMB_012
+        classe: BR.A.Ambiente
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Ambiente"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F7 - Código: C-05 - Objeto: Ambiente - Auditar valor de Height"
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCSPACE"
+          ids.parte.de: "IFCBUILDINGSTOREY"
+          ids.relativo.de: "IFCRELCONTAINEDINSPATIALSTRUCTURE"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "Height"
+          atributo.valor: "null"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - RQ_AMB_012"
+          ids.nome: "BIM_BR - RQ_AMB_012"
+          req.instrução: "Em Fase: F7 - Código: C-05 - Objeto: Ambiente - Auditar valor de Height"
+          req.pset: "Pset_SpaceCommon"
+          req.propriedade.nome: "Height"
+          req.dado.tipo: "IFCLENGTHMEASURE"
+          req.propriedade.valor: "Valor Mínimo ou Máximo definido pelo programa de necessidades"
+
+    - Indivíduo:
+        nome: RQ_AMB_013
+        classe: BR.A.Ambiente
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Ambiente"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F7 - Código: C-05 - Objeto: Ambiente - Auditar valor de NetVolume"
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCSPACE"
+          ids.parte.de: "IFCBUILDINGSTOREY"
+          ids.relativo.de: "IFCRELCONTAINEDINSPATIALSTRUCTURE"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "NetVolume"
+          atributo.valor: "null"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - RQ_AMB_013"
+          ids.nome: "BIM_BR - RQ_AMB_013"
+          req.instrução: "Em Fase: F7 - Código: C-05 - Objeto: Ambiente - Auditar valor de NetVolume"
+          req.pset: "Pset_SpaceCommon"
+          req.propriedade.nome: "NetVolume"
+          req.dado.tipo: "IFCVOLUMEMEASURE"
+          req.propriedade.valor: "Valor Mínimo ou Máximo definido pelo programa de necessidades"
+
+    - Indivíduo:
+        nome: RQ_AMB_014
+        classe: BR.A.Ambiente
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Ambiente"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F1 - Código: C-05 - Objeto: Ambiente - Auditar valor de ObjectType ou propriedade declarada na ficha (A3.06). Código de tipo de ambiente definido em Programa de Necessidades."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCSPACE"
+          ids.parte.de: "IFCBUILDINGSTOREY"
+          ids.relativo.de: "IFCRELCONTAINEDINSPATIALSTRUCTURE"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - RQ_AMB_014"
+          ids.nome: "BIM_BR - RQ_AMB_014"
+          req.instrução: "Em Fase: F1 - Código: C-05 - Objeto: Ambiente - Auditar valor de ObjectType ou propriedade declarada na ficha (A3.06). Código de tipo de ambiente definido em Programa de Necessidades."
+          req.pset: "Pset_SpaceCommon"
+          req.propriedade.nome: "Reference"
+          req.propriedade.tipo: "IFCIDENTIFIER"
+          req.propriedade.valor: "Código do tipo de ambiente em ObjectType ou em propriedade do órgão (RQ-6.11). Declarado na ficha, conferência técnica."
+
+    - Indivíduo:
+        nome: RQ_AMB_015
+        classe: BR.A.Ambiente
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Ambiente"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F2 - Código: C-05 - Objeto: Ambiente - Auditar valor de ObjectType ou propriedade declarada na ficha (A3.06). Código de tipo de ambiente definido em Programa de Necessidades."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCSPACE"
+          ids.parte.de: "IFCBUILDINGSTOREY"
+          ids.relativo.de: "IFCRELCONTAINEDINSPATIALSTRUCTURE"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - RQ_AMB_015"
+          ids.nome: "BIM_BR - RQ_AMB_015"
+          req.instrução: "Em Fase: F2 - Código: C-05 - Objeto: Ambiente - Auditar valor de ObjectType ou propriedade declarada na ficha (A3.06). Código de tipo de ambiente definido em Programa de Necessidades."
+          req.pset: "Pset_SpaceCommon"
+          req.propriedade.nome: "Reference"
+          req.propriedade.tipo: "IFCIDENTIFIER"
+          req.propriedade.valor: "Código do tipo de ambiente em ObjectType ou em propriedade do órgão (RQ-6.11). Declarado na ficha, conferência técnica."
+
+    - Indivíduo:
+        nome: RQ_AMB_016
+        classe: BR.A.Ambiente
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Ambiente"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F3 - Código: C-05 - Objeto: Ambiente - Auditar valor de ObjectType ou propriedade declarada na ficha (A3.06). Código de tipo de ambiente definido em Programa de Necessidades."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCSPACE"
+          ids.parte.de: "IFCBUILDINGSTOREY"
+          ids.relativo.de: "IFCRELCONTAINEDINSPATIALSTRUCTURE"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - RQ_AMB_016"
+          ids.nome: "BIM_BR - RQ_AMB_016"
+          req.instrução: "Em Fase: F3 - Código: C-05 - Objeto: Ambiente - Auditar valor de ObjectType ou propriedade declarada na ficha (A3.06). Código de tipo de ambiente definido em Programa de Necessidades."
+          req.pset: "Pset_SpaceCommon"
+          req.propriedade.nome: "Reference"
+          req.propriedade.tipo: "IFCIDENTIFIER"
+          req.propriedade.valor: "Código do tipo de ambiente em ObjectType ou em propriedade do órgão (RQ-6.11). Declarado na ficha, conferência técnica."
+
+    - Indivíduo:
+        nome: RQ_AMB_017
+        classe: BR.A.Ambiente
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Ambiente"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F4 - Código: C-05 - Objeto: Ambiente - Auditar valor de ObjectType ou propriedade declarada na ficha (A3.06). Código de tipo de ambiente definido em Programa de Necessidades."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCSPACE"
+          ids.parte.de: "IFCBUILDINGSTOREY"
+          ids.relativo.de: "IFCRELCONTAINEDINSPATIALSTRUCTURE"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - RQ_AMB_017"
+          ids.nome: "BIM_BR - RQ_AMB_017"
+          req.instrução: "Em Fase: F4 - Código: C-05 - Objeto: Ambiente - Auditar valor de ObjectType ou propriedade declarada na ficha (A3.06). Código de tipo de ambiente definido em Programa de Necessidades."
+          req.pset: "Pset_SpaceCommon"
+          req.propriedade.nome: "Reference"
+          req.propriedade.tipo: "IFCIDENTIFIER"
+          req.propriedade.valor: "Código do tipo de ambiente em ObjectType ou em propriedade do órgão (RQ-6.11). Declarado na ficha, conferência técnica."
+
+    - Indivíduo:
+        nome: RQ_AMB_018
+        classe: BR.A.Ambiente
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Ambiente"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F5 - Código: C-05 - Objeto: Ambiente - Auditar valor de ObjectType ou propriedade declarada na ficha (A3.06). Código de tipo de ambiente definido em Programa de Necessidades."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCSPACE"
+          ids.parte.de: "IFCBUILDINGSTOREY"
+          ids.relativo.de: "IFCRELCONTAINEDINSPATIALSTRUCTURE"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - RQ_AMB_018"
+          ids.nome: "BIM_BR - RQ_AMB_018"
+          req.instrução: "Em Fase: F5 - Código: C-05 - Objeto: Ambiente - Auditar valor de ObjectType ou propriedade declarada na ficha (A3.06). Código de tipo de ambiente definido em Programa de Necessidades."
+          req.pset: "Pset_SpaceCommon"
+          req.propriedade.nome: "Reference"
+          req.propriedade.tipo: "IFCIDENTIFIER"
+          req.propriedade.valor: "Código do tipo de ambiente em ObjectType ou em propriedade do órgão (RQ-6.11). Declarado na ficha, conferência técnica."
+
+    - Indivíduo:
+        nome: RQ_AMB_019
+        classe: BR.A.Ambiente
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Ambiente"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F6 - Código: C-05 - Objeto: Ambiente - Auditar valor de ObjectType ou propriedade declarada na ficha (A3.06). Código de tipo de ambiente definido em Programa de Necessidades."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCSPACE"
+          ids.parte.de: "IFCBUILDINGSTOREY"
+          ids.relativo.de: "IFCRELCONTAINEDINSPATIALSTRUCTURE"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - RQ_AMB_019"
+          ids.nome: "BIM_BR - RQ_AMB_019"
+          req.instrução: "Em Fase: F6 - Código: C-05 - Objeto: Ambiente - Auditar valor de ObjectType ou propriedade declarada na ficha (A3.06). Código de tipo de ambiente definido em Programa de Necessidades."
+          req.pset: "Pset_SpaceCommon"
+          req.propriedade.nome: "Reference"
+          req.propriedade.tipo: "IFCIDENTIFIER"
+          req.propriedade.valor: "Código do tipo de ambiente em ObjectType ou em propriedade do órgão (RQ-6.11). Declarado na ficha, conferência técnica."
+
+    - Indivíduo:
+        nome: RQ_AMB_020
+        classe: BR.A.Ambiente
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Ambiente"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F7 - Código: C-05 - Objeto: Ambiente - Auditar valor de ObjectType ou propriedade declarada na ficha (A3.06). Código de tipo de ambiente definido em Programa de Necessidades."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCSPACE"
+          ids.parte.de: "IFCBUILDINGSTOREY"
+          ids.relativo.de: "IFCRELCONTAINEDINSPATIALSTRUCTURE"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - RQ_AMB_020"
+          ids.nome: "BIM_BR - RQ_AMB_020"
+          req.instrução: "Em Fase: F7 - Código: C-05 - Objeto: Ambiente - Auditar valor de ObjectType ou propriedade declarada na ficha (A3.06). Código de tipo de ambiente definido em Programa de Necessidades."
+          req.pset: "Pset_SpaceCommon"
+          req.propriedade.nome: "Reference"
+          req.propriedade.tipo: "IFCIDENTIFIER"
+          req.propriedade.valor: "Código do tipo de ambiente em ObjectType ou em propriedade do órgão (RQ-6.11). Declarado na ficha, conferência técnica."
+
+    - Indivíduo:
+        nome: RQ_AMB_021
+        classe: BR.A.Ambiente
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Edificação"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F2 - Código: C-03 - Objeto: Edificação"
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCSPACE"
+          ids.parte.de: "IFCBUILDINGSTOREY"
+          ids.relativo.de: "IFCRELCONTAINEDINSPATIALSTRUCTURE"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.classificação.sistema: "NBR-15965-4A"
+          ids.classificação.código: "Regex 4A(\.[0-9]{2})+"
+          ids.id: "BIM_BR - RQ_AMB_021"
+          ids.nome: "BIM_BR - RQ_AMB_021"
+          req.instrução: "Em Fase: F2 - Código: C-03 - Objeto: Edificação"
+
+    - Indivíduo:
+        nome: RQ_AMB_022
+        classe: BR.A.Ambiente
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Edificação"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F3 - Código: C-03 - Objeto: Edificação"
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCSPACE"
+          ids.parte.de: "IFCBUILDINGSTOREY"
+          ids.relativo.de: "IFCRELCONTAINEDINSPATIALSTRUCTURE"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.classificação.sistema: "NBR-15965-4A"
+          ids.classificação.código: "Regex 4A(\.[0-9]{2})+"
+          ids.id: "BIM_BR - RQ_AMB_022"
+          ids.nome: "BIM_BR - RQ_AMB_022"
+          req.instrução: "Em Fase: F3 - Código: C-03 - Objeto: Edificação"
+
+    - Indivíduo:
+        nome: RQ_AMB_023
+        classe: BR.A.Ambiente
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Edificação"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F4 - Código: C-03 - Objeto: Edificação"
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCSPACE"
+          ids.parte.de: "IFCBUILDINGSTOREY"
+          ids.relativo.de: "IFCRELCONTAINEDINSPATIALSTRUCTURE"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.classificação.sistema: "NBR-15965-4A"
+          ids.classificação.código: "Regex 4A(\.[0-9]{2})+"
+          ids.id: "BIM_BR - RQ_AMB_023"
+          ids.nome: "BIM_BR - RQ_AMB_023"
+          req.instrução: "Em Fase: F4 - Código: C-03 - Objeto: Edificação"
+
+    - Indivíduo:
+        nome: RQ_AMB_024
+        classe: BR.A.Ambiente
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Edificação"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F5 - Código: C-03 - Objeto: Edificação"
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCSPACE"
+          ids.parte.de: "IFCBUILDINGSTOREY"
+          ids.relativo.de: "IFCRELCONTAINEDINSPATIALSTRUCTURE"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.classificação.sistema: "NBR-15965-4A"
+          ids.classificação.código: "Regex 4A(\.[0-9]{2})+"
+          ids.id: "BIM_BR - RQ_AMB_024"
+          ids.nome: "BIM_BR - RQ_AMB_024"
+          req.instrução: "Em Fase: F5 - Código: C-03 - Objeto: Edificação"
+
+    - Indivíduo:
+        nome: RQ_AMB_025
+        classe: BR.A.Ambiente
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Edificação"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F6 - Código: C-03 - Objeto: Edificação"
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCSPACE"
+          ids.parte.de: "IFCBUILDINGSTOREY"
+          ids.relativo.de: "IFCRELCONTAINEDINSPATIALSTRUCTURE"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.classificação.sistema: "NBR-15965-4A"
+          ids.classificação.código: "Regex 4A(\.[0-9]{2})+"
+          ids.id: "BIM_BR - RQ_AMB_025"
+          ids.nome: "BIM_BR - RQ_AMB_025"
+          req.instrução: "Em Fase: F6 - Código: C-03 - Objeto: Edificação"
+
+    - Indivíduo:
+        nome: RQ_AMB_026
+        classe: BR.A.Ambiente
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Edificação"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F7 - Código: C-03 - Objeto: Edificação"
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCSPACE"
+          ids.parte.de: "IFCBUILDINGSTOREY"
+          ids.relativo.de: "IFCRELCONTAINEDINSPATIALSTRUCTURE"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.classificação.sistema: "NBR-15965-4A"
+          ids.classificação.código: "Regex 4A(\.[0-9]{2})+"
+          ids.id: "BIM_BR - RQ_AMB_026"
+          ids.nome: "BIM_BR - RQ_AMB_026"
+          req.instrução: "Em Fase: F7 - Código: C-03 - Objeto: Edificação"
+
+    - Indivíduo:
+        nome: RQ_EDI_001
+        classe: BR.A.Edificação
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Edificação"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F0 - Código: C-03 - Objeto: Edificação"
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCBUILDING"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "LongName"
+          req.atributo.valor: "null"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - RQ_EDI_001"
+          ids.nome: "BIM_BR - RQ_EDI_001"
+          req.instrução: "Em Fase: F0 - Código: C-03 - Objeto: Edificação"
+
+    - Indivíduo:
+        nome: RQ_EDI_002
+        classe: BR.A.Edificação
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Edificação"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F1 - Código: C-03 - Objeto: Edificação"
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCBUILDING"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "LongName"
+          req.atributo.valor: "null"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - RQ_EDI_002"
+          ids.nome: "BIM_BR - RQ_EDI_002"
+          req.instrução: "Em Fase: F1 - Código: C-03 - Objeto: Edificação"
+
+    - Indivíduo:
+        nome: RQ_EDI_003
+        classe: BR.A.Edificação
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Edificação"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F2 - Código: C-03 - Objeto: Edificação"
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCBUILDING"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "LongName"
+          req.atributo.valor: "null"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - RQ_EDI_003"
+          ids.nome: "BIM_BR - RQ_EDI_003"
+          req.instrução: "Em Fase: F2 - Código: C-03 - Objeto: Edificação"
+
+    - Indivíduo:
+        nome: RQ_EDI_004
+        classe: BR.A.Edificação
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Edificação"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F3 - Código: C-03 - Objeto: Edificação"
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCBUILDING"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "LongName"
+          req.atributo.valor: "null"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - RQ_EDI_004"
+          ids.nome: "BIM_BR - RQ_EDI_004"
+          req.instrução: "Em Fase: F3 - Código: C-03 - Objeto: Edificação"
+
+    - Indivíduo:
+        nome: RQ_EDI_005
+        classe: BR.A.Edificação
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Edificação"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F3 - Código: C-03 - Objeto: Edificação"
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCBUILDING"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "ElevationOfRefHeight"
+          req.atributo.valor: "null"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - RQ_EDI_005"
+          ids.nome: "BIM_BR - RQ_EDI_005"
+          req.instrução: "Em Fase: F3 - Código: C-03 - Objeto: Edificação"
+
+    - Indivíduo:
+        nome: RQ_EDI_006
+        classe: BR.A.Edificação
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Edificação"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F4 - Código: C-03 - Objeto: Edificação"
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCBUILDING"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "LongName"
+          req.atributo.valor: "null"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - RQ_EDI_006"
+          ids.nome: "BIM_BR - RQ_EDI_006"
+          req.instrução: "Em Fase: F4 - Código: C-03 - Objeto: Edificação"
+
+    - Indivíduo:
+        nome: RQ_EDI_007
+        classe: BR.A.Edificação
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Edificação"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F4 - Código: C-03 - Objeto: Edificação"
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCBUILDING"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "ElevationOfRefHeight"
+          req.atributo.valor: "null"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - RQ_EDI_007"
+          ids.nome: "BIM_BR - RQ_EDI_007"
+          req.instrução: "Em Fase: F4 - Código: C-03 - Objeto: Edificação"
+
+    - Indivíduo:
+        nome: RQ_EDI_008
+        classe: BR.A.Edificação
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Edificação"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F5 - Código: C-03 - Objeto: Edificação"
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCBUILDING"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "LongName"
+          req.atributo.valor: "null"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - RQ_EDI_008"
+          ids.nome: "BIM_BR - RQ_EDI_008"
+          req.instrução: "Em Fase: F5 - Código: C-03 - Objeto: Edificação"
+
+    - Indivíduo:
+        nome: RQ_EDI_009
+        classe: BR.A.Edificação
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Edificação"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F5 - Código: C-03 - Objeto: Edificação"
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCBUILDING"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "ElevationOfRefHeight"
+          req.atributo.valor: "null"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - RQ_EDI_009"
+          ids.nome: "BIM_BR - RQ_EDI_009"
+          req.instrução: "Em Fase: F5 - Código: C-03 - Objeto: Edificação"
+
+    - Indivíduo:
+        nome: RQ_EDI_010
+        classe: BR.A.Edificação
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Edificação"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F6 - Código: C-03 - Objeto: Edificação"
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCBUILDING"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "LongName"
+          req.atributo.valor: "null"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - RQ_EDI_010"
+          ids.nome: "BIM_BR - RQ_EDI_010"
+          req.instrução: "Em Fase: F6 - Código: C-03 - Objeto: Edificação"
+
+    - Indivíduo:
+        nome: RQ_EDI_011
+        classe: BR.A.Edificação
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Edificação"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F6 - Código: C-03 - Objeto: Edificação - Elevação do prédio."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCBUILDING"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "ElevationOfRefHeight"
+          req.atributo.valor: "null"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - RQ_EDI_011"
+          ids.nome: "BIM_BR - RQ_EDI_011"
+          req.instrução: "Em Fase: F6 - Código: C-03 - Objeto: Edificação - Elevação do prédio."
+
+    - Indivíduo:
+        nome: RQ_EDI_012
+        classe: BR.A.Edificação
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Edificação"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F7 - Código: C-03 - Objeto: Edificação - Nome da edificação ou do conjunto de blocos."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCBUILDING"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "LongName"
+          req.atributo.valor: "null"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - RQ_EDI_012"
+          ids.nome: "BIM_BR - RQ_EDI_012"
+          req.instrução: "Em Fase: F7 - Código: C-03 - Objeto: Edificação - Nome da edificação ou do conjunto de blocos."
+
+    - Indivíduo:
+        nome: RQ_EDI_013
+        classe: BR.A.Edificação
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Edificação"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F7 - Código: C-03 - Objeto: Edificação - Elevação do prédio."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCBUILDING"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "ElevationOfRefHeight"
+          req.atributo.valor: "null"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - RQ_EDI_013"
+          ids.nome: "BIM_BR - RQ_EDI_013"
+          req.instrução: "Em Fase: F7 - Código: C-03 - Objeto: Edificação - Elevação do prédio."
+
+    - Indivíduo:
+        nome: RQ_EDI_014
+        classe: BR.A.Edificação
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Edificação"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F1 - Código: C-03 - Objeto: Edificação"
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCBUILDING"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.classificação.sistema: "SINAPI"
+          ids.classificação.código: "Regex [0-9]{1,6}"
+          ids.id: "BIM_BR - RQ_EDI_014"
+          ids.nome: "BIM_BR - RQ_EDI_014"
+          req.instrução: "Em Fase: F1 - Código: C-03 - Objeto: Edificação"
+
+    - Indivíduo:
+        nome: RQ_EDI_015
+        classe: BR.A.Edificação
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Edificação"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F2 - Código: C-03 - Objeto: Edificação"
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCBUILDING"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.classificação.sistema: "NBR-15965-4U"
+          ids.classificação.código: "Regex 4U(\.[0-9]{2})+"
+          ids.id: "BIM_BR - RQ_EDI_015"
+          ids.nome: "BIM_BR - RQ_EDI_015"
+          req.instrução: "Em Fase: F2 - Código: C-03 - Objeto: Edificação"
+
+    - Indivíduo:
+        nome: RQ_EDI_016
+        classe: BR.A.Edificação
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Edificação"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F3 - Código: C-03 - Objeto: Edificação"
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCBUILDING"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.classificação.sistema: "NBR-15965-4U"
+          ids.classificação.código: "Regex 4U(\.[0-9]{2})+"
+          ids.id: "BIM_BR - RQ_EDI_016"
+          ids.nome: "BIM_BR - RQ_EDI_016"
+          req.instrução: "Em Fase: F3 - Código: C-03 - Objeto: Edificação"
+
+    - Indivíduo:
+        nome: RQ_EDI_017
+        classe: BR.A.Edificação
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Edificação"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F4 - Código: C-03 - Objeto: Edificação"
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCBUILDING"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.classificação.sistema: "NBR-15965-4U"
+          ids.classificação.código: "Regex 4U(\.[0-9]{2})+"
+          ids.id: "BIM_BR - RQ_EDI_017"
+          ids.nome: "BIM_BR - RQ_EDI_017"
+          req.instrução: "Em Fase: F4 - Código: C-03 - Objeto: Edificação"
+
+    - Indivíduo:
+        nome: RQ_EDI_018
+        classe: BR.A.Edificação
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Edificação"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F5 - Código: C-03 - Objeto: Edificação"
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCBUILDING"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.classificação.sistema: "NBR-15965-4U"
+          ids.classificação.código: "Regex 4U(\.[0-9]{2})+"
+          ids.id: "BIM_BR - RQ_EDI_018"
+          ids.nome: "BIM_BR - RQ_EDI_018"
+          req.instrução: "Em Fase: F5 - Código: C-03 - Objeto: Edificação"
+
+    - Indivíduo:
+        nome: RQ_EDI_019
+        classe: BR.A.Edificação
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Edificação"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F6 - Código: C-03 - Objeto: Edificação"
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCBUILDING"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.classificação.sistema: "NBR-15965-4U"
+          ids.classificação.código: "Regex 4U(\.[0-9]{2})+"
+          ids.id: "BIM_BR - RQ_EDI_019"
+          ids.nome: "BIM_BR - RQ_EDI_019"
+          req.instrução: "Em Fase: F6 - Código: C-03 - Objeto: Edificação"
+
+    - Indivíduo:
+        nome: RQ_EDI_020
+        classe: BR.A.Edificação
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Edificação"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F7 - Código: C-03 - Objeto: Edificação"
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCBUILDING"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.classificação.sistema: "NBR-15965-4U"
+          ids.classificação.código: "Regex 4U(\.[0-9]{2})+"
+          ids.id: "BIM_BR - RQ_EDI_020"
+          ids.nome: "BIM_BR - RQ_EDI_020"
+          req.instrução: "Em Fase: F7 - Código: C-03 - Objeto: Edificação"
+
+    - Indivíduo:
+        nome: RQ_EDI_021
+        classe: BR.A.Edificação
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Edificação"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F0 - Código: C-03 - Objeto: Edificação - Uso da edificação."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCBUILDING"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - RQ_EDI_021"
+          ids.nome: "BIM_BR - RQ_EDI_021"
+          req.instrução: "Em Fase: F0 - Código: C-03 - Objeto: Edificação - Uso da edificação."
+          ifc.pset: "Pset_BuildingCommon"
+          req.propriedade.nome: "OccupancyType"
+          req.propriedade.tipo: "IFCLABEL"
+          req.propriedade.valor: "Regex [A-Z]{3}-[A-Z]{2}-[0-9]{8}"
+
+    - Indivíduo:
+        nome: RQ_EDI_022
+        classe: BR.A.Edificação
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Edificação"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F1 - Código: C-03 - Objeto: Edificação - Uso da edificação."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCBUILDING"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - RQ_EDI_022"
+          ids.nome: "BIM_BR - RQ_EDI_022"
+          req.instrução: "Em Fase: F1 - Código: C-03 - Objeto: Edificação - Uso da edificação."
+          ifc.pset: "Pset_BuildingCommon"
+          req.propriedade.nome: "OccupancyType"
+          req.propriedade.tipo: "IFCLABEL"
+          req.propriedade.valor: "Regex [A-Z]{3}-[A-Z]{2}-[0-9]{8}"
+
+    - Indivíduo:
+        nome: RQ_EDI_023
+        classe: BR.A.Edificação
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Edificação"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F2 - Código: C-03 - Objeto: Edificação - Uso da edificação."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCBUILDING"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - RQ_EDI_023"
+          ids.nome: "BIM_BR - RQ_EDI_023"
+          req.instrução: "Em Fase: F2 - Código: C-03 - Objeto: Edificação - Uso da edificação."
+          ifc.pset: "Pset_BuildingCommon"
+          req.propriedade.nome: "OccupancyType"
+          req.propriedade.tipo: "IFCLABEL"
+          req.propriedade.valor: "Regex [A-Z]{3}-[A-Z]{2}-[0-9]{8}"
+
+    - Indivíduo:
+        nome: RQ_EDI_024
+        classe: BR.A.Edificação
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Edificação"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F3 - Código: C-03 - Objeto: Edificação - Uso da edificação."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCBUILDING"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - RQ_EDI_024"
+          ids.nome: "BIM_BR - RQ_EDI_024"
+          req.instrução: "Em Fase: F3 - Código: C-03 - Objeto: Edificação - Uso da edificação."
+          ifc.pset: "Pset_BuildingCommon"
+          req.propriedade.nome: "OccupancyType"
+          req.propriedade.tipo: "IFCLABEL"
+          req.propriedade.valor: "Regex [A-Z]{3}-[A-Z]{2}-[0-9]{8}"
+
+    - Indivíduo:
+        nome: RQ_EDI_025
+        classe: BR.A.Edificação
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Edificação"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F4 - Código: C-03 - Objeto: Edificação - Uso da edificação."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCBUILDING"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - RQ_EDI_025"
+          ids.nome: "BIM_BR - RQ_EDI_025"
+          req.instrução: "Em Fase: F4 - Código: C-03 - Objeto: Edificação - Uso da edificação."
+          ifc.pset: "Pset_BuildingCommon"
+          req.propriedade.nome: "OccupancyType"
+          req.propriedade.tipo: "IFCLABEL"
+          req.propriedade.valor: "Regex [A-Z]{3}-[A-Z]{2}-[0-9]{8}"
+
+    - Indivíduo:
+        nome: RQ_EDI_026
+        classe: BR.A.Edificação
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Edificação"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F5 - Código: C-03 - Objeto: Edificação - Uso da edificação."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCBUILDING"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - RQ_EDI_026"
+          ids.nome: "BIM_BR - RQ_EDI_026"
+          req.instrução: "Em Fase: F5 - Código: C-03 - Objeto: Edificação - Uso da edificação."
+          ifc.pset: "Pset_BuildingCommon"
+          req.propriedade.nome: "OccupancyType"
+          req.propriedade.tipo: "IFCLABEL"
+          req.propriedade.valor: "Regex [A-Z]{3}-[A-Z]{2}-[0-9]{8}"
+
+    - Indivíduo:
+        nome: RQ_EDI_027
+        classe: BR.A.Edificação
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Edificação"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F6 - Código: C-03 - Objeto: Edificação - Uso da edificação."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCBUILDING"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - RQ_EDI_027"
+          ids.nome: "BIM_BR - RQ_EDI_027"
+          req.instrução: "Em Fase: F6 - Código: C-03 - Objeto: Edificação - Uso da edificação."
+          ifc.pset: "Pset_BuildingCommon"
+          req.propriedade.nome: "OccupancyType"
+          req.propriedade.tipo: "IFCLABEL"
+          req.propriedade.valor: "Regex [A-Z]{3}-[A-Z]{2}-[0-9]{8}"
+
+    - Indivíduo:
+        nome: RQ_EDI_028
+        classe: BR.A.Edificação
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Edificação"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F7 - Código: C-03 - Objeto: Edificação - Uso da edificação."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCBUILDING"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - RQ_EDI_028"
+          ids.nome: "BIM_BR - RQ_EDI_028"
+          req.instrução: "Em Fase: F7 - Código: C-03 - Objeto: Edificação - Uso da edificação."
+          ifc.pset: "Pset_BuildingCommon"
+          req.propriedade.nome: "OccupancyType"
+          req.propriedade.tipo: "IFCLABEL"
+          req.propriedade.valor: "Regex [A-Z]{3}-[A-Z]{2}-[0-9]{8}"
+
+    - Indivíduo:
+        nome: RQ_PAV_001
+        classe: BR.A.Edificação.Pavimento
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Pavimento"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F0 - Código: C-04 - Objeto: Pavimento nome definido na ficha."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCBUILDINGSTOREY"
+          ids.cardinalidade.min: "2"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "Name"
+          req.atributo.valor: "Regex Pavto_.+"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - RQ_PAV_001"
+          ids.nome: "BIM_BR - RQ_PAV_001"
+          req.instrução: "Em Fase: F0 - Código: C-04 - Objeto: Pavimento nome definido na ficha."
+
+    - Indivíduo:
+        nome: RQ_PAV_002
+        classe: BR.A.Edificação.Pavimento
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Pavimento"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F0 - Código: C-04 - Objeto: Pavimento cota real."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCBUILDINGSTOREY"
+          ids.cardinalidade.min: "3"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "Elevation"
+          req.atributo.valor: "null"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - RQ_PAV_002"
+          ids.nome: "BIM_BR - RQ_PAV_002"
+          req.instrução: "Em Fase: F0 - Código: C-04 - Objeto: Pavimento cota real."
+
+    - Indivíduo:
+        nome: RQ_PAV_003
+        classe: BR.A.Edificação.Pavimento
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Pavimento"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F1 - Código: C-04 - Objeto: Pavimento nome definido na ficha."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCBUILDINGSTOREY"
+          ids.cardinalidade.min: "4"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "Name"
+          req.atributo.valor: "Regex Pavto_.+"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - RQ_PAV_003"
+          ids.nome: "BIM_BR - RQ_PAV_003"
+          req.instrução: "Em Fase: F1 - Código: C-04 - Objeto: Pavimento nome definido na ficha."
+
+    - Indivíduo:
+        nome: RQ_PAV_004
+        classe: BR.A.Edificação.Pavimento
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Pavimento"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F1 - Código: C-04 - Objeto: Pavimento cota real."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCBUILDINGSTOREY"
+          ids.cardinalidade.min: "5"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "Elevation"
+          req.atributo.valor: "null"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - RQ_PAV_004"
+          ids.nome: "BIM_BR - RQ_PAV_004"
+          req.instrução: "Em Fase: F1 - Código: C-04 - Objeto: Pavimento cota real."
+
+    - Indivíduo:
+        nome: RQ_PAV_005
+        classe: BR.A.Edificação.Pavimento
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Pavimento"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F2 - Código: C-04 - Objeto: Pavimento nome definido na ficha."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCBUILDINGSTOREY"
+          ids.cardinalidade.min: "6"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "Name"
+          req.atributo.valor: "Regex Pavto_.+"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - RQ_PAV_005"
+          ids.nome: "BIM_BR - RQ_PAV_005"
+          req.instrução: "Em Fase: F2 - Código: C-04 - Objeto: Pavimento nome definido na ficha."
+
+    - Indivíduo:
+        nome: RQ_PAV_006
+        classe: BR.A.Edificação.Pavimento
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Pavimento"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F2 - Código: C-04 - Objeto: Pavimento cota real."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCBUILDINGSTOREY"
+          ids.cardinalidade.min: "7"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "Elevation"
+          req.atributo.valor: "null"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - RQ_PAV_006"
+          ids.nome: "BIM_BR - RQ_PAV_006"
+          req.instrução: "Em Fase: F2 - Código: C-04 - Objeto: Pavimento cota real."
+
+    - Indivíduo:
+        nome: RQ_PAV_007
+        classe: BR.A.Edificação.Pavimento
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Pavimento"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F3 - Código: C-04 - Objeto: Pavimento nome definido na ficha."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCBUILDINGSTOREY"
+          ids.cardinalidade.min: "8"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "Name"
+          req.atributo.valor: "Regex Pavto_.+"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - RQ_PAV_007"
+          ids.nome: "BIM_BR - RQ_PAV_007"
+          req.instrução: "Em Fase: F3 - Código: C-04 - Objeto: Pavimento nome definido na ficha."
+
+    - Indivíduo:
+        nome: RQ_PAV_008
+        classe: BR.A.Edificação.Pavimento
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Pavimento"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F3 - Código: C-04 - Objeto: Pavimento cota real."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCBUILDINGSTOREY"
+          ids.cardinalidade.min: "9"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "Elevation"
+          req.atributo.valor: "null"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - RQ_PAV_008"
+          ids.nome: "BIM_BR - RQ_PAV_008"
+          req.instrução: "Em Fase: F3 - Código: C-04 - Objeto: Pavimento cota real."
+
+    - Indivíduo:
+        nome: RQ_PAV_009
+        classe: BR.A.Edificação.Pavimento
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Pavimento"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F4 - Código: C-04 - Objeto: Pavimento nome definido na ficha."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCBUILDINGSTOREY"
+          ids.cardinalidade.min: "10"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "Name"
+          req.atributo.valor: "Regex Pavto_.+"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - RQ_PAV_009"
+          ids.nome: "BIM_BR - RQ_PAV_009"
+          req.instrução: "Em Fase: F4 - Código: C-04 - Objeto: Pavimento nome definido na ficha."
+
+    - Indivíduo:
+        nome: RQ_PAV_010
+        classe: BR.A.Edificação.Pavimento
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Pavimento"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F4 - Código: C-04 - Objeto: Pavimento cota real."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCBUILDINGSTOREY"
+          ids.cardinalidade.min: "11"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "Elevation"
+          req.atributo.valor: "null"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - RQ_PAV_010"
+          ids.nome: "BIM_BR - RQ_PAV_010"
+          req.instrução: "Em Fase: F4 - Código: C-04 - Objeto: Pavimento cota real."
+
+    - Indivíduo:
+        nome: RQ_PAV_011
+        classe: BR.A.Edificação.Pavimento
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Pavimento"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F5 - Código: C-04 - Objeto: Pavimento nome definido na ficha."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCBUILDINGSTOREY"
+          ids.cardinalidade.min: "12"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "Name"
+          req.atributo.valor: "Regex Pavto_.+"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - RQ_PAV_011"
+          ids.nome: "BIM_BR - RQ_PAV_011"
+          req.instrução: "Em Fase: F5 - Código: C-04 - Objeto: Pavimento nome definido na ficha."
+
+    - Indivíduo:
+        nome: RQ_PAV_012
+        classe: BR.A.Edificação.Pavimento
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Pavimento"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F5 - Código: C-04 - Objeto: Pavimento cota real."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCBUILDINGSTOREY"
+          ids.cardinalidade.min: "13"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "Elevation"
+          req.atributo.valor: "null"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - RQ_PAV_012"
+          ids.nome: "BIM_BR - RQ_PAV_012"
+          req.instrução: "Em Fase: F5 - Código: C-04 - Objeto: Pavimento cota real."
+
+    - Indivíduo:
+        nome: RQ_PAV_013
+        classe: BR.A.Edificação.Pavimento
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Pavimento"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F6 - Código: C-04 - Objeto: Pavimento nome definido na ficha."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCBUILDINGSTOREY"
+          ids.cardinalidade.min: "14"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "Name"
+          req.atributo.valor: "Regex Pavto_.+"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - RQ_PAV_013"
+          ids.nome: "BIM_BR - RQ_PAV_013"
+          req.instrução: "Em Fase: F6 - Código: C-04 - Objeto: Pavimento nome definido na ficha."
+
+    - Indivíduo:
+        nome: RQ_PAV_014
+        classe: BR.A.Edificação.Pavimento
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Pavimento"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F6 - Código: C-04 - Objeto: Pavimento cota real."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCBUILDINGSTOREY"
+          ids.cardinalidade.min: "15"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "Elevation"
+          req.atributo.valor: "null"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - RQ_PAV_014"
+          ids.nome: "BIM_BR - RQ_PAV_014"
+          req.instrução: "Em Fase: F6 - Código: C-04 - Objeto: Pavimento cota real."
+
+    - Indivíduo:
+        nome: RQ_PAV_015
+        classe: BR.A.Edificação.Pavimento
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Pavimento"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F7 - Código: C-04 - Objeto: Pavimento nome definido na ficha."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCBUILDINGSTOREY"
+          ids.cardinalidade.min: "16"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "Name"
+          req.atributo.valor: "Regex Pavto_.+"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - RQ_PAV_015"
+          ids.nome: "BIM_BR - RQ_PAV_015"
+          req.instrução: "Em Fase: F7 - Código: C-04 - Objeto: Pavimento nome definido na ficha."
+
+    - Indivíduo:
+        nome: RQ_PAV_016
+        classe: BR.A.Edificação.Pavimento
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Pavimento"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F7 - Código: C-04 - Objeto: Pavimento cota real."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCBUILDINGSTOREY"
+          ids.cardinalidade.min: "17"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "Elevation"
+          req.atributo.valor: "null"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - RQ_PAV_016"
+          ids.nome: "BIM_BR - RQ_PAV_016"
+          req.instrução: "Em Fase: F7 - Código: C-04 - Objeto: Pavimento cota real."
 
 ---
