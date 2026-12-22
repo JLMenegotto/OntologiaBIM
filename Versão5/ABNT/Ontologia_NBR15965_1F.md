@@ -2,13 +2,13 @@
 type: NBR15965_1F
 título: Arquivo de consulta do tema NBR15965_1F
 autor: Prof. José Luis Menegotto (UFRJ/POLI/DEG)
-data: 21/12/2026 15:49:50
+data: 22/12/2026 18:08:22
 ---
 ```yaml
 
 Ontologia:
   Informação:
-          DataHora: "21/12/2026 15:31:12"
+          DataHora: "22/12/2026 17:48:47"
           Projeto-Cidade: "Rio de Janeiro"
           Projeto-Endereço: "Athos da Silveira Ramos 149"
           Projeto-Prédio: "Centro de Tecnologia"
