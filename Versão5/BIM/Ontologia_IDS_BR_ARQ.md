@@ -2,13 +2,13 @@
 type: IDS_BR_ARQ
 título: Arquivo de consulta do tema IDS_BR_ARQ
 autor: Prof. José Luis Menegotto (UFRJ/POLI/DEG)
-data: 22/12/2026 10:27:10
+data: 22/12/2026 11:50:41
 ---
 ```yaml
 
 Ontologia:
   Informação:
-          DataHora: "22/12/2026 10:26:07"
+          DataHora: "22/12/2026 11:49:00"
           Projeto-Cidade: "Rio de Janeiro"
           Projeto-Endereço: "Athos da Silveira Ramos 149"
           Projeto-Prédio: "Centro de Tecnologia"
@@ -4969,6 +4969,7 @@ Ontologia:
         classe: BR.Nacional
         Fatos:
           é.pertencente.a: "BR_Projeto_A"
+          método.revit: "Especificacao_BR"
           ids.descrição: "Conteiner de especificações do Catálogo Nacional de Requisitos. Em Fase de desenvolvimento."
           ids.id: "BIM_BR - BR_Req_Nacional"
 
@@ -4977,6 +4978,7 @@ Ontologia:
         classe: BR.Arquitetura
         Fatos:
           é.pertencente.a: "BR_Req_Nacional"
+          método.revit: "Especificacao_BR"
           ids.descrição: "Conteiner de especificação das Paredes do projeto. Em Fase de desenvolvimento."
           ids.versão: "IFC4"
           ids.entidade.classe: "IFCWALL"
@@ -6609,6 +6611,7 @@ Ontologia:
         classe: BR.Arquitetura
         Fatos:
           é.pertencente.a: "BR_Req_Nacional"
+          método.revit: "Especificacao_BR"
           ids.descrição: "Conteiner de especificação das Coberturas e Telhados do projeto. Em Fase de desenvolvimento."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCROOF"
@@ -7657,6 +7660,7 @@ Ontologia:
         classe: BR.Arquitetura
         Fatos:
           é.pertencente.a: "BR_Req_Nacional"
+          método.revit: "Especificacao_BR"
           ids.descrição: "Conteiner de especificação de Escadas do projeto. Em Fase de desenvolvimento."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSTAIR"
@@ -7670,6 +7674,7 @@ Ontologia:
         classe: BR.Arquitetura
         Fatos:
           é.pertencente.a: "BR_Req_Nacional"
+          método.revit: "Especificacao_BR"
           ids.descrição: "Conteiner de especificação de Forros do projeto. Em Fase de desenvolvimento."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCCOVERING"
@@ -7683,6 +7688,7 @@ Ontologia:
         classe: BR.Arquitetura
         Fatos:
           é.pertencente.a: "BR_Req_Nacional"
+          método.revit: "Especificacao_BR"
           ids.descrição: "Conteiner de especificação de Guarda-Corpos do projeto. Em Fase de desenvolvimento."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCRAILING"
@@ -7696,6 +7702,7 @@ Ontologia:
         classe: BR.Arquitetura
         Fatos:
           é.pertencente.a: "BR_Req_Nacional"
+          método.revit: "Especificacao_BR"
           ids.descrição: "Conteiner de especificação de Janelas do projeto. Em Fase de desenvolvimento."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCWINDOW"
@@ -7709,6 +7716,7 @@ Ontologia:
         classe: BR.Arquitetura
         Fatos:
           é.pertencente.a: "BR_Req_Nacional"
+          método.revit: "Especificacao_BR"
           ids.descrição: "Conteiner de especificação de Portas do projeto. Em Fase de desenvolvimento."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCDOOR"
@@ -7722,6 +7730,7 @@ Ontologia:
         classe: BR.Arquitetura
         Fatos:
           é.pertencente.a: "BR_Req_Nacional"
+          método.revit: "Especificacao_BR"
           ids.descrição: "Conteiner de especificação de Rampas do projeto. Em Fase de desenvolvimento."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCRAMP"
@@ -7735,6 +7744,7 @@ Ontologia:
         classe: BR.Arquitetura
         Fatos:
           é.pertencente.a: "BR_Req_Nacional"
+          método.revit: "Especificacao_BR"
           ids.descrição: "Conteiner de especificação de Acabamentos do projeto. Em Fase de desenvolvimento."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCCOVERING"
@@ -7748,6 +7758,7 @@ Ontologia:
         classe: BR.Arquitetura
         Fatos:
           é.pertencente.a: "BR_Req_Nacional"
+          método.revit: "Especificacao_BR"
           ids.descrição: "Conteiner de especificação de Acabamentos de Pisos do projeto. Em Fase de desenvolvimento."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCCOVERING"
