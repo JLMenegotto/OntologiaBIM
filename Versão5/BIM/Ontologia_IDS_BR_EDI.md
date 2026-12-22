@@ -2,13 +2,13 @@
 type: IDS_BR_EDI
 título: Arquivo de consulta do tema IDS_BR_EDI
 autor: Prof. José Luis Menegotto (UFRJ/POLI/DEG)
-data: 22/12/2026 9:03:44
+data: 22/12/2026 10:08:53
 ---
 ```yaml
 
 Ontologia:
   Informação:
-          DataHora: "22/12/2026 9:02:50"
+          DataHora: "22/12/2026 10:07:45"
           Projeto-Cidade: "Rio de Janeiro"
           Projeto-Endereço: "Athos da Silveira Ramos 149"
           Projeto-Prédio: "Centro de Tecnologia"
@@ -4616,17 +4616,6 @@ Ontologia:
         es: "Declara que es un requisito relacionado con vigas estructurales."
         en: "Declare that it is a Requirement related to Beams."
 
-    - Classe: BR.I.Avac.Difusor
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Específico
-      Definição:
-        pt: "Declara que é um Requisito relativo a Avac Difusores."
-        es: "Declara que es un requisito relacionado con difusores y terminales de Avac."
-        en: "Declare that it is a requirement related to Avac Diffusers."
-
     - Classe: BR.I.Avac.Duto
       Hierarquia:
         Niv1: Projeto
@@ -4648,6 +4637,17 @@ Ontologia:
         pt: "Declara que é um Requisito relativo a Avac Equipamentos."
         es: "Declara que es un requisito relacionado con equipos de AVAC."
         en: "Declare that it is a Requirement related to AVAC Equipment."
+
+    - Classe: BR.I.Avac.Terminal
+      Hierarquia:
+        Niv1: Projeto
+        Niv2: De.Especificação.BR
+        Niv3: Requisitos.BR
+        Niv4: BR.Específico
+      Definição:
+        pt: "Declara que é um Requisito relativo a Avac Difusores."
+        es: "Declara que es un requisito relacionado con difusores y terminales de Avac."
+        en: "Declare that it is a requirement related to Avac Diffusers."
 
     - Classe: BR.I.Elétrica.Circuito
       Hierarquia:
@@ -4704,6 +4704,17 @@ Ontologia:
         es: "Declara que es un requisito relacionado con quadros e tableros eléctricos."
         en: "Declare that it is a Requirement related to Electrical Frames."
 
+    - Classe: BR.I.Elétrica.SPDA
+      Hierarquia:
+        Niv1: Projeto
+        Niv2: De.Especificação.BR
+        Niv3: Requisitos.BR
+        Niv4: BR.Específico
+      Definição:
+        pt: "Declara que é um Requisito relativo a SPDA."
+        es: "Declara que es un requisito relacionado con descargas atmosféricas SPDA."
+        en: "Declare that it is a requirement related to SPDA."
+
     - Classe: BR.I.Elétrica.Tomada
       Hierarquia:
         Niv1: Projeto
@@ -4715,18 +4726,7 @@ Ontologia:
         es: "Declara que es un requisito relacionado con enchufes eléctricos."
         en: "Declare that it is a Requirement related to electrical outlets."
 
-    - Classe: BR.I.Equipamento.Sanitário
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Específico
-      Definição:
-        pt: "Declara que é um Requisito relativo a Equipamento Sanitário."
-        es: "Declara que es un requisito relacionado con equipamiento sanitario."
-        en: "Declare that it is a Requirement related to Sanitary Equipment."
-
-    - Classe: BR.I.Esgotos.Caixa
+    - Classe: BR.I.Esgoto.Caixa
       Hierarquia:
         Niv1: Projeto
         Niv2: De.Especificação.BR
@@ -4737,60 +4737,16 @@ Ontologia:
         es: "Declara que es un requisito relacionado con cajas de desagües."
         en: "Declare that it is a Requirement related to Sewage Boxes."
 
-    - Classe: BR.I.Esgotos.Tubo
+    - Classe: BR.I.Esgoto.Equipamento
       Hierarquia:
         Niv1: Projeto
         Niv2: De.Especificação.BR
         Niv3: Requisitos.BR
         Niv4: BR.Específico
       Definição:
-        pt: "Declara que é um Requisito relativo a Esgotos Tubulações."
-        es: "Declara que es un requisito relacionado con tuberías de desagües"
-        en: "Declare that it is a Requirement related to Sewage Pipelines."
-
-    - Classe: BR.I.Hidráulica.Conexão
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Específico
-      Definição:
-        pt: "Declara que é um Requisito relativo a Hidráulica Conexões."
-        es: "Declara que es un requisito relacionado con conexiones hidráulicas."
-        en: "Declare that it is a Requirement related to Hydraulic Connections."
-
-    - Classe: BR.I.Hidráulica.Registro
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Específico
-      Definição:
-        pt: "Declara que é um Requisito relativo a Hidráulica Válvulas e Registros."
-        es: "Declara que es un requisito relacionado con registros y válvulas hidráulicas."
-        en: "Declare that it is a requirement related to Hydraulic Valves and Valves."
-
-    - Classe: BR.I.Hidráulica.Reserva
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Específico
-      Definição:
-        pt: "Declara que é um Requisito relativo a Hidráulica Reservatórios."
-        es: "Declara que es un requisito relacionado con tanques de agua."
-        en: "Declare that it is a Requirement related to Hydraulic Reservoirs."
-
-    - Classe: BR.I.Hidráulica.Tubo
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Específico
-      Definição:
-        pt: "Declara que é um Requisito relativo a Hidráulica Tubulações."
-        es: "Declara que es un requisito relacionado con tuberías hidráulicas."
-        en: "Declare that it is a requirement related to Hydraulic Pipelines."
+        pt: "Declara que é um Requisito relativo a Equipamento Sanitário."
+        es: "Declara que es un requisito relacionado con equipamiento sanitario."
+        en: "Declare that it is a Requirement related to Sanitary Equipment."
 
     - Classe: BR.I.Luminotécnica
       Hierarquia:
@@ -4802,6 +4758,50 @@ Ontologia:
         pt: "Declara que é um Requisito relativo a elementos de Luminotécnica."
         es: "Declara que es un requisito relacionado con técnicas de iluminación."
         en: "Declare that it is a Requirement related to lighting technics."
+
+    - Classe: BR.I.Tubulação.Conexão
+      Hierarquia:
+        Niv1: Projeto
+        Niv2: De.Especificação.BR
+        Niv3: Requisitos.BR
+        Niv4: BR.Específico
+      Definição:
+        pt: "Declara que é um Requisito relativo a Hidráulica Conexões."
+        es: "Declara que es un requisito relacionado con conexiones hidráulicas."
+        en: "Declare that it is a Requirement related to Hydraulic Connections."
+
+    - Classe: BR.I.Tubulação.Registro
+      Hierarquia:
+        Niv1: Projeto
+        Niv2: De.Especificação.BR
+        Niv3: Requisitos.BR
+        Niv4: BR.Específico
+      Definição:
+        pt: "Declara que é um Requisito relativo a Hidráulica Válvulas e Registros."
+        es: "Declara que es un requisito relacionado con registros y válvulas hidráulicas."
+        en: "Declare that it is a requirement related to Hydraulic Valves and Valves."
+
+    - Classe: BR.I.Tubulação.Reservatório
+      Hierarquia:
+        Niv1: Projeto
+        Niv2: De.Especificação.BR
+        Niv3: Requisitos.BR
+        Niv4: BR.Específico
+      Definição:
+        pt: "Declara que é um Requisito relativo a Hidráulica Reservatórios."
+        es: "Declara que es un requisito relacionado con tanques de agua."
+        en: "Declare that it is a Requirement related to Hydraulic Reservoirs."
+
+    - Classe: BR.I.Tubulação.Tubo
+      Hierarquia:
+        Niv1: Projeto
+        Niv2: De.Especificação.BR
+        Niv3: Requisitos.BR
+        Niv4: BR.Específico
+      Definição:
+        pt: "Declara que é um Requisito relativo a Hidráulica Tubulações."
+        es: "Declara que es un requisito relacionado con tuberías hidráulicas."
+        en: "Declare that it is a requirement related to Hydraulic Pipelines."
 
     - Classe: BR.P.Incêndio.Combate
       Hierarquia:
@@ -4824,17 +4824,6 @@ Ontologia:
         pt: "Declara que é um Requisito relativo a Incêndio Detectores."
         es: "Declara que es un requisito relacionado con detectores para el combate a incendio."
         en: "Declare that it is a Requirement related to Fire Detectors."
-
-    - Classe: BR.P.SPDA
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Específico
-      Definição:
-        pt: "Declara que é um Requisito relativo a SPDA."
-        es: "Declara que es un requisito relacionado con descargas atmosféricas SPDA."
-        en: "Declare that it is a requirement related to SPDA."
 
     - Classe: BR.Predial
       Hierarquia:
