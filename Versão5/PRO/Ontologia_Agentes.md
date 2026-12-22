@@ -2,13 +2,13 @@
 type: Agentes
 título: Arquivo de consulta do tema Agentes
 autor: Prof. José Luis Menegotto (UFRJ/POLI/DEG)
-data: 21/12/2026 15:48:51
+data: 22/12/2026 18:11:09
 ---
 ```yaml
 
 Ontologia:
   Informação:
-          DataHora: "21/12/2026 15:36:02"
+          DataHora: "22/12/2026 17:54:02"
           Projeto-Cidade: "Rio de Janeiro"
           Projeto-Endereço: "Athos da Silveira Ramos 149"
           Projeto-Prédio: "Centro de Tecnologia"
