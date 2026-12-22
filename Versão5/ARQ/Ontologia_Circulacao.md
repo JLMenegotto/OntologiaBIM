@@ -2,13 +2,13 @@
 type: Circulacao
 título: Arquivo de consulta do tema Circulacao
 autor: Prof. José Luis Menegotto (UFRJ/POLI/DEG)
-data: 21/12/2026 15:47:23
+data: 22/12/2026 18:07:45
 ---
 ```yaml
 
 Ontologia:
   Informação:
-          DataHora: "21/12/2026 15:32:38"
+          DataHora: "22/12/2026 17:50:14"
           Projeto-Cidade: "Rio de Janeiro"
           Projeto-Endereço: "Athos da Silveira Ramos 149"
           Projeto-Prédio: "Centro de Tecnologia"
