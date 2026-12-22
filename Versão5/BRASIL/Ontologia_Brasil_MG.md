@@ -2,13 +2,13 @@
 type: Brasil_MG
 título: Arquivo de consulta do tema Brasil_MG
 autor: Prof. José Luis Menegotto (UFRJ/POLI/DEG)
-data: 21/12/2026 15:42:50
+data: 22/12/2026 18:04:10
 ---
 ```yaml
 
 Ontologia:
   Informação:
-          DataHora: "21/12/2026 15:33:50"
+          DataHora: "22/12/2026 17:51:47"
           Projeto-Cidade: "Rio de Janeiro"
           Projeto-Endereço: "Athos da Silveira Ramos 149"
           Projeto-Prédio: "Centro de Tecnologia"
