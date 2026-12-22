@@ -2,13 +2,13 @@
 type: IDS_BR_EDI
 título: Arquivo de consulta do tema IDS_BR_EDI
 autor: Prof. José Luis Menegotto (UFRJ/POLI/DEG)
-data: 22/12/2026 10:08:53
+data: 22/12/2026 10:27:19
 ---
 ```yaml
 
 Ontologia:
   Informação:
-          DataHora: "22/12/2026 10:07:45"
+          DataHora: "22/12/2026 10:26:00"
           Projeto-Cidade: "Rio de Janeiro"
           Projeto-Endereço: "Athos da Silveira Ramos 149"
           Projeto-Prédio: "Centro de Tecnologia"
@@ -4982,7 +4982,7 @@ Ontologia:
           ids.entidade.classe: "IFCPROJECT"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - BR_Req_de_Projeto"
-          ids.nome: "BIM_BR - BR_Req_de_Projeto"
+          ids.nome: "Requisitos de Projeto"
           req.instrução: "Conteiner de especificação Geral com dados do projeto. Em Fase de desenvolvimento."
 
     - Indivíduo:
@@ -4999,7 +4999,7 @@ Ontologia:
           ids.cardinalidade.max: "1"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_PRO_001"
-          ids.nome: "BIM_BR - RQ_PRO_001"
+          ids.nome: "Requisito de Projeto"
           req.instrução: "Em Fase: F0 - Código: C-01 - Objeto: Projeto - Requisito: Identificador CIPI"
           req.pset: "CPset_DadosProjeto"
           req.propriedade.nome: "CIPI"
@@ -5020,7 +5020,7 @@ Ontologia:
           ids.cardinalidade.max: "1"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_PRO_002"
-          ids.nome: "BIM_BR - RQ_PRO_002"
+          ids.nome: "Requisito de Projeto"
           req.instrução: "Em Fase: F1 - Código: C-01 - Objeto: Projeto - Requisito: Identificador CIPI"
           req.pset: "CPset_DadosProjeto"
           req.propriedade.nome: "CIPI"
@@ -5041,7 +5041,7 @@ Ontologia:
           ids.cardinalidade.max: "1"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_PRO_003"
-          ids.nome: "BIM_BR - RQ_PRO_003"
+          ids.nome: "Requisito de Projeto"
           req.instrução: "Em Fase: F2 - Código: C-01 - Objeto: Projeto - Requisito: Identificador CIPI"
           req.pset: "CPset_DadosProjeto"
           req.propriedade.nome: "CIPI"
@@ -5062,7 +5062,7 @@ Ontologia:
           ids.cardinalidade.max: "1"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_PRO_004"
-          ids.nome: "BIM_BR - RQ_PRO_004"
+          ids.nome: "Requisito de Projeto"
           req.instrução: "Em Fase: F3 - Código: C-01 - Objeto: Projeto - Requisito: Identificador CIPI"
           req.pset: "CPset_DadosProjeto"
           req.propriedade.nome: "CIPI"
@@ -5083,7 +5083,7 @@ Ontologia:
           ids.cardinalidade.max: "1"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_PRO_005"
-          ids.nome: "BIM_BR - RQ_PRO_005"
+          ids.nome: "Requisito de Projeto"
           req.instrução: "Em Fase: F4 - Código: C-01 - Objeto: Projeto - Requisito: Identificador CIPI"
           req.pset: "CPset_DadosProjeto"
           req.propriedade.nome: "CIPI"
@@ -5104,7 +5104,7 @@ Ontologia:
           ids.cardinalidade.max: "1"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_PRO_006"
-          ids.nome: "BIM_BR - RQ_PRO_006"
+          ids.nome: "Requisito de Projeto"
           req.instrução: "Em Fase: F5 - Código: C-01 - Objeto: Projeto - Requisito: Identificador CIPI"
           req.pset: "CPset_DadosProjeto"
           req.propriedade.nome: "CIPI"
@@ -5125,7 +5125,7 @@ Ontologia:
           ids.cardinalidade.max: "1"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_PRO_007"
-          ids.nome: "BIM_BR - RQ_PRO_007"
+          ids.nome: "Requisito de Projeto"
           req.instrução: "Em Fase: F6 - Código: C-01 - Objeto: Projeto - Requisito: Identificador CIPI"
           req.pset: "CPset_DadosProjeto"
           req.propriedade.nome: "CIPI"
@@ -5146,7 +5146,7 @@ Ontologia:
           ids.cardinalidade.max: "1"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_PRO_008"
-          ids.nome: "BIM_BR - RQ_PRO_008"
+          ids.nome: "Requisito de Projeto"
           req.instrução: "Em Fase: F7 - Código: C-01 - Objeto: Projeto - Requisito: Identificador CIPI"
           req.pset: "CPset_DadosProjeto"
           req.propriedade.nome: "CIPI"
@@ -5167,7 +5167,7 @@ Ontologia:
           ids.cardinalidade.max: "unbounded"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_PRO_009"
-          ids.nome: "BIM_BR - RQ_PRO_009"
+          ids.nome: "Requisito de Projeto"
           req.instrução: "Em Fase: F0 - Código: C-01 - Objeto: Projeto - Requisito: Partes requerente e fornecedora líder (CNPJ); gestor, fiscal e responsável técnico quando designados (registro prof.)"
           req.pset: "CPset_DadosEmpresa"
           req.propriedade.nome: "[ Empresa : CNPJ : Gestor : RegistroProfissional ]"
@@ -5188,7 +5188,7 @@ Ontologia:
           ids.cardinalidade.max: "unbounded"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_PRO_010"
-          ids.nome: "BIM_BR - RQ_PRO_010"
+          ids.nome: "Requisito de Projeto"
           req.instrução: "Em Fase: F1 - Código: C-01 - Objeto: Projeto - Requisito: Partes requerente e fornecedora líder (CNPJ); gestor, fiscal e responsável técnico quando designados (registro prof.)"
           req.pset: "CPset_DadosEmpresa"
           req.propriedade.nome: "[ Empresa : CNPJ : Gestor : RegistroProfissional ]"
@@ -5209,7 +5209,7 @@ Ontologia:
           ids.cardinalidade.max: "unbounded"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_PRO_011"
-          ids.nome: "BIM_BR - RQ_PRO_011"
+          ids.nome: "Requisito de Projeto"
           req.instrução: "Em Fase: F2 - Código: C-01 - Objeto: Projeto - Requisito: Partes requerente e fornecedora líder (CNPJ); gestor, fiscal e responsável técnico quando designados (registro prof.)"
           req.pset: "CPset_DadosEmpresa"
           req.propriedade.nome: "[ Empresa : CNPJ : Gestor : RegistroProfissional ]"
@@ -5230,7 +5230,7 @@ Ontologia:
           ids.cardinalidade.max: "unbounded"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_PRO_012"
-          ids.nome: "BIM_BR - RQ_PRO_012"
+          ids.nome: "Requisito de Projeto"
           req.instrução: "Em Fase: F3 - Código: C-01 - Objeto: Projeto - Requisito: Partes requerente e fornecedora líder (CNPJ); gestor, fiscal e responsável técnico quando designados (registro prof.)"
           req.pset: "CPset_DadosEmpresa"
           req.propriedade.nome: "[ Empresa : CNPJ : Gestor : RegistroProfissional ]"
@@ -5251,7 +5251,7 @@ Ontologia:
           ids.cardinalidade.max: "unbounded"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_PRO_013"
-          ids.nome: "BIM_BR - RQ_PRO_013"
+          ids.nome: "Requisito de Projeto"
           req.instrução: "Em Fase: F4 - Código: C-01 - Objeto: Projeto - Requisito: Partes requerente e fornecedora líder (CNPJ); gestor, fiscal e responsável técnico quando designados (registro prof.)"
           req.pset: "CPset_DadosEmpresa"
           req.propriedade.nome: "[ Empresa : CNPJ : Gestor : RegistroProfissional ]"
@@ -5272,7 +5272,7 @@ Ontologia:
           ids.cardinalidade.max: "unbounded"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_PRO_014"
-          ids.nome: "BIM_BR - RQ_PRO_014"
+          ids.nome: "Requisito de Projeto"
           req.instrução: "Em Fase: F5 - Código: C-01 - Objeto: Projeto - Requisito: Partes requerente e fornecedora líder (CNPJ); gestor, fiscal e responsável técnico quando designados (registro prof.)"
           req.pset: "CPset_DadosEmpresa"
           req.propriedade.nome: "[ Empresa : CNPJ : Gestor : RegistroProfissional ]"
@@ -5293,7 +5293,7 @@ Ontologia:
           ids.cardinalidade.max: "unbounded"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_PRO_015"
-          ids.nome: "BIM_BR - RQ_PRO_015"
+          ids.nome: "Requisito de Projeto"
           req.instrução: "Em Fase: F6 - Código: C-01 - Objeto: Projeto - Requisito: Partes requerente e fornecedora líder (CNPJ); gestor, fiscal e responsável técnico quando designados (registro prof.)"
           req.pset: "CPset_DadosEmpresa"
           req.propriedade.nome: "[ Empresa : CNPJ : Gestor : RegistroProfissional ]"
@@ -5314,7 +5314,7 @@ Ontologia:
           ids.cardinalidade.max: "unbounded"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_PRO_016"
-          ids.nome: "BIM_BR - RQ_PRO_016"
+          ids.nome: "Requisito de Projeto"
           req.instrução: "Em Fase: F7 - Código: C-01 - Objeto: Projeto - Requisito: Partes requerente e fornecedora líder (CNPJ); gestor, fiscal e responsável técnico quando designados (registro prof.)"
           req.pset: "CPset_DadosEmpresa"
           req.propriedade.nome: "[ Empresa : CNPJ : Gestor : RegistroProfissional ]"
@@ -5337,7 +5337,7 @@ Ontologia:
           req.atributo.valor: "exigido"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_PRO_018"
-          ids.nome: "BIM_BR - RQ_PRO_018"
+          ids.nome: "Requisito de Projeto"
           req.instrução: "Em Fase: F0 - Código: C-01 - Objeto: Projeto - Requisito: Nome do empreendimento (usa LongName)."
 
     - Indivíduo:
@@ -5356,7 +5356,7 @@ Ontologia:
           req.atributo.valor: "exigido"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_PRO_021"
-          ids.nome: "BIM_BR - RQ_PRO_021"
+          ids.nome: "Requisito de Projeto"
           req.instrução: "Em Fase: F1 - Código: C-01 - Objeto: Projeto - Requisito: Nome do empreendimento (usa LongName)."
 
     - Indivíduo:
@@ -5375,7 +5375,7 @@ Ontologia:
           req.atributo.valor: "exigido"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_PRO_024"
-          ids.nome: "BIM_BR - RQ_PRO_024"
+          ids.nome: "Requisito de Projeto"
           req.instrução: "Em Fase: F2 - Código: C-01 - Objeto: Projeto - Requisito: Nome do empreendimento (usa LongName)."
 
     - Indivíduo:
@@ -5394,7 +5394,7 @@ Ontologia:
           req.atributo.valor: "exigido"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_PRO_027"
-          ids.nome: "BIM_BR - RQ_PRO_027"
+          ids.nome: "Requisito de Projeto"
           req.instrução: "Em Fase: F3 - Código: C-01 - Objeto: Projeto - Requisito: Nome do empreendimento (usa LongName)."
 
     - Indivíduo:
@@ -5413,7 +5413,7 @@ Ontologia:
           req.atributo.valor: "exigido"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_PRO_030"
-          ids.nome: "BIM_BR - RQ_PRO_030"
+          ids.nome: "Requisito de Projeto"
           req.instrução: "Em Fase: F4 - Código: C-01 - Objeto: Projeto - Requisito: Nome do empreendimento (usa LongName)."
 
     - Indivíduo:
@@ -5432,7 +5432,7 @@ Ontologia:
           req.atributo.valor: "exigido"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_PRO_033"
-          ids.nome: "BIM_BR - RQ_PRO_033"
+          ids.nome: "Requisito de Projeto"
           req.instrução: "Em Fase: F5 - Código: C-01 - Objeto: Projeto - Requisito: Nome do empreendimento (usa LongName)."
 
     - Indivíduo:
@@ -5451,7 +5451,7 @@ Ontologia:
           req.atributo.valor: "exigido"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_PRO_036"
-          ids.nome: "BIM_BR - RQ_PRO_036"
+          ids.nome: "Requisito de Projeto"
           req.instrução: "Em Fase: F6 - Código: C-01 - Objeto: Projeto - Requisito: Nome do empreendimento (usa LongName)."
 
     - Indivíduo:
@@ -5470,7 +5470,7 @@ Ontologia:
           req.atributo.valor: "exigido"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_PRO_039"
-          ids.nome: "BIM_BR - RQ_PRO_039"
+          ids.nome: "Requisito de Projeto"
           req.instrução: "Em Fase: F7 - Código: C-01 - Objeto: Projeto - Requisito: Nome do empreendimento (usa LongName)."
 
     - Indivíduo:
@@ -5489,7 +5489,7 @@ Ontologia:
           req.atributo.valor: "Regex PRJ-PLA-[A-Z]{2}-[A-Z0-9]{5,12}"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_PRO_017"
-          ids.nome: "BIM_BR - RQ_PRO_017"
+          ids.nome: "Requisito de Projeto"
           req.instrução: "Em Fase: F0 - Código: C-01 - Objeto: Projeto - Requisito: Código do empreendimento definido por Regex e associado à Fase (usa Name)."
 
     - Indivíduo:
@@ -5508,7 +5508,7 @@ Ontologia:
           req.atributo.valor: "Regex PRJ-EPR-[A-Z]{2}-[A-Z0-9]{5,12}"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_PRO_020"
-          ids.nome: "BIM_BR - RQ_PRO_020"
+          ids.nome: "Requisito de Projeto"
           req.instrução: "Em Fase: F1 - Código: C-01 - Objeto: Projeto - Requisito: Código do empreendimento definido por Regex e associado à Fase (usa Name)."
 
     - Indivíduo:
@@ -5527,7 +5527,7 @@ Ontologia:
           req.atributo.valor: "Regex PRJ-ANT-[A-Z]{2}-[A-Z0-9]{5,12}"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_PRO_023"
-          ids.nome: "BIM_BR - RQ_PRO_023"
+          ids.nome: "Requisito de Projeto"
           req.instrução: "Em Fase: F2 - Código: C-01 - Objeto: Projeto - Requisito: Código do empreendimento definido por Regex e associado à Fase (usa Name)."
 
     - Indivíduo:
@@ -5546,7 +5546,7 @@ Ontologia:
           req.atributo.valor: "Regex PRJ-BAS-[A-Z]{2}-[A-Z0-9]{5,12}"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_PRO_026"
-          ids.nome: "BIM_BR - RQ_PRO_026"
+          ids.nome: "Requisito de Projeto"
           req.instrução: "Em Fase: F3 - Código: C-01 - Objeto: Projeto - Requisito: Código do empreendimento definido por Regex e associado à Fase (usa Name)."
 
     - Indivíduo:
@@ -5565,7 +5565,7 @@ Ontologia:
           req.atributo.valor: "Regex PRJ-PXE-[A-Z]{2}-[A-Z0-9]{5,12}"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_PRO_029"
-          ids.nome: "BIM_BR - RQ_PRO_029"
+          ids.nome: "Requisito de Projeto"
           req.instrução: "Em Fase: F4 - Código: C-01 - Objeto: Projeto - Requisito: Código do empreendimento definido por Regex e associado à Fase (usa Name)."
 
     - Indivíduo:
@@ -5584,7 +5584,7 @@ Ontologia:
           req.atributo.valor: "Regex PRJ-EXE-[A-Z]{2}-[A-Z0-9]{5,12}"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_PRO_032"
-          ids.nome: "BIM_BR - RQ_PRO_032"
+          ids.nome: "Requisito de Projeto"
           req.instrução: "Em Fase: F5 - Código: C-01 - Objeto: Projeto - Requisito: Código do empreendimento definido por Regex e associado à Fase (usa Name)."
 
     - Indivíduo:
@@ -5603,7 +5603,7 @@ Ontologia:
           req.atributo.valor: "Regex PRJ-ABU-[A-Z]{2}-[A-Z0-9]{5,12}"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_PRO_035"
-          ids.nome: "BIM_BR - RQ_PRO_035"
+          ids.nome: "Requisito de Projeto"
           req.instrução: "Em Fase: F6 - Código: C-01 - Objeto: Projeto - Requisito: Código do empreendimento definido por Regex e associado à Fase (usa Name)."
 
     - Indivíduo:
@@ -5622,7 +5622,7 @@ Ontologia:
           req.atributo.valor: "Regex PRJ-OPE-[A-Z]{2}-[A-Z0-9]{5,12}"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_PRO_038"
-          ids.nome: "BIM_BR - RQ_PRO_038"
+          ids.nome: "Requisito de Projeto"
           req.instrução: "Em Fase: F7 - Código: C-01 - Objeto: Projeto - Requisito: Código do empreendimento definido por Regex e associado à Fase (usa Name)."
 
     - Indivíduo:
@@ -5641,7 +5641,7 @@ Ontologia:
           req.atributo.valor: "Fase F0"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_PRO_019"
-          ids.nome: "BIM_BR - RQ_PRO_019"
+          ids.nome: "Requisito de Projeto"
           req.instrução: "Em Fase: F0 - Código: C-01 - Objeto: Projeto - Requisito: Fase F0 da ficha (usa Phase)."
 
     - Indivíduo:
@@ -5660,7 +5660,7 @@ Ontologia:
           req.atributo.valor: "Fase F1"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_PRO_022"
-          ids.nome: "BIM_BR - RQ_PRO_022"
+          ids.nome: "Requisito de Projeto"
           req.instrução: "Em Fase: F1 - Código: C-01 - Objeto: Projeto - Requisito: Fase F1 da ficha (usa Phase)."
 
     - Indivíduo:
@@ -5679,7 +5679,7 @@ Ontologia:
           req.atributo.valor: "Fase F2"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_PRO_025"
-          ids.nome: "BIM_BR - RQ_PRO_025"
+          ids.nome: "Requisito de Projeto"
           req.instrução: "Em Fase: F2 - Código: C-01 - Objeto: Projeto - Requisito: Fase F2 da ficha (usa Phase)."
 
     - Indivíduo:
@@ -5698,7 +5698,7 @@ Ontologia:
           req.atributo.valor: "Fase F3"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_PRO_028"
-          ids.nome: "BIM_BR - RQ_PRO_028"
+          ids.nome: "Requisito de Projeto"
           req.instrução: "Em Fase: F3 - Código: C-01 - Objeto: Projeto - Requisito: Fase F3 da ficha (usa Phase)."
 
     - Indivíduo:
@@ -5717,7 +5717,7 @@ Ontologia:
           req.atributo.valor: "Fase F4"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_PRO_031"
-          ids.nome: "BIM_BR - RQ_PRO_031"
+          ids.nome: "Requisito de Projeto"
           req.instrução: "Em Fase: F4 - Código: C-01 - Objeto: Projeto - Requisito: Fase F4 da ficha (usa Phase)."
 
     - Indivíduo:
@@ -5736,7 +5736,7 @@ Ontologia:
           req.atributo.valor: "Fase F5"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_PRO_034"
-          ids.nome: "BIM_BR - RQ_PRO_034"
+          ids.nome: "Requisito de Projeto"
           req.instrução: "Em Fase: F5 - Código: C-01 - Objeto: Projeto - Requisito: Fase F5 da ficha (usa Phase)."
 
     - Indivíduo:
@@ -5755,7 +5755,7 @@ Ontologia:
           req.atributo.valor: "Fase F6"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_PRO_037"
-          ids.nome: "BIM_BR - RQ_PRO_037"
+          ids.nome: "Requisito de Projeto"
           req.instrução: "Em Fase: F6 - Código: C-01 - Objeto: Projeto - Requisito: Fase F6 da ficha (usa Phase)."
 
     - Indivíduo:
@@ -5774,7 +5774,7 @@ Ontologia:
           req.atributo.valor: "Fase F7"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_PRO_040"
-          ids.nome: "BIM_BR - RQ_PRO_040"
+          ids.nome: "Requisito de Projeto"
           req.instrução: "Em Fase: F7 - Código: C-01 - Objeto: Projeto - Requisito: Fase F7 da ficha (usa Phase)."
 
     - Indivíduo:
@@ -5793,7 +5793,7 @@ Ontologia:
           req.atributo.valor: "[ Identifica : Nome : Locar : Revisão ]"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_PRO_041"
-          ids.nome: "BIM_BR - RQ_PRO_041"
+          ids.nome: "Requisito de Projeto"
           req.instrução: "Em Fase: F0 - Código: C-01 - Objeto: Projeto - Requisito: Instrumento contratual (tipo e número do contrato), ART e RRT (números)."
           req.pset: "CPset_DadosEmpresa"
           req.propriedade.nome: "[ Contrato-Tipo : Contrato-Num : ART : RRT ]"
@@ -5816,7 +5816,7 @@ Ontologia:
           req.atributo.valor: "[ Identifica : Nome : Locar : Revisão ]"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_PRO_042"
-          ids.nome: "BIM_BR - RQ_PRO_042"
+          ids.nome: "Requisito de Projeto"
           req.instrução: "Em Fase: F1 - Código: C-01 - Objeto: Projeto - Requisito: Instrumento contratual (tipo e número do contrato), ART e RRT (números)."
           req.pset: "CPset_DadosEmpresa"
           req.propriedade.nome: "[ Contrato-Tipo : Contrato-Num : ART : RRT ]"
@@ -5839,7 +5839,7 @@ Ontologia:
           req.atributo.valor: "[ Identifica : Nome : Locar : Revisão ]"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_PRO_043"
-          ids.nome: "BIM_BR - RQ_PRO_043"
+          ids.nome: "Requisito de Projeto"
           req.instrução: "Em Fase: F2 - Código: C-01 - Objeto: Projeto - Requisito: Instrumento contratual (tipo e número do contrato), ART e RRT (números)."
           req.pset: "CPset_DadosEmpresa"
           req.propriedade.nome: "[ Contrato-Tipo : Contrato-Num : ART : RRT ]"
@@ -5862,7 +5862,7 @@ Ontologia:
           req.atributo.valor: "[ Identifica : Nome : Locar : Revisão ]"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_PRO_044"
-          ids.nome: "BIM_BR - RQ_PRO_044"
+          ids.nome: "Requisito de Projeto"
           req.instrução: "Em Fase: F3 - Código: C-01 - Objeto: Projeto - Requisito: Instrumento contratual (tipo e número do contrato), ART e RRT (números)."
           req.pset: "CPset_DadosEmpresa"
           req.propriedade.nome: "[ Contrato-Tipo : Contrato-Num : ART : RRT ]"
@@ -5885,7 +5885,7 @@ Ontologia:
           req.atributo.valor: "[ Identifica : Nome : Locar : Revisão ]"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_PRO_045"
-          ids.nome: "BIM_BR - RQ_PRO_045"
+          ids.nome: "Requisito de Projeto"
           req.instrução: "Em Fase: F4 - Código: C-01 - Objeto: Projeto - Requisito: Instrumento contratual (tipo e número do contrato), ART e RRT (números)."
           req.pset: "CPset_DadosEmpresa"
           req.propriedade.nome: "[ Contrato-Tipo : Contrato-Num : ART : RRT ]"
@@ -5908,7 +5908,7 @@ Ontologia:
           req.atributo.valor: "[ Identifica : Nome : Locar : Revisão ]"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_PRO_046"
-          ids.nome: "BIM_BR - RQ_PRO_046"
+          ids.nome: "Requisito de Projeto"
           req.instrução: "Em Fase: F5 - Código: C-01 - Objeto: Projeto - Requisito: Instrumento contratual (tipo e número do contrato), ART e RRT (números)."
           req.pset: "CPset_DadosEmpresa"
           req.propriedade.nome: "[ Contrato-Tipo : Contrato-Num : ART : RRT ]"
@@ -5931,7 +5931,7 @@ Ontologia:
           req.atributo.valor: "[ Identifica : Nome : Locar : Revisão ]"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_PRO_047"
-          ids.nome: "BIM_BR - RQ_PRO_047"
+          ids.nome: "Requisito de Projeto"
           req.instrução: "Em Fase: F6 - Código: C-01 - Objeto: Projeto - Requisito: Instrumento contratual (tipo e número do contrato), ART e RRT (números)."
           req.pset: "CPset_DadosEmpresa"
           req.propriedade.nome: "[ Contrato-Tipo : Contrato-Num : ART : RRT ]"
@@ -5954,7 +5954,7 @@ Ontologia:
           req.atributo.valor: "[ Identifica : Nome : Locar : Revisão ]"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_PRO_048"
-          ids.nome: "BIM_BR - RQ_PRO_048"
+          ids.nome: "Requisito de Projeto"
           req.instrução: "Em Fase: F7 - Código: C-01 - Objeto: Projeto - Requisito: Instrumento contratual (tipo e número do contrato), ART e RRT (números)."
           req.pset: "CPset_DadosEmpresa"
           req.propriedade.nome: "[ Contrato-Tipo : Contrato-Num : ART : RRT ]"
@@ -5975,7 +5975,7 @@ Ontologia:
           ids.cardinalidade.max: "1"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_PRO_049"
-          ids.nome: "BIM_BR - RQ_PRO_049"
+          ids.nome: "Requisito de Projeto"
           req.instrução: "Em Fase: F0 - Código: C-01 - Objeto: Projeto - Requisito: Tipo de projeto (em IFC4X3_ADD2)."
           req.pset: "Pset_ProjectCommon"
           req.propriedade.nome: "ProjectType"
@@ -5996,7 +5996,7 @@ Ontologia:
           ids.cardinalidade.max: "1"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_PRO_050"
-          ids.nome: "BIM_BR - RQ_PRO_050"
+          ids.nome: "Requisito de Projeto"
           req.instrução: "Em Fase: F1 - Código: C-01 - Objeto: Projeto - Requisito: Tipo de projeto (em IFC4X3_ADD2)."
           req.pset: "Pset_ProjectCommon"
           req.propriedade.nome: "ProjectType"
@@ -6017,7 +6017,7 @@ Ontologia:
           ids.cardinalidade.max: "1"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_PRO_051"
-          ids.nome: "BIM_BR - RQ_PRO_051"
+          ids.nome: "Requisito de Projeto"
           req.instrução: "Em Fase: F2 - Código: C-01 - Objeto: Projeto - Requisito: Tipo de projeto (em IFC4X3_ADD2)."
           req.pset: "Pset_ProjectCommon"
           req.propriedade.nome: "ProjectType"
@@ -6038,7 +6038,7 @@ Ontologia:
           ids.cardinalidade.max: "1"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_PRO_052"
-          ids.nome: "BIM_BR - RQ_PRO_052"
+          ids.nome: "Requisito de Projeto"
           req.instrução: "Em Fase: F3 - Código: C-01 - Objeto: Projeto - Requisito: Tipo de projeto (em IFC4X3_ADD2)."
           req.pset: "Pset_ProjectCommon"
           req.propriedade.nome: "ProjectType"
@@ -6059,7 +6059,7 @@ Ontologia:
           ids.cardinalidade.max: "1"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_PRO_053"
-          ids.nome: "BIM_BR - RQ_PRO_053"
+          ids.nome: "Requisito de Projeto"
           req.instrução: "Em Fase: F4 - Código: C-01 - Objeto: Projeto - Requisito: Tipo de projeto (em IFC4X3_ADD2)."
           req.pset: "Pset_ProjectCommon"
           req.propriedade.nome: "ProjectType"
@@ -6080,7 +6080,7 @@ Ontologia:
           ids.cardinalidade.max: "1"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_PRO_054"
-          ids.nome: "BIM_BR - RQ_PRO_054"
+          ids.nome: "Requisito de Projeto"
           req.instrução: "Em Fase: F5 - Código: C-01 - Objeto: Projeto - Requisito: Tipo de projeto (em IFC4X3_ADD2)."
           req.pset: "Pset_ProjectCommon"
           req.propriedade.nome: "ProjectType"
@@ -6101,7 +6101,7 @@ Ontologia:
           ids.cardinalidade.max: "1"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_PRO_055"
-          ids.nome: "BIM_BR - RQ_PRO_055"
+          ids.nome: "Requisito de Projeto"
           req.instrução: "Em Fase: F6 - Código: C-01 - Objeto: Projeto - Requisito: Tipo de projeto (em IFC4X3_ADD2)."
           req.pset: "Pset_ProjectCommon"
           req.propriedade.nome: "ProjectType"
@@ -6122,7 +6122,7 @@ Ontologia:
           ids.cardinalidade.max: "1"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_PRO_056"
-          ids.nome: "BIM_BR - RQ_PRO_056"
+          ids.nome: "Requisito de Projeto"
           req.instrução: "Em Fase: F7 - Código: C-01 - Objeto: Projeto - Requisito: Tipo de projeto (em IFC4X3_ADD2)."
           req.pset: "Pset_ProjectCommon"
           req.propriedade.nome: "ProjectType"
@@ -6147,7 +6147,7 @@ Ontologia:
           req.atributo.valor: "[ METRE               : null ]"
           req.cardinalidade: "[ required : prohibited ]"
           ids.id: "BIM_BR - RQ_PRO_057"
-          ids.nome: "BIM_BR - RQ_PRO_057"
+          ids.nome: "Requisito de Projeto"
           req.instrução: "Em Fase: F0 - Código: C-01 - Objeto: Projeto - Requisito: Unidades em Sistema métrico - SI metros"
 
     - Indivíduo:
@@ -6168,7 +6168,7 @@ Ontologia:
           req.atributo.valor: "[ METRE               : null ]"
           req.cardinalidade: "[ required : prohibited ]"
           ids.id: "BIM_BR - RQ_PRO_058"
-          ids.nome: "BIM_BR - RQ_PRO_058"
+          ids.nome: "Requisito de Projeto"
           req.instrução: "Em Fase: F1 - Código: C-01 - Objeto: Projeto - Requisito: Unidades em Sistema métrico - SI metros"
 
     - Indivíduo:
@@ -6189,7 +6189,7 @@ Ontologia:
           req.atributo.valor: "[ METRE               : null ]"
           req.cardinalidade: "[ required : prohibited ]"
           ids.id: "BIM_BR - RQ_PRO_059"
-          ids.nome: "BIM_BR - RQ_PRO_059"
+          ids.nome: "Requisito de Projeto"
           req.instrução: "Em Fase: F2 - Código: C-01 - Objeto: Projeto - Requisito: Unidades em Sistema métrico - SI metros"
 
     - Indivíduo:
@@ -6210,7 +6210,7 @@ Ontologia:
           req.atributo.valor: "[ METRE               : null ]"
           req.cardinalidade: "[ required : prohibited ]"
           ids.id: "BIM_BR - RQ_PRO_060"
-          ids.nome: "BIM_BR - RQ_PRO_060"
+          ids.nome: "Requisito de Projeto"
           req.instrução: "Em Fase: F3 - Código: C-01 - Objeto: Projeto - Requisito: Unidades em Sistema métrico - SI metros"
 
     - Indivíduo:
@@ -6231,7 +6231,7 @@ Ontologia:
           req.atributo.valor: "[ METRE               : null ]"
           req.cardinalidade: "[ required : prohibited ]"
           ids.id: "BIM_BR - RQ_PRO_061"
-          ids.nome: "BIM_BR - RQ_PRO_061"
+          ids.nome: "Requisito de Projeto"
           req.instrução: "Em Fase: F4 - Código: C-01 - Objeto: Projeto - Requisito: Unidades em Sistema métrico - SI metros"
 
     - Indivíduo:
@@ -6252,7 +6252,7 @@ Ontologia:
           req.atributo.valor: "[ METRE               : null ]"
           req.cardinalidade: "[ required : prohibited ]"
           ids.id: "BIM_BR - RQ_PRO_062"
-          ids.nome: "BIM_BR - RQ_PRO_062"
+          ids.nome: "Requisito de Projeto"
           req.instrução: "Em Fase: F5 - Código: C-01 - Objeto: Projeto - Requisito: Unidades em Sistema métrico - SI metros"
 
     - Indivíduo:
@@ -6273,7 +6273,7 @@ Ontologia:
           req.atributo.valor: "[ METRE               : null ]"
           req.cardinalidade: "[ required : prohibited ]"
           ids.id: "BIM_BR - RQ_PRO_063"
-          ids.nome: "BIM_BR - RQ_PRO_063"
+          ids.nome: "Requisito de Projeto"
           req.instrução: "Em Fase: F6 - Código: C-01 - Objeto: Projeto - Requisito: Unidades em Sistema métrico - SI metros"
 
     - Indivíduo:
@@ -6294,7 +6294,7 @@ Ontologia:
           req.atributo.valor: "[ METRE               : null ]"
           req.cardinalidade: "[ required : prohibited ]"
           ids.id: "BIM_BR - RQ_PRO_064"
-          ids.nome: "BIM_BR - RQ_PRO_064"
+          ids.nome: "Requisito de Projeto"
           req.instrução: "Em Fase: F7 - Código: C-01 - Objeto: Projeto - Requisito: Unidades em Sistema métrico - SI metros"
 
     - Indivíduo:
@@ -6315,7 +6315,7 @@ Ontologia:
           req.atributo.valor: "[ SQUARE_METRE : null ]"
           req.cardinalidade: "[ required : prohibited ]"
           ids.id: "BIM_BR - RQ_PRO_065"
-          ids.nome: "BIM_BR - RQ_PRO_065"
+          ids.nome: "Requisito de Projeto"
           req.instrução: "Em Fase: F0 - Código: C-01 - Objeto: Projeto - Requisito: Unidades em Sistema métrico - SI metros quadrados"
 
     - Indivíduo:
@@ -6336,7 +6336,7 @@ Ontologia:
           req.atributo.valor: "[ SQUARE_METRE : null ]"
           req.cardinalidade: "[ required : prohibited ]"
           ids.id: "BIM_BR - RQ_PRO_066"
-          ids.nome: "BIM_BR - RQ_PRO_066"
+          ids.nome: "Requisito de Projeto"
           req.instrução: "Em Fase: F1 - Código: C-01 - Objeto: Projeto - Requisito: Unidades em Sistema métrico - SI metros quadrados"
 
     - Indivíduo:
@@ -6357,7 +6357,7 @@ Ontologia:
           req.atributo.valor: "[ SQUARE_METRE : null ]"
           req.cardinalidade: "[ required : prohibited ]"
           ids.id: "BIM_BR - RQ_PRO_067"
-          ids.nome: "BIM_BR - RQ_PRO_067"
+          ids.nome: "Requisito de Projeto"
           req.instrução: "Em Fase: F2 - Código: C-01 - Objeto: Projeto - Requisito: Unidades em Sistema métrico - SI metros quadrados"
 
     - Indivíduo:
@@ -6378,7 +6378,7 @@ Ontologia:
           req.atributo.valor: "[ SQUARE_METRE : null ]"
           req.cardinalidade: "[ required : prohibited ]"
           ids.id: "BIM_BR - RQ_PRO_068"
-          ids.nome: "BIM_BR - RQ_PRO_068"
+          ids.nome: "Requisito de Projeto"
           req.instrução: "Em Fase: F3 - Código: C-01 - Objeto: Projeto - Requisito: Unidades em Sistema métrico - SI metros quadrados"
 
     - Indivíduo:
@@ -6399,7 +6399,7 @@ Ontologia:
           req.atributo.valor: "[ SQUARE_METRE : null ]"
           req.cardinalidade: "[ required : prohibited ]"
           ids.id: "BIM_BR - RQ_PRO_069"
-          ids.nome: "BIM_BR - RQ_PRO_069"
+          ids.nome: "Requisito de Projeto"
           req.instrução: "Em Fase: F4 - Código: C-01 - Objeto: Projeto - Requisito: Unidades em Sistema métrico - SI metros quadrados"
 
     - Indivíduo:
@@ -6420,7 +6420,7 @@ Ontologia:
           req.atributo.valor: "[ SQUARE_METRE : null ]"
           req.cardinalidade: "[ required : prohibited ]"
           ids.id: "BIM_BR - RQ_PRO_070"
-          ids.nome: "BIM_BR - RQ_PRO_070"
+          ids.nome: "Requisito de Projeto"
           req.instrução: "Em Fase: F5 - Código: C-01 - Objeto: Projeto - Requisito: Unidades em Sistema métrico - SI metros quadrados"
 
     - Indivíduo:
@@ -6441,7 +6441,7 @@ Ontologia:
           req.atributo.valor: "[ SQUARE_METRE : null ]"
           req.cardinalidade: "[ required : prohibited ]"
           ids.id: "BIM_BR - RQ_PRO_071"
-          ids.nome: "BIM_BR - RQ_PRO_071"
+          ids.nome: "Requisito de Projeto"
           req.instrução: "Em Fase: F6 - Código: C-01 - Objeto: Projeto - Requisito: Unidades em Sistema métrico - SI metros quadrados"
 
     - Indivíduo:
@@ -6462,7 +6462,7 @@ Ontologia:
           req.atributo.valor: "[ SQUARE_METRE : null ]"
           req.cardinalidade: "[ required : prohibited ]"
           ids.id: "BIM_BR - RQ_PRO_072"
-          ids.nome: "BIM_BR - RQ_PRO_072"
+          ids.nome: "Requisito de Projeto"
           req.instrução: "Em Fase: F7 - Código: C-01 - Objeto: Projeto - Requisito: Unidades em Sistema métrico - SI metros quadrados"
 
     - Indivíduo:
@@ -6483,7 +6483,7 @@ Ontologia:
           req.atributo.valor: "[ CUBIC_METRE    : null ]"
           req.cardinalidade: "[ required : prohibited ]"
           ids.id: "BIM_BR - RQ_PRO_073"
-          ids.nome: "BIM_BR - RQ_PRO_073"
+          ids.nome: "Requisito de Projeto"
           req.instrução: "Em Fase: F0 - Código: C-01 - Objeto: Projeto - Requisito: Unidades em Sistema métrico - SI metros cúbicos"
 
     - Indivíduo:
@@ -6504,7 +6504,7 @@ Ontologia:
           req.atributo.valor: "[ CUBIC_METRE    : null ]"
           req.cardinalidade: "[ required : prohibited ]"
           ids.id: "BIM_BR - RQ_PRO_074"
-          ids.nome: "BIM_BR - RQ_PRO_074"
+          ids.nome: "Requisito de Projeto"
           req.instrução: "Em Fase: F1 - Código: C-01 - Objeto: Projeto - Requisito: Unidades em Sistema métrico - SI metros cúbicos"
 
     - Indivíduo:
@@ -6525,7 +6525,7 @@ Ontologia:
           req.atributo.valor: "[ CUBIC_METRE    : null ]"
           req.cardinalidade: "[ required : prohibited ]"
           ids.id: "BIM_BR - RQ_PRO_075"
-          ids.nome: "BIM_BR - RQ_PRO_075"
+          ids.nome: "Requisito de Projeto"
           req.instrução: "Em Fase: F2 - Código: C-01 - Objeto: Projeto - Requisito: Unidades em Sistema métrico - SI metros cúbicos"
 
     - Indivíduo:
@@ -6546,7 +6546,7 @@ Ontologia:
           req.atributo.valor: "[ CUBIC_METRE    : null ]"
           req.cardinalidade: "[ required : prohibited ]"
           ids.id: "BIM_BR - RQ_PRO_076"
-          ids.nome: "BIM_BR - RQ_PRO_076"
+          ids.nome: "Requisito de Projeto"
           req.instrução: "Em Fase: F3 - Código: C-01 - Objeto: Projeto - Requisito: Unidades em Sistema métrico - SI metros cúbicos"
 
     - Indivíduo:
@@ -6567,7 +6567,7 @@ Ontologia:
           req.atributo.valor: "[ CUBIC_METRE    : null ]"
           req.cardinalidade: "[ required : prohibited ]"
           ids.id: "BIM_BR - RQ_PRO_077"
-          ids.nome: "BIM_BR - RQ_PRO_077"
+          ids.nome: "Requisito de Projeto"
           req.instrução: "Em Fase: F4 - Código: C-01 - Objeto: Projeto - Requisito: Unidades em Sistema métrico - SI metros cúbicos"
 
     - Indivíduo:
@@ -6588,7 +6588,7 @@ Ontologia:
           req.atributo.valor: "[ CUBIC_METRE    : null ]"
           req.cardinalidade: "[ required : prohibited ]"
           ids.id: "BIM_BR - RQ_PRO_078"
-          ids.nome: "BIM_BR - RQ_PRO_078"
+          ids.nome: "Requisito de Projeto"
           req.instrução: "Em Fase: F5 - Código: C-01 - Objeto: Projeto - Requisito: Unidades em Sistema métrico - SI metros cúbicos"
 
     - Indivíduo:
@@ -6609,7 +6609,7 @@ Ontologia:
           req.atributo.valor: "[ CUBIC_METRE    : null ]"
           req.cardinalidade: "[ required : prohibited ]"
           ids.id: "BIM_BR - RQ_PRO_079"
-          ids.nome: "BIM_BR - RQ_PRO_079"
+          ids.nome: "Requisito de Projeto"
           req.instrução: "Em Fase: F6 - Código: C-01 - Objeto: Projeto - Requisito: Unidades em Sistema métrico - SI metros cúbicos"
 
     - Indivíduo:
@@ -6630,7 +6630,7 @@ Ontologia:
           req.atributo.valor: "[ CUBIC_METRE    : null ]"
           req.cardinalidade: "[ required : prohibited ]"
           ids.id: "BIM_BR - RQ_PRO_080"
-          ids.nome: "BIM_BR - RQ_PRO_080"
+          ids.nome: "Requisito de Projeto"
           req.instrução: "Em Fase: F7 - Código: C-01 - Objeto: Projeto - Requisito: Unidades em Sistema métrico - SI metros cúbicos"
 
     - Indivíduo:
@@ -6657,7 +6657,7 @@ Ontologia:
           ids.cardinalidade.max: "unbounded"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_TER_001"
-          ids.nome: "BIM_BR - RQ_TER_001"
+          ids.nome: "Requisito de Terreno"
           req.instrução: "Em Fase: F1 - Código: C-02 - Objeto: Terreno - Requisito: Name"
 
     - Indivíduo:
@@ -6674,7 +6674,7 @@ Ontologia:
           ids.cardinalidade.max: "unbounded"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_TER_002"
-          ids.nome: "BIM_BR - RQ_TER_002"
+          ids.nome: "Requisito de Terreno"
           req.instrução: "Em Fase: F2 - Código: C-02 - Objeto: Terreno - Requisito: Name"
 
     - Indivíduo:
@@ -6691,7 +6691,7 @@ Ontologia:
           ids.cardinalidade.max: "unbounded"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_TER_003"
-          ids.nome: "BIM_BR - RQ_TER_003"
+          ids.nome: "Requisito de Terreno"
           req.instrução: "Em Fase: F3 - Código: C-02 - Objeto: Terreno - Requisito: Name"
 
     - Indivíduo:
@@ -6708,7 +6708,7 @@ Ontologia:
           ids.cardinalidade.max: "unbounded"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_TER_004"
-          ids.nome: "BIM_BR - RQ_TER_004"
+          ids.nome: "Requisito de Terreno"
           req.instrução: "Em Fase: F4 - Código: C-02 - Objeto: Terreno - Requisito: Name"
 
     - Indivíduo:
@@ -6725,7 +6725,7 @@ Ontologia:
           ids.cardinalidade.max: "unbounded"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_TER_005"
-          ids.nome: "BIM_BR - RQ_TER_005"
+          ids.nome: "Requisito de Terreno"
           req.instrução: "Em Fase: F5 - Código: C-02 - Objeto: Terreno - Requisito: Name"
 
     - Indivíduo:
@@ -6742,7 +6742,7 @@ Ontologia:
           ids.cardinalidade.max: "unbounded"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_TER_006"
-          ids.nome: "BIM_BR - RQ_TER_006"
+          ids.nome: "Requisito de Terreno"
           req.instrução: "Em Fase: F6 - Código: C-02 - Objeto: Terreno - Requisito: Name"
 
     - Indivíduo:
@@ -6759,7 +6759,7 @@ Ontologia:
           ids.cardinalidade.max: "unbounded"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_TER_007"
-          ids.nome: "BIM_BR - RQ_TER_007"
+          ids.nome: "Requisito de Terreno"
           req.instrução: "Em Fase: F7 - Código: C-02 - Objeto: Terreno - Requisito: Name"
 
     - Indivíduo:
@@ -6776,7 +6776,7 @@ Ontologia:
           ids.cardinalidade.max: "unbounded"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_TER_008"
-          ids.nome: "BIM_BR - RQ_TER_008"
+          ids.nome: "Requisito de Terreno"
           req.instrução: "Em Fase: F0 - Código: C-02 - Objeto: Terreno - Requisito: Endereço do empreendimento (país, UF, município, CEP, logradouro) - (em IFC4X3_ADD2 usa Pset_Address)."
           req.pset: "Pset_Address"
           req.propriedade.nome: "[ Country : Region : Town : PostalCode : AddressLines ]"
@@ -6797,7 +6797,7 @@ Ontologia:
           ids.cardinalidade.max: "unbounded"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_TER_009"
-          ids.nome: "BIM_BR - RQ_TER_009"
+          ids.nome: "Requisito de Terreno"
           req.instrução: "Em Fase: F1 - Código: C-02 - Objeto: Terreno - Requisito: Endereço do empreendimento (país, UF, município, CEP, logradouro) - (em IFC4X3_ADD2 usa Pset_Address)."
           req.pset: "Pset_Address"
           req.propriedade.nome: "[ Country : Region : Town : PostalCode : AddressLines ]"
@@ -6818,7 +6818,7 @@ Ontologia:
           ids.cardinalidade.max: "unbounded"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_TER_010"
-          ids.nome: "BIM_BR - RQ_TER_010"
+          ids.nome: "Requisito de Terreno"
           req.instrução: "Em Fase: F2 - Código: C-02 - Objeto: Terreno - Requisito: Endereço do empreendimento (país, UF, município, CEP, logradouro) - (em IFC4X3_ADD2 usa Pset_Address)."
           req.pset: "Pset_Address"
           req.propriedade.nome: "[ Country : Region : Town : PostalCode : AddressLines ]"
@@ -6839,7 +6839,7 @@ Ontologia:
           ids.cardinalidade.max: "unbounded"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_TER_011"
-          ids.nome: "BIM_BR - RQ_TER_011"
+          ids.nome: "Requisito de Terreno"
           req.instrução: "Em Fase: F3 - Código: C-02 - Objeto: Terreno - Requisito: Endereço do empreendimento (país, UF, município, CEP, logradouro) - (em IFC4X3_ADD2 usa Pset_Address)."
           req.pset: "Pset_Address"
           req.propriedade.nome: "[ Country : Region : Town : PostalCode : AddressLines ]"
@@ -6860,7 +6860,7 @@ Ontologia:
           ids.cardinalidade.max: "unbounded"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_TER_012"
-          ids.nome: "BIM_BR - RQ_TER_012"
+          ids.nome: "Requisito de Terreno"
           req.instrução: "Em Fase: F4 - Código: C-02 - Objeto: Terreno - Requisito: Endereço do empreendimento (país, UF, município, CEP, logradouro) - (em IFC4X3_ADD2 usa Pset_Address)."
           req.pset: "Pset_Address"
           req.propriedade.nome: "[ Country : Region : Town : PostalCode : AddressLines ]"
@@ -6881,7 +6881,7 @@ Ontologia:
           ids.cardinalidade.max: "unbounded"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_TER_013"
-          ids.nome: "BIM_BR - RQ_TER_013"
+          ids.nome: "Requisito de Terreno"
           req.instrução: "Em Fase: F5 - Código: C-02 - Objeto: Terreno - Requisito: Endereço do empreendimento (país, UF, município, CEP, logradouro) - (em IFC4X3_ADD2 usa Pset_Address)."
           req.pset: "Pset_Address"
           req.propriedade.nome: "[ Country : Region : Town : PostalCode : AddressLines ]"
@@ -6902,7 +6902,7 @@ Ontologia:
           ids.cardinalidade.max: "unbounded"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_TER_014"
-          ids.nome: "BIM_BR - RQ_TER_014"
+          ids.nome: "Requisito de Terreno"
           req.instrução: "Em Fase: F6 - Código: C-02 - Objeto: Terreno - Requisito: Endereço do empreendimento (país, UF, município, CEP, logradouro) - (em IFC4X3_ADD2 usa Pset_Address)."
           req.pset: "Pset_Address"
           req.propriedade.nome: "[ Country : Region : Town : PostalCode : AddressLines ]"
@@ -6923,7 +6923,7 @@ Ontologia:
           ids.cardinalidade.max: "unbounded"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_TER_015"
-          ids.nome: "BIM_BR - RQ_TER_015"
+          ids.nome: "Requisito de Terreno"
           req.instrução: "Em Fase: F7 - Código: C-02 - Objeto: Terreno - Requisito: Endereço do empreendimento (país, UF, município, CEP, logradouro) - (em IFC4X3_ADD2 usa Pset_Address)."
           req.pset: "Pset_Address"
           req.propriedade.nome: "[ Country : Region : Town : PostalCode : AddressLines ]"
@@ -6944,7 +6944,7 @@ Ontologia:
           ids.cardinalidade.max: "unbounded"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_TER_016"
-          ids.nome: "BIM_BR - RQ_TER_016"
+          ids.nome: "Requisito de Terreno"
           req.instrução: "Em Fase: F0 - Código: C-02 - Objeto: Terreno - Requisito: G·3D·A"
 
     - Indivíduo:
@@ -6961,7 +6961,7 @@ Ontologia:
           ids.cardinalidade.max: "unbounded"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_TER_017"
-          ids.nome: "BIM_BR - RQ_TER_017"
+          ids.nome: "Requisito de Terreno"
           req.instrução: "Em Fase: F1 - Código: C-02 - Objeto: Terreno - Requisito: G·3D·A"
 
     - Indivíduo:
@@ -6978,7 +6978,7 @@ Ontologia:
           ids.cardinalidade.max: "unbounded"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_TER_018"
-          ids.nome: "BIM_BR - RQ_TER_018"
+          ids.nome: "Requisito de Terreno"
           req.instrução: "Em Fase: F2 - Código: C-02 - Objeto: Terreno - Requisito: G·3D·A"
 
     - Indivíduo:
@@ -6995,7 +6995,7 @@ Ontologia:
           ids.cardinalidade.max: "unbounded"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_TER_019"
-          ids.nome: "BIM_BR - RQ_TER_019"
+          ids.nome: "Requisito de Terreno"
           req.instrução: "Em Fase: F3 - Código: C-02 - Objeto: Terreno - Requisito: G·3D·A"
 
     - Indivíduo:
@@ -7012,7 +7012,7 @@ Ontologia:
           ids.cardinalidade.max: "unbounded"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_TER_020"
-          ids.nome: "BIM_BR - RQ_TER_020"
+          ids.nome: "Requisito de Terreno"
           req.instrução: "Em Fase: F4 - Código: C-02 - Objeto: Terreno - Requisito: E·3D·A"
 
     - Indivíduo:
@@ -7029,7 +7029,7 @@ Ontologia:
           ids.cardinalidade.max: "unbounded"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_TER_021"
-          ids.nome: "BIM_BR - RQ_TER_021"
+          ids.nome: "Requisito de Terreno"
           req.instrução: "Em Fase: F5 - Código: C-02 - Objeto: Terreno - Requisito: E·3D·A"
 
     - Indivíduo:
@@ -7046,7 +7046,7 @@ Ontologia:
           ids.cardinalidade.max: "unbounded"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_TER_022"
-          ids.nome: "BIM_BR - RQ_TER_022"
+          ids.nome: "Requisito de Terreno"
           req.instrução: "Em Fase: F6 - Código: C-02 - Objeto: Terreno - Requisito: E·3D·A"
 
     - Indivíduo:
@@ -7063,7 +7063,7 @@ Ontologia:
           ids.cardinalidade.max: "unbounded"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_TER_023"
-          ids.nome: "BIM_BR - RQ_TER_023"
+          ids.nome: "Requisito de Terreno"
           req.instrução: "Em Fase: F7 - Código: C-02 - Objeto: Terreno - Requisito: E·3D·A"
 
     - Indivíduo:
@@ -7076,7 +7076,7 @@ Ontologia:
           ids.entidade.classe: "IFCSITE"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - BR_Req_de_GIS"
-          ids.nome: "BIM_BR - BR_Req_de_GIS"
+          ids.nome: "Requisitos de Georreferenciamento"
           req.instrução: "Conteiner de especificação do Georreferenciamento do Terreno. Em Fase de desenvolvimento."
 
     - Indivíduo:
@@ -7096,7 +7096,7 @@ Ontologia:
           req.atributo.valor: "[ null : null : null ]"
           req.cardinalidade: "[ required : required : required ]"
           ids.id: "BIM_BR - RQ_GIS_001"
-          ids.nome: "BIM_BR - RQ_GIS_001"
+          ids.nome: "Requisito de Georreferenciamento"
           req.instrução: "Em Fase: F0 - Código: C-02 - Objeto: Terreno - Requisito: RefLatitude, RefLongitude, RefElevation."
 
     - Indivíduo:
@@ -7116,7 +7116,7 @@ Ontologia:
           req.atributo.valor: "[ null : null : null ]"
           req.cardinalidade: "[ required : required : required ]"
           ids.id: "BIM_BR - RQ_GIS_002"
-          ids.nome: "BIM_BR - RQ_GIS_002"
+          ids.nome: "Requisito de Georreferenciamento"
           req.instrução: "Em Fase: F1 - Código: C-02 - Objeto: Terreno - Requisito: RefLatitude, RefLongitude, RefElevation."
 
     - Indivíduo:
@@ -7136,7 +7136,7 @@ Ontologia:
           req.atributo.valor: "[ null : null : null ]"
           req.cardinalidade: "[ required : required : required ]"
           ids.id: "BIM_BR - RQ_GIS_003"
-          ids.nome: "BIM_BR - RQ_GIS_003"
+          ids.nome: "Requisito de Georreferenciamento"
           req.instrução: "Em Fase: F2 - Código: C-02 - Objeto: Terreno - Requisito: RefLatitude, RefLongitude, RefElevation."
 
     - Indivíduo:
@@ -7156,7 +7156,7 @@ Ontologia:
           req.atributo.valor: "[ null : null : null ]"
           req.cardinalidade: "[ required : required : required ]"
           ids.id: "BIM_BR - RQ_GIS_004"
-          ids.nome: "BIM_BR - RQ_GIS_004"
+          ids.nome: "Requisito de Georreferenciamento"
           req.instrução: "Em Fase: F3 - Código: C-02 - Objeto: Terreno - Requisito: RefLatitude, RefLongitude, RefElevation."
 
     - Indivíduo:
@@ -7176,7 +7176,7 @@ Ontologia:
           req.atributo.valor: "[ null : null : null ]"
           req.cardinalidade: "[ required : required : required ]"
           ids.id: "BIM_BR - RQ_GIS_005"
-          ids.nome: "BIM_BR - RQ_GIS_005"
+          ids.nome: "Requisito de Georreferenciamento"
           req.instrução: "Em Fase: F4 - Código: C-02 - Objeto: Terreno - Requisito: RefLatitude, RefLongitude, RefElevation."
 
     - Indivíduo:
@@ -7196,7 +7196,7 @@ Ontologia:
           req.atributo.valor: "[ null : null : null ]"
           req.cardinalidade: "[ required : required : required ]"
           ids.id: "BIM_BR - RQ_GIS_006"
-          ids.nome: "BIM_BR - RQ_GIS_006"
+          ids.nome: "Requisito de Georreferenciamento"
           req.instrução: "Em Fase: F5 - Código: C-02 - Objeto: Terreno - Requisito: RefLatitude, RefLongitude, RefElevation."
 
     - Indivíduo:
@@ -7216,7 +7216,7 @@ Ontologia:
           req.atributo.valor: "[ null : null : null ]"
           req.cardinalidade: "[ required : required : required ]"
           ids.id: "BIM_BR - RQ_GIS_007"
-          ids.nome: "BIM_BR - RQ_GIS_007"
+          ids.nome: "Requisito de Georreferenciamento"
           req.instrução: "Em Fase: F6 - Código: C-02 - Objeto: Terreno - Requisito: RefLatitude, RefLongitude, RefElevation."
 
     - Indivíduo:
@@ -7236,7 +7236,7 @@ Ontologia:
           req.atributo.valor: "[ null : null : null ]"
           req.cardinalidade: "[ required : required : required ]"
           ids.id: "BIM_BR - RQ_GIS_008"
-          ids.nome: "BIM_BR - RQ_GIS_008"
+          ids.nome: "Requisito de Georreferenciamento"
           req.instrução: "Em Fase: F7 - Código: C-02 - Objeto: Terreno - Requisito: RefLatitude, RefLongitude, RefElevation."
 
     - Indivíduo:
@@ -7255,7 +7255,7 @@ Ontologia:
           req.atributo.valor: "[ null : null : null : null ]"
           req.cardinalidade: "[ required : required : required : optional ]"
           ids.id: "BIM_BR - RQ_GIS_009"
-          ids.nome: "BIM_BR - RQ_GIS_009"
+          ids.nome: "Requisito de Georreferenciamento"
           req.instrução: "Em Fase: F3 - Código: C-02 - Objeto: Terreno - Requisito: Cota elevação obrigatória. Coordenadas Norte e Leste obrigatórias. Escala Opcional."
 
     - Indivíduo:
@@ -7274,7 +7274,7 @@ Ontologia:
           req.atributo.valor: "[ null : null : null : null ]"
           req.cardinalidade: "[ required : required : required : optional ]"
           ids.id: "BIM_BR - RQ_GIS_010"
-          ids.nome: "BIM_BR - RQ_GIS_010"
+          ids.nome: "Requisito de Georreferenciamento"
           req.instrução: "Em Fase: F4 - Código: C-02 - Objeto: Terreno - Requisito: Cota elevação obrigatória. Coordenadas Norte e Leste obrigatórias. Escala Opcional."
 
     - Indivíduo:
@@ -7293,7 +7293,7 @@ Ontologia:
           req.atributo.valor: "[ null : null : null : null ]"
           req.cardinalidade: "[ required : required : required : optional ]"
           ids.id: "BIM_BR - RQ_GIS_011"
-          ids.nome: "BIM_BR - RQ_GIS_011"
+          ids.nome: "Requisito de Georreferenciamento"
           req.instrução: "Em Fase: F5 - Código: C-02 - Objeto: Terreno - Requisito: Cota elevação obrigatória. Coordenadas Norte e Leste obrigatórias. Escala Opcional."
 
     - Indivíduo:
@@ -7312,7 +7312,7 @@ Ontologia:
           req.atributo.valor: "[ null : null : null : null ]"
           req.cardinalidade: "[ required : required : required : optional ]"
           ids.id: "BIM_BR - RQ_GIS_012"
-          ids.nome: "BIM_BR - RQ_GIS_012"
+          ids.nome: "Requisito de Georreferenciamento"
           req.instrução: "Em Fase: F6 - Código: C-02 - Objeto: Terreno - Requisito: Cota elevação obrigatória. Coordenadas Norte e Leste obrigatórias. Escala Opcional."
 
     - Indivíduo:
@@ -7331,7 +7331,7 @@ Ontologia:
           req.atributo.valor: "[ null : null : null : null ]"
           req.cardinalidade: "[ required : required : required : optional ]"
           ids.id: "BIM_BR - RQ_GIS_013"
-          ids.nome: "BIM_BR - RQ_GIS_013"
+          ids.nome: "Requisito de Georreferenciamento"
           req.instrução: "Em Fase: F7 - Código: C-02 - Objeto: Terreno - Requisito: Cota elevação obrigatória. Coordenadas Norte e Leste obrigatórias. Escala Opcional."
 
     - Indivíduo:
@@ -7350,7 +7350,7 @@ Ontologia:
           req.atributo.valor: "EPSG:31983"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_GIS_014"
-          ids.nome: "BIM_BR - RQ_GIS_014"
+          ids.nome: "Requisito de Georreferenciamento"
           req.instrução: "Em Fase: F3 - Código: C-02 - Objeto: Terreno - Requisito: EPSG da zona UTM de Rio de Janeiro."
 
     - Indivíduo:
@@ -7369,7 +7369,7 @@ Ontologia:
           req.atributo.valor: "EPSG:31983"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_GIS_015"
-          ids.nome: "BIM_BR - RQ_GIS_015"
+          ids.nome: "Requisito de Georreferenciamento"
           req.instrução: "Em Fase: F4 - Código: C-02 - Objeto: Terreno - Requisito: EPSG da zona UTM de Rio de Janeiro."
 
     - Indivíduo:
@@ -7388,7 +7388,7 @@ Ontologia:
           req.atributo.valor: "EPSG:31983"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_GIS_016"
-          ids.nome: "BIM_BR - RQ_GIS_016"
+          ids.nome: "Requisito de Georreferenciamento"
           req.instrução: "Em Fase: F5 - Código: C-02 - Objeto: Terreno - Requisito: EPSG da zona UTM de Rio de Janeiro."
 
     - Indivíduo:
@@ -7407,7 +7407,7 @@ Ontologia:
           req.atributo.valor: "EPSG:31983"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_GIS_017"
-          ids.nome: "BIM_BR - RQ_GIS_017"
+          ids.nome: "Requisito de Georreferenciamento"
           req.instrução: "Em Fase: F6 - Código: C-02 - Objeto: Terreno - Requisito: EPSG da zona UTM de Rio de Janeiro."
 
     - Indivíduo:
@@ -7426,7 +7426,7 @@ Ontologia:
           req.atributo.valor: "EPSG:31983"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_GIS_018"
-          ids.nome: "BIM_BR - RQ_GIS_018"
+          ids.nome: "Requisito de Georreferenciamento"
           req.instrução: "Em Fase: F7 - Código: C-02 - Objeto: Terreno - Requisito: EPSG da zona UTM de Rio de Janeiro."
 
     - Indivíduo:
@@ -7457,7 +7457,7 @@ Ontologia:
           ids.atributo.valor: "regex Quarto.*"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_AMB_001"
-          ids.nome: "BIM_BR - RQ_AMB_001"
+          ids.nome: "Requisito de Ambiente"
           req.instrução: "Em Fase: F3 - Código: C-05 - Objeto: Ambiente - Auditar que os Quartos tenham um valor de pé-direito (Height) positivo especificado (Exemplo)."
           req.pset: "Qto_SpaceBaseQuantities"
           req.propriedade.nome: "Height"
@@ -7482,7 +7482,7 @@ Ontologia:
           ids.atributo.valor: "regex Quarto.*"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_AMB_003"
-          ids.nome: "BIM_BR - RQ_AMB_003"
+          ids.nome: "Requisito de Ambiente"
           req.instrução: "Em Fase: F4 - Código: C-05 - Objeto: Ambiente - Auditar que os Quartos tenham um valor de pé-direito (Height) positivo especificado (Exemplo)."
           req.pset: "Qto_SpaceBaseQuantities"
           req.propriedade.nome: "Height"
@@ -7507,7 +7507,7 @@ Ontologia:
           ids.atributo.valor: "regex Quarto.*"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_AMB_006"
-          ids.nome: "BIM_BR - RQ_AMB_006"
+          ids.nome: "Requisito de Ambiente"
           req.instrução: "Em Fase: F5 - Código: C-05 - Objeto: Ambiente - Auditar que os Quartos tenham um valor de pé-direito (Height) positivo especificado (Exemplo)."
           req.pset: "Qto_SpaceBaseQuantities"
           req.propriedade.nome: "Height"
@@ -7532,7 +7532,7 @@ Ontologia:
           ids.atributo.valor: "regex Quarto.*"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_AMB_009"
-          ids.nome: "BIM_BR - RQ_AMB_009"
+          ids.nome: "Requisito de Ambiente"
           req.instrução: "Em Fase: F6 - Código: C-05 - Objeto: Ambiente - Auditar que os Quartos tenham um valor de pé-direito (Height) positivo especificado (Exemplo)."
           req.pset: "Qto_SpaceBaseQuantities"
           req.propriedade.nome: "Height"
@@ -7557,7 +7557,7 @@ Ontologia:
           ids.atributo.valor: "regex Quarto.*"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_AMB_012"
-          ids.nome: "BIM_BR - RQ_AMB_012"
+          ids.nome: "Requisito de Ambiente"
           req.instrução: "Em Fase: F7 - Código: C-05 - Objeto: Ambiente - Auditar que os Quartos tenham um valor de pé-direito (Height) positivo especificado (Exemplo)."
           req.pset: "Qto_SpaceBaseQuantities"
           req.propriedade.nome: "Height"
@@ -7582,7 +7582,7 @@ Ontologia:
           ids.atributo.valor: "regex Quarto.*"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_AMB_002"
-          ids.nome: "BIM_BR - RQ_AMB_002"
+          ids.nome: "Requisito de Ambiente"
           req.instrução: "Em Fase: F4 - Código: C-05 - Objeto: Ambiente - Auditar que os Quartos tenham um valor de Area útil (NetFloorArea) maior a 9m2 (Exemplo)."
           req.pset: "Qto_SpaceBaseQuantities"
           req.propriedade.nome: "NetFloorArea"
@@ -7607,7 +7607,7 @@ Ontologia:
           ids.atributo.valor: "regex Quarto.*"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_AMB_005"
-          ids.nome: "BIM_BR - RQ_AMB_005"
+          ids.nome: "Requisito de Ambiente"
           req.instrução: "Em Fase: F5 - Código: C-05 - Objeto: Ambiente - Auditar que os Quartos tenham um valor de Area útil (NetFloorArea) maior a 9m2 (Exemplo)."
           req.pset: "Qto_SpaceBaseQuantities"
           req.propriedade.nome: "NetFloorArea"
@@ -7632,7 +7632,7 @@ Ontologia:
           ids.atributo.valor: "regex Quarto.*"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_AMB_008"
-          ids.nome: "BIM_BR - RQ_AMB_008"
+          ids.nome: "Requisito de Ambiente"
           req.instrução: "Em Fase: F6 - Código: C-05 - Objeto: Ambiente - Auditar que os Quartos tenham um valor de Area útil (NetFloorArea) maior a 9m2 (Exemplo)."
           req.pset: "Qto_SpaceBaseQuantities"
           req.propriedade.nome: "NetFloorArea"
@@ -7657,7 +7657,7 @@ Ontologia:
           ids.atributo.valor: "regex Quarto.*"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_AMB_011"
-          ids.nome: "BIM_BR - RQ_AMB_011"
+          ids.nome: "Requisito de Ambiente"
           req.instrução: "Em Fase: F7 - Código: C-05 - Objeto: Ambiente - Auditar que os Quartos tenham um valor de Area útil (NetFloorArea) maior a 9m2 (Exemplo)."
           req.pset: "Qto_SpaceBaseQuantities"
           req.propriedade.nome: "NetFloorArea"
@@ -7682,7 +7682,7 @@ Ontologia:
           ids.atributo.valor: "regex Quarto.*"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_AMB_004"
-          ids.nome: "BIM_BR - RQ_AMB_004"
+          ids.nome: "Requisito de Ambiente"
           req.instrução: "Em Fase: F4 - Código: C-05 - Objeto: Ambiente - Auditar que os Quartos tenham um valor de Volume (NetVolume) maior a 27m2 (Exemplo)."
           req.pset: "Qto_SpaceBaseQuantities"
           req.propriedade.nome: "NetVolume"
@@ -7707,7 +7707,7 @@ Ontologia:
           ids.atributo.valor: "regex Quarto.*"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_AMB_007"
-          ids.nome: "BIM_BR - RQ_AMB_007"
+          ids.nome: "Requisito de Ambiente"
           req.instrução: "Em Fase: F5 - Código: C-05 - Objeto: Ambiente - Auditar que os Quartos tenham um valor de Volume (NetVolume) maior a 27m2 (Exemplo)."
           req.pset: "Qto_SpaceBaseQuantities"
           req.propriedade.nome: "NetVolume"
@@ -7732,7 +7732,7 @@ Ontologia:
           ids.atributo.valor: "regex Quarto.*"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_AMB_010"
-          ids.nome: "BIM_BR - RQ_AMB_010"
+          ids.nome: "Requisito de Ambiente"
           req.instrução: "Em Fase: F6 - Código: C-05 - Objeto: Ambiente - Auditar que os Quartos tenham um valor de Volume (NetVolume) maior a 27m2 (Exemplo)."
           req.pset: "Qto_SpaceBaseQuantities"
           req.propriedade.nome: "NetVolume"
@@ -7757,7 +7757,7 @@ Ontologia:
           ids.atributo.valor: "regex Quarto.*"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_AMB_013"
-          ids.nome: "BIM_BR - RQ_AMB_013"
+          ids.nome: "Requisito de Ambiente"
           req.instrução: "Em Fase: F7 - Código: C-05 - Objeto: Ambiente - Auditar que os Quartos tenham um valor de Volume (NetVolume) maior a 27m2 (Exemplo)."
           req.pset: "Qto_SpaceBaseQuantities"
           req.propriedade.nome: "NetVolume"
@@ -7780,7 +7780,7 @@ Ontologia:
           ids.cardinalidade.max: "unbounded"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_AMB_014"
-          ids.nome: "BIM_BR - RQ_AMB_014"
+          ids.nome: "Requisito de Ambiente"
           req.instrução: "Em Fase: F1 - Código: C-05 - Objeto: Ambiente - Auditar valor de Código de tipo de ambiente no Programa de Necessidades. (Ver ficha A3.06)."
           req.pset: "Pset_SpaceCommon"
           req.propriedade.nome: "Reference"
@@ -7803,7 +7803,7 @@ Ontologia:
           ids.cardinalidade.max: "unbounded"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_AMB_015"
-          ids.nome: "BIM_BR - RQ_AMB_015"
+          ids.nome: "Requisito de Ambiente"
           req.instrução: "Em Fase: F2 - Código: C-05 - Objeto: Ambiente - Auditar valor de Código de tipo de ambiente no Programa de Necessidades. (Ver ficha A3.06)."
           req.pset: "Pset_SpaceCommon"
           req.propriedade.nome: "Reference"
@@ -7826,7 +7826,7 @@ Ontologia:
           ids.cardinalidade.max: "unbounded"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_AMB_016"
-          ids.nome: "BIM_BR - RQ_AMB_016"
+          ids.nome: "Requisito de Ambiente"
           req.instrução: "Em Fase: F3 - Código: C-05 - Objeto: Ambiente - Auditar valor de Código de tipo de ambiente no Programa de Necessidades. (Ver ficha A3.06)."
           req.pset: "Pset_SpaceCommon"
           req.propriedade.nome: "Reference"
@@ -7849,7 +7849,7 @@ Ontologia:
           ids.cardinalidade.max: "unbounded"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_AMB_017"
-          ids.nome: "BIM_BR - RQ_AMB_017"
+          ids.nome: "Requisito de Ambiente"
           req.instrução: "Em Fase: F4 - Código: C-05 - Objeto: Ambiente - Auditar valor de Código de tipo de ambiente no Programa de Necessidades. (Ver ficha A3.06)."
           req.pset: "Pset_SpaceCommon"
           req.propriedade.nome: "Reference"
@@ -7872,7 +7872,7 @@ Ontologia:
           ids.cardinalidade.max: "unbounded"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_AMB_018"
-          ids.nome: "BIM_BR - RQ_AMB_018"
+          ids.nome: "Requisito de Ambiente"
           req.instrução: "Em Fase: F5 - Código: C-05 - Objeto: Ambiente - Auditar valor de Código de tipo de ambiente no Programa de Necessidades. (Ver ficha A3.06)."
           req.pset: "Pset_SpaceCommon"
           req.propriedade.nome: "Reference"
@@ -7895,7 +7895,7 @@ Ontologia:
           ids.cardinalidade.max: "unbounded"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_AMB_019"
-          ids.nome: "BIM_BR - RQ_AMB_019"
+          ids.nome: "Requisito de Ambiente"
           req.instrução: "Em Fase: F6 - Código: C-05 - Objeto: Ambiente - Auditar valor de Código de tipo de ambiente no Programa de Necessidades. (Ver ficha A3.06)."
           req.pset: "Pset_SpaceCommon"
           req.propriedade.nome: "Reference"
@@ -7918,7 +7918,7 @@ Ontologia:
           ids.cardinalidade.max: "unbounded"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_AMB_020"
-          ids.nome: "BIM_BR - RQ_AMB_020"
+          ids.nome: "Requisito de Ambiente"
           req.instrução: "Em Fase: F7 - Código: C-05 - Objeto: Ambiente - Auditar valor de Código de tipo de ambiente no Programa de Necessidades. (Ver ficha A3.06)."
           req.pset: "Pset_SpaceCommon"
           req.propriedade.nome: "Reference"
@@ -7943,7 +7943,7 @@ Ontologia:
           req.classificação.sistema: "NBR-15965-4A"
           req.classificação.código: "Regex 4A(\.[0-9]{2})+"
           ids.id: "BIM_BR - RQ_AMB_021"
-          ids.nome: "BIM_BR - RQ_AMB_021"
+          ids.nome: "Requisito de Ambiente"
           req.instrução: "Em Fase: F2 - Código: C-03 - Objeto: Classificação do Ambiente (ABNT 4A)."
 
     - Indivíduo:
@@ -7964,7 +7964,7 @@ Ontologia:
           req.classificação.sistema: "NBR-15965-4A"
           req.classificação.código: "Regex 4A(\.[0-9]{2})+"
           ids.id: "BIM_BR - RQ_AMB_022"
-          ids.nome: "BIM_BR - RQ_AMB_022"
+          ids.nome: "Requisito de Ambiente"
           req.instrução: "Em Fase: F3 - Código: C-03 - Objeto: Classificação do Ambiente (ABNT 4A)."
 
     - Indivíduo:
@@ -7985,7 +7985,7 @@ Ontologia:
           req.classificação.sistema: "NBR-15965-4A"
           req.classificação.código: "Regex 4A(\.[0-9]{2})+"
           ids.id: "BIM_BR - RQ_AMB_023"
-          ids.nome: "BIM_BR - RQ_AMB_023"
+          ids.nome: "Requisito de Ambiente"
           req.instrução: "Em Fase: F4 - Código: C-03 - Objeto: Classificação do Ambiente (ABNT 4A)."
 
     - Indivíduo:
@@ -8006,7 +8006,7 @@ Ontologia:
           req.classificação.sistema: "NBR-15965-4A"
           req.classificação.código: "Regex 4A(\.[0-9]{2})+"
           ids.id: "BIM_BR - RQ_AMB_024"
-          ids.nome: "BIM_BR - RQ_AMB_024"
+          ids.nome: "Requisito de Ambiente"
           req.instrução: "Em Fase: F5 - Código: C-03 - Objeto: Classificação do Ambiente (ABNT 4A)."
 
     - Indivíduo:
@@ -8027,7 +8027,7 @@ Ontologia:
           req.classificação.sistema: "NBR-15965-4A"
           req.classificação.código: "Regex 4A(\.[0-9]{2})+"
           ids.id: "BIM_BR - RQ_AMB_025"
-          ids.nome: "BIM_BR - RQ_AMB_025"
+          ids.nome: "Requisito de Ambiente"
           req.instrução: "Em Fase: F6 - Código: C-03 - Objeto: Classificação do Ambiente (ABNT 4A)."
 
     - Indivíduo:
@@ -8048,7 +8048,7 @@ Ontologia:
           req.classificação.sistema: "NBR-15965-4A"
           req.classificação.código: "Regex 4A(\.[0-9]{2})+"
           ids.id: "BIM_BR - RQ_AMB_026"
-          ids.nome: "BIM_BR - RQ_AMB_026"
+          ids.nome: "Requisito de Ambiente"
           req.instrução: "Em Fase: F7 - Código: C-03 - Objeto: Classificação do Ambiente (ABNT 4A)."
 
     - Indivíduo:
@@ -8077,7 +8077,7 @@ Ontologia:
           req.atributo.valor: "null"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_EDI_001"
-          ids.nome: "BIM_BR - RQ_EDI_001"
+          ids.nome: "Requisito do Prédio"
           req.instrução: "Em Fase: F0 - Código: C-03 - Objeto: Edificação - Nome da edificação ou do conjunto de blocos."
 
     - Indivíduo:
@@ -8096,7 +8096,7 @@ Ontologia:
           req.atributo.valor: "null"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_EDI_002"
-          ids.nome: "BIM_BR - RQ_EDI_002"
+          ids.nome: "Requisito do Prédio"
           req.instrução: "Em Fase: F1 - Código: C-03 - Objeto: Edificação - Nome da edificação ou do conjunto de blocos."
 
     - Indivíduo:
@@ -8115,7 +8115,7 @@ Ontologia:
           req.atributo.valor: "null"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_EDI_003"
-          ids.nome: "BIM_BR - RQ_EDI_003"
+          ids.nome: "Requisito do Prédio"
           req.instrução: "Em Fase: F2 - Código: C-03 - Objeto: Edificação - Nome da edificação ou do conjunto de blocos."
 
     - Indivíduo:
@@ -8134,7 +8134,7 @@ Ontologia:
           req.atributo.valor: "null"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_EDI_004"
-          ids.nome: "BIM_BR - RQ_EDI_004"
+          ids.nome: "Requisito do Prédio"
           req.instrução: "Em Fase: F3 - Código: C-03 - Objeto: Edificação - Nome da edificação ou do conjunto de blocos."
 
     - Indivíduo:
@@ -8153,7 +8153,7 @@ Ontologia:
           req.atributo.valor: "null"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_EDI_006"
-          ids.nome: "BIM_BR - RQ_EDI_006"
+          ids.nome: "Requisito do Prédio"
           req.instrução: "Em Fase: F4 - Código: C-03 - Objeto: Edificação - Nome da edificação ou do conjunto de blocos."
 
     - Indivíduo:
@@ -8172,7 +8172,7 @@ Ontologia:
           req.atributo.valor: "null"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_EDI_008"
-          ids.nome: "BIM_BR - RQ_EDI_008"
+          ids.nome: "Requisito do Prédio"
           req.instrução: "Em Fase: F5 - Código: C-03 - Objeto: Edificação - Nome da edificação ou do conjunto de blocos."
 
     - Indivíduo:
@@ -8191,7 +8191,7 @@ Ontologia:
           req.atributo.valor: "null"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_EDI_010"
-          ids.nome: "BIM_BR - RQ_EDI_010"
+          ids.nome: "Requisito do Prédio"
           req.instrução: "Em Fase: F6 - Código: C-03 - Objeto: Edificação - Nome da edificação ou do conjunto de blocos."
 
     - Indivíduo:
@@ -8210,7 +8210,7 @@ Ontologia:
           req.atributo.valor: "null"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_EDI_012"
-          ids.nome: "BIM_BR - RQ_EDI_012"
+          ids.nome: "Requisito do Prédio"
           req.instrução: "Em Fase: F7 - Código: C-03 - Objeto: Edificação - Nome da edificação ou do conjunto de blocos."
 
     - Indivíduo:
@@ -8229,7 +8229,7 @@ Ontologia:
           req.atributo.valor: "null"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_EDI_005"
-          ids.nome: "BIM_BR - RQ_EDI_005"
+          ids.nome: "Requisito do Prédio"
           req.instrução: "Em Fase: F3 - Código: C-03 - Objeto: Edificação - Elevação do prédio."
 
     - Indivíduo:
@@ -8248,7 +8248,7 @@ Ontologia:
           req.atributo.valor: "null"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_EDI_007"
-          ids.nome: "BIM_BR - RQ_EDI_007"
+          ids.nome: "Requisito do Prédio"
           req.instrução: "Em Fase: F4 - Código: C-03 - Objeto: Edificação - Elevação do prédio."
 
     - Indivíduo:
@@ -8267,7 +8267,7 @@ Ontologia:
           req.atributo.valor: "null"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_EDI_009"
-          ids.nome: "BIM_BR - RQ_EDI_009"
+          ids.nome: "Requisito do Prédio"
           req.instrução: "Em Fase: F5 - Código: C-03 - Objeto: Edificação - Elevação do prédio."
 
     - Indivíduo:
@@ -8286,7 +8286,7 @@ Ontologia:
           req.atributo.valor: "null"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_EDI_011"
-          ids.nome: "BIM_BR - RQ_EDI_011"
+          ids.nome: "Requisito do Prédio"
           req.instrução: "Em Fase: F6 - Código: C-03 - Objeto: Edificação - Elevação do prédio."
 
     - Indivíduo:
@@ -8305,7 +8305,7 @@ Ontologia:
           req.atributo.valor: "null"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_EDI_013"
-          ids.nome: "BIM_BR - RQ_EDI_013"
+          ids.nome: "Requisito do Prédio"
           req.instrução: "Em Fase: F7 - Código: C-03 - Objeto: Edificação - Elevação do prédio."
 
     - Indivíduo:
@@ -8324,7 +8324,7 @@ Ontologia:
           req.classificação.sistema: "SINAPI"
           req.classificação.código: "Regex [0-9]{1,6}"
           ids.id: "BIM_BR - RQ_EDI_014"
-          ids.nome: "BIM_BR - RQ_EDI_014"
+          ids.nome: "Requisito do Prédio"
           req.instrução: "Em Fase: F1 - Código: C-03 - Objeto: Classificação do Prédio (ABNT 4U)."
 
     - Indivíduo:
@@ -8343,7 +8343,7 @@ Ontologia:
           req.classificação.sistema: "ABNT NBR 15965-6:2022 - 4U"
           req.classificação.código: "Regex 4U(\.[0-9]{2})+"
           ids.id: "BIM_BR - RQ_EDI_015"
-          ids.nome: "BIM_BR - RQ_EDI_015"
+          ids.nome: "Requisito do Prédio"
           req.instrução: "Em Fase: F2 - Código: C-03 - Objeto: Classificação do Prédio (ABNT 4U)."
 
     - Indivíduo:
@@ -8362,7 +8362,7 @@ Ontologia:
           req.classificação.sistema: "ABNT NBR 15965-6:2022 - 4U"
           req.classificação.código: "Regex 4U(\.[0-9]{2})+"
           ids.id: "BIM_BR - RQ_EDI_016"
-          ids.nome: "BIM_BR - RQ_EDI_016"
+          ids.nome: "Requisito do Prédio"
           req.instrução: "Em Fase: F3 - Código: C-03 - Objeto: Classificação do Prédio (ABNT 4U)."
 
     - Indivíduo:
@@ -8381,7 +8381,7 @@ Ontologia:
           req.classificação.sistema: "ABNT NBR 15965-6:2022 - 4U"
           req.classificação.código: "Regex 4U(\.[0-9]{2})+"
           ids.id: "BIM_BR - RQ_EDI_017"
-          ids.nome: "BIM_BR - RQ_EDI_017"
+          ids.nome: "Requisito do Prédio"
           req.instrução: "Em Fase: F4 - Código: C-03 - Objeto: Classificação do Prédio (ABNT 4U)."
 
     - Indivíduo:
@@ -8400,7 +8400,7 @@ Ontologia:
           req.classificação.sistema: "ABNT NBR 15965-6:2022 - 4U"
           req.classificação.código: "Regex 4U(\.[0-9]{2})+"
           ids.id: "BIM_BR - RQ_EDI_018"
-          ids.nome: "BIM_BR - RQ_EDI_018"
+          ids.nome: "Requisito do Prédio"
           req.instrução: "Em Fase: F5 - Código: C-03 - Objeto: Classificação do Prédio (ABNT 4U)."
 
     - Indivíduo:
@@ -8419,7 +8419,7 @@ Ontologia:
           req.classificação.sistema: "ABNT NBR 15965-6:2022 - 4U"
           req.classificação.código: "Regex 4U(\.[0-9]{2})+"
           ids.id: "BIM_BR - RQ_EDI_019"
-          ids.nome: "BIM_BR - RQ_EDI_019"
+          ids.nome: "Requisito do Prédio"
           req.instrução: "Em Fase: F6 - Código: C-03 - Objeto: Classificação do Prédio (ABNT 4U)."
 
     - Indivíduo:
@@ -8438,7 +8438,7 @@ Ontologia:
           req.classificação.sistema: "ABNT NBR 15965-6:2022 - 4U"
           req.classificação.código: "Regex 4U(\.[0-9]{2})+"
           ids.id: "BIM_BR - RQ_EDI_020"
-          ids.nome: "BIM_BR - RQ_EDI_020"
+          ids.nome: "Requisito do Prédio"
           req.instrução: "Em Fase: F7 - Código: C-03 - Objeto: Classificação do Prédio (ABNT 4U)."
 
     - Indivíduo:
@@ -8457,7 +8457,7 @@ Ontologia:
           req.classificação.sistema: "ABNT NBR 15965-6:2022 - 4U"
           req.classificação.código: "Regex 4U(\.[0-9]{2})+"
           ids.id: "BIM_BR - RQ_EDI_021"
-          ids.nome: "BIM_BR - RQ_EDI_021"
+          ids.nome: "Requisito do Prédio"
           req.instrução: "Em Fase: F0 - Código: C-03 - Objeto: Edificação - Uso do prédio e valores possíveis da ABNT 4U."
           req.pset: "Pset_BuildingCommon"
           req.propriedade.nome: "OccupancyType"
@@ -8480,7 +8480,7 @@ Ontologia:
           req.classificação.sistema: "ABNT NBR 15965-6:2022 - 4U"
           req.classificação.código: "Regex 4U(\.[0-9]{2})+"
           ids.id: "BIM_BR - RQ_EDI_022"
-          ids.nome: "BIM_BR - RQ_EDI_022"
+          ids.nome: "Requisito do Prédio"
           req.instrução: "Em Fase: F1 - Código: C-03 - Objeto: Edificação - Uso do prédio e valores possíveis da ABNT 4U."
           req.pset: "Pset_BuildingCommon"
           req.propriedade.nome: "OccupancyType"
@@ -8503,7 +8503,7 @@ Ontologia:
           req.classificação.sistema: "ABNT NBR 15965-6:2022 - 4U"
           req.classificação.código: "Regex 4U(\.[0-9]{2})+"
           ids.id: "BIM_BR - RQ_EDI_023"
-          ids.nome: "BIM_BR - RQ_EDI_023"
+          ids.nome: "Requisito do Prédio"
           req.instrução: "Em Fase: F2 - Código: C-03 - Objeto: Edificação - Uso do prédio e valores possíveis da ABNT 4U."
           req.pset: "Pset_BuildingCommon"
           req.propriedade.nome: "OccupancyType"
@@ -8526,7 +8526,7 @@ Ontologia:
           req.classificação.sistema: "ABNT NBR 15965-6:2022 - 4U"
           req.classificação.código: "Regex 4U(\.[0-9]{2})+"
           ids.id: "BIM_BR - RQ_EDI_024"
-          ids.nome: "BIM_BR - RQ_EDI_024"
+          ids.nome: "Requisito do Prédio"
           req.instrução: "Em Fase: F3 - Código: C-03 - Objeto: Edificação - Uso do prédio e valores possíveis da ABNT 4U."
           req.pset: "Pset_BuildingCommon"
           req.propriedade.nome: "OccupancyType"
@@ -8549,7 +8549,7 @@ Ontologia:
           req.classificação.sistema: "ABNT NBR 15965-6:2022 - 4U"
           req.classificação.código: "Regex 4U(\.[0-9]{2})+"
           ids.id: "BIM_BR - RQ_EDI_025"
-          ids.nome: "BIM_BR - RQ_EDI_025"
+          ids.nome: "Requisito do Prédio"
           req.instrução: "Em Fase: F4 - Código: C-03 - Objeto: Edificação - Uso do prédio e valores possíveis da ABNT 4U."
           req.pset: "Pset_BuildingCommon"
           req.propriedade.nome: "OccupancyType"
@@ -8572,7 +8572,7 @@ Ontologia:
           req.classificação.sistema: "ABNT NBR 15965-6:2022 - 4U"
           req.classificação.código: "Regex 4U(\.[0-9]{2})+"
           ids.id: "BIM_BR - RQ_EDI_026"
-          ids.nome: "BIM_BR - RQ_EDI_026"
+          ids.nome: "Requisito do Prédio"
           req.instrução: "Em Fase: F5 - Código: C-03 - Objeto: Edificação - Uso do prédio e valores possíveis da ABNT 4U."
           req.pset: "Pset_BuildingCommon"
           req.propriedade.nome: "OccupancyType"
@@ -8595,7 +8595,7 @@ Ontologia:
           req.classificação.sistema: "ABNT NBR 15965-6:2022 - 4U"
           req.classificação.código: "Regex 4U(\.[0-9]{2})+"
           ids.id: "BIM_BR - RQ_EDI_027"
-          ids.nome: "BIM_BR - RQ_EDI_027"
+          ids.nome: "Requisito do Prédio"
           req.instrução: "Em Fase: F6 - Código: C-03 - Objeto: Edificação - Uso do prédio e valores possíveis da ABNT 4U."
           req.pset: "Pset_BuildingCommon"
           req.propriedade.nome: "OccupancyType"
@@ -8618,7 +8618,7 @@ Ontologia:
           req.classificação.sistema: "ABNT NBR 15965-6:2022 - 4U"
           req.classificação.código: "Regex 4U(\.[0-9]{2})+"
           ids.id: "BIM_BR - RQ_EDI_028"
-          ids.nome: "BIM_BR - RQ_EDI_028"
+          ids.nome: "Requisito do Prédio"
           req.instrução: "Em Fase: F7 - Código: C-03 - Objeto: Edificação - Uso do prédio e valores possíveis da ABNT 4U."
           req.pset: "Pset_BuildingCommon"
           req.propriedade.nome: "OccupancyType"
@@ -8635,7 +8635,7 @@ Ontologia:
           ids.entidade.classe: "IFCBUILDINGSTOREY"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - BR_Req_de_Pavimento"
-          ids.nome: "BIM_BR - BR_Req_de_Pavimento"
+          ids.nome: "Requisitos do Pavimento"
 
     - Indivíduo:
         nome: RQ_PAV_001
@@ -8653,7 +8653,7 @@ Ontologia:
           req.atributo.valor: "presente"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_PAV_001"
-          ids.nome: "BIM_BR - RQ_PAV_001"
+          ids.nome: "Requisito do Pavimento"
           req.instrução: "Em Fase: F0 - Código: C-04 - Objeto: Pavimento - Cota real."
 
     - Indivíduo:
@@ -8672,7 +8672,7 @@ Ontologia:
           req.atributo.valor: "presente"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_PAV_002"
-          ids.nome: "BIM_BR - RQ_PAV_002"
+          ids.nome: "Requisito do Pavimento"
           req.instrução: "Em Fase: F1 - Código: C-04 - Objeto: Pavimento - Cota real."
 
     - Indivíduo:
@@ -8691,7 +8691,7 @@ Ontologia:
           req.atributo.valor: "presente"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_PAV_003"
-          ids.nome: "BIM_BR - RQ_PAV_003"
+          ids.nome: "Requisito do Pavimento"
           req.instrução: "Em Fase: F2 - Código: C-04 - Objeto: Pavimento - Cota real."
 
     - Indivíduo:
@@ -8710,7 +8710,7 @@ Ontologia:
           req.atributo.valor: "presente"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_PAV_004"
-          ids.nome: "BIM_BR - RQ_PAV_004"
+          ids.nome: "Requisito do Pavimento"
           req.instrução: "Em Fase: F3 - Código: C-04 - Objeto: Pavimento - Cota real."
 
     - Indivíduo:
@@ -8729,7 +8729,7 @@ Ontologia:
           req.atributo.valor: "presente"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_PAV_005"
-          ids.nome: "BIM_BR - RQ_PAV_005"
+          ids.nome: "Requisito do Pavimento"
           req.instrução: "Em Fase: F4 - Código: C-04 - Objeto: Pavimento - Cota real."
 
     - Indivíduo:
@@ -8748,7 +8748,7 @@ Ontologia:
           req.atributo.valor: "presente"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_PAV_006"
-          ids.nome: "BIM_BR - RQ_PAV_006"
+          ids.nome: "Requisito do Pavimento"
           req.instrução: "Em Fase: F5 - Código: C-04 - Objeto: Pavimento - Cota real."
 
     - Indivíduo:
@@ -8767,7 +8767,7 @@ Ontologia:
           req.atributo.valor: "presente"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_PAV_007"
-          ids.nome: "BIM_BR - RQ_PAV_007"
+          ids.nome: "Requisito do Pavimento"
           req.instrução: "Em Fase: F6 - Código: C-04 - Objeto: Pavimento - Cota real."
 
     - Indivíduo:
@@ -8786,7 +8786,7 @@ Ontologia:
           req.atributo.valor: "presente"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_PAV_008"
-          ids.nome: "BIM_BR - RQ_PAV_008"
+          ids.nome: "Requisito do Pavimento"
           req.instrução: "Em Fase: F7 - Código: C-04 - Objeto: Pavimento - Cota real."
 
     - Indivíduo:
@@ -8805,7 +8805,7 @@ Ontologia:
           req.atributo.valor: "Regex (Subsolo|Pav. Tipo|Pav. Técnico|Térreo|Cobertura|Pavto [0-9]+|Andar [0-9]+|[0-9]+[°º] Pavto)"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_PAV_009"
-          ids.nome: "BIM_BR - RQ_PAV_009"
+          ids.nome: "Requisito do Pavimento"
           req.instrução: "Em Fase: F0 - Código: C-04 - Objeto: Pavimento - Nome definido com controle de Regex."
 
     - Indivíduo:
@@ -8824,7 +8824,7 @@ Ontologia:
           req.atributo.valor: "Regex (Subsolo|Pav. Tipo|Pav. Técnico|Térreo|Cobertura|Pavto [0-9]+|Andar [0-9]+|[0-9]+[°º] Pavto)"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_PAV_010"
-          ids.nome: "BIM_BR - RQ_PAV_010"
+          ids.nome: "Requisito do Pavimento"
           req.instrução: "Em Fase: F1 - Código: C-04 - Objeto: Pavimento - Nome definido com controle de Regex."
 
     - Indivíduo:
@@ -8843,7 +8843,7 @@ Ontologia:
           req.atributo.valor: "Regex (Subsolo|Pav. Tipo|Pav. Técnico|Térreo|Cobertura|Pavto [0-9]+|Andar [0-9]+|[0-9]+[°º] Pavto)"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_PAV_011"
-          ids.nome: "BIM_BR - RQ_PAV_011"
+          ids.nome: "Requisito do Pavimento"
           req.instrução: "Em Fase: F2 - Código: C-04 - Objeto: Pavimento - Nome definido com controle de Regex."
 
     - Indivíduo:
@@ -8862,7 +8862,7 @@ Ontologia:
           req.atributo.valor: "Regex (Subsolo|Pav. Tipo|Pav. Técnico|Térreo|Cobertura|Pavto [0-9]+|Andar [0-9]+|[0-9]+[°º] Pavto)"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_PAV_012"
-          ids.nome: "BIM_BR - RQ_PAV_012"
+          ids.nome: "Requisito do Pavimento"
           req.instrução: "Em Fase: F3 - Código: C-04 - Objeto: Pavimento - Nome definido com controle de Regex."
 
     - Indivíduo:
@@ -8881,7 +8881,7 @@ Ontologia:
           req.atributo.valor: "Regex (Subsolo|Pav. Tipo|Pav. Técnico|Térreo|Cobertura|Pavto [0-9]+|Andar [0-9]+|[0-9]+[°º] Pavto)"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_PAV_013"
-          ids.nome: "BIM_BR - RQ_PAV_013"
+          ids.nome: "Requisito do Pavimento"
           req.instrução: "Em Fase: F4 - Código: C-04 - Objeto: Pavimento - Nome definido com controle de Regex."
 
     - Indivíduo:
@@ -8900,7 +8900,7 @@ Ontologia:
           req.atributo.valor: "Regex (Subsolo|Pav. Tipo|Pav. Técnico|Térreo|Cobertura|Pavto [0-9]+|Andar [0-9]+|[0-9]+[°º] Pavto)"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_PAV_014"
-          ids.nome: "BIM_BR - RQ_PAV_014"
+          ids.nome: "Requisito do Pavimento"
           req.instrução: "Em Fase: F5 - Código: C-04 - Objeto: Pavimento - Nome definido com controle de Regex."
 
     - Indivíduo:
@@ -8919,7 +8919,7 @@ Ontologia:
           req.atributo.valor: "Regex (Subsolo|Pav. Tipo|Pav. Técnico|Térreo|Cobertura|Pavto [0-9]+|Andar [0-9]+|[0-9]+[°º] Pavto)"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_PAV_015"
-          ids.nome: "BIM_BR - RQ_PAV_015"
+          ids.nome: "Requisito do Pavimento"
           req.instrução: "Em Fase: F6 - Código: C-04 - Objeto: Pavimento - Nome definido com controle de Regex."
 
     - Indivíduo:
@@ -8938,7 +8938,7 @@ Ontologia:
           req.atributo.valor: "Regex (Subsolo|Pav. Tipo|Pav. Técnico|Térreo|Cobertura|Pavto [0-9]+|Andar [0-9]+|[0-9]+[°º] Pavto)"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_PAV_016"
-          ids.nome: "BIM_BR - RQ_PAV_016"
+          ids.nome: "Requisito do Pavimento"
           req.instrução: "Em Fase: F7 - Código: C-04 - Objeto: Pavimento - Nome definido com controle de Regex."
 
 ---
