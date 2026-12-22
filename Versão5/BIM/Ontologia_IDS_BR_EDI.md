@@ -2,13 +2,13 @@
 type: IDS_BR_EDI
 título: Arquivo de consulta do tema IDS_BR_EDI
 autor: Prof. José Luis Menegotto (UFRJ/POLI/DEG)
-data: 22/12/2026 10:27:19
+data: 22/12/2026 11:50:23
 ---
 ```yaml
 
 Ontologia:
   Informação:
-          DataHora: "22/12/2026 10:26:00"
+          DataHora: "22/12/2026 11:48:53"
           Projeto-Cidade: "Rio de Janeiro"
           Projeto-Endereço: "Athos da Silveira Ramos 149"
           Projeto-Prédio: "Centro de Tecnologia"
@@ -4959,7 +4959,7 @@ Ontologia:
         Fatos:
           ids.seção.especificação: "raiz IDS"
           método.revit: "IDS_IDS_Abre"
-          ids.descrição: "Conteiner de Especificação IDS incorporando Requisitos definidos pele Estratégia BIM BR, sincronizado com ontologias. Em Fase de desenvolvimento."
+          ids.descrição: "Conteiner de Especificação IDS incorporando Requisitos definidos pele Estratégia BIM BR, sincronizado com ontologias. Em Fase de Revisão."
           ids.título: "Arquivo IDS BIM BR sincronizado com ontologia. (Em desenvolvimento)."
           ids.autor: "jlmenegotto@poli.ufrj.br"
           ids.versão: "Esp. 1.0"
@@ -4969,7 +4969,8 @@ Ontologia:
         classe: BR.Nacional
         Fatos:
           é.pertencente.a: "BR_Projeto_A"
-          ids.descrição: "Conteiner de especificações do Catálogo Nacional de Requisitos. Em Fase de desenvolvimento."
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Conteiner de especificações do Catálogo Nacional de Requisitos. Em Fase de Revisão."
           ids.id: "BIM_BR - BR_Req_Nacional"
 
     - Indivíduo:
@@ -4977,13 +4978,14 @@ Ontologia:
         classe: BR.Projetual
         Fatos:
           é.pertencente.a: "BR_Req_Nacional"
-          ids.descrição: "Conteiner de especificação Geral com dados do projeto. Em Fase de desenvolvimento."
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Conteiner de especificação Geral com dados do projeto. Em Fase de Revisão."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCPROJECT"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - BR_Req_de_Projeto"
           ids.nome: "Requisitos de Projeto"
-          req.instrução: "Conteiner de especificação Geral com dados do projeto. Em Fase de desenvolvimento."
+          req.instrução: "Conteiner de especificação Geral com dados do projeto. Em Fase de Revisão."
 
     - Indivíduo:
         nome: RQ_PRO_001
@@ -6638,7 +6640,8 @@ Ontologia:
         classe: BR.Terreno
         Fatos:
           é.pertencente.a: "BR_Req_Nacional"
-          ids.descrição: "Conteiner de especificação do Terreno. Em Fase de desenvolvimento."
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Conteiner de especificação do Terreno. Em Fase de Revisão."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSITE"
           ids.id: "BIM_BR - BR_Req_de_Terreno"
@@ -7071,13 +7074,14 @@ Ontologia:
         classe: BR.Geo
         Fatos:
           é.pertencente.a: "BR_Req_Nacional"
-          ids.descrição: "Conteiner de especificação do Georreferenciamento do Terreno. Em Fase de desenvolvimento."
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Conteiner de especificação do Georreferenciamento do Terreno. Em Fase de Revisão."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSITE"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - BR_Req_de_GIS"
           ids.nome: "Requisitos de Georreferenciamento"
-          req.instrução: "Conteiner de especificação do Georreferenciamento do Terreno. Em Fase de desenvolvimento."
+          req.instrução: "Conteiner de especificação do Georreferenciamento do Terreno. Em Fase de Revisão."
 
     - Indivíduo:
         nome: RQ_GIS_001
@@ -7434,7 +7438,8 @@ Ontologia:
         classe: BR.Espacial
         Fatos:
           é.pertencente.a: "BR_Req_Nacional"
-          ids.descrição: "Conteiner de especificação Funcional de Ambientes do projeto. Em Fase de desenvolvimento."
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Conteiner de especificação Funcional de Ambientes do projeto. Em Fase de Revisão."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSPACE"
           ids.id: "BIM_BR - BR_Req_de_Ambiente"
@@ -8056,7 +8061,8 @@ Ontologia:
         classe: BR.Predial
         Fatos:
           é.pertencente.a: "BR_Req_Nacional"
-          ids.descrição: "Conteiner de especificação Gerais do Predio. Em Fase de desenvolvimento."
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Conteiner de especificação Gerais do Predio. Em Fase de Revisão."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCBUILDING"
           ids.id: "BIM_BR - BR_Req_de_Edificação"
@@ -8630,7 +8636,8 @@ Ontologia:
         classe: BR.Predial
         Fatos:
           é.pertencente.a: "BR_Req_Nacional"
-          ids.descrição: "Conteiner de especificação dos Pavimentos do projeto. Em Fase de desenvolvimento."
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Conteiner de especificação dos Pavimentos do projeto. Em Fase de Revisão."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCBUILDINGSTOREY"
           req.cardinalidade: "required"
