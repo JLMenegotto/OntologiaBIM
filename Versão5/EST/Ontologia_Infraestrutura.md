@@ -2,13 +2,13 @@
 type: Infraestrutura
 título: Arquivo de consulta do tema Infraestrutura
 autor: Prof. José Luis Menegotto (UFRJ/POLI/DEG)
-data: 21/12/2026 15:50:20
+data: 22/12/2026 18:11:33
 ---
 ```yaml
 
 Ontologia:
   Informação:
-          DataHora: "21/12/2026 15:35:41"
+          DataHora: "22/12/2026 17:53:40"
           Projeto-Cidade: "Rio de Janeiro"
           Projeto-Endereço: "Athos da Silveira Ramos 149"
           Projeto-Prédio: "Centro de Tecnologia"
