@@ -2,13 +2,13 @@
 type: IDS_BR_EDI
 título: Arquivo de consulta do tema IDS_BR_EDI
 autor: Prof. José Luis Menegotto (UFRJ/POLI/DEG)
-data: 22/12/2026 8:46:52
+data: 22/12/2026 8:50:54
 ---
 ```yaml
 
 Ontologia:
   Informação:
-          DataHora: "22/12/2026 8:45:04"
+          DataHora: "22/12/2026 8:49:53"
           Projeto-Cidade: "Rio de Janeiro"
           Projeto-Endereço: "Athos da Silveira Ramos 149"
           Projeto-Prédio: "Centro de Tecnologia"
@@ -4976,12 +4976,12 @@ Ontologia:
           ids.versão: "Esp. 1.0"
 
     - Indivíduo:
-        nome: BR_ReqNacional
+        nome: BR_Req_Nacional
         classe: BR.Nacional
         Fatos:
           é.pertencente.a: "BR_Projeto_A"
           ids.descrição: "Conteiner de especificações do Catálogo Nacional de Requisitos. Em Fase de desenvolvimento."
-          ids.id: "BIM_BR - BR_ReqNacional"
+          ids.id: "BIM_BR - BR_Req_Nacional"
 
     - Indivíduo:
         nome: BR_Req_de_Projeto
