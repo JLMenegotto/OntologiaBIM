@@ -2,13 +2,13 @@
 type: IDS_BR_EST
 título: Arquivo de consulta do tema IDS_BR_EST
 autor: Prof. José Luis Menegotto (UFRJ/POLI/DEG)
-data: 22/12/2026 16:08:15
+data: 22/12/2026 16:29:56
 ---
 ```yaml
 
 Ontologia:
   Informação:
-          DataHora: "22/12/2026 16:07:18"
+          DataHora: "22/12/2026 16:28:54"
           Projeto-Cidade: "Rio de Janeiro"
           Projeto-Endereço: "Athos da Silveira Ramos 149"
           Projeto-Prédio: "Centro de Tecnologia"
@@ -5610,7 +5610,7 @@ Ontologia:
           ids.id: "BIM_BR - Req_ARM_032"
           ids.nome: "Requisito de Armadura"
           req.instrução: "Em Fase: F0 - Código: E-07 - Objeto: Armadura - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
-          req.material: "[ CA-25 | CA-50 | CA-60 ]"
+          req.material: "[ CA-25 : CA-50 : CA-60 ]"
 
     - Indivíduo:
         nome: Req_ARM_033
@@ -5630,7 +5630,7 @@ Ontologia:
           ids.id: "BIM_BR - Req_ARM_033"
           ids.nome: "Requisito de Armadura"
           req.instrução: "Em Fase: F3 - Código: E-07 - Objeto: Armadura - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
-          req.material: "[ CA-25 | CA-50 | CA-60 ]"
+          req.material: "[ CA-25 : CA-50 : CA-60 ]"
 
     - Indivíduo:
         nome: Req_ARM_034
@@ -5650,7 +5650,7 @@ Ontologia:
           ids.id: "BIM_BR - Req_ARM_034"
           ids.nome: "Requisito de Armadura"
           req.instrução: "Em Fase: F4 - Código: E-07 - Objeto: Armadura - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
-          req.material: "[ CA-25 | CA-50 | CA-60 ]"
+          req.material: "[ CA-25 : CA-50 : CA-60 ]"
 
     - Indivíduo:
         nome: Req_ARM_035
@@ -5670,7 +5670,7 @@ Ontologia:
           ids.id: "BIM_BR - Req_ARM_035"
           ids.nome: "Requisito de Armadura"
           req.instrução: "Em Fase: F5 - Código: E-07 - Objeto: Armadura - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
-          req.material: "[ CA-25 | CA-50 | CA-60 ]"
+          req.material: "[ CA-25 : CA-50 : CA-60 ]"
 
     - Indivíduo:
         nome: Req_ARM_036
@@ -5690,7 +5690,7 @@ Ontologia:
           ids.id: "BIM_BR - Req_ARM_036"
           ids.nome: "Requisito de Armadura"
           req.instrução: "Em Fase: F6 - Código: E-07 - Objeto: Armadura - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
-          req.material: "[ CA-25 | CA-50 | CA-60 ]"
+          req.material: "[ CA-25 : CA-50 : CA-60 ]"
 
     - Indivíduo:
         nome: Req_ARM_037
@@ -5710,7 +5710,7 @@ Ontologia:
           ids.id: "BIM_BR - Req_ARM_037"
           ids.nome: "Requisito de Armadura"
           req.instrução: "Em Fase: F7 - Código: E-07 - Objeto: Armadura - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
-          req.material: "[ CA-25 | CA-50 | CA-60 ]"
+          req.material: "[ CA-25 : CA-50 : CA-60 ]"
 
     - Indivíduo:
         nome: Req_ARM_038
@@ -7773,7 +7773,7 @@ Ontologia:
           ids.id: "BIM_BR - Req_FUN_042"
           ids.nome: "Requisito de Fundação"
           req.instrução: "Em Fase: F3 - Código: E-01 - Objeto: Fundação direta (sapata, bloco, radier) - Requisito: Material - Verificação técnica."
-          req.material: "[ C20 | C25 | C30 | C35 | C40 | C45 | C50 ]"
+          req.material: "[ C20 : C25 : C30 : C35 : C40 : C45 : C50 ]"
 
     - Indivíduo:
         nome: Req_FUN_043
@@ -7792,7 +7792,7 @@ Ontologia:
           ids.id: "BIM_BR - Req_FUN_043"
           ids.nome: "Requisito de Fundação"
           req.instrução: "Em Fase: F4 - Código: E-01 - Objeto: Fundação direta (sapata, bloco, radier) - Requisito: Material - Verificação técnica."
-          req.material: "[ C20 | C25 | C30 | C35 | C40 | C45 | C50 ]"
+          req.material: "[ C20 : C25 : C30 : C35 : C40 : C45 : C50 ]"
 
     - Indivíduo:
         nome: Req_FUN_044
@@ -7811,7 +7811,7 @@ Ontologia:
           ids.id: "BIM_BR - Req_FUN_044"
           ids.nome: "Requisito de Fundação"
           req.instrução: "Em Fase: F5 - Código: E-01 - Objeto: Fundação direta (sapata, bloco, radier) - Requisito: Material - Verificação técnica."
-          req.material: "[ C20 | C25 | C30 | C35 | C40 | C45 | C50 ]"
+          req.material: "[ C20 : C25 : C30 : C35 : C40 : C45 : C50 ]"
 
     - Indivíduo:
         nome: Req_FUN_045
@@ -7830,7 +7830,7 @@ Ontologia:
           ids.id: "BIM_BR - Req_FUN_045"
           ids.nome: "Requisito de Fundação"
           req.instrução: "Em Fase: F6 - Código: E-01 - Objeto: Fundação direta (sapata, bloco, radier) - Requisito: Material - Verificação técnica."
-          req.material: "[ C20 | C25 | C30 | C35 | C40 | C45 | C50 ]"
+          req.material: "[ C20 : C25 : C30 : C35 : C40 : C45 : C50 ]"
 
     - Indivíduo:
         nome: Req_FUN_046
@@ -8867,7 +8867,7 @@ Ontologia:
           ids.id: "BIM_BR - Req_LAJ_042"
           ids.nome: "Requisito de Laje"
           req.instrução: "Em Fase: F3 - Código: E-05 - Objeto: Laje - Requisito: Material - Verificação técnica."
-          req.material: "[ C20 | C25 | C30 | C35 | C40 | C45 | C50 ]"
+          req.material: "[ C20 : C25 : C30 : C35 : C40 : C45 : C50 ]"
 
     - Indivíduo:
         nome: Req_LAJ_043
@@ -8886,7 +8886,7 @@ Ontologia:
           ids.id: "BIM_BR - Req_LAJ_043"
           ids.nome: "Requisito de Laje"
           req.instrução: "Em Fase: F4 - Código: E-05 - Objeto: Laje - Requisito: Material - Verificação técnica."
-          req.material: "[ C20 | C25 | C30 | C35 | C40 | C45 | C50 ]"
+          req.material: "[ C20 : C25 : C30 : C35 : C40 : C45 : C50 ]"
 
     - Indivíduo:
         nome: Req_LAJ_044
@@ -8905,7 +8905,7 @@ Ontologia:
           ids.id: "BIM_BR - Req_LAJ_044"
           ids.nome: "Requisito de Laje"
           req.instrução: "Em Fase: F5 - Código: E-05 - Objeto: Laje - Requisito: Material - Verificação técnica."
-          req.material: "[ C20 | C25 | C30 | C35 | C40 | C45 | C50 ]"
+          req.material: "[ C20 : C25 : C30 : C35 : C40 : C45 : C50 ]"
 
     - Indivíduo:
         nome: Req_LAJ_045
@@ -8924,7 +8924,7 @@ Ontologia:
           ids.id: "BIM_BR - Req_LAJ_045"
           ids.nome: "Requisito de Laje"
           req.instrução: "Em Fase: F6 - Código: E-05 - Objeto: Laje - Requisito: Material - Verificação técnica."
-          req.material: "[ C20 | C25 | C30 | C35 | C40 | C45 | C50 ]"
+          req.material: "[ C20 : C25 : C30 : C35 : C40 : C45 : C50 ]"
 
     - Indivíduo:
         nome: Req_LAJ_046
@@ -10225,7 +10225,7 @@ Ontologia:
           ids.id: "BIM_BR - Req_PAE_042"
           ids.nome: "Requisito de Parede Estrutural"
           req.instrução: "Em Fase: F3 - Código: E-06 - Objeto: Parede estrutural - Requisito: Material - Verificação técnica."
-          req.material: "[ C20 | C25 | C30 | C35 | C40 | C45 | C50 ]"
+          req.material: "[ C20 : C25 : C30 : C35 : C40 : C45 : C50 ]"
 
     - Indivíduo:
         nome: Req_PAE_043
@@ -10244,7 +10244,7 @@ Ontologia:
           ids.id: "BIM_BR - Req_PAE_043"
           ids.nome: "Requisito de Parede Estrutural"
           req.instrução: "Em Fase: F4 - Código: E-06 - Objeto: Parede estrutural - Requisito: Material - Verificação técnica."
-          req.material: "[ C20 | C25 | C30 | C35 | C40 | C45 | C50 ]"
+          req.material: "[ C20 : C25 : C30 : C35 : C40 : C45 : C50 ]"
 
     - Indivíduo:
         nome: Req_PAE_044
@@ -10263,7 +10263,7 @@ Ontologia:
           ids.id: "BIM_BR - Req_PAE_044"
           ids.nome: "Requisito de Parede Estrutural"
           req.instrução: "Em Fase: F5 - Código: E-06 - Objeto: Parede estrutural - Requisito: Material - Verificação técnica."
-          req.material: "[ C20 | C25 | C30 | C35 | C40 | C45 | C50 ]"
+          req.material: "[ C20 : C25 : C30 : C35 : C40 : C45 : C50 ]"
 
     - Indivíduo:
         nome: Req_PAE_045
@@ -10282,7 +10282,7 @@ Ontologia:
           ids.id: "BIM_BR - Req_PAE_045"
           ids.nome: "Requisito de Parede Estrutural"
           req.instrução: "Em Fase: F6 - Código: E-06 - Objeto: Parede estrutural - Requisito: Material - Verificação técnica."
-          req.material: "[ C20 | C25 | C30 | C35 | C40 | C45 | C50 ]"
+          req.material: "[ C20 : C25 : C30 : C35 : C40 : C45 : C50 ]"
 
     - Indivíduo:
         nome: Req_PAE_046
@@ -11327,7 +11327,7 @@ Ontologia:
           ids.id: "BIM_BR - Req_PIL_042"
           ids.nome: "Requisito de Pilar"
           req.instrução: "Em Fase: F3 - Código: E-03 - Objeto: Pilar - Requisito: Material - Verificação técnica."
-          req.material: "[ C20 | C25 | C30 | C35 | C40 | C45 | C50 ]"
+          req.material: "[ C20 : C25 : C30 : C35 : C40 : C45 : C50 ]"
 
     - Indivíduo:
         nome: Req_PIL_043
@@ -11346,7 +11346,7 @@ Ontologia:
           ids.id: "BIM_BR - Req_PIL_043"
           ids.nome: "Requisito de Pilar"
           req.instrução: "Em Fase: F4 - Código: E-03 - Objeto: Pilar - Requisito: Material - Verificação técnica."
-          req.material: "[ C20 | C25 | C30 | C35 | C40 | C45 | C50 ]"
+          req.material: "[ C20 : C25 : C30 : C35 : C40 : C45 : C50 ]"
 
     - Indivíduo:
         nome: Req_PIL_044
@@ -11365,7 +11365,7 @@ Ontologia:
           ids.id: "BIM_BR - Req_PIL_044"
           ids.nome: "Requisito de Pilar"
           req.instrução: "Em Fase: F5 - Código: E-03 - Objeto: Pilar - Requisito: Material - Verificação técnica."
-          req.material: "[ C20 | C25 | C30 | C35 | C40 | C45 | C50 ]"
+          req.material: "[ C20 : C25 : C30 : C35 : C40 : C45 : C50 ]"
 
     - Indivíduo:
         nome: Req_PIL_045
@@ -11384,7 +11384,7 @@ Ontologia:
           ids.id: "BIM_BR - Req_PIL_045"
           ids.nome: "Requisito de Pilar"
           req.instrução: "Em Fase: F6 - Código: E-03 - Objeto: Pilar - Requisito: Material - Verificação técnica."
-          req.material: "[ C20 | C25 | C30 | C35 | C40 | C45 | C50 ]"
+          req.material: "[ C20 : C25 : C30 : C35 : C40 : C45 : C50 ]"
 
     - Indivíduo:
         nome: Req_PIL_046
@@ -12693,7 +12693,7 @@ Ontologia:
           ids.id: "BIM_BR - Req_VIG_042"
           ids.nome: "Requisito de Viga"
           req.instrução: "Em Fase: F3 - Código: E-04 - Objeto: Viga - Requisito: Material - Verificação técnica."
-          req.material: "[ C20 | C25 | C30 | C35 | C40 | C45 | C50 ]"
+          req.material: "[ C20 : C25 : C30 : C35 : C40 : C45 : C50 ]"
 
     - Indivíduo:
         nome: Req_VIG_043
@@ -12712,7 +12712,7 @@ Ontologia:
           ids.id: "BIM_BR - Req_VIG_043"
           ids.nome: "Requisito de Viga"
           req.instrução: "Em Fase: F4 - Código: E-04 - Objeto: Viga - Requisito: Material - Verificação técnica."
-          req.material: "[ C20 | C25 | C30 | C35 | C40 | C45 | C50 ]"
+          req.material: "[ C20 : C25 : C30 : C35 : C40 : C45 : C50 ]"
 
     - Indivíduo:
         nome: Req_VIG_044
@@ -12731,7 +12731,7 @@ Ontologia:
           ids.id: "BIM_BR - Req_VIG_044"
           ids.nome: "Requisito de Viga"
           req.instrução: "Em Fase: F5 - Código: E-04 - Objeto: Viga - Requisito: Material - Verificação técnica."
-          req.material: "[ C20 | C25 | C30 | C35 | C40 | C45 | C50 ]"
+          req.material: "[ C20 : C25 : C30 : C35 : C40 : C45 : C50 ]"
 
     - Indivíduo:
         nome: Req_VIG_045
@@ -12750,7 +12750,7 @@ Ontologia:
           ids.id: "BIM_BR - Req_VIG_045"
           ids.nome: "Requisito de Viga"
           req.instrução: "Em Fase: F6 - Código: E-04 - Objeto: Viga - Requisito: Material - Verificação técnica."
-          req.material: "[ C20 | C25 | C30 | C35 | C40 | C45 | C50 ]"
+          req.material: "[ C20 : C25 : C30 : C35 : C40 : C45 : C50 ]"
 
     - Indivíduo:
         nome: Req_VIG_046
