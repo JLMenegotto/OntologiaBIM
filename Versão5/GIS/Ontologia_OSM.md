@@ -2,13 +2,13 @@
 type: OSM
 título: Arquivo de consulta do tema OSM
 autor: Prof. José Luis Menegotto (UFRJ/POLI/DEG)
-data: 21/12/2026 15:47:53
+data: 22/12/2026 18:10:03
 ---
 ```yaml
 
 Ontologia:
   Informação:
-          DataHora: "21/12/2026 15:35:55"
+          DataHora: "22/12/2026 17:53:55"
           Projeto-Cidade: "Rio de Janeiro"
           Projeto-Endereço: "Athos da Silveira Ramos 149"
           Projeto-Prédio: "Centro de Tecnologia"
