@@ -2,13 +2,13 @@
 type: Ifc_4x3
 título: Arquivo de consulta do tema Ifc_4x3
 autor: Prof. José Luis Menegotto (UFRJ/POLI/DEG)
-data: 21/12/2026 15:49:37
+data: 22/12/2026 11:54:46
 ---
 ```yaml
 
 Ontologia:
   Informação:
-          DataHora: "21/12/2026 15:33:13"
+          DataHora: "22/12/2026 11:53:24"
           Projeto-Cidade: "Rio de Janeiro"
           Projeto-Endereço: "Athos da Silveira Ramos 149"
           Projeto-Prédio: "Centro de Tecnologia"
