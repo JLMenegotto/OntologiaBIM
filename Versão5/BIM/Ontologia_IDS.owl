@@ -14,7 +14,7 @@ Ontology:  <https://github.com/JLMenegotto/RepoOnto#Geral>
 	Annotations: bim:Info "RaizProp: BIMProp"@pt
 	Annotations: bim:Info "RaizData: BIMData"@pt
 	Annotations: bim:Info "URI: https://github.com/JLMenegotto/RepoOnto#"@pt
-	Annotations: bim:Info "DataHora: 21/12/2026 15:32:59"@pt
+	Annotations: bim:Info "DataHora: 22/12/2026 17:40:51"@pt
 	Annotations: bim:Projeto "Projeto-Cidade: Rio de Janeiro"@pt
 	Annotations: bim:Projeto "Projeto-Endereço: Athos da Silveira Ramos 149"@pt
 	Annotations: bim:Projeto "Projeto-Prédio: Centro de Tecnologia"@pt
@@ -49,7 +49,7 @@ Ontology:  <https://github.com/JLMenegotto/RepoOnto#Geral>
 	Annotations: bim:Fonte "Fonte-ObrasGov: https://www.gov.br/obrasgov/pt-br/assuntos/bim-obras-publicas/anexo-nacional-bim"@pt
 	Annotations: bim:Ontologia "Ontologia-Tema: IDS"@pt
 	Annotations: bim:Ontologia "Ontologia-Autor: Prof. José Luis Menegotto - DEG/POLI/UFRJ"@pt
-	Annotations: bim:Ontologia "Ontologia-DataHora: 21/12/2026 15:32:59"@pt
+	Annotations: bim:Ontologia "Ontologia-DataHora: 22/12/2026 17:40:51"@pt
 	Annotations: bim:Ontologia "Ontologia-Advertência: Ontologia orientativa para a definição de um arquivo de especificação IDS."@pt
 	Annotations: bim:Ontologia "Ontologia-Aviso: Ontología de directrices para definir un archivo de especificación IDS."@es
 	Annotations: bim:Ontologia "Ontologia-Alert: Guideline ontology for defining an IDS specification file."@en
@@ -4591,20 +4591,22 @@ Individual: bim:Req_Amb_01
 	Facts: bim:ids.descrição "Área mínima de quartos."
 	Facts: bim:ids.versão "IFC4"
 	Facts: bim:ids.entidade.classe "IFCSPACE"
+	Facts: bim:ids.parte.de "IFCBUILDINGSTOREY"
+	Facts: bim:ids.relativo.de "IFCRELCONTAINEDINSPATIALSTRUCTURE"
 	Facts: bim:ids.cardinalidade.min 1
 	Facts: bim:ids.cardinalidade.max "unbounded"
 	Facts: bim:req.atributo.nome "Name"
-	Facts: bim:req.atributo.valor "Quarto.*"
+	Facts: bim:req.atributo.valor "Regex Quarto.*"
 	Facts: bim:req.cardinalidade "required"
 	Facts: bim:ids.classificação.sistema "NBR-15965-4A"
 	Facts: bim:ids.classificação.código "4A.19.01.01"
 	Facts: bim:ids.id "Req_Amb_01"
-	Facts: bim:ids.nome "Req_Amb_01"
+	Facts: bim:ids.nome "Ambiente"
 	Facts: bim:req.instrução "Área mínima de quartos."
 	Facts: bim:req.pset "Pset_SpaceCommon"
 	Facts: bim:req.propriedade.nome "NetFloorArea"
 	Facts: bim:req.dado.tipo "IFCAREAMEASURE"
-	Facts: bim:req.propriedade.valor ">10"
+	Facts: bim:req.propriedade.valor "maior a 10"
 
 Individual: bim:Req_Amb_02
 	Types: bim:Requer.Ambiente
@@ -4614,15 +4616,17 @@ Individual: bim:Req_Amb_02
 	Facts: bim:ids.descrição "Área mínima de salas."
 	Facts: bim:ids.versão "IFC4"
 	Facts: bim:ids.entidade.classe "IFCSPACE"
+	Facts: bim:ids.parte.de "IFCBUILDINGSTOREY"
+	Facts: bim:ids.relativo.de "IFCRELCONTAINEDINSPATIALSTRUCTURE"
 	Facts: bim:ids.cardinalidade.min 1
 	Facts: bim:ids.cardinalidade.max "unbounded"
 	Facts: bim:req.atributo.nome "Name"
-	Facts: bim:req.atributo.valor "Sala.*"
+	Facts: bim:req.atributo.valor "Regex Sala.*"
 	Facts: bim:req.cardinalidade "required"
 	Facts: bim:ids.classificação.sistema "NBR-15965-4A"
 	Facts: bim:ids.classificação.código "4A.19.01.07"
 	Facts: bim:ids.id "Req_Amb_02"
-	Facts: bim:ids.nome "Req_Amb_02"
+	Facts: bim:ids.nome "Ambiente"
 	Facts: bim:req.instrução "Área mínima de salas."
 	Facts: bim:req.pset "Pset_SpaceCommon"
 	Facts: bim:req.propriedade.nome "NetFloorArea"
@@ -4637,6 +4641,8 @@ Individual: bim:Req_Amb_03
 	Facts: bim:ids.descrição "Área mínima de banheiros."
 	Facts: bim:ids.versão "IFC4"
 	Facts: bim:ids.entidade.classe "IFCSPACE"
+	Facts: bim:ids.parte.de "IFCBUILDINGSTOREY"
+	Facts: bim:ids.relativo.de "IFCRELCONTAINEDINSPATIALSTRUCTURE"
 	Facts: bim:ids.cardinalidade.min 1
 	Facts: bim:ids.cardinalidade.max "unbounded"
 	Facts: bim:req.atributo.nome "Name"
@@ -4645,12 +4651,12 @@ Individual: bim:Req_Amb_03
 	Facts: bim:ids.classificação.sistema "NBR-15965-4A"
 	Facts: bim:ids.classificação.código "4A.19.04.07"
 	Facts: bim:ids.id "Req_Amb_03"
-	Facts: bim:ids.nome "Req_Amb_03"
+	Facts: bim:ids.nome "Ambiente"
 	Facts: bim:req.instrução "Área mínima de banheiros."
 	Facts: bim:req.pset "Pset_SpaceCommon"
 	Facts: bim:req.propriedade.nome "NetFloorArea"
 	Facts: bim:req.dado.tipo "IFCAREAMEASURE"
-	Facts: bim:req.propriedade.valor ">3"
+	Facts: bim:req.propriedade.valor "maior a 3"
 
 Individual: bim:Req_Amb_04
 	Types: bim:Requer.Ambiente
@@ -4660,6 +4666,8 @@ Individual: bim:Req_Amb_04
 	Facts: bim:ids.descrição "Área mínima de cozinhas."
 	Facts: bim:ids.versão "IFC4"
 	Facts: bim:ids.entidade.classe "IFCSPACE"
+	Facts: bim:ids.parte.de "IFCBUILDINGSTOREY"
+	Facts: bim:ids.relativo.de "IFCRELCONTAINEDINSPATIALSTRUCTURE"
 	Facts: bim:ids.cardinalidade.min 1
 	Facts: bim:ids.cardinalidade.max "unbounded"
 	Facts: bim:req.atributo.nome "Name"
@@ -4668,7 +4676,7 @@ Individual: bim:Req_Amb_04
 	Facts: bim:ids.classificação.sistema "NBR-15965-4A"
 	Facts: bim:ids.classificação.código "4A.19.01.25"
 	Facts: bim:ids.id "Req_Amb_04"
-	Facts: bim:ids.nome "Req_Amb_04"
+	Facts: bim:ids.nome "Ambiente"
 	Facts: bim:req.instrução "Área mínima de cozinhas."
 	Facts: bim:req.pset "Pset_SpaceCommon"
 	Facts: bim:req.propriedade.nome "NetFloorArea"
@@ -4697,7 +4705,7 @@ Individual: bim:Req_Mat_01
 	Facts: bim:ids.classificação.sistema "NBR-15965-OM"
 	Facts: bim:ids.classificação.código "0M.20.10.11.01.01"
 	Facts: bim:ids.id "Req_Mat_01"
-	Facts: bim:ids.nome "Req_Mat_01"
+	Facts: bim:ids.nome "Material"
 	Facts: bim:req.instrução "Material usado no projeto."
 	Facts: bim:req.pset "Pset_MaterialCommon"
 
@@ -4717,7 +4725,7 @@ Individual: bim:Req_Mat_02
 	Facts: bim:ids.classificação.sistema "NBR-15965-OM"
 	Facts: bim:ids.classificação.código "0M.20.10.03.09"
 	Facts: bim:ids.id "Req_Mat_02"
-	Facts: bim:ids.nome "Req_Mat_02"
+	Facts: bim:ids.nome "Material"
 	Facts: bim:req.instrução "Material usado no projeto."
 	Facts: bim:req.pset "Pset_MaterialCommon"
 
@@ -4737,7 +4745,7 @@ Individual: bim:Req_Mat_03
 	Facts: bim:ids.classificação.sistema "NBR-15965-OM"
 	Facts: bim:ids.classificação.código "0M.20.10.05.03.01.01"
 	Facts: bim:ids.id "Req_Mat_03"
-	Facts: bim:ids.nome "Req_Mat_03"
+	Facts: bim:ids.nome "Material"
 	Facts: bim:req.instrução "Material usado no projeto."
 	Facts: bim:req.pset "Pset_MaterialCommon"
 
@@ -4757,7 +4765,7 @@ Individual: bim:Req_Mat_04
 	Facts: bim:ids.classificação.sistema "NBR-15965-OM"
 	Facts: bim:ids.classificação.código "0M.20.30.03.01"
 	Facts: bim:ids.id "Req_Mat_04"
-	Facts: bim:ids.nome "Req_Mat_04"
+	Facts: bim:ids.nome "Material"
 	Facts: bim:req.instrução "Material usado no projeto."
 	Facts: bim:req.pset "Pset_MaterialCommon"
 
@@ -4775,6 +4783,8 @@ Individual: bim:Req_Par_01
 	Facts: bim:ids.descrição "Alvenarias usadas no projeto."
 	Facts: bim:ids.versão "IFC4"
 	Facts: bim:ids.entidade.classe "IFCWALL"
+	Facts: bim:ids.parte.de "IFCBUILDINGSTOREY"
+	Facts: bim:ids.relativo.de "IFCRELCONTAINEDINSPATIALSTRUCTURE"
 	Facts: bim:ids.cardinalidade.min 1
 	Facts: bim:ids.cardinalidade.max "unbounded"
 	Facts: bim:req.atributo.nome "Name"
@@ -4783,7 +4793,7 @@ Individual: bim:Req_Par_01
 	Facts: bim:ids.classificação.sistema "NBR-15965-3E"
 	Facts: bim:ids.classificação.código "3E.14.02"
 	Facts: bim:ids.id "Req_Par_01"
-	Facts: bim:ids.nome "Req_Par_01"
+	Facts: bim:ids.nome "Paredes"
 	Facts: bim:req.instrução "Alvenarias usadas no projeto."
 	Facts: bim:req.pset "Pset_WallCommon"
 	Facts: bim:req.propriedade.nome "Reference"
@@ -4798,6 +4808,8 @@ Individual: bim:Req_Par_02
 	Facts: bim:ids.descrição "Alvenarias usadas no projeto."
 	Facts: bim:ids.versão "IFC4"
 	Facts: bim:ids.entidade.classe "IFCWALL"
+	Facts: bim:ids.parte.de "IFCBUILDINGSTOREY"
+	Facts: bim:ids.relativo.de "IFCRELCONTAINEDINSPATIALSTRUCTURE"
 	Facts: bim:ids.cardinalidade.min 1
 	Facts: bim:ids.cardinalidade.max "unbounded"
 	Facts: bim:req.atributo.nome "Name"
@@ -4806,7 +4818,7 @@ Individual: bim:Req_Par_02
 	Facts: bim:ids.classificação.sistema "NBR-15965-3E"
 	Facts: bim:ids.classificação.código "3E.14.02"
 	Facts: bim:ids.id "Req_Par_02"
-	Facts: bim:ids.nome "Req_Par_02"
+	Facts: bim:ids.nome "Paredes"
 	Facts: bim:req.instrução "Alvenarias usadas no projeto."
 	Facts: bim:req.pset "Pset_WallCommon"
 	Facts: bim:req.propriedade.nome "Reference"
@@ -4821,6 +4833,8 @@ Individual: bim:Req_Par_03
 	Facts: bim:ids.descrição "Alvenarias usadas no projeto."
 	Facts: bim:ids.versão "IFC4"
 	Facts: bim:ids.entidade.classe "IFCWALL"
+	Facts: bim:ids.parte.de "IFCBUILDINGSTOREY"
+	Facts: bim:ids.relativo.de "IFCRELCONTAINEDINSPATIALSTRUCTURE"
 	Facts: bim:ids.cardinalidade.min 1
 	Facts: bim:ids.cardinalidade.max "unbounded"
 	Facts: bim:req.atributo.nome "Name"
@@ -4829,7 +4843,7 @@ Individual: bim:Req_Par_03
 	Facts: bim:ids.classificação.sistema "NBR-15965-3E"
 	Facts: bim:ids.classificação.código "3E.14.02"
 	Facts: bim:ids.id "Req_Par_03"
-	Facts: bim:ids.nome "Req_Par_03"
+	Facts: bim:ids.nome "Paredes"
 	Facts: bim:req.instrução "Alvenarias usadas no projeto."
 	Facts: bim:req.pset "Pset_WallCommon"
 	Facts: bim:req.propriedade.nome "Reference"
@@ -4844,6 +4858,8 @@ Individual: bim:Req_Par_04
 	Facts: bim:ids.descrição "Alvenarias usadas no projeto."
 	Facts: bim:ids.versão "IFC4"
 	Facts: bim:ids.entidade.classe "IFCWALL"
+	Facts: bim:ids.parte.de "IFCBUILDINGSTOREY"
+	Facts: bim:ids.relativo.de "IFCRELCONTAINEDINSPATIALSTRUCTURE"
 	Facts: bim:ids.cardinalidade.min 1
 	Facts: bim:ids.cardinalidade.max "unbounded"
 	Facts: bim:req.atributo.nome "Name"
@@ -4852,7 +4868,7 @@ Individual: bim:Req_Par_04
 	Facts: bim:ids.classificação.sistema "NBR-15965-3E"
 	Facts: bim:ids.classificação.código "3E.14.02"
 	Facts: bim:ids.id "Req_Par_04"
-	Facts: bim:ids.nome "Req_Par_04"
+	Facts: bim:ids.nome "Paredes"
 	Facts: bim:req.instrução "Alvenarias usadas no projeto."
 	Facts: bim:req.pset "Pset_WallCommon"
 	Facts: bim:req.propriedade.nome "Reference"
@@ -4873,6 +4889,8 @@ Individual: bim:Req_Inc_01
 	Facts: bim:ids.descrição "Indice de TTRF resistência ao Fogo."
 	Facts: bim:ids.versão "IFC4"
 	Facts: bim:ids.entidade.classe "IFCWALL"
+	Facts: bim:ids.parte.de "IFCBUILDINGSTOREY"
+	Facts: bim:ids.relativo.de "IFCRELCONTAINEDINSPATIALSTRUCTURE"
 	Facts: bim:ids.cardinalidade.min 1
 	Facts: bim:ids.cardinalidade.max "unbounded"
 	Facts: bim:req.atributo.nome "Name"
@@ -4902,13 +4920,15 @@ Individual: bim:Req_Por_01
 	Facts: bim:ids.descrição "Porta usada no projeto."
 	Facts: bim:ids.versão "IFC4"
 	Facts: bim:ids.entidade.classe "IFCDOOR"
+	Facts: bim:ids.parte.de "IFCBUILDINGSTOREY"
+	Facts: bim:ids.relativo.de "IFCRELCONTAINEDINSPATIALSTRUCTURE"
 	Facts: bim:ids.cardinalidade.min 1
 	Facts: bim:ids.cardinalidade.max "unbounded"
 	Facts: bim:req.cardinalidade "required"
 	Facts: bim:ids.classificação.sistema "NBR-15965-3E"
 	Facts: bim:ids.classificação.código "3E.20.02.02"
 	Facts: bim:ids.id "Req_Por_01"
-	Facts: bim:ids.nome "Req_Por_01"
+	Facts: bim:ids.nome "Porta de 60"
 	Facts: bim:req.instrução "Porta usada no projeto."
 	Facts: bim:req.material "Alumínio"
 	Facts: bim:req.pset "Pset_DoorCommon"
@@ -4924,13 +4944,15 @@ Individual: bim:Req_Por_02
 	Facts: bim:ids.descrição "Porta usada no projeto."
 	Facts: bim:ids.versão "IFC4"
 	Facts: bim:ids.entidade.classe "IFCDOOR"
+	Facts: bim:ids.parte.de "IFCBUILDINGSTOREY"
+	Facts: bim:ids.relativo.de "IFCRELCONTAINEDINSPATIALSTRUCTURE"
 	Facts: bim:ids.cardinalidade.min 1
 	Facts: bim:ids.cardinalidade.max "unbounded"
 	Facts: bim:req.cardinalidade "required"
 	Facts: bim:ids.classificação.sistema "NBR-15965-3E"
 	Facts: bim:ids.classificação.código "3E.20.02.02"
 	Facts: bim:ids.id "Req_Por_02"
-	Facts: bim:ids.nome "Req_Por_02"
+	Facts: bim:ids.nome "Porta de 70"
 	Facts: bim:req.instrução "Porta usada no projeto."
 	Facts: bim:req.material "Alumínio"
 	Facts: bim:req.pset "Pset_DoorCommon"
@@ -4946,13 +4968,15 @@ Individual: bim:Req_Por_03
 	Facts: bim:ids.descrição "Porta usada no projeto."
 	Facts: bim:ids.versão "IFC4"
 	Facts: bim:ids.entidade.classe "IFCDOOR"
+	Facts: bim:ids.parte.de "IFCBUILDINGSTOREY"
+	Facts: bim:ids.relativo.de "IFCRELCONTAINEDINSPATIALSTRUCTURE"
 	Facts: bim:ids.cardinalidade.min 1
 	Facts: bim:ids.cardinalidade.max "unbounded"
 	Facts: bim:req.cardinalidade "required"
 	Facts: bim:ids.classificação.sistema "NBR-15965-3E"
 	Facts: bim:ids.classificação.código "3E.20.02.02"
 	Facts: bim:ids.id "Req_Por_03"
-	Facts: bim:ids.nome "Req_Por_03"
+	Facts: bim:ids.nome "Porta de 80"
 	Facts: bim:req.instrução "Porta usada no projeto."
 	Facts: bim:req.material "Alumínio"
 	Facts: bim:req.pset "Pset_DoorCommon"
@@ -4968,13 +4992,15 @@ Individual: bim:Req_Por_04
 	Facts: bim:ids.descrição "Porta usada no projeto."
 	Facts: bim:ids.versão "IFC4"
 	Facts: bim:ids.entidade.classe "IFCDOOR"
+	Facts: bim:ids.parte.de "IFCBUILDINGSTOREY"
+	Facts: bim:ids.relativo.de "IFCRELCONTAINEDINSPATIALSTRUCTURE"
 	Facts: bim:ids.cardinalidade.min 1
 	Facts: bim:ids.cardinalidade.max "unbounded"
 	Facts: bim:req.cardinalidade "required"
 	Facts: bim:ids.classificação.sistema "NBR-15965-3E"
 	Facts: bim:ids.classificação.código "3E.20.02.02"
 	Facts: bim:ids.id "Req_Por_04"
-	Facts: bim:ids.nome "Req_Por_04"
+	Facts: bim:ids.nome "Porta de 90"
 	Facts: bim:req.instrução "Porta usada no projeto."
 	Facts: bim:req.material "Alumínio"
 	Facts: bim:req.pset "Pset_DoorCommon"
@@ -4990,13 +5016,15 @@ Individual: bim:Req_Por_05
 	Facts: bim:ids.descrição "Porta usada no projeto."
 	Facts: bim:ids.versão "IFC4"
 	Facts: bim:ids.entidade.classe "IFCDOOR"
+	Facts: bim:ids.parte.de "IFCBUILDINGSTOREY"
+	Facts: bim:ids.relativo.de "IFCRELCONTAINEDINSPATIALSTRUCTURE"
 	Facts: bim:ids.cardinalidade.min 1
 	Facts: bim:ids.cardinalidade.max "unbounded"
 	Facts: bim:req.cardinalidade "required"
 	Facts: bim:ids.classificação.sistema "NBR-15965-3E"
 	Facts: bim:ids.classificação.código "3E.20.02.02"
 	Facts: bim:ids.id "Req_Por_05"
-	Facts: bim:ids.nome "Req_Por_05"
+	Facts: bim:ids.nome "Porta dupla 1.20"
 	Facts: bim:req.instrução "Porta usada no projeto."
 	Facts: bim:req.material "Alumínio"
 	Facts: bim:req.pset "Pset_DoorCommon"
@@ -5012,13 +5040,15 @@ Individual: bim:Req_Por_06
 	Facts: bim:ids.descrição "Porta usada no projeto."
 	Facts: bim:ids.versão "IFC4"
 	Facts: bim:ids.entidade.classe "IFCDOOR"
+	Facts: bim:ids.parte.de "IFCBUILDINGSTOREY"
+	Facts: bim:ids.relativo.de "IFCRELCONTAINEDINSPATIALSTRUCTURE"
 	Facts: bim:ids.cardinalidade.min 1
 	Facts: bim:ids.cardinalidade.max "unbounded"
 	Facts: bim:req.cardinalidade "required"
 	Facts: bim:ids.classificação.sistema "NBR-15965-3E"
 	Facts: bim:ids.classificação.código "3E.20.02.02"
 	Facts: bim:ids.id "Req_Por_06"
-	Facts: bim:ids.nome "Req_Por_06"
+	Facts: bim:ids.nome "Porta de 80 acústica"
 	Facts: bim:req.instrução "Porta usada no projeto."
 	Facts: bim:req.material "Alumínio"
 	Facts: bim:req.pset "Pset_DoorCommon"
@@ -5034,13 +5064,15 @@ Individual: bim:Req_Por_07
 	Facts: bim:ids.descrição "Porta usada no projeto."
 	Facts: bim:ids.versão "IFC4"
 	Facts: bim:ids.entidade.classe "IFCDOOR"
+	Facts: bim:ids.parte.de "IFCBUILDINGSTOREY"
+	Facts: bim:ids.relativo.de "IFCRELCONTAINEDINSPATIALSTRUCTURE"
 	Facts: bim:ids.cardinalidade.min 1
 	Facts: bim:ids.cardinalidade.max "unbounded"
 	Facts: bim:req.cardinalidade "required"
 	Facts: bim:ids.classificação.sistema "NBR-15965-3E"
 	Facts: bim:ids.classificação.código "3E.20.02.02"
 	Facts: bim:ids.id "Req_Por_07"
-	Facts: bim:ids.nome "Req_Por_07"
+	Facts: bim:ids.nome "Porta de 90 com visor"
 	Facts: bim:req.instrução "Porta usada no projeto."
 	Facts: bim:req.material "Alumínio"
 	Facts: bim:req.pset "Pset_DoorCommon"
@@ -5062,13 +5094,15 @@ Individual: bim:Req_Jan_01
 	Facts: bim:ids.descrição "Janela usada no projeto."
 	Facts: bim:ids.versão "IFC4"
 	Facts: bim:ids.entidade.classe "IFCWINDOW"
+	Facts: bim:ids.parte.de "IFCBUILDINGSTOREY"
+	Facts: bim:ids.relativo.de "IFCRELCONTAINEDINSPATIALSTRUCTURE"
 	Facts: bim:ids.cardinalidade.min 1
 	Facts: bim:ids.cardinalidade.max "unbounded"
 	Facts: bim:req.cardinalidade "required"
 	Facts: bim:ids.classificação.sistema "NBR-15965-3E"
 	Facts: bim:ids.classificação.código "3E.20.04.02"
 	Facts: bim:ids.id "Req_Jan_01"
-	Facts: bim:ids.nome "Req_Jan_01"
+	Facts: bim:ids.nome "Janela"
 	Facts: bim:req.instrução "Janela usada no projeto."
 	Facts: bim:req.material "Alumínio"
 	Facts: bim:req.pset "Pset_WindowCommon"
@@ -5095,12 +5129,12 @@ Individual: bim:Req_Predial_01
 	Facts: bim:ids.cardinalidade.min 1
 	Facts: bim:ids.cardinalidade.max "unbounded"
 	Facts: bim:ids.atributo.nome "Name"
-	Facts: bim:ids.atributo.valor "Andar 5*"
+	Facts: bim:ids.atributo.valor "Regex Andar 5.*"
 	Facts: bim:req.cardinalidade "required"
 	Facts: bim:ids.classificação.sistema "NBR-15965-3E"
 	Facts: bim:ids.classificação.código "3E.14.02"
 	Facts: bim:ids.id "Req_Predial_01"
-	Facts: bim:ids.nome "Req_Predial_01"
+	Facts: bim:ids.nome "Alvenaria Estrutural"
 	Facts: bim:req.instrução "Alvenarias estruturais usadas no 5° Andar do prédio."
 	Facts: bim:req.pset "Pset_WallCommon"
 	Facts: bim:req.propriedade.nome "LoadBearing"
@@ -5125,7 +5159,7 @@ Individual: bim:Req_Mat_Proibido_01
 	Facts: bim:req.atributo.valor "[ Amianto : amianto: Asbesto : asbesto ]"
 	Facts: bim:req.cardinalidade "prohibited"
 	Facts: bim:ids.id "Req_Mat_Proibido_01"
-	Facts: bim:ids.nome "Req_Mat_Proibido_01"
+	Facts: bim:ids.nome "Material Proibido"
 	Facts: bim:req.instrução "Material proibido."
 	Facts: bim:req.pset "Pset_MaterialCommon"
 
@@ -60971,5 +61005,5 @@ DataProperty: bim:zona.pública
 
 #################################################################
 ##  Fim da Ontologia IDS
-##  Criada em 21/12/2026 15:33:04
+##  Criada em 22/12/2026 17:40:55
 #################################################################
