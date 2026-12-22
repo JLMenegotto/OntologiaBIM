@@ -7,16 +7,21 @@
 		<version>Esp. 1.0</version>
 		<description>Especificação IDS do projeto CT da UFRJ</description>
 		<author>jlmenegotto@poli.ufrj.br</author>
-		<date>2026-12-21</date>
+		<date>2026-12-22</date>
 	</info>
 	<specifications> 
 
 		<!-- Área mínima de quartos. -->
-		<specification name="Req_Amb_01" ifcVersion="IFC4" identifier="Req_Amb_01" description="Área mínima de quartos.">
+		<specification name="Ambiente" ifcVersion="IFC4" identifier="Req_Amb_01" description="Área mínima de quartos.">
 			<applicability minOccurs= "1" maxOccurs= "unbounded">
 				<entity>
 					<name><simpleValue>IFCSPACE</simpleValue></name>
 				</entity>
+				<partOf  relation="IFCRELCONTAINEDINSPATIALSTRUCTURE" >
+					<entity>
+					<name><simpleValue>IFCBUILDINGSTOREY</simpleValue></name>
+					</entity>
+				</partOf>
 				<classification>
 					<system><simpleValue>NBR-15965-4A</simpleValue></system>
 					<value><simpleValue>4A.19.01.01</simpleValue></value>
@@ -25,7 +30,9 @@
 			<requirements>
 				<attribute  cardinality="required">
 					<name><simpleValue>Name</simpleValue></name>
-					<value><simpleValue>Quarto.*</simpleValue></value>
+					<value><xs:restriction base="xs:string">
+						<xs:pattern value="Quarto.*"/>
+					</xs:restriction></value>
 				</attribute>
 				<property  dataType="IFCAREAMEASURE"  cardinality="required">
 					<propertySet><simpleValue>Pset_SpaceCommon</simpleValue></propertySet>
@@ -40,11 +47,16 @@
 		</specification>
 
 		<!-- Área mínima de salas. -->
-		<specification name="Req_Amb_02" ifcVersion="IFC4" identifier="Req_Amb_02" description="Área mínima de salas.">
+		<specification name="Ambiente" ifcVersion="IFC4" identifier="Req_Amb_02" description="Área mínima de salas.">
 			<applicability minOccurs= "1" maxOccurs= "unbounded">
 				<entity>
 					<name><simpleValue>IFCSPACE</simpleValue></name>
 				</entity>
+				<partOf  relation="IFCRELCONTAINEDINSPATIALSTRUCTURE" >
+					<entity>
+					<name><simpleValue>IFCBUILDINGSTOREY</simpleValue></name>
+					</entity>
+				</partOf>
 				<classification>
 					<system><simpleValue>NBR-15965-4A</simpleValue></system>
 					<value><simpleValue>4A.19.01.07</simpleValue></value>
@@ -53,7 +65,9 @@
 			<requirements>
 				<attribute  cardinality="required">
 					<name><simpleValue>Name</simpleValue></name>
-					<value><simpleValue>Sala.*</simpleValue></value>
+					<value><xs:restriction base="xs:string">
+						<xs:pattern value="Sala.*"/>
+					</xs:restriction></value>
 				</attribute>
 				<property  dataType="IFCAREAMEASURE"  cardinality="required">
 					<propertySet><simpleValue>Pset_SpaceCommon</simpleValue></propertySet>
@@ -64,11 +78,16 @@
 		</specification>
 
 		<!-- Área mínima de banheiros. -->
-		<specification name="Req_Amb_03" ifcVersion="IFC4" identifier="Req_Amb_03" description="Área mínima de banheiros.">
+		<specification name="Ambiente" ifcVersion="IFC4" identifier="Req_Amb_03" description="Área mínima de banheiros.">
 			<applicability minOccurs= "1" maxOccurs= "unbounded">
 				<entity>
 					<name><simpleValue>IFCSPACE</simpleValue></name>
 				</entity>
+				<partOf  relation="IFCRELCONTAINEDINSPATIALSTRUCTURE" >
+					<entity>
+					<name><simpleValue>IFCBUILDINGSTOREY</simpleValue></name>
+					</entity>
+				</partOf>
 				<classification>
 					<system><simpleValue>NBR-15965-4A</simpleValue></system>
 					<value><simpleValue>4A.19.04.07</simpleValue></value>
@@ -92,11 +111,16 @@
 		</specification>
 
 		<!-- Área mínima de cozinhas. -->
-		<specification name="Req_Amb_04" ifcVersion="IFC4" identifier="Req_Amb_04" description="Área mínima de cozinhas.">
+		<specification name="Ambiente" ifcVersion="IFC4" identifier="Req_Amb_04" description="Área mínima de cozinhas.">
 			<applicability minOccurs= "1" maxOccurs= "unbounded">
 				<entity>
 					<name><simpleValue>IFCSPACE</simpleValue></name>
 				</entity>
+				<partOf  relation="IFCRELCONTAINEDINSPATIALSTRUCTURE" >
+					<entity>
+					<name><simpleValue>IFCBUILDINGSTOREY</simpleValue></name>
+					</entity>
+				</partOf>
 				<classification>
 					<system><simpleValue>NBR-15965-4A</simpleValue></system>
 					<value><simpleValue>4A.19.01.25</simpleValue></value>
@@ -116,7 +140,7 @@
 		</specification>
 
 		<!-- Material usado no projeto. -->
-		<specification name="Req_Mat_01" ifcVersion="IFC4" identifier="Req_Mat_01" description="Material usado no projeto.">
+		<specification name="Material" ifcVersion="IFC4" identifier="Req_Mat_01" description="Material usado no projeto.">
 			<applicability minOccurs= "1" maxOccurs= "unbounded">
 				<entity>
 					<name><simpleValue>IFCMATERIAL</simpleValue></name>
@@ -135,7 +159,7 @@
 		</specification>
 
 		<!-- Material usado no projeto. -->
-		<specification name="Req_Mat_02" ifcVersion="IFC4" identifier="Req_Mat_02" description="Material usado no projeto.">
+		<specification name="Material" ifcVersion="IFC4" identifier="Req_Mat_02" description="Material usado no projeto.">
 			<applicability minOccurs= "1" maxOccurs= "unbounded">
 				<entity>
 					<name><simpleValue>IFCMATERIAL</simpleValue></name>
@@ -154,7 +178,7 @@
 		</specification>
 
 		<!-- Material usado no projeto. -->
-		<specification name="Req_Mat_03" ifcVersion="IFC4" identifier="Req_Mat_03" description="Material usado no projeto.">
+		<specification name="Material" ifcVersion="IFC4" identifier="Req_Mat_03" description="Material usado no projeto.">
 			<applicability minOccurs= "1" maxOccurs= "unbounded">
 				<entity>
 					<name><simpleValue>IFCMATERIAL</simpleValue></name>
@@ -173,7 +197,7 @@
 		</specification>
 
 		<!-- Material usado no projeto. -->
-		<specification name="Req_Mat_04" ifcVersion="IFC4" identifier="Req_Mat_04" description="Material usado no projeto.">
+		<specification name="Material" ifcVersion="IFC4" identifier="Req_Mat_04" description="Material usado no projeto.">
 			<applicability minOccurs= "1" maxOccurs= "unbounded">
 				<entity>
 					<name><simpleValue>IFCMATERIAL</simpleValue></name>
@@ -192,11 +216,16 @@
 		</specification>
 
 		<!-- Alvenarias usadas no projeto. -->
-		<specification name="Req_Par_01" ifcVersion="IFC4" identifier="Req_Par_01" description="Alvenarias usadas no projeto.">
+		<specification name="Paredes" ifcVersion="IFC4" identifier="Req_Par_01" description="Alvenarias usadas no projeto.">
 			<applicability minOccurs= "1" maxOccurs= "unbounded">
 				<entity>
 					<name><simpleValue>IFCWALL</simpleValue></name>
 				</entity>
+				<partOf  relation="IFCRELCONTAINEDINSPATIALSTRUCTURE" >
+					<entity>
+					<name><simpleValue>IFCBUILDINGSTOREY</simpleValue></name>
+					</entity>
+				</partOf>
 				<classification>
 					<system><simpleValue>NBR-15965-3E</simpleValue></system>
 					<value><simpleValue>3E.14.02</simpleValue></value>
@@ -216,11 +245,16 @@
 		</specification>
 
 		<!-- Alvenarias usadas no projeto. -->
-		<specification name="Req_Par_02" ifcVersion="IFC4" identifier="Req_Par_02" description="Alvenarias usadas no projeto.">
+		<specification name="Paredes" ifcVersion="IFC4" identifier="Req_Par_02" description="Alvenarias usadas no projeto.">
 			<applicability minOccurs= "1" maxOccurs= "unbounded">
 				<entity>
 					<name><simpleValue>IFCWALL</simpleValue></name>
 				</entity>
+				<partOf  relation="IFCRELCONTAINEDINSPATIALSTRUCTURE" >
+					<entity>
+					<name><simpleValue>IFCBUILDINGSTOREY</simpleValue></name>
+					</entity>
+				</partOf>
 				<classification>
 					<system><simpleValue>NBR-15965-3E</simpleValue></system>
 					<value><simpleValue>3E.14.02</simpleValue></value>
@@ -240,11 +274,16 @@
 		</specification>
 
 		<!-- Alvenarias usadas no projeto. -->
-		<specification name="Req_Par_03" ifcVersion="IFC4" identifier="Req_Par_03" description="Alvenarias usadas no projeto.">
+		<specification name="Paredes" ifcVersion="IFC4" identifier="Req_Par_03" description="Alvenarias usadas no projeto.">
 			<applicability minOccurs= "1" maxOccurs= "unbounded">
 				<entity>
 					<name><simpleValue>IFCWALL</simpleValue></name>
 				</entity>
+				<partOf  relation="IFCRELCONTAINEDINSPATIALSTRUCTURE" >
+					<entity>
+					<name><simpleValue>IFCBUILDINGSTOREY</simpleValue></name>
+					</entity>
+				</partOf>
 				<classification>
 					<system><simpleValue>NBR-15965-3E</simpleValue></system>
 					<value><simpleValue>3E.14.02</simpleValue></value>
@@ -264,11 +303,16 @@
 		</specification>
 
 		<!-- Alvenarias usadas no projeto. -->
-		<specification name="Req_Par_04" ifcVersion="IFC4" identifier="Req_Par_04" description="Alvenarias usadas no projeto.">
+		<specification name="Paredes" ifcVersion="IFC4" identifier="Req_Par_04" description="Alvenarias usadas no projeto.">
 			<applicability minOccurs= "1" maxOccurs= "unbounded">
 				<entity>
 					<name><simpleValue>IFCWALL</simpleValue></name>
 				</entity>
+				<partOf  relation="IFCRELCONTAINEDINSPATIALSTRUCTURE" >
+					<entity>
+					<name><simpleValue>IFCBUILDINGSTOREY</simpleValue></name>
+					</entity>
+				</partOf>
 				<classification>
 					<system><simpleValue>NBR-15965-3E</simpleValue></system>
 					<value><simpleValue>3E.14.02</simpleValue></value>
@@ -293,6 +337,11 @@
 				<entity>
 					<name><simpleValue>IFCWALL</simpleValue></name>
 				</entity>
+				<partOf  relation="IFCRELCONTAINEDINSPATIALSTRUCTURE" >
+					<entity>
+					<name><simpleValue>IFCBUILDINGSTOREY</simpleValue></name>
+					</entity>
+				</partOf>
 				<classification>
 					<system><simpleValue>NBR-15965-0P</simpleValue></system>
 					<value><simpleValue>0P.60.60.03</simpleValue></value>
@@ -306,24 +355,29 @@
 				<property  dataType="IFCLABEL"  cardinality="required">
 					<propertySet><simpleValue>Pset_WallCommon</simpleValue></propertySet>
 					<baseName><simpleValue>FireRating</simpleValue></baseName>
-				<value>
-					<xs:restriction base="xs:string">
-						<xs:enumeration value="30 min"/>
-						<xs:enumeration value="60 min"/>
-						<xs:enumeration value="90 min"/>
-						<xs:enumeration value="120 min"/>
-					</xs:restriction>
-				</value>
+						<value>
+							<xs:restriction base="xs:string">
+								<xs:enumeration value="30 min"/>
+								<xs:enumeration value="60 min"/>
+								<xs:enumeration value="90 min"/>
+								<xs:enumeration value="120 min"/>
+							</xs:restriction>
+						</value>
 				</property>
 			</requirements>
 		</specification>
 
 		<!-- Porta usada no projeto. -->
-		<specification name="Req_Por_01" ifcVersion="IFC4" identifier="Req_Por_01" description="Porta usada no projeto.">
+		<specification name="Porta de 60" ifcVersion="IFC4" identifier="Req_Por_01" description="Porta usada no projeto.">
 			<applicability minOccurs= "1" maxOccurs= "unbounded">
 				<entity>
 					<name><simpleValue>IFCDOOR</simpleValue></name>
 				</entity>
+				<partOf  relation="IFCRELCONTAINEDINSPATIALSTRUCTURE" >
+					<entity>
+					<name><simpleValue>IFCBUILDINGSTOREY</simpleValue></name>
+					</entity>
+				</partOf>
 				<classification>
 					<system><simpleValue>NBR-15965-3E</simpleValue></system>
 					<value><simpleValue>3E.20.02.02</simpleValue></value>
@@ -342,11 +396,16 @@
 		</specification>
 
 		<!-- Porta usada no projeto. -->
-		<specification name="Req_Por_02" ifcVersion="IFC4" identifier="Req_Por_02" description="Porta usada no projeto.">
+		<specification name="Porta de 70" ifcVersion="IFC4" identifier="Req_Por_02" description="Porta usada no projeto.">
 			<applicability minOccurs= "1" maxOccurs= "unbounded">
 				<entity>
 					<name><simpleValue>IFCDOOR</simpleValue></name>
 				</entity>
+				<partOf  relation="IFCRELCONTAINEDINSPATIALSTRUCTURE" >
+					<entity>
+					<name><simpleValue>IFCBUILDINGSTOREY</simpleValue></name>
+					</entity>
+				</partOf>
 				<classification>
 					<system><simpleValue>NBR-15965-3E</simpleValue></system>
 					<value><simpleValue>3E.20.02.02</simpleValue></value>
@@ -365,11 +424,16 @@
 		</specification>
 
 		<!-- Porta usada no projeto. -->
-		<specification name="Req_Por_03" ifcVersion="IFC4" identifier="Req_Por_03" description="Porta usada no projeto.">
+		<specification name="Porta de 80" ifcVersion="IFC4" identifier="Req_Por_03" description="Porta usada no projeto.">
 			<applicability minOccurs= "1" maxOccurs= "unbounded">
 				<entity>
 					<name><simpleValue>IFCDOOR</simpleValue></name>
 				</entity>
+				<partOf  relation="IFCRELCONTAINEDINSPATIALSTRUCTURE" >
+					<entity>
+					<name><simpleValue>IFCBUILDINGSTOREY</simpleValue></name>
+					</entity>
+				</partOf>
 				<classification>
 					<system><simpleValue>NBR-15965-3E</simpleValue></system>
 					<value><simpleValue>3E.20.02.02</simpleValue></value>
@@ -388,11 +452,16 @@
 		</specification>
 
 		<!-- Porta usada no projeto. -->
-		<specification name="Req_Por_04" ifcVersion="IFC4" identifier="Req_Por_04" description="Porta usada no projeto.">
+		<specification name="Porta de 90" ifcVersion="IFC4" identifier="Req_Por_04" description="Porta usada no projeto.">
 			<applicability minOccurs= "1" maxOccurs= "unbounded">
 				<entity>
 					<name><simpleValue>IFCDOOR</simpleValue></name>
 				</entity>
+				<partOf  relation="IFCRELCONTAINEDINSPATIALSTRUCTURE" >
+					<entity>
+					<name><simpleValue>IFCBUILDINGSTOREY</simpleValue></name>
+					</entity>
+				</partOf>
 				<classification>
 					<system><simpleValue>NBR-15965-3E</simpleValue></system>
 					<value><simpleValue>3E.20.02.02</simpleValue></value>
@@ -411,11 +480,16 @@
 		</specification>
 
 		<!-- Porta usada no projeto. -->
-		<specification name="Req_Por_05" ifcVersion="IFC4" identifier="Req_Por_05" description="Porta usada no projeto.">
+		<specification name="Porta dupla 1.20" ifcVersion="IFC4" identifier="Req_Por_05" description="Porta usada no projeto.">
 			<applicability minOccurs= "1" maxOccurs= "unbounded">
 				<entity>
 					<name><simpleValue>IFCDOOR</simpleValue></name>
 				</entity>
+				<partOf  relation="IFCRELCONTAINEDINSPATIALSTRUCTURE" >
+					<entity>
+					<name><simpleValue>IFCBUILDINGSTOREY</simpleValue></name>
+					</entity>
+				</partOf>
 				<classification>
 					<system><simpleValue>NBR-15965-3E</simpleValue></system>
 					<value><simpleValue>3E.20.02.02</simpleValue></value>
@@ -434,11 +508,16 @@
 		</specification>
 
 		<!-- Porta usada no projeto. -->
-		<specification name="Req_Por_06" ifcVersion="IFC4" identifier="Req_Por_06" description="Porta usada no projeto.">
+		<specification name="Porta de 80 acústica" ifcVersion="IFC4" identifier="Req_Por_06" description="Porta usada no projeto.">
 			<applicability minOccurs= "1" maxOccurs= "unbounded">
 				<entity>
 					<name><simpleValue>IFCDOOR</simpleValue></name>
 				</entity>
+				<partOf  relation="IFCRELCONTAINEDINSPATIALSTRUCTURE" >
+					<entity>
+					<name><simpleValue>IFCBUILDINGSTOREY</simpleValue></name>
+					</entity>
+				</partOf>
 				<classification>
 					<system><simpleValue>NBR-15965-3E</simpleValue></system>
 					<value><simpleValue>3E.20.02.02</simpleValue></value>
@@ -457,11 +536,16 @@
 		</specification>
 
 		<!-- Porta usada no projeto. -->
-		<specification name="Req_Por_07" ifcVersion="IFC4" identifier="Req_Por_07" description="Porta usada no projeto.">
+		<specification name="Porta de 90 com visor" ifcVersion="IFC4" identifier="Req_Por_07" description="Porta usada no projeto.">
 			<applicability minOccurs= "1" maxOccurs= "unbounded">
 				<entity>
 					<name><simpleValue>IFCDOOR</simpleValue></name>
 				</entity>
+				<partOf  relation="IFCRELCONTAINEDINSPATIALSTRUCTURE" >
+					<entity>
+					<name><simpleValue>IFCBUILDINGSTOREY</simpleValue></name>
+					</entity>
+				</partOf>
 				<classification>
 					<system><simpleValue>NBR-15965-3E</simpleValue></system>
 					<value><simpleValue>3E.20.02.02</simpleValue></value>
@@ -480,11 +564,16 @@
 		</specification>
 
 		<!-- Janela usada no projeto. -->
-		<specification name="Req_Jan_01" ifcVersion="IFC4" identifier="Req_Jan_01" description="Janela usada no projeto.">
+		<specification name="Janela" ifcVersion="IFC4" identifier="Req_Jan_01" description="Janela usada no projeto.">
 			<applicability minOccurs= "1" maxOccurs= "unbounded">
 				<entity>
 					<name><simpleValue>IFCWINDOW</simpleValue></name>
 				</entity>
+				<partOf  relation="IFCRELCONTAINEDINSPATIALSTRUCTURE" >
+					<entity>
+					<name><simpleValue>IFCBUILDINGSTOREY</simpleValue></name>
+					</entity>
+				</partOf>
 				<classification>
 					<system><simpleValue>NBR-15965-3E</simpleValue></system>
 					<value><simpleValue>3E.20.04.02</simpleValue></value>
@@ -494,14 +583,14 @@
 				<property  dataType="IFCIDENTIFIER"  cardinality="required">
 					<propertySet><simpleValue>Pset_WindowCommon</simpleValue></propertySet>
 					<baseName><simpleValue>Reference</simpleValue></baseName>
-				<value>
-					<xs:restriction base="xs:string">
-						<xs:enumeration value="CT_JAN_120x120"/>
-						<xs:enumeration value="CT_JAN_240x120"/>
-						<xs:enumeration value="CT_JAN_125x60"/>
-						<xs:enumeration value="CT_JAN_120x300"/>
-					</xs:restriction>
-				</value>
+						<value>
+							<xs:restriction base="xs:string">
+								<xs:enumeration value="CT_JAN_120x120"/>
+								<xs:enumeration value="CT_JAN_240x120"/>
+								<xs:enumeration value="CT_JAN_125x60"/>
+								<xs:enumeration value="CT_JAN_120x300"/>
+							</xs:restriction>
+						</value>
 				</property>
 				<material  cardinality="required">
 					<value><simpleValue>Alumínio</simpleValue></value>
@@ -510,7 +599,7 @@
 		</specification>
 
 		<!-- Alvenarias estruturais usadas no 5° Andar do prédio. -->
-		<specification name="Req_Predial_01" ifcVersion="IFC4" identifier="Req_Predial_01" description="Alvenarias estruturais usadas no 5° Andar do prédio.">
+		<specification name="Alvenaria Estrutural" ifcVersion="IFC4" identifier="Req_Predial_01" description="Alvenarias estruturais usadas no 5° Andar do prédio.">
 			<applicability minOccurs= "1" maxOccurs= "unbounded">
 				<entity>
 					<name><simpleValue>IFCWALL</simpleValue></name>
@@ -526,7 +615,9 @@
 				</classification>
 				<attribute>
 					<name><simpleValue>Name</simpleValue></name>
-					<value><simpleValue>Andar 5*</simpleValue></value>
+					<value><xs:restriction base="xs:string">
+						<xs:pattern value="Andar 5.*"/>
+					</xs:restriction></value>
 				</attribute>
 			</applicability>
 			<requirements>
@@ -539,7 +630,7 @@
 		</specification>
 
 		<!-- Material proibido. -->
-		<specification name="Req_Mat_Proibido_01" ifcVersion="IFC4" identifier="Req_Mat_Proibido_01" description="Material proibido.">
+		<specification name="Material Proibido" ifcVersion="IFC4" identifier="Req_Mat_Proibido_01" description="Material proibido.">
 			<applicability>
 				<entity>
 					<name><simpleValue>IFCMATERIAL</simpleValue></name>
@@ -548,14 +639,14 @@
 			<requirements>
 				<attribute  cardinality="prohibited">
 					<name><simpleValue>Name</simpleValue></name>
-				<value>
-					<xs:restriction base="xs:string">
-						<xs:enumeration value="Amianto"/>
-						<xs:enumeration value="amianto"/>
-						<xs:enumeration value="Asbesto"/>
-						<xs:enumeration value="asbesto"/>
-					</xs:restriction>
-				</value>
+						<value>
+							<xs:restriction base="xs:string">
+								<xs:enumeration value="Amianto"/>
+								<xs:enumeration value="amianto"/>
+								<xs:enumeration value="Asbesto"/>
+								<xs:enumeration value="asbesto"/>
+							</xs:restriction>
+						</value>
 				</attribute>
 			</requirements>
 		</specification>
