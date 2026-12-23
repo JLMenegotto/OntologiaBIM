@@ -2,13 +2,13 @@
 type: IDS_BR_ARQ
 título: Arquivo de consulta do tema IDS_BR_ARQ
 autor: Prof. José Luis Menegotto (UFRJ/POLI/DEG)
-data: 23/12/2026 11:25:58
+data: 23/12/2026 17:03:05
 ---
 ```yaml
 
 Ontologia:
   Informação:
-          DataHora: "23/12/2026 11:24:29"
+          DataHora: "23/12/2026 17:01:50"
           Projeto-Cidade: "Rio de Janeiro"
           Projeto-Endereço: "Athos da Silveira Ramos 149"
           Projeto-Prédio: "Centro de Tecnologia"
@@ -3533,1408 +3533,6 @@ Ontologia:
         es: "Declara la raíz del archivo IDS."
         en: "Declare the Root of the IDS file."
 
-    - Classe: Meta.Título
-      Hierarquia:
-        Niv1: Conceitos
-        Niv2: IDS
-        Niv3: Especificações
-        Niv4: Metadados
-      Definição:
-        pt: "Declara um metadado para titular o IDS."
-        es: "Declara un metadato para titular el IDS."
-        en: "Declare a metadata to title the IDS."
-
-    - Classe: Meta.Versão
-      Hierarquia:
-        Niv1: Conceitos
-        Niv2: IDS
-        Niv3: Especificações
-        Niv4: Metadados
-      Definição:
-        pt: "Declara um metadado para versionar o IDS."
-        es: "Declara un metadato para versionar el IDS."
-        en: "Declare a metadata to version the IDS."
-
-    - Classe: Meta.Autor
-      Hierarquia:
-        Niv1: Conceitos
-        Niv2: IDS
-        Niv3: Especificações
-        Niv4: Metadados
-      Definição:
-        pt: "Declara um metadado para identificar o autor do IDS."
-        es: "Declara un metadato para identificar al autor del IDS."
-        en: "Declare a metadata to identify the author of the IDS."
-
-    - Classe: Meta.Data
-      Hierarquia:
-        Niv1: Conceitos
-        Niv2: IDS
-        Niv3: Especificações
-        Niv4: Metadados
-      Definição:
-        pt: "Declara um metadado para identificar a data de criação do IDS."
-        es: "Declara un metadato para identificar la fecha de creación del IDS."
-        en: "Declare a metadata to identify the date of creation of the IDS."
-
-    - Classe: Meta.Descrição
-      Hierarquia:
-        Niv1: Conceitos
-        Niv2: IDS
-        Niv3: Especificações
-        Niv4: Metadados
-      Definição:
-        pt: "Declara um metadado para descrever o conteúdo do IDS."
-        es: "Declara metadatos para describir el contenido del IDS."
-        en: "Declare metadata to describe the contents of the IDS."
-
-    - Classe: Especificações
-      Hierarquia:
-        Niv1: Conceitos
-        Niv2: IDS
-        Niv3: Especificações
-        Niv4: Especificadores
-      Definição:
-        pt: "Declara a abertura da seção principal com todas as especificações."
-        es: "Declara la apertura de la sección principal con todas las especificaciones."
-        en: "Declare the opening of the main section with all the specifications."
-
-    - Classe: Específica
-      Hierarquia:
-        Niv1: Conceitos
-        Niv2: IDS
-        Niv3: Especificações
-        Niv4: Especificadores
-      Definição:
-        pt: "Declara a abertura de uma seção de especificação individualizada. "
-        es: "Declara la apertura de una sección de especificaciones individualizada."
-        en: "Declare the opening of an individualized specification section."
-
-    - Classe: Específico.Ifc.Versão
-      Hierarquia:
-        Niv1: Conceitos
-        Niv2: IDS
-        Niv3: Especificações
-        Niv4: Especificadores
-      Definição:
-        pt: "Declara a versão Ifc do objeto específico."
-        es: "Declara la versión IFC del objeto específico."
-        en: "Declare the Ifc version of the specific object."
-
-    - Classe: Específico.Descrição
-      Hierarquia:
-        Niv1: Conceitos
-        Niv2: IDS
-        Niv3: Especificações
-        Niv4: Especificadores
-      Definição:
-        pt: "Declara a versão Ifc do objeto específico."
-        es: "Declara la versión IFC del objeto específico."
-        en: "Declare the Ifc version of the specific object."
-
-    - Classe: Específico.Id
-      Hierarquia:
-        Niv1: Conceitos
-        Niv2: IDS
-        Niv3: Especificações
-        Niv4: Especificadores
-      Definição:
-        pt: "Declara a identificação individual do objeto específico."
-        es: "Declara la identificación individual del objeto específico."
-        en: "Declare the individual identification of the specific object."
-
-    - Classe: Específico.Máximo
-      Hierarquia:
-        Niv1: Conceitos
-        Niv2: IDS
-        Niv3: Especificações
-        Niv4: Especificadores
-      Definição:
-        pt: "Declara um valor de máximo do requisito."
-        es: "Declara un valor máximo del requisito."
-        en: "Declare a maximum value of the requirement."
-
-    - Classe: Específico.Mínimo
-      Hierarquia:
-        Niv1: Conceitos
-        Niv2: IDS
-        Niv3: Especificações
-        Niv4: Especificadores
-      Definição:
-        pt: "Declara um valor de mínimo aceitável do requisito."
-        es: "Declara un valor mínimo aceptable del requisito."
-        en: "Declare a minimum acceptable value of the requirement."
-
-    - Classe: IDS.Faceta.Atributo
-      Hierarquia:
-        Niv1: Conceitos
-        Niv2: IDS
-        Niv3: Especificações
-        Niv4: Aplicabilidade
-      Definição:
-        pt: "Declara uma faceta de filtragem por atributos nativos do IFC (ex.: Name, Description, Tag)."
-        es: "Declara una faceta de filtrado por atributos nativos del IFC (por ejemplo, Nombre, Descripción, Etiqueta)."
-        en: "Declare a filtering facet by native IFC attributes (e.g., Name, Description, Tag)."
-
-    - Classe: IDS.Faceta.Classificação
-      Hierarquia:
-        Niv1: Conceitos
-        Niv2: IDS
-        Niv3: Especificações
-        Niv4: Aplicabilidade
-      Definição:
-        pt: "Declara uma faceta de filtragem por código de classificação atribuído (ex.: UniClass, OmniClass)."
-        es: "Declara una faceta de filtrado mediante código de ordenación asignado (por ejemplo, UniClass, OmniClass)."
-        en: "Declare a filtering facet by assigned sort code (e.g., UniClass, OmniClass)."
-
-    - Classe: IDS.Faceta.Entidade
-      Hierarquia:
-        Niv1: Conceitos
-        Niv2: IDS
-        Niv3: Especificações
-        Niv4: Aplicabilidade
-      Definição:
-        pt: "Declara uma faceta de filtragem por classe IFC e tipo predefinido (ex.: IfcWall, IfcDoor, IfcPipeSegment)."
-        es: "Declara una faceta de filtrado por clase IFC y tipo predeterminado (por ejemplo, IfcWall, IfcDoor, IfcPipeSegment)."
-        en: "Declare a filtering facet by IFC class and default type (e.g., IfcWall, IfcDoor, IfcPipeSegment)."
-
-    - Classe: IDS.Faceta.Material
-      Hierarquia:
-        Niv1: Conceitos
-        Niv2: IDS
-        Niv3: Especificações
-        Niv4: Aplicabilidade
-      Definição:
-        pt: "Declara uma faceta de filtragem por elementos associados a um determinado material."
-        es: "Declara una faceta de filtro por elementos asociados a un material particular."
-        en: "Declare a filter facet by elements associated with a particular material."
-
-    - Classe: IDS.Faceta.Parte.de
-      Hierarquia:
-        Niv1: Conceitos
-        Niv2: IDS
-        Niv3: Especificações
-        Niv4: Aplicabilidade
-      Definição:
-        pt: "Declara uma faceta de filtragem por elementos agregados ou localização (ex.: elementos contidos num determinado piso IfcBuildingStorey)."
-        es: "Declara una faceta de filtrado por elementos agregados o ubicación (por ejemplo, elementos contenidos en un piso IfcBuildingStorey dado)."
-        en: "Declare a filtering facet by aggregated elements or location (e.g., elements contained in a given IfcBuildingStorey floor)."
-
-    - Classe: IDS.Faceta.Propriedade
-      Hierarquia:
-        Niv1: Conceitos
-        Niv2: IDS
-        Niv3: Especificações
-        Niv4: Aplicabilidade
-      Definição:
-        pt: "Declara uma faceta de filtragem por elementos que possuam uma propriedade ou valor específico."
-        es: "Declara una faceta de filtrado por elementos que tienen una propiedad o valor específico."
-        en: "Declare a filtering facet by elements that have a specific property or value."
-
-    - Classe: IDS.Necessário
-      Hierarquia:
-        Niv1: Conceitos
-        Niv2: IDS
-        Niv3: Especificações
-        Niv4: Requisitos
-      Definição:
-        pt: "Declara a necessidade do requisito (obrigatório, opcional ou proibido)."
-        es: "Declara la necesidad del requisito (obligatorio, opcional o prohibido)."
-        en: "Declares the need for the requirement (mandatory, optional, or prohibited)."
-
-    - Classe: IDS.Válido
-      Hierarquia:
-        Niv1: Conceitos
-        Niv2: IDS
-        Niv3: Especificações
-        Niv4: Requisitos
-      Definição:
-        pt: "Declara o requisito que pode ser válidado."
-        es: "Declara el requisito que puede ser validado como correcto."
-        en: "Declare the requirement that can be validated as correct."
-
-    - Classe: IDS.Propriedade.Set
-      Hierarquia:
-        Niv1: Conceitos
-        Niv2: IDS
-        Niv3: Especificações
-        Niv4: Requisitos
-      Definição:
-        pt: "Declara o conjunto Pset ao qual a propriedades pertence."
-        es: "Declara el conjunto Pset al que pertenece la propiedad."
-        en: "Declare the Pset set to which the property belongs."
-
-    - Classe: IDS.Propriedade.Dado
-      Hierarquia:
-        Niv1: Conceitos
-        Niv2: IDS
-        Niv3: Especificações
-        Niv4: Requisitos
-      Definição:
-        pt: "Declara tipo de dado da propriedade (Inteiro, Booleano, Real, Ângulo, etc)."
-        es: "Declara el tipo de dato de la propiedad (Entero, Booleano, Real, Ángulo, etc.)."
-        en: "Declare the property's data type (Integer, Boolean, Real, Angle, etc)."
-
-    - Classe: IDS.Propriedade.Valor
-      Hierarquia:
-        Niv1: Conceitos
-        Niv2: IDS
-        Niv3: Especificações
-        Niv4: Requisitos
-      Definição:
-        pt: "Declara o valor concreto da propriedade."
-        es: "Declara el valor concreto de la propiedad."
-        en: "Declare the concrete value of the property."
-
-    - Classe: Pset
-      Hierarquia:
-        Niv1: Conceitos
-        Niv2: IDS
-        Niv3: Especificações
-        Niv4: Propriedades
-      Definição:
-        pt: "Declara um conjunto de propriedades Pset de IFC."
-        es: "Declara un conjunto de propiedades IFC Pset."
-        en: "Declares a set of IFC Pset properties."
-
-    - Classe: CPset
-      Hierarquia:
-        Niv1: Conceitos
-        Niv2: IDS
-        Niv3: Especificações
-        Niv4: Propriedades
-      Definição:
-        pt: "Declara um conjunto customizado de propriedades CPset de IFC."
-        es: "Declara un conjunto personalizado de propiedades IFC CPset."
-        en: "Declares a custom set of IFC CPset properties."
-
-    - Classe: Propriedade
-      Hierarquia:
-        Niv1: Conceitos
-        Niv2: IDS
-        Niv3: Especificações
-        Niv4: Propriedades
-      Definição:
-        pt: "Declara uma propriedade de IFC."
-        es: "Declara una propiedad IFC."
-        en: "Declares an IFC property."
-
-    - Classe: GlobalId
-      Hierarquia:
-        Niv1: Conceitos
-        Niv2: IDS
-        Niv3: Especificações
-        Niv4: Atributos.Nativos
-      Definição:
-        pt: "Declara o atributo nativo do IFC GlobalId."
-        es: "Declara el atributo nativo del IFC GlobalId."
-        en: "Declares the native attribute of the IFC GlobalId."
-
-    - Classe: Description
-      Hierarquia:
-        Niv1: Conceitos
-        Niv2: IDS
-        Niv3: Especificações
-        Niv4: Atributos.Nativos
-      Definição:
-        pt: "Declara o atributo nativo do IFC Description."
-        es: "Declara el atributo nativo de la Descripción IFC."
-        en: "Declares the native attribute of IFC Description."
-
-    - Classe: ObjectType
-      Hierarquia:
-        Niv1: Conceitos
-        Niv2: IDS
-        Niv3: Especificações
-        Niv4: Atributos.Nativos
-      Definição:
-        pt: "Declara o atributo nativo do IFC ObjectType. Tipo customizado (usado quando PredefinedType é USERDEFINED)."
-        es: "Declara el atributo nativo de IFC ObjectType. Custom Type (usado cuando PredefinedType es USERDEFINED)."
-        en: "Declares the native attribute of IFC ObjectType. Custom Type (used when PredefinedType is USERDEFINED)."
-
-    - Classe: Tag
-      Hierarquia:
-        Niv1: Conceitos
-        Niv2: IDS
-        Niv3: Especificações
-        Niv4: Atributos.Nativos
-      Definição:
-        pt: "Declara o atributo nativo do IFC Tag. Incorpora o ID de Revit como valor."
-        es: "Declara el atributo nativo de la etiqueta IFC. Incorpora el ID de Revit como valor."
-        en: "Declares the native attribute of the IFC Tag. Embodied the ID of Revit as a value."
-
-    - Classe: LongName
-      Hierarquia:
-        Niv1: Conceitos
-        Niv2: IDS
-        Niv3: Especificações
-        Niv4: Atributos.Nativos
-      Definição:
-        pt: "Declara o atributo nativo do IFC LongName."
-        es: "Declara el atributo nativo de IFC LongName."
-        en: "Declares the native attribute of IFC LongName."
-
-    - Classe: Valor.Específico
-      Hierarquia:
-        Niv1: Conceitos
-        Niv2: IDS
-        Niv3: Especificações
-        Niv4: Valores
-      Definição:
-        pt: "Declara um valor especificado."
-        es: "Declara un valor especificado."
-        en: "Declares a specified value."
-
-    - Classe: Valor.Estático
-      Hierarquia:
-        Niv1: Conceitos
-        Niv2: IDS
-        Niv3: Especificações
-        Niv4: Valores
-      Definição:
-        pt: "Declara um valor fixo ou estático."
-        es: "Declara un valor fijo o estático."
-        en: "Declares a fixed or static value."
-
-    - Classe: Valor.Dinâmico
-      Hierarquia:
-        Niv1: Conceitos
-        Niv2: IDS
-        Niv3: Especificações
-        Niv4: Valores
-      Definição:
-        pt: "Declara um valor modificável ou dinâmico com Regex"
-        es: "Declara un valor modificable o dinámico con Regex."
-        en: "Declares a modifiable or dynamic value with Regex"
-
-    - Classe: Valor.Padronizado
-      Hierarquia:
-        Niv1: Conceitos
-        Niv2: IDS
-        Niv3: Especificações
-        Niv4: Valores
-      Definição:
-        pt: "Declara a estrutura de um valor padronizado com Regex."
-        es: "Declara la estructura de un valor padronizado con Regex."
-        en: "Declare the structure of a registered security with Regex."
-
-    - Classe: Requer.Dimensão
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação
-        Niv3: Requisitos.Formais
-        Niv4: Requisito.Dimensional
-      Definição:
-        pt: "Declara especificações dimensionais dos elementos."
-        es: "Declara especificaciones dimensionales de los elementos."
-        en: "Declare dimensional specifications of the elements."
-
-    - Classe: Requer.Sítio
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação
-        Niv3: Requisitos.Funcionais
-        Niv4: Requisito.Predial
-      Definição:
-        pt: "Declara especificações de Situação."
-        es: "Declara las especificaciones del sitio."
-        en: "Declare Site Specifications."
-
-    - Classe: Requer.Edifício
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação
-        Niv3: Requisitos.Funcionais
-        Niv4: Requisito.Predial
-      Definição:
-        pt: "Declara especificações gerais para o Edifício"
-        es: "Declara las especificaciones de construcción"
-        en: "Declare Building Specifications"
-
-    - Classe: Requer.Andar
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação
-        Niv3: Requisitos.Funcionais
-        Niv4: Requisito.Predial
-      Definição:
-        pt: "Declara especificações gerais para o Andar."
-        es: "Declara las especificaciones del suelo."
-        en: "Declare Floor specifications."
-      Elementos:
-        categoria.revit: "[ OST_Levels : OST_LevelHeads ]"
-        classe.ifc: "[ IfcBuildingStorey ]"
-      Códigos:
-        código.abnt: "[ 4A.07.10.07 ]"
-
-    - Classe: Requer.Bloco
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação
-        Niv3: Requisitos.Funcionais
-        Niv4: Requisito.Predial
-      Definição:
-        pt: "Declara especificações de Bloco."
-        es: "Declara las especificaciones del bloque."
-        en: "Declare Block specifications."
-
-    - Classe: Requer.Ambiente
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação
-        Niv3: Requisitos.Funcionais
-        Niv4: Requisito.Espacial
-      Definição:
-        pt: "Declara especificações de Ambiente."
-        es: "Declara las especificaciones de los espacios."
-        en: "Declare Environment specifications."
-      Elementos:
-        categoria.revit: "[ OST_Rooms : OST_MEPSpaces ]"
-        classe.ifc: "[ IfcSpace ]"
-      Códigos:
-        código.abnt: "[ 4A.43.04 ]"
-
-    - Classe: Requer.Zona
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação
-        Niv3: Requisitos.Funcionais
-        Niv4: Requisito.Espacial
-      Definição:
-        pt: "Declara especificações de Zona."
-        es: "Declara las especificaciones de la zona."
-        en: "Declare Zone specifications."
-      Elementos:
-        categoria.revit: "[ OST_MEPZone ]"
-        classe.ifc: "[ IfcSpace ]"
-
-    - Classe: Requer.Parede
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação
-        Niv3: Requisitos.Materiais
-        Niv4: Requisito.Alvenaria
-      Definição:
-        pt: "Declara especificações de Paredes."
-        es: "Declara las especificaciones de los muros."
-        en: "Declare the specifications of the walls."
-      Elementos:
-        categoria.revit: "[ OST_Walls ]"
-        classe.ifc: "[ IfcWall ]"
-
-    - Classe: Requer.Porta
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação
-        Niv3: Requisitos.Materiais
-        Niv4: Requisito.Esquadria
-      Definição:
-        pt: "Declara especificações de Portas."
-        es: "Declara las especificaciones de las puertas."
-        en: "Declare the specifications of the doors."
-      Elementos:
-        categoria.revit: "[ OST_Doors ]"
-        classe.ifc: "[ IfcDoor ]"
-
-    - Classe: Requer.Janela
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação
-        Niv3: Requisitos.Materiais
-        Niv4: Requisito.Esquadria
-      Definição:
-        pt: "Declara especificações de Janelas."
-        es: "Declara las especificaciones de las ventanas."
-        en: "Declare the specifications of the windows."
-      Elementos:
-        categoria.revit: "[ OST_Windows ]"
-        classe.ifc: "[ IfcWindow ]"
-
-    - Classe: Requer.Material
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação
-        Niv3: Requisitos.Materiais
-        Niv4: Requisito.Material
-      Definição:
-        pt: "Declara especificações de Materiais."
-        es: "Declara las especificaciones de materiales."
-        en: "Declare material specifications."
-      Elementos:
-        categoria.revit: "[ OST_Materials ]"
-        classe.ifc: "[ IfcMaterial ]"
-
-    - Classe: Requer.Térmica
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação
-        Niv3: Requisitos.Materiais
-        Niv4: Requisito.Térmico
-      Definição:
-        pt: "Declara especificações relativas a eficiência térmica."
-        es: "Declara especificaciones de eficiencia térmica."
-        en: "Declare specifications for thermal efficiency."
-
-    - Classe: Requer.Acústica
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação
-        Niv3: Requisitos.Materiais
-        Niv4: Requisito.Acústico
-      Definição:
-        pt: "Declara especificações relativas a eficiência acústica."
-        es: "Declara especificaciones relacionadas con la eficiencia acústica."
-        en: "Declare specifications relating to acoustic efficiency."
-
-    - Classe: Requer.Resistência
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação
-        Niv3: Requisitos.Materiais
-        Niv4: Requisito.Estrutural
-      Definição:
-        pt: "Declara especificações estruturais dos elementos."
-        es: "Declara las especificaciones estructurales de los elementos."
-        en: "Declare structural specifications of the elements."
-
-    - Classe: Requer.Incêndio
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação
-        Niv3: Requisitos.Materiais
-        Niv4: Requisito.Incêndio
-      Definição:
-        pt: "Declara especificações de combate a incêndio para atender ao Corpo de Bombeiros."
-        es: "Declara especificaciones de extinción de incendios para satisfacer las necesidades del Departamento de Bomberos."
-        en: "Declare fire-fighting specifications to meet the needs of the Fire Department."
-
-    - Classe: Requer.Opcional
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação
-        Niv3: Requisitos.Opcionais
-        Niv4: Requisito.Opcional
-      Definição:
-        pt: "Declara especificações de elementos opcionais do projeto. (ids.cardinalidade.min = '0' ids.cardinalidade.max = 'unbounded')"
-        es: "Declara especificaciones de elementos opcionales del proyecto. (ids.cardinalidade.min = '0' ids.cardinalidade.max = 'unbounded')"
-        en: "Declare specifications for optional elements used in the project. (ids.cardinalidade.min = '0' ids.cardinalidade.max = 'unbounded')"
-
-    - Classe: Evitar.Material
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação
-        Niv3: Requisitos.Proibidos
-        Niv4: Requisito.Proibido
-      Definição:
-        pt: "Declara especificações de elementos que não devem ser utilizados no projeto. (ids.cardinalidade.min = '0' ids.cardinalidade.max = '0')"
-        es: "Declara especificaciones de elementos que no deben ser utilizados em el proyecto. (ids.cardinalidade.min = '0' ids.cardinalidade.max = '0')"
-        en: "Declare specifications for elements that should not be used in the project. (ids.cardinalidade.min = '0' ids.cardinalidade.max = '0')"
-
-    - Classe: Evitar.Uso
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação
-        Niv3: Requisitos.Proibidos
-        Niv4: Requisito.Proibido
-      Definição:
-        pt: "Declara especificações de elementos que não devem ser utilizados no projeto. (ids.cardinalidade.min = '0' ids.cardinalidade.max = '0')"
-        es: "Declara especificaciones de elementos que no deben ser utilizados em el proyecto. (ids.cardinalidade.min = '0' ids.cardinalidade.max = '0')"
-        en: "Declare specifications for elements that should not be used in the project. (ids.cardinalidade.min = '0' ids.cardinalidade.max = '0')"
-
-    - Classe: BR.Anexo
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Fichas
-      Definição:
-        pt: "Declara que é um Anexo catalogado na definição da Estratégia Nacional BIM BR."
-        es: "Declara que es un Anexo catalogado en la definición de la Estrategia Nacional BIM BR."
-        en: "Declare that it is an Annex cataloged in the definition of the National BIM BR Strategy."
-
-    - Classe: BR.Aplicar
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Fichas
-      Definição:
-        pt: "Declara que é uma condição de aplicabilidade do requisito correspondente à definição da Estratégia Nacional BIM BR."
-        es: "Declara que es una condición para la aplicabilidad del requisito correspondiente a la definición de la Estrategia Nacional BIM BR."
-        en: "Declare that it is a condition for the applicability of the requirement corresponding to the definition of the National BIM BR Strategy."
-
-    - Classe: BR.Ativo
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Fichas
-      Definição:
-        pt: "Declara se o elemento é um Ativo ou Não pela Estratégia Nacional BIM BR."
-        es: "Declara si el elemento es un Activo o no según la Estrategia Nacional BIM BR."
-        en: "Declare whether the element is an Asset or Not by the National BIM BR Strategy."
-
-    - Classe: BR.Código
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Fichas
-      Definição:
-        pt: "Declara que é um código catalogado na definição da Estratégia Nacional BIM BR."
-        es: "Declara que es un código catalogado en la definición de la Estrategia Nacional BIM BR."
-        en: "Declare that it is a code cataloged in the definition of the National BIM BR Strategy."
-
-    - Classe: BR.Edital
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Fichas
-      Definição:
-        pt: "Declara que é um Edital catalogado na definição da Estratégia Nacional BIM BR."
-        es: "Declara que es un Aviso catalogado en la definición de la Estrategia Nacional BIM BR."
-        en: "Declare that it is a Notice cataloged in the definition of the National BIM BR Strategy."
-
-    - Classe: BR.Fase
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Fichas
-      Definição:
-        pt: "Declara que é uma Fase catalogada na definição da Estratégia Nacional BIM BR."
-        es: "Declara que es una fase catalogada en la definición de la Estrategia Nacional BIM BR."
-        en: "Declare that it is a Phase cataloged in the definition of the National BIM BR Strategy."
-      Códigos:
-        código.abnt: "[ 1F ]"
-
-    - Classe: BR.Glossário
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Fichas
-      Definição:
-        pt: "Declara que é uma Sigla ou abreviação catalogada na definição da Estratégia Nacional BIM BR."
-        es: "Declara que es un acrónimo o abreviatura catalogada en la definición de la Estrategia Nacional BIM BR."
-        en: "Declare that it is an acronym or abbreviation cataloged in the definition of the National BIM BR Strategy."
-
-    - Classe: BR.Grupo
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Fichas
-      Definição:
-        pt: "Declara que é um Grupo catalogado na definição da Estratégia Nacional BIM BR."
-        es: "Declara que es un Grupo clasificado en la definición de la Estrategia Nacional BIM BR."
-        en: "Declare that it is a Group classified in the definition of the National BIM BR Strategy."
-
-    - Classe: BR.ID
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Fichas
-      Definição:
-        pt: "Declara que é um ID catalogado na definição da Estratégia Nacional BIM BR."
-        es: "Declara que es un ID catalogado en la definición de la Estrategia Nacional BIM BR."
-        en: "Declare that it is an ID cataloged in the definition of the National BIM BR Strategy."
-
-    - Classe: BR.Modificador
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Fichas
-      Definição:
-        pt: "Declara que é um Modificador catalogado na definição da Estratégia Nacional BIM BR."
-        es: "Declara que es un modificador catalogado en la definición de la Estrategia Nacional BIM BR."
-        en: "Declare that it is a Modifier cataloged in the definition of the National BIM BR Strategy."
-
-    - Classe: BR.Nacional
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Fichas
-      Definição:
-        pt: "Declara que é um Catálogo de requisitos da Estratégia Nacional BIM BR."
-        es: "Declara que es un Catálogo de requisitos da Estrategia Nacional BIM BR."
-        en: "Declare that it is a requirement cataloged of the National BIM BR Strategy."
-
-    - Classe: BR.Objeto
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Fichas
-      Definição:
-        pt: "Declara que é um Objeto catalogado na definição da Estratégia Nacional BIM BR."
-        es: "Declara que es un Objeto catalogado en la definición de la Estrategia Nacional BIM BR."
-        en: "Declare that it is an Object cataloged in the definition of the National BIM BR Strategy."
-
-    - Classe: BR.Parâmetro.Atribuído
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Fichas
-      Definição:
-        pt: "Declara que é um Item catalogado na definição da Estratégia Nacional BIM BR."
-        es: "Declara que es un Artículo catalogado en la definición de la Estrategia Nacional BIM BR."
-        en: "Declare that it is an Item cataloged in the definition of the National BIM BR Strategy."
-
-    - Classe: BR.Propriedade
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Fichas
-      Definição:
-        pt: "Declara que é um Detalhe catalogado na definição da Estratégia Nacional BIM BR."
-        es: "Declara que es un detalle catalogado en la definición de la Estrategia Nacional BIM BR."
-        en: "Declare that it is a Detail cataloged in the definition of the National BIM BR Strategy."
-
-    - Classe: BR.Regime
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Fichas
-      Definição:
-        pt: "Declara que é um Regime catalogado na definição da Estratégia Nacional BIM BR."
-        es: "Declara que es un régimen catalogado en la definición de la Estrategia Nacional BIM BR."
-        en: "Declare that it is a Regime cataloged in the definition of the National BIM BR Strategy."
-
-    - Classe: BR.Requer
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Fichas
-      Definição:
-        pt: "Declara que é um requisito correspondente à definição da Estratégia Nacional BIM BR."
-        es: "Declara que es un requisito correspondiente a la definición de la Estrategia Nacional BIM BR."
-        en: "Declare that it is a requirement corresponding to the definition of the National BIM BR Strategy."
-
-    - Classe: BR.Transição
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Fichas
-      Definição:
-        pt: "Declara que é uma Transição catalogada na definição da Estratégia Nacional BIM BR."
-        es: "Declara que es una transición catalogada en la definición de la Estrategia Nacional BIM BR."
-        en: "Declare that it is a Transition cataloged in the definition of the National BIM BR Strategy."
-
-    - Classe: BR.Tratamento
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Fichas
-      Definição:
-        pt: "Declara que é um Tratamento catalogado na definição da Estratégia Nacional BIM BR."
-        es: "Declara que es un tratamiento catalogado en la definición de la Estrategia Nacional BIM BR."
-        en: "Declare that it is a Treatment cataloged in the definition of the National BIM BR Strategy."
-
-    - Classe: BR.Uso
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Fichas
-      Definição:
-        pt: "Declara que é um Uso de BIM catalogado na definição da Estratégia Nacional BIM BR."
-        es: "Declara que es un Uso BIM catalogado en la definición de la Estrategia Nacional BIM BR."
-        en: "Declare that it is a BIM Use cataloged in the definition of the National BIM BR Strategy."
-
-    - Classe: BR.A.Acabamento
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Específico
-      Definição:
-        pt: "Declara que é um Requisito relativo aos Acabamentos."
-        es: "Declara que es un requisito relacionado con las terminaciones."
-        en: "Declare that it is a Requirement related to Finishes."
-
-    - Classe: BR.A.Acabamento.de.Piso
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Específico
-      Definição:
-        pt: "Declara que é um Requisito relativo aos Acabamentos de Pisos."
-        es: "Declara que es un requisito relacionado con las terminaciones de los pisos."
-        en: "Declare that it is a Requirement related to Floor Finishes."
-
-    - Classe: BR.A.Ambiente
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Específico
-      Definição:
-        pt: "Declara que é um Requisito relativo a Ambientes e Programa de Necessidades."
-        es: "Declara que es un requisito relacionado con las salas y locales del Programa de Necesidades."
-        en: "Declare that it is a Requirement related to Environments and Program of Needs."
-
-    - Classe: BR.A.Cobertura
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Específico
-      Definição:
-        pt: "Declara que é um Requisito relativo a Coberturas e Telhados."
-        es: "Declara que es un requisito relacionado con tejados."
-        en: "Declare that it is a Requirement related to Roofs and Roofs."
-
-    - Classe: BR.A.Prédio
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Específico
-      Definição:
-        pt: "Declara que é um Requisito relativo à Edificação."
-        es: "Declara que es un requisito de construcción."
-        en: "Declare that it is a Building Requirement."
-
-    - Classe: BR.A.Prédio.Pavimento
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Específico
-      Definição:
-        pt: "Declara que é um Requisito relativo aos Pavimentos da Edificação."
-        es: "Declara que es un requisito relacionado con los pisos del edificio."
-        en: "Declare that it is a Requirement related to the Building's Floors."
-
-    - Classe: BR.A.Escada
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Específico
-      Definição:
-        pt: "Declara que é um Requisito relativo a Escadas."
-        es: "Declara que es un requisito de escaleras."
-        en: "Declare that it is a Ladder Requirement."
-
-    - Classe: BR.A.Forro
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Específico
-      Definição:
-        pt: "Declara que é um Requisito relativo a Forros."
-        es: "Declara que es un requisito relacionado con los forros."
-        en: "Declare that it is a Requirement related to Linings."
-
-    - Classe: BR.A.Guarda.Corpo
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Específico
-      Definição:
-        pt: "Declara que é um Requisito relativo a Guarda Corpos."
-        es: "Declara que es un requisito de varandas y pasamanos."
-        en: "Declare that it is a Bodyguard Requirement."
-
-    - Classe: BR.A.Janela
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Específico
-      Definição:
-        pt: "Declara que é um Requisito relativo a Janelas."
-        es: "Declara que es un requisito relacionado con ventanas."
-        en: "Declare that it is a Window-related Requirement."
-
-    - Classe: BR.A.Parede
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Específico
-      Definição:
-        pt: "Declara que é um Requisito relativo a Paredes."
-        es: "Declara que es un requisito de paredes."
-        en: "Declare that it is a Paredes Requirement."
-
-    - Classe: BR.A.Porta
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Específico
-      Definição:
-        pt: "Declara que é um Requisito relativo a Portas."
-        es: "Declara que es un requisito de puertas."
-        en: "Declare that it is a Port Requirement."
-
-    - Classe: BR.A.Projeto
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Específico
-      Definição:
-        pt: "Declara que é um Requisito relativo ao Projeto."
-        es: "Declara que es un requisito relacionado con el proyecto."
-        en: "Declare that it is a Requirement related to the Project."
-
-    - Classe: BR.A.Rampa
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Específico
-      Definição:
-        pt: "Declara que é um Requisito relativo a Rampas."
-        es: "Declara que es un requisito de rampa."
-        en: "Declare that it is a Ramp Requirement."
-
-    - Classe: BR.A.Terreno
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Específico
-      Definição:
-        pt: "Declara que é um Requisito relativo ao Terreno."
-        es: "Declara que es un requisito del terreno."
-        en: "Declare that it is a Land Requirement."
-
-    - Classe: BR.A.GIS
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Específico
-      Definição:
-        pt: "Declara que é um Requisito relativo ao Georreferenciamento do Terreno."
-        es: "Declara que es un requisito de GIS del terreno."
-        en: "Declare that it is a GIS Land Requirement."
-
-    - Classe: BR.E.Armadura
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Específico
-      Definição:
-        pt: "Declara que é um Requisito relativo a Armadura."
-        es: "Declara que es un requisito de armadura."
-        en: "Declare that it is an Armor Requirement."
-
-    - Classe: BR.E.Estaca
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Específico
-      Definição:
-        pt: "Declara que é um Requisito relativo a Estrutura Estacas."
-        es: "Declara que es un requisito relacionado con estacas estructurales."
-        en: "Declare that it is a Requirement related to the Stake Structure."
-
-    - Classe: BR.E.Fundação
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Específico
-      Definição:
-        pt: "Declara que é um Requisito relativo a Estrutura Fundação Direta."
-        es: "Declara que es un requisito relacionado con fundaciones directas estructurales."
-        en: "Declare that it is a Requirement related to the Direct Foundation Structure."
-
-    - Classe: BR.E.Laje
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Específico
-      Definição:
-        pt: "Declara que é um Requisito relativo a Lajes."
-        es: "Declara que es un requisito relacionado con losas estructurales."
-        en: "Declare that it is a Requirement related to Lajes."
-
-    - Classe: BR.E.Parede
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Específico
-      Definição:
-        pt: "Declara que é um Requisito relativo a Estrutura Paredes."
-        es: "Declara que es un requisito relacionado con muros estructurales."
-        en: "Declare that it is a Requirement related to Wall Structure."
-
-    - Classe: BR.E.Pilar
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Específico
-      Definição:
-        pt: "Declara que é um Requisito relativo a Estrutura Pilares."
-        es: "Declara que es un requisito relacionado con pilares estructurales."
-        en: "Declare that it is a Requirement related to the Pillar Structure."
-
-    - Classe: BR.E.Viga
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Específico
-      Definição:
-        pt: "Declara que é um Requisito relativo a Vigas."
-        es: "Declara que es un requisito relacionado con vigas estructurales."
-        en: "Declare that it is a Requirement related to Beams."
-
-    - Classe: BR.I.Avac.Duto
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Específico
-      Definição:
-        pt: "Declara que é um Requisito relativo a Avac Dutos."
-        es: "Declara que es un requisito relacionado con conductos de Avac."
-        en: "Declare that it is a Requirement related to Avac Ducts."
-
-    - Classe: BR.I.Avac.Equipamento
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Específico
-      Definição:
-        pt: "Declara que é um Requisito relativo a Avac Equipamentos."
-        es: "Declara que es un requisito relacionado con equipos de AVAC."
-        en: "Declare that it is a Requirement related to AVAC Equipment."
-
-    - Classe: BR.I.Avac.Terminal
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Específico
-      Definição:
-        pt: "Declara que é um Requisito relativo a Avac Difusores."
-        es: "Declara que es un requisito relacionado con difusores y terminales de Avac."
-        en: "Declare that it is a requirement related to Avac Diffusers."
-
-    - Classe: BR.I.Elétrica.Circuito
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Específico
-      Definição:
-        pt: "Declara que é um Requisito relativo a Elétrica Circuitos."
-        es: "Declara que es un requisito relacionado con circuitos eléctricos."
-        en: "Declare that it is a Requirement related to Electrical Circuits."
-
-    - Classe: BR.I.Elétrica.Disjuntor
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Específico
-      Definição:
-        pt: "Declara que é um Requisito relativo a Elétrica Disjuntores."
-        es: "Declara que es un requisito relacionado con interruptores eléctricos."
-        en: "Declare that it is a requirement related to electrical circuit breakers."
-
-    - Classe: BR.I.Elétrica.Eletroduto
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Específico
-      Definição:
-        pt: "Declara que é um Requisito relativo a Elétrica Eletrodutos."
-        es: "Declara que es un requisito relacionado con conductos de eléctrica."
-        en: "Declare that it is a Requirement related to Electrical Pipelines."
-
-    - Classe: BR.I.Elétrica.Interruptor
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Específico
-      Definição:
-        pt: "Declara que é um Requisito relativo a Elétrica Interruptores."
-        es: "Declara que es un requisito relacionado con interruptores eléctricos."
-        en: "Declare that it is a requirement related to Electrical Switches."
-
-    - Classe: BR.I.Elétrica.Quadro
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Específico
-      Definição:
-        pt: "Declara que é um Requisito relativo a Elétrica Quadros."
-        es: "Declara que es un requisito relacionado con quadros e tableros eléctricos."
-        en: "Declare that it is a Requirement related to Electrical Frames."
-
-    - Classe: BR.I.Elétrica.SPDA
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Específico
-      Definição:
-        pt: "Declara que é um Requisito relativo a SPDA."
-        es: "Declara que es un requisito relacionado con descargas atmosféricas SPDA."
-        en: "Declare that it is a requirement related to SPDA."
-
-    - Classe: BR.I.Elétrica.Tomada
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Específico
-      Definição:
-        pt: "Declara que é um Requisito relativo a Elétrica Tomadas."
-        es: "Declara que es un requisito relacionado con enchufes eléctricos."
-        en: "Declare that it is a Requirement related to electrical outlets."
-
-    - Classe: BR.I.Esgoto.Caixa
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Específico
-      Definição:
-        pt: "Declara que é um Requisito relativo a Esgotos Caixas."
-        es: "Declara que es un requisito relacionado con cajas de desagües."
-        en: "Declare that it is a Requirement related to Sewage Boxes."
-
-    - Classe: BR.I.Esgoto.Equipamento
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Específico
-      Definição:
-        pt: "Declara que é um Requisito relativo a Equipamento Sanitário."
-        es: "Declara que es un requisito relacionado con equipamiento sanitario."
-        en: "Declare that it is a Requirement related to Sanitary Equipment."
-
-    - Classe: BR.I.Luminotécnica
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Específico
-      Definição:
-        pt: "Declara que é um Requisito relativo a elementos de Luminotécnica."
-        es: "Declara que es un requisito relacionado con técnicas de iluminación."
-        en: "Declare that it is a Requirement related to lighting technics."
-
-    - Classe: BR.I.Tubulação.Conexão
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Específico
-      Definição:
-        pt: "Declara que é um Requisito relativo a Hidráulica Conexões."
-        es: "Declara que es un requisito relacionado con conexiones hidráulicas."
-        en: "Declare that it is a Requirement related to Hydraulic Connections."
-
-    - Classe: BR.I.Tubulação.Registro
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Específico
-      Definição:
-        pt: "Declara que é um Requisito relativo a Hidráulica Válvulas e Registros."
-        es: "Declara que es un requisito relacionado con registros y válvulas hidráulicas."
-        en: "Declare that it is a requirement related to Hydraulic Valves and Valves."
-
-    - Classe: BR.I.Tubulação.Reservatório
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Específico
-      Definição:
-        pt: "Declara que é um Requisito relativo a Hidráulica Reservatórios."
-        es: "Declara que es un requisito relacionado con tanques de agua."
-        en: "Declare that it is a Requirement related to Hydraulic Reservoirs."
-
-    - Classe: BR.I.Tubulação.Tubo
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Específico
-      Definição:
-        pt: "Declara que é um Requisito relativo a Hidráulica Tubulações."
-        es: "Declara que es un requisito relacionado con tuberías hidráulicas."
-        en: "Declare that it is a requirement related to Hydraulic Pipelines."
-
-    - Classe: BR.P.Incêndio.Combate
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Específico
-      Definição:
-        pt: "Declara que é um Requisito relativo a Incêndio Combate."
-        es: "Declara que es un requisito relacionado con dispositivos de combate a incendios."
-        en: "Declare that it is a Requirement related to Fire Fighting."
-
-    - Classe: BR.P.Incêndio.Detector
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Específico
-      Definição:
-        pt: "Declara que é um Requisito relativo a Incêndio Detectores."
-        es: "Declara que es un requisito relacionado con detectores para el combate a incendio."
-        en: "Declare that it is a Requirement related to Fire Detectors."
-
-    - Classe: BR.Predial
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Disciplinar
-      Definição:
-        pt: "Declara que é uma Especificação Predial catalogada pela da Estratégia Nacional BIM BR."
-        es: "Declara que es una Especificación de Edificio catalogada por la Estrategia Nacional BIM BR."
-        en: "Declare that it is a Building Specification cataloged by the National BIM BR Strategy."
-
-    - Classe: BR.Espacial
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Disciplinar
-      Definição:
-        pt: "Declara que é uma Especificação Espacial Funcional catalogada pela da Estratégia Nacional BIM BR."
-        es: "Declara que es una Especificación Espacial Funcional catalogada por la Estrategia Nacional BIM BR."
-        en: "Declare that it is a Functional Spatial Specification cataloged by the National BIM BR Strategy."
-
-    - Classe: BR.Terreno
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Disciplinar
-      Definição:
-        pt: "Declara que é uma Especificação do Terreno catalogado pela da Estratégia Nacional BIM BR."
-        es: "Declara que es una Especificación del Terreno catalogada por la Estrategia Nacional BIM BR."
-        en: "Declare that it is a Site Specification cataloged by the National BIM BR Strategy."
-
-    - Classe: BR.Geo
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Disciplinar
-      Definição:
-        pt: "Declara que é uma Especificação de Georreferenciamento (GIS) catalogado pela da Estratégia Nacional BIM BR."
-        es: "Declara que es una Especificación de Georreferenciación (GIS) catalogada por la Estrategia Nacional BIM BR."
-        en: "Declare that it is a GIS Specification cataloged by the National BIM BR Strategy."
-
-    - Classe: BR.Projetual
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Disciplinar
-      Definição:
-        pt: "Declara que é uma Especificação de Projeto catalogado pela da Estratégia Nacional BIM BR."
-        es: "Declara que es una Especificación de Proyecto catalogada por la Estrategia Nacional BIM BR."
-        en: "Declare that it is a Project Specification cataloged by the National BIM BR Strategy."
-
-    - Classe: BR.Luminotécnica
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Disciplinar
-      Definição:
-        pt: "Declara que é uma Especificação de Luminitécnica catalogada pela da Estratégia Nacional BIM BR."
-        es: "Declara que es una Especificación de Luminitechnics catalogada por la Estrategia Nacional BIM BR."
-        en: "Declares that it is a Luminitechnics Specification cataloged by the National BIM BR Strategy."
-
-    - Classe: BR.Incêndio
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Disciplinar
-      Definição:
-        pt: "Declara que é uma Especificação de Incêndio catalogado pela da Estratégia Nacional BIM BR."
-        es: "Declara que es una Especificación de Incendio catalogada por la Estrategia Nacional BIM BR."
-        en: "Declares that it is a Fire Specification cataloged by the National BIM BR Strategy."
-
-    - Classe: BR.Prot.Atmosférica
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Disciplinar
-      Definição:
-        pt: "Declara que é uma Especificação de Proteção Atmosférica catalogada pela da Estratégia Nacional BIM BR."
-        es: "Declara que es una Especificación de Protección Atmosférica catalogada por la Estrategia Nacional BIM BR."
-        en: "Declares that it is an Atmospheric Protection Specification cataloged by the National BIM BR Strategy."
-
-    - Classe: BR.Arquitetura
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Disciplinar
-      Definição:
-        pt: "Declara que é uma Especificação de Arquitetura catalogado pela da Estratégia Nacional BIM BR."
-        es: "Declara que es una Especificación de Arquitectura catalogada por la Estrategia Nacional BIM BR."
-        en: "Declares that it is an Architecture Specification cataloged by the National BIM Strategy BR."
-
-    - Classe: BR.Estrutura
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Disciplinar
-      Definição:
-        pt: "Declara que é uma Especificação de Estrutura catalogado pela da Estratégia Nacional BIM BR."
-        es: "Declara que es una Especificación de Estructura catalogada por la Estrategia Nacional BIM BR."
-        en: "Declares that it is a Structure Specification cataloged by the National BIM Strategy BR."
-
-    - Classe: BR.Instalação
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Disciplinar
-      Definição:
-        pt: "Declara que é uma Especificação de Instalação catalogado pela da Estratégia Nacional BIM BR."
-        es: "Declara que es una Especificación de Instalación catalogada por la Estrategia Nacional BIM BR."
-        en: "Declares that it is an Installation Specification cataloged by the National BIM BR Strategy."
-
   Individuos:
     - Indivíduo:
         nome: BR_NACIONAL
@@ -7169,7 +5767,6 @@ Ontologia:
           ids.entidade.classe: "IFCROOF"
           ids.cardinalidade.min: "1"
           ids.cardinalidade.max: "unbounded"
-          req.atributo.nome: "null"
           req.cardinalidade: "required"
           req.classificação.sistema: "NBR-15965-3E"
           req.classificação.código: "Regex 3E\.14\.04(\.[0-9]{2})*"
@@ -7189,7 +5786,6 @@ Ontologia:
           ids.entidade.classe: "IFCROOF"
           ids.cardinalidade.min: "1"
           ids.cardinalidade.max: "unbounded"
-          req.atributo.nome: "null"
           req.cardinalidade: "required"
           req.classificação.sistema: "NBR-15965-3E"
           req.classificação.código: "Regex 3E\.14\.04(\.[0-9]{2})*"
@@ -7209,7 +5805,6 @@ Ontologia:
           ids.entidade.classe: "IFCROOF"
           ids.cardinalidade.min: "1"
           ids.cardinalidade.max: "unbounded"
-          req.atributo.nome: "null"
           req.cardinalidade: "required"
           req.classificação.sistema: "NBR-15965-3E"
           req.classificação.código: "Regex 3E\.14\.04(\.[0-9]{2})*"
@@ -7229,7 +5824,6 @@ Ontologia:
           ids.entidade.classe: "IFCROOF"
           ids.cardinalidade.min: "1"
           ids.cardinalidade.max: "unbounded"
-          req.atributo.nome: "null"
           req.cardinalidade: "required"
           req.classificação.sistema: "NBR-15965-3E"
           req.classificação.código: "Regex 3E\.14\.04(\.[0-9]{2})*"
@@ -7249,7 +5843,6 @@ Ontologia:
           ids.entidade.classe: "IFCROOF"
           ids.cardinalidade.min: "1"
           ids.cardinalidade.max: "unbounded"
-          req.atributo.nome: "null"
           req.cardinalidade: "required"
           req.classificação.sistema: "NBR-15965-3E"
           req.classificação.código: "Regex 3E\.14\.04(\.[0-9]{2})*"
@@ -7269,7 +5862,6 @@ Ontologia:
           ids.entidade.classe: "IFCROOF"
           ids.cardinalidade.min: "1"
           ids.cardinalidade.max: "unbounded"
-          req.atributo.nome: "null"
           req.cardinalidade: "required"
           req.classificação.sistema: "NBR-15965-3E"
           req.classificação.código: "Regex 3E\.14\.04(\.[0-9]{2})*"
@@ -7442,6 +6034,7 @@ Ontologia:
           req.instrução: "Em Fase: F3 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F3 - Requisito: de localização."
           req.pset: "Pset_RoofCommon"
           req.propriedade.nome: "IsExternal"
+          req.dado.tipo: "IFCBOOLEAN"
           req.propriedade.valor: "TRUE"
 
     - Indivíduo:
@@ -7462,6 +6055,7 @@ Ontologia:
           req.instrução: "Em Fase: F4 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F4 - Requisito: de localização."
           req.pset: "Pset_RoofCommon"
           req.propriedade.nome: "IsExternal"
+          req.dado.tipo: "IFCBOOLEAN"
           req.propriedade.valor: "TRUE"
 
     - Indivíduo:
@@ -7482,6 +6076,7 @@ Ontologia:
           req.instrução: "Em Fase: F5 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F5 - Requisito: de localização."
           req.pset: "Pset_RoofCommon"
           req.propriedade.nome: "IsExternal"
+          req.dado.tipo: "IFCBOOLEAN"
           req.propriedade.valor: "TRUE"
 
     - Indivíduo:
@@ -7502,6 +6097,7 @@ Ontologia:
           req.instrução: "Em Fase: F6 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F6 - Requisito: de localização."
           req.pset: "Pset_RoofCommon"
           req.propriedade.nome: "IsExternal"
+          req.dado.tipo: "IFCBOOLEAN"
           req.propriedade.valor: "TRUE"
 
     - Indivíduo:
@@ -7522,6 +6118,7 @@ Ontologia:
           req.instrução: "Em Fase: F4 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F4 - Requisito: de área neta."
           req.pset: "Qto_RoofBaseQuantities"
           req.propriedade.nome: "NetArea"
+          req.dado.tipo: "IFCAREAMEASURE"
           req.propriedade.valor: "exigido"
 
     - Indivíduo:
@@ -7542,6 +6139,7 @@ Ontologia:
           req.instrução: "Em Fase: F5 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F5 - Requisito: de área neta."
           req.pset: "Qto_RoofBaseQuantities"
           req.propriedade.nome: "NetArea"
+          req.dado.tipo: "IFCAREAMEASURE"
           req.propriedade.valor: "exigido"
 
     - Indivíduo:
@@ -7562,6 +6160,7 @@ Ontologia:
           req.instrução: "Em Fase: F6 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F6 - Requisito: de área neta."
           req.pset: "Qto_RoofBaseQuantities"
           req.propriedade.nome: "NetArea"
+          req.dado.tipo: "IFCAREAMEASURE"
           req.propriedade.valor: "exigido"
 
     - Indivíduo:
@@ -7582,6 +6181,7 @@ Ontologia:
           req.instrução: "Em Fase: F3 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F3 - Requisito: de área projetada."
           req.pset: "Qto_RoofBaseQuantities"
           req.propriedade.nome: "ProjectedArea"
+          req.dado.tipo: "IFCAREAMEASURE"
           req.propriedade.valor: "exigido"
 
     - Indivíduo:
@@ -7602,6 +6202,7 @@ Ontologia:
           req.instrução: "Em Fase: F4 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F4 - Requisito: de área projetada."
           req.pset: "Qto_RoofBaseQuantities"
           req.propriedade.nome: "ProjectedArea"
+          req.dado.tipo: "IFCAREAMEASURE"
           req.propriedade.valor: "exigido"
 
     - Indivíduo:
@@ -7622,6 +6223,7 @@ Ontologia:
           req.instrução: "Em Fase: F5 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F5 - Requisito: de área projetada."
           req.pset: "Qto_RoofBaseQuantities"
           req.propriedade.nome: "ProjectedArea"
+          req.dado.tipo: "IFCAREAMEASURE"
           req.propriedade.valor: "exigido"
 
     - Indivíduo:
@@ -7642,6 +6244,7 @@ Ontologia:
           req.instrução: "Em Fase: F6 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F6 - Requisito: de área projetada."
           req.pset: "Qto_RoofBaseQuantities"
           req.propriedade.nome: "ProjectedArea"
+          req.dado.tipo: "IFCAREAMEASURE"
           req.propriedade.valor: "exigido"
 
     - Indivíduo:
@@ -7650,13 +6253,1344 @@ Ontologia:
         Fatos:
           é.pertencente.a: "BR_Req_Nacional"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Conteiner de especificação de Escadas do projeto. Em Fase de desenvolvimento."
+          ids.descrição: "Conteiner de especificação de Escadas do projeto. Em Fase de revisão."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSTAIR"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - BR_Req_de_Escada"
-          ids.nome: "Requisitos de Escada"
-          req.instrução: "Conteiner de especificação de Escadas do projeto. Em Fase de desenvolvimento."
+          ids.nome: "Requisitos de Escadas"
+          req.instrução: "Conteiner de especificação de Escadas do projeto. Em Fase de revisão."
+
+    - Indivíduo:
+        nome: Req_ESC_001
+        classe: BR.A.Escada
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Escada"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F3 - Código: A-08 - Objeto: Escada IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCSTAIR"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_ESC_001"
+          ids.nome: "Requisito de Escada"
+          req.instrução: "Em Fase: F3 - Código: A-08 - Objeto: Escada IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
+          req.pset: "CPset_ArquiteturaCustomizados"
+          req.propriedade.nome: "CodigoEAP"
+          req.propriedade.tipo: "IFCLABEL"
+          req.propriedade.valor: "[ RQ-6.15 | EAP | U-06 | U-08 | U-09 | U-10 ]"
+
+    - Indivíduo:
+        nome: Req_ESC_002
+        classe: BR.A.Escada
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Escada"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F4 - Código: A-08 - Objeto: Escada IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCSTAIR"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_ESC_002"
+          ids.nome: "Requisito de Escada"
+          req.instrução: "Em Fase: F4 - Código: A-08 - Objeto: Escada IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
+          req.pset: "CPset_ArquiteturaCustomizados"
+          req.propriedade.nome: "CodigoEAP"
+          req.propriedade.tipo: "IFCLABEL"
+          req.propriedade.valor: "[ RQ-6.15 | EAP | U-06 | U-08 | U-09 | U-10 ]"
+
+    - Indivíduo:
+        nome: Req_ESC_003
+        classe: BR.A.Escada
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Escada"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F5 - Código: A-08 - Objeto: Escada IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCSTAIR"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_ESC_003"
+          ids.nome: "Requisito de Escada"
+          req.instrução: "Em Fase: F5 - Código: A-08 - Objeto: Escada IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
+          req.pset: "CPset_ArquiteturaCustomizados"
+          req.propriedade.nome: "CodigoEAP"
+          req.propriedade.tipo: "IFCLABEL"
+          req.propriedade.valor: "[ RQ-6.15 | EAP | U-06 | U-08 | U-09 | U-10 ]"
+
+    - Indivíduo:
+        nome: Req_ESC_004
+        classe: BR.A.Escada
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Escada"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F5 - Código: A-08 - Objeto: Escada IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCSTAIR"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_ESC_004"
+          ids.nome: "Requisito de Escada"
+          req.instrução: "Em Fase: F5 - Código: A-08 - Objeto: Escada IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
+          req.pset: "CPset_ArquiteturaCustomizados"
+          req.propriedade.nome: "StatusExecucao"
+          req.propriedade.tipo: "IFCLABEL"
+          req.propriedade.valor: "[ RQ-10.14 | CEX | U-10 ]"
+
+    - Indivíduo:
+        nome: Req_ESC_005
+        classe: BR.A.Escada
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Escada"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F5 - Código: A-08 - Objeto: Escada IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCSTAIR"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_ESC_005"
+          ids.nome: "Requisito de Escada"
+          req.instrução: "Em Fase: F5 - Código: A-08 - Objeto: Escada IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
+          req.pset: "CPset_ArquiteturaCustomizados"
+          req.propriedade.nome: "DataConclusao"
+          req.propriedade.tipo: "IFCLABEL"
+          req.propriedade.valor: "[ RQ-10.14 | CEX | U-10 ]"
+
+    - Indivíduo:
+        nome: Req_ESC_006
+        classe: BR.A.Escada
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Escada"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F6 - Código: A-08 - Objeto: Escada IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCSTAIR"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_ESC_006"
+          ids.nome: "Requisito de Escada"
+          req.instrução: "Em Fase: F6 - Código: A-08 - Objeto: Escada IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
+          req.pset: "CPset_ArquiteturaCustomizados"
+          req.propriedade.nome: "CodigoEAP"
+          req.propriedade.tipo: "IFCLABEL"
+          req.propriedade.valor: "[ RQ-6.15 | EAP | U-06 | U-08 | U-09 | U-10 ]"
+
+    - Indivíduo:
+        nome: Req_ESC_007
+        classe: BR.A.Escada
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Escada"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F6 - Código: A-08 - Objeto: Escada IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCSTAIR"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_ESC_007"
+          ids.nome: "Requisito de Escada"
+          req.instrução: "Em Fase: F6 - Código: A-08 - Objeto: Escada IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
+          req.pset: "CPset_ArquiteturaCustomizados"
+          req.propriedade.nome: "StatusExecucao"
+          req.propriedade.tipo: "IFCLABEL"
+          req.propriedade.valor: "[ RQ-10.14 | CEX | U-10 ]"
+
+    - Indivíduo:
+        nome: Req_ESC_008
+        classe: BR.A.Escada
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Escada"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F6 - Código: A-08 - Objeto: Escada IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCSTAIR"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_ESC_008"
+          ids.nome: "Requisito de Escada"
+          req.instrução: "Em Fase: F6 - Código: A-08 - Objeto: Escada IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
+          req.pset: "CPset_ArquiteturaCustomizados"
+          req.propriedade.nome: "DataConclusao"
+          req.propriedade.tipo: "IFCLABEL"
+          req.propriedade.valor: "[ RQ-10.14 | CEX | U-10 ]"
+
+    - Indivíduo:
+        nome: Req_ESC_009
+        classe: BR.A.Escada
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Escada"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F0 - Código: A-08 - Objeto: Escada Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCSTAIR"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "GlobalId"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_ESC_009"
+          ids.nome: "Requisito de Escada"
+          req.instrução: "Em Fase: F0 - Código: A-08 - Objeto: Escada Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+
+    - Indivíduo:
+        nome: Req_ESC_010
+        classe: BR.A.Escada
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Escada"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F0 - Código: A-08 - Objeto: Escada - Requisito: Atributo exigido."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCSTAIR"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "Name"
+          req.atributo.valor: "Atributo exigido"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_ESC_010"
+          ids.nome: "Requisito de Escada"
+          req.instrução: "Em Fase: F0 - Código: A-08 - Objeto: Escada - Requisito: Atributo exigido."
+
+    - Indivíduo:
+        nome: Req_ESC_011
+        classe: BR.A.Escada
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Escada"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F0 - Código: A-08 - Objeto: Escada - Requisito: Atributo exigido."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCSTAIR"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "PredefinedType"
+          req.atributo.valor: "Atributo exigido"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_ESC_011"
+          ids.nome: "Requisito de Escada"
+          req.instrução: "Em Fase: F0 - Código: A-08 - Objeto: Escada - Requisito: Atributo exigido."
+
+    - Indivíduo:
+        nome: Req_ESC_012
+        classe: BR.A.Escada
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Escada"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F2 - Código: A-08 - Objeto: Escada Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCSTAIR"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "GlobalId"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_ESC_012"
+          ids.nome: "Requisito de Escada"
+          req.instrução: "Em Fase: F2 - Código: A-08 - Objeto: Escada Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+
+    - Indivíduo:
+        nome: Req_ESC_013
+        classe: BR.A.Escada
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Escada"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F2 - Código: A-08 - Objeto: Escada - Requisito: Atributo exigido."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCSTAIR"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "Name"
+          req.atributo.valor: "Atributo exigido"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_ESC_013"
+          ids.nome: "Requisito de Escada"
+          req.instrução: "Em Fase: F2 - Código: A-08 - Objeto: Escada - Requisito: Atributo exigido."
+
+    - Indivíduo:
+        nome: Req_ESC_014
+        classe: BR.A.Escada
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Escada"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F3 - Código: A-08 - Objeto: Escada Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCSTAIR"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "GlobalId"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_ESC_014"
+          ids.nome: "Requisito de Escada"
+          req.instrução: "Em Fase: F3 - Código: A-08 - Objeto: Escada Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+
+    - Indivíduo:
+        nome: Req_ESC_015
+        classe: BR.A.Escada
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Escada"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F3 - Código: A-08 - Objeto: Escada - Requisito: Atributo exigido."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCSTAIR"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "Name"
+          req.atributo.valor: "Atributo exigido"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_ESC_015"
+          ids.nome: "Requisito de Escada"
+          req.instrução: "Em Fase: F3 - Código: A-08 - Objeto: Escada - Requisito: Atributo exigido."
+
+    - Indivíduo:
+        nome: Req_ESC_016
+        classe: BR.A.Escada
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Escada"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F3 - Código: A-08 - Objeto: Escada - Requisito: Atributo exigido."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCSTAIR"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "PredefinedType"
+          req.atributo.valor: "Atributo exigido"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_ESC_016"
+          ids.nome: "Requisito de Escada"
+          req.instrução: "Em Fase: F3 - Código: A-08 - Objeto: Escada - Requisito: Atributo exigido."
+
+    - Indivíduo:
+        nome: Req_ESC_017
+        classe: BR.A.Escada
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Escada"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F4 - Código: A-08 - Objeto: Escada Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCSTAIR"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "GlobalId"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_ESC_017"
+          ids.nome: "Requisito de Escada"
+          req.instrução: "Em Fase: F4 - Código: A-08 - Objeto: Escada Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+
+    - Indivíduo:
+        nome: Req_ESC_018
+        classe: BR.A.Escada
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Escada"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F4 - Código: A-08 - Objeto: Escada - Requisito: Atributo exigido."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCSTAIR"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "Name"
+          req.atributo.valor: "Atributo exigido"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_ESC_018"
+          ids.nome: "Requisito de Escada"
+          req.instrução: "Em Fase: F4 - Código: A-08 - Objeto: Escada - Requisito: Atributo exigido."
+
+    - Indivíduo:
+        nome: Req_ESC_019
+        classe: BR.A.Escada
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Escada"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F4 - Código: A-08 - Objeto: Escada - Requisito: Atributo exigido."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCSTAIR"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "PredefinedType"
+          req.atributo.valor: "Atributo exigido"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_ESC_019"
+          ids.nome: "Requisito de Escada"
+          req.instrução: "Em Fase: F4 - Código: A-08 - Objeto: Escada - Requisito: Atributo exigido."
+
+    - Indivíduo:
+        nome: Req_ESC_020
+        classe: BR.A.Escada
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Escada"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F5 - Código: A-08 - Objeto: Escada Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCSTAIR"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "GlobalId"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_ESC_020"
+          ids.nome: "Requisito de Escada"
+          req.instrução: "Em Fase: F5 - Código: A-08 - Objeto: Escada Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+
+    - Indivíduo:
+        nome: Req_ESC_021
+        classe: BR.A.Escada
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Escada"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F5 - Código: A-08 - Objeto: Escada - Requisito: Atributo exigido."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCSTAIR"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "Name"
+          req.atributo.valor: "Atributo exigido"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_ESC_021"
+          ids.nome: "Requisito de Escada"
+          req.instrução: "Em Fase: F5 - Código: A-08 - Objeto: Escada - Requisito: Atributo exigido."
+
+    - Indivíduo:
+        nome: Req_ESC_022
+        classe: BR.A.Escada
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Escada"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F5 - Código: A-08 - Objeto: Escada - Requisito: Atributo exigido."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCSTAIR"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "PredefinedType"
+          req.atributo.valor: "Atributo exigido"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_ESC_022"
+          ids.nome: "Requisito de Escada"
+          req.instrução: "Em Fase: F5 - Código: A-08 - Objeto: Escada - Requisito: Atributo exigido."
+
+    - Indivíduo:
+        nome: Req_ESC_023
+        classe: BR.A.Escada
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Escada"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F6 - Código: A-08 - Objeto: Escada Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCSTAIR"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "GlobalId"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_ESC_023"
+          ids.nome: "Requisito de Escada"
+          req.instrução: "Em Fase: F6 - Código: A-08 - Objeto: Escada Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+
+    - Indivíduo:
+        nome: Req_ESC_024
+        classe: BR.A.Escada
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Escada"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F6 - Código: A-08 - Objeto: Escada - Requisito: Atributo exigido."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCSTAIR"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "Name"
+          req.atributo.valor: "Atributo exigido"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_ESC_024"
+          ids.nome: "Requisito de Escada"
+          req.instrução: "Em Fase: F6 - Código: A-08 - Objeto: Escada - Requisito: Atributo exigido."
+
+    - Indivíduo:
+        nome: Req_ESC_025
+        classe: BR.A.Escada
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Escada"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F6 - Código: A-08 - Objeto: Escada - Requisito: Atributo exigido."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCSTAIR"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "PredefinedType"
+          req.atributo.valor: "Atributo exigido"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_ESC_025"
+          ids.nome: "Requisito de Escada"
+          req.instrução: "Em Fase: F6 - Código: A-08 - Objeto: Escada - Requisito: Atributo exigido."
+
+    - Indivíduo:
+        nome: Req_ESC_026
+        classe: BR.A.Escada
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Escada"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F7 - Código: A-08 - Objeto: Escada Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCSTAIR"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "GlobalId"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_ESC_026"
+          ids.nome: "Requisito de Escada"
+          req.instrução: "Em Fase: F7 - Código: A-08 - Objeto: Escada Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+
+    - Indivíduo:
+        nome: Req_ESC_027
+        classe: BR.A.Escada
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Escada"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F7 - Código: A-08 - Objeto: Escada - Requisito: Atributo exigido."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCSTAIR"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "Name"
+          req.atributo.valor: "Atributo exigido"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_ESC_027"
+          ids.nome: "Requisito de Escada"
+          req.instrução: "Em Fase: F7 - Código: A-08 - Objeto: Escada - Requisito: Atributo exigido."
+
+    - Indivíduo:
+        nome: Req_ESC_028
+        classe: BR.A.Escada
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Escada"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F7 - Código: A-08 - Objeto: Escada - Requisito: Atributo exigido."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCSTAIR"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "PredefinedType"
+          req.atributo.valor: "Atributo exigido"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_ESC_028"
+          ids.nome: "Requisito de Escada"
+          req.instrução: "Em Fase: F7 - Código: A-08 - Objeto: Escada - Requisito: Atributo exigido."
+
+    - Indivíduo:
+        nome: Req_ESC_029
+        classe: BR.A.Escada
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Escada"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F0 - Código: A-08 - Objeto: Escada - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCSTAIR"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          req.classificação.sistema: "ABNT 3E"
+          req.classificação.código: "Regex"
+          ids.id: "BIM_BR - Req_ESC_029"
+          ids.nome: "Requisito de Escada"
+          req.instrução: "Em Fase: F0 - Código: A-08 - Objeto: Escada - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+
+    - Indivíduo:
+        nome: Req_ESC_030
+        classe: BR.A.Escada
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Escada"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F3 - Código: A-08 - Objeto: Escada - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCSTAIR"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          req.classificação.sistema: "ABNT 3E"
+          req.classificação.código: "Regex"
+          ids.id: "BIM_BR - Req_ESC_030"
+          ids.nome: "Requisito de Escada"
+          req.instrução: "Em Fase: F3 - Código: A-08 - Objeto: Escada - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+
+    - Indivíduo:
+        nome: Req_ESC_031
+        classe: BR.A.Escada
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Escada"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F4 - Código: A-08 - Objeto: Escada - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCSTAIR"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          req.classificação.sistema: "ABNT 3E"
+          req.classificação.código: "Regex"
+          ids.id: "BIM_BR - Req_ESC_031"
+          ids.nome: "Requisito de Escada"
+          req.instrução: "Em Fase: F4 - Código: A-08 - Objeto: Escada - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+
+    - Indivíduo:
+        nome: Req_ESC_032
+        classe: BR.A.Escada
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Escada"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F5 - Código: A-08 - Objeto: Escada - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCSTAIR"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          req.classificação.sistema: "ABNT 3E"
+          req.classificação.código: "Regex"
+          ids.id: "BIM_BR - Req_ESC_032"
+          ids.nome: "Requisito de Escada"
+          req.instrução: "Em Fase: F5 - Código: A-08 - Objeto: Escada - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+
+    - Indivíduo:
+        nome: Req_ESC_033
+        classe: BR.A.Escada
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Escada"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F6 - Código: A-08 - Objeto: Escada - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCSTAIR"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          req.classificação.sistema: "ABNT 3E"
+          req.classificação.código: "Regex"
+          ids.id: "BIM_BR - Req_ESC_033"
+          ids.nome: "Requisito de Escada"
+          req.instrução: "Em Fase: F6 - Código: A-08 - Objeto: Escada - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+
+    - Indivíduo:
+        nome: Req_ESC_034
+        classe: BR.A.Escada
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Escada"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F7 - Código: A-08 - Objeto: Escada - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCSTAIR"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          req.classificação.sistema: "ABNT 3E"
+          req.classificação.código: "Regex"
+          ids.id: "BIM_BR - Req_ESC_034"
+          ids.nome: "Requisito de Escada"
+          req.instrução: "Em Fase: F7 - Código: A-08 - Objeto: Escada - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+
+    - Indivíduo:
+        nome: Req_ESC_035
+        classe: BR.A.Escada
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Escada"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F0 - Código: A-08 - Objeto: Escada - Requisito: Parte de Andar."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCSTAIR"
+          req.parte.de: "IFCRELCONTAINEDINSPATIALSTRUCTURE"
+          req.relativo.de: "IFCBUILDINGSTOREY"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_ESC_035"
+          ids.nome: "Requisito de Escada"
+          req.instrução: "Em Fase: F0 - Código: A-08 - Objeto: Escada - Requisito: Parte de Andar."
+
+    - Indivíduo:
+        nome: Req_ESC_036
+        classe: BR.A.Escada
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Escada"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F2 - Código: A-08 - Objeto: Escada - Requisito: Parte de Andar."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCSTAIR"
+          req.parte.de: "IFCRELCONTAINEDINSPATIALSTRUCTURE"
+          req.relativo.de: "IFCBUILDINGSTOREY"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_ESC_036"
+          ids.nome: "Requisito de Escada"
+          req.instrução: "Em Fase: F2 - Código: A-08 - Objeto: Escada - Requisito: Parte de Andar."
+
+    - Indivíduo:
+        nome: Req_ESC_037
+        classe: BR.A.Escada
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Escada"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F3 - Código: A-08 - Objeto: Escada - Requisito: Parte de Andar."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCSTAIR"
+          req.parte.de: "IFCRELCONTAINEDINSPATIALSTRUCTURE"
+          req.relativo.de: "IFCBUILDINGSTOREY"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_ESC_037"
+          ids.nome: "Requisito de Escada"
+          req.instrução: "Em Fase: F3 - Código: A-08 - Objeto: Escada - Requisito: Parte de Andar."
+
+    - Indivíduo:
+        nome: Req_ESC_038
+        classe: BR.A.Escada
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Escada"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F4 - Código: A-08 - Objeto: Escada - Requisito: Parte de Andar."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCSTAIR"
+          req.parte.de: "IFCRELCONTAINEDINSPATIALSTRUCTURE"
+          req.relativo.de: "IFCBUILDINGSTOREY"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_ESC_038"
+          ids.nome: "Requisito de Escada"
+          req.instrução: "Em Fase: F4 - Código: A-08 - Objeto: Escada - Requisito: Parte de Andar."
+
+    - Indivíduo:
+        nome: Req_ESC_039
+        classe: BR.A.Escada
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Escada"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F5 - Código: A-08 - Objeto: Escada - Requisito: Parte de Andar."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCSTAIR"
+          req.parte.de: "IFCRELCONTAINEDINSPATIALSTRUCTURE"
+          req.relativo.de: "IFCBUILDINGSTOREY"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_ESC_039"
+          ids.nome: "Requisito de Escada"
+          req.instrução: "Em Fase: F5 - Código: A-08 - Objeto: Escada - Requisito: Parte de Andar."
+
+    - Indivíduo:
+        nome: Req_ESC_040
+        classe: BR.A.Escada
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Escada"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F6 - Código: A-08 - Objeto: Escada - Requisito: Parte de Andar."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCSTAIR"
+          req.parte.de: "IFCRELCONTAINEDINSPATIALSTRUCTURE"
+          req.relativo.de: "IFCBUILDINGSTOREY"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_ESC_040"
+          ids.nome: "Requisito de Escada"
+          req.instrução: "Em Fase: F6 - Código: A-08 - Objeto: Escada - Requisito: Parte de Andar."
+
+    - Indivíduo:
+        nome: Req_ESC_041
+        classe: BR.A.Escada
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Escada"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F7 - Código: A-08 - Objeto: Escada - Requisito: Parte de Andar."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCSTAIR"
+          req.parte.de: "IFCRELCONTAINEDINSPATIALSTRUCTURE"
+          req.relativo.de: "IFCBUILDINGSTOREY"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_ESC_041"
+          ids.nome: "Requisito de Escada"
+          req.instrução: "Em Fase: F7 - Código: A-08 - Objeto: Escada - Requisito: Parte de Andar."
+
+    - Indivíduo:
+        nome: Req_ESC_042
+        classe: BR.A.Escada
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Escada"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F0 - Código: A-08 - Objeto: Escada - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCSTAIR"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "G·3D·A"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_ESC_042"
+          ids.nome: "Requisito de Escada"
+          req.instrução: "Em Fase: F0 - Código: A-08 - Objeto: Escada - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+
+    - Indivíduo:
+        nome: Req_ESC_043
+        classe: BR.A.Escada
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Escada"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F2 - Código: A-08 - Objeto: Escada - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCSTAIR"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "G·3D·R"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_ESC_043"
+          ids.nome: "Requisito de Escada"
+          req.instrução: "Em Fase: F2 - Código: A-08 - Objeto: Escada - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+
+    - Indivíduo:
+        nome: Req_ESC_044
+        classe: BR.A.Escada
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Escada"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F3 - Código: A-08 - Objeto: Escada - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCSTAIR"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "G·3D·A"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_ESC_044"
+          ids.nome: "Requisito de Escada"
+          req.instrução: "Em Fase: F3 - Código: A-08 - Objeto: Escada - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+
+    - Indivíduo:
+        nome: Req_ESC_045
+        classe: BR.A.Escada
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Escada"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F4 - Código: A-08 - Objeto: Escada - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCSTAIR"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "E·3D·A"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_ESC_045"
+          ids.nome: "Requisito de Escada"
+          req.instrução: "Em Fase: F4 - Código: A-08 - Objeto: Escada - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+
+    - Indivíduo:
+        nome: Req_ESC_046
+        classe: BR.A.Escada
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Escada"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F5 - Código: A-08 - Objeto: Escada - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCSTAIR"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "E·3D·A"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_ESC_046"
+          ids.nome: "Requisito de Escada"
+          req.instrução: "Em Fase: F5 - Código: A-08 - Objeto: Escada - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+
+    - Indivíduo:
+        nome: Req_ESC_047
+        classe: BR.A.Escada
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Escada"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F6 - Código: A-08 - Objeto: Escada - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCSTAIR"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "E·3D·A"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_ESC_047"
+          ids.nome: "Requisito de Escada"
+          req.instrução: "Em Fase: F6 - Código: A-08 - Objeto: Escada - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+
+    - Indivíduo:
+        nome: Req_ESC_048
+        classe: BR.A.Escada
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Escada"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F7 - Código: A-08 - Objeto: Escada - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCSTAIR"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "E·3D·A"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_ESC_048"
+          ids.nome: "Requisito de Escada"
+          req.instrução: "Em Fase: F7 - Código: A-08 - Objeto: Escada - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+
+    - Indivíduo:
+        nome: Req_ESC_049
+        classe: BR.A.Escada
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Escada"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F3 - Código: A-08 - Objeto: Escada - Requisito: NumberOfRiser."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCSTAIR"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_ESC_049"
+          ids.nome: "Requisito de Escada"
+          req.instrução: "Em Fase: F3 - Código: A-08 - Objeto: Escada - Requisito: NumberOfRiser."
+          req.pset: "Pset_StairCommon"
+          req.propriedade.nome: "NumberOfRiser"
+          req.propriedade.tipo: "IFCCOUNTMEASURE"
+          req.propriedade.valor: "maior a 0"
+
+    - Indivíduo:
+        nome: Req_ESC_050
+        classe: BR.A.Escada
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Escada"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F3 - Código: A-08 - Objeto: Escada - Requisito: RiserHeight."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCSTAIR"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_ESC_050"
+          ids.nome: "Requisito de Escada"
+          req.instrução: "Em Fase: F3 - Código: A-08 - Objeto: Escada - Requisito: RiserHeight."
+          req.pset: "Pset_StairCommon"
+          req.propriedade.nome: "RiserHeight"
+          req.propriedade.tipo: "IFCPOSITIVELENGTHMEASURE"
+          req.propriedade.valor: "maior a 0"
+
+    - Indivíduo:
+        nome: Req_ESC_051
+        classe: BR.A.Escada
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Escada"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F3 - Código: A-08 - Objeto: Escada - Requisito: TreadLength."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCSTAIR"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_ESC_051"
+          ids.nome: "Requisito de Escada"
+          req.instrução: "Em Fase: F3 - Código: A-08 - Objeto: Escada - Requisito: TreadLength."
+          req.pset: "TreadLength"
+
+    - Indivíduo:
+        nome: Req_ESC_052
+        classe: BR.A.Escada
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Escada"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F3 - Código: A-08 - Objeto: Escada - Requisito: FireExit."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCSTAIR"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_ESC_052"
+          ids.nome: "Requisito de Escada"
+          req.instrução: "Em Fase: F3 - Código: A-08 - Objeto: Escada - Requisito: FireExit."
+          req.pset: "Pset_StairCommon"
+          req.propriedade.nome: "FireExit"
+          req.propriedade.tipo: "IFCBOOLEAN"
+          req.propriedade.valor: "FALSE"
+
+    - Indivíduo:
+        nome: Req_ESC_053
+        classe: BR.A.Escada
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Escada"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F3 - Código: A-08 - Objeto: Escada - Requisito: HandicapAccessible."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCSTAIR"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_ESC_053"
+          ids.nome: "Requisito de Escada"
+          req.instrução: "Em Fase: F3 - Código: A-08 - Objeto: Escada - Requisito: HandicapAccessible."
+          req.pset: "Pset_StairCommon"
+          req.propriedade.nome: "HandicapAccessible"
+          req.propriedade.tipo: "IFCBOOLEAN"
+          req.propriedade.valor: "TRUE"
+
+    - Indivíduo:
+        nome: Req_ESC_054
+        classe: BR.A.Escada
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Escada"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F4 - Código: A-08 - Objeto: Escada - Requisito: NumberOfRiser."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCSTAIR"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_ESC_054"
+          ids.nome: "Requisito de Escada"
+          req.instrução: "Em Fase: F4 - Código: A-08 - Objeto: Escada - Requisito: NumberOfRiser."
+          req.pset: "Pset_StairCommon"
+          req.propriedade.nome: "NumberOfRiser"
+          req.propriedade.tipo: "IFCCOUNTMEASURE"
+          req.propriedade.valor: "maior a 0"
+
+    - Indivíduo:
+        nome: Req_ESC_055
+        classe: BR.A.Escada
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Escada"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F4 - Código: A-08 - Objeto: Escada - Requisito: RiserHeight."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCSTAIR"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_ESC_055"
+          ids.nome: "Requisito de Escada"
+          req.instrução: "Em Fase: F4 - Código: A-08 - Objeto: Escada - Requisito: RiserHeight."
+          req.pset: "Pset_StairCommon"
+          req.propriedade.nome: "RiserHeight"
+          req.propriedade.tipo: "IFCPOSITIVELENGTHMEASURE"
+          req.propriedade.valor: "maior a 0"
+
+    - Indivíduo:
+        nome: Req_ESC_056
+        classe: BR.A.Escada
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Escada"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F4 - Código: A-08 - Objeto: Escada - Requisito: TreadLength."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCSTAIR"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_ESC_056"
+          ids.nome: "Requisito de Escada"
+          req.instrução: "Em Fase: F4 - Código: A-08 - Objeto: Escada - Requisito: TreadLength."
+          req.pset: "Pset_StairCommon"
+          req.propriedade.nome: "TreadLength"
+          req.propriedade.tipo: "IFCPOSITIVELENGTHMEASURE"
+          req.propriedade.valor: "maior a 0"
+
+    - Indivíduo:
+        nome: Req_ESC_057
+        classe: BR.A.Escada
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Escada"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F4 - Código: A-08 - Objeto: Escada - Requisito: FireExit."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCSTAIR"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_ESC_057"
+          ids.nome: "Requisito de Escada"
+          req.instrução: "Em Fase: F4 - Código: A-08 - Objeto: Escada - Requisito: FireExit."
+          req.pset: "Pset_StairCommon"
+          req.propriedade.nome: "FireExit"
+          req.propriedade.tipo: "IFCBOOLEAN"
+          req.propriedade.valor: "FALSE"
+
+    - Indivíduo:
+        nome: Req_ESC_058
+        classe: BR.A.Escada
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Escada"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F4 - Código: A-08 - Objeto: Escada - Requisito: HandicapAccessible."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCSTAIR"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_ESC_058"
+          ids.nome: "Requisito de Escada"
+          req.instrução: "Em Fase: F4 - Código: A-08 - Objeto: Escada - Requisito: HandicapAccessible."
+          req.pset: "Pset_StairCommon"
+          req.propriedade.nome: "HandicapAccessible"
+          req.propriedade.tipo: "IFCBOOLEAN"
+          req.propriedade.valor: "TRUE"
+
+    - Indivíduo:
+        nome: Req_ESC_059
+        classe: BR.A.Escada
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Escada"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F5 - Código: A-08 - Objeto: Escada - Requisito: NumberOfRiser."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCSTAIR"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_ESC_059"
+          ids.nome: "Requisito de Escada"
+          req.instrução: "Em Fase: F5 - Código: A-08 - Objeto: Escada - Requisito: NumberOfRiser."
+          req.pset: "Pset_StairCommon"
+          req.propriedade.nome: "NumberOfRiser"
+          req.propriedade.tipo: "IFCCOUNTMEASURE"
+          req.propriedade.valor: "maior a 0"
+
+    - Indivíduo:
+        nome: Req_ESC_060
+        classe: BR.A.Escada
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Escada"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F5 - Código: A-08 - Objeto: Escada - Requisito: RiserHeight."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCSTAIR"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_ESC_060"
+          ids.nome: "Requisito de Escada"
+          req.instrução: "Em Fase: F5 - Código: A-08 - Objeto: Escada - Requisito: RiserHeight."
+          req.pset: "Pset_StairCommon"
+          req.propriedade.nome: "RiserHeight"
+          req.propriedade.tipo: "IFCPOSITIVELENGTHMEASURE"
+          req.propriedade.valor: "maior a 0"
+
+    - Indivíduo:
+        nome: Req_ESC_061
+        classe: BR.A.Escada
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Escada"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F5 - Código: A-08 - Objeto: Escada - Requisito: TreadLength."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCSTAIR"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_ESC_061"
+          ids.nome: "Requisito de Escada"
+          req.instrução: "Em Fase: F5 - Código: A-08 - Objeto: Escada - Requisito: TreadLength."
+          req.pset: "Pset_StairCommon"
+          req.propriedade.nome: "TreadLength"
+          req.propriedade.tipo: "IFCPOSITIVELENGTHMEASURE"
+          req.propriedade.valor: "maior a 0"
+
+    - Indivíduo:
+        nome: Req_ESC_062
+        classe: BR.A.Escada
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Escada"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F5 - Código: A-08 - Objeto: Escada - Requisito: FireExit."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCSTAIR"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_ESC_062"
+          ids.nome: "Requisito de Escada"
+          req.instrução: "Em Fase: F5 - Código: A-08 - Objeto: Escada - Requisito: FireExit."
+          req.pset: "Pset_StairCommon"
+          req.propriedade.nome: "FireExit"
+          req.propriedade.tipo: "IFCBOOLEAN"
+          req.propriedade.valor: "FALSE"
+
+    - Indivíduo:
+        nome: Req_ESC_063
+        classe: BR.A.Escada
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Escada"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F5 - Código: A-08 - Objeto: Escada - Requisito: HandicapAccessible."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCSTAIR"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_ESC_063"
+          ids.nome: "Requisito de Escada"
+          req.instrução: "Em Fase: F5 - Código: A-08 - Objeto: Escada - Requisito: HandicapAccessible."
+          req.pset: "Pset_StairCommon"
+          req.propriedade.nome: "HandicapAccessible"
+          req.propriedade.tipo: "IFCBOOLEAN"
+          req.propriedade.valor: "TRUE"
+
+    - Indivíduo:
+        nome: Req_ESC_064
+        classe: BR.A.Escada
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Escada"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F6 - Código: A-08 - Objeto: Escada - Requisito: NumberOfRiser."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCSTAIR"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_ESC_064"
+          ids.nome: "Requisito de Escada"
+          req.instrução: "Em Fase: F6 - Código: A-08 - Objeto: Escada - Requisito: NumberOfRiser."
+          req.pset: "Pset_StairCommon"
+          req.propriedade.nome: "NumberOfRiser"
+          req.propriedade.tipo: "IFCCOUNTMEASURE"
+          req.propriedade.valor: "maior a 0"
+
+    - Indivíduo:
+        nome: Req_ESC_065
+        classe: BR.A.Escada
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Escada"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F6 - Código: A-08 - Objeto: Escada - Requisito: RiserHeight."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCSTAIR"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_ESC_065"
+          ids.nome: "Requisito de Escada"
+          req.instrução: "Em Fase: F6 - Código: A-08 - Objeto: Escada - Requisito: RiserHeight."
+          req.pset: "Pset_StairCommon"
+          req.propriedade.nome: "RiserHeight"
+          req.propriedade.tipo: "IFCPOSITIVELENGTHMEASURE"
+          req.propriedade.valor: "maior a 0"
+
+    - Indivíduo:
+        nome: Req_ESC_066
+        classe: BR.A.Escada
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Escada"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F6 - Código: A-08 - Objeto: Escada - Requisito: TreadLength."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCSTAIR"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_ESC_066"
+          ids.nome: "Requisito de Escada"
+          req.instrução: "Em Fase: F6 - Código: A-08 - Objeto: Escada - Requisito: TreadLength."
+          req.pset: "Pset_StairCommon"
+          req.propriedade.nome: "TreadLength"
+          req.propriedade.tipo: "IFCPOSITIVELENGTHMEASURE"
+          req.propriedade.valor: "maior a 0"
+
+    - Indivíduo:
+        nome: Req_ESC_067
+        classe: BR.A.Escada
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Escada"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F6 - Código: A-08 - Objeto: Escada - Requisito: FireExit."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCSTAIR"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_ESC_067"
+          ids.nome: "Requisito de Escada"
+          req.instrução: "Em Fase: F6 - Código: A-08 - Objeto: Escada - Requisito: FireExit."
+          req.pset: "Pset_StairCommon"
+          req.propriedade.nome: "FireExit"
+          req.propriedade.tipo: "IFCBOOLEAN"
+          req.propriedade.valor: "FALSE"
+
+    - Indivíduo:
+        nome: Req_ESC_068
+        classe: BR.A.Escada
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Escada"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F6 - Código: A-08 - Objeto: Escada - Requisito: HandicapAccessible."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCSTAIR"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_ESC_068"
+          ids.nome: "Requisito de Escada"
+          req.instrução: "Em Fase: F6 - Código: A-08 - Objeto: Escada - Requisito: HandicapAccessible."
+          req.pset: "Pset_StairCommon"
+          req.propriedade.nome: "HandicapAccessible"
+          req.propriedade.tipo: "IFCBOOLEAN"
+          req.propriedade.valor: "TRUE"
 
     - Indivíduo:
         nome: BR_Req_de_Forro
@@ -7664,13 +7598,1132 @@ Ontologia:
         Fatos:
           é.pertencente.a: "BR_Req_Nacional"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Conteiner de especificação de Forros do projeto. Em Fase de desenvolvimento."
+          ids.descrição: "Conteiner de especificação de Forros do projeto. Em Fase de revisão."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCCOVERING"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - BR_Req_de_Forro"
-          ids.nome: "Requisitos de Forro"
-          req.instrução: "Conteiner de especificação de Forros do projeto. Em Fase de desenvolvimento."
+          ids.nome: "Requisitos de Forros"
+          req.instrução: "Conteiner de especificação de Forros do projeto. Em Fase de revisão."
+
+    - Indivíduo:
+        nome: Req_FOR_001
+        classe: BR.A.Forro
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Forro"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F3 - Código: A-05 - Objeto: Forro IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCCOVERING"
+          ids.entidade.tipo: "[ CEILING ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_FOR_001"
+          ids.nome: "Requisito de Forro"
+          req.instrução: "Em Fase: F3 - Código: A-05 - Objeto: Forro IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
+          req.pset: "CPset_ArquiteturaCustomizados"
+          req.propriedade.nome: "CodigoEAP"
+          req.propriedade.tipo: "IFCLABEL"
+          req.propriedade.valor: "[ RQ-6.15 | EAP | U-06 | U-08 | U-09 | U-10 ]"
+
+    - Indivíduo:
+        nome: Req_FOR_002
+        classe: BR.A.Forro
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Forro"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F4 - Código: A-05 - Objeto: Forro IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCCOVERING"
+          ids.entidade.tipo: "[ CEILING ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_FOR_002"
+          ids.nome: "Requisito de Forro"
+          req.instrução: "Em Fase: F4 - Código: A-05 - Objeto: Forro IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
+          req.pset: "CPset_ArquiteturaCustomizados"
+          req.propriedade.nome: "CodigoEAP"
+          req.propriedade.tipo: "IFCLABEL"
+          req.propriedade.valor: "[ RQ-6.15 | EAP | U-06 | U-08 | U-09 | U-10 ]"
+
+    - Indivíduo:
+        nome: Req_FOR_003
+        classe: BR.A.Forro
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Forro"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F5 - Código: A-05 - Objeto: Forro IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCCOVERING"
+          ids.entidade.tipo: "[ CEILING ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_FOR_003"
+          ids.nome: "Requisito de Forro"
+          req.instrução: "Em Fase: F5 - Código: A-05 - Objeto: Forro IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
+          req.pset: "CPset_ArquiteturaCustomizados"
+          req.propriedade.nome: "CodigoEAP"
+          req.propriedade.tipo: "IFCLABEL"
+          req.propriedade.valor: "[ RQ-6.15 | EAP | U-06 | U-08 | U-09 | U-10 ]"
+
+    - Indivíduo:
+        nome: Req_FOR_004
+        classe: BR.A.Forro
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Forro"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F5 - Código: A-05 - Objeto: Forro IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCCOVERING"
+          ids.entidade.tipo: "[ CEILING ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_FOR_004"
+          ids.nome: "Requisito de Forro"
+          req.instrução: "Em Fase: F5 - Código: A-05 - Objeto: Forro IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
+          req.pset: "CPset_ArquiteturaCustomizados"
+          req.propriedade.nome: "StatusExecucao"
+          req.propriedade.tipo: "IFCLABEL"
+          req.propriedade.valor: "[ RQ-10.14 | CEX | U-10 ]"
+
+    - Indivíduo:
+        nome: Req_FOR_005
+        classe: BR.A.Forro
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Forro"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F5 - Código: A-05 - Objeto: Forro IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCCOVERING"
+          ids.entidade.tipo: "[ CEILING ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_FOR_005"
+          ids.nome: "Requisito de Forro"
+          req.instrução: "Em Fase: F5 - Código: A-05 - Objeto: Forro IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
+          req.pset: "CPset_ArquiteturaCustomizados"
+          req.propriedade.nome: "DataConclusao"
+          req.propriedade.tipo: "IFCLABEL"
+          req.propriedade.valor: "[ RQ-10.14 | CEX | U-10 ]"
+
+    - Indivíduo:
+        nome: Req_FOR_006
+        classe: BR.A.Forro
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Forro"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F6 - Código: A-05 - Objeto: Forro IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCCOVERING"
+          ids.entidade.tipo: "[ CEILING ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_FOR_006"
+          ids.nome: "Requisito de Forro"
+          req.instrução: "Em Fase: F6 - Código: A-05 - Objeto: Forro IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
+          req.pset: "CPset_ArquiteturaCustomizados"
+          req.propriedade.nome: "CodigoEAP"
+          req.propriedade.tipo: "IFCLABEL"
+          req.propriedade.valor: "[ RQ-6.15 | EAP | U-06 | U-08 | U-09 | U-10 ]"
+
+    - Indivíduo:
+        nome: Req_FOR_007
+        classe: BR.A.Forro
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Forro"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F6 - Código: A-05 - Objeto: Forro IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCCOVERING"
+          ids.entidade.tipo: "[ CEILING ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_FOR_007"
+          ids.nome: "Requisito de Forro"
+          req.instrução: "Em Fase: F6 - Código: A-05 - Objeto: Forro IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
+          req.pset: "CPset_ArquiteturaCustomizados"
+          req.propriedade.nome: "StatusExecucao"
+          req.propriedade.tipo: "IFCLABEL"
+          req.propriedade.valor: "[ RQ-10.14 | CEX | U-10 ]"
+
+    - Indivíduo:
+        nome: Req_FOR_008
+        classe: BR.A.Forro
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Forro"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F6 - Código: A-05 - Objeto: Forro IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCCOVERING"
+          ids.entidade.tipo: "[ CEILING ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_FOR_008"
+          ids.nome: "Requisito de Forro"
+          req.instrução: "Em Fase: F6 - Código: A-05 - Objeto: Forro IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
+          req.pset: "CPset_ArquiteturaCustomizados"
+          req.propriedade.nome: "DataConclusao"
+          req.propriedade.tipo: "IFCLABEL"
+          req.propriedade.valor: "[ RQ-10.14 | CEX | U-10 ]"
+
+    - Indivíduo:
+        nome: Req_FOR_009
+        classe: BR.A.Forro
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Forro"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F0 - Código: A-05 - Objeto: Forro Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCCOVERING"
+          ids.entidade.tipo: "[ CEILING ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "GlobalId"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_FOR_009"
+          ids.nome: "Requisito de Forro"
+          req.instrução: "Em Fase: F0 - Código: A-05 - Objeto: Forro Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+
+    - Indivíduo:
+        nome: Req_FOR_010
+        classe: BR.A.Forro
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Forro"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F0 - Código: A-05 - Objeto: Forro - Requisito: Atributo exigido."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCCOVERING"
+          ids.entidade.tipo: "[ CEILING ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "Name"
+          req.atributo.valor: "Atributo exigido"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_FOR_010"
+          ids.nome: "Requisito de Forro"
+          req.instrução: "Em Fase: F0 - Código: A-05 - Objeto: Forro - Requisito: Atributo exigido."
+
+    - Indivíduo:
+        nome: Req_FOR_011
+        classe: BR.A.Forro
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Forro"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F0 - Código: A-05 - Objeto: Forro - Requisito: Atributo exigido."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCCOVERING"
+          ids.entidade.tipo: "[ CEILING ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "PredefinedType"
+          req.atributo.valor: "Atributo exigido"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_FOR_011"
+          ids.nome: "Requisito de Forro"
+          req.instrução: "Em Fase: F0 - Código: A-05 - Objeto: Forro - Requisito: Atributo exigido."
+
+    - Indivíduo:
+        nome: Req_FOR_012
+        classe: BR.A.Forro
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Forro"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F2 - Código: A-05 - Objeto: Forro Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCCOVERING"
+          ids.entidade.tipo: "[ CEILING ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "GlobalId"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_FOR_012"
+          ids.nome: "Requisito de Forro"
+          req.instrução: "Em Fase: F2 - Código: A-05 - Objeto: Forro Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+
+    - Indivíduo:
+        nome: Req_FOR_013
+        classe: BR.A.Forro
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Forro"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F2 - Código: A-05 - Objeto: Forro - Requisito: Atributo exigido."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCCOVERING"
+          ids.entidade.tipo: "[ CEILING ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "Name"
+          req.atributo.valor: "Atributo exigido"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_FOR_013"
+          ids.nome: "Requisito de Forro"
+          req.instrução: "Em Fase: F2 - Código: A-05 - Objeto: Forro - Requisito: Atributo exigido."
+
+    - Indivíduo:
+        nome: Req_FOR_014
+        classe: BR.A.Forro
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Forro"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F3 - Código: A-05 - Objeto: Forro Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCCOVERING"
+          ids.entidade.tipo: "[ CEILING ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "GlobalId"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_FOR_014"
+          ids.nome: "Requisito de Forro"
+          req.instrução: "Em Fase: F3 - Código: A-05 - Objeto: Forro Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+
+    - Indivíduo:
+        nome: Req_FOR_015
+        classe: BR.A.Forro
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Forro"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F3 - Código: A-05 - Objeto: Forro - Requisito: Atributo exigido."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCCOVERING"
+          ids.entidade.tipo: "[ CEILING ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "Name"
+          req.atributo.valor: "Atributo exigido"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_FOR_015"
+          ids.nome: "Requisito de Forro"
+          req.instrução: "Em Fase: F3 - Código: A-05 - Objeto: Forro - Requisito: Atributo exigido."
+
+    - Indivíduo:
+        nome: Req_FOR_016
+        classe: BR.A.Forro
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Forro"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F3 - Código: A-05 - Objeto: Forro - Requisito: Atributo exigido."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCCOVERING"
+          ids.entidade.tipo: "[ CEILING ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "PredefinedType"
+          req.atributo.valor: "Atributo exigido"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_FOR_016"
+          ids.nome: "Requisito de Forro"
+          req.instrução: "Em Fase: F3 - Código: A-05 - Objeto: Forro - Requisito: Atributo exigido."
+
+    - Indivíduo:
+        nome: Req_FOR_017
+        classe: BR.A.Forro
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Forro"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F4 - Código: A-05 - Objeto: Forro Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCCOVERING"
+          ids.entidade.tipo: "[ CEILING ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "GlobalId"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_FOR_017"
+          ids.nome: "Requisito de Forro"
+          req.instrução: "Em Fase: F4 - Código: A-05 - Objeto: Forro Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+
+    - Indivíduo:
+        nome: Req_FOR_018
+        classe: BR.A.Forro
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Forro"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F4 - Código: A-05 - Objeto: Forro - Requisito: Atributo exigido."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCCOVERING"
+          ids.entidade.tipo: "[ CEILING ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "Name"
+          req.atributo.valor: "Atributo exigido"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_FOR_018"
+          ids.nome: "Requisito de Forro"
+          req.instrução: "Em Fase: F4 - Código: A-05 - Objeto: Forro - Requisito: Atributo exigido."
+
+    - Indivíduo:
+        nome: Req_FOR_019
+        classe: BR.A.Forro
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Forro"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F4 - Código: A-05 - Objeto: Forro - Requisito: Atributo exigido."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCCOVERING"
+          ids.entidade.tipo: "[ CEILING ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "PredefinedType"
+          req.atributo.valor: "Atributo exigido"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_FOR_019"
+          ids.nome: "Requisito de Forro"
+          req.instrução: "Em Fase: F4 - Código: A-05 - Objeto: Forro - Requisito: Atributo exigido."
+
+    - Indivíduo:
+        nome: Req_FOR_020
+        classe: BR.A.Forro
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Forro"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F5 - Código: A-05 - Objeto: Forro Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCCOVERING"
+          ids.entidade.tipo: "[ CEILING ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "GlobalId"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_FOR_020"
+          ids.nome: "Requisito de Forro"
+          req.instrução: "Em Fase: F5 - Código: A-05 - Objeto: Forro Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+
+    - Indivíduo:
+        nome: Req_FOR_021
+        classe: BR.A.Forro
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Forro"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F5 - Código: A-05 - Objeto: Forro - Requisito: Atributo exigido."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCCOVERING"
+          ids.entidade.tipo: "[ CEILING ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "Name"
+          req.atributo.valor: "Atributo exigido"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_FOR_021"
+          ids.nome: "Requisito de Forro"
+          req.instrução: "Em Fase: F5 - Código: A-05 - Objeto: Forro - Requisito: Atributo exigido."
+
+    - Indivíduo:
+        nome: Req_FOR_022
+        classe: BR.A.Forro
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Forro"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F5 - Código: A-05 - Objeto: Forro - Requisito: Atributo exigido."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCCOVERING"
+          ids.entidade.tipo: "[ CEILING ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "PredefinedType"
+          req.atributo.valor: "Atributo exigido"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_FOR_022"
+          ids.nome: "Requisito de Forro"
+          req.instrução: "Em Fase: F5 - Código: A-05 - Objeto: Forro - Requisito: Atributo exigido."
+
+    - Indivíduo:
+        nome: Req_FOR_023
+        classe: BR.A.Forro
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Forro"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F6 - Código: A-05 - Objeto: Forro Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCCOVERING"
+          ids.entidade.tipo: "[ CEILING ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "GlobalId"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_FOR_023"
+          ids.nome: "Requisito de Forro"
+          req.instrução: "Em Fase: F6 - Código: A-05 - Objeto: Forro Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+
+    - Indivíduo:
+        nome: Req_FOR_024
+        classe: BR.A.Forro
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Forro"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F6 - Código: A-05 - Objeto: Forro - Requisito: Atributo exigido."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCCOVERING"
+          ids.entidade.tipo: "[ CEILING ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "Name"
+          req.atributo.valor: "Atributo exigido"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_FOR_024"
+          ids.nome: "Requisito de Forro"
+          req.instrução: "Em Fase: F6 - Código: A-05 - Objeto: Forro - Requisito: Atributo exigido."
+
+    - Indivíduo:
+        nome: Req_FOR_025
+        classe: BR.A.Forro
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Forro"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F6 - Código: A-05 - Objeto: Forro - Requisito: Atributo exigido."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCCOVERING"
+          ids.entidade.tipo: "[ CEILING ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "PredefinedType"
+          req.atributo.valor: "Atributo exigido"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_FOR_025"
+          ids.nome: "Requisito de Forro"
+          req.instrução: "Em Fase: F6 - Código: A-05 - Objeto: Forro - Requisito: Atributo exigido."
+
+    - Indivíduo:
+        nome: Req_FOR_026
+        classe: BR.A.Forro
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Forro"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F7 - Código: A-05 - Objeto: Forro Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCCOVERING"
+          ids.entidade.tipo: "[ CEILING ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "GlobalId"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_FOR_026"
+          ids.nome: "Requisito de Forro"
+          req.instrução: "Em Fase: F7 - Código: A-05 - Objeto: Forro Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+
+    - Indivíduo:
+        nome: Req_FOR_027
+        classe: BR.A.Forro
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Forro"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F7 - Código: A-05 - Objeto: Forro - Requisito: Atributo exigido."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCCOVERING"
+          ids.entidade.tipo: "[ CEILING ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "Name"
+          req.atributo.valor: "Atributo exigido"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_FOR_027"
+          ids.nome: "Requisito de Forro"
+          req.instrução: "Em Fase: F7 - Código: A-05 - Objeto: Forro - Requisito: Atributo exigido."
+
+    - Indivíduo:
+        nome: Req_FOR_028
+        classe: BR.A.Forro
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Forro"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F7 - Código: A-05 - Objeto: Forro - Requisito: Atributo exigido."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCCOVERING"
+          ids.entidade.tipo: "[ CEILING ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "PredefinedType"
+          req.atributo.valor: "Atributo exigido"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_FOR_028"
+          ids.nome: "Requisito de Forro"
+          req.instrução: "Em Fase: F7 - Código: A-05 - Objeto: Forro - Requisito: Atributo exigido."
+
+    - Indivíduo:
+        nome: Req_FOR_029
+        classe: BR.A.Forro
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Forro"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F0 - Código: A-05 - Objeto: Forro - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCCOVERING"
+          ids.entidade.tipo: "[ CEILING ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          req.classificação.sistema: "ABNT 3E"
+          req.classificação.código: "Regex"
+          ids.id: "BIM_BR - Req_FOR_029"
+          ids.nome: "Requisito de Forro"
+          req.instrução: "Em Fase: F0 - Código: A-05 - Objeto: Forro - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+
+    - Indivíduo:
+        nome: Req_FOR_030
+        classe: BR.A.Forro
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Forro"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F3 - Código: A-05 - Objeto: Forro - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCCOVERING"
+          ids.entidade.tipo: "[ CEILING ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          req.classificação.sistema: "ABNT 3E"
+          req.classificação.código: "Regex"
+          ids.id: "BIM_BR - Req_FOR_030"
+          ids.nome: "Requisito de Forro"
+          req.instrução: "Em Fase: F3 - Código: A-05 - Objeto: Forro - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+
+    - Indivíduo:
+        nome: Req_FOR_031
+        classe: BR.A.Forro
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Forro"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F4 - Código: A-05 - Objeto: Forro - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCCOVERING"
+          ids.entidade.tipo: "[ CEILING ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          req.classificação.sistema: "ABNT 3E"
+          req.classificação.código: "Regex"
+          ids.id: "BIM_BR - Req_FOR_031"
+          ids.nome: "Requisito de Forro"
+          req.instrução: "Em Fase: F4 - Código: A-05 - Objeto: Forro - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+
+    - Indivíduo:
+        nome: Req_FOR_032
+        classe: BR.A.Forro
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Forro"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F5 - Código: A-05 - Objeto: Forro - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCCOVERING"
+          ids.entidade.tipo: "[ CEILING ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          req.classificação.sistema: "ABNT 3E"
+          req.classificação.código: "Regex"
+          ids.id: "BIM_BR - Req_FOR_032"
+          ids.nome: "Requisito de Forro"
+          req.instrução: "Em Fase: F5 - Código: A-05 - Objeto: Forro - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+
+    - Indivíduo:
+        nome: Req_FOR_033
+        classe: BR.A.Forro
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Forro"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F6 - Código: A-05 - Objeto: Forro - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCCOVERING"
+          ids.entidade.tipo: "[ CEILING ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          req.classificação.sistema: "ABNT 3E"
+          req.classificação.código: "Regex"
+          ids.id: "BIM_BR - Req_FOR_033"
+          ids.nome: "Requisito de Forro"
+          req.instrução: "Em Fase: F6 - Código: A-05 - Objeto: Forro - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+
+    - Indivíduo:
+        nome: Req_FOR_034
+        classe: BR.A.Forro
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Forro"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F7 - Código: A-05 - Objeto: Forro - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCCOVERING"
+          ids.entidade.tipo: "[ CEILING ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          req.classificação.sistema: "ABNT 3E"
+          req.classificação.código: "Regex"
+          ids.id: "BIM_BR - Req_FOR_034"
+          ids.nome: "Requisito de Forro"
+          req.instrução: "Em Fase: F7 - Código: A-05 - Objeto: Forro - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+
+    - Indivíduo:
+        nome: Req_FOR_035
+        classe: BR.A.Forro
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Forro"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F0 - Código: A-05 - Objeto: Forro - Requisito: Parte de Andar."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCCOVERING"
+          ids.entidade.tipo: "[ CEILING ]"
+          req.parte.de: "IFCRELCONTAINEDINSPATIALSTRUCTURE"
+          req.relativo.de: "IFCBUILDINGSTOREY"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_FOR_035"
+          ids.nome: "Requisito de Forro"
+          req.instrução: "Em Fase: F0 - Código: A-05 - Objeto: Forro - Requisito: Parte de Andar."
+
+    - Indivíduo:
+        nome: Req_FOR_036
+        classe: BR.A.Forro
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Forro"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F2 - Código: A-05 - Objeto: Forro - Requisito: Parte de Andar."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCCOVERING"
+          ids.entidade.tipo: "[ CEILING ]"
+          req.parte.de: "IFCRELCONTAINEDINSPATIALSTRUCTURE"
+          req.relativo.de: "IFCBUILDINGSTOREY"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_FOR_036"
+          ids.nome: "Requisito de Forro"
+          req.instrução: "Em Fase: F2 - Código: A-05 - Objeto: Forro - Requisito: Parte de Andar."
+
+    - Indivíduo:
+        nome: Req_FOR_037
+        classe: BR.A.Forro
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Forro"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F3 - Código: A-05 - Objeto: Forro - Requisito: Parte de Andar."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCCOVERING"
+          ids.entidade.tipo: "[ CEILING ]"
+          req.parte.de: "IFCRELCONTAINEDINSPATIALSTRUCTURE"
+          req.relativo.de: "IFCBUILDINGSTOREY"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_FOR_037"
+          ids.nome: "Requisito de Forro"
+          req.instrução: "Em Fase: F3 - Código: A-05 - Objeto: Forro - Requisito: Parte de Andar."
+
+    - Indivíduo:
+        nome: Req_FOR_038
+        classe: BR.A.Forro
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Forro"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F4 - Código: A-05 - Objeto: Forro - Requisito: Parte de Andar."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCCOVERING"
+          ids.entidade.tipo: "[ CEILING ]"
+          req.parte.de: "IFCRELCONTAINEDINSPATIALSTRUCTURE"
+          req.relativo.de: "IFCBUILDINGSTOREY"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_FOR_038"
+          ids.nome: "Requisito de Forro"
+          req.instrução: "Em Fase: F4 - Código: A-05 - Objeto: Forro - Requisito: Parte de Andar."
+
+    - Indivíduo:
+        nome: Req_FOR_039
+        classe: BR.A.Forro
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Forro"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F5 - Código: A-05 - Objeto: Forro - Requisito: Parte de Andar."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCCOVERING"
+          ids.entidade.tipo: "[ CEILING ]"
+          req.parte.de: "IFCRELCONTAINEDINSPATIALSTRUCTURE"
+          req.relativo.de: "IFCBUILDINGSTOREY"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_FOR_039"
+          ids.nome: "Requisito de Forro"
+          req.instrução: "Em Fase: F5 - Código: A-05 - Objeto: Forro - Requisito: Parte de Andar."
+
+    - Indivíduo:
+        nome: Req_FOR_040
+        classe: BR.A.Forro
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Forro"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F6 - Código: A-05 - Objeto: Forro - Requisito: Parte de Andar."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCCOVERING"
+          ids.entidade.tipo: "[ CEILING ]"
+          req.parte.de: "IFCRELCONTAINEDINSPATIALSTRUCTURE"
+          req.relativo.de: "IFCBUILDINGSTOREY"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_FOR_040"
+          ids.nome: "Requisito de Forro"
+          req.instrução: "Em Fase: F6 - Código: A-05 - Objeto: Forro - Requisito: Parte de Andar."
+
+    - Indivíduo:
+        nome: Req_FOR_041
+        classe: BR.A.Forro
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Forro"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F7 - Código: A-05 - Objeto: Forro - Requisito: Parte de Andar."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCCOVERING"
+          ids.entidade.tipo: "[ CEILING ]"
+          req.parte.de: "IFCRELCONTAINEDINSPATIALSTRUCTURE"
+          req.relativo.de: "IFCBUILDINGSTOREY"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_FOR_041"
+          ids.nome: "Requisito de Forro"
+          req.instrução: "Em Fase: F7 - Código: A-05 - Objeto: Forro - Requisito: Parte de Andar."
+
+    - Indivíduo:
+        nome: Req_FOR_042
+        classe: BR.A.Forro
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Forro"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F0 - Código: A-05 - Objeto: Forro - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCCOVERING"
+          ids.entidade.tipo: "[ CEILING ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "G·3D·A"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_FOR_042"
+          ids.nome: "Requisito de Forro"
+          req.instrução: "Em Fase: F0 - Código: A-05 - Objeto: Forro - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+
+    - Indivíduo:
+        nome: Req_FOR_043
+        classe: BR.A.Forro
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Forro"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F3 - Código: A-05 - Objeto: Forro - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCCOVERING"
+          ids.entidade.tipo: "[ CEILING ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "G·3D·A"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_FOR_043"
+          ids.nome: "Requisito de Forro"
+          req.instrução: "Em Fase: F3 - Código: A-05 - Objeto: Forro - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+
+    - Indivíduo:
+        nome: Req_FOR_044
+        classe: BR.A.Forro
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Forro"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F4 - Código: A-05 - Objeto: Forro - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCCOVERING"
+          ids.entidade.tipo: "[ CEILING ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "E·3D·A"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_FOR_044"
+          ids.nome: "Requisito de Forro"
+          req.instrução: "Em Fase: F4 - Código: A-05 - Objeto: Forro - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+
+    - Indivíduo:
+        nome: Req_FOR_045
+        classe: BR.A.Forro
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Forro"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F5 - Código: A-05 - Objeto: Forro - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCCOVERING"
+          ids.entidade.tipo: "[ CEILING ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "E·3D·A"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_FOR_045"
+          ids.nome: "Requisito de Forro"
+          req.instrução: "Em Fase: F5 - Código: A-05 - Objeto: Forro - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+
+    - Indivíduo:
+        nome: Req_FOR_046
+        classe: BR.A.Forro
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Forro"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F6 - Código: A-05 - Objeto: Forro - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCCOVERING"
+          ids.entidade.tipo: "[ CEILING ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "E·3D·A"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_FOR_046"
+          ids.nome: "Requisito de Forro"
+          req.instrução: "Em Fase: F6 - Código: A-05 - Objeto: Forro - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+
+    - Indivíduo:
+        nome: Req_FOR_047
+        classe: BR.A.Forro
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Forro"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F7 - Código: A-05 - Objeto: Forro - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCCOVERING"
+          ids.entidade.tipo: "[ CEILING ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "E·3D·A"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_FOR_047"
+          ids.nome: "Requisito de Forro"
+          req.instrução: "Em Fase: F7 - Código: A-05 - Objeto: Forro - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+
+    - Indivíduo:
+        nome: Req_FOR_048
+        classe: BR.A.Forro
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Forro"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F3 - Código: A-05 - Objeto: Forro - Requisito: Propriedade Pset_CoveringCommon.Finish (IFCTEXT)."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCCOVERING"
+          ids.entidade.tipo: "[ CEILING ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_FOR_048"
+          ids.nome: "Requisito de Forro"
+          req.instrução: "Em Fase: F3 - Código: A-05 - Objeto: Forro - Requisito: Propriedade Pset_CoveringCommon.Finish (IFCTEXT)."
+          req.pset: "Pset_CoveringCommon"
+          req.propriedade.nome: "Finish"
+          req.propriedade.tipo: "IFCTEXT"
+          req.propriedade.valor: "Valor de acabamento"
+
+    - Indivíduo:
+        nome: Req_FOR_049
+        classe: BR.A.Forro
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Forro"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F4 - Código: A-05 - Objeto: Forro - Requisito: Propriedade Pset_CoveringCommon.Finish (IFCTEXT)."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCCOVERING"
+          ids.entidade.tipo: "[ CEILING ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_FOR_049"
+          ids.nome: "Requisito de Forro"
+          req.instrução: "Em Fase: F4 - Código: A-05 - Objeto: Forro - Requisito: Propriedade Pset_CoveringCommon.Finish (IFCTEXT)."
+          req.pset: "Pset_CoveringCommon"
+          req.propriedade.nome: "Finish"
+          req.propriedade.tipo: "IFCTEXT"
+          req.propriedade.valor: "Valor de acabamento"
+
+    - Indivíduo:
+        nome: Req_FOR_050
+        classe: BR.A.Forro
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Forro"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F5 - Código: A-05 - Objeto: Forro - Requisito: Propriedade Pset_CoveringCommon.Finish (IFCTEXT)."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCCOVERING"
+          ids.entidade.tipo: "[ CEILING ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_FOR_050"
+          ids.nome: "Requisito de Forro"
+          req.instrução: "Em Fase: F5 - Código: A-05 - Objeto: Forro - Requisito: Propriedade Pset_CoveringCommon.Finish (IFCTEXT)."
+          req.pset: "Pset_CoveringCommon"
+          req.propriedade.nome: "Finish"
+          req.propriedade.tipo: "IFCTEXT"
+          req.propriedade.valor: "Valor de acabamento"
+
+    - Indivíduo:
+        nome: Req_FOR_051
+        classe: BR.A.Forro
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Forro"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F6 - Código: A-05 - Objeto: Forro - Requisito: Propriedade Pset_CoveringCommon.Finish (IFCTEXT)."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCCOVERING"
+          ids.entidade.tipo: "[ CEILING ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_FOR_051"
+          ids.nome: "Requisito de Forro"
+          req.instrução: "Em Fase: F6 - Código: A-05 - Objeto: Forro - Requisito: Propriedade Pset_CoveringCommon.Finish (IFCTEXT)."
+          req.pset: "Pset_CoveringCommon"
+          req.propriedade.nome: "Finish"
+          req.propriedade.tipo: "IFCTEXT"
+          req.propriedade.valor: "Valor de acabamento"
+
+    - Indivíduo:
+        nome: Req_FOR_052
+        classe: BR.A.Forro
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Forro"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F3 - Código: A-05 - Objeto: Forro - Requisito: NetArea."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCCOVERING"
+          ids.entidade.tipo: "[ CEILING ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_FOR_052"
+          ids.nome: "Requisito de Forro"
+          req.instrução: "Em Fase: F3 - Código: A-05 - Objeto: Forro - Requisito: NetArea."
+          req.pset: "Qto_CoveringBaseQuantities"
+          req.propriedade.nome: "NetArea"
+          req.propriedade.tipo: "IFCAREAMEASURE"
+          req.propriedade.valor: "maior a 0"
+
+    - Indivíduo:
+        nome: Req_FOR_053
+        classe: BR.A.Forro
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Forro"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F4 - Código: A-05 - Objeto: Forro - Requisito: NetArea."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCCOVERING"
+          ids.entidade.tipo: "[ CEILING ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_FOR_053"
+          ids.nome: "Requisito de Forro"
+          req.instrução: "Em Fase: F4 - Código: A-05 - Objeto: Forro - Requisito: NetArea."
+          req.pset: "Qto_CoveringBaseQuantities"
+          req.propriedade.nome: "NetArea"
+          req.propriedade.tipo: "IFCAREAMEASURE"
+          req.propriedade.valor: "maior a 0"
+
+    - Indivíduo:
+        nome: Req_FOR_054
+        classe: BR.A.Forro
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Forro"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F5 - Código: A-05 - Objeto: Forro - Requisito: NetArea."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCCOVERING"
+          ids.entidade.tipo: "[ CEILING ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_FOR_054"
+          ids.nome: "Requisito de Forro"
+          req.instrução: "Em Fase: F5 - Código: A-05 - Objeto: Forro - Requisito: NetArea."
+          req.pset: "Qto_CoveringBaseQuantities"
+          req.propriedade.nome: "NetArea"
+          req.propriedade.tipo: "IFCAREAMEASURE"
+          req.propriedade.valor: "maior a 0"
+
+    - Indivíduo:
+        nome: Req_FOR_055
+        classe: BR.A.Forro
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Forro"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F6 - Código: A-05 - Objeto: Forro - Requisito: NetArea."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCCOVERING"
+          ids.entidade.tipo: "[ CEILING ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_FOR_055"
+          ids.nome: "Requisito de Forro"
+          req.instrução: "Em Fase: F6 - Código: A-05 - Objeto: Forro - Requisito: NetArea."
+          req.pset: "Qto_CoveringBaseQuantities"
+          req.propriedade.nome: "NetArea"
+          req.propriedade.tipo: "IFCAREAMEASURE"
+          req.propriedade.valor: "maior a 0"
 
     - Indivíduo:
         nome: BR_Req_de_GuardaC
@@ -7678,13 +8731,1132 @@ Ontologia:
         Fatos:
           é.pertencente.a: "BR_Req_Nacional"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Conteiner de especificação de Guarda-Corpos do projeto. Em Fase de desenvolvimento."
+          ids.descrição: "Conteiner de especificação de Guarda-Corpos do projeto. Em Fase de revisão."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCRAILING"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - BR_Req_de_GuardaC"
           ids.nome: "Requisitos de Guarda-corpos"
-          req.instrução: "Conteiner de especificação de Guarda-Corpos do projeto. Em Fase de desenvolvimento."
+          req.instrução: "Conteiner de especificação de Guarda-Corpos do projeto. Em Fase de revisão."
+
+    - Indivíduo:
+        nome: Req_GUC_001
+        classe: BR.A.Guarda.Corpo
+        Fatos:
+          é.pertencente.a: "BR_Req_de_GuardaC"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F3 - Código: A-10 - Objeto: Guarda-corpo ou corrimão IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCRAILING"
+          ids.entidade.tipo: "[ GUARDRAIL : HANDRAIL ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_GUC_001"
+          ids.nome: "Requisito de Guarda-corpo"
+          req.instrução: "Em Fase: F3 - Código: A-10 - Objeto: Guarda-corpo ou corrimão IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
+          req.pset: "CPset_ArquiteturaCustomizados"
+          req.propriedade.nome: "CodigoEAP"
+          req.propriedade.tipo: "IFCLABEL"
+          req.propriedade.valor: "[ RQ-6.15 | EAP | U-06 | U-08 | U-09 | U-10 ]"
+
+    - Indivíduo:
+        nome: Req_GUC_002
+        classe: BR.A.Guarda.Corpo
+        Fatos:
+          é.pertencente.a: "BR_Req_de_GuardaC"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F4 - Código: A-10 - Objeto: Guarda-corpo ou corrimão IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCRAILING"
+          ids.entidade.tipo: "[ GUARDRAIL : HANDRAIL ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_GUC_002"
+          ids.nome: "Requisito de Guarda-corpo"
+          req.instrução: "Em Fase: F4 - Código: A-10 - Objeto: Guarda-corpo ou corrimão IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
+          req.pset: "CPset_ArquiteturaCustomizados"
+          req.propriedade.nome: "CodigoEAP"
+          req.propriedade.tipo: "IFCLABEL"
+          req.propriedade.valor: "[ RQ-6.15 | EAP | U-06 | U-08 | U-09 | U-10 ]"
+
+    - Indivíduo:
+        nome: Req_GUC_003
+        classe: BR.A.Guarda.Corpo
+        Fatos:
+          é.pertencente.a: "BR_Req_de_GuardaC"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F5 - Código: A-10 - Objeto: Guarda-corpo ou corrimão IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCRAILING"
+          ids.entidade.tipo: "[ GUARDRAIL : HANDRAIL ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_GUC_003"
+          ids.nome: "Requisito de Guarda-corpo"
+          req.instrução: "Em Fase: F5 - Código: A-10 - Objeto: Guarda-corpo ou corrimão IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
+          req.pset: "CPset_ArquiteturaCustomizados"
+          req.propriedade.nome: "CodigoEAP"
+          req.propriedade.tipo: "IFCLABEL"
+          req.propriedade.valor: "[ RQ-6.15 | EAP | U-06 | U-08 | U-09 | U-10 ]"
+
+    - Indivíduo:
+        nome: Req_GUC_004
+        classe: BR.A.Guarda.Corpo
+        Fatos:
+          é.pertencente.a: "BR_Req_de_GuardaC"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F5 - Código: A-10 - Objeto: Guarda-corpo ou corrimão IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCRAILING"
+          ids.entidade.tipo: "[ GUARDRAIL : HANDRAIL ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_GUC_004"
+          ids.nome: "Requisito de Guarda-corpo"
+          req.instrução: "Em Fase: F5 - Código: A-10 - Objeto: Guarda-corpo ou corrimão IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
+          req.pset: "CPset_ArquiteturaCustomizados"
+          req.propriedade.nome: "StatusExecucao"
+          req.propriedade.tipo: "IFCLABEL"
+          req.propriedade.valor: "[ RQ-10.14 | CEX | U-10 ]"
+
+    - Indivíduo:
+        nome: Req_GUC_005
+        classe: BR.A.Guarda.Corpo
+        Fatos:
+          é.pertencente.a: "BR_Req_de_GuardaC"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F5 - Código: A-10 - Objeto: Guarda-corpo ou corrimão IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCRAILING"
+          ids.entidade.tipo: "[ GUARDRAIL : HANDRAIL ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_GUC_005"
+          ids.nome: "Requisito de Guarda-corpo"
+          req.instrução: "Em Fase: F5 - Código: A-10 - Objeto: Guarda-corpo ou corrimão IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
+          req.pset: "CPset_ArquiteturaCustomizados"
+          req.propriedade.nome: "DataConclusao"
+          req.propriedade.tipo: "IFCLABEL"
+          req.propriedade.valor: "[ RQ-10.14 | CEX | U-10 ]"
+
+    - Indivíduo:
+        nome: Req_GUC_006
+        classe: BR.A.Guarda.Corpo
+        Fatos:
+          é.pertencente.a: "BR_Req_de_GuardaC"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F6 - Código: A-10 - Objeto: Guarda-corpo ou corrimão IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCRAILING"
+          ids.entidade.tipo: "[ GUARDRAIL : HANDRAIL ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_GUC_006"
+          ids.nome: "Requisito de Guarda-corpo"
+          req.instrução: "Em Fase: F6 - Código: A-10 - Objeto: Guarda-corpo ou corrimão IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
+          req.pset: "CPset_ArquiteturaCustomizados"
+          req.propriedade.nome: "CodigoEAP"
+          req.propriedade.tipo: "IFCLABEL"
+          req.propriedade.valor: "[ RQ-6.15 | EAP | U-06 | U-08 | U-09 | U-10 ]"
+
+    - Indivíduo:
+        nome: Req_GUC_007
+        classe: BR.A.Guarda.Corpo
+        Fatos:
+          é.pertencente.a: "BR_Req_de_GuardaC"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F6 - Código: A-10 - Objeto: Guarda-corpo ou corrimão IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCRAILING"
+          ids.entidade.tipo: "[ GUARDRAIL : HANDRAIL ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_GUC_007"
+          ids.nome: "Requisito de Guarda-corpo"
+          req.instrução: "Em Fase: F6 - Código: A-10 - Objeto: Guarda-corpo ou corrimão IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
+          req.pset: "CPset_ArquiteturaCustomizados"
+          req.propriedade.nome: "StatusExecucao"
+          req.propriedade.tipo: "IFCLABEL"
+          req.propriedade.valor: "[ RQ-10.14 | CEX | U-10 ]"
+
+    - Indivíduo:
+        nome: Req_GUC_008
+        classe: BR.A.Guarda.Corpo
+        Fatos:
+          é.pertencente.a: "BR_Req_de_GuardaC"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F6 - Código: A-10 - Objeto: Guarda-corpo ou corrimão IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCRAILING"
+          ids.entidade.tipo: "[ GUARDRAIL : HANDRAIL ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_GUC_008"
+          ids.nome: "Requisito de Guarda-corpo"
+          req.instrução: "Em Fase: F6 - Código: A-10 - Objeto: Guarda-corpo ou corrimão IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
+          req.pset: "CPset_ArquiteturaCustomizados"
+          req.propriedade.nome: "DataConclusao"
+          req.propriedade.tipo: "IFCLABEL"
+          req.propriedade.valor: "[ RQ-10.14 | CEX | U-10 ]"
+
+    - Indivíduo:
+        nome: Req_GUC_009
+        classe: BR.A.Guarda.Corpo
+        Fatos:
+          é.pertencente.a: "BR_Req_de_GuardaC"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F0 - Código: A-10 - Objeto: Guarda-corpo ou corrimão Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCRAILING"
+          ids.entidade.tipo: "[ GUARDRAIL : HANDRAIL ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "GlobalId"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_GUC_009"
+          ids.nome: "Requisito de Guarda-corpo"
+          req.instrução: "Em Fase: F0 - Código: A-10 - Objeto: Guarda-corpo ou corrimão Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+
+    - Indivíduo:
+        nome: Req_GUC_010
+        classe: BR.A.Guarda.Corpo
+        Fatos:
+          é.pertencente.a: "BR_Req_de_GuardaC"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F0 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Atributo exigido."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCRAILING"
+          ids.entidade.tipo: "[ GUARDRAIL : HANDRAIL ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "Name"
+          req.atributo.valor: "Atributo exigido"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_GUC_010"
+          ids.nome: "Requisito de Guarda-corpo"
+          req.instrução: "Em Fase: F0 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Atributo exigido."
+
+    - Indivíduo:
+        nome: Req_GUC_011
+        classe: BR.A.Guarda.Corpo
+        Fatos:
+          é.pertencente.a: "BR_Req_de_GuardaC"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F0 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Atributo exigido."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCRAILING"
+          ids.entidade.tipo: "[ GUARDRAIL : HANDRAIL ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "PredefinedType"
+          req.atributo.valor: "Atributo exigido"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_GUC_011"
+          ids.nome: "Requisito de Guarda-corpo"
+          req.instrução: "Em Fase: F0 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Atributo exigido."
+
+    - Indivíduo:
+        nome: Req_GUC_012
+        classe: BR.A.Guarda.Corpo
+        Fatos:
+          é.pertencente.a: "BR_Req_de_GuardaC"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F2 - Código: A-10 - Objeto: Guarda-corpo ou corrimão Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCRAILING"
+          ids.entidade.tipo: "[ GUARDRAIL : HANDRAIL ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "GlobalId"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_GUC_012"
+          ids.nome: "Requisito de Guarda-corpo"
+          req.instrução: "Em Fase: F2 - Código: A-10 - Objeto: Guarda-corpo ou corrimão Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+
+    - Indivíduo:
+        nome: Req_GUC_013
+        classe: BR.A.Guarda.Corpo
+        Fatos:
+          é.pertencente.a: "BR_Req_de_GuardaC"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F2 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Atributo exigido."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCRAILING"
+          ids.entidade.tipo: "[ GUARDRAIL : HANDRAIL ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "Name"
+          req.atributo.valor: "Atributo exigido"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_GUC_013"
+          ids.nome: "Requisito de Guarda-corpo"
+          req.instrução: "Em Fase: F2 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Atributo exigido."
+
+    - Indivíduo:
+        nome: Req_GUC_014
+        classe: BR.A.Guarda.Corpo
+        Fatos:
+          é.pertencente.a: "BR_Req_de_GuardaC"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F3 - Código: A-10 - Objeto: Guarda-corpo ou corrimão Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCRAILING"
+          ids.entidade.tipo: "[ GUARDRAIL : HANDRAIL ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "GlobalId"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_GUC_014"
+          ids.nome: "Requisito de Guarda-corpo"
+          req.instrução: "Em Fase: F3 - Código: A-10 - Objeto: Guarda-corpo ou corrimão Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+
+    - Indivíduo:
+        nome: Req_GUC_015
+        classe: BR.A.Guarda.Corpo
+        Fatos:
+          é.pertencente.a: "BR_Req_de_GuardaC"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F3 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Atributo exigido."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCRAILING"
+          ids.entidade.tipo: "[ GUARDRAIL : HANDRAIL ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "Name"
+          req.atributo.valor: "Atributo exigido"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_GUC_015"
+          ids.nome: "Requisito de Guarda-corpo"
+          req.instrução: "Em Fase: F3 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Atributo exigido."
+
+    - Indivíduo:
+        nome: Req_GUC_016
+        classe: BR.A.Guarda.Corpo
+        Fatos:
+          é.pertencente.a: "BR_Req_de_GuardaC"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F3 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Atributo exigido."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCRAILING"
+          ids.entidade.tipo: "[ GUARDRAIL : HANDRAIL ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "PredefinedType"
+          req.atributo.valor: "Atributo exigido"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_GUC_016"
+          ids.nome: "Requisito de Guarda-corpo"
+          req.instrução: "Em Fase: F3 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Atributo exigido."
+
+    - Indivíduo:
+        nome: Req_GUC_017
+        classe: BR.A.Guarda.Corpo
+        Fatos:
+          é.pertencente.a: "BR_Req_de_GuardaC"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F4 - Código: A-10 - Objeto: Guarda-corpo ou corrimão Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCRAILING"
+          ids.entidade.tipo: "[ GUARDRAIL : HANDRAIL ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "GlobalId"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_GUC_017"
+          ids.nome: "Requisito de Guarda-corpo"
+          req.instrução: "Em Fase: F4 - Código: A-10 - Objeto: Guarda-corpo ou corrimão Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+
+    - Indivíduo:
+        nome: Req_GUC_018
+        classe: BR.A.Guarda.Corpo
+        Fatos:
+          é.pertencente.a: "BR_Req_de_GuardaC"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F4 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Atributo exigido."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCRAILING"
+          ids.entidade.tipo: "[ GUARDRAIL : HANDRAIL ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "Name"
+          req.atributo.valor: "Atributo exigido"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_GUC_018"
+          ids.nome: "Requisito de Guarda-corpo"
+          req.instrução: "Em Fase: F4 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Atributo exigido."
+
+    - Indivíduo:
+        nome: Req_GUC_019
+        classe: BR.A.Guarda.Corpo
+        Fatos:
+          é.pertencente.a: "BR_Req_de_GuardaC"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F4 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Atributo exigido."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCRAILING"
+          ids.entidade.tipo: "[ GUARDRAIL : HANDRAIL ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "PredefinedType"
+          req.atributo.valor: "Atributo exigido"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_GUC_019"
+          ids.nome: "Requisito de Guarda-corpo"
+          req.instrução: "Em Fase: F4 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Atributo exigido."
+
+    - Indivíduo:
+        nome: Req_GUC_020
+        classe: BR.A.Guarda.Corpo
+        Fatos:
+          é.pertencente.a: "BR_Req_de_GuardaC"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F5 - Código: A-10 - Objeto: Guarda-corpo ou corrimão Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCRAILING"
+          ids.entidade.tipo: "[ GUARDRAIL : HANDRAIL ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "GlobalId"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_GUC_020"
+          ids.nome: "Requisito de Guarda-corpo"
+          req.instrução: "Em Fase: F5 - Código: A-10 - Objeto: Guarda-corpo ou corrimão Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+
+    - Indivíduo:
+        nome: Req_GUC_021
+        classe: BR.A.Guarda.Corpo
+        Fatos:
+          é.pertencente.a: "BR_Req_de_GuardaC"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F5 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Atributo exigido."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCRAILING"
+          ids.entidade.tipo: "[ GUARDRAIL : HANDRAIL ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "Name"
+          req.atributo.valor: "Atributo exigido"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_GUC_021"
+          ids.nome: "Requisito de Guarda-corpo"
+          req.instrução: "Em Fase: F5 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Atributo exigido."
+
+    - Indivíduo:
+        nome: Req_GUC_022
+        classe: BR.A.Guarda.Corpo
+        Fatos:
+          é.pertencente.a: "BR_Req_de_GuardaC"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F5 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Atributo exigido."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCRAILING"
+          ids.entidade.tipo: "[ GUARDRAIL : HANDRAIL ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "PredefinedType"
+          req.atributo.valor: "Atributo exigido"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_GUC_022"
+          ids.nome: "Requisito de Guarda-corpo"
+          req.instrução: "Em Fase: F5 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Atributo exigido."
+
+    - Indivíduo:
+        nome: Req_GUC_023
+        classe: BR.A.Guarda.Corpo
+        Fatos:
+          é.pertencente.a: "BR_Req_de_GuardaC"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F6 - Código: A-10 - Objeto: Guarda-corpo ou corrimão Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCRAILING"
+          ids.entidade.tipo: "[ GUARDRAIL : HANDRAIL ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "GlobalId"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_GUC_023"
+          ids.nome: "Requisito de Guarda-corpo"
+          req.instrução: "Em Fase: F6 - Código: A-10 - Objeto: Guarda-corpo ou corrimão Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+
+    - Indivíduo:
+        nome: Req_GUC_024
+        classe: BR.A.Guarda.Corpo
+        Fatos:
+          é.pertencente.a: "BR_Req_de_GuardaC"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F6 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Atributo exigido."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCRAILING"
+          ids.entidade.tipo: "[ GUARDRAIL : HANDRAIL ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "Name"
+          req.atributo.valor: "Atributo exigido"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_GUC_024"
+          ids.nome: "Requisito de Guarda-corpo"
+          req.instrução: "Em Fase: F6 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Atributo exigido."
+
+    - Indivíduo:
+        nome: Req_GUC_025
+        classe: BR.A.Guarda.Corpo
+        Fatos:
+          é.pertencente.a: "BR_Req_de_GuardaC"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F6 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Atributo exigido."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCRAILING"
+          ids.entidade.tipo: "[ GUARDRAIL : HANDRAIL ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "PredefinedType"
+          req.atributo.valor: "Atributo exigido"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_GUC_025"
+          ids.nome: "Requisito de Guarda-corpo"
+          req.instrução: "Em Fase: F6 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Atributo exigido."
+
+    - Indivíduo:
+        nome: Req_GUC_026
+        classe: BR.A.Guarda.Corpo
+        Fatos:
+          é.pertencente.a: "BR_Req_de_GuardaC"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F7 - Código: A-10 - Objeto: Guarda-corpo ou corrimão Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCRAILING"
+          ids.entidade.tipo: "[ GUARDRAIL : HANDRAIL ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "GlobalId"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_GUC_026"
+          ids.nome: "Requisito de Guarda-corpo"
+          req.instrução: "Em Fase: F7 - Código: A-10 - Objeto: Guarda-corpo ou corrimão Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+
+    - Indivíduo:
+        nome: Req_GUC_027
+        classe: BR.A.Guarda.Corpo
+        Fatos:
+          é.pertencente.a: "BR_Req_de_GuardaC"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F7 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Atributo exigido."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCRAILING"
+          ids.entidade.tipo: "[ GUARDRAIL : HANDRAIL ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "Name"
+          req.atributo.valor: "Atributo exigido"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_GUC_027"
+          ids.nome: "Requisito de Guarda-corpo"
+          req.instrução: "Em Fase: F7 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Atributo exigido."
+
+    - Indivíduo:
+        nome: Req_GUC_028
+        classe: BR.A.Guarda.Corpo
+        Fatos:
+          é.pertencente.a: "BR_Req_de_GuardaC"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F7 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Atributo exigido."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCRAILING"
+          ids.entidade.tipo: "[ GUARDRAIL : HANDRAIL ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "PredefinedType"
+          req.atributo.valor: "Atributo exigido"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_GUC_028"
+          ids.nome: "Requisito de Guarda-corpo"
+          req.instrução: "Em Fase: F7 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Atributo exigido."
+
+    - Indivíduo:
+        nome: Req_GUC_029
+        classe: BR.A.Guarda.Corpo
+        Fatos:
+          é.pertencente.a: "BR_Req_de_GuardaC"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F0 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCRAILING"
+          ids.entidade.tipo: "[ GUARDRAIL : HANDRAIL ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          req.classificação.sistema: "ABNT 3E"
+          req.classificação.código: "Regex"
+          ids.id: "BIM_BR - Req_GUC_029"
+          ids.nome: "Requisito de Guarda-corpo"
+          req.instrução: "Em Fase: F0 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+
+    - Indivíduo:
+        nome: Req_GUC_030
+        classe: BR.A.Guarda.Corpo
+        Fatos:
+          é.pertencente.a: "BR_Req_de_GuardaC"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F3 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCRAILING"
+          ids.entidade.tipo: "[ GUARDRAIL : HANDRAIL ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          req.classificação.sistema: "ABNT 3E"
+          req.classificação.código: "Regex"
+          ids.id: "BIM_BR - Req_GUC_030"
+          ids.nome: "Requisito de Guarda-corpo"
+          req.instrução: "Em Fase: F3 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+
+    - Indivíduo:
+        nome: Req_GUC_031
+        classe: BR.A.Guarda.Corpo
+        Fatos:
+          é.pertencente.a: "BR_Req_de_GuardaC"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F4 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCRAILING"
+          ids.entidade.tipo: "[ GUARDRAIL : HANDRAIL ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          req.classificação.sistema: "ABNT 3E"
+          req.classificação.código: "Regex"
+          ids.id: "BIM_BR - Req_GUC_031"
+          ids.nome: "Requisito de Guarda-corpo"
+          req.instrução: "Em Fase: F4 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+
+    - Indivíduo:
+        nome: Req_GUC_032
+        classe: BR.A.Guarda.Corpo
+        Fatos:
+          é.pertencente.a: "BR_Req_de_GuardaC"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F5 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCRAILING"
+          ids.entidade.tipo: "[ GUARDRAIL : HANDRAIL ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          req.classificação.sistema: "ABNT 3E"
+          req.classificação.código: "Regex"
+          ids.id: "BIM_BR - Req_GUC_032"
+          ids.nome: "Requisito de Guarda-corpo"
+          req.instrução: "Em Fase: F5 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+
+    - Indivíduo:
+        nome: Req_GUC_033
+        classe: BR.A.Guarda.Corpo
+        Fatos:
+          é.pertencente.a: "BR_Req_de_GuardaC"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F6 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCRAILING"
+          ids.entidade.tipo: "[ GUARDRAIL : HANDRAIL ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          req.classificação.sistema: "ABNT 3E"
+          req.classificação.código: "Regex"
+          ids.id: "BIM_BR - Req_GUC_033"
+          ids.nome: "Requisito de Guarda-corpo"
+          req.instrução: "Em Fase: F6 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+
+    - Indivíduo:
+        nome: Req_GUC_034
+        classe: BR.A.Guarda.Corpo
+        Fatos:
+          é.pertencente.a: "BR_Req_de_GuardaC"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F7 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCRAILING"
+          ids.entidade.tipo: "[ GUARDRAIL : HANDRAIL ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          req.classificação.sistema: "ABNT 3E"
+          req.classificação.código: "Regex"
+          ids.id: "BIM_BR - Req_GUC_034"
+          ids.nome: "Requisito de Guarda-corpo"
+          req.instrução: "Em Fase: F7 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+
+    - Indivíduo:
+        nome: Req_GUC_035
+        classe: BR.A.Guarda.Corpo
+        Fatos:
+          é.pertencente.a: "BR_Req_de_GuardaC"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F0 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Parte de Andar."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCRAILING"
+          ids.entidade.tipo: "[ GUARDRAIL : HANDRAIL ]"
+          req.parte.de: "IFCRELCONTAINEDINSPATIALSTRUCTURE"
+          req.relativo.de: "IFCBUILDINGSTOREY"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_GUC_035"
+          ids.nome: "Requisito de Guarda-corpo"
+          req.instrução: "Em Fase: F0 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Parte de Andar."
+
+    - Indivíduo:
+        nome: Req_GUC_036
+        classe: BR.A.Guarda.Corpo
+        Fatos:
+          é.pertencente.a: "BR_Req_de_GuardaC"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F2 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Parte de Andar."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCRAILING"
+          ids.entidade.tipo: "[ GUARDRAIL : HANDRAIL ]"
+          req.parte.de: "IFCRELCONTAINEDINSPATIALSTRUCTURE"
+          req.relativo.de: "IFCBUILDINGSTOREY"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_GUC_036"
+          ids.nome: "Requisito de Guarda-corpo"
+          req.instrução: "Em Fase: F2 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Parte de Andar."
+
+    - Indivíduo:
+        nome: Req_GUC_037
+        classe: BR.A.Guarda.Corpo
+        Fatos:
+          é.pertencente.a: "BR_Req_de_GuardaC"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F3 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Parte de Andar."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCRAILING"
+          ids.entidade.tipo: "[ GUARDRAIL : HANDRAIL ]"
+          req.parte.de: "IFCRELCONTAINEDINSPATIALSTRUCTURE"
+          req.relativo.de: "IFCBUILDINGSTOREY"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_GUC_037"
+          ids.nome: "Requisito de Guarda-corpo"
+          req.instrução: "Em Fase: F3 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Parte de Andar."
+
+    - Indivíduo:
+        nome: Req_GUC_038
+        classe: BR.A.Guarda.Corpo
+        Fatos:
+          é.pertencente.a: "BR_Req_de_GuardaC"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F4 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Parte de Andar."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCRAILING"
+          ids.entidade.tipo: "[ GUARDRAIL : HANDRAIL ]"
+          req.parte.de: "IFCRELCONTAINEDINSPATIALSTRUCTURE"
+          req.relativo.de: "IFCBUILDINGSTOREY"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_GUC_038"
+          ids.nome: "Requisito de Guarda-corpo"
+          req.instrução: "Em Fase: F4 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Parte de Andar."
+
+    - Indivíduo:
+        nome: Req_GUC_039
+        classe: BR.A.Guarda.Corpo
+        Fatos:
+          é.pertencente.a: "BR_Req_de_GuardaC"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F5 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Parte de Andar."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCRAILING"
+          ids.entidade.tipo: "[ GUARDRAIL : HANDRAIL ]"
+          req.parte.de: "IFCRELCONTAINEDINSPATIALSTRUCTURE"
+          req.relativo.de: "IFCBUILDINGSTOREY"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_GUC_039"
+          ids.nome: "Requisito de Guarda-corpo"
+          req.instrução: "Em Fase: F5 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Parte de Andar."
+
+    - Indivíduo:
+        nome: Req_GUC_040
+        classe: BR.A.Guarda.Corpo
+        Fatos:
+          é.pertencente.a: "BR_Req_de_GuardaC"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F6 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Parte de Andar."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCRAILING"
+          ids.entidade.tipo: "[ GUARDRAIL : HANDRAIL ]"
+          req.parte.de: "IFCRELCONTAINEDINSPATIALSTRUCTURE"
+          req.relativo.de: "IFCBUILDINGSTOREY"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_GUC_040"
+          ids.nome: "Requisito de Guarda-corpo"
+          req.instrução: "Em Fase: F6 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Parte de Andar."
+
+    - Indivíduo:
+        nome: Req_GUC_041
+        classe: BR.A.Guarda.Corpo
+        Fatos:
+          é.pertencente.a: "BR_Req_de_GuardaC"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F7 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Parte de Andar."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCRAILING"
+          ids.entidade.tipo: "[ GUARDRAIL : HANDRAIL ]"
+          req.parte.de: "IFCRELCONTAINEDINSPATIALSTRUCTURE"
+          req.relativo.de: "IFCBUILDINGSTOREY"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_GUC_041"
+          ids.nome: "Requisito de Guarda-corpo"
+          req.instrução: "Em Fase: F7 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Parte de Andar."
+
+    - Indivíduo:
+        nome: Req_GUC_042
+        classe: BR.A.Guarda.Corpo
+        Fatos:
+          é.pertencente.a: "BR_Req_de_GuardaC"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F0 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCRAILING"
+          ids.entidade.tipo: "[ GUARDRAIL : HANDRAIL ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "G·3D·A"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_GUC_042"
+          ids.nome: "Requisito de Guarda-corpo"
+          req.instrução: "Em Fase: F0 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+
+    - Indivíduo:
+        nome: Req_GUC_043
+        classe: BR.A.Guarda.Corpo
+        Fatos:
+          é.pertencente.a: "BR_Req_de_GuardaC"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F3 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCRAILING"
+          ids.entidade.tipo: "[ GUARDRAIL : HANDRAIL ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "G·3D·A"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_GUC_043"
+          ids.nome: "Requisito de Guarda-corpo"
+          req.instrução: "Em Fase: F3 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+
+    - Indivíduo:
+        nome: Req_GUC_044
+        classe: BR.A.Guarda.Corpo
+        Fatos:
+          é.pertencente.a: "BR_Req_de_GuardaC"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F4 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCRAILING"
+          ids.entidade.tipo: "[ GUARDRAIL : HANDRAIL ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "E·3D·A"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_GUC_044"
+          ids.nome: "Requisito de Guarda-corpo"
+          req.instrução: "Em Fase: F4 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+
+    - Indivíduo:
+        nome: Req_GUC_045
+        classe: BR.A.Guarda.Corpo
+        Fatos:
+          é.pertencente.a: "BR_Req_de_GuardaC"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F5 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCRAILING"
+          ids.entidade.tipo: "[ GUARDRAIL : HANDRAIL ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "E·3D·A"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_GUC_045"
+          ids.nome: "Requisito de Guarda-corpo"
+          req.instrução: "Em Fase: F5 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+
+    - Indivíduo:
+        nome: Req_GUC_046
+        classe: BR.A.Guarda.Corpo
+        Fatos:
+          é.pertencente.a: "BR_Req_de_GuardaC"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F6 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCRAILING"
+          ids.entidade.tipo: "[ GUARDRAIL : HANDRAIL ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "E·3D·A"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_GUC_046"
+          ids.nome: "Requisito de Guarda-corpo"
+          req.instrução: "Em Fase: F6 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+
+    - Indivíduo:
+        nome: Req_GUC_047
+        classe: BR.A.Guarda.Corpo
+        Fatos:
+          é.pertencente.a: "BR_Req_de_GuardaC"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F7 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCRAILING"
+          ids.entidade.tipo: "[ GUARDRAIL : HANDRAIL ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "E·3D·A"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_GUC_047"
+          ids.nome: "Requisito de Guarda-corpo"
+          req.instrução: "Em Fase: F7 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+
+    - Indivíduo:
+        nome: Req_GUC_048
+        classe: BR.A.Guarda.Corpo
+        Fatos:
+          é.pertencente.a: "BR_Req_de_GuardaC"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F3 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Height."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCRAILING"
+          ids.entidade.tipo: "[ GUARDRAIL : HANDRAIL ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_GUC_048"
+          ids.nome: "Requisito de Guarda-corpo"
+          req.instrução: "Em Fase: F3 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Height."
+          req.pset: "Pset_RailingCommon"
+          req.propriedade.nome: "Height"
+          req.propriedade.tipo: "IFCPOSITIVELENGTHMEASURE"
+          req.propriedade.valor: "maior a 0"
+
+    - Indivíduo:
+        nome: Req_GUC_049
+        classe: BR.A.Guarda.Corpo
+        Fatos:
+          é.pertencente.a: "BR_Req_de_GuardaC"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F4 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Height."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCRAILING"
+          ids.entidade.tipo: "[ GUARDRAIL : HANDRAIL ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_GUC_049"
+          ids.nome: "Requisito de Guarda-corpo"
+          req.instrução: "Em Fase: F4 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Height."
+          req.pset: "Pset_RailingCommon"
+          req.propriedade.nome: "Height"
+          req.propriedade.tipo: "IFCPOSITIVELENGTHMEASURE"
+          req.propriedade.valor: "maior a 0"
+
+    - Indivíduo:
+        nome: Req_GUC_050
+        classe: BR.A.Guarda.Corpo
+        Fatos:
+          é.pertencente.a: "BR_Req_de_GuardaC"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F5 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Height."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCRAILING"
+          ids.entidade.tipo: "[ GUARDRAIL : HANDRAIL ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_GUC_050"
+          ids.nome: "Requisito de Guarda-corpo"
+          req.instrução: "Em Fase: F5 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Height."
+          req.pset: "Pset_RailingCommon"
+          req.propriedade.nome: "Height"
+          req.propriedade.tipo: "IFCPOSITIVELENGTHMEASURE"
+          req.propriedade.valor: "maior a 0"
+
+    - Indivíduo:
+        nome: Req_GUC_051
+        classe: BR.A.Guarda.Corpo
+        Fatos:
+          é.pertencente.a: "BR_Req_de_GuardaC"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F6 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Height."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCRAILING"
+          ids.entidade.tipo: "[ GUARDRAIL : HANDRAIL ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_GUC_051"
+          ids.nome: "Requisito de Guarda-corpo"
+          req.instrução: "Em Fase: F6 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Height."
+          req.pset: "Pset_RailingCommon"
+          req.propriedade.nome: "Height"
+          req.propriedade.tipo: "IFCPOSITIVELENGTHMEASURE"
+          req.propriedade.valor: "maior a 0"
+
+    - Indivíduo:
+        nome: Req_GUC_052
+        classe: BR.A.Guarda.Corpo
+        Fatos:
+          é.pertencente.a: "BR_Req_de_GuardaC"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F3 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Length."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCRAILING"
+          ids.entidade.tipo: "[ GUARDRAIL : HANDRAIL ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_GUC_052"
+          ids.nome: "Requisito de Guarda-corpo"
+          req.instrução: "Em Fase: F3 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Length."
+          req.pset: "Qto_RailingBaseQuantities"
+          req.propriedade.nome: "Length"
+          req.propriedade.tipo: "IFCLENGTHMEASURE"
+          req.propriedade.valor: "maior a 0"
+
+    - Indivíduo:
+        nome: Req_GUC_053
+        classe: BR.A.Guarda.Corpo
+        Fatos:
+          é.pertencente.a: "BR_Req_de_GuardaC"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F4 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Length."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCRAILING"
+          ids.entidade.tipo: "[ GUARDRAIL : HANDRAIL ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_GUC_053"
+          ids.nome: "Requisito de Guarda-corpo"
+          req.instrução: "Em Fase: F4 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Length."
+          req.pset: "Qto_RailingBaseQuantities"
+          req.propriedade.nome: "Length"
+          req.propriedade.tipo: "IFCLENGTHMEASURE"
+          req.propriedade.valor: "maior a 0"
+
+    - Indivíduo:
+        nome: Req_GUC_054
+        classe: BR.A.Guarda.Corpo
+        Fatos:
+          é.pertencente.a: "BR_Req_de_GuardaC"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F5 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Length."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCRAILING"
+          ids.entidade.tipo: "[ GUARDRAIL : HANDRAIL ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_GUC_054"
+          ids.nome: "Requisito de Guarda-corpo"
+          req.instrução: "Em Fase: F5 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Length."
+          req.pset: "Qto_RailingBaseQuantities"
+          req.propriedade.nome: "Length"
+          req.propriedade.tipo: "IFCLENGTHMEASURE"
+          req.propriedade.valor: "maior a 0"
+
+    - Indivíduo:
+        nome: Req_GUC_055
+        classe: BR.A.Guarda.Corpo
+        Fatos:
+          é.pertencente.a: "BR_Req_de_GuardaC"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F6 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Length."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCRAILING"
+          ids.entidade.tipo: "[ GUARDRAIL : HANDRAIL ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_GUC_055"
+          ids.nome: "Requisito de Guarda-corpo"
+          req.instrução: "Em Fase: F6 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Length."
+          req.pset: "Qto_RailingBaseQuantities"
+          req.propriedade.nome: "Length"
+          req.propriedade.tipo: "IFCLENGTHMEASURE"
+          req.propriedade.valor: "maior a 0"
 
     - Indivíduo:
         nome: BR_Req_de_Janela
@@ -7692,13 +9864,1417 @@ Ontologia:
         Fatos:
           é.pertencente.a: "BR_Req_Nacional"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Conteiner de especificação de Janelas do projeto. Em Fase de desenvolvimento."
+          ids.descrição: "Conteiner de especificação de Janelas do projeto. Em Fase de revisão."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCWINDOW"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - BR_Req_de_Janela"
-          ids.nome: "Requisitos de Janela"
-          req.instrução: "Conteiner de especificação de Janelas do projeto. Em Fase de desenvolvimento."
+          ids.nome: "Requisitos de Janelas"
+          req.instrução: "Conteiner de especificação de Janelas do projeto. Em Fase de revisão."
+
+    - Indivíduo:
+        nome: Req_JAN_001
+        classe: BR.A.Janela
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Janela"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F3 - Código: A-03 - Objeto: Janela IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCWINDOW"
+          ids.entidade.tipo: "[ WINDOW ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_JAN_001"
+          ids.nome: "Requisito de Janela"
+          req.instrução: "Em Fase: F3 - Código: A-03 - Objeto: Janela IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
+          req.pset: "CPset_ArquiteturaCustomizados"
+          req.propriedade.nome: "CodigoEAP"
+          req.propriedade.tipo: "IFCLABEL"
+          req.propriedade.valor: "[ RQ-6.15 | EAP | U-06 | U-08 | U-09 | U-10 ]"
+
+    - Indivíduo:
+        nome: Req_JAN_002
+        classe: BR.A.Janela
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Janela"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F4 - Código: A-03 - Objeto: Janela IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCWINDOW"
+          ids.entidade.tipo: "[ WINDOW ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_JAN_002"
+          ids.nome: "Requisito de Janela"
+          req.instrução: "Em Fase: F4 - Código: A-03 - Objeto: Janela IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
+          req.pset: "CPset_ArquiteturaCustomizados"
+          req.propriedade.nome: "CodigoEAP"
+          req.propriedade.tipo: "IFCLABEL"
+          req.propriedade.valor: "[ RQ-6.15 | EAP | U-06 | U-08 | U-09 | U-10 ]"
+
+    - Indivíduo:
+        nome: Req_JAN_003
+        classe: BR.A.Janela
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Janela"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F5 - Código: A-03 - Objeto: Janela IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCWINDOW"
+          ids.entidade.tipo: "[ WINDOW ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_JAN_003"
+          ids.nome: "Requisito de Janela"
+          req.instrução: "Em Fase: F5 - Código: A-03 - Objeto: Janela IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
+          req.pset: "CPset_ArquiteturaCustomizados"
+          req.propriedade.nome: "CodigoEAP"
+          req.propriedade.tipo: "IFCLABEL"
+          req.propriedade.valor: "[ RQ-6.15 | EAP | U-06 | U-08 | U-09 | U-10 ]"
+
+    - Indivíduo:
+        nome: Req_JAN_004
+        classe: BR.A.Janela
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Janela"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F5 - Código: A-03 - Objeto: Janela IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCWINDOW"
+          ids.entidade.tipo: "[ WINDOW ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_JAN_004"
+          ids.nome: "Requisito de Janela"
+          req.instrução: "Em Fase: F5 - Código: A-03 - Objeto: Janela IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
+          req.pset: "CPset_ArquiteturaCustomizados"
+          req.propriedade.nome: "StatusExecucao"
+          req.propriedade.tipo: "IFCLABEL"
+          req.propriedade.valor: "[ RQ-10.14 | CEX | U-10 ]"
+
+    - Indivíduo:
+        nome: Req_JAN_005
+        classe: BR.A.Janela
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Janela"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F5 - Código: A-03 - Objeto: Janela IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCWINDOW"
+          ids.entidade.tipo: "[ WINDOW ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_JAN_005"
+          ids.nome: "Requisito de Janela"
+          req.instrução: "Em Fase: F5 - Código: A-03 - Objeto: Janela IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
+          req.pset: "CPset_ArquiteturaCustomizados"
+          req.propriedade.nome: "DataConclusao"
+          req.propriedade.tipo: "IFCLABEL"
+          req.propriedade.valor: "[ RQ-10.14 | CEX | U-10 ]"
+
+    - Indivíduo:
+        nome: Req_JAN_006
+        classe: BR.A.Janela
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Janela"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F6 - Código: A-03 - Objeto: Janela IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCWINDOW"
+          ids.entidade.tipo: "[ WINDOW ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_JAN_006"
+          ids.nome: "Requisito de Janela"
+          req.instrução: "Em Fase: F6 - Código: A-03 - Objeto: Janela IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
+          req.pset: "CPset_ArquiteturaCustomizados"
+          req.propriedade.nome: "CodigoEAP"
+          req.propriedade.tipo: "IFCLABEL"
+          req.propriedade.valor: "[ RQ-6.15 | EAP | U-06 | U-08 | U-09 | U-10 ]"
+
+    - Indivíduo:
+        nome: Req_JAN_007
+        classe: BR.A.Janela
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Janela"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F6 - Código: A-03 - Objeto: Janela IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCWINDOW"
+          ids.entidade.tipo: "[ WINDOW ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_JAN_007"
+          ids.nome: "Requisito de Janela"
+          req.instrução: "Em Fase: F6 - Código: A-03 - Objeto: Janela IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
+          req.pset: "CPset_ArquiteturaCustomizados"
+          req.propriedade.nome: "StatusExecucao"
+          req.propriedade.tipo: "IFCLABEL"
+          req.propriedade.valor: "[ RQ-10.14 | CEX | U-10 ]"
+
+    - Indivíduo:
+        nome: Req_JAN_008
+        classe: BR.A.Janela
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Janela"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F6 - Código: A-03 - Objeto: Janela IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCWINDOW"
+          ids.entidade.tipo: "[ WINDOW ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_JAN_008"
+          ids.nome: "Requisito de Janela"
+          req.instrução: "Em Fase: F6 - Código: A-03 - Objeto: Janela IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
+          req.pset: "CPset_ArquiteturaCustomizados"
+          req.propriedade.nome: "DataConclusao"
+          req.propriedade.tipo: "IFCLABEL"
+          req.propriedade.valor: "[ RQ-10.14 | CEX | U-10 ]"
+
+    - Indivíduo:
+        nome: Req_JAN_009
+        classe: BR.A.Janela
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Janela"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F0 - Código: A-03 - Objeto: Janela Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCWINDOW"
+          ids.entidade.tipo: "[ WINDOW ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "GlobalId"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_JAN_009"
+          ids.nome: "Requisito de Janela"
+          req.instrução: "Em Fase: F0 - Código: A-03 - Objeto: Janela Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+
+    - Indivíduo:
+        nome: Req_JAN_010
+        classe: BR.A.Janela
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Janela"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F0 - Código: A-03 - Objeto: Janela - Requisito: Atributo exigido."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCWINDOW"
+          ids.entidade.tipo: "[ WINDOW ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "Name"
+          req.atributo.valor: "Atributo exigido"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_JAN_010"
+          ids.nome: "Requisito de Janela"
+          req.instrução: "Em Fase: F0 - Código: A-03 - Objeto: Janela - Requisito: Atributo exigido."
+
+    - Indivíduo:
+        nome: Req_JAN_011
+        classe: BR.A.Janela
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Janela"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F0 - Código: A-03 - Objeto: Janela - Requisito: Atributo exigido."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCWINDOW"
+          ids.entidade.tipo: "[ WINDOW ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "PredefinedType"
+          req.atributo.valor: "Atributo exigido"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_JAN_011"
+          ids.nome: "Requisito de Janela"
+          req.instrução: "Em Fase: F0 - Código: A-03 - Objeto: Janela - Requisito: Atributo exigido."
+
+    - Indivíduo:
+        nome: Req_JAN_012
+        classe: BR.A.Janela
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Janela"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F2 - Código: A-03 - Objeto: Janela Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCWINDOW"
+          ids.entidade.tipo: "[ WINDOW ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "GlobalId"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_JAN_012"
+          ids.nome: "Requisito de Janela"
+          req.instrução: "Em Fase: F2 - Código: A-03 - Objeto: Janela Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+
+    - Indivíduo:
+        nome: Req_JAN_013
+        classe: BR.A.Janela
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Janela"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F2 - Código: A-03 - Objeto: Janela - Requisito: Atributo exigido."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCWINDOW"
+          ids.entidade.tipo: "[ WINDOW ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "Name"
+          req.atributo.valor: "Atributo exigido"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_JAN_013"
+          ids.nome: "Requisito de Janela"
+          req.instrução: "Em Fase: F2 - Código: A-03 - Objeto: Janela - Requisito: Atributo exigido."
+
+    - Indivíduo:
+        nome: Req_JAN_014
+        classe: BR.A.Janela
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Janela"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F3 - Código: A-03 - Objeto: Janela Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCWINDOW"
+          ids.entidade.tipo: "[ WINDOW ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "GlobalId"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_JAN_014"
+          ids.nome: "Requisito de Janela"
+          req.instrução: "Em Fase: F3 - Código: A-03 - Objeto: Janela Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+
+    - Indivíduo:
+        nome: Req_JAN_015
+        classe: BR.A.Janela
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Janela"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F3 - Código: A-03 - Objeto: Janela - Requisito: Atributo exigido."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCWINDOW"
+          ids.entidade.tipo: "[ WINDOW ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "Name"
+          req.atributo.valor: "Atributo exigido"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_JAN_015"
+          ids.nome: "Requisito de Janela"
+          req.instrução: "Em Fase: F3 - Código: A-03 - Objeto: Janela - Requisito: Atributo exigido."
+
+    - Indivíduo:
+        nome: Req_JAN_016
+        classe: BR.A.Janela
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Janela"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F3 - Código: A-03 - Objeto: Janela - Requisito: Atributo exigido."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCWINDOW"
+          ids.entidade.tipo: "[ WINDOW ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "PredefinedType"
+          req.atributo.valor: "Atributo exigido"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_JAN_016"
+          ids.nome: "Requisito de Janela"
+          req.instrução: "Em Fase: F3 - Código: A-03 - Objeto: Janela - Requisito: Atributo exigido."
+
+    - Indivíduo:
+        nome: Req_JAN_017
+        classe: BR.A.Janela
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Janela"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F4 - Código: A-03 - Objeto: Janela Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCWINDOW"
+          ids.entidade.tipo: "[ WINDOW ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "GlobalId"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_JAN_017"
+          ids.nome: "Requisito de Janela"
+          req.instrução: "Em Fase: F4 - Código: A-03 - Objeto: Janela Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+
+    - Indivíduo:
+        nome: Req_JAN_018
+        classe: BR.A.Janela
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Janela"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F4 - Código: A-03 - Objeto: Janela - Requisito: Atributo exigido."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCWINDOW"
+          ids.entidade.tipo: "[ WINDOW ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "Name"
+          req.atributo.valor: "Atributo exigido"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_JAN_018"
+          ids.nome: "Requisito de Janela"
+          req.instrução: "Em Fase: F4 - Código: A-03 - Objeto: Janela - Requisito: Atributo exigido."
+
+    - Indivíduo:
+        nome: Req_JAN_019
+        classe: BR.A.Janela
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Janela"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F4 - Código: A-03 - Objeto: Janela - Requisito: Atributo exigido."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCWINDOW"
+          ids.entidade.tipo: "[ WINDOW ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "PredefinedType"
+          req.atributo.valor: "Atributo exigido"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_JAN_019"
+          ids.nome: "Requisito de Janela"
+          req.instrução: "Em Fase: F4 - Código: A-03 - Objeto: Janela - Requisito: Atributo exigido."
+
+    - Indivíduo:
+        nome: Req_JAN_020
+        classe: BR.A.Janela
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Janela"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F5 - Código: A-03 - Objeto: Janela Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCWINDOW"
+          ids.entidade.tipo: "[ WINDOW ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "GlobalId"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_JAN_020"
+          ids.nome: "Requisito de Janela"
+          req.instrução: "Em Fase: F5 - Código: A-03 - Objeto: Janela Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+
+    - Indivíduo:
+        nome: Req_JAN_021
+        classe: BR.A.Janela
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Janela"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F5 - Código: A-03 - Objeto: Janela - Requisito: Atributo exigido."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCWINDOW"
+          ids.entidade.tipo: "[ WINDOW ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "Name"
+          req.atributo.valor: "Atributo exigido"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_JAN_021"
+          ids.nome: "Requisito de Janela"
+          req.instrução: "Em Fase: F5 - Código: A-03 - Objeto: Janela - Requisito: Atributo exigido."
+
+    - Indivíduo:
+        nome: Req_JAN_022
+        classe: BR.A.Janela
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Janela"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F5 - Código: A-03 - Objeto: Janela - Requisito: Atributo exigido."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCWINDOW"
+          ids.entidade.tipo: "[ WINDOW ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "PredefinedType"
+          req.atributo.valor: "Atributo exigido"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_JAN_022"
+          ids.nome: "Requisito de Janela"
+          req.instrução: "Em Fase: F5 - Código: A-03 - Objeto: Janela - Requisito: Atributo exigido."
+
+    - Indivíduo:
+        nome: Req_JAN_023
+        classe: BR.A.Janela
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Janela"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F6 - Código: A-03 - Objeto: Janela Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCWINDOW"
+          ids.entidade.tipo: "[ WINDOW ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "GlobalId"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_JAN_023"
+          ids.nome: "Requisito de Janela"
+          req.instrução: "Em Fase: F6 - Código: A-03 - Objeto: Janela Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+
+    - Indivíduo:
+        nome: Req_JAN_024
+        classe: BR.A.Janela
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Janela"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F6 - Código: A-03 - Objeto: Janela - Requisito: Atributo exigido."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCWINDOW"
+          ids.entidade.tipo: "[ WINDOW ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "Name"
+          req.atributo.valor: "Atributo exigido"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_JAN_024"
+          ids.nome: "Requisito de Janela"
+          req.instrução: "Em Fase: F6 - Código: A-03 - Objeto: Janela - Requisito: Atributo exigido."
+
+    - Indivíduo:
+        nome: Req_JAN_025
+        classe: BR.A.Janela
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Janela"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F6 - Código: A-03 - Objeto: Janela - Requisito: Atributo exigido."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCWINDOW"
+          ids.entidade.tipo: "[ WINDOW ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "PredefinedType"
+          req.atributo.valor: "Atributo exigido"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_JAN_025"
+          ids.nome: "Requisito de Janela"
+          req.instrução: "Em Fase: F6 - Código: A-03 - Objeto: Janela - Requisito: Atributo exigido."
+
+    - Indivíduo:
+        nome: Req_JAN_026
+        classe: BR.A.Janela
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Janela"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F7 - Código: A-03 - Objeto: Janela Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCWINDOW"
+          ids.entidade.tipo: "[ WINDOW ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "GlobalId"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_JAN_026"
+          ids.nome: "Requisito de Janela"
+          req.instrução: "Em Fase: F7 - Código: A-03 - Objeto: Janela Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+
+    - Indivíduo:
+        nome: Req_JAN_027
+        classe: BR.A.Janela
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Janela"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F7 - Código: A-03 - Objeto: Janela - Requisito: Atributo exigido."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCWINDOW"
+          ids.entidade.tipo: "[ WINDOW ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "Name"
+          req.atributo.valor: "Atributo exigido"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_JAN_027"
+          ids.nome: "Requisito de Janela"
+          req.instrução: "Em Fase: F7 - Código: A-03 - Objeto: Janela - Requisito: Atributo exigido."
+
+    - Indivíduo:
+        nome: Req_JAN_028
+        classe: BR.A.Janela
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Janela"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F7 - Código: A-03 - Objeto: Janela - Requisito: Atributo exigido."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCWINDOW"
+          ids.entidade.tipo: "[ WINDOW ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "PredefinedType"
+          req.atributo.valor: "Atributo exigido"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_JAN_028"
+          ids.nome: "Requisito de Janela"
+          req.instrução: "Em Fase: F7 - Código: A-03 - Objeto: Janela - Requisito: Atributo exigido."
+
+    - Indivíduo:
+        nome: Req_JAN_029
+        classe: BR.A.Janela
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Janela"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F0 - Código: A-03 - Objeto: Janela - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCWINDOW"
+          ids.entidade.tipo: "[ WINDOW ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          req.classificação.sistema: "ABNT 3E"
+          req.classificação.código: "Regex"
+          ids.id: "BIM_BR - Req_JAN_029"
+          ids.nome: "Requisito de Janela"
+          req.instrução: "Em Fase: F0 - Código: A-03 - Objeto: Janela - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+
+    - Indivíduo:
+        nome: Req_JAN_030
+        classe: BR.A.Janela
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Janela"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F3 - Código: A-03 - Objeto: Janela - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCWINDOW"
+          ids.entidade.tipo: "[ WINDOW ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          req.classificação.sistema: "ABNT 3E"
+          req.classificação.código: "Regex"
+          ids.id: "BIM_BR - Req_JAN_030"
+          ids.nome: "Requisito de Janela"
+          req.instrução: "Em Fase: F3 - Código: A-03 - Objeto: Janela - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+
+    - Indivíduo:
+        nome: Req_JAN_031
+        classe: BR.A.Janela
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Janela"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F4 - Código: A-03 - Objeto: Janela - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCWINDOW"
+          ids.entidade.tipo: "[ WINDOW ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          req.classificação.sistema: "ABNT 3E"
+          req.classificação.código: "Regex"
+          ids.id: "BIM_BR - Req_JAN_031"
+          ids.nome: "Requisito de Janela"
+          req.instrução: "Em Fase: F4 - Código: A-03 - Objeto: Janela - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+
+    - Indivíduo:
+        nome: Req_JAN_032
+        classe: BR.A.Janela
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Janela"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F5 - Código: A-03 - Objeto: Janela - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCWINDOW"
+          ids.entidade.tipo: "[ WINDOW ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          req.classificação.sistema: "ABNT 3E"
+          req.classificação.código: "Regex"
+          ids.id: "BIM_BR - Req_JAN_032"
+          ids.nome: "Requisito de Janela"
+          req.instrução: "Em Fase: F5 - Código: A-03 - Objeto: Janela - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+
+    - Indivíduo:
+        nome: Req_JAN_033
+        classe: BR.A.Janela
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Janela"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F6 - Código: A-03 - Objeto: Janela - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCWINDOW"
+          ids.entidade.tipo: "[ WINDOW ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          req.classificação.sistema: "ABNT 3E"
+          req.classificação.código: "Regex"
+          ids.id: "BIM_BR - Req_JAN_033"
+          ids.nome: "Requisito de Janela"
+          req.instrução: "Em Fase: F6 - Código: A-03 - Objeto: Janela - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+
+    - Indivíduo:
+        nome: Req_JAN_034
+        classe: BR.A.Janela
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Janela"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F7 - Código: A-03 - Objeto: Janela - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCWINDOW"
+          ids.entidade.tipo: "[ WINDOW ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          req.classificação.sistema: "ABNT 3E"
+          req.classificação.código: "Regex"
+          ids.id: "BIM_BR - Req_JAN_034"
+          ids.nome: "Requisito de Janela"
+          req.instrução: "Em Fase: F7 - Código: A-03 - Objeto: Janela - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+
+    - Indivíduo:
+        nome: Req_JAN_035
+        classe: BR.A.Janela
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Janela"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F0 - Código: A-03 - Objeto: Janela - Requisito: Parte de Andar."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCWINDOW"
+          ids.entidade.tipo: "[ WINDOW ]"
+          req.parte.de: "IFCRELCONTAINEDINSPATIALSTRUCTURE"
+          req.relativo.de: "IFCBUILDINGSTOREY"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_JAN_035"
+          ids.nome: "Requisito de Janela"
+          req.instrução: "Em Fase: F0 - Código: A-03 - Objeto: Janela - Requisito: Parte de Andar."
+
+    - Indivíduo:
+        nome: Req_JAN_036
+        classe: BR.A.Janela
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Janela"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F2 - Código: A-03 - Objeto: Janela - Requisito: Parte de Andar."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCWINDOW"
+          ids.entidade.tipo: "[ WINDOW ]"
+          req.parte.de: "IFCRELCONTAINEDINSPATIALSTRUCTURE"
+          req.relativo.de: "IFCBUILDINGSTOREY"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_JAN_036"
+          ids.nome: "Requisito de Janela"
+          req.instrução: "Em Fase: F2 - Código: A-03 - Objeto: Janela - Requisito: Parte de Andar."
+
+    - Indivíduo:
+        nome: Req_JAN_037
+        classe: BR.A.Janela
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Janela"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F3 - Código: A-03 - Objeto: Janela - Requisito: Parte de Andar."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCWINDOW"
+          ids.entidade.tipo: "[ WINDOW ]"
+          req.parte.de: "IFCRELCONTAINEDINSPATIALSTRUCTURE"
+          req.relativo.de: "IFCBUILDINGSTOREY"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_JAN_037"
+          ids.nome: "Requisito de Janela"
+          req.instrução: "Em Fase: F3 - Código: A-03 - Objeto: Janela - Requisito: Parte de Andar."
+
+    - Indivíduo:
+        nome: Req_JAN_038
+        classe: BR.A.Janela
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Janela"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F4 - Código: A-03 - Objeto: Janela - Requisito: Parte de Andar."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCWINDOW"
+          ids.entidade.tipo: "[ WINDOW ]"
+          req.parte.de: "IFCRELCONTAINEDINSPATIALSTRUCTURE"
+          req.relativo.de: "IFCBUILDINGSTOREY"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_JAN_038"
+          ids.nome: "Requisito de Janela"
+          req.instrução: "Em Fase: F4 - Código: A-03 - Objeto: Janela - Requisito: Parte de Andar."
+
+    - Indivíduo:
+        nome: Req_JAN_039
+        classe: BR.A.Janela
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Janela"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F5 - Código: A-03 - Objeto: Janela - Requisito: Parte de Andar."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCWINDOW"
+          ids.entidade.tipo: "[ WINDOW ]"
+          req.parte.de: "IFCRELCONTAINEDINSPATIALSTRUCTURE"
+          req.relativo.de: "IFCBUILDINGSTOREY"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_JAN_039"
+          ids.nome: "Requisito de Janela"
+          req.instrução: "Em Fase: F5 - Código: A-03 - Objeto: Janela - Requisito: Parte de Andar."
+
+    - Indivíduo:
+        nome: Req_JAN_040
+        classe: BR.A.Janela
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Janela"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F6 - Código: A-03 - Objeto: Janela - Requisito: Parte de Andar."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCWINDOW"
+          ids.entidade.tipo: "[ WINDOW ]"
+          req.parte.de: "IFCRELCONTAINEDINSPATIALSTRUCTURE"
+          req.relativo.de: "IFCBUILDINGSTOREY"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_JAN_040"
+          ids.nome: "Requisito de Janela"
+          req.instrução: "Em Fase: F6 - Código: A-03 - Objeto: Janela - Requisito: Parte de Andar."
+
+    - Indivíduo:
+        nome: Req_JAN_041
+        classe: BR.A.Janela
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Janela"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F7 - Código: A-03 - Objeto: Janela - Requisito: Parte de Andar."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCWINDOW"
+          ids.entidade.tipo: "[ WINDOW ]"
+          req.parte.de: "IFCRELCONTAINEDINSPATIALSTRUCTURE"
+          req.relativo.de: "IFCBUILDINGSTOREY"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_JAN_041"
+          ids.nome: "Requisito de Janela"
+          req.instrução: "Em Fase: F7 - Código: A-03 - Objeto: Janela - Requisito: Parte de Andar."
+
+    - Indivíduo:
+        nome: Req_JAN_042
+        classe: BR.A.Janela
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Janela"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F0 - Código: A-03 - Objeto: Janela - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCWINDOW"
+          ids.entidade.tipo: "[ WINDOW ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "G·3D·A"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_JAN_042"
+          ids.nome: "Requisito de Janela"
+          req.instrução: "Em Fase: F0 - Código: A-03 - Objeto: Janela - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+
+    - Indivíduo:
+        nome: Req_JAN_043
+        classe: BR.A.Janela
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Janela"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F2 - Código: A-03 - Objeto: Janela - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCWINDOW"
+          ids.entidade.tipo: "[ WINDOW ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "S·3D·R"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_JAN_043"
+          ids.nome: "Requisito de Janela"
+          req.instrução: "Em Fase: F2 - Código: A-03 - Objeto: Janela - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+
+    - Indivíduo:
+        nome: Req_JAN_044
+        classe: BR.A.Janela
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Janela"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F3 - Código: A-03 - Objeto: Janela - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCWINDOW"
+          ids.entidade.tipo: "[ WINDOW ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "G·3D·A"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_JAN_044"
+          ids.nome: "Requisito de Janela"
+          req.instrução: "Em Fase: F3 - Código: A-03 - Objeto: Janela - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+
+    - Indivíduo:
+        nome: Req_JAN_045
+        classe: BR.A.Janela
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Janela"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F4 - Código: A-03 - Objeto: Janela - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCWINDOW"
+          ids.entidade.tipo: "[ WINDOW ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "E·3D·A"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_JAN_045"
+          ids.nome: "Requisito de Janela"
+          req.instrução: "Em Fase: F4 - Código: A-03 - Objeto: Janela - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+
+    - Indivíduo:
+        nome: Req_JAN_046
+        classe: BR.A.Janela
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Janela"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F5 - Código: A-03 - Objeto: Janela - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCWINDOW"
+          ids.entidade.tipo: "[ WINDOW ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "E·3D·A"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_JAN_046"
+          ids.nome: "Requisito de Janela"
+          req.instrução: "Em Fase: F5 - Código: A-03 - Objeto: Janela - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+
+    - Indivíduo:
+        nome: Req_JAN_047
+        classe: BR.A.Janela
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Janela"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F6 - Código: A-03 - Objeto: Janela - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCWINDOW"
+          ids.entidade.tipo: "[ WINDOW ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "E·3D·A"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_JAN_047"
+          ids.nome: "Requisito de Janela"
+          req.instrução: "Em Fase: F6 - Código: A-03 - Objeto: Janela - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+
+    - Indivíduo:
+        nome: Req_JAN_048
+        classe: BR.A.Janela
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Janela"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F7 - Código: A-03 - Objeto: Janela - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCWINDOW"
+          ids.entidade.tipo: "[ WINDOW ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "E·3D·A"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_JAN_048"
+          ids.nome: "Requisito de Janela"
+          req.instrução: "Em Fase: F7 - Código: A-03 - Objeto: Janela - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+
+    - Indivíduo:
+        nome: Req_JAN_049
+        classe: BR.A.Janela
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Janela"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F3 - Código: A-03 - Objeto: Janela - Requisito: IsExternal."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCWINDOW"
+          ids.entidade.tipo: "[ WINDOW ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_JAN_049"
+          ids.nome: "Requisito de Janela"
+          req.instrução: "Em Fase: F3 - Código: A-03 - Objeto: Janela - Requisito: IsExternal."
+          req.pset: "Pset_WindowCommon"
+          req.propriedade.nome: "IsExternal"
+          req.propriedade.tipo: "IFCBOOLEAN"
+          req.propriedade.valor: "TRUE"
+
+    - Indivíduo:
+        nome: Req_JAN_050
+        classe: BR.A.Janela
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Janela"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F4 - Código: A-03 - Objeto: Janela - Requisito: IsExternal."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCWINDOW"
+          ids.entidade.tipo: "[ WINDOW ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_JAN_050"
+          ids.nome: "Requisito de Janela"
+          req.instrução: "Em Fase: F4 - Código: A-03 - Objeto: Janela - Requisito: IsExternal."
+          req.pset: "Pset_WindowCommon"
+          req.propriedade.nome: "IsExternal"
+          req.propriedade.tipo: "IFCBOOLEAN"
+          req.propriedade.valor: "TRUE"
+
+    - Indivíduo:
+        nome: Req_JAN_051
+        classe: BR.A.Janela
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Janela"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F5 - Código: A-03 - Objeto: Janela - Requisito: IsExternal."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCWINDOW"
+          ids.entidade.tipo: "[ WINDOW ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_JAN_051"
+          ids.nome: "Requisito de Janela"
+          req.instrução: "Em Fase: F5 - Código: A-03 - Objeto: Janela - Requisito: IsExternal."
+          req.pset: "Pset_WindowCommon"
+          req.propriedade.nome: "IsExternal"
+          req.propriedade.tipo: "IFCBOOLEAN"
+          req.propriedade.valor: "TRUE"
+
+    - Indivíduo:
+        nome: Req_JAN_052
+        classe: BR.A.Janela
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Janela"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F6 - Código: A-03 - Objeto: Janela - Requisito: IsExternal."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCWINDOW"
+          ids.entidade.tipo: "[ WINDOW ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_JAN_052"
+          ids.nome: "Requisito de Janela"
+          req.instrução: "Em Fase: F6 - Código: A-03 - Objeto: Janela - Requisito: IsExternal."
+          req.pset: "Pset_WindowCommon"
+          req.propriedade.nome: "IsExternal"
+          req.propriedade.tipo: "IFCBOOLEAN"
+          req.propriedade.valor: "TRUE"
+
+    - Indivíduo:
+        nome: Req_JAN_053
+        classe: BR.A.Janela
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Janela"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F3 - Código: A-03 - Objeto: Janela - Requisito: Width."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCWINDOW"
+          ids.entidade.tipo: "[ WINDOW ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_JAN_053"
+          ids.nome: "Requisito de Janela"
+          req.instrução: "Em Fase: F3 - Código: A-03 - Objeto: Janela - Requisito: Width."
+          req.pset: "Qto_WindowBaseQuantities"
+          req.propriedade.nome: "Width"
+          req.propriedade.tipo: "IFCLENGTHMEASURE"
+          req.propriedade.valor: "maior a 0"
+
+    - Indivíduo:
+        nome: Req_JAN_054
+        classe: BR.A.Janela
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Janela"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F3 - Código: A-03 - Objeto: Janela - Requisito: Height."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCWINDOW"
+          ids.entidade.tipo: "[ WINDOW ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_JAN_054"
+          ids.nome: "Requisito de Janela"
+          req.instrução: "Em Fase: F3 - Código: A-03 - Objeto: Janela - Requisito: Height."
+          req.pset: "Qto_WindowBaseQuantities"
+          req.propriedade.nome: "Height"
+          req.propriedade.tipo: "IFCLENGTHMEASURE"
+          req.propriedade.valor: "maior a 0"
+
+    - Indivíduo:
+        nome: Req_JAN_055
+        classe: BR.A.Janela
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Janela"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F3 - Código: A-03 - Objeto: Janela - Requisito: Area."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCWINDOW"
+          ids.entidade.tipo: "[ WINDOW ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_JAN_055"
+          ids.nome: "Requisito de Janela"
+          req.instrução: "Em Fase: F3 - Código: A-03 - Objeto: Janela - Requisito: Area."
+          req.pset: "Qto_WindowBaseQuantities"
+          req.propriedade.nome: "Area"
+          req.propriedade.tipo: "IFCAREAMEASURE"
+          req.propriedade.valor: "maior a 0"
+
+    - Indivíduo:
+        nome: Req_JAN_056
+        classe: BR.A.Janela
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Janela"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F4 - Código: A-03 - Objeto: Janela - Requisito: Width."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCWINDOW"
+          ids.entidade.tipo: "[ WINDOW ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_JAN_056"
+          ids.nome: "Requisito de Janela"
+          req.instrução: "Em Fase: F4 - Código: A-03 - Objeto: Janela - Requisito: Width."
+          req.pset: "Qto_WindowBaseQuantities"
+          req.propriedade.nome: "Width"
+          req.propriedade.tipo: "IFCLENGTHMEASURE"
+          req.propriedade.valor: "maior a 0"
+
+    - Indivíduo:
+        nome: Req_JAN_057
+        classe: BR.A.Janela
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Janela"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F4 - Código: A-03 - Objeto: Janela - Requisito: Height."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCWINDOW"
+          ids.entidade.tipo: "[ WINDOW ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_JAN_057"
+          ids.nome: "Requisito de Janela"
+          req.instrução: "Em Fase: F4 - Código: A-03 - Objeto: Janela - Requisito: Height."
+          req.pset: "Qto_WindowBaseQuantities"
+          req.propriedade.nome: "Height"
+          req.propriedade.tipo: "IFCLENGTHMEASURE"
+          req.propriedade.valor: "maior a 0"
+
+    - Indivíduo:
+        nome: Req_JAN_058
+        classe: BR.A.Janela
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Janela"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F4 - Código: A-03 - Objeto: Janela - Requisito: Area."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCWINDOW"
+          ids.entidade.tipo: "[ WINDOW ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_JAN_058"
+          ids.nome: "Requisito de Janela"
+          req.instrução: "Em Fase: F4 - Código: A-03 - Objeto: Janela - Requisito: Area."
+          req.pset: "Qto_WindowBaseQuantities"
+          req.propriedade.nome: "Area"
+          req.propriedade.tipo: "IFCAREAMEASURE"
+          req.propriedade.valor: "maior a 0"
+
+    - Indivíduo:
+        nome: Req_JAN_059
+        classe: BR.A.Janela
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Janela"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F5 - Código: A-03 - Objeto: Janela - Requisito: Width."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCWINDOW"
+          ids.entidade.tipo: "[ WINDOW ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_JAN_059"
+          ids.nome: "Requisito de Janela"
+          req.instrução: "Em Fase: F5 - Código: A-03 - Objeto: Janela - Requisito: Width."
+          req.pset: "Qto_WindowBaseQuantities"
+          req.propriedade.nome: "Width"
+          req.propriedade.tipo: "IFCLENGTHMEASURE"
+          req.propriedade.valor: "maior a 0"
+
+    - Indivíduo:
+        nome: Req_JAN_060
+        classe: BR.A.Janela
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Janela"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F5 - Código: A-03 - Objeto: Janela - Requisito: Height."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCWINDOW"
+          ids.entidade.tipo: "[ WINDOW ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_JAN_060"
+          ids.nome: "Requisito de Janela"
+          req.instrução: "Em Fase: F5 - Código: A-03 - Objeto: Janela - Requisito: Height."
+          req.pset: "Qto_WindowBaseQuantities"
+          req.propriedade.nome: "Height"
+          req.propriedade.tipo: "IFCLENGTHMEASURE"
+          req.propriedade.valor: "maior a 0"
+
+    - Indivíduo:
+        nome: Req_JAN_061
+        classe: BR.A.Janela
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Janela"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F5 - Código: A-03 - Objeto: Janela - Requisito: Area."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCWINDOW"
+          ids.entidade.tipo: "[ WINDOW ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_JAN_061"
+          ids.nome: "Requisito de Janela"
+          req.instrução: "Em Fase: F5 - Código: A-03 - Objeto: Janela - Requisito: Area."
+          req.pset: "Qto_WindowBaseQuantities"
+          req.propriedade.nome: "Area"
+          req.propriedade.tipo: "IFCAREAMEASURE"
+          req.propriedade.valor: "maior a 0"
+
+    - Indivíduo:
+        nome: Req_JAN_062
+        classe: BR.A.Janela
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Janela"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F6 - Código: A-03 - Objeto: Janela - Requisito: Width."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCWINDOW"
+          ids.entidade.tipo: "[ WINDOW ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_JAN_062"
+          ids.nome: "Requisito de Janela"
+          req.instrução: "Em Fase: F6 - Código: A-03 - Objeto: Janela - Requisito: Width."
+          req.pset: "Qto_WindowBaseQuantities"
+          req.propriedade.nome: "Width"
+          req.propriedade.tipo: "IFCLENGTHMEASURE"
+          req.propriedade.valor: "maior a 0"
+
+    - Indivíduo:
+        nome: Req_JAN_063
+        classe: BR.A.Janela
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Janela"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F6 - Código: A-03 - Objeto: Janela - Requisito: Height."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCWINDOW"
+          ids.entidade.tipo: "[ WINDOW ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_JAN_063"
+          ids.nome: "Requisito de Janela"
+          req.instrução: "Em Fase: F6 - Código: A-03 - Objeto: Janela - Requisito: Height."
+          req.pset: "Qto_WindowBaseQuantities"
+          req.propriedade.nome: "Height"
+          req.propriedade.tipo: "IFCLENGTHMEASURE"
+          req.propriedade.valor: "maior a 0"
+
+    - Indivíduo:
+        nome: Req_JAN_064
+        classe: BR.A.Janela
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Janela"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F6 - Código: A-03 - Objeto: Janela - Requisito: Area."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCWINDOW"
+          ids.entidade.tipo: "[ WINDOW ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_JAN_064"
+          ids.nome: "Requisito de Janela"
+          req.instrução: "Em Fase: F6 - Código: A-03 - Objeto: Janela - Requisito: Area."
+          req.pset: "Qto_WindowBaseQuantities"
+          req.propriedade.nome: "Area"
+          req.propriedade.tipo: "IFCAREAMEASURE"
+          req.propriedade.valor: "maior a 0"
+
+    - Indivíduo:
+        nome: Req_JAN_065
+        classe: BR.A.Janela
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Janela"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F3 - Código: A-03 - Objeto: Janela Verificação_T - Requisito: Name do tipo conferido no quadro de esquadrias/equipamentos; IDS 1.0 não expressa exigência de tipo com nome livre de forma útil."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCWINDOW"
+          ids.entidade.tipo: "[ WINDOW ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_JAN_065"
+          ids.nome: "Requisito de Janela"
+          req.instrução: "Em Fase: F3 - Código: A-03 - Objeto: Janela Verificação_T - Requisito: Name do tipo conferido no quadro de esquadrias/equipamentos; IDS 1.0 não expressa exigência de tipo com nome livre de forma útil."
+
+    - Indivíduo:
+        nome: Req_JAN_066
+        classe: BR.A.Janela
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Janela"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F4 - Código: A-03 - Objeto: Janela Verificação_T - Requisito: Name do tipo conferido no quadro de esquadrias/equipamentos; IDS 1.0 não expressa exigência de tipo com nome livre de forma útil."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCWINDOW"
+          ids.entidade.tipo: "[ WINDOW ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_JAN_066"
+          ids.nome: "Requisito de Janela"
+          req.instrução: "Em Fase: F4 - Código: A-03 - Objeto: Janela Verificação_T - Requisito: Name do tipo conferido no quadro de esquadrias/equipamentos; IDS 1.0 não expressa exigência de tipo com nome livre de forma útil."
+
+    - Indivíduo:
+        nome: Req_JAN_067
+        classe: BR.A.Janela
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Janela"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F5 - Código: A-03 - Objeto: Janela Verificação_T - Requisito: Name do tipo conferido no quadro de esquadrias/equipamentos; IDS 1.0 não expressa exigência de tipo com nome livre de forma útil."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCWINDOW"
+          ids.entidade.tipo: "[ WINDOW ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_JAN_067"
+          ids.nome: "Requisito de Janela"
+          req.instrução: "Em Fase: F5 - Código: A-03 - Objeto: Janela Verificação_T - Requisito: Name do tipo conferido no quadro de esquadrias/equipamentos; IDS 1.0 não expressa exigência de tipo com nome livre de forma útil."
+
+    - Indivíduo:
+        nome: Req_JAN_068
+        classe: BR.A.Janela
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Janela"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F6 - Código: A-03 - Objeto: Janela Verificação_T - Requisito: Name do tipo conferido no quadro de esquadrias/equipamentos; IDS 1.0 não expressa exigência de tipo com nome livre de forma útil."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCWINDOW"
+          ids.entidade.tipo: "[ WINDOW ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_JAN_068"
+          ids.nome: "Requisito de Janela"
+          req.instrução: "Em Fase: F6 - Código: A-03 - Objeto: Janela Verificação_T - Requisito: Name do tipo conferido no quadro de esquadrias/equipamentos; IDS 1.0 não expressa exigência de tipo com nome livre de forma útil."
+
+    - Indivíduo:
+        nome: Req_JAN_069
+        classe: BR.A.Janela
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Porta"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F7 - Código: A-03 - Objeto: Janela Verificação_T - Requisito: Name do tipo conferido no quadro de esquadrias/equipamentos; IDS 1.0 não expressa exigência de tipo com nome livre de forma útil."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCWINDOW"
+          ids.entidade.tipo: "[ WINDOW ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_JAN_069"
+          ids.nome: "Requisito de Janela"
+          req.instrução: "Em Fase: F7 - Código: A-03 - Objeto: Janela Verificação_T - Requisito: Name do tipo conferido no quadro de esquadrias/equipamentos; IDS 1.0 não expressa exigência de tipo com nome livre de forma útil."
 
     - Indivíduo:
         nome: BR_Req_de_Porta
@@ -7706,13 +11282,1505 @@ Ontologia:
         Fatos:
           é.pertencente.a: "BR_Req_Nacional"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Conteiner de especificação de Portas do projeto. Em Fase de desenvolvimento."
+          ids.descrição: "Conteiner de especificação de Portas do projeto. Em Fase de revisão."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCDOOR"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - BR_Req_de_Porta"
-          ids.nome: "Requisitos de Porta"
-          req.instrução: "Conteiner de especificação de Portas do projeto. Em Fase de desenvolvimento."
+          ids.nome: "Requisitos de Portas"
+          req.instrução: "Conteiner de especificação de Portas do projeto. Em Fase de revisão."
+
+    - Indivíduo:
+        nome: Req_POR_001
+        classe: BR.A.Porta
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Porta"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F3 - Código: A-02 - Objeto: Porta IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCDOOR"
+          ids.entidade.tipo: "[ DOOR ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_POR_001"
+          ids.nome: "Requisito de Porta"
+          req.instrução: "Em Fase: F3 - Código: A-02 - Objeto: Porta IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
+          req.pset: "CPset_ArquiteturaCustomizados"
+          req.propriedade.nome: "CodigoEAP"
+          req.propriedade.tipo: "IFCLABEL"
+          req.propriedade.valor: "[ RQ-6.15 | EAP | U-06 | U-08 | U-09 | U-10 ]"
+
+    - Indivíduo:
+        nome: Req_POR_002
+        classe: BR.A.Porta
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Porta"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F4 - Código: A-02 - Objeto: Porta IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCDOOR"
+          ids.entidade.tipo: "[ DOOR ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_POR_002"
+          ids.nome: "Requisito de Porta"
+          req.instrução: "Em Fase: F4 - Código: A-02 - Objeto: Porta IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
+          req.pset: "CPset_ArquiteturaCustomizados"
+          req.propriedade.nome: "CodigoEAP"
+          req.propriedade.tipo: "IFCLABEL"
+          req.propriedade.valor: "[ RQ-6.15 | EAP | U-06 | U-08 | U-09 | U-10 ]"
+
+    - Indivíduo:
+        nome: Req_POR_003
+        classe: BR.A.Porta
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Porta"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F5 - Código: A-02 - Objeto: Porta IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCDOOR"
+          ids.entidade.tipo: "[ DOOR ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_POR_003"
+          ids.nome: "Requisito de Porta"
+          req.instrução: "Em Fase: F5 - Código: A-02 - Objeto: Porta IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
+          req.pset: "CPset_ArquiteturaCustomizados"
+          req.propriedade.nome: "CodigoEAP"
+          req.propriedade.tipo: "IFCLABEL"
+          req.propriedade.valor: "[ RQ-6.15 | EAP | U-06 | U-08 | U-09 | U-10 ]"
+
+    - Indivíduo:
+        nome: Req_POR_004
+        classe: BR.A.Porta
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Porta"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F5 - Código: A-02 - Objeto: Porta IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCDOOR"
+          ids.entidade.tipo: "[ DOOR ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_POR_004"
+          ids.nome: "Requisito de Porta"
+          req.instrução: "Em Fase: F5 - Código: A-02 - Objeto: Porta IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
+          req.pset: "CPset_ArquiteturaCustomizados"
+          req.propriedade.nome: "StatusExecucao"
+          req.propriedade.tipo: "IFCLABEL"
+          req.propriedade.valor: "[ RQ-10.14 | CEX | U-10 ]"
+
+    - Indivíduo:
+        nome: Req_POR_005
+        classe: BR.A.Porta
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Porta"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F5 - Código: A-02 - Objeto: Porta IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCDOOR"
+          ids.entidade.tipo: "[ DOOR ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_POR_005"
+          ids.nome: "Requisito de Porta"
+          req.instrução: "Em Fase: F5 - Código: A-02 - Objeto: Porta IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
+          req.pset: "CPset_ArquiteturaCustomizados"
+          req.propriedade.nome: "DataConclusao"
+          req.propriedade.tipo: "IFCLABEL"
+          req.propriedade.valor: "[ RQ-10.14 | CEX | U-10 ]"
+
+    - Indivíduo:
+        nome: Req_POR_006
+        classe: BR.A.Porta
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Porta"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F6 - Código: A-02 - Objeto: Porta IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCDOOR"
+          ids.entidade.tipo: "[ DOOR ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_POR_006"
+          ids.nome: "Requisito de Porta"
+          req.instrução: "Em Fase: F6 - Código: A-02 - Objeto: Porta IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
+          req.pset: "CPset_ArquiteturaCustomizados"
+          req.propriedade.nome: "CodigoEAP"
+          req.propriedade.tipo: "IFCLABEL"
+          req.propriedade.valor: "[ RQ-6.15 | EAP | U-06 | U-08 | U-09 | U-10 ]"
+
+    - Indivíduo:
+        nome: Req_POR_007
+        classe: BR.A.Porta
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Porta"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F6 - Código: A-02 - Objeto: Porta IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCDOOR"
+          ids.entidade.tipo: "[ DOOR ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_POR_007"
+          ids.nome: "Requisito de Porta"
+          req.instrução: "Em Fase: F6 - Código: A-02 - Objeto: Porta IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
+          req.pset: "CPset_ArquiteturaCustomizados"
+          req.propriedade.nome: "StatusExecucao"
+          req.propriedade.tipo: "IFCLABEL"
+          req.propriedade.valor: "[ RQ-10.14 | CEX | U-10 ]"
+
+    - Indivíduo:
+        nome: Req_POR_008
+        classe: BR.A.Porta
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Porta"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F6 - Código: A-02 - Objeto: Porta IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCDOOR"
+          ids.entidade.tipo: "[ DOOR ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_POR_008"
+          ids.nome: "Requisito de Porta"
+          req.instrução: "Em Fase: F6 - Código: A-02 - Objeto: Porta IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
+          req.pset: "CPset_ArquiteturaCustomizados"
+          req.propriedade.nome: "DataConclusao"
+          req.propriedade.tipo: "IFCLABEL"
+          req.propriedade.valor: "[ RQ-10.14 | CEX | U-10 ]"
+
+    - Indivíduo:
+        nome: Req_POR_009
+        classe: BR.A.Porta
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Porta"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F0 - Código: A-02 - Objeto: Porta Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCDOOR"
+          ids.entidade.tipo: "[ DOOR ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "GlobalId"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_POR_009"
+          ids.nome: "Requisito de Porta"
+          req.instrução: "Em Fase: F0 - Código: A-02 - Objeto: Porta Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+
+    - Indivíduo:
+        nome: Req_POR_010
+        classe: BR.A.Porta
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Porta"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F0 - Código: A-02 - Objeto: Porta - Requisito: Atributo exigido."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCDOOR"
+          ids.entidade.tipo: "[ DOOR ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "Name"
+          req.atributo.valor: "Atributo exigido"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_POR_010"
+          ids.nome: "Requisito de Porta"
+          req.instrução: "Em Fase: F0 - Código: A-02 - Objeto: Porta - Requisito: Atributo exigido."
+
+    - Indivíduo:
+        nome: Req_POR_011
+        classe: BR.A.Porta
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Porta"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F0 - Código: A-02 - Objeto: Porta - Requisito: Atributo exigido."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCDOOR"
+          ids.entidade.tipo: "[ DOOR ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "PredefinedType"
+          req.atributo.valor: "Atributo exigido"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_POR_011"
+          ids.nome: "Requisito de Porta"
+          req.instrução: "Em Fase: F0 - Código: A-02 - Objeto: Porta - Requisito: Atributo exigido."
+
+    - Indivíduo:
+        nome: Req_POR_012
+        classe: BR.A.Porta
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Porta"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F2 - Código: A-02 - Objeto: Porta Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCDOOR"
+          ids.entidade.tipo: "[ DOOR ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "GlobalId"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_POR_012"
+          ids.nome: "Requisito de Porta"
+          req.instrução: "Em Fase: F2 - Código: A-02 - Objeto: Porta Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+
+    - Indivíduo:
+        nome: Req_POR_013
+        classe: BR.A.Porta
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Porta"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F2 - Código: A-02 - Objeto: Porta - Requisito: Atributo exigido."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCDOOR"
+          ids.entidade.tipo: "[ DOOR ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "Name"
+          req.atributo.valor: "Atributo exigido"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_POR_013"
+          ids.nome: "Requisito de Porta"
+          req.instrução: "Em Fase: F2 - Código: A-02 - Objeto: Porta - Requisito: Atributo exigido."
+
+    - Indivíduo:
+        nome: Req_POR_014
+        classe: BR.A.Porta
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Porta"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F3 - Código: A-02 - Objeto: Porta Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCDOOR"
+          ids.entidade.tipo: "[ DOOR ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "GlobalId"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_POR_014"
+          ids.nome: "Requisito de Porta"
+          req.instrução: "Em Fase: F3 - Código: A-02 - Objeto: Porta Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+
+    - Indivíduo:
+        nome: Req_POR_015
+        classe: BR.A.Porta
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Porta"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F3 - Código: A-02 - Objeto: Porta - Requisito: Atributo exigido."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCDOOR"
+          ids.entidade.tipo: "[ DOOR ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "Name"
+          req.atributo.valor: "Atributo exigido"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_POR_015"
+          ids.nome: "Requisito de Porta"
+          req.instrução: "Em Fase: F3 - Código: A-02 - Objeto: Porta - Requisito: Atributo exigido."
+
+    - Indivíduo:
+        nome: Req_POR_016
+        classe: BR.A.Porta
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Porta"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F3 - Código: A-02 - Objeto: Porta - Requisito: Atributo exigido."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCDOOR"
+          ids.entidade.tipo: "[ DOOR ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "PredefinedType"
+          req.atributo.valor: "Atributo exigido"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_POR_016"
+          ids.nome: "Requisito de Porta"
+          req.instrução: "Em Fase: F3 - Código: A-02 - Objeto: Porta - Requisito: Atributo exigido."
+
+    - Indivíduo:
+        nome: Req_POR_017
+        classe: BR.A.Porta
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Porta"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F4 - Código: A-02 - Objeto: Porta Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCDOOR"
+          ids.entidade.tipo: "[ DOOR ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "GlobalId"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_POR_017"
+          ids.nome: "Requisito de Porta"
+          req.instrução: "Em Fase: F4 - Código: A-02 - Objeto: Porta Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+
+    - Indivíduo:
+        nome: Req_POR_018
+        classe: BR.A.Porta
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Porta"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F4 - Código: A-02 - Objeto: Porta - Requisito: Atributo exigido."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCDOOR"
+          ids.entidade.tipo: "[ DOOR ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "Name"
+          req.atributo.valor: "Atributo exigido"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_POR_018"
+          ids.nome: "Requisito de Porta"
+          req.instrução: "Em Fase: F4 - Código: A-02 - Objeto: Porta - Requisito: Atributo exigido."
+
+    - Indivíduo:
+        nome: Req_POR_019
+        classe: BR.A.Porta
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Porta"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F4 - Código: A-02 - Objeto: Porta - Requisito: Atributo exigido."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCDOOR"
+          ids.entidade.tipo: "[ DOOR ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "PredefinedType"
+          req.atributo.valor: "Atributo exigido"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_POR_019"
+          ids.nome: "Requisito de Porta"
+          req.instrução: "Em Fase: F4 - Código: A-02 - Objeto: Porta - Requisito: Atributo exigido."
+
+    - Indivíduo:
+        nome: Req_POR_020
+        classe: BR.A.Porta
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Porta"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F5 - Código: A-02 - Objeto: Porta Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCDOOR"
+          ids.entidade.tipo: "[ DOOR ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "GlobalId"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_POR_020"
+          ids.nome: "Requisito de Porta"
+          req.instrução: "Em Fase: F5 - Código: A-02 - Objeto: Porta Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+
+    - Indivíduo:
+        nome: Req_POR_021
+        classe: BR.A.Porta
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Porta"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F5 - Código: A-02 - Objeto: Porta - Requisito: Atributo exigido."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCDOOR"
+          ids.entidade.tipo: "[ DOOR ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "Name"
+          req.atributo.valor: "Atributo exigido"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_POR_021"
+          ids.nome: "Requisito de Porta"
+          req.instrução: "Em Fase: F5 - Código: A-02 - Objeto: Porta - Requisito: Atributo exigido."
+
+    - Indivíduo:
+        nome: Req_POR_022
+        classe: BR.A.Porta
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Porta"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F5 - Código: A-02 - Objeto: Porta - Requisito: Atributo exigido."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCDOOR"
+          ids.entidade.tipo: "[ DOOR ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "PredefinedType"
+          req.atributo.valor: "Atributo exigido"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_POR_022"
+          ids.nome: "Requisito de Porta"
+          req.instrução: "Em Fase: F5 - Código: A-02 - Objeto: Porta - Requisito: Atributo exigido."
+
+    - Indivíduo:
+        nome: Req_POR_023
+        classe: BR.A.Porta
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Porta"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F6 - Código: A-02 - Objeto: Porta Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCDOOR"
+          ids.entidade.tipo: "[ DOOR ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "GlobalId"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_POR_023"
+          ids.nome: "Requisito de Porta"
+          req.instrução: "Em Fase: F6 - Código: A-02 - Objeto: Porta Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+
+    - Indivíduo:
+        nome: Req_POR_024
+        classe: BR.A.Porta
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Porta"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F6 - Código: A-02 - Objeto: Porta - Requisito: Atributo exigido."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCDOOR"
+          ids.entidade.tipo: "[ DOOR ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "Name"
+          req.atributo.valor: "Atributo exigido"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_POR_024"
+          ids.nome: "Requisito de Porta"
+          req.instrução: "Em Fase: F6 - Código: A-02 - Objeto: Porta - Requisito: Atributo exigido."
+
+    - Indivíduo:
+        nome: Req_POR_025
+        classe: BR.A.Porta
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Porta"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F6 - Código: A-02 - Objeto: Porta - Requisito: Atributo exigido."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCDOOR"
+          ids.entidade.tipo: "[ DOOR ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "PredefinedType"
+          req.atributo.valor: "Atributo exigido"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_POR_025"
+          ids.nome: "Requisito de Porta"
+          req.instrução: "Em Fase: F6 - Código: A-02 - Objeto: Porta - Requisito: Atributo exigido."
+
+    - Indivíduo:
+        nome: Req_POR_026
+        classe: BR.A.Porta
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Porta"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F7 - Código: A-02 - Objeto: Porta Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCDOOR"
+          ids.entidade.tipo: "[ DOOR ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "GlobalId"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_POR_026"
+          ids.nome: "Requisito de Porta"
+          req.instrução: "Em Fase: F7 - Código: A-02 - Objeto: Porta Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+
+    - Indivíduo:
+        nome: Req_POR_027
+        classe: BR.A.Porta
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Porta"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F7 - Código: A-02 - Objeto: Porta - Requisito: Atributo exigido."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCDOOR"
+          ids.entidade.tipo: "[ DOOR ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "Name"
+          req.atributo.valor: "Atributo exigido"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_POR_027"
+          ids.nome: "Requisito de Porta"
+          req.instrução: "Em Fase: F7 - Código: A-02 - Objeto: Porta - Requisito: Atributo exigido."
+
+    - Indivíduo:
+        nome: Req_POR_028
+        classe: BR.A.Porta
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Porta"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F7 - Código: A-02 - Objeto: Porta - Requisito: Atributo exigido."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCDOOR"
+          ids.entidade.tipo: "[ DOOR ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "PredefinedType"
+          req.atributo.valor: "Atributo exigido"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_POR_028"
+          ids.nome: "Requisito de Porta"
+          req.instrução: "Em Fase: F7 - Código: A-02 - Objeto: Porta - Requisito: Atributo exigido."
+
+    - Indivíduo:
+        nome: Req_POR_029
+        classe: BR.A.Porta
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Porta"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F0 - Código: A-02 - Objeto: Porta - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCDOOR"
+          ids.entidade.tipo: "[ DOOR ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          req.classificação.sistema: "ABNT 3E"
+          req.classificação.código: "Regex"
+          ids.id: "BIM_BR - Req_POR_029"
+          ids.nome: "Requisito de Porta"
+          req.instrução: "Em Fase: F0 - Código: A-02 - Objeto: Porta - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+
+    - Indivíduo:
+        nome: Req_POR_030
+        classe: BR.A.Porta
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Porta"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F3 - Código: A-02 - Objeto: Porta - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCDOOR"
+          ids.entidade.tipo: "[ DOOR ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          req.classificação.sistema: "ABNT 3E"
+          req.classificação.código: "Regex"
+          ids.id: "BIM_BR - Req_POR_030"
+          ids.nome: "Requisito de Porta"
+          req.instrução: "Em Fase: F3 - Código: A-02 - Objeto: Porta - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+
+    - Indivíduo:
+        nome: Req_POR_031
+        classe: BR.A.Porta
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Porta"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F4 - Código: A-02 - Objeto: Porta - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCDOOR"
+          ids.entidade.tipo: "[ DOOR ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          req.classificação.sistema: "ABNT 3E"
+          req.classificação.código: "Regex"
+          ids.id: "BIM_BR - Req_POR_031"
+          ids.nome: "Requisito de Porta"
+          req.instrução: "Em Fase: F4 - Código: A-02 - Objeto: Porta - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+
+    - Indivíduo:
+        nome: Req_POR_032
+        classe: BR.A.Porta
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Porta"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F5 - Código: A-02 - Objeto: Porta - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCDOOR"
+          ids.entidade.tipo: "[ DOOR ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          req.classificação.sistema: "ABNT 3E"
+          req.classificação.código: "Regex"
+          ids.id: "BIM_BR - Req_POR_032"
+          ids.nome: "Requisito de Porta"
+          req.instrução: "Em Fase: F5 - Código: A-02 - Objeto: Porta - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+
+    - Indivíduo:
+        nome: Req_POR_033
+        classe: BR.A.Porta
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Porta"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F6 - Código: A-02 - Objeto: Porta - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCDOOR"
+          ids.entidade.tipo: "[ DOOR ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          req.classificação.sistema: "ABNT 3E"
+          req.classificação.código: "Regex"
+          ids.id: "BIM_BR - Req_POR_033"
+          ids.nome: "Requisito de Porta"
+          req.instrução: "Em Fase: F6 - Código: A-02 - Objeto: Porta - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+
+    - Indivíduo:
+        nome: Req_POR_034
+        classe: BR.A.Porta
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Porta"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F7 - Código: A-02 - Objeto: Porta - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCDOOR"
+          ids.entidade.tipo: "[ DOOR ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          req.classificação.sistema: "ABNT 3E"
+          req.classificação.código: "Regex"
+          ids.id: "BIM_BR - Req_POR_034"
+          ids.nome: "Requisito de Porta"
+          req.instrução: "Em Fase: F7 - Código: A-02 - Objeto: Porta - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+
+    - Indivíduo:
+        nome: Req_POR_035
+        classe: BR.A.Porta
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Porta"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F0 - Código: A-02 - Objeto: Porta - Requisito: Parte de Andar."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCDOOR"
+          ids.entidade.tipo: "[ DOOR ]"
+          req.parte.de: "IFCRELCONTAINEDINSPATIALSTRUCTURE"
+          req.relativo.de: "IFCBUILDINGSTOREY"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_POR_035"
+          ids.nome: "Requisito de Porta"
+          req.instrução: "Em Fase: F0 - Código: A-02 - Objeto: Porta - Requisito: Parte de Andar."
+
+    - Indivíduo:
+        nome: Req_POR_036
+        classe: BR.A.Porta
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Porta"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F2 - Código: A-02 - Objeto: Porta - Requisito: Parte de Andar."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCDOOR"
+          ids.entidade.tipo: "[ DOOR ]"
+          req.parte.de: "IFCRELCONTAINEDINSPATIALSTRUCTURE"
+          req.relativo.de: "IFCBUILDINGSTOREY"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_POR_036"
+          ids.nome: "Requisito de Porta"
+          req.instrução: "Em Fase: F2 - Código: A-02 - Objeto: Porta - Requisito: Parte de Andar."
+
+    - Indivíduo:
+        nome: Req_POR_037
+        classe: BR.A.Porta
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Porta"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F3 - Código: A-02 - Objeto: Porta - Requisito: Parte de Andar."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCDOOR"
+          ids.entidade.tipo: "[ DOOR ]"
+          req.parte.de: "IFCRELCONTAINEDINSPATIALSTRUCTURE"
+          req.relativo.de: "IFCBUILDINGSTOREY"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_POR_037"
+          ids.nome: "Requisito de Porta"
+          req.instrução: "Em Fase: F3 - Código: A-02 - Objeto: Porta - Requisito: Parte de Andar."
+
+    - Indivíduo:
+        nome: Req_POR_038
+        classe: BR.A.Porta
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Porta"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F4 - Código: A-02 - Objeto: Porta - Requisito: Parte de Andar."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCDOOR"
+          ids.entidade.tipo: "[ DOOR ]"
+          req.parte.de: "IFCRELCONTAINEDINSPATIALSTRUCTURE"
+          req.relativo.de: "IFCBUILDINGSTOREY"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_POR_038"
+          ids.nome: "Requisito de Porta"
+          req.instrução: "Em Fase: F4 - Código: A-02 - Objeto: Porta - Requisito: Parte de Andar."
+
+    - Indivíduo:
+        nome: Req_POR_039
+        classe: BR.A.Porta
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Porta"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F5 - Código: A-02 - Objeto: Porta - Requisito: Parte de Andar."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCDOOR"
+          ids.entidade.tipo: "[ DOOR ]"
+          req.parte.de: "IFCRELCONTAINEDINSPATIALSTRUCTURE"
+          req.relativo.de: "IFCBUILDINGSTOREY"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_POR_039"
+          ids.nome: "Requisito de Porta"
+          req.instrução: "Em Fase: F5 - Código: A-02 - Objeto: Porta - Requisito: Parte de Andar."
+
+    - Indivíduo:
+        nome: Req_POR_040
+        classe: BR.A.Porta
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Porta"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F6 - Código: A-02 - Objeto: Porta - Requisito: Parte de Andar."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCDOOR"
+          ids.entidade.tipo: "[ DOOR ]"
+          req.parte.de: "IFCRELCONTAINEDINSPATIALSTRUCTURE"
+          req.relativo.de: "IFCBUILDINGSTOREY"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_POR_040"
+          ids.nome: "Requisito de Porta"
+          req.instrução: "Em Fase: F6 - Código: A-02 - Objeto: Porta - Requisito: Parte de Andar."
+
+    - Indivíduo:
+        nome: Req_POR_041
+        classe: BR.A.Porta
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Porta"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F7 - Código: A-02 - Objeto: Porta - Requisito: Parte de Andar."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCDOOR"
+          ids.entidade.tipo: "[ DOOR ]"
+          req.parte.de: "IFCRELCONTAINEDINSPATIALSTRUCTURE"
+          req.relativo.de: "IFCBUILDINGSTOREY"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_POR_041"
+          ids.nome: "Requisito de Porta"
+          req.instrução: "Em Fase: F7 - Código: A-02 - Objeto: Porta - Requisito: Parte de Andar."
+
+    - Indivíduo:
+        nome: Req_POR_042
+        classe: BR.A.Porta
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Porta"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F0 - Código: A-02 - Objeto: Porta - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCDOOR"
+          ids.entidade.tipo: "[ DOOR ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "G·3D·A"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_POR_042"
+          ids.nome: "Requisito de Porta"
+          req.instrução: "Em Fase: F0 - Código: A-02 - Objeto: Porta - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+
+    - Indivíduo:
+        nome: Req_POR_043
+        classe: BR.A.Porta
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Porta"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F2 - Código: A-02 - Objeto: Porta - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCDOOR"
+          ids.entidade.tipo: "[ DOOR ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "S·3D·R"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_POR_043"
+          ids.nome: "Requisito de Porta"
+          req.instrução: "Em Fase: F2 - Código: A-02 - Objeto: Porta - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+
+    - Indivíduo:
+        nome: Req_POR_044
+        classe: BR.A.Porta
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Porta"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F3 - Código: A-02 - Objeto: Porta - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCDOOR"
+          ids.entidade.tipo: "[ DOOR ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "G·3D·A"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_POR_044"
+          ids.nome: "Requisito de Porta"
+          req.instrução: "Em Fase: F3 - Código: A-02 - Objeto: Porta - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+
+    - Indivíduo:
+        nome: Req_POR_045
+        classe: BR.A.Porta
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Porta"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F4 - Código: A-02 - Objeto: Porta - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCDOOR"
+          ids.entidade.tipo: "[ DOOR ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "E·3D·A"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_POR_045"
+          ids.nome: "Requisito de Porta"
+          req.instrução: "Em Fase: F4 - Código: A-02 - Objeto: Porta - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+
+    - Indivíduo:
+        nome: Req_POR_046
+        classe: BR.A.Porta
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Porta"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F5 - Código: A-02 - Objeto: Porta - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCDOOR"
+          ids.entidade.tipo: "[ DOOR ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "E·3D·A"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_POR_046"
+          ids.nome: "Requisito de Porta"
+          req.instrução: "Em Fase: F5 - Código: A-02 - Objeto: Porta - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+
+    - Indivíduo:
+        nome: Req_POR_047
+        classe: BR.A.Porta
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Porta"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F6 - Código: A-02 - Objeto: Porta - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCDOOR"
+          ids.entidade.tipo: "[ DOOR ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "E·3D·A"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_POR_047"
+          ids.nome: "Requisito de Porta"
+          req.instrução: "Em Fase: F6 - Código: A-02 - Objeto: Porta - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+
+    - Indivíduo:
+        nome: Req_POR_048
+        classe: BR.A.Porta
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Porta"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F7 - Código: A-02 - Objeto: Porta - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCDOOR"
+          ids.entidade.tipo: "[ DOOR ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "E·3D·A"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_POR_048"
+          ids.nome: "Requisito de Porta"
+          req.instrução: "Em Fase: F7 - Código: A-02 - Objeto: Porta - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+
+    - Indivíduo:
+        nome: Req_POR_049
+        classe: BR.A.Porta
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Porta"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F3 - Código: A-02 - Objeto: Porta - Requisito: IsExternal."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCDOOR"
+          ids.entidade.tipo: "[ DOOR ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_POR_049"
+          ids.nome: "Requisito de Porta"
+          req.instrução: "Em Fase: F3 - Código: A-02 - Objeto: Porta - Requisito: IsExternal."
+          req.pset: "Pset_WindowCommon"
+          req.propriedade.nome: "IsExternal"
+          req.propriedade.tipo: "IFCBOOLEAN"
+          req.propriedade.valor: "TRUE"
+
+    - Indivíduo:
+        nome: Req_POR_050
+        classe: BR.A.Porta
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Porta"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F3 - Código: A-02 - Objeto: Porta - Requisito: HandicapAccessible."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCDOOR"
+          ids.entidade.tipo: "[ DOOR ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_POR_050"
+          ids.nome: "Requisito de Porta"
+          req.instrução: "Em Fase: F3 - Código: A-02 - Objeto: Porta - Requisito: HandicapAccessible."
+          req.pset: "Pset_DoorCommon"
+          req.propriedade.nome: "HandicapAccessible"
+          req.propriedade.tipo: "IFCBOOLEAN"
+          req.propriedade.valor: "TRUE"
+
+    - Indivíduo:
+        nome: Req_POR_051
+        classe: BR.A.Porta
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Porta"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F3 - Código: A-02 - Objeto: Porta - Requisito: FireExit."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCDOOR"
+          ids.entidade.tipo: "[ DOOR ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_POR_051"
+          ids.nome: "Requisito de Porta"
+          req.instrução: "Em Fase: F3 - Código: A-02 - Objeto: Porta - Requisito: FireExit."
+          req.pset: "Pset_DoorCommon"
+          req.propriedade.nome: "FireExit"
+          req.propriedade.tipo: "IFCBOOLEAN"
+          req.propriedade.valor: "FALSE"
+
+    - Indivíduo:
+        nome: Req_POR_052
+        classe: BR.A.Porta
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Porta"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F4 - Código: A-02 - Objeto: Porta - Requisito: IsExternal."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCDOOR"
+          ids.entidade.tipo: "[ DOOR ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_POR_052"
+          ids.nome: "Requisito de Porta"
+          req.instrução: "Em Fase: F4 - Código: A-02 - Objeto: Porta - Requisito: IsExternal."
+          req.pset: "Pset_DoorCommon"
+          req.propriedade.nome: "IsExternal"
+          req.propriedade.tipo: "IFCBOOLEAN"
+          req.propriedade.valor: "FALSE"
+
+    - Indivíduo:
+        nome: Req_POR_053
+        classe: BR.A.Porta
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Porta"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F4 - Código: A-02 - Objeto: Porta - Requisito: HandicapAccessible."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCDOOR"
+          ids.entidade.tipo: "[ DOOR ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_POR_053"
+          ids.nome: "Requisito de Porta"
+          req.instrução: "Em Fase: F4 - Código: A-02 - Objeto: Porta - Requisito: HandicapAccessible."
+          req.pset: "Pset_DoorCommon"
+          req.propriedade.nome: "HandicapAccessible"
+          req.propriedade.tipo: "IFCBOOLEAN"
+          req.propriedade.valor: "TRUE"
+
+    - Indivíduo:
+        nome: Req_POR_054
+        classe: BR.A.Porta
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Porta"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F4 - Código: A-02 - Objeto: Porta - Requisito: FireExit."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCDOOR"
+          ids.entidade.tipo: "[ DOOR ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_POR_054"
+          ids.nome: "Requisito de Porta"
+          req.instrução: "Em Fase: F4 - Código: A-02 - Objeto: Porta - Requisito: FireExit."
+          req.pset: "Pset_DoorCommon"
+          req.propriedade.nome: "FireExit"
+          req.propriedade.tipo: "IFCBOOLEAN"
+          req.propriedade.valor: "FALSE"
+
+    - Indivíduo:
+        nome: Req_POR_055
+        classe: BR.A.Porta
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Porta"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F5 - Código: A-02 - Objeto: Porta - Requisito: IsExternal."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCDOOR"
+          ids.entidade.tipo: "[ DOOR ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_POR_055"
+          ids.nome: "Requisito de Porta"
+          req.instrução: "Em Fase: F5 - Código: A-02 - Objeto: Porta - Requisito: IsExternal."
+          req.pset: "Pset_DoorCommon"
+          req.propriedade.nome: "IsExternal"
+          req.propriedade.tipo: "IFCBOOLEAN"
+          req.propriedade.valor: "FALSE"
+
+    - Indivíduo:
+        nome: Req_POR_056
+        classe: BR.A.Porta
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Porta"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F5 - Código: A-02 - Objeto: Porta - Requisito: HandicapAccessible."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCDOOR"
+          ids.entidade.tipo: "[ DOOR ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_POR_056"
+          ids.nome: "Requisito de Porta"
+          req.instrução: "Em Fase: F5 - Código: A-02 - Objeto: Porta - Requisito: HandicapAccessible."
+          req.pset: "Pset_DoorCommon"
+          req.propriedade.nome: "HandicapAccessible"
+          req.propriedade.tipo: "IFCBOOLEAN"
+          req.propriedade.valor: "TRUE"
+
+    - Indivíduo:
+        nome: Req_POR_057
+        classe: BR.A.Porta
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Porta"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F5 - Código: A-02 - Objeto: Porta - Requisito: FireExit."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCDOOR"
+          ids.entidade.tipo: "[ DOOR ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_POR_057"
+          ids.nome: "Requisito de Porta"
+          req.instrução: "Em Fase: F5 - Código: A-02 - Objeto: Porta - Requisito: FireExit."
+          req.pset: "Pset_DoorCommon"
+          req.propriedade.nome: "FireExit"
+          req.propriedade.tipo: "IFCBOOLEAN"
+          req.propriedade.valor: "FALSE"
+
+    - Indivíduo:
+        nome: Req_POR_058
+        classe: BR.A.Porta
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Porta"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F6 - Código: A-02 - Objeto: Porta - Requisito: IsExternal."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCDOOR"
+          ids.entidade.tipo: "[ DOOR ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_POR_058"
+          ids.nome: "Requisito de Porta"
+          req.instrução: "Em Fase: F6 - Código: A-02 - Objeto: Porta - Requisito: IsExternal."
+          req.pset: "Pset_DoorCommon"
+          req.propriedade.nome: "IsExternal"
+          req.propriedade.tipo: "IFCBOOLEAN"
+          req.propriedade.valor: "FALSE"
+
+    - Indivíduo:
+        nome: Req_POR_059
+        classe: BR.A.Porta
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Porta"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F6 - Código: A-02 - Objeto: Porta - Requisito: HandicapAccessible."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCDOOR"
+          ids.entidade.tipo: "[ DOOR ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_POR_059"
+          ids.nome: "Requisito de Porta"
+          req.instrução: "Em Fase: F6 - Código: A-02 - Objeto: Porta - Requisito: HandicapAccessible."
+          req.pset: "Pset_DoorCommon"
+          req.propriedade.nome: "HandicapAccessible"
+          req.propriedade.tipo: "IFCBOOLEAN"
+          req.propriedade.valor: "TRUE"
+
+    - Indivíduo:
+        nome: Req_POR_060
+        classe: BR.A.Porta
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Porta"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F6 - Código: A-02 - Objeto: Porta - Requisito: FireExit."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCDOOR"
+          ids.entidade.tipo: "[ DOOR ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_POR_060"
+          ids.nome: "Requisito de Porta"
+          req.instrução: "Em Fase: F6 - Código: A-02 - Objeto: Porta - Requisito: FireExit."
+          req.pset: "Pset_DoorCommon"
+          req.propriedade.nome: "FireExit"
+          req.propriedade.tipo: "IFCBOOLEAN"
+          req.propriedade.valor: "FALSE"
+
+    - Indivíduo:
+        nome: Req_POR_061
+        classe: BR.A.Porta
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Porta"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F3 - Código: A-02 - Objeto: Porta - Requisito: Propriedade Width."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCDOOR"
+          ids.entidade.tipo: "[ DOOR ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_POR_061"
+          ids.nome: "Requisito de Porta"
+          req.instrução: "Em Fase: F3 - Código: A-02 - Objeto: Porta - Requisito: Propriedade Width."
+          req.pset: "Qto_DoorBaseQuantities"
+          req.propriedade.nome: "Width"
+          req.propriedade.tipo: "IFCLENGTHMEASURE"
+          req.propriedade.valor: "maior a 0"
+
+    - Indivíduo:
+        nome: Req_POR_062
+        classe: BR.A.Porta
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Porta"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F3 - Código: A-02 - Objeto: Porta - Requisito: Height."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCDOOR"
+          ids.entidade.tipo: "[ DOOR ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_POR_062"
+          ids.nome: "Requisito de Porta"
+          req.instrução: "Em Fase: F3 - Código: A-02 - Objeto: Porta - Requisito: Height."
+          req.pset: "Qto_DoorBaseQuantities"
+          req.propriedade.nome: "Height"
+          req.propriedade.tipo: "IFCLENGTHMEASURE"
+          req.propriedade.valor: "maior a 0"
+
+    - Indivíduo:
+        nome: Req_POR_063
+        classe: BR.A.Porta
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Porta"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F4 - Código: A-02 - Objeto: Porta - Requisito: Propriedade Width."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCDOOR"
+          ids.entidade.tipo: "[ DOOR ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_POR_063"
+          ids.nome: "Requisito de Porta"
+          req.instrução: "Em Fase: F4 - Código: A-02 - Objeto: Porta - Requisito: Propriedade Width."
+          req.pset: "Qto_DoorBaseQuantities"
+          req.propriedade.nome: "Width"
+          req.propriedade.tipo: "IFCLENGTHMEASURE"
+          req.propriedade.valor: "maior a 0"
+
+    - Indivíduo:
+        nome: Req_POR_064
+        classe: BR.A.Porta
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Porta"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F4 - Código: A-02 - Objeto: Porta - Requisito: Height."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCDOOR"
+          ids.entidade.tipo: "[ DOOR ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_POR_064"
+          ids.nome: "Requisito de Porta"
+          req.instrução: "Em Fase: F4 - Código: A-02 - Objeto: Porta - Requisito: Height."
+          req.pset: "Qto_DoorBaseQuantities"
+          req.propriedade.nome: "Height"
+          req.propriedade.tipo: "IFCLENGTHMEASURE"
+          req.propriedade.valor: "maior a 0"
+
+    - Indivíduo:
+        nome: Req_POR_065
+        classe: BR.A.Porta
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Porta"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F5 - Código: A-02 - Objeto: Porta - Requisito: Propriedade Width."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCDOOR"
+          ids.entidade.tipo: "[ DOOR ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_POR_065"
+          ids.nome: "Requisito de Porta"
+          req.instrução: "Em Fase: F5 - Código: A-02 - Objeto: Porta - Requisito: Propriedade Width."
+          req.pset: "Qto_DoorBaseQuantities"
+          req.propriedade.nome: "Width"
+          req.propriedade.tipo: "IFCLENGTHMEASURE"
+          req.propriedade.valor: "maior a 0"
+
+    - Indivíduo:
+        nome: Req_POR_066
+        classe: BR.A.Porta
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Porta"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F5 - Código: A-02 - Objeto: Porta - Requisito: Height."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCDOOR"
+          ids.entidade.tipo: "[ DOOR ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_POR_066"
+          ids.nome: "Requisito de Porta"
+          req.instrução: "Em Fase: F5 - Código: A-02 - Objeto: Porta - Requisito: Height."
+          req.pset: "Qto_DoorBaseQuantities"
+          req.propriedade.nome: "Height"
+          req.propriedade.tipo: "IFCLENGTHMEASURE"
+          req.propriedade.valor: "maior a 0"
+
+    - Indivíduo:
+        nome: Req_POR_067
+        classe: BR.A.Porta
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Porta"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F6 - Código: A-02 - Objeto: Porta - Requisito: Propriedade Width."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCDOOR"
+          ids.entidade.tipo: "[ DOOR ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_POR_067"
+          ids.nome: "Requisito de Porta"
+          req.instrução: "Em Fase: F6 - Código: A-02 - Objeto: Porta - Requisito: Propriedade Width."
+          req.pset: "Qto_DoorBaseQuantities"
+          req.propriedade.nome: "Width"
+          req.propriedade.tipo: "IFCLENGTHMEASURE"
+          req.propriedade.valor: "maior a 0"
+
+    - Indivíduo:
+        nome: Req_POR_068
+        classe: BR.A.Porta
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Porta"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F6 - Código: A-02 - Objeto: Porta - Requisito: Height."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCDOOR"
+          ids.entidade.tipo: "[ DOOR ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_POR_068"
+          ids.nome: "Requisito de Porta"
+          req.instrução: "Em Fase: F6 - Código: A-02 - Objeto: Porta - Requisito: Height."
+          req.pset: "Qto_DoorBaseQuantities"
+          req.propriedade.nome: "Height"
+          req.propriedade.tipo: "IFCLENGTHMEASURE"
+          req.propriedade.valor: "maior a 0"
+
+    - Indivíduo:
+        nome: Req_POR_069
+        classe: BR.A.Porta
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Porta"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F3 - Código: A-02 - Objeto: Porta Verificação_T - Requisito: Name do tipo conferido no quadro de esquadrias/equipamentos; IDS 1.0 não expressa exigência de tipo com nome livre de forma útil."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCDOOR"
+          ids.entidade.tipo: "[ DOOR ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_POR_069"
+          ids.nome: "Requisito de Porta"
+          req.instrução: "Em Fase: F3 - Código: A-02 - Objeto: Porta Verificação_T - Requisito: Name do tipo conferido no quadro de esquadrias/equipamentos; IDS 1.0 não expressa exigência de tipo com nome livre de forma útil."
+
+    - Indivíduo:
+        nome: Req_POR_070
+        classe: BR.A.Porta
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Porta"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F4 - Código: A-02 - Objeto: Porta Verificação_T - Requisito: Name do tipo conferido no quadro de esquadrias/equipamentos; IDS 1.0 não expressa exigência de tipo com nome livre de forma útil."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCDOOR"
+          ids.entidade.tipo: "[ DOOR ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_POR_070"
+          ids.nome: "Requisito de Porta"
+          req.instrução: "Em Fase: F4 - Código: A-02 - Objeto: Porta Verificação_T - Requisito: Name do tipo conferido no quadro de esquadrias/equipamentos; IDS 1.0 não expressa exigência de tipo com nome livre de forma útil."
+
+    - Indivíduo:
+        nome: Req_POR_071
+        classe: BR.A.Porta
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Porta"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F5 - Código: A-02 - Objeto: Porta Verificação_T - Requisito: Name do tipo conferido no quadro de esquadrias/equipamentos; IDS 1.0 não expressa exigência de tipo com nome livre de forma útil."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCDOOR"
+          ids.entidade.tipo: "[ DOOR ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_POR_071"
+          ids.nome: "Requisito de Porta"
+          req.instrução: "Em Fase: F5 - Código: A-02 - Objeto: Porta Verificação_T - Requisito: Name do tipo conferido no quadro de esquadrias/equipamentos; IDS 1.0 não expressa exigência de tipo com nome livre de forma útil."
+
+    - Indivíduo:
+        nome: Req_POR_072
+        classe: BR.A.Porta
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Porta"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F6 - Código: A-02 - Objeto: Porta Verificação_T - Requisito: Name do tipo conferido no quadro de esquadrias/equipamentos; IDS 1.0 não expressa exigência de tipo com nome livre de forma útil."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCDOOR"
+          ids.entidade.tipo: "[ DOOR ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_POR_072"
+          ids.nome: "Requisito de Porta"
+          req.instrução: "Em Fase: F6 - Código: A-02 - Objeto: Porta Verificação_T - Requisito: Name do tipo conferido no quadro de esquadrias/equipamentos; IDS 1.0 não expressa exigência de tipo com nome livre de forma útil."
+
+    - Indivíduo:
+        nome: Req_POR_073
+        classe: BR.A.Porta
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Porta"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F7 - Código: A-02 - Objeto: Porta Verificação_T - Requisito: Name do tipo conferido no quadro de esquadrias/equipamentos; IDS 1.0 não expressa exigência de tipo com nome livre de forma útil."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCDOOR"
+          ids.entidade.tipo: "[ DOOR ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_POR_073"
+          ids.nome: "Requisito de Porta"
+          req.instrução: "Em Fase: F7 - Código: A-02 - Objeto: Porta Verificação_T - Requisito: Name do tipo conferido no quadro de esquadrias/equipamentos; IDS 1.0 não expressa exigência de tipo com nome livre de forma útil."
 
     - Indivíduo:
         nome: BR_Req_de_Rampa
@@ -7720,13 +12788,1095 @@ Ontologia:
         Fatos:
           é.pertencente.a: "BR_Req_Nacional"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Conteiner de especificação de Rampas do projeto. Em Fase de desenvolvimento."
+          ids.descrição: "Conteiner de especificação de Rampas do projeto. Em Fase de revisão."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCRAMP"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - BR_Req_de_Rampa"
-          ids.nome: "Requisitos de Rampa"
-          req.instrução: "Conteiner de especificação de Rampas do projeto. Em Fase de desenvolvimento."
+          ids.nome: "Requisitos de Rampas"
+          req.instrução: "Conteiner de especificação de Rampas do projeto. Em Fase de revisão."
+
+    - Indivíduo:
+        nome: Req_RAM_001
+        classe: BR.A.Rampa
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Rampa"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F3 - Código: A-09 - Objeto: Rampa IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCRAMP"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_RAM_001"
+          ids.nome: "Requisito de Rampa"
+          req.instrução: "Em Fase: F3 - Código: A-09 - Objeto: Rampa IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
+          req.pset: "CPset_ArquiteturaCustomizados"
+          req.propriedade.nome: "CodigoEAP"
+          req.propriedade.tipo: "IFCLABEL"
+          req.propriedade.valor: "[ RQ-6.15 | EAP | U-06 | U-08 | U-09 | U-10 ]"
+
+    - Indivíduo:
+        nome: Req_RAM_002
+        classe: BR.A.Rampa
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Rampa"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F4 - Código: A-09 - Objeto: Rampa IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCRAMP"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_RAM_002"
+          ids.nome: "Requisito de Rampa"
+          req.instrução: "Em Fase: F4 - Código: A-09 - Objeto: Rampa IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
+          req.pset: "CPset_ArquiteturaCustomizados"
+          req.propriedade.nome: "CodigoEAP"
+          req.propriedade.tipo: "IFCLABEL"
+          req.propriedade.valor: "[ RQ-6.15 | EAP | U-06 | U-08 | U-09 | U-10 ]"
+
+    - Indivíduo:
+        nome: Req_RAM_003
+        classe: BR.A.Rampa
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Rampa"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F5 - Código: A-09 - Objeto: Rampa IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCRAMP"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_RAM_003"
+          ids.nome: "Requisito de Rampa"
+          req.instrução: "Em Fase: F5 - Código: A-09 - Objeto: Rampa IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
+          req.pset: "CPset_ArquiteturaCustomizados"
+          req.propriedade.nome: "CodigoEAP"
+          req.propriedade.tipo: "IFCLABEL"
+          req.propriedade.valor: "[ RQ-6.15 | EAP | U-06 | U-08 | U-09 | U-10 ]"
+
+    - Indivíduo:
+        nome: Req_RAM_004
+        classe: BR.A.Rampa
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Rampa"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F5 - Código: A-09 - Objeto: Rampa IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCRAMP"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_RAM_004"
+          ids.nome: "Requisito de Rampa"
+          req.instrução: "Em Fase: F5 - Código: A-09 - Objeto: Rampa IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
+          req.pset: "CPset_ArquiteturaCustomizados"
+          req.propriedade.nome: "StatusExecucao"
+          req.propriedade.tipo: "IFCLABEL"
+          req.propriedade.valor: "[ RQ-10.14 | CEX | U-10 ]"
+
+    - Indivíduo:
+        nome: Req_RAM_005
+        classe: BR.A.Rampa
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Rampa"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F5 - Código: A-09 - Objeto: Rampa IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCRAMP"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_RAM_005"
+          ids.nome: "Requisito de Rampa"
+          req.instrução: "Em Fase: F5 - Código: A-09 - Objeto: Rampa IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
+          req.pset: "CPset_ArquiteturaCustomizados"
+          req.propriedade.nome: "DataConclusao"
+          req.propriedade.tipo: "IFCLABEL"
+          req.propriedade.valor: "[ RQ-10.14 | CEX | U-10 ]"
+
+    - Indivíduo:
+        nome: Req_RAM_006
+        classe: BR.A.Rampa
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Rampa"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F6 - Código: A-09 - Objeto: Rampa IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCRAMP"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_RAM_006"
+          ids.nome: "Requisito de Rampa"
+          req.instrução: "Em Fase: F6 - Código: A-09 - Objeto: Rampa IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
+          req.pset: "CPset_ArquiteturaCustomizados"
+          req.propriedade.nome: "CodigoEAP"
+          req.propriedade.tipo: "IFCLABEL"
+          req.propriedade.valor: "[ RQ-6.15 | EAP | U-06 | U-08 | U-09 | U-10 ]"
+
+    - Indivíduo:
+        nome: Req_RAM_007
+        classe: BR.A.Rampa
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Rampa"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F6 - Código: A-09 - Objeto: Rampa IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCRAMP"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_RAM_007"
+          ids.nome: "Requisito de Rampa"
+          req.instrução: "Em Fase: F6 - Código: A-09 - Objeto: Rampa IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
+          req.pset: "CPset_ArquiteturaCustomizados"
+          req.propriedade.nome: "StatusExecucao"
+          req.propriedade.tipo: "IFCLABEL"
+          req.propriedade.valor: "[ RQ-10.14 | CEX | U-10 ]"
+
+    - Indivíduo:
+        nome: Req_RAM_008
+        classe: BR.A.Rampa
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Rampa"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F6 - Código: A-09 - Objeto: Rampa IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCRAMP"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_RAM_008"
+          ids.nome: "Requisito de Rampa"
+          req.instrução: "Em Fase: F6 - Código: A-09 - Objeto: Rampa IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
+          req.pset: "CPset_ArquiteturaCustomizados"
+          req.propriedade.nome: "DataConclusao"
+          req.propriedade.tipo: "IFCLABEL"
+          req.propriedade.valor: "[ RQ-10.14 | CEX | U-10 ]"
+
+    - Indivíduo:
+        nome: Req_RAM_009
+        classe: BR.A.Rampa
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Rampa"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F0 - Código: A-09 - Objeto: Rampa Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCRAMP"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "GlobalId"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_RAM_009"
+          ids.nome: "Requisito de Rampa"
+          req.instrução: "Em Fase: F0 - Código: A-09 - Objeto: Rampa Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+
+    - Indivíduo:
+        nome: Req_RAM_010
+        classe: BR.A.Rampa
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Rampa"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F0 - Código: A-09 - Objeto: Rampa - Requisito: Atributo exigido."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCRAMP"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "Name"
+          req.atributo.valor: "Atributo exigido"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_RAM_010"
+          ids.nome: "Requisito de Rampa"
+          req.instrução: "Em Fase: F0 - Código: A-09 - Objeto: Rampa - Requisito: Atributo exigido."
+
+    - Indivíduo:
+        nome: Req_RAM_011
+        classe: BR.A.Rampa
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Rampa"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F0 - Código: A-09 - Objeto: Rampa - Requisito: Atributo exigido."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCRAMP"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "PredefinedType"
+          req.atributo.valor: "Atributo exigido"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_RAM_011"
+          ids.nome: "Requisito de Rampa"
+          req.instrução: "Em Fase: F0 - Código: A-09 - Objeto: Rampa - Requisito: Atributo exigido."
+
+    - Indivíduo:
+        nome: Req_RAM_012
+        classe: BR.A.Rampa
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Rampa"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F2 - Código: A-09 - Objeto: Rampa Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCRAMP"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "GlobalId"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_RAM_012"
+          ids.nome: "Requisito de Rampa"
+          req.instrução: "Em Fase: F2 - Código: A-09 - Objeto: Rampa Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+
+    - Indivíduo:
+        nome: Req_RAM_013
+        classe: BR.A.Rampa
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Rampa"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F2 - Código: A-09 - Objeto: Rampa - Requisito: Atributo exigido."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCRAMP"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "Name"
+          req.atributo.valor: "Atributo exigido"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_RAM_013"
+          ids.nome: "Requisito de Rampa"
+          req.instrução: "Em Fase: F2 - Código: A-09 - Objeto: Rampa - Requisito: Atributo exigido."
+
+    - Indivíduo:
+        nome: Req_RAM_014
+        classe: BR.A.Rampa
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Rampa"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F3 - Código: A-09 - Objeto: Rampa Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCRAMP"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "GlobalId"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_RAM_014"
+          ids.nome: "Requisito de Rampa"
+          req.instrução: "Em Fase: F3 - Código: A-09 - Objeto: Rampa Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+
+    - Indivíduo:
+        nome: Req_RAM_015
+        classe: BR.A.Rampa
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Rampa"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F3 - Código: A-09 - Objeto: Rampa - Requisito: Atributo exigido."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCRAMP"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "Name"
+          req.atributo.valor: "Atributo exigido"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_RAM_015"
+          ids.nome: "Requisito de Rampa"
+          req.instrução: "Em Fase: F3 - Código: A-09 - Objeto: Rampa - Requisito: Atributo exigido."
+
+    - Indivíduo:
+        nome: Req_RAM_016
+        classe: BR.A.Rampa
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Rampa"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F3 - Código: A-09 - Objeto: Rampa - Requisito: Atributo exigido."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCRAMP"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "PredefinedType"
+          req.atributo.valor: "Atributo exigido"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_RAM_016"
+          ids.nome: "Requisito de Rampa"
+          req.instrução: "Em Fase: F3 - Código: A-09 - Objeto: Rampa - Requisito: Atributo exigido."
+
+    - Indivíduo:
+        nome: Req_RAM_017
+        classe: BR.A.Rampa
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Rampa"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F4 - Código: A-09 - Objeto: Rampa Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCRAMP"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "GlobalId"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_RAM_017"
+          ids.nome: "Requisito de Rampa"
+          req.instrução: "Em Fase: F4 - Código: A-09 - Objeto: Rampa Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+
+    - Indivíduo:
+        nome: Req_RAM_018
+        classe: BR.A.Rampa
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Rampa"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F4 - Código: A-09 - Objeto: Rampa - Requisito: Atributo exigido."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCRAMP"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "Name"
+          req.atributo.valor: "Atributo exigido"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_RAM_018"
+          ids.nome: "Requisito de Rampa"
+          req.instrução: "Em Fase: F4 - Código: A-09 - Objeto: Rampa - Requisito: Atributo exigido."
+
+    - Indivíduo:
+        nome: Req_RAM_019
+        classe: BR.A.Rampa
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Rampa"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F4 - Código: A-09 - Objeto: Rampa - Requisito: Atributo exigido."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCRAMP"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "PredefinedType"
+          req.atributo.valor: "Atributo exigido"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_RAM_019"
+          ids.nome: "Requisito de Rampa"
+          req.instrução: "Em Fase: F4 - Código: A-09 - Objeto: Rampa - Requisito: Atributo exigido."
+
+    - Indivíduo:
+        nome: Req_RAM_020
+        classe: BR.A.Rampa
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Rampa"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F5 - Código: A-09 - Objeto: Rampa Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCRAMP"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "GlobalId"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_RAM_020"
+          ids.nome: "Requisito de Rampa"
+          req.instrução: "Em Fase: F5 - Código: A-09 - Objeto: Rampa Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+
+    - Indivíduo:
+        nome: Req_RAM_021
+        classe: BR.A.Rampa
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Rampa"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F5 - Código: A-09 - Objeto: Rampa - Requisito: Atributo exigido."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCRAMP"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "Name"
+          req.atributo.valor: "Atributo exigido"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_RAM_021"
+          ids.nome: "Requisito de Rampa"
+          req.instrução: "Em Fase: F5 - Código: A-09 - Objeto: Rampa - Requisito: Atributo exigido."
+
+    - Indivíduo:
+        nome: Req_RAM_022
+        classe: BR.A.Rampa
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Rampa"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F5 - Código: A-09 - Objeto: Rampa - Requisito: Atributo exigido."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCRAMP"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "PredefinedType"
+          req.atributo.valor: "Atributo exigido"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_RAM_022"
+          ids.nome: "Requisito de Rampa"
+          req.instrução: "Em Fase: F5 - Código: A-09 - Objeto: Rampa - Requisito: Atributo exigido."
+
+    - Indivíduo:
+        nome: Req_RAM_023
+        classe: BR.A.Rampa
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Rampa"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F6 - Código: A-09 - Objeto: Rampa Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCRAMP"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "GlobalId"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_RAM_023"
+          ids.nome: "Requisito de Rampa"
+          req.instrução: "Em Fase: F6 - Código: A-09 - Objeto: Rampa Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+
+    - Indivíduo:
+        nome: Req_RAM_024
+        classe: BR.A.Rampa
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Rampa"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F6 - Código: A-09 - Objeto: Rampa - Requisito: Atributo exigido."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCRAMP"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "Name"
+          req.atributo.valor: "Atributo exigido"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_RAM_024"
+          ids.nome: "Requisito de Rampa"
+          req.instrução: "Em Fase: F6 - Código: A-09 - Objeto: Rampa - Requisito: Atributo exigido."
+
+    - Indivíduo:
+        nome: Req_RAM_025
+        classe: BR.A.Rampa
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Rampa"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F6 - Código: A-09 - Objeto: Rampa - Requisito: Atributo exigido."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCRAMP"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "PredefinedType"
+          req.atributo.valor: "Atributo exigido"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_RAM_025"
+          ids.nome: "Requisito de Rampa"
+          req.instrução: "Em Fase: F6 - Código: A-09 - Objeto: Rampa - Requisito: Atributo exigido."
+
+    - Indivíduo:
+        nome: Req_RAM_026
+        classe: BR.A.Rampa
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Rampa"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F7 - Código: A-09 - Objeto: Rampa Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCRAMP"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "GlobalId"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_RAM_026"
+          ids.nome: "Requisito de Rampa"
+          req.instrução: "Em Fase: F7 - Código: A-09 - Objeto: Rampa Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+
+    - Indivíduo:
+        nome: Req_RAM_027
+        classe: BR.A.Rampa
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Rampa"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F7 - Código: A-09 - Objeto: Rampa - Requisito: Atributo exigido."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCRAMP"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "Name"
+          req.atributo.valor: "Atributo exigido"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_RAM_027"
+          ids.nome: "Requisito de Rampa"
+          req.instrução: "Em Fase: F7 - Código: A-09 - Objeto: Rampa - Requisito: Atributo exigido."
+
+    - Indivíduo:
+        nome: Req_RAM_028
+        classe: BR.A.Rampa
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Rampa"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F7 - Código: A-09 - Objeto: Rampa - Requisito: Atributo exigido."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCRAMP"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "PredefinedType"
+          req.atributo.valor: "Atributo exigido"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_RAM_028"
+          ids.nome: "Requisito de Rampa"
+          req.instrução: "Em Fase: F7 - Código: A-09 - Objeto: Rampa - Requisito: Atributo exigido."
+
+    - Indivíduo:
+        nome: Req_RAM_029
+        classe: BR.A.Rampa
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Rampa"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F0 - Código: A-09 - Objeto: Rampa - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCRAMP"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          req.classificação.sistema: "ABNT 3E"
+          req.classificação.código: "Regex"
+          ids.id: "BIM_BR - Req_RAM_029"
+          ids.nome: "Requisito de Rampa"
+          req.instrução: "Em Fase: F0 - Código: A-09 - Objeto: Rampa - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+
+    - Indivíduo:
+        nome: Req_RAM_030
+        classe: BR.A.Rampa
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Rampa"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F3 - Código: A-09 - Objeto: Rampa - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCRAMP"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          req.classificação.sistema: "ABNT 3E"
+          req.classificação.código: "Regex"
+          ids.id: "BIM_BR - Req_RAM_030"
+          ids.nome: "Requisito de Rampa"
+          req.instrução: "Em Fase: F3 - Código: A-09 - Objeto: Rampa - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+
+    - Indivíduo:
+        nome: Req_RAM_031
+        classe: BR.A.Rampa
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Rampa"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F4 - Código: A-09 - Objeto: Rampa - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCRAMP"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          req.classificação.sistema: "ABNT 3E"
+          req.classificação.código: "Regex"
+          ids.id: "BIM_BR - Req_RAM_031"
+          ids.nome: "Requisito de Rampa"
+          req.instrução: "Em Fase: F4 - Código: A-09 - Objeto: Rampa - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+
+    - Indivíduo:
+        nome: Req_RAM_032
+        classe: BR.A.Rampa
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Rampa"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F5 - Código: A-09 - Objeto: Rampa - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCRAMP"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          req.classificação.sistema: "ABNT 3E"
+          req.classificação.código: "Regex"
+          ids.id: "BIM_BR - Req_RAM_032"
+          ids.nome: "Requisito de Rampa"
+          req.instrução: "Em Fase: F5 - Código: A-09 - Objeto: Rampa - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+
+    - Indivíduo:
+        nome: Req_RAM_033
+        classe: BR.A.Rampa
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Rampa"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F6 - Código: A-09 - Objeto: Rampa - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCRAMP"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          req.classificação.sistema: "ABNT 3E"
+          req.classificação.código: "Regex"
+          ids.id: "BIM_BR - Req_RAM_033"
+          ids.nome: "Requisito de Rampa"
+          req.instrução: "Em Fase: F6 - Código: A-09 - Objeto: Rampa - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+
+    - Indivíduo:
+        nome: Req_RAM_034
+        classe: BR.A.Rampa
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Rampa"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F7 - Código: A-09 - Objeto: Rampa - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCRAMP"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          req.classificação.sistema: "ABNT 3E"
+          req.classificação.código: "Regex"
+          ids.id: "BIM_BR - Req_RAM_034"
+          ids.nome: "Requisito de Rampa"
+          req.instrução: "Em Fase: F7 - Código: A-09 - Objeto: Rampa - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+
+    - Indivíduo:
+        nome: Req_RAM_035
+        classe: BR.A.Rampa
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Rampa"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F0 - Código: A-09 - Objeto: Rampa - Requisito: Parte de Andar."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCRAMP"
+          req.parte.de: "IFCRELCONTAINEDINSPATIALSTRUCTURE"
+          req.relativo.de: "IFCBUILDINGSTOREY"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_RAM_035"
+          ids.nome: "Requisito de Rampa"
+          req.instrução: "Em Fase: F0 - Código: A-09 - Objeto: Rampa - Requisito: Parte de Andar."
+
+    - Indivíduo:
+        nome: Req_RAM_036
+        classe: BR.A.Rampa
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Rampa"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F2 - Código: A-09 - Objeto: Rampa - Requisito: Parte de Andar."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCRAMP"
+          req.parte.de: "IFCRELCONTAINEDINSPATIALSTRUCTURE"
+          req.relativo.de: "IFCBUILDINGSTOREY"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_RAM_036"
+          ids.nome: "Requisito de Rampa"
+          req.instrução: "Em Fase: F2 - Código: A-09 - Objeto: Rampa - Requisito: Parte de Andar."
+
+    - Indivíduo:
+        nome: Req_RAM_037
+        classe: BR.A.Rampa
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Rampa"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F3 - Código: A-09 - Objeto: Rampa - Requisito: Parte de Andar."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCRAMP"
+          req.parte.de: "IFCRELCONTAINEDINSPATIALSTRUCTURE"
+          req.relativo.de: "IFCBUILDINGSTOREY"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_RAM_037"
+          ids.nome: "Requisito de Rampa"
+          req.instrução: "Em Fase: F3 - Código: A-09 - Objeto: Rampa - Requisito: Parte de Andar."
+
+    - Indivíduo:
+        nome: Req_RAM_038
+        classe: BR.A.Rampa
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Rampa"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F4 - Código: A-09 - Objeto: Rampa - Requisito: Parte de Andar."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCRAMP"
+          req.parte.de: "IFCRELCONTAINEDINSPATIALSTRUCTURE"
+          req.relativo.de: "IFCBUILDINGSTOREY"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_RAM_038"
+          ids.nome: "Requisito de Rampa"
+          req.instrução: "Em Fase: F4 - Código: A-09 - Objeto: Rampa - Requisito: Parte de Andar."
+
+    - Indivíduo:
+        nome: Req_RAM_039
+        classe: BR.A.Rampa
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Rampa"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F5 - Código: A-09 - Objeto: Rampa - Requisito: Parte de Andar."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCRAMP"
+          req.parte.de: "IFCRELCONTAINEDINSPATIALSTRUCTURE"
+          req.relativo.de: "IFCBUILDINGSTOREY"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_RAM_039"
+          ids.nome: "Requisito de Rampa"
+          req.instrução: "Em Fase: F5 - Código: A-09 - Objeto: Rampa - Requisito: Parte de Andar."
+
+    - Indivíduo:
+        nome: Req_RAM_040
+        classe: BR.A.Rampa
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Rampa"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F6 - Código: A-09 - Objeto: Rampa - Requisito: Parte de Andar."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCRAMP"
+          req.parte.de: "IFCRELCONTAINEDINSPATIALSTRUCTURE"
+          req.relativo.de: "IFCBUILDINGSTOREY"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_RAM_040"
+          ids.nome: "Requisito de Rampa"
+          req.instrução: "Em Fase: F6 - Código: A-09 - Objeto: Rampa - Requisito: Parte de Andar."
+
+    - Indivíduo:
+        nome: Req_RAM_041
+        classe: BR.A.Rampa
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Rampa"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F7 - Código: A-09 - Objeto: Rampa - Requisito: Parte de Andar."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCRAMP"
+          req.parte.de: "IFCRELCONTAINEDINSPATIALSTRUCTURE"
+          req.relativo.de: "IFCBUILDINGSTOREY"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_RAM_041"
+          ids.nome: "Requisito de Rampa"
+          req.instrução: "Em Fase: F7 - Código: A-09 - Objeto: Rampa - Requisito: Parte de Andar."
+
+    - Indivíduo:
+        nome: Req_RAM_042
+        classe: BR.A.Rampa
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Rampa"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F0 - Código: A-09 - Objeto: Rampa - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCRAMP"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "G·3D·A"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_RAM_042"
+          ids.nome: "Requisito de Rampa"
+          req.instrução: "Em Fase: F0 - Código: A-09 - Objeto: Rampa - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+
+    - Indivíduo:
+        nome: Req_RAM_043
+        classe: BR.A.Rampa
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Rampa"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F2 - Código: A-09 - Objeto: Rampa - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCRAMP"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "G·3D·R"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_RAM_043"
+          ids.nome: "Requisito de Rampa"
+          req.instrução: "Em Fase: F2 - Código: A-09 - Objeto: Rampa - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+
+    - Indivíduo:
+        nome: Req_RAM_044
+        classe: BR.A.Rampa
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Rampa"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F3 - Código: A-09 - Objeto: Rampa - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCRAMP"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "G·3D·A"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_RAM_044"
+          ids.nome: "Requisito de Rampa"
+          req.instrução: "Em Fase: F3 - Código: A-09 - Objeto: Rampa - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+
+    - Indivíduo:
+        nome: Req_RAM_045
+        classe: BR.A.Rampa
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Rampa"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F4 - Código: A-09 - Objeto: Rampa - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCRAMP"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "E·3D·A"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_RAM_045"
+          ids.nome: "Requisito de Rampa"
+          req.instrução: "Em Fase: F4 - Código: A-09 - Objeto: Rampa - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+
+    - Indivíduo:
+        nome: Req_RAM_046
+        classe: BR.A.Rampa
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Rampa"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F5 - Código: A-09 - Objeto: Rampa - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCRAMP"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "E·3D·A"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_RAM_046"
+          ids.nome: "Requisito de Rampa"
+          req.instrução: "Em Fase: F5 - Código: A-09 - Objeto: Rampa - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+
+    - Indivíduo:
+        nome: Req_RAM_047
+        classe: BR.A.Rampa
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Rampa"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F6 - Código: A-09 - Objeto: Rampa - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCRAMP"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "E·3D·A"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_RAM_047"
+          ids.nome: "Requisito de Rampa"
+          req.instrução: "Em Fase: F6 - Código: A-09 - Objeto: Rampa - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+
+    - Indivíduo:
+        nome: Req_RAM_048
+        classe: BR.A.Rampa
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Rampa"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F7 - Código: A-09 - Objeto: Rampa - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCRAMP"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "E·3D·A"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_RAM_048"
+          ids.nome: "Requisito de Rampa"
+          req.instrução: "Em Fase: F7 - Código: A-09 - Objeto: Rampa - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+
+    - Indivíduo:
+        nome: Req_RAM_049
+        classe: BR.A.Rampa
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Rampa"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F3 - Código: A-09 - Objeto: Rampa - Requisito: RequiredSlope."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCRAMP"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_RAM_049"
+          ids.nome: "Requisito de Rampa"
+          req.instrução: "Em Fase: F3 - Código: A-09 - Objeto: Rampa - Requisito: RequiredSlope."
+          req.pset: "Pset_RampCommon"
+          req.propriedade.nome: "RequiredSlope"
+          req.propriedade.tipo: "IFCPLANEANGLEMEASURE"
+          req.propriedade.valor: "menor a 5"
+
+    - Indivíduo:
+        nome: Req_RAM_050
+        classe: BR.A.Rampa
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Rampa"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F3 - Código: A-09 - Objeto: Rampa - Requisito: HandicapAccessible."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCRAMP"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_RAM_050"
+          ids.nome: "Requisito de Rampa"
+          req.instrução: "Em Fase: F3 - Código: A-09 - Objeto: Rampa - Requisito: HandicapAccessible."
+          req.pset: "Pset_RampCommon"
+          req.propriedade.nome: "HandicapAccessible"
+          req.propriedade.tipo: "IFCBOOLEAN"
+          req.propriedade.valor: "TRUE"
+
+    - Indivíduo:
+        nome: Req_RAM_051
+        classe: BR.A.Rampa
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Rampa"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F4 - Código: A-09 - Objeto: Rampa - Requisito: RequiredSlope."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCRAMP"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_RAM_051"
+          ids.nome: "Requisito de Rampa"
+          req.instrução: "Em Fase: F4 - Código: A-09 - Objeto: Rampa - Requisito: RequiredSlope."
+          req.pset: "Pset_RampCommon"
+          req.propriedade.nome: "RequiredSlope"
+          req.propriedade.tipo: "IFCPLANEANGLEMEASURE"
+          req.propriedade.valor: "menor a 5"
+
+    - Indivíduo:
+        nome: Req_RAM_052
+        classe: BR.A.Rampa
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Rampa"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F4 - Código: A-09 - Objeto: Rampa - Requisito: HandicapAccessible."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCRAMP"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_RAM_052"
+          ids.nome: "Requisito de Rampa"
+          req.instrução: "Em Fase: F4 - Código: A-09 - Objeto: Rampa - Requisito: HandicapAccessible."
+          req.pset: "Pset_RampCommon"
+          req.propriedade.nome: "HandicapAccessible"
+          req.propriedade.tipo: "IFCBOOLEAN"
+          req.propriedade.valor: "TRUE"
+
+    - Indivíduo:
+        nome: Req_RAM_053
+        classe: BR.A.Rampa
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Rampa"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F5 - Código: A-09 - Objeto: Rampa - Requisito: RequiredSlope."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCRAMP"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_RAM_053"
+          ids.nome: "Requisito de Rampa"
+          req.instrução: "Em Fase: F5 - Código: A-09 - Objeto: Rampa - Requisito: RequiredSlope."
+          req.pset: "Pset_RampCommon"
+          req.propriedade.nome: "RequiredSlope"
+          req.propriedade.tipo: "IFCPLANEANGLEMEASURE"
+          req.propriedade.valor: "menor a 5"
+
+    - Indivíduo:
+        nome: Req_RAM_054
+        classe: BR.A.Rampa
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Rampa"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F5 - Código: A-09 - Objeto: Rampa - Requisito: HandicapAccessible."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCRAMP"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_RAM_054"
+          ids.nome: "Requisito de Rampa"
+          req.instrução: "Em Fase: F5 - Código: A-09 - Objeto: Rampa - Requisito: HandicapAccessible."
+          req.pset: "Pset_RampCommon"
+          req.propriedade.nome: "HandicapAccessible"
+          req.propriedade.tipo: "IFCBOOLEAN"
+          req.propriedade.valor: "TRUE"
+
+    - Indivíduo:
+        nome: Req_RAM_055
+        classe: BR.A.Rampa
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Rampa"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F6 - Código: A-09 - Objeto: Rampa - Requisito: RequiredSlope."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCRAMP"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_RAM_055"
+          ids.nome: "Requisito de Rampa"
+          req.instrução: "Em Fase: F6 - Código: A-09 - Objeto: Rampa - Requisito: RequiredSlope."
+          req.pset: "Pset_RampCommon"
+          req.propriedade.nome: "RequiredSlope"
+          req.propriedade.tipo: "IFCPLANEANGLEMEASURE"
+          req.propriedade.valor: "menor a 5"
+
+    - Indivíduo:
+        nome: Req_RAM_056
+        classe: BR.A.Rampa
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Rampa"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F6 - Código: A-09 - Objeto: Rampa - Requisito: HandicapAccessible."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCRAMP"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_RAM_056"
+          ids.nome: "Requisito de Rampa"
+          req.instrução: "Em Fase: F6 - Código: A-09 - Objeto: Rampa - Requisito: HandicapAccessible."
+          req.pset: "Pset_RampCommon"
+          req.propriedade.nome: "HandicapAccessible"
+          req.propriedade.tipo: "IFCBOOLEAN"
+          req.propriedade.valor: "TRUE"
 
     - Indivíduo:
         nome: BR_Req_de_Acab
@@ -7734,13 +13884,1132 @@ Ontologia:
         Fatos:
           é.pertencente.a: "BR_Req_Nacional"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Conteiner de especificação de Acabamentos do projeto. Em Fase de desenvolvimento."
+          ids.descrição: "Conteiner de especificação de Acabamentos do projeto. Em Fase de revisão."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCCOVERING"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - BR_Req_de_Acab"
-          ids.nome: "Requisitos de Acabamento"
-          req.instrução: "Conteiner de especificação de Acabamentos do projeto. Em Fase de desenvolvimento."
+          ids.nome: "Requisitos de Acabamentos"
+          req.instrução: "Conteiner de especificação de Acabamentos do projeto. Em Fase de revisão."
+
+    - Indivíduo:
+        nome: Req_ACA_001
+        classe: BR.A.Acabamento
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Acab"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F3 - Código: A-06 - Objeto: Revestimento de parede IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCCOVERING"
+          ids.entidade.tipo: "[ CLADDING ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_ACA_001"
+          ids.nome: "Requisito de Acabamento"
+          req.instrução: "Em Fase: F3 - Código: A-06 - Objeto: Revestimento de parede IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
+          req.pset: "CPset_ArquiteturaCustomizados"
+          req.propriedade.nome: "CodigoEAP"
+          req.propriedade.tipo: "IFCLABEL"
+          req.propriedade.valor: "[ RQ-6.15 | EAP | U-06 | U-08 | U-09 | U-10 ]"
+
+    - Indivíduo:
+        nome: Req_ACA_002
+        classe: BR.A.Acabamento
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Acab"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F4 - Código: A-06 - Objeto: Revestimento de parede IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCCOVERING"
+          ids.entidade.tipo: "[ CLADDING ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_ACA_002"
+          ids.nome: "Requisito de Acabamento"
+          req.instrução: "Em Fase: F4 - Código: A-06 - Objeto: Revestimento de parede IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
+          req.pset: "CPset_ArquiteturaCustomizados"
+          req.propriedade.nome: "CodigoEAP"
+          req.propriedade.tipo: "IFCLABEL"
+          req.propriedade.valor: "[ RQ-6.15 | EAP | U-06 | U-08 | U-09 | U-10 ]"
+
+    - Indivíduo:
+        nome: Req_ACA_003
+        classe: BR.A.Acabamento
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Acab"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F5 - Código: A-06 - Objeto: Revestimento de parede IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCCOVERING"
+          ids.entidade.tipo: "[ CLADDING ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_ACA_003"
+          ids.nome: "Requisito de Acabamento"
+          req.instrução: "Em Fase: F5 - Código: A-06 - Objeto: Revestimento de parede IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
+          req.pset: "CPset_ArquiteturaCustomizados"
+          req.propriedade.nome: "CodigoEAP"
+          req.propriedade.tipo: "IFCLABEL"
+          req.propriedade.valor: "[ RQ-6.15 | EAP | U-06 | U-08 | U-09 | U-10 ]"
+
+    - Indivíduo:
+        nome: Req_ACA_004
+        classe: BR.A.Acabamento
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Acab"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F5 - Código: A-06 - Objeto: Revestimento de parede IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCCOVERING"
+          ids.entidade.tipo: "[ CLADDING ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_ACA_004"
+          ids.nome: "Requisito de Acabamento"
+          req.instrução: "Em Fase: F5 - Código: A-06 - Objeto: Revestimento de parede IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
+          req.pset: "CPset_ArquiteturaCustomizados"
+          req.propriedade.nome: "StatusExecucao"
+          req.propriedade.tipo: "IFCLABEL"
+          req.propriedade.valor: "[ RQ-10.14 | CEX | U-10 ]"
+
+    - Indivíduo:
+        nome: Req_ACA_005
+        classe: BR.A.Acabamento
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Acab"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F5 - Código: A-06 - Objeto: Revestimento de parede IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCCOVERING"
+          ids.entidade.tipo: "[ CLADDING ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_ACA_005"
+          ids.nome: "Requisito de Acabamento"
+          req.instrução: "Em Fase: F5 - Código: A-06 - Objeto: Revestimento de parede IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
+          req.pset: "CPset_ArquiteturaCustomizados"
+          req.propriedade.nome: "DataConclusao"
+          req.propriedade.tipo: "IFCLABEL"
+          req.propriedade.valor: "[ RQ-10.14 | CEX | U-10 ]"
+
+    - Indivíduo:
+        nome: Req_ACA_006
+        classe: BR.A.Acabamento
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Acab"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F6 - Código: A-06 - Objeto: Revestimento de parede IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCCOVERING"
+          ids.entidade.tipo: "[ CLADDING ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_ACA_006"
+          ids.nome: "Requisito de Acabamento"
+          req.instrução: "Em Fase: F6 - Código: A-06 - Objeto: Revestimento de parede IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
+          req.pset: "CPset_ArquiteturaCustomizados"
+          req.propriedade.nome: "CodigoEAP"
+          req.propriedade.tipo: "IFCLABEL"
+          req.propriedade.valor: "[ RQ-6.15 | EAP | U-06 | U-08 | U-09 | U-10 ]"
+
+    - Indivíduo:
+        nome: Req_ACA_007
+        classe: BR.A.Acabamento
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Acab"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F6 - Código: A-06 - Objeto: Revestimento de parede IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCCOVERING"
+          ids.entidade.tipo: "[ CLADDING ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_ACA_007"
+          ids.nome: "Requisito de Acabamento"
+          req.instrução: "Em Fase: F6 - Código: A-06 - Objeto: Revestimento de parede IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
+          req.pset: "CPset_ArquiteturaCustomizados"
+          req.propriedade.nome: "StatusExecucao"
+          req.propriedade.tipo: "IFCLABEL"
+          req.propriedade.valor: "[ RQ-10.14 | CEX | U-10 ]"
+
+    - Indivíduo:
+        nome: Req_ACA_008
+        classe: BR.A.Acabamento
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Acab"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F6 - Código: A-06 - Objeto: Revestimento de parede IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCCOVERING"
+          ids.entidade.tipo: "[ CLADDING ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_ACA_008"
+          ids.nome: "Requisito de Acabamento"
+          req.instrução: "Em Fase: F6 - Código: A-06 - Objeto: Revestimento de parede IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
+          req.pset: "CPset_ArquiteturaCustomizados"
+          req.propriedade.nome: "DataConclusao"
+          req.propriedade.tipo: "IFCLABEL"
+          req.propriedade.valor: "[ RQ-10.14 | CEX | U-10 ]"
+
+    - Indivíduo:
+        nome: Req_ACA_009
+        classe: BR.A.Acabamento
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Acab"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F0 - Código: A-06 - Objeto: Revestimento de parede Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCCOVERING"
+          ids.entidade.tipo: "[ CLADDING ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "GlobalId"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_ACA_009"
+          ids.nome: "Requisito de Acabamento"
+          req.instrução: "Em Fase: F0 - Código: A-06 - Objeto: Revestimento de parede Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+
+    - Indivíduo:
+        nome: Req_ACA_010
+        classe: BR.A.Acabamento
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Acab"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F0 - Código: A-06 - Objeto: Revestimento de parede - Requisito: Atributo exigido."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCCOVERING"
+          ids.entidade.tipo: "[ CLADDING ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "Name"
+          req.atributo.valor: "Atributo exigido"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_ACA_010"
+          ids.nome: "Requisito de Acabamento"
+          req.instrução: "Em Fase: F0 - Código: A-06 - Objeto: Revestimento de parede - Requisito: Atributo exigido."
+
+    - Indivíduo:
+        nome: Req_ACA_011
+        classe: BR.A.Acabamento
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Acab"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F0 - Código: A-06 - Objeto: Revestimento de parede - Requisito: Atributo exigido."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCCOVERING"
+          ids.entidade.tipo: "[ CLADDING ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "PredefinedType"
+          req.atributo.valor: "Atributo exigido"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_ACA_011"
+          ids.nome: "Requisito de Acabamento"
+          req.instrução: "Em Fase: F0 - Código: A-06 - Objeto: Revestimento de parede - Requisito: Atributo exigido."
+
+    - Indivíduo:
+        nome: Req_ACA_012
+        classe: BR.A.Acabamento
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Acab"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F2 - Código: A-06 - Objeto: Revestimento de parede Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCCOVERING"
+          ids.entidade.tipo: "[ CLADDING ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "GlobalId"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_ACA_012"
+          ids.nome: "Requisito de Acabamento"
+          req.instrução: "Em Fase: F2 - Código: A-06 - Objeto: Revestimento de parede Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+
+    - Indivíduo:
+        nome: Req_ACA_013
+        classe: BR.A.Acabamento
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Acab"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F2 - Código: A-06 - Objeto: Revestimento de parede - Requisito: Atributo exigido."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCCOVERING"
+          ids.entidade.tipo: "[ CLADDING ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "Name"
+          req.atributo.valor: "Atributo exigido"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_ACA_013"
+          ids.nome: "Requisito de Acabamento"
+          req.instrução: "Em Fase: F2 - Código: A-06 - Objeto: Revestimento de parede - Requisito: Atributo exigido."
+
+    - Indivíduo:
+        nome: Req_ACA_014
+        classe: BR.A.Acabamento
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Acab"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F3 - Código: A-06 - Objeto: Revestimento de parede Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCCOVERING"
+          ids.entidade.tipo: "[ CLADDING ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "GlobalId"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_ACA_014"
+          ids.nome: "Requisito de Acabamento"
+          req.instrução: "Em Fase: F3 - Código: A-06 - Objeto: Revestimento de parede Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+
+    - Indivíduo:
+        nome: Req_ACA_015
+        classe: BR.A.Acabamento
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Acab"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F3 - Código: A-06 - Objeto: Revestimento de parede - Requisito: Atributo exigido."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCCOVERING"
+          ids.entidade.tipo: "[ CLADDING ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "Name"
+          req.atributo.valor: "Atributo exigido"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_ACA_015"
+          ids.nome: "Requisito de Acabamento"
+          req.instrução: "Em Fase: F3 - Código: A-06 - Objeto: Revestimento de parede - Requisito: Atributo exigido."
+
+    - Indivíduo:
+        nome: Req_ACA_016
+        classe: BR.A.Acabamento
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Acab"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F3 - Código: A-06 - Objeto: Revestimento de parede - Requisito: Atributo exigido."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCCOVERING"
+          ids.entidade.tipo: "[ CLADDING ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "PredefinedType"
+          req.atributo.valor: "Atributo exigido"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_ACA_016"
+          ids.nome: "Requisito de Acabamento"
+          req.instrução: "Em Fase: F3 - Código: A-06 - Objeto: Revestimento de parede - Requisito: Atributo exigido."
+
+    - Indivíduo:
+        nome: Req_ACA_017
+        classe: BR.A.Acabamento
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Acab"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F4 - Código: A-06 - Objeto: Revestimento de parede Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCCOVERING"
+          ids.entidade.tipo: "[ CLADDING ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "GlobalId"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_ACA_017"
+          ids.nome: "Requisito de Acabamento"
+          req.instrução: "Em Fase: F4 - Código: A-06 - Objeto: Revestimento de parede Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+
+    - Indivíduo:
+        nome: Req_ACA_018
+        classe: BR.A.Acabamento
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Acab"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F4 - Código: A-06 - Objeto: Revestimento de parede - Requisito: Atributo exigido."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCCOVERING"
+          ids.entidade.tipo: "[ CLADDING ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "Name"
+          req.atributo.valor: "Atributo exigido"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_ACA_018"
+          ids.nome: "Requisito de Acabamento"
+          req.instrução: "Em Fase: F4 - Código: A-06 - Objeto: Revestimento de parede - Requisito: Atributo exigido."
+
+    - Indivíduo:
+        nome: Req_ACA_019
+        classe: BR.A.Acabamento
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Acab"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F4 - Código: A-06 - Objeto: Revestimento de parede - Requisito: Atributo exigido."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCCOVERING"
+          ids.entidade.tipo: "[ CLADDING ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "PredefinedType"
+          req.atributo.valor: "Atributo exigido"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_ACA_019"
+          ids.nome: "Requisito de Acabamento"
+          req.instrução: "Em Fase: F4 - Código: A-06 - Objeto: Revestimento de parede - Requisito: Atributo exigido."
+
+    - Indivíduo:
+        nome: Req_ACA_020
+        classe: BR.A.Acabamento
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Acab"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F5 - Código: A-06 - Objeto: Revestimento de parede Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCCOVERING"
+          ids.entidade.tipo: "[ CLADDING ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "GlobalId"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_ACA_020"
+          ids.nome: "Requisito de Acabamento"
+          req.instrução: "Em Fase: F5 - Código: A-06 - Objeto: Revestimento de parede Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+
+    - Indivíduo:
+        nome: Req_ACA_021
+        classe: BR.A.Acabamento
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Acab"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F5 - Código: A-06 - Objeto: Revestimento de parede - Requisito: Atributo exigido."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCCOVERING"
+          ids.entidade.tipo: "[ CLADDING ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "Name"
+          req.atributo.valor: "Atributo exigido"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_ACA_021"
+          ids.nome: "Requisito de Acabamento"
+          req.instrução: "Em Fase: F5 - Código: A-06 - Objeto: Revestimento de parede - Requisito: Atributo exigido."
+
+    - Indivíduo:
+        nome: Req_ACA_022
+        classe: BR.A.Acabamento
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Acab"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F5 - Código: A-06 - Objeto: Revestimento de parede - Requisito: Atributo exigido."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCCOVERING"
+          ids.entidade.tipo: "[ CLADDING ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "PredefinedType"
+          req.atributo.valor: "Atributo exigido"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_ACA_022"
+          ids.nome: "Requisito de Acabamento"
+          req.instrução: "Em Fase: F5 - Código: A-06 - Objeto: Revestimento de parede - Requisito: Atributo exigido."
+
+    - Indivíduo:
+        nome: Req_ACA_023
+        classe: BR.A.Acabamento
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Acab"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F6 - Código: A-06 - Objeto: Revestimento de parede Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCCOVERING"
+          ids.entidade.tipo: "[ CLADDING ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "GlobalId"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_ACA_023"
+          ids.nome: "Requisito de Acabamento"
+          req.instrução: "Em Fase: F6 - Código: A-06 - Objeto: Revestimento de parede Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+
+    - Indivíduo:
+        nome: Req_ACA_024
+        classe: BR.A.Acabamento
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Acab"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F6 - Código: A-06 - Objeto: Revestimento de parede - Requisito: Atributo exigido."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCCOVERING"
+          ids.entidade.tipo: "[ CLADDING ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "Name"
+          req.atributo.valor: "Atributo exigido"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_ACA_024"
+          ids.nome: "Requisito de Acabamento"
+          req.instrução: "Em Fase: F6 - Código: A-06 - Objeto: Revestimento de parede - Requisito: Atributo exigido."
+
+    - Indivíduo:
+        nome: Req_ACA_025
+        classe: BR.A.Acabamento
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Acab"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F6 - Código: A-06 - Objeto: Revestimento de parede - Requisito: Atributo exigido."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCCOVERING"
+          ids.entidade.tipo: "[ CLADDING ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "PredefinedType"
+          req.atributo.valor: "Atributo exigido"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_ACA_025"
+          ids.nome: "Requisito de Acabamento"
+          req.instrução: "Em Fase: F6 - Código: A-06 - Objeto: Revestimento de parede - Requisito: Atributo exigido."
+
+    - Indivíduo:
+        nome: Req_ACA_026
+        classe: BR.A.Acabamento
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Acab"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F7 - Código: A-06 - Objeto: Revestimento de parede Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCCOVERING"
+          ids.entidade.tipo: "[ CLADDING ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "GlobalId"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_ACA_026"
+          ids.nome: "Requisito de Acabamento"
+          req.instrução: "Em Fase: F7 - Código: A-06 - Objeto: Revestimento de parede Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+
+    - Indivíduo:
+        nome: Req_ACA_027
+        classe: BR.A.Acabamento
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Acab"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F7 - Código: A-06 - Objeto: Revestimento de parede - Requisito: Atributo exigido."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCCOVERING"
+          ids.entidade.tipo: "[ CLADDING ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "Name"
+          req.atributo.valor: "Atributo exigido"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_ACA_027"
+          ids.nome: "Requisito de Acabamento"
+          req.instrução: "Em Fase: F7 - Código: A-06 - Objeto: Revestimento de parede - Requisito: Atributo exigido."
+
+    - Indivíduo:
+        nome: Req_ACA_028
+        classe: BR.A.Acabamento
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Acab"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F7 - Código: A-06 - Objeto: Revestimento de parede - Requisito: Atributo exigido."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCCOVERING"
+          ids.entidade.tipo: "[ CLADDING ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "PredefinedType"
+          req.atributo.valor: "Atributo exigido"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_ACA_028"
+          ids.nome: "Requisito de Acabamento"
+          req.instrução: "Em Fase: F7 - Código: A-06 - Objeto: Revestimento de parede - Requisito: Atributo exigido."
+
+    - Indivíduo:
+        nome: Req_ACA_029
+        classe: BR.A.Acabamento
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Acab"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F0 - Código: A-06 - Objeto: Revestimento de parede - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCCOVERING"
+          ids.entidade.tipo: "[ CLADDING ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          req.classificação.sistema: "ABNT 3E"
+          req.classificação.código: "Regex"
+          ids.id: "BIM_BR - Req_ACA_029"
+          ids.nome: "Requisito de Acabamento"
+          req.instrução: "Em Fase: F0 - Código: A-06 - Objeto: Revestimento de parede - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+
+    - Indivíduo:
+        nome: Req_ACA_030
+        classe: BR.A.Acabamento
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Acab"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F3 - Código: A-06 - Objeto: Revestimento de parede - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCCOVERING"
+          ids.entidade.tipo: "[ CLADDING ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          req.classificação.sistema: "ABNT 3E"
+          req.classificação.código: "Regex"
+          ids.id: "BIM_BR - Req_ACA_030"
+          ids.nome: "Requisito de Acabamento"
+          req.instrução: "Em Fase: F3 - Código: A-06 - Objeto: Revestimento de parede - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+
+    - Indivíduo:
+        nome: Req_ACA_031
+        classe: BR.A.Acabamento
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Acab"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F4 - Código: A-06 - Objeto: Revestimento de parede - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCCOVERING"
+          ids.entidade.tipo: "[ CLADDING ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          req.classificação.sistema: "ABNT 3E"
+          req.classificação.código: "Regex"
+          ids.id: "BIM_BR - Req_ACA_031"
+          ids.nome: "Requisito de Acabamento"
+          req.instrução: "Em Fase: F4 - Código: A-06 - Objeto: Revestimento de parede - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+
+    - Indivíduo:
+        nome: Req_ACA_032
+        classe: BR.A.Acabamento
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Acab"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F5 - Código: A-06 - Objeto: Revestimento de parede - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCCOVERING"
+          ids.entidade.tipo: "[ CLADDING ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          req.classificação.sistema: "ABNT 3E"
+          req.classificação.código: "Regex"
+          ids.id: "BIM_BR - Req_ACA_032"
+          ids.nome: "Requisito de Acabamento"
+          req.instrução: "Em Fase: F5 - Código: A-06 - Objeto: Revestimento de parede - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+
+    - Indivíduo:
+        nome: Req_ACA_033
+        classe: BR.A.Acabamento
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Acab"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F6 - Código: A-06 - Objeto: Revestimento de parede - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCCOVERING"
+          ids.entidade.tipo: "[ CLADDING ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          req.classificação.sistema: "ABNT 3E"
+          req.classificação.código: "Regex"
+          ids.id: "BIM_BR - Req_ACA_033"
+          ids.nome: "Requisito de Acabamento"
+          req.instrução: "Em Fase: F6 - Código: A-06 - Objeto: Revestimento de parede - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+
+    - Indivíduo:
+        nome: Req_ACA_034
+        classe: BR.A.Acabamento
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Acab"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F7 - Código: A-06 - Objeto: Revestimento de parede - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCCOVERING"
+          ids.entidade.tipo: "[ CLADDING ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          req.classificação.sistema: "ABNT 3E"
+          req.classificação.código: "Regex"
+          ids.id: "BIM_BR - Req_ACA_034"
+          ids.nome: "Requisito de Acabamento"
+          req.instrução: "Em Fase: F7 - Código: A-06 - Objeto: Revestimento de parede - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+
+    - Indivíduo:
+        nome: Req_ACA_035
+        classe: BR.A.Acabamento
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Acab"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F0 - Código: A-06 - Objeto: Revestimento de parede - Requisito: Parte de Andar."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCCOVERING"
+          ids.entidade.tipo: "[ CLADDING ]"
+          req.parte.de: "IFCRELCONTAINEDINSPATIALSTRUCTURE"
+          req.relativo.de: "IFCBUILDINGSTOREY"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_ACA_035"
+          ids.nome: "Requisito de Acabamento"
+          req.instrução: "Em Fase: F0 - Código: A-06 - Objeto: Revestimento de parede - Requisito: Parte de Andar."
+
+    - Indivíduo:
+        nome: Req_ACA_036
+        classe: BR.A.Acabamento
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Acab"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F2 - Código: A-06 - Objeto: Revestimento de parede - Requisito: Parte de Andar."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCCOVERING"
+          ids.entidade.tipo: "[ CLADDING ]"
+          req.parte.de: "IFCRELCONTAINEDINSPATIALSTRUCTURE"
+          req.relativo.de: "IFCBUILDINGSTOREY"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_ACA_036"
+          ids.nome: "Requisito de Acabamento"
+          req.instrução: "Em Fase: F2 - Código: A-06 - Objeto: Revestimento de parede - Requisito: Parte de Andar."
+
+    - Indivíduo:
+        nome: Req_ACA_037
+        classe: BR.A.Acabamento
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Acab"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F3 - Código: A-06 - Objeto: Revestimento de parede - Requisito: Parte de Andar."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCCOVERING"
+          ids.entidade.tipo: "[ CLADDING ]"
+          req.parte.de: "IFCRELCONTAINEDINSPATIALSTRUCTURE"
+          req.relativo.de: "IFCBUILDINGSTOREY"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_ACA_037"
+          ids.nome: "Requisito de Acabamento"
+          req.instrução: "Em Fase: F3 - Código: A-06 - Objeto: Revestimento de parede - Requisito: Parte de Andar."
+
+    - Indivíduo:
+        nome: Req_ACA_038
+        classe: BR.A.Acabamento
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Acab"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F4 - Código: A-06 - Objeto: Revestimento de parede - Requisito: Parte de Andar."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCCOVERING"
+          ids.entidade.tipo: "[ CLADDING ]"
+          req.parte.de: "IFCRELCONTAINEDINSPATIALSTRUCTURE"
+          req.relativo.de: "IFCBUILDINGSTOREY"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_ACA_038"
+          ids.nome: "Requisito de Acabamento"
+          req.instrução: "Em Fase: F4 - Código: A-06 - Objeto: Revestimento de parede - Requisito: Parte de Andar."
+
+    - Indivíduo:
+        nome: Req_ACA_039
+        classe: BR.A.Acabamento
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Acab"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F5 - Código: A-06 - Objeto: Revestimento de parede - Requisito: Parte de Andar."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCCOVERING"
+          ids.entidade.tipo: "[ CLADDING ]"
+          req.parte.de: "IFCRELCONTAINEDINSPATIALSTRUCTURE"
+          req.relativo.de: "IFCBUILDINGSTOREY"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_ACA_039"
+          ids.nome: "Requisito de Acabamento"
+          req.instrução: "Em Fase: F5 - Código: A-06 - Objeto: Revestimento de parede - Requisito: Parte de Andar."
+
+    - Indivíduo:
+        nome: Req_ACA_040
+        classe: BR.A.Acabamento
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Acab"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F6 - Código: A-06 - Objeto: Revestimento de parede - Requisito: Parte de Andar."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCCOVERING"
+          ids.entidade.tipo: "[ CLADDING ]"
+          req.parte.de: "IFCRELCONTAINEDINSPATIALSTRUCTURE"
+          req.relativo.de: "IFCBUILDINGSTOREY"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_ACA_040"
+          ids.nome: "Requisito de Acabamento"
+          req.instrução: "Em Fase: F6 - Código: A-06 - Objeto: Revestimento de parede - Requisito: Parte de Andar."
+
+    - Indivíduo:
+        nome: Req_ACA_041
+        classe: BR.A.Acabamento
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Acab"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F7 - Código: A-06 - Objeto: Revestimento de parede - Requisito: Parte de Andar."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCCOVERING"
+          ids.entidade.tipo: "[ CLADDING ]"
+          req.parte.de: "IFCRELCONTAINEDINSPATIALSTRUCTURE"
+          req.relativo.de: "IFCBUILDINGSTOREY"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_ACA_041"
+          ids.nome: "Requisito de Acabamento"
+          req.instrução: "Em Fase: F7 - Código: A-06 - Objeto: Revestimento de parede - Requisito: Parte de Andar."
+
+    - Indivíduo:
+        nome: Req_ACA_042
+        classe: BR.A.Acabamento
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Acab"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F0 - Código: A-06 - Objeto: Revestimento de parede - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCCOVERING"
+          ids.entidade.tipo: "[ CLADDING ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "G·3D·A"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_ACA_042"
+          ids.nome: "Requisito de Acabamento"
+          req.instrução: "Em Fase: F0 - Código: A-06 - Objeto: Revestimento de parede - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+
+    - Indivíduo:
+        nome: Req_ACA_043
+        classe: BR.A.Acabamento
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Acab"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F3 - Código: A-06 - Objeto: Revestimento de parede - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCCOVERING"
+          ids.entidade.tipo: "[ CLADDING ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "G·3D·A"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_ACA_043"
+          ids.nome: "Requisito de Acabamento"
+          req.instrução: "Em Fase: F3 - Código: A-06 - Objeto: Revestimento de parede - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+
+    - Indivíduo:
+        nome: Req_ACA_044
+        classe: BR.A.Acabamento
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Acab"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F4 - Código: A-06 - Objeto: Revestimento de parede - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCCOVERING"
+          ids.entidade.tipo: "[ CLADDING ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "E·3D·A"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_ACA_044"
+          ids.nome: "Requisito de Acabamento"
+          req.instrução: "Em Fase: F4 - Código: A-06 - Objeto: Revestimento de parede - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+
+    - Indivíduo:
+        nome: Req_ACA_045
+        classe: BR.A.Acabamento
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Acab"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F5 - Código: A-06 - Objeto: Revestimento de parede - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCCOVERING"
+          ids.entidade.tipo: "[ CLADDING ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "E·3D·A"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_ACA_045"
+          ids.nome: "Requisito de Acabamento"
+          req.instrução: "Em Fase: F5 - Código: A-06 - Objeto: Revestimento de parede - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+
+    - Indivíduo:
+        nome: Req_ACA_046
+        classe: BR.A.Acabamento
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Acab"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F6 - Código: A-06 - Objeto: Revestimento de parede - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCCOVERING"
+          ids.entidade.tipo: "[ CLADDING ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "E·3D·A"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_ACA_046"
+          ids.nome: "Requisito de Acabamento"
+          req.instrução: "Em Fase: F6 - Código: A-06 - Objeto: Revestimento de parede - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+
+    - Indivíduo:
+        nome: Req_ACA_047
+        classe: BR.A.Acabamento
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Acab"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F7 - Código: A-06 - Objeto: Revestimento de parede - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCCOVERING"
+          ids.entidade.tipo: "[ CLADDING ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "E·3D·A"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_ACA_047"
+          ids.nome: "Requisito de Acabamento"
+          req.instrução: "Em Fase: F7 - Código: A-06 - Objeto: Revestimento de parede - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+
+    - Indivíduo:
+        nome: Req_ACA_048
+        classe: BR.A.Acabamento
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Acab"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F3 - Código: A-06 - Objeto: Revestimento de parede - Requisito: Propriedade Pset_CoveringCommon.Finish (IFCTEXT)."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCCOVERING"
+          ids.entidade.tipo: "[ CLADDING ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_ACA_048"
+          ids.nome: "Requisito de Acabamento"
+          req.instrução: "Em Fase: F3 - Código: A-06 - Objeto: Revestimento de parede - Requisito: Propriedade Pset_CoveringCommon.Finish (IFCTEXT)."
+          req.pset: "Pset_CoveringCommon"
+          req.propriedade.nome: "Finish"
+          req.propriedade.tipo: "IFCTEXT"
+          req.propriedade.valor: "Valor de acabamento"
+
+    - Indivíduo:
+        nome: Req_ACA_049
+        classe: BR.A.Acabamento
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Acab"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F4 - Código: A-06 - Objeto: Revestimento de parede - Requisito: Propriedade Pset_CoveringCommon.Finish (IFCTEXT)."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCCOVERING"
+          ids.entidade.tipo: "[ CLADDING ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_ACA_049"
+          ids.nome: "Requisito de Acabamento"
+          req.instrução: "Em Fase: F4 - Código: A-06 - Objeto: Revestimento de parede - Requisito: Propriedade Pset_CoveringCommon.Finish (IFCTEXT)."
+          req.pset: "Pset_CoveringCommon"
+          req.propriedade.nome: "Finish"
+          req.propriedade.tipo: "IFCTEXT"
+          req.propriedade.valor: "Valor de acabamento"
+
+    - Indivíduo:
+        nome: Req_ACA_050
+        classe: BR.A.Acabamento
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Acab"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F5 - Código: A-06 - Objeto: Revestimento de parede - Requisito: Propriedade Pset_CoveringCommon.Finish (IFCTEXT)."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCCOVERING"
+          ids.entidade.tipo: "[ CLADDING ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_ACA_050"
+          ids.nome: "Requisito de Acabamento"
+          req.instrução: "Em Fase: F5 - Código: A-06 - Objeto: Revestimento de parede - Requisito: Propriedade Pset_CoveringCommon.Finish (IFCTEXT)."
+          req.pset: "Pset_CoveringCommon"
+          req.propriedade.nome: "Finish"
+          req.propriedade.tipo: "IFCTEXT"
+          req.propriedade.valor: "Valor de acabamento"
+
+    - Indivíduo:
+        nome: Req_ACA_051
+        classe: BR.A.Acabamento
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Acab"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F6 - Código: A-06 - Objeto: Revestimento de parede - Requisito: Propriedade Pset_CoveringCommon.Finish (IFCTEXT)."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCCOVERING"
+          ids.entidade.tipo: "[ CLADDING ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_ACA_051"
+          ids.nome: "Requisito de Acabamento"
+          req.instrução: "Em Fase: F6 - Código: A-06 - Objeto: Revestimento de parede - Requisito: Propriedade Pset_CoveringCommon.Finish (IFCTEXT)."
+          req.pset: "Pset_CoveringCommon"
+          req.propriedade.nome: "Finish"
+          req.propriedade.tipo: "IFCTEXT"
+          req.propriedade.valor: "Valor de acabamento"
+
+    - Indivíduo:
+        nome: Req_ACA_052
+        classe: BR.A.Acabamento
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Acab"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F3 - Código: A-06 - Objeto: Revestimento de parede - Requisito: NetArea."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCCOVERING"
+          ids.entidade.tipo: "[ CLADDING ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_ACA_052"
+          ids.nome: "Requisito de Acabamento"
+          req.instrução: "Em Fase: F3 - Código: A-06 - Objeto: Revestimento de parede - Requisito: NetArea."
+          req.pset: "Qto_CoveringBaseQuantities"
+          req.propriedade.nome: "NetArea"
+          req.propriedade.tipo: "IFCAREAMEASURE"
+          req.propriedade.valor: "maior a 0"
+
+    - Indivíduo:
+        nome: Req_ACA_053
+        classe: BR.A.Acabamento
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Acab"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F4 - Código: A-06 - Objeto: Revestimento de parede - Requisito: NetArea."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCCOVERING"
+          ids.entidade.tipo: "[ CLADDING ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_ACA_053"
+          ids.nome: "Requisito de Acabamento"
+          req.instrução: "Em Fase: F4 - Código: A-06 - Objeto: Revestimento de parede - Requisito: NetArea."
+          req.pset: "Qto_CoveringBaseQuantities"
+          req.propriedade.nome: "NetArea"
+          req.propriedade.tipo: "IFCAREAMEASURE"
+          req.propriedade.valor: "maior a 0"
+
+    - Indivíduo:
+        nome: Req_ACA_054
+        classe: BR.A.Acabamento
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Acab"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F5 - Código: A-06 - Objeto: Revestimento de parede - Requisito: NetArea."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCCOVERING"
+          ids.entidade.tipo: "[ CLADDING ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_ACA_054"
+          ids.nome: "Requisito de Acabamento"
+          req.instrução: "Em Fase: F5 - Código: A-06 - Objeto: Revestimento de parede - Requisito: NetArea."
+          req.pset: "Qto_CoveringBaseQuantities"
+          req.propriedade.nome: "NetArea"
+          req.propriedade.tipo: "IFCAREAMEASURE"
+          req.propriedade.valor: "maior a 0"
+
+    - Indivíduo:
+        nome: Req_ACA_055
+        classe: BR.A.Acabamento
+        Fatos:
+          é.pertencente.a: "BR_Req_de_Acab"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F6 - Código: A-06 - Objeto: Revestimento de parede - Requisito: NetArea."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCCOVERING"
+          ids.entidade.tipo: "[ CLADDING ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_ACA_055"
+          ids.nome: "Requisito de Acabamento"
+          req.instrução: "Em Fase: F6 - Código: A-06 - Objeto: Revestimento de parede - Requisito: NetArea."
+          req.pset: "Qto_CoveringBaseQuantities"
+          req.propriedade.nome: "NetArea"
+          req.propriedade.tipo: "IFCAREAMEASURE"
+          req.propriedade.valor: "maior a 0"
 
     - Indivíduo:
         nome: BR_Req_de_AcabPiso
@@ -7748,12 +15017,1197 @@ Ontologia:
         Fatos:
           é.pertencente.a: "BR_Req_Nacional"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Conteiner de especificação de Acabamentos de Pisos do projeto. Em Fase de desenvolvimento."
+          ids.descrição: "Conteiner de especificação de Acabamentos de Pisos do projeto. Em Fase de revisão."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCCOVERING"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - BR_Req_de_AcabPiso"
-          ids.nome: "Requisitos de Acabamento de pisos"
-          req.instrução: "Conteiner de especificação de Acabamentos de Pisos do projeto. Em Fase de desenvolvimento."
+          ids.nome: "Requisitos de Acabamentos de pisos"
+          req.instrução: "Conteiner de especificação de Acabamentos de Pisos do projeto. Em Fase de revisão."
+
+    - Indivíduo:
+        nome: Req_ACP_001
+        classe: BR.A.Acabamento.de.Piso
+        Fatos:
+          é.pertencente.a: "BR_Req_de_AcabPiso"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F3 - Código: A-04 - Objeto: Revestimento de piso IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCCOVERING"
+          ids.entidade.tipo: "[ FLOORING ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_ACP_001"
+          ids.nome: "Requisito de Acabamento de piso"
+          req.instrução: "Em Fase: F3 - Código: A-04 - Objeto: Revestimento de piso IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
+          req.pset: "CPset_ArquiteturaCustomizados"
+          req.propriedade.nome: "CodigoEAP"
+          req.propriedade.tipo: "IFCLABEL"
+          req.propriedade.valor: "[ RQ-6.15 | EAP | U-06 | U-08 | U-09 | U-10 ]"
+
+    - Indivíduo:
+        nome: Req_ACP_002
+        classe: BR.A.Acabamento.de.Piso
+        Fatos:
+          é.pertencente.a: "BR_Req_de_AcabPiso"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F4 - Código: A-04 - Objeto: Revestimento de piso IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCCOVERING"
+          ids.entidade.tipo: "[ FLOORING ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_ACP_002"
+          ids.nome: "Requisito de Acabamento de piso"
+          req.instrução: "Em Fase: F4 - Código: A-04 - Objeto: Revestimento de piso IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
+          req.pset: "CPset_ArquiteturaCustomizados"
+          req.propriedade.nome: "CodigoEAP"
+          req.propriedade.tipo: "IFCLABEL"
+          req.propriedade.valor: "[ RQ-6.15 | EAP | U-06 | U-08 | U-09 | U-10 ]"
+
+    - Indivíduo:
+        nome: Req_ACP_003
+        classe: BR.A.Acabamento.de.Piso
+        Fatos:
+          é.pertencente.a: "BR_Req_de_AcabPiso"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F5 - Código: A-04 - Objeto: Revestimento de piso IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCCOVERING"
+          ids.entidade.tipo: "[ FLOORING ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_ACP_003"
+          ids.nome: "Requisito de Acabamento de piso"
+          req.instrução: "Em Fase: F5 - Código: A-04 - Objeto: Revestimento de piso IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
+          req.pset: "CPset_ArquiteturaCustomizados"
+          req.propriedade.nome: "CodigoEAP"
+          req.propriedade.tipo: "IFCLABEL"
+          req.propriedade.valor: "[ RQ-6.15 | EAP | U-06 | U-08 | U-09 | U-10 ]"
+
+    - Indivíduo:
+        nome: Req_ACP_004
+        classe: BR.A.Acabamento.de.Piso
+        Fatos:
+          é.pertencente.a: "BR_Req_de_AcabPiso"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F5 - Código: A-04 - Objeto: Revestimento de piso IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCCOVERING"
+          ids.entidade.tipo: "[ FLOORING ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_ACP_004"
+          ids.nome: "Requisito de Acabamento de piso"
+          req.instrução: "Em Fase: F5 - Código: A-04 - Objeto: Revestimento de piso IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
+          req.pset: "CPset_ArquiteturaCustomizados"
+          req.propriedade.nome: "StatusExecucao"
+          req.propriedade.tipo: "IFCLABEL"
+          req.propriedade.valor: "[ RQ-10.14 | CEX | U-10 ]"
+
+    - Indivíduo:
+        nome: Req_ACP_005
+        classe: BR.A.Acabamento.de.Piso
+        Fatos:
+          é.pertencente.a: "BR_Req_de_AcabPiso"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F5 - Código: A-04 - Objeto: Revestimento de piso IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCCOVERING"
+          ids.entidade.tipo: "[ FLOORING ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_ACP_005"
+          ids.nome: "Requisito de Acabamento de piso"
+          req.instrução: "Em Fase: F5 - Código: A-04 - Objeto: Revestimento de piso IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
+          req.pset: "CPset_ArquiteturaCustomizados"
+          req.propriedade.nome: "DataConclusao"
+          req.propriedade.tipo: "IFCLABEL"
+          req.propriedade.valor: "[ RQ-10.14 | CEX | U-10 ]"
+
+    - Indivíduo:
+        nome: Req_ACP_006
+        classe: BR.A.Acabamento.de.Piso
+        Fatos:
+          é.pertencente.a: "BR_Req_de_AcabPiso"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F6 - Código: A-04 - Objeto: Revestimento de piso IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCCOVERING"
+          ids.entidade.tipo: "[ FLOORING ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_ACP_006"
+          ids.nome: "Requisito de Acabamento de piso"
+          req.instrução: "Em Fase: F6 - Código: A-04 - Objeto: Revestimento de piso IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
+          req.pset: "CPset_ArquiteturaCustomizados"
+          req.propriedade.nome: "CodigoEAP"
+          req.propriedade.tipo: "IFCLABEL"
+          req.propriedade.valor: "[ RQ-6.15 | EAP | U-06 | U-08 | U-09 | U-10 ]"
+
+    - Indivíduo:
+        nome: Req_ACP_007
+        classe: BR.A.Acabamento.de.Piso
+        Fatos:
+          é.pertencente.a: "BR_Req_de_AcabPiso"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F6 - Código: A-04 - Objeto: Revestimento de piso IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCCOVERING"
+          ids.entidade.tipo: "[ FLOORING ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_ACP_007"
+          ids.nome: "Requisito de Acabamento de piso"
+          req.instrução: "Em Fase: F6 - Código: A-04 - Objeto: Revestimento de piso IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
+          req.pset: "CPset_ArquiteturaCustomizados"
+          req.propriedade.nome: "StatusExecucao"
+          req.propriedade.tipo: "IFCLABEL"
+          req.propriedade.valor: "[ RQ-10.14 | CEX | U-10 ]"
+
+    - Indivíduo:
+        nome: Req_ACP_008
+        classe: BR.A.Acabamento.de.Piso
+        Fatos:
+          é.pertencente.a: "BR_Req_de_AcabPiso"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F6 - Código: A-04 - Objeto: Revestimento de piso IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCCOVERING"
+          ids.entidade.tipo: "[ FLOORING ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_ACP_008"
+          ids.nome: "Requisito de Acabamento de piso"
+          req.instrução: "Em Fase: F6 - Código: A-04 - Objeto: Revestimento de piso IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
+          req.pset: "CPset_ArquiteturaCustomizados"
+          req.propriedade.nome: "DataConclusao"
+          req.propriedade.tipo: "IFCLABEL"
+          req.propriedade.valor: "[ RQ-10.14 | CEX | U-10 ]"
+
+    - Indivíduo:
+        nome: Req_ACP_009
+        classe: BR.A.Acabamento.de.Piso
+        Fatos:
+          é.pertencente.a: "BR_Req_de_AcabPiso"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F0 - Código: A-04 - Objeto: Revestimento de piso Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCCOVERING"
+          ids.entidade.tipo: "[ FLOORING ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "GlobalId"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_ACP_009"
+          ids.nome: "Requisito de Acabamento de piso"
+          req.instrução: "Em Fase: F0 - Código: A-04 - Objeto: Revestimento de piso Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+
+    - Indivíduo:
+        nome: Req_ACP_010
+        classe: BR.A.Acabamento.de.Piso
+        Fatos:
+          é.pertencente.a: "BR_Req_de_AcabPiso"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F0 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Atributo exigido."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCCOVERING"
+          ids.entidade.tipo: "[ FLOORING ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "Name"
+          req.atributo.valor: "Atributo exigido"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_ACP_010"
+          ids.nome: "Requisito de Acabamento de piso"
+          req.instrução: "Em Fase: F0 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Atributo exigido."
+
+    - Indivíduo:
+        nome: Req_ACP_011
+        classe: BR.A.Acabamento.de.Piso
+        Fatos:
+          é.pertencente.a: "BR_Req_de_AcabPiso"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F0 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Atributo exigido."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCCOVERING"
+          ids.entidade.tipo: "[ FLOORING ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "PredefinedType"
+          req.atributo.valor: "Atributo exigido"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_ACP_011"
+          ids.nome: "Requisito de Acabamento de piso"
+          req.instrução: "Em Fase: F0 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Atributo exigido."
+
+    - Indivíduo:
+        nome: Req_ACP_012
+        classe: BR.A.Acabamento.de.Piso
+        Fatos:
+          é.pertencente.a: "BR_Req_de_AcabPiso"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F2 - Código: A-04 - Objeto: Revestimento de piso Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCCOVERING"
+          ids.entidade.tipo: "[ FLOORING ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "GlobalId"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_ACP_012"
+          ids.nome: "Requisito de Acabamento de piso"
+          req.instrução: "Em Fase: F2 - Código: A-04 - Objeto: Revestimento de piso Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+
+    - Indivíduo:
+        nome: Req_ACP_013
+        classe: BR.A.Acabamento.de.Piso
+        Fatos:
+          é.pertencente.a: "BR_Req_de_AcabPiso"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F2 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Atributo exigido."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCCOVERING"
+          ids.entidade.tipo: "[ FLOORING ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "Name"
+          req.atributo.valor: "Atributo exigido"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_ACP_013"
+          ids.nome: "Requisito de Acabamento de piso"
+          req.instrução: "Em Fase: F2 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Atributo exigido."
+
+    - Indivíduo:
+        nome: Req_ACP_014
+        classe: BR.A.Acabamento.de.Piso
+        Fatos:
+          é.pertencente.a: "BR_Req_de_AcabPiso"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F3 - Código: A-04 - Objeto: Revestimento de piso Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCCOVERING"
+          ids.entidade.tipo: "[ FLOORING ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "GlobalId"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_ACP_014"
+          ids.nome: "Requisito de Acabamento de piso"
+          req.instrução: "Em Fase: F3 - Código: A-04 - Objeto: Revestimento de piso Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+
+    - Indivíduo:
+        nome: Req_ACP_015
+        classe: BR.A.Acabamento.de.Piso
+        Fatos:
+          é.pertencente.a: "BR_Req_de_AcabPiso"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F3 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Atributo exigido."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCCOVERING"
+          ids.entidade.tipo: "[ FLOORING ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "Name"
+          req.atributo.valor: "Atributo exigido"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_ACP_015"
+          ids.nome: "Requisito de Acabamento de piso"
+          req.instrução: "Em Fase: F3 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Atributo exigido."
+
+    - Indivíduo:
+        nome: Req_ACP_016
+        classe: BR.A.Acabamento.de.Piso
+        Fatos:
+          é.pertencente.a: "BR_Req_de_AcabPiso"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F3 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Atributo exigido."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCCOVERING"
+          ids.entidade.tipo: "[ FLOORING ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "PredefinedType"
+          req.atributo.valor: "Atributo exigido"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_ACP_016"
+          ids.nome: "Requisito de Acabamento de piso"
+          req.instrução: "Em Fase: F3 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Atributo exigido."
+
+    - Indivíduo:
+        nome: Req_ACP_017
+        classe: BR.A.Acabamento.de.Piso
+        Fatos:
+          é.pertencente.a: "BR_Req_de_AcabPiso"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F4 - Código: A-04 - Objeto: Revestimento de piso Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCCOVERING"
+          ids.entidade.tipo: "[ FLOORING ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "GlobalId"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_ACP_017"
+          ids.nome: "Requisito de Acabamento de piso"
+          req.instrução: "Em Fase: F4 - Código: A-04 - Objeto: Revestimento de piso Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+
+    - Indivíduo:
+        nome: Req_ACP_018
+        classe: BR.A.Acabamento.de.Piso
+        Fatos:
+          é.pertencente.a: "BR_Req_de_AcabPiso"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F4 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Atributo exigido."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCCOVERING"
+          ids.entidade.tipo: "[ FLOORING ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "Name"
+          req.atributo.valor: "Atributo exigido"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_ACP_018"
+          ids.nome: "Requisito de Acabamento de piso"
+          req.instrução: "Em Fase: F4 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Atributo exigido."
+
+    - Indivíduo:
+        nome: Req_ACP_019
+        classe: BR.A.Acabamento.de.Piso
+        Fatos:
+          é.pertencente.a: "BR_Req_de_AcabPiso"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F4 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Atributo exigido."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCCOVERING"
+          ids.entidade.tipo: "[ FLOORING ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "PredefinedType"
+          req.atributo.valor: "Atributo exigido"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_ACP_019"
+          ids.nome: "Requisito de Acabamento de piso"
+          req.instrução: "Em Fase: F4 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Atributo exigido."
+
+    - Indivíduo:
+        nome: Req_ACP_020
+        classe: BR.A.Acabamento.de.Piso
+        Fatos:
+          é.pertencente.a: "BR_Req_de_AcabPiso"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F5 - Código: A-04 - Objeto: Revestimento de piso Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCCOVERING"
+          ids.entidade.tipo: "[ FLOORING ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "GlobalId"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_ACP_020"
+          ids.nome: "Requisito de Acabamento de piso"
+          req.instrução: "Em Fase: F5 - Código: A-04 - Objeto: Revestimento de piso Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+
+    - Indivíduo:
+        nome: Req_ACP_021
+        classe: BR.A.Acabamento.de.Piso
+        Fatos:
+          é.pertencente.a: "BR_Req_de_AcabPiso"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F5 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Atributo exigido."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCCOVERING"
+          ids.entidade.tipo: "[ FLOORING ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "Name"
+          req.atributo.valor: "Atributo exigido"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_ACP_021"
+          ids.nome: "Requisito de Acabamento de piso"
+          req.instrução: "Em Fase: F5 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Atributo exigido."
+
+    - Indivíduo:
+        nome: Req_ACP_022
+        classe: BR.A.Acabamento.de.Piso
+        Fatos:
+          é.pertencente.a: "BR_Req_de_AcabPiso"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F5 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Atributo exigido."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCCOVERING"
+          ids.entidade.tipo: "[ FLOORING ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "PredefinedType"
+          req.atributo.valor: "Atributo exigido"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_ACP_022"
+          ids.nome: "Requisito de Acabamento de piso"
+          req.instrução: "Em Fase: F5 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Atributo exigido."
+
+    - Indivíduo:
+        nome: Req_ACP_023
+        classe: BR.A.Acabamento.de.Piso
+        Fatos:
+          é.pertencente.a: "BR_Req_de_AcabPiso"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F6 - Código: A-04 - Objeto: Revestimento de piso Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCCOVERING"
+          ids.entidade.tipo: "[ FLOORING ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "GlobalId"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_ACP_023"
+          ids.nome: "Requisito de Acabamento de piso"
+          req.instrução: "Em Fase: F6 - Código: A-04 - Objeto: Revestimento de piso Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+
+    - Indivíduo:
+        nome: Req_ACP_024
+        classe: BR.A.Acabamento.de.Piso
+        Fatos:
+          é.pertencente.a: "BR_Req_de_AcabPiso"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F6 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Atributo exigido."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCCOVERING"
+          ids.entidade.tipo: "[ FLOORING ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "Name"
+          req.atributo.valor: "Atributo exigido"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_ACP_024"
+          ids.nome: "Requisito de Acabamento de piso"
+          req.instrução: "Em Fase: F6 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Atributo exigido."
+
+    - Indivíduo:
+        nome: Req_ACP_025
+        classe: BR.A.Acabamento.de.Piso
+        Fatos:
+          é.pertencente.a: "BR_Req_de_AcabPiso"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F6 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Atributo exigido."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCCOVERING"
+          ids.entidade.tipo: "[ FLOORING ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "PredefinedType"
+          req.atributo.valor: "Atributo exigido"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_ACP_025"
+          ids.nome: "Requisito de Acabamento de piso"
+          req.instrução: "Em Fase: F6 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Atributo exigido."
+
+    - Indivíduo:
+        nome: Req_ACP_026
+        classe: BR.A.Acabamento.de.Piso
+        Fatos:
+          é.pertencente.a: "BR_Req_de_AcabPiso"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F7 - Código: A-04 - Objeto: Revestimento de piso Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCCOVERING"
+          ids.entidade.tipo: "[ FLOORING ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "GlobalId"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_ACP_026"
+          ids.nome: "Requisito de Acabamento de piso"
+          req.instrução: "Em Fase: F7 - Código: A-04 - Objeto: Revestimento de piso Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+
+    - Indivíduo:
+        nome: Req_ACP_027
+        classe: BR.A.Acabamento.de.Piso
+        Fatos:
+          é.pertencente.a: "BR_Req_de_AcabPiso"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F7 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Atributo exigido."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCCOVERING"
+          ids.entidade.tipo: "[ FLOORING ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "Name"
+          req.atributo.valor: "Atributo exigido"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_ACP_027"
+          ids.nome: "Requisito de Acabamento de piso"
+          req.instrução: "Em Fase: F7 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Atributo exigido."
+
+    - Indivíduo:
+        nome: Req_ACP_028
+        classe: BR.A.Acabamento.de.Piso
+        Fatos:
+          é.pertencente.a: "BR_Req_de_AcabPiso"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F7 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Atributo exigido."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCCOVERING"
+          ids.entidade.tipo: "[ FLOORING ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "PredefinedType"
+          req.atributo.valor: "Atributo exigido"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_ACP_028"
+          ids.nome: "Requisito de Acabamento de piso"
+          req.instrução: "Em Fase: F7 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Atributo exigido."
+
+    - Indivíduo:
+        nome: Req_ACP_029
+        classe: BR.A.Acabamento.de.Piso
+        Fatos:
+          é.pertencente.a: "BR_Req_de_AcabPiso"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F0 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCCOVERING"
+          ids.entidade.tipo: "[ FLOORING ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          req.classificação.sistema: "ABNT 3E"
+          req.classificação.código: "Regex"
+          ids.id: "BIM_BR - Req_ACP_029"
+          ids.nome: "Requisito de Acabamento de piso"
+          req.instrução: "Em Fase: F0 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+
+    - Indivíduo:
+        nome: Req_ACP_030
+        classe: BR.A.Acabamento.de.Piso
+        Fatos:
+          é.pertencente.a: "BR_Req_de_AcabPiso"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F3 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCCOVERING"
+          ids.entidade.tipo: "[ FLOORING ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          req.classificação.sistema: "ABNT 3E"
+          req.classificação.código: "Regex"
+          ids.id: "BIM_BR - Req_ACP_030"
+          ids.nome: "Requisito de Acabamento de piso"
+          req.instrução: "Em Fase: F3 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+
+    - Indivíduo:
+        nome: Req_ACP_031
+        classe: BR.A.Acabamento.de.Piso
+        Fatos:
+          é.pertencente.a: "BR_Req_de_AcabPiso"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F4 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCCOVERING"
+          ids.entidade.tipo: "[ FLOORING ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          req.classificação.sistema: "ABNT 3E"
+          req.classificação.código: "Regex"
+          ids.id: "BIM_BR - Req_ACP_031"
+          ids.nome: "Requisito de Acabamento de piso"
+          req.instrução: "Em Fase: F4 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+
+    - Indivíduo:
+        nome: Req_ACP_032
+        classe: BR.A.Acabamento.de.Piso
+        Fatos:
+          é.pertencente.a: "BR_Req_de_AcabPiso"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F5 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCCOVERING"
+          ids.entidade.tipo: "[ FLOORING ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          req.classificação.sistema: "ABNT 3E"
+          req.classificação.código: "Regex"
+          ids.id: "BIM_BR - Req_ACP_032"
+          ids.nome: "Requisito de Acabamento de piso"
+          req.instrução: "Em Fase: F5 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+
+    - Indivíduo:
+        nome: Req_ACP_033
+        classe: BR.A.Acabamento.de.Piso
+        Fatos:
+          é.pertencente.a: "BR_Req_de_AcabPiso"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F6 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCCOVERING"
+          ids.entidade.tipo: "[ FLOORING ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          req.classificação.sistema: "ABNT 3E"
+          req.classificação.código: "Regex"
+          ids.id: "BIM_BR - Req_ACP_033"
+          ids.nome: "Requisito de Acabamento de piso"
+          req.instrução: "Em Fase: F6 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+
+    - Indivíduo:
+        nome: Req_ACP_034
+        classe: BR.A.Acabamento.de.Piso
+        Fatos:
+          é.pertencente.a: "BR_Req_de_AcabPiso"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F7 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCCOVERING"
+          ids.entidade.tipo: "[ FLOORING ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          req.classificação.sistema: "ABNT 3E"
+          req.classificação.código: "Regex"
+          ids.id: "BIM_BR - Req_ACP_034"
+          ids.nome: "Requisito de Acabamento de piso"
+          req.instrução: "Em Fase: F7 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+
+    - Indivíduo:
+        nome: Req_ACP_035
+        classe: BR.A.Acabamento.de.Piso
+        Fatos:
+          é.pertencente.a: "BR_Req_de_AcabPiso"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F0 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Parte de Andar."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCCOVERING"
+          ids.entidade.tipo: "[ FLOORING ]"
+          req.parte.de: "IFCRELCONTAINEDINSPATIALSTRUCTURE"
+          req.relativo.de: "IFCBUILDINGSTOREY"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_ACP_035"
+          ids.nome: "Requisito de Acabamento de piso"
+          req.instrução: "Em Fase: F0 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Parte de Andar."
+
+    - Indivíduo:
+        nome: Req_ACP_036
+        classe: BR.A.Acabamento.de.Piso
+        Fatos:
+          é.pertencente.a: "BR_Req_de_AcabPiso"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F2 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Parte de Andar."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCCOVERING"
+          ids.entidade.tipo: "[ FLOORING ]"
+          req.parte.de: "IFCRELCONTAINEDINSPATIALSTRUCTURE"
+          req.relativo.de: "IFCBUILDINGSTOREY"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_ACP_036"
+          ids.nome: "Requisito de Acabamento de piso"
+          req.instrução: "Em Fase: F2 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Parte de Andar."
+
+    - Indivíduo:
+        nome: Req_ACP_037
+        classe: BR.A.Acabamento.de.Piso
+        Fatos:
+          é.pertencente.a: "BR_Req_de_AcabPiso"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F3 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Parte de Andar."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCCOVERING"
+          ids.entidade.tipo: "[ FLOORING ]"
+          req.parte.de: "IFCRELCONTAINEDINSPATIALSTRUCTURE"
+          req.relativo.de: "IFCBUILDINGSTOREY"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_ACP_037"
+          ids.nome: "Requisito de Acabamento de piso"
+          req.instrução: "Em Fase: F3 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Parte de Andar."
+
+    - Indivíduo:
+        nome: Req_ACP_038
+        classe: BR.A.Acabamento.de.Piso
+        Fatos:
+          é.pertencente.a: "BR_Req_de_AcabPiso"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F4 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Parte de Andar."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCCOVERING"
+          ids.entidade.tipo: "[ FLOORING ]"
+          req.parte.de: "IFCRELCONTAINEDINSPATIALSTRUCTURE"
+          req.relativo.de: "IFCBUILDINGSTOREY"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_ACP_038"
+          ids.nome: "Requisito de Acabamento de piso"
+          req.instrução: "Em Fase: F4 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Parte de Andar."
+
+    - Indivíduo:
+        nome: Req_ACP_039
+        classe: BR.A.Acabamento.de.Piso
+        Fatos:
+          é.pertencente.a: "BR_Req_de_AcabPiso"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F5 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Parte de Andar."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCCOVERING"
+          ids.entidade.tipo: "[ FLOORING ]"
+          req.parte.de: "IFCRELCONTAINEDINSPATIALSTRUCTURE"
+          req.relativo.de: "IFCBUILDINGSTOREY"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_ACP_039"
+          ids.nome: "Requisito de Acabamento de piso"
+          req.instrução: "Em Fase: F5 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Parte de Andar."
+
+    - Indivíduo:
+        nome: Req_ACP_040
+        classe: BR.A.Acabamento.de.Piso
+        Fatos:
+          é.pertencente.a: "BR_Req_de_AcabPiso"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F6 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Parte de Andar."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCCOVERING"
+          ids.entidade.tipo: "[ FLOORING ]"
+          req.parte.de: "IFCRELCONTAINEDINSPATIALSTRUCTURE"
+          req.relativo.de: "IFCBUILDINGSTOREY"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_ACP_040"
+          ids.nome: "Requisito de Acabamento de piso"
+          req.instrução: "Em Fase: F6 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Parte de Andar."
+
+    - Indivíduo:
+        nome: Req_ACP_041
+        classe: BR.A.Acabamento.de.Piso
+        Fatos:
+          é.pertencente.a: "BR_Req_de_AcabPiso"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F7 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Parte de Andar."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCCOVERING"
+          ids.entidade.tipo: "[ FLOORING ]"
+          req.parte.de: "IFCRELCONTAINEDINSPATIALSTRUCTURE"
+          req.relativo.de: "IFCBUILDINGSTOREY"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_ACP_041"
+          ids.nome: "Requisito de Acabamento de piso"
+          req.instrução: "Em Fase: F7 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Parte de Andar."
+
+    - Indivíduo:
+        nome: Req_ACP_042
+        classe: BR.A.Acabamento.de.Piso
+        Fatos:
+          é.pertencente.a: "BR_Req_de_AcabPiso"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F0 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCCOVERING"
+          ids.entidade.tipo: "[ FLOORING ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "G·3D·A"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_ACP_042"
+          ids.nome: "Requisito de Acabamento de piso"
+          req.instrução: "Em Fase: F0 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+
+    - Indivíduo:
+        nome: Req_ACP_043
+        classe: BR.A.Acabamento.de.Piso
+        Fatos:
+          é.pertencente.a: "BR_Req_de_AcabPiso"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F3 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCCOVERING"
+          ids.entidade.tipo: "[ FLOORING ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "G·3D·A"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_ACP_043"
+          ids.nome: "Requisito de Acabamento de piso"
+          req.instrução: "Em Fase: F3 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+
+    - Indivíduo:
+        nome: Req_ACP_044
+        classe: BR.A.Acabamento.de.Piso
+        Fatos:
+          é.pertencente.a: "BR_Req_de_AcabPiso"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F4 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCCOVERING"
+          ids.entidade.tipo: "[ FLOORING ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "E·3D·A"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_ACP_044"
+          ids.nome: "Requisito de Acabamento de piso"
+          req.instrução: "Em Fase: F4 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+
+    - Indivíduo:
+        nome: Req_ACP_045
+        classe: BR.A.Acabamento.de.Piso
+        Fatos:
+          é.pertencente.a: "BR_Req_de_AcabPiso"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F5 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCCOVERING"
+          ids.entidade.tipo: "[ FLOORING ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "E·3D·A"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_ACP_045"
+          ids.nome: "Requisito de Acabamento de piso"
+          req.instrução: "Em Fase: F5 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+
+    - Indivíduo:
+        nome: Req_ACP_046
+        classe: BR.A.Acabamento.de.Piso
+        Fatos:
+          é.pertencente.a: "BR_Req_de_AcabPiso"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F6 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCCOVERING"
+          ids.entidade.tipo: "[ FLOORING ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "E·3D·A"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_ACP_046"
+          ids.nome: "Requisito de Acabamento de piso"
+          req.instrução: "Em Fase: F6 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+
+    - Indivíduo:
+        nome: Req_ACP_047
+        classe: BR.A.Acabamento.de.Piso
+        Fatos:
+          é.pertencente.a: "BR_Req_de_AcabPiso"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F7 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCCOVERING"
+          ids.entidade.tipo: "[ FLOORING ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.atributo.nome: "E·3D·A"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_ACP_047"
+          ids.nome: "Requisito de Acabamento de piso"
+          req.instrução: "Em Fase: F7 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+
+    - Indivíduo:
+        nome: Req_ACP_048
+        classe: BR.A.Acabamento.de.Piso
+        Fatos:
+          é.pertencente.a: "BR_Req_de_AcabPiso"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F3 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Finish."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCCOVERING"
+          ids.entidade.tipo: "[ FLOORING ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_ACP_048"
+          ids.nome: "Requisito de Acabamento de piso"
+          req.instrução: "Em Fase: F3 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Finish."
+          req.pset: "Pset_CoveringCommon"
+          req.propriedade.nome: "Finish"
+          req.propriedade.tipo: "IFCTEXT"
+          req.propriedade.valor: "Valor de acabamento"
+
+    - Indivíduo:
+        nome: Req_ACP_049
+        classe: BR.A.Acabamento.de.Piso
+        Fatos:
+          é.pertencente.a: "BR_Req_de_AcabPiso"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F4 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Finish."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCCOVERING"
+          ids.entidade.tipo: "[ FLOORING ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_ACP_049"
+          ids.nome: "Requisito de Acabamento de piso"
+          req.instrução: "Em Fase: F4 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Finish."
+          req.pset: "Pset_CoveringCommon"
+          req.propriedade.nome: "Finish"
+          req.propriedade.tipo: "IFCTEXT"
+          req.propriedade.valor: "Valor de acabamento"
+
+    - Indivíduo:
+        nome: Req_ACP_050
+        classe: BR.A.Acabamento.de.Piso
+        Fatos:
+          é.pertencente.a: "BR_Req_de_AcabPiso"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F5 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Finish."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCCOVERING"
+          ids.entidade.tipo: "[ FLOORING ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_ACP_050"
+          ids.nome: "Requisito de Acabamento de piso"
+          req.instrução: "Em Fase: F5 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Finish."
+          req.pset: "Pset_CoveringCommon"
+          req.propriedade.nome: "Finish"
+          req.propriedade.tipo: "IFCTEXT"
+          req.propriedade.valor: "Valor de acabamento"
+
+    - Indivíduo:
+        nome: Req_ACP_051
+        classe: BR.A.Acabamento.de.Piso
+        Fatos:
+          é.pertencente.a: "BR_Req_de_AcabPiso"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F6 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Finish."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCCOVERING"
+          ids.entidade.tipo: "[ FLOORING ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_ACP_051"
+          ids.nome: "Requisito de Acabamento de piso"
+          req.instrução: "Em Fase: F6 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Finish."
+          req.pset: "Pset_CoveringCommon"
+          req.propriedade.nome: "Finish"
+          req.propriedade.tipo: "IFCTEXT"
+          req.propriedade.valor: "Valor de acabamento"
+
+    - Indivíduo:
+        nome: Req_ACP_052
+        classe: BR.A.Acabamento.de.Piso
+        Fatos:
+          é.pertencente.a: "BR_Req_de_AcabPiso"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F3 - Código: A-04 - Objeto: Revestimento de piso - Requisito: NetArea."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCCOVERING"
+          ids.entidade.tipo: "[ FLOORING ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_ACP_052"
+          ids.nome: "Requisito de Acabamento de piso"
+          req.instrução: "Em Fase: F3 - Código: A-04 - Objeto: Revestimento de piso - Requisito: NetArea."
+          req.pset: "Qto_CoveringBaseQuantities"
+          req.propriedade.nome: "NetArea"
+          req.propriedade.tipo: "IFCAREAMEASURE"
+          req.propriedade.valor: "maior a 0"
+
+    - Indivíduo:
+        nome: Req_ACP_053
+        classe: BR.A.Acabamento.de.Piso
+        Fatos:
+          é.pertencente.a: "BR_Req_de_AcabPiso"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F4 - Código: A-04 - Objeto: Revestimento de piso - Requisito: NetArea."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCCOVERING"
+          ids.entidade.tipo: "[ FLOORING ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_ACP_053"
+          ids.nome: "Requisito de Acabamento de piso"
+          req.instrução: "Em Fase: F4 - Código: A-04 - Objeto: Revestimento de piso - Requisito: NetArea."
+          req.pset: "Qto_CoveringBaseQuantities"
+          req.propriedade.nome: "NetArea"
+          req.propriedade.tipo: "IFCAREAMEASURE"
+          req.propriedade.valor: "maior a 0"
+
+    - Indivíduo:
+        nome: Req_ACP_054
+        classe: BR.A.Acabamento.de.Piso
+        Fatos:
+          é.pertencente.a: "BR_Req_de_AcabPiso"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F4 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Width."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCCOVERING"
+          ids.entidade.tipo: "[ FLOORING ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_ACP_054"
+          ids.nome: "Requisito de Acabamento de piso"
+          req.instrução: "Em Fase: F4 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Width."
+          req.pset: "Qto_CoveringBaseQuantities"
+          req.propriedade.nome: "Width"
+          req.propriedade.tipo: "IFCLENGTHMEASURE"
+          req.propriedade.valor: "maior a 0"
+
+    - Indivíduo:
+        nome: Req_ACP_055
+        classe: BR.A.Acabamento.de.Piso
+        Fatos:
+          é.pertencente.a: "BR_Req_de_AcabPiso"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F5 - Código: A-04 - Objeto: Revestimento de piso - Requisito: NetArea."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCCOVERING"
+          ids.entidade.tipo: "[ FLOORING ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_ACP_055"
+          ids.nome: "Requisito de Acabamento de piso"
+          req.instrução: "Em Fase: F5 - Código: A-04 - Objeto: Revestimento de piso - Requisito: NetArea."
+          req.pset: "Qto_CoveringBaseQuantities"
+          req.propriedade.nome: "NetArea"
+          req.propriedade.tipo: "IFCAREAMEASURE"
+          req.propriedade.valor: "maior a 0"
+
+    - Indivíduo:
+        nome: Req_ACP_056
+        classe: BR.A.Acabamento.de.Piso
+        Fatos:
+          é.pertencente.a: "BR_Req_de_AcabPiso"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F5 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Width."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCCOVERING"
+          ids.entidade.tipo: "[ FLOORING ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_ACP_056"
+          ids.nome: "Requisito de Acabamento de piso"
+          req.instrução: "Em Fase: F5 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Width."
+          req.pset: "Qto_CoveringBaseQuantities"
+          req.propriedade.nome: "Width"
+          req.propriedade.tipo: "IFCLENGTHMEASURE"
+          req.propriedade.valor: "maior a 0"
+
+    - Indivíduo:
+        nome: Req_ACP_057
+        classe: BR.A.Acabamento.de.Piso
+        Fatos:
+          é.pertencente.a: "BR_Req_de_AcabPiso"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F6 - Código: A-04 - Objeto: Revestimento de piso - Requisito: NetArea."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCCOVERING"
+          ids.entidade.tipo: "[ FLOORING ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_ACP_057"
+          ids.nome: "Requisito de Acabamento de piso"
+          req.instrução: "Em Fase: F6 - Código: A-04 - Objeto: Revestimento de piso - Requisito: NetArea."
+          req.pset: "Qto_CoveringBaseQuantities"
+          req.propriedade.nome: "NetArea"
+          req.propriedade.tipo: "IFCAREAMEASURE"
+          req.propriedade.valor: "maior a 0"
+
+    - Indivíduo:
+        nome: Req_ACP_058
+        classe: BR.A.Acabamento.de.Piso
+        Fatos:
+          é.pertencente.a: "BR_Req_de_AcabPiso"
+          ids.seção.especificação: "especificação"
+          método.revit: "Especificacao_BR"
+          ids.descrição: "Em Fase: F6 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Width."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCCOVERING"
+          ids.entidade.tipo: "[ FLOORING ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          req.cardinalidade: "required"
+          ids.id: "BIM_BR - Req_ACP_058"
+          ids.nome: "Requisito de Acabamento de piso"
+          req.instrução: "Em Fase: F6 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Width."
+          req.pset: "Qto_CoveringBaseQuantities"
+          req.propriedade.nome: "Width"
+          req.propriedade.tipo: "IFCLENGTHMEASURE"
+          req.propriedade.valor: "maior a 0"
 
 ---
