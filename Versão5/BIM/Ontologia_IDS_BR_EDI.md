@@ -2,13 +2,13 @@
 type: IDS_BR_EDI
 título: Arquivo de consulta do tema IDS_BR_EDI
 autor: Prof. José Luis Menegotto (UFRJ/POLI/DEG)
-data: 22/12/2026 18:03:43
+data: 23/12/2026 11:19:03
 ---
 ```yaml
 
 Ontologia:
   Informação:
-          DataHora: "22/12/2026 17:50:42"
+          DataHora: "23/12/2026 11:18:07"
           Projeto-Cidade: "Rio de Janeiro"
           Projeto-Endereço: "Athos da Silveira Ramos 149"
           Projeto-Prédio: "Centro de Tecnologia"
@@ -477,7 +477,7 @@ Ontologia:
       Definição:
         pt: "Declara a necessidade do requisito (obrigatório, opcional ou proibido)."
         es: "Declara la necesidad del requisito (obligatorio, opcional o prohibido)."
-        en: "Declares the need for the requirement (mandatory, optional, or prohibited)."
+        en: "Declare the need for the requirement (mandatory, optional, or prohibited)."
 
     - Classe: IDS.Válido
       Hierarquia:
@@ -532,7 +532,7 @@ Ontologia:
       Definição:
         pt: "Declara um conjunto de propriedades Pset de IFC."
         es: "Declara un conjunto de propiedades IFC Pset."
-        en: "Declares a set of IFC Pset properties."
+        en: "Declare a set of IFC Pset properties."
 
     - Classe: CPset
       Hierarquia:
@@ -543,7 +543,7 @@ Ontologia:
       Definição:
         pt: "Declara um conjunto customizado de propriedades CPset de IFC."
         es: "Declara un conjunto personalizado de propiedades IFC CPset."
-        en: "Declares a custom set of IFC CPset properties."
+        en: "Declare a custom set of IFC CPset properties."
 
     - Classe: Propriedade
       Hierarquia:
@@ -554,7 +554,7 @@ Ontologia:
       Definição:
         pt: "Declara uma propriedade de IFC."
         es: "Declara una propiedad IFC."
-        en: "Declares an IFC property."
+        en: "Declare an IFC property."
 
     - Classe: GlobalId
       Hierarquia:
@@ -565,7 +565,7 @@ Ontologia:
       Definição:
         pt: "Declara o atributo nativo do IFC GlobalId."
         es: "Declara el atributo nativo del IFC GlobalId."
-        en: "Declares the native attribute of the IFC GlobalId."
+        en: "Declare the native attribute of the IFC GlobalId."
 
     - Classe: Description
       Hierarquia:
@@ -576,7 +576,7 @@ Ontologia:
       Definição:
         pt: "Declara o atributo nativo do IFC Description."
         es: "Declara el atributo nativo de la Descripción IFC."
-        en: "Declares the native attribute of IFC Description."
+        en: "Declare the native attribute of IFC Description."
 
     - Classe: ObjectType
       Hierarquia:
@@ -587,7 +587,7 @@ Ontologia:
       Definição:
         pt: "Declara o atributo nativo do IFC ObjectType. Tipo customizado (usado quando PredefinedType é USERDEFINED)."
         es: "Declara el atributo nativo de IFC ObjectType. Custom Type (usado cuando PredefinedType es USERDEFINED)."
-        en: "Declares the native attribute of IFC ObjectType. Custom Type (used when PredefinedType is USERDEFINED)."
+        en: "Declare the native attribute of IFC ObjectType. Custom Type (used when PredefinedType is USERDEFINED)."
 
     - Classe: Tag
       Hierarquia:
@@ -598,7 +598,7 @@ Ontologia:
       Definição:
         pt: "Declara o atributo nativo do IFC Tag. Incorpora o ID de Revit como valor."
         es: "Declara el atributo nativo de la etiqueta IFC. Incorpora el ID de Revit como valor."
-        en: "Declares the native attribute of the IFC Tag. Embodied the ID of Revit as a value."
+        en: "Declare the native attribute of the IFC Tag. Embodied the ID of Revit as a value."
 
     - Classe: LongName
       Hierarquia:
@@ -609,7 +609,7 @@ Ontologia:
       Definição:
         pt: "Declara o atributo nativo do IFC LongName."
         es: "Declara el atributo nativo de IFC LongName."
-        en: "Declares the native attribute of IFC LongName."
+        en: "Declare the native attribute of IFC LongName."
 
     - Classe: Valor.Específico
       Hierarquia:
@@ -620,7 +620,7 @@ Ontologia:
       Definição:
         pt: "Declara um valor especificado."
         es: "Declara un valor especificado."
-        en: "Declares a specified value."
+        en: "Declare a specified value."
 
     - Classe: Valor.Estático
       Hierarquia:
@@ -631,7 +631,7 @@ Ontologia:
       Definição:
         pt: "Declara um valor fixo ou estático."
         es: "Declara un valor fijo o estático."
-        en: "Declares a fixed or static value."
+        en: "Declare a fixed or static value."
 
     - Classe: Valor.Dinâmico
       Hierarquia:
@@ -642,7 +642,7 @@ Ontologia:
       Definição:
         pt: "Declara um valor modificável ou dinâmico com Regex"
         es: "Declara un valor modificable o dinámico con Regex."
-        en: "Declares a modifiable or dynamic value with Regex"
+        en: "Declare a modifiable or dynamic value with Regex"
 
     - Classe: Valor.Padronizado
       Hierarquia:
@@ -2939,6 +2939,127 @@ Ontologia:
         es: "Declara que es un Uso BIM catalogado en la definición de la Estrategia Nacional BIM BR."
         en: "Declare that it is a BIM Use cataloged in the definition of the National BIM BR Strategy."
 
+    - Classe: BR.Predial
+      Hierarquia:
+        Niv1: Projeto
+        Niv2: De.Especificação.BR
+        Niv3: Requisitos.BR
+        Niv4: BR.Disciplinar
+      Definição:
+        pt: "Declara que é uma Especificação Predial catalogada pela da Estratégia Nacional BIM BR."
+        es: "Declara que es un requisito de Edificio catalogada por la Estrategia Nacional BIM BR."
+        en: "Declare that it is a Building Specification cataloged by the National BIM BR Strategy."
+
+    - Classe: BR.Espacial
+      Hierarquia:
+        Niv1: Projeto
+        Niv2: De.Especificação.BR
+        Niv3: Requisitos.BR
+        Niv4: BR.Disciplinar
+      Definição:
+        pt: "Declara que é uma Especificação Espacial Funcional catalogada pela da Estratégia Nacional BIM BR."
+        es: "Declara que es un requisito de Espacial Funcional catalogada por la Estrategia Nacional BIM BR."
+        en: "Declare that it is a Functional Spatial Specification cataloged by the National BIM BR Strategy."
+
+    - Classe: BR.Terreno
+      Hierarquia:
+        Niv1: Projeto
+        Niv2: De.Especificação.BR
+        Niv3: Requisitos.BR
+        Niv4: BR.Disciplinar
+      Definição:
+        pt: "Declara que é uma Especificação do Terreno catalogado pela da Estratégia Nacional BIM BR."
+        es: "Declara que es un requisito deTerreno catalogada por la Estrategia Nacional BIM BR."
+        en: "Declare that it is a Site Specification cataloged by the National BIM BR Strategy."
+
+    - Classe: BR.Geo
+      Hierarquia:
+        Niv1: Projeto
+        Niv2: De.Especificação.BR
+        Niv3: Requisitos.BR
+        Niv4: BR.Disciplinar
+      Definição:
+        pt: "Declara que é uma Especificação de Georreferenciamento (GIS) catalogado pela da Estratégia Nacional BIM BR."
+        es: "Declara que es un requisito de Georreferenciación (GIS) catalogada por la Estrategia Nacional BIM BR."
+        en: "Declare that it is a GIS Specification cataloged by the National BIM BR Strategy."
+
+    - Classe: BR.Projetual
+      Hierarquia:
+        Niv1: Projeto
+        Niv2: De.Especificação.BR
+        Niv3: Requisitos.BR
+        Niv4: BR.Disciplinar
+      Definição:
+        pt: "Declara que é uma Especificação de Projeto catalogado pela da Estratégia Nacional BIM BR."
+        es: "Declara que es un requisito de Proyecto catalogada por la Estrategia Nacional BIM BR."
+        en: "Declare that it is a Project Specification cataloged by the National BIM BR Strategy."
+
+    - Classe: BR.Luminotécnica
+      Hierarquia:
+        Niv1: Projeto
+        Niv2: De.Especificação.BR
+        Niv3: Requisitos.BR
+        Niv4: BR.Disciplinar
+      Definição:
+        pt: "Declara que é uma Especificação de Luminitécnica catalogada pela da Estratégia Nacional BIM BR."
+        es: "Declara que es un requisito de Luminotécnica catalogada por la Estrategia Nacional BIM BR."
+        en: "Declare that it is a Luminitechnics Specification cataloged by the National BIM BR Strategy."
+
+    - Classe: BR.Incêndio
+      Hierarquia:
+        Niv1: Projeto
+        Niv2: De.Especificação.BR
+        Niv3: Requisitos.BR
+        Niv4: BR.Disciplinar
+      Definição:
+        pt: "Declara que é uma Especificação de Incêndio catalogado pela da Estratégia Nacional BIM BR."
+        es: "Declara que es un requisito de Incendio catalogada por la Estrategia Nacional BIM BR."
+        en: "Declare that it is a Fire Specification cataloged by the National BIM BR Strategy."
+
+    - Classe: BR.Prot.Atmosférica
+      Hierarquia:
+        Niv1: Projeto
+        Niv2: De.Especificação.BR
+        Niv3: Requisitos.BR
+        Niv4: BR.Disciplinar
+      Definição:
+        pt: "Declara que é uma Especificação de Proteção Atmosférica catalogada pela da Estratégia Nacional BIM BR."
+        es: "Declara que es un requisito de Protección Atmosférica catalogada por la Estrategia Nacional BIM BR."
+        en: "Declare that it is an Atmospheric Protection Specification cataloged by the National BIM BR Strategy."
+
+    - Classe: BR.Arquitetura
+      Hierarquia:
+        Niv1: Projeto
+        Niv2: De.Especificação.BR
+        Niv3: Requisitos.BR
+        Niv4: BR.Disciplinar
+      Definição:
+        pt: "Declara que é uma Especificação de Arquitetura catalogado pela da Estratégia Nacional BIM BR."
+        es: "Declara que es un requisito de Arquitectura catalogada por la Estrategia Nacional BIM BR."
+        en: "Declare that it is an Architecture Specification cataloged by the National BIM Strategy BR."
+
+    - Classe: BR.Estrutura
+      Hierarquia:
+        Niv1: Projeto
+        Niv2: De.Especificação.BR
+        Niv3: Requisitos.BR
+        Niv4: BR.Disciplinar
+      Definição:
+        pt: "Declara que é uma Especificação de Estrutura catalogado pela da Estratégia Nacional BIM BR."
+        es: "Declara que es un requisito de Estructura catalogada por la Estrategia Nacional BIM BR."
+        en: "Declare that it is a Structure Specification cataloged by the National BIM Strategy BR."
+
+    - Classe: BR.Instalação
+      Hierarquia:
+        Niv1: Projeto
+        Niv2: De.Especificação.BR
+        Niv3: Requisitos.BR
+        Niv4: BR.Disciplinar
+      Definição:
+        pt: "Declara que é uma Especificação de Instalação catalogado pela da Estratégia Nacional BIM BR."
+        es: "Declara que es un requisito relacionado a Instalación catalogada por la Estrategia Nacional BIM BR."
+        en: "Declare that it is an Installation Specification cataloged by the National BIM BR Strategy."
+
     - Classe: BR.A.Acabamento
       Hierarquia:
         Niv1: Projeto
@@ -2983,7 +3104,7 @@ Ontologia:
         es: "Declara que es un requisito relacionado con tejados."
         en: "Declare that it is a Requirement related to Roofs and Roofs."
 
-    - Classe: BR.A.Edificação
+    - Classe: BR.A.Prédio
       Hierarquia:
         Niv1: Projeto
         Niv2: De.Especificação.BR
@@ -2994,7 +3115,7 @@ Ontologia:
         es: "Declara que es un requisito de construcción."
         en: "Declare that it is a Building Requirement."
 
-    - Classe: BR.A.Edificação.Pavimento
+    - Classe: BR.A.Prédio.Pavimento
       Hierarquia:
         Niv1: Projeto
         Niv2: De.Especificação.BR
@@ -3137,7 +3258,7 @@ Ontologia:
         es: "Declara que es un requisito relacionado con estacas estructurales."
         en: "Declare that it is a Requirement related to the Stake Structure."
 
-    - Classe: BR.E.Fundação.Direta
+    - Classe: BR.E.Fundação
       Hierarquia:
         Niv1: Projeto
         Niv2: De.Especificação.BR
@@ -3192,17 +3313,6 @@ Ontologia:
         es: "Declara que es un requisito relacionado con vigas estructurales."
         en: "Declare that it is a Requirement related to Beams."
 
-    - Classe: BR.I.Avac.Difusor
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Específico
-      Definição:
-        pt: "Declara que é um Requisito relativo a Avac Difusores."
-        es: "Declara que es un requisito relacionado con difusores y terminales de Avac."
-        en: "Declare that it is a requirement related to Avac Diffusers."
-
     - Classe: BR.I.Avac.Duto
       Hierarquia:
         Niv1: Projeto
@@ -3210,9 +3320,9 @@ Ontologia:
         Niv3: Requisitos.BR
         Niv4: BR.Específico
       Definição:
-        pt: "Declara que é um Requisito relativo a Avac Dutos."
-        es: "Declara que es un requisito relacionado con conductos de Avac."
-        en: "Declare that it is a Requirement related to Avac Ducts."
+        pt: "Declara que é um Requisito relativo a Dutos de AVAC."
+        es: "Declara que es un requisito relacionado con conductos HVAC."
+        en: "Declare that it is a Requirement related to HVAC Ducts."
 
     - Classe: BR.I.Avac.Equipamento
       Hierarquia:
@@ -3221,9 +3331,20 @@ Ontologia:
         Niv3: Requisitos.BR
         Niv4: BR.Específico
       Definição:
-        pt: "Declara que é um Requisito relativo a Avac Equipamentos."
-        es: "Declara que es un requisito relacionado con equipos de AVAC."
-        en: "Declare that it is a Requirement related to AVAC Equipment."
+        pt: "Declara que é um Requisito relativo a Equipamentos de AVAC."
+        es: "Declara que es un requisito de equipo HVAC."
+        en: "Declare that it is a HVAC Equipment Requirement."
+
+    - Classe: BR.I.Avac.Terminal
+      Hierarquia:
+        Niv1: Projeto
+        Niv2: De.Especificação.BR
+        Niv3: Requisitos.BR
+        Niv4: BR.Específico
+      Definição:
+        pt: "Declara que é um Requisito relativo a Terminais de AVAC como difusores ou grelhas."
+        es: "Declara que es un requisito relacionado con terminales HVAC como difusores o rejillas."
+        en: "Declare that it is a Requirement related to HVAC terminals such as diffusers or grilles."
 
     - Classe: BR.I.Elétrica.Circuito
       Hierarquia:
@@ -3232,8 +3353,8 @@ Ontologia:
         Niv3: Requisitos.BR
         Niv4: BR.Específico
       Definição:
-        pt: "Declara que é um Requisito relativo a Elétrica Circuitos."
-        es: "Declara que es un requisito relacionado con circuitos eléctricos."
+        pt: "Declara que é um Requisito relativo a Circuitos de Elétrica."
+        es: "Declara que es un requisito relacionado con los circuitos eléctricos."
         en: "Declare that it is a Requirement related to Electrical Circuits."
 
     - Classe: BR.I.Elétrica.Disjuntor
@@ -3243,9 +3364,9 @@ Ontologia:
         Niv3: Requisitos.BR
         Niv4: BR.Específico
       Definição:
-        pt: "Declara que é um Requisito relativo a Elétrica Disjuntores."
-        es: "Declara que es un requisito relacionado con interruptores eléctricos."
-        en: "Declare that it is a requirement related to electrical circuit breakers."
+        pt: "Declara que é um Requisito relativo a Disjuntores de Elétrica."
+        es: "Declara que es un requisito relacionado con los interruptores eléctricos."
+        en: "Declare that it is a Requirement related to Electrical Circuit Breakers."
 
     - Classe: BR.I.Elétrica.Eletroduto
       Hierarquia:
@@ -3254,9 +3375,9 @@ Ontologia:
         Niv3: Requisitos.BR
         Niv4: BR.Específico
       Definição:
-        pt: "Declara que é um Requisito relativo a Elétrica Eletrodutos."
-        es: "Declara que es un requisito relacionado con conductos de eléctrica."
-        en: "Declare that it is a Requirement related to Electrical Pipelines."
+        pt: "Declara que é um Requisito relativo a Eletrodutos de Elétrica."
+        es: "Declara que es un requisito relacionado con las tuberías de energía eléctrica."
+        en: "Declare that it is a Requirement related to Electric Power Pipelines."
 
     - Classe: BR.I.Elétrica.Interruptor
       Hierarquia:
@@ -3265,9 +3386,9 @@ Ontologia:
         Niv3: Requisitos.BR
         Niv4: BR.Específico
       Definição:
-        pt: "Declara que é um Requisito relativo a Elétrica Interruptores."
-        es: "Declara que es un requisito relacionado con interruptores eléctricos."
-        en: "Declare that it is a requirement related to Electrical Switches."
+        pt: "Declara que é um Requisito relativo a Interruptores de Elétrica."
+        es: "Declara que es un requisito relacionado con los interruptores eléctricos."
+        en: "Declare that it is a Requirement related to Electrical Switches."
 
     - Classe: BR.I.Elétrica.Quadro
       Hierarquia:
@@ -3276,9 +3397,20 @@ Ontologia:
         Niv3: Requisitos.BR
         Niv4: BR.Específico
       Definição:
-        pt: "Declara que é um Requisito relativo a Elétrica Quadros."
-        es: "Declara que es un requisito relacionado con quadros e tableros eléctricos."
-        en: "Declare that it is a Requirement related to Electrical Frames."
+        pt: "Declara que é um Requisito relativo a Quadros de distribuição Elétrica."
+        es: "Declara que es un requisito relacionado con los cuadros de distribución eléctrica."
+        en: "Declare that it is a Requirement related to Electrical Distribution Panels."
+
+    - Classe: BR.I.Elétrica.SPDA
+      Hierarquia:
+        Niv1: Projeto
+        Niv2: De.Especificação.BR
+        Niv3: Requisitos.BR
+        Niv4: BR.Específico
+      Definição:
+        pt: "Declara que é um Requisito relativo a SPDA para proteção de Elétrica contra descargas atmosféricas."
+        es: "Declara que es un requisito relacionado con la SPDA para la protección de eléctrica contra descargas atmosféricas."
+        en: "Declare that it is a requirement related to the SPDA for the protection of the electric company against atmospheric discharges."
 
     - Classe: BR.I.Elétrica.Tomada
       Hierarquia:
@@ -3287,9 +3419,20 @@ Ontologia:
         Niv3: Requisitos.BR
         Niv4: BR.Específico
       Definição:
-        pt: "Declara que é um Requisito relativo a Elétrica Tomadas."
-        es: "Declara que es un requisito relacionado con enchufes eléctricos."
-        en: "Declare that it is a Requirement related to electrical outlets."
+        pt: "Declara que é um Requisito relativo a Tomadas de Elétrica."
+        es: "Declara que es un requisito relacionado con los enchufes eléctricos."
+        en: "Declare that it is a Requirement related to Power Outlets."
+
+    - Classe: BR.I.Esgoto.Caixa
+      Hierarquia:
+        Niv1: Projeto
+        Niv2: De.Especificação.BR
+        Niv3: Requisitos.BR
+        Niv4: BR.Específico
+      Definição:
+        pt: "Declara que é um Requisito relativo a Caixas de Esgoto."
+        es: "Declara que es un requisito relacionado con las cajas de desagües."
+        en: "Declare that it is a Requirement related to Sewage Boxes."
 
     - Classe: BR.I.Equipamento.Sanitário
       Hierarquia:
@@ -3298,75 +3441,9 @@ Ontologia:
         Niv3: Requisitos.BR
         Niv4: BR.Específico
       Definição:
-        pt: "Declara que é um Requisito relativo a Equipamento Sanitário."
-        es: "Declara que es un requisito relacionado con equipamiento sanitario."
-        en: "Declare that it is a Requirement related to Sanitary Equipment."
-
-    - Classe: BR.I.Esgotos.Caixa
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Específico
-      Definição:
-        pt: "Declara que é um Requisito relativo a Esgotos Caixas."
-        es: "Declara que es un requisito relacionado con cajas de desagües."
-        en: "Declare that it is a Requirement related to Sewage Boxes."
-
-    - Classe: BR.I.Esgotos.Tubo
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Específico
-      Definição:
-        pt: "Declara que é um Requisito relativo a Esgotos Tubulações."
-        es: "Declara que es un requisito relacionado con tuberías de desagües"
-        en: "Declare that it is a Requirement related to Sewage Pipelines."
-
-    - Classe: BR.I.Hidráulica.Conexão
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Específico
-      Definição:
-        pt: "Declara que é um Requisito relativo a Hidráulica Conexões."
-        es: "Declara que es un requisito relacionado con conexiones hidráulicas."
-        en: "Declare that it is a Requirement related to Hydraulic Connections."
-
-    - Classe: BR.I.Hidráulica.Registro
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Específico
-      Definição:
-        pt: "Declara que é um Requisito relativo a Hidráulica Válvulas e Registros."
-        es: "Declara que es un requisito relacionado con registros y válvulas hidráulicas."
-        en: "Declare that it is a requirement related to Hydraulic Valves and Valves."
-
-    - Classe: BR.I.Hidráulica.Reserva
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Específico
-      Definição:
-        pt: "Declara que é um Requisito relativo a Hidráulica Reservatórios."
-        es: "Declara que es un requisito relacionado con tanques de agua."
-        en: "Declare that it is a Requirement related to Hydraulic Reservoirs."
-
-    - Classe: BR.I.Hidráulica.Tubo
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Específico
-      Definição:
-        pt: "Declara que é um Requisito relativo a Hidráulica Tubulações."
-        es: "Declara que es un requisito relacionado con tuberías hidráulicas."
-        en: "Declare that it is a requirement related to Hydraulic Pipelines."
+        pt: "Declara que é um Requisito relativo a Equipamentos e aparelhos sanitários."
+        es: "Declara que es un requisito relacionado con equipamientos y piezas sanitarias."
+        en: "Declare that it is a Requirement related to sanitary equipment and appliances."
 
     - Classe: BR.I.Luminotécnica
       Hierarquia:
@@ -3376,10 +3453,54 @@ Ontologia:
         Niv4: BR.Específico
       Definição:
         pt: "Declara que é um Requisito relativo a elementos de Luminotécnica."
-        es: "Declara que es un requisito relacionado con técnicas de iluminación."
+        es: "Declara que es un requisito relacionado con las técnicas de iluminación."
         en: "Declare that it is a Requirement related to lighting technics."
 
-    - Classe: BR.P.Incêndio.Combate
+    - Classe: BR.I.Tubulação.Conexão
+      Hierarquia:
+        Niv1: Projeto
+        Niv2: De.Especificação.BR
+        Niv3: Requisitos.BR
+        Niv4: BR.Específico
+      Definição:
+        pt: "Declara que é um Requisito relativo a Conexões para tubulações de esgoto, hidráulica, pluviais, etc."
+        es: "Declara que es un requisito relacionado con las conexiones para tuberías de desagües, hidráulica, aguas pluviales, etc. etc."
+        en: "Declare that it is a Requirement related to Connections for sewage, plumbing, stormwater pipes, etc."
+
+    - Classe: BR.I.Tubulação.Válvula
+      Hierarquia:
+        Niv1: Projeto
+        Niv2: De.Especificação.BR
+        Niv3: Requisitos.BR
+        Niv4: BR.Específico
+      Definição:
+        pt: "Declara que é um Requisito relativo a Válvulas e Registros para tubulações de esgoto, hidráulica, pluviais, etc."
+        es: "Declara que es un requisito relacionado con válvulas y registros para tuberías de desagües, hidráulica, aguas pluviales, etc. etc."
+        en: "Declare that it is a Requirement related to Valves and Valves for sewage, plumbing, stormwater pipes, etc."
+
+    - Classe: BR.I.Tubulação.Reservatório
+      Hierarquia:
+        Niv1: Projeto
+        Niv2: De.Especificação.BR
+        Niv3: Requisitos.BR
+        Niv4: BR.Específico
+      Definição:
+        pt: "Declara que é um Requisito relativo a Reservatórios de água ou insumos."
+        es: "Declara que es un requisito relacionado con los tanques de agua o insumos."
+        en: "Declare that it is a Requirement related to water reservoirs or inputs."
+
+    - Classe: BR.I.Tubulação.Tubo
+      Hierarquia:
+        Niv1: Projeto
+        Niv2: De.Especificação.BR
+        Niv3: Requisitos.BR
+        Niv4: BR.Específico
+      Definição:
+        pt: "Declara que é um Requisito relativo a Tubos de esgoto, hidráulica, pluviais, etc.."
+        es: "Declara que es un requisito relacionado con tuberías de desagües, hidráulica, aguas pluviales, etc."
+        en: "Declare that it is a requirement related to sewage, hydraulics, stormwater pipes, etc."
+
+    - Classe: BR.I.Incêndio.Combate
       Hierarquia:
         Niv1: Projeto
         Niv2: De.Especificação.BR
@@ -3387,10 +3508,10 @@ Ontologia:
         Niv4: BR.Específico
       Definição:
         pt: "Declara que é um Requisito relativo a Incêndio Combate."
-        es: "Declara que es un requisito relacionado con dispositivos de combate a incendios."
+        es: "Declara que es un requisito relacionado con la lucha contra incendios."
         en: "Declare that it is a Requirement related to Fire Fighting."
 
-    - Classe: BR.P.Incêndio.Detector
+    - Classe: BR.I.Incêndio.Detector
       Hierarquia:
         Niv1: Projeto
         Niv2: De.Especificação.BR
@@ -3398,140 +3519,8 @@ Ontologia:
         Niv4: BR.Específico
       Definição:
         pt: "Declara que é um Requisito relativo a Incêndio Detectores."
-        es: "Declara que es un requisito relacionado con detectores para el combate a incendio."
+        es: "Declara que es un requisito relacionado con los detectores de incendio."
         en: "Declare that it is a Requirement related to Fire Detectors."
-
-    - Classe: BR.P.SPDA
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Específico
-      Definição:
-        pt: "Declara que é um Requisito relativo a SPDA."
-        es: "Declara que es un requisito relacionado con descargas atmosféricas SPDA."
-        en: "Declare that it is a requirement related to SPDA."
-
-    - Classe: BR.Predial
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Disciplinar
-      Definição:
-        pt: "Declara que é uma Especificação Predial catalogada pela da Estratégia Nacional BIM BR."
-        es: "Declara que es una Especificación de Edificio catalogada por la Estrategia Nacional BIM BR."
-        en: "Declare that it is a Building Specification cataloged by the National BIM BR Strategy."
-
-    - Classe: BR.Espacial
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Disciplinar
-      Definição:
-        pt: "Declara que é uma Especificação Espacial Funcional catalogada pela da Estratégia Nacional BIM BR."
-        es: "Declara que es una Especificación Espacial Funcional catalogada por la Estrategia Nacional BIM BR."
-        en: "Declare that it is a Functional Spatial Specification cataloged by the National BIM BR Strategy."
-
-    - Classe: BR.Terreno
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Disciplinar
-      Definição:
-        pt: "Declara que é uma Especificação do Terreno catalogado pela da Estratégia Nacional BIM BR."
-        es: "Declara que es una Especificación del Terreno catalogada por la Estrategia Nacional BIM BR."
-        en: "Declare that it is a Site Specification cataloged by the National BIM BR Strategy."
-
-    - Classe: BR.Geo
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Disciplinar
-      Definição:
-        pt: "Declara que é uma Especificação de Georreferenciamento (GIS) catalogado pela da Estratégia Nacional BIM BR."
-        es: "Declara que es una Especificación de Georreferenciación (GIS) catalogada por la Estrategia Nacional BIM BR."
-        en: "Declare that it is a GIS Specification cataloged by the National BIM BR Strategy."
-
-    - Classe: BR.Projetual
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Disciplinar
-      Definição:
-        pt: "Declara que é uma Especificação de Projeto catalogado pela da Estratégia Nacional BIM BR."
-        es: "Declara que es una Especificación de Proyecto catalogada por la Estrategia Nacional BIM BR."
-        en: "Declare that it is a Project Specification cataloged by the National BIM BR Strategy."
-
-    - Classe: BR.Luminotécnica
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Disciplinar
-      Definição:
-        pt: "Declara que é uma Especificação de Luminitécnica catalogada pela da Estratégia Nacional BIM BR."
-        es: "Declara que es una Especificación de Luminitechnics catalogada por la Estrategia Nacional BIM BR."
-        en: "Declares that it is a Luminitechnics Specification cataloged by the National BIM BR Strategy."
-
-    - Classe: BR.Incêndio
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Disciplinar
-      Definição:
-        pt: "Declara que é uma Especificação de Incêndio catalogado pela da Estratégia Nacional BIM BR."
-        es: "Declara que es una Especificación de Incendio catalogada por la Estrategia Nacional BIM BR."
-        en: "Declares that it is a Fire Specification cataloged by the National BIM BR Strategy."
-
-    - Classe: BR.Prot.Atmosférica
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Disciplinar
-      Definição:
-        pt: "Declara que é uma Especificação de Proteção Atmosférica catalogada pela da Estratégia Nacional BIM BR."
-        es: "Declara que es una Especificación de Protección Atmosférica catalogada por la Estrategia Nacional BIM BR."
-        en: "Declares that it is an Atmospheric Protection Specification cataloged by the National BIM BR Strategy."
-
-    - Classe: BR.Arquitetura
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Disciplinar
-      Definição:
-        pt: "Declara que é uma Especificação de Arquitetura catalogado pela da Estratégia Nacional BIM BR."
-        es: "Declara que es una Especificación de Arquitectura catalogada por la Estrategia Nacional BIM BR."
-        en: "Declares that it is an Architecture Specification cataloged by the National BIM Strategy BR."
-
-    - Classe: BR.Estrutura
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Disciplinar
-      Definição:
-        pt: "Declara que é uma Especificação de Estrutura catalogado pela da Estratégia Nacional BIM BR."
-        es: "Declara que es una Especificación de Estructura catalogada por la Estrategia Nacional BIM BR."
-        en: "Declares that it is a Structure Specification cataloged by the National BIM Strategy BR."
-
-    - Classe: BR.Instalação
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Disciplinar
-      Definição:
-        pt: "Declara que é uma Especificação de Instalação catalogado pela da Estratégia Nacional BIM BR."
-        es: "Declara que es una Especificación de Instalación catalogada por la Estrategia Nacional BIM BR."
-        en: "Declares that it is an Installation Specification cataloged by the National BIM BR Strategy."
 
     - Classe: Raiz.IDS
       Hierarquia:
