@@ -2,13 +2,13 @@
 type: IDS_BR_INS
 título: Arquivo de consulta do tema IDS_BR_INS
 autor: Prof. José Luis Menegotto (UFRJ/POLI/DEG)
-data: 23/12/2026 10:28:53
+data: 23/12/2026 11:12:20
 ---
 ```yaml
 
 Ontologia:
   Informação:
-          DataHora: "23/12/2026 10:27:56"
+          DataHora: "23/12/2026 11:11:19"
           Projeto-Cidade: "Rio de Janeiro"
           Projeto-Endereço: "Athos da Silveira Ramos 149"
           Projeto-Prédio: "Centro de Tecnologia"
@@ -477,7 +477,7 @@ Ontologia:
       Definição:
         pt: "Declara a necessidade do requisito (obrigatório, opcional ou proibido)."
         es: "Declara la necesidad del requisito (obligatorio, opcional o prohibido)."
-        en: "Declares the need for the requirement (mandatory, optional, or prohibited)."
+        en: "Declare the need for the requirement (mandatory, optional, or prohibited)."
 
     - Classe: IDS.Válido
       Hierarquia:
@@ -532,7 +532,7 @@ Ontologia:
       Definição:
         pt: "Declara um conjunto de propriedades Pset de IFC."
         es: "Declara un conjunto de propiedades IFC Pset."
-        en: "Declares a set of IFC Pset properties."
+        en: "Declare a set of IFC Pset properties."
 
     - Classe: CPset
       Hierarquia:
@@ -543,7 +543,7 @@ Ontologia:
       Definição:
         pt: "Declara um conjunto customizado de propriedades CPset de IFC."
         es: "Declara un conjunto personalizado de propiedades IFC CPset."
-        en: "Declares a custom set of IFC CPset properties."
+        en: "Declare a custom set of IFC CPset properties."
 
     - Classe: Propriedade
       Hierarquia:
@@ -554,7 +554,7 @@ Ontologia:
       Definição:
         pt: "Declara uma propriedade de IFC."
         es: "Declara una propiedad IFC."
-        en: "Declares an IFC property."
+        en: "Declare an IFC property."
 
     - Classe: GlobalId
       Hierarquia:
@@ -565,7 +565,7 @@ Ontologia:
       Definição:
         pt: "Declara o atributo nativo do IFC GlobalId."
         es: "Declara el atributo nativo del IFC GlobalId."
-        en: "Declares the native attribute of the IFC GlobalId."
+        en: "Declare the native attribute of the IFC GlobalId."
 
     - Classe: Description
       Hierarquia:
@@ -576,7 +576,7 @@ Ontologia:
       Definição:
         pt: "Declara o atributo nativo do IFC Description."
         es: "Declara el atributo nativo de la Descripción IFC."
-        en: "Declares the native attribute of IFC Description."
+        en: "Declare the native attribute of IFC Description."
 
     - Classe: ObjectType
       Hierarquia:
@@ -587,7 +587,7 @@ Ontologia:
       Definição:
         pt: "Declara o atributo nativo do IFC ObjectType. Tipo customizado (usado quando PredefinedType é USERDEFINED)."
         es: "Declara el atributo nativo de IFC ObjectType. Custom Type (usado cuando PredefinedType es USERDEFINED)."
-        en: "Declares the native attribute of IFC ObjectType. Custom Type (used when PredefinedType is USERDEFINED)."
+        en: "Declare the native attribute of IFC ObjectType. Custom Type (used when PredefinedType is USERDEFINED)."
 
     - Classe: Tag
       Hierarquia:
@@ -598,7 +598,7 @@ Ontologia:
       Definição:
         pt: "Declara o atributo nativo do IFC Tag. Incorpora o ID de Revit como valor."
         es: "Declara el atributo nativo de la etiqueta IFC. Incorpora el ID de Revit como valor."
-        en: "Declares the native attribute of the IFC Tag. Embodied the ID of Revit as a value."
+        en: "Declare the native attribute of the IFC Tag. Embodied the ID of Revit as a value."
 
     - Classe: LongName
       Hierarquia:
@@ -609,7 +609,7 @@ Ontologia:
       Definição:
         pt: "Declara o atributo nativo do IFC LongName."
         es: "Declara el atributo nativo de IFC LongName."
-        en: "Declares the native attribute of IFC LongName."
+        en: "Declare the native attribute of IFC LongName."
 
     - Classe: Valor.Específico
       Hierarquia:
@@ -620,7 +620,7 @@ Ontologia:
       Definição:
         pt: "Declara um valor especificado."
         es: "Declara un valor especificado."
-        en: "Declares a specified value."
+        en: "Declare a specified value."
 
     - Classe: Valor.Estático
       Hierarquia:
@@ -631,7 +631,7 @@ Ontologia:
       Definição:
         pt: "Declara um valor fixo ou estático."
         es: "Declara un valor fijo o estático."
-        en: "Declares a fixed or static value."
+        en: "Declare a fixed or static value."
 
     - Classe: Valor.Dinâmico
       Hierarquia:
@@ -642,7 +642,7 @@ Ontologia:
       Definição:
         pt: "Declara um valor modificável ou dinâmico com Regex"
         es: "Declara un valor modificable o dinámico con Regex."
-        en: "Declares a modifiable or dynamic value with Regex"
+        en: "Declare a modifiable or dynamic value with Regex"
 
     - Classe: Valor.Padronizado
       Hierarquia:
@@ -2939,6 +2939,127 @@ Ontologia:
         es: "Declara que es un Uso BIM catalogado en la definición de la Estrategia Nacional BIM BR."
         en: "Declare that it is a BIM Use cataloged in the definition of the National BIM BR Strategy."
 
+    - Classe: BR.Predial
+      Hierarquia:
+        Niv1: Projeto
+        Niv2: De.Especificação.BR
+        Niv3: Requisitos.BR
+        Niv4: BR.Disciplinar
+      Definição:
+        pt: "Declara que é uma Especificação Predial catalogada pela da Estratégia Nacional BIM BR."
+        es: "Declara que es un requisito de Edificio catalogada por la Estrategia Nacional BIM BR."
+        en: "Declare that it is a Building Specification cataloged by the National BIM BR Strategy."
+
+    - Classe: BR.Espacial
+      Hierarquia:
+        Niv1: Projeto
+        Niv2: De.Especificação.BR
+        Niv3: Requisitos.BR
+        Niv4: BR.Disciplinar
+      Definição:
+        pt: "Declara que é uma Especificação Espacial Funcional catalogada pela da Estratégia Nacional BIM BR."
+        es: "Declara que es un requisito de Espacial Funcional catalogada por la Estrategia Nacional BIM BR."
+        en: "Declare that it is a Functional Spatial Specification cataloged by the National BIM BR Strategy."
+
+    - Classe: BR.Terreno
+      Hierarquia:
+        Niv1: Projeto
+        Niv2: De.Especificação.BR
+        Niv3: Requisitos.BR
+        Niv4: BR.Disciplinar
+      Definição:
+        pt: "Declara que é uma Especificação do Terreno catalogado pela da Estratégia Nacional BIM BR."
+        es: "Declara que es un requisito deTerreno catalogada por la Estrategia Nacional BIM BR."
+        en: "Declare that it is a Site Specification cataloged by the National BIM BR Strategy."
+
+    - Classe: BR.Geo
+      Hierarquia:
+        Niv1: Projeto
+        Niv2: De.Especificação.BR
+        Niv3: Requisitos.BR
+        Niv4: BR.Disciplinar
+      Definição:
+        pt: "Declara que é uma Especificação de Georreferenciamento (GIS) catalogado pela da Estratégia Nacional BIM BR."
+        es: "Declara que es un requisito de Georreferenciación (GIS) catalogada por la Estrategia Nacional BIM BR."
+        en: "Declare that it is a GIS Specification cataloged by the National BIM BR Strategy."
+
+    - Classe: BR.Projetual
+      Hierarquia:
+        Niv1: Projeto
+        Niv2: De.Especificação.BR
+        Niv3: Requisitos.BR
+        Niv4: BR.Disciplinar
+      Definição:
+        pt: "Declara que é uma Especificação de Projeto catalogado pela da Estratégia Nacional BIM BR."
+        es: "Declara que es un requisito de Proyecto catalogada por la Estrategia Nacional BIM BR."
+        en: "Declare that it is a Project Specification cataloged by the National BIM BR Strategy."
+
+    - Classe: BR.Luminotécnica
+      Hierarquia:
+        Niv1: Projeto
+        Niv2: De.Especificação.BR
+        Niv3: Requisitos.BR
+        Niv4: BR.Disciplinar
+      Definição:
+        pt: "Declara que é uma Especificação de Luminitécnica catalogada pela da Estratégia Nacional BIM BR."
+        es: "Declara que es un requisito de Luminotécnica catalogada por la Estrategia Nacional BIM BR."
+        en: "Declare that it is a Luminitechnics Specification cataloged by the National BIM BR Strategy."
+
+    - Classe: BR.Incêndio
+      Hierarquia:
+        Niv1: Projeto
+        Niv2: De.Especificação.BR
+        Niv3: Requisitos.BR
+        Niv4: BR.Disciplinar
+      Definição:
+        pt: "Declara que é uma Especificação de Incêndio catalogado pela da Estratégia Nacional BIM BR."
+        es: "Declara que es un requisito de Incendio catalogada por la Estrategia Nacional BIM BR."
+        en: "Declare that it is a Fire Specification cataloged by the National BIM BR Strategy."
+
+    - Classe: BR.Prot.Atmosférica
+      Hierarquia:
+        Niv1: Projeto
+        Niv2: De.Especificação.BR
+        Niv3: Requisitos.BR
+        Niv4: BR.Disciplinar
+      Definição:
+        pt: "Declara que é uma Especificação de Proteção Atmosférica catalogada pela da Estratégia Nacional BIM BR."
+        es: "Declara que es un requisito de Protección Atmosférica catalogada por la Estrategia Nacional BIM BR."
+        en: "Declare that it is an Atmospheric Protection Specification cataloged by the National BIM BR Strategy."
+
+    - Classe: BR.Arquitetura
+      Hierarquia:
+        Niv1: Projeto
+        Niv2: De.Especificação.BR
+        Niv3: Requisitos.BR
+        Niv4: BR.Disciplinar
+      Definição:
+        pt: "Declara que é uma Especificação de Arquitetura catalogado pela da Estratégia Nacional BIM BR."
+        es: "Declara que es un requisito de Arquitectura catalogada por la Estrategia Nacional BIM BR."
+        en: "Declare that it is an Architecture Specification cataloged by the National BIM Strategy BR."
+
+    - Classe: BR.Estrutura
+      Hierarquia:
+        Niv1: Projeto
+        Niv2: De.Especificação.BR
+        Niv3: Requisitos.BR
+        Niv4: BR.Disciplinar
+      Definição:
+        pt: "Declara que é uma Especificação de Estrutura catalogado pela da Estratégia Nacional BIM BR."
+        es: "Declara que es un requisito de Estructura catalogada por la Estrategia Nacional BIM BR."
+        en: "Declare that it is a Structure Specification cataloged by the National BIM Strategy BR."
+
+    - Classe: BR.Instalação
+      Hierarquia:
+        Niv1: Projeto
+        Niv2: De.Especificação.BR
+        Niv3: Requisitos.BR
+        Niv4: BR.Disciplinar
+      Definição:
+        pt: "Declara que é uma Especificação de Instalação catalogado pela da Estratégia Nacional BIM BR."
+        es: "Declara que es un requisito relacionado a Instalación catalogada por la Estrategia Nacional BIM BR."
+        en: "Declare that it is an Installation Specification cataloged by the National BIM BR Strategy."
+
     - Classe: BR.A.Acabamento
       Hierarquia:
         Niv1: Projeto
@@ -2983,7 +3104,7 @@ Ontologia:
         es: "Declara que es un requisito relacionado con tejados."
         en: "Declare that it is a Requirement related to Roofs and Roofs."
 
-    - Classe: BR.A.Edificação
+    - Classe: BR.A.Prédio
       Hierarquia:
         Niv1: Projeto
         Niv2: De.Especificação.BR
@@ -2994,7 +3115,7 @@ Ontologia:
         es: "Declara que es un requisito de construcción."
         en: "Declare that it is a Building Requirement."
 
-    - Classe: BR.A.Edificação.Pavimento
+    - Classe: BR.A.Prédio.Pavimento
       Hierarquia:
         Niv1: Projeto
         Niv2: De.Especificação.BR
@@ -3137,7 +3258,7 @@ Ontologia:
         es: "Declara que es un requisito relacionado con estacas estructurales."
         en: "Declare that it is a Requirement related to the Stake Structure."
 
-    - Classe: BR.E.Fundação.Direta
+    - Classe: BR.E.Fundação
       Hierarquia:
         Niv1: Projeto
         Niv2: De.Especificação.BR
@@ -3192,17 +3313,6 @@ Ontologia:
         es: "Declara que es un requisito relacionado con vigas estructurales."
         en: "Declare that it is a Requirement related to Beams."
 
-    - Classe: BR.I.Avac.Difusor
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Específico
-      Definição:
-        pt: "Declara que é um Requisito relativo a Avac Difusores."
-        es: "Declara que es un requisito relacionado con difusores y terminales de Avac."
-        en: "Declare that it is a requirement related to Avac Diffusers."
-
     - Classe: BR.I.Avac.Duto
       Hierarquia:
         Niv1: Projeto
@@ -3210,9 +3320,9 @@ Ontologia:
         Niv3: Requisitos.BR
         Niv4: BR.Específico
       Definição:
-        pt: "Declara que é um Requisito relativo a Avac Dutos."
-        es: "Declara que es un requisito relacionado con conductos de Avac."
-        en: "Declare that it is a Requirement related to Avac Ducts."
+        pt: "Declara que é um Requisito relativo a Dutos de AVAC."
+        es: "Declara que es un requisito relacionado con conductos HVAC."
+        en: "Declare that it is a Requirement related to HVAC Ducts."
 
     - Classe: BR.I.Avac.Equipamento
       Hierarquia:
@@ -3221,9 +3331,20 @@ Ontologia:
         Niv3: Requisitos.BR
         Niv4: BR.Específico
       Definição:
-        pt: "Declara que é um Requisito relativo a Avac Equipamentos."
-        es: "Declara que es un requisito relacionado con equipos de AVAC."
-        en: "Declare that it is a Requirement related to AVAC Equipment."
+        pt: "Declara que é um Requisito relativo a Equipamentos de AVAC."
+        es: "Declara que es un requisito de equipo HVAC."
+        en: "Declare that it is a HVAC Equipment Requirement."
+
+    - Classe: BR.I.Avac.Terminal
+      Hierarquia:
+        Niv1: Projeto
+        Niv2: De.Especificação.BR
+        Niv3: Requisitos.BR
+        Niv4: BR.Específico
+      Definição:
+        pt: "Declara que é um Requisito relativo a Terminais de AVAC como difusores ou grelhas."
+        es: "Declara que es un requisito relacionado con terminales HVAC como difusores o rejillas."
+        en: "Declare that it is a Requirement related to HVAC terminals such as diffusers or grilles."
 
     - Classe: BR.I.Elétrica.Circuito
       Hierarquia:
@@ -3232,8 +3353,8 @@ Ontologia:
         Niv3: Requisitos.BR
         Niv4: BR.Específico
       Definição:
-        pt: "Declara que é um Requisito relativo a Elétrica Circuitos."
-        es: "Declara que es un requisito relacionado con circuitos eléctricos."
+        pt: "Declara que é um Requisito relativo a Circuitos de Elétrica."
+        es: "Declara que es un requisito relacionado con los circuitos eléctricos."
         en: "Declare that it is a Requirement related to Electrical Circuits."
 
     - Classe: BR.I.Elétrica.Disjuntor
@@ -3243,9 +3364,9 @@ Ontologia:
         Niv3: Requisitos.BR
         Niv4: BR.Específico
       Definição:
-        pt: "Declara que é um Requisito relativo a Elétrica Disjuntores."
-        es: "Declara que es un requisito relacionado con interruptores eléctricos."
-        en: "Declare that it is a requirement related to electrical circuit breakers."
+        pt: "Declara que é um Requisito relativo a Disjuntores de Elétrica."
+        es: "Declara que es un requisito relacionado con los interruptores eléctricos."
+        en: "Declare that it is a Requirement related to Electrical Circuit Breakers."
 
     - Classe: BR.I.Elétrica.Eletroduto
       Hierarquia:
@@ -3254,9 +3375,9 @@ Ontologia:
         Niv3: Requisitos.BR
         Niv4: BR.Específico
       Definição:
-        pt: "Declara que é um Requisito relativo a Elétrica Eletrodutos."
-        es: "Declara que es un requisito relacionado con conductos de eléctrica."
-        en: "Declare that it is a Requirement related to Electrical Pipelines."
+        pt: "Declara que é um Requisito relativo a Eletrodutos de Elétrica."
+        es: "Declara que es un requisito relacionado con las tuberías de energía eléctrica."
+        en: "Declare that it is a Requirement related to Electric Power Pipelines."
 
     - Classe: BR.I.Elétrica.Interruptor
       Hierarquia:
@@ -3265,9 +3386,9 @@ Ontologia:
         Niv3: Requisitos.BR
         Niv4: BR.Específico
       Definição:
-        pt: "Declara que é um Requisito relativo a Elétrica Interruptores."
-        es: "Declara que es un requisito relacionado con interruptores eléctricos."
-        en: "Declare that it is a requirement related to Electrical Switches."
+        pt: "Declara que é um Requisito relativo a Interruptores de Elétrica."
+        es: "Declara que es un requisito relacionado con los interruptores eléctricos."
+        en: "Declare that it is a Requirement related to Electrical Switches."
 
     - Classe: BR.I.Elétrica.Quadro
       Hierarquia:
@@ -3276,9 +3397,20 @@ Ontologia:
         Niv3: Requisitos.BR
         Niv4: BR.Específico
       Definição:
-        pt: "Declara que é um Requisito relativo a Elétrica Quadros."
-        es: "Declara que es un requisito relacionado con quadros e tableros eléctricos."
-        en: "Declare that it is a Requirement related to Electrical Frames."
+        pt: "Declara que é um Requisito relativo a Quadros de distribuição Elétrica."
+        es: "Declara que es un requisito relacionado con los cuadros de distribución eléctrica."
+        en: "Declare that it is a Requirement related to Electrical Distribution Panels."
+
+    - Classe: BR.I.Elétrica.SPDA
+      Hierarquia:
+        Niv1: Projeto
+        Niv2: De.Especificação.BR
+        Niv3: Requisitos.BR
+        Niv4: BR.Específico
+      Definição:
+        pt: "Declara que é um Requisito relativo a SPDA para proteção de Elétrica contra descargas atmosféricas."
+        es: "Declara que es un requisito relacionado con la SPDA para la protección de eléctrica contra descargas atmosféricas."
+        en: "Declare that it is a requirement related to the SPDA for the protection of the electric company against atmospheric discharges."
 
     - Classe: BR.I.Elétrica.Tomada
       Hierarquia:
@@ -3287,9 +3419,20 @@ Ontologia:
         Niv3: Requisitos.BR
         Niv4: BR.Específico
       Definição:
-        pt: "Declara que é um Requisito relativo a Elétrica Tomadas."
-        es: "Declara que es un requisito relacionado con enchufes eléctricos."
-        en: "Declare that it is a Requirement related to electrical outlets."
+        pt: "Declara que é um Requisito relativo a Tomadas de Elétrica."
+        es: "Declara que es un requisito relacionado con los enchufes eléctricos."
+        en: "Declare that it is a Requirement related to Power Outlets."
+
+    - Classe: BR.I.Esgoto.Caixa
+      Hierarquia:
+        Niv1: Projeto
+        Niv2: De.Especificação.BR
+        Niv3: Requisitos.BR
+        Niv4: BR.Específico
+      Definição:
+        pt: "Declara que é um Requisito relativo a Caixas de Esgoto."
+        es: "Declara que es un requisito relacionado con las cajas de desagües."
+        en: "Declare that it is a Requirement related to Sewage Boxes."
 
     - Classe: BR.I.Equipamento.Sanitário
       Hierarquia:
@@ -3298,75 +3441,9 @@ Ontologia:
         Niv3: Requisitos.BR
         Niv4: BR.Específico
       Definição:
-        pt: "Declara que é um Requisito relativo a Equipamento Sanitário."
-        es: "Declara que es un requisito relacionado con equipamiento sanitario."
-        en: "Declare that it is a Requirement related to Sanitary Equipment."
-
-    - Classe: BR.I.Esgotos.Caixa
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Específico
-      Definição:
-        pt: "Declara que é um Requisito relativo a Esgotos Caixas."
-        es: "Declara que es un requisito relacionado con cajas de desagües."
-        en: "Declare that it is a Requirement related to Sewage Boxes."
-
-    - Classe: BR.I.Esgotos.Tubo
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Específico
-      Definição:
-        pt: "Declara que é um Requisito relativo a Esgotos Tubulações."
-        es: "Declara que es un requisito relacionado con tuberías de desagües"
-        en: "Declare that it is a Requirement related to Sewage Pipelines."
-
-    - Classe: BR.I.Hidráulica.Conexão
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Específico
-      Definição:
-        pt: "Declara que é um Requisito relativo a Hidráulica Conexões."
-        es: "Declara que es un requisito relacionado con conexiones hidráulicas."
-        en: "Declare that it is a Requirement related to Hydraulic Connections."
-
-    - Classe: BR.I.Hidráulica.Registro
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Específico
-      Definição:
-        pt: "Declara que é um Requisito relativo a Hidráulica Válvulas e Registros."
-        es: "Declara que es un requisito relacionado con registros y válvulas hidráulicas."
-        en: "Declare that it is a requirement related to Hydraulic Valves and Valves."
-
-    - Classe: BR.I.Hidráulica.Reserva
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Específico
-      Definição:
-        pt: "Declara que é um Requisito relativo a Hidráulica Reservatórios."
-        es: "Declara que es un requisito relacionado con tanques de agua."
-        en: "Declare that it is a Requirement related to Hydraulic Reservoirs."
-
-    - Classe: BR.I.Hidráulica.Tubo
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Específico
-      Definição:
-        pt: "Declara que é um Requisito relativo a Hidráulica Tubulações."
-        es: "Declara que es un requisito relacionado con tuberías hidráulicas."
-        en: "Declare that it is a requirement related to Hydraulic Pipelines."
+        pt: "Declara que é um Requisito relativo a Equipamentos e aparelhos sanitários."
+        es: "Declara que es un requisito relacionado con equipamientos y piezas sanitarias."
+        en: "Declare that it is a Requirement related to sanitary equipment and appliances."
 
     - Classe: BR.I.Luminotécnica
       Hierarquia:
@@ -3376,10 +3453,54 @@ Ontologia:
         Niv4: BR.Específico
       Definição:
         pt: "Declara que é um Requisito relativo a elementos de Luminotécnica."
-        es: "Declara que es un requisito relacionado con técnicas de iluminación."
+        es: "Declara que es un requisito relacionado con las técnicas de iluminación."
         en: "Declare that it is a Requirement related to lighting technics."
 
-    - Classe: BR.P.Incêndio.Combate
+    - Classe: BR.I.Tubulação.Conexão
+      Hierarquia:
+        Niv1: Projeto
+        Niv2: De.Especificação.BR
+        Niv3: Requisitos.BR
+        Niv4: BR.Específico
+      Definição:
+        pt: "Declara que é um Requisito relativo a Conexões para tubulações de esgoto, hidráulica, pluviais, etc."
+        es: "Declara que es un requisito relacionado con las conexiones para tuberías de desagües, hidráulica, aguas pluviales, etc. etc."
+        en: "Declare that it is a Requirement related to Connections for sewage, plumbing, stormwater pipes, etc."
+
+    - Classe: BR.I.Tubulação.Válvula
+      Hierarquia:
+        Niv1: Projeto
+        Niv2: De.Especificação.BR
+        Niv3: Requisitos.BR
+        Niv4: BR.Específico
+      Definição:
+        pt: "Declara que é um Requisito relativo a Válvulas e Registros para tubulações de esgoto, hidráulica, pluviais, etc."
+        es: "Declara que es un requisito relacionado con válvulas y registros para tuberías de desagües, hidráulica, aguas pluviales, etc. etc."
+        en: "Declare that it is a Requirement related to Valves and Valves for sewage, plumbing, stormwater pipes, etc."
+
+    - Classe: BR.I.Tubulação.Reservatório
+      Hierarquia:
+        Niv1: Projeto
+        Niv2: De.Especificação.BR
+        Niv3: Requisitos.BR
+        Niv4: BR.Específico
+      Definição:
+        pt: "Declara que é um Requisito relativo a Reservatórios de água ou insumos."
+        es: "Declara que es un requisito relacionado con los tanques de agua o insumos."
+        en: "Declare that it is a Requirement related to water reservoirs or inputs."
+
+    - Classe: BR.I.Tubulação.Tubo
+      Hierarquia:
+        Niv1: Projeto
+        Niv2: De.Especificação.BR
+        Niv3: Requisitos.BR
+        Niv4: BR.Específico
+      Definição:
+        pt: "Declara que é um Requisito relativo a Tubos de esgoto, hidráulica, pluviais, etc.."
+        es: "Declara que es un requisito relacionado con tuberías de desagües, hidráulica, aguas pluviales, etc."
+        en: "Declare that it is a requirement related to sewage, hydraulics, stormwater pipes, etc."
+
+    - Classe: BR.I.Incêndio.Combate
       Hierarquia:
         Niv1: Projeto
         Niv2: De.Especificação.BR
@@ -3387,10 +3508,10 @@ Ontologia:
         Niv4: BR.Específico
       Definição:
         pt: "Declara que é um Requisito relativo a Incêndio Combate."
-        es: "Declara que es un requisito relacionado con dispositivos de combate a incendios."
+        es: "Declara que es un requisito relacionado con la lucha contra incendios."
         en: "Declare that it is a Requirement related to Fire Fighting."
 
-    - Classe: BR.P.Incêndio.Detector
+    - Classe: BR.I.Incêndio.Detector
       Hierarquia:
         Niv1: Projeto
         Niv2: De.Especificação.BR
@@ -3398,140 +3519,8 @@ Ontologia:
         Niv4: BR.Específico
       Definição:
         pt: "Declara que é um Requisito relativo a Incêndio Detectores."
-        es: "Declara que es un requisito relacionado con detectores para el combate a incendio."
+        es: "Declara que es un requisito relacionado con los detectores de incendio."
         en: "Declare that it is a Requirement related to Fire Detectors."
-
-    - Classe: BR.P.SPDA
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Específico
-      Definição:
-        pt: "Declara que é um Requisito relativo a SPDA."
-        es: "Declara que es un requisito relacionado con descargas atmosféricas SPDA."
-        en: "Declare that it is a requirement related to SPDA."
-
-    - Classe: BR.Predial
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Disciplinar
-      Definição:
-        pt: "Declara que é uma Especificação Predial catalogada pela da Estratégia Nacional BIM BR."
-        es: "Declara que es una Especificación de Edificio catalogada por la Estrategia Nacional BIM BR."
-        en: "Declare that it is a Building Specification cataloged by the National BIM BR Strategy."
-
-    - Classe: BR.Espacial
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Disciplinar
-      Definição:
-        pt: "Declara que é uma Especificação Espacial Funcional catalogada pela da Estratégia Nacional BIM BR."
-        es: "Declara que es una Especificación Espacial Funcional catalogada por la Estrategia Nacional BIM BR."
-        en: "Declare that it is a Functional Spatial Specification cataloged by the National BIM BR Strategy."
-
-    - Classe: BR.Terreno
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Disciplinar
-      Definição:
-        pt: "Declara que é uma Especificação do Terreno catalogado pela da Estratégia Nacional BIM BR."
-        es: "Declara que es una Especificación del Terreno catalogada por la Estrategia Nacional BIM BR."
-        en: "Declare that it is a Site Specification cataloged by the National BIM BR Strategy."
-
-    - Classe: BR.Geo
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Disciplinar
-      Definição:
-        pt: "Declara que é uma Especificação de Georreferenciamento (GIS) catalogado pela da Estratégia Nacional BIM BR."
-        es: "Declara que es una Especificación de Georreferenciación (GIS) catalogada por la Estrategia Nacional BIM BR."
-        en: "Declare that it is a GIS Specification cataloged by the National BIM BR Strategy."
-
-    - Classe: BR.Projetual
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Disciplinar
-      Definição:
-        pt: "Declara que é uma Especificação de Projeto catalogado pela da Estratégia Nacional BIM BR."
-        es: "Declara que es una Especificación de Proyecto catalogada por la Estrategia Nacional BIM BR."
-        en: "Declare that it is a Project Specification cataloged by the National BIM BR Strategy."
-
-    - Classe: BR.Luminotécnica
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Disciplinar
-      Definição:
-        pt: "Declara que é uma Especificação de Luminitécnica catalogada pela da Estratégia Nacional BIM BR."
-        es: "Declara que es una Especificación de Luminitechnics catalogada por la Estrategia Nacional BIM BR."
-        en: "Declares that it is a Luminitechnics Specification cataloged by the National BIM BR Strategy."
-
-    - Classe: BR.Incêndio
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Disciplinar
-      Definição:
-        pt: "Declara que é uma Especificação de Incêndio catalogado pela da Estratégia Nacional BIM BR."
-        es: "Declara que es una Especificación de Incendio catalogada por la Estrategia Nacional BIM BR."
-        en: "Declares that it is a Fire Specification cataloged by the National BIM BR Strategy."
-
-    - Classe: BR.Prot.Atmosférica
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Disciplinar
-      Definição:
-        pt: "Declara que é uma Especificação de Proteção Atmosférica catalogada pela da Estratégia Nacional BIM BR."
-        es: "Declara que es una Especificación de Protección Atmosférica catalogada por la Estrategia Nacional BIM BR."
-        en: "Declares that it is an Atmospheric Protection Specification cataloged by the National BIM BR Strategy."
-
-    - Classe: BR.Arquitetura
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Disciplinar
-      Definição:
-        pt: "Declara que é uma Especificação de Arquitetura catalogado pela da Estratégia Nacional BIM BR."
-        es: "Declara que es una Especificación de Arquitectura catalogada por la Estrategia Nacional BIM BR."
-        en: "Declares that it is an Architecture Specification cataloged by the National BIM Strategy BR."
-
-    - Classe: BR.Estrutura
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Disciplinar
-      Definição:
-        pt: "Declara que é uma Especificação de Estrutura catalogado pela da Estratégia Nacional BIM BR."
-        es: "Declara que es una Especificación de Estructura catalogada por la Estrategia Nacional BIM BR."
-        en: "Declares that it is a Structure Specification cataloged by the National BIM Strategy BR."
-
-    - Classe: BR.Instalação
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Disciplinar
-      Definição:
-        pt: "Declara que é uma Especificação de Instalação catalogado pela da Estratégia Nacional BIM BR."
-        es: "Declara que es una Especificación de Instalación catalogada por la Estrategia Nacional BIM BR."
-        en: "Declares that it is an Installation Specification cataloged by the National BIM BR Strategy."
 
     - Classe: Raiz.IDS
       Hierarquia:
@@ -4152,800 +4141,6 @@ Ontologia:
         es: "Declara especificaciones de elementos que no deben ser utilizados em el proyecto. (ids.cardinalidade.min = '0' ids.cardinalidade.max = '0')"
         en: "Declare specifications for elements that should not be used in the project. (ids.cardinalidade.min = '0' ids.cardinalidade.max = '0')"
 
-    - Classe: BR.Anexo
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Fichas
-      Definição:
-        pt: "Declara que é um Anexo catalogado na definição da Estratégia Nacional BIM BR."
-        es: "Declara que es un Anexo catalogado en la definición de la Estrategia Nacional BIM BR."
-        en: "Declare that it is an Annex cataloged in the definition of the National BIM BR Strategy."
-
-    - Classe: BR.Aplicar
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Fichas
-      Definição:
-        pt: "Declara que é uma condição de aplicabilidade do requisito correspondente à definição da Estratégia Nacional BIM BR."
-        es: "Declara que es una condición para la aplicabilidad del requisito correspondiente a la definición de la Estrategia Nacional BIM BR."
-        en: "Declare that it is a condition for the applicability of the requirement corresponding to the definition of the National BIM BR Strategy."
-
-    - Classe: BR.Ativo
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Fichas
-      Definição:
-        pt: "Declara se o elemento é um Ativo ou Não pela Estratégia Nacional BIM BR."
-        es: "Declara si el elemento es un Activo o no según la Estrategia Nacional BIM BR."
-        en: "Declare whether the element is an Asset or Not by the National BIM BR Strategy."
-
-    - Classe: BR.Código
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Fichas
-      Definição:
-        pt: "Declara que é um código catalogado na definição da Estratégia Nacional BIM BR."
-        es: "Declara que es un código catalogado en la definición de la Estrategia Nacional BIM BR."
-        en: "Declare that it is a code cataloged in the definition of the National BIM BR Strategy."
-
-    - Classe: BR.Edital
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Fichas
-      Definição:
-        pt: "Declara que é um Edital catalogado na definição da Estratégia Nacional BIM BR."
-        es: "Declara que es un Aviso catalogado en la definición de la Estrategia Nacional BIM BR."
-        en: "Declare that it is a Notice cataloged in the definition of the National BIM BR Strategy."
-
-    - Classe: BR.Fase
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Fichas
-      Definição:
-        pt: "Declara que é uma Fase catalogada na definição da Estratégia Nacional BIM BR."
-        es: "Declara que es una fase catalogada en la definición de la Estrategia Nacional BIM BR."
-        en: "Declare that it is a Phase cataloged in the definition of the National BIM BR Strategy."
-      Códigos:
-        código.abnt: "[ 1F ]"
-
-    - Classe: BR.Glossário
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Fichas
-      Definição:
-        pt: "Declara que é uma Sigla ou abreviação catalogada na definição da Estratégia Nacional BIM BR."
-        es: "Declara que es un acrónimo o abreviatura catalogada en la definición de la Estrategia Nacional BIM BR."
-        en: "Declare that it is an acronym or abbreviation cataloged in the definition of the National BIM BR Strategy."
-
-    - Classe: BR.Grupo
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Fichas
-      Definição:
-        pt: "Declara que é um Grupo catalogado na definição da Estratégia Nacional BIM BR."
-        es: "Declara que es un Grupo clasificado en la definición de la Estrategia Nacional BIM BR."
-        en: "Declare that it is a Group classified in the definition of the National BIM BR Strategy."
-
-    - Classe: BR.ID
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Fichas
-      Definição:
-        pt: "Declara que é um ID catalogado na definição da Estratégia Nacional BIM BR."
-        es: "Declara que es un ID catalogado en la definición de la Estrategia Nacional BIM BR."
-        en: "Declare that it is an ID cataloged in the definition of the National BIM BR Strategy."
-
-    - Classe: BR.Modificador
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Fichas
-      Definição:
-        pt: "Declara que é um Modificador catalogado na definição da Estratégia Nacional BIM BR."
-        es: "Declara que es un modificador catalogado en la definición de la Estrategia Nacional BIM BR."
-        en: "Declare that it is a Modifier cataloged in the definition of the National BIM BR Strategy."
-
-    - Classe: BR.Nacional
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Fichas
-      Definição:
-        pt: "Declara que é um Catálogo de requisitos da Estratégia Nacional BIM BR."
-        es: "Declara que es un Catálogo de requisitos da Estrategia Nacional BIM BR."
-        en: "Declare that it is a requirement cataloged of the National BIM BR Strategy."
-
-    - Classe: BR.Objeto
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Fichas
-      Definição:
-        pt: "Declara que é um Objeto catalogado na definição da Estratégia Nacional BIM BR."
-        es: "Declara que es un Objeto catalogado en la definición de la Estrategia Nacional BIM BR."
-        en: "Declare that it is an Object cataloged in the definition of the National BIM BR Strategy."
-
-    - Classe: BR.Parâmetro.Atribuído
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Fichas
-      Definição:
-        pt: "Declara que é um Item catalogado na definição da Estratégia Nacional BIM BR."
-        es: "Declara que es un Artículo catalogado en la definición de la Estrategia Nacional BIM BR."
-        en: "Declare that it is an Item cataloged in the definition of the National BIM BR Strategy."
-
-    - Classe: BR.Propriedade
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Fichas
-      Definição:
-        pt: "Declara que é um Detalhe catalogado na definição da Estratégia Nacional BIM BR."
-        es: "Declara que es un detalle catalogado en la definición de la Estrategia Nacional BIM BR."
-        en: "Declare that it is a Detail cataloged in the definition of the National BIM BR Strategy."
-
-    - Classe: BR.Regime
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Fichas
-      Definição:
-        pt: "Declara que é um Regime catalogado na definição da Estratégia Nacional BIM BR."
-        es: "Declara que es un régimen catalogado en la definición de la Estrategia Nacional BIM BR."
-        en: "Declare that it is a Regime cataloged in the definition of the National BIM BR Strategy."
-
-    - Classe: BR.Requer
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Fichas
-      Definição:
-        pt: "Declara que é um requisito correspondente à definição da Estratégia Nacional BIM BR."
-        es: "Declara que es un requisito correspondiente a la definición de la Estrategia Nacional BIM BR."
-        en: "Declare that it is a requirement corresponding to the definition of the National BIM BR Strategy."
-
-    - Classe: BR.Transição
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Fichas
-      Definição:
-        pt: "Declara que é uma Transição catalogada na definição da Estratégia Nacional BIM BR."
-        es: "Declara que es una transición catalogada en la definición de la Estrategia Nacional BIM BR."
-        en: "Declare that it is a Transition cataloged in the definition of the National BIM BR Strategy."
-
-    - Classe: BR.Tratamento
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Fichas
-      Definição:
-        pt: "Declara que é um Tratamento catalogado na definição da Estratégia Nacional BIM BR."
-        es: "Declara que es un tratamiento catalogado en la definición de la Estrategia Nacional BIM BR."
-        en: "Declare that it is a Treatment cataloged in the definition of the National BIM BR Strategy."
-
-    - Classe: BR.Uso
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Fichas
-      Definição:
-        pt: "Declara que é um Uso de BIM catalogado na definição da Estratégia Nacional BIM BR."
-        es: "Declara que es un Uso BIM catalogado en la definición de la Estrategia Nacional BIM BR."
-        en: "Declare that it is a BIM Use cataloged in the definition of the National BIM BR Strategy."
-
-    - Classe: BR.A.Acabamento
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Específico
-      Definição:
-        pt: "Declara que é um Requisito relativo aos Acabamentos."
-        es: "Declara que es un requisito relacionado con las terminaciones."
-        en: "Declare that it is a Requirement related to Finishes."
-
-    - Classe: BR.A.Acabamento.de.Piso
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Específico
-      Definição:
-        pt: "Declara que é um Requisito relativo aos Acabamentos de Pisos."
-        es: "Declara que es un requisito relacionado con las terminaciones de los pisos."
-        en: "Declare that it is a Requirement related to Floor Finishes."
-
-    - Classe: BR.A.Ambiente
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Específico
-      Definição:
-        pt: "Declara que é um Requisito relativo a Ambientes e Programa de Necessidades."
-        es: "Declara que es un requisito relacionado con las salas y locales del Programa de Necesidades."
-        en: "Declare that it is a Requirement related to Environments and Program of Needs."
-
-    - Classe: BR.A.Cobertura
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Específico
-      Definição:
-        pt: "Declara que é um Requisito relativo a Coberturas e Telhados."
-        es: "Declara que es un requisito relacionado con tejados."
-        en: "Declare that it is a Requirement related to Roofs and Roofs."
-
-    - Classe: BR.A.Prédio
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Específico
-      Definição:
-        pt: "Declara que é um Requisito relativo à Edificação."
-        es: "Declara que es un requisito de construcción."
-        en: "Declare that it is a Building Requirement."
-
-    - Classe: BR.A.Prédio.Pavimento
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Específico
-      Definição:
-        pt: "Declara que é um Requisito relativo aos Pavimentos da Edificação."
-        es: "Declara que es un requisito relacionado con los pisos del edificio."
-        en: "Declare that it is a Requirement related to the Building's Floors."
-
-    - Classe: BR.A.Escada
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Específico
-      Definição:
-        pt: "Declara que é um Requisito relativo a Escadas."
-        es: "Declara que es un requisito de escaleras."
-        en: "Declare that it is a Ladder Requirement."
-
-    - Classe: BR.A.Forro
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Específico
-      Definição:
-        pt: "Declara que é um Requisito relativo a Forros."
-        es: "Declara que es un requisito relacionado con los forros."
-        en: "Declare that it is a Requirement related to Linings."
-
-    - Classe: BR.A.Guarda.Corpo
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Específico
-      Definição:
-        pt: "Declara que é um Requisito relativo a Guarda Corpos."
-        es: "Declara que es un requisito de varandas y pasamanos."
-        en: "Declare that it is a Bodyguard Requirement."
-
-    - Classe: BR.A.Janela
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Específico
-      Definição:
-        pt: "Declara que é um Requisito relativo a Janelas."
-        es: "Declara que es un requisito relacionado con ventanas."
-        en: "Declare that it is a Window-related Requirement."
-
-    - Classe: BR.A.Parede
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Específico
-      Definição:
-        pt: "Declara que é um Requisito relativo a Paredes."
-        es: "Declara que es un requisito de paredes."
-        en: "Declare that it is a Paredes Requirement."
-
-    - Classe: BR.A.Porta
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Específico
-      Definição:
-        pt: "Declara que é um Requisito relativo a Portas."
-        es: "Declara que es un requisito de puertas."
-        en: "Declare that it is a Port Requirement."
-
-    - Classe: BR.A.Projeto
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Específico
-      Definição:
-        pt: "Declara que é um Requisito relativo ao Projeto."
-        es: "Declara que es un requisito relacionado con el proyecto."
-        en: "Declare that it is a Requirement related to the Project."
-
-    - Classe: BR.A.Rampa
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Específico
-      Definição:
-        pt: "Declara que é um Requisito relativo a Rampas."
-        es: "Declara que es un requisito de rampa."
-        en: "Declare that it is a Ramp Requirement."
-
-    - Classe: BR.A.Terreno
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Específico
-      Definição:
-        pt: "Declara que é um Requisito relativo ao Terreno."
-        es: "Declara que es un requisito del terreno."
-        en: "Declare that it is a Land Requirement."
-
-    - Classe: BR.A.GIS
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Específico
-      Definição:
-        pt: "Declara que é um Requisito relativo ao Georreferenciamento do Terreno."
-        es: "Declara que es un requisito de GIS del terreno."
-        en: "Declare that it is a GIS Land Requirement."
-
-    - Classe: BR.E.Armadura
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Específico
-      Definição:
-        pt: "Declara que é um Requisito relativo a Armadura."
-        es: "Declara que es un requisito de armadura."
-        en: "Declare that it is an Armor Requirement."
-
-    - Classe: BR.E.Estaca
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Específico
-      Definição:
-        pt: "Declara que é um Requisito relativo a Estrutura Estacas."
-        es: "Declara que es un requisito relacionado con estacas estructurales."
-        en: "Declare that it is a Requirement related to the Stake Structure."
-
-    - Classe: BR.E.Fundação
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Específico
-      Definição:
-        pt: "Declara que é um Requisito relativo a Estrutura Fundação Direta."
-        es: "Declara que es un requisito relacionado con fundaciones directas estructurales."
-        en: "Declare that it is a Requirement related to the Direct Foundation Structure."
-
-    - Classe: BR.E.Laje
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Específico
-      Definição:
-        pt: "Declara que é um Requisito relativo a Lajes."
-        es: "Declara que es un requisito relacionado con losas estructurales."
-        en: "Declare that it is a Requirement related to Lajes."
-
-    - Classe: BR.E.Parede
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Específico
-      Definição:
-        pt: "Declara que é um Requisito relativo a Estrutura Paredes."
-        es: "Declara que es un requisito relacionado con muros estructurales."
-        en: "Declare that it is a Requirement related to Wall Structure."
-
-    - Classe: BR.E.Pilar
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Específico
-      Definição:
-        pt: "Declara que é um Requisito relativo a Estrutura Pilares."
-        es: "Declara que es un requisito relacionado con pilares estructurales."
-        en: "Declare that it is a Requirement related to the Pillar Structure."
-
-    - Classe: BR.E.Viga
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Específico
-      Definição:
-        pt: "Declara que é um Requisito relativo a Vigas."
-        es: "Declara que es un requisito relacionado con vigas estructurales."
-        en: "Declare that it is a Requirement related to Beams."
-
-    - Classe: BR.I.Avac.Duto
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Específico
-      Definição:
-        pt: "Declara que é um Requisito relativo a Avac Dutos."
-        es: "Declara que es un requisito relacionado con conductos de Avac."
-        en: "Declare that it is a Requirement related to Avac Ducts."
-
-    - Classe: BR.I.Avac.Equipamento
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Específico
-      Definição:
-        pt: "Declara que é um Requisito relativo a Avac Equipamentos."
-        es: "Declara que es un requisito relacionado con equipos de AVAC."
-        en: "Declare that it is a Requirement related to AVAC Equipment."
-
-    - Classe: BR.I.Avac.Terminal
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Específico
-      Definição:
-        pt: "Declara que é um Requisito relativo a Avac Difusores."
-        es: "Declara que es un requisito relacionado con difusores y terminales de Avac."
-        en: "Declare that it is a requirement related to Avac Diffusers."
-
-    - Classe: BR.I.Elétrica.Circuito
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Específico
-      Definição:
-        pt: "Declara que é um Requisito relativo a Elétrica Circuitos."
-        es: "Declara que es un requisito relacionado con circuitos eléctricos."
-        en: "Declare that it is a Requirement related to Electrical Circuits."
-
-    - Classe: BR.I.Elétrica.Disjuntor
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Específico
-      Definição:
-        pt: "Declara que é um Requisito relativo a Elétrica Disjuntores."
-        es: "Declara que es un requisito relacionado con interruptores eléctricos."
-        en: "Declare that it is a requirement related to electrical circuit breakers."
-
-    - Classe: BR.I.Elétrica.Eletroduto
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Específico
-      Definição:
-        pt: "Declara que é um Requisito relativo a Elétrica Eletrodutos."
-        es: "Declara que es un requisito relacionado con conductos de eléctrica."
-        en: "Declare that it is a Requirement related to Electrical Pipelines."
-
-    - Classe: BR.I.Elétrica.Interruptor
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Específico
-      Definição:
-        pt: "Declara que é um Requisito relativo a Elétrica Interruptores."
-        es: "Declara que es un requisito relacionado con interruptores eléctricos."
-        en: "Declare that it is a requirement related to Electrical Switches."
-
-    - Classe: BR.I.Elétrica.Quadro
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Específico
-      Definição:
-        pt: "Declara que é um Requisito relativo a Elétrica Quadros."
-        es: "Declara que es un requisito relacionado con quadros e tableros eléctricos."
-        en: "Declare that it is a Requirement related to Electrical Frames."
-
-    - Classe: BR.I.Elétrica.SPDA
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Específico
-      Definição:
-        pt: "Declara que é um Requisito relativo a SPDA."
-        es: "Declara que es un requisito relacionado con descargas atmosféricas SPDA."
-        en: "Declare that it is a requirement related to SPDA."
-
-    - Classe: BR.I.Elétrica.Tomada
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Específico
-      Definição:
-        pt: "Declara que é um Requisito relativo a Elétrica Tomadas."
-        es: "Declara que es un requisito relacionado con enchufes eléctricos."
-        en: "Declare that it is a Requirement related to electrical outlets."
-
-    - Classe: BR.I.Esgoto.Caixa
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Específico
-      Definição:
-        pt: "Declara que é um Requisito relativo a Esgotos Caixas."
-        es: "Declara que es un requisito relacionado con cajas de desagües."
-        en: "Declare that it is a Requirement related to Sewage Boxes."
-
-    - Classe: BR.I.Esgoto.Equipamento
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Específico
-      Definição:
-        pt: "Declara que é um Requisito relativo a Equipamento Sanitário."
-        es: "Declara que es un requisito relacionado con equipamiento sanitario."
-        en: "Declare that it is a Requirement related to Sanitary Equipment."
-
-    - Classe: BR.I.Luminotécnica
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Específico
-      Definição:
-        pt: "Declara que é um Requisito relativo a elementos de Luminotécnica."
-        es: "Declara que es un requisito relacionado con técnicas de iluminación."
-        en: "Declare that it is a Requirement related to lighting technics."
-
-    - Classe: BR.I.Tubulação.Conexão
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Específico
-      Definição:
-        pt: "Declara que é um Requisito relativo a Hidráulica Conexões."
-        es: "Declara que es un requisito relacionado con conexiones hidráulicas."
-        en: "Declare that it is a Requirement related to Hydraulic Connections."
-
-    - Classe: BR.I.Tubulação.Registro
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Específico
-      Definição:
-        pt: "Declara que é um Requisito relativo a Hidráulica Válvulas e Registros."
-        es: "Declara que es un requisito relacionado con registros y válvulas hidráulicas."
-        en: "Declare that it is a requirement related to Hydraulic Valves and Valves."
-
-    - Classe: BR.I.Tubulação.Reservatório
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Específico
-      Definição:
-        pt: "Declara que é um Requisito relativo a Hidráulica Reservatórios."
-        es: "Declara que es un requisito relacionado con tanques de agua."
-        en: "Declare that it is a Requirement related to Hydraulic Reservoirs."
-
-    - Classe: BR.I.Tubulação.Tubo
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Específico
-      Definição:
-        pt: "Declara que é um Requisito relativo a Hidráulica Tubulações."
-        es: "Declara que es un requisito relacionado con tuberías hidráulicas."
-        en: "Declare that it is a requirement related to Hydraulic Pipelines."
-
-    - Classe: BR.P.Incêndio.Combate
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Específico
-      Definição:
-        pt: "Declara que é um Requisito relativo a Incêndio Combate."
-        es: "Declara que es un requisito relacionado con dispositivos de combate a incendios."
-        en: "Declare that it is a Requirement related to Fire Fighting."
-
-    - Classe: BR.P.Incêndio.Detector
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Específico
-      Definição:
-        pt: "Declara que é um Requisito relativo a Incêndio Detectores."
-        es: "Declara que es un requisito relacionado con detectores para el combate a incendio."
-        en: "Declare that it is a Requirement related to Fire Detectors."
-
-    - Classe: BR.Predial
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Disciplinar
-      Definição:
-        pt: "Declara que é uma Especificação Predial catalogada pela da Estratégia Nacional BIM BR."
-        es: "Declara que es una Especificación de Edificio catalogada por la Estrategia Nacional BIM BR."
-        en: "Declare that it is a Building Specification cataloged by the National BIM BR Strategy."
-
-    - Classe: BR.Espacial
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Disciplinar
-      Definição:
-        pt: "Declara que é uma Especificação Espacial Funcional catalogada pela da Estratégia Nacional BIM BR."
-        es: "Declara que es una Especificación Espacial Funcional catalogada por la Estrategia Nacional BIM BR."
-        en: "Declare that it is a Functional Spatial Specification cataloged by the National BIM BR Strategy."
-
-    - Classe: BR.Terreno
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Disciplinar
-      Definição:
-        pt: "Declara que é uma Especificação do Terreno catalogado pela da Estratégia Nacional BIM BR."
-        es: "Declara que es una Especificación del Terreno catalogada por la Estrategia Nacional BIM BR."
-        en: "Declare that it is a Site Specification cataloged by the National BIM BR Strategy."
-
-    - Classe: BR.Geo
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Disciplinar
-      Definição:
-        pt: "Declara que é uma Especificação de Georreferenciamento (GIS) catalogado pela da Estratégia Nacional BIM BR."
-        es: "Declara que es una Especificación de Georreferenciación (GIS) catalogada por la Estrategia Nacional BIM BR."
-        en: "Declare that it is a GIS Specification cataloged by the National BIM BR Strategy."
-
-    - Classe: BR.Projetual
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Disciplinar
-      Definição:
-        pt: "Declara que é uma Especificação de Projeto catalogado pela da Estratégia Nacional BIM BR."
-        es: "Declara que es una Especificación de Proyecto catalogada por la Estrategia Nacional BIM BR."
-        en: "Declare that it is a Project Specification cataloged by the National BIM BR Strategy."
-
-    - Classe: BR.Luminotécnica
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Disciplinar
-      Definição:
-        pt: "Declara que é uma Especificação de Luminitécnica catalogada pela da Estratégia Nacional BIM BR."
-        es: "Declara que es una Especificación de Luminitechnics catalogada por la Estrategia Nacional BIM BR."
-        en: "Declares that it is a Luminitechnics Specification cataloged by the National BIM BR Strategy."
-
-    - Classe: BR.Incêndio
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Disciplinar
-      Definição:
-        pt: "Declara que é uma Especificação de Incêndio catalogado pela da Estratégia Nacional BIM BR."
-        es: "Declara que es una Especificación de Incendio catalogada por la Estrategia Nacional BIM BR."
-        en: "Declares that it is a Fire Specification cataloged by the National BIM BR Strategy."
-
-    - Classe: BR.Prot.Atmosférica
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Disciplinar
-      Definição:
-        pt: "Declara que é uma Especificação de Proteção Atmosférica catalogada pela da Estratégia Nacional BIM BR."
-        es: "Declara que es una Especificación de Protección Atmosférica catalogada por la Estrategia Nacional BIM BR."
-        en: "Declares that it is an Atmospheric Protection Specification cataloged by the National BIM BR Strategy."
-
-    - Classe: BR.Arquitetura
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Disciplinar
-      Definição:
-        pt: "Declara que é uma Especificação de Arquitetura catalogado pela da Estratégia Nacional BIM BR."
-        es: "Declara que es una Especificación de Arquitectura catalogada por la Estrategia Nacional BIM BR."
-        en: "Declares that it is an Architecture Specification cataloged by the National BIM Strategy BR."
-
-    - Classe: BR.Estrutura
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Disciplinar
-      Definição:
-        pt: "Declara que é uma Especificação de Estrutura catalogado pela da Estratégia Nacional BIM BR."
-        es: "Declara que es una Especificación de Estructura catalogada por la Estrategia Nacional BIM BR."
-        en: "Declares that it is a Structure Specification cataloged by the National BIM Strategy BR."
-
-    - Classe: BR.Instalação
-      Hierarquia:
-        Niv1: Projeto
-        Niv2: De.Especificação.BR
-        Niv3: Requisitos.BR
-        Niv4: BR.Disciplinar
-      Definição:
-        pt: "Declara que é uma Especificação de Instalação catalogado pela da Estratégia Nacional BIM BR."
-        es: "Declara que es una Especificación de Instalación catalogada por la Estrategia Nacional BIM BR."
-        en: "Declares that it is an Installation Specification cataloged by the National BIM BR Strategy."
-
   Individuos:
     - Indivíduo:
         nome: BR_NACIONAL
@@ -4988,7 +4183,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVT_001
-        classe: BR.I.Avac.Difusor
+        classe: BR.I.Avac.Terminal
         Fatos:
           é.pertencente.a: "BR_Req_de_AVA_Terminais"
           ids.seção.especificação: "especificação"
@@ -5010,7 +4205,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVT_002
-        classe: BR.I.Avac.Difusor
+        classe: BR.I.Avac.Terminal
         Fatos:
           é.pertencente.a: "BR_Req_de_AVA_Terminais"
           ids.seção.especificação: "especificação"
@@ -5032,7 +4227,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVT_003
-        classe: BR.I.Avac.Difusor
+        classe: BR.I.Avac.Terminal
         Fatos:
           é.pertencente.a: "BR_Req_de_AVA_Terminais"
           ids.seção.especificação: "especificação"
@@ -5054,7 +4249,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVT_004
-        classe: BR.I.Avac.Difusor
+        classe: BR.I.Avac.Terminal
         Fatos:
           é.pertencente.a: "BR_Req_de_AVA_Terminais"
           ids.seção.especificação: "especificação"
@@ -5076,7 +4271,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVT_005
-        classe: BR.I.Avac.Difusor
+        classe: BR.I.Avac.Terminal
         Fatos:
           é.pertencente.a: "BR_Req_de_AVA_Terminais"
           ids.seção.especificação: "especificação"
@@ -5098,7 +4293,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVT_006
-        classe: BR.I.Avac.Difusor
+        classe: BR.I.Avac.Terminal
         Fatos:
           é.pertencente.a: "BR_Req_de_AVA_Terminais"
           ids.seção.especificação: "especificação"
@@ -5120,7 +4315,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVT_007
-        classe: BR.I.Avac.Difusor
+        classe: BR.I.Avac.Terminal
         Fatos:
           é.pertencente.a: "BR_Req_de_AVA_Terminais"
           ids.seção.especificação: "especificação"
@@ -5142,7 +4337,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVT_008
-        classe: BR.I.Avac.Difusor
+        classe: BR.I.Avac.Terminal
         Fatos:
           é.pertencente.a: "BR_Req_de_AVA_Terminais"
           ids.seção.especificação: "especificação"
@@ -5164,7 +4359,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVT_009
-        classe: BR.I.Avac.Difusor
+        classe: BR.I.Avac.Terminal
         Fatos:
           é.pertencente.a: "BR_Req_de_AVA_Terminais"
           ids.seção.especificação: "especificação"
@@ -5184,7 +4379,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVT_010
-        classe: BR.I.Avac.Difusor
+        classe: BR.I.Avac.Terminal
         Fatos:
           é.pertencente.a: "BR_Req_de_AVA_Terminais"
           ids.seção.especificação: "especificação"
@@ -5204,7 +4399,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVT_011
-        classe: BR.I.Avac.Difusor
+        classe: BR.I.Avac.Terminal
         Fatos:
           é.pertencente.a: "BR_Req_de_AVA_Terminais"
           ids.seção.especificação: "especificação"
@@ -5224,7 +4419,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVT_012
-        classe: BR.I.Avac.Difusor
+        classe: BR.I.Avac.Terminal
         Fatos:
           é.pertencente.a: "BR_Req_de_AVA_Terminais"
           ids.seção.especificação: "especificação"
@@ -5244,7 +4439,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVT_013
-        classe: BR.I.Avac.Difusor
+        classe: BR.I.Avac.Terminal
         Fatos:
           é.pertencente.a: "BR_Req_de_AVA_Terminais"
           ids.seção.especificação: "especificação"
@@ -5264,7 +4459,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVT_014
-        classe: BR.I.Avac.Difusor
+        classe: BR.I.Avac.Terminal
         Fatos:
           é.pertencente.a: "BR_Req_de_AVA_Terminais"
           ids.seção.especificação: "especificação"
@@ -5284,7 +4479,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVT_015
-        classe: BR.I.Avac.Difusor
+        classe: BR.I.Avac.Terminal
         Fatos:
           é.pertencente.a: "BR_Req_de_AVA_Terminais"
           ids.seção.especificação: "especificação"
@@ -5304,7 +4499,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVT_016
-        classe: BR.I.Avac.Difusor
+        classe: BR.I.Avac.Terminal
         Fatos:
           é.pertencente.a: "BR_Req_de_AVA_Terminais"
           ids.seção.especificação: "especificação"
@@ -5324,7 +4519,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVT_017
-        classe: BR.I.Avac.Difusor
+        classe: BR.I.Avac.Terminal
         Fatos:
           é.pertencente.a: "BR_Req_de_AVA_Terminais"
           ids.seção.especificação: "especificação"
@@ -5344,7 +4539,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVT_018
-        classe: BR.I.Avac.Difusor
+        classe: BR.I.Avac.Terminal
         Fatos:
           é.pertencente.a: "BR_Req_de_AVA_Terminais"
           ids.seção.especificação: "especificação"
@@ -5364,7 +4559,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVT_019
-        classe: BR.I.Avac.Difusor
+        classe: BR.I.Avac.Terminal
         Fatos:
           é.pertencente.a: "BR_Req_de_AVA_Terminais"
           ids.seção.especificação: "especificação"
@@ -5384,7 +4579,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVT_020
-        classe: BR.I.Avac.Difusor
+        classe: BR.I.Avac.Terminal
         Fatos:
           é.pertencente.a: "BR_Req_de_AVA_Terminais"
           ids.seção.especificação: "especificação"
@@ -5404,7 +4599,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVT_021
-        classe: BR.I.Avac.Difusor
+        classe: BR.I.Avac.Terminal
         Fatos:
           é.pertencente.a: "BR_Req_de_AVA_Terminais"
           ids.seção.especificação: "especificação"
@@ -5424,7 +4619,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVT_022
-        classe: BR.I.Avac.Difusor
+        classe: BR.I.Avac.Terminal
         Fatos:
           é.pertencente.a: "BR_Req_de_AVA_Terminais"
           ids.seção.especificação: "especificação"
@@ -5444,7 +4639,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVT_023
-        classe: BR.I.Avac.Difusor
+        classe: BR.I.Avac.Terminal
         Fatos:
           é.pertencente.a: "BR_Req_de_AVA_Terminais"
           ids.seção.especificação: "especificação"
@@ -5464,7 +4659,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVT_024
-        classe: BR.I.Avac.Difusor
+        classe: BR.I.Avac.Terminal
         Fatos:
           é.pertencente.a: "BR_Req_de_AVA_Terminais"
           ids.seção.especificação: "especificação"
@@ -5484,7 +4679,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVT_025
-        classe: BR.I.Avac.Difusor
+        classe: BR.I.Avac.Terminal
         Fatos:
           é.pertencente.a: "BR_Req_de_AVA_Terminais"
           ids.seção.especificação: "especificação"
@@ -5504,7 +4699,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVT_026
-        classe: BR.I.Avac.Difusor
+        classe: BR.I.Avac.Terminal
         Fatos:
           é.pertencente.a: "BR_Req_de_AVA_Terminais"
           ids.seção.especificação: "especificação"
@@ -5524,7 +4719,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVT_027
-        classe: BR.I.Avac.Difusor
+        classe: BR.I.Avac.Terminal
         Fatos:
           é.pertencente.a: "BR_Req_de_AVA_Terminais"
           ids.seção.especificação: "especificação"
@@ -5544,7 +4739,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVT_028
-        classe: BR.I.Avac.Difusor
+        classe: BR.I.Avac.Terminal
         Fatos:
           é.pertencente.a: "BR_Req_de_AVA_Terminais"
           ids.seção.especificação: "especificação"
@@ -5564,7 +4759,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVT_029
-        classe: BR.I.Avac.Difusor
+        classe: BR.I.Avac.Terminal
         Fatos:
           é.pertencente.a: "BR_Req_de_AVA_Terminais"
           ids.seção.especificação: "especificação"
@@ -5583,7 +4778,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVT_030
-        classe: BR.I.Avac.Difusor
+        classe: BR.I.Avac.Terminal
         Fatos:
           é.pertencente.a: "BR_Req_de_AVA_Terminais"
           ids.seção.especificação: "especificação"
@@ -5602,7 +4797,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVT_031
-        classe: BR.I.Avac.Difusor
+        classe: BR.I.Avac.Terminal
         Fatos:
           é.pertencente.a: "BR_Req_de_AVA_Terminais"
           ids.seção.especificação: "especificação"
@@ -5621,7 +4816,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVT_032
-        classe: BR.I.Avac.Difusor
+        classe: BR.I.Avac.Terminal
         Fatos:
           é.pertencente.a: "BR_Req_de_AVA_Terminais"
           ids.seção.especificação: "especificação"
@@ -5640,7 +4835,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVT_033
-        classe: BR.I.Avac.Difusor
+        classe: BR.I.Avac.Terminal
         Fatos:
           é.pertencente.a: "BR_Req_de_AVA_Terminais"
           ids.seção.especificação: "especificação"
@@ -5659,7 +4854,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVT_034
-        classe: BR.I.Avac.Difusor
+        classe: BR.I.Avac.Terminal
         Fatos:
           é.pertencente.a: "BR_Req_de_AVA_Terminais"
           ids.seção.especificação: "especificação"
@@ -5678,7 +4873,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVT_035
-        classe: BR.I.Avac.Difusor
+        classe: BR.I.Avac.Terminal
         Fatos:
           é.pertencente.a: "BR_Req_de_AVA_Terminais"
           ids.seção.especificação: "especificação"
@@ -5698,7 +4893,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVT_036
-        classe: BR.I.Avac.Difusor
+        classe: BR.I.Avac.Terminal
         Fatos:
           é.pertencente.a: "BR_Req_de_AVA_Terminais"
           ids.seção.especificação: "especificação"
@@ -5718,7 +4913,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVT_037
-        classe: BR.I.Avac.Difusor
+        classe: BR.I.Avac.Terminal
         Fatos:
           é.pertencente.a: "BR_Req_de_AVA_Terminais"
           ids.seção.especificação: "especificação"
@@ -5738,7 +4933,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVT_038
-        classe: BR.I.Avac.Difusor
+        classe: BR.I.Avac.Terminal
         Fatos:
           é.pertencente.a: "BR_Req_de_AVA_Terminais"
           ids.seção.especificação: "especificação"
@@ -5758,7 +4953,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVT_039
-        classe: BR.I.Avac.Difusor
+        classe: BR.I.Avac.Terminal
         Fatos:
           é.pertencente.a: "BR_Req_de_AVA_Terminais"
           ids.seção.especificação: "especificação"
@@ -5778,7 +4973,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVT_040
-        classe: BR.I.Avac.Difusor
+        classe: BR.I.Avac.Terminal
         Fatos:
           é.pertencente.a: "BR_Req_de_AVA_Terminais"
           ids.seção.especificação: "especificação"
@@ -5798,7 +4993,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVT_041
-        classe: BR.I.Avac.Difusor
+        classe: BR.I.Avac.Terminal
         Fatos:
           é.pertencente.a: "BR_Req_de_AVA_Terminais"
           ids.seção.especificação: "especificação"
@@ -5818,7 +5013,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVT_042
-        classe: BR.I.Avac.Difusor
+        classe: BR.I.Avac.Terminal
         Fatos:
           é.pertencente.a: "BR_Req_de_AVA_Terminais"
           ids.seção.especificação: "especificação"
@@ -5838,7 +5033,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVT_043
-        classe: BR.I.Avac.Difusor
+        classe: BR.I.Avac.Terminal
         Fatos:
           é.pertencente.a: "BR_Req_de_AVA_Terminais"
           ids.seção.especificação: "especificação"
@@ -5858,7 +5053,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVT_044
-        classe: BR.I.Avac.Difusor
+        classe: BR.I.Avac.Terminal
         Fatos:
           é.pertencente.a: "BR_Req_de_AVA_Terminais"
           ids.seção.especificação: "especificação"
@@ -5878,7 +5073,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVT_045
-        classe: BR.I.Avac.Difusor
+        classe: BR.I.Avac.Terminal
         Fatos:
           é.pertencente.a: "BR_Req_de_AVA_Terminais"
           ids.seção.especificação: "especificação"
@@ -5898,7 +5093,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVT_046
-        classe: BR.I.Avac.Difusor
+        classe: BR.I.Avac.Terminal
         Fatos:
           é.pertencente.a: "BR_Req_de_AVA_Terminais"
           ids.seção.especificação: "especificação"
@@ -5918,7 +5113,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVT_047
-        classe: BR.I.Avac.Difusor
+        classe: BR.I.Avac.Terminal
         Fatos:
           é.pertencente.a: "BR_Req_de_AVA_Terminais"
           ids.seção.especificação: "especificação"
@@ -5938,7 +5133,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVT_048
-        classe: BR.I.Avac.Difusor
+        classe: BR.I.Avac.Terminal
         Fatos:
           é.pertencente.a: "BR_Req_de_AVA_Terminais"
           ids.seção.especificação: "especificação"
@@ -5958,7 +5153,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVT_049
-        classe: BR.I.Avac.Difusor
+        classe: BR.I.Avac.Terminal
         Fatos:
           é.pertencente.a: "BR_Req_de_AVA_Terminais"
           ids.seção.especificação: "especificação"
@@ -5978,7 +5173,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVT_050
-        classe: BR.I.Avac.Difusor
+        classe: BR.I.Avac.Terminal
         Fatos:
           é.pertencente.a: "BR_Req_de_AVA_Terminais"
           ids.seção.especificação: "especificação"
@@ -5998,7 +5193,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVT_051
-        classe: BR.I.Avac.Difusor
+        classe: BR.I.Avac.Terminal
         Fatos:
           é.pertencente.a: "BR_Req_de_AVA_Terminais"
           ids.seção.especificação: "especificação"
@@ -6018,7 +5213,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_AVT_052
-        classe: BR.I.Avac.Difusor
+        classe: BR.I.Avac.Terminal
         Fatos:
           é.pertencente.a: "BR_Req_de_AVA_Terminais"
           ids.seção.especificação: "especificação"
@@ -14747,7 +13942,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ATE_001
-        classe: BR.P.SPDA
+        classe: BR.I.Elétrica.SPDA
         Fatos:
           é.pertencente.a: "BR_Req_de_ELE_SPDA"
           ids.seção.especificação: "especificação"
@@ -14768,7 +13963,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ATE_002
-        classe: BR.P.SPDA
+        classe: BR.I.Elétrica.SPDA
         Fatos:
           é.pertencente.a: "BR_Req_de_ELE_SPDA"
           ids.seção.especificação: "especificação"
@@ -14789,7 +13984,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ATE_003
-        classe: BR.P.SPDA
+        classe: BR.I.Elétrica.SPDA
         Fatos:
           é.pertencente.a: "BR_Req_de_ELE_SPDA"
           ids.seção.especificação: "especificação"
@@ -14810,7 +14005,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ATE_004
-        classe: BR.P.SPDA
+        classe: BR.I.Elétrica.SPDA
         Fatos:
           é.pertencente.a: "BR_Req_de_ELE_SPDA"
           ids.seção.especificação: "especificação"
@@ -14831,7 +14026,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ATE_005
-        classe: BR.P.SPDA
+        classe: BR.I.Elétrica.SPDA
         Fatos:
           é.pertencente.a: "BR_Req_de_ELE_SPDA"
           ids.seção.especificação: "especificação"
@@ -14852,7 +14047,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ATE_006
-        classe: BR.P.SPDA
+        classe: BR.I.Elétrica.SPDA
         Fatos:
           é.pertencente.a: "BR_Req_de_ELE_SPDA"
           ids.seção.especificação: "especificação"
@@ -14873,7 +14068,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ATE_007
-        classe: BR.P.SPDA
+        classe: BR.I.Elétrica.SPDA
         Fatos:
           é.pertencente.a: "BR_Req_de_ELE_SPDA"
           ids.seção.especificação: "especificação"
@@ -14894,7 +14089,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ATE_008
-        classe: BR.P.SPDA
+        classe: BR.I.Elétrica.SPDA
         Fatos:
           é.pertencente.a: "BR_Req_de_ELE_SPDA"
           ids.seção.especificação: "especificação"
@@ -14915,7 +14110,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ATE_009
-        classe: BR.P.SPDA
+        classe: BR.I.Elétrica.SPDA
         Fatos:
           é.pertencente.a: "BR_Req_de_ELE_SPDA"
           ids.seção.especificação: "especificação"
@@ -14934,7 +14129,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ATE_010
-        classe: BR.P.SPDA
+        classe: BR.I.Elétrica.SPDA
         Fatos:
           é.pertencente.a: "BR_Req_de_ELE_SPDA"
           ids.seção.especificação: "especificação"
@@ -14953,7 +14148,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ATE_011
-        classe: BR.P.SPDA
+        classe: BR.I.Elétrica.SPDA
         Fatos:
           é.pertencente.a: "BR_Req_de_ELE_SPDA"
           ids.seção.especificação: "especificação"
@@ -14972,7 +14167,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ATE_012
-        classe: BR.P.SPDA
+        classe: BR.I.Elétrica.SPDA
         Fatos:
           é.pertencente.a: "BR_Req_de_ELE_SPDA"
           ids.seção.especificação: "especificação"
@@ -14991,7 +14186,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ATE_013
-        classe: BR.P.SPDA
+        classe: BR.I.Elétrica.SPDA
         Fatos:
           é.pertencente.a: "BR_Req_de_ELE_SPDA"
           ids.seção.especificação: "especificação"
@@ -15010,7 +14205,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ATE_014
-        classe: BR.P.SPDA
+        classe: BR.I.Elétrica.SPDA
         Fatos:
           é.pertencente.a: "BR_Req_de_ELE_SPDA"
           ids.seção.especificação: "especificação"
@@ -15029,7 +14224,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ATE_015
-        classe: BR.P.SPDA
+        classe: BR.I.Elétrica.SPDA
         Fatos:
           é.pertencente.a: "BR_Req_de_ELE_SPDA"
           ids.seção.especificação: "especificação"
@@ -15048,7 +14243,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ATE_016
-        classe: BR.P.SPDA
+        classe: BR.I.Elétrica.SPDA
         Fatos:
           é.pertencente.a: "BR_Req_de_ELE_SPDA"
           ids.seção.especificação: "especificação"
@@ -15067,7 +14262,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ATE_017
-        classe: BR.P.SPDA
+        classe: BR.I.Elétrica.SPDA
         Fatos:
           é.pertencente.a: "BR_Req_de_ELE_SPDA"
           ids.seção.especificação: "especificação"
@@ -15086,7 +14281,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ATE_018
-        classe: BR.P.SPDA
+        classe: BR.I.Elétrica.SPDA
         Fatos:
           é.pertencente.a: "BR_Req_de_ELE_SPDA"
           ids.seção.especificação: "especificação"
@@ -15105,7 +14300,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ATE_019
-        classe: BR.P.SPDA
+        classe: BR.I.Elétrica.SPDA
         Fatos:
           é.pertencente.a: "BR_Req_de_ELE_SPDA"
           ids.seção.especificação: "especificação"
@@ -15124,7 +14319,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ATE_020
-        classe: BR.P.SPDA
+        classe: BR.I.Elétrica.SPDA
         Fatos:
           é.pertencente.a: "BR_Req_de_ELE_SPDA"
           ids.seção.especificação: "especificação"
@@ -15143,7 +14338,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ATE_021
-        classe: BR.P.SPDA
+        classe: BR.I.Elétrica.SPDA
         Fatos:
           é.pertencente.a: "BR_Req_de_ELE_SPDA"
           ids.seção.especificação: "especificação"
@@ -15162,7 +14357,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ATE_022
-        classe: BR.P.SPDA
+        classe: BR.I.Elétrica.SPDA
         Fatos:
           é.pertencente.a: "BR_Req_de_ELE_SPDA"
           ids.seção.especificação: "especificação"
@@ -15181,7 +14376,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ATE_023
-        classe: BR.P.SPDA
+        classe: BR.I.Elétrica.SPDA
         Fatos:
           é.pertencente.a: "BR_Req_de_ELE_SPDA"
           ids.seção.especificação: "especificação"
@@ -15200,7 +14395,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ATE_024
-        classe: BR.P.SPDA
+        classe: BR.I.Elétrica.SPDA
         Fatos:
           é.pertencente.a: "BR_Req_de_ELE_SPDA"
           ids.seção.especificação: "especificação"
@@ -15219,7 +14414,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ATE_025
-        classe: BR.P.SPDA
+        classe: BR.I.Elétrica.SPDA
         Fatos:
           é.pertencente.a: "BR_Req_de_ELE_SPDA"
           ids.seção.especificação: "especificação"
@@ -15238,7 +14433,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ATE_026
-        classe: BR.P.SPDA
+        classe: BR.I.Elétrica.SPDA
         Fatos:
           é.pertencente.a: "BR_Req_de_ELE_SPDA"
           ids.seção.especificação: "especificação"
@@ -15257,7 +14452,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ATE_027
-        classe: BR.P.SPDA
+        classe: BR.I.Elétrica.SPDA
         Fatos:
           é.pertencente.a: "BR_Req_de_ELE_SPDA"
           ids.seção.especificação: "especificação"
@@ -15276,7 +14471,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ATE_028
-        classe: BR.P.SPDA
+        classe: BR.I.Elétrica.SPDA
         Fatos:
           é.pertencente.a: "BR_Req_de_ELE_SPDA"
           ids.seção.especificação: "especificação"
@@ -15295,7 +14490,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ATE_029
-        classe: BR.P.SPDA
+        classe: BR.I.Elétrica.SPDA
         Fatos:
           é.pertencente.a: "BR_Req_de_ELE_SPDA"
           ids.seção.especificação: "especificação"
@@ -15313,7 +14508,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ATE_030
-        classe: BR.P.SPDA
+        classe: BR.I.Elétrica.SPDA
         Fatos:
           é.pertencente.a: "BR_Req_de_ELE_SPDA"
           ids.seção.especificação: "especificação"
@@ -15331,7 +14526,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ATE_031
-        classe: BR.P.SPDA
+        classe: BR.I.Elétrica.SPDA
         Fatos:
           é.pertencente.a: "BR_Req_de_ELE_SPDA"
           ids.seção.especificação: "especificação"
@@ -15349,7 +14544,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ATE_032
-        classe: BR.P.SPDA
+        classe: BR.I.Elétrica.SPDA
         Fatos:
           é.pertencente.a: "BR_Req_de_ELE_SPDA"
           ids.seção.especificação: "especificação"
@@ -15367,7 +14562,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ATE_033
-        classe: BR.P.SPDA
+        classe: BR.I.Elétrica.SPDA
         Fatos:
           é.pertencente.a: "BR_Req_de_ELE_SPDA"
           ids.seção.especificação: "especificação"
@@ -15385,7 +14580,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ATE_034
-        classe: BR.P.SPDA
+        classe: BR.I.Elétrica.SPDA
         Fatos:
           é.pertencente.a: "BR_Req_de_ELE_SPDA"
           ids.seção.especificação: "especificação"
@@ -15403,7 +14598,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ATE_035
-        classe: BR.P.SPDA
+        classe: BR.I.Elétrica.SPDA
         Fatos:
           é.pertencente.a: "BR_Req_de_ELE_SPDA"
           ids.seção.especificação: "especificação"
@@ -15422,7 +14617,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ATE_036
-        classe: BR.P.SPDA
+        classe: BR.I.Elétrica.SPDA
         Fatos:
           é.pertencente.a: "BR_Req_de_ELE_SPDA"
           ids.seção.especificação: "especificação"
@@ -15441,7 +14636,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ATE_037
-        classe: BR.P.SPDA
+        classe: BR.I.Elétrica.SPDA
         Fatos:
           é.pertencente.a: "BR_Req_de_ELE_SPDA"
           ids.seção.especificação: "especificação"
@@ -15460,7 +14655,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ATE_038
-        classe: BR.P.SPDA
+        classe: BR.I.Elétrica.SPDA
         Fatos:
           é.pertencente.a: "BR_Req_de_ELE_SPDA"
           ids.seção.especificação: "especificação"
@@ -15479,7 +14674,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ATE_039
-        classe: BR.P.SPDA
+        classe: BR.I.Elétrica.SPDA
         Fatos:
           é.pertencente.a: "BR_Req_de_ELE_SPDA"
           ids.seção.especificação: "especificação"
@@ -15498,7 +14693,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ATE_040
-        classe: BR.P.SPDA
+        classe: BR.I.Elétrica.SPDA
         Fatos:
           é.pertencente.a: "BR_Req_de_ELE_SPDA"
           ids.seção.especificação: "especificação"
@@ -15517,7 +14712,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ATE_041
-        classe: BR.P.SPDA
+        classe: BR.I.Elétrica.SPDA
         Fatos:
           é.pertencente.a: "BR_Req_de_ELE_SPDA"
           ids.seção.especificação: "especificação"
@@ -15536,7 +14731,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ATE_042
-        classe: BR.P.SPDA
+        classe: BR.I.Elétrica.SPDA
         Fatos:
           é.pertencente.a: "BR_Req_de_ELE_SPDA"
           ids.seção.especificação: "especificação"
@@ -15555,7 +14750,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ATE_043
-        classe: BR.P.SPDA
+        classe: BR.I.Elétrica.SPDA
         Fatos:
           é.pertencente.a: "BR_Req_de_ELE_SPDA"
           ids.seção.especificação: "especificação"
@@ -15574,7 +14769,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ATE_044
-        classe: BR.P.SPDA
+        classe: BR.I.Elétrica.SPDA
         Fatos:
           é.pertencente.a: "BR_Req_de_ELE_SPDA"
           ids.seção.especificação: "especificação"
@@ -15593,7 +14788,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ATE_045
-        classe: BR.P.SPDA
+        classe: BR.I.Elétrica.SPDA
         Fatos:
           é.pertencente.a: "BR_Req_de_ELE_SPDA"
           ids.seção.especificação: "especificação"
@@ -15612,7 +14807,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ATE_046
-        classe: BR.P.SPDA
+        classe: BR.I.Elétrica.SPDA
         Fatos:
           é.pertencente.a: "BR_Req_de_ELE_SPDA"
           ids.seção.especificação: "especificação"
@@ -15631,7 +14826,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ATE_047
-        classe: BR.P.SPDA
+        classe: BR.I.Elétrica.SPDA
         Fatos:
           é.pertencente.a: "BR_Req_de_ELE_SPDA"
           ids.seção.especificação: "especificação"
@@ -15650,7 +14845,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ATE_048
-        classe: BR.P.SPDA
+        classe: BR.I.Elétrica.SPDA
         Fatos:
           é.pertencente.a: "BR_Req_de_ELE_SPDA"
           ids.seção.especificação: "especificação"
@@ -15669,7 +14864,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ATE_049
-        classe: BR.P.SPDA
+        classe: BR.I.Elétrica.SPDA
         Fatos:
           é.pertencente.a: "BR_Req_de_ELE_SPDA"
           ids.seção.especificação: "especificação"
@@ -15688,7 +14883,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ATE_050
-        classe: BR.P.SPDA
+        classe: BR.I.Elétrica.SPDA
         Fatos:
           é.pertencente.a: "BR_Req_de_ELE_SPDA"
           ids.seção.especificação: "especificação"
@@ -17900,7 +17095,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CAI_001
-        classe: BR.I.Esgotos.Caixa
+        classe: BR.I.Esgoto.Caixa
         Fatos:
           é.pertencente.a: "BR_Req_de_ESG_Caixas"
           ids.seção.especificação: "especificação"
@@ -17922,7 +17117,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CAI_002
-        classe: BR.I.Esgotos.Caixa
+        classe: BR.I.Esgoto.Caixa
         Fatos:
           é.pertencente.a: "BR_Req_de_ESG_Caixas"
           ids.seção.especificação: "especificação"
@@ -17944,7 +17139,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CAI_003
-        classe: BR.I.Esgotos.Caixa
+        classe: BR.I.Esgoto.Caixa
         Fatos:
           é.pertencente.a: "BR_Req_de_ESG_Caixas"
           ids.seção.especificação: "especificação"
@@ -17966,7 +17161,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CAI_004
-        classe: BR.I.Esgotos.Caixa
+        classe: BR.I.Esgoto.Caixa
         Fatos:
           é.pertencente.a: "BR_Req_de_ESG_Caixas"
           ids.seção.especificação: "especificação"
@@ -17988,7 +17183,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CAI_005
-        classe: BR.I.Esgotos.Caixa
+        classe: BR.I.Esgoto.Caixa
         Fatos:
           é.pertencente.a: "BR_Req_de_ESG_Caixas"
           ids.seção.especificação: "especificação"
@@ -18010,7 +17205,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CAI_006
-        classe: BR.I.Esgotos.Caixa
+        classe: BR.I.Esgoto.Caixa
         Fatos:
           é.pertencente.a: "BR_Req_de_ESG_Caixas"
           ids.seção.especificação: "especificação"
@@ -18032,7 +17227,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CAI_007
-        classe: BR.I.Esgotos.Caixa
+        classe: BR.I.Esgoto.Caixa
         Fatos:
           é.pertencente.a: "BR_Req_de_ESG_Caixas"
           ids.seção.especificação: "especificação"
@@ -18054,7 +17249,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CAI_008
-        classe: BR.I.Esgotos.Caixa
+        classe: BR.I.Esgoto.Caixa
         Fatos:
           é.pertencente.a: "BR_Req_de_ESG_Caixas"
           ids.seção.especificação: "especificação"
@@ -18076,7 +17271,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CAI_009
-        classe: BR.I.Esgotos.Caixa
+        classe: BR.I.Esgoto.Caixa
         Fatos:
           é.pertencente.a: "BR_Req_de_ESG_Caixas"
           ids.seção.especificação: "especificação"
@@ -18096,7 +17291,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CAI_010
-        classe: BR.I.Esgotos.Caixa
+        classe: BR.I.Esgoto.Caixa
         Fatos:
           é.pertencente.a: "BR_Req_de_ESG_Caixas"
           ids.seção.especificação: "especificação"
@@ -18116,7 +17311,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CAI_011
-        classe: BR.I.Esgotos.Caixa
+        classe: BR.I.Esgoto.Caixa
         Fatos:
           é.pertencente.a: "BR_Req_de_ESG_Caixas"
           ids.seção.especificação: "especificação"
@@ -18136,7 +17331,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CAI_012
-        classe: BR.I.Esgotos.Caixa
+        classe: BR.I.Esgoto.Caixa
         Fatos:
           é.pertencente.a: "BR_Req_de_ESG_Caixas"
           ids.seção.especificação: "especificação"
@@ -18156,7 +17351,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CAI_013
-        classe: BR.I.Esgotos.Caixa
+        classe: BR.I.Esgoto.Caixa
         Fatos:
           é.pertencente.a: "BR_Req_de_ESG_Caixas"
           ids.seção.especificação: "especificação"
@@ -18176,7 +17371,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CAI_014
-        classe: BR.I.Esgotos.Caixa
+        classe: BR.I.Esgoto.Caixa
         Fatos:
           é.pertencente.a: "BR_Req_de_ESG_Caixas"
           ids.seção.especificação: "especificação"
@@ -18196,7 +17391,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CAI_015
-        classe: BR.I.Esgotos.Caixa
+        classe: BR.I.Esgoto.Caixa
         Fatos:
           é.pertencente.a: "BR_Req_de_ESG_Caixas"
           ids.seção.especificação: "especificação"
@@ -18216,7 +17411,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CAI_016
-        classe: BR.I.Esgotos.Caixa
+        classe: BR.I.Esgoto.Caixa
         Fatos:
           é.pertencente.a: "BR_Req_de_ESG_Caixas"
           ids.seção.especificação: "especificação"
@@ -18236,7 +17431,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CAI_017
-        classe: BR.I.Esgotos.Caixa
+        classe: BR.I.Esgoto.Caixa
         Fatos:
           é.pertencente.a: "BR_Req_de_ESG_Caixas"
           ids.seção.especificação: "especificação"
@@ -18256,7 +17451,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CAI_018
-        classe: BR.I.Esgotos.Caixa
+        classe: BR.I.Esgoto.Caixa
         Fatos:
           é.pertencente.a: "BR_Req_de_ESG_Caixas"
           ids.seção.especificação: "especificação"
@@ -18276,7 +17471,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CAI_019
-        classe: BR.I.Esgotos.Caixa
+        classe: BR.I.Esgoto.Caixa
         Fatos:
           é.pertencente.a: "BR_Req_de_ESG_Caixas"
           ids.seção.especificação: "especificação"
@@ -18296,7 +17491,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CAI_020
-        classe: BR.I.Esgotos.Caixa
+        classe: BR.I.Esgoto.Caixa
         Fatos:
           é.pertencente.a: "BR_Req_de_ESG_Caixas"
           ids.seção.especificação: "especificação"
@@ -18316,7 +17511,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CAI_021
-        classe: BR.I.Esgotos.Caixa
+        classe: BR.I.Esgoto.Caixa
         Fatos:
           é.pertencente.a: "BR_Req_de_ESG_Caixas"
           ids.seção.especificação: "especificação"
@@ -18336,7 +17531,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CAI_022
-        classe: BR.I.Esgotos.Caixa
+        classe: BR.I.Esgoto.Caixa
         Fatos:
           é.pertencente.a: "BR_Req_de_ESG_Caixas"
           ids.seção.especificação: "especificação"
@@ -18356,7 +17551,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CAI_023
-        classe: BR.I.Esgotos.Caixa
+        classe: BR.I.Esgoto.Caixa
         Fatos:
           é.pertencente.a: "BR_Req_de_ESG_Caixas"
           ids.seção.especificação: "especificação"
@@ -18376,7 +17571,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CAI_024
-        classe: BR.I.Esgotos.Caixa
+        classe: BR.I.Esgoto.Caixa
         Fatos:
           é.pertencente.a: "BR_Req_de_ESG_Caixas"
           ids.seção.especificação: "especificação"
@@ -18396,7 +17591,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CAI_025
-        classe: BR.I.Esgotos.Caixa
+        classe: BR.I.Esgoto.Caixa
         Fatos:
           é.pertencente.a: "BR_Req_de_ESG_Caixas"
           ids.seção.especificação: "especificação"
@@ -18416,7 +17611,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CAI_026
-        classe: BR.I.Esgotos.Caixa
+        classe: BR.I.Esgoto.Caixa
         Fatos:
           é.pertencente.a: "BR_Req_de_ESG_Caixas"
           ids.seção.especificação: "especificação"
@@ -18436,7 +17631,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CAI_027
-        classe: BR.I.Esgotos.Caixa
+        classe: BR.I.Esgoto.Caixa
         Fatos:
           é.pertencente.a: "BR_Req_de_ESG_Caixas"
           ids.seção.especificação: "especificação"
@@ -18456,7 +17651,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CAI_028
-        classe: BR.I.Esgotos.Caixa
+        classe: BR.I.Esgoto.Caixa
         Fatos:
           é.pertencente.a: "BR_Req_de_ESG_Caixas"
           ids.seção.especificação: "especificação"
@@ -18476,7 +17671,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CAI_029
-        classe: BR.I.Esgotos.Caixa
+        classe: BR.I.Esgoto.Caixa
         Fatos:
           é.pertencente.a: "BR_Req_de_ESG_Caixas"
           ids.seção.especificação: "especificação"
@@ -18495,7 +17690,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CAI_030
-        classe: BR.I.Esgotos.Caixa
+        classe: BR.I.Esgoto.Caixa
         Fatos:
           é.pertencente.a: "BR_Req_de_ESG_Caixas"
           ids.seção.especificação: "especificação"
@@ -18514,7 +17709,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CAI_031
-        classe: BR.I.Esgotos.Caixa
+        classe: BR.I.Esgoto.Caixa
         Fatos:
           é.pertencente.a: "BR_Req_de_ESG_Caixas"
           ids.seção.especificação: "especificação"
@@ -18533,7 +17728,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CAI_032
-        classe: BR.I.Esgotos.Caixa
+        classe: BR.I.Esgoto.Caixa
         Fatos:
           é.pertencente.a: "BR_Req_de_ESG_Caixas"
           ids.seção.especificação: "especificação"
@@ -18552,7 +17747,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CAI_033
-        classe: BR.I.Esgotos.Caixa
+        classe: BR.I.Esgoto.Caixa
         Fatos:
           é.pertencente.a: "BR_Req_de_ESG_Caixas"
           ids.seção.especificação: "especificação"
@@ -18571,7 +17766,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CAI_034
-        classe: BR.I.Esgotos.Caixa
+        classe: BR.I.Esgoto.Caixa
         Fatos:
           é.pertencente.a: "BR_Req_de_ESG_Caixas"
           ids.seção.especificação: "especificação"
@@ -18590,7 +17785,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CAI_035
-        classe: BR.I.Esgotos.Caixa
+        classe: BR.I.Esgoto.Caixa
         Fatos:
           é.pertencente.a: "BR_Req_de_ESG_Caixas"
           ids.seção.especificação: "especificação"
@@ -18610,7 +17805,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CAI_036
-        classe: BR.I.Esgotos.Caixa
+        classe: BR.I.Esgoto.Caixa
         Fatos:
           é.pertencente.a: "BR_Req_de_ESG_Caixas"
           ids.seção.especificação: "especificação"
@@ -18630,7 +17825,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CAI_037
-        classe: BR.I.Esgotos.Caixa
+        classe: BR.I.Esgoto.Caixa
         Fatos:
           é.pertencente.a: "BR_Req_de_ESG_Caixas"
           ids.seção.especificação: "especificação"
@@ -18650,7 +17845,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CAI_038
-        classe: BR.I.Esgotos.Caixa
+        classe: BR.I.Esgoto.Caixa
         Fatos:
           é.pertencente.a: "BR_Req_de_ESG_Caixas"
           ids.seção.especificação: "especificação"
@@ -18670,7 +17865,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CAI_039
-        classe: BR.I.Esgotos.Caixa
+        classe: BR.I.Esgoto.Caixa
         Fatos:
           é.pertencente.a: "BR_Req_de_ESG_Caixas"
           ids.seção.especificação: "especificação"
@@ -18690,7 +17885,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CAI_040
-        classe: BR.I.Esgotos.Caixa
+        classe: BR.I.Esgoto.Caixa
         Fatos:
           é.pertencente.a: "BR_Req_de_ESG_Caixas"
           ids.seção.especificação: "especificação"
@@ -18710,7 +17905,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CAI_041
-        classe: BR.I.Esgotos.Caixa
+        classe: BR.I.Esgoto.Caixa
         Fatos:
           é.pertencente.a: "BR_Req_de_ESG_Caixas"
           ids.seção.especificação: "especificação"
@@ -18730,7 +17925,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CAI_042
-        classe: BR.I.Esgotos.Caixa
+        classe: BR.I.Esgoto.Caixa
         Fatos:
           é.pertencente.a: "BR_Req_de_ESG_Caixas"
           ids.seção.especificação: "especificação"
@@ -18750,7 +17945,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CAI_043
-        classe: BR.I.Esgotos.Caixa
+        classe: BR.I.Esgoto.Caixa
         Fatos:
           é.pertencente.a: "BR_Req_de_ESG_Caixas"
           ids.seção.especificação: "especificação"
@@ -18770,7 +17965,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CAI_044
-        classe: BR.I.Esgotos.Caixa
+        classe: BR.I.Esgoto.Caixa
         Fatos:
           é.pertencente.a: "BR_Req_de_ESG_Caixas"
           ids.seção.especificação: "especificação"
@@ -18790,7 +17985,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CAI_045
-        classe: BR.I.Esgotos.Caixa
+        classe: BR.I.Esgoto.Caixa
         Fatos:
           é.pertencente.a: "BR_Req_de_ESG_Caixas"
           ids.seção.especificação: "especificação"
@@ -18810,7 +18005,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CAI_046
-        classe: BR.I.Esgotos.Caixa
+        classe: BR.I.Esgoto.Caixa
         Fatos:
           é.pertencente.a: "BR_Req_de_ESG_Caixas"
           ids.seção.especificação: "especificação"
@@ -18830,7 +18025,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CAI_047
-        classe: BR.I.Esgotos.Caixa
+        classe: BR.I.Esgoto.Caixa
         Fatos:
           é.pertencente.a: "BR_Req_de_ESG_Caixas"
           ids.seção.especificação: "especificação"
@@ -18850,7 +18045,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CAI_048
-        classe: BR.I.Esgotos.Caixa
+        classe: BR.I.Esgoto.Caixa
         Fatos:
           é.pertencente.a: "BR_Req_de_ESG_Caixas"
           ids.seção.especificação: "especificação"
@@ -18870,7 +18065,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CAI_049
-        classe: BR.I.Esgotos.Caixa
+        classe: BR.I.Esgoto.Caixa
         Fatos:
           é.pertencente.a: "BR_Req_de_ESG_Caixas"
           ids.seção.especificação: "especificação"
@@ -18890,7 +18085,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CAI_050
-        classe: BR.I.Esgotos.Caixa
+        classe: BR.I.Esgoto.Caixa
         Fatos:
           é.pertencente.a: "BR_Req_de_ESG_Caixas"
           ids.seção.especificação: "especificação"
@@ -18910,7 +18105,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CAI_051
-        classe: BR.I.Esgotos.Caixa
+        classe: BR.I.Esgoto.Caixa
         Fatos:
           é.pertencente.a: "BR_Req_de_ESG_Caixas"
           ids.seção.especificação: "especificação"
@@ -18930,7 +18125,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CAI_052
-        classe: BR.I.Esgotos.Caixa
+        classe: BR.I.Esgoto.Caixa
         Fatos:
           é.pertencente.a: "BR_Req_de_ESG_Caixas"
           ids.seção.especificação: "especificação"
@@ -18963,7 +18158,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESG_001
-        classe: BR.I.Esgotos.Tubo
+        classe: BR.I.Tubulação.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Esgotos"
           ids.seção.especificação: "especificação"
@@ -18985,7 +18180,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESG_002
-        classe: BR.I.Esgotos.Tubo
+        classe: BR.I.Tubulação.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Esgotos"
           ids.seção.especificação: "especificação"
@@ -19007,7 +18202,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESG_003
-        classe: BR.I.Esgotos.Tubo
+        classe: BR.I.Tubulação.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Esgotos"
           ids.seção.especificação: "especificação"
@@ -19029,7 +18224,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESG_004
-        classe: BR.I.Esgotos.Tubo
+        classe: BR.I.Tubulação.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Esgotos"
           ids.seção.especificação: "especificação"
@@ -19051,7 +18246,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESG_005
-        classe: BR.I.Esgotos.Tubo
+        classe: BR.I.Tubulação.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Esgotos"
           ids.seção.especificação: "especificação"
@@ -19073,7 +18268,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESG_006
-        classe: BR.I.Esgotos.Tubo
+        classe: BR.I.Tubulação.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Esgotos"
           ids.seção.especificação: "especificação"
@@ -19095,7 +18290,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESG_007
-        classe: BR.I.Esgotos.Tubo
+        classe: BR.I.Tubulação.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Esgotos"
           ids.seção.especificação: "especificação"
@@ -19117,7 +18312,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESG_008
-        classe: BR.I.Esgotos.Tubo
+        classe: BR.I.Tubulação.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Esgotos"
           ids.seção.especificação: "especificação"
@@ -19139,7 +18334,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESG_009
-        classe: BR.I.Esgotos.Tubo
+        classe: BR.I.Tubulação.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Esgotos"
           ids.seção.especificação: "especificação"
@@ -19159,7 +18354,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESG_010
-        classe: BR.I.Esgotos.Tubo
+        classe: BR.I.Tubulação.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Esgotos"
           ids.seção.especificação: "especificação"
@@ -19179,7 +18374,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESG_011
-        classe: BR.I.Esgotos.Tubo
+        classe: BR.I.Tubulação.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Esgotos"
           ids.seção.especificação: "especificação"
@@ -19199,7 +18394,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESG_012
-        classe: BR.I.Esgotos.Tubo
+        classe: BR.I.Tubulação.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Esgotos"
           ids.seção.especificação: "especificação"
@@ -19219,7 +18414,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESG_013
-        classe: BR.I.Esgotos.Tubo
+        classe: BR.I.Tubulação.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Esgotos"
           ids.seção.especificação: "especificação"
@@ -19239,7 +18434,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESG_014
-        classe: BR.I.Esgotos.Tubo
+        classe: BR.I.Tubulação.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Esgotos"
           ids.seção.especificação: "especificação"
@@ -19259,7 +18454,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESG_015
-        classe: BR.I.Esgotos.Tubo
+        classe: BR.I.Tubulação.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Esgotos"
           ids.seção.especificação: "especificação"
@@ -19279,7 +18474,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESG_016
-        classe: BR.I.Esgotos.Tubo
+        classe: BR.I.Tubulação.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Esgotos"
           ids.seção.especificação: "especificação"
@@ -19299,7 +18494,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESG_017
-        classe: BR.I.Esgotos.Tubo
+        classe: BR.I.Tubulação.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Esgotos"
           ids.seção.especificação: "especificação"
@@ -19319,7 +18514,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESG_018
-        classe: BR.I.Esgotos.Tubo
+        classe: BR.I.Tubulação.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Esgotos"
           ids.seção.especificação: "especificação"
@@ -19339,7 +18534,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESG_019
-        classe: BR.I.Esgotos.Tubo
+        classe: BR.I.Tubulação.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Esgotos"
           ids.seção.especificação: "especificação"
@@ -19359,7 +18554,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESG_020
-        classe: BR.I.Esgotos.Tubo
+        classe: BR.I.Tubulação.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Esgotos"
           ids.seção.especificação: "especificação"
@@ -19379,7 +18574,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESG_021
-        classe: BR.I.Esgotos.Tubo
+        classe: BR.I.Tubulação.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Esgotos"
           ids.seção.especificação: "especificação"
@@ -19399,7 +18594,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESG_022
-        classe: BR.I.Esgotos.Tubo
+        classe: BR.I.Tubulação.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Esgotos"
           ids.seção.especificação: "especificação"
@@ -19419,7 +18614,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESG_023
-        classe: BR.I.Esgotos.Tubo
+        classe: BR.I.Tubulação.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Esgotos"
           ids.seção.especificação: "especificação"
@@ -19439,7 +18634,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESG_024
-        classe: BR.I.Esgotos.Tubo
+        classe: BR.I.Tubulação.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Esgotos"
           ids.seção.especificação: "especificação"
@@ -19459,7 +18654,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESG_025
-        classe: BR.I.Esgotos.Tubo
+        classe: BR.I.Tubulação.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Esgotos"
           ids.seção.especificação: "especificação"
@@ -19479,7 +18674,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESG_026
-        classe: BR.I.Esgotos.Tubo
+        classe: BR.I.Tubulação.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Esgotos"
           ids.seção.especificação: "especificação"
@@ -19499,7 +18694,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESG_027
-        classe: BR.I.Esgotos.Tubo
+        classe: BR.I.Tubulação.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Esgotos"
           ids.seção.especificação: "especificação"
@@ -19519,7 +18714,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESG_028
-        classe: BR.I.Esgotos.Tubo
+        classe: BR.I.Tubulação.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Esgotos"
           ids.seção.especificação: "especificação"
@@ -19539,7 +18734,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESG_029
-        classe: BR.I.Esgotos.Tubo
+        classe: BR.I.Tubulação.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Esgotos"
           ids.seção.especificação: "especificação"
@@ -19558,7 +18753,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESG_030
-        classe: BR.I.Esgotos.Tubo
+        classe: BR.I.Tubulação.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Esgotos"
           ids.seção.especificação: "especificação"
@@ -19577,7 +18772,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESG_031
-        classe: BR.I.Esgotos.Tubo
+        classe: BR.I.Tubulação.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Esgotos"
           ids.seção.especificação: "especificação"
@@ -19596,7 +18791,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESG_032
-        classe: BR.I.Esgotos.Tubo
+        classe: BR.I.Tubulação.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Esgotos"
           ids.seção.especificação: "especificação"
@@ -19615,7 +18810,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESG_033
-        classe: BR.I.Esgotos.Tubo
+        classe: BR.I.Tubulação.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Esgotos"
           ids.seção.especificação: "especificação"
@@ -19634,7 +18829,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESG_034
-        classe: BR.I.Esgotos.Tubo
+        classe: BR.I.Tubulação.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Esgotos"
           ids.seção.especificação: "especificação"
@@ -19653,7 +18848,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESG_035
-        classe: BR.I.Esgotos.Tubo
+        classe: BR.I.Tubulação.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Esgotos"
           ids.seção.especificação: "especificação"
@@ -19673,7 +18868,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESG_036
-        classe: BR.I.Esgotos.Tubo
+        classe: BR.I.Tubulação.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Esgotos"
           ids.seção.especificação: "especificação"
@@ -19693,7 +18888,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESG_037
-        classe: BR.I.Esgotos.Tubo
+        classe: BR.I.Tubulação.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Esgotos"
           ids.seção.especificação: "especificação"
@@ -19713,7 +18908,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESG_038
-        classe: BR.I.Esgotos.Tubo
+        classe: BR.I.Tubulação.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Esgotos"
           ids.seção.especificação: "especificação"
@@ -19733,7 +18928,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESG_039
-        classe: BR.I.Esgotos.Tubo
+        classe: BR.I.Tubulação.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Esgotos"
           ids.seção.especificação: "especificação"
@@ -19753,7 +18948,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESG_040
-        classe: BR.I.Esgotos.Tubo
+        classe: BR.I.Tubulação.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Esgotos"
           ids.seção.especificação: "especificação"
@@ -19773,7 +18968,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESG_041
-        classe: BR.I.Esgotos.Tubo
+        classe: BR.I.Tubulação.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Esgotos"
           ids.seção.especificação: "especificação"
@@ -19793,7 +18988,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESG_042
-        classe: BR.I.Esgotos.Tubo
+        classe: BR.I.Tubulação.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Esgotos"
           ids.seção.especificação: "especificação"
@@ -19813,7 +19008,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESG_043
-        classe: BR.I.Esgotos.Tubo
+        classe: BR.I.Tubulação.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Esgotos"
           ids.seção.especificação: "especificação"
@@ -19833,7 +19028,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESG_044
-        classe: BR.I.Esgotos.Tubo
+        classe: BR.I.Tubulação.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Esgotos"
           ids.seção.especificação: "especificação"
@@ -19853,7 +19048,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESG_045
-        classe: BR.I.Esgotos.Tubo
+        classe: BR.I.Tubulação.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Esgotos"
           ids.seção.especificação: "especificação"
@@ -19873,7 +19068,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESG_046
-        classe: BR.I.Esgotos.Tubo
+        classe: BR.I.Tubulação.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Esgotos"
           ids.seção.especificação: "especificação"
@@ -19893,7 +19088,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESG_047
-        classe: BR.I.Esgotos.Tubo
+        classe: BR.I.Tubulação.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Esgotos"
           ids.seção.especificação: "especificação"
@@ -19913,7 +19108,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESG_048
-        classe: BR.I.Esgotos.Tubo
+        classe: BR.I.Tubulação.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Esgotos"
           ids.seção.especificação: "especificação"
@@ -19935,7 +19130,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESG_049
-        classe: BR.I.Esgotos.Tubo
+        classe: BR.I.Tubulação.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Esgotos"
           ids.seção.especificação: "especificação"
@@ -19957,7 +19152,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESG_050
-        classe: BR.I.Esgotos.Tubo
+        classe: BR.I.Tubulação.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Esgotos"
           ids.seção.especificação: "especificação"
@@ -19979,7 +19174,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESG_051
-        classe: BR.I.Esgotos.Tubo
+        classe: BR.I.Tubulação.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Esgotos"
           ids.seção.especificação: "especificação"
@@ -20001,7 +19196,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESG_052
-        classe: BR.I.Esgotos.Tubo
+        classe: BR.I.Tubulação.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Esgotos"
           ids.seção.especificação: "especificação"
@@ -20023,7 +19218,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESG_053
-        classe: BR.I.Esgotos.Tubo
+        classe: BR.I.Tubulação.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Esgotos"
           ids.seção.especificação: "especificação"
@@ -20045,7 +19240,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESG_054
-        classe: BR.I.Esgotos.Tubo
+        classe: BR.I.Tubulação.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Esgotos"
           ids.seção.especificação: "especificação"
@@ -20067,7 +19262,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESG_055
-        classe: BR.I.Esgotos.Tubo
+        classe: BR.I.Tubulação.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Esgotos"
           ids.seção.especificação: "especificação"
@@ -20089,7 +19284,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESG_056
-        classe: BR.I.Esgotos.Tubo
+        classe: BR.I.Tubulação.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Esgotos"
           ids.seção.especificação: "especificação"
@@ -20111,7 +19306,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESG_057
-        classe: BR.I.Esgotos.Tubo
+        classe: BR.I.Tubulação.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Esgotos"
           ids.seção.especificação: "especificação"
@@ -20133,7 +19328,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESG_058
-        classe: BR.I.Esgotos.Tubo
+        classe: BR.I.Tubulação.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Esgotos"
           ids.seção.especificação: "especificação"
@@ -20155,7 +19350,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESG_059
-        classe: BR.I.Esgotos.Tubo
+        classe: BR.I.Tubulação.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Esgotos"
           ids.seção.especificação: "especificação"
@@ -20177,7 +19372,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ESG_060
-        classe: BR.I.Esgotos.Tubo
+        classe: BR.I.Tubulação.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Esgotos"
           ids.seção.especificação: "especificação"
@@ -20212,7 +19407,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CNX_001
-        classe: BR.I.Hidráulica.Conexão
+        classe: BR.I.Tubulação.Conexão
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Conexões"
           ids.seção.especificação: "especificação"
@@ -20233,7 +19428,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CNX_002
-        classe: BR.I.Hidráulica.Conexão
+        classe: BR.I.Tubulação.Conexão
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Conexões"
           ids.seção.especificação: "especificação"
@@ -20254,7 +19449,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CNX_003
-        classe: BR.I.Hidráulica.Conexão
+        classe: BR.I.Tubulação.Conexão
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Conexões"
           ids.seção.especificação: "especificação"
@@ -20275,7 +19470,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CNX_004
-        classe: BR.I.Hidráulica.Conexão
+        classe: BR.I.Tubulação.Conexão
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Conexões"
           ids.seção.especificação: "especificação"
@@ -20296,7 +19491,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CNX_005
-        classe: BR.I.Hidráulica.Conexão
+        classe: BR.I.Tubulação.Conexão
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Conexões"
           ids.seção.especificação: "especificação"
@@ -20317,7 +19512,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CNX_006
-        classe: BR.I.Hidráulica.Conexão
+        classe: BR.I.Tubulação.Conexão
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Conexões"
           ids.seção.especificação: "especificação"
@@ -20338,7 +19533,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CNX_007
-        classe: BR.I.Hidráulica.Conexão
+        classe: BR.I.Tubulação.Conexão
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Conexões"
           ids.seção.especificação: "especificação"
@@ -20359,7 +19554,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CNX_008
-        classe: BR.I.Hidráulica.Conexão
+        classe: BR.I.Tubulação.Conexão
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Conexões"
           ids.seção.especificação: "especificação"
@@ -20380,7 +19575,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CNX_009
-        classe: BR.I.Hidráulica.Conexão
+        classe: BR.I.Tubulação.Conexão
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Conexões"
           ids.seção.especificação: "especificação"
@@ -20399,7 +19594,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CNX_010
-        classe: BR.I.Hidráulica.Conexão
+        classe: BR.I.Tubulação.Conexão
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Conexões"
           ids.seção.especificação: "especificação"
@@ -20418,7 +19613,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CNX_011
-        classe: BR.I.Hidráulica.Conexão
+        classe: BR.I.Tubulação.Conexão
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Conexões"
           ids.seção.especificação: "especificação"
@@ -20437,7 +19632,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CNX_012
-        classe: BR.I.Hidráulica.Conexão
+        classe: BR.I.Tubulação.Conexão
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Conexões"
           ids.seção.especificação: "especificação"
@@ -20456,7 +19651,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CNX_013
-        classe: BR.I.Hidráulica.Conexão
+        classe: BR.I.Tubulação.Conexão
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Conexões"
           ids.seção.especificação: "especificação"
@@ -20475,7 +19670,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CNX_014
-        classe: BR.I.Hidráulica.Conexão
+        classe: BR.I.Tubulação.Conexão
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Conexões"
           ids.seção.especificação: "especificação"
@@ -20494,7 +19689,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CNX_015
-        classe: BR.I.Hidráulica.Conexão
+        classe: BR.I.Tubulação.Conexão
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Conexões"
           ids.seção.especificação: "especificação"
@@ -20513,7 +19708,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CNX_016
-        classe: BR.I.Hidráulica.Conexão
+        classe: BR.I.Tubulação.Conexão
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Conexões"
           ids.seção.especificação: "especificação"
@@ -20532,7 +19727,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CNX_017
-        classe: BR.I.Hidráulica.Conexão
+        classe: BR.I.Tubulação.Conexão
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Conexões"
           ids.seção.especificação: "especificação"
@@ -20551,7 +19746,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CNX_018
-        classe: BR.I.Hidráulica.Conexão
+        classe: BR.I.Tubulação.Conexão
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Conexões"
           ids.seção.especificação: "especificação"
@@ -20570,7 +19765,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CNX_019
-        classe: BR.I.Hidráulica.Conexão
+        classe: BR.I.Tubulação.Conexão
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Conexões"
           ids.seção.especificação: "especificação"
@@ -20589,7 +19784,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CNX_020
-        classe: BR.I.Hidráulica.Conexão
+        classe: BR.I.Tubulação.Conexão
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Conexões"
           ids.seção.especificação: "especificação"
@@ -20608,7 +19803,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CNX_021
-        classe: BR.I.Hidráulica.Conexão
+        classe: BR.I.Tubulação.Conexão
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Conexões"
           ids.seção.especificação: "especificação"
@@ -20627,7 +19822,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CNX_022
-        classe: BR.I.Hidráulica.Conexão
+        classe: BR.I.Tubulação.Conexão
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Conexões"
           ids.seção.especificação: "especificação"
@@ -20646,7 +19841,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CNX_023
-        classe: BR.I.Hidráulica.Conexão
+        classe: BR.I.Tubulação.Conexão
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Conexões"
           ids.seção.especificação: "especificação"
@@ -20665,7 +19860,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CNX_024
-        classe: BR.I.Hidráulica.Conexão
+        classe: BR.I.Tubulação.Conexão
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Conexões"
           ids.seção.especificação: "especificação"
@@ -20684,7 +19879,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CNX_025
-        classe: BR.I.Hidráulica.Conexão
+        classe: BR.I.Tubulação.Conexão
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Conexões"
           ids.seção.especificação: "especificação"
@@ -20703,7 +19898,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CNX_026
-        classe: BR.I.Hidráulica.Conexão
+        classe: BR.I.Tubulação.Conexão
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Conexões"
           ids.seção.especificação: "especificação"
@@ -20722,7 +19917,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CNX_027
-        classe: BR.I.Hidráulica.Conexão
+        classe: BR.I.Tubulação.Conexão
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Conexões"
           ids.seção.especificação: "especificação"
@@ -20741,7 +19936,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CNX_028
-        classe: BR.I.Hidráulica.Conexão
+        classe: BR.I.Tubulação.Conexão
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Conexões"
           ids.seção.especificação: "especificação"
@@ -20760,7 +19955,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CNX_029
-        classe: BR.I.Hidráulica.Conexão
+        classe: BR.I.Tubulação.Conexão
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Conexões"
           ids.seção.especificação: "especificação"
@@ -20778,7 +19973,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CNX_030
-        classe: BR.I.Hidráulica.Conexão
+        classe: BR.I.Tubulação.Conexão
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Conexões"
           ids.seção.especificação: "especificação"
@@ -20796,7 +19991,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CNX_031
-        classe: BR.I.Hidráulica.Conexão
+        classe: BR.I.Tubulação.Conexão
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Conexões"
           ids.seção.especificação: "especificação"
@@ -20814,7 +20009,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CNX_032
-        classe: BR.I.Hidráulica.Conexão
+        classe: BR.I.Tubulação.Conexão
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Conexões"
           ids.seção.especificação: "especificação"
@@ -20832,7 +20027,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CNX_033
-        classe: BR.I.Hidráulica.Conexão
+        classe: BR.I.Tubulação.Conexão
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Conexões"
           ids.seção.especificação: "especificação"
@@ -20850,7 +20045,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CNX_034
-        classe: BR.I.Hidráulica.Conexão
+        classe: BR.I.Tubulação.Conexão
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Conexões"
           ids.seção.especificação: "especificação"
@@ -20868,7 +20063,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CNX_035
-        classe: BR.I.Hidráulica.Conexão
+        classe: BR.I.Tubulação.Conexão
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Conexões"
           ids.seção.especificação: "especificação"
@@ -20887,7 +20082,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CNX_036
-        classe: BR.I.Hidráulica.Conexão
+        classe: BR.I.Tubulação.Conexão
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Conexões"
           ids.seção.especificação: "especificação"
@@ -20906,7 +20101,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CNX_037
-        classe: BR.I.Hidráulica.Conexão
+        classe: BR.I.Tubulação.Conexão
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Conexões"
           ids.seção.especificação: "especificação"
@@ -20925,7 +20120,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CNX_038
-        classe: BR.I.Hidráulica.Conexão
+        classe: BR.I.Tubulação.Conexão
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Conexões"
           ids.seção.especificação: "especificação"
@@ -20944,7 +20139,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CNX_039
-        classe: BR.I.Hidráulica.Conexão
+        classe: BR.I.Tubulação.Conexão
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Conexões"
           ids.seção.especificação: "especificação"
@@ -20963,7 +20158,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CNX_040
-        classe: BR.I.Hidráulica.Conexão
+        classe: BR.I.Tubulação.Conexão
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Conexões"
           ids.seção.especificação: "especificação"
@@ -20982,7 +20177,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CNX_041
-        classe: BR.I.Hidráulica.Conexão
+        classe: BR.I.Tubulação.Conexão
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Conexões"
           ids.seção.especificação: "especificação"
@@ -21001,7 +20196,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CNX_042
-        classe: BR.I.Hidráulica.Conexão
+        classe: BR.I.Tubulação.Conexão
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Conexões"
           ids.seção.especificação: "especificação"
@@ -21020,7 +20215,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CNX_043
-        classe: BR.I.Hidráulica.Conexão
+        classe: BR.I.Tubulação.Conexão
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Conexões"
           ids.seção.especificação: "especificação"
@@ -21039,7 +20234,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CNX_044
-        classe: BR.I.Hidráulica.Conexão
+        classe: BR.I.Tubulação.Conexão
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Conexões"
           ids.seção.especificação: "especificação"
@@ -21058,7 +20253,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CNX_045
-        classe: BR.I.Hidráulica.Conexão
+        classe: BR.I.Tubulação.Conexão
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Conexões"
           ids.seção.especificação: "especificação"
@@ -21077,7 +20272,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CNX_046
-        classe: BR.I.Hidráulica.Conexão
+        classe: BR.I.Tubulação.Conexão
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Conexões"
           ids.seção.especificação: "especificação"
@@ -21096,7 +20291,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CNX_047
-        classe: BR.I.Hidráulica.Conexão
+        classe: BR.I.Tubulação.Conexão
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Conexões"
           ids.seção.especificação: "especificação"
@@ -21115,7 +20310,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CNX_048
-        classe: BR.I.Hidráulica.Conexão
+        classe: BR.I.Tubulação.Conexão
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Conexões"
           ids.seção.especificação: "especificação"
@@ -21134,7 +20329,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CNX_049
-        classe: BR.I.Hidráulica.Conexão
+        classe: BR.I.Tubulação.Conexão
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Conexões"
           ids.seção.especificação: "especificação"
@@ -21153,7 +20348,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CNX_050
-        classe: BR.I.Hidráulica.Conexão
+        classe: BR.I.Tubulação.Conexão
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Conexões"
           ids.seção.especificação: "especificação"
@@ -21172,7 +20367,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_CNX_051
-        classe: BR.I.Hidráulica.Conexão
+        classe: BR.I.Tubulação.Conexão
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Conexões"
           ids.seção.especificação: "especificação"
@@ -21204,7 +20399,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_VAL_001
-        classe: BR.I.Hidráulica.Registro
+        classe: BR.I.Tubulação.Válvula
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Válvulas"
           ids.seção.especificação: "especificação"
@@ -21225,7 +20420,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_VAL_002
-        classe: BR.I.Hidráulica.Registro
+        classe: BR.I.Tubulação.Válvula
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Válvulas"
           ids.seção.especificação: "especificação"
@@ -21246,7 +20441,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_VAL_003
-        classe: BR.I.Hidráulica.Registro
+        classe: BR.I.Tubulação.Válvula
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Válvulas"
           ids.seção.especificação: "especificação"
@@ -21267,7 +20462,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_VAL_004
-        classe: BR.I.Hidráulica.Registro
+        classe: BR.I.Tubulação.Válvula
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Válvulas"
           ids.seção.especificação: "especificação"
@@ -21288,7 +20483,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_VAL_005
-        classe: BR.I.Hidráulica.Registro
+        classe: BR.I.Tubulação.Válvula
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Válvulas"
           ids.seção.especificação: "especificação"
@@ -21309,7 +20504,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_VAL_006
-        classe: BR.I.Hidráulica.Registro
+        classe: BR.I.Tubulação.Válvula
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Válvulas"
           ids.seção.especificação: "especificação"
@@ -21330,7 +20525,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_VAL_007
-        classe: BR.I.Hidráulica.Registro
+        classe: BR.I.Tubulação.Válvula
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Válvulas"
           ids.seção.especificação: "especificação"
@@ -21351,7 +20546,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_VAL_008
-        classe: BR.I.Hidráulica.Registro
+        classe: BR.I.Tubulação.Válvula
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Válvulas"
           ids.seção.especificação: "especificação"
@@ -21372,7 +20567,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_VAL_009
-        classe: BR.I.Hidráulica.Registro
+        classe: BR.I.Tubulação.Válvula
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Válvulas"
           ids.seção.especificação: "especificação"
@@ -21391,7 +20586,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_VAL_010
-        classe: BR.I.Hidráulica.Registro
+        classe: BR.I.Tubulação.Válvula
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Válvulas"
           ids.seção.especificação: "especificação"
@@ -21410,7 +20605,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_VAL_011
-        classe: BR.I.Hidráulica.Registro
+        classe: BR.I.Tubulação.Válvula
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Válvulas"
           ids.seção.especificação: "especificação"
@@ -21429,7 +20624,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_VAL_012
-        classe: BR.I.Hidráulica.Registro
+        classe: BR.I.Tubulação.Válvula
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Válvulas"
           ids.seção.especificação: "especificação"
@@ -21448,7 +20643,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_VAL_013
-        classe: BR.I.Hidráulica.Registro
+        classe: BR.I.Tubulação.Válvula
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Válvulas"
           ids.seção.especificação: "especificação"
@@ -21467,7 +20662,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_VAL_014
-        classe: BR.I.Hidráulica.Registro
+        classe: BR.I.Tubulação.Válvula
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Válvulas"
           ids.seção.especificação: "especificação"
@@ -21486,7 +20681,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_VAL_015
-        classe: BR.I.Hidráulica.Registro
+        classe: BR.I.Tubulação.Válvula
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Válvulas"
           ids.seção.especificação: "especificação"
@@ -21505,7 +20700,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_VAL_016
-        classe: BR.I.Hidráulica.Registro
+        classe: BR.I.Tubulação.Válvula
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Válvulas"
           ids.seção.especificação: "especificação"
@@ -21524,7 +20719,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_VAL_017
-        classe: BR.I.Hidráulica.Registro
+        classe: BR.I.Tubulação.Válvula
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Válvulas"
           ids.seção.especificação: "especificação"
@@ -21543,7 +20738,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_VAL_018
-        classe: BR.I.Hidráulica.Registro
+        classe: BR.I.Tubulação.Válvula
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Válvulas"
           ids.seção.especificação: "especificação"
@@ -21562,7 +20757,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_VAL_019
-        classe: BR.I.Hidráulica.Registro
+        classe: BR.I.Tubulação.Válvula
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Válvulas"
           ids.seção.especificação: "especificação"
@@ -21581,7 +20776,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_VAL_020
-        classe: BR.I.Hidráulica.Registro
+        classe: BR.I.Tubulação.Válvula
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Válvulas"
           ids.seção.especificação: "especificação"
@@ -21600,7 +20795,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_VAL_021
-        classe: BR.I.Hidráulica.Registro
+        classe: BR.I.Tubulação.Válvula
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Válvulas"
           ids.seção.especificação: "especificação"
@@ -21619,7 +20814,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_VAL_022
-        classe: BR.I.Hidráulica.Registro
+        classe: BR.I.Tubulação.Válvula
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Válvulas"
           ids.seção.especificação: "especificação"
@@ -21638,7 +20833,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_VAL_023
-        classe: BR.I.Hidráulica.Registro
+        classe: BR.I.Tubulação.Válvula
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Válvulas"
           ids.seção.especificação: "especificação"
@@ -21657,7 +20852,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_VAL_024
-        classe: BR.I.Hidráulica.Registro
+        classe: BR.I.Tubulação.Válvula
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Válvulas"
           ids.seção.especificação: "especificação"
@@ -21676,7 +20871,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_VAL_025
-        classe: BR.I.Hidráulica.Registro
+        classe: BR.I.Tubulação.Válvula
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Válvulas"
           ids.seção.especificação: "especificação"
@@ -21695,7 +20890,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_VAL_026
-        classe: BR.I.Hidráulica.Registro
+        classe: BR.I.Tubulação.Válvula
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Válvulas"
           ids.seção.especificação: "especificação"
@@ -21714,7 +20909,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_VAL_027
-        classe: BR.I.Hidráulica.Registro
+        classe: BR.I.Tubulação.Válvula
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Válvulas"
           ids.seção.especificação: "especificação"
@@ -21733,7 +20928,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_VAL_028
-        classe: BR.I.Hidráulica.Registro
+        classe: BR.I.Tubulação.Válvula
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Válvulas"
           ids.seção.especificação: "especificação"
@@ -21752,7 +20947,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_VAL_029
-        classe: BR.I.Hidráulica.Registro
+        classe: BR.I.Tubulação.Válvula
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Válvulas"
           ids.seção.especificação: "especificação"
@@ -21770,7 +20965,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_VAL_030
-        classe: BR.I.Hidráulica.Registro
+        classe: BR.I.Tubulação.Válvula
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Válvulas"
           ids.seção.especificação: "especificação"
@@ -21788,7 +20983,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_VAL_031
-        classe: BR.I.Hidráulica.Registro
+        classe: BR.I.Tubulação.Válvula
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Válvulas"
           ids.seção.especificação: "especificação"
@@ -21806,7 +21001,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_VAL_032
-        classe: BR.I.Hidráulica.Registro
+        classe: BR.I.Tubulação.Válvula
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Válvulas"
           ids.seção.especificação: "especificação"
@@ -21824,7 +21019,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_VAL_033
-        classe: BR.I.Hidráulica.Registro
+        classe: BR.I.Tubulação.Válvula
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Válvulas"
           ids.seção.especificação: "especificação"
@@ -21842,7 +21037,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_VAL_034
-        classe: BR.I.Hidráulica.Registro
+        classe: BR.I.Tubulação.Válvula
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Válvulas"
           ids.seção.especificação: "especificação"
@@ -21860,7 +21055,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_VAL_035
-        classe: BR.I.Hidráulica.Registro
+        classe: BR.I.Tubulação.Válvula
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Válvulas"
           ids.seção.especificação: "especificação"
@@ -21879,7 +21074,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_VAL_036
-        classe: BR.I.Hidráulica.Registro
+        classe: BR.I.Tubulação.Válvula
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Válvulas"
           ids.seção.especificação: "especificação"
@@ -21898,7 +21093,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_VAL_037
-        classe: BR.I.Hidráulica.Registro
+        classe: BR.I.Tubulação.Válvula
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Válvulas"
           ids.seção.especificação: "especificação"
@@ -21917,7 +21112,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_VAL_038
-        classe: BR.I.Hidráulica.Registro
+        classe: BR.I.Tubulação.Válvula
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Válvulas"
           ids.seção.especificação: "especificação"
@@ -21936,7 +21131,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_VAL_039
-        classe: BR.I.Hidráulica.Registro
+        classe: BR.I.Tubulação.Válvula
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Válvulas"
           ids.seção.especificação: "especificação"
@@ -21955,7 +21150,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_VAL_040
-        classe: BR.I.Hidráulica.Registro
+        classe: BR.I.Tubulação.Válvula
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Válvulas"
           ids.seção.especificação: "especificação"
@@ -21974,7 +21169,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_VAL_041
-        classe: BR.I.Hidráulica.Registro
+        classe: BR.I.Tubulação.Válvula
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Válvulas"
           ids.seção.especificação: "especificação"
@@ -21993,7 +21188,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_VAL_042
-        classe: BR.I.Hidráulica.Registro
+        classe: BR.I.Tubulação.Válvula
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Válvulas"
           ids.seção.especificação: "especificação"
@@ -22012,7 +21207,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_VAL_043
-        classe: BR.I.Hidráulica.Registro
+        classe: BR.I.Tubulação.Válvula
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Válvulas"
           ids.seção.especificação: "especificação"
@@ -22031,7 +21226,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_VAL_044
-        classe: BR.I.Hidráulica.Registro
+        classe: BR.I.Tubulação.Válvula
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Válvulas"
           ids.seção.especificação: "especificação"
@@ -22050,7 +21245,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_VAL_045
-        classe: BR.I.Hidráulica.Registro
+        classe: BR.I.Tubulação.Válvula
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Válvulas"
           ids.seção.especificação: "especificação"
@@ -22069,7 +21264,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_VAL_046
-        classe: BR.I.Hidráulica.Registro
+        classe: BR.I.Tubulação.Válvula
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Válvulas"
           ids.seção.especificação: "especificação"
@@ -22088,7 +21283,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_VAL_047
-        classe: BR.I.Hidráulica.Registro
+        classe: BR.I.Tubulação.Válvula
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Válvulas"
           ids.seção.especificação: "especificação"
@@ -22107,7 +21302,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_VAL_048
-        classe: BR.I.Hidráulica.Registro
+        classe: BR.I.Tubulação.Válvula
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Válvulas"
           ids.seção.especificação: "especificação"
@@ -22128,7 +21323,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_VAL_049
-        classe: BR.I.Hidráulica.Registro
+        classe: BR.I.Tubulação.Válvula
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Válvulas"
           ids.seção.especificação: "especificação"
@@ -22149,7 +21344,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_VAL_050
-        classe: BR.I.Hidráulica.Registro
+        classe: BR.I.Tubulação.Válvula
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Válvulas"
           ids.seção.especificação: "especificação"
@@ -22183,7 +21378,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_RES_001
-        classe: BR.I.Hidráulica.Reserva
+        classe: BR.I.Tubulação.Reservatório
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Reservatórios"
           ids.seção.especificação: "especificação"
@@ -22205,7 +21400,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_RES_002
-        classe: BR.I.Hidráulica.Reserva
+        classe: BR.I.Tubulação.Reservatório
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Reservatórios"
           ids.seção.especificação: "especificação"
@@ -22227,7 +21422,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_RES_003
-        classe: BR.I.Hidráulica.Reserva
+        classe: BR.I.Tubulação.Reservatório
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Reservatórios"
           ids.seção.especificação: "especificação"
@@ -22249,7 +21444,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_RES_004
-        classe: BR.I.Hidráulica.Reserva
+        classe: BR.I.Tubulação.Reservatório
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Reservatórios"
           ids.seção.especificação: "especificação"
@@ -22271,7 +21466,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_RES_005
-        classe: BR.I.Hidráulica.Reserva
+        classe: BR.I.Tubulação.Reservatório
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Reservatórios"
           ids.seção.especificação: "especificação"
@@ -22293,7 +21488,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_RES_006
-        classe: BR.I.Hidráulica.Reserva
+        classe: BR.I.Tubulação.Reservatório
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Reservatórios"
           ids.seção.especificação: "especificação"
@@ -22315,7 +21510,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_RES_007
-        classe: BR.I.Hidráulica.Reserva
+        classe: BR.I.Tubulação.Reservatório
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Reservatórios"
           ids.seção.especificação: "especificação"
@@ -22337,7 +21532,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_RES_008
-        classe: BR.I.Hidráulica.Reserva
+        classe: BR.I.Tubulação.Reservatório
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Reservatórios"
           ids.seção.especificação: "especificação"
@@ -22359,7 +21554,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_RES_009
-        classe: BR.I.Hidráulica.Reserva
+        classe: BR.I.Tubulação.Reservatório
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Reservatórios"
           ids.seção.especificação: "especificação"
@@ -22379,7 +21574,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_RES_010
-        classe: BR.I.Hidráulica.Reserva
+        classe: BR.I.Tubulação.Reservatório
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Reservatórios"
           ids.seção.especificação: "especificação"
@@ -22399,7 +21594,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_RES_011
-        classe: BR.I.Hidráulica.Reserva
+        classe: BR.I.Tubulação.Reservatório
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Reservatórios"
           ids.seção.especificação: "especificação"
@@ -22419,7 +21614,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_RES_012
-        classe: BR.I.Hidráulica.Reserva
+        classe: BR.I.Tubulação.Reservatório
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Reservatórios"
           ids.seção.especificação: "especificação"
@@ -22439,7 +21634,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_RES_013
-        classe: BR.I.Hidráulica.Reserva
+        classe: BR.I.Tubulação.Reservatório
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Reservatórios"
           ids.seção.especificação: "especificação"
@@ -22459,7 +21654,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_RES_014
-        classe: BR.I.Hidráulica.Reserva
+        classe: BR.I.Tubulação.Reservatório
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Reservatórios"
           ids.seção.especificação: "especificação"
@@ -22479,7 +21674,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_RES_015
-        classe: BR.I.Hidráulica.Reserva
+        classe: BR.I.Tubulação.Reservatório
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Reservatórios"
           ids.seção.especificação: "especificação"
@@ -22499,7 +21694,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_RES_016
-        classe: BR.I.Hidráulica.Reserva
+        classe: BR.I.Tubulação.Reservatório
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Reservatórios"
           ids.seção.especificação: "especificação"
@@ -22519,7 +21714,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_RES_017
-        classe: BR.I.Hidráulica.Reserva
+        classe: BR.I.Tubulação.Reservatório
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Reservatórios"
           ids.seção.especificação: "especificação"
@@ -22539,7 +21734,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_RES_018
-        classe: BR.I.Hidráulica.Reserva
+        classe: BR.I.Tubulação.Reservatório
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Reservatórios"
           ids.seção.especificação: "especificação"
@@ -22559,7 +21754,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_RES_019
-        classe: BR.I.Hidráulica.Reserva
+        classe: BR.I.Tubulação.Reservatório
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Reservatórios"
           ids.seção.especificação: "especificação"
@@ -22579,7 +21774,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_RES_020
-        classe: BR.I.Hidráulica.Reserva
+        classe: BR.I.Tubulação.Reservatório
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Reservatórios"
           ids.seção.especificação: "especificação"
@@ -22599,7 +21794,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_RES_021
-        classe: BR.I.Hidráulica.Reserva
+        classe: BR.I.Tubulação.Reservatório
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Reservatórios"
           ids.seção.especificação: "especificação"
@@ -22619,7 +21814,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_RES_022
-        classe: BR.I.Hidráulica.Reserva
+        classe: BR.I.Tubulação.Reservatório
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Reservatórios"
           ids.seção.especificação: "especificação"
@@ -22639,7 +21834,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_RES_023
-        classe: BR.I.Hidráulica.Reserva
+        classe: BR.I.Tubulação.Reservatório
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Reservatórios"
           ids.seção.especificação: "especificação"
@@ -22659,7 +21854,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_RES_024
-        classe: BR.I.Hidráulica.Reserva
+        classe: BR.I.Tubulação.Reservatório
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Reservatórios"
           ids.seção.especificação: "especificação"
@@ -22679,7 +21874,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_RES_025
-        classe: BR.I.Hidráulica.Reserva
+        classe: BR.I.Tubulação.Reservatório
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Reservatórios"
           ids.seção.especificação: "especificação"
@@ -22699,7 +21894,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_RES_026
-        classe: BR.I.Hidráulica.Reserva
+        classe: BR.I.Tubulação.Reservatório
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Reservatórios"
           ids.seção.especificação: "especificação"
@@ -22719,7 +21914,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_RES_027
-        classe: BR.I.Hidráulica.Reserva
+        classe: BR.I.Tubulação.Reservatório
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Reservatórios"
           ids.seção.especificação: "especificação"
@@ -22739,7 +21934,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_RES_028
-        classe: BR.I.Hidráulica.Reserva
+        classe: BR.I.Tubulação.Reservatório
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Reservatórios"
           ids.seção.especificação: "especificação"
@@ -22759,7 +21954,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_RES_029
-        classe: BR.I.Hidráulica.Reserva
+        classe: BR.I.Tubulação.Reservatório
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Reservatórios"
           ids.seção.especificação: "especificação"
@@ -22778,7 +21973,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_RES_030
-        classe: BR.I.Hidráulica.Reserva
+        classe: BR.I.Tubulação.Reservatório
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Reservatórios"
           ids.seção.especificação: "especificação"
@@ -22797,7 +21992,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_RES_031
-        classe: BR.I.Hidráulica.Reserva
+        classe: BR.I.Tubulação.Reservatório
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Reservatórios"
           ids.seção.especificação: "especificação"
@@ -22816,7 +22011,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_RES_032
-        classe: BR.I.Hidráulica.Reserva
+        classe: BR.I.Tubulação.Reservatório
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Reservatórios"
           ids.seção.especificação: "especificação"
@@ -22835,7 +22030,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_RES_033
-        classe: BR.I.Hidráulica.Reserva
+        classe: BR.I.Tubulação.Reservatório
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Reservatórios"
           ids.seção.especificação: "especificação"
@@ -22854,7 +22049,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_RES_034
-        classe: BR.I.Hidráulica.Reserva
+        classe: BR.I.Tubulação.Reservatório
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Reservatórios"
           ids.seção.especificação: "especificação"
@@ -22873,7 +22068,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_RES_035
-        classe: BR.I.Hidráulica.Reserva
+        classe: BR.I.Tubulação.Reservatório
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Reservatórios"
           ids.seção.especificação: "especificação"
@@ -22893,7 +22088,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_RES_036
-        classe: BR.I.Hidráulica.Reserva
+        classe: BR.I.Tubulação.Reservatório
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Reservatórios"
           ids.seção.especificação: "especificação"
@@ -22913,7 +22108,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_RES_037
-        classe: BR.I.Hidráulica.Reserva
+        classe: BR.I.Tubulação.Reservatório
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Reservatórios"
           ids.seção.especificação: "especificação"
@@ -22933,7 +22128,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_RES_038
-        classe: BR.I.Hidráulica.Reserva
+        classe: BR.I.Tubulação.Reservatório
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Reservatórios"
           ids.seção.especificação: "especificação"
@@ -22953,7 +22148,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_RES_039
-        classe: BR.I.Hidráulica.Reserva
+        classe: BR.I.Tubulação.Reservatório
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Reservatórios"
           ids.seção.especificação: "especificação"
@@ -22973,7 +22168,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_RES_040
-        classe: BR.I.Hidráulica.Reserva
+        classe: BR.I.Tubulação.Reservatório
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Reservatórios"
           ids.seção.especificação: "especificação"
@@ -22993,7 +22188,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_RES_041
-        classe: BR.I.Hidráulica.Reserva
+        classe: BR.I.Tubulação.Reservatório
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Reservatórios"
           ids.seção.especificação: "especificação"
@@ -23013,7 +22208,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_RES_042
-        classe: BR.I.Hidráulica.Reserva
+        classe: BR.I.Tubulação.Reservatório
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Reservatórios"
           ids.seção.especificação: "especificação"
@@ -23033,7 +22228,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_RES_043
-        classe: BR.I.Hidráulica.Reserva
+        classe: BR.I.Tubulação.Reservatório
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Reservatórios"
           ids.seção.especificação: "especificação"
@@ -23053,7 +22248,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_RES_044
-        classe: BR.I.Hidráulica.Reserva
+        classe: BR.I.Tubulação.Reservatório
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Reservatórios"
           ids.seção.especificação: "especificação"
@@ -23073,7 +22268,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_RES_045
-        classe: BR.I.Hidráulica.Reserva
+        classe: BR.I.Tubulação.Reservatório
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Reservatórios"
           ids.seção.especificação: "especificação"
@@ -23093,7 +22288,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_RES_046
-        classe: BR.I.Hidráulica.Reserva
+        classe: BR.I.Tubulação.Reservatório
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Reservatórios"
           ids.seção.especificação: "especificação"
@@ -23113,7 +22308,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_RES_047
-        classe: BR.I.Hidráulica.Reserva
+        classe: BR.I.Tubulação.Reservatório
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Reservatórios"
           ids.seção.especificação: "especificação"
@@ -23133,7 +22328,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_RES_048
-        classe: BR.I.Hidráulica.Reserva
+        classe: BR.I.Tubulação.Reservatório
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Reservatórios"
           ids.seção.especificação: "especificação"
@@ -23153,7 +22348,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_RES_049
-        classe: BR.I.Hidráulica.Reserva
+        classe: BR.I.Tubulação.Reservatório
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Reservatórios"
           ids.seção.especificação: "especificação"
@@ -23175,7 +22370,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_RES_050
-        classe: BR.I.Hidráulica.Reserva
+        classe: BR.I.Tubulação.Reservatório
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Reservatórios"
           ids.seção.especificação: "especificação"
@@ -23197,7 +22392,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_RES_051
-        classe: BR.I.Hidráulica.Reserva
+        classe: BR.I.Tubulação.Reservatório
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Reservatórios"
           ids.seção.especificação: "especificação"
@@ -23219,7 +22414,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_RES_052
-        classe: BR.I.Hidráulica.Reserva
+        classe: BR.I.Tubulação.Reservatório
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Reservatórios"
           ids.seção.especificação: "especificação"
@@ -23254,7 +22449,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TUB_001
-        classe: BR.I.Hidráulica.Tubo
+        classe: BR.I.Tubulação.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Hidráulicas"
           ids.seção.especificação: "especificação"
@@ -23276,7 +22471,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TUB_002
-        classe: BR.I.Hidráulica.Tubo
+        classe: BR.I.Tubulação.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Hidráulicas"
           ids.seção.especificação: "especificação"
@@ -23298,7 +22493,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TUB_003
-        classe: BR.I.Hidráulica.Tubo
+        classe: BR.I.Tubulação.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Hidráulicas"
           ids.seção.especificação: "especificação"
@@ -23320,7 +22515,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TUB_004
-        classe: BR.I.Hidráulica.Tubo
+        classe: BR.I.Tubulação.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Hidráulicas"
           ids.seção.especificação: "especificação"
@@ -23342,7 +22537,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TUB_005
-        classe: BR.I.Hidráulica.Tubo
+        classe: BR.I.Tubulação.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Hidráulicas"
           ids.seção.especificação: "especificação"
@@ -23364,7 +22559,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TUB_006
-        classe: BR.I.Hidráulica.Tubo
+        classe: BR.I.Tubulação.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Hidráulicas"
           ids.seção.especificação: "especificação"
@@ -23386,7 +22581,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TUB_007
-        classe: BR.I.Hidráulica.Tubo
+        classe: BR.I.Tubulação.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Hidráulicas"
           ids.seção.especificação: "especificação"
@@ -23408,7 +22603,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TUB_008
-        classe: BR.I.Hidráulica.Tubo
+        classe: BR.I.Tubulação.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Hidráulicas"
           ids.seção.especificação: "especificação"
@@ -23430,7 +22625,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TUB_009
-        classe: BR.I.Hidráulica.Tubo
+        classe: BR.I.Tubulação.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Hidráulicas"
           ids.seção.especificação: "especificação"
@@ -23450,7 +22645,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TUB_010
-        classe: BR.I.Hidráulica.Tubo
+        classe: BR.I.Tubulação.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Hidráulicas"
           ids.seção.especificação: "especificação"
@@ -23470,7 +22665,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TUB_011
-        classe: BR.I.Hidráulica.Tubo
+        classe: BR.I.Tubulação.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Hidráulicas"
           ids.seção.especificação: "especificação"
@@ -23490,7 +22685,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TUB_012
-        classe: BR.I.Hidráulica.Tubo
+        classe: BR.I.Tubulação.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Hidráulicas"
           ids.seção.especificação: "especificação"
@@ -23510,7 +22705,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TUB_013
-        classe: BR.I.Hidráulica.Tubo
+        classe: BR.I.Tubulação.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Hidráulicas"
           ids.seção.especificação: "especificação"
@@ -23530,7 +22725,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TUB_014
-        classe: BR.I.Hidráulica.Tubo
+        classe: BR.I.Tubulação.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Hidráulicas"
           ids.seção.especificação: "especificação"
@@ -23550,7 +22745,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TUB_015
-        classe: BR.I.Hidráulica.Tubo
+        classe: BR.I.Tubulação.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Hidráulicas"
           ids.seção.especificação: "especificação"
@@ -23570,7 +22765,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TUB_016
-        classe: BR.I.Hidráulica.Tubo
+        classe: BR.I.Tubulação.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Hidráulicas"
           ids.seção.especificação: "especificação"
@@ -23590,7 +22785,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TUB_017
-        classe: BR.I.Hidráulica.Tubo
+        classe: BR.I.Tubulação.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Hidráulicas"
           ids.seção.especificação: "especificação"
@@ -23610,7 +22805,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TUB_018
-        classe: BR.I.Hidráulica.Tubo
+        classe: BR.I.Tubulação.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Hidráulicas"
           ids.seção.especificação: "especificação"
@@ -23630,7 +22825,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TUB_019
-        classe: BR.I.Hidráulica.Tubo
+        classe: BR.I.Tubulação.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Hidráulicas"
           ids.seção.especificação: "especificação"
@@ -23650,7 +22845,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TUB_020
-        classe: BR.I.Hidráulica.Tubo
+        classe: BR.I.Tubulação.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Hidráulicas"
           ids.seção.especificação: "especificação"
@@ -23670,7 +22865,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TUB_021
-        classe: BR.I.Hidráulica.Tubo
+        classe: BR.I.Tubulação.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Hidráulicas"
           ids.seção.especificação: "especificação"
@@ -23690,7 +22885,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TUB_022
-        classe: BR.I.Hidráulica.Tubo
+        classe: BR.I.Tubulação.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Hidráulicas"
           ids.seção.especificação: "especificação"
@@ -23710,7 +22905,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TUB_023
-        classe: BR.I.Hidráulica.Tubo
+        classe: BR.I.Tubulação.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Hidráulicas"
           ids.seção.especificação: "especificação"
@@ -23730,7 +22925,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TUB_024
-        classe: BR.I.Hidráulica.Tubo
+        classe: BR.I.Tubulação.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Hidráulicas"
           ids.seção.especificação: "especificação"
@@ -23750,7 +22945,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TUB_025
-        classe: BR.I.Hidráulica.Tubo
+        classe: BR.I.Tubulação.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Hidráulicas"
           ids.seção.especificação: "especificação"
@@ -23770,7 +22965,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TUB_026
-        classe: BR.I.Hidráulica.Tubo
+        classe: BR.I.Tubulação.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Hidráulicas"
           ids.seção.especificação: "especificação"
@@ -23790,7 +22985,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TUB_027
-        classe: BR.I.Hidráulica.Tubo
+        classe: BR.I.Tubulação.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Hidráulicas"
           ids.seção.especificação: "especificação"
@@ -23810,7 +23005,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TUB_028
-        classe: BR.I.Hidráulica.Tubo
+        classe: BR.I.Tubulação.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Hidráulicas"
           ids.seção.especificação: "especificação"
@@ -23830,7 +23025,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TUB_029
-        classe: BR.I.Hidráulica.Tubo
+        classe: BR.I.Tubulação.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Hidráulicas"
           ids.seção.especificação: "especificação"
@@ -23849,7 +23044,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TUB_030
-        classe: BR.I.Hidráulica.Tubo
+        classe: BR.I.Tubulação.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Hidráulicas"
           ids.seção.especificação: "especificação"
@@ -23868,7 +23063,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TUB_031
-        classe: BR.I.Hidráulica.Tubo
+        classe: BR.I.Tubulação.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Hidráulicas"
           ids.seção.especificação: "especificação"
@@ -23887,7 +23082,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TUB_032
-        classe: BR.I.Hidráulica.Tubo
+        classe: BR.I.Tubulação.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Hidráulicas"
           ids.seção.especificação: "especificação"
@@ -23906,7 +23101,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TUB_033
-        classe: BR.I.Hidráulica.Tubo
+        classe: BR.I.Tubulação.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Hidráulicas"
           ids.seção.especificação: "especificação"
@@ -23925,7 +23120,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TUB_034
-        classe: BR.I.Hidráulica.Tubo
+        classe: BR.I.Tubulação.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Hidráulicas"
           ids.seção.especificação: "especificação"
@@ -23944,7 +23139,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TUB_035
-        classe: BR.I.Hidráulica.Tubo
+        classe: BR.I.Tubulação.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Hidráulicas"
           ids.seção.especificação: "especificação"
@@ -23964,7 +23159,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TUB_036
-        classe: BR.I.Hidráulica.Tubo
+        classe: BR.I.Tubulação.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Hidráulicas"
           ids.seção.especificação: "especificação"
@@ -23984,7 +23179,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TUB_037
-        classe: BR.I.Hidráulica.Tubo
+        classe: BR.I.Tubulação.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Hidráulicas"
           ids.seção.especificação: "especificação"
@@ -24004,7 +23199,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TUB_038
-        classe: BR.I.Hidráulica.Tubo
+        classe: BR.I.Tubulação.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Hidráulicas"
           ids.seção.especificação: "especificação"
@@ -24024,7 +23219,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TUB_039
-        classe: BR.I.Hidráulica.Tubo
+        classe: BR.I.Tubulação.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Hidráulicas"
           ids.seção.especificação: "especificação"
@@ -24044,7 +23239,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TUB_040
-        classe: BR.I.Hidráulica.Tubo
+        classe: BR.I.Tubulação.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Hidráulicas"
           ids.seção.especificação: "especificação"
@@ -24064,7 +23259,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TUB_041
-        classe: BR.I.Hidráulica.Tubo
+        classe: BR.I.Tubulação.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Hidráulicas"
           ids.seção.especificação: "especificação"
@@ -24084,7 +23279,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TUB_042
-        classe: BR.I.Hidráulica.Tubo
+        classe: BR.I.Tubulação.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Hidráulicas"
           ids.seção.especificação: "especificação"
@@ -24104,7 +23299,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TUB_043
-        classe: BR.I.Hidráulica.Tubo
+        classe: BR.I.Tubulação.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Hidráulicas"
           ids.seção.especificação: "especificação"
@@ -24124,7 +23319,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TUB_044
-        classe: BR.I.Hidráulica.Tubo
+        classe: BR.I.Tubulação.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Hidráulicas"
           ids.seção.especificação: "especificação"
@@ -24144,7 +23339,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TUB_045
-        classe: BR.I.Hidráulica.Tubo
+        classe: BR.I.Tubulação.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Hidráulicas"
           ids.seção.especificação: "especificação"
@@ -24164,7 +23359,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TUB_046
-        classe: BR.I.Hidráulica.Tubo
+        classe: BR.I.Tubulação.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Hidráulicas"
           ids.seção.especificação: "especificação"
@@ -24184,7 +23379,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TUB_047
-        classe: BR.I.Hidráulica.Tubo
+        classe: BR.I.Tubulação.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Hidráulicas"
           ids.seção.especificação: "especificação"
@@ -24204,7 +23399,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TUB_048
-        classe: BR.I.Hidráulica.Tubo
+        classe: BR.I.Tubulação.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Hidráulicas"
           ids.seção.especificação: "especificação"
@@ -24225,7 +23420,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TUB_049
-        classe: BR.I.Hidráulica.Tubo
+        classe: BR.I.Tubulação.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Hidráulicas"
           ids.seção.especificação: "especificação"
@@ -24246,7 +23441,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TUB_050
-        classe: BR.I.Hidráulica.Tubo
+        classe: BR.I.Tubulação.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Hidráulicas"
           ids.seção.especificação: "especificação"
@@ -24267,7 +23462,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TUB_051
-        classe: BR.I.Hidráulica.Tubo
+        classe: BR.I.Tubulação.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Hidráulicas"
           ids.seção.especificação: "especificação"
@@ -24288,7 +23483,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TUB_052
-        classe: BR.I.Hidráulica.Tubo
+        classe: BR.I.Tubulação.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Hidráulicas"
           ids.seção.especificação: "especificação"
@@ -24310,7 +23505,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TUB_053
-        classe: BR.I.Hidráulica.Tubo
+        classe: BR.I.Tubulação.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Hidráulicas"
           ids.seção.especificação: "especificação"
@@ -24332,7 +23527,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TUB_054
-        classe: BR.I.Hidráulica.Tubo
+        classe: BR.I.Tubulação.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Hidráulicas"
           ids.seção.especificação: "especificação"
@@ -24354,7 +23549,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TUB_055
-        classe: BR.I.Hidráulica.Tubo
+        classe: BR.I.Tubulação.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Hidráulicas"
           ids.seção.especificação: "especificação"
@@ -24376,7 +23571,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TUB_056
-        classe: BR.I.Hidráulica.Tubo
+        classe: BR.I.Tubulação.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Hidráulicas"
           ids.seção.especificação: "especificação"
@@ -24398,7 +23593,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TUB_057
-        classe: BR.I.Hidráulica.Tubo
+        classe: BR.I.Tubulação.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Hidráulicas"
           ids.seção.especificação: "especificação"
@@ -24420,7 +23615,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TUB_058
-        classe: BR.I.Hidráulica.Tubo
+        classe: BR.I.Tubulação.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Hidráulicas"
           ids.seção.especificação: "especificação"
@@ -24442,7 +23637,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TUB_059
-        classe: BR.I.Hidráulica.Tubo
+        classe: BR.I.Tubulação.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Hidráulicas"
           ids.seção.especificação: "especificação"
@@ -24464,7 +23659,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TUB_060
-        classe: BR.I.Hidráulica.Tubo
+        classe: BR.I.Tubulação.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Hidráulicas"
           ids.seção.especificação: "especificação"
@@ -24486,7 +23681,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TUB_061
-        classe: BR.I.Hidráulica.Tubo
+        classe: BR.I.Tubulação.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Hidráulicas"
           ids.seção.especificação: "especificação"
@@ -24508,7 +23703,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TUB_062
-        classe: BR.I.Hidráulica.Tubo
+        classe: BR.I.Tubulação.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Hidráulicas"
           ids.seção.especificação: "especificação"
@@ -24530,7 +23725,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TUB_063
-        classe: BR.I.Hidráulica.Tubo
+        classe: BR.I.Tubulação.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Hidráulicas"
           ids.seção.especificação: "especificação"
@@ -24552,7 +23747,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_TUB_064
-        classe: BR.I.Hidráulica.Tubo
+        classe: BR.I.Tubulação.Tubo
         Fatos:
           é.pertencente.a: "BR_Req_de_TUB_Hidráulicas"
           ids.seção.especificação: "especificação"
@@ -24587,7 +23782,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ICB_001
-        classe: BR.P.Incêndio.Combate
+        classe: BR.I.Incêndio.Combate
         Fatos:
           é.pertencente.a: "BR_Req_de_INC_Combate"
           ids.seção.especificação: "especificação"
@@ -24609,7 +23804,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ICB_002
-        classe: BR.P.Incêndio.Combate
+        classe: BR.I.Incêndio.Combate
         Fatos:
           é.pertencente.a: "BR_Req_de_INC_Combate"
           ids.seção.especificação: "especificação"
@@ -24631,7 +23826,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ICB_003
-        classe: BR.P.Incêndio.Combate
+        classe: BR.I.Incêndio.Combate
         Fatos:
           é.pertencente.a: "BR_Req_de_INC_Combate"
           ids.seção.especificação: "especificação"
@@ -24653,7 +23848,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ICB_004
-        classe: BR.P.Incêndio.Combate
+        classe: BR.I.Incêndio.Combate
         Fatos:
           é.pertencente.a: "BR_Req_de_INC_Combate"
           ids.seção.especificação: "especificação"
@@ -24675,7 +23870,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ICB_005
-        classe: BR.P.Incêndio.Combate
+        classe: BR.I.Incêndio.Combate
         Fatos:
           é.pertencente.a: "BR_Req_de_INC_Combate"
           ids.seção.especificação: "especificação"
@@ -24697,7 +23892,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ICB_006
-        classe: BR.P.Incêndio.Combate
+        classe: BR.I.Incêndio.Combate
         Fatos:
           é.pertencente.a: "BR_Req_de_INC_Combate"
           ids.seção.especificação: "especificação"
@@ -24719,7 +23914,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ICB_007
-        classe: BR.P.Incêndio.Combate
+        classe: BR.I.Incêndio.Combate
         Fatos:
           é.pertencente.a: "BR_Req_de_INC_Combate"
           ids.seção.especificação: "especificação"
@@ -24741,7 +23936,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ICB_008
-        classe: BR.P.Incêndio.Combate
+        classe: BR.I.Incêndio.Combate
         Fatos:
           é.pertencente.a: "BR_Req_de_INC_Combate"
           ids.seção.especificação: "especificação"
@@ -24763,7 +23958,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ICB_009
-        classe: BR.P.Incêndio.Combate
+        classe: BR.I.Incêndio.Combate
         Fatos:
           é.pertencente.a: "BR_Req_de_INC_Combate"
           ids.seção.especificação: "especificação"
@@ -24783,7 +23978,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ICB_010
-        classe: BR.P.Incêndio.Combate
+        classe: BR.I.Incêndio.Combate
         Fatos:
           é.pertencente.a: "BR_Req_de_INC_Combate"
           ids.seção.especificação: "especificação"
@@ -24803,7 +23998,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ICB_011
-        classe: BR.P.Incêndio.Combate
+        classe: BR.I.Incêndio.Combate
         Fatos:
           é.pertencente.a: "BR_Req_de_INC_Combate"
           ids.seção.especificação: "especificação"
@@ -24823,7 +24018,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ICB_012
-        classe: BR.P.Incêndio.Combate
+        classe: BR.I.Incêndio.Combate
         Fatos:
           é.pertencente.a: "BR_Req_de_INC_Combate"
           ids.seção.especificação: "especificação"
@@ -24843,7 +24038,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ICB_013
-        classe: BR.P.Incêndio.Combate
+        classe: BR.I.Incêndio.Combate
         Fatos:
           é.pertencente.a: "BR_Req_de_INC_Combate"
           ids.seção.especificação: "especificação"
@@ -24863,7 +24058,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ICB_014
-        classe: BR.P.Incêndio.Combate
+        classe: BR.I.Incêndio.Combate
         Fatos:
           é.pertencente.a: "BR_Req_de_INC_Combate"
           ids.seção.especificação: "especificação"
@@ -24883,7 +24078,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ICB_015
-        classe: BR.P.Incêndio.Combate
+        classe: BR.I.Incêndio.Combate
         Fatos:
           é.pertencente.a: "BR_Req_de_INC_Combate"
           ids.seção.especificação: "especificação"
@@ -24903,7 +24098,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ICB_016
-        classe: BR.P.Incêndio.Combate
+        classe: BR.I.Incêndio.Combate
         Fatos:
           é.pertencente.a: "BR_Req_de_INC_Combate"
           ids.seção.especificação: "especificação"
@@ -24923,7 +24118,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ICB_017
-        classe: BR.P.Incêndio.Combate
+        classe: BR.I.Incêndio.Combate
         Fatos:
           é.pertencente.a: "BR_Req_de_INC_Combate"
           ids.seção.especificação: "especificação"
@@ -24943,7 +24138,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ICB_018
-        classe: BR.P.Incêndio.Combate
+        classe: BR.I.Incêndio.Combate
         Fatos:
           é.pertencente.a: "BR_Req_de_INC_Combate"
           ids.seção.especificação: "especificação"
@@ -24963,7 +24158,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ICB_019
-        classe: BR.P.Incêndio.Combate
+        classe: BR.I.Incêndio.Combate
         Fatos:
           é.pertencente.a: "BR_Req_de_INC_Combate"
           ids.seção.especificação: "especificação"
@@ -24983,7 +24178,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ICB_020
-        classe: BR.P.Incêndio.Combate
+        classe: BR.I.Incêndio.Combate
         Fatos:
           é.pertencente.a: "BR_Req_de_INC_Combate"
           ids.seção.especificação: "especificação"
@@ -25003,7 +24198,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ICB_021
-        classe: BR.P.Incêndio.Combate
+        classe: BR.I.Incêndio.Combate
         Fatos:
           é.pertencente.a: "BR_Req_de_INC_Combate"
           ids.seção.especificação: "especificação"
@@ -25023,7 +24218,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ICB_022
-        classe: BR.P.Incêndio.Combate
+        classe: BR.I.Incêndio.Combate
         Fatos:
           é.pertencente.a: "BR_Req_de_INC_Combate"
           ids.seção.especificação: "especificação"
@@ -25043,7 +24238,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ICB_023
-        classe: BR.P.Incêndio.Combate
+        classe: BR.I.Incêndio.Combate
         Fatos:
           é.pertencente.a: "BR_Req_de_INC_Combate"
           ids.seção.especificação: "especificação"
@@ -25063,7 +24258,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ICB_024
-        classe: BR.P.Incêndio.Combate
+        classe: BR.I.Incêndio.Combate
         Fatos:
           é.pertencente.a: "BR_Req_de_INC_Combate"
           ids.seção.especificação: "especificação"
@@ -25083,7 +24278,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ICB_025
-        classe: BR.P.Incêndio.Combate
+        classe: BR.I.Incêndio.Combate
         Fatos:
           é.pertencente.a: "BR_Req_de_INC_Combate"
           ids.seção.especificação: "especificação"
@@ -25103,7 +24298,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ICB_026
-        classe: BR.P.Incêndio.Combate
+        classe: BR.I.Incêndio.Combate
         Fatos:
           é.pertencente.a: "BR_Req_de_INC_Combate"
           ids.seção.especificação: "especificação"
@@ -25123,7 +24318,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ICB_027
-        classe: BR.P.Incêndio.Combate
+        classe: BR.I.Incêndio.Combate
         Fatos:
           é.pertencente.a: "BR_Req_de_INC_Combate"
           ids.seção.especificação: "especificação"
@@ -25143,7 +24338,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ICB_028
-        classe: BR.P.Incêndio.Combate
+        classe: BR.I.Incêndio.Combate
         Fatos:
           é.pertencente.a: "BR_Req_de_INC_Combate"
           ids.seção.especificação: "especificação"
@@ -25163,7 +24358,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ICB_029
-        classe: BR.P.Incêndio.Combate
+        classe: BR.I.Incêndio.Combate
         Fatos:
           é.pertencente.a: "BR_Req_de_INC_Combate"
           ids.seção.especificação: "especificação"
@@ -25182,7 +24377,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ICB_030
-        classe: BR.P.Incêndio.Combate
+        classe: BR.I.Incêndio.Combate
         Fatos:
           é.pertencente.a: "BR_Req_de_INC_Combate"
           ids.seção.especificação: "especificação"
@@ -25201,7 +24396,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ICB_031
-        classe: BR.P.Incêndio.Combate
+        classe: BR.I.Incêndio.Combate
         Fatos:
           é.pertencente.a: "BR_Req_de_INC_Combate"
           ids.seção.especificação: "especificação"
@@ -25220,7 +24415,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ICB_032
-        classe: BR.P.Incêndio.Combate
+        classe: BR.I.Incêndio.Combate
         Fatos:
           é.pertencente.a: "BR_Req_de_INC_Combate"
           ids.seção.especificação: "especificação"
@@ -25239,7 +24434,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ICB_033
-        classe: BR.P.Incêndio.Combate
+        classe: BR.I.Incêndio.Combate
         Fatos:
           é.pertencente.a: "BR_Req_de_INC_Combate"
           ids.seção.especificação: "especificação"
@@ -25258,7 +24453,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ICB_034
-        classe: BR.P.Incêndio.Combate
+        classe: BR.I.Incêndio.Combate
         Fatos:
           é.pertencente.a: "BR_Req_de_INC_Combate"
           ids.seção.especificação: "especificação"
@@ -25277,7 +24472,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ICB_035
-        classe: BR.P.Incêndio.Combate
+        classe: BR.I.Incêndio.Combate
         Fatos:
           é.pertencente.a: "BR_Req_de_INC_Combate"
           ids.seção.especificação: "especificação"
@@ -25297,7 +24492,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ICB_036
-        classe: BR.P.Incêndio.Combate
+        classe: BR.I.Incêndio.Combate
         Fatos:
           é.pertencente.a: "BR_Req_de_INC_Combate"
           ids.seção.especificação: "especificação"
@@ -25317,7 +24512,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ICB_037
-        classe: BR.P.Incêndio.Combate
+        classe: BR.I.Incêndio.Combate
         Fatos:
           é.pertencente.a: "BR_Req_de_INC_Combate"
           ids.seção.especificação: "especificação"
@@ -25337,7 +24532,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ICB_038
-        classe: BR.P.Incêndio.Combate
+        classe: BR.I.Incêndio.Combate
         Fatos:
           é.pertencente.a: "BR_Req_de_INC_Combate"
           ids.seção.especificação: "especificação"
@@ -25357,7 +24552,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ICB_039
-        classe: BR.P.Incêndio.Combate
+        classe: BR.I.Incêndio.Combate
         Fatos:
           é.pertencente.a: "BR_Req_de_INC_Combate"
           ids.seção.especificação: "especificação"
@@ -25377,7 +24572,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ICB_040
-        classe: BR.P.Incêndio.Combate
+        classe: BR.I.Incêndio.Combate
         Fatos:
           é.pertencente.a: "BR_Req_de_INC_Combate"
           ids.seção.especificação: "especificação"
@@ -25397,7 +24592,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ICB_041
-        classe: BR.P.Incêndio.Combate
+        classe: BR.I.Incêndio.Combate
         Fatos:
           é.pertencente.a: "BR_Req_de_INC_Combate"
           ids.seção.especificação: "especificação"
@@ -25417,7 +24612,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ICB_042
-        classe: BR.P.Incêndio.Combate
+        classe: BR.I.Incêndio.Combate
         Fatos:
           é.pertencente.a: "BR_Req_de_INC_Combate"
           ids.seção.especificação: "especificação"
@@ -25437,7 +24632,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ICB_043
-        classe: BR.P.Incêndio.Combate
+        classe: BR.I.Incêndio.Combate
         Fatos:
           é.pertencente.a: "BR_Req_de_INC_Combate"
           ids.seção.especificação: "especificação"
@@ -25457,7 +24652,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ICB_044
-        classe: BR.P.Incêndio.Combate
+        classe: BR.I.Incêndio.Combate
         Fatos:
           é.pertencente.a: "BR_Req_de_INC_Combate"
           ids.seção.especificação: "especificação"
@@ -25477,7 +24672,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ICB_045
-        classe: BR.P.Incêndio.Combate
+        classe: BR.I.Incêndio.Combate
         Fatos:
           é.pertencente.a: "BR_Req_de_INC_Combate"
           ids.seção.especificação: "especificação"
@@ -25497,7 +24692,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ICB_046
-        classe: BR.P.Incêndio.Combate
+        classe: BR.I.Incêndio.Combate
         Fatos:
           é.pertencente.a: "BR_Req_de_INC_Combate"
           ids.seção.especificação: "especificação"
@@ -25517,7 +24712,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ICB_047
-        classe: BR.P.Incêndio.Combate
+        classe: BR.I.Incêndio.Combate
         Fatos:
           é.pertencente.a: "BR_Req_de_INC_Combate"
           ids.seção.especificação: "especificação"
@@ -25537,7 +24732,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ICB_048
-        classe: BR.P.Incêndio.Combate
+        classe: BR.I.Incêndio.Combate
         Fatos:
           é.pertencente.a: "BR_Req_de_INC_Combate"
           ids.seção.especificação: "especificação"
@@ -25557,7 +24752,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ICB_049
-        classe: BR.P.Incêndio.Combate
+        classe: BR.I.Incêndio.Combate
         Fatos:
           é.pertencente.a: "BR_Req_de_INC_Combate"
           ids.seção.especificação: "especificação"
@@ -25577,7 +24772,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ICB_050
-        classe: BR.P.Incêndio.Combate
+        classe: BR.I.Incêndio.Combate
         Fatos:
           é.pertencente.a: "BR_Req_de_INC_Combate"
           ids.seção.especificação: "especificação"
@@ -25597,7 +24792,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ICB_051
-        classe: BR.P.Incêndio.Combate
+        classe: BR.I.Incêndio.Combate
         Fatos:
           é.pertencente.a: "BR_Req_de_INC_Combate"
           ids.seção.especificação: "especificação"
@@ -25617,7 +24812,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_ICB_052
-        classe: BR.P.Incêndio.Combate
+        classe: BR.I.Incêndio.Combate
         Fatos:
           é.pertencente.a: "BR_Req_de_INC_Combate"
           ids.seção.especificação: "especificação"
@@ -25650,7 +24845,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_IDT_001
-        classe: BR.P.Incêndio.Detector
+        classe: BR.I.Incêndio.Detector
         Fatos:
           é.pertencente.a: "BR_Req_de_INC_Deteccão"
           ids.seção.especificação: "especificação"
@@ -25672,7 +24867,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_IDT_002
-        classe: BR.P.Incêndio.Detector
+        classe: BR.I.Incêndio.Detector
         Fatos:
           é.pertencente.a: "BR_Req_de_INC_Deteccão"
           ids.seção.especificação: "especificação"
@@ -25694,7 +24889,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_IDT_003
-        classe: BR.P.Incêndio.Detector
+        classe: BR.I.Incêndio.Detector
         Fatos:
           é.pertencente.a: "BR_Req_de_INC_Deteccão"
           ids.seção.especificação: "especificação"
@@ -25716,7 +24911,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_IDT_004
-        classe: BR.P.Incêndio.Detector
+        classe: BR.I.Incêndio.Detector
         Fatos:
           é.pertencente.a: "BR_Req_de_INC_Deteccão"
           ids.seção.especificação: "especificação"
@@ -25738,7 +24933,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_IDT_005
-        classe: BR.P.Incêndio.Detector
+        classe: BR.I.Incêndio.Detector
         Fatos:
           é.pertencente.a: "BR_Req_de_INC_Deteccão"
           ids.seção.especificação: "especificação"
@@ -25760,7 +24955,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_IDT_006
-        classe: BR.P.Incêndio.Detector
+        classe: BR.I.Incêndio.Detector
         Fatos:
           é.pertencente.a: "BR_Req_de_INC_Deteccão"
           ids.seção.especificação: "especificação"
@@ -25782,7 +24977,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_IDT_007
-        classe: BR.P.Incêndio.Detector
+        classe: BR.I.Incêndio.Detector
         Fatos:
           é.pertencente.a: "BR_Req_de_INC_Deteccão"
           ids.seção.especificação: "especificação"
@@ -25804,7 +24999,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_IDT_008
-        classe: BR.P.Incêndio.Detector
+        classe: BR.I.Incêndio.Detector
         Fatos:
           é.pertencente.a: "BR_Req_de_INC_Deteccão"
           ids.seção.especificação: "especificação"
@@ -25826,7 +25021,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_IDT_009
-        classe: BR.P.Incêndio.Detector
+        classe: BR.I.Incêndio.Detector
         Fatos:
           é.pertencente.a: "BR_Req_de_INC_Deteccão"
           ids.seção.especificação: "especificação"
@@ -25846,7 +25041,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_IDT_010
-        classe: BR.P.Incêndio.Detector
+        classe: BR.I.Incêndio.Detector
         Fatos:
           é.pertencente.a: "BR_Req_de_INC_Deteccão"
           ids.seção.especificação: "especificação"
@@ -25866,7 +25061,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_IDT_011
-        classe: BR.P.Incêndio.Detector
+        classe: BR.I.Incêndio.Detector
         Fatos:
           é.pertencente.a: "BR_Req_de_INC_Deteccão"
           ids.seção.especificação: "especificação"
@@ -25886,7 +25081,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_IDT_012
-        classe: BR.P.Incêndio.Detector
+        classe: BR.I.Incêndio.Detector
         Fatos:
           é.pertencente.a: "BR_Req_de_INC_Deteccão"
           ids.seção.especificação: "especificação"
@@ -25906,7 +25101,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_IDT_013
-        classe: BR.P.Incêndio.Detector
+        classe: BR.I.Incêndio.Detector
         Fatos:
           é.pertencente.a: "BR_Req_de_INC_Deteccão"
           ids.seção.especificação: "especificação"
@@ -25926,7 +25121,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_IDT_014
-        classe: BR.P.Incêndio.Detector
+        classe: BR.I.Incêndio.Detector
         Fatos:
           é.pertencente.a: "BR_Req_de_INC_Deteccão"
           ids.seção.especificação: "especificação"
@@ -25946,7 +25141,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_IDT_015
-        classe: BR.P.Incêndio.Detector
+        classe: BR.I.Incêndio.Detector
         Fatos:
           é.pertencente.a: "BR_Req_de_INC_Deteccão"
           ids.seção.especificação: "especificação"
@@ -25966,7 +25161,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_IDT_016
-        classe: BR.P.Incêndio.Detector
+        classe: BR.I.Incêndio.Detector
         Fatos:
           é.pertencente.a: "BR_Req_de_INC_Deteccão"
           ids.seção.especificação: "especificação"
@@ -25986,7 +25181,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_IDT_017
-        classe: BR.P.Incêndio.Detector
+        classe: BR.I.Incêndio.Detector
         Fatos:
           é.pertencente.a: "BR_Req_de_INC_Deteccão"
           ids.seção.especificação: "especificação"
@@ -26006,7 +25201,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_IDT_018
-        classe: BR.P.Incêndio.Detector
+        classe: BR.I.Incêndio.Detector
         Fatos:
           é.pertencente.a: "BR_Req_de_INC_Deteccão"
           ids.seção.especificação: "especificação"
@@ -26026,7 +25221,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_IDT_019
-        classe: BR.P.Incêndio.Detector
+        classe: BR.I.Incêndio.Detector
         Fatos:
           é.pertencente.a: "BR_Req_de_INC_Deteccão"
           ids.seção.especificação: "especificação"
@@ -26046,7 +25241,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_IDT_020
-        classe: BR.P.Incêndio.Detector
+        classe: BR.I.Incêndio.Detector
         Fatos:
           é.pertencente.a: "BR_Req_de_INC_Deteccão"
           ids.seção.especificação: "especificação"
@@ -26066,7 +25261,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_IDT_021
-        classe: BR.P.Incêndio.Detector
+        classe: BR.I.Incêndio.Detector
         Fatos:
           é.pertencente.a: "BR_Req_de_INC_Deteccão"
           ids.seção.especificação: "especificação"
@@ -26086,7 +25281,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_IDT_022
-        classe: BR.P.Incêndio.Detector
+        classe: BR.I.Incêndio.Detector
         Fatos:
           é.pertencente.a: "BR_Req_de_INC_Deteccão"
           ids.seção.especificação: "especificação"
@@ -26106,7 +25301,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_IDT_023
-        classe: BR.P.Incêndio.Detector
+        classe: BR.I.Incêndio.Detector
         Fatos:
           é.pertencente.a: "BR_Req_de_INC_Deteccão"
           ids.seção.especificação: "especificação"
@@ -26126,7 +25321,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_IDT_024
-        classe: BR.P.Incêndio.Detector
+        classe: BR.I.Incêndio.Detector
         Fatos:
           é.pertencente.a: "BR_Req_de_INC_Deteccão"
           ids.seção.especificação: "especificação"
@@ -26146,7 +25341,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_IDT_025
-        classe: BR.P.Incêndio.Detector
+        classe: BR.I.Incêndio.Detector
         Fatos:
           é.pertencente.a: "BR_Req_de_INC_Deteccão"
           ids.seção.especificação: "especificação"
@@ -26166,7 +25361,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_IDT_026
-        classe: BR.P.Incêndio.Detector
+        classe: BR.I.Incêndio.Detector
         Fatos:
           é.pertencente.a: "BR_Req_de_INC_Deteccão"
           ids.seção.especificação: "especificação"
@@ -26186,7 +25381,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_IDT_027
-        classe: BR.P.Incêndio.Detector
+        classe: BR.I.Incêndio.Detector
         Fatos:
           é.pertencente.a: "BR_Req_de_INC_Deteccão"
           ids.seção.especificação: "especificação"
@@ -26206,7 +25401,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_IDT_028
-        classe: BR.P.Incêndio.Detector
+        classe: BR.I.Incêndio.Detector
         Fatos:
           é.pertencente.a: "BR_Req_de_INC_Deteccão"
           ids.seção.especificação: "especificação"
@@ -26226,7 +25421,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_IDT_029
-        classe: BR.P.Incêndio.Detector
+        classe: BR.I.Incêndio.Detector
         Fatos:
           é.pertencente.a: "BR_Req_de_INC_Deteccão"
           ids.seção.especificação: "especificação"
@@ -26245,7 +25440,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_IDT_030
-        classe: BR.P.Incêndio.Detector
+        classe: BR.I.Incêndio.Detector
         Fatos:
           é.pertencente.a: "BR_Req_de_INC_Deteccão"
           ids.seção.especificação: "especificação"
@@ -26264,7 +25459,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_IDT_031
-        classe: BR.P.Incêndio.Detector
+        classe: BR.I.Incêndio.Detector
         Fatos:
           é.pertencente.a: "BR_Req_de_INC_Deteccão"
           ids.seção.especificação: "especificação"
@@ -26283,7 +25478,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_IDT_032
-        classe: BR.P.Incêndio.Detector
+        classe: BR.I.Incêndio.Detector
         Fatos:
           é.pertencente.a: "BR_Req_de_INC_Deteccão"
           ids.seção.especificação: "especificação"
@@ -26302,7 +25497,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_IDT_033
-        classe: BR.P.Incêndio.Detector
+        classe: BR.I.Incêndio.Detector
         Fatos:
           é.pertencente.a: "BR_Req_de_INC_Deteccão"
           ids.seção.especificação: "especificação"
@@ -26321,7 +25516,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_IDT_034
-        classe: BR.P.Incêndio.Detector
+        classe: BR.I.Incêndio.Detector
         Fatos:
           é.pertencente.a: "BR_Req_de_INC_Deteccão"
           ids.seção.especificação: "especificação"
@@ -26340,7 +25535,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_IDT_035
-        classe: BR.P.Incêndio.Detector
+        classe: BR.I.Incêndio.Detector
         Fatos:
           é.pertencente.a: "BR_Req_de_INC_Deteccão"
           ids.seção.especificação: "especificação"
@@ -26360,7 +25555,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_IDT_036
-        classe: BR.P.Incêndio.Detector
+        classe: BR.I.Incêndio.Detector
         Fatos:
           é.pertencente.a: "BR_Req_de_INC_Deteccão"
           ids.seção.especificação: "especificação"
@@ -26380,7 +25575,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_IDT_037
-        classe: BR.P.Incêndio.Detector
+        classe: BR.I.Incêndio.Detector
         Fatos:
           é.pertencente.a: "BR_Req_de_INC_Deteccão"
           ids.seção.especificação: "especificação"
@@ -26400,7 +25595,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_IDT_038
-        classe: BR.P.Incêndio.Detector
+        classe: BR.I.Incêndio.Detector
         Fatos:
           é.pertencente.a: "BR_Req_de_INC_Deteccão"
           ids.seção.especificação: "especificação"
@@ -26420,7 +25615,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_IDT_039
-        classe: BR.P.Incêndio.Detector
+        classe: BR.I.Incêndio.Detector
         Fatos:
           é.pertencente.a: "BR_Req_de_INC_Deteccão"
           ids.seção.especificação: "especificação"
@@ -26440,7 +25635,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_IDT_040
-        classe: BR.P.Incêndio.Detector
+        classe: BR.I.Incêndio.Detector
         Fatos:
           é.pertencente.a: "BR_Req_de_INC_Deteccão"
           ids.seção.especificação: "especificação"
@@ -26460,7 +25655,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_IDT_041
-        classe: BR.P.Incêndio.Detector
+        classe: BR.I.Incêndio.Detector
         Fatos:
           é.pertencente.a: "BR_Req_de_INC_Deteccão"
           ids.seção.especificação: "especificação"
@@ -26480,7 +25675,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_IDT_042
-        classe: BR.P.Incêndio.Detector
+        classe: BR.I.Incêndio.Detector
         Fatos:
           é.pertencente.a: "BR_Req_de_INC_Deteccão"
           ids.seção.especificação: "especificação"
@@ -26500,7 +25695,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_IDT_043
-        classe: BR.P.Incêndio.Detector
+        classe: BR.I.Incêndio.Detector
         Fatos:
           é.pertencente.a: "BR_Req_de_INC_Deteccão"
           ids.seção.especificação: "especificação"
@@ -26520,7 +25715,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_IDT_044
-        classe: BR.P.Incêndio.Detector
+        classe: BR.I.Incêndio.Detector
         Fatos:
           é.pertencente.a: "BR_Req_de_INC_Deteccão"
           ids.seção.especificação: "especificação"
@@ -26540,7 +25735,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_IDT_045
-        classe: BR.P.Incêndio.Detector
+        classe: BR.I.Incêndio.Detector
         Fatos:
           é.pertencente.a: "BR_Req_de_INC_Deteccão"
           ids.seção.especificação: "especificação"
@@ -26560,7 +25755,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_IDT_046
-        classe: BR.P.Incêndio.Detector
+        classe: BR.I.Incêndio.Detector
         Fatos:
           é.pertencente.a: "BR_Req_de_INC_Deteccão"
           ids.seção.especificação: "especificação"
@@ -26580,7 +25775,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_IDT_047
-        classe: BR.P.Incêndio.Detector
+        classe: BR.I.Incêndio.Detector
         Fatos:
           é.pertencente.a: "BR_Req_de_INC_Deteccão"
           ids.seção.especificação: "especificação"
@@ -26600,7 +25795,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_IDT_048
-        classe: BR.P.Incêndio.Detector
+        classe: BR.I.Incêndio.Detector
         Fatos:
           é.pertencente.a: "BR_Req_de_INC_Deteccão"
           ids.seção.especificação: "especificação"
@@ -26620,7 +25815,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_IDT_049
-        classe: BR.P.Incêndio.Detector
+        classe: BR.I.Incêndio.Detector
         Fatos:
           é.pertencente.a: "BR_Req_de_INC_Deteccão"
           ids.seção.especificação: "especificação"
@@ -26640,7 +25835,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_IDT_050
-        classe: BR.P.Incêndio.Detector
+        classe: BR.I.Incêndio.Detector
         Fatos:
           é.pertencente.a: "BR_Req_de_INC_Deteccão"
           ids.seção.especificação: "especificação"
