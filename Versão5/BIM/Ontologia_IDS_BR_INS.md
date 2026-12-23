@@ -2,13 +2,13 @@
 type: IDS_BR_INS
 título: Arquivo de consulta do tema IDS_BR_INS
 autor: Prof. José Luis Menegotto (UFRJ/POLI/DEG)
-data: 23/12/2026 10:11:57
+data: 23/12/2026 10:28:53
 ---
 ```yaml
 
 Ontologia:
   Informação:
-          DataHora: "23/12/2026 10:10:59"
+          DataHora: "23/12/2026 10:27:56"
           Projeto-Cidade: "Rio de Janeiro"
           Projeto-Endereço: "Athos da Silveira Ramos 149"
           Projeto-Prédio: "Centro de Tecnologia"
@@ -4993,7 +4993,7 @@ Ontologia:
           é.pertencente.a: "BR_Req_de_AVA_Terminais"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Conteiner de especificação de Equipamentos de Avac do projeto. Em Fase de revisão."
+          ids.descrição: "Em Fase: F3 - Código: I-16 - Objeto: Difusor ou grelha - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15) - Verificar por IDS complementar."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCAIRTERMINAL"
           ids.entidade.tipo: "[ DIFFUSER : GRILLE : REGISTER ]"
@@ -5002,7 +5002,7 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_AVT_001"
           ids.nome: "Requisito de Terminal de AVAC"
-          req.instrução: "Conteiner de especificação de Equipamentos de Avac do projeto. Em Fase de revisão."
+          req.instrução: "Em Fase: F3 - Código: I-16 - Objeto: Difusor ou grelha - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15) - Verificar por IDS complementar."
           req.pset: "CPset_InstalaçoesCustomizados"
           req.propriedade.nome: "CodigoEAP"
           req.propriedade.tipo: "IFCLABEL"
@@ -5015,7 +5015,7 @@ Ontologia:
           é.pertencente.a: "BR_Req_de_AVA_Terminais"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Conteiner de especificação de Terminais de Avac do projeto. Em Fase de revisão."
+          ids.descrição: "Em Fase: F4 - Código: I-16 - Objeto: Difusor ou grelha - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15) - Verificar por IDS complementar."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCAIRTERMINAL"
           ids.entidade.tipo: "[ DIFFUSER : GRILLE : REGISTER ]"
@@ -5024,7 +5024,7 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_AVT_002"
           ids.nome: "Requisito de Terminal de AVAC"
-          req.instrução: "Conteiner de especificação de Terminais de Avac do projeto. Em Fase de revisão."
+          req.instrução: "Em Fase: F4 - Código: I-16 - Objeto: Difusor ou grelha - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15) - Verificar por IDS complementar."
           req.pset: "CPset_InstalaçoesCustomizados"
           req.propriedade.nome: "CodigoEAP"
           req.propriedade.tipo: "IFCLABEL"
@@ -5037,7 +5037,7 @@ Ontologia:
           é.pertencente.a: "BR_Req_de_AVA_Terminais"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Conteiner de especificação de Circuitos elétricos do projeto. Em Fase de revisão."
+          ids.descrição: "Em Fase: F5 - Código: I-16 - Objeto: Difusor ou grelha - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15) - Verificar por IDS complementar."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCAIRTERMINAL"
           ids.entidade.tipo: "[ DIFFUSER : GRILLE : REGISTER ]"
@@ -5046,7 +5046,7 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_AVT_003"
           ids.nome: "Requisito de Terminal de AVAC"
-          req.instrução: "Conteiner de especificação de Circuitos elétricos do projeto. Em Fase de revisão."
+          req.instrução: "Em Fase: F5 - Código: I-16 - Objeto: Difusor ou grelha - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15) - Verificar por IDS complementar."
           req.pset: "CPset_InstalaçoesCustomizados"
           req.propriedade.nome: "CodigoEAP"
           req.propriedade.tipo: "IFCLABEL"
@@ -5059,7 +5059,7 @@ Ontologia:
           é.pertencente.a: "BR_Req_de_AVA_Terminais"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Conteiner de especificação de Disjuntores elétricos do projeto. Em Fase de revisão."
+          ids.descrição: "Em Fase: F5 - Código: I-16 - Objeto: Difusor ou grelha - Requisito: Só com U-10 ativado (RQ-10.14) - Verificar por IDS complementar."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCAIRTERMINAL"
           ids.entidade.tipo: "[ DIFFUSER : GRILLE : REGISTER ]"
@@ -5068,7 +5068,7 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_AVT_004"
           ids.nome: "Requisito de Terminal de AVAC"
-          req.instrução: "Conteiner de especificação de Disjuntores elétricos do projeto. Em Fase de revisão."
+          req.instrução: "Em Fase: F5 - Código: I-16 - Objeto: Difusor ou grelha - Requisito: Só com U-10 ativado (RQ-10.14) - Verificar por IDS complementar."
           req.pset: "CPset_InstalaçoesCustomizados"
           req.propriedade.nome: "StatusExecucao"
           req.propriedade.tipo: "IFCLABEL"
@@ -5081,7 +5081,7 @@ Ontologia:
           é.pertencente.a: "BR_Req_de_AVA_Terminais"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Conteiner de especificação de Eletrodutos e Eletrocalhas do projeto. Em Fase de revisão."
+          ids.descrição: "Em Fase: F5 - Código: I-16 - Objeto: Difusor ou grelha - Requisito: Só com U-10 ativado (RQ-10.14) - Verificar por IDS complementar."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCAIRTERMINAL"
           ids.entidade.tipo: "[ DIFFUSER : GRILLE : REGISTER ]"
@@ -5090,7 +5090,7 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_AVT_005"
           ids.nome: "Requisito de Terminal de AVAC"
-          req.instrução: "Conteiner de especificação de Eletrodutos e Eletrocalhas do projeto. Em Fase de revisão."
+          req.instrução: "Em Fase: F5 - Código: I-16 - Objeto: Difusor ou grelha - Requisito: Só com U-10 ativado (RQ-10.14) - Verificar por IDS complementar."
           req.pset: "CPset_InstalaçoesCustomizados"
           req.propriedade.nome: "DataConclusao"
           req.propriedade.tipo: "IFCLABEL"
@@ -5103,7 +5103,7 @@ Ontologia:
           é.pertencente.a: "BR_Req_de_AVA_Terminais"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Conteiner de especificação de Interruptores elétricos do projeto. Em Fase de revisão."
+          ids.descrição: "Em Fase: F6 - Código: I-16 - Objeto: Difusor ou grelha - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15) - Verificar por IDS complementar."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCAIRTERMINAL"
           ids.entidade.tipo: "[ DIFFUSER : GRILLE : REGISTER ]"
@@ -5112,7 +5112,7 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_AVT_006"
           ids.nome: "Requisito de Terminal de AVAC"
-          req.instrução: "Conteiner de especificação de Interruptores elétricos do projeto. Em Fase de revisão."
+          req.instrução: "Em Fase: F6 - Código: I-16 - Objeto: Difusor ou grelha - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15) - Verificar por IDS complementar."
           req.pset: "CPset_InstalaçoesCustomizados"
           req.propriedade.nome: "CodigoEAP"
           req.propriedade.tipo: "IFCLABEL"
@@ -5125,7 +5125,7 @@ Ontologia:
           é.pertencente.a: "BR_Req_de_AVA_Terminais"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Conteiner de especificação de Luminotécnica do projeto. Em Fase de revisão."
+          ids.descrição: "Em Fase: F6 - Código: I-16 - Objeto: Difusor ou grelha - Requisito: Só com U-10 ativado (RQ-10.14) - Verificar por IDS complementar."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCAIRTERMINAL"
           ids.entidade.tipo: "[ DIFFUSER : GRILLE : REGISTER ]"
@@ -5134,7 +5134,7 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_AVT_007"
           ids.nome: "Requisito de Terminal de AVAC"
-          req.instrução: "Conteiner de especificação de Luminotécnica do projeto. Em Fase de revisão."
+          req.instrução: "Em Fase: F6 - Código: I-16 - Objeto: Difusor ou grelha - Requisito: Só com U-10 ativado (RQ-10.14) - Verificar por IDS complementar."
           req.pset: "CPset_InstalaçoesCustomizados"
           req.propriedade.nome: "StatusExecucao"
           req.propriedade.tipo: "IFCLABEL"
@@ -5147,7 +5147,7 @@ Ontologia:
           é.pertencente.a: "BR_Req_de_AVA_Terminais"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Conteiner de especificação de Quadros elétricos do projeto. Em Fase de revisão."
+          ids.descrição: "Em Fase: F6 - Código: I-16 - Objeto: Difusor ou grelha - Requisito: Só com U-10 ativado (RQ-10.14) - Verificar por IDS complementar."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCAIRTERMINAL"
           ids.entidade.tipo: "[ DIFFUSER : GRILLE : REGISTER ]"
@@ -5156,7 +5156,7 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_AVT_008"
           ids.nome: "Requisito de Terminal de AVAC"
-          req.instrução: "Conteiner de especificação de Quadros elétricos do projeto. Em Fase de revisão."
+          req.instrução: "Em Fase: F6 - Código: I-16 - Objeto: Difusor ou grelha - Requisito: Só com U-10 ativado (RQ-10.14) - Verificar por IDS complementar."
           req.pset: "CPset_InstalaçoesCustomizados"
           req.propriedade.nome: "DataConclusao"
           req.propriedade.tipo: "IFCLABEL"
@@ -5169,7 +5169,7 @@ Ontologia:
           é.pertencente.a: "BR_Req_de_AVA_Terminais"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Conteiner de especificação de Proteção de descargas atmosféricas do projeto. Em Fase de revisão."
+          ids.descrição: "Em Fase: F0 - Código: I-16 - Objeto: Difusor ou grelha - Requisito: GlobalId exigido - Verificação técnica."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCAIRTERMINAL"
           ids.entidade.tipo: "[ DIFFUSER : GRILLE : REGISTER ]"
@@ -5180,7 +5180,7 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_AVT_009"
           ids.nome: "Requisito de Terminal de AVAC"
-          req.instrução: "Conteiner de especificação de Proteção de descargas atmosféricas do projeto. Em Fase de revisão."
+          req.instrução: "Em Fase: F0 - Código: I-16 - Objeto: Difusor ou grelha - Requisito: GlobalId exigido - Verificação técnica."
 
     - Indivíduo:
         nome: Req_AVT_010
@@ -5189,7 +5189,7 @@ Ontologia:
           é.pertencente.a: "BR_Req_de_AVA_Terminais"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Conteiner de especificação de Tomadas de elétrica do projeto. Em Fase de revisão."
+          ids.descrição: "Em Fase: F0 - Código: I-16 - Objeto: Difusor ou grelha - Requisito: Atributo exigido."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCAIRTERMINAL"
           ids.entidade.tipo: "[ DIFFUSER : GRILLE : REGISTER ]"
@@ -5200,7 +5200,7 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_AVT_010"
           ids.nome: "Requisito de Terminal de AVAC"
-          req.instrução: "Conteiner de especificação de Tomadas de elétrica do projeto. Em Fase de revisão."
+          req.instrução: "Em Fase: F0 - Código: I-16 - Objeto: Difusor ou grelha - Requisito: Atributo exigido."
 
     - Indivíduo:
         nome: Req_AVT_011
@@ -5209,7 +5209,7 @@ Ontologia:
           é.pertencente.a: "BR_Req_de_AVA_Terminais"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Conteiner de especificação de Caixas de esgoto do projeto. Em Fase de revisão."
+          ids.descrição: "Em Fase: F0 - Código: I-16 - Objeto: Difusor ou grelha - Requisito: Atributo exigido."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCAIRTERMINAL"
           ids.entidade.tipo: "[ DIFFUSER : GRILLE : REGISTER ]"
@@ -5220,7 +5220,7 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_AVT_011"
           ids.nome: "Requisito de Terminal de AVAC"
-          req.instrução: "Conteiner de especificação de Caixas de esgoto do projeto. Em Fase de revisão."
+          req.instrução: "Em Fase: F0 - Código: I-16 - Objeto: Difusor ou grelha - Requisito: Atributo exigido."
 
     - Indivíduo:
         nome: Req_AVT_012
@@ -5229,7 +5229,7 @@ Ontologia:
           é.pertencente.a: "BR_Req_de_AVA_Terminais"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Conteiner de especificação de Equipamento sanitários do projeto. Em Fase de revisão."
+          ids.descrição: "Em Fase: F2 - Código: I-16 - Objeto: Difusor ou grelha - Requisito: GlobalId exigido - Verificação técnica."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCAIRTERMINAL"
           ids.entidade.tipo: "[ DIFFUSER : GRILLE : REGISTER ]"
@@ -5240,7 +5240,7 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_AVT_012"
           ids.nome: "Requisito de Terminal de AVAC"
-          req.instrução: "Conteiner de especificação de Equipamento sanitários do projeto. Em Fase de revisão."
+          req.instrução: "Em Fase: F2 - Código: I-16 - Objeto: Difusor ou grelha - Requisito: GlobalId exigido - Verificação técnica."
 
     - Indivíduo:
         nome: Req_AVT_013
@@ -5249,7 +5249,7 @@ Ontologia:
           é.pertencente.a: "BR_Req_de_AVA_Terminais"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Conteiner de especificação de Combate a incêndio do projeto. Em Fase de revisão."
+          ids.descrição: "Em Fase: F2 - Código: I-16 - Objeto: Difusor ou grelha - Requisito: Atributo exigido."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCAIRTERMINAL"
           ids.entidade.tipo: "[ DIFFUSER : GRILLE : REGISTER ]"
@@ -5260,7 +5260,7 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_AVT_013"
           ids.nome: "Requisito de Terminal de AVAC"
-          req.instrução: "Conteiner de especificação de Combate a incêndio do projeto. Em Fase de revisão."
+          req.instrução: "Em Fase: F2 - Código: I-16 - Objeto: Difusor ou grelha - Requisito: Atributo exigido."
 
     - Indivíduo:
         nome: Req_AVT_014
@@ -5269,7 +5269,7 @@ Ontologia:
           é.pertencente.a: "BR_Req_de_AVA_Terminais"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Conteiner de especificação de Detetores de Incêndio do projeto. Em Fase de revisão."
+          ids.descrição: "Em Fase: F3 - Código: I-16 - Objeto: Difusor ou grelha - Requisito: GlobalId exigido - Verificação técnica."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCAIRTERMINAL"
           ids.entidade.tipo: "[ DIFFUSER : GRILLE : REGISTER ]"
@@ -5280,7 +5280,7 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_AVT_014"
           ids.nome: "Requisito de Terminal de AVAC"
-          req.instrução: "Conteiner de especificação de Detetores de Incêndio do projeto. Em Fase de revisão."
+          req.instrução: "Em Fase: F3 - Código: I-16 - Objeto: Difusor ou grelha - Requisito: GlobalId exigido - Verificação técnica."
 
     - Indivíduo:
         nome: Req_AVT_015
@@ -5289,7 +5289,7 @@ Ontologia:
           é.pertencente.a: "BR_Req_de_AVA_Terminais"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Conteiner de especificação de Conexões hidráulicas do projeto. Em Fase de revisão."
+          ids.descrição: "Em Fase: F3 - Código: I-16 - Objeto: Difusor ou grelha - Requisito: Atributo exigido."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCAIRTERMINAL"
           ids.entidade.tipo: "[ DIFFUSER : GRILLE : REGISTER ]"
@@ -5300,7 +5300,7 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_AVT_015"
           ids.nome: "Requisito de Terminal de AVAC"
-          req.instrução: "Conteiner de especificação de Conexões hidráulicas do projeto. Em Fase de revisão."
+          req.instrução: "Em Fase: F3 - Código: I-16 - Objeto: Difusor ou grelha - Requisito: Atributo exigido."
 
     - Indivíduo:
         nome: Req_AVT_016
@@ -5309,7 +5309,7 @@ Ontologia:
           é.pertencente.a: "BR_Req_de_AVA_Terminais"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Conteiner de especificação de Tubulações de esgoto do projeto. Em Fase de revisão."
+          ids.descrição: "Em Fase: F3 - Código: I-16 - Objeto: Difusor ou grelha - Requisito: Atributo exigido."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCAIRTERMINAL"
           ids.entidade.tipo: "[ DIFFUSER : GRILLE : REGISTER ]"
@@ -5320,7 +5320,7 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_AVT_016"
           ids.nome: "Requisito de Terminal de AVAC"
-          req.instrução: "Conteiner de especificação de Tubulações de esgoto do projeto. Em Fase de revisão."
+          req.instrução: "Em Fase: F3 - Código: I-16 - Objeto: Difusor ou grelha - Requisito: Atributo exigido."
 
     - Indivíduo:
         nome: Req_AVT_017
@@ -5329,7 +5329,7 @@ Ontologia:
           é.pertencente.a: "BR_Req_de_AVA_Terminais"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Conteiner de especificação de Tubulação hidráulica do projeto. Em Fase de revisão."
+          ids.descrição: "Em Fase: F4 - Código: I-16 - Objeto: Difusor ou grelha - Requisito: GlobalId exigido - Verificação técnica."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCAIRTERMINAL"
           ids.entidade.tipo: "[ DIFFUSER : GRILLE : REGISTER ]"
@@ -5340,7 +5340,7 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_AVT_017"
           ids.nome: "Requisito de Terminal de AVAC"
-          req.instrução: "Conteiner de especificação de Tubulação hidráulica do projeto. Em Fase de revisão."
+          req.instrução: "Em Fase: F4 - Código: I-16 - Objeto: Difusor ou grelha - Requisito: GlobalId exigido - Verificação técnica."
 
     - Indivíduo:
         nome: Req_AVT_018
@@ -5349,7 +5349,7 @@ Ontologia:
           é.pertencente.a: "BR_Req_de_AVA_Terminais"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Conteiner de especificação de Reservatórios de água do projeto. Em Fase de revisão."
+          ids.descrição: "Em Fase: F4 - Código: I-16 - Objeto: Difusor ou grelha - Requisito: Atributo exigido."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCAIRTERMINAL"
           ids.entidade.tipo: "[ DIFFUSER : GRILLE : REGISTER ]"
@@ -5360,7 +5360,7 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_AVT_018"
           ids.nome: "Requisito de Terminal de AVAC"
-          req.instrução: "Conteiner de especificação de Reservatórios de água do projeto. Em Fase de revisão."
+          req.instrução: "Em Fase: F4 - Código: I-16 - Objeto: Difusor ou grelha - Requisito: Atributo exigido."
 
     - Indivíduo:
         nome: Req_AVT_019
@@ -5369,7 +5369,7 @@ Ontologia:
           é.pertencente.a: "BR_Req_de_AVA_Terminais"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Conteiner de especificação de Válvulas e registros de hidráulica do projeto. Em Fase de revisão."
+          ids.descrição: "Em Fase: F4 - Código: I-16 - Objeto: Difusor ou grelha - Requisito: Atributo exigido."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCAIRTERMINAL"
           ids.entidade.tipo: "[ DIFFUSER : GRILLE : REGISTER ]"
@@ -5380,7 +5380,7 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_AVT_019"
           ids.nome: "Requisito de Terminal de AVAC"
-          req.instrução: "Conteiner de especificação de Válvulas e registros de hidráulica do projeto. Em Fase de revisão."
+          req.instrução: "Em Fase: F4 - Código: I-16 - Objeto: Difusor ou grelha - Requisito: Atributo exigido."
 
     - Indivíduo:
         nome: Req_AVT_020
