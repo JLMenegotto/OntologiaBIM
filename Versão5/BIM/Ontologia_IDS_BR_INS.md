@@ -2,13 +2,13 @@
 type: IDS_BR_INS
 título: Arquivo de consulta do tema IDS_BR_INS
 autor: Prof. José Luis Menegotto (UFRJ/POLI/DEG)
-data: 23/12/2026 10:04:57
+data: 23/12/2026 10:11:57
 ---
 ```yaml
 
 Ontologia:
   Informação:
-          DataHora: "23/12/2026 10:03:55"
+          DataHora: "23/12/2026 10:10:59"
           Projeto-Cidade: "Rio de Janeiro"
           Projeto-Endereço: "Athos da Silveira Ramos 149"
           Projeto-Prédio: "Centro de Tecnologia"
@@ -4990,7 +4990,7 @@ Ontologia:
         nome: Req_AVT_001
         classe: BR.I.Avac.Difusor
         Fatos:
-          é.pertencente.a: "BR_Req_de_AVA_Term"
+          é.pertencente.a: "BR_Req_de_AVA_Terminais"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Conteiner de especificação de Equipamentos de Avac do projeto. Em Fase de revisão."
@@ -5012,7 +5012,7 @@ Ontologia:
         nome: Req_AVT_002
         classe: BR.I.Avac.Difusor
         Fatos:
-          é.pertencente.a: "BR_Req_de_AVA_Term"
+          é.pertencente.a: "BR_Req_de_AVA_Terminais"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Conteiner de especificação de Terminais de Avac do projeto. Em Fase de revisão."
@@ -5034,7 +5034,7 @@ Ontologia:
         nome: Req_AVT_003
         classe: BR.I.Avac.Difusor
         Fatos:
-          é.pertencente.a: "BR_Req_de_AVA_Term"
+          é.pertencente.a: "BR_Req_de_AVA_Terminais"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Conteiner de especificação de Circuitos elétricos do projeto. Em Fase de revisão."
@@ -5056,7 +5056,7 @@ Ontologia:
         nome: Req_AVT_004
         classe: BR.I.Avac.Difusor
         Fatos:
-          é.pertencente.a: "BR_Req_de_AVA_Term"
+          é.pertencente.a: "BR_Req_de_AVA_Terminais"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Conteiner de especificação de Disjuntores elétricos do projeto. Em Fase de revisão."
@@ -5078,7 +5078,7 @@ Ontologia:
         nome: Req_AVT_005
         classe: BR.I.Avac.Difusor
         Fatos:
-          é.pertencente.a: "BR_Req_de_AVA_Term"
+          é.pertencente.a: "BR_Req_de_AVA_Terminais"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Conteiner de especificação de Eletrodutos e Eletrocalhas do projeto. Em Fase de revisão."
@@ -5100,7 +5100,7 @@ Ontologia:
         nome: Req_AVT_006
         classe: BR.I.Avac.Difusor
         Fatos:
-          é.pertencente.a: "BR_Req_de_AVA_Term"
+          é.pertencente.a: "BR_Req_de_AVA_Terminais"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Conteiner de especificação de Interruptores elétricos do projeto. Em Fase de revisão."
@@ -5122,7 +5122,7 @@ Ontologia:
         nome: Req_AVT_007
         classe: BR.I.Avac.Difusor
         Fatos:
-          é.pertencente.a: "BR_Req_de_AVA_Term"
+          é.pertencente.a: "BR_Req_de_AVA_Terminais"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Conteiner de especificação de Luminotécnica do projeto. Em Fase de revisão."
@@ -5144,7 +5144,7 @@ Ontologia:
         nome: Req_AVT_008
         classe: BR.I.Avac.Difusor
         Fatos:
-          é.pertencente.a: "BR_Req_de_AVA_Term"
+          é.pertencente.a: "BR_Req_de_AVA_Terminais"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Conteiner de especificação de Quadros elétricos do projeto. Em Fase de revisão."
@@ -5166,7 +5166,7 @@ Ontologia:
         nome: Req_AVT_009
         classe: BR.I.Avac.Difusor
         Fatos:
-          é.pertencente.a: "BR_Req_de_AVA_Term"
+          é.pertencente.a: "BR_Req_de_AVA_Terminais"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Conteiner de especificação de Proteção de descargas atmosféricas do projeto. Em Fase de revisão."
@@ -5186,7 +5186,7 @@ Ontologia:
         nome: Req_AVT_010
         classe: BR.I.Avac.Difusor
         Fatos:
-          é.pertencente.a: "BR_Req_de_AVA_Term"
+          é.pertencente.a: "BR_Req_de_AVA_Terminais"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Conteiner de especificação de Tomadas de elétrica do projeto. Em Fase de revisão."
@@ -5206,7 +5206,7 @@ Ontologia:
         nome: Req_AVT_011
         classe: BR.I.Avac.Difusor
         Fatos:
-          é.pertencente.a: "BR_Req_de_AVA_Term"
+          é.pertencente.a: "BR_Req_de_AVA_Terminais"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Conteiner de especificação de Caixas de esgoto do projeto. Em Fase de revisão."
@@ -5226,7 +5226,7 @@ Ontologia:
         nome: Req_AVT_012
         classe: BR.I.Avac.Difusor
         Fatos:
-          é.pertencente.a: "BR_Req_de_AVA_Term"
+          é.pertencente.a: "BR_Req_de_AVA_Terminais"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Conteiner de especificação de Equipamento sanitários do projeto. Em Fase de revisão."
@@ -5246,7 +5246,7 @@ Ontologia:
         nome: Req_AVT_013
         classe: BR.I.Avac.Difusor
         Fatos:
-          é.pertencente.a: "BR_Req_de_AVA_Term"
+          é.pertencente.a: "BR_Req_de_AVA_Terminais"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Conteiner de especificação de Combate a incêndio do projeto. Em Fase de revisão."
@@ -5266,7 +5266,7 @@ Ontologia:
         nome: Req_AVT_014
         classe: BR.I.Avac.Difusor
         Fatos:
-          é.pertencente.a: "BR_Req_de_AVA_Term"
+          é.pertencente.a: "BR_Req_de_AVA_Terminais"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Conteiner de especificação de Detetores de Incêndio do projeto. Em Fase de revisão."
@@ -5286,7 +5286,7 @@ Ontologia:
         nome: Req_AVT_015
         classe: BR.I.Avac.Difusor
         Fatos:
-          é.pertencente.a: "BR_Req_de_AVA_Term"
+          é.pertencente.a: "BR_Req_de_AVA_Terminais"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Conteiner de especificação de Conexões hidráulicas do projeto. Em Fase de revisão."
@@ -5306,7 +5306,7 @@ Ontologia:
         nome: Req_AVT_016
         classe: BR.I.Avac.Difusor
         Fatos:
-          é.pertencente.a: "BR_Req_de_AVA_Term"
+          é.pertencente.a: "BR_Req_de_AVA_Terminais"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Conteiner de especificação de Tubulações de esgoto do projeto. Em Fase de revisão."
@@ -5326,7 +5326,7 @@ Ontologia:
         nome: Req_AVT_017
         classe: BR.I.Avac.Difusor
         Fatos:
-          é.pertencente.a: "BR_Req_de_AVA_Term"
+          é.pertencente.a: "BR_Req_de_AVA_Terminais"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Conteiner de especificação de Tubulação hidráulica do projeto. Em Fase de revisão."
@@ -5346,7 +5346,7 @@ Ontologia:
         nome: Req_AVT_018
         classe: BR.I.Avac.Difusor
         Fatos:
-          é.pertencente.a: "BR_Req_de_AVA_Term"
+          é.pertencente.a: "BR_Req_de_AVA_Terminais"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Conteiner de especificação de Reservatórios de água do projeto. Em Fase de revisão."
@@ -5366,7 +5366,7 @@ Ontologia:
         nome: Req_AVT_019
         classe: BR.I.Avac.Difusor
         Fatos:
-          é.pertencente.a: "BR_Req_de_AVA_Term"
+          é.pertencente.a: "BR_Req_de_AVA_Terminais"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Conteiner de especificação de Válvulas e registros de hidráulica do projeto. Em Fase de revisão."
@@ -5386,7 +5386,7 @@ Ontologia:
         nome: Req_AVT_020
         classe: BR.I.Avac.Difusor
         Fatos:
-          é.pertencente.a: "BR_Req_de_AVA_Term"
+          é.pertencente.a: "BR_Req_de_AVA_Terminais"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-16 - Objeto: Difusor ou grelha - Requisito: GlobalId exigido - Verificação técnica."
@@ -5406,7 +5406,7 @@ Ontologia:
         nome: Req_AVT_021
         classe: BR.I.Avac.Difusor
         Fatos:
-          é.pertencente.a: "BR_Req_de_AVA_Term"
+          é.pertencente.a: "BR_Req_de_AVA_Terminais"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-16 - Objeto: Difusor ou grelha - Requisito: Atributo exigido."
@@ -5426,7 +5426,7 @@ Ontologia:
         nome: Req_AVT_022
         classe: BR.I.Avac.Difusor
         Fatos:
-          é.pertencente.a: "BR_Req_de_AVA_Term"
+          é.pertencente.a: "BR_Req_de_AVA_Terminais"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-16 - Objeto: Difusor ou grelha - Requisito: Atributo exigido."
@@ -5446,7 +5446,7 @@ Ontologia:
         nome: Req_AVT_023
         classe: BR.I.Avac.Difusor
         Fatos:
-          é.pertencente.a: "BR_Req_de_AVA_Term"
+          é.pertencente.a: "BR_Req_de_AVA_Terminais"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-16 - Objeto: Difusor ou grelha - Requisito: GlobalId exigido - Verificação técnica."
@@ -5466,7 +5466,7 @@ Ontologia:
         nome: Req_AVT_024
         classe: BR.I.Avac.Difusor
         Fatos:
-          é.pertencente.a: "BR_Req_de_AVA_Term"
+          é.pertencente.a: "BR_Req_de_AVA_Terminais"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-16 - Objeto: Difusor ou grelha - Requisito: Atributo exigido."
@@ -5486,7 +5486,7 @@ Ontologia:
         nome: Req_AVT_025
         classe: BR.I.Avac.Difusor
         Fatos:
-          é.pertencente.a: "BR_Req_de_AVA_Term"
+          é.pertencente.a: "BR_Req_de_AVA_Terminais"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-16 - Objeto: Difusor ou grelha - Requisito: Atributo exigido."
@@ -5506,7 +5506,7 @@ Ontologia:
         nome: Req_AVT_026
         classe: BR.I.Avac.Difusor
         Fatos:
-          é.pertencente.a: "BR_Req_de_AVA_Term"
+          é.pertencente.a: "BR_Req_de_AVA_Terminais"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F7 - Código: I-16 - Objeto: Difusor ou grelha - Requisito: GlobalId exigido - Verificação técnica."
@@ -5526,7 +5526,7 @@ Ontologia:
         nome: Req_AVT_027
         classe: BR.I.Avac.Difusor
         Fatos:
-          é.pertencente.a: "BR_Req_de_AVA_Term"
+          é.pertencente.a: "BR_Req_de_AVA_Terminais"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F7 - Código: I-16 - Objeto: Difusor ou grelha - Requisito: Atributo exigido."
@@ -5546,7 +5546,7 @@ Ontologia:
         nome: Req_AVT_028
         classe: BR.I.Avac.Difusor
         Fatos:
-          é.pertencente.a: "BR_Req_de_AVA_Term"
+          é.pertencente.a: "BR_Req_de_AVA_Terminais"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F7 - Código: I-16 - Objeto: Difusor ou grelha - Requisito: Atributo exigido."
@@ -5566,7 +5566,7 @@ Ontologia:
         nome: Req_AVT_029
         classe: BR.I.Avac.Difusor
         Fatos:
-          é.pertencente.a: "BR_Req_de_AVA_Term"
+          é.pertencente.a: "BR_Req_de_AVA_Terminais"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F0 - Código: I-16 - Objeto: Difusor ou grelha - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
@@ -5585,7 +5585,7 @@ Ontologia:
         nome: Req_AVT_030
         classe: BR.I.Avac.Difusor
         Fatos:
-          é.pertencente.a: "BR_Req_de_AVA_Term"
+          é.pertencente.a: "BR_Req_de_AVA_Terminais"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F3 - Código: I-16 - Objeto: Difusor ou grelha - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
@@ -5604,7 +5604,7 @@ Ontologia:
         nome: Req_AVT_031
         classe: BR.I.Avac.Difusor
         Fatos:
-          é.pertencente.a: "BR_Req_de_AVA_Term"
+          é.pertencente.a: "BR_Req_de_AVA_Terminais"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F4 - Código: I-16 - Objeto: Difusor ou grelha - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
@@ -5623,7 +5623,7 @@ Ontologia:
         nome: Req_AVT_032
         classe: BR.I.Avac.Difusor
         Fatos:
-          é.pertencente.a: "BR_Req_de_AVA_Term"
+          é.pertencente.a: "BR_Req_de_AVA_Terminais"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-16 - Objeto: Difusor ou grelha - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
@@ -5642,7 +5642,7 @@ Ontologia:
         nome: Req_AVT_033
         classe: BR.I.Avac.Difusor
         Fatos:
-          é.pertencente.a: "BR_Req_de_AVA_Term"
+          é.pertencente.a: "BR_Req_de_AVA_Terminais"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-16 - Objeto: Difusor ou grelha - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
@@ -5661,7 +5661,7 @@ Ontologia:
         nome: Req_AVT_034
         classe: BR.I.Avac.Difusor
         Fatos:
-          é.pertencente.a: "BR_Req_de_AVA_Term"
+          é.pertencente.a: "BR_Req_de_AVA_Terminais"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F7 - Código: I-16 - Objeto: Difusor ou grelha - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
@@ -5680,7 +5680,7 @@ Ontologia:
         nome: Req_AVT_035
         classe: BR.I.Avac.Difusor
         Fatos:
-          é.pertencente.a: "BR_Req_de_AVA_Term"
+          é.pertencente.a: "BR_Req_de_AVA_Terminais"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F0 - Código: I-16 - Objeto: Difusor ou grelha - Requisito: Parte de Andar."
@@ -5700,7 +5700,7 @@ Ontologia:
         nome: Req_AVT_036
         classe: BR.I.Avac.Difusor
         Fatos:
-          é.pertencente.a: "BR_Req_de_AVA_Term"
+          é.pertencente.a: "BR_Req_de_AVA_Terminais"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F2 - Código: I-16 - Objeto: Difusor ou grelha - Requisito: Parte de Andar."
@@ -5720,7 +5720,7 @@ Ontologia:
         nome: Req_AVT_037
         classe: BR.I.Avac.Difusor
         Fatos:
-          é.pertencente.a: "BR_Req_de_AVA_Term"
+          é.pertencente.a: "BR_Req_de_AVA_Terminais"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F3 - Código: I-16 - Objeto: Difusor ou grelha - Requisito: Parte de Andar."
@@ -5740,7 +5740,7 @@ Ontologia:
         nome: Req_AVT_038
         classe: BR.I.Avac.Difusor
         Fatos:
-          é.pertencente.a: "BR_Req_de_AVA_Term"
+          é.pertencente.a: "BR_Req_de_AVA_Terminais"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F4 - Código: I-16 - Objeto: Difusor ou grelha - Requisito: Parte de Andar."
@@ -5760,7 +5760,7 @@ Ontologia:
         nome: Req_AVT_039
         classe: BR.I.Avac.Difusor
         Fatos:
-          é.pertencente.a: "BR_Req_de_AVA_Term"
+          é.pertencente.a: "BR_Req_de_AVA_Terminais"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-16 - Objeto: Difusor ou grelha - Requisito: Parte de Andar."
@@ -5780,7 +5780,7 @@ Ontologia:
         nome: Req_AVT_040
         classe: BR.I.Avac.Difusor
         Fatos:
-          é.pertencente.a: "BR_Req_de_AVA_Term"
+          é.pertencente.a: "BR_Req_de_AVA_Terminais"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-16 - Objeto: Difusor ou grelha - Requisito: Parte de Andar."
@@ -5800,7 +5800,7 @@ Ontologia:
         nome: Req_AVT_041
         classe: BR.I.Avac.Difusor
         Fatos:
-          é.pertencente.a: "BR_Req_de_AVA_Term"
+          é.pertencente.a: "BR_Req_de_AVA_Terminais"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F7 - Código: I-16 - Objeto: Difusor ou grelha - Requisito: Parte de Andar."
@@ -5820,7 +5820,7 @@ Ontologia:
         nome: Req_AVT_042
         classe: BR.I.Avac.Difusor
         Fatos:
-          é.pertencente.a: "BR_Req_de_AVA_Term"
+          é.pertencente.a: "BR_Req_de_AVA_Terminais"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F0 - Código: I-16 - Objeto: Difusor ou grelha - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
@@ -5840,7 +5840,7 @@ Ontologia:
         nome: Req_AVT_043
         classe: BR.I.Avac.Difusor
         Fatos:
-          é.pertencente.a: "BR_Req_de_AVA_Term"
+          é.pertencente.a: "BR_Req_de_AVA_Terminais"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F3 - Código: I-16 - Objeto: Difusor ou grelha - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
@@ -5860,7 +5860,7 @@ Ontologia:
         nome: Req_AVT_044
         classe: BR.I.Avac.Difusor
         Fatos:
-          é.pertencente.a: "BR_Req_de_AVA_Term"
+          é.pertencente.a: "BR_Req_de_AVA_Terminais"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F4 - Código: I-16 - Objeto: Difusor ou grelha - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
@@ -5880,7 +5880,7 @@ Ontologia:
         nome: Req_AVT_045
         classe: BR.I.Avac.Difusor
         Fatos:
-          é.pertencente.a: "BR_Req_de_AVA_Term"
+          é.pertencente.a: "BR_Req_de_AVA_Terminais"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-16 - Objeto: Difusor ou grelha - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
@@ -5900,7 +5900,7 @@ Ontologia:
         nome: Req_AVT_046
         classe: BR.I.Avac.Difusor
         Fatos:
-          é.pertencente.a: "BR_Req_de_AVA_Term"
+          é.pertencente.a: "BR_Req_de_AVA_Terminais"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-16 - Objeto: Difusor ou grelha - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
@@ -5920,7 +5920,7 @@ Ontologia:
         nome: Req_AVT_047
         classe: BR.I.Avac.Difusor
         Fatos:
-          é.pertencente.a: "BR_Req_de_AVA_Term"
+          é.pertencente.a: "BR_Req_de_AVA_Terminais"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F7 - Código: I-16 - Objeto: Difusor ou grelha - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
@@ -5940,7 +5940,7 @@ Ontologia:
         nome: Req_AVT_048
         classe: BR.I.Avac.Difusor
         Fatos:
-          é.pertencente.a: "BR_Req_de_AVA_Term"
+          é.pertencente.a: "BR_Req_de_AVA_Terminais"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F3 - Código: I-16 - Objeto: Difusor ou grelha - Requisito: Name do tipo conferido no quadro de esquadrias/equipamentos - IDS 1.0 não expressa exigência de tipo com nome livre de forma útil."
@@ -5960,7 +5960,7 @@ Ontologia:
         nome: Req_AVT_049
         classe: BR.I.Avac.Difusor
         Fatos:
-          é.pertencente.a: "BR_Req_de_AVA_Term"
+          é.pertencente.a: "BR_Req_de_AVA_Terminais"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F4 - Código: I-16 - Objeto: Difusor ou grelha - Requisito: Name do tipo conferido no quadro de esquadrias/equipamentos - IDS 1.0 não expressa exigência de tipo com nome livre de forma útil."
@@ -5980,7 +5980,7 @@ Ontologia:
         nome: Req_AVT_050
         classe: BR.I.Avac.Difusor
         Fatos:
-          é.pertencente.a: "BR_Req_de_AVA_Term"
+          é.pertencente.a: "BR_Req_de_AVA_Terminais"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-16 - Objeto: Difusor ou grelha - Requisito: Name do tipo conferido no quadro de esquadrias/equipamentos - IDS 1.0 não expressa exigência de tipo com nome livre de forma útil."
@@ -6000,7 +6000,7 @@ Ontologia:
         nome: Req_AVT_051
         classe: BR.I.Avac.Difusor
         Fatos:
-          é.pertencente.a: "BR_Req_de_AVA_Term"
+          é.pertencente.a: "BR_Req_de_AVA_Terminais"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-16 - Objeto: Difusor ou grelha - Requisito: Name do tipo conferido no quadro de esquadrias/equipamentos - IDS 1.0 não expressa exigência de tipo com nome livre de forma útil."
@@ -6020,7 +6020,7 @@ Ontologia:
         nome: Req_AVT_052
         classe: BR.I.Avac.Difusor
         Fatos:
-          é.pertencente.a: "BR_Req_de_AVA_Term"
+          é.pertencente.a: "BR_Req_de_AVA_Terminais"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F7 - Código: I-16 - Objeto: Difusor ou grelha - Requisito: Name do tipo conferido no quadro de esquadrias/equipamentos - IDS 1.0 não expressa exigência de tipo com nome livre de forma útil."
@@ -6053,7 +6053,7 @@ Ontologia:
         nome: Req_AVD_001
         classe: BR.I.Avac.Duto
         Fatos:
-          é.pertencente.a: "BR_Req_de_AVA_Duto"
+          é.pertencente.a: "BR_Req_de_AVA_Dutos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F3 - Código: I-15 - Objeto: Duto de ar - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15) - Verificar por IDS complementar."
@@ -6075,7 +6075,7 @@ Ontologia:
         nome: Req_AVD_002
         classe: BR.I.Avac.Duto
         Fatos:
-          é.pertencente.a: "BR_Req_de_AVA_Duto"
+          é.pertencente.a: "BR_Req_de_AVA_Dutos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F4 - Código: I-15 - Objeto: Duto de ar - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15) - Verificar por IDS complementar."
@@ -6097,7 +6097,7 @@ Ontologia:
         nome: Req_AVD_003
         classe: BR.I.Avac.Duto
         Fatos:
-          é.pertencente.a: "BR_Req_de_AVA_Duto"
+          é.pertencente.a: "BR_Req_de_AVA_Dutos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-15 - Objeto: Duto de ar - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15) - Verificar por IDS complementar."
@@ -6119,7 +6119,7 @@ Ontologia:
         nome: Req_AVD_004
         classe: BR.I.Avac.Duto
         Fatos:
-          é.pertencente.a: "BR_Req_de_AVA_Duto"
+          é.pertencente.a: "BR_Req_de_AVA_Dutos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-15 - Objeto: Duto de ar - Requisito: Só com U-10 ativado (RQ-10.14) - Verificar por IDS complementar."
@@ -6141,7 +6141,7 @@ Ontologia:
         nome: Req_AVD_005
         classe: BR.I.Avac.Duto
         Fatos:
-          é.pertencente.a: "BR_Req_de_AVA_Duto"
+          é.pertencente.a: "BR_Req_de_AVA_Dutos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-15 - Objeto: Duto de ar - Requisito: Só com U-10 ativado (RQ-10.14) - Verificar por IDS complementar."
@@ -6163,7 +6163,7 @@ Ontologia:
         nome: Req_AVD_006
         classe: BR.I.Avac.Duto
         Fatos:
-          é.pertencente.a: "BR_Req_de_AVA_Duto"
+          é.pertencente.a: "BR_Req_de_AVA_Dutos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-15 - Objeto: Duto de ar - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15) - Verificar por IDS complementar."
@@ -6185,7 +6185,7 @@ Ontologia:
         nome: Req_AVD_007
         classe: BR.I.Avac.Duto
         Fatos:
-          é.pertencente.a: "BR_Req_de_AVA_Duto"
+          é.pertencente.a: "BR_Req_de_AVA_Dutos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-15 - Objeto: Duto de ar - Requisito: Só com U-10 ativado (RQ-10.14) - Verificar por IDS complementar."
@@ -6207,7 +6207,7 @@ Ontologia:
         nome: Req_AVD_008
         classe: BR.I.Avac.Duto
         Fatos:
-          é.pertencente.a: "BR_Req_de_AVA_Duto"
+          é.pertencente.a: "BR_Req_de_AVA_Dutos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-15 - Objeto: Duto de ar - Requisito: Só com U-10 ativado (RQ-10.14) - Verificar por IDS complementar."
@@ -6229,7 +6229,7 @@ Ontologia:
         nome: Req_AVD_009
         classe: BR.I.Avac.Duto
         Fatos:
-          é.pertencente.a: "BR_Req_de_AVA_Duto"
+          é.pertencente.a: "BR_Req_de_AVA_Dutos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F0 - Código: I-15 - Objeto: Duto de ar - Requisito: GlobalId exigido - Verificação técnica."
@@ -6249,7 +6249,7 @@ Ontologia:
         nome: Req_AVD_010
         classe: BR.I.Avac.Duto
         Fatos:
-          é.pertencente.a: "BR_Req_de_AVA_Duto"
+          é.pertencente.a: "BR_Req_de_AVA_Dutos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F0 - Código: I-15 - Objeto: Duto de ar - Requisito: Atributo exigido."
@@ -6269,7 +6269,7 @@ Ontologia:
         nome: Req_AVD_011
         classe: BR.I.Avac.Duto
         Fatos:
-          é.pertencente.a: "BR_Req_de_AVA_Duto"
+          é.pertencente.a: "BR_Req_de_AVA_Dutos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F0 - Código: I-15 - Objeto: Duto de ar - Requisito: Atributo exigido."
@@ -6289,7 +6289,7 @@ Ontologia:
         nome: Req_AVD_012
         classe: BR.I.Avac.Duto
         Fatos:
-          é.pertencente.a: "BR_Req_de_AVA_Duto"
+          é.pertencente.a: "BR_Req_de_AVA_Dutos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F2 - Código: I-15 - Objeto: Duto de ar - Requisito: GlobalId exigido - Verificação técnica."
@@ -6309,7 +6309,7 @@ Ontologia:
         nome: Req_AVD_013
         classe: BR.I.Avac.Duto
         Fatos:
-          é.pertencente.a: "BR_Req_de_AVA_Duto"
+          é.pertencente.a: "BR_Req_de_AVA_Dutos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F2 - Código: I-15 - Objeto: Duto de ar - Requisito: Atributo exigido."
@@ -6329,7 +6329,7 @@ Ontologia:
         nome: Req_AVD_014
         classe: BR.I.Avac.Duto
         Fatos:
-          é.pertencente.a: "BR_Req_de_AVA_Duto"
+          é.pertencente.a: "BR_Req_de_AVA_Dutos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F3 - Código: I-15 - Objeto: Duto de ar - Requisito: GlobalId exigido - Verificação técnica."
@@ -6349,7 +6349,7 @@ Ontologia:
         nome: Req_AVD_015
         classe: BR.I.Avac.Duto
         Fatos:
-          é.pertencente.a: "BR_Req_de_AVA_Duto"
+          é.pertencente.a: "BR_Req_de_AVA_Dutos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F3 - Código: I-15 - Objeto: Duto de ar - Requisito: Atributo exigido."
@@ -6369,7 +6369,7 @@ Ontologia:
         nome: Req_AVD_016
         classe: BR.I.Avac.Duto
         Fatos:
-          é.pertencente.a: "BR_Req_de_AVA_Duto"
+          é.pertencente.a: "BR_Req_de_AVA_Dutos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F3 - Código: I-15 - Objeto: Duto de ar - Requisito: Atributo exigido."
@@ -6389,7 +6389,7 @@ Ontologia:
         nome: Req_AVD_017
         classe: BR.I.Avac.Duto
         Fatos:
-          é.pertencente.a: "BR_Req_de_AVA_Duto"
+          é.pertencente.a: "BR_Req_de_AVA_Dutos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F4 - Código: I-15 - Objeto: Duto de ar - Requisito: GlobalId exigido - Verificação técnica."
@@ -6409,7 +6409,7 @@ Ontologia:
         nome: Req_AVD_018
         classe: BR.I.Avac.Duto
         Fatos:
-          é.pertencente.a: "BR_Req_de_AVA_Duto"
+          é.pertencente.a: "BR_Req_de_AVA_Dutos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F4 - Código: I-15 - Objeto: Duto de ar - Requisito: Atributo exigido."
@@ -6429,7 +6429,7 @@ Ontologia:
         nome: Req_AVD_019
         classe: BR.I.Avac.Duto
         Fatos:
-          é.pertencente.a: "BR_Req_de_AVA_Duto"
+          é.pertencente.a: "BR_Req_de_AVA_Dutos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F4 - Código: I-15 - Objeto: Duto de ar - Requisito: Atributo exigido."
@@ -6449,7 +6449,7 @@ Ontologia:
         nome: Req_AVD_020
         classe: BR.I.Avac.Duto
         Fatos:
-          é.pertencente.a: "BR_Req_de_AVA_Duto"
+          é.pertencente.a: "BR_Req_de_AVA_Dutos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-15 - Objeto: Duto de ar - Requisito: GlobalId exigido - Verificação técnica."
@@ -6469,7 +6469,7 @@ Ontologia:
         nome: Req_AVD_021
         classe: BR.I.Avac.Duto
         Fatos:
-          é.pertencente.a: "BR_Req_de_AVA_Duto"
+          é.pertencente.a: "BR_Req_de_AVA_Dutos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-15 - Objeto: Duto de ar - Requisito: Atributo exigido."
@@ -6489,7 +6489,7 @@ Ontologia:
         nome: Req_AVD_022
         classe: BR.I.Avac.Duto
         Fatos:
-          é.pertencente.a: "BR_Req_de_AVA_Duto"
+          é.pertencente.a: "BR_Req_de_AVA_Dutos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-15 - Objeto: Duto de ar - Requisito: Atributo exigido."
@@ -6509,7 +6509,7 @@ Ontologia:
         nome: Req_AVD_023
         classe: BR.I.Avac.Duto
         Fatos:
-          é.pertencente.a: "BR_Req_de_AVA_Duto"
+          é.pertencente.a: "BR_Req_de_AVA_Dutos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-15 - Objeto: Duto de ar - Requisito: GlobalId exigido - Verificação técnica."
@@ -6529,7 +6529,7 @@ Ontologia:
         nome: Req_AVD_024
         classe: BR.I.Avac.Duto
         Fatos:
-          é.pertencente.a: "BR_Req_de_AVA_Duto"
+          é.pertencente.a: "BR_Req_de_AVA_Dutos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-15 - Objeto: Duto de ar - Requisito: Atributo exigido."
@@ -6549,7 +6549,7 @@ Ontologia:
         nome: Req_AVD_025
         classe: BR.I.Avac.Duto
         Fatos:
-          é.pertencente.a: "BR_Req_de_AVA_Duto"
+          é.pertencente.a: "BR_Req_de_AVA_Dutos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-15 - Objeto: Duto de ar - Requisito: Atributo exigido."
@@ -6569,7 +6569,7 @@ Ontologia:
         nome: Req_AVD_026
         classe: BR.I.Avac.Duto
         Fatos:
-          é.pertencente.a: "BR_Req_de_AVA_Duto"
+          é.pertencente.a: "BR_Req_de_AVA_Dutos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F7 - Código: I-15 - Objeto: Duto de ar - Requisito: GlobalId exigido - Verificação técnica."
@@ -6589,7 +6589,7 @@ Ontologia:
         nome: Req_AVD_027
         classe: BR.I.Avac.Duto
         Fatos:
-          é.pertencente.a: "BR_Req_de_AVA_Duto"
+          é.pertencente.a: "BR_Req_de_AVA_Dutos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F7 - Código: I-15 - Objeto: Duto de ar - Requisito: Atributo exigido."
@@ -6609,7 +6609,7 @@ Ontologia:
         nome: Req_AVD_028
         classe: BR.I.Avac.Duto
         Fatos:
-          é.pertencente.a: "BR_Req_de_AVA_Duto"
+          é.pertencente.a: "BR_Req_de_AVA_Dutos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F7 - Código: I-15 - Objeto: Duto de ar - Requisito: Atributo exigido."
@@ -6629,7 +6629,7 @@ Ontologia:
         nome: Req_AVD_029
         classe: BR.I.Avac.Duto
         Fatos:
-          é.pertencente.a: "BR_Req_de_AVA_Duto"
+          é.pertencente.a: "BR_Req_de_AVA_Dutos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F0 - Código: I-15 - Objeto: Duto de ar - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
@@ -6648,7 +6648,7 @@ Ontologia:
         nome: Req_AVD_030
         classe: BR.I.Avac.Duto
         Fatos:
-          é.pertencente.a: "BR_Req_de_AVA_Duto"
+          é.pertencente.a: "BR_Req_de_AVA_Dutos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F3 - Código: I-15 - Objeto: Duto de ar - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
@@ -6667,7 +6667,7 @@ Ontologia:
         nome: Req_AVD_031
         classe: BR.I.Avac.Duto
         Fatos:
-          é.pertencente.a: "BR_Req_de_AVA_Duto"
+          é.pertencente.a: "BR_Req_de_AVA_Dutos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F4 - Código: I-15 - Objeto: Duto de ar - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
@@ -6686,7 +6686,7 @@ Ontologia:
         nome: Req_AVD_032
         classe: BR.I.Avac.Duto
         Fatos:
-          é.pertencente.a: "BR_Req_de_AVA_Duto"
+          é.pertencente.a: "BR_Req_de_AVA_Dutos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-15 - Objeto: Duto de ar - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
@@ -6705,7 +6705,7 @@ Ontologia:
         nome: Req_AVD_033
         classe: BR.I.Avac.Duto
         Fatos:
-          é.pertencente.a: "BR_Req_de_AVA_Duto"
+          é.pertencente.a: "BR_Req_de_AVA_Dutos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-15 - Objeto: Duto de ar - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
@@ -6724,7 +6724,7 @@ Ontologia:
         nome: Req_AVD_034
         classe: BR.I.Avac.Duto
         Fatos:
-          é.pertencente.a: "BR_Req_de_AVA_Duto"
+          é.pertencente.a: "BR_Req_de_AVA_Dutos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F7 - Código: I-15 - Objeto: Duto de ar - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
@@ -6743,7 +6743,7 @@ Ontologia:
         nome: Req_AVD_035
         classe: BR.I.Avac.Duto
         Fatos:
-          é.pertencente.a: "BR_Req_de_AVA_Duto"
+          é.pertencente.a: "BR_Req_de_AVA_Dutos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F0 - Código: I-15 - Objeto: Duto de ar - Requisito: Parte de Andar."
@@ -6763,7 +6763,7 @@ Ontologia:
         nome: Req_AVD_036
         classe: BR.I.Avac.Duto
         Fatos:
-          é.pertencente.a: "BR_Req_de_AVA_Duto"
+          é.pertencente.a: "BR_Req_de_AVA_Dutos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F2 - Código: I-15 - Objeto: Duto de ar - Requisito: Parte de Andar."
@@ -6783,7 +6783,7 @@ Ontologia:
         nome: Req_AVD_037
         classe: BR.I.Avac.Duto
         Fatos:
-          é.pertencente.a: "BR_Req_de_AVA_Duto"
+          é.pertencente.a: "BR_Req_de_AVA_Dutos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F3 - Código: I-15 - Objeto: Duto de ar - Requisito: Parte de Andar."
@@ -6803,7 +6803,7 @@ Ontologia:
         nome: Req_AVD_038
         classe: BR.I.Avac.Duto
         Fatos:
-          é.pertencente.a: "BR_Req_de_AVA_Duto"
+          é.pertencente.a: "BR_Req_de_AVA_Dutos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F4 - Código: I-15 - Objeto: Duto de ar - Requisito: Parte de Andar."
@@ -6823,7 +6823,7 @@ Ontologia:
         nome: Req_AVD_039
         classe: BR.I.Avac.Duto
         Fatos:
-          é.pertencente.a: "BR_Req_de_AVA_Duto"
+          é.pertencente.a: "BR_Req_de_AVA_Dutos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-15 - Objeto: Duto de ar - Requisito: Parte de Andar."
@@ -6843,7 +6843,7 @@ Ontologia:
         nome: Req_AVD_040
         classe: BR.I.Avac.Duto
         Fatos:
-          é.pertencente.a: "BR_Req_de_AVA_Duto"
+          é.pertencente.a: "BR_Req_de_AVA_Dutos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-15 - Objeto: Duto de ar - Requisito: Parte de Andar."
@@ -6863,7 +6863,7 @@ Ontologia:
         nome: Req_AVD_041
         classe: BR.I.Avac.Duto
         Fatos:
-          é.pertencente.a: "BR_Req_de_AVA_Duto"
+          é.pertencente.a: "BR_Req_de_AVA_Dutos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F7 - Código: I-15 - Objeto: Duto de ar - Requisito: Parte de Andar."
@@ -6883,7 +6883,7 @@ Ontologia:
         nome: Req_AVD_042
         classe: BR.I.Avac.Duto
         Fatos:
-          é.pertencente.a: "BR_Req_de_AVA_Duto"
+          é.pertencente.a: "BR_Req_de_AVA_Dutos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F0 - Código: I-15 - Objeto: Duto de ar - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
@@ -6903,7 +6903,7 @@ Ontologia:
         nome: Req_AVD_043
         classe: BR.I.Avac.Duto
         Fatos:
-          é.pertencente.a: "BR_Req_de_AVA_Duto"
+          é.pertencente.a: "BR_Req_de_AVA_Dutos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F3 - Código: I-15 - Objeto: Duto de ar - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
@@ -6923,7 +6923,7 @@ Ontologia:
         nome: Req_AVD_044
         classe: BR.I.Avac.Duto
         Fatos:
-          é.pertencente.a: "BR_Req_de_AVA_Duto"
+          é.pertencente.a: "BR_Req_de_AVA_Dutos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F4 - Código: I-15 - Objeto: Duto de ar - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
@@ -6943,7 +6943,7 @@ Ontologia:
         nome: Req_AVD_045
         classe: BR.I.Avac.Duto
         Fatos:
-          é.pertencente.a: "BR_Req_de_AVA_Duto"
+          é.pertencente.a: "BR_Req_de_AVA_Dutos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-15 - Objeto: Duto de ar - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
@@ -6963,7 +6963,7 @@ Ontologia:
         nome: Req_AVD_046
         classe: BR.I.Avac.Duto
         Fatos:
-          é.pertencente.a: "BR_Req_de_AVA_Duto"
+          é.pertencente.a: "BR_Req_de_AVA_Dutos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-15 - Objeto: Duto de ar - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
@@ -6983,7 +6983,7 @@ Ontologia:
         nome: Req_AVD_047
         classe: BR.I.Avac.Duto
         Fatos:
-          é.pertencente.a: "BR_Req_de_AVA_Duto"
+          é.pertencente.a: "BR_Req_de_AVA_Dutos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F7 - Código: I-15 - Objeto: Duto de ar - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
@@ -7003,7 +7003,7 @@ Ontologia:
         nome: Req_AVD_048
         classe: BR.I.Avac.Duto
         Fatos:
-          é.pertencente.a: "BR_Req_de_AVA_Duto"
+          é.pertencente.a: "BR_Req_de_AVA_Dutos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F4 - Código: I-15 - Objeto: Duto de ar - Requisito: Propriedade NominalDiameterOrWidth."
@@ -7025,7 +7025,7 @@ Ontologia:
         nome: Req_AVD_049
         classe: BR.I.Avac.Duto
         Fatos:
-          é.pertencente.a: "BR_Req_de_AVA_Duto"
+          é.pertencente.a: "BR_Req_de_AVA_Dutos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-15 - Objeto: Duto de ar - Requisito: Propriedade NominalDiameterOrWidth."
@@ -7047,7 +7047,7 @@ Ontologia:
         nome: Req_AVD_050
         classe: BR.I.Avac.Duto
         Fatos:
-          é.pertencente.a: "BR_Req_de_AVA_Duto"
+          é.pertencente.a: "BR_Req_de_AVA_Dutos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-15 - Objeto: Duto de ar - Requisito: Propriedade NominalDiameterOrWidth."
@@ -7069,7 +7069,7 @@ Ontologia:
         nome: Req_AVD_051
         classe: BR.I.Avac.Duto
         Fatos:
-          é.pertencente.a: "BR_Req_de_AVA_Duto"
+          é.pertencente.a: "BR_Req_de_AVA_Dutos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F4 - Código: I-15 - Objeto: Duto de ar - Requisito: Propriedade Length."
@@ -7091,7 +7091,7 @@ Ontologia:
         nome: Req_AVD_052
         classe: BR.I.Avac.Duto
         Fatos:
-          é.pertencente.a: "BR_Req_de_AVA_Duto"
+          é.pertencente.a: "BR_Req_de_AVA_Dutos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-15 - Objeto: Duto de ar - Requisito: Propriedade Length."
@@ -7113,7 +7113,7 @@ Ontologia:
         nome: Req_AVD_053
         classe: BR.I.Avac.Duto
         Fatos:
-          é.pertencente.a: "BR_Req_de_AVA_Duto"
+          é.pertencente.a: "BR_Req_de_AVA_Dutos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-15 - Objeto: Duto de ar - Requisito: Propriedade Length."
@@ -7148,7 +7148,7 @@ Ontologia:
         nome: Req_AVQ_001
         classe: BR.I.Avac.Equipamento
         Fatos:
-          é.pertencente.a: "BR_Req_de_AVA_Equi"
+          é.pertencente.a: "BR_Req_de_AVA_Equipamentos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F3 - Código: I-14 - Objeto: Equipamento de climatização - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15) - Verificar por IDS complementar."
@@ -7170,7 +7170,7 @@ Ontologia:
         nome: Req_AVQ_002
         classe: BR.I.Avac.Equipamento
         Fatos:
-          é.pertencente.a: "BR_Req_de_AVA_Equi"
+          é.pertencente.a: "BR_Req_de_AVA_Equipamentos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F4 - Código: I-14 - Objeto: Equipamento de climatização - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15) - Verificar por IDS complementar."
@@ -7192,7 +7192,7 @@ Ontologia:
         nome: Req_AVQ_003
         classe: BR.I.Avac.Equipamento
         Fatos:
-          é.pertencente.a: "BR_Req_de_AVA_Equi"
+          é.pertencente.a: "BR_Req_de_AVA_Equipamentos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-14 - Objeto: Equipamento de climatização - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15) - Verificar por IDS complementar."
@@ -7214,7 +7214,7 @@ Ontologia:
         nome: Req_AVQ_004
         classe: BR.I.Avac.Equipamento
         Fatos:
-          é.pertencente.a: "BR_Req_de_AVA_Equi"
+          é.pertencente.a: "BR_Req_de_AVA_Equipamentos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-14 - Objeto: Equipamento de climatização - Requisito: Só com U-10 ativado (RQ-10.14) - Verificar por IDS complementar."
@@ -7236,7 +7236,7 @@ Ontologia:
         nome: Req_AVQ_005
         classe: BR.I.Avac.Equipamento
         Fatos:
-          é.pertencente.a: "BR_Req_de_AVA_Equi"
+          é.pertencente.a: "BR_Req_de_AVA_Equipamentos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-14 - Objeto: Equipamento de climatização - Requisito: Só com U-10 ativado (RQ-10.14) - Verificar por IDS complementar."
@@ -7258,7 +7258,7 @@ Ontologia:
         nome: Req_AVQ_006
         classe: BR.I.Avac.Equipamento
         Fatos:
-          é.pertencente.a: "BR_Req_de_AVA_Equi"
+          é.pertencente.a: "BR_Req_de_AVA_Equipamentos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-14 - Objeto: Equipamento de climatização - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15) - Verificar por IDS complementar."
@@ -7280,7 +7280,7 @@ Ontologia:
         nome: Req_AVQ_007
         classe: BR.I.Avac.Equipamento
         Fatos:
-          é.pertencente.a: "BR_Req_de_AVA_Equi"
+          é.pertencente.a: "BR_Req_de_AVA_Equipamentos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-14 - Objeto: Equipamento de climatização - Requisito: Só com U-10 ativado (RQ-10.14) - Verificar por IDS complementar."
@@ -7302,7 +7302,7 @@ Ontologia:
         nome: Req_AVQ_008
         classe: BR.I.Avac.Equipamento
         Fatos:
-          é.pertencente.a: "BR_Req_de_AVA_Equi"
+          é.pertencente.a: "BR_Req_de_AVA_Equipamentos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-14 - Objeto: Equipamento de climatização - Requisito: Só com U-10 ativado (RQ-10.14) - Verificar por IDS complementar."
@@ -7324,7 +7324,7 @@ Ontologia:
         nome: Req_AVQ_009
         classe: BR.I.Avac.Equipamento
         Fatos:
-          é.pertencente.a: "BR_Req_de_AVA_Equi"
+          é.pertencente.a: "BR_Req_de_AVA_Equipamentos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F0 - Código: I-14 - Objeto: Equipamento de climatização - Requisito: GlobalId exigido - Verificação técnica."
@@ -7344,7 +7344,7 @@ Ontologia:
         nome: Req_AVQ_010
         classe: BR.I.Avac.Equipamento
         Fatos:
-          é.pertencente.a: "BR_Req_de_AVA_Equi"
+          é.pertencente.a: "BR_Req_de_AVA_Equipamentos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F0 - Código: I-14 - Objeto: Equipamento de climatização - Requisito: Atributo exigido."
@@ -7364,7 +7364,7 @@ Ontologia:
         nome: Req_AVQ_011
         classe: BR.I.Avac.Equipamento
         Fatos:
-          é.pertencente.a: "BR_Req_de_AVA_Equi"
+          é.pertencente.a: "BR_Req_de_AVA_Equipamentos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F0 - Código: I-14 - Objeto: Equipamento de climatização - Requisito: Atributo exigido."
@@ -7384,7 +7384,7 @@ Ontologia:
         nome: Req_AVQ_012
         classe: BR.I.Avac.Equipamento
         Fatos:
-          é.pertencente.a: "BR_Req_de_AVA_Equi"
+          é.pertencente.a: "BR_Req_de_AVA_Equipamentos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F2 - Código: I-14 - Objeto: Equipamento de climatização - Requisito: GlobalId exigido - Verificação técnica."
@@ -7404,7 +7404,7 @@ Ontologia:
         nome: Req_AVQ_013
         classe: BR.I.Avac.Equipamento
         Fatos:
-          é.pertencente.a: "BR_Req_de_AVA_Equi"
+          é.pertencente.a: "BR_Req_de_AVA_Equipamentos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F2 - Código: I-14 - Objeto: Equipamento de climatização - Requisito: Atributo exigido."
@@ -7424,7 +7424,7 @@ Ontologia:
         nome: Req_AVQ_014
         classe: BR.I.Avac.Equipamento
         Fatos:
-          é.pertencente.a: "BR_Req_de_AVA_Equi"
+          é.pertencente.a: "BR_Req_de_AVA_Equipamentos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F3 - Código: I-14 - Objeto: Equipamento de climatização - Requisito: GlobalId exigido - Verificação técnica."
@@ -7444,7 +7444,7 @@ Ontologia:
         nome: Req_AVQ_015
         classe: BR.I.Avac.Equipamento
         Fatos:
-          é.pertencente.a: "BR_Req_de_AVA_Equi"
+          é.pertencente.a: "BR_Req_de_AVA_Equipamentos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F3 - Código: I-14 - Objeto: Equipamento de climatização - Requisito: Atributo exigido."
@@ -7464,7 +7464,7 @@ Ontologia:
         nome: Req_AVQ_016
         classe: BR.I.Avac.Equipamento
         Fatos:
-          é.pertencente.a: "BR_Req_de_AVA_Equi"
+          é.pertencente.a: "BR_Req_de_AVA_Equipamentos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F3 - Código: I-14 - Objeto: Equipamento de climatização - Requisito: Atributo exigido."
@@ -7484,7 +7484,7 @@ Ontologia:
         nome: Req_AVQ_017
         classe: BR.I.Avac.Equipamento
         Fatos:
-          é.pertencente.a: "BR_Req_de_AVA_Equi"
+          é.pertencente.a: "BR_Req_de_AVA_Equipamentos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F4 - Código: I-14 - Objeto: Equipamento de climatização - Requisito: GlobalId exigido - Verificação técnica."
@@ -7504,7 +7504,7 @@ Ontologia:
         nome: Req_AVQ_018
         classe: BR.I.Avac.Equipamento
         Fatos:
-          é.pertencente.a: "BR_Req_de_AVA_Equi"
+          é.pertencente.a: "BR_Req_de_AVA_Equipamentos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F4 - Código: I-14 - Objeto: Equipamento de climatização - Requisito: Atributo exigido."
@@ -7524,7 +7524,7 @@ Ontologia:
         nome: Req_AVQ_019
         classe: BR.I.Avac.Equipamento
         Fatos:
-          é.pertencente.a: "BR_Req_de_AVA_Equi"
+          é.pertencente.a: "BR_Req_de_AVA_Equipamentos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F4 - Código: I-14 - Objeto: Equipamento de climatização - Requisito: Atributo exigido."
@@ -7544,7 +7544,7 @@ Ontologia:
         nome: Req_AVQ_020
         classe: BR.I.Avac.Equipamento
         Fatos:
-          é.pertencente.a: "BR_Req_de_AVA_Equi"
+          é.pertencente.a: "BR_Req_de_AVA_Equipamentos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-14 - Objeto: Equipamento de climatização - Requisito: GlobalId exigido - Verificação técnica."
@@ -7564,7 +7564,7 @@ Ontologia:
         nome: Req_AVQ_021
         classe: BR.I.Avac.Equipamento
         Fatos:
-          é.pertencente.a: "BR_Req_de_AVA_Equi"
+          é.pertencente.a: "BR_Req_de_AVA_Equipamentos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-14 - Objeto: Equipamento de climatização - Requisito: Atributo exigido."
@@ -7584,7 +7584,7 @@ Ontologia:
         nome: Req_AVQ_022
         classe: BR.I.Avac.Equipamento
         Fatos:
-          é.pertencente.a: "BR_Req_de_AVA_Equi"
+          é.pertencente.a: "BR_Req_de_AVA_Equipamentos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-14 - Objeto: Equipamento de climatização - Requisito: Atributo exigido."
@@ -7604,7 +7604,7 @@ Ontologia:
         nome: Req_AVQ_023
         classe: BR.I.Avac.Equipamento
         Fatos:
-          é.pertencente.a: "BR_Req_de_AVA_Equi"
+          é.pertencente.a: "BR_Req_de_AVA_Equipamentos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-14 - Objeto: Equipamento de climatização - Requisito: GlobalId exigido - Verificação técnica."
@@ -7624,7 +7624,7 @@ Ontologia:
         nome: Req_AVQ_024
         classe: BR.I.Avac.Equipamento
         Fatos:
-          é.pertencente.a: "BR_Req_de_AVA_Equi"
+          é.pertencente.a: "BR_Req_de_AVA_Equipamentos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-14 - Objeto: Equipamento de climatização - Requisito: Atributo exigido."
@@ -7644,7 +7644,7 @@ Ontologia:
         nome: Req_AVQ_025
         classe: BR.I.Avac.Equipamento
         Fatos:
-          é.pertencente.a: "BR_Req_de_AVA_Equi"
+          é.pertencente.a: "BR_Req_de_AVA_Equipamentos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-14 - Objeto: Equipamento de climatização - Requisito: Atributo exigido."
@@ -7664,7 +7664,7 @@ Ontologia:
         nome: Req_AVQ_026
         classe: BR.I.Avac.Equipamento
         Fatos:
-          é.pertencente.a: "BR_Req_de_AVA_Equi"
+          é.pertencente.a: "BR_Req_de_AVA_Equipamentos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F7 - Código: I-14 - Objeto: Equipamento de climatização - Requisito: GlobalId exigido - Verificação técnica."
@@ -7684,7 +7684,7 @@ Ontologia:
         nome: Req_AVQ_027
         classe: BR.I.Avac.Equipamento
         Fatos:
-          é.pertencente.a: "BR_Req_de_AVA_Equi"
+          é.pertencente.a: "BR_Req_de_AVA_Equipamentos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F7 - Código: I-14 - Objeto: Equipamento de climatização - Requisito: Atributo exigido."
@@ -7704,7 +7704,7 @@ Ontologia:
         nome: Req_AVQ_028
         classe: BR.I.Avac.Equipamento
         Fatos:
-          é.pertencente.a: "BR_Req_de_AVA_Equi"
+          é.pertencente.a: "BR_Req_de_AVA_Equipamentos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F7 - Código: I-14 - Objeto: Equipamento de climatização - Requisito: Atributo exigido."
@@ -7724,7 +7724,7 @@ Ontologia:
         nome: Req_AVQ_029
         classe: BR.I.Avac.Equipamento
         Fatos:
-          é.pertencente.a: "BR_Req_de_AVA_Equi"
+          é.pertencente.a: "BR_Req_de_AVA_Equipamentos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F0 - Código: I-14 - Objeto: Equipamento de climatização - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
@@ -7743,7 +7743,7 @@ Ontologia:
         nome: Req_AVQ_030
         classe: BR.I.Avac.Equipamento
         Fatos:
-          é.pertencente.a: "BR_Req_de_AVA_Equi"
+          é.pertencente.a: "BR_Req_de_AVA_Equipamentos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F3 - Código: I-14 - Objeto: Equipamento de climatização - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
@@ -7762,7 +7762,7 @@ Ontologia:
         nome: Req_AVQ_031
         classe: BR.I.Avac.Equipamento
         Fatos:
-          é.pertencente.a: "BR_Req_de_AVA_Equi"
+          é.pertencente.a: "BR_Req_de_AVA_Equipamentos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F4 - Código: I-14 - Objeto: Equipamento de climatização - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
@@ -7781,7 +7781,7 @@ Ontologia:
         nome: Req_AVQ_032
         classe: BR.I.Avac.Equipamento
         Fatos:
-          é.pertencente.a: "BR_Req_de_AVA_Equi"
+          é.pertencente.a: "BR_Req_de_AVA_Equipamentos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-14 - Objeto: Equipamento de climatização - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
@@ -7800,7 +7800,7 @@ Ontologia:
         nome: Req_AVQ_033
         classe: BR.I.Avac.Equipamento
         Fatos:
-          é.pertencente.a: "BR_Req_de_AVA_Equi"
+          é.pertencente.a: "BR_Req_de_AVA_Equipamentos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-14 - Objeto: Equipamento de climatização - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
@@ -7819,7 +7819,7 @@ Ontologia:
         nome: Req_AVQ_034
         classe: BR.I.Avac.Equipamento
         Fatos:
-          é.pertencente.a: "BR_Req_de_AVA_Equi"
+          é.pertencente.a: "BR_Req_de_AVA_Equipamentos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F7 - Código: I-14 - Objeto: Equipamento de climatização - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
@@ -7838,7 +7838,7 @@ Ontologia:
         nome: Req_AVQ_035
         classe: BR.I.Avac.Equipamento
         Fatos:
-          é.pertencente.a: "BR_Req_de_AVA_Equi"
+          é.pertencente.a: "BR_Req_de_AVA_Equipamentos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F0 - Código: I-14 - Objeto: Equipamento de climatização - Requisito: Parte de Andar."
@@ -7858,7 +7858,7 @@ Ontologia:
         nome: Req_AVQ_036
         classe: BR.I.Avac.Equipamento
         Fatos:
-          é.pertencente.a: "BR_Req_de_AVA_Equi"
+          é.pertencente.a: "BR_Req_de_AVA_Equipamentos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F2 - Código: I-14 - Objeto: Equipamento de climatização - Requisito: Parte de Andar."
@@ -7878,7 +7878,7 @@ Ontologia:
         nome: Req_AVQ_037
         classe: BR.I.Avac.Equipamento
         Fatos:
-          é.pertencente.a: "BR_Req_de_AVA_Equi"
+          é.pertencente.a: "BR_Req_de_AVA_Equipamentos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F3 - Código: I-14 - Objeto: Equipamento de climatização - Requisito: Parte de Andar."
@@ -7898,7 +7898,7 @@ Ontologia:
         nome: Req_AVQ_038
         classe: BR.I.Avac.Equipamento
         Fatos:
-          é.pertencente.a: "BR_Req_de_AVA_Equi"
+          é.pertencente.a: "BR_Req_de_AVA_Equipamentos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F4 - Código: I-14 - Objeto: Equipamento de climatização - Requisito: Parte de Andar."
@@ -7918,7 +7918,7 @@ Ontologia:
         nome: Req_AVQ_039
         classe: BR.I.Avac.Equipamento
         Fatos:
-          é.pertencente.a: "BR_Req_de_AVA_Equi"
+          é.pertencente.a: "BR_Req_de_AVA_Equipamentos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-14 - Objeto: Equipamento de climatização - Requisito: Parte de Andar."
@@ -7938,7 +7938,7 @@ Ontologia:
         nome: Req_AVQ_040
         classe: BR.I.Avac.Equipamento
         Fatos:
-          é.pertencente.a: "BR_Req_de_AVA_Equi"
+          é.pertencente.a: "BR_Req_de_AVA_Equipamentos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-14 - Objeto: Equipamento de climatização - Requisito: Parte de Andar."
@@ -7958,7 +7958,7 @@ Ontologia:
         nome: Req_AVQ_041
         classe: BR.I.Avac.Equipamento
         Fatos:
-          é.pertencente.a: "BR_Req_de_AVA_Equi"
+          é.pertencente.a: "BR_Req_de_AVA_Equipamentos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F7 - Código: I-14 - Objeto: Equipamento de climatização - Requisito: Parte de Andar."
@@ -7978,7 +7978,7 @@ Ontologia:
         nome: Req_AVQ_042
         classe: BR.I.Avac.Equipamento
         Fatos:
-          é.pertencente.a: "BR_Req_de_AVA_Equi"
+          é.pertencente.a: "BR_Req_de_AVA_Equipamentos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F0 - Código: I-14 - Objeto: Equipamento de climatização - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
@@ -7998,7 +7998,7 @@ Ontologia:
         nome: Req_AVQ_043
         classe: BR.I.Avac.Equipamento
         Fatos:
-          é.pertencente.a: "BR_Req_de_AVA_Equi"
+          é.pertencente.a: "BR_Req_de_AVA_Equipamentos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F2 - Código: I-14 - Objeto: Equipamento de climatização - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
@@ -8017,7 +8017,7 @@ Ontologia:
         nome: Req_AVQ_044
         classe: BR.I.Avac.Equipamento
         Fatos:
-          é.pertencente.a: "BR_Req_de_AVA_Equi"
+          é.pertencente.a: "BR_Req_de_AVA_Equipamentos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F3 - Código: I-14 - Objeto: Equipamento de climatização - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
@@ -8037,7 +8037,7 @@ Ontologia:
         nome: Req_AVQ_045
         classe: BR.I.Avac.Equipamento
         Fatos:
-          é.pertencente.a: "BR_Req_de_AVA_Equi"
+          é.pertencente.a: "BR_Req_de_AVA_Equipamentos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F4 - Código: I-14 - Objeto: Equipamento de climatização - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
@@ -8057,7 +8057,7 @@ Ontologia:
         nome: Req_AVQ_046
         classe: BR.I.Avac.Equipamento
         Fatos:
-          é.pertencente.a: "BR_Req_de_AVA_Equi"
+          é.pertencente.a: "BR_Req_de_AVA_Equipamentos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-14 - Objeto: Equipamento de climatização - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
@@ -8077,7 +8077,7 @@ Ontologia:
         nome: Req_AVQ_047
         classe: BR.I.Avac.Equipamento
         Fatos:
-          é.pertencente.a: "BR_Req_de_AVA_Equi"
+          é.pertencente.a: "BR_Req_de_AVA_Equipamentos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-14 - Objeto: Equipamento de climatização - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
@@ -8097,7 +8097,7 @@ Ontologia:
         nome: Req_AVQ_048
         classe: BR.I.Avac.Equipamento
         Fatos:
-          é.pertencente.a: "BR_Req_de_AVA_Equi"
+          é.pertencente.a: "BR_Req_de_AVA_Equipamentos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F7 - Código: I-14 - Objeto: Equipamento de climatização - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
@@ -8117,7 +8117,7 @@ Ontologia:
         nome: Req_AVQ_049
         classe: BR.I.Avac.Equipamento
         Fatos:
-          é.pertencente.a: "BR_Req_de_AVA_Equi"
+          é.pertencente.a: "BR_Req_de_AVA_Equipamentos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F3 - Código: I-14 - Objeto: Equipamento de climatização - Requisito: Name do tipo conferido no quadro de esquadrias/equipamentos - IDS 1.0 não expressa exigência de tipo com nome livre de forma útil."
@@ -8137,7 +8137,7 @@ Ontologia:
         nome: Req_AVQ_050
         classe: BR.I.Avac.Equipamento
         Fatos:
-          é.pertencente.a: "BR_Req_de_AVA_Equi"
+          é.pertencente.a: "BR_Req_de_AVA_Equipamentos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F4 - Código: I-14 - Objeto: Equipamento de climatização - Requisito: Name do tipo conferido no quadro de esquadrias/equipamentos - IDS 1.0 não expressa exigência de tipo com nome livre de forma útil."
@@ -8157,7 +8157,7 @@ Ontologia:
         nome: Req_AVQ_051
         classe: BR.I.Avac.Equipamento
         Fatos:
-          é.pertencente.a: "BR_Req_de_AVA_Equi"
+          é.pertencente.a: "BR_Req_de_AVA_Equipamentos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-14 - Objeto: Equipamento de climatização - Requisito: Name do tipo conferido no quadro de esquadrias/equipamentos - IDS 1.0 não expressa exigência de tipo com nome livre de forma útil."
@@ -8177,7 +8177,7 @@ Ontologia:
         nome: Req_AVQ_052
         classe: BR.I.Avac.Equipamento
         Fatos:
-          é.pertencente.a: "BR_Req_de_AVA_Equi"
+          é.pertencente.a: "BR_Req_de_AVA_Equipamentos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-14 - Objeto: Equipamento de climatização - Requisito: Name do tipo conferido no quadro de esquadrias/equipamentos - IDS 1.0 não expressa exigência de tipo com nome livre de forma útil."
@@ -8197,7 +8197,7 @@ Ontologia:
         nome: Req_AVQ_053
         classe: BR.I.Avac.Equipamento
         Fatos:
-          é.pertencente.a: "BR_Req_de_AVA_Equi"
+          é.pertencente.a: "BR_Req_de_AVA_Equipamentos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F7 - Código: I-14 - Objeto: Equipamento de climatização - Requisito: Name do tipo conferido no quadro de esquadrias/equipamentos - IDS 1.0 não expressa exigência de tipo com nome livre de forma útil."
@@ -8230,7 +8230,7 @@ Ontologia:
         nome: Req_ELC_001
         classe: BR.I.Elétrica.Circuito
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Circ"
+          é.pertencente.a: "BR_Req_de_ELE_Circuitos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F3 - Código: I-10 - Objeto: Circuito ou condutor - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15) - Verificar por IDS complementar."
@@ -8252,7 +8252,7 @@ Ontologia:
         nome: Req_ELC_002
         classe: BR.I.Elétrica.Circuito
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Circ"
+          é.pertencente.a: "BR_Req_de_ELE_Circuitos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F4 - Código: I-10 - Objeto: Circuito ou condutor - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15) - Verificar por IDS complementar."
@@ -8274,7 +8274,7 @@ Ontologia:
         nome: Req_ELC_003
         classe: BR.I.Elétrica.Circuito
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Circ"
+          é.pertencente.a: "BR_Req_de_ELE_Circuitos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-10 - Objeto: Circuito ou condutor - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15) - Verificar por IDS complementar."
@@ -8296,7 +8296,7 @@ Ontologia:
         nome: Req_ELC_004
         classe: BR.I.Elétrica.Circuito
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Circ"
+          é.pertencente.a: "BR_Req_de_ELE_Circuitos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-10 - Objeto: Circuito ou condutor - Requisito: Só com U-10 ativado (RQ-10.14) - Verificar por IDS complementar."
@@ -8318,7 +8318,7 @@ Ontologia:
         nome: Req_ELC_005
         classe: BR.I.Elétrica.Circuito
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Circ"
+          é.pertencente.a: "BR_Req_de_ELE_Circuitos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-10 - Objeto: Circuito ou condutor - Requisito: Só com U-10 ativado (RQ-10.14) - Verificar por IDS complementar."
@@ -8340,7 +8340,7 @@ Ontologia:
         nome: Req_ELC_006
         classe: BR.I.Elétrica.Circuito
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Circ"
+          é.pertencente.a: "BR_Req_de_ELE_Circuitos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-10 - Objeto: Circuito ou condutor - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15) - Verificar por IDS complementar."
@@ -8362,7 +8362,7 @@ Ontologia:
         nome: Req_ELC_007
         classe: BR.I.Elétrica.Circuito
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Circ"
+          é.pertencente.a: "BR_Req_de_ELE_Circuitos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-10 - Objeto: Circuito ou condutor - Requisito: Só com U-10 ativado (RQ-10.14) - Verificar por IDS complementar."
@@ -8384,7 +8384,7 @@ Ontologia:
         nome: Req_ELC_008
         classe: BR.I.Elétrica.Circuito
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Circ"
+          é.pertencente.a: "BR_Req_de_ELE_Circuitos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-10 - Objeto: Circuito ou condutor - Requisito: Só com U-10 ativado (RQ-10.14) - Verificar por IDS complementar."
@@ -8406,7 +8406,7 @@ Ontologia:
         nome: Req_ELC_009
         classe: BR.I.Elétrica.Circuito
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Circ"
+          é.pertencente.a: "BR_Req_de_ELE_Circuitos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F0 - Código: I-10 - Objeto: Circuito ou condutor - Requisito: GlobalId exigido - Verificação técnica."
@@ -8426,7 +8426,7 @@ Ontologia:
         nome: Req_ELC_010
         classe: BR.I.Elétrica.Circuito
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Circ"
+          é.pertencente.a: "BR_Req_de_ELE_Circuitos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F0 - Código: I-10 - Objeto: Circuito ou condutor - Requisito: Atributo exigido."
@@ -8446,7 +8446,7 @@ Ontologia:
         nome: Req_ELC_011
         classe: BR.I.Elétrica.Circuito
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Circ"
+          é.pertencente.a: "BR_Req_de_ELE_Circuitos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F0 - Código: I-10 - Objeto: Circuito ou condutor - Requisito: Atributo exigido."
@@ -8466,7 +8466,7 @@ Ontologia:
         nome: Req_ELC_012
         classe: BR.I.Elétrica.Circuito
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Circ"
+          é.pertencente.a: "BR_Req_de_ELE_Circuitos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F2 - Código: I-10 - Objeto: Circuito ou condutor - Requisito: GlobalId exigido - Verificação técnica."
@@ -8486,7 +8486,7 @@ Ontologia:
         nome: Req_ELC_013
         classe: BR.I.Elétrica.Circuito
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Circ"
+          é.pertencente.a: "BR_Req_de_ELE_Circuitos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F2 - Código: I-10 - Objeto: Circuito ou condutor - Requisito: Atributo exigido."
@@ -8506,7 +8506,7 @@ Ontologia:
         nome: Req_ELC_014
         classe: BR.I.Elétrica.Circuito
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Circ"
+          é.pertencente.a: "BR_Req_de_ELE_Circuitos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F3 - Código: I-10 - Objeto: Circuito ou condutor - Requisito: GlobalId exigido - Verificação técnica."
@@ -8526,7 +8526,7 @@ Ontologia:
         nome: Req_ELC_015
         classe: BR.I.Elétrica.Circuito
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Circ"
+          é.pertencente.a: "BR_Req_de_ELE_Circuitos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F3 - Código: I-10 - Objeto: Circuito ou condutor - Requisito: Atributo exigido."
@@ -8546,7 +8546,7 @@ Ontologia:
         nome: Req_ELC_016
         classe: BR.I.Elétrica.Circuito
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Circ"
+          é.pertencente.a: "BR_Req_de_ELE_Circuitos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F3 - Código: I-10 - Objeto: Circuito ou condutor - Requisito: Atributo exigido."
@@ -8566,7 +8566,7 @@ Ontologia:
         nome: Req_ELC_017
         classe: BR.I.Elétrica.Circuito
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Circ"
+          é.pertencente.a: "BR_Req_de_ELE_Circuitos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F4 - Código: I-10 - Objeto: Circuito ou condutor - Requisito: GlobalId exigido - Verificação técnica."
@@ -8586,7 +8586,7 @@ Ontologia:
         nome: Req_ELC_018
         classe: BR.I.Elétrica.Circuito
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Circ"
+          é.pertencente.a: "BR_Req_de_ELE_Circuitos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F4 - Código: I-10 - Objeto: Circuito ou condutor - Requisito: Atributo exigido."
@@ -8606,7 +8606,7 @@ Ontologia:
         nome: Req_ELC_019
         classe: BR.I.Elétrica.Circuito
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Circ"
+          é.pertencente.a: "BR_Req_de_ELE_Circuitos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F4 - Código: I-10 - Objeto: Circuito ou condutor - Requisito: Atributo exigido."
@@ -8626,7 +8626,7 @@ Ontologia:
         nome: Req_ELC_020
         classe: BR.I.Elétrica.Circuito
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Circ"
+          é.pertencente.a: "BR_Req_de_ELE_Circuitos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-10 - Objeto: Circuito ou condutor - Requisito: GlobalId exigido - Verificação técnica."
@@ -8646,7 +8646,7 @@ Ontologia:
         nome: Req_ELC_021
         classe: BR.I.Elétrica.Circuito
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Circ"
+          é.pertencente.a: "BR_Req_de_ELE_Circuitos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-10 - Objeto: Circuito ou condutor - Requisito: Atributo exigido."
@@ -8666,7 +8666,7 @@ Ontologia:
         nome: Req_ELC_022
         classe: BR.I.Elétrica.Circuito
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Circ"
+          é.pertencente.a: "BR_Req_de_ELE_Circuitos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-10 - Objeto: Circuito ou condutor - Requisito: Atributo exigido."
@@ -8686,7 +8686,7 @@ Ontologia:
         nome: Req_ELC_023
         classe: BR.I.Elétrica.Circuito
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Circ"
+          é.pertencente.a: "BR_Req_de_ELE_Circuitos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-10 - Objeto: Circuito ou condutor - Requisito: GlobalId exigido - Verificação técnica."
@@ -8706,7 +8706,7 @@ Ontologia:
         nome: Req_ELC_024
         classe: BR.I.Elétrica.Circuito
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Circ"
+          é.pertencente.a: "BR_Req_de_ELE_Circuitos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-10 - Objeto: Circuito ou condutor - Requisito: Atributo exigido."
@@ -8726,7 +8726,7 @@ Ontologia:
         nome: Req_ELC_025
         classe: BR.I.Elétrica.Circuito
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Circ"
+          é.pertencente.a: "BR_Req_de_ELE_Circuitos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-10 - Objeto: Circuito ou condutor - Requisito: Atributo exigido."
@@ -8746,7 +8746,7 @@ Ontologia:
         nome: Req_ELC_026
         classe: BR.I.Elétrica.Circuito
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Circ"
+          é.pertencente.a: "BR_Req_de_ELE_Circuitos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F7 - Código: I-10 - Objeto: Circuito ou condutor - Requisito: GlobalId exigido - Verificação técnica."
@@ -8766,7 +8766,7 @@ Ontologia:
         nome: Req_ELC_027
         classe: BR.I.Elétrica.Circuito
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Circ"
+          é.pertencente.a: "BR_Req_de_ELE_Circuitos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F7 - Código: I-10 - Objeto: Circuito ou condutor - Requisito: Atributo exigido."
@@ -8786,7 +8786,7 @@ Ontologia:
         nome: Req_ELC_028
         classe: BR.I.Elétrica.Circuito
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Circ"
+          é.pertencente.a: "BR_Req_de_ELE_Circuitos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F7 - Código: I-10 - Objeto: Circuito ou condutor - Requisito: Atributo exigido."
@@ -8806,7 +8806,7 @@ Ontologia:
         nome: Req_ELC_029
         classe: BR.I.Elétrica.Circuito
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Circ"
+          é.pertencente.a: "BR_Req_de_ELE_Circuitos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F0 - Código: I-10 - Objeto: Circuito ou condutor - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
@@ -8825,7 +8825,7 @@ Ontologia:
         nome: Req_ELC_030
         classe: BR.I.Elétrica.Circuito
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Circ"
+          é.pertencente.a: "BR_Req_de_ELE_Circuitos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F3 - Código: I-10 - Objeto: Circuito ou condutor - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
@@ -8844,7 +8844,7 @@ Ontologia:
         nome: Req_ELC_031
         classe: BR.I.Elétrica.Circuito
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Circ"
+          é.pertencente.a: "BR_Req_de_ELE_Circuitos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F4 - Código: I-10 - Objeto: Circuito ou condutor - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
@@ -8863,7 +8863,7 @@ Ontologia:
         nome: Req_ELC_032
         classe: BR.I.Elétrica.Circuito
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Circ"
+          é.pertencente.a: "BR_Req_de_ELE_Circuitos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-10 - Objeto: Circuito ou condutor - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
@@ -8882,7 +8882,7 @@ Ontologia:
         nome: Req_ELC_033
         classe: BR.I.Elétrica.Circuito
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Circ"
+          é.pertencente.a: "BR_Req_de_ELE_Circuitos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-10 - Objeto: Circuito ou condutor - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
@@ -8901,7 +8901,7 @@ Ontologia:
         nome: Req_ELC_034
         classe: BR.I.Elétrica.Circuito
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Circ"
+          é.pertencente.a: "BR_Req_de_ELE_Circuitos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F7 - Código: I-10 - Objeto: Circuito ou condutor - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
@@ -8920,7 +8920,7 @@ Ontologia:
         nome: Req_ELC_035
         classe: BR.I.Elétrica.Circuito
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Circ"
+          é.pertencente.a: "BR_Req_de_ELE_Circuitos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F0 - Código: I-10 - Objeto: Circuito ou condutor - Requisito: Parte de Andar."
@@ -8940,7 +8940,7 @@ Ontologia:
         nome: Req_ELC_036
         classe: BR.I.Elétrica.Circuito
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Circ"
+          é.pertencente.a: "BR_Req_de_ELE_Circuitos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F2 - Código: I-10 - Objeto: Circuito ou condutor - Requisito: Parte de Andar."
@@ -8960,7 +8960,7 @@ Ontologia:
         nome: Req_ELC_037
         classe: BR.I.Elétrica.Circuito
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Circ"
+          é.pertencente.a: "BR_Req_de_ELE_Circuitos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F3 - Código: I-10 - Objeto: Circuito ou condutor - Requisito: Parte de Andar."
@@ -8980,7 +8980,7 @@ Ontologia:
         nome: Req_ELC_038
         classe: BR.I.Elétrica.Circuito
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Circ"
+          é.pertencente.a: "BR_Req_de_ELE_Circuitos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F4 - Código: I-10 - Objeto: Circuito ou condutor - Requisito: Parte de Andar."
@@ -9000,7 +9000,7 @@ Ontologia:
         nome: Req_ELC_039
         classe: BR.I.Elétrica.Circuito
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Circ"
+          é.pertencente.a: "BR_Req_de_ELE_Circuitos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-10 - Objeto: Circuito ou condutor - Requisito: Parte de Andar."
@@ -9020,7 +9020,7 @@ Ontologia:
         nome: Req_ELC_040
         classe: BR.I.Elétrica.Circuito
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Circ"
+          é.pertencente.a: "BR_Req_de_ELE_Circuitos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-10 - Objeto: Circuito ou condutor - Requisito: Parte de Andar."
@@ -9040,7 +9040,7 @@ Ontologia:
         nome: Req_ELC_041
         classe: BR.I.Elétrica.Circuito
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Circ"
+          é.pertencente.a: "BR_Req_de_ELE_Circuitos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F7 - Código: I-10 - Objeto: Circuito ou condutor - Requisito: Parte de Andar."
@@ -9060,7 +9060,7 @@ Ontologia:
         nome: Req_ELC_042
         classe: BR.I.Elétrica.Circuito
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Circ"
+          é.pertencente.a: "BR_Req_de_ELE_Circuitos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F0 - Código: I-10 - Objeto: Circuito ou condutor - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
@@ -9080,7 +9080,7 @@ Ontologia:
         nome: Req_ELC_043
         classe: BR.I.Elétrica.Circuito
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Circ"
+          é.pertencente.a: "BR_Req_de_ELE_Circuitos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F4 - Código: I-10 - Objeto: Circuito ou condutor - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
@@ -9100,7 +9100,7 @@ Ontologia:
         nome: Req_ELC_044
         classe: BR.I.Elétrica.Circuito
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Circ"
+          é.pertencente.a: "BR_Req_de_ELE_Circuitos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-10 - Objeto: Circuito ou condutor - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
@@ -9120,7 +9120,7 @@ Ontologia:
         nome: Req_ELC_045
         classe: BR.I.Elétrica.Circuito
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Circ"
+          é.pertencente.a: "BR_Req_de_ELE_Circuitos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-10 - Objeto: Circuito ou condutor - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
@@ -9140,7 +9140,7 @@ Ontologia:
         nome: Req_ELC_046
         classe: BR.I.Elétrica.Circuito
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Circ"
+          é.pertencente.a: "BR_Req_de_ELE_Circuitos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F7 - Código: I-10 - Objeto: Circuito ou condutor - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
@@ -9160,7 +9160,7 @@ Ontologia:
         nome: Req_ELC_047
         classe: BR.I.Elétrica.Circuito
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Circ"
+          é.pertencente.a: "BR_Req_de_ELE_Circuitos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F4 - Código: I-10 - Objeto: Circuito ou condutor - Requisito: Parte de um sistema de distribuição."
@@ -9182,7 +9182,7 @@ Ontologia:
         nome: Req_ELC_048
         classe: BR.I.Elétrica.Circuito
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Circ"
+          é.pertencente.a: "BR_Req_de_ELE_Circuitos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-10 - Objeto: Circuito ou condutor - Requisito: Parte de um sistema de distribuição."
@@ -9204,7 +9204,7 @@ Ontologia:
         nome: Req_ELC_049
         classe: BR.I.Elétrica.Circuito
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Circ"
+          é.pertencente.a: "BR_Req_de_ELE_Circuitos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-10 - Objeto: Circuito ou condutor - Requisito: Parte de um sistema de distribuição."
@@ -9226,7 +9226,7 @@ Ontologia:
         nome: Req_ELC_050
         classe: BR.I.Elétrica.Circuito
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Circ"
+          é.pertencente.a: "BR_Req_de_ELE_Circuitos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F7 - Código: I-10 - Objeto: Circuito ou condutor - Requisito: Parte de um sistema de distribuição."
@@ -9261,7 +9261,7 @@ Ontologia:
         nome: Req_ELJ_001
         classe: BR.I.Elétrica.Disjuntor
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Disj"
+          é.pertencente.a: "BR_Req_de_ELE_Disjuntores"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F3 - Código: I-08 - Objeto: Disjuntor ou dispositivo de proteção - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15) - Verificar por IDS complementar."
@@ -9283,7 +9283,7 @@ Ontologia:
         nome: Req_ELJ_002
         classe: BR.I.Elétrica.Disjuntor
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Disj"
+          é.pertencente.a: "BR_Req_de_ELE_Disjuntores"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F4 - Código: I-08 - Objeto: Disjuntor ou dispositivo de proteção - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15) - Verificar por IDS complementar."
@@ -9305,7 +9305,7 @@ Ontologia:
         nome: Req_ELJ_003
         classe: BR.I.Elétrica.Disjuntor
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Disj"
+          é.pertencente.a: "BR_Req_de_ELE_Disjuntores"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-08 - Objeto: Disjuntor ou dispositivo de proteção - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15) - Verificar por IDS complementar."
@@ -9327,7 +9327,7 @@ Ontologia:
         nome: Req_ELJ_004
         classe: BR.I.Elétrica.Disjuntor
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Disj"
+          é.pertencente.a: "BR_Req_de_ELE_Disjuntores"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-08 - Objeto: Disjuntor ou dispositivo de proteção - Requisito: Só com U-10 ativado (RQ-10.14) - Verificar por IDS complementar."
@@ -9349,7 +9349,7 @@ Ontologia:
         nome: Req_ELJ_005
         classe: BR.I.Elétrica.Disjuntor
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Disj"
+          é.pertencente.a: "BR_Req_de_ELE_Disjuntores"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-08 - Objeto: Disjuntor ou dispositivo de proteção - Requisito: Só com U-10 ativado (RQ-10.14) - Verificar por IDS complementar."
@@ -9371,7 +9371,7 @@ Ontologia:
         nome: Req_ELJ_006
         classe: BR.I.Elétrica.Disjuntor
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Disj"
+          é.pertencente.a: "BR_Req_de_ELE_Disjuntores"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-08 - Objeto: Disjuntor ou dispositivo de proteção - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15) - Verificar por IDS complementar."
@@ -9393,7 +9393,7 @@ Ontologia:
         nome: Req_ELJ_007
         classe: BR.I.Elétrica.Disjuntor
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Disj"
+          é.pertencente.a: "BR_Req_de_ELE_Disjuntores"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-08 - Objeto: Disjuntor ou dispositivo de proteção - Requisito: Só com U-10 ativado (RQ-10.14) - Verificar por IDS complementar."
@@ -9415,7 +9415,7 @@ Ontologia:
         nome: Req_ELJ_008
         classe: BR.I.Elétrica.Disjuntor
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Disj"
+          é.pertencente.a: "BR_Req_de_ELE_Disjuntores"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-08 - Objeto: Disjuntor ou dispositivo de proteção - Requisito: Só com U-10 ativado (RQ-10.14) - Verificar por IDS complementar."
@@ -9437,7 +9437,7 @@ Ontologia:
         nome: Req_ELJ_009
         classe: BR.I.Elétrica.Disjuntor
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Disj"
+          é.pertencente.a: "BR_Req_de_ELE_Disjuntores"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F0 - Código: I-08 - Objeto: Disjuntor ou dispositivo de proteção - Requisito: GlobalId exigido - Verificação técnica."
@@ -9457,7 +9457,7 @@ Ontologia:
         nome: Req_ELJ_010
         classe: BR.I.Elétrica.Disjuntor
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Disj"
+          é.pertencente.a: "BR_Req_de_ELE_Disjuntores"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F0 - Código: I-08 - Objeto: Disjuntor ou dispositivo de proteção - Requisito: Atributo exigido."
@@ -9477,7 +9477,7 @@ Ontologia:
         nome: Req_ELJ_011
         classe: BR.I.Elétrica.Disjuntor
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Disj"
+          é.pertencente.a: "BR_Req_de_ELE_Disjuntores"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F0 - Código: I-08 - Objeto: Disjuntor ou dispositivo de proteção - Requisito: Atributo exigido."
@@ -9497,7 +9497,7 @@ Ontologia:
         nome: Req_ELJ_012
         classe: BR.I.Elétrica.Disjuntor
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Disj"
+          é.pertencente.a: "BR_Req_de_ELE_Disjuntores"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F2 - Código: I-08 - Objeto: Disjuntor ou dispositivo de proteção - Requisito: GlobalId exigido - Verificação técnica."
@@ -9517,7 +9517,7 @@ Ontologia:
         nome: Req_ELJ_013
         classe: BR.I.Elétrica.Disjuntor
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Disj"
+          é.pertencente.a: "BR_Req_de_ELE_Disjuntores"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F2 - Código: I-08 - Objeto: Disjuntor ou dispositivo de proteção - Requisito: Atributo exigido."
@@ -9537,7 +9537,7 @@ Ontologia:
         nome: Req_ELJ_014
         classe: BR.I.Elétrica.Disjuntor
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Disj"
+          é.pertencente.a: "BR_Req_de_ELE_Disjuntores"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F3 - Código: I-08 - Objeto: Disjuntor ou dispositivo de proteção - Requisito: GlobalId exigido - Verificação técnica."
@@ -9557,7 +9557,7 @@ Ontologia:
         nome: Req_ELJ_015
         classe: BR.I.Elétrica.Disjuntor
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Disj"
+          é.pertencente.a: "BR_Req_de_ELE_Disjuntores"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F3 - Código: I-08 - Objeto: Disjuntor ou dispositivo de proteção - Requisito: Atributo exigido."
@@ -9577,7 +9577,7 @@ Ontologia:
         nome: Req_ELJ_016
         classe: BR.I.Elétrica.Disjuntor
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Disj"
+          é.pertencente.a: "BR_Req_de_ELE_Disjuntores"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F3 - Código: I-08 - Objeto: Disjuntor ou dispositivo de proteção - Requisito: Atributo exigido."
@@ -9597,7 +9597,7 @@ Ontologia:
         nome: Req_ELJ_017
         classe: BR.I.Elétrica.Disjuntor
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Disj"
+          é.pertencente.a: "BR_Req_de_ELE_Disjuntores"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F4 - Código: I-08 - Objeto: Disjuntor ou dispositivo de proteção - Requisito: GlobalId exigido - Verificação técnica."
@@ -9617,7 +9617,7 @@ Ontologia:
         nome: Req_ELJ_018
         classe: BR.I.Elétrica.Disjuntor
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Disj"
+          é.pertencente.a: "BR_Req_de_ELE_Disjuntores"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F4 - Código: I-08 - Objeto: Disjuntor ou dispositivo de proteção - Requisito: Atributo exigido."
@@ -9637,7 +9637,7 @@ Ontologia:
         nome: Req_ELJ_019
         classe: BR.I.Elétrica.Disjuntor
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Disj"
+          é.pertencente.a: "BR_Req_de_ELE_Disjuntores"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F4 - Código: I-08 - Objeto: Disjuntor ou dispositivo de proteção - Requisito: Atributo exigido."
@@ -9657,7 +9657,7 @@ Ontologia:
         nome: Req_ELJ_020
         classe: BR.I.Elétrica.Disjuntor
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Disj"
+          é.pertencente.a: "BR_Req_de_ELE_Disjuntores"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-08 - Objeto: Disjuntor ou dispositivo de proteção - Requisito: GlobalId exigido - Verificação técnica."
@@ -9677,7 +9677,7 @@ Ontologia:
         nome: Req_ELJ_021
         classe: BR.I.Elétrica.Disjuntor
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Disj"
+          é.pertencente.a: "BR_Req_de_ELE_Disjuntores"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-08 - Objeto: Disjuntor ou dispositivo de proteção - Requisito: Atributo exigido."
@@ -9697,7 +9697,7 @@ Ontologia:
         nome: Req_ELJ_022
         classe: BR.I.Elétrica.Disjuntor
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Disj"
+          é.pertencente.a: "BR_Req_de_ELE_Disjuntores"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-08 - Objeto: Disjuntor ou dispositivo de proteção - Requisito: Atributo exigido."
@@ -9717,7 +9717,7 @@ Ontologia:
         nome: Req_ELJ_023
         classe: BR.I.Elétrica.Disjuntor
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Disj"
+          é.pertencente.a: "BR_Req_de_ELE_Disjuntores"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-08 - Objeto: Disjuntor ou dispositivo de proteção - Requisito: GlobalId exigido - Verificação técnica."
@@ -9737,7 +9737,7 @@ Ontologia:
         nome: Req_ELJ_024
         classe: BR.I.Elétrica.Disjuntor
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Disj"
+          é.pertencente.a: "BR_Req_de_ELE_Disjuntores"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-08 - Objeto: Disjuntor ou dispositivo de proteção - Requisito: Atributo exigido."
@@ -9757,7 +9757,7 @@ Ontologia:
         nome: Req_ELJ_025
         classe: BR.I.Elétrica.Disjuntor
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Disj"
+          é.pertencente.a: "BR_Req_de_ELE_Disjuntores"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-08 - Objeto: Disjuntor ou dispositivo de proteção - Requisito: Atributo exigido."
@@ -9777,7 +9777,7 @@ Ontologia:
         nome: Req_ELJ_026
         classe: BR.I.Elétrica.Disjuntor
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Disj"
+          é.pertencente.a: "BR_Req_de_ELE_Disjuntores"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F7 - Código: I-08 - Objeto: Disjuntor ou dispositivo de proteção - Requisito: GlobalId exigido - Verificação técnica."
@@ -9797,7 +9797,7 @@ Ontologia:
         nome: Req_ELJ_027
         classe: BR.I.Elétrica.Disjuntor
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Disj"
+          é.pertencente.a: "BR_Req_de_ELE_Disjuntores"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F7 - Código: I-08 - Objeto: Disjuntor ou dispositivo de proteção - Requisito: Atributo exigido."
@@ -9817,7 +9817,7 @@ Ontologia:
         nome: Req_ELJ_028
         classe: BR.I.Elétrica.Disjuntor
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Disj"
+          é.pertencente.a: "BR_Req_de_ELE_Disjuntores"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F7 - Código: I-08 - Objeto: Disjuntor ou dispositivo de proteção - Requisito: Atributo exigido."
@@ -9837,7 +9837,7 @@ Ontologia:
         nome: Req_ELJ_029
         classe: BR.I.Elétrica.Disjuntor
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Disj"
+          é.pertencente.a: "BR_Req_de_ELE_Disjuntores"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F0 - Código: I-08 - Objeto: Disjuntor ou dispositivo de proteção - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
@@ -9856,7 +9856,7 @@ Ontologia:
         nome: Req_ELJ_030
         classe: BR.I.Elétrica.Disjuntor
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Disj"
+          é.pertencente.a: "BR_Req_de_ELE_Disjuntores"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F3 - Código: I-08 - Objeto: Disjuntor ou dispositivo de proteção - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
@@ -9875,7 +9875,7 @@ Ontologia:
         nome: Req_ELJ_031
         classe: BR.I.Elétrica.Disjuntor
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Disj"
+          é.pertencente.a: "BR_Req_de_ELE_Disjuntores"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F4 - Código: I-08 - Objeto: Disjuntor ou dispositivo de proteção - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
@@ -9894,7 +9894,7 @@ Ontologia:
         nome: Req_ELJ_032
         classe: BR.I.Elétrica.Disjuntor
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Disj"
+          é.pertencente.a: "BR_Req_de_ELE_Disjuntores"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-08 - Objeto: Disjuntor ou dispositivo de proteção - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
@@ -9913,7 +9913,7 @@ Ontologia:
         nome: Req_ELJ_033
         classe: BR.I.Elétrica.Disjuntor
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Disj"
+          é.pertencente.a: "BR_Req_de_ELE_Disjuntores"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-08 - Objeto: Disjuntor ou dispositivo de proteção - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
@@ -9932,7 +9932,7 @@ Ontologia:
         nome: Req_ELJ_034
         classe: BR.I.Elétrica.Disjuntor
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Disj"
+          é.pertencente.a: "BR_Req_de_ELE_Disjuntores"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F7 - Código: I-08 - Objeto: Disjuntor ou dispositivo de proteção - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
@@ -9951,7 +9951,7 @@ Ontologia:
         nome: Req_ELJ_035
         classe: BR.I.Elétrica.Disjuntor
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Disj"
+          é.pertencente.a: "BR_Req_de_ELE_Disjuntores"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F0 - Código: I-08 - Objeto: Disjuntor ou dispositivo de proteção - Requisito: Parte de Andar."
@@ -9971,7 +9971,7 @@ Ontologia:
         nome: Req_ELJ_036
         classe: BR.I.Elétrica.Disjuntor
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Disj"
+          é.pertencente.a: "BR_Req_de_ELE_Disjuntores"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F2 - Código: I-08 - Objeto: Disjuntor ou dispositivo de proteção - Requisito: Parte de Andar."
@@ -9991,7 +9991,7 @@ Ontologia:
         nome: Req_ELJ_037
         classe: BR.I.Elétrica.Disjuntor
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Disj"
+          é.pertencente.a: "BR_Req_de_ELE_Disjuntores"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F3 - Código: I-08 - Objeto: Disjuntor ou dispositivo de proteção - Requisito: Parte de Andar."
@@ -10011,7 +10011,7 @@ Ontologia:
         nome: Req_ELJ_038
         classe: BR.I.Elétrica.Disjuntor
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Disj"
+          é.pertencente.a: "BR_Req_de_ELE_Disjuntores"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F4 - Código: I-08 - Objeto: Disjuntor ou dispositivo de proteção - Requisito: Parte de Andar."
@@ -10031,7 +10031,7 @@ Ontologia:
         nome: Req_ELJ_039
         classe: BR.I.Elétrica.Disjuntor
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Disj"
+          é.pertencente.a: "BR_Req_de_ELE_Disjuntores"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-08 - Objeto: Disjuntor ou dispositivo de proteção - Requisito: Parte de Andar."
@@ -10051,7 +10051,7 @@ Ontologia:
         nome: Req_ELJ_040
         classe: BR.I.Elétrica.Disjuntor
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Disj"
+          é.pertencente.a: "BR_Req_de_ELE_Disjuntores"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-08 - Objeto: Disjuntor ou dispositivo de proteção - Requisito: Parte de Andar."
@@ -10071,7 +10071,7 @@ Ontologia:
         nome: Req_ELJ_041
         classe: BR.I.Elétrica.Disjuntor
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Disj"
+          é.pertencente.a: "BR_Req_de_ELE_Disjuntores"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F7 - Código: I-08 - Objeto: Disjuntor ou dispositivo de proteção - Requisito: Parte de Andar."
@@ -10091,7 +10091,7 @@ Ontologia:
         nome: Req_ELJ_042
         classe: BR.I.Elétrica.Disjuntor
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Disj"
+          é.pertencente.a: "BR_Req_de_ELE_Disjuntores"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F0 - Código: I-08 - Objeto: Disjuntor ou dispositivo de proteção - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
@@ -10111,7 +10111,7 @@ Ontologia:
         nome: Req_ELJ_043
         classe: BR.I.Elétrica.Disjuntor
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Disj"
+          é.pertencente.a: "BR_Req_de_ELE_Disjuntores"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F4 - Código: I-08 - Objeto: Disjuntor ou dispositivo de proteção - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
@@ -10131,7 +10131,7 @@ Ontologia:
         nome: Req_ELJ_044
         classe: BR.I.Elétrica.Disjuntor
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Disj"
+          é.pertencente.a: "BR_Req_de_ELE_Disjuntores"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-08 - Objeto: Disjuntor ou dispositivo de proteção - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
@@ -10151,7 +10151,7 @@ Ontologia:
         nome: Req_ELJ_045
         classe: BR.I.Elétrica.Disjuntor
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Disj"
+          é.pertencente.a: "BR_Req_de_ELE_Disjuntores"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-08 - Objeto: Disjuntor ou dispositivo de proteção - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
@@ -10171,7 +10171,7 @@ Ontologia:
         nome: Req_ELJ_046
         classe: BR.I.Elétrica.Disjuntor
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Disj"
+          é.pertencente.a: "BR_Req_de_ELE_Disjuntores"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F7 - Código: I-08 - Objeto: Disjuntor ou dispositivo de proteção - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
@@ -10191,7 +10191,7 @@ Ontologia:
         nome: Req_ELJ_047
         classe: BR.I.Elétrica.Disjuntor
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Disj"
+          é.pertencente.a: "BR_Req_de_ELE_Disjuntores"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F4 - Código: I-08 - Objeto: Disjuntor ou dispositivo de proteção - Requisito: Name do tipo conferido no quadro de esquadrias/equipamentos - IDS 1.0 não expressa exigência de tipo com nome livre de forma útil."
@@ -10211,7 +10211,7 @@ Ontologia:
         nome: Req_ELJ_048
         classe: BR.I.Elétrica.Disjuntor
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Disj"
+          é.pertencente.a: "BR_Req_de_ELE_Disjuntores"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-08 - Objeto: Disjuntor ou dispositivo de proteção - Requisito: Name do tipo conferido no quadro de esquadrias/equipamentos - IDS 1.0 não expressa exigência de tipo com nome livre de forma útil."
@@ -10231,7 +10231,7 @@ Ontologia:
         nome: Req_ELJ_049
         classe: BR.I.Elétrica.Disjuntor
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Disj"
+          é.pertencente.a: "BR_Req_de_ELE_Disjuntores"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-08 - Objeto: Disjuntor ou dispositivo de proteção - Requisito: Name do tipo conferido no quadro de esquadrias/equipamentos - IDS 1.0 não expressa exigência de tipo com nome livre de forma útil."
@@ -10251,7 +10251,7 @@ Ontologia:
         nome: Req_ELJ_050
         classe: BR.I.Elétrica.Disjuntor
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Disj"
+          é.pertencente.a: "BR_Req_de_ELE_Disjuntores"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F7 - Código: I-08 - Objeto: Disjuntor ou dispositivo de proteção - Requisito: Name do tipo conferido no quadro de esquadrias/equipamentos - IDS 1.0 não expressa exigência de tipo com nome livre de forma útil."
@@ -10284,7 +10284,7 @@ Ontologia:
         nome: Req_ELT_001
         classe: BR.I.Elétrica.Eletroduto
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Duto"
+          é.pertencente.a: "BR_Req_de_ELE_Eletrodutos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F3 - Código: I-09 - Objeto: Eletroduto ou eletrocalha - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15) - Verificar por IDS complementar."
@@ -10306,7 +10306,7 @@ Ontologia:
         nome: Req_ELT_002
         classe: BR.I.Elétrica.Eletroduto
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Duto"
+          é.pertencente.a: "BR_Req_de_ELE_Eletrodutos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F4 - Código: I-09 - Objeto: Eletroduto ou eletrocalha - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15) - Verificar por IDS complementar."
@@ -10328,7 +10328,7 @@ Ontologia:
         nome: Req_ELT_003
         classe: BR.I.Elétrica.Eletroduto
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Duto"
+          é.pertencente.a: "BR_Req_de_ELE_Eletrodutos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-09 - Objeto: Eletroduto ou eletrocalha - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15) - Verificar por IDS complementar."
@@ -10350,7 +10350,7 @@ Ontologia:
         nome: Req_ELT_004
         classe: BR.I.Elétrica.Eletroduto
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Duto"
+          é.pertencente.a: "BR_Req_de_ELE_Eletrodutos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-09 - Objeto: Eletroduto ou eletrocalha - Requisito: Só com U-10 ativado (RQ-10.14) - Verificar por IDS complementar."
@@ -10372,7 +10372,7 @@ Ontologia:
         nome: Req_ELT_005
         classe: BR.I.Elétrica.Eletroduto
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Duto"
+          é.pertencente.a: "BR_Req_de_ELE_Eletrodutos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-09 - Objeto: Eletroduto ou eletrocalha - Requisito: Só com U-10 ativado (RQ-10.14) - Verificar por IDS complementar."
@@ -10394,7 +10394,7 @@ Ontologia:
         nome: Req_ELT_006
         classe: BR.I.Elétrica.Eletroduto
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Duto"
+          é.pertencente.a: "BR_Req_de_ELE_Eletrodutos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-09 - Objeto: Eletroduto ou eletrocalha - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15) - Verificar por IDS complementar."
@@ -10416,7 +10416,7 @@ Ontologia:
         nome: Req_ELT_007
         classe: BR.I.Elétrica.Eletroduto
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Duto"
+          é.pertencente.a: "BR_Req_de_ELE_Eletrodutos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-09 - Objeto: Eletroduto ou eletrocalha - Requisito: Só com U-10 ativado (RQ-10.14) - Verificar por IDS complementar."
@@ -10438,7 +10438,7 @@ Ontologia:
         nome: Req_ELT_008
         classe: BR.I.Elétrica.Eletroduto
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Duto"
+          é.pertencente.a: "BR_Req_de_ELE_Eletrodutos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-09 - Objeto: Eletroduto ou eletrocalha - Requisito: Só com U-10 ativado (RQ-10.14) - Verificar por IDS complementar."
@@ -10460,7 +10460,7 @@ Ontologia:
         nome: Req_ELT_009
         classe: BR.I.Elétrica.Eletroduto
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Duto"
+          é.pertencente.a: "BR_Req_de_ELE_Eletrodutos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F0 - Código: I-09 - Objeto: Eletroduto ou eletrocalha - Requisito: GlobalId exigido - Verificação técnica."
@@ -10480,7 +10480,7 @@ Ontologia:
         nome: Req_ELT_010
         classe: BR.I.Elétrica.Eletroduto
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Duto"
+          é.pertencente.a: "BR_Req_de_ELE_Eletrodutos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F0 - Código: I-09 - Objeto: Eletroduto ou eletrocalha - Requisito: Atributo exigido."
@@ -10500,7 +10500,7 @@ Ontologia:
         nome: Req_ELT_011
         classe: BR.I.Elétrica.Eletroduto
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Duto"
+          é.pertencente.a: "BR_Req_de_ELE_Eletrodutos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F0 - Código: I-09 - Objeto: Eletroduto ou eletrocalha - Requisito: Atributo exigido."
@@ -10520,7 +10520,7 @@ Ontologia:
         nome: Req_ELT_012
         classe: BR.I.Elétrica.Eletroduto
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Duto"
+          é.pertencente.a: "BR_Req_de_ELE_Eletrodutos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F2 - Código: I-09 - Objeto: Eletroduto ou eletrocalha - Requisito: GlobalId exigido - Verificação técnica."
@@ -10540,7 +10540,7 @@ Ontologia:
         nome: Req_ELT_013
         classe: BR.I.Elétrica.Eletroduto
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Duto"
+          é.pertencente.a: "BR_Req_de_ELE_Eletrodutos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F2 - Código: I-09 - Objeto: Eletroduto ou eletrocalha - Requisito: Atributo exigido."
@@ -10560,7 +10560,7 @@ Ontologia:
         nome: Req_ELT_014
         classe: BR.I.Elétrica.Eletroduto
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Duto"
+          é.pertencente.a: "BR_Req_de_ELE_Eletrodutos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F3 - Código: I-09 - Objeto: Eletroduto ou eletrocalha - Requisito: GlobalId exigido - Verificação técnica."
@@ -10580,7 +10580,7 @@ Ontologia:
         nome: Req_ELT_015
         classe: BR.I.Elétrica.Eletroduto
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Duto"
+          é.pertencente.a: "BR_Req_de_ELE_Eletrodutos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F3 - Código: I-09 - Objeto: Eletroduto ou eletrocalha - Requisito: Atributo exigido."
@@ -10600,7 +10600,7 @@ Ontologia:
         nome: Req_ELT_016
         classe: BR.I.Elétrica.Eletroduto
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Duto"
+          é.pertencente.a: "BR_Req_de_ELE_Eletrodutos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F3 - Código: I-09 - Objeto: Eletroduto ou eletrocalha - Requisito: Atributo exigido."
@@ -10620,7 +10620,7 @@ Ontologia:
         nome: Req_ELT_017
         classe: BR.I.Elétrica.Eletroduto
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Duto"
+          é.pertencente.a: "BR_Req_de_ELE_Eletrodutos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F4 - Código: I-09 - Objeto: Eletroduto ou eletrocalha - Requisito: GlobalId exigido - Verificação técnica."
@@ -10640,7 +10640,7 @@ Ontologia:
         nome: Req_ELT_018
         classe: BR.I.Elétrica.Eletroduto
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Duto"
+          é.pertencente.a: "BR_Req_de_ELE_Eletrodutos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F4 - Código: I-09 - Objeto: Eletroduto ou eletrocalha - Requisito: Atributo exigido."
@@ -10660,7 +10660,7 @@ Ontologia:
         nome: Req_ELT_019
         classe: BR.I.Elétrica.Eletroduto
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Duto"
+          é.pertencente.a: "BR_Req_de_ELE_Eletrodutos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F4 - Código: I-09 - Objeto: Eletroduto ou eletrocalha - Requisito: Atributo exigido."
@@ -10680,7 +10680,7 @@ Ontologia:
         nome: Req_ELT_020
         classe: BR.I.Elétrica.Eletroduto
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Duto"
+          é.pertencente.a: "BR_Req_de_ELE_Eletrodutos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-09 - Objeto: Eletroduto ou eletrocalha - Requisito: GlobalId exigido - Verificação técnica."
@@ -10700,7 +10700,7 @@ Ontologia:
         nome: Req_ELT_021
         classe: BR.I.Elétrica.Eletroduto
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Duto"
+          é.pertencente.a: "BR_Req_de_ELE_Eletrodutos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-09 - Objeto: Eletroduto ou eletrocalha - Requisito: Atributo exigido."
@@ -10720,7 +10720,7 @@ Ontologia:
         nome: Req_ELT_022
         classe: BR.I.Elétrica.Eletroduto
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Duto"
+          é.pertencente.a: "BR_Req_de_ELE_Eletrodutos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-09 - Objeto: Eletroduto ou eletrocalha - Requisito: Atributo exigido."
@@ -10740,7 +10740,7 @@ Ontologia:
         nome: Req_ELT_023
         classe: BR.I.Elétrica.Eletroduto
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Duto"
+          é.pertencente.a: "BR_Req_de_ELE_Eletrodutos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-09 - Objeto: Eletroduto ou eletrocalha - Requisito: GlobalId exigido - Verificação técnica."
@@ -10760,7 +10760,7 @@ Ontologia:
         nome: Req_ELT_024
         classe: BR.I.Elétrica.Eletroduto
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Duto"
+          é.pertencente.a: "BR_Req_de_ELE_Eletrodutos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-09 - Objeto: Eletroduto ou eletrocalha - Requisito: Atributo exigido."
@@ -10780,7 +10780,7 @@ Ontologia:
         nome: Req_ELT_025
         classe: BR.I.Elétrica.Eletroduto
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Duto"
+          é.pertencente.a: "BR_Req_de_ELE_Eletrodutos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-09 - Objeto: Eletroduto ou eletrocalha - Requisito: Atributo exigido."
@@ -10800,7 +10800,7 @@ Ontologia:
         nome: Req_ELT_026
         classe: BR.I.Elétrica.Eletroduto
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Duto"
+          é.pertencente.a: "BR_Req_de_ELE_Eletrodutos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F7 - Código: I-09 - Objeto: Eletroduto ou eletrocalha - Requisito: GlobalId exigido - Verificação técnica."
@@ -10820,7 +10820,7 @@ Ontologia:
         nome: Req_ELT_027
         classe: BR.I.Elétrica.Eletroduto
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Duto"
+          é.pertencente.a: "BR_Req_de_ELE_Eletrodutos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F7 - Código: I-09 - Objeto: Eletroduto ou eletrocalha - Requisito: Atributo exigido."
@@ -10840,7 +10840,7 @@ Ontologia:
         nome: Req_ELT_028
         classe: BR.I.Elétrica.Eletroduto
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Duto"
+          é.pertencente.a: "BR_Req_de_ELE_Eletrodutos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F7 - Código: I-09 - Objeto: Eletroduto ou eletrocalha - Requisito: Atributo exigido."
@@ -10860,7 +10860,7 @@ Ontologia:
         nome: Req_ELT_029
         classe: BR.I.Elétrica.Eletroduto
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Duto"
+          é.pertencente.a: "BR_Req_de_ELE_Eletrodutos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F0 - Código: I-09 - Objeto: Eletroduto ou eletrocalha - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
@@ -10879,7 +10879,7 @@ Ontologia:
         nome: Req_ELT_030
         classe: BR.I.Elétrica.Eletroduto
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Duto"
+          é.pertencente.a: "BR_Req_de_ELE_Eletrodutos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F3 - Código: I-09 - Objeto: Eletroduto ou eletrocalha - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
@@ -10898,7 +10898,7 @@ Ontologia:
         nome: Req_ELT_031
         classe: BR.I.Elétrica.Eletroduto
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Duto"
+          é.pertencente.a: "BR_Req_de_ELE_Eletrodutos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F4 - Código: I-09 - Objeto: Eletroduto ou eletrocalha - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
@@ -10917,7 +10917,7 @@ Ontologia:
         nome: Req_ELT_032
         classe: BR.I.Elétrica.Eletroduto
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Duto"
+          é.pertencente.a: "BR_Req_de_ELE_Eletrodutos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-09 - Objeto: Eletroduto ou eletrocalha - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
@@ -10936,7 +10936,7 @@ Ontologia:
         nome: Req_ELT_033
         classe: BR.I.Elétrica.Eletroduto
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Duto"
+          é.pertencente.a: "BR_Req_de_ELE_Eletrodutos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-09 - Objeto: Eletroduto ou eletrocalha - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
@@ -10955,7 +10955,7 @@ Ontologia:
         nome: Req_ELT_034
         classe: BR.I.Elétrica.Eletroduto
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Duto"
+          é.pertencente.a: "BR_Req_de_ELE_Eletrodutos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F7 - Código: I-09 - Objeto: Eletroduto ou eletrocalha - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
@@ -10974,7 +10974,7 @@ Ontologia:
         nome: Req_ELT_035
         classe: BR.I.Elétrica.Eletroduto
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Duto"
+          é.pertencente.a: "BR_Req_de_ELE_Eletrodutos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F0 - Código: I-09 - Objeto: Eletroduto ou eletrocalha - Requisito: Parte de Andar."
@@ -10994,7 +10994,7 @@ Ontologia:
         nome: Req_ELT_036
         classe: BR.I.Elétrica.Eletroduto
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Duto"
+          é.pertencente.a: "BR_Req_de_ELE_Eletrodutos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F2 - Código: I-09 - Objeto: Eletroduto ou eletrocalha - Requisito: Parte de Andar."
@@ -11014,7 +11014,7 @@ Ontologia:
         nome: Req_ELT_037
         classe: BR.I.Elétrica.Eletroduto
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Duto"
+          é.pertencente.a: "BR_Req_de_ELE_Eletrodutos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F3 - Código: I-09 - Objeto: Eletroduto ou eletrocalha - Requisito: Parte de Andar."
@@ -11034,7 +11034,7 @@ Ontologia:
         nome: Req_ELT_038
         classe: BR.I.Elétrica.Eletroduto
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Duto"
+          é.pertencente.a: "BR_Req_de_ELE_Eletrodutos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F4 - Código: I-09 - Objeto: Eletroduto ou eletrocalha - Requisito: Parte de Andar."
@@ -11054,7 +11054,7 @@ Ontologia:
         nome: Req_ELT_039
         classe: BR.I.Elétrica.Eletroduto
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Duto"
+          é.pertencente.a: "BR_Req_de_ELE_Eletrodutos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-09 - Objeto: Eletroduto ou eletrocalha - Requisito: Parte de Andar."
@@ -11074,7 +11074,7 @@ Ontologia:
         nome: Req_ELT_040
         classe: BR.I.Elétrica.Eletroduto
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Duto"
+          é.pertencente.a: "BR_Req_de_ELE_Eletrodutos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-09 - Objeto: Eletroduto ou eletrocalha - Requisito: Parte de Andar."
@@ -11094,7 +11094,7 @@ Ontologia:
         nome: Req_ELT_041
         classe: BR.I.Elétrica.Eletroduto
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Duto"
+          é.pertencente.a: "BR_Req_de_ELE_Eletrodutos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F7 - Código: I-09 - Objeto: Eletroduto ou eletrocalha - Requisito: Parte de Andar."
@@ -11114,7 +11114,7 @@ Ontologia:
         nome: Req_ELT_042
         classe: BR.I.Elétrica.Eletroduto
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Duto"
+          é.pertencente.a: "BR_Req_de_ELE_Eletrodutos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F0 - Código: I-09 - Objeto: Eletroduto ou eletrocalha - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
@@ -11134,7 +11134,7 @@ Ontologia:
         nome: Req_ELT_043
         classe: BR.I.Elétrica.Eletroduto
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Duto"
+          é.pertencente.a: "BR_Req_de_ELE_Eletrodutos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F3 - Código: I-09 - Objeto: Eletroduto ou eletrocalha - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
@@ -11154,7 +11154,7 @@ Ontologia:
         nome: Req_ELT_044
         classe: BR.I.Elétrica.Eletroduto
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Duto"
+          é.pertencente.a: "BR_Req_de_ELE_Eletrodutos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F4 - Código: I-09 - Objeto: Eletroduto ou eletrocalha - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
@@ -11174,7 +11174,7 @@ Ontologia:
         nome: Req_ELT_045
         classe: BR.I.Elétrica.Eletroduto
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Duto"
+          é.pertencente.a: "BR_Req_de_ELE_Eletrodutos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-09 - Objeto: Eletroduto ou eletrocalha - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
@@ -11194,7 +11194,7 @@ Ontologia:
         nome: Req_ELT_046
         classe: BR.I.Elétrica.Eletroduto
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Duto"
+          é.pertencente.a: "BR_Req_de_ELE_Eletrodutos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-09 - Objeto: Eletroduto ou eletrocalha - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
@@ -11214,7 +11214,7 @@ Ontologia:
         nome: Req_ELT_047
         classe: BR.I.Elétrica.Eletroduto
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Duto"
+          é.pertencente.a: "BR_Req_de_ELE_Eletrodutos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F7 - Código: I-09 - Objeto: Eletroduto ou eletrocalha - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
@@ -11234,7 +11234,7 @@ Ontologia:
         nome: Req_ELT_048
         classe: BR.I.Elétrica.Eletroduto
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Duto"
+          é.pertencente.a: "BR_Req_de_ELE_Eletrodutos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F4 - Código: I-09 - Objeto: Eletroduto ou eletrocalha - Requisito: Propriedade NominalWidth. Exigida só do tipo predefinido CONDUITSEGMENT em especificação própria."
@@ -11256,7 +11256,7 @@ Ontologia:
         nome: Req_ELT_049
         classe: BR.I.Elétrica.Eletroduto
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Duto"
+          é.pertencente.a: "BR_Req_de_ELE_Eletrodutos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-09 - Objeto: Eletroduto ou eletrocalha - Requisito: Propriedade NominalWidth. Exigida só do tipo predefinido CONDUITSEGMENT em especificação própria."
@@ -11278,7 +11278,7 @@ Ontologia:
         nome: Req_ELT_050
         classe: BR.I.Elétrica.Eletroduto
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Duto"
+          é.pertencente.a: "BR_Req_de_ELE_Eletrodutos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-09 - Objeto: Eletroduto ou eletrocalha - Requisito: Propriedade NominalWidth. Exigida só do tipo predefinido CONDUITSEGMENT em especificação própria."
@@ -11300,7 +11300,7 @@ Ontologia:
         nome: Req_ELT_051
         classe: BR.I.Elétrica.Eletroduto
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Duto"
+          é.pertencente.a: "BR_Req_de_ELE_Eletrodutos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F3 - Código: I-09 - Objeto: Eletroduto ou eletrocalha - Requisito: Propriedade Length."
@@ -11322,7 +11322,7 @@ Ontologia:
         nome: Req_ELT_052
         classe: BR.I.Elétrica.Eletroduto
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Duto"
+          é.pertencente.a: "BR_Req_de_ELE_Eletrodutos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F4 - Código: I-09 - Objeto: Eletroduto ou eletrocalha - Requisito: Propriedade Length."
@@ -11344,7 +11344,7 @@ Ontologia:
         nome: Req_ELT_053
         classe: BR.I.Elétrica.Eletroduto
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Duto"
+          é.pertencente.a: "BR_Req_de_ELE_Eletrodutos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-09 - Objeto: Eletroduto ou eletrocalha - Requisito: Propriedade Length."
@@ -11366,7 +11366,7 @@ Ontologia:
         nome: Req_ELT_054
         classe: BR.I.Elétrica.Eletroduto
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Duto"
+          é.pertencente.a: "BR_Req_de_ELE_Eletrodutos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-09 - Objeto: Eletroduto ou eletrocalha - Requisito: Propriedade Length."
@@ -11401,7 +11401,7 @@ Ontologia:
         nome: Req_ELI_001
         classe: BR.I.Elétrica.Interruptor
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Inter"
+          é.pertencente.a: "BR_Req_de_ELE_Interruptores"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F3 - Código: I-12 - Objeto: Interruptor - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15) - Verificar por IDS complementar."
@@ -11423,7 +11423,7 @@ Ontologia:
         nome: Req_ELI_002
         classe: BR.I.Elétrica.Interruptor
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Inter"
+          é.pertencente.a: "BR_Req_de_ELE_Interruptores"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F4 - Código: I-12 - Objeto: Interruptor - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15) - Verificar por IDS complementar."
@@ -11445,7 +11445,7 @@ Ontologia:
         nome: Req_ELI_003
         classe: BR.I.Elétrica.Interruptor
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Inter"
+          é.pertencente.a: "BR_Req_de_ELE_Interruptores"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-12 - Objeto: Interruptor - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15) - Verificar por IDS complementar."
@@ -11467,7 +11467,7 @@ Ontologia:
         nome: Req_ELI_004
         classe: BR.I.Elétrica.Interruptor
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Inter"
+          é.pertencente.a: "BR_Req_de_ELE_Interruptores"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-12 - Objeto: Interruptor - Requisito: Só com U-10 ativado (RQ-10.14) - Verificar por IDS complementar."
@@ -11489,7 +11489,7 @@ Ontologia:
         nome: Req_ELI_005
         classe: BR.I.Elétrica.Interruptor
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Inter"
+          é.pertencente.a: "BR_Req_de_ELE_Interruptores"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-12 - Objeto: Interruptor - Requisito: Só com U-10 ativado (RQ-10.14) - Verificar por IDS complementar."
@@ -11511,7 +11511,7 @@ Ontologia:
         nome: Req_ELI_006
         classe: BR.I.Elétrica.Interruptor
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Inter"
+          é.pertencente.a: "BR_Req_de_ELE_Interruptores"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-12 - Objeto: Interruptor - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15) - Verificar por IDS complementar."
@@ -11533,7 +11533,7 @@ Ontologia:
         nome: Req_ELI_007
         classe: BR.I.Elétrica.Interruptor
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Inter"
+          é.pertencente.a: "BR_Req_de_ELE_Interruptores"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-12 - Objeto: Interruptor - Requisito: Só com U-10 ativado (RQ-10.14) - Verificar por IDS complementar."
@@ -11555,7 +11555,7 @@ Ontologia:
         nome: Req_ELI_008
         classe: BR.I.Elétrica.Interruptor
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Inter"
+          é.pertencente.a: "BR_Req_de_ELE_Interruptores"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-12 - Objeto: Interruptor - Requisito: Só com U-10 ativado (RQ-10.14) - Verificar por IDS complementar."
@@ -11577,7 +11577,7 @@ Ontologia:
         nome: Req_ELI_009
         classe: BR.I.Elétrica.Interruptor
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Inter"
+          é.pertencente.a: "BR_Req_de_ELE_Interruptores"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F0 - Código: I-12 - Objeto: Interruptor - Requisito: GlobalId exigido - Verificação técnica."
@@ -11597,7 +11597,7 @@ Ontologia:
         nome: Req_ELI_010
         classe: BR.I.Elétrica.Interruptor
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Inter"
+          é.pertencente.a: "BR_Req_de_ELE_Interruptores"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F0 - Código: I-12 - Objeto: Interruptor - Requisito: Atributo exigido."
@@ -11617,7 +11617,7 @@ Ontologia:
         nome: Req_ELI_011
         classe: BR.I.Elétrica.Interruptor
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Inter"
+          é.pertencente.a: "BR_Req_de_ELE_Interruptores"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F0 - Código: I-12 - Objeto: Interruptor - Requisito: Atributo exigido."
@@ -11637,7 +11637,7 @@ Ontologia:
         nome: Req_ELI_012
         classe: BR.I.Elétrica.Interruptor
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Inter"
+          é.pertencente.a: "BR_Req_de_ELE_Interruptores"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F2 - Código: I-12 - Objeto: Interruptor - Requisito: GlobalId exigido - Verificação técnica."
@@ -11657,7 +11657,7 @@ Ontologia:
         nome: Req_ELI_013
         classe: BR.I.Elétrica.Interruptor
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Inter"
+          é.pertencente.a: "BR_Req_de_ELE_Interruptores"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F2 - Código: I-12 - Objeto: Interruptor - Requisito: Atributo exigido."
@@ -11677,7 +11677,7 @@ Ontologia:
         nome: Req_ELI_014
         classe: BR.I.Elétrica.Interruptor
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Inter"
+          é.pertencente.a: "BR_Req_de_ELE_Interruptores"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F3 - Código: I-12 - Objeto: Interruptor - Requisito: GlobalId exigido - Verificação técnica."
@@ -11697,7 +11697,7 @@ Ontologia:
         nome: Req_ELI_015
         classe: BR.I.Elétrica.Interruptor
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Inter"
+          é.pertencente.a: "BR_Req_de_ELE_Interruptores"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F3 - Código: I-12 - Objeto: Interruptor - Requisito: Atributo exigido."
@@ -11717,7 +11717,7 @@ Ontologia:
         nome: Req_ELI_016
         classe: BR.I.Elétrica.Interruptor
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Inter"
+          é.pertencente.a: "BR_Req_de_ELE_Interruptores"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F3 - Código: I-12 - Objeto: Interruptor - Requisito: Atributo exigido."
@@ -11737,7 +11737,7 @@ Ontologia:
         nome: Req_ELI_017
         classe: BR.I.Elétrica.Interruptor
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Inter"
+          é.pertencente.a: "BR_Req_de_ELE_Interruptores"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F4 - Código: I-12 - Objeto: Interruptor - Requisito: GlobalId exigido - Verificação técnica."
@@ -11757,7 +11757,7 @@ Ontologia:
         nome: Req_ELI_018
         classe: BR.I.Elétrica.Interruptor
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Inter"
+          é.pertencente.a: "BR_Req_de_ELE_Interruptores"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F4 - Código: I-12 - Objeto: Interruptor - Requisito: Atributo exigido."
@@ -11777,7 +11777,7 @@ Ontologia:
         nome: Req_ELI_019
         classe: BR.I.Elétrica.Interruptor
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Inter"
+          é.pertencente.a: "BR_Req_de_ELE_Interruptores"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F4 - Código: I-12 - Objeto: Interruptor - Requisito: Atributo exigido."
@@ -11797,7 +11797,7 @@ Ontologia:
         nome: Req_ELI_020
         classe: BR.I.Elétrica.Interruptor
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Inter"
+          é.pertencente.a: "BR_Req_de_ELE_Interruptores"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-12 - Objeto: Interruptor - Requisito: GlobalId exigido - Verificação técnica."
@@ -11817,7 +11817,7 @@ Ontologia:
         nome: Req_ELI_021
         classe: BR.I.Elétrica.Interruptor
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Inter"
+          é.pertencente.a: "BR_Req_de_ELE_Interruptores"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-12 - Objeto: Interruptor - Requisito: Atributo exigido."
@@ -11837,7 +11837,7 @@ Ontologia:
         nome: Req_ELI_022
         classe: BR.I.Elétrica.Interruptor
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Inter"
+          é.pertencente.a: "BR_Req_de_ELE_Interruptores"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-12 - Objeto: Interruptor - Requisito: Atributo exigido."
@@ -11857,7 +11857,7 @@ Ontologia:
         nome: Req_ELI_023
         classe: BR.I.Elétrica.Interruptor
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Inter"
+          é.pertencente.a: "BR_Req_de_ELE_Interruptores"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-12 - Objeto: Interruptor - Requisito: GlobalId exigido - Verificação técnica."
@@ -11877,7 +11877,7 @@ Ontologia:
         nome: Req_ELI_024
         classe: BR.I.Elétrica.Interruptor
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Inter"
+          é.pertencente.a: "BR_Req_de_ELE_Interruptores"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-12 - Objeto: Interruptor - Requisito: Atributo exigido."
@@ -11897,7 +11897,7 @@ Ontologia:
         nome: Req_ELI_025
         classe: BR.I.Elétrica.Interruptor
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Inter"
+          é.pertencente.a: "BR_Req_de_ELE_Interruptores"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-12 - Objeto: Interruptor - Requisito: Atributo exigido."
@@ -11917,7 +11917,7 @@ Ontologia:
         nome: Req_ELI_026
         classe: BR.I.Elétrica.Interruptor
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Inter"
+          é.pertencente.a: "BR_Req_de_ELE_Interruptores"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F7 - Código: I-12 - Objeto: Interruptor - Requisito: GlobalId exigido - Verificação técnica."
@@ -11937,7 +11937,7 @@ Ontologia:
         nome: Req_ELI_027
         classe: BR.I.Elétrica.Interruptor
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Inter"
+          é.pertencente.a: "BR_Req_de_ELE_Interruptores"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F7 - Código: I-12 - Objeto: Interruptor - Requisito: Atributo exigido."
@@ -11957,7 +11957,7 @@ Ontologia:
         nome: Req_ELI_028
         classe: BR.I.Elétrica.Interruptor
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Inter"
+          é.pertencente.a: "BR_Req_de_ELE_Interruptores"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F7 - Código: I-12 - Objeto: Interruptor - Requisito: Atributo exigido."
@@ -11977,7 +11977,7 @@ Ontologia:
         nome: Req_ELI_029
         classe: BR.I.Elétrica.Interruptor
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Inter"
+          é.pertencente.a: "BR_Req_de_ELE_Interruptores"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F0 - Código: I-12 - Objeto: Interruptor - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
@@ -11996,7 +11996,7 @@ Ontologia:
         nome: Req_ELI_030
         classe: BR.I.Elétrica.Interruptor
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Inter"
+          é.pertencente.a: "BR_Req_de_ELE_Interruptores"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F3 - Código: I-12 - Objeto: Interruptor - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
@@ -12015,7 +12015,7 @@ Ontologia:
         nome: Req_ELI_031
         classe: BR.I.Elétrica.Interruptor
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Inter"
+          é.pertencente.a: "BR_Req_de_ELE_Interruptores"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F4 - Código: I-12 - Objeto: Interruptor - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
@@ -12034,7 +12034,7 @@ Ontologia:
         nome: Req_ELI_032
         classe: BR.I.Elétrica.Interruptor
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Inter"
+          é.pertencente.a: "BR_Req_de_ELE_Interruptores"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-12 - Objeto: Interruptor - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
@@ -12053,7 +12053,7 @@ Ontologia:
         nome: Req_ELI_033
         classe: BR.I.Elétrica.Interruptor
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Inter"
+          é.pertencente.a: "BR_Req_de_ELE_Interruptores"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-12 - Objeto: Interruptor - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
@@ -12072,7 +12072,7 @@ Ontologia:
         nome: Req_ELI_034
         classe: BR.I.Elétrica.Interruptor
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Inter"
+          é.pertencente.a: "BR_Req_de_ELE_Interruptores"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F7 - Código: I-12 - Objeto: Interruptor - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
@@ -12091,7 +12091,7 @@ Ontologia:
         nome: Req_ELI_035
         classe: BR.I.Elétrica.Interruptor
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Inter"
+          é.pertencente.a: "BR_Req_de_ELE_Interruptores"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F0 - Código: I-12 - Objeto: Interruptor - Requisito: Parte de Andar."
@@ -12111,7 +12111,7 @@ Ontologia:
         nome: Req_ELI_036
         classe: BR.I.Elétrica.Interruptor
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Inter"
+          é.pertencente.a: "BR_Req_de_ELE_Interruptores"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F2 - Código: I-12 - Objeto: Interruptor - Requisito: Parte de Andar."
@@ -12131,7 +12131,7 @@ Ontologia:
         nome: Req_ELI_037
         classe: BR.I.Elétrica.Interruptor
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Inter"
+          é.pertencente.a: "BR_Req_de_ELE_Interruptores"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F3 - Código: I-12 - Objeto: Interruptor - Requisito: Parte de Andar."
@@ -12151,7 +12151,7 @@ Ontologia:
         nome: Req_ELI_038
         classe: BR.I.Elétrica.Interruptor
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Inter"
+          é.pertencente.a: "BR_Req_de_ELE_Interruptores"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F4 - Código: I-12 - Objeto: Interruptor - Requisito: Parte de Andar."
@@ -12171,7 +12171,7 @@ Ontologia:
         nome: Req_ELI_039
         classe: BR.I.Elétrica.Interruptor
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Inter"
+          é.pertencente.a: "BR_Req_de_ELE_Interruptores"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-12 - Objeto: Interruptor - Requisito: Parte de Andar."
@@ -12191,7 +12191,7 @@ Ontologia:
         nome: Req_ELI_040
         classe: BR.I.Elétrica.Interruptor
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Inter"
+          é.pertencente.a: "BR_Req_de_ELE_Interruptores"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-12 - Objeto: Interruptor - Requisito: Parte de Andar."
@@ -12211,7 +12211,7 @@ Ontologia:
         nome: Req_ELI_041
         classe: BR.I.Elétrica.Interruptor
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Inter"
+          é.pertencente.a: "BR_Req_de_ELE_Interruptores"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F7 - Código: I-12 - Objeto: Interruptor - Requisito: Parte de Andar."
@@ -12231,7 +12231,7 @@ Ontologia:
         nome: Req_ELI_042
         classe: BR.I.Elétrica.Interruptor
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Inter"
+          é.pertencente.a: "BR_Req_de_ELE_Interruptores"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F0 - Código: I-12 - Objeto: Interruptor - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
@@ -12251,7 +12251,7 @@ Ontologia:
         nome: Req_ELI_043
         classe: BR.I.Elétrica.Interruptor
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Inter"
+          é.pertencente.a: "BR_Req_de_ELE_Interruptores"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F3 - Código: I-12 - Objeto: Interruptor - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
@@ -12271,7 +12271,7 @@ Ontologia:
         nome: Req_ELI_044
         classe: BR.I.Elétrica.Interruptor
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Inter"
+          é.pertencente.a: "BR_Req_de_ELE_Interruptores"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F4 - Código: I-12 - Objeto: Interruptor - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
@@ -12291,7 +12291,7 @@ Ontologia:
         nome: Req_ELI_045
         classe: BR.I.Elétrica.Interruptor
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Inter"
+          é.pertencente.a: "BR_Req_de_ELE_Interruptores"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-12 - Objeto: Interruptor - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
@@ -12311,7 +12311,7 @@ Ontologia:
         nome: Req_ELI_046
         classe: BR.I.Elétrica.Interruptor
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Inter"
+          é.pertencente.a: "BR_Req_de_ELE_Interruptores"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-12 - Objeto: Interruptor - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
@@ -12331,7 +12331,7 @@ Ontologia:
         nome: Req_ELI_047
         classe: BR.I.Elétrica.Interruptor
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Inter"
+          é.pertencente.a: "BR_Req_de_ELE_Interruptores"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F7 - Código: I-12 - Objeto: Interruptor - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
@@ -12351,7 +12351,7 @@ Ontologia:
         nome: Req_ELI_048
         classe: BR.I.Elétrica.Interruptor
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Inter"
+          é.pertencente.a: "BR_Req_de_ELE_Interruptores"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F4 - Código: I-12 - Objeto: Interruptor - Requisito: Propriedade NumberOfGangs."
@@ -12373,7 +12373,7 @@ Ontologia:
         nome: Req_ELI_049
         classe: BR.I.Elétrica.Interruptor
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Inter"
+          é.pertencente.a: "BR_Req_de_ELE_Interruptores"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-12 - Objeto: Interruptor - Requisito: Propriedade NumberOfGangs."
@@ -12395,7 +12395,7 @@ Ontologia:
         nome: Req_ELI_050
         classe: BR.I.Elétrica.Interruptor
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Inter"
+          é.pertencente.a: "BR_Req_de_ELE_Interruptores"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-12 - Objeto: Interruptor - Requisito: Propriedade NumberOfGangs."
@@ -12430,7 +12430,7 @@ Ontologia:
         nome: Req_LUZ_001
         classe: BR.I.Luminotécnica
         Fatos:
-          é.pertencente.a: "BR_Req_de_Lumi"
+          é.pertencente.a: "BR_Req_de_ELE_Luminotécnica"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F0 - Código: I-13 - Objeto: Luminária - Requisito: GlobalId exigido - Verificação técnica."
@@ -12450,7 +12450,7 @@ Ontologia:
         nome: Req_LUZ_002
         classe: BR.I.Luminotécnica
         Fatos:
-          é.pertencente.a: "BR_Req_de_Lumi"
+          é.pertencente.a: "BR_Req_de_ELE_Luminotécnica"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F3 - Código: I-13 - Objeto: Luminária - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15) - Verificar por IDS complementar."
@@ -12472,7 +12472,7 @@ Ontologia:
         nome: Req_LUZ_003
         classe: BR.I.Luminotécnica
         Fatos:
-          é.pertencente.a: "BR_Req_de_Lumi"
+          é.pertencente.a: "BR_Req_de_ELE_Luminotécnica"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F4 - Código: I-13 - Objeto: Luminária - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15) - Verificar por IDS complementar."
@@ -12494,7 +12494,7 @@ Ontologia:
         nome: Req_LUZ_004
         classe: BR.I.Luminotécnica
         Fatos:
-          é.pertencente.a: "BR_Req_de_Lumi"
+          é.pertencente.a: "BR_Req_de_ELE_Luminotécnica"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-13 - Objeto: Luminária - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15) - Verificar por IDS complementar."
@@ -12516,7 +12516,7 @@ Ontologia:
         nome: Req_LUZ_005
         classe: BR.I.Luminotécnica
         Fatos:
-          é.pertencente.a: "BR_Req_de_Lumi"
+          é.pertencente.a: "BR_Req_de_ELE_Luminotécnica"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-13 - Objeto: Luminária - Requisito: Só com U-10 ativado (RQ-10.14) - Verificar por IDS complementar."
@@ -12538,7 +12538,7 @@ Ontologia:
         nome: Req_LUZ_006
         classe: BR.I.Luminotécnica
         Fatos:
-          é.pertencente.a: "BR_Req_de_Lumi"
+          é.pertencente.a: "BR_Req_de_ELE_Luminotécnica"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-13 - Objeto: Luminária - Requisito: Só com U-10 ativado (RQ-10.14) - Verificar por IDS complementar."
@@ -12560,7 +12560,7 @@ Ontologia:
         nome: Req_LUZ_007
         classe: BR.I.Luminotécnica
         Fatos:
-          é.pertencente.a: "BR_Req_de_Lumi"
+          é.pertencente.a: "BR_Req_de_ELE_Luminotécnica"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-13 - Objeto: Luminária - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15) - Verificar por IDS complementar."
@@ -12582,7 +12582,7 @@ Ontologia:
         nome: Req_LUZ_008
         classe: BR.I.Luminotécnica
         Fatos:
-          é.pertencente.a: "BR_Req_de_Lumi"
+          é.pertencente.a: "BR_Req_de_ELE_Luminotécnica"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-13 - Objeto: Luminária - Requisito: Só com U-10 ativado (RQ-10.14) - Verificar por IDS complementar."
@@ -12604,7 +12604,7 @@ Ontologia:
         nome: Req_LUZ_009
         classe: BR.I.Luminotécnica
         Fatos:
-          é.pertencente.a: "BR_Req_de_Lumi"
+          é.pertencente.a: "BR_Req_de_ELE_Luminotécnica"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-13 - Objeto: Luminária - Requisito: Só com U-10 ativado (RQ-10.14) - Verificar por IDS complementar."
@@ -12626,7 +12626,7 @@ Ontologia:
         nome: Req_LUZ_010
         classe: BR.I.Luminotécnica
         Fatos:
-          é.pertencente.a: "BR_Req_de_Lumi"
+          é.pertencente.a: "BR_Req_de_ELE_Luminotécnica"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F0 - Código: I-13 - Objeto: Luminária - Requisito: Atributo exigido."
@@ -12646,7 +12646,7 @@ Ontologia:
         nome: Req_LUZ_011
         classe: BR.I.Luminotécnica
         Fatos:
-          é.pertencente.a: "BR_Req_de_Lumi"
+          é.pertencente.a: "BR_Req_de_ELE_Luminotécnica"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F0 - Código: I-13 - Objeto: Luminária - Requisito: Atributo exigido."
@@ -12666,7 +12666,7 @@ Ontologia:
         nome: Req_LUZ_012
         classe: BR.I.Luminotécnica
         Fatos:
-          é.pertencente.a: "BR_Req_de_Lumi"
+          é.pertencente.a: "BR_Req_de_ELE_Luminotécnica"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F2 - Código: I-13 - Objeto: Luminária - Requisito: GlobalId exigido - Verificação técnica."
@@ -12686,7 +12686,7 @@ Ontologia:
         nome: Req_LUZ_013
         classe: BR.I.Luminotécnica
         Fatos:
-          é.pertencente.a: "BR_Req_de_Lumi"
+          é.pertencente.a: "BR_Req_de_ELE_Luminotécnica"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F2 - Código: I-13 - Objeto: Luminária - Requisito: Atributo exigido."
@@ -12706,7 +12706,7 @@ Ontologia:
         nome: Req_LUZ_014
         classe: BR.I.Luminotécnica
         Fatos:
-          é.pertencente.a: "BR_Req_de_Lumi"
+          é.pertencente.a: "BR_Req_de_ELE_Luminotécnica"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F3 - Código: I-13 - Objeto: Luminária - Requisito: GlobalId exigido - Verificação técnica."
@@ -12726,7 +12726,7 @@ Ontologia:
         nome: Req_LUZ_015
         classe: BR.I.Luminotécnica
         Fatos:
-          é.pertencente.a: "BR_Req_de_Lumi"
+          é.pertencente.a: "BR_Req_de_ELE_Luminotécnica"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F3 - Código: I-13 - Objeto: Luminária - Requisito: Atributo exigido."
@@ -12746,7 +12746,7 @@ Ontologia:
         nome: Req_LUZ_016
         classe: BR.I.Luminotécnica
         Fatos:
-          é.pertencente.a: "BR_Req_de_Lumi"
+          é.pertencente.a: "BR_Req_de_ELE_Luminotécnica"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F3 - Código: I-13 - Objeto: Luminária - Requisito: Atributo exigido."
@@ -12766,7 +12766,7 @@ Ontologia:
         nome: Req_LUZ_017
         classe: BR.I.Luminotécnica
         Fatos:
-          é.pertencente.a: "BR_Req_de_Lumi"
+          é.pertencente.a: "BR_Req_de_ELE_Luminotécnica"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F4 - Código: I-13 - Objeto: Luminária - Requisito: GlobalId exigido - Verificação técnica."
@@ -12786,7 +12786,7 @@ Ontologia:
         nome: Req_LUZ_018
         classe: BR.I.Luminotécnica
         Fatos:
-          é.pertencente.a: "BR_Req_de_Lumi"
+          é.pertencente.a: "BR_Req_de_ELE_Luminotécnica"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F4 - Código: I-13 - Objeto: Luminária - Requisito: Atributo exigido."
@@ -12806,7 +12806,7 @@ Ontologia:
         nome: Req_LUZ_019
         classe: BR.I.Luminotécnica
         Fatos:
-          é.pertencente.a: "BR_Req_de_Lumi"
+          é.pertencente.a: "BR_Req_de_ELE_Luminotécnica"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F4 - Código: I-13 - Objeto: Luminária - Requisito: Atributo exigido."
@@ -12826,7 +12826,7 @@ Ontologia:
         nome: Req_LUZ_020
         classe: BR.I.Luminotécnica
         Fatos:
-          é.pertencente.a: "BR_Req_de_Lumi"
+          é.pertencente.a: "BR_Req_de_ELE_Luminotécnica"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-13 - Objeto: Luminária - Requisito: GlobalId exigido - Verificação técnica."
@@ -12846,7 +12846,7 @@ Ontologia:
         nome: Req_LUZ_021
         classe: BR.I.Luminotécnica
         Fatos:
-          é.pertencente.a: "BR_Req_de_Lumi"
+          é.pertencente.a: "BR_Req_de_ELE_Luminotécnica"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-13 - Objeto: Luminária - Requisito: Atributo exigido."
@@ -12866,7 +12866,7 @@ Ontologia:
         nome: Req_LUZ_022
         classe: BR.I.Luminotécnica
         Fatos:
-          é.pertencente.a: "BR_Req_de_Lumi"
+          é.pertencente.a: "BR_Req_de_ELE_Luminotécnica"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-13 - Objeto: Luminária - Requisito: Atributo exigido."
@@ -12886,7 +12886,7 @@ Ontologia:
         nome: Req_LUZ_023
         classe: BR.I.Luminotécnica
         Fatos:
-          é.pertencente.a: "BR_Req_de_Lumi"
+          é.pertencente.a: "BR_Req_de_ELE_Luminotécnica"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-13 - Objeto: Luminária - Requisito: GlobalId exigido - Verificação técnica."
@@ -12906,7 +12906,7 @@ Ontologia:
         nome: Req_LUZ_024
         classe: BR.I.Luminotécnica
         Fatos:
-          é.pertencente.a: "BR_Req_de_Lumi"
+          é.pertencente.a: "BR_Req_de_ELE_Luminotécnica"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-13 - Objeto: Luminária - Requisito: Atributo exigido."
@@ -12926,7 +12926,7 @@ Ontologia:
         nome: Req_LUZ_025
         classe: BR.I.Luminotécnica
         Fatos:
-          é.pertencente.a: "BR_Req_de_Lumi"
+          é.pertencente.a: "BR_Req_de_ELE_Luminotécnica"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-13 - Objeto: Luminária - Requisito: Atributo exigido."
@@ -12946,7 +12946,7 @@ Ontologia:
         nome: Req_LUZ_026
         classe: BR.I.Luminotécnica
         Fatos:
-          é.pertencente.a: "BR_Req_de_Lumi"
+          é.pertencente.a: "BR_Req_de_ELE_Luminotécnica"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F7 - Código: I-13 - Objeto: Luminária - Requisito: GlobalId exigido - Verificação técnica."
@@ -12966,7 +12966,7 @@ Ontologia:
         nome: Req_LUZ_027
         classe: BR.I.Luminotécnica
         Fatos:
-          é.pertencente.a: "BR_Req_de_Lumi"
+          é.pertencente.a: "BR_Req_de_ELE_Luminotécnica"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F7 - Código: I-13 - Objeto: Luminária - Requisito: Atributo exigido."
@@ -12986,7 +12986,7 @@ Ontologia:
         nome: Req_LUZ_028
         classe: BR.I.Luminotécnica
         Fatos:
-          é.pertencente.a: "BR_Req_de_Lumi"
+          é.pertencente.a: "BR_Req_de_ELE_Luminotécnica"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F7 - Código: I-13 - Objeto: Luminária - Requisito: Atributo exigido."
@@ -13006,7 +13006,7 @@ Ontologia:
         nome: Req_LUZ_029
         classe: BR.I.Luminotécnica
         Fatos:
-          é.pertencente.a: "BR_Req_de_Lumi"
+          é.pertencente.a: "BR_Req_de_ELE_Luminotécnica"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F0 - Código: I-13 - Objeto: Luminária - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
@@ -13025,7 +13025,7 @@ Ontologia:
         nome: Req_LUZ_030
         classe: BR.I.Luminotécnica
         Fatos:
-          é.pertencente.a: "BR_Req_de_Lumi"
+          é.pertencente.a: "BR_Req_de_ELE_Luminotécnica"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F3 - Código: I-13 - Objeto: Luminária - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
@@ -13044,7 +13044,7 @@ Ontologia:
         nome: Req_LUZ_031
         classe: BR.I.Luminotécnica
         Fatos:
-          é.pertencente.a: "BR_Req_de_Lumi"
+          é.pertencente.a: "BR_Req_de_ELE_Luminotécnica"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F4 - Código: I-13 - Objeto: Luminária - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
@@ -13063,7 +13063,7 @@ Ontologia:
         nome: Req_LUZ_032
         classe: BR.I.Luminotécnica
         Fatos:
-          é.pertencente.a: "BR_Req_de_Lumi"
+          é.pertencente.a: "BR_Req_de_ELE_Luminotécnica"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-13 - Objeto: Luminária - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
@@ -13082,7 +13082,7 @@ Ontologia:
         nome: Req_LUZ_033
         classe: BR.I.Luminotécnica
         Fatos:
-          é.pertencente.a: "BR_Req_de_Lumi"
+          é.pertencente.a: "BR_Req_de_ELE_Luminotécnica"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-13 - Objeto: Luminária - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
@@ -13101,7 +13101,7 @@ Ontologia:
         nome: Req_LUZ_034
         classe: BR.I.Luminotécnica
         Fatos:
-          é.pertencente.a: "BR_Req_de_Lumi"
+          é.pertencente.a: "BR_Req_de_ELE_Luminotécnica"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F7 - Código: I-13 - Objeto: Luminária - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
@@ -13120,7 +13120,7 @@ Ontologia:
         nome: Req_LUZ_035
         classe: BR.I.Luminotécnica
         Fatos:
-          é.pertencente.a: "BR_Req_de_Lumi"
+          é.pertencente.a: "BR_Req_de_ELE_Luminotécnica"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F0 - Código: I-13 - Objeto: Luminária - Requisito: Parte de Andar."
@@ -13140,7 +13140,7 @@ Ontologia:
         nome: Req_LUZ_036
         classe: BR.I.Luminotécnica
         Fatos:
-          é.pertencente.a: "BR_Req_de_Lumi"
+          é.pertencente.a: "BR_Req_de_ELE_Luminotécnica"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F2 - Código: I-13 - Objeto: Luminária - Requisito: Parte de Andar."
@@ -13160,7 +13160,7 @@ Ontologia:
         nome: Req_LUZ_037
         classe: BR.I.Luminotécnica
         Fatos:
-          é.pertencente.a: "BR_Req_de_Lumi"
+          é.pertencente.a: "BR_Req_de_ELE_Luminotécnica"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F3 - Código: I-13 - Objeto: Luminária - Requisito: Parte de Andar."
@@ -13180,7 +13180,7 @@ Ontologia:
         nome: Req_LUZ_038
         classe: BR.I.Luminotécnica
         Fatos:
-          é.pertencente.a: "BR_Req_de_Lumi"
+          é.pertencente.a: "BR_Req_de_ELE_Luminotécnica"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F4 - Código: I-13 - Objeto: Luminária - Requisito: Parte de Andar."
@@ -13200,7 +13200,7 @@ Ontologia:
         nome: Req_LUZ_039
         classe: BR.I.Luminotécnica
         Fatos:
-          é.pertencente.a: "BR_Req_de_Lumi"
+          é.pertencente.a: "BR_Req_de_ELE_Luminotécnica"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-13 - Objeto: Luminária - Requisito: Parte de Andar."
@@ -13220,7 +13220,7 @@ Ontologia:
         nome: Req_LUZ_040
         classe: BR.I.Luminotécnica
         Fatos:
-          é.pertencente.a: "BR_Req_de_Lumi"
+          é.pertencente.a: "BR_Req_de_ELE_Luminotécnica"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-13 - Objeto: Luminária - Requisito: Parte de Andar."
@@ -13240,7 +13240,7 @@ Ontologia:
         nome: Req_LUZ_041
         classe: BR.I.Luminotécnica
         Fatos:
-          é.pertencente.a: "BR_Req_de_Lumi"
+          é.pertencente.a: "BR_Req_de_ELE_Luminotécnica"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F7 - Código: I-13 - Objeto: Luminária - Requisito: Parte de Andar."
@@ -13260,7 +13260,7 @@ Ontologia:
         nome: Req_LUZ_042
         classe: BR.I.Luminotécnica
         Fatos:
-          é.pertencente.a: "BR_Req_de_Lumi"
+          é.pertencente.a: "BR_Req_de_ELE_Luminotécnica"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F0 - Código: I-13 - Objeto: Luminária - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
@@ -13280,7 +13280,7 @@ Ontologia:
         nome: Req_LUZ_043
         classe: BR.I.Luminotécnica
         Fatos:
-          é.pertencente.a: "BR_Req_de_Lumi"
+          é.pertencente.a: "BR_Req_de_ELE_Luminotécnica"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F3 - Código: I-13 - Objeto: Luminária - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
@@ -13300,7 +13300,7 @@ Ontologia:
         nome: Req_LUZ_044
         classe: BR.I.Luminotécnica
         Fatos:
-          é.pertencente.a: "BR_Req_de_Lumi"
+          é.pertencente.a: "BR_Req_de_ELE_Luminotécnica"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F4 - Código: I-13 - Objeto: Luminária - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
@@ -13320,7 +13320,7 @@ Ontologia:
         nome: Req_LUZ_045
         classe: BR.I.Luminotécnica
         Fatos:
-          é.pertencente.a: "BR_Req_de_Lumi"
+          é.pertencente.a: "BR_Req_de_ELE_Luminotécnica"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-13 - Objeto: Luminária - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
@@ -13340,7 +13340,7 @@ Ontologia:
         nome: Req_LUZ_046
         classe: BR.I.Luminotécnica
         Fatos:
-          é.pertencente.a: "BR_Req_de_Lumi"
+          é.pertencente.a: "BR_Req_de_ELE_Luminotécnica"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-13 - Objeto: Luminária - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
@@ -13360,7 +13360,7 @@ Ontologia:
         nome: Req_LUZ_047
         classe: BR.I.Luminotécnica
         Fatos:
-          é.pertencente.a: "BR_Req_de_Lumi"
+          é.pertencente.a: "BR_Req_de_ELE_Luminotécnica"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F7 - Código: I-13 - Objeto: Luminária - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
@@ -13380,7 +13380,7 @@ Ontologia:
         nome: Req_LUZ_048
         classe: BR.I.Luminotécnica
         Fatos:
-          é.pertencente.a: "BR_Req_de_Lumi"
+          é.pertencente.a: "BR_Req_de_ELE_Luminotécnica"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F4 - Código: I-13 - Objeto: Luminária - Requisito: Propriedade TotalWattage."
@@ -13402,7 +13402,7 @@ Ontologia:
         nome: Req_LUZ_049
         classe: BR.I.Luminotécnica
         Fatos:
-          é.pertencente.a: "BR_Req_de_Lumi"
+          é.pertencente.a: "BR_Req_de_ELE_Luminotécnica"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-13 - Objeto: Luminária - Requisito: Propriedade TotalWattage."
@@ -13424,7 +13424,7 @@ Ontologia:
         nome: Req_LUZ_050
         classe: BR.I.Luminotécnica
         Fatos:
-          é.pertencente.a: "BR_Req_de_Lumi"
+          é.pertencente.a: "BR_Req_de_ELE_Luminotécnica"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-13 - Objeto: Luminária - Requisito: Propriedade TotalWattage."
@@ -13446,7 +13446,7 @@ Ontologia:
         nome: Req_LUZ_051
         classe: BR.I.Luminotécnica
         Fatos:
-          é.pertencente.a: "BR_Req_de_Lumi"
+          é.pertencente.a: "BR_Req_de_ELE_Luminotécnica"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F3 - Código: I-13 - Objeto: Luminária - Requisito: Name do tipo conferido no quadro de esquadrias/equipamentos - IDS 1.0 não expressa exigência de tipo com nome livre de forma útil."
@@ -13466,7 +13466,7 @@ Ontologia:
         nome: Req_LUZ_052
         classe: BR.I.Luminotécnica
         Fatos:
-          é.pertencente.a: "BR_Req_de_Lumi"
+          é.pertencente.a: "BR_Req_de_ELE_Luminotécnica"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F4 - Código: I-13 - Objeto: Luminária - Requisito: Name do tipo conferido no quadro de esquadrias/equipamentos - IDS 1.0 não expressa exigência de tipo com nome livre de forma útil."
@@ -13486,7 +13486,7 @@ Ontologia:
         nome: Req_LUZ_053
         classe: BR.I.Luminotécnica
         Fatos:
-          é.pertencente.a: "BR_Req_de_Lumi"
+          é.pertencente.a: "BR_Req_de_ELE_Luminotécnica"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-13 - Objeto: Luminária - Requisito: Name do tipo conferido no quadro de esquadrias/equipamentos - IDS 1.0 não expressa exigência de tipo com nome livre de forma útil."
@@ -13506,7 +13506,7 @@ Ontologia:
         nome: Req_LUZ_054
         classe: BR.I.Luminotécnica
         Fatos:
-          é.pertencente.a: "BR_Req_de_Lumi"
+          é.pertencente.a: "BR_Req_de_ELE_Luminotécnica"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-13 - Objeto: Luminária - Requisito: Name do tipo conferido no quadro de esquadrias/equipamentos - IDS 1.0 não expressa exigência de tipo com nome livre de forma útil."
@@ -13526,7 +13526,7 @@ Ontologia:
         nome: Req_LUZ_055
         classe: BR.I.Luminotécnica
         Fatos:
-          é.pertencente.a: "BR_Req_de_Lumi"
+          é.pertencente.a: "BR_Req_de_ELE_Luminotécnica"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F7 - Código: I-13 - Objeto: Luminária - Requisito: Name do tipo conferido no quadro de esquadrias/equipamentos - IDS 1.0 não expressa exigência de tipo com nome livre de forma útil."
@@ -13559,7 +13559,7 @@ Ontologia:
         nome: Req_QUA_001
         classe: BR.I.Elétrica.Quadro
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Quad"
+          é.pertencente.a: "BR_Req_de_ELE_Quadros"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F3 - Código: I-07 - Objeto: Quadro de distribuição - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15) - Verificar por IDS complementar."
@@ -13581,7 +13581,7 @@ Ontologia:
         nome: Req_QUA_002
         classe: BR.I.Elétrica.Quadro
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Quad"
+          é.pertencente.a: "BR_Req_de_ELE_Quadros"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F4 - Código: I-07 - Objeto: Quadro de distribuição - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15) - Verificar por IDS complementar."
@@ -13603,7 +13603,7 @@ Ontologia:
         nome: Req_QUA_003
         classe: BR.I.Elétrica.Quadro
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Quad"
+          é.pertencente.a: "BR_Req_de_ELE_Quadros"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-07 - Objeto: Quadro de distribuição - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15) - Verificar por IDS complementar."
@@ -13625,7 +13625,7 @@ Ontologia:
         nome: Req_QUA_004
         classe: BR.I.Elétrica.Quadro
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Quad"
+          é.pertencente.a: "BR_Req_de_ELE_Quadros"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-07 - Objeto: Quadro de distribuição - Requisito: Só com U-10 ativado (RQ-10.14) - Verificar por IDS complementar."
@@ -13647,7 +13647,7 @@ Ontologia:
         nome: Req_QUA_005
         classe: BR.I.Elétrica.Quadro
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Quad"
+          é.pertencente.a: "BR_Req_de_ELE_Quadros"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-07 - Objeto: Quadro de distribuição - Requisito: Só com U-10 ativado (RQ-10.14) - Verificar por IDS complementar."
@@ -13669,7 +13669,7 @@ Ontologia:
         nome: Req_QUA_006
         classe: BR.I.Elétrica.Quadro
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Quad"
+          é.pertencente.a: "BR_Req_de_ELE_Quadros"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-07 - Objeto: Quadro de distribuição - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15) - Verificar por IDS complementar."
@@ -13691,7 +13691,7 @@ Ontologia:
         nome: Req_QUA_007
         classe: BR.I.Elétrica.Quadro
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Quad"
+          é.pertencente.a: "BR_Req_de_ELE_Quadros"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-07 - Objeto: Quadro de distribuição - Requisito: Só com U-10 ativado (RQ-10.14) - Verificar por IDS complementar."
@@ -13713,7 +13713,7 @@ Ontologia:
         nome: Req_QUA_008
         classe: BR.I.Elétrica.Quadro
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Quad"
+          é.pertencente.a: "BR_Req_de_ELE_Quadros"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-07 - Objeto: Quadro de distribuição - Requisito: Só com U-10 ativado (RQ-10.14) - Verificar por IDS complementar."
@@ -13735,7 +13735,7 @@ Ontologia:
         nome: Req_QUA_009
         classe: BR.I.Elétrica.Quadro
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Quad"
+          é.pertencente.a: "BR_Req_de_ELE_Quadros"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F0 - Código: I-07 - Objeto: Quadro de distribuição - Requisito: GlobalId exigido - Verificação técnica."
@@ -13755,7 +13755,7 @@ Ontologia:
         nome: Req_QUA_010
         classe: BR.I.Elétrica.Quadro
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Quad"
+          é.pertencente.a: "BR_Req_de_ELE_Quadros"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F0 - Código: I-07 - Objeto: Quadro de distribuição - Requisito: Atributo exigido."
@@ -13775,7 +13775,7 @@ Ontologia:
         nome: Req_QUA_011
         classe: BR.I.Elétrica.Quadro
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Quad"
+          é.pertencente.a: "BR_Req_de_ELE_Quadros"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F0 - Código: I-07 - Objeto: Quadro de distribuição - Requisito: Atributo exigido."
@@ -13795,7 +13795,7 @@ Ontologia:
         nome: Req_QUA_012
         classe: BR.I.Elétrica.Quadro
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Quad"
+          é.pertencente.a: "BR_Req_de_ELE_Quadros"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F0 - Código: I-07 - Objeto: Quadro de distribuição - Requisito: Atributo exigido."
@@ -13815,7 +13815,7 @@ Ontologia:
         nome: Req_QUA_013
         classe: BR.I.Elétrica.Quadro
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Quad"
+          é.pertencente.a: "BR_Req_de_ELE_Quadros"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F2 - Código: I-07 - Objeto: Quadro de distribuição - Requisito: GlobalId exigido - Verificação técnica."
@@ -13835,7 +13835,7 @@ Ontologia:
         nome: Req_QUA_014
         classe: BR.I.Elétrica.Quadro
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Quad"
+          é.pertencente.a: "BR_Req_de_ELE_Quadros"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F2 - Código: I-07 - Objeto: Quadro de distribuição - Requisito: Atributo exigido."
@@ -13855,7 +13855,7 @@ Ontologia:
         nome: Req_QUA_015
         classe: BR.I.Elétrica.Quadro
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Quad"
+          é.pertencente.a: "BR_Req_de_ELE_Quadros"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F3 - Código: I-07 - Objeto: Quadro de distribuição - Requisito: GlobalId exigido - Verificação técnica."
@@ -13875,7 +13875,7 @@ Ontologia:
         nome: Req_QUA_016
         classe: BR.I.Elétrica.Quadro
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Quad"
+          é.pertencente.a: "BR_Req_de_ELE_Quadros"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F3 - Código: I-07 - Objeto: Quadro de distribuição - Requisito: Atributo exigido."
@@ -13895,7 +13895,7 @@ Ontologia:
         nome: Req_QUA_017
         classe: BR.I.Elétrica.Quadro
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Quad"
+          é.pertencente.a: "BR_Req_de_ELE_Quadros"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F3 - Código: I-07 - Objeto: Quadro de distribuição - Requisito: Atributo exigido."
@@ -13915,7 +13915,7 @@ Ontologia:
         nome: Req_QUA_018
         classe: BR.I.Elétrica.Quadro
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Quad"
+          é.pertencente.a: "BR_Req_de_ELE_Quadros"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F3 - Código: I-07 - Objeto: Quadro de distribuição - Requisito: Atributo exigido."
@@ -13935,7 +13935,7 @@ Ontologia:
         nome: Req_QUA_019
         classe: BR.I.Elétrica.Quadro
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Quad"
+          é.pertencente.a: "BR_Req_de_ELE_Quadros"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F4 - Código: I-07 - Objeto: Quadro de distribuição - Requisito: GlobalId exigido - Verificação técnica."
@@ -13955,7 +13955,7 @@ Ontologia:
         nome: Req_QUA_020
         classe: BR.I.Elétrica.Quadro
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Quad"
+          é.pertencente.a: "BR_Req_de_ELE_Quadros"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F4 - Código: I-07 - Objeto: Quadro de distribuição - Requisito: Atributo exigido."
@@ -13975,7 +13975,7 @@ Ontologia:
         nome: Req_QUA_021
         classe: BR.I.Elétrica.Quadro
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Quad"
+          é.pertencente.a: "BR_Req_de_ELE_Quadros"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F4 - Código: I-07 - Objeto: Quadro de distribuição - Requisito: Atributo exigido."
@@ -13995,7 +13995,7 @@ Ontologia:
         nome: Req_QUA_022
         classe: BR.I.Elétrica.Quadro
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Quad"
+          é.pertencente.a: "BR_Req_de_ELE_Quadros"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F4 - Código: I-07 - Objeto: Quadro de distribuição - Requisito: Atributo exigido."
@@ -14015,7 +14015,7 @@ Ontologia:
         nome: Req_QUA_023
         classe: BR.I.Elétrica.Quadro
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Quad"
+          é.pertencente.a: "BR_Req_de_ELE_Quadros"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-07 - Objeto: Quadro de distribuição - Requisito: GlobalId exigido - Verificação técnica."
@@ -14035,7 +14035,7 @@ Ontologia:
         nome: Req_QUA_024
         classe: BR.I.Elétrica.Quadro
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Quad"
+          é.pertencente.a: "BR_Req_de_ELE_Quadros"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-07 - Objeto: Quadro de distribuição - Requisito: Atributo exigido."
@@ -14055,7 +14055,7 @@ Ontologia:
         nome: Req_QUA_025
         classe: BR.I.Elétrica.Quadro
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Quad"
+          é.pertencente.a: "BR_Req_de_ELE_Quadros"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-07 - Objeto: Quadro de distribuição - Requisito: Atributo exigido."
@@ -14075,7 +14075,7 @@ Ontologia:
         nome: Req_QUA_026
         classe: BR.I.Elétrica.Quadro
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Quad"
+          é.pertencente.a: "BR_Req_de_ELE_Quadros"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-07 - Objeto: Quadro de distribuição - Requisito: Atributo exigido."
@@ -14095,7 +14095,7 @@ Ontologia:
         nome: Req_QUA_027
         classe: BR.I.Elétrica.Quadro
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Quad"
+          é.pertencente.a: "BR_Req_de_ELE_Quadros"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-07 - Objeto: Quadro de distribuição - Requisito: GlobalId exigido - Verificação técnica."
@@ -14115,7 +14115,7 @@ Ontologia:
         nome: Req_QUA_028
         classe: BR.I.Elétrica.Quadro
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Quad"
+          é.pertencente.a: "BR_Req_de_ELE_Quadros"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-07 - Objeto: Quadro de distribuição - Requisito: Atributo exigido."
@@ -14135,7 +14135,7 @@ Ontologia:
         nome: Req_QUA_029
         classe: BR.I.Elétrica.Quadro
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Quad"
+          é.pertencente.a: "BR_Req_de_ELE_Quadros"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-07 - Objeto: Quadro de distribuição - Requisito: Atributo exigido."
@@ -14155,7 +14155,7 @@ Ontologia:
         nome: Req_QUA_030
         classe: BR.I.Elétrica.Quadro
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Quad"
+          é.pertencente.a: "BR_Req_de_ELE_Quadros"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-07 - Objeto: Quadro de distribuição - Requisito: Atributo exigido."
@@ -14175,7 +14175,7 @@ Ontologia:
         nome: Req_QUA_031
         classe: BR.I.Elétrica.Quadro
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Quad"
+          é.pertencente.a: "BR_Req_de_ELE_Quadros"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F7 - Código: I-07 - Objeto: Quadro de distribuição - Requisito: GlobalId exigido - Verificação técnica."
@@ -14195,7 +14195,7 @@ Ontologia:
         nome: Req_QUA_032
         classe: BR.I.Elétrica.Quadro
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Quad"
+          é.pertencente.a: "BR_Req_de_ELE_Quadros"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F7 - Código: I-07 - Objeto: Quadro de distribuição - Requisito: Atributo exigido."
@@ -14215,7 +14215,7 @@ Ontologia:
         nome: Req_QUA_033
         classe: BR.I.Elétrica.Quadro
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Quad"
+          é.pertencente.a: "BR_Req_de_ELE_Quadros"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F7 - Código: I-07 - Objeto: Quadro de distribuição - Requisito: Atributo exigido."
@@ -14235,7 +14235,7 @@ Ontologia:
         nome: Req_QUA_034
         classe: BR.I.Elétrica.Quadro
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Quad"
+          é.pertencente.a: "BR_Req_de_ELE_Quadros"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F7 - Código: I-07 - Objeto: Quadro de distribuição - Requisito: Atributo exigido."
@@ -14255,7 +14255,7 @@ Ontologia:
         nome: Req_QUA_035
         classe: BR.I.Elétrica.Quadro
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Quad"
+          é.pertencente.a: "BR_Req_de_ELE_Quadros"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F0 - Código: I-07 - Objeto: Quadro de distribuição - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
@@ -14274,7 +14274,7 @@ Ontologia:
         nome: Req_QUA_036
         classe: BR.I.Elétrica.Quadro
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Quad"
+          é.pertencente.a: "BR_Req_de_ELE_Quadros"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F3 - Código: I-07 - Objeto: Quadro de distribuição - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
@@ -14293,7 +14293,7 @@ Ontologia:
         nome: Req_QUA_037
         classe: BR.I.Elétrica.Quadro
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Quad"
+          é.pertencente.a: "BR_Req_de_ELE_Quadros"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F4 - Código: I-07 - Objeto: Quadro de distribuição - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
@@ -14312,7 +14312,7 @@ Ontologia:
         nome: Req_QUA_038
         classe: BR.I.Elétrica.Quadro
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Quad"
+          é.pertencente.a: "BR_Req_de_ELE_Quadros"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-07 - Objeto: Quadro de distribuição - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
@@ -14331,7 +14331,7 @@ Ontologia:
         nome: Req_QUA_039
         classe: BR.I.Elétrica.Quadro
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Quad"
+          é.pertencente.a: "BR_Req_de_ELE_Quadros"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-07 - Objeto: Quadro de distribuição - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
@@ -14350,7 +14350,7 @@ Ontologia:
         nome: Req_QUA_040
         classe: BR.I.Elétrica.Quadro
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Quad"
+          é.pertencente.a: "BR_Req_de_ELE_Quadros"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F7 - Código: I-07 - Objeto: Quadro de distribuição - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
@@ -14369,7 +14369,7 @@ Ontologia:
         nome: Req_QUA_041
         classe: BR.I.Elétrica.Quadro
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Quad"
+          é.pertencente.a: "BR_Req_de_ELE_Quadros"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F0 - Código: I-07 - Objeto: Quadro de distribuição - Requisito: Parte de Andar."
@@ -14389,7 +14389,7 @@ Ontologia:
         nome: Req_QUA_042
         classe: BR.I.Elétrica.Quadro
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Quad"
+          é.pertencente.a: "BR_Req_de_ELE_Quadros"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F2 - Código: I-07 - Objeto: Quadro de distribuição - Requisito: Parte de Andar."
@@ -14409,7 +14409,7 @@ Ontologia:
         nome: Req_QUA_043
         classe: BR.I.Elétrica.Quadro
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Quad"
+          é.pertencente.a: "BR_Req_de_ELE_Quadros"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F3 - Código: I-07 - Objeto: Quadro de distribuição - Requisito: Parte de Andar."
@@ -14429,7 +14429,7 @@ Ontologia:
         nome: Req_QUA_044
         classe: BR.I.Elétrica.Quadro
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Quad"
+          é.pertencente.a: "BR_Req_de_ELE_Quadros"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F4 - Código: I-07 - Objeto: Quadro de distribuição - Requisito: Parte de Andar."
@@ -14449,7 +14449,7 @@ Ontologia:
         nome: Req_QUA_045
         classe: BR.I.Elétrica.Quadro
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Quad"
+          é.pertencente.a: "BR_Req_de_ELE_Quadros"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-07 - Objeto: Quadro de distribuição - Requisito: Parte de Andar."
@@ -14469,7 +14469,7 @@ Ontologia:
         nome: Req_QUA_046
         classe: BR.I.Elétrica.Quadro
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Quad"
+          é.pertencente.a: "BR_Req_de_ELE_Quadros"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-07 - Objeto: Quadro de distribuição - Requisito: Parte de Andar."
@@ -14489,7 +14489,7 @@ Ontologia:
         nome: Req_QUA_047
         classe: BR.I.Elétrica.Quadro
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Quad"
+          é.pertencente.a: "BR_Req_de_ELE_Quadros"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F7 - Código: I-07 - Objeto: Quadro de distribuição - Requisito: Parte de Andar."
@@ -14509,7 +14509,7 @@ Ontologia:
         nome: Req_QUA_048
         classe: BR.I.Elétrica.Quadro
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Quad"
+          é.pertencente.a: "BR_Req_de_ELE_Quadros"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F0 - Código: I-07 - Objeto: Quadro de distribuição - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
@@ -14529,7 +14529,7 @@ Ontologia:
         nome: Req_QUA_049
         classe: BR.I.Elétrica.Quadro
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Quad"
+          é.pertencente.a: "BR_Req_de_ELE_Quadros"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F2 - Código: I-07 - Objeto: Quadro de distribuição - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
@@ -14548,7 +14548,7 @@ Ontologia:
         nome: Req_QUA_050
         classe: BR.I.Elétrica.Quadro
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Quad"
+          é.pertencente.a: "BR_Req_de_ELE_Quadros"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F3 - Código: I-07 - Objeto: Quadro de distribuição - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
@@ -14568,7 +14568,7 @@ Ontologia:
         nome: Req_QUA_051
         classe: BR.I.Elétrica.Quadro
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Quad"
+          é.pertencente.a: "BR_Req_de_ELE_Quadros"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F4 - Código: I-07 - Objeto: Quadro de distribuição - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
@@ -14588,7 +14588,7 @@ Ontologia:
         nome: Req_QUA_052
         classe: BR.I.Elétrica.Quadro
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Quad"
+          é.pertencente.a: "BR_Req_de_ELE_Quadros"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-07 - Objeto: Quadro de distribuição - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
@@ -14608,7 +14608,7 @@ Ontologia:
         nome: Req_QUA_053
         classe: BR.I.Elétrica.Quadro
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Quad"
+          é.pertencente.a: "BR_Req_de_ELE_Quadros"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-07 - Objeto: Quadro de distribuição - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
@@ -14628,7 +14628,7 @@ Ontologia:
         nome: Req_QUA_054
         classe: BR.I.Elétrica.Quadro
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Quad"
+          é.pertencente.a: "BR_Req_de_ELE_Quadros"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F7 - Código: I-07 - Objeto: Quadro de distribuição - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
@@ -14648,7 +14648,7 @@ Ontologia:
         nome: Req_QUA_055
         classe: BR.I.Elétrica.Quadro
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Quad"
+          é.pertencente.a: "BR_Req_de_ELE_Quadros"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F3 - Código: I-07 - Objeto: Quadro de distribuição - Requisito: Propriedade Reference."
@@ -14670,7 +14670,7 @@ Ontologia:
         nome: Req_QUA_056
         classe: BR.I.Elétrica.Quadro
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Quad"
+          é.pertencente.a: "BR_Req_de_ELE_Quadros"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F4 - Código: I-07 - Objeto: Quadro de distribuição - Requisito: Propriedade Reference."
@@ -14692,7 +14692,7 @@ Ontologia:
         nome: Req_QUA_057
         classe: BR.I.Elétrica.Quadro
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Quad"
+          é.pertencente.a: "BR_Req_de_ELE_Quadros"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-07 - Objeto: Quadro de distribuição - Requisito: Propriedade Reference."
@@ -14714,7 +14714,7 @@ Ontologia:
         nome: Req_QUA_058
         classe: BR.I.Elétrica.Quadro
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Quad"
+          é.pertencente.a: "BR_Req_de_ELE_Quadros"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-07 - Objeto: Quadro de distribuição - Requisito: Propriedade Reference."
@@ -14749,7 +14749,7 @@ Ontologia:
         nome: Req_ATE_001
         classe: BR.P.SPDA
         Fatos:
-          é.pertencente.a: "BR_Req_de_PRO_SPDA"
+          é.pertencente.a: "BR_Req_de_ELE_SPDA"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F3 - Código: I-19 - Objeto: SPDA (captação, descida, aterramento) - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15) - Verificar por IDS complementar."
@@ -14770,7 +14770,7 @@ Ontologia:
         nome: Req_ATE_002
         classe: BR.P.SPDA
         Fatos:
-          é.pertencente.a: "BR_Req_de_PRO_SPDA"
+          é.pertencente.a: "BR_Req_de_ELE_SPDA"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F4 - Código: I-19 - Objeto: SPDA (captação, descida, aterramento) - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15) - Verificar por IDS complementar."
@@ -14791,7 +14791,7 @@ Ontologia:
         nome: Req_ATE_003
         classe: BR.P.SPDA
         Fatos:
-          é.pertencente.a: "BR_Req_de_PRO_SPDA"
+          é.pertencente.a: "BR_Req_de_ELE_SPDA"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-19 - Objeto: SPDA (captação, descida, aterramento) - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15) - Verificar por IDS complementar."
@@ -14812,7 +14812,7 @@ Ontologia:
         nome: Req_ATE_004
         classe: BR.P.SPDA
         Fatos:
-          é.pertencente.a: "BR_Req_de_PRO_SPDA"
+          é.pertencente.a: "BR_Req_de_ELE_SPDA"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-19 - Objeto: SPDA (captação, descida, aterramento) - Requisito: Só com U-10 ativado (RQ-10.14) - Verificar por IDS complementar."
@@ -14833,7 +14833,7 @@ Ontologia:
         nome: Req_ATE_005
         classe: BR.P.SPDA
         Fatos:
-          é.pertencente.a: "BR_Req_de_PRO_SPDA"
+          é.pertencente.a: "BR_Req_de_ELE_SPDA"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-19 - Objeto: SPDA (captação, descida, aterramento) - Requisito: Só com U-10 ativado (RQ-10.14) - Verificar por IDS complementar."
@@ -14854,7 +14854,7 @@ Ontologia:
         nome: Req_ATE_006
         classe: BR.P.SPDA
         Fatos:
-          é.pertencente.a: "BR_Req_de_PRO_SPDA"
+          é.pertencente.a: "BR_Req_de_ELE_SPDA"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-19 - Objeto: SPDA (captação, descida, aterramento) - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15) - Verificar por IDS complementar."
@@ -14875,7 +14875,7 @@ Ontologia:
         nome: Req_ATE_007
         classe: BR.P.SPDA
         Fatos:
-          é.pertencente.a: "BR_Req_de_PRO_SPDA"
+          é.pertencente.a: "BR_Req_de_ELE_SPDA"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-19 - Objeto: SPDA (captação, descida, aterramento) - Requisito: Só com U-10 ativado (RQ-10.14) - Verificar por IDS complementar."
@@ -14896,7 +14896,7 @@ Ontologia:
         nome: Req_ATE_008
         classe: BR.P.SPDA
         Fatos:
-          é.pertencente.a: "BR_Req_de_PRO_SPDA"
+          é.pertencente.a: "BR_Req_de_ELE_SPDA"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-19 - Objeto: SPDA (captação, descida, aterramento) - Requisito: Só com U-10 ativado (RQ-10.14) - Verificar por IDS complementar."
@@ -14917,7 +14917,7 @@ Ontologia:
         nome: Req_ATE_009
         classe: BR.P.SPDA
         Fatos:
-          é.pertencente.a: "BR_Req_de_PRO_SPDA"
+          é.pertencente.a: "BR_Req_de_ELE_SPDA"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F0 - Código: I-19 - Objeto: SPDA (captação, descida, aterramento) - Requisito: GlobalId exigido - Verificação técnica."
@@ -14936,7 +14936,7 @@ Ontologia:
         nome: Req_ATE_010
         classe: BR.P.SPDA
         Fatos:
-          é.pertencente.a: "BR_Req_de_PRO_SPDA"
+          é.pertencente.a: "BR_Req_de_ELE_SPDA"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F0 - Código: I-19 - Objeto: SPDA (captação, descida, aterramento) - Requisito: Atributo exigido."
@@ -14955,7 +14955,7 @@ Ontologia:
         nome: Req_ATE_011
         classe: BR.P.SPDA
         Fatos:
-          é.pertencente.a: "BR_Req_de_PRO_SPDA"
+          é.pertencente.a: "BR_Req_de_ELE_SPDA"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F0 - Código: I-19 - Objeto: SPDA (captação, descida, aterramento) - Requisito: Atributo exigido."
@@ -14974,7 +14974,7 @@ Ontologia:
         nome: Req_ATE_012
         classe: BR.P.SPDA
         Fatos:
-          é.pertencente.a: "BR_Req_de_PRO_SPDA"
+          é.pertencente.a: "BR_Req_de_ELE_SPDA"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F2 - Código: I-19 - Objeto: SPDA (captação, descida, aterramento) - Requisito: GlobalId exigido - Verificação técnica."
@@ -14993,7 +14993,7 @@ Ontologia:
         nome: Req_ATE_013
         classe: BR.P.SPDA
         Fatos:
-          é.pertencente.a: "BR_Req_de_PRO_SPDA"
+          é.pertencente.a: "BR_Req_de_ELE_SPDA"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F2 - Código: I-19 - Objeto: SPDA (captação, descida, aterramento) - Requisito: Atributo exigido."
@@ -15012,7 +15012,7 @@ Ontologia:
         nome: Req_ATE_014
         classe: BR.P.SPDA
         Fatos:
-          é.pertencente.a: "BR_Req_de_PRO_SPDA"
+          é.pertencente.a: "BR_Req_de_ELE_SPDA"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F3 - Código: I-19 - Objeto: SPDA (captação, descida, aterramento) - Requisito: GlobalId exigido - Verificação técnica."
@@ -15031,7 +15031,7 @@ Ontologia:
         nome: Req_ATE_015
         classe: BR.P.SPDA
         Fatos:
-          é.pertencente.a: "BR_Req_de_PRO_SPDA"
+          é.pertencente.a: "BR_Req_de_ELE_SPDA"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F3 - Código: I-19 - Objeto: SPDA (captação, descida, aterramento) - Requisito: Atributo exigido."
@@ -15050,7 +15050,7 @@ Ontologia:
         nome: Req_ATE_016
         classe: BR.P.SPDA
         Fatos:
-          é.pertencente.a: "BR_Req_de_PRO_SPDA"
+          é.pertencente.a: "BR_Req_de_ELE_SPDA"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F3 - Código: I-19 - Objeto: SPDA (captação, descida, aterramento) - Requisito: Atributo exigido."
@@ -15069,7 +15069,7 @@ Ontologia:
         nome: Req_ATE_017
         classe: BR.P.SPDA
         Fatos:
-          é.pertencente.a: "BR_Req_de_PRO_SPDA"
+          é.pertencente.a: "BR_Req_de_ELE_SPDA"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F4 - Código: I-19 - Objeto: SPDA (captação, descida, aterramento) - Requisito: GlobalId exigido - Verificação técnica."
@@ -15088,7 +15088,7 @@ Ontologia:
         nome: Req_ATE_018
         classe: BR.P.SPDA
         Fatos:
-          é.pertencente.a: "BR_Req_de_PRO_SPDA"
+          é.pertencente.a: "BR_Req_de_ELE_SPDA"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F4 - Código: I-19 - Objeto: SPDA (captação, descida, aterramento) - Requisito: Atributo exigido."
@@ -15107,7 +15107,7 @@ Ontologia:
         nome: Req_ATE_019
         classe: BR.P.SPDA
         Fatos:
-          é.pertencente.a: "BR_Req_de_PRO_SPDA"
+          é.pertencente.a: "BR_Req_de_ELE_SPDA"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F4 - Código: I-19 - Objeto: SPDA (captação, descida, aterramento) - Requisito: Atributo exigido."
@@ -15126,7 +15126,7 @@ Ontologia:
         nome: Req_ATE_020
         classe: BR.P.SPDA
         Fatos:
-          é.pertencente.a: "BR_Req_de_PRO_SPDA"
+          é.pertencente.a: "BR_Req_de_ELE_SPDA"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-19 - Objeto: SPDA (captação, descida, aterramento) - Requisito: GlobalId exigido - Verificação técnica."
@@ -15145,7 +15145,7 @@ Ontologia:
         nome: Req_ATE_021
         classe: BR.P.SPDA
         Fatos:
-          é.pertencente.a: "BR_Req_de_PRO_SPDA"
+          é.pertencente.a: "BR_Req_de_ELE_SPDA"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-19 - Objeto: SPDA (captação, descida, aterramento) - Requisito: Atributo exigido."
@@ -15164,7 +15164,7 @@ Ontologia:
         nome: Req_ATE_022
         classe: BR.P.SPDA
         Fatos:
-          é.pertencente.a: "BR_Req_de_PRO_SPDA"
+          é.pertencente.a: "BR_Req_de_ELE_SPDA"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-19 - Objeto: SPDA (captação, descida, aterramento) - Requisito: Atributo exigido."
@@ -15183,7 +15183,7 @@ Ontologia:
         nome: Req_ATE_023
         classe: BR.P.SPDA
         Fatos:
-          é.pertencente.a: "BR_Req_de_PRO_SPDA"
+          é.pertencente.a: "BR_Req_de_ELE_SPDA"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-19 - Objeto: SPDA (captação, descida, aterramento) - Requisito: GlobalId exigido - Verificação técnica."
@@ -15202,7 +15202,7 @@ Ontologia:
         nome: Req_ATE_024
         classe: BR.P.SPDA
         Fatos:
-          é.pertencente.a: "BR_Req_de_PRO_SPDA"
+          é.pertencente.a: "BR_Req_de_ELE_SPDA"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-19 - Objeto: SPDA (captação, descida, aterramento) - Requisito: Atributo exigido."
@@ -15221,7 +15221,7 @@ Ontologia:
         nome: Req_ATE_025
         classe: BR.P.SPDA
         Fatos:
-          é.pertencente.a: "BR_Req_de_PRO_SPDA"
+          é.pertencente.a: "BR_Req_de_ELE_SPDA"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-19 - Objeto: SPDA (captação, descida, aterramento) - Requisito: Atributo exigido."
@@ -15240,7 +15240,7 @@ Ontologia:
         nome: Req_ATE_026
         classe: BR.P.SPDA
         Fatos:
-          é.pertencente.a: "BR_Req_de_PRO_SPDA"
+          é.pertencente.a: "BR_Req_de_ELE_SPDA"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F7 - Código: I-19 - Objeto: SPDA (captação, descida, aterramento) - Requisito: GlobalId exigido - Verificação técnica."
@@ -15259,7 +15259,7 @@ Ontologia:
         nome: Req_ATE_027
         classe: BR.P.SPDA
         Fatos:
-          é.pertencente.a: "BR_Req_de_PRO_SPDA"
+          é.pertencente.a: "BR_Req_de_ELE_SPDA"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F7 - Código: I-19 - Objeto: SPDA (captação, descida, aterramento) - Requisito: Atributo exigido."
@@ -15278,7 +15278,7 @@ Ontologia:
         nome: Req_ATE_028
         classe: BR.P.SPDA
         Fatos:
-          é.pertencente.a: "BR_Req_de_PRO_SPDA"
+          é.pertencente.a: "BR_Req_de_ELE_SPDA"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F7 - Código: I-19 - Objeto: SPDA (captação, descida, aterramento) - Requisito: Atributo exigido."
@@ -15297,7 +15297,7 @@ Ontologia:
         nome: Req_ATE_029
         classe: BR.P.SPDA
         Fatos:
-          é.pertencente.a: "BR_Req_de_PRO_SPDA"
+          é.pertencente.a: "BR_Req_de_ELE_SPDA"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F0 - Código: I-19 - Objeto: SPDA (captação, descida, aterramento) - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
@@ -15315,7 +15315,7 @@ Ontologia:
         nome: Req_ATE_030
         classe: BR.P.SPDA
         Fatos:
-          é.pertencente.a: "BR_Req_de_PRO_SPDA"
+          é.pertencente.a: "BR_Req_de_ELE_SPDA"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F3 - Código: I-19 - Objeto: SPDA (captação, descida, aterramento) - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
@@ -15333,7 +15333,7 @@ Ontologia:
         nome: Req_ATE_031
         classe: BR.P.SPDA
         Fatos:
-          é.pertencente.a: "BR_Req_de_PRO_SPDA"
+          é.pertencente.a: "BR_Req_de_ELE_SPDA"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F4 - Código: I-19 - Objeto: SPDA (captação, descida, aterramento) - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
@@ -15351,7 +15351,7 @@ Ontologia:
         nome: Req_ATE_032
         classe: BR.P.SPDA
         Fatos:
-          é.pertencente.a: "BR_Req_de_PRO_SPDA"
+          é.pertencente.a: "BR_Req_de_ELE_SPDA"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-19 - Objeto: SPDA (captação, descida, aterramento) - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
@@ -15369,7 +15369,7 @@ Ontologia:
         nome: Req_ATE_033
         classe: BR.P.SPDA
         Fatos:
-          é.pertencente.a: "BR_Req_de_PRO_SPDA"
+          é.pertencente.a: "BR_Req_de_ELE_SPDA"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-19 - Objeto: SPDA (captação, descida, aterramento) - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
@@ -15387,7 +15387,7 @@ Ontologia:
         nome: Req_ATE_034
         classe: BR.P.SPDA
         Fatos:
-          é.pertencente.a: "BR_Req_de_PRO_SPDA"
+          é.pertencente.a: "BR_Req_de_ELE_SPDA"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F7 - Código: I-19 - Objeto: SPDA (captação, descida, aterramento) - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
@@ -15405,7 +15405,7 @@ Ontologia:
         nome: Req_ATE_035
         classe: BR.P.SPDA
         Fatos:
-          é.pertencente.a: "BR_Req_de_PRO_SPDA"
+          é.pertencente.a: "BR_Req_de_ELE_SPDA"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F0 - Código: I-19 - Objeto: SPDA (captação, descida, aterramento) - Requisito: Parte de Andar."
@@ -15424,7 +15424,7 @@ Ontologia:
         nome: Req_ATE_036
         classe: BR.P.SPDA
         Fatos:
-          é.pertencente.a: "BR_Req_de_PRO_SPDA"
+          é.pertencente.a: "BR_Req_de_ELE_SPDA"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F2 - Código: I-19 - Objeto: SPDA (captação, descida, aterramento) - Requisito: Parte de Andar."
@@ -15443,7 +15443,7 @@ Ontologia:
         nome: Req_ATE_037
         classe: BR.P.SPDA
         Fatos:
-          é.pertencente.a: "BR_Req_de_PRO_SPDA"
+          é.pertencente.a: "BR_Req_de_ELE_SPDA"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F3 - Código: I-19 - Objeto: SPDA (captação, descida, aterramento) - Requisito: Parte de Andar."
@@ -15462,7 +15462,7 @@ Ontologia:
         nome: Req_ATE_038
         classe: BR.P.SPDA
         Fatos:
-          é.pertencente.a: "BR_Req_de_PRO_SPDA"
+          é.pertencente.a: "BR_Req_de_ELE_SPDA"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F4 - Código: I-19 - Objeto: SPDA (captação, descida, aterramento) - Requisito: Parte de Andar."
@@ -15481,7 +15481,7 @@ Ontologia:
         nome: Req_ATE_039
         classe: BR.P.SPDA
         Fatos:
-          é.pertencente.a: "BR_Req_de_PRO_SPDA"
+          é.pertencente.a: "BR_Req_de_ELE_SPDA"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-19 - Objeto: SPDA (captação, descida, aterramento) - Requisito: Parte de Andar."
@@ -15500,7 +15500,7 @@ Ontologia:
         nome: Req_ATE_040
         classe: BR.P.SPDA
         Fatos:
-          é.pertencente.a: "BR_Req_de_PRO_SPDA"
+          é.pertencente.a: "BR_Req_de_ELE_SPDA"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-19 - Objeto: SPDA (captação, descida, aterramento) - Requisito: Parte de Andar."
@@ -15519,7 +15519,7 @@ Ontologia:
         nome: Req_ATE_041
         classe: BR.P.SPDA
         Fatos:
-          é.pertencente.a: "BR_Req_de_PRO_SPDA"
+          é.pertencente.a: "BR_Req_de_ELE_SPDA"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F7 - Código: I-19 - Objeto: SPDA (captação, descida, aterramento) - Requisito: Parte de Andar."
@@ -15538,7 +15538,7 @@ Ontologia:
         nome: Req_ATE_042
         classe: BR.P.SPDA
         Fatos:
-          é.pertencente.a: "BR_Req_de_PRO_SPDA"
+          é.pertencente.a: "BR_Req_de_ELE_SPDA"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F0 - Código: I-19 - Objeto: SPDA (captação, descida, aterramento) - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
@@ -15557,7 +15557,7 @@ Ontologia:
         nome: Req_ATE_043
         classe: BR.P.SPDA
         Fatos:
-          é.pertencente.a: "BR_Req_de_PRO_SPDA"
+          é.pertencente.a: "BR_Req_de_ELE_SPDA"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F4 - Código: I-19 - Objeto: SPDA (captação, descida, aterramento) - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
@@ -15576,7 +15576,7 @@ Ontologia:
         nome: Req_ATE_044
         classe: BR.P.SPDA
         Fatos:
-          é.pertencente.a: "BR_Req_de_PRO_SPDA"
+          é.pertencente.a: "BR_Req_de_ELE_SPDA"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-19 - Objeto: SPDA (captação, descida, aterramento) - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
@@ -15595,7 +15595,7 @@ Ontologia:
         nome: Req_ATE_045
         classe: BR.P.SPDA
         Fatos:
-          é.pertencente.a: "BR_Req_de_PRO_SPDA"
+          é.pertencente.a: "BR_Req_de_ELE_SPDA"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-19 - Objeto: SPDA (captação, descida, aterramento) - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
@@ -15614,7 +15614,7 @@ Ontologia:
         nome: Req_ATE_046
         classe: BR.P.SPDA
         Fatos:
-          é.pertencente.a: "BR_Req_de_PRO_SPDA"
+          é.pertencente.a: "BR_Req_de_ELE_SPDA"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F7 - Código: I-19 - Objeto: SPDA (captação, descida, aterramento) - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
@@ -15633,7 +15633,7 @@ Ontologia:
         nome: Req_ATE_047
         classe: BR.P.SPDA
         Fatos:
-          é.pertencente.a: "BR_Req_de_PRO_SPDA"
+          é.pertencente.a: "BR_Req_de_ELE_SPDA"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F4 - Código: I-19 - Objeto: SPDA (captação, descida, aterramento) - Requisito: O IDS 1.0 não distingue os elementos do SPDA dos demais IfcCableSegment e IfcJunctionBox - o pertencimento ao sistema de SPDA é conferido na análise técnica."
@@ -15652,7 +15652,7 @@ Ontologia:
         nome: Req_ATE_048
         classe: BR.P.SPDA
         Fatos:
-          é.pertencente.a: "BR_Req_de_PRO_SPDA"
+          é.pertencente.a: "BR_Req_de_ELE_SPDA"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-19 - Objeto: SPDA (captação, descida, aterramento) - Requisito: O IDS 1.0 não distingue os elementos do SPDA dos demais IfcCableSegment e IfcJunctionBox - o pertencimento ao sistema de SPDA é conferido na análise técnica."
@@ -15671,7 +15671,7 @@ Ontologia:
         nome: Req_ATE_049
         classe: BR.P.SPDA
         Fatos:
-          é.pertencente.a: "BR_Req_de_PRO_SPDA"
+          é.pertencente.a: "BR_Req_de_ELE_SPDA"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-19 - Objeto: SPDA (captação, descida, aterramento) - Requisito: O IDS 1.0 não distingue os elementos do SPDA dos demais IfcCableSegment e IfcJunctionBox - o pertencimento ao sistema de SPDA é conferido na análise técnica."
@@ -15690,7 +15690,7 @@ Ontologia:
         nome: Req_ATE_050
         classe: BR.P.SPDA
         Fatos:
-          é.pertencente.a: "BR_Req_de_PRO_SPDA"
+          é.pertencente.a: "BR_Req_de_ELE_SPDA"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F7 - Código: I-19 - Objeto: SPDA (captação, descida, aterramento) - Requisito: O IDS 1.0 não distingue os elementos do SPDA dos demais IfcCableSegment e IfcJunctionBox - o pertencimento ao sistema de SPDA é conferido na análise técnica."
@@ -15722,7 +15722,7 @@ Ontologia:
         nome: Req_TOM_001
         classe: BR.I.Elétrica.Tomada
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Toma"
+          é.pertencente.a: "BR_Req_de_ELE_Tomadas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F3 - Código: I-11 - Objeto: Tomada - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15) - Verificar por IDS complementar."
@@ -15744,7 +15744,7 @@ Ontologia:
         nome: Req_TOM_002
         classe: BR.I.Elétrica.Tomada
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Toma"
+          é.pertencente.a: "BR_Req_de_ELE_Tomadas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F4 - Código: I-11 - Objeto: Tomada - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15) - Verificar por IDS complementar."
@@ -15766,7 +15766,7 @@ Ontologia:
         nome: Req_TOM_003
         classe: BR.I.Elétrica.Tomada
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Toma"
+          é.pertencente.a: "BR_Req_de_ELE_Tomadas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-11 - Objeto: Tomada - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15) - Verificar por IDS complementar."
@@ -15788,7 +15788,7 @@ Ontologia:
         nome: Req_TOM_004
         classe: BR.I.Elétrica.Tomada
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Toma"
+          é.pertencente.a: "BR_Req_de_ELE_Tomadas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-11 - Objeto: Tomada - Requisito: Só com U-10 ativado (RQ-10.14) - Verificar por IDS complementar."
@@ -15810,7 +15810,7 @@ Ontologia:
         nome: Req_TOM_005
         classe: BR.I.Elétrica.Tomada
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Toma"
+          é.pertencente.a: "BR_Req_de_ELE_Tomadas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-11 - Objeto: Tomada - Requisito: Só com U-10 ativado (RQ-10.14) - Verificar por IDS complementar."
@@ -15832,7 +15832,7 @@ Ontologia:
         nome: Req_TOM_006
         classe: BR.I.Elétrica.Tomada
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Toma"
+          é.pertencente.a: "BR_Req_de_ELE_Tomadas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-11 - Objeto: Tomada - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15) - Verificar por IDS complementar."
@@ -15854,7 +15854,7 @@ Ontologia:
         nome: Req_TOM_007
         classe: BR.I.Elétrica.Tomada
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Toma"
+          é.pertencente.a: "BR_Req_de_ELE_Tomadas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-11 - Objeto: Tomada - Requisito: Só com U-10 ativado (RQ-10.14) - Verificar por IDS complementar."
@@ -15876,7 +15876,7 @@ Ontologia:
         nome: Req_TOM_008
         classe: BR.I.Elétrica.Tomada
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Toma"
+          é.pertencente.a: "BR_Req_de_ELE_Tomadas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-11 - Objeto: Tomada - Requisito: Só com U-10 ativado (RQ-10.14) - Verificar por IDS complementar."
@@ -15898,7 +15898,7 @@ Ontologia:
         nome: Req_TOM_009
         classe: BR.I.Elétrica.Tomada
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Toma"
+          é.pertencente.a: "BR_Req_de_ELE_Tomadas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F0 - Código: I-11 - Objeto: Tomada - Requisito: GlobalId exigido - Verificação técnica."
@@ -15918,7 +15918,7 @@ Ontologia:
         nome: Req_TOM_010
         classe: BR.I.Elétrica.Tomada
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Toma"
+          é.pertencente.a: "BR_Req_de_ELE_Tomadas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F0 - Código: I-11 - Objeto: Tomada - Requisito: Atributo exigido."
@@ -15938,7 +15938,7 @@ Ontologia:
         nome: Req_TOM_011
         classe: BR.I.Elétrica.Tomada
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Toma"
+          é.pertencente.a: "BR_Req_de_ELE_Tomadas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F0 - Código: I-11 - Objeto: Tomada - Requisito: Atributo exigido."
@@ -15958,7 +15958,7 @@ Ontologia:
         nome: Req_TOM_012
         classe: BR.I.Elétrica.Tomada
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Toma"
+          é.pertencente.a: "BR_Req_de_ELE_Tomadas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F2 - Código: I-11 - Objeto: Tomada - Requisito: GlobalId exigido - Verificação técnica."
@@ -15978,7 +15978,7 @@ Ontologia:
         nome: Req_TOM_013
         classe: BR.I.Elétrica.Tomada
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Toma"
+          é.pertencente.a: "BR_Req_de_ELE_Tomadas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F2 - Código: I-11 - Objeto: Tomada - Requisito: Atributo exigido."
@@ -15998,7 +15998,7 @@ Ontologia:
         nome: Req_TOM_014
         classe: BR.I.Elétrica.Tomada
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Toma"
+          é.pertencente.a: "BR_Req_de_ELE_Tomadas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F3 - Código: I-11 - Objeto: Tomada - Requisito: GlobalId exigido - Verificação técnica."
@@ -16018,7 +16018,7 @@ Ontologia:
         nome: Req_TOM_015
         classe: BR.I.Elétrica.Tomada
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Toma"
+          é.pertencente.a: "BR_Req_de_ELE_Tomadas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F3 - Código: I-11 - Objeto: Tomada - Requisito: Atributo exigido."
@@ -16038,7 +16038,7 @@ Ontologia:
         nome: Req_TOM_016
         classe: BR.I.Elétrica.Tomada
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Toma"
+          é.pertencente.a: "BR_Req_de_ELE_Tomadas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F3 - Código: I-11 - Objeto: Tomada - Requisito: Atributo exigido."
@@ -16058,7 +16058,7 @@ Ontologia:
         nome: Req_TOM_017
         classe: BR.I.Elétrica.Tomada
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Toma"
+          é.pertencente.a: "BR_Req_de_ELE_Tomadas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F4 - Código: I-11 - Objeto: Tomada - Requisito: GlobalId exigido - Verificação técnica."
@@ -16078,7 +16078,7 @@ Ontologia:
         nome: Req_TOM_018
         classe: BR.I.Elétrica.Tomada
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Toma"
+          é.pertencente.a: "BR_Req_de_ELE_Tomadas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F4 - Código: I-11 - Objeto: Tomada - Requisito: Atributo exigido."
@@ -16098,7 +16098,7 @@ Ontologia:
         nome: Req_TOM_019
         classe: BR.I.Elétrica.Tomada
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Toma"
+          é.pertencente.a: "BR_Req_de_ELE_Tomadas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F4 - Código: I-11 - Objeto: Tomada - Requisito: Atributo exigido."
@@ -16118,7 +16118,7 @@ Ontologia:
         nome: Req_TOM_020
         classe: BR.I.Elétrica.Tomada
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Toma"
+          é.pertencente.a: "BR_Req_de_ELE_Tomadas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-11 - Objeto: Tomada - Requisito: GlobalId exigido - Verificação técnica."
@@ -16138,7 +16138,7 @@ Ontologia:
         nome: Req_TOM_021
         classe: BR.I.Elétrica.Tomada
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Toma"
+          é.pertencente.a: "BR_Req_de_ELE_Tomadas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-11 - Objeto: Tomada - Requisito: Atributo exigido."
@@ -16158,7 +16158,7 @@ Ontologia:
         nome: Req_TOM_022
         classe: BR.I.Elétrica.Tomada
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Toma"
+          é.pertencente.a: "BR_Req_de_ELE_Tomadas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-11 - Objeto: Tomada - Requisito: Atributo exigido."
@@ -16178,7 +16178,7 @@ Ontologia:
         nome: Req_TOM_023
         classe: BR.I.Elétrica.Tomada
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Toma"
+          é.pertencente.a: "BR_Req_de_ELE_Tomadas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-11 - Objeto: Tomada - Requisito: GlobalId exigido - Verificação técnica."
@@ -16198,7 +16198,7 @@ Ontologia:
         nome: Req_TOM_024
         classe: BR.I.Elétrica.Tomada
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Toma"
+          é.pertencente.a: "BR_Req_de_ELE_Tomadas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-11 - Objeto: Tomada - Requisito: Atributo exigido."
@@ -16218,7 +16218,7 @@ Ontologia:
         nome: Req_TOM_025
         classe: BR.I.Elétrica.Tomada
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Toma"
+          é.pertencente.a: "BR_Req_de_ELE_Tomadas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-11 - Objeto: Tomada - Requisito: Atributo exigido."
@@ -16238,7 +16238,7 @@ Ontologia:
         nome: Req_TOM_026
         classe: BR.I.Elétrica.Tomada
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Toma"
+          é.pertencente.a: "BR_Req_de_ELE_Tomadas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F7 - Código: I-11 - Objeto: Tomada - Requisito: GlobalId exigido - Verificação técnica."
@@ -16258,7 +16258,7 @@ Ontologia:
         nome: Req_TOM_027
         classe: BR.I.Elétrica.Tomada
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Toma"
+          é.pertencente.a: "BR_Req_de_ELE_Tomadas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F7 - Código: I-11 - Objeto: Tomada - Requisito: Atributo exigido."
@@ -16278,7 +16278,7 @@ Ontologia:
         nome: Req_TOM_028
         classe: BR.I.Elétrica.Tomada
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Toma"
+          é.pertencente.a: "BR_Req_de_ELE_Tomadas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F7 - Código: I-11 - Objeto: Tomada - Requisito: Atributo exigido."
@@ -16298,7 +16298,7 @@ Ontologia:
         nome: Req_TOM_029
         classe: BR.I.Elétrica.Tomada
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Toma"
+          é.pertencente.a: "BR_Req_de_ELE_Tomadas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F0 - Código: I-11 - Objeto: Tomada - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
@@ -16317,7 +16317,7 @@ Ontologia:
         nome: Req_TOM_030
         classe: BR.I.Elétrica.Tomada
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Toma"
+          é.pertencente.a: "BR_Req_de_ELE_Tomadas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F3 - Código: I-11 - Objeto: Tomada - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
@@ -16336,7 +16336,7 @@ Ontologia:
         nome: Req_TOM_031
         classe: BR.I.Elétrica.Tomada
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Toma"
+          é.pertencente.a: "BR_Req_de_ELE_Tomadas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F4 - Código: I-11 - Objeto: Tomada - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
@@ -16355,7 +16355,7 @@ Ontologia:
         nome: Req_TOM_032
         classe: BR.I.Elétrica.Tomada
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Toma"
+          é.pertencente.a: "BR_Req_de_ELE_Tomadas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-11 - Objeto: Tomada - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
@@ -16374,7 +16374,7 @@ Ontologia:
         nome: Req_TOM_033
         classe: BR.I.Elétrica.Tomada
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Toma"
+          é.pertencente.a: "BR_Req_de_ELE_Tomadas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-11 - Objeto: Tomada - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
@@ -16393,7 +16393,7 @@ Ontologia:
         nome: Req_TOM_034
         classe: BR.I.Elétrica.Tomada
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Toma"
+          é.pertencente.a: "BR_Req_de_ELE_Tomadas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F7 - Código: I-11 - Objeto: Tomada - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
@@ -16412,7 +16412,7 @@ Ontologia:
         nome: Req_TOM_035
         classe: BR.I.Elétrica.Tomada
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Toma"
+          é.pertencente.a: "BR_Req_de_ELE_Tomadas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F0 - Código: I-11 - Objeto: Tomada - Requisito: Parte de Andar."
@@ -16432,7 +16432,7 @@ Ontologia:
         nome: Req_TOM_036
         classe: BR.I.Elétrica.Tomada
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Toma"
+          é.pertencente.a: "BR_Req_de_ELE_Tomadas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F2 - Código: I-11 - Objeto: Tomada - Requisito: Parte de Andar."
@@ -16452,7 +16452,7 @@ Ontologia:
         nome: Req_TOM_037
         classe: BR.I.Elétrica.Tomada
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Toma"
+          é.pertencente.a: "BR_Req_de_ELE_Tomadas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F3 - Código: I-11 - Objeto: Tomada - Requisito: Parte de Andar."
@@ -16472,7 +16472,7 @@ Ontologia:
         nome: Req_TOM_038
         classe: BR.I.Elétrica.Tomada
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Toma"
+          é.pertencente.a: "BR_Req_de_ELE_Tomadas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F4 - Código: I-11 - Objeto: Tomada - Requisito: Parte de Andar."
@@ -16492,7 +16492,7 @@ Ontologia:
         nome: Req_TOM_039
         classe: BR.I.Elétrica.Tomada
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Toma"
+          é.pertencente.a: "BR_Req_de_ELE_Tomadas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-11 - Objeto: Tomada - Requisito: Parte de Andar."
@@ -16512,7 +16512,7 @@ Ontologia:
         nome: Req_TOM_040
         classe: BR.I.Elétrica.Tomada
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Toma"
+          é.pertencente.a: "BR_Req_de_ELE_Tomadas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-11 - Objeto: Tomada - Requisito: Parte de Andar."
@@ -16532,7 +16532,7 @@ Ontologia:
         nome: Req_TOM_041
         classe: BR.I.Elétrica.Tomada
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Toma"
+          é.pertencente.a: "BR_Req_de_ELE_Tomadas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F7 - Código: I-11 - Objeto: Tomada - Requisito: Parte de Andar."
@@ -16552,7 +16552,7 @@ Ontologia:
         nome: Req_TOM_042
         classe: BR.I.Elétrica.Tomada
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Toma"
+          é.pertencente.a: "BR_Req_de_ELE_Tomadas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F0 - Código: I-11 - Objeto: Tomada - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
@@ -16572,7 +16572,7 @@ Ontologia:
         nome: Req_TOM_043
         classe: BR.I.Elétrica.Tomada
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Toma"
+          é.pertencente.a: "BR_Req_de_ELE_Tomadas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F3 - Código: I-11 - Objeto: Tomada - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
@@ -16592,7 +16592,7 @@ Ontologia:
         nome: Req_TOM_044
         classe: BR.I.Elétrica.Tomada
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Toma"
+          é.pertencente.a: "BR_Req_de_ELE_Tomadas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F4 - Código: I-11 - Objeto: Tomada - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
@@ -16612,7 +16612,7 @@ Ontologia:
         nome: Req_TOM_045
         classe: BR.I.Elétrica.Tomada
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Toma"
+          é.pertencente.a: "BR_Req_de_ELE_Tomadas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-11 - Objeto: Tomada - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
@@ -16632,7 +16632,7 @@ Ontologia:
         nome: Req_TOM_046
         classe: BR.I.Elétrica.Tomada
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Toma"
+          é.pertencente.a: "BR_Req_de_ELE_Tomadas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-11 - Objeto: Tomada - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
@@ -16652,7 +16652,7 @@ Ontologia:
         nome: Req_TOM_047
         classe: BR.I.Elétrica.Tomada
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Toma"
+          é.pertencente.a: "BR_Req_de_ELE_Tomadas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F7 - Código: I-11 - Objeto: Tomada - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
@@ -16672,7 +16672,7 @@ Ontologia:
         nome: Req_TOM_048
         classe: BR.I.Elétrica.Tomada
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Toma"
+          é.pertencente.a: "BR_Req_de_ELE_Tomadas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F4 - Código: I-11 - Objeto: Tomada - Requisito: Propriedade NumberOfSockets."
@@ -16694,7 +16694,7 @@ Ontologia:
         nome: Req_TOM_049
         classe: BR.I.Elétrica.Tomada
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Toma"
+          é.pertencente.a: "BR_Req_de_ELE_Tomadas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-11 - Objeto: Tomada - Requisito: Propriedade NumberOfSockets."
@@ -16716,7 +16716,7 @@ Ontologia:
         nome: Req_TOM_050
         classe: BR.I.Elétrica.Tomada
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Toma"
+          é.pertencente.a: "BR_Req_de_ELE_Tomadas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-11 - Objeto: Tomada - Requisito: Propriedade NumberOfSockets."
@@ -16738,7 +16738,7 @@ Ontologia:
         nome: Req_TOM_051
         classe: BR.I.Elétrica.Tomada
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Toma"
+          é.pertencente.a: "BR_Req_de_ELE_Tomadas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F4 - Código: I-11 - Objeto: Tomada - Requisito: Parte de um sistema de distribuição."
@@ -16760,7 +16760,7 @@ Ontologia:
         nome: Req_TOM_052
         classe: BR.I.Elétrica.Tomada
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Toma"
+          é.pertencente.a: "BR_Req_de_ELE_Tomadas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-11 - Objeto: Tomada - Requisito: Parte de um sistema de distribuição."
@@ -16782,7 +16782,7 @@ Ontologia:
         nome: Req_TOM_053
         classe: BR.I.Elétrica.Tomada
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Toma"
+          é.pertencente.a: "BR_Req_de_ELE_Tomadas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-11 - Objeto: Tomada - Requisito: Parte de um sistema de distribuição."
@@ -16804,7 +16804,7 @@ Ontologia:
         nome: Req_TOM_054
         classe: BR.I.Elétrica.Tomada
         Fatos:
-          é.pertencente.a: "BR_Req_de_ELE_Toma"
+          é.pertencente.a: "BR_Req_de_ELE_Tomadas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F7 - Código: I-11 - Objeto: Tomada - Requisito: Parte de um sistema de distribuição."
@@ -16839,7 +16839,7 @@ Ontologia:
         nome: Req_EQS_001
         classe: BR.I.Equipamento.Sanitário
         Fatos:
-          é.pertencente.a: "BR_Req_de_ESG_Eqsa"
+          é.pertencente.a: "BR_Req_de_ESG_Equipamentos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F3 - Código: A-11 - Objeto: Aparelho sanitário - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15) - Verificar por IDS complementar."
@@ -16861,7 +16861,7 @@ Ontologia:
         nome: Req_EQS_002
         classe: BR.I.Equipamento.Sanitário
         Fatos:
-          é.pertencente.a: "BR_Req_de_ESG_Eqsa"
+          é.pertencente.a: "BR_Req_de_ESG_Equipamentos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F4 - Código: A-11 - Objeto: Aparelho sanitário - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15) - Verificar por IDS complementar."
@@ -16883,7 +16883,7 @@ Ontologia:
         nome: Req_EQS_003
         classe: BR.I.Equipamento.Sanitário
         Fatos:
-          é.pertencente.a: "BR_Req_de_ESG_Eqsa"
+          é.pertencente.a: "BR_Req_de_ESG_Equipamentos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: A-11 - Objeto: Aparelho sanitário - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15) - Verificar por IDS complementar."
@@ -16905,7 +16905,7 @@ Ontologia:
         nome: Req_EQS_004
         classe: BR.I.Equipamento.Sanitário
         Fatos:
-          é.pertencente.a: "BR_Req_de_ESG_Eqsa"
+          é.pertencente.a: "BR_Req_de_ESG_Equipamentos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: A-11 - Objeto: Aparelho sanitário - Requisito: Só com U-10 ativado (RQ-10.14) - Verificar por IDS complementar."
@@ -16927,7 +16927,7 @@ Ontologia:
         nome: Req_EQS_005
         classe: BR.I.Equipamento.Sanitário
         Fatos:
-          é.pertencente.a: "BR_Req_de_ESG_Eqsa"
+          é.pertencente.a: "BR_Req_de_ESG_Equipamentos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: A-11 - Objeto: Aparelho sanitário - Requisito: Só com U-10 ativado (RQ-10.14) - Verificar por IDS complementar."
@@ -16949,7 +16949,7 @@ Ontologia:
         nome: Req_EQS_006
         classe: BR.I.Equipamento.Sanitário
         Fatos:
-          é.pertencente.a: "BR_Req_de_ESG_Eqsa"
+          é.pertencente.a: "BR_Req_de_ESG_Equipamentos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: A-11 - Objeto: Aparelho sanitário - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15) - Verificar por IDS complementar."
@@ -16971,7 +16971,7 @@ Ontologia:
         nome: Req_EQS_007
         classe: BR.I.Equipamento.Sanitário
         Fatos:
-          é.pertencente.a: "BR_Req_de_ESG_Eqsa"
+          é.pertencente.a: "BR_Req_de_ESG_Equipamentos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: A-11 - Objeto: Aparelho sanitário - Requisito: Só com U-10 ativado (RQ-10.14) - Verificar por IDS complementar."
@@ -16993,7 +16993,7 @@ Ontologia:
         nome: Req_EQS_008
         classe: BR.I.Equipamento.Sanitário
         Fatos:
-          é.pertencente.a: "BR_Req_de_ESG_Eqsa"
+          é.pertencente.a: "BR_Req_de_ESG_Equipamentos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: A-11 - Objeto: Aparelho sanitário - Requisito: Só com U-10 ativado (RQ-10.14) - Verificar por IDS complementar."
@@ -17015,7 +17015,7 @@ Ontologia:
         nome: Req_EQS_009
         classe: BR.I.Equipamento.Sanitário
         Fatos:
-          é.pertencente.a: "BR_Req_de_ESG_Eqsa"
+          é.pertencente.a: "BR_Req_de_ESG_Equipamentos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F0 - Código: A-11 - Objeto: Aparelho sanitário - Requisito: GlobalId exigido - Verificação técnica."
@@ -17035,7 +17035,7 @@ Ontologia:
         nome: Req_EQS_010
         classe: BR.I.Equipamento.Sanitário
         Fatos:
-          é.pertencente.a: "BR_Req_de_ESG_Eqsa"
+          é.pertencente.a: "BR_Req_de_ESG_Equipamentos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F0 - Código: A-11 - Objeto: Aparelho sanitário - Requisito: Atributo exigido."
@@ -17055,7 +17055,7 @@ Ontologia:
         nome: Req_EQS_011
         classe: BR.I.Equipamento.Sanitário
         Fatos:
-          é.pertencente.a: "BR_Req_de_ESG_Eqsa"
+          é.pertencente.a: "BR_Req_de_ESG_Equipamentos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F0 - Código: A-11 - Objeto: Aparelho sanitário - Requisito: Atributo exigido."
@@ -17075,7 +17075,7 @@ Ontologia:
         nome: Req_EQS_012
         classe: BR.I.Equipamento.Sanitário
         Fatos:
-          é.pertencente.a: "BR_Req_de_ESG_Eqsa"
+          é.pertencente.a: "BR_Req_de_ESG_Equipamentos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F2 - Código: A-11 - Objeto: Aparelho sanitário - Requisito: GlobalId exigido - Verificação técnica."
@@ -17095,7 +17095,7 @@ Ontologia:
         nome: Req_EQS_013
         classe: BR.I.Equipamento.Sanitário
         Fatos:
-          é.pertencente.a: "BR_Req_de_ESG_Eqsa"
+          é.pertencente.a: "BR_Req_de_ESG_Equipamentos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F2 - Código: A-11 - Objeto: Aparelho sanitário - Requisito: Atributo exigido."
@@ -17115,7 +17115,7 @@ Ontologia:
         nome: Req_EQS_014
         classe: BR.I.Equipamento.Sanitário
         Fatos:
-          é.pertencente.a: "BR_Req_de_ESG_Eqsa"
+          é.pertencente.a: "BR_Req_de_ESG_Equipamentos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F3 - Código: A-11 - Objeto: Aparelho sanitário - Requisito: GlobalId exigido - Verificação técnica."
@@ -17135,7 +17135,7 @@ Ontologia:
         nome: Req_EQS_015
         classe: BR.I.Equipamento.Sanitário
         Fatos:
-          é.pertencente.a: "BR_Req_de_ESG_Eqsa"
+          é.pertencente.a: "BR_Req_de_ESG_Equipamentos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F3 - Código: A-11 - Objeto: Aparelho sanitário - Requisito: Atributo exigido."
@@ -17155,7 +17155,7 @@ Ontologia:
         nome: Req_EQS_016
         classe: BR.I.Equipamento.Sanitário
         Fatos:
-          é.pertencente.a: "BR_Req_de_ESG_Eqsa"
+          é.pertencente.a: "BR_Req_de_ESG_Equipamentos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F3 - Código: A-11 - Objeto: Aparelho sanitário - Requisito: Atributo exigido."
@@ -17175,7 +17175,7 @@ Ontologia:
         nome: Req_EQS_017
         classe: BR.I.Equipamento.Sanitário
         Fatos:
-          é.pertencente.a: "BR_Req_de_ESG_Eqsa"
+          é.pertencente.a: "BR_Req_de_ESG_Equipamentos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F4 - Código: A-11 - Objeto: Aparelho sanitário - Requisito: GlobalId exigido - Verificação técnica."
@@ -17195,7 +17195,7 @@ Ontologia:
         nome: Req_EQS_018
         classe: BR.I.Equipamento.Sanitário
         Fatos:
-          é.pertencente.a: "BR_Req_de_ESG_Eqsa"
+          é.pertencente.a: "BR_Req_de_ESG_Equipamentos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F4 - Código: A-11 - Objeto: Aparelho sanitário - Requisito: Atributo exigido."
@@ -17215,7 +17215,7 @@ Ontologia:
         nome: Req_EQS_019
         classe: BR.I.Equipamento.Sanitário
         Fatos:
-          é.pertencente.a: "BR_Req_de_ESG_Eqsa"
+          é.pertencente.a: "BR_Req_de_ESG_Equipamentos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F4 - Código: A-11 - Objeto: Aparelho sanitário - Requisito: Atributo exigido."
@@ -17235,7 +17235,7 @@ Ontologia:
         nome: Req_EQS_020
         classe: BR.I.Equipamento.Sanitário
         Fatos:
-          é.pertencente.a: "BR_Req_de_ESG_Eqsa"
+          é.pertencente.a: "BR_Req_de_ESG_Equipamentos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: A-11 - Objeto: Aparelho sanitário - Requisito: GlobalId exigido - Verificação técnica."
@@ -17255,7 +17255,7 @@ Ontologia:
         nome: Req_EQS_021
         classe: BR.I.Equipamento.Sanitário
         Fatos:
-          é.pertencente.a: "BR_Req_de_ESG_Eqsa"
+          é.pertencente.a: "BR_Req_de_ESG_Equipamentos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: A-11 - Objeto: Aparelho sanitário - Requisito: Atributo exigido."
@@ -17275,7 +17275,7 @@ Ontologia:
         nome: Req_EQS_022
         classe: BR.I.Equipamento.Sanitário
         Fatos:
-          é.pertencente.a: "BR_Req_de_ESG_Eqsa"
+          é.pertencente.a: "BR_Req_de_ESG_Equipamentos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: A-11 - Objeto: Aparelho sanitário - Requisito: Atributo exigido."
@@ -17295,7 +17295,7 @@ Ontologia:
         nome: Req_EQS_023
         classe: BR.I.Equipamento.Sanitário
         Fatos:
-          é.pertencente.a: "BR_Req_de_ESG_Eqsa"
+          é.pertencente.a: "BR_Req_de_ESG_Equipamentos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: A-11 - Objeto: Aparelho sanitário - Requisito: GlobalId exigido - Verificação técnica."
@@ -17315,7 +17315,7 @@ Ontologia:
         nome: Req_EQS_024
         classe: BR.I.Equipamento.Sanitário
         Fatos:
-          é.pertencente.a: "BR_Req_de_ESG_Eqsa"
+          é.pertencente.a: "BR_Req_de_ESG_Equipamentos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: A-11 - Objeto: Aparelho sanitário - Requisito: Atributo exigido."
@@ -17335,7 +17335,7 @@ Ontologia:
         nome: Req_EQS_025
         classe: BR.I.Equipamento.Sanitário
         Fatos:
-          é.pertencente.a: "BR_Req_de_ESG_Eqsa"
+          é.pertencente.a: "BR_Req_de_ESG_Equipamentos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: A-11 - Objeto: Aparelho sanitário - Requisito: Atributo exigido."
@@ -17355,7 +17355,7 @@ Ontologia:
         nome: Req_EQS_026
         classe: BR.I.Equipamento.Sanitário
         Fatos:
-          é.pertencente.a: "BR_Req_de_ESG_Eqsa"
+          é.pertencente.a: "BR_Req_de_ESG_Equipamentos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F7 - Código: A-11 - Objeto: Aparelho sanitário - Requisito: GlobalId exigido - Verificação técnica."
@@ -17375,7 +17375,7 @@ Ontologia:
         nome: Req_EQS_027
         classe: BR.I.Equipamento.Sanitário
         Fatos:
-          é.pertencente.a: "BR_Req_de_ESG_Eqsa"
+          é.pertencente.a: "BR_Req_de_ESG_Equipamentos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F7 - Código: A-11 - Objeto: Aparelho sanitário - Requisito: Atributo exigido."
@@ -17395,7 +17395,7 @@ Ontologia:
         nome: Req_EQS_028
         classe: BR.I.Equipamento.Sanitário
         Fatos:
-          é.pertencente.a: "BR_Req_de_ESG_Eqsa"
+          é.pertencente.a: "BR_Req_de_ESG_Equipamentos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F7 - Código: A-11 - Objeto: Aparelho sanitário - Requisito: Atributo exigido."
@@ -17415,7 +17415,7 @@ Ontologia:
         nome: Req_EQS_029
         classe: BR.I.Equipamento.Sanitário
         Fatos:
-          é.pertencente.a: "BR_Req_de_ESG_Eqsa"
+          é.pertencente.a: "BR_Req_de_ESG_Equipamentos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F0 - Código: A-11 - Objeto: Aparelho sanitário - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
@@ -17434,7 +17434,7 @@ Ontologia:
         nome: Req_EQS_030
         classe: BR.I.Equipamento.Sanitário
         Fatos:
-          é.pertencente.a: "BR_Req_de_ESG_Eqsa"
+          é.pertencente.a: "BR_Req_de_ESG_Equipamentos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F3 - Código: A-11 - Objeto: Aparelho sanitário - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
@@ -17453,7 +17453,7 @@ Ontologia:
         nome: Req_EQS_031
         classe: BR.I.Equipamento.Sanitário
         Fatos:
-          é.pertencente.a: "BR_Req_de_ESG_Eqsa"
+          é.pertencente.a: "BR_Req_de_ESG_Equipamentos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F4 - Código: A-11 - Objeto: Aparelho sanitário - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
@@ -17472,7 +17472,7 @@ Ontologia:
         nome: Req_EQS_032
         classe: BR.I.Equipamento.Sanitário
         Fatos:
-          é.pertencente.a: "BR_Req_de_ESG_Eqsa"
+          é.pertencente.a: "BR_Req_de_ESG_Equipamentos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: A-11 - Objeto: Aparelho sanitário - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
@@ -17491,7 +17491,7 @@ Ontologia:
         nome: Req_EQS_033
         classe: BR.I.Equipamento.Sanitário
         Fatos:
-          é.pertencente.a: "BR_Req_de_ESG_Eqsa"
+          é.pertencente.a: "BR_Req_de_ESG_Equipamentos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: A-11 - Objeto: Aparelho sanitário - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
@@ -17510,7 +17510,7 @@ Ontologia:
         nome: Req_EQS_034
         classe: BR.I.Equipamento.Sanitário
         Fatos:
-          é.pertencente.a: "BR_Req_de_ESG_Eqsa"
+          é.pertencente.a: "BR_Req_de_ESG_Equipamentos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F7 - Código: A-11 - Objeto: Aparelho sanitário - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
@@ -17529,7 +17529,7 @@ Ontologia:
         nome: Req_EQS_035
         classe: BR.I.Equipamento.Sanitário
         Fatos:
-          é.pertencente.a: "BR_Req_de_ESG_Eqsa"
+          é.pertencente.a: "BR_Req_de_ESG_Equipamentos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F0 - Código: A-11 - Objeto: Aparelho sanitário - Requisito: Parte de Andar."
@@ -17549,7 +17549,7 @@ Ontologia:
         nome: Req_EQS_036
         classe: BR.I.Equipamento.Sanitário
         Fatos:
-          é.pertencente.a: "BR_Req_de_ESG_Eqsa"
+          é.pertencente.a: "BR_Req_de_ESG_Equipamentos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F2 - Código: A-11 - Objeto: Aparelho sanitário - Requisito: Parte de Andar."
@@ -17569,7 +17569,7 @@ Ontologia:
         nome: Req_EQS_037
         classe: BR.I.Equipamento.Sanitário
         Fatos:
-          é.pertencente.a: "BR_Req_de_ESG_Eqsa"
+          é.pertencente.a: "BR_Req_de_ESG_Equipamentos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F3 - Código: A-11 - Objeto: Aparelho sanitário - Requisito: Parte de Andar."
@@ -17589,7 +17589,7 @@ Ontologia:
         nome: Req_EQS_038
         classe: BR.I.Equipamento.Sanitário
         Fatos:
-          é.pertencente.a: "BR_Req_de_ESG_Eqsa"
+          é.pertencente.a: "BR_Req_de_ESG_Equipamentos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F4 - Código: A-11 - Objeto: Aparelho sanitário - Requisito: Parte de Andar."
@@ -17609,7 +17609,7 @@ Ontologia:
         nome: Req_EQS_039
         classe: BR.I.Equipamento.Sanitário
         Fatos:
-          é.pertencente.a: "BR_Req_de_ESG_Eqsa"
+          é.pertencente.a: "BR_Req_de_ESG_Equipamentos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: A-11 - Objeto: Aparelho sanitário - Requisito: Parte de Andar."
@@ -17629,7 +17629,7 @@ Ontologia:
         nome: Req_EQS_040
         classe: BR.I.Equipamento.Sanitário
         Fatos:
-          é.pertencente.a: "BR_Req_de_ESG_Eqsa"
+          é.pertencente.a: "BR_Req_de_ESG_Equipamentos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: A-11 - Objeto: Aparelho sanitário - Requisito: Parte de Andar."
@@ -17649,7 +17649,7 @@ Ontologia:
         nome: Req_EQS_041
         classe: BR.I.Equipamento.Sanitário
         Fatos:
-          é.pertencente.a: "BR_Req_de_ESG_Eqsa"
+          é.pertencente.a: "BR_Req_de_ESG_Equipamentos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F7 - Código: A-11 - Objeto: Aparelho sanitário - Requisito: Parte de Andar."
@@ -17669,7 +17669,7 @@ Ontologia:
         nome: Req_EQS_042
         classe: BR.I.Equipamento.Sanitário
         Fatos:
-          é.pertencente.a: "BR_Req_de_ESG_Eqsa"
+          é.pertencente.a: "BR_Req_de_ESG_Equipamentos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F0 - Código: A-11 - Objeto: Aparelho sanitário - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
@@ -17689,7 +17689,7 @@ Ontologia:
         nome: Req_EQS_043
         classe: BR.I.Equipamento.Sanitário
         Fatos:
-          é.pertencente.a: "BR_Req_de_ESG_Eqsa"
+          é.pertencente.a: "BR_Req_de_ESG_Equipamentos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F3 - Código: A-11 - Objeto: Aparelho sanitário - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
@@ -17709,7 +17709,7 @@ Ontologia:
         nome: Req_EQS_044
         classe: BR.I.Equipamento.Sanitário
         Fatos:
-          é.pertencente.a: "BR_Req_de_ESG_Eqsa"
+          é.pertencente.a: "BR_Req_de_ESG_Equipamentos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F4 - Código: A-11 - Objeto: Aparelho sanitário - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
@@ -17729,7 +17729,7 @@ Ontologia:
         nome: Req_EQS_045
         classe: BR.I.Equipamento.Sanitário
         Fatos:
-          é.pertencente.a: "BR_Req_de_ESG_Eqsa"
+          é.pertencente.a: "BR_Req_de_ESG_Equipamentos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: A-11 - Objeto: Aparelho sanitário - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
@@ -17749,7 +17749,7 @@ Ontologia:
         nome: Req_EQS_046
         classe: BR.I.Equipamento.Sanitário
         Fatos:
-          é.pertencente.a: "BR_Req_de_ESG_Eqsa"
+          é.pertencente.a: "BR_Req_de_ESG_Equipamentos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: A-11 - Objeto: Aparelho sanitário - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
@@ -17769,7 +17769,7 @@ Ontologia:
         nome: Req_EQS_047
         classe: BR.I.Equipamento.Sanitário
         Fatos:
-          é.pertencente.a: "BR_Req_de_ESG_Eqsa"
+          é.pertencente.a: "BR_Req_de_ESG_Equipamentos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F7 - Código: A-11 - Objeto: Aparelho sanitário - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
@@ -17789,7 +17789,7 @@ Ontologia:
         nome: Req_EQS_048
         classe: BR.I.Equipamento.Sanitário
         Fatos:
-          é.pertencente.a: "BR_Req_de_ESG_Eqsa"
+          é.pertencente.a: "BR_Req_de_ESG_Equipamentos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F3 - Código: A-11 - Objeto: Aparelho sanitário - Requisito: Name do tipo conferido no quadro de esquadrias/equipamentos - IDS 1.0 não expressa exigência de tipo com nome livre de forma útil."
@@ -17809,7 +17809,7 @@ Ontologia:
         nome: Req_EQS_049
         classe: BR.I.Equipamento.Sanitário
         Fatos:
-          é.pertencente.a: "BR_Req_de_ESG_Eqsa"
+          é.pertencente.a: "BR_Req_de_ESG_Equipamentos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F4 - Código: A-11 - Objeto: Aparelho sanitário - Requisito: Name do tipo conferido no quadro de esquadrias/equipamentos - IDS 1.0 não expressa exigência de tipo com nome livre de forma útil."
@@ -17829,7 +17829,7 @@ Ontologia:
         nome: Req_EQS_050
         classe: BR.I.Equipamento.Sanitário
         Fatos:
-          é.pertencente.a: "BR_Req_de_ESG_Eqsa"
+          é.pertencente.a: "BR_Req_de_ESG_Equipamentos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: A-11 - Objeto: Aparelho sanitário - Requisito: Name do tipo conferido no quadro de esquadrias/equipamentos - IDS 1.0 não expressa exigência de tipo com nome livre de forma útil."
@@ -17849,7 +17849,7 @@ Ontologia:
         nome: Req_EQS_051
         classe: BR.I.Equipamento.Sanitário
         Fatos:
-          é.pertencente.a: "BR_Req_de_ESG_Eqsa"
+          é.pertencente.a: "BR_Req_de_ESG_Equipamentos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: A-11 - Objeto: Aparelho sanitário - Requisito: Name do tipo conferido no quadro de esquadrias/equipamentos - IDS 1.0 não expressa exigência de tipo com nome livre de forma útil."
@@ -17869,7 +17869,7 @@ Ontologia:
         nome: Req_EQS_052
         classe: BR.I.Equipamento.Sanitário
         Fatos:
-          é.pertencente.a: "BR_Req_de_ESG_Eqsa"
+          é.pertencente.a: "BR_Req_de_ESG_Equipamentos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F7 - Código: A-11 - Objeto: Aparelho sanitário - Requisito: Name do tipo conferido no quadro de esquadrias/equipamentos - IDS 1.0 não expressa exigência de tipo com nome livre de forma útil."
@@ -17902,7 +17902,7 @@ Ontologia:
         nome: Req_CAI_001
         classe: BR.I.Esgotos.Caixa
         Fatos:
-          é.pertencente.a: "BR_Req_de_ESG_Caix"
+          é.pertencente.a: "BR_Req_de_ESG_Caixas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F3 - Código: I-06 - Objeto: Caixa de inspeção ou gordura ou passagem - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15) - Verificar por IDS complementar."
@@ -17924,7 +17924,7 @@ Ontologia:
         nome: Req_CAI_002
         classe: BR.I.Esgotos.Caixa
         Fatos:
-          é.pertencente.a: "BR_Req_de_ESG_Caix"
+          é.pertencente.a: "BR_Req_de_ESG_Caixas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F4 - Código: I-06 - Objeto: Caixa de inspeção ou gordura ou passagem - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15) - Verificar por IDS complementar."
@@ -17946,7 +17946,7 @@ Ontologia:
         nome: Req_CAI_003
         classe: BR.I.Esgotos.Caixa
         Fatos:
-          é.pertencente.a: "BR_Req_de_ESG_Caix"
+          é.pertencente.a: "BR_Req_de_ESG_Caixas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-06 - Objeto: Caixa de inspeção ou gordura ou passagem - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15) - Verificar por IDS complementar."
@@ -17968,7 +17968,7 @@ Ontologia:
         nome: Req_CAI_004
         classe: BR.I.Esgotos.Caixa
         Fatos:
-          é.pertencente.a: "BR_Req_de_ESG_Caix"
+          é.pertencente.a: "BR_Req_de_ESG_Caixas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-06 - Objeto: Caixa de inspeção ou gordura ou passagem - Requisito: Só com U-10 ativado (RQ-10.14) - Verificar por IDS complementar."
@@ -17990,7 +17990,7 @@ Ontologia:
         nome: Req_CAI_005
         classe: BR.I.Esgotos.Caixa
         Fatos:
-          é.pertencente.a: "BR_Req_de_ESG_Caix"
+          é.pertencente.a: "BR_Req_de_ESG_Caixas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-06 - Objeto: Caixa de inspeção ou gordura ou passagem - Requisito: Só com U-10 ativado (RQ-10.14) - Verificar por IDS complementar."
@@ -18012,7 +18012,7 @@ Ontologia:
         nome: Req_CAI_006
         classe: BR.I.Esgotos.Caixa
         Fatos:
-          é.pertencente.a: "BR_Req_de_ESG_Caix"
+          é.pertencente.a: "BR_Req_de_ESG_Caixas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-06 - Objeto: Caixa de inspeção ou gordura ou passagem - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15) - Verificar por IDS complementar."
@@ -18034,7 +18034,7 @@ Ontologia:
         nome: Req_CAI_007
         classe: BR.I.Esgotos.Caixa
         Fatos:
-          é.pertencente.a: "BR_Req_de_ESG_Caix"
+          é.pertencente.a: "BR_Req_de_ESG_Caixas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-06 - Objeto: Caixa de inspeção ou gordura ou passagem - Requisito: Só com U-10 ativado (RQ-10.14) - Verificar por IDS complementar."
@@ -18056,7 +18056,7 @@ Ontologia:
         nome: Req_CAI_008
         classe: BR.I.Esgotos.Caixa
         Fatos:
-          é.pertencente.a: "BR_Req_de_ESG_Caix"
+          é.pertencente.a: "BR_Req_de_ESG_Caixas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-06 - Objeto: Caixa de inspeção ou gordura ou passagem - Requisito: Só com U-10 ativado (RQ-10.14) - Verificar por IDS complementar."
@@ -18078,7 +18078,7 @@ Ontologia:
         nome: Req_CAI_009
         classe: BR.I.Esgotos.Caixa
         Fatos:
-          é.pertencente.a: "BR_Req_de_ESG_Caix"
+          é.pertencente.a: "BR_Req_de_ESG_Caixas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F0 - Código: I-06 - Objeto: Caixa de inspeção ou gordura ou passagem - Requisito: GlobalId exigido - Verificação técnica."
@@ -18098,7 +18098,7 @@ Ontologia:
         nome: Req_CAI_010
         classe: BR.I.Esgotos.Caixa
         Fatos:
-          é.pertencente.a: "BR_Req_de_ESG_Caix"
+          é.pertencente.a: "BR_Req_de_ESG_Caixas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F0 - Código: I-06 - Objeto: Caixa de inspeção ou gordura ou passagem - Requisito: Atributo exigido."
@@ -18118,7 +18118,7 @@ Ontologia:
         nome: Req_CAI_011
         classe: BR.I.Esgotos.Caixa
         Fatos:
-          é.pertencente.a: "BR_Req_de_ESG_Caix"
+          é.pertencente.a: "BR_Req_de_ESG_Caixas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F0 - Código: I-06 - Objeto: Caixa de inspeção ou gordura ou passagem - Requisito: Atributo exigido."
@@ -18138,7 +18138,7 @@ Ontologia:
         nome: Req_CAI_012
         classe: BR.I.Esgotos.Caixa
         Fatos:
-          é.pertencente.a: "BR_Req_de_ESG_Caix"
+          é.pertencente.a: "BR_Req_de_ESG_Caixas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F2 - Código: I-06 - Objeto: Caixa de inspeção ou gordura ou passagem - Requisito: GlobalId exigido - Verificação técnica."
@@ -18158,7 +18158,7 @@ Ontologia:
         nome: Req_CAI_013
         classe: BR.I.Esgotos.Caixa
         Fatos:
-          é.pertencente.a: "BR_Req_de_ESG_Caix"
+          é.pertencente.a: "BR_Req_de_ESG_Caixas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F2 - Código: I-06 - Objeto: Caixa de inspeção ou gordura ou passagem - Requisito: Atributo exigido."
@@ -18178,7 +18178,7 @@ Ontologia:
         nome: Req_CAI_014
         classe: BR.I.Esgotos.Caixa
         Fatos:
-          é.pertencente.a: "BR_Req_de_ESG_Caix"
+          é.pertencente.a: "BR_Req_de_ESG_Caixas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F3 - Código: I-06 - Objeto: Caixa de inspeção ou gordura ou passagem - Requisito: GlobalId exigido - Verificação técnica."
@@ -18198,7 +18198,7 @@ Ontologia:
         nome: Req_CAI_015
         classe: BR.I.Esgotos.Caixa
         Fatos:
-          é.pertencente.a: "BR_Req_de_ESG_Caix"
+          é.pertencente.a: "BR_Req_de_ESG_Caixas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F3 - Código: I-06 - Objeto: Caixa de inspeção ou gordura ou passagem - Requisito: Atributo exigido."
@@ -18218,7 +18218,7 @@ Ontologia:
         nome: Req_CAI_016
         classe: BR.I.Esgotos.Caixa
         Fatos:
-          é.pertencente.a: "BR_Req_de_ESG_Caix"
+          é.pertencente.a: "BR_Req_de_ESG_Caixas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F3 - Código: I-06 - Objeto: Caixa de inspeção ou gordura ou passagem - Requisito: Atributo exigido."
@@ -18238,7 +18238,7 @@ Ontologia:
         nome: Req_CAI_017
         classe: BR.I.Esgotos.Caixa
         Fatos:
-          é.pertencente.a: "BR_Req_de_ESG_Caix"
+          é.pertencente.a: "BR_Req_de_ESG_Caixas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F4 - Código: I-06 - Objeto: Caixa de inspeção ou gordura ou passagem - Requisito: GlobalId exigido - Verificação técnica."
@@ -18258,7 +18258,7 @@ Ontologia:
         nome: Req_CAI_018
         classe: BR.I.Esgotos.Caixa
         Fatos:
-          é.pertencente.a: "BR_Req_de_ESG_Caix"
+          é.pertencente.a: "BR_Req_de_ESG_Caixas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F4 - Código: I-06 - Objeto: Caixa de inspeção ou gordura ou passagem - Requisito: Atributo exigido."
@@ -18278,7 +18278,7 @@ Ontologia:
         nome: Req_CAI_019
         classe: BR.I.Esgotos.Caixa
         Fatos:
-          é.pertencente.a: "BR_Req_de_ESG_Caix"
+          é.pertencente.a: "BR_Req_de_ESG_Caixas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F4 - Código: I-06 - Objeto: Caixa de inspeção ou gordura ou passagem - Requisito: Atributo exigido."
@@ -18298,7 +18298,7 @@ Ontologia:
         nome: Req_CAI_020
         classe: BR.I.Esgotos.Caixa
         Fatos:
-          é.pertencente.a: "BR_Req_de_ESG_Caix"
+          é.pertencente.a: "BR_Req_de_ESG_Caixas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-06 - Objeto: Caixa de inspeção ou gordura ou passagem - Requisito: GlobalId exigido - Verificação técnica."
@@ -18318,7 +18318,7 @@ Ontologia:
         nome: Req_CAI_021
         classe: BR.I.Esgotos.Caixa
         Fatos:
-          é.pertencente.a: "BR_Req_de_ESG_Caix"
+          é.pertencente.a: "BR_Req_de_ESG_Caixas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-06 - Objeto: Caixa de inspeção ou gordura ou passagem - Requisito: Atributo exigido."
@@ -18338,7 +18338,7 @@ Ontologia:
         nome: Req_CAI_022
         classe: BR.I.Esgotos.Caixa
         Fatos:
-          é.pertencente.a: "BR_Req_de_ESG_Caix"
+          é.pertencente.a: "BR_Req_de_ESG_Caixas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-06 - Objeto: Caixa de inspeção ou gordura ou passagem - Requisito: Atributo exigido."
@@ -18358,7 +18358,7 @@ Ontologia:
         nome: Req_CAI_023
         classe: BR.I.Esgotos.Caixa
         Fatos:
-          é.pertencente.a: "BR_Req_de_ESG_Caix"
+          é.pertencente.a: "BR_Req_de_ESG_Caixas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-06 - Objeto: Caixa de inspeção ou gordura ou passagem - Requisito: GlobalId exigido - Verificação técnica."
@@ -18378,7 +18378,7 @@ Ontologia:
         nome: Req_CAI_024
         classe: BR.I.Esgotos.Caixa
         Fatos:
-          é.pertencente.a: "BR_Req_de_ESG_Caix"
+          é.pertencente.a: "BR_Req_de_ESG_Caixas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-06 - Objeto: Caixa de inspeção ou gordura ou passagem - Requisito: Atributo exigido."
@@ -18398,7 +18398,7 @@ Ontologia:
         nome: Req_CAI_025
         classe: BR.I.Esgotos.Caixa
         Fatos:
-          é.pertencente.a: "BR_Req_de_ESG_Caix"
+          é.pertencente.a: "BR_Req_de_ESG_Caixas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-06 - Objeto: Caixa de inspeção ou gordura ou passagem - Requisito: Atributo exigido."
@@ -18418,7 +18418,7 @@ Ontologia:
         nome: Req_CAI_026
         classe: BR.I.Esgotos.Caixa
         Fatos:
-          é.pertencente.a: "BR_Req_de_ESG_Caix"
+          é.pertencente.a: "BR_Req_de_ESG_Caixas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F7 - Código: I-06 - Objeto: Caixa de inspeção ou gordura ou passagem - Requisito: GlobalId exigido - Verificação técnica."
@@ -18438,7 +18438,7 @@ Ontologia:
         nome: Req_CAI_027
         classe: BR.I.Esgotos.Caixa
         Fatos:
-          é.pertencente.a: "BR_Req_de_ESG_Caix"
+          é.pertencente.a: "BR_Req_de_ESG_Caixas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F7 - Código: I-06 - Objeto: Caixa de inspeção ou gordura ou passagem - Requisito: Atributo exigido."
@@ -18458,7 +18458,7 @@ Ontologia:
         nome: Req_CAI_028
         classe: BR.I.Esgotos.Caixa
         Fatos:
-          é.pertencente.a: "BR_Req_de_ESG_Caix"
+          é.pertencente.a: "BR_Req_de_ESG_Caixas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F7 - Código: I-06 - Objeto: Caixa de inspeção ou gordura ou passagem - Requisito: Atributo exigido."
@@ -18478,7 +18478,7 @@ Ontologia:
         nome: Req_CAI_029
         classe: BR.I.Esgotos.Caixa
         Fatos:
-          é.pertencente.a: "BR_Req_de_ESG_Caix"
+          é.pertencente.a: "BR_Req_de_ESG_Caixas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F0 - Código: I-06 - Objeto: Caixa de inspeção ou gordura ou passagem - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
@@ -18497,7 +18497,7 @@ Ontologia:
         nome: Req_CAI_030
         classe: BR.I.Esgotos.Caixa
         Fatos:
-          é.pertencente.a: "BR_Req_de_ESG_Caix"
+          é.pertencente.a: "BR_Req_de_ESG_Caixas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F3 - Código: I-06 - Objeto: Caixa de inspeção ou gordura ou passagem - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
@@ -18516,7 +18516,7 @@ Ontologia:
         nome: Req_CAI_031
         classe: BR.I.Esgotos.Caixa
         Fatos:
-          é.pertencente.a: "BR_Req_de_ESG_Caix"
+          é.pertencente.a: "BR_Req_de_ESG_Caixas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F4 - Código: I-06 - Objeto: Caixa de inspeção ou gordura ou passagem - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
@@ -18535,7 +18535,7 @@ Ontologia:
         nome: Req_CAI_032
         classe: BR.I.Esgotos.Caixa
         Fatos:
-          é.pertencente.a: "BR_Req_de_ESG_Caix"
+          é.pertencente.a: "BR_Req_de_ESG_Caixas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-06 - Objeto: Caixa de inspeção ou gordura ou passagem - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
@@ -18554,7 +18554,7 @@ Ontologia:
         nome: Req_CAI_033
         classe: BR.I.Esgotos.Caixa
         Fatos:
-          é.pertencente.a: "BR_Req_de_ESG_Caix"
+          é.pertencente.a: "BR_Req_de_ESG_Caixas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-06 - Objeto: Caixa de inspeção ou gordura ou passagem - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
@@ -18573,7 +18573,7 @@ Ontologia:
         nome: Req_CAI_034
         classe: BR.I.Esgotos.Caixa
         Fatos:
-          é.pertencente.a: "BR_Req_de_ESG_Caix"
+          é.pertencente.a: "BR_Req_de_ESG_Caixas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F7 - Código: I-06 - Objeto: Caixa de inspeção ou gordura ou passagem - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
@@ -18592,7 +18592,7 @@ Ontologia:
         nome: Req_CAI_035
         classe: BR.I.Esgotos.Caixa
         Fatos:
-          é.pertencente.a: "BR_Req_de_ESG_Caix"
+          é.pertencente.a: "BR_Req_de_ESG_Caixas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F0 - Código: I-06 - Objeto: Caixa de inspeção ou gordura ou passagem - Requisito: Parte de Andar."
@@ -18612,7 +18612,7 @@ Ontologia:
         nome: Req_CAI_036
         classe: BR.I.Esgotos.Caixa
         Fatos:
-          é.pertencente.a: "BR_Req_de_ESG_Caix"
+          é.pertencente.a: "BR_Req_de_ESG_Caixas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F2 - Código: I-06 - Objeto: Caixa de inspeção ou gordura ou passagem - Requisito: Parte de Andar."
@@ -18632,7 +18632,7 @@ Ontologia:
         nome: Req_CAI_037
         classe: BR.I.Esgotos.Caixa
         Fatos:
-          é.pertencente.a: "BR_Req_de_ESG_Caix"
+          é.pertencente.a: "BR_Req_de_ESG_Caixas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F3 - Código: I-06 - Objeto: Caixa de inspeção ou gordura ou passagem - Requisito: Parte de Andar."
@@ -18652,7 +18652,7 @@ Ontologia:
         nome: Req_CAI_038
         classe: BR.I.Esgotos.Caixa
         Fatos:
-          é.pertencente.a: "BR_Req_de_ESG_Caix"
+          é.pertencente.a: "BR_Req_de_ESG_Caixas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F4 - Código: I-06 - Objeto: Caixa de inspeção ou gordura ou passagem - Requisito: Parte de Andar."
@@ -18672,7 +18672,7 @@ Ontologia:
         nome: Req_CAI_039
         classe: BR.I.Esgotos.Caixa
         Fatos:
-          é.pertencente.a: "BR_Req_de_ESG_Caix"
+          é.pertencente.a: "BR_Req_de_ESG_Caixas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-06 - Objeto: Caixa de inspeção ou gordura ou passagem - Requisito: Parte de Andar."
@@ -18692,7 +18692,7 @@ Ontologia:
         nome: Req_CAI_040
         classe: BR.I.Esgotos.Caixa
         Fatos:
-          é.pertencente.a: "BR_Req_de_ESG_Caix"
+          é.pertencente.a: "BR_Req_de_ESG_Caixas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-06 - Objeto: Caixa de inspeção ou gordura ou passagem - Requisito: Parte de Andar."
@@ -18712,7 +18712,7 @@ Ontologia:
         nome: Req_CAI_041
         classe: BR.I.Esgotos.Caixa
         Fatos:
-          é.pertencente.a: "BR_Req_de_ESG_Caix"
+          é.pertencente.a: "BR_Req_de_ESG_Caixas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F7 - Código: I-06 - Objeto: Caixa de inspeção ou gordura ou passagem - Requisito: Parte de Andar."
@@ -18732,7 +18732,7 @@ Ontologia:
         nome: Req_CAI_042
         classe: BR.I.Esgotos.Caixa
         Fatos:
-          é.pertencente.a: "BR_Req_de_ESG_Caix"
+          é.pertencente.a: "BR_Req_de_ESG_Caixas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F0 - Código: I-06 - Objeto: Caixa de inspeção ou gordura ou passagem - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
@@ -18752,7 +18752,7 @@ Ontologia:
         nome: Req_CAI_043
         classe: BR.I.Esgotos.Caixa
         Fatos:
-          é.pertencente.a: "BR_Req_de_ESG_Caix"
+          é.pertencente.a: "BR_Req_de_ESG_Caixas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F3 - Código: I-06 - Objeto: Caixa de inspeção ou gordura ou passagem - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
@@ -18772,7 +18772,7 @@ Ontologia:
         nome: Req_CAI_044
         classe: BR.I.Esgotos.Caixa
         Fatos:
-          é.pertencente.a: "BR_Req_de_ESG_Caix"
+          é.pertencente.a: "BR_Req_de_ESG_Caixas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F4 - Código: I-06 - Objeto: Caixa de inspeção ou gordura ou passagem - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
@@ -18792,7 +18792,7 @@ Ontologia:
         nome: Req_CAI_045
         classe: BR.I.Esgotos.Caixa
         Fatos:
-          é.pertencente.a: "BR_Req_de_ESG_Caix"
+          é.pertencente.a: "BR_Req_de_ESG_Caixas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-06 - Objeto: Caixa de inspeção ou gordura ou passagem - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
@@ -18812,7 +18812,7 @@ Ontologia:
         nome: Req_CAI_046
         classe: BR.I.Esgotos.Caixa
         Fatos:
-          é.pertencente.a: "BR_Req_de_ESG_Caix"
+          é.pertencente.a: "BR_Req_de_ESG_Caixas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-06 - Objeto: Caixa de inspeção ou gordura ou passagem - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
@@ -18832,7 +18832,7 @@ Ontologia:
         nome: Req_CAI_047
         classe: BR.I.Esgotos.Caixa
         Fatos:
-          é.pertencente.a: "BR_Req_de_ESG_Caix"
+          é.pertencente.a: "BR_Req_de_ESG_Caixas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F7 - Código: I-06 - Objeto: Caixa de inspeção ou gordura ou passagem - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
@@ -18852,7 +18852,7 @@ Ontologia:
         nome: Req_CAI_048
         classe: BR.I.Esgotos.Caixa
         Fatos:
-          é.pertencente.a: "BR_Req_de_ESG_Caix"
+          é.pertencente.a: "BR_Req_de_ESG_Caixas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F3 - Código: I-06 - Objeto: Caixa de inspeção ou gordura ou passagem - Requisito: Name do tipo conferido no quadro de esquadrias/equipamentos - IDS 1.0 não expressa exigência de tipo com nome livre de forma útil."
@@ -18872,7 +18872,7 @@ Ontologia:
         nome: Req_CAI_049
         classe: BR.I.Esgotos.Caixa
         Fatos:
-          é.pertencente.a: "BR_Req_de_ESG_Caix"
+          é.pertencente.a: "BR_Req_de_ESG_Caixas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F4 - Código: I-06 - Objeto: Caixa de inspeção ou gordura ou passagem - Requisito: Name do tipo conferido no quadro de esquadrias/equipamentos - IDS 1.0 não expressa exigência de tipo com nome livre de forma útil."
@@ -18892,7 +18892,7 @@ Ontologia:
         nome: Req_CAI_050
         classe: BR.I.Esgotos.Caixa
         Fatos:
-          é.pertencente.a: "BR_Req_de_ESG_Caix"
+          é.pertencente.a: "BR_Req_de_ESG_Caixas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-06 - Objeto: Caixa de inspeção ou gordura ou passagem - Requisito: Name do tipo conferido no quadro de esquadrias/equipamentos - IDS 1.0 não expressa exigência de tipo com nome livre de forma útil."
@@ -18912,7 +18912,7 @@ Ontologia:
         nome: Req_CAI_051
         classe: BR.I.Esgotos.Caixa
         Fatos:
-          é.pertencente.a: "BR_Req_de_ESG_Caix"
+          é.pertencente.a: "BR_Req_de_ESG_Caixas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-06 - Objeto: Caixa de inspeção ou gordura ou passagem - Requisito: Name do tipo conferido no quadro de esquadrias/equipamentos - IDS 1.0 não expressa exigência de tipo com nome livre de forma útil."
@@ -18932,7 +18932,7 @@ Ontologia:
         nome: Req_CAI_052
         classe: BR.I.Esgotos.Caixa
         Fatos:
-          é.pertencente.a: "BR_Req_de_ESG_Caix"
+          é.pertencente.a: "BR_Req_de_ESG_Caixas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F7 - Código: I-06 - Objeto: Caixa de inspeção ou gordura ou passagem - Requisito: Name do tipo conferido no quadro de esquadrias/equipamentos - IDS 1.0 não expressa exigência de tipo com nome livre de forma útil."
@@ -18965,7 +18965,7 @@ Ontologia:
         nome: Req_ESG_001
         classe: BR.I.Esgotos.Tubo
         Fatos:
-          é.pertencente.a: "BR_Req_de_ESG_Tubo"
+          é.pertencente.a: "BR_Req_de_TUB_Esgotos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F3 - Código: I-05 - Objeto: Tubulação de esgoto ou pluvial - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15) - Verificar por IDS complementar."
@@ -18987,7 +18987,7 @@ Ontologia:
         nome: Req_ESG_002
         classe: BR.I.Esgotos.Tubo
         Fatos:
-          é.pertencente.a: "BR_Req_de_ESG_Tubo"
+          é.pertencente.a: "BR_Req_de_TUB_Esgotos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F4 - Código: I-05 - Objeto: Tubulação de esgoto ou pluvial - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15) - Verificar por IDS complementar."
@@ -19009,7 +19009,7 @@ Ontologia:
         nome: Req_ESG_003
         classe: BR.I.Esgotos.Tubo
         Fatos:
-          é.pertencente.a: "BR_Req_de_ESG_Tubo"
+          é.pertencente.a: "BR_Req_de_TUB_Esgotos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-05 - Objeto: Tubulação de esgoto ou pluvial - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15) - Verificar por IDS complementar."
@@ -19031,7 +19031,7 @@ Ontologia:
         nome: Req_ESG_004
         classe: BR.I.Esgotos.Tubo
         Fatos:
-          é.pertencente.a: "BR_Req_de_ESG_Tubo"
+          é.pertencente.a: "BR_Req_de_TUB_Esgotos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-05 - Objeto: Tubulação de esgoto ou pluvial - Requisito: Só com U-10 ativado (RQ-10.14) - Verificar por IDS complementar."
@@ -19053,7 +19053,7 @@ Ontologia:
         nome: Req_ESG_005
         classe: BR.I.Esgotos.Tubo
         Fatos:
-          é.pertencente.a: "BR_Req_de_ESG_Tubo"
+          é.pertencente.a: "BR_Req_de_TUB_Esgotos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-05 - Objeto: Tubulação de esgoto ou pluvial - Requisito: Só com U-10 ativado (RQ-10.14) - Verificar por IDS complementar."
@@ -19075,7 +19075,7 @@ Ontologia:
         nome: Req_ESG_006
         classe: BR.I.Esgotos.Tubo
         Fatos:
-          é.pertencente.a: "BR_Req_de_ESG_Tubo"
+          é.pertencente.a: "BR_Req_de_TUB_Esgotos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-05 - Objeto: Tubulação de esgoto ou pluvial - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15) - Verificar por IDS complementar."
@@ -19097,7 +19097,7 @@ Ontologia:
         nome: Req_ESG_007
         classe: BR.I.Esgotos.Tubo
         Fatos:
-          é.pertencente.a: "BR_Req_de_ESG_Tubo"
+          é.pertencente.a: "BR_Req_de_TUB_Esgotos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-05 - Objeto: Tubulação de esgoto ou pluvial - Requisito: Só com U-10 ativado (RQ-10.14) - Verificar por IDS complementar."
@@ -19119,7 +19119,7 @@ Ontologia:
         nome: Req_ESG_008
         classe: BR.I.Esgotos.Tubo
         Fatos:
-          é.pertencente.a: "BR_Req_de_ESG_Tubo"
+          é.pertencente.a: "BR_Req_de_TUB_Esgotos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-05 - Objeto: Tubulação de esgoto ou pluvial - Requisito: Só com U-10 ativado (RQ-10.14) - Verificar por IDS complementar."
@@ -19141,7 +19141,7 @@ Ontologia:
         nome: Req_ESG_009
         classe: BR.I.Esgotos.Tubo
         Fatos:
-          é.pertencente.a: "BR_Req_de_ESG_Tubo"
+          é.pertencente.a: "BR_Req_de_TUB_Esgotos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F0 - Código: I-05 - Objeto: Tubulação de esgoto ou pluvial - Requisito: GlobalId exigido - Verificação técnica."
@@ -19161,7 +19161,7 @@ Ontologia:
         nome: Req_ESG_010
         classe: BR.I.Esgotos.Tubo
         Fatos:
-          é.pertencente.a: "BR_Req_de_ESG_Tubo"
+          é.pertencente.a: "BR_Req_de_TUB_Esgotos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F0 - Código: I-05 - Objeto: Tubulação de esgoto ou pluvial - Requisito: Atributo exigido."
@@ -19181,7 +19181,7 @@ Ontologia:
         nome: Req_ESG_011
         classe: BR.I.Esgotos.Tubo
         Fatos:
-          é.pertencente.a: "BR_Req_de_ESG_Tubo"
+          é.pertencente.a: "BR_Req_de_TUB_Esgotos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F0 - Código: I-05 - Objeto: Tubulação de esgoto ou pluvial - Requisito: Atributo exigido."
@@ -19201,7 +19201,7 @@ Ontologia:
         nome: Req_ESG_012
         classe: BR.I.Esgotos.Tubo
         Fatos:
-          é.pertencente.a: "BR_Req_de_ESG_Tubo"
+          é.pertencente.a: "BR_Req_de_TUB_Esgotos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F2 - Código: I-05 - Objeto: Tubulação de esgoto ou pluvial - Requisito: GlobalId exigido - Verificação técnica."
@@ -19221,7 +19221,7 @@ Ontologia:
         nome: Req_ESG_013
         classe: BR.I.Esgotos.Tubo
         Fatos:
-          é.pertencente.a: "BR_Req_de_ESG_Tubo"
+          é.pertencente.a: "BR_Req_de_TUB_Esgotos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F2 - Código: I-05 - Objeto: Tubulação de esgoto ou pluvial - Requisito: Atributo exigido."
@@ -19241,7 +19241,7 @@ Ontologia:
         nome: Req_ESG_014
         classe: BR.I.Esgotos.Tubo
         Fatos:
-          é.pertencente.a: "BR_Req_de_ESG_Tubo"
+          é.pertencente.a: "BR_Req_de_TUB_Esgotos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F3 - Código: I-05 - Objeto: Tubulação de esgoto ou pluvial - Requisito: GlobalId exigido - Verificação técnica."
@@ -19261,7 +19261,7 @@ Ontologia:
         nome: Req_ESG_015
         classe: BR.I.Esgotos.Tubo
         Fatos:
-          é.pertencente.a: "BR_Req_de_ESG_Tubo"
+          é.pertencente.a: "BR_Req_de_TUB_Esgotos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F3 - Código: I-05 - Objeto: Tubulação de esgoto ou pluvial - Requisito: Atributo exigido."
@@ -19281,7 +19281,7 @@ Ontologia:
         nome: Req_ESG_016
         classe: BR.I.Esgotos.Tubo
         Fatos:
-          é.pertencente.a: "BR_Req_de_ESG_Tubo"
+          é.pertencente.a: "BR_Req_de_TUB_Esgotos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F3 - Código: I-05 - Objeto: Tubulação de esgoto ou pluvial - Requisito: Atributo exigido."
@@ -19301,7 +19301,7 @@ Ontologia:
         nome: Req_ESG_017
         classe: BR.I.Esgotos.Tubo
         Fatos:
-          é.pertencente.a: "BR_Req_de_ESG_Tubo"
+          é.pertencente.a: "BR_Req_de_TUB_Esgotos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F4 - Código: I-05 - Objeto: Tubulação de esgoto ou pluvial - Requisito: GlobalId exigido - Verificação técnica."
@@ -19321,7 +19321,7 @@ Ontologia:
         nome: Req_ESG_018
         classe: BR.I.Esgotos.Tubo
         Fatos:
-          é.pertencente.a: "BR_Req_de_ESG_Tubo"
+          é.pertencente.a: "BR_Req_de_TUB_Esgotos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F4 - Código: I-05 - Objeto: Tubulação de esgoto ou pluvial - Requisito: Atributo exigido."
@@ -19341,7 +19341,7 @@ Ontologia:
         nome: Req_ESG_019
         classe: BR.I.Esgotos.Tubo
         Fatos:
-          é.pertencente.a: "BR_Req_de_ESG_Tubo"
+          é.pertencente.a: "BR_Req_de_TUB_Esgotos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F4 - Código: I-05 - Objeto: Tubulação de esgoto ou pluvial - Requisito: Atributo exigido."
@@ -19361,7 +19361,7 @@ Ontologia:
         nome: Req_ESG_020
         classe: BR.I.Esgotos.Tubo
         Fatos:
-          é.pertencente.a: "BR_Req_de_ESG_Tubo"
+          é.pertencente.a: "BR_Req_de_TUB_Esgotos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-05 - Objeto: Tubulação de esgoto ou pluvial - Requisito: GlobalId exigido - Verificação técnica."
@@ -19381,7 +19381,7 @@ Ontologia:
         nome: Req_ESG_021
         classe: BR.I.Esgotos.Tubo
         Fatos:
-          é.pertencente.a: "BR_Req_de_ESG_Tubo"
+          é.pertencente.a: "BR_Req_de_TUB_Esgotos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-05 - Objeto: Tubulação de esgoto ou pluvial - Requisito: Atributo exigido."
@@ -19401,7 +19401,7 @@ Ontologia:
         nome: Req_ESG_022
         classe: BR.I.Esgotos.Tubo
         Fatos:
-          é.pertencente.a: "BR_Req_de_ESG_Tubo"
+          é.pertencente.a: "BR_Req_de_TUB_Esgotos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-05 - Objeto: Tubulação de esgoto ou pluvial - Requisito: Atributo exigido."
@@ -19421,7 +19421,7 @@ Ontologia:
         nome: Req_ESG_023
         classe: BR.I.Esgotos.Tubo
         Fatos:
-          é.pertencente.a: "BR_Req_de_ESG_Tubo"
+          é.pertencente.a: "BR_Req_de_TUB_Esgotos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-05 - Objeto: Tubulação de esgoto ou pluvial - Requisito: GlobalId exigido - Verificação técnica."
@@ -19441,7 +19441,7 @@ Ontologia:
         nome: Req_ESG_024
         classe: BR.I.Esgotos.Tubo
         Fatos:
-          é.pertencente.a: "BR_Req_de_ESG_Tubo"
+          é.pertencente.a: "BR_Req_de_TUB_Esgotos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-05 - Objeto: Tubulação de esgoto ou pluvial - Requisito: Atributo exigido."
@@ -19461,7 +19461,7 @@ Ontologia:
         nome: Req_ESG_025
         classe: BR.I.Esgotos.Tubo
         Fatos:
-          é.pertencente.a: "BR_Req_de_ESG_Tubo"
+          é.pertencente.a: "BR_Req_de_TUB_Esgotos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-05 - Objeto: Tubulação de esgoto ou pluvial - Requisito: Atributo exigido."
@@ -19481,7 +19481,7 @@ Ontologia:
         nome: Req_ESG_026
         classe: BR.I.Esgotos.Tubo
         Fatos:
-          é.pertencente.a: "BR_Req_de_ESG_Tubo"
+          é.pertencente.a: "BR_Req_de_TUB_Esgotos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F7 - Código: I-05 - Objeto: Tubulação de esgoto ou pluvial - Requisito: GlobalId exigido - Verificação técnica."
@@ -19501,7 +19501,7 @@ Ontologia:
         nome: Req_ESG_027
         classe: BR.I.Esgotos.Tubo
         Fatos:
-          é.pertencente.a: "BR_Req_de_ESG_Tubo"
+          é.pertencente.a: "BR_Req_de_TUB_Esgotos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F7 - Código: I-05 - Objeto: Tubulação de esgoto ou pluvial - Requisito: Atributo exigido."
@@ -19521,7 +19521,7 @@ Ontologia:
         nome: Req_ESG_028
         classe: BR.I.Esgotos.Tubo
         Fatos:
-          é.pertencente.a: "BR_Req_de_ESG_Tubo"
+          é.pertencente.a: "BR_Req_de_TUB_Esgotos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F7 - Código: I-05 - Objeto: Tubulação de esgoto ou pluvial - Requisito: Atributo exigido."
@@ -19541,7 +19541,7 @@ Ontologia:
         nome: Req_ESG_029
         classe: BR.I.Esgotos.Tubo
         Fatos:
-          é.pertencente.a: "BR_Req_de_ESG_Tubo"
+          é.pertencente.a: "BR_Req_de_TUB_Esgotos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F0 - Código: I-05 - Objeto: Tubulação de esgoto ou pluvial - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
@@ -19560,7 +19560,7 @@ Ontologia:
         nome: Req_ESG_030
         classe: BR.I.Esgotos.Tubo
         Fatos:
-          é.pertencente.a: "BR_Req_de_ESG_Tubo"
+          é.pertencente.a: "BR_Req_de_TUB_Esgotos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F3 - Código: I-05 - Objeto: Tubulação de esgoto ou pluvial - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
@@ -19579,7 +19579,7 @@ Ontologia:
         nome: Req_ESG_031
         classe: BR.I.Esgotos.Tubo
         Fatos:
-          é.pertencente.a: "BR_Req_de_ESG_Tubo"
+          é.pertencente.a: "BR_Req_de_TUB_Esgotos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F4 - Código: I-05 - Objeto: Tubulação de esgoto ou pluvial - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
@@ -19598,7 +19598,7 @@ Ontologia:
         nome: Req_ESG_032
         classe: BR.I.Esgotos.Tubo
         Fatos:
-          é.pertencente.a: "BR_Req_de_ESG_Tubo"
+          é.pertencente.a: "BR_Req_de_TUB_Esgotos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-05 - Objeto: Tubulação de esgoto ou pluvial - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
@@ -19617,7 +19617,7 @@ Ontologia:
         nome: Req_ESG_033
         classe: BR.I.Esgotos.Tubo
         Fatos:
-          é.pertencente.a: "BR_Req_de_ESG_Tubo"
+          é.pertencente.a: "BR_Req_de_TUB_Esgotos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-05 - Objeto: Tubulação de esgoto ou pluvial - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
@@ -19636,7 +19636,7 @@ Ontologia:
         nome: Req_ESG_034
         classe: BR.I.Esgotos.Tubo
         Fatos:
-          é.pertencente.a: "BR_Req_de_ESG_Tubo"
+          é.pertencente.a: "BR_Req_de_TUB_Esgotos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F7 - Código: I-05 - Objeto: Tubulação de esgoto ou pluvial - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
@@ -19655,7 +19655,7 @@ Ontologia:
         nome: Req_ESG_035
         classe: BR.I.Esgotos.Tubo
         Fatos:
-          é.pertencente.a: "BR_Req_de_ESG_Tubo"
+          é.pertencente.a: "BR_Req_de_TUB_Esgotos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F0 - Código: I-05 - Objeto: Tubulação de esgoto ou pluvial - Requisito: Parte de Andar."
@@ -19675,7 +19675,7 @@ Ontologia:
         nome: Req_ESG_036
         classe: BR.I.Esgotos.Tubo
         Fatos:
-          é.pertencente.a: "BR_Req_de_ESG_Tubo"
+          é.pertencente.a: "BR_Req_de_TUB_Esgotos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F2 - Código: I-05 - Objeto: Tubulação de esgoto ou pluvial - Requisito: Parte de Andar."
@@ -19695,7 +19695,7 @@ Ontologia:
         nome: Req_ESG_037
         classe: BR.I.Esgotos.Tubo
         Fatos:
-          é.pertencente.a: "BR_Req_de_ESG_Tubo"
+          é.pertencente.a: "BR_Req_de_TUB_Esgotos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F3 - Código: I-05 - Objeto: Tubulação de esgoto ou pluvial - Requisito: Parte de Andar."
@@ -19715,7 +19715,7 @@ Ontologia:
         nome: Req_ESG_038
         classe: BR.I.Esgotos.Tubo
         Fatos:
-          é.pertencente.a: "BR_Req_de_ESG_Tubo"
+          é.pertencente.a: "BR_Req_de_TUB_Esgotos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F4 - Código: I-05 - Objeto: Tubulação de esgoto ou pluvial - Requisito: Parte de Andar."
@@ -19735,7 +19735,7 @@ Ontologia:
         nome: Req_ESG_039
         classe: BR.I.Esgotos.Tubo
         Fatos:
-          é.pertencente.a: "BR_Req_de_ESG_Tubo"
+          é.pertencente.a: "BR_Req_de_TUB_Esgotos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-05 - Objeto: Tubulação de esgoto ou pluvial - Requisito: Parte de Andar."
@@ -19755,7 +19755,7 @@ Ontologia:
         nome: Req_ESG_040
         classe: BR.I.Esgotos.Tubo
         Fatos:
-          é.pertencente.a: "BR_Req_de_ESG_Tubo"
+          é.pertencente.a: "BR_Req_de_TUB_Esgotos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-05 - Objeto: Tubulação de esgoto ou pluvial - Requisito: Parte de Andar."
@@ -19775,7 +19775,7 @@ Ontologia:
         nome: Req_ESG_041
         classe: BR.I.Esgotos.Tubo
         Fatos:
-          é.pertencente.a: "BR_Req_de_ESG_Tubo"
+          é.pertencente.a: "BR_Req_de_TUB_Esgotos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F7 - Código: I-05 - Objeto: Tubulação de esgoto ou pluvial - Requisito: Parte de Andar."
@@ -19795,7 +19795,7 @@ Ontologia:
         nome: Req_ESG_042
         classe: BR.I.Esgotos.Tubo
         Fatos:
-          é.pertencente.a: "BR_Req_de_ESG_Tubo"
+          é.pertencente.a: "BR_Req_de_TUB_Esgotos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F0 - Código: I-05 - Objeto: Tubulação de esgoto ou pluvial - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
@@ -19815,7 +19815,7 @@ Ontologia:
         nome: Req_ESG_043
         classe: BR.I.Esgotos.Tubo
         Fatos:
-          é.pertencente.a: "BR_Req_de_ESG_Tubo"
+          é.pertencente.a: "BR_Req_de_TUB_Esgotos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F3 - Código: I-05 - Objeto: Tubulação de esgoto ou pluvial - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
@@ -19835,7 +19835,7 @@ Ontologia:
         nome: Req_ESG_044
         classe: BR.I.Esgotos.Tubo
         Fatos:
-          é.pertencente.a: "BR_Req_de_ESG_Tubo"
+          é.pertencente.a: "BR_Req_de_TUB_Esgotos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F4 - Código: I-05 - Objeto: Tubulação de esgoto ou pluvial - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
@@ -19855,7 +19855,7 @@ Ontologia:
         nome: Req_ESG_045
         classe: BR.I.Esgotos.Tubo
         Fatos:
-          é.pertencente.a: "BR_Req_de_ESG_Tubo"
+          é.pertencente.a: "BR_Req_de_TUB_Esgotos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-05 - Objeto: Tubulação de esgoto ou pluvial - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
@@ -19875,7 +19875,7 @@ Ontologia:
         nome: Req_ESG_046
         classe: BR.I.Esgotos.Tubo
         Fatos:
-          é.pertencente.a: "BR_Req_de_ESG_Tubo"
+          é.pertencente.a: "BR_Req_de_TUB_Esgotos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-05 - Objeto: Tubulação de esgoto ou pluvial - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
@@ -19895,7 +19895,7 @@ Ontologia:
         nome: Req_ESG_047
         classe: BR.I.Esgotos.Tubo
         Fatos:
-          é.pertencente.a: "BR_Req_de_ESG_Tubo"
+          é.pertencente.a: "BR_Req_de_TUB_Esgotos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F7 - Código: I-05 - Objeto: Tubulação de esgoto ou pluvial - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
@@ -19915,7 +19915,7 @@ Ontologia:
         nome: Req_ESG_048
         classe: BR.I.Esgotos.Tubo
         Fatos:
-          é.pertencente.a: "BR_Req_de_ESG_Tubo"
+          é.pertencente.a: "BR_Req_de_TUB_Esgotos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F3 - Código: I-05 - Objeto: Tubulação de esgoto ou pluvial - Requisito: Propriedade NominalDiameter."
@@ -19937,7 +19937,7 @@ Ontologia:
         nome: Req_ESG_049
         classe: BR.I.Esgotos.Tubo
         Fatos:
-          é.pertencente.a: "BR_Req_de_ESG_Tubo"
+          é.pertencente.a: "BR_Req_de_TUB_Esgotos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F4 - Código: I-05 - Objeto: Tubulação de esgoto ou pluvial - Requisito: Propriedade NominalDiameter."
@@ -19959,7 +19959,7 @@ Ontologia:
         nome: Req_ESG_050
         classe: BR.I.Esgotos.Tubo
         Fatos:
-          é.pertencente.a: "BR_Req_de_ESG_Tubo"
+          é.pertencente.a: "BR_Req_de_TUB_Esgotos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-05 - Objeto: Tubulação de esgoto ou pluvial - Requisito: Propriedade NominalDiameter."
@@ -19981,7 +19981,7 @@ Ontologia:
         nome: Req_ESG_051
         classe: BR.I.Esgotos.Tubo
         Fatos:
-          é.pertencente.a: "BR_Req_de_ESG_Tubo"
+          é.pertencente.a: "BR_Req_de_TUB_Esgotos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-05 - Objeto: Tubulação de esgoto ou pluvial - Requisito: Propriedade NominalDiameter."
@@ -20003,7 +20003,7 @@ Ontologia:
         nome: Req_ESG_052
         classe: BR.I.Esgotos.Tubo
         Fatos:
-          é.pertencente.a: "BR_Req_de_ESG_Tubo"
+          é.pertencente.a: "BR_Req_de_TUB_Esgotos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F3 - Código: I-05 - Objeto: Tubulação de esgoto ou pluvial - Requisito: Propriedade Length."
@@ -20025,7 +20025,7 @@ Ontologia:
         nome: Req_ESG_053
         classe: BR.I.Esgotos.Tubo
         Fatos:
-          é.pertencente.a: "BR_Req_de_ESG_Tubo"
+          é.pertencente.a: "BR_Req_de_TUB_Esgotos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F4 - Código: I-05 - Objeto: Tubulação de esgoto ou pluvial - Requisito: Propriedade Length."
@@ -20047,7 +20047,7 @@ Ontologia:
         nome: Req_ESG_054
         classe: BR.I.Esgotos.Tubo
         Fatos:
-          é.pertencente.a: "BR_Req_de_ESG_Tubo"
+          é.pertencente.a: "BR_Req_de_TUB_Esgotos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-05 - Objeto: Tubulação de esgoto ou pluvial - Requisito: Propriedade Length."
@@ -20069,7 +20069,7 @@ Ontologia:
         nome: Req_ESG_055
         classe: BR.I.Esgotos.Tubo
         Fatos:
-          é.pertencente.a: "BR_Req_de_ESG_Tubo"
+          é.pertencente.a: "BR_Req_de_TUB_Esgotos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-05 - Objeto: Tubulação de esgoto ou pluvial - Requisito: Propriedade Length."
@@ -20091,7 +20091,7 @@ Ontologia:
         nome: Req_ESG_056
         classe: BR.I.Esgotos.Tubo
         Fatos:
-          é.pertencente.a: "BR_Req_de_ESG_Tubo"
+          é.pertencente.a: "BR_Req_de_TUB_Esgotos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F3 - Código: I-05 - Objeto: Tubulação de esgoto ou pluvial - Requisito: Parte de um sistema de distribuição."
@@ -20113,7 +20113,7 @@ Ontologia:
         nome: Req_ESG_057
         classe: BR.I.Esgotos.Tubo
         Fatos:
-          é.pertencente.a: "BR_Req_de_ESG_Tubo"
+          é.pertencente.a: "BR_Req_de_TUB_Esgotos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F4 - Código: I-05 - Objeto: Tubulação de esgoto ou pluvial - Requisito: Parte de um sistema de distribuição."
@@ -20135,7 +20135,7 @@ Ontologia:
         nome: Req_ESG_058
         classe: BR.I.Esgotos.Tubo
         Fatos:
-          é.pertencente.a: "BR_Req_de_ESG_Tubo"
+          é.pertencente.a: "BR_Req_de_TUB_Esgotos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-05 - Objeto: Tubulação de esgoto ou pluvial - Requisito: Parte de um sistema de distribuição."
@@ -20157,7 +20157,7 @@ Ontologia:
         nome: Req_ESG_059
         classe: BR.I.Esgotos.Tubo
         Fatos:
-          é.pertencente.a: "BR_Req_de_ESG_Tubo"
+          é.pertencente.a: "BR_Req_de_TUB_Esgotos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-05 - Objeto: Tubulação de esgoto ou pluvial - Requisito: Parte de um sistema de distribuição."
@@ -20179,7 +20179,7 @@ Ontologia:
         nome: Req_ESG_060
         classe: BR.I.Esgotos.Tubo
         Fatos:
-          é.pertencente.a: "BR_Req_de_ESG_Tubo"
+          é.pertencente.a: "BR_Req_de_TUB_Esgotos"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F7 - Código: I-05 - Objeto: Tubulação de esgoto ou pluvial - Requisito: Parte de um sistema de distribuição."
@@ -20214,7 +20214,7 @@ Ontologia:
         nome: Req_CNX_001
         classe: BR.I.Hidráulica.Conexão
         Fatos:
-          é.pertencente.a: "BR_Req_de_Conexão"
+          é.pertencente.a: "BR_Req_de_TUB_Conexões"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F3 - Código: I-02 - Objeto: Conexão hidráulica - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15) - Verificar por IDS complementar."
@@ -20235,7 +20235,7 @@ Ontologia:
         nome: Req_CNX_002
         classe: BR.I.Hidráulica.Conexão
         Fatos:
-          é.pertencente.a: "BR_Req_de_Conexão"
+          é.pertencente.a: "BR_Req_de_TUB_Conexões"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F4 - Código: I-02 - Objeto: Conexão hidráulica - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15) - Verificar por IDS complementar."
@@ -20256,7 +20256,7 @@ Ontologia:
         nome: Req_CNX_003
         classe: BR.I.Hidráulica.Conexão
         Fatos:
-          é.pertencente.a: "BR_Req_de_Conexão"
+          é.pertencente.a: "BR_Req_de_TUB_Conexões"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-02 - Objeto: Conexão hidráulica - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15) - Verificar por IDS complementar."
@@ -20277,7 +20277,7 @@ Ontologia:
         nome: Req_CNX_004
         classe: BR.I.Hidráulica.Conexão
         Fatos:
-          é.pertencente.a: "BR_Req_de_Conexão"
+          é.pertencente.a: "BR_Req_de_TUB_Conexões"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-02 - Objeto: Conexão hidráulica - Requisito: Só com U-10 ativado (RQ-10.14) - Verificar por IDS complementar."
@@ -20298,7 +20298,7 @@ Ontologia:
         nome: Req_CNX_005
         classe: BR.I.Hidráulica.Conexão
         Fatos:
-          é.pertencente.a: "BR_Req_de_Conexão"
+          é.pertencente.a: "BR_Req_de_TUB_Conexões"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-02 - Objeto: Conexão hidráulica - Requisito: Só com U-10 ativado (RQ-10.14) - Verificar por IDS complementar."
@@ -20319,7 +20319,7 @@ Ontologia:
         nome: Req_CNX_006
         classe: BR.I.Hidráulica.Conexão
         Fatos:
-          é.pertencente.a: "BR_Req_de_Conexão"
+          é.pertencente.a: "BR_Req_de_TUB_Conexões"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-02 - Objeto: Conexão hidráulica - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15) - Verificar por IDS complementar."
@@ -20340,7 +20340,7 @@ Ontologia:
         nome: Req_CNX_007
         classe: BR.I.Hidráulica.Conexão
         Fatos:
-          é.pertencente.a: "BR_Req_de_Conexão"
+          é.pertencente.a: "BR_Req_de_TUB_Conexões"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-02 - Objeto: Conexão hidráulica - Requisito: Só com U-10 ativado (RQ-10.14) - Verificar por IDS complementar."
@@ -20361,7 +20361,7 @@ Ontologia:
         nome: Req_CNX_008
         classe: BR.I.Hidráulica.Conexão
         Fatos:
-          é.pertencente.a: "BR_Req_de_Conexão"
+          é.pertencente.a: "BR_Req_de_TUB_Conexões"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-02 - Objeto: Conexão hidráulica - Requisito: Só com U-10 ativado (RQ-10.14) - Verificar por IDS complementar."
@@ -20382,7 +20382,7 @@ Ontologia:
         nome: Req_CNX_009
         classe: BR.I.Hidráulica.Conexão
         Fatos:
-          é.pertencente.a: "BR_Req_de_Conexão"
+          é.pertencente.a: "BR_Req_de_TUB_Conexões"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F0 - Código: I-02 - Objeto: Conexão hidráulica - Requisito: GlobalId exigido - Verificação técnica."
@@ -20401,7 +20401,7 @@ Ontologia:
         nome: Req_CNX_010
         classe: BR.I.Hidráulica.Conexão
         Fatos:
-          é.pertencente.a: "BR_Req_de_Conexão"
+          é.pertencente.a: "BR_Req_de_TUB_Conexões"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F0 - Código: I-02 - Objeto: Conexão hidráulica - Requisito: Atributo exigido."
@@ -20420,7 +20420,7 @@ Ontologia:
         nome: Req_CNX_011
         classe: BR.I.Hidráulica.Conexão
         Fatos:
-          é.pertencente.a: "BR_Req_de_Conexão"
+          é.pertencente.a: "BR_Req_de_TUB_Conexões"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F0 - Código: I-02 - Objeto: Conexão hidráulica - Requisito: Atributo exigido."
@@ -20439,7 +20439,7 @@ Ontologia:
         nome: Req_CNX_012
         classe: BR.I.Hidráulica.Conexão
         Fatos:
-          é.pertencente.a: "BR_Req_de_Conexão"
+          é.pertencente.a: "BR_Req_de_TUB_Conexões"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F2 - Código: I-02 - Objeto: Conexão hidráulica - Requisito: GlobalId exigido - Verificação técnica."
@@ -20458,7 +20458,7 @@ Ontologia:
         nome: Req_CNX_013
         classe: BR.I.Hidráulica.Conexão
         Fatos:
-          é.pertencente.a: "BR_Req_de_Conexão"
+          é.pertencente.a: "BR_Req_de_TUB_Conexões"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F2 - Código: I-02 - Objeto: Conexão hidráulica - Requisito: Atributo exigido."
@@ -20477,7 +20477,7 @@ Ontologia:
         nome: Req_CNX_014
         classe: BR.I.Hidráulica.Conexão
         Fatos:
-          é.pertencente.a: "BR_Req_de_Conexão"
+          é.pertencente.a: "BR_Req_de_TUB_Conexões"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F3 - Código: I-02 - Objeto: Conexão hidráulica - Requisito: GlobalId exigido - Verificação técnica."
@@ -20496,7 +20496,7 @@ Ontologia:
         nome: Req_CNX_015
         classe: BR.I.Hidráulica.Conexão
         Fatos:
-          é.pertencente.a: "BR_Req_de_Conexão"
+          é.pertencente.a: "BR_Req_de_TUB_Conexões"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F3 - Código: I-02 - Objeto: Conexão hidráulica - Requisito: Atributo exigido."
@@ -20515,7 +20515,7 @@ Ontologia:
         nome: Req_CNX_016
         classe: BR.I.Hidráulica.Conexão
         Fatos:
-          é.pertencente.a: "BR_Req_de_Conexão"
+          é.pertencente.a: "BR_Req_de_TUB_Conexões"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F3 - Código: I-02 - Objeto: Conexão hidráulica - Requisito: Atributo exigido."
@@ -20534,7 +20534,7 @@ Ontologia:
         nome: Req_CNX_017
         classe: BR.I.Hidráulica.Conexão
         Fatos:
-          é.pertencente.a: "BR_Req_de_Conexão"
+          é.pertencente.a: "BR_Req_de_TUB_Conexões"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F4 - Código: I-02 - Objeto: Conexão hidráulica - Requisito: GlobalId exigido - Verificação técnica."
@@ -20553,7 +20553,7 @@ Ontologia:
         nome: Req_CNX_018
         classe: BR.I.Hidráulica.Conexão
         Fatos:
-          é.pertencente.a: "BR_Req_de_Conexão"
+          é.pertencente.a: "BR_Req_de_TUB_Conexões"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F4 - Código: I-02 - Objeto: Conexão hidráulica - Requisito: Atributo exigido."
@@ -20572,7 +20572,7 @@ Ontologia:
         nome: Req_CNX_019
         classe: BR.I.Hidráulica.Conexão
         Fatos:
-          é.pertencente.a: "BR_Req_de_Conexão"
+          é.pertencente.a: "BR_Req_de_TUB_Conexões"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F4 - Código: I-02 - Objeto: Conexão hidráulica - Requisito: Atributo exigido."
@@ -20591,7 +20591,7 @@ Ontologia:
         nome: Req_CNX_020
         classe: BR.I.Hidráulica.Conexão
         Fatos:
-          é.pertencente.a: "BR_Req_de_Conexão"
+          é.pertencente.a: "BR_Req_de_TUB_Conexões"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-02 - Objeto: Conexão hidráulica - Requisito: GlobalId exigido - Verificação técnica."
@@ -20610,7 +20610,7 @@ Ontologia:
         nome: Req_CNX_021
         classe: BR.I.Hidráulica.Conexão
         Fatos:
-          é.pertencente.a: "BR_Req_de_Conexão"
+          é.pertencente.a: "BR_Req_de_TUB_Conexões"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-02 - Objeto: Conexão hidráulica - Requisito: Atributo exigido."
@@ -20629,7 +20629,7 @@ Ontologia:
         nome: Req_CNX_022
         classe: BR.I.Hidráulica.Conexão
         Fatos:
-          é.pertencente.a: "BR_Req_de_Conexão"
+          é.pertencente.a: "BR_Req_de_TUB_Conexões"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-02 - Objeto: Conexão hidráulica - Requisito: Atributo exigido."
@@ -20648,7 +20648,7 @@ Ontologia:
         nome: Req_CNX_023
         classe: BR.I.Hidráulica.Conexão
         Fatos:
-          é.pertencente.a: "BR_Req_de_Conexão"
+          é.pertencente.a: "BR_Req_de_TUB_Conexões"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-02 - Objeto: Conexão hidráulica - Requisito: GlobalId exigido - Verificação técnica."
@@ -20667,7 +20667,7 @@ Ontologia:
         nome: Req_CNX_024
         classe: BR.I.Hidráulica.Conexão
         Fatos:
-          é.pertencente.a: "BR_Req_de_Conexão"
+          é.pertencente.a: "BR_Req_de_TUB_Conexões"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-02 - Objeto: Conexão hidráulica - Requisito: Atributo exigido."
@@ -20686,7 +20686,7 @@ Ontologia:
         nome: Req_CNX_025
         classe: BR.I.Hidráulica.Conexão
         Fatos:
-          é.pertencente.a: "BR_Req_de_Conexão"
+          é.pertencente.a: "BR_Req_de_TUB_Conexões"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-02 - Objeto: Conexão hidráulica - Requisito: Atributo exigido."
@@ -20705,7 +20705,7 @@ Ontologia:
         nome: Req_CNX_026
         classe: BR.I.Hidráulica.Conexão
         Fatos:
-          é.pertencente.a: "BR_Req_de_Conexão"
+          é.pertencente.a: "BR_Req_de_TUB_Conexões"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F7 - Código: I-02 - Objeto: Conexão hidráulica - Requisito: GlobalId exigido - Verificação técnica."
@@ -20724,7 +20724,7 @@ Ontologia:
         nome: Req_CNX_027
         classe: BR.I.Hidráulica.Conexão
         Fatos:
-          é.pertencente.a: "BR_Req_de_Conexão"
+          é.pertencente.a: "BR_Req_de_TUB_Conexões"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F7 - Código: I-02 - Objeto: Conexão hidráulica - Requisito: Atributo exigido."
@@ -20743,7 +20743,7 @@ Ontologia:
         nome: Req_CNX_028
         classe: BR.I.Hidráulica.Conexão
         Fatos:
-          é.pertencente.a: "BR_Req_de_Conexão"
+          é.pertencente.a: "BR_Req_de_TUB_Conexões"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F7 - Código: I-02 - Objeto: Conexão hidráulica - Requisito: Atributo exigido."
@@ -20762,7 +20762,7 @@ Ontologia:
         nome: Req_CNX_029
         classe: BR.I.Hidráulica.Conexão
         Fatos:
-          é.pertencente.a: "BR_Req_de_Conexão"
+          é.pertencente.a: "BR_Req_de_TUB_Conexões"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F0 - Código: I-02 - Objeto: Conexão hidráulica - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
@@ -20780,7 +20780,7 @@ Ontologia:
         nome: Req_CNX_030
         classe: BR.I.Hidráulica.Conexão
         Fatos:
-          é.pertencente.a: "BR_Req_de_Conexão"
+          é.pertencente.a: "BR_Req_de_TUB_Conexões"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F3 - Código: I-02 - Objeto: Conexão hidráulica - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
@@ -20798,7 +20798,7 @@ Ontologia:
         nome: Req_CNX_031
         classe: BR.I.Hidráulica.Conexão
         Fatos:
-          é.pertencente.a: "BR_Req_de_Conexão"
+          é.pertencente.a: "BR_Req_de_TUB_Conexões"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F4 - Código: I-02 - Objeto: Conexão hidráulica - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
@@ -20816,7 +20816,7 @@ Ontologia:
         nome: Req_CNX_032
         classe: BR.I.Hidráulica.Conexão
         Fatos:
-          é.pertencente.a: "BR_Req_de_Conexão"
+          é.pertencente.a: "BR_Req_de_TUB_Conexões"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-02 - Objeto: Conexão hidráulica - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
@@ -20834,7 +20834,7 @@ Ontologia:
         nome: Req_CNX_033
         classe: BR.I.Hidráulica.Conexão
         Fatos:
-          é.pertencente.a: "BR_Req_de_Conexão"
+          é.pertencente.a: "BR_Req_de_TUB_Conexões"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-02 - Objeto: Conexão hidráulica - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
@@ -20852,7 +20852,7 @@ Ontologia:
         nome: Req_CNX_034
         classe: BR.I.Hidráulica.Conexão
         Fatos:
-          é.pertencente.a: "BR_Req_de_Conexão"
+          é.pertencente.a: "BR_Req_de_TUB_Conexões"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F7 - Código: I-02 - Objeto: Conexão hidráulica - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
@@ -20870,7 +20870,7 @@ Ontologia:
         nome: Req_CNX_035
         classe: BR.I.Hidráulica.Conexão
         Fatos:
-          é.pertencente.a: "BR_Req_de_Conexão"
+          é.pertencente.a: "BR_Req_de_TUB_Conexões"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F0 - Código: I-02 - Objeto: Conexão hidráulica - Requisito: Parte de Andar."
@@ -20889,7 +20889,7 @@ Ontologia:
         nome: Req_CNX_036
         classe: BR.I.Hidráulica.Conexão
         Fatos:
-          é.pertencente.a: "BR_Req_de_Conexão"
+          é.pertencente.a: "BR_Req_de_TUB_Conexões"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F2 - Código: I-02 - Objeto: Conexão hidráulica - Requisito: Parte de Andar."
@@ -20908,7 +20908,7 @@ Ontologia:
         nome: Req_CNX_037
         classe: BR.I.Hidráulica.Conexão
         Fatos:
-          é.pertencente.a: "BR_Req_de_Conexão"
+          é.pertencente.a: "BR_Req_de_TUB_Conexões"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F3 - Código: I-02 - Objeto: Conexão hidráulica - Requisito: Parte de Andar."
@@ -20927,7 +20927,7 @@ Ontologia:
         nome: Req_CNX_038
         classe: BR.I.Hidráulica.Conexão
         Fatos:
-          é.pertencente.a: "BR_Req_de_Conexão"
+          é.pertencente.a: "BR_Req_de_TUB_Conexões"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F4 - Código: I-02 - Objeto: Conexão hidráulica - Requisito: Parte de Andar."
@@ -20946,7 +20946,7 @@ Ontologia:
         nome: Req_CNX_039
         classe: BR.I.Hidráulica.Conexão
         Fatos:
-          é.pertencente.a: "BR_Req_de_Conexão"
+          é.pertencente.a: "BR_Req_de_TUB_Conexões"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-02 - Objeto: Conexão hidráulica - Requisito: Parte de Andar."
@@ -20965,7 +20965,7 @@ Ontologia:
         nome: Req_CNX_040
         classe: BR.I.Hidráulica.Conexão
         Fatos:
-          é.pertencente.a: "BR_Req_de_Conexão"
+          é.pertencente.a: "BR_Req_de_TUB_Conexões"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-02 - Objeto: Conexão hidráulica - Requisito: Parte de Andar."
@@ -20984,7 +20984,7 @@ Ontologia:
         nome: Req_CNX_041
         classe: BR.I.Hidráulica.Conexão
         Fatos:
-          é.pertencente.a: "BR_Req_de_Conexão"
+          é.pertencente.a: "BR_Req_de_TUB_Conexões"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F7 - Código: I-02 - Objeto: Conexão hidráulica - Requisito: Parte de Andar."
@@ -21003,7 +21003,7 @@ Ontologia:
         nome: Req_CNX_042
         classe: BR.I.Hidráulica.Conexão
         Fatos:
-          é.pertencente.a: "BR_Req_de_Conexão"
+          é.pertencente.a: "BR_Req_de_TUB_Conexões"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F0 - Código: I-02 - Objeto: Conexão hidráulica - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
@@ -21022,7 +21022,7 @@ Ontologia:
         nome: Req_CNX_043
         classe: BR.I.Hidráulica.Conexão
         Fatos:
-          é.pertencente.a: "BR_Req_de_Conexão"
+          é.pertencente.a: "BR_Req_de_TUB_Conexões"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F3 - Código: I-02 - Objeto: Conexão hidráulica - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
@@ -21041,7 +21041,7 @@ Ontologia:
         nome: Req_CNX_044
         classe: BR.I.Hidráulica.Conexão
         Fatos:
-          é.pertencente.a: "BR_Req_de_Conexão"
+          é.pertencente.a: "BR_Req_de_TUB_Conexões"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F4 - Código: I-02 - Objeto: Conexão hidráulica - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
@@ -21060,7 +21060,7 @@ Ontologia:
         nome: Req_CNX_045
         classe: BR.I.Hidráulica.Conexão
         Fatos:
-          é.pertencente.a: "BR_Req_de_Conexão"
+          é.pertencente.a: "BR_Req_de_TUB_Conexões"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-02 - Objeto: Conexão hidráulica - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
@@ -21079,7 +21079,7 @@ Ontologia:
         nome: Req_CNX_046
         classe: BR.I.Hidráulica.Conexão
         Fatos:
-          é.pertencente.a: "BR_Req_de_Conexão"
+          é.pertencente.a: "BR_Req_de_TUB_Conexões"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-02 - Objeto: Conexão hidráulica - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
@@ -21098,7 +21098,7 @@ Ontologia:
         nome: Req_CNX_047
         classe: BR.I.Hidráulica.Conexão
         Fatos:
-          é.pertencente.a: "BR_Req_de_Conexão"
+          é.pertencente.a: "BR_Req_de_TUB_Conexões"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F7 - Código: I-02 - Objeto: Conexão hidráulica - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
@@ -21117,7 +21117,7 @@ Ontologia:
         nome: Req_CNX_048
         classe: BR.I.Hidráulica.Conexão
         Fatos:
-          é.pertencente.a: "BR_Req_de_Conexão"
+          é.pertencente.a: "BR_Req_de_TUB_Conexões"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F4 - Código: I-02 - Objeto: Conexão hidráulica - Requisito: Name do tipo conferido no quadro de esquadrias/equipamentos - IDS 1.0 não expressa exigência de tipo com nome livre de forma útil."
@@ -21136,7 +21136,7 @@ Ontologia:
         nome: Req_CNX_049
         classe: BR.I.Hidráulica.Conexão
         Fatos:
-          é.pertencente.a: "BR_Req_de_Conexão"
+          é.pertencente.a: "BR_Req_de_TUB_Conexões"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-02 - Objeto: Conexão hidráulica - Requisito: Name do tipo conferido no quadro de esquadrias/equipamentos - IDS 1.0 não expressa exigência de tipo com nome livre de forma útil."
@@ -21155,7 +21155,7 @@ Ontologia:
         nome: Req_CNX_050
         classe: BR.I.Hidráulica.Conexão
         Fatos:
-          é.pertencente.a: "BR_Req_de_Conexão"
+          é.pertencente.a: "BR_Req_de_TUB_Conexões"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-02 - Objeto: Conexão hidráulica - Requisito: Name do tipo conferido no quadro de esquadrias/equipamentos - IDS 1.0 não expressa exigência de tipo com nome livre de forma útil."
@@ -21174,7 +21174,7 @@ Ontologia:
         nome: Req_CNX_051
         classe: BR.I.Hidráulica.Conexão
         Fatos:
-          é.pertencente.a: "BR_Req_de_Conexão"
+          é.pertencente.a: "BR_Req_de_TUB_Conexões"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F7 - Código: I-02 - Objeto: Conexão hidráulica - Requisito: Name do tipo conferido no quadro de esquadrias/equipamentos - IDS 1.0 não expressa exigência de tipo com nome livre de forma útil."
@@ -21206,7 +21206,7 @@ Ontologia:
         nome: Req_VAL_001
         classe: BR.I.Hidráulica.Registro
         Fatos:
-          é.pertencente.a: "BR_Req_de_Válvula"
+          é.pertencente.a: "BR_Req_de_TUB_Válvulas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F3 - Código: I-03 - Objeto: Registro ou válvula - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15) - Verificar por IDS complementar."
@@ -21227,7 +21227,7 @@ Ontologia:
         nome: Req_VAL_002
         classe: BR.I.Hidráulica.Registro
         Fatos:
-          é.pertencente.a: "BR_Req_de_Válvula"
+          é.pertencente.a: "BR_Req_de_TUB_Válvulas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F4 - Código: I-03 - Objeto: Registro ou válvula - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15) - Verificar por IDS complementar."
@@ -21248,7 +21248,7 @@ Ontologia:
         nome: Req_VAL_003
         classe: BR.I.Hidráulica.Registro
         Fatos:
-          é.pertencente.a: "BR_Req_de_Válvula"
+          é.pertencente.a: "BR_Req_de_TUB_Válvulas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-03 - Objeto: Registro ou válvula - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15) - Verificar por IDS complementar."
@@ -21269,7 +21269,7 @@ Ontologia:
         nome: Req_VAL_004
         classe: BR.I.Hidráulica.Registro
         Fatos:
-          é.pertencente.a: "BR_Req_de_Válvula"
+          é.pertencente.a: "BR_Req_de_TUB_Válvulas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-03 - Objeto: Registro ou válvula - Requisito: Só com U-10 ativado (RQ-10.14) - Verificar por IDS complementar."
@@ -21290,7 +21290,7 @@ Ontologia:
         nome: Req_VAL_005
         classe: BR.I.Hidráulica.Registro
         Fatos:
-          é.pertencente.a: "BR_Req_de_Válvula"
+          é.pertencente.a: "BR_Req_de_TUB_Válvulas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-03 - Objeto: Registro ou válvula - Requisito: Só com U-10 ativado (RQ-10.14) - Verificar por IDS complementar."
@@ -21311,7 +21311,7 @@ Ontologia:
         nome: Req_VAL_006
         classe: BR.I.Hidráulica.Registro
         Fatos:
-          é.pertencente.a: "BR_Req_de_Válvula"
+          é.pertencente.a: "BR_Req_de_TUB_Válvulas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-03 - Objeto: Registro ou válvula - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15) - Verificar por IDS complementar."
@@ -21332,7 +21332,7 @@ Ontologia:
         nome: Req_VAL_007
         classe: BR.I.Hidráulica.Registro
         Fatos:
-          é.pertencente.a: "BR_Req_de_Válvula"
+          é.pertencente.a: "BR_Req_de_TUB_Válvulas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-03 - Objeto: Registro ou válvula - Requisito: Só com U-10 ativado (RQ-10.14) - Verificar por IDS complementar."
@@ -21353,7 +21353,7 @@ Ontologia:
         nome: Req_VAL_008
         classe: BR.I.Hidráulica.Registro
         Fatos:
-          é.pertencente.a: "BR_Req_de_Válvula"
+          é.pertencente.a: "BR_Req_de_TUB_Válvulas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-03 - Objeto: Registro ou válvula - Requisito: Só com U-10 ativado (RQ-10.14) - Verificar por IDS complementar."
@@ -21374,7 +21374,7 @@ Ontologia:
         nome: Req_VAL_009
         classe: BR.I.Hidráulica.Registro
         Fatos:
-          é.pertencente.a: "BR_Req_de_Válvula"
+          é.pertencente.a: "BR_Req_de_TUB_Válvulas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F0 - Código: I-03 - Objeto: Registro ou válvula - Requisito: GlobalId exigido - Verificação técnica."
@@ -21393,7 +21393,7 @@ Ontologia:
         nome: Req_VAL_010
         classe: BR.I.Hidráulica.Registro
         Fatos:
-          é.pertencente.a: "BR_Req_de_Válvula"
+          é.pertencente.a: "BR_Req_de_TUB_Válvulas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F0 - Código: I-03 - Objeto: Registro ou válvula - Requisito: Atributo exigido."
@@ -21412,7 +21412,7 @@ Ontologia:
         nome: Req_VAL_011
         classe: BR.I.Hidráulica.Registro
         Fatos:
-          é.pertencente.a: "BR_Req_de_Válvula"
+          é.pertencente.a: "BR_Req_de_TUB_Válvulas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F0 - Código: I-03 - Objeto: Registro ou válvula - Requisito: Atributo exigido."
@@ -21431,7 +21431,7 @@ Ontologia:
         nome: Req_VAL_012
         classe: BR.I.Hidráulica.Registro
         Fatos:
-          é.pertencente.a: "BR_Req_de_Válvula"
+          é.pertencente.a: "BR_Req_de_TUB_Válvulas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F2 - Código: I-03 - Objeto: Registro ou válvula - Requisito: GlobalId exigido - Verificação técnica."
@@ -21450,7 +21450,7 @@ Ontologia:
         nome: Req_VAL_013
         classe: BR.I.Hidráulica.Registro
         Fatos:
-          é.pertencente.a: "BR_Req_de_Válvula"
+          é.pertencente.a: "BR_Req_de_TUB_Válvulas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F2 - Código: I-03 - Objeto: Registro ou válvula - Requisito: Atributo exigido."
@@ -21469,7 +21469,7 @@ Ontologia:
         nome: Req_VAL_014
         classe: BR.I.Hidráulica.Registro
         Fatos:
-          é.pertencente.a: "BR_Req_de_Válvula"
+          é.pertencente.a: "BR_Req_de_TUB_Válvulas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F3 - Código: I-03 - Objeto: Registro ou válvula - Requisito: GlobalId exigido - Verificação técnica."
@@ -21488,7 +21488,7 @@ Ontologia:
         nome: Req_VAL_015
         classe: BR.I.Hidráulica.Registro
         Fatos:
-          é.pertencente.a: "BR_Req_de_Válvula"
+          é.pertencente.a: "BR_Req_de_TUB_Válvulas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F3 - Código: I-03 - Objeto: Registro ou válvula - Requisito: Atributo exigido."
@@ -21507,7 +21507,7 @@ Ontologia:
         nome: Req_VAL_016
         classe: BR.I.Hidráulica.Registro
         Fatos:
-          é.pertencente.a: "BR_Req_de_Válvula"
+          é.pertencente.a: "BR_Req_de_TUB_Válvulas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F3 - Código: I-03 - Objeto: Registro ou válvula - Requisito: Atributo exigido."
@@ -21526,7 +21526,7 @@ Ontologia:
         nome: Req_VAL_017
         classe: BR.I.Hidráulica.Registro
         Fatos:
-          é.pertencente.a: "BR_Req_de_Válvula"
+          é.pertencente.a: "BR_Req_de_TUB_Válvulas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F4 - Código: I-03 - Objeto: Registro ou válvula - Requisito: GlobalId exigido - Verificação técnica."
@@ -21545,7 +21545,7 @@ Ontologia:
         nome: Req_VAL_018
         classe: BR.I.Hidráulica.Registro
         Fatos:
-          é.pertencente.a: "BR_Req_de_Válvula"
+          é.pertencente.a: "BR_Req_de_TUB_Válvulas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F4 - Código: I-03 - Objeto: Registro ou válvula - Requisito: Atributo exigido."
@@ -21564,7 +21564,7 @@ Ontologia:
         nome: Req_VAL_019
         classe: BR.I.Hidráulica.Registro
         Fatos:
-          é.pertencente.a: "BR_Req_de_Válvula"
+          é.pertencente.a: "BR_Req_de_TUB_Válvulas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F4 - Código: I-03 - Objeto: Registro ou válvula - Requisito: Atributo exigido."
@@ -21583,7 +21583,7 @@ Ontologia:
         nome: Req_VAL_020
         classe: BR.I.Hidráulica.Registro
         Fatos:
-          é.pertencente.a: "BR_Req_de_Válvula"
+          é.pertencente.a: "BR_Req_de_TUB_Válvulas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-03 - Objeto: Registro ou válvula - Requisito: GlobalId exigido - Verificação técnica."
@@ -21602,7 +21602,7 @@ Ontologia:
         nome: Req_VAL_021
         classe: BR.I.Hidráulica.Registro
         Fatos:
-          é.pertencente.a: "BR_Req_de_Válvula"
+          é.pertencente.a: "BR_Req_de_TUB_Válvulas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-03 - Objeto: Registro ou válvula - Requisito: Atributo exigido."
@@ -21621,7 +21621,7 @@ Ontologia:
         nome: Req_VAL_022
         classe: BR.I.Hidráulica.Registro
         Fatos:
-          é.pertencente.a: "BR_Req_de_Válvula"
+          é.pertencente.a: "BR_Req_de_TUB_Válvulas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-03 - Objeto: Registro ou válvula - Requisito: Atributo exigido."
@@ -21640,7 +21640,7 @@ Ontologia:
         nome: Req_VAL_023
         classe: BR.I.Hidráulica.Registro
         Fatos:
-          é.pertencente.a: "BR_Req_de_Válvula"
+          é.pertencente.a: "BR_Req_de_TUB_Válvulas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-03 - Objeto: Registro ou válvula - Requisito: GlobalId exigido - Verificação técnica."
@@ -21659,7 +21659,7 @@ Ontologia:
         nome: Req_VAL_024
         classe: BR.I.Hidráulica.Registro
         Fatos:
-          é.pertencente.a: "BR_Req_de_Válvula"
+          é.pertencente.a: "BR_Req_de_TUB_Válvulas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-03 - Objeto: Registro ou válvula - Requisito: Atributo exigido."
@@ -21678,7 +21678,7 @@ Ontologia:
         nome: Req_VAL_025
         classe: BR.I.Hidráulica.Registro
         Fatos:
-          é.pertencente.a: "BR_Req_de_Válvula"
+          é.pertencente.a: "BR_Req_de_TUB_Válvulas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-03 - Objeto: Registro ou válvula - Requisito: Atributo exigido."
@@ -21697,7 +21697,7 @@ Ontologia:
         nome: Req_VAL_026
         classe: BR.I.Hidráulica.Registro
         Fatos:
-          é.pertencente.a: "BR_Req_de_Válvula"
+          é.pertencente.a: "BR_Req_de_TUB_Válvulas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F7 - Código: I-03 - Objeto: Registro ou válvula - Requisito: GlobalId exigido - Verificação técnica."
@@ -21716,7 +21716,7 @@ Ontologia:
         nome: Req_VAL_027
         classe: BR.I.Hidráulica.Registro
         Fatos:
-          é.pertencente.a: "BR_Req_de_Válvula"
+          é.pertencente.a: "BR_Req_de_TUB_Válvulas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F7 - Código: I-03 - Objeto: Registro ou válvula - Requisito: Atributo exigido."
@@ -21735,7 +21735,7 @@ Ontologia:
         nome: Req_VAL_028
         classe: BR.I.Hidráulica.Registro
         Fatos:
-          é.pertencente.a: "BR_Req_de_Válvula"
+          é.pertencente.a: "BR_Req_de_TUB_Válvulas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F7 - Código: I-03 - Objeto: Registro ou válvula - Requisito: Atributo exigido."
@@ -21754,7 +21754,7 @@ Ontologia:
         nome: Req_VAL_029
         classe: BR.I.Hidráulica.Registro
         Fatos:
-          é.pertencente.a: "BR_Req_de_Válvula"
+          é.pertencente.a: "BR_Req_de_TUB_Válvulas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F0 - Código: I-03 - Objeto: Registro ou válvula - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
@@ -21772,7 +21772,7 @@ Ontologia:
         nome: Req_VAL_030
         classe: BR.I.Hidráulica.Registro
         Fatos:
-          é.pertencente.a: "BR_Req_de_Válvula"
+          é.pertencente.a: "BR_Req_de_TUB_Válvulas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F3 - Código: I-03 - Objeto: Registro ou válvula - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
@@ -21790,7 +21790,7 @@ Ontologia:
         nome: Req_VAL_031
         classe: BR.I.Hidráulica.Registro
         Fatos:
-          é.pertencente.a: "BR_Req_de_Válvula"
+          é.pertencente.a: "BR_Req_de_TUB_Válvulas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F4 - Código: I-03 - Objeto: Registro ou válvula - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
@@ -21808,7 +21808,7 @@ Ontologia:
         nome: Req_VAL_032
         classe: BR.I.Hidráulica.Registro
         Fatos:
-          é.pertencente.a: "BR_Req_de_Válvula"
+          é.pertencente.a: "BR_Req_de_TUB_Válvulas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-03 - Objeto: Registro ou válvula - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
@@ -21826,7 +21826,7 @@ Ontologia:
         nome: Req_VAL_033
         classe: BR.I.Hidráulica.Registro
         Fatos:
-          é.pertencente.a: "BR_Req_de_Válvula"
+          é.pertencente.a: "BR_Req_de_TUB_Válvulas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-03 - Objeto: Registro ou válvula - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
@@ -21844,7 +21844,7 @@ Ontologia:
         nome: Req_VAL_034
         classe: BR.I.Hidráulica.Registro
         Fatos:
-          é.pertencente.a: "BR_Req_de_Válvula"
+          é.pertencente.a: "BR_Req_de_TUB_Válvulas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F7 - Código: I-03 - Objeto: Registro ou válvula - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
@@ -21862,7 +21862,7 @@ Ontologia:
         nome: Req_VAL_035
         classe: BR.I.Hidráulica.Registro
         Fatos:
-          é.pertencente.a: "BR_Req_de_Válvula"
+          é.pertencente.a: "BR_Req_de_TUB_Válvulas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F0 - Código: I-03 - Objeto: Registro ou válvula - Requisito: Parte de Andar."
@@ -21881,7 +21881,7 @@ Ontologia:
         nome: Req_VAL_036
         classe: BR.I.Hidráulica.Registro
         Fatos:
-          é.pertencente.a: "BR_Req_de_Válvula"
+          é.pertencente.a: "BR_Req_de_TUB_Válvulas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F2 - Código: I-03 - Objeto: Registro ou válvula - Requisito: Parte de Andar."
@@ -21900,7 +21900,7 @@ Ontologia:
         nome: Req_VAL_037
         classe: BR.I.Hidráulica.Registro
         Fatos:
-          é.pertencente.a: "BR_Req_de_Válvula"
+          é.pertencente.a: "BR_Req_de_TUB_Válvulas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F3 - Código: I-03 - Objeto: Registro ou válvula - Requisito: Parte de Andar."
@@ -21919,7 +21919,7 @@ Ontologia:
         nome: Req_VAL_038
         classe: BR.I.Hidráulica.Registro
         Fatos:
-          é.pertencente.a: "BR_Req_de_Válvula"
+          é.pertencente.a: "BR_Req_de_TUB_Válvulas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F4 - Código: I-03 - Objeto: Registro ou válvula - Requisito: Parte de Andar."
@@ -21938,7 +21938,7 @@ Ontologia:
         nome: Req_VAL_039
         classe: BR.I.Hidráulica.Registro
         Fatos:
-          é.pertencente.a: "BR_Req_de_Válvula"
+          é.pertencente.a: "BR_Req_de_TUB_Válvulas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-03 - Objeto: Registro ou válvula - Requisito: Parte de Andar."
@@ -21957,7 +21957,7 @@ Ontologia:
         nome: Req_VAL_040
         classe: BR.I.Hidráulica.Registro
         Fatos:
-          é.pertencente.a: "BR_Req_de_Válvula"
+          é.pertencente.a: "BR_Req_de_TUB_Válvulas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-03 - Objeto: Registro ou válvula - Requisito: Parte de Andar."
@@ -21976,7 +21976,7 @@ Ontologia:
         nome: Req_VAL_041
         classe: BR.I.Hidráulica.Registro
         Fatos:
-          é.pertencente.a: "BR_Req_de_Válvula"
+          é.pertencente.a: "BR_Req_de_TUB_Válvulas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F7 - Código: I-03 - Objeto: Registro ou válvula - Requisito: Parte de Andar."
@@ -21995,7 +21995,7 @@ Ontologia:
         nome: Req_VAL_042
         classe: BR.I.Hidráulica.Registro
         Fatos:
-          é.pertencente.a: "BR_Req_de_Válvula"
+          é.pertencente.a: "BR_Req_de_TUB_Válvulas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F0 - Código: I-03 - Objeto: Registro ou válvula - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
@@ -22014,7 +22014,7 @@ Ontologia:
         nome: Req_VAL_043
         classe: BR.I.Hidráulica.Registro
         Fatos:
-          é.pertencente.a: "BR_Req_de_Válvula"
+          é.pertencente.a: "BR_Req_de_TUB_Válvulas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F3 - Código: I-03 - Objeto: Registro ou válvula - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
@@ -22033,7 +22033,7 @@ Ontologia:
         nome: Req_VAL_044
         classe: BR.I.Hidráulica.Registro
         Fatos:
-          é.pertencente.a: "BR_Req_de_Válvula"
+          é.pertencente.a: "BR_Req_de_TUB_Válvulas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F4 - Código: I-03 - Objeto: Registro ou válvula - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
@@ -22052,7 +22052,7 @@ Ontologia:
         nome: Req_VAL_045
         classe: BR.I.Hidráulica.Registro
         Fatos:
-          é.pertencente.a: "BR_Req_de_Válvula"
+          é.pertencente.a: "BR_Req_de_TUB_Válvulas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-03 - Objeto: Registro ou válvula - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
@@ -22071,7 +22071,7 @@ Ontologia:
         nome: Req_VAL_046
         classe: BR.I.Hidráulica.Registro
         Fatos:
-          é.pertencente.a: "BR_Req_de_Válvula"
+          é.pertencente.a: "BR_Req_de_TUB_Válvulas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-03 - Objeto: Registro ou válvula - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
@@ -22090,7 +22090,7 @@ Ontologia:
         nome: Req_VAL_047
         classe: BR.I.Hidráulica.Registro
         Fatos:
-          é.pertencente.a: "BR_Req_de_Válvula"
+          é.pertencente.a: "BR_Req_de_TUB_Válvulas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F7 - Código: I-03 - Objeto: Registro ou válvula - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
@@ -22109,7 +22109,7 @@ Ontologia:
         nome: Req_VAL_048
         classe: BR.I.Hidráulica.Registro
         Fatos:
-          é.pertencente.a: "BR_Req_de_Válvula"
+          é.pertencente.a: "BR_Req_de_TUB_Válvulas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F4 - Código: I-03 - Objeto: Registro ou válvula - Requisito: Propriedade Size."
@@ -22130,7 +22130,7 @@ Ontologia:
         nome: Req_VAL_049
         classe: BR.I.Hidráulica.Registro
         Fatos:
-          é.pertencente.a: "BR_Req_de_Válvula"
+          é.pertencente.a: "BR_Req_de_TUB_Válvulas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-03 - Objeto: Registro ou válvula - Requisito: Propriedade Size."
@@ -22151,7 +22151,7 @@ Ontologia:
         nome: Req_VAL_050
         classe: BR.I.Hidráulica.Registro
         Fatos:
-          é.pertencente.a: "BR_Req_de_Válvula"
+          é.pertencente.a: "BR_Req_de_TUB_Válvulas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-03 - Objeto: Registro ou válvula - Requisito: Propriedade Size."
@@ -22185,7 +22185,7 @@ Ontologia:
         nome: Req_RES_001
         classe: BR.I.Hidráulica.Reserva
         Fatos:
-          é.pertencente.a: "BR_Req_de_Reserva"
+          é.pertencente.a: "BR_Req_de_TUB_Reservatórios"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F3 - Código: I-04 - Objeto: Reservatório - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15) - Verificar por IDS complementar."
@@ -22207,7 +22207,7 @@ Ontologia:
         nome: Req_RES_002
         classe: BR.I.Hidráulica.Reserva
         Fatos:
-          é.pertencente.a: "BR_Req_de_Reserva"
+          é.pertencente.a: "BR_Req_de_TUB_Reservatórios"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F4 - Código: I-04 - Objeto: Reservatório - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15) - Verificar por IDS complementar."
@@ -22229,7 +22229,7 @@ Ontologia:
         nome: Req_RES_003
         classe: BR.I.Hidráulica.Reserva
         Fatos:
-          é.pertencente.a: "BR_Req_de_Reserva"
+          é.pertencente.a: "BR_Req_de_TUB_Reservatórios"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-04 - Objeto: Reservatório - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15) - Verificar por IDS complementar."
@@ -22251,7 +22251,7 @@ Ontologia:
         nome: Req_RES_004
         classe: BR.I.Hidráulica.Reserva
         Fatos:
-          é.pertencente.a: "BR_Req_de_Reserva"
+          é.pertencente.a: "BR_Req_de_TUB_Reservatórios"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-04 - Objeto: Reservatório - Requisito: Só com U-10 ativado (RQ-10.14) - Verificar por IDS complementar."
@@ -22273,7 +22273,7 @@ Ontologia:
         nome: Req_RES_005
         classe: BR.I.Hidráulica.Reserva
         Fatos:
-          é.pertencente.a: "BR_Req_de_Reserva"
+          é.pertencente.a: "BR_Req_de_TUB_Reservatórios"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-04 - Objeto: Reservatório - Requisito: Só com U-10 ativado (RQ-10.14) - Verificar por IDS complementar."
@@ -22295,7 +22295,7 @@ Ontologia:
         nome: Req_RES_006
         classe: BR.I.Hidráulica.Reserva
         Fatos:
-          é.pertencente.a: "BR_Req_de_Reserva"
+          é.pertencente.a: "BR_Req_de_TUB_Reservatórios"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-04 - Objeto: Reservatório - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15) - Verificar por IDS complementar."
@@ -22317,7 +22317,7 @@ Ontologia:
         nome: Req_RES_007
         classe: BR.I.Hidráulica.Reserva
         Fatos:
-          é.pertencente.a: "BR_Req_de_Reserva"
+          é.pertencente.a: "BR_Req_de_TUB_Reservatórios"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-04 - Objeto: Reservatório - Requisito: Só com U-10 ativado (RQ-10.14) - Verificar por IDS complementar."
@@ -22339,7 +22339,7 @@ Ontologia:
         nome: Req_RES_008
         classe: BR.I.Hidráulica.Reserva
         Fatos:
-          é.pertencente.a: "BR_Req_de_Reserva"
+          é.pertencente.a: "BR_Req_de_TUB_Reservatórios"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-04 - Objeto: Reservatório - Requisito: Só com U-10 ativado (RQ-10.14) - Verificar por IDS complementar."
@@ -22361,7 +22361,7 @@ Ontologia:
         nome: Req_RES_009
         classe: BR.I.Hidráulica.Reserva
         Fatos:
-          é.pertencente.a: "BR_Req_de_Reserva"
+          é.pertencente.a: "BR_Req_de_TUB_Reservatórios"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F0 - Código: I-04 - Objeto: Reservatório - Requisito: GlobalId exigido - Verificação técnica."
@@ -22381,7 +22381,7 @@ Ontologia:
         nome: Req_RES_010
         classe: BR.I.Hidráulica.Reserva
         Fatos:
-          é.pertencente.a: "BR_Req_de_Reserva"
+          é.pertencente.a: "BR_Req_de_TUB_Reservatórios"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F0 - Código: I-04 - Objeto: Reservatório - Requisito: Atributo exigido."
@@ -22401,7 +22401,7 @@ Ontologia:
         nome: Req_RES_011
         classe: BR.I.Hidráulica.Reserva
         Fatos:
-          é.pertencente.a: "BR_Req_de_Reserva"
+          é.pertencente.a: "BR_Req_de_TUB_Reservatórios"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F0 - Código: I-04 - Objeto: Reservatório - Requisito: Atributo exigido."
@@ -22421,7 +22421,7 @@ Ontologia:
         nome: Req_RES_012
         classe: BR.I.Hidráulica.Reserva
         Fatos:
-          é.pertencente.a: "BR_Req_de_Reserva"
+          é.pertencente.a: "BR_Req_de_TUB_Reservatórios"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F2 - Código: I-04 - Objeto: Reservatório - Requisito: GlobalId exigido - Verificação técnica."
@@ -22441,7 +22441,7 @@ Ontologia:
         nome: Req_RES_013
         classe: BR.I.Hidráulica.Reserva
         Fatos:
-          é.pertencente.a: "BR_Req_de_Reserva"
+          é.pertencente.a: "BR_Req_de_TUB_Reservatórios"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F2 - Código: I-04 - Objeto: Reservatório - Requisito: Atributo exigido."
@@ -22461,7 +22461,7 @@ Ontologia:
         nome: Req_RES_014
         classe: BR.I.Hidráulica.Reserva
         Fatos:
-          é.pertencente.a: "BR_Req_de_Reserva"
+          é.pertencente.a: "BR_Req_de_TUB_Reservatórios"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F3 - Código: I-04 - Objeto: Reservatório - Requisito: GlobalId exigido - Verificação técnica."
@@ -22481,7 +22481,7 @@ Ontologia:
         nome: Req_RES_015
         classe: BR.I.Hidráulica.Reserva
         Fatos:
-          é.pertencente.a: "BR_Req_de_Reserva"
+          é.pertencente.a: "BR_Req_de_TUB_Reservatórios"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F3 - Código: I-04 - Objeto: Reservatório - Requisito: Atributo exigido."
@@ -22501,7 +22501,7 @@ Ontologia:
         nome: Req_RES_016
         classe: BR.I.Hidráulica.Reserva
         Fatos:
-          é.pertencente.a: "BR_Req_de_Reserva"
+          é.pertencente.a: "BR_Req_de_TUB_Reservatórios"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F3 - Código: I-04 - Objeto: Reservatório - Requisito: Atributo exigido."
@@ -22521,7 +22521,7 @@ Ontologia:
         nome: Req_RES_017
         classe: BR.I.Hidráulica.Reserva
         Fatos:
-          é.pertencente.a: "BR_Req_de_Reserva"
+          é.pertencente.a: "BR_Req_de_TUB_Reservatórios"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F4 - Código: I-04 - Objeto: Reservatório - Requisito: GlobalId exigido - Verificação técnica."
@@ -22541,7 +22541,7 @@ Ontologia:
         nome: Req_RES_018
         classe: BR.I.Hidráulica.Reserva
         Fatos:
-          é.pertencente.a: "BR_Req_de_Reserva"
+          é.pertencente.a: "BR_Req_de_TUB_Reservatórios"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F4 - Código: I-04 - Objeto: Reservatório - Requisito: Atributo exigido."
@@ -22561,7 +22561,7 @@ Ontologia:
         nome: Req_RES_019
         classe: BR.I.Hidráulica.Reserva
         Fatos:
-          é.pertencente.a: "BR_Req_de_Reserva"
+          é.pertencente.a: "BR_Req_de_TUB_Reservatórios"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F4 - Código: I-04 - Objeto: Reservatório - Requisito: Atributo exigido."
@@ -22581,7 +22581,7 @@ Ontologia:
         nome: Req_RES_020
         classe: BR.I.Hidráulica.Reserva
         Fatos:
-          é.pertencente.a: "BR_Req_de_Reserva"
+          é.pertencente.a: "BR_Req_de_TUB_Reservatórios"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-04 - Objeto: Reservatório - Requisito: GlobalId exigido - Verificação técnica."
@@ -22601,7 +22601,7 @@ Ontologia:
         nome: Req_RES_021
         classe: BR.I.Hidráulica.Reserva
         Fatos:
-          é.pertencente.a: "BR_Req_de_Reserva"
+          é.pertencente.a: "BR_Req_de_TUB_Reservatórios"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-04 - Objeto: Reservatório - Requisito: Atributo exigido."
@@ -22621,7 +22621,7 @@ Ontologia:
         nome: Req_RES_022
         classe: BR.I.Hidráulica.Reserva
         Fatos:
-          é.pertencente.a: "BR_Req_de_Reserva"
+          é.pertencente.a: "BR_Req_de_TUB_Reservatórios"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-04 - Objeto: Reservatório - Requisito: Atributo exigido."
@@ -22641,7 +22641,7 @@ Ontologia:
         nome: Req_RES_023
         classe: BR.I.Hidráulica.Reserva
         Fatos:
-          é.pertencente.a: "BR_Req_de_Reserva"
+          é.pertencente.a: "BR_Req_de_TUB_Reservatórios"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-04 - Objeto: Reservatório - Requisito: GlobalId exigido - Verificação técnica."
@@ -22661,7 +22661,7 @@ Ontologia:
         nome: Req_RES_024
         classe: BR.I.Hidráulica.Reserva
         Fatos:
-          é.pertencente.a: "BR_Req_de_Reserva"
+          é.pertencente.a: "BR_Req_de_TUB_Reservatórios"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-04 - Objeto: Reservatório - Requisito: Atributo exigido."
@@ -22681,7 +22681,7 @@ Ontologia:
         nome: Req_RES_025
         classe: BR.I.Hidráulica.Reserva
         Fatos:
-          é.pertencente.a: "BR_Req_de_Reserva"
+          é.pertencente.a: "BR_Req_de_TUB_Reservatórios"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-04 - Objeto: Reservatório - Requisito: Atributo exigido."
@@ -22701,7 +22701,7 @@ Ontologia:
         nome: Req_RES_026
         classe: BR.I.Hidráulica.Reserva
         Fatos:
-          é.pertencente.a: "BR_Req_de_Reserva"
+          é.pertencente.a: "BR_Req_de_TUB_Reservatórios"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F7 - Código: I-04 - Objeto: Reservatório - Requisito: GlobalId exigido - Verificação técnica."
@@ -22721,7 +22721,7 @@ Ontologia:
         nome: Req_RES_027
         classe: BR.I.Hidráulica.Reserva
         Fatos:
-          é.pertencente.a: "BR_Req_de_Reserva"
+          é.pertencente.a: "BR_Req_de_TUB_Reservatórios"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F7 - Código: I-04 - Objeto: Reservatório - Requisito: Atributo exigido."
@@ -22741,7 +22741,7 @@ Ontologia:
         nome: Req_RES_028
         classe: BR.I.Hidráulica.Reserva
         Fatos:
-          é.pertencente.a: "BR_Req_de_Reserva"
+          é.pertencente.a: "BR_Req_de_TUB_Reservatórios"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F7 - Código: I-04 - Objeto: Reservatório - Requisito: Atributo exigido."
@@ -22761,7 +22761,7 @@ Ontologia:
         nome: Req_RES_029
         classe: BR.I.Hidráulica.Reserva
         Fatos:
-          é.pertencente.a: "BR_Req_de_Reserva"
+          é.pertencente.a: "BR_Req_de_TUB_Reservatórios"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F0 - Código: I-04 - Objeto: Reservatório - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
@@ -22780,7 +22780,7 @@ Ontologia:
         nome: Req_RES_030
         classe: BR.I.Hidráulica.Reserva
         Fatos:
-          é.pertencente.a: "BR_Req_de_Reserva"
+          é.pertencente.a: "BR_Req_de_TUB_Reservatórios"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F3 - Código: I-04 - Objeto: Reservatório - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
@@ -22799,7 +22799,7 @@ Ontologia:
         nome: Req_RES_031
         classe: BR.I.Hidráulica.Reserva
         Fatos:
-          é.pertencente.a: "BR_Req_de_Reserva"
+          é.pertencente.a: "BR_Req_de_TUB_Reservatórios"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F4 - Código: I-04 - Objeto: Reservatório - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
@@ -22818,7 +22818,7 @@ Ontologia:
         nome: Req_RES_032
         classe: BR.I.Hidráulica.Reserva
         Fatos:
-          é.pertencente.a: "BR_Req_de_Reserva"
+          é.pertencente.a: "BR_Req_de_TUB_Reservatórios"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-04 - Objeto: Reservatório - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
@@ -22837,7 +22837,7 @@ Ontologia:
         nome: Req_RES_033
         classe: BR.I.Hidráulica.Reserva
         Fatos:
-          é.pertencente.a: "BR_Req_de_Reserva"
+          é.pertencente.a: "BR_Req_de_TUB_Reservatórios"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-04 - Objeto: Reservatório - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
@@ -22856,7 +22856,7 @@ Ontologia:
         nome: Req_RES_034
         classe: BR.I.Hidráulica.Reserva
         Fatos:
-          é.pertencente.a: "BR_Req_de_Reserva"
+          é.pertencente.a: "BR_Req_de_TUB_Reservatórios"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F7 - Código: I-04 - Objeto: Reservatório - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
@@ -22875,7 +22875,7 @@ Ontologia:
         nome: Req_RES_035
         classe: BR.I.Hidráulica.Reserva
         Fatos:
-          é.pertencente.a: "BR_Req_de_Reserva"
+          é.pertencente.a: "BR_Req_de_TUB_Reservatórios"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F0 - Código: I-04 - Objeto: Reservatório - Requisito: Parte de Andar."
@@ -22895,7 +22895,7 @@ Ontologia:
         nome: Req_RES_036
         classe: BR.I.Hidráulica.Reserva
         Fatos:
-          é.pertencente.a: "BR_Req_de_Reserva"
+          é.pertencente.a: "BR_Req_de_TUB_Reservatórios"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F2 - Código: I-04 - Objeto: Reservatório - Requisito: Parte de Andar."
@@ -22915,7 +22915,7 @@ Ontologia:
         nome: Req_RES_037
         classe: BR.I.Hidráulica.Reserva
         Fatos:
-          é.pertencente.a: "BR_Req_de_Reserva"
+          é.pertencente.a: "BR_Req_de_TUB_Reservatórios"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F3 - Código: I-04 - Objeto: Reservatório - Requisito: Parte de Andar."
@@ -22935,7 +22935,7 @@ Ontologia:
         nome: Req_RES_038
         classe: BR.I.Hidráulica.Reserva
         Fatos:
-          é.pertencente.a: "BR_Req_de_Reserva"
+          é.pertencente.a: "BR_Req_de_TUB_Reservatórios"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F4 - Código: I-04 - Objeto: Reservatório - Requisito: Parte de Andar."
@@ -22955,7 +22955,7 @@ Ontologia:
         nome: Req_RES_039
         classe: BR.I.Hidráulica.Reserva
         Fatos:
-          é.pertencente.a: "BR_Req_de_Reserva"
+          é.pertencente.a: "BR_Req_de_TUB_Reservatórios"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-04 - Objeto: Reservatório - Requisito: Parte de Andar."
@@ -22975,7 +22975,7 @@ Ontologia:
         nome: Req_RES_040
         classe: BR.I.Hidráulica.Reserva
         Fatos:
-          é.pertencente.a: "BR_Req_de_Reserva"
+          é.pertencente.a: "BR_Req_de_TUB_Reservatórios"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-04 - Objeto: Reservatório - Requisito: Parte de Andar."
@@ -22995,7 +22995,7 @@ Ontologia:
         nome: Req_RES_041
         classe: BR.I.Hidráulica.Reserva
         Fatos:
-          é.pertencente.a: "BR_Req_de_Reserva"
+          é.pertencente.a: "BR_Req_de_TUB_Reservatórios"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F7 - Código: I-04 - Objeto: Reservatório - Requisito: Parte de Andar."
@@ -23015,7 +23015,7 @@ Ontologia:
         nome: Req_RES_042
         classe: BR.I.Hidráulica.Reserva
         Fatos:
-          é.pertencente.a: "BR_Req_de_Reserva"
+          é.pertencente.a: "BR_Req_de_TUB_Reservatórios"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F0 - Código: I-04 - Objeto: Reservatório - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
@@ -23035,7 +23035,7 @@ Ontologia:
         nome: Req_RES_043
         classe: BR.I.Hidráulica.Reserva
         Fatos:
-          é.pertencente.a: "BR_Req_de_Reserva"
+          é.pertencente.a: "BR_Req_de_TUB_Reservatórios"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F2 - Código: I-04 - Objeto: Reservatório - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
@@ -23055,7 +23055,7 @@ Ontologia:
         nome: Req_RES_044
         classe: BR.I.Hidráulica.Reserva
         Fatos:
-          é.pertencente.a: "BR_Req_de_Reserva"
+          é.pertencente.a: "BR_Req_de_TUB_Reservatórios"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F3 - Código: I-04 - Objeto: Reservatório - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
@@ -23075,7 +23075,7 @@ Ontologia:
         nome: Req_RES_045
         classe: BR.I.Hidráulica.Reserva
         Fatos:
-          é.pertencente.a: "BR_Req_de_Reserva"
+          é.pertencente.a: "BR_Req_de_TUB_Reservatórios"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F4 - Código: I-04 - Objeto: Reservatório - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
@@ -23095,7 +23095,7 @@ Ontologia:
         nome: Req_RES_046
         classe: BR.I.Hidráulica.Reserva
         Fatos:
-          é.pertencente.a: "BR_Req_de_Reserva"
+          é.pertencente.a: "BR_Req_de_TUB_Reservatórios"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-04 - Objeto: Reservatório - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
@@ -23115,7 +23115,7 @@ Ontologia:
         nome: Req_RES_047
         classe: BR.I.Hidráulica.Reserva
         Fatos:
-          é.pertencente.a: "BR_Req_de_Reserva"
+          é.pertencente.a: "BR_Req_de_TUB_Reservatórios"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-04 - Objeto: Reservatório - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
@@ -23135,7 +23135,7 @@ Ontologia:
         nome: Req_RES_048
         classe: BR.I.Hidráulica.Reserva
         Fatos:
-          é.pertencente.a: "BR_Req_de_Reserva"
+          é.pertencente.a: "BR_Req_de_TUB_Reservatórios"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F7 - Código: I-04 - Objeto: Reservatório - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
@@ -23155,7 +23155,7 @@ Ontologia:
         nome: Req_RES_049
         classe: BR.I.Hidráulica.Reserva
         Fatos:
-          é.pertencente.a: "BR_Req_de_Reserva"
+          é.pertencente.a: "BR_Req_de_TUB_Reservatórios"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F3 - Código: I-04 - Objeto: Reservatório - Requisito: Propriedade TankNominalCapacity."
@@ -23177,7 +23177,7 @@ Ontologia:
         nome: Req_RES_050
         classe: BR.I.Hidráulica.Reserva
         Fatos:
-          é.pertencente.a: "BR_Req_de_Reserva"
+          é.pertencente.a: "BR_Req_de_TUB_Reservatórios"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F4 - Código: I-04 - Objeto: Reservatório - Requisito: Propriedade TankNominalCapacity."
@@ -23199,7 +23199,7 @@ Ontologia:
         nome: Req_RES_051
         classe: BR.I.Hidráulica.Reserva
         Fatos:
-          é.pertencente.a: "BR_Req_de_Reserva"
+          é.pertencente.a: "BR_Req_de_TUB_Reservatórios"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-04 - Objeto: Reservatório - Requisito: Propriedade TankNominalCapacity."
@@ -23221,7 +23221,7 @@ Ontologia:
         nome: Req_RES_052
         classe: BR.I.Hidráulica.Reserva
         Fatos:
-          é.pertencente.a: "BR_Req_de_Reserva"
+          é.pertencente.a: "BR_Req_de_TUB_Reservatórios"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-04 - Objeto: Reservatório - Requisito: Propriedade TankNominalCapacity."
@@ -23256,7 +23256,7 @@ Ontologia:
         nome: Req_TUB_001
         classe: BR.I.Hidráulica.Tubo
         Fatos:
-          é.pertencente.a: "BR_Req_de_HID_Tubo"
+          é.pertencente.a: "BR_Req_de_TUB_Hidráulicas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F3 - Código: I-01 - Objeto: Tubulação de água - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15) - Verificar por IDS complementar."
@@ -23278,7 +23278,7 @@ Ontologia:
         nome: Req_TUB_002
         classe: BR.I.Hidráulica.Tubo
         Fatos:
-          é.pertencente.a: "BR_Req_de_HID_Tubo"
+          é.pertencente.a: "BR_Req_de_TUB_Hidráulicas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F4 - Código: I-01 - Objeto: Tubulação de água - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15) - Verificar por IDS complementar."
@@ -23300,7 +23300,7 @@ Ontologia:
         nome: Req_TUB_003
         classe: BR.I.Hidráulica.Tubo
         Fatos:
-          é.pertencente.a: "BR_Req_de_HID_Tubo"
+          é.pertencente.a: "BR_Req_de_TUB_Hidráulicas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-01 - Objeto: Tubulação de água - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15) - Verificar por IDS complementar."
@@ -23322,7 +23322,7 @@ Ontologia:
         nome: Req_TUB_004
         classe: BR.I.Hidráulica.Tubo
         Fatos:
-          é.pertencente.a: "BR_Req_de_HID_Tubo"
+          é.pertencente.a: "BR_Req_de_TUB_Hidráulicas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-01 - Objeto: Tubulação de água - Requisito: Só com U-10 ativado (RQ-10.14) - Verificar por IDS complementar."
@@ -23344,7 +23344,7 @@ Ontologia:
         nome: Req_TUB_005
         classe: BR.I.Hidráulica.Tubo
         Fatos:
-          é.pertencente.a: "BR_Req_de_HID_Tubo"
+          é.pertencente.a: "BR_Req_de_TUB_Hidráulicas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-01 - Objeto: Tubulação de água - Requisito: Só com U-10 ativado (RQ-10.14) - Verificar por IDS complementar."
@@ -23366,7 +23366,7 @@ Ontologia:
         nome: Req_TUB_006
         classe: BR.I.Hidráulica.Tubo
         Fatos:
-          é.pertencente.a: "BR_Req_de_HID_Tubo"
+          é.pertencente.a: "BR_Req_de_TUB_Hidráulicas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-01 - Objeto: Tubulação de água - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15) - Verificar por IDS complementar."
@@ -23388,7 +23388,7 @@ Ontologia:
         nome: Req_TUB_007
         classe: BR.I.Hidráulica.Tubo
         Fatos:
-          é.pertencente.a: "BR_Req_de_HID_Tubo"
+          é.pertencente.a: "BR_Req_de_TUB_Hidráulicas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-01 - Objeto: Tubulação de água - Requisito: Só com U-10 ativado (RQ-10.14) - Verificar por IDS complementar."
@@ -23410,7 +23410,7 @@ Ontologia:
         nome: Req_TUB_008
         classe: BR.I.Hidráulica.Tubo
         Fatos:
-          é.pertencente.a: "BR_Req_de_HID_Tubo"
+          é.pertencente.a: "BR_Req_de_TUB_Hidráulicas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-01 - Objeto: Tubulação de água - Requisito: Só com U-10 ativado (RQ-10.14) - Verificar por IDS complementar."
@@ -23432,7 +23432,7 @@ Ontologia:
         nome: Req_TUB_009
         classe: BR.I.Hidráulica.Tubo
         Fatos:
-          é.pertencente.a: "BR_Req_de_HID_Tubo"
+          é.pertencente.a: "BR_Req_de_TUB_Hidráulicas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F0 - Código: I-01 - Objeto: Tubulação de água - Requisito: GlobalId exigido - Verificação técnica."
@@ -23452,7 +23452,7 @@ Ontologia:
         nome: Req_TUB_010
         classe: BR.I.Hidráulica.Tubo
         Fatos:
-          é.pertencente.a: "BR_Req_de_HID_Tubo"
+          é.pertencente.a: "BR_Req_de_TUB_Hidráulicas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F0 - Código: I-01 - Objeto: Tubulação de água - Requisito: Atributo exigido."
@@ -23472,7 +23472,7 @@ Ontologia:
         nome: Req_TUB_011
         classe: BR.I.Hidráulica.Tubo
         Fatos:
-          é.pertencente.a: "BR_Req_de_HID_Tubo"
+          é.pertencente.a: "BR_Req_de_TUB_Hidráulicas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F0 - Código: I-01 - Objeto: Tubulação de água - Requisito: Atributo exigido."
@@ -23492,7 +23492,7 @@ Ontologia:
         nome: Req_TUB_012
         classe: BR.I.Hidráulica.Tubo
         Fatos:
-          é.pertencente.a: "BR_Req_de_HID_Tubo"
+          é.pertencente.a: "BR_Req_de_TUB_Hidráulicas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F2 - Código: I-01 - Objeto: Tubulação de água - Requisito: GlobalId exigido - Verificação técnica."
@@ -23512,7 +23512,7 @@ Ontologia:
         nome: Req_TUB_013
         classe: BR.I.Hidráulica.Tubo
         Fatos:
-          é.pertencente.a: "BR_Req_de_HID_Tubo"
+          é.pertencente.a: "BR_Req_de_TUB_Hidráulicas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F2 - Código: I-01 - Objeto: Tubulação de água - Requisito: Atributo exigido."
@@ -23532,7 +23532,7 @@ Ontologia:
         nome: Req_TUB_014
         classe: BR.I.Hidráulica.Tubo
         Fatos:
-          é.pertencente.a: "BR_Req_de_HID_Tubo"
+          é.pertencente.a: "BR_Req_de_TUB_Hidráulicas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F3 - Código: I-01 - Objeto: Tubulação de água - Requisito: GlobalId exigido - Verificação técnica."
@@ -23552,7 +23552,7 @@ Ontologia:
         nome: Req_TUB_015
         classe: BR.I.Hidráulica.Tubo
         Fatos:
-          é.pertencente.a: "BR_Req_de_HID_Tubo"
+          é.pertencente.a: "BR_Req_de_TUB_Hidráulicas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F3 - Código: I-01 - Objeto: Tubulação de água - Requisito: Atributo exigido."
@@ -23572,7 +23572,7 @@ Ontologia:
         nome: Req_TUB_016
         classe: BR.I.Hidráulica.Tubo
         Fatos:
-          é.pertencente.a: "BR_Req_de_HID_Tubo"
+          é.pertencente.a: "BR_Req_de_TUB_Hidráulicas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F3 - Código: I-01 - Objeto: Tubulação de água - Requisito: Atributo exigido."
@@ -23592,7 +23592,7 @@ Ontologia:
         nome: Req_TUB_017
         classe: BR.I.Hidráulica.Tubo
         Fatos:
-          é.pertencente.a: "BR_Req_de_HID_Tubo"
+          é.pertencente.a: "BR_Req_de_TUB_Hidráulicas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F4 - Código: I-01 - Objeto: Tubulação de água - Requisito: GlobalId exigido - Verificação técnica."
@@ -23612,7 +23612,7 @@ Ontologia:
         nome: Req_TUB_018
         classe: BR.I.Hidráulica.Tubo
         Fatos:
-          é.pertencente.a: "BR_Req_de_HID_Tubo"
+          é.pertencente.a: "BR_Req_de_TUB_Hidráulicas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F4 - Código: I-01 - Objeto: Tubulação de água - Requisito: Atributo exigido."
@@ -23632,7 +23632,7 @@ Ontologia:
         nome: Req_TUB_019
         classe: BR.I.Hidráulica.Tubo
         Fatos:
-          é.pertencente.a: "BR_Req_de_HID_Tubo"
+          é.pertencente.a: "BR_Req_de_TUB_Hidráulicas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F4 - Código: I-01 - Objeto: Tubulação de água - Requisito: Atributo exigido."
@@ -23652,7 +23652,7 @@ Ontologia:
         nome: Req_TUB_020
         classe: BR.I.Hidráulica.Tubo
         Fatos:
-          é.pertencente.a: "BR_Req_de_HID_Tubo"
+          é.pertencente.a: "BR_Req_de_TUB_Hidráulicas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-01 - Objeto: Tubulação de água - Requisito: GlobalId exigido - Verificação técnica."
@@ -23672,7 +23672,7 @@ Ontologia:
         nome: Req_TUB_021
         classe: BR.I.Hidráulica.Tubo
         Fatos:
-          é.pertencente.a: "BR_Req_de_HID_Tubo"
+          é.pertencente.a: "BR_Req_de_TUB_Hidráulicas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-01 - Objeto: Tubulação de água - Requisito: Atributo exigido."
@@ -23692,7 +23692,7 @@ Ontologia:
         nome: Req_TUB_022
         classe: BR.I.Hidráulica.Tubo
         Fatos:
-          é.pertencente.a: "BR_Req_de_HID_Tubo"
+          é.pertencente.a: "BR_Req_de_TUB_Hidráulicas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-01 - Objeto: Tubulação de água - Requisito: Atributo exigido."
@@ -23712,7 +23712,7 @@ Ontologia:
         nome: Req_TUB_023
         classe: BR.I.Hidráulica.Tubo
         Fatos:
-          é.pertencente.a: "BR_Req_de_HID_Tubo"
+          é.pertencente.a: "BR_Req_de_TUB_Hidráulicas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-01 - Objeto: Tubulação de água - Requisito: GlobalId exigido - Verificação técnica."
@@ -23732,7 +23732,7 @@ Ontologia:
         nome: Req_TUB_024
         classe: BR.I.Hidráulica.Tubo
         Fatos:
-          é.pertencente.a: "BR_Req_de_HID_Tubo"
+          é.pertencente.a: "BR_Req_de_TUB_Hidráulicas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-01 - Objeto: Tubulação de água - Requisito: Atributo exigido."
@@ -23752,7 +23752,7 @@ Ontologia:
         nome: Req_TUB_025
         classe: BR.I.Hidráulica.Tubo
         Fatos:
-          é.pertencente.a: "BR_Req_de_HID_Tubo"
+          é.pertencente.a: "BR_Req_de_TUB_Hidráulicas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-01 - Objeto: Tubulação de água - Requisito: Atributo exigido."
@@ -23772,7 +23772,7 @@ Ontologia:
         nome: Req_TUB_026
         classe: BR.I.Hidráulica.Tubo
         Fatos:
-          é.pertencente.a: "BR_Req_de_HID_Tubo"
+          é.pertencente.a: "BR_Req_de_TUB_Hidráulicas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F7 - Código: I-01 - Objeto: Tubulação de água - Requisito: GlobalId exigido - Verificação técnica."
@@ -23792,7 +23792,7 @@ Ontologia:
         nome: Req_TUB_027
         classe: BR.I.Hidráulica.Tubo
         Fatos:
-          é.pertencente.a: "BR_Req_de_HID_Tubo"
+          é.pertencente.a: "BR_Req_de_TUB_Hidráulicas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F7 - Código: I-01 - Objeto: Tubulação de água - Requisito: Atributo exigido."
@@ -23812,7 +23812,7 @@ Ontologia:
         nome: Req_TUB_028
         classe: BR.I.Hidráulica.Tubo
         Fatos:
-          é.pertencente.a: "BR_Req_de_HID_Tubo"
+          é.pertencente.a: "BR_Req_de_TUB_Hidráulicas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F7 - Código: I-01 - Objeto: Tubulação de água - Requisito: Atributo exigido."
@@ -23832,7 +23832,7 @@ Ontologia:
         nome: Req_TUB_029
         classe: BR.I.Hidráulica.Tubo
         Fatos:
-          é.pertencente.a: "BR_Req_de_HID_Tubo"
+          é.pertencente.a: "BR_Req_de_TUB_Hidráulicas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F0 - Código: I-01 - Objeto: Tubulação de água - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
@@ -23851,7 +23851,7 @@ Ontologia:
         nome: Req_TUB_030
         classe: BR.I.Hidráulica.Tubo
         Fatos:
-          é.pertencente.a: "BR_Req_de_HID_Tubo"
+          é.pertencente.a: "BR_Req_de_TUB_Hidráulicas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F3 - Código: I-01 - Objeto: Tubulação de água - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
@@ -23870,7 +23870,7 @@ Ontologia:
         nome: Req_TUB_031
         classe: BR.I.Hidráulica.Tubo
         Fatos:
-          é.pertencente.a: "BR_Req_de_HID_Tubo"
+          é.pertencente.a: "BR_Req_de_TUB_Hidráulicas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F4 - Código: I-01 - Objeto: Tubulação de água - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
@@ -23889,7 +23889,7 @@ Ontologia:
         nome: Req_TUB_032
         classe: BR.I.Hidráulica.Tubo
         Fatos:
-          é.pertencente.a: "BR_Req_de_HID_Tubo"
+          é.pertencente.a: "BR_Req_de_TUB_Hidráulicas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-01 - Objeto: Tubulação de água - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
@@ -23908,7 +23908,7 @@ Ontologia:
         nome: Req_TUB_033
         classe: BR.I.Hidráulica.Tubo
         Fatos:
-          é.pertencente.a: "BR_Req_de_HID_Tubo"
+          é.pertencente.a: "BR_Req_de_TUB_Hidráulicas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-01 - Objeto: Tubulação de água - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
@@ -23927,7 +23927,7 @@ Ontologia:
         nome: Req_TUB_034
         classe: BR.I.Hidráulica.Tubo
         Fatos:
-          é.pertencente.a: "BR_Req_de_HID_Tubo"
+          é.pertencente.a: "BR_Req_de_TUB_Hidráulicas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F7 - Código: I-01 - Objeto: Tubulação de água - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
@@ -23946,7 +23946,7 @@ Ontologia:
         nome: Req_TUB_035
         classe: BR.I.Hidráulica.Tubo
         Fatos:
-          é.pertencente.a: "BR_Req_de_HID_Tubo"
+          é.pertencente.a: "BR_Req_de_TUB_Hidráulicas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F0 - Código: I-01 - Objeto: Tubulação de água - Requisito: Parte de Andar."
@@ -23966,7 +23966,7 @@ Ontologia:
         nome: Req_TUB_036
         classe: BR.I.Hidráulica.Tubo
         Fatos:
-          é.pertencente.a: "BR_Req_de_HID_Tubo"
+          é.pertencente.a: "BR_Req_de_TUB_Hidráulicas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F2 - Código: I-01 - Objeto: Tubulação de água - Requisito: Parte de Andar."
@@ -23986,7 +23986,7 @@ Ontologia:
         nome: Req_TUB_037
         classe: BR.I.Hidráulica.Tubo
         Fatos:
-          é.pertencente.a: "BR_Req_de_HID_Tubo"
+          é.pertencente.a: "BR_Req_de_TUB_Hidráulicas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F3 - Código: I-01 - Objeto: Tubulação de água - Requisito: Parte de Andar."
@@ -24006,7 +24006,7 @@ Ontologia:
         nome: Req_TUB_038
         classe: BR.I.Hidráulica.Tubo
         Fatos:
-          é.pertencente.a: "BR_Req_de_HID_Tubo"
+          é.pertencente.a: "BR_Req_de_TUB_Hidráulicas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F4 - Código: I-01 - Objeto: Tubulação de água - Requisito: Parte de Andar."
@@ -24026,7 +24026,7 @@ Ontologia:
         nome: Req_TUB_039
         classe: BR.I.Hidráulica.Tubo
         Fatos:
-          é.pertencente.a: "BR_Req_de_HID_Tubo"
+          é.pertencente.a: "BR_Req_de_TUB_Hidráulicas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-01 - Objeto: Tubulação de água - Requisito: Parte de Andar."
@@ -24046,7 +24046,7 @@ Ontologia:
         nome: Req_TUB_040
         classe: BR.I.Hidráulica.Tubo
         Fatos:
-          é.pertencente.a: "BR_Req_de_HID_Tubo"
+          é.pertencente.a: "BR_Req_de_TUB_Hidráulicas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-01 - Objeto: Tubulação de água - Requisito: Parte de Andar."
@@ -24066,7 +24066,7 @@ Ontologia:
         nome: Req_TUB_041
         classe: BR.I.Hidráulica.Tubo
         Fatos:
-          é.pertencente.a: "BR_Req_de_HID_Tubo"
+          é.pertencente.a: "BR_Req_de_TUB_Hidráulicas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F7 - Código: I-01 - Objeto: Tubulação de água - Requisito: Parte de Andar."
@@ -24086,7 +24086,7 @@ Ontologia:
         nome: Req_TUB_042
         classe: BR.I.Hidráulica.Tubo
         Fatos:
-          é.pertencente.a: "BR_Req_de_HID_Tubo"
+          é.pertencente.a: "BR_Req_de_TUB_Hidráulicas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F0 - Código: I-01 - Objeto: Tubulação de água - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
@@ -24106,7 +24106,7 @@ Ontologia:
         nome: Req_TUB_043
         classe: BR.I.Hidráulica.Tubo
         Fatos:
-          é.pertencente.a: "BR_Req_de_HID_Tubo"
+          é.pertencente.a: "BR_Req_de_TUB_Hidráulicas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F3 - Código: I-01 - Objeto: Tubulação de água - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
@@ -24126,7 +24126,7 @@ Ontologia:
         nome: Req_TUB_044
         classe: BR.I.Hidráulica.Tubo
         Fatos:
-          é.pertencente.a: "BR_Req_de_HID_Tubo"
+          é.pertencente.a: "BR_Req_de_TUB_Hidráulicas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F4 - Código: I-01 - Objeto: Tubulação de água - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
@@ -24146,7 +24146,7 @@ Ontologia:
         nome: Req_TUB_045
         classe: BR.I.Hidráulica.Tubo
         Fatos:
-          é.pertencente.a: "BR_Req_de_HID_Tubo"
+          é.pertencente.a: "BR_Req_de_TUB_Hidráulicas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-01 - Objeto: Tubulação de água - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
@@ -24166,7 +24166,7 @@ Ontologia:
         nome: Req_TUB_046
         classe: BR.I.Hidráulica.Tubo
         Fatos:
-          é.pertencente.a: "BR_Req_de_HID_Tubo"
+          é.pertencente.a: "BR_Req_de_TUB_Hidráulicas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-01 - Objeto: Tubulação de água - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
@@ -24186,7 +24186,7 @@ Ontologia:
         nome: Req_TUB_047
         classe: BR.I.Hidráulica.Tubo
         Fatos:
-          é.pertencente.a: "BR_Req_de_HID_Tubo"
+          é.pertencente.a: "BR_Req_de_TUB_Hidráulicas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F7 - Código: I-01 - Objeto: Tubulação de água - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
@@ -24206,7 +24206,7 @@ Ontologia:
         nome: Req_TUB_048
         classe: BR.I.Hidráulica.Tubo
         Fatos:
-          é.pertencente.a: "BR_Req_de_HID_Tubo"
+          é.pertencente.a: "BR_Req_de_TUB_Hidráulicas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F3 - Código: I-01 - Objeto: Tubulação de água - Requisito: Presença de material - composição verificada na Verificação_T."
@@ -24227,7 +24227,7 @@ Ontologia:
         nome: Req_TUB_049
         classe: BR.I.Hidráulica.Tubo
         Fatos:
-          é.pertencente.a: "BR_Req_de_HID_Tubo"
+          é.pertencente.a: "BR_Req_de_TUB_Hidráulicas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F4 - Código: I-01 - Objeto: Tubulação de água - Requisito: Presença de material - composição verificada na Verificação_T."
@@ -24248,7 +24248,7 @@ Ontologia:
         nome: Req_TUB_050
         classe: BR.I.Hidráulica.Tubo
         Fatos:
-          é.pertencente.a: "BR_Req_de_HID_Tubo"
+          é.pertencente.a: "BR_Req_de_TUB_Hidráulicas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-01 - Objeto: Tubulação de água - Requisito: Presença de material - composição verificada na Verificação_T."
@@ -24269,7 +24269,7 @@ Ontologia:
         nome: Req_TUB_051
         classe: BR.I.Hidráulica.Tubo
         Fatos:
-          é.pertencente.a: "BR_Req_de_HID_Tubo"
+          é.pertencente.a: "BR_Req_de_TUB_Hidráulicas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-01 - Objeto: Tubulação de água - Requisito: Presença de material - composição verificada na Verificação_T."
@@ -24290,7 +24290,7 @@ Ontologia:
         nome: Req_TUB_052
         classe: BR.I.Hidráulica.Tubo
         Fatos:
-          é.pertencente.a: "BR_Req_de_HID_Tubo"
+          é.pertencente.a: "BR_Req_de_TUB_Hidráulicas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F3 - Código: I-01 - Objeto: Tubulação de água - Requisito: Propriedade NominalDiameter."
@@ -24312,7 +24312,7 @@ Ontologia:
         nome: Req_TUB_053
         classe: BR.I.Hidráulica.Tubo
         Fatos:
-          é.pertencente.a: "BR_Req_de_HID_Tubo"
+          é.pertencente.a: "BR_Req_de_TUB_Hidráulicas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F4 - Código: I-01 - Objeto: Tubulação de água - Requisito: Propriedade NominalDiameter."
@@ -24334,7 +24334,7 @@ Ontologia:
         nome: Req_TUB_054
         classe: BR.I.Hidráulica.Tubo
         Fatos:
-          é.pertencente.a: "BR_Req_de_HID_Tubo"
+          é.pertencente.a: "BR_Req_de_TUB_Hidráulicas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-01 - Objeto: Tubulação de água - Requisito: Propriedade NominalDiameter."
@@ -24356,7 +24356,7 @@ Ontologia:
         nome: Req_TUB_055
         classe: BR.I.Hidráulica.Tubo
         Fatos:
-          é.pertencente.a: "BR_Req_de_HID_Tubo"
+          é.pertencente.a: "BR_Req_de_TUB_Hidráulicas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-01 - Objeto: Tubulação de água - Requisito: Propriedade NominalDiameter."
@@ -24378,7 +24378,7 @@ Ontologia:
         nome: Req_TUB_056
         classe: BR.I.Hidráulica.Tubo
         Fatos:
-          é.pertencente.a: "BR_Req_de_HID_Tubo"
+          é.pertencente.a: "BR_Req_de_TUB_Hidráulicas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F3 - Código: I-01 - Objeto: Tubulação de água - Requisito: Propriedade Length."
@@ -24400,7 +24400,7 @@ Ontologia:
         nome: Req_TUB_057
         classe: BR.I.Hidráulica.Tubo
         Fatos:
-          é.pertencente.a: "BR_Req_de_HID_Tubo"
+          é.pertencente.a: "BR_Req_de_TUB_Hidráulicas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F4 - Código: I-01 - Objeto: Tubulação de água - Requisito: Propriedade Length."
@@ -24422,7 +24422,7 @@ Ontologia:
         nome: Req_TUB_058
         classe: BR.I.Hidráulica.Tubo
         Fatos:
-          é.pertencente.a: "BR_Req_de_HID_Tubo"
+          é.pertencente.a: "BR_Req_de_TUB_Hidráulicas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-01 - Objeto: Tubulação de água - Requisito: Propriedade Length."
@@ -24444,7 +24444,7 @@ Ontologia:
         nome: Req_TUB_059
         classe: BR.I.Hidráulica.Tubo
         Fatos:
-          é.pertencente.a: "BR_Req_de_HID_Tubo"
+          é.pertencente.a: "BR_Req_de_TUB_Hidráulicas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-01 - Objeto: Tubulação de água - Requisito: Propriedade Length."
@@ -24466,7 +24466,7 @@ Ontologia:
         nome: Req_TUB_060
         classe: BR.I.Hidráulica.Tubo
         Fatos:
-          é.pertencente.a: "BR_Req_de_HID_Tubo"
+          é.pertencente.a: "BR_Req_de_TUB_Hidráulicas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F3 - Código: I-01 - Objeto: Tubulação de água - Requisito: Parte de um sistema de distribuição."
@@ -24488,7 +24488,7 @@ Ontologia:
         nome: Req_TUB_061
         classe: BR.I.Hidráulica.Tubo
         Fatos:
-          é.pertencente.a: "BR_Req_de_HID_Tubo"
+          é.pertencente.a: "BR_Req_de_TUB_Hidráulicas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F4 - Código: I-01 - Objeto: Tubulação de água - Requisito: Parte de um sistema de distribuição."
@@ -24510,7 +24510,7 @@ Ontologia:
         nome: Req_TUB_062
         classe: BR.I.Hidráulica.Tubo
         Fatos:
-          é.pertencente.a: "BR_Req_de_HID_Tubo"
+          é.pertencente.a: "BR_Req_de_TUB_Hidráulicas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-01 - Objeto: Tubulação de água - Requisito: Parte de um sistema de distribuição."
@@ -24532,7 +24532,7 @@ Ontologia:
         nome: Req_TUB_063
         classe: BR.I.Hidráulica.Tubo
         Fatos:
-          é.pertencente.a: "BR_Req_de_HID_Tubo"
+          é.pertencente.a: "BR_Req_de_TUB_Hidráulicas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-01 - Objeto: Tubulação de água - Requisito: Parte de um sistema de distribuição."
@@ -24554,7 +24554,7 @@ Ontologia:
         nome: Req_TUB_064
         classe: BR.I.Hidráulica.Tubo
         Fatos:
-          é.pertencente.a: "BR_Req_de_HID_Tubo"
+          é.pertencente.a: "BR_Req_de_TUB_Hidráulicas"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F7 - Código: I-01 - Objeto: Tubulação de água - Requisito: Parte de um sistema de distribuição."
@@ -24589,7 +24589,7 @@ Ontologia:
         nome: Req_ICB_001
         classe: BR.P.Incêndio.Combate
         Fatos:
-          é.pertencente.a: "BR_Req_de_INC_Comb"
+          é.pertencente.a: "BR_Req_de_INC_Combate"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F3 - Código: I-17 - Objeto: Hidrante ou extintor - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15) - Verificar por IDS complementar."
@@ -24611,7 +24611,7 @@ Ontologia:
         nome: Req_ICB_002
         classe: BR.P.Incêndio.Combate
         Fatos:
-          é.pertencente.a: "BR_Req_de_INC_Comb"
+          é.pertencente.a: "BR_Req_de_INC_Combate"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F4 - Código: I-17 - Objeto: Hidrante ou extintor - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15) - Verificar por IDS complementar."
@@ -24633,7 +24633,7 @@ Ontologia:
         nome: Req_ICB_003
         classe: BR.P.Incêndio.Combate
         Fatos:
-          é.pertencente.a: "BR_Req_de_INC_Comb"
+          é.pertencente.a: "BR_Req_de_INC_Combate"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-17 - Objeto: Hidrante ou extintor - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15) - Verificar por IDS complementar."
@@ -24655,7 +24655,7 @@ Ontologia:
         nome: Req_ICB_004
         classe: BR.P.Incêndio.Combate
         Fatos:
-          é.pertencente.a: "BR_Req_de_INC_Comb"
+          é.pertencente.a: "BR_Req_de_INC_Combate"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-17 - Objeto: Hidrante ou extintor - Requisito: Só com U-10 ativado (RQ-10.14) - Verificar por IDS complementar."
@@ -24677,7 +24677,7 @@ Ontologia:
         nome: Req_ICB_005
         classe: BR.P.Incêndio.Combate
         Fatos:
-          é.pertencente.a: "BR_Req_de_INC_Comb"
+          é.pertencente.a: "BR_Req_de_INC_Combate"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-17 - Objeto: Hidrante ou extintor - Requisito: Só com U-10 ativado (RQ-10.14) - Verificar por IDS complementar."
@@ -24699,7 +24699,7 @@ Ontologia:
         nome: Req_ICB_006
         classe: BR.P.Incêndio.Combate
         Fatos:
-          é.pertencente.a: "BR_Req_de_INC_Comb"
+          é.pertencente.a: "BR_Req_de_INC_Combate"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-17 - Objeto: Hidrante ou extintor - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15) - Verificar por IDS complementar."
@@ -24721,7 +24721,7 @@ Ontologia:
         nome: Req_ICB_007
         classe: BR.P.Incêndio.Combate
         Fatos:
-          é.pertencente.a: "BR_Req_de_INC_Comb"
+          é.pertencente.a: "BR_Req_de_INC_Combate"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-17 - Objeto: Hidrante ou extintor - Requisito: Só com U-10 ativado (RQ-10.14) - Verificar por IDS complementar."
@@ -24743,7 +24743,7 @@ Ontologia:
         nome: Req_ICB_008
         classe: BR.P.Incêndio.Combate
         Fatos:
-          é.pertencente.a: "BR_Req_de_INC_Comb"
+          é.pertencente.a: "BR_Req_de_INC_Combate"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-17 - Objeto: Hidrante ou extintor - Requisito: Só com U-10 ativado (RQ-10.14) - Verificar por IDS complementar."
@@ -24765,7 +24765,7 @@ Ontologia:
         nome: Req_ICB_009
         classe: BR.P.Incêndio.Combate
         Fatos:
-          é.pertencente.a: "BR_Req_de_INC_Comb"
+          é.pertencente.a: "BR_Req_de_INC_Combate"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F0 - Código: I-17 - Objeto: Hidrante ou extintor - Requisito: GlobalId exigido - Verificação técnica."
@@ -24785,7 +24785,7 @@ Ontologia:
         nome: Req_ICB_010
         classe: BR.P.Incêndio.Combate
         Fatos:
-          é.pertencente.a: "BR_Req_de_INC_Comb"
+          é.pertencente.a: "BR_Req_de_INC_Combate"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F0 - Código: I-17 - Objeto: Hidrante ou extintor - Requisito: Atributo exigido."
@@ -24805,7 +24805,7 @@ Ontologia:
         nome: Req_ICB_011
         classe: BR.P.Incêndio.Combate
         Fatos:
-          é.pertencente.a: "BR_Req_de_INC_Comb"
+          é.pertencente.a: "BR_Req_de_INC_Combate"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F0 - Código: I-17 - Objeto: Hidrante ou extintor - Requisito: Atributo exigido."
@@ -24825,7 +24825,7 @@ Ontologia:
         nome: Req_ICB_012
         classe: BR.P.Incêndio.Combate
         Fatos:
-          é.pertencente.a: "BR_Req_de_INC_Comb"
+          é.pertencente.a: "BR_Req_de_INC_Combate"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F2 - Código: I-17 - Objeto: Hidrante ou extintor - Requisito: GlobalId exigido - Verificação técnica."
@@ -24845,7 +24845,7 @@ Ontologia:
         nome: Req_ICB_013
         classe: BR.P.Incêndio.Combate
         Fatos:
-          é.pertencente.a: "BR_Req_de_INC_Comb"
+          é.pertencente.a: "BR_Req_de_INC_Combate"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F2 - Código: I-17 - Objeto: Hidrante ou extintor - Requisito: Atributo exigido."
@@ -24865,7 +24865,7 @@ Ontologia:
         nome: Req_ICB_014
         classe: BR.P.Incêndio.Combate
         Fatos:
-          é.pertencente.a: "BR_Req_de_INC_Comb"
+          é.pertencente.a: "BR_Req_de_INC_Combate"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F3 - Código: I-17 - Objeto: Hidrante ou extintor - Requisito: GlobalId exigido - Verificação técnica."
@@ -24885,7 +24885,7 @@ Ontologia:
         nome: Req_ICB_015
         classe: BR.P.Incêndio.Combate
         Fatos:
-          é.pertencente.a: "BR_Req_de_INC_Comb"
+          é.pertencente.a: "BR_Req_de_INC_Combate"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F3 - Código: I-17 - Objeto: Hidrante ou extintor - Requisito: Atributo exigido."
@@ -24905,7 +24905,7 @@ Ontologia:
         nome: Req_ICB_016
         classe: BR.P.Incêndio.Combate
         Fatos:
-          é.pertencente.a: "BR_Req_de_INC_Comb"
+          é.pertencente.a: "BR_Req_de_INC_Combate"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F3 - Código: I-17 - Objeto: Hidrante ou extintor - Requisito: Atributo exigido."
@@ -24925,7 +24925,7 @@ Ontologia:
         nome: Req_ICB_017
         classe: BR.P.Incêndio.Combate
         Fatos:
-          é.pertencente.a: "BR_Req_de_INC_Comb"
+          é.pertencente.a: "BR_Req_de_INC_Combate"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F4 - Código: I-17 - Objeto: Hidrante ou extintor - Requisito: GlobalId exigido - Verificação técnica."
@@ -24945,7 +24945,7 @@ Ontologia:
         nome: Req_ICB_018
         classe: BR.P.Incêndio.Combate
         Fatos:
-          é.pertencente.a: "BR_Req_de_INC_Comb"
+          é.pertencente.a: "BR_Req_de_INC_Combate"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F4 - Código: I-17 - Objeto: Hidrante ou extintor - Requisito: Atributo exigido."
@@ -24965,7 +24965,7 @@ Ontologia:
         nome: Req_ICB_019
         classe: BR.P.Incêndio.Combate
         Fatos:
-          é.pertencente.a: "BR_Req_de_INC_Comb"
+          é.pertencente.a: "BR_Req_de_INC_Combate"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F4 - Código: I-17 - Objeto: Hidrante ou extintor - Requisito: Atributo exigido."
@@ -24985,7 +24985,7 @@ Ontologia:
         nome: Req_ICB_020
         classe: BR.P.Incêndio.Combate
         Fatos:
-          é.pertencente.a: "BR_Req_de_INC_Comb"
+          é.pertencente.a: "BR_Req_de_INC_Combate"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-17 - Objeto: Hidrante ou extintor - Requisito: GlobalId exigido - Verificação técnica."
@@ -25005,7 +25005,7 @@ Ontologia:
         nome: Req_ICB_021
         classe: BR.P.Incêndio.Combate
         Fatos:
-          é.pertencente.a: "BR_Req_de_INC_Comb"
+          é.pertencente.a: "BR_Req_de_INC_Combate"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-17 - Objeto: Hidrante ou extintor - Requisito: Atributo exigido."
@@ -25025,7 +25025,7 @@ Ontologia:
         nome: Req_ICB_022
         classe: BR.P.Incêndio.Combate
         Fatos:
-          é.pertencente.a: "BR_Req_de_INC_Comb"
+          é.pertencente.a: "BR_Req_de_INC_Combate"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-17 - Objeto: Hidrante ou extintor - Requisito: Atributo exigido."
@@ -25045,7 +25045,7 @@ Ontologia:
         nome: Req_ICB_023
         classe: BR.P.Incêndio.Combate
         Fatos:
-          é.pertencente.a: "BR_Req_de_INC_Comb"
+          é.pertencente.a: "BR_Req_de_INC_Combate"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-17 - Objeto: Hidrante ou extintor - Requisito: GlobalId exigido - Verificação técnica."
@@ -25065,7 +25065,7 @@ Ontologia:
         nome: Req_ICB_024
         classe: BR.P.Incêndio.Combate
         Fatos:
-          é.pertencente.a: "BR_Req_de_INC_Comb"
+          é.pertencente.a: "BR_Req_de_INC_Combate"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-17 - Objeto: Hidrante ou extintor - Requisito: Atributo exigido."
@@ -25085,7 +25085,7 @@ Ontologia:
         nome: Req_ICB_025
         classe: BR.P.Incêndio.Combate
         Fatos:
-          é.pertencente.a: "BR_Req_de_INC_Comb"
+          é.pertencente.a: "BR_Req_de_INC_Combate"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-17 - Objeto: Hidrante ou extintor - Requisito: Atributo exigido."
@@ -25105,7 +25105,7 @@ Ontologia:
         nome: Req_ICB_026
         classe: BR.P.Incêndio.Combate
         Fatos:
-          é.pertencente.a: "BR_Req_de_INC_Comb"
+          é.pertencente.a: "BR_Req_de_INC_Combate"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F7 - Código: I-17 - Objeto: Hidrante ou extintor - Requisito: GlobalId exigido - Verificação técnica."
@@ -25125,7 +25125,7 @@ Ontologia:
         nome: Req_ICB_027
         classe: BR.P.Incêndio.Combate
         Fatos:
-          é.pertencente.a: "BR_Req_de_INC_Comb"
+          é.pertencente.a: "BR_Req_de_INC_Combate"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F7 - Código: I-17 - Objeto: Hidrante ou extintor - Requisito: Atributo exigido."
@@ -25145,7 +25145,7 @@ Ontologia:
         nome: Req_ICB_028
         classe: BR.P.Incêndio.Combate
         Fatos:
-          é.pertencente.a: "BR_Req_de_INC_Comb"
+          é.pertencente.a: "BR_Req_de_INC_Combate"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F7 - Código: I-17 - Objeto: Hidrante ou extintor - Requisito: Atributo exigido."
@@ -25165,7 +25165,7 @@ Ontologia:
         nome: Req_ICB_029
         classe: BR.P.Incêndio.Combate
         Fatos:
-          é.pertencente.a: "BR_Req_de_INC_Comb"
+          é.pertencente.a: "BR_Req_de_INC_Combate"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F0 - Código: I-17 - Objeto: Hidrante ou extintor - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
@@ -25184,7 +25184,7 @@ Ontologia:
         nome: Req_ICB_030
         classe: BR.P.Incêndio.Combate
         Fatos:
-          é.pertencente.a: "BR_Req_de_INC_Comb"
+          é.pertencente.a: "BR_Req_de_INC_Combate"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F3 - Código: I-17 - Objeto: Hidrante ou extintor - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
@@ -25203,7 +25203,7 @@ Ontologia:
         nome: Req_ICB_031
         classe: BR.P.Incêndio.Combate
         Fatos:
-          é.pertencente.a: "BR_Req_de_INC_Comb"
+          é.pertencente.a: "BR_Req_de_INC_Combate"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F4 - Código: I-17 - Objeto: Hidrante ou extintor - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
@@ -25222,7 +25222,7 @@ Ontologia:
         nome: Req_ICB_032
         classe: BR.P.Incêndio.Combate
         Fatos:
-          é.pertencente.a: "BR_Req_de_INC_Comb"
+          é.pertencente.a: "BR_Req_de_INC_Combate"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-17 - Objeto: Hidrante ou extintor - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
@@ -25241,7 +25241,7 @@ Ontologia:
         nome: Req_ICB_033
         classe: BR.P.Incêndio.Combate
         Fatos:
-          é.pertencente.a: "BR_Req_de_INC_Comb"
+          é.pertencente.a: "BR_Req_de_INC_Combate"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-17 - Objeto: Hidrante ou extintor - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
@@ -25260,7 +25260,7 @@ Ontologia:
         nome: Req_ICB_034
         classe: BR.P.Incêndio.Combate
         Fatos:
-          é.pertencente.a: "BR_Req_de_INC_Comb"
+          é.pertencente.a: "BR_Req_de_INC_Combate"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F7 - Código: I-17 - Objeto: Hidrante ou extintor - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
@@ -25279,7 +25279,7 @@ Ontologia:
         nome: Req_ICB_035
         classe: BR.P.Incêndio.Combate
         Fatos:
-          é.pertencente.a: "BR_Req_de_INC_Comb"
+          é.pertencente.a: "BR_Req_de_INC_Combate"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F0 - Código: I-17 - Objeto: Hidrante ou extintor - Requisito: Parte de Andar."
@@ -25299,7 +25299,7 @@ Ontologia:
         nome: Req_ICB_036
         classe: BR.P.Incêndio.Combate
         Fatos:
-          é.pertencente.a: "BR_Req_de_INC_Comb"
+          é.pertencente.a: "BR_Req_de_INC_Combate"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F2 - Código: I-17 - Objeto: Hidrante ou extintor - Requisito: Parte de Andar."
@@ -25319,7 +25319,7 @@ Ontologia:
         nome: Req_ICB_037
         classe: BR.P.Incêndio.Combate
         Fatos:
-          é.pertencente.a: "BR_Req_de_INC_Comb"
+          é.pertencente.a: "BR_Req_de_INC_Combate"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F3 - Código: I-17 - Objeto: Hidrante ou extintor - Requisito: Parte de Andar."
@@ -25339,7 +25339,7 @@ Ontologia:
         nome: Req_ICB_038
         classe: BR.P.Incêndio.Combate
         Fatos:
-          é.pertencente.a: "BR_Req_de_INC_Comb"
+          é.pertencente.a: "BR_Req_de_INC_Combate"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F4 - Código: I-17 - Objeto: Hidrante ou extintor - Requisito: Parte de Andar."
@@ -25359,7 +25359,7 @@ Ontologia:
         nome: Req_ICB_039
         classe: BR.P.Incêndio.Combate
         Fatos:
-          é.pertencente.a: "BR_Req_de_INC_Comb"
+          é.pertencente.a: "BR_Req_de_INC_Combate"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-17 - Objeto: Hidrante ou extintor - Requisito: Parte de Andar."
@@ -25379,7 +25379,7 @@ Ontologia:
         nome: Req_ICB_040
         classe: BR.P.Incêndio.Combate
         Fatos:
-          é.pertencente.a: "BR_Req_de_INC_Comb"
+          é.pertencente.a: "BR_Req_de_INC_Combate"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-17 - Objeto: Hidrante ou extintor - Requisito: Parte de Andar."
@@ -25399,7 +25399,7 @@ Ontologia:
         nome: Req_ICB_041
         classe: BR.P.Incêndio.Combate
         Fatos:
-          é.pertencente.a: "BR_Req_de_INC_Comb"
+          é.pertencente.a: "BR_Req_de_INC_Combate"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F7 - Código: I-17 - Objeto: Hidrante ou extintor - Requisito: Parte de Andar."
@@ -25419,7 +25419,7 @@ Ontologia:
         nome: Req_ICB_042
         classe: BR.P.Incêndio.Combate
         Fatos:
-          é.pertencente.a: "BR_Req_de_INC_Comb"
+          é.pertencente.a: "BR_Req_de_INC_Combate"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F0 - Código: I-17 - Objeto: Hidrante ou extintor - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
@@ -25439,7 +25439,7 @@ Ontologia:
         nome: Req_ICB_043
         classe: BR.P.Incêndio.Combate
         Fatos:
-          é.pertencente.a: "BR_Req_de_INC_Comb"
+          é.pertencente.a: "BR_Req_de_INC_Combate"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F3 - Código: I-17 - Objeto: Hidrante ou extintor - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
@@ -25459,7 +25459,7 @@ Ontologia:
         nome: Req_ICB_044
         classe: BR.P.Incêndio.Combate
         Fatos:
-          é.pertencente.a: "BR_Req_de_INC_Comb"
+          é.pertencente.a: "BR_Req_de_INC_Combate"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F4 - Código: I-17 - Objeto: Hidrante ou extintor - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
@@ -25479,7 +25479,7 @@ Ontologia:
         nome: Req_ICB_045
         classe: BR.P.Incêndio.Combate
         Fatos:
-          é.pertencente.a: "BR_Req_de_INC_Comb"
+          é.pertencente.a: "BR_Req_de_INC_Combate"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-17 - Objeto: Hidrante ou extintor - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
@@ -25499,7 +25499,7 @@ Ontologia:
         nome: Req_ICB_046
         classe: BR.P.Incêndio.Combate
         Fatos:
-          é.pertencente.a: "BR_Req_de_INC_Comb"
+          é.pertencente.a: "BR_Req_de_INC_Combate"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-17 - Objeto: Hidrante ou extintor - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
@@ -25519,7 +25519,7 @@ Ontologia:
         nome: Req_ICB_047
         classe: BR.P.Incêndio.Combate
         Fatos:
-          é.pertencente.a: "BR_Req_de_INC_Comb"
+          é.pertencente.a: "BR_Req_de_INC_Combate"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F7 - Código: I-17 - Objeto: Hidrante ou extintor - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
@@ -25539,7 +25539,7 @@ Ontologia:
         nome: Req_ICB_048
         classe: BR.P.Incêndio.Combate
         Fatos:
-          é.pertencente.a: "BR_Req_de_INC_Comb"
+          é.pertencente.a: "BR_Req_de_INC_Combate"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F3 - Código: I-17 - Objeto: Hidrante ou extintor - Requisito: Name do tipo conferido no quadro de esquadrias/equipamentos - IDS 1.0 não expressa exigência de tipo com nome livre de forma útil."
@@ -25559,7 +25559,7 @@ Ontologia:
         nome: Req_ICB_049
         classe: BR.P.Incêndio.Combate
         Fatos:
-          é.pertencente.a: "BR_Req_de_INC_Comb"
+          é.pertencente.a: "BR_Req_de_INC_Combate"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F4 - Código: I-17 - Objeto: Hidrante ou extintor - Requisito: Name do tipo conferido no quadro de esquadrias/equipamentos - IDS 1.0 não expressa exigência de tipo com nome livre de forma útil."
@@ -25579,7 +25579,7 @@ Ontologia:
         nome: Req_ICB_050
         classe: BR.P.Incêndio.Combate
         Fatos:
-          é.pertencente.a: "BR_Req_de_INC_Comb"
+          é.pertencente.a: "BR_Req_de_INC_Combate"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-17 - Objeto: Hidrante ou extintor - Requisito: Name do tipo conferido no quadro de esquadrias/equipamentos - IDS 1.0 não expressa exigência de tipo com nome livre de forma útil."
@@ -25599,7 +25599,7 @@ Ontologia:
         nome: Req_ICB_051
         classe: BR.P.Incêndio.Combate
         Fatos:
-          é.pertencente.a: "BR_Req_de_INC_Comb"
+          é.pertencente.a: "BR_Req_de_INC_Combate"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-17 - Objeto: Hidrante ou extintor - Requisito: Name do tipo conferido no quadro de esquadrias/equipamentos - IDS 1.0 não expressa exigência de tipo com nome livre de forma útil."
@@ -25619,7 +25619,7 @@ Ontologia:
         nome: Req_ICB_052
         classe: BR.P.Incêndio.Combate
         Fatos:
-          é.pertencente.a: "BR_Req_de_INC_Comb"
+          é.pertencente.a: "BR_Req_de_INC_Combate"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F7 - Código: I-17 - Objeto: Hidrante ou extintor - Requisito: Name do tipo conferido no quadro de esquadrias/equipamentos - IDS 1.0 não expressa exigência de tipo com nome livre de forma útil."
@@ -25652,7 +25652,7 @@ Ontologia:
         nome: Req_IDT_001
         classe: BR.P.Incêndio.Detector
         Fatos:
-          é.pertencente.a: "BR_Req_de_INC_Detec"
+          é.pertencente.a: "BR_Req_de_INC_Deteccão"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F3 - Código: I-18 - Objeto: Detector ou alarme ou sinalização de emergência - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15) - Verificar por IDS complementar."
@@ -25674,7 +25674,7 @@ Ontologia:
         nome: Req_IDT_002
         classe: BR.P.Incêndio.Detector
         Fatos:
-          é.pertencente.a: "BR_Req_de_INC_Detec"
+          é.pertencente.a: "BR_Req_de_INC_Deteccão"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F4 - Código: I-18 - Objeto: Detector ou alarme ou sinalização de emergência - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15) - Verificar por IDS complementar."
@@ -25696,7 +25696,7 @@ Ontologia:
         nome: Req_IDT_003
         classe: BR.P.Incêndio.Detector
         Fatos:
-          é.pertencente.a: "BR_Req_de_INC_Detec"
+          é.pertencente.a: "BR_Req_de_INC_Deteccão"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-18 - Objeto: Detector ou alarme ou sinalização de emergência - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15) - Verificar por IDS complementar."
@@ -25718,7 +25718,7 @@ Ontologia:
         nome: Req_IDT_004
         classe: BR.P.Incêndio.Detector
         Fatos:
-          é.pertencente.a: "BR_Req_de_INC_Detec"
+          é.pertencente.a: "BR_Req_de_INC_Deteccão"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-18 - Objeto: Detector ou alarme ou sinalização de emergência - Requisito: Só com U-10 ativado (RQ-10.14) - Verificar por IDS complementar."
@@ -25740,7 +25740,7 @@ Ontologia:
         nome: Req_IDT_005
         classe: BR.P.Incêndio.Detector
         Fatos:
-          é.pertencente.a: "BR_Req_de_INC_Detec"
+          é.pertencente.a: "BR_Req_de_INC_Deteccão"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-18 - Objeto: Detector ou alarme ou sinalização de emergência - Requisito: Só com U-10 ativado (RQ-10.14) - Verificar por IDS complementar."
@@ -25762,7 +25762,7 @@ Ontologia:
         nome: Req_IDT_006
         classe: BR.P.Incêndio.Detector
         Fatos:
-          é.pertencente.a: "BR_Req_de_INC_Detec"
+          é.pertencente.a: "BR_Req_de_INC_Deteccão"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-18 - Objeto: Detector ou alarme ou sinalização de emergência - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15) - Verificar por IDS complementar."
@@ -25784,7 +25784,7 @@ Ontologia:
         nome: Req_IDT_007
         classe: BR.P.Incêndio.Detector
         Fatos:
-          é.pertencente.a: "BR_Req_de_INC_Detec"
+          é.pertencente.a: "BR_Req_de_INC_Deteccão"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-18 - Objeto: Detector ou alarme ou sinalização de emergência - Requisito: Só com U-10 ativado (RQ-10.14) - Verificar por IDS complementar."
@@ -25806,7 +25806,7 @@ Ontologia:
         nome: Req_IDT_008
         classe: BR.P.Incêndio.Detector
         Fatos:
-          é.pertencente.a: "BR_Req_de_INC_Detec"
+          é.pertencente.a: "BR_Req_de_INC_Deteccão"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-18 - Objeto: Detector ou alarme ou sinalização de emergência - Requisito: Só com U-10 ativado (RQ-10.14) - Verificar por IDS complementar."
@@ -25828,7 +25828,7 @@ Ontologia:
         nome: Req_IDT_009
         classe: BR.P.Incêndio.Detector
         Fatos:
-          é.pertencente.a: "BR_Req_de_INC_Detec"
+          é.pertencente.a: "BR_Req_de_INC_Deteccão"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F0 - Código: I-18 - Objeto: Detector ou alarme ou sinalização de emergência - Requisito: GlobalId exigido - Verificação técnica."
@@ -25848,7 +25848,7 @@ Ontologia:
         nome: Req_IDT_010
         classe: BR.P.Incêndio.Detector
         Fatos:
-          é.pertencente.a: "BR_Req_de_INC_Detec"
+          é.pertencente.a: "BR_Req_de_INC_Deteccão"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F0 - Código: I-18 - Objeto: Detector ou alarme ou sinalização de emergência - Requisito: Atributo exigido."
@@ -25868,7 +25868,7 @@ Ontologia:
         nome: Req_IDT_011
         classe: BR.P.Incêndio.Detector
         Fatos:
-          é.pertencente.a: "BR_Req_de_INC_Detec"
+          é.pertencente.a: "BR_Req_de_INC_Deteccão"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F0 - Código: I-18 - Objeto: Detector ou alarme ou sinalização de emergência - Requisito: Atributo exigido."
@@ -25888,7 +25888,7 @@ Ontologia:
         nome: Req_IDT_012
         classe: BR.P.Incêndio.Detector
         Fatos:
-          é.pertencente.a: "BR_Req_de_INC_Detec"
+          é.pertencente.a: "BR_Req_de_INC_Deteccão"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F2 - Código: I-18 - Objeto: Detector ou alarme ou sinalização de emergência - Requisito: GlobalId exigido - Verificação técnica."
@@ -25908,7 +25908,7 @@ Ontologia:
         nome: Req_IDT_013
         classe: BR.P.Incêndio.Detector
         Fatos:
-          é.pertencente.a: "BR_Req_de_INC_Detec"
+          é.pertencente.a: "BR_Req_de_INC_Deteccão"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F2 - Código: I-18 - Objeto: Detector ou alarme ou sinalização de emergência - Requisito: Atributo exigido."
@@ -25928,7 +25928,7 @@ Ontologia:
         nome: Req_IDT_014
         classe: BR.P.Incêndio.Detector
         Fatos:
-          é.pertencente.a: "BR_Req_de_INC_Detec"
+          é.pertencente.a: "BR_Req_de_INC_Deteccão"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F3 - Código: I-18 - Objeto: Detector ou alarme ou sinalização de emergência - Requisito: GlobalId exigido - Verificação técnica."
@@ -25948,7 +25948,7 @@ Ontologia:
         nome: Req_IDT_015
         classe: BR.P.Incêndio.Detector
         Fatos:
-          é.pertencente.a: "BR_Req_de_INC_Detec"
+          é.pertencente.a: "BR_Req_de_INC_Deteccão"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F3 - Código: I-18 - Objeto: Detector ou alarme ou sinalização de emergência - Requisito: Atributo exigido."
@@ -25968,7 +25968,7 @@ Ontologia:
         nome: Req_IDT_016
         classe: BR.P.Incêndio.Detector
         Fatos:
-          é.pertencente.a: "BR_Req_de_INC_Detec"
+          é.pertencente.a: "BR_Req_de_INC_Deteccão"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F3 - Código: I-18 - Objeto: Detector ou alarme ou sinalização de emergência - Requisito: Atributo exigido."
@@ -25988,7 +25988,7 @@ Ontologia:
         nome: Req_IDT_017
         classe: BR.P.Incêndio.Detector
         Fatos:
-          é.pertencente.a: "BR_Req_de_INC_Detec"
+          é.pertencente.a: "BR_Req_de_INC_Deteccão"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F4 - Código: I-18 - Objeto: Detector ou alarme ou sinalização de emergência - Requisito: GlobalId exigido - Verificação técnica."
@@ -26008,7 +26008,7 @@ Ontologia:
         nome: Req_IDT_018
         classe: BR.P.Incêndio.Detector
         Fatos:
-          é.pertencente.a: "BR_Req_de_INC_Detec"
+          é.pertencente.a: "BR_Req_de_INC_Deteccão"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F4 - Código: I-18 - Objeto: Detector ou alarme ou sinalização de emergência - Requisito: Atributo exigido."
@@ -26028,7 +26028,7 @@ Ontologia:
         nome: Req_IDT_019
         classe: BR.P.Incêndio.Detector
         Fatos:
-          é.pertencente.a: "BR_Req_de_INC_Detec"
+          é.pertencente.a: "BR_Req_de_INC_Deteccão"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F4 - Código: I-18 - Objeto: Detector ou alarme ou sinalização de emergência - Requisito: Atributo exigido."
@@ -26048,7 +26048,7 @@ Ontologia:
         nome: Req_IDT_020
         classe: BR.P.Incêndio.Detector
         Fatos:
-          é.pertencente.a: "BR_Req_de_INC_Detec"
+          é.pertencente.a: "BR_Req_de_INC_Deteccão"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-18 - Objeto: Detector ou alarme ou sinalização de emergência - Requisito: GlobalId exigido - Verificação técnica."
@@ -26068,7 +26068,7 @@ Ontologia:
         nome: Req_IDT_021
         classe: BR.P.Incêndio.Detector
         Fatos:
-          é.pertencente.a: "BR_Req_de_INC_Detec"
+          é.pertencente.a: "BR_Req_de_INC_Deteccão"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-18 - Objeto: Detector ou alarme ou sinalização de emergência - Requisito: Atributo exigido."
@@ -26088,7 +26088,7 @@ Ontologia:
         nome: Req_IDT_022
         classe: BR.P.Incêndio.Detector
         Fatos:
-          é.pertencente.a: "BR_Req_de_INC_Detec"
+          é.pertencente.a: "BR_Req_de_INC_Deteccão"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-18 - Objeto: Detector ou alarme ou sinalização de emergência - Requisito: Atributo exigido."
@@ -26108,7 +26108,7 @@ Ontologia:
         nome: Req_IDT_023
         classe: BR.P.Incêndio.Detector
         Fatos:
-          é.pertencente.a: "BR_Req_de_INC_Detec"
+          é.pertencente.a: "BR_Req_de_INC_Deteccão"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-18 - Objeto: Detector ou alarme ou sinalização de emergência - Requisito: GlobalId exigido - Verificação técnica."
@@ -26128,7 +26128,7 @@ Ontologia:
         nome: Req_IDT_024
         classe: BR.P.Incêndio.Detector
         Fatos:
-          é.pertencente.a: "BR_Req_de_INC_Detec"
+          é.pertencente.a: "BR_Req_de_INC_Deteccão"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-18 - Objeto: Detector ou alarme ou sinalização de emergência - Requisito: Atributo exigido."
@@ -26148,7 +26148,7 @@ Ontologia:
         nome: Req_IDT_025
         classe: BR.P.Incêndio.Detector
         Fatos:
-          é.pertencente.a: "BR_Req_de_INC_Detec"
+          é.pertencente.a: "BR_Req_de_INC_Deteccão"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-18 - Objeto: Detector ou alarme ou sinalização de emergência - Requisito: Atributo exigido."
@@ -26168,7 +26168,7 @@ Ontologia:
         nome: Req_IDT_026
         classe: BR.P.Incêndio.Detector
         Fatos:
-          é.pertencente.a: "BR_Req_de_INC_Detec"
+          é.pertencente.a: "BR_Req_de_INC_Deteccão"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F7 - Código: I-18 - Objeto: Detector ou alarme ou sinalização de emergência - Requisito: GlobalId exigido - Verificação técnica."
@@ -26188,7 +26188,7 @@ Ontologia:
         nome: Req_IDT_027
         classe: BR.P.Incêndio.Detector
         Fatos:
-          é.pertencente.a: "BR_Req_de_INC_Detec"
+          é.pertencente.a: "BR_Req_de_INC_Deteccão"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F7 - Código: I-18 - Objeto: Detector ou alarme ou sinalização de emergência - Requisito: Atributo exigido."
@@ -26208,7 +26208,7 @@ Ontologia:
         nome: Req_IDT_028
         classe: BR.P.Incêndio.Detector
         Fatos:
-          é.pertencente.a: "BR_Req_de_INC_Detec"
+          é.pertencente.a: "BR_Req_de_INC_Deteccão"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F7 - Código: I-18 - Objeto: Detector ou alarme ou sinalização de emergência - Requisito: Atributo exigido."
@@ -26228,7 +26228,7 @@ Ontologia:
         nome: Req_IDT_029
         classe: BR.P.Incêndio.Detector
         Fatos:
-          é.pertencente.a: "BR_Req_de_INC_Detec"
+          é.pertencente.a: "BR_Req_de_INC_Deteccão"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F0 - Código: I-18 - Objeto: Detector ou alarme ou sinalização de emergência - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
@@ -26247,7 +26247,7 @@ Ontologia:
         nome: Req_IDT_030
         classe: BR.P.Incêndio.Detector
         Fatos:
-          é.pertencente.a: "BR_Req_de_INC_Detec"
+          é.pertencente.a: "BR_Req_de_INC_Deteccão"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F3 - Código: I-18 - Objeto: Detector ou alarme ou sinalização de emergência - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
@@ -26266,7 +26266,7 @@ Ontologia:
         nome: Req_IDT_031
         classe: BR.P.Incêndio.Detector
         Fatos:
-          é.pertencente.a: "BR_Req_de_INC_Detec"
+          é.pertencente.a: "BR_Req_de_INC_Deteccão"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F4 - Código: I-18 - Objeto: Detector ou alarme ou sinalização de emergência - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
@@ -26285,7 +26285,7 @@ Ontologia:
         nome: Req_IDT_032
         classe: BR.P.Incêndio.Detector
         Fatos:
-          é.pertencente.a: "BR_Req_de_INC_Detec"
+          é.pertencente.a: "BR_Req_de_INC_Deteccão"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-18 - Objeto: Detector ou alarme ou sinalização de emergência - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
@@ -26304,7 +26304,7 @@ Ontologia:
         nome: Req_IDT_033
         classe: BR.P.Incêndio.Detector
         Fatos:
-          é.pertencente.a: "BR_Req_de_INC_Detec"
+          é.pertencente.a: "BR_Req_de_INC_Deteccão"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-18 - Objeto: Detector ou alarme ou sinalização de emergência - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
@@ -26323,7 +26323,7 @@ Ontologia:
         nome: Req_IDT_034
         classe: BR.P.Incêndio.Detector
         Fatos:
-          é.pertencente.a: "BR_Req_de_INC_Detec"
+          é.pertencente.a: "BR_Req_de_INC_Deteccão"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F7 - Código: I-18 - Objeto: Detector ou alarme ou sinalização de emergência - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
@@ -26342,7 +26342,7 @@ Ontologia:
         nome: Req_IDT_035
         classe: BR.P.Incêndio.Detector
         Fatos:
-          é.pertencente.a: "BR_Req_de_INC_Detec"
+          é.pertencente.a: "BR_Req_de_INC_Deteccão"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F0 - Código: I-18 - Objeto: Detector ou alarme ou sinalização de emergência - Requisito: Parte de Andar."
@@ -26362,7 +26362,7 @@ Ontologia:
         nome: Req_IDT_036
         classe: BR.P.Incêndio.Detector
         Fatos:
-          é.pertencente.a: "BR_Req_de_INC_Detec"
+          é.pertencente.a: "BR_Req_de_INC_Deteccão"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F2 - Código: I-18 - Objeto: Detector ou alarme ou sinalização de emergência - Requisito: Parte de Andar."
@@ -26382,7 +26382,7 @@ Ontologia:
         nome: Req_IDT_037
         classe: BR.P.Incêndio.Detector
         Fatos:
-          é.pertencente.a: "BR_Req_de_INC_Detec"
+          é.pertencente.a: "BR_Req_de_INC_Deteccão"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F3 - Código: I-18 - Objeto: Detector ou alarme ou sinalização de emergência - Requisito: Parte de Andar."
@@ -26402,7 +26402,7 @@ Ontologia:
         nome: Req_IDT_038
         classe: BR.P.Incêndio.Detector
         Fatos:
-          é.pertencente.a: "BR_Req_de_INC_Detec"
+          é.pertencente.a: "BR_Req_de_INC_Deteccão"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F4 - Código: I-18 - Objeto: Detector ou alarme ou sinalização de emergência - Requisito: Parte de Andar."
@@ -26422,7 +26422,7 @@ Ontologia:
         nome: Req_IDT_039
         classe: BR.P.Incêndio.Detector
         Fatos:
-          é.pertencente.a: "BR_Req_de_INC_Detec"
+          é.pertencente.a: "BR_Req_de_INC_Deteccão"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-18 - Objeto: Detector ou alarme ou sinalização de emergência - Requisito: Parte de Andar."
@@ -26442,7 +26442,7 @@ Ontologia:
         nome: Req_IDT_040
         classe: BR.P.Incêndio.Detector
         Fatos:
-          é.pertencente.a: "BR_Req_de_INC_Detec"
+          é.pertencente.a: "BR_Req_de_INC_Deteccão"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-18 - Objeto: Detector ou alarme ou sinalização de emergência - Requisito: Parte de Andar."
@@ -26462,7 +26462,7 @@ Ontologia:
         nome: Req_IDT_041
         classe: BR.P.Incêndio.Detector
         Fatos:
-          é.pertencente.a: "BR_Req_de_INC_Detec"
+          é.pertencente.a: "BR_Req_de_INC_Deteccão"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F7 - Código: I-18 - Objeto: Detector ou alarme ou sinalização de emergência - Requisito: Parte de Andar."
@@ -26482,7 +26482,7 @@ Ontologia:
         nome: Req_IDT_042
         classe: BR.P.Incêndio.Detector
         Fatos:
-          é.pertencente.a: "BR_Req_de_INC_Detec"
+          é.pertencente.a: "BR_Req_de_INC_Deteccão"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F0 - Código: I-18 - Objeto: Detector ou alarme ou sinalização de emergência - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
@@ -26502,7 +26502,7 @@ Ontologia:
         nome: Req_IDT_043
         classe: BR.P.Incêndio.Detector
         Fatos:
-          é.pertencente.a: "BR_Req_de_INC_Detec"
+          é.pertencente.a: "BR_Req_de_INC_Deteccão"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F4 - Código: I-18 - Objeto: Detector ou alarme ou sinalização de emergência - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
@@ -26522,7 +26522,7 @@ Ontologia:
         nome: Req_IDT_044
         classe: BR.P.Incêndio.Detector
         Fatos:
-          é.pertencente.a: "BR_Req_de_INC_Detec"
+          é.pertencente.a: "BR_Req_de_INC_Deteccão"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-18 - Objeto: Detector ou alarme ou sinalização de emergência - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
@@ -26542,7 +26542,7 @@ Ontologia:
         nome: Req_IDT_045
         classe: BR.P.Incêndio.Detector
         Fatos:
-          é.pertencente.a: "BR_Req_de_INC_Detec"
+          é.pertencente.a: "BR_Req_de_INC_Deteccão"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-18 - Objeto: Detector ou alarme ou sinalização de emergência - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
@@ -26562,7 +26562,7 @@ Ontologia:
         nome: Req_IDT_046
         classe: BR.P.Incêndio.Detector
         Fatos:
-          é.pertencente.a: "BR_Req_de_INC_Detec"
+          é.pertencente.a: "BR_Req_de_INC_Deteccão"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F7 - Código: I-18 - Objeto: Detector ou alarme ou sinalização de emergência - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
@@ -26582,7 +26582,7 @@ Ontologia:
         nome: Req_IDT_047
         classe: BR.P.Incêndio.Detector
         Fatos:
-          é.pertencente.a: "BR_Req_de_INC_Detec"
+          é.pertencente.a: "BR_Req_de_INC_Deteccão"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F4 - Código: I-18 - Objeto: Detector ou alarme ou sinalização de emergência - Requisito: Name do tipo conferido no quadro de esquadrias/equipamentos - IDS 1.0 não expressa exigência de tipo com nome livre de forma útil."
@@ -26602,7 +26602,7 @@ Ontologia:
         nome: Req_IDT_048
         classe: BR.P.Incêndio.Detector
         Fatos:
-          é.pertencente.a: "BR_Req_de_INC_Detec"
+          é.pertencente.a: "BR_Req_de_INC_Deteccão"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F5 - Código: I-18 - Objeto: Detector ou alarme ou sinalização de emergência - Requisito: Name do tipo conferido no quadro de esquadrias/equipamentos - IDS 1.0 não expressa exigência de tipo com nome livre de forma útil."
@@ -26622,7 +26622,7 @@ Ontologia:
         nome: Req_IDT_049
         classe: BR.P.Incêndio.Detector
         Fatos:
-          é.pertencente.a: "BR_Req_de_INC_Detec"
+          é.pertencente.a: "BR_Req_de_INC_Deteccão"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F6 - Código: I-18 - Objeto: Detector ou alarme ou sinalização de emergência - Requisito: Name do tipo conferido no quadro de esquadrias/equipamentos - IDS 1.0 não expressa exigência de tipo com nome livre de forma útil."
@@ -26642,7 +26642,7 @@ Ontologia:
         nome: Req_IDT_050
         classe: BR.P.Incêndio.Detector
         Fatos:
-          é.pertencente.a: "BR_Req_de_INC_Detec"
+          é.pertencente.a: "BR_Req_de_INC_Deteccão"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Em Fase: F7 - Código: I-18 - Objeto: Detector ou alarme ou sinalização de emergência - Requisito: Name do tipo conferido no quadro de esquadrias/equipamentos - IDS 1.0 não expressa exigência de tipo com nome livre de forma útil."
