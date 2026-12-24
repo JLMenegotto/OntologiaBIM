@@ -2,13 +2,13 @@
 type: IDS
 título: Arquivo de consulta do tema IDS
 autor: Prof. José Luis Menegotto (UFRJ/POLI/DEG)
-data: 24/12/2026 9:45:36
+data: 24/12/2026 10:03:38
 ---
 ```yaml
 
 Ontologia:
   Informação:
-          DataHora: "24/12/2026 9:43:52"
+          DataHora: "24/12/2026 10:02:02"
           Projeto-Cidade: "Rio de Janeiro"
           Projeto-Endereço: "Athos da Silveira Ramos 149"
           Projeto-Prédio: "Centro de Tecnologia"
