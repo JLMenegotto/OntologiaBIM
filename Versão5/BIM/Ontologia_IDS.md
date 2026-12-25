@@ -2,13 +2,13 @@
 type: IDS
 título: Arquivo de consulta do tema IDS
 autor: Prof. José Luis Menegotto (UFRJ/POLI/DEG)
-data: 25/12/2026 11:30:06
+data: 25/12/2026 11:42:28
 ---
 ```yaml
 
 Ontologia:
   Informação:
-          DataHora: "25/12/2026 11:29:09"
+          DataHora: "25/12/2026 11:39:53"
           Projeto-Cidade: "Rio de Janeiro"
           Projeto-Endereço: "Athos da Silveira Ramos 149"
           Projeto-Prédio: "Centro de Tecnologia"
@@ -4196,7 +4196,7 @@ Ontologia:
           req.propriedade.tipo: "IFCIDENTIFIER"
           req.propriedade.valor: "[ CT_JAN_120x120 : CT_JAN_240x120 : CT_JAN_125x60 : CT_JAN_120x300 ]"
           ghk.natureza: "janela"
-          ghk.ações: "[ selecionar : verificar tipo ]"
+          ghk.ações: "[ selecionar : verificar ]"
 
     - Indivíduo:
         nome: Req_Predial
