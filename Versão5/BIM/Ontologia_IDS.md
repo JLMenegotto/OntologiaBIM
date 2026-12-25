@@ -2,13 +2,13 @@
 type: IDS
 título: Arquivo de consulta do tema IDS
 autor: Prof. José Luis Menegotto (UFRJ/POLI/DEG)
-data: 25/12/2026 9:25:44
+data: 25/12/2026 9:51:09
 ---
 ```yaml
 
 Ontologia:
   Informação:
-          DataHora: "25/12/2026 9:24:47"
+          DataHora: "25/12/2026 9:50:15"
           Projeto-Cidade: "Rio de Janeiro"
           Projeto-Endereço: "Athos da Silveira Ramos 149"
           Projeto-Prédio: "Centro de Tecnologia"
@@ -3650,7 +3650,7 @@ Ontologia:
           req.dado.tipo: "IFCAREAMEASURE"
           req.propriedade.valor: "maior a 3"
           ghk.natureza: "ambientes"
-          ghk.ações: "[ selecionar : calcular área : verificar]"
+          ghk.ações: "[ selecionar : calcular área : verificar ]"
 
     - Indivíduo:
         nome: Req_Amb_04
@@ -3956,7 +3956,7 @@ Ontologia:
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[30 min : 60 min : 90 min : 120 min ]"
           ghk.natureza: "paredes"
-          ghk.ações: "[ selecionar : verificar ]"
+          ghk.ações: "[ selecionar : verificar instrução]"
 
     - Indivíduo:
         nome: Req_de_Portas
@@ -4196,7 +4196,7 @@ Ontologia:
           req.propriedade.tipo: "IFCIDENTIFIER"
           req.propriedade.valor: "[ CT_JAN_120x120 : CT_JAN_240x120 : CT_JAN_125x60 : CT_JAN_120x300 ]"
           ghk.natureza: "janelas"
-          ghk.ações: "[ selecionar : calcular ]"
+          ghk.ações: "[ selecionar : verificar tipo ]"
 
     - Indivíduo:
         nome: Req_Predial
