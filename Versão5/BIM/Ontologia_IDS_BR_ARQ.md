@@ -2,13 +2,13 @@
 type: IDS_BR_ARQ
 título: Arquivo de consulta do tema IDS_BR_ARQ
 autor: Prof. José Luis Menegotto (UFRJ/POLI/DEG)
-data: 24/12/2026 13:05:35
+data: 25/12/2026 11:42:03
 ---
 ```yaml
 
 Ontologia:
   Informação:
-          DataHora: "24/12/2026 13:04:02"
+          DataHora: "25/12/2026 11:40:06"
           Projeto-Cidade: "Rio de Janeiro"
           Projeto-Endereço: "Athos da Silveira Ramos 149"
           Projeto-Prédio: "Centro de Tecnologia"
@@ -3572,6 +3572,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - BR_Req_de_Parede"
           ids.nome: "Requisitos de parede"
+          ghk.natureza: "Requisitos de parede"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_PAR_001
@@ -3598,6 +3600,8 @@ Ontologia:
           req.propriedade.nome: "IsExternal"
           req.dado.tipo: "IFCBOOLEAN"
           req.propriedade.valor: "TRUE"
+          ghk.natureza: "Requisito de parede"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_PAR_002
@@ -3624,6 +3628,8 @@ Ontologia:
           req.propriedade.nome: "IsExternal"
           req.dado.tipo: "IFCBOOLEAN"
           req.propriedade.valor: "TRUE"
+          ghk.natureza: "Requisito de parede"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_PAR_003
@@ -3650,6 +3656,8 @@ Ontologia:
           req.propriedade.nome: "IsExternal"
           req.dado.tipo: "IFCBOOLEAN"
           req.propriedade.valor: "TRUE"
+          ghk.natureza: "Requisito de parede"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_PAR_004
@@ -3676,6 +3684,8 @@ Ontologia:
           req.propriedade.nome: "IsExternal"
           req.dado.tipo: "IFCBOOLEAN"
           req.propriedade.valor: "TRUE"
+          ghk.natureza: "Requisito de parede"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_PAR_005
@@ -3702,6 +3712,8 @@ Ontologia:
           req.propriedade.nome: "IsExternal"
           req.dado.tipo: "IFCBOOLEAN"
           req.propriedade.valor: "FALSE"
+          ghk.natureza: "Requisito de parede"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_PAR_006
@@ -3728,6 +3740,8 @@ Ontologia:
           req.propriedade.nome: "IsExternal"
           req.dado.tipo: "IFCBOOLEAN"
           req.propriedade.valor: "FALSE"
+          ghk.natureza: "Requisito de parede"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_PAR_007
@@ -3754,6 +3768,8 @@ Ontologia:
           req.propriedade.nome: "IsExternal"
           req.dado.tipo: "IFCBOOLEAN"
           req.propriedade.valor: "FALSE"
+          ghk.natureza: "Requisito de parede"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_PAR_008
@@ -3780,6 +3796,8 @@ Ontologia:
           req.propriedade.nome: "IsExternal"
           req.dado.tipo: "IFCBOOLEAN"
           req.propriedade.valor: "FALSE"
+          ghk.natureza: "Requisito de parede"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_PAR_009
@@ -3806,6 +3824,8 @@ Ontologia:
           req.propriedade.nome: "LoadBearing"
           req.dado.tipo: "IFCBOOLEAN"
           req.propriedade.valor: "FALSE"
+          ghk.natureza: "Requisito de parede"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_PAR_010
@@ -3832,6 +3852,8 @@ Ontologia:
           req.propriedade.nome: "LoadBearing"
           req.dado.tipo: "IFCBOOLEAN"
           req.propriedade.valor: "FALSE"
+          ghk.natureza: "Requisito de parede"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_PAR_011
@@ -3858,6 +3880,8 @@ Ontologia:
           req.propriedade.nome: "LoadBearing"
           req.dado.tipo: "IFCBOOLEAN"
           req.propriedade.valor: "FALSE"
+          ghk.natureza: "Requisito de parede"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_PAR_012
@@ -3884,6 +3908,8 @@ Ontologia:
           req.propriedade.nome: "LoadBearing"
           req.dado.tipo: "IFCBOOLEAN"
           req.propriedade.valor: "FALSE"
+          ghk.natureza: "Requisito de parede"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_PAR_013
@@ -3910,6 +3936,8 @@ Ontologia:
           req.propriedade.nome: "NetSideArea"
           req.dado.tipo: "IFCAREAMEASURE"
           req.propriedade.valor: "> 0"
+          ghk.natureza: "Requisito de parede"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_PAR_014
@@ -3936,6 +3964,8 @@ Ontologia:
           req.propriedade.nome: "NetSideArea"
           req.dado.tipo: "IFCAREAMEASURE"
           req.propriedade.valor: "> 0"
+          ghk.natureza: "Requisito de parede"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_PAR_015
@@ -3962,6 +3992,8 @@ Ontologia:
           req.propriedade.nome: "NetSideArea"
           req.dado.tipo: "IFCAREAMEASURE"
           req.propriedade.valor: "> 0"
+          ghk.natureza: "Requisito de parede"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_PAR_016
@@ -3988,6 +4020,8 @@ Ontologia:
           req.propriedade.nome: "NetSideArea"
           req.dado.tipo: "IFCAREAMEASURE"
           req.propriedade.valor: "> 0"
+          ghk.natureza: "Requisito de parede"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_PAR_017
@@ -4014,6 +4048,8 @@ Ontologia:
           req.propriedade.nome: "NetVolume"
           req.dado.tipo: "IFCVOLUMEMEASURE"
           req.propriedade.valor: "> 0"
+          ghk.natureza: "Requisito de parede"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_PAR_018
@@ -4040,6 +4076,8 @@ Ontologia:
           req.propriedade.nome: "NetVolume"
           req.dado.tipo: "IFCVOLUMEMEASURE"
           req.propriedade.valor: "> 0"
+          ghk.natureza: "Requisito de parede"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_PAR_019
@@ -4066,6 +4104,8 @@ Ontologia:
           req.propriedade.nome: "NetVolume"
           req.dado.tipo: "IFCVOLUMEMEASURE"
           req.propriedade.valor: "> 0"
+          ghk.natureza: "Requisito de parede"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_PAR_020
@@ -4092,6 +4132,8 @@ Ontologia:
           req.propriedade.nome: "Width"
           req.dado.tipo: "IFCLENGTHMEASURE"
           req.propriedade.valor: "> 0.09"
+          ghk.natureza: "Requisito de parede"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_PAR_021
@@ -4118,6 +4160,8 @@ Ontologia:
           req.propriedade.nome: "Width"
           req.dado.tipo: "IFCLENGTHMEASURE"
           req.propriedade.valor: "> 0.09"
+          ghk.natureza: "Requisito de parede"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_PAR_022
@@ -4144,6 +4188,8 @@ Ontologia:
           req.propriedade.nome: "Width"
           req.dado.tipo: "IFCLENGTHMEASURE"
           req.propriedade.valor: "> 0.09"
+          ghk.natureza: "Requisito de parede"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_PAR_023
@@ -4170,6 +4216,8 @@ Ontologia:
           req.propriedade.nome: "Width"
           req.dado.tipo: "IFCLENGTHMEASURE"
           req.propriedade.valor: "> 0.09"
+          ghk.natureza: "Requisito de parede"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_PAR_024
@@ -4196,6 +4244,8 @@ Ontologia:
           req.propriedade.nome: "Reference"
           req.propriedade.tipo: "IFCIDENTIFIER"
           req.propriedade.valor: "[ U-06 | U-08 | U-09 | U-10 ]"
+          ghk.natureza: "Requisito de parede"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_PAR_025
@@ -4222,6 +4272,8 @@ Ontologia:
           req.propriedade.nome: "Reference"
           req.propriedade.tipo: "IFCIDENTIFIER"
           req.propriedade.valor: "[ U-06 | U-08 | U-09 | U-10 ]"
+          ghk.natureza: "Requisito de parede"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_PAR_026
@@ -4248,6 +4300,8 @@ Ontologia:
           req.propriedade.nome: "Reference"
           req.propriedade.tipo: "IFCIDENTIFIER"
           req.propriedade.valor: "U-10"
+          ghk.natureza: "Requisito de parede"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_PAR_027
@@ -4274,6 +4328,8 @@ Ontologia:
           req.propriedade.nome: "Reference"
           req.propriedade.tipo: "IFCIDENTIFIER"
           req.propriedade.valor: "U-10"
+          ghk.natureza: "Requisito de parede"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_PAR_028
@@ -4300,6 +4356,8 @@ Ontologia:
           req.propriedade.nome: "Reference"
           req.propriedade.tipo: "IFCIDENTIFIER"
           req.propriedade.valor: "[ U-06 | U-08 | U-09 | U-10 ]"
+          ghk.natureza: "Requisito de parede"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_PAR_029
@@ -4326,6 +4384,8 @@ Ontologia:
           req.propriedade.nome: "Reference"
           req.propriedade.tipo: "IFCIDENTIFIER"
           req.propriedade.valor: "U-10"
+          ghk.natureza: "Requisito de parede"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_PAR_030
@@ -4352,6 +4412,8 @@ Ontologia:
           req.propriedade.nome: "Reference"
           req.propriedade.tipo: "IFCIDENTIFIER"
           req.propriedade.valor: "U-10"
+          ghk.natureza: "Requisito de parede"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_PAR_031
@@ -4378,6 +4440,8 @@ Ontologia:
           req.propriedade.nome: "Reference"
           req.propriedade.tipo: "IFCIDENTIFIER"
           req.propriedade.valor: "[ U-06 | U-08 | U-09 | U-10 ]"
+          ghk.natureza: "Requisito de parede"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_PAR_032
@@ -4400,6 +4464,8 @@ Ontologia:
           ids.id: "BIM_BR - RQ_PAR_032"
           ids.nome: "Requisito de parede"
           req.instrução: "Em Fase: F0 - Código: A-01 - Objeto: Parede de vedação - GlobalId exigido -  estabilidade entre revisões é verificada por comparação (Verificação_T)."
+          ghk.natureza: "Requisito de parede"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_PAR_033
@@ -4422,6 +4488,8 @@ Ontologia:
           ids.id: "BIM_BR - RQ_PAR_033"
           ids.nome: "Requisito de parede"
           req.instrução: "Em Fase: F0 - Código: A-01 - Objeto: Parede de vedação - Atributo exigido."
+          ghk.natureza: "Requisito de parede"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_PAR_034
@@ -4444,6 +4512,8 @@ Ontologia:
           ids.id: "BIM_BR - RQ_PAR_034"
           ids.nome: "Requisito de parede"
           req.instrução: "Em Fase: F0 - Código: A-01 - Objeto: Parede de vedação - Atributo exigido."
+          ghk.natureza: "Requisito de parede"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_PAR_035
@@ -4466,6 +4536,8 @@ Ontologia:
           ids.id: "BIM_BR - RQ_PAR_035"
           ids.nome: "Requisito de parede"
           req.instrução: "Em Fase: F2 - Código: A-01 - Objeto: Parede de vedação - GlobalId exigido - Entre revisões é verificada por Verificação Técnica."
+          ghk.natureza: "Requisito de parede"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_PAR_036
@@ -4488,6 +4560,8 @@ Ontologia:
           ids.id: "BIM_BR - RQ_PAR_036"
           ids.nome: "Requisito de parede"
           req.instrução: "Em Fase: F2 - Código: A-01 - Objeto: Parede de vedação - Atributo exigido."
+          ghk.natureza: "Requisito de parede"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_PAR_037
@@ -4510,6 +4584,8 @@ Ontologia:
           ids.id: "BIM_BR - RQ_PAR_037"
           ids.nome: "Requisito de parede"
           req.instrução: "Em Fase: F3 - Código: A-01 - Objeto: Parede de vedação - GlobalId exigido - Entre revisões é verificada por Verificação Técnica."
+          ghk.natureza: "Requisito de parede"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_PAR_038
@@ -4532,6 +4608,8 @@ Ontologia:
           ids.id: "BIM_BR - RQ_PAR_038"
           ids.nome: "Requisito de parede"
           req.instrução: "Em Fase: F3 - Código: A-01 - Objeto: Parede de vedação - Atributo exigido."
+          ghk.natureza: "Requisito de parede"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_PAR_039
@@ -4554,6 +4632,8 @@ Ontologia:
           ids.id: "BIM_BR - RQ_PAR_039"
           ids.nome: "Requisito de parede"
           req.instrução: "Em Fase: F3 - Código: A-01 - Objeto: Parede de vedação - Atributo exigido."
+          ghk.natureza: "Requisito de parede"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_PAR_040
@@ -4576,6 +4656,8 @@ Ontologia:
           ids.id: "BIM_BR - RQ_PAR_040"
           ids.nome: "Requisito de parede"
           req.instrução: "Em Fase: F4 - Código: A-01 - Objeto: Parede de vedação - GlobalId exigido - Entre revisões é verificada por Verificação Técnica."
+          ghk.natureza: "Requisito de parede"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_PAR_041
@@ -4598,6 +4680,8 @@ Ontologia:
           ids.id: "BIM_BR - RQ_PAR_041"
           ids.nome: "Requisito de parede"
           req.instrução: "Em Fase: F4 - Código: A-01 - Objeto: Parede de vedação - Atributo exigido."
+          ghk.natureza: "Requisito de parede"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_PAR_042
@@ -4620,6 +4704,8 @@ Ontologia:
           ids.id: "BIM_BR - RQ_PAR_042"
           ids.nome: "Requisito de parede"
           req.instrução: "Em Fase: F4 - Código: A-01 - Objeto: Parede de vedação - Atributo exigido."
+          ghk.natureza: "Requisito de parede"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_PAR_043
@@ -4642,6 +4728,8 @@ Ontologia:
           ids.id: "BIM_BR - RQ_PAR_043"
           ids.nome: "Requisito de parede"
           req.instrução: "Em Fase: F5 - Código: A-01 - Objeto: Parede de vedação - GlobalId exigido - Entre revisões é verificada por Verificação Técnica."
+          ghk.natureza: "Requisito de parede"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_PAR_044
@@ -4664,6 +4752,8 @@ Ontologia:
           ids.id: "BIM_BR - RQ_PAR_044"
           ids.nome: "Requisito de parede"
           req.instrução: "Em Fase: F5 - Código: A-01 - Objeto: Parede de vedação - Atributo exigido."
+          ghk.natureza: "Requisito de parede"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_PAR_045
@@ -4686,6 +4776,8 @@ Ontologia:
           ids.id: "BIM_BR - RQ_PAR_045"
           ids.nome: "Requisito de parede"
           req.instrução: "Em Fase: F5 - Código: A-01 - Objeto: Parede de vedação - Atributo exigido."
+          ghk.natureza: "Requisito de parede"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_PAR_046
@@ -4708,6 +4800,8 @@ Ontologia:
           ids.id: "BIM_BR - RQ_PAR_046"
           ids.nome: "Requisito de parede"
           req.instrução: "Em Fase: F6 - Código: A-01 - Objeto: Parede de vedação - GlobalId exigido - Entre revisões é verificada por Verificação Técnica."
+          ghk.natureza: "Requisito de parede"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_PAR_047
@@ -4730,6 +4824,8 @@ Ontologia:
           ids.id: "BIM_BR - RQ_PAR_047"
           ids.nome: "Requisito de parede"
           req.instrução: "Em Fase: F6 - Código: A-01 - Objeto: Parede de vedação - Atributo exigido."
+          ghk.natureza: "Requisito de parede"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_PAR_048
@@ -4752,6 +4848,8 @@ Ontologia:
           ids.id: "BIM_BR - RQ_PAR_048"
           ids.nome: "Requisito de parede"
           req.instrução: "Em Fase: F6 - Código: A-01 - Objeto: Parede de vedação - Atributo exigido."
+          ghk.natureza: "Requisito de parede"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_PAR_049
@@ -4774,6 +4872,8 @@ Ontologia:
           ids.id: "BIM_BR - RQ_PAR_049"
           ids.nome: "Requisito de parede"
           req.instrução: "Em Fase: F7 - Código: A-01 - Objeto: Parede de vedação - GlobalId exigido - Entre revisões é verificada por Verificação Técnica."
+          ghk.natureza: "Requisito de parede"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_PAR_050
@@ -4796,6 +4896,8 @@ Ontologia:
           ids.id: "BIM_BR - RQ_PAR_050"
           ids.nome: "Requisito de parede"
           req.instrução: "Em Fase: F7 - Código: A-01 - Objeto: Parede de vedação - Atributo exigido."
+          ghk.natureza: "Requisito de parede"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_PAR_051
@@ -4818,6 +4920,8 @@ Ontologia:
           ids.id: "BIM_BR - RQ_PAR_051"
           ids.nome: "Requisito de parede"
           req.instrução: "Em Fase: F7 - Código: A-01 - Objeto: Parede de vedação - Atributo exigido."
+          ghk.natureza: "Requisito de parede"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_PAR_052
@@ -4840,6 +4944,8 @@ Ontologia:
           ids.id: "BIM_BR - RQ_PAR_052"
           ids.nome: "Requisito de parede"
           req.instrução: "Em Fase: F0 - Código: A-01 - Objeto: Parede de vedação - Classificação exigida - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando não houver código (RQ-6.13). - Parte requerente deve conferir por IDS próprio do órgão."
+          ghk.natureza: "Requisito de parede"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_PAR_053
@@ -4862,6 +4968,8 @@ Ontologia:
           ids.id: "BIM_BR - RQ_PAR_053"
           ids.nome: "Requisito de parede"
           req.instrução: "Em Fase: F3 - Código: A-01 - Objeto: Parede de vedação - Classificação exigida - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando não houver código (RQ-6.13). - Parte requerente deve conferir por IDS próprio do órgão."
+          ghk.natureza: "Requisito de parede"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_PAR_054
@@ -4884,6 +4992,8 @@ Ontologia:
           ids.id: "BIM_BR - RQ_PAR_054"
           ids.nome: "Requisito de parede"
           req.instrução: "Em Fase: F4 - Código: A-01 - Objeto: Parede de vedação - Classificação exigida - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando não houver código (RQ-6.13). - Parte requerente deve conferir por IDS próprio do órgão."
+          ghk.natureza: "Requisito de parede"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_PAR_055
@@ -4906,6 +5016,8 @@ Ontologia:
           ids.id: "BIM_BR - RQ_PAR_055"
           ids.nome: "Requisito de parede"
           req.instrução: "Em Fase: F5 - Código: A-01 - Objeto: Parede de vedação - Classificação exigida - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando não houver código (RQ-6.13). - Parte requerente deve conferir por IDS próprio do órgão."
+          ghk.natureza: "Requisito de parede"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_PAR_056
@@ -4928,6 +5040,8 @@ Ontologia:
           ids.id: "BIM_BR - RQ_PAR_056"
           ids.nome: "Requisito de parede"
           req.instrução: "Em Fase: F6 - Código: A-01 - Objeto: Parede de vedação - Classificação exigida - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando não houver código (RQ-6.13). - Parte requerente deve conferir por IDS próprio do órgão."
+          ghk.natureza: "Requisito de parede"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_PAR_057
@@ -4950,6 +5064,8 @@ Ontologia:
           ids.id: "BIM_BR - RQ_PAR_057"
           ids.nome: "Requisito de parede"
           req.instrução: "Em Fase: F7 - Código: A-01 - Objeto: Parede de vedação - Classificação exigida - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando não houver código (RQ-6.13). - Parte requerente deve conferir por IDS próprio do órgão."
+          ghk.natureza: "Requisito de parede"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_PAR_058
@@ -4972,6 +5088,8 @@ Ontologia:
           ids.id: "BIM_BR - RQ_PAR_058"
           ids.nome: "Requisito de parede"
           req.instrução: "Em Fase: F0 - Código: A-01 - Objeto: Parede de vedação - Parte de Andar."
+          ghk.natureza: "Requisito de parede"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_PAR_059
@@ -4994,6 +5112,8 @@ Ontologia:
           ids.id: "BIM_BR - RQ_PAR_059"
           ids.nome: "Requisito de parede"
           req.instrução: "Em Fase: F2 - Código: A-01 - Objeto: Parede de vedação - Parte de Andar."
+          ghk.natureza: "Requisito de parede"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_PAR_060
@@ -5016,6 +5136,8 @@ Ontologia:
           ids.id: "BIM_BR - RQ_PAR_060"
           ids.nome: "Requisito de parede"
           req.instrução: "Em Fase: F3 - Código: A-01 - Objeto: Parede de vedação - Parte de Andar."
+          ghk.natureza: "Requisito de parede"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_PAR_061
@@ -5038,6 +5160,8 @@ Ontologia:
           ids.id: "BIM_BR - RQ_PAR_061"
           ids.nome: "Requisito de parede"
           req.instrução: "Em Fase: F4 - Código: A-01 - Objeto: Parede de vedação - Parte de Andar."
+          ghk.natureza: "Requisito de parede"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_PAR_062
@@ -5060,6 +5184,8 @@ Ontologia:
           ids.id: "BIM_BR - RQ_PAR_062"
           ids.nome: "Requisito de parede"
           req.instrução: "Em Fase: F5 - Código: A-01 - Objeto: Parede de vedação - Parte de Andar."
+          ghk.natureza: "Requisito de parede"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_PAR_063
@@ -5082,6 +5208,8 @@ Ontologia:
           ids.id: "BIM_BR - RQ_PAR_063"
           ids.nome: "Requisito de parede"
           req.instrução: "Em Fase: F6 - Código: A-01 - Objeto: Parede de vedação - Parte de Andar."
+          ghk.natureza: "Requisito de parede"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_PAR_064
@@ -5104,6 +5232,8 @@ Ontologia:
           ids.id: "BIM_BR - RQ_PAR_064"
           ids.nome: "Requisito de parede"
           req.instrução: "Em Fase: F7 - Código: A-01 - Objeto: Parede de vedação - Parte de Andar."
+          ghk.natureza: "Requisito de parede"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_PAR_065
@@ -5126,6 +5256,8 @@ Ontologia:
           ids.id: "BIM_BR - RQ_PAR_065"
           ids.nome: "Requisito de parede"
           req.instrução: "Em Fase: F3 - Código: A-01 - Objeto: Parede de vedação - Presença de material, composição verificada com Verificação Técnica."
+          ghk.natureza: "Requisito de parede"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_PAR_066
@@ -5148,6 +5280,8 @@ Ontologia:
           ids.id: "BIM_BR - RQ_PAR_066"
           ids.nome: "Requisito de parede"
           req.instrução: "Em Fase: F4 - Código: A-01 - Objeto: Parede de vedação - Presença de material, composição verificada com Verificação Técnica."
+          ghk.natureza: "Requisito de parede"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_PAR_067
@@ -5170,6 +5304,8 @@ Ontologia:
           ids.id: "BIM_BR - RQ_PAR_067"
           ids.nome: "Requisito de parede"
           req.instrução: "Em Fase: F5 - Código: A-01 - Objeto: Parede de vedação - Presença de material, composição verificada com Verificação Técnica."
+          ghk.natureza: "Requisito de parede"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_PAR_068
@@ -5192,6 +5328,8 @@ Ontologia:
           ids.id: "BIM_BR - RQ_PAR_068"
           ids.nome: "Requisito de parede"
           req.instrução: "Em Fase: F6 - Código: A-01 - Objeto: Parede de vedação - Presença de material, composição verificada com Verificação Técnica."
+          ghk.natureza: "Requisito de parede"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: BR_Req_de_Cobertura
@@ -5204,8 +5342,10 @@ Ontologia:
           ids.entidade.classe: "IFCROOF"
           req.cardinalidade: "required"
           ids.id: "BIM_BR - BR_Req_de_Cobertura"
-          ids.nome: "BIM_BR - BR_Req_de_Cobertura"
+          ids.nome: "Requisitos de coberturas"
           req.instrução: "Conteiner de especificação das Coberturas e Telhados do projeto. Em Fase de desenvolvimento."
+          ghk.natureza: "Requisitos de coberturas"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_COB_001
@@ -5227,6 +5367,8 @@ Ontologia:
           req.propriedade.nome: "CodigoEAP"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ U-06 | U-08 | U-09 | U-10 ]"
+          ghk.natureza: "Requisito de cobertura"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_COB_002
@@ -5248,6 +5390,8 @@ Ontologia:
           req.propriedade.nome: "CodigoEAP"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ U-06 | U-08 | U-09 | U-10 ]"
+          ghk.natureza: "Requisito de cobertura"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_COB_003
@@ -5269,6 +5413,8 @@ Ontologia:
           req.propriedade.nome: "CodigoEAP"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ U-06 | U-08 | U-09 | U-10 ]"
+          ghk.natureza: "Requisito de cobertura"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_COB_004
@@ -5290,6 +5436,8 @@ Ontologia:
           req.propriedade.nome: "CodigoEAP"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ U-06 | U-08 | U-09 | U-10 ]"
+          ghk.natureza: "Requisito de cobertura"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_COB_005
@@ -5311,6 +5459,8 @@ Ontologia:
           req.propriedade.nome: "DataConclusao"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "U-10"
+          ghk.natureza: "Requisito de cobertura"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_COB_006
@@ -5332,6 +5482,8 @@ Ontologia:
           req.propriedade.nome: "DataConclusao"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "U-10"
+          ghk.natureza: "Requisito de cobertura"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_COB_007
@@ -5353,6 +5505,8 @@ Ontologia:
           req.propriedade.nome: "StatusExecucao"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "U-10"
+          ghk.natureza: "Requisito de cobertura"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_COB_008
@@ -5374,6 +5528,8 @@ Ontologia:
           req.propriedade.nome: "StatusExecucao"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "U-10"
+          ghk.natureza: "Requisito de cobertura"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_COB_009
@@ -5393,6 +5549,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_COB_009"
           ids.nome: "Requisito de cobertura"
           req.instrução: "Em Fase: F0 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: Esquema - Requisito: GlobalId exigido - Estabilidade entre revisões verificada por comparação (Verificação_T)."
+          ghk.natureza: "Requisito de cobertura"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_COB_010
@@ -5412,6 +5570,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_COB_010"
           ids.nome: "Requisito de cobertura"
           req.instrução: "Em Fase: F2 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: Esquema - Requisito: GlobalId exigido - Estabilidade entre revisões verificada por comparação (Verificação_T)."
+          ghk.natureza: "Requisito de cobertura"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_COB_011
@@ -5431,6 +5591,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_COB_011"
           ids.nome: "Requisito de cobertura"
           req.instrução: "Em Fase: F3 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: Esquema - Requisito: GlobalId exigido - Estabilidade entre revisões verificada por comparação (Verificação_T)."
+          ghk.natureza: "Requisito de cobertura"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_COB_012
@@ -5450,6 +5612,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_COB_012"
           ids.nome: "Requisito de cobertura"
           req.instrução: "Em Fase: F4 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: Esquema - Requisito: GlobalId exigido - Estabilidade entre revisões verificada por comparação (Verificação_T)."
+          ghk.natureza: "Requisito de cobertura"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_COB_013
@@ -5469,6 +5633,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_COB_013"
           ids.nome: "Requisito de cobertura"
           req.instrução: "Em Fase: F5 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: Esquema - Requisito: GlobalId exigido - Estabilidade entre revisões verificada por comparação (Verificação_T)."
+          ghk.natureza: "Requisito de cobertura"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_COB_014
@@ -5488,6 +5654,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_COB_014"
           ids.nome: "Requisito de cobertura"
           req.instrução: "Em Fase: F6 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: Esquema - Requisito: GlobalId exigido - Estabilidade entre revisões verificada por comparação (Verificação_T)."
+          ghk.natureza: "Requisito de cobertura"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_COB_015
@@ -5507,6 +5675,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_COB_015"
           ids.nome: "Requisito de cobertura"
           req.instrução: "Em Fase: F7 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: Esquema - Requisito: GlobalId exigido - Estabilidade entre revisões verificada por comparação (Verificação_T)."
+          ghk.natureza: "Requisito de cobertura"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_COB_016
@@ -5526,6 +5696,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_COB_016"
           ids.nome: "Requisito de cobertura"
           req.instrução: "Em Fase: F0 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F0 - Requisito: Atributo exigido."
+          ghk.natureza: "Requisito de cobertura"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_COB_017
@@ -5545,6 +5717,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_COB_017"
           ids.nome: "Requisito de cobertura"
           req.instrução: "Em Fase: F2 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F2 - Requisito: Atributo exigido."
+          ghk.natureza: "Requisito de cobertura"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_COB_018
@@ -5564,6 +5738,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_COB_018"
           ids.nome: "Requisito de cobertura"
           req.instrução: "Em Fase: F3 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F3 - Requisito: Atributo exigido."
+          ghk.natureza: "Requisito de cobertura"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_COB_019
@@ -5583,6 +5759,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_COB_019"
           ids.nome: "Requisito de cobertura"
           req.instrução: "Em Fase: F4 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F4 - Requisito: Atributo exigido."
+          ghk.natureza: "Requisito de cobertura"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_COB_020
@@ -5602,6 +5780,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_COB_020"
           ids.nome: "Requisito de cobertura"
           req.instrução: "Em Fase: F5 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F5 - Requisito: Atributo exigido."
+          ghk.natureza: "Requisito de cobertura"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_COB_021
@@ -5621,6 +5801,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_COB_021"
           ids.nome: "Requisito de cobertura"
           req.instrução: "Em Fase: F6 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F6 - Requisito: Atributo exigido."
+          ghk.natureza: "Requisito de cobertura"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_COB_022
@@ -5640,6 +5822,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_COB_022"
           ids.nome: "Requisito de cobertura"
           req.instrução: "Em Fase: F7 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F7 - Requisito: Atributo exigido."
+          ghk.natureza: "Requisito de cobertura"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_COB_023
@@ -5659,6 +5843,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_COB_023"
           ids.nome: "Requisito de cobertura"
           req.instrução: "Em Fase: F0 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F0 - Requisito: Atributo exigido."
+          ghk.natureza: "Requisito de cobertura"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_COB_024
@@ -5678,6 +5864,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_COB_024"
           ids.nome: "Requisito de cobertura"
           req.instrução: "Em Fase: F3 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F3 - Requisito: Atributo exigido."
+          ghk.natureza: "Requisito de cobertura"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_COB_025
@@ -5697,6 +5885,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_COB_025"
           ids.nome: "Requisito de cobertura"
           req.instrução: "Em Fase: F4 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F4 - Requisito: Atributo exigido."
+          ghk.natureza: "Requisito de cobertura"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_COB_026
@@ -5716,6 +5906,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_COB_026"
           ids.nome: "Requisito de cobertura"
           req.instrução: "Em Fase: F5 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F5 - Requisito: Atributo exigido."
+          ghk.natureza: "Requisito de cobertura"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_COB_027
@@ -5735,6 +5927,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_COB_027"
           ids.nome: "Requisito de cobertura"
           req.instrução: "Em Fase: F6 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F6 - Requisito: Atributo exigido."
+          ghk.natureza: "Requisito de cobertura"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_COB_028
@@ -5754,6 +5948,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_COB_028"
           ids.nome: "Requisito de cobertura"
           req.instrução: "Em Fase: F7 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F7 - Requisito: Atributo exigido."
+          ghk.natureza: "Requisito de cobertura"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_COB_029
@@ -5773,6 +5969,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_COB_029"
           ids.nome: "Requisito de cobertura"
           req.instrução: "Em Fase: F0 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F0 - Requisito: Classificação exigida - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          ghk.natureza: "Requisito de cobertura"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_COB_030
@@ -5792,6 +5990,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_COB_030"
           ids.nome: "Requisito de cobertura"
           req.instrução: "Em Fase: F3 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F3 - Requisito: Classificação exigida - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          ghk.natureza: "Requisito de cobertura"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_COB_031
@@ -5811,6 +6011,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_COB_031"
           ids.nome: "Requisito de cobertura"
           req.instrução: "Em Fase: F4 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F4 - Requisito: Classificação exigida - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          ghk.natureza: "Requisito de cobertura"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_COB_032
@@ -5830,6 +6032,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_COB_032"
           ids.nome: "Requisito de cobertura"
           req.instrução: "Em Fase: F5 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F5 - Requisito: Classificação exigida - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          ghk.natureza: "Requisito de cobertura"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_COB_033
@@ -5849,6 +6053,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_COB_033"
           ids.nome: "Requisito de cobertura"
           req.instrução: "Em Fase: F6 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F6 - Requisito: Classificação exigida - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          ghk.natureza: "Requisito de cobertura"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_COB_034
@@ -5868,6 +6074,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_COB_034"
           ids.nome: "Requisito de cobertura"
           req.instrução: "Em Fase: F7 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F7 - Requisito: Classificação exigida - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          ghk.natureza: "Requisito de cobertura"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_COB_035
@@ -5889,6 +6097,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_COB_035"
           ids.nome: "Requisito de cobertura"
           req.instrução: "Em Fase: F0 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F0 - Requisito:  parte do Andar."
+          ghk.natureza: "Requisito de cobertura"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_COB_036
@@ -5910,6 +6120,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_COB_036"
           ids.nome: "Requisito de cobertura"
           req.instrução: "Em Fase: F2 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F2 - Requisito:  parte do Andar."
+          ghk.natureza: "Requisito de cobertura"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_COB_037
@@ -5931,6 +6143,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_COB_037"
           ids.nome: "Requisito de cobertura"
           req.instrução: "Em Fase: F3 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F3 - Requisito:  parte do Andar."
+          ghk.natureza: "Requisito de cobertura"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_COB_038
@@ -5952,6 +6166,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_COB_038"
           ids.nome: "Requisito de cobertura"
           req.instrução: "Em Fase: F4 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F4 - Requisito:  parte do Andar."
+          ghk.natureza: "Requisito de cobertura"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_COB_039
@@ -5973,6 +6189,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_COB_039"
           ids.nome: "Requisito de cobertura"
           req.instrução: "Em Fase: F5 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F5 - Requisito:  parte do Andar."
+          ghk.natureza: "Requisito de cobertura"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_COB_040
@@ -5994,6 +6212,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_COB_040"
           ids.nome: "Requisito de cobertura"
           req.instrução: "Em Fase: F6 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F6 - Requisito:  parte do Andar."
+          ghk.natureza: "Requisito de cobertura"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_COB_041
@@ -6015,6 +6235,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_COB_041"
           ids.nome: "Requisito de cobertura"
           req.instrução: "Em Fase: F7 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F7 - Requisito:  parte do Andar."
+          ghk.natureza: "Requisito de cobertura"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_COB_042
@@ -6036,6 +6258,8 @@ Ontologia:
           req.propriedade.nome: "IsExternal"
           req.dado.tipo: "IFCBOOLEAN"
           req.propriedade.valor: "TRUE"
+          ghk.natureza: "Requisito de cobertura"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_COB_043
@@ -6057,6 +6281,8 @@ Ontologia:
           req.propriedade.nome: "IsExternal"
           req.dado.tipo: "IFCBOOLEAN"
           req.propriedade.valor: "TRUE"
+          ghk.natureza: "Requisito de cobertura"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_COB_044
@@ -6078,6 +6304,8 @@ Ontologia:
           req.propriedade.nome: "IsExternal"
           req.dado.tipo: "IFCBOOLEAN"
           req.propriedade.valor: "TRUE"
+          ghk.natureza: "Requisito de cobertura"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_COB_045
@@ -6099,6 +6327,8 @@ Ontologia:
           req.propriedade.nome: "IsExternal"
           req.dado.tipo: "IFCBOOLEAN"
           req.propriedade.valor: "TRUE"
+          ghk.natureza: "Requisito de cobertura"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_COB_046
@@ -6120,6 +6350,8 @@ Ontologia:
           req.propriedade.nome: "NetArea"
           req.dado.tipo: "IFCAREAMEASURE"
           req.propriedade.valor: "exigido"
+          ghk.natureza: "Requisito de cobertura"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_COB_047
@@ -6141,6 +6373,8 @@ Ontologia:
           req.propriedade.nome: "NetArea"
           req.dado.tipo: "IFCAREAMEASURE"
           req.propriedade.valor: "exigido"
+          ghk.natureza: "Requisito de cobertura"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_COB_048
@@ -6162,6 +6396,8 @@ Ontologia:
           req.propriedade.nome: "NetArea"
           req.dado.tipo: "IFCAREAMEASURE"
           req.propriedade.valor: "exigido"
+          ghk.natureza: "Requisito de cobertura"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_COB_049
@@ -6183,6 +6419,8 @@ Ontologia:
           req.propriedade.nome: "ProjectedArea"
           req.dado.tipo: "IFCAREAMEASURE"
           req.propriedade.valor: "exigido"
+          ghk.natureza: "Requisito de cobertura"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_COB_050
@@ -6204,6 +6442,8 @@ Ontologia:
           req.propriedade.nome: "ProjectedArea"
           req.dado.tipo: "IFCAREAMEASURE"
           req.propriedade.valor: "exigido"
+          ghk.natureza: "Requisito de cobertura"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_COB_051
@@ -6225,6 +6465,8 @@ Ontologia:
           req.propriedade.nome: "ProjectedArea"
           req.dado.tipo: "IFCAREAMEASURE"
           req.propriedade.valor: "exigido"
+          ghk.natureza: "Requisito de cobertura"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_COB_052
@@ -6246,6 +6488,8 @@ Ontologia:
           req.propriedade.nome: "ProjectedArea"
           req.dado.tipo: "IFCAREAMEASURE"
           req.propriedade.valor: "exigido"
+          ghk.natureza: "Requisito de cobertura"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: BR_Req_de_Escada
@@ -6260,6 +6504,8 @@ Ontologia:
           ids.id: "BIM_BR - BR_Req_de_Escada"
           ids.nome: "Requisitos de Escadas"
           req.instrução: "Conteiner de especificação de Escadas do projeto. Em Fase de revisão."
+          ghk.natureza: "Requisitos de Escadas"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ESC_001
@@ -6281,6 +6527,8 @@ Ontologia:
           req.propriedade.nome: "CodigoEAP"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-6.15 | EAP | U-06 | U-08 | U-09 | U-10 ]"
+          ghk.natureza: "Requisito de Escada"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ESC_002
@@ -6302,6 +6550,8 @@ Ontologia:
           req.propriedade.nome: "CodigoEAP"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-6.15 | EAP | U-06 | U-08 | U-09 | U-10 ]"
+          ghk.natureza: "Requisito de Escada"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ESC_003
@@ -6323,6 +6573,8 @@ Ontologia:
           req.propriedade.nome: "CodigoEAP"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-6.15 | EAP | U-06 | U-08 | U-09 | U-10 ]"
+          ghk.natureza: "Requisito de Escada"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ESC_004
@@ -6344,6 +6596,8 @@ Ontologia:
           req.propriedade.nome: "StatusExecucao"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-10.14 | CEX | U-10 ]"
+          ghk.natureza: "Requisito de Escada"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ESC_005
@@ -6365,6 +6619,8 @@ Ontologia:
           req.propriedade.nome: "DataConclusao"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-10.14 | CEX | U-10 ]"
+          ghk.natureza: "Requisito de Escada"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ESC_006
@@ -6386,6 +6642,8 @@ Ontologia:
           req.propriedade.nome: "CodigoEAP"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-6.15 | EAP | U-06 | U-08 | U-09 | U-10 ]"
+          ghk.natureza: "Requisito de Escada"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ESC_007
@@ -6407,6 +6665,8 @@ Ontologia:
           req.propriedade.nome: "StatusExecucao"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-10.14 | CEX | U-10 ]"
+          ghk.natureza: "Requisito de Escada"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ESC_008
@@ -6428,6 +6688,8 @@ Ontologia:
           req.propriedade.nome: "DataConclusao"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-10.14 | CEX | U-10 ]"
+          ghk.natureza: "Requisito de Escada"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ESC_009
@@ -6446,6 +6708,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ESC_009"
           ids.nome: "Requisito de Escada"
           req.instrução: "Em Fase: F0 - Código: A-08 - Objeto: Escada Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          ghk.natureza: "Requisito de Escada"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ESC_010
@@ -6465,6 +6729,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ESC_010"
           ids.nome: "Requisito de Escada"
           req.instrução: "Em Fase: F0 - Código: A-08 - Objeto: Escada - Requisito: Atributo exigido."
+          ghk.natureza: "Requisito de Escada"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ESC_011
@@ -6484,6 +6750,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ESC_011"
           ids.nome: "Requisito de Escada"
           req.instrução: "Em Fase: F0 - Código: A-08 - Objeto: Escada - Requisito: Atributo exigido."
+          ghk.natureza: "Requisito de Escada"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ESC_012
@@ -6502,6 +6770,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ESC_012"
           ids.nome: "Requisito de Escada"
           req.instrução: "Em Fase: F2 - Código: A-08 - Objeto: Escada Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          ghk.natureza: "Requisito de Escada"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ESC_013
@@ -6521,6 +6791,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ESC_013"
           ids.nome: "Requisito de Escada"
           req.instrução: "Em Fase: F2 - Código: A-08 - Objeto: Escada - Requisito: Atributo exigido."
+          ghk.natureza: "Requisito de Escada"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ESC_014
@@ -6539,6 +6811,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ESC_014"
           ids.nome: "Requisito de Escada"
           req.instrução: "Em Fase: F3 - Código: A-08 - Objeto: Escada Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          ghk.natureza: "Requisito de Escada"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ESC_015
@@ -6558,6 +6832,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ESC_015"
           ids.nome: "Requisito de Escada"
           req.instrução: "Em Fase: F3 - Código: A-08 - Objeto: Escada - Requisito: Atributo exigido."
+          ghk.natureza: "Requisito de Escada"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ESC_016
@@ -6577,6 +6853,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ESC_016"
           ids.nome: "Requisito de Escada"
           req.instrução: "Em Fase: F3 - Código: A-08 - Objeto: Escada - Requisito: Atributo exigido."
+          ghk.natureza: "Requisito de Escada"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ESC_017
@@ -6595,6 +6873,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ESC_017"
           ids.nome: "Requisito de Escada"
           req.instrução: "Em Fase: F4 - Código: A-08 - Objeto: Escada Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          ghk.natureza: "Requisito de Escada"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ESC_018
@@ -6614,6 +6894,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ESC_018"
           ids.nome: "Requisito de Escada"
           req.instrução: "Em Fase: F4 - Código: A-08 - Objeto: Escada - Requisito: Atributo exigido."
+          ghk.natureza: "Requisito de Escada"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ESC_019
@@ -6633,6 +6915,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ESC_019"
           ids.nome: "Requisito de Escada"
           req.instrução: "Em Fase: F4 - Código: A-08 - Objeto: Escada - Requisito: Atributo exigido."
+          ghk.natureza: "Requisito de Escada"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ESC_020
@@ -6651,6 +6935,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ESC_020"
           ids.nome: "Requisito de Escada"
           req.instrução: "Em Fase: F5 - Código: A-08 - Objeto: Escada Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          ghk.natureza: "Requisito de Escada"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ESC_021
@@ -6670,6 +6956,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ESC_021"
           ids.nome: "Requisito de Escada"
           req.instrução: "Em Fase: F5 - Código: A-08 - Objeto: Escada - Requisito: Atributo exigido."
+          ghk.natureza: "Requisito de Escada"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ESC_022
@@ -6689,6 +6977,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ESC_022"
           ids.nome: "Requisito de Escada"
           req.instrução: "Em Fase: F5 - Código: A-08 - Objeto: Escada - Requisito: Atributo exigido."
+          ghk.natureza: "Requisito de Escada"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ESC_023
@@ -6707,6 +6997,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ESC_023"
           ids.nome: "Requisito de Escada"
           req.instrução: "Em Fase: F6 - Código: A-08 - Objeto: Escada Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          ghk.natureza: "Requisito de Escada"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ESC_024
@@ -6726,6 +7018,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ESC_024"
           ids.nome: "Requisito de Escada"
           req.instrução: "Em Fase: F6 - Código: A-08 - Objeto: Escada - Requisito: Atributo exigido."
+          ghk.natureza: "Requisito de Escada"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ESC_025
@@ -6745,6 +7039,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ESC_025"
           ids.nome: "Requisito de Escada"
           req.instrução: "Em Fase: F6 - Código: A-08 - Objeto: Escada - Requisito: Atributo exigido."
+          ghk.natureza: "Requisito de Escada"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ESC_026
@@ -6763,6 +7059,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ESC_026"
           ids.nome: "Requisito de Escada"
           req.instrução: "Em Fase: F7 - Código: A-08 - Objeto: Escada Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          ghk.natureza: "Requisito de Escada"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ESC_027
@@ -6782,6 +7080,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ESC_027"
           ids.nome: "Requisito de Escada"
           req.instrução: "Em Fase: F7 - Código: A-08 - Objeto: Escada - Requisito: Atributo exigido."
+          ghk.natureza: "Requisito de Escada"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ESC_028
@@ -6801,6 +7101,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ESC_028"
           ids.nome: "Requisito de Escada"
           req.instrução: "Em Fase: F7 - Código: A-08 - Objeto: Escada - Requisito: Atributo exigido."
+          ghk.natureza: "Requisito de Escada"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ESC_029
@@ -6820,6 +7122,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ESC_029"
           ids.nome: "Requisito de Escada"
           req.instrução: "Em Fase: F0 - Código: A-08 - Objeto: Escada - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          ghk.natureza: "Requisito de Escada"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ESC_030
@@ -6839,6 +7143,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ESC_030"
           ids.nome: "Requisito de Escada"
           req.instrução: "Em Fase: F3 - Código: A-08 - Objeto: Escada - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          ghk.natureza: "Requisito de Escada"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ESC_031
@@ -6858,6 +7164,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ESC_031"
           ids.nome: "Requisito de Escada"
           req.instrução: "Em Fase: F4 - Código: A-08 - Objeto: Escada - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          ghk.natureza: "Requisito de Escada"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ESC_032
@@ -6877,6 +7185,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ESC_032"
           ids.nome: "Requisito de Escada"
           req.instrução: "Em Fase: F5 - Código: A-08 - Objeto: Escada - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          ghk.natureza: "Requisito de Escada"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ESC_033
@@ -6896,6 +7206,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ESC_033"
           ids.nome: "Requisito de Escada"
           req.instrução: "Em Fase: F6 - Código: A-08 - Objeto: Escada - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          ghk.natureza: "Requisito de Escada"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ESC_034
@@ -6915,6 +7227,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ESC_034"
           ids.nome: "Requisito de Escada"
           req.instrução: "Em Fase: F7 - Código: A-08 - Objeto: Escada - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          ghk.natureza: "Requisito de Escada"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ESC_035
@@ -6934,6 +7248,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ESC_035"
           ids.nome: "Requisito de Escada"
           req.instrução: "Em Fase: F0 - Código: A-08 - Objeto: Escada - Requisito: Parte de Andar."
+          ghk.natureza: "Requisito de Escada"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ESC_036
@@ -6953,6 +7269,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ESC_036"
           ids.nome: "Requisito de Escada"
           req.instrução: "Em Fase: F2 - Código: A-08 - Objeto: Escada - Requisito: Parte de Andar."
+          ghk.natureza: "Requisito de Escada"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ESC_037
@@ -6972,6 +7290,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ESC_037"
           ids.nome: "Requisito de Escada"
           req.instrução: "Em Fase: F3 - Código: A-08 - Objeto: Escada - Requisito: Parte de Andar."
+          ghk.natureza: "Requisito de Escada"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ESC_038
@@ -6991,6 +7311,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ESC_038"
           ids.nome: "Requisito de Escada"
           req.instrução: "Em Fase: F4 - Código: A-08 - Objeto: Escada - Requisito: Parte de Andar."
+          ghk.natureza: "Requisito de Escada"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ESC_039
@@ -7010,6 +7332,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ESC_039"
           ids.nome: "Requisito de Escada"
           req.instrução: "Em Fase: F5 - Código: A-08 - Objeto: Escada - Requisito: Parte de Andar."
+          ghk.natureza: "Requisito de Escada"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ESC_040
@@ -7029,6 +7353,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ESC_040"
           ids.nome: "Requisito de Escada"
           req.instrução: "Em Fase: F6 - Código: A-08 - Objeto: Escada - Requisito: Parte de Andar."
+          ghk.natureza: "Requisito de Escada"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ESC_041
@@ -7048,6 +7374,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ESC_041"
           ids.nome: "Requisito de Escada"
           req.instrução: "Em Fase: F7 - Código: A-08 - Objeto: Escada - Requisito: Parte de Andar."
+          ghk.natureza: "Requisito de Escada"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ESC_042
@@ -7066,6 +7394,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ESC_042"
           ids.nome: "Requisito de Escada"
           req.instrução: "Em Fase: F0 - Código: A-08 - Objeto: Escada - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          ghk.natureza: "Requisito de Escada"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ESC_043
@@ -7084,6 +7414,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ESC_043"
           ids.nome: "Requisito de Escada"
           req.instrução: "Em Fase: F2 - Código: A-08 - Objeto: Escada - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          ghk.natureza: "Requisito de Escada"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ESC_044
@@ -7102,6 +7434,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ESC_044"
           ids.nome: "Requisito de Escada"
           req.instrução: "Em Fase: F3 - Código: A-08 - Objeto: Escada - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          ghk.natureza: "Requisito de Escada"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ESC_045
@@ -7120,6 +7454,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ESC_045"
           ids.nome: "Requisito de Escada"
           req.instrução: "Em Fase: F4 - Código: A-08 - Objeto: Escada - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          ghk.natureza: "Requisito de Escada"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ESC_046
@@ -7138,6 +7474,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ESC_046"
           ids.nome: "Requisito de Escada"
           req.instrução: "Em Fase: F5 - Código: A-08 - Objeto: Escada - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          ghk.natureza: "Requisito de Escada"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ESC_047
@@ -7156,6 +7494,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ESC_047"
           ids.nome: "Requisito de Escada"
           req.instrução: "Em Fase: F6 - Código: A-08 - Objeto: Escada - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          ghk.natureza: "Requisito de Escada"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ESC_048
@@ -7174,6 +7514,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ESC_048"
           ids.nome: "Requisito de Escada"
           req.instrução: "Em Fase: F7 - Código: A-08 - Objeto: Escada - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          ghk.natureza: "Requisito de Escada"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ESC_049
@@ -7195,6 +7537,8 @@ Ontologia:
           req.propriedade.nome: "NumberOfRiser"
           req.propriedade.tipo: "IFCCOUNTMEASURE"
           req.propriedade.valor: "maior a 0"
+          ghk.natureza: "Requisito de Escada"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ESC_050
@@ -7216,6 +7560,8 @@ Ontologia:
           req.propriedade.nome: "RiserHeight"
           req.propriedade.tipo: "IFCPOSITIVELENGTHMEASURE"
           req.propriedade.valor: "maior a 0"
+          ghk.natureza: "Requisito de Escada"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ESC_051
@@ -7234,6 +7580,8 @@ Ontologia:
           ids.nome: "Requisito de Escada"
           req.instrução: "Em Fase: F3 - Código: A-08 - Objeto: Escada - Requisito: TreadLength."
           req.pset: "TreadLength"
+          ghk.natureza: "Requisito de Escada"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ESC_052
@@ -7255,6 +7603,8 @@ Ontologia:
           req.propriedade.nome: "FireExit"
           req.propriedade.tipo: "IFCBOOLEAN"
           req.propriedade.valor: "FALSE"
+          ghk.natureza: "Requisito de Escada"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ESC_053
@@ -7276,6 +7626,8 @@ Ontologia:
           req.propriedade.nome: "HandicapAccessible"
           req.propriedade.tipo: "IFCBOOLEAN"
           req.propriedade.valor: "TRUE"
+          ghk.natureza: "Requisito de Escada"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ESC_054
@@ -7297,6 +7649,8 @@ Ontologia:
           req.propriedade.nome: "NumberOfRiser"
           req.propriedade.tipo: "IFCCOUNTMEASURE"
           req.propriedade.valor: "maior a 0"
+          ghk.natureza: "Requisito de Escada"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ESC_055
@@ -7318,6 +7672,8 @@ Ontologia:
           req.propriedade.nome: "RiserHeight"
           req.propriedade.tipo: "IFCPOSITIVELENGTHMEASURE"
           req.propriedade.valor: "maior a 0"
+          ghk.natureza: "Requisito de Escada"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ESC_056
@@ -7339,6 +7695,8 @@ Ontologia:
           req.propriedade.nome: "TreadLength"
           req.propriedade.tipo: "IFCPOSITIVELENGTHMEASURE"
           req.propriedade.valor: "maior a 0"
+          ghk.natureza: "Requisito de Escada"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ESC_057
@@ -7360,6 +7718,8 @@ Ontologia:
           req.propriedade.nome: "FireExit"
           req.propriedade.tipo: "IFCBOOLEAN"
           req.propriedade.valor: "FALSE"
+          ghk.natureza: "Requisito de Escada"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ESC_058
@@ -7381,6 +7741,8 @@ Ontologia:
           req.propriedade.nome: "HandicapAccessible"
           req.propriedade.tipo: "IFCBOOLEAN"
           req.propriedade.valor: "TRUE"
+          ghk.natureza: "Requisito de Escada"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ESC_059
@@ -7402,6 +7764,8 @@ Ontologia:
           req.propriedade.nome: "NumberOfRiser"
           req.propriedade.tipo: "IFCCOUNTMEASURE"
           req.propriedade.valor: "maior a 0"
+          ghk.natureza: "Requisito de Escada"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ESC_060
@@ -7423,6 +7787,8 @@ Ontologia:
           req.propriedade.nome: "RiserHeight"
           req.propriedade.tipo: "IFCPOSITIVELENGTHMEASURE"
           req.propriedade.valor: "maior a 0"
+          ghk.natureza: "Requisito de Escada"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ESC_061
@@ -7444,6 +7810,8 @@ Ontologia:
           req.propriedade.nome: "TreadLength"
           req.propriedade.tipo: "IFCPOSITIVELENGTHMEASURE"
           req.propriedade.valor: "maior a 0"
+          ghk.natureza: "Requisito de Escada"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ESC_062
@@ -7465,6 +7833,8 @@ Ontologia:
           req.propriedade.nome: "FireExit"
           req.propriedade.tipo: "IFCBOOLEAN"
           req.propriedade.valor: "FALSE"
+          ghk.natureza: "Requisito de Escada"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ESC_063
@@ -7486,6 +7856,8 @@ Ontologia:
           req.propriedade.nome: "HandicapAccessible"
           req.propriedade.tipo: "IFCBOOLEAN"
           req.propriedade.valor: "TRUE"
+          ghk.natureza: "Requisito de Escada"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ESC_064
@@ -7507,6 +7879,8 @@ Ontologia:
           req.propriedade.nome: "NumberOfRiser"
           req.propriedade.tipo: "IFCCOUNTMEASURE"
           req.propriedade.valor: "maior a 0"
+          ghk.natureza: "Requisito de Escada"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ESC_065
@@ -7528,6 +7902,8 @@ Ontologia:
           req.propriedade.nome: "RiserHeight"
           req.propriedade.tipo: "IFCPOSITIVELENGTHMEASURE"
           req.propriedade.valor: "maior a 0"
+          ghk.natureza: "Requisito de Escada"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ESC_066
@@ -7549,6 +7925,8 @@ Ontologia:
           req.propriedade.nome: "TreadLength"
           req.propriedade.tipo: "IFCPOSITIVELENGTHMEASURE"
           req.propriedade.valor: "maior a 0"
+          ghk.natureza: "Requisito de Escada"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ESC_067
@@ -7570,6 +7948,8 @@ Ontologia:
           req.propriedade.nome: "FireExit"
           req.propriedade.tipo: "IFCBOOLEAN"
           req.propriedade.valor: "FALSE"
+          ghk.natureza: "Requisito de Escada"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ESC_068
@@ -7591,6 +7971,8 @@ Ontologia:
           req.propriedade.nome: "HandicapAccessible"
           req.propriedade.tipo: "IFCBOOLEAN"
           req.propriedade.valor: "TRUE"
+          ghk.natureza: "Requisito de Escada"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: BR_Req_de_Forro
@@ -7605,6 +7987,8 @@ Ontologia:
           ids.id: "BIM_BR - BR_Req_de_Forro"
           ids.nome: "Requisitos de Forros"
           req.instrução: "Conteiner de especificação de Forros do projeto. Em Fase de revisão."
+          ghk.natureza: "Requisitos de Forros"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_FOR_001
@@ -7627,6 +8011,8 @@ Ontologia:
           req.propriedade.nome: "CodigoEAP"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-6.15 | EAP | U-06 | U-08 | U-09 | U-10 ]"
+          ghk.natureza: "Requisito de Forro"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_FOR_002
@@ -7649,6 +8035,8 @@ Ontologia:
           req.propriedade.nome: "CodigoEAP"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-6.15 | EAP | U-06 | U-08 | U-09 | U-10 ]"
+          ghk.natureza: "Requisito de Forro"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_FOR_003
@@ -7671,6 +8059,8 @@ Ontologia:
           req.propriedade.nome: "CodigoEAP"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-6.15 | EAP | U-06 | U-08 | U-09 | U-10 ]"
+          ghk.natureza: "Requisito de Forro"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_FOR_004
@@ -7693,6 +8083,8 @@ Ontologia:
           req.propriedade.nome: "StatusExecucao"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-10.14 | CEX | U-10 ]"
+          ghk.natureza: "Requisito de Forro"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_FOR_005
@@ -7715,6 +8107,8 @@ Ontologia:
           req.propriedade.nome: "DataConclusao"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-10.14 | CEX | U-10 ]"
+          ghk.natureza: "Requisito de Forro"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_FOR_006
@@ -7737,6 +8131,8 @@ Ontologia:
           req.propriedade.nome: "CodigoEAP"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-6.15 | EAP | U-06 | U-08 | U-09 | U-10 ]"
+          ghk.natureza: "Requisito de Forro"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_FOR_007
@@ -7759,6 +8155,8 @@ Ontologia:
           req.propriedade.nome: "StatusExecucao"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-10.14 | CEX | U-10 ]"
+          ghk.natureza: "Requisito de Forro"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_FOR_008
@@ -7781,6 +8179,8 @@ Ontologia:
           req.propriedade.nome: "DataConclusao"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-10.14 | CEX | U-10 ]"
+          ghk.natureza: "Requisito de Forro"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_FOR_009
@@ -7800,6 +8200,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_FOR_009"
           ids.nome: "Requisito de Forro"
           req.instrução: "Em Fase: F0 - Código: A-05 - Objeto: Forro Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          ghk.natureza: "Requisito de Forro"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_FOR_010
@@ -7820,6 +8222,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_FOR_010"
           ids.nome: "Requisito de Forro"
           req.instrução: "Em Fase: F0 - Código: A-05 - Objeto: Forro - Requisito: Atributo exigido."
+          ghk.natureza: "Requisito de Forro"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_FOR_011
@@ -7840,6 +8244,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_FOR_011"
           ids.nome: "Requisito de Forro"
           req.instrução: "Em Fase: F0 - Código: A-05 - Objeto: Forro - Requisito: Atributo exigido."
+          ghk.natureza: "Requisito de Forro"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_FOR_012
@@ -7859,6 +8265,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_FOR_012"
           ids.nome: "Requisito de Forro"
           req.instrução: "Em Fase: F2 - Código: A-05 - Objeto: Forro Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          ghk.natureza: "Requisito de Forro"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_FOR_013
@@ -7879,6 +8287,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_FOR_013"
           ids.nome: "Requisito de Forro"
           req.instrução: "Em Fase: F2 - Código: A-05 - Objeto: Forro - Requisito: Atributo exigido."
+          ghk.natureza: "Requisito de Forro"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_FOR_014
@@ -7898,6 +8308,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_FOR_014"
           ids.nome: "Requisito de Forro"
           req.instrução: "Em Fase: F3 - Código: A-05 - Objeto: Forro Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          ghk.natureza: "Requisito de Forro"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_FOR_015
@@ -7918,6 +8330,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_FOR_015"
           ids.nome: "Requisito de Forro"
           req.instrução: "Em Fase: F3 - Código: A-05 - Objeto: Forro - Requisito: Atributo exigido."
+          ghk.natureza: "Requisito de Forro"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_FOR_016
@@ -7938,6 +8352,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_FOR_016"
           ids.nome: "Requisito de Forro"
           req.instrução: "Em Fase: F3 - Código: A-05 - Objeto: Forro - Requisito: Atributo exigido."
+          ghk.natureza: "Requisito de Forro"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_FOR_017
@@ -7957,6 +8373,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_FOR_017"
           ids.nome: "Requisito de Forro"
           req.instrução: "Em Fase: F4 - Código: A-05 - Objeto: Forro Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          ghk.natureza: "Requisito de Forro"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_FOR_018
@@ -7977,6 +8395,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_FOR_018"
           ids.nome: "Requisito de Forro"
           req.instrução: "Em Fase: F4 - Código: A-05 - Objeto: Forro - Requisito: Atributo exigido."
+          ghk.natureza: "Requisito de Forro"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_FOR_019
@@ -7997,6 +8417,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_FOR_019"
           ids.nome: "Requisito de Forro"
           req.instrução: "Em Fase: F4 - Código: A-05 - Objeto: Forro - Requisito: Atributo exigido."
+          ghk.natureza: "Requisito de Forro"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_FOR_020
@@ -8016,6 +8438,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_FOR_020"
           ids.nome: "Requisito de Forro"
           req.instrução: "Em Fase: F5 - Código: A-05 - Objeto: Forro Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          ghk.natureza: "Requisito de Forro"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_FOR_021
@@ -8036,6 +8460,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_FOR_021"
           ids.nome: "Requisito de Forro"
           req.instrução: "Em Fase: F5 - Código: A-05 - Objeto: Forro - Requisito: Atributo exigido."
+          ghk.natureza: "Requisito de Forro"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_FOR_022
@@ -8056,6 +8482,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_FOR_022"
           ids.nome: "Requisito de Forro"
           req.instrução: "Em Fase: F5 - Código: A-05 - Objeto: Forro - Requisito: Atributo exigido."
+          ghk.natureza: "Requisito de Forro"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_FOR_023
@@ -8075,6 +8503,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_FOR_023"
           ids.nome: "Requisito de Forro"
           req.instrução: "Em Fase: F6 - Código: A-05 - Objeto: Forro Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          ghk.natureza: "Requisito de Forro"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_FOR_024
@@ -8095,6 +8525,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_FOR_024"
           ids.nome: "Requisito de Forro"
           req.instrução: "Em Fase: F6 - Código: A-05 - Objeto: Forro - Requisito: Atributo exigido."
+          ghk.natureza: "Requisito de Forro"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_FOR_025
@@ -8115,6 +8547,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_FOR_025"
           ids.nome: "Requisito de Forro"
           req.instrução: "Em Fase: F6 - Código: A-05 - Objeto: Forro - Requisito: Atributo exigido."
+          ghk.natureza: "Requisito de Forro"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_FOR_026
@@ -8134,6 +8568,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_FOR_026"
           ids.nome: "Requisito de Forro"
           req.instrução: "Em Fase: F7 - Código: A-05 - Objeto: Forro Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          ghk.natureza: "Requisito de Forro"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_FOR_027
@@ -8154,6 +8590,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_FOR_027"
           ids.nome: "Requisito de Forro"
           req.instrução: "Em Fase: F7 - Código: A-05 - Objeto: Forro - Requisito: Atributo exigido."
+          ghk.natureza: "Requisito de Forro"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_FOR_028
@@ -8174,6 +8612,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_FOR_028"
           ids.nome: "Requisito de Forro"
           req.instrução: "Em Fase: F7 - Código: A-05 - Objeto: Forro - Requisito: Atributo exigido."
+          ghk.natureza: "Requisito de Forro"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_FOR_029
@@ -8194,6 +8634,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_FOR_029"
           ids.nome: "Requisito de Forro"
           req.instrução: "Em Fase: F0 - Código: A-05 - Objeto: Forro - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          ghk.natureza: "Requisito de Forro"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_FOR_030
@@ -8214,6 +8656,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_FOR_030"
           ids.nome: "Requisito de Forro"
           req.instrução: "Em Fase: F3 - Código: A-05 - Objeto: Forro - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          ghk.natureza: "Requisito de Forro"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_FOR_031
@@ -8234,6 +8678,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_FOR_031"
           ids.nome: "Requisito de Forro"
           req.instrução: "Em Fase: F4 - Código: A-05 - Objeto: Forro - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          ghk.natureza: "Requisito de Forro"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_FOR_032
@@ -8254,6 +8700,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_FOR_032"
           ids.nome: "Requisito de Forro"
           req.instrução: "Em Fase: F5 - Código: A-05 - Objeto: Forro - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          ghk.natureza: "Requisito de Forro"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_FOR_033
@@ -8274,6 +8722,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_FOR_033"
           ids.nome: "Requisito de Forro"
           req.instrução: "Em Fase: F6 - Código: A-05 - Objeto: Forro - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          ghk.natureza: "Requisito de Forro"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_FOR_034
@@ -8294,6 +8744,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_FOR_034"
           ids.nome: "Requisito de Forro"
           req.instrução: "Em Fase: F7 - Código: A-05 - Objeto: Forro - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          ghk.natureza: "Requisito de Forro"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_FOR_035
@@ -8314,6 +8766,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_FOR_035"
           ids.nome: "Requisito de Forro"
           req.instrução: "Em Fase: F0 - Código: A-05 - Objeto: Forro - Requisito: Parte de Andar."
+          ghk.natureza: "Requisito de Forro"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_FOR_036
@@ -8334,6 +8788,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_FOR_036"
           ids.nome: "Requisito de Forro"
           req.instrução: "Em Fase: F2 - Código: A-05 - Objeto: Forro - Requisito: Parte de Andar."
+          ghk.natureza: "Requisito de Forro"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_FOR_037
@@ -8354,6 +8810,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_FOR_037"
           ids.nome: "Requisito de Forro"
           req.instrução: "Em Fase: F3 - Código: A-05 - Objeto: Forro - Requisito: Parte de Andar."
+          ghk.natureza: "Requisito de Forro"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_FOR_038
@@ -8374,6 +8832,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_FOR_038"
           ids.nome: "Requisito de Forro"
           req.instrução: "Em Fase: F4 - Código: A-05 - Objeto: Forro - Requisito: Parte de Andar."
+          ghk.natureza: "Requisito de Forro"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_FOR_039
@@ -8394,6 +8854,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_FOR_039"
           ids.nome: "Requisito de Forro"
           req.instrução: "Em Fase: F5 - Código: A-05 - Objeto: Forro - Requisito: Parte de Andar."
+          ghk.natureza: "Requisito de Forro"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_FOR_040
@@ -8414,6 +8876,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_FOR_040"
           ids.nome: "Requisito de Forro"
           req.instrução: "Em Fase: F6 - Código: A-05 - Objeto: Forro - Requisito: Parte de Andar."
+          ghk.natureza: "Requisito de Forro"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_FOR_041
@@ -8434,6 +8898,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_FOR_041"
           ids.nome: "Requisito de Forro"
           req.instrução: "Em Fase: F7 - Código: A-05 - Objeto: Forro - Requisito: Parte de Andar."
+          ghk.natureza: "Requisito de Forro"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_FOR_042
@@ -8453,6 +8919,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_FOR_042"
           ids.nome: "Requisito de Forro"
           req.instrução: "Em Fase: F0 - Código: A-05 - Objeto: Forro - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          ghk.natureza: "Requisito de Forro"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_FOR_043
@@ -8472,6 +8940,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_FOR_043"
           ids.nome: "Requisito de Forro"
           req.instrução: "Em Fase: F3 - Código: A-05 - Objeto: Forro - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          ghk.natureza: "Requisito de Forro"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_FOR_044
@@ -8491,6 +8961,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_FOR_044"
           ids.nome: "Requisito de Forro"
           req.instrução: "Em Fase: F4 - Código: A-05 - Objeto: Forro - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          ghk.natureza: "Requisito de Forro"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_FOR_045
@@ -8510,6 +8982,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_FOR_045"
           ids.nome: "Requisito de Forro"
           req.instrução: "Em Fase: F5 - Código: A-05 - Objeto: Forro - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          ghk.natureza: "Requisito de Forro"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_FOR_046
@@ -8529,6 +9003,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_FOR_046"
           ids.nome: "Requisito de Forro"
           req.instrução: "Em Fase: F6 - Código: A-05 - Objeto: Forro - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          ghk.natureza: "Requisito de Forro"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_FOR_047
@@ -8548,6 +9024,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_FOR_047"
           ids.nome: "Requisito de Forro"
           req.instrução: "Em Fase: F7 - Código: A-05 - Objeto: Forro - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          ghk.natureza: "Requisito de Forro"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_FOR_048
@@ -8570,6 +9048,8 @@ Ontologia:
           req.propriedade.nome: "Finish"
           req.propriedade.tipo: "IFCTEXT"
           req.propriedade.valor: "Valor de acabamento"
+          ghk.natureza: "Requisito de Forro"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_FOR_049
@@ -8592,6 +9072,8 @@ Ontologia:
           req.propriedade.nome: "Finish"
           req.propriedade.tipo: "IFCTEXT"
           req.propriedade.valor: "Valor de acabamento"
+          ghk.natureza: "Requisito de Forro"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_FOR_050
@@ -8614,6 +9096,8 @@ Ontologia:
           req.propriedade.nome: "Finish"
           req.propriedade.tipo: "IFCTEXT"
           req.propriedade.valor: "Valor de acabamento"
+          ghk.natureza: "Requisito de Forro"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_FOR_051
@@ -8636,6 +9120,8 @@ Ontologia:
           req.propriedade.nome: "Finish"
           req.propriedade.tipo: "IFCTEXT"
           req.propriedade.valor: "Valor de acabamento"
+          ghk.natureza: "Requisito de Forro"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_FOR_052
@@ -8658,6 +9144,8 @@ Ontologia:
           req.propriedade.nome: "NetArea"
           req.propriedade.tipo: "IFCAREAMEASURE"
           req.propriedade.valor: "maior a 0"
+          ghk.natureza: "Requisito de Forro"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_FOR_053
@@ -8680,6 +9168,8 @@ Ontologia:
           req.propriedade.nome: "NetArea"
           req.propriedade.tipo: "IFCAREAMEASURE"
           req.propriedade.valor: "maior a 0"
+          ghk.natureza: "Requisito de Forro"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_FOR_054
@@ -8702,6 +9192,8 @@ Ontologia:
           req.propriedade.nome: "NetArea"
           req.propriedade.tipo: "IFCAREAMEASURE"
           req.propriedade.valor: "maior a 0"
+          ghk.natureza: "Requisito de Forro"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_FOR_055
@@ -8724,6 +9216,8 @@ Ontologia:
           req.propriedade.nome: "NetArea"
           req.propriedade.tipo: "IFCAREAMEASURE"
           req.propriedade.valor: "maior a 0"
+          ghk.natureza: "Requisito de Forro"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: BR_Req_de_GuardaC
@@ -8738,6 +9232,8 @@ Ontologia:
           ids.id: "BIM_BR - BR_Req_de_GuardaC"
           ids.nome: "Requisitos de Guarda-corpos"
           req.instrução: "Conteiner de especificação de Guarda-Corpos do projeto. Em Fase de revisão."
+          ghk.natureza: "Requisitos de Guarda-corpos"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_GUC_001
@@ -8760,6 +9256,8 @@ Ontologia:
           req.propriedade.nome: "CodigoEAP"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-6.15 | EAP | U-06 | U-08 | U-09 | U-10 ]"
+          ghk.natureza: "Requisito de Guarda-corpo"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_GUC_002
@@ -8782,6 +9280,8 @@ Ontologia:
           req.propriedade.nome: "CodigoEAP"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-6.15 | EAP | U-06 | U-08 | U-09 | U-10 ]"
+          ghk.natureza: "Requisito de Guarda-corpo"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_GUC_003
@@ -8804,6 +9304,8 @@ Ontologia:
           req.propriedade.nome: "CodigoEAP"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-6.15 | EAP | U-06 | U-08 | U-09 | U-10 ]"
+          ghk.natureza: "Requisito de Guarda-corpo"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_GUC_004
@@ -8826,6 +9328,8 @@ Ontologia:
           req.propriedade.nome: "StatusExecucao"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-10.14 | CEX | U-10 ]"
+          ghk.natureza: "Requisito de Guarda-corpo"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_GUC_005
@@ -8848,6 +9352,8 @@ Ontologia:
           req.propriedade.nome: "DataConclusao"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-10.14 | CEX | U-10 ]"
+          ghk.natureza: "Requisito de Guarda-corpo"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_GUC_006
@@ -8870,6 +9376,8 @@ Ontologia:
           req.propriedade.nome: "CodigoEAP"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-6.15 | EAP | U-06 | U-08 | U-09 | U-10 ]"
+          ghk.natureza: "Requisito de Guarda-corpo"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_GUC_007
@@ -8892,6 +9400,8 @@ Ontologia:
           req.propriedade.nome: "StatusExecucao"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-10.14 | CEX | U-10 ]"
+          ghk.natureza: "Requisito de Guarda-corpo"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_GUC_008
@@ -8914,6 +9424,8 @@ Ontologia:
           req.propriedade.nome: "DataConclusao"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-10.14 | CEX | U-10 ]"
+          ghk.natureza: "Requisito de Guarda-corpo"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_GUC_009
@@ -8933,6 +9445,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_GUC_009"
           ids.nome: "Requisito de Guarda-corpo"
           req.instrução: "Em Fase: F0 - Código: A-10 - Objeto: Guarda-corpo ou corrimão Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          ghk.natureza: "Requisito de Guarda-corpo"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_GUC_010
@@ -8953,6 +9467,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_GUC_010"
           ids.nome: "Requisito de Guarda-corpo"
           req.instrução: "Em Fase: F0 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Atributo exigido."
+          ghk.natureza: "Requisito de Guarda-corpo"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_GUC_011
@@ -8973,6 +9489,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_GUC_011"
           ids.nome: "Requisito de Guarda-corpo"
           req.instrução: "Em Fase: F0 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Atributo exigido."
+          ghk.natureza: "Requisito de Guarda-corpo"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_GUC_012
@@ -8992,6 +9510,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_GUC_012"
           ids.nome: "Requisito de Guarda-corpo"
           req.instrução: "Em Fase: F2 - Código: A-10 - Objeto: Guarda-corpo ou corrimão Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          ghk.natureza: "Requisito de Guarda-corpo"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_GUC_013
@@ -9012,6 +9532,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_GUC_013"
           ids.nome: "Requisito de Guarda-corpo"
           req.instrução: "Em Fase: F2 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Atributo exigido."
+          ghk.natureza: "Requisito de Guarda-corpo"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_GUC_014
@@ -9031,6 +9553,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_GUC_014"
           ids.nome: "Requisito de Guarda-corpo"
           req.instrução: "Em Fase: F3 - Código: A-10 - Objeto: Guarda-corpo ou corrimão Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          ghk.natureza: "Requisito de Guarda-corpo"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_GUC_015
@@ -9051,6 +9575,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_GUC_015"
           ids.nome: "Requisito de Guarda-corpo"
           req.instrução: "Em Fase: F3 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Atributo exigido."
+          ghk.natureza: "Requisito de Guarda-corpo"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_GUC_016
@@ -9071,6 +9597,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_GUC_016"
           ids.nome: "Requisito de Guarda-corpo"
           req.instrução: "Em Fase: F3 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Atributo exigido."
+          ghk.natureza: "Requisito de Guarda-corpo"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_GUC_017
@@ -9090,6 +9618,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_GUC_017"
           ids.nome: "Requisito de Guarda-corpo"
           req.instrução: "Em Fase: F4 - Código: A-10 - Objeto: Guarda-corpo ou corrimão Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          ghk.natureza: "Requisito de Guarda-corpo"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_GUC_018
@@ -9110,6 +9640,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_GUC_018"
           ids.nome: "Requisito de Guarda-corpo"
           req.instrução: "Em Fase: F4 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Atributo exigido."
+          ghk.natureza: "Requisito de Guarda-corpo"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_GUC_019
@@ -9130,6 +9662,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_GUC_019"
           ids.nome: "Requisito de Guarda-corpo"
           req.instrução: "Em Fase: F4 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Atributo exigido."
+          ghk.natureza: "Requisito de Guarda-corpo"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_GUC_020
@@ -9149,6 +9683,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_GUC_020"
           ids.nome: "Requisito de Guarda-corpo"
           req.instrução: "Em Fase: F5 - Código: A-10 - Objeto: Guarda-corpo ou corrimão Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          ghk.natureza: "Requisito de Guarda-corpo"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_GUC_021
@@ -9169,6 +9705,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_GUC_021"
           ids.nome: "Requisito de Guarda-corpo"
           req.instrução: "Em Fase: F5 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Atributo exigido."
+          ghk.natureza: "Requisito de Guarda-corpo"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_GUC_022
@@ -9189,6 +9727,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_GUC_022"
           ids.nome: "Requisito de Guarda-corpo"
           req.instrução: "Em Fase: F5 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Atributo exigido."
+          ghk.natureza: "Requisito de Guarda-corpo"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_GUC_023
@@ -9208,6 +9748,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_GUC_023"
           ids.nome: "Requisito de Guarda-corpo"
           req.instrução: "Em Fase: F6 - Código: A-10 - Objeto: Guarda-corpo ou corrimão Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          ghk.natureza: "Requisito de Guarda-corpo"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_GUC_024
@@ -9228,6 +9770,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_GUC_024"
           ids.nome: "Requisito de Guarda-corpo"
           req.instrução: "Em Fase: F6 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Atributo exigido."
+          ghk.natureza: "Requisito de Guarda-corpo"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_GUC_025
@@ -9248,6 +9792,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_GUC_025"
           ids.nome: "Requisito de Guarda-corpo"
           req.instrução: "Em Fase: F6 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Atributo exigido."
+          ghk.natureza: "Requisito de Guarda-corpo"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_GUC_026
@@ -9267,6 +9813,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_GUC_026"
           ids.nome: "Requisito de Guarda-corpo"
           req.instrução: "Em Fase: F7 - Código: A-10 - Objeto: Guarda-corpo ou corrimão Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          ghk.natureza: "Requisito de Guarda-corpo"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_GUC_027
@@ -9287,6 +9835,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_GUC_027"
           ids.nome: "Requisito de Guarda-corpo"
           req.instrução: "Em Fase: F7 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Atributo exigido."
+          ghk.natureza: "Requisito de Guarda-corpo"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_GUC_028
@@ -9307,6 +9857,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_GUC_028"
           ids.nome: "Requisito de Guarda-corpo"
           req.instrução: "Em Fase: F7 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Atributo exigido."
+          ghk.natureza: "Requisito de Guarda-corpo"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_GUC_029
@@ -9327,6 +9879,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_GUC_029"
           ids.nome: "Requisito de Guarda-corpo"
           req.instrução: "Em Fase: F0 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          ghk.natureza: "Requisito de Guarda-corpo"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_GUC_030
@@ -9347,6 +9901,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_GUC_030"
           ids.nome: "Requisito de Guarda-corpo"
           req.instrução: "Em Fase: F3 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          ghk.natureza: "Requisito de Guarda-corpo"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_GUC_031
@@ -9367,6 +9923,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_GUC_031"
           ids.nome: "Requisito de Guarda-corpo"
           req.instrução: "Em Fase: F4 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          ghk.natureza: "Requisito de Guarda-corpo"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_GUC_032
@@ -9387,6 +9945,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_GUC_032"
           ids.nome: "Requisito de Guarda-corpo"
           req.instrução: "Em Fase: F5 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          ghk.natureza: "Requisito de Guarda-corpo"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_GUC_033
@@ -9407,6 +9967,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_GUC_033"
           ids.nome: "Requisito de Guarda-corpo"
           req.instrução: "Em Fase: F6 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          ghk.natureza: "Requisito de Guarda-corpo"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_GUC_034
@@ -9427,6 +9989,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_GUC_034"
           ids.nome: "Requisito de Guarda-corpo"
           req.instrução: "Em Fase: F7 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          ghk.natureza: "Requisito de Guarda-corpo"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_GUC_035
@@ -9447,6 +10011,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_GUC_035"
           ids.nome: "Requisito de Guarda-corpo"
           req.instrução: "Em Fase: F0 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Parte de Andar."
+          ghk.natureza: "Requisito de Guarda-corpo"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_GUC_036
@@ -9467,6 +10033,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_GUC_036"
           ids.nome: "Requisito de Guarda-corpo"
           req.instrução: "Em Fase: F2 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Parte de Andar."
+          ghk.natureza: "Requisito de Guarda-corpo"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_GUC_037
@@ -9487,6 +10055,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_GUC_037"
           ids.nome: "Requisito de Guarda-corpo"
           req.instrução: "Em Fase: F3 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Parte de Andar."
+          ghk.natureza: "Requisito de Guarda-corpo"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_GUC_038
@@ -9507,6 +10077,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_GUC_038"
           ids.nome: "Requisito de Guarda-corpo"
           req.instrução: "Em Fase: F4 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Parte de Andar."
+          ghk.natureza: "Requisito de Guarda-corpo"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_GUC_039
@@ -9527,6 +10099,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_GUC_039"
           ids.nome: "Requisito de Guarda-corpo"
           req.instrução: "Em Fase: F5 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Parte de Andar."
+          ghk.natureza: "Requisito de Guarda-corpo"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_GUC_040
@@ -9547,6 +10121,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_GUC_040"
           ids.nome: "Requisito de Guarda-corpo"
           req.instrução: "Em Fase: F6 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Parte de Andar."
+          ghk.natureza: "Requisito de Guarda-corpo"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_GUC_041
@@ -9567,6 +10143,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_GUC_041"
           ids.nome: "Requisito de Guarda-corpo"
           req.instrução: "Em Fase: F7 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Parte de Andar."
+          ghk.natureza: "Requisito de Guarda-corpo"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_GUC_042
@@ -9586,6 +10164,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_GUC_042"
           ids.nome: "Requisito de Guarda-corpo"
           req.instrução: "Em Fase: F0 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          ghk.natureza: "Requisito de Guarda-corpo"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_GUC_043
@@ -9605,6 +10185,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_GUC_043"
           ids.nome: "Requisito de Guarda-corpo"
           req.instrução: "Em Fase: F3 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          ghk.natureza: "Requisito de Guarda-corpo"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_GUC_044
@@ -9624,6 +10206,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_GUC_044"
           ids.nome: "Requisito de Guarda-corpo"
           req.instrução: "Em Fase: F4 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          ghk.natureza: "Requisito de Guarda-corpo"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_GUC_045
@@ -9643,6 +10227,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_GUC_045"
           ids.nome: "Requisito de Guarda-corpo"
           req.instrução: "Em Fase: F5 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          ghk.natureza: "Requisito de Guarda-corpo"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_GUC_046
@@ -9662,6 +10248,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_GUC_046"
           ids.nome: "Requisito de Guarda-corpo"
           req.instrução: "Em Fase: F6 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          ghk.natureza: "Requisito de Guarda-corpo"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_GUC_047
@@ -9681,6 +10269,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_GUC_047"
           ids.nome: "Requisito de Guarda-corpo"
           req.instrução: "Em Fase: F7 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          ghk.natureza: "Requisito de Guarda-corpo"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_GUC_048
@@ -9703,6 +10293,8 @@ Ontologia:
           req.propriedade.nome: "Height"
           req.propriedade.tipo: "IFCPOSITIVELENGTHMEASURE"
           req.propriedade.valor: "maior a 0"
+          ghk.natureza: "Requisito de Guarda-corpo"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_GUC_049
@@ -9725,6 +10317,8 @@ Ontologia:
           req.propriedade.nome: "Height"
           req.propriedade.tipo: "IFCPOSITIVELENGTHMEASURE"
           req.propriedade.valor: "maior a 0"
+          ghk.natureza: "Requisito de Guarda-corpo"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_GUC_050
@@ -9747,6 +10341,8 @@ Ontologia:
           req.propriedade.nome: "Height"
           req.propriedade.tipo: "IFCPOSITIVELENGTHMEASURE"
           req.propriedade.valor: "maior a 0"
+          ghk.natureza: "Requisito de Guarda-corpo"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_GUC_051
@@ -9769,6 +10365,8 @@ Ontologia:
           req.propriedade.nome: "Height"
           req.propriedade.tipo: "IFCPOSITIVELENGTHMEASURE"
           req.propriedade.valor: "maior a 0"
+          ghk.natureza: "Requisito de Guarda-corpo"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_GUC_052
@@ -9791,6 +10389,8 @@ Ontologia:
           req.propriedade.nome: "Length"
           req.propriedade.tipo: "IFCLENGTHMEASURE"
           req.propriedade.valor: "maior a 0"
+          ghk.natureza: "Requisito de Guarda-corpo"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_GUC_053
@@ -9813,6 +10413,8 @@ Ontologia:
           req.propriedade.nome: "Length"
           req.propriedade.tipo: "IFCLENGTHMEASURE"
           req.propriedade.valor: "maior a 0"
+          ghk.natureza: "Requisito de Guarda-corpo"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_GUC_054
@@ -9835,6 +10437,8 @@ Ontologia:
           req.propriedade.nome: "Length"
           req.propriedade.tipo: "IFCLENGTHMEASURE"
           req.propriedade.valor: "maior a 0"
+          ghk.natureza: "Requisito de Guarda-corpo"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_GUC_055
@@ -9857,6 +10461,8 @@ Ontologia:
           req.propriedade.nome: "Length"
           req.propriedade.tipo: "IFCLENGTHMEASURE"
           req.propriedade.valor: "maior a 0"
+          ghk.natureza: "Requisito de Guarda-corpo"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: BR_Req_de_Janela
@@ -9871,6 +10477,8 @@ Ontologia:
           ids.id: "BIM_BR - BR_Req_de_Janela"
           ids.nome: "Requisitos de Janelas"
           req.instrução: "Conteiner de especificação de Janelas do projeto. Em Fase de revisão."
+          ghk.natureza: "Requisitos de Janelas"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_JAN_001
@@ -9893,6 +10501,8 @@ Ontologia:
           req.propriedade.nome: "CodigoEAP"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-6.15 | EAP | U-06 | U-08 | U-09 | U-10 ]"
+          ghk.natureza: "Requisito de Janela"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_JAN_002
@@ -9915,6 +10525,8 @@ Ontologia:
           req.propriedade.nome: "CodigoEAP"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-6.15 | EAP | U-06 | U-08 | U-09 | U-10 ]"
+          ghk.natureza: "Requisito de Janela"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_JAN_003
@@ -9937,6 +10549,8 @@ Ontologia:
           req.propriedade.nome: "CodigoEAP"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-6.15 | EAP | U-06 | U-08 | U-09 | U-10 ]"
+          ghk.natureza: "Requisito de Janela"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_JAN_004
@@ -9959,6 +10573,8 @@ Ontologia:
           req.propriedade.nome: "StatusExecucao"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-10.14 | CEX | U-10 ]"
+          ghk.natureza: "Requisito de Janela"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_JAN_005
@@ -9981,6 +10597,8 @@ Ontologia:
           req.propriedade.nome: "DataConclusao"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-10.14 | CEX | U-10 ]"
+          ghk.natureza: "Requisito de Janela"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_JAN_006
@@ -10003,6 +10621,8 @@ Ontologia:
           req.propriedade.nome: "CodigoEAP"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-6.15 | EAP | U-06 | U-08 | U-09 | U-10 ]"
+          ghk.natureza: "Requisito de Janela"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_JAN_007
@@ -10025,6 +10645,8 @@ Ontologia:
           req.propriedade.nome: "StatusExecucao"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-10.14 | CEX | U-10 ]"
+          ghk.natureza: "Requisito de Janela"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_JAN_008
@@ -10047,6 +10669,8 @@ Ontologia:
           req.propriedade.nome: "DataConclusao"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-10.14 | CEX | U-10 ]"
+          ghk.natureza: "Requisito de Janela"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_JAN_009
@@ -10066,6 +10690,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_JAN_009"
           ids.nome: "Requisito de Janela"
           req.instrução: "Em Fase: F0 - Código: A-03 - Objeto: Janela Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          ghk.natureza: "Requisito de Janela"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_JAN_010
@@ -10086,6 +10712,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_JAN_010"
           ids.nome: "Requisito de Janela"
           req.instrução: "Em Fase: F0 - Código: A-03 - Objeto: Janela - Requisito: Atributo exigido."
+          ghk.natureza: "Requisito de Janela"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_JAN_011
@@ -10106,6 +10734,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_JAN_011"
           ids.nome: "Requisito de Janela"
           req.instrução: "Em Fase: F0 - Código: A-03 - Objeto: Janela - Requisito: Atributo exigido."
+          ghk.natureza: "Requisito de Janela"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_JAN_012
@@ -10125,6 +10755,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_JAN_012"
           ids.nome: "Requisito de Janela"
           req.instrução: "Em Fase: F2 - Código: A-03 - Objeto: Janela Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          ghk.natureza: "Requisito de Janela"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_JAN_013
@@ -10145,6 +10777,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_JAN_013"
           ids.nome: "Requisito de Janela"
           req.instrução: "Em Fase: F2 - Código: A-03 - Objeto: Janela - Requisito: Atributo exigido."
+          ghk.natureza: "Requisito de Janela"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_JAN_014
@@ -10164,6 +10798,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_JAN_014"
           ids.nome: "Requisito de Janela"
           req.instrução: "Em Fase: F3 - Código: A-03 - Objeto: Janela Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          ghk.natureza: "Requisito de Janela"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_JAN_015
@@ -10184,6 +10820,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_JAN_015"
           ids.nome: "Requisito de Janela"
           req.instrução: "Em Fase: F3 - Código: A-03 - Objeto: Janela - Requisito: Atributo exigido."
+          ghk.natureza: "Requisito de Janela"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_JAN_016
@@ -10204,6 +10842,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_JAN_016"
           ids.nome: "Requisito de Janela"
           req.instrução: "Em Fase: F3 - Código: A-03 - Objeto: Janela - Requisito: Atributo exigido."
+          ghk.natureza: "Requisito de Janela"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_JAN_017
@@ -10223,6 +10863,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_JAN_017"
           ids.nome: "Requisito de Janela"
           req.instrução: "Em Fase: F4 - Código: A-03 - Objeto: Janela Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          ghk.natureza: "Requisito de Janela"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_JAN_018
@@ -10243,6 +10885,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_JAN_018"
           ids.nome: "Requisito de Janela"
           req.instrução: "Em Fase: F4 - Código: A-03 - Objeto: Janela - Requisito: Atributo exigido."
+          ghk.natureza: "Requisito de Janela"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_JAN_019
@@ -10263,6 +10907,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_JAN_019"
           ids.nome: "Requisito de Janela"
           req.instrução: "Em Fase: F4 - Código: A-03 - Objeto: Janela - Requisito: Atributo exigido."
+          ghk.natureza: "Requisito de Janela"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_JAN_020
@@ -10282,6 +10928,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_JAN_020"
           ids.nome: "Requisito de Janela"
           req.instrução: "Em Fase: F5 - Código: A-03 - Objeto: Janela Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          ghk.natureza: "Requisito de Janela"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_JAN_021
@@ -10302,6 +10950,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_JAN_021"
           ids.nome: "Requisito de Janela"
           req.instrução: "Em Fase: F5 - Código: A-03 - Objeto: Janela - Requisito: Atributo exigido."
+          ghk.natureza: "Requisito de Janela"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_JAN_022
@@ -10322,6 +10972,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_JAN_022"
           ids.nome: "Requisito de Janela"
           req.instrução: "Em Fase: F5 - Código: A-03 - Objeto: Janela - Requisito: Atributo exigido."
+          ghk.natureza: "Requisito de Janela"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_JAN_023
@@ -10341,6 +10993,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_JAN_023"
           ids.nome: "Requisito de Janela"
           req.instrução: "Em Fase: F6 - Código: A-03 - Objeto: Janela Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          ghk.natureza: "Requisito de Janela"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_JAN_024
@@ -10361,6 +11015,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_JAN_024"
           ids.nome: "Requisito de Janela"
           req.instrução: "Em Fase: F6 - Código: A-03 - Objeto: Janela - Requisito: Atributo exigido."
+          ghk.natureza: "Requisito de Janela"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_JAN_025
@@ -10381,6 +11037,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_JAN_025"
           ids.nome: "Requisito de Janela"
           req.instrução: "Em Fase: F6 - Código: A-03 - Objeto: Janela - Requisito: Atributo exigido."
+          ghk.natureza: "Requisito de Janela"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_JAN_026
@@ -10400,6 +11058,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_JAN_026"
           ids.nome: "Requisito de Janela"
           req.instrução: "Em Fase: F7 - Código: A-03 - Objeto: Janela Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          ghk.natureza: "Requisito de Janela"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_JAN_027
@@ -10420,6 +11080,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_JAN_027"
           ids.nome: "Requisito de Janela"
           req.instrução: "Em Fase: F7 - Código: A-03 - Objeto: Janela - Requisito: Atributo exigido."
+          ghk.natureza: "Requisito de Janela"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_JAN_028
@@ -10440,6 +11102,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_JAN_028"
           ids.nome: "Requisito de Janela"
           req.instrução: "Em Fase: F7 - Código: A-03 - Objeto: Janela - Requisito: Atributo exigido."
+          ghk.natureza: "Requisito de Janela"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_JAN_029
@@ -10460,6 +11124,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_JAN_029"
           ids.nome: "Requisito de Janela"
           req.instrução: "Em Fase: F0 - Código: A-03 - Objeto: Janela - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          ghk.natureza: "Requisito de Janela"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_JAN_030
@@ -10480,6 +11146,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_JAN_030"
           ids.nome: "Requisito de Janela"
           req.instrução: "Em Fase: F3 - Código: A-03 - Objeto: Janela - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          ghk.natureza: "Requisito de Janela"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_JAN_031
@@ -10500,6 +11168,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_JAN_031"
           ids.nome: "Requisito de Janela"
           req.instrução: "Em Fase: F4 - Código: A-03 - Objeto: Janela - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          ghk.natureza: "Requisito de Janela"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_JAN_032
@@ -10520,6 +11190,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_JAN_032"
           ids.nome: "Requisito de Janela"
           req.instrução: "Em Fase: F5 - Código: A-03 - Objeto: Janela - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          ghk.natureza: "Requisito de Janela"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_JAN_033
@@ -10540,6 +11212,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_JAN_033"
           ids.nome: "Requisito de Janela"
           req.instrução: "Em Fase: F6 - Código: A-03 - Objeto: Janela - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          ghk.natureza: "Requisito de Janela"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_JAN_034
@@ -10560,6 +11234,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_JAN_034"
           ids.nome: "Requisito de Janela"
           req.instrução: "Em Fase: F7 - Código: A-03 - Objeto: Janela - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          ghk.natureza: "Requisito de Janela"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_JAN_035
@@ -10580,6 +11256,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_JAN_035"
           ids.nome: "Requisito de Janela"
           req.instrução: "Em Fase: F0 - Código: A-03 - Objeto: Janela - Requisito: Parte de Andar."
+          ghk.natureza: "Requisito de Janela"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_JAN_036
@@ -10600,6 +11278,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_JAN_036"
           ids.nome: "Requisito de Janela"
           req.instrução: "Em Fase: F2 - Código: A-03 - Objeto: Janela - Requisito: Parte de Andar."
+          ghk.natureza: "Requisito de Janela"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_JAN_037
@@ -10620,6 +11300,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_JAN_037"
           ids.nome: "Requisito de Janela"
           req.instrução: "Em Fase: F3 - Código: A-03 - Objeto: Janela - Requisito: Parte de Andar."
+          ghk.natureza: "Requisito de Janela"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_JAN_038
@@ -10640,6 +11322,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_JAN_038"
           ids.nome: "Requisito de Janela"
           req.instrução: "Em Fase: F4 - Código: A-03 - Objeto: Janela - Requisito: Parte de Andar."
+          ghk.natureza: "Requisito de Janela"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_JAN_039
@@ -10660,6 +11344,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_JAN_039"
           ids.nome: "Requisito de Janela"
           req.instrução: "Em Fase: F5 - Código: A-03 - Objeto: Janela - Requisito: Parte de Andar."
+          ghk.natureza: "Requisito de Janela"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_JAN_040
@@ -10680,6 +11366,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_JAN_040"
           ids.nome: "Requisito de Janela"
           req.instrução: "Em Fase: F6 - Código: A-03 - Objeto: Janela - Requisito: Parte de Andar."
+          ghk.natureza: "Requisito de Janela"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_JAN_041
@@ -10700,6 +11388,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_JAN_041"
           ids.nome: "Requisito de Janela"
           req.instrução: "Em Fase: F7 - Código: A-03 - Objeto: Janela - Requisito: Parte de Andar."
+          ghk.natureza: "Requisito de Janela"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_JAN_042
@@ -10719,6 +11409,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_JAN_042"
           ids.nome: "Requisito de Janela"
           req.instrução: "Em Fase: F0 - Código: A-03 - Objeto: Janela - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          ghk.natureza: "Requisito de Janela"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_JAN_043
@@ -10738,6 +11430,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_JAN_043"
           ids.nome: "Requisito de Janela"
           req.instrução: "Em Fase: F2 - Código: A-03 - Objeto: Janela - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          ghk.natureza: "Requisito de Janela"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_JAN_044
@@ -10757,6 +11451,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_JAN_044"
           ids.nome: "Requisito de Janela"
           req.instrução: "Em Fase: F3 - Código: A-03 - Objeto: Janela - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          ghk.natureza: "Requisito de Janela"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_JAN_045
@@ -10776,6 +11472,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_JAN_045"
           ids.nome: "Requisito de Janela"
           req.instrução: "Em Fase: F4 - Código: A-03 - Objeto: Janela - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          ghk.natureza: "Requisito de Janela"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_JAN_046
@@ -10795,6 +11493,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_JAN_046"
           ids.nome: "Requisito de Janela"
           req.instrução: "Em Fase: F5 - Código: A-03 - Objeto: Janela - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          ghk.natureza: "Requisito de Janela"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_JAN_047
@@ -10814,6 +11514,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_JAN_047"
           ids.nome: "Requisito de Janela"
           req.instrução: "Em Fase: F6 - Código: A-03 - Objeto: Janela - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          ghk.natureza: "Requisito de Janela"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_JAN_048
@@ -10833,6 +11535,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_JAN_048"
           ids.nome: "Requisito de Janela"
           req.instrução: "Em Fase: F7 - Código: A-03 - Objeto: Janela - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          ghk.natureza: "Requisito de Janela"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_JAN_049
@@ -10855,6 +11559,8 @@ Ontologia:
           req.propriedade.nome: "IsExternal"
           req.propriedade.tipo: "IFCBOOLEAN"
           req.propriedade.valor: "TRUE"
+          ghk.natureza: "Requisito de Janela"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_JAN_050
@@ -10877,6 +11583,8 @@ Ontologia:
           req.propriedade.nome: "IsExternal"
           req.propriedade.tipo: "IFCBOOLEAN"
           req.propriedade.valor: "TRUE"
+          ghk.natureza: "Requisito de Janela"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_JAN_051
@@ -10899,6 +11607,8 @@ Ontologia:
           req.propriedade.nome: "IsExternal"
           req.propriedade.tipo: "IFCBOOLEAN"
           req.propriedade.valor: "TRUE"
+          ghk.natureza: "Requisito de Janela"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_JAN_052
@@ -10921,6 +11631,8 @@ Ontologia:
           req.propriedade.nome: "IsExternal"
           req.propriedade.tipo: "IFCBOOLEAN"
           req.propriedade.valor: "TRUE"
+          ghk.natureza: "Requisito de Janela"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_JAN_053
@@ -10943,6 +11655,8 @@ Ontologia:
           req.propriedade.nome: "Width"
           req.propriedade.tipo: "IFCLENGTHMEASURE"
           req.propriedade.valor: "maior a 0"
+          ghk.natureza: "Requisito de Janela"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_JAN_054
@@ -10965,6 +11679,8 @@ Ontologia:
           req.propriedade.nome: "Height"
           req.propriedade.tipo: "IFCLENGTHMEASURE"
           req.propriedade.valor: "maior a 0"
+          ghk.natureza: "Requisito de Janela"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_JAN_055
@@ -10987,6 +11703,8 @@ Ontologia:
           req.propriedade.nome: "Area"
           req.propriedade.tipo: "IFCAREAMEASURE"
           req.propriedade.valor: "maior a 0"
+          ghk.natureza: "Requisito de Janela"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_JAN_056
@@ -11009,6 +11727,8 @@ Ontologia:
           req.propriedade.nome: "Width"
           req.propriedade.tipo: "IFCLENGTHMEASURE"
           req.propriedade.valor: "maior a 0"
+          ghk.natureza: "Requisito de Janela"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_JAN_057
@@ -11031,6 +11751,8 @@ Ontologia:
           req.propriedade.nome: "Height"
           req.propriedade.tipo: "IFCLENGTHMEASURE"
           req.propriedade.valor: "maior a 0"
+          ghk.natureza: "Requisito de Janela"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_JAN_058
@@ -11053,6 +11775,8 @@ Ontologia:
           req.propriedade.nome: "Area"
           req.propriedade.tipo: "IFCAREAMEASURE"
           req.propriedade.valor: "maior a 0"
+          ghk.natureza: "Requisito de Janela"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_JAN_059
@@ -11075,6 +11799,8 @@ Ontologia:
           req.propriedade.nome: "Width"
           req.propriedade.tipo: "IFCLENGTHMEASURE"
           req.propriedade.valor: "maior a 0"
+          ghk.natureza: "Requisito de Janela"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_JAN_060
@@ -11097,6 +11823,8 @@ Ontologia:
           req.propriedade.nome: "Height"
           req.propriedade.tipo: "IFCLENGTHMEASURE"
           req.propriedade.valor: "maior a 0"
+          ghk.natureza: "Requisito de Janela"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_JAN_061
@@ -11119,6 +11847,8 @@ Ontologia:
           req.propriedade.nome: "Area"
           req.propriedade.tipo: "IFCAREAMEASURE"
           req.propriedade.valor: "maior a 0"
+          ghk.natureza: "Requisito de Janela"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_JAN_062
@@ -11141,6 +11871,8 @@ Ontologia:
           req.propriedade.nome: "Width"
           req.propriedade.tipo: "IFCLENGTHMEASURE"
           req.propriedade.valor: "maior a 0"
+          ghk.natureza: "Requisito de Janela"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_JAN_063
@@ -11163,6 +11895,8 @@ Ontologia:
           req.propriedade.nome: "Height"
           req.propriedade.tipo: "IFCLENGTHMEASURE"
           req.propriedade.valor: "maior a 0"
+          ghk.natureza: "Requisito de Janela"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_JAN_064
@@ -11185,6 +11919,8 @@ Ontologia:
           req.propriedade.nome: "Area"
           req.propriedade.tipo: "IFCAREAMEASURE"
           req.propriedade.valor: "maior a 0"
+          ghk.natureza: "Requisito de Janela"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_JAN_065
@@ -11203,6 +11939,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_JAN_065"
           ids.nome: "Requisito de Janela"
           req.instrução: "Em Fase: F3 - Código: A-03 - Objeto: Janela Verificação_T - Requisito: Name do tipo conferido no quadro de esquadrias/equipamentos; IDS 1.0 não expressa exigência de tipo com nome livre de forma útil."
+          ghk.natureza: "Requisito de Janela"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_JAN_066
@@ -11221,6 +11959,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_JAN_066"
           ids.nome: "Requisito de Janela"
           req.instrução: "Em Fase: F4 - Código: A-03 - Objeto: Janela Verificação_T - Requisito: Name do tipo conferido no quadro de esquadrias/equipamentos; IDS 1.0 não expressa exigência de tipo com nome livre de forma útil."
+          ghk.natureza: "Requisito de Janela"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_JAN_067
@@ -11239,6 +11979,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_JAN_067"
           ids.nome: "Requisito de Janela"
           req.instrução: "Em Fase: F5 - Código: A-03 - Objeto: Janela Verificação_T - Requisito: Name do tipo conferido no quadro de esquadrias/equipamentos; IDS 1.0 não expressa exigência de tipo com nome livre de forma útil."
+          ghk.natureza: "Requisito de Janela"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_JAN_068
@@ -11257,6 +11999,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_JAN_068"
           ids.nome: "Requisito de Janela"
           req.instrução: "Em Fase: F6 - Código: A-03 - Objeto: Janela Verificação_T - Requisito: Name do tipo conferido no quadro de esquadrias/equipamentos; IDS 1.0 não expressa exigência de tipo com nome livre de forma útil."
+          ghk.natureza: "Requisito de Janela"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_JAN_069
@@ -11275,6 +12019,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_JAN_069"
           ids.nome: "Requisito de Janela"
           req.instrução: "Em Fase: F7 - Código: A-03 - Objeto: Janela Verificação_T - Requisito: Name do tipo conferido no quadro de esquadrias/equipamentos; IDS 1.0 não expressa exigência de tipo com nome livre de forma útil."
+          ghk.natureza: "Requisito de Janela"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: BR_Req_de_Porta
@@ -11289,6 +12035,8 @@ Ontologia:
           ids.id: "BIM_BR - BR_Req_de_Porta"
           ids.nome: "Requisitos de Portas"
           req.instrução: "Conteiner de especificação de Portas do projeto. Em Fase de revisão."
+          ghk.natureza: "Requisitos de Portas"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_POR_001
@@ -11311,6 +12059,8 @@ Ontologia:
           req.propriedade.nome: "CodigoEAP"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-6.15 | EAP | U-06 | U-08 | U-09 | U-10 ]"
+          ghk.natureza: "Requisito de Porta"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_POR_002
@@ -11333,6 +12083,8 @@ Ontologia:
           req.propriedade.nome: "CodigoEAP"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-6.15 | EAP | U-06 | U-08 | U-09 | U-10 ]"
+          ghk.natureza: "Requisito de Porta"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_POR_003
@@ -11355,6 +12107,8 @@ Ontologia:
           req.propriedade.nome: "CodigoEAP"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-6.15 | EAP | U-06 | U-08 | U-09 | U-10 ]"
+          ghk.natureza: "Requisito de Porta"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_POR_004
@@ -11377,6 +12131,8 @@ Ontologia:
           req.propriedade.nome: "StatusExecucao"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-10.14 | CEX | U-10 ]"
+          ghk.natureza: "Requisito de Porta"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_POR_005
@@ -11399,6 +12155,8 @@ Ontologia:
           req.propriedade.nome: "DataConclusao"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-10.14 | CEX | U-10 ]"
+          ghk.natureza: "Requisito de Porta"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_POR_006
@@ -11421,6 +12179,8 @@ Ontologia:
           req.propriedade.nome: "CodigoEAP"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-6.15 | EAP | U-06 | U-08 | U-09 | U-10 ]"
+          ghk.natureza: "Requisito de Porta"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_POR_007
@@ -11443,6 +12203,8 @@ Ontologia:
           req.propriedade.nome: "StatusExecucao"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-10.14 | CEX | U-10 ]"
+          ghk.natureza: "Requisito de Porta"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_POR_008
@@ -11465,6 +12227,8 @@ Ontologia:
           req.propriedade.nome: "DataConclusao"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-10.14 | CEX | U-10 ]"
+          ghk.natureza: "Requisito de Porta"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_POR_009
@@ -11484,6 +12248,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_POR_009"
           ids.nome: "Requisito de Porta"
           req.instrução: "Em Fase: F0 - Código: A-02 - Objeto: Porta Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          ghk.natureza: "Requisito de Porta"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_POR_010
@@ -11504,6 +12270,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_POR_010"
           ids.nome: "Requisito de Porta"
           req.instrução: "Em Fase: F0 - Código: A-02 - Objeto: Porta - Requisito: Atributo exigido."
+          ghk.natureza: "Requisito de Porta"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_POR_011
@@ -11524,6 +12292,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_POR_011"
           ids.nome: "Requisito de Porta"
           req.instrução: "Em Fase: F0 - Código: A-02 - Objeto: Porta - Requisito: Atributo exigido."
+          ghk.natureza: "Requisito de Porta"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_POR_012
@@ -11543,6 +12313,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_POR_012"
           ids.nome: "Requisito de Porta"
           req.instrução: "Em Fase: F2 - Código: A-02 - Objeto: Porta Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          ghk.natureza: "Requisito de Porta"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_POR_013
@@ -11563,6 +12335,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_POR_013"
           ids.nome: "Requisito de Porta"
           req.instrução: "Em Fase: F2 - Código: A-02 - Objeto: Porta - Requisito: Atributo exigido."
+          ghk.natureza: "Requisito de Porta"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_POR_014
@@ -11582,6 +12356,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_POR_014"
           ids.nome: "Requisito de Porta"
           req.instrução: "Em Fase: F3 - Código: A-02 - Objeto: Porta Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          ghk.natureza: "Requisito de Porta"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_POR_015
@@ -11602,6 +12378,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_POR_015"
           ids.nome: "Requisito de Porta"
           req.instrução: "Em Fase: F3 - Código: A-02 - Objeto: Porta - Requisito: Atributo exigido."
+          ghk.natureza: "Requisito de Porta"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_POR_016
@@ -11622,6 +12400,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_POR_016"
           ids.nome: "Requisito de Porta"
           req.instrução: "Em Fase: F3 - Código: A-02 - Objeto: Porta - Requisito: Atributo exigido."
+          ghk.natureza: "Requisito de Porta"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_POR_017
@@ -11641,6 +12421,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_POR_017"
           ids.nome: "Requisito de Porta"
           req.instrução: "Em Fase: F4 - Código: A-02 - Objeto: Porta Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          ghk.natureza: "Requisito de Porta"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_POR_018
@@ -11661,6 +12443,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_POR_018"
           ids.nome: "Requisito de Porta"
           req.instrução: "Em Fase: F4 - Código: A-02 - Objeto: Porta - Requisito: Atributo exigido."
+          ghk.natureza: "Requisito de Porta"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_POR_019
@@ -11681,6 +12465,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_POR_019"
           ids.nome: "Requisito de Porta"
           req.instrução: "Em Fase: F4 - Código: A-02 - Objeto: Porta - Requisito: Atributo exigido."
+          ghk.natureza: "Requisito de Porta"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_POR_020
@@ -11700,6 +12486,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_POR_020"
           ids.nome: "Requisito de Porta"
           req.instrução: "Em Fase: F5 - Código: A-02 - Objeto: Porta Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          ghk.natureza: "Requisito de Porta"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_POR_021
@@ -11720,6 +12508,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_POR_021"
           ids.nome: "Requisito de Porta"
           req.instrução: "Em Fase: F5 - Código: A-02 - Objeto: Porta - Requisito: Atributo exigido."
+          ghk.natureza: "Requisito de Porta"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_POR_022
@@ -11740,6 +12530,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_POR_022"
           ids.nome: "Requisito de Porta"
           req.instrução: "Em Fase: F5 - Código: A-02 - Objeto: Porta - Requisito: Atributo exigido."
+          ghk.natureza: "Requisito de Porta"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_POR_023
@@ -11759,6 +12551,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_POR_023"
           ids.nome: "Requisito de Porta"
           req.instrução: "Em Fase: F6 - Código: A-02 - Objeto: Porta Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          ghk.natureza: "Requisito de Porta"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_POR_024
@@ -11779,6 +12573,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_POR_024"
           ids.nome: "Requisito de Porta"
           req.instrução: "Em Fase: F6 - Código: A-02 - Objeto: Porta - Requisito: Atributo exigido."
+          ghk.natureza: "Requisito de Porta"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_POR_025
@@ -11799,6 +12595,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_POR_025"
           ids.nome: "Requisito de Porta"
           req.instrução: "Em Fase: F6 - Código: A-02 - Objeto: Porta - Requisito: Atributo exigido."
+          ghk.natureza: "Requisito de Porta"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_POR_026
@@ -11818,6 +12616,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_POR_026"
           ids.nome: "Requisito de Porta"
           req.instrução: "Em Fase: F7 - Código: A-02 - Objeto: Porta Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          ghk.natureza: "Requisito de Porta"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_POR_027
@@ -11838,6 +12638,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_POR_027"
           ids.nome: "Requisito de Porta"
           req.instrução: "Em Fase: F7 - Código: A-02 - Objeto: Porta - Requisito: Atributo exigido."
+          ghk.natureza: "Requisito de Porta"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_POR_028
@@ -11858,6 +12660,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_POR_028"
           ids.nome: "Requisito de Porta"
           req.instrução: "Em Fase: F7 - Código: A-02 - Objeto: Porta - Requisito: Atributo exigido."
+          ghk.natureza: "Requisito de Porta"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_POR_029
@@ -11878,6 +12682,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_POR_029"
           ids.nome: "Requisito de Porta"
           req.instrução: "Em Fase: F0 - Código: A-02 - Objeto: Porta - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          ghk.natureza: "Requisito de Porta"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_POR_030
@@ -11898,6 +12704,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_POR_030"
           ids.nome: "Requisito de Porta"
           req.instrução: "Em Fase: F3 - Código: A-02 - Objeto: Porta - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          ghk.natureza: "Requisito de Porta"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_POR_031
@@ -11918,6 +12726,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_POR_031"
           ids.nome: "Requisito de Porta"
           req.instrução: "Em Fase: F4 - Código: A-02 - Objeto: Porta - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          ghk.natureza: "Requisito de Porta"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_POR_032
@@ -11938,6 +12748,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_POR_032"
           ids.nome: "Requisito de Porta"
           req.instrução: "Em Fase: F5 - Código: A-02 - Objeto: Porta - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          ghk.natureza: "Requisito de Porta"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_POR_033
@@ -11958,6 +12770,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_POR_033"
           ids.nome: "Requisito de Porta"
           req.instrução: "Em Fase: F6 - Código: A-02 - Objeto: Porta - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          ghk.natureza: "Requisito de Porta"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_POR_034
@@ -11978,6 +12792,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_POR_034"
           ids.nome: "Requisito de Porta"
           req.instrução: "Em Fase: F7 - Código: A-02 - Objeto: Porta - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          ghk.natureza: "Requisito de Porta"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_POR_035
@@ -11998,6 +12814,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_POR_035"
           ids.nome: "Requisito de Porta"
           req.instrução: "Em Fase: F0 - Código: A-02 - Objeto: Porta - Requisito: Parte de Andar."
+          ghk.natureza: "Requisito de Porta"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_POR_036
@@ -12018,6 +12836,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_POR_036"
           ids.nome: "Requisito de Porta"
           req.instrução: "Em Fase: F2 - Código: A-02 - Objeto: Porta - Requisito: Parte de Andar."
+          ghk.natureza: "Requisito de Porta"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_POR_037
@@ -12038,6 +12858,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_POR_037"
           ids.nome: "Requisito de Porta"
           req.instrução: "Em Fase: F3 - Código: A-02 - Objeto: Porta - Requisito: Parte de Andar."
+          ghk.natureza: "Requisito de Porta"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_POR_038
@@ -12058,6 +12880,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_POR_038"
           ids.nome: "Requisito de Porta"
           req.instrução: "Em Fase: F4 - Código: A-02 - Objeto: Porta - Requisito: Parte de Andar."
+          ghk.natureza: "Requisito de Porta"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_POR_039
@@ -12078,6 +12902,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_POR_039"
           ids.nome: "Requisito de Porta"
           req.instrução: "Em Fase: F5 - Código: A-02 - Objeto: Porta - Requisito: Parte de Andar."
+          ghk.natureza: "Requisito de Porta"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_POR_040
@@ -12098,6 +12924,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_POR_040"
           ids.nome: "Requisito de Porta"
           req.instrução: "Em Fase: F6 - Código: A-02 - Objeto: Porta - Requisito: Parte de Andar."
+          ghk.natureza: "Requisito de Porta"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_POR_041
@@ -12118,6 +12946,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_POR_041"
           ids.nome: "Requisito de Porta"
           req.instrução: "Em Fase: F7 - Código: A-02 - Objeto: Porta - Requisito: Parte de Andar."
+          ghk.natureza: "Requisito de Porta"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_POR_042
@@ -12137,6 +12967,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_POR_042"
           ids.nome: "Requisito de Porta"
           req.instrução: "Em Fase: F0 - Código: A-02 - Objeto: Porta - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          ghk.natureza: "Requisito de Porta"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_POR_043
@@ -12156,6 +12988,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_POR_043"
           ids.nome: "Requisito de Porta"
           req.instrução: "Em Fase: F2 - Código: A-02 - Objeto: Porta - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          ghk.natureza: "Requisito de Porta"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_POR_044
@@ -12175,6 +13009,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_POR_044"
           ids.nome: "Requisito de Porta"
           req.instrução: "Em Fase: F3 - Código: A-02 - Objeto: Porta - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          ghk.natureza: "Requisito de Porta"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_POR_045
@@ -12194,6 +13030,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_POR_045"
           ids.nome: "Requisito de Porta"
           req.instrução: "Em Fase: F4 - Código: A-02 - Objeto: Porta - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          ghk.natureza: "Requisito de Porta"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_POR_046
@@ -12213,6 +13051,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_POR_046"
           ids.nome: "Requisito de Porta"
           req.instrução: "Em Fase: F5 - Código: A-02 - Objeto: Porta - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          ghk.natureza: "Requisito de Porta"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_POR_047
@@ -12232,6 +13072,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_POR_047"
           ids.nome: "Requisito de Porta"
           req.instrução: "Em Fase: F6 - Código: A-02 - Objeto: Porta - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          ghk.natureza: "Requisito de Porta"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_POR_048
@@ -12251,6 +13093,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_POR_048"
           ids.nome: "Requisito de Porta"
           req.instrução: "Em Fase: F7 - Código: A-02 - Objeto: Porta - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          ghk.natureza: "Requisito de Porta"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_POR_049
@@ -12273,6 +13117,8 @@ Ontologia:
           req.propriedade.nome: "IsExternal"
           req.propriedade.tipo: "IFCBOOLEAN"
           req.propriedade.valor: "TRUE"
+          ghk.natureza: "Requisito de Porta"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_POR_050
@@ -12295,6 +13141,8 @@ Ontologia:
           req.propriedade.nome: "HandicapAccessible"
           req.propriedade.tipo: "IFCBOOLEAN"
           req.propriedade.valor: "TRUE"
+          ghk.natureza: "Requisito de Porta"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_POR_051
@@ -12317,6 +13165,8 @@ Ontologia:
           req.propriedade.nome: "FireExit"
           req.propriedade.tipo: "IFCBOOLEAN"
           req.propriedade.valor: "FALSE"
+          ghk.natureza: "Requisito de Porta"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_POR_052
@@ -12339,6 +13189,8 @@ Ontologia:
           req.propriedade.nome: "IsExternal"
           req.propriedade.tipo: "IFCBOOLEAN"
           req.propriedade.valor: "FALSE"
+          ghk.natureza: "Requisito de Porta"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_POR_053
@@ -12361,6 +13213,8 @@ Ontologia:
           req.propriedade.nome: "HandicapAccessible"
           req.propriedade.tipo: "IFCBOOLEAN"
           req.propriedade.valor: "TRUE"
+          ghk.natureza: "Requisito de Porta"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_POR_054
@@ -12383,6 +13237,8 @@ Ontologia:
           req.propriedade.nome: "FireExit"
           req.propriedade.tipo: "IFCBOOLEAN"
           req.propriedade.valor: "FALSE"
+          ghk.natureza: "Requisito de Porta"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_POR_055
@@ -12405,6 +13261,8 @@ Ontologia:
           req.propriedade.nome: "IsExternal"
           req.propriedade.tipo: "IFCBOOLEAN"
           req.propriedade.valor: "FALSE"
+          ghk.natureza: "Requisito de Porta"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_POR_056
@@ -12427,6 +13285,8 @@ Ontologia:
           req.propriedade.nome: "HandicapAccessible"
           req.propriedade.tipo: "IFCBOOLEAN"
           req.propriedade.valor: "TRUE"
+          ghk.natureza: "Requisito de Porta"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_POR_057
@@ -12449,6 +13309,8 @@ Ontologia:
           req.propriedade.nome: "FireExit"
           req.propriedade.tipo: "IFCBOOLEAN"
           req.propriedade.valor: "FALSE"
+          ghk.natureza: "Requisito de Porta"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_POR_058
@@ -12471,6 +13333,8 @@ Ontologia:
           req.propriedade.nome: "IsExternal"
           req.propriedade.tipo: "IFCBOOLEAN"
           req.propriedade.valor: "FALSE"
+          ghk.natureza: "Requisito de Porta"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_POR_059
@@ -12493,6 +13357,8 @@ Ontologia:
           req.propriedade.nome: "HandicapAccessible"
           req.propriedade.tipo: "IFCBOOLEAN"
           req.propriedade.valor: "TRUE"
+          ghk.natureza: "Requisito de Porta"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_POR_060
@@ -12515,6 +13381,8 @@ Ontologia:
           req.propriedade.nome: "FireExit"
           req.propriedade.tipo: "IFCBOOLEAN"
           req.propriedade.valor: "FALSE"
+          ghk.natureza: "Requisito de Porta"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_POR_061
@@ -12537,6 +13405,8 @@ Ontologia:
           req.propriedade.nome: "Width"
           req.propriedade.tipo: "IFCLENGTHMEASURE"
           req.propriedade.valor: "maior a 0"
+          ghk.natureza: "Requisito de Porta"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_POR_062
@@ -12559,6 +13429,8 @@ Ontologia:
           req.propriedade.nome: "Height"
           req.propriedade.tipo: "IFCLENGTHMEASURE"
           req.propriedade.valor: "maior a 0"
+          ghk.natureza: "Requisito de Porta"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_POR_063
@@ -12581,6 +13453,8 @@ Ontologia:
           req.propriedade.nome: "Width"
           req.propriedade.tipo: "IFCLENGTHMEASURE"
           req.propriedade.valor: "maior a 0"
+          ghk.natureza: "Requisito de Porta"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_POR_064
@@ -12603,6 +13477,8 @@ Ontologia:
           req.propriedade.nome: "Height"
           req.propriedade.tipo: "IFCLENGTHMEASURE"
           req.propriedade.valor: "maior a 0"
+          ghk.natureza: "Requisito de Porta"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_POR_065
@@ -12625,6 +13501,8 @@ Ontologia:
           req.propriedade.nome: "Width"
           req.propriedade.tipo: "IFCLENGTHMEASURE"
           req.propriedade.valor: "maior a 0"
+          ghk.natureza: "Requisito de Porta"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_POR_066
@@ -12647,6 +13525,8 @@ Ontologia:
           req.propriedade.nome: "Height"
           req.propriedade.tipo: "IFCLENGTHMEASURE"
           req.propriedade.valor: "maior a 0"
+          ghk.natureza: "Requisito de Porta"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_POR_067
@@ -12669,6 +13549,8 @@ Ontologia:
           req.propriedade.nome: "Width"
           req.propriedade.tipo: "IFCLENGTHMEASURE"
           req.propriedade.valor: "maior a 0"
+          ghk.natureza: "Requisito de Porta"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_POR_068
@@ -12691,6 +13573,8 @@ Ontologia:
           req.propriedade.nome: "Height"
           req.propriedade.tipo: "IFCLENGTHMEASURE"
           req.propriedade.valor: "maior a 0"
+          ghk.natureza: "Requisito de Porta"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_POR_069
@@ -12709,6 +13593,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_POR_069"
           ids.nome: "Requisito de Porta"
           req.instrução: "Em Fase: F3 - Código: A-02 - Objeto: Porta Verificação_T - Requisito: Name do tipo conferido no quadro de esquadrias/equipamentos; IDS 1.0 não expressa exigência de tipo com nome livre de forma útil."
+          ghk.natureza: "Requisito de Porta"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_POR_070
@@ -12727,6 +13613,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_POR_070"
           ids.nome: "Requisito de Porta"
           req.instrução: "Em Fase: F4 - Código: A-02 - Objeto: Porta Verificação_T - Requisito: Name do tipo conferido no quadro de esquadrias/equipamentos; IDS 1.0 não expressa exigência de tipo com nome livre de forma útil."
+          ghk.natureza: "Requisito de Porta"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_POR_071
@@ -12745,6 +13633,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_POR_071"
           ids.nome: "Requisito de Porta"
           req.instrução: "Em Fase: F5 - Código: A-02 - Objeto: Porta Verificação_T - Requisito: Name do tipo conferido no quadro de esquadrias/equipamentos; IDS 1.0 não expressa exigência de tipo com nome livre de forma útil."
+          ghk.natureza: "Requisito de Porta"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_POR_072
@@ -12763,6 +13653,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_POR_072"
           ids.nome: "Requisito de Porta"
           req.instrução: "Em Fase: F6 - Código: A-02 - Objeto: Porta Verificação_T - Requisito: Name do tipo conferido no quadro de esquadrias/equipamentos; IDS 1.0 não expressa exigência de tipo com nome livre de forma útil."
+          ghk.natureza: "Requisito de Porta"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_POR_073
@@ -12781,6 +13673,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_POR_073"
           ids.nome: "Requisito de Porta"
           req.instrução: "Em Fase: F7 - Código: A-02 - Objeto: Porta Verificação_T - Requisito: Name do tipo conferido no quadro de esquadrias/equipamentos; IDS 1.0 não expressa exigência de tipo com nome livre de forma útil."
+          ghk.natureza: "Requisito de Porta"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: BR_Req_de_Rampa
@@ -12795,6 +13689,8 @@ Ontologia:
           ids.id: "BIM_BR - BR_Req_de_Rampa"
           ids.nome: "Requisitos de Rampas"
           req.instrução: "Conteiner de especificação de Rampas do projeto. Em Fase de revisão."
+          ghk.natureza: "Requisitos de Rampas"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_RAM_001
@@ -12816,6 +13712,8 @@ Ontologia:
           req.propriedade.nome: "CodigoEAP"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-6.15 | EAP | U-06 | U-08 | U-09 | U-10 ]"
+          ghk.natureza: "Requisito de Rampa"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_RAM_002
@@ -12837,6 +13735,8 @@ Ontologia:
           req.propriedade.nome: "CodigoEAP"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-6.15 | EAP | U-06 | U-08 | U-09 | U-10 ]"
+          ghk.natureza: "Requisito de Rampa"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_RAM_003
@@ -12858,6 +13758,8 @@ Ontologia:
           req.propriedade.nome: "CodigoEAP"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-6.15 | EAP | U-06 | U-08 | U-09 | U-10 ]"
+          ghk.natureza: "Requisito de Rampa"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_RAM_004
@@ -12879,6 +13781,8 @@ Ontologia:
           req.propriedade.nome: "StatusExecucao"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-10.14 | CEX | U-10 ]"
+          ghk.natureza: "Requisito de Rampa"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_RAM_005
@@ -12900,6 +13804,8 @@ Ontologia:
           req.propriedade.nome: "DataConclusao"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-10.14 | CEX | U-10 ]"
+          ghk.natureza: "Requisito de Rampa"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_RAM_006
@@ -12921,6 +13827,8 @@ Ontologia:
           req.propriedade.nome: "CodigoEAP"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-6.15 | EAP | U-06 | U-08 | U-09 | U-10 ]"
+          ghk.natureza: "Requisito de Rampa"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_RAM_007
@@ -12942,6 +13850,8 @@ Ontologia:
           req.propriedade.nome: "StatusExecucao"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-10.14 | CEX | U-10 ]"
+          ghk.natureza: "Requisito de Rampa"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_RAM_008
@@ -12963,6 +13873,8 @@ Ontologia:
           req.propriedade.nome: "DataConclusao"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-10.14 | CEX | U-10 ]"
+          ghk.natureza: "Requisito de Rampa"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_RAM_009
@@ -12981,6 +13893,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_RAM_009"
           ids.nome: "Requisito de Rampa"
           req.instrução: "Em Fase: F0 - Código: A-09 - Objeto: Rampa Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          ghk.natureza: "Requisito de Rampa"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_RAM_010
@@ -13000,6 +13914,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_RAM_010"
           ids.nome: "Requisito de Rampa"
           req.instrução: "Em Fase: F0 - Código: A-09 - Objeto: Rampa - Requisito: Atributo exigido."
+          ghk.natureza: "Requisito de Rampa"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_RAM_011
@@ -13019,6 +13935,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_RAM_011"
           ids.nome: "Requisito de Rampa"
           req.instrução: "Em Fase: F0 - Código: A-09 - Objeto: Rampa - Requisito: Atributo exigido."
+          ghk.natureza: "Requisito de Rampa"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_RAM_012
@@ -13037,6 +13955,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_RAM_012"
           ids.nome: "Requisito de Rampa"
           req.instrução: "Em Fase: F2 - Código: A-09 - Objeto: Rampa Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          ghk.natureza: "Requisito de Rampa"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_RAM_013
@@ -13056,6 +13976,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_RAM_013"
           ids.nome: "Requisito de Rampa"
           req.instrução: "Em Fase: F2 - Código: A-09 - Objeto: Rampa - Requisito: Atributo exigido."
+          ghk.natureza: "Requisito de Rampa"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_RAM_014
@@ -13074,6 +13996,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_RAM_014"
           ids.nome: "Requisito de Rampa"
           req.instrução: "Em Fase: F3 - Código: A-09 - Objeto: Rampa Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          ghk.natureza: "Requisito de Rampa"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_RAM_015
@@ -13093,6 +14017,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_RAM_015"
           ids.nome: "Requisito de Rampa"
           req.instrução: "Em Fase: F3 - Código: A-09 - Objeto: Rampa - Requisito: Atributo exigido."
+          ghk.natureza: "Requisito de Rampa"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_RAM_016
@@ -13112,6 +14038,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_RAM_016"
           ids.nome: "Requisito de Rampa"
           req.instrução: "Em Fase: F3 - Código: A-09 - Objeto: Rampa - Requisito: Atributo exigido."
+          ghk.natureza: "Requisito de Rampa"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_RAM_017
@@ -13130,6 +14058,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_RAM_017"
           ids.nome: "Requisito de Rampa"
           req.instrução: "Em Fase: F4 - Código: A-09 - Objeto: Rampa Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          ghk.natureza: "Requisito de Rampa"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_RAM_018
@@ -13149,6 +14079,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_RAM_018"
           ids.nome: "Requisito de Rampa"
           req.instrução: "Em Fase: F4 - Código: A-09 - Objeto: Rampa - Requisito: Atributo exigido."
+          ghk.natureza: "Requisito de Rampa"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_RAM_019
@@ -13168,6 +14100,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_RAM_019"
           ids.nome: "Requisito de Rampa"
           req.instrução: "Em Fase: F4 - Código: A-09 - Objeto: Rampa - Requisito: Atributo exigido."
+          ghk.natureza: "Requisito de Rampa"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_RAM_020
@@ -13186,6 +14120,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_RAM_020"
           ids.nome: "Requisito de Rampa"
           req.instrução: "Em Fase: F5 - Código: A-09 - Objeto: Rampa Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          ghk.natureza: "Requisito de Rampa"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_RAM_021
@@ -13205,6 +14141,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_RAM_021"
           ids.nome: "Requisito de Rampa"
           req.instrução: "Em Fase: F5 - Código: A-09 - Objeto: Rampa - Requisito: Atributo exigido."
+          ghk.natureza: "Requisito de Rampa"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_RAM_022
@@ -13224,6 +14162,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_RAM_022"
           ids.nome: "Requisito de Rampa"
           req.instrução: "Em Fase: F5 - Código: A-09 - Objeto: Rampa - Requisito: Atributo exigido."
+          ghk.natureza: "Requisito de Rampa"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_RAM_023
@@ -13242,6 +14182,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_RAM_023"
           ids.nome: "Requisito de Rampa"
           req.instrução: "Em Fase: F6 - Código: A-09 - Objeto: Rampa Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          ghk.natureza: "Requisito de Rampa"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_RAM_024
@@ -13261,6 +14203,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_RAM_024"
           ids.nome: "Requisito de Rampa"
           req.instrução: "Em Fase: F6 - Código: A-09 - Objeto: Rampa - Requisito: Atributo exigido."
+          ghk.natureza: "Requisito de Rampa"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_RAM_025
@@ -13280,6 +14224,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_RAM_025"
           ids.nome: "Requisito de Rampa"
           req.instrução: "Em Fase: F6 - Código: A-09 - Objeto: Rampa - Requisito: Atributo exigido."
+          ghk.natureza: "Requisito de Rampa"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_RAM_026
@@ -13298,6 +14244,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_RAM_026"
           ids.nome: "Requisito de Rampa"
           req.instrução: "Em Fase: F7 - Código: A-09 - Objeto: Rampa Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          ghk.natureza: "Requisito de Rampa"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_RAM_027
@@ -13317,6 +14265,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_RAM_027"
           ids.nome: "Requisito de Rampa"
           req.instrução: "Em Fase: F7 - Código: A-09 - Objeto: Rampa - Requisito: Atributo exigido."
+          ghk.natureza: "Requisito de Rampa"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_RAM_028
@@ -13336,6 +14286,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_RAM_028"
           ids.nome: "Requisito de Rampa"
           req.instrução: "Em Fase: F7 - Código: A-09 - Objeto: Rampa - Requisito: Atributo exigido."
+          ghk.natureza: "Requisito de Rampa"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_RAM_029
@@ -13355,6 +14307,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_RAM_029"
           ids.nome: "Requisito de Rampa"
           req.instrução: "Em Fase: F0 - Código: A-09 - Objeto: Rampa - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          ghk.natureza: "Requisito de Rampa"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_RAM_030
@@ -13374,6 +14328,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_RAM_030"
           ids.nome: "Requisito de Rampa"
           req.instrução: "Em Fase: F3 - Código: A-09 - Objeto: Rampa - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          ghk.natureza: "Requisito de Rampa"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_RAM_031
@@ -13393,6 +14349,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_RAM_031"
           ids.nome: "Requisito de Rampa"
           req.instrução: "Em Fase: F4 - Código: A-09 - Objeto: Rampa - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          ghk.natureza: "Requisito de Rampa"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_RAM_032
@@ -13412,6 +14370,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_RAM_032"
           ids.nome: "Requisito de Rampa"
           req.instrução: "Em Fase: F5 - Código: A-09 - Objeto: Rampa - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          ghk.natureza: "Requisito de Rampa"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_RAM_033
@@ -13431,6 +14391,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_RAM_033"
           ids.nome: "Requisito de Rampa"
           req.instrução: "Em Fase: F6 - Código: A-09 - Objeto: Rampa - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          ghk.natureza: "Requisito de Rampa"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_RAM_034
@@ -13450,6 +14412,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_RAM_034"
           ids.nome: "Requisito de Rampa"
           req.instrução: "Em Fase: F7 - Código: A-09 - Objeto: Rampa - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          ghk.natureza: "Requisito de Rampa"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_RAM_035
@@ -13469,6 +14433,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_RAM_035"
           ids.nome: "Requisito de Rampa"
           req.instrução: "Em Fase: F0 - Código: A-09 - Objeto: Rampa - Requisito: Parte de Andar."
+          ghk.natureza: "Requisito de Rampa"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_RAM_036
@@ -13488,6 +14454,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_RAM_036"
           ids.nome: "Requisito de Rampa"
           req.instrução: "Em Fase: F2 - Código: A-09 - Objeto: Rampa - Requisito: Parte de Andar."
+          ghk.natureza: "Requisito de Rampa"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_RAM_037
@@ -13507,6 +14475,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_RAM_037"
           ids.nome: "Requisito de Rampa"
           req.instrução: "Em Fase: F3 - Código: A-09 - Objeto: Rampa - Requisito: Parte de Andar."
+          ghk.natureza: "Requisito de Rampa"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_RAM_038
@@ -13526,6 +14496,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_RAM_038"
           ids.nome: "Requisito de Rampa"
           req.instrução: "Em Fase: F4 - Código: A-09 - Objeto: Rampa - Requisito: Parte de Andar."
+          ghk.natureza: "Requisito de Rampa"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_RAM_039
@@ -13545,6 +14517,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_RAM_039"
           ids.nome: "Requisito de Rampa"
           req.instrução: "Em Fase: F5 - Código: A-09 - Objeto: Rampa - Requisito: Parte de Andar."
+          ghk.natureza: "Requisito de Rampa"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_RAM_040
@@ -13564,6 +14538,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_RAM_040"
           ids.nome: "Requisito de Rampa"
           req.instrução: "Em Fase: F6 - Código: A-09 - Objeto: Rampa - Requisito: Parte de Andar."
+          ghk.natureza: "Requisito de Rampa"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_RAM_041
@@ -13583,6 +14559,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_RAM_041"
           ids.nome: "Requisito de Rampa"
           req.instrução: "Em Fase: F7 - Código: A-09 - Objeto: Rampa - Requisito: Parte de Andar."
+          ghk.natureza: "Requisito de Rampa"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_RAM_042
@@ -13601,6 +14579,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_RAM_042"
           ids.nome: "Requisito de Rampa"
           req.instrução: "Em Fase: F0 - Código: A-09 - Objeto: Rampa - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          ghk.natureza: "Requisito de Rampa"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_RAM_043
@@ -13619,6 +14599,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_RAM_043"
           ids.nome: "Requisito de Rampa"
           req.instrução: "Em Fase: F2 - Código: A-09 - Objeto: Rampa - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          ghk.natureza: "Requisito de Rampa"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_RAM_044
@@ -13637,6 +14619,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_RAM_044"
           ids.nome: "Requisito de Rampa"
           req.instrução: "Em Fase: F3 - Código: A-09 - Objeto: Rampa - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          ghk.natureza: "Requisito de Rampa"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_RAM_045
@@ -13655,6 +14639,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_RAM_045"
           ids.nome: "Requisito de Rampa"
           req.instrução: "Em Fase: F4 - Código: A-09 - Objeto: Rampa - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          ghk.natureza: "Requisito de Rampa"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_RAM_046
@@ -13673,6 +14659,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_RAM_046"
           ids.nome: "Requisito de Rampa"
           req.instrução: "Em Fase: F5 - Código: A-09 - Objeto: Rampa - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          ghk.natureza: "Requisito de Rampa"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_RAM_047
@@ -13691,6 +14679,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_RAM_047"
           ids.nome: "Requisito de Rampa"
           req.instrução: "Em Fase: F6 - Código: A-09 - Objeto: Rampa - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          ghk.natureza: "Requisito de Rampa"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_RAM_048
@@ -13709,6 +14699,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_RAM_048"
           ids.nome: "Requisito de Rampa"
           req.instrução: "Em Fase: F7 - Código: A-09 - Objeto: Rampa - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          ghk.natureza: "Requisito de Rampa"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_RAM_049
@@ -13730,6 +14722,8 @@ Ontologia:
           req.propriedade.nome: "RequiredSlope"
           req.propriedade.tipo: "IFCPLANEANGLEMEASURE"
           req.propriedade.valor: "menor a 5"
+          ghk.natureza: "Requisito de Rampa"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_RAM_050
@@ -13751,6 +14745,8 @@ Ontologia:
           req.propriedade.nome: "HandicapAccessible"
           req.propriedade.tipo: "IFCBOOLEAN"
           req.propriedade.valor: "TRUE"
+          ghk.natureza: "Requisito de Rampa"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_RAM_051
@@ -13772,6 +14768,8 @@ Ontologia:
           req.propriedade.nome: "RequiredSlope"
           req.propriedade.tipo: "IFCPLANEANGLEMEASURE"
           req.propriedade.valor: "menor a 5"
+          ghk.natureza: "Requisito de Rampa"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_RAM_052
@@ -13793,6 +14791,8 @@ Ontologia:
           req.propriedade.nome: "HandicapAccessible"
           req.propriedade.tipo: "IFCBOOLEAN"
           req.propriedade.valor: "TRUE"
+          ghk.natureza: "Requisito de Rampa"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_RAM_053
@@ -13814,6 +14814,8 @@ Ontologia:
           req.propriedade.nome: "RequiredSlope"
           req.propriedade.tipo: "IFCPLANEANGLEMEASURE"
           req.propriedade.valor: "menor a 5"
+          ghk.natureza: "Requisito de Rampa"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_RAM_054
@@ -13835,6 +14837,8 @@ Ontologia:
           req.propriedade.nome: "HandicapAccessible"
           req.propriedade.tipo: "IFCBOOLEAN"
           req.propriedade.valor: "TRUE"
+          ghk.natureza: "Requisito de Rampa"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_RAM_055
@@ -13856,6 +14860,8 @@ Ontologia:
           req.propriedade.nome: "RequiredSlope"
           req.propriedade.tipo: "IFCPLANEANGLEMEASURE"
           req.propriedade.valor: "menor a 5"
+          ghk.natureza: "Requisito de Rampa"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_RAM_056
@@ -13877,6 +14883,8 @@ Ontologia:
           req.propriedade.nome: "HandicapAccessible"
           req.propriedade.tipo: "IFCBOOLEAN"
           req.propriedade.valor: "TRUE"
+          ghk.natureza: "Requisito de Rampa"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: BR_Req_de_Acab
@@ -13891,6 +14899,8 @@ Ontologia:
           ids.id: "BIM_BR - BR_Req_de_Acab"
           ids.nome: "Requisitos de Acabamentos"
           req.instrução: "Conteiner de especificação de Acabamentos do projeto. Em Fase de revisão."
+          ghk.natureza: "Requisitos de Acabamentos"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ACA_001
@@ -13913,6 +14923,8 @@ Ontologia:
           req.propriedade.nome: "CodigoEAP"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-6.15 | EAP | U-06 | U-08 | U-09 | U-10 ]"
+          ghk.natureza: "Requisito de Acabamento"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ACA_002
@@ -13935,6 +14947,8 @@ Ontologia:
           req.propriedade.nome: "CodigoEAP"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-6.15 | EAP | U-06 | U-08 | U-09 | U-10 ]"
+          ghk.natureza: "Requisito de Acabamento"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ACA_003
@@ -13957,6 +14971,8 @@ Ontologia:
           req.propriedade.nome: "CodigoEAP"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-6.15 | EAP | U-06 | U-08 | U-09 | U-10 ]"
+          ghk.natureza: "Requisito de Acabamento"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ACA_004
@@ -13979,6 +14995,8 @@ Ontologia:
           req.propriedade.nome: "StatusExecucao"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-10.14 | CEX | U-10 ]"
+          ghk.natureza: "Requisito de Acabamento"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ACA_005
@@ -14001,6 +15019,8 @@ Ontologia:
           req.propriedade.nome: "DataConclusao"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-10.14 | CEX | U-10 ]"
+          ghk.natureza: "Requisito de Acabamento"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ACA_006
@@ -14023,6 +15043,8 @@ Ontologia:
           req.propriedade.nome: "CodigoEAP"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-6.15 | EAP | U-06 | U-08 | U-09 | U-10 ]"
+          ghk.natureza: "Requisito de Acabamento"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ACA_007
@@ -14045,6 +15067,8 @@ Ontologia:
           req.propriedade.nome: "StatusExecucao"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-10.14 | CEX | U-10 ]"
+          ghk.natureza: "Requisito de Acabamento"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ACA_008
@@ -14067,6 +15091,8 @@ Ontologia:
           req.propriedade.nome: "DataConclusao"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-10.14 | CEX | U-10 ]"
+          ghk.natureza: "Requisito de Acabamento"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ACA_009
@@ -14086,6 +15112,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ACA_009"
           ids.nome: "Requisito de Acabamento"
           req.instrução: "Em Fase: F0 - Código: A-06 - Objeto: Revestimento de parede Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          ghk.natureza: "Requisito de Acabamento"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ACA_010
@@ -14106,6 +15134,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ACA_010"
           ids.nome: "Requisito de Acabamento"
           req.instrução: "Em Fase: F0 - Código: A-06 - Objeto: Revestimento de parede - Requisito: Atributo exigido."
+          ghk.natureza: "Requisito de Acabamento"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ACA_011
@@ -14126,6 +15156,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ACA_011"
           ids.nome: "Requisito de Acabamento"
           req.instrução: "Em Fase: F0 - Código: A-06 - Objeto: Revestimento de parede - Requisito: Atributo exigido."
+          ghk.natureza: "Requisito de Acabamento"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ACA_012
@@ -14145,6 +15177,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ACA_012"
           ids.nome: "Requisito de Acabamento"
           req.instrução: "Em Fase: F2 - Código: A-06 - Objeto: Revestimento de parede Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          ghk.natureza: "Requisito de Acabamento"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ACA_013
@@ -14165,6 +15199,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ACA_013"
           ids.nome: "Requisito de Acabamento"
           req.instrução: "Em Fase: F2 - Código: A-06 - Objeto: Revestimento de parede - Requisito: Atributo exigido."
+          ghk.natureza: "Requisito de Acabamento"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ACA_014
@@ -14184,6 +15220,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ACA_014"
           ids.nome: "Requisito de Acabamento"
           req.instrução: "Em Fase: F3 - Código: A-06 - Objeto: Revestimento de parede Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          ghk.natureza: "Requisito de Acabamento"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ACA_015
@@ -14204,6 +15242,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ACA_015"
           ids.nome: "Requisito de Acabamento"
           req.instrução: "Em Fase: F3 - Código: A-06 - Objeto: Revestimento de parede - Requisito: Atributo exigido."
+          ghk.natureza: "Requisito de Acabamento"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ACA_016
@@ -14224,6 +15264,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ACA_016"
           ids.nome: "Requisito de Acabamento"
           req.instrução: "Em Fase: F3 - Código: A-06 - Objeto: Revestimento de parede - Requisito: Atributo exigido."
+          ghk.natureza: "Requisito de Acabamento"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ACA_017
@@ -14243,6 +15285,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ACA_017"
           ids.nome: "Requisito de Acabamento"
           req.instrução: "Em Fase: F4 - Código: A-06 - Objeto: Revestimento de parede Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          ghk.natureza: "Requisito de Acabamento"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ACA_018
@@ -14263,6 +15307,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ACA_018"
           ids.nome: "Requisito de Acabamento"
           req.instrução: "Em Fase: F4 - Código: A-06 - Objeto: Revestimento de parede - Requisito: Atributo exigido."
+          ghk.natureza: "Requisito de Acabamento"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ACA_019
@@ -14283,6 +15329,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ACA_019"
           ids.nome: "Requisito de Acabamento"
           req.instrução: "Em Fase: F4 - Código: A-06 - Objeto: Revestimento de parede - Requisito: Atributo exigido."
+          ghk.natureza: "Requisito de Acabamento"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ACA_020
@@ -14302,6 +15350,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ACA_020"
           ids.nome: "Requisito de Acabamento"
           req.instrução: "Em Fase: F5 - Código: A-06 - Objeto: Revestimento de parede Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          ghk.natureza: "Requisito de Acabamento"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ACA_021
@@ -14322,6 +15372,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ACA_021"
           ids.nome: "Requisito de Acabamento"
           req.instrução: "Em Fase: F5 - Código: A-06 - Objeto: Revestimento de parede - Requisito: Atributo exigido."
+          ghk.natureza: "Requisito de Acabamento"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ACA_022
@@ -14342,6 +15394,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ACA_022"
           ids.nome: "Requisito de Acabamento"
           req.instrução: "Em Fase: F5 - Código: A-06 - Objeto: Revestimento de parede - Requisito: Atributo exigido."
+          ghk.natureza: "Requisito de Acabamento"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ACA_023
@@ -14361,6 +15415,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ACA_023"
           ids.nome: "Requisito de Acabamento"
           req.instrução: "Em Fase: F6 - Código: A-06 - Objeto: Revestimento de parede Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          ghk.natureza: "Requisito de Acabamento"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ACA_024
@@ -14381,6 +15437,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ACA_024"
           ids.nome: "Requisito de Acabamento"
           req.instrução: "Em Fase: F6 - Código: A-06 - Objeto: Revestimento de parede - Requisito: Atributo exigido."
+          ghk.natureza: "Requisito de Acabamento"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ACA_025
@@ -14401,6 +15459,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ACA_025"
           ids.nome: "Requisito de Acabamento"
           req.instrução: "Em Fase: F6 - Código: A-06 - Objeto: Revestimento de parede - Requisito: Atributo exigido."
+          ghk.natureza: "Requisito de Acabamento"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ACA_026
@@ -14420,6 +15480,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ACA_026"
           ids.nome: "Requisito de Acabamento"
           req.instrução: "Em Fase: F7 - Código: A-06 - Objeto: Revestimento de parede Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          ghk.natureza: "Requisito de Acabamento"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ACA_027
@@ -14440,6 +15502,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ACA_027"
           ids.nome: "Requisito de Acabamento"
           req.instrução: "Em Fase: F7 - Código: A-06 - Objeto: Revestimento de parede - Requisito: Atributo exigido."
+          ghk.natureza: "Requisito de Acabamento"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ACA_028
@@ -14460,6 +15524,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ACA_028"
           ids.nome: "Requisito de Acabamento"
           req.instrução: "Em Fase: F7 - Código: A-06 - Objeto: Revestimento de parede - Requisito: Atributo exigido."
+          ghk.natureza: "Requisito de Acabamento"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ACA_029
@@ -14480,6 +15546,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ACA_029"
           ids.nome: "Requisito de Acabamento"
           req.instrução: "Em Fase: F0 - Código: A-06 - Objeto: Revestimento de parede - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          ghk.natureza: "Requisito de Acabamento"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ACA_030
@@ -14500,6 +15568,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ACA_030"
           ids.nome: "Requisito de Acabamento"
           req.instrução: "Em Fase: F3 - Código: A-06 - Objeto: Revestimento de parede - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          ghk.natureza: "Requisito de Acabamento"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ACA_031
@@ -14520,6 +15590,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ACA_031"
           ids.nome: "Requisito de Acabamento"
           req.instrução: "Em Fase: F4 - Código: A-06 - Objeto: Revestimento de parede - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          ghk.natureza: "Requisito de Acabamento"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ACA_032
@@ -14540,6 +15612,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ACA_032"
           ids.nome: "Requisito de Acabamento"
           req.instrução: "Em Fase: F5 - Código: A-06 - Objeto: Revestimento de parede - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          ghk.natureza: "Requisito de Acabamento"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ACA_033
@@ -14560,6 +15634,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ACA_033"
           ids.nome: "Requisito de Acabamento"
           req.instrução: "Em Fase: F6 - Código: A-06 - Objeto: Revestimento de parede - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          ghk.natureza: "Requisito de Acabamento"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ACA_034
@@ -14580,6 +15656,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ACA_034"
           ids.nome: "Requisito de Acabamento"
           req.instrução: "Em Fase: F7 - Código: A-06 - Objeto: Revestimento de parede - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          ghk.natureza: "Requisito de Acabamento"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ACA_035
@@ -14600,6 +15678,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ACA_035"
           ids.nome: "Requisito de Acabamento"
           req.instrução: "Em Fase: F0 - Código: A-06 - Objeto: Revestimento de parede - Requisito: Parte de Andar."
+          ghk.natureza: "Requisito de Acabamento"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ACA_036
@@ -14620,6 +15700,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ACA_036"
           ids.nome: "Requisito de Acabamento"
           req.instrução: "Em Fase: F2 - Código: A-06 - Objeto: Revestimento de parede - Requisito: Parte de Andar."
+          ghk.natureza: "Requisito de Acabamento"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ACA_037
@@ -14640,6 +15722,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ACA_037"
           ids.nome: "Requisito de Acabamento"
           req.instrução: "Em Fase: F3 - Código: A-06 - Objeto: Revestimento de parede - Requisito: Parte de Andar."
+          ghk.natureza: "Requisito de Acabamento"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ACA_038
@@ -14660,6 +15744,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ACA_038"
           ids.nome: "Requisito de Acabamento"
           req.instrução: "Em Fase: F4 - Código: A-06 - Objeto: Revestimento de parede - Requisito: Parte de Andar."
+          ghk.natureza: "Requisito de Acabamento"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ACA_039
@@ -14680,6 +15766,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ACA_039"
           ids.nome: "Requisito de Acabamento"
           req.instrução: "Em Fase: F5 - Código: A-06 - Objeto: Revestimento de parede - Requisito: Parte de Andar."
+          ghk.natureza: "Requisito de Acabamento"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ACA_040
@@ -14700,6 +15788,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ACA_040"
           ids.nome: "Requisito de Acabamento"
           req.instrução: "Em Fase: F6 - Código: A-06 - Objeto: Revestimento de parede - Requisito: Parte de Andar."
+          ghk.natureza: "Requisito de Acabamento"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ACA_041
@@ -14720,6 +15810,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ACA_041"
           ids.nome: "Requisito de Acabamento"
           req.instrução: "Em Fase: F7 - Código: A-06 - Objeto: Revestimento de parede - Requisito: Parte de Andar."
+          ghk.natureza: "Requisito de Acabamento"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ACA_042
@@ -14739,6 +15831,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ACA_042"
           ids.nome: "Requisito de Acabamento"
           req.instrução: "Em Fase: F0 - Código: A-06 - Objeto: Revestimento de parede - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          ghk.natureza: "Requisito de Acabamento"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ACA_043
@@ -14758,6 +15852,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ACA_043"
           ids.nome: "Requisito de Acabamento"
           req.instrução: "Em Fase: F3 - Código: A-06 - Objeto: Revestimento de parede - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          ghk.natureza: "Requisito de Acabamento"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ACA_044
@@ -14777,6 +15873,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ACA_044"
           ids.nome: "Requisito de Acabamento"
           req.instrução: "Em Fase: F4 - Código: A-06 - Objeto: Revestimento de parede - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          ghk.natureza: "Requisito de Acabamento"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ACA_045
@@ -14796,6 +15894,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ACA_045"
           ids.nome: "Requisito de Acabamento"
           req.instrução: "Em Fase: F5 - Código: A-06 - Objeto: Revestimento de parede - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          ghk.natureza: "Requisito de Acabamento"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ACA_046
@@ -14815,6 +15915,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ACA_046"
           ids.nome: "Requisito de Acabamento"
           req.instrução: "Em Fase: F6 - Código: A-06 - Objeto: Revestimento de parede - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          ghk.natureza: "Requisito de Acabamento"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ACA_047
@@ -14834,6 +15936,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ACA_047"
           ids.nome: "Requisito de Acabamento"
           req.instrução: "Em Fase: F7 - Código: A-06 - Objeto: Revestimento de parede - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          ghk.natureza: "Requisito de Acabamento"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ACA_048
@@ -14856,6 +15960,8 @@ Ontologia:
           req.propriedade.nome: "Finish"
           req.propriedade.tipo: "IFCTEXT"
           req.propriedade.valor: "Valor de acabamento"
+          ghk.natureza: "Requisito de Acabamento"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ACA_049
@@ -14878,6 +15984,8 @@ Ontologia:
           req.propriedade.nome: "Finish"
           req.propriedade.tipo: "IFCTEXT"
           req.propriedade.valor: "Valor de acabamento"
+          ghk.natureza: "Requisito de Acabamento"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ACA_050
@@ -14900,6 +16008,8 @@ Ontologia:
           req.propriedade.nome: "Finish"
           req.propriedade.tipo: "IFCTEXT"
           req.propriedade.valor: "Valor de acabamento"
+          ghk.natureza: "Requisito de Acabamento"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ACA_051
@@ -14922,6 +16032,8 @@ Ontologia:
           req.propriedade.nome: "Finish"
           req.propriedade.tipo: "IFCTEXT"
           req.propriedade.valor: "Valor de acabamento"
+          ghk.natureza: "Requisito de Acabamento"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ACA_052
@@ -14944,6 +16056,8 @@ Ontologia:
           req.propriedade.nome: "NetArea"
           req.propriedade.tipo: "IFCAREAMEASURE"
           req.propriedade.valor: "maior a 0"
+          ghk.natureza: "Requisito de Acabamento"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ACA_053
@@ -14966,6 +16080,8 @@ Ontologia:
           req.propriedade.nome: "NetArea"
           req.propriedade.tipo: "IFCAREAMEASURE"
           req.propriedade.valor: "maior a 0"
+          ghk.natureza: "Requisito de Acabamento"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ACA_054
@@ -14988,6 +16104,8 @@ Ontologia:
           req.propriedade.nome: "NetArea"
           req.propriedade.tipo: "IFCAREAMEASURE"
           req.propriedade.valor: "maior a 0"
+          ghk.natureza: "Requisito de Acabamento"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ACA_055
@@ -15010,6 +16128,8 @@ Ontologia:
           req.propriedade.nome: "NetArea"
           req.propriedade.tipo: "IFCAREAMEASURE"
           req.propriedade.valor: "maior a 0"
+          ghk.natureza: "Requisito de Acabamento"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: BR_Req_de_AcabPiso
@@ -15024,6 +16144,8 @@ Ontologia:
           ids.id: "BIM_BR - BR_Req_de_AcabPiso"
           ids.nome: "Requisitos de Acabamentos de pisos"
           req.instrução: "Conteiner de especificação de Acabamentos de Pisos do projeto. Em Fase de revisão."
+          ghk.natureza: "Requisitos de Acabamentos de pisos"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ACP_001
@@ -15046,6 +16168,8 @@ Ontologia:
           req.propriedade.nome: "CodigoEAP"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-6.15 | EAP | U-06 | U-08 | U-09 | U-10 ]"
+          ghk.natureza: "Requisito de Acabamento de piso"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ACP_002
@@ -15068,6 +16192,8 @@ Ontologia:
           req.propriedade.nome: "CodigoEAP"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-6.15 | EAP | U-06 | U-08 | U-09 | U-10 ]"
+          ghk.natureza: "Requisito de Acabamento de piso"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ACP_003
@@ -15090,6 +16216,8 @@ Ontologia:
           req.propriedade.nome: "CodigoEAP"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-6.15 | EAP | U-06 | U-08 | U-09 | U-10 ]"
+          ghk.natureza: "Requisito de Acabamento de piso"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ACP_004
@@ -15112,6 +16240,8 @@ Ontologia:
           req.propriedade.nome: "StatusExecucao"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-10.14 | CEX | U-10 ]"
+          ghk.natureza: "Requisito de Acabamento de piso"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ACP_005
@@ -15134,6 +16264,8 @@ Ontologia:
           req.propriedade.nome: "DataConclusao"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-10.14 | CEX | U-10 ]"
+          ghk.natureza: "Requisito de Acabamento de piso"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ACP_006
@@ -15156,6 +16288,8 @@ Ontologia:
           req.propriedade.nome: "CodigoEAP"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-6.15 | EAP | U-06 | U-08 | U-09 | U-10 ]"
+          ghk.natureza: "Requisito de Acabamento de piso"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ACP_007
@@ -15178,6 +16312,8 @@ Ontologia:
           req.propriedade.nome: "StatusExecucao"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-10.14 | CEX | U-10 ]"
+          ghk.natureza: "Requisito de Acabamento de piso"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ACP_008
@@ -15200,6 +16336,8 @@ Ontologia:
           req.propriedade.nome: "DataConclusao"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-10.14 | CEX | U-10 ]"
+          ghk.natureza: "Requisito de Acabamento de piso"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ACP_009
@@ -15219,6 +16357,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ACP_009"
           ids.nome: "Requisito de Acabamento de piso"
           req.instrução: "Em Fase: F0 - Código: A-04 - Objeto: Revestimento de piso Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          ghk.natureza: "Requisito de Acabamento de piso"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ACP_010
@@ -15239,6 +16379,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ACP_010"
           ids.nome: "Requisito de Acabamento de piso"
           req.instrução: "Em Fase: F0 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Atributo exigido."
+          ghk.natureza: "Requisito de Acabamento de piso"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ACP_011
@@ -15259,6 +16401,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ACP_011"
           ids.nome: "Requisito de Acabamento de piso"
           req.instrução: "Em Fase: F0 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Atributo exigido."
+          ghk.natureza: "Requisito de Acabamento de piso"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ACP_012
@@ -15278,6 +16422,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ACP_012"
           ids.nome: "Requisito de Acabamento de piso"
           req.instrução: "Em Fase: F2 - Código: A-04 - Objeto: Revestimento de piso Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          ghk.natureza: "Requisito de Acabamento de piso"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ACP_013
@@ -15298,6 +16444,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ACP_013"
           ids.nome: "Requisito de Acabamento de piso"
           req.instrução: "Em Fase: F2 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Atributo exigido."
+          ghk.natureza: "Requisito de Acabamento de piso"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ACP_014
@@ -15317,6 +16465,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ACP_014"
           ids.nome: "Requisito de Acabamento de piso"
           req.instrução: "Em Fase: F3 - Código: A-04 - Objeto: Revestimento de piso Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          ghk.natureza: "Requisito de Acabamento de piso"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ACP_015
@@ -15337,6 +16487,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ACP_015"
           ids.nome: "Requisito de Acabamento de piso"
           req.instrução: "Em Fase: F3 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Atributo exigido."
+          ghk.natureza: "Requisito de Acabamento de piso"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ACP_016
@@ -15357,6 +16509,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ACP_016"
           ids.nome: "Requisito de Acabamento de piso"
           req.instrução: "Em Fase: F3 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Atributo exigido."
+          ghk.natureza: "Requisito de Acabamento de piso"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ACP_017
@@ -15376,6 +16530,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ACP_017"
           ids.nome: "Requisito de Acabamento de piso"
           req.instrução: "Em Fase: F4 - Código: A-04 - Objeto: Revestimento de piso Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          ghk.natureza: "Requisito de Acabamento de piso"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ACP_018
@@ -15396,6 +16552,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ACP_018"
           ids.nome: "Requisito de Acabamento de piso"
           req.instrução: "Em Fase: F4 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Atributo exigido."
+          ghk.natureza: "Requisito de Acabamento de piso"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ACP_019
@@ -15416,6 +16574,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ACP_019"
           ids.nome: "Requisito de Acabamento de piso"
           req.instrução: "Em Fase: F4 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Atributo exigido."
+          ghk.natureza: "Requisito de Acabamento de piso"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ACP_020
@@ -15435,6 +16595,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ACP_020"
           ids.nome: "Requisito de Acabamento de piso"
           req.instrução: "Em Fase: F5 - Código: A-04 - Objeto: Revestimento de piso Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          ghk.natureza: "Requisito de Acabamento de piso"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ACP_021
@@ -15455,6 +16617,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ACP_021"
           ids.nome: "Requisito de Acabamento de piso"
           req.instrução: "Em Fase: F5 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Atributo exigido."
+          ghk.natureza: "Requisito de Acabamento de piso"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ACP_022
@@ -15475,6 +16639,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ACP_022"
           ids.nome: "Requisito de Acabamento de piso"
           req.instrução: "Em Fase: F5 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Atributo exigido."
+          ghk.natureza: "Requisito de Acabamento de piso"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ACP_023
@@ -15494,6 +16660,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ACP_023"
           ids.nome: "Requisito de Acabamento de piso"
           req.instrução: "Em Fase: F6 - Código: A-04 - Objeto: Revestimento de piso Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          ghk.natureza: "Requisito de Acabamento de piso"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ACP_024
@@ -15514,6 +16682,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ACP_024"
           ids.nome: "Requisito de Acabamento de piso"
           req.instrução: "Em Fase: F6 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Atributo exigido."
+          ghk.natureza: "Requisito de Acabamento de piso"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ACP_025
@@ -15534,6 +16704,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ACP_025"
           ids.nome: "Requisito de Acabamento de piso"
           req.instrução: "Em Fase: F6 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Atributo exigido."
+          ghk.natureza: "Requisito de Acabamento de piso"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ACP_026
@@ -15553,6 +16725,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ACP_026"
           ids.nome: "Requisito de Acabamento de piso"
           req.instrução: "Em Fase: F7 - Código: A-04 - Objeto: Revestimento de piso Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          ghk.natureza: "Requisito de Acabamento de piso"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ACP_027
@@ -15573,6 +16747,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ACP_027"
           ids.nome: "Requisito de Acabamento de piso"
           req.instrução: "Em Fase: F7 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Atributo exigido."
+          ghk.natureza: "Requisito de Acabamento de piso"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ACP_028
@@ -15593,6 +16769,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ACP_028"
           ids.nome: "Requisito de Acabamento de piso"
           req.instrução: "Em Fase: F7 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Atributo exigido."
+          ghk.natureza: "Requisito de Acabamento de piso"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ACP_029
@@ -15613,6 +16791,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ACP_029"
           ids.nome: "Requisito de Acabamento de piso"
           req.instrução: "Em Fase: F0 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          ghk.natureza: "Requisito de Acabamento de piso"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ACP_030
@@ -15633,6 +16813,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ACP_030"
           ids.nome: "Requisito de Acabamento de piso"
           req.instrução: "Em Fase: F3 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          ghk.natureza: "Requisito de Acabamento de piso"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ACP_031
@@ -15653,6 +16835,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ACP_031"
           ids.nome: "Requisito de Acabamento de piso"
           req.instrução: "Em Fase: F4 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          ghk.natureza: "Requisito de Acabamento de piso"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ACP_032
@@ -15673,6 +16857,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ACP_032"
           ids.nome: "Requisito de Acabamento de piso"
           req.instrução: "Em Fase: F5 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          ghk.natureza: "Requisito de Acabamento de piso"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ACP_033
@@ -15693,6 +16879,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ACP_033"
           ids.nome: "Requisito de Acabamento de piso"
           req.instrução: "Em Fase: F6 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          ghk.natureza: "Requisito de Acabamento de piso"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ACP_034
@@ -15713,6 +16901,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ACP_034"
           ids.nome: "Requisito de Acabamento de piso"
           req.instrução: "Em Fase: F7 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          ghk.natureza: "Requisito de Acabamento de piso"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ACP_035
@@ -15733,6 +16923,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ACP_035"
           ids.nome: "Requisito de Acabamento de piso"
           req.instrução: "Em Fase: F0 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Parte de Andar."
+          ghk.natureza: "Requisito de Acabamento de piso"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ACP_036
@@ -15753,6 +16945,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ACP_036"
           ids.nome: "Requisito de Acabamento de piso"
           req.instrução: "Em Fase: F2 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Parte de Andar."
+          ghk.natureza: "Requisito de Acabamento de piso"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ACP_037
@@ -15773,6 +16967,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ACP_037"
           ids.nome: "Requisito de Acabamento de piso"
           req.instrução: "Em Fase: F3 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Parte de Andar."
+          ghk.natureza: "Requisito de Acabamento de piso"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ACP_038
@@ -15793,6 +16989,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ACP_038"
           ids.nome: "Requisito de Acabamento de piso"
           req.instrução: "Em Fase: F4 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Parte de Andar."
+          ghk.natureza: "Requisito de Acabamento de piso"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ACP_039
@@ -15813,6 +17011,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ACP_039"
           ids.nome: "Requisito de Acabamento de piso"
           req.instrução: "Em Fase: F5 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Parte de Andar."
+          ghk.natureza: "Requisito de Acabamento de piso"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ACP_040
@@ -15833,6 +17033,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ACP_040"
           ids.nome: "Requisito de Acabamento de piso"
           req.instrução: "Em Fase: F6 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Parte de Andar."
+          ghk.natureza: "Requisito de Acabamento de piso"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ACP_041
@@ -15853,6 +17055,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ACP_041"
           ids.nome: "Requisito de Acabamento de piso"
           req.instrução: "Em Fase: F7 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Parte de Andar."
+          ghk.natureza: "Requisito de Acabamento de piso"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ACP_042
@@ -15872,6 +17076,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ACP_042"
           ids.nome: "Requisito de Acabamento de piso"
           req.instrução: "Em Fase: F0 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          ghk.natureza: "Requisito de Acabamento de piso"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ACP_043
@@ -15891,6 +17097,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ACP_043"
           ids.nome: "Requisito de Acabamento de piso"
           req.instrução: "Em Fase: F3 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          ghk.natureza: "Requisito de Acabamento de piso"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ACP_044
@@ -15910,6 +17118,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ACP_044"
           ids.nome: "Requisito de Acabamento de piso"
           req.instrução: "Em Fase: F4 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          ghk.natureza: "Requisito de Acabamento de piso"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ACP_045
@@ -15929,6 +17139,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ACP_045"
           ids.nome: "Requisito de Acabamento de piso"
           req.instrução: "Em Fase: F5 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          ghk.natureza: "Requisito de Acabamento de piso"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ACP_046
@@ -15948,6 +17160,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ACP_046"
           ids.nome: "Requisito de Acabamento de piso"
           req.instrução: "Em Fase: F6 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          ghk.natureza: "Requisito de Acabamento de piso"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ACP_047
@@ -15967,6 +17181,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ACP_047"
           ids.nome: "Requisito de Acabamento de piso"
           req.instrução: "Em Fase: F7 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          ghk.natureza: "Requisito de Acabamento de piso"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ACP_048
@@ -15989,6 +17205,8 @@ Ontologia:
           req.propriedade.nome: "Finish"
           req.propriedade.tipo: "IFCTEXT"
           req.propriedade.valor: "Valor de acabamento"
+          ghk.natureza: "Requisito de Acabamento de piso"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ACP_049
@@ -16011,6 +17229,8 @@ Ontologia:
           req.propriedade.nome: "Finish"
           req.propriedade.tipo: "IFCTEXT"
           req.propriedade.valor: "Valor de acabamento"
+          ghk.natureza: "Requisito de Acabamento de piso"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ACP_050
@@ -16033,6 +17253,8 @@ Ontologia:
           req.propriedade.nome: "Finish"
           req.propriedade.tipo: "IFCTEXT"
           req.propriedade.valor: "Valor de acabamento"
+          ghk.natureza: "Requisito de Acabamento de piso"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ACP_051
@@ -16055,6 +17277,8 @@ Ontologia:
           req.propriedade.nome: "Finish"
           req.propriedade.tipo: "IFCTEXT"
           req.propriedade.valor: "Valor de acabamento"
+          ghk.natureza: "Requisito de Acabamento de piso"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ACP_052
@@ -16077,6 +17301,8 @@ Ontologia:
           req.propriedade.nome: "NetArea"
           req.propriedade.tipo: "IFCAREAMEASURE"
           req.propriedade.valor: "maior a 0"
+          ghk.natureza: "Requisito de Acabamento de piso"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ACP_053
@@ -16099,6 +17325,8 @@ Ontologia:
           req.propriedade.nome: "NetArea"
           req.propriedade.tipo: "IFCAREAMEASURE"
           req.propriedade.valor: "maior a 0"
+          ghk.natureza: "Requisito de Acabamento de piso"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ACP_054
@@ -16121,6 +17349,8 @@ Ontologia:
           req.propriedade.nome: "Width"
           req.propriedade.tipo: "IFCLENGTHMEASURE"
           req.propriedade.valor: "maior a 0"
+          ghk.natureza: "Requisito de Acabamento de piso"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ACP_055
@@ -16143,6 +17373,8 @@ Ontologia:
           req.propriedade.nome: "NetArea"
           req.propriedade.tipo: "IFCAREAMEASURE"
           req.propriedade.valor: "maior a 0"
+          ghk.natureza: "Requisito de Acabamento de piso"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ACP_056
@@ -16165,6 +17397,8 @@ Ontologia:
           req.propriedade.nome: "Width"
           req.propriedade.tipo: "IFCLENGTHMEASURE"
           req.propriedade.valor: "maior a 0"
+          ghk.natureza: "Requisito de Acabamento de piso"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ACP_057
@@ -16187,6 +17421,8 @@ Ontologia:
           req.propriedade.nome: "NetArea"
           req.propriedade.tipo: "IFCAREAMEASURE"
           req.propriedade.valor: "maior a 0"
+          ghk.natureza: "Requisito de Acabamento de piso"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ACP_058
@@ -16209,5 +17445,7 @@ Ontologia:
           req.propriedade.nome: "Width"
           req.propriedade.tipo: "IFCLENGTHMEASURE"
           req.propriedade.valor: "maior a 0"
+          ghk.natureza: "Requisito de Acabamento de piso"
+          ghk.ações: "[ selecionar : ordenar ]"
 
 ---
