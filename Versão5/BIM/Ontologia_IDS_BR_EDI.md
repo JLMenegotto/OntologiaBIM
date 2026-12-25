@@ -2,13 +2,13 @@
 type: IDS_BR_EDI
 título: Arquivo de consulta do tema IDS_BR_EDI
 autor: Prof. José Luis Menegotto (UFRJ/POLI/DEG)
-data: 24/12/2026 13:05:38
+data: 25/12/2026 11:42:06
 ---
 ```yaml
 
 Ontologia:
   Informação:
-          DataHora: "24/12/2026 13:03:56"
+          DataHora: "25/12/2026 11:40:00"
           Projeto-Cidade: "Rio de Janeiro"
           Projeto-Endereço: "Athos da Silveira Ramos 149"
           Projeto-Prédio: "Centro de Tecnologia"
@@ -3573,6 +3573,8 @@ Ontologia:
           ids.id: "BIM_BR - BR_Req_de_Projeto"
           ids.nome: "Requisitos de Projeto"
           req.instrução: "Conteiner de especificação Geral com dados do projeto. Em Fase de Revisão."
+          ghk.natureza: "Requisitos de Projeto"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_PRO_001
@@ -3594,6 +3596,8 @@ Ontologia:
           req.propriedade.nome: "CIPI"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "Regex [0-9]+"
+          ghk.natureza: "Requisito de Projeto"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_PRO_002
@@ -3615,6 +3619,8 @@ Ontologia:
           req.propriedade.nome: "CIPI"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "Regex [0-9]+"
+          ghk.natureza: "Requisito de Projeto"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_PRO_003
@@ -3636,6 +3642,8 @@ Ontologia:
           req.propriedade.nome: "CIPI"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "Regex [0-9]+"
+          ghk.natureza: "Requisito de Projeto"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_PRO_004
@@ -3657,6 +3665,8 @@ Ontologia:
           req.propriedade.nome: "CIPI"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "Regex [0-9]+"
+          ghk.natureza: "Requisito de Projeto"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_PRO_005
@@ -3678,6 +3688,8 @@ Ontologia:
           req.propriedade.nome: "CIPI"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "Regex [0-9]+"
+          ghk.natureza: "Requisito de Projeto"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_PRO_006
@@ -3699,6 +3711,8 @@ Ontologia:
           req.propriedade.nome: "CIPI"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "Regex [0-9]+"
+          ghk.natureza: "Requisito de Projeto"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_PRO_007
@@ -3720,6 +3734,8 @@ Ontologia:
           req.propriedade.nome: "CIPI"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "Regex [0-9]+"
+          ghk.natureza: "Requisito de Projeto"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_PRO_008
@@ -3741,6 +3757,8 @@ Ontologia:
           req.propriedade.nome: "CIPI"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "Regex [0-9]+"
+          ghk.natureza: "Requisito de Projeto"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_PRO_009
@@ -3762,6 +3780,8 @@ Ontologia:
           req.propriedade.nome: "[ Empresa : CNPJ : Gestor : RegistroProfissional ]"
           req.propriedade.tipo: "[ IFCLABEL : IFCIDENTIFIER : IFCLABEL : IFCIDENTIFIER ]"
           req.propriedade.valor: "[ lider-nome : Regex [A-Z0-9]{12}[0-9]{2}|[A-Z0-9]{2}\.[A-Z0-9]{3}\.[A-Z0-9]{3}/[A-Z0-9]{4}-[0-9]{2} : gestor-nome : Regex (CREA|CAU)-[A-Z]{2}-[A-Z0-9]{5,12} ]"
+          ghk.natureza: "Requisito de Projeto"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_PRO_010
@@ -3783,6 +3803,8 @@ Ontologia:
           req.propriedade.nome: "[ Empresa : CNPJ : Gestor : RegistroProfissional ]"
           req.propriedade.tipo: "[ IFCLABEL : IFCIDENTIFIER : IFCLABEL : IFCIDENTIFIER ]"
           req.propriedade.valor: "[ lider-nome : Regex [A-Z0-9]{12}[0-9]{2}|[A-Z0-9]{2}\.[A-Z0-9]{3}\.[A-Z0-9]{3}/[A-Z0-9]{4}-[0-9]{2} : gestor-nome : Regex (CREA|CAU)-[A-Z]{2}-[A-Z0-9]{5,12} ]"
+          ghk.natureza: "Requisito de Projeto"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_PRO_011
@@ -3804,6 +3826,8 @@ Ontologia:
           req.propriedade.nome: "[ Empresa : CNPJ : Gestor : RegistroProfissional ]"
           req.propriedade.tipo: "[ IFCLABEL : IFCIDENTIFIER : IFCLABEL : IFCIDENTIFIER ]"
           req.propriedade.valor: "[ lider-nome : Regex [A-Z0-9]{12}[0-9]{2}|[A-Z0-9]{2}\.[A-Z0-9]{3}\.[A-Z0-9]{3}/[A-Z0-9]{4}-[0-9]{2} : gestor-nome : Regex (CREA|CAU)-[A-Z]{2}-[A-Z0-9]{5,12} ]"
+          ghk.natureza: "Requisito de Projeto"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_PRO_012
@@ -3825,6 +3849,8 @@ Ontologia:
           req.propriedade.nome: "[ Empresa : CNPJ : Gestor : RegistroProfissional ]"
           req.propriedade.tipo: "[ IFCLABEL : IFCIDENTIFIER : IFCLABEL : IFCIDENTIFIER ]"
           req.propriedade.valor: "[ lider-nome : Regex [A-Z0-9]{12}[0-9]{2}|[A-Z0-9]{2}\.[A-Z0-9]{3}\.[A-Z0-9]{3}/[A-Z0-9]{4}-[0-9]{2} : gestor-nome : Regex (CREA|CAU)-[A-Z]{2}-[A-Z0-9]{5,12} ]"
+          ghk.natureza: "Requisito de Projeto"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_PRO_013
@@ -3846,6 +3872,8 @@ Ontologia:
           req.propriedade.nome: "[ Empresa : CNPJ : Gestor : RegistroProfissional ]"
           req.propriedade.tipo: "[ IFCLABEL : IFCIDENTIFIER : IFCLABEL : IFCIDENTIFIER ]"
           req.propriedade.valor: "[ lider-nome : Regex [A-Z0-9]{12}[0-9]{2}|[A-Z0-9]{2}\.[A-Z0-9]{3}\.[A-Z0-9]{3}/[A-Z0-9]{4}-[0-9]{2} : gestor-nome : Regex (CREA|CAU)-[A-Z]{2}-[A-Z0-9]{5,12} ]"
+          ghk.natureza: "Requisito de Projeto"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_PRO_014
@@ -3867,6 +3895,8 @@ Ontologia:
           req.propriedade.nome: "[ Empresa : CNPJ : Gestor : RegistroProfissional ]"
           req.propriedade.tipo: "[ IFCLABEL : IFCIDENTIFIER : IFCLABEL : IFCIDENTIFIER ]"
           req.propriedade.valor: "[ lider-nome : Regex [A-Z0-9]{12}[0-9]{2}|[A-Z0-9]{2}\.[A-Z0-9]{3}\.[A-Z0-9]{3}/[A-Z0-9]{4}-[0-9]{2} : gestor-nome : Regex (CREA|CAU)-[A-Z]{2}-[A-Z0-9]{5,12} ]"
+          ghk.natureza: "Requisito de Projeto"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_PRO_015
@@ -3888,6 +3918,8 @@ Ontologia:
           req.propriedade.nome: "[ Empresa : CNPJ : Gestor : RegistroProfissional ]"
           req.propriedade.tipo: "[ IFCLABEL : IFCIDENTIFIER : IFCLABEL : IFCIDENTIFIER ]"
           req.propriedade.valor: "[ lider-nome : Regex [A-Z0-9]{12}[0-9]{2}|[A-Z0-9]{2}\.[A-Z0-9]{3}\.[A-Z0-9]{3}/[A-Z0-9]{4}-[0-9]{2} : gestor-nome : Regex (CREA|CAU)-[A-Z]{2}-[A-Z0-9]{5,12} ]"
+          ghk.natureza: "Requisito de Projeto"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_PRO_016
@@ -3909,6 +3941,8 @@ Ontologia:
           req.propriedade.nome: "[ Empresa : CNPJ : Gestor : RegistroProfissional ]"
           req.propriedade.tipo: "[ IFCLABEL : IFCIDENTIFIER : IFCLABEL : IFCIDENTIFIER ]"
           req.propriedade.valor: "[ lider-nome : Regex [A-Z0-9]{12}[0-9]{2}|[A-Z0-9]{2}\.[A-Z0-9]{3}\.[A-Z0-9]{3}/[A-Z0-9]{4}-[0-9]{2} : gestor-nome : Regex (CREA|CAU)-[A-Z]{2}-[A-Z0-9]{5,12} ]"
+          ghk.natureza: "Requisito de Projeto"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_PRO_018
@@ -3928,6 +3962,8 @@ Ontologia:
           ids.id: "BIM_BR - RQ_PRO_018"
           ids.nome: "Requisito de Projeto"
           req.instrução: "Em Fase: F0 - Código: C-01 - Objeto: Projeto - Requisito: Nome do empreendimento (usa LongName)."
+          ghk.natureza: "Requisito de Projeto"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_PRO_021
@@ -3947,6 +3983,8 @@ Ontologia:
           ids.id: "BIM_BR - RQ_PRO_021"
           ids.nome: "Requisito de Projeto"
           req.instrução: "Em Fase: F1 - Código: C-01 - Objeto: Projeto - Requisito: Nome do empreendimento (usa LongName)."
+          ghk.natureza: "Requisito de Projeto"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_PRO_024
@@ -3966,6 +4004,8 @@ Ontologia:
           ids.id: "BIM_BR - RQ_PRO_024"
           ids.nome: "Requisito de Projeto"
           req.instrução: "Em Fase: F2 - Código: C-01 - Objeto: Projeto - Requisito: Nome do empreendimento (usa LongName)."
+          ghk.natureza: "Requisito de Projeto"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_PRO_027
@@ -3985,6 +4025,8 @@ Ontologia:
           ids.id: "BIM_BR - RQ_PRO_027"
           ids.nome: "Requisito de Projeto"
           req.instrução: "Em Fase: F3 - Código: C-01 - Objeto: Projeto - Requisito: Nome do empreendimento (usa LongName)."
+          ghk.natureza: "Requisito de Projeto"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_PRO_030
@@ -4004,6 +4046,8 @@ Ontologia:
           ids.id: "BIM_BR - RQ_PRO_030"
           ids.nome: "Requisito de Projeto"
           req.instrução: "Em Fase: F4 - Código: C-01 - Objeto: Projeto - Requisito: Nome do empreendimento (usa LongName)."
+          ghk.natureza: "Requisito de Projeto"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_PRO_033
@@ -4023,6 +4067,8 @@ Ontologia:
           ids.id: "BIM_BR - RQ_PRO_033"
           ids.nome: "Requisito de Projeto"
           req.instrução: "Em Fase: F5 - Código: C-01 - Objeto: Projeto - Requisito: Nome do empreendimento (usa LongName)."
+          ghk.natureza: "Requisito de Projeto"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_PRO_036
@@ -4042,6 +4088,8 @@ Ontologia:
           ids.id: "BIM_BR - RQ_PRO_036"
           ids.nome: "Requisito de Projeto"
           req.instrução: "Em Fase: F6 - Código: C-01 - Objeto: Projeto - Requisito: Nome do empreendimento (usa LongName)."
+          ghk.natureza: "Requisito de Projeto"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_PRO_039
@@ -4061,6 +4109,8 @@ Ontologia:
           ids.id: "BIM_BR - RQ_PRO_039"
           ids.nome: "Requisito de Projeto"
           req.instrução: "Em Fase: F7 - Código: C-01 - Objeto: Projeto - Requisito: Nome do empreendimento (usa LongName)."
+          ghk.natureza: "Requisito de Projeto"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_PRO_017
@@ -4080,6 +4130,8 @@ Ontologia:
           ids.id: "BIM_BR - RQ_PRO_017"
           ids.nome: "Requisito de Projeto"
           req.instrução: "Em Fase: F0 - Código: C-01 - Objeto: Projeto - Requisito: Código do empreendimento definido por Regex e associado à Fase (usa Name)."
+          ghk.natureza: "Requisito de Projeto"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_PRO_020
@@ -4099,6 +4151,8 @@ Ontologia:
           ids.id: "BIM_BR - RQ_PRO_020"
           ids.nome: "Requisito de Projeto"
           req.instrução: "Em Fase: F1 - Código: C-01 - Objeto: Projeto - Requisito: Código do empreendimento definido por Regex e associado à Fase (usa Name)."
+          ghk.natureza: "Requisito de Projeto"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_PRO_023
@@ -4118,6 +4172,8 @@ Ontologia:
           ids.id: "BIM_BR - RQ_PRO_023"
           ids.nome: "Requisito de Projeto"
           req.instrução: "Em Fase: F2 - Código: C-01 - Objeto: Projeto - Requisito: Código do empreendimento definido por Regex e associado à Fase (usa Name)."
+          ghk.natureza: "Requisito de Projeto"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_PRO_026
@@ -4137,6 +4193,8 @@ Ontologia:
           ids.id: "BIM_BR - RQ_PRO_026"
           ids.nome: "Requisito de Projeto"
           req.instrução: "Em Fase: F3 - Código: C-01 - Objeto: Projeto - Requisito: Código do empreendimento definido por Regex e associado à Fase (usa Name)."
+          ghk.natureza: "Requisito de Projeto"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_PRO_029
@@ -4156,6 +4214,8 @@ Ontologia:
           ids.id: "BIM_BR - RQ_PRO_029"
           ids.nome: "Requisito de Projeto"
           req.instrução: "Em Fase: F4 - Código: C-01 - Objeto: Projeto - Requisito: Código do empreendimento definido por Regex e associado à Fase (usa Name)."
+          ghk.natureza: "Requisito de Projeto"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_PRO_032
@@ -4175,6 +4235,8 @@ Ontologia:
           ids.id: "BIM_BR - RQ_PRO_032"
           ids.nome: "Requisito de Projeto"
           req.instrução: "Em Fase: F5 - Código: C-01 - Objeto: Projeto - Requisito: Código do empreendimento definido por Regex e associado à Fase (usa Name)."
+          ghk.natureza: "Requisito de Projeto"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_PRO_035
@@ -4194,6 +4256,8 @@ Ontologia:
           ids.id: "BIM_BR - RQ_PRO_035"
           ids.nome: "Requisito de Projeto"
           req.instrução: "Em Fase: F6 - Código: C-01 - Objeto: Projeto - Requisito: Código do empreendimento definido por Regex e associado à Fase (usa Name)."
+          ghk.natureza: "Requisito de Projeto"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_PRO_038
@@ -4213,6 +4277,8 @@ Ontologia:
           ids.id: "BIM_BR - RQ_PRO_038"
           ids.nome: "Requisito de Projeto"
           req.instrução: "Em Fase: F7 - Código: C-01 - Objeto: Projeto - Requisito: Código do empreendimento definido por Regex e associado à Fase (usa Name)."
+          ghk.natureza: "Requisito de Projeto"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_PRO_019
@@ -4232,6 +4298,8 @@ Ontologia:
           ids.id: "BIM_BR - RQ_PRO_019"
           ids.nome: "Requisito de Projeto"
           req.instrução: "Em Fase: F0 - Código: C-01 - Objeto: Projeto - Requisito: Fase F0 da ficha (usa Phase)."
+          ghk.natureza: "Requisito de Projeto"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_PRO_022
@@ -4251,6 +4319,8 @@ Ontologia:
           ids.id: "BIM_BR - RQ_PRO_022"
           ids.nome: "Requisito de Projeto"
           req.instrução: "Em Fase: F1 - Código: C-01 - Objeto: Projeto - Requisito: Fase F1 da ficha (usa Phase)."
+          ghk.natureza: "Requisito de Projeto"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_PRO_025
@@ -4270,6 +4340,8 @@ Ontologia:
           ids.id: "BIM_BR - RQ_PRO_025"
           ids.nome: "Requisito de Projeto"
           req.instrução: "Em Fase: F2 - Código: C-01 - Objeto: Projeto - Requisito: Fase F2 da ficha (usa Phase)."
+          ghk.natureza: "Requisito de Projeto"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_PRO_028
@@ -4289,6 +4361,8 @@ Ontologia:
           ids.id: "BIM_BR - RQ_PRO_028"
           ids.nome: "Requisito de Projeto"
           req.instrução: "Em Fase: F3 - Código: C-01 - Objeto: Projeto - Requisito: Fase F3 da ficha (usa Phase)."
+          ghk.natureza: "Requisito de Projeto"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_PRO_031
@@ -4308,6 +4382,8 @@ Ontologia:
           ids.id: "BIM_BR - RQ_PRO_031"
           ids.nome: "Requisito de Projeto"
           req.instrução: "Em Fase: F4 - Código: C-01 - Objeto: Projeto - Requisito: Fase F4 da ficha (usa Phase)."
+          ghk.natureza: "Requisito de Projeto"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_PRO_034
@@ -4327,6 +4403,8 @@ Ontologia:
           ids.id: "BIM_BR - RQ_PRO_034"
           ids.nome: "Requisito de Projeto"
           req.instrução: "Em Fase: F5 - Código: C-01 - Objeto: Projeto - Requisito: Fase F5 da ficha (usa Phase)."
+          ghk.natureza: "Requisito de Projeto"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_PRO_037
@@ -4346,6 +4424,8 @@ Ontologia:
           ids.id: "BIM_BR - RQ_PRO_037"
           ids.nome: "Requisito de Projeto"
           req.instrução: "Em Fase: F6 - Código: C-01 - Objeto: Projeto - Requisito: Fase F6 da ficha (usa Phase)."
+          ghk.natureza: "Requisito de Projeto"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_PRO_040
@@ -4365,6 +4445,8 @@ Ontologia:
           ids.id: "BIM_BR - RQ_PRO_040"
           ids.nome: "Requisito de Projeto"
           req.instrução: "Em Fase: F7 - Código: C-01 - Objeto: Projeto - Requisito: Fase F7 da ficha (usa Phase)."
+          ghk.natureza: "Requisito de Projeto"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_PRO_041
@@ -4388,6 +4470,8 @@ Ontologia:
           req.propriedade.nome: "[ Contrato-Tipo : Contrato-Num : ART : RRT ]"
           req.propriedade.tipo: "[ IFCLABEL : IFCIDENTIFIER : IFCIDENTIFIER : IFCIDENTIFIER ]"
           req.propriedade.valor: "[ TipodeContrato : Regex (Contrato)-[A-Z]{2}-[A-Z0-9]{5,12} : Regex (ART)-[A-Z]{2}-[A-Z0-9]{5,12} : Regex (RRT)-[A-Z]{2}-[A-Z0-9]{5,12} ]"
+          ghk.natureza: "Requisito de Projeto"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_PRO_042
@@ -4411,6 +4495,8 @@ Ontologia:
           req.propriedade.nome: "[ Contrato-Tipo : Contrato-Num : ART : RRT ]"
           req.propriedade.tipo: "[ IFCLABEL : IFCIDENTIFIER : IFCIDENTIFIER : IFCIDENTIFIER ]"
           req.propriedade.valor: "[ TipodeContrato : Regex (Contrato)-[A-Z]{2}-[A-Z0-9]{5,12} : Regex (ART)-[A-Z]{2}-[A-Z0-9]{5,12} : Regex (RRT)-[A-Z]{2}-[A-Z0-9]{5,12} ]"
+          ghk.natureza: "Requisito de Projeto"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_PRO_043
@@ -4434,6 +4520,8 @@ Ontologia:
           req.propriedade.nome: "[ Contrato-Tipo : Contrato-Num : ART : RRT ]"
           req.propriedade.tipo: "[ IFCLABEL : IFCIDENTIFIER : IFCIDENTIFIER : IFCIDENTIFIER ]"
           req.propriedade.valor: "[ TipodeContrato : Regex (Contrato)-[A-Z]{2}-[A-Z0-9]{5,12} : Regex (ART)-[A-Z]{2}-[A-Z0-9]{5,12} : Regex (RRT)-[A-Z]{2}-[A-Z0-9]{5,12} ]"
+          ghk.natureza: "Requisito de Projeto"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_PRO_044
@@ -4457,6 +4545,8 @@ Ontologia:
           req.propriedade.nome: "[ Contrato-Tipo : Contrato-Num : ART : RRT ]"
           req.propriedade.tipo: "[ IFCLABEL : IFCIDENTIFIER : IFCIDENTIFIER : IFCIDENTIFIER ]"
           req.propriedade.valor: "[ TipodeContrato : Regex (Contrato)-[A-Z]{2}-[A-Z0-9]{5,12} : Regex (ART)-[A-Z]{2}-[A-Z0-9]{5,12} : Regex (RRT)-[A-Z]{2}-[A-Z0-9]{5,12} ]"
+          ghk.natureza: "Requisito de Projeto"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_PRO_045
@@ -4480,6 +4570,8 @@ Ontologia:
           req.propriedade.nome: "[ Contrato-Tipo : Contrato-Num : ART : RRT ]"
           req.propriedade.tipo: "[ IFCLABEL : IFCIDENTIFIER : IFCIDENTIFIER : IFCIDENTIFIER ]"
           req.propriedade.valor: "[ TipodeContrato : Regex (Contrato)-[A-Z]{2}-[A-Z0-9]{5,12} : Regex (ART)-[A-Z]{2}-[A-Z0-9]{5,12} : Regex (RRT)-[A-Z]{2}-[A-Z0-9]{5,12} ]"
+          ghk.natureza: "Requisito de Projeto"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_PRO_046
@@ -4503,6 +4595,8 @@ Ontologia:
           req.propriedade.nome: "[ Contrato-Tipo : Contrato-Num : ART : RRT ]"
           req.propriedade.tipo: "[ IFCLABEL : IFCIDENTIFIER : IFCIDENTIFIER : IFCIDENTIFIER ]"
           req.propriedade.valor: "[ TipodeContrato : Regex (Contrato)-[A-Z]{2}-[A-Z0-9]{5,12} : Regex (ART)-[A-Z]{2}-[A-Z0-9]{5,12} : Regex (RRT)-[A-Z]{2}-[A-Z0-9]{5,12} ]"
+          ghk.natureza: "Requisito de Projeto"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_PRO_047
@@ -4526,6 +4620,8 @@ Ontologia:
           req.propriedade.nome: "[ Contrato-Tipo : Contrato-Num : ART : RRT ]"
           req.propriedade.tipo: "[ IFCLABEL : IFCIDENTIFIER : IFCIDENTIFIER : IFCIDENTIFIER ]"
           req.propriedade.valor: "[ TipodeContrato : Regex (Contrato)-[A-Z]{2}-[A-Z0-9]{5,12} : Regex (ART)-[A-Z]{2}-[A-Z0-9]{5,12} : Regex (RRT)-[A-Z]{2}-[A-Z0-9]{5,12} ]"
+          ghk.natureza: "Requisito de Projeto"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_PRO_048
@@ -4549,6 +4645,8 @@ Ontologia:
           req.propriedade.nome: "[ Contrato-Tipo : Contrato-Num : ART : RRT ]"
           req.propriedade.tipo: "[ IFCLABEL : IFCIDENTIFIER : IFCIDENTIFIER : IFCIDENTIFIER ]"
           req.propriedade.valor: "[ TipodeContrato : Regex (Contrato)-[A-Z]{2}-[A-Z0-9]{5,12} : Regex (ART)-[A-Z]{2}-[A-Z0-9]{5,12} : Regex (RRT)-[A-Z]{2}-[A-Z0-9]{5,12} ]"
+          ghk.natureza: "Requisito de Projeto"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_PRO_049
@@ -4570,6 +4668,8 @@ Ontologia:
           req.propriedade.nome: "ProjectType"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ MODIFICATION :  NEWBUILD : OPERATIONMAINTENANCE : RENOVATION : REPAIR ]"
+          ghk.natureza: "Requisito de Projeto"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_PRO_050
@@ -4591,6 +4691,8 @@ Ontologia:
           req.propriedade.nome: "ProjectType"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ MODIFICATION :  NEWBUILD : OPERATIONMAINTENANCE : RENOVATION : REPAIR ]"
+          ghk.natureza: "Requisito de Projeto"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_PRO_051
@@ -4612,6 +4714,8 @@ Ontologia:
           req.propriedade.nome: "ProjectType"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ MODIFICATION :  NEWBUILD : OPERATIONMAINTENANCE : RENOVATION : REPAIR ]"
+          ghk.natureza: "Requisito de Projeto"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_PRO_052
@@ -4633,6 +4737,8 @@ Ontologia:
           req.propriedade.nome: "ProjectType"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ MODIFICATION :  NEWBUILD : OPERATIONMAINTENANCE : RENOVATION : REPAIR ]"
+          ghk.natureza: "Requisito de Projeto"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_PRO_053
@@ -4654,6 +4760,8 @@ Ontologia:
           req.propriedade.nome: "ProjectType"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ MODIFICATION :  NEWBUILD : OPERATIONMAINTENANCE : RENOVATION : REPAIR ]"
+          ghk.natureza: "Requisito de Projeto"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_PRO_054
@@ -4675,6 +4783,8 @@ Ontologia:
           req.propriedade.nome: "ProjectType"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ MODIFICATION :  NEWBUILD : OPERATIONMAINTENANCE : RENOVATION : REPAIR ]"
+          ghk.natureza: "Requisito de Projeto"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_PRO_055
@@ -4696,6 +4806,8 @@ Ontologia:
           req.propriedade.nome: "ProjectType"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ MODIFICATION :  NEWBUILD : OPERATIONMAINTENANCE : RENOVATION : REPAIR ]"
+          ghk.natureza: "Requisito de Projeto"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_PRO_056
@@ -4717,6 +4829,8 @@ Ontologia:
           req.propriedade.nome: "ProjectType"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ MODIFICATION :  NEWBUILD : OPERATIONMAINTENANCE : RENOVATION : REPAIR ]"
+          ghk.natureza: "Requisito de Projeto"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_PRO_057
@@ -4738,6 +4852,8 @@ Ontologia:
           ids.id: "BIM_BR - RQ_PRO_057"
           ids.nome: "Requisito de Projeto"
           req.instrução: "Em Fase: F0 - Código: C-01 - Objeto: Projeto - Requisito: Unidades em Sistema métrico - SI metros"
+          ghk.natureza: "Requisito de Projeto"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_PRO_058
@@ -4759,6 +4875,8 @@ Ontologia:
           ids.id: "BIM_BR - RQ_PRO_058"
           ids.nome: "Requisito de Projeto"
           req.instrução: "Em Fase: F1 - Código: C-01 - Objeto: Projeto - Requisito: Unidades em Sistema métrico - SI metros"
+          ghk.natureza: "Requisito de Projeto"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_PRO_059
@@ -4780,6 +4898,8 @@ Ontologia:
           ids.id: "BIM_BR - RQ_PRO_059"
           ids.nome: "Requisito de Projeto"
           req.instrução: "Em Fase: F2 - Código: C-01 - Objeto: Projeto - Requisito: Unidades em Sistema métrico - SI metros"
+          ghk.natureza: "Requisito de Projeto"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_PRO_060
@@ -4801,6 +4921,8 @@ Ontologia:
           ids.id: "BIM_BR - RQ_PRO_060"
           ids.nome: "Requisito de Projeto"
           req.instrução: "Em Fase: F3 - Código: C-01 - Objeto: Projeto - Requisito: Unidades em Sistema métrico - SI metros"
+          ghk.natureza: "Requisito de Projeto"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_PRO_061
@@ -4822,6 +4944,8 @@ Ontologia:
           ids.id: "BIM_BR - RQ_PRO_061"
           ids.nome: "Requisito de Projeto"
           req.instrução: "Em Fase: F4 - Código: C-01 - Objeto: Projeto - Requisito: Unidades em Sistema métrico - SI metros"
+          ghk.natureza: "Requisito de Projeto"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_PRO_062
@@ -4843,6 +4967,8 @@ Ontologia:
           ids.id: "BIM_BR - RQ_PRO_062"
           ids.nome: "Requisito de Projeto"
           req.instrução: "Em Fase: F5 - Código: C-01 - Objeto: Projeto - Requisito: Unidades em Sistema métrico - SI metros"
+          ghk.natureza: "Requisito de Projeto"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_PRO_063
@@ -4864,6 +4990,8 @@ Ontologia:
           ids.id: "BIM_BR - RQ_PRO_063"
           ids.nome: "Requisito de Projeto"
           req.instrução: "Em Fase: F6 - Código: C-01 - Objeto: Projeto - Requisito: Unidades em Sistema métrico - SI metros"
+          ghk.natureza: "Requisito de Projeto"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_PRO_064
@@ -4885,6 +5013,8 @@ Ontologia:
           ids.id: "BIM_BR - RQ_PRO_064"
           ids.nome: "Requisito de Projeto"
           req.instrução: "Em Fase: F7 - Código: C-01 - Objeto: Projeto - Requisito: Unidades em Sistema métrico - SI metros"
+          ghk.natureza: "Requisito de Projeto"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_PRO_065
@@ -4906,6 +5036,8 @@ Ontologia:
           ids.id: "BIM_BR - RQ_PRO_065"
           ids.nome: "Requisito de Projeto"
           req.instrução: "Em Fase: F0 - Código: C-01 - Objeto: Projeto - Requisito: Unidades em Sistema métrico - SI metros quadrados"
+          ghk.natureza: "Requisito de Projeto"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_PRO_066
@@ -4927,6 +5059,8 @@ Ontologia:
           ids.id: "BIM_BR - RQ_PRO_066"
           ids.nome: "Requisito de Projeto"
           req.instrução: "Em Fase: F1 - Código: C-01 - Objeto: Projeto - Requisito: Unidades em Sistema métrico - SI metros quadrados"
+          ghk.natureza: "Requisito de Projeto"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_PRO_067
@@ -4948,6 +5082,8 @@ Ontologia:
           ids.id: "BIM_BR - RQ_PRO_067"
           ids.nome: "Requisito de Projeto"
           req.instrução: "Em Fase: F2 - Código: C-01 - Objeto: Projeto - Requisito: Unidades em Sistema métrico - SI metros quadrados"
+          ghk.natureza: "Requisito de Projeto"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_PRO_068
@@ -4969,6 +5105,8 @@ Ontologia:
           ids.id: "BIM_BR - RQ_PRO_068"
           ids.nome: "Requisito de Projeto"
           req.instrução: "Em Fase: F3 - Código: C-01 - Objeto: Projeto - Requisito: Unidades em Sistema métrico - SI metros quadrados"
+          ghk.natureza: "Requisito de Projeto"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_PRO_069
@@ -4990,6 +5128,8 @@ Ontologia:
           ids.id: "BIM_BR - RQ_PRO_069"
           ids.nome: "Requisito de Projeto"
           req.instrução: "Em Fase: F4 - Código: C-01 - Objeto: Projeto - Requisito: Unidades em Sistema métrico - SI metros quadrados"
+          ghk.natureza: "Requisito de Projeto"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_PRO_070
@@ -5011,6 +5151,8 @@ Ontologia:
           ids.id: "BIM_BR - RQ_PRO_070"
           ids.nome: "Requisito de Projeto"
           req.instrução: "Em Fase: F5 - Código: C-01 - Objeto: Projeto - Requisito: Unidades em Sistema métrico - SI metros quadrados"
+          ghk.natureza: "Requisito de Projeto"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_PRO_071
@@ -5032,6 +5174,8 @@ Ontologia:
           ids.id: "BIM_BR - RQ_PRO_071"
           ids.nome: "Requisito de Projeto"
           req.instrução: "Em Fase: F6 - Código: C-01 - Objeto: Projeto - Requisito: Unidades em Sistema métrico - SI metros quadrados"
+          ghk.natureza: "Requisito de Projeto"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_PRO_072
@@ -5053,6 +5197,8 @@ Ontologia:
           ids.id: "BIM_BR - RQ_PRO_072"
           ids.nome: "Requisito de Projeto"
           req.instrução: "Em Fase: F7 - Código: C-01 - Objeto: Projeto - Requisito: Unidades em Sistema métrico - SI metros quadrados"
+          ghk.natureza: "Requisito de Projeto"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_PRO_073
@@ -5074,6 +5220,8 @@ Ontologia:
           ids.id: "BIM_BR - RQ_PRO_073"
           ids.nome: "Requisito de Projeto"
           req.instrução: "Em Fase: F0 - Código: C-01 - Objeto: Projeto - Requisito: Unidades em Sistema métrico - SI metros cúbicos"
+          ghk.natureza: "Requisito de Projeto"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_PRO_074
@@ -5095,6 +5243,8 @@ Ontologia:
           ids.id: "BIM_BR - RQ_PRO_074"
           ids.nome: "Requisito de Projeto"
           req.instrução: "Em Fase: F1 - Código: C-01 - Objeto: Projeto - Requisito: Unidades em Sistema métrico - SI metros cúbicos"
+          ghk.natureza: "Requisito de Projeto"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_PRO_075
@@ -5116,6 +5266,8 @@ Ontologia:
           ids.id: "BIM_BR - RQ_PRO_075"
           ids.nome: "Requisito de Projeto"
           req.instrução: "Em Fase: F2 - Código: C-01 - Objeto: Projeto - Requisito: Unidades em Sistema métrico - SI metros cúbicos"
+          ghk.natureza: "Requisito de Projeto"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_PRO_076
@@ -5137,6 +5289,8 @@ Ontologia:
           ids.id: "BIM_BR - RQ_PRO_076"
           ids.nome: "Requisito de Projeto"
           req.instrução: "Em Fase: F3 - Código: C-01 - Objeto: Projeto - Requisito: Unidades em Sistema métrico - SI metros cúbicos"
+          ghk.natureza: "Requisito de Projeto"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_PRO_077
@@ -5158,6 +5312,8 @@ Ontologia:
           ids.id: "BIM_BR - RQ_PRO_077"
           ids.nome: "Requisito de Projeto"
           req.instrução: "Em Fase: F4 - Código: C-01 - Objeto: Projeto - Requisito: Unidades em Sistema métrico - SI metros cúbicos"
+          ghk.natureza: "Requisito de Projeto"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_PRO_078
@@ -5179,6 +5335,8 @@ Ontologia:
           ids.id: "BIM_BR - RQ_PRO_078"
           ids.nome: "Requisito de Projeto"
           req.instrução: "Em Fase: F5 - Código: C-01 - Objeto: Projeto - Requisito: Unidades em Sistema métrico - SI metros cúbicos"
+          ghk.natureza: "Requisito de Projeto"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_PRO_079
@@ -5200,6 +5358,8 @@ Ontologia:
           ids.id: "BIM_BR - RQ_PRO_079"
           ids.nome: "Requisito de Projeto"
           req.instrução: "Em Fase: F6 - Código: C-01 - Objeto: Projeto - Requisito: Unidades em Sistema métrico - SI metros cúbicos"
+          ghk.natureza: "Requisito de Projeto"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_PRO_080
@@ -5221,6 +5381,8 @@ Ontologia:
           ids.id: "BIM_BR - RQ_PRO_080"
           ids.nome: "Requisito de Projeto"
           req.instrução: "Em Fase: F7 - Código: C-01 - Objeto: Projeto - Requisito: Unidades em Sistema métrico - SI metros cúbicos"
+          ghk.natureza: "Requisito de Projeto"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: BR_Req_de_Terreno
@@ -5232,6 +5394,8 @@ Ontologia:
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSITE"
           ids.id: "BIM_BR - BR_Req_de_Terreno"
+          ghk.natureza: "Requisitos de Terreno"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_TER_001
@@ -5249,6 +5413,8 @@ Ontologia:
           ids.id: "BIM_BR - RQ_TER_001"
           ids.nome: "Requisito de Terreno"
           req.instrução: "Em Fase: F1 - Código: C-02 - Objeto: Terreno - Requisito: Name"
+          ghk.natureza: "Requisito de Terreno"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_TER_002
@@ -5266,6 +5432,8 @@ Ontologia:
           ids.id: "BIM_BR - RQ_TER_002"
           ids.nome: "Requisito de Terreno"
           req.instrução: "Em Fase: F2 - Código: C-02 - Objeto: Terreno - Requisito: Name"
+          ghk.natureza: "Requisito de Terreno"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_TER_003
@@ -5283,6 +5451,8 @@ Ontologia:
           ids.id: "BIM_BR - RQ_TER_003"
           ids.nome: "Requisito de Terreno"
           req.instrução: "Em Fase: F3 - Código: C-02 - Objeto: Terreno - Requisito: Name"
+          ghk.natureza: "Requisito de Terreno"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_TER_004
@@ -5300,6 +5470,8 @@ Ontologia:
           ids.id: "BIM_BR - RQ_TER_004"
           ids.nome: "Requisito de Terreno"
           req.instrução: "Em Fase: F4 - Código: C-02 - Objeto: Terreno - Requisito: Name"
+          ghk.natureza: "Requisito de Terreno"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_TER_005
@@ -5317,6 +5489,8 @@ Ontologia:
           ids.id: "BIM_BR - RQ_TER_005"
           ids.nome: "Requisito de Terreno"
           req.instrução: "Em Fase: F5 - Código: C-02 - Objeto: Terreno - Requisito: Name"
+          ghk.natureza: "Requisito de Terreno"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_TER_006
@@ -5334,6 +5508,8 @@ Ontologia:
           ids.id: "BIM_BR - RQ_TER_006"
           ids.nome: "Requisito de Terreno"
           req.instrução: "Em Fase: F6 - Código: C-02 - Objeto: Terreno - Requisito: Name"
+          ghk.natureza: "Requisito de Terreno"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_TER_007
@@ -5351,6 +5527,8 @@ Ontologia:
           ids.id: "BIM_BR - RQ_TER_007"
           ids.nome: "Requisito de Terreno"
           req.instrução: "Em Fase: F7 - Código: C-02 - Objeto: Terreno - Requisito: Name"
+          ghk.natureza: "Requisito de Terreno"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_TER_008
@@ -5372,6 +5550,8 @@ Ontologia:
           req.propriedade.nome: "[ Country : Region : Town : PostalCode : AddressLines ]"
           req.dado.tipo: "[ IFCLABEL : IFCLABEL : IFCLABEL : IFCLABEL : IFCLABEL ]"
           req.propriedade.valor: "[ BR : RJ : Rio de Janeiro : 21941-909 : Athos da Silveira Ramos, 149 ]"
+          ghk.natureza: "Requisito de Terreno"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_TER_009
@@ -5393,6 +5573,8 @@ Ontologia:
           req.propriedade.nome: "[ Country : Region : Town : PostalCode : AddressLines ]"
           req.dado.tipo: "[ IFCLABEL : IFCLABEL : IFCLABEL : IFCLABEL : IFCLABEL ]"
           req.propriedade.valor: "[ BR : RJ : Rio de Janeiro : 21941-909 : Athos da Silveira Ramos, 149 ]"
+          ghk.natureza: "Requisito de Terreno"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_TER_010
@@ -5414,6 +5596,8 @@ Ontologia:
           req.propriedade.nome: "[ Country : Region : Town : PostalCode : AddressLines ]"
           req.dado.tipo: "[ IFCLABEL : IFCLABEL : IFCLABEL : IFCLABEL : IFCLABEL ]"
           req.propriedade.valor: "[ BR : RJ : Rio de Janeiro : 21941-909 : Athos da Silveira Ramos, 149 ]"
+          ghk.natureza: "Requisito de Terreno"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_TER_011
@@ -5435,6 +5619,8 @@ Ontologia:
           req.propriedade.nome: "[ Country : Region : Town : PostalCode : AddressLines ]"
           req.dado.tipo: "[ IFCLABEL : IFCLABEL : IFCLABEL : IFCLABEL : IFCLABEL ]"
           req.propriedade.valor: "[ BR : RJ : Rio de Janeiro : 21941-909 : Athos da Silveira Ramos, 149 ]"
+          ghk.natureza: "Requisito de Terreno"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_TER_012
@@ -5456,6 +5642,8 @@ Ontologia:
           req.propriedade.nome: "[ Country : Region : Town : PostalCode : AddressLines ]"
           req.dado.tipo: "[ IFCLABEL : IFCLABEL : IFCLABEL : IFCLABEL : IFCLABEL ]"
           req.propriedade.valor: "[ BR : RJ : Rio de Janeiro : 21941-909 : Athos da Silveira Ramos, 149 ]"
+          ghk.natureza: "Requisito de Terreno"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_TER_013
@@ -5477,6 +5665,8 @@ Ontologia:
           req.propriedade.nome: "[ Country : Region : Town : PostalCode : AddressLines ]"
           req.dado.tipo: "[ IFCLABEL : IFCLABEL : IFCLABEL : IFCLABEL : IFCLABEL ]"
           req.propriedade.valor: "[ BR : RJ : Rio de Janeiro : 21941-909 : Athos da Silveira Ramos, 149 ]"
+          ghk.natureza: "Requisito de Terreno"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_TER_014
@@ -5498,6 +5688,8 @@ Ontologia:
           req.propriedade.nome: "[ Country : Region : Town : PostalCode : AddressLines ]"
           req.dado.tipo: "[ IFCLABEL : IFCLABEL : IFCLABEL : IFCLABEL : IFCLABEL ]"
           req.propriedade.valor: "[ BR : RJ : Rio de Janeiro : 21941-909 : Athos da Silveira Ramos, 149 ]"
+          ghk.natureza: "Requisito de Terreno"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_TER_015
@@ -5519,6 +5711,8 @@ Ontologia:
           req.propriedade.nome: "[ Country : Region : Town : PostalCode : AddressLines ]"
           req.dado.tipo: "[ IFCLABEL : IFCLABEL : IFCLABEL : IFCLABEL : IFCLABEL ]"
           req.propriedade.valor: "[ BR : RJ : Rio de Janeiro : 21941-909 : Athos da Silveira Ramos, 149 ]"
+          ghk.natureza: "Requisito de Terreno"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_TER_016
@@ -5536,6 +5730,8 @@ Ontologia:
           ids.id: "BIM_BR - RQ_TER_016"
           ids.nome: "Requisito de Terreno"
           req.instrução: "Em Fase: F0 - Código: C-02 - Objeto: Terreno - Requisito: G·3D·A"
+          ghk.natureza: "Requisito de Terreno"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_TER_017
@@ -5553,6 +5749,8 @@ Ontologia:
           ids.id: "BIM_BR - RQ_TER_017"
           ids.nome: "Requisito de Terreno"
           req.instrução: "Em Fase: F1 - Código: C-02 - Objeto: Terreno - Requisito: G·3D·A"
+          ghk.natureza: "Requisito de Terreno"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_TER_018
@@ -5570,6 +5768,8 @@ Ontologia:
           ids.id: "BIM_BR - RQ_TER_018"
           ids.nome: "Requisito de Terreno"
           req.instrução: "Em Fase: F2 - Código: C-02 - Objeto: Terreno - Requisito: G·3D·A"
+          ghk.natureza: "Requisito de Terreno"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_TER_019
@@ -5587,6 +5787,8 @@ Ontologia:
           ids.id: "BIM_BR - RQ_TER_019"
           ids.nome: "Requisito de Terreno"
           req.instrução: "Em Fase: F3 - Código: C-02 - Objeto: Terreno - Requisito: G·3D·A"
+          ghk.natureza: "Requisito de Terreno"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_TER_020
@@ -5604,6 +5806,8 @@ Ontologia:
           ids.id: "BIM_BR - RQ_TER_020"
           ids.nome: "Requisito de Terreno"
           req.instrução: "Em Fase: F4 - Código: C-02 - Objeto: Terreno - Requisito: E·3D·A"
+          ghk.natureza: "Requisito de Terreno"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_TER_021
@@ -5621,6 +5825,8 @@ Ontologia:
           ids.id: "BIM_BR - RQ_TER_021"
           ids.nome: "Requisito de Terreno"
           req.instrução: "Em Fase: F5 - Código: C-02 - Objeto: Terreno - Requisito: E·3D·A"
+          ghk.natureza: "Requisito de Terreno"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_TER_022
@@ -5638,6 +5844,8 @@ Ontologia:
           ids.id: "BIM_BR - RQ_TER_022"
           ids.nome: "Requisito de Terreno"
           req.instrução: "Em Fase: F6 - Código: C-02 - Objeto: Terreno - Requisito: E·3D·A"
+          ghk.natureza: "Requisito de Terreno"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_TER_023
@@ -5655,6 +5863,8 @@ Ontologia:
           ids.id: "BIM_BR - RQ_TER_023"
           ids.nome: "Requisito de Terreno"
           req.instrução: "Em Fase: F7 - Código: C-02 - Objeto: Terreno - Requisito: E·3D·A"
+          ghk.natureza: "Requisito de Terreno"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: BR_Req_de_GIS
@@ -5669,6 +5879,8 @@ Ontologia:
           ids.id: "BIM_BR - BR_Req_de_GIS"
           ids.nome: "Requisitos de Georreferenciamento"
           req.instrução: "Conteiner de especificação do Georreferenciamento do Terreno. Em Fase de Revisão."
+          ghk.natureza: "Requisitos de Georreferenciamento"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_GIS_001
@@ -5689,6 +5901,8 @@ Ontologia:
           ids.id: "BIM_BR - RQ_GIS_001"
           ids.nome: "Requisito de Georreferenciamento"
           req.instrução: "Em Fase: F0 - Código: C-02 - Objeto: Terreno - Requisito: RefLatitude, RefLongitude, RefElevation."
+          ghk.natureza: "Requisito de Georreferenciamento"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_GIS_002
@@ -5709,6 +5923,8 @@ Ontologia:
           ids.id: "BIM_BR - RQ_GIS_002"
           ids.nome: "Requisito de Georreferenciamento"
           req.instrução: "Em Fase: F1 - Código: C-02 - Objeto: Terreno - Requisito: RefLatitude, RefLongitude, RefElevation."
+          ghk.natureza: "Requisito de Georreferenciamento"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_GIS_003
@@ -5729,6 +5945,8 @@ Ontologia:
           ids.id: "BIM_BR - RQ_GIS_003"
           ids.nome: "Requisito de Georreferenciamento"
           req.instrução: "Em Fase: F2 - Código: C-02 - Objeto: Terreno - Requisito: RefLatitude, RefLongitude, RefElevation."
+          ghk.natureza: "Requisito de Georreferenciamento"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_GIS_004
@@ -5749,6 +5967,8 @@ Ontologia:
           ids.id: "BIM_BR - RQ_GIS_004"
           ids.nome: "Requisito de Georreferenciamento"
           req.instrução: "Em Fase: F3 - Código: C-02 - Objeto: Terreno - Requisito: RefLatitude, RefLongitude, RefElevation."
+          ghk.natureza: "Requisito de Georreferenciamento"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_GIS_005
@@ -5769,6 +5989,8 @@ Ontologia:
           ids.id: "BIM_BR - RQ_GIS_005"
           ids.nome: "Requisito de Georreferenciamento"
           req.instrução: "Em Fase: F4 - Código: C-02 - Objeto: Terreno - Requisito: RefLatitude, RefLongitude, RefElevation."
+          ghk.natureza: "Requisito de Georreferenciamento"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_GIS_006
@@ -5789,6 +6011,8 @@ Ontologia:
           ids.id: "BIM_BR - RQ_GIS_006"
           ids.nome: "Requisito de Georreferenciamento"
           req.instrução: "Em Fase: F5 - Código: C-02 - Objeto: Terreno - Requisito: RefLatitude, RefLongitude, RefElevation."
+          ghk.natureza: "Requisito de Georreferenciamento"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_GIS_007
@@ -5809,6 +6033,8 @@ Ontologia:
           ids.id: "BIM_BR - RQ_GIS_007"
           ids.nome: "Requisito de Georreferenciamento"
           req.instrução: "Em Fase: F6 - Código: C-02 - Objeto: Terreno - Requisito: RefLatitude, RefLongitude, RefElevation."
+          ghk.natureza: "Requisito de Georreferenciamento"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_GIS_008
@@ -5829,6 +6055,8 @@ Ontologia:
           ids.id: "BIM_BR - RQ_GIS_008"
           ids.nome: "Requisito de Georreferenciamento"
           req.instrução: "Em Fase: F7 - Código: C-02 - Objeto: Terreno - Requisito: RefLatitude, RefLongitude, RefElevation."
+          ghk.natureza: "Requisito de Georreferenciamento"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_GIS_009
@@ -5848,6 +6076,8 @@ Ontologia:
           ids.id: "BIM_BR - RQ_GIS_009"
           ids.nome: "Requisito de Georreferenciamento"
           req.instrução: "Em Fase: F3 - Código: C-02 - Objeto: Terreno - Requisito: Cota elevação obrigatória. Coordenadas Norte e Leste obrigatórias. Escala Opcional."
+          ghk.natureza: "Requisito de Georreferenciamento"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_GIS_010
@@ -5867,6 +6097,8 @@ Ontologia:
           ids.id: "BIM_BR - RQ_GIS_010"
           ids.nome: "Requisito de Georreferenciamento"
           req.instrução: "Em Fase: F4 - Código: C-02 - Objeto: Terreno - Requisito: Cota elevação obrigatória. Coordenadas Norte e Leste obrigatórias. Escala Opcional."
+          ghk.natureza: "Requisito de Georreferenciamento"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_GIS_011
@@ -5886,6 +6118,8 @@ Ontologia:
           ids.id: "BIM_BR - RQ_GIS_011"
           ids.nome: "Requisito de Georreferenciamento"
           req.instrução: "Em Fase: F5 - Código: C-02 - Objeto: Terreno - Requisito: Cota elevação obrigatória. Coordenadas Norte e Leste obrigatórias. Escala Opcional."
+          ghk.natureza: "Requisito de Georreferenciamento"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_GIS_012
@@ -5905,6 +6139,8 @@ Ontologia:
           ids.id: "BIM_BR - RQ_GIS_012"
           ids.nome: "Requisito de Georreferenciamento"
           req.instrução: "Em Fase: F6 - Código: C-02 - Objeto: Terreno - Requisito: Cota elevação obrigatória. Coordenadas Norte e Leste obrigatórias. Escala Opcional."
+          ghk.natureza: "Requisito de Georreferenciamento"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_GIS_013
@@ -5924,6 +6160,8 @@ Ontologia:
           ids.id: "BIM_BR - RQ_GIS_013"
           ids.nome: "Requisito de Georreferenciamento"
           req.instrução: "Em Fase: F7 - Código: C-02 - Objeto: Terreno - Requisito: Cota elevação obrigatória. Coordenadas Norte e Leste obrigatórias. Escala Opcional."
+          ghk.natureza: "Requisito de Georreferenciamento"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_GIS_014
@@ -5943,6 +6181,8 @@ Ontologia:
           ids.id: "BIM_BR - RQ_GIS_014"
           ids.nome: "Requisito de Georreferenciamento"
           req.instrução: "Em Fase: F3 - Código: C-02 - Objeto: Terreno - Requisito: EPSG da zona UTM de Rio de Janeiro."
+          ghk.natureza: "Requisito de Georreferenciamento"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_GIS_015
@@ -5962,6 +6202,8 @@ Ontologia:
           ids.id: "BIM_BR - RQ_GIS_015"
           ids.nome: "Requisito de Georreferenciamento"
           req.instrução: "Em Fase: F4 - Código: C-02 - Objeto: Terreno - Requisito: EPSG da zona UTM de Rio de Janeiro."
+          ghk.natureza: "Requisito de Georreferenciamento"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_GIS_016
@@ -5981,6 +6223,8 @@ Ontologia:
           ids.id: "BIM_BR - RQ_GIS_016"
           ids.nome: "Requisito de Georreferenciamento"
           req.instrução: "Em Fase: F5 - Código: C-02 - Objeto: Terreno - Requisito: EPSG da zona UTM de Rio de Janeiro."
+          ghk.natureza: "Requisito de Georreferenciamento"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_GIS_017
@@ -6000,6 +6244,8 @@ Ontologia:
           ids.id: "BIM_BR - RQ_GIS_017"
           ids.nome: "Requisito de Georreferenciamento"
           req.instrução: "Em Fase: F6 - Código: C-02 - Objeto: Terreno - Requisito: EPSG da zona UTM de Rio de Janeiro."
+          ghk.natureza: "Requisito de Georreferenciamento"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_GIS_018
@@ -6019,6 +6265,8 @@ Ontologia:
           ids.id: "BIM_BR - RQ_GIS_018"
           ids.nome: "Requisito de Georreferenciamento"
           req.instrução: "Em Fase: F7 - Código: C-02 - Objeto: Terreno - Requisito: EPSG da zona UTM de Rio de Janeiro."
+          ghk.natureza: "Requisito de Georreferenciamento"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: BR_Req_de_Ambiente
@@ -6030,6 +6278,8 @@ Ontologia:
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSPACE"
           ids.id: "BIM_BR - BR_Req_de_Ambiente"
+          ghk.natureza: "Requisitos de Ambiente"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_AMB_001
@@ -6055,6 +6305,8 @@ Ontologia:
           req.propriedade.nome: "Height"
           req.dado.tipo: "IFCLENGTHMEASURE"
           req.propriedade.valor: "maior ou igual a 3.0"
+          ghk.natureza: "Requisito de Ambiente"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_AMB_003
@@ -6080,6 +6332,8 @@ Ontologia:
           req.propriedade.nome: "Height"
           req.dado.tipo: "IFCLENGTHMEASURE"
           req.propriedade.valor: "maior ou igual a 3.0"
+          ghk.natureza: "Requisito de Ambiente"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_AMB_006
@@ -6105,6 +6359,8 @@ Ontologia:
           req.propriedade.nome: "Height"
           req.dado.tipo: "IFCLENGTHMEASURE"
           req.propriedade.valor: "maior ou igual a 3.0"
+          ghk.natureza: "Requisito de Ambiente"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_AMB_009
@@ -6130,6 +6386,8 @@ Ontologia:
           req.propriedade.nome: "Height"
           req.dado.tipo: "IFCLENGTHMEASURE"
           req.propriedade.valor: "maior ou igual a 3.0"
+          ghk.natureza: "Requisito de Ambiente"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_AMB_012
@@ -6155,6 +6413,8 @@ Ontologia:
           req.propriedade.nome: "Height"
           req.dado.tipo: "IFCLENGTHMEASURE"
           req.propriedade.valor: "maior ou igual a 3.0"
+          ghk.natureza: "Requisito de Ambiente"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_AMB_002
@@ -6180,6 +6440,8 @@ Ontologia:
           req.propriedade.nome: "NetFloorArea"
           req.dado.tipo: "IFCAREAMEASURE"
           req.propriedade.valor: "maior ou igual a 9.0"
+          ghk.natureza: "Requisito de Ambiente"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_AMB_005
@@ -6205,6 +6467,8 @@ Ontologia:
           req.propriedade.nome: "NetFloorArea"
           req.dado.tipo: "IFCAREAMEASURE"
           req.propriedade.valor: "maior ou igual a 9.0"
+          ghk.natureza: "Requisito de Ambiente"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_AMB_008
@@ -6230,6 +6494,8 @@ Ontologia:
           req.propriedade.nome: "NetFloorArea"
           req.dado.tipo: "IFCAREAMEASURE"
           req.propriedade.valor: "maior ou igual a 9.0"
+          ghk.natureza: "Requisito de Ambiente"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_AMB_011
@@ -6255,6 +6521,8 @@ Ontologia:
           req.propriedade.nome: "NetFloorArea"
           req.dado.tipo: "IFCAREAMEASURE"
           req.propriedade.valor: "maior ou igual a 9.0"
+          ghk.natureza: "Requisito de Ambiente"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_AMB_004
@@ -6280,6 +6548,8 @@ Ontologia:
           req.propriedade.nome: "NetVolume"
           req.dado.tipo: "IFCVOLUMEMEASURE"
           req.propriedade.valor: "maior ou igual a 27.0"
+          ghk.natureza: "Requisito de Ambiente"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_AMB_007
@@ -6305,6 +6575,8 @@ Ontologia:
           req.propriedade.nome: "NetVolume"
           req.dado.tipo: "IFCVOLUMEMEASURE"
           req.propriedade.valor: "maior ou igual a 27.0"
+          ghk.natureza: "Requisito de Ambiente"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_AMB_010
@@ -6330,6 +6602,8 @@ Ontologia:
           req.propriedade.nome: "NetVolume"
           req.dado.tipo: "IFCVOLUMEMEASURE"
           req.propriedade.valor: "maior ou igual a 27.0"
+          ghk.natureza: "Requisito de Ambiente"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_AMB_013
@@ -6355,6 +6629,8 @@ Ontologia:
           req.propriedade.nome: "NetVolume"
           req.dado.tipo: "IFCVOLUMEMEASURE"
           req.propriedade.valor: "maior ou igual a 27.0"
+          ghk.natureza: "Requisito de Ambiente"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_AMB_014
@@ -6378,6 +6654,8 @@ Ontologia:
           req.propriedade.nome: "Reference"
           req.propriedade.tipo: "IFCIDENTIFIER"
           req.propriedade.valor: "Ver RQ-6.11"
+          ghk.natureza: "Requisito de Ambiente"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_AMB_015
@@ -6401,6 +6679,8 @@ Ontologia:
           req.propriedade.nome: "Reference"
           req.propriedade.tipo: "IFCIDENTIFIER"
           req.propriedade.valor: "Ver RQ-6.11"
+          ghk.natureza: "Requisito de Ambiente"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_AMB_016
@@ -6424,6 +6704,8 @@ Ontologia:
           req.propriedade.nome: "Reference"
           req.propriedade.tipo: "IFCIDENTIFIER"
           req.propriedade.valor: "Ver RQ-6.11"
+          ghk.natureza: "Requisito de Ambiente"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_AMB_017
@@ -6447,6 +6729,8 @@ Ontologia:
           req.propriedade.nome: "Reference"
           req.propriedade.tipo: "IFCIDENTIFIER"
           req.propriedade.valor: "Ver RQ-6.11"
+          ghk.natureza: "Requisito de Ambiente"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_AMB_018
@@ -6470,6 +6754,8 @@ Ontologia:
           req.propriedade.nome: "Reference"
           req.propriedade.tipo: "IFCIDENTIFIER"
           req.propriedade.valor: "Ver RQ-6.11"
+          ghk.natureza: "Requisito de Ambiente"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_AMB_019
@@ -6493,6 +6779,8 @@ Ontologia:
           req.propriedade.nome: "Reference"
           req.propriedade.tipo: "IFCIDENTIFIER"
           req.propriedade.valor: "Ver RQ-6.11"
+          ghk.natureza: "Requisito de Ambiente"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_AMB_020
@@ -6516,6 +6804,8 @@ Ontologia:
           req.propriedade.nome: "Reference"
           req.propriedade.tipo: "IFCIDENTIFIER"
           req.propriedade.valor: "Ver RQ-6.11"
+          ghk.natureza: "Requisito de Ambiente"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_AMB_021
@@ -6537,6 +6827,8 @@ Ontologia:
           ids.id: "BIM_BR - RQ_AMB_021"
           ids.nome: "Requisito de Ambiente"
           req.instrução: "Em Fase: F2 - Código: C-03 - Objeto: Classificação do Ambiente (ABNT 4A)."
+          ghk.natureza: "Requisito de Ambiente"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_AMB_022
@@ -6558,6 +6850,8 @@ Ontologia:
           ids.id: "BIM_BR - RQ_AMB_022"
           ids.nome: "Requisito de Ambiente"
           req.instrução: "Em Fase: F3 - Código: C-03 - Objeto: Classificação do Ambiente (ABNT 4A)."
+          ghk.natureza: "Requisito de Ambiente"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_AMB_023
@@ -6579,6 +6873,8 @@ Ontologia:
           ids.id: "BIM_BR - RQ_AMB_023"
           ids.nome: "Requisito de Ambiente"
           req.instrução: "Em Fase: F4 - Código: C-03 - Objeto: Classificação do Ambiente (ABNT 4A)."
+          ghk.natureza: "Requisito de Ambiente"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_AMB_024
@@ -6600,6 +6896,8 @@ Ontologia:
           ids.id: "BIM_BR - RQ_AMB_024"
           ids.nome: "Requisito de Ambiente"
           req.instrução: "Em Fase: F5 - Código: C-03 - Objeto: Classificação do Ambiente (ABNT 4A)."
+          ghk.natureza: "Requisito de Ambiente"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_AMB_025
@@ -6621,6 +6919,8 @@ Ontologia:
           ids.id: "BIM_BR - RQ_AMB_025"
           ids.nome: "Requisito de Ambiente"
           req.instrução: "Em Fase: F6 - Código: C-03 - Objeto: Classificação do Ambiente (ABNT 4A)."
+          ghk.natureza: "Requisito de Ambiente"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_AMB_026
@@ -6642,6 +6942,8 @@ Ontologia:
           ids.id: "BIM_BR - RQ_AMB_026"
           ids.nome: "Requisito de Ambiente"
           req.instrução: "Em Fase: F7 - Código: C-03 - Objeto: Classificação do Ambiente (ABNT 4A)."
+          ghk.natureza: "Requisito de Ambiente"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: BR_Req_de_Edificação
@@ -6653,6 +6955,8 @@ Ontologia:
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCBUILDING"
           ids.id: "BIM_BR - BR_Req_de_Edificação"
+          ghk.natureza: "Requisitos do Prédio"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_EDI_001
@@ -6672,6 +6976,8 @@ Ontologia:
           ids.id: "BIM_BR - RQ_EDI_001"
           ids.nome: "Requisito do Prédio"
           req.instrução: "Em Fase: F0 - Código: C-03 - Objeto: Edificação - Nome da edificação ou do conjunto de blocos."
+          ghk.natureza: "Requisito do Prédio"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_EDI_002
@@ -6691,6 +6997,8 @@ Ontologia:
           ids.id: "BIM_BR - RQ_EDI_002"
           ids.nome: "Requisito do Prédio"
           req.instrução: "Em Fase: F1 - Código: C-03 - Objeto: Edificação - Nome da edificação ou do conjunto de blocos."
+          ghk.natureza: "Requisito do Prédio"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_EDI_003
@@ -6710,6 +7018,8 @@ Ontologia:
           ids.id: "BIM_BR - RQ_EDI_003"
           ids.nome: "Requisito do Prédio"
           req.instrução: "Em Fase: F2 - Código: C-03 - Objeto: Edificação - Nome da edificação ou do conjunto de blocos."
+          ghk.natureza: "Requisito do Prédio"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_EDI_004
@@ -6729,6 +7039,8 @@ Ontologia:
           ids.id: "BIM_BR - RQ_EDI_004"
           ids.nome: "Requisito do Prédio"
           req.instrução: "Em Fase: F3 - Código: C-03 - Objeto: Edificação - Nome da edificação ou do conjunto de blocos."
+          ghk.natureza: "Requisito do Prédio"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_EDI_006
@@ -6748,6 +7060,8 @@ Ontologia:
           ids.id: "BIM_BR - RQ_EDI_006"
           ids.nome: "Requisito do Prédio"
           req.instrução: "Em Fase: F4 - Código: C-03 - Objeto: Edificação - Nome da edificação ou do conjunto de blocos."
+          ghk.natureza: "Requisito do Prédio"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_EDI_008
@@ -6767,6 +7081,8 @@ Ontologia:
           ids.id: "BIM_BR - RQ_EDI_008"
           ids.nome: "Requisito do Prédio"
           req.instrução: "Em Fase: F5 - Código: C-03 - Objeto: Edificação - Nome da edificação ou do conjunto de blocos."
+          ghk.natureza: "Requisito do Prédio"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_EDI_010
@@ -6786,6 +7102,8 @@ Ontologia:
           ids.id: "BIM_BR - RQ_EDI_010"
           ids.nome: "Requisito do Prédio"
           req.instrução: "Em Fase: F6 - Código: C-03 - Objeto: Edificação - Nome da edificação ou do conjunto de blocos."
+          ghk.natureza: "Requisito do Prédio"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_EDI_012
@@ -6805,6 +7123,8 @@ Ontologia:
           ids.id: "BIM_BR - RQ_EDI_012"
           ids.nome: "Requisito do Prédio"
           req.instrução: "Em Fase: F7 - Código: C-03 - Objeto: Edificação - Nome da edificação ou do conjunto de blocos."
+          ghk.natureza: "Requisito do Prédio"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_EDI_005
@@ -6824,6 +7144,8 @@ Ontologia:
           ids.id: "BIM_BR - RQ_EDI_005"
           ids.nome: "Requisito do Prédio"
           req.instrução: "Em Fase: F3 - Código: C-03 - Objeto: Edificação - Elevação do prédio."
+          ghk.natureza: "Requisito do Prédio"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_EDI_007
@@ -6843,6 +7165,8 @@ Ontologia:
           ids.id: "BIM_BR - RQ_EDI_007"
           ids.nome: "Requisito do Prédio"
           req.instrução: "Em Fase: F4 - Código: C-03 - Objeto: Edificação - Elevação do prédio."
+          ghk.natureza: "Requisito do Prédio"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_EDI_009
@@ -6862,6 +7186,8 @@ Ontologia:
           ids.id: "BIM_BR - RQ_EDI_009"
           ids.nome: "Requisito do Prédio"
           req.instrução: "Em Fase: F5 - Código: C-03 - Objeto: Edificação - Elevação do prédio."
+          ghk.natureza: "Requisito do Prédio"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_EDI_011
@@ -6881,6 +7207,8 @@ Ontologia:
           ids.id: "BIM_BR - RQ_EDI_011"
           ids.nome: "Requisito do Prédio"
           req.instrução: "Em Fase: F6 - Código: C-03 - Objeto: Edificação - Elevação do prédio."
+          ghk.natureza: "Requisito do Prédio"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_EDI_013
@@ -6900,6 +7228,8 @@ Ontologia:
           ids.id: "BIM_BR - RQ_EDI_013"
           ids.nome: "Requisito do Prédio"
           req.instrução: "Em Fase: F7 - Código: C-03 - Objeto: Edificação - Elevação do prédio."
+          ghk.natureza: "Requisito do Prédio"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_EDI_014
@@ -6919,6 +7249,8 @@ Ontologia:
           ids.id: "BIM_BR - RQ_EDI_014"
           ids.nome: "Requisito do Prédio"
           req.instrução: "Em Fase: F1 - Código: C-03 - Objeto: Classificação do Prédio (ABNT 4U)."
+          ghk.natureza: "Requisito do Prédio"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_EDI_015
@@ -6938,6 +7270,8 @@ Ontologia:
           ids.id: "BIM_BR - RQ_EDI_015"
           ids.nome: "Requisito do Prédio"
           req.instrução: "Em Fase: F2 - Código: C-03 - Objeto: Classificação do Prédio (ABNT 4U)."
+          ghk.natureza: "Requisito do Prédio"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_EDI_016
@@ -6957,6 +7291,8 @@ Ontologia:
           ids.id: "BIM_BR - RQ_EDI_016"
           ids.nome: "Requisito do Prédio"
           req.instrução: "Em Fase: F3 - Código: C-03 - Objeto: Classificação do Prédio (ABNT 4U)."
+          ghk.natureza: "Requisito do Prédio"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_EDI_017
@@ -6976,6 +7312,8 @@ Ontologia:
           ids.id: "BIM_BR - RQ_EDI_017"
           ids.nome: "Requisito do Prédio"
           req.instrução: "Em Fase: F4 - Código: C-03 - Objeto: Classificação do Prédio (ABNT 4U)."
+          ghk.natureza: "Requisito do Prédio"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_EDI_018
@@ -6995,6 +7333,8 @@ Ontologia:
           ids.id: "BIM_BR - RQ_EDI_018"
           ids.nome: "Requisito do Prédio"
           req.instrução: "Em Fase: F5 - Código: C-03 - Objeto: Classificação do Prédio (ABNT 4U)."
+          ghk.natureza: "Requisito do Prédio"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_EDI_019
@@ -7014,6 +7354,8 @@ Ontologia:
           ids.id: "BIM_BR - RQ_EDI_019"
           ids.nome: "Requisito do Prédio"
           req.instrução: "Em Fase: F6 - Código: C-03 - Objeto: Classificação do Prédio (ABNT 4U)."
+          ghk.natureza: "Requisito do Prédio"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_EDI_020
@@ -7033,6 +7375,8 @@ Ontologia:
           ids.id: "BIM_BR - RQ_EDI_020"
           ids.nome: "Requisito do Prédio"
           req.instrução: "Em Fase: F7 - Código: C-03 - Objeto: Classificação do Prédio (ABNT 4U)."
+          ghk.natureza: "Requisito do Prédio"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_EDI_021
@@ -7056,6 +7400,8 @@ Ontologia:
           req.propriedade.nome: "OccupancyType"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ Residencial 4U.26 : Comercial 4U.34 : Institucional 4U.02.14.14 : Industrial 4U.14 : Educacional 4U.70 : Saúde 4U.74 : Militar 4U.66.34 : Uso Misto 4U.26.18 ]"
+          ghk.natureza: "Requisito do Prédio"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_EDI_022
@@ -7079,6 +7425,8 @@ Ontologia:
           req.propriedade.nome: "OccupancyType"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ Residencial 4U.26 : Comercial 4U.34 : Institucional 4U.02.14.14 : Industrial 4U.14 : Educacional 4U.70 : Saúde 4U.74 : Militar 4U.66.34 : Uso Misto 4U.26.18 ]"
+          ghk.natureza: "Requisito do Prédio"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_EDI_023
@@ -7102,6 +7450,8 @@ Ontologia:
           req.propriedade.nome: "OccupancyType"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ Residencial 4U.26 : Comercial 4U.34 : Institucional 4U.02.14.14 : Industrial 4U.14 : Educacional 4U.70 : Saúde 4U.74 : Militar 4U.66.34 : Uso Misto 4U.26.18 ]"
+          ghk.natureza: "Requisito do Prédio"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_EDI_024
@@ -7125,6 +7475,8 @@ Ontologia:
           req.propriedade.nome: "OccupancyType"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ Residencial 4U.26 : Comercial 4U.34 : Institucional 4U.02.14.14 : Industrial 4U.14 : Educacional 4U.70 : Saúde 4U.74 : Militar 4U.66.34 : Uso Misto 4U.26.18 ]"
+          ghk.natureza: "Requisito do Prédio"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_EDI_025
@@ -7148,6 +7500,8 @@ Ontologia:
           req.propriedade.nome: "OccupancyType"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ Residencial 4U.26 : Comercial 4U.34 : Institucional 4U.02.14.14 : Industrial 4U.14 : Educacional 4U.70 : Saúde 4U.74 : Militar 4U.66.34 : Uso Misto 4U.26.18 ]"
+          ghk.natureza: "Requisito do Prédio"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_EDI_026
@@ -7171,6 +7525,8 @@ Ontologia:
           req.propriedade.nome: "OccupancyType"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ Residencial 4U.26 : Comercial 4U.34 : Institucional 4U.02.14.14 : Industrial 4U.14 : Educacional 4U.70 : Saúde 4U.74 : Militar 4U.66.34 : Uso Misto 4U.26.18 ]"
+          ghk.natureza: "Requisito do Prédio"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_EDI_027
@@ -7194,6 +7550,8 @@ Ontologia:
           req.propriedade.nome: "OccupancyType"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ Residencial 4U.26 : Comercial 4U.34 : Institucional 4U.02.14.14 : Industrial 4U.14 : Educacional 4U.70 : Saúde 4U.74 : Militar 4U.66.34 : Uso Misto 4U.26.18 ]"
+          ghk.natureza: "Requisito do Prédio"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_EDI_028
@@ -7217,6 +7575,8 @@ Ontologia:
           req.propriedade.nome: "OccupancyType"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ Residencial 4U.26 : Comercial 4U.34 : Institucional 4U.02.14.14 : Industrial 4U.14 : Educacional 4U.70 : Saúde 4U.74 : Militar 4U.66.34 : Uso Misto 4U.26.18 ]"
+          ghk.natureza: "Requisito do Prédio"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: BR_Req_de_Pavimento
@@ -7230,6 +7590,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - BR_Req_de_Pavimento"
           ids.nome: "Requisitos do Pavimento"
+          ghk.natureza: "Requisitos do Pavimento"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_PAV_001
@@ -7249,6 +7611,8 @@ Ontologia:
           ids.id: "BIM_BR - RQ_PAV_001"
           ids.nome: "Requisito do Pavimento"
           req.instrução: "Em Fase: F0 - Código: C-04 - Objeto: Pavimento - Cota real."
+          ghk.natureza: "Requisito do Pavimento"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_PAV_002
@@ -7268,6 +7632,8 @@ Ontologia:
           ids.id: "BIM_BR - RQ_PAV_002"
           ids.nome: "Requisito do Pavimento"
           req.instrução: "Em Fase: F1 - Código: C-04 - Objeto: Pavimento - Cota real."
+          ghk.natureza: "Requisito do Pavimento"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_PAV_003
@@ -7287,6 +7653,8 @@ Ontologia:
           ids.id: "BIM_BR - RQ_PAV_003"
           ids.nome: "Requisito do Pavimento"
           req.instrução: "Em Fase: F2 - Código: C-04 - Objeto: Pavimento - Cota real."
+          ghk.natureza: "Requisito do Pavimento"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_PAV_004
@@ -7306,6 +7674,8 @@ Ontologia:
           ids.id: "BIM_BR - RQ_PAV_004"
           ids.nome: "Requisito do Pavimento"
           req.instrução: "Em Fase: F3 - Código: C-04 - Objeto: Pavimento - Cota real."
+          ghk.natureza: "Requisito do Pavimento"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_PAV_005
@@ -7325,6 +7695,8 @@ Ontologia:
           ids.id: "BIM_BR - RQ_PAV_005"
           ids.nome: "Requisito do Pavimento"
           req.instrução: "Em Fase: F4 - Código: C-04 - Objeto: Pavimento - Cota real."
+          ghk.natureza: "Requisito do Pavimento"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_PAV_006
@@ -7344,6 +7716,8 @@ Ontologia:
           ids.id: "BIM_BR - RQ_PAV_006"
           ids.nome: "Requisito do Pavimento"
           req.instrução: "Em Fase: F5 - Código: C-04 - Objeto: Pavimento - Cota real."
+          ghk.natureza: "Requisito do Pavimento"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_PAV_007
@@ -7363,6 +7737,8 @@ Ontologia:
           ids.id: "BIM_BR - RQ_PAV_007"
           ids.nome: "Requisito do Pavimento"
           req.instrução: "Em Fase: F6 - Código: C-04 - Objeto: Pavimento - Cota real."
+          ghk.natureza: "Requisito do Pavimento"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_PAV_008
@@ -7382,6 +7758,8 @@ Ontologia:
           ids.id: "BIM_BR - RQ_PAV_008"
           ids.nome: "Requisito do Pavimento"
           req.instrução: "Em Fase: F7 - Código: C-04 - Objeto: Pavimento - Cota real."
+          ghk.natureza: "Requisito do Pavimento"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_PAV_009
@@ -7401,6 +7779,8 @@ Ontologia:
           ids.id: "BIM_BR - RQ_PAV_009"
           ids.nome: "Requisito do Pavimento"
           req.instrução: "Em Fase: F0 - Código: C-04 - Objeto: Pavimento - Nome definido com controle de Regex."
+          ghk.natureza: "Requisito do Pavimento"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_PAV_010
@@ -7420,6 +7800,8 @@ Ontologia:
           ids.id: "BIM_BR - RQ_PAV_010"
           ids.nome: "Requisito do Pavimento"
           req.instrução: "Em Fase: F1 - Código: C-04 - Objeto: Pavimento - Nome definido com controle de Regex."
+          ghk.natureza: "Requisito do Pavimento"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_PAV_011
@@ -7439,6 +7821,8 @@ Ontologia:
           ids.id: "BIM_BR - RQ_PAV_011"
           ids.nome: "Requisito do Pavimento"
           req.instrução: "Em Fase: F2 - Código: C-04 - Objeto: Pavimento - Nome definido com controle de Regex."
+          ghk.natureza: "Requisito do Pavimento"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_PAV_012
@@ -7458,6 +7842,8 @@ Ontologia:
           ids.id: "BIM_BR - RQ_PAV_012"
           ids.nome: "Requisito do Pavimento"
           req.instrução: "Em Fase: F3 - Código: C-04 - Objeto: Pavimento - Nome definido com controle de Regex."
+          ghk.natureza: "Requisito do Pavimento"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_PAV_013
@@ -7477,6 +7863,8 @@ Ontologia:
           ids.id: "BIM_BR - RQ_PAV_013"
           ids.nome: "Requisito do Pavimento"
           req.instrução: "Em Fase: F4 - Código: C-04 - Objeto: Pavimento - Nome definido com controle de Regex."
+          ghk.natureza: "Requisito do Pavimento"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_PAV_014
@@ -7496,6 +7884,8 @@ Ontologia:
           ids.id: "BIM_BR - RQ_PAV_014"
           ids.nome: "Requisito do Pavimento"
           req.instrução: "Em Fase: F5 - Código: C-04 - Objeto: Pavimento - Nome definido com controle de Regex."
+          ghk.natureza: "Requisito do Pavimento"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_PAV_015
@@ -7515,6 +7905,8 @@ Ontologia:
           ids.id: "BIM_BR - RQ_PAV_015"
           ids.nome: "Requisito do Pavimento"
           req.instrução: "Em Fase: F6 - Código: C-04 - Objeto: Pavimento - Nome definido com controle de Regex."
+          ghk.natureza: "Requisito do Pavimento"
+          ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_PAV_016
@@ -7534,5 +7926,7 @@ Ontologia:
           ids.id: "BIM_BR - RQ_PAV_016"
           ids.nome: "Requisito do Pavimento"
           req.instrução: "Em Fase: F7 - Código: C-04 - Objeto: Pavimento - Nome definido com controle de Regex."
+          ghk.natureza: "Requisito do Pavimento"
+          ghk.ações: "[ selecionar : ordenar ]"
 
 ---
