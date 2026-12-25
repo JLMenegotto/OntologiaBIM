@@ -2,13 +2,13 @@
 type: IDS
 título: Arquivo de consulta do tema IDS
 autor: Prof. José Luis Menegotto (UFRJ/POLI/DEG)
-data: 25/12/2026 7:47:33
+data: 25/12/2026 8:04:05
 ---
 ```yaml
 
 Ontologia:
   Informação:
-          DataHora: "25/12/2026 7:46:35"
+          DataHora: "25/12/2026 8:03:13"
           Projeto-Cidade: "Rio de Janeiro"
           Projeto-Endereço: "Athos da Silveira Ramos 149"
           Projeto-Prédio: "Centro de Tecnologia"
@@ -3588,7 +3588,7 @@ Ontologia:
           req.dado.tipo: "IFCAREAMEASURE"
           req.propriedade.valor: "maior a 10"
           ghk.natureza: "ambiente"
-          ghk.ações: "[ selecionar : calcular ]"
+          ghk.ações: "[ selecionar : calcular área ]"
 
     - Indivíduo:
         nome: Req_Amb_02
@@ -3619,7 +3619,7 @@ Ontologia:
           req.dado.tipo: "IFCAREAMEASURE"
           req.propriedade.valor: "30"
           ghk.natureza: "ambiente"
-          ghk.ações: "[ selecionar : calcular ]"
+          ghk.ações: "[ selecionar : calcular área ]"
 
     - Indivíduo:
         nome: Req_Amb_03
@@ -3650,7 +3650,7 @@ Ontologia:
           req.dado.tipo: "IFCAREAMEASURE"
           req.propriedade.valor: "maior a 3"
           ghk.natureza: "ambiente"
-          ghk.ações: "[ selecionar : calcular : verificar]"
+          ghk.ações: "[ selecionar : calcular área : verificar]"
 
     - Indivíduo:
         nome: Req_Amb_04
@@ -3681,7 +3681,7 @@ Ontologia:
           req.dado.tipo: "IFCAREAMEASURE"
           req.propriedade.valor: "8"
           ghk.natureza: "ambiente"
-          ghk.ações: "[ selecionar : calcular ]"
+          ghk.ações: "[ selecionar : calcular área ]"
 
     - Indivíduo:
         nome: Req_de_Materiais
@@ -3855,7 +3855,7 @@ Ontologia:
           req.propriedade.tipo: "IFCIDENTIFIER"
           req.propriedade.valor: "CT_PAR_15"
           ghk.natureza: "parede"
-          ghk.ações: "[ selecionar : planimetrar ]"
+          ghk.ações: "[ selecionar : calcular comprimento ]"
 
     - Indivíduo:
         nome: Req_Par_03
@@ -3886,7 +3886,7 @@ Ontologia:
           req.propriedade.tipo: "IFCIDENTIFIER"
           req.propriedade.valor: "CT_PAR_20"
           ghk.natureza: "parede"
-          ghk.ações: "[ selecionar : cubar ]"
+          ghk.ações: "[ selecionar : calcular comprimento ]"
 
     - Indivíduo:
         nome: Req_Par_04
@@ -3917,7 +3917,7 @@ Ontologia:
           req.propriedade.tipo: "IFCIDENTIFIER"
           req.propriedade.valor: "CT_PAR_25"
           ghk.natureza: "parede"
-          ghk.ações: "[ selecionar : medir ]"
+          ghk.ações: "[ selecionar : calcular comprimento ]"
 
     - Indivíduo:
         nome: Req_de_Bombeiros
