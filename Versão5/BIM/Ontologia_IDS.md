@@ -2,13 +2,13 @@
 type: IDS
 título: Arquivo de consulta do tema IDS
 autor: Prof. José Luis Menegotto (UFRJ/POLI/DEG)
-data: 25/12/2026 9:11:57
+data: 25/12/2026 9:25:44
 ---
 ```yaml
 
 Ontologia:
   Informação:
-          DataHora: "25/12/2026 9:11:03"
+          DataHora: "25/12/2026 9:24:47"
           Projeto-Cidade: "Rio de Janeiro"
           Projeto-Endereço: "Athos da Silveira Ramos 149"
           Projeto-Prédio: "Centro de Tecnologia"
@@ -3587,7 +3587,7 @@ Ontologia:
           req.propriedade.nome: "NetFloorArea"
           req.dado.tipo: "IFCAREAMEASURE"
           req.propriedade.valor: "maior a 10"
-          ghk.natureza: "ambiente"
+          ghk.natureza: "ambientes"
           ghk.ações: "[ selecionar : calcular área ]"
 
     - Indivíduo:
@@ -3618,7 +3618,7 @@ Ontologia:
           req.propriedade.nome: "NetFloorArea"
           req.dado.tipo: "IFCAREAMEASURE"
           req.propriedade.valor: "30"
-          ghk.natureza: "ambiente"
+          ghk.natureza: "ambientes"
           ghk.ações: "[ selecionar : calcular área ]"
 
     - Indivíduo:
@@ -3649,7 +3649,7 @@ Ontologia:
           req.propriedade.nome: "NetFloorArea"
           req.dado.tipo: "IFCAREAMEASURE"
           req.propriedade.valor: "maior a 3"
-          ghk.natureza: "ambiente"
+          ghk.natureza: "ambientes"
           ghk.ações: "[ selecionar : calcular área : verificar]"
 
     - Indivíduo:
@@ -3680,7 +3680,7 @@ Ontologia:
           req.propriedade.nome: "NetFloorArea"
           req.dado.tipo: "IFCAREAMEASURE"
           req.propriedade.valor: "8"
-          ghk.natureza: "ambiente"
+          ghk.natureza: "ambientes"
           ghk.ações: "[ selecionar : calcular área ]"
 
     - Indivíduo:
@@ -3823,7 +3823,7 @@ Ontologia:
           req.propriedade.nome: "Reference"
           req.propriedade.tipo: "IFCIDENTIFIER"
           req.propriedade.valor: "CT_PAR_10"
-          ghk.natureza: "parede"
+          ghk.natureza: "paredes"
           ghk.ações: "[ selecionar : ordenar ]"
 
     - Indivíduo:
@@ -3854,7 +3854,7 @@ Ontologia:
           req.propriedade.nome: "Reference"
           req.propriedade.tipo: "IFCIDENTIFIER"
           req.propriedade.valor: "CT_PAR_15"
-          ghk.natureza: "parede"
+          ghk.natureza: "paredes"
           ghk.ações: "[ selecionar : calcular comprimento ]"
 
     - Indivíduo:
@@ -3885,7 +3885,7 @@ Ontologia:
           req.propriedade.nome: "Reference"
           req.propriedade.tipo: "IFCIDENTIFIER"
           req.propriedade.valor: "CT_PAR_20"
-          ghk.natureza: "parede"
+          ghk.natureza: "paredes"
           ghk.ações: "[ selecionar : calcular comprimento ]"
 
     - Indivíduo:
@@ -3916,7 +3916,7 @@ Ontologia:
           req.propriedade.nome: "Reference"
           req.propriedade.tipo: "IFCIDENTIFIER"
           req.propriedade.valor: "CT_PAR_25"
-          ghk.natureza: "parede"
+          ghk.natureza: "paredes"
           ghk.ações: "[ selecionar : calcular comprimento ]"
 
     - Indivíduo:
@@ -3955,7 +3955,7 @@ Ontologia:
           req.propriedade.nome: "FireRating"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[30 min : 60 min : 90 min : 120 min ]"
-          ghk.natureza: "parede"
+          ghk.natureza: "paredes"
           ghk.ações: "[ selecionar : verificar ]"
 
     - Indivíduo:
@@ -3991,7 +3991,7 @@ Ontologia:
           req.propriedade.nome: "Reference"
           req.propriedade.tipo: "IFCIDENTIFIER"
           req.propriedade.valor: "CT_POR_60"
-          ghk.natureza: "porta"
+          ghk.natureza: "portas"
           ghk.ações: "[ selecionar : contar ]"
 
     - Indivíduo:
@@ -4019,7 +4019,7 @@ Ontologia:
           req.propriedade.nome: "Reference"
           req.propriedade.tipo: "IFCIDENTIFIER"
           req.propriedade.valor: "CT_POR_70"
-          ghk.natureza: "porta"
+          ghk.natureza: "portas"
           ghk.ações: "[ selecionar : ocultar ]"
 
     - Indivíduo:
@@ -4047,7 +4047,7 @@ Ontologia:
           req.propriedade.nome: "Reference"
           req.propriedade.tipo: "IFCIDENTIFIER"
           req.propriedade.valor: "CT_POR_80"
-          ghk.natureza: "porta"
+          ghk.natureza: "portas"
           ghk.ações: "[ selecionar : mostrar ]"
 
     - Indivíduo:
@@ -4075,7 +4075,7 @@ Ontologia:
           req.propriedade.nome: "Reference"
           req.propriedade.tipo: "IFCIDENTIFIER"
           req.propriedade.valor: "CT_POR_90"
-          ghk.natureza: "porta"
+          ghk.natureza: "portas"
           ghk.ações: "[ selecionar : contar ]"
 
     - Indivíduo:
@@ -4103,7 +4103,7 @@ Ontologia:
           req.propriedade.nome: "Reference"
           req.propriedade.tipo: "IFCIDENTIFIER"
           req.propriedade.valor: "CT_POR_120_DUP"
-          ghk.natureza: "porta"
+          ghk.natureza: "portas"
           ghk.ações: "[ selecionar : contar ]"
 
     - Indivíduo:
@@ -4131,7 +4131,7 @@ Ontologia:
           req.propriedade.nome: "Reference"
           req.propriedade.tipo: "IFCIDENTIFIER"
           req.propriedade.valor: "CT_POR_80_ACU"
-          ghk.natureza: "porta"
+          ghk.natureza: "portas"
           ghk.ações: "[ selecionar : contar ]"
 
     - Indivíduo:
@@ -4159,7 +4159,7 @@ Ontologia:
           req.propriedade.nome: "Reference"
           req.propriedade.tipo: "IFCIDENTIFIER"
           req.propriedade.valor: "CT_POR_90_VIS"
-          ghk.natureza: "porta"
+          ghk.natureza: "portas"
           ghk.ações: "[ selecionar : contar ]"
 
     - Indivíduo:
@@ -4195,7 +4195,7 @@ Ontologia:
           req.propriedade.nome: "Reference"
           req.propriedade.tipo: "IFCIDENTIFIER"
           req.propriedade.valor: "[ CT_JAN_120x120 : CT_JAN_240x120 : CT_JAN_125x60 : CT_JAN_120x300 ]"
-          ghk.natureza: "janela"
+          ghk.natureza: "janelas"
           ghk.ações: "[ selecionar : calcular ]"
 
     - Indivíduo:
@@ -4234,7 +4234,7 @@ Ontologia:
           req.propriedade.nome: "LoadBearing"
           req.propriedade.tipo: "IFCBOOLEAN"
           req.propriedade.valor: "True"
-          ghk.natureza: "parede"
+          ghk.natureza: "paredes"
           ghk.ações: "[ selecionar : calcular ]"
 
     - Indivíduo:
