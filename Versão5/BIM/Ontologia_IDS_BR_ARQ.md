@@ -2,13 +2,13 @@
 type: IDS_BR_ARQ
 título: Arquivo de consulta do tema IDS_BR_ARQ
 autor: Prof. José Luis Menegotto (UFRJ/POLI/DEG)
-data: 26/12/2026 10:08:57
+data: 26/12/2026 10:54:13
 ---
 ```yaml
 
 Ontologia:
   Informação:
-          DataHora: "26/12/2026 10:07:05"
+          DataHora: "26/12/2026 10:53:17"
           Projeto-Cidade: "Rio de Janeiro"
           Projeto-Endereço: "Athos da Silveira Ramos 149"
           Projeto-Prédio: "Centro de Tecnologia"
@@ -3559,14 +3559,95 @@ Ontologia:
           método.revit: "Especificacao_BR"
           ids.descrição: "Conteiner de especificações do Catálogo Nacional de Requisitos. Em Fase de desenvolvimento."
           ids.id: "BIM_BR - BR_Req_Nacional"
+          ids.nome: "Fase de análise"
+          objeto: "Fase de análise"
+
+    - Indivíduo:
+        nome: BR_Fase0
+        classe: BR.Fase
+        Fatos:
+          é.pertencente.a: "BR_Projeto_A"
+          fase: "BR_Fase1"
+          ids.id: "BIM_BR - BR_Fase0"
+          ids.nome: "Fase de análise"
+          objeto: "Fase de análise"
+
+    - Indivíduo:
+        nome: BR_Fase1
+        classe: BR.Fase
+        Fatos:
+          é.pertencente.a: "BR_Projeto_A"
+          fase: "BR_Fase2"
+          ids.id: "BIM_BR - BR_Fase1"
+          ids.nome: "Fase de análise"
+          objeto: "Fase de análise"
+
+    - Indivíduo:
+        nome: BR_Fase2
+        classe: BR.Fase
+        Fatos:
+          é.pertencente.a: "BR_Projeto_A"
+          fase: "BR_Fase3"
+          ids.id: "BIM_BR - BR_Fase2"
+          ids.nome: "Fase de análise"
+          objeto: "Fase de análise"
+
+    - Indivíduo:
+        nome: BR_Fase3
+        classe: BR.Fase
+        Fatos:
+          é.pertencente.a: "BR_Projeto_A"
+          fase: "BR_Fase4"
+          ids.id: "BIM_BR - BR_Fase3"
+          ids.nome: "Fase de análise"
+          objeto: "Fase de análise"
+
+    - Indivíduo:
+        nome: BR_Fase4
+        classe: BR.Fase
+        Fatos:
+          é.pertencente.a: "BR_Projeto_A"
+          fase: "BR_Fase5"
+          ids.id: "BIM_BR - BR_Fase4"
+          ids.nome: "Fase de análise"
+          objeto: "Fase de análise"
+
+    - Indivíduo:
+        nome: BR_Fase5
+        classe: BR.Fase
+        Fatos:
+          é.pertencente.a: "BR_Projeto_A"
+          fase: "BR_Fase6"
+          ids.id: "BIM_BR - BR_Fase5"
+          ids.nome: "Fase de análise"
+          objeto: "Fase de análise"
+
+    - Indivíduo:
+        nome: BR_Fase6
+        classe: BR.Fase
+        Fatos:
+          é.pertencente.a: "BR_Projeto_A"
+          fase: "BR_Fase7"
+          ids.id: "BIM_BR - BR_Fase6"
+          ids.nome: "Fase de análise"
+          objeto: "Fase de análise"
+
+    - Indivíduo:
+        nome: BR_Fase7
+        classe: BR.Fase
+        Fatos:
+          é.pertencente.a: "BR_Projeto_A"
+          fase: "BR_Fase8"
+          ids.id: "BIM_BR - BR_Fase7"
+          ids.nome: "Fase de análise"
+          objeto: "Fase de análise"
 
     - Indivíduo:
         nome: BR_Req_de_Parede
         classe: BR.Arquitetura
         Fatos:
           é.pertencente.a: "BR_Req_Nacional"
-          método.revit: "Especificacao_BR"
-          ids.descrição: "Conteiner de especificação das Paredes do projeto. Em Fase de desenvolvimento."
+          fase: "BR_Fase9"
           ids.versão: "IFC4"
           ids.entidade.classe: "IFCWALL"
           req.cardinalidade: "required"
@@ -3580,9 +3661,10 @@ Ontologia:
         classe: BR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Parede"
+          é.fase: "BR_Fase3"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F3 - Código: A-01 - Objeto: Parede de vedação Externa - IsExternal (TRUE)."
+          ids.descrição: "Código: A-01 - Objeto: Parede de vedação Externa - IsExternal (TRUE)."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCWALL"
           ids.entidade.tipo: "[ STANDARD | PARTITIONING ]"
@@ -3595,7 +3677,8 @@ Ontologia:
           req.classificação.código: "Regex 3E\.14\.02(\.[0-9]{2})*"
           ids.id: "BIM_BR - RQ_PAR_001"
           ids.nome: "Requisito de parede"
-          req.instrução: "Em Fase: F3 - Código: A-01 - Objeto: Parede de vedação Externa - IsExternal (TRUE)."
+          fase: "F3"
+          req.instrução: "Código: A-01 - Objeto: Parede de vedação Externa - IsExternal (TRUE)."
           req.pset: "Pset_WallCommon"
           req.propriedade.nome: "IsExternal"
           req.dado.tipo: "IFCBOOLEAN"
@@ -3608,9 +3691,10 @@ Ontologia:
         classe: BR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Parede"
+          é.fase: "BR_Fase4"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F4 - Código: A-01 - Objeto: Parede de vedação Externa - IsExternal (TRUE)."
+          ids.descrição: "Código: A-01 - Objeto: Parede de vedação Externa - IsExternal (TRUE)."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCWALL"
           ids.entidade.tipo: "[ STANDARD | PARTITIONING ]"
@@ -3623,7 +3707,8 @@ Ontologia:
           req.classificação.código: "Regex 3E\.14\.02(\.[0-9]{2})*"
           ids.id: "BIM_BR - RQ_PAR_002"
           ids.nome: "Requisito de parede"
-          req.instrução: "Em Fase: F4 - Código: A-01 - Objeto: Parede de vedação Externa - IsExternal (TRUE)."
+          fase: "F4"
+          req.instrução: "Código: A-01 - Objeto: Parede de vedação Externa - IsExternal (TRUE)."
           req.pset: "Pset_WallCommon"
           req.propriedade.nome: "IsExternal"
           req.dado.tipo: "IFCBOOLEAN"
@@ -3636,9 +3721,10 @@ Ontologia:
         classe: BR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Parede"
+          é.fase: "BR_Fase5"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F5 - Código: A-01 - Objeto: Parede de vedação Externa - IsExternal (TRUE)."
+          ids.descrição: "Código: A-01 - Objeto: Parede de vedação Externa - IsExternal (TRUE)."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCWALL"
           ids.entidade.tipo: "[ STANDARD | PARTITIONING ]"
@@ -3651,7 +3737,8 @@ Ontologia:
           req.classificação.código: "Regex 3E\.14\.02(\.[0-9]{2})*"
           ids.id: "BIM_BR - RQ_PAR_003"
           ids.nome: "Requisito de parede"
-          req.instrução: "Em Fase: F5 - Código: A-01 - Objeto: Parede de vedação Externa - IsExternal (TRUE)."
+          fase: "F5"
+          req.instrução: "Código: A-01 - Objeto: Parede de vedação Externa - IsExternal (TRUE)."
           req.pset: "Pset_WallCommon"
           req.propriedade.nome: "IsExternal"
           req.dado.tipo: "IFCBOOLEAN"
@@ -3664,9 +3751,10 @@ Ontologia:
         classe: BR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Parede"
+          é.fase: "BR_Fase6"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F6 - Código: A-01 - Objeto: Parede de vedação Externa - IsExternal (TRUE)."
+          ids.descrição: "Código: A-01 - Objeto: Parede de vedação Externa - IsExternal (TRUE)."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCWALL"
           ids.entidade.tipo: "[ STANDARD | PARTITIONING ]"
@@ -3679,7 +3767,8 @@ Ontologia:
           req.classificação.código: "Regex 3E\.14\.02(\.[0-9]{2})*"
           ids.id: "BIM_BR - RQ_PAR_004"
           ids.nome: "Requisito de parede"
-          req.instrução: "Em Fase: F6 - Código: A-01 - Objeto: Parede de vedação Externa - IsExternal (TRUE)."
+          fase: "F6"
+          req.instrução: "Código: A-01 - Objeto: Parede de vedação Externa - IsExternal (TRUE)."
           req.pset: "Pset_WallCommon"
           req.propriedade.nome: "IsExternal"
           req.dado.tipo: "IFCBOOLEAN"
@@ -3692,9 +3781,10 @@ Ontologia:
         classe: BR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Parede"
+          é.fase: "BR_Fase3"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F3 - Código: A-01 - Objeto: Parede de vedação Interna - IsExternal (FALSE)."
+          ids.descrição: "Código: A-01 - Objeto: Parede de vedação Interna - IsExternal (FALSE)."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCWALL"
           ids.entidade.tipo: "[ STANDARD | PARTITIONING ]"
@@ -3707,7 +3797,8 @@ Ontologia:
           req.classificação.código: "Regex 3E\.14\.02(\.[0-9]{2})*"
           ids.id: "BIM_BR - RQ_PAR_005"
           ids.nome: "Requisito de parede"
-          req.instrução: "Em Fase: F3 - Código: A-01 - Objeto: Parede de vedação Interna - IsExternal (FALSE)."
+          fase: "F3"
+          req.instrução: "Código: A-01 - Objeto: Parede de vedação Interna - IsExternal (FALSE)."
           req.pset: "Pset_WallCommon"
           req.propriedade.nome: "IsExternal"
           req.dado.tipo: "IFCBOOLEAN"
@@ -3720,9 +3811,10 @@ Ontologia:
         classe: BR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Parede"
+          é.fase: "BR_Fase4"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F4 - Código: A-01 - Objeto: Parede de vedação Interna - IsExternal (FALSE)."
+          ids.descrição: "Código: A-01 - Objeto: Parede de vedação Interna - IsExternal (FALSE)."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCWALL"
           ids.entidade.tipo: "[ STANDARD | PARTITIONING ]"
@@ -3735,7 +3827,8 @@ Ontologia:
           req.classificação.código: "Regex 3E\.14\.02(\.[0-9]{2})*"
           ids.id: "BIM_BR - RQ_PAR_006"
           ids.nome: "Requisito de parede"
-          req.instrução: "Em Fase: F4 - Código: A-01 - Objeto: Parede de vedação Interna - IsExternal (FALSE)."
+          fase: "F4"
+          req.instrução: "Código: A-01 - Objeto: Parede de vedação Interna - IsExternal (FALSE)."
           req.pset: "Pset_WallCommon"
           req.propriedade.nome: "IsExternal"
           req.dado.tipo: "IFCBOOLEAN"
@@ -3748,9 +3841,10 @@ Ontologia:
         classe: BR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Parede"
+          é.fase: "BR_Fase5"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F5 - Código: A-01 - Objeto: Parede de vedação Interna - IsExternal (FALSE)."
+          ids.descrição: "Código: A-01 - Objeto: Parede de vedação Interna - IsExternal (FALSE)."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCWALL"
           ids.entidade.tipo: "[ STANDARD | PARTITIONING ]"
@@ -3763,7 +3857,8 @@ Ontologia:
           req.classificação.código: "Regex 3E\.14\.02(\.[0-9]{2})*"
           ids.id: "BIM_BR - RQ_PAR_007"
           ids.nome: "Requisito de parede"
-          req.instrução: "Em Fase: F5 - Código: A-01 - Objeto: Parede de vedação Interna - IsExternal (FALSE)."
+          fase: "F5"
+          req.instrução: "Código: A-01 - Objeto: Parede de vedação Interna - IsExternal (FALSE)."
           req.pset: "Pset_WallCommon"
           req.propriedade.nome: "IsExternal"
           req.dado.tipo: "IFCBOOLEAN"
@@ -3776,9 +3871,10 @@ Ontologia:
         classe: BR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Parede"
+          é.fase: "BR_Fase6"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F6 - Código: A-01 - Objeto: Parede de vedação Interna - IsExternal (FALSE)."
+          ids.descrição: "Código: A-01 - Objeto: Parede de vedação Interna - IsExternal (FALSE)."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCWALL"
           ids.entidade.tipo: "[ STANDARD | PARTITIONING ]"
@@ -3791,7 +3887,8 @@ Ontologia:
           req.classificação.código: "Regex 3E\.14\.02(\.[0-9]{2})*"
           ids.id: "BIM_BR - RQ_PAR_008"
           ids.nome: "Requisito de parede"
-          req.instrução: "Em Fase: F6 - Código: A-01 - Objeto: Parede de vedação Interna - IsExternal (FALSE)."
+          fase: "F6"
+          req.instrução: "Código: A-01 - Objeto: Parede de vedação Interna - IsExternal (FALSE)."
           req.pset: "Pset_WallCommon"
           req.propriedade.nome: "IsExternal"
           req.dado.tipo: "IFCBOOLEAN"
@@ -3804,9 +3901,10 @@ Ontologia:
         classe: BR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Parede"
+          é.fase: "BR_Fase3"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F3 - Código: A-01 - Objeto: Parede de vedação - LoadBearing (FALSE)."
+          ids.descrição: "Código: A-01 - Objeto: Parede de vedação - LoadBearing (FALSE)."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCWALL"
           ids.entidade.tipo: "[ STANDARD | PARTITIONING ]"
@@ -3819,7 +3917,8 @@ Ontologia:
           req.classificação.código: "Regex 3E\.14\.02(\.[0-9]{2})*"
           ids.id: "BIM_BR - RQ_PAR_009"
           ids.nome: "Requisito de parede"
-          req.instrução: "Em Fase: F3 - Código: A-01 - Objeto: Parede de vedação - LoadBearing (FALSE)."
+          fase: "F3"
+          req.instrução: "Código: A-01 - Objeto: Parede de vedação - LoadBearing (FALSE)."
           req.pset: "Pset_WallCommon"
           req.propriedade.nome: "LoadBearing"
           req.dado.tipo: "IFCBOOLEAN"
@@ -3832,9 +3931,10 @@ Ontologia:
         classe: BR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Parede"
+          é.fase: "BR_Fase4"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F4 - Código: A-01 - Objeto: Parede de vedação - LoadBearing (FALSE)."
+          ids.descrição: "Código: A-01 - Objeto: Parede de vedação - LoadBearing (FALSE)."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCWALL"
           ids.entidade.tipo: "[ STANDARD | PARTITIONING ]"
@@ -3847,7 +3947,8 @@ Ontologia:
           req.classificação.código: "Regex 3E\.14\.02(\.[0-9]{2})*"
           ids.id: "BIM_BR - RQ_PAR_010"
           ids.nome: "Requisito de parede"
-          req.instrução: "Em Fase: F4 - Código: A-01 - Objeto: Parede de vedação - LoadBearing (FALSE)."
+          fase: "F4"
+          req.instrução: "Código: A-01 - Objeto: Parede de vedação - LoadBearing (FALSE)."
           req.pset: "Pset_WallCommon"
           req.propriedade.nome: "LoadBearing"
           req.dado.tipo: "IFCBOOLEAN"
@@ -3860,9 +3961,10 @@ Ontologia:
         classe: BR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Parede"
+          é.fase: "BR_Fase5"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F5 - Código: A-01 - Objeto: Parede de vedação - LoadBearing (FALSE)."
+          ids.descrição: "Código: A-01 - Objeto: Parede de vedação - LoadBearing (FALSE)."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCWALL"
           ids.entidade.tipo: "[ STANDARD | PARTITIONING ]"
@@ -3875,7 +3977,8 @@ Ontologia:
           req.classificação.código: "Regex 3E\.14\.02(\.[0-9]{2})*"
           ids.id: "BIM_BR - RQ_PAR_011"
           ids.nome: "Requisito de parede"
-          req.instrução: "Em Fase: F5 - Código: A-01 - Objeto: Parede de vedação - LoadBearing (FALSE)."
+          fase: "F5"
+          req.instrução: "Código: A-01 - Objeto: Parede de vedação - LoadBearing (FALSE)."
           req.pset: "Pset_WallCommon"
           req.propriedade.nome: "LoadBearing"
           req.dado.tipo: "IFCBOOLEAN"
@@ -3888,9 +3991,10 @@ Ontologia:
         classe: BR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Parede"
+          é.fase: "BR_Fase6"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F6 - Código: A-01 - Objeto: Parede de vedação - LoadBearing (FALSE)."
+          ids.descrição: "Código: A-01 - Objeto: Parede de vedação - LoadBearing (FALSE)."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCWALL"
           ids.entidade.tipo: "[ STANDARD | PARTITIONING ]"
@@ -3903,7 +4007,8 @@ Ontologia:
           req.classificação.código: "Regex 3E\.14\.02(\.[0-9]{2})*"
           ids.id: "BIM_BR - RQ_PAR_012"
           ids.nome: "Requisito de parede"
-          req.instrução: "Em Fase: F6 - Código: A-01 - Objeto: Parede de vedação - LoadBearing (FALSE)."
+          fase: "F6"
+          req.instrução: "Código: A-01 - Objeto: Parede de vedação - LoadBearing (FALSE)."
           req.pset: "Pset_WallCommon"
           req.propriedade.nome: "LoadBearing"
           req.dado.tipo: "IFCBOOLEAN"
@@ -3916,9 +4021,10 @@ Ontologia:
         classe: BR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Parede"
+          é.fase: "BR_Fase3"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F3 - Código: A-01 - Objeto: Parede de vedação - NetSideArea."
+          ids.descrição: "Código: A-01 - Objeto: Parede de vedação - NetSideArea."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCWALL"
           ids.entidade.tipo: "[ STANDARD | PARTITIONING ]"
@@ -3931,7 +4037,8 @@ Ontologia:
           req.classificação.código: "Regex 3E\.14\.02(\.[0-9]{2})*"
           ids.id: "BIM_BR - RQ_PAR_013"
           ids.nome: "Requisito de parede"
-          req.instrução: "Em Fase: F3 - Código: A-01 - Objeto: Parede de vedação - NetSideArea."
+          fase: "F3"
+          req.instrução: "Código: A-01 - Objeto: Parede de vedação - NetSideArea."
           req.pset: "Qto_WallBaseQuantities"
           req.propriedade.nome: "NetSideArea"
           req.dado.tipo: "IFCAREAMEASURE"
@@ -3944,9 +4051,10 @@ Ontologia:
         classe: BR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Parede"
+          é.fase: "BR_Fase4"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F4 - Código: A-01 - Objeto: Parede de vedação - NetSideArea."
+          ids.descrição: "Código: A-01 - Objeto: Parede de vedação - NetSideArea."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCWALL"
           ids.entidade.tipo: "[ STANDARD | PARTITIONING ]"
@@ -3959,7 +4067,8 @@ Ontologia:
           req.classificação.código: "Regex 3E\.14\.02(\.[0-9]{2})*"
           ids.id: "BIM_BR - RQ_PAR_014"
           ids.nome: "Requisito de parede"
-          req.instrução: "Em Fase: F4 - Código: A-01 - Objeto: Parede de vedação - NetSideArea."
+          fase: "F4"
+          req.instrução: "Código: A-01 - Objeto: Parede de vedação - NetSideArea."
           req.pset: "Qto_WallBaseQuantities"
           req.propriedade.nome: "NetSideArea"
           req.dado.tipo: "IFCAREAMEASURE"
@@ -3972,9 +4081,10 @@ Ontologia:
         classe: BR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Parede"
+          é.fase: "BR_Fase5"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F5 - Código: A-01 - Objeto: Parede de vedação - NetSideArea."
+          ids.descrição: "Código: A-01 - Objeto: Parede de vedação - NetSideArea."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCWALL"
           ids.entidade.tipo: "[ STANDARD | PARTITIONING ]"
@@ -3987,7 +4097,8 @@ Ontologia:
           req.classificação.código: "Regex 3E\.14\.02(\.[0-9]{2})*"
           ids.id: "BIM_BR - RQ_PAR_015"
           ids.nome: "Requisito de parede"
-          req.instrução: "Em Fase: F5 - Código: A-01 - Objeto: Parede de vedação - NetSideArea."
+          fase: "F5"
+          req.instrução: "Código: A-01 - Objeto: Parede de vedação - NetSideArea."
           req.pset: "Qto_WallBaseQuantities"
           req.propriedade.nome: "NetSideArea"
           req.dado.tipo: "IFCAREAMEASURE"
@@ -4000,9 +4111,10 @@ Ontologia:
         classe: BR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Parede"
+          é.fase: "BR_Fase6"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F6 - Código: A-01 - Objeto: Parede de vedação - NetSideArea."
+          ids.descrição: "Código: A-01 - Objeto: Parede de vedação - NetSideArea."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCWALL"
           ids.entidade.tipo: "[ STANDARD | PARTITIONING ]"
@@ -4015,7 +4127,8 @@ Ontologia:
           req.classificação.código: "Regex 3E\.14\.02(\.[0-9]{2})*"
           ids.id: "BIM_BR - RQ_PAR_016"
           ids.nome: "Requisito de parede"
-          req.instrução: "Em Fase: F6 - Código: A-01 - Objeto: Parede de vedação - NetSideArea."
+          fase: "F6"
+          req.instrução: "Código: A-01 - Objeto: Parede de vedação - NetSideArea."
           req.pset: "Qto_WallBaseQuantities"
           req.propriedade.nome: "NetSideArea"
           req.dado.tipo: "IFCAREAMEASURE"
@@ -4028,9 +4141,10 @@ Ontologia:
         classe: BR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Parede"
+          é.fase: "BR_Fase4"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F4 - Código: A-01 - Objeto: Parede de vedação - NetVolume."
+          ids.descrição: "Código: A-01 - Objeto: Parede de vedação - NetVolume."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCWALL"
           ids.entidade.tipo: "[ STANDARD | PARTITIONING ]"
@@ -4043,7 +4157,8 @@ Ontologia:
           req.classificação.código: "Regex 3E\.14\.02(\.[0-9]{2})*"
           ids.id: "BIM_BR - RQ_PAR_017"
           ids.nome: "Requisito de parede"
-          req.instrução: "Em Fase: F4 - Código: A-01 - Objeto: Parede de vedação - NetVolume."
+          fase: "F4"
+          req.instrução: "Código: A-01 - Objeto: Parede de vedação - NetVolume."
           req.pset: "Qto_WallBaseQuantities"
           req.propriedade.nome: "NetVolume"
           req.dado.tipo: "IFCVOLUMEMEASURE"
@@ -4056,9 +4171,10 @@ Ontologia:
         classe: BR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Parede"
+          é.fase: "BR_Fase5"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F5 - Código: A-01 - Objeto: Parede de vedação - NetVolume."
+          ids.descrição: "Código: A-01 - Objeto: Parede de vedação - NetVolume."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCWALL"
           ids.entidade.tipo: "[ STANDARD | PARTITIONING ]"
@@ -4071,7 +4187,8 @@ Ontologia:
           req.classificação.código: "Regex 3E\.14\.02(\.[0-9]{2})*"
           ids.id: "BIM_BR - RQ_PAR_018"
           ids.nome: "Requisito de parede"
-          req.instrução: "Em Fase: F5 - Código: A-01 - Objeto: Parede de vedação - NetVolume."
+          fase: "F5"
+          req.instrução: "Código: A-01 - Objeto: Parede de vedação - NetVolume."
           req.pset: "Qto_WallBaseQuantities"
           req.propriedade.nome: "NetVolume"
           req.dado.tipo: "IFCVOLUMEMEASURE"
@@ -4084,9 +4201,10 @@ Ontologia:
         classe: BR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Parede"
+          é.fase: "BR_Fase6"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F6 - Código: A-01 - Objeto: Parede de vedação - NetVolume."
+          ids.descrição: "Código: A-01 - Objeto: Parede de vedação - NetVolume."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCWALL"
           ids.entidade.tipo: "[ STANDARD | PARTITIONING ]"
@@ -4099,7 +4217,8 @@ Ontologia:
           req.classificação.código: "Regex 3E\.14\.02(\.[0-9]{2})*"
           ids.id: "BIM_BR - RQ_PAR_019"
           ids.nome: "Requisito de parede"
-          req.instrução: "Em Fase: F6 - Código: A-01 - Objeto: Parede de vedação - NetVolume."
+          fase: "F6"
+          req.instrução: "Código: A-01 - Objeto: Parede de vedação - NetVolume."
           req.pset: "Qto_WallBaseQuantities"
           req.propriedade.nome: "NetVolume"
           req.dado.tipo: "IFCVOLUMEMEASURE"
@@ -4112,9 +4231,10 @@ Ontologia:
         classe: BR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Parede"
+          é.fase: "BR_Fase3"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F3 - Código: A-01 - Objeto: Parede de vedação - Espessura (Width)."
+          ids.descrição: "Código: A-01 - Objeto: Parede de vedação - Espessura (Width)."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCWALL"
           ids.entidade.tipo: "[ STANDARD | PARTITIONING ]"
@@ -4127,7 +4247,8 @@ Ontologia:
           req.classificação.código: "Regex 3E\.14\.02(\.[0-9]{2})*"
           ids.id: "BIM_BR - RQ_PAR_020"
           ids.nome: "Requisito de parede"
-          req.instrução: "Em Fase: F3 - Código: A-01 - Objeto: Parede de vedação - Espessura (Width)."
+          fase: "F3"
+          req.instrução: "Código: A-01 - Objeto: Parede de vedação - Espessura (Width)."
           req.pset: "Qto_WallBaseQuantities"
           req.propriedade.nome: "Width"
           req.dado.tipo: "IFCLENGTHMEASURE"
@@ -4140,9 +4261,10 @@ Ontologia:
         classe: BR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Parede"
+          é.fase: "BR_Fase4"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F4 - Código: A-01 - Objeto: Parede de vedação - Espessura (Width)."
+          ids.descrição: "Código: A-01 - Objeto: Parede de vedação - Espessura (Width)."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCWALL"
           ids.entidade.tipo: "[ STANDARD | PARTITIONING ]"
@@ -4155,7 +4277,8 @@ Ontologia:
           req.classificação.código: "Regex 3E\.14\.02(\.[0-9]{2})*"
           ids.id: "BIM_BR - RQ_PAR_021"
           ids.nome: "Requisito de parede"
-          req.instrução: "Em Fase: F4 - Código: A-01 - Objeto: Parede de vedação - Espessura (Width)."
+          fase: "F4"
+          req.instrução: "Código: A-01 - Objeto: Parede de vedação - Espessura (Width)."
           req.pset: "Qto_WallBaseQuantities"
           req.propriedade.nome: "Width"
           req.dado.tipo: "IFCLENGTHMEASURE"
@@ -4168,9 +4291,10 @@ Ontologia:
         classe: BR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Parede"
+          é.fase: "BR_Fase5"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F5 - Código: A-01 - Objeto: Parede de vedação - Espessura (Width)."
+          ids.descrição: "Código: A-01 - Objeto: Parede de vedação - Espessura (Width)."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCWALL"
           ids.entidade.tipo: "[ STANDARD | PARTITIONING ]"
@@ -4183,7 +4307,8 @@ Ontologia:
           req.classificação.código: "Regex 3E\.14\.02(\.[0-9]{2})*"
           ids.id: "BIM_BR - RQ_PAR_022"
           ids.nome: "Requisito de parede"
-          req.instrução: "Em Fase: F5 - Código: A-01 - Objeto: Parede de vedação - Espessura (Width)."
+          fase: "F5"
+          req.instrução: "Código: A-01 - Objeto: Parede de vedação - Espessura (Width)."
           req.pset: "Qto_WallBaseQuantities"
           req.propriedade.nome: "Width"
           req.dado.tipo: "IFCLENGTHMEASURE"
@@ -4196,9 +4321,10 @@ Ontologia:
         classe: BR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Parede"
+          é.fase: "BR_Fase6"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F6 - Código: A-01 - Objeto: Parede de vedação - Espessura (Width)."
+          ids.descrição: "Código: A-01 - Objeto: Parede de vedação - Espessura (Width)."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCWALL"
           ids.entidade.tipo: "[ STANDARD | PARTITIONING ]"
@@ -4211,7 +4337,8 @@ Ontologia:
           req.classificação.código: "Regex 3E\.14\.02(\.[0-9]{2})*"
           ids.id: "BIM_BR - RQ_PAR_023"
           ids.nome: "Requisito de parede"
-          req.instrução: "Em Fase: F6 - Código: A-01 - Objeto: Parede de vedação - Espessura (Width)."
+          fase: "F6"
+          req.instrução: "Código: A-01 - Objeto: Parede de vedação - Espessura (Width)."
           req.pset: "Qto_WallBaseQuantities"
           req.propriedade.nome: "Width"
           req.dado.tipo: "IFCLENGTHMEASURE"
@@ -4224,9 +4351,10 @@ Ontologia:
         classe: BR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Parede"
+          é.fase: "BR_Fase3"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F3 - Código: A-01 - Objeto: Parede de vedação - Tratar: IDS_EAP - Em U-06, U-08, U-09 ou U-10 ativado (RQ-6.15). Verificado por IDS complementar."
+          ids.descrição: "Código: A-01 - Objeto: Parede de vedação - IDS_EAP - Em U-06, U-08, U-09 ou U-10 ativado (RQ-6.15). Verificado por IDS complementar."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCWALL"
           ids.entidade.tipo: "[ STANDARD | PARTITIONING ]"
@@ -4239,7 +4367,8 @@ Ontologia:
           req.classificação.código: "Regex 3E\.14\.02(\.[0-9]{2})*"
           ids.id: "BIM_BR - RQ_PAR_024"
           ids.nome: "Requisito de parede"
-          req.instrução: "Em Fase: F3 - Código: A-01 - Objeto: Parede de vedação - Tratar: IDS_EAP - Em U-06, U-08, U-09 ou U-10 ativado (RQ-6.15). Verificado por IDS complementar."
+          fase: "F3"
+          req.instrução: "Código: A-01 - Objeto: Parede de vedação - IDS_EAP - Em U-06, U-08, U-09 ou U-10 ativado (RQ-6.15). Verificado por IDS complementar."
           req.pset: "Pset_WallCommon"
           req.propriedade.nome: "Reference"
           req.propriedade.tipo: "IFCIDENTIFIER"
@@ -4252,9 +4381,10 @@ Ontologia:
         classe: BR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Parede"
+          é.fase: "BR_Fase4"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F4 - Código: A-01 - Objeto: Parede de vedação - Tratar: IDS_EAP - Em U-06, U-08, U-09 ou U-10 ativado (RQ-6.15). Verificado por IDS complementar."
+          ids.descrição: "Código: A-01 - Objeto: Parede de vedação - IDS_EAP - Em U-06, U-08, U-09 ou U-10 ativado (RQ-6.15). Verificado por IDS complementar."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCWALL"
           ids.entidade.tipo: "[ STANDARD | PARTITIONING ]"
@@ -4267,7 +4397,8 @@ Ontologia:
           req.classificação.código: "Regex 3E\.14\.02(\.[0-9]{2})*"
           ids.id: "BIM_BR - RQ_PAR_025"
           ids.nome: "Requisito de parede"
-          req.instrução: "Em Fase: F4 - Código: A-01 - Objeto: Parede de vedação - Tratar: IDS_EAP - Em U-06, U-08, U-09 ou U-10 ativado (RQ-6.15). Verificado por IDS complementar."
+          fase: "F4"
+          req.instrução: "Código: A-01 - Objeto: Parede de vedação - IDS_EAP - Em U-06, U-08, U-09 ou U-10 ativado (RQ-6.15). Verificado por IDS complementar."
           req.pset: "Pset_WallCommon"
           req.propriedade.nome: "Reference"
           req.propriedade.tipo: "IFCIDENTIFIER"
@@ -4280,9 +4411,10 @@ Ontologia:
         classe: BR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Parede"
+          é.fase: "BR_Fase5"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F5 - Código: A-01 - Objeto: Parede de vedação - Tratar: IDS_CEX - Em U-10 ativado (RQ-10.14). Verificado por IDS complementar."
+          ids.descrição: "Código: A-01 - Objeto: Parede de vedação - IDS_CEX - Em U-10 ativado (RQ-10.14). Verificado por IDS complementar."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCWALL"
           ids.entidade.tipo: "[ STANDARD | PARTITIONING ]"
@@ -4295,7 +4427,8 @@ Ontologia:
           req.classificação.código: "Regex 3E\.14\.02(\.[0-9]{2})*"
           ids.id: "BIM_BR - RQ_PAR_026"
           ids.nome: "Requisito de parede"
-          req.instrução: "Em Fase: F5 - Código: A-01 - Objeto: Parede de vedação - Tratar: IDS_CEX - Em U-10 ativado (RQ-10.14). Verificado por IDS complementar."
+          fase: "F5"
+          req.instrução: "Código: A-01 - Objeto: Parede de vedação - IDS_CEX - Em U-10 ativado (RQ-10.14). Verificado por IDS complementar."
           req.pset: "Pset_WallCommon"
           req.propriedade.nome: "Reference"
           req.propriedade.tipo: "IFCIDENTIFIER"
@@ -4308,9 +4441,10 @@ Ontologia:
         classe: BR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Parede"
+          é.fase: "BR_Fase5"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F5 - Código: A-01 - Objeto: Parede de vedação - Tratar: IDS_CEX - Em U-10 ativado (RQ-10.14). Verificado por IDS complementar."
+          ids.descrição: "Código: A-01 - Objeto: Parede de vedação - IDS_CEX - Em U-10 ativado (RQ-10.14). Verificado por IDS complementar."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCWALL"
           ids.entidade.tipo: "[ STANDARD | PARTITIONING ]"
@@ -4323,7 +4457,8 @@ Ontologia:
           req.classificação.código: "Regex 3E\.14\.02(\.[0-9]{2})*"
           ids.id: "BIM_BR - RQ_PAR_027"
           ids.nome: "Requisito de parede"
-          req.instrução: "Em Fase: F5 - Código: A-01 - Objeto: Parede de vedação - Tratar: IDS_CEX - Em U-10 ativado (RQ-10.14). Verificado por IDS complementar."
+          fase: "F5"
+          req.instrução: "Código: A-01 - Objeto: Parede de vedação - IDS_CEX - Em U-10 ativado (RQ-10.14). Verificado por IDS complementar."
           req.pset: "Pset_WallCommon"
           req.propriedade.nome: "Reference"
           req.propriedade.tipo: "IFCIDENTIFIER"
@@ -4336,9 +4471,10 @@ Ontologia:
         classe: BR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Parede"
+          é.fase: "BR_Fase5"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F5 - Código: A-01 - Objeto: Parede de vedação - Tratar: IDS_EAP - Em U-06, U-08, U-09 ou U-10 ativado (RQ-6.15). Verificado por IDS complementar."
+          ids.descrição: "Código: A-01 - Objeto: Parede de vedação - IDS_EAP - Em U-06, U-08, U-09 ou U-10 ativado (RQ-6.15). Verificado por IDS complementar."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCWALL"
           ids.entidade.tipo: "[ STANDARD | PARTITIONING ]"
@@ -4351,7 +4487,8 @@ Ontologia:
           req.classificação.código: "Regex 3E\.14\.02(\.[0-9]{2})*"
           ids.id: "BIM_BR - RQ_PAR_028"
           ids.nome: "Requisito de parede"
-          req.instrução: "Em Fase: F5 - Código: A-01 - Objeto: Parede de vedação - Tratar: IDS_EAP - Em U-06, U-08, U-09 ou U-10 ativado (RQ-6.15). Verificado por IDS complementar."
+          fase: "F5"
+          req.instrução: "Código: A-01 - Objeto: Parede de vedação - IDS_EAP - Em U-06, U-08, U-09 ou U-10 ativado (RQ-6.15). Verificado por IDS complementar."
           req.pset: "Pset_WallCommon"
           req.propriedade.nome: "Reference"
           req.propriedade.tipo: "IFCIDENTIFIER"
@@ -4364,9 +4501,10 @@ Ontologia:
         classe: BR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Parede"
+          é.fase: "BR_Fase6"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F6 - Código: A-01 - Objeto: Parede de vedação - Tratar: IDS_CEX - Em U-10 ativado (RQ-10.14). Verificado por IDS complementar."
+          ids.descrição: "Código: A-01 - Objeto: Parede de vedação - IDS_CEX - Em U-10 ativado (RQ-10.14). Verificado por IDS complementar."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCWALL"
           ids.entidade.tipo: "[ STANDARD | PARTITIONING ]"
@@ -4379,7 +4517,8 @@ Ontologia:
           req.classificação.código: "Regex 3E\.14\.02(\.[0-9]{2})*"
           ids.id: "BIM_BR - RQ_PAR_029"
           ids.nome: "Requisito de parede"
-          req.instrução: "Em Fase: F6 - Código: A-01 - Objeto: Parede de vedação - Tratar: IDS_CEX - Em U-10 ativado (RQ-10.14). Verificado por IDS complementar."
+          fase: "F6"
+          req.instrução: "Código: A-01 - Objeto: Parede de vedação - IDS_CEX - Em U-10 ativado (RQ-10.14). Verificado por IDS complementar."
           req.pset: "Pset_WallCommon"
           req.propriedade.nome: "Reference"
           req.propriedade.tipo: "IFCIDENTIFIER"
@@ -4392,9 +4531,10 @@ Ontologia:
         classe: BR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Parede"
+          é.fase: "BR_Fase6"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F6 - Código: A-01 - Objeto: Parede de vedação - Tratar: IDS_CEX - Em U-10 ativado (RQ-10.14). Verificado por IDS complementar."
+          ids.descrição: "Código: A-01 - Objeto: Parede de vedação - IDS_CEX - Em U-10 ativado (RQ-10.14). Verificado por IDS complementar."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCWALL"
           ids.entidade.tipo: "[ STANDARD | PARTITIONING ]"
@@ -4407,7 +4547,8 @@ Ontologia:
           req.classificação.código: "Regex 3E\.14\.02(\.[0-9]{2})*"
           ids.id: "BIM_BR - RQ_PAR_030"
           ids.nome: "Requisito de parede"
-          req.instrução: "Em Fase: F6 - Código: A-01 - Objeto: Parede de vedação - Tratar: IDS_CEX - Em U-10 ativado (RQ-10.14). Verificado por IDS complementar."
+          fase: "F6"
+          req.instrução: "Código: A-01 - Objeto: Parede de vedação - IDS_CEX - Em U-10 ativado (RQ-10.14). Verificado por IDS complementar."
           req.pset: "Pset_WallCommon"
           req.propriedade.nome: "Reference"
           req.propriedade.tipo: "IFCIDENTIFIER"
@@ -4420,9 +4561,10 @@ Ontologia:
         classe: BR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Parede"
+          é.fase: "BR_Fase6"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F6 - Código: A-01 - Objeto: Parede de vedação - Tratar: IDS_EAP - Em U-06, U-08, U-09 ou U-10 ativado (RQ-6.15). Verificado por IDS complementar."
+          ids.descrição: "Código: A-01 - Objeto: Parede de vedação - IDS_EAP - Em U-06, U-08, U-09 ou U-10 ativado (RQ-6.15). Verificado por IDS complementar."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCWALL"
           ids.entidade.tipo: "[ STANDARD | PARTITIONING ]"
@@ -4435,7 +4577,8 @@ Ontologia:
           req.classificação.código: "Regex 3E\.14\.02(\.[0-9]{2})*"
           ids.id: "BIM_BR - RQ_PAR_031"
           ids.nome: "Requisito de parede"
-          req.instrução: "Em Fase: F6 - Código: A-01 - Objeto: Parede de vedação - Tratar: IDS_EAP - Em U-06, U-08, U-09 ou U-10 ativado (RQ-6.15). Verificado por IDS complementar."
+          fase: "F6"
+          req.instrução: "Código: A-01 - Objeto: Parede de vedação - IDS_EAP - Em U-06, U-08, U-09 ou U-10 ativado (RQ-6.15). Verificado por IDS complementar."
           req.pset: "Pset_WallCommon"
           req.propriedade.nome: "Reference"
           req.propriedade.tipo: "IFCIDENTIFIER"
@@ -4448,9 +4591,10 @@ Ontologia:
         classe: BR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Parede"
+          é.fase: "BR_Fase0"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F0 - Código: A-01 - Objeto: Parede de vedação - GlobalId exigido -  estabilidade entre revisões é verificada por comparação (Verificação_T)."
+          ids.descrição: "Código: A-01 - Objeto: Parede de vedação - GlobalId exigido -  estabilidade entre revisões é verificada por comparação (Verificação_T)."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCWALL"
           ids.entidade.tipo: "[ STANDARD | PARTITIONING ]"
@@ -4463,7 +4607,8 @@ Ontologia:
           req.classificação.código: "Regex 3E\.14\.02(\.[0-9]{2})*"
           ids.id: "BIM_BR - RQ_PAR_032"
           ids.nome: "Requisito de parede"
-          req.instrução: "Em Fase: F0 - Código: A-01 - Objeto: Parede de vedação - GlobalId exigido -  estabilidade entre revisões é verificada por comparação (Verificação_T)."
+          fase: "F0"
+          req.instrução: "Código: A-01 - Objeto: Parede de vedação - GlobalId exigido -  estabilidade entre revisões é verificada por comparação (Verificação_T)."
           objeto: "Requisito de parede"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -4472,9 +4617,10 @@ Ontologia:
         classe: BR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Parede"
+          é.fase: "BR_Fase0"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F0 - Código: A-01 - Objeto: Parede de vedação - Atributo exigido."
+          ids.descrição: "Código: A-01 - Objeto: Parede de vedação - Atributo exigido."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCWALL"
           ids.entidade.tipo: "[ STANDARD | PARTITIONING ]"
@@ -4487,7 +4633,8 @@ Ontologia:
           req.classificação.código: "Regex 3E\.14\.02(\.[0-9]{2})*"
           ids.id: "BIM_BR - RQ_PAR_033"
           ids.nome: "Requisito de parede"
-          req.instrução: "Em Fase: F0 - Código: A-01 - Objeto: Parede de vedação - Atributo exigido."
+          fase: "F0"
+          req.instrução: "Código: A-01 - Objeto: Parede de vedação - Atributo exigido."
           objeto: "Requisito de parede"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -4496,9 +4643,10 @@ Ontologia:
         classe: BR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Parede"
+          é.fase: "BR_Fase0"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F0 - Código: A-01 - Objeto: Parede de vedação - Atributo exigido."
+          ids.descrição: "Código: A-01 - Objeto: Parede de vedação - Atributo exigido."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCWALL"
           ids.entidade.tipo: "[ STANDARD | PARTITIONING ]"
@@ -4511,7 +4659,8 @@ Ontologia:
           req.classificação.código: "Regex 3E\.14\.02(\.[0-9]{2})*"
           ids.id: "BIM_BR - RQ_PAR_034"
           ids.nome: "Requisito de parede"
-          req.instrução: "Em Fase: F0 - Código: A-01 - Objeto: Parede de vedação - Atributo exigido."
+          fase: "F0"
+          req.instrução: "Código: A-01 - Objeto: Parede de vedação - Atributo exigido."
           objeto: "Requisito de parede"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -4520,9 +4669,10 @@ Ontologia:
         classe: BR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Parede"
+          é.fase: "BR_Fase2"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F2 - Código: A-01 - Objeto: Parede de vedação - GlobalId exigido - Entre revisões é verificada por Verificação Técnica."
+          ids.descrição: "Código: A-01 - Objeto: Parede de vedação - GlobalId exigido - Entre revisões é verificada por Verificação Técnica."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCWALL"
           ids.entidade.tipo: "[ STANDARD | PARTITIONING ]"
@@ -4535,7 +4685,8 @@ Ontologia:
           req.classificação.código: "Regex 3E\.14\.02(\.[0-9]{2})*"
           ids.id: "BIM_BR - RQ_PAR_035"
           ids.nome: "Requisito de parede"
-          req.instrução: "Em Fase: F2 - Código: A-01 - Objeto: Parede de vedação - GlobalId exigido - Entre revisões é verificada por Verificação Técnica."
+          fase: "F2"
+          req.instrução: "Código: A-01 - Objeto: Parede de vedação - GlobalId exigido - Entre revisões é verificada por Verificação Técnica."
           objeto: "Requisito de parede"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -4544,9 +4695,10 @@ Ontologia:
         classe: BR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Parede"
+          é.fase: "BR_Fase2"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F2 - Código: A-01 - Objeto: Parede de vedação - Atributo exigido."
+          ids.descrição: "Código: A-01 - Objeto: Parede de vedação - Atributo exigido."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCWALL"
           ids.entidade.tipo: "[ STANDARD | PARTITIONING ]"
@@ -4559,7 +4711,8 @@ Ontologia:
           req.classificação.código: "Regex 3E\.14\.02(\.[0-9]{2})*"
           ids.id: "BIM_BR - RQ_PAR_036"
           ids.nome: "Requisito de parede"
-          req.instrução: "Em Fase: F2 - Código: A-01 - Objeto: Parede de vedação - Atributo exigido."
+          fase: "F2"
+          req.instrução: "Código: A-01 - Objeto: Parede de vedação - Atributo exigido."
           objeto: "Requisito de parede"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -4568,9 +4721,10 @@ Ontologia:
         classe: BR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Parede"
+          é.fase: "BR_Fase3"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F3 - Código: A-01 - Objeto: Parede de vedação - GlobalId exigido - Entre revisões é verificada por Verificação Técnica."
+          ids.descrição: "Código: A-01 - Objeto: Parede de vedação - GlobalId exigido - Entre revisões é verificada por Verificação Técnica."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCWALL"
           ids.entidade.tipo: "[ STANDARD | PARTITIONING ]"
@@ -4583,7 +4737,8 @@ Ontologia:
           req.classificação.código: "Regex 3E\.14\.02(\.[0-9]{2})*"
           ids.id: "BIM_BR - RQ_PAR_037"
           ids.nome: "Requisito de parede"
-          req.instrução: "Em Fase: F3 - Código: A-01 - Objeto: Parede de vedação - GlobalId exigido - Entre revisões é verificada por Verificação Técnica."
+          fase: "F3"
+          req.instrução: "Código: A-01 - Objeto: Parede de vedação - GlobalId exigido - Entre revisões é verificada por Verificação Técnica."
           objeto: "Requisito de parede"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -4592,9 +4747,10 @@ Ontologia:
         classe: BR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Parede"
+          é.fase: "BR_Fase3"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F3 - Código: A-01 - Objeto: Parede de vedação - Atributo exigido."
+          ids.descrição: "Código: A-01 - Objeto: Parede de vedação - Atributo exigido."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCWALL"
           ids.entidade.tipo: "[ STANDARD | PARTITIONING ]"
@@ -4607,7 +4763,8 @@ Ontologia:
           req.classificação.código: "Regex 3E\.14\.02(\.[0-9]{2})*"
           ids.id: "BIM_BR - RQ_PAR_038"
           ids.nome: "Requisito de parede"
-          req.instrução: "Em Fase: F3 - Código: A-01 - Objeto: Parede de vedação - Atributo exigido."
+          fase: "F3"
+          req.instrução: "Código: A-01 - Objeto: Parede de vedação - Atributo exigido."
           objeto: "Requisito de parede"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -4616,9 +4773,10 @@ Ontologia:
         classe: BR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Parede"
+          é.fase: "BR_Fase3"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F3 - Código: A-01 - Objeto: Parede de vedação - Atributo exigido."
+          ids.descrição: "Código: A-01 - Objeto: Parede de vedação - Atributo exigido."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCWALL"
           ids.entidade.tipo: "[ STANDARD | PARTITIONING ]"
@@ -4631,7 +4789,8 @@ Ontologia:
           req.classificação.código: "Regex 3E\.14\.02(\.[0-9]{2})*"
           ids.id: "BIM_BR - RQ_PAR_039"
           ids.nome: "Requisito de parede"
-          req.instrução: "Em Fase: F3 - Código: A-01 - Objeto: Parede de vedação - Atributo exigido."
+          fase: "F3"
+          req.instrução: "Código: A-01 - Objeto: Parede de vedação - Atributo exigido."
           objeto: "Requisito de parede"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -4640,9 +4799,10 @@ Ontologia:
         classe: BR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Parede"
+          é.fase: "BR_Fase4"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F4 - Código: A-01 - Objeto: Parede de vedação - GlobalId exigido - Entre revisões é verificada por Verificação Técnica."
+          ids.descrição: "Código: A-01 - Objeto: Parede de vedação - GlobalId exigido - Entre revisões é verificada por Verificação Técnica."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCWALL"
           ids.entidade.tipo: "[ STANDARD | PARTITIONING ]"
@@ -4655,7 +4815,8 @@ Ontologia:
           req.classificação.código: "Regex 3E\.14\.02(\.[0-9]{2})*"
           ids.id: "BIM_BR - RQ_PAR_040"
           ids.nome: "Requisito de parede"
-          req.instrução: "Em Fase: F4 - Código: A-01 - Objeto: Parede de vedação - GlobalId exigido - Entre revisões é verificada por Verificação Técnica."
+          fase: "F4"
+          req.instrução: "Código: A-01 - Objeto: Parede de vedação - GlobalId exigido - Entre revisões é verificada por Verificação Técnica."
           objeto: "Requisito de parede"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -4664,9 +4825,10 @@ Ontologia:
         classe: BR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Parede"
+          é.fase: "BR_Fase4"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F4 - Código: A-01 - Objeto: Parede de vedação - Atributo exigido."
+          ids.descrição: "Código: A-01 - Objeto: Parede de vedação - Atributo exigido."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCWALL"
           ids.entidade.tipo: "[ STANDARD | PARTITIONING ]"
@@ -4679,7 +4841,8 @@ Ontologia:
           req.classificação.código: "Regex 3E\.14\.02(\.[0-9]{2})*"
           ids.id: "BIM_BR - RQ_PAR_041"
           ids.nome: "Requisito de parede"
-          req.instrução: "Em Fase: F4 - Código: A-01 - Objeto: Parede de vedação - Atributo exigido."
+          fase: "F4"
+          req.instrução: "Código: A-01 - Objeto: Parede de vedação - Atributo exigido."
           objeto: "Requisito de parede"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -4688,9 +4851,10 @@ Ontologia:
         classe: BR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Parede"
+          é.fase: "BR_Fase4"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F4 - Código: A-01 - Objeto: Parede de vedação - Atributo exigido."
+          ids.descrição: "Código: A-01 - Objeto: Parede de vedação - Atributo exigido."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCWALL"
           ids.entidade.tipo: "[ STANDARD | PARTITIONING ]"
@@ -4703,7 +4867,8 @@ Ontologia:
           req.classificação.código: "Regex 3E\.14\.02(\.[0-9]{2})*"
           ids.id: "BIM_BR - RQ_PAR_042"
           ids.nome: "Requisito de parede"
-          req.instrução: "Em Fase: F4 - Código: A-01 - Objeto: Parede de vedação - Atributo exigido."
+          fase: "F4"
+          req.instrução: "Código: A-01 - Objeto: Parede de vedação - Atributo exigido."
           objeto: "Requisito de parede"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -4712,9 +4877,10 @@ Ontologia:
         classe: BR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Parede"
+          é.fase: "BR_Fase5"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F5 - Código: A-01 - Objeto: Parede de vedação - GlobalId exigido - Entre revisões é verificada por Verificação Técnica."
+          ids.descrição: "Código: A-01 - Objeto: Parede de vedação - GlobalId exigido - Entre revisões é verificada por Verificação Técnica."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCWALL"
           ids.entidade.tipo: "[ STANDARD | PARTITIONING ]"
@@ -4727,7 +4893,8 @@ Ontologia:
           req.classificação.código: "Regex 3E\.14\.02(\.[0-9]{2})*"
           ids.id: "BIM_BR - RQ_PAR_043"
           ids.nome: "Requisito de parede"
-          req.instrução: "Em Fase: F5 - Código: A-01 - Objeto: Parede de vedação - GlobalId exigido - Entre revisões é verificada por Verificação Técnica."
+          fase: "F5"
+          req.instrução: "Código: A-01 - Objeto: Parede de vedação - GlobalId exigido - Entre revisões é verificada por Verificação Técnica."
           objeto: "Requisito de parede"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -4736,9 +4903,10 @@ Ontologia:
         classe: BR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Parede"
+          é.fase: "BR_Fase5"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F5 - Código: A-01 - Objeto: Parede de vedação - Atributo exigido."
+          ids.descrição: "Código: A-01 - Objeto: Parede de vedação - Atributo exigido."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCWALL"
           ids.entidade.tipo: "[ STANDARD | PARTITIONING ]"
@@ -4751,7 +4919,8 @@ Ontologia:
           req.classificação.código: "Regex 3E\.14\.02(\.[0-9]{2})*"
           ids.id: "BIM_BR - RQ_PAR_044"
           ids.nome: "Requisito de parede"
-          req.instrução: "Em Fase: F5 - Código: A-01 - Objeto: Parede de vedação - Atributo exigido."
+          fase: "F5"
+          req.instrução: "Código: A-01 - Objeto: Parede de vedação - Atributo exigido."
           objeto: "Requisito de parede"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -4760,9 +4929,10 @@ Ontologia:
         classe: BR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Parede"
+          é.fase: "BR_Fase5"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F5 - Código: A-01 - Objeto: Parede de vedação - Atributo exigido."
+          ids.descrição: "Código: A-01 - Objeto: Parede de vedação - Atributo exigido."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCWALL"
           ids.entidade.tipo: "[ STANDARD | PARTITIONING ]"
@@ -4775,7 +4945,8 @@ Ontologia:
           req.classificação.código: "Regex 3E\.14\.02(\.[0-9]{2})*"
           ids.id: "BIM_BR - RQ_PAR_045"
           ids.nome: "Requisito de parede"
-          req.instrução: "Em Fase: F5 - Código: A-01 - Objeto: Parede de vedação - Atributo exigido."
+          fase: "F5"
+          req.instrução: "Código: A-01 - Objeto: Parede de vedação - Atributo exigido."
           objeto: "Requisito de parede"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -4784,9 +4955,10 @@ Ontologia:
         classe: BR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Parede"
+          é.fase: "BR_Fase6"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F6 - Código: A-01 - Objeto: Parede de vedação - GlobalId exigido - Entre revisões é verificada por Verificação Técnica."
+          ids.descrição: "Código: A-01 - Objeto: Parede de vedação - GlobalId exigido - Entre revisões é verificada por Verificação Técnica."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCWALL"
           ids.entidade.tipo: "[ STANDARD | PARTITIONING ]"
@@ -4799,7 +4971,8 @@ Ontologia:
           req.classificação.código: "Regex 3E\.14\.02(\.[0-9]{2})*"
           ids.id: "BIM_BR - RQ_PAR_046"
           ids.nome: "Requisito de parede"
-          req.instrução: "Em Fase: F6 - Código: A-01 - Objeto: Parede de vedação - GlobalId exigido - Entre revisões é verificada por Verificação Técnica."
+          fase: "F6"
+          req.instrução: "Código: A-01 - Objeto: Parede de vedação - GlobalId exigido - Entre revisões é verificada por Verificação Técnica."
           objeto: "Requisito de parede"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -4808,9 +4981,10 @@ Ontologia:
         classe: BR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Parede"
+          é.fase: "BR_Fase6"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F6 - Código: A-01 - Objeto: Parede de vedação - Atributo exigido."
+          ids.descrição: "Código: A-01 - Objeto: Parede de vedação - Atributo exigido."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCWALL"
           ids.entidade.tipo: "[ STANDARD | PARTITIONING ]"
@@ -4823,7 +4997,8 @@ Ontologia:
           req.classificação.código: "Regex 3E\.14\.02(\.[0-9]{2})*"
           ids.id: "BIM_BR - RQ_PAR_047"
           ids.nome: "Requisito de parede"
-          req.instrução: "Em Fase: F6 - Código: A-01 - Objeto: Parede de vedação - Atributo exigido."
+          fase: "F6"
+          req.instrução: "Código: A-01 - Objeto: Parede de vedação - Atributo exigido."
           objeto: "Requisito de parede"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -4832,9 +5007,10 @@ Ontologia:
         classe: BR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Parede"
+          é.fase: "BR_Fase6"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F6 - Código: A-01 - Objeto: Parede de vedação - Atributo exigido."
+          ids.descrição: "Código: A-01 - Objeto: Parede de vedação - Atributo exigido."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCWALL"
           ids.entidade.tipo: "[ STANDARD | PARTITIONING ]"
@@ -4847,7 +5023,8 @@ Ontologia:
           req.classificação.código: "Regex 3E\.14\.02(\.[0-9]{2})*"
           ids.id: "BIM_BR - RQ_PAR_048"
           ids.nome: "Requisito de parede"
-          req.instrução: "Em Fase: F6 - Código: A-01 - Objeto: Parede de vedação - Atributo exigido."
+          fase: "F6"
+          req.instrução: "Código: A-01 - Objeto: Parede de vedação - Atributo exigido."
           objeto: "Requisito de parede"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -4856,9 +5033,10 @@ Ontologia:
         classe: BR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Parede"
+          é.fase: "BR_Fase7"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F7 - Código: A-01 - Objeto: Parede de vedação - GlobalId exigido - Entre revisões é verificada por Verificação Técnica."
+          ids.descrição: "Código: A-01 - Objeto: Parede de vedação - GlobalId exigido - Entre revisões é verificada por Verificação Técnica."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCWALL"
           ids.entidade.tipo: "[ STANDARD | PARTITIONING ]"
@@ -4871,7 +5049,8 @@ Ontologia:
           req.classificação.código: "Regex 3E\.14\.02(\.[0-9]{2})*"
           ids.id: "BIM_BR - RQ_PAR_049"
           ids.nome: "Requisito de parede"
-          req.instrução: "Em Fase: F7 - Código: A-01 - Objeto: Parede de vedação - GlobalId exigido - Entre revisões é verificada por Verificação Técnica."
+          fase: "F7"
+          req.instrução: "Código: A-01 - Objeto: Parede de vedação - GlobalId exigido - Entre revisões é verificada por Verificação Técnica."
           objeto: "Requisito de parede"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -4880,9 +5059,10 @@ Ontologia:
         classe: BR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Parede"
+          é.fase: "BR_Fase7"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F7 - Código: A-01 - Objeto: Parede de vedação - Atributo exigido."
+          ids.descrição: "Código: A-01 - Objeto: Parede de vedação - Atributo exigido."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCWALL"
           ids.entidade.tipo: "[ STANDARD | PARTITIONING ]"
@@ -4895,7 +5075,8 @@ Ontologia:
           req.classificação.código: "Regex 3E\.14\.02(\.[0-9]{2})*"
           ids.id: "BIM_BR - RQ_PAR_050"
           ids.nome: "Requisito de parede"
-          req.instrução: "Em Fase: F7 - Código: A-01 - Objeto: Parede de vedação - Atributo exigido."
+          fase: "F7"
+          req.instrução: "Código: A-01 - Objeto: Parede de vedação - Atributo exigido."
           objeto: "Requisito de parede"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -4904,9 +5085,10 @@ Ontologia:
         classe: BR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Parede"
+          é.fase: "BR_Fase7"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F7 - Código: A-01 - Objeto: Parede de vedação - Atributo exigido."
+          ids.descrição: "Código: A-01 - Objeto: Parede de vedação - Atributo exigido."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCWALL"
           ids.entidade.tipo: "[ STANDARD | PARTITIONING ]"
@@ -4919,7 +5101,8 @@ Ontologia:
           req.classificação.código: "Regex 3E\.14\.02(\.[0-9]{2})*"
           ids.id: "BIM_BR - RQ_PAR_051"
           ids.nome: "Requisito de parede"
-          req.instrução: "Em Fase: F7 - Código: A-01 - Objeto: Parede de vedação - Atributo exigido."
+          fase: "F7"
+          req.instrução: "Código: A-01 - Objeto: Parede de vedação - Atributo exigido."
           objeto: "Requisito de parede"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -4928,9 +5111,10 @@ Ontologia:
         classe: BR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Parede"
+          é.fase: "BR_Fase0"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F0 - Código: A-01 - Objeto: Parede de vedação - Classificação exigida - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando não houver código (RQ-6.13). - Parte requerente deve conferir por IDS próprio do órgão."
+          ids.descrição: "Código: A-01 - Objeto: Parede de vedação - Classificação exigida - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando não houver código (RQ-6.13). - Parte requerente deve conferir por IDS próprio do órgão."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCWALL"
           ids.entidade.tipo: "[ STANDARD | PARTITIONING ]"
@@ -4943,7 +5127,8 @@ Ontologia:
           req.classificação.código: "Regex 3E\.14\.02(\.[0-9]{2})*"
           ids.id: "BIM_BR - RQ_PAR_052"
           ids.nome: "Requisito de parede"
-          req.instrução: "Em Fase: F0 - Código: A-01 - Objeto: Parede de vedação - Classificação exigida - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando não houver código (RQ-6.13). - Parte requerente deve conferir por IDS próprio do órgão."
+          fase: "F0"
+          req.instrução: "Código: A-01 - Objeto: Parede de vedação - Classificação exigida - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando não houver código (RQ-6.13). - Parte requerente deve conferir por IDS próprio do órgão."
           objeto: "Requisito de parede"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -4952,9 +5137,10 @@ Ontologia:
         classe: BR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Parede"
+          é.fase: "BR_Fase3"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F3 - Código: A-01 - Objeto: Parede de vedação - Classificação exigida - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando não houver código (RQ-6.13). - Parte requerente deve conferir por IDS próprio do órgão."
+          ids.descrição: "Código: A-01 - Objeto: Parede de vedação - Classificação exigida - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando não houver código (RQ-6.13). - Parte requerente deve conferir por IDS próprio do órgão."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCWALL"
           ids.entidade.tipo: "[ STANDARD | PARTITIONING ]"
@@ -4967,7 +5153,8 @@ Ontologia:
           req.classificação.código: "Regex 3E\.14\.02(\.[0-9]{2})*"
           ids.id: "BIM_BR - RQ_PAR_053"
           ids.nome: "Requisito de parede"
-          req.instrução: "Em Fase: F3 - Código: A-01 - Objeto: Parede de vedação - Classificação exigida - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando não houver código (RQ-6.13). - Parte requerente deve conferir por IDS próprio do órgão."
+          fase: "F3"
+          req.instrução: "Código: A-01 - Objeto: Parede de vedação - Classificação exigida - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando não houver código (RQ-6.13). - Parte requerente deve conferir por IDS próprio do órgão."
           objeto: "Requisito de parede"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -4976,9 +5163,10 @@ Ontologia:
         classe: BR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Parede"
+          é.fase: "BR_Fase4"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F4 - Código: A-01 - Objeto: Parede de vedação - Classificação exigida - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando não houver código (RQ-6.13). - Parte requerente deve conferir por IDS próprio do órgão."
+          ids.descrição: "Código: A-01 - Objeto: Parede de vedação - Classificação exigida - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando não houver código (RQ-6.13). - Parte requerente deve conferir por IDS próprio do órgão."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCWALL"
           ids.entidade.tipo: "[ STANDARD | PARTITIONING ]"
@@ -4991,7 +5179,8 @@ Ontologia:
           req.classificação.código: "Regex 3E\.14\.02(\.[0-9]{2})*"
           ids.id: "BIM_BR - RQ_PAR_054"
           ids.nome: "Requisito de parede"
-          req.instrução: "Em Fase: F4 - Código: A-01 - Objeto: Parede de vedação - Classificação exigida - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando não houver código (RQ-6.13). - Parte requerente deve conferir por IDS próprio do órgão."
+          fase: "F4"
+          req.instrução: "Código: A-01 - Objeto: Parede de vedação - Classificação exigida - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando não houver código (RQ-6.13). - Parte requerente deve conferir por IDS próprio do órgão."
           objeto: "Requisito de parede"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -5000,9 +5189,10 @@ Ontologia:
         classe: BR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Parede"
+          é.fase: "BR_Fase5"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F5 - Código: A-01 - Objeto: Parede de vedação - Classificação exigida - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando não houver código (RQ-6.13). - Parte requerente deve conferir por IDS próprio do órgão."
+          ids.descrição: "Código: A-01 - Objeto: Parede de vedação - Classificação exigida - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando não houver código (RQ-6.13). - Parte requerente deve conferir por IDS próprio do órgão."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCWALL"
           ids.entidade.tipo: "[ STANDARD | PARTITIONING ]"
@@ -5015,7 +5205,8 @@ Ontologia:
           req.classificação.código: "Regex 3E\.14\.02(\.[0-9]{2})*"
           ids.id: "BIM_BR - RQ_PAR_055"
           ids.nome: "Requisito de parede"
-          req.instrução: "Em Fase: F5 - Código: A-01 - Objeto: Parede de vedação - Classificação exigida - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando não houver código (RQ-6.13). - Parte requerente deve conferir por IDS próprio do órgão."
+          fase: "F5"
+          req.instrução: "Código: A-01 - Objeto: Parede de vedação - Classificação exigida - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando não houver código (RQ-6.13). - Parte requerente deve conferir por IDS próprio do órgão."
           objeto: "Requisito de parede"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -5024,9 +5215,10 @@ Ontologia:
         classe: BR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Parede"
+          é.fase: "BR_Fase6"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F6 - Código: A-01 - Objeto: Parede de vedação - Classificação exigida - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando não houver código (RQ-6.13). - Parte requerente deve conferir por IDS próprio do órgão."
+          ids.descrição: "Código: A-01 - Objeto: Parede de vedação - Classificação exigida - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando não houver código (RQ-6.13). - Parte requerente deve conferir por IDS próprio do órgão."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCWALL"
           ids.entidade.tipo: "[ STANDARD | PARTITIONING ]"
@@ -5039,7 +5231,8 @@ Ontologia:
           req.classificação.código: "Regex 3E\.14\.02(\.[0-9]{2})*"
           ids.id: "BIM_BR - RQ_PAR_056"
           ids.nome: "Requisito de parede"
-          req.instrução: "Em Fase: F6 - Código: A-01 - Objeto: Parede de vedação - Classificação exigida - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando não houver código (RQ-6.13). - Parte requerente deve conferir por IDS próprio do órgão."
+          fase: "F6"
+          req.instrução: "Código: A-01 - Objeto: Parede de vedação - Classificação exigida - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando não houver código (RQ-6.13). - Parte requerente deve conferir por IDS próprio do órgão."
           objeto: "Requisito de parede"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -5048,9 +5241,10 @@ Ontologia:
         classe: BR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Parede"
+          é.fase: "BR_Fase7"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F7 - Código: A-01 - Objeto: Parede de vedação - Classificação exigida - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando não houver código (RQ-6.13). - Parte requerente deve conferir por IDS próprio do órgão."
+          ids.descrição: "Código: A-01 - Objeto: Parede de vedação - Classificação exigida - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando não houver código (RQ-6.13). - Parte requerente deve conferir por IDS próprio do órgão."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCWALL"
           ids.entidade.tipo: "[ STANDARD | PARTITIONING ]"
@@ -5063,7 +5257,8 @@ Ontologia:
           req.classificação.código: "Regex 3E\.14\.02(\.[0-9]{2})*"
           ids.id: "BIM_BR - RQ_PAR_057"
           ids.nome: "Requisito de parede"
-          req.instrução: "Em Fase: F7 - Código: A-01 - Objeto: Parede de vedação - Classificação exigida - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando não houver código (RQ-6.13). - Parte requerente deve conferir por IDS próprio do órgão."
+          fase: "F7"
+          req.instrução: "Código: A-01 - Objeto: Parede de vedação - Classificação exigida - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando não houver código (RQ-6.13). - Parte requerente deve conferir por IDS próprio do órgão."
           objeto: "Requisito de parede"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -5072,9 +5267,10 @@ Ontologia:
         classe: BR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Parede"
+          é.fase: "BR_Fase0"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F0 - Código: A-01 - Objeto: Parede de vedação - Parte de Andar."
+          ids.descrição: "Código: A-01 - Objeto: Parede de vedação - Parte de Andar."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCWALL"
           ids.entidade.tipo: "[ STANDARD | PARTITIONING ]"
@@ -5087,7 +5283,8 @@ Ontologia:
           req.classificação.código: "Regex 3E\.14\.02(\.[0-9]{2})*"
           ids.id: "BIM_BR - RQ_PAR_058"
           ids.nome: "Requisito de parede"
-          req.instrução: "Em Fase: F0 - Código: A-01 - Objeto: Parede de vedação - Parte de Andar."
+          fase: "F0"
+          req.instrução: "Código: A-01 - Objeto: Parede de vedação - Parte de Andar."
           objeto: "Requisito de parede"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -5096,9 +5293,10 @@ Ontologia:
         classe: BR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Parede"
+          é.fase: "BR_Fase2"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F2 - Código: A-01 - Objeto: Parede de vedação - Parte de Andar."
+          ids.descrição: "Código: A-01 - Objeto: Parede de vedação - Parte de Andar."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCWALL"
           ids.entidade.tipo: "[ STANDARD | PARTITIONING ]"
@@ -5111,7 +5309,8 @@ Ontologia:
           req.classificação.código: "Regex 3E\.14\.02(\.[0-9]{2})*"
           ids.id: "BIM_BR - RQ_PAR_059"
           ids.nome: "Requisito de parede"
-          req.instrução: "Em Fase: F2 - Código: A-01 - Objeto: Parede de vedação - Parte de Andar."
+          fase: "F2"
+          req.instrução: "Código: A-01 - Objeto: Parede de vedação - Parte de Andar."
           objeto: "Requisito de parede"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -5120,9 +5319,10 @@ Ontologia:
         classe: BR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Parede"
+          é.fase: "BR_Fase3"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F3 - Código: A-01 - Objeto: Parede de vedação - Parte de Andar."
+          ids.descrição: "Código: A-01 - Objeto: Parede de vedação - Parte de Andar."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCWALL"
           ids.entidade.tipo: "[ STANDARD | PARTITIONING ]"
@@ -5135,7 +5335,8 @@ Ontologia:
           req.classificação.código: "Regex 3E\.14\.02(\.[0-9]{2})*"
           ids.id: "BIM_BR - RQ_PAR_060"
           ids.nome: "Requisito de parede"
-          req.instrução: "Em Fase: F3 - Código: A-01 - Objeto: Parede de vedação - Parte de Andar."
+          fase: "F3"
+          req.instrução: "Código: A-01 - Objeto: Parede de vedação - Parte de Andar."
           objeto: "Requisito de parede"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -5144,9 +5345,10 @@ Ontologia:
         classe: BR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Parede"
+          é.fase: "BR_Fase4"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F4 - Código: A-01 - Objeto: Parede de vedação - Parte de Andar."
+          ids.descrição: "Código: A-01 - Objeto: Parede de vedação - Parte de Andar."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCWALL"
           ids.entidade.tipo: "[ STANDARD | PARTITIONING ]"
@@ -5159,7 +5361,8 @@ Ontologia:
           req.classificação.código: "Regex 3E\.14\.02(\.[0-9]{2})*"
           ids.id: "BIM_BR - RQ_PAR_061"
           ids.nome: "Requisito de parede"
-          req.instrução: "Em Fase: F4 - Código: A-01 - Objeto: Parede de vedação - Parte de Andar."
+          fase: "F4"
+          req.instrução: "Código: A-01 - Objeto: Parede de vedação - Parte de Andar."
           objeto: "Requisito de parede"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -5168,9 +5371,10 @@ Ontologia:
         classe: BR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Parede"
+          é.fase: "BR_Fase5"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F5 - Código: A-01 - Objeto: Parede de vedação - Parte de Andar."
+          ids.descrição: "Código: A-01 - Objeto: Parede de vedação - Parte de Andar."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCWALL"
           ids.entidade.tipo: "[ STANDARD | PARTITIONING ]"
@@ -5183,7 +5387,8 @@ Ontologia:
           req.classificação.código: "Regex 3E\.14\.02(\.[0-9]{2})*"
           ids.id: "BIM_BR - RQ_PAR_062"
           ids.nome: "Requisito de parede"
-          req.instrução: "Em Fase: F5 - Código: A-01 - Objeto: Parede de vedação - Parte de Andar."
+          fase: "F5"
+          req.instrução: "Código: A-01 - Objeto: Parede de vedação - Parte de Andar."
           objeto: "Requisito de parede"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -5192,9 +5397,10 @@ Ontologia:
         classe: BR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Parede"
+          é.fase: "BR_Fase6"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F6 - Código: A-01 - Objeto: Parede de vedação - Parte de Andar."
+          ids.descrição: "Código: A-01 - Objeto: Parede de vedação - Parte de Andar."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCWALL"
           ids.entidade.tipo: "[ STANDARD | PARTITIONING ]"
@@ -5207,7 +5413,8 @@ Ontologia:
           req.classificação.código: "Regex 3E\.14\.02(\.[0-9]{2})*"
           ids.id: "BIM_BR - RQ_PAR_063"
           ids.nome: "Requisito de parede"
-          req.instrução: "Em Fase: F6 - Código: A-01 - Objeto: Parede de vedação - Parte de Andar."
+          fase: "F6"
+          req.instrução: "Código: A-01 - Objeto: Parede de vedação - Parte de Andar."
           objeto: "Requisito de parede"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -5216,9 +5423,10 @@ Ontologia:
         classe: BR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Parede"
+          é.fase: "BR_Fase7"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F7 - Código: A-01 - Objeto: Parede de vedação - Parte de Andar."
+          ids.descrição: "Código: A-01 - Objeto: Parede de vedação - Parte de Andar."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCWALL"
           ids.entidade.tipo: "[ STANDARD | PARTITIONING ]"
@@ -5231,7 +5439,8 @@ Ontologia:
           req.classificação.código: "Regex 3E\.14\.02(\.[0-9]{2})*"
           ids.id: "BIM_BR - RQ_PAR_064"
           ids.nome: "Requisito de parede"
-          req.instrução: "Em Fase: F7 - Código: A-01 - Objeto: Parede de vedação - Parte de Andar."
+          fase: "F7"
+          req.instrução: "Código: A-01 - Objeto: Parede de vedação - Parte de Andar."
           objeto: "Requisito de parede"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -5240,9 +5449,10 @@ Ontologia:
         classe: BR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Parede"
+          é.fase: "BR_Fase3"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F3 - Código: A-01 - Objeto: Parede de vedação - Presença de material, composição verificada com Verificação Técnica."
+          ids.descrição: "Código: A-01 - Objeto: Parede de vedação - Presença de material, composição verificada com Verificação Técnica."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCWALL"
           ids.entidade.tipo: "[ STANDARD | PARTITIONING ]"
@@ -5255,7 +5465,8 @@ Ontologia:
           req.classificação.código: "Regex 3E\.14\.02(\.[0-9]{2})*"
           ids.id: "BIM_BR - RQ_PAR_065"
           ids.nome: "Requisito de parede"
-          req.instrução: "Em Fase: F3 - Código: A-01 - Objeto: Parede de vedação - Presença de material, composição verificada com Verificação Técnica."
+          fase: "F3"
+          req.instrução: "Código: A-01 - Objeto: Parede de vedação - Presença de material, composição verificada com Verificação Técnica."
           objeto: "Requisito de parede"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -5264,9 +5475,10 @@ Ontologia:
         classe: BR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Parede"
+          é.fase: "BR_Fase4"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F4 - Código: A-01 - Objeto: Parede de vedação - Presença de material, composição verificada com Verificação Técnica."
+          ids.descrição: "Código: A-01 - Objeto: Parede de vedação - Presença de material, composição verificada com Verificação Técnica."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCWALL"
           ids.entidade.tipo: "[ STANDARD | PARTITIONING ]"
@@ -5279,7 +5491,8 @@ Ontologia:
           req.classificação.código: "Regex 3E\.14\.02(\.[0-9]{2})*"
           ids.id: "BIM_BR - RQ_PAR_066"
           ids.nome: "Requisito de parede"
-          req.instrução: "Em Fase: F4 - Código: A-01 - Objeto: Parede de vedação - Presença de material, composição verificada com Verificação Técnica."
+          fase: "F4"
+          req.instrução: "Código: A-01 - Objeto: Parede de vedação - Presença de material, composição verificada com Verificação Técnica."
           objeto: "Requisito de parede"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -5288,9 +5501,10 @@ Ontologia:
         classe: BR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Parede"
+          é.fase: "BR_Fase5"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F5 - Código: A-01 - Objeto: Parede de vedação - Presença de material, composição verificada com Verificação Técnica."
+          ids.descrição: "Código: A-01 - Objeto: Parede de vedação - Presença de material, composição verificada com Verificação Técnica."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCWALL"
           ids.entidade.tipo: "[ STANDARD | PARTITIONING ]"
@@ -5303,7 +5517,8 @@ Ontologia:
           req.classificação.código: "Regex 3E\.14\.02(\.[0-9]{2})*"
           ids.id: "BIM_BR - RQ_PAR_067"
           ids.nome: "Requisito de parede"
-          req.instrução: "Em Fase: F5 - Código: A-01 - Objeto: Parede de vedação - Presença de material, composição verificada com Verificação Técnica."
+          fase: "F5"
+          req.instrução: "Código: A-01 - Objeto: Parede de vedação - Presença de material, composição verificada com Verificação Técnica."
           objeto: "Requisito de parede"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -5312,9 +5527,10 @@ Ontologia:
         classe: BR.A.Parede
         Fatos:
           é.pertencente.a: "BR_Req_de_Parede"
+          é.fase: "BR_Fase6"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F6 - Código: A-01 - Objeto: Parede de vedação - Presença de material, composição verificada com Verificação Técnica."
+          ids.descrição: "Código: A-01 - Objeto: Parede de vedação - Presença de material, composição verificada com Verificação Técnica."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCWALL"
           ids.entidade.tipo: "[ STANDARD | PARTITIONING ]"
@@ -5327,7 +5543,8 @@ Ontologia:
           req.classificação.código: "Regex 3E\.14\.02(\.[0-9]{2})*"
           ids.id: "BIM_BR - RQ_PAR_068"
           ids.nome: "Requisito de parede"
-          req.instrução: "Em Fase: F6 - Código: A-01 - Objeto: Parede de vedação - Presença de material, composição verificada com Verificação Técnica."
+          fase: "F6"
+          req.instrução: "Código: A-01 - Objeto: Parede de vedação - Presença de material, composição verificada com Verificação Técnica."
           objeto: "Requisito de parede"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -5352,9 +5569,10 @@ Ontologia:
         classe: BR.A.Cobertura
         Fatos:
           é.pertencente.a: "BR_Req_de_Cobertura"
+          é.fase: "BR_Fase3"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F3 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_EAP - Requisito: Só em U-06, U-08, U-09 ou U-10 ativado (RQ-6.15) - Verificado por IDS complementar."
+          ids.descrição: "Código: A-07 - Objeto: Cobertura ou telhado - IDS_EAP - Requisito: Só em U-06, U-08, U-09 ou U-10 ativado (RQ-6.15) - Verificado por IDS complementar."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCROOF"
           ids.cardinalidade.min: "1"
@@ -5362,7 +5580,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_COB_001"
           ids.nome: "Requisito de cobertura"
-          req.instrução: "Em Fase: F3 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_EAP - Requisito: Só em U-06, U-08, U-09 ou U-10 ativado (RQ-6.15) - Verificado por IDS complementar."
+          fase: "F3"
+          req.instrução: "Código: A-07 - Objeto: Cobertura ou telhado - IDS_EAP - Requisito: Só em U-06, U-08, U-09 ou U-10 ativado (RQ-6.15) - Verificado por IDS complementar."
           req.pset: "CPset_CoberturaCustomizados"
           req.propriedade.nome: "CodigoEAP"
           req.propriedade.tipo: "IFCLABEL"
@@ -5375,9 +5594,10 @@ Ontologia:
         classe: BR.A.Cobertura
         Fatos:
           é.pertencente.a: "BR_Req_de_Cobertura"
+          é.fase: "BR_Fase4"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F4 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_EAP - Requisito: Só em usos U-06, U-08, U-09 ou U-10 ativado (RQ-6.15) - Verificado por IDS complementar."
+          ids.descrição: "Código: A-07 - Objeto: Cobertura ou telhado - IDS_EAP - Requisito: Só em usos U-06, U-08, U-09 ou U-10 ativado (RQ-6.15) - Verificado por IDS complementar."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCROOF"
           ids.cardinalidade.min: "1"
@@ -5385,7 +5605,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_COB_002"
           ids.nome: "Requisito de cobertura"
-          req.instrução: "Em Fase: F4 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_EAP - Requisito: Só em usos U-06, U-08, U-09 ou U-10 ativado (RQ-6.15) - Verificado por IDS complementar."
+          fase: "F4"
+          req.instrução: "Código: A-07 - Objeto: Cobertura ou telhado - IDS_EAP - Requisito: Só em usos U-06, U-08, U-09 ou U-10 ativado (RQ-6.15) - Verificado por IDS complementar."
           req.pset: "CPset_CoberturaCustomizados"
           req.propriedade.nome: "CodigoEAP"
           req.propriedade.tipo: "IFCLABEL"
@@ -5398,9 +5619,10 @@ Ontologia:
         classe: BR.A.Cobertura
         Fatos:
           é.pertencente.a: "BR_Req_de_Cobertura"
+          é.fase: "BR_Fase5"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F5 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_EAP - Requisito: Só em usos U-06, U-08, U-09 ou U-10 ativado (RQ-6.15) - Verificado por IDS complementar."
+          ids.descrição: "Código: A-07 - Objeto: Cobertura ou telhado - IDS_EAP - Requisito: Só em usos U-06, U-08, U-09 ou U-10 ativado (RQ-6.15) - Verificado por IDS complementar."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCROOF"
           ids.cardinalidade.min: "1"
@@ -5408,7 +5630,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_COB_003"
           ids.nome: "Requisito de cobertura"
-          req.instrução: "Em Fase: F5 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_EAP - Requisito: Só em usos U-06, U-08, U-09 ou U-10 ativado (RQ-6.15) - Verificado por IDS complementar."
+          fase: "F5"
+          req.instrução: "Código: A-07 - Objeto: Cobertura ou telhado - IDS_EAP - Requisito: Só em usos U-06, U-08, U-09 ou U-10 ativado (RQ-6.15) - Verificado por IDS complementar."
           req.pset: "CPset_CoberturaCustomizados"
           req.propriedade.nome: "CodigoEAP"
           req.propriedade.tipo: "IFCLABEL"
@@ -5421,9 +5644,10 @@ Ontologia:
         classe: BR.A.Cobertura
         Fatos:
           é.pertencente.a: "BR_Req_de_Cobertura"
+          é.fase: "BR_Fase6"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F6 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_EAP - Requisito: Só em usos U-06, U-08, U-09 ou U-10 ativado (RQ-6.15) - Verificado por IDS complementar."
+          ids.descrição: "Código: A-07 - Objeto: Cobertura ou telhado - IDS_EAP - Requisito: Só em usos U-06, U-08, U-09 ou U-10 ativado (RQ-6.15) - Verificado por IDS complementar."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCROOF"
           ids.cardinalidade.min: "1"
@@ -5431,7 +5655,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_COB_004"
           ids.nome: "Requisito de cobertura"
-          req.instrução: "Em Fase: F6 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_EAP - Requisito: Só em usos U-06, U-08, U-09 ou U-10 ativado (RQ-6.15) - Verificado por IDS complementar."
+          fase: "F6"
+          req.instrução: "Código: A-07 - Objeto: Cobertura ou telhado - IDS_EAP - Requisito: Só em usos U-06, U-08, U-09 ou U-10 ativado (RQ-6.15) - Verificado por IDS complementar."
           req.pset: "CPset_CoberturaCustomizados"
           req.propriedade.nome: "CodigoEAP"
           req.propriedade.tipo: "IFCLABEL"
@@ -5444,9 +5669,10 @@ Ontologia:
         classe: BR.A.Cobertura
         Fatos:
           é.pertencente.a: "BR_Req_de_Cobertura"
+          é.fase: "BR_Fase5"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F5 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_CEX - Requisito: Só em usos U-10 ativado (RQ-10.14) - Verificado por IDS complementar."
+          ids.descrição: "Código: A-07 - Objeto: Cobertura ou telhado - IDS_CEX - Requisito: Só em usos U-10 ativado (RQ-10.14) - Verificado por IDS complementar."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCROOF"
           ids.cardinalidade.min: "1"
@@ -5454,7 +5680,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_COB_005"
           ids.nome: "Requisito de cobertura"
-          req.instrução: "Em Fase: F5 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_CEX - Requisito: Só em usos U-10 ativado (RQ-10.14) - Verificado por IDS complementar."
+          fase: "F5"
+          req.instrução: "Código: A-07 - Objeto: Cobertura ou telhado - IDS_CEX - Requisito: Só em usos U-10 ativado (RQ-10.14) - Verificado por IDS complementar."
           req.pset: "CPset_CoberturaCustomizados"
           req.propriedade.nome: "DataConclusao"
           req.propriedade.tipo: "IFCLABEL"
@@ -5467,9 +5694,10 @@ Ontologia:
         classe: BR.A.Cobertura
         Fatos:
           é.pertencente.a: "BR_Req_de_Cobertura"
+          é.fase: "BR_Fase6"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F6 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_CEX - Requisito: Só em usos U-10 ativado (RQ-10.14) - Verificado por IDS complementar."
+          ids.descrição: "Código: A-07 - Objeto: Cobertura ou telhado - IDS_CEX - Requisito: Só em usos U-10 ativado (RQ-10.14) - Verificado por IDS complementar."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCROOF"
           ids.cardinalidade.min: "1"
@@ -5477,7 +5705,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_COB_006"
           ids.nome: "Requisito de cobertura"
-          req.instrução: "Em Fase: F6 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_CEX - Requisito: Só em usos U-10 ativado (RQ-10.14) - Verificado por IDS complementar."
+          fase: "F6"
+          req.instrução: "Código: A-07 - Objeto: Cobertura ou telhado - IDS_CEX - Requisito: Só em usos U-10 ativado (RQ-10.14) - Verificado por IDS complementar."
           req.pset: "CPset_CoberturaCustomizados"
           req.propriedade.nome: "DataConclusao"
           req.propriedade.tipo: "IFCLABEL"
@@ -5490,9 +5719,10 @@ Ontologia:
         classe: BR.A.Cobertura
         Fatos:
           é.pertencente.a: "BR_Req_de_Cobertura"
+          é.fase: "BR_Fase5"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F5 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_CEX - Requisito: Só em usos U-10 ativado (RQ-10.14) - Verificado por IDS complementar."
+          ids.descrição: "Código: A-07 - Objeto: Cobertura ou telhado - IDS_CEX - Requisito: Só em usos U-10 ativado (RQ-10.14) - Verificado por IDS complementar."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCROOF"
           ids.cardinalidade.min: "1"
@@ -5500,7 +5730,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_COB_007"
           ids.nome: "Requisito de cobertura"
-          req.instrução: "Em Fase: F5 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_CEX - Requisito: Só em usos U-10 ativado (RQ-10.14) - Verificado por IDS complementar."
+          fase: "F5"
+          req.instrução: "Código: A-07 - Objeto: Cobertura ou telhado - IDS_CEX - Requisito: Só em usos U-10 ativado (RQ-10.14) - Verificado por IDS complementar."
           req.pset: "CPset_CoberturaCustomizados"
           req.propriedade.nome: "StatusExecucao"
           req.propriedade.tipo: "IFCLABEL"
@@ -5513,9 +5744,10 @@ Ontologia:
         classe: BR.A.Cobertura
         Fatos:
           é.pertencente.a: "BR_Req_de_Cobertura"
+          é.fase: "BR_Fase6"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F6 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_CEX - Requisito: Só em usos U-10 ativado (RQ-10.14) - Verificado por IDS complementar."
+          ids.descrição: "Código: A-07 - Objeto: Cobertura ou telhado - IDS_CEX - Requisito: Só em usos U-10 ativado (RQ-10.14) - Verificado por IDS complementar."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCROOF"
           ids.cardinalidade.min: "1"
@@ -5523,7 +5755,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_COB_008"
           ids.nome: "Requisito de cobertura"
-          req.instrução: "Em Fase: F6 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_CEX - Requisito: Só em usos U-10 ativado (RQ-10.14) - Verificado por IDS complementar."
+          fase: "F6"
+          req.instrução: "Código: A-07 - Objeto: Cobertura ou telhado - IDS_CEX - Requisito: Só em usos U-10 ativado (RQ-10.14) - Verificado por IDS complementar."
           req.pset: "CPset_CoberturaCustomizados"
           req.propriedade.nome: "StatusExecucao"
           req.propriedade.tipo: "IFCLABEL"
@@ -5536,9 +5769,10 @@ Ontologia:
         classe: BR.A.Cobertura
         Fatos:
           é.pertencente.a: "BR_Req_de_Cobertura"
+          é.fase: "BR_Fase0"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F0 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: Esquema - Requisito: GlobalId exigido - Estabilidade entre revisões verificada por comparação (Verificação_T)."
+          ids.descrição: "Código: A-07 - Objeto: Cobertura ou telhado - Esquema - Requisito: GlobalId exigido - Estabilidade entre revisões verificada por comparação (Verificação_T)."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCROOF"
           ids.cardinalidade.min: "1"
@@ -5548,7 +5782,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_COB_009"
           ids.nome: "Requisito de cobertura"
-          req.instrução: "Em Fase: F0 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: Esquema - Requisito: GlobalId exigido - Estabilidade entre revisões verificada por comparação (Verificação_T)."
+          fase: "F0"
+          req.instrução: "Código: A-07 - Objeto: Cobertura ou telhado - Esquema - Requisito: GlobalId exigido - Estabilidade entre revisões verificada por comparação (Verificação_T)."
           objeto: "Requisito de cobertura"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -5557,9 +5792,10 @@ Ontologia:
         classe: BR.A.Cobertura
         Fatos:
           é.pertencente.a: "BR_Req_de_Cobertura"
+          é.fase: "BR_Fase2"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F2 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: Esquema - Requisito: GlobalId exigido - Estabilidade entre revisões verificada por comparação (Verificação_T)."
+          ids.descrição: "Código: A-07 - Objeto: Cobertura ou telhado - Esquema - Requisito: GlobalId exigido - Estabilidade entre revisões verificada por comparação (Verificação_T)."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCROOF"
           ids.cardinalidade.min: "1"
@@ -5569,7 +5805,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_COB_010"
           ids.nome: "Requisito de cobertura"
-          req.instrução: "Em Fase: F2 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: Esquema - Requisito: GlobalId exigido - Estabilidade entre revisões verificada por comparação (Verificação_T)."
+          fase: "F2"
+          req.instrução: "Código: A-07 - Objeto: Cobertura ou telhado - Esquema - Requisito: GlobalId exigido - Estabilidade entre revisões verificada por comparação (Verificação_T)."
           objeto: "Requisito de cobertura"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -5578,9 +5815,10 @@ Ontologia:
         classe: BR.A.Cobertura
         Fatos:
           é.pertencente.a: "BR_Req_de_Cobertura"
+          é.fase: "BR_Fase3"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F3 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: Esquema - Requisito: GlobalId exigido - Estabilidade entre revisões verificada por comparação (Verificação_T)."
+          ids.descrição: "Código: A-07 - Objeto: Cobertura ou telhado - Esquema - Requisito: GlobalId exigido - Estabilidade entre revisões verificada por comparação (Verificação_T)."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCROOF"
           ids.cardinalidade.min: "1"
@@ -5590,7 +5828,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_COB_011"
           ids.nome: "Requisito de cobertura"
-          req.instrução: "Em Fase: F3 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: Esquema - Requisito: GlobalId exigido - Estabilidade entre revisões verificada por comparação (Verificação_T)."
+          fase: "F3"
+          req.instrução: "Código: A-07 - Objeto: Cobertura ou telhado - Esquema - Requisito: GlobalId exigido - Estabilidade entre revisões verificada por comparação (Verificação_T)."
           objeto: "Requisito de cobertura"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -5599,9 +5838,10 @@ Ontologia:
         classe: BR.A.Cobertura
         Fatos:
           é.pertencente.a: "BR_Req_de_Cobertura"
+          é.fase: "BR_Fase4"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F4 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: Esquema - Requisito: GlobalId exigido - Estabilidade entre revisões verificada por comparação (Verificação_T)."
+          ids.descrição: "Código: A-07 - Objeto: Cobertura ou telhado - Esquema - Requisito: GlobalId exigido - Estabilidade entre revisões verificada por comparação (Verificação_T)."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCROOF"
           ids.cardinalidade.min: "1"
@@ -5611,7 +5851,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_COB_012"
           ids.nome: "Requisito de cobertura"
-          req.instrução: "Em Fase: F4 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: Esquema - Requisito: GlobalId exigido - Estabilidade entre revisões verificada por comparação (Verificação_T)."
+          fase: "F4"
+          req.instrução: "Código: A-07 - Objeto: Cobertura ou telhado - Esquema - Requisito: GlobalId exigido - Estabilidade entre revisões verificada por comparação (Verificação_T)."
           objeto: "Requisito de cobertura"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -5620,9 +5861,10 @@ Ontologia:
         classe: BR.A.Cobertura
         Fatos:
           é.pertencente.a: "BR_Req_de_Cobertura"
+          é.fase: "BR_Fase5"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F5 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: Esquema - Requisito: GlobalId exigido - Estabilidade entre revisões verificada por comparação (Verificação_T)."
+          ids.descrição: "Código: A-07 - Objeto: Cobertura ou telhado - Esquema - Requisito: GlobalId exigido - Estabilidade entre revisões verificada por comparação (Verificação_T)."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCROOF"
           ids.cardinalidade.min: "1"
@@ -5632,7 +5874,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_COB_013"
           ids.nome: "Requisito de cobertura"
-          req.instrução: "Em Fase: F5 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: Esquema - Requisito: GlobalId exigido - Estabilidade entre revisões verificada por comparação (Verificação_T)."
+          fase: "F5"
+          req.instrução: "Código: A-07 - Objeto: Cobertura ou telhado - Esquema - Requisito: GlobalId exigido - Estabilidade entre revisões verificada por comparação (Verificação_T)."
           objeto: "Requisito de cobertura"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -5641,9 +5884,10 @@ Ontologia:
         classe: BR.A.Cobertura
         Fatos:
           é.pertencente.a: "BR_Req_de_Cobertura"
+          é.fase: "BR_Fase6"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F6 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: Esquema - Requisito: GlobalId exigido - Estabilidade entre revisões verificada por comparação (Verificação_T)."
+          ids.descrição: "Código: A-07 - Objeto: Cobertura ou telhado - Esquema - Requisito: GlobalId exigido - Estabilidade entre revisões verificada por comparação (Verificação_T)."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCROOF"
           ids.cardinalidade.min: "1"
@@ -5653,7 +5897,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_COB_014"
           ids.nome: "Requisito de cobertura"
-          req.instrução: "Em Fase: F6 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: Esquema - Requisito: GlobalId exigido - Estabilidade entre revisões verificada por comparação (Verificação_T)."
+          fase: "F6"
+          req.instrução: "Código: A-07 - Objeto: Cobertura ou telhado - Esquema - Requisito: GlobalId exigido - Estabilidade entre revisões verificada por comparação (Verificação_T)."
           objeto: "Requisito de cobertura"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -5662,9 +5907,10 @@ Ontologia:
         classe: BR.A.Cobertura
         Fatos:
           é.pertencente.a: "BR_Req_de_Cobertura"
+          é.fase: "BR_Fase7"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F7 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: Esquema - Requisito: GlobalId exigido - Estabilidade entre revisões verificada por comparação (Verificação_T)."
+          ids.descrição: "Código: A-07 - Objeto: Cobertura ou telhado - Esquema - Requisito: GlobalId exigido - Estabilidade entre revisões verificada por comparação (Verificação_T)."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCROOF"
           ids.cardinalidade.min: "1"
@@ -5674,7 +5920,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_COB_015"
           ids.nome: "Requisito de cobertura"
-          req.instrução: "Em Fase: F7 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: Esquema - Requisito: GlobalId exigido - Estabilidade entre revisões verificada por comparação (Verificação_T)."
+          fase: "F7"
+          req.instrução: "Código: A-07 - Objeto: Cobertura ou telhado - Esquema - Requisito: GlobalId exigido - Estabilidade entre revisões verificada por comparação (Verificação_T)."
           objeto: "Requisito de cobertura"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -5683,9 +5930,10 @@ Ontologia:
         classe: BR.A.Cobertura
         Fatos:
           é.pertencente.a: "BR_Req_de_Cobertura"
+          é.fase: "BR_Fase0"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F0 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F0 - Requisito: Atributo exigido."
+          ids.descrição: "Código: A-07 - Objeto: Cobertura ou telhado - IDS_Requisito: Atributo exigido."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCROOF"
           ids.cardinalidade.min: "1"
@@ -5695,7 +5943,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_COB_016"
           ids.nome: "Requisito de cobertura"
-          req.instrução: "Em Fase: F0 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F0 - Requisito: Atributo exigido."
+          fase: "F0"
+          req.instrução: "Código: A-07 - Objeto: Cobertura ou telhado - IDS_Requisito: Atributo exigido."
           objeto: "Requisito de cobertura"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -5704,9 +5953,10 @@ Ontologia:
         classe: BR.A.Cobertura
         Fatos:
           é.pertencente.a: "BR_Req_de_Cobertura"
+          é.fase: "BR_Fase2"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F2 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F2 - Requisito: Atributo exigido."
+          ids.descrição: "Código: A-07 - Objeto: Cobertura ou telhado - IDS_Requisito: Atributo exigido."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCROOF"
           ids.cardinalidade.min: "1"
@@ -5716,7 +5966,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_COB_017"
           ids.nome: "Requisito de cobertura"
-          req.instrução: "Em Fase: F2 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F2 - Requisito: Atributo exigido."
+          fase: "F2"
+          req.instrução: "Código: A-07 - Objeto: Cobertura ou telhado - IDS_Requisito: Atributo exigido."
           objeto: "Requisito de cobertura"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -5725,9 +5976,10 @@ Ontologia:
         classe: BR.A.Cobertura
         Fatos:
           é.pertencente.a: "BR_Req_de_Cobertura"
+          é.fase: "BR_Fase3"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F3 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F3 - Requisito: Atributo exigido."
+          ids.descrição: "Código: A-07 - Objeto: Cobertura ou telhado - IDS_Requisito: Atributo exigido."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCROOF"
           ids.cardinalidade.min: "1"
@@ -5737,7 +5989,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_COB_018"
           ids.nome: "Requisito de cobertura"
-          req.instrução: "Em Fase: F3 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F3 - Requisito: Atributo exigido."
+          fase: "F3"
+          req.instrução: "Código: A-07 - Objeto: Cobertura ou telhado - IDS_Requisito: Atributo exigido."
           objeto: "Requisito de cobertura"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -5746,9 +5999,10 @@ Ontologia:
         classe: BR.A.Cobertura
         Fatos:
           é.pertencente.a: "BR_Req_de_Cobertura"
+          é.fase: "BR_Fase4"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F4 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F4 - Requisito: Atributo exigido."
+          ids.descrição: "Código: A-07 - Objeto: Cobertura ou telhado - IDS_Requisito: Atributo exigido."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCROOF"
           ids.cardinalidade.min: "1"
@@ -5758,7 +6012,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_COB_019"
           ids.nome: "Requisito de cobertura"
-          req.instrução: "Em Fase: F4 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F4 - Requisito: Atributo exigido."
+          fase: "F4"
+          req.instrução: "Código: A-07 - Objeto: Cobertura ou telhado - IDS_Requisito: Atributo exigido."
           objeto: "Requisito de cobertura"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -5767,9 +6022,10 @@ Ontologia:
         classe: BR.A.Cobertura
         Fatos:
           é.pertencente.a: "BR_Req_de_Cobertura"
+          é.fase: "BR_Fase5"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F5 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F5 - Requisito: Atributo exigido."
+          ids.descrição: "Código: A-07 - Objeto: Cobertura ou telhado - IDS_Requisito: Atributo exigido."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCROOF"
           ids.cardinalidade.min: "1"
@@ -5779,7 +6035,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_COB_020"
           ids.nome: "Requisito de cobertura"
-          req.instrução: "Em Fase: F5 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F5 - Requisito: Atributo exigido."
+          fase: "F5"
+          req.instrução: "Código: A-07 - Objeto: Cobertura ou telhado - IDS_Requisito: Atributo exigido."
           objeto: "Requisito de cobertura"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -5788,9 +6045,10 @@ Ontologia:
         classe: BR.A.Cobertura
         Fatos:
           é.pertencente.a: "BR_Req_de_Cobertura"
+          é.fase: "BR_Fase6"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F6 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F6 - Requisito: Atributo exigido."
+          ids.descrição: "Código: A-07 - Objeto: Cobertura ou telhado - IDS_Requisito: Atributo exigido."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCROOF"
           ids.cardinalidade.min: "1"
@@ -5800,7 +6058,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_COB_021"
           ids.nome: "Requisito de cobertura"
-          req.instrução: "Em Fase: F6 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F6 - Requisito: Atributo exigido."
+          fase: "F6"
+          req.instrução: "Código: A-07 - Objeto: Cobertura ou telhado - IDS_Requisito: Atributo exigido."
           objeto: "Requisito de cobertura"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -5809,9 +6068,10 @@ Ontologia:
         classe: BR.A.Cobertura
         Fatos:
           é.pertencente.a: "BR_Req_de_Cobertura"
+          é.fase: "BR_Fase7"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F7 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F7 - Requisito: Atributo exigido."
+          ids.descrição: "Código: A-07 - Objeto: Cobertura ou telhado - IDS_Requisito: Atributo exigido."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCROOF"
           ids.cardinalidade.min: "1"
@@ -5821,7 +6081,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_COB_022"
           ids.nome: "Requisito de cobertura"
-          req.instrução: "Em Fase: F7 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F7 - Requisito: Atributo exigido."
+          fase: "F7"
+          req.instrução: "Código: A-07 - Objeto: Cobertura ou telhado - IDS_Requisito: Atributo exigido."
           objeto: "Requisito de cobertura"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -5830,9 +6091,10 @@ Ontologia:
         classe: BR.A.Cobertura
         Fatos:
           é.pertencente.a: "BR_Req_de_Cobertura"
+          é.fase: "BR_Fase0"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F0 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F0 - Requisito: Atributo exigido."
+          ids.descrição: "Código: A-07 - Objeto: Cobertura ou telhado - IDS_Requisito: Atributo exigido."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCROOF"
           ids.cardinalidade.min: "1"
@@ -5842,7 +6104,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_COB_023"
           ids.nome: "Requisito de cobertura"
-          req.instrução: "Em Fase: F0 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F0 - Requisito: Atributo exigido."
+          fase: "F0"
+          req.instrução: "Código: A-07 - Objeto: Cobertura ou telhado - IDS_Requisito: Atributo exigido."
           objeto: "Requisito de cobertura"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -5851,9 +6114,10 @@ Ontologia:
         classe: BR.A.Cobertura
         Fatos:
           é.pertencente.a: "BR_Req_de_Cobertura"
+          é.fase: "BR_Fase3"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F3 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F3 - Requisito: Atributo exigido."
+          ids.descrição: "Código: A-07 - Objeto: Cobertura ou telhado - IDS_Requisito: Atributo exigido."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCROOF"
           ids.cardinalidade.min: "1"
@@ -5863,7 +6127,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_COB_024"
           ids.nome: "Requisito de cobertura"
-          req.instrução: "Em Fase: F3 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F3 - Requisito: Atributo exigido."
+          fase: "F3"
+          req.instrução: "Código: A-07 - Objeto: Cobertura ou telhado - IDS_Requisito: Atributo exigido."
           objeto: "Requisito de cobertura"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -5872,9 +6137,10 @@ Ontologia:
         classe: BR.A.Cobertura
         Fatos:
           é.pertencente.a: "BR_Req_de_Cobertura"
+          é.fase: "BR_Fase4"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F4 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F4 - Requisito: Atributo exigido."
+          ids.descrição: "Código: A-07 - Objeto: Cobertura ou telhado - IDS_Requisito: Atributo exigido."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCROOF"
           ids.cardinalidade.min: "1"
@@ -5884,7 +6150,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_COB_025"
           ids.nome: "Requisito de cobertura"
-          req.instrução: "Em Fase: F4 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F4 - Requisito: Atributo exigido."
+          fase: "F4"
+          req.instrução: "Código: A-07 - Objeto: Cobertura ou telhado - IDS_Requisito: Atributo exigido."
           objeto: "Requisito de cobertura"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -5893,9 +6160,10 @@ Ontologia:
         classe: BR.A.Cobertura
         Fatos:
           é.pertencente.a: "BR_Req_de_Cobertura"
+          é.fase: "BR_Fase5"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F5 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F5 - Requisito: Atributo exigido."
+          ids.descrição: "Código: A-07 - Objeto: Cobertura ou telhado - IDS_Requisito: Atributo exigido."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCROOF"
           ids.cardinalidade.min: "1"
@@ -5905,7 +6173,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_COB_026"
           ids.nome: "Requisito de cobertura"
-          req.instrução: "Em Fase: F5 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F5 - Requisito: Atributo exigido."
+          fase: "F5"
+          req.instrução: "Código: A-07 - Objeto: Cobertura ou telhado - IDS_Requisito: Atributo exigido."
           objeto: "Requisito de cobertura"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -5914,9 +6183,10 @@ Ontologia:
         classe: BR.A.Cobertura
         Fatos:
           é.pertencente.a: "BR_Req_de_Cobertura"
+          é.fase: "BR_Fase6"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F6 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F6 - Requisito: Atributo exigido."
+          ids.descrição: "Código: A-07 - Objeto: Cobertura ou telhado - IDS_Requisito: Atributo exigido."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCROOF"
           ids.cardinalidade.min: "1"
@@ -5926,7 +6196,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_COB_027"
           ids.nome: "Requisito de cobertura"
-          req.instrução: "Em Fase: F6 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F6 - Requisito: Atributo exigido."
+          fase: "F6"
+          req.instrução: "Código: A-07 - Objeto: Cobertura ou telhado - IDS_Requisito: Atributo exigido."
           objeto: "Requisito de cobertura"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -5935,9 +6206,10 @@ Ontologia:
         classe: BR.A.Cobertura
         Fatos:
           é.pertencente.a: "BR_Req_de_Cobertura"
+          é.fase: "BR_Fase7"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F7 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F7 - Requisito: Atributo exigido."
+          ids.descrição: "Código: A-07 - Objeto: Cobertura ou telhado - IDS_Requisito: Atributo exigido."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCROOF"
           ids.cardinalidade.min: "1"
@@ -5947,7 +6219,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_COB_028"
           ids.nome: "Requisito de cobertura"
-          req.instrução: "Em Fase: F7 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F7 - Requisito: Atributo exigido."
+          fase: "F7"
+          req.instrução: "Código: A-07 - Objeto: Cobertura ou telhado - IDS_Requisito: Atributo exigido."
           objeto: "Requisito de cobertura"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -5956,9 +6229,10 @@ Ontologia:
         classe: BR.A.Cobertura
         Fatos:
           é.pertencente.a: "BR_Req_de_Cobertura"
+          é.fase: "BR_Fase0"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F0 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F0 - Requisito: Classificação exigida - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          ids.descrição: "Código: A-07 - Objeto: Cobertura ou telhado - IDS_Requisito: Classificação exigida - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCROOF"
           ids.cardinalidade.min: "1"
@@ -5968,7 +6242,8 @@ Ontologia:
           req.classificação.código: "Regex 3E\.14\.04(\.[0-9]{2})*"
           ids.id: "BIM_BR - Req_COB_029"
           ids.nome: "Requisito de cobertura"
-          req.instrução: "Em Fase: F0 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F0 - Requisito: Classificação exigida - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          fase: "F0"
+          req.instrução: "Código: A-07 - Objeto: Cobertura ou telhado - IDS_Requisito: Classificação exigida - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
           objeto: "Requisito de cobertura"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -5977,9 +6252,10 @@ Ontologia:
         classe: BR.A.Cobertura
         Fatos:
           é.pertencente.a: "BR_Req_de_Cobertura"
+          é.fase: "BR_Fase3"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F3 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F3 - Requisito: Classificação exigida - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          ids.descrição: "Código: A-07 - Objeto: Cobertura ou telhado - IDS_Requisito: Classificação exigida - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCROOF"
           ids.cardinalidade.min: "1"
@@ -5989,7 +6265,8 @@ Ontologia:
           req.classificação.código: "Regex 3E\.14\.04(\.[0-9]{2})*"
           ids.id: "BIM_BR - Req_COB_030"
           ids.nome: "Requisito de cobertura"
-          req.instrução: "Em Fase: F3 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F3 - Requisito: Classificação exigida - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          fase: "F3"
+          req.instrução: "Código: A-07 - Objeto: Cobertura ou telhado - IDS_Requisito: Classificação exigida - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
           objeto: "Requisito de cobertura"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -5998,9 +6275,10 @@ Ontologia:
         classe: BR.A.Cobertura
         Fatos:
           é.pertencente.a: "BR_Req_de_Cobertura"
+          é.fase: "BR_Fase4"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F4 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F4 - Requisito: Classificação exigida - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          ids.descrição: "Código: A-07 - Objeto: Cobertura ou telhado - IDS_Requisito: Classificação exigida - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCROOF"
           ids.cardinalidade.min: "1"
@@ -6010,7 +6288,8 @@ Ontologia:
           req.classificação.código: "Regex 3E\.14\.04(\.[0-9]{2})*"
           ids.id: "BIM_BR - Req_COB_031"
           ids.nome: "Requisito de cobertura"
-          req.instrução: "Em Fase: F4 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F4 - Requisito: Classificação exigida - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          fase: "F4"
+          req.instrução: "Código: A-07 - Objeto: Cobertura ou telhado - IDS_Requisito: Classificação exigida - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
           objeto: "Requisito de cobertura"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -6019,9 +6298,10 @@ Ontologia:
         classe: BR.A.Cobertura
         Fatos:
           é.pertencente.a: "BR_Req_de_Cobertura"
+          é.fase: "BR_Fase5"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F5 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F5 - Requisito: Classificação exigida - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          ids.descrição: "Código: A-07 - Objeto: Cobertura ou telhado - IDS_Requisito: Classificação exigida - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCROOF"
           ids.cardinalidade.min: "1"
@@ -6031,7 +6311,8 @@ Ontologia:
           req.classificação.código: "Regex 3E\.14\.04(\.[0-9]{2})*"
           ids.id: "BIM_BR - Req_COB_032"
           ids.nome: "Requisito de cobertura"
-          req.instrução: "Em Fase: F5 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F5 - Requisito: Classificação exigida - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          fase: "F5"
+          req.instrução: "Código: A-07 - Objeto: Cobertura ou telhado - IDS_Requisito: Classificação exigida - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
           objeto: "Requisito de cobertura"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -6040,9 +6321,10 @@ Ontologia:
         classe: BR.A.Cobertura
         Fatos:
           é.pertencente.a: "BR_Req_de_Cobertura"
+          é.fase: "BR_Fase6"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F6 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F6 - Requisito: Classificação exigida - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          ids.descrição: "Código: A-07 - Objeto: Cobertura ou telhado - IDS_Requisito: Classificação exigida - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCROOF"
           ids.cardinalidade.min: "1"
@@ -6052,7 +6334,8 @@ Ontologia:
           req.classificação.código: "Regex 3E\.14\.04(\.[0-9]{2})*"
           ids.id: "BIM_BR - Req_COB_033"
           ids.nome: "Requisito de cobertura"
-          req.instrução: "Em Fase: F6 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F6 - Requisito: Classificação exigida - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          fase: "F6"
+          req.instrução: "Código: A-07 - Objeto: Cobertura ou telhado - IDS_Requisito: Classificação exigida - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
           objeto: "Requisito de cobertura"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -6061,9 +6344,10 @@ Ontologia:
         classe: BR.A.Cobertura
         Fatos:
           é.pertencente.a: "BR_Req_de_Cobertura"
+          é.fase: "BR_Fase7"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F7 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F7 - Requisito: Classificação exigida - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          ids.descrição: "Código: A-07 - Objeto: Cobertura ou telhado - IDS_Requisito: Classificação exigida - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCROOF"
           ids.cardinalidade.min: "1"
@@ -6073,7 +6357,8 @@ Ontologia:
           req.classificação.código: "Regex 3E\.14\.04(\.[0-9]{2})*"
           ids.id: "BIM_BR - Req_COB_034"
           ids.nome: "Requisito de cobertura"
-          req.instrução: "Em Fase: F7 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F7 - Requisito: Classificação exigida - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          fase: "F7"
+          req.instrução: "Código: A-07 - Objeto: Cobertura ou telhado - IDS_Requisito: Classificação exigida - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
           objeto: "Requisito de cobertura"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -6082,9 +6367,10 @@ Ontologia:
         classe: BR.A.Cobertura
         Fatos:
           é.pertencente.a: "BR_Req_de_Cobertura"
+          é.fase: "BR_Fase0"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F0 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F0 - Requisito:  parte do Andar."
+          ids.descrição: "Código: A-07 - Objeto: Cobertura ou telhado - IDS_Requisito:  parte do Andar."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCROOF"
           req.parte.de: "IFCRELCONTAINEDINSPATIALSTRUCTURE"
@@ -6096,7 +6382,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_COB_035"
           ids.nome: "Requisito de cobertura"
-          req.instrução: "Em Fase: F0 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F0 - Requisito:  parte do Andar."
+          fase: "F0"
+          req.instrução: "Código: A-07 - Objeto: Cobertura ou telhado - IDS_Requisito:  parte do Andar."
           objeto: "Requisito de cobertura"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -6105,9 +6392,10 @@ Ontologia:
         classe: BR.A.Cobertura
         Fatos:
           é.pertencente.a: "BR_Req_de_Cobertura"
+          é.fase: "BR_Fase2"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F2 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F2 - Requisito:  parte do Andar."
+          ids.descrição: "Código: A-07 - Objeto: Cobertura ou telhado - IDS_Requisito:  parte do Andar."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCROOF"
           req.parte.de: "IFCRELCONTAINEDINSPATIALSTRUCTURE"
@@ -6119,7 +6407,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_COB_036"
           ids.nome: "Requisito de cobertura"
-          req.instrução: "Em Fase: F2 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F2 - Requisito:  parte do Andar."
+          fase: "F2"
+          req.instrução: "Código: A-07 - Objeto: Cobertura ou telhado - IDS_Requisito:  parte do Andar."
           objeto: "Requisito de cobertura"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -6128,9 +6417,10 @@ Ontologia:
         classe: BR.A.Cobertura
         Fatos:
           é.pertencente.a: "BR_Req_de_Cobertura"
+          é.fase: "BR_Fase3"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F3 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F3 - Requisito:  parte do Andar."
+          ids.descrição: "Código: A-07 - Objeto: Cobertura ou telhado - IDS_Requisito:  parte do Andar."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCROOF"
           req.parte.de: "IFCRELCONTAINEDINSPATIALSTRUCTURE"
@@ -6142,7 +6432,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_COB_037"
           ids.nome: "Requisito de cobertura"
-          req.instrução: "Em Fase: F3 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F3 - Requisito:  parte do Andar."
+          fase: "F3"
+          req.instrução: "Código: A-07 - Objeto: Cobertura ou telhado - IDS_Requisito:  parte do Andar."
           objeto: "Requisito de cobertura"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -6151,9 +6442,10 @@ Ontologia:
         classe: BR.A.Cobertura
         Fatos:
           é.pertencente.a: "BR_Req_de_Cobertura"
+          é.fase: "BR_Fase4"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F4 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F4 - Requisito:  parte do Andar."
+          ids.descrição: "Código: A-07 - Objeto: Cobertura ou telhado - IDS_Requisito:  parte do Andar."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCROOF"
           req.parte.de: "IFCRELCONTAINEDINSPATIALSTRUCTURE"
@@ -6165,7 +6457,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_COB_038"
           ids.nome: "Requisito de cobertura"
-          req.instrução: "Em Fase: F4 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F4 - Requisito:  parte do Andar."
+          fase: "F4"
+          req.instrução: "Código: A-07 - Objeto: Cobertura ou telhado - IDS_Requisito:  parte do Andar."
           objeto: "Requisito de cobertura"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -6174,9 +6467,10 @@ Ontologia:
         classe: BR.A.Cobertura
         Fatos:
           é.pertencente.a: "BR_Req_de_Cobertura"
+          é.fase: "BR_Fase5"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F5 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F5 - Requisito:  parte do Andar."
+          ids.descrição: "Código: A-07 - Objeto: Cobertura ou telhado - IDS_Requisito:  parte do Andar."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCROOF"
           req.parte.de: "IFCRELCONTAINEDINSPATIALSTRUCTURE"
@@ -6188,7 +6482,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_COB_039"
           ids.nome: "Requisito de cobertura"
-          req.instrução: "Em Fase: F5 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F5 - Requisito:  parte do Andar."
+          fase: "F5"
+          req.instrução: "Código: A-07 - Objeto: Cobertura ou telhado - IDS_Requisito:  parte do Andar."
           objeto: "Requisito de cobertura"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -6197,9 +6492,10 @@ Ontologia:
         classe: BR.A.Cobertura
         Fatos:
           é.pertencente.a: "BR_Req_de_Cobertura"
+          é.fase: "BR_Fase6"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F6 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F6 - Requisito:  parte do Andar."
+          ids.descrição: "Código: A-07 - Objeto: Cobertura ou telhado - IDS_Requisito:  parte do Andar."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCROOF"
           req.parte.de: "IFCRELCONTAINEDINSPATIALSTRUCTURE"
@@ -6211,7 +6507,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_COB_040"
           ids.nome: "Requisito de cobertura"
-          req.instrução: "Em Fase: F6 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F6 - Requisito:  parte do Andar."
+          fase: "F6"
+          req.instrução: "Código: A-07 - Objeto: Cobertura ou telhado - IDS_Requisito:  parte do Andar."
           objeto: "Requisito de cobertura"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -6220,9 +6517,10 @@ Ontologia:
         classe: BR.A.Cobertura
         Fatos:
           é.pertencente.a: "BR_Req_de_Cobertura"
+          é.fase: "BR_Fase7"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F7 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F7 - Requisito:  parte do Andar."
+          ids.descrição: "Código: A-07 - Objeto: Cobertura ou telhado - IDS_Requisito:  parte do Andar."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCROOF"
           req.parte.de: "IFCRELCONTAINEDINSPATIALSTRUCTURE"
@@ -6234,7 +6532,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_COB_041"
           ids.nome: "Requisito de cobertura"
-          req.instrução: "Em Fase: F7 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F7 - Requisito:  parte do Andar."
+          fase: "F7"
+          req.instrução: "Código: A-07 - Objeto: Cobertura ou telhado - IDS_Requisito:  parte do Andar."
           objeto: "Requisito de cobertura"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -6243,9 +6542,10 @@ Ontologia:
         classe: BR.A.Cobertura
         Fatos:
           é.pertencente.a: "BR_Req_de_Cobertura"
+          é.fase: "BR_Fase3"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F3 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F3 - Requisito: de localização."
+          ids.descrição: "Código: A-07 - Objeto: Cobertura ou telhado - IDS_Requisito: de localização."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCROOF"
           ids.cardinalidade.min: "1"
@@ -6253,7 +6553,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_COB_042"
           ids.nome: "Requisito de cobertura"
-          req.instrução: "Em Fase: F3 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F3 - Requisito: de localização."
+          fase: "F3"
+          req.instrução: "Código: A-07 - Objeto: Cobertura ou telhado - IDS_Requisito: de localização."
           req.pset: "Pset_RoofCommon"
           req.propriedade.nome: "IsExternal"
           req.dado.tipo: "IFCBOOLEAN"
@@ -6266,9 +6567,10 @@ Ontologia:
         classe: BR.A.Cobertura
         Fatos:
           é.pertencente.a: "BR_Req_de_Cobertura"
+          é.fase: "BR_Fase4"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F4 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F4 - Requisito: de localização."
+          ids.descrição: "Código: A-07 - Objeto: Cobertura ou telhado - IDS_Requisito: de localização."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCROOF"
           ids.cardinalidade.min: "1"
@@ -6276,7 +6578,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_COB_043"
           ids.nome: "Requisito de cobertura"
-          req.instrução: "Em Fase: F4 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F4 - Requisito: de localização."
+          fase: "F4"
+          req.instrução: "Código: A-07 - Objeto: Cobertura ou telhado - IDS_Requisito: de localização."
           req.pset: "Pset_RoofCommon"
           req.propriedade.nome: "IsExternal"
           req.dado.tipo: "IFCBOOLEAN"
@@ -6289,9 +6592,10 @@ Ontologia:
         classe: BR.A.Cobertura
         Fatos:
           é.pertencente.a: "BR_Req_de_Cobertura"
+          é.fase: "BR_Fase5"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F5 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F5 - Requisito: de localização."
+          ids.descrição: "Código: A-07 - Objeto: Cobertura ou telhado - IDS_Requisito: de localização."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCROOF"
           ids.cardinalidade.min: "1"
@@ -6299,7 +6603,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_COB_044"
           ids.nome: "Requisito de cobertura"
-          req.instrução: "Em Fase: F5 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F5 - Requisito: de localização."
+          fase: "F5"
+          req.instrução: "Código: A-07 - Objeto: Cobertura ou telhado - IDS_Requisito: de localização."
           req.pset: "Pset_RoofCommon"
           req.propriedade.nome: "IsExternal"
           req.dado.tipo: "IFCBOOLEAN"
@@ -6312,9 +6617,10 @@ Ontologia:
         classe: BR.A.Cobertura
         Fatos:
           é.pertencente.a: "BR_Req_de_Cobertura"
+          é.fase: "BR_Fase6"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F6 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F6 - Requisito: de localização."
+          ids.descrição: "Código: A-07 - Objeto: Cobertura ou telhado - IDS_Requisito: de localização."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCROOF"
           ids.cardinalidade.min: "1"
@@ -6322,7 +6628,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_COB_045"
           ids.nome: "Requisito de cobertura"
-          req.instrução: "Em Fase: F6 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F6 - Requisito: de localização."
+          fase: "F6"
+          req.instrução: "Código: A-07 - Objeto: Cobertura ou telhado - IDS_Requisito: de localização."
           req.pset: "Pset_RoofCommon"
           req.propriedade.nome: "IsExternal"
           req.dado.tipo: "IFCBOOLEAN"
@@ -6335,9 +6642,10 @@ Ontologia:
         classe: BR.A.Cobertura
         Fatos:
           é.pertencente.a: "BR_Req_de_Cobertura"
+          é.fase: "BR_Fase4"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F4 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F4 - Requisito: de área neta."
+          ids.descrição: "Código: A-07 - Objeto: Cobertura ou telhado - IDS_Requisito: de área neta."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCROOF"
           ids.cardinalidade.min: "1"
@@ -6345,7 +6653,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_COB_046"
           ids.nome: "Requisito de cobertura"
-          req.instrução: "Em Fase: F4 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F4 - Requisito: de área neta."
+          fase: "F4"
+          req.instrução: "Código: A-07 - Objeto: Cobertura ou telhado - IDS_Requisito: de área neta."
           req.pset: "Qto_RoofBaseQuantities"
           req.propriedade.nome: "NetArea"
           req.dado.tipo: "IFCAREAMEASURE"
@@ -6358,9 +6667,10 @@ Ontologia:
         classe: BR.A.Cobertura
         Fatos:
           é.pertencente.a: "BR_Req_de_Cobertura"
+          é.fase: "BR_Fase5"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F5 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F5 - Requisito: de área neta."
+          ids.descrição: "Código: A-07 - Objeto: Cobertura ou telhado - IDS_Requisito: de área neta."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCROOF"
           ids.cardinalidade.min: "1"
@@ -6368,7 +6678,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_COB_047"
           ids.nome: "Requisito de cobertura"
-          req.instrução: "Em Fase: F5 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F5 - Requisito: de área neta."
+          fase: "F5"
+          req.instrução: "Código: A-07 - Objeto: Cobertura ou telhado - IDS_Requisito: de área neta."
           req.pset: "Qto_RoofBaseQuantities"
           req.propriedade.nome: "NetArea"
           req.dado.tipo: "IFCAREAMEASURE"
@@ -6381,9 +6692,10 @@ Ontologia:
         classe: BR.A.Cobertura
         Fatos:
           é.pertencente.a: "BR_Req_de_Cobertura"
+          é.fase: "BR_Fase6"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F6 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F6 - Requisito: de área neta."
+          ids.descrição: "Código: A-07 - Objeto: Cobertura ou telhado - IDS_Requisito: de área neta."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCROOF"
           ids.cardinalidade.min: "1"
@@ -6391,7 +6703,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_COB_048"
           ids.nome: "Requisito de cobertura"
-          req.instrução: "Em Fase: F6 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F6 - Requisito: de área neta."
+          fase: "F6"
+          req.instrução: "Código: A-07 - Objeto: Cobertura ou telhado - IDS_Requisito: de área neta."
           req.pset: "Qto_RoofBaseQuantities"
           req.propriedade.nome: "NetArea"
           req.dado.tipo: "IFCAREAMEASURE"
@@ -6404,9 +6717,10 @@ Ontologia:
         classe: BR.A.Cobertura
         Fatos:
           é.pertencente.a: "BR_Req_de_Cobertura"
+          é.fase: "BR_Fase3"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F3 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F3 - Requisito: de área projetada."
+          ids.descrição: "Código: A-07 - Objeto: Cobertura ou telhado - IDS_Requisito: de área projetada."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCROOF"
           ids.cardinalidade.min: "1"
@@ -6414,7 +6728,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_COB_049"
           ids.nome: "Requisito de cobertura"
-          req.instrução: "Em Fase: F3 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F3 - Requisito: de área projetada."
+          fase: "F3"
+          req.instrução: "Código: A-07 - Objeto: Cobertura ou telhado - IDS_Requisito: de área projetada."
           req.pset: "Qto_RoofBaseQuantities"
           req.propriedade.nome: "ProjectedArea"
           req.dado.tipo: "IFCAREAMEASURE"
@@ -6427,9 +6742,10 @@ Ontologia:
         classe: BR.A.Cobertura
         Fatos:
           é.pertencente.a: "BR_Req_de_Cobertura"
+          é.fase: "BR_Fase4"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F4 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F4 - Requisito: de área projetada."
+          ids.descrição: "Código: A-07 - Objeto: Cobertura ou telhado - IDS_Requisito: de área projetada."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCROOF"
           ids.cardinalidade.min: "1"
@@ -6437,7 +6753,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_COB_050"
           ids.nome: "Requisito de cobertura"
-          req.instrução: "Em Fase: F4 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F4 - Requisito: de área projetada."
+          fase: "F4"
+          req.instrução: "Código: A-07 - Objeto: Cobertura ou telhado - IDS_Requisito: de área projetada."
           req.pset: "Qto_RoofBaseQuantities"
           req.propriedade.nome: "ProjectedArea"
           req.dado.tipo: "IFCAREAMEASURE"
@@ -6450,9 +6767,10 @@ Ontologia:
         classe: BR.A.Cobertura
         Fatos:
           é.pertencente.a: "BR_Req_de_Cobertura"
+          é.fase: "BR_Fase5"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F5 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F5 - Requisito: de área projetada."
+          ids.descrição: "Código: A-07 - Objeto: Cobertura ou telhado - IDS_Requisito: de área projetada."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCROOF"
           ids.cardinalidade.min: "1"
@@ -6460,7 +6778,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_COB_051"
           ids.nome: "Requisito de cobertura"
-          req.instrução: "Em Fase: F5 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F5 - Requisito: de área projetada."
+          fase: "F5"
+          req.instrução: "Código: A-07 - Objeto: Cobertura ou telhado - IDS_Requisito: de área projetada."
           req.pset: "Qto_RoofBaseQuantities"
           req.propriedade.nome: "ProjectedArea"
           req.dado.tipo: "IFCAREAMEASURE"
@@ -6473,9 +6792,10 @@ Ontologia:
         classe: BR.A.Cobertura
         Fatos:
           é.pertencente.a: "BR_Req_de_Cobertura"
+          é.fase: "BR_Fase6"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F6 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F6 - Requisito: de área projetada."
+          ids.descrição: "Código: A-07 - Objeto: Cobertura ou telhado - IDS_Requisito: de área projetada."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCROOF"
           ids.cardinalidade.min: "1"
@@ -6483,7 +6803,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_COB_052"
           ids.nome: "Requisito de cobertura"
-          req.instrução: "Em Fase: F6 - Código: A-07 - Objeto: Cobertura ou telhado - Tratar: IDS_F6 - Requisito: de área projetada."
+          fase: "F6"
+          req.instrução: "Código: A-07 - Objeto: Cobertura ou telhado - IDS_Requisito: de área projetada."
           req.pset: "Qto_RoofBaseQuantities"
           req.propriedade.nome: "ProjectedArea"
           req.dado.tipo: "IFCAREAMEASURE"
@@ -6512,9 +6833,10 @@ Ontologia:
         classe: BR.A.Escada
         Fatos:
           é.pertencente.a: "BR_Req_de_Escada"
+          é.fase: "BR_Fase3"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F3 - Código: A-08 - Objeto: Escada IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
+          ids.descrição: "Código: A-08 - Objeto: Escada IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSTAIR"
           ids.cardinalidade.min: "1"
@@ -6522,7 +6844,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_ESC_001"
           ids.nome: "Requisito de Escada"
-          req.instrução: "Em Fase: F3 - Código: A-08 - Objeto: Escada IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
+          fase: "F3"
+          req.instrução: "Código: A-08 - Objeto: Escada IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
           req.pset: "CPset_ArquiteturaCustomizados"
           req.propriedade.nome: "CodigoEAP"
           req.propriedade.tipo: "IFCLABEL"
@@ -6535,9 +6858,10 @@ Ontologia:
         classe: BR.A.Escada
         Fatos:
           é.pertencente.a: "BR_Req_de_Escada"
+          é.fase: "BR_Fase4"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F4 - Código: A-08 - Objeto: Escada IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
+          ids.descrição: "Código: A-08 - Objeto: Escada IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSTAIR"
           ids.cardinalidade.min: "1"
@@ -6545,7 +6869,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_ESC_002"
           ids.nome: "Requisito de Escada"
-          req.instrução: "Em Fase: F4 - Código: A-08 - Objeto: Escada IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
+          fase: "F4"
+          req.instrução: "Código: A-08 - Objeto: Escada IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
           req.pset: "CPset_ArquiteturaCustomizados"
           req.propriedade.nome: "CodigoEAP"
           req.propriedade.tipo: "IFCLABEL"
@@ -6558,9 +6883,10 @@ Ontologia:
         classe: BR.A.Escada
         Fatos:
           é.pertencente.a: "BR_Req_de_Escada"
+          é.fase: "BR_Fase5"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F5 - Código: A-08 - Objeto: Escada IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
+          ids.descrição: "Código: A-08 - Objeto: Escada IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSTAIR"
           ids.cardinalidade.min: "1"
@@ -6568,7 +6894,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_ESC_003"
           ids.nome: "Requisito de Escada"
-          req.instrução: "Em Fase: F5 - Código: A-08 - Objeto: Escada IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
+          fase: "F5"
+          req.instrução: "Código: A-08 - Objeto: Escada IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
           req.pset: "CPset_ArquiteturaCustomizados"
           req.propriedade.nome: "CodigoEAP"
           req.propriedade.tipo: "IFCLABEL"
@@ -6581,9 +6908,10 @@ Ontologia:
         classe: BR.A.Escada
         Fatos:
           é.pertencente.a: "BR_Req_de_Escada"
+          é.fase: "BR_Fase5"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F5 - Código: A-08 - Objeto: Escada IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
+          ids.descrição: "Código: A-08 - Objeto: Escada IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSTAIR"
           ids.cardinalidade.min: "1"
@@ -6591,7 +6919,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_ESC_004"
           ids.nome: "Requisito de Escada"
-          req.instrução: "Em Fase: F5 - Código: A-08 - Objeto: Escada IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
+          fase: "F5"
+          req.instrução: "Código: A-08 - Objeto: Escada IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
           req.pset: "CPset_ArquiteturaCustomizados"
           req.propriedade.nome: "StatusExecucao"
           req.propriedade.tipo: "IFCLABEL"
@@ -6604,9 +6933,10 @@ Ontologia:
         classe: BR.A.Escada
         Fatos:
           é.pertencente.a: "BR_Req_de_Escada"
+          é.fase: "BR_Fase5"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F5 - Código: A-08 - Objeto: Escada IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
+          ids.descrição: "Código: A-08 - Objeto: Escada IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSTAIR"
           ids.cardinalidade.min: "1"
@@ -6614,7 +6944,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_ESC_005"
           ids.nome: "Requisito de Escada"
-          req.instrução: "Em Fase: F5 - Código: A-08 - Objeto: Escada IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
+          fase: "F5"
+          req.instrução: "Código: A-08 - Objeto: Escada IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
           req.pset: "CPset_ArquiteturaCustomizados"
           req.propriedade.nome: "DataConclusao"
           req.propriedade.tipo: "IFCLABEL"
@@ -6627,9 +6958,10 @@ Ontologia:
         classe: BR.A.Escada
         Fatos:
           é.pertencente.a: "BR_Req_de_Escada"
+          é.fase: "BR_Fase6"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F6 - Código: A-08 - Objeto: Escada IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
+          ids.descrição: "Código: A-08 - Objeto: Escada IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSTAIR"
           ids.cardinalidade.min: "1"
@@ -6637,7 +6969,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_ESC_006"
           ids.nome: "Requisito de Escada"
-          req.instrução: "Em Fase: F6 - Código: A-08 - Objeto: Escada IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
+          fase: "F6"
+          req.instrução: "Código: A-08 - Objeto: Escada IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
           req.pset: "CPset_ArquiteturaCustomizados"
           req.propriedade.nome: "CodigoEAP"
           req.propriedade.tipo: "IFCLABEL"
@@ -6650,9 +6983,10 @@ Ontologia:
         classe: BR.A.Escada
         Fatos:
           é.pertencente.a: "BR_Req_de_Escada"
+          é.fase: "BR_Fase6"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F6 - Código: A-08 - Objeto: Escada IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
+          ids.descrição: "Código: A-08 - Objeto: Escada IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSTAIR"
           ids.cardinalidade.min: "1"
@@ -6660,7 +6994,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_ESC_007"
           ids.nome: "Requisito de Escada"
-          req.instrução: "Em Fase: F6 - Código: A-08 - Objeto: Escada IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
+          fase: "F6"
+          req.instrução: "Código: A-08 - Objeto: Escada IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
           req.pset: "CPset_ArquiteturaCustomizados"
           req.propriedade.nome: "StatusExecucao"
           req.propriedade.tipo: "IFCLABEL"
@@ -6673,9 +7008,10 @@ Ontologia:
         classe: BR.A.Escada
         Fatos:
           é.pertencente.a: "BR_Req_de_Escada"
+          é.fase: "BR_Fase6"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F6 - Código: A-08 - Objeto: Escada IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
+          ids.descrição: "Código: A-08 - Objeto: Escada IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSTAIR"
           ids.cardinalidade.min: "1"
@@ -6683,7 +7019,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_ESC_008"
           ids.nome: "Requisito de Escada"
-          req.instrução: "Em Fase: F6 - Código: A-08 - Objeto: Escada IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
+          fase: "F6"
+          req.instrução: "Código: A-08 - Objeto: Escada IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
           req.pset: "CPset_ArquiteturaCustomizados"
           req.propriedade.nome: "DataConclusao"
           req.propriedade.tipo: "IFCLABEL"
@@ -6696,9 +7033,10 @@ Ontologia:
         classe: BR.A.Escada
         Fatos:
           é.pertencente.a: "BR_Req_de_Escada"
+          é.fase: "BR_Fase0"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F0 - Código: A-08 - Objeto: Escada Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          ids.descrição: "Código: A-08 - Objeto: Escada Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSTAIR"
           ids.cardinalidade.min: "1"
@@ -6707,7 +7045,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_ESC_009"
           ids.nome: "Requisito de Escada"
-          req.instrução: "Em Fase: F0 - Código: A-08 - Objeto: Escada Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          fase: "F0"
+          req.instrução: "Código: A-08 - Objeto: Escada Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
           objeto: "Requisito de Escada"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -6716,9 +7055,10 @@ Ontologia:
         classe: BR.A.Escada
         Fatos:
           é.pertencente.a: "BR_Req_de_Escada"
+          é.fase: "BR_Fase0"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F0 - Código: A-08 - Objeto: Escada - Requisito: Atributo exigido."
+          ids.descrição: "Código: A-08 - Objeto: Escada - Requisito: Atributo exigido."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSTAIR"
           ids.cardinalidade.min: "1"
@@ -6728,7 +7068,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_ESC_010"
           ids.nome: "Requisito de Escada"
-          req.instrução: "Em Fase: F0 - Código: A-08 - Objeto: Escada - Requisito: Atributo exigido."
+          fase: "F0"
+          req.instrução: "Código: A-08 - Objeto: Escada - Requisito: Atributo exigido."
           objeto: "Requisito de Escada"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -6737,9 +7078,10 @@ Ontologia:
         classe: BR.A.Escada
         Fatos:
           é.pertencente.a: "BR_Req_de_Escada"
+          é.fase: "BR_Fase0"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F0 - Código: A-08 - Objeto: Escada - Requisito: Atributo exigido."
+          ids.descrição: "Código: A-08 - Objeto: Escada - Requisito: Atributo exigido."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSTAIR"
           ids.cardinalidade.min: "1"
@@ -6749,7 +7091,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_ESC_011"
           ids.nome: "Requisito de Escada"
-          req.instrução: "Em Fase: F0 - Código: A-08 - Objeto: Escada - Requisito: Atributo exigido."
+          fase: "F0"
+          req.instrução: "Código: A-08 - Objeto: Escada - Requisito: Atributo exigido."
           objeto: "Requisito de Escada"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -6758,9 +7101,10 @@ Ontologia:
         classe: BR.A.Escada
         Fatos:
           é.pertencente.a: "BR_Req_de_Escada"
+          é.fase: "BR_Fase2"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F2 - Código: A-08 - Objeto: Escada Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          ids.descrição: "Código: A-08 - Objeto: Escada Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSTAIR"
           ids.cardinalidade.min: "1"
@@ -6769,7 +7113,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_ESC_012"
           ids.nome: "Requisito de Escada"
-          req.instrução: "Em Fase: F2 - Código: A-08 - Objeto: Escada Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          fase: "F2"
+          req.instrução: "Código: A-08 - Objeto: Escada Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
           objeto: "Requisito de Escada"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -6778,9 +7123,10 @@ Ontologia:
         classe: BR.A.Escada
         Fatos:
           é.pertencente.a: "BR_Req_de_Escada"
+          é.fase: "BR_Fase2"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F2 - Código: A-08 - Objeto: Escada - Requisito: Atributo exigido."
+          ids.descrição: "Código: A-08 - Objeto: Escada - Requisito: Atributo exigido."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSTAIR"
           ids.cardinalidade.min: "1"
@@ -6790,7 +7136,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_ESC_013"
           ids.nome: "Requisito de Escada"
-          req.instrução: "Em Fase: F2 - Código: A-08 - Objeto: Escada - Requisito: Atributo exigido."
+          fase: "F2"
+          req.instrução: "Código: A-08 - Objeto: Escada - Requisito: Atributo exigido."
           objeto: "Requisito de Escada"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -6799,9 +7146,10 @@ Ontologia:
         classe: BR.A.Escada
         Fatos:
           é.pertencente.a: "BR_Req_de_Escada"
+          é.fase: "BR_Fase3"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F3 - Código: A-08 - Objeto: Escada Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          ids.descrição: "Código: A-08 - Objeto: Escada Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSTAIR"
           ids.cardinalidade.min: "1"
@@ -6810,7 +7158,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_ESC_014"
           ids.nome: "Requisito de Escada"
-          req.instrução: "Em Fase: F3 - Código: A-08 - Objeto: Escada Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          fase: "F3"
+          req.instrução: "Código: A-08 - Objeto: Escada Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
           objeto: "Requisito de Escada"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -6819,9 +7168,10 @@ Ontologia:
         classe: BR.A.Escada
         Fatos:
           é.pertencente.a: "BR_Req_de_Escada"
+          é.fase: "BR_Fase3"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F3 - Código: A-08 - Objeto: Escada - Requisito: Atributo exigido."
+          ids.descrição: "Código: A-08 - Objeto: Escada - Requisito: Atributo exigido."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSTAIR"
           ids.cardinalidade.min: "1"
@@ -6831,7 +7181,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_ESC_015"
           ids.nome: "Requisito de Escada"
-          req.instrução: "Em Fase: F3 - Código: A-08 - Objeto: Escada - Requisito: Atributo exigido."
+          fase: "F3"
+          req.instrução: "Código: A-08 - Objeto: Escada - Requisito: Atributo exigido."
           objeto: "Requisito de Escada"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -6840,9 +7191,10 @@ Ontologia:
         classe: BR.A.Escada
         Fatos:
           é.pertencente.a: "BR_Req_de_Escada"
+          é.fase: "BR_Fase3"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F3 - Código: A-08 - Objeto: Escada - Requisito: Atributo exigido."
+          ids.descrição: "Código: A-08 - Objeto: Escada - Requisito: Atributo exigido."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSTAIR"
           ids.cardinalidade.min: "1"
@@ -6852,7 +7204,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_ESC_016"
           ids.nome: "Requisito de Escada"
-          req.instrução: "Em Fase: F3 - Código: A-08 - Objeto: Escada - Requisito: Atributo exigido."
+          fase: "F3"
+          req.instrução: "Código: A-08 - Objeto: Escada - Requisito: Atributo exigido."
           objeto: "Requisito de Escada"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -6861,9 +7214,10 @@ Ontologia:
         classe: BR.A.Escada
         Fatos:
           é.pertencente.a: "BR_Req_de_Escada"
+          é.fase: "BR_Fase4"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F4 - Código: A-08 - Objeto: Escada Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          ids.descrição: "Código: A-08 - Objeto: Escada Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSTAIR"
           ids.cardinalidade.min: "1"
@@ -6872,7 +7226,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_ESC_017"
           ids.nome: "Requisito de Escada"
-          req.instrução: "Em Fase: F4 - Código: A-08 - Objeto: Escada Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          fase: "F4"
+          req.instrução: "Código: A-08 - Objeto: Escada Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
           objeto: "Requisito de Escada"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -6881,9 +7236,10 @@ Ontologia:
         classe: BR.A.Escada
         Fatos:
           é.pertencente.a: "BR_Req_de_Escada"
+          é.fase: "BR_Fase4"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F4 - Código: A-08 - Objeto: Escada - Requisito: Atributo exigido."
+          ids.descrição: "Código: A-08 - Objeto: Escada - Requisito: Atributo exigido."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSTAIR"
           ids.cardinalidade.min: "1"
@@ -6893,7 +7249,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_ESC_018"
           ids.nome: "Requisito de Escada"
-          req.instrução: "Em Fase: F4 - Código: A-08 - Objeto: Escada - Requisito: Atributo exigido."
+          fase: "F4"
+          req.instrução: "Código: A-08 - Objeto: Escada - Requisito: Atributo exigido."
           objeto: "Requisito de Escada"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -6902,9 +7259,10 @@ Ontologia:
         classe: BR.A.Escada
         Fatos:
           é.pertencente.a: "BR_Req_de_Escada"
+          é.fase: "BR_Fase4"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F4 - Código: A-08 - Objeto: Escada - Requisito: Atributo exigido."
+          ids.descrição: "Código: A-08 - Objeto: Escada - Requisito: Atributo exigido."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSTAIR"
           ids.cardinalidade.min: "1"
@@ -6914,7 +7272,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_ESC_019"
           ids.nome: "Requisito de Escada"
-          req.instrução: "Em Fase: F4 - Código: A-08 - Objeto: Escada - Requisito: Atributo exigido."
+          fase: "F4"
+          req.instrução: "Código: A-08 - Objeto: Escada - Requisito: Atributo exigido."
           objeto: "Requisito de Escada"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -6923,9 +7282,10 @@ Ontologia:
         classe: BR.A.Escada
         Fatos:
           é.pertencente.a: "BR_Req_de_Escada"
+          é.fase: "BR_Fase5"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F5 - Código: A-08 - Objeto: Escada Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          ids.descrição: "Código: A-08 - Objeto: Escada Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSTAIR"
           ids.cardinalidade.min: "1"
@@ -6934,7 +7294,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_ESC_020"
           ids.nome: "Requisito de Escada"
-          req.instrução: "Em Fase: F5 - Código: A-08 - Objeto: Escada Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          fase: "F5"
+          req.instrução: "Código: A-08 - Objeto: Escada Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
           objeto: "Requisito de Escada"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -6943,9 +7304,10 @@ Ontologia:
         classe: BR.A.Escada
         Fatos:
           é.pertencente.a: "BR_Req_de_Escada"
+          é.fase: "BR_Fase5"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F5 - Código: A-08 - Objeto: Escada - Requisito: Atributo exigido."
+          ids.descrição: "Código: A-08 - Objeto: Escada - Requisito: Atributo exigido."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSTAIR"
           ids.cardinalidade.min: "1"
@@ -6955,7 +7317,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_ESC_021"
           ids.nome: "Requisito de Escada"
-          req.instrução: "Em Fase: F5 - Código: A-08 - Objeto: Escada - Requisito: Atributo exigido."
+          fase: "F5"
+          req.instrução: "Código: A-08 - Objeto: Escada - Requisito: Atributo exigido."
           objeto: "Requisito de Escada"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -6964,9 +7327,10 @@ Ontologia:
         classe: BR.A.Escada
         Fatos:
           é.pertencente.a: "BR_Req_de_Escada"
+          é.fase: "BR_Fase5"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F5 - Código: A-08 - Objeto: Escada - Requisito: Atributo exigido."
+          ids.descrição: "Código: A-08 - Objeto: Escada - Requisito: Atributo exigido."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSTAIR"
           ids.cardinalidade.min: "1"
@@ -6976,7 +7340,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_ESC_022"
           ids.nome: "Requisito de Escada"
-          req.instrução: "Em Fase: F5 - Código: A-08 - Objeto: Escada - Requisito: Atributo exigido."
+          fase: "F5"
+          req.instrução: "Código: A-08 - Objeto: Escada - Requisito: Atributo exigido."
           objeto: "Requisito de Escada"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -6985,9 +7350,10 @@ Ontologia:
         classe: BR.A.Escada
         Fatos:
           é.pertencente.a: "BR_Req_de_Escada"
+          é.fase: "BR_Fase6"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F6 - Código: A-08 - Objeto: Escada Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          ids.descrição: "Código: A-08 - Objeto: Escada Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSTAIR"
           ids.cardinalidade.min: "1"
@@ -6996,7 +7362,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_ESC_023"
           ids.nome: "Requisito de Escada"
-          req.instrução: "Em Fase: F6 - Código: A-08 - Objeto: Escada Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          fase: "F6"
+          req.instrução: "Código: A-08 - Objeto: Escada Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
           objeto: "Requisito de Escada"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -7005,9 +7372,10 @@ Ontologia:
         classe: BR.A.Escada
         Fatos:
           é.pertencente.a: "BR_Req_de_Escada"
+          é.fase: "BR_Fase6"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F6 - Código: A-08 - Objeto: Escada - Requisito: Atributo exigido."
+          ids.descrição: "Código: A-08 - Objeto: Escada - Requisito: Atributo exigido."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSTAIR"
           ids.cardinalidade.min: "1"
@@ -7017,7 +7385,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_ESC_024"
           ids.nome: "Requisito de Escada"
-          req.instrução: "Em Fase: F6 - Código: A-08 - Objeto: Escada - Requisito: Atributo exigido."
+          fase: "F6"
+          req.instrução: "Código: A-08 - Objeto: Escada - Requisito: Atributo exigido."
           objeto: "Requisito de Escada"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -7026,9 +7395,10 @@ Ontologia:
         classe: BR.A.Escada
         Fatos:
           é.pertencente.a: "BR_Req_de_Escada"
+          é.fase: "BR_Fase6"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F6 - Código: A-08 - Objeto: Escada - Requisito: Atributo exigido."
+          ids.descrição: "Código: A-08 - Objeto: Escada - Requisito: Atributo exigido."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSTAIR"
           ids.cardinalidade.min: "1"
@@ -7038,7 +7408,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_ESC_025"
           ids.nome: "Requisito de Escada"
-          req.instrução: "Em Fase: F6 - Código: A-08 - Objeto: Escada - Requisito: Atributo exigido."
+          fase: "F6"
+          req.instrução: "Código: A-08 - Objeto: Escada - Requisito: Atributo exigido."
           objeto: "Requisito de Escada"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -7047,9 +7418,10 @@ Ontologia:
         classe: BR.A.Escada
         Fatos:
           é.pertencente.a: "BR_Req_de_Escada"
+          é.fase: "BR_Fase7"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F7 - Código: A-08 - Objeto: Escada Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          ids.descrição: "Código: A-08 - Objeto: Escada Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSTAIR"
           ids.cardinalidade.min: "1"
@@ -7058,7 +7430,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_ESC_026"
           ids.nome: "Requisito de Escada"
-          req.instrução: "Em Fase: F7 - Código: A-08 - Objeto: Escada Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          fase: "F7"
+          req.instrução: "Código: A-08 - Objeto: Escada Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
           objeto: "Requisito de Escada"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -7067,9 +7440,10 @@ Ontologia:
         classe: BR.A.Escada
         Fatos:
           é.pertencente.a: "BR_Req_de_Escada"
+          é.fase: "BR_Fase7"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F7 - Código: A-08 - Objeto: Escada - Requisito: Atributo exigido."
+          ids.descrição: "Código: A-08 - Objeto: Escada - Requisito: Atributo exigido."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSTAIR"
           ids.cardinalidade.min: "1"
@@ -7079,7 +7453,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_ESC_027"
           ids.nome: "Requisito de Escada"
-          req.instrução: "Em Fase: F7 - Código: A-08 - Objeto: Escada - Requisito: Atributo exigido."
+          fase: "F7"
+          req.instrução: "Código: A-08 - Objeto: Escada - Requisito: Atributo exigido."
           objeto: "Requisito de Escada"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -7088,9 +7463,10 @@ Ontologia:
         classe: BR.A.Escada
         Fatos:
           é.pertencente.a: "BR_Req_de_Escada"
+          é.fase: "BR_Fase7"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F7 - Código: A-08 - Objeto: Escada - Requisito: Atributo exigido."
+          ids.descrição: "Código: A-08 - Objeto: Escada - Requisito: Atributo exigido."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSTAIR"
           ids.cardinalidade.min: "1"
@@ -7100,7 +7476,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_ESC_028"
           ids.nome: "Requisito de Escada"
-          req.instrução: "Em Fase: F7 - Código: A-08 - Objeto: Escada - Requisito: Atributo exigido."
+          fase: "F7"
+          req.instrução: "Código: A-08 - Objeto: Escada - Requisito: Atributo exigido."
           objeto: "Requisito de Escada"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -7109,9 +7486,10 @@ Ontologia:
         classe: BR.A.Escada
         Fatos:
           é.pertencente.a: "BR_Req_de_Escada"
+          é.fase: "BR_Fase0"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F0 - Código: A-08 - Objeto: Escada - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          ids.descrição: "Código: A-08 - Objeto: Escada - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSTAIR"
           ids.cardinalidade.min: "1"
@@ -7121,7 +7499,8 @@ Ontologia:
           req.classificação.código: "Regex"
           ids.id: "BIM_BR - Req_ESC_029"
           ids.nome: "Requisito de Escada"
-          req.instrução: "Em Fase: F0 - Código: A-08 - Objeto: Escada - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          fase: "F0"
+          req.instrução: "Código: A-08 - Objeto: Escada - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
           objeto: "Requisito de Escada"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -7130,9 +7509,10 @@ Ontologia:
         classe: BR.A.Escada
         Fatos:
           é.pertencente.a: "BR_Req_de_Escada"
+          é.fase: "BR_Fase3"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F3 - Código: A-08 - Objeto: Escada - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          ids.descrição: "Código: A-08 - Objeto: Escada - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSTAIR"
           ids.cardinalidade.min: "1"
@@ -7142,7 +7522,8 @@ Ontologia:
           req.classificação.código: "Regex"
           ids.id: "BIM_BR - Req_ESC_030"
           ids.nome: "Requisito de Escada"
-          req.instrução: "Em Fase: F3 - Código: A-08 - Objeto: Escada - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          fase: "F3"
+          req.instrução: "Código: A-08 - Objeto: Escada - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
           objeto: "Requisito de Escada"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -7151,9 +7532,10 @@ Ontologia:
         classe: BR.A.Escada
         Fatos:
           é.pertencente.a: "BR_Req_de_Escada"
+          é.fase: "BR_Fase4"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F4 - Código: A-08 - Objeto: Escada - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          ids.descrição: "Código: A-08 - Objeto: Escada - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSTAIR"
           ids.cardinalidade.min: "1"
@@ -7163,7 +7545,8 @@ Ontologia:
           req.classificação.código: "Regex"
           ids.id: "BIM_BR - Req_ESC_031"
           ids.nome: "Requisito de Escada"
-          req.instrução: "Em Fase: F4 - Código: A-08 - Objeto: Escada - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          fase: "F4"
+          req.instrução: "Código: A-08 - Objeto: Escada - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
           objeto: "Requisito de Escada"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -7172,9 +7555,10 @@ Ontologia:
         classe: BR.A.Escada
         Fatos:
           é.pertencente.a: "BR_Req_de_Escada"
+          é.fase: "BR_Fase5"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F5 - Código: A-08 - Objeto: Escada - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          ids.descrição: "Código: A-08 - Objeto: Escada - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSTAIR"
           ids.cardinalidade.min: "1"
@@ -7184,7 +7568,8 @@ Ontologia:
           req.classificação.código: "Regex"
           ids.id: "BIM_BR - Req_ESC_032"
           ids.nome: "Requisito de Escada"
-          req.instrução: "Em Fase: F5 - Código: A-08 - Objeto: Escada - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          fase: "F5"
+          req.instrução: "Código: A-08 - Objeto: Escada - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
           objeto: "Requisito de Escada"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -7193,9 +7578,10 @@ Ontologia:
         classe: BR.A.Escada
         Fatos:
           é.pertencente.a: "BR_Req_de_Escada"
+          é.fase: "BR_Fase6"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F6 - Código: A-08 - Objeto: Escada - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          ids.descrição: "Código: A-08 - Objeto: Escada - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSTAIR"
           ids.cardinalidade.min: "1"
@@ -7205,7 +7591,8 @@ Ontologia:
           req.classificação.código: "Regex"
           ids.id: "BIM_BR - Req_ESC_033"
           ids.nome: "Requisito de Escada"
-          req.instrução: "Em Fase: F6 - Código: A-08 - Objeto: Escada - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          fase: "F6"
+          req.instrução: "Código: A-08 - Objeto: Escada - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
           objeto: "Requisito de Escada"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -7214,9 +7601,10 @@ Ontologia:
         classe: BR.A.Escada
         Fatos:
           é.pertencente.a: "BR_Req_de_Escada"
+          é.fase: "BR_Fase7"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F7 - Código: A-08 - Objeto: Escada - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          ids.descrição: "Código: A-08 - Objeto: Escada - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSTAIR"
           ids.cardinalidade.min: "1"
@@ -7226,7 +7614,8 @@ Ontologia:
           req.classificação.código: "Regex"
           ids.id: "BIM_BR - Req_ESC_034"
           ids.nome: "Requisito de Escada"
-          req.instrução: "Em Fase: F7 - Código: A-08 - Objeto: Escada - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          fase: "F7"
+          req.instrução: "Código: A-08 - Objeto: Escada - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
           objeto: "Requisito de Escada"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -7235,9 +7624,10 @@ Ontologia:
         classe: BR.A.Escada
         Fatos:
           é.pertencente.a: "BR_Req_de_Escada"
+          é.fase: "BR_Fase0"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F0 - Código: A-08 - Objeto: Escada - Requisito: Parte de Andar."
+          ids.descrição: "Código: A-08 - Objeto: Escada - Requisito: Parte de Andar."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSTAIR"
           req.parte.de: "IFCRELCONTAINEDINSPATIALSTRUCTURE"
@@ -7247,7 +7637,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_ESC_035"
           ids.nome: "Requisito de Escada"
-          req.instrução: "Em Fase: F0 - Código: A-08 - Objeto: Escada - Requisito: Parte de Andar."
+          fase: "F0"
+          req.instrução: "Código: A-08 - Objeto: Escada - Requisito: Parte de Andar."
           objeto: "Requisito de Escada"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -7256,9 +7647,10 @@ Ontologia:
         classe: BR.A.Escada
         Fatos:
           é.pertencente.a: "BR_Req_de_Escada"
+          é.fase: "BR_Fase2"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F2 - Código: A-08 - Objeto: Escada - Requisito: Parte de Andar."
+          ids.descrição: "Código: A-08 - Objeto: Escada - Requisito: Parte de Andar."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSTAIR"
           req.parte.de: "IFCRELCONTAINEDINSPATIALSTRUCTURE"
@@ -7268,7 +7660,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_ESC_036"
           ids.nome: "Requisito de Escada"
-          req.instrução: "Em Fase: F2 - Código: A-08 - Objeto: Escada - Requisito: Parte de Andar."
+          fase: "F2"
+          req.instrução: "Código: A-08 - Objeto: Escada - Requisito: Parte de Andar."
           objeto: "Requisito de Escada"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -7277,9 +7670,10 @@ Ontologia:
         classe: BR.A.Escada
         Fatos:
           é.pertencente.a: "BR_Req_de_Escada"
+          é.fase: "BR_Fase3"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F3 - Código: A-08 - Objeto: Escada - Requisito: Parte de Andar."
+          ids.descrição: "Código: A-08 - Objeto: Escada - Requisito: Parte de Andar."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSTAIR"
           req.parte.de: "IFCRELCONTAINEDINSPATIALSTRUCTURE"
@@ -7289,7 +7683,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_ESC_037"
           ids.nome: "Requisito de Escada"
-          req.instrução: "Em Fase: F3 - Código: A-08 - Objeto: Escada - Requisito: Parte de Andar."
+          fase: "F3"
+          req.instrução: "Código: A-08 - Objeto: Escada - Requisito: Parte de Andar."
           objeto: "Requisito de Escada"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -7298,9 +7693,10 @@ Ontologia:
         classe: BR.A.Escada
         Fatos:
           é.pertencente.a: "BR_Req_de_Escada"
+          é.fase: "BR_Fase4"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F4 - Código: A-08 - Objeto: Escada - Requisito: Parte de Andar."
+          ids.descrição: "Código: A-08 - Objeto: Escada - Requisito: Parte de Andar."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSTAIR"
           req.parte.de: "IFCRELCONTAINEDINSPATIALSTRUCTURE"
@@ -7310,7 +7706,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_ESC_038"
           ids.nome: "Requisito de Escada"
-          req.instrução: "Em Fase: F4 - Código: A-08 - Objeto: Escada - Requisito: Parte de Andar."
+          fase: "F4"
+          req.instrução: "Código: A-08 - Objeto: Escada - Requisito: Parte de Andar."
           objeto: "Requisito de Escada"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -7319,9 +7716,10 @@ Ontologia:
         classe: BR.A.Escada
         Fatos:
           é.pertencente.a: "BR_Req_de_Escada"
+          é.fase: "BR_Fase5"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F5 - Código: A-08 - Objeto: Escada - Requisito: Parte de Andar."
+          ids.descrição: "Código: A-08 - Objeto: Escada - Requisito: Parte de Andar."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSTAIR"
           req.parte.de: "IFCRELCONTAINEDINSPATIALSTRUCTURE"
@@ -7331,7 +7729,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_ESC_039"
           ids.nome: "Requisito de Escada"
-          req.instrução: "Em Fase: F5 - Código: A-08 - Objeto: Escada - Requisito: Parte de Andar."
+          fase: "F5"
+          req.instrução: "Código: A-08 - Objeto: Escada - Requisito: Parte de Andar."
           objeto: "Requisito de Escada"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -7340,9 +7739,10 @@ Ontologia:
         classe: BR.A.Escada
         Fatos:
           é.pertencente.a: "BR_Req_de_Escada"
+          é.fase: "BR_Fase6"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F6 - Código: A-08 - Objeto: Escada - Requisito: Parte de Andar."
+          ids.descrição: "Código: A-08 - Objeto: Escada - Requisito: Parte de Andar."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSTAIR"
           req.parte.de: "IFCRELCONTAINEDINSPATIALSTRUCTURE"
@@ -7352,7 +7752,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_ESC_040"
           ids.nome: "Requisito de Escada"
-          req.instrução: "Em Fase: F6 - Código: A-08 - Objeto: Escada - Requisito: Parte de Andar."
+          fase: "F6"
+          req.instrução: "Código: A-08 - Objeto: Escada - Requisito: Parte de Andar."
           objeto: "Requisito de Escada"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -7361,9 +7762,10 @@ Ontologia:
         classe: BR.A.Escada
         Fatos:
           é.pertencente.a: "BR_Req_de_Escada"
+          é.fase: "BR_Fase7"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F7 - Código: A-08 - Objeto: Escada - Requisito: Parte de Andar."
+          ids.descrição: "Código: A-08 - Objeto: Escada - Requisito: Parte de Andar."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSTAIR"
           req.parte.de: "IFCRELCONTAINEDINSPATIALSTRUCTURE"
@@ -7373,7 +7775,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_ESC_041"
           ids.nome: "Requisito de Escada"
-          req.instrução: "Em Fase: F7 - Código: A-08 - Objeto: Escada - Requisito: Parte de Andar."
+          fase: "F7"
+          req.instrução: "Código: A-08 - Objeto: Escada - Requisito: Parte de Andar."
           objeto: "Requisito de Escada"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -7382,9 +7785,10 @@ Ontologia:
         classe: BR.A.Escada
         Fatos:
           é.pertencente.a: "BR_Req_de_Escada"
+          é.fase: "BR_Fase0"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F0 - Código: A-08 - Objeto: Escada - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          ids.descrição: "Código: A-08 - Objeto: Escada - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSTAIR"
           ids.cardinalidade.min: "1"
@@ -7393,7 +7797,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_ESC_042"
           ids.nome: "Requisito de Escada"
-          req.instrução: "Em Fase: F0 - Código: A-08 - Objeto: Escada - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          fase: "F0"
+          req.instrução: "Código: A-08 - Objeto: Escada - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
           objeto: "Requisito de Escada"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -7402,9 +7807,10 @@ Ontologia:
         classe: BR.A.Escada
         Fatos:
           é.pertencente.a: "BR_Req_de_Escada"
+          é.fase: "BR_Fase2"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F2 - Código: A-08 - Objeto: Escada - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          ids.descrição: "Código: A-08 - Objeto: Escada - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSTAIR"
           ids.cardinalidade.min: "1"
@@ -7413,7 +7819,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_ESC_043"
           ids.nome: "Requisito de Escada"
-          req.instrução: "Em Fase: F2 - Código: A-08 - Objeto: Escada - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          fase: "F2"
+          req.instrução: "Código: A-08 - Objeto: Escada - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
           objeto: "Requisito de Escada"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -7422,9 +7829,10 @@ Ontologia:
         classe: BR.A.Escada
         Fatos:
           é.pertencente.a: "BR_Req_de_Escada"
+          é.fase: "BR_Fase3"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F3 - Código: A-08 - Objeto: Escada - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          ids.descrição: "Código: A-08 - Objeto: Escada - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSTAIR"
           ids.cardinalidade.min: "1"
@@ -7433,7 +7841,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_ESC_044"
           ids.nome: "Requisito de Escada"
-          req.instrução: "Em Fase: F3 - Código: A-08 - Objeto: Escada - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          fase: "F3"
+          req.instrução: "Código: A-08 - Objeto: Escada - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
           objeto: "Requisito de Escada"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -7442,9 +7851,10 @@ Ontologia:
         classe: BR.A.Escada
         Fatos:
           é.pertencente.a: "BR_Req_de_Escada"
+          é.fase: "BR_Fase4"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F4 - Código: A-08 - Objeto: Escada - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          ids.descrição: "Código: A-08 - Objeto: Escada - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSTAIR"
           ids.cardinalidade.min: "1"
@@ -7453,7 +7863,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_ESC_045"
           ids.nome: "Requisito de Escada"
-          req.instrução: "Em Fase: F4 - Código: A-08 - Objeto: Escada - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          fase: "F4"
+          req.instrução: "Código: A-08 - Objeto: Escada - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
           objeto: "Requisito de Escada"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -7462,9 +7873,10 @@ Ontologia:
         classe: BR.A.Escada
         Fatos:
           é.pertencente.a: "BR_Req_de_Escada"
+          é.fase: "BR_Fase5"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F5 - Código: A-08 - Objeto: Escada - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          ids.descrição: "Código: A-08 - Objeto: Escada - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSTAIR"
           ids.cardinalidade.min: "1"
@@ -7473,7 +7885,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_ESC_046"
           ids.nome: "Requisito de Escada"
-          req.instrução: "Em Fase: F5 - Código: A-08 - Objeto: Escada - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          fase: "F5"
+          req.instrução: "Código: A-08 - Objeto: Escada - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
           objeto: "Requisito de Escada"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -7482,9 +7895,10 @@ Ontologia:
         classe: BR.A.Escada
         Fatos:
           é.pertencente.a: "BR_Req_de_Escada"
+          é.fase: "BR_Fase6"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F6 - Código: A-08 - Objeto: Escada - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          ids.descrição: "Código: A-08 - Objeto: Escada - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSTAIR"
           ids.cardinalidade.min: "1"
@@ -7493,7 +7907,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_ESC_047"
           ids.nome: "Requisito de Escada"
-          req.instrução: "Em Fase: F6 - Código: A-08 - Objeto: Escada - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          fase: "F6"
+          req.instrução: "Código: A-08 - Objeto: Escada - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
           objeto: "Requisito de Escada"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -7502,9 +7917,10 @@ Ontologia:
         classe: BR.A.Escada
         Fatos:
           é.pertencente.a: "BR_Req_de_Escada"
+          é.fase: "BR_Fase7"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F7 - Código: A-08 - Objeto: Escada - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          ids.descrição: "Código: A-08 - Objeto: Escada - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSTAIR"
           ids.cardinalidade.min: "1"
@@ -7513,7 +7929,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_ESC_048"
           ids.nome: "Requisito de Escada"
-          req.instrução: "Em Fase: F7 - Código: A-08 - Objeto: Escada - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          fase: "F7"
+          req.instrução: "Código: A-08 - Objeto: Escada - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
           objeto: "Requisito de Escada"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -7522,9 +7939,10 @@ Ontologia:
         classe: BR.A.Escada
         Fatos:
           é.pertencente.a: "BR_Req_de_Escada"
+          é.fase: "BR_Fase3"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F3 - Código: A-08 - Objeto: Escada - Requisito: NumberOfRiser."
+          ids.descrição: "Código: A-08 - Objeto: Escada - Requisito: NumberOfRiser."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSTAIR"
           ids.cardinalidade.min: "1"
@@ -7532,7 +7950,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_ESC_049"
           ids.nome: "Requisito de Escada"
-          req.instrução: "Em Fase: F3 - Código: A-08 - Objeto: Escada - Requisito: NumberOfRiser."
+          fase: "F3"
+          req.instrução: "Código: A-08 - Objeto: Escada - Requisito: NumberOfRiser."
           req.pset: "Pset_StairCommon"
           req.propriedade.nome: "NumberOfRiser"
           req.propriedade.tipo: "IFCCOUNTMEASURE"
@@ -7545,9 +7964,10 @@ Ontologia:
         classe: BR.A.Escada
         Fatos:
           é.pertencente.a: "BR_Req_de_Escada"
+          é.fase: "BR_Fase3"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F3 - Código: A-08 - Objeto: Escada - Requisito: RiserHeight."
+          ids.descrição: "Código: A-08 - Objeto: Escada - Requisito: RiserHeight."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSTAIR"
           ids.cardinalidade.min: "1"
@@ -7555,7 +7975,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_ESC_050"
           ids.nome: "Requisito de Escada"
-          req.instrução: "Em Fase: F3 - Código: A-08 - Objeto: Escada - Requisito: RiserHeight."
+          fase: "F3"
+          req.instrução: "Código: A-08 - Objeto: Escada - Requisito: RiserHeight."
           req.pset: "Pset_StairCommon"
           req.propriedade.nome: "RiserHeight"
           req.propriedade.tipo: "IFCPOSITIVELENGTHMEASURE"
@@ -7568,9 +7989,10 @@ Ontologia:
         classe: BR.A.Escada
         Fatos:
           é.pertencente.a: "BR_Req_de_Escada"
+          é.fase: "BR_Fase3"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F3 - Código: A-08 - Objeto: Escada - Requisito: TreadLength."
+          ids.descrição: "Código: A-08 - Objeto: Escada - Requisito: TreadLength."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSTAIR"
           ids.cardinalidade.min: "1"
@@ -7578,7 +8000,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_ESC_051"
           ids.nome: "Requisito de Escada"
-          req.instrução: "Em Fase: F3 - Código: A-08 - Objeto: Escada - Requisito: TreadLength."
+          fase: "F3"
+          req.instrução: "Código: A-08 - Objeto: Escada - Requisito: TreadLength."
           req.pset: "TreadLength"
           objeto: "Requisito de Escada"
           gherkin.ação: "[ selecionar : ordenar ]"
@@ -7588,9 +8011,10 @@ Ontologia:
         classe: BR.A.Escada
         Fatos:
           é.pertencente.a: "BR_Req_de_Escada"
+          é.fase: "BR_Fase3"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F3 - Código: A-08 - Objeto: Escada - Requisito: FireExit."
+          ids.descrição: "Código: A-08 - Objeto: Escada - Requisito: FireExit."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSTAIR"
           ids.cardinalidade.min: "1"
@@ -7598,7 +8022,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_ESC_052"
           ids.nome: "Requisito de Escada"
-          req.instrução: "Em Fase: F3 - Código: A-08 - Objeto: Escada - Requisito: FireExit."
+          fase: "F3"
+          req.instrução: "Código: A-08 - Objeto: Escada - Requisito: FireExit."
           req.pset: "Pset_StairCommon"
           req.propriedade.nome: "FireExit"
           req.propriedade.tipo: "IFCBOOLEAN"
@@ -7611,9 +8036,10 @@ Ontologia:
         classe: BR.A.Escada
         Fatos:
           é.pertencente.a: "BR_Req_de_Escada"
+          é.fase: "BR_Fase3"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F3 - Código: A-08 - Objeto: Escada - Requisito: HandicapAccessible."
+          ids.descrição: "Código: A-08 - Objeto: Escada - Requisito: HandicapAccessible."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSTAIR"
           ids.cardinalidade.min: "1"
@@ -7621,7 +8047,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_ESC_053"
           ids.nome: "Requisito de Escada"
-          req.instrução: "Em Fase: F3 - Código: A-08 - Objeto: Escada - Requisito: HandicapAccessible."
+          fase: "F3"
+          req.instrução: "Código: A-08 - Objeto: Escada - Requisito: HandicapAccessible."
           req.pset: "Pset_StairCommon"
           req.propriedade.nome: "HandicapAccessible"
           req.propriedade.tipo: "IFCBOOLEAN"
@@ -7634,9 +8061,10 @@ Ontologia:
         classe: BR.A.Escada
         Fatos:
           é.pertencente.a: "BR_Req_de_Escada"
+          é.fase: "BR_Fase4"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F4 - Código: A-08 - Objeto: Escada - Requisito: NumberOfRiser."
+          ids.descrição: "Código: A-08 - Objeto: Escada - Requisito: NumberOfRiser."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSTAIR"
           ids.cardinalidade.min: "1"
@@ -7644,7 +8072,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_ESC_054"
           ids.nome: "Requisito de Escada"
-          req.instrução: "Em Fase: F4 - Código: A-08 - Objeto: Escada - Requisito: NumberOfRiser."
+          fase: "F4"
+          req.instrução: "Código: A-08 - Objeto: Escada - Requisito: NumberOfRiser."
           req.pset: "Pset_StairCommon"
           req.propriedade.nome: "NumberOfRiser"
           req.propriedade.tipo: "IFCCOUNTMEASURE"
@@ -7657,9 +8086,10 @@ Ontologia:
         classe: BR.A.Escada
         Fatos:
           é.pertencente.a: "BR_Req_de_Escada"
+          é.fase: "BR_Fase4"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F4 - Código: A-08 - Objeto: Escada - Requisito: RiserHeight."
+          ids.descrição: "Código: A-08 - Objeto: Escada - Requisito: RiserHeight."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSTAIR"
           ids.cardinalidade.min: "1"
@@ -7667,7 +8097,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_ESC_055"
           ids.nome: "Requisito de Escada"
-          req.instrução: "Em Fase: F4 - Código: A-08 - Objeto: Escada - Requisito: RiserHeight."
+          fase: "F4"
+          req.instrução: "Código: A-08 - Objeto: Escada - Requisito: RiserHeight."
           req.pset: "Pset_StairCommon"
           req.propriedade.nome: "RiserHeight"
           req.propriedade.tipo: "IFCPOSITIVELENGTHMEASURE"
@@ -7680,9 +8111,10 @@ Ontologia:
         classe: BR.A.Escada
         Fatos:
           é.pertencente.a: "BR_Req_de_Escada"
+          é.fase: "BR_Fase4"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F4 - Código: A-08 - Objeto: Escada - Requisito: TreadLength."
+          ids.descrição: "Código: A-08 - Objeto: Escada - Requisito: TreadLength."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSTAIR"
           ids.cardinalidade.min: "1"
@@ -7690,7 +8122,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_ESC_056"
           ids.nome: "Requisito de Escada"
-          req.instrução: "Em Fase: F4 - Código: A-08 - Objeto: Escada - Requisito: TreadLength."
+          fase: "F4"
+          req.instrução: "Código: A-08 - Objeto: Escada - Requisito: TreadLength."
           req.pset: "Pset_StairCommon"
           req.propriedade.nome: "TreadLength"
           req.propriedade.tipo: "IFCPOSITIVELENGTHMEASURE"
@@ -7703,9 +8136,10 @@ Ontologia:
         classe: BR.A.Escada
         Fatos:
           é.pertencente.a: "BR_Req_de_Escada"
+          é.fase: "BR_Fase4"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F4 - Código: A-08 - Objeto: Escada - Requisito: FireExit."
+          ids.descrição: "Código: A-08 - Objeto: Escada - Requisito: FireExit."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSTAIR"
           ids.cardinalidade.min: "1"
@@ -7713,7 +8147,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_ESC_057"
           ids.nome: "Requisito de Escada"
-          req.instrução: "Em Fase: F4 - Código: A-08 - Objeto: Escada - Requisito: FireExit."
+          fase: "F4"
+          req.instrução: "Código: A-08 - Objeto: Escada - Requisito: FireExit."
           req.pset: "Pset_StairCommon"
           req.propriedade.nome: "FireExit"
           req.propriedade.tipo: "IFCBOOLEAN"
@@ -7726,9 +8161,10 @@ Ontologia:
         classe: BR.A.Escada
         Fatos:
           é.pertencente.a: "BR_Req_de_Escada"
+          é.fase: "BR_Fase4"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F4 - Código: A-08 - Objeto: Escada - Requisito: HandicapAccessible."
+          ids.descrição: "Código: A-08 - Objeto: Escada - Requisito: HandicapAccessible."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSTAIR"
           ids.cardinalidade.min: "1"
@@ -7736,7 +8172,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_ESC_058"
           ids.nome: "Requisito de Escada"
-          req.instrução: "Em Fase: F4 - Código: A-08 - Objeto: Escada - Requisito: HandicapAccessible."
+          fase: "F4"
+          req.instrução: "Código: A-08 - Objeto: Escada - Requisito: HandicapAccessible."
           req.pset: "Pset_StairCommon"
           req.propriedade.nome: "HandicapAccessible"
           req.propriedade.tipo: "IFCBOOLEAN"
@@ -7749,9 +8186,10 @@ Ontologia:
         classe: BR.A.Escada
         Fatos:
           é.pertencente.a: "BR_Req_de_Escada"
+          é.fase: "BR_Fase5"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F5 - Código: A-08 - Objeto: Escada - Requisito: NumberOfRiser."
+          ids.descrição: "Código: A-08 - Objeto: Escada - Requisito: NumberOfRiser."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSTAIR"
           ids.cardinalidade.min: "1"
@@ -7759,7 +8197,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_ESC_059"
           ids.nome: "Requisito de Escada"
-          req.instrução: "Em Fase: F5 - Código: A-08 - Objeto: Escada - Requisito: NumberOfRiser."
+          fase: "F5"
+          req.instrução: "Código: A-08 - Objeto: Escada - Requisito: NumberOfRiser."
           req.pset: "Pset_StairCommon"
           req.propriedade.nome: "NumberOfRiser"
           req.propriedade.tipo: "IFCCOUNTMEASURE"
@@ -7772,9 +8211,10 @@ Ontologia:
         classe: BR.A.Escada
         Fatos:
           é.pertencente.a: "BR_Req_de_Escada"
+          é.fase: "BR_Fase5"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F5 - Código: A-08 - Objeto: Escada - Requisito: RiserHeight."
+          ids.descrição: "Código: A-08 - Objeto: Escada - Requisito: RiserHeight."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSTAIR"
           ids.cardinalidade.min: "1"
@@ -7782,7 +8222,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_ESC_060"
           ids.nome: "Requisito de Escada"
-          req.instrução: "Em Fase: F5 - Código: A-08 - Objeto: Escada - Requisito: RiserHeight."
+          fase: "F5"
+          req.instrução: "Código: A-08 - Objeto: Escada - Requisito: RiserHeight."
           req.pset: "Pset_StairCommon"
           req.propriedade.nome: "RiserHeight"
           req.propriedade.tipo: "IFCPOSITIVELENGTHMEASURE"
@@ -7795,9 +8236,10 @@ Ontologia:
         classe: BR.A.Escada
         Fatos:
           é.pertencente.a: "BR_Req_de_Escada"
+          é.fase: "BR_Fase5"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F5 - Código: A-08 - Objeto: Escada - Requisito: TreadLength."
+          ids.descrição: "Código: A-08 - Objeto: Escada - Requisito: TreadLength."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSTAIR"
           ids.cardinalidade.min: "1"
@@ -7805,7 +8247,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_ESC_061"
           ids.nome: "Requisito de Escada"
-          req.instrução: "Em Fase: F5 - Código: A-08 - Objeto: Escada - Requisito: TreadLength."
+          fase: "F5"
+          req.instrução: "Código: A-08 - Objeto: Escada - Requisito: TreadLength."
           req.pset: "Pset_StairCommon"
           req.propriedade.nome: "TreadLength"
           req.propriedade.tipo: "IFCPOSITIVELENGTHMEASURE"
@@ -7818,9 +8261,10 @@ Ontologia:
         classe: BR.A.Escada
         Fatos:
           é.pertencente.a: "BR_Req_de_Escada"
+          é.fase: "BR_Fase5"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F5 - Código: A-08 - Objeto: Escada - Requisito: FireExit."
+          ids.descrição: "Código: A-08 - Objeto: Escada - Requisito: FireExit."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSTAIR"
           ids.cardinalidade.min: "1"
@@ -7828,7 +8272,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_ESC_062"
           ids.nome: "Requisito de Escada"
-          req.instrução: "Em Fase: F5 - Código: A-08 - Objeto: Escada - Requisito: FireExit."
+          fase: "F5"
+          req.instrução: "Código: A-08 - Objeto: Escada - Requisito: FireExit."
           req.pset: "Pset_StairCommon"
           req.propriedade.nome: "FireExit"
           req.propriedade.tipo: "IFCBOOLEAN"
@@ -7841,9 +8286,10 @@ Ontologia:
         classe: BR.A.Escada
         Fatos:
           é.pertencente.a: "BR_Req_de_Escada"
+          é.fase: "BR_Fase5"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F5 - Código: A-08 - Objeto: Escada - Requisito: HandicapAccessible."
+          ids.descrição: "Código: A-08 - Objeto: Escada - Requisito: HandicapAccessible."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSTAIR"
           ids.cardinalidade.min: "1"
@@ -7851,7 +8297,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_ESC_063"
           ids.nome: "Requisito de Escada"
-          req.instrução: "Em Fase: F5 - Código: A-08 - Objeto: Escada - Requisito: HandicapAccessible."
+          fase: "F5"
+          req.instrução: "Código: A-08 - Objeto: Escada - Requisito: HandicapAccessible."
           req.pset: "Pset_StairCommon"
           req.propriedade.nome: "HandicapAccessible"
           req.propriedade.tipo: "IFCBOOLEAN"
@@ -7864,9 +8311,10 @@ Ontologia:
         classe: BR.A.Escada
         Fatos:
           é.pertencente.a: "BR_Req_de_Escada"
+          é.fase: "BR_Fase6"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F6 - Código: A-08 - Objeto: Escada - Requisito: NumberOfRiser."
+          ids.descrição: "Código: A-08 - Objeto: Escada - Requisito: NumberOfRiser."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSTAIR"
           ids.cardinalidade.min: "1"
@@ -7874,7 +8322,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_ESC_064"
           ids.nome: "Requisito de Escada"
-          req.instrução: "Em Fase: F6 - Código: A-08 - Objeto: Escada - Requisito: NumberOfRiser."
+          fase: "F6"
+          req.instrução: "Código: A-08 - Objeto: Escada - Requisito: NumberOfRiser."
           req.pset: "Pset_StairCommon"
           req.propriedade.nome: "NumberOfRiser"
           req.propriedade.tipo: "IFCCOUNTMEASURE"
@@ -7887,9 +8336,10 @@ Ontologia:
         classe: BR.A.Escada
         Fatos:
           é.pertencente.a: "BR_Req_de_Escada"
+          é.fase: "BR_Fase6"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F6 - Código: A-08 - Objeto: Escada - Requisito: RiserHeight."
+          ids.descrição: "Código: A-08 - Objeto: Escada - Requisito: RiserHeight."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSTAIR"
           ids.cardinalidade.min: "1"
@@ -7897,7 +8347,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_ESC_065"
           ids.nome: "Requisito de Escada"
-          req.instrução: "Em Fase: F6 - Código: A-08 - Objeto: Escada - Requisito: RiserHeight."
+          fase: "F6"
+          req.instrução: "Código: A-08 - Objeto: Escada - Requisito: RiserHeight."
           req.pset: "Pset_StairCommon"
           req.propriedade.nome: "RiserHeight"
           req.propriedade.tipo: "IFCPOSITIVELENGTHMEASURE"
@@ -7910,9 +8361,10 @@ Ontologia:
         classe: BR.A.Escada
         Fatos:
           é.pertencente.a: "BR_Req_de_Escada"
+          é.fase: "BR_Fase6"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F6 - Código: A-08 - Objeto: Escada - Requisito: TreadLength."
+          ids.descrição: "Código: A-08 - Objeto: Escada - Requisito: TreadLength."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSTAIR"
           ids.cardinalidade.min: "1"
@@ -7920,7 +8372,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_ESC_066"
           ids.nome: "Requisito de Escada"
-          req.instrução: "Em Fase: F6 - Código: A-08 - Objeto: Escada - Requisito: TreadLength."
+          fase: "F6"
+          req.instrução: "Código: A-08 - Objeto: Escada - Requisito: TreadLength."
           req.pset: "Pset_StairCommon"
           req.propriedade.nome: "TreadLength"
           req.propriedade.tipo: "IFCPOSITIVELENGTHMEASURE"
@@ -7933,9 +8386,10 @@ Ontologia:
         classe: BR.A.Escada
         Fatos:
           é.pertencente.a: "BR_Req_de_Escada"
+          é.fase: "BR_Fase6"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F6 - Código: A-08 - Objeto: Escada - Requisito: FireExit."
+          ids.descrição: "Código: A-08 - Objeto: Escada - Requisito: FireExit."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSTAIR"
           ids.cardinalidade.min: "1"
@@ -7943,7 +8397,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_ESC_067"
           ids.nome: "Requisito de Escada"
-          req.instrução: "Em Fase: F6 - Código: A-08 - Objeto: Escada - Requisito: FireExit."
+          fase: "F6"
+          req.instrução: "Código: A-08 - Objeto: Escada - Requisito: FireExit."
           req.pset: "Pset_StairCommon"
           req.propriedade.nome: "FireExit"
           req.propriedade.tipo: "IFCBOOLEAN"
@@ -7956,9 +8411,10 @@ Ontologia:
         classe: BR.A.Escada
         Fatos:
           é.pertencente.a: "BR_Req_de_Escada"
+          é.fase: "BR_Fase6"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F6 - Código: A-08 - Objeto: Escada - Requisito: HandicapAccessible."
+          ids.descrição: "Código: A-08 - Objeto: Escada - Requisito: HandicapAccessible."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSTAIR"
           ids.cardinalidade.min: "1"
@@ -7966,7 +8422,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_ESC_068"
           ids.nome: "Requisito de Escada"
-          req.instrução: "Em Fase: F6 - Código: A-08 - Objeto: Escada - Requisito: HandicapAccessible."
+          fase: "F6"
+          req.instrução: "Código: A-08 - Objeto: Escada - Requisito: HandicapAccessible."
           req.pset: "Pset_StairCommon"
           req.propriedade.nome: "HandicapAccessible"
           req.propriedade.tipo: "IFCBOOLEAN"
@@ -7995,9 +8452,10 @@ Ontologia:
         classe: BR.A.Forro
         Fatos:
           é.pertencente.a: "BR_Req_de_Forro"
+          é.fase: "BR_Fase3"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F3 - Código: A-05 - Objeto: Forro IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
+          ids.descrição: "Código: A-05 - Objeto: Forro IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCCOVERING"
           ids.entidade.tipo: "[ CEILING ]"
@@ -8006,7 +8464,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_FOR_001"
           ids.nome: "Requisito de Forro"
-          req.instrução: "Em Fase: F3 - Código: A-05 - Objeto: Forro IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
+          fase: "F3"
+          req.instrução: "Código: A-05 - Objeto: Forro IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
           req.pset: "CPset_ArquiteturaCustomizados"
           req.propriedade.nome: "CodigoEAP"
           req.propriedade.tipo: "IFCLABEL"
@@ -8019,9 +8478,10 @@ Ontologia:
         classe: BR.A.Forro
         Fatos:
           é.pertencente.a: "BR_Req_de_Forro"
+          é.fase: "BR_Fase4"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F4 - Código: A-05 - Objeto: Forro IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
+          ids.descrição: "Código: A-05 - Objeto: Forro IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCCOVERING"
           ids.entidade.tipo: "[ CEILING ]"
@@ -8030,7 +8490,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_FOR_002"
           ids.nome: "Requisito de Forro"
-          req.instrução: "Em Fase: F4 - Código: A-05 - Objeto: Forro IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
+          fase: "F4"
+          req.instrução: "Código: A-05 - Objeto: Forro IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
           req.pset: "CPset_ArquiteturaCustomizados"
           req.propriedade.nome: "CodigoEAP"
           req.propriedade.tipo: "IFCLABEL"
@@ -8043,9 +8504,10 @@ Ontologia:
         classe: BR.A.Forro
         Fatos:
           é.pertencente.a: "BR_Req_de_Forro"
+          é.fase: "BR_Fase5"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F5 - Código: A-05 - Objeto: Forro IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
+          ids.descrição: "Código: A-05 - Objeto: Forro IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCCOVERING"
           ids.entidade.tipo: "[ CEILING ]"
@@ -8054,7 +8516,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_FOR_003"
           ids.nome: "Requisito de Forro"
-          req.instrução: "Em Fase: F5 - Código: A-05 - Objeto: Forro IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
+          fase: "F5"
+          req.instrução: "Código: A-05 - Objeto: Forro IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
           req.pset: "CPset_ArquiteturaCustomizados"
           req.propriedade.nome: "CodigoEAP"
           req.propriedade.tipo: "IFCLABEL"
@@ -8067,9 +8530,10 @@ Ontologia:
         classe: BR.A.Forro
         Fatos:
           é.pertencente.a: "BR_Req_de_Forro"
+          é.fase: "BR_Fase5"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F5 - Código: A-05 - Objeto: Forro IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
+          ids.descrição: "Código: A-05 - Objeto: Forro IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCCOVERING"
           ids.entidade.tipo: "[ CEILING ]"
@@ -8078,7 +8542,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_FOR_004"
           ids.nome: "Requisito de Forro"
-          req.instrução: "Em Fase: F5 - Código: A-05 - Objeto: Forro IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
+          fase: "F5"
+          req.instrução: "Código: A-05 - Objeto: Forro IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
           req.pset: "CPset_ArquiteturaCustomizados"
           req.propriedade.nome: "StatusExecucao"
           req.propriedade.tipo: "IFCLABEL"
@@ -8091,9 +8556,10 @@ Ontologia:
         classe: BR.A.Forro
         Fatos:
           é.pertencente.a: "BR_Req_de_Forro"
+          é.fase: "BR_Fase5"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F5 - Código: A-05 - Objeto: Forro IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
+          ids.descrição: "Código: A-05 - Objeto: Forro IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCCOVERING"
           ids.entidade.tipo: "[ CEILING ]"
@@ -8102,7 +8568,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_FOR_005"
           ids.nome: "Requisito de Forro"
-          req.instrução: "Em Fase: F5 - Código: A-05 - Objeto: Forro IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
+          fase: "F5"
+          req.instrução: "Código: A-05 - Objeto: Forro IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
           req.pset: "CPset_ArquiteturaCustomizados"
           req.propriedade.nome: "DataConclusao"
           req.propriedade.tipo: "IFCLABEL"
@@ -8115,9 +8582,10 @@ Ontologia:
         classe: BR.A.Forro
         Fatos:
           é.pertencente.a: "BR_Req_de_Forro"
+          é.fase: "BR_Fase6"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F6 - Código: A-05 - Objeto: Forro IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
+          ids.descrição: "Código: A-05 - Objeto: Forro IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCCOVERING"
           ids.entidade.tipo: "[ CEILING ]"
@@ -8126,7 +8594,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_FOR_006"
           ids.nome: "Requisito de Forro"
-          req.instrução: "Em Fase: F6 - Código: A-05 - Objeto: Forro IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
+          fase: "F6"
+          req.instrução: "Código: A-05 - Objeto: Forro IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
           req.pset: "CPset_ArquiteturaCustomizados"
           req.propriedade.nome: "CodigoEAP"
           req.propriedade.tipo: "IFCLABEL"
@@ -8139,9 +8608,10 @@ Ontologia:
         classe: BR.A.Forro
         Fatos:
           é.pertencente.a: "BR_Req_de_Forro"
+          é.fase: "BR_Fase6"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F6 - Código: A-05 - Objeto: Forro IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
+          ids.descrição: "Código: A-05 - Objeto: Forro IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCCOVERING"
           ids.entidade.tipo: "[ CEILING ]"
@@ -8150,7 +8620,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_FOR_007"
           ids.nome: "Requisito de Forro"
-          req.instrução: "Em Fase: F6 - Código: A-05 - Objeto: Forro IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
+          fase: "F6"
+          req.instrução: "Código: A-05 - Objeto: Forro IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
           req.pset: "CPset_ArquiteturaCustomizados"
           req.propriedade.nome: "StatusExecucao"
           req.propriedade.tipo: "IFCLABEL"
@@ -8163,9 +8634,10 @@ Ontologia:
         classe: BR.A.Forro
         Fatos:
           é.pertencente.a: "BR_Req_de_Forro"
+          é.fase: "BR_Fase6"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F6 - Código: A-05 - Objeto: Forro IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
+          ids.descrição: "Código: A-05 - Objeto: Forro IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCCOVERING"
           ids.entidade.tipo: "[ CEILING ]"
@@ -8174,7 +8646,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_FOR_008"
           ids.nome: "Requisito de Forro"
-          req.instrução: "Em Fase: F6 - Código: A-05 - Objeto: Forro IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
+          fase: "F6"
+          req.instrução: "Código: A-05 - Objeto: Forro IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
           req.pset: "CPset_ArquiteturaCustomizados"
           req.propriedade.nome: "DataConclusao"
           req.propriedade.tipo: "IFCLABEL"
@@ -8187,9 +8660,10 @@ Ontologia:
         classe: BR.A.Forro
         Fatos:
           é.pertencente.a: "BR_Req_de_Forro"
+          é.fase: "BR_Fase0"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F0 - Código: A-05 - Objeto: Forro Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          ids.descrição: "Código: A-05 - Objeto: Forro Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCCOVERING"
           ids.entidade.tipo: "[ CEILING ]"
@@ -8199,7 +8673,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_FOR_009"
           ids.nome: "Requisito de Forro"
-          req.instrução: "Em Fase: F0 - Código: A-05 - Objeto: Forro Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          fase: "F0"
+          req.instrução: "Código: A-05 - Objeto: Forro Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
           objeto: "Requisito de Forro"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -8208,9 +8683,10 @@ Ontologia:
         classe: BR.A.Forro
         Fatos:
           é.pertencente.a: "BR_Req_de_Forro"
+          é.fase: "BR_Fase0"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F0 - Código: A-05 - Objeto: Forro - Requisito: Atributo exigido."
+          ids.descrição: "Código: A-05 - Objeto: Forro - Requisito: Atributo exigido."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCCOVERING"
           ids.entidade.tipo: "[ CEILING ]"
@@ -8221,7 +8697,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_FOR_010"
           ids.nome: "Requisito de Forro"
-          req.instrução: "Em Fase: F0 - Código: A-05 - Objeto: Forro - Requisito: Atributo exigido."
+          fase: "F0"
+          req.instrução: "Código: A-05 - Objeto: Forro - Requisito: Atributo exigido."
           objeto: "Requisito de Forro"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -8230,9 +8707,10 @@ Ontologia:
         classe: BR.A.Forro
         Fatos:
           é.pertencente.a: "BR_Req_de_Forro"
+          é.fase: "BR_Fase0"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F0 - Código: A-05 - Objeto: Forro - Requisito: Atributo exigido."
+          ids.descrição: "Código: A-05 - Objeto: Forro - Requisito: Atributo exigido."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCCOVERING"
           ids.entidade.tipo: "[ CEILING ]"
@@ -8243,7 +8721,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_FOR_011"
           ids.nome: "Requisito de Forro"
-          req.instrução: "Em Fase: F0 - Código: A-05 - Objeto: Forro - Requisito: Atributo exigido."
+          fase: "F0"
+          req.instrução: "Código: A-05 - Objeto: Forro - Requisito: Atributo exigido."
           objeto: "Requisito de Forro"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -8252,9 +8731,10 @@ Ontologia:
         classe: BR.A.Forro
         Fatos:
           é.pertencente.a: "BR_Req_de_Forro"
+          é.fase: "BR_Fase2"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F2 - Código: A-05 - Objeto: Forro Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          ids.descrição: "Código: A-05 - Objeto: Forro Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCCOVERING"
           ids.entidade.tipo: "[ CEILING ]"
@@ -8264,7 +8744,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_FOR_012"
           ids.nome: "Requisito de Forro"
-          req.instrução: "Em Fase: F2 - Código: A-05 - Objeto: Forro Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          fase: "F2"
+          req.instrução: "Código: A-05 - Objeto: Forro Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
           objeto: "Requisito de Forro"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -8273,9 +8754,10 @@ Ontologia:
         classe: BR.A.Forro
         Fatos:
           é.pertencente.a: "BR_Req_de_Forro"
+          é.fase: "BR_Fase2"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F2 - Código: A-05 - Objeto: Forro - Requisito: Atributo exigido."
+          ids.descrição: "Código: A-05 - Objeto: Forro - Requisito: Atributo exigido."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCCOVERING"
           ids.entidade.tipo: "[ CEILING ]"
@@ -8286,7 +8768,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_FOR_013"
           ids.nome: "Requisito de Forro"
-          req.instrução: "Em Fase: F2 - Código: A-05 - Objeto: Forro - Requisito: Atributo exigido."
+          fase: "F2"
+          req.instrução: "Código: A-05 - Objeto: Forro - Requisito: Atributo exigido."
           objeto: "Requisito de Forro"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -8295,9 +8778,10 @@ Ontologia:
         classe: BR.A.Forro
         Fatos:
           é.pertencente.a: "BR_Req_de_Forro"
+          é.fase: "BR_Fase3"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F3 - Código: A-05 - Objeto: Forro Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          ids.descrição: "Código: A-05 - Objeto: Forro Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCCOVERING"
           ids.entidade.tipo: "[ CEILING ]"
@@ -8307,7 +8791,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_FOR_014"
           ids.nome: "Requisito de Forro"
-          req.instrução: "Em Fase: F3 - Código: A-05 - Objeto: Forro Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          fase: "F3"
+          req.instrução: "Código: A-05 - Objeto: Forro Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
           objeto: "Requisito de Forro"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -8316,9 +8801,10 @@ Ontologia:
         classe: BR.A.Forro
         Fatos:
           é.pertencente.a: "BR_Req_de_Forro"
+          é.fase: "BR_Fase3"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F3 - Código: A-05 - Objeto: Forro - Requisito: Atributo exigido."
+          ids.descrição: "Código: A-05 - Objeto: Forro - Requisito: Atributo exigido."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCCOVERING"
           ids.entidade.tipo: "[ CEILING ]"
@@ -8329,7 +8815,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_FOR_015"
           ids.nome: "Requisito de Forro"
-          req.instrução: "Em Fase: F3 - Código: A-05 - Objeto: Forro - Requisito: Atributo exigido."
+          fase: "F3"
+          req.instrução: "Código: A-05 - Objeto: Forro - Requisito: Atributo exigido."
           objeto: "Requisito de Forro"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -8338,9 +8825,10 @@ Ontologia:
         classe: BR.A.Forro
         Fatos:
           é.pertencente.a: "BR_Req_de_Forro"
+          é.fase: "BR_Fase3"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F3 - Código: A-05 - Objeto: Forro - Requisito: Atributo exigido."
+          ids.descrição: "Código: A-05 - Objeto: Forro - Requisito: Atributo exigido."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCCOVERING"
           ids.entidade.tipo: "[ CEILING ]"
@@ -8351,7 +8839,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_FOR_016"
           ids.nome: "Requisito de Forro"
-          req.instrução: "Em Fase: F3 - Código: A-05 - Objeto: Forro - Requisito: Atributo exigido."
+          fase: "F3"
+          req.instrução: "Código: A-05 - Objeto: Forro - Requisito: Atributo exigido."
           objeto: "Requisito de Forro"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -8360,9 +8849,10 @@ Ontologia:
         classe: BR.A.Forro
         Fatos:
           é.pertencente.a: "BR_Req_de_Forro"
+          é.fase: "BR_Fase4"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F4 - Código: A-05 - Objeto: Forro Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          ids.descrição: "Código: A-05 - Objeto: Forro Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCCOVERING"
           ids.entidade.tipo: "[ CEILING ]"
@@ -8372,7 +8862,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_FOR_017"
           ids.nome: "Requisito de Forro"
-          req.instrução: "Em Fase: F4 - Código: A-05 - Objeto: Forro Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          fase: "F4"
+          req.instrução: "Código: A-05 - Objeto: Forro Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
           objeto: "Requisito de Forro"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -8381,9 +8872,10 @@ Ontologia:
         classe: BR.A.Forro
         Fatos:
           é.pertencente.a: "BR_Req_de_Forro"
+          é.fase: "BR_Fase4"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F4 - Código: A-05 - Objeto: Forro - Requisito: Atributo exigido."
+          ids.descrição: "Código: A-05 - Objeto: Forro - Requisito: Atributo exigido."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCCOVERING"
           ids.entidade.tipo: "[ CEILING ]"
@@ -8394,7 +8886,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_FOR_018"
           ids.nome: "Requisito de Forro"
-          req.instrução: "Em Fase: F4 - Código: A-05 - Objeto: Forro - Requisito: Atributo exigido."
+          fase: "F4"
+          req.instrução: "Código: A-05 - Objeto: Forro - Requisito: Atributo exigido."
           objeto: "Requisito de Forro"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -8403,9 +8896,10 @@ Ontologia:
         classe: BR.A.Forro
         Fatos:
           é.pertencente.a: "BR_Req_de_Forro"
+          é.fase: "BR_Fase4"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F4 - Código: A-05 - Objeto: Forro - Requisito: Atributo exigido."
+          ids.descrição: "Código: A-05 - Objeto: Forro - Requisito: Atributo exigido."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCCOVERING"
           ids.entidade.tipo: "[ CEILING ]"
@@ -8416,7 +8910,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_FOR_019"
           ids.nome: "Requisito de Forro"
-          req.instrução: "Em Fase: F4 - Código: A-05 - Objeto: Forro - Requisito: Atributo exigido."
+          fase: "F4"
+          req.instrução: "Código: A-05 - Objeto: Forro - Requisito: Atributo exigido."
           objeto: "Requisito de Forro"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -8425,9 +8920,10 @@ Ontologia:
         classe: BR.A.Forro
         Fatos:
           é.pertencente.a: "BR_Req_de_Forro"
+          é.fase: "BR_Fase5"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F5 - Código: A-05 - Objeto: Forro Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          ids.descrição: "Código: A-05 - Objeto: Forro Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCCOVERING"
           ids.entidade.tipo: "[ CEILING ]"
@@ -8437,7 +8933,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_FOR_020"
           ids.nome: "Requisito de Forro"
-          req.instrução: "Em Fase: F5 - Código: A-05 - Objeto: Forro Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          fase: "F5"
+          req.instrução: "Código: A-05 - Objeto: Forro Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
           objeto: "Requisito de Forro"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -8446,9 +8943,10 @@ Ontologia:
         classe: BR.A.Forro
         Fatos:
           é.pertencente.a: "BR_Req_de_Forro"
+          é.fase: "BR_Fase5"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F5 - Código: A-05 - Objeto: Forro - Requisito: Atributo exigido."
+          ids.descrição: "Código: A-05 - Objeto: Forro - Requisito: Atributo exigido."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCCOVERING"
           ids.entidade.tipo: "[ CEILING ]"
@@ -8459,7 +8957,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_FOR_021"
           ids.nome: "Requisito de Forro"
-          req.instrução: "Em Fase: F5 - Código: A-05 - Objeto: Forro - Requisito: Atributo exigido."
+          fase: "F5"
+          req.instrução: "Código: A-05 - Objeto: Forro - Requisito: Atributo exigido."
           objeto: "Requisito de Forro"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -8468,9 +8967,10 @@ Ontologia:
         classe: BR.A.Forro
         Fatos:
           é.pertencente.a: "BR_Req_de_Forro"
+          é.fase: "BR_Fase5"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F5 - Código: A-05 - Objeto: Forro - Requisito: Atributo exigido."
+          ids.descrição: "Código: A-05 - Objeto: Forro - Requisito: Atributo exigido."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCCOVERING"
           ids.entidade.tipo: "[ CEILING ]"
@@ -8481,7 +8981,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_FOR_022"
           ids.nome: "Requisito de Forro"
-          req.instrução: "Em Fase: F5 - Código: A-05 - Objeto: Forro - Requisito: Atributo exigido."
+          fase: "F5"
+          req.instrução: "Código: A-05 - Objeto: Forro - Requisito: Atributo exigido."
           objeto: "Requisito de Forro"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -8490,9 +8991,10 @@ Ontologia:
         classe: BR.A.Forro
         Fatos:
           é.pertencente.a: "BR_Req_de_Forro"
+          é.fase: "BR_Fase6"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F6 - Código: A-05 - Objeto: Forro Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          ids.descrição: "Código: A-05 - Objeto: Forro Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCCOVERING"
           ids.entidade.tipo: "[ CEILING ]"
@@ -8502,7 +9004,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_FOR_023"
           ids.nome: "Requisito de Forro"
-          req.instrução: "Em Fase: F6 - Código: A-05 - Objeto: Forro Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          fase: "F6"
+          req.instrução: "Código: A-05 - Objeto: Forro Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
           objeto: "Requisito de Forro"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -8511,9 +9014,10 @@ Ontologia:
         classe: BR.A.Forro
         Fatos:
           é.pertencente.a: "BR_Req_de_Forro"
+          é.fase: "BR_Fase6"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F6 - Código: A-05 - Objeto: Forro - Requisito: Atributo exigido."
+          ids.descrição: "Código: A-05 - Objeto: Forro - Requisito: Atributo exigido."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCCOVERING"
           ids.entidade.tipo: "[ CEILING ]"
@@ -8524,7 +9028,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_FOR_024"
           ids.nome: "Requisito de Forro"
-          req.instrução: "Em Fase: F6 - Código: A-05 - Objeto: Forro - Requisito: Atributo exigido."
+          fase: "F6"
+          req.instrução: "Código: A-05 - Objeto: Forro - Requisito: Atributo exigido."
           objeto: "Requisito de Forro"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -8533,9 +9038,10 @@ Ontologia:
         classe: BR.A.Forro
         Fatos:
           é.pertencente.a: "BR_Req_de_Forro"
+          é.fase: "BR_Fase6"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F6 - Código: A-05 - Objeto: Forro - Requisito: Atributo exigido."
+          ids.descrição: "Código: A-05 - Objeto: Forro - Requisito: Atributo exigido."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCCOVERING"
           ids.entidade.tipo: "[ CEILING ]"
@@ -8546,7 +9052,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_FOR_025"
           ids.nome: "Requisito de Forro"
-          req.instrução: "Em Fase: F6 - Código: A-05 - Objeto: Forro - Requisito: Atributo exigido."
+          fase: "F6"
+          req.instrução: "Código: A-05 - Objeto: Forro - Requisito: Atributo exigido."
           objeto: "Requisito de Forro"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -8555,9 +9062,10 @@ Ontologia:
         classe: BR.A.Forro
         Fatos:
           é.pertencente.a: "BR_Req_de_Forro"
+          é.fase: "BR_Fase7"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F7 - Código: A-05 - Objeto: Forro Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          ids.descrição: "Código: A-05 - Objeto: Forro Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCCOVERING"
           ids.entidade.tipo: "[ CEILING ]"
@@ -8567,7 +9075,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_FOR_026"
           ids.nome: "Requisito de Forro"
-          req.instrução: "Em Fase: F7 - Código: A-05 - Objeto: Forro Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          fase: "F7"
+          req.instrução: "Código: A-05 - Objeto: Forro Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
           objeto: "Requisito de Forro"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -8576,9 +9085,10 @@ Ontologia:
         classe: BR.A.Forro
         Fatos:
           é.pertencente.a: "BR_Req_de_Forro"
+          é.fase: "BR_Fase7"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F7 - Código: A-05 - Objeto: Forro - Requisito: Atributo exigido."
+          ids.descrição: "Código: A-05 - Objeto: Forro - Requisito: Atributo exigido."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCCOVERING"
           ids.entidade.tipo: "[ CEILING ]"
@@ -8589,7 +9099,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_FOR_027"
           ids.nome: "Requisito de Forro"
-          req.instrução: "Em Fase: F7 - Código: A-05 - Objeto: Forro - Requisito: Atributo exigido."
+          fase: "F7"
+          req.instrução: "Código: A-05 - Objeto: Forro - Requisito: Atributo exigido."
           objeto: "Requisito de Forro"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -8598,9 +9109,10 @@ Ontologia:
         classe: BR.A.Forro
         Fatos:
           é.pertencente.a: "BR_Req_de_Forro"
+          é.fase: "BR_Fase7"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F7 - Código: A-05 - Objeto: Forro - Requisito: Atributo exigido."
+          ids.descrição: "Código: A-05 - Objeto: Forro - Requisito: Atributo exigido."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCCOVERING"
           ids.entidade.tipo: "[ CEILING ]"
@@ -8611,7 +9123,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_FOR_028"
           ids.nome: "Requisito de Forro"
-          req.instrução: "Em Fase: F7 - Código: A-05 - Objeto: Forro - Requisito: Atributo exigido."
+          fase: "F7"
+          req.instrução: "Código: A-05 - Objeto: Forro - Requisito: Atributo exigido."
           objeto: "Requisito de Forro"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -8620,9 +9133,10 @@ Ontologia:
         classe: BR.A.Forro
         Fatos:
           é.pertencente.a: "BR_Req_de_Forro"
+          é.fase: "BR_Fase0"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F0 - Código: A-05 - Objeto: Forro - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          ids.descrição: "Código: A-05 - Objeto: Forro - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCCOVERING"
           ids.entidade.tipo: "[ CEILING ]"
@@ -8633,7 +9147,8 @@ Ontologia:
           req.classificação.código: "Regex"
           ids.id: "BIM_BR - Req_FOR_029"
           ids.nome: "Requisito de Forro"
-          req.instrução: "Em Fase: F0 - Código: A-05 - Objeto: Forro - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          fase: "F0"
+          req.instrução: "Código: A-05 - Objeto: Forro - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
           objeto: "Requisito de Forro"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -8642,9 +9157,10 @@ Ontologia:
         classe: BR.A.Forro
         Fatos:
           é.pertencente.a: "BR_Req_de_Forro"
+          é.fase: "BR_Fase3"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F3 - Código: A-05 - Objeto: Forro - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          ids.descrição: "Código: A-05 - Objeto: Forro - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCCOVERING"
           ids.entidade.tipo: "[ CEILING ]"
@@ -8655,7 +9171,8 @@ Ontologia:
           req.classificação.código: "Regex"
           ids.id: "BIM_BR - Req_FOR_030"
           ids.nome: "Requisito de Forro"
-          req.instrução: "Em Fase: F3 - Código: A-05 - Objeto: Forro - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          fase: "F3"
+          req.instrução: "Código: A-05 - Objeto: Forro - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
           objeto: "Requisito de Forro"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -8664,9 +9181,10 @@ Ontologia:
         classe: BR.A.Forro
         Fatos:
           é.pertencente.a: "BR_Req_de_Forro"
+          é.fase: "BR_Fase4"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F4 - Código: A-05 - Objeto: Forro - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          ids.descrição: "Código: A-05 - Objeto: Forro - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCCOVERING"
           ids.entidade.tipo: "[ CEILING ]"
@@ -8677,7 +9195,8 @@ Ontologia:
           req.classificação.código: "Regex"
           ids.id: "BIM_BR - Req_FOR_031"
           ids.nome: "Requisito de Forro"
-          req.instrução: "Em Fase: F4 - Código: A-05 - Objeto: Forro - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          fase: "F4"
+          req.instrução: "Código: A-05 - Objeto: Forro - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
           objeto: "Requisito de Forro"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -8686,9 +9205,10 @@ Ontologia:
         classe: BR.A.Forro
         Fatos:
           é.pertencente.a: "BR_Req_de_Forro"
+          é.fase: "BR_Fase5"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F5 - Código: A-05 - Objeto: Forro - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          ids.descrição: "Código: A-05 - Objeto: Forro - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCCOVERING"
           ids.entidade.tipo: "[ CEILING ]"
@@ -8699,7 +9219,8 @@ Ontologia:
           req.classificação.código: "Regex"
           ids.id: "BIM_BR - Req_FOR_032"
           ids.nome: "Requisito de Forro"
-          req.instrução: "Em Fase: F5 - Código: A-05 - Objeto: Forro - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          fase: "F5"
+          req.instrução: "Código: A-05 - Objeto: Forro - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
           objeto: "Requisito de Forro"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -8708,9 +9229,10 @@ Ontologia:
         classe: BR.A.Forro
         Fatos:
           é.pertencente.a: "BR_Req_de_Forro"
+          é.fase: "BR_Fase6"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F6 - Código: A-05 - Objeto: Forro - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          ids.descrição: "Código: A-05 - Objeto: Forro - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCCOVERING"
           ids.entidade.tipo: "[ CEILING ]"
@@ -8721,7 +9243,8 @@ Ontologia:
           req.classificação.código: "Regex"
           ids.id: "BIM_BR - Req_FOR_033"
           ids.nome: "Requisito de Forro"
-          req.instrução: "Em Fase: F6 - Código: A-05 - Objeto: Forro - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          fase: "F6"
+          req.instrução: "Código: A-05 - Objeto: Forro - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
           objeto: "Requisito de Forro"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -8730,9 +9253,10 @@ Ontologia:
         classe: BR.A.Forro
         Fatos:
           é.pertencente.a: "BR_Req_de_Forro"
+          é.fase: "BR_Fase7"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F7 - Código: A-05 - Objeto: Forro - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          ids.descrição: "Código: A-05 - Objeto: Forro - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCCOVERING"
           ids.entidade.tipo: "[ CEILING ]"
@@ -8743,7 +9267,8 @@ Ontologia:
           req.classificação.código: "Regex"
           ids.id: "BIM_BR - Req_FOR_034"
           ids.nome: "Requisito de Forro"
-          req.instrução: "Em Fase: F7 - Código: A-05 - Objeto: Forro - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          fase: "F7"
+          req.instrução: "Código: A-05 - Objeto: Forro - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
           objeto: "Requisito de Forro"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -8752,9 +9277,10 @@ Ontologia:
         classe: BR.A.Forro
         Fatos:
           é.pertencente.a: "BR_Req_de_Forro"
+          é.fase: "BR_Fase0"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F0 - Código: A-05 - Objeto: Forro - Requisito: Parte de Andar."
+          ids.descrição: "Código: A-05 - Objeto: Forro - Requisito: Parte de Andar."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCCOVERING"
           ids.entidade.tipo: "[ CEILING ]"
@@ -8765,7 +9291,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_FOR_035"
           ids.nome: "Requisito de Forro"
-          req.instrução: "Em Fase: F0 - Código: A-05 - Objeto: Forro - Requisito: Parte de Andar."
+          fase: "F0"
+          req.instrução: "Código: A-05 - Objeto: Forro - Requisito: Parte de Andar."
           objeto: "Requisito de Forro"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -8774,9 +9301,10 @@ Ontologia:
         classe: BR.A.Forro
         Fatos:
           é.pertencente.a: "BR_Req_de_Forro"
+          é.fase: "BR_Fase2"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F2 - Código: A-05 - Objeto: Forro - Requisito: Parte de Andar."
+          ids.descrição: "Código: A-05 - Objeto: Forro - Requisito: Parte de Andar."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCCOVERING"
           ids.entidade.tipo: "[ CEILING ]"
@@ -8787,7 +9315,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_FOR_036"
           ids.nome: "Requisito de Forro"
-          req.instrução: "Em Fase: F2 - Código: A-05 - Objeto: Forro - Requisito: Parte de Andar."
+          fase: "F2"
+          req.instrução: "Código: A-05 - Objeto: Forro - Requisito: Parte de Andar."
           objeto: "Requisito de Forro"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -8796,9 +9325,10 @@ Ontologia:
         classe: BR.A.Forro
         Fatos:
           é.pertencente.a: "BR_Req_de_Forro"
+          é.fase: "BR_Fase3"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F3 - Código: A-05 - Objeto: Forro - Requisito: Parte de Andar."
+          ids.descrição: "Código: A-05 - Objeto: Forro - Requisito: Parte de Andar."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCCOVERING"
           ids.entidade.tipo: "[ CEILING ]"
@@ -8809,7 +9339,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_FOR_037"
           ids.nome: "Requisito de Forro"
-          req.instrução: "Em Fase: F3 - Código: A-05 - Objeto: Forro - Requisito: Parte de Andar."
+          fase: "F3"
+          req.instrução: "Código: A-05 - Objeto: Forro - Requisito: Parte de Andar."
           objeto: "Requisito de Forro"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -8818,9 +9349,10 @@ Ontologia:
         classe: BR.A.Forro
         Fatos:
           é.pertencente.a: "BR_Req_de_Forro"
+          é.fase: "BR_Fase4"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F4 - Código: A-05 - Objeto: Forro - Requisito: Parte de Andar."
+          ids.descrição: "Código: A-05 - Objeto: Forro - Requisito: Parte de Andar."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCCOVERING"
           ids.entidade.tipo: "[ CEILING ]"
@@ -8831,7 +9363,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_FOR_038"
           ids.nome: "Requisito de Forro"
-          req.instrução: "Em Fase: F4 - Código: A-05 - Objeto: Forro - Requisito: Parte de Andar."
+          fase: "F4"
+          req.instrução: "Código: A-05 - Objeto: Forro - Requisito: Parte de Andar."
           objeto: "Requisito de Forro"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -8840,9 +9373,10 @@ Ontologia:
         classe: BR.A.Forro
         Fatos:
           é.pertencente.a: "BR_Req_de_Forro"
+          é.fase: "BR_Fase5"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F5 - Código: A-05 - Objeto: Forro - Requisito: Parte de Andar."
+          ids.descrição: "Código: A-05 - Objeto: Forro - Requisito: Parte de Andar."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCCOVERING"
           ids.entidade.tipo: "[ CEILING ]"
@@ -8853,7 +9387,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_FOR_039"
           ids.nome: "Requisito de Forro"
-          req.instrução: "Em Fase: F5 - Código: A-05 - Objeto: Forro - Requisito: Parte de Andar."
+          fase: "F5"
+          req.instrução: "Código: A-05 - Objeto: Forro - Requisito: Parte de Andar."
           objeto: "Requisito de Forro"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -8862,9 +9397,10 @@ Ontologia:
         classe: BR.A.Forro
         Fatos:
           é.pertencente.a: "BR_Req_de_Forro"
+          é.fase: "BR_Fase6"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F6 - Código: A-05 - Objeto: Forro - Requisito: Parte de Andar."
+          ids.descrição: "Código: A-05 - Objeto: Forro - Requisito: Parte de Andar."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCCOVERING"
           ids.entidade.tipo: "[ CEILING ]"
@@ -8875,7 +9411,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_FOR_040"
           ids.nome: "Requisito de Forro"
-          req.instrução: "Em Fase: F6 - Código: A-05 - Objeto: Forro - Requisito: Parte de Andar."
+          fase: "F6"
+          req.instrução: "Código: A-05 - Objeto: Forro - Requisito: Parte de Andar."
           objeto: "Requisito de Forro"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -8884,9 +9421,10 @@ Ontologia:
         classe: BR.A.Forro
         Fatos:
           é.pertencente.a: "BR_Req_de_Forro"
+          é.fase: "BR_Fase7"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F7 - Código: A-05 - Objeto: Forro - Requisito: Parte de Andar."
+          ids.descrição: "Código: A-05 - Objeto: Forro - Requisito: Parte de Andar."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCCOVERING"
           ids.entidade.tipo: "[ CEILING ]"
@@ -8897,7 +9435,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_FOR_041"
           ids.nome: "Requisito de Forro"
-          req.instrução: "Em Fase: F7 - Código: A-05 - Objeto: Forro - Requisito: Parte de Andar."
+          fase: "F7"
+          req.instrução: "Código: A-05 - Objeto: Forro - Requisito: Parte de Andar."
           objeto: "Requisito de Forro"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -8906,9 +9445,10 @@ Ontologia:
         classe: BR.A.Forro
         Fatos:
           é.pertencente.a: "BR_Req_de_Forro"
+          é.fase: "BR_Fase0"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F0 - Código: A-05 - Objeto: Forro - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          ids.descrição: "Código: A-05 - Objeto: Forro - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCCOVERING"
           ids.entidade.tipo: "[ CEILING ]"
@@ -8918,7 +9458,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_FOR_042"
           ids.nome: "Requisito de Forro"
-          req.instrução: "Em Fase: F0 - Código: A-05 - Objeto: Forro - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          fase: "F0"
+          req.instrução: "Código: A-05 - Objeto: Forro - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
           objeto: "Requisito de Forro"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -8927,9 +9468,10 @@ Ontologia:
         classe: BR.A.Forro
         Fatos:
           é.pertencente.a: "BR_Req_de_Forro"
+          é.fase: "BR_Fase3"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F3 - Código: A-05 - Objeto: Forro - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          ids.descrição: "Código: A-05 - Objeto: Forro - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCCOVERING"
           ids.entidade.tipo: "[ CEILING ]"
@@ -8939,7 +9481,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_FOR_043"
           ids.nome: "Requisito de Forro"
-          req.instrução: "Em Fase: F3 - Código: A-05 - Objeto: Forro - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          fase: "F3"
+          req.instrução: "Código: A-05 - Objeto: Forro - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
           objeto: "Requisito de Forro"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -8948,9 +9491,10 @@ Ontologia:
         classe: BR.A.Forro
         Fatos:
           é.pertencente.a: "BR_Req_de_Forro"
+          é.fase: "BR_Fase4"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F4 - Código: A-05 - Objeto: Forro - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          ids.descrição: "Código: A-05 - Objeto: Forro - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCCOVERING"
           ids.entidade.tipo: "[ CEILING ]"
@@ -8960,7 +9504,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_FOR_044"
           ids.nome: "Requisito de Forro"
-          req.instrução: "Em Fase: F4 - Código: A-05 - Objeto: Forro - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          fase: "F4"
+          req.instrução: "Código: A-05 - Objeto: Forro - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
           objeto: "Requisito de Forro"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -8969,9 +9514,10 @@ Ontologia:
         classe: BR.A.Forro
         Fatos:
           é.pertencente.a: "BR_Req_de_Forro"
+          é.fase: "BR_Fase5"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F5 - Código: A-05 - Objeto: Forro - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          ids.descrição: "Código: A-05 - Objeto: Forro - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCCOVERING"
           ids.entidade.tipo: "[ CEILING ]"
@@ -8981,7 +9527,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_FOR_045"
           ids.nome: "Requisito de Forro"
-          req.instrução: "Em Fase: F5 - Código: A-05 - Objeto: Forro - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          fase: "F5"
+          req.instrução: "Código: A-05 - Objeto: Forro - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
           objeto: "Requisito de Forro"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -8990,9 +9537,10 @@ Ontologia:
         classe: BR.A.Forro
         Fatos:
           é.pertencente.a: "BR_Req_de_Forro"
+          é.fase: "BR_Fase6"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F6 - Código: A-05 - Objeto: Forro - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          ids.descrição: "Código: A-05 - Objeto: Forro - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCCOVERING"
           ids.entidade.tipo: "[ CEILING ]"
@@ -9002,7 +9550,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_FOR_046"
           ids.nome: "Requisito de Forro"
-          req.instrução: "Em Fase: F6 - Código: A-05 - Objeto: Forro - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          fase: "F6"
+          req.instrução: "Código: A-05 - Objeto: Forro - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
           objeto: "Requisito de Forro"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -9011,9 +9560,10 @@ Ontologia:
         classe: BR.A.Forro
         Fatos:
           é.pertencente.a: "BR_Req_de_Forro"
+          é.fase: "BR_Fase7"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F7 - Código: A-05 - Objeto: Forro - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          ids.descrição: "Código: A-05 - Objeto: Forro - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCCOVERING"
           ids.entidade.tipo: "[ CEILING ]"
@@ -9023,7 +9573,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_FOR_047"
           ids.nome: "Requisito de Forro"
-          req.instrução: "Em Fase: F7 - Código: A-05 - Objeto: Forro - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          fase: "F7"
+          req.instrução: "Código: A-05 - Objeto: Forro - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
           objeto: "Requisito de Forro"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -9032,9 +9583,10 @@ Ontologia:
         classe: BR.A.Forro
         Fatos:
           é.pertencente.a: "BR_Req_de_Forro"
+          é.fase: "BR_Fase3"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F3 - Código: A-05 - Objeto: Forro - Requisito: Propriedade Pset_CoveringCommon.Finish (IFCTEXT)."
+          ids.descrição: "Código: A-05 - Objeto: Forro - Requisito: Propriedade Pset_CoveringCommon.Finish (IFCTEXT)."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCCOVERING"
           ids.entidade.tipo: "[ CEILING ]"
@@ -9043,7 +9595,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_FOR_048"
           ids.nome: "Requisito de Forro"
-          req.instrução: "Em Fase: F3 - Código: A-05 - Objeto: Forro - Requisito: Propriedade Pset_CoveringCommon.Finish (IFCTEXT)."
+          fase: "F3"
+          req.instrução: "Código: A-05 - Objeto: Forro - Requisito: Propriedade Pset_CoveringCommon.Finish (IFCTEXT)."
           req.pset: "Pset_CoveringCommon"
           req.propriedade.nome: "Finish"
           req.propriedade.tipo: "IFCTEXT"
@@ -9056,9 +9609,10 @@ Ontologia:
         classe: BR.A.Forro
         Fatos:
           é.pertencente.a: "BR_Req_de_Forro"
+          é.fase: "BR_Fase4"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F4 - Código: A-05 - Objeto: Forro - Requisito: Propriedade Pset_CoveringCommon.Finish (IFCTEXT)."
+          ids.descrição: "Código: A-05 - Objeto: Forro - Requisito: Propriedade Pset_CoveringCommon.Finish (IFCTEXT)."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCCOVERING"
           ids.entidade.tipo: "[ CEILING ]"
@@ -9067,7 +9621,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_FOR_049"
           ids.nome: "Requisito de Forro"
-          req.instrução: "Em Fase: F4 - Código: A-05 - Objeto: Forro - Requisito: Propriedade Pset_CoveringCommon.Finish (IFCTEXT)."
+          fase: "F4"
+          req.instrução: "Código: A-05 - Objeto: Forro - Requisito: Propriedade Pset_CoveringCommon.Finish (IFCTEXT)."
           req.pset: "Pset_CoveringCommon"
           req.propriedade.nome: "Finish"
           req.propriedade.tipo: "IFCTEXT"
@@ -9080,9 +9635,10 @@ Ontologia:
         classe: BR.A.Forro
         Fatos:
           é.pertencente.a: "BR_Req_de_Forro"
+          é.fase: "BR_Fase5"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F5 - Código: A-05 - Objeto: Forro - Requisito: Propriedade Pset_CoveringCommon.Finish (IFCTEXT)."
+          ids.descrição: "Código: A-05 - Objeto: Forro - Requisito: Propriedade Pset_CoveringCommon.Finish (IFCTEXT)."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCCOVERING"
           ids.entidade.tipo: "[ CEILING ]"
@@ -9091,7 +9647,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_FOR_050"
           ids.nome: "Requisito de Forro"
-          req.instrução: "Em Fase: F5 - Código: A-05 - Objeto: Forro - Requisito: Propriedade Pset_CoveringCommon.Finish (IFCTEXT)."
+          fase: "F5"
+          req.instrução: "Código: A-05 - Objeto: Forro - Requisito: Propriedade Pset_CoveringCommon.Finish (IFCTEXT)."
           req.pset: "Pset_CoveringCommon"
           req.propriedade.nome: "Finish"
           req.propriedade.tipo: "IFCTEXT"
@@ -9104,9 +9661,10 @@ Ontologia:
         classe: BR.A.Forro
         Fatos:
           é.pertencente.a: "BR_Req_de_Forro"
+          é.fase: "BR_Fase6"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F6 - Código: A-05 - Objeto: Forro - Requisito: Propriedade Pset_CoveringCommon.Finish (IFCTEXT)."
+          ids.descrição: "Código: A-05 - Objeto: Forro - Requisito: Propriedade Pset_CoveringCommon.Finish (IFCTEXT)."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCCOVERING"
           ids.entidade.tipo: "[ CEILING ]"
@@ -9115,7 +9673,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_FOR_051"
           ids.nome: "Requisito de Forro"
-          req.instrução: "Em Fase: F6 - Código: A-05 - Objeto: Forro - Requisito: Propriedade Pset_CoveringCommon.Finish (IFCTEXT)."
+          fase: "F6"
+          req.instrução: "Código: A-05 - Objeto: Forro - Requisito: Propriedade Pset_CoveringCommon.Finish (IFCTEXT)."
           req.pset: "Pset_CoveringCommon"
           req.propriedade.nome: "Finish"
           req.propriedade.tipo: "IFCTEXT"
@@ -9128,9 +9687,10 @@ Ontologia:
         classe: BR.A.Forro
         Fatos:
           é.pertencente.a: "BR_Req_de_Forro"
+          é.fase: "BR_Fase3"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F3 - Código: A-05 - Objeto: Forro - Requisito: NetArea."
+          ids.descrição: "Código: A-05 - Objeto: Forro - Requisito: NetArea."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCCOVERING"
           ids.entidade.tipo: "[ CEILING ]"
@@ -9139,7 +9699,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_FOR_052"
           ids.nome: "Requisito de Forro"
-          req.instrução: "Em Fase: F3 - Código: A-05 - Objeto: Forro - Requisito: NetArea."
+          fase: "F3"
+          req.instrução: "Código: A-05 - Objeto: Forro - Requisito: NetArea."
           req.pset: "Qto_CoveringBaseQuantities"
           req.propriedade.nome: "NetArea"
           req.propriedade.tipo: "IFCAREAMEASURE"
@@ -9152,9 +9713,10 @@ Ontologia:
         classe: BR.A.Forro
         Fatos:
           é.pertencente.a: "BR_Req_de_Forro"
+          é.fase: "BR_Fase4"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F4 - Código: A-05 - Objeto: Forro - Requisito: NetArea."
+          ids.descrição: "Código: A-05 - Objeto: Forro - Requisito: NetArea."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCCOVERING"
           ids.entidade.tipo: "[ CEILING ]"
@@ -9163,7 +9725,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_FOR_053"
           ids.nome: "Requisito de Forro"
-          req.instrução: "Em Fase: F4 - Código: A-05 - Objeto: Forro - Requisito: NetArea."
+          fase: "F4"
+          req.instrução: "Código: A-05 - Objeto: Forro - Requisito: NetArea."
           req.pset: "Qto_CoveringBaseQuantities"
           req.propriedade.nome: "NetArea"
           req.propriedade.tipo: "IFCAREAMEASURE"
@@ -9176,9 +9739,10 @@ Ontologia:
         classe: BR.A.Forro
         Fatos:
           é.pertencente.a: "BR_Req_de_Forro"
+          é.fase: "BR_Fase5"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F5 - Código: A-05 - Objeto: Forro - Requisito: NetArea."
+          ids.descrição: "Código: A-05 - Objeto: Forro - Requisito: NetArea."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCCOVERING"
           ids.entidade.tipo: "[ CEILING ]"
@@ -9187,7 +9751,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_FOR_054"
           ids.nome: "Requisito de Forro"
-          req.instrução: "Em Fase: F5 - Código: A-05 - Objeto: Forro - Requisito: NetArea."
+          fase: "F5"
+          req.instrução: "Código: A-05 - Objeto: Forro - Requisito: NetArea."
           req.pset: "Qto_CoveringBaseQuantities"
           req.propriedade.nome: "NetArea"
           req.propriedade.tipo: "IFCAREAMEASURE"
@@ -9200,9 +9765,10 @@ Ontologia:
         classe: BR.A.Forro
         Fatos:
           é.pertencente.a: "BR_Req_de_Forro"
+          é.fase: "BR_Fase6"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F6 - Código: A-05 - Objeto: Forro - Requisito: NetArea."
+          ids.descrição: "Código: A-05 - Objeto: Forro - Requisito: NetArea."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCCOVERING"
           ids.entidade.tipo: "[ CEILING ]"
@@ -9211,7 +9777,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_FOR_055"
           ids.nome: "Requisito de Forro"
-          req.instrução: "Em Fase: F6 - Código: A-05 - Objeto: Forro - Requisito: NetArea."
+          fase: "F6"
+          req.instrução: "Código: A-05 - Objeto: Forro - Requisito: NetArea."
           req.pset: "Qto_CoveringBaseQuantities"
           req.propriedade.nome: "NetArea"
           req.propriedade.tipo: "IFCAREAMEASURE"
@@ -9240,9 +9807,10 @@ Ontologia:
         classe: BR.A.Guarda.Corpo
         Fatos:
           é.pertencente.a: "BR_Req_de_GuardaC"
+          é.fase: "BR_Fase3"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F3 - Código: A-10 - Objeto: Guarda-corpo ou corrimão IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
+          ids.descrição: "Código: A-10 - Objeto: Guarda-corpo ou corrimão IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCRAILING"
           ids.entidade.tipo: "[ GUARDRAIL : HANDRAIL ]"
@@ -9251,7 +9819,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_GUC_001"
           ids.nome: "Requisito de Guarda-corpo"
-          req.instrução: "Em Fase: F3 - Código: A-10 - Objeto: Guarda-corpo ou corrimão IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
+          fase: "F3"
+          req.instrução: "Código: A-10 - Objeto: Guarda-corpo ou corrimão IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
           req.pset: "CPset_ArquiteturaCustomizados"
           req.propriedade.nome: "CodigoEAP"
           req.propriedade.tipo: "IFCLABEL"
@@ -9264,9 +9833,10 @@ Ontologia:
         classe: BR.A.Guarda.Corpo
         Fatos:
           é.pertencente.a: "BR_Req_de_GuardaC"
+          é.fase: "BR_Fase4"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F4 - Código: A-10 - Objeto: Guarda-corpo ou corrimão IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
+          ids.descrição: "Código: A-10 - Objeto: Guarda-corpo ou corrimão IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCRAILING"
           ids.entidade.tipo: "[ GUARDRAIL : HANDRAIL ]"
@@ -9275,7 +9845,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_GUC_002"
           ids.nome: "Requisito de Guarda-corpo"
-          req.instrução: "Em Fase: F4 - Código: A-10 - Objeto: Guarda-corpo ou corrimão IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
+          fase: "F4"
+          req.instrução: "Código: A-10 - Objeto: Guarda-corpo ou corrimão IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
           req.pset: "CPset_ArquiteturaCustomizados"
           req.propriedade.nome: "CodigoEAP"
           req.propriedade.tipo: "IFCLABEL"
@@ -9288,9 +9859,10 @@ Ontologia:
         classe: BR.A.Guarda.Corpo
         Fatos:
           é.pertencente.a: "BR_Req_de_GuardaC"
+          é.fase: "BR_Fase5"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F5 - Código: A-10 - Objeto: Guarda-corpo ou corrimão IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
+          ids.descrição: "Código: A-10 - Objeto: Guarda-corpo ou corrimão IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCRAILING"
           ids.entidade.tipo: "[ GUARDRAIL : HANDRAIL ]"
@@ -9299,7 +9871,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_GUC_003"
           ids.nome: "Requisito de Guarda-corpo"
-          req.instrução: "Em Fase: F5 - Código: A-10 - Objeto: Guarda-corpo ou corrimão IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
+          fase: "F5"
+          req.instrução: "Código: A-10 - Objeto: Guarda-corpo ou corrimão IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
           req.pset: "CPset_ArquiteturaCustomizados"
           req.propriedade.nome: "CodigoEAP"
           req.propriedade.tipo: "IFCLABEL"
@@ -9312,9 +9885,10 @@ Ontologia:
         classe: BR.A.Guarda.Corpo
         Fatos:
           é.pertencente.a: "BR_Req_de_GuardaC"
+          é.fase: "BR_Fase5"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F5 - Código: A-10 - Objeto: Guarda-corpo ou corrimão IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
+          ids.descrição: "Código: A-10 - Objeto: Guarda-corpo ou corrimão IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCRAILING"
           ids.entidade.tipo: "[ GUARDRAIL : HANDRAIL ]"
@@ -9323,7 +9897,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_GUC_004"
           ids.nome: "Requisito de Guarda-corpo"
-          req.instrução: "Em Fase: F5 - Código: A-10 - Objeto: Guarda-corpo ou corrimão IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
+          fase: "F5"
+          req.instrução: "Código: A-10 - Objeto: Guarda-corpo ou corrimão IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
           req.pset: "CPset_ArquiteturaCustomizados"
           req.propriedade.nome: "StatusExecucao"
           req.propriedade.tipo: "IFCLABEL"
@@ -9336,9 +9911,10 @@ Ontologia:
         classe: BR.A.Guarda.Corpo
         Fatos:
           é.pertencente.a: "BR_Req_de_GuardaC"
+          é.fase: "BR_Fase5"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F5 - Código: A-10 - Objeto: Guarda-corpo ou corrimão IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
+          ids.descrição: "Código: A-10 - Objeto: Guarda-corpo ou corrimão IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCRAILING"
           ids.entidade.tipo: "[ GUARDRAIL : HANDRAIL ]"
@@ -9347,7 +9923,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_GUC_005"
           ids.nome: "Requisito de Guarda-corpo"
-          req.instrução: "Em Fase: F5 - Código: A-10 - Objeto: Guarda-corpo ou corrimão IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
+          fase: "F5"
+          req.instrução: "Código: A-10 - Objeto: Guarda-corpo ou corrimão IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
           req.pset: "CPset_ArquiteturaCustomizados"
           req.propriedade.nome: "DataConclusao"
           req.propriedade.tipo: "IFCLABEL"
@@ -9360,9 +9937,10 @@ Ontologia:
         classe: BR.A.Guarda.Corpo
         Fatos:
           é.pertencente.a: "BR_Req_de_GuardaC"
+          é.fase: "BR_Fase6"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F6 - Código: A-10 - Objeto: Guarda-corpo ou corrimão IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
+          ids.descrição: "Código: A-10 - Objeto: Guarda-corpo ou corrimão IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCRAILING"
           ids.entidade.tipo: "[ GUARDRAIL : HANDRAIL ]"
@@ -9371,7 +9949,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_GUC_006"
           ids.nome: "Requisito de Guarda-corpo"
-          req.instrução: "Em Fase: F6 - Código: A-10 - Objeto: Guarda-corpo ou corrimão IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
+          fase: "F6"
+          req.instrução: "Código: A-10 - Objeto: Guarda-corpo ou corrimão IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
           req.pset: "CPset_ArquiteturaCustomizados"
           req.propriedade.nome: "CodigoEAP"
           req.propriedade.tipo: "IFCLABEL"
@@ -9384,9 +9963,10 @@ Ontologia:
         classe: BR.A.Guarda.Corpo
         Fatos:
           é.pertencente.a: "BR_Req_de_GuardaC"
+          é.fase: "BR_Fase6"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F6 - Código: A-10 - Objeto: Guarda-corpo ou corrimão IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
+          ids.descrição: "Código: A-10 - Objeto: Guarda-corpo ou corrimão IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCRAILING"
           ids.entidade.tipo: "[ GUARDRAIL : HANDRAIL ]"
@@ -9395,7 +9975,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_GUC_007"
           ids.nome: "Requisito de Guarda-corpo"
-          req.instrução: "Em Fase: F6 - Código: A-10 - Objeto: Guarda-corpo ou corrimão IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
+          fase: "F6"
+          req.instrução: "Código: A-10 - Objeto: Guarda-corpo ou corrimão IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
           req.pset: "CPset_ArquiteturaCustomizados"
           req.propriedade.nome: "StatusExecucao"
           req.propriedade.tipo: "IFCLABEL"
@@ -9408,9 +9989,10 @@ Ontologia:
         classe: BR.A.Guarda.Corpo
         Fatos:
           é.pertencente.a: "BR_Req_de_GuardaC"
+          é.fase: "BR_Fase6"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F6 - Código: A-10 - Objeto: Guarda-corpo ou corrimão IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
+          ids.descrição: "Código: A-10 - Objeto: Guarda-corpo ou corrimão IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCRAILING"
           ids.entidade.tipo: "[ GUARDRAIL : HANDRAIL ]"
@@ -9419,7 +10001,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_GUC_008"
           ids.nome: "Requisito de Guarda-corpo"
-          req.instrução: "Em Fase: F6 - Código: A-10 - Objeto: Guarda-corpo ou corrimão IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
+          fase: "F6"
+          req.instrução: "Código: A-10 - Objeto: Guarda-corpo ou corrimão IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
           req.pset: "CPset_ArquiteturaCustomizados"
           req.propriedade.nome: "DataConclusao"
           req.propriedade.tipo: "IFCLABEL"
@@ -9432,9 +10015,10 @@ Ontologia:
         classe: BR.A.Guarda.Corpo
         Fatos:
           é.pertencente.a: "BR_Req_de_GuardaC"
+          é.fase: "BR_Fase0"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F0 - Código: A-10 - Objeto: Guarda-corpo ou corrimão Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          ids.descrição: "Código: A-10 - Objeto: Guarda-corpo ou corrimão Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCRAILING"
           ids.entidade.tipo: "[ GUARDRAIL : HANDRAIL ]"
@@ -9444,7 +10028,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_GUC_009"
           ids.nome: "Requisito de Guarda-corpo"
-          req.instrução: "Em Fase: F0 - Código: A-10 - Objeto: Guarda-corpo ou corrimão Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          fase: "F0"
+          req.instrução: "Código: A-10 - Objeto: Guarda-corpo ou corrimão Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
           objeto: "Requisito de Guarda-corpo"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -9453,9 +10038,10 @@ Ontologia:
         classe: BR.A.Guarda.Corpo
         Fatos:
           é.pertencente.a: "BR_Req_de_GuardaC"
+          é.fase: "BR_Fase0"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F0 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Atributo exigido."
+          ids.descrição: "Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Atributo exigido."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCRAILING"
           ids.entidade.tipo: "[ GUARDRAIL : HANDRAIL ]"
@@ -9466,7 +10052,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_GUC_010"
           ids.nome: "Requisito de Guarda-corpo"
-          req.instrução: "Em Fase: F0 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Atributo exigido."
+          fase: "F0"
+          req.instrução: "Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Atributo exigido."
           objeto: "Requisito de Guarda-corpo"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -9475,9 +10062,10 @@ Ontologia:
         classe: BR.A.Guarda.Corpo
         Fatos:
           é.pertencente.a: "BR_Req_de_GuardaC"
+          é.fase: "BR_Fase0"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F0 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Atributo exigido."
+          ids.descrição: "Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Atributo exigido."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCRAILING"
           ids.entidade.tipo: "[ GUARDRAIL : HANDRAIL ]"
@@ -9488,7 +10076,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_GUC_011"
           ids.nome: "Requisito de Guarda-corpo"
-          req.instrução: "Em Fase: F0 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Atributo exigido."
+          fase: "F0"
+          req.instrução: "Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Atributo exigido."
           objeto: "Requisito de Guarda-corpo"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -9497,9 +10086,10 @@ Ontologia:
         classe: BR.A.Guarda.Corpo
         Fatos:
           é.pertencente.a: "BR_Req_de_GuardaC"
+          é.fase: "BR_Fase2"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F2 - Código: A-10 - Objeto: Guarda-corpo ou corrimão Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          ids.descrição: "Código: A-10 - Objeto: Guarda-corpo ou corrimão Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCRAILING"
           ids.entidade.tipo: "[ GUARDRAIL : HANDRAIL ]"
@@ -9509,7 +10099,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_GUC_012"
           ids.nome: "Requisito de Guarda-corpo"
-          req.instrução: "Em Fase: F2 - Código: A-10 - Objeto: Guarda-corpo ou corrimão Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          fase: "F2"
+          req.instrução: "Código: A-10 - Objeto: Guarda-corpo ou corrimão Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
           objeto: "Requisito de Guarda-corpo"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -9518,9 +10109,10 @@ Ontologia:
         classe: BR.A.Guarda.Corpo
         Fatos:
           é.pertencente.a: "BR_Req_de_GuardaC"
+          é.fase: "BR_Fase2"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F2 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Atributo exigido."
+          ids.descrição: "Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Atributo exigido."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCRAILING"
           ids.entidade.tipo: "[ GUARDRAIL : HANDRAIL ]"
@@ -9531,7 +10123,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_GUC_013"
           ids.nome: "Requisito de Guarda-corpo"
-          req.instrução: "Em Fase: F2 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Atributo exigido."
+          fase: "F2"
+          req.instrução: "Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Atributo exigido."
           objeto: "Requisito de Guarda-corpo"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -9540,9 +10133,10 @@ Ontologia:
         classe: BR.A.Guarda.Corpo
         Fatos:
           é.pertencente.a: "BR_Req_de_GuardaC"
+          é.fase: "BR_Fase3"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F3 - Código: A-10 - Objeto: Guarda-corpo ou corrimão Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          ids.descrição: "Código: A-10 - Objeto: Guarda-corpo ou corrimão Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCRAILING"
           ids.entidade.tipo: "[ GUARDRAIL : HANDRAIL ]"
@@ -9552,7 +10146,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_GUC_014"
           ids.nome: "Requisito de Guarda-corpo"
-          req.instrução: "Em Fase: F3 - Código: A-10 - Objeto: Guarda-corpo ou corrimão Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          fase: "F3"
+          req.instrução: "Código: A-10 - Objeto: Guarda-corpo ou corrimão Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
           objeto: "Requisito de Guarda-corpo"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -9561,9 +10156,10 @@ Ontologia:
         classe: BR.A.Guarda.Corpo
         Fatos:
           é.pertencente.a: "BR_Req_de_GuardaC"
+          é.fase: "BR_Fase3"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F3 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Atributo exigido."
+          ids.descrição: "Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Atributo exigido."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCRAILING"
           ids.entidade.tipo: "[ GUARDRAIL : HANDRAIL ]"
@@ -9574,7 +10170,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_GUC_015"
           ids.nome: "Requisito de Guarda-corpo"
-          req.instrução: "Em Fase: F3 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Atributo exigido."
+          fase: "F3"
+          req.instrução: "Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Atributo exigido."
           objeto: "Requisito de Guarda-corpo"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -9583,9 +10180,10 @@ Ontologia:
         classe: BR.A.Guarda.Corpo
         Fatos:
           é.pertencente.a: "BR_Req_de_GuardaC"
+          é.fase: "BR_Fase3"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F3 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Atributo exigido."
+          ids.descrição: "Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Atributo exigido."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCRAILING"
           ids.entidade.tipo: "[ GUARDRAIL : HANDRAIL ]"
@@ -9596,7 +10194,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_GUC_016"
           ids.nome: "Requisito de Guarda-corpo"
-          req.instrução: "Em Fase: F3 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Atributo exigido."
+          fase: "F3"
+          req.instrução: "Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Atributo exigido."
           objeto: "Requisito de Guarda-corpo"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -9605,9 +10204,10 @@ Ontologia:
         classe: BR.A.Guarda.Corpo
         Fatos:
           é.pertencente.a: "BR_Req_de_GuardaC"
+          é.fase: "BR_Fase4"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F4 - Código: A-10 - Objeto: Guarda-corpo ou corrimão Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          ids.descrição: "Código: A-10 - Objeto: Guarda-corpo ou corrimão Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCRAILING"
           ids.entidade.tipo: "[ GUARDRAIL : HANDRAIL ]"
@@ -9617,7 +10217,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_GUC_017"
           ids.nome: "Requisito de Guarda-corpo"
-          req.instrução: "Em Fase: F4 - Código: A-10 - Objeto: Guarda-corpo ou corrimão Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          fase: "F4"
+          req.instrução: "Código: A-10 - Objeto: Guarda-corpo ou corrimão Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
           objeto: "Requisito de Guarda-corpo"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -9626,9 +10227,10 @@ Ontologia:
         classe: BR.A.Guarda.Corpo
         Fatos:
           é.pertencente.a: "BR_Req_de_GuardaC"
+          é.fase: "BR_Fase4"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F4 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Atributo exigido."
+          ids.descrição: "Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Atributo exigido."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCRAILING"
           ids.entidade.tipo: "[ GUARDRAIL : HANDRAIL ]"
@@ -9639,7 +10241,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_GUC_018"
           ids.nome: "Requisito de Guarda-corpo"
-          req.instrução: "Em Fase: F4 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Atributo exigido."
+          fase: "F4"
+          req.instrução: "Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Atributo exigido."
           objeto: "Requisito de Guarda-corpo"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -9648,9 +10251,10 @@ Ontologia:
         classe: BR.A.Guarda.Corpo
         Fatos:
           é.pertencente.a: "BR_Req_de_GuardaC"
+          é.fase: "BR_Fase4"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F4 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Atributo exigido."
+          ids.descrição: "Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Atributo exigido."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCRAILING"
           ids.entidade.tipo: "[ GUARDRAIL : HANDRAIL ]"
@@ -9661,7 +10265,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_GUC_019"
           ids.nome: "Requisito de Guarda-corpo"
-          req.instrução: "Em Fase: F4 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Atributo exigido."
+          fase: "F4"
+          req.instrução: "Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Atributo exigido."
           objeto: "Requisito de Guarda-corpo"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -9670,9 +10275,10 @@ Ontologia:
         classe: BR.A.Guarda.Corpo
         Fatos:
           é.pertencente.a: "BR_Req_de_GuardaC"
+          é.fase: "BR_Fase5"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F5 - Código: A-10 - Objeto: Guarda-corpo ou corrimão Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          ids.descrição: "Código: A-10 - Objeto: Guarda-corpo ou corrimão Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCRAILING"
           ids.entidade.tipo: "[ GUARDRAIL : HANDRAIL ]"
@@ -9682,7 +10288,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_GUC_020"
           ids.nome: "Requisito de Guarda-corpo"
-          req.instrução: "Em Fase: F5 - Código: A-10 - Objeto: Guarda-corpo ou corrimão Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          fase: "F5"
+          req.instrução: "Código: A-10 - Objeto: Guarda-corpo ou corrimão Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
           objeto: "Requisito de Guarda-corpo"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -9691,9 +10298,10 @@ Ontologia:
         classe: BR.A.Guarda.Corpo
         Fatos:
           é.pertencente.a: "BR_Req_de_GuardaC"
+          é.fase: "BR_Fase5"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F5 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Atributo exigido."
+          ids.descrição: "Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Atributo exigido."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCRAILING"
           ids.entidade.tipo: "[ GUARDRAIL : HANDRAIL ]"
@@ -9704,7 +10312,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_GUC_021"
           ids.nome: "Requisito de Guarda-corpo"
-          req.instrução: "Em Fase: F5 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Atributo exigido."
+          fase: "F5"
+          req.instrução: "Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Atributo exigido."
           objeto: "Requisito de Guarda-corpo"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -9713,9 +10322,10 @@ Ontologia:
         classe: BR.A.Guarda.Corpo
         Fatos:
           é.pertencente.a: "BR_Req_de_GuardaC"
+          é.fase: "BR_Fase5"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F5 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Atributo exigido."
+          ids.descrição: "Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Atributo exigido."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCRAILING"
           ids.entidade.tipo: "[ GUARDRAIL : HANDRAIL ]"
@@ -9726,7 +10336,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_GUC_022"
           ids.nome: "Requisito de Guarda-corpo"
-          req.instrução: "Em Fase: F5 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Atributo exigido."
+          fase: "F5"
+          req.instrução: "Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Atributo exigido."
           objeto: "Requisito de Guarda-corpo"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -9735,9 +10346,10 @@ Ontologia:
         classe: BR.A.Guarda.Corpo
         Fatos:
           é.pertencente.a: "BR_Req_de_GuardaC"
+          é.fase: "BR_Fase6"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F6 - Código: A-10 - Objeto: Guarda-corpo ou corrimão Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          ids.descrição: "Código: A-10 - Objeto: Guarda-corpo ou corrimão Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCRAILING"
           ids.entidade.tipo: "[ GUARDRAIL : HANDRAIL ]"
@@ -9747,7 +10359,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_GUC_023"
           ids.nome: "Requisito de Guarda-corpo"
-          req.instrução: "Em Fase: F6 - Código: A-10 - Objeto: Guarda-corpo ou corrimão Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          fase: "F6"
+          req.instrução: "Código: A-10 - Objeto: Guarda-corpo ou corrimão Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
           objeto: "Requisito de Guarda-corpo"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -9756,9 +10369,10 @@ Ontologia:
         classe: BR.A.Guarda.Corpo
         Fatos:
           é.pertencente.a: "BR_Req_de_GuardaC"
+          é.fase: "BR_Fase6"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F6 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Atributo exigido."
+          ids.descrição: "Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Atributo exigido."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCRAILING"
           ids.entidade.tipo: "[ GUARDRAIL : HANDRAIL ]"
@@ -9769,7 +10383,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_GUC_024"
           ids.nome: "Requisito de Guarda-corpo"
-          req.instrução: "Em Fase: F6 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Atributo exigido."
+          fase: "F6"
+          req.instrução: "Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Atributo exigido."
           objeto: "Requisito de Guarda-corpo"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -9778,9 +10393,10 @@ Ontologia:
         classe: BR.A.Guarda.Corpo
         Fatos:
           é.pertencente.a: "BR_Req_de_GuardaC"
+          é.fase: "BR_Fase6"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F6 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Atributo exigido."
+          ids.descrição: "Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Atributo exigido."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCRAILING"
           ids.entidade.tipo: "[ GUARDRAIL : HANDRAIL ]"
@@ -9791,7 +10407,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_GUC_025"
           ids.nome: "Requisito de Guarda-corpo"
-          req.instrução: "Em Fase: F6 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Atributo exigido."
+          fase: "F6"
+          req.instrução: "Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Atributo exigido."
           objeto: "Requisito de Guarda-corpo"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -9800,9 +10417,10 @@ Ontologia:
         classe: BR.A.Guarda.Corpo
         Fatos:
           é.pertencente.a: "BR_Req_de_GuardaC"
+          é.fase: "BR_Fase7"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F7 - Código: A-10 - Objeto: Guarda-corpo ou corrimão Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          ids.descrição: "Código: A-10 - Objeto: Guarda-corpo ou corrimão Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCRAILING"
           ids.entidade.tipo: "[ GUARDRAIL : HANDRAIL ]"
@@ -9812,7 +10430,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_GUC_026"
           ids.nome: "Requisito de Guarda-corpo"
-          req.instrução: "Em Fase: F7 - Código: A-10 - Objeto: Guarda-corpo ou corrimão Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          fase: "F7"
+          req.instrução: "Código: A-10 - Objeto: Guarda-corpo ou corrimão Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
           objeto: "Requisito de Guarda-corpo"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -9821,9 +10440,10 @@ Ontologia:
         classe: BR.A.Guarda.Corpo
         Fatos:
           é.pertencente.a: "BR_Req_de_GuardaC"
+          é.fase: "BR_Fase7"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F7 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Atributo exigido."
+          ids.descrição: "Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Atributo exigido."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCRAILING"
           ids.entidade.tipo: "[ GUARDRAIL : HANDRAIL ]"
@@ -9834,7 +10454,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_GUC_027"
           ids.nome: "Requisito de Guarda-corpo"
-          req.instrução: "Em Fase: F7 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Atributo exigido."
+          fase: "F7"
+          req.instrução: "Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Atributo exigido."
           objeto: "Requisito de Guarda-corpo"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -9843,9 +10464,10 @@ Ontologia:
         classe: BR.A.Guarda.Corpo
         Fatos:
           é.pertencente.a: "BR_Req_de_GuardaC"
+          é.fase: "BR_Fase7"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F7 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Atributo exigido."
+          ids.descrição: "Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Atributo exigido."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCRAILING"
           ids.entidade.tipo: "[ GUARDRAIL : HANDRAIL ]"
@@ -9856,7 +10478,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_GUC_028"
           ids.nome: "Requisito de Guarda-corpo"
-          req.instrução: "Em Fase: F7 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Atributo exigido."
+          fase: "F7"
+          req.instrução: "Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Atributo exigido."
           objeto: "Requisito de Guarda-corpo"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -9865,9 +10488,10 @@ Ontologia:
         classe: BR.A.Guarda.Corpo
         Fatos:
           é.pertencente.a: "BR_Req_de_GuardaC"
+          é.fase: "BR_Fase0"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F0 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          ids.descrição: "Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCRAILING"
           ids.entidade.tipo: "[ GUARDRAIL : HANDRAIL ]"
@@ -9878,7 +10502,8 @@ Ontologia:
           req.classificação.código: "Regex"
           ids.id: "BIM_BR - Req_GUC_029"
           ids.nome: "Requisito de Guarda-corpo"
-          req.instrução: "Em Fase: F0 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          fase: "F0"
+          req.instrução: "Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
           objeto: "Requisito de Guarda-corpo"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -9887,9 +10512,10 @@ Ontologia:
         classe: BR.A.Guarda.Corpo
         Fatos:
           é.pertencente.a: "BR_Req_de_GuardaC"
+          é.fase: "BR_Fase3"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F3 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          ids.descrição: "Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCRAILING"
           ids.entidade.tipo: "[ GUARDRAIL : HANDRAIL ]"
@@ -9900,7 +10526,8 @@ Ontologia:
           req.classificação.código: "Regex"
           ids.id: "BIM_BR - Req_GUC_030"
           ids.nome: "Requisito de Guarda-corpo"
-          req.instrução: "Em Fase: F3 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          fase: "F3"
+          req.instrução: "Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
           objeto: "Requisito de Guarda-corpo"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -9909,9 +10536,10 @@ Ontologia:
         classe: BR.A.Guarda.Corpo
         Fatos:
           é.pertencente.a: "BR_Req_de_GuardaC"
+          é.fase: "BR_Fase4"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F4 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          ids.descrição: "Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCRAILING"
           ids.entidade.tipo: "[ GUARDRAIL : HANDRAIL ]"
@@ -9922,7 +10550,8 @@ Ontologia:
           req.classificação.código: "Regex"
           ids.id: "BIM_BR - Req_GUC_031"
           ids.nome: "Requisito de Guarda-corpo"
-          req.instrução: "Em Fase: F4 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          fase: "F4"
+          req.instrução: "Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
           objeto: "Requisito de Guarda-corpo"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -9931,9 +10560,10 @@ Ontologia:
         classe: BR.A.Guarda.Corpo
         Fatos:
           é.pertencente.a: "BR_Req_de_GuardaC"
+          é.fase: "BR_Fase5"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F5 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          ids.descrição: "Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCRAILING"
           ids.entidade.tipo: "[ GUARDRAIL : HANDRAIL ]"
@@ -9944,7 +10574,8 @@ Ontologia:
           req.classificação.código: "Regex"
           ids.id: "BIM_BR - Req_GUC_032"
           ids.nome: "Requisito de Guarda-corpo"
-          req.instrução: "Em Fase: F5 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          fase: "F5"
+          req.instrução: "Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
           objeto: "Requisito de Guarda-corpo"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -9953,9 +10584,10 @@ Ontologia:
         classe: BR.A.Guarda.Corpo
         Fatos:
           é.pertencente.a: "BR_Req_de_GuardaC"
+          é.fase: "BR_Fase6"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F6 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          ids.descrição: "Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCRAILING"
           ids.entidade.tipo: "[ GUARDRAIL : HANDRAIL ]"
@@ -9966,7 +10598,8 @@ Ontologia:
           req.classificação.código: "Regex"
           ids.id: "BIM_BR - Req_GUC_033"
           ids.nome: "Requisito de Guarda-corpo"
-          req.instrução: "Em Fase: F6 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          fase: "F6"
+          req.instrução: "Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
           objeto: "Requisito de Guarda-corpo"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -9975,9 +10608,10 @@ Ontologia:
         classe: BR.A.Guarda.Corpo
         Fatos:
           é.pertencente.a: "BR_Req_de_GuardaC"
+          é.fase: "BR_Fase7"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F7 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          ids.descrição: "Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCRAILING"
           ids.entidade.tipo: "[ GUARDRAIL : HANDRAIL ]"
@@ -9988,7 +10622,8 @@ Ontologia:
           req.classificação.código: "Regex"
           ids.id: "BIM_BR - Req_GUC_034"
           ids.nome: "Requisito de Guarda-corpo"
-          req.instrução: "Em Fase: F7 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          fase: "F7"
+          req.instrução: "Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
           objeto: "Requisito de Guarda-corpo"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -9997,9 +10632,10 @@ Ontologia:
         classe: BR.A.Guarda.Corpo
         Fatos:
           é.pertencente.a: "BR_Req_de_GuardaC"
+          é.fase: "BR_Fase0"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F0 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Parte de Andar."
+          ids.descrição: "Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Parte de Andar."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCRAILING"
           ids.entidade.tipo: "[ GUARDRAIL : HANDRAIL ]"
@@ -10010,7 +10646,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_GUC_035"
           ids.nome: "Requisito de Guarda-corpo"
-          req.instrução: "Em Fase: F0 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Parte de Andar."
+          fase: "F0"
+          req.instrução: "Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Parte de Andar."
           objeto: "Requisito de Guarda-corpo"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -10019,9 +10656,10 @@ Ontologia:
         classe: BR.A.Guarda.Corpo
         Fatos:
           é.pertencente.a: "BR_Req_de_GuardaC"
+          é.fase: "BR_Fase2"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F2 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Parte de Andar."
+          ids.descrição: "Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Parte de Andar."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCRAILING"
           ids.entidade.tipo: "[ GUARDRAIL : HANDRAIL ]"
@@ -10032,7 +10670,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_GUC_036"
           ids.nome: "Requisito de Guarda-corpo"
-          req.instrução: "Em Fase: F2 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Parte de Andar."
+          fase: "F2"
+          req.instrução: "Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Parte de Andar."
           objeto: "Requisito de Guarda-corpo"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -10041,9 +10680,10 @@ Ontologia:
         classe: BR.A.Guarda.Corpo
         Fatos:
           é.pertencente.a: "BR_Req_de_GuardaC"
+          é.fase: "BR_Fase3"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F3 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Parte de Andar."
+          ids.descrição: "Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Parte de Andar."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCRAILING"
           ids.entidade.tipo: "[ GUARDRAIL : HANDRAIL ]"
@@ -10054,7 +10694,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_GUC_037"
           ids.nome: "Requisito de Guarda-corpo"
-          req.instrução: "Em Fase: F3 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Parte de Andar."
+          fase: "F3"
+          req.instrução: "Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Parte de Andar."
           objeto: "Requisito de Guarda-corpo"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -10063,9 +10704,10 @@ Ontologia:
         classe: BR.A.Guarda.Corpo
         Fatos:
           é.pertencente.a: "BR_Req_de_GuardaC"
+          é.fase: "BR_Fase4"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F4 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Parte de Andar."
+          ids.descrição: "Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Parte de Andar."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCRAILING"
           ids.entidade.tipo: "[ GUARDRAIL : HANDRAIL ]"
@@ -10076,7 +10718,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_GUC_038"
           ids.nome: "Requisito de Guarda-corpo"
-          req.instrução: "Em Fase: F4 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Parte de Andar."
+          fase: "F4"
+          req.instrução: "Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Parte de Andar."
           objeto: "Requisito de Guarda-corpo"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -10085,9 +10728,10 @@ Ontologia:
         classe: BR.A.Guarda.Corpo
         Fatos:
           é.pertencente.a: "BR_Req_de_GuardaC"
+          é.fase: "BR_Fase5"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F5 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Parte de Andar."
+          ids.descrição: "Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Parte de Andar."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCRAILING"
           ids.entidade.tipo: "[ GUARDRAIL : HANDRAIL ]"
@@ -10098,7 +10742,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_GUC_039"
           ids.nome: "Requisito de Guarda-corpo"
-          req.instrução: "Em Fase: F5 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Parte de Andar."
+          fase: "F5"
+          req.instrução: "Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Parte de Andar."
           objeto: "Requisito de Guarda-corpo"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -10107,9 +10752,10 @@ Ontologia:
         classe: BR.A.Guarda.Corpo
         Fatos:
           é.pertencente.a: "BR_Req_de_GuardaC"
+          é.fase: "BR_Fase6"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F6 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Parte de Andar."
+          ids.descrição: "Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Parte de Andar."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCRAILING"
           ids.entidade.tipo: "[ GUARDRAIL : HANDRAIL ]"
@@ -10120,7 +10766,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_GUC_040"
           ids.nome: "Requisito de Guarda-corpo"
-          req.instrução: "Em Fase: F6 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Parte de Andar."
+          fase: "F6"
+          req.instrução: "Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Parte de Andar."
           objeto: "Requisito de Guarda-corpo"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -10129,9 +10776,10 @@ Ontologia:
         classe: BR.A.Guarda.Corpo
         Fatos:
           é.pertencente.a: "BR_Req_de_GuardaC"
+          é.fase: "BR_Fase7"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F7 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Parte de Andar."
+          ids.descrição: "Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Parte de Andar."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCRAILING"
           ids.entidade.tipo: "[ GUARDRAIL : HANDRAIL ]"
@@ -10142,7 +10790,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_GUC_041"
           ids.nome: "Requisito de Guarda-corpo"
-          req.instrução: "Em Fase: F7 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Parte de Andar."
+          fase: "F7"
+          req.instrução: "Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Parte de Andar."
           objeto: "Requisito de Guarda-corpo"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -10151,9 +10800,10 @@ Ontologia:
         classe: BR.A.Guarda.Corpo
         Fatos:
           é.pertencente.a: "BR_Req_de_GuardaC"
+          é.fase: "BR_Fase0"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F0 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          ids.descrição: "Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCRAILING"
           ids.entidade.tipo: "[ GUARDRAIL : HANDRAIL ]"
@@ -10163,7 +10813,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_GUC_042"
           ids.nome: "Requisito de Guarda-corpo"
-          req.instrução: "Em Fase: F0 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          fase: "F0"
+          req.instrução: "Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
           objeto: "Requisito de Guarda-corpo"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -10172,9 +10823,10 @@ Ontologia:
         classe: BR.A.Guarda.Corpo
         Fatos:
           é.pertencente.a: "BR_Req_de_GuardaC"
+          é.fase: "BR_Fase3"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F3 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          ids.descrição: "Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCRAILING"
           ids.entidade.tipo: "[ GUARDRAIL : HANDRAIL ]"
@@ -10184,7 +10836,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_GUC_043"
           ids.nome: "Requisito de Guarda-corpo"
-          req.instrução: "Em Fase: F3 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          fase: "F3"
+          req.instrução: "Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
           objeto: "Requisito de Guarda-corpo"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -10193,9 +10846,10 @@ Ontologia:
         classe: BR.A.Guarda.Corpo
         Fatos:
           é.pertencente.a: "BR_Req_de_GuardaC"
+          é.fase: "BR_Fase4"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F4 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          ids.descrição: "Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCRAILING"
           ids.entidade.tipo: "[ GUARDRAIL : HANDRAIL ]"
@@ -10205,7 +10859,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_GUC_044"
           ids.nome: "Requisito de Guarda-corpo"
-          req.instrução: "Em Fase: F4 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          fase: "F4"
+          req.instrução: "Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
           objeto: "Requisito de Guarda-corpo"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -10214,9 +10869,10 @@ Ontologia:
         classe: BR.A.Guarda.Corpo
         Fatos:
           é.pertencente.a: "BR_Req_de_GuardaC"
+          é.fase: "BR_Fase5"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F5 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          ids.descrição: "Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCRAILING"
           ids.entidade.tipo: "[ GUARDRAIL : HANDRAIL ]"
@@ -10226,7 +10882,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_GUC_045"
           ids.nome: "Requisito de Guarda-corpo"
-          req.instrução: "Em Fase: F5 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          fase: "F5"
+          req.instrução: "Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
           objeto: "Requisito de Guarda-corpo"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -10235,9 +10892,10 @@ Ontologia:
         classe: BR.A.Guarda.Corpo
         Fatos:
           é.pertencente.a: "BR_Req_de_GuardaC"
+          é.fase: "BR_Fase6"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F6 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          ids.descrição: "Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCRAILING"
           ids.entidade.tipo: "[ GUARDRAIL : HANDRAIL ]"
@@ -10247,7 +10905,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_GUC_046"
           ids.nome: "Requisito de Guarda-corpo"
-          req.instrução: "Em Fase: F6 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          fase: "F6"
+          req.instrução: "Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
           objeto: "Requisito de Guarda-corpo"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -10256,9 +10915,10 @@ Ontologia:
         classe: BR.A.Guarda.Corpo
         Fatos:
           é.pertencente.a: "BR_Req_de_GuardaC"
+          é.fase: "BR_Fase7"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F7 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          ids.descrição: "Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCRAILING"
           ids.entidade.tipo: "[ GUARDRAIL : HANDRAIL ]"
@@ -10268,7 +10928,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_GUC_047"
           ids.nome: "Requisito de Guarda-corpo"
-          req.instrução: "Em Fase: F7 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          fase: "F7"
+          req.instrução: "Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
           objeto: "Requisito de Guarda-corpo"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -10277,9 +10938,10 @@ Ontologia:
         classe: BR.A.Guarda.Corpo
         Fatos:
           é.pertencente.a: "BR_Req_de_GuardaC"
+          é.fase: "BR_Fase3"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F3 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Height."
+          ids.descrição: "Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Height."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCRAILING"
           ids.entidade.tipo: "[ GUARDRAIL : HANDRAIL ]"
@@ -10288,7 +10950,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_GUC_048"
           ids.nome: "Requisito de Guarda-corpo"
-          req.instrução: "Em Fase: F3 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Height."
+          fase: "F3"
+          req.instrução: "Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Height."
           req.pset: "Pset_RailingCommon"
           req.propriedade.nome: "Height"
           req.propriedade.tipo: "IFCPOSITIVELENGTHMEASURE"
@@ -10301,9 +10964,10 @@ Ontologia:
         classe: BR.A.Guarda.Corpo
         Fatos:
           é.pertencente.a: "BR_Req_de_GuardaC"
+          é.fase: "BR_Fase4"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F4 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Height."
+          ids.descrição: "Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Height."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCRAILING"
           ids.entidade.tipo: "[ GUARDRAIL : HANDRAIL ]"
@@ -10312,7 +10976,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_GUC_049"
           ids.nome: "Requisito de Guarda-corpo"
-          req.instrução: "Em Fase: F4 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Height."
+          fase: "F4"
+          req.instrução: "Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Height."
           req.pset: "Pset_RailingCommon"
           req.propriedade.nome: "Height"
           req.propriedade.tipo: "IFCPOSITIVELENGTHMEASURE"
@@ -10325,9 +10990,10 @@ Ontologia:
         classe: BR.A.Guarda.Corpo
         Fatos:
           é.pertencente.a: "BR_Req_de_GuardaC"
+          é.fase: "BR_Fase5"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F5 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Height."
+          ids.descrição: "Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Height."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCRAILING"
           ids.entidade.tipo: "[ GUARDRAIL : HANDRAIL ]"
@@ -10336,7 +11002,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_GUC_050"
           ids.nome: "Requisito de Guarda-corpo"
-          req.instrução: "Em Fase: F5 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Height."
+          fase: "F5"
+          req.instrução: "Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Height."
           req.pset: "Pset_RailingCommon"
           req.propriedade.nome: "Height"
           req.propriedade.tipo: "IFCPOSITIVELENGTHMEASURE"
@@ -10349,9 +11016,10 @@ Ontologia:
         classe: BR.A.Guarda.Corpo
         Fatos:
           é.pertencente.a: "BR_Req_de_GuardaC"
+          é.fase: "BR_Fase6"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F6 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Height."
+          ids.descrição: "Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Height."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCRAILING"
           ids.entidade.tipo: "[ GUARDRAIL : HANDRAIL ]"
@@ -10360,7 +11028,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_GUC_051"
           ids.nome: "Requisito de Guarda-corpo"
-          req.instrução: "Em Fase: F6 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Height."
+          fase: "F6"
+          req.instrução: "Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Height."
           req.pset: "Pset_RailingCommon"
           req.propriedade.nome: "Height"
           req.propriedade.tipo: "IFCPOSITIVELENGTHMEASURE"
@@ -10373,9 +11042,10 @@ Ontologia:
         classe: BR.A.Guarda.Corpo
         Fatos:
           é.pertencente.a: "BR_Req_de_GuardaC"
+          é.fase: "BR_Fase3"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F3 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Length."
+          ids.descrição: "Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Length."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCRAILING"
           ids.entidade.tipo: "[ GUARDRAIL : HANDRAIL ]"
@@ -10384,7 +11054,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_GUC_052"
           ids.nome: "Requisito de Guarda-corpo"
-          req.instrução: "Em Fase: F3 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Length."
+          fase: "F3"
+          req.instrução: "Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Length."
           req.pset: "Qto_RailingBaseQuantities"
           req.propriedade.nome: "Length"
           req.propriedade.tipo: "IFCLENGTHMEASURE"
@@ -10397,9 +11068,10 @@ Ontologia:
         classe: BR.A.Guarda.Corpo
         Fatos:
           é.pertencente.a: "BR_Req_de_GuardaC"
+          é.fase: "BR_Fase4"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F4 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Length."
+          ids.descrição: "Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Length."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCRAILING"
           ids.entidade.tipo: "[ GUARDRAIL : HANDRAIL ]"
@@ -10408,7 +11080,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_GUC_053"
           ids.nome: "Requisito de Guarda-corpo"
-          req.instrução: "Em Fase: F4 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Length."
+          fase: "F4"
+          req.instrução: "Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Length."
           req.pset: "Qto_RailingBaseQuantities"
           req.propriedade.nome: "Length"
           req.propriedade.tipo: "IFCLENGTHMEASURE"
@@ -10421,9 +11094,10 @@ Ontologia:
         classe: BR.A.Guarda.Corpo
         Fatos:
           é.pertencente.a: "BR_Req_de_GuardaC"
+          é.fase: "BR_Fase5"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F5 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Length."
+          ids.descrição: "Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Length."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCRAILING"
           ids.entidade.tipo: "[ GUARDRAIL : HANDRAIL ]"
@@ -10432,7 +11106,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_GUC_054"
           ids.nome: "Requisito de Guarda-corpo"
-          req.instrução: "Em Fase: F5 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Length."
+          fase: "F5"
+          req.instrução: "Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Length."
           req.pset: "Qto_RailingBaseQuantities"
           req.propriedade.nome: "Length"
           req.propriedade.tipo: "IFCLENGTHMEASURE"
@@ -10445,9 +11120,10 @@ Ontologia:
         classe: BR.A.Guarda.Corpo
         Fatos:
           é.pertencente.a: "BR_Req_de_GuardaC"
+          é.fase: "BR_Fase6"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F6 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Length."
+          ids.descrição: "Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Length."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCRAILING"
           ids.entidade.tipo: "[ GUARDRAIL : HANDRAIL ]"
@@ -10456,7 +11132,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_GUC_055"
           ids.nome: "Requisito de Guarda-corpo"
-          req.instrução: "Em Fase: F6 - Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Length."
+          fase: "F6"
+          req.instrução: "Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Length."
           req.pset: "Qto_RailingBaseQuantities"
           req.propriedade.nome: "Length"
           req.propriedade.tipo: "IFCLENGTHMEASURE"
@@ -10485,9 +11162,10 @@ Ontologia:
         classe: BR.A.Janela
         Fatos:
           é.pertencente.a: "BR_Req_de_Janela"
+          é.fase: "BR_Fase3"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F3 - Código: A-03 - Objeto: Janela IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
+          ids.descrição: "Código: A-03 - Objeto: Janela IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCWINDOW"
           ids.entidade.tipo: "[ WINDOW ]"
@@ -10496,7 +11174,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_JAN_001"
           ids.nome: "Requisito de Janela"
-          req.instrução: "Em Fase: F3 - Código: A-03 - Objeto: Janela IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
+          fase: "F3"
+          req.instrução: "Código: A-03 - Objeto: Janela IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
           req.pset: "CPset_ArquiteturaCustomizados"
           req.propriedade.nome: "CodigoEAP"
           req.propriedade.tipo: "IFCLABEL"
@@ -10509,9 +11188,10 @@ Ontologia:
         classe: BR.A.Janela
         Fatos:
           é.pertencente.a: "BR_Req_de_Janela"
+          é.fase: "BR_Fase4"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F4 - Código: A-03 - Objeto: Janela IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
+          ids.descrição: "Código: A-03 - Objeto: Janela IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCWINDOW"
           ids.entidade.tipo: "[ WINDOW ]"
@@ -10520,7 +11200,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_JAN_002"
           ids.nome: "Requisito de Janela"
-          req.instrução: "Em Fase: F4 - Código: A-03 - Objeto: Janela IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
+          fase: "F4"
+          req.instrução: "Código: A-03 - Objeto: Janela IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
           req.pset: "CPset_ArquiteturaCustomizados"
           req.propriedade.nome: "CodigoEAP"
           req.propriedade.tipo: "IFCLABEL"
@@ -10533,9 +11214,10 @@ Ontologia:
         classe: BR.A.Janela
         Fatos:
           é.pertencente.a: "BR_Req_de_Janela"
+          é.fase: "BR_Fase5"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F5 - Código: A-03 - Objeto: Janela IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
+          ids.descrição: "Código: A-03 - Objeto: Janela IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCWINDOW"
           ids.entidade.tipo: "[ WINDOW ]"
@@ -10544,7 +11226,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_JAN_003"
           ids.nome: "Requisito de Janela"
-          req.instrução: "Em Fase: F5 - Código: A-03 - Objeto: Janela IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
+          fase: "F5"
+          req.instrução: "Código: A-03 - Objeto: Janela IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
           req.pset: "CPset_ArquiteturaCustomizados"
           req.propriedade.nome: "CodigoEAP"
           req.propriedade.tipo: "IFCLABEL"
@@ -10557,9 +11240,10 @@ Ontologia:
         classe: BR.A.Janela
         Fatos:
           é.pertencente.a: "BR_Req_de_Janela"
+          é.fase: "BR_Fase5"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F5 - Código: A-03 - Objeto: Janela IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
+          ids.descrição: "Código: A-03 - Objeto: Janela IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCWINDOW"
           ids.entidade.tipo: "[ WINDOW ]"
@@ -10568,7 +11252,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_JAN_004"
           ids.nome: "Requisito de Janela"
-          req.instrução: "Em Fase: F5 - Código: A-03 - Objeto: Janela IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
+          fase: "F5"
+          req.instrução: "Código: A-03 - Objeto: Janela IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
           req.pset: "CPset_ArquiteturaCustomizados"
           req.propriedade.nome: "StatusExecucao"
           req.propriedade.tipo: "IFCLABEL"
@@ -10581,9 +11266,10 @@ Ontologia:
         classe: BR.A.Janela
         Fatos:
           é.pertencente.a: "BR_Req_de_Janela"
+          é.fase: "BR_Fase5"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F5 - Código: A-03 - Objeto: Janela IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
+          ids.descrição: "Código: A-03 - Objeto: Janela IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCWINDOW"
           ids.entidade.tipo: "[ WINDOW ]"
@@ -10592,7 +11278,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_JAN_005"
           ids.nome: "Requisito de Janela"
-          req.instrução: "Em Fase: F5 - Código: A-03 - Objeto: Janela IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
+          fase: "F5"
+          req.instrução: "Código: A-03 - Objeto: Janela IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
           req.pset: "CPset_ArquiteturaCustomizados"
           req.propriedade.nome: "DataConclusao"
           req.propriedade.tipo: "IFCLABEL"
@@ -10605,9 +11292,10 @@ Ontologia:
         classe: BR.A.Janela
         Fatos:
           é.pertencente.a: "BR_Req_de_Janela"
+          é.fase: "BR_Fase6"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F6 - Código: A-03 - Objeto: Janela IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
+          ids.descrição: "Código: A-03 - Objeto: Janela IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCWINDOW"
           ids.entidade.tipo: "[ WINDOW ]"
@@ -10616,7 +11304,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_JAN_006"
           ids.nome: "Requisito de Janela"
-          req.instrução: "Em Fase: F6 - Código: A-03 - Objeto: Janela IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
+          fase: "F6"
+          req.instrução: "Código: A-03 - Objeto: Janela IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
           req.pset: "CPset_ArquiteturaCustomizados"
           req.propriedade.nome: "CodigoEAP"
           req.propriedade.tipo: "IFCLABEL"
@@ -10629,9 +11318,10 @@ Ontologia:
         classe: BR.A.Janela
         Fatos:
           é.pertencente.a: "BR_Req_de_Janela"
+          é.fase: "BR_Fase6"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F6 - Código: A-03 - Objeto: Janela IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
+          ids.descrição: "Código: A-03 - Objeto: Janela IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCWINDOW"
           ids.entidade.tipo: "[ WINDOW ]"
@@ -10640,7 +11330,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_JAN_007"
           ids.nome: "Requisito de Janela"
-          req.instrução: "Em Fase: F6 - Código: A-03 - Objeto: Janela IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
+          fase: "F6"
+          req.instrução: "Código: A-03 - Objeto: Janela IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
           req.pset: "CPset_ArquiteturaCustomizados"
           req.propriedade.nome: "StatusExecucao"
           req.propriedade.tipo: "IFCLABEL"
@@ -10653,9 +11344,10 @@ Ontologia:
         classe: BR.A.Janela
         Fatos:
           é.pertencente.a: "BR_Req_de_Janela"
+          é.fase: "BR_Fase6"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F6 - Código: A-03 - Objeto: Janela IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
+          ids.descrição: "Código: A-03 - Objeto: Janela IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCWINDOW"
           ids.entidade.tipo: "[ WINDOW ]"
@@ -10664,7 +11356,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_JAN_008"
           ids.nome: "Requisito de Janela"
-          req.instrução: "Em Fase: F6 - Código: A-03 - Objeto: Janela IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
+          fase: "F6"
+          req.instrução: "Código: A-03 - Objeto: Janela IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
           req.pset: "CPset_ArquiteturaCustomizados"
           req.propriedade.nome: "DataConclusao"
           req.propriedade.tipo: "IFCLABEL"
@@ -10677,9 +11370,10 @@ Ontologia:
         classe: BR.A.Janela
         Fatos:
           é.pertencente.a: "BR_Req_de_Janela"
+          é.fase: "BR_Fase0"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F0 - Código: A-03 - Objeto: Janela Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          ids.descrição: "Código: A-03 - Objeto: Janela Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCWINDOW"
           ids.entidade.tipo: "[ WINDOW ]"
@@ -10689,7 +11383,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_JAN_009"
           ids.nome: "Requisito de Janela"
-          req.instrução: "Em Fase: F0 - Código: A-03 - Objeto: Janela Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          fase: "F0"
+          req.instrução: "Código: A-03 - Objeto: Janela Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
           objeto: "Requisito de Janela"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -10698,9 +11393,10 @@ Ontologia:
         classe: BR.A.Janela
         Fatos:
           é.pertencente.a: "BR_Req_de_Janela"
+          é.fase: "BR_Fase0"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F0 - Código: A-03 - Objeto: Janela - Requisito: Atributo exigido."
+          ids.descrição: "Código: A-03 - Objeto: Janela - Requisito: Atributo exigido."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCWINDOW"
           ids.entidade.tipo: "[ WINDOW ]"
@@ -10711,7 +11407,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_JAN_010"
           ids.nome: "Requisito de Janela"
-          req.instrução: "Em Fase: F0 - Código: A-03 - Objeto: Janela - Requisito: Atributo exigido."
+          fase: "F0"
+          req.instrução: "Código: A-03 - Objeto: Janela - Requisito: Atributo exigido."
           objeto: "Requisito de Janela"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -10720,9 +11417,10 @@ Ontologia:
         classe: BR.A.Janela
         Fatos:
           é.pertencente.a: "BR_Req_de_Janela"
+          é.fase: "BR_Fase0"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F0 - Código: A-03 - Objeto: Janela - Requisito: Atributo exigido."
+          ids.descrição: "Código: A-03 - Objeto: Janela - Requisito: Atributo exigido."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCWINDOW"
           ids.entidade.tipo: "[ WINDOW ]"
@@ -10733,7 +11431,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_JAN_011"
           ids.nome: "Requisito de Janela"
-          req.instrução: "Em Fase: F0 - Código: A-03 - Objeto: Janela - Requisito: Atributo exigido."
+          fase: "F0"
+          req.instrução: "Código: A-03 - Objeto: Janela - Requisito: Atributo exigido."
           objeto: "Requisito de Janela"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -10742,9 +11441,10 @@ Ontologia:
         classe: BR.A.Janela
         Fatos:
           é.pertencente.a: "BR_Req_de_Janela"
+          é.fase: "BR_Fase2"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F2 - Código: A-03 - Objeto: Janela Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          ids.descrição: "Código: A-03 - Objeto: Janela Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCWINDOW"
           ids.entidade.tipo: "[ WINDOW ]"
@@ -10754,7 +11454,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_JAN_012"
           ids.nome: "Requisito de Janela"
-          req.instrução: "Em Fase: F2 - Código: A-03 - Objeto: Janela Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          fase: "F2"
+          req.instrução: "Código: A-03 - Objeto: Janela Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
           objeto: "Requisito de Janela"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -10763,9 +11464,10 @@ Ontologia:
         classe: BR.A.Janela
         Fatos:
           é.pertencente.a: "BR_Req_de_Janela"
+          é.fase: "BR_Fase2"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F2 - Código: A-03 - Objeto: Janela - Requisito: Atributo exigido."
+          ids.descrição: "Código: A-03 - Objeto: Janela - Requisito: Atributo exigido."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCWINDOW"
           ids.entidade.tipo: "[ WINDOW ]"
@@ -10776,7 +11478,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_JAN_013"
           ids.nome: "Requisito de Janela"
-          req.instrução: "Em Fase: F2 - Código: A-03 - Objeto: Janela - Requisito: Atributo exigido."
+          fase: "F2"
+          req.instrução: "Código: A-03 - Objeto: Janela - Requisito: Atributo exigido."
           objeto: "Requisito de Janela"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -10785,9 +11488,10 @@ Ontologia:
         classe: BR.A.Janela
         Fatos:
           é.pertencente.a: "BR_Req_de_Janela"
+          é.fase: "BR_Fase3"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F3 - Código: A-03 - Objeto: Janela Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          ids.descrição: "Código: A-03 - Objeto: Janela Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCWINDOW"
           ids.entidade.tipo: "[ WINDOW ]"
@@ -10797,7 +11501,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_JAN_014"
           ids.nome: "Requisito de Janela"
-          req.instrução: "Em Fase: F3 - Código: A-03 - Objeto: Janela Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          fase: "F3"
+          req.instrução: "Código: A-03 - Objeto: Janela Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
           objeto: "Requisito de Janela"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -10806,9 +11511,10 @@ Ontologia:
         classe: BR.A.Janela
         Fatos:
           é.pertencente.a: "BR_Req_de_Janela"
+          é.fase: "BR_Fase3"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F3 - Código: A-03 - Objeto: Janela - Requisito: Atributo exigido."
+          ids.descrição: "Código: A-03 - Objeto: Janela - Requisito: Atributo exigido."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCWINDOW"
           ids.entidade.tipo: "[ WINDOW ]"
@@ -10819,7 +11525,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_JAN_015"
           ids.nome: "Requisito de Janela"
-          req.instrução: "Em Fase: F3 - Código: A-03 - Objeto: Janela - Requisito: Atributo exigido."
+          fase: "F3"
+          req.instrução: "Código: A-03 - Objeto: Janela - Requisito: Atributo exigido."
           objeto: "Requisito de Janela"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -10828,9 +11535,10 @@ Ontologia:
         classe: BR.A.Janela
         Fatos:
           é.pertencente.a: "BR_Req_de_Janela"
+          é.fase: "BR_Fase3"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F3 - Código: A-03 - Objeto: Janela - Requisito: Atributo exigido."
+          ids.descrição: "Código: A-03 - Objeto: Janela - Requisito: Atributo exigido."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCWINDOW"
           ids.entidade.tipo: "[ WINDOW ]"
@@ -10841,7 +11549,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_JAN_016"
           ids.nome: "Requisito de Janela"
-          req.instrução: "Em Fase: F3 - Código: A-03 - Objeto: Janela - Requisito: Atributo exigido."
+          fase: "F3"
+          req.instrução: "Código: A-03 - Objeto: Janela - Requisito: Atributo exigido."
           objeto: "Requisito de Janela"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -10850,9 +11559,10 @@ Ontologia:
         classe: BR.A.Janela
         Fatos:
           é.pertencente.a: "BR_Req_de_Janela"
+          é.fase: "BR_Fase4"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F4 - Código: A-03 - Objeto: Janela Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          ids.descrição: "Código: A-03 - Objeto: Janela Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCWINDOW"
           ids.entidade.tipo: "[ WINDOW ]"
@@ -10862,7 +11572,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_JAN_017"
           ids.nome: "Requisito de Janela"
-          req.instrução: "Em Fase: F4 - Código: A-03 - Objeto: Janela Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          fase: "F4"
+          req.instrução: "Código: A-03 - Objeto: Janela Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
           objeto: "Requisito de Janela"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -10871,9 +11582,10 @@ Ontologia:
         classe: BR.A.Janela
         Fatos:
           é.pertencente.a: "BR_Req_de_Janela"
+          é.fase: "BR_Fase4"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F4 - Código: A-03 - Objeto: Janela - Requisito: Atributo exigido."
+          ids.descrição: "Código: A-03 - Objeto: Janela - Requisito: Atributo exigido."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCWINDOW"
           ids.entidade.tipo: "[ WINDOW ]"
@@ -10884,7 +11596,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_JAN_018"
           ids.nome: "Requisito de Janela"
-          req.instrução: "Em Fase: F4 - Código: A-03 - Objeto: Janela - Requisito: Atributo exigido."
+          fase: "F4"
+          req.instrução: "Código: A-03 - Objeto: Janela - Requisito: Atributo exigido."
           objeto: "Requisito de Janela"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -10893,9 +11606,10 @@ Ontologia:
         classe: BR.A.Janela
         Fatos:
           é.pertencente.a: "BR_Req_de_Janela"
+          é.fase: "BR_Fase4"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F4 - Código: A-03 - Objeto: Janela - Requisito: Atributo exigido."
+          ids.descrição: "Código: A-03 - Objeto: Janela - Requisito: Atributo exigido."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCWINDOW"
           ids.entidade.tipo: "[ WINDOW ]"
@@ -10906,7 +11620,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_JAN_019"
           ids.nome: "Requisito de Janela"
-          req.instrução: "Em Fase: F4 - Código: A-03 - Objeto: Janela - Requisito: Atributo exigido."
+          fase: "F4"
+          req.instrução: "Código: A-03 - Objeto: Janela - Requisito: Atributo exigido."
           objeto: "Requisito de Janela"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -10915,9 +11630,10 @@ Ontologia:
         classe: BR.A.Janela
         Fatos:
           é.pertencente.a: "BR_Req_de_Janela"
+          é.fase: "BR_Fase5"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F5 - Código: A-03 - Objeto: Janela Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          ids.descrição: "Código: A-03 - Objeto: Janela Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCWINDOW"
           ids.entidade.tipo: "[ WINDOW ]"
@@ -10927,7 +11643,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_JAN_020"
           ids.nome: "Requisito de Janela"
-          req.instrução: "Em Fase: F5 - Código: A-03 - Objeto: Janela Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          fase: "F5"
+          req.instrução: "Código: A-03 - Objeto: Janela Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
           objeto: "Requisito de Janela"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -10936,9 +11653,10 @@ Ontologia:
         classe: BR.A.Janela
         Fatos:
           é.pertencente.a: "BR_Req_de_Janela"
+          é.fase: "BR_Fase5"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F5 - Código: A-03 - Objeto: Janela - Requisito: Atributo exigido."
+          ids.descrição: "Código: A-03 - Objeto: Janela - Requisito: Atributo exigido."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCWINDOW"
           ids.entidade.tipo: "[ WINDOW ]"
@@ -10949,7 +11667,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_JAN_021"
           ids.nome: "Requisito de Janela"
-          req.instrução: "Em Fase: F5 - Código: A-03 - Objeto: Janela - Requisito: Atributo exigido."
+          fase: "F5"
+          req.instrução: "Código: A-03 - Objeto: Janela - Requisito: Atributo exigido."
           objeto: "Requisito de Janela"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -10958,9 +11677,10 @@ Ontologia:
         classe: BR.A.Janela
         Fatos:
           é.pertencente.a: "BR_Req_de_Janela"
+          é.fase: "BR_Fase5"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F5 - Código: A-03 - Objeto: Janela - Requisito: Atributo exigido."
+          ids.descrição: "Código: A-03 - Objeto: Janela - Requisito: Atributo exigido."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCWINDOW"
           ids.entidade.tipo: "[ WINDOW ]"
@@ -10971,7 +11691,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_JAN_022"
           ids.nome: "Requisito de Janela"
-          req.instrução: "Em Fase: F5 - Código: A-03 - Objeto: Janela - Requisito: Atributo exigido."
+          fase: "F5"
+          req.instrução: "Código: A-03 - Objeto: Janela - Requisito: Atributo exigido."
           objeto: "Requisito de Janela"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -10980,9 +11701,10 @@ Ontologia:
         classe: BR.A.Janela
         Fatos:
           é.pertencente.a: "BR_Req_de_Janela"
+          é.fase: "BR_Fase6"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F6 - Código: A-03 - Objeto: Janela Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          ids.descrição: "Código: A-03 - Objeto: Janela Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCWINDOW"
           ids.entidade.tipo: "[ WINDOW ]"
@@ -10992,7 +11714,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_JAN_023"
           ids.nome: "Requisito de Janela"
-          req.instrução: "Em Fase: F6 - Código: A-03 - Objeto: Janela Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          fase: "F6"
+          req.instrução: "Código: A-03 - Objeto: Janela Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
           objeto: "Requisito de Janela"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -11001,9 +11724,10 @@ Ontologia:
         classe: BR.A.Janela
         Fatos:
           é.pertencente.a: "BR_Req_de_Janela"
+          é.fase: "BR_Fase6"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F6 - Código: A-03 - Objeto: Janela - Requisito: Atributo exigido."
+          ids.descrição: "Código: A-03 - Objeto: Janela - Requisito: Atributo exigido."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCWINDOW"
           ids.entidade.tipo: "[ WINDOW ]"
@@ -11014,7 +11738,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_JAN_024"
           ids.nome: "Requisito de Janela"
-          req.instrução: "Em Fase: F6 - Código: A-03 - Objeto: Janela - Requisito: Atributo exigido."
+          fase: "F6"
+          req.instrução: "Código: A-03 - Objeto: Janela - Requisito: Atributo exigido."
           objeto: "Requisito de Janela"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -11023,9 +11748,10 @@ Ontologia:
         classe: BR.A.Janela
         Fatos:
           é.pertencente.a: "BR_Req_de_Janela"
+          é.fase: "BR_Fase6"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F6 - Código: A-03 - Objeto: Janela - Requisito: Atributo exigido."
+          ids.descrição: "Código: A-03 - Objeto: Janela - Requisito: Atributo exigido."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCWINDOW"
           ids.entidade.tipo: "[ WINDOW ]"
@@ -11036,7 +11762,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_JAN_025"
           ids.nome: "Requisito de Janela"
-          req.instrução: "Em Fase: F6 - Código: A-03 - Objeto: Janela - Requisito: Atributo exigido."
+          fase: "F6"
+          req.instrução: "Código: A-03 - Objeto: Janela - Requisito: Atributo exigido."
           objeto: "Requisito de Janela"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -11045,9 +11772,10 @@ Ontologia:
         classe: BR.A.Janela
         Fatos:
           é.pertencente.a: "BR_Req_de_Janela"
+          é.fase: "BR_Fase7"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F7 - Código: A-03 - Objeto: Janela Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          ids.descrição: "Código: A-03 - Objeto: Janela Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCWINDOW"
           ids.entidade.tipo: "[ WINDOW ]"
@@ -11057,7 +11785,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_JAN_026"
           ids.nome: "Requisito de Janela"
-          req.instrução: "Em Fase: F7 - Código: A-03 - Objeto: Janela Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          fase: "F7"
+          req.instrução: "Código: A-03 - Objeto: Janela Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
           objeto: "Requisito de Janela"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -11066,9 +11795,10 @@ Ontologia:
         classe: BR.A.Janela
         Fatos:
           é.pertencente.a: "BR_Req_de_Janela"
+          é.fase: "BR_Fase7"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F7 - Código: A-03 - Objeto: Janela - Requisito: Atributo exigido."
+          ids.descrição: "Código: A-03 - Objeto: Janela - Requisito: Atributo exigido."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCWINDOW"
           ids.entidade.tipo: "[ WINDOW ]"
@@ -11079,7 +11809,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_JAN_027"
           ids.nome: "Requisito de Janela"
-          req.instrução: "Em Fase: F7 - Código: A-03 - Objeto: Janela - Requisito: Atributo exigido."
+          fase: "F7"
+          req.instrução: "Código: A-03 - Objeto: Janela - Requisito: Atributo exigido."
           objeto: "Requisito de Janela"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -11088,9 +11819,10 @@ Ontologia:
         classe: BR.A.Janela
         Fatos:
           é.pertencente.a: "BR_Req_de_Janela"
+          é.fase: "BR_Fase7"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F7 - Código: A-03 - Objeto: Janela - Requisito: Atributo exigido."
+          ids.descrição: "Código: A-03 - Objeto: Janela - Requisito: Atributo exigido."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCWINDOW"
           ids.entidade.tipo: "[ WINDOW ]"
@@ -11101,7 +11833,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_JAN_028"
           ids.nome: "Requisito de Janela"
-          req.instrução: "Em Fase: F7 - Código: A-03 - Objeto: Janela - Requisito: Atributo exigido."
+          fase: "F7"
+          req.instrução: "Código: A-03 - Objeto: Janela - Requisito: Atributo exigido."
           objeto: "Requisito de Janela"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -11110,9 +11843,10 @@ Ontologia:
         classe: BR.A.Janela
         Fatos:
           é.pertencente.a: "BR_Req_de_Janela"
+          é.fase: "BR_Fase0"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F0 - Código: A-03 - Objeto: Janela - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          ids.descrição: "Código: A-03 - Objeto: Janela - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCWINDOW"
           ids.entidade.tipo: "[ WINDOW ]"
@@ -11123,7 +11857,8 @@ Ontologia:
           req.classificação.código: "Regex"
           ids.id: "BIM_BR - Req_JAN_029"
           ids.nome: "Requisito de Janela"
-          req.instrução: "Em Fase: F0 - Código: A-03 - Objeto: Janela - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          fase: "F0"
+          req.instrução: "Código: A-03 - Objeto: Janela - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
           objeto: "Requisito de Janela"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -11132,9 +11867,10 @@ Ontologia:
         classe: BR.A.Janela
         Fatos:
           é.pertencente.a: "BR_Req_de_Janela"
+          é.fase: "BR_Fase3"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F3 - Código: A-03 - Objeto: Janela - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          ids.descrição: "Código: A-03 - Objeto: Janela - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCWINDOW"
           ids.entidade.tipo: "[ WINDOW ]"
@@ -11145,7 +11881,8 @@ Ontologia:
           req.classificação.código: "Regex"
           ids.id: "BIM_BR - Req_JAN_030"
           ids.nome: "Requisito de Janela"
-          req.instrução: "Em Fase: F3 - Código: A-03 - Objeto: Janela - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          fase: "F3"
+          req.instrução: "Código: A-03 - Objeto: Janela - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
           objeto: "Requisito de Janela"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -11154,9 +11891,10 @@ Ontologia:
         classe: BR.A.Janela
         Fatos:
           é.pertencente.a: "BR_Req_de_Janela"
+          é.fase: "BR_Fase4"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F4 - Código: A-03 - Objeto: Janela - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          ids.descrição: "Código: A-03 - Objeto: Janela - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCWINDOW"
           ids.entidade.tipo: "[ WINDOW ]"
@@ -11167,7 +11905,8 @@ Ontologia:
           req.classificação.código: "Regex"
           ids.id: "BIM_BR - Req_JAN_031"
           ids.nome: "Requisito de Janela"
-          req.instrução: "Em Fase: F4 - Código: A-03 - Objeto: Janela - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          fase: "F4"
+          req.instrução: "Código: A-03 - Objeto: Janela - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
           objeto: "Requisito de Janela"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -11176,9 +11915,10 @@ Ontologia:
         classe: BR.A.Janela
         Fatos:
           é.pertencente.a: "BR_Req_de_Janela"
+          é.fase: "BR_Fase5"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F5 - Código: A-03 - Objeto: Janela - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          ids.descrição: "Código: A-03 - Objeto: Janela - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCWINDOW"
           ids.entidade.tipo: "[ WINDOW ]"
@@ -11189,7 +11929,8 @@ Ontologia:
           req.classificação.código: "Regex"
           ids.id: "BIM_BR - Req_JAN_032"
           ids.nome: "Requisito de Janela"
-          req.instrução: "Em Fase: F5 - Código: A-03 - Objeto: Janela - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          fase: "F5"
+          req.instrução: "Código: A-03 - Objeto: Janela - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
           objeto: "Requisito de Janela"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -11198,9 +11939,10 @@ Ontologia:
         classe: BR.A.Janela
         Fatos:
           é.pertencente.a: "BR_Req_de_Janela"
+          é.fase: "BR_Fase6"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F6 - Código: A-03 - Objeto: Janela - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          ids.descrição: "Código: A-03 - Objeto: Janela - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCWINDOW"
           ids.entidade.tipo: "[ WINDOW ]"
@@ -11211,7 +11953,8 @@ Ontologia:
           req.classificação.código: "Regex"
           ids.id: "BIM_BR - Req_JAN_033"
           ids.nome: "Requisito de Janela"
-          req.instrução: "Em Fase: F6 - Código: A-03 - Objeto: Janela - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          fase: "F6"
+          req.instrução: "Código: A-03 - Objeto: Janela - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
           objeto: "Requisito de Janela"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -11220,9 +11963,10 @@ Ontologia:
         classe: BR.A.Janela
         Fatos:
           é.pertencente.a: "BR_Req_de_Janela"
+          é.fase: "BR_Fase7"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F7 - Código: A-03 - Objeto: Janela - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          ids.descrição: "Código: A-03 - Objeto: Janela - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCWINDOW"
           ids.entidade.tipo: "[ WINDOW ]"
@@ -11233,7 +11977,8 @@ Ontologia:
           req.classificação.código: "Regex"
           ids.id: "BIM_BR - Req_JAN_034"
           ids.nome: "Requisito de Janela"
-          req.instrução: "Em Fase: F7 - Código: A-03 - Objeto: Janela - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          fase: "F7"
+          req.instrução: "Código: A-03 - Objeto: Janela - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
           objeto: "Requisito de Janela"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -11242,9 +11987,10 @@ Ontologia:
         classe: BR.A.Janela
         Fatos:
           é.pertencente.a: "BR_Req_de_Janela"
+          é.fase: "BR_Fase0"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F0 - Código: A-03 - Objeto: Janela - Requisito: Parte de Andar."
+          ids.descrição: "Código: A-03 - Objeto: Janela - Requisito: Parte de Andar."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCWINDOW"
           ids.entidade.tipo: "[ WINDOW ]"
@@ -11255,7 +12001,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_JAN_035"
           ids.nome: "Requisito de Janela"
-          req.instrução: "Em Fase: F0 - Código: A-03 - Objeto: Janela - Requisito: Parte de Andar."
+          fase: "F0"
+          req.instrução: "Código: A-03 - Objeto: Janela - Requisito: Parte de Andar."
           objeto: "Requisito de Janela"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -11264,9 +12011,10 @@ Ontologia:
         classe: BR.A.Janela
         Fatos:
           é.pertencente.a: "BR_Req_de_Janela"
+          é.fase: "BR_Fase2"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F2 - Código: A-03 - Objeto: Janela - Requisito: Parte de Andar."
+          ids.descrição: "Código: A-03 - Objeto: Janela - Requisito: Parte de Andar."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCWINDOW"
           ids.entidade.tipo: "[ WINDOW ]"
@@ -11277,7 +12025,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_JAN_036"
           ids.nome: "Requisito de Janela"
-          req.instrução: "Em Fase: F2 - Código: A-03 - Objeto: Janela - Requisito: Parte de Andar."
+          fase: "F2"
+          req.instrução: "Código: A-03 - Objeto: Janela - Requisito: Parte de Andar."
           objeto: "Requisito de Janela"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -11286,9 +12035,10 @@ Ontologia:
         classe: BR.A.Janela
         Fatos:
           é.pertencente.a: "BR_Req_de_Janela"
+          é.fase: "BR_Fase3"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F3 - Código: A-03 - Objeto: Janela - Requisito: Parte de Andar."
+          ids.descrição: "Código: A-03 - Objeto: Janela - Requisito: Parte de Andar."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCWINDOW"
           ids.entidade.tipo: "[ WINDOW ]"
@@ -11299,7 +12049,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_JAN_037"
           ids.nome: "Requisito de Janela"
-          req.instrução: "Em Fase: F3 - Código: A-03 - Objeto: Janela - Requisito: Parte de Andar."
+          fase: "F3"
+          req.instrução: "Código: A-03 - Objeto: Janela - Requisito: Parte de Andar."
           objeto: "Requisito de Janela"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -11308,9 +12059,10 @@ Ontologia:
         classe: BR.A.Janela
         Fatos:
           é.pertencente.a: "BR_Req_de_Janela"
+          é.fase: "BR_Fase4"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F4 - Código: A-03 - Objeto: Janela - Requisito: Parte de Andar."
+          ids.descrição: "Código: A-03 - Objeto: Janela - Requisito: Parte de Andar."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCWINDOW"
           ids.entidade.tipo: "[ WINDOW ]"
@@ -11321,7 +12073,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_JAN_038"
           ids.nome: "Requisito de Janela"
-          req.instrução: "Em Fase: F4 - Código: A-03 - Objeto: Janela - Requisito: Parte de Andar."
+          fase: "F4"
+          req.instrução: "Código: A-03 - Objeto: Janela - Requisito: Parte de Andar."
           objeto: "Requisito de Janela"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -11330,9 +12083,10 @@ Ontologia:
         classe: BR.A.Janela
         Fatos:
           é.pertencente.a: "BR_Req_de_Janela"
+          é.fase: "BR_Fase5"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F5 - Código: A-03 - Objeto: Janela - Requisito: Parte de Andar."
+          ids.descrição: "Código: A-03 - Objeto: Janela - Requisito: Parte de Andar."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCWINDOW"
           ids.entidade.tipo: "[ WINDOW ]"
@@ -11343,7 +12097,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_JAN_039"
           ids.nome: "Requisito de Janela"
-          req.instrução: "Em Fase: F5 - Código: A-03 - Objeto: Janela - Requisito: Parte de Andar."
+          fase: "F5"
+          req.instrução: "Código: A-03 - Objeto: Janela - Requisito: Parte de Andar."
           objeto: "Requisito de Janela"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -11352,9 +12107,10 @@ Ontologia:
         classe: BR.A.Janela
         Fatos:
           é.pertencente.a: "BR_Req_de_Janela"
+          é.fase: "BR_Fase6"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F6 - Código: A-03 - Objeto: Janela - Requisito: Parte de Andar."
+          ids.descrição: "Código: A-03 - Objeto: Janela - Requisito: Parte de Andar."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCWINDOW"
           ids.entidade.tipo: "[ WINDOW ]"
@@ -11365,7 +12121,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_JAN_040"
           ids.nome: "Requisito de Janela"
-          req.instrução: "Em Fase: F6 - Código: A-03 - Objeto: Janela - Requisito: Parte de Andar."
+          fase: "F6"
+          req.instrução: "Código: A-03 - Objeto: Janela - Requisito: Parte de Andar."
           objeto: "Requisito de Janela"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -11374,9 +12131,10 @@ Ontologia:
         classe: BR.A.Janela
         Fatos:
           é.pertencente.a: "BR_Req_de_Janela"
+          é.fase: "BR_Fase7"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F7 - Código: A-03 - Objeto: Janela - Requisito: Parte de Andar."
+          ids.descrição: "Código: A-03 - Objeto: Janela - Requisito: Parte de Andar."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCWINDOW"
           ids.entidade.tipo: "[ WINDOW ]"
@@ -11387,7 +12145,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_JAN_041"
           ids.nome: "Requisito de Janela"
-          req.instrução: "Em Fase: F7 - Código: A-03 - Objeto: Janela - Requisito: Parte de Andar."
+          fase: "F7"
+          req.instrução: "Código: A-03 - Objeto: Janela - Requisito: Parte de Andar."
           objeto: "Requisito de Janela"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -11396,9 +12155,10 @@ Ontologia:
         classe: BR.A.Janela
         Fatos:
           é.pertencente.a: "BR_Req_de_Janela"
+          é.fase: "BR_Fase0"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F0 - Código: A-03 - Objeto: Janela - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          ids.descrição: "Código: A-03 - Objeto: Janela - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCWINDOW"
           ids.entidade.tipo: "[ WINDOW ]"
@@ -11408,7 +12168,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_JAN_042"
           ids.nome: "Requisito de Janela"
-          req.instrução: "Em Fase: F0 - Código: A-03 - Objeto: Janela - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          fase: "F0"
+          req.instrução: "Código: A-03 - Objeto: Janela - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
           objeto: "Requisito de Janela"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -11417,9 +12178,10 @@ Ontologia:
         classe: BR.A.Janela
         Fatos:
           é.pertencente.a: "BR_Req_de_Janela"
+          é.fase: "BR_Fase2"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F2 - Código: A-03 - Objeto: Janela - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          ids.descrição: "Código: A-03 - Objeto: Janela - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCWINDOW"
           ids.entidade.tipo: "[ WINDOW ]"
@@ -11429,7 +12191,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_JAN_043"
           ids.nome: "Requisito de Janela"
-          req.instrução: "Em Fase: F2 - Código: A-03 - Objeto: Janela - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          fase: "F2"
+          req.instrução: "Código: A-03 - Objeto: Janela - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
           objeto: "Requisito de Janela"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -11438,9 +12201,10 @@ Ontologia:
         classe: BR.A.Janela
         Fatos:
           é.pertencente.a: "BR_Req_de_Janela"
+          é.fase: "BR_Fase3"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F3 - Código: A-03 - Objeto: Janela - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          ids.descrição: "Código: A-03 - Objeto: Janela - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCWINDOW"
           ids.entidade.tipo: "[ WINDOW ]"
@@ -11450,7 +12214,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_JAN_044"
           ids.nome: "Requisito de Janela"
-          req.instrução: "Em Fase: F3 - Código: A-03 - Objeto: Janela - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          fase: "F3"
+          req.instrução: "Código: A-03 - Objeto: Janela - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
           objeto: "Requisito de Janela"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -11459,9 +12224,10 @@ Ontologia:
         classe: BR.A.Janela
         Fatos:
           é.pertencente.a: "BR_Req_de_Janela"
+          é.fase: "BR_Fase4"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F4 - Código: A-03 - Objeto: Janela - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          ids.descrição: "Código: A-03 - Objeto: Janela - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCWINDOW"
           ids.entidade.tipo: "[ WINDOW ]"
@@ -11471,7 +12237,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_JAN_045"
           ids.nome: "Requisito de Janela"
-          req.instrução: "Em Fase: F4 - Código: A-03 - Objeto: Janela - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          fase: "F4"
+          req.instrução: "Código: A-03 - Objeto: Janela - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
           objeto: "Requisito de Janela"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -11480,9 +12247,10 @@ Ontologia:
         classe: BR.A.Janela
         Fatos:
           é.pertencente.a: "BR_Req_de_Janela"
+          é.fase: "BR_Fase5"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F5 - Código: A-03 - Objeto: Janela - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          ids.descrição: "Código: A-03 - Objeto: Janela - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCWINDOW"
           ids.entidade.tipo: "[ WINDOW ]"
@@ -11492,7 +12260,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_JAN_046"
           ids.nome: "Requisito de Janela"
-          req.instrução: "Em Fase: F5 - Código: A-03 - Objeto: Janela - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          fase: "F5"
+          req.instrução: "Código: A-03 - Objeto: Janela - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
           objeto: "Requisito de Janela"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -11501,9 +12270,10 @@ Ontologia:
         classe: BR.A.Janela
         Fatos:
           é.pertencente.a: "BR_Req_de_Janela"
+          é.fase: "BR_Fase6"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F6 - Código: A-03 - Objeto: Janela - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          ids.descrição: "Código: A-03 - Objeto: Janela - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCWINDOW"
           ids.entidade.tipo: "[ WINDOW ]"
@@ -11513,7 +12283,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_JAN_047"
           ids.nome: "Requisito de Janela"
-          req.instrução: "Em Fase: F6 - Código: A-03 - Objeto: Janela - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          fase: "F6"
+          req.instrução: "Código: A-03 - Objeto: Janela - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
           objeto: "Requisito de Janela"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -11522,9 +12293,10 @@ Ontologia:
         classe: BR.A.Janela
         Fatos:
           é.pertencente.a: "BR_Req_de_Janela"
+          é.fase: "BR_Fase7"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F7 - Código: A-03 - Objeto: Janela - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          ids.descrição: "Código: A-03 - Objeto: Janela - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCWINDOW"
           ids.entidade.tipo: "[ WINDOW ]"
@@ -11534,7 +12306,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_JAN_048"
           ids.nome: "Requisito de Janela"
-          req.instrução: "Em Fase: F7 - Código: A-03 - Objeto: Janela - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          fase: "F7"
+          req.instrução: "Código: A-03 - Objeto: Janela - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
           objeto: "Requisito de Janela"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -11543,9 +12316,10 @@ Ontologia:
         classe: BR.A.Janela
         Fatos:
           é.pertencente.a: "BR_Req_de_Janela"
+          é.fase: "BR_Fase3"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F3 - Código: A-03 - Objeto: Janela - Requisito: IsExternal."
+          ids.descrição: "Código: A-03 - Objeto: Janela - Requisito: IsExternal."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCWINDOW"
           ids.entidade.tipo: "[ WINDOW ]"
@@ -11554,7 +12328,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_JAN_049"
           ids.nome: "Requisito de Janela"
-          req.instrução: "Em Fase: F3 - Código: A-03 - Objeto: Janela - Requisito: IsExternal."
+          fase: "F3"
+          req.instrução: "Código: A-03 - Objeto: Janela - Requisito: IsExternal."
           req.pset: "Pset_WindowCommon"
           req.propriedade.nome: "IsExternal"
           req.propriedade.tipo: "IFCBOOLEAN"
@@ -11567,9 +12342,10 @@ Ontologia:
         classe: BR.A.Janela
         Fatos:
           é.pertencente.a: "BR_Req_de_Janela"
+          é.fase: "BR_Fase4"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F4 - Código: A-03 - Objeto: Janela - Requisito: IsExternal."
+          ids.descrição: "Código: A-03 - Objeto: Janela - Requisito: IsExternal."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCWINDOW"
           ids.entidade.tipo: "[ WINDOW ]"
@@ -11578,7 +12354,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_JAN_050"
           ids.nome: "Requisito de Janela"
-          req.instrução: "Em Fase: F4 - Código: A-03 - Objeto: Janela - Requisito: IsExternal."
+          fase: "F4"
+          req.instrução: "Código: A-03 - Objeto: Janela - Requisito: IsExternal."
           req.pset: "Pset_WindowCommon"
           req.propriedade.nome: "IsExternal"
           req.propriedade.tipo: "IFCBOOLEAN"
@@ -11591,9 +12368,10 @@ Ontologia:
         classe: BR.A.Janela
         Fatos:
           é.pertencente.a: "BR_Req_de_Janela"
+          é.fase: "BR_Fase5"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F5 - Código: A-03 - Objeto: Janela - Requisito: IsExternal."
+          ids.descrição: "Código: A-03 - Objeto: Janela - Requisito: IsExternal."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCWINDOW"
           ids.entidade.tipo: "[ WINDOW ]"
@@ -11602,7 +12380,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_JAN_051"
           ids.nome: "Requisito de Janela"
-          req.instrução: "Em Fase: F5 - Código: A-03 - Objeto: Janela - Requisito: IsExternal."
+          fase: "F5"
+          req.instrução: "Código: A-03 - Objeto: Janela - Requisito: IsExternal."
           req.pset: "Pset_WindowCommon"
           req.propriedade.nome: "IsExternal"
           req.propriedade.tipo: "IFCBOOLEAN"
@@ -11615,9 +12394,10 @@ Ontologia:
         classe: BR.A.Janela
         Fatos:
           é.pertencente.a: "BR_Req_de_Janela"
+          é.fase: "BR_Fase6"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F6 - Código: A-03 - Objeto: Janela - Requisito: IsExternal."
+          ids.descrição: "Código: A-03 - Objeto: Janela - Requisito: IsExternal."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCWINDOW"
           ids.entidade.tipo: "[ WINDOW ]"
@@ -11626,7 +12406,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_JAN_052"
           ids.nome: "Requisito de Janela"
-          req.instrução: "Em Fase: F6 - Código: A-03 - Objeto: Janela - Requisito: IsExternal."
+          fase: "F6"
+          req.instrução: "Código: A-03 - Objeto: Janela - Requisito: IsExternal."
           req.pset: "Pset_WindowCommon"
           req.propriedade.nome: "IsExternal"
           req.propriedade.tipo: "IFCBOOLEAN"
@@ -11639,9 +12420,10 @@ Ontologia:
         classe: BR.A.Janela
         Fatos:
           é.pertencente.a: "BR_Req_de_Janela"
+          é.fase: "BR_Fase3"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F3 - Código: A-03 - Objeto: Janela - Requisito: Width."
+          ids.descrição: "Código: A-03 - Objeto: Janela - Requisito: Width."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCWINDOW"
           ids.entidade.tipo: "[ WINDOW ]"
@@ -11650,7 +12432,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_JAN_053"
           ids.nome: "Requisito de Janela"
-          req.instrução: "Em Fase: F3 - Código: A-03 - Objeto: Janela - Requisito: Width."
+          fase: "F3"
+          req.instrução: "Código: A-03 - Objeto: Janela - Requisito: Width."
           req.pset: "Qto_WindowBaseQuantities"
           req.propriedade.nome: "Width"
           req.propriedade.tipo: "IFCLENGTHMEASURE"
@@ -11663,9 +12446,10 @@ Ontologia:
         classe: BR.A.Janela
         Fatos:
           é.pertencente.a: "BR_Req_de_Janela"
+          é.fase: "BR_Fase3"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F3 - Código: A-03 - Objeto: Janela - Requisito: Height."
+          ids.descrição: "Código: A-03 - Objeto: Janela - Requisito: Height."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCWINDOW"
           ids.entidade.tipo: "[ WINDOW ]"
@@ -11674,7 +12458,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_JAN_054"
           ids.nome: "Requisito de Janela"
-          req.instrução: "Em Fase: F3 - Código: A-03 - Objeto: Janela - Requisito: Height."
+          fase: "F3"
+          req.instrução: "Código: A-03 - Objeto: Janela - Requisito: Height."
           req.pset: "Qto_WindowBaseQuantities"
           req.propriedade.nome: "Height"
           req.propriedade.tipo: "IFCLENGTHMEASURE"
@@ -11687,9 +12472,10 @@ Ontologia:
         classe: BR.A.Janela
         Fatos:
           é.pertencente.a: "BR_Req_de_Janela"
+          é.fase: "BR_Fase3"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F3 - Código: A-03 - Objeto: Janela - Requisito: Area."
+          ids.descrição: "Código: A-03 - Objeto: Janela - Requisito: Area."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCWINDOW"
           ids.entidade.tipo: "[ WINDOW ]"
@@ -11698,7 +12484,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_JAN_055"
           ids.nome: "Requisito de Janela"
-          req.instrução: "Em Fase: F3 - Código: A-03 - Objeto: Janela - Requisito: Area."
+          fase: "F3"
+          req.instrução: "Código: A-03 - Objeto: Janela - Requisito: Area."
           req.pset: "Qto_WindowBaseQuantities"
           req.propriedade.nome: "Area"
           req.propriedade.tipo: "IFCAREAMEASURE"
@@ -11711,9 +12498,10 @@ Ontologia:
         classe: BR.A.Janela
         Fatos:
           é.pertencente.a: "BR_Req_de_Janela"
+          é.fase: "BR_Fase4"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F4 - Código: A-03 - Objeto: Janela - Requisito: Width."
+          ids.descrição: "Código: A-03 - Objeto: Janela - Requisito: Width."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCWINDOW"
           ids.entidade.tipo: "[ WINDOW ]"
@@ -11722,7 +12510,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_JAN_056"
           ids.nome: "Requisito de Janela"
-          req.instrução: "Em Fase: F4 - Código: A-03 - Objeto: Janela - Requisito: Width."
+          fase: "F4"
+          req.instrução: "Código: A-03 - Objeto: Janela - Requisito: Width."
           req.pset: "Qto_WindowBaseQuantities"
           req.propriedade.nome: "Width"
           req.propriedade.tipo: "IFCLENGTHMEASURE"
@@ -11735,9 +12524,10 @@ Ontologia:
         classe: BR.A.Janela
         Fatos:
           é.pertencente.a: "BR_Req_de_Janela"
+          é.fase: "BR_Fase4"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F4 - Código: A-03 - Objeto: Janela - Requisito: Height."
+          ids.descrição: "Código: A-03 - Objeto: Janela - Requisito: Height."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCWINDOW"
           ids.entidade.tipo: "[ WINDOW ]"
@@ -11746,7 +12536,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_JAN_057"
           ids.nome: "Requisito de Janela"
-          req.instrução: "Em Fase: F4 - Código: A-03 - Objeto: Janela - Requisito: Height."
+          fase: "F4"
+          req.instrução: "Código: A-03 - Objeto: Janela - Requisito: Height."
           req.pset: "Qto_WindowBaseQuantities"
           req.propriedade.nome: "Height"
           req.propriedade.tipo: "IFCLENGTHMEASURE"
@@ -11759,9 +12550,10 @@ Ontologia:
         classe: BR.A.Janela
         Fatos:
           é.pertencente.a: "BR_Req_de_Janela"
+          é.fase: "BR_Fase4"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F4 - Código: A-03 - Objeto: Janela - Requisito: Area."
+          ids.descrição: "Código: A-03 - Objeto: Janela - Requisito: Area."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCWINDOW"
           ids.entidade.tipo: "[ WINDOW ]"
@@ -11770,7 +12562,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_JAN_058"
           ids.nome: "Requisito de Janela"
-          req.instrução: "Em Fase: F4 - Código: A-03 - Objeto: Janela - Requisito: Area."
+          fase: "F4"
+          req.instrução: "Código: A-03 - Objeto: Janela - Requisito: Area."
           req.pset: "Qto_WindowBaseQuantities"
           req.propriedade.nome: "Area"
           req.propriedade.tipo: "IFCAREAMEASURE"
@@ -11783,9 +12576,10 @@ Ontologia:
         classe: BR.A.Janela
         Fatos:
           é.pertencente.a: "BR_Req_de_Janela"
+          é.fase: "BR_Fase5"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F5 - Código: A-03 - Objeto: Janela - Requisito: Width."
+          ids.descrição: "Código: A-03 - Objeto: Janela - Requisito: Width."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCWINDOW"
           ids.entidade.tipo: "[ WINDOW ]"
@@ -11794,7 +12588,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_JAN_059"
           ids.nome: "Requisito de Janela"
-          req.instrução: "Em Fase: F5 - Código: A-03 - Objeto: Janela - Requisito: Width."
+          fase: "F5"
+          req.instrução: "Código: A-03 - Objeto: Janela - Requisito: Width."
           req.pset: "Qto_WindowBaseQuantities"
           req.propriedade.nome: "Width"
           req.propriedade.tipo: "IFCLENGTHMEASURE"
@@ -11807,9 +12602,10 @@ Ontologia:
         classe: BR.A.Janela
         Fatos:
           é.pertencente.a: "BR_Req_de_Janela"
+          é.fase: "BR_Fase5"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F5 - Código: A-03 - Objeto: Janela - Requisito: Height."
+          ids.descrição: "Código: A-03 - Objeto: Janela - Requisito: Height."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCWINDOW"
           ids.entidade.tipo: "[ WINDOW ]"
@@ -11818,7 +12614,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_JAN_060"
           ids.nome: "Requisito de Janela"
-          req.instrução: "Em Fase: F5 - Código: A-03 - Objeto: Janela - Requisito: Height."
+          fase: "F5"
+          req.instrução: "Código: A-03 - Objeto: Janela - Requisito: Height."
           req.pset: "Qto_WindowBaseQuantities"
           req.propriedade.nome: "Height"
           req.propriedade.tipo: "IFCLENGTHMEASURE"
@@ -11831,9 +12628,10 @@ Ontologia:
         classe: BR.A.Janela
         Fatos:
           é.pertencente.a: "BR_Req_de_Janela"
+          é.fase: "BR_Fase5"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F5 - Código: A-03 - Objeto: Janela - Requisito: Area."
+          ids.descrição: "Código: A-03 - Objeto: Janela - Requisito: Area."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCWINDOW"
           ids.entidade.tipo: "[ WINDOW ]"
@@ -11842,7 +12640,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_JAN_061"
           ids.nome: "Requisito de Janela"
-          req.instrução: "Em Fase: F5 - Código: A-03 - Objeto: Janela - Requisito: Area."
+          fase: "F5"
+          req.instrução: "Código: A-03 - Objeto: Janela - Requisito: Area."
           req.pset: "Qto_WindowBaseQuantities"
           req.propriedade.nome: "Area"
           req.propriedade.tipo: "IFCAREAMEASURE"
@@ -11855,9 +12654,10 @@ Ontologia:
         classe: BR.A.Janela
         Fatos:
           é.pertencente.a: "BR_Req_de_Janela"
+          é.fase: "BR_Fase6"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F6 - Código: A-03 - Objeto: Janela - Requisito: Width."
+          ids.descrição: "Código: A-03 - Objeto: Janela - Requisito: Width."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCWINDOW"
           ids.entidade.tipo: "[ WINDOW ]"
@@ -11866,7 +12666,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_JAN_062"
           ids.nome: "Requisito de Janela"
-          req.instrução: "Em Fase: F6 - Código: A-03 - Objeto: Janela - Requisito: Width."
+          fase: "F6"
+          req.instrução: "Código: A-03 - Objeto: Janela - Requisito: Width."
           req.pset: "Qto_WindowBaseQuantities"
           req.propriedade.nome: "Width"
           req.propriedade.tipo: "IFCLENGTHMEASURE"
@@ -11879,9 +12680,10 @@ Ontologia:
         classe: BR.A.Janela
         Fatos:
           é.pertencente.a: "BR_Req_de_Janela"
+          é.fase: "BR_Fase6"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F6 - Código: A-03 - Objeto: Janela - Requisito: Height."
+          ids.descrição: "Código: A-03 - Objeto: Janela - Requisito: Height."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCWINDOW"
           ids.entidade.tipo: "[ WINDOW ]"
@@ -11890,7 +12692,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_JAN_063"
           ids.nome: "Requisito de Janela"
-          req.instrução: "Em Fase: F6 - Código: A-03 - Objeto: Janela - Requisito: Height."
+          fase: "F6"
+          req.instrução: "Código: A-03 - Objeto: Janela - Requisito: Height."
           req.pset: "Qto_WindowBaseQuantities"
           req.propriedade.nome: "Height"
           req.propriedade.tipo: "IFCLENGTHMEASURE"
@@ -11903,9 +12706,10 @@ Ontologia:
         classe: BR.A.Janela
         Fatos:
           é.pertencente.a: "BR_Req_de_Janela"
+          é.fase: "BR_Fase6"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F6 - Código: A-03 - Objeto: Janela - Requisito: Area."
+          ids.descrição: "Código: A-03 - Objeto: Janela - Requisito: Area."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCWINDOW"
           ids.entidade.tipo: "[ WINDOW ]"
@@ -11914,7 +12718,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_JAN_064"
           ids.nome: "Requisito de Janela"
-          req.instrução: "Em Fase: F6 - Código: A-03 - Objeto: Janela - Requisito: Area."
+          fase: "F6"
+          req.instrução: "Código: A-03 - Objeto: Janela - Requisito: Area."
           req.pset: "Qto_WindowBaseQuantities"
           req.propriedade.nome: "Area"
           req.propriedade.tipo: "IFCAREAMEASURE"
@@ -11927,9 +12732,10 @@ Ontologia:
         classe: BR.A.Janela
         Fatos:
           é.pertencente.a: "BR_Req_de_Janela"
+          é.fase: "BR_Fase3"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F3 - Código: A-03 - Objeto: Janela Verificação_T - Requisito: Name do tipo conferido no quadro de esquadrias/equipamentos; IDS 1.0 não expressa exigência de tipo com nome livre de forma útil."
+          ids.descrição: "Código: A-03 - Objeto: Janela Verificação_T - Requisito: Name do tipo conferido no quadro de esquadrias/equipamentos; IDS 1.0 não expressa exigência de tipo com nome livre de forma útil."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCWINDOW"
           ids.entidade.tipo: "[ WINDOW ]"
@@ -11938,7 +12744,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_JAN_065"
           ids.nome: "Requisito de Janela"
-          req.instrução: "Em Fase: F3 - Código: A-03 - Objeto: Janela Verificação_T - Requisito: Name do tipo conferido no quadro de esquadrias/equipamentos; IDS 1.0 não expressa exigência de tipo com nome livre de forma útil."
+          fase: "F3"
+          req.instrução: "Código: A-03 - Objeto: Janela Verificação_T - Requisito: Name do tipo conferido no quadro de esquadrias/equipamentos; IDS 1.0 não expressa exigência de tipo com nome livre de forma útil."
           objeto: "Requisito de Janela"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -11947,9 +12754,10 @@ Ontologia:
         classe: BR.A.Janela
         Fatos:
           é.pertencente.a: "BR_Req_de_Janela"
+          é.fase: "BR_Fase4"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F4 - Código: A-03 - Objeto: Janela Verificação_T - Requisito: Name do tipo conferido no quadro de esquadrias/equipamentos; IDS 1.0 não expressa exigência de tipo com nome livre de forma útil."
+          ids.descrição: "Código: A-03 - Objeto: Janela Verificação_T - Requisito: Name do tipo conferido no quadro de esquadrias/equipamentos; IDS 1.0 não expressa exigência de tipo com nome livre de forma útil."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCWINDOW"
           ids.entidade.tipo: "[ WINDOW ]"
@@ -11958,7 +12766,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_JAN_066"
           ids.nome: "Requisito de Janela"
-          req.instrução: "Em Fase: F4 - Código: A-03 - Objeto: Janela Verificação_T - Requisito: Name do tipo conferido no quadro de esquadrias/equipamentos; IDS 1.0 não expressa exigência de tipo com nome livre de forma útil."
+          fase: "F4"
+          req.instrução: "Código: A-03 - Objeto: Janela Verificação_T - Requisito: Name do tipo conferido no quadro de esquadrias/equipamentos; IDS 1.0 não expressa exigência de tipo com nome livre de forma útil."
           objeto: "Requisito de Janela"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -11967,9 +12776,10 @@ Ontologia:
         classe: BR.A.Janela
         Fatos:
           é.pertencente.a: "BR_Req_de_Janela"
+          é.fase: "BR_Fase5"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F5 - Código: A-03 - Objeto: Janela Verificação_T - Requisito: Name do tipo conferido no quadro de esquadrias/equipamentos; IDS 1.0 não expressa exigência de tipo com nome livre de forma útil."
+          ids.descrição: "Código: A-03 - Objeto: Janela Verificação_T - Requisito: Name do tipo conferido no quadro de esquadrias/equipamentos; IDS 1.0 não expressa exigência de tipo com nome livre de forma útil."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCWINDOW"
           ids.entidade.tipo: "[ WINDOW ]"
@@ -11978,7 +12788,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_JAN_067"
           ids.nome: "Requisito de Janela"
-          req.instrução: "Em Fase: F5 - Código: A-03 - Objeto: Janela Verificação_T - Requisito: Name do tipo conferido no quadro de esquadrias/equipamentos; IDS 1.0 não expressa exigência de tipo com nome livre de forma útil."
+          fase: "F5"
+          req.instrução: "Código: A-03 - Objeto: Janela Verificação_T - Requisito: Name do tipo conferido no quadro de esquadrias/equipamentos; IDS 1.0 não expressa exigência de tipo com nome livre de forma útil."
           objeto: "Requisito de Janela"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -11987,9 +12798,10 @@ Ontologia:
         classe: BR.A.Janela
         Fatos:
           é.pertencente.a: "BR_Req_de_Janela"
+          é.fase: "BR_Fase6"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F6 - Código: A-03 - Objeto: Janela Verificação_T - Requisito: Name do tipo conferido no quadro de esquadrias/equipamentos; IDS 1.0 não expressa exigência de tipo com nome livre de forma útil."
+          ids.descrição: "Código: A-03 - Objeto: Janela Verificação_T - Requisito: Name do tipo conferido no quadro de esquadrias/equipamentos; IDS 1.0 não expressa exigência de tipo com nome livre de forma útil."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCWINDOW"
           ids.entidade.tipo: "[ WINDOW ]"
@@ -11998,7 +12810,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_JAN_068"
           ids.nome: "Requisito de Janela"
-          req.instrução: "Em Fase: F6 - Código: A-03 - Objeto: Janela Verificação_T - Requisito: Name do tipo conferido no quadro de esquadrias/equipamentos; IDS 1.0 não expressa exigência de tipo com nome livre de forma útil."
+          fase: "F6"
+          req.instrução: "Código: A-03 - Objeto: Janela Verificação_T - Requisito: Name do tipo conferido no quadro de esquadrias/equipamentos; IDS 1.0 não expressa exigência de tipo com nome livre de forma útil."
           objeto: "Requisito de Janela"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -12007,9 +12820,10 @@ Ontologia:
         classe: BR.A.Janela
         Fatos:
           é.pertencente.a: "BR_Req_de_Porta"
+          é.fase: "BR_Fase7"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F7 - Código: A-03 - Objeto: Janela Verificação_T - Requisito: Name do tipo conferido no quadro de esquadrias/equipamentos; IDS 1.0 não expressa exigência de tipo com nome livre de forma útil."
+          ids.descrição: "Código: A-03 - Objeto: Janela Verificação_T - Requisito: Name do tipo conferido no quadro de esquadrias/equipamentos; IDS 1.0 não expressa exigência de tipo com nome livre de forma útil."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCWINDOW"
           ids.entidade.tipo: "[ WINDOW ]"
@@ -12018,7 +12832,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_JAN_069"
           ids.nome: "Requisito de Janela"
-          req.instrução: "Em Fase: F7 - Código: A-03 - Objeto: Janela Verificação_T - Requisito: Name do tipo conferido no quadro de esquadrias/equipamentos; IDS 1.0 não expressa exigência de tipo com nome livre de forma útil."
+          fase: "F7"
+          req.instrução: "Código: A-03 - Objeto: Janela Verificação_T - Requisito: Name do tipo conferido no quadro de esquadrias/equipamentos; IDS 1.0 não expressa exigência de tipo com nome livre de forma útil."
           objeto: "Requisito de Janela"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -12043,9 +12858,10 @@ Ontologia:
         classe: BR.A.Porta
         Fatos:
           é.pertencente.a: "BR_Req_de_Porta"
+          é.fase: "BR_Fase3"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F3 - Código: A-02 - Objeto: Porta IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
+          ids.descrição: "Código: A-02 - Objeto: Porta IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCDOOR"
           ids.entidade.tipo: "[ DOOR ]"
@@ -12054,7 +12870,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_POR_001"
           ids.nome: "Requisito de Porta"
-          req.instrução: "Em Fase: F3 - Código: A-02 - Objeto: Porta IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
+          fase: "F3"
+          req.instrução: "Código: A-02 - Objeto: Porta IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
           req.pset: "CPset_ArquiteturaCustomizados"
           req.propriedade.nome: "CodigoEAP"
           req.propriedade.tipo: "IFCLABEL"
@@ -12067,9 +12884,10 @@ Ontologia:
         classe: BR.A.Porta
         Fatos:
           é.pertencente.a: "BR_Req_de_Porta"
+          é.fase: "BR_Fase4"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F4 - Código: A-02 - Objeto: Porta IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
+          ids.descrição: "Código: A-02 - Objeto: Porta IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCDOOR"
           ids.entidade.tipo: "[ DOOR ]"
@@ -12078,7 +12896,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_POR_002"
           ids.nome: "Requisito de Porta"
-          req.instrução: "Em Fase: F4 - Código: A-02 - Objeto: Porta IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
+          fase: "F4"
+          req.instrução: "Código: A-02 - Objeto: Porta IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
           req.pset: "CPset_ArquiteturaCustomizados"
           req.propriedade.nome: "CodigoEAP"
           req.propriedade.tipo: "IFCLABEL"
@@ -12091,9 +12910,10 @@ Ontologia:
         classe: BR.A.Porta
         Fatos:
           é.pertencente.a: "BR_Req_de_Porta"
+          é.fase: "BR_Fase5"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F5 - Código: A-02 - Objeto: Porta IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
+          ids.descrição: "Código: A-02 - Objeto: Porta IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCDOOR"
           ids.entidade.tipo: "[ DOOR ]"
@@ -12102,7 +12922,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_POR_003"
           ids.nome: "Requisito de Porta"
-          req.instrução: "Em Fase: F5 - Código: A-02 - Objeto: Porta IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
+          fase: "F5"
+          req.instrução: "Código: A-02 - Objeto: Porta IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
           req.pset: "CPset_ArquiteturaCustomizados"
           req.propriedade.nome: "CodigoEAP"
           req.propriedade.tipo: "IFCLABEL"
@@ -12115,9 +12936,10 @@ Ontologia:
         classe: BR.A.Porta
         Fatos:
           é.pertencente.a: "BR_Req_de_Porta"
+          é.fase: "BR_Fase5"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F5 - Código: A-02 - Objeto: Porta IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
+          ids.descrição: "Código: A-02 - Objeto: Porta IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCDOOR"
           ids.entidade.tipo: "[ DOOR ]"
@@ -12126,7 +12948,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_POR_004"
           ids.nome: "Requisito de Porta"
-          req.instrução: "Em Fase: F5 - Código: A-02 - Objeto: Porta IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
+          fase: "F5"
+          req.instrução: "Código: A-02 - Objeto: Porta IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
           req.pset: "CPset_ArquiteturaCustomizados"
           req.propriedade.nome: "StatusExecucao"
           req.propriedade.tipo: "IFCLABEL"
@@ -12139,9 +12962,10 @@ Ontologia:
         classe: BR.A.Porta
         Fatos:
           é.pertencente.a: "BR_Req_de_Porta"
+          é.fase: "BR_Fase5"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F5 - Código: A-02 - Objeto: Porta IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
+          ids.descrição: "Código: A-02 - Objeto: Porta IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCDOOR"
           ids.entidade.tipo: "[ DOOR ]"
@@ -12150,7 +12974,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_POR_005"
           ids.nome: "Requisito de Porta"
-          req.instrução: "Em Fase: F5 - Código: A-02 - Objeto: Porta IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
+          fase: "F5"
+          req.instrução: "Código: A-02 - Objeto: Porta IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
           req.pset: "CPset_ArquiteturaCustomizados"
           req.propriedade.nome: "DataConclusao"
           req.propriedade.tipo: "IFCLABEL"
@@ -12163,9 +12988,10 @@ Ontologia:
         classe: BR.A.Porta
         Fatos:
           é.pertencente.a: "BR_Req_de_Porta"
+          é.fase: "BR_Fase6"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F6 - Código: A-02 - Objeto: Porta IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
+          ids.descrição: "Código: A-02 - Objeto: Porta IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCDOOR"
           ids.entidade.tipo: "[ DOOR ]"
@@ -12174,7 +13000,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_POR_006"
           ids.nome: "Requisito de Porta"
-          req.instrução: "Em Fase: F6 - Código: A-02 - Objeto: Porta IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
+          fase: "F6"
+          req.instrução: "Código: A-02 - Objeto: Porta IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
           req.pset: "CPset_ArquiteturaCustomizados"
           req.propriedade.nome: "CodigoEAP"
           req.propriedade.tipo: "IFCLABEL"
@@ -12187,9 +13014,10 @@ Ontologia:
         classe: BR.A.Porta
         Fatos:
           é.pertencente.a: "BR_Req_de_Porta"
+          é.fase: "BR_Fase6"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F6 - Código: A-02 - Objeto: Porta IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
+          ids.descrição: "Código: A-02 - Objeto: Porta IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCDOOR"
           ids.entidade.tipo: "[ DOOR ]"
@@ -12198,7 +13026,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_POR_007"
           ids.nome: "Requisito de Porta"
-          req.instrução: "Em Fase: F6 - Código: A-02 - Objeto: Porta IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
+          fase: "F6"
+          req.instrução: "Código: A-02 - Objeto: Porta IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
           req.pset: "CPset_ArquiteturaCustomizados"
           req.propriedade.nome: "StatusExecucao"
           req.propriedade.tipo: "IFCLABEL"
@@ -12211,9 +13040,10 @@ Ontologia:
         classe: BR.A.Porta
         Fatos:
           é.pertencente.a: "BR_Req_de_Porta"
+          é.fase: "BR_Fase6"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F6 - Código: A-02 - Objeto: Porta IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
+          ids.descrição: "Código: A-02 - Objeto: Porta IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCDOOR"
           ids.entidade.tipo: "[ DOOR ]"
@@ -12222,7 +13052,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_POR_008"
           ids.nome: "Requisito de Porta"
-          req.instrução: "Em Fase: F6 - Código: A-02 - Objeto: Porta IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
+          fase: "F6"
+          req.instrução: "Código: A-02 - Objeto: Porta IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
           req.pset: "CPset_ArquiteturaCustomizados"
           req.propriedade.nome: "DataConclusao"
           req.propriedade.tipo: "IFCLABEL"
@@ -12235,9 +13066,10 @@ Ontologia:
         classe: BR.A.Porta
         Fatos:
           é.pertencente.a: "BR_Req_de_Porta"
+          é.fase: "BR_Fase0"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F0 - Código: A-02 - Objeto: Porta Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          ids.descrição: "Código: A-02 - Objeto: Porta Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCDOOR"
           ids.entidade.tipo: "[ DOOR ]"
@@ -12247,7 +13079,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_POR_009"
           ids.nome: "Requisito de Porta"
-          req.instrução: "Em Fase: F0 - Código: A-02 - Objeto: Porta Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          fase: "F0"
+          req.instrução: "Código: A-02 - Objeto: Porta Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
           objeto: "Requisito de Porta"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -12256,9 +13089,10 @@ Ontologia:
         classe: BR.A.Porta
         Fatos:
           é.pertencente.a: "BR_Req_de_Porta"
+          é.fase: "BR_Fase0"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F0 - Código: A-02 - Objeto: Porta - Requisito: Atributo exigido."
+          ids.descrição: "Código: A-02 - Objeto: Porta - Requisito: Atributo exigido."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCDOOR"
           ids.entidade.tipo: "[ DOOR ]"
@@ -12269,7 +13103,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_POR_010"
           ids.nome: "Requisito de Porta"
-          req.instrução: "Em Fase: F0 - Código: A-02 - Objeto: Porta - Requisito: Atributo exigido."
+          fase: "F0"
+          req.instrução: "Código: A-02 - Objeto: Porta - Requisito: Atributo exigido."
           objeto: "Requisito de Porta"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -12278,9 +13113,10 @@ Ontologia:
         classe: BR.A.Porta
         Fatos:
           é.pertencente.a: "BR_Req_de_Porta"
+          é.fase: "BR_Fase0"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F0 - Código: A-02 - Objeto: Porta - Requisito: Atributo exigido."
+          ids.descrição: "Código: A-02 - Objeto: Porta - Requisito: Atributo exigido."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCDOOR"
           ids.entidade.tipo: "[ DOOR ]"
@@ -12291,7 +13127,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_POR_011"
           ids.nome: "Requisito de Porta"
-          req.instrução: "Em Fase: F0 - Código: A-02 - Objeto: Porta - Requisito: Atributo exigido."
+          fase: "F0"
+          req.instrução: "Código: A-02 - Objeto: Porta - Requisito: Atributo exigido."
           objeto: "Requisito de Porta"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -12300,9 +13137,10 @@ Ontologia:
         classe: BR.A.Porta
         Fatos:
           é.pertencente.a: "BR_Req_de_Porta"
+          é.fase: "BR_Fase2"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F2 - Código: A-02 - Objeto: Porta Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          ids.descrição: "Código: A-02 - Objeto: Porta Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCDOOR"
           ids.entidade.tipo: "[ DOOR ]"
@@ -12312,7 +13150,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_POR_012"
           ids.nome: "Requisito de Porta"
-          req.instrução: "Em Fase: F2 - Código: A-02 - Objeto: Porta Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          fase: "F2"
+          req.instrução: "Código: A-02 - Objeto: Porta Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
           objeto: "Requisito de Porta"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -12321,9 +13160,10 @@ Ontologia:
         classe: BR.A.Porta
         Fatos:
           é.pertencente.a: "BR_Req_de_Porta"
+          é.fase: "BR_Fase2"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F2 - Código: A-02 - Objeto: Porta - Requisito: Atributo exigido."
+          ids.descrição: "Código: A-02 - Objeto: Porta - Requisito: Atributo exigido."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCDOOR"
           ids.entidade.tipo: "[ DOOR ]"
@@ -12334,7 +13174,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_POR_013"
           ids.nome: "Requisito de Porta"
-          req.instrução: "Em Fase: F2 - Código: A-02 - Objeto: Porta - Requisito: Atributo exigido."
+          fase: "F2"
+          req.instrução: "Código: A-02 - Objeto: Porta - Requisito: Atributo exigido."
           objeto: "Requisito de Porta"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -12343,9 +13184,10 @@ Ontologia:
         classe: BR.A.Porta
         Fatos:
           é.pertencente.a: "BR_Req_de_Porta"
+          é.fase: "BR_Fase3"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F3 - Código: A-02 - Objeto: Porta Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          ids.descrição: "Código: A-02 - Objeto: Porta Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCDOOR"
           ids.entidade.tipo: "[ DOOR ]"
@@ -12355,7 +13197,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_POR_014"
           ids.nome: "Requisito de Porta"
-          req.instrução: "Em Fase: F3 - Código: A-02 - Objeto: Porta Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          fase: "F3"
+          req.instrução: "Código: A-02 - Objeto: Porta Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
           objeto: "Requisito de Porta"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -12364,9 +13207,10 @@ Ontologia:
         classe: BR.A.Porta
         Fatos:
           é.pertencente.a: "BR_Req_de_Porta"
+          é.fase: "BR_Fase3"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F3 - Código: A-02 - Objeto: Porta - Requisito: Atributo exigido."
+          ids.descrição: "Código: A-02 - Objeto: Porta - Requisito: Atributo exigido."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCDOOR"
           ids.entidade.tipo: "[ DOOR ]"
@@ -12377,7 +13221,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_POR_015"
           ids.nome: "Requisito de Porta"
-          req.instrução: "Em Fase: F3 - Código: A-02 - Objeto: Porta - Requisito: Atributo exigido."
+          fase: "F3"
+          req.instrução: "Código: A-02 - Objeto: Porta - Requisito: Atributo exigido."
           objeto: "Requisito de Porta"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -12386,9 +13231,10 @@ Ontologia:
         classe: BR.A.Porta
         Fatos:
           é.pertencente.a: "BR_Req_de_Porta"
+          é.fase: "BR_Fase3"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F3 - Código: A-02 - Objeto: Porta - Requisito: Atributo exigido."
+          ids.descrição: "Código: A-02 - Objeto: Porta - Requisito: Atributo exigido."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCDOOR"
           ids.entidade.tipo: "[ DOOR ]"
@@ -12399,7 +13245,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_POR_016"
           ids.nome: "Requisito de Porta"
-          req.instrução: "Em Fase: F3 - Código: A-02 - Objeto: Porta - Requisito: Atributo exigido."
+          fase: "F3"
+          req.instrução: "Código: A-02 - Objeto: Porta - Requisito: Atributo exigido."
           objeto: "Requisito de Porta"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -12408,9 +13255,10 @@ Ontologia:
         classe: BR.A.Porta
         Fatos:
           é.pertencente.a: "BR_Req_de_Porta"
+          é.fase: "BR_Fase4"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F4 - Código: A-02 - Objeto: Porta Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          ids.descrição: "Código: A-02 - Objeto: Porta Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCDOOR"
           ids.entidade.tipo: "[ DOOR ]"
@@ -12420,7 +13268,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_POR_017"
           ids.nome: "Requisito de Porta"
-          req.instrução: "Em Fase: F4 - Código: A-02 - Objeto: Porta Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          fase: "F4"
+          req.instrução: "Código: A-02 - Objeto: Porta Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
           objeto: "Requisito de Porta"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -12429,9 +13278,10 @@ Ontologia:
         classe: BR.A.Porta
         Fatos:
           é.pertencente.a: "BR_Req_de_Porta"
+          é.fase: "BR_Fase4"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F4 - Código: A-02 - Objeto: Porta - Requisito: Atributo exigido."
+          ids.descrição: "Código: A-02 - Objeto: Porta - Requisito: Atributo exigido."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCDOOR"
           ids.entidade.tipo: "[ DOOR ]"
@@ -12442,7 +13292,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_POR_018"
           ids.nome: "Requisito de Porta"
-          req.instrução: "Em Fase: F4 - Código: A-02 - Objeto: Porta - Requisito: Atributo exigido."
+          fase: "F4"
+          req.instrução: "Código: A-02 - Objeto: Porta - Requisito: Atributo exigido."
           objeto: "Requisito de Porta"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -12451,9 +13302,10 @@ Ontologia:
         classe: BR.A.Porta
         Fatos:
           é.pertencente.a: "BR_Req_de_Porta"
+          é.fase: "BR_Fase4"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F4 - Código: A-02 - Objeto: Porta - Requisito: Atributo exigido."
+          ids.descrição: "Código: A-02 - Objeto: Porta - Requisito: Atributo exigido."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCDOOR"
           ids.entidade.tipo: "[ DOOR ]"
@@ -12464,7 +13316,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_POR_019"
           ids.nome: "Requisito de Porta"
-          req.instrução: "Em Fase: F4 - Código: A-02 - Objeto: Porta - Requisito: Atributo exigido."
+          fase: "F4"
+          req.instrução: "Código: A-02 - Objeto: Porta - Requisito: Atributo exigido."
           objeto: "Requisito de Porta"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -12473,9 +13326,10 @@ Ontologia:
         classe: BR.A.Porta
         Fatos:
           é.pertencente.a: "BR_Req_de_Porta"
+          é.fase: "BR_Fase5"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F5 - Código: A-02 - Objeto: Porta Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          ids.descrição: "Código: A-02 - Objeto: Porta Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCDOOR"
           ids.entidade.tipo: "[ DOOR ]"
@@ -12485,7 +13339,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_POR_020"
           ids.nome: "Requisito de Porta"
-          req.instrução: "Em Fase: F5 - Código: A-02 - Objeto: Porta Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          fase: "F5"
+          req.instrução: "Código: A-02 - Objeto: Porta Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
           objeto: "Requisito de Porta"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -12494,9 +13349,10 @@ Ontologia:
         classe: BR.A.Porta
         Fatos:
           é.pertencente.a: "BR_Req_de_Porta"
+          é.fase: "BR_Fase5"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F5 - Código: A-02 - Objeto: Porta - Requisito: Atributo exigido."
+          ids.descrição: "Código: A-02 - Objeto: Porta - Requisito: Atributo exigido."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCDOOR"
           ids.entidade.tipo: "[ DOOR ]"
@@ -12507,7 +13363,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_POR_021"
           ids.nome: "Requisito de Porta"
-          req.instrução: "Em Fase: F5 - Código: A-02 - Objeto: Porta - Requisito: Atributo exigido."
+          fase: "F5"
+          req.instrução: "Código: A-02 - Objeto: Porta - Requisito: Atributo exigido."
           objeto: "Requisito de Porta"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -12516,9 +13373,10 @@ Ontologia:
         classe: BR.A.Porta
         Fatos:
           é.pertencente.a: "BR_Req_de_Porta"
+          é.fase: "BR_Fase5"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F5 - Código: A-02 - Objeto: Porta - Requisito: Atributo exigido."
+          ids.descrição: "Código: A-02 - Objeto: Porta - Requisito: Atributo exigido."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCDOOR"
           ids.entidade.tipo: "[ DOOR ]"
@@ -12529,7 +13387,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_POR_022"
           ids.nome: "Requisito de Porta"
-          req.instrução: "Em Fase: F5 - Código: A-02 - Objeto: Porta - Requisito: Atributo exigido."
+          fase: "F5"
+          req.instrução: "Código: A-02 - Objeto: Porta - Requisito: Atributo exigido."
           objeto: "Requisito de Porta"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -12538,9 +13397,10 @@ Ontologia:
         classe: BR.A.Porta
         Fatos:
           é.pertencente.a: "BR_Req_de_Porta"
+          é.fase: "BR_Fase6"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F6 - Código: A-02 - Objeto: Porta Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          ids.descrição: "Código: A-02 - Objeto: Porta Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCDOOR"
           ids.entidade.tipo: "[ DOOR ]"
@@ -12550,7 +13410,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_POR_023"
           ids.nome: "Requisito de Porta"
-          req.instrução: "Em Fase: F6 - Código: A-02 - Objeto: Porta Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          fase: "F6"
+          req.instrução: "Código: A-02 - Objeto: Porta Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
           objeto: "Requisito de Porta"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -12559,9 +13420,10 @@ Ontologia:
         classe: BR.A.Porta
         Fatos:
           é.pertencente.a: "BR_Req_de_Porta"
+          é.fase: "BR_Fase6"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F6 - Código: A-02 - Objeto: Porta - Requisito: Atributo exigido."
+          ids.descrição: "Código: A-02 - Objeto: Porta - Requisito: Atributo exigido."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCDOOR"
           ids.entidade.tipo: "[ DOOR ]"
@@ -12572,7 +13434,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_POR_024"
           ids.nome: "Requisito de Porta"
-          req.instrução: "Em Fase: F6 - Código: A-02 - Objeto: Porta - Requisito: Atributo exigido."
+          fase: "F6"
+          req.instrução: "Código: A-02 - Objeto: Porta - Requisito: Atributo exigido."
           objeto: "Requisito de Porta"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -12581,9 +13444,10 @@ Ontologia:
         classe: BR.A.Porta
         Fatos:
           é.pertencente.a: "BR_Req_de_Porta"
+          é.fase: "BR_Fase6"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F6 - Código: A-02 - Objeto: Porta - Requisito: Atributo exigido."
+          ids.descrição: "Código: A-02 - Objeto: Porta - Requisito: Atributo exigido."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCDOOR"
           ids.entidade.tipo: "[ DOOR ]"
@@ -12594,7 +13458,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_POR_025"
           ids.nome: "Requisito de Porta"
-          req.instrução: "Em Fase: F6 - Código: A-02 - Objeto: Porta - Requisito: Atributo exigido."
+          fase: "F6"
+          req.instrução: "Código: A-02 - Objeto: Porta - Requisito: Atributo exigido."
           objeto: "Requisito de Porta"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -12603,9 +13468,10 @@ Ontologia:
         classe: BR.A.Porta
         Fatos:
           é.pertencente.a: "BR_Req_de_Porta"
+          é.fase: "BR_Fase7"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F7 - Código: A-02 - Objeto: Porta Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          ids.descrição: "Código: A-02 - Objeto: Porta Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCDOOR"
           ids.entidade.tipo: "[ DOOR ]"
@@ -12615,7 +13481,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_POR_026"
           ids.nome: "Requisito de Porta"
-          req.instrução: "Em Fase: F7 - Código: A-02 - Objeto: Porta Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          fase: "F7"
+          req.instrução: "Código: A-02 - Objeto: Porta Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
           objeto: "Requisito de Porta"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -12624,9 +13491,10 @@ Ontologia:
         classe: BR.A.Porta
         Fatos:
           é.pertencente.a: "BR_Req_de_Porta"
+          é.fase: "BR_Fase7"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F7 - Código: A-02 - Objeto: Porta - Requisito: Atributo exigido."
+          ids.descrição: "Código: A-02 - Objeto: Porta - Requisito: Atributo exigido."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCDOOR"
           ids.entidade.tipo: "[ DOOR ]"
@@ -12637,7 +13505,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_POR_027"
           ids.nome: "Requisito de Porta"
-          req.instrução: "Em Fase: F7 - Código: A-02 - Objeto: Porta - Requisito: Atributo exigido."
+          fase: "F7"
+          req.instrução: "Código: A-02 - Objeto: Porta - Requisito: Atributo exigido."
           objeto: "Requisito de Porta"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -12646,9 +13515,10 @@ Ontologia:
         classe: BR.A.Porta
         Fatos:
           é.pertencente.a: "BR_Req_de_Porta"
+          é.fase: "BR_Fase7"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F7 - Código: A-02 - Objeto: Porta - Requisito: Atributo exigido."
+          ids.descrição: "Código: A-02 - Objeto: Porta - Requisito: Atributo exigido."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCDOOR"
           ids.entidade.tipo: "[ DOOR ]"
@@ -12659,7 +13529,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_POR_028"
           ids.nome: "Requisito de Porta"
-          req.instrução: "Em Fase: F7 - Código: A-02 - Objeto: Porta - Requisito: Atributo exigido."
+          fase: "F7"
+          req.instrução: "Código: A-02 - Objeto: Porta - Requisito: Atributo exigido."
           objeto: "Requisito de Porta"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -12668,9 +13539,10 @@ Ontologia:
         classe: BR.A.Porta
         Fatos:
           é.pertencente.a: "BR_Req_de_Porta"
+          é.fase: "BR_Fase0"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F0 - Código: A-02 - Objeto: Porta - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          ids.descrição: "Código: A-02 - Objeto: Porta - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCDOOR"
           ids.entidade.tipo: "[ DOOR ]"
@@ -12681,7 +13553,8 @@ Ontologia:
           req.classificação.código: "Regex"
           ids.id: "BIM_BR - Req_POR_029"
           ids.nome: "Requisito de Porta"
-          req.instrução: "Em Fase: F0 - Código: A-02 - Objeto: Porta - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          fase: "F0"
+          req.instrução: "Código: A-02 - Objeto: Porta - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
           objeto: "Requisito de Porta"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -12690,9 +13563,10 @@ Ontologia:
         classe: BR.A.Porta
         Fatos:
           é.pertencente.a: "BR_Req_de_Porta"
+          é.fase: "BR_Fase3"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F3 - Código: A-02 - Objeto: Porta - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          ids.descrição: "Código: A-02 - Objeto: Porta - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCDOOR"
           ids.entidade.tipo: "[ DOOR ]"
@@ -12703,7 +13577,8 @@ Ontologia:
           req.classificação.código: "Regex"
           ids.id: "BIM_BR - Req_POR_030"
           ids.nome: "Requisito de Porta"
-          req.instrução: "Em Fase: F3 - Código: A-02 - Objeto: Porta - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          fase: "F3"
+          req.instrução: "Código: A-02 - Objeto: Porta - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
           objeto: "Requisito de Porta"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -12712,9 +13587,10 @@ Ontologia:
         classe: BR.A.Porta
         Fatos:
           é.pertencente.a: "BR_Req_de_Porta"
+          é.fase: "BR_Fase4"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F4 - Código: A-02 - Objeto: Porta - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          ids.descrição: "Código: A-02 - Objeto: Porta - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCDOOR"
           ids.entidade.tipo: "[ DOOR ]"
@@ -12725,7 +13601,8 @@ Ontologia:
           req.classificação.código: "Regex"
           ids.id: "BIM_BR - Req_POR_031"
           ids.nome: "Requisito de Porta"
-          req.instrução: "Em Fase: F4 - Código: A-02 - Objeto: Porta - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          fase: "F4"
+          req.instrução: "Código: A-02 - Objeto: Porta - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
           objeto: "Requisito de Porta"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -12734,9 +13611,10 @@ Ontologia:
         classe: BR.A.Porta
         Fatos:
           é.pertencente.a: "BR_Req_de_Porta"
+          é.fase: "BR_Fase5"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F5 - Código: A-02 - Objeto: Porta - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          ids.descrição: "Código: A-02 - Objeto: Porta - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCDOOR"
           ids.entidade.tipo: "[ DOOR ]"
@@ -12747,7 +13625,8 @@ Ontologia:
           req.classificação.código: "Regex"
           ids.id: "BIM_BR - Req_POR_032"
           ids.nome: "Requisito de Porta"
-          req.instrução: "Em Fase: F5 - Código: A-02 - Objeto: Porta - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          fase: "F5"
+          req.instrução: "Código: A-02 - Objeto: Porta - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
           objeto: "Requisito de Porta"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -12756,9 +13635,10 @@ Ontologia:
         classe: BR.A.Porta
         Fatos:
           é.pertencente.a: "BR_Req_de_Porta"
+          é.fase: "BR_Fase6"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F6 - Código: A-02 - Objeto: Porta - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          ids.descrição: "Código: A-02 - Objeto: Porta - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCDOOR"
           ids.entidade.tipo: "[ DOOR ]"
@@ -12769,7 +13649,8 @@ Ontologia:
           req.classificação.código: "Regex"
           ids.id: "BIM_BR - Req_POR_033"
           ids.nome: "Requisito de Porta"
-          req.instrução: "Em Fase: F6 - Código: A-02 - Objeto: Porta - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          fase: "F6"
+          req.instrução: "Código: A-02 - Objeto: Porta - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
           objeto: "Requisito de Porta"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -12778,9 +13659,10 @@ Ontologia:
         classe: BR.A.Porta
         Fatos:
           é.pertencente.a: "BR_Req_de_Porta"
+          é.fase: "BR_Fase7"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F7 - Código: A-02 - Objeto: Porta - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          ids.descrição: "Código: A-02 - Objeto: Porta - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCDOOR"
           ids.entidade.tipo: "[ DOOR ]"
@@ -12791,7 +13673,8 @@ Ontologia:
           req.classificação.código: "Regex"
           ids.id: "BIM_BR - Req_POR_034"
           ids.nome: "Requisito de Porta"
-          req.instrução: "Em Fase: F7 - Código: A-02 - Objeto: Porta - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          fase: "F7"
+          req.instrução: "Código: A-02 - Objeto: Porta - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
           objeto: "Requisito de Porta"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -12800,9 +13683,10 @@ Ontologia:
         classe: BR.A.Porta
         Fatos:
           é.pertencente.a: "BR_Req_de_Porta"
+          é.fase: "BR_Fase0"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F0 - Código: A-02 - Objeto: Porta - Requisito: Parte de Andar."
+          ids.descrição: "Código: A-02 - Objeto: Porta - Requisito: Parte de Andar."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCDOOR"
           ids.entidade.tipo: "[ DOOR ]"
@@ -12813,7 +13697,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_POR_035"
           ids.nome: "Requisito de Porta"
-          req.instrução: "Em Fase: F0 - Código: A-02 - Objeto: Porta - Requisito: Parte de Andar."
+          fase: "F0"
+          req.instrução: "Código: A-02 - Objeto: Porta - Requisito: Parte de Andar."
           objeto: "Requisito de Porta"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -12822,9 +13707,10 @@ Ontologia:
         classe: BR.A.Porta
         Fatos:
           é.pertencente.a: "BR_Req_de_Porta"
+          é.fase: "BR_Fase2"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F2 - Código: A-02 - Objeto: Porta - Requisito: Parte de Andar."
+          ids.descrição: "Código: A-02 - Objeto: Porta - Requisito: Parte de Andar."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCDOOR"
           ids.entidade.tipo: "[ DOOR ]"
@@ -12835,7 +13721,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_POR_036"
           ids.nome: "Requisito de Porta"
-          req.instrução: "Em Fase: F2 - Código: A-02 - Objeto: Porta - Requisito: Parte de Andar."
+          fase: "F2"
+          req.instrução: "Código: A-02 - Objeto: Porta - Requisito: Parte de Andar."
           objeto: "Requisito de Porta"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -12844,9 +13731,10 @@ Ontologia:
         classe: BR.A.Porta
         Fatos:
           é.pertencente.a: "BR_Req_de_Porta"
+          é.fase: "BR_Fase3"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F3 - Código: A-02 - Objeto: Porta - Requisito: Parte de Andar."
+          ids.descrição: "Código: A-02 - Objeto: Porta - Requisito: Parte de Andar."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCDOOR"
           ids.entidade.tipo: "[ DOOR ]"
@@ -12857,7 +13745,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_POR_037"
           ids.nome: "Requisito de Porta"
-          req.instrução: "Em Fase: F3 - Código: A-02 - Objeto: Porta - Requisito: Parte de Andar."
+          fase: "F3"
+          req.instrução: "Código: A-02 - Objeto: Porta - Requisito: Parte de Andar."
           objeto: "Requisito de Porta"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -12866,9 +13755,10 @@ Ontologia:
         classe: BR.A.Porta
         Fatos:
           é.pertencente.a: "BR_Req_de_Porta"
+          é.fase: "BR_Fase4"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F4 - Código: A-02 - Objeto: Porta - Requisito: Parte de Andar."
+          ids.descrição: "Código: A-02 - Objeto: Porta - Requisito: Parte de Andar."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCDOOR"
           ids.entidade.tipo: "[ DOOR ]"
@@ -12879,7 +13769,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_POR_038"
           ids.nome: "Requisito de Porta"
-          req.instrução: "Em Fase: F4 - Código: A-02 - Objeto: Porta - Requisito: Parte de Andar."
+          fase: "F4"
+          req.instrução: "Código: A-02 - Objeto: Porta - Requisito: Parte de Andar."
           objeto: "Requisito de Porta"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -12888,9 +13779,10 @@ Ontologia:
         classe: BR.A.Porta
         Fatos:
           é.pertencente.a: "BR_Req_de_Porta"
+          é.fase: "BR_Fase5"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F5 - Código: A-02 - Objeto: Porta - Requisito: Parte de Andar."
+          ids.descrição: "Código: A-02 - Objeto: Porta - Requisito: Parte de Andar."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCDOOR"
           ids.entidade.tipo: "[ DOOR ]"
@@ -12901,7 +13793,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_POR_039"
           ids.nome: "Requisito de Porta"
-          req.instrução: "Em Fase: F5 - Código: A-02 - Objeto: Porta - Requisito: Parte de Andar."
+          fase: "F5"
+          req.instrução: "Código: A-02 - Objeto: Porta - Requisito: Parte de Andar."
           objeto: "Requisito de Porta"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -12910,9 +13803,10 @@ Ontologia:
         classe: BR.A.Porta
         Fatos:
           é.pertencente.a: "BR_Req_de_Porta"
+          é.fase: "BR_Fase6"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F6 - Código: A-02 - Objeto: Porta - Requisito: Parte de Andar."
+          ids.descrição: "Código: A-02 - Objeto: Porta - Requisito: Parte de Andar."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCDOOR"
           ids.entidade.tipo: "[ DOOR ]"
@@ -12923,7 +13817,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_POR_040"
           ids.nome: "Requisito de Porta"
-          req.instrução: "Em Fase: F6 - Código: A-02 - Objeto: Porta - Requisito: Parte de Andar."
+          fase: "F6"
+          req.instrução: "Código: A-02 - Objeto: Porta - Requisito: Parte de Andar."
           objeto: "Requisito de Porta"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -12932,9 +13827,10 @@ Ontologia:
         classe: BR.A.Porta
         Fatos:
           é.pertencente.a: "BR_Req_de_Porta"
+          é.fase: "BR_Fase7"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F7 - Código: A-02 - Objeto: Porta - Requisito: Parte de Andar."
+          ids.descrição: "Código: A-02 - Objeto: Porta - Requisito: Parte de Andar."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCDOOR"
           ids.entidade.tipo: "[ DOOR ]"
@@ -12945,7 +13841,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_POR_041"
           ids.nome: "Requisito de Porta"
-          req.instrução: "Em Fase: F7 - Código: A-02 - Objeto: Porta - Requisito: Parte de Andar."
+          fase: "F7"
+          req.instrução: "Código: A-02 - Objeto: Porta - Requisito: Parte de Andar."
           objeto: "Requisito de Porta"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -12954,9 +13851,10 @@ Ontologia:
         classe: BR.A.Porta
         Fatos:
           é.pertencente.a: "BR_Req_de_Porta"
+          é.fase: "BR_Fase0"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F0 - Código: A-02 - Objeto: Porta - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          ids.descrição: "Código: A-02 - Objeto: Porta - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCDOOR"
           ids.entidade.tipo: "[ DOOR ]"
@@ -12966,7 +13864,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_POR_042"
           ids.nome: "Requisito de Porta"
-          req.instrução: "Em Fase: F0 - Código: A-02 - Objeto: Porta - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          fase: "F0"
+          req.instrução: "Código: A-02 - Objeto: Porta - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
           objeto: "Requisito de Porta"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -12975,9 +13874,10 @@ Ontologia:
         classe: BR.A.Porta
         Fatos:
           é.pertencente.a: "BR_Req_de_Porta"
+          é.fase: "BR_Fase2"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F2 - Código: A-02 - Objeto: Porta - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          ids.descrição: "Código: A-02 - Objeto: Porta - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCDOOR"
           ids.entidade.tipo: "[ DOOR ]"
@@ -12987,7 +13887,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_POR_043"
           ids.nome: "Requisito de Porta"
-          req.instrução: "Em Fase: F2 - Código: A-02 - Objeto: Porta - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          fase: "F2"
+          req.instrução: "Código: A-02 - Objeto: Porta - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
           objeto: "Requisito de Porta"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -12996,9 +13897,10 @@ Ontologia:
         classe: BR.A.Porta
         Fatos:
           é.pertencente.a: "BR_Req_de_Porta"
+          é.fase: "BR_Fase3"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F3 - Código: A-02 - Objeto: Porta - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          ids.descrição: "Código: A-02 - Objeto: Porta - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCDOOR"
           ids.entidade.tipo: "[ DOOR ]"
@@ -13008,7 +13910,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_POR_044"
           ids.nome: "Requisito de Porta"
-          req.instrução: "Em Fase: F3 - Código: A-02 - Objeto: Porta - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          fase: "F3"
+          req.instrução: "Código: A-02 - Objeto: Porta - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
           objeto: "Requisito de Porta"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -13017,9 +13920,10 @@ Ontologia:
         classe: BR.A.Porta
         Fatos:
           é.pertencente.a: "BR_Req_de_Porta"
+          é.fase: "BR_Fase4"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F4 - Código: A-02 - Objeto: Porta - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          ids.descrição: "Código: A-02 - Objeto: Porta - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCDOOR"
           ids.entidade.tipo: "[ DOOR ]"
@@ -13029,7 +13933,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_POR_045"
           ids.nome: "Requisito de Porta"
-          req.instrução: "Em Fase: F4 - Código: A-02 - Objeto: Porta - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          fase: "F4"
+          req.instrução: "Código: A-02 - Objeto: Porta - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
           objeto: "Requisito de Porta"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -13038,9 +13943,10 @@ Ontologia:
         classe: BR.A.Porta
         Fatos:
           é.pertencente.a: "BR_Req_de_Porta"
+          é.fase: "BR_Fase5"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F5 - Código: A-02 - Objeto: Porta - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          ids.descrição: "Código: A-02 - Objeto: Porta - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCDOOR"
           ids.entidade.tipo: "[ DOOR ]"
@@ -13050,7 +13956,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_POR_046"
           ids.nome: "Requisito de Porta"
-          req.instrução: "Em Fase: F5 - Código: A-02 - Objeto: Porta - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          fase: "F5"
+          req.instrução: "Código: A-02 - Objeto: Porta - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
           objeto: "Requisito de Porta"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -13059,9 +13966,10 @@ Ontologia:
         classe: BR.A.Porta
         Fatos:
           é.pertencente.a: "BR_Req_de_Porta"
+          é.fase: "BR_Fase6"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F6 - Código: A-02 - Objeto: Porta - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          ids.descrição: "Código: A-02 - Objeto: Porta - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCDOOR"
           ids.entidade.tipo: "[ DOOR ]"
@@ -13071,7 +13979,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_POR_047"
           ids.nome: "Requisito de Porta"
-          req.instrução: "Em Fase: F6 - Código: A-02 - Objeto: Porta - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          fase: "F6"
+          req.instrução: "Código: A-02 - Objeto: Porta - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
           objeto: "Requisito de Porta"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -13080,9 +13989,10 @@ Ontologia:
         classe: BR.A.Porta
         Fatos:
           é.pertencente.a: "BR_Req_de_Porta"
+          é.fase: "BR_Fase7"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F7 - Código: A-02 - Objeto: Porta - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          ids.descrição: "Código: A-02 - Objeto: Porta - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCDOOR"
           ids.entidade.tipo: "[ DOOR ]"
@@ -13092,7 +14002,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_POR_048"
           ids.nome: "Requisito de Porta"
-          req.instrução: "Em Fase: F7 - Código: A-02 - Objeto: Porta - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          fase: "F7"
+          req.instrução: "Código: A-02 - Objeto: Porta - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
           objeto: "Requisito de Porta"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -13101,9 +14012,10 @@ Ontologia:
         classe: BR.A.Porta
         Fatos:
           é.pertencente.a: "BR_Req_de_Porta"
+          é.fase: "BR_Fase3"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F3 - Código: A-02 - Objeto: Porta - Requisito: IsExternal."
+          ids.descrição: "Código: A-02 - Objeto: Porta - Requisito: IsExternal."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCDOOR"
           ids.entidade.tipo: "[ DOOR ]"
@@ -13112,7 +14024,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_POR_049"
           ids.nome: "Requisito de Porta"
-          req.instrução: "Em Fase: F3 - Código: A-02 - Objeto: Porta - Requisito: IsExternal."
+          fase: "F3"
+          req.instrução: "Código: A-02 - Objeto: Porta - Requisito: IsExternal."
           req.pset: "Pset_WindowCommon"
           req.propriedade.nome: "IsExternal"
           req.propriedade.tipo: "IFCBOOLEAN"
@@ -13125,9 +14038,10 @@ Ontologia:
         classe: BR.A.Porta
         Fatos:
           é.pertencente.a: "BR_Req_de_Porta"
+          é.fase: "BR_Fase3"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F3 - Código: A-02 - Objeto: Porta - Requisito: HandicapAccessible."
+          ids.descrição: "Código: A-02 - Objeto: Porta - Requisito: HandicapAccessible."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCDOOR"
           ids.entidade.tipo: "[ DOOR ]"
@@ -13136,7 +14050,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_POR_050"
           ids.nome: "Requisito de Porta"
-          req.instrução: "Em Fase: F3 - Código: A-02 - Objeto: Porta - Requisito: HandicapAccessible."
+          fase: "F3"
+          req.instrução: "Código: A-02 - Objeto: Porta - Requisito: HandicapAccessible."
           req.pset: "Pset_DoorCommon"
           req.propriedade.nome: "HandicapAccessible"
           req.propriedade.tipo: "IFCBOOLEAN"
@@ -13149,9 +14064,10 @@ Ontologia:
         classe: BR.A.Porta
         Fatos:
           é.pertencente.a: "BR_Req_de_Porta"
+          é.fase: "BR_Fase3"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F3 - Código: A-02 - Objeto: Porta - Requisito: FireExit."
+          ids.descrição: "Código: A-02 - Objeto: Porta - Requisito: FireExit."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCDOOR"
           ids.entidade.tipo: "[ DOOR ]"
@@ -13160,7 +14076,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_POR_051"
           ids.nome: "Requisito de Porta"
-          req.instrução: "Em Fase: F3 - Código: A-02 - Objeto: Porta - Requisito: FireExit."
+          fase: "F3"
+          req.instrução: "Código: A-02 - Objeto: Porta - Requisito: FireExit."
           req.pset: "Pset_DoorCommon"
           req.propriedade.nome: "FireExit"
           req.propriedade.tipo: "IFCBOOLEAN"
@@ -13173,9 +14090,10 @@ Ontologia:
         classe: BR.A.Porta
         Fatos:
           é.pertencente.a: "BR_Req_de_Porta"
+          é.fase: "BR_Fase4"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F4 - Código: A-02 - Objeto: Porta - Requisito: IsExternal."
+          ids.descrição: "Código: A-02 - Objeto: Porta - Requisito: IsExternal."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCDOOR"
           ids.entidade.tipo: "[ DOOR ]"
@@ -13184,7 +14102,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_POR_052"
           ids.nome: "Requisito de Porta"
-          req.instrução: "Em Fase: F4 - Código: A-02 - Objeto: Porta - Requisito: IsExternal."
+          fase: "F4"
+          req.instrução: "Código: A-02 - Objeto: Porta - Requisito: IsExternal."
           req.pset: "Pset_DoorCommon"
           req.propriedade.nome: "IsExternal"
           req.propriedade.tipo: "IFCBOOLEAN"
@@ -13197,9 +14116,10 @@ Ontologia:
         classe: BR.A.Porta
         Fatos:
           é.pertencente.a: "BR_Req_de_Porta"
+          é.fase: "BR_Fase4"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F4 - Código: A-02 - Objeto: Porta - Requisito: HandicapAccessible."
+          ids.descrição: "Código: A-02 - Objeto: Porta - Requisito: HandicapAccessible."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCDOOR"
           ids.entidade.tipo: "[ DOOR ]"
@@ -13208,7 +14128,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_POR_053"
           ids.nome: "Requisito de Porta"
-          req.instrução: "Em Fase: F4 - Código: A-02 - Objeto: Porta - Requisito: HandicapAccessible."
+          fase: "F4"
+          req.instrução: "Código: A-02 - Objeto: Porta - Requisito: HandicapAccessible."
           req.pset: "Pset_DoorCommon"
           req.propriedade.nome: "HandicapAccessible"
           req.propriedade.tipo: "IFCBOOLEAN"
@@ -13221,9 +14142,10 @@ Ontologia:
         classe: BR.A.Porta
         Fatos:
           é.pertencente.a: "BR_Req_de_Porta"
+          é.fase: "BR_Fase4"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F4 - Código: A-02 - Objeto: Porta - Requisito: FireExit."
+          ids.descrição: "Código: A-02 - Objeto: Porta - Requisito: FireExit."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCDOOR"
           ids.entidade.tipo: "[ DOOR ]"
@@ -13232,7 +14154,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_POR_054"
           ids.nome: "Requisito de Porta"
-          req.instrução: "Em Fase: F4 - Código: A-02 - Objeto: Porta - Requisito: FireExit."
+          fase: "F4"
+          req.instrução: "Código: A-02 - Objeto: Porta - Requisito: FireExit."
           req.pset: "Pset_DoorCommon"
           req.propriedade.nome: "FireExit"
           req.propriedade.tipo: "IFCBOOLEAN"
@@ -13245,9 +14168,10 @@ Ontologia:
         classe: BR.A.Porta
         Fatos:
           é.pertencente.a: "BR_Req_de_Porta"
+          é.fase: "BR_Fase5"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F5 - Código: A-02 - Objeto: Porta - Requisito: IsExternal."
+          ids.descrição: "Código: A-02 - Objeto: Porta - Requisito: IsExternal."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCDOOR"
           ids.entidade.tipo: "[ DOOR ]"
@@ -13256,7 +14180,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_POR_055"
           ids.nome: "Requisito de Porta"
-          req.instrução: "Em Fase: F5 - Código: A-02 - Objeto: Porta - Requisito: IsExternal."
+          fase: "F5"
+          req.instrução: "Código: A-02 - Objeto: Porta - Requisito: IsExternal."
           req.pset: "Pset_DoorCommon"
           req.propriedade.nome: "IsExternal"
           req.propriedade.tipo: "IFCBOOLEAN"
@@ -13269,9 +14194,10 @@ Ontologia:
         classe: BR.A.Porta
         Fatos:
           é.pertencente.a: "BR_Req_de_Porta"
+          é.fase: "BR_Fase5"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F5 - Código: A-02 - Objeto: Porta - Requisito: HandicapAccessible."
+          ids.descrição: "Código: A-02 - Objeto: Porta - Requisito: HandicapAccessible."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCDOOR"
           ids.entidade.tipo: "[ DOOR ]"
@@ -13280,7 +14206,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_POR_056"
           ids.nome: "Requisito de Porta"
-          req.instrução: "Em Fase: F5 - Código: A-02 - Objeto: Porta - Requisito: HandicapAccessible."
+          fase: "F5"
+          req.instrução: "Código: A-02 - Objeto: Porta - Requisito: HandicapAccessible."
           req.pset: "Pset_DoorCommon"
           req.propriedade.nome: "HandicapAccessible"
           req.propriedade.tipo: "IFCBOOLEAN"
@@ -13293,9 +14220,10 @@ Ontologia:
         classe: BR.A.Porta
         Fatos:
           é.pertencente.a: "BR_Req_de_Porta"
+          é.fase: "BR_Fase5"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F5 - Código: A-02 - Objeto: Porta - Requisito: FireExit."
+          ids.descrição: "Código: A-02 - Objeto: Porta - Requisito: FireExit."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCDOOR"
           ids.entidade.tipo: "[ DOOR ]"
@@ -13304,7 +14232,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_POR_057"
           ids.nome: "Requisito de Porta"
-          req.instrução: "Em Fase: F5 - Código: A-02 - Objeto: Porta - Requisito: FireExit."
+          fase: "F5"
+          req.instrução: "Código: A-02 - Objeto: Porta - Requisito: FireExit."
           req.pset: "Pset_DoorCommon"
           req.propriedade.nome: "FireExit"
           req.propriedade.tipo: "IFCBOOLEAN"
@@ -13317,9 +14246,10 @@ Ontologia:
         classe: BR.A.Porta
         Fatos:
           é.pertencente.a: "BR_Req_de_Porta"
+          é.fase: "BR_Fase6"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F6 - Código: A-02 - Objeto: Porta - Requisito: IsExternal."
+          ids.descrição: "Código: A-02 - Objeto: Porta - Requisito: IsExternal."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCDOOR"
           ids.entidade.tipo: "[ DOOR ]"
@@ -13328,7 +14258,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_POR_058"
           ids.nome: "Requisito de Porta"
-          req.instrução: "Em Fase: F6 - Código: A-02 - Objeto: Porta - Requisito: IsExternal."
+          fase: "F6"
+          req.instrução: "Código: A-02 - Objeto: Porta - Requisito: IsExternal."
           req.pset: "Pset_DoorCommon"
           req.propriedade.nome: "IsExternal"
           req.propriedade.tipo: "IFCBOOLEAN"
@@ -13341,9 +14272,10 @@ Ontologia:
         classe: BR.A.Porta
         Fatos:
           é.pertencente.a: "BR_Req_de_Porta"
+          é.fase: "BR_Fase6"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F6 - Código: A-02 - Objeto: Porta - Requisito: HandicapAccessible."
+          ids.descrição: "Código: A-02 - Objeto: Porta - Requisito: HandicapAccessible."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCDOOR"
           ids.entidade.tipo: "[ DOOR ]"
@@ -13352,7 +14284,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_POR_059"
           ids.nome: "Requisito de Porta"
-          req.instrução: "Em Fase: F6 - Código: A-02 - Objeto: Porta - Requisito: HandicapAccessible."
+          fase: "F6"
+          req.instrução: "Código: A-02 - Objeto: Porta - Requisito: HandicapAccessible."
           req.pset: "Pset_DoorCommon"
           req.propriedade.nome: "HandicapAccessible"
           req.propriedade.tipo: "IFCBOOLEAN"
@@ -13365,9 +14298,10 @@ Ontologia:
         classe: BR.A.Porta
         Fatos:
           é.pertencente.a: "BR_Req_de_Porta"
+          é.fase: "BR_Fase6"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F6 - Código: A-02 - Objeto: Porta - Requisito: FireExit."
+          ids.descrição: "Código: A-02 - Objeto: Porta - Requisito: FireExit."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCDOOR"
           ids.entidade.tipo: "[ DOOR ]"
@@ -13376,7 +14310,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_POR_060"
           ids.nome: "Requisito de Porta"
-          req.instrução: "Em Fase: F6 - Código: A-02 - Objeto: Porta - Requisito: FireExit."
+          fase: "F6"
+          req.instrução: "Código: A-02 - Objeto: Porta - Requisito: FireExit."
           req.pset: "Pset_DoorCommon"
           req.propriedade.nome: "FireExit"
           req.propriedade.tipo: "IFCBOOLEAN"
@@ -13389,9 +14324,10 @@ Ontologia:
         classe: BR.A.Porta
         Fatos:
           é.pertencente.a: "BR_Req_de_Porta"
+          é.fase: "BR_Fase3"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F3 - Código: A-02 - Objeto: Porta - Requisito: Propriedade Width."
+          ids.descrição: "Código: A-02 - Objeto: Porta - Requisito: Propriedade Width."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCDOOR"
           ids.entidade.tipo: "[ DOOR ]"
@@ -13400,7 +14336,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_POR_061"
           ids.nome: "Requisito de Porta"
-          req.instrução: "Em Fase: F3 - Código: A-02 - Objeto: Porta - Requisito: Propriedade Width."
+          fase: "F3"
+          req.instrução: "Código: A-02 - Objeto: Porta - Requisito: Propriedade Width."
           req.pset: "Qto_DoorBaseQuantities"
           req.propriedade.nome: "Width"
           req.propriedade.tipo: "IFCLENGTHMEASURE"
@@ -13413,9 +14350,10 @@ Ontologia:
         classe: BR.A.Porta
         Fatos:
           é.pertencente.a: "BR_Req_de_Porta"
+          é.fase: "BR_Fase3"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F3 - Código: A-02 - Objeto: Porta - Requisito: Height."
+          ids.descrição: "Código: A-02 - Objeto: Porta - Requisito: Height."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCDOOR"
           ids.entidade.tipo: "[ DOOR ]"
@@ -13424,7 +14362,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_POR_062"
           ids.nome: "Requisito de Porta"
-          req.instrução: "Em Fase: F3 - Código: A-02 - Objeto: Porta - Requisito: Height."
+          fase: "F3"
+          req.instrução: "Código: A-02 - Objeto: Porta - Requisito: Height."
           req.pset: "Qto_DoorBaseQuantities"
           req.propriedade.nome: "Height"
           req.propriedade.tipo: "IFCLENGTHMEASURE"
@@ -13437,9 +14376,10 @@ Ontologia:
         classe: BR.A.Porta
         Fatos:
           é.pertencente.a: "BR_Req_de_Porta"
+          é.fase: "BR_Fase4"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F4 - Código: A-02 - Objeto: Porta - Requisito: Propriedade Width."
+          ids.descrição: "Código: A-02 - Objeto: Porta - Requisito: Propriedade Width."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCDOOR"
           ids.entidade.tipo: "[ DOOR ]"
@@ -13448,7 +14388,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_POR_063"
           ids.nome: "Requisito de Porta"
-          req.instrução: "Em Fase: F4 - Código: A-02 - Objeto: Porta - Requisito: Propriedade Width."
+          fase: "F4"
+          req.instrução: "Código: A-02 - Objeto: Porta - Requisito: Propriedade Width."
           req.pset: "Qto_DoorBaseQuantities"
           req.propriedade.nome: "Width"
           req.propriedade.tipo: "IFCLENGTHMEASURE"
@@ -13461,9 +14402,10 @@ Ontologia:
         classe: BR.A.Porta
         Fatos:
           é.pertencente.a: "BR_Req_de_Porta"
+          é.fase: "BR_Fase4"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F4 - Código: A-02 - Objeto: Porta - Requisito: Height."
+          ids.descrição: "Código: A-02 - Objeto: Porta - Requisito: Height."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCDOOR"
           ids.entidade.tipo: "[ DOOR ]"
@@ -13472,7 +14414,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_POR_064"
           ids.nome: "Requisito de Porta"
-          req.instrução: "Em Fase: F4 - Código: A-02 - Objeto: Porta - Requisito: Height."
+          fase: "F4"
+          req.instrução: "Código: A-02 - Objeto: Porta - Requisito: Height."
           req.pset: "Qto_DoorBaseQuantities"
           req.propriedade.nome: "Height"
           req.propriedade.tipo: "IFCLENGTHMEASURE"
@@ -13485,9 +14428,10 @@ Ontologia:
         classe: BR.A.Porta
         Fatos:
           é.pertencente.a: "BR_Req_de_Porta"
+          é.fase: "BR_Fase5"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F5 - Código: A-02 - Objeto: Porta - Requisito: Propriedade Width."
+          ids.descrição: "Código: A-02 - Objeto: Porta - Requisito: Propriedade Width."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCDOOR"
           ids.entidade.tipo: "[ DOOR ]"
@@ -13496,7 +14440,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_POR_065"
           ids.nome: "Requisito de Porta"
-          req.instrução: "Em Fase: F5 - Código: A-02 - Objeto: Porta - Requisito: Propriedade Width."
+          fase: "F5"
+          req.instrução: "Código: A-02 - Objeto: Porta - Requisito: Propriedade Width."
           req.pset: "Qto_DoorBaseQuantities"
           req.propriedade.nome: "Width"
           req.propriedade.tipo: "IFCLENGTHMEASURE"
@@ -13509,9 +14454,10 @@ Ontologia:
         classe: BR.A.Porta
         Fatos:
           é.pertencente.a: "BR_Req_de_Porta"
+          é.fase: "BR_Fase5"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F5 - Código: A-02 - Objeto: Porta - Requisito: Height."
+          ids.descrição: "Código: A-02 - Objeto: Porta - Requisito: Height."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCDOOR"
           ids.entidade.tipo: "[ DOOR ]"
@@ -13520,7 +14466,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_POR_066"
           ids.nome: "Requisito de Porta"
-          req.instrução: "Em Fase: F5 - Código: A-02 - Objeto: Porta - Requisito: Height."
+          fase: "F5"
+          req.instrução: "Código: A-02 - Objeto: Porta - Requisito: Height."
           req.pset: "Qto_DoorBaseQuantities"
           req.propriedade.nome: "Height"
           req.propriedade.tipo: "IFCLENGTHMEASURE"
@@ -13533,9 +14480,10 @@ Ontologia:
         classe: BR.A.Porta
         Fatos:
           é.pertencente.a: "BR_Req_de_Porta"
+          é.fase: "BR_Fase6"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F6 - Código: A-02 - Objeto: Porta - Requisito: Propriedade Width."
+          ids.descrição: "Código: A-02 - Objeto: Porta - Requisito: Propriedade Width."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCDOOR"
           ids.entidade.tipo: "[ DOOR ]"
@@ -13544,7 +14492,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_POR_067"
           ids.nome: "Requisito de Porta"
-          req.instrução: "Em Fase: F6 - Código: A-02 - Objeto: Porta - Requisito: Propriedade Width."
+          fase: "F6"
+          req.instrução: "Código: A-02 - Objeto: Porta - Requisito: Propriedade Width."
           req.pset: "Qto_DoorBaseQuantities"
           req.propriedade.nome: "Width"
           req.propriedade.tipo: "IFCLENGTHMEASURE"
@@ -13557,9 +14506,10 @@ Ontologia:
         classe: BR.A.Porta
         Fatos:
           é.pertencente.a: "BR_Req_de_Porta"
+          é.fase: "BR_Fase6"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F6 - Código: A-02 - Objeto: Porta - Requisito: Height."
+          ids.descrição: "Código: A-02 - Objeto: Porta - Requisito: Height."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCDOOR"
           ids.entidade.tipo: "[ DOOR ]"
@@ -13568,7 +14518,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_POR_068"
           ids.nome: "Requisito de Porta"
-          req.instrução: "Em Fase: F6 - Código: A-02 - Objeto: Porta - Requisito: Height."
+          fase: "F6"
+          req.instrução: "Código: A-02 - Objeto: Porta - Requisito: Height."
           req.pset: "Qto_DoorBaseQuantities"
           req.propriedade.nome: "Height"
           req.propriedade.tipo: "IFCLENGTHMEASURE"
@@ -13581,9 +14532,10 @@ Ontologia:
         classe: BR.A.Porta
         Fatos:
           é.pertencente.a: "BR_Req_de_Porta"
+          é.fase: "BR_Fase3"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F3 - Código: A-02 - Objeto: Porta Verificação_T - Requisito: Name do tipo conferido no quadro de esquadrias/equipamentos; IDS 1.0 não expressa exigência de tipo com nome livre de forma útil."
+          ids.descrição: "Código: A-02 - Objeto: Porta Verificação_T - Requisito: Name do tipo conferido no quadro de esquadrias/equipamentos; IDS 1.0 não expressa exigência de tipo com nome livre de forma útil."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCDOOR"
           ids.entidade.tipo: "[ DOOR ]"
@@ -13592,7 +14544,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_POR_069"
           ids.nome: "Requisito de Porta"
-          req.instrução: "Em Fase: F3 - Código: A-02 - Objeto: Porta Verificação_T - Requisito: Name do tipo conferido no quadro de esquadrias/equipamentos; IDS 1.0 não expressa exigência de tipo com nome livre de forma útil."
+          fase: "F3"
+          req.instrução: "Código: A-02 - Objeto: Porta Verificação_T - Requisito: Name do tipo conferido no quadro de esquadrias/equipamentos; IDS 1.0 não expressa exigência de tipo com nome livre de forma útil."
           objeto: "Requisito de Porta"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -13601,9 +14554,10 @@ Ontologia:
         classe: BR.A.Porta
         Fatos:
           é.pertencente.a: "BR_Req_de_Porta"
+          é.fase: "BR_Fase4"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F4 - Código: A-02 - Objeto: Porta Verificação_T - Requisito: Name do tipo conferido no quadro de esquadrias/equipamentos; IDS 1.0 não expressa exigência de tipo com nome livre de forma útil."
+          ids.descrição: "Código: A-02 - Objeto: Porta Verificação_T - Requisito: Name do tipo conferido no quadro de esquadrias/equipamentos; IDS 1.0 não expressa exigência de tipo com nome livre de forma útil."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCDOOR"
           ids.entidade.tipo: "[ DOOR ]"
@@ -13612,7 +14566,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_POR_070"
           ids.nome: "Requisito de Porta"
-          req.instrução: "Em Fase: F4 - Código: A-02 - Objeto: Porta Verificação_T - Requisito: Name do tipo conferido no quadro de esquadrias/equipamentos; IDS 1.0 não expressa exigência de tipo com nome livre de forma útil."
+          fase: "F4"
+          req.instrução: "Código: A-02 - Objeto: Porta Verificação_T - Requisito: Name do tipo conferido no quadro de esquadrias/equipamentos; IDS 1.0 não expressa exigência de tipo com nome livre de forma útil."
           objeto: "Requisito de Porta"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -13621,9 +14576,10 @@ Ontologia:
         classe: BR.A.Porta
         Fatos:
           é.pertencente.a: "BR_Req_de_Porta"
+          é.fase: "BR_Fase5"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F5 - Código: A-02 - Objeto: Porta Verificação_T - Requisito: Name do tipo conferido no quadro de esquadrias/equipamentos; IDS 1.0 não expressa exigência de tipo com nome livre de forma útil."
+          ids.descrição: "Código: A-02 - Objeto: Porta Verificação_T - Requisito: Name do tipo conferido no quadro de esquadrias/equipamentos; IDS 1.0 não expressa exigência de tipo com nome livre de forma útil."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCDOOR"
           ids.entidade.tipo: "[ DOOR ]"
@@ -13632,7 +14588,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_POR_071"
           ids.nome: "Requisito de Porta"
-          req.instrução: "Em Fase: F5 - Código: A-02 - Objeto: Porta Verificação_T - Requisito: Name do tipo conferido no quadro de esquadrias/equipamentos; IDS 1.0 não expressa exigência de tipo com nome livre de forma útil."
+          fase: "F5"
+          req.instrução: "Código: A-02 - Objeto: Porta Verificação_T - Requisito: Name do tipo conferido no quadro de esquadrias/equipamentos; IDS 1.0 não expressa exigência de tipo com nome livre de forma útil."
           objeto: "Requisito de Porta"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -13641,9 +14598,10 @@ Ontologia:
         classe: BR.A.Porta
         Fatos:
           é.pertencente.a: "BR_Req_de_Porta"
+          é.fase: "BR_Fase6"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F6 - Código: A-02 - Objeto: Porta Verificação_T - Requisito: Name do tipo conferido no quadro de esquadrias/equipamentos; IDS 1.0 não expressa exigência de tipo com nome livre de forma útil."
+          ids.descrição: "Código: A-02 - Objeto: Porta Verificação_T - Requisito: Name do tipo conferido no quadro de esquadrias/equipamentos; IDS 1.0 não expressa exigência de tipo com nome livre de forma útil."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCDOOR"
           ids.entidade.tipo: "[ DOOR ]"
@@ -13652,7 +14610,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_POR_072"
           ids.nome: "Requisito de Porta"
-          req.instrução: "Em Fase: F6 - Código: A-02 - Objeto: Porta Verificação_T - Requisito: Name do tipo conferido no quadro de esquadrias/equipamentos; IDS 1.0 não expressa exigência de tipo com nome livre de forma útil."
+          fase: "F6"
+          req.instrução: "Código: A-02 - Objeto: Porta Verificação_T - Requisito: Name do tipo conferido no quadro de esquadrias/equipamentos; IDS 1.0 não expressa exigência de tipo com nome livre de forma útil."
           objeto: "Requisito de Porta"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -13661,9 +14620,10 @@ Ontologia:
         classe: BR.A.Porta
         Fatos:
           é.pertencente.a: "BR_Req_de_Porta"
+          é.fase: "BR_Fase7"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F7 - Código: A-02 - Objeto: Porta Verificação_T - Requisito: Name do tipo conferido no quadro de esquadrias/equipamentos; IDS 1.0 não expressa exigência de tipo com nome livre de forma útil."
+          ids.descrição: "Código: A-02 - Objeto: Porta Verificação_T - Requisito: Name do tipo conferido no quadro de esquadrias/equipamentos; IDS 1.0 não expressa exigência de tipo com nome livre de forma útil."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCDOOR"
           ids.entidade.tipo: "[ DOOR ]"
@@ -13672,7 +14632,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_POR_073"
           ids.nome: "Requisito de Porta"
-          req.instrução: "Em Fase: F7 - Código: A-02 - Objeto: Porta Verificação_T - Requisito: Name do tipo conferido no quadro de esquadrias/equipamentos; IDS 1.0 não expressa exigência de tipo com nome livre de forma útil."
+          fase: "F7"
+          req.instrução: "Código: A-02 - Objeto: Porta Verificação_T - Requisito: Name do tipo conferido no quadro de esquadrias/equipamentos; IDS 1.0 não expressa exigência de tipo com nome livre de forma útil."
           objeto: "Requisito de Porta"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -13697,9 +14658,10 @@ Ontologia:
         classe: BR.A.Rampa
         Fatos:
           é.pertencente.a: "BR_Req_de_Rampa"
+          é.fase: "BR_Fase3"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F3 - Código: A-09 - Objeto: Rampa IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
+          ids.descrição: "Código: A-09 - Objeto: Rampa IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCRAMP"
           ids.cardinalidade.min: "1"
@@ -13707,7 +14669,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_RAM_001"
           ids.nome: "Requisito de Rampa"
-          req.instrução: "Em Fase: F3 - Código: A-09 - Objeto: Rampa IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
+          fase: "F3"
+          req.instrução: "Código: A-09 - Objeto: Rampa IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
           req.pset: "CPset_ArquiteturaCustomizados"
           req.propriedade.nome: "CodigoEAP"
           req.propriedade.tipo: "IFCLABEL"
@@ -13720,9 +14683,10 @@ Ontologia:
         classe: BR.A.Rampa
         Fatos:
           é.pertencente.a: "BR_Req_de_Rampa"
+          é.fase: "BR_Fase4"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F4 - Código: A-09 - Objeto: Rampa IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
+          ids.descrição: "Código: A-09 - Objeto: Rampa IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCRAMP"
           ids.cardinalidade.min: "1"
@@ -13730,7 +14694,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_RAM_002"
           ids.nome: "Requisito de Rampa"
-          req.instrução: "Em Fase: F4 - Código: A-09 - Objeto: Rampa IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
+          fase: "F4"
+          req.instrução: "Código: A-09 - Objeto: Rampa IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
           req.pset: "CPset_ArquiteturaCustomizados"
           req.propriedade.nome: "CodigoEAP"
           req.propriedade.tipo: "IFCLABEL"
@@ -13743,9 +14708,10 @@ Ontologia:
         classe: BR.A.Rampa
         Fatos:
           é.pertencente.a: "BR_Req_de_Rampa"
+          é.fase: "BR_Fase5"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F5 - Código: A-09 - Objeto: Rampa IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
+          ids.descrição: "Código: A-09 - Objeto: Rampa IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCRAMP"
           ids.cardinalidade.min: "1"
@@ -13753,7 +14719,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_RAM_003"
           ids.nome: "Requisito de Rampa"
-          req.instrução: "Em Fase: F5 - Código: A-09 - Objeto: Rampa IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
+          fase: "F5"
+          req.instrução: "Código: A-09 - Objeto: Rampa IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
           req.pset: "CPset_ArquiteturaCustomizados"
           req.propriedade.nome: "CodigoEAP"
           req.propriedade.tipo: "IFCLABEL"
@@ -13766,9 +14733,10 @@ Ontologia:
         classe: BR.A.Rampa
         Fatos:
           é.pertencente.a: "BR_Req_de_Rampa"
+          é.fase: "BR_Fase5"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F5 - Código: A-09 - Objeto: Rampa IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
+          ids.descrição: "Código: A-09 - Objeto: Rampa IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCRAMP"
           ids.cardinalidade.min: "1"
@@ -13776,7 +14744,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_RAM_004"
           ids.nome: "Requisito de Rampa"
-          req.instrução: "Em Fase: F5 - Código: A-09 - Objeto: Rampa IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
+          fase: "F5"
+          req.instrução: "Código: A-09 - Objeto: Rampa IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
           req.pset: "CPset_ArquiteturaCustomizados"
           req.propriedade.nome: "StatusExecucao"
           req.propriedade.tipo: "IFCLABEL"
@@ -13789,9 +14758,10 @@ Ontologia:
         classe: BR.A.Rampa
         Fatos:
           é.pertencente.a: "BR_Req_de_Rampa"
+          é.fase: "BR_Fase5"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F5 - Código: A-09 - Objeto: Rampa IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
+          ids.descrição: "Código: A-09 - Objeto: Rampa IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCRAMP"
           ids.cardinalidade.min: "1"
@@ -13799,7 +14769,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_RAM_005"
           ids.nome: "Requisito de Rampa"
-          req.instrução: "Em Fase: F5 - Código: A-09 - Objeto: Rampa IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
+          fase: "F5"
+          req.instrução: "Código: A-09 - Objeto: Rampa IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
           req.pset: "CPset_ArquiteturaCustomizados"
           req.propriedade.nome: "DataConclusao"
           req.propriedade.tipo: "IFCLABEL"
@@ -13812,9 +14783,10 @@ Ontologia:
         classe: BR.A.Rampa
         Fatos:
           é.pertencente.a: "BR_Req_de_Rampa"
+          é.fase: "BR_Fase6"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F6 - Código: A-09 - Objeto: Rampa IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
+          ids.descrição: "Código: A-09 - Objeto: Rampa IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCRAMP"
           ids.cardinalidade.min: "1"
@@ -13822,7 +14794,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_RAM_006"
           ids.nome: "Requisito de Rampa"
-          req.instrução: "Em Fase: F6 - Código: A-09 - Objeto: Rampa IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
+          fase: "F6"
+          req.instrução: "Código: A-09 - Objeto: Rampa IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
           req.pset: "CPset_ArquiteturaCustomizados"
           req.propriedade.nome: "CodigoEAP"
           req.propriedade.tipo: "IFCLABEL"
@@ -13835,9 +14808,10 @@ Ontologia:
         classe: BR.A.Rampa
         Fatos:
           é.pertencente.a: "BR_Req_de_Rampa"
+          é.fase: "BR_Fase6"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F6 - Código: A-09 - Objeto: Rampa IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
+          ids.descrição: "Código: A-09 - Objeto: Rampa IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCRAMP"
           ids.cardinalidade.min: "1"
@@ -13845,7 +14819,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_RAM_007"
           ids.nome: "Requisito de Rampa"
-          req.instrução: "Em Fase: F6 - Código: A-09 - Objeto: Rampa IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
+          fase: "F6"
+          req.instrução: "Código: A-09 - Objeto: Rampa IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
           req.pset: "CPset_ArquiteturaCustomizados"
           req.propriedade.nome: "StatusExecucao"
           req.propriedade.tipo: "IFCLABEL"
@@ -13858,9 +14833,10 @@ Ontologia:
         classe: BR.A.Rampa
         Fatos:
           é.pertencente.a: "BR_Req_de_Rampa"
+          é.fase: "BR_Fase6"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F6 - Código: A-09 - Objeto: Rampa IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
+          ids.descrição: "Código: A-09 - Objeto: Rampa IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCRAMP"
           ids.cardinalidade.min: "1"
@@ -13868,7 +14844,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_RAM_008"
           ids.nome: "Requisito de Rampa"
-          req.instrução: "Em Fase: F6 - Código: A-09 - Objeto: Rampa IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
+          fase: "F6"
+          req.instrução: "Código: A-09 - Objeto: Rampa IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
           req.pset: "CPset_ArquiteturaCustomizados"
           req.propriedade.nome: "DataConclusao"
           req.propriedade.tipo: "IFCLABEL"
@@ -13881,9 +14858,10 @@ Ontologia:
         classe: BR.A.Rampa
         Fatos:
           é.pertencente.a: "BR_Req_de_Rampa"
+          é.fase: "BR_Fase0"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F0 - Código: A-09 - Objeto: Rampa Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          ids.descrição: "Código: A-09 - Objeto: Rampa Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCRAMP"
           ids.cardinalidade.min: "1"
@@ -13892,7 +14870,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_RAM_009"
           ids.nome: "Requisito de Rampa"
-          req.instrução: "Em Fase: F0 - Código: A-09 - Objeto: Rampa Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          fase: "F0"
+          req.instrução: "Código: A-09 - Objeto: Rampa Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
           objeto: "Requisito de Rampa"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -13901,9 +14880,10 @@ Ontologia:
         classe: BR.A.Rampa
         Fatos:
           é.pertencente.a: "BR_Req_de_Rampa"
+          é.fase: "BR_Fase0"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F0 - Código: A-09 - Objeto: Rampa - Requisito: Atributo exigido."
+          ids.descrição: "Código: A-09 - Objeto: Rampa - Requisito: Atributo exigido."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCRAMP"
           ids.cardinalidade.min: "1"
@@ -13913,7 +14893,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_RAM_010"
           ids.nome: "Requisito de Rampa"
-          req.instrução: "Em Fase: F0 - Código: A-09 - Objeto: Rampa - Requisito: Atributo exigido."
+          fase: "F0"
+          req.instrução: "Código: A-09 - Objeto: Rampa - Requisito: Atributo exigido."
           objeto: "Requisito de Rampa"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -13922,9 +14903,10 @@ Ontologia:
         classe: BR.A.Rampa
         Fatos:
           é.pertencente.a: "BR_Req_de_Rampa"
+          é.fase: "BR_Fase0"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F0 - Código: A-09 - Objeto: Rampa - Requisito: Atributo exigido."
+          ids.descrição: "Código: A-09 - Objeto: Rampa - Requisito: Atributo exigido."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCRAMP"
           ids.cardinalidade.min: "1"
@@ -13934,7 +14916,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_RAM_011"
           ids.nome: "Requisito de Rampa"
-          req.instrução: "Em Fase: F0 - Código: A-09 - Objeto: Rampa - Requisito: Atributo exigido."
+          fase: "F0"
+          req.instrução: "Código: A-09 - Objeto: Rampa - Requisito: Atributo exigido."
           objeto: "Requisito de Rampa"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -13943,9 +14926,10 @@ Ontologia:
         classe: BR.A.Rampa
         Fatos:
           é.pertencente.a: "BR_Req_de_Rampa"
+          é.fase: "BR_Fase2"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F2 - Código: A-09 - Objeto: Rampa Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          ids.descrição: "Código: A-09 - Objeto: Rampa Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCRAMP"
           ids.cardinalidade.min: "1"
@@ -13954,7 +14938,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_RAM_012"
           ids.nome: "Requisito de Rampa"
-          req.instrução: "Em Fase: F2 - Código: A-09 - Objeto: Rampa Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          fase: "F2"
+          req.instrução: "Código: A-09 - Objeto: Rampa Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
           objeto: "Requisito de Rampa"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -13963,9 +14948,10 @@ Ontologia:
         classe: BR.A.Rampa
         Fatos:
           é.pertencente.a: "BR_Req_de_Rampa"
+          é.fase: "BR_Fase2"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F2 - Código: A-09 - Objeto: Rampa - Requisito: Atributo exigido."
+          ids.descrição: "Código: A-09 - Objeto: Rampa - Requisito: Atributo exigido."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCRAMP"
           ids.cardinalidade.min: "1"
@@ -13975,7 +14961,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_RAM_013"
           ids.nome: "Requisito de Rampa"
-          req.instrução: "Em Fase: F2 - Código: A-09 - Objeto: Rampa - Requisito: Atributo exigido."
+          fase: "F2"
+          req.instrução: "Código: A-09 - Objeto: Rampa - Requisito: Atributo exigido."
           objeto: "Requisito de Rampa"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -13984,9 +14971,10 @@ Ontologia:
         classe: BR.A.Rampa
         Fatos:
           é.pertencente.a: "BR_Req_de_Rampa"
+          é.fase: "BR_Fase3"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F3 - Código: A-09 - Objeto: Rampa Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          ids.descrição: "Código: A-09 - Objeto: Rampa Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCRAMP"
           ids.cardinalidade.min: "1"
@@ -13995,7 +14983,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_RAM_014"
           ids.nome: "Requisito de Rampa"
-          req.instrução: "Em Fase: F3 - Código: A-09 - Objeto: Rampa Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          fase: "F3"
+          req.instrução: "Código: A-09 - Objeto: Rampa Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
           objeto: "Requisito de Rampa"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -14004,9 +14993,10 @@ Ontologia:
         classe: BR.A.Rampa
         Fatos:
           é.pertencente.a: "BR_Req_de_Rampa"
+          é.fase: "BR_Fase3"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F3 - Código: A-09 - Objeto: Rampa - Requisito: Atributo exigido."
+          ids.descrição: "Código: A-09 - Objeto: Rampa - Requisito: Atributo exigido."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCRAMP"
           ids.cardinalidade.min: "1"
@@ -14016,7 +15006,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_RAM_015"
           ids.nome: "Requisito de Rampa"
-          req.instrução: "Em Fase: F3 - Código: A-09 - Objeto: Rampa - Requisito: Atributo exigido."
+          fase: "F3"
+          req.instrução: "Código: A-09 - Objeto: Rampa - Requisito: Atributo exigido."
           objeto: "Requisito de Rampa"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -14025,9 +15016,10 @@ Ontologia:
         classe: BR.A.Rampa
         Fatos:
           é.pertencente.a: "BR_Req_de_Rampa"
+          é.fase: "BR_Fase3"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F3 - Código: A-09 - Objeto: Rampa - Requisito: Atributo exigido."
+          ids.descrição: "Código: A-09 - Objeto: Rampa - Requisito: Atributo exigido."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCRAMP"
           ids.cardinalidade.min: "1"
@@ -14037,7 +15029,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_RAM_016"
           ids.nome: "Requisito de Rampa"
-          req.instrução: "Em Fase: F3 - Código: A-09 - Objeto: Rampa - Requisito: Atributo exigido."
+          fase: "F3"
+          req.instrução: "Código: A-09 - Objeto: Rampa - Requisito: Atributo exigido."
           objeto: "Requisito de Rampa"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -14046,9 +15039,10 @@ Ontologia:
         classe: BR.A.Rampa
         Fatos:
           é.pertencente.a: "BR_Req_de_Rampa"
+          é.fase: "BR_Fase4"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F4 - Código: A-09 - Objeto: Rampa Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          ids.descrição: "Código: A-09 - Objeto: Rampa Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCRAMP"
           ids.cardinalidade.min: "1"
@@ -14057,7 +15051,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_RAM_017"
           ids.nome: "Requisito de Rampa"
-          req.instrução: "Em Fase: F4 - Código: A-09 - Objeto: Rampa Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          fase: "F4"
+          req.instrução: "Código: A-09 - Objeto: Rampa Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
           objeto: "Requisito de Rampa"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -14066,9 +15061,10 @@ Ontologia:
         classe: BR.A.Rampa
         Fatos:
           é.pertencente.a: "BR_Req_de_Rampa"
+          é.fase: "BR_Fase4"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F4 - Código: A-09 - Objeto: Rampa - Requisito: Atributo exigido."
+          ids.descrição: "Código: A-09 - Objeto: Rampa - Requisito: Atributo exigido."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCRAMP"
           ids.cardinalidade.min: "1"
@@ -14078,7 +15074,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_RAM_018"
           ids.nome: "Requisito de Rampa"
-          req.instrução: "Em Fase: F4 - Código: A-09 - Objeto: Rampa - Requisito: Atributo exigido."
+          fase: "F4"
+          req.instrução: "Código: A-09 - Objeto: Rampa - Requisito: Atributo exigido."
           objeto: "Requisito de Rampa"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -14087,9 +15084,10 @@ Ontologia:
         classe: BR.A.Rampa
         Fatos:
           é.pertencente.a: "BR_Req_de_Rampa"
+          é.fase: "BR_Fase4"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F4 - Código: A-09 - Objeto: Rampa - Requisito: Atributo exigido."
+          ids.descrição: "Código: A-09 - Objeto: Rampa - Requisito: Atributo exigido."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCRAMP"
           ids.cardinalidade.min: "1"
@@ -14099,7 +15097,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_RAM_019"
           ids.nome: "Requisito de Rampa"
-          req.instrução: "Em Fase: F4 - Código: A-09 - Objeto: Rampa - Requisito: Atributo exigido."
+          fase: "F4"
+          req.instrução: "Código: A-09 - Objeto: Rampa - Requisito: Atributo exigido."
           objeto: "Requisito de Rampa"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -14108,9 +15107,10 @@ Ontologia:
         classe: BR.A.Rampa
         Fatos:
           é.pertencente.a: "BR_Req_de_Rampa"
+          é.fase: "BR_Fase5"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F5 - Código: A-09 - Objeto: Rampa Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          ids.descrição: "Código: A-09 - Objeto: Rampa Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCRAMP"
           ids.cardinalidade.min: "1"
@@ -14119,7 +15119,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_RAM_020"
           ids.nome: "Requisito de Rampa"
-          req.instrução: "Em Fase: F5 - Código: A-09 - Objeto: Rampa Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          fase: "F5"
+          req.instrução: "Código: A-09 - Objeto: Rampa Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
           objeto: "Requisito de Rampa"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -14128,9 +15129,10 @@ Ontologia:
         classe: BR.A.Rampa
         Fatos:
           é.pertencente.a: "BR_Req_de_Rampa"
+          é.fase: "BR_Fase5"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F5 - Código: A-09 - Objeto: Rampa - Requisito: Atributo exigido."
+          ids.descrição: "Código: A-09 - Objeto: Rampa - Requisito: Atributo exigido."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCRAMP"
           ids.cardinalidade.min: "1"
@@ -14140,7 +15142,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_RAM_021"
           ids.nome: "Requisito de Rampa"
-          req.instrução: "Em Fase: F5 - Código: A-09 - Objeto: Rampa - Requisito: Atributo exigido."
+          fase: "F5"
+          req.instrução: "Código: A-09 - Objeto: Rampa - Requisito: Atributo exigido."
           objeto: "Requisito de Rampa"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -14149,9 +15152,10 @@ Ontologia:
         classe: BR.A.Rampa
         Fatos:
           é.pertencente.a: "BR_Req_de_Rampa"
+          é.fase: "BR_Fase5"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F5 - Código: A-09 - Objeto: Rampa - Requisito: Atributo exigido."
+          ids.descrição: "Código: A-09 - Objeto: Rampa - Requisito: Atributo exigido."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCRAMP"
           ids.cardinalidade.min: "1"
@@ -14161,7 +15165,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_RAM_022"
           ids.nome: "Requisito de Rampa"
-          req.instrução: "Em Fase: F5 - Código: A-09 - Objeto: Rampa - Requisito: Atributo exigido."
+          fase: "F5"
+          req.instrução: "Código: A-09 - Objeto: Rampa - Requisito: Atributo exigido."
           objeto: "Requisito de Rampa"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -14170,9 +15175,10 @@ Ontologia:
         classe: BR.A.Rampa
         Fatos:
           é.pertencente.a: "BR_Req_de_Rampa"
+          é.fase: "BR_Fase6"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F6 - Código: A-09 - Objeto: Rampa Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          ids.descrição: "Código: A-09 - Objeto: Rampa Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCRAMP"
           ids.cardinalidade.min: "1"
@@ -14181,7 +15187,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_RAM_023"
           ids.nome: "Requisito de Rampa"
-          req.instrução: "Em Fase: F6 - Código: A-09 - Objeto: Rampa Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          fase: "F6"
+          req.instrução: "Código: A-09 - Objeto: Rampa Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
           objeto: "Requisito de Rampa"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -14190,9 +15197,10 @@ Ontologia:
         classe: BR.A.Rampa
         Fatos:
           é.pertencente.a: "BR_Req_de_Rampa"
+          é.fase: "BR_Fase6"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F6 - Código: A-09 - Objeto: Rampa - Requisito: Atributo exigido."
+          ids.descrição: "Código: A-09 - Objeto: Rampa - Requisito: Atributo exigido."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCRAMP"
           ids.cardinalidade.min: "1"
@@ -14202,7 +15210,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_RAM_024"
           ids.nome: "Requisito de Rampa"
-          req.instrução: "Em Fase: F6 - Código: A-09 - Objeto: Rampa - Requisito: Atributo exigido."
+          fase: "F6"
+          req.instrução: "Código: A-09 - Objeto: Rampa - Requisito: Atributo exigido."
           objeto: "Requisito de Rampa"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -14211,9 +15220,10 @@ Ontologia:
         classe: BR.A.Rampa
         Fatos:
           é.pertencente.a: "BR_Req_de_Rampa"
+          é.fase: "BR_Fase6"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F6 - Código: A-09 - Objeto: Rampa - Requisito: Atributo exigido."
+          ids.descrição: "Código: A-09 - Objeto: Rampa - Requisito: Atributo exigido."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCRAMP"
           ids.cardinalidade.min: "1"
@@ -14223,7 +15233,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_RAM_025"
           ids.nome: "Requisito de Rampa"
-          req.instrução: "Em Fase: F6 - Código: A-09 - Objeto: Rampa - Requisito: Atributo exigido."
+          fase: "F6"
+          req.instrução: "Código: A-09 - Objeto: Rampa - Requisito: Atributo exigido."
           objeto: "Requisito de Rampa"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -14232,9 +15243,10 @@ Ontologia:
         classe: BR.A.Rampa
         Fatos:
           é.pertencente.a: "BR_Req_de_Rampa"
+          é.fase: "BR_Fase7"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F7 - Código: A-09 - Objeto: Rampa Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          ids.descrição: "Código: A-09 - Objeto: Rampa Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCRAMP"
           ids.cardinalidade.min: "1"
@@ -14243,7 +15255,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_RAM_026"
           ids.nome: "Requisito de Rampa"
-          req.instrução: "Em Fase: F7 - Código: A-09 - Objeto: Rampa Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          fase: "F7"
+          req.instrução: "Código: A-09 - Objeto: Rampa Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
           objeto: "Requisito de Rampa"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -14252,9 +15265,10 @@ Ontologia:
         classe: BR.A.Rampa
         Fatos:
           é.pertencente.a: "BR_Req_de_Rampa"
+          é.fase: "BR_Fase7"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F7 - Código: A-09 - Objeto: Rampa - Requisito: Atributo exigido."
+          ids.descrição: "Código: A-09 - Objeto: Rampa - Requisito: Atributo exigido."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCRAMP"
           ids.cardinalidade.min: "1"
@@ -14264,7 +15278,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_RAM_027"
           ids.nome: "Requisito de Rampa"
-          req.instrução: "Em Fase: F7 - Código: A-09 - Objeto: Rampa - Requisito: Atributo exigido."
+          fase: "F7"
+          req.instrução: "Código: A-09 - Objeto: Rampa - Requisito: Atributo exigido."
           objeto: "Requisito de Rampa"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -14273,9 +15288,10 @@ Ontologia:
         classe: BR.A.Rampa
         Fatos:
           é.pertencente.a: "BR_Req_de_Rampa"
+          é.fase: "BR_Fase7"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F7 - Código: A-09 - Objeto: Rampa - Requisito: Atributo exigido."
+          ids.descrição: "Código: A-09 - Objeto: Rampa - Requisito: Atributo exigido."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCRAMP"
           ids.cardinalidade.min: "1"
@@ -14285,7 +15301,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_RAM_028"
           ids.nome: "Requisito de Rampa"
-          req.instrução: "Em Fase: F7 - Código: A-09 - Objeto: Rampa - Requisito: Atributo exigido."
+          fase: "F7"
+          req.instrução: "Código: A-09 - Objeto: Rampa - Requisito: Atributo exigido."
           objeto: "Requisito de Rampa"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -14294,9 +15311,10 @@ Ontologia:
         classe: BR.A.Rampa
         Fatos:
           é.pertencente.a: "BR_Req_de_Rampa"
+          é.fase: "BR_Fase0"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F0 - Código: A-09 - Objeto: Rampa - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          ids.descrição: "Código: A-09 - Objeto: Rampa - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCRAMP"
           ids.cardinalidade.min: "1"
@@ -14306,7 +15324,8 @@ Ontologia:
           req.classificação.código: "Regex"
           ids.id: "BIM_BR - Req_RAM_029"
           ids.nome: "Requisito de Rampa"
-          req.instrução: "Em Fase: F0 - Código: A-09 - Objeto: Rampa - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          fase: "F0"
+          req.instrução: "Código: A-09 - Objeto: Rampa - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
           objeto: "Requisito de Rampa"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -14315,9 +15334,10 @@ Ontologia:
         classe: BR.A.Rampa
         Fatos:
           é.pertencente.a: "BR_Req_de_Rampa"
+          é.fase: "BR_Fase3"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F3 - Código: A-09 - Objeto: Rampa - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          ids.descrição: "Código: A-09 - Objeto: Rampa - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCRAMP"
           ids.cardinalidade.min: "1"
@@ -14327,7 +15347,8 @@ Ontologia:
           req.classificação.código: "Regex"
           ids.id: "BIM_BR - Req_RAM_030"
           ids.nome: "Requisito de Rampa"
-          req.instrução: "Em Fase: F3 - Código: A-09 - Objeto: Rampa - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          fase: "F3"
+          req.instrução: "Código: A-09 - Objeto: Rampa - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
           objeto: "Requisito de Rampa"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -14336,9 +15357,10 @@ Ontologia:
         classe: BR.A.Rampa
         Fatos:
           é.pertencente.a: "BR_Req_de_Rampa"
+          é.fase: "BR_Fase4"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F4 - Código: A-09 - Objeto: Rampa - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          ids.descrição: "Código: A-09 - Objeto: Rampa - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCRAMP"
           ids.cardinalidade.min: "1"
@@ -14348,7 +15370,8 @@ Ontologia:
           req.classificação.código: "Regex"
           ids.id: "BIM_BR - Req_RAM_031"
           ids.nome: "Requisito de Rampa"
-          req.instrução: "Em Fase: F4 - Código: A-09 - Objeto: Rampa - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          fase: "F4"
+          req.instrução: "Código: A-09 - Objeto: Rampa - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
           objeto: "Requisito de Rampa"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -14357,9 +15380,10 @@ Ontologia:
         classe: BR.A.Rampa
         Fatos:
           é.pertencente.a: "BR_Req_de_Rampa"
+          é.fase: "BR_Fase5"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F5 - Código: A-09 - Objeto: Rampa - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          ids.descrição: "Código: A-09 - Objeto: Rampa - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCRAMP"
           ids.cardinalidade.min: "1"
@@ -14369,7 +15393,8 @@ Ontologia:
           req.classificação.código: "Regex"
           ids.id: "BIM_BR - Req_RAM_032"
           ids.nome: "Requisito de Rampa"
-          req.instrução: "Em Fase: F5 - Código: A-09 - Objeto: Rampa - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          fase: "F5"
+          req.instrução: "Código: A-09 - Objeto: Rampa - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
           objeto: "Requisito de Rampa"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -14378,9 +15403,10 @@ Ontologia:
         classe: BR.A.Rampa
         Fatos:
           é.pertencente.a: "BR_Req_de_Rampa"
+          é.fase: "BR_Fase6"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F6 - Código: A-09 - Objeto: Rampa - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          ids.descrição: "Código: A-09 - Objeto: Rampa - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCRAMP"
           ids.cardinalidade.min: "1"
@@ -14390,7 +15416,8 @@ Ontologia:
           req.classificação.código: "Regex"
           ids.id: "BIM_BR - Req_RAM_033"
           ids.nome: "Requisito de Rampa"
-          req.instrução: "Em Fase: F6 - Código: A-09 - Objeto: Rampa - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          fase: "F6"
+          req.instrução: "Código: A-09 - Objeto: Rampa - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
           objeto: "Requisito de Rampa"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -14399,9 +15426,10 @@ Ontologia:
         classe: BR.A.Rampa
         Fatos:
           é.pertencente.a: "BR_Req_de_Rampa"
+          é.fase: "BR_Fase7"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F7 - Código: A-09 - Objeto: Rampa - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          ids.descrição: "Código: A-09 - Objeto: Rampa - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCRAMP"
           ids.cardinalidade.min: "1"
@@ -14411,7 +15439,8 @@ Ontologia:
           req.classificação.código: "Regex"
           ids.id: "BIM_BR - Req_RAM_034"
           ids.nome: "Requisito de Rampa"
-          req.instrução: "Em Fase: F7 - Código: A-09 - Objeto: Rampa - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          fase: "F7"
+          req.instrução: "Código: A-09 - Objeto: Rampa - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
           objeto: "Requisito de Rampa"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -14420,9 +15449,10 @@ Ontologia:
         classe: BR.A.Rampa
         Fatos:
           é.pertencente.a: "BR_Req_de_Rampa"
+          é.fase: "BR_Fase0"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F0 - Código: A-09 - Objeto: Rampa - Requisito: Parte de Andar."
+          ids.descrição: "Código: A-09 - Objeto: Rampa - Requisito: Parte de Andar."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCRAMP"
           req.parte.de: "IFCRELCONTAINEDINSPATIALSTRUCTURE"
@@ -14432,7 +15462,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_RAM_035"
           ids.nome: "Requisito de Rampa"
-          req.instrução: "Em Fase: F0 - Código: A-09 - Objeto: Rampa - Requisito: Parte de Andar."
+          fase: "F0"
+          req.instrução: "Código: A-09 - Objeto: Rampa - Requisito: Parte de Andar."
           objeto: "Requisito de Rampa"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -14441,9 +15472,10 @@ Ontologia:
         classe: BR.A.Rampa
         Fatos:
           é.pertencente.a: "BR_Req_de_Rampa"
+          é.fase: "BR_Fase2"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F2 - Código: A-09 - Objeto: Rampa - Requisito: Parte de Andar."
+          ids.descrição: "Código: A-09 - Objeto: Rampa - Requisito: Parte de Andar."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCRAMP"
           req.parte.de: "IFCRELCONTAINEDINSPATIALSTRUCTURE"
@@ -14453,7 +15485,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_RAM_036"
           ids.nome: "Requisito de Rampa"
-          req.instrução: "Em Fase: F2 - Código: A-09 - Objeto: Rampa - Requisito: Parte de Andar."
+          fase: "F2"
+          req.instrução: "Código: A-09 - Objeto: Rampa - Requisito: Parte de Andar."
           objeto: "Requisito de Rampa"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -14462,9 +15495,10 @@ Ontologia:
         classe: BR.A.Rampa
         Fatos:
           é.pertencente.a: "BR_Req_de_Rampa"
+          é.fase: "BR_Fase3"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F3 - Código: A-09 - Objeto: Rampa - Requisito: Parte de Andar."
+          ids.descrição: "Código: A-09 - Objeto: Rampa - Requisito: Parte de Andar."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCRAMP"
           req.parte.de: "IFCRELCONTAINEDINSPATIALSTRUCTURE"
@@ -14474,7 +15508,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_RAM_037"
           ids.nome: "Requisito de Rampa"
-          req.instrução: "Em Fase: F3 - Código: A-09 - Objeto: Rampa - Requisito: Parte de Andar."
+          fase: "F3"
+          req.instrução: "Código: A-09 - Objeto: Rampa - Requisito: Parte de Andar."
           objeto: "Requisito de Rampa"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -14483,9 +15518,10 @@ Ontologia:
         classe: BR.A.Rampa
         Fatos:
           é.pertencente.a: "BR_Req_de_Rampa"
+          é.fase: "BR_Fase4"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F4 - Código: A-09 - Objeto: Rampa - Requisito: Parte de Andar."
+          ids.descrição: "Código: A-09 - Objeto: Rampa - Requisito: Parte de Andar."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCRAMP"
           req.parte.de: "IFCRELCONTAINEDINSPATIALSTRUCTURE"
@@ -14495,7 +15531,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_RAM_038"
           ids.nome: "Requisito de Rampa"
-          req.instrução: "Em Fase: F4 - Código: A-09 - Objeto: Rampa - Requisito: Parte de Andar."
+          fase: "F4"
+          req.instrução: "Código: A-09 - Objeto: Rampa - Requisito: Parte de Andar."
           objeto: "Requisito de Rampa"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -14504,9 +15541,10 @@ Ontologia:
         classe: BR.A.Rampa
         Fatos:
           é.pertencente.a: "BR_Req_de_Rampa"
+          é.fase: "BR_Fase5"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F5 - Código: A-09 - Objeto: Rampa - Requisito: Parte de Andar."
+          ids.descrição: "Código: A-09 - Objeto: Rampa - Requisito: Parte de Andar."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCRAMP"
           req.parte.de: "IFCRELCONTAINEDINSPATIALSTRUCTURE"
@@ -14516,7 +15554,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_RAM_039"
           ids.nome: "Requisito de Rampa"
-          req.instrução: "Em Fase: F5 - Código: A-09 - Objeto: Rampa - Requisito: Parte de Andar."
+          fase: "F5"
+          req.instrução: "Código: A-09 - Objeto: Rampa - Requisito: Parte de Andar."
           objeto: "Requisito de Rampa"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -14525,9 +15564,10 @@ Ontologia:
         classe: BR.A.Rampa
         Fatos:
           é.pertencente.a: "BR_Req_de_Rampa"
+          é.fase: "BR_Fase6"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F6 - Código: A-09 - Objeto: Rampa - Requisito: Parte de Andar."
+          ids.descrição: "Código: A-09 - Objeto: Rampa - Requisito: Parte de Andar."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCRAMP"
           req.parte.de: "IFCRELCONTAINEDINSPATIALSTRUCTURE"
@@ -14537,7 +15577,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_RAM_040"
           ids.nome: "Requisito de Rampa"
-          req.instrução: "Em Fase: F6 - Código: A-09 - Objeto: Rampa - Requisito: Parte de Andar."
+          fase: "F6"
+          req.instrução: "Código: A-09 - Objeto: Rampa - Requisito: Parte de Andar."
           objeto: "Requisito de Rampa"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -14546,9 +15587,10 @@ Ontologia:
         classe: BR.A.Rampa
         Fatos:
           é.pertencente.a: "BR_Req_de_Rampa"
+          é.fase: "BR_Fase7"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F7 - Código: A-09 - Objeto: Rampa - Requisito: Parte de Andar."
+          ids.descrição: "Código: A-09 - Objeto: Rampa - Requisito: Parte de Andar."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCRAMP"
           req.parte.de: "IFCRELCONTAINEDINSPATIALSTRUCTURE"
@@ -14558,7 +15600,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_RAM_041"
           ids.nome: "Requisito de Rampa"
-          req.instrução: "Em Fase: F7 - Código: A-09 - Objeto: Rampa - Requisito: Parte de Andar."
+          fase: "F7"
+          req.instrução: "Código: A-09 - Objeto: Rampa - Requisito: Parte de Andar."
           objeto: "Requisito de Rampa"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -14567,9 +15610,10 @@ Ontologia:
         classe: BR.A.Rampa
         Fatos:
           é.pertencente.a: "BR_Req_de_Rampa"
+          é.fase: "BR_Fase0"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F0 - Código: A-09 - Objeto: Rampa - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          ids.descrição: "Código: A-09 - Objeto: Rampa - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCRAMP"
           ids.cardinalidade.min: "1"
@@ -14578,7 +15622,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_RAM_042"
           ids.nome: "Requisito de Rampa"
-          req.instrução: "Em Fase: F0 - Código: A-09 - Objeto: Rampa - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          fase: "F0"
+          req.instrução: "Código: A-09 - Objeto: Rampa - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
           objeto: "Requisito de Rampa"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -14587,9 +15632,10 @@ Ontologia:
         classe: BR.A.Rampa
         Fatos:
           é.pertencente.a: "BR_Req_de_Rampa"
+          é.fase: "BR_Fase2"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F2 - Código: A-09 - Objeto: Rampa - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          ids.descrição: "Código: A-09 - Objeto: Rampa - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCRAMP"
           ids.cardinalidade.min: "1"
@@ -14598,7 +15644,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_RAM_043"
           ids.nome: "Requisito de Rampa"
-          req.instrução: "Em Fase: F2 - Código: A-09 - Objeto: Rampa - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          fase: "F2"
+          req.instrução: "Código: A-09 - Objeto: Rampa - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
           objeto: "Requisito de Rampa"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -14607,9 +15654,10 @@ Ontologia:
         classe: BR.A.Rampa
         Fatos:
           é.pertencente.a: "BR_Req_de_Rampa"
+          é.fase: "BR_Fase3"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F3 - Código: A-09 - Objeto: Rampa - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          ids.descrição: "Código: A-09 - Objeto: Rampa - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCRAMP"
           ids.cardinalidade.min: "1"
@@ -14618,7 +15666,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_RAM_044"
           ids.nome: "Requisito de Rampa"
-          req.instrução: "Em Fase: F3 - Código: A-09 - Objeto: Rampa - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          fase: "F3"
+          req.instrução: "Código: A-09 - Objeto: Rampa - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
           objeto: "Requisito de Rampa"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -14627,9 +15676,10 @@ Ontologia:
         classe: BR.A.Rampa
         Fatos:
           é.pertencente.a: "BR_Req_de_Rampa"
+          é.fase: "BR_Fase4"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F4 - Código: A-09 - Objeto: Rampa - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          ids.descrição: "Código: A-09 - Objeto: Rampa - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCRAMP"
           ids.cardinalidade.min: "1"
@@ -14638,7 +15688,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_RAM_045"
           ids.nome: "Requisito de Rampa"
-          req.instrução: "Em Fase: F4 - Código: A-09 - Objeto: Rampa - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          fase: "F4"
+          req.instrução: "Código: A-09 - Objeto: Rampa - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
           objeto: "Requisito de Rampa"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -14647,9 +15698,10 @@ Ontologia:
         classe: BR.A.Rampa
         Fatos:
           é.pertencente.a: "BR_Req_de_Rampa"
+          é.fase: "BR_Fase5"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F5 - Código: A-09 - Objeto: Rampa - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          ids.descrição: "Código: A-09 - Objeto: Rampa - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCRAMP"
           ids.cardinalidade.min: "1"
@@ -14658,7 +15710,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_RAM_046"
           ids.nome: "Requisito de Rampa"
-          req.instrução: "Em Fase: F5 - Código: A-09 - Objeto: Rampa - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          fase: "F5"
+          req.instrução: "Código: A-09 - Objeto: Rampa - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
           objeto: "Requisito de Rampa"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -14667,9 +15720,10 @@ Ontologia:
         classe: BR.A.Rampa
         Fatos:
           é.pertencente.a: "BR_Req_de_Rampa"
+          é.fase: "BR_Fase6"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F6 - Código: A-09 - Objeto: Rampa - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          ids.descrição: "Código: A-09 - Objeto: Rampa - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCRAMP"
           ids.cardinalidade.min: "1"
@@ -14678,7 +15732,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_RAM_047"
           ids.nome: "Requisito de Rampa"
-          req.instrução: "Em Fase: F6 - Código: A-09 - Objeto: Rampa - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          fase: "F6"
+          req.instrução: "Código: A-09 - Objeto: Rampa - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
           objeto: "Requisito de Rampa"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -14687,9 +15742,10 @@ Ontologia:
         classe: BR.A.Rampa
         Fatos:
           é.pertencente.a: "BR_Req_de_Rampa"
+          é.fase: "BR_Fase7"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F7 - Código: A-09 - Objeto: Rampa - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          ids.descrição: "Código: A-09 - Objeto: Rampa - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCRAMP"
           ids.cardinalidade.min: "1"
@@ -14698,7 +15754,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_RAM_048"
           ids.nome: "Requisito de Rampa"
-          req.instrução: "Em Fase: F7 - Código: A-09 - Objeto: Rampa - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          fase: "F7"
+          req.instrução: "Código: A-09 - Objeto: Rampa - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
           objeto: "Requisito de Rampa"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -14707,9 +15764,10 @@ Ontologia:
         classe: BR.A.Rampa
         Fatos:
           é.pertencente.a: "BR_Req_de_Rampa"
+          é.fase: "BR_Fase3"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F3 - Código: A-09 - Objeto: Rampa - Requisito: RequiredSlope."
+          ids.descrição: "Código: A-09 - Objeto: Rampa - Requisito: RequiredSlope."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCRAMP"
           ids.cardinalidade.min: "1"
@@ -14717,7 +15775,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_RAM_049"
           ids.nome: "Requisito de Rampa"
-          req.instrução: "Em Fase: F3 - Código: A-09 - Objeto: Rampa - Requisito: RequiredSlope."
+          fase: "F3"
+          req.instrução: "Código: A-09 - Objeto: Rampa - Requisito: RequiredSlope."
           req.pset: "Pset_RampCommon"
           req.propriedade.nome: "RequiredSlope"
           req.propriedade.tipo: "IFCPLANEANGLEMEASURE"
@@ -14730,9 +15789,10 @@ Ontologia:
         classe: BR.A.Rampa
         Fatos:
           é.pertencente.a: "BR_Req_de_Rampa"
+          é.fase: "BR_Fase3"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F3 - Código: A-09 - Objeto: Rampa - Requisito: HandicapAccessible."
+          ids.descrição: "Código: A-09 - Objeto: Rampa - Requisito: HandicapAccessible."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCRAMP"
           ids.cardinalidade.min: "1"
@@ -14740,7 +15800,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_RAM_050"
           ids.nome: "Requisito de Rampa"
-          req.instrução: "Em Fase: F3 - Código: A-09 - Objeto: Rampa - Requisito: HandicapAccessible."
+          fase: "F3"
+          req.instrução: "Código: A-09 - Objeto: Rampa - Requisito: HandicapAccessible."
           req.pset: "Pset_RampCommon"
           req.propriedade.nome: "HandicapAccessible"
           req.propriedade.tipo: "IFCBOOLEAN"
@@ -14753,9 +15814,10 @@ Ontologia:
         classe: BR.A.Rampa
         Fatos:
           é.pertencente.a: "BR_Req_de_Rampa"
+          é.fase: "BR_Fase4"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F4 - Código: A-09 - Objeto: Rampa - Requisito: RequiredSlope."
+          ids.descrição: "Código: A-09 - Objeto: Rampa - Requisito: RequiredSlope."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCRAMP"
           ids.cardinalidade.min: "1"
@@ -14763,7 +15825,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_RAM_051"
           ids.nome: "Requisito de Rampa"
-          req.instrução: "Em Fase: F4 - Código: A-09 - Objeto: Rampa - Requisito: RequiredSlope."
+          fase: "F4"
+          req.instrução: "Código: A-09 - Objeto: Rampa - Requisito: RequiredSlope."
           req.pset: "Pset_RampCommon"
           req.propriedade.nome: "RequiredSlope"
           req.propriedade.tipo: "IFCPLANEANGLEMEASURE"
@@ -14776,9 +15839,10 @@ Ontologia:
         classe: BR.A.Rampa
         Fatos:
           é.pertencente.a: "BR_Req_de_Rampa"
+          é.fase: "BR_Fase4"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F4 - Código: A-09 - Objeto: Rampa - Requisito: HandicapAccessible."
+          ids.descrição: "Código: A-09 - Objeto: Rampa - Requisito: HandicapAccessible."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCRAMP"
           ids.cardinalidade.min: "1"
@@ -14786,7 +15850,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_RAM_052"
           ids.nome: "Requisito de Rampa"
-          req.instrução: "Em Fase: F4 - Código: A-09 - Objeto: Rampa - Requisito: HandicapAccessible."
+          fase: "F4"
+          req.instrução: "Código: A-09 - Objeto: Rampa - Requisito: HandicapAccessible."
           req.pset: "Pset_RampCommon"
           req.propriedade.nome: "HandicapAccessible"
           req.propriedade.tipo: "IFCBOOLEAN"
@@ -14799,9 +15864,10 @@ Ontologia:
         classe: BR.A.Rampa
         Fatos:
           é.pertencente.a: "BR_Req_de_Rampa"
+          é.fase: "BR_Fase5"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F5 - Código: A-09 - Objeto: Rampa - Requisito: RequiredSlope."
+          ids.descrição: "Código: A-09 - Objeto: Rampa - Requisito: RequiredSlope."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCRAMP"
           ids.cardinalidade.min: "1"
@@ -14809,7 +15875,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_RAM_053"
           ids.nome: "Requisito de Rampa"
-          req.instrução: "Em Fase: F5 - Código: A-09 - Objeto: Rampa - Requisito: RequiredSlope."
+          fase: "F5"
+          req.instrução: "Código: A-09 - Objeto: Rampa - Requisito: RequiredSlope."
           req.pset: "Pset_RampCommon"
           req.propriedade.nome: "RequiredSlope"
           req.propriedade.tipo: "IFCPLANEANGLEMEASURE"
@@ -14822,9 +15889,10 @@ Ontologia:
         classe: BR.A.Rampa
         Fatos:
           é.pertencente.a: "BR_Req_de_Rampa"
+          é.fase: "BR_Fase5"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F5 - Código: A-09 - Objeto: Rampa - Requisito: HandicapAccessible."
+          ids.descrição: "Código: A-09 - Objeto: Rampa - Requisito: HandicapAccessible."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCRAMP"
           ids.cardinalidade.min: "1"
@@ -14832,7 +15900,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_RAM_054"
           ids.nome: "Requisito de Rampa"
-          req.instrução: "Em Fase: F5 - Código: A-09 - Objeto: Rampa - Requisito: HandicapAccessible."
+          fase: "F5"
+          req.instrução: "Código: A-09 - Objeto: Rampa - Requisito: HandicapAccessible."
           req.pset: "Pset_RampCommon"
           req.propriedade.nome: "HandicapAccessible"
           req.propriedade.tipo: "IFCBOOLEAN"
@@ -14845,9 +15914,10 @@ Ontologia:
         classe: BR.A.Rampa
         Fatos:
           é.pertencente.a: "BR_Req_de_Rampa"
+          é.fase: "BR_Fase6"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F6 - Código: A-09 - Objeto: Rampa - Requisito: RequiredSlope."
+          ids.descrição: "Código: A-09 - Objeto: Rampa - Requisito: RequiredSlope."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCRAMP"
           ids.cardinalidade.min: "1"
@@ -14855,7 +15925,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_RAM_055"
           ids.nome: "Requisito de Rampa"
-          req.instrução: "Em Fase: F6 - Código: A-09 - Objeto: Rampa - Requisito: RequiredSlope."
+          fase: "F6"
+          req.instrução: "Código: A-09 - Objeto: Rampa - Requisito: RequiredSlope."
           req.pset: "Pset_RampCommon"
           req.propriedade.nome: "RequiredSlope"
           req.propriedade.tipo: "IFCPLANEANGLEMEASURE"
@@ -14868,9 +15939,10 @@ Ontologia:
         classe: BR.A.Rampa
         Fatos:
           é.pertencente.a: "BR_Req_de_Rampa"
+          é.fase: "BR_Fase6"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F6 - Código: A-09 - Objeto: Rampa - Requisito: HandicapAccessible."
+          ids.descrição: "Código: A-09 - Objeto: Rampa - Requisito: HandicapAccessible."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCRAMP"
           ids.cardinalidade.min: "1"
@@ -14878,7 +15950,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_RAM_056"
           ids.nome: "Requisito de Rampa"
-          req.instrução: "Em Fase: F6 - Código: A-09 - Objeto: Rampa - Requisito: HandicapAccessible."
+          fase: "F6"
+          req.instrução: "Código: A-09 - Objeto: Rampa - Requisito: HandicapAccessible."
           req.pset: "Pset_RampCommon"
           req.propriedade.nome: "HandicapAccessible"
           req.propriedade.tipo: "IFCBOOLEAN"
@@ -14907,9 +15980,10 @@ Ontologia:
         classe: BR.A.Acabamento
         Fatos:
           é.pertencente.a: "BR_Req_de_Acab"
+          é.fase: "BR_Fase3"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F3 - Código: A-06 - Objeto: Revestimento de parede IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
+          ids.descrição: "Código: A-06 - Objeto: Revestimento de parede IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCCOVERING"
           ids.entidade.tipo: "[ CLADDING ]"
@@ -14918,7 +15992,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_ACA_001"
           ids.nome: "Requisito de Acabamento"
-          req.instrução: "Em Fase: F3 - Código: A-06 - Objeto: Revestimento de parede IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
+          fase: "F3"
+          req.instrução: "Código: A-06 - Objeto: Revestimento de parede IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
           req.pset: "CPset_ArquiteturaCustomizados"
           req.propriedade.nome: "CodigoEAP"
           req.propriedade.tipo: "IFCLABEL"
@@ -14931,9 +16006,10 @@ Ontologia:
         classe: BR.A.Acabamento
         Fatos:
           é.pertencente.a: "BR_Req_de_Acab"
+          é.fase: "BR_Fase4"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F4 - Código: A-06 - Objeto: Revestimento de parede IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
+          ids.descrição: "Código: A-06 - Objeto: Revestimento de parede IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCCOVERING"
           ids.entidade.tipo: "[ CLADDING ]"
@@ -14942,7 +16018,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_ACA_002"
           ids.nome: "Requisito de Acabamento"
-          req.instrução: "Em Fase: F4 - Código: A-06 - Objeto: Revestimento de parede IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
+          fase: "F4"
+          req.instrução: "Código: A-06 - Objeto: Revestimento de parede IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
           req.pset: "CPset_ArquiteturaCustomizados"
           req.propriedade.nome: "CodigoEAP"
           req.propriedade.tipo: "IFCLABEL"
@@ -14955,9 +16032,10 @@ Ontologia:
         classe: BR.A.Acabamento
         Fatos:
           é.pertencente.a: "BR_Req_de_Acab"
+          é.fase: "BR_Fase5"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F5 - Código: A-06 - Objeto: Revestimento de parede IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
+          ids.descrição: "Código: A-06 - Objeto: Revestimento de parede IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCCOVERING"
           ids.entidade.tipo: "[ CLADDING ]"
@@ -14966,7 +16044,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_ACA_003"
           ids.nome: "Requisito de Acabamento"
-          req.instrução: "Em Fase: F5 - Código: A-06 - Objeto: Revestimento de parede IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
+          fase: "F5"
+          req.instrução: "Código: A-06 - Objeto: Revestimento de parede IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
           req.pset: "CPset_ArquiteturaCustomizados"
           req.propriedade.nome: "CodigoEAP"
           req.propriedade.tipo: "IFCLABEL"
@@ -14979,9 +16058,10 @@ Ontologia:
         classe: BR.A.Acabamento
         Fatos:
           é.pertencente.a: "BR_Req_de_Acab"
+          é.fase: "BR_Fase5"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F5 - Código: A-06 - Objeto: Revestimento de parede IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
+          ids.descrição: "Código: A-06 - Objeto: Revestimento de parede IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCCOVERING"
           ids.entidade.tipo: "[ CLADDING ]"
@@ -14990,7 +16070,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_ACA_004"
           ids.nome: "Requisito de Acabamento"
-          req.instrução: "Em Fase: F5 - Código: A-06 - Objeto: Revestimento de parede IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
+          fase: "F5"
+          req.instrução: "Código: A-06 - Objeto: Revestimento de parede IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
           req.pset: "CPset_ArquiteturaCustomizados"
           req.propriedade.nome: "StatusExecucao"
           req.propriedade.tipo: "IFCLABEL"
@@ -15003,9 +16084,10 @@ Ontologia:
         classe: BR.A.Acabamento
         Fatos:
           é.pertencente.a: "BR_Req_de_Acab"
+          é.fase: "BR_Fase5"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F5 - Código: A-06 - Objeto: Revestimento de parede IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
+          ids.descrição: "Código: A-06 - Objeto: Revestimento de parede IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCCOVERING"
           ids.entidade.tipo: "[ CLADDING ]"
@@ -15014,7 +16096,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_ACA_005"
           ids.nome: "Requisito de Acabamento"
-          req.instrução: "Em Fase: F5 - Código: A-06 - Objeto: Revestimento de parede IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
+          fase: "F5"
+          req.instrução: "Código: A-06 - Objeto: Revestimento de parede IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
           req.pset: "CPset_ArquiteturaCustomizados"
           req.propriedade.nome: "DataConclusao"
           req.propriedade.tipo: "IFCLABEL"
@@ -15027,9 +16110,10 @@ Ontologia:
         classe: BR.A.Acabamento
         Fatos:
           é.pertencente.a: "BR_Req_de_Acab"
+          é.fase: "BR_Fase6"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F6 - Código: A-06 - Objeto: Revestimento de parede IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
+          ids.descrição: "Código: A-06 - Objeto: Revestimento de parede IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCCOVERING"
           ids.entidade.tipo: "[ CLADDING ]"
@@ -15038,7 +16122,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_ACA_006"
           ids.nome: "Requisito de Acabamento"
-          req.instrução: "Em Fase: F6 - Código: A-06 - Objeto: Revestimento de parede IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
+          fase: "F6"
+          req.instrução: "Código: A-06 - Objeto: Revestimento de parede IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
           req.pset: "CPset_ArquiteturaCustomizados"
           req.propriedade.nome: "CodigoEAP"
           req.propriedade.tipo: "IFCLABEL"
@@ -15051,9 +16136,10 @@ Ontologia:
         classe: BR.A.Acabamento
         Fatos:
           é.pertencente.a: "BR_Req_de_Acab"
+          é.fase: "BR_Fase6"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F6 - Código: A-06 - Objeto: Revestimento de parede IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
+          ids.descrição: "Código: A-06 - Objeto: Revestimento de parede IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCCOVERING"
           ids.entidade.tipo: "[ CLADDING ]"
@@ -15062,7 +16148,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_ACA_007"
           ids.nome: "Requisito de Acabamento"
-          req.instrução: "Em Fase: F6 - Código: A-06 - Objeto: Revestimento de parede IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
+          fase: "F6"
+          req.instrução: "Código: A-06 - Objeto: Revestimento de parede IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
           req.pset: "CPset_ArquiteturaCustomizados"
           req.propriedade.nome: "StatusExecucao"
           req.propriedade.tipo: "IFCLABEL"
@@ -15075,9 +16162,10 @@ Ontologia:
         classe: BR.A.Acabamento
         Fatos:
           é.pertencente.a: "BR_Req_de_Acab"
+          é.fase: "BR_Fase6"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F6 - Código: A-06 - Objeto: Revestimento de parede IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
+          ids.descrição: "Código: A-06 - Objeto: Revestimento de parede IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCCOVERING"
           ids.entidade.tipo: "[ CLADDING ]"
@@ -15086,7 +16174,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_ACA_008"
           ids.nome: "Requisito de Acabamento"
-          req.instrução: "Em Fase: F6 - Código: A-06 - Objeto: Revestimento de parede IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
+          fase: "F6"
+          req.instrução: "Código: A-06 - Objeto: Revestimento de parede IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
           req.pset: "CPset_ArquiteturaCustomizados"
           req.propriedade.nome: "DataConclusao"
           req.propriedade.tipo: "IFCLABEL"
@@ -15099,9 +16188,10 @@ Ontologia:
         classe: BR.A.Acabamento
         Fatos:
           é.pertencente.a: "BR_Req_de_Acab"
+          é.fase: "BR_Fase0"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F0 - Código: A-06 - Objeto: Revestimento de parede Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          ids.descrição: "Código: A-06 - Objeto: Revestimento de parede Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCCOVERING"
           ids.entidade.tipo: "[ CLADDING ]"
@@ -15111,7 +16201,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_ACA_009"
           ids.nome: "Requisito de Acabamento"
-          req.instrução: "Em Fase: F0 - Código: A-06 - Objeto: Revestimento de parede Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          fase: "F0"
+          req.instrução: "Código: A-06 - Objeto: Revestimento de parede Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
           objeto: "Requisito de Acabamento"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -15120,9 +16211,10 @@ Ontologia:
         classe: BR.A.Acabamento
         Fatos:
           é.pertencente.a: "BR_Req_de_Acab"
+          é.fase: "BR_Fase0"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F0 - Código: A-06 - Objeto: Revestimento de parede - Requisito: Atributo exigido."
+          ids.descrição: "Código: A-06 - Objeto: Revestimento de parede - Requisito: Atributo exigido."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCCOVERING"
           ids.entidade.tipo: "[ CLADDING ]"
@@ -15133,7 +16225,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_ACA_010"
           ids.nome: "Requisito de Acabamento"
-          req.instrução: "Em Fase: F0 - Código: A-06 - Objeto: Revestimento de parede - Requisito: Atributo exigido."
+          fase: "F0"
+          req.instrução: "Código: A-06 - Objeto: Revestimento de parede - Requisito: Atributo exigido."
           objeto: "Requisito de Acabamento"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -15142,9 +16235,10 @@ Ontologia:
         classe: BR.A.Acabamento
         Fatos:
           é.pertencente.a: "BR_Req_de_Acab"
+          é.fase: "BR_Fase0"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F0 - Código: A-06 - Objeto: Revestimento de parede - Requisito: Atributo exigido."
+          ids.descrição: "Código: A-06 - Objeto: Revestimento de parede - Requisito: Atributo exigido."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCCOVERING"
           ids.entidade.tipo: "[ CLADDING ]"
@@ -15155,7 +16249,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_ACA_011"
           ids.nome: "Requisito de Acabamento"
-          req.instrução: "Em Fase: F0 - Código: A-06 - Objeto: Revestimento de parede - Requisito: Atributo exigido."
+          fase: "F0"
+          req.instrução: "Código: A-06 - Objeto: Revestimento de parede - Requisito: Atributo exigido."
           objeto: "Requisito de Acabamento"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -15164,9 +16259,10 @@ Ontologia:
         classe: BR.A.Acabamento
         Fatos:
           é.pertencente.a: "BR_Req_de_Acab"
+          é.fase: "BR_Fase2"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F2 - Código: A-06 - Objeto: Revestimento de parede Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          ids.descrição: "Código: A-06 - Objeto: Revestimento de parede Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCCOVERING"
           ids.entidade.tipo: "[ CLADDING ]"
@@ -15176,7 +16272,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_ACA_012"
           ids.nome: "Requisito de Acabamento"
-          req.instrução: "Em Fase: F2 - Código: A-06 - Objeto: Revestimento de parede Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          fase: "F2"
+          req.instrução: "Código: A-06 - Objeto: Revestimento de parede Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
           objeto: "Requisito de Acabamento"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -15185,9 +16282,10 @@ Ontologia:
         classe: BR.A.Acabamento
         Fatos:
           é.pertencente.a: "BR_Req_de_Acab"
+          é.fase: "BR_Fase2"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F2 - Código: A-06 - Objeto: Revestimento de parede - Requisito: Atributo exigido."
+          ids.descrição: "Código: A-06 - Objeto: Revestimento de parede - Requisito: Atributo exigido."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCCOVERING"
           ids.entidade.tipo: "[ CLADDING ]"
@@ -15198,7 +16296,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_ACA_013"
           ids.nome: "Requisito de Acabamento"
-          req.instrução: "Em Fase: F2 - Código: A-06 - Objeto: Revestimento de parede - Requisito: Atributo exigido."
+          fase: "F2"
+          req.instrução: "Código: A-06 - Objeto: Revestimento de parede - Requisito: Atributo exigido."
           objeto: "Requisito de Acabamento"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -15207,9 +16306,10 @@ Ontologia:
         classe: BR.A.Acabamento
         Fatos:
           é.pertencente.a: "BR_Req_de_Acab"
+          é.fase: "BR_Fase3"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F3 - Código: A-06 - Objeto: Revestimento de parede Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          ids.descrição: "Código: A-06 - Objeto: Revestimento de parede Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCCOVERING"
           ids.entidade.tipo: "[ CLADDING ]"
@@ -15219,7 +16319,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_ACA_014"
           ids.nome: "Requisito de Acabamento"
-          req.instrução: "Em Fase: F3 - Código: A-06 - Objeto: Revestimento de parede Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          fase: "F3"
+          req.instrução: "Código: A-06 - Objeto: Revestimento de parede Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
           objeto: "Requisito de Acabamento"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -15228,9 +16329,10 @@ Ontologia:
         classe: BR.A.Acabamento
         Fatos:
           é.pertencente.a: "BR_Req_de_Acab"
+          é.fase: "BR_Fase3"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F3 - Código: A-06 - Objeto: Revestimento de parede - Requisito: Atributo exigido."
+          ids.descrição: "Código: A-06 - Objeto: Revestimento de parede - Requisito: Atributo exigido."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCCOVERING"
           ids.entidade.tipo: "[ CLADDING ]"
@@ -15241,7 +16343,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_ACA_015"
           ids.nome: "Requisito de Acabamento"
-          req.instrução: "Em Fase: F3 - Código: A-06 - Objeto: Revestimento de parede - Requisito: Atributo exigido."
+          fase: "F3"
+          req.instrução: "Código: A-06 - Objeto: Revestimento de parede - Requisito: Atributo exigido."
           objeto: "Requisito de Acabamento"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -15250,9 +16353,10 @@ Ontologia:
         classe: BR.A.Acabamento
         Fatos:
           é.pertencente.a: "BR_Req_de_Acab"
+          é.fase: "BR_Fase3"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F3 - Código: A-06 - Objeto: Revestimento de parede - Requisito: Atributo exigido."
+          ids.descrição: "Código: A-06 - Objeto: Revestimento de parede - Requisito: Atributo exigido."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCCOVERING"
           ids.entidade.tipo: "[ CLADDING ]"
@@ -15263,7 +16367,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_ACA_016"
           ids.nome: "Requisito de Acabamento"
-          req.instrução: "Em Fase: F3 - Código: A-06 - Objeto: Revestimento de parede - Requisito: Atributo exigido."
+          fase: "F3"
+          req.instrução: "Código: A-06 - Objeto: Revestimento de parede - Requisito: Atributo exigido."
           objeto: "Requisito de Acabamento"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -15272,9 +16377,10 @@ Ontologia:
         classe: BR.A.Acabamento
         Fatos:
           é.pertencente.a: "BR_Req_de_Acab"
+          é.fase: "BR_Fase4"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F4 - Código: A-06 - Objeto: Revestimento de parede Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          ids.descrição: "Código: A-06 - Objeto: Revestimento de parede Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCCOVERING"
           ids.entidade.tipo: "[ CLADDING ]"
@@ -15284,7 +16390,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_ACA_017"
           ids.nome: "Requisito de Acabamento"
-          req.instrução: "Em Fase: F4 - Código: A-06 - Objeto: Revestimento de parede Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          fase: "F4"
+          req.instrução: "Código: A-06 - Objeto: Revestimento de parede Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
           objeto: "Requisito de Acabamento"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -15293,9 +16400,10 @@ Ontologia:
         classe: BR.A.Acabamento
         Fatos:
           é.pertencente.a: "BR_Req_de_Acab"
+          é.fase: "BR_Fase4"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F4 - Código: A-06 - Objeto: Revestimento de parede - Requisito: Atributo exigido."
+          ids.descrição: "Código: A-06 - Objeto: Revestimento de parede - Requisito: Atributo exigido."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCCOVERING"
           ids.entidade.tipo: "[ CLADDING ]"
@@ -15306,7 +16414,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_ACA_018"
           ids.nome: "Requisito de Acabamento"
-          req.instrução: "Em Fase: F4 - Código: A-06 - Objeto: Revestimento de parede - Requisito: Atributo exigido."
+          fase: "F4"
+          req.instrução: "Código: A-06 - Objeto: Revestimento de parede - Requisito: Atributo exigido."
           objeto: "Requisito de Acabamento"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -15315,9 +16424,10 @@ Ontologia:
         classe: BR.A.Acabamento
         Fatos:
           é.pertencente.a: "BR_Req_de_Acab"
+          é.fase: "BR_Fase4"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F4 - Código: A-06 - Objeto: Revestimento de parede - Requisito: Atributo exigido."
+          ids.descrição: "Código: A-06 - Objeto: Revestimento de parede - Requisito: Atributo exigido."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCCOVERING"
           ids.entidade.tipo: "[ CLADDING ]"
@@ -15328,7 +16438,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_ACA_019"
           ids.nome: "Requisito de Acabamento"
-          req.instrução: "Em Fase: F4 - Código: A-06 - Objeto: Revestimento de parede - Requisito: Atributo exigido."
+          fase: "F4"
+          req.instrução: "Código: A-06 - Objeto: Revestimento de parede - Requisito: Atributo exigido."
           objeto: "Requisito de Acabamento"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -15337,9 +16448,10 @@ Ontologia:
         classe: BR.A.Acabamento
         Fatos:
           é.pertencente.a: "BR_Req_de_Acab"
+          é.fase: "BR_Fase5"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F5 - Código: A-06 - Objeto: Revestimento de parede Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          ids.descrição: "Código: A-06 - Objeto: Revestimento de parede Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCCOVERING"
           ids.entidade.tipo: "[ CLADDING ]"
@@ -15349,7 +16461,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_ACA_020"
           ids.nome: "Requisito de Acabamento"
-          req.instrução: "Em Fase: F5 - Código: A-06 - Objeto: Revestimento de parede Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          fase: "F5"
+          req.instrução: "Código: A-06 - Objeto: Revestimento de parede Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
           objeto: "Requisito de Acabamento"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -15358,9 +16471,10 @@ Ontologia:
         classe: BR.A.Acabamento
         Fatos:
           é.pertencente.a: "BR_Req_de_Acab"
+          é.fase: "BR_Fase5"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F5 - Código: A-06 - Objeto: Revestimento de parede - Requisito: Atributo exigido."
+          ids.descrição: "Código: A-06 - Objeto: Revestimento de parede - Requisito: Atributo exigido."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCCOVERING"
           ids.entidade.tipo: "[ CLADDING ]"
@@ -15371,7 +16485,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_ACA_021"
           ids.nome: "Requisito de Acabamento"
-          req.instrução: "Em Fase: F5 - Código: A-06 - Objeto: Revestimento de parede - Requisito: Atributo exigido."
+          fase: "F5"
+          req.instrução: "Código: A-06 - Objeto: Revestimento de parede - Requisito: Atributo exigido."
           objeto: "Requisito de Acabamento"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -15380,9 +16495,10 @@ Ontologia:
         classe: BR.A.Acabamento
         Fatos:
           é.pertencente.a: "BR_Req_de_Acab"
+          é.fase: "BR_Fase5"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F5 - Código: A-06 - Objeto: Revestimento de parede - Requisito: Atributo exigido."
+          ids.descrição: "Código: A-06 - Objeto: Revestimento de parede - Requisito: Atributo exigido."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCCOVERING"
           ids.entidade.tipo: "[ CLADDING ]"
@@ -15393,7 +16509,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_ACA_022"
           ids.nome: "Requisito de Acabamento"
-          req.instrução: "Em Fase: F5 - Código: A-06 - Objeto: Revestimento de parede - Requisito: Atributo exigido."
+          fase: "F5"
+          req.instrução: "Código: A-06 - Objeto: Revestimento de parede - Requisito: Atributo exigido."
           objeto: "Requisito de Acabamento"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -15402,9 +16519,10 @@ Ontologia:
         classe: BR.A.Acabamento
         Fatos:
           é.pertencente.a: "BR_Req_de_Acab"
+          é.fase: "BR_Fase6"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F6 - Código: A-06 - Objeto: Revestimento de parede Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          ids.descrição: "Código: A-06 - Objeto: Revestimento de parede Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCCOVERING"
           ids.entidade.tipo: "[ CLADDING ]"
@@ -15414,7 +16532,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_ACA_023"
           ids.nome: "Requisito de Acabamento"
-          req.instrução: "Em Fase: F6 - Código: A-06 - Objeto: Revestimento de parede Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          fase: "F6"
+          req.instrução: "Código: A-06 - Objeto: Revestimento de parede Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
           objeto: "Requisito de Acabamento"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -15423,9 +16542,10 @@ Ontologia:
         classe: BR.A.Acabamento
         Fatos:
           é.pertencente.a: "BR_Req_de_Acab"
+          é.fase: "BR_Fase6"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F6 - Código: A-06 - Objeto: Revestimento de parede - Requisito: Atributo exigido."
+          ids.descrição: "Código: A-06 - Objeto: Revestimento de parede - Requisito: Atributo exigido."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCCOVERING"
           ids.entidade.tipo: "[ CLADDING ]"
@@ -15436,7 +16556,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_ACA_024"
           ids.nome: "Requisito de Acabamento"
-          req.instrução: "Em Fase: F6 - Código: A-06 - Objeto: Revestimento de parede - Requisito: Atributo exigido."
+          fase: "F6"
+          req.instrução: "Código: A-06 - Objeto: Revestimento de parede - Requisito: Atributo exigido."
           objeto: "Requisito de Acabamento"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -15445,9 +16566,10 @@ Ontologia:
         classe: BR.A.Acabamento
         Fatos:
           é.pertencente.a: "BR_Req_de_Acab"
+          é.fase: "BR_Fase6"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F6 - Código: A-06 - Objeto: Revestimento de parede - Requisito: Atributo exigido."
+          ids.descrição: "Código: A-06 - Objeto: Revestimento de parede - Requisito: Atributo exigido."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCCOVERING"
           ids.entidade.tipo: "[ CLADDING ]"
@@ -15458,7 +16580,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_ACA_025"
           ids.nome: "Requisito de Acabamento"
-          req.instrução: "Em Fase: F6 - Código: A-06 - Objeto: Revestimento de parede - Requisito: Atributo exigido."
+          fase: "F6"
+          req.instrução: "Código: A-06 - Objeto: Revestimento de parede - Requisito: Atributo exigido."
           objeto: "Requisito de Acabamento"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -15467,9 +16590,10 @@ Ontologia:
         classe: BR.A.Acabamento
         Fatos:
           é.pertencente.a: "BR_Req_de_Acab"
+          é.fase: "BR_Fase7"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F7 - Código: A-06 - Objeto: Revestimento de parede Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          ids.descrição: "Código: A-06 - Objeto: Revestimento de parede Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCCOVERING"
           ids.entidade.tipo: "[ CLADDING ]"
@@ -15479,7 +16603,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_ACA_026"
           ids.nome: "Requisito de Acabamento"
-          req.instrução: "Em Fase: F7 - Código: A-06 - Objeto: Revestimento de parede Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          fase: "F7"
+          req.instrução: "Código: A-06 - Objeto: Revestimento de parede Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
           objeto: "Requisito de Acabamento"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -15488,9 +16613,10 @@ Ontologia:
         classe: BR.A.Acabamento
         Fatos:
           é.pertencente.a: "BR_Req_de_Acab"
+          é.fase: "BR_Fase7"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F7 - Código: A-06 - Objeto: Revestimento de parede - Requisito: Atributo exigido."
+          ids.descrição: "Código: A-06 - Objeto: Revestimento de parede - Requisito: Atributo exigido."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCCOVERING"
           ids.entidade.tipo: "[ CLADDING ]"
@@ -15501,7 +16627,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_ACA_027"
           ids.nome: "Requisito de Acabamento"
-          req.instrução: "Em Fase: F7 - Código: A-06 - Objeto: Revestimento de parede - Requisito: Atributo exigido."
+          fase: "F7"
+          req.instrução: "Código: A-06 - Objeto: Revestimento de parede - Requisito: Atributo exigido."
           objeto: "Requisito de Acabamento"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -15510,9 +16637,10 @@ Ontologia:
         classe: BR.A.Acabamento
         Fatos:
           é.pertencente.a: "BR_Req_de_Acab"
+          é.fase: "BR_Fase7"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F7 - Código: A-06 - Objeto: Revestimento de parede - Requisito: Atributo exigido."
+          ids.descrição: "Código: A-06 - Objeto: Revestimento de parede - Requisito: Atributo exigido."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCCOVERING"
           ids.entidade.tipo: "[ CLADDING ]"
@@ -15523,7 +16651,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_ACA_028"
           ids.nome: "Requisito de Acabamento"
-          req.instrução: "Em Fase: F7 - Código: A-06 - Objeto: Revestimento de parede - Requisito: Atributo exigido."
+          fase: "F7"
+          req.instrução: "Código: A-06 - Objeto: Revestimento de parede - Requisito: Atributo exigido."
           objeto: "Requisito de Acabamento"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -15532,9 +16661,10 @@ Ontologia:
         classe: BR.A.Acabamento
         Fatos:
           é.pertencente.a: "BR_Req_de_Acab"
+          é.fase: "BR_Fase0"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F0 - Código: A-06 - Objeto: Revestimento de parede - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          ids.descrição: "Código: A-06 - Objeto: Revestimento de parede - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCCOVERING"
           ids.entidade.tipo: "[ CLADDING ]"
@@ -15545,7 +16675,8 @@ Ontologia:
           req.classificação.código: "Regex"
           ids.id: "BIM_BR - Req_ACA_029"
           ids.nome: "Requisito de Acabamento"
-          req.instrução: "Em Fase: F0 - Código: A-06 - Objeto: Revestimento de parede - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          fase: "F0"
+          req.instrução: "Código: A-06 - Objeto: Revestimento de parede - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
           objeto: "Requisito de Acabamento"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -15554,9 +16685,10 @@ Ontologia:
         classe: BR.A.Acabamento
         Fatos:
           é.pertencente.a: "BR_Req_de_Acab"
+          é.fase: "BR_Fase3"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F3 - Código: A-06 - Objeto: Revestimento de parede - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          ids.descrição: "Código: A-06 - Objeto: Revestimento de parede - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCCOVERING"
           ids.entidade.tipo: "[ CLADDING ]"
@@ -15567,7 +16699,8 @@ Ontologia:
           req.classificação.código: "Regex"
           ids.id: "BIM_BR - Req_ACA_030"
           ids.nome: "Requisito de Acabamento"
-          req.instrução: "Em Fase: F3 - Código: A-06 - Objeto: Revestimento de parede - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          fase: "F3"
+          req.instrução: "Código: A-06 - Objeto: Revestimento de parede - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
           objeto: "Requisito de Acabamento"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -15576,9 +16709,10 @@ Ontologia:
         classe: BR.A.Acabamento
         Fatos:
           é.pertencente.a: "BR_Req_de_Acab"
+          é.fase: "BR_Fase4"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F4 - Código: A-06 - Objeto: Revestimento de parede - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          ids.descrição: "Código: A-06 - Objeto: Revestimento de parede - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCCOVERING"
           ids.entidade.tipo: "[ CLADDING ]"
@@ -15589,7 +16723,8 @@ Ontologia:
           req.classificação.código: "Regex"
           ids.id: "BIM_BR - Req_ACA_031"
           ids.nome: "Requisito de Acabamento"
-          req.instrução: "Em Fase: F4 - Código: A-06 - Objeto: Revestimento de parede - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          fase: "F4"
+          req.instrução: "Código: A-06 - Objeto: Revestimento de parede - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
           objeto: "Requisito de Acabamento"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -15598,9 +16733,10 @@ Ontologia:
         classe: BR.A.Acabamento
         Fatos:
           é.pertencente.a: "BR_Req_de_Acab"
+          é.fase: "BR_Fase5"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F5 - Código: A-06 - Objeto: Revestimento de parede - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          ids.descrição: "Código: A-06 - Objeto: Revestimento de parede - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCCOVERING"
           ids.entidade.tipo: "[ CLADDING ]"
@@ -15611,7 +16747,8 @@ Ontologia:
           req.classificação.código: "Regex"
           ids.id: "BIM_BR - Req_ACA_032"
           ids.nome: "Requisito de Acabamento"
-          req.instrução: "Em Fase: F5 - Código: A-06 - Objeto: Revestimento de parede - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          fase: "F5"
+          req.instrução: "Código: A-06 - Objeto: Revestimento de parede - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
           objeto: "Requisito de Acabamento"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -15620,9 +16757,10 @@ Ontologia:
         classe: BR.A.Acabamento
         Fatos:
           é.pertencente.a: "BR_Req_de_Acab"
+          é.fase: "BR_Fase6"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F6 - Código: A-06 - Objeto: Revestimento de parede - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          ids.descrição: "Código: A-06 - Objeto: Revestimento de parede - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCCOVERING"
           ids.entidade.tipo: "[ CLADDING ]"
@@ -15633,7 +16771,8 @@ Ontologia:
           req.classificação.código: "Regex"
           ids.id: "BIM_BR - Req_ACA_033"
           ids.nome: "Requisito de Acabamento"
-          req.instrução: "Em Fase: F6 - Código: A-06 - Objeto: Revestimento de parede - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          fase: "F6"
+          req.instrução: "Código: A-06 - Objeto: Revestimento de parede - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
           objeto: "Requisito de Acabamento"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -15642,9 +16781,10 @@ Ontologia:
         classe: BR.A.Acabamento
         Fatos:
           é.pertencente.a: "BR_Req_de_Acab"
+          é.fase: "BR_Fase7"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F7 - Código: A-06 - Objeto: Revestimento de parede - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          ids.descrição: "Código: A-06 - Objeto: Revestimento de parede - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCCOVERING"
           ids.entidade.tipo: "[ CLADDING ]"
@@ -15655,7 +16795,8 @@ Ontologia:
           req.classificação.código: "Regex"
           ids.id: "BIM_BR - Req_ACA_034"
           ids.nome: "Requisito de Acabamento"
-          req.instrução: "Em Fase: F7 - Código: A-06 - Objeto: Revestimento de parede - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          fase: "F7"
+          req.instrução: "Código: A-06 - Objeto: Revestimento de parede - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
           objeto: "Requisito de Acabamento"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -15664,9 +16805,10 @@ Ontologia:
         classe: BR.A.Acabamento
         Fatos:
           é.pertencente.a: "BR_Req_de_Acab"
+          é.fase: "BR_Fase0"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F0 - Código: A-06 - Objeto: Revestimento de parede - Requisito: Parte de Andar."
+          ids.descrição: "Código: A-06 - Objeto: Revestimento de parede - Requisito: Parte de Andar."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCCOVERING"
           ids.entidade.tipo: "[ CLADDING ]"
@@ -15677,7 +16819,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_ACA_035"
           ids.nome: "Requisito de Acabamento"
-          req.instrução: "Em Fase: F0 - Código: A-06 - Objeto: Revestimento de parede - Requisito: Parte de Andar."
+          fase: "F0"
+          req.instrução: "Código: A-06 - Objeto: Revestimento de parede - Requisito: Parte de Andar."
           objeto: "Requisito de Acabamento"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -15686,9 +16829,10 @@ Ontologia:
         classe: BR.A.Acabamento
         Fatos:
           é.pertencente.a: "BR_Req_de_Acab"
+          é.fase: "BR_Fase2"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F2 - Código: A-06 - Objeto: Revestimento de parede - Requisito: Parte de Andar."
+          ids.descrição: "Código: A-06 - Objeto: Revestimento de parede - Requisito: Parte de Andar."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCCOVERING"
           ids.entidade.tipo: "[ CLADDING ]"
@@ -15699,7 +16843,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_ACA_036"
           ids.nome: "Requisito de Acabamento"
-          req.instrução: "Em Fase: F2 - Código: A-06 - Objeto: Revestimento de parede - Requisito: Parte de Andar."
+          fase: "F2"
+          req.instrução: "Código: A-06 - Objeto: Revestimento de parede - Requisito: Parte de Andar."
           objeto: "Requisito de Acabamento"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -15708,9 +16853,10 @@ Ontologia:
         classe: BR.A.Acabamento
         Fatos:
           é.pertencente.a: "BR_Req_de_Acab"
+          é.fase: "BR_Fase3"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F3 - Código: A-06 - Objeto: Revestimento de parede - Requisito: Parte de Andar."
+          ids.descrição: "Código: A-06 - Objeto: Revestimento de parede - Requisito: Parte de Andar."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCCOVERING"
           ids.entidade.tipo: "[ CLADDING ]"
@@ -15721,7 +16867,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_ACA_037"
           ids.nome: "Requisito de Acabamento"
-          req.instrução: "Em Fase: F3 - Código: A-06 - Objeto: Revestimento de parede - Requisito: Parte de Andar."
+          fase: "F3"
+          req.instrução: "Código: A-06 - Objeto: Revestimento de parede - Requisito: Parte de Andar."
           objeto: "Requisito de Acabamento"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -15730,9 +16877,10 @@ Ontologia:
         classe: BR.A.Acabamento
         Fatos:
           é.pertencente.a: "BR_Req_de_Acab"
+          é.fase: "BR_Fase4"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F4 - Código: A-06 - Objeto: Revestimento de parede - Requisito: Parte de Andar."
+          ids.descrição: "Código: A-06 - Objeto: Revestimento de parede - Requisito: Parte de Andar."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCCOVERING"
           ids.entidade.tipo: "[ CLADDING ]"
@@ -15743,7 +16891,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_ACA_038"
           ids.nome: "Requisito de Acabamento"
-          req.instrução: "Em Fase: F4 - Código: A-06 - Objeto: Revestimento de parede - Requisito: Parte de Andar."
+          fase: "F4"
+          req.instrução: "Código: A-06 - Objeto: Revestimento de parede - Requisito: Parte de Andar."
           objeto: "Requisito de Acabamento"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -15752,9 +16901,10 @@ Ontologia:
         classe: BR.A.Acabamento
         Fatos:
           é.pertencente.a: "BR_Req_de_Acab"
+          é.fase: "BR_Fase5"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F5 - Código: A-06 - Objeto: Revestimento de parede - Requisito: Parte de Andar."
+          ids.descrição: "Código: A-06 - Objeto: Revestimento de parede - Requisito: Parte de Andar."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCCOVERING"
           ids.entidade.tipo: "[ CLADDING ]"
@@ -15765,7 +16915,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_ACA_039"
           ids.nome: "Requisito de Acabamento"
-          req.instrução: "Em Fase: F5 - Código: A-06 - Objeto: Revestimento de parede - Requisito: Parte de Andar."
+          fase: "F5"
+          req.instrução: "Código: A-06 - Objeto: Revestimento de parede - Requisito: Parte de Andar."
           objeto: "Requisito de Acabamento"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -15774,9 +16925,10 @@ Ontologia:
         classe: BR.A.Acabamento
         Fatos:
           é.pertencente.a: "BR_Req_de_Acab"
+          é.fase: "BR_Fase6"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F6 - Código: A-06 - Objeto: Revestimento de parede - Requisito: Parte de Andar."
+          ids.descrição: "Código: A-06 - Objeto: Revestimento de parede - Requisito: Parte de Andar."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCCOVERING"
           ids.entidade.tipo: "[ CLADDING ]"
@@ -15787,7 +16939,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_ACA_040"
           ids.nome: "Requisito de Acabamento"
-          req.instrução: "Em Fase: F6 - Código: A-06 - Objeto: Revestimento de parede - Requisito: Parte de Andar."
+          fase: "F6"
+          req.instrução: "Código: A-06 - Objeto: Revestimento de parede - Requisito: Parte de Andar."
           objeto: "Requisito de Acabamento"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -15796,9 +16949,10 @@ Ontologia:
         classe: BR.A.Acabamento
         Fatos:
           é.pertencente.a: "BR_Req_de_Acab"
+          é.fase: "BR_Fase7"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F7 - Código: A-06 - Objeto: Revestimento de parede - Requisito: Parte de Andar."
+          ids.descrição: "Código: A-06 - Objeto: Revestimento de parede - Requisito: Parte de Andar."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCCOVERING"
           ids.entidade.tipo: "[ CLADDING ]"
@@ -15809,7 +16963,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_ACA_041"
           ids.nome: "Requisito de Acabamento"
-          req.instrução: "Em Fase: F7 - Código: A-06 - Objeto: Revestimento de parede - Requisito: Parte de Andar."
+          fase: "F7"
+          req.instrução: "Código: A-06 - Objeto: Revestimento de parede - Requisito: Parte de Andar."
           objeto: "Requisito de Acabamento"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -15818,9 +16973,10 @@ Ontologia:
         classe: BR.A.Acabamento
         Fatos:
           é.pertencente.a: "BR_Req_de_Acab"
+          é.fase: "BR_Fase0"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F0 - Código: A-06 - Objeto: Revestimento de parede - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          ids.descrição: "Código: A-06 - Objeto: Revestimento de parede - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCCOVERING"
           ids.entidade.tipo: "[ CLADDING ]"
@@ -15830,7 +16986,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_ACA_042"
           ids.nome: "Requisito de Acabamento"
-          req.instrução: "Em Fase: F0 - Código: A-06 - Objeto: Revestimento de parede - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          fase: "F0"
+          req.instrução: "Código: A-06 - Objeto: Revestimento de parede - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
           objeto: "Requisito de Acabamento"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -15839,9 +16996,10 @@ Ontologia:
         classe: BR.A.Acabamento
         Fatos:
           é.pertencente.a: "BR_Req_de_Acab"
+          é.fase: "BR_Fase3"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F3 - Código: A-06 - Objeto: Revestimento de parede - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          ids.descrição: "Código: A-06 - Objeto: Revestimento de parede - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCCOVERING"
           ids.entidade.tipo: "[ CLADDING ]"
@@ -15851,7 +17009,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_ACA_043"
           ids.nome: "Requisito de Acabamento"
-          req.instrução: "Em Fase: F3 - Código: A-06 - Objeto: Revestimento de parede - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          fase: "F3"
+          req.instrução: "Código: A-06 - Objeto: Revestimento de parede - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
           objeto: "Requisito de Acabamento"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -15860,9 +17019,10 @@ Ontologia:
         classe: BR.A.Acabamento
         Fatos:
           é.pertencente.a: "BR_Req_de_Acab"
+          é.fase: "BR_Fase4"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F4 - Código: A-06 - Objeto: Revestimento de parede - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          ids.descrição: "Código: A-06 - Objeto: Revestimento de parede - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCCOVERING"
           ids.entidade.tipo: "[ CLADDING ]"
@@ -15872,7 +17032,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_ACA_044"
           ids.nome: "Requisito de Acabamento"
-          req.instrução: "Em Fase: F4 - Código: A-06 - Objeto: Revestimento de parede - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          fase: "F4"
+          req.instrução: "Código: A-06 - Objeto: Revestimento de parede - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
           objeto: "Requisito de Acabamento"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -15881,9 +17042,10 @@ Ontologia:
         classe: BR.A.Acabamento
         Fatos:
           é.pertencente.a: "BR_Req_de_Acab"
+          é.fase: "BR_Fase5"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F5 - Código: A-06 - Objeto: Revestimento de parede - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          ids.descrição: "Código: A-06 - Objeto: Revestimento de parede - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCCOVERING"
           ids.entidade.tipo: "[ CLADDING ]"
@@ -15893,7 +17055,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_ACA_045"
           ids.nome: "Requisito de Acabamento"
-          req.instrução: "Em Fase: F5 - Código: A-06 - Objeto: Revestimento de parede - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          fase: "F5"
+          req.instrução: "Código: A-06 - Objeto: Revestimento de parede - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
           objeto: "Requisito de Acabamento"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -15902,9 +17065,10 @@ Ontologia:
         classe: BR.A.Acabamento
         Fatos:
           é.pertencente.a: "BR_Req_de_Acab"
+          é.fase: "BR_Fase6"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F6 - Código: A-06 - Objeto: Revestimento de parede - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          ids.descrição: "Código: A-06 - Objeto: Revestimento de parede - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCCOVERING"
           ids.entidade.tipo: "[ CLADDING ]"
@@ -15914,7 +17078,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_ACA_046"
           ids.nome: "Requisito de Acabamento"
-          req.instrução: "Em Fase: F6 - Código: A-06 - Objeto: Revestimento de parede - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          fase: "F6"
+          req.instrução: "Código: A-06 - Objeto: Revestimento de parede - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
           objeto: "Requisito de Acabamento"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -15923,9 +17088,10 @@ Ontologia:
         classe: BR.A.Acabamento
         Fatos:
           é.pertencente.a: "BR_Req_de_Acab"
+          é.fase: "BR_Fase7"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F7 - Código: A-06 - Objeto: Revestimento de parede - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          ids.descrição: "Código: A-06 - Objeto: Revestimento de parede - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCCOVERING"
           ids.entidade.tipo: "[ CLADDING ]"
@@ -15935,7 +17101,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_ACA_047"
           ids.nome: "Requisito de Acabamento"
-          req.instrução: "Em Fase: F7 - Código: A-06 - Objeto: Revestimento de parede - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          fase: "F7"
+          req.instrução: "Código: A-06 - Objeto: Revestimento de parede - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
           objeto: "Requisito de Acabamento"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -15944,9 +17111,10 @@ Ontologia:
         classe: BR.A.Acabamento
         Fatos:
           é.pertencente.a: "BR_Req_de_Acab"
+          é.fase: "BR_Fase3"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F3 - Código: A-06 - Objeto: Revestimento de parede - Requisito: Propriedade Pset_CoveringCommon.Finish (IFCTEXT)."
+          ids.descrição: "Código: A-06 - Objeto: Revestimento de parede - Requisito: Propriedade Pset_CoveringCommon.Finish (IFCTEXT)."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCCOVERING"
           ids.entidade.tipo: "[ CLADDING ]"
@@ -15955,7 +17123,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_ACA_048"
           ids.nome: "Requisito de Acabamento"
-          req.instrução: "Em Fase: F3 - Código: A-06 - Objeto: Revestimento de parede - Requisito: Propriedade Pset_CoveringCommon.Finish (IFCTEXT)."
+          fase: "F3"
+          req.instrução: "Código: A-06 - Objeto: Revestimento de parede - Requisito: Propriedade Pset_CoveringCommon.Finish (IFCTEXT)."
           req.pset: "Pset_CoveringCommon"
           req.propriedade.nome: "Finish"
           req.propriedade.tipo: "IFCTEXT"
@@ -15968,9 +17137,10 @@ Ontologia:
         classe: BR.A.Acabamento
         Fatos:
           é.pertencente.a: "BR_Req_de_Acab"
+          é.fase: "BR_Fase4"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F4 - Código: A-06 - Objeto: Revestimento de parede - Requisito: Propriedade Pset_CoveringCommon.Finish (IFCTEXT)."
+          ids.descrição: "Código: A-06 - Objeto: Revestimento de parede - Requisito: Propriedade Pset_CoveringCommon.Finish (IFCTEXT)."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCCOVERING"
           ids.entidade.tipo: "[ CLADDING ]"
@@ -15979,7 +17149,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_ACA_049"
           ids.nome: "Requisito de Acabamento"
-          req.instrução: "Em Fase: F4 - Código: A-06 - Objeto: Revestimento de parede - Requisito: Propriedade Pset_CoveringCommon.Finish (IFCTEXT)."
+          fase: "F4"
+          req.instrução: "Código: A-06 - Objeto: Revestimento de parede - Requisito: Propriedade Pset_CoveringCommon.Finish (IFCTEXT)."
           req.pset: "Pset_CoveringCommon"
           req.propriedade.nome: "Finish"
           req.propriedade.tipo: "IFCTEXT"
@@ -15992,9 +17163,10 @@ Ontologia:
         classe: BR.A.Acabamento
         Fatos:
           é.pertencente.a: "BR_Req_de_Acab"
+          é.fase: "BR_Fase5"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F5 - Código: A-06 - Objeto: Revestimento de parede - Requisito: Propriedade Pset_CoveringCommon.Finish (IFCTEXT)."
+          ids.descrição: "Código: A-06 - Objeto: Revestimento de parede - Requisito: Propriedade Pset_CoveringCommon.Finish (IFCTEXT)."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCCOVERING"
           ids.entidade.tipo: "[ CLADDING ]"
@@ -16003,7 +17175,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_ACA_050"
           ids.nome: "Requisito de Acabamento"
-          req.instrução: "Em Fase: F5 - Código: A-06 - Objeto: Revestimento de parede - Requisito: Propriedade Pset_CoveringCommon.Finish (IFCTEXT)."
+          fase: "F5"
+          req.instrução: "Código: A-06 - Objeto: Revestimento de parede - Requisito: Propriedade Pset_CoveringCommon.Finish (IFCTEXT)."
           req.pset: "Pset_CoveringCommon"
           req.propriedade.nome: "Finish"
           req.propriedade.tipo: "IFCTEXT"
@@ -16016,9 +17189,10 @@ Ontologia:
         classe: BR.A.Acabamento
         Fatos:
           é.pertencente.a: "BR_Req_de_Acab"
+          é.fase: "BR_Fase6"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F6 - Código: A-06 - Objeto: Revestimento de parede - Requisito: Propriedade Pset_CoveringCommon.Finish (IFCTEXT)."
+          ids.descrição: "Código: A-06 - Objeto: Revestimento de parede - Requisito: Propriedade Pset_CoveringCommon.Finish (IFCTEXT)."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCCOVERING"
           ids.entidade.tipo: "[ CLADDING ]"
@@ -16027,7 +17201,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_ACA_051"
           ids.nome: "Requisito de Acabamento"
-          req.instrução: "Em Fase: F6 - Código: A-06 - Objeto: Revestimento de parede - Requisito: Propriedade Pset_CoveringCommon.Finish (IFCTEXT)."
+          fase: "F6"
+          req.instrução: "Código: A-06 - Objeto: Revestimento de parede - Requisito: Propriedade Pset_CoveringCommon.Finish (IFCTEXT)."
           req.pset: "Pset_CoveringCommon"
           req.propriedade.nome: "Finish"
           req.propriedade.tipo: "IFCTEXT"
@@ -16040,9 +17215,10 @@ Ontologia:
         classe: BR.A.Acabamento
         Fatos:
           é.pertencente.a: "BR_Req_de_Acab"
+          é.fase: "BR_Fase3"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F3 - Código: A-06 - Objeto: Revestimento de parede - Requisito: NetArea."
+          ids.descrição: "Código: A-06 - Objeto: Revestimento de parede - Requisito: NetArea."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCCOVERING"
           ids.entidade.tipo: "[ CLADDING ]"
@@ -16051,7 +17227,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_ACA_052"
           ids.nome: "Requisito de Acabamento"
-          req.instrução: "Em Fase: F3 - Código: A-06 - Objeto: Revestimento de parede - Requisito: NetArea."
+          fase: "F3"
+          req.instrução: "Código: A-06 - Objeto: Revestimento de parede - Requisito: NetArea."
           req.pset: "Qto_CoveringBaseQuantities"
           req.propriedade.nome: "NetArea"
           req.propriedade.tipo: "IFCAREAMEASURE"
@@ -16064,9 +17241,10 @@ Ontologia:
         classe: BR.A.Acabamento
         Fatos:
           é.pertencente.a: "BR_Req_de_Acab"
+          é.fase: "BR_Fase4"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F4 - Código: A-06 - Objeto: Revestimento de parede - Requisito: NetArea."
+          ids.descrição: "Código: A-06 - Objeto: Revestimento de parede - Requisito: NetArea."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCCOVERING"
           ids.entidade.tipo: "[ CLADDING ]"
@@ -16075,7 +17253,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_ACA_053"
           ids.nome: "Requisito de Acabamento"
-          req.instrução: "Em Fase: F4 - Código: A-06 - Objeto: Revestimento de parede - Requisito: NetArea."
+          fase: "F4"
+          req.instrução: "Código: A-06 - Objeto: Revestimento de parede - Requisito: NetArea."
           req.pset: "Qto_CoveringBaseQuantities"
           req.propriedade.nome: "NetArea"
           req.propriedade.tipo: "IFCAREAMEASURE"
@@ -16088,9 +17267,10 @@ Ontologia:
         classe: BR.A.Acabamento
         Fatos:
           é.pertencente.a: "BR_Req_de_Acab"
+          é.fase: "BR_Fase5"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F5 - Código: A-06 - Objeto: Revestimento de parede - Requisito: NetArea."
+          ids.descrição: "Código: A-06 - Objeto: Revestimento de parede - Requisito: NetArea."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCCOVERING"
           ids.entidade.tipo: "[ CLADDING ]"
@@ -16099,7 +17279,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_ACA_054"
           ids.nome: "Requisito de Acabamento"
-          req.instrução: "Em Fase: F5 - Código: A-06 - Objeto: Revestimento de parede - Requisito: NetArea."
+          fase: "F5"
+          req.instrução: "Código: A-06 - Objeto: Revestimento de parede - Requisito: NetArea."
           req.pset: "Qto_CoveringBaseQuantities"
           req.propriedade.nome: "NetArea"
           req.propriedade.tipo: "IFCAREAMEASURE"
@@ -16112,9 +17293,10 @@ Ontologia:
         classe: BR.A.Acabamento
         Fatos:
           é.pertencente.a: "BR_Req_de_Acab"
+          é.fase: "BR_Fase6"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F6 - Código: A-06 - Objeto: Revestimento de parede - Requisito: NetArea."
+          ids.descrição: "Código: A-06 - Objeto: Revestimento de parede - Requisito: NetArea."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCCOVERING"
           ids.entidade.tipo: "[ CLADDING ]"
@@ -16123,7 +17305,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_ACA_055"
           ids.nome: "Requisito de Acabamento"
-          req.instrução: "Em Fase: F6 - Código: A-06 - Objeto: Revestimento de parede - Requisito: NetArea."
+          fase: "F6"
+          req.instrução: "Código: A-06 - Objeto: Revestimento de parede - Requisito: NetArea."
           req.pset: "Qto_CoveringBaseQuantities"
           req.propriedade.nome: "NetArea"
           req.propriedade.tipo: "IFCAREAMEASURE"
@@ -16152,9 +17335,10 @@ Ontologia:
         classe: BR.A.Acabamento.de.Piso
         Fatos:
           é.pertencente.a: "BR_Req_de_AcabPiso"
+          é.fase: "BR_Fase3"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F3 - Código: A-04 - Objeto: Revestimento de piso IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
+          ids.descrição: "Código: A-04 - Objeto: Revestimento de piso IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCCOVERING"
           ids.entidade.tipo: "[ FLOORING ]"
@@ -16163,7 +17347,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_ACP_001"
           ids.nome: "Requisito de Acabamento de piso"
-          req.instrução: "Em Fase: F3 - Código: A-04 - Objeto: Revestimento de piso IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
+          fase: "F3"
+          req.instrução: "Código: A-04 - Objeto: Revestimento de piso IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
           req.pset: "CPset_ArquiteturaCustomizados"
           req.propriedade.nome: "CodigoEAP"
           req.propriedade.tipo: "IFCLABEL"
@@ -16176,9 +17361,10 @@ Ontologia:
         classe: BR.A.Acabamento.de.Piso
         Fatos:
           é.pertencente.a: "BR_Req_de_AcabPiso"
+          é.fase: "BR_Fase4"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F4 - Código: A-04 - Objeto: Revestimento de piso IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
+          ids.descrição: "Código: A-04 - Objeto: Revestimento de piso IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCCOVERING"
           ids.entidade.tipo: "[ FLOORING ]"
@@ -16187,7 +17373,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_ACP_002"
           ids.nome: "Requisito de Acabamento de piso"
-          req.instrução: "Em Fase: F4 - Código: A-04 - Objeto: Revestimento de piso IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
+          fase: "F4"
+          req.instrução: "Código: A-04 - Objeto: Revestimento de piso IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
           req.pset: "CPset_ArquiteturaCustomizados"
           req.propriedade.nome: "CodigoEAP"
           req.propriedade.tipo: "IFCLABEL"
@@ -16200,9 +17387,10 @@ Ontologia:
         classe: BR.A.Acabamento.de.Piso
         Fatos:
           é.pertencente.a: "BR_Req_de_AcabPiso"
+          é.fase: "BR_Fase5"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F5 - Código: A-04 - Objeto: Revestimento de piso IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
+          ids.descrição: "Código: A-04 - Objeto: Revestimento de piso IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCCOVERING"
           ids.entidade.tipo: "[ FLOORING ]"
@@ -16211,7 +17399,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_ACP_003"
           ids.nome: "Requisito de Acabamento de piso"
-          req.instrução: "Em Fase: F5 - Código: A-04 - Objeto: Revestimento de piso IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
+          fase: "F5"
+          req.instrução: "Código: A-04 - Objeto: Revestimento de piso IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
           req.pset: "CPset_ArquiteturaCustomizados"
           req.propriedade.nome: "CodigoEAP"
           req.propriedade.tipo: "IFCLABEL"
@@ -16224,9 +17413,10 @@ Ontologia:
         classe: BR.A.Acabamento.de.Piso
         Fatos:
           é.pertencente.a: "BR_Req_de_AcabPiso"
+          é.fase: "BR_Fase5"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F5 - Código: A-04 - Objeto: Revestimento de piso IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
+          ids.descrição: "Código: A-04 - Objeto: Revestimento de piso IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCCOVERING"
           ids.entidade.tipo: "[ FLOORING ]"
@@ -16235,7 +17425,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_ACP_004"
           ids.nome: "Requisito de Acabamento de piso"
-          req.instrução: "Em Fase: F5 - Código: A-04 - Objeto: Revestimento de piso IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
+          fase: "F5"
+          req.instrução: "Código: A-04 - Objeto: Revestimento de piso IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
           req.pset: "CPset_ArquiteturaCustomizados"
           req.propriedade.nome: "StatusExecucao"
           req.propriedade.tipo: "IFCLABEL"
@@ -16248,9 +17439,10 @@ Ontologia:
         classe: BR.A.Acabamento.de.Piso
         Fatos:
           é.pertencente.a: "BR_Req_de_AcabPiso"
+          é.fase: "BR_Fase5"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F5 - Código: A-04 - Objeto: Revestimento de piso IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
+          ids.descrição: "Código: A-04 - Objeto: Revestimento de piso IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCCOVERING"
           ids.entidade.tipo: "[ FLOORING ]"
@@ -16259,7 +17451,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_ACP_005"
           ids.nome: "Requisito de Acabamento de piso"
-          req.instrução: "Em Fase: F5 - Código: A-04 - Objeto: Revestimento de piso IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
+          fase: "F5"
+          req.instrução: "Código: A-04 - Objeto: Revestimento de piso IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
           req.pset: "CPset_ArquiteturaCustomizados"
           req.propriedade.nome: "DataConclusao"
           req.propriedade.tipo: "IFCLABEL"
@@ -16272,9 +17465,10 @@ Ontologia:
         classe: BR.A.Acabamento.de.Piso
         Fatos:
           é.pertencente.a: "BR_Req_de_AcabPiso"
+          é.fase: "BR_Fase6"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F6 - Código: A-04 - Objeto: Revestimento de piso IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
+          ids.descrição: "Código: A-04 - Objeto: Revestimento de piso IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCCOVERING"
           ids.entidade.tipo: "[ FLOORING ]"
@@ -16283,7 +17477,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_ACP_006"
           ids.nome: "Requisito de Acabamento de piso"
-          req.instrução: "Em Fase: F6 - Código: A-04 - Objeto: Revestimento de piso IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
+          fase: "F6"
+          req.instrução: "Código: A-04 - Objeto: Revestimento de piso IDS_EAP - Requisito: Só com U-06, U-08, U-09 ou U-10 ativado (RQ-6.15); verificado pelo IDS complementar."
           req.pset: "CPset_ArquiteturaCustomizados"
           req.propriedade.nome: "CodigoEAP"
           req.propriedade.tipo: "IFCLABEL"
@@ -16296,9 +17491,10 @@ Ontologia:
         classe: BR.A.Acabamento.de.Piso
         Fatos:
           é.pertencente.a: "BR_Req_de_AcabPiso"
+          é.fase: "BR_Fase6"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F6 - Código: A-04 - Objeto: Revestimento de piso IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
+          ids.descrição: "Código: A-04 - Objeto: Revestimento de piso IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCCOVERING"
           ids.entidade.tipo: "[ FLOORING ]"
@@ -16307,7 +17503,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_ACP_007"
           ids.nome: "Requisito de Acabamento de piso"
-          req.instrução: "Em Fase: F6 - Código: A-04 - Objeto: Revestimento de piso IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
+          fase: "F6"
+          req.instrução: "Código: A-04 - Objeto: Revestimento de piso IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
           req.pset: "CPset_ArquiteturaCustomizados"
           req.propriedade.nome: "StatusExecucao"
           req.propriedade.tipo: "IFCLABEL"
@@ -16320,9 +17517,10 @@ Ontologia:
         classe: BR.A.Acabamento.de.Piso
         Fatos:
           é.pertencente.a: "BR_Req_de_AcabPiso"
+          é.fase: "BR_Fase6"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F6 - Código: A-04 - Objeto: Revestimento de piso IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
+          ids.descrição: "Código: A-04 - Objeto: Revestimento de piso IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCCOVERING"
           ids.entidade.tipo: "[ FLOORING ]"
@@ -16331,7 +17529,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_ACP_008"
           ids.nome: "Requisito de Acabamento de piso"
-          req.instrução: "Em Fase: F6 - Código: A-04 - Objeto: Revestimento de piso IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
+          fase: "F6"
+          req.instrução: "Código: A-04 - Objeto: Revestimento de piso IDS_CEX - Requisito: Só com U-10 ativado (RQ-10.14); verificado pelo IDS complementar."
           req.pset: "CPset_ArquiteturaCustomizados"
           req.propriedade.nome: "DataConclusao"
           req.propriedade.tipo: "IFCLABEL"
@@ -16344,9 +17543,10 @@ Ontologia:
         classe: BR.A.Acabamento.de.Piso
         Fatos:
           é.pertencente.a: "BR_Req_de_AcabPiso"
+          é.fase: "BR_Fase0"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F0 - Código: A-04 - Objeto: Revestimento de piso Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          ids.descrição: "Código: A-04 - Objeto: Revestimento de piso Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCCOVERING"
           ids.entidade.tipo: "[ FLOORING ]"
@@ -16356,7 +17556,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_ACP_009"
           ids.nome: "Requisito de Acabamento de piso"
-          req.instrução: "Em Fase: F0 - Código: A-04 - Objeto: Revestimento de piso Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          fase: "F0"
+          req.instrução: "Código: A-04 - Objeto: Revestimento de piso Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
           objeto: "Requisito de Acabamento de piso"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -16365,9 +17566,10 @@ Ontologia:
         classe: BR.A.Acabamento.de.Piso
         Fatos:
           é.pertencente.a: "BR_Req_de_AcabPiso"
+          é.fase: "BR_Fase0"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F0 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Atributo exigido."
+          ids.descrição: "Código: A-04 - Objeto: Revestimento de piso - Requisito: Atributo exigido."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCCOVERING"
           ids.entidade.tipo: "[ FLOORING ]"
@@ -16378,7 +17580,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_ACP_010"
           ids.nome: "Requisito de Acabamento de piso"
-          req.instrução: "Em Fase: F0 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Atributo exigido."
+          fase: "F0"
+          req.instrução: "Código: A-04 - Objeto: Revestimento de piso - Requisito: Atributo exigido."
           objeto: "Requisito de Acabamento de piso"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -16387,9 +17590,10 @@ Ontologia:
         classe: BR.A.Acabamento.de.Piso
         Fatos:
           é.pertencente.a: "BR_Req_de_AcabPiso"
+          é.fase: "BR_Fase0"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F0 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Atributo exigido."
+          ids.descrição: "Código: A-04 - Objeto: Revestimento de piso - Requisito: Atributo exigido."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCCOVERING"
           ids.entidade.tipo: "[ FLOORING ]"
@@ -16400,7 +17604,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_ACP_011"
           ids.nome: "Requisito de Acabamento de piso"
-          req.instrução: "Em Fase: F0 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Atributo exigido."
+          fase: "F0"
+          req.instrução: "Código: A-04 - Objeto: Revestimento de piso - Requisito: Atributo exigido."
           objeto: "Requisito de Acabamento de piso"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -16409,9 +17614,10 @@ Ontologia:
         classe: BR.A.Acabamento.de.Piso
         Fatos:
           é.pertencente.a: "BR_Req_de_AcabPiso"
+          é.fase: "BR_Fase2"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F2 - Código: A-04 - Objeto: Revestimento de piso Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          ids.descrição: "Código: A-04 - Objeto: Revestimento de piso Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCCOVERING"
           ids.entidade.tipo: "[ FLOORING ]"
@@ -16421,7 +17627,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_ACP_012"
           ids.nome: "Requisito de Acabamento de piso"
-          req.instrução: "Em Fase: F2 - Código: A-04 - Objeto: Revestimento de piso Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          fase: "F2"
+          req.instrução: "Código: A-04 - Objeto: Revestimento de piso Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
           objeto: "Requisito de Acabamento de piso"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -16430,9 +17637,10 @@ Ontologia:
         classe: BR.A.Acabamento.de.Piso
         Fatos:
           é.pertencente.a: "BR_Req_de_AcabPiso"
+          é.fase: "BR_Fase2"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F2 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Atributo exigido."
+          ids.descrição: "Código: A-04 - Objeto: Revestimento de piso - Requisito: Atributo exigido."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCCOVERING"
           ids.entidade.tipo: "[ FLOORING ]"
@@ -16443,7 +17651,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_ACP_013"
           ids.nome: "Requisito de Acabamento de piso"
-          req.instrução: "Em Fase: F2 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Atributo exigido."
+          fase: "F2"
+          req.instrução: "Código: A-04 - Objeto: Revestimento de piso - Requisito: Atributo exigido."
           objeto: "Requisito de Acabamento de piso"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -16452,9 +17661,10 @@ Ontologia:
         classe: BR.A.Acabamento.de.Piso
         Fatos:
           é.pertencente.a: "BR_Req_de_AcabPiso"
+          é.fase: "BR_Fase3"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F3 - Código: A-04 - Objeto: Revestimento de piso Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          ids.descrição: "Código: A-04 - Objeto: Revestimento de piso Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCCOVERING"
           ids.entidade.tipo: "[ FLOORING ]"
@@ -16464,7 +17674,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_ACP_014"
           ids.nome: "Requisito de Acabamento de piso"
-          req.instrução: "Em Fase: F3 - Código: A-04 - Objeto: Revestimento de piso Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          fase: "F3"
+          req.instrução: "Código: A-04 - Objeto: Revestimento de piso Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
           objeto: "Requisito de Acabamento de piso"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -16473,9 +17684,10 @@ Ontologia:
         classe: BR.A.Acabamento.de.Piso
         Fatos:
           é.pertencente.a: "BR_Req_de_AcabPiso"
+          é.fase: "BR_Fase3"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F3 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Atributo exigido."
+          ids.descrição: "Código: A-04 - Objeto: Revestimento de piso - Requisito: Atributo exigido."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCCOVERING"
           ids.entidade.tipo: "[ FLOORING ]"
@@ -16486,7 +17698,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_ACP_015"
           ids.nome: "Requisito de Acabamento de piso"
-          req.instrução: "Em Fase: F3 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Atributo exigido."
+          fase: "F3"
+          req.instrução: "Código: A-04 - Objeto: Revestimento de piso - Requisito: Atributo exigido."
           objeto: "Requisito de Acabamento de piso"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -16495,9 +17708,10 @@ Ontologia:
         classe: BR.A.Acabamento.de.Piso
         Fatos:
           é.pertencente.a: "BR_Req_de_AcabPiso"
+          é.fase: "BR_Fase3"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F3 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Atributo exigido."
+          ids.descrição: "Código: A-04 - Objeto: Revestimento de piso - Requisito: Atributo exigido."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCCOVERING"
           ids.entidade.tipo: "[ FLOORING ]"
@@ -16508,7 +17722,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_ACP_016"
           ids.nome: "Requisito de Acabamento de piso"
-          req.instrução: "Em Fase: F3 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Atributo exigido."
+          fase: "F3"
+          req.instrução: "Código: A-04 - Objeto: Revestimento de piso - Requisito: Atributo exigido."
           objeto: "Requisito de Acabamento de piso"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -16517,9 +17732,10 @@ Ontologia:
         classe: BR.A.Acabamento.de.Piso
         Fatos:
           é.pertencente.a: "BR_Req_de_AcabPiso"
+          é.fase: "BR_Fase4"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F4 - Código: A-04 - Objeto: Revestimento de piso Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          ids.descrição: "Código: A-04 - Objeto: Revestimento de piso Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCCOVERING"
           ids.entidade.tipo: "[ FLOORING ]"
@@ -16529,7 +17745,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_ACP_017"
           ids.nome: "Requisito de Acabamento de piso"
-          req.instrução: "Em Fase: F4 - Código: A-04 - Objeto: Revestimento de piso Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          fase: "F4"
+          req.instrução: "Código: A-04 - Objeto: Revestimento de piso Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
           objeto: "Requisito de Acabamento de piso"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -16538,9 +17755,10 @@ Ontologia:
         classe: BR.A.Acabamento.de.Piso
         Fatos:
           é.pertencente.a: "BR_Req_de_AcabPiso"
+          é.fase: "BR_Fase4"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F4 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Atributo exigido."
+          ids.descrição: "Código: A-04 - Objeto: Revestimento de piso - Requisito: Atributo exigido."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCCOVERING"
           ids.entidade.tipo: "[ FLOORING ]"
@@ -16551,7 +17769,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_ACP_018"
           ids.nome: "Requisito de Acabamento de piso"
-          req.instrução: "Em Fase: F4 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Atributo exigido."
+          fase: "F4"
+          req.instrução: "Código: A-04 - Objeto: Revestimento de piso - Requisito: Atributo exigido."
           objeto: "Requisito de Acabamento de piso"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -16560,9 +17779,10 @@ Ontologia:
         classe: BR.A.Acabamento.de.Piso
         Fatos:
           é.pertencente.a: "BR_Req_de_AcabPiso"
+          é.fase: "BR_Fase4"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F4 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Atributo exigido."
+          ids.descrição: "Código: A-04 - Objeto: Revestimento de piso - Requisito: Atributo exigido."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCCOVERING"
           ids.entidade.tipo: "[ FLOORING ]"
@@ -16573,7 +17793,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_ACP_019"
           ids.nome: "Requisito de Acabamento de piso"
-          req.instrução: "Em Fase: F4 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Atributo exigido."
+          fase: "F4"
+          req.instrução: "Código: A-04 - Objeto: Revestimento de piso - Requisito: Atributo exigido."
           objeto: "Requisito de Acabamento de piso"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -16582,9 +17803,10 @@ Ontologia:
         classe: BR.A.Acabamento.de.Piso
         Fatos:
           é.pertencente.a: "BR_Req_de_AcabPiso"
+          é.fase: "BR_Fase5"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F5 - Código: A-04 - Objeto: Revestimento de piso Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          ids.descrição: "Código: A-04 - Objeto: Revestimento de piso Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCCOVERING"
           ids.entidade.tipo: "[ FLOORING ]"
@@ -16594,7 +17816,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_ACP_020"
           ids.nome: "Requisito de Acabamento de piso"
-          req.instrução: "Em Fase: F5 - Código: A-04 - Objeto: Revestimento de piso Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          fase: "F5"
+          req.instrução: "Código: A-04 - Objeto: Revestimento de piso Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
           objeto: "Requisito de Acabamento de piso"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -16603,9 +17826,10 @@ Ontologia:
         classe: BR.A.Acabamento.de.Piso
         Fatos:
           é.pertencente.a: "BR_Req_de_AcabPiso"
+          é.fase: "BR_Fase5"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F5 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Atributo exigido."
+          ids.descrição: "Código: A-04 - Objeto: Revestimento de piso - Requisito: Atributo exigido."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCCOVERING"
           ids.entidade.tipo: "[ FLOORING ]"
@@ -16616,7 +17840,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_ACP_021"
           ids.nome: "Requisito de Acabamento de piso"
-          req.instrução: "Em Fase: F5 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Atributo exigido."
+          fase: "F5"
+          req.instrução: "Código: A-04 - Objeto: Revestimento de piso - Requisito: Atributo exigido."
           objeto: "Requisito de Acabamento de piso"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -16625,9 +17850,10 @@ Ontologia:
         classe: BR.A.Acabamento.de.Piso
         Fatos:
           é.pertencente.a: "BR_Req_de_AcabPiso"
+          é.fase: "BR_Fase5"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F5 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Atributo exigido."
+          ids.descrição: "Código: A-04 - Objeto: Revestimento de piso - Requisito: Atributo exigido."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCCOVERING"
           ids.entidade.tipo: "[ FLOORING ]"
@@ -16638,7 +17864,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_ACP_022"
           ids.nome: "Requisito de Acabamento de piso"
-          req.instrução: "Em Fase: F5 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Atributo exigido."
+          fase: "F5"
+          req.instrução: "Código: A-04 - Objeto: Revestimento de piso - Requisito: Atributo exigido."
           objeto: "Requisito de Acabamento de piso"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -16647,9 +17874,10 @@ Ontologia:
         classe: BR.A.Acabamento.de.Piso
         Fatos:
           é.pertencente.a: "BR_Req_de_AcabPiso"
+          é.fase: "BR_Fase6"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F6 - Código: A-04 - Objeto: Revestimento de piso Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          ids.descrição: "Código: A-04 - Objeto: Revestimento de piso Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCCOVERING"
           ids.entidade.tipo: "[ FLOORING ]"
@@ -16659,7 +17887,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_ACP_023"
           ids.nome: "Requisito de Acabamento de piso"
-          req.instrução: "Em Fase: F6 - Código: A-04 - Objeto: Revestimento de piso Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          fase: "F6"
+          req.instrução: "Código: A-04 - Objeto: Revestimento de piso Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
           objeto: "Requisito de Acabamento de piso"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -16668,9 +17897,10 @@ Ontologia:
         classe: BR.A.Acabamento.de.Piso
         Fatos:
           é.pertencente.a: "BR_Req_de_AcabPiso"
+          é.fase: "BR_Fase6"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F6 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Atributo exigido."
+          ids.descrição: "Código: A-04 - Objeto: Revestimento de piso - Requisito: Atributo exigido."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCCOVERING"
           ids.entidade.tipo: "[ FLOORING ]"
@@ -16681,7 +17911,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_ACP_024"
           ids.nome: "Requisito de Acabamento de piso"
-          req.instrução: "Em Fase: F6 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Atributo exigido."
+          fase: "F6"
+          req.instrução: "Código: A-04 - Objeto: Revestimento de piso - Requisito: Atributo exigido."
           objeto: "Requisito de Acabamento de piso"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -16690,9 +17921,10 @@ Ontologia:
         classe: BR.A.Acabamento.de.Piso
         Fatos:
           é.pertencente.a: "BR_Req_de_AcabPiso"
+          é.fase: "BR_Fase6"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F6 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Atributo exigido."
+          ids.descrição: "Código: A-04 - Objeto: Revestimento de piso - Requisito: Atributo exigido."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCCOVERING"
           ids.entidade.tipo: "[ FLOORING ]"
@@ -16703,7 +17935,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_ACP_025"
           ids.nome: "Requisito de Acabamento de piso"
-          req.instrução: "Em Fase: F6 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Atributo exigido."
+          fase: "F6"
+          req.instrução: "Código: A-04 - Objeto: Revestimento de piso - Requisito: Atributo exigido."
           objeto: "Requisito de Acabamento de piso"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -16712,9 +17945,10 @@ Ontologia:
         classe: BR.A.Acabamento.de.Piso
         Fatos:
           é.pertencente.a: "BR_Req_de_AcabPiso"
+          é.fase: "BR_Fase7"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F7 - Código: A-04 - Objeto: Revestimento de piso Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          ids.descrição: "Código: A-04 - Objeto: Revestimento de piso Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCCOVERING"
           ids.entidade.tipo: "[ FLOORING ]"
@@ -16724,7 +17958,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_ACP_026"
           ids.nome: "Requisito de Acabamento de piso"
-          req.instrução: "Em Fase: F7 - Código: A-04 - Objeto: Revestimento de piso Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
+          fase: "F7"
+          req.instrução: "Código: A-04 - Objeto: Revestimento de piso Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
           objeto: "Requisito de Acabamento de piso"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -16733,9 +17968,10 @@ Ontologia:
         classe: BR.A.Acabamento.de.Piso
         Fatos:
           é.pertencente.a: "BR_Req_de_AcabPiso"
+          é.fase: "BR_Fase7"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F7 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Atributo exigido."
+          ids.descrição: "Código: A-04 - Objeto: Revestimento de piso - Requisito: Atributo exigido."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCCOVERING"
           ids.entidade.tipo: "[ FLOORING ]"
@@ -16746,7 +17982,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_ACP_027"
           ids.nome: "Requisito de Acabamento de piso"
-          req.instrução: "Em Fase: F7 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Atributo exigido."
+          fase: "F7"
+          req.instrução: "Código: A-04 - Objeto: Revestimento de piso - Requisito: Atributo exigido."
           objeto: "Requisito de Acabamento de piso"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -16755,9 +17992,10 @@ Ontologia:
         classe: BR.A.Acabamento.de.Piso
         Fatos:
           é.pertencente.a: "BR_Req_de_AcabPiso"
+          é.fase: "BR_Fase7"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F7 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Atributo exigido."
+          ids.descrição: "Código: A-04 - Objeto: Revestimento de piso - Requisito: Atributo exigido."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCCOVERING"
           ids.entidade.tipo: "[ FLOORING ]"
@@ -16768,7 +18006,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_ACP_028"
           ids.nome: "Requisito de Acabamento de piso"
-          req.instrução: "Em Fase: F7 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Atributo exigido."
+          fase: "F7"
+          req.instrução: "Código: A-04 - Objeto: Revestimento de piso - Requisito: Atributo exigido."
           objeto: "Requisito de Acabamento de piso"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -16777,9 +18016,10 @@ Ontologia:
         classe: BR.A.Acabamento.de.Piso
         Fatos:
           é.pertencente.a: "BR_Req_de_AcabPiso"
+          é.fase: "BR_Fase0"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F0 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          ids.descrição: "Código: A-04 - Objeto: Revestimento de piso - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCCOVERING"
           ids.entidade.tipo: "[ FLOORING ]"
@@ -16790,7 +18030,8 @@ Ontologia:
           req.classificação.código: "Regex"
           ids.id: "BIM_BR - Req_ACP_029"
           ids.nome: "Requisito de Acabamento de piso"
-          req.instrução: "Em Fase: F0 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          fase: "F0"
+          req.instrução: "Código: A-04 - Objeto: Revestimento de piso - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
           objeto: "Requisito de Acabamento de piso"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -16799,9 +18040,10 @@ Ontologia:
         classe: BR.A.Acabamento.de.Piso
         Fatos:
           é.pertencente.a: "BR_Req_de_AcabPiso"
+          é.fase: "BR_Fase3"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F3 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          ids.descrição: "Código: A-04 - Objeto: Revestimento de piso - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCCOVERING"
           ids.entidade.tipo: "[ FLOORING ]"
@@ -16812,7 +18054,8 @@ Ontologia:
           req.classificação.código: "Regex"
           ids.id: "BIM_BR - Req_ACP_030"
           ids.nome: "Requisito de Acabamento de piso"
-          req.instrução: "Em Fase: F3 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          fase: "F3"
+          req.instrução: "Código: A-04 - Objeto: Revestimento de piso - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
           objeto: "Requisito de Acabamento de piso"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -16821,9 +18064,10 @@ Ontologia:
         classe: BR.A.Acabamento.de.Piso
         Fatos:
           é.pertencente.a: "BR_Req_de_AcabPiso"
+          é.fase: "BR_Fase4"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F4 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          ids.descrição: "Código: A-04 - Objeto: Revestimento de piso - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCCOVERING"
           ids.entidade.tipo: "[ FLOORING ]"
@@ -16834,7 +18078,8 @@ Ontologia:
           req.classificação.código: "Regex"
           ids.id: "BIM_BR - Req_ACP_031"
           ids.nome: "Requisito de Acabamento de piso"
-          req.instrução: "Em Fase: F4 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          fase: "F4"
+          req.instrução: "Código: A-04 - Objeto: Revestimento de piso - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
           objeto: "Requisito de Acabamento de piso"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -16843,9 +18088,10 @@ Ontologia:
         classe: BR.A.Acabamento.de.Piso
         Fatos:
           é.pertencente.a: "BR_Req_de_AcabPiso"
+          é.fase: "BR_Fase5"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F5 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          ids.descrição: "Código: A-04 - Objeto: Revestimento de piso - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCCOVERING"
           ids.entidade.tipo: "[ FLOORING ]"
@@ -16856,7 +18102,8 @@ Ontologia:
           req.classificação.código: "Regex"
           ids.id: "BIM_BR - Req_ACP_032"
           ids.nome: "Requisito de Acabamento de piso"
-          req.instrução: "Em Fase: F5 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          fase: "F5"
+          req.instrução: "Código: A-04 - Objeto: Revestimento de piso - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
           objeto: "Requisito de Acabamento de piso"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -16865,9 +18112,10 @@ Ontologia:
         classe: BR.A.Acabamento.de.Piso
         Fatos:
           é.pertencente.a: "BR_Req_de_AcabPiso"
+          é.fase: "BR_Fase6"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F6 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          ids.descrição: "Código: A-04 - Objeto: Revestimento de piso - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCCOVERING"
           ids.entidade.tipo: "[ FLOORING ]"
@@ -16878,7 +18126,8 @@ Ontologia:
           req.classificação.código: "Regex"
           ids.id: "BIM_BR - Req_ACP_033"
           ids.nome: "Requisito de Acabamento de piso"
-          req.instrução: "Em Fase: F6 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          fase: "F6"
+          req.instrução: "Código: A-04 - Objeto: Revestimento de piso - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
           objeto: "Requisito de Acabamento de piso"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -16887,9 +18136,10 @@ Ontologia:
         classe: BR.A.Acabamento.de.Piso
         Fatos:
           é.pertencente.a: "BR_Req_de_AcabPiso"
+          é.fase: "BR_Fase7"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F7 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          ids.descrição: "Código: A-04 - Objeto: Revestimento de piso - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCCOVERING"
           ids.entidade.tipo: "[ FLOORING ]"
@@ -16900,7 +18150,8 @@ Ontologia:
           req.classificação.código: "Regex"
           ids.id: "BIM_BR - Req_ACP_034"
           ids.nome: "Requisito de Acabamento de piso"
-          req.instrução: "Em Fase: F7 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
+          fase: "F7"
+          req.instrução: "Código: A-04 - Objeto: Revestimento de piso - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
           objeto: "Requisito de Acabamento de piso"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -16909,9 +18160,10 @@ Ontologia:
         classe: BR.A.Acabamento.de.Piso
         Fatos:
           é.pertencente.a: "BR_Req_de_AcabPiso"
+          é.fase: "BR_Fase0"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F0 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Parte de Andar."
+          ids.descrição: "Código: A-04 - Objeto: Revestimento de piso - Requisito: Parte de Andar."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCCOVERING"
           ids.entidade.tipo: "[ FLOORING ]"
@@ -16922,7 +18174,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_ACP_035"
           ids.nome: "Requisito de Acabamento de piso"
-          req.instrução: "Em Fase: F0 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Parte de Andar."
+          fase: "F0"
+          req.instrução: "Código: A-04 - Objeto: Revestimento de piso - Requisito: Parte de Andar."
           objeto: "Requisito de Acabamento de piso"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -16931,9 +18184,10 @@ Ontologia:
         classe: BR.A.Acabamento.de.Piso
         Fatos:
           é.pertencente.a: "BR_Req_de_AcabPiso"
+          é.fase: "BR_Fase2"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F2 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Parte de Andar."
+          ids.descrição: "Código: A-04 - Objeto: Revestimento de piso - Requisito: Parte de Andar."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCCOVERING"
           ids.entidade.tipo: "[ FLOORING ]"
@@ -16944,7 +18198,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_ACP_036"
           ids.nome: "Requisito de Acabamento de piso"
-          req.instrução: "Em Fase: F2 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Parte de Andar."
+          fase: "F2"
+          req.instrução: "Código: A-04 - Objeto: Revestimento de piso - Requisito: Parte de Andar."
           objeto: "Requisito de Acabamento de piso"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -16953,9 +18208,10 @@ Ontologia:
         classe: BR.A.Acabamento.de.Piso
         Fatos:
           é.pertencente.a: "BR_Req_de_AcabPiso"
+          é.fase: "BR_Fase3"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F3 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Parte de Andar."
+          ids.descrição: "Código: A-04 - Objeto: Revestimento de piso - Requisito: Parte de Andar."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCCOVERING"
           ids.entidade.tipo: "[ FLOORING ]"
@@ -16966,7 +18222,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_ACP_037"
           ids.nome: "Requisito de Acabamento de piso"
-          req.instrução: "Em Fase: F3 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Parte de Andar."
+          fase: "F3"
+          req.instrução: "Código: A-04 - Objeto: Revestimento de piso - Requisito: Parte de Andar."
           objeto: "Requisito de Acabamento de piso"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -16975,9 +18232,10 @@ Ontologia:
         classe: BR.A.Acabamento.de.Piso
         Fatos:
           é.pertencente.a: "BR_Req_de_AcabPiso"
+          é.fase: "BR_Fase4"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F4 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Parte de Andar."
+          ids.descrição: "Código: A-04 - Objeto: Revestimento de piso - Requisito: Parte de Andar."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCCOVERING"
           ids.entidade.tipo: "[ FLOORING ]"
@@ -16988,7 +18246,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_ACP_038"
           ids.nome: "Requisito de Acabamento de piso"
-          req.instrução: "Em Fase: F4 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Parte de Andar."
+          fase: "F4"
+          req.instrução: "Código: A-04 - Objeto: Revestimento de piso - Requisito: Parte de Andar."
           objeto: "Requisito de Acabamento de piso"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -16997,9 +18256,10 @@ Ontologia:
         classe: BR.A.Acabamento.de.Piso
         Fatos:
           é.pertencente.a: "BR_Req_de_AcabPiso"
+          é.fase: "BR_Fase5"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F5 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Parte de Andar."
+          ids.descrição: "Código: A-04 - Objeto: Revestimento de piso - Requisito: Parte de Andar."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCCOVERING"
           ids.entidade.tipo: "[ FLOORING ]"
@@ -17010,7 +18270,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_ACP_039"
           ids.nome: "Requisito de Acabamento de piso"
-          req.instrução: "Em Fase: F5 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Parte de Andar."
+          fase: "F5"
+          req.instrução: "Código: A-04 - Objeto: Revestimento de piso - Requisito: Parte de Andar."
           objeto: "Requisito de Acabamento de piso"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -17019,9 +18280,10 @@ Ontologia:
         classe: BR.A.Acabamento.de.Piso
         Fatos:
           é.pertencente.a: "BR_Req_de_AcabPiso"
+          é.fase: "BR_Fase6"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F6 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Parte de Andar."
+          ids.descrição: "Código: A-04 - Objeto: Revestimento de piso - Requisito: Parte de Andar."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCCOVERING"
           ids.entidade.tipo: "[ FLOORING ]"
@@ -17032,7 +18294,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_ACP_040"
           ids.nome: "Requisito de Acabamento de piso"
-          req.instrução: "Em Fase: F6 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Parte de Andar."
+          fase: "F6"
+          req.instrução: "Código: A-04 - Objeto: Revestimento de piso - Requisito: Parte de Andar."
           objeto: "Requisito de Acabamento de piso"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -17041,9 +18304,10 @@ Ontologia:
         classe: BR.A.Acabamento.de.Piso
         Fatos:
           é.pertencente.a: "BR_Req_de_AcabPiso"
+          é.fase: "BR_Fase7"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F7 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Parte de Andar."
+          ids.descrição: "Código: A-04 - Objeto: Revestimento de piso - Requisito: Parte de Andar."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCCOVERING"
           ids.entidade.tipo: "[ FLOORING ]"
@@ -17054,7 +18318,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_ACP_041"
           ids.nome: "Requisito de Acabamento de piso"
-          req.instrução: "Em Fase: F7 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Parte de Andar."
+          fase: "F7"
+          req.instrução: "Código: A-04 - Objeto: Revestimento de piso - Requisito: Parte de Andar."
           objeto: "Requisito de Acabamento de piso"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -17063,9 +18328,10 @@ Ontologia:
         classe: BR.A.Acabamento.de.Piso
         Fatos:
           é.pertencente.a: "BR_Req_de_AcabPiso"
+          é.fase: "BR_Fase0"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F0 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          ids.descrição: "Código: A-04 - Objeto: Revestimento de piso - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCCOVERING"
           ids.entidade.tipo: "[ FLOORING ]"
@@ -17075,7 +18341,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_ACP_042"
           ids.nome: "Requisito de Acabamento de piso"
-          req.instrução: "Em Fase: F0 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          fase: "F0"
+          req.instrução: "Código: A-04 - Objeto: Revestimento de piso - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
           objeto: "Requisito de Acabamento de piso"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -17084,9 +18351,10 @@ Ontologia:
         classe: BR.A.Acabamento.de.Piso
         Fatos:
           é.pertencente.a: "BR_Req_de_AcabPiso"
+          é.fase: "BR_Fase3"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F3 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          ids.descrição: "Código: A-04 - Objeto: Revestimento de piso - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCCOVERING"
           ids.entidade.tipo: "[ FLOORING ]"
@@ -17096,7 +18364,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_ACP_043"
           ids.nome: "Requisito de Acabamento de piso"
-          req.instrução: "Em Fase: F3 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          fase: "F3"
+          req.instrução: "Código: A-04 - Objeto: Revestimento de piso - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
           objeto: "Requisito de Acabamento de piso"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -17105,9 +18374,10 @@ Ontologia:
         classe: BR.A.Acabamento.de.Piso
         Fatos:
           é.pertencente.a: "BR_Req_de_AcabPiso"
+          é.fase: "BR_Fase4"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F4 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          ids.descrição: "Código: A-04 - Objeto: Revestimento de piso - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCCOVERING"
           ids.entidade.tipo: "[ FLOORING ]"
@@ -17117,7 +18387,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_ACP_044"
           ids.nome: "Requisito de Acabamento de piso"
-          req.instrução: "Em Fase: F4 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          fase: "F4"
+          req.instrução: "Código: A-04 - Objeto: Revestimento de piso - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
           objeto: "Requisito de Acabamento de piso"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -17126,9 +18397,10 @@ Ontologia:
         classe: BR.A.Acabamento.de.Piso
         Fatos:
           é.pertencente.a: "BR_Req_de_AcabPiso"
+          é.fase: "BR_Fase5"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F5 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          ids.descrição: "Código: A-04 - Objeto: Revestimento de piso - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCCOVERING"
           ids.entidade.tipo: "[ FLOORING ]"
@@ -17138,7 +18410,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_ACP_045"
           ids.nome: "Requisito de Acabamento de piso"
-          req.instrução: "Em Fase: F5 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          fase: "F5"
+          req.instrução: "Código: A-04 - Objeto: Revestimento de piso - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
           objeto: "Requisito de Acabamento de piso"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -17147,9 +18420,10 @@ Ontologia:
         classe: BR.A.Acabamento.de.Piso
         Fatos:
           é.pertencente.a: "BR_Req_de_AcabPiso"
+          é.fase: "BR_Fase6"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F6 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          ids.descrição: "Código: A-04 - Objeto: Revestimento de piso - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCCOVERING"
           ids.entidade.tipo: "[ FLOORING ]"
@@ -17159,7 +18433,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_ACP_046"
           ids.nome: "Requisito de Acabamento de piso"
-          req.instrução: "Em Fase: F6 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          fase: "F6"
+          req.instrução: "Código: A-04 - Objeto: Revestimento de piso - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
           objeto: "Requisito de Acabamento de piso"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -17168,9 +18443,10 @@ Ontologia:
         classe: BR.A.Acabamento.de.Piso
         Fatos:
           é.pertencente.a: "BR_Req_de_AcabPiso"
+          é.fase: "BR_Fase7"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F7 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          ids.descrição: "Código: A-04 - Objeto: Revestimento de piso - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCCOVERING"
           ids.entidade.tipo: "[ FLOORING ]"
@@ -17180,7 +18456,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_ACP_047"
           ids.nome: "Requisito de Acabamento de piso"
-          req.instrução: "Em Fase: F7 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
+          fase: "F7"
+          req.instrução: "Código: A-04 - Objeto: Revestimento de piso - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
           objeto: "Requisito de Acabamento de piso"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -17189,9 +18466,10 @@ Ontologia:
         classe: BR.A.Acabamento.de.Piso
         Fatos:
           é.pertencente.a: "BR_Req_de_AcabPiso"
+          é.fase: "BR_Fase3"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F3 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Finish."
+          ids.descrição: "Código: A-04 - Objeto: Revestimento de piso - Requisito: Finish."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCCOVERING"
           ids.entidade.tipo: "[ FLOORING ]"
@@ -17200,7 +18478,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_ACP_048"
           ids.nome: "Requisito de Acabamento de piso"
-          req.instrução: "Em Fase: F3 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Finish."
+          fase: "F3"
+          req.instrução: "Código: A-04 - Objeto: Revestimento de piso - Requisito: Finish."
           req.pset: "Pset_CoveringCommon"
           req.propriedade.nome: "Finish"
           req.propriedade.tipo: "IFCTEXT"
@@ -17213,9 +18492,10 @@ Ontologia:
         classe: BR.A.Acabamento.de.Piso
         Fatos:
           é.pertencente.a: "BR_Req_de_AcabPiso"
+          é.fase: "BR_Fase4"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F4 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Finish."
+          ids.descrição: "Código: A-04 - Objeto: Revestimento de piso - Requisito: Finish."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCCOVERING"
           ids.entidade.tipo: "[ FLOORING ]"
@@ -17224,7 +18504,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_ACP_049"
           ids.nome: "Requisito de Acabamento de piso"
-          req.instrução: "Em Fase: F4 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Finish."
+          fase: "F4"
+          req.instrução: "Código: A-04 - Objeto: Revestimento de piso - Requisito: Finish."
           req.pset: "Pset_CoveringCommon"
           req.propriedade.nome: "Finish"
           req.propriedade.tipo: "IFCTEXT"
@@ -17237,9 +18518,10 @@ Ontologia:
         classe: BR.A.Acabamento.de.Piso
         Fatos:
           é.pertencente.a: "BR_Req_de_AcabPiso"
+          é.fase: "BR_Fase5"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F5 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Finish."
+          ids.descrição: "Código: A-04 - Objeto: Revestimento de piso - Requisito: Finish."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCCOVERING"
           ids.entidade.tipo: "[ FLOORING ]"
@@ -17248,7 +18530,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_ACP_050"
           ids.nome: "Requisito de Acabamento de piso"
-          req.instrução: "Em Fase: F5 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Finish."
+          fase: "F5"
+          req.instrução: "Código: A-04 - Objeto: Revestimento de piso - Requisito: Finish."
           req.pset: "Pset_CoveringCommon"
           req.propriedade.nome: "Finish"
           req.propriedade.tipo: "IFCTEXT"
@@ -17261,9 +18544,10 @@ Ontologia:
         classe: BR.A.Acabamento.de.Piso
         Fatos:
           é.pertencente.a: "BR_Req_de_AcabPiso"
+          é.fase: "BR_Fase6"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F6 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Finish."
+          ids.descrição: "Código: A-04 - Objeto: Revestimento de piso - Requisito: Finish."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCCOVERING"
           ids.entidade.tipo: "[ FLOORING ]"
@@ -17272,7 +18556,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_ACP_051"
           ids.nome: "Requisito de Acabamento de piso"
-          req.instrução: "Em Fase: F6 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Finish."
+          fase: "F6"
+          req.instrução: "Código: A-04 - Objeto: Revestimento de piso - Requisito: Finish."
           req.pset: "Pset_CoveringCommon"
           req.propriedade.nome: "Finish"
           req.propriedade.tipo: "IFCTEXT"
@@ -17285,9 +18570,10 @@ Ontologia:
         classe: BR.A.Acabamento.de.Piso
         Fatos:
           é.pertencente.a: "BR_Req_de_AcabPiso"
+          é.fase: "BR_Fase3"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F3 - Código: A-04 - Objeto: Revestimento de piso - Requisito: NetArea."
+          ids.descrição: "Código: A-04 - Objeto: Revestimento de piso - Requisito: NetArea."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCCOVERING"
           ids.entidade.tipo: "[ FLOORING ]"
@@ -17296,7 +18582,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_ACP_052"
           ids.nome: "Requisito de Acabamento de piso"
-          req.instrução: "Em Fase: F3 - Código: A-04 - Objeto: Revestimento de piso - Requisito: NetArea."
+          fase: "F3"
+          req.instrução: "Código: A-04 - Objeto: Revestimento de piso - Requisito: NetArea."
           req.pset: "Qto_CoveringBaseQuantities"
           req.propriedade.nome: "NetArea"
           req.propriedade.tipo: "IFCAREAMEASURE"
@@ -17309,9 +18596,10 @@ Ontologia:
         classe: BR.A.Acabamento.de.Piso
         Fatos:
           é.pertencente.a: "BR_Req_de_AcabPiso"
+          é.fase: "BR_Fase4"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F4 - Código: A-04 - Objeto: Revestimento de piso - Requisito: NetArea."
+          ids.descrição: "Código: A-04 - Objeto: Revestimento de piso - Requisito: NetArea."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCCOVERING"
           ids.entidade.tipo: "[ FLOORING ]"
@@ -17320,7 +18608,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_ACP_053"
           ids.nome: "Requisito de Acabamento de piso"
-          req.instrução: "Em Fase: F4 - Código: A-04 - Objeto: Revestimento de piso - Requisito: NetArea."
+          fase: "F4"
+          req.instrução: "Código: A-04 - Objeto: Revestimento de piso - Requisito: NetArea."
           req.pset: "Qto_CoveringBaseQuantities"
           req.propriedade.nome: "NetArea"
           req.propriedade.tipo: "IFCAREAMEASURE"
@@ -17333,9 +18622,10 @@ Ontologia:
         classe: BR.A.Acabamento.de.Piso
         Fatos:
           é.pertencente.a: "BR_Req_de_AcabPiso"
+          é.fase: "BR_Fase4"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F4 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Width."
+          ids.descrição: "Código: A-04 - Objeto: Revestimento de piso - Requisito: Width."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCCOVERING"
           ids.entidade.tipo: "[ FLOORING ]"
@@ -17344,7 +18634,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_ACP_054"
           ids.nome: "Requisito de Acabamento de piso"
-          req.instrução: "Em Fase: F4 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Width."
+          fase: "F4"
+          req.instrução: "Código: A-04 - Objeto: Revestimento de piso - Requisito: Width."
           req.pset: "Qto_CoveringBaseQuantities"
           req.propriedade.nome: "Width"
           req.propriedade.tipo: "IFCLENGTHMEASURE"
@@ -17357,9 +18648,10 @@ Ontologia:
         classe: BR.A.Acabamento.de.Piso
         Fatos:
           é.pertencente.a: "BR_Req_de_AcabPiso"
+          é.fase: "BR_Fase5"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F5 - Código: A-04 - Objeto: Revestimento de piso - Requisito: NetArea."
+          ids.descrição: "Código: A-04 - Objeto: Revestimento de piso - Requisito: NetArea."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCCOVERING"
           ids.entidade.tipo: "[ FLOORING ]"
@@ -17368,7 +18660,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_ACP_055"
           ids.nome: "Requisito de Acabamento de piso"
-          req.instrução: "Em Fase: F5 - Código: A-04 - Objeto: Revestimento de piso - Requisito: NetArea."
+          fase: "F5"
+          req.instrução: "Código: A-04 - Objeto: Revestimento de piso - Requisito: NetArea."
           req.pset: "Qto_CoveringBaseQuantities"
           req.propriedade.nome: "NetArea"
           req.propriedade.tipo: "IFCAREAMEASURE"
@@ -17381,9 +18674,10 @@ Ontologia:
         classe: BR.A.Acabamento.de.Piso
         Fatos:
           é.pertencente.a: "BR_Req_de_AcabPiso"
+          é.fase: "BR_Fase5"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F5 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Width."
+          ids.descrição: "Código: A-04 - Objeto: Revestimento de piso - Requisito: Width."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCCOVERING"
           ids.entidade.tipo: "[ FLOORING ]"
@@ -17392,7 +18686,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_ACP_056"
           ids.nome: "Requisito de Acabamento de piso"
-          req.instrução: "Em Fase: F5 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Width."
+          fase: "F5"
+          req.instrução: "Código: A-04 - Objeto: Revestimento de piso - Requisito: Width."
           req.pset: "Qto_CoveringBaseQuantities"
           req.propriedade.nome: "Width"
           req.propriedade.tipo: "IFCLENGTHMEASURE"
@@ -17405,9 +18700,10 @@ Ontologia:
         classe: BR.A.Acabamento.de.Piso
         Fatos:
           é.pertencente.a: "BR_Req_de_AcabPiso"
+          é.fase: "BR_Fase6"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F6 - Código: A-04 - Objeto: Revestimento de piso - Requisito: NetArea."
+          ids.descrição: "Código: A-04 - Objeto: Revestimento de piso - Requisito: NetArea."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCCOVERING"
           ids.entidade.tipo: "[ FLOORING ]"
@@ -17416,7 +18712,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_ACP_057"
           ids.nome: "Requisito de Acabamento de piso"
-          req.instrução: "Em Fase: F6 - Código: A-04 - Objeto: Revestimento de piso - Requisito: NetArea."
+          fase: "F6"
+          req.instrução: "Código: A-04 - Objeto: Revestimento de piso - Requisito: NetArea."
           req.pset: "Qto_CoveringBaseQuantities"
           req.propriedade.nome: "NetArea"
           req.propriedade.tipo: "IFCAREAMEASURE"
@@ -17429,9 +18726,10 @@ Ontologia:
         classe: BR.A.Acabamento.de.Piso
         Fatos:
           é.pertencente.a: "BR_Req_de_AcabPiso"
+          é.fase: "BR_Fase6"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F6 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Width."
+          ids.descrição: "Código: A-04 - Objeto: Revestimento de piso - Requisito: Width."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCCOVERING"
           ids.entidade.tipo: "[ FLOORING ]"
@@ -17440,7 +18738,8 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - Req_ACP_058"
           ids.nome: "Requisito de Acabamento de piso"
-          req.instrução: "Em Fase: F6 - Código: A-04 - Objeto: Revestimento de piso - Requisito: Width."
+          fase: "F6"
+          req.instrução: "Código: A-04 - Objeto: Revestimento de piso - Requisito: Width."
           req.pset: "Qto_CoveringBaseQuantities"
           req.propriedade.nome: "Width"
           req.propriedade.tipo: "IFCLENGTHMEASURE"
