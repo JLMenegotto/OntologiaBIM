@@ -14,7 +14,7 @@ Ontology:  <https://github.com/JLMenegotto/RepoOnto#Geral>
 	Annotations: bim:Info "RaizProp: BIMProp"@pt
 	Annotations: bim:Info "RaizData: BIMData"@pt
 	Annotations: bim:Info "URI: https://github.com/JLMenegotto/RepoOnto#"@pt
-	Annotations: bim:Info "DataHora: 26/12/2026 11:05:00"@pt
+	Annotations: bim:Info "DataHora: 26/12/2026 11:07:45"@pt
 	Annotations: bim:Projeto "Projeto-Cidade: Rio de Janeiro"@pt
 	Annotations: bim:Projeto "Projeto-Endereço: Athos da Silveira Ramos 149"@pt
 	Annotations: bim:Projeto "Projeto-Prédio: Centro de Tecnologia"@pt
@@ -49,7 +49,7 @@ Ontology:  <https://github.com/JLMenegotto/RepoOnto#Geral>
 	Annotations: bim:Fonte "Fonte-ObrasGov: https://www.gov.br/obrasgov/pt-br/assuntos/bim-obras-publicas/anexo-nacional-bim"@pt
 	Annotations: bim:Ontologia "Ontologia-Tema: IDS_BR_Arquitetura"@pt
 	Annotations: bim:Ontologia "Ontologia-Autor: Prof. José Luis Menegotto - DEG/POLI/UFRJ"@pt
-	Annotations: bim:Ontologia "Ontologia-DataHora: 26/12/2026 11:05:00"@pt
+	Annotations: bim:Ontologia "Ontologia-DataHora: 26/12/2026 11:07:46"@pt
 	Annotations: bim:Ontologia "Ontologia-Advertência: Ontologia orientativa com definições do catálogo IDS criado pela Estratégia BIM BR fo Governo Federal para elementos de arquitetura (Em revisão)."@pt
 	Annotations: bim:Ontologia "Ontologia-Aviso: Ontología guía con definiciones del catálogo IDS creado por la Estrategia BIM BR para el Gobierno Federal para elementos arquitectónicos (en revisión)."@es
 	Annotations: bim:Ontologia "Ontologia-Alert: Guiding ontology with definitions from the IDS catalog created by the BIM BR Strategy for the Federal Government for architectural elements (Under review)."@en
@@ -41812,6 +41812,37 @@ ObjectProperty: bim:p.gestionar
 
 
 
+ObjectProperty: bim:é.etapa
+	SubPropertyOf: bim:p.gestionar
+	domain: bim:BIM
+	Annotations: bim:Info "Propriedade destinada a gestionar: é.etapa"@pt
+	Annotations: bim:Chave "d.gestionar.127"
+	Annotations: bim:Ação "Ação de gestionar"@pt
+	Annotations: bim:Definição "Declara a etapa como algo mais objetivo, um momento dentro de um processo maior. Pode ser associado a fase. Conceito da NBR 19650-1."@pt
+	Annotations: bim:Definición "Declara la etapa como algo más objetivo, un momento dentro de un proceso mayor. Puede estar asociado con la fase. Concepto de NBR 19650-1."@es
+	Annotations: bim:Definition "Declare the stage as something more objective, a moment within a larger process. It can be associated with phase. Concept of NBR 19650-1."@en
+	EquivalentTo: bim:é.fase
+
+DataProperty: bim:d.gestionar
+	SubPropertyOf: bim:BIMData
+
+
+
+DataProperty: bim:etapa
+	SubPropertyOf: bim:d.gestionar
+	range: rdfs:Literal or xsd:string
+	Annotations: bim:Info "Dado para gestionar: etapa -- Formatado como (rdfs:Literal or xsd:string)"@pt
+	Annotations: bim:Chave "d.gestionar.127"
+	Annotations: bim:Ação "Ação de gestionar"@pt
+	Annotations: bim:Definição "Declara a etapa como algo mais objetivo, um momento dentro de um processo maior. Pode ser associado a fase. Conceito da NBR 19650-1."@pt
+	Annotations: bim:Definición "Declara la etapa como algo más objetivo, un momento dentro de un proceso mayor. Puede estar asociado con la fase. Concepto de NBR 19650-1."@es
+	Annotations: bim:Definition "Declare the stage as something more objective, a moment within a larger process. It can be associated with phase. Concept of NBR 19650-1."@en
+
+ObjectProperty: bim:p.gestionar
+	SubPropertyOf: bim:BIMProp
+
+
+
 ObjectProperty: bim:é.evento.gatilho
 	SubPropertyOf: bim:p.gestionar
 	domain: bim:BIM
@@ -41843,11 +41874,42 @@ ObjectProperty: bim:p.gestionar
 
 
 
+ObjectProperty: bim:é.fase
+	SubPropertyOf: bim:p.gestionar
+	domain: bim:BIM
+	Annotations: bim:Info "Propriedade destinada a gestionar: é.fase"@pt
+	Annotations: bim:Chave "d.gestionar.129"
+	Annotations: bim:Ação "Ação de gestionar"@pt
+	Annotations: bim:Definição "Declara uma fase de análise."@pt
+	Annotations: bim:Definición "Declara una etapa de análisis."@es
+	Annotations: bim:Definition "Declare a phase of the analysis."@en
+	EquivalentTo: bim:é.etapa
+
+DataProperty: bim:d.gestionar
+	SubPropertyOf: bim:BIMData
+
+
+
+DataProperty: bim:fase
+	SubPropertyOf: bim:d.gestionar
+	range: rdfs:Literal or xsd:string
+	Annotations: bim:Info "Dado para gestionar: fase -- Formatado como (rdfs:Literal or xsd:string)"@pt
+	Annotations: bim:Chave "d.gestionar.129"
+	Annotations: bim:Ação "Ação de gestionar"@pt
+	Annotations: bim:Definição "Declara uma fase de análise."@pt
+	Annotations: bim:Definición "Declara una etapa de análisis."@es
+	Annotations: bim:Definition "Declare a phase of the analysis."@en
+
+ObjectProperty: bim:p.gestionar
+	SubPropertyOf: bim:BIMProp
+
+
+
 ObjectProperty: bim:é.fase.de.projeto
 	SubPropertyOf: bim:p.gestionar
 	domain: bim:BIM
 	Annotations: bim:Info "Propriedade destinada a gestionar: é.fase.de.projeto"@pt
-	Annotations: bim:Chave "d.gestionar.130"
+	Annotations: bim:Chave "d.gestionar.131"
 	Annotations: bim:Ação "Ação de gestionar"@pt
 	Annotations: bim:Definição "Declara a parte do ciclo de via em que o ativo é utilizado, operado e mantido. Conceito da NBR 19650-1."@pt
 	Annotations: bim:Definición "Declara la parte del ciclo de vía en la que se utiliza, opera y mantiene el activo. Concepto de NBR 19650-1."@es
@@ -41864,7 +41926,7 @@ DataProperty: bim:fase.de.projeto
 	SubPropertyOf: bim:d.gestionar
 	range: rdfs:Literal or xsd:string
 	Annotations: bim:Info "Dado para gestionar: fase.de.projeto -- Formatado como (rdfs:Literal or xsd:string)"@pt
-	Annotations: bim:Chave "d.gestionar.130"
+	Annotations: bim:Chave "d.gestionar.131"
 	Annotations: bim:Ação "Ação de gestionar"@pt
 	Annotations: bim:Definição "Declara a parte do ciclo de via em que o ativo é utilizado, operado e mantido. Conceito da NBR 19650-1."@pt
 	Annotations: bim:Definición "Declara la parte del ciclo de vía en la que se utiliza, opera y mantiene el activo. Concepto de NBR 19650-1."@es
@@ -41880,7 +41942,7 @@ ObjectProperty: bim:é.meta.estratégica
 	SubPropertyOf: bim:p.gestionar
 	domain: bim:BIM
 	Annotations: bim:Info "Propriedade destinada a gestionar: é.meta.estratégica"@pt
-	Annotations: bim:Chave "d.gestionar.136"
+	Annotations: bim:Chave "d.gestionar.137"
 	Annotations: bim:Ação "Ação de gestionar"@pt
 	Annotations: bim:Definição "Declara uma meta estratégica para o projeto tipo  é.ods.01 (Objetivo de Desenvolvimento Sustentável) ou similares com uma visão macro."@pt
 	Annotations: bim:Definición "Declara un objetivo estratégico para el proyecto tipo é.ods.01 (Objetivo de Desarrollo Sostenible) o similar con una visión macro."@es
@@ -41896,7 +41958,7 @@ DataProperty: bim:meta.estratégica
 	SubPropertyOf: bim:d.gestionar
 	range: rdfs:Literal or xsd:string
 	Annotations: bim:Info "Dado para gestionar: meta.estratégica -- Formatado como (rdfs:Literal or xsd:string)"@pt
-	Annotations: bim:Chave "d.gestionar.136"
+	Annotations: bim:Chave "d.gestionar.137"
 	Annotations: bim:Ação "Ação de gestionar"@pt
 	Annotations: bim:Definição "Declara uma meta estratégica para o projeto tipo  é.ods.01 (Objetivo de Desenvolvimento Sustentável) ou similares com uma visão macro."@pt
 	Annotations: bim:Definición "Declara un objetivo estratégico para el proyecto tipo é.ods.01 (Objetivo de Desarrollo Sostenible) o similar con una visión macro."@es
@@ -41911,7 +41973,7 @@ ObjectProperty: bim:é.plano.de.entrega.de.tarefas
 	SubPropertyOf: bim:p.gestionar
 	domain: bim:BIM
 	Annotations: bim:Info "Propriedade destinada a gestionar: é.plano.de.entrega.de.tarefas"@pt
-	Annotations: bim:Chave "d.gestionar.138"
+	Annotations: bim:Chave "d.gestionar.139"
 	Annotations: bim:Ação "Ação de gestionar"@pt
 	Annotations: bim:Definição "Declara o Plano de Entrega de Tarefas (TIDP). Programação dos contêineres de informação, com datas de entrega, para equipe de tarefas específicas. Conceito da NBR 19650-2."@pt
 	Annotations: bim:Definición "Declara el Plan de Entrega de Tareas (TIDP). Planificación de contenedores de información, con fechas de entrega, para equipos de trabajo específicos. Concepto de NBR 19650-2."@es
@@ -41927,7 +41989,7 @@ DataProperty: bim:plano.de.entrega.de.tarefas
 	SubPropertyOf: bim:d.gestionar
 	range: rdfs:Literal or xsd:string
 	Annotations: bim:Info "Dado para gestionar: plano.de.entrega.de.tarefas -- Formatado como (rdfs:Literal or xsd:string)"@pt
-	Annotations: bim:Chave "d.gestionar.138"
+	Annotations: bim:Chave "d.gestionar.139"
 	Annotations: bim:Ação "Ação de gestionar"@pt
 	Annotations: bim:Definição "Declara o Plano de Entrega de Tarefas (TIDP). Programação dos contêineres de informação, com datas de entrega, para equipe de tarefas específicas. Conceito da NBR 19650-2."@pt
 	Annotations: bim:Definición "Declara el Plan de Entrega de Tareas (TIDP). Planificación de contenedores de información, con fechas de entrega, para equipos de trabajo específicos. Concepto de NBR 19650-2."@es
@@ -41942,7 +42004,7 @@ ObjectProperty: bim:é.plano.tidp
 	SubPropertyOf: bim:p.gestionar
 	domain: bim:BIM
 	Annotations: bim:Info "Propriedade destinada a gestionar: é.plano.tidp"@pt
-	Annotations: bim:Chave "d.gestionar.139"
+	Annotations: bim:Chave "d.gestionar.140"
 	Annotations: bim:Ação "Ação de gestionar"@pt
 	Annotations: bim:Definição "Declara o Plano de Entrega de Tarefas (TIDP). Programação dos contêineres de informação, com datas de entrega, para equipe de tarefas específicas. Conceito da NBR 19650-2."@pt
 	Annotations: bim:Definición "Declara el Plan de Entrega de Tareas (TIDP). Planificación de contenedores de información, con fechas de entrega, para equipos de trabajo específicos. Concepto de NBR 19650-2."@es
@@ -41958,7 +42020,7 @@ DataProperty: bim:plano.tidp
 	SubPropertyOf: bim:d.gestionar
 	range: rdfs:Literal or xsd:string
 	Annotations: bim:Info "Dado para gestionar: plano.tidp -- Formatado como (rdfs:Literal or xsd:string)"@pt
-	Annotations: bim:Chave "d.gestionar.139"
+	Annotations: bim:Chave "d.gestionar.140"
 	Annotations: bim:Ação "Ação de gestionar"@pt
 	Annotations: bim:Definição "Declara o Plano de Entrega de Tarefas (TIDP). Programação dos contêineres de informação, com datas de entrega, para equipe de tarefas específicas. Conceito da NBR 19650-2."@pt
 	Annotations: bim:Definición "Declara el Plan de Entrega de Tareas (TIDP). Planificación de contenedores de información, con fechas de entrega, para equipos de trabajo específicos. Concepto de NBR 19650-2."@es
@@ -41973,7 +42035,7 @@ ObjectProperty: bim:é.plano.mestre.de.entrega.da.informação
 	SubPropertyOf: bim:p.gestionar
 	domain: bim:BIM
 	Annotations: bim:Info "Propriedade destinada a gestionar: é.plano.mestre.de.entrega.da.informação"@pt
-	Annotations: bim:Chave "d.gestionar.141"
+	Annotations: bim:Chave "d.gestionar.142"
 	Annotations: bim:Ação "Ação de gestionar"@pt
 	Annotations: bim:Definição "Declara o plano incorporando todos os planos de entrega de tarefas (TIDP) relevantes. Conceito da NBR 19650-2."@pt
 	Annotations: bim:Definición "Declara que el plan incorpora todos los planes de entrega de tareas (TIDP) relevantes. Concepto de NBR 19650-2."@es
@@ -41989,7 +42051,7 @@ DataProperty: bim:plano.mestre.de.entrega.da.informação
 	SubPropertyOf: bim:d.gestionar
 	range: rdfs:Literal or xsd:string
 	Annotations: bim:Info "Dado para gestionar: plano.mestre.de.entrega.da.informação -- Formatado como (rdfs:Literal or xsd:string)"@pt
-	Annotations: bim:Chave "d.gestionar.141"
+	Annotations: bim:Chave "d.gestionar.142"
 	Annotations: bim:Ação "Ação de gestionar"@pt
 	Annotations: bim:Definição "Declara o plano incorporando todos os planos de entrega de tarefas (TIDP) relevantes. Conceito da NBR 19650-2."@pt
 	Annotations: bim:Definición "Declara que el plan incorpora todos los planes de entrega de tareas (TIDP) relevantes. Concepto de NBR 19650-2."@es
@@ -42004,7 +42066,7 @@ ObjectProperty: bim:é.plano.midp
 	SubPropertyOf: bim:p.gestionar
 	domain: bim:BIM
 	Annotations: bim:Info "Propriedade destinada a gestionar: é.plano.midp"@pt
-	Annotations: bim:Chave "d.gestionar.142"
+	Annotations: bim:Chave "d.gestionar.143"
 	Annotations: bim:Ação "Ação de gestionar"@pt
 	Annotations: bim:Definição "Declara o Plano de Mestre de Entrega de Informação (MIDP). Programação dos contêineres de informação, com datas de entrega, para equipe de tarefas específicas. Conceito da NBR 19650-2."@pt
 	Annotations: bim:Definición "Declara el Plan Principal de Entrega de Informação (MIDP). Planificación de contenedores de información, con fechas de entrega, para equipos de trabajo específicos. Concepto de NBR 19650-2."@es
@@ -42020,7 +42082,7 @@ DataProperty: bim:plano.midp
 	SubPropertyOf: bim:d.gestionar
 	range: rdfs:Literal or xsd:string
 	Annotations: bim:Info "Dado para gestionar: plano.midp -- Formatado como (rdfs:Literal or xsd:string)"@pt
-	Annotations: bim:Chave "d.gestionar.142"
+	Annotations: bim:Chave "d.gestionar.143"
 	Annotations: bim:Ação "Ação de gestionar"@pt
 	Annotations: bim:Definição "Declara o Plano de Mestre de Entrega de Informação (MIDP). Programação dos contêineres de informação, com datas de entrega, para equipe de tarefas específicas. Conceito da NBR 19650-2."@pt
 	Annotations: bim:Definición "Declara el Plan Principal de Entrega de Informação (MIDP). Planificación de contenedores de información, con fechas de entrega, para equipos de trabajo específicos. Concepto de NBR 19650-2."@es
@@ -74348,5 +74410,5 @@ DataProperty: bim:zona.pública
 
 #################################################################
 ##  Fim da Ontologia IDS_BR_ARQ
-##  Criada em 26/12/2026 11:05:05
+##  Criada em 26/12/2026 11:07:50
 #################################################################
