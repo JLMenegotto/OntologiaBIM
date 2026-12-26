@@ -2,13 +2,13 @@
 type: IDS_BR_EDI
 título: Arquivo de consulta do tema IDS_BR_EDI
 autor: Prof. José Luis Menegotto (UFRJ/POLI/DEG)
-data: 26/12/2026 10:08:16
+data: 26/12/2026 11:58:35
 ---
 ```yaml
 
 Ontologia:
   Informação:
-          DataHora: "26/12/2026 10:06:59"
+          DataHora: "26/12/2026 11:57:14"
           Projeto-Cidade: "Rio de Janeiro"
           Projeto-Endereço: "Athos da Silveira Ramos 149"
           Projeto-Prédio: "Centro de Tecnologia"
@@ -3561,10 +3561,99 @@ Ontologia:
           ids.id: "BIM_BR - BR_Req_Nacional"
 
     - Indivíduo:
+        nome: BR_Fase0
+        classe: BR.Fase
+        Fatos:
+          é.pertencente.a: "BR_Req_Nacional"
+          fase: "BR_Fase0"
+          ids.descrição: "Fase de Planejamento e condições existentes"
+          ids.id: "BIM_BR - BR_Fase0"
+          ids.nome: "Fase de análise"
+          objeto: "Fase de análise"
+
+    - Indivíduo:
+        nome: BR_Fase1
+        classe: BR.Fase
+        Fatos:
+          é.pertencente.a: "BR_Req_Nacional"
+          fase: "BR_Fase1"
+          ids.descrição: "Fase de Estudo preliminar"
+          ids.id: "BIM_BR - BR_Fase1"
+          ids.nome: "Fase de análise"
+          objeto: "Fase de análise"
+
+    - Indivíduo:
+        nome: BR_Fase2
+        classe: BR.Fase
+        Fatos:
+          é.pertencente.a: "BR_Req_Nacional"
+          fase: "BR_Fase2"
+          ids.descrição: "Fase de Anteprojeto"
+          ids.id: "BIM_BR - BR_Fase2"
+          ids.nome: "Fase de análise"
+          objeto: "Fase de análise"
+
+    - Indivíduo:
+        nome: BR_Fase3
+        classe: BR.Fase
+        Fatos:
+          é.pertencente.a: "BR_Req_Nacional"
+          fase: "BR_Fase3"
+          ids.descrição: "Fase de Projeto básico"
+          ids.id: "BIM_BR - BR_Fase3"
+          ids.nome: "Fase de análise"
+          objeto: "Fase de análise"
+
+    - Indivíduo:
+        nome: BR_Fase4
+        classe: BR.Fase
+        Fatos:
+          é.pertencente.a: "BR_Req_Nacional"
+          fase: "BR_Fase4"
+          ids.descrição: "Fase de Projeto executivo"
+          ids.id: "BIM_BR - BR_Fase4"
+          ids.nome: "Fase de análise"
+          objeto: "Fase de análise"
+
+    - Indivíduo:
+        nome: BR_Fase5
+        classe: BR.Fase
+        Fatos:
+          é.pertencente.a: "BR_Req_Nacional"
+          fase: "BR_Fase5"
+          ids.descrição: "Fase de Execução"
+          ids.id: "BIM_BR - BR_Fase5"
+          ids.nome: "Fase de análise"
+          objeto: "Fase de análise"
+
+    - Indivíduo:
+        nome: BR_Fase6
+        classe: BR.Fase
+        Fatos:
+          é.pertencente.a: "BR_Req_Nacional"
+          fase: "BR_Fase6"
+          ids.descrição: "Fase de Como construído e recebimento"
+          ids.id: "BIM_BR - BR_Fase6"
+          ids.nome: "Fase de análise"
+          objeto: "Fase de análise"
+
+    - Indivíduo:
+        nome: BR_Fase7
+        classe: BR.Fase
+        Fatos:
+          é.pertencente.a: "BR_Req_Nacional"
+          fase: "BR_Fase7"
+          ids.descrição: "Fase de Operação e manutenção"
+          ids.id: "BIM_BR - BR_Fase7"
+          ids.nome: "Fase de análise"
+          objeto: "Fase de análise"
+
+    - Indivíduo:
         nome: BR_Req_de_Projeto
         classe: BR.Projetual
         Fatos:
           é.pertencente.a: "BR_Req_Nacional"
+          ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
           ids.descrição: "Conteiner de especificação Geral com dados do projeto. Em Fase de Revisão."
           ids.versão: "IFC4X3_ADD2"
@@ -3581,9 +3670,11 @@ Ontologia:
         classe: BR.A.Projeto
         Fatos:
           é.pertencente.a: "BR_Req_de_Projeto"
+          é.fase: "BR_Fase0"
+          fase: "BR_Fase0"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F0 - Código: C-01 - Objeto: Projeto - Requisito: Identificador CIPI"
+          ids.descrição: "Código: C-01 - Objeto: Projeto - Requisito: Identificador CIPI"
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCPROJECT"
           ids.cardinalidade.min: "1"
@@ -3591,7 +3682,7 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_PRO_001"
           ids.nome: "Requisito de Projeto"
-          req.instrução: "Em Fase: F0 - Código: C-01 - Objeto: Projeto - Requisito: Identificador CIPI"
+          req.instrução: "Código: C-01 - Objeto: Projeto - Requisito: Identificador CIPI"
           req.pset: "CPset_DadosProjeto"
           req.propriedade.nome: "CIPI"
           req.propriedade.tipo: "IFCLABEL"
@@ -3604,9 +3695,11 @@ Ontologia:
         classe: BR.A.Projeto
         Fatos:
           é.pertencente.a: "BR_Req_de_Projeto"
+          é.fase: "BR_Fase1"
+          fase: "BR_Fase1"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F1 - Código: C-01 - Objeto: Projeto - Requisito: Identificador CIPI"
+          ids.descrição: "Código: C-01 - Objeto: Projeto - Requisito: Identificador CIPI"
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCPROJECT"
           ids.cardinalidade.min: "1"
@@ -3614,7 +3707,7 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_PRO_002"
           ids.nome: "Requisito de Projeto"
-          req.instrução: "Em Fase: F1 - Código: C-01 - Objeto: Projeto - Requisito: Identificador CIPI"
+          req.instrução: "Código: C-01 - Objeto: Projeto - Requisito: Identificador CIPI"
           req.pset: "CPset_DadosProjeto"
           req.propriedade.nome: "CIPI"
           req.propriedade.tipo: "IFCLABEL"
@@ -3627,9 +3720,11 @@ Ontologia:
         classe: BR.A.Projeto
         Fatos:
           é.pertencente.a: "BR_Req_de_Projeto"
+          é.fase: "BR_Fase2"
+          fase: "BR_Fase2"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F2 - Código: C-01 - Objeto: Projeto - Requisito: Identificador CIPI"
+          ids.descrição: "Código: C-01 - Objeto: Projeto - Requisito: Identificador CIPI"
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCPROJECT"
           ids.cardinalidade.min: "1"
@@ -3637,7 +3732,7 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_PRO_003"
           ids.nome: "Requisito de Projeto"
-          req.instrução: "Em Fase: F2 - Código: C-01 - Objeto: Projeto - Requisito: Identificador CIPI"
+          req.instrução: "Código: C-01 - Objeto: Projeto - Requisito: Identificador CIPI"
           req.pset: "CPset_DadosProjeto"
           req.propriedade.nome: "CIPI"
           req.propriedade.tipo: "IFCLABEL"
@@ -3650,9 +3745,11 @@ Ontologia:
         classe: BR.A.Projeto
         Fatos:
           é.pertencente.a: "BR_Req_de_Projeto"
+          é.fase: "BR_Fase3"
+          fase: "BR_Fase3"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F3 - Código: C-01 - Objeto: Projeto - Requisito: Identificador CIPI"
+          ids.descrição: "Código: C-01 - Objeto: Projeto - Requisito: Identificador CIPI"
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCPROJECT"
           ids.cardinalidade.min: "1"
@@ -3660,7 +3757,7 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_PRO_004"
           ids.nome: "Requisito de Projeto"
-          req.instrução: "Em Fase: F3 - Código: C-01 - Objeto: Projeto - Requisito: Identificador CIPI"
+          req.instrução: "Código: C-01 - Objeto: Projeto - Requisito: Identificador CIPI"
           req.pset: "CPset_DadosProjeto"
           req.propriedade.nome: "CIPI"
           req.propriedade.tipo: "IFCLABEL"
@@ -3673,9 +3770,11 @@ Ontologia:
         classe: BR.A.Projeto
         Fatos:
           é.pertencente.a: "BR_Req_de_Projeto"
+          é.fase: "BR_Fase4"
+          fase: "BR_Fase4"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F4 - Código: C-01 - Objeto: Projeto - Requisito: Identificador CIPI"
+          ids.descrição: "Código: C-01 - Objeto: Projeto - Requisito: Identificador CIPI"
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCPROJECT"
           ids.cardinalidade.min: "1"
@@ -3683,7 +3782,7 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_PRO_005"
           ids.nome: "Requisito de Projeto"
-          req.instrução: "Em Fase: F4 - Código: C-01 - Objeto: Projeto - Requisito: Identificador CIPI"
+          req.instrução: "Código: C-01 - Objeto: Projeto - Requisito: Identificador CIPI"
           req.pset: "CPset_DadosProjeto"
           req.propriedade.nome: "CIPI"
           req.propriedade.tipo: "IFCLABEL"
@@ -3696,9 +3795,11 @@ Ontologia:
         classe: BR.A.Projeto
         Fatos:
           é.pertencente.a: "BR_Req_de_Projeto"
+          é.fase: "BR_Fase5"
+          fase: "BR_Fase5"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F5 - Código: C-01 - Objeto: Projeto - Requisito: Identificador CIPI"
+          ids.descrição: "Código: C-01 - Objeto: Projeto - Requisito: Identificador CIPI"
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCPROJECT"
           ids.cardinalidade.min: "1"
@@ -3706,7 +3807,7 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_PRO_006"
           ids.nome: "Requisito de Projeto"
-          req.instrução: "Em Fase: F5 - Código: C-01 - Objeto: Projeto - Requisito: Identificador CIPI"
+          req.instrução: "Código: C-01 - Objeto: Projeto - Requisito: Identificador CIPI"
           req.pset: "CPset_DadosProjeto"
           req.propriedade.nome: "CIPI"
           req.propriedade.tipo: "IFCLABEL"
@@ -3719,9 +3820,11 @@ Ontologia:
         classe: BR.A.Projeto
         Fatos:
           é.pertencente.a: "BR_Req_de_Projeto"
+          é.fase: "BR_Fase6"
+          fase: "BR_Fase6"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F6 - Código: C-01 - Objeto: Projeto - Requisito: Identificador CIPI"
+          ids.descrição: "Código: C-01 - Objeto: Projeto - Requisito: Identificador CIPI"
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCPROJECT"
           ids.cardinalidade.min: "1"
@@ -3729,7 +3832,7 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_PRO_007"
           ids.nome: "Requisito de Projeto"
-          req.instrução: "Em Fase: F6 - Código: C-01 - Objeto: Projeto - Requisito: Identificador CIPI"
+          req.instrução: "Código: C-01 - Objeto: Projeto - Requisito: Identificador CIPI"
           req.pset: "CPset_DadosProjeto"
           req.propriedade.nome: "CIPI"
           req.propriedade.tipo: "IFCLABEL"
@@ -3742,9 +3845,11 @@ Ontologia:
         classe: BR.A.Projeto
         Fatos:
           é.pertencente.a: "BR_Req_de_Projeto"
+          é.fase: "BR_Fase7"
+          fase: "BR_Fase7"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F7 - Código: C-01 - Objeto: Projeto - Requisito: Identificador CIPI"
+          ids.descrição: "Código: C-01 - Objeto: Projeto - Requisito: Identificador CIPI"
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCPROJECT"
           ids.cardinalidade.min: "1"
@@ -3752,7 +3857,7 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_PRO_008"
           ids.nome: "Requisito de Projeto"
-          req.instrução: "Em Fase: F7 - Código: C-01 - Objeto: Projeto - Requisito: Identificador CIPI"
+          req.instrução: "Código: C-01 - Objeto: Projeto - Requisito: Identificador CIPI"
           req.pset: "CPset_DadosProjeto"
           req.propriedade.nome: "CIPI"
           req.propriedade.tipo: "IFCLABEL"
@@ -3765,9 +3870,11 @@ Ontologia:
         classe: BR.A.Projeto
         Fatos:
           é.pertencente.a: "BR_Req_de_Projeto"
+          é.fase: "BR_Fase0"
+          fase: "BR_Fase0"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F0 - Código: C-01 - Objeto: Projeto - Requisito: Partes requerente e fornecedora líder (CNPJ); gestor, fiscal e responsável técnico quando designados (registro prof.)"
+          ids.descrição: "Código: C-01 - Objeto: Projeto - Requisito: Partes requerente e fornecedora líder (CNPJ); gestor, fiscal e responsável técnico quando designados (registro prof.)"
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCACTOR"
           ids.cardinalidade.min: "1"
@@ -3775,7 +3882,7 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_PRO_009"
           ids.nome: "Requisito de Projeto"
-          req.instrução: "Em Fase: F0 - Código: C-01 - Objeto: Projeto - Requisito: Partes requerente e fornecedora líder (CNPJ); gestor, fiscal e responsável técnico quando designados (registro prof.)"
+          req.instrução: "Código: C-01 - Objeto: Projeto - Requisito: Partes requerente e fornecedora líder (CNPJ); gestor, fiscal e responsável técnico quando designados (registro prof.)"
           req.pset: "CPset_DadosEmpresa"
           req.propriedade.nome: "[ Empresa : CNPJ : Gestor : RegistroProfissional ]"
           req.propriedade.tipo: "[ IFCLABEL : IFCIDENTIFIER : IFCLABEL : IFCIDENTIFIER ]"
@@ -3788,9 +3895,11 @@ Ontologia:
         classe: BR.A.Projeto
         Fatos:
           é.pertencente.a: "BR_Req_de_Projeto"
+          é.fase: "BR_Fase1"
+          fase: "BR_Fase1"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F1 - Código: C-01 - Objeto: Projeto - Requisito: Partes requerente e fornecedora líder (CNPJ); gestor, fiscal e responsável técnico quando designados (registro prof.)"
+          ids.descrição: "Código: C-01 - Objeto: Projeto - Requisito: Partes requerente e fornecedora líder (CNPJ); gestor, fiscal e responsável técnico quando designados (registro prof.)"
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCACTOR"
           ids.cardinalidade.min: "1"
@@ -3798,7 +3907,7 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_PRO_010"
           ids.nome: "Requisito de Projeto"
-          req.instrução: "Em Fase: F1 - Código: C-01 - Objeto: Projeto - Requisito: Partes requerente e fornecedora líder (CNPJ); gestor, fiscal e responsável técnico quando designados (registro prof.)"
+          req.instrução: "Código: C-01 - Objeto: Projeto - Requisito: Partes requerente e fornecedora líder (CNPJ); gestor, fiscal e responsável técnico quando designados (registro prof.)"
           req.pset: "CPset_DadosEmpresa"
           req.propriedade.nome: "[ Empresa : CNPJ : Gestor : RegistroProfissional ]"
           req.propriedade.tipo: "[ IFCLABEL : IFCIDENTIFIER : IFCLABEL : IFCIDENTIFIER ]"
@@ -3811,9 +3920,11 @@ Ontologia:
         classe: BR.A.Projeto
         Fatos:
           é.pertencente.a: "BR_Req_de_Projeto"
+          é.fase: "BR_Fase2"
+          fase: "BR_Fase2"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F2 - Código: C-01 - Objeto: Projeto - Requisito: Partes requerente e fornecedora líder (CNPJ); gestor, fiscal e responsável técnico quando designados (registro prof.)"
+          ids.descrição: "Código: C-01 - Objeto: Projeto - Requisito: Partes requerente e fornecedora líder (CNPJ); gestor, fiscal e responsável técnico quando designados (registro prof.)"
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCACTOR"
           ids.cardinalidade.min: "1"
@@ -3821,7 +3932,7 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_PRO_011"
           ids.nome: "Requisito de Projeto"
-          req.instrução: "Em Fase: F2 - Código: C-01 - Objeto: Projeto - Requisito: Partes requerente e fornecedora líder (CNPJ); gestor, fiscal e responsável técnico quando designados (registro prof.)"
+          req.instrução: "Código: C-01 - Objeto: Projeto - Requisito: Partes requerente e fornecedora líder (CNPJ); gestor, fiscal e responsável técnico quando designados (registro prof.)"
           req.pset: "CPset_DadosEmpresa"
           req.propriedade.nome: "[ Empresa : CNPJ : Gestor : RegistroProfissional ]"
           req.propriedade.tipo: "[ IFCLABEL : IFCIDENTIFIER : IFCLABEL : IFCIDENTIFIER ]"
@@ -3834,9 +3945,11 @@ Ontologia:
         classe: BR.A.Projeto
         Fatos:
           é.pertencente.a: "BR_Req_de_Projeto"
+          é.fase: "BR_Fase3"
+          fase: "BR_Fase3"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F3 - Código: C-01 - Objeto: Projeto - Requisito: Partes requerente e fornecedora líder (CNPJ); gestor, fiscal e responsável técnico quando designados (registro prof.)"
+          ids.descrição: "Código: C-01 - Objeto: Projeto - Requisito: Partes requerente e fornecedora líder (CNPJ); gestor, fiscal e responsável técnico quando designados (registro prof.)"
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCACTOR"
           ids.cardinalidade.min: "1"
@@ -3844,7 +3957,7 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_PRO_012"
           ids.nome: "Requisito de Projeto"
-          req.instrução: "Em Fase: F3 - Código: C-01 - Objeto: Projeto - Requisito: Partes requerente e fornecedora líder (CNPJ); gestor, fiscal e responsável técnico quando designados (registro prof.)"
+          req.instrução: "Código: C-01 - Objeto: Projeto - Requisito: Partes requerente e fornecedora líder (CNPJ); gestor, fiscal e responsável técnico quando designados (registro prof.)"
           req.pset: "CPset_DadosEmpresa"
           req.propriedade.nome: "[ Empresa : CNPJ : Gestor : RegistroProfissional ]"
           req.propriedade.tipo: "[ IFCLABEL : IFCIDENTIFIER : IFCLABEL : IFCIDENTIFIER ]"
@@ -3857,9 +3970,11 @@ Ontologia:
         classe: BR.A.Projeto
         Fatos:
           é.pertencente.a: "BR_Req_de_Projeto"
+          é.fase: "BR_Fase4"
+          fase: "BR_Fase4"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F4 - Código: C-01 - Objeto: Projeto - Requisito: Partes requerente e fornecedora líder (CNPJ); gestor, fiscal e responsável técnico quando designados (registro prof.)"
+          ids.descrição: "Código: C-01 - Objeto: Projeto - Requisito: Partes requerente e fornecedora líder (CNPJ); gestor, fiscal e responsável técnico quando designados (registro prof.)"
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCACTOR"
           ids.cardinalidade.min: "1"
@@ -3867,7 +3982,7 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_PRO_013"
           ids.nome: "Requisito de Projeto"
-          req.instrução: "Em Fase: F4 - Código: C-01 - Objeto: Projeto - Requisito: Partes requerente e fornecedora líder (CNPJ); gestor, fiscal e responsável técnico quando designados (registro prof.)"
+          req.instrução: "Código: C-01 - Objeto: Projeto - Requisito: Partes requerente e fornecedora líder (CNPJ); gestor, fiscal e responsável técnico quando designados (registro prof.)"
           req.pset: "CPset_DadosEmpresa"
           req.propriedade.nome: "[ Empresa : CNPJ : Gestor : RegistroProfissional ]"
           req.propriedade.tipo: "[ IFCLABEL : IFCIDENTIFIER : IFCLABEL : IFCIDENTIFIER ]"
@@ -3880,9 +3995,11 @@ Ontologia:
         classe: BR.A.Projeto
         Fatos:
           é.pertencente.a: "BR_Req_de_Projeto"
+          é.fase: "BR_Fase5"
+          fase: "BR_Fase5"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F5 - Código: C-01 - Objeto: Projeto - Requisito: Partes requerente e fornecedora líder (CNPJ); gestor, fiscal e responsável técnico quando designados (registro prof.)"
+          ids.descrição: "Código: C-01 - Objeto: Projeto - Requisito: Partes requerente e fornecedora líder (CNPJ); gestor, fiscal e responsável técnico quando designados (registro prof.)"
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCACTOR"
           ids.cardinalidade.min: "1"
@@ -3890,7 +4007,7 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_PRO_014"
           ids.nome: "Requisito de Projeto"
-          req.instrução: "Em Fase: F5 - Código: C-01 - Objeto: Projeto - Requisito: Partes requerente e fornecedora líder (CNPJ); gestor, fiscal e responsável técnico quando designados (registro prof.)"
+          req.instrução: "Código: C-01 - Objeto: Projeto - Requisito: Partes requerente e fornecedora líder (CNPJ); gestor, fiscal e responsável técnico quando designados (registro prof.)"
           req.pset: "CPset_DadosEmpresa"
           req.propriedade.nome: "[ Empresa : CNPJ : Gestor : RegistroProfissional ]"
           req.propriedade.tipo: "[ IFCLABEL : IFCIDENTIFIER : IFCLABEL : IFCIDENTIFIER ]"
@@ -3903,9 +4020,11 @@ Ontologia:
         classe: BR.A.Projeto
         Fatos:
           é.pertencente.a: "BR_Req_de_Projeto"
+          é.fase: "BR_Fase6"
+          fase: "BR_Fase6"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F6 - Código: C-01 - Objeto: Projeto - Requisito: Partes requerente e fornecedora líder (CNPJ); gestor, fiscal e responsável técnico quando designados (registro prof.)"
+          ids.descrição: "Código: C-01 - Objeto: Projeto - Requisito: Partes requerente e fornecedora líder (CNPJ); gestor, fiscal e responsável técnico quando designados (registro prof.)"
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCACTOR"
           ids.cardinalidade.min: "1"
@@ -3913,7 +4032,7 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_PRO_015"
           ids.nome: "Requisito de Projeto"
-          req.instrução: "Em Fase: F6 - Código: C-01 - Objeto: Projeto - Requisito: Partes requerente e fornecedora líder (CNPJ); gestor, fiscal e responsável técnico quando designados (registro prof.)"
+          req.instrução: "Código: C-01 - Objeto: Projeto - Requisito: Partes requerente e fornecedora líder (CNPJ); gestor, fiscal e responsável técnico quando designados (registro prof.)"
           req.pset: "CPset_DadosEmpresa"
           req.propriedade.nome: "[ Empresa : CNPJ : Gestor : RegistroProfissional ]"
           req.propriedade.tipo: "[ IFCLABEL : IFCIDENTIFIER : IFCLABEL : IFCIDENTIFIER ]"
@@ -3926,9 +4045,11 @@ Ontologia:
         classe: BR.A.Projeto
         Fatos:
           é.pertencente.a: "BR_Req_de_Projeto"
+          é.fase: "BR_Fase7"
+          fase: "BR_Fase7"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F7 - Código: C-01 - Objeto: Projeto - Requisito: Partes requerente e fornecedora líder (CNPJ); gestor, fiscal e responsável técnico quando designados (registro prof.)"
+          ids.descrição: "Código: C-01 - Objeto: Projeto - Requisito: Partes requerente e fornecedora líder (CNPJ); gestor, fiscal e responsável técnico quando designados (registro prof.)"
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCACTOR"
           ids.cardinalidade.min: "1"
@@ -3936,7 +4057,7 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_PRO_016"
           ids.nome: "Requisito de Projeto"
-          req.instrução: "Em Fase: F7 - Código: C-01 - Objeto: Projeto - Requisito: Partes requerente e fornecedora líder (CNPJ); gestor, fiscal e responsável técnico quando designados (registro prof.)"
+          req.instrução: "Código: C-01 - Objeto: Projeto - Requisito: Partes requerente e fornecedora líder (CNPJ); gestor, fiscal e responsável técnico quando designados (registro prof.)"
           req.pset: "CPset_DadosEmpresa"
           req.propriedade.nome: "[ Empresa : CNPJ : Gestor : RegistroProfissional ]"
           req.propriedade.tipo: "[ IFCLABEL : IFCIDENTIFIER : IFCLABEL : IFCIDENTIFIER ]"
@@ -3949,9 +4070,11 @@ Ontologia:
         classe: BR.A.Projeto
         Fatos:
           é.pertencente.a: "BR_Req_de_Projeto"
+          é.fase: "BR_Fase0"
+          fase: "BR_Fase0"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F0 - Código: C-01 - Objeto: Projeto - Requisito: Nome do empreendimento (usa LongName)."
+          ids.descrição: "Código: C-01 - Objeto: Projeto - Requisito: Nome do empreendimento (usa LongName)."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCPROJECT"
           ids.cardinalidade.min: "1"
@@ -3961,7 +4084,7 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_PRO_018"
           ids.nome: "Requisito de Projeto"
-          req.instrução: "Em Fase: F0 - Código: C-01 - Objeto: Projeto - Requisito: Nome do empreendimento (usa LongName)."
+          req.instrução: "Código: C-01 - Objeto: Projeto - Requisito: Nome do empreendimento (usa LongName)."
           objeto: "Requisito de Projeto"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -3970,9 +4093,11 @@ Ontologia:
         classe: BR.A.Projeto
         Fatos:
           é.pertencente.a: "BR_Req_de_Projeto"
+          é.fase: "BR_Fase1"
+          fase: "BR_Fase1"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F1 - Código: C-01 - Objeto: Projeto - Requisito: Nome do empreendimento (usa LongName)."
+          ids.descrição: "Código: C-01 - Objeto: Projeto - Requisito: Nome do empreendimento (usa LongName)."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCPROJECT"
           ids.cardinalidade.min: "1"
@@ -3982,7 +4107,7 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_PRO_021"
           ids.nome: "Requisito de Projeto"
-          req.instrução: "Em Fase: F1 - Código: C-01 - Objeto: Projeto - Requisito: Nome do empreendimento (usa LongName)."
+          req.instrução: "Código: C-01 - Objeto: Projeto - Requisito: Nome do empreendimento (usa LongName)."
           objeto: "Requisito de Projeto"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -3991,9 +4116,11 @@ Ontologia:
         classe: BR.A.Projeto
         Fatos:
           é.pertencente.a: "BR_Req_de_Projeto"
+          é.fase: "BR_Fase2"
+          fase: "BR_Fase2"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F2 - Código: C-01 - Objeto: Projeto - Requisito: Nome do empreendimento (usa LongName)."
+          ids.descrição: "Código: C-01 - Objeto: Projeto - Requisito: Nome do empreendimento (usa LongName)."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCPROJECT"
           ids.cardinalidade.min: "1"
@@ -4003,7 +4130,7 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_PRO_024"
           ids.nome: "Requisito de Projeto"
-          req.instrução: "Em Fase: F2 - Código: C-01 - Objeto: Projeto - Requisito: Nome do empreendimento (usa LongName)."
+          req.instrução: "Código: C-01 - Objeto: Projeto - Requisito: Nome do empreendimento (usa LongName)."
           objeto: "Requisito de Projeto"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -4012,9 +4139,11 @@ Ontologia:
         classe: BR.A.Projeto
         Fatos:
           é.pertencente.a: "BR_Req_de_Projeto"
+          é.fase: "BR_Fase3"
+          fase: "BR_Fase3"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F3 - Código: C-01 - Objeto: Projeto - Requisito: Nome do empreendimento (usa LongName)."
+          ids.descrição: "Código: C-01 - Objeto: Projeto - Requisito: Nome do empreendimento (usa LongName)."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCPROJECT"
           ids.cardinalidade.min: "1"
@@ -4024,7 +4153,7 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_PRO_027"
           ids.nome: "Requisito de Projeto"
-          req.instrução: "Em Fase: F3 - Código: C-01 - Objeto: Projeto - Requisito: Nome do empreendimento (usa LongName)."
+          req.instrução: "Código: C-01 - Objeto: Projeto - Requisito: Nome do empreendimento (usa LongName)."
           objeto: "Requisito de Projeto"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -4033,9 +4162,11 @@ Ontologia:
         classe: BR.A.Projeto
         Fatos:
           é.pertencente.a: "BR_Req_de_Projeto"
+          é.fase: "BR_Fase4"
+          fase: "BR_Fase4"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F4 - Código: C-01 - Objeto: Projeto - Requisito: Nome do empreendimento (usa LongName)."
+          ids.descrição: "Código: C-01 - Objeto: Projeto - Requisito: Nome do empreendimento (usa LongName)."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCPROJECT"
           ids.cardinalidade.min: "1"
@@ -4045,7 +4176,7 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_PRO_030"
           ids.nome: "Requisito de Projeto"
-          req.instrução: "Em Fase: F4 - Código: C-01 - Objeto: Projeto - Requisito: Nome do empreendimento (usa LongName)."
+          req.instrução: "Código: C-01 - Objeto: Projeto - Requisito: Nome do empreendimento (usa LongName)."
           objeto: "Requisito de Projeto"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -4054,9 +4185,11 @@ Ontologia:
         classe: BR.A.Projeto
         Fatos:
           é.pertencente.a: "BR_Req_de_Projeto"
+          é.fase: "BR_Fase5"
+          fase: "BR_Fase5"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F5 - Código: C-01 - Objeto: Projeto - Requisito: Nome do empreendimento (usa LongName)."
+          ids.descrição: "Código: C-01 - Objeto: Projeto - Requisito: Nome do empreendimento (usa LongName)."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCPROJECT"
           ids.cardinalidade.min: "1"
@@ -4066,7 +4199,7 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_PRO_033"
           ids.nome: "Requisito de Projeto"
-          req.instrução: "Em Fase: F5 - Código: C-01 - Objeto: Projeto - Requisito: Nome do empreendimento (usa LongName)."
+          req.instrução: "Código: C-01 - Objeto: Projeto - Requisito: Nome do empreendimento (usa LongName)."
           objeto: "Requisito de Projeto"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -4075,9 +4208,11 @@ Ontologia:
         classe: BR.A.Projeto
         Fatos:
           é.pertencente.a: "BR_Req_de_Projeto"
+          é.fase: "BR_Fase6"
+          fase: "BR_Fase6"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F6 - Código: C-01 - Objeto: Projeto - Requisito: Nome do empreendimento (usa LongName)."
+          ids.descrição: "Código: C-01 - Objeto: Projeto - Requisito: Nome do empreendimento (usa LongName)."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCPROJECT"
           ids.cardinalidade.min: "1"
@@ -4087,7 +4222,7 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_PRO_036"
           ids.nome: "Requisito de Projeto"
-          req.instrução: "Em Fase: F6 - Código: C-01 - Objeto: Projeto - Requisito: Nome do empreendimento (usa LongName)."
+          req.instrução: "Código: C-01 - Objeto: Projeto - Requisito: Nome do empreendimento (usa LongName)."
           objeto: "Requisito de Projeto"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -4096,9 +4231,11 @@ Ontologia:
         classe: BR.A.Projeto
         Fatos:
           é.pertencente.a: "BR_Req_de_Projeto"
+          é.fase: "BR_Fase7"
+          fase: "BR_Fase7"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F7 - Código: C-01 - Objeto: Projeto - Requisito: Nome do empreendimento (usa LongName)."
+          ids.descrição: "Código: C-01 - Objeto: Projeto - Requisito: Nome do empreendimento (usa LongName)."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCPROJECT"
           ids.cardinalidade.min: "1"
@@ -4108,7 +4245,7 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_PRO_039"
           ids.nome: "Requisito de Projeto"
-          req.instrução: "Em Fase: F7 - Código: C-01 - Objeto: Projeto - Requisito: Nome do empreendimento (usa LongName)."
+          req.instrução: "Código: C-01 - Objeto: Projeto - Requisito: Nome do empreendimento (usa LongName)."
           objeto: "Requisito de Projeto"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -4117,9 +4254,11 @@ Ontologia:
         classe: BR.A.Projeto
         Fatos:
           é.pertencente.a: "BR_Req_de_Projeto"
+          é.fase: "BR_Fase0"
+          fase: "BR_Fase0"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F0 - Código: C-01 - Objeto: Projeto - Requisito: Código do empreendimento definido por Regex e associado à Fase (usa Name)."
+          ids.descrição: "Código: C-01 - Objeto: Projeto - Requisito: Código do empreendimento definido por Regex e associado à Fase (usa Name)."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCPROJECT"
           ids.cardinalidade.min: "1"
@@ -4129,7 +4268,7 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_PRO_017"
           ids.nome: "Requisito de Projeto"
-          req.instrução: "Em Fase: F0 - Código: C-01 - Objeto: Projeto - Requisito: Código do empreendimento definido por Regex e associado à Fase (usa Name)."
+          req.instrução: "Código: C-01 - Objeto: Projeto - Requisito: Código do empreendimento definido por Regex e associado à Fase (usa Name)."
           objeto: "Requisito de Projeto"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -4138,9 +4277,11 @@ Ontologia:
         classe: BR.A.Projeto
         Fatos:
           é.pertencente.a: "BR_Req_de_Projeto"
+          é.fase: "BR_Fase1"
+          fase: "BR_Fase1"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F1 - Código: C-01 - Objeto: Projeto - Requisito: Código do empreendimento definido por Regex e associado à Fase (usa Name)."
+          ids.descrição: "Código: C-01 - Objeto: Projeto - Requisito: Código do empreendimento definido por Regex e associado à Fase (usa Name)."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCPROJECT"
           ids.cardinalidade.min: "1"
@@ -4150,7 +4291,7 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_PRO_020"
           ids.nome: "Requisito de Projeto"
-          req.instrução: "Em Fase: F1 - Código: C-01 - Objeto: Projeto - Requisito: Código do empreendimento definido por Regex e associado à Fase (usa Name)."
+          req.instrução: "Código: C-01 - Objeto: Projeto - Requisito: Código do empreendimento definido por Regex e associado à Fase (usa Name)."
           objeto: "Requisito de Projeto"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -4159,9 +4300,11 @@ Ontologia:
         classe: BR.A.Projeto
         Fatos:
           é.pertencente.a: "BR_Req_de_Projeto"
+          é.fase: "BR_Fase2"
+          fase: "BR_Fase2"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F2 - Código: C-01 - Objeto: Projeto - Requisito: Código do empreendimento definido por Regex e associado à Fase (usa Name)."
+          ids.descrição: "Código: C-01 - Objeto: Projeto - Requisito: Código do empreendimento definido por Regex e associado à Fase (usa Name)."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCPROJECT"
           ids.cardinalidade.min: "1"
@@ -4171,7 +4314,7 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_PRO_023"
           ids.nome: "Requisito de Projeto"
-          req.instrução: "Em Fase: F2 - Código: C-01 - Objeto: Projeto - Requisito: Código do empreendimento definido por Regex e associado à Fase (usa Name)."
+          req.instrução: "Código: C-01 - Objeto: Projeto - Requisito: Código do empreendimento definido por Regex e associado à Fase (usa Name)."
           objeto: "Requisito de Projeto"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -4180,9 +4323,11 @@ Ontologia:
         classe: BR.A.Projeto
         Fatos:
           é.pertencente.a: "BR_Req_de_Projeto"
+          é.fase: "BR_Fase3"
+          fase: "BR_Fase3"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F3 - Código: C-01 - Objeto: Projeto - Requisito: Código do empreendimento definido por Regex e associado à Fase (usa Name)."
+          ids.descrição: "Código: C-01 - Objeto: Projeto - Requisito: Código do empreendimento definido por Regex e associado à Fase (usa Name)."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCPROJECT"
           ids.cardinalidade.min: "1"
@@ -4192,7 +4337,7 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_PRO_026"
           ids.nome: "Requisito de Projeto"
-          req.instrução: "Em Fase: F3 - Código: C-01 - Objeto: Projeto - Requisito: Código do empreendimento definido por Regex e associado à Fase (usa Name)."
+          req.instrução: "Código: C-01 - Objeto: Projeto - Requisito: Código do empreendimento definido por Regex e associado à Fase (usa Name)."
           objeto: "Requisito de Projeto"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -4201,9 +4346,11 @@ Ontologia:
         classe: BR.A.Projeto
         Fatos:
           é.pertencente.a: "BR_Req_de_Projeto"
+          é.fase: "BR_Fase4"
+          fase: "BR_Fase4"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F4 - Código: C-01 - Objeto: Projeto - Requisito: Código do empreendimento definido por Regex e associado à Fase (usa Name)."
+          ids.descrição: "Código: C-01 - Objeto: Projeto - Requisito: Código do empreendimento definido por Regex e associado à Fase (usa Name)."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCPROJECT"
           ids.cardinalidade.min: "1"
@@ -4213,7 +4360,7 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_PRO_029"
           ids.nome: "Requisito de Projeto"
-          req.instrução: "Em Fase: F4 - Código: C-01 - Objeto: Projeto - Requisito: Código do empreendimento definido por Regex e associado à Fase (usa Name)."
+          req.instrução: "Código: C-01 - Objeto: Projeto - Requisito: Código do empreendimento definido por Regex e associado à Fase (usa Name)."
           objeto: "Requisito de Projeto"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -4222,9 +4369,11 @@ Ontologia:
         classe: BR.A.Projeto
         Fatos:
           é.pertencente.a: "BR_Req_de_Projeto"
+          é.fase: "BR_Fase5"
+          fase: "BR_Fase5"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F5 - Código: C-01 - Objeto: Projeto - Requisito: Código do empreendimento definido por Regex e associado à Fase (usa Name)."
+          ids.descrição: "Código: C-01 - Objeto: Projeto - Requisito: Código do empreendimento definido por Regex e associado à Fase (usa Name)."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCPROJECT"
           ids.cardinalidade.min: "1"
@@ -4234,7 +4383,7 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_PRO_032"
           ids.nome: "Requisito de Projeto"
-          req.instrução: "Em Fase: F5 - Código: C-01 - Objeto: Projeto - Requisito: Código do empreendimento definido por Regex e associado à Fase (usa Name)."
+          req.instrução: "Código: C-01 - Objeto: Projeto - Requisito: Código do empreendimento definido por Regex e associado à Fase (usa Name)."
           objeto: "Requisito de Projeto"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -4243,9 +4392,11 @@ Ontologia:
         classe: BR.A.Projeto
         Fatos:
           é.pertencente.a: "BR_Req_de_Projeto"
+          é.fase: "BR_Fase6"
+          fase: "BR_Fase6"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F6 - Código: C-01 - Objeto: Projeto - Requisito: Código do empreendimento definido por Regex e associado à Fase (usa Name)."
+          ids.descrição: "Código: C-01 - Objeto: Projeto - Requisito: Código do empreendimento definido por Regex e associado à Fase (usa Name)."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCPROJECT"
           ids.cardinalidade.min: "1"
@@ -4255,7 +4406,7 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_PRO_035"
           ids.nome: "Requisito de Projeto"
-          req.instrução: "Em Fase: F6 - Código: C-01 - Objeto: Projeto - Requisito: Código do empreendimento definido por Regex e associado à Fase (usa Name)."
+          req.instrução: "Código: C-01 - Objeto: Projeto - Requisito: Código do empreendimento definido por Regex e associado à Fase (usa Name)."
           objeto: "Requisito de Projeto"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -4264,9 +4415,11 @@ Ontologia:
         classe: BR.A.Projeto
         Fatos:
           é.pertencente.a: "BR_Req_de_Projeto"
+          é.fase: "BR_Fase7"
+          fase: "BR_Fase7"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F7 - Código: C-01 - Objeto: Projeto - Requisito: Código do empreendimento definido por Regex e associado à Fase (usa Name)."
+          ids.descrição: "Código: C-01 - Objeto: Projeto - Requisito: Código do empreendimento definido por Regex e associado à Fase (usa Name)."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCPROJECT"
           ids.cardinalidade.min: "1"
@@ -4276,7 +4429,7 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_PRO_038"
           ids.nome: "Requisito de Projeto"
-          req.instrução: "Em Fase: F7 - Código: C-01 - Objeto: Projeto - Requisito: Código do empreendimento definido por Regex e associado à Fase (usa Name)."
+          req.instrução: "Código: C-01 - Objeto: Projeto - Requisito: Código do empreendimento definido por Regex e associado à Fase (usa Name)."
           objeto: "Requisito de Projeto"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -4285,9 +4438,11 @@ Ontologia:
         classe: BR.A.Projeto
         Fatos:
           é.pertencente.a: "BR_Req_de_Projeto"
+          é.fase: "BR_Fase0"
+          fase: "BR_Fase0"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F0 - Código: C-01 - Objeto: Projeto - Requisito: Fase F0 da ficha (usa Phase)."
+          ids.descrição: "Código: C-01 - Objeto: Projeto - Requisito: Phase."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCPROJECT"
           ids.cardinalidade.min: "1"
@@ -4297,7 +4452,7 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_PRO_019"
           ids.nome: "Requisito de Projeto"
-          req.instrução: "Em Fase: F0 - Código: C-01 - Objeto: Projeto - Requisito: Fase F0 da ficha (usa Phase)."
+          req.instrução: "Código: C-01 - Objeto: Projeto - Requisito: Phase."
           objeto: "Requisito de Projeto"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -4306,9 +4461,11 @@ Ontologia:
         classe: BR.A.Projeto
         Fatos:
           é.pertencente.a: "BR_Req_de_Projeto"
+          é.fase: "BR_Fase1"
+          fase: "BR_Fase1"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F1 - Código: C-01 - Objeto: Projeto - Requisito: Fase F1 da ficha (usa Phase)."
+          ids.descrição: "Código: C-01 - Objeto: Projeto - Requisito: Phase."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCPROJECT"
           ids.cardinalidade.min: "1"
@@ -4318,7 +4475,7 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_PRO_022"
           ids.nome: "Requisito de Projeto"
-          req.instrução: "Em Fase: F1 - Código: C-01 - Objeto: Projeto - Requisito: Fase F1 da ficha (usa Phase)."
+          req.instrução: "Código: C-01 - Objeto: Projeto - Requisito: Phase."
           objeto: "Requisito de Projeto"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -4327,9 +4484,11 @@ Ontologia:
         classe: BR.A.Projeto
         Fatos:
           é.pertencente.a: "BR_Req_de_Projeto"
+          é.fase: "BR_Fase2"
+          fase: "BR_Fase2"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F2 - Código: C-01 - Objeto: Projeto - Requisito: Fase F2 da ficha (usa Phase)."
+          ids.descrição: "Código: C-01 - Objeto: Projeto - Requisito: Phase."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCPROJECT"
           ids.cardinalidade.min: "1"
@@ -4339,7 +4498,7 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_PRO_025"
           ids.nome: "Requisito de Projeto"
-          req.instrução: "Em Fase: F2 - Código: C-01 - Objeto: Projeto - Requisito: Fase F2 da ficha (usa Phase)."
+          req.instrução: "Código: C-01 - Objeto: Projeto - Requisito: Phase."
           objeto: "Requisito de Projeto"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -4348,9 +4507,11 @@ Ontologia:
         classe: BR.A.Projeto
         Fatos:
           é.pertencente.a: "BR_Req_de_Projeto"
+          é.fase: "BR_Fase3"
+          fase: "BR_Fase3"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F3 - Código: C-01 - Objeto: Projeto - Requisito: Fase F3 da ficha (usa Phase)."
+          ids.descrição: "Código: C-01 - Objeto: Projeto - Requisito: Phase."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCPROJECT"
           ids.cardinalidade.min: "1"
@@ -4360,7 +4521,7 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_PRO_028"
           ids.nome: "Requisito de Projeto"
-          req.instrução: "Em Fase: F3 - Código: C-01 - Objeto: Projeto - Requisito: Fase F3 da ficha (usa Phase)."
+          req.instrução: "Código: C-01 - Objeto: Projeto - Requisito: Phase."
           objeto: "Requisito de Projeto"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -4369,9 +4530,11 @@ Ontologia:
         classe: BR.A.Projeto
         Fatos:
           é.pertencente.a: "BR_Req_de_Projeto"
+          é.fase: "BR_Fase4"
+          fase: "BR_Fase4"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F4 - Código: C-01 - Objeto: Projeto - Requisito: Fase F4 da ficha (usa Phase)."
+          ids.descrição: "Código: C-01 - Objeto: Projeto - Requisito: Phase."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCPROJECT"
           ids.cardinalidade.min: "1"
@@ -4381,7 +4544,7 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_PRO_031"
           ids.nome: "Requisito de Projeto"
-          req.instrução: "Em Fase: F4 - Código: C-01 - Objeto: Projeto - Requisito: Fase F4 da ficha (usa Phase)."
+          req.instrução: "Código: C-01 - Objeto: Projeto - Requisito: Phase."
           objeto: "Requisito de Projeto"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -4390,9 +4553,11 @@ Ontologia:
         classe: BR.A.Projeto
         Fatos:
           é.pertencente.a: "BR_Req_de_Projeto"
+          é.fase: "BR_Fase5"
+          fase: "BR_Fase5"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F5 - Código: C-01 - Objeto: Projeto - Requisito: Fase F5 da ficha (usa Phase)."
+          ids.descrição: "Código: C-01 - Objeto: Projeto - Requisito: Phase."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCPROJECT"
           ids.cardinalidade.min: "1"
@@ -4402,7 +4567,7 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_PRO_034"
           ids.nome: "Requisito de Projeto"
-          req.instrução: "Em Fase: F5 - Código: C-01 - Objeto: Projeto - Requisito: Fase F5 da ficha (usa Phase)."
+          req.instrução: "Código: C-01 - Objeto: Projeto - Requisito: Phase."
           objeto: "Requisito de Projeto"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -4411,9 +4576,11 @@ Ontologia:
         classe: BR.A.Projeto
         Fatos:
           é.pertencente.a: "BR_Req_de_Projeto"
+          é.fase: "BR_Fase6"
+          fase: "BR_Fase6"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F6 - Código: C-01 - Objeto: Projeto - Requisito: Fase F6 da ficha (usa Phase)."
+          ids.descrição: "Código: C-01 - Objeto: Projeto - Requisito: Phase."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCPROJECT"
           ids.cardinalidade.min: "1"
@@ -4423,7 +4590,7 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_PRO_037"
           ids.nome: "Requisito de Projeto"
-          req.instrução: "Em Fase: F6 - Código: C-01 - Objeto: Projeto - Requisito: Fase F6 da ficha (usa Phase)."
+          req.instrução: "Código: C-01 - Objeto: Projeto - Requisito: Phase."
           objeto: "Requisito de Projeto"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -4432,9 +4599,11 @@ Ontologia:
         classe: BR.A.Projeto
         Fatos:
           é.pertencente.a: "BR_Req_de_Projeto"
+          é.fase: "BR_Fase7"
+          fase: "BR_Fase7"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F7 - Código: C-01 - Objeto: Projeto - Requisito: Fase F7 da ficha (usa Phase)."
+          ids.descrição: "Código: C-01 - Objeto: Projeto - Requisito: Phase."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCPROJECT"
           ids.cardinalidade.min: "1"
@@ -4444,7 +4613,7 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_PRO_040"
           ids.nome: "Requisito de Projeto"
-          req.instrução: "Em Fase: F7 - Código: C-01 - Objeto: Projeto - Requisito: Fase F7 da ficha (usa Phase)."
+          req.instrução: "Código: C-01 - Objeto: Projeto - Requisito: Phase."
           objeto: "Requisito de Projeto"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -4453,9 +4622,11 @@ Ontologia:
         classe: BR.A.Projeto
         Fatos:
           é.pertencente.a: "BR_Req_de_Projeto"
+          é.fase: "BR_Fase0"
+          fase: "BR_Fase0"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F0 - Código: C-01 - Objeto: Projeto - Requisito: Instrumento contratual (tipo e número do contrato), ART e RRT (números)."
+          ids.descrição: "Código: C-01 - Objeto: Projeto - Requisito: Instrumento contratual (tipo e número do contrato), ART e RRT (números)."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCDOCUMENTINFORMATION"
           ids.cardinalidade.min: "1"
@@ -4465,7 +4636,7 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_PRO_041"
           ids.nome: "Requisito de Projeto"
-          req.instrução: "Em Fase: F0 - Código: C-01 - Objeto: Projeto - Requisito: Instrumento contratual (tipo e número do contrato), ART e RRT (números)."
+          req.instrução: "Código: C-01 - Objeto: Projeto - Requisito: Instrumento contratual (tipo e número do contrato), ART e RRT (números)."
           req.pset: "CPset_DadosEmpresa"
           req.propriedade.nome: "[ Contrato-Tipo : Contrato-Num : ART : RRT ]"
           req.propriedade.tipo: "[ IFCLABEL : IFCIDENTIFIER : IFCIDENTIFIER : IFCIDENTIFIER ]"
@@ -4478,9 +4649,11 @@ Ontologia:
         classe: BR.A.Projeto
         Fatos:
           é.pertencente.a: "BR_Req_de_Projeto"
+          é.fase: "BR_Fase1"
+          fase: "BR_Fase1"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F1 - Código: C-01 - Objeto: Projeto - Requisito: Instrumento contratual (tipo e número do contrato), ART e RRT (números)."
+          ids.descrição: "Código: C-01 - Objeto: Projeto - Requisito: Instrumento contratual (tipo e número do contrato), ART e RRT (números)."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCDOCUMENTINFORMATION"
           ids.cardinalidade.min: "1"
@@ -4490,7 +4663,7 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_PRO_042"
           ids.nome: "Requisito de Projeto"
-          req.instrução: "Em Fase: F1 - Código: C-01 - Objeto: Projeto - Requisito: Instrumento contratual (tipo e número do contrato), ART e RRT (números)."
+          req.instrução: "Código: C-01 - Objeto: Projeto - Requisito: Instrumento contratual (tipo e número do contrato), ART e RRT (números)."
           req.pset: "CPset_DadosEmpresa"
           req.propriedade.nome: "[ Contrato-Tipo : Contrato-Num : ART : RRT ]"
           req.propriedade.tipo: "[ IFCLABEL : IFCIDENTIFIER : IFCIDENTIFIER : IFCIDENTIFIER ]"
@@ -4503,9 +4676,11 @@ Ontologia:
         classe: BR.A.Projeto
         Fatos:
           é.pertencente.a: "BR_Req_de_Projeto"
+          é.fase: "BR_Fase2"
+          fase: "BR_Fase2"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F2 - Código: C-01 - Objeto: Projeto - Requisito: Instrumento contratual (tipo e número do contrato), ART e RRT (números)."
+          ids.descrição: "Código: C-01 - Objeto: Projeto - Requisito: Instrumento contratual (tipo e número do contrato), ART e RRT (números)."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCDOCUMENTINFORMATION"
           ids.cardinalidade.min: "1"
@@ -4515,7 +4690,7 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_PRO_043"
           ids.nome: "Requisito de Projeto"
-          req.instrução: "Em Fase: F2 - Código: C-01 - Objeto: Projeto - Requisito: Instrumento contratual (tipo e número do contrato), ART e RRT (números)."
+          req.instrução: "Código: C-01 - Objeto: Projeto - Requisito: Instrumento contratual (tipo e número do contrato), ART e RRT (números)."
           req.pset: "CPset_DadosEmpresa"
           req.propriedade.nome: "[ Contrato-Tipo : Contrato-Num : ART : RRT ]"
           req.propriedade.tipo: "[ IFCLABEL : IFCIDENTIFIER : IFCIDENTIFIER : IFCIDENTIFIER ]"
@@ -4528,9 +4703,11 @@ Ontologia:
         classe: BR.A.Projeto
         Fatos:
           é.pertencente.a: "BR_Req_de_Projeto"
+          é.fase: "BR_Fase3"
+          fase: "BR_Fase3"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F3 - Código: C-01 - Objeto: Projeto - Requisito: Instrumento contratual (tipo e número do contrato), ART e RRT (números)."
+          ids.descrição: "Código: C-01 - Objeto: Projeto - Requisito: Instrumento contratual (tipo e número do contrato), ART e RRT (números)."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCDOCUMENTINFORMATION"
           ids.cardinalidade.min: "1"
@@ -4540,7 +4717,7 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_PRO_044"
           ids.nome: "Requisito de Projeto"
-          req.instrução: "Em Fase: F3 - Código: C-01 - Objeto: Projeto - Requisito: Instrumento contratual (tipo e número do contrato), ART e RRT (números)."
+          req.instrução: "Código: C-01 - Objeto: Projeto - Requisito: Instrumento contratual (tipo e número do contrato), ART e RRT (números)."
           req.pset: "CPset_DadosEmpresa"
           req.propriedade.nome: "[ Contrato-Tipo : Contrato-Num : ART : RRT ]"
           req.propriedade.tipo: "[ IFCLABEL : IFCIDENTIFIER : IFCIDENTIFIER : IFCIDENTIFIER ]"
@@ -4553,9 +4730,11 @@ Ontologia:
         classe: BR.A.Projeto
         Fatos:
           é.pertencente.a: "BR_Req_de_Projeto"
+          é.fase: "BR_Fase4"
+          fase: "BR_Fase4"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F4 - Código: C-01 - Objeto: Projeto - Requisito: Instrumento contratual (tipo e número do contrato), ART e RRT (números)."
+          ids.descrição: "Código: C-01 - Objeto: Projeto - Requisito: Instrumento contratual (tipo e número do contrato), ART e RRT (números)."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCDOCUMENTINFORMATION"
           ids.cardinalidade.min: "1"
@@ -4565,7 +4744,7 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_PRO_045"
           ids.nome: "Requisito de Projeto"
-          req.instrução: "Em Fase: F4 - Código: C-01 - Objeto: Projeto - Requisito: Instrumento contratual (tipo e número do contrato), ART e RRT (números)."
+          req.instrução: "Código: C-01 - Objeto: Projeto - Requisito: Instrumento contratual (tipo e número do contrato), ART e RRT (números)."
           req.pset: "CPset_DadosEmpresa"
           req.propriedade.nome: "[ Contrato-Tipo : Contrato-Num : ART : RRT ]"
           req.propriedade.tipo: "[ IFCLABEL : IFCIDENTIFIER : IFCIDENTIFIER : IFCIDENTIFIER ]"
@@ -4578,9 +4757,11 @@ Ontologia:
         classe: BR.A.Projeto
         Fatos:
           é.pertencente.a: "BR_Req_de_Projeto"
+          é.fase: "BR_Fase5"
+          fase: "BR_Fase5"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F5 - Código: C-01 - Objeto: Projeto - Requisito: Instrumento contratual (tipo e número do contrato), ART e RRT (números)."
+          ids.descrição: "Código: C-01 - Objeto: Projeto - Requisito: Instrumento contratual (tipo e número do contrato), ART e RRT (números)."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCDOCUMENTINFORMATION"
           ids.cardinalidade.min: "1"
@@ -4590,7 +4771,7 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_PRO_046"
           ids.nome: "Requisito de Projeto"
-          req.instrução: "Em Fase: F5 - Código: C-01 - Objeto: Projeto - Requisito: Instrumento contratual (tipo e número do contrato), ART e RRT (números)."
+          req.instrução: "Código: C-01 - Objeto: Projeto - Requisito: Instrumento contratual (tipo e número do contrato), ART e RRT (números)."
           req.pset: "CPset_DadosEmpresa"
           req.propriedade.nome: "[ Contrato-Tipo : Contrato-Num : ART : RRT ]"
           req.propriedade.tipo: "[ IFCLABEL : IFCIDENTIFIER : IFCIDENTIFIER : IFCIDENTIFIER ]"
@@ -4603,9 +4784,11 @@ Ontologia:
         classe: BR.A.Projeto
         Fatos:
           é.pertencente.a: "BR_Req_de_Projeto"
+          é.fase: "BR_Fase6"
+          fase: "BR_Fase6"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F6 - Código: C-01 - Objeto: Projeto - Requisito: Instrumento contratual (tipo e número do contrato), ART e RRT (números)."
+          ids.descrição: "Código: C-01 - Objeto: Projeto - Requisito: Instrumento contratual (tipo e número do contrato), ART e RRT (números)."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCDOCUMENTINFORMATION"
           ids.cardinalidade.min: "1"
@@ -4615,7 +4798,7 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_PRO_047"
           ids.nome: "Requisito de Projeto"
-          req.instrução: "Em Fase: F6 - Código: C-01 - Objeto: Projeto - Requisito: Instrumento contratual (tipo e número do contrato), ART e RRT (números)."
+          req.instrução: "Código: C-01 - Objeto: Projeto - Requisito: Instrumento contratual (tipo e número do contrato), ART e RRT (números)."
           req.pset: "CPset_DadosEmpresa"
           req.propriedade.nome: "[ Contrato-Tipo : Contrato-Num : ART : RRT ]"
           req.propriedade.tipo: "[ IFCLABEL : IFCIDENTIFIER : IFCIDENTIFIER : IFCIDENTIFIER ]"
@@ -4628,9 +4811,11 @@ Ontologia:
         classe: BR.A.Projeto
         Fatos:
           é.pertencente.a: "BR_Req_de_Projeto"
+          é.fase: "BR_Fase7"
+          fase: "BR_Fase7"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F7 - Código: C-01 - Objeto: Projeto - Requisito: Instrumento contratual (tipo e número do contrato), ART e RRT (números)."
+          ids.descrição: "Código: C-01 - Objeto: Projeto - Requisito: Instrumento contratual (tipo e número do contrato), ART e RRT (números)."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCDOCUMENTINFORMATION"
           ids.cardinalidade.min: "1"
@@ -4640,7 +4825,7 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_PRO_048"
           ids.nome: "Requisito de Projeto"
-          req.instrução: "Em Fase: F7 - Código: C-01 - Objeto: Projeto - Requisito: Instrumento contratual (tipo e número do contrato), ART e RRT (números)."
+          req.instrução: "Código: C-01 - Objeto: Projeto - Requisito: Instrumento contratual (tipo e número do contrato), ART e RRT (números)."
           req.pset: "CPset_DadosEmpresa"
           req.propriedade.nome: "[ Contrato-Tipo : Contrato-Num : ART : RRT ]"
           req.propriedade.tipo: "[ IFCLABEL : IFCIDENTIFIER : IFCIDENTIFIER : IFCIDENTIFIER ]"
@@ -4653,9 +4838,11 @@ Ontologia:
         classe: BR.A.Projeto
         Fatos:
           é.pertencente.a: "BR_Req_de_Projeto"
+          é.fase: "BR_Fase0"
+          fase: "BR_Fase0"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F0 - Código: C-01 - Objeto: Projeto - Requisito: Tipo de projeto (em IFC4X3_ADD2)."
+          ids.descrição: "Código: C-01 - Objeto: Projeto - Requisito: Tipo de projeto (em IFC4X3_ADD2)."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCPROJECT"
           ids.cardinalidade.min: "1"
@@ -4663,7 +4850,7 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_PRO_049"
           ids.nome: "Requisito de Projeto"
-          req.instrução: "Em Fase: F0 - Código: C-01 - Objeto: Projeto - Requisito: Tipo de projeto (em IFC4X3_ADD2)."
+          req.instrução: "Código: C-01 - Objeto: Projeto - Requisito: Tipo de projeto (em IFC4X3_ADD2)."
           req.pset: "Pset_ProjectCommon"
           req.propriedade.nome: "ProjectType"
           req.propriedade.tipo: "IFCLABEL"
@@ -4676,9 +4863,11 @@ Ontologia:
         classe: BR.A.Projeto
         Fatos:
           é.pertencente.a: "BR_Req_de_Projeto"
+          é.fase: "BR_Fase1"
+          fase: "BR_Fase1"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F1 - Código: C-01 - Objeto: Projeto - Requisito: Tipo de projeto (em IFC4X3_ADD2)."
+          ids.descrição: "Código: C-01 - Objeto: Projeto - Requisito: Tipo de projeto (em IFC4X3_ADD2)."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCPROJECT"
           ids.cardinalidade.min: "1"
@@ -4686,7 +4875,7 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_PRO_050"
           ids.nome: "Requisito de Projeto"
-          req.instrução: "Em Fase: F1 - Código: C-01 - Objeto: Projeto - Requisito: Tipo de projeto (em IFC4X3_ADD2)."
+          req.instrução: "Código: C-01 - Objeto: Projeto - Requisito: Tipo de projeto (em IFC4X3_ADD2)."
           req.pset: "Pset_ProjectCommon"
           req.propriedade.nome: "ProjectType"
           req.propriedade.tipo: "IFCLABEL"
@@ -4699,9 +4888,11 @@ Ontologia:
         classe: BR.A.Projeto
         Fatos:
           é.pertencente.a: "BR_Req_de_Projeto"
+          é.fase: "BR_Fase2"
+          fase: "BR_Fase2"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F2 - Código: C-01 - Objeto: Projeto - Requisito: Tipo de projeto (em IFC4X3_ADD2)."
+          ids.descrição: "Código: C-01 - Objeto: Projeto - Requisito: Tipo de projeto (em IFC4X3_ADD2)."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCPROJECT"
           ids.cardinalidade.min: "1"
@@ -4709,7 +4900,7 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_PRO_051"
           ids.nome: "Requisito de Projeto"
-          req.instrução: "Em Fase: F2 - Código: C-01 - Objeto: Projeto - Requisito: Tipo de projeto (em IFC4X3_ADD2)."
+          req.instrução: "Código: C-01 - Objeto: Projeto - Requisito: Tipo de projeto (em IFC4X3_ADD2)."
           req.pset: "Pset_ProjectCommon"
           req.propriedade.nome: "ProjectType"
           req.propriedade.tipo: "IFCLABEL"
@@ -4722,9 +4913,11 @@ Ontologia:
         classe: BR.A.Projeto
         Fatos:
           é.pertencente.a: "BR_Req_de_Projeto"
+          é.fase: "BR_Fase3"
+          fase: "BR_Fase3"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F3 - Código: C-01 - Objeto: Projeto - Requisito: Tipo de projeto (em IFC4X3_ADD2)."
+          ids.descrição: "Código: C-01 - Objeto: Projeto - Requisito: Tipo de projeto (em IFC4X3_ADD2)."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCPROJECT"
           ids.cardinalidade.min: "1"
@@ -4732,7 +4925,7 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_PRO_052"
           ids.nome: "Requisito de Projeto"
-          req.instrução: "Em Fase: F3 - Código: C-01 - Objeto: Projeto - Requisito: Tipo de projeto (em IFC4X3_ADD2)."
+          req.instrução: "Código: C-01 - Objeto: Projeto - Requisito: Tipo de projeto (em IFC4X3_ADD2)."
           req.pset: "Pset_ProjectCommon"
           req.propriedade.nome: "ProjectType"
           req.propriedade.tipo: "IFCLABEL"
@@ -4745,9 +4938,11 @@ Ontologia:
         classe: BR.A.Projeto
         Fatos:
           é.pertencente.a: "BR_Req_de_Projeto"
+          é.fase: "BR_Fase4"
+          fase: "BR_Fase4"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F4 - Código: C-01 - Objeto: Projeto - Requisito: Tipo de projeto (em IFC4X3_ADD2)."
+          ids.descrição: "Código: C-01 - Objeto: Projeto - Requisito: Tipo de projeto (em IFC4X3_ADD2)."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCPROJECT"
           ids.cardinalidade.min: "1"
@@ -4755,7 +4950,7 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_PRO_053"
           ids.nome: "Requisito de Projeto"
-          req.instrução: "Em Fase: F4 - Código: C-01 - Objeto: Projeto - Requisito: Tipo de projeto (em IFC4X3_ADD2)."
+          req.instrução: "Código: C-01 - Objeto: Projeto - Requisito: Tipo de projeto (em IFC4X3_ADD2)."
           req.pset: "Pset_ProjectCommon"
           req.propriedade.nome: "ProjectType"
           req.propriedade.tipo: "IFCLABEL"
@@ -4768,9 +4963,11 @@ Ontologia:
         classe: BR.A.Projeto
         Fatos:
           é.pertencente.a: "BR_Req_de_Projeto"
+          é.fase: "BR_Fase5"
+          fase: "BR_Fase5"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F5 - Código: C-01 - Objeto: Projeto - Requisito: Tipo de projeto (em IFC4X3_ADD2)."
+          ids.descrição: "Código: C-01 - Objeto: Projeto - Requisito: Tipo de projeto (em IFC4X3_ADD2)."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCPROJECT"
           ids.cardinalidade.min: "1"
@@ -4778,7 +4975,7 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_PRO_054"
           ids.nome: "Requisito de Projeto"
-          req.instrução: "Em Fase: F5 - Código: C-01 - Objeto: Projeto - Requisito: Tipo de projeto (em IFC4X3_ADD2)."
+          req.instrução: "Código: C-01 - Objeto: Projeto - Requisito: Tipo de projeto (em IFC4X3_ADD2)."
           req.pset: "Pset_ProjectCommon"
           req.propriedade.nome: "ProjectType"
           req.propriedade.tipo: "IFCLABEL"
@@ -4791,9 +4988,11 @@ Ontologia:
         classe: BR.A.Projeto
         Fatos:
           é.pertencente.a: "BR_Req_de_Projeto"
+          é.fase: "BR_Fase6"
+          fase: "BR_Fase6"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F6 - Código: C-01 - Objeto: Projeto - Requisito: Tipo de projeto (em IFC4X3_ADD2)."
+          ids.descrição: "Código: C-01 - Objeto: Projeto - Requisito: Tipo de projeto (em IFC4X3_ADD2)."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCPROJECT"
           ids.cardinalidade.min: "1"
@@ -4801,7 +5000,7 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_PRO_055"
           ids.nome: "Requisito de Projeto"
-          req.instrução: "Em Fase: F6 - Código: C-01 - Objeto: Projeto - Requisito: Tipo de projeto (em IFC4X3_ADD2)."
+          req.instrução: "Código: C-01 - Objeto: Projeto - Requisito: Tipo de projeto (em IFC4X3_ADD2)."
           req.pset: "Pset_ProjectCommon"
           req.propriedade.nome: "ProjectType"
           req.propriedade.tipo: "IFCLABEL"
@@ -4814,9 +5013,11 @@ Ontologia:
         classe: BR.A.Projeto
         Fatos:
           é.pertencente.a: "BR_Req_de_Projeto"
+          é.fase: "BR_Fase7"
+          fase: "BR_Fase7"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F7 - Código: C-01 - Objeto: Projeto - Requisito: Tipo de projeto (em IFC4X3_ADD2)."
+          ids.descrição: "Código: C-01 - Objeto: Projeto - Requisito: Tipo de projeto (em IFC4X3_ADD2)."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCPROJECT"
           ids.cardinalidade.min: "1"
@@ -4824,7 +5025,7 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_PRO_056"
           ids.nome: "Requisito de Projeto"
-          req.instrução: "Em Fase: F7 - Código: C-01 - Objeto: Projeto - Requisito: Tipo de projeto (em IFC4X3_ADD2)."
+          req.instrução: "Código: C-01 - Objeto: Projeto - Requisito: Tipo de projeto (em IFC4X3_ADD2)."
           req.pset: "Pset_ProjectCommon"
           req.propriedade.nome: "ProjectType"
           req.propriedade.tipo: "IFCLABEL"
@@ -4837,9 +5038,11 @@ Ontologia:
         classe: BR.A.Projeto
         Fatos:
           é.pertencente.a: "BR_Req_de_Projeto"
+          é.fase: "BR_Fase0"
+          fase: "BR_Fase0"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F0 - Código: C-01 - Objeto: Projeto - Requisito: Unidades em Sistema métrico - SI metros"
+          ids.descrição: "Código: C-01 - Objeto: Projeto - Requisito: Unidades em Sistema métrico - SI metros"
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSIUNIT"
           ids.cardinalidade.min: "1"
@@ -4851,7 +5054,7 @@ Ontologia:
           req.cardinalidade: "[ required : prohibited ]"
           ids.id: "BIM_BR - RQ_PRO_057"
           ids.nome: "Requisito de Projeto"
-          req.instrução: "Em Fase: F0 - Código: C-01 - Objeto: Projeto - Requisito: Unidades em Sistema métrico - SI metros"
+          req.instrução: "Código: C-01 - Objeto: Projeto - Requisito: Unidades em Sistema métrico - SI metros"
           objeto: "Requisito de Projeto"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -4860,9 +5063,11 @@ Ontologia:
         classe: BR.A.Projeto
         Fatos:
           é.pertencente.a: "BR_Req_de_Projeto"
+          é.fase: "BR_Fase1"
+          fase: "BR_Fase1"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F1 - Código: C-01 - Objeto: Projeto - Requisito: Unidades em Sistema métrico - SI metros"
+          ids.descrição: "Código: C-01 - Objeto: Projeto - Requisito: Unidades em Sistema métrico - SI metros"
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSIUNIT"
           ids.cardinalidade.min: "1"
@@ -4874,7 +5079,7 @@ Ontologia:
           req.cardinalidade: "[ required : prohibited ]"
           ids.id: "BIM_BR - RQ_PRO_058"
           ids.nome: "Requisito de Projeto"
-          req.instrução: "Em Fase: F1 - Código: C-01 - Objeto: Projeto - Requisito: Unidades em Sistema métrico - SI metros"
+          req.instrução: "Código: C-01 - Objeto: Projeto - Requisito: Unidades em Sistema métrico - SI metros"
           objeto: "Requisito de Projeto"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -4883,9 +5088,11 @@ Ontologia:
         classe: BR.A.Projeto
         Fatos:
           é.pertencente.a: "BR_Req_de_Projeto"
+          é.fase: "BR_Fase2"
+          fase: "BR_Fase2"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F2 - Código: C-01 - Objeto: Projeto - Requisito: Unidades em Sistema métrico - SI metros"
+          ids.descrição: "Código: C-01 - Objeto: Projeto - Requisito: Unidades em Sistema métrico - SI metros"
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSIUNIT"
           ids.cardinalidade.min: "1"
@@ -4897,7 +5104,7 @@ Ontologia:
           req.cardinalidade: "[ required : prohibited ]"
           ids.id: "BIM_BR - RQ_PRO_059"
           ids.nome: "Requisito de Projeto"
-          req.instrução: "Em Fase: F2 - Código: C-01 - Objeto: Projeto - Requisito: Unidades em Sistema métrico - SI metros"
+          req.instrução: "Código: C-01 - Objeto: Projeto - Requisito: Unidades em Sistema métrico - SI metros"
           objeto: "Requisito de Projeto"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -4906,9 +5113,11 @@ Ontologia:
         classe: BR.A.Projeto
         Fatos:
           é.pertencente.a: "BR_Req_de_Projeto"
+          é.fase: "BR_Fase3"
+          fase: "BR_Fase3"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F3 - Código: C-01 - Objeto: Projeto - Requisito: Unidades em Sistema métrico - SI metros"
+          ids.descrição: "Código: C-01 - Objeto: Projeto - Requisito: Unidades em Sistema métrico - SI metros"
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSIUNIT"
           ids.cardinalidade.min: "1"
@@ -4920,7 +5129,7 @@ Ontologia:
           req.cardinalidade: "[ required : prohibited ]"
           ids.id: "BIM_BR - RQ_PRO_060"
           ids.nome: "Requisito de Projeto"
-          req.instrução: "Em Fase: F3 - Código: C-01 - Objeto: Projeto - Requisito: Unidades em Sistema métrico - SI metros"
+          req.instrução: "Código: C-01 - Objeto: Projeto - Requisito: Unidades em Sistema métrico - SI metros"
           objeto: "Requisito de Projeto"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -4929,9 +5138,11 @@ Ontologia:
         classe: BR.A.Projeto
         Fatos:
           é.pertencente.a: "BR_Req_de_Projeto"
+          é.fase: "BR_Fase4"
+          fase: "BR_Fase4"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F4 - Código: C-01 - Objeto: Projeto - Requisito: Unidades em Sistema métrico - SI metros"
+          ids.descrição: "Código: C-01 - Objeto: Projeto - Requisito: Unidades em Sistema métrico - SI metros"
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSIUNIT"
           ids.cardinalidade.min: "1"
@@ -4943,7 +5154,7 @@ Ontologia:
           req.cardinalidade: "[ required : prohibited ]"
           ids.id: "BIM_BR - RQ_PRO_061"
           ids.nome: "Requisito de Projeto"
-          req.instrução: "Em Fase: F4 - Código: C-01 - Objeto: Projeto - Requisito: Unidades em Sistema métrico - SI metros"
+          req.instrução: "Código: C-01 - Objeto: Projeto - Requisito: Unidades em Sistema métrico - SI metros"
           objeto: "Requisito de Projeto"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -4952,9 +5163,11 @@ Ontologia:
         classe: BR.A.Projeto
         Fatos:
           é.pertencente.a: "BR_Req_de_Projeto"
+          é.fase: "BR_Fase5"
+          fase: "BR_Fase5"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F5 - Código: C-01 - Objeto: Projeto - Requisito: Unidades em Sistema métrico - SI metros"
+          ids.descrição: "Código: C-01 - Objeto: Projeto - Requisito: Unidades em Sistema métrico - SI metros"
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSIUNIT"
           ids.cardinalidade.min: "1"
@@ -4966,7 +5179,7 @@ Ontologia:
           req.cardinalidade: "[ required : prohibited ]"
           ids.id: "BIM_BR - RQ_PRO_062"
           ids.nome: "Requisito de Projeto"
-          req.instrução: "Em Fase: F5 - Código: C-01 - Objeto: Projeto - Requisito: Unidades em Sistema métrico - SI metros"
+          req.instrução: "Código: C-01 - Objeto: Projeto - Requisito: Unidades em Sistema métrico - SI metros"
           objeto: "Requisito de Projeto"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -4975,9 +5188,11 @@ Ontologia:
         classe: BR.A.Projeto
         Fatos:
           é.pertencente.a: "BR_Req_de_Projeto"
+          é.fase: "BR_Fase6"
+          fase: "BR_Fase6"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F6 - Código: C-01 - Objeto: Projeto - Requisito: Unidades em Sistema métrico - SI metros"
+          ids.descrição: "Código: C-01 - Objeto: Projeto - Requisito: Unidades em Sistema métrico - SI metros"
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSIUNIT"
           ids.cardinalidade.min: "1"
@@ -4989,7 +5204,7 @@ Ontologia:
           req.cardinalidade: "[ required : prohibited ]"
           ids.id: "BIM_BR - RQ_PRO_063"
           ids.nome: "Requisito de Projeto"
-          req.instrução: "Em Fase: F6 - Código: C-01 - Objeto: Projeto - Requisito: Unidades em Sistema métrico - SI metros"
+          req.instrução: "Código: C-01 - Objeto: Projeto - Requisito: Unidades em Sistema métrico - SI metros"
           objeto: "Requisito de Projeto"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -4998,9 +5213,11 @@ Ontologia:
         classe: BR.A.Projeto
         Fatos:
           é.pertencente.a: "BR_Req_de_Projeto"
+          é.fase: "BR_Fase7"
+          fase: "BR_Fase7"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F7 - Código: C-01 - Objeto: Projeto - Requisito: Unidades em Sistema métrico - SI metros"
+          ids.descrição: "Código: C-01 - Objeto: Projeto - Requisito: Unidades em Sistema métrico - SI metros"
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSIUNIT"
           ids.cardinalidade.min: "1"
@@ -5012,7 +5229,7 @@ Ontologia:
           req.cardinalidade: "[ required : prohibited ]"
           ids.id: "BIM_BR - RQ_PRO_064"
           ids.nome: "Requisito de Projeto"
-          req.instrução: "Em Fase: F7 - Código: C-01 - Objeto: Projeto - Requisito: Unidades em Sistema métrico - SI metros"
+          req.instrução: "Código: C-01 - Objeto: Projeto - Requisito: Unidades em Sistema métrico - SI metros"
           objeto: "Requisito de Projeto"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -5021,9 +5238,11 @@ Ontologia:
         classe: BR.A.Projeto
         Fatos:
           é.pertencente.a: "BR_Req_de_Projeto"
+          é.fase: "BR_Fase0"
+          fase: "BR_Fase0"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F0 - Código: C-01 - Objeto: Projeto - Requisito: Unidades em Sistema métrico - SI metros quadrados"
+          ids.descrição: "Código: C-01 - Objeto: Projeto - Requisito: Unidades em Sistema métrico - SI metros quadrados"
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSIUNIT"
           ids.cardinalidade.min: "1"
@@ -5035,7 +5254,7 @@ Ontologia:
           req.cardinalidade: "[ required : prohibited ]"
           ids.id: "BIM_BR - RQ_PRO_065"
           ids.nome: "Requisito de Projeto"
-          req.instrução: "Em Fase: F0 - Código: C-01 - Objeto: Projeto - Requisito: Unidades em Sistema métrico - SI metros quadrados"
+          req.instrução: "Código: C-01 - Objeto: Projeto - Requisito: Unidades em Sistema métrico - SI metros quadrados"
           objeto: "Requisito de Projeto"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -5044,9 +5263,11 @@ Ontologia:
         classe: BR.A.Projeto
         Fatos:
           é.pertencente.a: "BR_Req_de_Projeto"
+          é.fase: "BR_Fase1"
+          fase: "BR_Fase1"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F1 - Código: C-01 - Objeto: Projeto - Requisito: Unidades em Sistema métrico - SI metros quadrados"
+          ids.descrição: "Código: C-01 - Objeto: Projeto - Requisito: Unidades em Sistema métrico - SI metros quadrados"
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSIUNIT"
           ids.cardinalidade.min: "1"
@@ -5058,7 +5279,7 @@ Ontologia:
           req.cardinalidade: "[ required : prohibited ]"
           ids.id: "BIM_BR - RQ_PRO_066"
           ids.nome: "Requisito de Projeto"
-          req.instrução: "Em Fase: F1 - Código: C-01 - Objeto: Projeto - Requisito: Unidades em Sistema métrico - SI metros quadrados"
+          req.instrução: "Código: C-01 - Objeto: Projeto - Requisito: Unidades em Sistema métrico - SI metros quadrados"
           objeto: "Requisito de Projeto"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -5067,9 +5288,11 @@ Ontologia:
         classe: BR.A.Projeto
         Fatos:
           é.pertencente.a: "BR_Req_de_Projeto"
+          é.fase: "BR_Fase2"
+          fase: "BR_Fase2"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F2 - Código: C-01 - Objeto: Projeto - Requisito: Unidades em Sistema métrico - SI metros quadrados"
+          ids.descrição: "Código: C-01 - Objeto: Projeto - Requisito: Unidades em Sistema métrico - SI metros quadrados"
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSIUNIT"
           ids.cardinalidade.min: "1"
@@ -5081,7 +5304,7 @@ Ontologia:
           req.cardinalidade: "[ required : prohibited ]"
           ids.id: "BIM_BR - RQ_PRO_067"
           ids.nome: "Requisito de Projeto"
-          req.instrução: "Em Fase: F2 - Código: C-01 - Objeto: Projeto - Requisito: Unidades em Sistema métrico - SI metros quadrados"
+          req.instrução: "Código: C-01 - Objeto: Projeto - Requisito: Unidades em Sistema métrico - SI metros quadrados"
           objeto: "Requisito de Projeto"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -5090,9 +5313,11 @@ Ontologia:
         classe: BR.A.Projeto
         Fatos:
           é.pertencente.a: "BR_Req_de_Projeto"
+          é.fase: "BR_Fase3"
+          fase: "BR_Fase3"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F3 - Código: C-01 - Objeto: Projeto - Requisito: Unidades em Sistema métrico - SI metros quadrados"
+          ids.descrição: "Código: C-01 - Objeto: Projeto - Requisito: Unidades em Sistema métrico - SI metros quadrados"
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSIUNIT"
           ids.cardinalidade.min: "1"
@@ -5104,7 +5329,7 @@ Ontologia:
           req.cardinalidade: "[ required : prohibited ]"
           ids.id: "BIM_BR - RQ_PRO_068"
           ids.nome: "Requisito de Projeto"
-          req.instrução: "Em Fase: F3 - Código: C-01 - Objeto: Projeto - Requisito: Unidades em Sistema métrico - SI metros quadrados"
+          req.instrução: "Código: C-01 - Objeto: Projeto - Requisito: Unidades em Sistema métrico - SI metros quadrados"
           objeto: "Requisito de Projeto"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -5113,9 +5338,11 @@ Ontologia:
         classe: BR.A.Projeto
         Fatos:
           é.pertencente.a: "BR_Req_de_Projeto"
+          é.fase: "BR_Fase4"
+          fase: "BR_Fase4"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F4 - Código: C-01 - Objeto: Projeto - Requisito: Unidades em Sistema métrico - SI metros quadrados"
+          ids.descrição: "Código: C-01 - Objeto: Projeto - Requisito: Unidades em Sistema métrico - SI metros quadrados"
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSIUNIT"
           ids.cardinalidade.min: "1"
@@ -5127,7 +5354,7 @@ Ontologia:
           req.cardinalidade: "[ required : prohibited ]"
           ids.id: "BIM_BR - RQ_PRO_069"
           ids.nome: "Requisito de Projeto"
-          req.instrução: "Em Fase: F4 - Código: C-01 - Objeto: Projeto - Requisito: Unidades em Sistema métrico - SI metros quadrados"
+          req.instrução: "Código: C-01 - Objeto: Projeto - Requisito: Unidades em Sistema métrico - SI metros quadrados"
           objeto: "Requisito de Projeto"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -5136,9 +5363,11 @@ Ontologia:
         classe: BR.A.Projeto
         Fatos:
           é.pertencente.a: "BR_Req_de_Projeto"
+          é.fase: "BR_Fase5"
+          fase: "BR_Fase5"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F5 - Código: C-01 - Objeto: Projeto - Requisito: Unidades em Sistema métrico - SI metros quadrados"
+          ids.descrição: "Código: C-01 - Objeto: Projeto - Requisito: Unidades em Sistema métrico - SI metros quadrados"
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSIUNIT"
           ids.cardinalidade.min: "1"
@@ -5150,7 +5379,7 @@ Ontologia:
           req.cardinalidade: "[ required : prohibited ]"
           ids.id: "BIM_BR - RQ_PRO_070"
           ids.nome: "Requisito de Projeto"
-          req.instrução: "Em Fase: F5 - Código: C-01 - Objeto: Projeto - Requisito: Unidades em Sistema métrico - SI metros quadrados"
+          req.instrução: "Código: C-01 - Objeto: Projeto - Requisito: Unidades em Sistema métrico - SI metros quadrados"
           objeto: "Requisito de Projeto"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -5159,9 +5388,11 @@ Ontologia:
         classe: BR.A.Projeto
         Fatos:
           é.pertencente.a: "BR_Req_de_Projeto"
+          é.fase: "BR_Fase6"
+          fase: "BR_Fase6"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F6 - Código: C-01 - Objeto: Projeto - Requisito: Unidades em Sistema métrico - SI metros quadrados"
+          ids.descrição: "Código: C-01 - Objeto: Projeto - Requisito: Unidades em Sistema métrico - SI metros quadrados"
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSIUNIT"
           ids.cardinalidade.min: "1"
@@ -5173,7 +5404,7 @@ Ontologia:
           req.cardinalidade: "[ required : prohibited ]"
           ids.id: "BIM_BR - RQ_PRO_071"
           ids.nome: "Requisito de Projeto"
-          req.instrução: "Em Fase: F6 - Código: C-01 - Objeto: Projeto - Requisito: Unidades em Sistema métrico - SI metros quadrados"
+          req.instrução: "Código: C-01 - Objeto: Projeto - Requisito: Unidades em Sistema métrico - SI metros quadrados"
           objeto: "Requisito de Projeto"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -5182,9 +5413,11 @@ Ontologia:
         classe: BR.A.Projeto
         Fatos:
           é.pertencente.a: "BR_Req_de_Projeto"
+          é.fase: "BR_Fase7"
+          fase: "BR_Fase7"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F7 - Código: C-01 - Objeto: Projeto - Requisito: Unidades em Sistema métrico - SI metros quadrados"
+          ids.descrição: "Código: C-01 - Objeto: Projeto - Requisito: Unidades em Sistema métrico - SI metros quadrados"
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSIUNIT"
           ids.cardinalidade.min: "1"
@@ -5196,7 +5429,7 @@ Ontologia:
           req.cardinalidade: "[ required : prohibited ]"
           ids.id: "BIM_BR - RQ_PRO_072"
           ids.nome: "Requisito de Projeto"
-          req.instrução: "Em Fase: F7 - Código: C-01 - Objeto: Projeto - Requisito: Unidades em Sistema métrico - SI metros quadrados"
+          req.instrução: "Código: C-01 - Objeto: Projeto - Requisito: Unidades em Sistema métrico - SI metros quadrados"
           objeto: "Requisito de Projeto"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -5205,9 +5438,11 @@ Ontologia:
         classe: BR.A.Projeto
         Fatos:
           é.pertencente.a: "BR_Req_de_Projeto"
+          é.fase: "BR_Fase0"
+          fase: "BR_Fase0"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F0 - Código: C-01 - Objeto: Projeto - Requisito: Unidades em Sistema métrico - SI metros cúbicos"
+          ids.descrição: "Código: C-01 - Objeto: Projeto - Requisito: Unidades em Sistema métrico - SI metros cúbicos"
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSIUNIT"
           ids.cardinalidade.min: "1"
@@ -5219,7 +5454,7 @@ Ontologia:
           req.cardinalidade: "[ required : prohibited ]"
           ids.id: "BIM_BR - RQ_PRO_073"
           ids.nome: "Requisito de Projeto"
-          req.instrução: "Em Fase: F0 - Código: C-01 - Objeto: Projeto - Requisito: Unidades em Sistema métrico - SI metros cúbicos"
+          req.instrução: "Código: C-01 - Objeto: Projeto - Requisito: Unidades em Sistema métrico - SI metros cúbicos"
           objeto: "Requisito de Projeto"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -5228,9 +5463,11 @@ Ontologia:
         classe: BR.A.Projeto
         Fatos:
           é.pertencente.a: "BR_Req_de_Projeto"
+          é.fase: "BR_Fase1"
+          fase: "BR_Fase1"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F1 - Código: C-01 - Objeto: Projeto - Requisito: Unidades em Sistema métrico - SI metros cúbicos"
+          ids.descrição: "Código: C-01 - Objeto: Projeto - Requisito: Unidades em Sistema métrico - SI metros cúbicos"
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSIUNIT"
           ids.cardinalidade.min: "1"
@@ -5242,7 +5479,7 @@ Ontologia:
           req.cardinalidade: "[ required : prohibited ]"
           ids.id: "BIM_BR - RQ_PRO_074"
           ids.nome: "Requisito de Projeto"
-          req.instrução: "Em Fase: F1 - Código: C-01 - Objeto: Projeto - Requisito: Unidades em Sistema métrico - SI metros cúbicos"
+          req.instrução: "Código: C-01 - Objeto: Projeto - Requisito: Unidades em Sistema métrico - SI metros cúbicos"
           objeto: "Requisito de Projeto"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -5251,9 +5488,11 @@ Ontologia:
         classe: BR.A.Projeto
         Fatos:
           é.pertencente.a: "BR_Req_de_Projeto"
+          é.fase: "BR_Fase2"
+          fase: "BR_Fase2"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F2 - Código: C-01 - Objeto: Projeto - Requisito: Unidades em Sistema métrico - SI metros cúbicos"
+          ids.descrição: "Código: C-01 - Objeto: Projeto - Requisito: Unidades em Sistema métrico - SI metros cúbicos"
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSIUNIT"
           ids.cardinalidade.min: "1"
@@ -5265,7 +5504,7 @@ Ontologia:
           req.cardinalidade: "[ required : prohibited ]"
           ids.id: "BIM_BR - RQ_PRO_075"
           ids.nome: "Requisito de Projeto"
-          req.instrução: "Em Fase: F2 - Código: C-01 - Objeto: Projeto - Requisito: Unidades em Sistema métrico - SI metros cúbicos"
+          req.instrução: "Código: C-01 - Objeto: Projeto - Requisito: Unidades em Sistema métrico - SI metros cúbicos"
           objeto: "Requisito de Projeto"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -5274,9 +5513,11 @@ Ontologia:
         classe: BR.A.Projeto
         Fatos:
           é.pertencente.a: "BR_Req_de_Projeto"
+          é.fase: "BR_Fase3"
+          fase: "BR_Fase3"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F3 - Código: C-01 - Objeto: Projeto - Requisito: Unidades em Sistema métrico - SI metros cúbicos"
+          ids.descrição: "Código: C-01 - Objeto: Projeto - Requisito: Unidades em Sistema métrico - SI metros cúbicos"
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSIUNIT"
           ids.cardinalidade.min: "1"
@@ -5288,7 +5529,7 @@ Ontologia:
           req.cardinalidade: "[ required : prohibited ]"
           ids.id: "BIM_BR - RQ_PRO_076"
           ids.nome: "Requisito de Projeto"
-          req.instrução: "Em Fase: F3 - Código: C-01 - Objeto: Projeto - Requisito: Unidades em Sistema métrico - SI metros cúbicos"
+          req.instrução: "Código: C-01 - Objeto: Projeto - Requisito: Unidades em Sistema métrico - SI metros cúbicos"
           objeto: "Requisito de Projeto"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -5297,9 +5538,11 @@ Ontologia:
         classe: BR.A.Projeto
         Fatos:
           é.pertencente.a: "BR_Req_de_Projeto"
+          é.fase: "BR_Fase4"
+          fase: "BR_Fase4"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F4 - Código: C-01 - Objeto: Projeto - Requisito: Unidades em Sistema métrico - SI metros cúbicos"
+          ids.descrição: "Código: C-01 - Objeto: Projeto - Requisito: Unidades em Sistema métrico - SI metros cúbicos"
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSIUNIT"
           ids.cardinalidade.min: "1"
@@ -5311,7 +5554,7 @@ Ontologia:
           req.cardinalidade: "[ required : prohibited ]"
           ids.id: "BIM_BR - RQ_PRO_077"
           ids.nome: "Requisito de Projeto"
-          req.instrução: "Em Fase: F4 - Código: C-01 - Objeto: Projeto - Requisito: Unidades em Sistema métrico - SI metros cúbicos"
+          req.instrução: "Código: C-01 - Objeto: Projeto - Requisito: Unidades em Sistema métrico - SI metros cúbicos"
           objeto: "Requisito de Projeto"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -5320,9 +5563,11 @@ Ontologia:
         classe: BR.A.Projeto
         Fatos:
           é.pertencente.a: "BR_Req_de_Projeto"
+          é.fase: "BR_Fase5"
+          fase: "BR_Fase5"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F5 - Código: C-01 - Objeto: Projeto - Requisito: Unidades em Sistema métrico - SI metros cúbicos"
+          ids.descrição: "Código: C-01 - Objeto: Projeto - Requisito: Unidades em Sistema métrico - SI metros cúbicos"
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSIUNIT"
           ids.cardinalidade.min: "1"
@@ -5334,7 +5579,7 @@ Ontologia:
           req.cardinalidade: "[ required : prohibited ]"
           ids.id: "BIM_BR - RQ_PRO_078"
           ids.nome: "Requisito de Projeto"
-          req.instrução: "Em Fase: F5 - Código: C-01 - Objeto: Projeto - Requisito: Unidades em Sistema métrico - SI metros cúbicos"
+          req.instrução: "Código: C-01 - Objeto: Projeto - Requisito: Unidades em Sistema métrico - SI metros cúbicos"
           objeto: "Requisito de Projeto"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -5343,9 +5588,11 @@ Ontologia:
         classe: BR.A.Projeto
         Fatos:
           é.pertencente.a: "BR_Req_de_Projeto"
+          é.fase: "BR_Fase6"
+          fase: "BR_Fase6"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F6 - Código: C-01 - Objeto: Projeto - Requisito: Unidades em Sistema métrico - SI metros cúbicos"
+          ids.descrição: "Código: C-01 - Objeto: Projeto - Requisito: Unidades em Sistema métrico - SI metros cúbicos"
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSIUNIT"
           ids.cardinalidade.min: "1"
@@ -5357,7 +5604,7 @@ Ontologia:
           req.cardinalidade: "[ required : prohibited ]"
           ids.id: "BIM_BR - RQ_PRO_079"
           ids.nome: "Requisito de Projeto"
-          req.instrução: "Em Fase: F6 - Código: C-01 - Objeto: Projeto - Requisito: Unidades em Sistema métrico - SI metros cúbicos"
+          req.instrução: "Código: C-01 - Objeto: Projeto - Requisito: Unidades em Sistema métrico - SI metros cúbicos"
           objeto: "Requisito de Projeto"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -5366,9 +5613,11 @@ Ontologia:
         classe: BR.A.Projeto
         Fatos:
           é.pertencente.a: "BR_Req_de_Projeto"
+          é.fase: "BR_Fase7"
+          fase: "BR_Fase7"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F7 - Código: C-01 - Objeto: Projeto - Requisito: Unidades em Sistema métrico - SI metros cúbicos"
+          ids.descrição: "Código: C-01 - Objeto: Projeto - Requisito: Unidades em Sistema métrico - SI metros cúbicos"
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSIUNIT"
           ids.cardinalidade.min: "1"
@@ -5380,7 +5629,7 @@ Ontologia:
           req.cardinalidade: "[ required : prohibited ]"
           ids.id: "BIM_BR - RQ_PRO_080"
           ids.nome: "Requisito de Projeto"
-          req.instrução: "Em Fase: F7 - Código: C-01 - Objeto: Projeto - Requisito: Unidades em Sistema métrico - SI metros cúbicos"
+          req.instrução: "Código: C-01 - Objeto: Projeto - Requisito: Unidades em Sistema métrico - SI metros cúbicos"
           objeto: "Requisito de Projeto"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -5402,9 +5651,11 @@ Ontologia:
         classe: BR.A.Terreno
         Fatos:
           é.pertencente.a: "BR_Req_de_Terreno"
+          é.fase: "BR_Fase1"
+          fase: "BR_Fase1"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F1 - Código: C-02 - Objeto: Terreno - Requisito: Name"
+          ids.descrição: "Código: C-02 - Objeto: Terreno - Requisito: Name"
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSITE"
           ids.cardinalidade.min: "1"
@@ -5412,7 +5663,7 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_TER_001"
           ids.nome: "Requisito de Terreno"
-          req.instrução: "Em Fase: F1 - Código: C-02 - Objeto: Terreno - Requisito: Name"
+          req.instrução: "Código: C-02 - Objeto: Terreno - Requisito: Name"
           objeto: "Requisito de Terreno"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -5421,9 +5672,11 @@ Ontologia:
         classe: BR.A.Terreno
         Fatos:
           é.pertencente.a: "BR_Req_de_Terreno"
+          é.fase: "BR_Fase2"
+          fase: "BR_Fase2"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F2 - Código: C-02 - Objeto: Terreno - Requisito: Name"
+          ids.descrição: "Código: C-02 - Objeto: Terreno - Requisito: Name"
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSITE"
           ids.cardinalidade.min: "1"
@@ -5431,7 +5684,7 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_TER_002"
           ids.nome: "Requisito de Terreno"
-          req.instrução: "Em Fase: F2 - Código: C-02 - Objeto: Terreno - Requisito: Name"
+          req.instrução: "Código: C-02 - Objeto: Terreno - Requisito: Name"
           objeto: "Requisito de Terreno"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -5440,9 +5693,11 @@ Ontologia:
         classe: BR.A.Terreno
         Fatos:
           é.pertencente.a: "BR_Req_de_Terreno"
+          é.fase: "BR_Fase3"
+          fase: "BR_Fase3"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F3 - Código: C-02 - Objeto: Terreno - Requisito: Name"
+          ids.descrição: "Código: C-02 - Objeto: Terreno - Requisito: Name"
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSITE"
           ids.cardinalidade.min: "1"
@@ -5450,7 +5705,7 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_TER_003"
           ids.nome: "Requisito de Terreno"
-          req.instrução: "Em Fase: F3 - Código: C-02 - Objeto: Terreno - Requisito: Name"
+          req.instrução: "Código: C-02 - Objeto: Terreno - Requisito: Name"
           objeto: "Requisito de Terreno"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -5459,9 +5714,11 @@ Ontologia:
         classe: BR.A.Terreno
         Fatos:
           é.pertencente.a: "BR_Req_de_Terreno"
+          é.fase: "BR_Fase4"
+          fase: "BR_Fase4"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F4 - Código: C-02 - Objeto: Terreno - Requisito: Name"
+          ids.descrição: "Código: C-02 - Objeto: Terreno - Requisito: Name"
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSITE"
           ids.cardinalidade.min: "1"
@@ -5469,7 +5726,7 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_TER_004"
           ids.nome: "Requisito de Terreno"
-          req.instrução: "Em Fase: F4 - Código: C-02 - Objeto: Terreno - Requisito: Name"
+          req.instrução: "Código: C-02 - Objeto: Terreno - Requisito: Name"
           objeto: "Requisito de Terreno"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -5478,9 +5735,11 @@ Ontologia:
         classe: BR.A.Terreno
         Fatos:
           é.pertencente.a: "BR_Req_de_Terreno"
+          é.fase: "BR_Fase5"
+          fase: "BR_Fase5"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F5 - Código: C-02 - Objeto: Terreno - Requisito: Name"
+          ids.descrição: "Código: C-02 - Objeto: Terreno - Requisito: Name"
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSITE"
           ids.cardinalidade.min: "1"
@@ -5488,7 +5747,7 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_TER_005"
           ids.nome: "Requisito de Terreno"
-          req.instrução: "Em Fase: F5 - Código: C-02 - Objeto: Terreno - Requisito: Name"
+          req.instrução: "Código: C-02 - Objeto: Terreno - Requisito: Name"
           objeto: "Requisito de Terreno"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -5497,9 +5756,11 @@ Ontologia:
         classe: BR.A.Terreno
         Fatos:
           é.pertencente.a: "BR_Req_de_Terreno"
+          é.fase: "BR_Fase6"
+          fase: "BR_Fase6"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F6 - Código: C-02 - Objeto: Terreno - Requisito: Name"
+          ids.descrição: "Código: C-02 - Objeto: Terreno - Requisito: Name"
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSITE"
           ids.cardinalidade.min: "1"
@@ -5507,7 +5768,7 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_TER_006"
           ids.nome: "Requisito de Terreno"
-          req.instrução: "Em Fase: F6 - Código: C-02 - Objeto: Terreno - Requisito: Name"
+          req.instrução: "Código: C-02 - Objeto: Terreno - Requisito: Name"
           objeto: "Requisito de Terreno"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -5516,9 +5777,11 @@ Ontologia:
         classe: BR.A.Terreno
         Fatos:
           é.pertencente.a: "BR_Req_de_Terreno"
+          é.fase: "BR_Fase7"
+          fase: "BR_Fase7"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F7 - Código: C-02 - Objeto: Terreno - Requisito: Name"
+          ids.descrição: "Código: C-02 - Objeto: Terreno - Requisito: Name"
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSITE"
           ids.cardinalidade.min: "1"
@@ -5526,7 +5789,7 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_TER_007"
           ids.nome: "Requisito de Terreno"
-          req.instrução: "Em Fase: F7 - Código: C-02 - Objeto: Terreno - Requisito: Name"
+          req.instrução: "Código: C-02 - Objeto: Terreno - Requisito: Name"
           objeto: "Requisito de Terreno"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -5535,9 +5798,11 @@ Ontologia:
         classe: BR.A.Terreno
         Fatos:
           é.pertencente.a: "BR_Req_de_Terreno"
+          é.fase: "BR_Fase0"
+          fase: "BR_Fase0"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F0 - Código: C-02 - Objeto: Terreno - Requisito: Endereço do empreendimento (país, UF, município, CEP, logradouro) - (em IFC4X3_ADD2 usa Pset_Address)."
+          ids.descrição: "Código: C-02 - Objeto: Terreno - Requisito: Endereço do empreendimento (país, UF, município, CEP, logradouro) - (em IFC4X3_ADD2 usa Pset_Address)."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSITE"
           ids.cardinalidade.min: "1"
@@ -5545,7 +5810,7 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_TER_008"
           ids.nome: "Requisito de Terreno"
-          req.instrução: "Em Fase: F0 - Código: C-02 - Objeto: Terreno - Requisito: Endereço do empreendimento (país, UF, município, CEP, logradouro) - (em IFC4X3_ADD2 usa Pset_Address)."
+          req.instrução: "Código: C-02 - Objeto: Terreno - Requisito: Endereço do empreendimento (país, UF, município, CEP, logradouro) - (em IFC4X3_ADD2 usa Pset_Address)."
           req.pset: "Pset_Address"
           req.propriedade.nome: "[ Country : Region : Town : PostalCode : AddressLines ]"
           req.dado.tipo: "[ IFCLABEL : IFCLABEL : IFCLABEL : IFCLABEL : IFCLABEL ]"
@@ -5558,9 +5823,11 @@ Ontologia:
         classe: BR.A.Terreno
         Fatos:
           é.pertencente.a: "BR_Req_de_Terreno"
+          é.fase: "BR_Fase1"
+          fase: "BR_Fase1"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F1 - Código: C-02 - Objeto: Terreno - Requisito: Endereço do empreendimento (país, UF, município, CEP, logradouro) - (em IFC4X3_ADD2 usa Pset_Address)."
+          ids.descrição: "Código: C-02 - Objeto: Terreno - Requisito: Endereço do empreendimento (país, UF, município, CEP, logradouro) - (em IFC4X3_ADD2 usa Pset_Address)."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSITE"
           ids.cardinalidade.min: "1"
@@ -5568,7 +5835,7 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_TER_009"
           ids.nome: "Requisito de Terreno"
-          req.instrução: "Em Fase: F1 - Código: C-02 - Objeto: Terreno - Requisito: Endereço do empreendimento (país, UF, município, CEP, logradouro) - (em IFC4X3_ADD2 usa Pset_Address)."
+          req.instrução: "Código: C-02 - Objeto: Terreno - Requisito: Endereço do empreendimento (país, UF, município, CEP, logradouro) - (em IFC4X3_ADD2 usa Pset_Address)."
           req.pset: "Pset_Address"
           req.propriedade.nome: "[ Country : Region : Town : PostalCode : AddressLines ]"
           req.dado.tipo: "[ IFCLABEL : IFCLABEL : IFCLABEL : IFCLABEL : IFCLABEL ]"
@@ -5581,9 +5848,11 @@ Ontologia:
         classe: BR.A.Terreno
         Fatos:
           é.pertencente.a: "BR_Req_de_Terreno"
+          é.fase: "BR_Fase2"
+          fase: "BR_Fase2"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F2 - Código: C-02 - Objeto: Terreno - Requisito: Endereço do empreendimento (país, UF, município, CEP, logradouro) - (em IFC4X3_ADD2 usa Pset_Address)."
+          ids.descrição: "Código: C-02 - Objeto: Terreno - Requisito: Endereço do empreendimento (país, UF, município, CEP, logradouro) - (em IFC4X3_ADD2 usa Pset_Address)."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSITE"
           ids.cardinalidade.min: "1"
@@ -5591,7 +5860,7 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_TER_010"
           ids.nome: "Requisito de Terreno"
-          req.instrução: "Em Fase: F2 - Código: C-02 - Objeto: Terreno - Requisito: Endereço do empreendimento (país, UF, município, CEP, logradouro) - (em IFC4X3_ADD2 usa Pset_Address)."
+          req.instrução: "Código: C-02 - Objeto: Terreno - Requisito: Endereço do empreendimento (país, UF, município, CEP, logradouro) - (em IFC4X3_ADD2 usa Pset_Address)."
           req.pset: "Pset_Address"
           req.propriedade.nome: "[ Country : Region : Town : PostalCode : AddressLines ]"
           req.dado.tipo: "[ IFCLABEL : IFCLABEL : IFCLABEL : IFCLABEL : IFCLABEL ]"
@@ -5604,9 +5873,11 @@ Ontologia:
         classe: BR.A.Terreno
         Fatos:
           é.pertencente.a: "BR_Req_de_Terreno"
+          é.fase: "BR_Fase3"
+          fase: "BR_Fase3"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F3 - Código: C-02 - Objeto: Terreno - Requisito: Endereço do empreendimento (país, UF, município, CEP, logradouro) - (em IFC4X3_ADD2 usa Pset_Address)."
+          ids.descrição: "Código: C-02 - Objeto: Terreno - Requisito: Endereço do empreendimento (país, UF, município, CEP, logradouro) - (em IFC4X3_ADD2 usa Pset_Address)."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSITE"
           ids.cardinalidade.min: "1"
@@ -5614,7 +5885,7 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_TER_011"
           ids.nome: "Requisito de Terreno"
-          req.instrução: "Em Fase: F3 - Código: C-02 - Objeto: Terreno - Requisito: Endereço do empreendimento (país, UF, município, CEP, logradouro) - (em IFC4X3_ADD2 usa Pset_Address)."
+          req.instrução: "Código: C-02 - Objeto: Terreno - Requisito: Endereço do empreendimento (país, UF, município, CEP, logradouro) - (em IFC4X3_ADD2 usa Pset_Address)."
           req.pset: "Pset_Address"
           req.propriedade.nome: "[ Country : Region : Town : PostalCode : AddressLines ]"
           req.dado.tipo: "[ IFCLABEL : IFCLABEL : IFCLABEL : IFCLABEL : IFCLABEL ]"
@@ -5627,9 +5898,11 @@ Ontologia:
         classe: BR.A.Terreno
         Fatos:
           é.pertencente.a: "BR_Req_de_Terreno"
+          é.fase: "BR_Fase4"
+          fase: "BR_Fase4"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F4 - Código: C-02 - Objeto: Terreno - Requisito: Endereço do empreendimento (país, UF, município, CEP, logradouro) - (em IFC4X3_ADD2 usa Pset_Address)."
+          ids.descrição: "Código: C-02 - Objeto: Terreno - Requisito: Endereço do empreendimento (país, UF, município, CEP, logradouro) - (em IFC4X3_ADD2 usa Pset_Address)."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSITE"
           ids.cardinalidade.min: "1"
@@ -5637,7 +5910,7 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_TER_012"
           ids.nome: "Requisito de Terreno"
-          req.instrução: "Em Fase: F4 - Código: C-02 - Objeto: Terreno - Requisito: Endereço do empreendimento (país, UF, município, CEP, logradouro) - (em IFC4X3_ADD2 usa Pset_Address)."
+          req.instrução: "Código: C-02 - Objeto: Terreno - Requisito: Endereço do empreendimento (país, UF, município, CEP, logradouro) - (em IFC4X3_ADD2 usa Pset_Address)."
           req.pset: "Pset_Address"
           req.propriedade.nome: "[ Country : Region : Town : PostalCode : AddressLines ]"
           req.dado.tipo: "[ IFCLABEL : IFCLABEL : IFCLABEL : IFCLABEL : IFCLABEL ]"
@@ -5650,9 +5923,11 @@ Ontologia:
         classe: BR.A.Terreno
         Fatos:
           é.pertencente.a: "BR_Req_de_Terreno"
+          é.fase: "BR_Fase5"
+          fase: "BR_Fase5"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F5 - Código: C-02 - Objeto: Terreno - Requisito: Endereço do empreendimento (país, UF, município, CEP, logradouro) - (em IFC4X3_ADD2 usa Pset_Address)."
+          ids.descrição: "Código: C-02 - Objeto: Terreno - Requisito: Endereço do empreendimento (país, UF, município, CEP, logradouro) - (em IFC4X3_ADD2 usa Pset_Address)."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSITE"
           ids.cardinalidade.min: "1"
@@ -5660,7 +5935,7 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_TER_013"
           ids.nome: "Requisito de Terreno"
-          req.instrução: "Em Fase: F5 - Código: C-02 - Objeto: Terreno - Requisito: Endereço do empreendimento (país, UF, município, CEP, logradouro) - (em IFC4X3_ADD2 usa Pset_Address)."
+          req.instrução: "Código: C-02 - Objeto: Terreno - Requisito: Endereço do empreendimento (país, UF, município, CEP, logradouro) - (em IFC4X3_ADD2 usa Pset_Address)."
           req.pset: "Pset_Address"
           req.propriedade.nome: "[ Country : Region : Town : PostalCode : AddressLines ]"
           req.dado.tipo: "[ IFCLABEL : IFCLABEL : IFCLABEL : IFCLABEL : IFCLABEL ]"
@@ -5673,9 +5948,11 @@ Ontologia:
         classe: BR.A.Terreno
         Fatos:
           é.pertencente.a: "BR_Req_de_Terreno"
+          é.fase: "BR_Fase6"
+          fase: "BR_Fase6"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F6 - Código: C-02 - Objeto: Terreno - Requisito: Endereço do empreendimento (país, UF, município, CEP, logradouro) - (em IFC4X3_ADD2 usa Pset_Address)."
+          ids.descrição: "Código: C-02 - Objeto: Terreno - Requisito: Endereço do empreendimento (país, UF, município, CEP, logradouro) - (em IFC4X3_ADD2 usa Pset_Address)."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSITE"
           ids.cardinalidade.min: "1"
@@ -5683,7 +5960,7 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_TER_014"
           ids.nome: "Requisito de Terreno"
-          req.instrução: "Em Fase: F6 - Código: C-02 - Objeto: Terreno - Requisito: Endereço do empreendimento (país, UF, município, CEP, logradouro) - (em IFC4X3_ADD2 usa Pset_Address)."
+          req.instrução: "Código: C-02 - Objeto: Terreno - Requisito: Endereço do empreendimento (país, UF, município, CEP, logradouro) - (em IFC4X3_ADD2 usa Pset_Address)."
           req.pset: "Pset_Address"
           req.propriedade.nome: "[ Country : Region : Town : PostalCode : AddressLines ]"
           req.dado.tipo: "[ IFCLABEL : IFCLABEL : IFCLABEL : IFCLABEL : IFCLABEL ]"
@@ -5696,9 +5973,11 @@ Ontologia:
         classe: BR.A.Terreno
         Fatos:
           é.pertencente.a: "BR_Req_de_Terreno"
+          é.fase: "BR_Fase7"
+          fase: "BR_Fase7"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F7 - Código: C-02 - Objeto: Terreno - Requisito: Endereço do empreendimento (país, UF, município, CEP, logradouro) - (em IFC4X3_ADD2 usa Pset_Address)."
+          ids.descrição: "Código: C-02 - Objeto: Terreno - Requisito: Endereço do empreendimento (país, UF, município, CEP, logradouro) - (em IFC4X3_ADD2 usa Pset_Address)."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSITE"
           ids.cardinalidade.min: "1"
@@ -5706,7 +5985,7 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_TER_015"
           ids.nome: "Requisito de Terreno"
-          req.instrução: "Em Fase: F7 - Código: C-02 - Objeto: Terreno - Requisito: Endereço do empreendimento (país, UF, município, CEP, logradouro) - (em IFC4X3_ADD2 usa Pset_Address)."
+          req.instrução: "Código: C-02 - Objeto: Terreno - Requisito: Endereço do empreendimento (país, UF, município, CEP, logradouro) - (em IFC4X3_ADD2 usa Pset_Address)."
           req.pset: "Pset_Address"
           req.propriedade.nome: "[ Country : Region : Town : PostalCode : AddressLines ]"
           req.dado.tipo: "[ IFCLABEL : IFCLABEL : IFCLABEL : IFCLABEL : IFCLABEL ]"
@@ -5719,9 +5998,11 @@ Ontologia:
         classe: BR.A.Terreno
         Fatos:
           é.pertencente.a: "BR_Req_de_Terreno"
+          é.fase: "BR_Fase0"
+          fase: "BR_Fase0"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F0 - Código: C-02 - Objeto: Terreno - Requisito: G·3D·A"
+          ids.descrição: "Código: C-02 - Objeto: Terreno - Requisito: G·3D·A"
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSITE"
           ids.cardinalidade.min: "1"
@@ -5729,7 +6010,7 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_TER_016"
           ids.nome: "Requisito de Terreno"
-          req.instrução: "Em Fase: F0 - Código: C-02 - Objeto: Terreno - Requisito: G·3D·A"
+          req.instrução: "Código: C-02 - Objeto: Terreno - Requisito: G·3D·A"
           objeto: "Requisito de Terreno"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -5738,9 +6019,11 @@ Ontologia:
         classe: BR.A.Terreno
         Fatos:
           é.pertencente.a: "BR_Req_de_Terreno"
+          é.fase: "BR_Fase1"
+          fase: "BR_Fase1"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F1 - Código: C-02 - Objeto: Terreno - Requisito: G·3D·A"
+          ids.descrição: "Código: C-02 - Objeto: Terreno - Requisito: G·3D·A"
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSITE"
           ids.cardinalidade.min: "1"
@@ -5748,7 +6031,7 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_TER_017"
           ids.nome: "Requisito de Terreno"
-          req.instrução: "Em Fase: F1 - Código: C-02 - Objeto: Terreno - Requisito: G·3D·A"
+          req.instrução: "Código: C-02 - Objeto: Terreno - Requisito: G·3D·A"
           objeto: "Requisito de Terreno"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -5757,9 +6040,11 @@ Ontologia:
         classe: BR.A.Terreno
         Fatos:
           é.pertencente.a: "BR_Req_de_Terreno"
+          é.fase: "BR_Fase2"
+          fase: "BR_Fase2"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F2 - Código: C-02 - Objeto: Terreno - Requisito: G·3D·A"
+          ids.descrição: "Código: C-02 - Objeto: Terreno - Requisito: G·3D·A"
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSITE"
           ids.cardinalidade.min: "1"
@@ -5767,7 +6052,7 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_TER_018"
           ids.nome: "Requisito de Terreno"
-          req.instrução: "Em Fase: F2 - Código: C-02 - Objeto: Terreno - Requisito: G·3D·A"
+          req.instrução: "Código: C-02 - Objeto: Terreno - Requisito: G·3D·A"
           objeto: "Requisito de Terreno"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -5776,9 +6061,11 @@ Ontologia:
         classe: BR.A.Terreno
         Fatos:
           é.pertencente.a: "BR_Req_de_Terreno"
+          é.fase: "BR_Fase3"
+          fase: "BR_Fase3"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F3 - Código: C-02 - Objeto: Terreno - Requisito: G·3D·A"
+          ids.descrição: "Código: C-02 - Objeto: Terreno - Requisito: G·3D·A"
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSITE"
           ids.cardinalidade.min: "1"
@@ -5786,7 +6073,7 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_TER_019"
           ids.nome: "Requisito de Terreno"
-          req.instrução: "Em Fase: F3 - Código: C-02 - Objeto: Terreno - Requisito: G·3D·A"
+          req.instrução: "Código: C-02 - Objeto: Terreno - Requisito: G·3D·A"
           objeto: "Requisito de Terreno"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -5795,9 +6082,11 @@ Ontologia:
         classe: BR.A.Terreno
         Fatos:
           é.pertencente.a: "BR_Req_de_Terreno"
+          é.fase: "BR_Fase4"
+          fase: "BR_Fase4"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F4 - Código: C-02 - Objeto: Terreno - Requisito: E·3D·A"
+          ids.descrição: "Código: C-02 - Objeto: Terreno - Requisito: E·3D·A"
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSITE"
           ids.cardinalidade.min: "1"
@@ -5805,7 +6094,7 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_TER_020"
           ids.nome: "Requisito de Terreno"
-          req.instrução: "Em Fase: F4 - Código: C-02 - Objeto: Terreno - Requisito: E·3D·A"
+          req.instrução: "Código: C-02 - Objeto: Terreno - Requisito: E·3D·A"
           objeto: "Requisito de Terreno"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -5814,9 +6103,11 @@ Ontologia:
         classe: BR.A.Terreno
         Fatos:
           é.pertencente.a: "BR_Req_de_Terreno"
+          é.fase: "BR_Fase5"
+          fase: "BR_Fase5"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F5 - Código: C-02 - Objeto: Terreno - Requisito: E·3D·A"
+          ids.descrição: "Código: C-02 - Objeto: Terreno - Requisito: E·3D·A"
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSITE"
           ids.cardinalidade.min: "1"
@@ -5824,7 +6115,7 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_TER_021"
           ids.nome: "Requisito de Terreno"
-          req.instrução: "Em Fase: F5 - Código: C-02 - Objeto: Terreno - Requisito: E·3D·A"
+          req.instrução: "Código: C-02 - Objeto: Terreno - Requisito: E·3D·A"
           objeto: "Requisito de Terreno"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -5833,9 +6124,11 @@ Ontologia:
         classe: BR.A.Terreno
         Fatos:
           é.pertencente.a: "BR_Req_de_Terreno"
+          é.fase: "BR_Fase6"
+          fase: "BR_Fase6"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F6 - Código: C-02 - Objeto: Terreno - Requisito: E·3D·A"
+          ids.descrição: "Código: C-02 - Objeto: Terreno - Requisito: E·3D·A"
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSITE"
           ids.cardinalidade.min: "1"
@@ -5843,7 +6136,7 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_TER_022"
           ids.nome: "Requisito de Terreno"
-          req.instrução: "Em Fase: F6 - Código: C-02 - Objeto: Terreno - Requisito: E·3D·A"
+          req.instrução: "Código: C-02 - Objeto: Terreno - Requisito: E·3D·A"
           objeto: "Requisito de Terreno"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -5852,9 +6145,11 @@ Ontologia:
         classe: BR.A.Terreno
         Fatos:
           é.pertencente.a: "BR_Req_de_Terreno"
+          é.fase: "BR_Fase7"
+          fase: "BR_Fase7"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F7 - Código: C-02 - Objeto: Terreno - Requisito: E·3D·A"
+          ids.descrição: "Código: C-02 - Objeto: Terreno - Requisito: E·3D·A"
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSITE"
           ids.cardinalidade.min: "1"
@@ -5862,7 +6157,7 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_TER_023"
           ids.nome: "Requisito de Terreno"
-          req.instrução: "Em Fase: F7 - Código: C-02 - Objeto: Terreno - Requisito: E·3D·A"
+          req.instrução: "Código: C-02 - Objeto: Terreno - Requisito: E·3D·A"
           objeto: "Requisito de Terreno"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -5887,9 +6182,11 @@ Ontologia:
         classe: BR.A.GIS
         Fatos:
           é.pertencente.a: "BR_Req_de_GIS"
+          é.fase: "BR_Fase0"
+          fase: "BR_Fase0"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F0 - Código: C-02 - Objeto: Terreno - Requisito: RefLatitude, RefLongitude, RefElevation."
+          ids.descrição: "Código: C-02 - Objeto: Terreno - Requisito: RefLatitude, RefLongitude, RefElevation."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSITE"
           ids.entidade.tipo: "IfcCompoundPlaneAngleMeasure"
@@ -5900,7 +6197,7 @@ Ontologia:
           req.cardinalidade: "[ required : required : required ]"
           ids.id: "BIM_BR - RQ_GIS_001"
           ids.nome: "Requisito de Georreferenciamento"
-          req.instrução: "Em Fase: F0 - Código: C-02 - Objeto: Terreno - Requisito: RefLatitude, RefLongitude, RefElevation."
+          req.instrução: "Código: C-02 - Objeto: Terreno - Requisito: RefLatitude, RefLongitude, RefElevation."
           objeto: "Requisito de Georreferenciamento"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -5909,9 +6206,11 @@ Ontologia:
         classe: BR.A.GIS
         Fatos:
           é.pertencente.a: "BR_Req_de_GIS"
+          é.fase: "BR_Fase1"
+          fase: "BR_Fase1"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F1 - Código: C-02 - Objeto: Terreno - Requisito: RefLatitude, RefLongitude, RefElevation."
+          ids.descrição: "Código: C-02 - Objeto: Terreno - Requisito: RefLatitude, RefLongitude, RefElevation."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSITE"
           ids.entidade.tipo: "IfcCompoundPlaneAngleMeasure"
@@ -5922,7 +6221,7 @@ Ontologia:
           req.cardinalidade: "[ required : required : required ]"
           ids.id: "BIM_BR - RQ_GIS_002"
           ids.nome: "Requisito de Georreferenciamento"
-          req.instrução: "Em Fase: F1 - Código: C-02 - Objeto: Terreno - Requisito: RefLatitude, RefLongitude, RefElevation."
+          req.instrução: "Código: C-02 - Objeto: Terreno - Requisito: RefLatitude, RefLongitude, RefElevation."
           objeto: "Requisito de Georreferenciamento"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -5931,9 +6230,11 @@ Ontologia:
         classe: BR.A.GIS
         Fatos:
           é.pertencente.a: "BR_Req_de_GIS"
+          é.fase: "BR_Fase2"
+          fase: "BR_Fase2"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F2 - Código: C-02 - Objeto: Terreno - Requisito: RefLatitude, RefLongitude, RefElevation."
+          ids.descrição: "Código: C-02 - Objeto: Terreno - Requisito: RefLatitude, RefLongitude, RefElevation."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSITE"
           ids.entidade.tipo: "IfcCompoundPlaneAngleMeasure"
@@ -5944,7 +6245,7 @@ Ontologia:
           req.cardinalidade: "[ required : required : required ]"
           ids.id: "BIM_BR - RQ_GIS_003"
           ids.nome: "Requisito de Georreferenciamento"
-          req.instrução: "Em Fase: F2 - Código: C-02 - Objeto: Terreno - Requisito: RefLatitude, RefLongitude, RefElevation."
+          req.instrução: "Código: C-02 - Objeto: Terreno - Requisito: RefLatitude, RefLongitude, RefElevation."
           objeto: "Requisito de Georreferenciamento"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -5953,9 +6254,11 @@ Ontologia:
         classe: BR.A.GIS
         Fatos:
           é.pertencente.a: "BR_Req_de_GIS"
+          é.fase: "BR_Fase3"
+          fase: "BR_Fase3"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F3 - Código: C-02 - Objeto: Terreno - Requisito: RefLatitude, RefLongitude, RefElevation."
+          ids.descrição: "Código: C-02 - Objeto: Terreno - Requisito: RefLatitude, RefLongitude, RefElevation."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSITE"
           ids.entidade.tipo: "IfcCompoundPlaneAngleMeasure"
@@ -5966,7 +6269,7 @@ Ontologia:
           req.cardinalidade: "[ required : required : required ]"
           ids.id: "BIM_BR - RQ_GIS_004"
           ids.nome: "Requisito de Georreferenciamento"
-          req.instrução: "Em Fase: F3 - Código: C-02 - Objeto: Terreno - Requisito: RefLatitude, RefLongitude, RefElevation."
+          req.instrução: "Código: C-02 - Objeto: Terreno - Requisito: RefLatitude, RefLongitude, RefElevation."
           objeto: "Requisito de Georreferenciamento"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -5975,9 +6278,11 @@ Ontologia:
         classe: BR.A.GIS
         Fatos:
           é.pertencente.a: "BR_Req_de_GIS"
+          é.fase: "BR_Fase4"
+          fase: "BR_Fase4"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F4 - Código: C-02 - Objeto: Terreno - Requisito: RefLatitude, RefLongitude, RefElevation."
+          ids.descrição: "Código: C-02 - Objeto: Terreno - Requisito: RefLatitude, RefLongitude, RefElevation."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSITE"
           ids.entidade.tipo: "IfcCompoundPlaneAngleMeasure"
@@ -5988,7 +6293,7 @@ Ontologia:
           req.cardinalidade: "[ required : required : required ]"
           ids.id: "BIM_BR - RQ_GIS_005"
           ids.nome: "Requisito de Georreferenciamento"
-          req.instrução: "Em Fase: F4 - Código: C-02 - Objeto: Terreno - Requisito: RefLatitude, RefLongitude, RefElevation."
+          req.instrução: "Código: C-02 - Objeto: Terreno - Requisito: RefLatitude, RefLongitude, RefElevation."
           objeto: "Requisito de Georreferenciamento"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -5997,9 +6302,11 @@ Ontologia:
         classe: BR.A.GIS
         Fatos:
           é.pertencente.a: "BR_Req_de_GIS"
+          é.fase: "BR_Fase5"
+          fase: "BR_Fase5"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F5 - Código: C-02 - Objeto: Terreno - Requisito: RefLatitude, RefLongitude, RefElevation."
+          ids.descrição: "Código: C-02 - Objeto: Terreno - Requisito: RefLatitude, RefLongitude, RefElevation."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSITE"
           ids.entidade.tipo: "IfcCompoundPlaneAngleMeasure"
@@ -6010,7 +6317,7 @@ Ontologia:
           req.cardinalidade: "[ required : required : required ]"
           ids.id: "BIM_BR - RQ_GIS_006"
           ids.nome: "Requisito de Georreferenciamento"
-          req.instrução: "Em Fase: F5 - Código: C-02 - Objeto: Terreno - Requisito: RefLatitude, RefLongitude, RefElevation."
+          req.instrução: "Código: C-02 - Objeto: Terreno - Requisito: RefLatitude, RefLongitude, RefElevation."
           objeto: "Requisito de Georreferenciamento"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -6019,9 +6326,11 @@ Ontologia:
         classe: BR.A.GIS
         Fatos:
           é.pertencente.a: "BR_Req_de_GIS"
+          é.fase: "BR_Fase6"
+          fase: "BR_Fase6"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F6 - Código: C-02 - Objeto: Terreno - Requisito: RefLatitude, RefLongitude, RefElevation."
+          ids.descrição: "Código: C-02 - Objeto: Terreno - Requisito: RefLatitude, RefLongitude, RefElevation."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSITE"
           ids.entidade.tipo: "IfcCompoundPlaneAngleMeasure"
@@ -6032,7 +6341,7 @@ Ontologia:
           req.cardinalidade: "[ required : required : required ]"
           ids.id: "BIM_BR - RQ_GIS_007"
           ids.nome: "Requisito de Georreferenciamento"
-          req.instrução: "Em Fase: F6 - Código: C-02 - Objeto: Terreno - Requisito: RefLatitude, RefLongitude, RefElevation."
+          req.instrução: "Código: C-02 - Objeto: Terreno - Requisito: RefLatitude, RefLongitude, RefElevation."
           objeto: "Requisito de Georreferenciamento"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -6041,9 +6350,11 @@ Ontologia:
         classe: BR.A.GIS
         Fatos:
           é.pertencente.a: "BR_Req_de_GIS"
+          é.fase: "BR_Fase7"
+          fase: "BR_Fase7"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F7 - Código: C-02 - Objeto: Terreno - Requisito: RefLatitude, RefLongitude, RefElevation."
+          ids.descrição: "Código: C-02 - Objeto: Terreno - Requisito: RefLatitude, RefLongitude, RefElevation."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSITE"
           ids.entidade.tipo: "IfcCompoundPlaneAngleMeasure"
@@ -6054,7 +6365,7 @@ Ontologia:
           req.cardinalidade: "[ required : required : required ]"
           ids.id: "BIM_BR - RQ_GIS_008"
           ids.nome: "Requisito de Georreferenciamento"
-          req.instrução: "Em Fase: F7 - Código: C-02 - Objeto: Terreno - Requisito: RefLatitude, RefLongitude, RefElevation."
+          req.instrução: "Código: C-02 - Objeto: Terreno - Requisito: RefLatitude, RefLongitude, RefElevation."
           objeto: "Requisito de Georreferenciamento"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -6063,9 +6374,11 @@ Ontologia:
         classe: BR.A.GIS
         Fatos:
           é.pertencente.a: "BR_Req_de_GIS"
+          é.fase: "BR_Fase3"
+          fase: "BR_Fase3"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F3 - Código: C-02 - Objeto: Terreno - Requisito: Cota elevação obrigatória. Coordenadas Norte e Leste obrigatórias. Escala Opcional."
+          ids.descrição: "Código: C-02 - Objeto: Terreno - Requisito: Cota elevação obrigatória. Coordenadas Norte e Leste obrigatórias. Escala Opcional."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCMAPCONVERSION"
           ids.cardinalidade.min: "1"
@@ -6075,7 +6388,7 @@ Ontologia:
           req.cardinalidade: "[ required : required : required : optional ]"
           ids.id: "BIM_BR - RQ_GIS_009"
           ids.nome: "Requisito de Georreferenciamento"
-          req.instrução: "Em Fase: F3 - Código: C-02 - Objeto: Terreno - Requisito: Cota elevação obrigatória. Coordenadas Norte e Leste obrigatórias. Escala Opcional."
+          req.instrução: "Código: C-02 - Objeto: Terreno - Requisito: Cota elevação obrigatória. Coordenadas Norte e Leste obrigatórias. Escala Opcional."
           objeto: "Requisito de Georreferenciamento"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -6084,9 +6397,11 @@ Ontologia:
         classe: BR.A.GIS
         Fatos:
           é.pertencente.a: "BR_Req_de_GIS"
+          é.fase: "BR_Fase4"
+          fase: "BR_Fase4"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F4 - Código: C-02 - Objeto: Terreno - Requisito: Cota elevação obrigatória. Coordenadas Norte e Leste obrigatórias. Escala Opcional."
+          ids.descrição: "Código: C-02 - Objeto: Terreno - Requisito: Cota elevação obrigatória. Coordenadas Norte e Leste obrigatórias. Escala Opcional."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCMAPCONVERSION"
           ids.cardinalidade.min: "1"
@@ -6096,7 +6411,7 @@ Ontologia:
           req.cardinalidade: "[ required : required : required : optional ]"
           ids.id: "BIM_BR - RQ_GIS_010"
           ids.nome: "Requisito de Georreferenciamento"
-          req.instrução: "Em Fase: F4 - Código: C-02 - Objeto: Terreno - Requisito: Cota elevação obrigatória. Coordenadas Norte e Leste obrigatórias. Escala Opcional."
+          req.instrução: "Código: C-02 - Objeto: Terreno - Requisito: Cota elevação obrigatória. Coordenadas Norte e Leste obrigatórias. Escala Opcional."
           objeto: "Requisito de Georreferenciamento"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -6105,9 +6420,11 @@ Ontologia:
         classe: BR.A.GIS
         Fatos:
           é.pertencente.a: "BR_Req_de_GIS"
+          é.fase: "BR_Fase5"
+          fase: "BR_Fase5"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F5 - Código: C-02 - Objeto: Terreno - Requisito: Cota elevação obrigatória. Coordenadas Norte e Leste obrigatórias. Escala Opcional."
+          ids.descrição: "Código: C-02 - Objeto: Terreno - Requisito: Cota elevação obrigatória. Coordenadas Norte e Leste obrigatórias. Escala Opcional."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCMAPCONVERSION"
           ids.cardinalidade.min: "1"
@@ -6117,7 +6434,7 @@ Ontologia:
           req.cardinalidade: "[ required : required : required : optional ]"
           ids.id: "BIM_BR - RQ_GIS_011"
           ids.nome: "Requisito de Georreferenciamento"
-          req.instrução: "Em Fase: F5 - Código: C-02 - Objeto: Terreno - Requisito: Cota elevação obrigatória. Coordenadas Norte e Leste obrigatórias. Escala Opcional."
+          req.instrução: "Código: C-02 - Objeto: Terreno - Requisito: Cota elevação obrigatória. Coordenadas Norte e Leste obrigatórias. Escala Opcional."
           objeto: "Requisito de Georreferenciamento"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -6126,9 +6443,11 @@ Ontologia:
         classe: BR.A.GIS
         Fatos:
           é.pertencente.a: "BR_Req_de_GIS"
+          é.fase: "BR_Fase6"
+          fase: "BR_Fase6"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F6 - Código: C-02 - Objeto: Terreno - Requisito: Cota elevação obrigatória. Coordenadas Norte e Leste obrigatórias. Escala Opcional."
+          ids.descrição: "Código: C-02 - Objeto: Terreno - Requisito: Cota elevação obrigatória. Coordenadas Norte e Leste obrigatórias. Escala Opcional."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCMAPCONVERSION"
           ids.cardinalidade.min: "1"
@@ -6138,7 +6457,7 @@ Ontologia:
           req.cardinalidade: "[ required : required : required : optional ]"
           ids.id: "BIM_BR - RQ_GIS_012"
           ids.nome: "Requisito de Georreferenciamento"
-          req.instrução: "Em Fase: F6 - Código: C-02 - Objeto: Terreno - Requisito: Cota elevação obrigatória. Coordenadas Norte e Leste obrigatórias. Escala Opcional."
+          req.instrução: "Código: C-02 - Objeto: Terreno - Requisito: Cota elevação obrigatória. Coordenadas Norte e Leste obrigatórias. Escala Opcional."
           objeto: "Requisito de Georreferenciamento"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -6147,9 +6466,11 @@ Ontologia:
         classe: BR.A.GIS
         Fatos:
           é.pertencente.a: "BR_Req_de_GIS"
+          é.fase: "BR_Fase7"
+          fase: "BR_Fase7"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F7 - Código: C-02 - Objeto: Terreno - Requisito: Cota elevação obrigatória. Coordenadas Norte e Leste obrigatórias. Escala Opcional."
+          ids.descrição: "Código: C-02 - Objeto: Terreno - Requisito: Cota elevação obrigatória. Coordenadas Norte e Leste obrigatórias. Escala Opcional."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCMAPCONVERSION"
           ids.cardinalidade.min: "1"
@@ -6159,7 +6480,7 @@ Ontologia:
           req.cardinalidade: "[ required : required : required : optional ]"
           ids.id: "BIM_BR - RQ_GIS_013"
           ids.nome: "Requisito de Georreferenciamento"
-          req.instrução: "Em Fase: F7 - Código: C-02 - Objeto: Terreno - Requisito: Cota elevação obrigatória. Coordenadas Norte e Leste obrigatórias. Escala Opcional."
+          req.instrução: "Código: C-02 - Objeto: Terreno - Requisito: Cota elevação obrigatória. Coordenadas Norte e Leste obrigatórias. Escala Opcional."
           objeto: "Requisito de Georreferenciamento"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -6168,9 +6489,11 @@ Ontologia:
         classe: BR.A.GIS
         Fatos:
           é.pertencente.a: "BR_Req_de_GIS"
+          é.fase: "BR_Fase3"
+          fase: "BR_Fase3"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F3 - Código: C-02 - Objeto: Terreno - Requisito: EPSG da zona UTM de Rio de Janeiro."
+          ids.descrição: "Código: C-02 - Objeto: Terreno - Requisito: EPSG da zona UTM de Rio de Janeiro."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCPROJECTEDCRS"
           ids.cardinalidade.min: "1"
@@ -6180,7 +6503,7 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_GIS_014"
           ids.nome: "Requisito de Georreferenciamento"
-          req.instrução: "Em Fase: F3 - Código: C-02 - Objeto: Terreno - Requisito: EPSG da zona UTM de Rio de Janeiro."
+          req.instrução: "Código: C-02 - Objeto: Terreno - Requisito: EPSG da zona UTM de Rio de Janeiro."
           objeto: "Requisito de Georreferenciamento"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -6189,9 +6512,11 @@ Ontologia:
         classe: BR.A.GIS
         Fatos:
           é.pertencente.a: "BR_Req_de_GIS"
+          é.fase: "BR_Fase4"
+          fase: "BR_Fase4"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F4 - Código: C-02 - Objeto: Terreno - Requisito: EPSG da zona UTM de Rio de Janeiro."
+          ids.descrição: "Código: C-02 - Objeto: Terreno - Requisito: EPSG da zona UTM de Rio de Janeiro."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCPROJECTEDCRS"
           ids.cardinalidade.min: "1"
@@ -6201,7 +6526,7 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_GIS_015"
           ids.nome: "Requisito de Georreferenciamento"
-          req.instrução: "Em Fase: F4 - Código: C-02 - Objeto: Terreno - Requisito: EPSG da zona UTM de Rio de Janeiro."
+          req.instrução: "Código: C-02 - Objeto: Terreno - Requisito: EPSG da zona UTM de Rio de Janeiro."
           objeto: "Requisito de Georreferenciamento"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -6210,9 +6535,11 @@ Ontologia:
         classe: BR.A.GIS
         Fatos:
           é.pertencente.a: "BR_Req_de_GIS"
+          é.fase: "BR_Fase5"
+          fase: "BR_Fase5"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F5 - Código: C-02 - Objeto: Terreno - Requisito: EPSG da zona UTM de Rio de Janeiro."
+          ids.descrição: "Código: C-02 - Objeto: Terreno - Requisito: EPSG da zona UTM de Rio de Janeiro."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCPROJECTEDCRS"
           ids.cardinalidade.min: "1"
@@ -6222,7 +6549,7 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_GIS_016"
           ids.nome: "Requisito de Georreferenciamento"
-          req.instrução: "Em Fase: F5 - Código: C-02 - Objeto: Terreno - Requisito: EPSG da zona UTM de Rio de Janeiro."
+          req.instrução: "Código: C-02 - Objeto: Terreno - Requisito: EPSG da zona UTM de Rio de Janeiro."
           objeto: "Requisito de Georreferenciamento"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -6231,9 +6558,11 @@ Ontologia:
         classe: BR.A.GIS
         Fatos:
           é.pertencente.a: "BR_Req_de_GIS"
+          é.fase: "BR_Fase6"
+          fase: "BR_Fase6"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F6 - Código: C-02 - Objeto: Terreno - Requisito: EPSG da zona UTM de Rio de Janeiro."
+          ids.descrição: "Código: C-02 - Objeto: Terreno - Requisito: EPSG da zona UTM de Rio de Janeiro."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCPROJECTEDCRS"
           ids.cardinalidade.min: "1"
@@ -6243,7 +6572,7 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_GIS_017"
           ids.nome: "Requisito de Georreferenciamento"
-          req.instrução: "Em Fase: F6 - Código: C-02 - Objeto: Terreno - Requisito: EPSG da zona UTM de Rio de Janeiro."
+          req.instrução: "Código: C-02 - Objeto: Terreno - Requisito: EPSG da zona UTM de Rio de Janeiro."
           objeto: "Requisito de Georreferenciamento"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -6252,9 +6581,11 @@ Ontologia:
         classe: BR.A.GIS
         Fatos:
           é.pertencente.a: "BR_Req_de_GIS"
+          é.fase: "BR_Fase7"
+          fase: "BR_Fase7"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F7 - Código: C-02 - Objeto: Terreno - Requisito: EPSG da zona UTM de Rio de Janeiro."
+          ids.descrição: "Código: C-02 - Objeto: Terreno - Requisito: EPSG da zona UTM de Rio de Janeiro."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCPROJECTEDCRS"
           ids.cardinalidade.min: "1"
@@ -6264,7 +6595,7 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_GIS_018"
           ids.nome: "Requisito de Georreferenciamento"
-          req.instrução: "Em Fase: F7 - Código: C-02 - Objeto: Terreno - Requisito: EPSG da zona UTM de Rio de Janeiro."
+          req.instrução: "Código: C-02 - Objeto: Terreno - Requisito: EPSG da zona UTM de Rio de Janeiro."
           objeto: "Requisito de Georreferenciamento"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -6286,9 +6617,11 @@ Ontologia:
         classe: BR.A.Ambiente
         Fatos:
           é.pertencente.a: "BR_Req_de_Ambiente"
+          é.fase: "BR_Fase3"
+          fase: "BR_Fase3"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F3 - Código: C-05 - Objeto: Ambiente - Auditar que os Quartos tenham um valor de pé-direito (Height) positivo especificado (Exemplo)."
+          ids.descrição: "Código: C-05 - Objeto: Ambiente - Auditar que os Quartos tenham um valor de pé-direito (Height) positivo especificado (Exemplo)."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSPACE"
           ids.parte.de: "IFCRELAGGREGATES"
@@ -6300,7 +6633,7 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_AMB_001"
           ids.nome: "Requisito de Ambiente"
-          req.instrução: "Em Fase: F3 - Código: C-05 - Objeto: Ambiente - Auditar que os Quartos tenham um valor de pé-direito (Height) positivo especificado (Exemplo)."
+          req.instrução: "Código: C-05 - Objeto: Ambiente - Auditar que os Quartos tenham um valor de pé-direito (Height) positivo especificado (Exemplo)."
           req.pset: "Qto_SpaceBaseQuantities"
           req.propriedade.nome: "Height"
           req.dado.tipo: "IFCLENGTHMEASURE"
@@ -6313,9 +6646,11 @@ Ontologia:
         classe: BR.A.Ambiente
         Fatos:
           é.pertencente.a: "BR_Req_de_Ambiente"
+          é.fase: "BR_Fase4"
+          fase: "BR_Fase4"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F4 - Código: C-05 - Objeto: Ambiente - Auditar que os Quartos tenham um valor de pé-direito (Height) positivo especificado (Exemplo)."
+          ids.descrição: "Código: C-05 - Objeto: Ambiente - Auditar que os Quartos tenham um valor de pé-direito (Height) positivo especificado (Exemplo)."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSPACE"
           ids.parte.de: "IFCRELAGGREGATES"
@@ -6327,7 +6662,7 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_AMB_003"
           ids.nome: "Requisito de Ambiente"
-          req.instrução: "Em Fase: F4 - Código: C-05 - Objeto: Ambiente - Auditar que os Quartos tenham um valor de pé-direito (Height) positivo especificado (Exemplo)."
+          req.instrução: "Código: C-05 - Objeto: Ambiente - Auditar que os Quartos tenham um valor de pé-direito (Height) positivo especificado (Exemplo)."
           req.pset: "Qto_SpaceBaseQuantities"
           req.propriedade.nome: "Height"
           req.dado.tipo: "IFCLENGTHMEASURE"
@@ -6340,9 +6675,11 @@ Ontologia:
         classe: BR.A.Ambiente
         Fatos:
           é.pertencente.a: "BR_Req_de_Ambiente"
+          é.fase: "BR_Fase5"
+          fase: "BR_Fase5"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F5 - Código: C-05 - Objeto: Ambiente - Auditar que os Quartos tenham um valor de pé-direito (Height) positivo especificado (Exemplo)."
+          ids.descrição: "Código: C-05 - Objeto: Ambiente - Auditar que os Quartos tenham um valor de pé-direito (Height) positivo especificado (Exemplo)."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSPACE"
           ids.parte.de: "IFCRELAGGREGATES"
@@ -6354,7 +6691,7 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_AMB_006"
           ids.nome: "Requisito de Ambiente"
-          req.instrução: "Em Fase: F5 - Código: C-05 - Objeto: Ambiente - Auditar que os Quartos tenham um valor de pé-direito (Height) positivo especificado (Exemplo)."
+          req.instrução: "Código: C-05 - Objeto: Ambiente - Auditar que os Quartos tenham um valor de pé-direito (Height) positivo especificado (Exemplo)."
           req.pset: "Qto_SpaceBaseQuantities"
           req.propriedade.nome: "Height"
           req.dado.tipo: "IFCLENGTHMEASURE"
@@ -6367,9 +6704,11 @@ Ontologia:
         classe: BR.A.Ambiente
         Fatos:
           é.pertencente.a: "BR_Req_de_Ambiente"
+          é.fase: "BR_Fase6"
+          fase: "BR_Fase6"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F6 - Código: C-05 - Objeto: Ambiente - Auditar que os Quartos tenham um valor de pé-direito (Height) positivo especificado (Exemplo)."
+          ids.descrição: "Código: C-05 - Objeto: Ambiente - Auditar que os Quartos tenham um valor de pé-direito (Height) positivo especificado (Exemplo)."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSPACE"
           ids.parte.de: "IFCRELAGGREGATES"
@@ -6381,7 +6720,7 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_AMB_009"
           ids.nome: "Requisito de Ambiente"
-          req.instrução: "Em Fase: F6 - Código: C-05 - Objeto: Ambiente - Auditar que os Quartos tenham um valor de pé-direito (Height) positivo especificado (Exemplo)."
+          req.instrução: "Código: C-05 - Objeto: Ambiente - Auditar que os Quartos tenham um valor de pé-direito (Height) positivo especificado (Exemplo)."
           req.pset: "Qto_SpaceBaseQuantities"
           req.propriedade.nome: "Height"
           req.dado.tipo: "IFCLENGTHMEASURE"
@@ -6394,9 +6733,11 @@ Ontologia:
         classe: BR.A.Ambiente
         Fatos:
           é.pertencente.a: "BR_Req_de_Ambiente"
+          é.fase: "BR_Fase7"
+          fase: "BR_Fase7"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F7 - Código: C-05 - Objeto: Ambiente - Auditar que os Quartos tenham um valor de pé-direito (Height) positivo especificado (Exemplo)."
+          ids.descrição: "Código: C-05 - Objeto: Ambiente - Auditar que os Quartos tenham um valor de pé-direito (Height) positivo especificado (Exemplo)."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSPACE"
           ids.parte.de: "IFCRELAGGREGATES"
@@ -6408,7 +6749,7 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_AMB_012"
           ids.nome: "Requisito de Ambiente"
-          req.instrução: "Em Fase: F7 - Código: C-05 - Objeto: Ambiente - Auditar que os Quartos tenham um valor de pé-direito (Height) positivo especificado (Exemplo)."
+          req.instrução: "Código: C-05 - Objeto: Ambiente - Auditar que os Quartos tenham um valor de pé-direito (Height) positivo especificado (Exemplo)."
           req.pset: "Qto_SpaceBaseQuantities"
           req.propriedade.nome: "Height"
           req.dado.tipo: "IFCLENGTHMEASURE"
@@ -6421,9 +6762,11 @@ Ontologia:
         classe: BR.A.Ambiente
         Fatos:
           é.pertencente.a: "BR_Req_de_Ambiente"
+          é.fase: "BR_Fase4"
+          fase: "BR_Fase4"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F4 - Código: C-05 - Objeto: Ambiente - Auditar que os Quartos tenham um valor de Area útil (NetFloorArea) maior a 9m2 (Exemplo)."
+          ids.descrição: "Código: C-05 - Objeto: Ambiente - Auditar que os Quartos tenham um valor de Area útil (NetFloorArea) maior a 9m2 (Exemplo)."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSPACE"
           ids.parte.de: "IFCRELAGGREGATES"
@@ -6435,7 +6778,7 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_AMB_002"
           ids.nome: "Requisito de Ambiente"
-          req.instrução: "Em Fase: F4 - Código: C-05 - Objeto: Ambiente - Auditar que os Quartos tenham um valor de Area útil (NetFloorArea) maior a 9m2 (Exemplo)."
+          req.instrução: "Código: C-05 - Objeto: Ambiente - Auditar que os Quartos tenham um valor de Area útil (NetFloorArea) maior a 9m2 (Exemplo)."
           req.pset: "Qto_SpaceBaseQuantities"
           req.propriedade.nome: "NetFloorArea"
           req.dado.tipo: "IFCAREAMEASURE"
@@ -6448,9 +6791,11 @@ Ontologia:
         classe: BR.A.Ambiente
         Fatos:
           é.pertencente.a: "BR_Req_de_Ambiente"
+          é.fase: "BR_Fase5"
+          fase: "BR_Fase5"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F5 - Código: C-05 - Objeto: Ambiente - Auditar que os Quartos tenham um valor de Area útil (NetFloorArea) maior a 9m2 (Exemplo)."
+          ids.descrição: "Código: C-05 - Objeto: Ambiente - Auditar que os Quartos tenham um valor de Area útil (NetFloorArea) maior a 9m2 (Exemplo)."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSPACE"
           ids.parte.de: "IFCRELAGGREGATES"
@@ -6462,7 +6807,7 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_AMB_005"
           ids.nome: "Requisito de Ambiente"
-          req.instrução: "Em Fase: F5 - Código: C-05 - Objeto: Ambiente - Auditar que os Quartos tenham um valor de Area útil (NetFloorArea) maior a 9m2 (Exemplo)."
+          req.instrução: "Código: C-05 - Objeto: Ambiente - Auditar que os Quartos tenham um valor de Area útil (NetFloorArea) maior a 9m2 (Exemplo)."
           req.pset: "Qto_SpaceBaseQuantities"
           req.propriedade.nome: "NetFloorArea"
           req.dado.tipo: "IFCAREAMEASURE"
@@ -6475,9 +6820,11 @@ Ontologia:
         classe: BR.A.Ambiente
         Fatos:
           é.pertencente.a: "BR_Req_de_Ambiente"
+          é.fase: "BR_Fase6"
+          fase: "BR_Fase6"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F6 - Código: C-05 - Objeto: Ambiente - Auditar que os Quartos tenham um valor de Area útil (NetFloorArea) maior a 9m2 (Exemplo)."
+          ids.descrição: "Código: C-05 - Objeto: Ambiente - Auditar que os Quartos tenham um valor de Area útil (NetFloorArea) maior a 9m2 (Exemplo)."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSPACE"
           ids.parte.de: "IFCRELAGGREGATES"
@@ -6489,7 +6836,7 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_AMB_008"
           ids.nome: "Requisito de Ambiente"
-          req.instrução: "Em Fase: F6 - Código: C-05 - Objeto: Ambiente - Auditar que os Quartos tenham um valor de Area útil (NetFloorArea) maior a 9m2 (Exemplo)."
+          req.instrução: "Código: C-05 - Objeto: Ambiente - Auditar que os Quartos tenham um valor de Area útil (NetFloorArea) maior a 9m2 (Exemplo)."
           req.pset: "Qto_SpaceBaseQuantities"
           req.propriedade.nome: "NetFloorArea"
           req.dado.tipo: "IFCAREAMEASURE"
@@ -6502,9 +6849,11 @@ Ontologia:
         classe: BR.A.Ambiente
         Fatos:
           é.pertencente.a: "BR_Req_de_Ambiente"
+          é.fase: "BR_Fase7"
+          fase: "BR_Fase7"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F7 - Código: C-05 - Objeto: Ambiente - Auditar que os Quartos tenham um valor de Area útil (NetFloorArea) maior a 9m2 (Exemplo)."
+          ids.descrição: "Código: C-05 - Objeto: Ambiente - Auditar que os Quartos tenham um valor de Area útil (NetFloorArea) maior a 9m2 (Exemplo)."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSPACE"
           ids.parte.de: "IFCRELAGGREGATES"
@@ -6516,7 +6865,7 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_AMB_011"
           ids.nome: "Requisito de Ambiente"
-          req.instrução: "Em Fase: F7 - Código: C-05 - Objeto: Ambiente - Auditar que os Quartos tenham um valor de Area útil (NetFloorArea) maior a 9m2 (Exemplo)."
+          req.instrução: "Código: C-05 - Objeto: Ambiente - Auditar que os Quartos tenham um valor de Area útil (NetFloorArea) maior a 9m2 (Exemplo)."
           req.pset: "Qto_SpaceBaseQuantities"
           req.propriedade.nome: "NetFloorArea"
           req.dado.tipo: "IFCAREAMEASURE"
@@ -6529,9 +6878,11 @@ Ontologia:
         classe: BR.A.Ambiente
         Fatos:
           é.pertencente.a: "BR_Req_de_Ambiente"
+          é.fase: "BR_Fase4"
+          fase: "BR_Fase4"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F4 - Código: C-05 - Objeto: Ambiente - Auditar que os Quartos tenham um valor de Volume (NetVolume) maior a 27m2 (Exemplo)."
+          ids.descrição: "Código: C-05 - Objeto: Ambiente - Auditar que os Quartos tenham um valor de Volume (NetVolume) maior a 27m2 (Exemplo)."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSPACE"
           ids.parte.de: "IFCRELAGGREGATES"
@@ -6543,7 +6894,7 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_AMB_004"
           ids.nome: "Requisito de Ambiente"
-          req.instrução: "Em Fase: F4 - Código: C-05 - Objeto: Ambiente - Auditar que os Quartos tenham um valor de Volume (NetVolume) maior a 27m2 (Exemplo)."
+          req.instrução: "Código: C-05 - Objeto: Ambiente - Auditar que os Quartos tenham um valor de Volume (NetVolume) maior a 27m2 (Exemplo)."
           req.pset: "Qto_SpaceBaseQuantities"
           req.propriedade.nome: "NetVolume"
           req.dado.tipo: "IFCVOLUMEMEASURE"
@@ -6556,9 +6907,11 @@ Ontologia:
         classe: BR.A.Ambiente
         Fatos:
           é.pertencente.a: "BR_Req_de_Ambiente"
+          é.fase: "BR_Fase5"
+          fase: "BR_Fase5"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F5 - Código: C-05 - Objeto: Ambiente - Auditar que os Quartos tenham um valor de Volume (NetVolume) maior a 27m2 (Exemplo)."
+          ids.descrição: "Código: C-05 - Objeto: Ambiente - Auditar que os Quartos tenham um valor de Volume (NetVolume) maior a 27m2 (Exemplo)."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSPACE"
           ids.parte.de: "IFCRELAGGREGATES"
@@ -6570,7 +6923,7 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_AMB_007"
           ids.nome: "Requisito de Ambiente"
-          req.instrução: "Em Fase: F5 - Código: C-05 - Objeto: Ambiente - Auditar que os Quartos tenham um valor de Volume (NetVolume) maior a 27m2 (Exemplo)."
+          req.instrução: "Código: C-05 - Objeto: Ambiente - Auditar que os Quartos tenham um valor de Volume (NetVolume) maior a 27m2 (Exemplo)."
           req.pset: "Qto_SpaceBaseQuantities"
           req.propriedade.nome: "NetVolume"
           req.dado.tipo: "IFCVOLUMEMEASURE"
@@ -6583,9 +6936,11 @@ Ontologia:
         classe: BR.A.Ambiente
         Fatos:
           é.pertencente.a: "BR_Req_de_Ambiente"
+          é.fase: "BR_Fase6"
+          fase: "BR_Fase6"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F6 - Código: C-05 - Objeto: Ambiente - Auditar que os Quartos tenham um valor de Volume (NetVolume) maior a 27m2 (Exemplo)."
+          ids.descrição: "Código: C-05 - Objeto: Ambiente - Auditar que os Quartos tenham um valor de Volume (NetVolume) maior a 27m2 (Exemplo)."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSPACE"
           ids.parte.de: "IFCRELAGGREGATES"
@@ -6597,7 +6952,7 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_AMB_010"
           ids.nome: "Requisito de Ambiente"
-          req.instrução: "Em Fase: F6 - Código: C-05 - Objeto: Ambiente - Auditar que os Quartos tenham um valor de Volume (NetVolume) maior a 27m2 (Exemplo)."
+          req.instrução: "Código: C-05 - Objeto: Ambiente - Auditar que os Quartos tenham um valor de Volume (NetVolume) maior a 27m2 (Exemplo)."
           req.pset: "Qto_SpaceBaseQuantities"
           req.propriedade.nome: "NetVolume"
           req.dado.tipo: "IFCVOLUMEMEASURE"
@@ -6610,9 +6965,11 @@ Ontologia:
         classe: BR.A.Ambiente
         Fatos:
           é.pertencente.a: "BR_Req_de_Ambiente"
+          é.fase: "BR_Fase7"
+          fase: "BR_Fase7"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F7 - Código: C-05 - Objeto: Ambiente - Auditar que os Quartos tenham um valor de Volume (NetVolume) maior a 27m2 (Exemplo)."
+          ids.descrição: "Código: C-05 - Objeto: Ambiente - Auditar que os Quartos tenham um valor de Volume (NetVolume) maior a 27m2 (Exemplo)."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSPACE"
           ids.parte.de: "IFCRELAGGREGATES"
@@ -6624,7 +6981,7 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_AMB_013"
           ids.nome: "Requisito de Ambiente"
-          req.instrução: "Em Fase: F7 - Código: C-05 - Objeto: Ambiente - Auditar que os Quartos tenham um valor de Volume (NetVolume) maior a 27m2 (Exemplo)."
+          req.instrução: "Código: C-05 - Objeto: Ambiente - Auditar que os Quartos tenham um valor de Volume (NetVolume) maior a 27m2 (Exemplo)."
           req.pset: "Qto_SpaceBaseQuantities"
           req.propriedade.nome: "NetVolume"
           req.dado.tipo: "IFCVOLUMEMEASURE"
@@ -6637,9 +6994,11 @@ Ontologia:
         classe: BR.A.Ambiente
         Fatos:
           é.pertencente.a: "BR_Req_de_Ambiente"
+          é.fase: "BR_Fase1"
+          fase: "BR_Fase1"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F1 - Código: C-05 - Objeto: Ambiente - Auditar valor de Código de tipo de ambiente no Programa de Necessidades. (Ver ficha A3.06)."
+          ids.descrição: "Código: C-05 - Objeto: Ambiente - Auditar valor de Código de tipo de ambiente no Programa de Necessidades. (Ver ficha A3.06)."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSPACE"
           ids.parte.de: "IFCRELAGGREGATES"
@@ -6649,7 +7008,7 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_AMB_014"
           ids.nome: "Requisito de Ambiente"
-          req.instrução: "Em Fase: F1 - Código: C-05 - Objeto: Ambiente - Auditar valor de Código de tipo de ambiente no Programa de Necessidades. (Ver ficha A3.06)."
+          req.instrução: "Código: C-05 - Objeto: Ambiente - Auditar valor de Código de tipo de ambiente no Programa de Necessidades. (Ver ficha A3.06)."
           req.pset: "Pset_SpaceCommon"
           req.propriedade.nome: "Reference"
           req.propriedade.tipo: "IFCIDENTIFIER"
@@ -6662,9 +7021,11 @@ Ontologia:
         classe: BR.A.Ambiente
         Fatos:
           é.pertencente.a: "BR_Req_de_Ambiente"
+          é.fase: "BR_Fase2"
+          fase: "BR_Fase2"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F2 - Código: C-05 - Objeto: Ambiente - Auditar valor de Código de tipo de ambiente no Programa de Necessidades. (Ver ficha A3.06)."
+          ids.descrição: "Código: C-05 - Objeto: Ambiente - Auditar valor de Código de tipo de ambiente no Programa de Necessidades. (Ver ficha A3.06)."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSPACE"
           ids.parte.de: "IFCRELAGGREGATES"
@@ -6674,7 +7035,7 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_AMB_015"
           ids.nome: "Requisito de Ambiente"
-          req.instrução: "Em Fase: F2 - Código: C-05 - Objeto: Ambiente - Auditar valor de Código de tipo de ambiente no Programa de Necessidades. (Ver ficha A3.06)."
+          req.instrução: "Código: C-05 - Objeto: Ambiente - Auditar valor de Código de tipo de ambiente no Programa de Necessidades. (Ver ficha A3.06)."
           req.pset: "Pset_SpaceCommon"
           req.propriedade.nome: "Reference"
           req.propriedade.tipo: "IFCIDENTIFIER"
@@ -6687,9 +7048,11 @@ Ontologia:
         classe: BR.A.Ambiente
         Fatos:
           é.pertencente.a: "BR_Req_de_Ambiente"
+          é.fase: "BR_Fase3"
+          fase: "BR_Fase3"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F3 - Código: C-05 - Objeto: Ambiente - Auditar valor de Código de tipo de ambiente no Programa de Necessidades. (Ver ficha A3.06)."
+          ids.descrição: "Código: C-05 - Objeto: Ambiente - Auditar valor de Código de tipo de ambiente no Programa de Necessidades. (Ver ficha A3.06)."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSPACE"
           ids.parte.de: "IFCRELAGGREGATES"
@@ -6699,7 +7062,7 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_AMB_016"
           ids.nome: "Requisito de Ambiente"
-          req.instrução: "Em Fase: F3 - Código: C-05 - Objeto: Ambiente - Auditar valor de Código de tipo de ambiente no Programa de Necessidades. (Ver ficha A3.06)."
+          req.instrução: "Código: C-05 - Objeto: Ambiente - Auditar valor de Código de tipo de ambiente no Programa de Necessidades. (Ver ficha A3.06)."
           req.pset: "Pset_SpaceCommon"
           req.propriedade.nome: "Reference"
           req.propriedade.tipo: "IFCIDENTIFIER"
@@ -6712,9 +7075,11 @@ Ontologia:
         classe: BR.A.Ambiente
         Fatos:
           é.pertencente.a: "BR_Req_de_Ambiente"
+          é.fase: "BR_Fase4"
+          fase: "BR_Fase4"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F4 - Código: C-05 - Objeto: Ambiente - Auditar valor de Código de tipo de ambiente no Programa de Necessidades. (Ver ficha A3.06)."
+          ids.descrição: "Código: C-05 - Objeto: Ambiente - Auditar valor de Código de tipo de ambiente no Programa de Necessidades. (Ver ficha A3.06)."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSPACE"
           ids.parte.de: "IFCRELAGGREGATES"
@@ -6724,7 +7089,7 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_AMB_017"
           ids.nome: "Requisito de Ambiente"
-          req.instrução: "Em Fase: F4 - Código: C-05 - Objeto: Ambiente - Auditar valor de Código de tipo de ambiente no Programa de Necessidades. (Ver ficha A3.06)."
+          req.instrução: "Código: C-05 - Objeto: Ambiente - Auditar valor de Código de tipo de ambiente no Programa de Necessidades. (Ver ficha A3.06)."
           req.pset: "Pset_SpaceCommon"
           req.propriedade.nome: "Reference"
           req.propriedade.tipo: "IFCIDENTIFIER"
@@ -6737,9 +7102,11 @@ Ontologia:
         classe: BR.A.Ambiente
         Fatos:
           é.pertencente.a: "BR_Req_de_Ambiente"
+          é.fase: "BR_Fase5"
+          fase: "BR_Fase5"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F5 - Código: C-05 - Objeto: Ambiente - Auditar valor de Código de tipo de ambiente no Programa de Necessidades. (Ver ficha A3.06)."
+          ids.descrição: "Código: C-05 - Objeto: Ambiente - Auditar valor de Código de tipo de ambiente no Programa de Necessidades. (Ver ficha A3.06)."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSPACE"
           ids.parte.de: "IFCRELAGGREGATES"
@@ -6749,7 +7116,7 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_AMB_018"
           ids.nome: "Requisito de Ambiente"
-          req.instrução: "Em Fase: F5 - Código: C-05 - Objeto: Ambiente - Auditar valor de Código de tipo de ambiente no Programa de Necessidades. (Ver ficha A3.06)."
+          req.instrução: "Código: C-05 - Objeto: Ambiente - Auditar valor de Código de tipo de ambiente no Programa de Necessidades. (Ver ficha A3.06)."
           req.pset: "Pset_SpaceCommon"
           req.propriedade.nome: "Reference"
           req.propriedade.tipo: "IFCIDENTIFIER"
@@ -6762,9 +7129,11 @@ Ontologia:
         classe: BR.A.Ambiente
         Fatos:
           é.pertencente.a: "BR_Req_de_Ambiente"
+          é.fase: "BR_Fase6"
+          fase: "BR_Fase6"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F6 - Código: C-05 - Objeto: Ambiente - Auditar valor de Código de tipo de ambiente no Programa de Necessidades. (Ver ficha A3.06)."
+          ids.descrição: "Código: C-05 - Objeto: Ambiente - Auditar valor de Código de tipo de ambiente no Programa de Necessidades. (Ver ficha A3.06)."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSPACE"
           ids.parte.de: "IFCRELAGGREGATES"
@@ -6774,7 +7143,7 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_AMB_019"
           ids.nome: "Requisito de Ambiente"
-          req.instrução: "Em Fase: F6 - Código: C-05 - Objeto: Ambiente - Auditar valor de Código de tipo de ambiente no Programa de Necessidades. (Ver ficha A3.06)."
+          req.instrução: "Código: C-05 - Objeto: Ambiente - Auditar valor de Código de tipo de ambiente no Programa de Necessidades. (Ver ficha A3.06)."
           req.pset: "Pset_SpaceCommon"
           req.propriedade.nome: "Reference"
           req.propriedade.tipo: "IFCIDENTIFIER"
@@ -6787,9 +7156,11 @@ Ontologia:
         classe: BR.A.Ambiente
         Fatos:
           é.pertencente.a: "BR_Req_de_Ambiente"
+          é.fase: "BR_Fase7"
+          fase: "BR_Fase7"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F7 - Código: C-05 - Objeto: Ambiente - Auditar valor de Código de tipo de ambiente no Programa de Necessidades. (Ver ficha A3.06)."
+          ids.descrição: "Código: C-05 - Objeto: Ambiente - Auditar valor de Código de tipo de ambiente no Programa de Necessidades. (Ver ficha A3.06)."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSPACE"
           ids.parte.de: "IFCRELAGGREGATES"
@@ -6799,7 +7170,7 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_AMB_020"
           ids.nome: "Requisito de Ambiente"
-          req.instrução: "Em Fase: F7 - Código: C-05 - Objeto: Ambiente - Auditar valor de Código de tipo de ambiente no Programa de Necessidades. (Ver ficha A3.06)."
+          req.instrução: "Código: C-05 - Objeto: Ambiente - Auditar valor de Código de tipo de ambiente no Programa de Necessidades. (Ver ficha A3.06)."
           req.pset: "Pset_SpaceCommon"
           req.propriedade.nome: "Reference"
           req.propriedade.tipo: "IFCIDENTIFIER"
@@ -6812,9 +7183,11 @@ Ontologia:
         classe: BR.A.Ambiente
         Fatos:
           é.pertencente.a: "BR_Req_de_Edificação"
+          é.fase: "BR_Fase2"
+          fase: "BR_Fase2"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F2 - Código: C-03 - Objeto: Classificação do Ambiente (ABNT 4A)."
+          ids.descrição: "Código: C-03 - Objeto: Classificação do Ambiente (ABNT 4A)."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSPACE"
           ids.parte.de: "IFCRELAGGREGATES"
@@ -6826,7 +7199,7 @@ Ontologia:
           req.classificação.código: "Regex 4A(\.[0-9]{2})+"
           ids.id: "BIM_BR - RQ_AMB_021"
           ids.nome: "Requisito de Ambiente"
-          req.instrução: "Em Fase: F2 - Código: C-03 - Objeto: Classificação do Ambiente (ABNT 4A)."
+          req.instrução: "Código: C-03 - Objeto: Classificação do Ambiente (ABNT 4A)."
           objeto: "Requisito de Ambiente"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -6835,9 +7208,11 @@ Ontologia:
         classe: BR.A.Ambiente
         Fatos:
           é.pertencente.a: "BR_Req_de_Edificação"
+          é.fase: "BR_Fase3"
+          fase: "BR_Fase3"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F3 - Código: C-03 - Objeto: Classificação do Ambiente (ABNT 4A)."
+          ids.descrição: "Código: C-03 - Objeto: Classificação do Ambiente (ABNT 4A)."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSPACE"
           ids.parte.de: "IFCRELAGGREGATES"
@@ -6849,7 +7224,7 @@ Ontologia:
           req.classificação.código: "Regex 4A(\.[0-9]{2})+"
           ids.id: "BIM_BR - RQ_AMB_022"
           ids.nome: "Requisito de Ambiente"
-          req.instrução: "Em Fase: F3 - Código: C-03 - Objeto: Classificação do Ambiente (ABNT 4A)."
+          req.instrução: "Código: C-03 - Objeto: Classificação do Ambiente (ABNT 4A)."
           objeto: "Requisito de Ambiente"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -6858,9 +7233,11 @@ Ontologia:
         classe: BR.A.Ambiente
         Fatos:
           é.pertencente.a: "BR_Req_de_Edificação"
+          é.fase: "BR_Fase4"
+          fase: "BR_Fase4"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F4 - Código: C-03 - Objeto: Classificação do Ambiente (ABNT 4A)."
+          ids.descrição: "Código: C-03 - Objeto: Classificação do Ambiente (ABNT 4A)."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSPACE"
           ids.parte.de: "IFCRELAGGREGATES"
@@ -6872,7 +7249,7 @@ Ontologia:
           req.classificação.código: "Regex 4A(\.[0-9]{2})+"
           ids.id: "BIM_BR - RQ_AMB_023"
           ids.nome: "Requisito de Ambiente"
-          req.instrução: "Em Fase: F4 - Código: C-03 - Objeto: Classificação do Ambiente (ABNT 4A)."
+          req.instrução: "Código: C-03 - Objeto: Classificação do Ambiente (ABNT 4A)."
           objeto: "Requisito de Ambiente"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -6881,9 +7258,11 @@ Ontologia:
         classe: BR.A.Ambiente
         Fatos:
           é.pertencente.a: "BR_Req_de_Edificação"
+          é.fase: "BR_Fase5"
+          fase: "BR_Fase5"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F5 - Código: C-03 - Objeto: Classificação do Ambiente (ABNT 4A)."
+          ids.descrição: "Código: C-03 - Objeto: Classificação do Ambiente (ABNT 4A)."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSPACE"
           ids.parte.de: "IFCRELAGGREGATES"
@@ -6895,7 +7274,7 @@ Ontologia:
           req.classificação.código: "Regex 4A(\.[0-9]{2})+"
           ids.id: "BIM_BR - RQ_AMB_024"
           ids.nome: "Requisito de Ambiente"
-          req.instrução: "Em Fase: F5 - Código: C-03 - Objeto: Classificação do Ambiente (ABNT 4A)."
+          req.instrução: "Código: C-03 - Objeto: Classificação do Ambiente (ABNT 4A)."
           objeto: "Requisito de Ambiente"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -6904,9 +7283,11 @@ Ontologia:
         classe: BR.A.Ambiente
         Fatos:
           é.pertencente.a: "BR_Req_de_Edificação"
+          é.fase: "BR_Fase6"
+          fase: "BR_Fase6"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F6 - Código: C-03 - Objeto: Classificação do Ambiente (ABNT 4A)."
+          ids.descrição: "Código: C-03 - Objeto: Classificação do Ambiente (ABNT 4A)."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSPACE"
           ids.parte.de: "IFCRELAGGREGATES"
@@ -6918,7 +7299,7 @@ Ontologia:
           req.classificação.código: "Regex 4A(\.[0-9]{2})+"
           ids.id: "BIM_BR - RQ_AMB_025"
           ids.nome: "Requisito de Ambiente"
-          req.instrução: "Em Fase: F6 - Código: C-03 - Objeto: Classificação do Ambiente (ABNT 4A)."
+          req.instrução: "Código: C-03 - Objeto: Classificação do Ambiente (ABNT 4A)."
           objeto: "Requisito de Ambiente"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -6927,9 +7308,11 @@ Ontologia:
         classe: BR.A.Ambiente
         Fatos:
           é.pertencente.a: "BR_Req_de_Edificação"
+          é.fase: "BR_Fase7"
+          fase: "BR_Fase7"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F7 - Código: C-03 - Objeto: Classificação do Ambiente (ABNT 4A)."
+          ids.descrição: "Código: C-03 - Objeto: Classificação do Ambiente (ABNT 4A)."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSPACE"
           ids.parte.de: "IFCRELAGGREGATES"
@@ -6941,7 +7324,7 @@ Ontologia:
           req.classificação.código: "Regex 4A(\.[0-9]{2})+"
           ids.id: "BIM_BR - RQ_AMB_026"
           ids.nome: "Requisito de Ambiente"
-          req.instrução: "Em Fase: F7 - Código: C-03 - Objeto: Classificação do Ambiente (ABNT 4A)."
+          req.instrução: "Código: C-03 - Objeto: Classificação do Ambiente (ABNT 4A)."
           objeto: "Requisito de Ambiente"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -6963,9 +7346,11 @@ Ontologia:
         classe: BR.A.Prédio
         Fatos:
           é.pertencente.a: "BR_Req_de_Edificação"
+          é.fase: "BR_Fase0"
+          fase: "BR_Fase0"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F0 - Código: C-03 - Objeto: Edificação - Nome da edificação ou do conjunto de blocos."
+          ids.descrição: "Código: C-03 - Objeto: Edificação - Nome da edificação ou do conjunto de blocos."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCBUILDING"
           ids.cardinalidade.min: "1"
@@ -6975,7 +7360,7 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_EDI_001"
           ids.nome: "Requisito do Prédio"
-          req.instrução: "Em Fase: F0 - Código: C-03 - Objeto: Edificação - Nome da edificação ou do conjunto de blocos."
+          req.instrução: "Código: C-03 - Objeto: Edificação - Nome da edificação ou do conjunto de blocos."
           objeto: "Requisito do Prédio"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -6984,9 +7369,11 @@ Ontologia:
         classe: BR.A.Prédio
         Fatos:
           é.pertencente.a: "BR_Req_de_Edificação"
+          é.fase: "BR_Fase1"
+          fase: "BR_Fase1"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F1 - Código: C-03 - Objeto: Edificação - Nome da edificação ou do conjunto de blocos."
+          ids.descrição: "Código: C-03 - Objeto: Edificação - Nome da edificação ou do conjunto de blocos."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCBUILDING"
           ids.cardinalidade.min: "1"
@@ -6996,7 +7383,7 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_EDI_002"
           ids.nome: "Requisito do Prédio"
-          req.instrução: "Em Fase: F1 - Código: C-03 - Objeto: Edificação - Nome da edificação ou do conjunto de blocos."
+          req.instrução: "Código: C-03 - Objeto: Edificação - Nome da edificação ou do conjunto de blocos."
           objeto: "Requisito do Prédio"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -7005,9 +7392,11 @@ Ontologia:
         classe: BR.A.Prédio
         Fatos:
           é.pertencente.a: "BR_Req_de_Edificação"
+          é.fase: "BR_Fase2"
+          fase: "BR_Fase2"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F2 - Código: C-03 - Objeto: Edificação - Nome da edificação ou do conjunto de blocos."
+          ids.descrição: "Código: C-03 - Objeto: Edificação - Nome da edificação ou do conjunto de blocos."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCBUILDING"
           ids.cardinalidade.min: "1"
@@ -7017,7 +7406,7 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_EDI_003"
           ids.nome: "Requisito do Prédio"
-          req.instrução: "Em Fase: F2 - Código: C-03 - Objeto: Edificação - Nome da edificação ou do conjunto de blocos."
+          req.instrução: "Código: C-03 - Objeto: Edificação - Nome da edificação ou do conjunto de blocos."
           objeto: "Requisito do Prédio"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -7026,9 +7415,11 @@ Ontologia:
         classe: BR.A.Prédio
         Fatos:
           é.pertencente.a: "BR_Req_de_Edificação"
+          é.fase: "BR_Fase3"
+          fase: "BR_Fase3"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F3 - Código: C-03 - Objeto: Edificação - Nome da edificação ou do conjunto de blocos."
+          ids.descrição: "Código: C-03 - Objeto: Edificação - Nome da edificação ou do conjunto de blocos."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCBUILDING"
           ids.cardinalidade.min: "1"
@@ -7038,7 +7429,7 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_EDI_004"
           ids.nome: "Requisito do Prédio"
-          req.instrução: "Em Fase: F3 - Código: C-03 - Objeto: Edificação - Nome da edificação ou do conjunto de blocos."
+          req.instrução: "Código: C-03 - Objeto: Edificação - Nome da edificação ou do conjunto de blocos."
           objeto: "Requisito do Prédio"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -7047,9 +7438,11 @@ Ontologia:
         classe: BR.A.Prédio
         Fatos:
           é.pertencente.a: "BR_Req_de_Edificação"
+          é.fase: "BR_Fase4"
+          fase: "BR_Fase4"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F4 - Código: C-03 - Objeto: Edificação - Nome da edificação ou do conjunto de blocos."
+          ids.descrição: "Código: C-03 - Objeto: Edificação - Nome da edificação ou do conjunto de blocos."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCBUILDING"
           ids.cardinalidade.min: "1"
@@ -7059,7 +7452,7 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_EDI_006"
           ids.nome: "Requisito do Prédio"
-          req.instrução: "Em Fase: F4 - Código: C-03 - Objeto: Edificação - Nome da edificação ou do conjunto de blocos."
+          req.instrução: "Código: C-03 - Objeto: Edificação - Nome da edificação ou do conjunto de blocos."
           objeto: "Requisito do Prédio"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -7068,9 +7461,11 @@ Ontologia:
         classe: BR.A.Prédio
         Fatos:
           é.pertencente.a: "BR_Req_de_Edificação"
+          é.fase: "BR_Fase5"
+          fase: "BR_Fase5"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F5 - Código: C-03 - Objeto: Edificação - Nome da edificação ou do conjunto de blocos."
+          ids.descrição: "Código: C-03 - Objeto: Edificação - Nome da edificação ou do conjunto de blocos."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCBUILDING"
           ids.cardinalidade.min: "1"
@@ -7080,7 +7475,7 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_EDI_008"
           ids.nome: "Requisito do Prédio"
-          req.instrução: "Em Fase: F5 - Código: C-03 - Objeto: Edificação - Nome da edificação ou do conjunto de blocos."
+          req.instrução: "Código: C-03 - Objeto: Edificação - Nome da edificação ou do conjunto de blocos."
           objeto: "Requisito do Prédio"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -7089,9 +7484,11 @@ Ontologia:
         classe: BR.A.Prédio
         Fatos:
           é.pertencente.a: "BR_Req_de_Edificação"
+          é.fase: "BR_Fase6"
+          fase: "BR_Fase6"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F6 - Código: C-03 - Objeto: Edificação - Nome da edificação ou do conjunto de blocos."
+          ids.descrição: "Código: C-03 - Objeto: Edificação - Nome da edificação ou do conjunto de blocos."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCBUILDING"
           ids.cardinalidade.min: "1"
@@ -7101,7 +7498,7 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_EDI_010"
           ids.nome: "Requisito do Prédio"
-          req.instrução: "Em Fase: F6 - Código: C-03 - Objeto: Edificação - Nome da edificação ou do conjunto de blocos."
+          req.instrução: "Código: C-03 - Objeto: Edificação - Nome da edificação ou do conjunto de blocos."
           objeto: "Requisito do Prédio"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -7110,9 +7507,11 @@ Ontologia:
         classe: BR.A.Prédio
         Fatos:
           é.pertencente.a: "BR_Req_de_Edificação"
+          é.fase: "BR_Fase7"
+          fase: "BR_Fase7"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F7 - Código: C-03 - Objeto: Edificação - Nome da edificação ou do conjunto de blocos."
+          ids.descrição: "Código: C-03 - Objeto: Edificação - Nome da edificação ou do conjunto de blocos."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCBUILDING"
           ids.cardinalidade.min: "1"
@@ -7122,7 +7521,7 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_EDI_012"
           ids.nome: "Requisito do Prédio"
-          req.instrução: "Em Fase: F7 - Código: C-03 - Objeto: Edificação - Nome da edificação ou do conjunto de blocos."
+          req.instrução: "Código: C-03 - Objeto: Edificação - Nome da edificação ou do conjunto de blocos."
           objeto: "Requisito do Prédio"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -7131,9 +7530,11 @@ Ontologia:
         classe: BR.A.Prédio
         Fatos:
           é.pertencente.a: "BR_Req_de_Edificação"
+          é.fase: "BR_Fase3"
+          fase: "BR_Fase3"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F3 - Código: C-03 - Objeto: Edificação - Elevação do prédio."
+          ids.descrição: "Código: C-03 - Objeto: Edificação - Elevação do prédio."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCBUILDING"
           ids.cardinalidade.min: "1"
@@ -7143,7 +7544,7 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_EDI_005"
           ids.nome: "Requisito do Prédio"
-          req.instrução: "Em Fase: F3 - Código: C-03 - Objeto: Edificação - Elevação do prédio."
+          req.instrução: "Código: C-03 - Objeto: Edificação - Elevação do prédio."
           objeto: "Requisito do Prédio"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -7152,9 +7553,11 @@ Ontologia:
         classe: BR.A.Prédio
         Fatos:
           é.pertencente.a: "BR_Req_de_Edificação"
+          é.fase: "BR_Fase4"
+          fase: "BR_Fase4"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F4 - Código: C-03 - Objeto: Edificação - Elevação do prédio."
+          ids.descrição: "Código: C-03 - Objeto: Edificação - Elevação do prédio."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCBUILDING"
           ids.cardinalidade.min: "1"
@@ -7164,7 +7567,7 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_EDI_007"
           ids.nome: "Requisito do Prédio"
-          req.instrução: "Em Fase: F4 - Código: C-03 - Objeto: Edificação - Elevação do prédio."
+          req.instrução: "Código: C-03 - Objeto: Edificação - Elevação do prédio."
           objeto: "Requisito do Prédio"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -7173,9 +7576,11 @@ Ontologia:
         classe: BR.A.Prédio
         Fatos:
           é.pertencente.a: "BR_Req_de_Edificação"
+          é.fase: "BR_Fase5"
+          fase: "BR_Fase5"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F5 - Código: C-03 - Objeto: Edificação - Elevação do prédio."
+          ids.descrição: "Código: C-03 - Objeto: Edificação - Elevação do prédio."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCBUILDING"
           ids.cardinalidade.min: "1"
@@ -7185,7 +7590,7 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_EDI_009"
           ids.nome: "Requisito do Prédio"
-          req.instrução: "Em Fase: F5 - Código: C-03 - Objeto: Edificação - Elevação do prédio."
+          req.instrução: "Código: C-03 - Objeto: Edificação - Elevação do prédio."
           objeto: "Requisito do Prédio"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -7194,9 +7599,11 @@ Ontologia:
         classe: BR.A.Prédio
         Fatos:
           é.pertencente.a: "BR_Req_de_Edificação"
+          é.fase: "BR_Fase6"
+          fase: "BR_Fase6"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F6 - Código: C-03 - Objeto: Edificação - Elevação do prédio."
+          ids.descrição: "Código: C-03 - Objeto: Edificação - Elevação do prédio."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCBUILDING"
           ids.cardinalidade.min: "1"
@@ -7206,7 +7613,7 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_EDI_011"
           ids.nome: "Requisito do Prédio"
-          req.instrução: "Em Fase: F6 - Código: C-03 - Objeto: Edificação - Elevação do prédio."
+          req.instrução: "Código: C-03 - Objeto: Edificação - Elevação do prédio."
           objeto: "Requisito do Prédio"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -7215,9 +7622,11 @@ Ontologia:
         classe: BR.A.Prédio
         Fatos:
           é.pertencente.a: "BR_Req_de_Edificação"
+          é.fase: "BR_Fase7"
+          fase: "BR_Fase7"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F7 - Código: C-03 - Objeto: Edificação - Elevação do prédio."
+          ids.descrição: "Código: C-03 - Objeto: Edificação - Elevação do prédio."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCBUILDING"
           ids.cardinalidade.min: "1"
@@ -7227,7 +7636,7 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_EDI_013"
           ids.nome: "Requisito do Prédio"
-          req.instrução: "Em Fase: F7 - Código: C-03 - Objeto: Edificação - Elevação do prédio."
+          req.instrução: "Código: C-03 - Objeto: Edificação - Elevação do prédio."
           objeto: "Requisito do Prédio"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -7236,9 +7645,11 @@ Ontologia:
         classe: BR.A.Prédio
         Fatos:
           é.pertencente.a: "BR_Req_de_Edificação"
+          é.fase: "BR_Fase1"
+          fase: "BR_Fase1"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F1 - Código: C-03 - Objeto: Classificação do Prédio (ABNT 4U)."
+          ids.descrição: "Código: C-03 - Objeto: Classificação do Prédio (ABNT 4U)."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCBUILDING"
           ids.cardinalidade.min: "1"
@@ -7248,7 +7659,7 @@ Ontologia:
           req.classificação.código: "Regex [0-9]{1,6}"
           ids.id: "BIM_BR - RQ_EDI_014"
           ids.nome: "Requisito do Prédio"
-          req.instrução: "Em Fase: F1 - Código: C-03 - Objeto: Classificação do Prédio (ABNT 4U)."
+          req.instrução: "Código: C-03 - Objeto: Classificação do Prédio (ABNT 4U)."
           objeto: "Requisito do Prédio"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -7257,9 +7668,11 @@ Ontologia:
         classe: BR.A.Prédio
         Fatos:
           é.pertencente.a: "BR_Req_de_Edificação"
+          é.fase: "BR_Fase2"
+          fase: "BR_Fase2"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F2 - Código: C-03 - Objeto: Classificação do Prédio (ABNT 4U)."
+          ids.descrição: "Código: C-03 - Objeto: Classificação do Prédio (ABNT 4U)."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCBUILDING"
           ids.cardinalidade.min: "1"
@@ -7269,7 +7682,7 @@ Ontologia:
           req.classificação.código: "Regex 4U(\.[0-9]{2})+"
           ids.id: "BIM_BR - RQ_EDI_015"
           ids.nome: "Requisito do Prédio"
-          req.instrução: "Em Fase: F2 - Código: C-03 - Objeto: Classificação do Prédio (ABNT 4U)."
+          req.instrução: "Código: C-03 - Objeto: Classificação do Prédio (ABNT 4U)."
           objeto: "Requisito do Prédio"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -7278,9 +7691,11 @@ Ontologia:
         classe: BR.A.Prédio
         Fatos:
           é.pertencente.a: "BR_Req_de_Edificação"
+          é.fase: "BR_Fase3"
+          fase: "BR_Fase3"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F3 - Código: C-03 - Objeto: Classificação do Prédio (ABNT 4U)."
+          ids.descrição: "Código: C-03 - Objeto: Classificação do Prédio (ABNT 4U)."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCBUILDING"
           ids.cardinalidade.min: "1"
@@ -7290,7 +7705,7 @@ Ontologia:
           req.classificação.código: "Regex 4U(\.[0-9]{2})+"
           ids.id: "BIM_BR - RQ_EDI_016"
           ids.nome: "Requisito do Prédio"
-          req.instrução: "Em Fase: F3 - Código: C-03 - Objeto: Classificação do Prédio (ABNT 4U)."
+          req.instrução: "Código: C-03 - Objeto: Classificação do Prédio (ABNT 4U)."
           objeto: "Requisito do Prédio"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -7299,9 +7714,11 @@ Ontologia:
         classe: BR.A.Prédio
         Fatos:
           é.pertencente.a: "BR_Req_de_Edificação"
+          é.fase: "BR_Fase4"
+          fase: "BR_Fase4"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F4 - Código: C-03 - Objeto: Classificação do Prédio (ABNT 4U)."
+          ids.descrição: "Código: C-03 - Objeto: Classificação do Prédio (ABNT 4U)."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCBUILDING"
           ids.cardinalidade.min: "1"
@@ -7311,7 +7728,7 @@ Ontologia:
           req.classificação.código: "Regex 4U(\.[0-9]{2})+"
           ids.id: "BIM_BR - RQ_EDI_017"
           ids.nome: "Requisito do Prédio"
-          req.instrução: "Em Fase: F4 - Código: C-03 - Objeto: Classificação do Prédio (ABNT 4U)."
+          req.instrução: "Código: C-03 - Objeto: Classificação do Prédio (ABNT 4U)."
           objeto: "Requisito do Prédio"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -7320,9 +7737,11 @@ Ontologia:
         classe: BR.A.Prédio
         Fatos:
           é.pertencente.a: "BR_Req_de_Edificação"
+          é.fase: "BR_Fase5"
+          fase: "BR_Fase5"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F5 - Código: C-03 - Objeto: Classificação do Prédio (ABNT 4U)."
+          ids.descrição: "Código: C-03 - Objeto: Classificação do Prédio (ABNT 4U)."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCBUILDING"
           ids.cardinalidade.min: "1"
@@ -7332,7 +7751,7 @@ Ontologia:
           req.classificação.código: "Regex 4U(\.[0-9]{2})+"
           ids.id: "BIM_BR - RQ_EDI_018"
           ids.nome: "Requisito do Prédio"
-          req.instrução: "Em Fase: F5 - Código: C-03 - Objeto: Classificação do Prédio (ABNT 4U)."
+          req.instrução: "Código: C-03 - Objeto: Classificação do Prédio (ABNT 4U)."
           objeto: "Requisito do Prédio"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -7341,9 +7760,11 @@ Ontologia:
         classe: BR.A.Prédio
         Fatos:
           é.pertencente.a: "BR_Req_de_Edificação"
+          é.fase: "BR_Fase6"
+          fase: "BR_Fase6"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F6 - Código: C-03 - Objeto: Classificação do Prédio (ABNT 4U)."
+          ids.descrição: "Código: C-03 - Objeto: Classificação do Prédio (ABNT 4U)."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCBUILDING"
           ids.cardinalidade.min: "1"
@@ -7353,7 +7774,7 @@ Ontologia:
           req.classificação.código: "Regex 4U(\.[0-9]{2})+"
           ids.id: "BIM_BR - RQ_EDI_019"
           ids.nome: "Requisito do Prédio"
-          req.instrução: "Em Fase: F6 - Código: C-03 - Objeto: Classificação do Prédio (ABNT 4U)."
+          req.instrução: "Código: C-03 - Objeto: Classificação do Prédio (ABNT 4U)."
           objeto: "Requisito do Prédio"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -7362,9 +7783,11 @@ Ontologia:
         classe: BR.A.Prédio
         Fatos:
           é.pertencente.a: "BR_Req_de_Edificação"
+          é.fase: "BR_Fase7"
+          fase: "BR_Fase7"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F7 - Código: C-03 - Objeto: Classificação do Prédio (ABNT 4U)."
+          ids.descrição: "Código: C-03 - Objeto: Classificação do Prédio (ABNT 4U)."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCBUILDING"
           ids.cardinalidade.min: "1"
@@ -7374,7 +7797,7 @@ Ontologia:
           req.classificação.código: "Regex 4U(\.[0-9]{2})+"
           ids.id: "BIM_BR - RQ_EDI_020"
           ids.nome: "Requisito do Prédio"
-          req.instrução: "Em Fase: F7 - Código: C-03 - Objeto: Classificação do Prédio (ABNT 4U)."
+          req.instrução: "Código: C-03 - Objeto: Classificação do Prédio (ABNT 4U)."
           objeto: "Requisito do Prédio"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -7383,9 +7806,11 @@ Ontologia:
         classe: BR.A.Prédio
         Fatos:
           é.pertencente.a: "BR_Req_de_Edificação"
+          é.fase: "BR_Fase0"
+          fase: "BR_Fase0"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F0 - Código: C-03 - Objeto: Edificação - Uso do prédio e valores possíveis da ABNT 4U."
+          ids.descrição: "Código: C-03 - Objeto: Edificação - Uso do prédio e valores possíveis da ABNT 4U."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCBUILDING"
           ids.cardinalidade.min: "1"
@@ -7395,7 +7820,7 @@ Ontologia:
           req.classificação.código: "Regex 4U(\.[0-9]{2})+"
           ids.id: "BIM_BR - RQ_EDI_021"
           ids.nome: "Requisito do Prédio"
-          req.instrução: "Em Fase: F0 - Código: C-03 - Objeto: Edificação - Uso do prédio e valores possíveis da ABNT 4U."
+          req.instrução: "Código: C-03 - Objeto: Edificação - Uso do prédio e valores possíveis da ABNT 4U."
           req.pset: "Pset_BuildingCommon"
           req.propriedade.nome: "OccupancyType"
           req.propriedade.tipo: "IFCLABEL"
@@ -7408,9 +7833,11 @@ Ontologia:
         classe: BR.A.Prédio
         Fatos:
           é.pertencente.a: "BR_Req_de_Edificação"
+          é.fase: "BR_Fase1"
+          fase: "BR_Fase1"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F1 - Código: C-03 - Objeto: Edificação - Uso do prédio e valores possíveis da ABNT 4U."
+          ids.descrição: "Código: C-03 - Objeto: Edificação - Uso do prédio e valores possíveis da ABNT 4U."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCBUILDING"
           ids.cardinalidade.min: "1"
@@ -7420,7 +7847,7 @@ Ontologia:
           req.classificação.código: "Regex 4U(\.[0-9]{2})+"
           ids.id: "BIM_BR - RQ_EDI_022"
           ids.nome: "Requisito do Prédio"
-          req.instrução: "Em Fase: F1 - Código: C-03 - Objeto: Edificação - Uso do prédio e valores possíveis da ABNT 4U."
+          req.instrução: "Código: C-03 - Objeto: Edificação - Uso do prédio e valores possíveis da ABNT 4U."
           req.pset: "Pset_BuildingCommon"
           req.propriedade.nome: "OccupancyType"
           req.propriedade.tipo: "IFCLABEL"
@@ -7433,9 +7860,11 @@ Ontologia:
         classe: BR.A.Prédio
         Fatos:
           é.pertencente.a: "BR_Req_de_Edificação"
+          é.fase: "BR_Fase2"
+          fase: "BR_Fase2"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F2 - Código: C-03 - Objeto: Edificação - Uso do prédio e valores possíveis da ABNT 4U."
+          ids.descrição: "Código: C-03 - Objeto: Edificação - Uso do prédio e valores possíveis da ABNT 4U."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCBUILDING"
           ids.cardinalidade.min: "1"
@@ -7445,7 +7874,7 @@ Ontologia:
           req.classificação.código: "Regex 4U(\.[0-9]{2})+"
           ids.id: "BIM_BR - RQ_EDI_023"
           ids.nome: "Requisito do Prédio"
-          req.instrução: "Em Fase: F2 - Código: C-03 - Objeto: Edificação - Uso do prédio e valores possíveis da ABNT 4U."
+          req.instrução: "Código: C-03 - Objeto: Edificação - Uso do prédio e valores possíveis da ABNT 4U."
           req.pset: "Pset_BuildingCommon"
           req.propriedade.nome: "OccupancyType"
           req.propriedade.tipo: "IFCLABEL"
@@ -7458,9 +7887,11 @@ Ontologia:
         classe: BR.A.Prédio
         Fatos:
           é.pertencente.a: "BR_Req_de_Edificação"
+          é.fase: "BR_Fase3"
+          fase: "BR_Fase3"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F3 - Código: C-03 - Objeto: Edificação - Uso do prédio e valores possíveis da ABNT 4U."
+          ids.descrição: "Código: C-03 - Objeto: Edificação - Uso do prédio e valores possíveis da ABNT 4U."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCBUILDING"
           ids.cardinalidade.min: "1"
@@ -7470,7 +7901,7 @@ Ontologia:
           req.classificação.código: "Regex 4U(\.[0-9]{2})+"
           ids.id: "BIM_BR - RQ_EDI_024"
           ids.nome: "Requisito do Prédio"
-          req.instrução: "Em Fase: F3 - Código: C-03 - Objeto: Edificação - Uso do prédio e valores possíveis da ABNT 4U."
+          req.instrução: "Código: C-03 - Objeto: Edificação - Uso do prédio e valores possíveis da ABNT 4U."
           req.pset: "Pset_BuildingCommon"
           req.propriedade.nome: "OccupancyType"
           req.propriedade.tipo: "IFCLABEL"
@@ -7483,9 +7914,11 @@ Ontologia:
         classe: BR.A.Prédio
         Fatos:
           é.pertencente.a: "BR_Req_de_Edificação"
+          é.fase: "BR_Fase4"
+          fase: "BR_Fase4"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F4 - Código: C-03 - Objeto: Edificação - Uso do prédio e valores possíveis da ABNT 4U."
+          ids.descrição: "Código: C-03 - Objeto: Edificação - Uso do prédio e valores possíveis da ABNT 4U."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCBUILDING"
           ids.cardinalidade.min: "1"
@@ -7495,7 +7928,7 @@ Ontologia:
           req.classificação.código: "Regex 4U(\.[0-9]{2})+"
           ids.id: "BIM_BR - RQ_EDI_025"
           ids.nome: "Requisito do Prédio"
-          req.instrução: "Em Fase: F4 - Código: C-03 - Objeto: Edificação - Uso do prédio e valores possíveis da ABNT 4U."
+          req.instrução: "Código: C-03 - Objeto: Edificação - Uso do prédio e valores possíveis da ABNT 4U."
           req.pset: "Pset_BuildingCommon"
           req.propriedade.nome: "OccupancyType"
           req.propriedade.tipo: "IFCLABEL"
@@ -7508,9 +7941,11 @@ Ontologia:
         classe: BR.A.Prédio
         Fatos:
           é.pertencente.a: "BR_Req_de_Edificação"
+          é.fase: "BR_Fase5"
+          fase: "BR_Fase5"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F5 - Código: C-03 - Objeto: Edificação - Uso do prédio e valores possíveis da ABNT 4U."
+          ids.descrição: "Código: C-03 - Objeto: Edificação - Uso do prédio e valores possíveis da ABNT 4U."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCBUILDING"
           ids.cardinalidade.min: "1"
@@ -7520,7 +7955,7 @@ Ontologia:
           req.classificação.código: "Regex 4U(\.[0-9]{2})+"
           ids.id: "BIM_BR - RQ_EDI_026"
           ids.nome: "Requisito do Prédio"
-          req.instrução: "Em Fase: F5 - Código: C-03 - Objeto: Edificação - Uso do prédio e valores possíveis da ABNT 4U."
+          req.instrução: "Código: C-03 - Objeto: Edificação - Uso do prédio e valores possíveis da ABNT 4U."
           req.pset: "Pset_BuildingCommon"
           req.propriedade.nome: "OccupancyType"
           req.propriedade.tipo: "IFCLABEL"
@@ -7533,9 +7968,11 @@ Ontologia:
         classe: BR.A.Prédio
         Fatos:
           é.pertencente.a: "BR_Req_de_Edificação"
+          é.fase: "BR_Fase6"
+          fase: "BR_Fase6"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F6 - Código: C-03 - Objeto: Edificação - Uso do prédio e valores possíveis da ABNT 4U."
+          ids.descrição: "Código: C-03 - Objeto: Edificação - Uso do prédio e valores possíveis da ABNT 4U."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCBUILDING"
           ids.cardinalidade.min: "1"
@@ -7545,7 +7982,7 @@ Ontologia:
           req.classificação.código: "Regex 4U(\.[0-9]{2})+"
           ids.id: "BIM_BR - RQ_EDI_027"
           ids.nome: "Requisito do Prédio"
-          req.instrução: "Em Fase: F6 - Código: C-03 - Objeto: Edificação - Uso do prédio e valores possíveis da ABNT 4U."
+          req.instrução: "Código: C-03 - Objeto: Edificação - Uso do prédio e valores possíveis da ABNT 4U."
           req.pset: "Pset_BuildingCommon"
           req.propriedade.nome: "OccupancyType"
           req.propriedade.tipo: "IFCLABEL"
@@ -7558,9 +7995,11 @@ Ontologia:
         classe: BR.A.Prédio
         Fatos:
           é.pertencente.a: "BR_Req_de_Edificação"
+          é.fase: "BR_Fase7"
+          fase: "BR_Fase7"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F7 - Código: C-03 - Objeto: Edificação - Uso do prédio e valores possíveis da ABNT 4U."
+          ids.descrição: "Código: C-03 - Objeto: Edificação - Uso do prédio e valores possíveis da ABNT 4U."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCBUILDING"
           ids.cardinalidade.min: "1"
@@ -7570,7 +8009,7 @@ Ontologia:
           req.classificação.código: "Regex 4U(\.[0-9]{2})+"
           ids.id: "BIM_BR - RQ_EDI_028"
           ids.nome: "Requisito do Prédio"
-          req.instrução: "Em Fase: F7 - Código: C-03 - Objeto: Edificação - Uso do prédio e valores possíveis da ABNT 4U."
+          req.instrução: "Código: C-03 - Objeto: Edificação - Uso do prédio e valores possíveis da ABNT 4U."
           req.pset: "Pset_BuildingCommon"
           req.propriedade.nome: "OccupancyType"
           req.propriedade.tipo: "IFCLABEL"
@@ -7598,9 +8037,11 @@ Ontologia:
         classe: BR.A.Prédio.Pavimento
         Fatos:
           é.pertencente.a: "BR_Req_de_Pavimento"
+          é.fase: "BR_Fase0"
+          fase: "BR_Fase0"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F0 - Código: C-04 - Objeto: Pavimento - Cota real."
+          ids.descrição: "Código: C-04 - Objeto: Pavimento - Cota real."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCBUILDINGSTOREY"
           ids.cardinalidade.min: "1"
@@ -7610,7 +8051,7 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_PAV_001"
           ids.nome: "Requisito do Pavimento"
-          req.instrução: "Em Fase: F0 - Código: C-04 - Objeto: Pavimento - Cota real."
+          req.instrução: "Código: C-04 - Objeto: Pavimento - Cota real."
           objeto: "Requisito do Pavimento"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -7619,9 +8060,11 @@ Ontologia:
         classe: BR.A.Prédio.Pavimento
         Fatos:
           é.pertencente.a: "BR_Req_de_Pavimento"
+          é.fase: "BR_Fase1"
+          fase: "BR_Fase1"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F1 - Código: C-04 - Objeto: Pavimento - Cota real."
+          ids.descrição: "Código: C-04 - Objeto: Pavimento - Cota real."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCBUILDINGSTOREY"
           ids.cardinalidade.min: "1"
@@ -7631,7 +8074,7 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_PAV_002"
           ids.nome: "Requisito do Pavimento"
-          req.instrução: "Em Fase: F1 - Código: C-04 - Objeto: Pavimento - Cota real."
+          req.instrução: "Código: C-04 - Objeto: Pavimento - Cota real."
           objeto: "Requisito do Pavimento"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -7640,9 +8083,11 @@ Ontologia:
         classe: BR.A.Prédio.Pavimento
         Fatos:
           é.pertencente.a: "BR_Req_de_Pavimento"
+          é.fase: "BR_Fase2"
+          fase: "BR_Fase2"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F2 - Código: C-04 - Objeto: Pavimento - Cota real."
+          ids.descrição: "Código: C-04 - Objeto: Pavimento - Cota real."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCBUILDINGSTOREY"
           ids.cardinalidade.min: "1"
@@ -7652,7 +8097,7 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_PAV_003"
           ids.nome: "Requisito do Pavimento"
-          req.instrução: "Em Fase: F2 - Código: C-04 - Objeto: Pavimento - Cota real."
+          req.instrução: "Código: C-04 - Objeto: Pavimento - Cota real."
           objeto: "Requisito do Pavimento"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -7661,9 +8106,11 @@ Ontologia:
         classe: BR.A.Prédio.Pavimento
         Fatos:
           é.pertencente.a: "BR_Req_de_Pavimento"
+          é.fase: "BR_Fase3"
+          fase: "BR_Fase3"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F3 - Código: C-04 - Objeto: Pavimento - Cota real."
+          ids.descrição: "Código: C-04 - Objeto: Pavimento - Cota real."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCBUILDINGSTOREY"
           ids.cardinalidade.min: "1"
@@ -7673,7 +8120,7 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_PAV_004"
           ids.nome: "Requisito do Pavimento"
-          req.instrução: "Em Fase: F3 - Código: C-04 - Objeto: Pavimento - Cota real."
+          req.instrução: "Código: C-04 - Objeto: Pavimento - Cota real."
           objeto: "Requisito do Pavimento"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -7682,9 +8129,11 @@ Ontologia:
         classe: BR.A.Prédio.Pavimento
         Fatos:
           é.pertencente.a: "BR_Req_de_Pavimento"
+          é.fase: "BR_Fase4"
+          fase: "BR_Fase4"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F4 - Código: C-04 - Objeto: Pavimento - Cota real."
+          ids.descrição: "Código: C-04 - Objeto: Pavimento - Cota real."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCBUILDINGSTOREY"
           ids.cardinalidade.min: "1"
@@ -7694,7 +8143,7 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_PAV_005"
           ids.nome: "Requisito do Pavimento"
-          req.instrução: "Em Fase: F4 - Código: C-04 - Objeto: Pavimento - Cota real."
+          req.instrução: "Código: C-04 - Objeto: Pavimento - Cota real."
           objeto: "Requisito do Pavimento"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -7703,9 +8152,11 @@ Ontologia:
         classe: BR.A.Prédio.Pavimento
         Fatos:
           é.pertencente.a: "BR_Req_de_Pavimento"
+          é.fase: "BR_Fase5"
+          fase: "BR_Fase5"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F5 - Código: C-04 - Objeto: Pavimento - Cota real."
+          ids.descrição: "Código: C-04 - Objeto: Pavimento - Cota real."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCBUILDINGSTOREY"
           ids.cardinalidade.min: "1"
@@ -7715,7 +8166,7 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_PAV_006"
           ids.nome: "Requisito do Pavimento"
-          req.instrução: "Em Fase: F5 - Código: C-04 - Objeto: Pavimento - Cota real."
+          req.instrução: "Código: C-04 - Objeto: Pavimento - Cota real."
           objeto: "Requisito do Pavimento"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -7724,9 +8175,11 @@ Ontologia:
         classe: BR.A.Prédio.Pavimento
         Fatos:
           é.pertencente.a: "BR_Req_de_Pavimento"
+          é.fase: "BR_Fase6"
+          fase: "BR_Fase6"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F6 - Código: C-04 - Objeto: Pavimento - Cota real."
+          ids.descrição: "Código: C-04 - Objeto: Pavimento - Cota real."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCBUILDINGSTOREY"
           ids.cardinalidade.min: "1"
@@ -7736,7 +8189,7 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_PAV_007"
           ids.nome: "Requisito do Pavimento"
-          req.instrução: "Em Fase: F6 - Código: C-04 - Objeto: Pavimento - Cota real."
+          req.instrução: "Código: C-04 - Objeto: Pavimento - Cota real."
           objeto: "Requisito do Pavimento"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -7745,9 +8198,11 @@ Ontologia:
         classe: BR.A.Prédio.Pavimento
         Fatos:
           é.pertencente.a: "BR_Req_de_Pavimento"
+          é.fase: "BR_Fase7"
+          fase: "BR_Fase7"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F7 - Código: C-04 - Objeto: Pavimento - Cota real."
+          ids.descrição: "Código: C-04 - Objeto: Pavimento - Cota real."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCBUILDINGSTOREY"
           ids.cardinalidade.min: "1"
@@ -7757,7 +8212,7 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_PAV_008"
           ids.nome: "Requisito do Pavimento"
-          req.instrução: "Em Fase: F7 - Código: C-04 - Objeto: Pavimento - Cota real."
+          req.instrução: "Código: C-04 - Objeto: Pavimento - Cota real."
           objeto: "Requisito do Pavimento"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -7766,9 +8221,11 @@ Ontologia:
         classe: BR.A.Prédio.Pavimento
         Fatos:
           é.pertencente.a: "BR_Req_de_Pavimento"
+          é.fase: "BR_Fase0"
+          fase: "BR_Fase0"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F0 - Código: C-04 - Objeto: Pavimento - Nome definido com controle de Regex."
+          ids.descrição: "Código: C-04 - Objeto: Pavimento - Nome definido com controle de Regex."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCBUILDINGSTOREY"
           ids.cardinalidade.min: "1"
@@ -7778,7 +8235,7 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_PAV_009"
           ids.nome: "Requisito do Pavimento"
-          req.instrução: "Em Fase: F0 - Código: C-04 - Objeto: Pavimento - Nome definido com controle de Regex."
+          req.instrução: "Código: C-04 - Objeto: Pavimento - Nome definido com controle de Regex."
           objeto: "Requisito do Pavimento"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -7787,9 +8244,11 @@ Ontologia:
         classe: BR.A.Prédio.Pavimento
         Fatos:
           é.pertencente.a: "BR_Req_de_Pavimento"
+          é.fase: "BR_Fase1"
+          fase: "BR_Fase1"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F1 - Código: C-04 - Objeto: Pavimento - Nome definido com controle de Regex."
+          ids.descrição: "Código: C-04 - Objeto: Pavimento - Nome definido com controle de Regex."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCBUILDINGSTOREY"
           ids.cardinalidade.min: "1"
@@ -7799,7 +8258,7 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_PAV_010"
           ids.nome: "Requisito do Pavimento"
-          req.instrução: "Em Fase: F1 - Código: C-04 - Objeto: Pavimento - Nome definido com controle de Regex."
+          req.instrução: "Código: C-04 - Objeto: Pavimento - Nome definido com controle de Regex."
           objeto: "Requisito do Pavimento"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -7808,9 +8267,11 @@ Ontologia:
         classe: BR.A.Prédio.Pavimento
         Fatos:
           é.pertencente.a: "BR_Req_de_Pavimento"
+          é.fase: "BR_Fase2"
+          fase: "BR_Fase2"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F2 - Código: C-04 - Objeto: Pavimento - Nome definido com controle de Regex."
+          ids.descrição: "Código: C-04 - Objeto: Pavimento - Nome definido com controle de Regex."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCBUILDINGSTOREY"
           ids.cardinalidade.min: "1"
@@ -7820,7 +8281,7 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_PAV_011"
           ids.nome: "Requisito do Pavimento"
-          req.instrução: "Em Fase: F2 - Código: C-04 - Objeto: Pavimento - Nome definido com controle de Regex."
+          req.instrução: "Código: C-04 - Objeto: Pavimento - Nome definido com controle de Regex."
           objeto: "Requisito do Pavimento"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -7829,9 +8290,11 @@ Ontologia:
         classe: BR.A.Prédio.Pavimento
         Fatos:
           é.pertencente.a: "BR_Req_de_Pavimento"
+          é.fase: "BR_Fase3"
+          fase: "BR_Fase3"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F3 - Código: C-04 - Objeto: Pavimento - Nome definido com controle de Regex."
+          ids.descrição: "Código: C-04 - Objeto: Pavimento - Nome definido com controle de Regex."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCBUILDINGSTOREY"
           ids.cardinalidade.min: "1"
@@ -7841,7 +8304,7 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_PAV_012"
           ids.nome: "Requisito do Pavimento"
-          req.instrução: "Em Fase: F3 - Código: C-04 - Objeto: Pavimento - Nome definido com controle de Regex."
+          req.instrução: "Código: C-04 - Objeto: Pavimento - Nome definido com controle de Regex."
           objeto: "Requisito do Pavimento"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -7850,9 +8313,11 @@ Ontologia:
         classe: BR.A.Prédio.Pavimento
         Fatos:
           é.pertencente.a: "BR_Req_de_Pavimento"
+          é.fase: "BR_Fase4"
+          fase: "BR_Fase4"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F4 - Código: C-04 - Objeto: Pavimento - Nome definido com controle de Regex."
+          ids.descrição: "Código: C-04 - Objeto: Pavimento - Nome definido com controle de Regex."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCBUILDINGSTOREY"
           ids.cardinalidade.min: "1"
@@ -7862,7 +8327,7 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_PAV_013"
           ids.nome: "Requisito do Pavimento"
-          req.instrução: "Em Fase: F4 - Código: C-04 - Objeto: Pavimento - Nome definido com controle de Regex."
+          req.instrução: "Código: C-04 - Objeto: Pavimento - Nome definido com controle de Regex."
           objeto: "Requisito do Pavimento"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -7871,9 +8336,11 @@ Ontologia:
         classe: BR.A.Prédio.Pavimento
         Fatos:
           é.pertencente.a: "BR_Req_de_Pavimento"
+          é.fase: "BR_Fase5"
+          fase: "BR_Fase5"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F5 - Código: C-04 - Objeto: Pavimento - Nome definido com controle de Regex."
+          ids.descrição: "Código: C-04 - Objeto: Pavimento - Nome definido com controle de Regex."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCBUILDINGSTOREY"
           ids.cardinalidade.min: "1"
@@ -7883,7 +8350,7 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_PAV_014"
           ids.nome: "Requisito do Pavimento"
-          req.instrução: "Em Fase: F5 - Código: C-04 - Objeto: Pavimento - Nome definido com controle de Regex."
+          req.instrução: "Código: C-04 - Objeto: Pavimento - Nome definido com controle de Regex."
           objeto: "Requisito do Pavimento"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -7892,9 +8359,11 @@ Ontologia:
         classe: BR.A.Prédio.Pavimento
         Fatos:
           é.pertencente.a: "BR_Req_de_Pavimento"
+          é.fase: "BR_Fase6"
+          fase: "BR_Fase6"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F6 - Código: C-04 - Objeto: Pavimento - Nome definido com controle de Regex."
+          ids.descrição: "Código: C-04 - Objeto: Pavimento - Nome definido com controle de Regex."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCBUILDINGSTOREY"
           ids.cardinalidade.min: "1"
@@ -7904,7 +8373,7 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_PAV_015"
           ids.nome: "Requisito do Pavimento"
-          req.instrução: "Em Fase: F6 - Código: C-04 - Objeto: Pavimento - Nome definido com controle de Regex."
+          req.instrução: "Código: C-04 - Objeto: Pavimento - Nome definido com controle de Regex."
           objeto: "Requisito do Pavimento"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -7913,9 +8382,11 @@ Ontologia:
         classe: BR.A.Prédio.Pavimento
         Fatos:
           é.pertencente.a: "BR_Req_de_Pavimento"
+          é.fase: "BR_Fase7"
+          fase: "BR_Fase7"
           ids.seção.especificação: "especificação"
           método.revit: "Especificacao_BR"
-          ids.descrição: "Em Fase: F7 - Código: C-04 - Objeto: Pavimento - Nome definido com controle de Regex."
+          ids.descrição: "Código: C-04 - Objeto: Pavimento - Nome definido com controle de Regex."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCBUILDINGSTOREY"
           ids.cardinalidade.min: "1"
@@ -7925,7 +8396,7 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - RQ_PAV_016"
           ids.nome: "Requisito do Pavimento"
-          req.instrução: "Em Fase: F7 - Código: C-04 - Objeto: Pavimento - Nome definido com controle de Regex."
+          req.instrução: "Código: C-04 - Objeto: Pavimento - Nome definido com controle de Regex."
           objeto: "Requisito do Pavimento"
           gherkin.ação: "[ selecionar : ordenar ]"
 
