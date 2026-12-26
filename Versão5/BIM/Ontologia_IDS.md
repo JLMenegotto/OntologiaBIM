@@ -2,13 +2,13 @@
 type: IDS
 título: Arquivo de consulta do tema IDS
 autor: Prof. José Luis Menegotto (UFRJ/POLI/DEG)
-data: 26/12/2026 10:01:00
+data: 26/12/2026 10:08:43
 ---
 ```yaml
 
 Ontologia:
   Informação:
-          DataHora: "26/12/2026 10:00:07"
+          DataHora: "26/12/2026 10:06:53"
           Projeto-Cidade: "Rio de Janeiro"
           Projeto-Endereço: "Athos da Silveira Ramos 149"
           Projeto-Prédio: "Centro de Tecnologia"
@@ -3556,7 +3556,7 @@ Ontologia:
         classe: Requisitos.Funcionais
         Fatos:
           é.pertencente.a: "IDS_Projeto_A"
-          ids.descrição: "Conteiner de especificação dos Ambientes do projeto."
+          ids.descrição: "Conteiner de especificação dos Ambientes do projeto"
           ids.id: "Req_de_Ambientes"
 
     - Indivíduo:
@@ -3566,7 +3566,7 @@ Ontologia:
           é.pertencente.a: "Req_de_Ambientes"
           ids.seção.especificação: "especificação"
           método.revit: "IDS_Especificacao"
-          ids.descrição: "Área mínima de quartos."
+          ids.descrição: "Área mínima de quartos"
           ids.versão: "IFC4x3_ADD2"
           ids.entidade.classe: "IFCSPACE"
           ids.parte.de: "IFCBUILDINGSTOREY"
@@ -3582,7 +3582,7 @@ Ontologia:
           req.classificação.código: "4A.19.01.01"
           ids.id: "Req_Amb_01"
           ids.nome: "Regex Quarto.*"
-          req.instrução: "Área mínima de quartos."
+          req.instrução: "Área mínima de quartos"
           req.pset: "Pset_SpaceCommon"
           req.propriedade.nome: "NetFloorArea"
           req.dado.tipo: "IFCAREAMEASURE"
@@ -3597,7 +3597,7 @@ Ontologia:
           é.pertencente.a: "Req_de_Ambientes"
           ids.seção.especificação: "especificação"
           método.revit: "IDS_Especificacao"
-          ids.descrição: "Área mínima de salas."
+          ids.descrição: "Área mínima de salas"
           ids.versão: "IFC4x3_ADD2"
           ids.entidade.classe: "IFCSPACE"
           ids.parte.de: "IFCBUILDINGSTOREY"
@@ -3613,7 +3613,7 @@ Ontologia:
           req.classificação.código: "4A.19.01.07"
           ids.id: "Req_Amb_02"
           ids.nome: "Regex Sala.*"
-          req.instrução: "Área mínima de salas."
+          req.instrução: "Área mínima de salas"
           req.pset: "Pset_SpaceCommon"
           req.propriedade.nome: "NetFloorArea"
           req.dado.tipo: "IFCAREAMEASURE"
@@ -3628,7 +3628,7 @@ Ontologia:
           é.pertencente.a: "Req_de_Ambientes"
           ids.seção.especificação: "especificação"
           método.revit: "IDS_Especificacao"
-          ids.descrição: "Área mínima de banheiros."
+          ids.descrição: "Área mínima de banheiros"
           ids.versão: "IFC4x3_ADD2"
           ids.entidade.classe: "IFCSPACE"
           ids.parte.de: "IFCBUILDINGSTOREY"
@@ -3644,7 +3644,7 @@ Ontologia:
           req.classificação.código: "4A.19.04.07"
           ids.id: "Req_Amb_03"
           ids.nome: "Banheiro"
-          req.instrução: "Área mínima de banheiros."
+          req.instrução: "Área mínima de banheiros"
           req.pset: "Pset_SpaceCommon"
           req.propriedade.nome: "NetFloorArea"
           req.dado.tipo: "IFCAREAMEASURE"
@@ -3659,7 +3659,7 @@ Ontologia:
           é.pertencente.a: "Req_de_Ambientes"
           ids.seção.especificação: "especificação"
           método.revit: "IDS_Especificacao"
-          ids.descrição: "Área mínima de cozinhas."
+          ids.descrição: "Área mínima de cozinhas"
           ids.versão: "IFC4x3_ADD2"
           ids.entidade.classe: "IFCSPACE"
           ids.parte.de: "IFCBUILDINGSTOREY"
@@ -3675,7 +3675,7 @@ Ontologia:
           req.classificação.código: "4A.19.01.25"
           ids.id: "Req_Amb_04"
           ids.nome: "Cozinha"
-          req.instrução: "Área mínima de cozinhas."
+          req.instrução: "Área mínima de cozinhas"
           req.pset: "Pset_SpaceCommon"
           req.propriedade.nome: "NetFloorArea"
           req.dado.tipo: "IFCAREAMEASURE"
@@ -3688,7 +3688,7 @@ Ontologia:
         classe: Requisitos.Materiais
         Fatos:
           é.pertencente.a: "IDS_Projeto_A"
-          ids.descrição: "Conteiner de especificação dos Materiais do projeto."
+          ids.descrição: "Conteiner de especificação dos Materiais do projeto"
           ids.id: "Req_de_Materiais"
 
     - Indivíduo:
@@ -3698,7 +3698,7 @@ Ontologia:
           é.pertencente.a: "Req_de_Materiais"
           ids.seção.especificação: "especificação"
           método.revit: "IDS_Especificacao"
-          ids.descrição: "Material usado no projeto."
+          ids.descrição: "Material usado no projeto"
           ids.versão: "IFC4x3_ADD2"
           ids.entidade.classe: "IFCMATERIAL"
           ids.cardinalidade.min: "1"
@@ -3712,7 +3712,7 @@ Ontologia:
           req.classificação.código: "0M.20.10.11.01.01"
           ids.id: "Req_Mat_01"
           ids.nome: "Vidro"
-          req.instrução: "Material usado no projeto."
+          req.instrução: "Material usado no projeto"
           req.pset: "Pset_MaterialCommon"
 
     - Indivíduo:
@@ -3722,7 +3722,7 @@ Ontologia:
           é.pertencente.a: "Req_de_Materiais"
           ids.seção.especificação: "especificação"
           método.revit: "IDS_Especificacao"
-          ids.descrição: "Material usado no projeto."
+          ids.descrição: "Material usado no projeto"
           ids.versão: "IFC4x3_ADD2"
           ids.entidade.classe: "IFCMATERIAL"
           ids.cardinalidade.min: "1"
@@ -3736,7 +3736,7 @@ Ontologia:
           req.classificação.código: "0M.20.10.03.09"
           ids.id: "Req_Mat_02"
           ids.nome: "Cerâmica"
-          req.instrução: "Material usado no projeto."
+          req.instrução: "Material usado no projeto"
           req.pset: "Pset_MaterialCommon"
 
     - Indivíduo:
@@ -3746,7 +3746,7 @@ Ontologia:
           é.pertencente.a: "Req_de_Materiais"
           ids.seção.especificação: "especificação"
           método.revit: "IDS_Especificacao"
-          ids.descrição: "Material usado no projeto."
+          ids.descrição: "Material usado no projeto"
           ids.versão: "IFC4x3_ADD2"
           ids.entidade.classe: "IFCMATERIAL"
           ids.cardinalidade.min: "1"
@@ -3760,7 +3760,7 @@ Ontologia:
           req.classificação.código: "0M.20.10.05.03.01.01"
           ids.id: "Req_Mat_03"
           ids.nome: "Cimento CPI"
-          req.instrução: "Material usado no projeto."
+          req.instrução: "Material usado no projeto"
           req.pset: "Pset_MaterialCommon"
 
     - Indivíduo:
@@ -3770,7 +3770,7 @@ Ontologia:
           é.pertencente.a: "Req_de_Materiais"
           ids.seção.especificação: "especificação"
           método.revit: "IDS_Especificacao"
-          ids.descrição: "Material usado no projeto."
+          ids.descrição: "Material usado no projeto"
           ids.versão: "IFC4x3_ADD2"
           ids.entidade.classe: "IFCMATERIAL"
           ids.cardinalidade.min: "1"
@@ -3784,7 +3784,7 @@ Ontologia:
           req.classificação.código: "0M.20.30.03.01"
           ids.id: "Req_Mat_04"
           ids.nome: "Madeira"
-          req.instrução: "Material usado no projeto."
+          req.instrução: "Material usado no projeto"
           req.pset: "Pset_MaterialCommon"
 
     - Indivíduo:
@@ -3792,7 +3792,7 @@ Ontologia:
         classe: Requisito.Alvenaria
         Fatos:
           é.pertencente.a: "IDS_Projeto_A"
-          ids.descrição: "Conteiner de especificação dos Materiais do projeto."
+          ids.descrição: "Conteiner de especificação dos Materiais do projeto"
           ids.id: "Req_de_Paredes"
 
     - Indivíduo:
@@ -3802,7 +3802,7 @@ Ontologia:
           é.pertencente.a: "Req_de_Paredes"
           ids.seção.especificação: "especificação"
           método.revit: "IDS_Especificacao"
-          ids.descrição: "Alvenarias usadas no projeto."
+          ids.descrição: "Alvenarias usadas no projeto"
           ids.versão: "IFC4x3_ADD2"
           ids.entidade.classe: "IFCWALL"
           ids.parte.de: "IFCBUILDINGSTOREY"
@@ -3818,7 +3818,7 @@ Ontologia:
           req.classificação.código: "3E.14.02"
           ids.id: "Req_Par_01"
           ids.nome: "Parede 10cm"
-          req.instrução: "Alvenarias usadas no projeto."
+          req.instrução: "Alvenarias usadas no projeto"
           req.pset: "Pset_WallCommon"
           req.propriedade.nome: "Reference"
           req.propriedade.tipo: "IFCIDENTIFIER"
@@ -3833,7 +3833,7 @@ Ontologia:
           é.pertencente.a: "Req_de_Paredes"
           ids.seção.especificação: "especificação"
           método.revit: "IDS_Especificacao"
-          ids.descrição: "Alvenarias usadas no projeto."
+          ids.descrição: "Alvenarias usadas no projeto"
           ids.versão: "IFC4x3_ADD2"
           ids.entidade.classe: "IFCWALL"
           ids.parte.de: "IFCBUILDINGSTOREY"
@@ -3849,7 +3849,7 @@ Ontologia:
           req.classificação.código: "3E.14.02"
           ids.id: "Req_Par_02"
           ids.nome: "Parede 15cm"
-          req.instrução: "Alvenarias usadas no projeto."
+          req.instrução: "Alvenarias usadas no projeto"
           req.pset: "Pset_WallCommon"
           req.propriedade.nome: "Reference"
           req.propriedade.tipo: "IFCIDENTIFIER"
@@ -3864,7 +3864,7 @@ Ontologia:
           é.pertencente.a: "Req_de_Paredes"
           ids.seção.especificação: "especificação"
           método.revit: "IDS_Especificacao"
-          ids.descrição: "Alvenarias usadas no projeto."
+          ids.descrição: "Alvenarias usadas no projeto"
           ids.versão: "IFC4x3_ADD2"
           ids.entidade.classe: "IFCWALL"
           ids.parte.de: "IFCBUILDINGSTOREY"
@@ -3880,7 +3880,7 @@ Ontologia:
           req.classificação.código: "3E.14.02"
           ids.id: "Req_Par_03"
           ids.nome: "Parede 20cm"
-          req.instrução: "Alvenarias usadas no projeto."
+          req.instrução: "Alvenarias usadas no projeto"
           req.pset: "Pset_WallCommon"
           req.propriedade.nome: "Reference"
           req.propriedade.tipo: "IFCIDENTIFIER"
@@ -3895,7 +3895,7 @@ Ontologia:
           é.pertencente.a: "Req_de_Paredes"
           ids.seção.especificação: "especificação"
           método.revit: "IDS_Especificacao"
-          ids.descrição: "Alvenarias usadas no projeto."
+          ids.descrição: "Alvenarias usadas no projeto"
           ids.versão: "IFC4x3_ADD2"
           ids.entidade.classe: "IFCWALL"
           ids.parte.de: "IFCBUILDINGSTOREY"
@@ -3911,7 +3911,7 @@ Ontologia:
           req.classificação.código: "3E.14.02"
           ids.id: "Req_Par_04"
           ids.nome: "Parede 25cm"
-          req.instrução: "Alvenarias usadas no projeto."
+          req.instrução: "Alvenarias usadas no projeto"
           req.pset: "Pset_WallCommon"
           req.propriedade.nome: "Reference"
           req.propriedade.tipo: "IFCIDENTIFIER"
@@ -3924,7 +3924,7 @@ Ontologia:
         classe: Requisito.Incêndio
         Fatos:
           é.pertencente.a: "IDS_Projeto_A"
-          ids.descrição: "Conteiner de especificação dos Materiais do projeto."
+          ids.descrição: "Conteiner de especificação dos Materiais do projeto"
           ids.id: "Req_de_Bombeiros"
 
     - Indivíduo:
@@ -3934,7 +3934,7 @@ Ontologia:
           é.pertencente.a: "Req_de_Bombeiros"
           ids.seção.especificação: "especificação"
           método.revit: "IDS_Especificacao"
-          ids.descrição: "Indice de TTRF resistência ao Fogo."
+          ids.descrição: "Indice de TTRF resistência ao Fogo"
           ids.versão: "IFC4x3_ADD2"
           ids.entidade.classe: "IFCWALL"
           ids.parte.de: "IFCBUILDINGSTOREY"
@@ -3950,7 +3950,7 @@ Ontologia:
           req.classificação.código: "0P.60.60.03"
           ids.id: "Req_Inc_01"
           ids.nome: "Parede 10cm"
-          req.instrução: "Indice de TTRF resistência ao Fogo."
+          req.instrução: "Indice de TTRF resistência ao Fogo"
           req.pset: "Pset_WallCommon"
           req.propriedade.nome: "FireRating"
           req.propriedade.tipo: "IFCLABEL"
@@ -3963,7 +3963,7 @@ Ontologia:
         classe: Requisito.Esquadria
         Fatos:
           é.pertencente.a: "IDS_Projeto_A"
-          ids.descrição: "Conteiner de especificação das Portas do projeto."
+          ids.descrição: "Conteiner de especificação das Portas do projeto"
           ids.id: "Req_de_Portas"
 
     - Indivíduo:
@@ -3973,7 +3973,7 @@ Ontologia:
           é.pertencente.a: "Req_de_Portas"
           ids.seção.especificação: "especificação"
           método.revit: "IDS_Especificacao"
-          ids.descrição: "Porta usada no projeto."
+          ids.descrição: "Porta usada no projeto"
           ids.versão: "IFC4x3_ADD2"
           ids.entidade.classe: "IFCDOOR"
           ids.parte.de: "IFCBUILDINGSTOREY"
@@ -3985,7 +3985,7 @@ Ontologia:
           req.classificação.código: "3E.20.02.02"
           ids.id: "Req_Por_01"
           ids.nome: "Porta simples de 60 cm"
-          req.instrução: "Porta usada no projeto."
+          req.instrução: "Porta usada no projeto"
           req.material: "Alumínio"
           req.pset: "Pset_DoorCommon"
           req.propriedade.nome: "Reference"
@@ -4001,7 +4001,7 @@ Ontologia:
           é.pertencente.a: "Req_de_Portas"
           ids.seção.especificação: "especificação"
           método.revit: "IDS_Especificacao"
-          ids.descrição: "Porta usada no projeto."
+          ids.descrição: "Porta usada no projeto"
           ids.versão: "IFC4x3_ADD2"
           ids.entidade.classe: "IFCDOOR"
           ids.parte.de: "IFCBUILDINGSTOREY"
@@ -4013,7 +4013,7 @@ Ontologia:
           req.classificação.código: "3E.20.02.02"
           ids.id: "Req_Por_02"
           ids.nome: "Porta simples de 70 cm"
-          req.instrução: "Porta usada no projeto."
+          req.instrução: "Porta usada no projeto"
           req.material: "Alumínio"
           req.pset: "Pset_DoorCommon"
           req.propriedade.nome: "Reference"
@@ -4029,7 +4029,7 @@ Ontologia:
           é.pertencente.a: "Req_de_Portas"
           ids.seção.especificação: "especificação"
           método.revit: "IDS_Especificacao"
-          ids.descrição: "Porta usada no projeto."
+          ids.descrição: "Porta usada no projeto"
           ids.versão: "IFC4x3_ADD2"
           ids.entidade.classe: "IFCDOOR"
           ids.parte.de: "IFCBUILDINGSTOREY"
@@ -4041,7 +4041,7 @@ Ontologia:
           req.classificação.código: "3E.20.02.02"
           ids.id: "Req_Por_03"
           ids.nome: "Porta simples de 80 cm"
-          req.instrução: "Porta usada no projeto."
+          req.instrução: "Porta usada no projeto"
           req.material: "Alumínio"
           req.pset: "Pset_DoorCommon"
           req.propriedade.nome: "Reference"
@@ -4057,7 +4057,7 @@ Ontologia:
           é.pertencente.a: "Req_de_Portas"
           ids.seção.especificação: "especificação"
           método.revit: "IDS_Especificacao"
-          ids.descrição: "Porta usada no projeto."
+          ids.descrição: "Porta usada no projeto"
           ids.versão: "IFC4x3_ADD2"
           ids.entidade.classe: "IFCDOOR"
           ids.parte.de: "IFCBUILDINGSTOREY"
@@ -4069,7 +4069,7 @@ Ontologia:
           req.classificação.código: "3E.20.02.02"
           ids.id: "Req_Por_04"
           ids.nome: "Porta simples de 90 cm"
-          req.instrução: "Porta usada no projeto."
+          req.instrução: "Porta usada no projeto"
           req.material: "Alumínio"
           req.pset: "Pset_DoorCommon"
           req.propriedade.nome: "Reference"
@@ -4085,7 +4085,7 @@ Ontologia:
           é.pertencente.a: "Req_de_Portas"
           ids.seção.especificação: "especificação"
           método.revit: "IDS_Especificacao"
-          ids.descrição: "Porta usada no projeto."
+          ids.descrição: "Porta usada no projeto"
           ids.versão: "IFC4x3_ADD2"
           ids.entidade.classe: "IFCDOOR"
           ids.parte.de: "IFCBUILDINGSTOREY"
@@ -4097,7 +4097,7 @@ Ontologia:
           req.classificação.código: "3E.20.02.02"
           ids.id: "Req_Por_05"
           ids.nome: "Porta dupla de 1.20 cm"
-          req.instrução: "Porta usada no projeto."
+          req.instrução: "Porta usada no projeto"
           req.material: "Alumínio"
           req.pset: "Pset_DoorCommon"
           req.propriedade.nome: "Reference"
@@ -4113,7 +4113,7 @@ Ontologia:
           é.pertencente.a: "Req_de_Portas"
           ids.seção.especificação: "especificação"
           método.revit: "IDS_Especificacao"
-          ids.descrição: "Porta usada no projeto."
+          ids.descrição: "Porta usada no projeto"
           ids.versão: "IFC4x3_ADD2"
           ids.entidade.classe: "IFCDOOR"
           ids.parte.de: "IFCBUILDINGSTOREY"
@@ -4125,7 +4125,7 @@ Ontologia:
           req.classificação.código: "3E.20.02.02"
           ids.id: "Req_Por_06"
           ids.nome: "Porta acústica de 80 cm"
-          req.instrução: "Porta usada no projeto."
+          req.instrução: "Porta usada no projeto"
           req.material: "Alumínio"
           req.pset: "Pset_DoorCommon"
           req.propriedade.nome: "Reference"
@@ -4141,7 +4141,7 @@ Ontologia:
           é.pertencente.a: "Req_de_Portas"
           ids.seção.especificação: "especificação"
           método.revit: "IDS_Especificacao"
-          ids.descrição: "Porta usada no projeto."
+          ids.descrição: "Porta usada no projeto"
           ids.versão: "IFC4x3_ADD2"
           ids.entidade.classe: "IFCDOOR"
           ids.parte.de: "IFCBUILDINGSTOREY"
@@ -4153,7 +4153,7 @@ Ontologia:
           req.classificação.código: "3E.20.02.02"
           ids.id: "Req_Por_07"
           ids.nome: "Porta com visor de 90 cm"
-          req.instrução: "Porta usada no projeto."
+          req.instrução: "Porta usada no projeto"
           req.material: "Alumínio"
           req.pset: "Pset_DoorCommon"
           req.propriedade.nome: "Reference"
@@ -4167,7 +4167,7 @@ Ontologia:
         classe: Requisito.Esquadria
         Fatos:
           é.pertencente.a: "IDS_Projeto_A"
-          ids.descrição: "Conteiner de especificação das Janelas do projeto."
+          ids.descrição: "Conteiner de especificação das Janelas do projeto"
           ids.id: "Req_de_Janelas"
 
     - Indivíduo:
@@ -4177,7 +4177,7 @@ Ontologia:
           é.pertencente.a: "Req_de_Janelas"
           ids.seção.especificação: "especificação"
           método.revit: "IDS_Especificacao"
-          ids.descrição: "Janela usada no projeto."
+          ids.descrição: "Janela usada no projeto"
           ids.versão: "IFC4x3_ADD2"
           ids.entidade.classe: "IFCWINDOW"
           ids.parte.de: "IFCBUILDINGSTOREY"
@@ -4189,7 +4189,7 @@ Ontologia:
           req.classificação.código: "3E.20.04.02"
           ids.id: "Req_Jan_01"
           ids.nome: "null"
-          req.instrução: "Janela usada no projeto."
+          req.instrução: "Janela usada no projeto"
           req.material: "Alumínio"
           req.pset: "Pset_WindowCommon"
           req.propriedade.nome: "Reference"
@@ -4203,7 +4203,7 @@ Ontologia:
         classe: Requer.Edifício
         Fatos:
           é.pertencente.a: "IDS_Projeto_A"
-          ids.descrição: "Conteiner de especificação geral prédio."
+          ids.descrição: "Conteiner de especificação geral prédio"
           ids.id: "Req_Predial"
 
     - Indivíduo:
@@ -4213,7 +4213,7 @@ Ontologia:
           é.pertencente.a: "Req_Predial"
           ids.seção.especificação: "especificação"
           método.revit: "IDS_Especificacao"
-          ids.descrição: "Alvenarias estruturais usadas no 5° Andar do prédio."
+          ids.descrição: "Alvenarias estruturais usadas no 5° Andar do prédio"
           ids.versão: "IFC4x3_ADD2"
           ids.entidade.classe: "IFCWALL"
           ids.parte.de: "IFCBUILDINGSTOREY"
@@ -4229,7 +4229,7 @@ Ontologia:
           req.classificação.código: "3E.14.02"
           ids.id: "Req_Predial_01"
           ids.nome: "Regex Andar 5.*"
-          req.instrução: "Alvenarias estruturais usadas no 5° Andar do prédio."
+          req.instrução: "Alvenarias estruturais usadas no 5° Andar do prédio"
           req.pset: "Pset_WallCommon"
           req.propriedade.nome: "LoadBearing"
           req.propriedade.tipo: "IFCBOOLEAN"
@@ -4242,7 +4242,7 @@ Ontologia:
         classe: Requisito.Proibido
         Fatos:
           é.pertencente.a: "IDS_Projeto_A"
-          ids.descrição: "Conteiner de especificação dos Materiais proibidos no projeto."
+          ids.descrição: "Conteiner de especificação dos Materiais proibidos no projeto"
           ids.id: "Req_de_NãoUsar"
 
     - Indivíduo:
@@ -4252,7 +4252,7 @@ Ontologia:
           é.pertencente.a: "Req_de_NãoUsar"
           ids.seção.especificação: "especificação"
           método.revit: "IDS_Especificacao"
-          ids.descrição: "Material proibido."
+          ids.descrição: "Material proibido"
           ids.versão: "IFC4x3_ADD2"
           ids.entidade.classe: "IFCMATERIAL"
           ids.atributo.nome: "Name"
@@ -4262,7 +4262,7 @@ Ontologia:
           req.cardinalidade: "prohibited"
           ids.id: "Req_Mat_Proibido_01"
           ids.nome: "[ Amianto | amianto | Asbesto | asbesto ]"
-          req.instrução: "Material proibido."
+          req.instrução: "Material proibido"
           objeto: "material proibido"
           gherkin.ação: "[ selecionar : verificar ]"
 
