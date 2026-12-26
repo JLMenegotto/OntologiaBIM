@@ -2,13 +2,13 @@
 type: IDS
 título: Arquivo de consulta do tema IDS
 autor: Prof. José Luis Menegotto (UFRJ/POLI/DEG)
-data: 26/12/2026 9:20:01
+data: 26/12/2026 9:30:14
 ---
 ```yaml
 
 Ontologia:
   Informação:
-          DataHora: "26/12/2026 9:19:05"
+          DataHora: "26/12/2026 9:29:22"
           Projeto-Cidade: "Rio de Janeiro"
           Projeto-Endereço: "Athos da Silveira Ramos 149"
           Projeto-Prédio: "Centro de Tecnologia"
@@ -3824,7 +3824,7 @@ Ontologia:
           req.propriedade.tipo: "IFCIDENTIFIER"
           req.propriedade.valor: "CT_PAR_10"
           objeto: "parede"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ selecionar : ordenar por tipo ]"
 
     - Indivíduo:
         nome: Req_Par_02
@@ -3855,7 +3855,7 @@ Ontologia:
           req.propriedade.tipo: "IFCIDENTIFIER"
           req.propriedade.valor: "CT_PAR_15"
           objeto: "parede"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ selecionar : ordenar por tipo ]"
 
     - Indivíduo:
         nome: Req_Par_03
@@ -3886,7 +3886,7 @@ Ontologia:
           req.propriedade.tipo: "IFCIDENTIFIER"
           req.propriedade.valor: "CT_PAR_20"
           objeto: "parede"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ selecionar : ordenar por tipo ]"
 
     - Indivíduo:
         nome: Req_Par_04
@@ -3917,7 +3917,7 @@ Ontologia:
           req.propriedade.tipo: "IFCIDENTIFIER"
           req.propriedade.valor: "CT_PAR_25"
           objeto: "parede"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ selecionar : ordenar por tipo ]"
 
     - Indivíduo:
         nome: Req_de_Bombeiros
@@ -3984,7 +3984,7 @@ Ontologia:
           req.classificação.sistema: "NBR-15965-3E"
           req.classificação.código: "3E.20.02.02"
           ids.id: "Req_Por_01"
-          ids.nome: "null"
+          ids.nome: "Porta simples de 60 cm"
           req.instrução: "Porta usada no projeto."
           req.material: "Alumínio"
           req.pset: "Pset_DoorCommon"
@@ -4012,7 +4012,7 @@ Ontologia:
           req.classificação.sistema: "NBR-15965-3E"
           req.classificação.código: "3E.20.02.02"
           ids.id: "Req_Por_02"
-          ids.nome: "null"
+          ids.nome: "Porta simples de 70 cm"
           req.instrução: "Porta usada no projeto."
           req.material: "Alumínio"
           req.pset: "Pset_DoorCommon"
@@ -4040,7 +4040,7 @@ Ontologia:
           req.classificação.sistema: "NBR-15965-3E"
           req.classificação.código: "3E.20.02.02"
           ids.id: "Req_Por_03"
-          ids.nome: "null"
+          ids.nome: "Porta simples de 80 cm"
           req.instrução: "Porta usada no projeto."
           req.material: "Alumínio"
           req.pset: "Pset_DoorCommon"
@@ -4068,7 +4068,7 @@ Ontologia:
           req.classificação.sistema: "NBR-15965-3E"
           req.classificação.código: "3E.20.02.02"
           ids.id: "Req_Por_04"
-          ids.nome: "null"
+          ids.nome: "Porta simples de 90 cm"
           req.instrução: "Porta usada no projeto."
           req.material: "Alumínio"
           req.pset: "Pset_DoorCommon"
@@ -4096,7 +4096,7 @@ Ontologia:
           req.classificação.sistema: "NBR-15965-3E"
           req.classificação.código: "3E.20.02.02"
           ids.id: "Req_Por_05"
-          ids.nome: "null"
+          ids.nome: "Porta dupla de 1.20 cm"
           req.instrução: "Porta usada no projeto."
           req.material: "Alumínio"
           req.pset: "Pset_DoorCommon"
@@ -4124,7 +4124,7 @@ Ontologia:
           req.classificação.sistema: "NBR-15965-3E"
           req.classificação.código: "3E.20.02.02"
           ids.id: "Req_Por_06"
-          ids.nome: "null"
+          ids.nome: "Porta acústica de 80 cm"
           req.instrução: "Porta usada no projeto."
           req.material: "Alumínio"
           req.pset: "Pset_DoorCommon"
@@ -4152,7 +4152,7 @@ Ontologia:
           req.classificação.sistema: "NBR-15965-3E"
           req.classificação.código: "3E.20.02.02"
           ids.id: "Req_Por_07"
-          ids.nome: "null"
+          ids.nome: "Porta com visor de 90 cm"
           req.instrução: "Porta usada no projeto."
           req.material: "Alumínio"
           req.pset: "Pset_DoorCommon"
@@ -4235,7 +4235,7 @@ Ontologia:
           req.propriedade.tipo: "IFCBOOLEAN"
           req.propriedade.valor: "True"
           objeto: "parede"
-          gherkin.ação: "[ selecionar ]"
+          gherkin.ação: "[ selecionar : verificar ]"
 
     - Indivíduo:
         nome: Req_de_NãoUsar
@@ -4264,5 +4264,6 @@ Ontologia:
           ids.nome: "[ Amianto : amianto: Asbesto : asbesto ]"
           req.instrução: "Material proibido."
           req.pset: "Pset_MaterialCommon"
+          gherkin.ação: "[ selecionar : verificar ]"
 
 ---
