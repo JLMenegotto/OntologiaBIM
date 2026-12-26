@@ -2,13 +2,13 @@
 type: IDS_BR_EST
 título: Arquivo de consulta do tema IDS_BR_EST
 autor: Prof. José Luis Menegotto (UFRJ/POLI/DEG)
-data: 26/12/2026 11:58:32
+data: 26/12/2026 12:32:25
 ---
 ```yaml
 
 Ontologia:
   Informação:
-          DataHora: "26/12/2026 11:57:26"
+          DataHora: "26/12/2026 12:30:50"
           Projeto-Cidade: "Rio de Janeiro"
           Projeto-Endereço: "Athos da Silveira Ramos 149"
           Projeto-Prédio: "Centro de Tecnologia"
@@ -3556,7 +3556,6 @@ Ontologia:
         classe: BR.Nacional
         Fatos:
           é.pertencente.a: "BR_Projeto_A"
-          método.revit: "Especificacao_BR"
           ids.descrição: "Conteiner de especificações do Catálogo Nacional de Requisitos. Em Fase de desenvolvimento."
           ids.id: "BIM_BR - BR_Req_Nacional"
 
@@ -3567,9 +3566,6 @@ Ontologia:
           é.pertencente.a: "BR_Req_Nacional"
           fase: "BR_Fase0"
           ids.descrição: "Fase de Planejamento e condições existentes"
-          ids.id: "BIM_BR - BR_Fase0"
-          ids.nome: "Fase de análise"
-          objeto: "Fase de análise"
 
     - Indivíduo:
         nome: BR_Fase1
@@ -3578,9 +3574,6 @@ Ontologia:
           é.pertencente.a: "BR_Req_Nacional"
           fase: "BR_Fase1"
           ids.descrição: "Fase de Estudo preliminar"
-          ids.id: "BIM_BR - BR_Fase1"
-          ids.nome: "Fase de análise"
-          objeto: "Fase de análise"
 
     - Indivíduo:
         nome: BR_Fase2
@@ -3589,9 +3582,6 @@ Ontologia:
           é.pertencente.a: "BR_Req_Nacional"
           fase: "BR_Fase2"
           ids.descrição: "Fase de Anteprojeto"
-          ids.id: "BIM_BR - BR_Fase2"
-          ids.nome: "Fase de análise"
-          objeto: "Fase de análise"
 
     - Indivíduo:
         nome: BR_Fase3
@@ -3600,9 +3590,6 @@ Ontologia:
           é.pertencente.a: "BR_Req_Nacional"
           fase: "BR_Fase3"
           ids.descrição: "Fase de Projeto básico"
-          ids.id: "BIM_BR - BR_Fase3"
-          ids.nome: "Fase de análise"
-          objeto: "Fase de análise"
 
     - Indivíduo:
         nome: BR_Fase4
@@ -3611,9 +3598,6 @@ Ontologia:
           é.pertencente.a: "BR_Req_Nacional"
           fase: "BR_Fase4"
           ids.descrição: "Fase de Projeto executivo"
-          ids.id: "BIM_BR - BR_Fase4"
-          ids.nome: "Fase de análise"
-          objeto: "Fase de análise"
 
     - Indivíduo:
         nome: BR_Fase5
@@ -3622,9 +3606,6 @@ Ontologia:
           é.pertencente.a: "BR_Req_Nacional"
           fase: "BR_Fase5"
           ids.descrição: "Fase de Execução"
-          ids.id: "BIM_BR - BR_Fase5"
-          ids.nome: "Fase de análise"
-          objeto: "Fase de análise"
 
     - Indivíduo:
         nome: BR_Fase6
@@ -3633,9 +3614,6 @@ Ontologia:
           é.pertencente.a: "BR_Req_Nacional"
           fase: "BR_Fase6"
           ids.descrição: "Fase de Como construído e recebimento"
-          ids.id: "BIM_BR - BR_Fase6"
-          ids.nome: "Fase de análise"
-          objeto: "Fase de análise"
 
     - Indivíduo:
         nome: BR_Fase7
@@ -3644,9 +3622,6 @@ Ontologia:
           é.pertencente.a: "BR_Req_Nacional"
           fase: "BR_Fase7"
           ids.descrição: "Fase de Operação e manutenção"
-          ids.id: "BIM_BR - BR_Fase7"
-          ids.nome: "Fase de análise"
-          objeto: "Fase de análise"
 
     - Indivíduo:
         nome: BR_Req_de_Armadura
@@ -13002,7 +12977,6 @@ Ontologia:
           req.pset: "Pset_BeamCommon.Span"
           req.propriedade.nome: "Span"
           req.dado.tipo: "IFCPOSITIVELENGTHMEASURE"
-          req.propriedade.valor: "null"
           objeto: "Requisito de Viga"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -13054,7 +13028,6 @@ Ontologia:
           req.pset: "Pset_BeamCommon.Span"
           req.propriedade.nome: "Span"
           req.dado.tipo: "IFCPOSITIVELENGTHMEASURE"
-          req.propriedade.valor: "null"
           objeto: "Requisito de Viga"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -13106,7 +13079,6 @@ Ontologia:
           req.pset: "Pset_BeamCommon.Span"
           req.propriedade.nome: "Span"
           req.dado.tipo: "IFCPOSITIVELENGTHMEASURE"
-          req.propriedade.valor: "null"
           objeto: "Requisito de Viga"
           gherkin.ação: "[ selecionar : ordenar ]"
 
